@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T19:28:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Una piattaforma di feedback IA controllata dal docente per i saggi universitari: prompt di feedback tratti da una libreria OER di oltre 200 tipi, riflessioni strutturate degli studenti su ogni suggerimento dell'IA, una dashboard del docente con un riepilogo della classe generato dall'IA e integrazione LTI con Canvas, Blackboard e Moodle."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-MyEssayFeedback mette il docente tra lo studente e il modello. Anziché consegnare agli studenti un chatbot generico, un docente imposta un compito, sceglie quali tipi di feedback l'IA può dare, e poi legge sia le bozze sia le riflessioni scritte degli studenti su ciò che l'IA ha detto. Il design scommette che il valore del [[feedback|feedback IA]] stia nella conversazione di revisione che avvia, non nel volume di commenti che produce.
+MyEssayFeedback mette il docente tra lo studente e il modello. Anziché consegnare agli studenti un [[conversational-ai|chatbot]] generico, un docente imposta un compito, sceglie quali tipi di feedback l'IA può dare, e poi legge sia le bozze sia le riflessioni scritte degli studenti su ciò che l'IA ha detto. Il design scommette che il valore del [[feedback|feedback IA]] stia nella conversazione di revisione che avvia, non nel volume di commenti che produce.
 
 ## Che cosa puoi farci
 
@@ -43,8 +45,8 @@ Il passo di riflessione è la parte che vale la pena studiare: è un tentativo e
 
 ## A chi è rivolto
 
-Docenti di scrittura del primo anno e dipartimenti di inglese che vogliono un feedback IA senza cedere il controllo su ciò che dice; centri di scrittura che integrano il tutoraggio umano; singoli studenti che vogliono un feedback strutturato su una bozza senza un corso collegato; e genitori che fanno scuola in casa. Il fondatore, Eric Kean, ha insegnato alla Western Washington University per due decenni e sviluppa tecnologia educativa aperta; Anna Mills, una docente di scrittura il cui lavoro sulla scrittura con IA è ampiamente citato, consiglia il progetto e ha scritto i suoi modelli di riflessione.
+Docenti di scrittura del primo anno e dipartimenti di inglese che vogliono un feedback IA senza cedere il controllo su ciò che dice; centri di scrittura che integrano il tutoraggio umano; singoli studenti che vogliono un feedback strutturato su una bozza senza un corso collegato; e [[parents-and-families|genitori]] che fanno scuola in casa. Il fondatore, Eric Kean, ha insegnato alla Western Washington University per due decenni e sviluppa tecnologia educativa aperta; Anna Mills, una docente di scrittura il cui lavoro sulla scrittura con IA è ampiamente citato, consiglia il progetto e ha scritto i suoi modelli di riflessione.
 
 ## Note e avvertenze
 
-Il sito riporta oltre 12.000 studenti, oltre 700 corsi e oltre 41.000 saggi revisionati — cifre dichiarate dal fornitore, non un audit indipendente. Conformità FERPA, preparazione al GDPR e accessibilità sono parimenti affermazioni del fornitore; i saggi passano per Azure OpenAI, e il sito dichiara che non vengono usati per addestrare modelli, cosa che un distretto dovrebbe confermare nell'accordo sul trattamento dei dati anziché prendere dalla pagina di marketing. Il prezzo è freemium e cambia per pubblico: un primo trimestre gratuito per i nuovi docenti (su richiesta, limitato a tre per scuola), circa \$12–15 per studente per trimestre in seguito, e un livello a pagamento per revisione per i singoli studenti con la prima revisione gratuita. La tabella di confronto con ChatGPT Plus, Packback e Grammarly è del fornitore stesso. Una partnership con UC Davis sul progetto PAIRR è una collaborazione di ricerca, non una prova pubblicata che la piattaforma migliori la scrittura.
+Il sito riporta oltre 12.000 studenti, oltre 700 corsi e oltre 41.000 saggi revisionati — cifre dichiarate dal fornitore, non un audit indipendente. Conformità FERPA, preparazione al GDPR e accessibilità sono parimenti affermazioni del fornitore; i saggi passano per Azure OpenAI, e il sito dichiara che non vengono usati per addestrare modelli, cosa che un distretto dovrebbe confermare nell'accordo sul trattamento dei dati anziché prendere dalla pagina di marketing. Il prezzo è freemium e cambia per pubblico: un primo trimestre gratuito per i nuovi docenti (su richiesta, limitato a tre per scuola), circa \$12–15 per studente per trimestre in seguito, e un livello a pagamento per revisione per i singoli studenti con la prima revisione gratuita. La tabella di confronto con [[generative-ai|ChatGPT]] Plus, Packback e Grammarly è del fornitore stesso. Una partnership con UC Davis sul progetto PAIRR è una collaborazione di ricerca, non una prova pubblicata che la piattaforma migliori la scrittura.

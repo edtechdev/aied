@@ -1,10 +1,11 @@
 ---
 title: "教育におけるAI研究に、公平性・アクセシビリティ・プライバシー・倫理・教育的安全をどのように組み込むべきか"
 created: "2026-10-10T22:55:00-04:00"
-updated: "2026-11-07T20:33:50-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 source_updated: "2026-10-28T11:47:13-04:00"
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+audience: [researchers, instructors, instructional designers]
 weight: 60
 
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

@@ -1,7 +1,7 @@
 ---
 title: "Typ otázky AI Text pro Moodle"
 created: "2026-11-12T11:09:00-05:00"
-updated: "2026-11-16T19:19:31-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otevřený typ otázky pro Moodle (GPL v3), který známkuje odpovědi volným textem pomocí velkého jazykového modelu podle promptu u každé otázky a volitelného schématu hodnocení, využívá OpenAI, Azure nebo samostatně hostovaný model Ollama a ukazuje zpětnou vazbu AI lidskému hodnotiteli."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Správci a vývojáři Moodle, kteří už stránku provozují, vyučující, kt
 
 ## Poznámky a upozornění
 
-Open source pod GPL v3 nebo novější, ale zdarma neznamená zdarma na provoz: za API modelu někdo platí a kvalita známkování závisí na volbě modelu a návrhu promptu. Odpovědi volným textem opouštějí server Moodle, pokud se používá vzdálený poskytovatel, takže o tom, co lze odeslat, rozhoduje datová smlouva instituce; cesta se samostatně hostovanou Ollamou existuje pro stránky, které nemohou studentskou práci posílat ven. Repozitář neuvádí žádnou publikovanou studii přesnosti nebo shody, takže plugin by se neměl zavádět s předpokladem, že známkování LLM je rovnocenné lidskému — [[assessment-validity|validitu]] je třeba lokálně prokázat proti lidským známkám, než jakákoli známka získá váhu. Doprovodná chování jsou tvrdou závislostí: samotná instalace typu otázky ponechá otázky neznámkovatelné.
+[[open-source|Open source]] pod GPL v3 nebo novější, ale zdarma neznamená zdarma na provoz: za API modelu někdo platí a kvalita známkování závisí na volbě modelu a [[prompt-engineering|návrhu promptu]]. Odpovědi volným textem opouštějí server Moodle, pokud se používá vzdálený poskytovatel, takže o tom, co lze odeslat, rozhoduje datová smlouva instituce; cesta se samostatně hostovanou Ollamou existuje pro stránky, které nemohou studentskou práci posílat ven. Repozitář neuvádí žádnou publikovanou studii přesnosti nebo shody, takže plugin by se neměl zavádět s předpokladem, že [[llm|známkování LLM]] je rovnocenné lidskému — [[assessment-validity|validitu]] je třeba lokálně prokázat proti lidským známkám, než jakákoli známka získá váhu. Doprovodná chování jsou tvrdou závislostí: samotná instalace typu otázky ponechá otázky neznámkovatelné.

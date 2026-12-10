@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Co s ním můžete dělat
 
-Dovednosti organizují čtyři fáze. Analýza domény vytahuje jednotky a rozkládá cíle učení; konstrukce struktury staví vztah předpokladů a vyjmenovává možné stavy, okraje a učební cesty; aplikace pokrývá adaptivní hodnocení s BLIM nebo PoLIM, generování personalizovaných materiálů a plánování přednášek v pravý čas; údržba aktualizuje strukturu, když se kurikulum změní. Validační dovednost kontroluje matematické a vzdělávací vlastnosti, než se struktura použije. Projekt staví postup na teorii znalostních prostorů, KST založené na kompetencích, formální konceptové analýze a designu zaměřeném na důkazy, s bibliografií více než 60 odkazů.
+Dovednosti organizují čtyři fáze. Analýza domény vytahuje jednotky a rozkládá cíle učení; konstrukce struktury staví vztah předpokladů a vyjmenovává možné stavy, okraje a učební cesty; aplikace pokrývá adaptivní hodnocení s BLIM nebo PoLIM, generování personalizovaných materiálů a plánování přednášek v pravý čas; údržba aktualizuje strukturu, když se [[curriculum-design|kurikulum]] změní. Validační dovednost kontroluje matematické a vzdělávací vlastnosti, než se struktura použije. Projekt staví postup na teorii znalostních prostorů, KST založené na kompetencích, formální konceptové analýze a designu zaměřeném na důkazy, s bibliografií více než 60 odkazů.
 
 ## Pro koho je určena
 

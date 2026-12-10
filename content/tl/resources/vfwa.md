@@ -1,7 +1,7 @@
 ---
 title: "Pagsusuring Nakasulat na Nauuna ang Tinig (Voice-First Written Assessment)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang modelong pagtatasa na may dalawang yugto at isang gabay sa pagpapatupad: isang binantayang pagkuha ng pangangatwiran ng mag-aaral sa isang prompt na hindi pa niya nakita at walang marka, na sinusundan ng isang gradong nakasulat na pagsusumite na ginagawa sa bahay nang walang pagbabawal sa mga kasangkapan sa AI, na iniuugnay sa unang yugto sa pamamagitan ng isang paghuhusgang batay sa ebidensiya, na may kondisyonal na viva para sa mga kasong malabo ang ugnayang iyon."
 url: https://kellywebbdavies.com/vfwa/
@@ -41,7 +41,7 @@ Ang papel sa likod nito ay isang preprint sa OSF, na naka-link mula sa parehong 
 
 ## Para kanino ito
 
-Para sa mga pinuno ng programa at ng module sa mas mataas na edukasyon na gusto pa ring mabigyang-halaga ang mahabang pagsulat ngunit hindi na nagtitiwala sa huling sanaysay bilang ebidensiya ng pangangatwiran: law, health sciences, humanidades at anumang disiplina kung saan divergent ang gawain, hindi isang iisang tamang sagot. Ang mga tagadisenyo ng pagtatasa na naghahanap ng alternatibo sa [[ai-detection|detection]] ay makikita ang kasong isinasaad nang tahasan. Hindi ito angkop kung ang kinalabasan ng pagkatuto ay kahusayan sa nakasulat na English, pagganap sa retorika o kontrol sa genre, dahil kailangang tasahin ang mga iyon nang direkta at may katiyakan.
+Para sa mga pinuno ng programa at ng module sa [[higher-ed|mas mataas na edukasyon]] na gusto pa ring mabigyang-halaga ang mahabang pagsulat ngunit hindi na nagtitiwala sa huling sanaysay bilang ebidensiya ng pangangatwiran: law, health sciences, humanidades at anumang disiplina kung saan divergent ang gawain, hindi isang iisang tamang sagot. Ang mga tagadisenyo ng pagtatasa na naghahanap ng alternatibo sa [[ai-detection|detection]] ay makikita ang kasong isinasaad nang tahasan. Hindi ito angkop kung ang kinalabasan ng pagkatuto ay kahusayan sa nakasulat na English, pagganap sa retorika o kontrol sa genre, dahil kailangang tasahin ang mga iyon nang direkta at may katiyakan.
 
 ## Mga Tala at Paalala
 

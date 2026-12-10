@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
@@ -31,7 +31,7 @@ ai_assist:
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-**ES-LLMs Research Toolkit** is de officiële reproduceerbaarheidsrepository voor de [[intelligent-tutoring|intelligente tutoring]]-architectuur die in [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] wordt beschreven en die didactische beslissingen scheidt van de formulering van een antwoord. De code heeft een MIT-licentie en is georganiseerd als een onderzoekstoolkit, niet als een inzetbare tutor: hij bevat de regelgebaseerde orkestrator en gespecialiseerde agenten, een veiligheidsbenchmark met 24 scenario's, een Monte Carlo-simulator met vier synthetische studentarchetypen, een multi-LLM-jury met een rubric van zeven dimensies, en de menselijke evaluatiematerialen die in het artikel zijn gebruikt.
+**ES-LLMs Research Toolkit** is de officiële reproduceerbaarheidsrepository voor de [[intelligent-tutoring|intelligente tutoring]]-architectuur die in [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] wordt beschreven en die [[pedagogy|didactische]] beslissingen scheidt van de formulering van een antwoord. De code heeft een MIT-licentie en is georganiseerd als een onderzoekstoolkit, niet als een inzetbare tutor: hij bevat de regelgebaseerde orkestrator en gespecialiseerde agenten, een [[pedagogical-safety|veiligheidsbenchmark]] met 24 scenario's, een Monte Carlo-[[simulation|simulator]] met vier synthetische studentarchetypen, een multi-LLM-jury met een rubric van zeven dimensies, en de menselijke evaluatiematerialen die in het artikel zijn gebruikt.
 
 ## Wat u ermee kunt doen
 
@@ -39,7 +39,7 @@ De map `benchmark` bevat de veiligheidsset van 24 scenario's, inclusief gevallen
 
 ## Voor wie het is
 
-Onderzoekers die de vergelijkingen uit het artikel willen reproduceren of betwisten, en ontwikkelaars die een [[llm|LLM]]-tutor met veel beperkingen bouwen en een uitgewerkt voorbeeld willen van een deterministische orkestrator met één renderstap. Onderwijsontwikkelaars kunnen de regels en rubrics lezen om te zien hoe een controleerbaar [[agentic-ai|multi-agent]]-tutorbeleid eruitziet, maar de repository is geen cursusklaar programma.
+Onderzoekers die de vergelijkingen uit het artikel willen reproduceren of betwisten, en ontwikkelaars die een [[llm|LLM]]-tutor met veel beperkingen bouwen en een uitgewerkt voorbeeld willen van een deterministische orkestrator met één renderstap. Onderwijsontwikkelaars kunnen de regels en [[rubrics]] lezen om te zien hoe een controleerbaar [[agentic-ai|multi-agent]]-tutorbeleid eruitziet, maar de repository is geen cursusklaar programma.
 
 ## Opmerkingen en kanttekeningen
 

@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Một hệ thống tác giả mã nguồn mở từ Wharton Generative AI Labs, biến một cuộc phỏng vấn có cấu trúc với nhà giáo dục thành mô phỏng học tập thích ứng, chạy được, với các tác nhân mentor, luyện tập và phản hồi riêng."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
@@ -35,7 +37,7 @@ Primer là một [[open-source|hệ thống mã nguồn mở]] để xây dựng
 
 ## Bạn có thể làm gì với nó
 
-Cuộc phỏng vấn hỏi từng câu một: bài học, trình độ và kiến thức nền của sinh viên, những hiểu lầm phổ biến, cách tiếp cận của giảng viên, và cách đánh giá thành công. Nhà giáo dục có thể nói hoặc gõ, và có thể tải lên đề cương, giáo án hoặc [[rubrics|rubric]]. Kết quả trả về là một tài liệu thiết kế bao gồm mục tiêu, dòng chảy kịch bản, nhân vật, mức đặt cược và logic thích ứng, mà nhà giáo dục chỉnh sửa và phê duyệt như với một giáo án. Sau đó năm tác nhân xây dựng nó: Intake, Design, Casting Director, Image Generation và Experience Builder, agent cuối lắp ráp kết quả cho một sinh viên hoặc cả lớp.
+Cuộc phỏng vấn hỏi từng câu một: bài học, trình độ và [[prior-knowledge|kiến thức nền]] của sinh viên, những [[misconceptions|hiểu lầm phổ biến]], cách tiếp cận của giảng viên, và cách đánh giá thành công. Nhà giáo dục có thể nói hoặc gõ, và có thể tải lên đề cương, giáo án hoặc [[rubrics|rubric]]. Kết quả trả về là một tài liệu thiết kế bao gồm mục tiêu, dòng chảy kịch bản, nhân vật, mức đặt cược và logic thích ứng, mà nhà giáo dục chỉnh sửa và phê duyệt như với một giáo án. Sau đó năm tác nhân xây dựng nó: Intake, Design, Casting Director, Image Generation và Experience Builder, agent cuối lắp ráp kết quả cho một sinh viên hoặc cả lớp.
 
 Khi chạy, ba tác nhân đối diện với sinh viên. Một mentor kích hoạt kiến thức nền và làm lộ ra những hiểu lầm. Một tác nhân luyện tập đóng vai đối tác nhập vai hoặc một học viên trong teachback, nơi sinh viên giải thích một khái niệm và chỉnh sửa lời giải thích khi bị chất vấn. Một tác nhân phản hồi làm việc từ bản ghi, thảo luận những khoảnh khắc cụ thể và cách việc học tiếp tục vượt ra ngoài kịch bản. Mỗi tác nhân có một nhân vật trong thế giới và một lớp sư phạm theo dõi mục tiêu và thu thập bằng chứng, và nhà giáo dục nhận báo cáo cá nhân và tổng hợp.
 

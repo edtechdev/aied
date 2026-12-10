@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -31,7 +31,7 @@ ai_assist:
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-**ES-LLMs Research Toolkit**, pedagojik kararları bir yanıtın ifadesinden ayıran [[intelligent-tutoring|akıllı özel ders]] mimarisi için resmî yeniden üretilebilirlik deposudur; bu mimari [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]]'da betimlenmiştir. Kod MIT lisanslı ve dağıtılabilir bir öğreticiden çok bir araştırma araç seti olarak düzenlenmiş: kural tabanlı orkestratörü ve uzmanlaşmış ajanları, 24 senaryolu pedagojik güvenlik kıyaslamasını, dört sentetik öğrenci arketipli bir Monte Carlo simülatörünü, yedi boyutlu rubriğe sahip çoklu LLM hakemini ve makalede kullanılan insan değerlendirme materyallerini içeriyor.
+**ES-LLMs Research Toolkit**, [[pedagogy|pedagojik]] kararları bir yanıtın ifadesinden ayıran [[intelligent-tutoring|akıllı özel ders]] mimarisi için resmî yeniden üretilebilirlik deposudur; bu mimari [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]]'da betimlenmiştir. Kod MIT lisanslı ve dağıtılabilir bir öğreticiden çok bir araştırma araç seti olarak düzenlenmiş: kural tabanlı orkestratörü ve uzmanlaşmış ajanları, 24 senaryolu [[pedagogical-safety|pedagojik güvenlik]] kıyaslamasını, dört sentetik öğrenci arketipli bir Monte Carlo [[simulation|simülatörünü]], yedi boyutlu rubriğe sahip çoklu LLM hakemini ve makalede kullanılan insan değerlendirme materyallerini içeriyor.
 
 ## Bu kaynakla neler yapılabilir
 
@@ -39,7 +39,7 @@ ai_assist:
 
 ## Kimler için
 
-Makalenin karşılaştırmalarını yeniden üretmek ya da bunlara itiraz etmek isteyen araştırmacılar ve kısıt ağırlıklı bir [[llm|LLM]] öğretici kuran, tek bir işleme adımı olan deterministik bir orkestratörün işlenmiş örneğini isteyen geliştiriciler. Öğretim tasarımcıları kuralları ve rubrikleri okuyarak denetlenebilir bir [[agentic-ai|çok ajanlı]] özel ders politikasının neye benzediğini görebilir, ancak depo derse hazır bir uygulama değil.
+Makalenin karşılaştırmalarını yeniden üretmek ya da bunlara itiraz etmek isteyen araştırmacılar ve kısıt ağırlıklı bir [[llm|LLM]] öğretici kuran, tek bir işleme adımı olan deterministik bir orkestratörün işlenmiş örneğini isteyen geliştiriciler. Öğretim tasarımcıları kuralları ve [[rubrics|rubrikleri]] okuyarak denetlenebilir bir [[agentic-ai|çok ajanlı]] özel ders politikasının neye benzediğini görebilir, ancak depo derse hazır bir uygulama değil.
 
 ## Notlar ve uyarılar
 

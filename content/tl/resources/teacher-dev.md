@@ -1,14 +1,14 @@
 ---
 title: "teacher.dev"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang non-profit na studio na naglalathala ng isang libreng app para sa silid-aralan sa bawat araw ng pampublikong build streak, mula sa mga printable na tagagawa ng pigura hanggang sa quiet-time safari at isang local-first na hall pass."
 url: https://www.teacher.dev/
 source_code: https://github.com/teacherdotdev
 author: "teacher.dev"
 author_url: https://www.teacher.dev/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 license: "Apache-2.0 (the app source code)"
 last_verified: "2026-10-24"
@@ -30,7 +30,9 @@ connected_concepts: [edtech-platform, accessibility, game-based-learning, studen
 translation_of: "resources/teacher-dev"
 source_updated: "2026-10-24T10:44:33-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

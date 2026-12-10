@@ -1,10 +1,11 @@
 ---
 title: "Dovremmo usare i rilevatori di IA?"
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 connected_podcasts: [design-dont-detect]
+audience: [instructors, administrators, assessment professionals]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
@@ -36,7 +37,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

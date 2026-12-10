@@ -1,7 +1,7 @@
 ---
 title: "Panduan AI Mengikut Umur"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Panduan interaktif daripada Compass Collaborative di Harvard yang memasangkan sembilan jalur umur dari 0–2 hingga 26–40 dengan sepuluh domain perkembangan, dan pada setiap persilangan bertanya apa yang sedang berkembang, penyelidikan AI apa yang wujud, dan bagaimana AI mungkin membantu atau menghalang — secara jelas sebagai hipotesis dan bukan penemuan."
 url: https://compass.gse.harvard.edu/explore/
@@ -34,9 +34,9 @@ Kebanyakan panduan AI untuk pendidikan ditulis untuk satu peringkat umur atau sa
 
 ## Apa yang anda boleh lakukan dengannya
 
-Pilih satu peranan (penjaga, pendidik K-12 atau pengajian tinggi, pentadbir, pendidik tenaga kerja, pelajar, penyelidik atau penggubal dasar), kemudian satu domain perkembangan dan satu jalur umur, dan panduan ini mengembalikan satu entri. Domainnya merangkumi asas kognitif, pengetahuan dan kefahaman, serta penaakulan dan metakognisi, hingga bahasa dan literasi, numerasi, kreativiti, agensi dan motivasi, emosi, kefahaman sosial dan interaksi, hinggalah perhubungan. Jalur umurnya dari 0–2 hingga 26–40.
+Pilih satu peranan (penjaga, pendidik [[k-12|K-12]] atau pengajian tinggi, [[administrator|pentadbir]], pendidik tenaga kerja, pelajar, penyelidik atau penggubal dasar), kemudian satu domain perkembangan dan satu jalur umur, dan panduan ini mengembalikan satu entri. Domainnya merangkumi asas kognitif, pengetahuan dan kefahaman, serta penaakulan dan [[metacognition|metakognisi]], hingga bahasa dan literasi, numerasi, [[creativity|kreativiti]], agensi dan motivasi, emosi, kefahaman sosial dan interaksi, hinggalah perhubungan. Jalur umurnya dari 0–2 hingga 26–40.
 
-Setiap entri mempunyai bentuk yang sama: ringkasan pantas, satu set cadangan bernombor, proses perkembangan dan pencapaian yang telah ditetapkan oleh penyelidikan untuk umur itu, kemudian dua bahagian spekulatif tentang bagaimana AI mungkin menghalang dan bagaimana AI mungkin membantu, diikuti bacaan lanjut. Satu contoh kerja pada usia 15 hingga 17 untuk penaakulan dan metakognisi mencadangkan meminta remaja itu memberikan percubaan pertama dan tahap keyakinan yang dinyatakan sebelum AI dibenarkan, kemudian membiarkannya menggunakan maklum balas AI terhadap draf sendiri untuk mencari bukti yang hilang atau waran yang lemah. Entri boleh dimuat turun sebagai PDF.
+Setiap entri mempunyai bentuk yang sama: ringkasan pantas, satu set cadangan bernombor, proses perkembangan dan pencapaian yang telah ditetapkan oleh penyelidikan untuk umur itu, kemudian dua bahagian spekulatif tentang bagaimana AI mungkin menghalang dan bagaimana AI mungkin membantu, diikuti bacaan lanjut. Satu contoh kerja pada usia 15 hingga 17 untuk penaakulan dan metakognisi mencadangkan meminta remaja itu memberikan percubaan pertama dan tahap keyakinan yang dinyatakan sebelum AI dibenarkan, kemudian membiarkannya menggunakan [[ai-feedback-quality|maklum balas AI]] terhadap draf sendiri untuk mencari bukti yang hilang atau waran yang lemah. Entri boleh dimuat turun sebagai PDF.
 
 ## Untuk siapa
 
@@ -44,7 +44,7 @@ Pendidik [[early-childhood-elementary-ai-education|pendidikan awal kanak-kanak]]
 
 ## Nota dan kaveat
 
-Panduan ini jelas tentang statusnya sendiri. Penulisnya menyebut entri itu sebagai hipotesis yang dibina melalui penaakulan abduktif daripada sains perkembangan yang mapan serta penyelidikan AI awal yang sering berskala kecil. Ia bukan panduan muktamad, kerana bukti sistematik tentang cara AI membentuk minda yang sedang berkembang mungkin mengambil masa sedekad. Alat ini memodelkan pertimbangan yang berhati-hati dan bukan melaporkan kesan.
+Panduan ini jelas tentang statusnya sendiri. Penulisnya menyebut entri itu sebagai hipotesis yang dibina melalui penaakulan abduktif daripada [[developmental-psychology|sains perkembangan]] yang mapan serta penyelidikan AI awal yang sering berskala kecil. Ia bukan panduan muktamad, kerana bukti sistematik tentang cara AI membentuk minda yang sedang berkembang mungkin mengambil masa sedekad. Alat ini memodelkan pertimbangan yang berhati-hati dan bukan melaporkan kesan.
 
 Dua had lain penting untuk pengajaran. Cadangannya ialah prompt reka bentuk, bukan intervensi yang telah diuji; tiada apa-apa di laman itu melaporkan sesuatu hasil. Dan struktur jalur umur mengenakan grid kasar ke atas perkembangan yang berbeza-beza dalam jalur, merentas budaya dan merentas konteks, yang diakui oleh panduan itu sendiri.
 

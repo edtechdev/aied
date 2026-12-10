@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Un'applicazione web per costruire compiti di IA passo dopo passo, in cui il docente imposta il ruolo del modello e i vincoli sull'uso da parte degli studenti, e l'identità dello studente resta fuori dal contesto del modello."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,25 +26,27 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-Un generatore di compiti con IA integrata, creato da Joseph Slade alla Oregon State University e gestito da AI Education Labs, Inc. La premessa è che l'alternativa a un chatbot senza regole non è il divieto ma la struttura: il docente definisce i passaggi attraverso cui lo studente si muove, decide quale ruolo svolge il modello in ogni passaggio e stabilisce quanto lo studente può appoggiarsi a esso. Il compito viene poi pubblicato come link per partecipare anziché distribuito come documento di prompt.
+Un generatore di compiti con IA integrata, creato da Joseph Slade alla Oregon State University e gestito da AI Education Labs, Inc. La premessa è che l'alternativa a un [[conversational-ai|chatbot]] senza regole non è il divieto ma la struttura: il docente definisce i passaggi attraverso cui lo studente si muove, decide quale ruolo svolge il modello in ogni passaggio e stabilisce quanto lo studente può appoggiarsi a esso. Il compito viene poi pubblicato come link per partecipare anziché distribuito come documento di prompt.
 
 ## Che cosa puoi farci
 
-- **Imposta il ruolo del modello per ogni compito.** Il generatore offre preset di tutor, interrogatore socratico, fornitore di feedback e assistente di ricerca, più un prompt personalizzato, così l'assistente si comporta come il compito richiede.
+- **Imposta il ruolo del modello per ogni compito.** Il generatore offre preset di tutor, [[socratic-method|interrogatore socratico]], fornitore di feedback e assistente di ricerca, più un prompt personalizzato, così l'assistente si comporta come il compito richiede.
 - **Metti vincoli tra i passaggi.** Un passaggio può richiedere allo studente di spiegare il proprio ragionamento prima di avanzare, e l'aiuto dell'IA può essere limitato per passaggio — l'interfaccia mostra un conteggio residuo anziché un accesso illimitato.
 - **Scegli la superficie di lavoro.** Gli studenti scrivono su una pagina documento con commenti a margine, con layout di chat e notebook disponibili dove si adattano al compito meglio di una pagina.
 - **Pubblica e osserva il ragionamento, non solo l'output.** Un link per partecipare iscrive gli studenti, i progressi si salvano man mano, e il docente può leggere la trascrizione di ogni studente ed esportarla come CSV o Markdown.
 - **Bozza con l'IA, poi affina.** La configurazione può partire da poche domande, da un compito esistente caricato o da uno precedente, con un assistente lato docente che compila una prima bozza.
 
-Gli esempi pubblicati suggeriscono la gamma prevista: un compito di fisica su prove e testimonianze, un esercizio di biologia che diagnostica l'errore di ragionamento nella spiegazione di uno stagista IA, e un compito di psicologia che verifica se una notizia descrive il disegno di uno studio.
+Gli esempi pubblicati suggeriscono la gamma prevista: un compito di fisica su prove e testimonianze, un esercizio di [[biology-education|biologia]] che diagnostica l'errore di ragionamento nella spiegazione di uno stagista IA, e un compito di psicologia che verifica se una notizia descrive il disegno di uno studio.
 
 ## A chi si rivolge
 
-Docenti nell'istruzione superiore che vogliono che la [[learning-design|progettazione didattica]] si faccia carico della politica sull'IA — cioè, che preferiscono vincolare come un modello può essere usato dentro un compito anziché sorvegliare se è stato usato. I vincoli e le impostazioni di ruolo sono un'espressione in fase di progettazione dei [[guardrails|guardrail]], e l'app è pensata per il lavoro di corso anziché per un'adozione istituzionale di chat.
+Docenti nell'[[higher-ed|istruzione superiore]] che vogliono che la [[learning-design|progettazione didattica]] si faccia carico della [[educational-policy-ai|politica sull'IA]] — cioè, che preferiscono vincolare come un modello può essere usato dentro un compito anziché sorvegliare se è stato usato. I vincoli e le impostazioni di ruolo sono un'espressione in fase di progettazione dei [[guardrails|guardrail]], e l'app è pensata per il lavoro di corso anziché per un'adozione istituzionale di chat.
 
 ## Note e avvertenze
 

@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:40:29-05:00"
-updated: "2026-11-29T11:40:29-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "4B، 9B اور 27B کے کھلے K–12 بنیادی ماڈل، جو ہدایات کے آمیزے، ڈیٹا پائپ لائن، فائن ٹیوننگ کی ترتیب اور ایک تشخیصی ٹول کٹ کے ساتھ جاری کیے گئے ہیں۔"
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## نوٹس اور احتیاطیں
 
-کوڈ Apache-2.0 ہے؛ ویٹس اور ہر فریقِ ثالث ڈیٹاسیٹ و بینچ مارک اپنے اپنے لائسنس رکھتے ہیں، سو تجارتی تعیناتی کو اپنا الگ جائزہ درکار ہوگا۔ FP8 کا چھوٹا ڈاؤن لوڈ کم سرونگ میموری کی ضمانت نہیں — Transformers لوڈ کے وقت بلاک وار FP8 ویٹس کو ڈی کمپریس کر سکتا ہے، اسی لیے ریپوزٹری اُس فارمیٹ کے لیے vLLM کی طرف اشارہ کرتی ہے، اور ویژن ٹاور غیر کوانٹائزڈ رہتا ہے۔ مصنفین کہتے ہیں کہ [[benchmark|بینچ مارک]] اسکور کلاس روم میں سیکھنے کے حصول ثابت نہیں کرتے، اور نتیجہ خیز استعمال سے پہلے آؤٹ پٹ کا ماہرِ تعلیم جائزہ ضروری ہے۔ اُن کے اپنے نتائج ناہموار ہیں: ایک ملکیتی ماڈل اب بھی سکافولڈ جیت کی شرح میں آگے ہے، اور علمی حالت کی تشخیص تقریباً 54% سے آگے نہیں جاتی۔
+کوڈ Apache-2.0 ہے؛ ویٹس اور ہر فریقِ ثالث ڈیٹاسیٹ و بینچ مارک اپنے اپنے لائسنس رکھتے ہیں، سو تجارتی تعیناتی کو اپنا الگ جائزہ درکار ہوگا۔ FP8 کا چھوٹا ڈاؤن لوڈ کم سرونگ میموری کی ضمانت نہیں — Transformers لوڈ کے وقت بلاک وار FP8 ویٹس کو ڈی کمپریس کر سکتا ہے، اسی لیے ریپوزٹری اُس فارمیٹ کے لیے vLLM کی طرف اشارہ کرتی ہے، اور ویژن ٹاور غیر کوانٹائزڈ رہتا ہے۔ مصنفین کہتے ہیں کہ [[benchmark|بینچ مارک]] اسکور کلاس روم میں [[learning-gains|سیکھنے کے حصول]] ثابت نہیں کرتے، اور نتیجہ خیز استعمال سے پہلے آؤٹ پٹ کا ماہرِ تعلیم جائزہ ضروری ہے۔ اُن کے اپنے نتائج ناہموار ہیں: ایک ملکیتی ماڈل اب بھی سکافولڈ جیت کی شرح میں آگے ہے، اور علمی حالت کی تشخیص تقریباً 54% سے آگے نہیں جاتی۔

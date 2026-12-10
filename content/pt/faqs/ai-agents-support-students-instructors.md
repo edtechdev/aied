@@ -1,10 +1,11 @@
 ---
 title: "Como os agentes de IA podem apoiar estudantes e professores?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
+audience: [instructors, learners, administrators]
 weight: 66
 foundations: [agentic-ai, ai-literacy, cognitive-offloading]
 technology: [human-in-the-loop-ai, intelligent-tutoring, pedagogical-agent]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

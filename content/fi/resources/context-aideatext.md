@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T19:52:00-05:00"
-updated: "2026-11-16T19:19:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ilmainen selainpohjainen ohjaaja, joka lukee kuvan vihkosta, PDF:n tai tekstin ja käy sitten opiskelijan kanssa sen läpi sokraattisesti englanniksi tai espanjaksi piirtäen samalla reaaliaikaista kuvaajaa ideoista, joita opiskelija yhdistää puhuessaan."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
@@ -39,11 +41,11 @@ conText on puhtain pieni osoitus suunnasta, josta [[intelligent-tutoring|tekoäl
 
 Silmukka on tarkoituksella lyhyt. Aineisto menee sisään (enintään 10 MB, kahdeksan PDF-sivua tai 15,000 merkkiä tekstiä), ohjaaja lukee sen takaisin, ja keskustelu käydään äänellä – sivusto sanoo, ettei ohjaaja arvostele eikä kirjoita opiskelijan puolesta. Kuvaaja on artefakti, joka tekee istunnosta jälkikäteen arvokkaan: se näyttää, mitkä ideat opiskelija todella asetti suhteeseen ja mitkä jäivät irralleen, mikä on paljon täsmällisempi asia tarkastella kuin chat-keskustelun litterointi. Istunnon voi viedä kuvaajan XML-tiedostona ja ladata uudelleen toisena päivänä jatkaakseen, ja poistopainike pyyhkii sen heti; muuten palvelin pudottaa sen tunnin kuluttua.
 
-Yhdistelmä – ohjaaja, joka pidättää vastauksen, ja visuaalinen tallenne päättelystä – osuu suoraan siihen, mitä [[scaffolding|tuettu ohjaus]] ja [[metacognition|metakognitiivinen]] reflektio yrittävät saavuttaa, ja antaa opettajalle jotain konkreettista kysyttävää valmiin esseen tai oikean luvun sijaan. Sivuston oma kehystys on, että oikea tulos ei enää todista ymmärrystä, kun generatiivinen tekoäly pystyy tuottamaan sen, joten prosessin on oltava näkyvä.
+Yhdistelmä – ohjaaja, joka pidättää vastauksen, ja visuaalinen tallenne päättelystä – osuu suoraan siihen, mitä [[scaffolding|tuettu ohjaus]] ja [[metacognition|metakognitiivinen]] reflektio yrittävät saavuttaa, ja antaa [[teacher-role|opettajalle]] jotain konkreettista kysyttävää valmiin esseen tai oikean luvun sijaan. Sivuston oma kehystys on, että oikea tulos ei enää todista ymmärrystä, kun [[generative-ai|generatiivinen tekoäly]] pystyy tuottamaan sen, joten prosessin on oltava näkyvä.
 
 ## Kenelle se on tarkoitettu
 
-Opiskelijoille, jotka työstävät lukemista tai tehtäväpakettia ja haluavat tulla kysytyiksi sen sijaan, että heidän puolestaan vastataan; opettajille, jotka haluavat matalan panoksen tarkistuksen siitä, osaako opiskelija yhdistää ideoita; ja opetuksen kehittäjille, jotka etsivät konkreettista esimerkkiä prosessinäytöstä. Opettajilla on opetussuunnitelmaan sovitettu opas englanniksi, espanjaksi, portugaliksi ja ranskaksi; työkalu itsessään toimii englanniksi ja espanjaksi, ja esittelyvideo on espanjaksi.
+Opiskelijoille, jotka työstävät lukemista tai tehtäväpakettia ja haluavat tulla kysytyiksi sen sijaan, että heidän puolestaan vastataan; opettajille, jotka haluavat matalan panoksen tarkistuksen siitä, osaako opiskelija yhdistää ideoita; ja opetuksen kehittäjille, jotka etsivät konkreettista esimerkkiä prosessinäytöstä. Opettajilla on [[curriculum-design|opetussuunnitelmaan]] sovitettu opas englanniksi, espanjaksi, portugaliksi ja ranskaksi; työkalu itsessään toimii englanniksi ja espanjaksi, ja esittelyvideo on espanjaksi.
 
 ## Huomioita ja varauksia
 

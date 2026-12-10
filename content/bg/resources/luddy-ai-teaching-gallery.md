@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Какво можете да правите с нея
 
-Най-силният елемент за дизайн на курсове е **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) — AI консултант, който одитира един курс за около 45 минути. Той сортира всеки оценяван елемент в *Bedrock*, работа, която студентите трябва да притежават без помощ, и *Signature*, работа, в която AI е сътрудник, после оценява всеки по риск от заместване с AI. Той подлага големите проекти на стрес тест срещу мързелив AI и срещу умен студент и завършва със Strategic Audit Report с готови за поставяне формулировки за статуса на AI при всяка задача. Страницата посочва, че човек одобрява всяка оценка, че не се използва AI детектор и че инструментът работи в рамките на правилата за данни на IU.
+Най-силният елемент за [[learning-design|дизайн на курсове]] е **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) — AI консултант, който одитира един курс за около 45 минути. Той сортира всеки оценяван елемент в *Bedrock*, работа, която студентите трябва да притежават без помощ, и *Signature*, работа, в която AI е сътрудник, после оценява всеки по риск от заместване с AI. Той подлага големите проекти на стрес тест срещу мързелив AI и срещу умен студент и завършва със Strategic Audit Report с готови за поставяне формулировки за статуса на AI при всяка задача. Страницата посочва, че човек одобрява всяка оценка, че не се използва AI детектор и че инструментът работи в рамките на правилата за данни на IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) е насрещният, обърнат към студентите близнак: структуриран одит на един AI отговор, в който учещият първо заявява собствения си отговор, изгражда обмислен [[prompt-engineering|промпт]], отбелязва какво изходът уцелва и какво бърка, оценява го и го преработва. Той експортира „AI Use Note“, който записва какво учещият е приел и отхвърлил, което го прави запис на [[process-oriented-assessment|процес]], а не оценка, и конкретен път към [[ai-literacy|AI грамотност]].
 

@@ -1,9 +1,10 @@
 ---
 title: "Какие измерения и методы исследования может использовать преподаватель для оценки ИИ-интервенций?"
 created: "2026-10-13T21:30:00-04:00"
-updated: "2026-11-15T15:52:51-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 Вы провели пилот в двух группах, собрали опрос по итогам модуля, и через три недели заседание кафедры, где кто-то спросит, сработало ли это. Или рецензент спросил, что было вашим условием сравнения, а другая группа делала что-то другое. Так или иначе: что здесь считалось бы доказательством?

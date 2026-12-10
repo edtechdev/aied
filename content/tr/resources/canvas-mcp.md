@@ -30,15 +30,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-**Canvas MCP**, Vishal Sachdev'in açık kaynaklı bir Model Context Protocol sunucusudur ve bir YZ istemcisini bir Canvas LMS örneğine bağlar: ajan bir öğrencinin yaklaşan işlerini listeleyebilir, bir dersin ödevlerini ve teslimlerini okuyabilir, bir sınıfa mesaj gönderebilir ya da bir dersi erişilebilirlik açısından denetleyebilir; hepsi de doğaçlama ekran kazıma yerine sunucunun sunduğu araçlar üzerinden.
+**Canvas MCP**, Vishal Sachdev'in [[open-source|açık kaynaklı]] bir Model Context Protocol sunucusudur ve bir YZ istemcisini bir Canvas LMS örneğine bağlar: ajan bir öğrencinin yaklaşan işlerini listeleyebilir, bir dersin ödevlerini ve teslimlerini okuyabilir, bir sınıfa mesaj gönderebilir ya da bir dersi erişilebilirlik açısından denetleyebilir; hepsi de doğaçlama ekran kazıma yerine sunucunun sunduğu araçlar üzerinden.
 
 ## Bu kaynakla neler yapılabilir
 
-Sunucu üç araç ailesiyle gelir. Öğrenci araçları Canvas'ın kendi `self` uç noktalarına karşı "bu hafta ne teslim edilecek", "her şeyi teslim ettim mi", "kaç sınav denemem kaldı" sorularını yanıtlar. Eğitimci araçları ödevleri listeler ve oluşturur, teslimleri okur, toplu notlandırma yapar, konuşmalar gönderir ve ödev analitiği çeker. Öğretim tasarımcısı araçları ders kalitesi kontrollerini ve WCAG erişilebilirlik taramalarını kapsar. Toplamda 128'e kadar araç kullanılabilir; ancak varsayılan profil daha azını kaydeder ve özellik kapılı araçlar sayıyı artırır. Araçların üzerine sekiz ajan becerisi çok adımlı tarifler paketler — haftalık bir plan, sabah ders sağlığı kontrolü, toplu notlandırma karar ağacı, bir akran değerlendirmesi hattı, dönem öncesi ders denetimi — ve `skills.sh` üzerinden 40'ın üzerinde ajana kurulabilir.
+Sunucu üç araç ailesiyle gelir. Öğrenci araçları Canvas'ın kendi `self` uç noktalarına karşı "bu hafta ne teslim edilecek", "her şeyi teslim ettim mi", "kaç sınav denemem kaldı" sorularını yanıtlar. Eğitimci araçları ödevleri listeler ve oluşturur, teslimleri okur, toplu notlandırma yapar, konuşmalar gönderir ve [[learning-analytics|ödev analitiği]] çeker. Öğretim tasarımcısı araçları ders kalitesi kontrollerini ve WCAG erişilebilirlik taramalarını kapsar. Toplamda 128'e kadar araç kullanılabilir; ancak varsayılan profil daha azını kaydeder ve özellik kapılı araçlar sayıyı artırır. Araçların üzerine sekiz ajan becerisi çok adımlı tarifler paketler — haftalık bir plan, sabah ders sağlığı kontrolü, toplu notlandırma karar ağacı, bir akran değerlendirmesi hattı, dönem öncesi ders denetimi — ve `skills.sh` üzerinden 40'ın üzerinde ajana kurulabilir.
 
 ## Kimler için
 
-Bir dersin çevresindeki rutin okuma ve mesajlaşmayı bir ajanın üstlenmesini isteyen öğretim elemanları ve LMS'e bağlı bir ajanın gerçekte nelere erişebildiğini değerlendiren [[institutional-ai-infrastructure|kurumsal ekipler]]. Öğretim tasarımcıları burada otomatik bir ders incelemesine en yakın şeyi bulur. Proje, genel bir sohbet robotu değil, tek bir kurumun LMS'i düzeyinde [[agentic-ai|ajan tabanlı araçlaştırmanın]] işlenmiş bir örneğidir.
+Bir dersin çevresindeki rutin okuma ve mesajlaşmayı bir ajanın üstlenmesini isteyen öğretim elemanları ve LMS'e bağlı bir ajanın gerçekte nelere erişebildiğini değerlendiren [[institutional-ai-infrastructure|kurumsal ekipler]]. Öğretim tasarımcıları burada otomatik bir ders incelemesine en yakın şeyi bulur. Proje, genel bir [[conversational-ai|sohbet robotu]] değil, tek bir kurumun LMS'i düzeyinde [[agentic-ai|ajan tabanlı araçlaştırmanın]] işlenmiş bir örneğidir.
 
 ## Notlar ve uyarılar
 

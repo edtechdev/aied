@@ -1,7 +1,7 @@
 ---
 title: "Playlab"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang nonprofit na creator platform kung saan bumubuo, nagbabahagi at nagsusuri ang mga edukador ng sarili nilang AI app, nakaangkla sa kanilang kurikulum, tumatakbo sa modelong pinili nila, na may nakapaloob na visibility para sa guro."
 url: https://www.playlab.ai/
@@ -10,7 +10,7 @@ author_url: https://www.playlab.ai/about
 foundations: [ai-literacy, learning-design, teacher-ai-competency]
 technology: [generative-ai, llm, rag]
 ethics: [privacy, guardrails]
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [free with account]
 last_verified: "2026-09-20"
 level: [k 12, higher ed]
@@ -27,7 +27,9 @@ ai_assist:
 translation_of: "resources/playlab"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

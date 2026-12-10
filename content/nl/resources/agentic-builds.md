@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Wat u ermee kunt doen
 
-Zes onderwijspaden ordenen de verzameling. Losstaande leerapps zijn één gerichte activiteit die een student opent, doorwerkt en exporteert — *Pause Before You Prompt* vraagt om kritische bronnen en de vragen die ertoe doen vóór AI-gebruik, en *Sentence Sound Lab* maakt zinslengte hoorbaar. Gegamificeerde apps en simulaties lopen van *Career Futures*, een beslissingsspel over blootstelling aan AI en arbeid, gevoed met live data, tot *The AI Midway*, een kermis van de geïmproviseerde en tegenstrijdige reacties van het hoger onderwijs op AI. Bouwsels op onderzoek en externe data putten uit API's en archieven: *The Complaint Atlas* leest CFPB-verhalen over klachten rond studieleningen door het Jev-model van TypeSafe AI, en *Body of Evidence* vraagt 'hoe weet u dat?' langs negen lichaamssystemen. [[desirable-difficulties|Wenselijke moeilijkheden]] bundelt bouwsels die studenten bewust vertragen — *Omelas: The Classroom Walk*, *The Focus Classroom*, een velduitgave van Hemingways *Big Two-Hearted River*. Gereedschap voor docenten en cursusontwerp omvat een bouwer voor opdrachtrichtlijnen die kant-en-klare HTML voor Blackboard oplevert. De [galerij](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) voegt zoeken, labels als 'dicht bij mijn idee' en een formulier voor bouwaanvragen toe, zodat de verzameling ook dienstdoet als ontwerpintake.
+Zes onderwijspaden ordenen de verzameling. Losstaande leerapps zijn één gerichte activiteit die een student opent, doorwerkt en exporteert — *Pause Before You Prompt* vraagt om kritische bronnen en de vragen die ertoe doen vóór AI-gebruik, en *Sentence Sound Lab* maakt zinslengte hoorbaar. Gegamificeerde apps en [[simulation|simulaties]] lopen van *Career Futures*, een beslissingsspel over blootstelling aan AI en arbeid, gevoed met live data, tot *The AI Midway*, een kermis van de geïmproviseerde en tegenstrijdige reacties van het [[higher-ed|hoger onderwijs]] op AI. Bouwsels op onderzoek en externe data putten uit API's en archieven: *The Complaint Atlas* leest CFPB-verhalen over klachten rond studieleningen door het Jev-model van TypeSafe AI, en *Body of Evidence* vraagt 'hoe weet u dat?' langs negen lichaamssystemen. [[desirable-difficulties|Wenselijke moeilijkheden]] bundelt bouwsels die studenten bewust vertragen — *Omelas: The Classroom Walk*, *The Focus Classroom*, een velduitgave van Hemingways *Big Two-Hearted River*. Gereedschap voor docenten en cursusontwerp omvat een bouwer voor opdrachtrichtlijnen die kant-en-klare HTML voor Blackboard oplevert. De [galerij](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) voegt zoeken, labels als 'dicht bij mijn idee' en een formulier voor bouwaanvragen toe, zodat de verzameling ook dienstdoet als ontwerpintake.
 
 ## Voor wie het is
 

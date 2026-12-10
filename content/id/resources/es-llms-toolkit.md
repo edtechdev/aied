@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -31,7 +31,7 @@ ai_assist:
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-**ES-LLMs Research Toolkit** adalah repositori reproduksibilitas resmi untuk arsitektur [[intelligent-tutoring|tutoring cerdas]] yang dijelaskan dalam [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], yang memisahkan keputusan pedagogis dari perumusan balasan. Kodenya berlisensi MIT dan diorganisasi sebagai perangkat penelitian, bukan tutor yang siap dipakai: ia memuat orkestrator berbasis aturan dan agen khusus, benchmark keselamatan pedagogis berisi 24 skenario, simulator Monte Carlo dengan empat arketipe mahasiswa sintetis, juri multi-LLM dengan rubrik tujuh dimensi, dan materi evaluasi manusia yang dipakai dalam makalah.
+**ES-LLMs Research Toolkit** adalah repositori reproduksibilitas resmi untuk arsitektur [[intelligent-tutoring|tutoring cerdas]] yang dijelaskan dalam [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], yang memisahkan keputusan [[pedagogy|pedagogis]] dari perumusan balasan. Kodenya berlisensi MIT dan diorganisasi sebagai perangkat penelitian, bukan tutor yang siap dipakai: ia memuat orkestrator berbasis aturan dan agen khusus, benchmark [[pedagogical-safety|keselamatan pedagogis]] berisi 24 skenario, [[simulation|simulator]] Monte Carlo dengan empat arketipe mahasiswa sintetis, juri multi-LLM dengan rubrik tujuh dimensi, dan materi evaluasi manusia yang dipakai dalam makalah.
 
 ## Apa yang dapat Anda lakukan dengannya
 
@@ -39,7 +39,7 @@ Folder `benchmark` memuat himpunan keselamatan 24 skenario, termasuk kasus penya
 
 ## Untuk siapa
 
-Peneliti yang ingin mereproduksi atau membantah perbandingan dalam makalah, dan pengembang yang membangun tutor [[llm|LLM]] penuh batasan yang ingin contoh kerja orkestrator deterministik dengan satu langkah perumusan. Perancang pembelajaran dapat membaca aturan dan rubrik untuk melihat seperti apa kebijakan tutoring [[agentic-ai|multi-agen]] yang dapat diaudit, tetapi repositori ini bukan aplikasi siap pakai untuk mata kuliah.
+Peneliti yang ingin mereproduksi atau membantah perbandingan dalam makalah, dan pengembang yang membangun tutor [[llm|LLM]] penuh batasan yang ingin contoh kerja orkestrator deterministik dengan satu langkah perumusan. Perancang pembelajaran dapat membaca aturan dan [[rubrics|rubrik]] untuk melihat seperti apa kebijakan tutoring [[agentic-ai|multi-agen]] yang dapat diaudit, tetapi repositori ini bukan aplikasi siap pakai untuk mata kuliah.
 
 ## Catatan dan peringatan
 

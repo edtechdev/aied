@@ -7,7 +7,7 @@ url: https://www.teacher.dev/
 source_code: https://github.com/teacherdotdev
 author: "teacher.dev"
 author_url: https://www.teacher.dev/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 license: "Apache-2.0 (the app source code)"
 last_verified: "2026-10-24"
@@ -19,7 +19,7 @@ level: [k 12]
 discipline: [math education, science education, chemistry education, physics education, stem education, english education]
 confidence: high
 connected_resources: [fpds-apps-and-resources]
-updated: "2026-10-31T11:14:02-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/teacher-dev
 source_updated: "2026-10-24T10:44:33-04:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -30,7 +30,9 @@ ai_assist:
     date: "2026-10-31"
     agent: hermes-agent
 connected_concepts: [edtech-platform, accessibility, game-based-learning, student-engagement, special-education, student-ai-interaction, math-education, science-education, physics-education, chemistry-education, stem-education, english-education]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 

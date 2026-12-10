@@ -1,7 +1,7 @@
 ---
 title: "LearnHarness"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "یک برنامهٔ میزکار رایگان و متن‌باز (AGPL-3.0) که در آن عامل‌های AI می‌سنجند یادگیرنده چه چیزی را پیش‌تر می‌فهمد، نقشهٔ وابستگی تا هدف را می‌کشند، هر بار یک گام استدلال را آموزش می‌دهند و تمرین را منطبق می‌کنند — با گراف دانشی پایدار از گزاره‌ها و زنجیره‌های استدلال که نشست‌های بعدی آن را می‌خوانند به‌جای شروع از صفر."
 url: https://learnharness.ai
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffol
 translation_of: "resources/learnharness"
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
+
 ---
+
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 

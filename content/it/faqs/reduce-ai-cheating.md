@@ -5,6 +5,7 @@ weight: 88
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
+audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
 assessment: [assessment]
@@ -26,11 +27,13 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-29T11:40:29-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: faqs/reduce-ai-cheating
 source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

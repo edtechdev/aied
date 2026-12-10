@@ -5,7 +5,7 @@ type: resource
 summary: "Un'alternativa gratuita e basata sul processo al rilevamento dell'IA: registra come un testo è stato prodotto e lo trasforma in un report per una conversazione sull'apprendimento anziché in un verdetto."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -29,7 +29,9 @@ translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

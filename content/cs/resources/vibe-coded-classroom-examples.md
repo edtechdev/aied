@@ -6,7 +6,7 @@ summary: "Galerie José Antonia Bowena s něco přes třicet výukovými simulac
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-**Vibe-Coded Classroom Examples** je galerie José Antonia Bowena s něco přes třicet výukovými simulacemi, hrami a vizualizacemi, které učitelé postavili promptováním modelu AI, členěná po oborech, a každá otevírá běžící nástroj, nikoli snímek obrazovky. Sídlí na webu Teaching with AI, který doprovází knihu Bowena a C. Edwarda Watsona, a je to nejkonkrétnější odpověď, kterou tento korpus našel na otázku, co [[vibe-coding|vibe coding]] ve výuce vytváří.
+**Vibe-Coded Classroom Examples** je galerie José Antonia Bowena s něco přes třicet výukovými [[simulation|simulacemi]], hrami a [[visualization|vizualizacemi]], které učitelé postavili [[prompt-engineering|promptováním]] modelu AI, členěná po oborech, a každá otevírá běžící nástroj, nikoli snímek obrazovky. Sídlí na webu Teaching with AI, který doprovází knihu Bowena a C. Edwarda Watsona, a je to nejkonkrétnější odpověď, kterou tento korpus našel na otázku, co [[vibe-coding|vibe coding]] ve výuce vytváří.
 
 ## Co s ním můžete dělat
 
-Projděte šest skupin: přírodní vědy a inženýrství, zdraví a medicína, sociální a behaviorální vědy, byznys, ekonomie a právo, umění a humanitní vědy, a AI a informační gramotnost. Každý záznam uvádí svého autora a model, který ho postavil, a právě rozsah je pointa — od cvičení na chiralitu s ibuprofenem a simulace mitochondriálního elektronového transportu po směnu v nemocnici, kde se pacient zhoršuje, zasedání Federálního rezervního systému z roku 1979 a Amesovu místnost, jejíž geometrie se počítá naživo.
+Projděte šest skupin: přírodní vědy a inženýrství, zdraví a medicína, sociální a behaviorální vědy, byznys, ekonomie a právo, umění a humanitní vědy, a AI a [[information-and-media-literacy|informační gramotnost]]. Každý záznam uvádí svého autora a model, který ho postavil, a právě rozsah je pointa — od cvičení na chiralitu s ibuprofenem a simulace mitochondriálního elektronového transportu po směnu v nemocnici, kde se pacient zhoršuje, zasedání Federálního rezervního systému z roku 1979 a Amesovu místnost, jejíž geometrie se počítá naživo.
 
 Druhá polovina je postup stavby. Bowenův první prompt žádá pět nápadů, každý s učebním cílem, akcí, kterou student opakuje, a tím, jak nástroj pozná, zda to student udělal správně; druhý prompt staví vybraný nápad a vyžaduje tabulku cíl–obrazovka, ověřený seznam zdrojů, jednu misi s odstupňovanými úrovněmi, zpětnou vazbu vysvětlující každou špatnou odpověď, tlačítko „ukaž mi“, označení toho, co je skutečné a co zjednodušené, a jediný HTML soubor, který lze nasadit na GitHub Pages. Následuje kontrolní seznam před sdílením: zahrajte si to, schválně odpovězte špatně, zkontrolujte každé číslo, vyzkoušejte to na telefonu i na projektoru. Sekce o výzkumu pak dokumentuje větší agentní databázové projekty.
 

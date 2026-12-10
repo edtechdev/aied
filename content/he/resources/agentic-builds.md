@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## מה אפשר לעשות איתו
 
-שישה מסלולים מארגנים את האוסף. אפליקציות למידה עצמאיות הן פעילות ממוקדת אחת שהסטודנט/ית פותח/ת, עובד/ת דרכה ומייצא/ת — *Pause Before You Prompt* מבקשת מקורות ביקורתיים ואת השאלות שחשובות לפני שימוש בבינה מלאכותית, ו-*Sentence Sound Lab* הופכת את אורך המשפט לניתן לשמיעה. אפליקציות משחוק וסימולציות נעות מ-*Career Futures*, משחק החלטות על חשיפת בינה מלאכותית ועולם העבודה שניזון מנתונים חיים, אל *The AI Midway*, קרנבל של התגובות המאולתרות והסותרות של ההשכלה הגבוהה לבינה מלאכותית. בניות של מחקר ונתונים חיצוניים שולפות מ-APIs ומארכיונים: *The Complaint Atlas* קוראת תיאורי תלונות על הלוואות סטודנטים של CFPB דרך מודל Jev של TypeSafe AI, ו-*Body of Evidence* שואלת "איך אתם יודעים את זה?" על פני תשע מערכות גוף. [[desirable-difficulties|קשיים רצויים]] מאגד בניות שמאטות את הסטודנטים בכוונה — *Omelas: The Classroom Walk*, *The Focus Classroom*, ומהדורת שדה של *Big Two-Hearted River* של המינגוויי. כלי פיתוח סגל ועיצוב קורסים כוללים בונה הנחיות למטלה שמפיק HTML מוכן ל-Blackboard. [הגלריה](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) מוסיפה חיפוש, תגיות "קרוב לרעיון שלי" וטופס בקשת בנייה, כך שהאוסף משמש גם כקלט לעיצוב.
+שישה מסלולים מארגנים את האוסף. אפליקציות למידה עצמאיות הן פעילות ממוקדת אחת שהסטודנט/ית פותח/ת, עובד/ת דרכה ומייצא/ת — *Pause Before You Prompt* מבקשת מקורות ביקורתיים ואת השאלות שחשובות לפני שימוש בבינה מלאכותית, ו-*Sentence Sound Lab* הופכת את אורך המשפט לניתן לשמיעה. אפליקציות משחוק ו[[simulation|סימולציות]] נעות מ-*Career Futures*, משחק החלטות על חשיפת בינה מלאכותית ועולם העבודה שניזון מנתונים חיים, אל *The AI Midway*, קרנבל של התגובות המאולתרות והסותרות של [[higher-ed|ההשכלה הגבוהה]] לבינה מלאכותית. בניות של מחקר ונתונים חיצוניים שולפות מ-APIs ומארכיונים: *The Complaint Atlas* קוראת תיאורי תלונות על הלוואות סטודנטים של CFPB דרך מודל Jev של TypeSafe AI, ו-*Body of Evidence* שואלת "איך אתם יודעים את זה?" על פני תשע מערכות גוף. [[desirable-difficulties|קשיים רצויים]] מאגד בניות שמאטות את הסטודנטים בכוונה — *Omelas: The Classroom Walk*, *The Focus Classroom*, ומהדורת שדה של *Big Two-Hearted River* של המינגוויי. כלי פיתוח סגל ועיצוב קורסים כוללים בונה הנחיות למטלה שמפיק HTML מוכן ל-Blackboard. [הגלריה](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) מוסיפה חיפוש, תגיות "קרוב לרעיון שלי" וטופס בקשת בנייה, כך שהאוסף משמש גם כקלט לעיצוב.
 
 ## למי זה מיועד
 

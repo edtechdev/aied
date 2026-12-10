@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T19:15:00-05:00"
-updated: "2026-11-16T19:24:26-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Vanderbiltova MIT-licencirana korporativna platforma za generativnu umjetnu inteligenciju, postavljena u vlastitom AWS računu ustanove: prilagođeni asistenti nad lokalnim dokumentima, odgovori s dohvaćanjem, dijeljenje u cijeloj organizaciji i obračun troškova do pojedinačne poruke."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Amplify GenAI suprotan je ulog od sveučilišne licence za komercijalni asistent: ustanova sama vodi platformu, unutar vlastitog računa Amazon Web Services, i plaća ono što koristi. Vanderbilt ju je izgradio za vlastitu zajednicu, objavio pod MIT-om u tri repozitorija i sada je nudi drugim organizacijama kao alternativu ugovorima po korisničkom mjestu — argument je da skupi dio trebaju biti modeli, a ne broj mjesta.
+Amplify [[generative-ai|GenAI]] suprotan je ulog od sveučilišne licence za komercijalni asistent: ustanova sama vodi platformu, unutar vlastitog računa Amazon Web Services, i plaća ono što koristi. Vanderbilt ju je izgradio za vlastitu zajednicu, objavio pod MIT-om u tri repozitorija i sada je nudi drugim organizacijama kao alternativu ugovorima po korisničkom mjestu — argument je da skupi dio trebaju biti modeli, a ne broj mjesta.
 
 ## Što možete raditi s njom
 
-Korisnici grade prilagođene asistente učitavanjem dokumenata ili povezivanjem izvora podataka, a asistenti odgovaraju pomoću [[rag|generiranja s dohvaćanjem]] nad tim materijalom, a ne samo iz općeg treniranja. Asistenti se mogu dijeliti u cijeloj organizaciji, lančano povezivati u jedan razgovor i dobivati predloške upita; platforma također izrađuje PowerPoint i Word datoteke, dijagrame i vizualizacije. Administratori dobivaju ono što zajednička usluga treba: obračun troškova do razine poruke, ograničenja po korisniku, mape i radne prostore te SSO — sve u postavi koju ustanova kontrolira.
+Korisnici grade prilagođene asistente učitavanjem dokumenata ili povezivanjem izvora podataka, a asistenti odgovaraju pomoću [[rag|generiranja s dohvaćanjem]] nad tim materijalom, a ne samo iz općeg treniranja. Asistenti se mogu dijeliti u cijeloj organizaciji, lančano povezivati u jedan razgovor i dobivati predloške upita; platforma također izrađuje PowerPoint i Word datoteke, dijagrame i [[visualization|vizualizacije]]. Administratori dobivaju ono što zajednička usluga treba: obračun troškova do razine poruke, ograničenja po korisniku, mape i radne prostore te SSO — sve u postavi koju ustanova kontrolira.
 
 Projektna odluka koja je najvažnija za [[higher-ed|fakultet]] jest model obračuna. Vanderbilt izvješćuje da je s 1,300 pilot-korisnika trošak po korisniku bio oko \$3 mjesečno uključujući AWS, i da je polovica tih korisnika potrošila manje od \$1 mjesečno na tokene — brojke koje sveučilište predstavlja kao studiju slučaja, a ne revidirani benchmark. Naplata prema potrošnji nagrađuje kampus u kojem manjina korisnika obavi većinu posla, što je uobičajen oblik uvođenja AI-ja, i čini pitanje financijskog ureda („koliko to košta po studentu?“) odgovorivim iz zapisa, a ne iz ugovora.
 

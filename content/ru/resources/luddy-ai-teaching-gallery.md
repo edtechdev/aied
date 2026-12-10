@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Что с ней можно делать
 
-Самый сильный пункт для проектирования курса — **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), консультант на ИИ, который проводит аудит одного курса примерно за 45 минут. Он раскладывает каждый оцениваемый элемент на *Bedrock* — работу, которую студенты должны выполнить самостоятельно, — и *Signature* — работу, где ИИ выступает соавтором, — а затем оценивает каждый по риску замены ИИ. Он проверяет крупные проекты на прочность против «ленивого» ИИ и против искушённого студента и заканчивает Strategic Audit Report с готовыми к вставке формулировками о статусе ИИ для каждого задания. На странице сказано, что каждую оценку утверждает человек, что детектор ИИ не используется и что инструмент работает в рамках правил обращения с данными IU.
+Самый сильный пункт для [[learning-design|проектирования курса]] — **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), консультант на ИИ, который проводит аудит одного курса примерно за 45 минут. Он раскладывает каждый оцениваемый элемент на *Bedrock* — работу, которую студенты должны выполнить самостоятельно, — и *Signature* — работу, где ИИ выступает соавтором, — а затем оценивает каждый по риску замены ИИ. Он проверяет крупные проекты на прочность против «ленивого» ИИ и против искушённого студента и заканчивает Strategic Audit Report с готовыми к вставке формулировками о статусе ИИ для каждого задания. На странице сказано, что каждую оценку утверждает человек, что детектор ИИ не используется и что инструмент работает в рамках правил обращения с данными IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) — аналог для студентов: структурированный аудит одного ответа ИИ, в котором учащийся сначала формулирует собственный ответ, строит продуманный [[prompt-engineering|промпт]], отмечает, что в результате верно и что неверно, оценивает его и пересматривает. Он экспортирует «AI Use Note» с записью того, что учащийся принял и отверг, что делает его записью [[process-oriented-assessment|процесса]], а не оценкой, и конкретным путём к [[ai-literacy|ИИ-грамотности]].
 

@@ -17,6 +17,7 @@ level: [higher ed, k 12]
 audience: [instructors, curriculum designers, instructional designers, learners, educational technology developers]
 confidence: high
 connected_resources: [deeptutor, lesson-md]
+connected_videos: [openmaic-one-click-classroom]
 translation_of: resources/openmaic
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
@@ -31,7 +32,9 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-learning, online-teaching-and-learning, personalized-learning, teacher-role, intelligent-tutoring, simulation]
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

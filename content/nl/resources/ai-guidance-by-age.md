@@ -1,7 +1,7 @@
 ---
 title: "AI-richtlijnen per leeftijd"
 created: "2026-11-12T13:39:44-05:00"
-updated: "2026-11-16T19:24:14-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een interactieve gids van Harvard's Compass Collaborative die negen leeftijdsbanden van 0–2 tot 26–40 koppelt aan tien ontwikkelingsdomeinen en bij elk snijpunt vraagt wat zich ontwikkelt, welk AI-onderzoek er is en hoe AI kan helpen of belemmeren — uitdrukkelijk als hypotheses, niet als bevindingen."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ De meeste AI-richtlijnen voor het onderwijs zijn geschreven voor één leeftijd 
 
 ## Wat je ermee kunt doen
 
-Kies een rol — verzorger, leraar in het voorschoolse, basis- of voortgezet onderwijs of in het hoger onderwijs, schoolleider, docent in beroeps- en werkplekleren, student, onderzoeker of beleidsmaker — dan een ontwikkelingsdomein en een leeftijdsband, en de gids geeft één item terug. De domeinen lopen van cognitieve grondslagen, kennis en begrip, en redeneren en metacognitie via taal en geletterdheid, rekenvaardigheid, creativiteit, agency en motivatie, emotie, sociaal begrip en interactie, tot relaties. De banden lopen van 0–2 tot 26–40.
+Kies een rol — verzorger, leraar in het voorschoolse, [[k-12|basis- of voortgezet onderwijs]] of in het hoger onderwijs, [[administrator|schoolleider]], docent in beroeps- en werkplekleren, student, onderzoeker of beleidsmaker — dan een ontwikkelingsdomein en een leeftijdsband, en de gids geeft één item terug. De domeinen lopen van cognitieve grondslagen, kennis en begrip, en redeneren en [[metacognition|metacognitie]] via taal en geletterdheid, rekenvaardigheid, [[creativity|creativiteit]], agency en motivatie, emotie, sociaal begrip en interactie, tot relaties. De banden lopen van 0–2 tot 26–40.
 
-Elk item heeft dezelfde vorm: een korte kern, een genummerde reeks aanbevelingen, de ontwikkelingsprocessen en mijlpalen die onderzoek voor die leeftijd al vaststelt, en dan de twee speculatieve secties — hoe AI kan belemmeren en hoe AI kan helpen — gevolgd door verder lezen. Een uitgewerkt voorbeeld voor 15–17 bij redeneren en metacognitie adviseert om de tiener eerst om een eerste poging en een uitgesproken zekerheidsniveau te vragen voordat AI wordt toegestaan, en die daarna AI-feedback op de eigen tekst te laten gebruiken om ontbrekend bewijs of zwakke argumenten te vinden. Items zijn als pdf te downloaden.
+Elk item heeft dezelfde vorm: een korte kern, een genummerde reeks aanbevelingen, de ontwikkelingsprocessen en mijlpalen die onderzoek voor die leeftijd al vaststelt, en dan de twee speculatieve secties — hoe AI kan belemmeren en hoe AI kan helpen — gevolgd door verder lezen. Een uitgewerkt voorbeeld voor 15–17 bij redeneren en metacognitie adviseert om de tiener eerst om een eerste poging en een uitgesproken zekerheidsniveau te vragen voordat AI wordt toegestaan, en die daarna [[ai-feedback-quality|AI-feedback]] op de eigen tekst te laten gebruiken om ontbrekend bewijs of zwakke argumenten te vinden. Items zijn als pdf te downloaden.
 
 ## Voor wie het is bedoeld
 
@@ -48,7 +48,7 @@ Wie met [[early-childhood-elementary-ai-education|jonge kinderen]] werkt en doce
 
 ## Aandachtspunten en beperkingen
 
-De gids is eerlijk over zijn eigen status. De auteurs noemen de items hypotheses die met abductief redeneren zijn opgebouwd uit gevestigde ontwikkelingswetenschap plus vroeg, vaak kleinschalig AI-onderzoek — geen sluitende richtlijnen, omdat systematisch bewijs over hoe AI een zich ontwikkelend hoofd vormt wel eens een decennium kan vergen. Het hulpmiddel modelleert zorgvuldige afweging in plaats van effecten te rapporteren.
+De gids is eerlijk over zijn eigen status. De auteurs noemen de items hypotheses die met abductief redeneren zijn opgebouwd uit gevestigde [[developmental-psychology|ontwikkelingswetenschap]] plus vroeg, vaak kleinschalig AI-onderzoek — geen sluitende richtlijnen, omdat systematisch bewijs over hoe AI een zich ontwikkelend hoofd vormt wel eens een decennium kan vergen. Het hulpmiddel modelleert zorgvuldige afweging in plaats van effecten te rapporteren.
 
 Twee verdere beperkingen zijn van belang voor het onderwijs. De aanbevelingen zijn ontwerpaanwijzingen, geen geteste interventies; niets op de site rapporteert een uitkomst. En de structuur met leeftijdsbanden legt een grof raster op een ontwikkeling die binnen banden, tussen culturen en tussen contexten verschilt, wat de gids zelf ook erkent.
 

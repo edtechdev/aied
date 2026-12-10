@@ -1,7 +1,7 @@
 ---
 title: "Playlab"
 created: "2026-09-20T16:45:00-04:00"
-updated: "2026-11-29T15:38:43-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Μια μη κερδοσκοπική πλατφόρμα όπου εκπαιδευτικοί χτίζουν, μοιράζονται και αξιολογούν εφαρμογές ΤΝ θεμελιωμένες στο πρόγραμμα σπουδών τους, στο μοντέλο της επιλογής τους, με ορατότητα για τον εκπαιδευτικό."
 url: https://www.playlab.ai/
@@ -10,7 +10,7 @@ author_url: https://www.playlab.ai/about
 foundations: [ai-literacy, learning-design, teacher-ai-competency]
 technology: [generative-ai, llm, rag]
 ethics: [privacy, guardrails]
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [free with account]
 last_verified: "2026-09-20"
 level: [k 12, higher ed]
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-the-loop-ai, privacy, guardrails, educational-technology-developers, teacher-ai-competency]
+
 ---
+
 
 *Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*
 

@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een opensource-auteursysteem van de Generative AI Labs van Wharton dat een gestructureerd interview met een docent omzet in een uitvoerbare, adaptieve leersimulatie met eigen mentor-, oefen- en feedbackagenten."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
@@ -35,7 +37,7 @@ Primer is een [[open-source|opensource-systeem]] om een onderwijs-[[simulation|s
 
 ## Wat u ermee kunt doen
 
-Het interview stelt één vraag tegelijk: de les, het niveau en de voorkennis van de studenten, veelvoorkomende misvattingen, de aanpak van de docent en hoe succes wordt beoordeeld. Docenten kunnen spreken of typen en syllabi, lesplannen of [[rubrics|rubric]]s uploaden. Wat terugkomt is een ontwerpdocument over doelen, verloop van het scenario, personages, inzet en adaptatielogica, dat de docent herziet en goedkeurt zoals een lesplan. Vijf agenten bouwen het vervolgens: Intake, Design, Casting Director, Image Generation en Experience Builder, die het resultaat samenstelt voor één student of een hele klas.
+Het interview stelt één vraag tegelijk: de les, het niveau en de [[prior-knowledge|voorkennis]] van de studenten, veelvoorkomende [[misconceptions|misvattingen]], de aanpak van de docent en hoe succes wordt beoordeeld. Docenten kunnen spreken of typen en syllabi, lesplannen of [[rubrics|rubric]]s uploaden. Wat terugkomt is een ontwerpdocument over doelen, verloop van het scenario, personages, inzet en adaptatielogica, dat de docent herziet en goedkeurt zoals een lesplan. Vijf agenten bouwen het vervolgens: Intake, Design, Casting Director, Image Generation en Experience Builder, die het resultaat samenstelt voor één student of een hele klas.
 
 Tijdens de uitvoering staan drie agenten tegenover de student. Een mentor activeert voorkennis en brengt misvattingen aan het licht. Een oefenagent speelt een rolspeltegenhanger of een teachback-leerling, waarbij de student een concept uitlegt en de uitleg herziet wanneer er doorgevraagd wordt. Een feedbackagent werkt vanuit het transcript en bespreekt specifieke momenten en hoe het leren buiten het scenario doorwerkt. Elke agent heeft een personage in de simulatiewereld en een onderwijskundige laag die doelen volgt en bewijs verzamelt, en de docent krijgt individuele en geaggregeerde rapporten.
 

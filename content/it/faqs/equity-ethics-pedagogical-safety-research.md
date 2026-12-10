@@ -3,6 +3,7 @@ title: "Come dovrebbe la ricerca sull'AI nell'educazione integrare equità, acce
 created: "2026-10-14T21:55:00-04:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+audience: [researchers, instructors, instructional designers]
 weight: 60
 
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -20,7 +21,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

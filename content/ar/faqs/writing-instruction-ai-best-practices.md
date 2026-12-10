@@ -1,9 +1,10 @@
 ---
 title: "ما هي أفضل الممارسات لتعليم الكتابة في سياق الذكاء الاصطناعي؟"
 created: "2026-10-12T19:22:00-04:00"
-updated: "2026-11-15T16:08:24-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
+audience: [instructors, instructional designers]
 foundations: [academic-integrity, cognitive-offloading]
 assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment]
 ethics: [ai-use-disclosure, multilingual-learning]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 

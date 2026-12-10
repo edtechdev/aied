@@ -7,7 +7,7 @@ url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [application, collection of tools]
+resource_type: [developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -32,7 +32,9 @@ translation_of: "resources/claw-ed"
 source_updated: "2026-09-23T21:05:00-04:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]
+
 ---
+
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 **Claw-ED** è un assistente didattico local-first che redige lezioni a partire dai materiali del tuo curricolo. Un docente importa le proprie fonti, chiede una lezione e ottiene bozze modificabili insieme a materiali per gli studenti e slide, generati con qualunque modello scelga il docente anziché con un fornitore fisso.

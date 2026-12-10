@@ -6,7 +6,7 @@ summary: "Cẩm nang thực địa dành cho nhà giáo dục về việc xây m
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:41:17-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-**The Vibe-Coding Center** là cẩm nang thực địa miễn phí của Miguel Guhlin dành cho một giáo viên muốn [[vibe-coding|viết bằng vibe coding]] một trang giáo dục tĩnh nhỏ với một trợ lý lập trình AI — một phiếu ra khóa học, một bài kiểm tra, một hồ sơ lớp — mà không gửi kèm một khóa API bị lộ hay dữ liệu sinh viên.
+**The Vibe-Coding Center** là cẩm nang thực địa miễn phí của Miguel Guhlin dành cho một [[teacher-role|giáo viên]] muốn [[vibe-coding|viết bằng vibe coding]] một trang giáo dục tĩnh nhỏ với một trợ lý lập trình AI — một phiếu ra khóa học, một bài kiểm tra, một hồ sơ lớp — mà không gửi kèm một khóa API bị lộ hay dữ liệu sinh viên.
 
 ## Bạn có thể làm gì với nó
 
@@ -47,7 +49,7 @@ Trang [ví dụ EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) �
 
 ## Dành cho ai
 
-Giáo viên và [[learning-design|nhà thiết kế học tập]] ở K-12 và giáo dục đại học, những người có thể mô tả công cụ mình muốn và sẵn sàng kiểm tra điều trợ lý đã tạo ra. Nó cũng phù hợp với một khoa muốn có một danh sách kiểm tra dùng chung trước khi bất kỳ ai xuất bản một công cụ dành cho sinh viên, và với giảng viên dạy [[ai-literacy|năng lực AI]] qua việc xây dựng thay vì qua phê phán.
+Giáo viên và [[learning-design|nhà thiết kế học tập]] ở [[k-12|K-12]] và [[higher-ed|giáo dục đại học]], những người có thể mô tả công cụ mình muốn và sẵn sàng kiểm tra điều trợ lý đã tạo ra. Nó cũng phù hợp với một khoa muốn có một danh sách kiểm tra dùng chung trước khi bất kỳ ai xuất bản một công cụ dành cho sinh viên, và với giảng viên dạy [[ai-literacy|năng lực AI]] qua việc xây dựng thay vì qua phê phán.
 
 ## Ghi chú và lưu ý
 

@@ -1,13 +1,13 @@
 ---
 title: "Code Viva"
 created: "2026-10-24T05:33:18-04:00"
-updated: "2026-10-24T08:37:08-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Uma ferramenta gratuita de navegador que aplica uma versão escrita e cronometrada de uma defesa oral de código a cada estudante de um curso de programação, propondo notas com evidências citadas para o instrutor aprovar."
 url: https://code-viva.pisan.me/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
 

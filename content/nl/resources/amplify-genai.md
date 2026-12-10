@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T19:20:00-05:00"
-updated: "2026-11-16T19:24:14-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Vanderbilts MIT-gelicenseerde enterpriseplatform voor generatieve AI, uitgerold in het eigen AWS-account van een instelling: aangepaste assistenten op lokale documenten, retrieval-augmented antwoorden, delen binnen de organisatie en kostenadministratie tot op het niveau van het individuele bericht."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Amplify GenAI is de tegenovergestelde gok ten opzichte van een campusbrede licentie op een commerciële assistent: de instelling draait het platform zelf, in haar eigen Amazon Web Services-account, en betaalt voor wat ze gebruikt. Vanderbilt bouwde het voor de eigen gemeenschap, bracht het onder MIT uit in drie repositories en biedt het nu aan andere organisaties aan als alternatief voor enterprisecontracten per zitplaats — het argument is dat het dure deel de modellen zou moeten zijn, niet het aantal zitplaatsen.
+Amplify [[generative-ai|GenAI]] is de tegenovergestelde gok ten opzichte van een campusbrede licentie op een commerciële assistent: de instelling draait het platform zelf, in haar eigen Amazon Web Services-account, en betaalt voor wat ze gebruikt. Vanderbilt bouwde het voor de eigen gemeenschap, bracht het onder MIT uit in drie repositories en biedt het nu aan andere organisaties aan als alternatief voor enterprisecontracten per zitplaats — het argument is dat het dure deel de modellen zou moeten zijn, niet het aantal zitplaatsen.
 
 ## Wat je ermee kunt doen
 
-Gebruikers bouwen aangepaste assistenten door documenten te uploaden of databronnen te koppelen, en de assistenten antwoorden met [[rag|retrieval-augmented generation]] op dat materiaal in plaats van alleen vanuit de algemene training. Assistenten kunnen binnen de organisatie worden gedeeld, in één gesprek aan elkaar worden gekoppeld en voorzien van promptsjablonen; het platform produceert ook PowerPoint- en Word-bestanden, diagrammen en visualisaties. Beheerders krijgen wat een gedeelde dienst nodig heeft: kostenadministratie tot op berichtniveau, limieten per gebruiker, mappen en werkruimten, en SSO, allemaal in een uitrol die de instelling zelf beheert.
+Gebruikers bouwen aangepaste assistenten door documenten te uploaden of databronnen te koppelen, en de assistenten antwoorden met [[rag|retrieval-augmented generation]] op dat materiaal in plaats van alleen vanuit de algemene training. Assistenten kunnen binnen de organisatie worden gedeeld, in één gesprek aan elkaar worden gekoppeld en voorzien van promptsjablonen; het platform produceert ook PowerPoint- en Word-bestanden, diagrammen en [[visualization|visualisaties]]. Beheerders krijgen wat een gedeelde dienst nodig heeft: kostenadministratie tot op berichtniveau, limieten per gebruiker, mappen en werkruimten, en SSO, allemaal in een uitrol die de instelling zelf beheert.
 
 De ontwerpbeslissing die er voor een [[higher-ed|college]] het meest toe doet, is het kostenmodel. Vanderbilt meldt dat het bij 1.300 proefgebruikers ongeveer \$3 per gebruiker per maand kostte, inclusief AWS, en dat de helft van die gebruikers minder dan \$1 per maand aan tokens verbruikte — cijfers die de universiteit als casestudy presenteert, niet als geauditeerde benchmark. Facturering op verbruik beloont een campus waar een minderheid van de gebruikers het meeste werk doet, wat de normale vorm van AI-adoptie is, en maakt de vraag van de financiële afdeling ('wat kost dit per student?') beantwoordbaar uit logs in plaats van uit een contract.
 

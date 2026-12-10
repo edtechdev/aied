@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## এটি দিয়ে যা করতে পারেন
 
-ছয়টি পথ সংগ্রহটিকে সংগঠিত করে। স্বতন্ত্র শেখার অ্যাপ হলো একটি কেন্দ্রীভূত কার্যকলাপ যা শিক্ষার্থী খোলে, শেষ পর্যন্ত করে ও রপ্তানি করে — *Pause Before You Prompt* এআই ব্যবহারের আগে গুরুত্বপূর্ণ উৎস ও প্রাসঙ্গিক প্রশ্ন চায়, আর *Sentence Sound Lab* বাক্যের দৈর্ঘ্যকে শ্রবণযোগ্য করে তোলে। গেমিফায়েড অ্যাপ ও সিমুলেশন চলে *Career Futures* থেকে — এআই-এর সংস্পর্শ ও শ্রম নিয়ে লাইভ ডেটায় চালিত একটি সিদ্ধান্ত-খেলা — *The AI Midway* পর্যন্ত, যা এআই নিয়ে উচ্চশিক্ষার তাৎক্ষণিক ও পরস্পরবিরোধী প্রতিক্রিয়ার একটি কার্নিভাল। গবেষণা ও বাইরের ডেটার বিল্ডগুলো API ও আর্কাইভ থেকে টানে: *The Complaint Atlas* CFPB-র শিক্ষার্থী-ঋণ অভিযোগের বর্ণনা TypeSafe AI-এর Jev মডেল দিয়ে পড়ে, আর *Body of Evidence* নয়টি দেহ-তন্ত্র জুড়ে জিজ্ঞাসা করে "আপনি সেটা কীভাবে জানেন?"। [[desirable-difficulties|কাঙ্ক্ষিত কাঠিন্য]] এমন বিল্ড জমায় যা সচেতনভাবে শিক্ষার্থীদের ধীর করে — *Omelas: The Classroom Walk*, *The Focus Classroom*, হেমিংওয়ের *Big Two-Hearted River*-এর একটি ফিল্ড সংস্করণ। অনুষদ ও কোর্স-নকশার সরঞ্জামের মধ্যে আছে একটি অ্যাসাইনমেন্ট-নির্দেশিকা নির্মাতা যা Blackboard-প্রস্তুত HTML দেয়। [গ্যালারি](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) অনুসন্ধান, "আমার ধারণার কাছাকাছি" ট্যাগ ও একটি বিল্ড-অনুরোধ ফর্ম যোগ করে, ফলে সংগ্রহটি একইসঙ্গে একটি নকশা-গ্রহণ প্রক্রিয়া হিসেবে কাজ করে।
+ছয়টি পথ সংগ্রহটিকে সংগঠিত করে। স্বতন্ত্র শেখার অ্যাপ হলো একটি কেন্দ্রীভূত কার্যকলাপ যা শিক্ষার্থী খোলে, শেষ পর্যন্ত করে ও রপ্তানি করে — *Pause Before You Prompt* এআই ব্যবহারের আগে গুরুত্বপূর্ণ উৎস ও প্রাসঙ্গিক প্রশ্ন চায়, আর *Sentence Sound Lab* বাক্যের দৈর্ঘ্যকে শ্রবণযোগ্য করে তোলে। গেমিফায়েড অ্যাপ ও [[simulation|সিমুলেশন]] চলে *Career Futures* থেকে — এআই-এর সংস্পর্শ ও শ্রম নিয়ে লাইভ ডেটায় চালিত একটি সিদ্ধান্ত-খেলা — *The AI Midway* পর্যন্ত, যা এআই নিয়ে [[higher-ed|উচ্চশিক্ষার]] তাৎক্ষণিক ও পরস্পরবিরোধী প্রতিক্রিয়ার একটি কার্নিভাল। গবেষণা ও বাইরের ডেটার বিল্ডগুলো API ও আর্কাইভ থেকে টানে: *The Complaint Atlas* CFPB-র শিক্ষার্থী-ঋণ অভিযোগের বর্ণনা TypeSafe AI-এর Jev মডেল দিয়ে পড়ে, আর *Body of Evidence* নয়টি দেহ-তন্ত্র জুড়ে জিজ্ঞাসা করে "আপনি সেটা কীভাবে জানেন?"। [[desirable-difficulties|কাঙ্ক্ষিত কাঠিন্য]] এমন বিল্ড জমায় যা সচেতনভাবে শিক্ষার্থীদের ধীর করে — *Omelas: The Classroom Walk*, *The Focus Classroom*, হেমিংওয়ের *Big Two-Hearted River*-এর একটি ফিল্ড সংস্করণ। অনুষদ ও কোর্স-নকশার সরঞ্জামের মধ্যে আছে একটি অ্যাসাইনমেন্ট-নির্দেশিকা নির্মাতা যা Blackboard-প্রস্তুত HTML দেয়। [গ্যালারি](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) অনুসন্ধান, "আমার ধারণার কাছাকাছি" ট্যাগ ও একটি বিল্ড-অনুরোধ ফর্ম যোগ করে, ফলে সংগ্রহটি একইসঙ্গে একটি নকশা-গ্রহণ প্রক্রিয়া হিসেবে কাজ করে।
 
 ## এটি কাদের জন্য
 

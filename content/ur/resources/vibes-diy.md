@@ -6,7 +6,7 @@ summary: "سادہ زبان میں ایپ بنانے والا: چھوٹے اوز
 url: https://vibes.diy/
 source_code: https://github.com/VibesDIY/use-vibes
 author: "The Vibes DIY project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "Apache-2.0"
 last_verified: "2026-09-23"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [ai-literacy, open-source, design-thinking, constructivist, learning-design, vibe-coding]
+
 ---
+
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 

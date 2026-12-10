@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Inferenčná brána s licenciou Apache-2.0 z University of Idaho, ktorá stavia kampusový klaster GPU uzlov vLLM a Ollama za jedno rozhranie API kompatibilné s OpenAI a pridáva spravodlivé plánovanie, kvóty tokenov na používateľa, SSO, audit logovanie a živé sledovanie GPU a energie."
 url: https://github.com/ui-insight/MindRouter
@@ -37,7 +37,7 @@ Väčšina kampusových diskusií o AI začína tým, ktorý model kúpiť, a ko
 
 ## Čo s ňou môžete robiť
 
-Nasmerujte nástroj na bránu namiesto koncového bodu dodávateľa. Za ňou MindRouter rieši časti, ktoré zdieľané nasadenie potrebuje: spravodlivé plánovanie s váženým deficitným round robinom, kvóty tokenov a požiadaviek na používateľa, prístup podľa rolí s voliteľným SSO cez Azure AD/Entra, Google, akéhokoľvek poskytovateľa OIDC alebo SAML 2.0 a úplné audit logovanie promptov, odpovedí a artefaktov. Agent typu sidecar pre GPU hlási využitie, pamäť, teplotu a spotrebu každého uzla, takže administrátor vidí energetické náklady na požiadavku a pri údržbe môže backend elegantne vypustiť. Pokrýva viac než chat — embeddingy, videnie, generovanie obrázkov a videa, syntézu reči a prepis reči, OCR dokumentov — a dodáva MCP servery a zručnosti agentov pre kódovacích asistentov.
+Nasmerujte nástroj na bránu namiesto koncového bodu dodávateľa. Za ňou MindRouter rieši časti, ktoré zdieľané nasadenie potrebuje: spravodlivé plánovanie s váženým deficitným round robinom, kvóty tokenov a požiadaviek na používateľa, prístup podľa rolí s voliteľným SSO cez Azure AD/Entra, Google, akéhokoľvek poskytovateľa OIDC alebo SAML 2.0 a úplné audit logovanie promptov, odpovedí a artefaktov. Agent typu sidecar pre GPU hlási využitie, pamäť, teplotu a spotrebu každého uzla, takže [[administrator|administrátor]] vidí energetické náklady na požiadavku a pri údržbe môže backend elegantne vypustiť. Pokrýva viac než chat — embeddingy, videnie, generovanie obrázkov a videa, [[speech-and-voice-technologies|syntézu reči]] a prepis reči, OCR dokumentov — a dodáva MCP servery a zručnosti agentov pre kódovacích asistentov.
 
 Dôvod, prečo by to vysokú školu malo zaujímať, je ten, ktorý projekt pomenúva: [[institutional-ai-infrastructure|inštitucionálna AI suverenita]]. Prompty a dokumenty zostávajú na infraštruktúre, ktorú inštitúcia prevádzkuje, namiesto prechodu cez cloud tretej strany, čo sa ľahšie obhajuje pred akademickým senátom alebo kanceláriou pre [[privacy|ochranu údajov]] než dohoda o spracovaní údajov s dodávateľom. Či ten argument obstojí, závisí od toho, či inštitúcia má GPU, energiu a personál — brána robí lokálny hosting zvládnuteľným, nie lacným.
 
@@ -47,4 +47,4 @@ Výskumné výpočtové a centrálne IT skupiny s existujúcou GPU kapacitou, ce
 
 ## Poznámky a upozornenia
 
-Bezplatný a open source pod Apache-2.0, ale náklady sa presúvajú, nie miznú: hardvér, elektrina a čas personálu na prevádzku klastra. Softvér je na pomery infraštruktúry mladý — traja prispievatelia, jediná zakladajúca inštitúcia a vydania číslované v stovkách tagov — takže vysoká škola by ho mala pilotovať vedľa existujúcej služby, nie ako jedinú cestu k modelu. Publikované hodnotenie správania plánovania a kvót pri reálnej kampusovej záťaži v repozitári nie je; práca z PEARC je miesto, kde hľadať vlastný opis autorov.
+Bezplatný a [[open-source|open source]] pod Apache-2.0, ale náklady sa presúvajú, nie miznú: hardvér, elektrina a čas personálu na prevádzku klastra. Softvér je na pomery infraštruktúry mladý — traja prispievatelia, jediná zakladajúca inštitúcia a vydania číslované v stovkách tagov — takže vysoká škola by ho mala pilotovať vedľa existujúcej služby, nie ako jedinú cestu k modelu. Publikované hodnotenie správania plánovania a kvót pri reálnej kampusovej záťaži v repozitári nie je; práca z PEARC je miesto, kde hľadať vlastný opis autorov.

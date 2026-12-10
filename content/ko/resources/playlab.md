@@ -1,7 +1,7 @@
 ---
 title: "플레이랩"
 created: "2026-09-20T16:45:00-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "교육자가 자신의 AI 앱을 직접 만들고, 공유하고, 평가하는 비영리 제작자 플랫폼으로, 커리큘럼에 기반하고 원하는 모델로 실행되며 교사의 가시성이 기본적으로 내장되어 있습니다."
 url: https://www.playlab.ai/
@@ -10,7 +10,7 @@ author_url: https://www.playlab.ai/about
 foundations: [ai-literacy, learning-design, teacher-ai-competency]
 technology: [generative-ai, llm, rag]
 ethics: [privacy, guardrails]
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [free with account]
 last_verified: "2026-09-20"
 level: [k 12, higher ed]
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-the-loop-ai, privacy, guardrails, educational-technology-developers, teacher-ai-competency]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

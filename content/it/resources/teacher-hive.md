@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "La piattaforma di hosting gratuita di Tony Vincent dove gli insegnanti pubblicano app web per la classe generate dall'IA, le condividono tramite link o codice QR e sfogliano centinaia di app create da altri insegnanti."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
@@ -47,4 +49,4 @@ Gli insegnanti K–12 che hanno usato l'[[generative-ai|IA generativa]] per cost
 
 Member e Builder sono gratuiti (Builder: 50 app, 50 MB); Pro costa 10 \$ al mese o 60 \$ all'anno per 500 app. L'accesso è freemium.
 
-La privacy è l'affermazione più forte, ma sposta la responsabilità sugli insegnanti. Teacher Hive non crea account studente, non chiede agli studenti informazioni personali e non esegue script di analytics o pubblicitari dentro le app pubblicate. Poiché le app sono pubbliche tramite link, i termini rendono gli insegnanti responsabili di garantire che le loro app non raccolgano nomi, email, ID studente o posizione. La copertura dell'accessibilità (WCAG 2.2 AA) si applica alle pagine di Teacher Hive, non alle app fatte dagli insegnanti, che non sono testate. Non è dichiarata alcuna licenza open source, e uptime e conservazione dei dati non sono garantiti.
+La privacy è l'affermazione più forte, ma sposta la responsabilità sugli insegnanti. Teacher Hive non crea account studente, non chiede agli studenti informazioni personali e non esegue script di [[learning-analytics|analytics]] o pubblicitari dentro le app pubblicate. Poiché le app sono pubbliche tramite link, i termini rendono gli insegnanti responsabili di garantire che le loro app non raccolgano nomi, email, ID studente o posizione. La copertura dell'accessibilità (WCAG 2.2 AA) si applica alle pagine di Teacher Hive, non alle app fatte dagli insegnanti, che non sono testate. Non è dichiarata alcuna licenza [[open-source|open source]], e uptime e conservazione dei dati non sono garantiti.

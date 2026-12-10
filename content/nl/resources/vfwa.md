@@ -1,7 +1,7 @@
 ---
 title: "Voice-first schriftelijke toetsing"
 created: "2026-11-12T13:39:44-05:00"
-updated: "2026-11-16T19:24:14-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een tweefasig beoordelingsmodel en een implementatiegids: een geobserveerde, onbeoordeelde vastlegging van de redenering van een student op een ongeziene opdracht, gevolgd door een beoordeelde schriftelijke inzending die thuis wordt gemaakt met onbeperkte AI-hulpmiddelen, verbonden met de eerste fase door een bewijsoordeel, met een voorwaardelijke mondelinge verdediging (viva) voor gevallen waarin die verbinding onduidelijk is."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Het paper erachter is een preprint op OSF, gelinkt vanaf dezelfde pagina, en dat
 
 ## Voor wie het is bedoeld
 
-Programma- en moduleleiders in het hoger onderwijs die nog steeds willen dat uitgebreid schrijven meetelt, maar een sluitend essay niet langer vertrouwen als bewijs van redeneren: rechten, gezondheidswetenschappen, geesteswetenschappen en elke discipline waarin de taak divergent is in plaats van één juist antwoord. Ontwerpers van toetsing die een alternatief zoeken voor [[ai-detection|detectie]] vinden het betoog expliciet gemaakt. Het past niet waar de leeruitkomst beheersing van geschreven Engels, retorische prestatie of genrebeheersing is, want die moeten direct en veilig worden beoordeeld.
+Programma- en moduleleiders in het [[higher-ed|hoger onderwijs]] die nog steeds willen dat uitgebreid schrijven meetelt, maar een sluitend essay niet langer vertrouwen als bewijs van redeneren: rechten, gezondheidswetenschappen, geesteswetenschappen en elke discipline waarin de taak divergent is in plaats van één juist antwoord. Ontwerpers van toetsing die een alternatief zoeken voor [[ai-detection|detectie]] vinden het betoog expliciet gemaakt. Het past niet waar de leeruitkomst beheersing van geschreven Engels, retorische prestatie of genrebeheersing is, want die moeten direct en veilig worden beoordeeld.
 
 ## Aandachtspunten en beperkingen
 

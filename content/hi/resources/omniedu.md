@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:55-05:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "K–12 के ओपन फ़ाउंडेशन मॉडल 4B, 9B और 27B पर, जो निर्देश-मिश्रण, डेटा पाइपलाइन, सूक्ष्म-अनुकूलन कॉन्फ़िगरेशन और एक मूल्यांकन टूलकिट के साथ जारी किए गए हैं।"
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## टिप्पणियाँ और सतर्कताएँ
 
-कोड Apache-2.0 है; वेट और हर तीसरे पक्ष का डेटासेट तथा बेंचमार्क अपने-अपने लाइसेंस रखते हैं, इसलिए व्यावसायिक परिनियोजन के लिए अलग समीक्षा चाहिए। छोटा FP8 डाउनलोड कम सर्विंग मेमोरी की गारंटी नहीं देता — Transformers लोड करते समय ब्लॉक-वार FP8 वेट डीकंप्रेस कर सकता है, इसीलिए रिपॉज़िटरी उस फ़ॉर्मैट के लिए vLLM की ओर इशारा करती है, और विज़न टावर अनक्वांटाइज़्ड रहता है। लेखक कहते हैं कि [[benchmark|बेंचमार्क]] अंक कक्षा में सीखने के लाभ स्थापित नहीं करते और परिणाम-भारी उपयोग से पहले आउटपुट की शिक्षक-समीक्षा चाहिए। उनके अपने परिणाम असमान हैं: एक प्रोप्राइटरी मॉडल अब भी स्कैफ़ोल्ड जीत दर में आगे है, और ज्ञान-स्थिति निदान लगभग 54% पर सिमट जाता है।
+कोड Apache-2.0 है; वेट और हर तीसरे पक्ष का डेटासेट तथा बेंचमार्क अपने-अपने लाइसेंस रखते हैं, इसलिए व्यावसायिक परिनियोजन के लिए अलग समीक्षा चाहिए। छोटा FP8 डाउनलोड कम सर्विंग मेमोरी की गारंटी नहीं देता — Transformers लोड करते समय ब्लॉक-वार FP8 वेट डीकंप्रेस कर सकता है, इसीलिए रिपॉज़िटरी उस फ़ॉर्मैट के लिए vLLM की ओर इशारा करती है, और विज़न टावर अनक्वांटाइज़्ड रहता है। लेखक कहते हैं कि [[benchmark|बेंचमार्क]] अंक कक्षा में [[learning-gains|सीखने के लाभ]] स्थापित नहीं करते और परिणाम-भारी उपयोग से पहले आउटपुट की शिक्षक-समीक्षा चाहिए। उनके अपने परिणाम असमान हैं: एक प्रोप्राइटरी मॉडल अब भी स्कैफ़ोल्ड जीत दर में आगे है, और ज्ञान-स्थिति निदान लगभग 54% पर सिमट जाता है।

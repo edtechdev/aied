@@ -1,14 +1,14 @@
 ---
 title: "LearnHarness"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang libre at open-source (AGPL-3.0) na desktop app kung saan sinusukat ng mga AI agent ang alam na ng isang mag-aaral, nagpaplano ng mapa ng dependency tungo sa layunin, nagtuturo ng isang hakbang ng pangangatwiran sa bawat pagkakataon, at nag-aangkop ng pagsasanay — na may persistent na knowledge graph ng mga proposisyon at reasoning chain na binabasa ng mga susunod na sesyon sa halip na magsimula muli."
 url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffol
 translation_of: "resources/learnharness"
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

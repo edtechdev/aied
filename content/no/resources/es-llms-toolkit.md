@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
@@ -31,7 +31,7 @@ ai_assist:
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-**ES-LLMs Research Toolkit** er det offisielle reproduserbarhetsrepoet for [[intelligent-tutoring|intelligent veiledning]]-arkitekturen som beskrives i [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], og som skiller pedagogiske beslutninger fra formuleringen av et svar. Koden har MIT-lisens og er organisert som et forskningsverktøysett, ikke som en veileder klar til bruk: det inneholder den regelbaserte orkestratoren og spesialiserte agenter, en pedagogisk sikkerhetsbenchmark med 24 scenarioer, en Monte Carlo-simulator med fire syntetiske studentarketyper, en multi-LLM-dommer med en rubric på sju dimensjoner, og de menneskelige evalueringsmaterialene som ble brukt i artikkelen.
+**ES-LLMs Research Toolkit** er det offisielle reproduserbarhetsrepoet for [[intelligent-tutoring|intelligent veiledning]]-arkitekturen som beskrives i [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], og som skiller [[pedagogy|pedagogiske]] beslutninger fra formuleringen av et svar. Koden har MIT-lisens og er organisert som et forskningsverktøysett, ikke som en veileder klar til bruk: det inneholder den regelbaserte orkestratoren og spesialiserte agenter, en [[pedagogical-safety|pedagogisk sikkerhetsbenchmark]] med 24 scenarioer, en Monte Carlo-[[simulation|simulator]] med fire syntetiske studentarketyper, en multi-LLM-dommer med en rubric på sju dimensjoner, og de menneskelige evalueringsmaterialene som ble brukt i artikkelen.
 
 ## Hva du kan gjøre med den
 
@@ -39,7 +39,7 @@ Mappen `benchmark` inneholder sikkerhetssettet med 24 scenarioer, inkludert tilf
 
 ## Hvem den er for
 
-Forskere som vil reprodusere eller utfordre sammenligningene i artikkelen, og utviklere som bygger en [[llm|LLM]]-veileder med mange begrensninger og vil se et gjennomarbeidet eksempel på en deterministisk orkestrator med ett enkelt rendertrinn. Utviklere av undervisning kan lese reglene og rubricene for å se hvordan en reviderbar [[agentic-ai|multi-agent]]-veiledningspolicy ser ut, men repoet er ikke en emneklar applikasjon.
+Forskere som vil reprodusere eller utfordre sammenligningene i artikkelen, og utviklere som bygger en [[llm|LLM]]-veileder med mange begrensninger og vil se et gjennomarbeidet eksempel på en deterministisk orkestrator med ett enkelt rendertrinn. Utviklere av undervisning kan lese reglene og [[rubrics|rubricene]] for å se hvordan en reviderbar [[agentic-ai|multi-agent]]-veiledningspolicy ser ut, men repoet er ikke en emneklar applikasjon.
 
 ## Merknader og forbehold
 

@@ -1,7 +1,7 @@
 ---
 title: "Uri ng Tanong na AI Text ng Moodle (Moodle AI Text Question Type)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang open-source na uri ng tanong sa Moodle (GPL v3) na nagmamarka ng free-text na sagot gamit ang isang malaking modelo ng wika laban sa prompt ng bawat tanong at opsyonal na marking scheme, gamit ang OpenAI, Azure o self-hosted na Ollama na modelo at ipinapakita ang feedback ng AI sa isang taong tagapagmarka."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -44,4 +44,4 @@ Para sa mga administrator at developer ng Moodle na nagpapatakbo na ng site, sa 
 
 ## Mga Tala at Paalala
 
-Open source sa ilalim ng GPL v3 o mas bago, ngunit ang libre ay hindi nangangahulugang libreng patakbuhin: may nagbabayad para sa model API, at ang kalidad ng pagmamarka ay nakasalalay sa pagpili ng modelo at disenyo ng prompt. Lumalabas ang mga sagot na free-text mula sa Moodle server kapag gumamit ng remote provider, kaya pinamamahalaan ng data agreement ng institusyon kung ano ang maaaring ipadala; may rutang self-hosted na Ollama para sa mga site na hindi maaaring magpadala ng gawain ng mag-aaral palabas. Walang nakasaad na publikadong pag-aaral sa accuracy o agreement sa repository, kaya hindi dapat tanggapin ang plugin sa pag-aakalang katumbas ng pagmamarka ng tao ang pagmamarka ng LLM. Kailangang patunayan nang lokal ang [[assessment-validity|Balididad]] laban sa marka ng tao bago magkaroon ng bigat ang anumang grado. Mahigpit na dependency ang mga kasamang behavior: ang pag-install lamang ng uri ng tanong ay nag-iiwan ng mga tanong na hindi namamarkahan.
+[[open-source|Open source]] sa ilalim ng GPL v3 o mas bago, ngunit ang libre ay hindi nangangahulugang libreng patakbuhin: may nagbabayad para sa model API, at ang kalidad ng pagmamarka ay nakasalalay sa pagpili ng modelo at [[prompt-engineering|disenyo ng prompt]]. Lumalabas ang mga sagot na free-text mula sa Moodle server kapag gumamit ng remote provider, kaya pinamamahalaan ng data agreement ng institusyon kung ano ang maaaring ipadala; may rutang self-hosted na Ollama para sa mga site na hindi maaaring magpadala ng gawain ng mag-aaral palabas. Walang nakasaad na publikadong pag-aaral sa accuracy o agreement sa repository, kaya hindi dapat tanggapin ang plugin sa pag-aakalang katumbas ng pagmamarka ng tao ang pagmamarka ng [[llm|LLM]]. Kailangang patunayan nang lokal ang [[assessment-validity|Balididad]] laban sa marka ng tao bago magkaroon ng bigat ang anumang grado. Mahigpit na dependency ang mga kasamang behavior: ang pag-install lamang ng uri ng tanong ay nag-iiwan ng mga tanong na hindi namamarkahan.

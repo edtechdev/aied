@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ljestvica modela za obrazovne benchmarkove usmjerene na zemlje s niskim i srednjim dohotkom, koja pokriva pedagogiju, temeljnu pismenost, SEND, vizualnu matematiku i višejezičnu izvedbu, sa stupcima cijene i otvorenih težina."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Fab AI vrjednuje modele na obrazovnim zadatcima koji su važni ondje gdje su proračuni, propusnost i jezična pokrivenost ograničeni u [[global-south|zemljama s niskim i srednjim dohotkom]] za koje je benchmark izgrađen, i objavljuje rezultate kao ljestvicu koja se može sortirati, a ne kao znanstveni rad. Glavna tablica boduje benchmark pedagogije uz SEND, vizualnu matematiku i vizualno zaključivanje, s odvojenim karticama za višejezičnu pedagogiju, temeljnu pismenost i procjenu čitanja naglas.
+Fab AI vrjednuje modele na obrazovnim zadatcima koji su važni ondje gdje su proračuni, propusnost i jezična pokrivenost ograničeni u [[global-south|zemljama s niskim i srednjim dohotkom]] za koje je benchmark izgrađen, i objavljuje rezultate kao ljestvicu koja se može sortirati, a ne kao znanstveni rad. Glavna tablica boduje [[pedagogy|benchmark pedagogije]] uz SEND, vizualnu matematiku i vizualno zaključivanje, s odvojenim karticama za višejezičnu pedagogiju, temeljnu pismenost i procjenu čitanja naglas.
 
 ## Što možete raditi s tim
 
-Usporedite otprilike 300 modela po pedagoškim rezultatima koji se trenutačno kreću od niskih devedesetih do 21%, a zatim sortirajte prema onome što ministarstvo obrazovanja doista mora vagati: cijena po milijunu tokena, broj parametara, otvorene težine i datum izdanja. Raspon na dnu koristan je dio. Otvoreni modeli ispod 2B nalaze se između 21% i 43% na benchmarku pedagogije, dok su vrhunski modeli u niskim devedesetima, što pitanje „možemo li ovo pokretati offline na jeftinom hardveru" pretvara u kvantificiran kompromis, a ne u nagađanje.
+Usporedite otprilike 300 modela po pedagoškim rezultatima koji se trenutačno kreću od niskih devedesetih do 21%, a zatim sortirajte prema onome što ministarstvo obrazovanja doista mora vagati: cijena po milijunu tokena, broj parametara, [[open-source|otvorene težine]] i datum izdanja. Raspon na dnu koristan je dio. Otvoreni modeli ispod 2B nalaze se između 21% i 43% na benchmarku pedagogije, dok su vrhunski modeli u niskim devedesetima, što pitanje „možemo li ovo pokretati offline na jeftinom hardveru" pretvara u kvantificiran kompromis, a ne u nagađanje.
 
-Kartica [[multilingual-learning|višejezične]] pedagogije razlog je da spremite stranicu u oznake. Većina obrazovnih benchmarkova samo je na engleskom, a pitanje preživljava li pedagogija modela prijevod upravo je pitanje na koje ministarstvo u višejezičnom sustavu treba odgovor. Podatci se mogu preuzeti kao CSV, pa se usporedbe mogu ponovno pokrenuti lokalno.
+Kartica [[multilingual-learning|višejezične]] pedagogije razlog je da spremite stranicu u oznake. Većina obrazovnih [[benchmark|benchmarkova]] samo je na engleskom, a pitanje preživljava li pedagogija modela prijevod upravo je pitanje na koje ministarstvo u višejezičnom sustavu treba odgovor. Podatci se mogu preuzeti kao CSV, pa se usporedbe mogu ponovno pokrenuti lokalno.
 
 ## Za koga je
 

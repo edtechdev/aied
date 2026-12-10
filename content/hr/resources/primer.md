@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sustav za autorstvo otvorenog koda iz Wharton Generative AI Labs koji strukturirani intervju s nastavnikom pretvara u pokretljivu, prilagodljivu simulaciju učenja s vlastitim agentima mentora, vježbe i povratne informacije."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
@@ -35,7 +37,7 @@ Primer je [[open-source|sustav otvorenog koda]] za izradu obrazovne [[simulation
 
 ## Što možete raditi s tim
 
-Intervju teče jedno pitanje po jedno pitanje: lekcija, razina studenata i prethodno znanje, uobičajene zablude, pristup predavača i način na koji će se uspjeh ocjenjivati. Nastavnici mogu govoriti ili tipkati te učitati syllabus, nastavne pripreme ili [[rubrics|rubrike]]. Ono što se vraća jest nacrt dokumenta koji pokriva ciljeve, tijek scenarija, likove, uloge i logiku prilagodbe, a koji nastavnik revidira i odobrava kao što bi nastavnu pripremu. Zatim ga grade pet agenata: Intake, Design, Casting Director, Image Generation i Experience Builder, koji sastavlja rezultat za jednog studenta ili cijeli razred.
+Intervju teče jedno pitanje po jedno pitanje: lekcija, razina studenata i [[prior-knowledge|prethodno znanje]], uobičajene [[misconceptions|zablude]], pristup predavača i način na koji će se uspjeh ocjenjivati. Nastavnici mogu govoriti ili tipkati te učitati syllabus, nastavne pripreme ili [[rubrics|rubrike]]. Ono što se vraća jest nacrt dokumenta koji pokriva ciljeve, tijek scenarija, likove, uloge i logiku prilagodbe, a koji nastavnik revidira i odobrava kao što bi nastavnu pripremu. Zatim ga grade pet agenata: Intake, Design, Casting Director, Image Generation i Experience Builder, koji sastavlja rezultat za jednog studenta ili cijeli razred.
 
 Za vrijeme rada tri se agenta susreću sa studentom. Mentor aktivira prethodno znanje i iznosi zablude na površinu. Agent za vježbu glumi sugovornika u igri uloga ili učenika u teachbacku, gdje student objašnjava pojam i revidira objašnjenje kad ga se propituje. Agent za povratnu informaciju radi na temelju transkripta, raspravljajući o konkretnim trenucima i o tome kako se učenje nastavlja izvan scenarija. Svaki agent ima lik unutar svijeta i nastavni sloj koji prati ciljeve i prikuplja dokaze, a nastavnik dobiva pojedinačna i zbirna izvješća.
 

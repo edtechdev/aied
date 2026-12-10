@@ -1,10 +1,11 @@
 ---
 title: "Como devo incorporar a alfabetização em IA no meu curso?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
+audience: [instructors, instructional designers]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

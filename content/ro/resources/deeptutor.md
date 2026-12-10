@@ -17,6 +17,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 translation_of: resources/deeptutor
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
@@ -27,7 +28,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 

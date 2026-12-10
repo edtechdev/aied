@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Unachoweza kufanya nacho
 
-Njia sita hupanga mkusanyiko. Programu za kujifunza zinazojitegemea ni shughuli moja inayolengwa ambayo mwanafunzi huifungua, huipitia na kuihamisha — *Pause Before You Prompt* huomba vyanzo muhimu na maswali ya muhimu kabla ya kutumia AI, na *Sentence Sound Lab* hufanya urefu wa sentensi usikika. Programu zenye mchezo na uigaji zinaanzia *Career Futures*, mchezo wa maamuzi kuhusu mfiduo wa AI na kazi unaotumiwa na data hai, hadi *The AI Midway*, sherehe ya majibu ya elimu ya juu yaliyobuniwa papo hapo na yanayopingana kuhusu AI. Miundo ya utafiti na data ya nje huchota kutoka API na kumbukumbu: *The Complaint Atlas* husoma masimulizi ya malalamiko ya mikopo ya wanafunzi ya CFPB kupitia modeli ya Jev ya TypeSafe AI, na *Body of Evidence* huuliza "unajuaje hilo?" katika mifumo tisa ya mwili. [[desirable-difficulties|Ugumu unaostahili]] hukusanya miundo inayowachelewesha wanafunzi kwa makusudi — *Omelas: The Classroom Walk*, *The Focus Classroom*, toleo la uwandani la *Big Two-Hearted River* la Hemingway. Zana za kitivo na ubunifu wa kozi zinajumuisha kijenzi cha miongozo ya kazi kinachozalisha HTML tayari kwa Blackboard. [Galari](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) huongeza utafutaji, lebo za "karibu na wazo langu" na fomu ya maombi ya muundo, hivyo mkusanyiko huwa pia upokeaji wa miundo.
+Njia sita hupanga mkusanyiko. Programu za kujifunza zinazojitegemea ni shughuli moja inayolengwa ambayo mwanafunzi huifungua, huipitia na kuihamisha — *Pause Before You Prompt* huomba vyanzo muhimu na maswali ya muhimu kabla ya kutumia AI, na *Sentence Sound Lab* hufanya urefu wa sentensi usikika. Programu zenye mchezo na [[simulation|uigaji]] zinaanzia *Career Futures*, mchezo wa maamuzi kuhusu mfiduo wa AI na kazi unaotumiwa na data hai, hadi *The AI Midway*, sherehe ya majibu ya [[higher-ed|elimu ya juu]] yaliyobuniwa papo hapo na yanayopingana kuhusu AI. Miundo ya utafiti na data ya nje huchota kutoka API na kumbukumbu: *The Complaint Atlas* husoma masimulizi ya malalamiko ya mikopo ya wanafunzi ya CFPB kupitia modeli ya Jev ya TypeSafe AI, na *Body of Evidence* huuliza "unajuaje hilo?" katika mifumo tisa ya mwili. [[desirable-difficulties|Ugumu unaostahili]] hukusanya miundo inayowachelewesha wanafunzi kwa makusudi — *Omelas: The Classroom Walk*, *The Focus Classroom*, toleo la uwandani la *Big Two-Hearted River* la Hemingway. Zana za kitivo na ubunifu wa kozi zinajumuisha kijenzi cha miongozo ya kazi kinachozalisha HTML tayari kwa Blackboard. [Galari](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) huongeza utafutaji, lebo za "karibu na wazo langu" na fomu ya maombi ya muundo, hivyo mkusanyiko huwa pia upokeaji wa miundo.
 
 ## Ni kwa nani
 

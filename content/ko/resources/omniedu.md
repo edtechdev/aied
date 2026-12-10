@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:55-05:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "4B, 9B, 27B 규모의 공개 K–12 기초 모델로, 지시 혼합물과 데이터 파이프라인, 미세 조정 구성, 평가 도구 모음을 함께 공개했습니다."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
@@ -45,4 +48,4 @@ API 호출이 아니라 직접 들여다볼 수 있는 재현 가능한 K–12 �
 
 ## 참고사항과 유의점
 
-코드는 Apache-2.0이고, 가중치와 모든 제3자 데이터셋 및 벤치마크는 각자의 라이선스를 유지하므로 상업적 배포에는 별도의 검토가 필요합니다. FP8 내려받기 용량이 작다고 해서 서빙 메모리가 줄어드는 것은 아닙니다. Transformers는 로드할 때 블록 단위 FP8 가중치의 압축을 풀 수 있어서 저장소가 그 형식에 vLLM을 가리키는 것이며, 비전 타워는 양자화되지 않은 채 남습니다. 저자들은 [[benchmark|벤치마크]] 점수가 교실 학습 이득을 입증하지 않으며 결과물은 중대한 사용 전에 교육자의 검토가 필요하다고 밝힙니다. 그들 자신의 결과도 고르지 않습니다. 독점 모델이 여전히 스캐폴드 승률에서 앞서고, 지식 상태 진단은 54% 근처에서 멈춥니다.
+코드는 Apache-2.0이고, 가중치와 모든 제3자 데이터셋 및 벤치마크는 각자의 라이선스를 유지하므로 상업적 배포에는 별도의 검토가 필요합니다. FP8 내려받기 용량이 작다고 해서 서빙 메모리가 줄어드는 것은 아닙니다. Transformers는 로드할 때 블록 단위 FP8 가중치의 압축을 풀 수 있어서 저장소가 그 형식에 vLLM을 가리키는 것이며, 비전 타워는 양자화되지 않은 채 남습니다. 저자들은 [[benchmark|벤치마크]] 점수가 교실 [[learning-gains|학습 이득]]을 입증하지 않으며 결과물은 중대한 사용 전에 교육자의 검토가 필요하다고 밝힙니다. 그들 자신의 결과도 고르지 않습니다. 독점 모델이 여전히 스캐폴드 승률에서 앞서고, 지식 상태 진단은 54% 근처에서 멈춥니다.

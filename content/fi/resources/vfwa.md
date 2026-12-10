@@ -1,7 +1,7 @@
 ---
 title: "Äänilähtöinen kirjallinen arviointi"
 created: "2026-11-12T13:52:00-05:00"
-updated: "2026-11-16T19:19:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Kaksivaiheinen arviointimalli ja käyttöönottopas: havainnoitu, arvioimaton tallenne opiskelijan päättelystä ennalta näkemättömästä tehtävästä, jota seuraa kotona tehtävä arvioitu kirjallinen palautus, jossa AI-työkalut ovat vapaasti käytössä, yhdistettynä ensimmäiseen vaiheeseen näyttöarvion kautta, sekä ehdollinen suullinen kuulustelu tapauksissa, joissa yhteys on epäselvä."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Taustalla oleva artikkeli on preprint OSF:ssä, linkitetty samalta sivulta, ja s
 
 ## Kenelle se on tarkoitettu
 
-Korkeakoulujen ohjelma- ja moduulivastaavat, jotka haluavat yhä pidemmän kirjoittamisen merkitsevän mutta eivät enää luota loppuesseeseen päättelyn näyttönä: oikeustiede, terveystieteet, humanistiset tieteet ja kaikki alat, joissa tehtävä on divergentti eikä yksi oikea vastaus. Arvioinnin suunnittelijat, jotka etsivät vaihtoehtoa [[ai-detection|tunnistukselle]], löytävät perustelun esitettynä suoraan. Se ei sovi, jos oppimistavoite on kirjallisen englannin hallinta, retorinen suoritus tai genren hallinta, koska ne on arvioitava suoraan ja luotettavasti.
+[[higher-ed|Korkeakoulujen]] ohjelma- ja moduulivastaavat, jotka haluavat yhä pidemmän kirjoittamisen merkitsevän mutta eivät enää luota loppuesseeseen päättelyn näyttönä: oikeustiede, terveystieteet, humanistiset tieteet ja kaikki alat, joissa tehtävä on divergentti eikä yksi oikea vastaus. Arvioinnin suunnittelijat, jotka etsivät vaihtoehtoa [[ai-detection|tunnistukselle]], löytävät perustelun esitettynä suoraan. Se ei sovi, jos oppimistavoite on kirjallisen englannin hallinta, retorinen suoritus tai genren hallinta, koska ne on arvioitava suoraan ja luotettavasti.
 
 ## Huomioita ja varauksia
 

@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## اس سے آپ کیا کر سکتے ہیں
 
-چار مراحل ان اسکلز کو منظم کرتے ہیں۔ ڈومین تجزیہ اکائیاں نکالتا ہے اور سیکھنے کے اہداف کو جزووں میں تقسیم کرتا ہے؛ ڈھانچے کی تعمیر پیشگی شرط کا تعلق بناتی ہے اور ممکن حالتوں، کناروں اور سیکھنے کے راستوں کی گنتی کرتی ہے؛ اطلاق میں BLIM یا PoLIM کے ساتھ انطباقی جانچ، ذاتی نوعیت کے مواد کی تیاری اور بروقت لیکچر کی منصوبہ بندی شامل ہے؛ دیکھ بھال نصاب بدلنے پر ڈھانچے کو اپ ڈیٹ کرتی ہے۔ ایک توثیقی اسکل ڈھانچے کے استعمال سے پہلے اس کی ریاضیاتی اور تعلیمی خصوصیات جانچتی ہے۔ یہ منصوبہ پائپ لائن کو Knowledge Space Theory، Competence-Based KST، Formal Concept Analysis اور Evidence-Centered Design میں پیوست کرتا ہے، اور اس میں 60 سے زیادہ حوالوں کی کتابیات ہے۔
+چار مراحل ان اسکلز کو منظم کرتے ہیں۔ ڈومین تجزیہ اکائیاں نکالتا ہے اور سیکھنے کے اہداف کو جزووں میں تقسیم کرتا ہے؛ ڈھانچے کی تعمیر پیشگی شرط کا تعلق بناتی ہے اور ممکن حالتوں، کناروں اور سیکھنے کے راستوں کی گنتی کرتی ہے؛ اطلاق میں BLIM یا PoLIM کے ساتھ انطباقی جانچ، ذاتی نوعیت کے مواد کی تیاری اور بروقت لیکچر کی منصوبہ بندی شامل ہے؛ دیکھ بھال [[curriculum-design|نصاب]] بدلنے پر ڈھانچے کو اپ ڈیٹ کرتی ہے۔ ایک توثیقی اسکل ڈھانچے کے استعمال سے پہلے اس کی ریاضیاتی اور تعلیمی خصوصیات جانچتی ہے۔ یہ منصوبہ پائپ لائن کو Knowledge Space Theory، Competence-Based KST، Formal Concept Analysis اور Evidence-Centered Design میں پیوست کرتا ہے، اور اس میں 60 سے زیادہ حوالوں کی کتابیات ہے۔
 
 ## یہ کس کے لیے ہے
 

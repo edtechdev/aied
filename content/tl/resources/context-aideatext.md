@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang libreng tutor sa browser na nagbabasa ng litrato ng kuwaderno, ng PDF o ng teksto, at pagkatapos ay tinatalakay ito sa mag-aaral nang Sokratiko sa Ingles o Espanyol habang iginuguhit ang live na graph ng mga ideyang ikinokonekta niya habang nagsasalita."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -25,7 +25,9 @@ connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffoldin
 translation_of: "resources/context-aideatext"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
@@ -35,11 +37,11 @@ Ang conText ang pinakamalinis na maliit na demonstrasyon ng isang direksyong mad
 
 Sadyang maikli ang loop. Pumapasok ang materyal (hanggang 10 MB, walong pahina ng PDF o 15,000 karakter ng teksto), binabasa ito pabalik ng tutor, at pasalita ang pag-uusap, at sinasabi ng site na hindi naggagrado ang tutor at hindi nagsusulat para sa mag-aaral. Ang graph ang artifact na nagbibigay-halaga sa sesyon pagkatapos: ipinapakita nito kung aling mga ideya ang aktuwal na inilagay ng mag-aaral sa relasyon at alin ang nanatiling maluwag, na isang lubhang mas partikular na bagay na masusuri kaysa isang chat transcript. Maaaring i-export ang sesyon bilang graph XML file at i-upload muli sa ibang araw upang ipagpatuloy, at agad na binubura ito ng delete button; kung hindi, ibinababa ito ng server pagkatapos ng isang oras.
 
-Ang kombinasyong iyon, isang tutor na nagtatanggi sa sagot at isang biswal na talaan ng pangangatwiran, ay nasa loob ng sinusubukang makamit ng [[scaffolding|scaffolding]] at ng [[metacognition|metakognitibong]] pagninilay, at nagbibigay ito sa guro ng isang kongkretong matatanong kaysa isang natapos na sanaysay o tamang bilang. Ang sariling balangkas ng site ay hindi na nagpapatunay ng pag-unawa ang isang tamang resulta kapag kayang gawin ito ng generative AI, kaya kailangang makita ang proseso.
+Ang kombinasyong iyon, isang tutor na nagtatanggi sa sagot at isang biswal na talaan ng pangangatwiran, ay nasa loob ng sinusubukang makamit ng [[scaffolding|scaffolding]] at ng [[metacognition|metakognitibong]] pagninilay, at nagbibigay ito sa [[teacher-role|guro]] ng isang kongkretong matatanong kaysa isang natapos na sanaysay o tamang bilang. Ang sariling balangkas ng site ay hindi na nagpapatunay ng pag-unawa ang isang tamang resulta kapag kayang gawin ito ng [[generative-ai|generative AI]], kaya kailangang makita ang proseso.
 
 ## Para kanino ito
 
-Para sa mga mag-aaral na nag-aaral ng isang babasahin o problem set na gustong tanungin kaysa sagutin para sa kanila, sa mga guro na gusto ng mababang-taya na pagsusuri kung kayang ikonekta ng mag-aaral ang mga ideya, at sa mga tagapagpaunlad ng fakulti na naghahanap ng kongkretong halimbawa ng ebidensya ng proseso. May gabay ang mga guro na naaayon sa kurikulum sa Ingles, Espanyol, Portuges at Pranses; tumatakbo ang kasangkapan mismo sa Ingles at Espanyol, at ang walkthrough video ay sa Espanyol.
+Para sa mga mag-aaral na nag-aaral ng isang babasahin o problem set na gustong tanungin kaysa sagutin para sa kanila, sa mga guro na gusto ng mababang-taya na pagsusuri kung kayang ikonekta ng mag-aaral ang mga ideya, at sa mga tagapagpaunlad ng fakulti na naghahanap ng kongkretong halimbawa ng ebidensya ng proseso. May gabay ang mga guro na naaayon sa [[curriculum-design|kurikulum]] sa Ingles, Espanyol, Portuges at Pranses; tumatakbo ang kasangkapan mismo sa Ingles at Espanyol, at ang walkthrough video ay sa Espanyol.
 
 ## Mga Tala at Paalala
 

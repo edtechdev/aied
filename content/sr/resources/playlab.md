@@ -1,7 +1,7 @@
 ---
 title: "Playlab"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Непрофитна платформа за ствараоце на којој наставници праве, деле и оцењују сопствене AI апликације, утемељене у њиховом курикулуму, покренуте на моделу који сами изаберу, с уграђеном видљивошћу за наставника."
 url: https://www.playlab.ai/
@@ -10,7 +10,7 @@ author_url: https://www.playlab.ai/about
 foundations: [ai-literacy, learning-design, teacher-ai-competency]
 technology: [generative-ai, llm, rag]
 ethics: [privacy, guardrails]
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [free with account]
 last_verified: "2026-09-20"
 level: [k 12, higher ed]
@@ -27,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+
 ---
+
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
 

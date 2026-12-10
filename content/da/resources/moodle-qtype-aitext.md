@@ -1,7 +1,7 @@
 ---
 title: "Moodle AI Text-spørgsmålstype"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:19:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En open source-Moodle-spørgsmålstype (GPL v3), der bedømmer fritekstsvar med en stor sprogmodel ud fra en prompt pr. spørgsmål og et valgfrit bedømmelsesskema, ved hjælp af OpenAI, Azure eller en selvhostet Ollama-model, og viser AI'ens feedback til en menneskelig bedømmer."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Moodle-administratorer og -udviklere, der allerede driver sitet, undervisere, de
 
 ## Noter og forbehold
 
-Open source under GPL v3 eller nyere, men gratis betyder ikke gratis at køre: nogen betaler for model-API'et, og bedømmelsens kvalitet afhænger af modelvalg og promptdesign. Fritekstsvar forlader Moodle-serveren, når en fjernudbyder bruges, så institutionens dataaftale bestemmer, hvad der må sendes; den selvhostede Ollama-rute findes til sites, der ikke kan sende studerendes arbejde ud. Repositoriet angiver ingen offentliggjort nøjagtigheds- eller overensstemmelsesundersøgelse, så pluginnet bør ikke indføres ud fra den antagelse, at LLM-bedømmelse svarer til menneskelig bedømmelse — [[assessment-validity|validitet]] skal fastslås lokalt mod menneskelige scorer, før nogen karakter får vægt. De ledsagende adfærdsformer er en hård afhængighed: installerer man kun spørgsmålstypen, bliver spørgsmålene ubedømmelige.
+[[open-source|Open source]] under GPL v3 eller nyere, men gratis betyder ikke gratis at køre: nogen betaler for model-API'et, og bedømmelsens kvalitet afhænger af modelvalg og [[prompt-engineering|promptdesign]]. Fritekstsvar forlader Moodle-serveren, når en fjernudbyder bruges, så institutionens dataaftale bestemmer, hvad der må sendes; den selvhostede Ollama-rute findes til sites, der ikke kan sende studerendes arbejde ud. Repositoriet angiver ingen offentliggjort nøjagtigheds- eller overensstemmelsesundersøgelse, så pluginnet bør ikke indføres ud fra den antagelse, at [[llm|LLM]]-bedømmelse svarer til menneskelig bedømmelse — [[assessment-validity|validitet]] skal fastslås lokalt mod menneskelige scorer, før nogen karakter får vægt. De ledsagende adfærdsformer er en hård afhængighed: installerer man kun spørgsmålstypen, bliver spørgsmålene ubedømmelige.

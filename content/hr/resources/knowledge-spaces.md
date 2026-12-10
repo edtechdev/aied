@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Što možete raditi s tim
 
-Četiri faze organiziraju vještine. Analiza domene izdvaja jedinice i raščlanjuje ishode učenja; izgradnja strukture gradi odnos preduvjeta i nabraja moguća stanja, rubove i putove učenja; primjena obuhvaća prilagodljivu procjenu s BLIM ili PoLIM, personalizirano stvaranje materijala i pravodobno planiranje predavanja; održavanje ažurira strukturu kada se kurikul promijeni. Vještina validacije provjerava matematička i obrazovna svojstva prije nego se struktura upotrijebi. Projekt temelji taj postupak na Teoriji prostora znanja, KST-u utemeljenom na kompetencijama, formalnoj analizi pojmova i oblikovanju usmjerenom na dokaze, s bibliografijom od više od 60 referenci.
+Četiri faze organiziraju vještine. Analiza domene izdvaja jedinice i raščlanjuje ishode učenja; izgradnja strukture gradi odnos preduvjeta i nabraja moguća stanja, rubove i putove učenja; primjena obuhvaća prilagodljivu procjenu s BLIM ili PoLIM, personalizirano stvaranje materijala i pravodobno planiranje predavanja; održavanje ažurira strukturu kada se [[curriculum-design|kurikul]] promijeni. Vještina validacije provjerava matematička i obrazovna svojstva prije nego se struktura upotrijebi. Projekt temelji taj postupak na Teoriji prostora znanja, KST-u utemeljenom na kompetencijama, formalnoj analizi pojmova i oblikovanju usmjerenom na dokaze, s bibliografijom od više od 60 referenci.
 
 ## Za koga je
 

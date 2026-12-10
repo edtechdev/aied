@@ -1,7 +1,7 @@
 ---
 title: "Hướng dẫn AI theo độ tuổi"
 created: "2026-11-12T14:25:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Một hướng dẫn tương tác của Compass Collaborative thuộc Harvard, ghép chín nhóm tuổi từ 0–2 đến 26–40 với mười lĩnh vực phát triển, và tại mỗi điểm giao hỏi điều gì đang phát triển, có nghiên cứu AI nào, và AI có thể giúp hay cản trở ra sao — một cách rõ ràng như những giả thuyết chứ không phải những phát hiện."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Phần lớn hướng dẫn AI cho giáo dục được viết cho một độ t
 
 ## Bạn có thể làm gì với nó
 
-Chọn một vai trò — người chăm sóc, nhà giáo dục K–12 hoặc giáo dục đại học, quản trị viên, nhà giáo dục trong môi trường lao động, sinh viên, nhà nghiên cứu hoặc nhà hoạch định chính sách — rồi một lĩnh vực phát triển và một nhóm tuổi, và hướng dẫn trả về một mục. Các lĩnh vực chạy từ nền tảng nhận thức, kiến thức và hiểu biết, lập luận và siêu nhận thức, qua ngôn ngữ và năng lực đọc viết, năng lực toán học, sáng tạo, quyền tự chủ và động lực, cảm xúc, hiểu biết xã hội và tương tác, đến các mối quan hệ. Các nhóm tuổi chạy từ 0–2 đến 26–40.
+Chọn một vai trò — người chăm sóc, nhà giáo dục [[k-12|K–12]] hoặc giáo dục đại học, [[administrator|quản trị viên]], nhà giáo dục trong môi trường lao động, sinh viên, nhà nghiên cứu hoặc nhà hoạch định chính sách — rồi một lĩnh vực phát triển và một nhóm tuổi, và hướng dẫn trả về một mục. Các lĩnh vực chạy từ nền tảng nhận thức, kiến thức và hiểu biết, lập luận và [[metacognition|siêu nhận thức]], qua ngôn ngữ và năng lực đọc viết, năng lực toán học, [[creativity|sáng tạo]], quyền tự chủ và động lực, cảm xúc, hiểu biết xã hội và tương tác, đến các mối quan hệ. Các nhóm tuổi chạy từ 0–2 đến 26–40.
 
-Mỗi mục có cùng một hình dạng: một tóm tắt nhanh, một bộ khuyến nghị được đánh số, các quá trình và cột mốc phát triển mà nghiên cứu đã xác lập cho độ tuổi đó, rồi hai phần suy đoán — AI có thể cản trở thế nào và AI có thể giúp thế nào — tiếp theo là tài liệu đọc thêm. Một ví dụ đã triển khai ở nhóm 15–17 cho lập luận và siêu nhận thức khuyến nghị yêu cầu thiếu niên đưa ra lần thử đầu tiên và mức tự tin tự nêu trước khi cho phép dùng AI, sau đó để các em dùng phản hồi của AI trên bản nháp của chính mình để tìm bằng chứng còn thiếu hoặc luận cứ yếu. Các mục có thể được tải xuống dưới dạng PDF.
+Mỗi mục có cùng một hình dạng: một tóm tắt nhanh, một bộ khuyến nghị được đánh số, các quá trình và cột mốc phát triển mà nghiên cứu đã xác lập cho độ tuổi đó, rồi hai phần suy đoán — AI có thể cản trở thế nào và AI có thể giúp thế nào — tiếp theo là tài liệu đọc thêm. Một ví dụ đã triển khai ở nhóm 15–17 cho lập luận và siêu nhận thức khuyến nghị yêu cầu thiếu niên đưa ra lần thử đầu tiên và mức tự tin tự nêu trước khi cho phép dùng AI, sau đó để các em dùng [[ai-feedback-quality|phản hồi của AI]] trên bản nháp của chính mình để tìm bằng chứng còn thiếu hoặc luận cứ yếu. Các mục có thể được tải xuống dưới dạng PDF.
 
 ## Dành cho ai
 
@@ -48,7 +48,7 @@ Các nhà giáo dục [[early-childhood-elementary-ai-education|mầm non]] và 
 
 ## Ghi chú và lưu ý
 
-Hướng dẫn trung thực về địa vị của chính nó. Các tác giả gọi các mục là những giả thuyết được dựng bằng lập luận abductive (suy luận tới giải thích tốt nhất) từ khoa học phát triển đã xác lập, cộng với nghiên cứu AI sớm và thường nhỏ — không phải hướng dẫn kết luận, vì bằng chứng hệ thống về cách AI định hình một tâm trí đang phát triển có thể mất cả một thập kỷ. Công cụ này mô hình hóa sự cân nhắc cẩn trọng thay vì báo cáo các hiệu ứng.
+Hướng dẫn trung thực về địa vị của chính nó. Các tác giả gọi các mục là những giả thuyết được dựng bằng lập luận abductive (suy luận tới giải thích tốt nhất) từ [[developmental-psychology|khoa học phát triển]] đã xác lập, cộng với nghiên cứu AI sớm và thường nhỏ — không phải hướng dẫn kết luận, vì bằng chứng hệ thống về cách AI định hình một tâm trí đang phát triển có thể mất cả một thập kỷ. Công cụ này mô hình hóa sự cân nhắc cẩn trọng thay vì báo cáo các hiệu ứng.
 
 Hai giới hạn nữa quan trọng với việc dạy học. Các khuyến nghị là gợi ý thiết kế, không phải can thiệp đã kiểm nghiệm; không có gì trên trang báo cáo một kết quả đo lường. Và cấu trúc nhóm tuổi áp một lưới thô lên sự phát triển vốn khác nhau ngay trong cùng nhóm, giữa các nền văn hóa và giữa các bối cảnh, điều mà chính hướng dẫn thừa nhận.
 

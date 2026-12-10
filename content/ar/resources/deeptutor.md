@@ -5,7 +5,7 @@ type: resource
 summary: "الإصدار مفتوح المصدر من إطار DeepTutor للتدريس الوكيلي: مساحة عمل واحدة للتدريس وتوليد الأسئلة وتدريب الإتقان والبحث والتصوير، مع ذاكرة متعلم قابلة للفحص."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"
@@ -17,6 +17,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 translation_of: resources/deeptutor
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
@@ -35,7 +36,9 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 

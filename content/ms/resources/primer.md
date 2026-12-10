@@ -1,7 +1,7 @@
 ---
 title: "Primer"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/primer"
 source_updated: "2026-11-13T17:40:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -35,7 +35,7 @@ Primer ialah [[open-source|sistem sumber terbuka]] untuk membina [[simulation|si
 
 ## Apa yang boleh anda lakukan dengannya
 
-Temu bual berjalan satu soalan pada satu masa: pelajaran, tahap dan pengetahuan sedia ada pelajar, salah faham lazim, pendekatan pensyarah, dan cara kejayaan akan ditaksir. Pendidik boleh bercakap atau menaip, dan boleh memuat naik sukatan pelajaran, rancangan pelajaran atau [[rubrics|rubrik]]. Yang kembali ialah dokumen reka bentuk yang merangkumi objektif, aliran senario, watak, taruhan dan logik penyesuaian, yang disemak dan diluluskan pendidik seperti mereka meluluskan rancangan pelajaran. Lima agen kemudian membinanya: Intake, Design, Casting Director, Image Generation, dan Experience Builder, yang memasang hasilnya untuk seorang pelajar atau seluruh kelas.
+Temu bual berjalan satu soalan pada satu masa: pelajaran, tahap dan [[prior-knowledge|pengetahuan sedia ada]] pelajar, [[misconceptions|salah faham]] lazim, pendekatan pensyarah, dan cara kejayaan akan ditaksir. Pendidik boleh bercakap atau menaip, dan boleh memuat naik sukatan pelajaran, rancangan pelajaran atau [[rubrics|rubrik]]. Yang kembali ialah dokumen reka bentuk yang merangkumi objektif, aliran senario, watak, taruhan dan logik penyesuaian, yang disemak dan diluluskan pendidik seperti mereka meluluskan rancangan pelajaran. Lima agen kemudian membinanya: Intake, Design, Casting Director, Image Generation, dan Experience Builder, yang memasang hasilnya untuk seorang pelajar atau seluruh kelas.
 
 Semasa berjalan, tiga agen berhadapan dengan pelajar. Seorang mentor mengaktifkan pengetahuan sedia ada dan mencungkil salah faham. Agen latihan memainkan rakan main peranan atau tutee teachback, di mana pelajar menerangkan sesuatu konsep dan menyemak semula penerangan itu apabila dipersoal. Agen maklum balas bekerja daripada transkrip, membincangkan detik tertentu dan cara pembelajaran itu berterusan di luar senario. Setiap agen mempunyai watak dalam dunia dan lapisan pengajaran yang menjejaki matlamat dan mengumpul bukti, dan pendidik mendapat laporan individu dan agregat.
 

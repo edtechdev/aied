@@ -1,14 +1,14 @@
 ---
 title: "teacher.dev"
 created: "2026-10-24T10:29:00-04:00"
-updated: "2026-10-30T08:53:00-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "एक गैर-लाभकारी स्टूडियो जो सार्वजनिक निर्माण-क्रम के हर दिन एक निःशुल्क कक्षा ऐप प्रकाशित करता है, मुद्रण-योग्य आकृति जनरेटर से लेकर शांत-समय सफ़ारी और लोकल-फर्स्ट हॉल पास तक।"
 url: https://www.teacher.dev/
 source_code: https://github.com/teacherdotdev
 author: "teacher.dev"
 author_url: https://www.teacher.dev/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 license: "Apache-2.0 (the app source code)"
 last_verified: "2026-10-24"
@@ -34,7 +34,9 @@ translation_of: resources/teacher-dev
 source_updated: "2026-10-24T10:44:33-04:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [edtech-platform, accessibility, game-based-learning, student-engagement, special-education, student-ai-interaction, math-education, science-education, physics-education, chemistry-education, stem-education, english-education]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

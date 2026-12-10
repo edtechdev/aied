@@ -6,7 +6,7 @@ summary: "AI کوڈنگ اسسٹنٹ کے ساتھ جامد تعلیمی ویب 
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -16,7 +16,7 @@ ethics: [accessibility, privacy]
 audience: [instructors, instructional designers, faculty developers]
 level: [k 12, higher ed]
 connected_resources: [vibes-diy, fpds-apps-and-resources]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/vibe-coding-center
 source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -31,11 +31,13 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
+
 ---
+
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
-**The Vibe-Coding Center** Miguel Guhlin کی مفت فیلڈ گائیڈ ہے اُس استاد کے لیے جو AI کوڈنگ اسسٹنٹ کے ساتھ [[vibe-coding|وائب کوڈنگ]] کرتے ہوئے چھوٹی جامد تعلیمی سائٹ بنانا چاہتا ہے — ایگزٹ ٹکٹ، کوئز، کلاس پورٹ فولیو — بغیر اس کے کہ کوئی بے پردہ API کلید یا طلبہ کا ڈیٹا بھی ساتھ چلا جائے۔
+**The Vibe-Coding Center** Miguel Guhlin کی مفت فیلڈ گائیڈ ہے اُس [[teacher-role|استاد]] کے لیے جو AI کوڈنگ اسسٹنٹ کے ساتھ [[vibe-coding|وائب کوڈنگ]] کرتے ہوئے چھوٹی جامد تعلیمی سائٹ بنانا چاہتا ہے — ایگزٹ ٹکٹ، کوئز، کلاس پورٹ فولیو — بغیر اس کے کہ کوئی بے پردہ API کلید یا طلبہ کا ڈیٹا بھی ساتھ چلا جائے۔
 
 ## اس سے آپ کیا کر سکتے ہیں
 
@@ -47,7 +49,7 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 
 ## یہ کس کے لیے ہے
 
-K-12 اور اعلیٰ تعلیم کے وہ اساتذہ اور [[learning-design|انسٹرکشنل ڈیزائنرز]] جو بتا سکتے ہیں کہ انہیں کون سا ٹول چاہیے اور اسسٹنٹ نے جو بنایا اسے جانچنے کو تیار ہیں۔ یہ ایسے شعبے کے لیے بھی موزوں ہے جو چاہتا ہے کہ کوئی طالب علم کے سامنے ٹول شائع کرنے سے پہلے ایک مشترک چیک لسٹ ہو، اور ان اساتذہ کے لیے جو [[ai-literacy|AI لٹریسی]] تنقید کے بجائے بنانے سے سکھاتے ہیں۔
+[[k-12|K-12]] اور [[higher-ed|اعلیٰ تعلیم]] کے وہ اساتذہ اور [[learning-design|انسٹرکشنل ڈیزائنرز]] جو بتا سکتے ہیں کہ انہیں کون سا ٹول چاہیے اور اسسٹنٹ نے جو بنایا اسے جانچنے کو تیار ہیں۔ یہ ایسے شعبے کے لیے بھی موزوں ہے جو چاہتا ہے کہ کوئی طالب علم کے سامنے ٹول شائع کرنے سے پہلے ایک مشترک چیک لسٹ ہو، اور ان اساتذہ کے لیے جو [[ai-literacy|AI لٹریسی]] تنقید کے بجائے بنانے سے سکھاتے ہیں۔
 
 ## نوٹس اور احتیاطیں
 

@@ -5,7 +5,7 @@ type: resource
 summary: "Toleo la chanzo huria la mfumo wa ualimu wa wakala wa DeepTutor: nafasi moja ya kazi kwa ualimu, uzalishaji wa maswali, mazoezi ya umahiri, utafiti na taswira, pamoja na kumbukumbu ya mwanafunzi inayoweza kukaguliwa."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"
@@ -17,6 +17,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 translation_of: resources/deeptutor
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
@@ -27,7 +28,9 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 

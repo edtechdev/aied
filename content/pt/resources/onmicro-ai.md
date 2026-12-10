@@ -1,13 +1,13 @@
 ---
 title: "OnMicro.AI"
 created: "2026-09-23T17:45:00-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um construtor sem código que permite educadores criar aplicativos de IA focados, publicá-los por link, embuti-los em um LMS via LTI e ver como os estudantes os usam."
 url: https://onmicro.ai/
 source_code: https://github.com/onmicroai/micro_ai
 author: "The OnMicro.AI project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "AGPL-3.0"
 last_verified: "2026-09-23"
@@ -28,7 +28,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, learning-design, open-source, intelligent-tutoring, scaffolding, ai-literacy, edtech-platform]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

@@ -1,8 +1,9 @@
 ---
 title: "ما أفضل الممارسات لتطوير مدرّس آلي فعال؟"
 created: "2026-10-12T20:45:00-04:00"
-updated: "2026-11-15T16:08:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 74
 type: faq
 foundations: [learner-identity]
@@ -25,7 +26,9 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 

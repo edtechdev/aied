@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:34:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En lärarkontrollerad plattform för AI-återkoppling på högskoleuppsatser: återkopplingspromptar hämtade från ett OER-bibliotek med 200+ typer, strukturerade studentreflektioner över varje AI-förslag, en lärarinstrumentpanel med en AI-genererad klassammanfattning och LTI-integration med Canvas, Blackboard och Moodle."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-MyEssayFeedback placerar läraren mellan studenten och modellen. I stället för att ge studenterna en allmän chattbot sätter en lärare en uppgift, väljer vilka slags återkoppling AI:n får ge och läser sedan både utkasten och studenternas skriftliga reflektioner över vad AI:n sade. Designen satsar på att värdet av [[feedback|AI-återkoppling]] ligger i den revideringskonversation den startar, inte i mängden kommentarer den producerar.
+MyEssayFeedback placerar läraren mellan studenten och modellen. I stället för att ge studenterna en allmän [[conversational-ai|chattbot]] sätter en lärare en uppgift, väljer vilka slags återkoppling AI:n får ge och läser sedan både utkasten och studenternas skriftliga reflektioner över vad AI:n sade. Designen satsar på att värdet av [[feedback|AI-återkoppling]] ligger i den revideringskonversation den startar, inte i mängden kommentarer den producerar.
 
 ## Vad du kan göra med den
 
@@ -43,8 +45,8 @@ Reflektionssteget är den del som är värd att studera: det är ett uttalat fö
 
 ## Vem den är för
 
-Lärare i förstaårets skrivkurser och engelska institutioner som vill ha AI-återkoppling utan att avstå kontrollen över vad den säger; skrivcentrum som kompletterar mänsklig handledning; enskilda studenter som vill ha strukturerad återkoppling på ett utkast utan koppling till en kurs; och hemundervisande föräldrar. Grundaren Eric Kean har undervisat vid Western Washington University i två decennier och utvecklar öppen utbildningsteknik; Anna Mills, en skrivlärare vars arbete om AI-skrivande citeras brett, är rådgivare till projektet och skrev dess reflektionsmallar.
+Lärare i förstaårets skrivkurser och engelska institutioner som vill ha AI-återkoppling utan att avstå kontrollen över vad den säger; skrivcentrum som kompletterar mänsklig handledning; enskilda studenter som vill ha strukturerad återkoppling på ett utkast utan koppling till en kurs; och hemundervisande [[parents-and-families|föräldrar]]. Grundaren Eric Kean har undervisat vid Western Washington University i två decennier och utvecklar öppen utbildningsteknik; Anna Mills, en skrivlärare vars arbete om AI-skrivande citeras brett, är rådgivare till projektet och skrev dess reflektionsmallar.
 
 ## Noteringar och förbehåll
 
-Sajten rapporterar 12 000+ studenter, 700+ kurser och 41 000+ granskade uppsatser – siffror från leverantören, inte en oberoende revision. FERPA-efterlevnad, GDPR-beredskap och tillgänglighet är likaså leverantörens egna påståenden; uppsatser går via Azure OpenAI, och sajten uppger att de inte används för att träna modeller, vilket ett distrikt bör bekräfta i personuppgiftsbiträdesavtalet i stället för att ta från marknadsföringssidan. Prissättningen är freemium och varierar efter målgrupp: en gratis första termin för nya lärare (på begäran, begränsat till tre per skola), cirka \$12–15 per student och termin därefter, och en betald nivå per granskning för enskilda studenter med den första granskningen gratis. Jämförelsetabellen mot ChatGPT Plus, Packback och Grammarly är leverantörens egen. Ett partnerskap med UC Davis i PAIRR-projektet är ett forskningssamarbete, inte publicerade bevis för att plattformen förbättrar skrivande.
+Sajten rapporterar 12 000+ studenter, 700+ kurser och 41 000+ granskade uppsatser – siffror från leverantören, inte en oberoende revision. FERPA-efterlevnad, GDPR-beredskap och tillgänglighet är likaså leverantörens egna påståenden; uppsatser går via Azure OpenAI, och sajten uppger att de inte används för att träna modeller, vilket ett distrikt bör bekräfta i personuppgiftsbiträdesavtalet i stället för att ta från marknadsföringssidan. Prissättningen är freemium och varierar efter målgrupp: en gratis första termin för nya lärare (på begäran, begränsat till tre per skola), cirka \$12–15 per student och termin därefter, och en betald nivå per granskning för enskilda studenter med den första granskningen gratis. Jämförelsetabellen mot [[generative-ai|ChatGPT]] Plus, Packback och Grammarly är leverantörens egen. Ett partnerskap med UC Davis i PAIRR-projektet är ett forskningssamarbete, inte publicerade bevis för att plattformen förbättrar skrivande.

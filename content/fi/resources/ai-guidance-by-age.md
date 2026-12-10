@@ -1,7 +1,7 @@
 ---
 title: "AI-ohjeistus iän mukaan"
 created: "2026-11-12T13:54:00-05:00"
-updated: "2026-11-16T19:19:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Harvardin Compass Collaborativen interaktiivinen opas, joka yhdistää yhdeksän ikähaarukkaa väliltä 0–2 välille 26–40 kymmeneen kehitykselliseen alueeseen ja kysyy jokaisessa leikkauspisteessä, mitä on kehittymässä, mitä AI-tutkimusta on olemassa ja miten AI voi auttaa tai haitata – nimenomaisesti hypoteeseina eikä löydöksinä."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Suurin osa koulutuksen AI-ohjeistuksesta on kirjoitettu yhdelle ikäryhmälle ta
 
 ## Mitä sillä voi tehdä
 
-Valitse rooli – huoltaja, varhaiskasvatuksen tai perusopetuksen opettaja, korkeakouluopettaja, rehtori tai hallinnon edustaja, työelämäopettaja, opiskelija, tutkija tai päättäjä – sitten kehityksellinen alue ja ikähaarukka, ja opas palauttaa yhden merkinnän. Alueet ulottuvat kognitiivisista perustoista, tiedosta ja ymmärryksestä sekä päättelystä ja metakognitiosta kielen ja lukutaidon, numeerisen osaamisen, luovuuden, toimijuuden ja motivaation, tunteen, sosiaalisen ymmärryksen ja vuorovaikutuksen kautta ihmissuhteisiin. Haarukat ulottuvat 0–2:sta 26–40:een.
+Valitse rooli – huoltaja, [[k-12|varhaiskasvatuksen tai perusopetuksen opettaja]], korkeakouluopettaja, rehtori tai [[administrator|hallinnon edustaja]], työelämäopettaja, opiskelija, tutkija tai päättäjä – sitten kehityksellinen alue ja ikähaarukka, ja opas palauttaa yhden merkinnän. Alueet ulottuvat kognitiivisista perustoista, tiedosta ja ymmärryksestä sekä päättelystä ja [[metacognition|metakognitiosta]] kielen ja lukutaidon, numeerisen osaamisen, [[creativity|luovuuden]], toimijuuden ja motivaation, tunteen, sosiaalisen ymmärryksen ja vuorovaikutuksen kautta ihmissuhteisiin. Haarukat ulottuvat 0–2:sta 26–40:een.
 
-Jokaisella merkinnällä on sama muoto: nopea tiivistelmä, numeroitu joukko suosituksia, kehitysprosessit ja virstanpylväät, jotka tutkimus jo vahvistaa kyseiselle iälle, sitten kaksi spekulatiivista osiota – miten AI voi haitata ja miten AI voi auttaa – ja lopuksi lisälukemistoa. Työstetty esimerkki iässä 15–17 päättelyn ja metakognition alueella suosittelee, että nuorelta pyydetään ensimmäinen yritys ja ilmoitettu varmuustaso ennen AI:n sallimista, ja että hän sen jälkeen käyttää AI-palautetta omasta luonnoksestaan puuttuvien todisteiden tai heikkojen perustelujen löytämiseen. Merkinnät voi ladata PDF:nä.
+Jokaisella merkinnällä on sama muoto: nopea tiivistelmä, numeroitu joukko suosituksia, kehitysprosessit ja virstanpylväät, jotka tutkimus jo vahvistaa kyseiselle iälle, sitten kaksi spekulatiivista osiota – miten AI voi haitata ja miten AI voi auttaa – ja lopuksi lisälukemistoa. Työstetty esimerkki iässä 15–17 päättelyn ja metakognition alueella suosittelee, että nuorelta pyydetään ensimmäinen yritys ja ilmoitettu varmuustaso ennen AI:n sallimista, ja että hän sen jälkeen käyttää [[ai-feedback-quality|AI-palautetta]] omasta luonnoksestaan puuttuvien todisteiden tai heikkojen perustelujen löytämiseen. Merkinnät voi ladata PDF:nä.
 
 ## Kenelle se on tarkoitettu
 
@@ -48,7 +48,7 @@ Jokaisella merkinnällä on sama muoto: nopea tiivistelmä, numeroitu joukko suo
 
 ## Huomioita ja varauksia
 
-Ohjeistus on rehellinen omasta asemastaan. Sen tekijät kutsuvat merkintöjä hypoteeseiksi, jotka on rakennettu abduktiivisella päättelyllä vakiintuneesta kehitystieteestä sekä varhaisesta, usein pienestä, AI-tutkimuksesta – ei lopulliseksi ohjeeksi, koska järjestelmällinen näyttö siitä, miten AI muovaa kehittyvää mieltä, voi kestää vuosikymmenen. Työkalu mallintaa huolellista harkintaa sen sijaan, että se raportoisi vaikutuksia.
+Ohjeistus on rehellinen omasta asemastaan. Sen tekijät kutsuvat merkintöjä hypoteeseiksi, jotka on rakennettu abduktiivisella päättelyllä vakiintuneesta [[developmental-psychology|kehitystieteestä]] sekä varhaisesta, usein pienestä, AI-tutkimuksesta – ei lopulliseksi ohjeeksi, koska järjestelmällinen näyttö siitä, miten AI muovaa kehittyvää mieltä, voi kestää vuosikymmenen. Työkalu mallintaa huolellista harkintaa sen sijaan, että se raportoisi vaikutuksia.
 
 Kaksi muuta rajaa ovat opetuksen kannalta merkityksellisiä. Suositukset ovat suunnittelukehotteita, eivät testattuja interventioita; mikään sivustolla ei raportoi tulosta. Ja ikähaarukkarakenne asettaa kehitykselle karkean ruudukon, joka vaihtelee haarukoiden sisällä, kulttuurien ja kontekstien välillä, minkä opas itse myöntää.
 

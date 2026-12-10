@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Co można z tym zrobić
 
-Sześć ścieżek porządkuje kolekcję. Samodzielne aplikacje do nauki to jedna skupiona aktywność, którą student otwiera, przerabia i eksportuje — *Pause Before You Prompt* prosi o krytyczne źródła i pytania, które mają znaczenie przed użyciem AI, a *Sentence Sound Lab* czyni długość zdania słyszalną. Aplikacje grywalizowane i symulacje biegną od *Career Futures*, gry decyzyjnej o ekspozycji na AI i pracę zasilanej danymi na żywo, po *The AI Midway*, karnawał improwizowanych i sprzecznych odpowiedzi szkolnictwa wyższego na AI. Aplikacje badawcze i oparte na danych zewnętrznych czerpią z API i archiwów: *The Complaint Atlas* czyta narracje skarg studenckich na kredyty z CFPB przez model Jev firmy TypeSafe AI, a *Body of Evidence* pyta „skąd to wiesz?” w dziewięciu układach ciała. [[desirable-difficulties|Pożądane trudności]] gromadzą aplikacje, które celowo zwalniają studentów — *Omelas: The Classroom Walk*, *The Focus Classroom*, wydanie terenowe *Big Two-Hearted River* Hemingwaya. Narzędzia dla kadry i projektowania kursów obejmują generator wytycznych zadania, który zwraca HTML gotowy dla Blackboard. [Galeria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) dodaje wyszukiwanie, tagi „blisko mojego pomysłu” i formularz zgłoszenia pomysłu, więc kolekcja służy zarazem jako przyjmowanie projektów.
+Sześć ścieżek porządkuje kolekcję. Samodzielne aplikacje do nauki to jedna skupiona aktywność, którą student otwiera, przerabia i eksportuje — *Pause Before You Prompt* prosi o krytyczne źródła i pytania, które mają znaczenie przed użyciem AI, a *Sentence Sound Lab* czyni długość zdania słyszalną. Aplikacje grywalizowane i [[simulation|symulacje]] biegną od *Career Futures*, gry decyzyjnej o ekspozycji na AI i pracę zasilanej danymi na żywo, po *The AI Midway*, karnawał improwizowanych i sprzecznych odpowiedzi [[higher-ed|szkolnictwa wyższego]] na AI. Aplikacje badawcze i oparte na danych zewnętrznych czerpią z API i archiwów: *The Complaint Atlas* czyta narracje skarg studenckich na kredyty z CFPB przez model Jev firmy TypeSafe AI, a *Body of Evidence* pyta „skąd to wiesz?” w dziewięciu układach ciała. [[desirable-difficulties|Pożądane trudności]] gromadzą aplikacje, które celowo zwalniają studentów — *Omelas: The Classroom Walk*, *The Focus Classroom*, wydanie terenowe *Big Two-Hearted River* Hemingwaya. Narzędzia dla kadry i projektowania kursów obejmują generator wytycznych zadania, który zwraca HTML gotowy dla Blackboard. [Galeria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) dodaje wyszukiwanie, tagi „blisko mojego pomysłu” i formularz zgłoszenia pomysłu, więc kolekcja służy zarazem jako przyjmowanie projektów.
 
 ## Dla kogo jest przeznaczone
 

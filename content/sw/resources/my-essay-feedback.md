@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:42:00-05:00"
-updated: "2026-11-16T19:27:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Jukwaa la maoni ya AI linalodhibitiwa na mwalimu kwa insha za chuo: ilani za maoni kutoka maktaba ya OER ya aina 200+, tafakari za wanafunzi zilizopangwa kwa kila pendekezo la AI, dashibodi ya mwalimu yenye muhtasari wa darasa wa AI, na muunganisho wa LTI na Canvas, Blackboard na Moodle."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-MyEssayFeedback humweka mwalimu kati ya mwanafunzi na modeli. Badala ya kumpa mwanafunzi chatbot ya jumla, mwalimu huweka kazi, huchagua aina za maoni ambazo AI inaweza kutoa, kisha husoma rasimu na tafakari zilizoandikwa na wanafunzi kuhusu kile AI ilichosema. Muundo unaweka dau kwamba thamani ya [[feedback|maoni ya AI]] iko katika mazungumzo ya marekebisho inayoanzisha, si katika wingi wa maoni inayozalisha.
+MyEssayFeedback humweka mwalimu kati ya mwanafunzi na modeli. Badala ya kumpa mwanafunzi [[conversational-ai|chatbot]] ya jumla, mwalimu huweka kazi, huchagua aina za maoni ambazo AI inaweza kutoa, kisha husoma rasimu na tafakari zilizoandikwa na wanafunzi kuhusu kile AI ilichosema. Muundo unaweka dau kwamba thamani ya [[feedback|maoni ya AI]] iko katika mazungumzo ya marekebisho inayoanzisha, si katika wingi wa maoni inayozalisha.
 
 ## Unachoweza kufanya nacho
 
@@ -43,8 +45,8 @@ Hatua ya tafakari ndiyo sehemu inayostahili kusomwa: ni jaribio la wazi la kufan
 
 ## Ni kwa nani
 
-Waalimu wa uandishi wa mwaka wa kwanza na idara za Kiingereza zinazotaka maoni ya AI bila kukabidhi udhibiti wa kile inachosema; vituo vya uandishi vinavyoongeza mafunzo ya binadamu; wanafunzi binafsi wanaotaka maoni yaliyopangwa juu ya rasimu bila kozi; na wazazi wanaofundisha nyumbani. Mwanzilishi, Eric Kean, amefundisha katika Chuo Kikuu cha Western Washington kwa miongo miwili na anaendeleza teknolojia ya elimu huria; Anna Mills, mwalimu wa uandishi ambaye kazi yake ya uandishi wa AI inatajwa sana, anashauri mradi na aliandika violezo vyake vya tafakari.
+Waalimu wa uandishi wa mwaka wa kwanza na idara za Kiingereza zinazotaka maoni ya AI bila kukabidhi udhibiti wa kile inachosema; vituo vya uandishi vinavyoongeza mafunzo ya binadamu; wanafunzi binafsi wanaotaka maoni yaliyopangwa juu ya rasimu bila kozi; na [[parents-and-families|wazazi]] wanaofundisha nyumbani. Mwanzilishi, Eric Kean, amefundisha katika Chuo Kikuu cha Western Washington kwa miongo miwili na anaendeleza teknolojia ya elimu huria; Anna Mills, mwalimu wa uandishi ambaye kazi yake ya uandishi wa AI inatajwa sana, anashauri mradi na aliandika violezo vyake vya tafakari.
 
 ## Vidokezo na tahadhari
 
-Tovuti inaripoti wanafunzi 12,000+, kozi 700+ na insha 41,000+ zilizopitiwa — takwimu zinazoripotiwa na muuzaji, si ukaguzi huru. Utiifu wa FERPA, utayari wa GDPR na upatikanaji pia ni madai ya muuzaji mwenyewe; insha hupitia Azure OpenAI, na tovuti inasema hazitumiki kufunza modeli, jambo ambalo wilaya inapaswa kulithibitisha katika makubaliano ya usindikaji wa data badala ya kulichukua kutoka ukurasa wa masoko. Bei ni freemium na hubadilika kwa hadhira: muhula wa kwanza bure kwa waalimu wapya (kwa ombi, ukiwa mdogo kwa watatu kwa shule), takriban \$12–15 kwa mwanafunzi kwa muhula baadaye, na daraja la kulipia kwa kila mapitio kwa wanafunzi binafsi likiwa na mapitio ya kwanza bure. Jedwali la ulinganisho na ChatGPT Plus, Packback na Grammarly ni la muuzaji mwenyewe. Ushirikiano na UC Davis katika mradi wa PAIRR ni ushirikiano wa utafiti, si ushahidi uliochapishwa kwamba jukwaa huboresha uandishi.
+Tovuti inaripoti wanafunzi 12,000+, kozi 700+ na insha 41,000+ zilizopitiwa — takwimu zinazoripotiwa na muuzaji, si ukaguzi huru. Utiifu wa FERPA, utayari wa GDPR na upatikanaji pia ni madai ya muuzaji mwenyewe; insha hupitia Azure OpenAI, na tovuti inasema hazitumiki kufunza modeli, jambo ambalo wilaya inapaswa kulithibitisha katika makubaliano ya usindikaji wa data badala ya kulichukua kutoka ukurasa wa masoko. Bei ni freemium na hubadilika kwa hadhira: muhula wa kwanza bure kwa waalimu wapya (kwa ombi, ukiwa mdogo kwa watatu kwa shule), takriban \$12–15 kwa mwanafunzi kwa muhula baadaye, na daraja la kulipia kwa kila mapitio kwa wanafunzi binafsi likiwa na mapitio ya kwanza bure. Jedwali la ulinganisho na [[generative-ai|ChatGPT]] Plus, Packback na Grammarly ni la muuzaji mwenyewe. Ushirikiano na UC Davis katika mradi wa PAIRR ni ushirikiano wa utafiti, si ushahidi uliochapishwa kwamba jukwaa huboresha uandishi.

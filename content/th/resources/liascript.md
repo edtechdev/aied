@@ -1,7 +1,7 @@
 ---
 title: "LiaScript"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ภาษาถิ่นของ Markdown แบบเปิดที่เปลี่ยนไฟล์ข้อความธรรมดาให้เป็นคอร์สแบบปฏิสัมพันธ์ในเบราว์เซอร์ พร้อมแบบทดสอบและโค้ดที่รันได้ และมีผู้ช่วยแบบหลายเอเจนต์สำหรับสร้างคอร์สด้วยภาษานี้"
 url: https://liascript.github.io/
@@ -27,8 +27,11 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_resources: [lesson-md]
+connected_videos: [liascript-hello]
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
+
 ---
+
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 

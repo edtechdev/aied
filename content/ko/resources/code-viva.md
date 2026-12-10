@@ -1,13 +1,13 @@
 ---
 title: "Code Viva"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "프로그래밍 수업의 모든 학생에게 구두 코드 방어의 서면·시간제 버전을 돌려 주고, 교수자가 승인할 점수안을 인용 근거와 함께 제시하는 무료 브라우저 도구입니다."
 url: https://code-viva.netlify.app/
 author: "Code Viva"
 author_url: https://code-viva.netlify.app/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-10-24"
 foundations: [academic-integrity]
@@ -25,7 +25,9 @@ translation_of: resources/code-viva
 source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

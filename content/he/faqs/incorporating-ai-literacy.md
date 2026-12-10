@@ -3,11 +3,12 @@ title: "כיצד ישלב אוריינות AI בקורס שלי?"
 created: "2026-10-12T21:25:00-04:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
+audience: [instructors, instructional designers]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
 level: [higher ed]
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 translation_of: faqs/incorporating-ai-literacy
 source_updated: "2026-11-20T07:39:42-05:00"
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 

@@ -1,14 +1,14 @@
 ---
 title: "Pustaka Prompt eLearning dan ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dua repositori desain instruksional karya Sunil Iyer: pustaka 22 prompt AI siap salin-tempel yang masing-masing ditandai teori belajar yang diterapkannya, dan ActionMap Prompt Studio, pembangun khusus peramban yang mengubah tujuan kinerja dan SOP menjadi prompt JSON lalu merender balasan model dalam cangkang aksesibel yang tetap."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-**Pustaka Prompt eLearning** adalah repositori GitHub karya Sunil Iyer yang mengumpulkan [[prompt-engineering|prompt AI]] yang ditulis untuk perancang instruksional, pengembang eLearning, dan manajer proyek L&D. Dua puluh dua berkas prompt berada dalam 7 folder kategori — desain instruksional, pengembangan konten, Articulate Storyline dan Rise, penilaian, manajemen proyek, jaminan mutu dan tinjauan, serta media AI. Setiap berkas adalah blok salin-tempel dengan placeholder dalam tanda kurung siku, dan setiap berkas menyebutkan teori belajar yang diterapkannya; dokumen referensi pendamping mendaftar 60 teori dalam 6 keluarga. Kerangka pemikiran penulis adalah bahwa prompt generik menghasilkan konten yang tampak instruksional tanpa berakar pada cara orang belajar, dan bahwa menandai setiap prompt dengan teori yang disebutkan adalah yang membuat kumpulan ini dapat digunakan.
+**Pustaka Prompt eLearning** adalah repositori GitHub karya Sunil Iyer yang mengumpulkan [[prompt-engineering|prompt AI]] yang ditulis untuk perancang instruksional, pengembang eLearning, dan manajer proyek L&D. Dua puluh dua berkas prompt berada dalam 7 folder kategori — [[learning-design|desain instruksional]], pengembangan konten, Articulate Storyline dan Rise, penilaian, manajemen proyek, jaminan mutu dan tinjauan, serta media AI. Setiap berkas adalah blok salin-tempel dengan placeholder dalam tanda kurung siku, dan setiap berkas menyebutkan [[learning-theories|teori belajar]] yang diterapkannya; dokumen referensi pendamping mendaftar 60 teori dalam 6 keluarga. Kerangka pemikiran penulis adalah bahwa prompt generik menghasilkan konten yang tampak instruksional tanpa berakar pada cara orang belajar, dan bahwa menandai setiap prompt dengan teori yang disebutkan adalah yang membuat kumpulan ini dapat digunakan.
 
-**ActionMap Prompt Studio** adalah pendamping karya penulis yang sama dan hanya berjalan di peramban, di [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Alat ini menerima tujuan kinerja dan prosedur sumber, memilih teori primer dan sekunder dari kumpulan 60 teori yang sama, lalu menyusun prompt induk yang keluarannya dibatasi pada JSON. Prompt itu disalin secara manual ke Gemini, Claude, atau ChatGPT; balasannya ditempel kembali; dan cangkang kursus yang tetap merendernya menjadi satu berkas `.html` mandiri. Tidak ada yang berjalan di server, dan tidak ada kunci API yang terlibat.
+**ActionMap Prompt Studio** adalah pendamping karya penulis yang sama dan hanya berjalan di peramban, di [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Alat ini menerima tujuan kinerja dan prosedur sumber, memilih teori primer dan sekunder dari kumpulan 60 teori yang sama, lalu menyusun prompt induk yang keluarannya dibatasi pada JSON. Prompt itu disalin secara manual ke Gemini, Claude, atau [[generative-ai|ChatGPT]]; balasannya ditempel kembali; dan cangkang kursus yang tetap merendernya menjadi satu berkas `.html` mandiri. Tidak ada yang berjalan di server, dan tidak ada kunci API yang terlibat.
 
 ## Apa yang dapat Anda lakukan dengannya
 
@@ -49,7 +51,7 @@ Keluarannya adalah satu berkas HTML, yang menurut README cocok untuk hosting web
 
 ## Untuk siapa
 
-Untuk perancang instruksional dan pengembang teknologi pendidikan yang menginginkan titik awal bertanda teori ketimbang kotak prompt kosong, serta tim L&D yang membangun kursus Articulate Rise atau Storyline. Cocok bagi orang yang sudah tahu teori mana yang pas untuk sebuah proyek dan menginginkan perancah prompt. Ini kumpulan produksi profesional yang diarahkan pada pembelajaran orang dewasa dan di tempat kerja, bukan alat kelas bagi siswa.
+Untuk perancang instruksional dan pengembang teknologi pendidikan yang menginginkan titik awal bertanda teori ketimbang kotak prompt kosong, serta tim L&D yang membangun kursus Articulate Rise atau Storyline. Cocok bagi orang yang sudah tahu teori mana yang pas untuk sebuah proyek dan menginginkan perancah prompt. Ini kumpulan produksi profesional yang diarahkan pada pembelajaran orang dewasa dan [[professional-training|di tempat kerja]], bukan alat kelas bagi siswa.
 
 Studio cocok untuk orang yang sama pada tahap yang lebih lanjut, ketika hasil yang diserahkan adalah skenario, bukan dokumen. Alat ini meminta prosedur sumber, jadi ia alat kerja atau kepatuhan sebelum menjadi alat pengajaran.
 

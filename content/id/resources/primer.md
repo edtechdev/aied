@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sistem penulisan sumber terbuka dari Wharton Generative AI Labs yang mengubah wawancara terstruktur dengan seorang pendidik menjadi simulasi pembelajaran adaptif yang dapat dijalankan, lengkap dengan agen mentor, latihan, dan umpan baliknya sendiri."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
@@ -35,7 +37,7 @@ Primer adalah [[open-source|sistem sumber terbuka]] untuk membangun [[simulation
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Wawancara berjalan satu pertanyaan setiap kali: pelajarannya, tingkat dan pengetahuan awal siswa, miskonsepsi umum, pendekatan pengajar, dan bagaimana keberhasilan akan dinilai. Pendidik dapat berbicara atau mengetik, dan dapat mengunggah silabus, rencana pelajaran, atau [[rubrics|rubrik]]. Yang kembali adalah dokumen desain yang mencakup tujuan, alur skenario, karakter, taruhan, dan logika adaptasi, yang direvisi dan disetujui pendidik sebagaimana mereka menyetujui rencana pelajaran. Lima agen kemudian membangunnya: Intake, Design, Casting Director, Image Generation, dan Experience Builder, yang merakit hasilnya untuk satu siswa atau seluruh kelas.
+Wawancara berjalan satu pertanyaan setiap kali: pelajarannya, tingkat dan [[prior-knowledge|pengetahuan awal]] siswa, [[misconceptions|miskonsepsi]] umum, pendekatan pengajar, dan bagaimana keberhasilan akan dinilai. Pendidik dapat berbicara atau mengetik, dan dapat mengunggah silabus, rencana pelajaran, atau [[rubrics|rubrik]]. Yang kembali adalah dokumen desain yang mencakup tujuan, alur skenario, karakter, taruhan, dan logika adaptasi, yang direvisi dan disetujui pendidik sebagaimana mereka menyetujui rencana pelajaran. Lima agen kemudian membangunnya: Intake, Design, Casting Director, Image Generation, dan Experience Builder, yang merakit hasilnya untuk satu siswa atau seluruh kelas.
 
 Saat berjalan, tiga agen menghadapi siswa. Seorang mentor mengaktifkan pengetahuan awal dan memunculkan miskonsepsi. Agen latihan memainkan lawan main roleplay atau tutee teachback, di mana siswa menjelaskan sebuah konsep dan merevisi penjelasannya saat ditanya. Agen umpan balik bekerja dari transkrip, membahas momen tertentu dan bagaimana pembelajaran berlanjut di luar skenario. Setiap agen memiliki karakter di dalam dunia dan lapisan instruksional yang melacak tujuan dan mengumpulkan bukti, dan pendidik menerima laporan individual serta agregat.
 

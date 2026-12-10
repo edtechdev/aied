@@ -6,7 +6,7 @@ summary: "Thư viện của José Antonio Bowen gồm hơn ba mươi mô phỏng
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-**Vibe-Coded Classroom Examples** là thư viện của José Antonio Bowen gồm hơn ba mươi mô phỏng, trò chơi và hình ảnh trực quan mà giáo viên đã dựng bằng cách ra lệnh cho một mô hình AI, sắp theo ngành học và mỗi mục mở ra công cụ đang chạy chứ không phải ảnh chụp màn hình. Nó nằm trên trang Teaching with AI đi kèm cuốn sách của Bowen và C. Edward Watson, và đây là câu trả lời cụ thể nhất mà kho tài liệu này tìm được cho câu hỏi [[vibe-coding|vibe coding]] tạo ra gì trong lớp học.
+**Vibe-Coded Classroom Examples** là thư viện của José Antonio Bowen gồm hơn ba mươi [[simulation|mô phỏng]], trò chơi và [[visualization|hình ảnh trực quan]] mà giáo viên đã dựng bằng cách [[prompt-engineering|ra lệnh]] cho một mô hình AI, sắp theo ngành học và mỗi mục mở ra công cụ đang chạy chứ không phải ảnh chụp màn hình. Nó nằm trên trang Teaching with AI đi kèm cuốn sách của Bowen và C. Edward Watson, và đây là câu trả lời cụ thể nhất mà kho tài liệu này tìm được cho câu hỏi [[vibe-coding|vibe coding]] tạo ra gì trong lớp học.
 
 ## Bạn có thể làm gì với nó
 
-Duyệt sáu nhóm: khoa học và kỹ thuật, sức khỏe và y học, khoa học xã hội và hành vi, kinh doanh, kinh tế và luật, nghệ thuật và nhân văn, cùng AI và năng lực thông tin. Mỗi mục ghi tên tác giả và mô hình đã dựng nó, và chính độ trải rộng mới là điểm chính: từ một bài tập về chirality với ibuprofen và một mô phỏng vận chuyển điện tử trong ty thể, đến một ca trực điều dưỡng nơi bệnh nhân xấu đi, một cuộc họp Cục Dự trữ Liên bang năm 1979, và một căn phòng Ames có hình học được tính trực tiếp.
+Duyệt sáu nhóm: khoa học và kỹ thuật, sức khỏe và y học, khoa học xã hội và hành vi, kinh doanh, kinh tế và luật, nghệ thuật và nhân văn, cùng AI và [[information-and-media-literacy|năng lực thông tin]]. Mỗi mục ghi tên tác giả và mô hình đã dựng nó, và chính độ trải rộng mới là điểm chính: từ một bài tập về chirality với ibuprofen và một mô phỏng vận chuyển điện tử trong ty thể, đến một ca trực điều dưỡng nơi bệnh nhân xấu đi, một cuộc họp Cục Dự trữ Liên bang năm 1979, và một căn phòng Ames có hình học được tính trực tiếp.
 
 Nửa sau là một quy trình dựng. Prompt đầu tiên của Bowen xin năm ý tưởng, mỗi ý kèm mục tiêu học tập, hành động mà sinh viên lặp lại và cách công cụ biết sinh viên đã làm đúng; prompt thứ hai dựng ý được chọn, đòi một bảng ánh xạ mục tiêu sang màn hình, một danh sách nguồn đã kiểm chứng, một nhiệm vụ với các cấp độ được chấm điểm, phản hồi giải thích mọi câu trả lời sai, một nút "cho tôi xem", nhãn cho những gì là thật và những gì đã được đơn giản hóa, và một tệp HTML duy nhất có thể triển khai lên GitHub Pages. Tiếp theo là danh sách kiểm tra trước khi chia sẻ: chơi thử, cố tình trả lời sai, kiểm tra từng con số, thử trên điện thoại và trên máy chiếu. Phần nghiên cứu sau đó ghi lại những dự án cơ sở dữ liệu tác tử lớn hơn.
 

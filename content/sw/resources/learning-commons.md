@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Miundombinu ya AI iliyo wazi kwa bidhaa za elimu: grafu ya maarifa ya viwango na mitaala, vipimo vya kutoa alama kwa matokeo ya LLM, stadi za wakala zisizotegemea modeli maalum kwa mitiririko ya kazi ya mwalimu, na Curriculum Sync ya kupakia mitaala kwenye mfumo wa usimamizi wa kujifunza."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Toa alama kwa matokeo yaliyozalishwa kabla wanafunzi kuyaona.** **Evaluators** hupima sifa za [[llm|matokeo ya LLM]] — utata wa maandishi, [[feedback|maoni]], upatanisho na viwango na stadi zinazodumu — na huja kama SDK za Python na TypeScript kwenye npm na PyPI. Kwa vitendo hufanya kazi kama ukaguzi wa kurudi nyuma wakati prompt au modeli inabadilika, kama ulinganisho kati ya modeli zinazogombea, au kama kichujio cha vipengele na maelezo yaliyozalishwa.
 
-**Fungasha mtiririko wa kazi wa mwalimu.** **Agent Skills** hufungasha maelekezo, marejeleo na vizuizi katika muundo wazi usiotegemea modeli maalum: ukaguzi wa ufahamu, upambanuzi wa somo kwa ngazi, mpango wa somo unaopatana na viwango, na maandalizi ya somo. Zinaweza kuwekwa kwenye mfumo wa wakala au kusomwa kama violezo vilivyofanyiwa kazi vya kiasi cha muundo unaohitajika kwa mtiririko wa kazi wa darasani unaotegemewa.
+**Fungasha mtiririko wa kazi wa mwalimu.** **Agent Skills** hufungasha maelekezo, marejeleo na [[guardrails|vizuizi]] katika muundo wazi usiotegemea modeli maalum: ukaguzi wa ufahamu, upambanuzi wa somo kwa ngazi, mpango wa somo unaopatana na viwango, na maandalizi ya somo. Zinaweza kuwekwa kwenye mfumo wa wakala au kusomwa kama violezo vilivyofanyiwa kazi vya kiasi cha muundo unaohitajika kwa mtiririko wa kazi wa darasani unaotegemewa.
 
 **Hamisha mtaala kwenye mfumo wa usimamizi wa kujifunza.** Curriculum Sync ni hatua ya jukwaa inayogeuza ramani ya viwango kuwa kitu ambacho kozi inaweza kutumia kwa hakika katika LMS.
 

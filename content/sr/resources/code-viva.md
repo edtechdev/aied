@@ -1,13 +1,13 @@
 ---
 title: "Code Viva"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Бесплатан алат у прегледачу који за сваког студента на курсу програмирања спроводи писану, временски ограничену верзију усмене одбране кода, предлажући оцене с цитираним доказима за одобрење наставника."
 url: https://code-viva.pisan.me/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]
@@ -25,7 +25,9 @@ connected_concepts: [oral-assessment, process-oriented-assessment, academic-inte
 translation_of: "resources/code-viva"
 source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
+
 ---
+
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
 

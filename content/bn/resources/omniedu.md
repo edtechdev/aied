@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:40:29-05:00"
-updated: "2026-11-29T11:40:29-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "4B, 9B ও 27B আকারে উন্মুক্ত K-12 ভিত্তি মডেল, যা নির্দেশনা-মিশ্রণ, ডেটা পাইপলাইন, ফাইন-টিউনিং কনফিগারেশন এবং একটি মূল্যায়ন টুলকিটসহ প্রকাশিত।"
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## টীকা ও সতর্কতা
 
-কোডটি Apache-2.0; ওয়েট এবং প্রতিটি তৃতীয় পক্ষের ডেটাসেট ও বেঞ্চমার্ক নিজস্ব লাইসেন্স বজায় রাখে, তাই বাণিজ্যিক ব্যবহারের জন্য আলাদা পর্যালোচনা দরকার। ছোট FP8 ডাউনলোড কম সার্ভিং মেমোরির নিশ্চয়তা দেয় না — Transformers লোডের সময় ব্লক-ভিত্তিক FP8 ওয়েট ডিকম্প্রেস করতে পারে, সে কারণেই সংগ্রহশালা ওই ফরম্যাটের জন্য vLLM-এর দিকে ইঙ্গিত করে, আর ভিশন টাওয়ার কোয়ান্টাইজড থাকে না। লেখকেরা বলেন, [[benchmark|বেঞ্চমার্ক]] স্কোর শ্রেণিকক্ষে শিখন-লাভ প্রতিষ্ঠা করে না, এবং পরিণতিসম্পন্ন ব্যবহারের আগে আউটপুট শিক্ষকের পর্যালোচনা দরকার। তাঁদের নিজেদের ফলাফল অসম: স্ক্যাফোল্ড জয়ের হারে এখনো একটি মালিকানাধীন মডেল এগিয়ে, আর জ্ঞান-অবস্থার নির্ণয় 54%-এর কাছেই শীর্ষে পৌঁছায়।
+কোডটি Apache-2.0; ওয়েট এবং প্রতিটি তৃতীয় পক্ষের ডেটাসেট ও বেঞ্চমার্ক নিজস্ব লাইসেন্স বজায় রাখে, তাই বাণিজ্যিক ব্যবহারের জন্য আলাদা পর্যালোচনা দরকার। ছোট FP8 ডাউনলোড কম সার্ভিং মেমোরির নিশ্চয়তা দেয় না — Transformers লোডের সময় ব্লক-ভিত্তিক FP8 ওয়েট ডিকম্প্রেস করতে পারে, সে কারণেই সংগ্রহশালা ওই ফরম্যাটের জন্য vLLM-এর দিকে ইঙ্গিত করে, আর ভিশন টাওয়ার কোয়ান্টাইজড থাকে না। লেখকেরা বলেন, [[benchmark|বেঞ্চমার্ক]] স্কোর শ্রেণিকক্ষে [[learning-gains|শিখন-লাভ]] প্রতিষ্ঠা করে না, এবং পরিণতিসম্পন্ন ব্যবহারের আগে আউটপুট শিক্ষকের পর্যালোচনা দরকার। তাঁদের নিজেদের ফলাফল অসম: স্ক্যাফোল্ড জয়ের হারে এখনো একটি মালিকানাধীন মডেল এগিয়ে, আর জ্ঞান-অবস্থার নির্ণয় 54%-এর কাছেই শীর্ষে পৌঁছায়।

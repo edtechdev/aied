@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:46:59-05:00"
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otvorené základové modely pre K–12 s 4B, 9B a 27B, zverejnené spolu s inštrukčnou zmesou, dátovým pipeline, konfiguráciou doladenia a sadou nástrojov na hodnotenie."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
@@ -45,4 +48,4 @@ Vyučujúci a výskumníci, ktorí chcú reprodukovateľnú základňu pre K–1
 
 ## Poznámky a upozornenia
 
-Kód má licenciu Apache-2.0; váhy a každý dataset a benchmark tretích strán si zachovávajú vlastné licencie, takže komerčné nasadenie potrebuje vlastnú kontrolu. Menšie stiahnutie FP8 nezaručuje nižšiu pamäť pri obsluhe — Transformers môžu pri načítaní dekomprimovať blokovo kvantované váhy FP8, a preto repozitár pre tento formát odkazuje na vLLM, a vizuálna veža zostáva nekvantovaná. Autori uvádzajú, že skóre [[benchmark|benchmarku]] nepreukazuje učebné prínosy v triede a že výstupy potrebujú kontrolu vzdelávateľa pred následkami. Ich vlastné výsledky sú nevyrovnané: proprietárny model stále vedie v miere výhier pri lešení a diagnostika stavu vedomostí dosahuje strop okolo 54 %.
+Kód má licenciu Apache-2.0; váhy a každý dataset a benchmark tretích strán si zachovávajú vlastné licencie, takže komerčné nasadenie potrebuje vlastnú kontrolu. Menšie stiahnutie FP8 nezaručuje nižšiu pamäť pri obsluhe — Transformers môžu pri načítaní dekomprimovať blokovo kvantované váhy FP8, a preto repozitár pre tento formát odkazuje na vLLM, a vizuálna veža zostáva nekvantovaná. Autori uvádzajú, že skóre [[benchmark|benchmarku]] nepreukazuje [[learning-gains|učebné prínosy]] v triede a že výstupy potrebujú kontrolu vzdelávateľa pred následkami. Ich vlastné výsledky sú nevyrovnané: proprietárny model stále vedie v miere výhier pri lešení a diagnostika stavu vedomostí dosahuje strop okolo 54 %.

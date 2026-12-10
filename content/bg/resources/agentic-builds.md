@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Какво можете да правите с него
 
-Шест пътеки организират колекцията. Самостоятелните учебни приложения са една фокусирана дейност, която ученикът отваря, изпълнява и експортира — *Pause Before You Prompt* иска критични източници и въпросите, които имат значение, преди използването на AI, а *Sentence Sound Lab* прави дължината на изреченията доловима. Игровизираните приложения и симулации вървят от *Career Futures* — игра за решения относно излагането на AI и труда, захранвана с живи данни — до *The AI Midway*, карнавал на импровизираните и противоречиви реакции на висшето образование спрямо AI. Разработките с изследвания и външни данни черпят от API и архиви: *The Complaint Atlas* чете разказите за жалби на студенти по студентски заеми от CFPB през модела Jev на TypeSafe AI, а *Body of Evidence* пита „как знаете това?“ в девет системи на тялото. [[desirable-difficulties|Желателните трудности]] събират разработки, които нарочно забавят учениците — *Omelas: The Classroom Walk*, *The Focus Classroom*, полева редакция на *Big Two-Hearted River* на Хемингуей. Инструментите за преподаватели и за дизайн на курсове включват конструктор на насоки за задача, който извежда готов за Blackboard HTML. [Галерията](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) добавя търсене, етикети „близо до моята идея“ и формуляр за заявка за разработка, така че колекцията служи и като вход за дизайн.
+Шест пътеки организират колекцията. Самостоятелните учебни приложения са една фокусирана дейност, която ученикът отваря, изпълнява и експортира — *Pause Before You Prompt* иска критични източници и въпросите, които имат значение, преди използването на AI, а *Sentence Sound Lab* прави дължината на изреченията доловима. Игровизираните приложения и [[simulation|симулации]] вървят от *Career Futures* — игра за решения относно излагането на AI и труда, захранвана с живи данни — до *The AI Midway*, карнавал на импровизираните и противоречиви реакции на [[higher-ed|висшето образование]] спрямо AI. Разработките с изследвания и външни данни черпят от API и архиви: *The Complaint Atlas* чете разказите за жалби на студенти по студентски заеми от CFPB през модела Jev на TypeSafe AI, а *Body of Evidence* пита „как знаете това?“ в девет системи на тялото. [[desirable-difficulties|Желателните трудности]] събират разработки, които нарочно забавят учениците — *Omelas: The Classroom Walk*, *The Focus Classroom*, полева редакция на *Big Two-Hearted River* на Хемингуей. Инструментите за преподаватели и за дизайн на курсове включват конструктор на насоки за задача, който извежда готов за Blackboard HTML. [Галерията](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) добавя търсене, етикети „близо до моята идея“ и формуляр за заявка за разработка, така че колекцията служи и като вход за дизайн.
 
 ## За кого е
 

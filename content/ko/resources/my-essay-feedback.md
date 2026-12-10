@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:30:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "대학 에세이를 위한 교수자 통제형 AI 피드백 플랫폼입니다. 200가지가 넘는 유형의 OER 라이브러리에서 가져온 피드백 프롬프트, AI 제안마다의 구조화된 학생 성찰, AI 학급 요약이 있는 교수자 대시보드, Canvas·Blackboard·Moodle과의 LTI 통합을 제공합니다."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-MyEssayFeedback은 학생과 모델 사이에 교수자를 둡니다. 학생에게 일반 챗봇을 건네는 대신, 교수자가 과제를 정하고, AI가 어떤 종류의 피드백을 줄 수 있는지 고르고, 초안과 AI가 한 말에 대한 학생의 서면 성찰을 함께 읽습니다. 이 설계는 [[feedback|AI 피드백]]의 가치가 만들어 내는 논평의 양이 아니라 그것이 시작하는 수정 대화에 있다고 봅니다.
+MyEssayFeedback은 학생과 모델 사이에 교수자를 둡니다. 학생에게 일반 [[conversational-ai|챗봇]]을 건네는 대신, 교수자가 과제를 정하고, AI가 어떤 종류의 피드백을 줄 수 있는지 고르고, 초안과 AI가 한 말에 대한 학생의 서면 성찰을 함께 읽습니다. 이 설계는 [[feedback|AI 피드백]]의 가치가 만들어 내는 논평의 양이 아니라 그것이 시작하는 수정 대화에 있다고 봅니다.
 
 ## 이것으로 할 수 있는 것
 
@@ -43,8 +45,8 @@ MyEssayFeedback은 학생과 모델 사이에 교수자를 둡니다. 학생에�
 
 ## 누구를 위한 것인가
 
-AI 피드백을 원하되 그것이 하는 말에 대한 통제를 넘기지 않으려는 1학년 작문 교수자와 영어과, 인간 튜터링을 보완하는 라이팅 센터, 강좌 없이 초안에 구조화된 피드백을 원하는 개별 학생, 홈스쿨링 학부모입니다. 창립자 Eric Kean은 Western Washington University에서 20년 동안 가르쳤고 오픈 교육 기술을 개발합니다. AI 글쓰기 연구로 널리 인용되는 작문 교수자 Anna Mills가 프로젝트를 자문하고 성찰 템플릿을 썼습니다.
+AI 피드백을 원하되 그것이 하는 말에 대한 통제를 넘기지 않으려는 1학년 작문 교수자와 영어과, 인간 튜터링을 보완하는 라이팅 센터, 강좌 없이 초안에 구조화된 피드백을 원하는 개별 학생, 홈스쿨링 [[parents-and-families|학부모]]입니다. 창립자 Eric Kean은 Western Washington University에서 20년 동안 가르쳤고 오픈 교육 기술을 개발합니다. AI 글쓰기 연구로 널리 인용되는 작문 교수자 Anna Mills가 프로젝트를 자문하고 성찰 템플릿을 썼습니다.
 
 ## 참고사항과 유의점
 
-사이트는 학생 12,000명 이상, 강좌 700개 이상, 검토된 에세이 41,000편 이상을 보고합니다. 공급업체가 보고한 수치이며 독립적 감사가 아닙니다. FERPA 준수, GDPR 준비, 접근성도 마찬가지로 공급업체 자신의 주장입니다. 에세이는 Azure OpenAI를 거치며, 사이트는 모델 훈련에 사용되지 않는다고 밝히지만, 교육구는 마케팅 페이지에서 받아들이지 말고 데이터 처리 계약에서 확인해야 합니다. 가격은 프리미엄이며 독자층에 따라 달라집니다. 신규 교수자에게는 무료 첫 학기(요청 시, 학교당 3명으로 제한)가 있고, 그 뒤에는 학생당 학기 약 \$12–15이며, 개별 학생에게는 첫 검토가 무료인 유료 검토 단위 요금제가 있습니다. ChatGPT Plus, Packback, Grammarly와의 비교표는 공급업체 자신의 것입니다. PAIRR 프로젝트의 UC Davis 파트너십은 연구 협력이며, 플랫폼이 글쓰기를 개선한다는 공개된 증거는 아닙니다.
+사이트는 학생 12,000명 이상, 강좌 700개 이상, 검토된 에세이 41,000편 이상을 보고합니다. 공급업체가 보고한 수치이며 독립적 감사가 아닙니다. FERPA 준수, GDPR 준비, 접근성도 마찬가지로 공급업체 자신의 주장입니다. 에세이는 Azure OpenAI를 거치며, 사이트는 모델 훈련에 사용되지 않는다고 밝히지만, 교육구는 마케팅 페이지에서 받아들이지 말고 데이터 처리 계약에서 확인해야 합니다. 가격은 프리미엄이며 독자층에 따라 달라집니다. 신규 교수자에게는 무료 첫 학기(요청 시, 학교당 3명으로 제한)가 있고, 그 뒤에는 학생당 학기 약 \$12–15이며, 개별 학생에게는 첫 검토가 무료인 유료 검토 단위 요금제가 있습니다. [[generative-ai|ChatGPT]] Plus, Packback, Grammarly와의 비교표는 공급업체 자신의 것입니다. PAIRR 프로젝트의 UC Davis 파트너십은 연구 협력이며, 플랫폼이 글쓰기를 개선한다는 공개된 증거는 아닙니다.

@@ -6,7 +6,7 @@ summary: "Kooditon rakentaja, jolla kasvattajat tekevät kohdennettuja tekoälys
 url: https://onmicro.ai/
 source_code: https://github.com/onmicroai/micro_ai
 author: "The OnMicro.AI project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "AGPL-3.0"
 last_verified: "2026-09-23"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, learning-design, open-source, intelligent-tutoring, scaffolding, ai-literacy, edtech-platform]
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 

@@ -6,7 +6,7 @@ summary: "Terenski vodič za nastavnike o izradi statične obrazovne stranice uz
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-**Vibe-Coding Center** besplatan je terenski vodič Miguela Guhlina za nastavnika koji želi [[vibe-coding|vibe kodirati]] malu statičnu obrazovnu stranicu s AI pomoćnikom za programiranje — izlaznu karticu, kviz, razredni portfolio — a da pritom ne objavi izloženi API ključ ili podatke studenata.
+**Vibe-Coding Center** besplatan je terenski vodič Miguela Guhlina za [[teacher-role|nastavnika]] koji želi [[vibe-coding|vibe kodirati]] malu statičnu obrazovnu stranicu s AI pomoćnikom za programiranje — izlaznu karticu, kviz, razredni portfolio — a da pritom ne objavi izloženi API ključ ili podatke studenata.
 
 ## Što možete raditi s njim
 
@@ -47,7 +49,7 @@ Popratna stranica [primjera EduSynth Huba](https://mguhlin.github.io/funquiz/exa
 
 ## Za koga je
 
-Nastavnici i [[learning-design|dizajneri nastave]] u K-12 i visokom obrazovanju koji mogu opisati alat koji žele i voljni su provjeriti što je pomoćnik proizveo. Odgovara i odjelu koji želi jedan zajednički kontrolni popis prije nego bilo tko objavi alat namijenjen studentima, te nastavnicima koji podučavaju [[ai-literacy|pismenost o umjetnoj inteligenciji]] kroz izradu, a ne kroz kritiku.
+Nastavnici i [[learning-design|dizajneri nastave]] u [[k-12|K-12]] i [[higher-ed|visokom obrazovanju]] koji mogu opisati alat koji žele i voljni su provjeriti što je pomoćnik proizveo. Odgovara i odjelu koji želi jedan zajednički kontrolni popis prije nego bilo tko objavi alat namijenjen studentima, te nastavnicima koji podučavaju [[ai-literacy|pismenost o umjetnoj inteligenciji]] kroz izradu, a ne kroz kritiku.
 
 ## Napomene i upozorenja
 

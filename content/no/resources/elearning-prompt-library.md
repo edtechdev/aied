@@ -1,14 +1,14 @@
 ---
 title: "eLearning-ledetekstbibliotek og ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyers to depot for instruksjonsdesign: et ledetekstbibliotek med 22 kopier-og-lim AI-ledetekster som hver er merket med læringsteorien den bruker, og ActionMap Prompt Studio, en bygger som bare kjører i nettleseren og gjør et prestasjonsmål og en SOP om til en JSON-ledetekst og gjengir modellens svar i et fast, tilgjengelig skall."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-**eLearning-ledetekstbibliotek** er et GitHub-depot av Sunil Iyer som samler [[prompt-engineering|AI-ledetekster]] skrevet for instruksjonsdesignere, eLearning-utviklere og L&D-prosjektledere. Tjueto ledetekstfiler ligger i sju kategorimapper — instruksjonsdesign, innholdsutvikling, Articulate Storyline og Rise, vurdering, prosjektledelse, kvalitetssikring og gjennomgang, og AI-medier. Hver fil er en blokk for kopier og lim inn med plassholdere i hakeparenteser, og hver navngir læringsteorien den bruker; et tilhørende referansedokument lister seksti teorier i seks familier. Forfatterens framstilling er at generiske ledetekster gir innhold som ser ut som undervisning uten å være forankret i hvordan folk lærer, og at det å merke hver ledetekst med en navngitt teori er det som gjør settet brukbart.
+**eLearning-ledetekstbibliotek** er et GitHub-depot av Sunil Iyer som samler [[prompt-engineering|AI-ledetekster]] skrevet for instruksjonsdesignere, eLearning-utviklere og L&D-prosjektledere. Tjueto ledetekstfiler ligger i sju kategorimapper — [[learning-design|instruksjonsdesign]], innholdsutvikling, Articulate Storyline og Rise, vurdering, prosjektledelse, kvalitetssikring og gjennomgang, og AI-medier. Hver fil er en blokk for kopier og lim inn med plassholdere i hakeparenteser, og hver navngir [[learning-theories|læringsteorien]] den bruker; et tilhørende referansedokument lister seksti teorier i seks familier. Forfatterens framstilling er at generiske ledetekster gir innhold som ser ut som undervisning uten å være forankret i hvordan folk lærer, og at det å merke hver ledetekst med en navngitt teori er det som gjør settet brukbart.
 
-**ActionMap Prompt Studio** er samme forfatters følgesvenn som bare kjører i nettleseren, på [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Den tar et prestasjonsmål og en kildeprosedyre, velger en primær og en sekundær teori fra det samme settet på seksti teorier, og setter sammen en hovedledetekst der utdataene er begrenset til JSON. Ledeteksten kopieres inn i Gemini, Claude eller ChatGPT for hånd; svaret limes tilbake; og et fast kursskall gjengir det til én selvstendig `.html`-fil. Ingenting kjører på en server, og ingen API-nøkkel er involvert.
+**ActionMap Prompt Studio** er samme forfatters følgesvenn som bare kjører i nettleseren, på [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Den tar et prestasjonsmål og en kildeprosedyre, velger en primær og en sekundær teori fra det samme settet på seksti teorier, og setter sammen en hovedledetekst der utdataene er begrenset til JSON. Ledeteksten kopieres inn i Gemini, Claude eller [[generative-ai|ChatGPT]] for hånd; svaret limes tilbake; og et fast kursskall gjengir det til én selvstendig `.html`-fil. Ingenting kjører på en server, og ingen API-nøkkel er involvert.
 
 ## Hva du kan gjøre med det
 
@@ -49,7 +51,7 @@ Utdataene er én HTML-fil, som README-filen sier passer for webhotell, innbyggin
 
 ## Hvem det er for
 
-Instruksjonsdesignere og utviklere av utdanningsteknologi som vil ha et teorimerket utgangspunkt i stedet for en tom ledetekstboks, og L&D-team som bygger Articulate Rise- eller Storyline-kurs. Det passer for noen som allerede vet hvilken teori som passer til et prosjekt, og som vil ha ledetekststillaset. Det er et sett for profesjonell produksjon rettet mot voksen- og arbeidsplasslæring, ikke et klasseromsverktøy for elever.
+Instruksjonsdesignere og utviklere av utdanningsteknologi som vil ha et teorimerket utgangspunkt i stedet for en tom ledetekstboks, og L&D-team som bygger Articulate Rise- eller Storyline-kurs. Det passer for noen som allerede vet hvilken teori som passer til et prosjekt, og som vil ha ledetekststillaset. Det er et sett for profesjonell produksjon rettet mot voksen- og [[professional-training|arbeidsplasslæring]], ikke et klasseromsverktøy for elever.
 
 Studioet passer for den samme personen på et senere stadium, når leveransen er et scenario i stedet for et dokument. Det krever en kildeprosedyre, og er dermed et arbeidsplass- eller etterlevelsesverktøy før det er et undervisningsverktøy.
 

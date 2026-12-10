@@ -6,7 +6,7 @@ summary: "Yükseköğretimde üretken YZ ile açık eğitim kaynaklarının kesi
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (editor), with 22 contributing authors"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 for the collection, with a separate Creative Commons license chosen by each author"
 last_verified: "2026-10-28"
@@ -15,7 +15,7 @@ foundations: [ai-literacy]
 institutions: [educational-policy-ai, change-management]
 audience: [administrators, curriculum designers, instructors, instructional designers]
 level: [higher ed]
-updated: "2026-10-31T11:14:02-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/okstate-ai-oer-case-studies-doers-2026
 source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-10-31"
     agent: hermes-agent
 connected_concepts: [open-education, generative-ai, educational-policy-ai, change-management, ai-literacy]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 

@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Åpen AI-infrastruktur for utdanningsprodukter: en kunnskapsgraf over standarder og læreplaner, evaluatorer for å vurdere LLM-utdata, modellagnostiske agentferdigheter for lærerarbeidsflyter og Curriculum Sync for å laste læreplaner inn i et læringsstyringssystem."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Poengsett generert utdata før elevene ser det.** **Evaluators** måler egenskaper ved [[llm|LLM-utdata]] — tekstkompleksitet, [[feedback]], standardtilpasning og varige ferdigheter — og leveres som Python- og TypeScript-SDK-er på npm og PyPI. I praksis fungerer de som en regresjonssjekk når en prompt eller modell endres, som en sammenligning mellom kandidatmodeller, eller som et filter på genererte elementer og forklaringer.
 
-**Pakk en lærerarbeidsflyt.** **Agent Skills** samler instruksjoner, referanser og guardrails i et åpent, modellagnostisk format: en forståelsessjekk, nivådelt differensiering av undervisningsopplegg, en standardtilpasset leksjonsplan og leksjonsforberedelse. De kan settes inn i et agentrammeverk eller leses som gjennomarbeidede maler for hvor mye struktur en pålitelig klasseromsarbeidsflyt trenger.
+**Pakk en lærerarbeidsflyt.** **Agent Skills** samler instruksjoner, referanser og [[guardrails|guardrails]] i et åpent, modellagnostisk format: en forståelsessjekk, nivådelt differensiering av undervisningsopplegg, en standardtilpasset leksjonsplan og leksjonsforberedelse. De kan settes inn i et agentrammeverk eller leses som gjennomarbeidede maler for hvor mye struktur en pålitelig klasseromsarbeidsflyt trenger.
 
 **Flytt en læreplan inn i et læringsstyringssystem.** Curriculum Sync er plattformtrinnet som gjør et standardkart om til noe et kurs faktisk kan bruke i LMS-et.
 

@@ -5,7 +5,7 @@ type: resource
 summary: "DeepTutor ajan temelli özel ders çerçevesinin açık kaynaklı sürümü: özel ders, soru üretimi, ustalık çalışması, araştırma ve görselleştirme için tek bir çalışma alanı, incelenebilir öğrenen belleğiyle."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"
@@ -17,6 +17,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -27,7 +28,9 @@ source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 

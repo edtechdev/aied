@@ -6,7 +6,7 @@ summary: "Oktatói terepútmutató statikus oktatási webhely építéséhez MI-
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-A **Vibe-Coding Center** Miguel Guhlin ingyenes terepútmutatója olyan tanárnak, aki [[vibe-coding|vibe-kódolással]] szeretne építeni egy kis statikus oktatási oldalt MI-kódolóasszisztenssel – egy kilépőjegyet, egy kvízt, egy osztályportfóliót –, anélkül hogy közben szabadon hagyott API-kulcsot vagy diákadatokat tenne közzé.
+A **Vibe-Coding Center** Miguel Guhlin ingyenes terepútmutatója olyan [[teacher-role|tanárnak]], aki [[vibe-coding|vibe-kódolással]] szeretne építeni egy kis statikus oktatási oldalt MI-kódolóasszisztenssel – egy kilépőjegyet, egy kvízt, egy osztályportfóliót –, anélkül hogy közben szabadon hagyott API-kulcsot vagy diákadatokat tenne közzé.
 
 ## Mire használható
 
@@ -47,7 +49,7 @@ A kísérő [EduSynth Hub példák](https://mguhlin.github.io/funquiz/examples.h
 
 ## Kinek szól
 
-Tanároknak és [[learning-design|oktatástervezőknek]] a K–12-ben és a felsőoktatásban, akik meg tudják fogalmazni, milyen eszközt akarnak, és hajlandók ellenőrizni, mit termelt az asszisztens. Egy tanszéknek is megfelel, amely egy közös ellenőrzőlistát akar, mielőtt bárki diákoknak szóló eszközt tesz közzé, valamint oktatóknak, akik [[ai-literacy|MI-írástudást]] építésen, nem kritikán keresztül tanítanak.
+Tanároknak és [[learning-design|oktatástervezőknek]] a [[k-12|K–12]]-ben és a [[higher-ed|felsőoktatásban]], akik meg tudják fogalmazni, milyen eszközt akarnak, és hajlandók ellenőrizni, mit termelt az asszisztens. Egy tanszéknek is megfelel, amely egy közös ellenőrzőlistát akar, mielőtt bárki diákoknak szóló eszközt tesz közzé, valamint oktatóknak, akik [[ai-literacy|MI-írástudást]] építésen, nem kritikán keresztül tanítanak.
 
 ## Megjegyzések és fenntartások
 

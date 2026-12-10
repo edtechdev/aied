@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Hostingová platforma Tonyho Vincenta na bezplatné používanie, kde učitelia publikujú AI-generované webové aplikácie do triedy, zdieľajú ich odkazom alebo QR kódom a prehliadajú stovky aplikácií od iných učiteľov."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
@@ -47,4 +49,4 @@ Učitelia K–12, ktorí použili [[generative-ai|generatívnu AI]] na vytvoreni
 
 Člen a Builder sú zdarma (Builder: 50 aplikácií, 50 MB); Pro stojí 10 USD mesačne alebo 60 USD ročne za 500 aplikácií. Prístup je freemium.
 
-Súkromie je silnejšie tvrdenie, ale presúva zodpovednosť na učiteľov. Teacher Hive nevytvára študentské účty, nežiada od študentov osobné informácie a v publikovaných aplikáciách nespúšťa analytické ani reklamné skripty. Keďže aplikácie sú verejné prostredníctvom odkazu, podmienky robia učiteľov zodpovednými za to, že ich aplikácie nezbierajú mená, e-maily, študentské ID ani polohu. Pokrytie dostupnosti (WCAG 2.2 AA) sa vzťahuje na vlastné stránky Teacher Hive, nie na učiteľmi vytvorené aplikácie, ktoré nie sú testované. Open-source licencia nie je uvedená a dostupnosť ani uchovávanie údajov nie sú garantované.
+Súkromie je silnejšie tvrdenie, ale presúva zodpovednosť na učiteľov. Teacher Hive nevytvára študentské účty, nežiada od študentov osobné informácie a v publikovaných aplikáciách nespúšťa [[learning-analytics|analytické]] ani reklamné skripty. Keďže aplikácie sú verejné prostredníctvom odkazu, podmienky robia učiteľov zodpovednými za to, že ich aplikácie nezbierajú mená, e-maily, študentské ID ani polohu. Pokrytie dostupnosti (WCAG 2.2 AA) sa vzťahuje na vlastné stránky Teacher Hive, nie na učiteľmi vytvorené aplikácie, ktoré nie sú testované. [[open-source|Open-source]] licencia nie je uvedená a dostupnosť ani uchovávanie údajov nie sú garantované.

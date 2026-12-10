@@ -1,7 +1,7 @@
 ---
 title: "Röstbaserad skriftlig bedömning"
 created: "2026-11-12T13:52:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En tvåstegs bedömningsmodell med implementeringsguide: en observerad, icke-betygssatt insamling av en students resonemang kring en osedd uppgift, följd av en betygssatt skriftlig inlämning som görs hemma med AI-verktyg fritt tillgängliga, kopplad till det första steget genom en bevisbedömning, med en villkorad muntlig examination när den kopplingen är oklar."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Texten bakom är en preprint på OSF, länkad från samma sida, och det är dit 
 
 ## Vem den är för
 
-Program- och modulansvariga i högre utbildning som fortfarande vill att längre skrivande ska räknas men inte längre litar på en slutlig essä som bevis på resonemang: juridik, hälsovetenskap, humaniora och alla discipliner där uppgiften är divergent snarare än ett enda rätt svar. Bedömningsdesigners som söker ett alternativ till [[ai-detection|detektion]] finner argumentet explicit framfört. Den passar inte där lärandemålet är behärskning av skriven engelska, retorisk prestation eller genrekontroll, eftersom dessa måste bedömas direkt och säkert.
+Program- och modulansvariga i [[higher-ed|högre utbildning]] som fortfarande vill att längre skrivande ska räknas men inte längre litar på en slutlig essä som bevis på resonemang: juridik, hälsovetenskap, humaniora och alla discipliner där uppgiften är divergent snarare än ett enda rätt svar. Bedömningsdesigners som söker ett alternativ till [[ai-detection|detektion]] finner argumentet explicit framfört. Den passar inte där lärandemålet är behärskning av skriven engelska, retorisk prestation eller genrekontroll, eftersom dessa måste bedömas direkt och säkert.
 
 ## Anteckningar och förbehåll
 

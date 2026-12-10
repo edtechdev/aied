@@ -1,7 +1,7 @@
 ---
 title: "Tipo de questão de texto com IA para Moodle"
 created: "2026-11-12T20:20:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um tipo de questão do Moodle de código aberto (GPL v3) que atribui nota a respostas de texto livre com um modelo de linguagem grande contra um prompt por questão e um esquema de correção opcional, usando OpenAI, Azure ou um modelo Ollama auto-hospedado e mostrando o feedback da IA a um corretor humano."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Administradores e desenvolvedores de Moodle que já operam o site, professores q
 
 ## Observações e ressalvas
 
-Código aberto sob GPL v3 ou posterior, mas gratuito não significa gratuito para operar: alguém paga a API do modelo, e a qualidade da correção depende da escolha do modelo e do desenho do prompt. Respostas de texto livre saem do servidor do Moodle quando se usa um provedor remoto, então o acordo de dados da instituição rege o que pode ser enviado; a rota Ollama auto-hospedada existe para sites que não podem enviar o trabalho dos estudantes para fora. O repositório não declara nenhum estudo publicado de precisão ou concordância, então o plugin não deveria ser adotado supondo que a correção por LLM equivale à correção humana: a [[assessment-validity|validade]] precisa ser estabelecida localmente contra notas humanas antes que qualquer nota tenha peso. Os comportamentos complementares são uma dependência rígida: instalar apenas o tipo de questão deixa as questões sem nota.
+[[open-source|Código aberto]] sob GPL v3 ou posterior, mas gratuito não significa gratuito para operar: alguém paga a API do modelo, e a qualidade da correção depende da escolha do modelo e do [[prompt-engineering|desenho do prompt]]. Respostas de texto livre saem do servidor do Moodle quando se usa um provedor remoto, então o acordo de dados da instituição rege o que pode ser enviado; a rota Ollama auto-hospedada existe para sites que não podem enviar o trabalho dos estudantes para fora. O repositório não declara nenhum estudo publicado de precisão ou concordância, então o plugin não deveria ser adotado supondo que a correção por [[llm|LLM]] equivale à correção humana: a [[assessment-validity|validade]] precisa ser estabelecida localmente contra notas humanas antes que qualquer nota tenha peso. Os comportamentos complementares são uma dependência rígida: instalar apenas o tipo de questão deixa as questões sem nota.

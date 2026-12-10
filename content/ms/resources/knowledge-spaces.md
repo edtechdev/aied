@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/knowledge-spaces"
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -35,7 +35,7 @@ connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalize
 
 ## Apa yang boleh anda lakukan dengannya
 
-Empat fasa menyusun kemahiran ini. Analisis domain mengekstrak item dan menguraikan objektif pembelajaran; pembinaan struktur membina hubungan prasyarat dan menyenaraikan keadaan, pinggiran dan laluan pembelajaran yang boleh dilaksanakan; aplikasi merangkumi pentaksiran adaptif dengan BLIM atau PoLIM, penjanaan bahan yang diperibadikan dan perancangan kuliah tepat pada masanya; penyelenggaraan mengemas kini struktur apabila kurikulum berubah. Satu kemahiran pengesahan menyemak sifat matematik dan pendidikan sebelum struktur itu digunakan. Projek ini mendasarkan saluran paip itu pada Teori Ruang Pengetahuan, KST Berasaskan Kompetensi, Analisis Konsep Formal dan Reka Bentuk Berpusat Bukti, dengan bibliografi lebih daripada 60 rujukan.
+Empat fasa menyusun kemahiran ini. Analisis domain mengekstrak item dan menguraikan objektif pembelajaran; pembinaan struktur membina hubungan prasyarat dan menyenaraikan keadaan, pinggiran dan laluan pembelajaran yang boleh dilaksanakan; aplikasi merangkumi pentaksiran adaptif dengan BLIM atau PoLIM, penjanaan bahan yang diperibadikan dan perancangan kuliah tepat pada masanya; penyelenggaraan mengemas kini struktur apabila [[curriculum-design|kurikulum]] berubah. Satu kemahiran pengesahan menyemak sifat matematik dan pendidikan sebelum struktur itu digunakan. Projek ini mendasarkan saluran paip itu pada Teori Ruang Pengetahuan, KST Berasaskan Kompetensi, Analisis Konsep Formal dan Reka Bentuk Berpusat Bukti, dengan bibliografi lebih daripada 60 rujukan.
 
 ## Untuk siapa ia
 

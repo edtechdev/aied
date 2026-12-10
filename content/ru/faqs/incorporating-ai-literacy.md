@@ -1,10 +1,11 @@
 ---
 title: "Как включить ИИ-грамотность в мой курс?"
 created: "2026-10-13T20:25:00-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
+audience: [instructors, instructional designers]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 Аккредитационный обзор программы говорит, что выпускникам нужна ИИ-грамотность, а вам никто не сказал, что это значит для семестра, который вы действительно ведёте. Или курс, который вы приняли, содержит занятие с названием «инструменты ИИ», которое никто не может защитить, и вам нужно решить, оставлять ли его. Или вы видели, как студент вставил промпт, принял первый ответ и сдал работу, и хотите, чтобы следующее задание это прервало.

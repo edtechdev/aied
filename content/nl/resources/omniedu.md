@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:41:17-05:00"
-updated: "2026-11-29T11:41:17-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Open K-12-basismodellen van 4B, 9B en 27B, vrijgegeven met het instructiemengsel, de datapijplijn, de fine-tuningconfiguratie en een evaluatietoolkit."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
@@ -45,4 +48,4 @@ Docenten en onderzoekers die een reproduceerbare K-12-baseline willen die ze kun
 
 ## Opmerkingen en kanttekeningen
 
-De code is Apache-2.0; de gewichten en elke dataset en benchmark van derden behouden hun eigen licenties, dus commerciële inzet vraagt een eigen beoordeling. Een kleinere FP8-download garandeert geen lager servergeheugen — Transformers kunnen de bloksgewijze FP8-gewichten bij het laden decompresseren, en daarom verwijst de repository voor dat formaat naar vLLM, terwijl de visietoren ongekwantiseerd blijft. De auteurs stellen dat [[benchmark|benchmark]]-scores geen leerwinst in de klas aantonen en dat uitvoer door docenten moet worden nagekeken voordat er gevolgen aan worden verbonden. Hun eigen resultaten zijn ongelijk: een propriëtair model leidt nog steeds het scaffold-winpercentage, en de diagnose van kennisstatus komt niet boven ongeveer 54% uit.
+De code is Apache-2.0; de gewichten en elke dataset en benchmark van derden behouden hun eigen licenties, dus commerciële inzet vraagt een eigen beoordeling. Een kleinere FP8-download garandeert geen lager servergeheugen — Transformers kunnen de bloksgewijze FP8-gewichten bij het laden decompresseren, en daarom verwijst de repository voor dat formaat naar vLLM, terwijl de visietoren ongekwantiseerd blijft. De auteurs stellen dat [[benchmark|benchmark]]-scores geen [[learning-gains|leerwinst]] in de klas aantonen en dat uitvoer door docenten moet worden nagekeken voordat er gevolgen aan worden verbonden. Hun eigen resultaten zijn ongelijk: een propriëtair model leidt nog steeds het scaffold-winpercentage, en de diagnose van kennisstatus komt niet boven ongeveer 54% uit.

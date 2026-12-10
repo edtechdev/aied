@@ -1,14 +1,14 @@
 ---
 title: "Knjižnica poticaja za e-learning i ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dvije zbirke Sunila Iyera za obrazovni dizajn: knjižnica od 22 AI poticaja za kopiranje i lijepljenje, svaki označen teorijom učenja koju primjenjuje, i ActionMap Prompt Studio, alat samo za preglednik koji cilj izvedbe i SOP pretvara u JSON poticaj i prikazuje odgovor modela u fiksnom pristupačnom okviru."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-**Knjižnica poticaja za e-learning** je GitHub repozitorij Sunila Iyera koji okuplja [[prompt-engineering|AI poticaje]] napisane za obrazovne dizajnere, e-learning programere i voditelje L&D projekata. Dvadeset i dvije datoteke poticaja nalaze se u 7 mapa kategorija — obrazovni dizajn, razvoj sadržaja, Articulate Storyline i Rise, vrednovanje, upravljanje projektima, kontrola kvalitete i pregled te AI mediji. Svaka datoteka je blok za kopiranje i lijepljenje s držačima mjesta u uglatim zagradama, a svaka navodi teoriju učenja koju primjenjuje; popratni referentni dokument nabraja 60 teorija u 6 obitelji. Autorov je okvir da generički poticaji proizvode sadržaj koji izgleda obrazovno, a nije utemeljen u tome kako ljudi uče, i da je označavanje svakog poticaja imenovanom teorijom ono što zbirku čini upotrebljivom.
+**Knjižnica poticaja za e-learning** je GitHub repozitorij Sunila Iyera koji okuplja [[prompt-engineering|AI poticaje]] napisane za obrazovne dizajnere, e-learning programere i voditelje L&D projekata. Dvadeset i dvije datoteke poticaja nalaze se u 7 mapa kategorija — [[learning-design|obrazovni dizajn]], razvoj sadržaja, Articulate Storyline i Rise, vrednovanje, upravljanje projektima, kontrola kvalitete i pregled te AI mediji. Svaka datoteka je blok za kopiranje i lijepljenje s držačima mjesta u uglatim zagradama, a svaka navodi [[learning-theories|teoriju učenja]] koju primjenjuje; popratni referentni dokument nabraja 60 teorija u 6 obitelji. Autorov je okvir da generički poticaji proizvode sadržaj koji izgleda obrazovno, a nije utemeljen u tome kako ljudi uče, i da je označavanje svakog poticaja imenovanom teorijom ono što zbirku čini upotrebljivom.
 
-**ActionMap Prompt Studio** je autorov popratni alat koji radi samo u pregledniku, na [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Uzima cilj izvedbe i izvorni postupak, odabire primarnu i sekundarnu teoriju iz istog skupa od 60 teorija i sastavlja glavni poticaj čiji je izlaz ograničen na JSON. Poticaj se ručno kopira u Gemini, Claude ili ChatGPT; odgovor se zalijepi natrag; a fiksni okvir tečaja prikazuje ga kao jednu samostalnu `.html` datoteku. Ništa ne radi na poslužitelju i nije uključen nikakav API ključ.
+**ActionMap Prompt Studio** je autorov popratni alat koji radi samo u pregledniku, na [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Uzima cilj izvedbe i izvorni postupak, odabire primarnu i sekundarnu teoriju iz istog skupa od 60 teorija i sastavlja glavni poticaj čiji je izlaz ograničen na JSON. Poticaj se ručno kopira u Gemini, Claude ili [[generative-ai|ChatGPT]]; odgovor se zalijepi natrag; a fiksni okvir tečaja prikazuje ga kao jednu samostalnu `.html` datoteku. Ništa ne radi na poslužitelju i nije uključen nikakav API ključ.
 
 ## Što možete raditi s tim
 
@@ -49,7 +51,7 @@ Izlaz je jedna HTML datoteka, što prema README-u odgovara web hostingu, ugrađi
 
 ## Za koga je
 
-Za obrazovne dizajnere i programere obrazovnih tehnologija koji žele početnu točku označenu teorijom, a ne prazan okvir za poticaj, te za L&D timove koji grade tečajeve u Articulate Riseu ili Storylineu. Prikladna je nekome tko već zna koja teorija odgovara projektu i želi kostur poticaja. To je zbirka za profesionalnu proizvodnju namijenjena učenju odraslih i učenju na radnom mjestu, a ne razredni alat za učenike.
+Za obrazovne dizajnere i programere obrazovnih tehnologija koji žele početnu točku označenu teorijom, a ne prazan okvir za poticaj, te za L&D timove koji grade tečajeve u Articulate Riseu ili Storylineu. Prikladna je nekome tko već zna koja teorija odgovara projektu i želi kostur poticaja. To je zbirka za profesionalnu proizvodnju namijenjena učenju odraslih i [[professional-training|učenju na radnom mjestu]], a ne razredni alat za učenike.
 
 Studio odgovara istoj osobi u kasnijoj fazi, kada je rezultat scenarij, a ne dokument. Traži izvorni postupak, pa je alat za radno mjesto ili usklađenost prije nego što je nastavni alat.
 

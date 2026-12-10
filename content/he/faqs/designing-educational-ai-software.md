@@ -1,10 +1,11 @@
 ---
 title: "מהן השיטות הטובות ביותר והטיפים לעיצוב תוכנה חינוכית יעילה מבוססת בינה מלאכותית?"
 created: "2026-10-12T19:35:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
 connected_podcasts: [friction-is-your-friend]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 

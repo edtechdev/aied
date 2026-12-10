@@ -1,14 +1,14 @@
 ---
 title: "eLearning 프롬프트 라이브러리 및 ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyer의 교수 설계 저장소 두 곳: 적용하는 학습 이론을 하나씩 태그한 복사-붙여넣기용 AI 프롬프트 22개를 담은 프롬프트 라이브러리와, 성과 목표와 SOP를 JSON 프롬프트로 바꾸고 모델의 응답을 고정된 접근성 셸에 렌더링하는 브라우저 전용 빌더 ActionMap Prompt Studio."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-**eLearning 프롬프트 라이브러리**는 Sunil Iyer의 GitHub 저장소로, 교수 설계자, eLearning 개발자, L&D 프로젝트 관리자를 위해 작성된 [[prompt-engineering|AI 프롬프트]]를 모아 두었습니다. 프롬프트 파일 22개가 일곱 개의 범주 폴더에 나뉘어 있습니다. 교수 설계, 콘텐츠 개발, Articulate Storyline과 Rise, 평가, 프로젝트 관리, QA 및 검토, AI 미디어입니다. 각 파일은 대괄호로 표시한 자리표시자가 있는 복사-붙여넣기 블록이며, 각각 적용하는 학습 이론을 밝히고 있습니다. 딸린 참고 문서에는 여섯 계열의 이론 60개가 정리되어 있습니다. 저자의 주장은 일반적인 프롬프트는 가르침처럼 보이면서도 사람들이 어떻게 배우는지에 근거하지 않은 콘텐츠를 만든다는 것, 그리고 모든 프롬프트에 이름 붙은 이론을 태그하는 것이 이 묶음을 쓸 만하게 만든다는 것입니다.
+**eLearning 프롬프트 라이브러리**는 Sunil Iyer의 GitHub 저장소로, 교수 설계자, eLearning 개발자, L&D 프로젝트 관리자를 위해 작성된 [[prompt-engineering|AI 프롬프트]]를 모아 두었습니다. 프롬프트 파일 22개가 일곱 개의 범주 폴더에 나뉘어 있습니다. [[learning-design|교수 설계]], 콘텐츠 개발, Articulate Storyline과 Rise, 평가, 프로젝트 관리, QA 및 검토, AI 미디어입니다. 각 파일은 대괄호로 표시한 자리표시자가 있는 복사-붙여넣기 블록이며, 각각 적용하는 [[learning-theories|학습 이론]]을 밝히고 있습니다. 딸린 참고 문서에는 여섯 계열의 이론 60개가 정리되어 있습니다. 저자의 주장은 일반적인 프롬프트는 가르침처럼 보이면서도 사람들이 어떻게 배우는지에 근거하지 않은 콘텐츠를 만든다는 것, 그리고 모든 프롬프트에 이름 붙은 이론을 태그하는 것이 이 묶음을 쓸 만하게 만든다는 것입니다.
 
-**ActionMap Prompt Studio**는 같은 저자의 브라우저 전용 동반 도구로, [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio)에 있습니다. 성과 목표와 원본 절차를 받아 같은 60개 이론 집합에서 주 이론과 부 이론을 고르고, 출력을 JSON으로 제한한 마스터 프롬프트를 조립합니다. 프롬프트는 손으로 Gemini, Claude, ChatGPT에 복사되고, 응답은 다시 붙여넣어지며, 고정된 코스 셸이 그것을 하나의 자체 완결형 `.html` 파일로 렌더링합니다. 서버에서 도는 것은 없고 API 키도 필요 없습니다.
+**ActionMap Prompt Studio**는 같은 저자의 브라우저 전용 동반 도구로, [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio)에 있습니다. 성과 목표와 원본 절차를 받아 같은 60개 이론 집합에서 주 이론과 부 이론을 고르고, 출력을 JSON으로 제한한 마스터 프롬프트를 조립합니다. 프롬프트는 손으로 Gemini, Claude, [[generative-ai|ChatGPT]]에 복사되고, 응답은 다시 붙여넣어지며, 고정된 코스 셸이 그것을 하나의 자체 완결형 `.html` 파일로 렌더링합니다. 서버에서 도는 것은 없고 API 키도 필요 없습니다.
 
 ## 이 도구로 할 수 있는 것
 
@@ -49,7 +51,7 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 ## 누구를 위한 것인가
 
-빈 프롬프트 상자 대신 이론이 태그된 출발점을 원하는 교수 설계자와 교육 기술 개발자, Articulate Rise나 Storyline 강좌를 만드는 L&D 팀을 위한 것입니다. 어떤 이론이 프로젝트에 맞는지 이미 알고 프롬프트 골격을 원하는 사람에게 적합합니다. 성인과 직장 학습을 겨냥한 전문 제작용 묶음이며, 학생을 위한 교실 도구가 아닙니다.
+빈 프롬프트 상자 대신 이론이 태그된 출발점을 원하는 교수 설계자와 교육 기술 개발자, Articulate Rise나 Storyline 강좌를 만드는 L&D 팀을 위한 것입니다. 어떤 이론이 프로젝트에 맞는지 이미 알고 프롬프트 골격을 원하는 사람에게 적합합니다. 성인과 [[professional-training|직장 학습]]을 겨냥한 전문 제작용 묶음이며, 학생을 위한 교실 도구가 아닙니다.
 
 스튜디오는 같은 사람이 산출물이 문서가 아니라 시나리오가 되는 다음 단계에 맞습니다. 원본 절차를 요구하므로 가르치는 도구이기 전에 직장이나 컴플라이언스 도구입니다.
 

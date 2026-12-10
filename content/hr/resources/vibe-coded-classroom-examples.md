@@ -6,7 +6,7 @@ summary: "Galerija Joséa Antonija Bowena s nešto više od trideset razrednih s
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-**Vibe-kodirani razredni primjeri** galerija je Joséa Antonija Bowena s nešto više od trideset simulacija, igara i vizualizacija koje su nastavnici izgradili poticanjem AI modela, poredanih po disciplinama, a svaka otvara alat koji radi, a ne snimku zaslona. Nalazi se na stranici Teaching with AI koja prati knjigu Bowena i C. Edwarda Watsona i najkonkretniji je odgovor koji je ovaj korpus pronašao na pitanje što [[vibe-coding|vibe kodiranje]] proizvodi u razredu.
+**Vibe-kodirani razredni primjeri** galerija je Joséa Antonija Bowena s nešto više od trideset [[simulation|simulacija]], igara i [[visualization|vizualizacija]] koje su nastavnici izgradili [[prompt-engineering|poticanjem]] AI modela, poredanih po disciplinama, a svaka otvara alat koji radi, a ne snimku zaslona. Nalazi se na stranici Teaching with AI koja prati knjigu Bowena i C. Edwarda Watsona i najkonkretniji je odgovor koji je ovaj korpus pronašao na pitanje što [[vibe-coding|vibe kodiranje]] proizvodi u razredu.
 
 ## Što možete raditi s njom
 
-Pregledajte šest skupina: znanosti i inženjerstvo, zdravlje i medicina, društvene i bihevioralne znanosti, poslovanje, ekonomija i pravo, umjetnosti i humanistika te umjetna inteligencija i informacijska pismenost. Svaka stavka navodi svog autora i model koji ju je izgradio, a raspon je poanta — od vježbe o kiralnosti ibuprofena i simulacije mitohondrijskog prijenosa elektrona do smjene u zdravstvenoj njezi u kojoj se pacijentu pogoršava stanje, sastanka Federalnih rezervi iz 1979. i Amesove sobe čija se geometrija izračunava uživo.
+Pregledajte šest skupina: znanosti i inženjerstvo, zdravlje i medicina, društvene i bihevioralne znanosti, poslovanje, ekonomija i pravo, umjetnosti i humanistika te umjetna inteligencija i [[information-and-media-literacy|informacijska pismenost]]. Svaka stavka navodi svog autora i model koji ju je izgradio, a raspon je poanta — od vježbe o kiralnosti ibuprofena i simulacije mitohondrijskog prijenosa elektrona do smjene u zdravstvenoj njezi u kojoj se pacijentu pogoršava stanje, sastanka Federalnih rezervi iz 1979. i Amesove sobe čija se geometrija izračunava uživo.
 
 Druga polovica je postupak izgradnje. Bowenov prvi upit traži pet ideja, svaku s ishodom učenja, radnjom koju student ponavlja i načinom na koji će alat znati je li student pogodio; drugi upit gradi odabranu ideju i traži tablicu preslikavanja cilja na zaslon, provjeren popis izvora, jednu misiju s ocijenjenim razinama, povratne informacije koje objašnjavaju svaki pogrešan odgovor, gumb „pokaži mi“, oznake za ono što je stvarno i što je pojednostavljeno te jednu HTML datoteku koja se može objaviti na GitHub Pages. Slijedi popis za provjeru prije dijeljenja: odigrajte ga, namjerno odgovorite pogrešno, provjerite svaki broj, isprobajte ga na telefonu i projektoru. Odjeljak o istraživanju zatim dokumentira veće agentne projekte s bazama podataka.
 

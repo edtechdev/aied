@@ -1,7 +1,7 @@
 ---
 title: "Písomné hodnotenie vychádzajúce z hlasu"
 created: "2026-11-12T14:05:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dvojfázový model hodnotenia a príručka na implementáciu: pozorované, neznámkované zachytenie uvažovania študenta na nevidený podnet, po ktorom nasleduje známkované písomné zadanie vypracované doma s neobmedzenými nástrojmi AI, prepojené s prvou fázou dôkazovým posúdením, s podmienečnou ústnou obhajobou v prípadoch, keď je toto prepojenie nejasné."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Práca, ktorá za tým stojí, je preprint na OSF, prepojený z tej istej strán
 
 ## Pre koho je
 
-Vedúci programov a modulov vo vysokom školstve, ktorí stále chcú, aby sa rozsiahle písanie počítalo, ale už neveria záverečnej eseji ako dôkazu uvažovania: právo, zdravotnícke vedy, humanitné vedy a každý odbor, kde je úloha divergentná, a nie s jedinou správnou odpoveďou. Dizajnéri hodnotenia, ktorí hľadajú alternatívu k [[ai-detection|detekcii]], nájdu argument vyslovený priamo. Nehodí sa tam, kde je výsledkom učenia zvládnutie písanej angličtiny, rétorický výkon alebo žánrová kontrola, pretože tie treba hodnotiť priamo a bezpečne.
+Vedúci programov a modulov vo [[higher-ed|vysokom školstve]], ktorí stále chcú, aby sa rozsiahle písanie počítalo, ale už neveria záverečnej eseji ako dôkazu uvažovania: právo, zdravotnícke vedy, humanitné vedy a každý odbor, kde je úloha divergentná, a nie s jedinou správnou odpoveďou. Dizajnéri hodnotenia, ktorí hľadajú alternatívu k [[ai-detection|detekcii]], nájdu argument vyslovený priamo. Nehodí sa tam, kde je výsledkom učenia zvládnutie písanej angličtiny, rétorický výkon alebo žánrová kontrola, pretože tie treba hodnotiť priamo a bezpečne.
 
 ## Poznámky a upozornenia
 

@@ -6,7 +6,7 @@ summary: "Uno strumento browser gratuito che esegue una versione scritta e a tem
 url: https://code-viva.pisan.me/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]
@@ -28,7 +28,9 @@ translation_of: resources/code-viva
 source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 Code Viva esegue una versione scritta e a tempo di una [[oral-assessment|viva]] per ogni studente di un corso

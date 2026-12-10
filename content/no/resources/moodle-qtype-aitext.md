@@ -1,7 +1,7 @@
 ---
 title: "Moodle-spørsmålstypen AI Text"
 created: "2026-11-12T11:33:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En åpen kildekode-spørsmålstype for Moodle (GPL v3) som vurderer fritekstsvar med en stor språkmodell mot en prompt per spørsmål og et valgfritt vurderingsskjema, med OpenAI, Azure eller en selvdriftet Ollama-modell, og viser AI-ens tilbakemelding til en menneskelig vurderer."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Moodle-administratorer og utviklere som allerede driver nettstedet, undervisere 
 
 ## Merknader og forbehold
 
-Åpen kildekode under GPL v3 eller senere, men gratis betyr ikke gratis å drifte: noen betaler for modellens API, og kvaliteten på vurderingen avhenger av modellvalg og promptdesign. Fritekstsvar forlater Moodle-serveren når en ekstern leverandør brukes, så institusjonens dataavtale styrer hva som kan sendes; den selvdriftede Ollama-veien finnes for nettsteder som ikke kan sende studentarbeid ut. Repoet oppgir ingen publisert nøyaktighets- eller samsvarsstudie, så programtillegget bør ikke innføres med antakelsen om at LLM-vurdering tilsvarer menneskelig vurdering – [[assessment-validity|validitet]] må fastslås lokalt mot menneskelige poeng før noen karakterpoeng veier noe. De medfølgende atferdene er en hard avhengighet: å installere bare spørsmålstypen etterlater spørsmål uten vurdering.
+[[open-source|Åpen kildekode]] under GPL v3 eller senere, men gratis betyr ikke gratis å drifte: noen betaler for modellens API, og kvaliteten på vurderingen avhenger av modellvalg og [[prompt-engineering|promptdesign]]. Fritekstsvar forlater Moodle-serveren når en ekstern leverandør brukes, så institusjonens dataavtale styrer hva som kan sendes; den selvdriftede Ollama-veien finnes for nettsteder som ikke kan sende studentarbeid ut. Repoet oppgir ingen publisert nøyaktighets- eller samsvarsstudie, så programtillegget bør ikke innføres med antakelsen om at [[llm|LLM]]-vurdering tilsvarer menneskelig vurdering – [[assessment-validity|validitet]] må fastslås lokalt mot menneskelige poeng før noen karakterpoeng veier noe. De medfølgende atferdene er en hard avhengighet: å installere bare spørsmålstypen etterlater spørsmål uten vurdering.

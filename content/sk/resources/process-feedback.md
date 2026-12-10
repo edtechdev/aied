@@ -1,12 +1,12 @@
 ---
 title: "Process Feedback"
 created: "2026-09-23T17:45:00-04:00"
-updated: "2026-11-29T16:11:14-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Bezplatná procesná alternatíva k detekcii AI: zaznamenáva, ako text vznikol, a mení to na správu pre rozhovor o učení namiesto rozsudku."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 

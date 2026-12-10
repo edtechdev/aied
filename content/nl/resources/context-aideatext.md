@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T19:22:00-05:00"
-updated: "2026-11-16T19:24:14-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een gratis tutor in de browser die een foto van een schrift, een pdf of een tekst leest en de student er in het Engels of Spaans socratisch doorheen praat, terwijl hij live een graaf tekent van de ideeën die de student al sprekend verbindt."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
@@ -39,11 +41,11 @@ conText is de schoonste kleine demonstratie van een richting waar [[intelligent-
 
 De lus is bewust kort. Materiaal gaat erin (tot 10 MB, acht pdf-pagina's of 15.000 tekens tekst), de tutor leest het terug, en het gesprek gaat met stem — de site zegt dat de tutor niet beoordeelt en niet voor de student schrijft. De graaf is het artefact dat de sessie achteraf de moeite waard maakt: hij laat zien welke ideeën de student werkelijk in verband heeft gebracht en welke los bleven, wat een veel specifiekere zaak is om te bespreken dan een chattranscript. De sessie kan als graaf-XML-bestand worden geëxporteerd en op een andere dag opnieuw worden geüpload om verder te gaan, en de verwijderknop wist haar meteen; anders gooit de server haar na een uur weg.
 
-Die combinatie — een tutor die het antwoord achterhoudt, plus een visueel verslag van het redeneren — valt precies binnen wat [[scaffolding|scaffolding]] en [[metacognition|metacognitieve]] reflectie proberen te bereiken, en geeft een docent iets concreets om naar te vragen in plaats van een afgerond essay of een juist getal. De eigen framing van de site is dat een juiste uitkomst het begrip niet meer bewijst zodra generatieve AI haar kan produceren, dus het proces moet zichtbaar zijn.
+Die combinatie — een tutor die het antwoord achterhoudt, plus een visueel verslag van het redeneren — valt precies binnen wat [[scaffolding|scaffolding]] en [[metacognition|metacognitieve]] reflectie proberen te bereiken, en geeft een [[teacher-role|docent]] iets concreets om naar te vragen in plaats van een afgerond essay of een juist getal. De eigen framing van de site is dat een juiste uitkomst het begrip niet meer bewijst zodra [[generative-ai|generatieve AI]] haar kan produceren, dus het proces moet zichtbaar zijn.
 
 ## Voor wie het bedoeld is
 
-Studenten die een leesopdracht of een oefenset doorwerken en ondervraagd willen worden in plaats van antwoorden te krijgen, docenten die een laagrisicocontrole willen of een student ideeën kan verbinden, en docentontwikkelaars die een concreet voorbeeld van procesbewijs zoeken. Docenten hebben een curriculumafgestemde gids in het Engels, Spaans, Portugees en Frans; de tool zelf draait in het Engels en Spaans, en de walkthrough-video is in het Spaans.
+Studenten die een leesopdracht of een oefenset doorwerken en ondervraagd willen worden in plaats van antwoorden te krijgen, docenten die een laagrisicocontrole willen of een student ideeën kan verbinden, en docentontwikkelaars die een concreet voorbeeld van procesbewijs zoeken. Docenten hebben een [[curriculum-design|curriculumafgestemde]] gids in het Engels, Spaans, Portugees en Frans; de tool zelf draait in het Engels en Spaans, en de walkthrough-video is in het Spaans.
 
 ## Notities en kanttekeningen
 

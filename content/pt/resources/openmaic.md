@@ -1,7 +1,7 @@
 ---
 title: "OpenMAIC"
 created: "2026-09-20T17:30:00-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "O lançamento open-source do MAIC: uma sala de aula multiagente que transforma um tema ou documento em slides, quizzes, simulações interativas e atividades baseadas em projeto, conduzida por professores e colegas de IA."
 url: https://github.com/THU-MAIC/OpenMAIC
@@ -18,6 +18,7 @@ level: [higher ed, k 12]
 audience: [instructors, curriculum designers, instructional designers, learners, educational technology developers]
 confidence: high
 connected_resources: [deeptutor, lesson-md]
+connected_videos: [openmaic-one-click-classroom]
 translation_of: resources/openmaic
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
@@ -28,7 +29,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-learning, online-teaching-and-learning, personalized-learning, teacher-role, intelligent-tutoring, simulation]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

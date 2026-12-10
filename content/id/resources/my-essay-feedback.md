@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:42:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Platform umpan balik AI yang dikendalikan pengajar untuk esai perguruan tinggi: prompt umpan balik yang diambil dari pustaka OER berisi 200+ jenis, refleksi siswa terstruktur atas setiap saran AI, dasbor pengajar dengan ringkasan kelas dari AI, dan integrasi LTI dengan Canvas, Blackboard, dan Moodle."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-MyEssayFeedback menempatkan pengajar di antara siswa dan model. Alih-alih memberi siswa chatbot umum, pengajar menetapkan tugas, memilih jenis umpan balik apa yang boleh diberikan AI, lalu membaca draf dan refleksi tertulis siswa tentang apa yang dikatakan AI. Desainnya bertaruh bahwa nilai [[feedback|umpan balik AI]] terletak pada percakapan revisi yang ia mulai, bukan pada volume komentar yang ia hasilkan.
+MyEssayFeedback menempatkan pengajar di antara siswa dan model. Alih-alih memberi siswa [[conversational-ai|chatbot]] umum, pengajar menetapkan tugas, memilih jenis umpan balik apa yang boleh diberikan AI, lalu membaca draf dan refleksi tertulis siswa tentang apa yang dikatakan AI. Desainnya bertaruh bahwa nilai [[feedback|umpan balik AI]] terletak pada percakapan revisi yang ia mulai, bukan pada volume komentar yang ia hasilkan.
 
 ## Apa yang dapat Anda lakukan dengannya
 
@@ -43,8 +45,8 @@ Langkah refleksi adalah bagian yang layak dipelajari: ini upaya eksplisit untuk 
 
 ## Untuk siapa
 
-Pengajar menulis tahun pertama dan departemen bahasa Inggris yang menginginkan umpan balik AI tanpa menyerahkan kendali atas apa yang dikatakannya; pusat menulis yang melengkapi tutor manusia; siswa individual yang menginginkan umpan balik terstruktur atas draf tanpa terikat mata kuliah; dan orang tua yang mendidik anak di rumah. Pendirinya, Eric Kean, telah mengajar di Western Washington University selama dua dekade dan mengembangkan teknologi pendidikan terbuka; Anna Mills, pengajar menulis yang karyanya tentang penulisan AI banyak dikutip, memberi nasihat pada proyek ini dan menulis templat refleksinya.
+Pengajar menulis tahun pertama dan departemen bahasa Inggris yang menginginkan umpan balik AI tanpa menyerahkan kendali atas apa yang dikatakannya; pusat menulis yang melengkapi tutor manusia; siswa individual yang menginginkan umpan balik terstruktur atas draf tanpa terikat mata kuliah; dan [[parents-and-families|orang tua]] yang mendidik anak di rumah. Pendirinya, Eric Kean, telah mengajar di Western Washington University selama dua dekade dan mengembangkan teknologi pendidikan terbuka; Anna Mills, pengajar menulis yang karyanya tentang penulisan AI banyak dikutip, memberi nasihat pada proyek ini dan menulis templat refleksinya.
 
 ## Catatan dan peringatan
 
-Situs melaporkan 12.000+ siswa, 700+ mata kuliah, dan 41.000+ esai yang ditinjau — angka yang dilaporkan vendor, bukan audit independen. Kepatuhan FERPA, kesiapan GDPR, dan aksesibilitas juga merupakan klaim vendor sendiri; esai diproses melalui Azure OpenAI, dan situs menyatakan esai tidak digunakan untuk melatih model, yang sebaiknya dikonfirmasi distrik dalam perjanjian pemrosesan data alih-alih diambil dari halaman pemasaran. Harga bersifat freemium dan bergeser menurut audiens: satu semester pertama gratis untuk pengajar baru (atas permintaan, dibatasi tiga per sekolah), sekitar \$12–15 per siswa per semester setelahnya, dan tingkat berbayar per tinjauan untuk siswa individual dengan tinjauan pertama gratis. Tabel perbandingan dengan ChatGPT Plus, Packback, dan Grammarly adalah milik vendor sendiri. Kemitraan dengan UC Davis pada proyek PAIRR adalah kolaborasi riset, bukan bukti terbit bahwa platform meningkatkan penulisan.
+Situs melaporkan 12.000+ siswa, 700+ mata kuliah, dan 41.000+ esai yang ditinjau — angka yang dilaporkan vendor, bukan audit independen. Kepatuhan FERPA, kesiapan GDPR, dan aksesibilitas juga merupakan klaim vendor sendiri; esai diproses melalui Azure OpenAI, dan situs menyatakan esai tidak digunakan untuk melatih model, yang sebaiknya dikonfirmasi distrik dalam perjanjian pemrosesan data alih-alih diambil dari halaman pemasaran. Harga bersifat freemium dan bergeser menurut audiens: satu semester pertama gratis untuk pengajar baru (atas permintaan, dibatasi tiga per sekolah), sekitar \$12–15 per siswa per semester setelahnya, dan tingkat berbayar per tinjauan untuk siswa individual dengan tinjauan pertama gratis. Tabel perbandingan dengan [[generative-ai|ChatGPT]] Plus, Packback, dan Grammarly adalah milik vendor sendiri. Kemitraan dengan UC Davis pada proyek PAIRR adalah kolaborasi riset, bukan bukti terbit bahwa platform meningkatkan penulisan.

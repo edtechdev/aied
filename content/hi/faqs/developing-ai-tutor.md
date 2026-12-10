@@ -1,8 +1,9 @@
 ---
 title: "प्रभावी AI ट्यूटर विकसित करने के लिए सर्वोत्तम अभ्यास क्या हैं?"
 created: "2026-08-29T20:36:43-04:00"
-updated: "2026-11-15T16:10:44-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 74
 type: faq
 foundations: [learner-identity]
@@ -25,7 +26,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

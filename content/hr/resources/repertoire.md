@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Web-aplikacija za izradu zadaća s umjetnom inteligencijom korak po korak, u kojoj nastavnik određuje ulogu modela i ograde za upotrebu od strane studenata, dok identitet studenta ostaje izvan konteksta modela."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,25 +26,27 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Graditelj zadaća s integriranom umjetnom inteligencijom, koji je izradio Joseph Slade na Oregon State University, a njime upravlja AI Education Labs, Inc. Premisa je da alternativa chatbotu bez ikakvih ograničenja nije zabrana nego struktura: nastavnik definira korake kroz koje student prolazi, odlučuje koju ulogu model ima u svakom koraku i postavlja koliko se student smije osloniti na njega. Zadaća se zatim objavljuje kao poveznica za pridruživanje, umjesto da se distribuira kao dokument s promptom.
+Graditelj zadaća s integriranom umjetnom inteligencijom, koji je izradio Joseph Slade na Oregon State University, a njime upravlja AI Education Labs, Inc. Premisa je da alternativa [[conversational-ai|chatbotu]] bez ikakvih ograničenja nije zabrana nego struktura: nastavnik definira korake kroz koje student prolazi, odlučuje koju ulogu model ima u svakom koraku i postavlja koliko se student smije osloniti na njega. Zadaća se zatim objavljuje kao poveznica za pridruživanje, umjesto da se distribuira kao dokument s promptom.
 
 ## Što možete raditi s njim
 
-- **Postavite ulogu modela po zadaći.** Graditelj nudi predloške tutora, sokratovskog ispitivača, davatelja povratnih informacija i istraživačkog asistenta, plus prilagođeni prompt, pa se asistent ponaša onako kako zadatak zahtijeva.
+- **Postavite ulogu modela po zadaći.** Graditelj nudi predloške tutora, [[socratic-method|sokratovskog ispitivača]], davatelja povratnih informacija i istraživačkog asistenta, plus prilagođeni prompt, pa se asistent ponaša onako kako zadatak zahtijeva.
 - **Postavite ograde između koraka.** Korak može zahtijevati da student objasni svoje rezoniranje prije nego što napreduje, a pomoć umjetne inteligencije može se ograničiti po koraku — sučelje prikazuje preostali broj umjesto neograničenog pristupa.
 - **Odaberite radnu površinu.** Studenti pišu na stranici dokumenta s komentarima na margini, a dostupni su i izgledi chata i bilježnice ondje gdje bolje odgovaraju zadatku od stranice.
 - **Objavite i pratite rezoniranje, ne samo rezultat.** Poveznica za pridruživanje upisuje studente, napredak se sprema usput, a nastavnik može čitati prijepis svakog studenta i izvesti ga kao CSV ili Markdown.
 - **Izradite nacrt uz umjetnu inteligenciju, zatim ga doradite.** Postavljanje može početi od nekoliko pitanja, učitane postojeće zadaće ili neke prethodne, uz asistenta na strani nastavnika koji popunjava prvi nacrt.
 
-Objavljeni primjeri sugeriraju namjeravani raspon: zadatak iz fizike o dokazima i svjedočanstvima, vježba iz biologije koja dijagnosticira pogrešku u rezoniranju u objašnjenju AI stažista, i zadatak iz psihologije koji provjerava opisuje li novinska priča dizajn istraživanja.
+Objavljeni primjeri sugeriraju namjeravani raspon: zadatak iz fizike o dokazima i svjedočanstvima, vježba iz [[biology-education|biologije]] koja dijagnosticira pogrešku u rezoniranju u objašnjenju AI stažista, i zadatak iz psihologije koji provjerava opisuje li novinska priča dizajn istraživanja.
 
 ## Za koga je
 
-Nastavnici u visokom obrazovanju koji žele da [[learning-design|oblikovanje učenja]] nosi politiku umjetne inteligencije — to jest, koji radije ograničavaju kako se model smije koristiti unutar zadatka nego nadziru je li korišten. Ograde i postavke uloga izraz su [[guardrails|zaštitnih ograda]] u vrijeme dizajniranja, a aplikacija je usmjerena na zadaće u sklopu nastave, a ne na institucionalno uvođenje chata.
+Nastavnici u [[higher-ed|visokom obrazovanju]] koji žele da [[learning-design|oblikovanje učenja]] nosi [[educational-policy-ai|politiku umjetne inteligencije]] — to jest, koji radije ograničavaju kako se model smije koristiti unutar zadatka nego nadziru je li korišten. Ograde i postavke uloga izraz su [[guardrails|zaštitnih ograda]] u vrijeme dizajniranja, a aplikacija je usmjerena na zadaće u sklopu nastave, a ne na institucionalno uvođenje chata.
 
 ## Napomene i upozorenja
 

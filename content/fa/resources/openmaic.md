@@ -1,7 +1,7 @@
 ---
 title: "OpenMAIC"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "انتشار متن‌باز MAIC: یک کلاس چندعاملی که یک موضوع یا سند را به اسلاید، آزمون، شبیه‌سازی تعاملی و فعالیت پروژه‌محور بدل می‌کند و آن را با معلمان و هم‌کلاسی‌های AI عرضه می‌کند."
 url: https://github.com/THU-MAIC/OpenMAIC
@@ -18,6 +18,7 @@ level: [higher ed, k 12]
 audience: [instructors, curriculum designers, instructional designers, learners, educational technology developers]
 confidence: high
 connected_resources: [deeptutor, lesson-md]
+connected_videos: [openmaic-one-click-classroom]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-
 translation_of: "resources/openmaic"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
+
 ---
+
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 

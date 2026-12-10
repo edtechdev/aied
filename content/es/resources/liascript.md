@@ -1,7 +1,7 @@
 ---
 title: "LiaScript"
 created: "2026-09-27T02:33:52-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Un dialecto abierto de Markdown que convierte un archivo de texto plano en un curso interactivo en el navegador, con cuestionarios y código ejecutable, además de un agente de enseñanza multiagente para crear cursos con él."
 url: https://liascript.github.io/
@@ -18,6 +18,7 @@ audience: [instructors, learners, software developers]
 level: [higher ed, k 12]
 confidence: high
 connected_resources: [lesson-md]
+connected_videos: [liascript-hello]
 translation_of: resources/liascript
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 source_updated: "2026-10-24T08:37:08-04:00"
@@ -28,7 +29,9 @@ ai_assist:
     date: "2026-09-27"
     agent: hermes-agent
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
+
 ---
+
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 

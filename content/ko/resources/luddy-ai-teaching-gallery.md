@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## 이것으로 할 수 있는 것
 
-코스 설계에 가장 유용한 항목은 **Luddy Course Coach**([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/))로, 한 과목을 약 45분 만에 감사하는 AI 컨설턴트입니다. 평가 대상이 되는 모든 요소를 학생이 도움 없이 스스로 해야 하는 작업인 *Bedrock*과 AI가 협력자인 작업인 *Signature*로 나누고, 각각의 AI 대체 위험도를 평가합니다. 대규모 프로젝트는 게으른 AI와 요령 있는 학생을 상대로 스트레스 테스트하며, 마지막에는 각 과제에 그대로 붙여 넣을 수 있는 AI 사용 상태 문구가 담긴 Strategic Audit Report를 제시합니다. 이 페이지는 모든 성적을 사람이 최종 승인하고, AI 탐지기를 사용하지 않으며, IU의 데이터 규칙 안에서 작동한다고 밝힙니다.
+[[learning-design|코스 설계]]에 가장 유용한 항목은 **Luddy Course Coach**([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/))로, 한 과목을 약 45분 만에 감사하는 AI 컨설턴트입니다. 평가 대상이 되는 모든 요소를 학생이 도움 없이 스스로 해야 하는 작업인 *Bedrock*과 AI가 협력자인 작업인 *Signature*로 나누고, 각각의 AI 대체 위험도를 평가합니다. 대규모 프로젝트는 게으른 AI와 요령 있는 학생을 상대로 스트레스 테스트하며, 마지막에는 각 과제에 그대로 붙여 넣을 수 있는 AI 사용 상태 문구가 담긴 Strategic Audit Report를 제시합니다. 이 페이지는 모든 성적을 사람이 최종 승인하고, AI 탐지기를 사용하지 않으며, IU의 데이터 규칙 안에서 작동한다고 밝힙니다.
 
 **DAIL**([akesha.github.io/dail](https://akesha.github.io/dail/))은 이에 대응하는 학생용 도구로, 하나의 AI 응답을 구조적으로 감사합니다. 학습자는 먼저 자신의 답을 밝히고, 의도적으로 [[prompt-engineering|프롬프트]]를 구성하고, 출력에서 맞는 부분과 틀린 부분을 표시하고, 점수를 매기고, 수정합니다. 학습자가 무엇을 받아들이고 무엇을 거부했는지 기록한 “AI Use Note”를 내보내므로, 점수가 아니라 [[process-oriented-assessment|과정]] 기록이 되며 [[ai-literacy|AI 리터러시]]로 들어가는 구체적인 경로가 됩니다.
 

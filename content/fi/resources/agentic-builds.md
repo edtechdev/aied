@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Mitä sillä voi tehdä
 
-Kuusi polkua jäsentävät kokoelman. Itsenäiset oppimissovellukset ovat yksi keskittynyt aktiviteetti, jonka opiskelija avaa, työstää läpi ja vie ulos – *Pause Before You Prompt* kysyy kriittisiä lähteitä ja niitä kysymyksiä, joilla on merkitystä ennen tekoälyn käyttöä, ja *Sentence Sound Lab* tekee lauseen pituudesta kuultavaa. Pelillistetyt sovellukset ja simulaatiot vaihtelevat *Career Futuresista*, joka on elävällä datalla syötetty päätöspeli tekoälyaltistuksesta ja työstä, *The AI Midwayhin*, korkeakoulutuksen improvisoitujen ja ristiriitaisten tekoälyvastausten karnevaaliin. Tutkimus- ja ulkoisen datan rakennukset ammentavat API-rajapinnoista ja arkistoista: *The Complaint Atlas* lukee CFPB:n opintolainavalituskertomuksia TypeSafe AI:n Jev-mallin kautta, ja *Body of Evidence* kysyy ”miten sinä sen tiedät?” yhdeksän kehonjärjestelmän yli. [[desirable-difficulties|Toivottavat vaikeudet]] kokoaa rakennuksia, jotka tarkoituksella hidastavat opiskelijoita – *Omelas: The Classroom Walk*, *The Focus Classroom*, Hemingwayn *Big Two-Hearted Riverin* kenttäpainos. Tiedekunnan ja kurssisuunnittelun työkaluihin kuuluu tehtäväohjeiden rakentaja, joka tuottaa Blackboard-valmista HTML:ää. [Galleria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) lisää haun, ”lähellä ideaani” -tagit ja rakennuspyyntölomakkeen, joten kokoelma toimii samalla suunnittelun vastaanottona.
+Kuusi polkua jäsentävät kokoelman. Itsenäiset oppimissovellukset ovat yksi keskittynyt aktiviteetti, jonka opiskelija avaa, työstää läpi ja vie ulos – *Pause Before You Prompt* kysyy kriittisiä lähteitä ja niitä kysymyksiä, joilla on merkitystä ennen tekoälyn käyttöä, ja *Sentence Sound Lab* tekee lauseen pituudesta kuultavaa. Pelillistetyt sovellukset ja [[simulation|simulaatiot]] vaihtelevat *Career Futuresista*, joka on elävällä datalla syötetty päätöspeli tekoälyaltistuksesta ja työstä, *The AI Midwayhin*, [[higher-ed|korkeakoulutuksen]] improvisoitujen ja ristiriitaisten tekoälyvastausten karnevaaliin. Tutkimus- ja ulkoisen datan rakennukset ammentavat API-rajapinnoista ja arkistoista: *The Complaint Atlas* lukee CFPB:n opintolainavalituskertomuksia TypeSafe AI:n Jev-mallin kautta, ja *Body of Evidence* kysyy ”miten sinä sen tiedät?” yhdeksän kehonjärjestelmän yli. [[desirable-difficulties|Toivottavat vaikeudet]] kokoaa rakennuksia, jotka tarkoituksella hidastavat opiskelijoita – *Omelas: The Classroom Walk*, *The Focus Classroom*, Hemingwayn *Big Two-Hearted Riverin* kenttäpainos. Tiedekunnan ja kurssisuunnittelun työkaluihin kuuluu tehtäväohjeiden rakentaja, joka tuottaa Blackboard-valmista HTML:ää. [Galleria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) lisää haun, ”lähellä ideaani” -tagit ja rakennuspyyntölomakkeen, joten kokoelma toimii samalla suunnittelun vastaanottona.
 
 ## Kenelle se on tarkoitettu
 

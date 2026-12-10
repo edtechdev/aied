@@ -1,13 +1,13 @@
 ---
 title: "Mga Case Study ng AI + OER: Isang Proyektong DOERS (AI + OER Case Studies: A DOERS Project)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang bukas na antolohiya ng labing-isang case study kung saan nagtatagpo ang generative AI at ang bukas na mapagkukunang pang-edukasyon sa mas mataas na edukasyon, sa tatlong bahagi na may apat na prayoridad sa patakaran, na sumasaklaw sa patnubay sa antas ng sistema, propesyonal na pagkatuto, rebisyon ng aklat at praktika sa silid-aralan."
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (editor), with 22 contributing authors"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 for the collection, with a separate Creative Commons license chosen by each author"
 last_verified: "2026-10-28"
@@ -26,7 +26,9 @@ connected_concepts: [open-education, generative-ai, educational-policy-ai, chang
 translation_of: "resources/okstate-ai-oer-case-studies-doers-2026"
 source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

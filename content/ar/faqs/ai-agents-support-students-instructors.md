@@ -1,10 +1,11 @@
 ---
 title: "كيف يمكن لوكلاء الذكاء الاصطناعي أن يدعموا الطلاب والمدرّسين؟"
 created: "2026-10-12T17:10:00-04:00"
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
+audience: [instructors, learners, administrators]
 weight: 66
 foundations: [agentic-ai, ai-literacy, cognitive-offloading]
 technology: [human-in-the-loop-ai, intelligent-tutoring, pedagogical-agent]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 

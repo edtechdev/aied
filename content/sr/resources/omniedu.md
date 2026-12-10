@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Отворени основни модели за K–12 у величинама 4B, 9B и 27B, објављени са смешом инструкција, податковним пајплајном, конфигурацијом дотеривања и комплетом алата за евалуацију."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -29,7 +30,9 @@ ai_assist:
 translation_of: "resources/omniedu"
 source_updated: "2026-11-29T02:30:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
+
 ---
+
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
 
@@ -45,4 +48,4 @@ translation_note: "Овај превод је машински генериса�
 
 ## Напомене и ограничења
 
-Код је под Apache-2.0; тежине и сваки податак и бенчмарк треће стране задржавају сопствене лиценце, па комерцијално размештање захтева посебан преглед. Мање FP8 преузимање не гарантује мању меморију при сервирању — Transformers може да декомпресује блоковски FP8 тежине при учитавању, због чега репозиторијум за тај формат упућује на vLLM, а визијска кула остаје неквантизована. Аутори наводе да резултати на [[benchmark|бенчмарку]] не утврђују напредак у учењу у учионици и да излази захтевају преглед наставника пре последичне употребе. Њихови сопствени резултати су неуједначени: власнички модел још води по стопи победе у подршци, а дијагноза стања знања не прелази 54%.
+Код је под Apache-2.0; тежине и сваки податак и бенчмарк треће стране задржавају сопствене лиценце, па комерцијално размештање захтева посебан преглед. Мање FP8 преузимање не гарантује мању меморију при сервирању — Transformers може да декомпресује блоковски FP8 тежине при учитавању, због чега репозиторијум за тај формат упућује на vLLM, а визијска кула остаје неквантизована. Аутори наводе да резултати на [[benchmark|бенчмарку]] не утврђују [[learning-gains|напредак у учењу]] у учионици и да излази захтевају преглед наставника пре последичне употребе. Њихови сопствени резултати су неуједначени: власнички модел још води по стопи победе у подршци, а дијагноза стања знања не прелази 54%.

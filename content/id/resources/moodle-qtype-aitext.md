@@ -1,7 +1,7 @@
 ---
 title: "Tipe Soal Teks AI Moodle"
 created: "2026-11-12T11:40:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Tipe soal Moodle sumber terbuka (GPL v3) yang menilai jawaban teks bebas dengan model bahasa besar terhadap prompt per soal dan skema penilaian opsional, menggunakan OpenAI, Azure, atau model Ollama yang dihosting sendiri dan menampilkan umpan balik AI kepada penilai manusia."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Administrator dan pengembang Moodle yang sudah menjalankan situs, pengajar yang 
 
 ## Catatan dan peringatan
 
-Sumber terbuka di bawah GPL v3 atau lebih baru, tetapi gratis tidak berarti gratis untuk dijalankan: seseorang membayar API model, dan kualitas penilaian bergantung pada pilihan model dan desain prompt. Jawaban teks bebas meninggalkan server Moodle ketika penyedia jarak jauh digunakan, jadi perjanjian data institusi mengatur apa yang boleh dikirim; jalur Ollama yang dihosting sendiri ada untuk situs yang tidak dapat mengirim pekerjaan siswa ke luar. Repositori menyatakan tidak ada studi akurasi atau kesepakatan yang diterbitkan, jadi plugin tidak boleh diadopsi dengan asumsi bahwa penilaian LLM setara dengan penilaian manusia — [[assessment-validity|validitas]] harus ditetapkan secara lokal terhadap skor manusia sebelum nilai apa pun berbobot. Perilaku pendamping adalah dependensi keras: memasang tipe soal saja membuat soal tidak dapat dinilai.
+[[open-source|Sumber terbuka]] di bawah GPL v3 atau lebih baru, tetapi gratis tidak berarti gratis untuk dijalankan: seseorang membayar API model, dan kualitas penilaian bergantung pada pilihan model dan [[prompt-engineering|desain prompt]]. Jawaban teks bebas meninggalkan server Moodle ketika penyedia jarak jauh digunakan, jadi perjanjian data institusi mengatur apa yang boleh dikirim; jalur Ollama yang dihosting sendiri ada untuk situs yang tidak dapat mengirim pekerjaan siswa ke luar. Repositori menyatakan tidak ada studi akurasi atau kesepakatan yang diterbitkan, jadi plugin tidak boleh diadopsi dengan asumsi bahwa penilaian [[llm|LLM]] setara dengan penilaian manusia — [[assessment-validity|validitas]] harus ditetapkan secara lokal terhadap skor manusia sebelum nilai apa pun berbobot. Perilaku pendamping adalah dependensi keras: memasang tipe soal saja membuat soal tidak dapat dinilai.

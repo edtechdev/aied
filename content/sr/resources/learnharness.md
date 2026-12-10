@@ -1,14 +1,14 @@
 ---
 title: "LearnHarness"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Бесплатна десктоп апликација отвореног кода (AGPL-3.0) у којој AI агенти мере шта ученик већ разуме, планирају мапу зависности до циља, подучавају један корак резоновања по једном и прилагођавају вежбање — уз трајан граф знања од тврдњи и ланаца резоновања који касније сесије читају уместо да почну изнова."
 url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffol
 translation_of: "resources/learnharness"
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
+
 ---
+
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
 

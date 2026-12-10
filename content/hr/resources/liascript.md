@@ -17,6 +17,7 @@ audience: [instructors, learners, software developers]
 level: [higher ed, k 12]
 confidence: high
 connected_resources: [lesson-md]
+connected_videos: [liascript-hello]
 translation_of: resources/liascript
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
@@ -27,7 +28,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 

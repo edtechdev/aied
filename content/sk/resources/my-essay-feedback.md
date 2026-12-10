@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Platforma spätnej väzby AI pod kontrolou učiteľa pre eseje na vysokej škole: prompty spätnej väzby z knižnice OER s viac než 200 typmi, štruktúrované reflexie študentov ku každému návrhu AI, panel učiteľa so zhrnutím triedy od AI a integrácia LTI s Canvas, Blackboard a Moodle."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-MyEssayFeedback stavia učiteľa medzi študenta a model. Namiesto toho, aby študentom dal všeobecného chatbota, učiteľ zadá úlohu, vyberie, aké druhy spätnej väzby smie AI dávať, a potom číta aj koncepty, aj písomné reflexie študentov na to, čo AI povedala. Dizajn stavia na tom, že hodnota [[feedback|spätnej väzby AI]] spočíva v revíznej konverzácii, ktorú spustí, nie v objeme komentárov, ktoré vyprodukuje.
+MyEssayFeedback stavia učiteľa medzi študenta a model. Namiesto toho, aby študentom dal všeobecného [[conversational-ai|chatbota]], učiteľ zadá úlohu, vyberie, aké druhy spätnej väzby smie AI dávať, a potom číta aj koncepty, aj písomné reflexie študentov na to, čo AI povedala. Dizajn stavia na tom, že hodnota [[feedback|spätnej väzby AI]] spočíva v revíznej konverzácii, ktorú spustí, nie v objeme komentárov, ktoré vyprodukuje.
 
 ## Čo s ním môžete robiť
 
@@ -43,8 +45,8 @@ Krok reflexie je časť, ktorú stojí za to študovať: je to explicitný pokus
 
 ## Pre koho je určený
 
-Učitelia písania v prvom ročníku a anglické katedry, ktoré chcú spätnú väzbu AI bez odovzdania kontroly nad tým, čo hovorí; centrá písania, ktoré dopĺňajú ľudské doučovanie; jednotliví študenti, ktorí chcú štruktúrovanú spätnú väzbu ku konceptu bez kurzu; a rodičia vo vzdelávaní doma. Zakladateľ Eric Kean učí na Western Washington University už dve desaťročia a vyvíja otvorené vzdelávacie technológie; Anna Mills, učiteľka písania, ktorej práca o AI a písaní je široko citovaná, projekt radí a napísala jeho šablóny reflexie.
+Učitelia písania v prvom ročníku a anglické katedry, ktoré chcú spätnú väzbu AI bez odovzdania kontroly nad tým, čo hovorí; centrá písania, ktoré dopĺňajú ľudské doučovanie; jednotliví študenti, ktorí chcú štruktúrovanú spätnú väzbu ku konceptu bez kurzu; a [[parents-and-families|rodičia]] vo vzdelávaní doma. Zakladateľ Eric Kean učí na Western Washington University už dve desaťročia a vyvíja otvorené vzdelávacie technológie; Anna Mills, učiteľka písania, ktorej práca o AI a písaní je široko citovaná, projekt radí a napísala jeho šablóny reflexie.
 
 ## Poznámky a upozornenia
 
-Stránka uvádza 12 000+ študentov, 700+ kurzov a 41 000+ zrecenzovaných esejí — čísla od dodávateľa, nie nezávislý audit. Súlad s FERPA, pripravenosť na GDPR a prístupnosť sú rovnako tvrdenia dodávateľa; eseje prechádzajú cez Azure OpenAI a stránka uvádza, že sa nepoužívajú na trénovanie modelov, čo by mal okres potvrdiť v dohode o spracovaní údajov, nie prevziať z marketingovej stránky. Ceny sú freemium a menia sa podľa publika: bezplatný prvý semester pre nových učiteľov (na požiadanie, limit tri na školu), potom približne \$12–15 na študenta za semester, a platená úroveň za recenziu pre jednotlivých študentov s prvou recenziou zdarma. Porovnávacia tabuľka s ChatGPT Plus, Packback a Grammarly je vlastná dodávateľovi. Partnerstvo s UC Davis na projekte PAIRR je výskumná spolupráca, nie publikovaný dôkaz, že platforma zlepšuje písanie.
+Stránka uvádza 12 000+ študentov, 700+ kurzov a 41 000+ zrecenzovaných esejí — čísla od dodávateľa, nie nezávislý audit. Súlad s FERPA, pripravenosť na GDPR a prístupnosť sú rovnako tvrdenia dodávateľa; eseje prechádzajú cez Azure OpenAI a stránka uvádza, že sa nepoužívajú na trénovanie modelov, čo by mal okres potvrdiť v dohode o spracovaní údajov, nie prevziať z marketingovej stránky. Ceny sú freemium a menia sa podľa publika: bezplatný prvý semester pre nových učiteľov (na požiadanie, limit tri na školu), potom približne \$12–15 na študenta za semester, a platená úroveň za recenziu pre jednotlivých študentov s prvou recenziou zdarma. Porovnávacia tabuľka s [[generative-ai|ChatGPT]] Plus, Packback a Grammarly je vlastná dodávateľovi. Partnerstvo s UC Davis na projekte PAIRR je výskumná spolupráca, nie publikovaný dôkaz, že platforma zlepšuje písanie.

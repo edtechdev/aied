@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Platform AI generatif perusahaan berlesen MIT daripada Vanderbilt, digunakan dalam akaun AWS institusi itu sendiri: pembantu tersuai di atas dokumen tempatan, jawapan diperkukuh capaian, perkongsian merentas organisasi, dan perakaunan kos hingga ke peringkat mesej individu."
 url: https://www.amplifygenai.org/
@@ -30,11 +30,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-Amplify GenAI ialah pertaruhan yang bertentangan dengan lesen seluruh kampus untuk pembantu komersial: institusi menjalankan platform itu sendiri, di dalam akaun Amazon Web Services miliknya sendiri, dan membayar apa yang digunakannya. Vanderbilt membinanya untuk komunitinya sendiri, melepaskannya di bawah MIT merentas tiga repositori, dan kini menawarkannya kepada organisasi lain sebagai alternatif kepada kontrak perusahaan yang dikenakan bayaran bagi setiap tempat duduk, dengan hujah bahawa bahagian yang mahal sepatutnya model dan bukan bilangan tempat duduk.
+Amplify [[generative-ai|GenAI]] ialah pertaruhan yang bertentangan dengan lesen seluruh kampus untuk pembantu komersial: institusi menjalankan platform itu sendiri, di dalam akaun Amazon Web Services miliknya sendiri, dan membayar apa yang digunakannya. Vanderbilt membinanya untuk komunitinya sendiri, melepaskannya di bawah MIT merentas tiga repositori, dan kini menawarkannya kepada organisasi lain sebagai alternatif kepada kontrak perusahaan yang dikenakan bayaran bagi setiap tempat duduk, dengan hujah bahawa bahagian yang mahal sepatutnya model dan bukan bilangan tempat duduk.
 
 ## Apa yang anda boleh lakukan dengannya
 
-Pengguna membina pembantu tersuai dengan memuat naik dokumen atau menyambung sumber data, dan pembantu itu menjawab dengan [[rag|penjanaan diperkukuh capaian]] ke atas bahan tersebut dan bukan daripada latihan am semata-mata. Pembantu boleh dikongsi merentas organisasi, dirantai dalam satu perbualan, dan diberi templat prompt; platform ini juga menghasilkan fail PowerPoint dan Word, rajah dan visualisasi. Pentadbir mendapat apa yang diperlukan oleh perkhidmatan kongsi: perakaunan kos hingga ke peringkat mesej, had setiap pengguna, folder dan ruang kerja, serta SSO, semuanya dalam penggunaan yang dikawal institusi.
+Pengguna membina pembantu tersuai dengan memuat naik dokumen atau menyambung sumber data, dan pembantu itu menjawab dengan [[rag|penjanaan diperkukuh capaian]] ke atas bahan tersebut dan bukan daripada latihan am semata-mata. Pembantu boleh dikongsi merentas organisasi, dirantai dalam satu perbualan, dan diberi templat prompt; platform ini juga menghasilkan fail PowerPoint dan Word, rajah dan [[visualization|visualisasi]]. Pentadbir mendapat apa yang diperlukan oleh perkhidmatan kongsi: perakaunan kos hingga ke peringkat mesej, had setiap pengguna, folder dan ruang kerja, serta SSO, semuanya dalam penggunaan yang dikawal institusi.
 
 Keputusan reka bentuk yang paling penting bagi sebuah [[higher-ed|kolej]] ialah model perakaunan. Vanderbilt melaporkan bahawa dengan 1,300 pengguna perintis, kos bagi setiap pengguna ialah kira-kira \$3 sebulan termasuk AWS, dan bahawa separuh daripada pengguna itu menggunakan kurang daripada \$1 sebulan dalam token. Universiti itu mengemukakan angka tersebut sebagai kajian kes, bukan penanda aras yang diaudit. Pengebilan berasaskan penggunaan memberi ganjaran kepada kampus di mana golongan minoriti pengguna melakukan sebahagian besar kerja, iaitu bentuk biasa penerimaan AI, dan ia menjadikan soalan pejabat kewangan ("berapa kosnya bagi setiap pelajar?") boleh dijawab daripada log dan bukan daripada kontrak.
 

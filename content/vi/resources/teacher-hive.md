@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Nền tảng lưu trữ miễn phí sử dụng của Tony Vincent, nơi giáo viên xuất bản các ứng dụng web lớp học do AI tạo, chia sẻ chúng bằng link hoặc mã QR, và duyệt hàng trăm ứng dụng do giáo viên khác làm."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
@@ -47,4 +49,4 @@ Giáo viên K–12 đã dùng [[generative-ai|AI sinh tạo]] để xây một c
 
 Member và Builder miễn phí (Builder: 50 ứng dụng, 50 MB); Pro là \$10 mỗi tháng hoặc \$60 mỗi năm cho 500 ứng dụng. Truy cập theo mô hình freemium.
 
-Quyền riêng tư là tuyên bố mạnh hơn, nhưng nó chuyển trách nhiệm sang giáo viên. Teacher Hive không tạo tài khoản học sinh, không hỏi học sinh thông tin cá nhân, và không chạy script phân tích hay quảng cáo bên trong các ứng dụng đã xuất bản. Vì ứng dụng công khai theo link, các điều khoản đặt giáo viên chịu trách nhiệm bảo đảm ứng dụng của họ không thu thập tên, email, mã số học sinh hay vị trí. Phạm vi tiếp cận (WCAG 2.2 AA) áp dụng cho các trang của chính Teacher Hive, không áp dụng cho ứng dụng do giáo viên làm, vốn chưa được kiểm thử. Không có giấy phép mã nguồn mở nào được nêu, và thời gian hoạt động cùng việc lưu giữ dữ liệu không được bảo đảm.
+Quyền riêng tư là tuyên bố mạnh hơn, nhưng nó chuyển trách nhiệm sang giáo viên. Teacher Hive không tạo tài khoản học sinh, không hỏi học sinh thông tin cá nhân, và không chạy script [[learning-analytics|phân tích]] hay quảng cáo bên trong các ứng dụng đã xuất bản. Vì ứng dụng công khai theo link, các điều khoản đặt giáo viên chịu trách nhiệm bảo đảm ứng dụng của họ không thu thập tên, email, mã số học sinh hay vị trí. Phạm vi tiếp cận (WCAG 2.2 AA) áp dụng cho các trang của chính Teacher Hive, không áp dụng cho ứng dụng do giáo viên làm, vốn chưa được kiểm thử. Không có giấy phép [[open-source|mã nguồn mở]] nào được nêu, và thời gian hoạt động cùng việc lưu giữ dữ liệu không được bảo đảm.

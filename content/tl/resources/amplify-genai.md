@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ang MIT-licensed na enterprise generative AI platform ng Vanderbilt, naka-deploy sa sariling AWS account ng isang institusyon: mga custom assistant sa mga lokal na dokumento, retrieval-augmented na sagot, pagbabahagi sa buong organisasyon, at cost accounting hanggang sa indibidwal na mensahe."
 url: https://www.amplifygenai.org/
@@ -30,11 +30,11 @@ translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi 
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
-Ang Amplify GenAI ay kabaligtarang taya kaysa sa isang lisensiya para sa buong kampus sa isang komersyal na assistant: ang institusyon mismo ang nagpapatakbo ng plataporma, sa loob ng sarili nitong account sa Amazon Web Services, at nagbabayad para sa ginagamit nito. Itinayo ito ng Vanderbilt para sa sarili nitong komunidad, inilabas sa ilalim ng MIT sa tatlong repositoryo, at ngayon ay iniaalok ito sa ibang organisasyon bilang alternatibo sa per-seat na kontrata sa enterprise, sa argumentong ang mamahaling bahagi ay dapat ang mga modelo kaysa ang bilang ng upuan.
+Ang Amplify [[generative-ai|GenAI]] ay kabaligtarang taya kaysa sa isang lisensiya para sa buong kampus sa isang komersyal na assistant: ang institusyon mismo ang nagpapatakbo ng plataporma, sa loob ng sarili nitong account sa Amazon Web Services, at nagbabayad para sa ginagamit nito. Itinayo ito ng Vanderbilt para sa sarili nitong komunidad, inilabas sa ilalim ng MIT sa tatlong repositoryo, at ngayon ay iniaalok ito sa ibang organisasyon bilang alternatibo sa per-seat na kontrata sa enterprise, sa argumentong ang mamahaling bahagi ay dapat ang mga modelo kaysa ang bilang ng upuan.
 
 ## Ano ang magagawa mo rito
 
-Bumubuo ang mga gumagamit ng mga custom assistant sa pamamagitan ng pag-upload ng mga dokumento o pagkonekta ng mga pinagmulan ng datos, at sumasagot ang mga assistant gamit ang [[rag|retrieval-augmented generation]] sa materyal na iyon kaysa sa pangkalahatang training lamang. Maaaring ibahagi ang mga assistant sa buong organisasyon, ikadena sa isang pag-uusap, at bigyan ng mga prompt template; gumagawa rin ang plataporma ng mga PowerPoint at Word file, diagram at visualisasyon. Nakukuha ng mga administrador ang kailangan ng isang shared service: cost accounting hanggang sa antas ng mensahe, mga limitasyon para sa bawat gumagamit, mga folder at workspace, at SSO, lahat sa isang deployment na kontrolado ng institusyon.
+Bumubuo ang mga gumagamit ng mga custom assistant sa pamamagitan ng pag-upload ng mga dokumento o pagkonekta ng mga pinagmulan ng datos, at sumasagot ang mga assistant gamit ang [[rag|retrieval-augmented generation]] sa materyal na iyon kaysa sa pangkalahatang training lamang. Maaaring ibahagi ang mga assistant sa buong organisasyon, ikadena sa isang pag-uusap, at bigyan ng mga prompt template; gumagawa rin ang plataporma ng mga PowerPoint at Word file, diagram at [[visualization|visualisasyon]]. Nakukuha ng mga administrador ang kailangan ng isang shared service: cost accounting hanggang sa antas ng mensahe, mga limitasyon para sa bawat gumagamit, mga folder at workspace, at SSO, lahat sa isang deployment na kontrolado ng institusyon.
 
 Ang desisyon sa disenyo na pinakamahalaga para sa isang [[higher-ed|kolehiyo]] ay ang modelo ng accounting. Iniulat ng Vanderbilt na sa 1,300 pilot user, ang gastos nito sa bawat gumagamit ay humigit-kumulang \$3 kada buwan kasama ang AWS, at kalahati ng mga gumagamit na iyon ay kumonsumo ng wala pang \$1 kada buwan sa mga token. Inilahad ng unibersidad ang mga bilang na iyon bilang case study, hindi bilang na-audit na benchmark. Ginagantimpalaan ng usage-based billing ang isang kampus kung saan ang isang minorya ng mga gumagamit ang gumagawa ng karamihan sa trabaho, na siyang normal na hugis ng pagtanggap ng AI, at ginagawa nitong masasagot mula sa mga log kaysa sa isang kontrata ang tanong ng tanggapan ng pananalapi ("magkano ito sa bawat mag-aaral?").
 

@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-12T20:01:00-05:00"
-updated: "2026-11-16T19:19:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Apache-2.0-lisensoitu päättelylaskun yhdyskäytävä Idahon yliopistosta, joka asettaa kampuksen vLLM- ja Ollama-GPU-solmuista koostuvan klusterin yhden OpenAI-yhteensopivan rajapinnan taakse ja lisää reilun jaon ajastuksen, käyttäjäkohtaiset tokenkiintiöt, SSO:n, auditointilokituksen sekä reaaliaikaisen GPU- ja energiamonitoroinnin."
 url: https://github.com/ui-insight/MindRouter
@@ -37,7 +37,7 @@ Useimmat kampuksen tekoälykeskustelut alkavat siitä, mikä malli ostetaan, ja 
 
 ## Mitä sillä voi tehdä
 
-Osoita työkalu yhdyskäytävään toimittajan päätepisteen sijaan. Taustalla MindRouter hoitaa ne osat, joita jaettu asennus tarvitsee: reilun jaon ajastus painotetulla deficit round robinilla, käyttäjäkohtaiset token- ja pyyntökiintiöt, roolipohjainen pääsy ja valinnainen SSO Azure AD/Entran, Googlen, minkä tahansa OIDC-tarjoajan tai SAML 2.0:n kautta, sekä täysi auditointilokitus kehotteista, vastauksista ja artefakteista. GPU:n sidecar-agentti raportoi solmukohtaisen käyttöasteen, muistin, lämpötilan ja tehon, joten ylläpitäjä näkee energiakustannuksen pyyntöä kohden ja voi ajaa taustapalvelimen hallitusti tyhjäksi, kun huolto on tulossa. Se kattaa muutakin kuin chatin – upotusvektorit, näön, kuvan- ja videontuoton, puhesynteesin ja puheentunnistuksen, asiakirjojen OCR:n – ja toimittaa MCP-palvelimia ja agenttitaitoja koodausavustajille.
+Osoita työkalu yhdyskäytävään toimittajan päätepisteen sijaan. Taustalla MindRouter hoitaa ne osat, joita jaettu asennus tarvitsee: reilun jaon ajastus painotetulla deficit round robinilla, käyttäjäkohtaiset token- ja pyyntökiintiöt, roolipohjainen pääsy ja valinnainen SSO Azure AD/Entran, Googlen, minkä tahansa OIDC-tarjoajan tai SAML 2.0:n kautta, sekä täysi auditointilokitus kehotteista, vastauksista ja artefakteista. GPU:n sidecar-agentti raportoi solmukohtaisen käyttöasteen, muistin, lämpötilan ja tehon, joten [[administrator|ylläpitäjä]] näkee energiakustannuksen pyyntöä kohden ja voi ajaa taustapalvelimen hallitusti tyhjäksi, kun huolto on tulossa. Se kattaa muutakin kuin chatin – upotusvektorit, näön, kuvan- ja videontuoton, [[speech-and-voice-technologies|puhesynteesin]] ja puheentunnistuksen, asiakirjojen OCR:n – ja toimittaa MCP-palvelimia ja agenttitaitoja koodausavustajille.
 
 Syy, miksi korkeakoulu välittäisi, on se, jonka projekti nimeää: [[institutional-ai-infrastructure|instituutioiden tekoälysuvereniteetti]]. Kehotteet ja asiakirjat pysyvät infrastruktuurissa, jota oppilaitos operoi, sen sijaan että ne kulkisivat kolmannen osapuolen pilven kautta, mikä on helpompi puolustaa tiedekunnan valtuustolle tai [[privacy|tietosuoja]]toimistolle kuin toimittajan kanssa tehty tietojenkäsittelysopimus. Pitääkö väite paikkansa, riippuu siitä, onko oppilaitoksella GPU:ita, sähköä ja henkilöstöä – yhdyskäytävä tekee paikallisesta isännöinnistä hallittavaa, ei halpaa.
 
@@ -47,4 +47,4 @@ Tutkimuslaskennan ja keskitetylle IT-ryhmille, joilla on jo GPU-kapasiteettia, o
 
 ## Huomioita ja varauksia
 
-Ilmainen ja avoimen lähdekoodin Apache-2.0-lisenssillä, mutta kustannus siirtyy eikä katoa: laitteisto, sähkö ja klusterin pyörittämiseen tarvittava henkilöstöaika. Ohjelmisto on infrastruktuurin mittapuulla nuori – kolme tekijää, yksi alkuperäinen oppilaitos ja satoja tageja julkaisuissa – joten korkeakoulun kannattaa pilotoida sitä olemassa olevan palvelun rinnalla eikä ainoana polkuna malliin. Julkaistua arviointia ajastuksen ja kiintiökäyttäytymisen toiminnasta todellisella kampuskuormalla ei ole repossa; PEARC-artikkeli on paikka, josta etsiä tekijöiden oma selonteko.
+Ilmainen ja [[open-source|avoimen lähdekoodin]] Apache-2.0-lisenssillä, mutta kustannus siirtyy eikä katoa: laitteisto, sähkö ja klusterin pyörittämiseen tarvittava henkilöstöaika. Ohjelmisto on infrastruktuurin mittapuulla nuori – kolme tekijää, yksi alkuperäinen oppilaitos ja satoja tageja julkaisuissa – joten korkeakoulun kannattaa pilotoida sitä olemassa olevan palvelun rinnalla eikä ainoana polkuna malliin. Julkaistua arviointia ajastuksen ja kiintiökäyttäytymisen toiminnasta todellisella kampuskuormalla ei ole repossa; PEARC-artikkeli on paikka, josta etsiä tekijöiden oma selonteko.

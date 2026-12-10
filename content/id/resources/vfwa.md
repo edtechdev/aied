@@ -1,7 +1,7 @@
 ---
 title: "Asesmen Tertulis Berbasis Suara"
 created: "2026-11-12T14:10:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Model asesmen dua tahap beserta panduan penerapannya: perekaman dengan pengawasan dan tanpa nilai atas penalaran siswa pada prompt yang belum pernah dilihat, disusul tugas tertulis bernilai yang diselesaikan di rumah dengan alat AI tanpa batasan, dihubungkan ke tahap pertama lewat pertimbangan berbasis bukti, dengan viva bersyarat untuk kasus ketika kaitan itu tidak jelas."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Kertas kerja di baliknya adalah pracetak di OSF, tertaut dari halaman yang sama,
 
 ## Untuk siapa
 
-Pemimpin program dan modul di pendidikan tinggi yang masih ingin tulisan panjang diperhitungkan tetapi tidak lagi memercayai esai akhir sebagai bukti penalaran: hukum, ilmu kesehatan, humaniora dan disiplin apa pun yang tugasnya divergen alih-alih punya satu jawaban benar. Perancang asesmen yang mencari alternatif [[ai-detection|deteksi]] akan menemukan argumennya disajikan secara eksplisit. Ini tidak cocok bila hasil belajarnya adalah penguasaan bahasa Inggris tertulis, performa retoris atau penguasaan genre, karena hal-hal itu harus dinilai secara langsung dan aman.
+Pemimpin program dan modul di [[higher-ed|pendidikan tinggi]] yang masih ingin tulisan panjang diperhitungkan tetapi tidak lagi memercayai esai akhir sebagai bukti penalaran: hukum, ilmu kesehatan, humaniora dan disiplin apa pun yang tugasnya divergen alih-alih punya satu jawaban benar. Perancang asesmen yang mencari alternatif [[ai-detection|deteksi]] akan menemukan argumennya disajikan secara eksplisit. Ini tidak cocok bila hasil belajarnya adalah penguasaan bahasa Inggris tertulis, performa retoris atau penguasaan genre, karena hal-hal itu harus dinilai secara langsung dan aman.
 
 ## Catatan dan peringatan
 

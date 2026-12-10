@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Mire használható
 
-Négy fázis szervezi a skilleket. A tartományelemzés elemeket nyer ki és felbontja a tanulási célokat; a struktúraépítés felállítja az előfeltétel-viszonyt, és felsorolja a lehetséges állapotokat, peremeket és tanulási útvonalakat; az alkalmazás lefedi a BLIM-mel vagy PoLIM-mel végzett adaptív értékelést, a személyre szabott anyaggenerálást és az igény szerinti óravázlat-tervezést; a karbantartás frissíti a struktúrát, amikor a tanterv változik. Egy validációs skill használat előtt ellenőrzi a matematikai és oktatási tulajdonságokat. A projekt a folyamatot a Knowledge Space Theory, a kompetenciaalapú KST, a formális fogalomelemzés és a bizonyítékközpontú tervezés alapjára helyezi, több mint 60 hivatkozásból álló bibliográfiával.
+Négy fázis szervezi a skilleket. A tartományelemzés elemeket nyer ki és felbontja a tanulási célokat; a struktúraépítés felállítja az előfeltétel-viszonyt, és felsorolja a lehetséges állapotokat, peremeket és tanulási útvonalakat; az alkalmazás lefedi a BLIM-mel vagy PoLIM-mel végzett adaptív értékelést, a személyre szabott anyaggenerálást és az igény szerinti óravázlat-tervezést; a karbantartás frissíti a struktúrát, amikor a [[curriculum-design|tanterv]] változik. Egy validációs skill használat előtt ellenőrzi a matematikai és oktatási tulajdonságokat. A projekt a folyamatot a Knowledge Space Theory, a kompetenciaalapú KST, a formális fogalomelemzés és a bizonyítékközpontú tervezés alapjára helyezi, több mint 60 hivatkozásból álló bibliográfiával.
 
 ## Kinek szól
 

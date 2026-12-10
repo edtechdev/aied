@@ -1,14 +1,14 @@
 ---
 title: "LearnHarness"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Бесплатное настольное приложение с открытым исходным кодом (AGPL-3.0), в котором ИИ-агенты измеряют, что учащийся уже понимает, строят карту зависимостей до цели, учат по одному шагу рассуждения за раз и адаптируют практику — с постоянным графом знаний из утверждений и цепочек рассуждений, который последующие сессии читают, а не начинают заново."
 url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 translation_of: resources/learnharness
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
@@ -28,7 +29,9 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 **LearnHarness** — настольное приложение для [[agentic-ai|обучения с помощью ИИ-агентов]], которое строит занятие вокруг [[prior-knowledge|того, что учащийся уже понимает]], а не вокруг списка тем. Проект описывает четыре шага: **измерение** — зондирование идей, от которых зависит цель, чтобы найти, где заканчивается понимание; **планирование** — построение карты зависимостей до цели и показ её в виде карты занятия; **обучение** — прохождение по одному шагу рассуждения в ритме «предскажи — объясни — проверь», чтобы недоразумения исправлялись до того, как на них что-то будет построено; и **практика** — поток задач, нацеленных на собственные трудности учащегося.

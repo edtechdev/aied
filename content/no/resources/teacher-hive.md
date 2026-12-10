@@ -1,7 +1,7 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_of: resources/teacher-hive
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
@@ -10,7 +10,7 @@ summary: "Tony Vincents gratis-til-bruk hostingplattform der lærere publiserer 
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
@@ -47,4 +49,4 @@ K–12-lærere som har brukt [[generative-ai|generativ AI]] til å bygge et lite
 
 Member og Builder er gratis (Builder: 50 apper, 50 MB); Pro koster \$10 per måned eller \$60 per år for 500 apper. Tilgangen er freemium.
 
-Personvern er den sterkere påstanden, men den flytter ansvaret over på lærerne. Teacher Hive oppretter ingen elevkontoer, ber elevene om ingen personopplysninger og kjører ingen analyse- eller annonseskript i publiserte apper. Fordi appene er offentlige via lenke, gjør vilkårene lærerne ansvarlige for å sikre at appene deres ikke samler inn navn, e-poster, elev-ID-er eller posisjon. Dekningen for tilgjengelighet (WCAG 2.2 AA) gjelder Teacher Hives egne sider, ikke lærerlagde apper, som er utestet. Det oppgis ingen åpen kildekode-lisens, og oppetid og datalagring er ikke garantert.
+Personvern er den sterkere påstanden, men den flytter ansvaret over på lærerne. Teacher Hive oppretter ingen elevkontoer, ber elevene om ingen personopplysninger og kjører ingen [[learning-analytics|analyse]]- eller annonseskript i publiserte apper. Fordi appene er offentlige via lenke, gjør vilkårene lærerne ansvarlige for å sikre at appene deres ikke samler inn navn, e-poster, elev-ID-er eller posisjon. Dekningen for tilgjengelighet (WCAG 2.2 AA) gjelder Teacher Hives egne sider, ikke lærerlagde apper, som er utestet. Det oppgis ingen [[open-source|åpen kildekode]]-lisens, og oppetid og datalagring er ikke garantert.

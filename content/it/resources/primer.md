@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Un sistema di authoring open source dei Generative AI Labs di Wharton che trasforma un'intervista strutturata con un educatore in una simulazione didattica adattiva ed eseguibile, con agenti propri per mentor, pratica e feedback."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,14 +27,16 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 Primer è un [[open-source|sistema open source]] per costruire una [[simulation|simulazione]] didattica descrivendo una lezione a un'IA invece di programmarla. Il giudizio dell'educatore stabilisce che cosa insegna la simulazione: un'intervista fa emergere ciò che il docente sa della lezione e degli studenti, un documento di progettazione rende quella conoscenza verificabile, e nulla viene costruito finché l'educatore non lo approva.
 
 ## Cosa puoi farci
 
-L'intervista procede con una domanda alla volta: la lezione, il livello e le conoscenze pregresse degli studenti, i fraintendimenti comuni, l'approccio del docente e come verrà valutato il successo. Gli educatori possono parlare o scrivere e possono caricare sillabi, piani di lezione o [[rubrics|rubric]]he. Quello che torna indietro è un documento di progettazione che copre obiettivi, flusso dello scenario, personaggi, posta in gioco e logica di adattamento, che l'educatore rivede e approva come farebbe con un piano di lezione. Cinque agenti lo costruiscono poi: Intake, Design, Casting Director, Image Generation ed Experience Builder, che assembla il risultato per un singolo studente o per un'intera classe.
+L'intervista procede con una domanda alla volta: la lezione, il livello e le [[prior-knowledge|conoscenze pregresse]] degli studenti, i [[misconceptions|fraintendimenti comuni]], l'approccio del docente e come verrà valutato il successo. Gli educatori possono parlare o scrivere e possono caricare sillabi, piani di lezione o [[rubrics|rubric]]he. Quello che torna indietro è un documento di progettazione che copre obiettivi, flusso dello scenario, personaggi, posta in gioco e logica di adattamento, che l'educatore rivede e approva come farebbe con un piano di lezione. Cinque agenti lo costruiscono poi: Intake, Design, Casting Director, Image Generation ed Experience Builder, che assembla il risultato per un singolo studente o per un'intera classe.
 
 In fase di esecuzione tre agenti si rivolgono allo studente. Un mentor attiva le conoscenze pregresse e porta in superficie i fraintendimenti. Un agente di pratica interpreta una controparte in un roleplay o un allievo a cui lo studente insegna (teachback): lo studente spiega un concetto e rivede la spiegazione quando viene interrogato. Un agente di feedback lavora sulla trascrizione, discutendo momenti specifici e come l'apprendimento si porta oltre lo scenario. Ogni agente ha un personaggio nel mondo della simulazione e uno strato didattico che tiene traccia degli obiettivi e raccoglie prove, e l'educatore riceve report individuali e aggregati.
 

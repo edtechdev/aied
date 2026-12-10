@@ -1,7 +1,7 @@
 ---
 title: "PAUSE: AI 사용 패턴 자기 점검"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "AI에 무엇을 위임하는지 살펴보는 10분 분량의 브라우저 전용 자기 점검으로, 모든 문항이 그 배경이 된 연구 논문에 연결되어 있습니다."
 url: https://anondo1969.github.io/pause/
@@ -11,7 +11,7 @@ author_url: https://orcid.org/0000-0002-1101-3793
 foundations: [cognitive-offloading, critical-thinking, ai-literacy]
 pedagogy: [self-regulated-learning, metacognition]
 ethics: [privacy]
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-09-20"
 level: [higher ed]
@@ -28,7 +28,9 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, critical-thinking, ai-literacy, self-regulated-learning, metacognition, privacy, cognitive-surrender]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

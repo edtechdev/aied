@@ -17,7 +17,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [assessment-validity, authentic-assessment, rubrics, evaluative-judgment, academic-integrity, human-ai-collaboration, ai-literacy, feedback-literacy, generative-ai, learning-analytics, curriculum-design, equity-in-ai-education, metacognition, trust]
-updated: "2026-11-24T18:00:08-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/designing-university-assessment-ai-2027"
 source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
@@ -31,13 +31,13 @@ ai_assist:
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-Editorský svazek s otevřeným přístupem od Routledge (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), který s generativní AI zachází jako se složkou, ve které musí hodnocení fungovat, a ne jako s problémem, který dokáže vyřešit. Obsahuje osmnáct kapitol ve třech částech, vychází z Deakin University Center for Research in Assessment and Digital Learning a oslovuje učitele, vedoucí studijních programů, projektanty hodnocení a tvůrce institucionálních politik.
+Editorský svazek s otevřeným přístupem od Routledge (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), který s [[generative-ai|generativní AI]] zachází jako se složkou, ve které musí hodnocení fungovat, a ne jako s problémem, který dokáže vyřešit. Obsahuje osmnáct kapitol ve třech částech, vychází z Deakin University Center for Research in Assessment and Digital Learning a oslovuje [[teacher-role|učitele]], vedoucí studijních programů, projektanty hodnocení a tvůrce institucionálních politik.
 
 ## Argument, který kniha předkládá
 
 Ústřední teze, kterou rozvíjí Thomas Corbin ve svém úvodu, je, že [[assessment|hodnocení]] po generativní AI je „zamotaným problémem“ ve smyslu Rittela a Webbera. Konkurující si účely, jako je zajištění, podpora učení a certifikace, nelze plně smířit a každý pokus opravit jeden aspekt přetvoří jiný. Obyčejné reakce na nejistotu, tedy jasnější politiky, přísnější pravidla a preciznější návrhy, proto samy o sobě nestačí. Rozdíly mezi institucemi, kurzy a úkoly jsou očekávanou vlastností této situace, nikoli dočasným selháním koordinace.
 
-Z toho plynou tři závazky. Udělejte z každého navrhovacího rozhodnutí výslovný kompromis, odůvodněný kontextem, účelem a omezeními úkolu. Rozlište, zda má úkol zajistit nezávislost produkce prostřednictvím dozoru, ústního hodnocení nebo detekce, nebo posoudit podíl u práce propletené s AI. Kapitoly berte jako zdroje pro situovaný úsudek, ne jako model k celkovému přijetí.
+Z toho plynou tři závazky. Udělejte z každého navrhovacího rozhodnutí výslovný kompromis, odůvodněný kontextem, účelem a omezeními úkolu. Rozlište, zda má úkol zajistit nezávislost produkce prostřednictvím dozoru, [[oral-assessment|ústního hodnocení]] nebo detekce, nebo posoudit podíl u práce propletené s AI. Kapitoly berte jako zdroje pro situovaný úsudek, ne jako model k celkovému přijetí.
 
 ## Část I: konceptuální a teoretické základy
 
@@ -46,7 +46,7 @@ Z toho plynou tři závazky. Udělejte z každého navrhovacího rozhodnutí vý
 - **Měření přichází před bezpečnost** (Lodge, Bearman, Corbin and Dawson, chapter 3). Každé hodnocení je inference z pozorovatelného produktu k nepozorovatelnému učení a AI narušuje předpoklad, že produkt je spolehlivý proxy. Uveďte, jakou inferenci každý úkol podporuje a zda AI změnil měřený konstrukt, než se rozhodnete o formátu, povoleních nebo kritériích.
 - **Originalita je chudý pojem** (Luo, chapter 4). Současná politika každé použití AI treatuje jako ohrožující originální práci, což reprodukuje model osamělého autorství z osmnáctého století. Přdefinujte originalitu pro každý úkol tím, že se zeptáte, zda použití AI brání prezentaci zamýšlených výsledků, a přepište jazyk prohlášení tak, aby se podal z penalizačního rámu.
 - **Zpětná vazba je uznání, nejen informace** (Tai, Corbin and Flenady, chapter 5). Efektivní zpětná vazba potvrzuje sociální postavení učícího se a učitele, což model neumí. Vyhraďte lidskou interakci pro okamžiky uznání, zachovejte kontinuitu s jedním hodnotitelem napříč provázanými úkoly a přesuňte automatizovatelné komentáře, nikoli úsudek.
-- **Znalost je těžké poznat** (McArthur, chapter 6). Vyšší školu se týká sporné, ztělesněné znalosti, jež vyžaduje znalce, zatímco software pro porovnávání textů hlídá informace. Přestaňte předkládat podobnostní zprávy jako detekci plagiátorství, přeformulujte vlastnictví jako odpovědnost za kuraci a nechte interpretaci jako studentův úkol i tam, kde je použití AI povoleno.
+- **Znalost je těžké poznat** (McArthur, chapter 6). [[higher-ed|Vyšší školu]] se týká sporné, [[embodied-learning|ztělesněné]] znalosti, jež vyžaduje znalce, zatímco software pro porovnávání textů hlídá informace. Přestaňte předkládat podobnostní zprávy jako [[ai-detection|detekci plagiátorství]], přeformulujte vlastnictví jako odpovědnost za kuraci a nechte interpretaci jako studentův úkol i tam, kde je použití AI povoleno.
 
 ## Část II: empirické poznatky
 
@@ -58,8 +58,8 @@ Z toho plynou tři závazky. Udělejte z každého navrhovacího rozhodnutí vý
 
 ## Část III: možné budoucnosti
 
-- **Ústní hodnocení je relační pedagogika** (Matthews, chapter 12). Udržitelné hodnocení dodává účel a ústní hodnocení místo, ale jen tehdy, když je realizováno jako dialog, ne jako ověření identity. Vyžadujte argumentaci a živou interakci, namísto čtení prací nahlas, a explicitně řešte kompromis mezi spolehlivostí a prověřováním.
-- **Humanizace je měřítko** (Nieminen and Bearman, chapter 13). Debata se soustředí na validitu a budoucí dovednosti a ignoruje, co hodnocení dělá studenty jako lidmi. Přidělte AI na opravnou zpětnou vazbu, přeprojektujte sebehodnocení jako probíhající proces a auditujte bezpečnostní praxe, které disproporčně ztahují podezření na studenty se zdravotním postižením a minoritní studenty.
+- **Ústní hodnocení je relační [[pedagogy|pedagogika]]** (Matthews, chapter 12). Udržitelné hodnocení dodává účel a ústní hodnocení místo, ale jen tehdy, když je realizováno jako dialog, ne jako ověření identity. Vyžadujte argumentaci a živou interakci, namísto čtení prací nahlas, a explicitně řešte kompromis mezi spolehlivostí a prověřováním.
+- **Humanizace je měřítko** (Nieminen and Bearman, chapter 13). Debata se soustředí na validitu a budoucí dovednosti a ignoruje, co hodnocení dělá studenty jako lidmi. Přidělte AI na opravnou zpětnou vazbu, přeprojektujte [[self-assessment|sebehodnocení]] jako probíhající proces a auditujte bezpečnostní praxe, které disproporčně ztahují podezření na studenty se zdravotním postižením a minoritní studenty.
 - **Hodnocení volí, které nástroje zahrnout** (Swiecki, chapter 14). Nástroje jsou pro jednání zásadní, takže povolení nebo zákaz je vždy navrhovací rozhodnutí. Zahrňte nástroje, které studenti již používají, zachytávejte prompty a revize vedle produktů a používejte replaye k reflexi, ne ke sledování.
 - **Aura potřebuje odůvodnění** (Pepperell, chapter 15). Omezení v používání AI nesou autoritu spojenou s původem, a ta platí jen tam, kde tření slouží učení. Odůvodňte každé omezení tím, jak funguje učení, řekněte studentům, co chrání, a zvažte náklady na začlenění povinného hodnocení v reálném čase.
 - **Atribuce nahrazuje soulis s citováním** (Eaton, chapter 16). Citování je technický požadavek zapletený v komodifikovaném vydavatelském systému, zatímco atribuce je etos uznávání intelektuální linie. Oddělte klasifikaci od stylistických drobností a ptejte se studentů, kdo a co formovalo jejich myšlení.
@@ -72,18 +72,18 @@ Z toho plynou tři závazky. Udělejte z každého navrhovacího rozhodnutí vý
 - **Proces nad produkt.** Evidenční deníky, návrhy, ústní obhajoba, záznamy sezení a reflexivní zápisy se opakují jako způsoby, jak udělat práci viditelnou.
 - **Tření je návrhářský materiál.** Několik kapitol tvrdí, že boj, chyba a nejistota jsou to, co učení vyžaduje, a že jejich odebrání odstraňuje důvod úkolu.
 - **Relační zajištění.** Interakce mezi učitelem a studentem, udržovaná v čase, je navržena jako kontrola, kterou detekce nemůže dodat.
-- **Rovnost je časová a materiální.** Termíny, péče, postižení a přístup k placeným modelům rozhodují, kdo si může dovolit práci bez pomoci.
+- **[[equity-in-ai-education|Rovnost]] je časová a materiální.** Termíny, péče, postižení a přístup k placeným modelům rozhodují, kdo si může dovolit práci bez pomoci.
 - **Odpovědnost, ne originalita.** Atribuce a kurace nahrazují testy čistoty jako standard pro posuzování práce s podporou AI.
 
 ## Kde je kniha slabá
 
 Většina kapitol je konceptuální nebo teoretická a některé čerpají důkazy ze stejné malé sady citovaných studií. Jen několik z nich uvádí vlastní data, a kde ano, vzorky jsou skromné: osm účastníků workshopu v kapitole 7, jedenáct interviewovaných v kapitole 9, dvacet šest studentů za vinietami v kapitole 10 a případová studie deseti programů v kapitole 8. Čísla uvedená jinde patří cizím výzkumům.
 
-Svazek je také silně australský a britský v politických odkazech a spíše argumentuje, než měří. Kapitola 17 je záměrně spekulativní, kapitola 3 varuje, že druhý pruh dvoupruhového modelu není zatím pochopen, a kapitola 8 je implementačním příběhem jedné instituce. Náklady, řízení platforem a sektory K-12 získávají málo pozornosti.
+Svazek je také silně australský a britský v politických odkazech a spíše argumentuje, než měří. Kapitola 17 je záměrně spekulativní, kapitola 3 varuje, že druhý pruh dvoupruhového modelu není zatím pochopen, a kapitola 8 je implementačním příběhem jedné instituce. Náklady, řízení platforem a sektory [[k-12|K-12]] získávají málo pozornosti.
 
 ## Co s ním můžete dělat
 
-Přečtěte si část, která odpovídá vaší roli. Učitelé získají nejvíce z kapitol 1, 4, 6, 11 a 16 o výsledcích, originalitě, znalostech, pracovních procesech a atribuci. Vedoucí programů by měli začít kapitolami 3, 8 a 18 o inferenci, programovém návrhu a mapování omezení. Projektanty hodnocení a učení najdou nejspíše nejužitečnější kapitoly 2, 5, 9, 12, 14 a 15. Kdokoli tvořící politiku by měl přečíst kapitolu 7 o tom, proč rada selhává, a kapitolu 17 o tom, kam vede kapitulace.
+Přečtěte si část, která odpovídá vaší roli. Učitelé získají nejvíce z kapitol 1, 4, 6, 11 a 16 o výsledcích, originalitě, znalostech, pracovních procesech a atribuci. Vedoucí programů by měli začít kapitolami 3, 8 a 18 o inferenci, programovém návrhu a mapování omezení. Projektanty hodnocení a učení najdou nejspíše nejužitečnější kapitoly 2, 5, 9, 12, 14 a 15. Kdokoli tvořící politiku by měl přečíst kapitolu 7 o tom, proč rada selhává, a kapitolu 17 o tom, kam vede [[cognitive-surrender|kapitulace]].
 
 ## Pro koho je určena
 

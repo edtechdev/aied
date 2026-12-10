@@ -1,7 +1,7 @@
 ---
 title: "Canvas MCP"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Pelayan MCP sumber terbuka yang membolehkan Claude, Cursor, Codex dan agen lain membaca serta bertindak dalam Canvas LMS — alat pelajar, pendidik dan pereka pembelajaran, dengan tindakan menulis berpagar dan penganoniman pilihan untuk data pelajar."
 url: https://github.com/vishalsachdev/canvas-mcp
@@ -31,15 +31,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-**Canvas MCP** ialah pelayan Model Context Protocol sumber terbuka oleh Vishal Sachdev yang menyambungkan klien AI kepada satu instans Canvas LMS: agen boleh menyenaraikan kerja akan datang seorang pelajar, membaca tugasan dan penyerahan sesuatu kursus, menghantar mesej kepada kelas, atau mengaudit kursus untuk kebolehcapaian, semuanya melalui alat yang didedahkan oleh pelayan itu dan bukan pengikisan skrin secara ad hoc.
+**Canvas MCP** ialah pelayan Model Context Protocol [[open-source|sumber terbuka]] oleh Vishal Sachdev yang menyambungkan klien AI kepada satu instans Canvas LMS: agen boleh menyenaraikan kerja akan datang seorang pelajar, membaca tugasan dan penyerahan sesuatu kursus, menghantar mesej kepada kelas, atau mengaudit kursus untuk kebolehcapaian, semuanya melalui alat yang didedahkan oleh pelayan itu dan bukan pengikisan skrin secara ad hoc.
 
 ## Apa yang anda boleh lakukan dengannya
 
-Pelayan ini menyediakan tiga keluarga alat. Alat pelajar menjawab "apa yang perlu dihantar minggu ini", "adakah saya telah menyerahkan semuanya", "berapa banyak percubaan kuiz yang tinggal" terhadap titik akhir `self` milik Canvas sendiri. Alat pendidik menyenaraikan dan mencipta tugasan, membaca penyerahan, menggred secara pukal, menghantar perbualan dan menarik analitik tugasan. Alat pereka pembelajaran merangkumi pemeriksaan kualiti kursus dan imbasan kebolehcapaian WCAG. Sehingga 128 alat tersedia secara keseluruhan, walaupun profil lalai mendaftarkan lebih sedikit dan alat berpagar ciri menambah kiraan itu. Di atas alat tersebut, lapan kemahiran agen membungkus resipi berbilang langkah — pelan mingguan, pemeriksaan kesihatan kursus pada waktu pagi, pokok keputusan penggredan pukal, saluran semakan rakan, audit kursus pra-semester — yang boleh dipasang ke dalam 40 lebih agen melalui `skills.sh`.
+Pelayan ini menyediakan tiga keluarga alat. Alat pelajar menjawab "apa yang perlu dihantar minggu ini", "adakah saya telah menyerahkan semuanya", "berapa banyak percubaan kuiz yang tinggal" terhadap titik akhir `self` milik Canvas sendiri. Alat pendidik menyenaraikan dan mencipta tugasan, membaca penyerahan, menggred secara pukal, menghantar perbualan dan menarik [[learning-analytics|analitik]] tugasan. Alat pereka pembelajaran merangkumi pemeriksaan kualiti kursus dan imbasan kebolehcapaian WCAG. Sehingga 128 alat tersedia secara keseluruhan, walaupun profil lalai mendaftarkan lebih sedikit dan alat berpagar ciri menambah kiraan itu. Di atas alat tersebut, lapan kemahiran agen membungkus resipi berbilang langkah — pelan mingguan, pemeriksaan kesihatan kursus pada waktu pagi, pokok keputusan penggredan pukal, saluran semakan rakan, audit kursus pra-semester — yang boleh dipasang ke dalam 40 lebih agen melalui `skills.sh`.
 
 ## Untuk siapa
 
-Pensyarah yang mahu agen mengendalikan pembacaan dan pemesejan rutin sekitar sesuatu kursus, dan [[institutional-ai-infrastructure|pasukan institusi]] yang menilai apa yang sebenarnya boleh dicapai oleh agen yang bersambung ke LMS. Pereka pembelajaran mendapat perkara yang paling hampir di sini kepada semakan kursus automatik. Projek ini ialah contoh kerja [[agentic-ai|peralatan agentik]] pada peringkat LMS satu institusi dan bukan chatbot generik.
+Pensyarah yang mahu agen mengendalikan pembacaan dan pemesejan rutin sekitar sesuatu kursus, dan [[institutional-ai-infrastructure|pasukan institusi]] yang menilai apa yang sebenarnya boleh dicapai oleh agen yang bersambung ke LMS. Pereka pembelajaran mendapat perkara yang paling hampir di sini kepada semakan kursus automatik. Projek ini ialah contoh kerja [[agentic-ai|peralatan agentik]] pada peringkat LMS satu institusi dan bukan [[conversational-ai|chatbot]] generik.
 
 ## Nota dan kaveat
 

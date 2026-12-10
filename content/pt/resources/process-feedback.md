@@ -1,12 +1,12 @@
 ---
 title: "Process Feedback"
 created: "2026-09-23T17:45:00-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Uma alternativa gratuita e baseada em processo à detecção de IA: ela registra como um texto foi produzido e transforma isso em um relatório para uma conversa sobre aprendizagem, em vez de um veredito."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

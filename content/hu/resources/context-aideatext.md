@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T19:40:00-05:00"
-updated: "2026-11-16T19:24:12-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ingyenes böngészős tutor, amely beolvassa egy füzet fotóját, egy PDF-et vagy egy szöveget, majd szókratészi módon végigvezeti rajta a diákot angolul vagy spanyolul, miközben élő gráfot rajzol azokról az ötletekről, amelyeket beszéd közben összekapcsol."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
@@ -39,11 +41,11 @@ A conText a legtisztább kicsi demonstrációja egy iránynak, amelyről az [[in
 
 A hurok szándékosan rövid. Az anyag bekerül (legfeljebb 10 MB, nyolc PDF-oldal vagy 15 000 karakter szöveg), a tutor visszaolvassa, a beszélgetés pedig hanggal folyik – az oldal szerint a tutor nem osztályoz és nem ír a diák helyett. A gráf az az artefaktum, amely utólag értékessé teszi a foglalkozást: megmutatja, mely ötleteket kapcsolta össze a diák valóban, és melyek maradtak lazán, ami sokkal konkrétabb átnézni való, mint egy chat-átirat. A foglalkozás gráf XML-fájlként exportálható és egy másik napon újra feltölthető a folytatáshoz, a törlés gomb pedig azonnal törli; egyébként a szerver egy óra után eldobja.
 
-Ez a kombináció – egy tutor, amely visszatartja a választ, plusz a gondolkodás vizuális nyilvántartása – pontosan az, amit a [[scaffolding|állványozás]] és a [[metacognition|metakognitív]] reflexió el akar érni, és a tanárnak valami konkrétat ad, amiről kérdezhet, egy kész esszé vagy egy helyes szám helyett. Az oldal saját megfogalmazása szerint egy helyes eredmény már nem bizonyítja a megértést, miután a generatív MI elő tudja állítani, ezért a folyamatnak láthatónak kell lennie.
+Ez a kombináció – egy tutor, amely visszatartja a választ, plusz a gondolkodás vizuális nyilvántartása – pontosan az, amit a [[scaffolding|állványozás]] és a [[metacognition|metakognitív]] reflexió el akar érni, és a [[teacher-role|tanárnak]] valami konkrétat ad, amiről kérdezhet, egy kész esszé vagy egy helyes szám helyett. Az oldal saját megfogalmazása szerint egy helyes eredmény már nem bizonyítja a megértést, miután a [[generative-ai|generatív MI]] elő tudja állítani, ezért a folyamatnak láthatónak kell lennie.
 
 ## Kinek szól
 
-Azoknak a diákoknak, akik egy olvasmányon vagy feladatsoron dolgoznak, és azt akarják, hogy kérdezzék őket, ne helyettük válaszoljanak; azoknak a tanároknak, akik alacsony tétű ellenőrzést szeretnének arról, hogy a diák össze tud-e kapcsolni ötleteket; és azoknak az oktatásfejlesztőknek, akik konkrét példát keresnek a folyamat bizonyítékára. A tanároknak angol, spanyol, portugál és francia nyelvű, tantervhez igazított útmutató áll rendelkezésre; maga az eszköz angolul és spanyolul fut, a bemutatóvideó pedig spanyol.
+Azoknak a diákoknak, akik egy olvasmányon vagy feladatsoron dolgoznak, és azt akarják, hogy kérdezzék őket, ne helyettük válaszoljanak; azoknak a tanároknak, akik alacsony tétű ellenőrzést szeretnének arról, hogy a diák össze tud-e kapcsolni ötleteket; és azoknak az oktatásfejlesztőknek, akik konkrét példát keresnek a folyamat bizonyítékára. A tanároknak angol, spanyol, portugál és francia nyelvű, [[curriculum-design|tantervhez igazított]] útmutató áll rendelkezésre; maga az eszköz angolul és spanyolul fut, a bemutatóvideó pedig spanyol.
 
 ## Megjegyzések és fenntartások
 

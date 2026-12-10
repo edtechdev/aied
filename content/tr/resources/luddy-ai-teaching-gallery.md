@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Bu kaynakla neler yapılabilir
 
-Ders tasarımı için en güçlü öğe, bir dersi yaklaşık 45 dakikada denetleyen bir YZ danışmanı olan **Luddy Course Coach**'tur ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)). Her notlandırılan bileşeni, öğrencilerin yardımsız sahiplenmesi gereken iş olan *Bedrock* ile YZ'nin işbirlikçi olduğu iş olan *Signature* arasında ayırır ve her birini YZ ikamesi riski açısından puanlar. Büyük projeleri tembel bir YZ'ye ve işini bilen bir öğrenciye karşı stres testinden geçirir; her ödev için kopyala-yapıştır hazır YZ durumu dili taşıyan bir Strategic Audit Report ile biter. Sayfa, her notu bir insanın onayladığını, hiçbir YZ dedektörünün kullanılmadığını ve aracın IU'nun veri kuralları içinde çalıştığını belirtir.
+[[learning-design|Ders tasarımı]] için en güçlü öğe, bir dersi yaklaşık 45 dakikada denetleyen bir YZ danışmanı olan **Luddy Course Coach**'tur ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)). Her notlandırılan bileşeni, öğrencilerin yardımsız sahiplenmesi gereken iş olan *Bedrock* ile YZ'nin işbirlikçi olduğu iş olan *Signature* arasında ayırır ve her birini YZ ikamesi riski açısından puanlar. Büyük projeleri tembel bir YZ'ye ve işini bilen bir öğrenciye karşı stres testinden geçirir; her ödev için kopyala-yapıştır hazır YZ durumu dili taşıyan bir Strategic Audit Report ile biter. Sayfa, her notu bir insanın onayladığını, hiçbir YZ dedektörünün kullanılmadığını ve aracın IU'nun veri kuralları içinde çalıştığını belirtir.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) öğrenciye dönük karşılığıdır: bir öğrencinin önce kendi yanıtını söylediği, bilinçli bir [[prompt-engineering|istem metni]] kurduğu, çıktının neyi doğru neyi yanlış yaptığını etiketlediği, puanladığı ve düzelttiği, tek bir YZ yanıtının yapılandırılmış denetimi. Öğrencinin neyi kabul edip neyi reddettiğini kaydeden bir "AI Use Note" dışa aktarır; bu da onu puandan çok bir [[process-oriented-assessment|süreç]] kaydı ve [[ai-literacy|YZ okuryazarlığına]] somut bir giriş yolu yapar.
 

@@ -1,7 +1,7 @@
 ---
 title: "MI-útmutató életkor szerint"
 created: "2026-11-12T14:10:00-05:00"
-updated: "2026-11-16T19:24:12-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "A Harvard Compass Collaborative interaktív útmutatója, amely kilenc életszakaszt (0–2-től 26–40-ig) párosít tíz fejlődési területtel, és minden metszéspontban azt kérdezi, mi van fejlődésben, milyen MI-kutatás létezik, és hogyan segíthet vagy akadályozhat a MI — kifejezetten hipotézisként, nem eredményként."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ A legtöbb oktatási MI-útmutató egyetlen életkorra vagy egyetlen szerepre í
 
 ## Mire használható
 
-Válasszon egy szerepet — gondozó, K–12-es vagy felsőoktatási pedagógus, adminisztrátor, munkaerőpiaci képző, diák, kutató vagy döntéshozó —, majd egy fejlődési területet és egy életszakaszt, és az útmutató egyetlen bejegyzést ad vissza. A területek a kognitív alapoktól, a tudástól és megértéstől, az érveléstől és metakogníciótól a nyelvig és írásbeliségig, a számolási készségig, a kreativitásig, a cselekvőképességig és motivációig, az érzelemig, a társas megértésig és interakcióig, egészen a kapcsolatokig terjednek. Az életszakaszok 0–2-től 26–40-ig tartanak.
+Válasszon egy szerepet — gondozó, [[k-12|K–12-es]] vagy felsőoktatási pedagógus, [[administrator|adminisztrátor]], munkaerőpiaci képző, diák, kutató vagy döntéshozó —, majd egy fejlődési területet és egy életszakaszt, és az útmutató egyetlen bejegyzést ad vissza. A területek a kognitív alapoktól, a tudástól és megértéstől, az érveléstől és [[metacognition|metakogníciótól]] a nyelvig és írásbeliségig, a számolási készségig, a [[creativity|kreativitásig]], a cselekvőképességig és motivációig, az érzelemig, a társas megértésig és interakcióig, egészen a kapcsolatokig terjednek. Az életszakaszok 0–2-től 26–40-ig tartanak.
 
-Minden bejegyzés azonos felépítésű: egy gyors összefoglaló, számozott ajánlássor, azok a fejlődési folyamatok és mérföldkövek, amelyeket a kutatás már megállapított arra az életkorra, majd a két spekulatív szakasz — hogyan akadályozhatja és hogyan segítheti a MI —, végül további olvasmányok. Egy kidolgozott példa 15–17 éves korra, az érvelés és metakogníció területén azt javasolja, hogy a MI engedélyezése előtt kérjünk a tinédzsertől egy első próbálkozást és egy megnevezett bizalmi szintet, majd saját vázlatán használjon MI-visszajelzést hiányzó bizonyítékok vagy gyenge érvek megtalálására. A bejegyzések PDF-ben letölthetők.
+Minden bejegyzés azonos felépítésű: egy gyors összefoglaló, számozott ajánlássor, azok a fejlődési folyamatok és mérföldkövek, amelyeket a kutatás már megállapított arra az életkorra, majd a két spekulatív szakasz — hogyan akadályozhatja és hogyan segítheti a MI —, végül további olvasmányok. Egy kidolgozott példa 15–17 éves korra, az érvelés és metakogníció területén azt javasolja, hogy a MI engedélyezése előtt kérjünk a tinédzsertől egy első próbálkozást és egy megnevezett bizalmi szintet, majd saját vázlatán használjon [[ai-feedback-quality|MI-visszajelzést]] hiányzó bizonyítékok vagy gyenge érvek megtalálására. A bejegyzések PDF-ben letölthetők.
 
 ## Kinek szól
 
@@ -48,7 +48,7 @@ Minden bejegyzés azonos felépítésű: egy gyors összefoglaló, számozott aj
 
 ## Megjegyzések és fenntartások
 
-Az útmutató őszinte a saját státuszához. Szerzői a bejegyzéseket a megalapozott fejlődéslélektanból és a korai, gyakran kis léptékű MI-kutatásból abduktív érveléssel épített hipotéziseknek nevezik — nem lezáró útmutatásnak, mert a rendszerszintű bizonyíték arról, hogyan formálja a MI a fejlődő elmét, akár egy évtizedet is igénybe vehet. Az eszköz gondos mérlegelést modellez, nem hatásokat jelent.
+Az útmutató őszinte a saját státuszához. Szerzői a bejegyzéseket a megalapozott [[developmental-psychology|fejlődéslélektanból]] és a korai, gyakran kis léptékű MI-kutatásból abduktív érveléssel épített hipotéziseknek nevezik — nem lezáró útmutatásnak, mert a rendszerszintű bizonyíték arról, hogyan formálja a MI a fejlődő elmét, akár egy évtizedet is igénybe vehet. Az eszköz gondos mérlegelést modellez, nem hatásokat jelent.
 
 Két további korlát számít a tanításhoz. Az ajánlások tervezési ösztönzők, nem tesztelt beavatkozások; a webhely semmilyen eredményt nem jelent. Az életszakasz-szerkezet pedig durva rácsot kényszerít egy olyan fejlődésre, amely a sávokon belül, kultúrák és kontextusok között is változik, amit maga az útmutató is elismer.
 

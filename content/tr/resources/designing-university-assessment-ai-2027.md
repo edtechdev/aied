@@ -17,7 +17,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [assessment-validity, authentic-assessment, rubrics, evaluative-judgment, academic-integrity, human-ai-collaboration, ai-literacy, feedback-literacy, generative-ai, learning-analytics, curriculum-design, equity-in-ai-education, metacognition, trust]
-updated: "2026-11-24T18:00:10-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/designing-university-assessment-ai-2027"
 source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -31,13 +31,13 @@ ai_assist:
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-Routledge'tan (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND) ücretsiz, editörlü bir cilt: üretken YZ'yi, değerlendirmenin içinde çalışmak zorunda olduğu bir koşul olarak görür, çözebileceği bir sorun olarak değil. Deakin University'nin Center for Research in Assessment and Digital Learning biriminden düzenlenen ve üç bölümde on sekiz bölümden oluşan kitap; öğretmenlere, program liderlerine, değerlendirme tasarımcılarına ve kurumsal politika yapıcılara hitap eder.
+Routledge'tan (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND) ücretsiz, editörlü bir cilt: [[generative-ai|üretken YZ]]'yi, değerlendirmenin içinde çalışmak zorunda olduğu bir koşul olarak görür, çözebileceği bir sorun olarak değil. Deakin University'nin Center for Research in Assessment and Digital Learning biriminden düzenlenen ve üç bölümde on sekiz bölümden oluşan kitap; öğretmenlere, program liderlerine, değerlendirme tasarımcılarına ve kurumsal politika yapıcılara hitap eder.
 
 ## Kitabın ortaya koyduğu argüman
 
 Thomas Corbin'in girişindeki çerçeve iddiası şudur: üretken YZ sonrası [[assessment|değerlendirme]], Rittel ve Webber'ın anlamında vahşi/karmaşık bir sorundur (wicked problem). Teminat, öğrenme desteği ve sertifikalandırma gibi rekabet eden amaçlar tam olarak uzlaştırılamaz ve bir yönü düzeltme her girişimin başka bir yönü yeniden şekillendirdiği ortadadır. Belirsizliğe karşı alışılmış yanıtlar, yani daha net politikalar, daha sıkı kurallar ve daha keskin tasarımlar, bu nedenle tek başlarına yetersizdir. Kurumlar, dersler ve görevler arasındaki değişkenlik, bu durumun beklenen bir özelliğidir, geçici bir koordinasyon arızası değildir.
 
-Üç taahhüt doğar. Her tasarım kararını, görevin bağlamı, amacı ve kısıtlarına karşı gerekçelendirilmiş açık bir ödünleşme yap. Bir görevin, gözetim, sözlü değerlendirme ya da tespit yoluyla üretimin bağımsızlığını sağlamayı mı, yoksa YZ ile iç içe geçmiş işlerdeki katkıyı mı yargılamayı amaçladığını ayırt et. Bölümleri, siparişe uygulanacak bir model yerine, duruma özgü karar için bir kaynak olarak gör.
+Üç taahhüt doğar. Her tasarım kararını, görevin bağlamı, amacı ve kısıtlarına karşı gerekçelendirilmiş açık bir ödünleşme yap. Bir görevin, gözetim, [[oral-assessment|sözlü değerlendirme]] ya da tespit yoluyla üretimin bağımsızlığını sağlamayı mı, yoksa YZ ile iç içe geçmiş işlerdeki katkıyı mı yargılamayı amaçladığını ayırt et. Bölümleri, siparişe uygulanacak bir model yerine, duruma özgü karar için bir kaynak olarak gör.
 
 ## Bölüm I: kavramsal ve kuramsal temeller
 
@@ -45,8 +45,8 @@ Thomas Corbin'in girişindeki çerçeve iddiası şudur: üretken YZ sonrası [[
 - **Öğrenme topluldur, bu yüzden değerlendirme de öyle olmalı** (Fawns, bölüm 2). Öğrenciler nadiren insanlardan ya da teknolojiden izole biçimde öğrenir, ancak değerlendirme bireysel başarıyı ödüllendirir. Paylaşılan bir çabaya katkı için tasarla, tek bir artefakt (ürün) yerine durumlar arasından örnek işler al ve kural-tespit temelli bütünlüğü, etik uygulamayla ilgili diyalogla değiştir.
 - **Ölçüm, güvenliğin önündedir** (Lodge, Bearman, Corbin ve Dawson, bölüm 3). Tüm değerlendirme, gözlemlenebilir bir üründen gözlemlenemeyen öğrenmeye yapılan bir çıkarımdır ve YZ, ürünün güvenilir bir vekil olduğu varsayımını bozar. Biçim, izinler ya da ölçütler hakkında karar vermeden önce, her görevin hangi çıkarımı desteklediğini ve YZ'nin yapıyı (construct) değiştirip değiştirmediğini belirt.
 - **Özgünlük yoksul bir kavramdır** (Luo, bölüm 4). Güncel politika, herhangi bir YZ kullanımını özgün işi tehlikeye atan bir şey olarak görür, ki bu on sekizinci yüzyıldan kalma yalnız bir yazar modelini yeniden üretir. Özgünlüğü görev bazında yeniden tanımla: YZ kullanımının amaçlanan çıktıların gösterilmesini engelleyip engellemediğini sor ve bildirim dilini cezalandırıcı çerçeveden uzaklaştır.
-- **Geri bildirim bilgi değil, tanınmadır** (Tai, Corbin ve Flenady, bölüm 5). Etkili geri bildirim, öğrencinin ve öğretmenin sosyal konumunu doğrular; bu bir modelin yapamayacağı bir şeydir. İnsan etkileşimini tanıma anlarına ayır, bağlantılı görevler arasında tek bir notlandırıcıyla sürekliliği koru ve otomatize edilebilir yorumları yargı yerine devret.
-- **Bilgi bilmek zordur** (McArthur, bölüm 6). Yüksek öğrenim, bir bilginin varlığını gerektiren tartışmalı, bedenenmiş bilgiyle ilgiliyken, eşleştirme yazılımı bilgilerin üzerinde denetim kurar. Benzerlik raporlarını intihal tespiti olarak sunmayı bırak, sahipliği seçicilik (curation) sorumluluğu olarak yeniden çerçevele ve yorumlama, YZ kullanımına izin verilen yerlerde bile öğrencinin görevi kalsın.
+- **Geri bildirim bilgi değil, tanınmadır** (Tai, Corbin ve Flenady, bölüm 5). Etkili geri bildirim, öğrencinin ve [[teacher-role|öğretmenin]] sosyal konumunu doğrular; bu bir modelin yapamayacağı bir şeydir. İnsan etkileşimini tanıma anlarına ayır, bağlantılı görevler arasında tek bir notlandırıcıyla sürekliliği koru ve otomatize edilebilir yorumları yargı yerine devret.
+- **Bilgi bilmek zordur** (McArthur, bölüm 6). [[higher-ed|Yüksek öğrenim]], bir bilginin varlığını gerektiren tartışmalı, [[embodied-learning|bedenenmiş]] bilgiyle ilgiliyken, eşleştirme yazılımı bilgilerin üzerinde denetim kurar. Benzerlik raporlarını [[ai-detection|intihal tespiti]] olarak sunmayı bırak, sahipliği seçicilik (curation) sorumluluğu olarak yeniden çerçevele ve yorumlama, YZ kullanımına izin verilen yerlerde bile öğrencinin görevi kalsın.
 
 ## Bölüm II: ampirik içgörüler
 
@@ -58,8 +58,8 @@ Thomas Corbin'in girişindeki çerçeve iddiası şudur: üretken YZ sonrası [[
 
 ## Bölüm III: olası gelecekler
 
-- **Sözlü değerlendirme ilişkisel bir pedagojidir** (Matthews, bölüm 12). Sürdürülebilir değerlendirme amacı, sözlü değerlendirme yerini sağlar; ancak yalnızca kimlik doğrulama yerine diyalog olarak icra edildiğinde. Okunmuş makaleler yerine argüman ve canlı etkileşim talep et ve güvenilirlik-yoklama ödünleşimini açıkça yönet.
-- **İnsanlaşma ölçüttür** (Nieminen ve Bearman, bölüm 13). Tartışma geçerlilik ve gelecek becerileri etrafında döner ve değerlendirmenin öğrencilere insan olarak yaptığını görmezden gelir. YZ'yı düzeltici geri bildirime ayır, öz-değerlendirmeyi süregelen bir süreç olarak yeniden tasarla ve engelli ve azınlık öğrencileri orantısız biçimde şüpheyle karşılayan güvenlik uygulamalarını denetle.
+- **Sözlü değerlendirme ilişkisel bir [[pedagogy|pedagojidir]]** (Matthews, bölüm 12). Sürdürülebilir değerlendirme amacı, sözlü değerlendirme yerini sağlar; ancak yalnızca kimlik doğrulama yerine diyalog olarak icra edildiğinde. Okunmuş makaleler yerine argüman ve canlı etkileşim talep et ve güvenilirlik-yoklama ödünleşimini açıkça yönet.
+- **İnsanlaşma ölçüttür** (Nieminen ve Bearman, bölüm 13). Tartışma geçerlilik ve gelecek becerileri etrafında döner ve değerlendirmenin öğrencilere insan olarak yaptığını görmezden gelir. YZ'yı düzeltici geri bildirime ayır, [[self-assessment|öz-değerlendirmeyi]] süregelen bir süreç olarak yeniden tasarla ve engelli ve azınlık öğrencileri orantısız biçimde şüpheyle karşılayan güvenlik uygulamalarını denetle.
 - **Değerlendirme, hangi araçların dahil edileceğini seçer** (Swiecki, bölüm 14). Araçlar eylem için temeldir, bu yüzden onlara izin vermek ya da yasaklamak her zaman bir tasarım kararıdır. Öğrencilerin zaten kullandığı araçları ölçüme bağla, ürünlerle birlikte istemleri (prompt) ve revizyonları kaydet ve tekrarları gözetimden ziyade yansıma için kullan.
 - **Aura gerekçe ister** (Pepperell, bölüm 15). YZ kısıtlamaları, kökenle (provenance) bağlantılı bir otorite taşır ve bu otorite yalnızca sürtünmenin öğrenmeye hizmet ettiği yerde geçerlidir. Her kısıtlamayı öğrenmenin nasıl işlediğiyle gerekçelendir, öğrencilere neyi koruduğunu söyle ve zorunlu gerçek zamanlı değerlendirmenin kapsama maliyetlerini tart.
 - **Atıf, kaynak gösterme uyumunu değiştirir** (Eaton, bölüm 16). Alıntı, metellaşmış bir yayıncılık sistemiyle iç içe geçmiş teknik bir gerekliliktir; attribution (atıf) ise entelektüel soyu kabul etme etosudur. Notlandırmayı stil ayrıntılarından ayır ve öğrencilere, düşüncelerini kimin ve neyin şekillendirdiğini sor.
@@ -72,18 +72,18 @@ Thomas Corbin'in girişindeki çerçeve iddiası şudur: üretken YZ sonrası [[
 - **Ürün yerine süreç.** Kanıt defterleri, taslaklar, sözlü savunmalar, yayınlanan oturumlar ve yansıtıcı anlatımlar, işi görünür kılma yolları olarak tekrarlanır.
 - **Sürtünme bir tasarım malzemesidir.** Bazı bölümler, mücadele, hata ve belirsizliğin öğrenmenin gerektirdiği şey olduğunu ve bunları kaldırmanın görevin gerekçesini de kaldırdığını savunur.
 - **İlişkisel teminat.** Öğretmen ve öğrenci arasında zaman içinde sürdürülen etkileşim, tespitle sağlanamayacak denetim olarak önerilir.
-- **Eşitlik zamansal ve maddidir.** Son teslim tarihleri, bakım yükleri, engellilik ve ücretli modellere erişim, yardım almadan iş yapmayı kimin göze alabileceğini belirler.
+- **[[equity-in-ai-education|Eşitlik]] zamansal ve maddidir.** Son teslim tarihleri, bakım yükleri, engellilik ve ücretli modellere erişim, yardım almadan iş yapmayı kimin göze alabileceğini belirler.
 - **Özgünlük değil, sorumluluk.** Atıf ve seçicilik, YZ destekli işi yargılama standardı olarak saflık testlerinin yerini alır.
 
 ## Kitabın zayıf olduğu yerler
 
 Çoğu bölüm kavramsal ya da kuramsaldır ve birkaçı kanıtlarını aynı küçük alıntılı çalışma kümesinden alır. Yalnızca birkaçı özgün veri bildirir ve bunlar da örneklemleri mütevazıdır: bölüm 7'de sekiz atölye katılımcısı, bölüm 9'da on bir görüşme yapılan kişi, bölüm 10'daki vinyetlerin arkasındaki yirmi altı öğrenci ve bölüm 8'deki on programlık durum çalışması. Başka yerlerde aktarılan rakamlar başkalarının araştırmasına aittir.
 
-Cilt ayrıca politika referanslarında güçlü biçimde Avustralyalı ve İngilizdir ve ölçtüğünden çok savunur. Bölüm 17 bilinçli olarak spekülatiftir, bölüm 3 iki şeritli modelin ikinci şeridinin henüz anlaşılmadığını uyarır ve bölüm 8 tek bir kurumun uygulama öyküsüdür. Maliyetlere, platform yönetişimine ve K-12 kesimine çok az ilgi ayrılır.
+Cilt ayrıca politika referanslarında güçlü biçimde Avustralyalı ve İngilizdir ve ölçtüğünden çok savunur. Bölüm 17 bilinçli olarak spekülatiftir, bölüm 3 iki şeritli modelin ikinci şeridinin henüz anlaşılmadığını uyarır ve bölüm 8 tek bir kurumun uygulama öyküsüdür. Maliyetlere, platform yönetişimine ve [[k-12|K-12]] kesimine çok az ilgi ayrılır.
 
 ## Onunla neler yapabilirsiniz
 
-Rolünüzle eşleşen bölümü okuyun. Öğretmenler, çıktılar, özgünlük, bilgi, çalışma süreçleri ve atıf üzerine 1, 4, 6, 11 ve 16. bölümlerden en çok yarar sağlayacaktır. Program liderleri, çıkarım, program geneli tasarım ve kısıt haritalaması üzerine 3, 8 ve 18. bölümlerden başlamalıdır. Değerlendirme tasarımcıları ve öğrenme tasarımcıları 2, 5, 9, 12, 14 ve 15. bölümleri en uygulanabilir bulur. Politika oluşturan herkes, tavsiyenin neden başarısız olduğuyla ilgili 7. bölümü ve teslimiyetin nereye götürdüğüyle ilgili 17. bölümü okumalıdır.
+Rolünüzle eşleşen bölümü okuyun. Öğretmenler, çıktılar, özgünlük, bilgi, çalışma süreçleri ve atıf üzerine 1, 4, 6, 11 ve 16. bölümlerden en çok yarar sağlayacaktır. Program liderleri, çıkarım, program geneli tasarım ve kısıt haritalaması üzerine 3, 8 ve 18. bölümlerden başlamalıdır. Değerlendirme tasarımcıları ve öğrenme tasarımcıları 2, 5, 9, 12, 14 ve 15. bölümleri en uygulanabilir bulur. Politika oluşturan herkes, tavsiyenin neden başarısız olduğuyla ilgili 7. bölümü ve [[cognitive-surrender|teslimiyetin]] nereye götürdüğüyle ilgili 17. bölümü okumalıdır.
 
 ## Kimin için
 

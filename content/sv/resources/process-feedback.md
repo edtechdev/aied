@@ -5,7 +5,7 @@ type: resource
 summary: "Ett gratis, processbaserat alternativ till AI-detektering: det registrerar hur en text blev till och gör det till en rapport för ett samtal om lärande i stället för en dom."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -17,7 +17,7 @@ confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
-updated: "2026-11-29T16:10:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 

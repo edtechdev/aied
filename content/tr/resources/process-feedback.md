@@ -5,7 +5,7 @@ type: resource
 summary: "YZ tespitine ücretsiz ve süreç temelli bir alternatif: bir yazının nasıl üretildiğini kaydeder ve bunu bir hüküm yerine öğrenme üzerine bir konuşma raporuna dönüştürür."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -29,7 +29,9 @@ translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 

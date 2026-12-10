@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T19:40:00-05:00"
-updated: "2026-11-16T19:24:12-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "A Vanderbilt MIT-licencű, vállalati generatív MI-platformja, amely az intézmény saját AWS-fiókjába települ: egyedi asszisztensek helyi dokumentumokon, visszakeresés-alapú válaszok, megosztás a szervezeten belül és költségelszámolás egészen az egyes üzenetekig."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-Az Amplify GenAI az ellenkező fogadás, mint egy campus-szintű licenc egy kereskedelmi asszisztensre: az intézmény maga üzemelteti a platformot, a saját Amazon Web Services-fiókjában, és azért fizet, amit használ. A Vanderbilt a saját közösségének építette, MIT alatt kiadta három repository-ban, és most más szervezeteknek kínálja a felhasználónkénti vállalati szerződések alternatívájaként – azzal az érvvel, hogy a drága résznek a modelleknek kell lenniük, nem a létszámnak.
+Az Amplify [[generative-ai|GenAI]] az ellenkező fogadás, mint egy campus-szintű licenc egy kereskedelmi asszisztensre: az intézmény maga üzemelteti a platformot, a saját Amazon Web Services-fiókjában, és azért fizet, amit használ. A Vanderbilt a saját közösségének építette, MIT alatt kiadta három repository-ban, és most más szervezeteknek kínálja a felhasználónkénti vállalati szerződések alternatívájaként – azzal az érvvel, hogy a drága résznek a modelleknek kell lenniük, nem a létszámnak.
 
 ## Mire használható
 
-A felhasználók egyedi asszisztenseket építenek dokumentumok feltöltésével vagy adatforrások csatlakoztatásával, és az asszisztensek [[rag|visszakeresés-alapú generálással]] válaszolnak ebből az anyagból, nem csupán az általános betanításból. Az asszisztensek megoszthatók a szervezeten belül, egy beszélgetésbe láncolhatók, és prompt-sablonokat kaphatnak; a platform PowerPoint- és Word-fájlokat, diagramokat és vizualizációkat is készít. Az adminisztrátorok megkapják, amire egy megosztott szolgáltatásnak szüksége van: költségelszámolás üzenetszintig, felhasználónkénti limitek, mappák és munkaterületek, valamint SSO – mindez olyan telepítésben, amelyet az intézmény ellenőriz.
+A felhasználók egyedi asszisztenseket építenek dokumentumok feltöltésével vagy adatforrások csatlakoztatásával, és az asszisztensek [[rag|visszakeresés-alapú generálással]] válaszolnak ebből az anyagból, nem csupán az általános betanításból. Az asszisztensek megoszthatók a szervezeten belül, egy beszélgetésbe láncolhatók, és prompt-sablonokat kaphatnak; a platform PowerPoint- és Word-fájlokat, diagramokat és [[visualization|vizualizációkat]] is készít. Az adminisztrátorok megkapják, amire egy megosztott szolgáltatásnak szüksége van: költségelszámolás üzenetszintig, felhasználónkénti limitek, mappák és munkaterületek, valamint SSO – mindez olyan telepítésben, amelyet az intézmény ellenőriz.
 
 A [[higher-ed|főiskola]] szempontjából legfontosabb tervezési döntés az elszámolási modell. A Vanderbilt jelentése szerint 1 300 kísérleti felhasználónál a felhasználónkénti költség havonta körülbelül \$3 volt az AWS-szel együtt, és hogy e felhasználók fele havonta kevesebb mint \$1-nyi tokent fogyasztott – ezeket a számokat az egyetem esettanulmányként mutatja be, nem auditált benchmarkként. A használatalapú számlázás annak a campusnak kedvez, ahol a felhasználók kisebbsége végzi a munka nagy részét – ez az MI-bevezetés szokásos formája –, és a pénzügyi iroda kérdésére („mennyibe kerül ez diákonként?”) naplókból, nem szerződésből ad választ.
 

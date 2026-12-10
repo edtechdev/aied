@@ -30,15 +30,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-**Canvas MCP** er en open source Model Context Protocol-server af Vishal Sachdev, der forbinder en AI-klient med en Canvas LMS-instans: agenten kan liste en studerendes kommende arbejde, læse et kursus' opgaver og afleveringer, sende beskeder til en klasse eller auditere et kursus for tilgængelighed, alt sammen gennem værktøjer, som serveren stiller til rådighed, frem for ad hoc-skrabning af skærmen.
+**Canvas MCP** er en [[open-source|open source]] Model Context Protocol-server af Vishal Sachdev, der forbinder en AI-klient med en Canvas LMS-instans: agenten kan liste en studerendes kommende arbejde, læse et kursus' opgaver og afleveringer, sende beskeder til en klasse eller auditere et kursus for tilgængelighed, alt sammen gennem værktøjer, som serveren stiller til rådighed, frem for ad hoc-skrabning af skærmen.
 
 ## Hvad du kan gøre med det
 
-Serveren leverer tre familier af værktøjer. Studerendeværktøjer besvarer »hvad skal afleveres i denne uge«, »har jeg afleveret alt«, »hvor mange quizforsøg har jeg tilbage« mod Canvas' egne `self`-endpoints. Underviserværktøjer lister og opretter opgaver, læser afleveringer, bulkbedømmer, sender samtaler og henter opgaveanalyse. Undervisningsdesignerværktøjer dækker kursuskvalitetstjek og WCAG-tilgængelighedsscanninger. Op til 128 værktøjer er tilgængelige i alt, selv om standardprofilen registrerer færre, og funktionsgatede værktøjer hæver antallet. Oven på værktøjerne pakker otte agentfærdigheder flertrinsopskrifter — en ugeplan, et morgenkursustjek, et beslutningstræ for bulkbedømmelse, en peer-review-pipeline, en kursusaudit før semesterstart — installérbare i 40+ agenter gennem `skills.sh`.
+Serveren leverer tre familier af værktøjer. Studerendeværktøjer besvarer »hvad skal afleveres i denne uge«, »har jeg afleveret alt«, »hvor mange quizforsøg har jeg tilbage« mod Canvas' egne `self`-endpoints. Underviserværktøjer lister og opretter opgaver, læser afleveringer, bulkbedømmer, sender samtaler og henter [[learning-analytics|opgaveanalyse]]. Undervisningsdesignerværktøjer dækker kursuskvalitetstjek og WCAG-tilgængelighedsscanninger. Op til 128 værktøjer er tilgængelige i alt, selv om standardprofilen registrerer færre, og funktionsgatede værktøjer hæver antallet. Oven på værktøjerne pakker otte agentfærdigheder flertrinsopskrifter — en ugeplan, et morgenkursustjek, et beslutningstræ for bulkbedømmelse, en peer-review-pipeline, en kursusaudit før semesterstart — installérbare i 40+ agenter gennem `skills.sh`.
 
 ## Hvem den er for
 
-Undervisere, der vil have en agent til at klare den rutinemæssige læsning og beskedudveksling omkring et kursus, og [[institutional-ai-infrastructure|institutionelle teams]], der vurderer, hvad en agent koblet til LMS'et faktisk kan nå. Undervisningsdesignere får det tætteste her på en automatiseret kursusgennemgang. Projektet er et gennemarbejdet eksempel på [[agentic-ai|agentisk værktøj]] på niveau med én institutions LMS frem for en generisk chatbot.
+Undervisere, der vil have en agent til at klare den rutinemæssige læsning og beskedudveksling omkring et kursus, og [[institutional-ai-infrastructure|institutionelle teams]], der vurderer, hvad en agent koblet til LMS'et faktisk kan nå. Undervisningsdesignere får det tætteste her på en automatiseret kursusgennemgang. Projektet er et gennemarbejdet eksempel på [[agentic-ai|agentisk værktøj]] på niveau med én institutions LMS frem for en generisk [[conversational-ai|chatbot]].
 
 ## Noter og forbehold
 

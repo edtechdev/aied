@@ -5,7 +5,7 @@ type: resource
 summary: "Ingyenes, folyamatalapú alternatíva a MI-detektálás helyett: rögzíti, hogyan készült egy írás, és azt a tanulásról szóló beszélgetést szolgáló jelentéssé alakítja, nem ítéletté."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -25,7 +25,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 

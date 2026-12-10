@@ -1,8 +1,9 @@
 ---
 title: "Quais são as lacunas notáveis na literatura de pesquisa sobre IA na Educação?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+audience: [researchers, instructors]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

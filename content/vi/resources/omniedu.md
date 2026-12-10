@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:41:17-05:00"
-updated: "2026-11-29T11:41:17-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Các mô hình nền K–12 mở ở quy mô 4B, 9B và 27B, phát hành kèm hỗn hợp chỉ dẫn, quy trình dữ liệu, cấu hình tinh chỉnh và một bộ công cụ đánh giá."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
@@ -45,4 +48,4 @@ Giảng viên và nhà nghiên cứu muốn có một mốc so sánh K–12 tái
 
 ## Ghi chú và lưu ý
 
-Mã nguồn theo giấy phép Apache-2.0; trọng số và mọi tập dữ liệu, chuẩn đánh giá của bên thứ ba giữ giấy phép riêng, nên việc triển khai thương mại cần một lần rà soát riêng. Một lượt tải FP8 nhỏ hơn không bảo đảm bộ nhớ phục vụ thấp hơn — Transformers có thể giải nén trọng số FP8 theo khối khi nạp, đó là lý do kho mã trỏ tới vLLM cho định dạng đó, và phần tháp thị giác vẫn không bị lượng tử hóa. Các tác giả nêu rõ rằng điểm [[benchmark|chuẩn đánh giá]] không thiết lập được lợi ích học tập trên lớp và rằng đầu ra cần giảng viên rà soát trước khi dùng cho mục đích có hệ quả. Kết quả của chính họ không đồng đều: một mô hình độc quyền vẫn dẫn đầu tỷ lệ thắng của giàn giáo, và việc chẩn đoán trạng thái kiến thức chỉ đạt cao nhất khoảng 54%.
+Mã nguồn theo giấy phép Apache-2.0; trọng số và mọi tập dữ liệu, chuẩn đánh giá của bên thứ ba giữ giấy phép riêng, nên việc triển khai thương mại cần một lần rà soát riêng. Một lượt tải FP8 nhỏ hơn không bảo đảm bộ nhớ phục vụ thấp hơn — Transformers có thể giải nén trọng số FP8 theo khối khi nạp, đó là lý do kho mã trỏ tới vLLM cho định dạng đó, và phần tháp thị giác vẫn không bị lượng tử hóa. Các tác giả nêu rõ rằng điểm [[benchmark|chuẩn đánh giá]] không thiết lập được [[learning-gains|lợi ích học tập]] trên lớp và rằng đầu ra cần giảng viên rà soát trước khi dùng cho mục đích có hệ quả. Kết quả của chính họ không đồng đều: một mô hình độc quyền vẫn dẫn đầu tỷ lệ thắng của giàn giáo, và việc chẩn đoán trạng thái kiến thức chỉ đạt cao nhất khoảng 54%.

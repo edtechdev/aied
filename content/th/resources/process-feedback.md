@@ -1,12 +1,12 @@
 ---
 title: "Process Feedback"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ทางเลือกที่อิงกระบวนการและไม่มีค่าใช้จ่ายแทนการตรวจจับ AI: ระบบบันทึกว่าชิ้นงานเขียนถูกผลิตขึ้นอย่างไร แล้วเปลี่ยนข้อมูลนั้นเป็นรายงานเพื่อการสนทนาเกี่ยวกับการเรียนรู้ มิใช่คำตัดสิน"
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -26,7 +26,9 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 translation_of: "resources/process-feedback"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
+
 ---
+
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 

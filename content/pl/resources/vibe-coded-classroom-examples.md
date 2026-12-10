@@ -6,7 +6,7 @@ summary: "Galeria José Antonio Bowena z nieco ponad trzydziestoma klasowymi sym
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-**Przykłady zajęć z vibe codingu** to galeria José Antonio Bowena z nieco ponad trzydziestoma symulacjami, grami i wizualizacjami, które nauczyciele zbudowali przez promptowanie modelu AI — pogrupowana według dyscyplin, a każda z nich otwiera działające narzędzie, a nie zrzut ekranu. Znajduje się na stronie Teaching with AI towarzyszącej książce Bowena i C. Edwarda Watsona i jest najbardziej konkretną odpowiedzią, jaką ten korpus znalazł na pytanie, co [[vibe-coding|vibe coding]] daje w klasie.
+**Przykłady zajęć z vibe codingu** to galeria José Antonio Bowena z nieco ponad trzydziestoma [[simulation|symulacjami]], grami i [[visualization|wizualizacjami]], które nauczyciele zbudowali przez [[prompt-engineering|promptowanie]] modelu AI — pogrupowana według dyscyplin, a każda z nich otwiera działające narzędzie, a nie zrzut ekranu. Znajduje się na stronie Teaching with AI towarzyszącej książce Bowena i C. Edwarda Watsona i jest najbardziej konkretną odpowiedzią, jaką ten korpus znalazł na pytanie, co [[vibe-coding|vibe coding]] daje w klasie.
 
 ## Co można z tym zrobić
 
-Przejrzyj sześć grup: nauki przyrodnicze i inżynieria, zdrowie i medycyna, nauki społeczne i behawioralne, biznes, ekonomia i prawo, sztuka i humanistyka oraz AI i kompetencje informacyjne. Każdy wpis podaje autora i model, który go zbudował, a sedno tkwi w rozpiętości: od ćwiczenia o chiralności ibuprofenu i symulacji mitochondrialnego transportu elektronów po zmianę pielęgniarską, podczas której stan pacjenta się pogarsza, posiedzenie Rezerwy Federalnej z 1979 roku i pokój Amesa, którego geometrię oblicza się na żywo.
+Przejrzyj sześć grup: nauki przyrodnicze i inżynieria, zdrowie i medycyna, nauki społeczne i behawioralne, biznes, ekonomia i prawo, sztuka i humanistyka oraz AI i [[information-and-media-literacy|kompetencje informacyjne]]. Każdy wpis podaje autora i model, który go zbudował, a sedno tkwi w rozpiętości: od ćwiczenia o chiralności ibuprofenu i symulacji mitochondrialnego transportu elektronów po zmianę pielęgniarską, podczas której stan pacjenta się pogarsza, posiedzenie Rezerwy Federalnej z 1979 roku i pokój Amesa, którego geometrię oblicza się na żywo.
 
 Druga połowa to procedura budowania. Pierwszy prompt Bowena prosi o pięć pomysłów, każdy z celem uczenia się, czynnością, którą student powtarza, oraz tym, skąd narzędzie będzie wiedzieć, czy student zrobił to dobrze; drugi prompt buduje wybrany pomysł i wymaga tabeli „cel → ekran”, zweryfikowanej listy źródeł, jednej misji z ocenianymi poziomami, informacji zwrotnej wyjaśniającej każdą błędną odpowiedź, przycisku „pokaż mi”, oznaczeń tego, co jest prawdziwe, a co uproszczone, oraz pojedynczego pliku HTML, który można wdrożyć na GitHub Pages. Następnie przychodzi lista kontrolna przed udostępnieniem: zagraj, celowo odpowiedz źle, sprawdź każdą liczbę, przetestuj narzędzie na telefonie i na projektorze. Sekcja badawcza dokumentuje potem większe agentowe projekty bazodanowe.
 

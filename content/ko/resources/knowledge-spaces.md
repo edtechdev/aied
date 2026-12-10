@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## 이것으로 할 수 있는 것
 
-스킬은 네 단계로 정리됩니다. 영역 분석은 항목을 추출하고 학습 목표를 분해합니다. 구조 구축은 선수 관계를 만들고 가능한 상태, 프린지, 학습 경로를 열거합니다. 적용은 BLIM 또는 PoLIM을 사용한 적응형 평가, 개인화 자료 생성, 적시 강의 계획을 다룹니다. 유지보수는 교육과정이 바뀔 때 구조를 갱신합니다. 검증 스킬은 구조가 사용되기 전에 수학적·교육적 속성을 확인합니다. 이 프로젝트는 파이프라인을 Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis, Evidence-Centered Design에 두고 있으며, 60개가 넘는 참고문헌 목록을 갖추고 있습니다.
+스킬은 네 단계로 정리됩니다. 영역 분석은 항목을 추출하고 학습 목표를 분해합니다. 구조 구축은 선수 관계를 만들고 가능한 상태, 프린지, 학습 경로를 열거합니다. 적용은 BLIM 또는 PoLIM을 사용한 적응형 평가, 개인화 자료 생성, 적시 강의 계획을 다룹니다. 유지보수는 [[curriculum-design|교육과정]]이 바뀔 때 구조를 갱신합니다. 검증 스킬은 구조가 사용되기 전에 수학적·교육적 속성을 확인합니다. 이 프로젝트는 파이프라인을 Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis, Evidence-Centered Design에 두고 있으며, 60개가 넘는 참고문헌 목록을 갖추고 있습니다.
 
 ## 누구를 위한 것인가
 

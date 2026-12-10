@@ -2,6 +2,7 @@
 title: "Quali sono le migliori pratiche per sviluppare un tutor AI efficace?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 74
 type: faq
 foundations: [learner-identity]
@@ -11,7 +12,7 @@ assessment: [feedback]
 discipline: [math education, writing education]
 methods: [ai-ed-evaluation]
 ethics: [pedagogical-safety]
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: faqs/developing-ai-tutor
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mga bukas na foundation model para sa K–12 sa 4B, 9B at 27B, na inilabas kasama ang instruction mixture, ang data pipeline, ang fine-tuning configuration at isang evaluation toolkit."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -29,7 +30,9 @@ ai_assist:
 translation_of: "resources/omniedu"
 source_updated: "2026-11-29T02:30:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
@@ -45,4 +48,4 @@ Para sa mga instruktor at mananaliksik na nais ng maaasahang K–12 baseline na 
 
 ## Mga Tala at Paalala
 
-Apache-2.0 ang code; ang mga weight at bawat third-party na dataset at benchmark ay may sariling lisensiya, kaya nangangailangan ng sariling pagsusuri ang komersiyal na deployment. Hindi garantiya ng mas maliit na FP8 download ang mas mababang serving memory — maaaring i-decompress ng Transformers ang block-wise FP8 weights sa pag-load, kaya itinuturo ng repository ang vLLM para sa format na iyon, at nananatiling unquantized ang vision tower. Sinasabi ng mga may-akda na hindi pinatutunayan ng marka sa [[benchmark|benchmark]] ang pagkatuto sa silid-aralan at kailangan ng pagsusuri ng edukador ang mga output bago gamitin sa mahalagang desisyon. Hindi pantay ang sarili nilang resulta: nangunguna pa rin ang isang proprietary na modelo sa scaffold win rate, at umaabot lamang sa bandang 54% ang knowledge-state diagnosis.
+Apache-2.0 ang code; ang mga weight at bawat third-party na dataset at benchmark ay may sariling lisensiya, kaya nangangailangan ng sariling pagsusuri ang komersiyal na deployment. Hindi garantiya ng mas maliit na FP8 download ang mas mababang serving memory — maaaring i-decompress ng Transformers ang block-wise FP8 weights sa pag-load, kaya itinuturo ng repository ang vLLM para sa format na iyon, at nananatiling unquantized ang vision tower. Sinasabi ng mga may-akda na hindi pinatutunayan ng marka sa [[benchmark|benchmark]] ang [[learning-gains|pagkatuto sa silid-aralan]] at kailangan ng pagsusuri ng edukador ang mga output bago gamitin sa mahalagang desisyon. Hindi pantay ang sarili nilang resulta: nangunguna pa rin ang isang proprietary na modelo sa scaffold win rate, at umaabot lamang sa bandang 54% ang knowledge-state diagnosis.

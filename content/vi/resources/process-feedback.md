@@ -5,7 +5,7 @@ type: resource
 summary: "Lựa chọn miễn phí, dựa trên quá trình, thay cho việc phát hiện AI: ghi lại cách một bài viết được tạo ra và biến nó thành báo cáo cho một cuộc trò chuyện về việc học."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -25,7 +25,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 

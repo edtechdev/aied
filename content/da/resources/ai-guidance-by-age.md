@@ -1,7 +1,7 @@
 ---
 title: "AI-vejledning efter alder"
 created: "2026-11-12T14:10:00-05:00"
-updated: "2026-11-16T19:19:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En interaktiv guide fra Harvards Compass Collaborative, der parrer ni aldersbånd fra 0–2 til 26–40 med ti udviklingsdomæner og ved hvert kryds spørger, hvad der er under udvikling, hvilken AI-forskning der findes, og hvordan AI kan hjælpe eller hæmme — udtrykkeligt som hypoteser frem for fund."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Det meste AI-vejledning til uddannelse er skrevet til én alder eller én rolle 
 
 ## Hvad du kan gøre med det
 
-Vælg en rolle — omsorgsperson, K–12- eller videregående underviser, administrator, underviser i arbejdsmarkedsuddannelse, studerende, forsker eller politiker — derefter et udviklingsdomæne og et aldersbånd, og guiden returnerer én post. Domænerne går fra kognitive fundamenter, viden og forståelse samt ræsonnement og metakognition over sprog og læsefærdighed, regnefærdighed, kreativitet, handlekraft og motivation, følelser, social forståelse og interaktion til relationer. Båndene går fra 0–2 til 26–40.
+Vælg en rolle — omsorgsperson, [[k-12|K–12]]- eller videregående underviser, [[administrator|administrator]], underviser i arbejdsmarkedsuddannelse, studerende, forsker eller politiker — derefter et udviklingsdomæne og et aldersbånd, og guiden returnerer én post. Domænerne går fra kognitive fundamenter, viden og forståelse samt ræsonnement og [[metacognition|metakognition]] over sprog og læsefærdighed, regnefærdighed, [[creativity|kreativitet]], handlekraft og motivation, følelser, social forståelse og interaktion til relationer. Båndene går fra 0–2 til 26–40.
 
-Hver post har samme form: et hurtigt overblik, et nummereret sæt anbefalinger, de udviklingsprocesser og milepæle, som forskningen allerede har fastlagt for den alder, derefter de to spekulative afsnit — hvordan AI kan hæmme, og hvordan AI kan hjælpe — efterfulgt af videre læsning. Et gennemarbejdet eksempel på 15–17 år for ræsonnement og metakognition anbefaler at bede den unge om et første forsøg og et angivet selvtillidsniveau, før AI tillades, og derefter lade dem bruge AI-feedback på deres eget udkast til at finde manglende evidens eller svage begrundelser. Poster kan downloades som PDF.
+Hver post har samme form: et hurtigt overblik, et nummereret sæt anbefalinger, de udviklingsprocesser og milepæle, som forskningen allerede har fastlagt for den alder, derefter de to spekulative afsnit — hvordan AI kan hæmme, og hvordan AI kan hjælpe — efterfulgt af videre læsning. Et gennemarbejdet eksempel på 15–17 år for ræsonnement og metakognition anbefaler at bede den unge om et første forsøg og et angivet selvtillidsniveau, før AI tillades, og derefter lade dem bruge [[ai-feedback-quality|AI-feedback]] på deres eget udkast til at finde manglende evidens eller svage begrundelser. Poster kan downloades som PDF.
 
 ## Hvem den er for
 
@@ -48,7 +48,7 @@ Undervisere i [[early-childhood-elementary-ai-education|tidlig barndom]] og K–
 
 ## Noter og forbehold
 
-Vejledningen er ærlig om sin egen status. Dens forfattere kalder posterne hypoteser bygget ved abduktivt ræsonnement ud fra etableret udviklingspsykologi plus tidlig, ofte lille, AI-forskning — ikke afgørende vejledning, fordi systematisk evidens om, hvordan AI former et sind under udvikling, kan tage et årti. Værktøjet modellerer omhyggelig overvejelse i stedet for at rapportere effekter.
+Vejledningen er ærlig om sin egen status. Dens forfattere kalder posterne hypoteser bygget ved abduktivt ræsonnement ud fra etableret [[developmental-psychology|udviklingspsykologi]] plus tidlig, ofte lille, AI-forskning — ikke afgørende vejledning, fordi systematisk evidens om, hvordan AI former et sind under udvikling, kan tage et årti. Værktøjet modellerer omhyggelig overvejelse i stedet for at rapportere effekter.
 
 To yderligere grænser betyder noget for undervisning. Anbefalingerne er designprompts, ikke testede interventioner; intet på sitet rapporterer et resultat. Og aldersbåndsstrukturen påtvinger et groft gitter på en udvikling, der varierer inden for båndene, på tværs af kulturer og kontekster, hvilket guiden selv anerkender.
 

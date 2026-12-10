@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "*Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Τι μπορείτε να κάνετε με αυτό
 
-Το ισχυρότερο στοιχείο για τον σχεδιασμό μαθήματος είναι το **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), ένας σύμβουλος ΤΝ που ελέγχει ένα μάθημα σε περίπου 45 λεπτά. Ταξινομεί κάθε βαθμολογούμενο στοιχείο σε *Bedrock*, εργασία που οι φοιτητές πρέπει να αναλάβουν χωρίς βοήθεια, και *Signature*, εργασία όπου η ΤΝ λειτουργεί ως συνεργάτιδα, και στη συνέχεια αξιολογεί το καθένα ως προς τον κίνδυνο υποκατάστασης από ΤΝ. Δοκιμάζει μεγάλα έργα απέναντι σε μια τεμπέλικη ΤΝ και σε έναν επιτήδειο φοιτητή και καταλήγει σε μια Strategic Audit Report με έτοιμες προς επικόλληση διατυπώσεις για το καθεστώς χρήσης ΤΝ σε κάθε εργασία. Η σελίδα δηλώνει ότι ένας άνθρωπος εγκρίνει κάθε βαθμό, ότι δεν χρησιμοποιείται ανιχνευτής ΤΝ και ότι λειτουργεί εντός των κανόνων δεδομένων του IU.
+Το ισχυρότερο στοιχείο για τον [[learning-design|σχεδιασμό μαθήματος]] είναι το **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), ένας σύμβουλος ΤΝ που ελέγχει ένα μάθημα σε περίπου 45 λεπτά. Ταξινομεί κάθε βαθμολογούμενο στοιχείο σε *Bedrock*, εργασία που οι φοιτητές πρέπει να αναλάβουν χωρίς βοήθεια, και *Signature*, εργασία όπου η ΤΝ λειτουργεί ως συνεργάτιδα, και στη συνέχεια αξιολογεί το καθένα ως προς τον κίνδυνο υποκατάστασης από ΤΝ. Δοκιμάζει μεγάλα έργα απέναντι σε μια τεμπέλικη ΤΝ και σε έναν επιτήδειο φοιτητή και καταλήγει σε μια Strategic Audit Report με έτοιμες προς επικόλληση διατυπώσεις για το καθεστώς χρήσης ΤΝ σε κάθε εργασία. Η σελίδα δηλώνει ότι ένας άνθρωπος εγκρίνει κάθε βαθμό, ότι δεν χρησιμοποιείται ανιχνευτής ΤΝ και ότι λειτουργεί εντός των κανόνων δεδομένων του IU.
 
 Το **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) είναι το αντίστοιχο για φοιτητές: ένας δομημένος έλεγχος μιας απάντησης ΤΝ, όπου ο εκπαιδευόμενος διατυπώνει πρώτα τη δική του απάντηση, χτίζει μια σκόπιμη [[prompt-engineering|προτροπή]], σημειώνει τι σωστό και τι λάθος έχει η έξοδος, τη βαθμολογεί και την αναθεωρεί. Εξάγει ένα «AI Use Note» που καταγράφει τι δέχτηκε και τι απέρριψε ο εκπαιδευόμενος, κάτι που το καθιστά [[process-oriented-assessment|αρχείο διαδικασίας]] και όχι βαθμολογία, και ταυτόχρονα συγκεκριμένη διαδρομή προς την [[ai-literacy|επάρκεια σε ΤΝ]].
 

@@ -6,7 +6,7 @@ summary: "Інструмент для класу, що дає студентам
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]
@@ -29,7 +29,10 @@ translation_of: resources/snorkl
 source_updated: "2026-10-07T09:15:00-04:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
+
 ---
+
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 

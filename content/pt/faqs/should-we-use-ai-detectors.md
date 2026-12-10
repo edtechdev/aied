@@ -1,10 +1,11 @@
 ---
 title: "Devemos usar detectores de IA?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 connected_podcasts: [design-dont-detect]
+audience: [instructors, administrators, assessment professionals]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
@@ -32,7 +33,9 @@ ai_assist:
     role: translation
     date: "2026-11-03"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

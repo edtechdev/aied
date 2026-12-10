@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Wharton의 Generative AI Labs가 만든 오픈 소스 저작 시스템으로, 교육자와의 구조화된 인터뷰를 자체 멘토·연습·피드백 에이전트를 갖춘 실행 가능한 적응형 학습 시뮬레이션으로 바꿉니다."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
@@ -35,7 +37,7 @@ Primer는 수업을 프로그래밍하는 대신 AI에게 설명함으로써 교
 
 ## 이것으로 할 수 있는 것
 
-인터뷰는 한 번에 한 질문씩 진행됩니다. 수업, 학생의 수준과 사전 지식, 흔한 오개념, 교수자의 접근 방식, 그리고 성공을 어떻게 평가할지입니다. 교육자는 말하거나 입력할 수 있고, 강의계획서, 수업 계획서, [[rubrics|루브릭]]을 업로드할 수 있습니다. 돌아오는 것은 목표, 시나리오 흐름, 등장인물, 이해관계, 적응 논리를 다루는 설계 문서이며, 교육자는 수업 계획서를 다루듯 그것을 수정하고 승인합니다. 그다음 다섯 에이전트가 구축합니다. Intake, Design, Casting Director, Image Generation, Experience Builder이며, Experience Builder가 학생 한 명 또는 학급 전체를 위해 결과물을 조립합니다.
+인터뷰는 한 번에 한 질문씩 진행됩니다. 수업, 학생의 수준과 [[prior-knowledge|사전 지식]], 흔한 [[misconceptions|오개념]], 교수자의 접근 방식, 그리고 성공을 어떻게 평가할지입니다. 교육자는 말하거나 입력할 수 있고, 강의계획서, 수업 계획서, [[rubrics|루브릭]]을 업로드할 수 있습니다. 돌아오는 것은 목표, 시나리오 흐름, 등장인물, 이해관계, 적응 논리를 다루는 설계 문서이며, 교육자는 수업 계획서를 다루듯 그것을 수정하고 승인합니다. 그다음 다섯 에이전트가 구축합니다. Intake, Design, Casting Director, Image Generation, Experience Builder이며, Experience Builder가 학생 한 명 또는 학급 전체를 위해 결과물을 조립합니다.
 
 실행 시에는 세 에이전트가 학생을 마주합니다. 멘토는 사전 지식을 활성화하고 오개념을 드러냅니다. 연습 에이전트는 롤플레이 상대역이나 가르치기(teachback) 학생 역할을 맡는데, 학생이 개념을 설명하고 질문을 받으면 설명을 수정합니다. 피드백 에이전트는 대화 기록을 바탕으로 구체적인 장면과 학습이 시나리오 밖으로 어떻게 이어지는지를 논합니다. 각 에이전트에는 시뮬레이션 세계 속 캐릭터와 목표를 추적하고 증거를 모으는 교수 설계 층이 있으며, 교육자는 개별 보고서와 집계 보고서를 받습니다.
 

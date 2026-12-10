@@ -1,7 +1,7 @@
 ---
 title: "Teacher Hive"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/teacher-hive"
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -43,4 +43,4 @@ Guru K–12 yang telah menggunakan [[generative-ai|AI generatif]] untuk membina 
 
 Member dan Builder adalah percuma (Builder: 50 aplikasi, 50 MB); Pro ialah \$10 sebulan atau \$60 setahun untuk 500 aplikasi. Akses adalah freemium.
 
-Privasi ialah dakwaan yang lebih kukuh, tetapi ia mengalihkan tanggungjawab kepada guru. Teacher Hive tidak mencipta akaun pelajar, tidak meminta maklumat peribadi pelajar, dan tidak menjalankan skrip analitik atau pengiklanan di dalam aplikasi yang diterbitkan. Kerana aplikasi bersifat awam melalui pautan, terma menjadikan guru bertanggungjawab memastikan aplikasi mereka tidak mengumpul nama, e-mel, ID pelajar atau lokasi. Liputan kebolehcapaian (WCAG 2.2 AA) terpakai kepada halaman Teacher Hive sendiri, bukan aplikasi buatan guru, yang tidak diuji. Tiada lesen sumber terbuka dinyatakan, dan masa operasi serta penyimpanan data tidak dijamin.
+Privasi ialah dakwaan yang lebih kukuh, tetapi ia mengalihkan tanggungjawab kepada guru. Teacher Hive tidak mencipta akaun pelajar, tidak meminta maklumat peribadi pelajar, dan tidak menjalankan skrip [[learning-analytics|analitik]] atau pengiklanan di dalam aplikasi yang diterbitkan. Kerana aplikasi bersifat awam melalui pautan, terma menjadikan guru bertanggungjawab memastikan aplikasi mereka tidak mengumpul nama, e-mel, ID pelajar atau lokasi. Liputan kebolehcapaian (WCAG 2.2 AA) terpakai kepada halaman Teacher Hive sendiri, bukan aplikasi buatan guru, yang tidak diuji. Tiada lesen [[open-source|sumber terbuka]] dinyatakan, dan masa operasi serta penyimpanan data tidak dijamin.

@@ -1,7 +1,7 @@
 ---
 title: "LiaScript"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang bukas na diyalektong Markdown na gumagawa sa isang plain text file tungong interaktibong kurso sa browser, may pagsusulit at tumatakbong code, kasama ang isang multi-agent na katulong sa pagbuo ng mga kurso gamit ito."
 url: https://liascript.github.io/
@@ -18,6 +18,7 @@ audience: [instructors, learners, software developers]
 level: [higher ed, k 12]
 confidence: high
 connected_resources: [lesson-md]
+connected_videos: [liascript-hello]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 translation_of: "resources/liascript"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

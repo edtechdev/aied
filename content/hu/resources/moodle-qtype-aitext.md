@@ -1,7 +1,7 @@
 ---
 title: "Moodle AI Text kérdéstípus"
 created: "2026-11-12T19:40:00-05:00"
-updated: "2026-11-16T19:24:12-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Nyílt forráskódú Moodle-kérdéstípus (GPL v3), amely nagy nyelvi modellel osztályozza a szabad szöveges válaszokat egy kérdésenkénti prompt és opcionális értékelési séma alapján, OpenAI, Azure vagy saját hosztolású Ollama-modellt használva, és az MI visszajelzését emberi értékelőnek mutatja."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Olyan Moodle-adminisztrátoroknak és fejlesztőknek, akik már üzemeltetik az 
 
 ## Megjegyzések és fenntartások
 
-Nyílt forráskód GPL v3 vagy újabb alatt, de az ingyenes nem jelenti azt, hogy futtatni ingyenes: valaki fizet a modell API-jáért, és az értékelés minősége a modellválasztástól és a prompttervezéstől függ. A szabad szöveges válaszok elhagyják a Moodle-kiszolgálót, ha távoli szolgáltatót használnak, ezért az intézmény adatmegállapodása szabályozza, mi küldhető; a saját hosztolású Ollama-útvonal azoknak az oldalaknak létezik, amelyek nem küldhetik ki a diákok munkáját. A repository nem említ publikált pontossági vagy egyezési vizsgálatot, ezért a bővítményt nem szabad azon feltevés alapján bevezetni, hogy az LLM-értékelés egyenértékű az emberi értékeléssel – a [[assessment-validity|érvényességet]] helyben, emberi pontszámokhoz kell megállapítani, mielőtt bármely jegy súlyt kap. A kísérő viselkedések kemény függőség: csak a kérdéstípus telepítése értékelhetetlen kérdéseket hagy.
+[[open-source|Nyílt forráskód]] GPL v3 vagy újabb alatt, de az ingyenes nem jelenti azt, hogy futtatni ingyenes: valaki fizet a modell API-jáért, és az értékelés minősége a modellválasztástól és a [[prompt-engineering|prompttervezéstől]] függ. A szabad szöveges válaszok elhagyják a Moodle-kiszolgálót, ha távoli szolgáltatót használnak, ezért az intézmény adatmegállapodása szabályozza, mi küldhető; a saját hosztolású Ollama-útvonal azoknak az oldalaknak létezik, amelyek nem küldhetik ki a diákok munkáját. A repository nem említ publikált pontossági vagy egyezési vizsgálatot, ezért a bővítményt nem szabad azon feltevés alapján bevezetni, hogy az [[llm|LLM]]-értékelés egyenértékű az emberi értékeléssel – a [[assessment-validity|érvényességet]] helyben, emberi pontszámokhoz kell megállapítani, mielőtt bármely jegy súlyt kap. A kísérő viselkedések kemény függőség: csak a kérdéstípus telepítése értékelhetetlen kérdéseket hagy.

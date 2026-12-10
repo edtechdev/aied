@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
@@ -31,7 +31,7 @@ ai_assist:
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-**ES-LLMs Research Toolkit** to oficjalne repozytorium odtwarzalności architektury [[intelligent-tutoring|tutoringu]] opisanej w [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], która oddziela decyzje pedagogiczne od sformułowania odpowiedzi. Kod jest objęty licencją MIT i zorganizowany jako zestaw narzędzi badawczych, a nie gotowy do wdrożenia korepetytor: zawiera oparty na regułach orkiestrator i wyspecjalizowanych agentów, test bezpieczeństwa pedagogicznego z 24 scenariuszami, symulator Monte Carlo z czterema archetypami syntetycznych studentów, sędziego wielomodelowego z siedmiowymiarową rubryką oraz materiały do oceny przez ludzi wykorzystane w artykule.
+**ES-LLMs Research Toolkit** to oficjalne repozytorium odtwarzalności architektury [[intelligent-tutoring|tutoringu]] opisanej w [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], która oddziela [[pedagogy|decyzje pedagogiczne]] od sformułowania odpowiedzi. Kod jest objęty licencją MIT i zorganizowany jako zestaw narzędzi badawczych, a nie gotowy do wdrożenia korepetytor: zawiera oparty na regułach orkiestrator i wyspecjalizowanych agentów, [[pedagogical-safety|test bezpieczeństwa pedagogicznego]] z 24 scenariuszami, [[simulation|symulator Monte Carlo]] z czterema archetypami syntetycznych studentów, sędziego wielomodelowego z siedmiowymiarową rubryką oraz materiały do oceny przez ludzi wykorzystane w artykule.
 
 ## Co można z nim zrobić
 
@@ -39,7 +39,7 @@ Folder `benchmark` zawiera zestaw 24 scenariuszy bezpieczeństwa, w tym przypadk
 
 ## Dla kogo
 
-Badacze, którzy chcą odtworzyć lub zakwestionować porównania z artykułu, oraz deweloperzy budujący korepetytora na [[llm|LLM]], mocno opartego na ograniczeniach, którzy chcą zobaczyć działający przykład deterministycznego orkiestratora z jednym krokiem renderowania. Projektanci nauczania mogą przeczytać reguły i rubryki, by zobaczyć, jak wygląda audytowalna [[agentic-ai|wieloagentowa]] polityka tutoringu, ale repozytorium nie jest aplikacją gotową do prowadzenia kursu.
+Badacze, którzy chcą odtworzyć lub zakwestionować porównania z artykułu, oraz deweloperzy budujący korepetytora na [[llm|LLM]], mocno opartego na ograniczeniach, którzy chcą zobaczyć działający przykład deterministycznego orkiestratora z jednym krokiem renderowania. Projektanci nauczania mogą przeczytać reguły i [[rubrics|rubryki]], by zobaczyć, jak wygląda audytowalna [[agentic-ai|wieloagentowa]] polityka tutoringu, ale repozytorium nie jest aplikacją gotową do prowadzenia kursu.
 
 ## Uwagi i zastrzeżenia
 

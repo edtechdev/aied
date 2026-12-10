@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:19:07-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "منصة استضافة مجانية الاستخدام من Tony Vincent ينشر فيها المعلّمون تطبيقات صفّية مولّدة بالذكاء الاصطناعي، ويشاركونها برابط أو رمز QR، ويتصفّحون مئات التطبيقات التي بناها معلّمون آخرون."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
@@ -47,4 +49,4 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 Member وBuilder مجانيان (Builder: 50 تطبيقًا، 50 ميغابايت)؛ وPro بـ\$10 شهريًا أو \$60 سنويًا لـ500 تطبيق. والنفاذ بنموذج freemium.
 
-والخصوصية ادعاء أقوى، لكنها تنقل المسؤولية إلى المعلّمين. فلا تنشئ Teacher Hive حسابات طلاب، ولا تطلب من الطلاب معلومات شخصية، ولا تشغّل تحليلات أو نصوص إعلانية داخل التطبيقات المنشورة. ولأن التطبيقات عامة بالرابط، تجعل الشروط المعلّمين مسؤولين عن ضمان ألا تجمع تطبيقاتهم أسماء أو بريدًا إلكترونيًا أو معرّفات طلاب أو موقعًا. وتغطية إمكانية الوصول (WCAG 2.2 AA) تنطبق على صفحات Teacher Hive نفسها، لا على تطبيقات المعلّمين غير المختبَرة. ولا يُذكر ترخيص مفتوح المصدر، ولا يُضمن وقت التشغيل أو الاحتفاظ بالبيانات.
+والخصوصية ادعاء أقوى، لكنها تنقل المسؤولية إلى المعلّمين. فلا تنشئ Teacher Hive حسابات طلاب، ولا تطلب من الطلاب معلومات شخصية، ولا تشغّل [[learning-analytics|تحليلات]] أو نصوص إعلانية داخل التطبيقات المنشورة. ولأن التطبيقات عامة بالرابط، تجعل الشروط المعلّمين مسؤولين عن ضمان ألا تجمع تطبيقاتهم أسماء أو بريدًا إلكترونيًا أو معرّفات طلاب أو موقعًا. وتغطية إمكانية الوصول (WCAG 2.2 AA) تنطبق على صفحات Teacher Hive نفسها، لا على تطبيقات المعلّمين غير المختبَرة. ولا يُذكر ترخيص [[open-source|مفتوح المصدر]]، ولا يُضمن وقت التشغيل أو الاحتفاظ بالبيانات.

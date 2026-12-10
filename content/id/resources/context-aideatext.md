@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T11:36:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Tutor peramban gratis yang membaca foto buku catatan, PDF, atau teks, lalu menuntun siswa melaluinya secara Sokratik dalam bahasa Inggris atau Spanyol sambil menggambar grafik hidup dari gagasan yang mereka hubungkan saat berbicara."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
@@ -39,11 +41,11 @@ conText adalah demonstrasi kecil yang paling bersih dari arah yang banyak dibica
 
 Lingkarnya sengaja pendek. Materi masuk (hingga 10 MB, delapan halaman PDF, atau 15.000 karakter teks), tutor membacakannya kembali, dan percakapan berlangsung dengan suara — situs menyatakan tutor tidak menilai dan tidak menulis untuk siswa. Grafik adalah artefak yang membuat sesi itu bernilai setelahnya: ia menunjukkan gagasan mana yang benar-benar dihubungkan siswa dan mana yang tetap lepas, yang jauh lebih spesifik untuk ditinjau daripada transkrip obrolan. Sesi dapat diekspor sebagai berkas XML grafik dan diunggah kembali di hari lain untuk dilanjutkan, dan tombol hapus menghapusnya segera; jika tidak, server membuangnya setelah satu jam.
 
-Kombinasi itu — tutor yang menahan jawaban, ditambah catatan visual penalaran — sepenuhnya berada dalam apa yang coba dicapai [[scaffolding|perancah]] dan refleksi [[metacognition|metakognitif]], dan ia memberi guru sesuatu yang konkret untuk ditanyakan alih-alih esai jadi atau angka yang benar. Bingkai situs itu sendiri adalah bahwa hasil yang benar tidak lagi membuktikan pemahaman setelah AI generatif dapat menghasilkannya, jadi prosesnya harus terlihat.
+Kombinasi itu — tutor yang menahan jawaban, ditambah catatan visual penalaran — sepenuhnya berada dalam apa yang coba dicapai [[scaffolding|perancah]] dan refleksi [[metacognition|metakognitif]], dan ia memberi [[teacher-role|guru]] sesuatu yang konkret untuk ditanyakan alih-alih esai jadi atau angka yang benar. Bingkai situs itu sendiri adalah bahwa hasil yang benar tidak lagi membuktikan pemahaman setelah [[generative-ai|AI generatif]] dapat menghasilkannya, jadi prosesnya harus terlihat.
 
 ## Untuk siapa
 
-Mahasiswa yang mengerjakan bacaan atau set soal dan ingin ditanya alih-alih dijawabkan, guru yang menginginkan pemeriksaan berisiko rendah apakah seorang siswa dapat menghubungkan gagasan, dan pengembang fakultas yang mencari contoh konkret bukti proses. Guru memiliki panduan selaras kurikulum dalam bahasa Inggris, Spanyol, Portugis, dan Prancis; alatnya sendiri berjalan dalam bahasa Inggris dan Spanyol, dan video panduannya dalam bahasa Spanyol.
+Mahasiswa yang mengerjakan bacaan atau set soal dan ingin ditanya alih-alih dijawabkan, guru yang menginginkan pemeriksaan berisiko rendah apakah seorang siswa dapat menghubungkan gagasan, dan pengembang fakultas yang mencari contoh konkret bukti proses. Guru memiliki panduan selaras [[curriculum-design|kurikulum]] dalam bahasa Inggris, Spanyol, Portugis, dan Prancis; alatnya sendiri berjalan dalam bahasa Inggris dan Spanyol, dan video panduannya dalam bahasa Spanyol.
 
 ## Catatan dan peringatan
 

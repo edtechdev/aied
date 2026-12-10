@@ -1,9 +1,10 @@
 ---
 title: "AI を使うことは実際に学生の学習を助けるのか？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+audience: [instructors]
 weight: 90
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [active-learning]
@@ -27,7 +28,9 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

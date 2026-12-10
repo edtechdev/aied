@@ -1,7 +1,7 @@
 ---
 title: "Valutazione scritta voice-first"
 created: "2026-11-12T13:39:44-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Un modello di valutazione in due fasi e una guida all'implementazione: una rilevazione osservata e non valutata del ragionamento di uno studente su un prompt inedito, seguita da una consegna scritta valutata e svolta a casa con strumenti di IA senza restrizioni, collegata alla prima fase da un giudizio probatorio, con una discussione orale condizionale nei casi in cui quel legame non è chiaro."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Il paper alla base è un preprint su OSF, collegato dalla stessa pagina, ed è i
 
 ## A chi si rivolge
 
-Coordinatrici e coordinatori di programma e di modulo nell'istruzione superiore che vogliono ancora che la scrittura estesa conti, ma non si fidano più di un saggio finale come prova del ragionamento: giurisprudenza, scienze della salute, discipline umanistiche e ogni ambito in cui il compito è divergente anziché a risposta unica. Chi progetta valutazioni in cerca di un'alternativa al [[ai-detection|rilevamento]] troverà l'argomentazione esposta in modo esplicito. Non è adatto dove l'esito di apprendimento è la padronanza dell'inglese scritto, la performance retorica o il controllo del genere testuale, perché questi vanno valutati in modo diretto e sicuro.
+Coordinatrici e coordinatori di programma e di modulo nell'[[higher-ed|istruzione superiore]] che vogliono ancora che la scrittura estesa conti, ma non si fidano più di un saggio finale come prova del ragionamento: giurisprudenza, scienze della salute, discipline umanistiche e ogni ambito in cui il compito è divergente anziché a risposta unica. Chi progetta valutazioni in cerca di un'alternativa al [[ai-detection|rilevamento]] troverà l'argomentazione esposta in modo esplicito. Non è adatto dove l'esito di apprendimento è la padronanza dell'inglese scritto, la performance retorica o il controllo del genere testuale, perché questi vanno valutati in modo diretto e sicuro.
 
 ## Note e avvertenze
 

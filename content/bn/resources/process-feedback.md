@@ -5,7 +5,7 @@ type: resource
 summary: "এআই শনাক্তকরণের একটি বিনামূল্যে, প্রক্রিয়া-ভিত্তিক বিকল্প: এটি নথিভুক্ত করে একটি লেখা কীভাবে তৈরি হলো এবং তা রূপান্তর করে শেখা নিয়ে আলোচনার প্রতিবেদনে, রায়ে নয়।"
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -25,7 +25,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 

@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/learning-commons"
 source_updated: "2026-11-05T02:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Nilaikan output yang dijana sebelum pelajar melihatnya.** **Penilai** mengukur atribut [[llm|output LLM]] — kerumitan teks, [[feedback|maklum balas]], penjajaran dengan standard dan kemahiran tahan lama — dan diedarkan sebagai SDK Python dan TypeScript di npm dan PyPI. Dalam amalan ia berfungsi sebagai semakan regresi apabila prompt atau model berubah, sebagai perbandingan merentas model calon, atau sebagai penapis pada item dan penerangan yang dijana.
 
-**Bungkus aliran kerja guru.** **Kemahiran Agen** mengumpulkan arahan, rujukan dan pagar keselamatan dalam format terbuka yang tidak terikat pada satu model: semakan kefahaman, pembezaan pelajaran berlapis, rancangan pelajaran yang sejajar dengan standard, dan persediaan pelajaran. Ia boleh dimasukkan ke dalam rangka kerja agen atau dibaca sebagai templat kerja tentang berapa banyak struktur yang diperlukan oleh aliran kerja bilik darjah yang boleh diharap.
+**Bungkus aliran kerja guru.** **Kemahiran Agen** mengumpulkan arahan, rujukan dan [[guardrails|pagar keselamatan]] dalam format terbuka yang tidak terikat pada satu model: semakan kefahaman, pembezaan pelajaran berlapis, rancangan pelajaran yang sejajar dengan standard, dan persediaan pelajaran. Ia boleh dimasukkan ke dalam rangka kerja agen atau dibaca sebagai templat kerja tentang berapa banyak struktur yang diperlukan oleh aliran kerja bilik darjah yang boleh diharap.
 
 **Pindahkan kurikulum ke dalam sistem pengurusan pembelajaran.** Curriculum Sync ialah langkah platform yang menukar peta standard menjadi sesuatu yang benar-benar boleh digunakan oleh sesuatu kursus dalam LMS.
 

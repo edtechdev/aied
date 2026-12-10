@@ -30,15 +30,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-**Canvas MCP** to otwarty serwer Model Context Protocol autorstwa Vishala Sachdeva, który łączy klienta AI z instancją Canvas LMS: agent może wypisać nadchodzące zadania studenta, odczytać zadania i zgłoszenia kursu, wysłać wiadomość do klasy albo przeprowadzić audyt kursu pod kątem dostępności — wszystko przez narzędzia, które serwer wystawia, a nie przez doraźne zeskrobywanie ekranu.
+**Canvas MCP** to [[open-source|otwarty serwer]] Model Context Protocol autorstwa Vishala Sachdeva, który łączy klienta AI z instancją Canvas LMS: agent może wypisać nadchodzące zadania studenta, odczytać zadania i zgłoszenia kursu, wysłać wiadomość do klasy albo przeprowadzić audyt kursu pod kątem dostępności — wszystko przez narzędzia, które serwer wystawia, a nie przez doraźne zeskrobywanie ekranu.
 
 ## Co można z tym zrobić
 
-Serwer dostarcza trzy rodziny narzędzi. Narzędzia studenckie odpowiadają na „co jest zadane w tym tygodniu”, „czy oddałem wszystko”, „ile prób quizu mi zostało”, korzystając z własnych punktów końcowych `self` Canvasa. Narzędzia edukatorskie wypisują i tworzą zadania, czytają zgłoszenia, oceniają zbiorczo, wysyłają rozmowy i pobierają analitykę zadań. Narzędzia projektanta nauczania obejmują kontrole jakości kursu i skany dostępności WCAG. Łącznie dostępnych jest do 128 narzędzi, choć domyślny profil rejestruje ich mniej, a narzędzia za flagami funkcji podnoszą tę liczbę. Poza narzędziami osiem umiejętności agentowych pakuje wieloetapowe przepisy — tygodniowy plan, poranny przegląd kondycji kursu, drzewo decyzyjne zbiorczego oceniania, potok recenzji rówieśniczej, audyt kursu przed semestrem — instalowalne w ponad 40 agentach przez `skills.sh`.
+Serwer dostarcza trzy rodziny narzędzi. Narzędzia studenckie odpowiadają na „co jest zadane w tym tygodniu”, „czy oddałem wszystko”, „ile prób quizu mi zostało”, korzystając z własnych punktów końcowych `self` Canvasa. Narzędzia edukatorskie wypisują i tworzą zadania, czytają zgłoszenia, oceniają zbiorczo, wysyłają rozmowy i pobierają [[learning-analytics|analitykę zadań]]. Narzędzia projektanta nauczania obejmują kontrole jakości kursu i skany dostępności WCAG. Łącznie dostępnych jest do 128 narzędzi, choć domyślny profil rejestruje ich mniej, a narzędzia za flagami funkcji podnoszą tę liczbę. Poza narzędziami osiem umiejętności agentowych pakuje wieloetapowe przepisy — tygodniowy plan, poranny przegląd kondycji kursu, drzewo decyzyjne zbiorczego oceniania, potok recenzji rówieśniczej, audyt kursu przed semestrem — instalowalne w ponad 40 agentach przez `skills.sh`.
 
 ## Dla kogo jest przeznaczone
 
-Prowadzący, którzy chcą, by agent obsłużył rutynowe czytanie i wysyłanie wiadomości wokół kursu, oraz [[institutional-ai-infrastructure|zespoły instytucjonalne]] oceniające, do czego agent podłączony do LMS naprawdę dociera. Projektanci nauczania dostają tu najbliższą rzecz do automatycznego przeglądu kursu. Projekt jest wypracowanym przykładem [[agentic-ai|narzędzi agentowych]] na poziomie LMS jednej instytucji, a nie ogólnego chatbota.
+Prowadzący, którzy chcą, by agent obsłużył rutynowe czytanie i wysyłanie wiadomości wokół kursu, oraz [[institutional-ai-infrastructure|zespoły instytucjonalne]] oceniające, do czego agent podłączony do LMS naprawdę dociera. Projektanci nauczania dostają tu najbliższą rzecz do automatycznego przeglądu kursu. Projekt jest wypracowanym przykładem [[agentic-ai|narzędzi agentowych]] na poziomie LMS jednej instytucji, a nie ogólnego [[conversational-ai|chatbota]].
 
 ## Uwagi i zastrzeżenia
 

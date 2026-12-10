@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Avoin tekoälyinfrastruktuuri koulutustuotteille: tietograafi standardeista ja opetussuunnitelmista, arvioijat LLM-tuotoksen pisteyttämiseen, malliriippumattomat agenttitaidot opettajan työnkulkuihin sekä Curriculum Sync opetussuunnitelmien lataamiseen oppimisen hallintajärjestelmään."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Pisteytä tuotettu tuotos ennen kuin opiskelijat näkevät sen.** **Evaluators** mittaa [[llm|LLM-tuotoksen]] ominaisuuksia – tekstin monimutkaisuus, [[feedback|palaute]], standardien mukaisuus ja kestävät taidot – ja toimitetaan Python- ja TypeScript-SDK:ina npm:ssä ja PyPI:ssä. Käytännössä ne toimivat regressiotarkistuksena, kun kehote tai malli muuttuu, vertailuna ehdokasmallien välillä tai suodattimena tuotetuissa kohteissa ja selityksissä.
 
-**Paketoi opettajan työnkulku.** **Agent Skills** kokoaa ohjeet, viitteet ja suojakaiteet avoimeen, malliriippumattomaan muotoon: ymmärryksen tarkistus, tasoitettu oppituntien eriyttäminen, standardien mukainen oppituntisuunnitelma ja oppitunnin valmistelu. Ne voi pudottaa agenttikehykseen tai lukea valmiina malleina siitä, kuinka paljon rakennetta luotettava luokkahuoneen työnkulku tarvitsee.
+**Paketoi opettajan työnkulku.** **Agent Skills** kokoaa ohjeet, viitteet ja [[guardrails|suojakaiteet]] avoimeen, malliriippumattomaan muotoon: ymmärryksen tarkistus, tasoitettu oppituntien eriyttäminen, standardien mukainen oppituntisuunnitelma ja oppitunnin valmistelu. Ne voi pudottaa agenttikehykseen tai lukea valmiina malleina siitä, kuinka paljon rakennetta luotettava luokkahuoneen työnkulku tarvitsee.
 
 **Siirrä opetussuunnitelma oppimisen hallintajärjestelmään.** Curriculum Sync on alustan vaihe, joka muuttaa standardikartan sellaiseksi, että kurssi voi todella käyttää sitä LMS:ssä.
 

@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Co można z nią zrobić
 
-Najmocniejszą pozycją do projektowania kursu jest **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), konsultant SI, który audytuje jeden kurs w około 45 minut. Porządkuje każdy oceniany element w *Bedrock* — pracę, którą studenci muszą wykonać samodzielnie — oraz *Signature* — pracę, w której SI jest współpracownikiem — a następnie ocenia każdy z nich pod kątem ryzyka zastąpienia przez SI. Testuje obciążeniowo duże projekty wobec leniwej SI i wobec obeznanego studenta, a kończy Strategicznym raportem audytu (Strategic Audit Report) zawierającym gotowe do wklejenia sformułowania o statusie SI dla każdego zadania. Strona zastrzega, że każdą ocenę zatwierdza człowiek, że nie używa się żadnego detektora SI i że narzędzie działa w granicach zasad danych IU.
+Najmocniejszą pozycją do [[learning-design|projektowania kursu]] jest **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), konsultant SI, który audytuje jeden kurs w około 45 minut. Porządkuje każdy oceniany element w *Bedrock* — pracę, którą studenci muszą wykonać samodzielnie — oraz *Signature* — pracę, w której SI jest współpracownikiem — a następnie ocenia każdy z nich pod kątem ryzyka zastąpienia przez SI. Testuje obciążeniowo duże projekty wobec leniwej SI i wobec obeznanego studenta, a kończy Strategicznym raportem audytu (Strategic Audit Report) zawierającym gotowe do wklejenia sformułowania o statusie SI dla każdego zadania. Strona zastrzega, że każdą ocenę zatwierdza człowiek, że nie używa się żadnego detektora SI i że narzędzie działa w granicach zasad danych IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) to odpowiednik dla studentów: ustrukturyzowany audyt jednej odpowiedzi SI, w którym uczący się najpierw formułuje własną odpowiedź, buduje przemyślany [[prompt-engineering|prompt]], oznacza, co wynik podaje dobrze, a co źle, punktuje go i poprawia. Eksportuje „AI Use Note” zapisujący, co uczący się przyjął, a co odrzucił, co czyni go [[process-oriented-assessment|procesowym]] zapisem, a nie oceną, oraz konkretną drogą do [[ai-literacy|kompetencji w zakresie SI]].
 

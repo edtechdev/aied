@@ -6,7 +6,7 @@ summary: "Terénní průvodce pro učitele, jak s AI kódovacím asistentem post
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-**The Vibe-Coding Center** je bezplatný terénní průvodce Miguela Guhlina pro učitele, který chce [[vibe-coding|vibe codovat]] malý statický vzdělávací web s AI kódovacím asistentem — výstupní lístek, kvíz, portfolio třídy — aniž by spolu s ním vydal exponovaný API klíč nebo studentská data.
+**The Vibe-Coding Center** je bezplatný terénní průvodce Miguela Guhlina pro [[teacher-role|učitele]], který chce [[vibe-coding|vibe codovat]] malý statický vzdělávací web s AI kódovacím asistentem — výstupní lístek, kvíz, portfolio třídy — aniž by spolu s ním vydal exponovaný API klíč nebo studentská data.
 
 ## Co s ním můžete dělat
 
@@ -47,7 +49,7 @@ Doprovodná stránka [příkladů EduSynth Hub](https://mguhlin.github.io/funqui
 
 ## Pro koho je určen
 
-Učitelé a [[learning-design|návrháři výuky]] v K–12 a vysokém školství, kteří umějí popsat nástroj, který chtějí, a jsou ochotni zkontrolovat, co asistent vytvořil. Sedí také katedře, která chce jeden sdílený kontrolní seznam, než kdokoli publikuje nástroj pro studenty, a vyučujícím, kteří učí [[ai-literacy|gramotnost v oblasti AI]] stavěním, nikoli kritikou.
+Učitelé a [[learning-design|návrháři výuky]] v [[k-12|K–12]] a [[higher-ed|vysokém školství]], kteří umějí popsat nástroj, který chtějí, a jsou ochotni zkontrolovat, co asistent vytvořil. Sedí také katedře, která chce jeden sdílený kontrolní seznam, než kdokoli publikuje nástroj pro studenty, a vyučujícím, kteří učí [[ai-literacy|gramotnost v oblasti AI]] stavěním, nikoli kritikou.
 
 ## Poznámky a upozornění
 

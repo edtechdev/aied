@@ -1,7 +1,7 @@
 ---
 title: "Typ pytania AI Text w Moodle"
 created: "2026-11-12T11:09:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otwarty typ pytania Moodle (GPL v3), który ocenia odpowiedzi w formie swobodnego tekstu za pomocą dużego modelu językowego według promptu przypisanego do pytania i opcjonalnego schematu oceniania, używając OpenAI, Azure lub samodzielnie hostowanego modelu Ollama i pokazując informację zwrotną AI człowiekowi oceniającemu."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Administratorzy i deweloperzy Moodle, którzy już prowadzą witrynę; prowadzą
 
 ## Uwagi i zastrzeżenia
 
-Otwarty kod na licencji GPL v3 lub późniejszej, ale bezpłatny nie znaczy bezpłatny w działaniu: ktoś płaci za API modelu, a jakość oceniania zależy od wyboru modelu i projektu promptu. Odpowiedzi w swobodnym tekście opuszczają serwer Moodle, gdy używa się zdalnego dostawcy, więc umowa o danych instytucji rządzi tym, co można wysłać; trasa z samodzielnie hostowaną Ollamą istnieje dla witryn, które nie mogą wysyłać pracy studentów na zewnątrz. Repozytorium nie podaje żadnego opublikowanego badania dokładności ani zgodności, więc wtyczki nie należy wdrażać przy założeniu, że ocenianie przez LLM jest równoważne ocenianiu przez człowieka — [[assessment-validity|trafność]] trzeba ustalić lokalnie wobec ocen ludzi, zanim jakakolwiek ocena będzie miała wagę. Towarzyszące zachowania są twardą zależnością: sama instalacja typu pytania pozostawia pytania bez możliwości oceny.
+[[open-source|Otwarty kod]] na licencji GPL v3 lub późniejszej, ale bezpłatny nie znaczy bezpłatny w działaniu: ktoś płaci za API modelu, a jakość oceniania zależy od wyboru modelu i [[prompt-engineering|projektu promptu]]. Odpowiedzi w swobodnym tekście opuszczają serwer Moodle, gdy używa się zdalnego dostawcy, więc umowa o danych instytucji rządzi tym, co można wysłać; trasa z samodzielnie hostowaną Ollamą istnieje dla witryn, które nie mogą wysyłać pracy studentów na zewnątrz. Repozytorium nie podaje żadnego opublikowanego badania dokładności ani zgodności, więc wtyczki nie należy wdrażać przy założeniu, że ocenianie przez [[llm|LLM]] jest równoważne ocenianiu przez człowieka — [[assessment-validity|trafność]] trzeba ustalić lokalnie wobec ocen ludzi, zanim jakakolwiek ocena będzie miała wagę. Towarzyszące zachowania są twardą zależnością: sama instalacja typu pytania pozostawia pytania bez możliwości oceny.

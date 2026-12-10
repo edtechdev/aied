@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En webbapplikation för att bygga stegvisa AI-uppgifter där läraren sätter modellens roll och grindarna för studenternas användning, och studentens identitet hålls utanför modellens kontext."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,24 +26,26 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-Ett verktyg för AI-integrerade uppgifter, byggt av Joseph Slade vid Oregon State University och drivet av AI Education Labs, Inc. Premissen är att alternativet till en chatbot utan begränsningar inte är förbud utan struktur: läraren definierar stegen en student går igenom, bestämmer vilken roll modellen spelar i varje steg och anger hur långt studenten får luta sig mot den. Uppgiften publiceras sedan som en anslutningslänk i stället för att delas ut som ett promptdokument.
+Ett verktyg för AI-integrerade uppgifter, byggt av Joseph Slade vid Oregon State University och drivet av AI Education Labs, Inc. Premissen är att alternativet till en [[conversational-ai|chatbot]] utan begränsningar inte är förbud utan struktur: läraren definierar stegen en student går igenom, bestämmer vilken roll modellen spelar i varje steg och anger hur långt studenten får luta sig mot den. Uppgiften publiceras sedan som en anslutningslänk i stället för att delas ut som ett promptdokument.
 
 ## Vad du kan göra med den
 
-- **Sätt modellens roll per uppgift.** Verktyget erbjuder förinställningar för handledare, sokratisk frågeställare, feedbackgivare och forskningsassistent, plus en egen prompt, så att assistenten beter sig som uppgiften kräver.
+- **Sätt modellens roll per uppgift.** Verktyget erbjuder förinställningar för handledare, [[socratic-method|sokratisk frågeställare]], feedbackgivare och forskningsassistent, plus en egen prompt, så att assistenten beter sig som uppgiften kräver.
 - **Sätt grindar mellan stegen.** Ett steg kan kräva att studenten förklarar sitt resonemang innan hen går vidare, och AI-hjälp kan begränsas till ett antal per steg — gränssnittet visar ett återstående antal i stället för obegränsad tillgång.
 - **Välj arbetsyta.** Studenterna skriver på en dokumentsida med kommentarer i marginalen, med layouter för chatt och anteckningsbok tillgängliga där de passar uppgiften bättre än en sida.
 - **Publicera och följ resonemang, inte bara resultat.** En anslutningslänk skriver in studenterna, framstegen sparas löpande och läraren kan läsa varje students transkript och exportera det som CSV eller Markdown.
 - **Utkasta med AI, förfina sedan.** Konfigurationen kan utgå från några frågor, en uppladdad befintlig uppgift eller en tidigare uppgift, och en assistent på lärarsidan fyller i ett första utkast.
 
-De publicerade exemplen antyder det avsedda spannet: en fysikuppgift om bevis och vittnesmål, en biologiövning som diagnostiserar resonemangsfelet i en AI-praktikants förklaring och en psykologiuppgift som kontrollerar om en nyhetsartikel beskriver en studies design.
+De publicerade exemplen antyder det avsedda spannet: en fysikuppgift om bevis och vittnesmål, en [[biology-education|biologiövning]] som diagnostiserar resonemangsfelet i en AI-praktikants förklaring och en psykologiuppgift som kontrollerar om en nyhetsartikel beskriver en studies design.
 
 ## Vem den är för
 
-Lärare inom högre utbildning som vill att [[learning-design|lärandedesign]] ska bära AI-policyn — det vill säga som hellre begränsar hur en modell får användas inuti en uppgift än att kontrollera om den har använts. Grindarna och rollinställningarna är ett uttryck för [[guardrails|skyddsräcken]] redan i designskedet, och appen riktar sig mot kursarbete snarare än institutionell chattdrift.
+Lärare inom [[higher-ed|högre utbildning]] som vill att [[learning-design|lärandedesign]] ska bära [[educational-policy-ai|AI-policyn]] — det vill säga som hellre begränsar hur en modell får användas inuti en uppgift än att kontrollera om den har använts. Grindarna och rollinställningarna är ett uttryck för [[guardrails|skyddsräcken]] redan i designskedet, och appen riktar sig mot kursarbete snarare än institutionell chattdrift.
 
 ## Anteckningar och förbehåll
 

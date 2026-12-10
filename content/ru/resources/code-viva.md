@@ -6,7 +6,7 @@ summary: "Бесплатный браузерный инструмент, кот
 url: https://code-viva.pisan.me/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]
@@ -24,7 +24,9 @@ translation_of: resources/code-viva
 source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 Code Viva проводит письменную, ограниченную по времени версию [[oral-assessment|вивы]] для каждого студента курса программирования — примерно от пятнадцати до двадцати минут на каждого, без преподавателя в аудитории. Он читает отправленный студентом код и историю коммитов, пишет от четырёх до шести вопросов о собственных функциях, именах и коммитах этого студента и даёт каждому студенту личную ссылку для ответа.

@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Et åpen kildekode-forfattersystem fra Whartons Generative AI Labs som gjør et strukturert intervju med en underviser om til en kjørbar, adaptiv læringssimulering med egne mentor-, øvings- og tilbakemeldingsagenter."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
@@ -35,7 +37,7 @@ Primer er et [[open-source|åpen kildekode-system]] for å bygge en pedagogisk [
 
 ## Hva du kan gjøre med det
 
-Intervjuet stiller ett spørsmål om gangen: leksjonen, studentenes nivå og forkunnskaper, vanlige misoppfatninger, underviserens tilnærming og hvordan måloppnåelse skal vurderes. Undervisere kan snakke eller skrive, og laste opp emneplaner, leksjonsplaner eller [[rubrics|vurderingskriterier]]. Det som kommer tilbake, er et designdokument som dekker mål, scenarioflyt, figurer, innsats og adaptasjonslogikk, som underviseren reviderer og godkjenner slik vedkommende ville gjort med en leksjonsplan. Fem agenter bygger det deretter: Intake, Design, Casting Director, Image Generation og Experience Builder, som setter sammen resultatet for én student eller en hel klasse.
+Intervjuet stiller ett spørsmål om gangen: leksjonen, studentenes nivå og [[prior-knowledge|forkunnskaper]], vanlige [[misconceptions|misoppfatninger]], underviserens tilnærming og hvordan måloppnåelse skal vurderes. Undervisere kan snakke eller skrive, og laste opp emneplaner, leksjonsplaner eller [[rubrics|vurderingskriterier]]. Det som kommer tilbake, er et designdokument som dekker mål, scenarioflyt, figurer, innsats og adaptasjonslogikk, som underviseren reviderer og godkjenner slik vedkommende ville gjort med en leksjonsplan. Fem agenter bygger det deretter: Intake, Design, Casting Director, Image Generation og Experience Builder, som setter sammen resultatet for én student eller en hel klasse.
 
 Ved kjøring møter tre agenter studenten. En mentor aktiverer forkunnskaper og bringer misoppfatninger fram i dagen. En øvingsagent spiller en rollespillmotpart eller en teachback-elev, der studenten forklarer et begrep og reviderer forklaringen når studenten blir spurt. En tilbakemeldingsagent arbeider ut fra transkripsjonen og drøfter konkrete øyeblikk og hvordan læringen bæres videre utover scenariet. Hver agent har en figur i simuleringsverdenen og et undervisningslag som følger mål og samler belegg, og underviseren får individuelle og aggregerte rapporter.
 

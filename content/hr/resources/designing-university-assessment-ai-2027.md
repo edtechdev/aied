@@ -17,7 +17,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [assessment-validity, authentic-assessment, rubrics, evaluative-judgment, academic-integrity, human-ai-collaboration, ai-literacy, feedback-literacy, generative-ai, learning-analytics, curriculum-design, equity-in-ai-education, metacognition, trust]
-updated: "2026-11-24T18:00:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/designing-university-assessment-ai-2027"
 source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
@@ -31,13 +31,13 @@ ai_assist:
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-Besplatna urednička knjiga naklade Routledge (2027., DOI 10.4324/9781003780700, CC-BY-NC-ND) koja generativnu umjetnu inteligenciju tretira kao uvjet u kojem procjena mora djelovati, a ne kao problem koji ona može riješiti. Osamnaest poglavlja u tri odjeljka, uređeni u Centru za istraživanje procjene i digitalnog učenja Deakin University, obraćaju se nastavnicima, voditeljima studijskih programa, oblikovateljima procjene i institucijskim čelnicima.
+Besplatna urednička knjiga naklade Routledge (2027., DOI 10.4324/9781003780700, CC-BY-NC-ND) koja [[generative-ai|generativnu umjetnu inteligenciju]] tretira kao uvjet u kojem procjena mora djelovati, a ne kao problem koji ona može riješiti. Osamnaest poglavlja u tri odjeljka, uređeni u Centru za istraživanje procjene i digitalnog učenja Deakin University, obraćaju se nastavnicima, voditeljima studijskih programa, oblikovateljima procjene i institucijskim čelnicima.
 
 ## Teza koju knjiga brani
 
 Okvirna tvrdnja, iznesena u Thomas Corbinovu predgovoru, jest da je [[assessment|procjena]] nakon generativne umjetne inteligencije teško rješiv problem u Rittelovom i Weberovom smislu. Sukobljeni ciljevi, poput osiguranja kvalitete, podrške učenju i certificiranja, ne mogu se u potpunosti uskladiti, a svaki pokušaj da se jedan aspekt popravi preoblikuje drugi. Uobičajeni odgovori na neizvjesnost, to jest jasnije politike, stroža pravila i preciznija oblikovanja, stoga su sami po sebi nedovoljni. Varijabilnost između institucija, kolegija i zadataka očekivana je značajka tog stanja, a ne privremeni neuspjeh koordinacije.
 
-Slijede tri obveze. Neka svaka odluka o oblikovanju bude izričit kompromis opravdan u odnosu na kontekst, svrhu i ograničenja zadatka. Razlučite je li zadatak namijenjen osiguranju neovisnosti izrade putem nadzora, usmene procjene ili detekcije, ili prosudbi doprinosa unutar rada isprepletenog s umjetnom inteligencijom. Smatrajte poglavlja resursima za situiranu prosudbu, a ne modelom koji treba usvojiti u cijelosti.
+Slijede tri obveze. Neka svaka odluka o oblikovanju bude izričit kompromis opravdan u odnosu na kontekst, svrhu i ograničenja zadatka. Razlučite je li zadatak namijenjen osiguranju neovisnosti izrade putem nadzora, [[oral-assessment|usmene procjene]] ili detekcije, ili prosudbi doprinosa unutar rada isprepletenog s umjetnom inteligencijom. Smatrajte poglavlja resursima za situiranu prosudbu, a ne modelom koji treba usvojiti u cijelosti.
 
 ## Odjeljak I.: konceptualni i teoretski temelji
 
@@ -45,8 +45,8 @@ Slijede tri obveze. Neka svaka odluka o oblikovanju bude izričit kompromis opra
 - **Učenje je kolektivno, pa treba biti i procjena** (Fawns, poglavlje 2). Studenti se rijetko uče izolirano od ljudi ili tehnologija, ali procjena nagrađuje pojedinačna postignuća. Oblikujte za doprinos zajedničkome poduhvatu, uzorkujte rad u različitim situacijama umjesto da ocjenjujete jedan artefakt, i zamijenite integritet utemeljen na pravilima i detekciji dijalogom o etičkoj praksi.
 - **Mjerenje dolazi prije sigurnosti** (Lodge, Bearman, Corbin i Dawson, poglavlje 3). Svaka je procjena zaključak od promatljivoga proizvoda do nepromatljivoga učenja, a umjetna inteligencija razbija pretpostavku da je proizvod pouzdan posrednik. Iznesite kakav zaključak podržava svaki zadatak i je li umjetna inteligencija promijenila konstrukt prije nego što odlučite o formatu, dopuštenjima ili kriterijima.
 - **Originalnost je osiromašen pojam** (Luo, poglavlje 4). Sadašnja politika tretira svaku upotrebu umjetne inteligencije kao ugrožavanje originalnoga rada, što reproducira osamnaestostoljećni model usamljenoga autorstva. Ponovno definirajte originalnost po zadatku pitajući je li upotreba umjetne inteligencije sprječava ostvarivanje zamišljenih ishoda, i prepišite jezik izjava bez kaznenoga tona.
-- **Povratne informacije su priznanje, ne samo informacija** (Tai, Corbin i Flenady, poglavlje 5). Učinkovite povratne informacije potvrđuju društveni status učenika i nastavnika, što model ne može učiniti. Čuvajte ljudsku interakciju za trenutke priznanja, održavajte kontinuitet s jednim ocjenjivačem kroz povezane zadatke, i prebacite komentare koji se mogu automatizirati, a ne prosudu.
-- **Znanje je teško poznati** (McArthur, poglavlje 6). Visoko obrazovanje bavi se osporenim, utjelovljenim znanjem koje podrazumijeva znalača, dok softver za usporedbu teksta nadzire informacije. Prestanite izvješća o sličnosti predstavljati kao otkrivanje plagijata, preoblikujte vlasništvo u odgovornost za kuriranje, i neka interpretacija ostane studentov zadatak čak i tamo gdje je upotreba umjetne inteligencije dopuštena.
+- **Povratne informacije su priznanje, ne samo informacija** (Tai, Corbin i Flenady, poglavlje 5). Učinkovite povratne informacije potvrđuju društveni status učenika i [[teacher-role|nastavnika]], što model ne može učiniti. Čuvajte ljudsku interakciju za trenutke priznanja, održavajte kontinuitet s jednim ocjenjivačem kroz povezane zadatke, i prebacite komentare koji se mogu automatizirati, a ne prosudu.
+- **Znanje je teško poznati** (McArthur, poglavlje 6). [[higher-ed|Visoko obrazovanje]] bavi se osporenim, [[embodied-learning|utjelovljenim]] znanjem koje podrazumijeva znalača, dok softver za usporedbu teksta nadzire informacije. Prestanite izvješća o sličnosti predstavljati kao [[ai-detection|otkrivanje plagijata]], preoblikujte vlasništvo u odgovornost za kuriranje, i neka interpretacija ostane studentov zadatak čak i tamo gdje je upotreba umjetne inteligencije dopuštena.
 
 ## Odjeljak II.: empirijski uvidi
 
@@ -58,8 +58,8 @@ Slijede tri obveze. Neka svaka odluka o oblikovanju bude izričit kompromis opra
 
 ## Odjeljak III.: moguće budućnosti
 
-- **Usmena procjena je relacijska pedagogija** (Matthews, poglavlje 12). Održiva procjena daje svrhu, a usmena procjena mjesto, ali samo kada se ostvaruje kao dijalog, a ne kao provjera identiteta. Zahtijevajte argumentaciju i interakciju uživo umjesto radova čitanih naglas, i izričito upravljajte kompromisom između pouzdanosti i prodornosti.
-- **Humanizacija je mjerilo** (Nieminen i Bearman, poglavlje 13). Rasprava je usredotočena na valjanost i vještine budućnosti, a ignorira što procjena čini studentima kao ljudima. Dodijelite umjetnu inteligenciju ispravnim povratnim informacijama, preoblikujte samoprocjenu kao trajan proces, i revidirajte sigurnosne prakse koje nerazmjerno sumnjiče studente s invaliditetom i pripadnike manjina.
+- **Usmena procjena je relacijska [[pedagogy|pedagogija]]** (Matthews, poglavlje 12). Održiva procjena daje svrhu, a usmena procjena mjesto, ali samo kada se ostvaruje kao dijalog, a ne kao provjera identiteta. Zahtijevajte argumentaciju i interakciju uživo umjesto radova čitanih naglas, i izričito upravljajte kompromisom između pouzdanosti i prodornosti.
+- **Humanizacija je mjerilo** (Nieminen i Bearman, poglavlje 13). Rasprava je usredotočena na valjanost i vještine budućnosti, a ignorira što procjena čini studentima kao ljudima. Dodijelite umjetnu inteligenciju ispravnim povratnim informacijama, preoblikujte [[self-assessment|samoprocjenu]] kao trajan proces, i revidirajte sigurnosne prakse koje nerazmjerno sumnjiče studente s invaliditetom i pripadnike manjina.
 - **Procjena bira koje će alate uključiti** (Swiecki, poglavlje 14). Alati su temelj djelovanja, pa je dopuštanje ili zabranjivanje alata uvijek odluka o oblikovanju. Instrumentirajte alate koje studenti već koriste, snimajte upite i revizije uz proizvode, i koristite reproducirane sesije za razmišljanje, a ne za nadzor.
 - **Aura treba opravdanje** (Pepperell, poglavlje 15). Ograničenja umjetne inteligencije nose autoritet povezan s porijeklom, a taj autoritet vrijedi samo tamo gdje trenje služi učenju. Opravdajte svako ograničenje time kako funkcionira učenje, recite studentima što ono štiti, i procijenite troškove uključivanja obavezne procjene u stvarnom vremenu.
 - **Atribucija zamjenjuje pridržavanje pravila citiranja** (Eaton, poglavlje 16). Citiranje je tehnički zahtjev isprepleten s iskomercijaliziranim izdavačkim sustavom, dok je atribucija etika priznavanja intelektualnoga podrijetla. Razdvojite ocjene od stilskih sitnica i pitajte studente tko i što oblikuje njihovo mišljenje.
@@ -72,18 +72,18 @@ Slijede tri obveze. Neka svaka odluka o oblikovanju bude izričit kompromis opra
 - **Proces važniji od proizvoda.** Zapisnici o dokazima, skice, usmene obrane, reproducirane sesije i refleksivni izvještaji ponavljaju se kao načini da rad postane vidljiv.
 - **Trenje je oblikovni materijal.** Nekoliko poglavlja tvrde da su borba, pogreška i neizvjesnost ono što učenje zahtijeva, te da njihovo uklanjanje uklanja i razlog zadatka.
 - **Relacijsko osiguranje.** Interakcija između nastavnika i studenata, održavana kroz vrijeme, predlaže se kao provjera koju detekcija ne može dati.
-- **Pravičnost je vremenska i materijalna.** Rokovi, tereti skrbi, invaliditet i pristup plaćenim modelima odlučuju tko si može priuštiti rad bez pomoći.
+- **[[equity-in-ai-education|Pravičnost]] je vremenska i materijalna.** Rokovi, tereti skrbi, invaliditet i pristup plaćenim modelima odlučuju tko si može priuštiti rad bez pomoći.
 - **Odgovornost, ne originalnost.** Atribucija i kuriranje zamjenjuju testove čistoće kao mjerilo za prosudbu rada potpomognutoga umjetnom inteligencijom.
 
 ## Gdje je knjiga tanka
 
 Većina je poglavlja konceptualna ili teoretska, a neka crpe dokaze iz istoga maloga skupa citiranih studija. Samo nekoliko njih donosi izvorne podatke, a kad i jesu, uzorci su skromni: osam sudionika radionice u poglavlju 7, jedanaest intervjuiranih u poglavlju 9, dvadeset šest studenata iza vinjeta u poglavlju 10 i studija slučaja deset programa u poglavlju 8. Brojevi citirani drugdje pripadaju tuđemu istraživanju.
 
-Svezak je također snažno australski i britanski u svojim upućivanjima na politiku i argumentira više nego što mjeri. Poglavlje 17 namjerno je spekulativno, poglavlje 3 upozorava da druga traka dvopropusnoga modela još nije razjašnjena, a poglavlje 8 je izvješće o provedbi jedne institucije. Troškovi, upravljanje platformama i sektor K-12 dobivaju malo pažnje.
+Svezak je također snažno australski i britanski u svojim upućivanjima na politiku i argumentira više nego što mjeri. Poglavlje 17 namjerno je spekulativno, poglavlje 3 upozorava da druga traka dvopropusnoga modela još nije razjašnjena, a poglavlje 8 je izvješće o provedbi jedne institucije. Troškovi, upravljanje platformama i sektor [[k-12|K-12]] dobivaju malo pažnje.
 
 ## Što s njom možete učiniti
 
-Čitajte odjeljak koji odgovara vašoj ulozi. Nastavnici će najviše dobiti od poglavlja 1, 4, 6, 11 i 16 o ishodima, originalnosti, znanju, načinima rada i atribuciji. Voditelji studijskih programa trebali bi početi s poglavljima 3, 8 i 18 o zaključivanju, oblikovanju na razini programa i mapiranju ograničenja. Dizajneri procjene i učenja naći će poglavlja 2, 5, 9, 12, 14 i 15 najprimjenjivijima. Tko god izrađuje politike, neka pročita poglavlje 7 o tome zašto savjeti propadaju i poglavlje 17 o tome kamo vodi predaja.
+Čitajte odjeljak koji odgovara vašoj ulozi. Nastavnici će najviše dobiti od poglavlja 1, 4, 6, 11 i 16 o ishodima, originalnosti, znanju, načinima rada i atribuciji. Voditelji studijskih programa trebali bi početi s poglavljima 3, 8 i 18 o zaključivanju, oblikovanju na razini programa i mapiranju ograničenja. Dizajneri procjene i učenja naći će poglavlja 2, 5, 9, 12, 14 i 15 najprimjenjivijima. Tko god izrađuje politike, neka pročita poglavlje 7 o tome zašto savjeti propadaju i poglavlje 17 o tome kamo vodi [[cognitive-surrender|predaja]].
 
 ## Za koga je
 

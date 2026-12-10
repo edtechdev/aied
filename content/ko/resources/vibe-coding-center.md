@@ -6,7 +6,7 @@ summary: "AI 코딩 어시스턴트로 정적 교육 웹사이트를 만드는 �
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-**The Vibe-Coding Center**는 Miguel Guhlin이 만든 무료 현장 안내서로, 교사가 AI 코딩 어시스턴트와 함께 작은 정적 교육 사이트(출구 티켓, 퀴즈, 학급 포트폴리오)를 [[vibe-coding|바이브 코딩]]하되 노출된 API 키나 학생 데이터를 함께 내보내지 않도록 안내합니다.
+**The Vibe-Coding Center**는 Miguel Guhlin이 만든 무료 현장 안내서로, [[teacher-role|교사]]가 AI 코딩 어시스턴트와 함께 작은 정적 교육 사이트(출구 티켓, 퀴즈, 학급 포트폴리오)를 [[vibe-coding|바이브 코딩]]하되 노출된 API 키나 학생 데이터를 함께 내보내지 않도록 안내합니다.
 
 ## 이것으로 할 수 있는 것
 
@@ -47,7 +49,7 @@ updated: "2026-11-29T11:25:55-05:00"
 
 ## 누구를 위한 것인가
 
-원하는 도구를 말로 설명할 수 있고 어시스턴트가 만들어 낸 것을 확인할 의향이 있는 K-12 및 고등교육의 교사와 [[learning-design|교수 설계자]]입니다. 누구든 학생용 도구를 공개하기 전에 하나의 공유 점검표를 두고 싶은 학과, 그리고 비판이 아니라 만들기를 통해 [[ai-literacy|AI 리터러시]]를 가르치는 교수자에게도 맞습니다.
+원하는 도구를 말로 설명할 수 있고 어시스턴트가 만들어 낸 것을 확인할 의향이 있는 [[k-12|K-12]] 및 [[higher-ed|고등교육]]의 교사와 [[learning-design|교수 설계자]]입니다. 누구든 학생용 도구를 공개하기 전에 하나의 공유 점검표를 두고 싶은 학과, 그리고 비판이 아니라 만들기를 통해 [[ai-literacy|AI 리터러시]]를 가르치는 교수자에게도 맞습니다.
 
 ## 참고사항과 유의점
 

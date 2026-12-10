@@ -1,7 +1,7 @@
 ---
 title: "Tale-først skriftlig vurdering"
 created: "2026-11-12T14:05:00-05:00"
-updated: "2026-11-16T19:19:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En to-trins vurderingsmodel og implementeringsvejledning: en observeret, ikke-bedømt indfangning af en studerendes ræsonnement på en uset prompt, efterfulgt af en bedømt skriftlig aflevering udarbejdet derhjemme med ubegrænsede AI-værktøjer, knyttet til første trin ved en evidensbaseret vurdering, med et betinget mundtligt forsvar, hvor den forbindelse er uklar."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Arbejdspapiret bag det er et preprint på OSF, linket fra samme side, og det er 
 
 ## Hvem den er for
 
-Program- og modulansvarlige i videregående uddannelse, som stadig vil have, at længere skriftligt arbejde tæller, men ikke længere stoler på en afsluttende opgave som bevis på ræsonnement: jura, sundhedsvidenskab, humaniora og enhver disciplin, hvor opgaven er divergent frem for et enkelt rigtigt svar. Vurderingsdesignere, der leder efter et alternativ til [[ai-detection|detektion]], finder argumentet fremført eksplicit. Det passer ikke, hvor læringsmålet er beherskelse af skriftlig engelsk, retorisk præstation eller genrekontrol, da de skal vurderes direkte og sikkert.
+Program- og modulansvarlige i [[higher-ed|videregående uddannelse]], som stadig vil have, at længere skriftligt arbejde tæller, men ikke længere stoler på en afsluttende opgave som bevis på ræsonnement: jura, sundhedsvidenskab, humaniora og enhver disciplin, hvor opgaven er divergent frem for et enkelt rigtigt svar. Vurderingsdesignere, der leder efter et alternativ til [[ai-detection|detektion]], finder argumentet fremført eksplicit. Det passer ikke, hvor læringsmålet er beherskelse af skriftlig engelsk, retorisk præstation eller genrekontrol, da de skal vurderes direkte og sikkert.
 
 ## Noter og forbehold
 

@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Bu kaynakla neler yapılabilir
 
-Becerileri dört aşama düzenler. Alan analizi öğeleri çıkarır ve öğrenme hedeflerini ayrıştırır; yapı kurulumu önkoşul ilişkisini kurar ve olası durumları, kenar kümelerini ve öğrenme yollarını sayar; uygulama BLIM ya da PoLIM ile uyarlanabilir değerlendirmeyi, kişiselleştirilmiş materyal üretimini ve tam zamanında ders planlamayı kapsar; bakım ise müfredat değiştiğinde yapıyı günceller. Bir doğrulama becerisi, yapı kullanılmadan önce matematiksel ve eğitsel özellikleri denetler. Proje, hattı Bilgi Uzayları Kuramı, Yeterlik Temelli KST, Biçimsel Kavram Analizi ve Kanıt Merkezli Tasarım üzerine oturtuyor; 60'ı aşkın kaynak içeren bir kaynakça var.
+Becerileri dört aşama düzenler. Alan analizi öğeleri çıkarır ve öğrenme hedeflerini ayrıştırır; yapı kurulumu önkoşul ilişkisini kurar ve olası durumları, kenar kümelerini ve öğrenme yollarını sayar; uygulama BLIM ya da PoLIM ile uyarlanabilir değerlendirmeyi, kişiselleştirilmiş materyal üretimini ve tam zamanında ders planlamayı kapsar; bakım ise [[curriculum-design|müfredat]] değiştiğinde yapıyı günceller. Bir doğrulama becerisi, yapı kullanılmadan önce matematiksel ve eğitsel özellikleri denetler. Proje, hattı Bilgi Uzayları Kuramı, Yeterlik Temelli KST, Biçimsel Kavram Analizi ve Kanıt Merkezli Tasarım üzerine oturtuyor; 60'ı aşkın kaynak içeren bir kaynakça var.
 
 ## Kimler için
 

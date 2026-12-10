@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Öğretmenin modelin rolünü ve öğrenci kullanımı üzerindeki kapıları belirlediği ve öğrenci kimliğinin modelin bağlamı dışında tutulduğu adım adım YZ ödevleri oluşturmak için bir web uygulaması."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,24 +26,26 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-YZ ile bütünleşik ödevler için bir oluşturucu; Oregon State University'de Joseph Slade tarafından geliştirildi ve AI Education Labs, Inc. tarafından işletiliyor. Temel düşünce şu: Sınırsız chatbot kullanımının alternatifi yasak değil, yapıdır: Öğretmen öğrencinin ilerlediği adımları tanımlar, modelin her adımda hangi rolü oynayacağına karar verir ve öğrencinin ona ne kadar yaslanabileceğini belirler. Ödev daha sonra bir prompt belgesi olarak dağıtılmak yerine bir katılım bağlantısı olarak yayımlanır.
+YZ ile bütünleşik ödevler için bir oluşturucu; Oregon State University'de Joseph Slade tarafından geliştirildi ve AI Education Labs, Inc. tarafından işletiliyor. Temel düşünce şu: Sınırsız [[conversational-ai|chatbot]] kullanımının alternatifi yasak değil, yapıdır: Öğretmen öğrencinin ilerlediği adımları tanımlar, modelin her adımda hangi rolü oynayacağına karar verir ve öğrencinin ona ne kadar yaslanabileceğini belirler. Ödev daha sonra bir prompt belgesi olarak dağıtılmak yerine bir katılım bağlantısı olarak yayımlanır.
 
 ## Bu kaynakla neler yapılabilir
 
-- **Her ödev için modelin rolünü belirleyin.** Oluşturucu; özel ders öğretmeni, Sokratik sorgulayıcı, geri bildirim sağlayıcı ve araştırma asistanı ön ayarlarının yanı sıra özel bir prompt sunar; böylece asistan, görevin gerektirdiği şekilde davranır.
+- **Her ödev için modelin rolünü belirleyin.** Oluşturucu; özel ders öğretmeni, [[socratic-method|Sokratik sorgulayıcı]], geri bildirim sağlayıcı ve araştırma asistanı ön ayarlarının yanı sıra özel bir prompt sunar; böylece asistan, görevin gerektirdiği şekilde davranır.
 - **Adımlar arasına kapılar koyun.** Bir adım, öğrencinin ilerlemeden önce akıl yürütmesini açıklamasını gerektirebilir ve YZ yardımı her adım için sınırlandırılabilir — arayüz, sınırsız erişim yerine kalan sayıyı gösterir.
 - **Çalışma yüzeyini seçin.** Öğrenciler, kenar boşluğunda yorumlar bulunan bir belge sayfasında yazar; sohbet ve defter düzenleri ise göreve sayfadan daha iyi uydukları durumlarda kullanılabilir.
 - **Yayımlayın ve yalnızca çıktıyı değil, akıl yürütmeyi izleyin.** Katılım bağlantısı öğrencileri kaydeder, ilerleme öğrenciler çalıştıkça kaydedilir ve öğretmen her öğrencinin transkriptini okuyup CSV veya Markdown olarak dışa aktarabilir.
 - **YZ ile taslak oluşturun, sonra iyileştirin.** Kurulum birkaç sorudan, yüklenmiş mevcut bir ödevden veya önceki bir ödevden başlayabilir; öğretmen tarafındaki asistan ilk taslağı doldurur.
 
-Yayımlanan örnekler amaçlanan yelpazeyi gösteriyor: fizikte kanıt ve tanıklık üzerine bir görev, bir YZ stajyerinin açıklamasındaki akıl yürütme hatasını teşhis eden bir biyoloji alıştırması ve bir haberin bir çalışmanın tasarımını anlatıp anlatmadığını kontrol eden bir psikoloji görevi.
+Yayımlanan örnekler amaçlanan yelpazeyi gösteriyor: fizikte kanıt ve tanıklık üzerine bir görev, bir YZ stajyerinin açıklamasındaki akıl yürütme hatasını teşhis eden bir [[biology-education|biyoloji]] alıştırması ve bir haberin bir çalışmanın tasarımını anlatıp anlatmadığını kontrol eden bir psikoloji görevi.
 
 ## Kimler için
 
-YZ politikasını [[learning-design|öğrenme tasarımının]] taşımasını isteyen yükseköğretimdeki öğretmenler — yani bir modelin görev içinde nasıl kullanılabileceğini sınırlamayı, kullanılıp kullanılmadığını denetlemeye tercih edenler. Kapılar ve rol ayarları, [[guardrails|güvenlik raylarının]] tasarım aşamasındaki ifadesidir ve uygulama, kurumsal sohbet dağıtımından çok ders içi çalışmalara yöneliktir.
+[[educational-policy-ai|YZ politikasını]] [[learning-design|öğrenme tasarımının]] taşımasını isteyen [[higher-ed|yükseköğretimdeki]] öğretmenler — yani bir modelin görev içinde nasıl kullanılabileceğini sınırlamayı, kullanılıp kullanılmadığını denetlemeye tercih edenler. Kapılar ve rol ayarları, [[guardrails|güvenlik raylarının]] tasarım aşamasındaki ifadesidir ve uygulama, kurumsal sohbet dağıtımından çok ders içi çalışmalara yöneliktir.
 
 ## Notlar ve uyarılar
 

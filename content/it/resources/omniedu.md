@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:40:29-05:00"
-updated: "2026-11-29T11:40:29-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Modelli di base aperti per la K-12 da 4B, 9B e 27B, rilasciati con la miscela di istruzioni, la pipeline dei dati, la configurazione di fine-tuning e un toolkit di valutazione."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 **Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.**
 
@@ -45,4 +48,4 @@ Insegnanti e ricercatori che vogliono una baseline K-12 riproducibile da ispezio
 
 ## Note e avvertenze
 
-Il codice è Apache-2.0; i pesi e ogni dataset e benchmark di terzi mantengono le proprie licenze, quindi una distribuzione commerciale richiede una revisione a sé. Un download FP8 più piccolo non garantisce una memoria di servizio più bassa — Transformers può decomprimere i pesi FP8 a blocchi al caricamento, ed è per questo che il repository indica vLLM per quel formato, mentre la torre visiva resta non quantizzata. Gli autori affermano che i punteggi dei [[benchmark|benchmark]] non dimostrano guadagni di apprendimento in classe e che gli output richiedono la revisione di un educatore prima di un uso con conseguenze. I loro stessi risultati sono disomogenei: un modello proprietario guida ancora il tasso di vittoria dello scaffold, e la diagnosi dello stato di conoscenza si ferma vicino al 54%.
+Il codice è Apache-2.0; i pesi e ogni dataset e benchmark di terzi mantengono le proprie licenze, quindi una distribuzione commerciale richiede una revisione a sé. Un download FP8 più piccolo non garantisce una memoria di servizio più bassa — Transformers può decomprimere i pesi FP8 a blocchi al caricamento, ed è per questo che il repository indica vLLM per quel formato, mentre la torre visiva resta non quantizzata. Gli autori affermano che i punteggi dei [[benchmark|benchmark]] non dimostrano [[learning-gains|guadagni di apprendimento]] in classe e che gli output richiedono la revisione di un educatore prima di un uso con conseguenze. I loro stessi risultati sono disomogenei: un modello proprietario guida ancora il tasso di vittoria dello scaffold, e la diagnosi dello stato di conoscenza si ferma vicino al 54%.

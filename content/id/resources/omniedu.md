@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:40:29-05:00"
-updated: "2026-11-29T11:40:29-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Model dasar K–12 terbuka pada 4B, 9B dan 27B, dirilis bersama campuran instruksi, pipeline data, konfigurasi penyetelan halus dan perangkat evaluasi."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
@@ -45,4 +48,4 @@ Pengajar dan peneliti yang menginginkan baseline K–12 yang dapat direproduksi 
 
 ## Catatan dan peringatan
 
-Kodenya berlisensi Apache-2.0; bobot serta setiap dataset dan tolok ukur pihak ketiga mempertahankan lisensinya masing-masing, sehingga penerapan komersial memerlukan tinjauan tersendiri. Unduhan FP8 yang lebih kecil tidak menjamin memori penyajian yang lebih rendah — Transformers dapat mendekompresi bobot FP8 blok demi blok saat memuat, itulah sebabnya repositori menunjuk ke vLLM untuk format itu, dan menara visi tetap tidak terkuantisasi. Para penulis menyatakan bahwa skor [[benchmark|tolok ukur]] tidak membuktikan perolehan belajar di kelas dan bahwa keluarannya perlu ditinjau pendidik sebelum digunakan secara berkonsekuensi. Hasil mereka sendiri tidak merata: model proprietary masih memimpin tingkat kemenangan perancah, dan diagnosis keadaan pengetahuan berhenti di sekitar 54%.
+Kodenya berlisensi Apache-2.0; bobot serta setiap dataset dan tolok ukur pihak ketiga mempertahankan lisensinya masing-masing, sehingga penerapan komersial memerlukan tinjauan tersendiri. Unduhan FP8 yang lebih kecil tidak menjamin memori penyajian yang lebih rendah — Transformers dapat mendekompresi bobot FP8 blok demi blok saat memuat, itulah sebabnya repositori menunjuk ke vLLM untuk format itu, dan menara visi tetap tidak terkuantisasi. Para penulis menyatakan bahwa skor [[benchmark|tolok ukur]] tidak membuktikan [[learning-gains|perolehan belajar]] di kelas dan bahwa keluarannya perlu ditinjau pendidik sebelum digunakan secara berkonsekuensi. Hasil mereka sendiri tidak merata: model proprietary masih memimpin tingkat kemenangan perancah, dan diagnosis keadaan pengetahuan berhenti di sekitar 54%.

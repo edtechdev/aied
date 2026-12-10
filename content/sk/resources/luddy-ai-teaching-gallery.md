@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Čo s ním môžete robiť
 
-Najsilnejšou položkou pre návrh kurzu je **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), konzultant s AI, ktorý zreviduje jeden kurz za približne 45 minút. Každý hodnotený prvok rozdelí na *Bedrock* — prácu, ktorú študenti musia zvládnuť bez pomoci — a *Signature* — prácu, v ktorej je AI spolupracovníkom, a potom každý z nich ohodnotí z hľadiska rizika nahradenia AI. Veľké projekty záťažovo testuje proti lenivej AI a proti zdatnému študentovi a končí správou Strategic Audit Report s jazykom o stave AI pripraveným na vloženie pre každé zadanie. Stránka uvádza, že každú známku schvaľuje človek, že sa nepoužíva žiadny detektor AI a že nástroj funguje v rámci dátových pravidiel IU.
+Najsilnejšou položkou pre [[learning-design|návrh kurzu]] je **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), konzultant s AI, ktorý zreviduje jeden kurz za približne 45 minút. Každý hodnotený prvok rozdelí na *Bedrock* — prácu, ktorú študenti musia zvládnuť bez pomoci — a *Signature* — prácu, v ktorej je AI spolupracovníkom, a potom každý z nich ohodnotí z hľadiska rizika nahradenia AI. Veľké projekty záťažovo testuje proti lenivej AI a proti zdatnému študentovi a končí správou Strategic Audit Report s jazykom o stave AI pripraveným na vloženie pre každé zadanie. Stránka uvádza, že každú známku schvaľuje človek, že sa nepoužíva žiadny detektor AI a že nástroj funguje v rámci dátových pravidiel IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) je protipól orientovaný na študentov: štruktúrovaný audit jednej odpovede AI, v ktorom študent najprv uvedie vlastnú odpoveď, zostaví zámerný [[prompt-engineering|prompt]], označí, čo výstup trafil správne a čo zle, ohodnotí ho a prepracuje. Vyexportuje „AI Use Note“, ktorá zaznamenáva, čo študent prijal a čo odmietol, takže je to záznam [[process-oriented-assessment|procesu]], nie skóre, a konkrétna cesta k [[ai-literacy|AI gramotnosti]].
 

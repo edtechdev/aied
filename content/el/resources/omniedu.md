@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:46:59-05:00"
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ανοιχτά θεμελιώδη μοντέλα K–12 στα 4B, 9B και 27B, που κυκλοφορούν με το μείγμα οδηγιών, τον αγωγό δεδομένων, τη διαμόρφωση λεπτορρύθμισης και ένα κιτ εργαλείων αξιολόγησης."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## Σημειώσεις και επιφυλάξεις
 
-Ο κώδικας είναι Apache-2.0· τα βάρη και κάθε σύνολο δεδομένων και σημείο αναφοράς τρίτων κρατούν τις δικές τους άδειες, οπότε η εμπορική ανάπτυξη χρειάζεται δική της αναθεώρηση. Ένα μικρότερο κατέβασμα FP8 δεν εγγυάται μικρότερη μνήμη εξυπηρέτησης — το Transformers μπορεί να αποσυμπιέσει τα κατά μπλοκ βάρη FP8 κατά τη φόρτωση, γι' αυτό το αποθετήριο παραπέμπει στο vLLM για αυτή τη μορφή, και ο πύργος όρασης μένει μη κβαντισμένος. Οι συγγραφείς δηλώνουν ότι οι βαθμολογίες [[benchmark|σημείων αναφοράς]] δεν τεκμηριώνουν μαθησιακά οφέλη στην τάξη και ότι οι έξοδοι χρειάζονται αναθεώρηση από εκπαιδευτικό πριν από χρήση με συνέπειες. Τα δικά τους αποτελέσματα είναι άνισα: ένα ιδιόκτητο μοντέλο εξακολουθεί να προηγείται στο ποσοστό νικών στη στηρικτική υποστήριξη, και η διάγνωση κατάστασης γνώσης φτάνει το πολύ κοντά στο 54%.
+Ο κώδικας είναι Apache-2.0· τα βάρη και κάθε σύνολο δεδομένων και σημείο αναφοράς τρίτων κρατούν τις δικές τους άδειες, οπότε η εμπορική ανάπτυξη χρειάζεται δική της αναθεώρηση. Ένα μικρότερο κατέβασμα FP8 δεν εγγυάται μικρότερη μνήμη εξυπηρέτησης — το Transformers μπορεί να αποσυμπιέσει τα κατά μπλοκ βάρη FP8 κατά τη φόρτωση, γι' αυτό το αποθετήριο παραπέμπει στο vLLM για αυτή τη μορφή, και ο πύργος όρασης μένει μη κβαντισμένος. Οι συγγραφείς δηλώνουν ότι οι βαθμολογίες [[benchmark|σημείων αναφοράς]] δεν τεκμηριώνουν [[learning-gains|μαθησιακά οφέλη]] στην τάξη και ότι οι έξοδοι χρειάζονται αναθεώρηση από εκπαιδευτικό πριν από χρήση με συνέπειες. Τα δικά τους αποτελέσματα είναι άνισα: ένα ιδιόκτητο μοντέλο εξακολουθεί να προηγείται στο ποσοστό νικών στη στηρικτική υποστήριξη, και η διάγνωση κατάστασης γνώσης φτάνει το πολύ κοντά στο 54%.

@@ -5,7 +5,7 @@ type: resource
 summary: "Il rilascio open-source del framework di tutoring agentico DeepTutor: un unico spazio di lavoro per tutoring, generazione di domande, pratica sulla padronanza, ricerca e visualizzazione, con una memoria dello studente ispezionabile."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"
@@ -17,6 +17,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 translation_of: resources/deeptutor
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
@@ -27,7 +28,9 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 **DeepTutor** è l'implementazione open-source del framework di tutoring valutato nello [[intelligent-tutoring|studio DeepTutor]], ed è cresciuto ben oltre l'ambito di quell'articolo, fino a diventare uno spazio di lavoro per l'apprendimento nativamente basato su agenti. Tutoring, risoluzione di problemi, generazione di quiz, pratica sulla padronanza, ricerca e visualizzazione condividono un unico runtime delle capacità e un unico contesto di sessione, perciò il profilo dello studente costruito mentre risolve i problemi condiziona le spiegazioni e gli elementi di pratica che seguono.

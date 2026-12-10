@@ -1,7 +1,7 @@
 ---
 title: "Contoh Bilik Darjah Vibe-Coded"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/vibe-coded-classroom-examples"
 source_updated: "2026-11-16T20:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -29,11 +29,11 @@ ai_assist:
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-**Contoh Bilik Darjah Vibe-Coded** ialah galeri José Antonio Bowen dengan lebih daripada tiga puluh simulasi, permainan dan visualisasi yang dibina oleh guru dengan memberi prompt kepada model AI, dikumpulkan mengikut disiplin dan setiap satu membuka alat yang sedang berjalan dan bukannya tangkapan skrin. Ia terletak di laman Teaching with AI yang mengiringi buku Bowen dan C. Edward Watson, dan ia memberi jawapan paling konkrit setakat ini kepada persoalan apa yang dihasilkan oleh [[vibe-coding|vibe coding]] di dalam bilik darjah.
+**Contoh Bilik Darjah Vibe-Coded** ialah galeri José Antonio Bowen dengan lebih daripada tiga puluh [[simulation|simulasi]], permainan dan [[visualization|visualisasi]] yang dibina oleh guru dengan [[prompt-engineering|memberi prompt]] kepada model AI, dikumpulkan mengikut disiplin dan setiap satu membuka alat yang sedang berjalan dan bukannya tangkapan skrin. Ia terletak di laman Teaching with AI yang mengiringi buku Bowen dan C. Edward Watson, dan ia memberi jawapan paling konkrit setakat ini kepada persoalan apa yang dihasilkan oleh [[vibe-coding|vibe coding]] di dalam bilik darjah.
 
 ## Apa yang boleh anda lakukan dengannya
 
-Semak imbas enam kumpulan: sains dan kejuruteraan, kesihatan dan perubatan, sains sosial dan tingkah laku, perniagaan, ekonomi dan undang-undang, seni dan kemanusiaan, serta AI dan literasi maklumat. Setiap entri menamakan pengarangnya dan model yang membinanya, dan julatnya itulah intinya, daripada latihan kiraliti pada ibuprofen dan simulasi pengangkutan elektron mitokondria hingga syif kejururawatan di mana pesakit merosot, mesyuarat Rizab Persekutuan dari 1979, dan bilik Ames yang geometrinya dikira secara langsung.
+Semak imbas enam kumpulan: sains dan kejuruteraan, kesihatan dan perubatan, sains sosial dan tingkah laku, perniagaan, ekonomi dan undang-undang, seni dan kemanusiaan, serta AI dan [[information-and-media-literacy|literasi maklumat]]. Setiap entri menamakan pengarangnya dan model yang membinanya, dan julatnya itulah intinya, daripada latihan kiraliti pada ibuprofen dan simulasi pengangkutan elektron mitokondria hingga syif kejururawatan di mana pesakit merosot, mesyuarat Rizab Persekutuan dari 1979, dan bilik Ames yang geometrinya dikira secara langsung.
 
 Separuh kedua ialah prosedur pembinaan. Prompt pertama Bowen meminta lima idea, setiap satu dengan objektif pembelajarannya, tindakan yang diulang oleh pelajar, dan bagaimana alat itu akan tahu sama ada pelajar mendapatkannya dengan betul; prompt kedua membina yang dipilih, memerlukan jadual objektif-ke-skrin, senarai sumber yang disahkan, satu misi dengan tahap bergred, maklum balas yang menjelaskan setiap jawapan salah, butang "show me", label untuk apa yang nyata dan apa yang dipermudahkan, dan satu fail HTML yang boleh digunakan pada GitHub Pages. Senarai semak sebelum berkongsi menyusul: mainkannya, jawab sesuatu dengan salah secara sengaja, semak setiap nombor, ujinya pada telefon dan projektor. Bahagian penyelidikan kemudian mendokumenkan projek pangkalan data agen yang lebih besar.
 

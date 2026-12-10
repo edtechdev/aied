@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T11:34:00-05:00"
-updated: "2026-11-16T19:27:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Jukwaa la AI ya kizalishaji la biashara lenye leseni ya MIT kutoka Vanderbilt, linalowekwa katika akaunti ya AWS ya taasisi yenyewe: wasaidizi maalum juu ya nyaraka za ndani, majibu yanayoboreshwa kwa urejeshaji, kushiriki kote katika shirika, na uhasibu wa gharama hadi kwa ujumbe mmoja."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Amplify GenAI ni dau kinyume na leseni ya chuo kikuu kwa msaidizi wa kibiashara: taasisi huendesha jukwaa yenyewe, ndani ya akaunti yake ya Amazon Web Services, na hulipa kile inachotumia. Vanderbilt iliijenga kwa ajili ya jamii yake, ikaiachia chini ya MIT katika hazina tatu, na sasa inaitoa kwa mashirika mengine kama mbadala wa mikataba ya biashara kwa kila kiti — hoja ikiwa sehemu ghali inapaswa kuwa modeli, si idadi ya viti.
+Amplify [[generative-ai|GenAI]] ni dau kinyume na leseni ya chuo kikuu kwa msaidizi wa kibiashara: taasisi huendesha jukwaa yenyewe, ndani ya akaunti yake ya Amazon Web Services, na hulipa kile inachotumia. Vanderbilt iliijenga kwa ajili ya jamii yake, ikaiachia chini ya MIT katika hazina tatu, na sasa inaitoa kwa mashirika mengine kama mbadala wa mikataba ya biashara kwa kila kiti — hoja ikiwa sehemu ghali inapaswa kuwa modeli, si idadi ya viti.
 
 ## Unachoweza kufanya nacho
 
-Watumiaji hujenga wasaidizi maalum kwa kupakia nyaraka au kuunganisha vyanzo vya data, na wasaidizi hujibu kwa [[rag|uzalishaji unaoboreshwa kwa urejeshaji]] juu ya nyenzo hizo badala ya mafunzo ya jumla pekee. Wasaidizi wanaweza kushirikiwa kote katika shirika, kuunganishwa katika mazungumzo moja, na kupewa violezo vya ilani; jukwaa pia huzalisha faili za PowerPoint na Word, michoro na taswira. Wasimamizi hupata kile huduma ya pamoja inahitaji: uhasibu wa gharama hadi ngazi ya ujumbe, mipaka kwa kila mtumiaji, folda na nafasi za kazi, na SSO, yote katika usambazaji unaodhibitiwa na taasisi.
+Watumiaji hujenga wasaidizi maalum kwa kupakia nyaraka au kuunganisha vyanzo vya data, na wasaidizi hujibu kwa [[rag|uzalishaji unaoboreshwa kwa urejeshaji]] juu ya nyenzo hizo badala ya mafunzo ya jumla pekee. Wasaidizi wanaweza kushirikiwa kote katika shirika, kuunganishwa katika mazungumzo moja, na kupewa violezo vya ilani; jukwaa pia huzalisha faili za PowerPoint na Word, michoro na [[visualization|taswira]]. Wasimamizi hupata kile huduma ya pamoja inahitaji: uhasibu wa gharama hadi ngazi ya ujumbe, mipaka kwa kila mtumiaji, folda na nafasi za kazi, na SSO, yote katika usambazaji unaodhibitiwa na taasisi.
 
 Uamuzi wa muundo unaojali zaidi kwa [[higher-ed|chuo]] ni modeli ya uhasibu. Vanderbilt inaripoti kwamba kwa watumiaji 1,300 wa jaribio, gharama kwa mtumiaji ilikuwa takriban \$3 kwa mwezi ikiwa ni pamoja na AWS, na nusu ya watumiaji hao walitumia chini ya \$1 kwa mwezi katika tokeni — takwimu ambazo chuo kikuu huziwasilisha kama funzo la kesi, si kipimo kilichokaguliwa. Bili inayotegemea matumizi huthawabisha chuo ambapo wachache wa watumiaji hufanya kazi nyingi, ambayo ni umbo la kawaida la upitishaji wa AI, na hufanya swali la ofisi ya fedha ("hii inagharimu kiasi gani kwa mwanafunzi?") liweze kujibiwa kutoka kwa kumbukumbu badala ya mkataba.
 

@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Hvad du kan gøre med det
 
-Fire faser organiserer færdighederne. Domæneanalyse udtrækker elementer og nedbryder læringsmål; strukturopbygning bygger forudsætningsrelationen og opregner realiserbare stater, fringes og læringsveje; anvendelse dækker adaptiv evaluering med BLIM eller PoLIM, personlig materialegenerering og just-in-time-planlægning af forelæsninger; vedligeholdelse opdaterer strukturen, når et pensum ændres. En valideringsfærdighed kontrollerer matematiske og pædagogiske egenskaber, før strukturen bruges. Projektet forankrer pipelinen i Knowledge Space Theory, kompetencebaseret KST, Formal Concept Analysis og Evidence-Centered Design med en bibliografi på mere end 60 referencer.
+Fire faser organiserer færdighederne. Domæneanalyse udtrækker elementer og nedbryder læringsmål; strukturopbygning bygger forudsætningsrelationen og opregner realiserbare stater, fringes og læringsveje; anvendelse dækker adaptiv evaluering med BLIM eller PoLIM, personlig materialegenerering og just-in-time-planlægning af forelæsninger; vedligeholdelse opdaterer strukturen, når et [[curriculum-design|pensum]] ændres. En valideringsfærdighed kontrollerer matematiske og pædagogiske egenskaber, før strukturen bruges. Projektet forankrer pipelinen i Knowledge Space Theory, kompetencebaseret KST, Formal Concept Analysis og Evidence-Centered Design med en bibliografi på mere end 60 referencer.
 
 ## Hvem det er til
 

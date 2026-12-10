@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mfumo wa uandishi wa chanzo huria kutoka Wharton Generative AI Labs ambao hubadilisha mahojiano yaliyopangwa na mwalimu kuwa simulering ya kujifunza inayoweza kuendeshwa na kubadilika, yenye mawakala wake wa mshauri, mazoezi na maoni."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
@@ -35,7 +37,7 @@ Primer ni [[open-source|mfumo wa chanzo huria]] wa kujenga [[simulation|uigaji]]
 
 ## Unachoweza kufanya nacho
 
-Mahojiano huenda swali moja kwa wakati: somo, kiwango cha wanafunzi na maarifa ya awali, dhana potofu za kawaida, mbinu ya mwalimu, na jinsi mafanikio yatakavyopimwa. Waelimishaji wanaweza kuzungumza au kuandika, na wanaweza kupakia silabasi, mipango ya somo au [[rubrics|vigezo vya tathmini]]. Kinachorudi ni hati ya muundo inayoshughulikia malengo, mtiririko wa hali, wahusika, dau na mantiki ya urekebishaji, ambayo mwalimu huirekebisha na kuiidhinisha kama vile angefanya mpango wa somo. Mawakala watano kisha huijenga: Intake, Design, Casting Director, Image Generation, na Experience Builder, ambayo huunganisha matokeo kwa mwanafunzi mmoja au darasa zima.
+Mahojiano huenda swali moja kwa wakati: somo, kiwango cha wanafunzi na [[prior-knowledge|maarifa ya awali]], [[misconceptions|dhana potofu]] za kawaida, mbinu ya mwalimu, na jinsi mafanikio yatakavyopimwa. Waelimishaji wanaweza kuzungumza au kuandika, na wanaweza kupakia silabasi, mipango ya somo au [[rubrics|vigezo vya tathmini]]. Kinachorudi ni hati ya muundo inayoshughulikia malengo, mtiririko wa hali, wahusika, dau na mantiki ya urekebishaji, ambayo mwalimu huirekebisha na kuiidhinisha kama vile angefanya mpango wa somo. Mawakala watano kisha huijenga: Intake, Design, Casting Director, Image Generation, na Experience Builder, ambayo huunganisha matokeo kwa mwanafunzi mmoja au darasa zima.
 
 Wakati wa utekelezaji mawakala watatu humkabili mwanafunzi. Mshauri huamsha maarifa ya awali na kufichua dhana potofu. Wakala wa mazoezi hucheza mwenzake katika uigizaji au mwanafunzi katika teachback, ambapo mwanafunzi hueleza dhana na kubadilisha maelezo anapoulizwa. Wakala wa maoni hufanya kazi kutoka kwa nakala ya mazungumzo, wakijadili nyakati mahususi na jinsi elimu inavyoendelea zaidi ya hali hiyo. Kila wakala ana mhusika ndani ya ulimwengu na tabaka la kielimu linalofuatilia malengo na kukusanya ushahidi, na mwalimu hupata ripoti za mtu mmoja mmoja na zilizojumlishwa.
 

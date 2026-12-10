@@ -1,7 +1,7 @@
 ---
 title: "Agentic Builds"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Rak terbuka aplikasi bilik darjah yang dibina dengan memberi prompt kepada agen pengekodan, disusun dalam enam laluan pengajaran dengan galeri 35 binaan yang lebih lengkap di belakangnya — setiap aplikasi bermula daripada satu masalah pengajaran dan disertakan pendedahan AI tersendiri."
 url: https://marcwatkins.org/builds/
@@ -35,7 +35,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Apa yang anda boleh lakukan dengannya
 
-Enam laluan menyusun koleksi ini. Aplikasi pembelajaran kendiri ialah satu aktiviti fokus yang dibuka, dijalankan dan dieksport oleh pelajar — *Pause Before You Prompt* meminta sumber kritikal dan soalan yang penting sebelum penggunaan AI, dan *Sentence Sound Lab* menjadikan panjang ayat boleh didengar. Aplikasi berunsur permainan dan simulasi merangkumi *Career Futures*, permainan keputusan tentang pendedahan AI dan buruh yang disuap data langsung, hingga *The AI Midway*, karnival respons pengajian tinggi yang improvisasi dan bercanggah terhadap AI. Binaan penyelidikan dan data luar menarik daripada API dan arkib: *The Complaint Atlas* membaca naratif aduan pinjaman pelajar CFPB melalui model Jev TypeSafe AI, dan *Body of Evidence* bertanya "bagaimana anda tahu itu?" merentas sembilan sistem badan. [[desirable-difficulties|Kesukaran yang diingini]] menghimpunkan binaan yang sengaja memperlahankan pelajar — *Omelas: The Classroom Walk*, *The Focus Classroom*, edisi lapangan *Big Two-Hearted River* karya Hemingway. Alat reka bentuk fakulti dan kursus termasuk pembina garis panduan tugasan yang mengeluarkan HTML sedia Blackboard. [Galeri](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) menambah carian, tag "hampir dengan idea saya" dan borang permintaan binaan, jadi koleksi ini berfungsi sekali gus sebagai saluran masuk permintaan reka bentuk.
+Enam laluan menyusun koleksi ini. Aplikasi pembelajaran kendiri ialah satu aktiviti fokus yang dibuka, dijalankan dan dieksport oleh pelajar — *Pause Before You Prompt* meminta sumber kritikal dan soalan yang penting sebelum penggunaan AI, dan *Sentence Sound Lab* menjadikan panjang ayat boleh didengar. Aplikasi berunsur permainan dan [[simulation|simulasi]] merangkumi *Career Futures*, permainan keputusan tentang pendedahan AI dan buruh yang disuap data langsung, hingga *The AI Midway*, karnival respons [[higher-ed|pengajian tinggi]] yang improvisasi dan bercanggah terhadap AI. Binaan penyelidikan dan data luar menarik daripada API dan arkib: *The Complaint Atlas* membaca naratif aduan pinjaman pelajar CFPB melalui model Jev TypeSafe AI, dan *Body of Evidence* bertanya "bagaimana anda tahu itu?" merentas sembilan sistem badan. [[desirable-difficulties|Kesukaran yang diingini]] menghimpunkan binaan yang sengaja memperlahankan pelajar — *Omelas: The Classroom Walk*, *The Focus Classroom*, edisi lapangan *Big Two-Hearted River* karya Hemingway. Alat reka bentuk fakulti dan kursus termasuk pembina garis panduan tugasan yang mengeluarkan HTML sedia Blackboard. [Galeri](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) menambah carian, tag "hampir dengan idea saya" dan borang permintaan binaan, jadi koleksi ini berfungsi sekali gus sebagai saluran masuk permintaan reka bentuk.
 
 ## Untuk siapa
 

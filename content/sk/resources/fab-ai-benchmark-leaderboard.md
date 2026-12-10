@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Rebríček modelov pre vzdelávacie benchmarky zamerané na krajiny s nízkymi a strednými príjmami, pokrývajúci pedagogiku, základnú gramotnosť, SEND, vizuálnu matematiku a viacjazyčný výkon, so stĺpcami ceny a otvorených váh."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-Fab AI hodnotí modely na vzdelávacích úlohách, na ktorých záleží tam, kde sú rozpočty, konektivita a jazykové pokrytie obmedzené v [[global-south|krajinách s nízkymi a strednými príjmami]], pre ktoré je benchmark zostavený, a výsledky zverejňuje ako zoraditeľný rebríček namiesto článku. Základná tabuľka skóruje pedagogický benchmark spolu so SEND, vizuálnou matematikou a vizuálnym uvažovaním, so samostatnými záložkami pre viacjazyčnú pedagogiku, základnú gramotnosť a hodnotenie čítania nahlas.
+Fab AI hodnotí modely na vzdelávacích úlohách, na ktorých záleží tam, kde sú rozpočty, konektivita a jazykové pokrytie obmedzené v [[global-south|krajinách s nízkymi a strednými príjmami]], pre ktoré je benchmark zostavený, a výsledky zverejňuje ako zoraditeľný rebríček namiesto článku. Základná tabuľka skóruje [[pedagogy|pedagogický]] benchmark spolu so SEND, vizuálnou matematikou a vizuálnym uvažovaním, so samostatnými záložkami pre viacjazyčnú pedagogiku, základnú gramotnosť a hodnotenie čítania nahlas.
 
 ## Čo s tým môžete robiť
 
-Porovnajte približne 300 modelov podľa pedagogických skóre, ktoré sa aktuálne pohybujú od hodnôt tesne nad 90 % až po 21 %, potom zoraďte podľa toho, čo musí ministerstvo školstva skutočne zvažovať: cena za milión tokenov, počet parametrov, otvorené váhy a dátum vydania. Rozptyl na spodku je užitočná časť. Otvorené modely pod 2B sa pohybujú medzi 21 % a 43 % na pedagogickom benchmarku, zatiaľ čo frontier modely sa pohybujú tesne nad 90 %, čo mení „môžeme toto spustiť offline na lacnom hardvéri“ na kvantifikovanú výmenu namiesto hádania.
+Porovnajte približne 300 modelov podľa pedagogických skóre, ktoré sa aktuálne pohybujú od hodnôt tesne nad 90 % až po 21 %, potom zoraďte podľa toho, čo musí ministerstvo školstva skutočne zvažovať: cena za milión tokenov, počet parametrov, [[open-source|otvorené váhy]] a dátum vydania. Rozptyl na spodku je užitočná časť. Otvorené modely pod 2B sa pohybujú medzi 21 % a 43 % na pedagogickom benchmarku, zatiaľ čo frontier modely sa pohybujú tesne nad 90 %, čo mení „môžeme toto spustiť offline na lacnom hardvéri“ na kvantifikovanú výmenu namiesto hádania.
 
-Karta [[multilingual-learning|viacjazyčnej]] pedagogiky je dôvod, prečo si stránku pridať do záložiek. Väčšina vzdelávacích benchmarkov je len anglických a otázka, či pedagogika modelu prežije preklad, je presne tá otázka, ktorú potrebuje zodpovedať ministerstvo vo viacjazyčnom systéme. Dáta sa dajú stiahnuť ako CSV, takže porovnania sa dajú znova spustiť lokálne.
+Karta [[multilingual-learning|viacjazyčnej]] pedagogiky je dôvod, prečo si stránku pridať do záložiek. Väčšina vzdelávacích [[benchmark|benchmarkov]] je len anglických a otázka, či pedagogika modelu prežije preklad, je presne tá otázka, ktorú potrebuje zodpovedať ministerstvo vo viacjazyčnom systéme. Dáta sa dajú stiahnuť ako CSV, takže porovnania sa dajú znova spustiť lokálne.
 
 ## Pre koho je to určené
 

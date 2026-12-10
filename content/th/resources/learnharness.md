@@ -1,14 +1,14 @@
 ---
 title: "LearnHarness"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "แอปเดสก์ท็อปโอเพนซอร์ส (AGPL-3.0) ที่ใช้ฟรี ซึ่งเอเจนต์เอไอวัดสิ่งที่ผู้เรียนเข้าใจอยู่แล้ว วางแผนแผนที่การพึ่งพาไปสู่เป้าหมาย สอนการให้เหตุผลทีละขั้น และปรับแบบฝึกหัด พร้อมกราฟความรู้ถาวรของข้อเสนอและการล่ามเหตุผลที่เซสชันหลัง ๆ อ่านต่อแทนการเริ่มใหม่"
 url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -27,8 +27,11 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
+
 ---
+
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 

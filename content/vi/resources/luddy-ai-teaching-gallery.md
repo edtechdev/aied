@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Bạn có thể làm gì với nó
 
-Mục mạnh nhất cho thiết kế học phần là **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), một chuyên gia tư vấn AI rà soát một học phần trong khoảng 45 phút. Nó xếp mọi thành phần được chấm điểm vào *Bedrock* — phần việc sinh viên phải tự làm mà không có trợ giúp — và *Signature*, phần việc mà AI là người cộng tác, rồi đánh giá từng phần theo rủi ro bị AI thay thế. Nó kiểm tra sức chịu đựng của các dự án lớn trước một AI lười biếng và một sinh viên khéo léo, và kết thúc bằng một Báo cáo rà soát chiến lược mang sẵn những câu về tình trạng AI cho từng bài tập, chỉ việc dán vào. Trang nêu rõ rằng con người phê duyệt mọi điểm số, rằng không dùng trình phát hiện AI nào, và rằng nó hoạt động trong khuôn khổ quy định dữ liệu của IU.
+Mục mạnh nhất cho [[learning-design|thiết kế học phần]] là **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), một chuyên gia tư vấn AI rà soát một học phần trong khoảng 45 phút. Nó xếp mọi thành phần được chấm điểm vào *Bedrock* — phần việc sinh viên phải tự làm mà không có trợ giúp — và *Signature*, phần việc mà AI là người cộng tác, rồi đánh giá từng phần theo rủi ro bị AI thay thế. Nó kiểm tra sức chịu đựng của các dự án lớn trước một AI lười biếng và một sinh viên khéo léo, và kết thúc bằng một Báo cáo rà soát chiến lược mang sẵn những câu về tình trạng AI cho từng bài tập, chỉ việc dán vào. Trang nêu rõ rằng con người phê duyệt mọi điểm số, rằng không dùng trình phát hiện AI nào, và rằng nó hoạt động trong khuôn khổ quy định dữ liệu của IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) là bản đối ứng dành cho sinh viên: một cuộc rà soát có cấu trúc đối với một phản hồi của AI, trong đó người học nêu câu trả lời của mình trước, xây một [[prompt-engineering|prompt]] có chủ đích, gắn nhãn phần đúng và sai của đầu ra, cho điểm nó, rồi sửa lại. Nó xuất một "AI Use Note" ghi lại những gì người học chấp nhận và loại bỏ, khiến nó thành bản ghi [[process-oriented-assessment|quá trình]] chứ không phải một điểm số, và là một con đường cụ thể vào [[ai-literacy|năng lực AI]].
 

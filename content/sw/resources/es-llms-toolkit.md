@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
@@ -31,7 +31,7 @@ ai_assist:
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-**ES-LLMs Research Toolkit** ni hifadhi rasmi ya uwezekano wa kuzalisha tena kwa usanifu wa [[intelligent-tutoring|ufundishaji akilifu]] ulioelezwa katika [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], ambao hutenganisha maamuzi ya kiufundishaji na maneno ya jibu. Msimbo una leseni ya MIT na umepangwa kama seti ya zana za utafiti badala ya mwalimu anayeweza kutumika: ina mratibu anayetegemea kanuni na mawakala maalum, kipimo cha usalama wa kiufundishaji cha matukio 24, kiiga cha Monte Carlo chenye aina nne za kubuni za wanafunzi, hakimu wa LLM nyingi mwenye rubriki ya vipimo saba, na nyenzo za tathmini ya kibinadamu zilizotumika katika karatasi.
+**ES-LLMs Research Toolkit** ni hifadhi rasmi ya uwezekano wa kuzalisha tena kwa usanifu wa [[intelligent-tutoring|ufundishaji akilifu]] ulioelezwa katika [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], ambao hutenganisha [[pedagogy|maamuzi ya kiufundishaji]] na maneno ya jibu. Msimbo una leseni ya MIT na umepangwa kama seti ya zana za utafiti badala ya mwalimu anayeweza kutumika: ina mratibu anayetegemea kanuni na mawakala maalum, kipimo cha [[pedagogical-safety|usalama wa kiufundishaji]] cha matukio 24, [[simulation|kiiga]] cha Monte Carlo chenye aina nne za kubuni za wanafunzi, hakimu wa LLM nyingi mwenye rubriki ya vipimo saba, na nyenzo za tathmini ya kibinadamu zilizotumika katika karatasi.
 
 ## Unachoweza kufanya nacho
 
@@ -39,7 +39,7 @@ Folda ya `benchmark` ina seti ya usalama ya matukio 24, ikiwemo matukio ya matum
 
 ## Ni kwa nani
 
-Watafiti wanaotaka kuzalisha tena au kupinga ulinganisho wa karatasi, na watengenezaji wanaojenga mwalimu wa [[llm|LLM]] mwenye vikwazo vingi wanaotaka mfano uliofanyiwa kazi wa mratibu deterministiki wenye hatua moja ya kuonyesha. Wabunifu wa mafunzo wanaweza kusoma kanuni na rubriki ili kuona jinsi sera ya ufundishaji ya [[agentic-ai|mawakala wengi]] inayoweza kukaguliwa inavyoonekana, lakini hifadhi si programu tayari kwa kozi.
+Watafiti wanaotaka kuzalisha tena au kupinga ulinganisho wa karatasi, na watengenezaji wanaojenga mwalimu wa [[llm|LLM]] mwenye vikwazo vingi wanaotaka mfano uliofanyiwa kazi wa mratibu deterministiki wenye hatua moja ya kuonyesha. Wabunifu wa mafunzo wanaweza kusoma kanuni na [[rubrics|rubriki]] ili kuona jinsi sera ya ufundishaji ya [[agentic-ai|mawakala wengi]] inayoweza kukaguliwa inavyoonekana, lakini hifadhi si programu tayari kwa kozi.
 
 ## Vidokezo na tahadhari
 

@@ -1,14 +1,14 @@
 ---
 title: "E-learning promptkönyvtár és ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyer két oktatástervezési adattára: egy 22 másolható-beilleszthető MI-promptból álló könyvtár, mindegyik az általa alkalmazott tanuláselmélettel jelölve, és az ActionMap Prompt Studio, egy csak böngészőben futó építő, amely egy teljesítménycélt és egy SOP-t JSON-prompttá alakít, és a modell válaszát egy rögzített, akadálymentes héjban rendereli."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-**Az E-learning promptkönyvtár** Sunil Iyer GitHub-adattára, amely [[prompt-engineering|MI-promptokat]] gyűjt oktatásszervezőknek, e-learning fejlesztőknek és L&D projektmenedzsereknek. Huszonkét promptfájl található 7 kategóriamappában — oktatástervezés, tartalomfejlesztés, Articulate Storyline és Rise, értékelés, projektmenedzsment, minőségbiztosítás és átvizsgálás, valamint MI-média. Minden fájl másolható-beilleszthető blokk szögletes zárójeles helyőrzőkkel, és mindegyik megnevezi az alkalmazott tanuláselméletet; egy kísérő referenciadokumentum 60 elméletet sorol fel 6 családban. A szerző álláspontja, hogy az általános promptok oktatásinak látszó tartalmat állítanak elő anélkül, hogy az emberek tanulási módján alapulnának, és hogy az egyes promptok megnevezett elmélettel való jelölése teszi használhatóvá a gyűjteményt.
+**Az E-learning promptkönyvtár** Sunil Iyer GitHub-adattára, amely [[prompt-engineering|MI-promptokat]] gyűjt oktatásszervezőknek, e-learning fejlesztőknek és L&D projektmenedzsereknek. Huszonkét promptfájl található 7 kategóriamappában — [[learning-design|oktatástervezés]], tartalomfejlesztés, Articulate Storyline és Rise, értékelés, projektmenedzsment, minőségbiztosítás és átvizsgálás, valamint MI-média. Minden fájl másolható-beilleszthető blokk szögletes zárójeles helyőrzőkkel, és mindegyik megnevezi az alkalmazott [[learning-theories|tanuláselméletet]]; egy kísérő referenciadokumentum 60 elméletet sorol fel 6 családban. A szerző álláspontja, hogy az általános promptok oktatásinak látszó tartalmat állítanak elő anélkül, hogy az emberek tanulási módján alapulnának, és hogy az egyes promptok megnevezett elmélettel való jelölése teszi használhatóvá a gyűjteményt.
 
-**Az ActionMap Prompt Studio** ugyanazon szerző kizárólag böngészőben futó kiegészítője, a [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio) címen. Teljesítménycélt és forrás-eljárást vesz be, elsődleges és másodlagos elméletet választ ugyanabból a 60 elméletből álló készletből, és olyan mesterpromptot állít össze, amelynek kimenete JSON-ra korlátozódik. A promptot kézzel kell bemásolni a Geminibe, a Claude-ba vagy a ChatGPT-be; a választ vissza kell illeszteni; egy rögzített kurzushéj pedig egyetlen önálló `.html` fájllá rendereli. Semmi nem fut szerveren, és API-kulcs nem játszik szerepet.
+**Az ActionMap Prompt Studio** ugyanazon szerző kizárólag böngészőben futó kiegészítője, a [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio) címen. Teljesítménycélt és forrás-eljárást vesz be, elsődleges és másodlagos elméletet választ ugyanabból a 60 elméletből álló készletből, és olyan mesterpromptot állít össze, amelynek kimenete JSON-ra korlátozódik. A promptot kézzel kell bemásolni a Geminibe, a Claude-ba vagy a [[generative-ai|ChatGPT]]-be; a választ vissza kell illeszteni; egy rögzített kurzushéj pedig egyetlen önálló `.html` fájllá rendereli. Semmi nem fut szerveren, és API-kulcs nem játszik szerepet.
 
 ## Mire használható
 
@@ -49,7 +51,7 @@ A kimenet egyetlen HTML-fájl, amely a README szerint webtárhelyhez, Rise 360 b
 
 ## Kinek szól
 
-Oktatásszervezőknek és oktatástechnológiai fejlesztőknek, akik elmélettel jelölt kiindulópontot szeretnének egy üres promptmező helyett, valamint L&D csapatoknak, amelyek Articulate Rise vagy Storyline kurzusokat építenek. Olyannak való, aki már tudja, melyik elmélet illik egy projekthez, és a prompt vázát szeretné. Ez professzionális gyártásra szánt készlet, amely felnőtt- és munkahelyi tanulásra irányul, nem pedig tanulóknak szóló osztálytermi eszköz.
+Oktatásszervezőknek és oktatástechnológiai fejlesztőknek, akik elmélettel jelölt kiindulópontot szeretnének egy üres promptmező helyett, valamint L&D csapatoknak, amelyek Articulate Rise vagy Storyline kurzusokat építenek. Olyannak való, aki már tudja, melyik elmélet illik egy projekthez, és a prompt vázát szeretné. Ez professzionális gyártásra szánt készlet, amely felnőtt- és [[professional-training|munkahelyi tanulásra]] irányul, nem pedig tanulóknak szóló osztálytermi eszköz.
 
 A stúdió ugyanannak a személynek a későbbi szakaszban felel meg, amikor a szállítandó eredmény nem dokumentum, hanem forgatókönyv. Forrás-eljárást kér, így munkahelyi vagy megfelelőségi eszköz, mielőtt tanítási eszköz lenne.
 

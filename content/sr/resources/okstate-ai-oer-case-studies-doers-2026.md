@@ -1,13 +1,13 @@
 ---
 title: "AI + OER студије случаја: пројекат DOERS (AI + OER Case Studies: A DOERS Project)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Отворена антологија од једанаест студија случаја о томе где се генеративни AI сусреће с отвореним образовним ресурсима у високом образовању, у три дела с четири политичка приоритета, обухватајући смернице на нивоу система, професионални развој, ревизију уџбеника и праксу у учионици."
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (editor), with 22 contributing authors"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 for the collection, with a separate Creative Commons license chosen by each author"
 last_verified: "2026-10-28"
@@ -26,7 +26,9 @@ connected_concepts: [open-education, generative-ai, educational-policy-ai, chang
 translation_of: "resources/okstate-ai-oer-case-studies-doers-2026"
 source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
+
 ---
+
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
 

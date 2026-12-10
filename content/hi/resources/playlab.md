@@ -1,7 +1,7 @@
 ---
 title: "प्लेलैब"
 created: "2026-09-20T16:45:00-04:00"
-updated: "2026-11-29T15:51:48-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "एक non-profit निर्माता प्लेटफ़ॉर्म जहाँ शिक्षक अपने स्वयं के AI ऐप बनाते, साझा करते और उनका मूल्यांकन करते हैं — अपने ही पाठ्यक्रम में आधारित, अपनी पसंद के मॉडल पर चलने वाले, और शिक्षकों की दृश्यता अंतर्निहित।"
 url: https://www.playlab.ai/
@@ -10,7 +10,7 @@ author_url: https://www.playlab.ai/about
 foundations: [ai-literacy, learning-design, teacher-ai-competency]
 technology: [generative-ai, llm, rag]
 ethics: [privacy, guardrails]
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [free with account]
 last_verified: "2026-09-20"
 level: [k 12, higher ed]
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [ai-literacy, learning-design, generative-ai, rag, human-in-the-loop-ai, privacy, guardrails, educational-technology-developers, teacher-ai-competency]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

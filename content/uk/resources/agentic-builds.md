@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Що з цим можна робити
 
-Колекцію організовують шість шляхів. Окремі навчальні застосунки — це одна сфокусована активність, яку студент відкриває, проходить і експортує: *Pause Before You Prompt* просить критичні джерела й питання, що мають значення, перш ніж звертатися до ШІ, а *Sentence Sound Lab* робить довжину речення чутною. Ігрові застосунки й симуляції тягнуться від *Career Futures* — гри-рішення про вплив ШІ на працю, що живиться живими даними, — до *The AI Midway*, карнавалу імпровізованих і суперечливих відповідей вищої освіти на ШІ. Застосунки на дослідженнях і зовнішніх даних тягнуть з API та архівів: *The Complaint Atlas* читає наративи скарг про студентські позики від CFPB через модель Jev від TypeSafe AI, а *Body of Evidence* питає «звідки ви це знаєте?» у дев’яти системах тіла. [[desirable-difficulties|Бажані труднощі]] збирає застосунки, які навмисно сповільнюють студентів: *Omelas: The Classroom Walk*, *The Focus Classroom*, польове видання *Big Two-Hearted River* Гемінґвея. Інструменти для викладачів і дизайну курсів охоплюють конструктор настанов до завдань, який видає HTML, готовий для Blackboard. [Галерея](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) додає пошук, теги «близько до моєї ідеї» й форму запиту на застосунок, тож колекція слугує і приймальнею для дизайнерських запитів.
+Колекцію організовують шість шляхів. Окремі навчальні застосунки — це одна сфокусована активність, яку студент відкриває, проходить і експортує: *Pause Before You Prompt* просить критичні джерела й питання, що мають значення, перш ніж звертатися до ШІ, а *Sentence Sound Lab* робить довжину речення чутною. Ігрові застосунки й [[simulation|симуляції]] тягнуться від *Career Futures* — гри-рішення про вплив ШІ на працю, що живиться живими даними, — до *The AI Midway*, карнавалу імпровізованих і суперечливих відповідей [[higher-ed|вищої освіти]] на ШІ. Застосунки на дослідженнях і зовнішніх даних тягнуть з API та архівів: *The Complaint Atlas* читає наративи скарг про студентські позики від CFPB через модель Jev від TypeSafe AI, а *Body of Evidence* питає «звідки ви це знаєте?» у дев’яти системах тіла. [[desirable-difficulties|Бажані труднощі]] збирає застосунки, які навмисно сповільнюють студентів: *Omelas: The Classroom Walk*, *The Focus Classroom*, польове видання *Big Two-Hearted River* Гемінґвея. Інструменти для викладачів і дизайну курсів охоплюють конструктор настанов до завдань, який видає HTML, готовий для Blackboard. [Галерея](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) додає пошук, теги «близько до моєї ідеї» й форму запиту на застосунок, тож колекція слугує і приймальнею для дизайнерських запитів.
 
 ## Для кого це
 

@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Nyílt MI-infrastruktúra oktatási termékekhez: tudásgráf a szabványokról és tantervekről, értékelők az LLM-kimenet pontozásához, modellfüggetlen ügynökös készségek a tanári munkafolyamatokhoz, valamint a Curriculum Sync a tantervek tanulásirányítási rendszerbe töltéséhez."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ A **Learning Commons** három nyílt eszközt ad ki, amelyek valódi tantervi ta
 
 **Pontozza a generált kimenetet, mielőtt a diákok látják.** Az **Evaluators** a [[llm|LLM-kimenet]] jellemzőit méri — szövegösszetettség, [[feedback|visszajelzés]], szabványokhoz való illeszkedés és tartós készségek —, és Python és TypeScript SDK-ként érkezik az npm-en és a PyPI-n. A gyakorlatban regressziós ellenőrzésként működnek, amikor egy prompt vagy modell változik, jelöltmodellek összehasonlításaként, vagy szűrőként a generált elemeken és magyarázatokon.
 
-**Csomagoljon egy tanári munkafolyamatot.** Az **Agent Skills** utasításokat, hivatkozásokat és védőkorlátokat csomagol nyílt, modellfüggetlen formátumban: megértésellenőrzés, szintezett óradifferenciálás, szabványokhoz igazított óravázlat és óra-előkészítés. Beilleszthetők egy ügynökkeretbe, vagy kidolgozott sablonként olvashatók arról, mennyi szerkezetre van szüksége egy megbízható tantermi munkafolyamatnak.
+**Csomagoljon egy tanári munkafolyamatot.** Az **Agent Skills** utasításokat, hivatkozásokat és [[guardrails|védőkorlátokat]] csomagol nyílt, modellfüggetlen formátumban: megértésellenőrzés, szintezett óradifferenciálás, szabványokhoz igazított óravázlat és óra-előkészítés. Beilleszthetők egy ügynökkeretbe, vagy kidolgozott sablonként olvashatók arról, mennyi szerkezetre van szüksége egy megbízható tantermi munkafolyamatnak.
 
 **Vigyen át egy tantervet a tanulásirányítási rendszerbe.** A Curriculum Sync a platform azon lépése, amely a szabványtérképet olyanná alakítja, amit egy kurzus ténylegesen használni tud az LMS-ben.
 

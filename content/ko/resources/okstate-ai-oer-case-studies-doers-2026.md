@@ -1,13 +1,13 @@
 ---
 title: "AI + OER Case Studies: A DOERS Project"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "고등교육에서 생성형 AI가 오픈 교육자원과 만나는 지점에 관한 사례 연구 열한 편의 공개 선집으로, 네 가지 정책 우선순위를 가진 세 부분으로 이루어져 시스템 수준 지침, 전문성 개발, 교재 개정, 교실 실천을 다룹니다."
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (editor), with 22 contributing authors"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 for the collection, with a separate Creative Commons license chosen by each author"
 last_verified: "2026-10-28"
@@ -26,7 +26,9 @@ translation_of: resources/okstate-ai-oer-case-studies-doers-2026
 source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 connected_concepts: [open-education, generative-ai, educational-policy-ai, change-management, ai-literacy]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

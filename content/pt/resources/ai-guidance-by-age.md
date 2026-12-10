@@ -1,7 +1,7 @@
 ---
 title: "Orientação sobre IA por idade"
 created: "2026-11-12T13:44:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um guia interativo do Compass Collaborative, da Harvard Graduate School of Education, que combina nove faixas etárias, de 0–2 a 26–40, com dez domínios do desenvolvimento e, em cada interseção, pergunta o que está se desenvolvendo, que pesquisa sobre IA existe e como a IA pode ajudar ou atrapalhar — explicitamente como hipóteses, não como achados."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Boa parte da orientação sobre IA para a educação é escrita para uma idade o
 
 ## O que você pode fazer com ele
 
-Escolha um papel — cuidador, professor da educação infantil, do ensino fundamental ou médio, ou do ensino superior, gestor, educador do mundo do trabalho, estudante, pesquisador ou formulador de políticas —, depois um domínio do desenvolvimento e uma faixa etária, e o guia devolve uma entrada. Os domínios vão dos fundamentos cognitivos, conhecimento e compreensão, e raciocínio e metacognição, à linguagem e letramento, numeracia, criatividade, agência e motivação, emoção, compreensão social e interação, até relacionamentos. As faixas vão de 0–2 a 26–40.
+Escolha um papel — cuidador, professor da [[k-12|educação infantil, do ensino fundamental ou médio]], ou do ensino superior, [[administrator|gestor]], educador do mundo do trabalho, estudante, pesquisador ou formulador de políticas —, depois um domínio do desenvolvimento e uma faixa etária, e o guia devolve uma entrada. Os domínios vão dos fundamentos cognitivos, conhecimento e compreensão, e raciocínio e [[metacognition|metacognição]], à linguagem e letramento, numeracia, [[creativity|criatividade]], agência e motivação, emoção, compreensão social e interação, até relacionamentos. As faixas vão de 0–2 a 26–40.
 
-Cada entrada tem a mesma forma: uma avaliação rápida, um conjunto numerado de recomendações, os processos e marcos do desenvolvimento que a pesquisa já estabelece para aquela idade, depois as duas seções especulativas — como a IA pode atrapalhar e como pode ajudar —, seguidas de leituras complementares. Um exemplo trabalhado para 15–17 anos em raciocínio e metacognição recomenda pedir ao adolescente uma primeira tentativa e um nível de confiança declarado antes de permitir a IA, e então fazê-lo usar o retorno da IA sobre o próprio rascunho para encontrar evidências faltantes ou justificativas fracas. As entradas podem ser baixadas em PDF.
+Cada entrada tem a mesma forma: uma avaliação rápida, um conjunto numerado de recomendações, os processos e marcos do desenvolvimento que a pesquisa já estabelece para aquela idade, depois as duas seções especulativas — como a IA pode atrapalhar e como pode ajudar —, seguidas de leituras complementares. Um exemplo trabalhado para 15–17 anos em raciocínio e metacognição recomenda pedir ao adolescente uma primeira tentativa e um nível de confiança declarado antes de permitir a IA, e então fazê-lo usar o [[ai-feedback-quality|retorno da IA]] sobre o próprio rascunho para encontrar evidências faltantes ou justificativas fracas. As entradas podem ser baixadas em PDF.
 
 ## Para quem é
 
@@ -48,7 +48,7 @@ Para professores da [[early-childhood-elementary-ai-education|educação infanti
 
 ## Notas e ressalvas
 
-O guia é honesto sobre seu próprio status. Sua autoria chama as entradas de hipóteses construídas por raciocínio abdutivo a partir da ciência do desenvolvimento consolidada e de pesquisas iniciais, muitas vezes pequenas, sobre IA — não orientação conclusiva, pois evidências sistemáticas sobre como a IA molda uma mente em desenvolvimento podem levar uma década. A ferramenta modela uma deliberação cuidadosa em vez de relatar efeitos.
+O guia é honesto sobre seu próprio status. Sua autoria chama as entradas de hipóteses construídas por raciocínio abdutivo a partir da [[developmental-psychology|ciência do desenvolvimento]] consolidada e de pesquisas iniciais, muitas vezes pequenas, sobre IA — não orientação conclusiva, pois evidências sistemáticas sobre como a IA molda uma mente em desenvolvimento podem levar uma década. A ferramenta modela uma deliberação cuidadosa em vez de relatar efeitos.
 
 Mais dois limites importam para o ensino. As recomendações são provocações de design, não intervenções testadas; nada no site relata um resultado. E a estrutura por faixas etárias impõe uma grade grossa a um desenvolvimento que varia dentro das faixas, entre culturas e entre contextos, o que o próprio guia reconhece.
 

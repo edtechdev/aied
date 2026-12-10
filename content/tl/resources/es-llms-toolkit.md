@@ -1,7 +1,7 @@
 ---
 title: "ES-LLMs Research Toolkit"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ang MIT-licensed na reproducibility toolkit para sa ES-LLMs tutoring architecture: mga pedagogical rule, isang 24-scenario na safety benchmark, isang simulator ng synthetic na mag-aaral, mga rubrik sa ebalwasyon, at isang multi-LLM judge."
 url: https://github.com/nizamkadirteach/aied2026-es-llms
@@ -32,7 +32,7 @@ translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi 
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
-**ES-LLMs Research Toolkit** ang opisyal na reproducibility repository para sa [[intelligent-tutoring|intelligent tutoring]] architecture na inilarawan sa [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], na naghihiwalay ng mga pedagogical na desisyon mula sa pananalita ng isang sagot. MIT-licensed ang code at inayos bilang research toolkit kaysa isang maipapatupad na tutor: naglalaman ito ng rule-based orchestrator at mga specialized agent, isang 24-scenario na pedagogical safety benchmark, isang Monte Carlo simulator na may apat na synthetic na archetype ng mag-aaral, isang multi-LLM judge na may pitong-dimensyon na rubrik, at ang mga materyal sa ebalwasyon ng tao na ginamit sa papel.
+**ES-LLMs Research Toolkit** ang opisyal na reproducibility repository para sa [[intelligent-tutoring|intelligent tutoring]] architecture na inilarawan sa [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], na naghihiwalay ng mga [[pedagogy|pedagogical]] na desisyon mula sa pananalita ng isang sagot. MIT-licensed ang code at inayos bilang research toolkit kaysa isang maipapatupad na tutor: naglalaman ito ng rule-based orchestrator at mga specialized agent, isang 24-scenario na [[pedagogical-safety|pedagogical safety]] benchmark, isang Monte Carlo [[simulation|simulator]] na may apat na synthetic na archetype ng mag-aaral, isang multi-LLM judge na may pitong-dimensyon na rubrik, at ang mga materyal sa ebalwasyon ng tao na ginamit sa papel.
 
 ## Ano ang magagawa mo rito
 
@@ -40,7 +40,7 @@ Taglay ng `benchmark` folder ang 24-scenario na safety set, kabilang ang mga kas
 
 ## Para kanino ito
 
-Mga mananaliksik na nagnanais i-reproduce o hamunin ang mga paghahambing sa papel, at mga developer na gumagawa ng isang [[llm|LLM]] tutor na mabigat sa constraint at nagnanais ng halimbawang nagawa na ng isang deterministic orchestrator na may isang hakbang sa pag-render. Maaaring basahin ng mga instructional designer ang mga rule at rubrik upang makita kung ano ang hitsura ng isang auditable na [[agentic-ai|multi-agent]] tutoring policy, ngunit ang repository ay hindi isang aplikasyong handa na sa kurso.
+Mga mananaliksik na nagnanais i-reproduce o hamunin ang mga paghahambing sa papel, at mga developer na gumagawa ng isang [[llm|LLM]] tutor na mabigat sa constraint at nagnanais ng halimbawang nagawa na ng isang deterministic orchestrator na may isang hakbang sa pag-render. Maaaring basahin ng mga instructional designer ang mga rule at [[rubrics|rubrik]] upang makita kung ano ang hitsura ng isang auditable na [[agentic-ai|multi-agent]] tutoring policy, ngunit ang repository ay hindi isang aplikasyong handa na sa kurso.
 
 ## Mga tala at pag-iingat
 

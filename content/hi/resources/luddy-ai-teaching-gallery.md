@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## इसके साथ आप क्या कर सकते हैं
 
-पाठ्यक्रम डिज़ाइन के लिए सबसे मज़बूत प्रविष्टि **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) है, एक AI सलाहकार जो एक पाठ्यक्रम का ऑडिट लगभग 45 मिनट में करता है। यह हर मूल्यांकित तत्व को *Bedrock* में छाँटता है — वह कार्य जो छात्रों को बिना सहायता के स्वयं करना है — और *Signature* में, जहाँ AI सहयोगी है, फिर हर एक को AI-प्रतिस्थापन जोखिम के लिए आँकता है। यह बड़ी परियोजनाओं का परीक्षण आलसी AI और चतुर छात्र के सामने करता है, और Strategic Audit Report पर समाप्त होता है जिसमें हर असाइनमेंट के लिए चिपकाने-योग्य AI-स्थिति भाषा होती है। पेज बताता है कि हर ग्रेड पर कोई मनुष्य हस्ताक्षर करता है, कि कोई AI डिटेक्टर उपयोग नहीं होता, और यह IU के डेटा नियमों के भीतर काम करता है।
+[[learning-design|पाठ्यक्रम डिज़ाइन]] के लिए सबसे मज़बूत प्रविष्टि **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) है, एक AI सलाहकार जो एक पाठ्यक्रम का ऑडिट लगभग 45 मिनट में करता है। यह हर मूल्यांकित तत्व को *Bedrock* में छाँटता है — वह कार्य जो छात्रों को बिना सहायता के स्वयं करना है — और *Signature* में, जहाँ AI सहयोगी है, फिर हर एक को AI-प्रतिस्थापन जोखिम के लिए आँकता है। यह बड़ी परियोजनाओं का परीक्षण आलसी AI और चतुर छात्र के सामने करता है, और Strategic Audit Report पर समाप्त होता है जिसमें हर असाइनमेंट के लिए चिपकाने-योग्य AI-स्थिति भाषा होती है। पेज बताता है कि हर ग्रेड पर कोई मनुष्य हस्ताक्षर करता है, कि कोई AI डिटेक्टर उपयोग नहीं होता, और यह IU के डेटा नियमों के भीतर काम करता है।
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) इसका छात्र-केंद्रित समकक्ष है: एक AI उत्तर का संरचित ऑडिट, जिसमें अधिगमी पहले अपना उत्तर लिखता है, एक सोच-समझकर [[prompt-engineering|प्रॉम्प्ट]] बनाता है, अंकित करता है कि आउटपुट में क्या सही और क्या गलत है, उसे अंक देता है और सुधारता है। यह एक "AI Use Note" निर्यात करता है जिसमें दर्ज होता है कि अधिगमी ने क्या स्वीकारा और क्या अस्वीकार किया, जो इसे अंक के बजाय [[process-oriented-assessment|प्रक्रिया]] का रिकॉर्ड बनाता है और [[ai-literacy|AI साक्षरता]] की ओर एक ठोस रास्ता।
 

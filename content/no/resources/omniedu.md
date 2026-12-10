@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:46:59-05:00"
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Åpne grunnmodeller for K–12 på 4B, 9B og 27B, utgitt sammen med instruksjonsmiksen, datapipelinen, finjusteringsoppsettet og et verktøysett for evaluering."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
@@ -45,4 +48,4 @@ Undervisere og forskere som vil ha en reproduserbar K–12-baseline de kan inspi
 
 ## Merknader og forbehold
 
-Koden er Apache-2.0; vektene og hvert tredjeparts datasett og hver tredjeparts benchmark beholder sine egne lisenser, så kommersiell bruk krever egen gjennomgang. En mindre FP8-nedlasting garanterer ikke lavere minnebruk ved servering — Transformers kan dekomprimere de blokkvise FP8-vektene ved lasting, og derfor peker repoet på vLLM for det formatet, mens visjonstårnet forblir ukvantisert. Forfatterne oppgir at [[benchmark|benchmarker]] ikke etablerer læringsgevinster i klasserommet, og at resultatene må gjennomgås av en underviser før de brukes med konsekvenser. Deres egne resultater er ujevne: en proprietær modell leder fortsatt på seiersraten for støtteoppgaver, og diagnostisering av kunnskapstilstand når bare opp mot 54 %.
+Koden er Apache-2.0; vektene og hvert tredjeparts datasett og hver tredjeparts benchmark beholder sine egne lisenser, så kommersiell bruk krever egen gjennomgang. En mindre FP8-nedlasting garanterer ikke lavere minnebruk ved servering — Transformers kan dekomprimere de blokkvise FP8-vektene ved lasting, og derfor peker repoet på vLLM for det formatet, mens visjonstårnet forblir ukvantisert. Forfatterne oppgir at [[benchmark|benchmarker]] ikke etablerer [[learning-gains|læringsgevinster]] i klasserommet, og at resultatene må gjennomgås av en underviser før de brukes med konsekvenser. Deres egne resultater er ujevne: en proprietær modell leder fortsatt på seiersraten for støtteoppgaver, og diagnostisering av kunnskapstilstand når bare opp mot 54 %.

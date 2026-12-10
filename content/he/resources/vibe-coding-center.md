@@ -6,7 +6,7 @@ summary: "מדריך שדה למחנכים לבניית אתר חינוכי סט
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
-**The Vibe-Coding Center** הוא מדריך שדה חינמי של Miguel Guhlin למורה שרוצה לבנות ב[[vibe-coding|קידוד אווירה]] אתר חינוכי סטטי קטן עם עוזר קידוד מבוסס בינה מלאכותית — כרטיס יציאה, חידון, תיק עבודות כיתתי — בלי לשלוח יחד איתו מפתח API חשוף או נתוני סטודנטים.
+**The Vibe-Coding Center** הוא מדריך שדה חינמי של Miguel Guhlin ל[[teacher-role|מורה]] שרוצה לבנות ב[[vibe-coding|קידוד אווירה]] אתר חינוכי סטטי קטן עם עוזר קידוד מבוסס בינה מלאכותית — כרטיס יציאה, חידון, תיק עבודות כיתתי — בלי לשלוח יחד איתו מפתח API חשוף או נתוני סטודנטים.
 
 ## מה אפשר לעשות איתו
 
@@ -47,7 +49,7 @@ updated: "2026-11-29T11:25:55-05:00"
 
 ## למי זה מיועד
 
-מורים ו[[learning-design|מעצבי הוראה]] ב-K-12 ובהשכלה גבוהה שיכולים לתאר את הכלי שהם רוצים ומוכנים לבדוק מה העוזר הפיק. הוא מתאים גם למחלקה שרוצה רשימת בדיקה משותפת אחת לפני שמישהו מפרסם כלי לסטודנטים, ולמרצים שמלמדים [[ai-literacy|אוריינות בינה מלאכותית]] דרך בנייה ולא דרך ביקורת.
+מורים ו[[learning-design|מעצבי הוראה]] ב-[[k-12|K-12]] וב[[higher-ed|השכלה גבוהה]] שיכולים לתאר את הכלי שהם רוצים ומוכנים לבדוק מה העוזר הפיק. הוא מתאים גם למחלקה שרוצה רשימת בדיקה משותפת אחת לפני שמישהו מפרסם כלי לסטודנטים, ולמרצים שמלמדים [[ai-literacy|אוריינות בינה מלאכותית]] דרך בנייה ולא דרך ביקורת.
 
 ## הערות ואזהרות
 

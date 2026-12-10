@@ -1,7 +1,7 @@
 ---
 title: "Moodle-vraagtype AI Text"
 created: "2026-11-12T19:26:00-05:00"
-updated: "2026-11-16T19:24:14-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een open-source Moodle-vraagtype (GPL v3) dat antwoorden in vrije tekst beoordeelt met een groot taalmodel op basis van een prompt per vraag en een optioneel beoordelingsschema, met OpenAI, Azure of een zelfgehost Ollama-model, en dat de AI-feedback aan een menselijke beoordelaar toont."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Moodle-beheerders en -ontwikkelaars die de site al draaien, docenten die AI-beoo
 
 ## Notities en kanttekeningen
 
-Open source onder GPL v3 of later, maar gratis betekent niet gratis om te draaien: iemand betaalt voor de model-API, en de kwaliteit van de beoordeling hangt af van modelkeuze en promptontwerp. Vrije-tekstantwoorden verlaten de Moodleserver wanneer een externe aanbieder wordt gebruikt, dus de dataovereenkomst van de instelling bepaalt wat mag worden verstuurd; de zelfgehoste Ollama-route bestaat voor sites die het werk van studenten niet naar buiten kunnen sturen. De repository vermeldt geen gepubliceerde nauwkeurigheids- of overeenstemmingsstudie, dus de plugin moet niet worden aangenomen in de veronderstelling dat LLM-beoordeling gelijk is aan menselijke beoordeling — [[assessment-validity|validiteit]] moet lokaal tegen menselijke scores worden vastgesteld voordat een cijfer gewicht draagt. De bijbehorende gedragingen zijn een harde afhankelijkheid: alleen het vraagtype installeren laat vragen onbeoordeelbaar.
+[[open-source|Open source]] onder GPL v3 of later, maar gratis betekent niet gratis om te draaien: iemand betaalt voor de model-API, en de kwaliteit van de beoordeling hangt af van modelkeuze en [[prompt-engineering|promptontwerp]]. Vrije-tekstantwoorden verlaten de Moodleserver wanneer een externe aanbieder wordt gebruikt, dus de dataovereenkomst van de instelling bepaalt wat mag worden verstuurd; de zelfgehoste Ollama-route bestaat voor sites die het werk van studenten niet naar buiten kunnen sturen. De repository vermeldt geen gepubliceerde nauwkeurigheids- of overeenstemmingsstudie, dus de plugin moet niet worden aangenomen in de veronderstelling dat [[llm|LLM-beoordeling]] gelijk is aan menselijke beoordeling — [[assessment-validity|validiteit]] moet lokaal tegen menselijke scores worden vastgesteld voordat een cijfer gewicht draagt. De bijbehorende gedragingen zijn een harde afhankelijkheid: alleen het vraagtype installeren laat vragen onbeoordeelbaar.

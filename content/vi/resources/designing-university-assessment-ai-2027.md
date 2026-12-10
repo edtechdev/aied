@@ -17,7 +17,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [assessment-validity, authentic-assessment, rubrics, evaluative-judgment, academic-integrity, human-ai-collaboration, ai-literacy, feedback-literacy, generative-ai, learning-analytics, curriculum-design, equity-in-ai-education, metacognition, trust]
-updated: "2026-11-24T18:00:10-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/designing-university-assessment-ai-2027"
 source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
@@ -31,13 +31,13 @@ ai_assist:
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-Một cuốn tuyển tập mở miễn phí từ Routledge (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), coi AI sinh (generative AI) là điều kiện mà đánh giá phải vận hành bên trong chứ không phải vấn đề mà nó có thể giải quyết. Mười tám chương trong ba phần, do Center for Research in Assessment and Digital Learning thuộc Deakin University hiệu đính, nhắm đến giảng viên, người đứng đầu chương trình, nhà thiết kế đánh giá và hoạch định chính sách cấp tổ chức.
+Một cuốn tuyển tập mở miễn phí từ Routledge (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), coi [[generative-ai|AI sinh]] (generative AI) là điều kiện mà đánh giá phải vận hành bên trong chứ không phải vấn đề mà nó có thể giải quyết. Mười tám chương trong ba phần, do Center for Research in Assessment and Digital Learning thuộc Deakin University hiệu đính, nhắm đến giảng viên, người đứng đầu chương trình, nhà thiết kế đánh giá và hoạch định chính sách cấp tổ chức.
 
 ## Lập luận mà cuốn sách đưa ra
 
 Tuyên định khung do Thomas Corbin trình bày trong lời giới thiệu là: [[assessment|đánh giá]] sau AI sinh là một wicked problem theo nghĩa của Rittel và Webber. Các mục đích cạnh tranh như đảm bảo chất lượng, hỗ trợ học tập và cấp chứng nhận không thể dung hòa hoàn toàn, và mỗi nỗ lực khắc phục một khía cạnh lại định hình lại khía cạnh khác. Vì vậy, những phản ứng thường thấy trước sự không chắc chắn, nghĩa là chính sách rõ ràng hơn, quy tắc chặt chẽ hơn và thiết kế chính xác hơn, là không đủ nếu chỉ dựa vào chúng. Sự biến thiên giữa các tổ chức, khóa học và nhiệm vụ là một đặc điểm mong đợi của tình trạng này, chứ không phải một thất bại tạm thời trong phối hợp.
 
-Ba cam kết nảy sinh. Biến mọi quyết định thiết kế thành một sự đánh đổi rõ ràng được biện minh dựa trên bối cảnh, mục đích và ràng buộc của nhiệm vụ. Phân biệt một nhiệm vụ nhằm bảo đảm tính độc lập trong sản xuất thông qua giám sát, đánh giá bằng lời nói hay phát hiện, hay nhằm phán xét sự đóng góp trong công việc gắn liền với AI. Coi các chương là nguồn cho phán đoán theo tình huống chứ không phải mô hình để áp dụng trọn vẹn.
+Ba cam kết nảy sinh. Biến mọi quyết định thiết kế thành một sự đánh đổi rõ ràng được biện minh dựa trên bối cảnh, mục đích và ràng buộc của nhiệm vụ. Phân biệt một nhiệm vụ nhằm bảo đảm tính độc lập trong sản xuất thông qua giám sát, [[oral-assessment|đánh giá bằng lời nói]] hay phát hiện, hay nhằm phán xét sự đóng góp trong công việc gắn liền với AI. Coi các chương là nguồn cho phán đoán theo tình huống chứ không phải mô hình để áp dụng trọn vẹn.
 
 ## Phần I: nền tảng khái niệm và lý thuyết
 
@@ -45,8 +45,8 @@ Ba cam kết nảy sinh. Biến mọi quyết định thiết kế thành một 
 - **Học là chuyện tập thể, vậy đánh giá cũng vậy** (Fawns, chương 2). Sinh viên hiếm khi học cô lập khỏi con người hay công nghệ, nhưng đánh giá thưởng cho thành tựu cá nhân. Thiết kế cho sự đóng góp vào một nỗ lực chung, lấy mẫu tác phẩm qua các tình huống thay vì chấm một sản phẩm duy nhất, và thay tính toàn vẹn dựa trên quy tắc và phát hiện bằng đối thoại về thực hành đạo đức.
 - **Đo lường đi trước an ninh** (Lodge, Bearman, Corbin và Dawson, chương 3). Mọi đánh giá đều là suy luận từ sản phẩm quan sát được đến việc học không quan sát được, và AI phá vỡ giả định rằng sản phẩm là đại diện đáng tin. Nêu rõ suy luận mà mỗi nhiệm vụ hỗ trợ và liệu AI đã thay đổi cấu trúc cần đo hay chưa trước khi quyết định hình thức, quyền cho phép hay tiêu chí.
 - **Tính nguyên bản là khái niệm nghèo nàn** (Luo, chương 4). Chính sách hiện tại coi bất kỳ việc dùng AI là làm xâm hại tác phẩm nguyên bản, điều này tái sản xuất mô hình tác giả đơn độc thế kỷ XVIII. Định nghĩa lại tính nguyên bản cho từng nhiệm vụ bằng cách hỏi việc dùng AI có khiến các kết quả dự định không thể thể hiện được không, và viết lại ngôn ngữ khai báo thoát khỏi khuôn khổ trừng trị.
-- **Phản hồi là sự công nhận, không chỉ là thông tin** (Tai, Corbin và Flenady, chương 5). Phản hồi hiệu quả xác nhận địa vị xã hội của người học và người dạy, điều mà mô hình không thể làm. Dành tương tác giữa người với người cho những khoảnh khắc công nhận, giữ tính liên tục với một người chấm qua các nhiệm vụ nối tiếp nhau, và đánh chuyển nhận xét tự động hóa được thay vì phán xét.
-- **Tri thức khó biết** (McArthur, chương 6). Giáo dục đại học liên quan đến tri thức gây tranh cãi, gắn với thân thể, đòi hỏi một người biết, trong khi phần mềm khớp văn bản lại kiểm tra thông tin. Ngừng trình bày báo cáo tương đồng như phát hiện đạo văn, định hình lại quyền sở hữu thành trách nhiệm tuyển chọn, và để giải thích vẫn là nhiệm vụ của sinh viên ngay cả khi được phép dùng AI.
+- **Phản hồi là sự công nhận, không chỉ là thông tin** (Tai, Corbin và Flenady, chương 5). Phản hồi hiệu quả xác nhận địa vị xã hội của người học và [[teacher-role|người dạy]], điều mà mô hình không thể làm. Dành tương tác giữa người với người cho những khoảnh khắc công nhận, giữ tính liên tục với một người chấm qua các nhiệm vụ nối tiếp nhau, và đánh chuyển nhận xét tự động hóa được thay vì phán xét.
+- **Tri thức khó biết** (McArthur, chương 6). [[higher-ed|Giáo dục đại học]] liên quan đến tri thức gây tranh cãi, [[embodied-learning|gắn với thân thể]], đòi hỏi một người biết, trong khi phần mềm khớp văn bản lại kiểm tra thông tin. Ngừng trình bày báo cáo tương đồng như [[ai-detection|phát hiện đạo văn]], định hình lại quyền sở hữu thành trách nhiệm tuyển chọn, và để giải thích vẫn là nhiệm vụ của sinh viên ngay cả khi được phép dùng AI.
 
 ## Phần II: những hiểu biết thực chứng
 
@@ -58,8 +58,8 @@ Ba cam kết nảy sinh. Biến mọi quyết định thiết kế thành một 
 
 ## Phần III: những tương lai có thể
 
-- **Đánh giá bằng lời nói là sư phạm quan hệ** (Matthews, chương 12). Đánh giá bền vững cung cấp mục đích và đánh giá bằng lời nói cung cấp bối cảnh, nhưng chỉ khi được thực hiện như đối thoại chứ không phải xác minh danh tính. Yêu cầu lập luận và tương tác trực tiếp thay vì bài viết đọc nguyên văn, và quản lý rõ ràng sự đánh đổi giữa độ tin cậy và thăm dò.
-- **Nhân bản hóa là thước đo** (Nieminen và Bearman, chương 13). Cuộc tranh luận tập trung vào độ hiệu lực và kỹ năng tương lai, bỏ qua những gì đánh giá làm với sinh viên với tư cách con người. Giao AI cho phản hồi chỉnh sửa, thiết kế lại tự đánh giá thành một quá trình liên tục, và kiểm toán các thực hành an ninh nghi ngờ sinh viên khuyết tật và thiểu số một cách không tỷ lệ.
+- **Đánh giá bằng lời nói là [[pedagogy|sư phạm]] quan hệ** (Matthews, chương 12). Đánh giá bền vững cung cấp mục đích và đánh giá bằng lời nói cung cấp bối cảnh, nhưng chỉ khi được thực hiện như đối thoại chứ không phải xác minh danh tính. Yêu cầu lập luận và tương tác trực tiếp thay vì bài viết đọc nguyên văn, và quản lý rõ ràng sự đánh đổi giữa độ tin cậy và thăm dò.
+- **Nhân bản hóa là thước đo** (Nieminen và Bearman, chương 13). Cuộc tranh luận tập trung vào độ hiệu lực và kỹ năng tương lai, bỏ qua những gì đánh giá làm với sinh viên với tư cách con người. Giao AI cho phản hồi chỉnh sửa, thiết kế lại [[self-assessment|tự đánh giá]] thành một quá trình liên tục, và kiểm toán các thực hành an ninh nghi ngờ sinh viên khuyết tật và thiểu số một cách không tỷ lệ.
 - **Đánh giá chọn công cụ nào được đưa vào** (Swiecki, chương 14). Công cụ là nền tảng của hành động, vì vậy cho phép hoặc cấm chúng luôn là một quyết định thiết kế. Kết nối công cụ mà người học đã dùng, thu thập prompt và các bản sửa đổi cùng với sản phẩm, và dùng phát lại để suy ngẫm thay vì giám sát.
 - **Hào quang cần một lý biện** (Pepperell, chương 15). Các hạn chế về AI mang theo uy quyền gắn với nguồn gốc, và uy quyền đó chỉ hiệu lực ở nơi ma sát phục vụ việc học. Biện minh mọi hạn chế bằng cách việc học vận hành thế nào, nói cho sinh viên biết nó bảo vệ điều gì, và cân đo chi phí đưa vào của đánh giá thời gian thực bắt buộc.
 - **Ghi nguồn thay thế tuân thủ trích dẫn** (Eaton, chương 16). Trích dẫn là yêu cầu kỹ thuật gắn với hệ thống xuất bản hàng hóa hóa, trong khi attribution là một thái độ đạo đức thừa nhận dòng chảy trí tuệ. Tách việc chấm điểm khỏi tỉ mỉ về phong cách và hỏi sinh viên ai và điều gì đã định hình tư duy của họ.
@@ -72,18 +72,18 @@ Ba cam kết nảy sinh. Biến mọi quyết định thiết kế thành một 
 - **Quá trình hơn sản phẩm.** Sổ ghi bằng chứng, bản nháp, bảo vệ bằng lời nói, phiên phát lại và các bản tự sự phản ánh lặp lại như cách làm cho công việc hiện hữu.
 - **Ma sát là vật liệu thiết kế.** Một số chương lập luận rằng sự vật lộn, sai lầm và không chắc chắn mới là thứ việc học đòi hỏi, và loại bỏ chúng là loại bỏ lý do của nhiệm vụ.
 - **Đảm bảo quan hệ.** Tương tác giữa giáo viên và sinh viên, được duy trì theo thời gian, được đề xuất như cơ chế kiểm tra mà phát hiện không thể cung cấp.
-- **Công bằng là thời gian và vật chất.** Thời hạn, gánh nặng chăm sóc, khuyết tật và khả năng tiếp cận các mô hình trả phí quyết định ai có thể được phép làm việc không nhờ AI.
+- **[[equity-in-ai-education|Công bằng]] là thời gian và vật chất.** Thời hạn, gánh nặng chăm sóc, khuyết tật và khả năng tiếp cận các mô hình trả phí quyết định ai có thể được phép làm việc không nhờ AI.
 - **Trách nhiệm, không phải tính nguyên bản.** Quy về nguồn và tuyển chọn thay thế các bài kiểm tra độ tinh khiết làm tiêu chuẩn phán xét công việc có AI hỗ trợ.
 
 ## Nơi cuốn sách hạn chế
 
 Hầu hết các chương mang tính khái niệm hoặc lý thuyết, và một số rút bằng chứng từ cùng một nhóm nhỏ các nghiên cứu được trích dẫn. Chỉ một vài báo cáo dữ liệu gốc, và nơi đó mẫu còn khiêm tốn: tám người tham gia hội thảo ở chương 7, mười một người được phỏng vấn ở chương 9, hai mươi sáu sinh viên đằng sau các vignette ở chương 10, và nghiên cứu tình huống mười chương trình ở chương 8. Các con số nêu ở nơi khác thuộc về nghiên cứu của người khác.
 
-Tuyển tập cũng mang tính Úc và Anh rất mạnh trong các tham chiếu chính sách, và nó lập luận nhiều hơn là đo lường. Chương 17 cố tình mang tính suy đoán, chương 3 cảnh báo rằng làn thứ hai của mô hình hai làn chưa được hiểu, và chương 8 là bản tường thuật triển khai của một tổ chức. Chi phí, quản trị nền tảng và khu vực K-12 nhận được ít quan tâm.
+Tuyển tập cũng mang tính Úc và Anh rất mạnh trong các tham chiếu chính sách, và nó lập luận nhiều hơn là đo lường. Chương 17 cố tình mang tính suy đoán, chương 3 cảnh báo rằng làn thứ hai của mô hình hai làn chưa được hiểu, và chương 8 là bản tường thuật triển khai của một tổ chức. Chi phí, quản trị nền tảng và khu vực [[k-12|K-12]] nhận được ít quan tâm.
 
 ## Bạn có thể làm gì với nó
 
-Đọc phần khớp với vai trò của bạn. Giảng viên sẽ được nhiều nhất từ chương 1, 4, 6, 11 và 16 về kết quả, tính nguyên bản, tri thức, quy trình làm việc và quy về nguồn. Người đứng đầu chương trình nên bắt đầu với chương 3, 8 và 18 về suy luận, thiết kế toàn chương trình và lập bản đồ ràng buộc. Nhà thiết kế đánh giá và nhà thiết kế học tập sẽ thấy chương 2, 5, 9, 12, 14 và 15 hành động được nhất. Bất kỳ ai xây dựng chính sách nên đọc chương 7 về lý do lời khuyên thất bại và chương 17 về nơi đầu hàng đưa đến.
+Đọc phần khớp với vai trò của bạn. Giảng viên sẽ được nhiều nhất từ chương 1, 4, 6, 11 và 16 về kết quả, tính nguyên bản, tri thức, quy trình làm việc và quy về nguồn. Người đứng đầu chương trình nên bắt đầu với chương 3, 8 và 18 về suy luận, thiết kế toàn chương trình và lập bản đồ ràng buộc. Nhà thiết kế đánh giá và nhà thiết kế học tập sẽ thấy chương 2, 5, 9, 12, 14 và 15 hành động được nhất. Bất kỳ ai xây dựng chính sách nên đọc chương 7 về lý do lời khuyên thất bại và chương 17 về nơi [[cognitive-surrender|đầu hàng]] đưa đến.
 
 ## Dành cho ai
 

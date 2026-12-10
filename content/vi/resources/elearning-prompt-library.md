@@ -1,14 +1,14 @@
 ---
 title: "Thư viện Prompt eLearning và ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Hai kho thiết kế giảng dạy của Sunil Iyer: một thư viện prompt gồm 22 prompt AI sao chép-dán, mỗi prompt được gắn thẻ lý thuyết học tập mà nó áp dụng, và ActionMap Prompt Studio, công cụ chỉ chạy trên trình duyệt biến một mục tiêu hiệu suất và một SOP thành prompt JSON rồi hiển thị câu trả lời của mô hình trong một khung cố định, dễ tiếp cận."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-**Thư viện Prompt eLearning** là một kho GitHub của Sunil Iyer thu thập [[prompt-engineering|prompt AI]] viết cho nhà thiết kế giảng dạy, nhà phát triển eLearning và quản lý dự án L&D. 22 tệp prompt nằm trong 7 thư mục danh mục — thiết kế giảng dạy, phát triển nội dung, Articulate Storyline và Rise, đánh giá, quản lý dự án, QA và rà soát, và đa phương tiện AI. Mỗi tệp là một khối sao chép-dán với các ô giữ chỗ trong ngoặc, và mỗi tệp nêu tên lý thuyết học tập mà nó áp dụng; một tài liệu tham khảo đi kèm liệt kê 60 lý thuyết trong 6 nhóm. Cách đặt vấn đề của tác giả là prompt chung chung tạo ra nội dung trông như đang dạy học mà không bám vào cách con người học, và việc gắn thẻ mọi prompt bằng một lý thuyết được nêu tên chính là điều làm bộ này dùng được.
+**Thư viện Prompt eLearning** là một kho GitHub của Sunil Iyer thu thập [[prompt-engineering|prompt AI]] viết cho nhà thiết kế giảng dạy, nhà phát triển eLearning và quản lý dự án L&D. 22 tệp prompt nằm trong 7 thư mục danh mục — [[learning-design|thiết kế giảng dạy]], phát triển nội dung, Articulate Storyline và Rise, đánh giá, quản lý dự án, QA và rà soát, và đa phương tiện AI. Mỗi tệp là một khối sao chép-dán với các ô giữ chỗ trong ngoặc, và mỗi tệp nêu tên [[learning-theories|lý thuyết học tập]] mà nó áp dụng; một tài liệu tham khảo đi kèm liệt kê 60 lý thuyết trong 6 nhóm. Cách đặt vấn đề của tác giả là prompt chung chung tạo ra nội dung trông như đang dạy học mà không bám vào cách con người học, và việc gắn thẻ mọi prompt bằng một lý thuyết được nêu tên chính là điều làm bộ này dùng được.
 
-**ActionMap Prompt Studio** là công cụ đồng hành chỉ chạy trên trình duyệt của cùng tác giả, tại [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Nó nhận một mục tiêu hiệu suất và một quy trình nguồn, chọn một lý thuyết chính và một lý thuyết phụ từ cùng bộ 60 lý thuyết, rồi lắp ghép một prompt tổng với đầu ra bị giới hạn ở JSON. Prompt được sao chép thủ công vào Gemini, Claude hoặc ChatGPT; câu trả lời được dán ngược lại; và một khung khóa học cố định hiển thị nó thành một tệp `.html` duy nhất tự chứa. Không có gì chạy trên máy chủ và không dùng khóa API nào.
+**ActionMap Prompt Studio** là công cụ đồng hành chỉ chạy trên trình duyệt của cùng tác giả, tại [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Nó nhận một mục tiêu hiệu suất và một quy trình nguồn, chọn một lý thuyết chính và một lý thuyết phụ từ cùng bộ 60 lý thuyết, rồi lắp ghép một prompt tổng với đầu ra bị giới hạn ở JSON. Prompt được sao chép thủ công vào Gemini, Claude hoặc [[generative-ai|ChatGPT]]; câu trả lời được dán ngược lại; và một khung khóa học cố định hiển thị nó thành một tệp `.html` duy nhất tự chứa. Không có gì chạy trên máy chủ và không dùng khóa API nào.
 
 ## Bạn có thể làm gì với nó
 
@@ -49,7 +51,7 @@ Kho của nó gồm 2 bản xuất được tạo từ một tài liệu nguồn
 
 ## Dành cho ai
 
-Nhà thiết kế giảng dạy và nhà phát triển công nghệ giáo dục muốn có điểm khởi đầu được gắn thẻ lý thuyết thay vì một hộp prompt trống, và các đội L&D đang xây khóa học Articulate Rise hoặc Storyline. Nó phù hợp với người đã biết lý thuyết nào hợp với dự án và muốn bộ khung prompt. Đây là bộ sản xuất chuyên nghiệp nhắm vào học tập của người lớn và tại nơi làm việc, không phải công cụ lớp học cho học sinh.
+Nhà thiết kế giảng dạy và nhà phát triển công nghệ giáo dục muốn có điểm khởi đầu được gắn thẻ lý thuyết thay vì một hộp prompt trống, và các đội L&D đang xây khóa học Articulate Rise hoặc Storyline. Nó phù hợp với người đã biết lý thuyết nào hợp với dự án và muốn bộ khung prompt. Đây là bộ sản xuất chuyên nghiệp nhắm vào học tập của người lớn và [[professional-training|tại nơi làm việc]], không phải công cụ lớp học cho học sinh.
 
 Studio phù hợp với cùng người đó ở giai đoạn sau, khi sản phẩm bàn giao là một kịch bản chứ không phải một tài liệu. Nó yêu cầu một quy trình nguồn, nên nó là công cụ nơi làm việc hoặc tuân thủ trước khi là công cụ giảng dạy.
 

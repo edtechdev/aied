@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:55-05:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "מודלי בסיס פתוחים ל-K–12 בנפחים 4B, 9B ו-27B, המשוחררים יחד עם תערובת ההוראות, צינור הנתונים, תצורת הכוונון העדין וערכת כלים להערכה."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## הערות ואזהרות
 
-הקוד ברישיון Apache-2.0; המשקולות וכל מערך נתונים ובנצ'מרק של צד שלישי שומרים על הרישיונות שלהם, ולכן פריסה מסחרית מחייבת בדיקה נפרדת. הורדת FP8 קטנה יותר אינה מבטיחה זיכרון הגשה נמוך יותר — Transformers עשוי לפרוס את משקולות ה-FP8 הבלוקיות בעת הטעינה, ולכן המאגר מפנה ל-vLLM עבור הפורמט הזה, ומגדל הראייה נשאר ללא כימוי. המחברים מציינים שציוני [[benchmark|בנצ'מרק]] אינם מוכיחים רווחי למידה בכיתה, ושהפלטים מחייבים סקירה של מחנך לפני שימוש בעל השלכות. התוצאות שהם עצמם מדווחים אינן אחידות: מודל קנייני עדיין מוביל בשיעור הניצחונות בפיגום, ואבחון מצב הידע מגיע לשיא של כ-54%.
+הקוד ברישיון Apache-2.0; המשקולות וכל מערך נתונים ובנצ'מרק של צד שלישי שומרים על הרישיונות שלהם, ולכן פריסה מסחרית מחייבת בדיקה נפרדת. הורדת FP8 קטנה יותר אינה מבטיחה זיכרון הגשה נמוך יותר — Transformers עשוי לפרוס את משקולות ה-FP8 הבלוקיות בעת הטעינה, ולכן המאגר מפנה ל-vLLM עבור הפורמט הזה, ומגדל הראייה נשאר ללא כימוי. המחברים מציינים שציוני [[benchmark|בנצ'מרק]] אינם מוכיחים [[learning-gains|רווחי למידה]] בכיתה, ושהפלטים מחייבים סקירה של מחנך לפני שימוש בעל השלכות. התוצאות שהם עצמם מדווחים אינן אחידות: מודל קנייני עדיין מוביל בשיעור הניצחונות בפיגום, ואבחון מצב הידע מגיע לשיא של כ-54%.

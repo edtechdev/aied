@@ -6,7 +6,7 @@ summary: "Przewodnik terenowy dla edukatora po budowaniu statycznej strony eduka
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-**The Vibe-Coding Center** to bezpłatny przewodnik terenowy Miguela Guhlina dla nauczyciela, który chce zbudować w trybie [[vibe-coding|vibe codingu]] małą statyczną stronę edukacyjną z asystentem kodującym AI — bilet wyjściowy, quiz, portfolio klasy — bez wysyłania razem z nią odsłoniętego klucza API ani danych studentów.
+**The Vibe-Coding Center** to bezpłatny przewodnik terenowy Miguela Guhlina dla [[teacher-role|nauczyciela]], który chce zbudować w trybie [[vibe-coding|vibe codingu]] małą statyczną stronę edukacyjną z asystentem kodującym AI — bilet wyjściowy, quiz, portfolio klasy — bez wysyłania razem z nią odsłoniętego klucza API ani danych studentów.
 
 ## Co można z tym zrobić
 
@@ -47,7 +49,7 @@ Towarzysząca strona [przykładów EduSynth Hub](https://mguhlin.github.io/funqu
 
 ## Dla kogo jest przeznaczone
 
-Nauczyciele i [[learning-design|projektanci nauczania]] w K-12 i szkolnictwie wyższym, którzy potrafią opisać narzędzie, jakiego chcą, i są gotowi sprawdzić, co wyprodukował asystent. Pasuje też wydziałowi, który chce jednej wspólnej listy kontrolnej, zanim ktokolwiek opublikuje narzędzie dla studentów, oraz prowadzącym uczącym [[ai-literacy|kompetencji w zakresie AI]] przez budowanie, a nie przez krytykę.
+Nauczyciele i [[learning-design|projektanci nauczania]] w [[k-12|K-12]] i [[higher-ed|szkolnictwie wyższym]], którzy potrafią opisać narzędzie, jakiego chcą, i są gotowi sprawdzić, co wyprodukował asystent. Pasuje też wydziałowi, który chce jednej wspólnej listy kontrolnej, zanim ktokolwiek opublikuje narzędzie dla studentów, oraz prowadzącym uczącym [[ai-literacy|kompetencji w zakresie AI]] przez budowanie, a nie przez krytykę.
 
 ## Uwagi i zastrzeżenia
 

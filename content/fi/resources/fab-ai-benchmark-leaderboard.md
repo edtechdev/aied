@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mallileaderboard matalan ja keskitulotason maille suunnatuille koulutusbenchmarkeille; se kattaa pedagogiikan, peruslukutaidon, SEND:n, visuaalisen matematiikan ja monikielisen suorituskyvyn, ja siinä on hinta- ja avoimet painot -sarakkeet."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Fab AI arvioi malleja koulutustehtävillä, jotka ovat tärkeitä siellä, missä budjetit, kaistanleveys ja kielikattavuus ovat rajallisia niissä [[global-south|matalan ja keskitulotason maissa]], joita varten benchmark on rakennettu, ja julkaisee tulokset lajiteltavana leaderboardina eikä artikkelina. Ydintaulukko pisteyttää pedagogiikkabenchmarkin SEND:n, visuaalisen matematiikan ja visuaalisen päättelyn rinnalla, ja erilliset välilehdet kattavat monikielisen pedagogiikan, peruslukutaidon ja ääneen lukemisen arvioinnin.
+Fab AI arvioi malleja koulutustehtävillä, jotka ovat tärkeitä siellä, missä budjetit, kaistanleveys ja kielikattavuus ovat rajallisia niissä [[global-south|matalan ja keskitulotason maissa]], joita varten benchmark on rakennettu, ja julkaisee tulokset lajiteltavana leaderboardina eikä artikkelina. Ydintaulukko pisteyttää [[pedagogy|pedagogiikkabenchmarkin]] SEND:n, visuaalisen matematiikan ja visuaalisen päättelyn rinnalla, ja erilliset välilehdet kattavat monikielisen pedagogiikan, peruslukutaidon ja ääneen lukemisen arvioinnin.
 
 ## Mitä sillä voi tehdä
 
-Vertaile noin 300 mallia pedagogiikkapisteissä, jotka tällä hetkellä ulottuvat hieman yli yhdeksänkymmenen prosentin 21 %:iin, ja lajittele sitten sen mukaan, mitä opetusministeriön on oikeasti punnittava: hinta miljoonaa tokenia kohden, parametrien määrä, avoimet painot ja julkaisupäivä. Alapään hajonta on hyödyllinen osa. Alle 2B:n avoimet mallit sijoittuvat pedagogiikkabenchmarkissa 21 %:n ja 43 %:n välille, kun taas huippumallit ovat hieman yli yhdeksänkymmenen prosentin, mikä tekee kysymyksestä ”voimmeko ajaa tätä offline-tilassa halvoilla laitteilla” numeroidun punninnan arvailun sijaan.
+Vertaile noin 300 mallia pedagogiikkapisteissä, jotka tällä hetkellä ulottuvat hieman yli yhdeksänkymmenen prosentin 21 %:iin, ja lajittele sitten sen mukaan, mitä opetusministeriön on oikeasti punnittava: hinta miljoonaa tokenia kohden, parametrien määrä, [[open-source|avoimet painot]] ja julkaisupäivä. Alapään hajonta on hyödyllinen osa. Alle 2B:n avoimet mallit sijoittuvat pedagogiikkabenchmarkissa 21 %:n ja 43 %:n välille, kun taas huippumallit ovat hieman yli yhdeksänkymmenen prosentin, mikä tekee kysymyksestä ”voimmeko ajaa tätä offline-tilassa halvoilla laitteilla” numeroidun punninnan arvailun sijaan.
 
-[[multilingual-learning|Monikielinen]] pedagogiikkavälilehti on syy tallentaa sivu kirjanmerkkeihin. Useimmat koulutusbenchmarkit ovat vain englanninkielisiä, ja kysymys siitä, säilyykö mallin pedagogiikka käännöksessä, on juuri se kysymys, johon monikielisen järjestelmän ministeriö tarvitsee vastauksen. Data on ladattavissa CSV-muodossa, joten vertailut voi ajaa uudelleen paikallisesti.
+[[multilingual-learning|Monikielinen]] pedagogiikkavälilehti on syy tallentaa sivu kirjanmerkkeihin. Useimmat [[benchmark|koulutusbenchmarkit]] ovat vain englanninkielisiä, ja kysymys siitä, säilyykö mallin pedagogiikka käännöksessä, on juuri se kysymys, johon monikielisen järjestelmän ministeriö tarvitsee vastauksen. Data on ladattavissa CSV-muodossa, joten vertailut voi ajaa uudelleen paikallisesti.
 
 ## Kenelle se on tarkoitettu
 

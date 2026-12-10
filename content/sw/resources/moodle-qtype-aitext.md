@@ -1,7 +1,7 @@
 ---
 title: "Aina ya Swali la Maandishi ya AI la Moodle"
 created: "2026-11-12T11:40:00-05:00"
-updated: "2026-11-16T19:27:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Aina ya swali la Moodle la chanzo huria (GPL v3) linalotathmini majibu ya maandishi huru kwa modeli kubwa ya lugha kwa kutumia ilani ya kila swali na mpango wa alama wa hiari, likitumia OpenAI, Azure au modeli ya Ollama inayojihifadhi, na kuonyesha maoni ya AI kwa mtathmini wa binadamu."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Wasimamizi na waendelezaji wa Moodle ambao tayari wanaendesha tovuti, waalimu wa
 
 ## Vidokezo na tahadhari
 
-Chanzo huria chini ya GPL v3 au baadaye, lakini bure haimaanishi bure kuendesha: mtu hulipa API ya modeli, na ubora wa utathmini hutegemea uchaguzi wa modeli na muundo wa ilani. Majibu ya maandishi huru huondoka kwenye seva ya Moodle wakati mtoa huduma wa mbali anatumika, hivyo makubaliano ya data ya taasisi ndiyo yanayotawala kile kinachoweza kutumwa; njia ya Ollama inayojihifadhi ipo kwa tovuti ambazo haziwezi kutuma kazi za wanafunzi nje. Hazina inasema hakuna utafiti wa usahihi au makubaliano uliochapishwa, hivyo programu-jalizi haipaswi kupitishwa kwa dhana kwamba utathmini wa LLM ni sawa na wa binadamu — [[assessment-validity|uhalali]] unapaswa kuthibitishwa kienyeji dhidi ya alama za binadamu kabla alama yoyote kuwa na uzito. Tabia shirikishi ni tegemezi gumu: kusakinisha aina ya swali peke yake huacha maswali yasiyoweza kutathminiwa.
+[[open-source|Chanzo huria]] chini ya GPL v3 au baadaye, lakini bure haimaanishi bure kuendesha: mtu hulipa API ya modeli, na ubora wa utathmini hutegemea uchaguzi wa modeli na [[prompt-engineering|muundo wa ilani]]. Majibu ya maandishi huru huondoka kwenye seva ya Moodle wakati mtoa huduma wa mbali anatumika, hivyo makubaliano ya data ya taasisi ndiyo yanayotawala kile kinachoweza kutumwa; njia ya Ollama inayojihifadhi ipo kwa tovuti ambazo haziwezi kutuma kazi za wanafunzi nje. Hazina inasema hakuna utafiti wa usahihi au makubaliano uliochapishwa, hivyo programu-jalizi haipaswi kupitishwa kwa dhana kwamba utathmini wa [[llm|LLM]] ni sawa na wa binadamu — [[assessment-validity|uhalali]] unapaswa kuthibitishwa kienyeji dhidi ya alama za binadamu kabla alama yoyote kuwa na uzito. Tabia shirikishi ni tegemezi gumu: kusakinisha aina ya swali peke yake huacha maswali yasiyoweza kutathminiwa.

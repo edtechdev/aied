@@ -1,7 +1,7 @@
 ---
 title: "LiaScript"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Отворени дијалект Markdown-а који обичну текстуалну датотеку претвара у интерактивни курс у прегледачу, с квизовима и извршним кодом, уз вишеагентског асистента за изградњу курсева."
 url: https://liascript.github.io/
@@ -18,6 +18,7 @@ audience: [instructors, learners, software developers]
 level: [higher ed, k 12]
 confidence: high
 connected_resources: [lesson-md]
+connected_videos: [liascript-hello]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ connected_concepts: [learning-design, open-source, online-teaching-and-learning,
 translation_of: "resources/liascript"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
+
 ---
+
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
 

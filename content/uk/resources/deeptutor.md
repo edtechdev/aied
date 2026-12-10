@@ -5,7 +5,7 @@ type: resource
 summary: "Випуск рамки агентного тьюторства DeepTutor з відкритим кодом: одне робоче простір для тьюторства, генерації запитань, практики на оволодіння матеріалом, досліджень і візуалізації, із прозорою для перегляду пам’яттю здобувача."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"
@@ -17,6 +17,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 translation_of: resources/deeptutor
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
@@ -27,7 +28,9 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
 **DeepTutor** — реалізація з відкритим кодом рамки тьюторства, оціненої в [[intelligent-tutoring|дослідженні DeepTutor]], і вона значно виросла за межі охоплення тієї статті, перетворившись на загальне робоче навчальне простори, орієнтоване на агентів. Тьюторство, розв’язування задач, генерація тестів, практика на оволодіння матеріалом, дослідження й візуалізація спільно використовують одне середовище виконання можливостей і один контекст сесії, тому профіль здобувача, побудований під час розв’язування задач, обумовлює пояснення та практичні завдання, що за ними ідуть.

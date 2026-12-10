@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T20:20:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um tutor gratuito de navegador que lê a foto de um caderno, um PDF ou um texto e então conduz o estudante por ele de forma socrática em inglês ou espanhol, enquanto desenha um grafo ao vivo das ideias que ele conecta ao falar."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
@@ -39,11 +41,11 @@ O conText é a demonstração pequena mais limpa de uma direção sobre a qual a
 
 O ciclo é deliberadamente curto. Entra material (até 10 MB, oito páginas de PDF ou 15,000 caracteres de texto), o tutor o devolve lido e a conversa é por voz: o site diz que o tutor não dá notas e não escreve pelo estudante. O grafo é o artefato que faz a sessão valer algo depois: ele mostra quais ideias o estudante realmente colocou em relação e quais ficaram soltas, algo muito mais específico de revisar do que uma transcrição de chat. A sessão pode ser exportada como arquivo XML do grafo e reenviada em outro dia para continuar, e o botão de excluir a apaga imediatamente; caso contrário, o servidor a descarta após uma hora.
 
-Essa combinação — um tutor que retém a resposta e um registro visual do raciocínio — está exatamente no que o [[scaffolding|andaimento]] e a reflexão [[metacognition|metacognitiva]] tentam alcançar, e dá ao professor algo concreto sobre o que perguntar em vez de uma redação pronta ou um número correto. O enquadramento do próprio site é que um resultado correto já não prova compreensão quando a IA generativa consegue produzi-lo, então o processo precisa ser visível.
+Essa combinação — um tutor que retém a resposta e um registro visual do raciocínio — está exatamente no que o [[scaffolding|andaimento]] e a reflexão [[metacognition|metacognitiva]] tentam alcançar, e dá ao [[teacher-role|professor]] algo concreto sobre o que perguntar em vez de uma redação pronta ou um número correto. O enquadramento do próprio site é que um resultado correto já não prova compreensão quando a [[generative-ai|IA generativa]] consegue produzi-lo, então o processo precisa ser visível.
 
 ## Para quem é
 
-Estudantes que trabalham uma leitura ou uma lista de exercícios e preferem ser questionados a receber a resposta, professores que querem uma verificação de baixo risco sobre se um estudante consegue conectar ideias, e desenvolvedores de corpo docente que buscam um exemplo concreto de evidência do processo. Os professores têm um guia alinhado ao currículo em inglês, espanhol, português e francês; a ferramenta funciona em inglês e espanhol, e o vídeo de apresentação está em espanhol.
+Estudantes que trabalham uma leitura ou uma lista de exercícios e preferem ser questionados a receber a resposta, professores que querem uma verificação de baixo risco sobre se um estudante consegue conectar ideias, e desenvolvedores de corpo docente que buscam um exemplo concreto de evidência do processo. Os professores têm um guia alinhado ao [[curriculum-design|currículo]] em inglês, espanhol, português e francês; a ferramenta funciona em inglês e espanhol, e o vídeo de apresentação está em espanhol.
 
 ## Observações e ressalvas
 

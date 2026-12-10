@@ -1,14 +1,14 @@
 ---
 title: "eLearning-kehotekirjasto ja ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyerin kaksi opetussuunnittelun varastoa: 22 kopioitavan tekoälykehotteen kirjasto, jossa jokainen kehote on merkitty sillä oppimisteorialla, jota se soveltaa, sekä ActionMap Prompt Studio, vain selaimessa toimiva rakentaja, joka muuntaa suoritustavoitteen ja SOP:n JSON-kehotteeksi ja renderöi mallin vastauksen kiinteään saavutettavaan kehykseen."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-**eLearning-kehotekirjasto** on Sunil Iyerin GitHub-varasto, joka kokoaa [[prompt-engineering|tekoälykehotetta]], jotka on kirjoitettu opetussuunnittelijoille, eLearning-kehittäjille ja L&D-projektipäälliköille. Kaksikymmentäkaksi kehotetiedostoa on seitsemässä kategoriakansiossa — opetussuunnittelu, sisällöntuotanto, Articulate Storyline ja Rise, arviointi, projektinhallinta, laadunvarmistus ja tarkastus sekä tekoälymedia. Jokainen tiedosto on kopioi-liitä-lohko, jossa on hakasulkeisiin merkityt paikkamerkit, ja jokainen nimeää soveltamansa oppimisteorian; oheinen viiteasiakirja luettelee kuusikymmentä teoriaa kuudessa perheessä. Tekijän näkemys on, että yleisluontoiset kehotteet tuottavat sisältöä, joka näyttää opetukselliselta olematta kuitenkaan juurtunut siihen, miten ihmiset oppivat, ja että jokaisen kehotteen merkitseminen nimetyllä teorialla on se, mikä tekee joukosta käyttökelpoisen.
+**eLearning-kehotekirjasto** on Sunil Iyerin GitHub-varasto, joka kokoaa [[prompt-engineering|tekoälykehotetta]], jotka on kirjoitettu opetussuunnittelijoille, eLearning-kehittäjille ja L&D-projektipäälliköille. Kaksikymmentäkaksi kehotetiedostoa on seitsemässä kategoriakansiossa — [[learning-design|opetussuunnittelu]], sisällöntuotanto, Articulate Storyline ja Rise, arviointi, projektinhallinta, laadunvarmistus ja tarkastus sekä tekoälymedia. Jokainen tiedosto on kopioi-liitä-lohko, jossa on hakasulkeisiin merkityt paikkamerkit, ja jokainen nimeää soveltamansa [[learning-theories|oppimisteorian]]; oheinen viiteasiakirja luettelee kuusikymmentä teoriaa kuudessa perheessä. Tekijän näkemys on, että yleisluontoiset kehotteet tuottavat sisältöä, joka näyttää opetukselliselta olematta kuitenkaan juurtunut siihen, miten ihmiset oppivat, ja että jokaisen kehotteen merkitseminen nimetyllä teorialla on se, mikä tekee joukosta käyttökelpoisen.
 
-**ActionMap Prompt Studio** on saman tekijän vain selaimessa toimiva kumppani osoitteessa [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Se ottaa suoritustavoitteen ja lähdemenettelyn, valitsee ensisijaisen ja toissijaisen teorian samasta kuudenkymmenen teorian joukosta ja kokoaa pääkehoteen, jonka tuotos on rajattu JSONiin. Kehote kopioidaan käsin Geminiin, Claudeen tai ChatGPT:hen; vastaus liitetään takaisin; ja kiinteä kurssikehys renderöi sen yhdeksi itsenäiseksi `.html`-tiedostoksi. Mikään ei pyöri palvelimella, eikä API-avainta tarvita.
+**ActionMap Prompt Studio** on saman tekijän vain selaimessa toimiva kumppani osoitteessa [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Se ottaa suoritustavoitteen ja lähdemenettelyn, valitsee ensisijaisen ja toissijaisen teorian samasta kuudenkymmenen teorian joukosta ja kokoaa pääkehoteen, jonka tuotos on rajattu JSONiin. Kehote kopioidaan käsin Geminiin, Claudeen tai [[generative-ai|ChatGPT:hen]]; vastaus liitetään takaisin; ja kiinteä kurssikehys renderöi sen yhdeksi itsenäiseksi `.html`-tiedostoksi. Mikään ei pyöri palvelimella, eikä API-avainta tarvita.
 
 ## Mitä sillä voi tehdä
 
@@ -49,7 +51,7 @@ Tuotos on yksi HTML-tiedosto, joka README:n mukaan sopii verkkopalvelimelle, Ris
 
 ## Kenelle se on tarkoitettu
 
-Opetussuunnittelijoille ja koulutusteknologian kehittäjille, jotka haluavat teorialla merkityn lähtökohdan tyhjän kehotelaatikon sijaan, sekä L&D-tiimeille, jotka rakentavat Articulate Rise- tai Storyline-kursseja. Se sopii henkilölle, joka jo tietää, mikä teoria sopii projektiin, ja haluaa kehotteen runkorakenteen. Se on ammattituotantoon tarkoitettu kokonaisuus, joka suuntautuu aikuisten ja työpaikalla tapahtuvaan oppimiseen, ei oppilaille tarkoitettu luokkahuonetyökalu.
+Opetussuunnittelijoille ja koulutusteknologian kehittäjille, jotka haluavat teorialla merkityn lähtökohdan tyhjän kehotelaatikon sijaan, sekä L&D-tiimeille, jotka rakentavat Articulate Rise- tai Storyline-kursseja. Se sopii henkilölle, joka jo tietää, mikä teoria sopii projektiin, ja haluaa kehotteen runkorakenteen. Se on ammattituotantoon tarkoitettu kokonaisuus, joka suuntautuu aikuisten ja [[professional-training|työpaikalla tapahtuvaan oppimiseen]], ei oppilaille tarkoitettu luokkahuonetyökalu.
 
 Studio sopii samalle henkilölle myöhemmässä vaiheessa, kun tuotos on skenaario eikä asiakirja. Se vaatii lähdemenettelyn, joten se on työpaikka- tai vaatimustenmukaisuustyökalu ennen kuin se on opetustyökalu.
 

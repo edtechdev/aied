@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Što možete raditi s tim
 
-Najsnažnija stavka za oblikovanje kolegija je **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), savjetnik utemeljen na umjetnoj inteligenciji koji pregledava jedan kolegij u otprilike 45 minuta. Svaki ocjenjivani element razvrstava u *Bedrock*, rad koji studenti moraju obaviti bez pomoći, i *Signature*, rad u kojem je umjetna inteligencija suradnik, a zatim svaki procjenjuje s obzirom na rizik da ga umjetna inteligencija zamijeni. Podvrgava velike projekte testu otpornosti na lijenu umjetnu inteligenciju i snalažljivog studenta te završava dokumentom Strategic Audit Report, koji za svaki zadatak donosi tekst o statusu upotrebe umjetne inteligencije spreman za kopiranje. Stranica navodi da svaku ocjenu potpisuje čovjek, da se ne rabi nikakav detektor umjetne inteligencije i da alat radi u skladu s pravilima IU-a o podacima.
+Najsnažnija stavka za [[learning-design|oblikovanje kolegija]] je **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), savjetnik utemeljen na umjetnoj inteligenciji koji pregledava jedan kolegij u otprilike 45 minuta. Svaki ocjenjivani element razvrstava u *Bedrock*, rad koji studenti moraju obaviti bez pomoći, i *Signature*, rad u kojem je umjetna inteligencija suradnik, a zatim svaki procjenjuje s obzirom na rizik da ga umjetna inteligencija zamijeni. Podvrgava velike projekte testu otpornosti na lijenu umjetnu inteligenciju i snalažljivog studenta te završava dokumentom Strategic Audit Report, koji za svaki zadatak donosi tekst o statusu upotrebe umjetne inteligencije spreman za kopiranje. Stranica navodi da svaku ocjenu potpisuje čovjek, da se ne rabi nikakav detektor umjetne inteligencije i da alat radi u skladu s pravilima IU-a o podacima.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) studentski je pandan: strukturirani pregled jednoga odgovora umjetne inteligencije u kojem učenik najprije iznese vlastiti odgovor, izgradi promišljeni [[prompt-engineering|upit]], označi što je u rezultatu točno, a što netočno, ocijeni ga i revidira. Izvozi „Bilješku o upotrebi umjetne inteligencije“ koja bilježi što je učenik prihvatio, a što odbio, što je čini zapisom o [[process-oriented-assessment|procesu]], a ne ocjenom, i konkretnim putem u [[ai-literacy|pismenost o umjetnoj inteligenciji]].
 

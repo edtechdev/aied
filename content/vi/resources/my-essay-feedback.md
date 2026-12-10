@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:30:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Nền tảng phản hồi AI do giảng viên kiểm soát cho bài luận đại học: prompt phản hồi lấy từ thư viện OER hơn 200 loại, phần phản tư có cấu trúc của sinh viên về từng gợi ý của AI, bảng điều khiển giảng viên với tóm tắt lớp do AI tạo, và tích hợp LTI với Canvas, Blackboard và Moodle."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-MyEssayFeedback đặt giảng viên giữa sinh viên và mô hình. Thay vì đưa cho sinh viên một chatbot chung, giảng viên đặt bài tập, chọn những kiểu phản hồi AI được phép đưa ra, rồi đọc cả bản nháp lẫn phần phản tư bằng văn bản của sinh viên về điều AI đã nói. Thiết kế này đặt cược rằng giá trị của [[feedback|phản hồi AI]] nằm ở cuộc trò chuyện sửa bài mà nó bắt đầu, không phải ở lượng nhận xét nó tạo ra.
+MyEssayFeedback đặt giảng viên giữa sinh viên và mô hình. Thay vì đưa cho sinh viên một [[conversational-ai|chatbot]] chung, giảng viên đặt bài tập, chọn những kiểu phản hồi AI được phép đưa ra, rồi đọc cả bản nháp lẫn phần phản tư bằng văn bản của sinh viên về điều AI đã nói. Thiết kế này đặt cược rằng giá trị của [[feedback|phản hồi AI]] nằm ở cuộc trò chuyện sửa bài mà nó bắt đầu, không phải ở lượng nhận xét nó tạo ra.
 
 ## Bạn có thể làm gì với nó
 
@@ -43,8 +45,8 @@ Bước phản tư là phần đáng nghiên cứu: đó là nỗ lực rõ ràn
 
 ## Dành cho ai
 
-Giảng viên viết học phần năm nhất và các khoa tiếng Anh muốn phản hồi AI mà không nhượng quyền kiểm soát điều nó nói; trung tâm viết bổ sung cho việc kèm cặp của con người; sinh viên cá nhân muốn phản hồi có cấu trúc về một bản nháp mà không gắn với học phần nào; và phụ huynh dạy con tại nhà. Người sáng lập, Eric Kean, đã dạy tại Western Washington University hai thập kỷ và phát triển công nghệ giáo dục mở; Anna Mills, giảng viên viết được trích dẫn rộng rãi về công trình AI và viết, cố vấn cho dự án và viết các mẫu phản tư của nó.
+Giảng viên viết học phần năm nhất và các khoa tiếng Anh muốn phản hồi AI mà không nhượng quyền kiểm soát điều nó nói; trung tâm viết bổ sung cho việc kèm cặp của con người; sinh viên cá nhân muốn phản hồi có cấu trúc về một bản nháp mà không gắn với học phần nào; và [[parents-and-families|phụ huynh]] dạy con tại nhà. Người sáng lập, Eric Kean, đã dạy tại Western Washington University hai thập kỷ và phát triển công nghệ giáo dục mở; Anna Mills, giảng viên viết được trích dẫn rộng rãi về công trình AI và viết, cố vấn cho dự án và viết các mẫu phản tư của nó.
 
 ## Ghi chú và lưu ý
 
-Trang báo cáo hơn 12.000 sinh viên, hơn 700 học phần và hơn 41.000 bài luận đã được xem — con số do nhà cung cấp báo cáo, không phải kiểm toán độc lập. Việc tuân thủ FERPA, sẵn sàng GDPR và khả năng tiếp cận cũng là tuyên bố của chính nhà cung cấp; bài luận đi qua Azure OpenAI, và trang nói chúng không được dùng để huấn luyện mô hình, điều một học khu nên xác nhận trong thỏa thuận xử lý dữ liệu thay vì lấy từ trang tiếp thị. Giá theo mô hình freemium và thay đổi theo đối tượng: một học kỳ đầu miễn phí cho giảng viên mới (theo yêu cầu, giới hạn ba người mỗi trường), sau đó khoảng \$12–15 mỗi sinh viên mỗi học kỳ, và một gói trả phí theo lượt xem cho sinh viên cá nhân với lượt đầu miễn phí. Bảng so sánh với ChatGPT Plus, Packback và Grammarly là của chính nhà cung cấp. Quan hệ đối tác với UC Davis trong dự án PAIRR là hợp tác nghiên cứu, không phải bằng chứng đã công bố rằng nền tảng cải thiện kỹ năng viết.
+Trang báo cáo hơn 12.000 sinh viên, hơn 700 học phần và hơn 41.000 bài luận đã được xem — con số do nhà cung cấp báo cáo, không phải kiểm toán độc lập. Việc tuân thủ FERPA, sẵn sàng GDPR và khả năng tiếp cận cũng là tuyên bố của chính nhà cung cấp; bài luận đi qua Azure OpenAI, và trang nói chúng không được dùng để huấn luyện mô hình, điều một học khu nên xác nhận trong thỏa thuận xử lý dữ liệu thay vì lấy từ trang tiếp thị. Giá theo mô hình freemium và thay đổi theo đối tượng: một học kỳ đầu miễn phí cho giảng viên mới (theo yêu cầu, giới hạn ba người mỗi trường), sau đó khoảng \$12–15 mỗi sinh viên mỗi học kỳ, và một gói trả phí theo lượt xem cho sinh viên cá nhân với lượt đầu miễn phí. Bảng so sánh với [[generative-ai|ChatGPT]] Plus, Packback và Grammarly là của chính nhà cung cấp. Quan hệ đối tác với UC Davis trong dự án PAIRR là hợp tác nghiên cứu, không phải bằng chứng đã công bố rằng nền tảng cải thiện kỹ năng viết.

@@ -1,13 +1,13 @@
 ---
 title: "AI + OER Case Studies: A DOERS Project"
 created: "2026-10-28T17:35:00-04:00"
-updated: "2026-10-30T08:51:00-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "उच्च शिक्षा में जनरेटिव AI और खुले शैक्षिक संसाधनों के मिलन पर ग्यारह केस अध्ययनों का एक खुला संकलन, तीन भागों और चार नीति-प्राथमिकताओं में, जो प्रणाली-स्तरीय मार्गदर्शन, व्यावसायिक विकास, पाठ्यपुस्तक संशोधन और कक्षा अभ्यास को कवर करता है।"
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (editor), with 22 contributing authors"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 for the collection, with a separate Creative Commons license chosen by each author"
 last_verified: "2026-10-28"
@@ -30,7 +30,9 @@ translation_of: resources/okstate-ai-oer-case-studies-doers-2026
 source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [open-education, generative-ai, educational-policy-ai, change-management, ai-literacy]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

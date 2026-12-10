@@ -1,7 +1,7 @@
 ---
 title: "Moodlen AI-tekstikysymystyyppi"
 created: "2026-11-12T20:10:00-05:00"
-updated: "2026-11-16T19:19:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Avoimen lähdekoodin Moodle-kysymystyyppi (GPL v3), joka arvostelee vapaatekstivastaukset suurella kielimallilla kysymyskohtaisen kehotteen ja valinnaisen pisteytysmallin mukaan, käyttäen OpenAI:ta, Azurea tai itse isännöityä Ollama-mallia ja näyttäen tekoälyn palautteen ihmisarvostelijalle."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Moodlen ylläpitäjille ja kehittäjille, jotka jo pyörittävät sivustoa, opet
 
 ## Huomioita ja varauksia
 
-Avoin lähdekoodi GPL v3 tai uudempi -lisenssillä, mutta ilmainen ei tarkoita ilmaista ajaa: joku maksaa mallin API:sta, ja arvostelun laatu riippuu mallin valinnasta ja kehotteen suunnittelusta. Vapaatekstivastaukset lähtevät Moodle-palvelimelta, kun käytetään etäpalvelua, joten oppilaitoksen tietosopimus määrää, mitä saa lähettää; itse isännöity Ollama-reitti on olemassa sivustoille, jotka eivät voi lähettää opiskelijoiden töitä ulos. Repossa ei ilmoiteta julkaistua tarkkuus- tai yhdenmukaisuustutkimusta, joten liitännäistä ei pitäisi ottaa käyttöön olettaen, että LLM-arvostelu vastaa ihmisarvostelua – [[assessment-validity|validiteetti]] on osoitettava paikallisesti ihmispisteitä vastaan ennen kuin millään arvosanalla on painoa. Kumppanikäyttäytymiset ovat kova riippuvuus: pelkän kysymystyypin asentaminen jättää kysymykset arvostelemattomiksi.
+[[open-source|Avoin lähdekoodi]] GPL v3 tai uudempi -lisenssillä, mutta ilmainen ei tarkoita ilmaista ajaa: joku maksaa mallin API:sta, ja arvostelun laatu riippuu mallin valinnasta ja [[prompt-engineering|kehotteen suunnittelusta]]. Vapaatekstivastaukset lähtevät Moodle-palvelimelta, kun käytetään etäpalvelua, joten oppilaitoksen tietosopimus määrää, mitä saa lähettää; itse isännöity Ollama-reitti on olemassa sivustoille, jotka eivät voi lähettää opiskelijoiden töitä ulos. Repossa ei ilmoiteta julkaistua tarkkuus- tai yhdenmukaisuustutkimusta, joten liitännäistä ei pitäisi ottaa käyttöön olettaen, että [[llm|LLM-arvostelu]] vastaa ihmisarvostelua – [[assessment-validity|validiteetti]] on osoitettava paikallisesti ihmispisteitä vastaan ennen kuin millään arvosanalla on painoa. Kumppanikäyttäytymiset ovat kova riippuvuus: pelkän kysymystyypin asentaminen jättää kysymykset arvostelemattomiksi.

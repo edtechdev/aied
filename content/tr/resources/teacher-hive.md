@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Tony Vincent'ın, öğretmenlerin YZ ile ürettiği sınıf web uygulamalarını yayımladığı, bağlantı ya da QR kodla paylaştığı ve diğer öğretmenlerin yaptığı yüzlerce uygulamaya göz attığı, ücretsiz kullanılabilen barındırma platformu."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
@@ -47,4 +49,4 @@ Küçük bir araç oluşturmak için [[generative-ai|üretici YZ]] kullanmış v
 
 Üye ve Builder ücretsizdir (Builder: 50 uygulama, 50 MB); Pro, 500 uygulama için ayda \$10 ya da yılda \$60'tır. Erişim freemiumdur.
 
-Gizlilik daha güçlü iddiadır, ama sorumluluğu öğretmenlere kaydırır. Teacher Hive öğrenci hesabı oluşturmaz, öğrencilerden kişisel bilgi istemez ve yayımlanmış uygulamaların içinde analitik ya da reklam betiği çalıştırmaz. Uygulamalar bağlantıyla genel olduğu için koşullar, uygulamalarının ad, e-posta, öğrenci numarası ya da konum toplamamasını sağlamaktan öğretmenleri sorumlu tutar. Erişilebilirlik kapsamı (WCAG 2.2 AA) öğretmen yapımı uygulamalar için değil Teacher Hive'ın kendi sayfaları için geçerlidir; bunlar sınanmamıştır. Açık kaynak lisansı belirtilmemiştir ve çalışma süresi ile veri saklama garanti edilmez.
+Gizlilik daha güçlü iddiadır, ama sorumluluğu öğretmenlere kaydırır. Teacher Hive öğrenci hesabı oluşturmaz, öğrencilerden kişisel bilgi istemez ve yayımlanmış uygulamaların içinde [[learning-analytics|analitik]] ya da reklam betiği çalıştırmaz. Uygulamalar bağlantıyla genel olduğu için koşullar, uygulamalarının ad, e-posta, öğrenci numarası ya da konum toplamamasını sağlamaktan öğretmenleri sorumlu tutar. Erişilebilirlik kapsamı (WCAG 2.2 AA) öğretmen yapımı uygulamalar için değil Teacher Hive'ın kendi sayfaları için geçerlidir; bunlar sınanmamıştır. [[open-source|Açık kaynak]] lisansı belirtilmemiştir ve çalışma süresi ile veri saklama garanti edilmez.

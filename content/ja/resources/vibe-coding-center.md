@@ -6,7 +6,7 @@ summary: "教育者が AI コーディングアシスタントとともに静的
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-**The Vibe-Coding Center** は、Miguel Guhlin による無料のフィールドガイドで、教員が AI コーディングアシスタントとともに小さな静的な教育サイト（エグジットチケット、クイズ、クラスのポートフォリオ）を [[vibe-coding|バイブコーディング]]するときに、露出した API キーや学生データを一緒に配布せずに済むようにするものです。
+**The Vibe-Coding Center** は、Miguel Guhlin による無料のフィールドガイドで、[[teacher-role|教員]]が AI コーディングアシスタントとともに小さな静的な教育サイト（エグジットチケット、クイズ、クラスのポートフォリオ）を [[vibe-coding|バイブコーディング]]するときに、露出した API キーや学生データを一緒に配布せずに済むようにするものです。
 
 ## できること
 
@@ -47,7 +49,7 @@ updated: "2026-11-29T11:25:55-05:00"
 
 ## 対象となる人
 
-欲しいツールを説明でき、アシスタントが作ったものを点検する意欲のある、K-12 と高等教育の教員および [[learning-design|インストラクショナルデザイナー]]です。学生向けのツールを誰かが公開する前に共有のチェックリストを 1 つ持ちたい部門や、批判ではなく制作を通じて [[ai-literacy|AI リテラシー]]を教える教員にも向いています。
+欲しいツールを説明でき、アシスタントが作ったものを点検する意欲のある、[[k-12|K-12]] と[[higher-ed|高等教育]]の教員および [[learning-design|インストラクショナルデザイナー]]です。学生向けのツールを誰かが公開する前に共有のチェックリストを 1 つ持ちたい部門や、批判ではなく制作を通じて [[ai-literacy|AI リテラシー]]を教える教員にも向いています。
 
 ## 注記と注意点
 

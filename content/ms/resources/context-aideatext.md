@@ -1,7 +1,7 @@
 ---
 title: "conText"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/context-aideatext"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -35,11 +35,11 @@ conText ialah demonstrasi kecil yang paling bersih bagi satu arah yang banyak di
 
 Gelungnya sengaja pendek. Bahan dimasukkan (hingga 10 MB, lapan halaman PDF atau 15,000 aksara teks), tutor membacanya kembali, dan perbualan berlaku secara suara, dan laman itu menyatakan tutor tidak menggred dan tidak menulis untuk pelajar. Graf ialah artifak yang menjadikan sesi itu bernilai selepasnya: ia menunjukkan idea mana yang benar-benar dihubungkan oleh pelajar dan mana yang kekal longgar, iaitu sesuatu yang jauh lebih khusus untuk disemak daripada transkrip sembang. Sesi boleh dieksport sebagai fail XML graf dan dimuat naik semula pada hari lain untuk diteruskan, dan butang padam menghapusnya serta-merta; jika tidak, pelayan membuangnya selepas satu jam.
 
-Gabungan itu, tutor yang menahan jawapan dan rekod visual penaakulan, berada dalam lingkungan apa yang cuba dicapai oleh [[scaffolding|perancah]] dan refleksi [[metacognition|metakognitif]], dan ia memberikan guru sesuatu yang konkrit untuk ditanyakan dan bukan esei siap atau nombor yang betul. Rangka kerja laman itu sendiri ialah andaian bahawa keputusan yang betul tidak lagi membuktikan pemahaman setelah AI generatif mampu menghasilkannya, jadi prosesnya mesti kelihatan.
+Gabungan itu, tutor yang menahan jawapan dan rekod visual penaakulan, berada dalam lingkungan apa yang cuba dicapai oleh [[scaffolding|perancah]] dan refleksi [[metacognition|metakognitif]], dan ia memberikan [[teacher-role|guru]] sesuatu yang konkrit untuk ditanyakan dan bukan esei siap atau nombor yang betul. Rangka kerja laman itu sendiri ialah andaian bahawa keputusan yang betul tidak lagi membuktikan pemahaman setelah [[generative-ai|AI generatif]] mampu menghasilkannya, jadi prosesnya mesti kelihatan.
 
 ## Untuk siapa ia
 
-Pelajar yang sedang mengharungi bacaan atau set masalah dan mahu ditanya soalan dan bukan dijawab bagi pihak mereka, guru yang mahukan semakan rendah taruhan sama ada pelajar dapat menghubungkan idea, dan pembangun fakulti yang mencari contoh konkrit bukti proses. Guru mempunyai panduan selaras kurikulum dalam bahasa Inggeris, Sepanyol, Portugis dan Perancis; alat itu sendiri berjalan dalam bahasa Inggeris dan Sepanyol, dan video panduan langkah demi langkah adalah dalam bahasa Sepanyol.
+Pelajar yang sedang mengharungi bacaan atau set masalah dan mahu ditanya soalan dan bukan dijawab bagi pihak mereka, guru yang mahukan semakan rendah taruhan sama ada pelajar dapat menghubungkan idea, dan pembangun fakulti yang mencari contoh konkrit bukti proses. Guru mempunyai panduan selaras [[curriculum-design|kurikulum]] dalam bahasa Inggeris, Sepanyol, Portugis dan Perancis; alat itu sendiri berjalan dalam bahasa Inggeris dan Sepanyol, dan video panduan langkah demi langkah adalah dalam bahasa Sepanyol.
 
 ## Nota dan kaveat
 

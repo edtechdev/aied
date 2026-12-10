@@ -1,14 +1,14 @@
 ---
 title: "teacher.dev"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "공개 빌드 연속 기록의 하루에 하나씩 무료 교실 앱을 출간하는 비영리 스튜디오로, 인쇄용 도형 생성기에서 조용한 시간 사파리와 로컬 우선 통행증까지 아우릅니다."
 url: https://www.teacher.dev/
 source_code: https://github.com/teacherdotdev
 author: "teacher.dev"
 author_url: https://www.teacher.dev/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 license: "Apache-2.0 (the app source code)"
 last_verified: "2026-10-24"
@@ -30,7 +30,9 @@ translation_of: resources/teacher-dev
 source_updated: "2026-10-24T10:44:33-04:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 connected_concepts: [edtech-platform, accessibility, game-based-learning, student-engagement, special-education, student-ai-interaction, math-education, science-education, physics-education, chemistry-education, stem-education, english-education]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

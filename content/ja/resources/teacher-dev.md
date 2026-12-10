@@ -1,14 +1,14 @@
 ---
 title: "teacher.dev"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "公開制作の連続記録の毎日 1 本ずつ、教室用アプリを無料で公開する非営利スタジオ。印刷できる図の生成ツールから、静けさの時間のサファリ、ローカル完結型のホールパスまで。"
 url: https://www.teacher.dev/
 source_code: https://github.com/teacherdotdev
 author: "teacher.dev"
 author_url: https://www.teacher.dev/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 license: "Apache-2.0 (the app source code)"
 last_verified: "2026-10-24"
@@ -30,7 +30,9 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 connected_concepts: [edtech-platform, accessibility, game-based-learning, student-engagement, special-education, student-ai-interaction, math-education, science-education, physics-education, chemistry-education, stem-education, english-education]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

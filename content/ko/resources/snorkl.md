@@ -1,13 +1,13 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
-updated: "2026-11-29T16:05:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "학생이 자신의 생각을 말과 그림으로 녹음하여 설명하면 즉각적인 AI 피드백을 받고, 교사는 그 설명에 대한 분석을 얻는 교실 도구입니다."
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]
@@ -30,7 +30,10 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

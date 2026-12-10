@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Mire használható
 
-A kurzustervezés legerősebb tétele a **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), egy MI-tanácsadó, amely körülbelül 45 perc alatt átvizsgál egy kurzust. Minden értékelt elemet *Bedrock* és *Signature* kategóriába sorol: előbbibe tartozik az a munka, amelyet a diákoknak segítség nélkül maguknak kell elvégezniük, utóbbiba az, amelyben az MI együttműködő, majd mindegyiket MI-helyettesítési kockázat szempontjából értékeli. Nagy projekteket tesz próbára egy lusta MI-vel és egy ravasz diákkal szemben, és egy Strategic Audit Reporttal zárul, amely minden feladathoz másolásra kész MI-státusz-szöveget tartalmaz. Az oldal kimondja, hogy minden jegyet ember hagy jóvá, hogy nem használnak MI-detektort, és hogy az eszköz az IU adatszabályain belül működik.
+A [[learning-design|kurzustervezés]] legerősebb tétele a **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), egy MI-tanácsadó, amely körülbelül 45 perc alatt átvizsgál egy kurzust. Minden értékelt elemet *Bedrock* és *Signature* kategóriába sorol: előbbibe tartozik az a munka, amelyet a diákoknak segítség nélkül maguknak kell elvégezniük, utóbbiba az, amelyben az MI együttműködő, majd mindegyiket MI-helyettesítési kockázat szempontjából értékeli. Nagy projekteket tesz próbára egy lusta MI-vel és egy ravasz diákkal szemben, és egy Strategic Audit Reporttal zárul, amely minden feladathoz másolásra kész MI-státusz-szöveget tartalmaz. Az oldal kimondja, hogy minden jegyet ember hagy jóvá, hogy nem használnak MI-detektort, és hogy az eszköz az IU adatszabályain belül működik.
 
 A **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) a diákoknak szóló párja: egyetlen MI-válasz strukturált vizsgálata, amelyben a tanuló először megfogalmazza a saját válaszát, tudatos [[prompt-engineering|promptot]] épít, megjelöli, mit talál el és mit ront el a kimenet, pontozza, majd átdolgozza. „MI-használati jegyzetet” exportál arról, mit fogadott el és mit vetett el a tanuló, ami [[process-oriented-assessment|folyamati]] feljegyzéssé teszi, nem osztályzattá, és konkrét úttá az [[ai-literacy|MI-írástudás]] felé.
 

@@ -17,6 +17,7 @@ audience: [instructors, learners, software developers]
 level: [higher ed, k 12]
 confidence: high
 connected_resources: [lesson-md]
+connected_videos: [liascript-hello]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -31,7 +32,9 @@ translation_of: "resources/liascript"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [learning-design, open-source, online-teaching-and-learning, active-learning, cs-education, edtech-platform]
+
 ---
+
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 **LiaScript** è un dialetto esteso di Markdown con un interprete per esso. Un singolo file di testo semplice diventa un corso interattivo: lo stesso documento può essere letto come una narrazione, proiettato come slide o percorso come un corso, tutto nel browser. Non serve installare nulla per scriverne uno né per leggerlo.

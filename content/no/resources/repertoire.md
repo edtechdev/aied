@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En nettapplikasjon for å bygge trinnvise AI-oppgaver der underviseren setter modellens rolle og sperrene for studentbruk, og studentidentiteten holdes utenfor modellens kontekst."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,25 +26,27 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-En builder for AI-integrerte oppgaver, bygget av Joseph Slade ved Oregon State University og drevet av AI Education Labs, Inc. Premisset er at alternativet til en chatbot der alt er lov ikke er forbud, men struktur: underviseren definerer trinnene studenten går gjennom, bestemmer hvilken rolle modellen spiller i hvert trinn, og setter hvor langt studenten kan lene seg på den. Oppgaven publiseres deretter som en deltakelseslenke i stedet for å distribueres som et promptdokument.
+En builder for AI-integrerte oppgaver, bygget av Joseph Slade ved Oregon State University og drevet av AI Education Labs, Inc. Premisset er at alternativet til en [[conversational-ai|chatbot]] der alt er lov ikke er forbud, men struktur: underviseren definerer trinnene studenten går gjennom, bestemmer hvilken rolle modellen spiller i hvert trinn, og setter hvor langt studenten kan lene seg på den. Oppgaven publiseres deretter som en deltakelseslenke i stedet for å distribueres som et promptdokument.
 
 ## Hva du kan gjøre med den
 
-- **Sett modellens rolle per oppgave.** Builderen tilbyr forhåndsinnstillinger som tutor, sokratisk spørsmålsstiller, feedbackgiver og forskningsassistent, pluss en egendefinert prompt, slik at assistenten oppfører seg slik oppgaven krever.
+- **Sett modellens rolle per oppgave.** Builderen tilbyr forhåndsinnstillinger som tutor, [[socratic-method|sokratisk spørsmålsstiller]], feedbackgiver og forskningsassistent, pluss en egendefinert prompt, slik at assistenten oppfører seg slik oppgaven krever.
 - **Sett sperrer mellom trinn.** Et trinn kan kreve at studenten forklarer resonneringen sin før studenten går videre, og AI-hjelp kan begrenses per trinn — grensesnittet viser et gjenstående antall i stedet for ubegrenset tilgang.
 - **Velg arbeidsflaten.** Studenter skriver på en dokumentside med kommentarer i margen, med chat- og notatbokoppsett tilgjengelig der de passer oppgaven bedre enn en side.
 - **Publiser og følg resonneringen, ikke bare resultatet.** En deltakelseslenke melder studenter på, fremdrift lagres underveis, og underviseren kan lese hver students transkripsjon og eksportere den som CSV eller Markdown.
 - **Lag utkast med AI, og finpuss deretter.** Oppsettet kan starte fra noen få spørsmål, en opplastet eksisterende oppgave eller en tidligere oppgave, med en assistent på undervisersiden som fyller ut et første utkast.
 
-De publiserte eksemplene antyder det tiltenkte spennet: en fysikkoppgave om bevis og vitnesbyrd, en biologiøvelse som diagnostiserer resonneringsfeilen i forklaringen til en AI-intern, og en psykologioppgave som sjekker om en nyhetssak beskriver designet til en studie.
+De publiserte eksemplene antyder det tiltenkte spennet: en fysikkoppgave om bevis og vitnesbyrd, en [[biology-education|biologiøvelse]] som diagnostiserer resonneringsfeilen i forklaringen til en AI-intern, og en psykologioppgave som sjekker om en nyhetssak beskriver designet til en studie.
 
 ## Hvem den er for
 
-Undervisere i høyere utdanning som vil at [[learning-design|læringsdesign]] skal bære AI-policyen — det vil si, som heller vil begrense hvordan en modell kan brukes inne i en oppgave enn å kontrollere om den ble brukt. Sperrene og rolleinnstillingene er et uttrykk for [[guardrails|sikkerhetsmekanismer]] på designstadiet, og appen er rettet mot kursarbeid snarere enn institusjonell chat-implementering.
+Undervisere i [[higher-ed|høyere utdanning]] som vil at [[learning-design|læringsdesign]] skal bære [[educational-policy-ai|AI-policyen]] — det vil si, som heller vil begrense hvordan en modell kan brukes inne i en oppgave enn å kontrollere om den ble brukt. Sperrene og rolleinnstillingene er et uttrykk for [[guardrails|sikkerhetsmekanismer]] på designstadiet, og appen er rettet mot kursarbeid snarere enn institusjonell chat-implementering.
 
 ## Merknader og forbehold
 

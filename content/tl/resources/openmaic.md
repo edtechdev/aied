@@ -1,7 +1,7 @@
 ---
 title: "OpenMAIC"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ang open-source na release ng MAIC: isang multi-agent na silid-aralan na gumagawa ng paksa o dokumento tungo sa slide, quiz, interaktibong simulation at project-based na gawain, na ihinahatid ng mga AI teacher at kaklase."
 url: https://github.com/THU-MAIC/OpenMAIC
@@ -18,6 +18,7 @@ level: [higher ed, k 12]
 audience: [instructors, curriculum designers, instructional designers, learners, educational technology developers]
 confidence: high
 connected_resources: [deeptutor, lesson-md]
+connected_videos: [openmaic-one-click-classroom]
 connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-learning, online-teaching-and-learning, personalized-learning, teacher-role, intelligent-tutoring, simulation]
 contributors: [editor]
 ai_assist:
@@ -28,7 +29,9 @@ ai_assist:
 translation_of: "resources/openmaic"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

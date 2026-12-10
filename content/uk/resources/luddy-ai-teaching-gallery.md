@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Що з нею можна робити
 
-Найсильніший елемент для проєктування курсу — **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), ШІ-консультант, який проводить аудит одного курсу приблизно за 45 хвилин. Він розносить кожен оцінюваний елемент у *Bedrock* — роботу, яку студенти мають виконати самостійно, без допомоги, — і *Signature* — роботу, де ШІ є співавтором, — а потім оцінює кожен щодо ризику підміни ШІ. Він перевіряє великі проєкти на міцність проти «ледачого» ШІ та кмітливого студента і завершується Стратегічним аудиторським звітом із готовими до вставки формулюваннями про статус ШІ для кожного завдання. Сторінка зазначає, що кожну оцінку затверджує людина, що жоден детектор ШІ не використовується і що інструмент працює в межах правил IU щодо даних.
+Найсильніший елемент для [[learning-design|проєктування курсу]] — **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), ШІ-консультант, який проводить аудит одного курсу приблизно за 45 хвилин. Він розносить кожен оцінюваний елемент у *Bedrock* — роботу, яку студенти мають виконати самостійно, без допомоги, — і *Signature* — роботу, де ШІ є співавтором, — а потім оцінює кожен щодо ризику підміни ШІ. Він перевіряє великі проєкти на міцність проти «ледачого» ШІ та кмітливого студента і завершується Стратегічним аудиторським звітом із готовими до вставки формулюваннями про статус ШІ для кожного завдання. Сторінка зазначає, що кожну оцінку затверджує людина, що жоден детектор ШІ не використовується і що інструмент працює в межах правил IU щодо даних.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) — студентський відповідник: структурований аудит однієї відповіді ШІ, у якому учень спершу формулює власну відповідь, будує продуманий [[prompt-engineering|промпт]], позначає, що у виводі правильно, а що ні, оцінює його й переписує. Він експортує «AI Use Note» із записом того, що учень прийняв і відкинув, і це робить його [[process-oriented-assessment|процесним]] записом, а не оцінкою, та конкретним шляхом до [[ai-literacy|ШІ-грамотності]].
 

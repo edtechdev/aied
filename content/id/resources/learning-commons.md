@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Infrastruktur AI terbuka untuk produk pendidikan: knowledge graph tentang standar dan kurikulum, evaluator untuk menilai keluaran LLM, keterampilan agen yang agnostik model untuk alur kerja guru, dan Curriculum Sync untuk memuat kurikulum ke dalam sistem manajemen pembelajaran."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Nilai keluaran yang dihasilkan sebelum dilihat siswa.** **Evaluators** mengukur atribut [[llm|keluaran LLM]] — kompleksitas teks, [[feedback|umpan balik]], keselarasan dengan standar, dan keterampilan yang tahan lama — dan tersedia sebagai SDK Python dan TypeScript di npm dan PyPI. Dalam praktiknya alat ini berfungsi sebagai pemeriksaan regresi ketika prompt atau model berubah, sebagai perbandingan antar kandidat model, atau sebagai penyaring pada item dan penjelasan yang dihasilkan.
 
-**Kemas alur kerja guru.** **Agent Skills** mengemas instruksi, referensi, dan rambu pengaman dalam format terbuka yang agnostik model: pemeriksaan pemahaman, diferensiasi pelajaran berjenjang, rencana pelajaran selaras standar, dan persiapan pelajaran. Semuanya dapat dimasukkan ke dalam kerangka kerja agen atau dibaca sebagai templat kerja tentang seberapa banyak struktur yang dibutuhkan alur kerja kelas yang andal.
+**Kemas alur kerja guru.** **Agent Skills** mengemas instruksi, referensi, dan [[guardrails|rambu pengaman]] dalam format terbuka yang agnostik model: pemeriksaan pemahaman, diferensiasi pelajaran berjenjang, rencana pelajaran selaras standar, dan persiapan pelajaran. Semuanya dapat dimasukkan ke dalam kerangka kerja agen atau dibaca sebagai templat kerja tentang seberapa banyak struktur yang dibutuhkan alur kerja kelas yang andal.
 
 **Pindahkan kurikulum ke sistem manajemen pembelajaran.** Curriculum Sync adalah langkah platform yang mengubah peta standar menjadi sesuatu yang benar-benar dapat dipakai sebuah kursus di LMS.
 

@@ -1,7 +1,7 @@
 ---
 title: "Kit Penyelidikan ES-LLMs"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/es-llms-toolkit"
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -32,7 +32,7 @@ connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, a
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-**Kit Penyelidikan ES-LLMs** ialah repositori kebolehulangan rasmi bagi seni bina [[intelligent-tutoring|tutoran pintar]] yang diterangkan dalam [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], yang mengasingkan keputusan pedagogi daripada rumusan balasan. Kod ini berlesen MIT dan disusun sebagai kit penyelidikan dan bukannya tutor yang boleh digerakkan: ia mengandungi pengorkestra berasaskan peraturan dan ejen khusus, penanda aras keselamatan pedagogi 24 senario, simulator Monte Carlo dengan empat arketip pelajar sintetik, hakim pelbagai LLM dengan rubrik tujuh dimensi, serta bahan penilaian manusia yang digunakan dalam kertas itu.
+**Kit Penyelidikan ES-LLMs** ialah repositori kebolehulangan rasmi bagi seni bina [[intelligent-tutoring|tutoran pintar]] yang diterangkan dalam [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], yang mengasingkan keputusan [[pedagogy|pedagogi]] daripada rumusan balasan. Kod ini berlesen MIT dan disusun sebagai kit penyelidikan dan bukannya tutor yang boleh digerakkan: ia mengandungi pengorkestra berasaskan peraturan dan ejen khusus, penanda aras [[pedagogical-safety|keselamatan pedagogi]] 24 senario, [[simulation|simulator]] Monte Carlo dengan empat arketip pelajar sintetik, hakim pelbagai LLM dengan rubrik tujuh dimensi, serta bahan penilaian manusia yang digunakan dalam kertas itu.
 
 ## Apa yang boleh anda lakukan dengannya
 
@@ -40,7 +40,7 @@ Folder `benchmark` menyimpan set keselamatan 24 senario, termasuk kes penyalahgu
 
 ## Untuk siapa ia
 
-Penyelidik yang ingin mengulang atau mencabar perbandingan dalam kertas itu, dan pembangun yang membina tutor [[llm|LLM]] berat kekangan yang mahukan contoh kerja pengorkestra deterministik dengan satu langkah persembahan. Pereka pengajaran boleh membaca peraturan dan rubrik untuk melihat rupa dasar tutoran [[agentic-ai|berbilang ejen]] yang boleh diaudit, tetapi repositori ini bukan aplikasi yang sedia untuk kursus.
+Penyelidik yang ingin mengulang atau mencabar perbandingan dalam kertas itu, dan pembangun yang membina tutor [[llm|LLM]] berat kekangan yang mahukan contoh kerja pengorkestra deterministik dengan satu langkah persembahan. Pereka pengajaran boleh membaca peraturan dan [[rubrics|rubrik]] untuk melihat rupa dasar tutoran [[agentic-ai|berbilang ejen]] yang boleh diaudit, tetapi repositori ini bukan aplikasi yang sedia untuk kursus.
 
 ## Nota dan kaveat
 

@@ -6,7 +6,7 @@ summary: "Bir eğitimcinin, bir YZ kodlama asistanıyla statik bir eğitim sites
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:49:42-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-**The Vibe-Coding Center**, Miguel Guhlin'in ücretsiz saha kılavuzudur: bir öğretmenin bir YZ kodlama asistanıyla küçük, statik bir eğitim sitesini — bir çıkış bileti, bir sınav, bir sınıf portfolyosu — [[vibe-coding|vibe coding]] ile üretmesi ve bunu yaparken açıkta bir API anahtarı ya da öğrenci verisi yayımlamaması için.
+**The Vibe-Coding Center**, Miguel Guhlin'in ücretsiz saha kılavuzudur: bir [[teacher-role|öğretmenin]] bir YZ kodlama asistanıyla küçük, statik bir eğitim sitesini — bir çıkış bileti, bir sınav, bir sınıf portfolyosu — [[vibe-coding|vibe coding]] ile üretmesi ve bunu yaparken açıkta bir API anahtarı ya da öğrenci verisi yayımlamaması için.
 
 ## Bu kaynakla neler yapılabilir
 
@@ -47,7 +49,7 @@ Eşlik eden [EduSynth Hub örnekleri](https://mguhlin.github.io/funquiz/examples
 
 ## Kimler için
 
-İstedikleri aracı tarif edebilen ve asistanın ürettiğini denetlemeye istekli K-12 ve yükseköğretim öğretmenleri ile [[learning-design|öğretim tasarımcıları]]. Herkes öğrenciye dönük bir araç yayımlamadan önce tek bir ortak kontrol listesi isteyen bir bölüme de uyar; [[ai-literacy|YZ okuryazarlığını]] eleştiri yoluyla değil inşa ederek öğreten öğretim elemanlarına da.
+İstedikleri aracı tarif edebilen ve asistanın ürettiğini denetlemeye istekli [[k-12|K-12]] ve [[higher-ed|yükseköğretim]] öğretmenleri ile [[learning-design|öğretim tasarımcıları]]. Herkes öğrenciye dönük bir araç yayımlamadan önce tek bir ortak kontrol listesi isteyen bir bölüme de uyar; [[ai-literacy|YZ okuryazarlığını]] eleştiri yoluyla değil inşa ederek öğreten öğretim elemanlarına da.
 
 ## Notlar ve uyarılar
 

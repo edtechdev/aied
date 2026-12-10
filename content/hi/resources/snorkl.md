@@ -1,13 +1,13 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
-updated: "2026-11-29T15:51:48-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "एक कक्षा-उपकरण जो छात्रों को उनकी सोच की बोली गई और बनाई गई व्याख्याओं की रिकॉर्डिंग पर तुरंत AI फीडबैक देता है, और शिक्षकों को उन व्याख्याओं का विश्लेषण प्रदान करता है।"
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]
@@ -30,7 +30,10 @@ translation_of: resources/snorkl
 source_updated: "2026-10-07T09:15:00-04:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

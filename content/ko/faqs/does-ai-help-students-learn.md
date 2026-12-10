@@ -1,9 +1,10 @@
 ---
 title: "AI를 사용하는 것이 실제로 제 학생들의 학습에 도움이 될까요?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+audience: [instructors]
 weight: 90
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [active-learning]
@@ -27,7 +28,9 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

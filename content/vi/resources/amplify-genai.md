@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T11:30:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Nền tảng AI tạo sinh doanh nghiệp theo giấy phép MIT của Vanderbilt, triển khai trong tài khoản AWS của chính cơ sở: trợ lý tùy chỉnh trên tài liệu nội bộ, câu trả lời tăng cường truy xuất, chia sẻ trong toàn tổ chức và hạch toán chi phí đến từng tin nhắn."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-Amplify GenAI là cược ngược lại với giấy phép trợ lý thương mại cho toàn trường: cơ sở tự vận hành nền tảng, bên trong tài khoản Amazon Web Services của chính mình, và trả tiền cho những gì mình dùng. Vanderbilt xây nó cho cộng đồng của mình, phát hành theo MIT trên ba kho mã, và giờ cung cấp cho các tổ chức khác như một lựa chọn thay thế hợp đồng doanh nghiệp theo ghế — lập luận rằng phần đắt tiền phải là mô hình, không phải số ghế.
+Amplify [[generative-ai|GenAI]] là cược ngược lại với giấy phép trợ lý thương mại cho toàn trường: cơ sở tự vận hành nền tảng, bên trong tài khoản Amazon Web Services của chính mình, và trả tiền cho những gì mình dùng. Vanderbilt xây nó cho cộng đồng của mình, phát hành theo MIT trên ba kho mã, và giờ cung cấp cho các tổ chức khác như một lựa chọn thay thế hợp đồng doanh nghiệp theo ghế — lập luận rằng phần đắt tiền phải là mô hình, không phải số ghế.
 
 ## Bạn có thể làm gì với nó
 
-Người dùng xây trợ lý tùy chỉnh bằng cách tải tài liệu lên hoặc kết nối nguồn dữ liệu, và trợ lý trả lời bằng [[rag|tạo sinh tăng cường truy xuất]] trên tài liệu đó thay vì chỉ dựa vào huấn luyện chung. Trợ lý có thể được chia sẻ trong toàn tổ chức, nối vào một cuộc trò chuyện, và được gán mẫu prompt; nền tảng cũng tạo tệp PowerPoint và Word, sơ đồ và hình ảnh trực quan. Quản trị viên nhận được những gì một dịch vụ dùng chung cần: hạch toán chi phí đến từng tin nhắn, giới hạn theo người dùng, thư mục và không gian làm việc, và SSO, tất cả trong một triển khai do cơ sở kiểm soát.
+Người dùng xây trợ lý tùy chỉnh bằng cách tải tài liệu lên hoặc kết nối nguồn dữ liệu, và trợ lý trả lời bằng [[rag|tạo sinh tăng cường truy xuất]] trên tài liệu đó thay vì chỉ dựa vào huấn luyện chung. Trợ lý có thể được chia sẻ trong toàn tổ chức, nối vào một cuộc trò chuyện, và được gán mẫu prompt; nền tảng cũng tạo tệp PowerPoint và Word, sơ đồ và [[visualization|hình ảnh trực quan]]. Quản trị viên nhận được những gì một dịch vụ dùng chung cần: hạch toán chi phí đến từng tin nhắn, giới hạn theo người dùng, thư mục và không gian làm việc, và SSO, tất cả trong một triển khai do cơ sở kiểm soát.
 
 Quyết định thiết kế quan trọng nhất với một [[higher-ed|trường đại học]] là mô hình hạch toán. Vanderbilt báo cáo rằng với 1.300 người dùng thí điểm, chi phí mỗi người dùng khoảng \$3 mỗi tháng gồm cả AWS, và một nửa số người dùng đó tiêu dưới \$1 mỗi tháng tiền token — những con số trường đại học trình bày như một nghiên cứu tình huống, không phải chuẩn đối sánh đã kiểm toán. Tính phí theo mức sử dụng thưởng cho một khuôn viên nơi thiểu số người dùng làm phần lớn công việc, đúng hình thái thường thấy của việc tiếp nhận AI, và nó khiến câu hỏi của văn phòng tài chính ("chi phí này là bao nhiêu mỗi sinh viên?") có thể trả lời từ log thay vì từ hợp đồng.
 

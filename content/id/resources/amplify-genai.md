@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T11:34:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Platform AI generatif perusahaan berlisensi MIT dari Vanderbilt, yang diterapkan di akun AWS institusi sendiri: asisten khusus atas dokumen lokal, jawaban yang diperkaya retrieval, berbagi di seluruh organisasi, dan akuntansi biaya hingga ke pesan individual."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-Amplify GenAI adalah taruhan yang berlawanan dengan lisensi kampus untuk asisten komersial: institusi menjalankan platform itu sendiri, di dalam akun Amazon Web Services-nya sendiri, dan membayar apa yang dipakainya. Vanderbilt membangunnya untuk komunitasnya sendiri, merilisnya di bawah MIT dalam tiga repositori, dan kini menawarkannya kepada organisasi lain sebagai alternatif kontrak perusahaan per kursi — dengan argumen bahwa bagian yang mahal seharusnya adalah modelnya, bukan jumlah kursi.
+Amplify [[generative-ai|GenAI]] adalah taruhan yang berlawanan dengan lisensi kampus untuk asisten komersial: institusi menjalankan platform itu sendiri, di dalam akun Amazon Web Services-nya sendiri, dan membayar apa yang dipakainya. Vanderbilt membangunnya untuk komunitasnya sendiri, merilisnya di bawah MIT dalam tiga repositori, dan kini menawarkannya kepada organisasi lain sebagai alternatif kontrak perusahaan per kursi — dengan argumen bahwa bagian yang mahal seharusnya adalah modelnya, bukan jumlah kursi.
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Pengguna membangun asisten khusus dengan mengunggah dokumen atau menghubungkan sumber data, dan asisten menjawab dengan [[rag|retrieval-augmented generation]] atas materi itu alih-alih hanya dari pelatihan umum. Asisten dapat dibagikan di seluruh organisasi, dirangkai dalam satu percakapan, dan diberi templat prompt; platform ini juga menghasilkan berkas PowerPoint dan Word, diagram, dan visualisasi. Administrator mendapatkan apa yang dibutuhkan layanan bersama: akuntansi biaya hingga tingkat pesan, batas per pengguna, folder dan ruang kerja, serta SSO, semuanya dalam penerapan yang dikendalikan institusi.
+Pengguna membangun asisten khusus dengan mengunggah dokumen atau menghubungkan sumber data, dan asisten menjawab dengan [[rag|retrieval-augmented generation]] atas materi itu alih-alih hanya dari pelatihan umum. Asisten dapat dibagikan di seluruh organisasi, dirangkai dalam satu percakapan, dan diberi templat prompt; platform ini juga menghasilkan berkas PowerPoint dan Word, diagram, dan [[visualization|visualisasi]]. Administrator mendapatkan apa yang dibutuhkan layanan bersama: akuntansi biaya hingga tingkat pesan, batas per pengguna, folder dan ruang kerja, serta SSO, semuanya dalam penerapan yang dikendalikan institusi.
 
 Keputusan desain yang paling penting bagi sebuah [[higher-ed|perguruan tinggi]] adalah model akuntansinya. Vanderbilt melaporkan bahwa dengan 1.300 pengguna uji coba, biaya per pengguna sekitar \$3 per bulan termasuk AWS, dan separuh pengguna itu mengonsumsi kurang dari \$1 per bulan untuk token — angka yang universitas sajikan sebagai studi kasus, bukan tolok ukur yang diaudit. Penagihan berbasis pemakaian memberi imbalan pada kampus tempat minoritas pengguna melakukan sebagian besar pekerjaan, yang merupakan bentuk normal adopsi AI, dan membuat pertanyaan kantor keuangan ("berapa biaya per mahasiswa?") dapat dijawab dari log alih-alih dari kontrak.
 

@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Mitä sillä voi tehdä
 
-Kurssisuunnittelun vahvin kohde on **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), tekoälykonsultti, joka auditoi yhden kurssin noin 45 minuutissa. Se jakaa jokaisen arvosteltavan osan luokkaan *Bedrock* – työ, joka opiskelijan on tehtävä itse ilman apua – ja luokkaan *Signature* – työ, jossa tekoäly on yhteistyökumppani – ja arvioi kunkin osan tekoälyllä korvaamisen riskin. Se testaa suuria projekteja laiskaa tekoälyä ja taitavaa opiskelijaa vastaan ja päättyy Strategic Audit Report -raporttiin, jossa on valmiiksi liitettävä AI-statuskieli jokaiselle tehtävälle. Sivu ilmoittaa, että ihminen hyväksyy jokaisen arvosanan, että tekoälytunnistinta ei käytetä ja että työkalu toimii IU:n tietosääntöjen puitteissa.
+[[learning-design|Kurssisuunnittelun]] vahvin kohde on **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), tekoälykonsultti, joka auditoi yhden kurssin noin 45 minuutissa. Se jakaa jokaisen arvosteltavan osan luokkaan *Bedrock* – työ, joka opiskelijan on tehtävä itse ilman apua – ja luokkaan *Signature* – työ, jossa tekoäly on yhteistyökumppani – ja arvioi kunkin osan tekoälyllä korvaamisen riskin. Se testaa suuria projekteja laiskaa tekoälyä ja taitavaa opiskelijaa vastaan ja päättyy Strategic Audit Report -raporttiin, jossa on valmiiksi liitettävä AI-statuskieli jokaiselle tehtävälle. Sivu ilmoittaa, että ihminen hyväksyy jokaisen arvosanan, että tekoälytunnistinta ei käytetä ja että työkalu toimii IU:n tietosääntöjen puitteissa.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) on opiskelijoille suunnattu vastinpari: yhden tekoälyvastauksen jäsennelty auditointi, jossa oppija esittää ensin oman vastauksensa, rakentaa harkitun [[prompt-engineering|kehotteen]], merkitsee, mitä tuotoksessa on oikein ja väärin, pisteyttää sen ja korjaa. Se vie ulos ”AI Use Note” -merkinnän, joka tallentaa, mitä oppija hyväksyi ja hylkäsi; se tekee siitä [[process-oriented-assessment|prosessi]]merkinnän eikä pisteen ja konkreettisen reitin [[ai-literacy|tekoälylukutaitoon]].
 

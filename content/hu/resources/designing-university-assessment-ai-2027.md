@@ -17,7 +17,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [assessment-validity, authentic-assessment, rubrics, evaluative-judgment, academic-integrity, human-ai-collaboration, ai-literacy, feedback-literacy, generative-ai, learning-analytics, curriculum-design, equity-in-ai-education, metacognition, trust]
-updated: "2026-11-24T18:00:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/designing-university-assessment-ai-2027"
 source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
@@ -31,13 +31,13 @@ ai_assist:
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-Ingyenes, szerkesztett kötet a Routledge kiadótól (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), amely a generatív MI-t olyan feltételként kezeli, amely mellett az értékelésnek működnie kell, nem pedig problémaként, amit meg tud oldani. Tizennyolc fejezet három részben, a Deakin University Center for Research in Assessment and Digital Learning gondozásában, tanároknak, programvezetőknek, értékeléstervezőknek és intézményi döntéshozóknak szól.
+Ingyenes, szerkesztett kötet a Routledge kiadótól (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), amely a [[generative-ai|generatív MI]]-t olyan feltételként kezeli, amely mellett az értékelésnek működnie kell, nem pedig problémaként, amit meg tud oldani. Tizennyolc fejezet három részben, a Deakin University Center for Research in Assessment and Digital Learning gondozásában, tanároknak, programvezetőknek, értékeléstervezőknek és intézményi döntéshozóknak szól.
 
 ## A könyv érve
 
 A Thomas Corbin-féle bevezetőben kifejtett keretállítás szerint a generatív MI utáni [[assessment|értékelés]] gonosz probléma Rittel és Webber értelmében. Egymással versengő célok, mint a minőségbiztosítás, a tanulás támogatása és a tanúsítás, nem egyeztethetők ki teljesen, és minden kísérlet, hogy az egyik aspektust javítsák, átalakítja a másikat. A bizonytalanságra adott szokásos válaszok, vagyis az egyértelműbb irányelvek, a szigorúbb szabályok és a pontosabb tervek, önmagukban elégtelenek. Az intézmények, kurzusok és feladatok közötti változékonyság a helyzet várt jellemzője, nem az együttműködés átmeneti meghiúsulása.
 
-Három kötelezettség következik. Legyen minden tervezési döntés nyilvánvaló kompromisszum, amelyet a feladat kontextusa, célja és korlátai mellett indokolnak. Különítsék el, hogy egy feladata a hallgató munkájának függetlenségét kívánja-e biztosítani felügyelet, szóbeli értékelés vagy detektálás révén, vagy az MI-val összefonódó munkában kívánják-e megítélni a hozzájárulást. A fejezeteket helyzethez illeszkedő ítélet forrásaként kezeljék, ne egyszerre átveendő modellként.
+Három kötelezettség következik. Legyen minden tervezési döntés nyilvánvaló kompromisszum, amelyet a feladat kontextusa, célja és korlátai mellett indokolnak. Különítsék el, hogy egy feladata a hallgató munkájának függetlenségét kívánja-e biztosítani felügyelet, [[oral-assessment|szóbeli értékelés]] vagy detektálás révén, vagy az MI-val összefonódó munkában kívánják-e megítélni a hozzájárulást. A fejezeteket helyzethez illeszkedő ítélet forrásaként kezeljék, ne egyszerre átveendő modellként.
 
 ## I. rész: fogalmi és elméleti alapok
 
@@ -45,8 +45,8 @@ Három kötelezettség következik. Legyen minden tervezési döntés nyilvánva
 - **A tanulás kollektív, ezért az értékelésnek is annak kell lennie** (Fawns, 2. fejezet). A hallgatók ritkán tanulnak elszigetelve az emberektől vagy a technológiáktól, mégis az értékelés az egyéni eredményt jutalmazza. Tervezzenek a közös vállalkozáshoz való hozzájárulásra, vegyenek mintákat a munkából különböző helyzetekben ahelyett, hogy egyetlen munkát értékelnének, és cseréljék le a szabályokon és a detektáláson alapuló integritást az etikai gyakorlatról szóló párbeszédre.
 - **A mérés megelőzi a biztonságot** (Lodge, Bearman, Corbin és Dawson, 3. fejezet). Minden értékelés következtetés egy figyelhető termékből egy nem figyelhető tanulásra, és az MI megtöri azt a feltételezést, hogy a termék megbízható közvetítő. Fogalmazzák meg, hogy egy-egy feladat milyen következtetést támaszt, és az MI megváltoztatta-e a konstruktust, mielőtt formátumot, engedélyeket vagy kritériumokat döntenének el.
 - **Az originalitás szegényes fogalom** (Luo, 4. fejezet). A jelenlegi irányelv bármely MI-használatot az eredeti munka aláásásaként kezel, ami a tizennyolcadik századi magányos szerző modelljét ismétli. Újradefiniálják az originalitást feladatonként úgy, hogy megkérdezik, akadályozza-e az MI-használat, hogy a kitűzött eredmények bemutatásra kerüljenek, és írják át a nyilatkozatok nyelvét távol a büntető keretezéstől.
-- **A visszajelzés elismerés, nem csak információ** (Tai, Corbin és Flenady, 5. fejezet). A hatékony visszajelzés megerősíti a tanuló és a tanár társadalmi helyzetét, amit egy modell nem tehet meg. Fenntartsák az emberi interakciót az elismerő pillanatokra, őrizzék meg a folytonosságot egyetlen értékelővel összekapcsolt feladatok során, és bízzák át az automatizálható megjegyzéseket a gépekre, ne az ítéletet.
-- **A tudás nehéz tudható** (McArthur, 6. fejezet). A felsőoktatás vitatott, testhez kötött tudással foglalkozik, amely tudót feltételez, míg a szövegegyeztető szoftver az információt felügyeli. Hagyják abba, hogy a hasonlósági jelentéseket plagiumdetektálásként mutassák be, értelmezzék újra a tulajdonosi felelősséget a kurátori gondozásban, és hagyják a megértést a hallgató feladatán, még ahol az MI-használat meg is engedett.
+- **A visszajelzés elismerés, nem csak információ** (Tai, Corbin és Flenady, 5. fejezet). A hatékony visszajelzés megerősíti a tanuló és a [[teacher-role|tanár]] társadalmi helyzetét, amit egy modell nem tehet meg. Fenntartsák az emberi interakciót az elismerő pillanatokra, őrizzék meg a folytonosságot egyetlen értékelővel összekapcsolt feladatok során, és bízzák át az automatizálható megjegyzéseket a gépekre, ne az ítéletet.
+- **A tudás nehéz tudható** (McArthur, 6. fejezet). A [[higher-ed|felsőoktatás]] vitatott, [[embodied-learning|testhez kötött]] tudással foglalkozik, amely tudót feltételez, míg a szövegegyeztető szoftver az információt felügyeli. Hagyják abba, hogy a hasonlósági jelentéseket [[ai-detection|plagiumdetektálásként]] mutassák be, értelmezzék újra a tulajdonosi felelősséget a kurátori gondozásban, és hagyják a megértést a hallgató feladatán, még ahol az MI-használat meg is engedett.
 
 ## II. rész: empirikus tapasztalatok
 
@@ -58,8 +58,8 @@ Három kötelezettség következik. Legyen minden tervezési döntés nyilvánva
 
 ## III. rész: lehetséges jövők
 
-- **A szóbeli értékelés relációs pedagógia** (Matthews, 12. fejezet). A fenntartható értékelés adja a célt, a szóbeli értékelés a helyet, de csak akkor, ha párbeszédként valósul meg, nem pedig személyazonosság-ellenőrzésként. Követeljenek érvelést és élő interakciót a hangosan felolvasott dolgozatok helyett, és kezeljék kifejezetten a megbízhatóság és a felfedezés közötti kompromisszumot.
-- **A humanizáció a mércéje** (Nieminen és Bearman, 13. fejezet). A vita az érvényességen és a jövőbeli készségeken forog, és figyelmen kívül hagyja, mit tesz az értékelés a hallgatókkal emberként. Oszlasszák rá az MI-t a javító visszajelzésekre, tervezzék újra az önértékelést folyamatos folyamatként, és vizsgálják meg azokat a biztonsági gyakorlatokat, amelyek arány nélkül gyanakszanak a fogyatékkal élő és kisebbségi hallgatókkal szemben.
+- **A szóbeli értékelés relációs [[pedagogy|pedagógia]]** (Matthews, 12. fejezet). A fenntartható értékelés adja a célt, a szóbeli értékelés a helyet, de csak akkor, ha párbeszédként valósul meg, nem pedig személyazonosság-ellenőrzésként. Követeljenek érvelést és élő interakciót a hangosan felolvasott dolgozatok helyett, és kezeljék kifejezetten a megbízhatóság és a felfedezés közötti kompromisszumot.
+- **A humanizáció a mércéje** (Nieminen és Bearman, 13. fejezet). A vita az érvényességen és a jövőbeli készségeken forog, és figyelmen kívül hagyja, mit tesz az értékelés a hallgatókkal emberként. Oszlasszák rá az MI-t a javító visszajelzésekre, tervezzék újra az [[self-assessment|önértékelést]] folyamatos folyamatként, és vizsgálják meg azokat a biztonsági gyakorlatokat, amelyek arány nélkül gyanakszanak a fogyatékkal élő és kisebbségi hallgatókkal szemben.
 - **Az értékelés dönti el, milyen eszközöket fogad** (Swiecki, 14. fejezet). Az eszközök a cselekvés alapját képezik, ezért engedélyezni vagy tiltani őket mindig tervezési döntés. Mérjék azokat az eszközöket, amelyeket a hallgatók már használnak, rögzítsék a promptokat és a revíziókat a termékekkel együtt, és használják a visszajátszásokat reflexióra, ne megfigyelésre.
 - **Az aurának indoklásra szorul** (Pepperell, 15. fejezet). Az MI-ra vonatkozó korlátozások olyan hatáskörrel járnak, amely a származásra kötődik, és ez a hatáskör csak ott érvényes, ahol a súrlódás szolgálja a tanulást. Indokolják meg minden korlátozást azzal, hogyan működik a tanulás, mondják el a hallgatóknak, mit véd, és mérjék fel a kötelező valós idejű értékelés befogadásának költségeit.
 - **Az attribúció váltja fel a hivatkozási megfelelést** (Eaton, 16. fejezet). A citálás technikai követelmény, amely a kommercializált kiadói rendszerrel fonódik össze, míg az attribúció egy intellektuális ősök elismerésének etikája. Szabadítsák meg az értékelést a stílus apró részleteitől, és kérdezzék meg a hallgatókat, hogy ki és mi formálta a gondolkodásukat.
@@ -72,18 +72,18 @@ Három kötelezettség következik. Legyen minden tervezési döntés nyilvánva
 - **Folyamat a termék helyett.** A bizonyítékok naplói, vázlatok, szóbeli védelem, visszajátszott munkamenetek és reflexív beszámolók jelennek meg újra, hogy láthatóvá tegyék a munkát.
 - **A súrlódás tervezési anyag.** Számos fejezet állítja, hogy a küzdelem, a hiba és a bizonytalanság az, amire a tanulásnak szüksége van, és hogy eltávolításuk elvinné a feladat okát.
 - **Relációs biztosítás.** A tanár és a diák interakciója, időn át fenntartva, az a ellenőrzés, amit a detektálás nem tud adni.
-- **Az esélyegyenlőség időbeli és anyagi.** A határidők, a gondozási terhek, a fogyatékosság és a fizetős modellekhez való hozzáférés dönti el, ki engedheti meg magának a segítség nélküli munkát.
+- **[[equity-in-ai-education|Az esélyegyenlőség]] időbeli és anyagi.** A határidők, a gondozási terhek, a fogyatékosság és a fizetős modellekhez való hozzáférés dönti el, ki engedheti meg magának a segítség nélküli munkát.
 - **Felelősség, nem originalitás.** Az attribúció és a kurálás lép a tisztasági tesztek helyébe annak a mérőszámának, hogy hogyan ítélik meg az MI által támogatott munkát.
 
 ## Hol vékony a könyv
 
 A legtöbb fejezet fogalmi vagy elméleti, és többen ugyanabból a kis idézett tanulmányhalmazból merítenek. Csak néhányan közölnek eredeti adatot, és ahol igen, a minták szerények: nyolc workshop-résztvevő a 7. fejezetben, tizenegy interjúalany a 9. fejezetben, huszonhat diák a 10. fejezet vinyettái mögött, és a tíz programos esettanulmány a 8. fejezetben. Máshol hozott számok mások kutatásához tartoznak.
 
-A kötet erősen ausztrál és brit irányelv-referenciákkal dolgozik, és inkább érvel, mint mér. A 17. fejezet szándékosan spekulatív, a 3. fejezet figyelmeztet, hogy a két sávos modell második sávja még nem érthető meg, és a 8. fejezet egyetlen intézmény bevezetési beszámolója. A költségekre, a platformkormányzatra és a K-12 szektorra kevés figyelem irányul.
+A kötet erősen ausztrál és brit irányelv-referenciákkal dolgozik, és inkább érvel, mint mér. A 17. fejezet szándékosan spekulatív, a 3. fejezet figyelmeztet, hogy a két sávos modell második sávja még nem érthető meg, és a 8. fejezet egyetlen intézmény bevezetési beszámolója. A költségekre, a platformkormányzatra és a [[k-12|K-12]] szektorra kevés figyelem irányul.
 
 ## Mire használható
 
-Olvassa azt a részt, amelyik megfelel a szerepének. A tanárok a 1., 4., 6., 11. és 16. fejezetekből hoznak a legtöbbet az eredményekről, az originalitásról, a tudásról, a munkafolyamatokról és az attribúcióról. A programvezetőknek a 3., 8. és 18. fejezetekkel érdemes kezdeniük a következtetésekről, a program-szintű tervezésről és a korlátok feltérképezéséről. Az értékelési és tanulástervezők a 2., 5., 9., 12., 14. és 15. fejezeteket találják a leginkább gyakorlatiasnak. Aki irányelveket készít, olvassa el a 7. fejezetet arról, miért buknak el a tanácsok, és a 17. fejezetet arról, hová vezet a megadás.
+Olvassa azt a részt, amelyik megfelel a szerepének. A tanárok a 1., 4., 6., 11. és 16. fejezetekből hoznak a legtöbbet az eredményekről, az originalitásról, a tudásról, a munkafolyamatokról és az attribúcióról. A programvezetőknek a 3., 8. és 18. fejezetekkel érdemes kezdeniük a következtetésekről, a program-szintű tervezésről és a korlátok feltérképezéséről. Az értékelési és tanulástervezők a 2., 5., 9., 12., 14. és 15. fejezeteket találják a leginkább gyakorlatiasnak. Aki irányelveket készít, olvassa el a 7. fejezetet arról, miért buknak el a tanácsok, és a 17. fejezetet arról, hová vezet a [[cognitive-surrender|megadás]].
 
 ## Kiknek szól
 

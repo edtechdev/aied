@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## 이것으로 할 수 있는 것
 
-여섯 개의 경로가 모음을 조직합니다. 독립형 학습 앱은 학생이 열어 끝까지 해 보고 내보내는 집중 활동 하나입니다. *Pause Before You Prompt*는 AI를 쓰기 전에 중요한 출처와 중요한 질문을 요구하고, *Sentence Sound Lab*은 문장 길이를 들리게 만듭니다. 게임화 앱과 시뮬레이션은 실시간 데이터로 AI 노출과 노동을 다루는 의사결정 게임 *Career Futures*에서부터, 고등교육의 즉흥적이고 모순된 AI 대응을 축제처럼 펼쳐 놓은 *The AI Midway*까지 이어집니다. 연구 및 외부 데이터 빌드는 API와 아카이브에서 자료를 끌어옵니다. *The Complaint Atlas*는 CFPB의 학자금 대출 민원 서사를 TypeSafe AI의 Jev 모델로 읽고, *Body of Evidence*는 아홉 개 신체 계통에 걸쳐 "그걸 어떻게 아십니까?"라고 묻습니다. [[desirable-difficulties|바람직한 어려움]]은 의도적으로 학생을 느리게 만드는 빌드를 모읍니다. *Omelas: The Classroom Walk*, *The Focus Classroom*, 헤밍웨이의 *Big Two-Hearted River*를 현장판으로 옮긴 것입니다. 교수진 및 강좌 설계 도구로는 Blackboard에 바로 넣을 수 있는 HTML을 출력하는 과제 지침 빌더가 있습니다. [갤러리](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html)는 검색, "내 아이디어에 가까움" 태그, 빌드 요청 양식을 더하므로, 이 모음은 설계 접수처 역할까지 겸합니다.
+여섯 개의 경로가 모음을 조직합니다. 독립형 학습 앱은 학생이 열어 끝까지 해 보고 내보내는 집중 활동 하나입니다. *Pause Before You Prompt*는 AI를 쓰기 전에 중요한 출처와 중요한 질문을 요구하고, *Sentence Sound Lab*은 문장 길이를 들리게 만듭니다. 게임화 앱과 [[simulation|시뮬레이션]]은 실시간 데이터로 AI 노출과 노동을 다루는 의사결정 게임 *Career Futures*에서부터, [[higher-ed|고등교육]]의 즉흥적이고 모순된 AI 대응을 축제처럼 펼쳐 놓은 *The AI Midway*까지 이어집니다. 연구 및 외부 데이터 빌드는 API와 아카이브에서 자료를 끌어옵니다. *The Complaint Atlas*는 CFPB의 학자금 대출 민원 서사를 TypeSafe AI의 Jev 모델로 읽고, *Body of Evidence*는 아홉 개 신체 계통에 걸쳐 "그걸 어떻게 아십니까?"라고 묻습니다. [[desirable-difficulties|바람직한 어려움]]은 의도적으로 학생을 느리게 만드는 빌드를 모읍니다. *Omelas: The Classroom Walk*, *The Focus Classroom*, 헤밍웨이의 *Big Two-Hearted River*를 현장판으로 옮긴 것입니다. 교수진 및 강좌 설계 도구로는 Blackboard에 바로 넣을 수 있는 HTML을 출력하는 과제 지침 빌더가 있습니다. [갤러리](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html)는 검색, "내 아이디어에 가까움" 태그, 빌드 요청 양식을 더하므로, 이 모음은 설계 접수처 역할까지 겸합니다.
 
 ## 누구를 위한 것인가
 

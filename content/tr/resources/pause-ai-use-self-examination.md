@@ -10,7 +10,7 @@ author_url: https://orcid.org/0000-0002-1101-3793
 foundations: [cognitive-offloading, critical-thinking, ai-literacy]
 pedagogy: [self-regulated-learning, metacognition]
 ethics: [privacy]
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-09-20"
 level: [higher ed]
@@ -27,7 +27,9 @@ source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 connected_concepts: [cognitive-offloading, critical-thinking, ai-literacy, self-regulated-learning, metacognition, privacy, cognitive-surrender]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 

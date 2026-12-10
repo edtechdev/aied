@@ -6,7 +6,7 @@ summary: "Una guida sul campo per chi insegna per costruire un sito didattico st
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:40:29-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-**The Vibe-Coding Center** è la guida gratuita sul campo di Miguel Guhlin per un insegnante che vuole costruire in [[vibe-coding|vibe coding]] un piccolo sito didattico statico con un assistente di programmazione IA — un biglietto d'uscita, un quiz, un portfolio di classe — senza distribuire insieme una chiave API esposta o dati degli studenti.
+**The Vibe-Coding Center** è la guida gratuita sul campo di Miguel Guhlin per un [[teacher-role|insegnante]] che vuole costruire in [[vibe-coding|vibe coding]] un piccolo sito didattico statico con un assistente di programmazione IA — un biglietto d'uscita, un quiz, un portfolio di classe — senza distribuire insieme una chiave API esposta o dati degli studenti.
 
 ## Che cosa puoi farci
 
@@ -47,7 +49,7 @@ La pagina complementare [esempi di EduSynth Hub](https://mguhlin.github.io/funqu
 
 ## A chi si rivolge
 
-Insegnanti e [[learning-design|progettisti didattici]] nella scuola K-12 e nell'istruzione superiore che sanno descrivere lo strumento che vogliono e sono disposti a controllare ciò che l'assistente ha prodotto. Si adatta anche a un dipartimento che vuole un'unica lista di controllo condivisa prima che qualcuno pubblichi uno strumento rivolto agli studenti, e a docenti che insegnano l'[[ai-literacy|alfabetizzazione sull'IA]] costruendo anziché criticando.
+Insegnanti e [[learning-design|progettisti didattici]] nella scuola [[k-12|K-12]] e nell'[[higher-ed|istruzione superiore]] che sanno descrivere lo strumento che vogliono e sono disposti a controllare ciò che l'assistente ha prodotto. Si adatta anche a un dipartimento che vuole un'unica lista di controllo condivisa prima che qualcuno pubblichi uno strumento rivolto agli studenti, e a docenti che insegnano l'[[ai-literacy|alfabetizzazione sull'IA]] costruendo anziché criticando.
 
 ## Note e avvertenze
 

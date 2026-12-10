@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Hvad du kan gøre med det
 
-Det stærkeste element til kursusdesign er **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), en AI-konsulent, der auditerer et kursus på cirka 45 minutter. Den sorterer hvert bedømt element i *Bedrock* — arbejde, som studerende selv skal kunne klare uden hjælp — og *Signature* — arbejde hvor AI er en samarbejdspartner — og vurderer derefter risikoen for AI-substitution for hvert element. Den stresstester store projekter mod en doven AI og en skarp studerende og slutter med en Strategic Audit Report med færdige AI-statusformuleringer, der kan indsættes direkte, til hver opgave. Siden oplyser, at et menneske godkender hver karakter, at der ikke bruges AI-detektor, og at den arbejder inden for IU's dataregler.
+Det stærkeste element til [[learning-design|kursusdesign]] er **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), en AI-konsulent, der auditerer et kursus på cirka 45 minutter. Den sorterer hvert bedømt element i *Bedrock* — arbejde, som studerende selv skal kunne klare uden hjælp — og *Signature* — arbejde hvor AI er en samarbejdspartner — og vurderer derefter risikoen for AI-substitution for hvert element. Den stresstester store projekter mod en doven AI og en skarp studerende og slutter med en Strategic Audit Report med færdige AI-statusformuleringer, der kan indsættes direkte, til hver opgave. Siden oplyser, at et menneske godkender hver karakter, at der ikke bruges AI-detektor, og at den arbejder inden for IU's dataregler.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) er den studerendevendte modpart: en struktureret audit af ét AI-svar, hvor en studerende først angiver sit eget svar, bygger en bevidst [[prompt-engineering|prompt]], markerer, hvad outputtet har rigtigt og forkert, giver det en score og reviderer. Den eksporterer en »AI Use Note«, der registrerer, hvad den studerende accepterede og afviste, hvilket gør den til en [[process-oriented-assessment|proces]]registrering snarere end en karakter og til en konkret indgang til [[ai-literacy|AI-kompetence]].
 

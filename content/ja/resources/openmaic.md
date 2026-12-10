@@ -1,7 +1,7 @@
 ---
 title: "OpenMAIC"
 created: "2026-10-10T21:52:22-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "MAIC のオープンソース版：トピックや資料をスライド、クイズ、インタラクティブなシミュレーション、プロジェクト型学習の活動に変えるマルチエージェント教室で、AI 教師と AI クラスメートが授業を行います。"
 url: https://github.com/THU-MAIC/OpenMAIC
@@ -18,6 +18,7 @@ level: [higher ed, k 12]
 audience: [instructors, curriculum designers, instructional designers, learners, educational technology developers]
 confidence: high
 connected_resources: [deeptutor, lesson-md]
+connected_videos: [openmaic-one-click-classroom]
 translation_of: resources/openmaic
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
@@ -28,7 +29,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [agentic-ai, generative-ai, llm, open-source, project-based-learning, online-teaching-and-learning, personalized-learning, teacher-role, intelligent-tutoring, simulation]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

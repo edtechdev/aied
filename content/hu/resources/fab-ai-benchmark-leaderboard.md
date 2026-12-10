@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Modell-ranglista az alacsony és közepes jövedelmű országokat célzó oktatási benchmarkokhoz, amely lefedi a pedagógiát, az alapozó írástudást, a SEND-et, a vizuális matematikát és a többnyelvű teljesítményt, ár és nyílt súlyok oszlopokkal."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-A Fab AI olyan oktatási feladatokon értékeli a modelleket, amelyek ott számítanak, ahol a költségvetés, a sávszélesség és a nyelvi lefedettség korlátozott azokban az [[global-south|alacsony és közepes jövedelmű országokban]], amelyeknek a benchmark épült, és az eredményeket rendezhető ranglistaként teszi közzé, nem pedig tanulmányként. A fő táblázat egy pedagógiai benchmarkot pontoz a SEND, a vizuális matematika és a vizuális következtetés mellett, külön fülekkel a többnyelvű pedagógiához, az alapozó írástudáshoz és a felolvasás-értékeléshez.
+A Fab AI olyan oktatási feladatokon értékeli a modelleket, amelyek ott számítanak, ahol a költségvetés, a sávszélesség és a nyelvi lefedettség korlátozott azokban az [[global-south|alacsony és közepes jövedelmű országokban]], amelyeknek a benchmark épült, és az eredményeket rendezhető ranglistaként teszi közzé, nem pedig tanulmányként. A fő táblázat egy [[pedagogy|pedagógiai]] benchmarkot pontoz a SEND, a vizuális matematika és a vizuális következtetés mellett, külön fülekkel a többnyelvű pedagógiához, az alapozó írástudáshoz és a felolvasás-értékeléshez.
 
 ## Mire használható
 
-Hasonlítson össze körülbelül 300 modellt pedagógiai pontszámok alapján, amelyek jelenleg a kilencven körüli értékektől 21%-ig terjednek, majd rendezzen aszerint, amit egy oktatási minisztériumnak ténylegesen mérlegelnie kell: egymillió token ára, paraméterek száma, nyílt súlyok és megjelenési dátum. Az alsó tartomány szórása a hasznos rész. A 2B-nál kisebb nyílt modellek 21% és 43% között helyezkednek el a pedagógiai benchmarkon, míg a frontier modellek a kilencven körüli alsó tartományban, ami a „futtathatjuk-e ezt offline olcsó hardveren" kérdést számszerűsített kompromisszá változtatja, nem találgatássá.
+Hasonlítson össze körülbelül 300 modellt pedagógiai pontszámok alapján, amelyek jelenleg a kilencven körüli értékektől 21%-ig terjednek, majd rendezzen aszerint, amit egy oktatási minisztériumnak ténylegesen mérlegelnie kell: egymillió token ára, paraméterek száma, [[open-source|nyílt súlyok]] és megjelenési dátum. Az alsó tartomány szórása a hasznos rész. A 2B-nál kisebb nyílt modellek 21% és 43% között helyezkednek el a pedagógiai benchmarkon, míg a frontier modellek a kilencven körüli alsó tartományban, ami a „futtathatjuk-e ezt offline olcsó hardveren" kérdést számszerűsített kompromisszá változtatja, nem találgatássá.
 
-A [[multilingual-learning|többnyelvű]] pedagógiai fül az oka annak, hogy érdemes könyvjelzőzni az oldalt. A legtöbb oktatási benchmark csak angol nyelvű, és az a kérdés, hogy egy modell pedagógiája túléli-e a fordítást, pontosan az a kérdés, amelyre egy többnyelvű rendszerben működő minisztériumnak válasza kell. Az adatok CSV-ként letölthetők, így az összehasonlítások helyben újrafuttathatók.
+A [[multilingual-learning|többnyelvű]] pedagógiai fül az oka annak, hogy érdemes könyvjelzőzni az oldalt. A legtöbb oktatási [[benchmark|benchmark]] csak angol nyelvű, és az a kérdés, hogy egy modell pedagógiája túléli-e a fordítást, pontosan az a kérdés, amelyre egy többnyelvű rendszerben működő minisztériumnak válasza kell. Az adatok CSV-ként letölthetők, így az összehasonlítások helyben újrafuttathatók.
 
 ## Kinek szól
 

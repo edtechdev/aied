@@ -30,15 +30,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-**Canvas MCP** är en MCP-server (Model Context Protocol) med öppen källkod av Vishal Sachdev som kopplar en AI-klient till en Canvas LMS-instans: agenten kan lista en students kommande arbete, läsa en kurs uppgifter och inlämningar, skicka meddelanden till en klass eller granska en kurs för tillgänglighet, allt genom verktyg som servern exponerar i stället för ad hoc-skrapning av skärmen.
+**Canvas MCP** är en MCP-server (Model Context Protocol) med [[open-source|öppen källkod]] av Vishal Sachdev som kopplar en AI-klient till en Canvas LMS-instans: agenten kan lista en students kommande arbete, läsa en kurs uppgifter och inlämningar, skicka meddelanden till en klass eller granska en kurs för tillgänglighet, allt genom verktyg som servern exponerar i stället för ad hoc-skrapning av skärmen.
 
 ## Vad du kan göra med den
 
-Servern levererar tre familjer av verktyg. Studentverktyg svarar på ”vad ska göras den här veckan”, ”har jag lämnat in allt”, ”hur många quizförsök har jag kvar” mot Canvas egna `self`-endpoints. Lärarverktyg listar och skapar uppgifter, läser inlämningar, massbetygsätter, skickar meddelanden och hämtar analys av uppgifter. Verktyg för lärandedesign omfattar kurskvalitetskontroller och WCAG-tillgänglighetsskanningar. Upp till 128 verktyg finns totalt, även om standardprofilen registrerar färre och funktionsgrindade verktyg höjer antalet. Ovanpå verktygen paketerar åtta agentskills flerstegsrecept – en veckoplan, en morgonkontroll av kursens hälsa, ett beslutsträd för massbetygsättning, en pipeline för kamratgranskning, en kursgranskning före terminsstart – installeringsbara i 40+ agenter via `skills.sh`.
+Servern levererar tre familjer av verktyg. Studentverktyg svarar på ”vad ska göras den här veckan”, ”har jag lämnat in allt”, ”hur många quizförsök har jag kvar” mot Canvas egna `self`-endpoints. Lärarverktyg listar och skapar uppgifter, läser inlämningar, massbetygsätter, skickar meddelanden och hämtar [[learning-analytics|analys]] av uppgifter. Verktyg för lärandedesign omfattar kurskvalitetskontroller och WCAG-tillgänglighetsskanningar. Upp till 128 verktyg finns totalt, även om standardprofilen registrerar färre och funktionsgrindade verktyg höjer antalet. Ovanpå verktygen paketerar åtta agentskills flerstegsrecept – en veckoplan, en morgonkontroll av kursens hälsa, ett beslutsträd för massbetygsättning, en pipeline för kamratgranskning, en kursgranskning före terminsstart – installeringsbara i 40+ agenter via `skills.sh`.
 
 ## Vem den är för
 
-Lärare som vill att en agent sköter den rutinmässiga läsningen och meddelandena kring en kurs, och [[institutional-ai-infrastructure|institutionella team]] som utvärderar vad en agent kopplad till LMS:et faktiskt kan nå. Lärandedesigners får det närmaste man kommer en automatiserad kursgranskning här. Projektet är ett genomarbetat exempel på [[agentic-ai|agentiska verktyg]] på nivån för en institutions LMS snarare än en allmän chattbot.
+Lärare som vill att en agent sköter den rutinmässiga läsningen och meddelandena kring en kurs, och [[institutional-ai-infrastructure|institutionella team]] som utvärderar vad en agent kopplad till LMS:et faktiskt kan nå. Lärandedesigners får det närmaste man kommer en automatiserad kursgranskning här. Projektet är ett genomarbetat exempel på [[agentic-ai|agentiska verktyg]] på nivån för en institutions LMS snarare än en allmän [[conversational-ai|chattbot]].
 
 ## Anteckningar och förbehåll
 

@@ -7,7 +7,7 @@ url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [application, collection of tools]
+resource_type: [developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -32,7 +32,9 @@ translation_of: resources/claw-ed
 source_updated: "2026-09-23T21:05:00-04:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]
+
 ---
+
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
 **Claw-ED** — асистент викладання, що працює локально й створює чернетки уроків із ваших власних навчальних матеріалів. Викладач завантажує свої джерела, просить створити урок і отримує редаговані чернетки разом із матеріалами для студентів і слайдами, згенерованими тією моделлю, яку обере викладач, а не одним фіксованим постачальником.

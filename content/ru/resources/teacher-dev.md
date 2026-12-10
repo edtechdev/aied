@@ -7,7 +7,7 @@ url: https://www.teacher.dev/
 source_code: https://github.com/teacherdotdev
 author: "teacher.dev"
 author_url: https://www.teacher.dev/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 license: "Apache-2.0 (the app source code)"
 last_verified: "2026-10-24"
@@ -29,7 +29,9 @@ translation_of: resources/teacher-dev
 source_updated: "2026-10-24T10:44:33-04:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 connected_concepts: [edtech-platform, accessibility, game-based-learning, student-engagement, special-education, student-ai-interaction, math-education, science-education, physics-education, chemistry-education, stem-education, english-education]
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 **teacher.dev** — образовательная некоммерческая организация 501(c)(3), ранее известная как BX Coding, которая каждый день выпускает небольшое приложение для учителей и публикует сборку. На 24 октября 2026 года серия составляла 53 дня, а галерея перечисляла 34 бесплатных приложения, созданных вместе с учителями, большинство — за один день и многие — local-first, без учётной записи и без того, чтобы данные студентов покидали устройство.

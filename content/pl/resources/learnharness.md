@@ -7,7 +7,7 @@ url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -17,6 +17,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 translation_of: resources/learnharness
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
@@ -27,7 +28,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
+
 ---
+
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 

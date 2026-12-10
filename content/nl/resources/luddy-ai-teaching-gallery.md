@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Wat u ermee kunt doen
 
-Het sterkste item voor cursusontwerp is **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), een AI-consultant die één cursus in ongeveer 45 minuten doorlicht. Hij deelt elk beoordeeld onderdeel in als *Bedrock* — werk dat studenten zonder hulp zelf moeten doen — of *Signature* — werk waarin AI meewerkt — en beoordeelt elk onderdeel op het risico dat AI het overneemt. Grote projecten worden getest tegen een luie AI en tegen een slimme student, en het geheel eindigt met een Strategic Audit Report met kant-en-klare formuleringen over AI-status voor elke opdracht. De pagina stelt dat een mens elke beoordeling goedkeurt, dat er geen AI-detector wordt gebruikt en dat de tool binnen de dataregels van IU werkt.
+Het sterkste item voor [[learning-design|cursusontwerp]] is **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), een AI-consultant die één cursus in ongeveer 45 minuten doorlicht. Hij deelt elk beoordeeld onderdeel in als *Bedrock* — werk dat studenten zonder hulp zelf moeten doen — of *Signature* — werk waarin AI meewerkt — en beoordeelt elk onderdeel op het risico dat AI het overneemt. Grote projecten worden getest tegen een luie AI en tegen een slimme student, en het geheel eindigt met een Strategic Audit Report met kant-en-klare formuleringen over AI-status voor elke opdracht. De pagina stelt dat een mens elke beoordeling goedkeurt, dat er geen AI-detector wordt gebruikt en dat de tool binnen de dataregels van IU werkt.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) is de tegenhanger voor studenten: een gestructureerde audit van één AI-antwoord waarin een lerende eerst het eigen antwoord formuleert, bewust een [[prompt-engineering|prompt]] opbouwt, benoemt wat de output goed en fout heeft, die beoordeelt en herziet. De tool exporteert een „AI Use Note” die vastlegt wat de lerende heeft overgenomen en verworpen, waardoor het een [[process-oriented-assessment|proces]]verslag is in plaats van een cijfer, en een concrete route naar [[ai-literacy|AI-geletterdheid]].
 

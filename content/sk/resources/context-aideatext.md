@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Bezplatný prehliadačový tútor, ktorý prečíta fotografiu zošita, PDF alebo text a potom študenta sokratovsky vedie v angličtine alebo španielčine a súčasne kreslí živý graf myšlienok, ktoré počas rozhovoru prepája."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
@@ -39,11 +41,11 @@ conText je najčistejšia malá ukážka smeru, o ktorom [[intelligent-tutoring|
 
 Slučka je zámerne krátka. Materiál vstúpi (do 10 MB, osem strán PDF alebo 15 000 znakov textu), tútor ho prečíta späť a konverzácia je hlasová — stránka uvádza, že tútor neznámkuje a nepíše za študenta. Graf je artefakt, ktorý robí sedenie neskôr hodnotným: ukazuje, ktoré myšlienky študent skutočne dal do vzťahu a ktoré zostali voľné, čo je oveľa konkrétnejšia vec na preskúmanie než prepis chatu. Sedenie možno exportovať ako súbor XML grafu a iný deň ho znova nahrať a pokračovať, a tlačidlo odstránenia ho okamžite vymaže; inak ho server zahodí po jednej hodine.
 
-Táto kombinácia — tútor, ktorý zadržiava odpoveď, plus vizuálny záznam uvažovania — presne zapadá do toho, čo sa snaží dosiahnuť [[scaffolding|postupné vedenie]] a [[metacognition|metakognitívna]] reflexia, a dáva učiteľovi niečo konkrétne, na čo sa môže pýtať, namiesto hotovej eseje alebo správneho čísla. Rámcovanie samotnej stránky je, že správny výsledok už nepreukazuje porozumenie, keď ho dokáže vyprodukovať generatívna AI, takže proces musí byť viditeľný.
+Táto kombinácia — tútor, ktorý zadržiava odpoveď, plus vizuálny záznam uvažovania — presne zapadá do toho, čo sa snaží dosiahnuť [[scaffolding|postupné vedenie]] a [[metacognition|metakognitívna]] reflexia, a dáva [[teacher-role|učiteľovi]] niečo konkrétne, na čo sa môže pýtať, namiesto hotovej eseje alebo správneho čísla. Rámcovanie samotnej stránky je, že správny výsledok už nepreukazuje porozumenie, keď ho dokáže vyprodukovať [[generative-ai|generatívna AI]], takže proces musí byť viditeľný.
 
 ## Pre koho je určený
 
-Študenti, ktorí prechádzajú čítaním alebo sadou úloh a chcú byť skôr vypočutí a spochybnení než obslúžení odpoveďou, učitelia, ktorí chcú nenáročnú kontrolu, či študent dokáže prepájať myšlienky, a rozvojoví pracovníci pre fakulty, ktorí hľadajú konkrétny príklad dôkazu o procese. Učitelia majú príručku zosúladenú s osnovami v angličtine, španielčine, portugalčine a francúzštine; samotný nástroj funguje v angličtine a španielčine a video s prehliadkou je v španielčine.
+Študenti, ktorí prechádzajú čítaním alebo sadou úloh a chcú byť skôr vypočutí a spochybnení než obslúžení odpoveďou, učitelia, ktorí chcú nenáročnú kontrolu, či študent dokáže prepájať myšlienky, a rozvojoví pracovníci pre fakulty, ktorí hľadajú konkrétny príklad dôkazu o procese. Učitelia majú príručku zosúladenú s [[curriculum-design|osnovami]] v angličtine, španielčine, portugalčine a francúzštine; samotný nástroj funguje v angličtine a španielčine a video s prehliadkou je v španielčine.
 
 ## Poznámky a upozornenia
 

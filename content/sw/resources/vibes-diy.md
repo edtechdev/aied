@@ -6,7 +6,7 @@ summary: "Mjenzi wa programu wa lugha rahisi: elezea zana ndogo kwa maneno na up
 url: https://vibes.diy/
 source_code: https://github.com/VibesDIY/use-vibes
 author: "The Vibes DIY project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "Apache-2.0"
 last_verified: "2026-09-23"
@@ -31,7 +31,9 @@ translation_of: resources/vibes-diy
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [ai-literacy, open-source, design-thinking, constructivist, learning-design, vibe-coding]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 

@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Hva du kan gjøre med den
 
-Fire faser organiserer skillene. Domeneanalyse trekker ut elementer og bryter ned læringsmål; strukturoppbygging bygger forkunnskapsrelasjonen og lister opp mulige tilstander, fringer og læringsstier; anvendelse dekker adaptiv vurdering med BLIM eller PoLIM, personalisert materiellgenerering og just-in-time forelesningsplanlegging; vedlikehold oppdaterer strukturen når en læreplan endres. En valideringsskill kontrollerer matematiske og pedagogiske egenskaper før strukturen tas i bruk. Prosjektet forankrer pipelinen i Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis og Evidence-Centered Design, med en bibliografi på mer enn 60 referanser.
+Fire faser organiserer skillene. Domeneanalyse trekker ut elementer og bryter ned læringsmål; strukturoppbygging bygger forkunnskapsrelasjonen og lister opp mulige tilstander, fringer og læringsstier; anvendelse dekker adaptiv vurdering med BLIM eller PoLIM, personalisert materiellgenerering og just-in-time forelesningsplanlegging; vedlikehold oppdaterer strukturen når en [[curriculum-design|læreplan]] endres. En valideringsskill kontrollerer matematiske og pedagogiske egenskaper før strukturen tas i bruk. Prosjektet forankrer pipelinen i Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis og Evidence-Centered Design, med en bibliografi på mer enn 60 referanser.
 
 ## Hvem den er for
 

@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Et model-leaderboard til uddannelsesbenchmarks rettet mod lav- og mellemindkomstlande, der dækker pædagogik, grundlæggende literacy, SEND, visuel matematik og flersproget præstation, med kolonner for pris og åbne vægte."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-Fab AI evaluerer modeller på uddannelsesopgaver, der betyder noget, hvor budgetter, båndbredde og sprogdækning er begrænsede i de [[global-south|lav- og mellemindkomstlande]], benchmarket er bygget til, og publicerer resultaterne som et sorterbart leaderboard snarere end en artikel. Kernetabellen scorer et pædagogik-benchmark side om side med SEND, visuel matematik og visuel ræsonneren, med separate faner for flersproget pædagogik, grundlæggende literacy og højtlæsningsvurdering.
+Fab AI evaluerer modeller på uddannelsesopgaver, der betyder noget, hvor budgetter, båndbredde og sprogdækning er begrænsede i de [[global-south|lav- og mellemindkomstlande]], benchmarket er bygget til, og publicerer resultaterne som et sorterbart leaderboard snarere end en artikel. Kernetabellen scorer et [[pedagogy|pædagogik]]-benchmark side om side med SEND, visuel matematik og visuel ræsonneren, med separate faner for flersproget pædagogik, grundlæggende literacy og højtlæsningsvurdering.
 
 ## Hvad du kan gøre med det
 
-Sammenlign omkring 300 modeller på pædagogikscorer, der i øjeblikket løber fra de lave halvfemsere ned til 21 %, og sorter derefter efter det, et undervisningsministerium faktisk skal veje: pris pr. million tokens, parametertal, åbne vægte og udgivelsesdato. Spredningen i bunden er den nyttige del. Åbne modeller under 2B ligger mellem 21 % og 43 % på pædagogik-benchmarket, mens frontier-modeller ligger i de lave halvfemsere, hvilket gør »kan vi køre dette offline på billig hardware« til et kvantificeret bytte snarere end et gæt.
+Sammenlign omkring 300 modeller på pædagogikscorer, der i øjeblikket løber fra de lave halvfemsere ned til 21 %, og sorter derefter efter det, et undervisningsministerium faktisk skal veje: pris pr. million tokens, parametertal, [[open-source|åbne vægte]] og udgivelsesdato. Spredningen i bunden er den nyttige del. Åbne modeller under 2B ligger mellem 21 % og 43 % på pædagogik-benchmarket, mens frontier-modeller ligger i de lave halvfemsere, hvilket gør »kan vi køre dette offline på billig hardware« til et kvantificeret bytte snarere end et gæt.
 
-Fanen med [[multilingual-learning|flersproget]] pædagogik er grunden til at bogmærke siden. De fleste uddannelsesbenchmarks er kun på engelsk, og spørgsmålet om, hvorvidt en models pædagogik overlever oversættelse, er præcis det spørgsmål, et ministerium i et flersproget system har brug for at få besvaret. Dataene kan downloades som CSV, så sammenligningerne kan køres igen lokalt.
+Fanen med [[multilingual-learning|flersproget]] pædagogik er grunden til at bogmærke siden. De fleste [[benchmark|uddannelsesbenchmarks]] er kun på engelsk, og spørgsmålet om, hvorvidt en models pædagogik overlever oversættelse, er præcis det spørgsmål, et ministerium i et flersproget system har brug for at få besvaret. Dataene kan downloades som CSV, så sammenligningerne kan køres igen lokalt.
 
 ## Hvem det er til
 

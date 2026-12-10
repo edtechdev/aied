@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:55-05:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "4B、9B、27B のオープンな K–12 基盤モデルで、混合データセット、データパイプライン、ファインチューニングの設定、評価ツールキットとともに公開されています。"
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
@@ -45,4 +48,4 @@ API 呼び出しではなく、自分で点検できる再現可能な K–12 �
 
 ## 注記と注意点
 
-コードは Apache-2.0 です。重みと、すべての第三者データセットおよびベンチマークはそれぞれ独自のライセンスを保つため、商用展開には別途の検討が必要です。FP8 のダウンロードが小さいことは、配信時のメモリが小さいことを保証しません。Transformers は読み込み時にブロック単位の FP8 重みを展開することがあり、リポジトリがその形式について vLLM を指すのはこのためです。また、視覚タワーは量子化されないままです。著者らは、[[benchmark|ベンチマーク]]のスコアが教室での学習効果を立証するものではなく、結果に重大な影響がある用途の前には教育者による確認が必要だと述べています。彼ら自身の結果も一様ではありません。独自モデルが依然として足場かけの勝率で上回り、知識状態の診断は 54% 前後で頭打ちです。
+コードは Apache-2.0 です。重みと、すべての第三者データセットおよびベンチマークはそれぞれ独自のライセンスを保つため、商用展開には別途の検討が必要です。FP8 のダウンロードが小さいことは、配信時のメモリが小さいことを保証しません。Transformers は読み込み時にブロック単位の FP8 重みを展開することがあり、リポジトリがその形式について vLLM を指すのはこのためです。また、視覚タワーは量子化されないままです。著者らは、[[benchmark|ベンチマーク]]のスコアが教室での[[learning-gains|学習効果]]を立証するものではなく、結果に重大な影響がある用途の前には教育者による確認が必要だと述べています。彼ら自身の結果も一様ではありません。独自モデルが依然として足場かけの勝率で上回り、知識状態の診断は 54% 前後で頭打ちです。

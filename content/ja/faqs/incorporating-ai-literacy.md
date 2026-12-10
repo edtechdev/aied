@@ -1,11 +1,12 @@
 ---
 title: "コースにAIリテラシーをどう組み込むべきでしょうか？"
 created: "2026-10-10T23:04:28-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 source_updated: "2026-11-20T07:39:42-05:00"
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
+audience: [instructors, instructional designers]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

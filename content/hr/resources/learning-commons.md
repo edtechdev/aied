@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otvorena AI infrastruktura za obrazovne proizvode: graf znanja o standardima i kurikulima, evaluatori za ocjenjivanje izlaza LLM-a, agentske vještine neovisne o modelu za učiteljske radne tokove i Curriculum Sync za učitavanje kurikula u sustav za upravljanje učenjem."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Ocijenite generirani izlaz prije nego što ga studenti vide.** **Evaluators** mjere svojstva [[llm|izlaza LLM-a]] — složenost teksta, [[feedback|povratna informacija]], usklađenost sa standardima i trajne vještine — i isporučuju se kao Python i TypeScript SDK-ovi na npm-u i PyPI-ju. U praksi služe kao regresijska provjera kad se upit ili model promijeni, kao usporedba kandidatskih modela ili kao filtar na generiranim jedinicama i objašnjenjima.
 
-**Pakirajte učiteljski radni tok.** **Agent Skills** pakiraju upute, reference i zaštitne ograde u otvorenom formatu neovisnom o modelu: provjera razumijevanja, slojevita diferencijacija nastave, plan nastave usklađen sa standardima i priprema nastave. Mogu se ubaciti u agentski okvir ili čitati kao razrađeni predlošci za to koliko strukture treba pouzdan radni tok u učionici.
+**Pakirajte učiteljski radni tok.** **Agent Skills** pakiraju upute, reference i [[guardrails|zaštitne ograde]] u otvorenom formatu neovisnom o modelu: provjera razumijevanja, slojevita diferencijacija nastave, plan nastave usklađen sa standardima i priprema nastave. Mogu se ubaciti u agentski okvir ili čitati kao razrađeni predlošci za to koliko strukture treba pouzdan radni tok u učionici.
 
 **Premjestite kurikul u sustav za upravljanje učenjem.** Curriculum Sync je korak platforme koji kartu standarda pretvara u nešto što kolegij može stvarno upotrijebiti u LMS-u.
 

@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:49:42-05:00"
-updated: "2026-11-29T11:49:42-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "4B, 9B ve 27B ölçeklerinde açık K-12 temel modelleri; yönerge karışımı, veri işlem hattı, ince ayar yapılandırması ve bir değerlendirme araç setiyle birlikte yayımlandı."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
@@ -45,4 +48,4 @@ Bir API çağrısı yerine inceleyebilecekleri, yeniden üretilebilir bir K-12 r
 
 ## Notlar ve uyarılar
 
-Kod Apache-2.0; ağırlıklar ile her üçüncü taraf veri kümesi ve karşılaştırma testi kendi lisanslarını koruyor, bu yüzden ticari kullanım ayrı bir inceleme gerektiriyor. Daha küçük bir FP8 indirmesi daha düşük sunucu belleği garanti etmez — Transformers blok bazlı FP8 ağırlıklarını yükleme sırasında açabilir, deponun bu biçim için vLLM'e işaret etmesi de bu yüzden ve görüntü kulesi nicemlenmemiş kalıyor. Yazarlar [[benchmark|karşılaştırma testi]] puanlarının sınıfta öğrenme kazanımı ortaya koymadığını ve çıktıların sonuç doğuracak kullanımdan önce eğitimci incelemesinden geçmesi gerektiğini belirtiyor. Kendi sonuçları da dengesiz: tescilli bir model hâlâ iskeleleme kazanma oranında önde ve bilgi durumu tanısı %54 civarında tavan yapıyor.
+Kod Apache-2.0; ağırlıklar ile her üçüncü taraf veri kümesi ve karşılaştırma testi kendi lisanslarını koruyor, bu yüzden ticari kullanım ayrı bir inceleme gerektiriyor. Daha küçük bir FP8 indirmesi daha düşük sunucu belleği garanti etmez — Transformers blok bazlı FP8 ağırlıklarını yükleme sırasında açabilir, deponun bu biçim için vLLM'e işaret etmesi de bu yüzden ve görüntü kulesi nicemlenmemiş kalıyor. Yazarlar [[benchmark|karşılaştırma testi]] puanlarının sınıfta [[learning-gains|öğrenme kazanımı]] ortaya koymadığını ve çıktıların sonuç doğuracak kullanımdan önce eğitimci incelemesinden geçmesi gerektiğini belirtiyor. Kendi sonuçları da dengesiz: tescilli bir model hâlâ iskeleleme kazanma oranında önde ve bilgi durumu tanısı %54 civarında tavan yapıyor.

@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Una classifica di modelli per benchmark educativi rivolti ai paesi a basso e medio reddito, che copre pedagogia, alfabetizzazione di base, SEND, matematica visiva e prestazioni multilingui, con colonne per prezzo e pesi aperti."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-Fab AI valuta i modelli su task educativi che contano dove budget, larghezza di banda e copertura linguistica sono limitati nei [[global-south|paesi a basso e medio reddito]] per cui il benchmark è costruito, e pubblica i risultati come una classifica ordinabile anziché come un articolo. La tabella principale assegna punteggi a un benchmark di pedagogia insieme a SEND, matematica visiva e ragionamento visivo, con schede separate per pedagogia multilingue, alfabetizzazione di base e valutazione della lettura ad alta voce.
+Fab AI valuta i modelli su task educativi che contano dove budget, larghezza di banda e copertura linguistica sono limitati nei [[global-south|paesi a basso e medio reddito]] per cui il benchmark è costruito, e pubblica i risultati come una classifica ordinabile anziché come un articolo. La tabella principale assegna punteggi a un benchmark di [[pedagogy|pedagogia]] insieme a SEND, matematica visiva e ragionamento visivo, con schede separate per pedagogia multilingue, alfabetizzazione di base e valutazione della lettura ad alta voce.
 
 ## Cosa puoi farci
 
-Confronta circa 300 modelli su punteggi di pedagogia che attualmente vanno dalla fascia bassa dei novanta fino al 21%, poi ordina in base a ciò che un ministero dell'istruzione deve davvero soppesare: prezzo per milione di token, numero di parametri, pesi aperti e data di rilascio. La dispersione nella fascia bassa è la parte utile. I modelli aperti sub-2B si collocano tra il 21% e il 43% nel benchmark di pedagogia mentre i modelli frontier stanno nella fascia bassa dei novanta, il che trasforma «possiamo eseguirlo offline su hardware economico» in uno scambio quantificato anziché in un'ipotesi.
+Confronta circa 300 modelli su punteggi di pedagogia che attualmente vanno dalla fascia bassa dei novanta fino al 21%, poi ordina in base a ciò che un ministero dell'istruzione deve davvero soppesare: prezzo per milione di token, numero di parametri, [[open-source|pesi aperti]] e data di rilascio. La dispersione nella fascia bassa è la parte utile. I modelli aperti sub-2B si collocano tra il 21% e il 43% nel benchmark di pedagogia mentre i modelli frontier stanno nella fascia bassa dei novanta, il che trasforma «possiamo eseguirlo offline su hardware economico» in uno scambio quantificato anziché in un'ipotesi.
 
-La scheda di pedagogia [[multilingual-learning|multilingue]] è il motivo per aggiungere la pagina ai segnalibri. La maggior parte dei benchmark educativi è solo in inglese, e la questione se la pedagogia di un modello sopravviva alla traduzione è esattamente la questione a cui un ministero in un sistema multilingue deve avere risposta. I dati sono scaricabili in CSV, quindi i confronti possono essere rieseguiti in locale.
+La scheda di pedagogia [[multilingual-learning|multilingue]] è il motivo per aggiungere la pagina ai segnalibri. La maggior parte dei [[benchmark|benchmark]] educativi è solo in inglese, e la questione se la pedagogia di un modello sopravviva alla traduzione è esattamente la questione a cui un ministero in un sistema multilingue deve avere risposta. I dati sono scaricabili in CSV, quindi i confronti possono essere rieseguiti in locale.
 
 ## A chi è rivolto
 

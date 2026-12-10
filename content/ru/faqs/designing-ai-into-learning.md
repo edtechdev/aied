@@ -1,10 +1,11 @@
 ---
 title: "Как следует встраивать ИИ в учебный опыт?"
 created: "2026-10-13T20:15:00-04:00"
-updated: "2026-12-03T01:45:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
+audience: [instructional designers, instructors]
 connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
@@ -30,7 +31,9 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 В плане модуля есть строка «активность с ИИ», и никто не может сказать, что она заменяет. Или преподаватель попросил добавить [[conversational-ai|чат-бота]] в курс, который и так работает, а ваша задача — поместить его, не сломав то, что этот курс делало работающим.

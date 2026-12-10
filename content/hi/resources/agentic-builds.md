@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## इसके साथ आप क्या कर सकते हैं
 
-संग्रह को छह मार्ग व्यवस्थित करते हैं। स्टैंड-अलोन लर्निंग ऐप एक केंद्रित गतिविधि होते हैं जिसे छात्र खोलता है, पूरा करता है और निर्यात करता है — *Pause Before You Prompt* AI उपयोग से पहले महत्वपूर्ण स्रोत और मायने रखने वाले प्रश्न माँगता है, और *Sentence Sound Lab* वाक्य-लंबाई को सुनाई देने वाली बनाता है। गेमीफ़ाइड ऐप और सिमुलेशन *Career Futures* से लेकर — AI के संपर्क और श्रम पर एक निर्णय-खेल जो जीवंत डेटा से भरता है — *The AI Midway* तक चलते हैं, जो AI के प्रति उच्च शिक्षा की अनौपचारिक और विरोधाभासी प्रतिक्रियाओं का एक मेला है। शोध और बाहरी डेटा वाले बिल्ड API और अभिलेखागारों से खींचते हैं: *The Complaint Atlas* CFPB के छात्र-ऋण शिकायत विवरणों को TypeSafe AI के Jev मॉडल से पढ़ता है, और *Body of Evidence* नौ शरीर-प्रणालियों में पूछता है कि "आपको यह कैसे पता?" [[desirable-difficulties|वांछनीय कठिनाइयाँ]] उन बिल्ड को एकत्र करता है जो जानबूझकर छात्रों को धीमा करते हैं — *Omelas: The Classroom Walk*, *The Focus Classroom*, हेमिंग्वे की *Big Two-Hearted River* का एक फ़ील्ड संस्करण। फ़ैकल्टी और पाठ्यक्रम-डिज़ाइन उपकरणों में एक असाइनमेंट-दिशानिर्देश बिल्डर है जो Blackboard-तैयार HTML देता है। [गैलरी](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) खोज, "मेरे विचार के करीब" टैग और एक बिल्ड-अनुरोध फ़ॉर्म जोड़ती है, इसलिए संग्रह एक डिज़ाइन-इनटेक का भी काम करता है।
+संग्रह को छह मार्ग व्यवस्थित करते हैं। स्टैंड-अलोन लर्निंग ऐप एक केंद्रित गतिविधि होते हैं जिसे छात्र खोलता है, पूरा करता है और निर्यात करता है — *Pause Before You Prompt* AI उपयोग से पहले महत्वपूर्ण स्रोत और मायने रखने वाले प्रश्न माँगता है, और *Sentence Sound Lab* वाक्य-लंबाई को सुनाई देने वाली बनाता है। गेमीफ़ाइड ऐप और [[simulation|सिमुलेशन]] *Career Futures* से लेकर — AI के संपर्क और श्रम पर एक निर्णय-खेल जो जीवंत डेटा से भरता है — *The AI Midway* तक चलते हैं, जो AI के प्रति [[higher-ed|उच्च शिक्षा]] की अनौपचारिक और विरोधाभासी प्रतिक्रियाओं का एक मेला है। शोध और बाहरी डेटा वाले बिल्ड API और अभिलेखागारों से खींचते हैं: *The Complaint Atlas* CFPB के छात्र-ऋण शिकायत विवरणों को TypeSafe AI के Jev मॉडल से पढ़ता है, और *Body of Evidence* नौ शरीर-प्रणालियों में पूछता है कि "आपको यह कैसे पता?" [[desirable-difficulties|वांछनीय कठिनाइयाँ]] उन बिल्ड को एकत्र करता है जो जानबूझकर छात्रों को धीमा करते हैं — *Omelas: The Classroom Walk*, *The Focus Classroom*, हेमिंग्वे की *Big Two-Hearted River* का एक फ़ील्ड संस्करण। फ़ैकल्टी और पाठ्यक्रम-डिज़ाइन उपकरणों में एक असाइनमेंट-दिशानिर्देश बिल्डर है जो Blackboard-तैयार HTML देता है। [गैलरी](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) खोज, "मेरे विचार के करीब" टैग और एक बिल्ड-अनुरोध फ़ॉर्म जोड़ती है, इसलिए संग्रह एक डिज़ाइन-इनटेक का भी काम करता है।
 
 ## यह किसके लिए है
 

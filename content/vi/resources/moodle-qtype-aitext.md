@@ -1,7 +1,7 @@
 ---
 title: "Kiểu câu hỏi Văn bản AI của Moodle"
 created: "2026-11-12T11:30:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Kiểu câu hỏi Moodle mã nguồn mở (GPL v3) chấm câu trả lời tự luận bằng mô hình ngôn ngữ lớn theo prompt riêng của từng câu hỏi và thang chấm tùy chọn, dùng OpenAI, Azure hoặc mô hình Ollama tự lưu trữ và hiển thị phản hồi của AI cho người chấm."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Quản trị viên và nhà phát triển Moodle đã vận hành trang, giảng
 
 ## Ghi chú và lưu ý
 
-Mã nguồn mở theo GPL v3 trở lên, nhưng miễn phí không có nghĩa miễn phí vận hành: ai đó trả tiền cho API mô hình, và chất lượng chấm phụ thuộc vào lựa chọn mô hình và thiết kế prompt. Câu trả lời tự luận rời máy chủ Moodle khi dùng nhà cung cấp từ xa, nên thỏa thuận dữ liệu của cơ sở quy định được gửi gì; tuyến Ollama tự lưu trữ tồn tại cho các trang không thể gửi bài làm của sinh viên ra ngoài. Kho mã không nêu nghiên cứu độ chính xác hay độ đồng thuận nào được công bố, nên không nên tiếp nhận plugin với giả định rằng chấm bằng LLM tương đương chấm bởi người — [[assessment-validity|độ giá trị]] phải được thiết lập tại chỗ so với điểm của người trước khi bất kỳ điểm nào có trọng lượng. Các hành vi đồng hành là phụ thuộc cứng: chỉ cài kiểu câu hỏi sẽ để lại những câu hỏi không chấm được.
+[[open-source|Mã nguồn mở]] theo GPL v3 trở lên, nhưng miễn phí không có nghĩa miễn phí vận hành: ai đó trả tiền cho API mô hình, và chất lượng chấm phụ thuộc vào lựa chọn mô hình và [[prompt-engineering|thiết kế prompt]]. Câu trả lời tự luận rời máy chủ Moodle khi dùng nhà cung cấp từ xa, nên thỏa thuận dữ liệu của cơ sở quy định được gửi gì; tuyến Ollama tự lưu trữ tồn tại cho các trang không thể gửi bài làm của sinh viên ra ngoài. Kho mã không nêu nghiên cứu độ chính xác hay độ đồng thuận nào được công bố, nên không nên tiếp nhận plugin với giả định rằng chấm bằng [[llm|LLM]] tương đương chấm bởi người — [[assessment-validity|độ giá trị]] phải được thiết lập tại chỗ so với điểm của người trước khi bất kỳ điểm nào có trọng lượng. Các hành vi đồng hành là phụ thuộc cứng: chỉ cài kiểu câu hỏi sẽ để lại những câu hỏi không chấm được.

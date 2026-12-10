@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Что с этим можно делать
 
-Коллекцию организуют шесть путей. Отдельные учебные приложения — это одна сосредоточенная деятельность, которую студент открывает, проходит и экспортирует: *Pause Before You Prompt* просит указать критически важные источники и вопросы, которые важны до использования ИИ, а *Sentence Sound Lab* делает длину предложения слышимой. Геймифицированные приложения и симуляции простираются от *Career Futures* — игры решений о подверженности ИИ и труде, питаемой живыми данными, — до *The AI Midway*, карнавала импровизированных и противоречивых ответов высшего образования на ИИ. Сборки для исследований и работы с внешними данными тянут материал из API и архивов: *The Complaint Atlas* читает нарративы жалоб по студенческим займам CFPB через модель Jev от TypeSafe AI, а *Body of Evidence* спрашивает «откуда вы это знаете?» по девяти системам организма. [[desirable-difficulties|Желательные трудности]] собирает сборки, которые намеренно замедляют студентов, — *Omelas: The Classroom Walk*, *The Focus Classroom*, полевое издание «Big Two-Hearted River» Хемингуэя. Инструменты для преподавателей и проектирования курсов включают конструктор рекомендаций к заданиям, который выдаёт HTML, готовый для Blackboard. [Галерея](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) добавляет поиск, теги «close to my idea» и форму запроса сборки, так что коллекция служит ещё и приёмом дизайн-заявок.
+Коллекцию организуют шесть путей. Отдельные учебные приложения — это одна сосредоточенная деятельность, которую студент открывает, проходит и экспортирует: *Pause Before You Prompt* просит указать критически важные источники и вопросы, которые важны до использования ИИ, а *Sentence Sound Lab* делает длину предложения слышимой. Геймифицированные приложения и [[simulation|симуляции]] простираются от *Career Futures* — игры решений о подверженности ИИ и труде, питаемой живыми данными, — до *The AI Midway*, карнавала импровизированных и противоречивых ответов [[higher-ed|высшего образования]] на ИИ. Сборки для исследований и работы с внешними данными тянут материал из API и архивов: *The Complaint Atlas* читает нарративы жалоб по студенческим займам CFPB через модель Jev от TypeSafe AI, а *Body of Evidence* спрашивает «откуда вы это знаете?» по девяти системам организма. [[desirable-difficulties|Желательные трудности]] собирает сборки, которые намеренно замедляют студентов, — *Omelas: The Classroom Walk*, *The Focus Classroom*, полевое издание «Big Two-Hearted River» Хемингуэя. Инструменты для преподавателей и проектирования курсов включают конструктор рекомендаций к заданиям, который выдаёт HTML, готовый для Blackboard. [Галерея](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) добавляет поиск, теги «close to my idea» и форму запроса сборки, так что коллекция служит ещё и приёмом дизайн-заявок.
 
 ## Для кого это
 

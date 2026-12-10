@@ -2,12 +2,13 @@
 title: "מה הן הראיות על התערבויות אוריינות בינה מלאכותית בהשכלה גבוהה?"
 created: "2026-10-12T19:45:00-04:00"
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
+audience: [instructors, researchers, administrators]
 weight: 50
 foundations: [ai-literacy]
 assessment: [educational-measurement]
 research_method: [literature review]
 level: [higher ed]
-updated: "2026-11-23T14:45:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 translation_of: faqs/ai-literacy-evidence
 source_updated: "2026-11-13T00:25:09-05:00"
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 

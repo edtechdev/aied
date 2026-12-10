@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:55-05:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "نماذج أساس مفتوحة للتعليم من الروضة إلى الصف الثاني عشر بأحجام 4B و9B و27B، تُنشر مع خليط التعليمات وخط أنابيب البيانات وإعدادات الضبط الدقيق ومجموعة أدوات التقييم."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## ملاحظات وتحفظات
 
-الشيفرة بترخيص Apache-2.0؛ أما الأوزان وكل مجموعة بيانات ومعيار مرجعي من أطراف ثالثة فتحتفظ بتراخيصها، فالنشر التجاري يحتاج مراجعة خاصة به. وتنزيل FP8 أصغر لا يضمن ذاكرة خدمة أقل — فقد يفكّ Transformers ضغط أوزان FP8 الكتلية عند التحميل، ولهذا يشير المستودع إلى vLLM لهذه الصيغة، وتبقى طبقة الرؤية غير مكمَّمة. ويذكر المؤلفون أن درجات [[benchmark|المعيار المرجعي (Benchmark)]] لا تثبت مكاسب تعلّم صفّية، وأن المخرجات تحتاج مراجعة معلّم قبل أي استخدام ذي عواقب. ونتائجهم هم أنفسهم غير متساوية: فلا يزال نموذج مملوك يتصدّر معدّل الفوز في السقالة، وتشخيص حالة المعرفة يبلغ ذروته قرب 54%.
+الشيفرة بترخيص Apache-2.0؛ أما الأوزان وكل مجموعة بيانات ومعيار مرجعي من أطراف ثالثة فتحتفظ بتراخيصها، فالنشر التجاري يحتاج مراجعة خاصة به. وتنزيل FP8 أصغر لا يضمن ذاكرة خدمة أقل — فقد يفكّ Transformers ضغط أوزان FP8 الكتلية عند التحميل، ولهذا يشير المستودع إلى vLLM لهذه الصيغة، وتبقى طبقة الرؤية غير مكمَّمة. ويذكر المؤلفون أن درجات [[benchmark|المعيار المرجعي (Benchmark)]] لا تثبت [[learning-gains|مكاسب تعلّم صفّية]]، وأن المخرجات تحتاج مراجعة معلّم قبل أي استخدام ذي عواقب. ونتائجهم هم أنفسهم غير متساوية: فلا يزال نموذج مملوك يتصدّر معدّل الفوز في السقالة، وتشخيص حالة المعرفة يبلغ ذروته قرب 54%.

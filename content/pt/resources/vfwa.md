@@ -1,7 +1,7 @@
 ---
 title: "Avaliação escrita a partir da voz"
 created: "2026-11-12T13:41:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um modelo de avaliação em duas etapas e um guia de implementação: uma captura observada e não avaliada do raciocínio de um estudante sobre um enunciado inédito, seguida de uma entrega escrita avaliada, concluída em casa com ferramentas de IA sem restrições, ligada à primeira etapa por um juízo probatório, com uma defesa oral condicional nos casos em que essa ligação não é clara."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ O artigo que o sustenta é um preprint no OSF, linkado na mesma página, e é on
 
 ## Para quem é
 
-Para coordenadores de programas e módulos no ensino superior que ainda querem que a escrita extensa conte, mas já não confiam num ensaio final como prova de raciocínio: Direito, ciências da saúde, humanidades e qualquer disciplina em que a tarefa seja divergente em vez de ter uma única resposta correta. Quem desenha avaliações e busca uma alternativa à [[ai-detection|detecção]] encontrará o argumento exposto de forma explícita. Não serve quando o resultado de aprendizagem é o domínio do inglês escrito, o desempenho retórico ou o controle de gênero textual, pois esses precisam ser avaliados de forma direta e segura.
+Para coordenadores de programas e módulos no [[higher-ed|ensino superior]] que ainda querem que a escrita extensa conte, mas já não confiam num ensaio final como prova de raciocínio: Direito, ciências da saúde, humanidades e qualquer disciplina em que a tarefa seja divergente em vez de ter uma única resposta correta. Quem desenha avaliações e busca uma alternativa à [[ai-detection|detecção]] encontrará o argumento exposto de forma explícita. Não serve quando o resultado de aprendizagem é o domínio do inglês escrito, o desempenho retórico ou o controle de gênero textual, pois esses precisam ser avaliados de forma direta e segura.
 
 ## Notas e ressalvas
 

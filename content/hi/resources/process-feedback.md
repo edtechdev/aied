@@ -1,12 +1,12 @@
 ---
 title: "प्रोसेस फीडबैक"
 created: "2026-09-23T17:45:00-04:00"
-updated: "2026-11-07T18:47:42-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "AI पहचान का एक मुफ़्त, प्रक्रिया-आधारित विकल्प: यह दर्ज करता है कि कोई लेखन किस प्रकार तैयार किया गया और उसी को सीखने पर बातचीत के लिए एक रिपोर्ट में बदल देता है, न कि किसी फैसले में।"
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -30,7 +30,9 @@ translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

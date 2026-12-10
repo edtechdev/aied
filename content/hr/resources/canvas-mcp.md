@@ -30,15 +30,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-**Canvas MCP** je otvoreni poslužitelj Model Context Protocola Vishala Sachdeva koji povezuje AI klijenta s instancom Canvas LMS-a: agent može navesti studentov nadolazeći rad, pročitati zadaće i predaje kolegija, poslati poruku razredu ili pregledati kolegij na pristupačnost, sve kroz alate koje poslužitelj izlaže, a ne kroz ad hoc struganje zaslona.
+**Canvas MCP** je [[open-source|otvoreni]] poslužitelj Model Context Protocola Vishala Sachdeva koji povezuje AI klijenta s instancom Canvas LMS-a: agent može navesti studentov nadolazeći rad, pročitati zadaće i predaje kolegija, poslati poruku razredu ili pregledati kolegij na pristupačnost, sve kroz alate koje poslužitelj izlaže, a ne kroz ad hoc struganje zaslona.
 
 ## Što možete raditi s njim
 
-Poslužitelj isporučuje tri obitelji alata. Studentski alati odgovaraju na „što se predaje ovaj tjedan“, „jesam li predao sve“, „koliko mi je pokušaja kviza ostalo“ preko Canvasovih vlastitih `self` krajnjih točaka. Alati za nastavnike navode i stvaraju zadaće, čitaju predaje, ocjenjuju skupno, šalju razgovore i izvlače analitiku zadaća. Alati za dizajnere nastave pokrivaju provjere kvalitete kolegija i WCAG skeniranja pristupačnosti. Ukupno je dostupno do 128 alata, iako zadani profil registrira manje, a alati omeđeni značajkama podižu taj broj. Povrh alata, osam agentnih vještina pakira višekoračne recepte — tjedni plan, jutarnju provjeru zdravlja kolegija, stablo odluka za skupno ocjenjivanje, tok recenzije vršnjaka, reviziju kolegija prije semestra — koje se mogu instalirati u više od 40 agenata kroz `skills.sh`.
+Poslužitelj isporučuje tri obitelji alata. Studentski alati odgovaraju na „što se predaje ovaj tjedan“, „jesam li predao sve“, „koliko mi je pokušaja kviza ostalo“ preko Canvasovih vlastitih `self` krajnjih točaka. Alati za nastavnike navode i stvaraju zadaće, čitaju predaje, ocjenjuju skupno, šalju razgovore i izvlače [[learning-analytics|analitiku zadaća]]. Alati za dizajnere nastave pokrivaju provjere kvalitete kolegija i WCAG skeniranja pristupačnosti. Ukupno je dostupno do 128 alata, iako zadani profil registrira manje, a alati omeđeni značajkama podižu taj broj. Povrh alata, osam agentnih vještina pakira višekoračne recepte — tjedni plan, jutarnju provjeru zdravlja kolegija, stablo odluka za skupno ocjenjivanje, tok recenzije vršnjaka, reviziju kolegija prije semestra — koje se mogu instalirati u više od 40 agenata kroz `skills.sh`.
 
 ## Za koga je
 
-Nastavnici koji žele da agent obavi rutinsko čitanje i dopisivanje oko kolegija, i [[institutional-ai-infrastructure|institucionalni timovi]] koji procjenjuju što agent povezan s LMS-om doista može dosegnuti. Dizajneri nastave ovdje dobivaju ono najbliže automatiziranom pregledu kolegija. Projekt je razrađen primjer [[agentic-ai|agentnih alata]] na razini LMS-a jedne ustanove, a ne općenitog chatbota.
+Nastavnici koji žele da agent obavi rutinsko čitanje i dopisivanje oko kolegija, i [[institutional-ai-infrastructure|institucionalni timovi]] koji procjenjuju što agent povezan s LMS-om doista može dosegnuti. Dizajneri nastave ovdje dobivaju ono najbliže automatiziranom pregledu kolegija. Projekt je razrađen primjer [[agentic-ai|agentnih alata]] na razini LMS-a jedne ustanove, a ne općenitog [[conversational-ai|chatbota]].
 
 ## Napomene i upozorenja
 

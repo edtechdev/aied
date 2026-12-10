@@ -30,15 +30,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-**Canvas MCP** je open-source server Model Context Protocol od Vishala Sachdeva, který připojuje klienta AI k instanci Canvas LMS: agent může vypsat studentovu nadcházející práci, přečíst zadání a odevzdané práce kurzu, rozeslat zprávu třídě nebo provést audit kurzu z hlediska přístupnosti, a to vše přes nástroje, které server vystavuje, nikoli ad hoc stahováním obrazovky.
+**Canvas MCP** je [[open-source|open-source]] server Model Context Protocol od Vishala Sachdeva, který připojuje klienta AI k instanci Canvas LMS: agent může vypsat studentovu nadcházející práci, přečíst zadání a odevzdané práce kurzu, rozeslat zprávu třídě nebo provést audit kurzu z hlediska přístupnosti, a to vše přes nástroje, které server vystavuje, nikoli ad hoc stahováním obrazovky.
 
 ## Co s ním můžete dělat
 
-Server dodává tři rodiny nástrojů. Studentské nástroje odpovídají na otázky „co se tento týden odevzdává“, „odevzdal jsem všechno“ a „kolik pokusů v kvízu mi zbývá“ proti vlastním koncovým bodům `self` v Canvasu. Učitelské nástroje vypisují a vytvářejí zadání, čtou odevzdané práce, hromadně známkují, rozesílají konverzace a stahují analytiku zadání. Nástroje pro návrháře výuky pokrývají kontroly kvality kurzu a skeny přístupnosti WCAG. Celkem je k dispozici až 128 nástrojů, výchozí profil jich však registruje méně a nástroje podmíněné přepínači funkcí počet zvyšují. Nad nástroji je osm agentních dovedností, které balí vícekrokové recepty — týdenní plán, ranní kontrolu zdraví kurzu, rozhodovací strom pro hromadné známkování, postup vzájemné recenze, audit kurzu před semestrem — instalovatelných do více než 40 agentů přes `skills.sh`.
+Server dodává tři rodiny nástrojů. Studentské nástroje odpovídají na otázky „co se tento týden odevzdává“, „odevzdal jsem všechno“ a „kolik pokusů v kvízu mi zbývá“ proti vlastním koncovým bodům `self` v Canvasu. Učitelské nástroje vypisují a vytvářejí zadání, čtou odevzdané práce, hromadně známkují, rozesílají konverzace a stahují [[learning-analytics|analytiku]] zadání. Nástroje pro návrháře výuky pokrývají kontroly kvality kurzu a skeny přístupnosti WCAG. Celkem je k dispozici až 128 nástrojů, výchozí profil jich však registruje méně a nástroje podmíněné přepínači funkcí počet zvyšují. Nad nástroji je osm agentních dovedností, které balí vícekrokové recepty — týdenní plán, ranní kontrolu zdraví kurzu, rozhodovací strom pro hromadné známkování, postup vzájemné recenze, audit kurzu před semestrem — instalovatelných do více než 40 agentů přes `skills.sh`.
 
 ## Pro koho je určen
 
-Vyučující, kteří chtějí, aby agent obstaral rutinní čtení a komunikaci kolem kurzu, a [[institutional-ai-infrastructure|institucionální týmy]], které zvažují, co agent připojený k LMS skutečně dosáhne. Návrháři výuky zde dostávají nejbližší věc k automatizované revizi kurzu. Projekt je rozpracovaný příklad [[agentic-ai|agentních nástrojů]] na úrovni LMS jedné instituce, nikoli obecný chatbot.
+Vyučující, kteří chtějí, aby agent obstaral rutinní čtení a komunikaci kolem kurzu, a [[institutional-ai-infrastructure|institucionální týmy]], které zvažují, co agent připojený k LMS skutečně dosáhne. Návrháři výuky zde dostávají nejbližší věc k automatizované revizi kurzu. Projekt je rozpracovaný příklad [[agentic-ai|agentních nástrojů]] na úrovni LMS jedné instituce, nikoli obecný [[conversational-ai|chatbot]].
 
 ## Poznámky a upozornění
 

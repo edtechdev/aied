@@ -1,7 +1,7 @@
 ---
 title: "LearnHarness"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Una aplicación de escritorio gratuita y de código abierto (AGPL-3.0) en la que agentes de IA miden lo que el estudiante ya comprende, planifican un mapa de dependencias hasta el objetivo, enseñan un paso de razonamiento cada vez y adaptan la práctica, con un grafo de conocimiento persistente de proposiciones y cadenas de razonamiento que las sesiones posteriores leen en lugar de empezar de cero."
 url: https://learnharness.ai
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_of: resources/learnharness
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
@@ -32,7 +33,9 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
+
 ---
+
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 

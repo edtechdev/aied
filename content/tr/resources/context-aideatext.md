@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T19:20:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Bir defter sayfasının fotoğrafını, bir PDF'yi ya da bir metni okuyan, sonra öğrenciyle İngilizce veya İspanyolca Sokratik bir biçimde konuşarak konuştukça bağladığı fikirlerin canlı grafiğini çizen ücretsiz bir tarayıcı özel dersi."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
@@ -39,11 +41,11 @@ conText, [[intelligent-tutoring|YZ ile özel dersin]] çoğunlukla konuştuğu v
 
 Döngü bilinçli olarak kısadır. Malzeme girer (10 MB'a kadar, sekiz PDF sayfası ya da 15.000 karakter metin), özel ders onu geri okur ve konuşma sesle yürür — site, özel dersin not vermediğini ve öğrenci adına yazmadığını söylüyor. Grafik, oturumu sonrasında değerli kılan eserdir: öğrencinin hangi fikirleri gerçekten ilişkiye soktuğunu ve hangilerinin gevşek kaldığını gösterir; bu, bir sohbet dökümünden çok daha belirgin bir inceleme nesnesidir. Oturum bir grafik XML dosyası olarak dışa aktarılabilir ve başka bir gün devam etmek için yeniden yüklenebilir; silme düğmesi onu hemen siler, aksi hâlde sunucu bir saat sonra düşürür.
 
-Bu bileşim — yanıtı esirgeyen bir özel ders ile akıl yürütmenin görsel bir kaydı — [[scaffolding|iskeleleme]] ve [[metacognition|üstbilişsel]] yansımanın başarmaya çalıştığı şeyin tam içindedir ve öğretmene bitmiş bir makale ya da doğru bir sayı yerine hakkında somut bir şey sorabileceği bir malzeme verir. Sitenin kendi çerçevesi şudur: üretici YZ doğru bir sonucu üretebildiğinde, doğru sonuç artık anlamayı kanıtlamaz, bu yüzden süreç görünür olmak zorundadır.
+Bu bileşim — yanıtı esirgeyen bir özel ders ile akıl yürütmenin görsel bir kaydı — [[scaffolding|iskeleleme]] ve [[metacognition|üstbilişsel]] yansımanın başarmaya çalıştığı şeyin tam içindedir ve [[teacher-role|öğretmene]] bitmiş bir makale ya da doğru bir sayı yerine hakkında somut bir şey sorabileceği bir malzeme verir. Sitenin kendi çerçevesi şudur: [[generative-ai|üretici YZ]] doğru bir sonucu üretebildiğinde, doğru sonuç artık anlamayı kanıtlamaz, bu yüzden süreç görünür olmak zorundadır.
 
 ## Kimler için
 
-Bir okuma ya da problem seti üzerinde çalışan ve yanıtlanmak yerine sorgulanmak isteyen öğrenciler; bir öğrencinin fikirleri bağlayıp bağlayamadığına dair düşük riskli bir kontrol isteyen öğretmenler; ve süreç kanıtının somut bir örneğini arayan öğretim geliştiricileri. Öğretmenler için İngilizce, İspanyolca, Portekizce ve Fransızca dillerinde öğretim programıyla uyumlu bir kılavuz var; aracın kendisi İngilizce ve İspanyolca çalışıyor ve tanıtım videosu İspanyolca.
+Bir okuma ya da problem seti üzerinde çalışan ve yanıtlanmak yerine sorgulanmak isteyen öğrenciler; bir öğrencinin fikirleri bağlayıp bağlayamadığına dair düşük riskli bir kontrol isteyen öğretmenler; ve süreç kanıtının somut bir örneğini arayan öğretim geliştiricileri. Öğretmenler için İngilizce, İspanyolca, Portekizce ve Fransızca dillerinde [[curriculum-design|öğretim programıyla]] uyumlu bir kılavuz var; aracın kendisi İngilizce ve İspanyolca çalışıyor ve tanıtım videosu İspanyolca.
 
 ## Notlar ve uyarılar
 

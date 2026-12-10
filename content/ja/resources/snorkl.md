@@ -1,13 +1,13 @@
 ---
 title: "Snorkl"
 created: "2026-10-10T21:52:22-04:00"
-updated: "2026-11-29T15:58:10-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "自分の考えを話したり描いたりして説明したものに、学生へ即座に AI フィードバックを返し、教師にはその説明に関する分析を提供する教室向けツール。"
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]
@@ -26,7 +26,10 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

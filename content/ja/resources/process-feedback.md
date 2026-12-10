@@ -1,12 +1,12 @@
 ---
 title: "Process Feedback"
 created: "2026-10-10T21:52:22-04:00"
-updated: "2026-11-07T20:30:41-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "AI 検知に代わる、プロセス重視の無料の選択肢：文章がどう作られたかを記録し、それを判定ではなく学びについての対話のためのレポートに変えます。"
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

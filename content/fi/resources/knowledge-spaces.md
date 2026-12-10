@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Mitä sillä voi tehdä
 
-Neljä vaihetta jäsentää taidot. Alueanalyysi poimii yksiköt ja pilkkoo oppimistavoitteet; rakenteen rakentaminen muodostaa esitietosuhteen ja luettelee mahdolliset tilat, reunat ja oppimispolut; soveltaminen kattaa mukautuvan arvioinnin BLIM- tai PoLIM-mallilla, personoidun materiaalin tuottamisen ja juuri oikeaan aikaan tapahtuvan luentosuunnittelun; ylläpito päivittää rakenteen, kun opetussuunnitelma muuttuu. Validointitaito tarkistaa matemaattiset ja koulutukselliset ominaisuudet ennen kuin rakennetta käytetään. Projekti perustaa putkensa Knowledge Space Theoryyn, kompetenssipohjaiseen KST:hen, Formal Concept Analysisiin ja Evidence-Centered Designiin, ja lähdeluettelossa on yli 60 viitettä.
+Neljä vaihetta jäsentää taidot. Alueanalyysi poimii yksiköt ja pilkkoo oppimistavoitteet; rakenteen rakentaminen muodostaa esitietosuhteen ja luettelee mahdolliset tilat, reunat ja oppimispolut; soveltaminen kattaa mukautuvan arvioinnin BLIM- tai PoLIM-mallilla, personoidun materiaalin tuottamisen ja juuri oikeaan aikaan tapahtuvan luentosuunnittelun; ylläpito päivittää rakenteen, kun [[curriculum-design|opetussuunnitelma]] muuttuu. Validointitaito tarkistaa matemaattiset ja koulutukselliset ominaisuudet ennen kuin rakennetta käytetään. Projekti perustaa putkensa Knowledge Space Theoryyn, kompetenssipohjaiseen KST:hen, Formal Concept Analysisiin ja Evidence-Centered Designiin, ja lähdeluettelossa on yli 60 viitettä.
 
 ## Kenelle se on tarkoitettu
 

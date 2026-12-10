@@ -6,7 +6,7 @@ summary: "Um guia de campo para educadores sobre como construir um site educacio
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-**O Vibe-Coding Center** é o guia de campo gratuito de Miguel Guhlin para um professor que quer [[vibe-coding|criar por vibe coding]] um pequeno site educacional estático com um assistente de programação de IA — um ticket de saída, um questionário, um portfólio de turma — sem publicar junto uma chave de API exposta ou dados de estudantes.
+**O Vibe-Coding Center** é o guia de campo gratuito de Miguel Guhlin para um [[teacher-role|professor]] que quer [[vibe-coding|criar por vibe coding]] um pequeno site educacional estático com um assistente de programação de IA — um ticket de saída, um questionário, um portfólio de turma — sem publicar junto uma chave de API exposta ou dados de estudantes.
 
 ## O que você pode fazer com ele
 
@@ -47,7 +49,7 @@ A página companheira de [exemplos do EduSynth Hub](https://mguhlin.github.io/fu
 
 ## Para quem é
 
-Professores e [[learning-design|designers instrucionais]] na educação básica e no ensino superior que conseguem descrever a ferramenta que querem e estão dispostos a verificar o que o assistente produziu. Também serve a um departamento que quer uma lista de verificação compartilhada antes de alguém publicar uma ferramenta voltada a estudantes, e a instrutores que ensinam [[ai-literacy|letramento em IA]] construindo em vez de criticando.
+Professores e [[learning-design|designers instrucionais]] na [[k-12|educação básica]] e no [[higher-ed|ensino superior]] que conseguem descrever a ferramenta que querem e estão dispostos a verificar o que o assistente produziu. Também serve a um departamento que quer uma lista de verificação compartilhada antes de alguém publicar uma ferramenta voltada a estudantes, e a instrutores que ensinam [[ai-literacy|letramento em IA]] construindo em vez de criticando.
 
 ## Observações e ressalvas
 

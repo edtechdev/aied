@@ -1,14 +1,14 @@
 ---
 title: "eLearning-promptbibliotek og ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyers to undervisningsdesign-repositories: et promptbibliotek med 22 kopible AI-prompts, hver mærket med den læringsteori, den anvender, og ActionMap Prompt Studio, et browserbaseret værktøj, der gør et præstationsmål og en SOP til en JSON-prompt og renderer modellens svar i en fast tilgængelig skal."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-**eLearning-promptbibliotek** er et GitHub-repository af Sunil Iyer, der samler [[prompt-engineering|AI-prompts]] skrevet til undervisningsdesignere, eLearning-udviklere og projektledere inden for læring og udvikling. Toogtyve promptfiler ligger i syv kategorimapper — undervisningsdesign, indholdsudvikling, Articulate Storyline og Rise, evaluering, projektledelse, kvalitetskontrol og revision samt AI-medier. Hver fil er en kopiér-og-indsæt-blok med pladsholdere i kantede parenteser, og hver angiver den læringsteori, den anvender; et ledsagende referencedokument oplister tres teorier i seks familier. Forfatterens ramme er, at generiske prompts producerer indhold, der ser undervisningsmæssigt ud, uden at være forankret i, hvordan mennesker lærer, og at det er mærkningen af hver prompt med en navngivet teori, der gør sættet brugbart.
+**eLearning-promptbibliotek** er et GitHub-repository af Sunil Iyer, der samler [[prompt-engineering|AI-prompts]] skrevet til undervisningsdesignere, eLearning-udviklere og projektledere inden for læring og udvikling. Toogtyve promptfiler ligger i syv kategorimapper — [[learning-design|undervisningsdesign]], indholdsudvikling, Articulate Storyline og Rise, evaluering, projektledelse, kvalitetskontrol og revision samt AI-medier. Hver fil er en kopiér-og-indsæt-blok med pladsholdere i kantede parenteser, og hver angiver den [[learning-theories|læringsteori]], den anvender; et ledsagende referencedokument oplister tres teorier i seks familier. Forfatterens ramme er, at generiske prompts producerer indhold, der ser undervisningsmæssigt ud, uden at være forankret i, hvordan mennesker lærer, og at det er mærkningen af hver prompt med en navngivet teori, der gør sættet brugbart.
 
-**ActionMap Prompt Studio** er samme forfatters browserbaserede ledsager på [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Det tager et præstationsmål og en kildeprocedure, vælger en primær og en sekundær teori fra det samme sæt på tres teorier og sammensætter en masterprompt, hvis output er begrænset til JSON. Prompten kopieres manuelt ind i Gemini, Claude eller ChatGPT; svaret indsættes tilbage; og en fast kursskal renderer det til en enkelt selvstændig `.html`-fil. Intet kører på en server, og ingen API-nøgle er involveret.
+**ActionMap Prompt Studio** er samme forfatters browserbaserede ledsager på [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Det tager et præstationsmål og en kildeprocedure, vælger en primær og en sekundær teori fra det samme sæt på tres teorier og sammensætter en masterprompt, hvis output er begrænset til JSON. Prompten kopieres manuelt ind i Gemini, Claude eller [[generative-ai|ChatGPT]]; svaret indsættes tilbage; og en fast kursskal renderer det til en enkelt selvstændig `.html`-fil. Intet kører på en server, og ingen API-nøgle er involveret.
 
 ## Hvad du kan gøre med det
 
@@ -49,7 +51,7 @@ Outputtet er en enkelt HTML-fil, som README'en siger passer til webhotel, indlej
 
 ## Hvem det er til
 
-Til undervisningsdesignere og udviklere af undervisningsteknologi, der vil have et udgangspunkt mærket med en teori i stedet for en tom promptboks, og til lærings- og udviklingsteams, der bygger kurser i Articulate Rise eller Storyline. Det passer til én, der allerede ved, hvilken teori der passer til et projekt, og vil have promptens stillads. Det er et sæt til professionel produktion rettet mod voksenlæring og læring på arbejdspladsen, ikke et klasseværelsesværktøj til studerende.
+Til undervisningsdesignere og udviklere af undervisningsteknologi, der vil have et udgangspunkt mærket med en teori i stedet for en tom promptboks, og til lærings- og udviklingsteams, der bygger kurser i Articulate Rise eller Storyline. Det passer til én, der allerede ved, hvilken teori der passer til et projekt, og vil have promptens stillads. Det er et sæt til professionel produktion rettet mod voksenlæring og [[professional-training|læring på arbejdspladsen]], ikke et klasseværelsesværktøj til studerende.
 
 Studiet passer til den samme person på et senere stadie, hvor leverancen er et scenarie frem for et dokument. Det kræver en kildeprocedure, så det er et arbejdsplads- eller complianceværktøj, før det er et undervisningsværktøj.
 

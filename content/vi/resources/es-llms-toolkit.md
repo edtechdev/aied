@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
@@ -31,7 +31,7 @@ ai_assist:
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-**ES-LLMs Research Toolkit** là kho tái lập chính thức cho kiến trúc [[intelligent-tutoring|gia sư thông minh]] được mô tả trong [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], kiến trúc này tách các quyết định sư phạm khỏi cách diễn đạt câu trả lời. Mã nguồn theo giấy phép MIT và được tổ chức như một bộ công cụ nghiên cứu chứ không phải một gia sư có thể triển khai: nó chứa bộ điều phối dựa trên luật cùng các tác nhân chuyên biệt, một bộ kiểm thử an toàn sư phạm 24 tình huống, một trình mô phỏng Monte Carlo với bốn nguyên mẫu sinh viên tổng hợp, một giám khảo đa LLM với thang bảy chiều, và các tài liệu đánh giá bởi con người đã dùng trong bài báo.
+**ES-LLMs Research Toolkit** là kho tái lập chính thức cho kiến trúc [[intelligent-tutoring|gia sư thông minh]] được mô tả trong [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], kiến trúc này tách các quyết định [[pedagogy|sư phạm]] khỏi cách diễn đạt câu trả lời. Mã nguồn theo giấy phép MIT và được tổ chức như một bộ công cụ nghiên cứu chứ không phải một gia sư có thể triển khai: nó chứa bộ điều phối dựa trên luật cùng các tác nhân chuyên biệt, một bộ kiểm thử [[pedagogical-safety|an toàn sư phạm]] 24 tình huống, một [[simulation|trình mô phỏng]] Monte Carlo với bốn nguyên mẫu sinh viên tổng hợp, một giám khảo đa LLM với thang bảy chiều, và các tài liệu đánh giá bởi con người đã dùng trong bài báo.
 
 ## Bạn có thể làm gì với nó
 
@@ -39,7 +39,7 @@ Thư mục `benchmark` chứa bộ an toàn 24 tình huống, gồm cả các ca
 
 ## Dành cho ai
 
-Nhà nghiên cứu muốn tái lập hoặc phản biện các so sánh trong bài báo, và lập trình viên đang xây một gia sư [[llm|LLM]] nhiều ràng buộc, muốn có ví dụ hoàn chỉnh về một bộ điều phối tất định với một bước hiển thị duy nhất. Nhà thiết kế giảng dạy có thể đọc luật và thang đánh giá để thấy một chính sách gia sư [[agentic-ai|đa tác nhân]] có thể kiểm toán trông như thế nào, nhưng kho này không phải một ứng dụng sẵn sàng cho học phần.
+Nhà nghiên cứu muốn tái lập hoặc phản biện các so sánh trong bài báo, và lập trình viên đang xây một gia sư [[llm|LLM]] nhiều ràng buộc, muốn có ví dụ hoàn chỉnh về một bộ điều phối tất định với một bước hiển thị duy nhất. Nhà thiết kế giảng dạy có thể đọc luật và [[rubrics|thang đánh giá]] để thấy một chính sách gia sư [[agentic-ai|đa tác nhân]] có thể kiểm toán trông như thế nào, nhưng kho này không phải một ứng dụng sẵn sàng cho học phần.
 
 ## Ghi chú và lưu ý
 

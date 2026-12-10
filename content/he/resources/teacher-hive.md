@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:19:10-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "פלטפורמת אחסון חינמית לשימוש של Tony Vincent, שבה מורים מפרסמים אפליקציות כיתה שנוצרו בבינה מלאכותית, משתפים אותן בקישור או בקוד QR, ומעיינים במאות אפליקציות שיצרו מורים אחרים."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
@@ -47,4 +49,4 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 Member ו-Builder חינם (Builder: 50 אפליקציות, 50 MB); Pro עולה \$10 לחודש או \$60 לשנה עבור 500 אפליקציות. הגישה היא freemium.
 
-פרטיות היא הטענה החזקה יותר, אבל היא מעבירה אחריות למורים. Teacher Hive אינה יוצרת חשבונות סטודנט, אינה מבקשת מסטודנטים מידע אישי ואינה מריצה סקריפטים של אנליטיקה או פרסום בתוך אפליקציות שפורסמו. מפני שהאפליקציות ציבוריות לפי קישור, התנאים מטילים על המורים את האחריות לוודא שהאפליקציות שלהם אינן אוספות שמות, כתובות דואר אלקטרוני, מזהי סטודנט או מיקום. כיסוי הנגישות (WCAG 2.2 AA) חל על העמודים של Teacher Hive עצמה, לא על אפליקציות שיצרו מורים, שאינן נבדקות. לא מוצהר רישיון קוד פתוח, וזמינות ותקופת שמירת נתונים אינם מובטחים.
+פרטיות היא הטענה החזקה יותר, אבל היא מעבירה אחריות למורים. Teacher Hive אינה יוצרת חשבונות סטודנט, אינה מבקשת מסטודנטים מידע אישי ואינה מריצה סקריפטים של [[learning-analytics|אנליטיקה]] או פרסום בתוך אפליקציות שפורסמו. מפני שהאפליקציות ציבוריות לפי קישור, התנאים מטילים על המורים את האחריות לוודא שהאפליקציות שלהם אינן אוספות שמות, כתובות דואר אלקטרוני, מזהי סטודנט או מיקום. כיסוי הנגישות (WCAG 2.2 AA) חל על העמודים של Teacher Hive עצמה, לא על אפליקציות שיצרו מורים, שאינן נבדקות. לא מוצהר רישיון [[open-source|קוד פתוח]], וזמינות ותקופת שמירת נתונים אינם מובטחים.

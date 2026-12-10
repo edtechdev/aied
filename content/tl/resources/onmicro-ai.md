@@ -1,13 +1,13 @@
 ---
 title: "OnMicro.AI"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang no-code builder na nagpapahintulot sa mga edukador na gumawa ng pokusadong AI app, ilathala ang mga ito sa pamamagitan ng link, i-embed sa isang LMS sa pamamagitan ng LTI, at makita kung paano ginagamit ng mga mag-aaral ang mga ito."
 url: https://onmicro.ai/
 source_code: https://github.com/onmicroai/micro_ai
 author: "The OnMicro.AI project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "AGPL-3.0"
 last_verified: "2026-09-23"
@@ -28,7 +28,9 @@ connected_concepts: [teacher-ai-competency, learning-design, open-source, intell
 translation_of: "resources/onmicro-ai"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

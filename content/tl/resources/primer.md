@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang open-source na sistemang pampagsulat mula sa Generative AI Labs ng Wharton na ginagawang tumatakbo at adaptive na simulasyon ng pagkatuto — na may sariling mentor, practice at feedback agent — ang isang nakaayos na pakikipanayam sa isang tagapagturo."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaff
 translation_of: "resources/primer"
 source_updated: "2026-11-13T17:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
@@ -35,7 +37,7 @@ Ang Primer ay isang [[open-source|open-source na sistema]] para sa pagbuo ng pan
 
 ## Ano ang magagawa mo rito
 
-Isang tanong sa isang pagkakataon ang takbo ng pakikipanayam: ang aralin, ang antas at dating kaalaman ng mga mag-aaral, ang mga karaniwang maling pag-unawa, ang paraan ng instruktor, at kung paano tatayahin ang tagumpay. Maaaring magsalita o mag-type ang mga tagapagturo, at makapag-upload ng mga syllabus, plano ng aralin o [[rubrics|rubrik]]. Ang ibinabalik ay isang dokumento ng disenyo na sumasaklaw sa mga layunin, takbo ng senaryo, mga tauhan, taya at lohika ng pag-angkop, na binabago at inaprubahan ng tagapagturo tulad ng ginagawa nila sa isang plano ng aralin. Limang agent ang bubuo nito: Intake, Design, Casting Director, Image Generation, at Experience Builder, na siyang nagbubuo ng resulta para sa isang mag-aaral o sa buong klase.
+Isang tanong sa isang pagkakataon ang takbo ng pakikipanayam: ang aralin, ang antas at [[prior-knowledge|dating kaalaman]] ng mga mag-aaral, ang mga karaniwang [[misconceptions|maling pag-unawa]], ang paraan ng instruktor, at kung paano tatayahin ang tagumpay. Maaaring magsalita o mag-type ang mga tagapagturo, at makapag-upload ng mga syllabus, plano ng aralin o [[rubrics|rubrik]]. Ang ibinabalik ay isang dokumento ng disenyo na sumasaklaw sa mga layunin, takbo ng senaryo, mga tauhan, taya at lohika ng pag-angkop, na binabago at inaprubahan ng tagapagturo tulad ng ginagawa nila sa isang plano ng aralin. Limang agent ang bubuo nito: Intake, Design, Casting Director, Image Generation, at Experience Builder, na siyang nagbubuo ng resulta para sa isang mag-aaral o sa buong klase.
 
 Sa oras ng pagpapatakbo, tatlong agent ang humaharap sa mag-aaral. Binubuhay ng isang mentor ang dating kaalaman at inilalabas ang mga maling pag-unawa. Naglalaro ang isang practice agent bilang katapat sa roleplay o bilang tutee sa teachback, kung saan ipinapaliwanag ng mag-aaral ang isang konsepto at binabago ang paliwanag kapag tinanong. Nagtatrabaho ang isang feedback agent mula sa transcript, tinatalakay ang mga tiyak na sandali at kung paano tumatagal ang pagkatuto lampas sa senaryo. Bawat agent ay may tauhan sa loob ng mundo ng senaryo at isang instructional layer na sumusubaybay sa mga layunin at nangongolekta ng ebidensiya, at nakakatanggap ang tagapagturo ng indibidwal at pinagsama-samang mga ulat.
 

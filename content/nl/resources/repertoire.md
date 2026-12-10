@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een webapplicatie voor het bouwen van stapsgewijze AI-opdrachten waarin de docent de rol van het model en de begrenzingen van het studentgebruik instelt, en de identiteit van de student buiten de context van het model blijft."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,25 +26,27 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Een builder voor AI-geïntegreerde opdrachten, gebouwd door Joseph Slade aan Oregon State University en beheerd door AI Education Labs, Inc. Het uitgangspunt is dat het alternatief voor een chatbot waar alles mag niet verbod is maar structuur: de docent bepaalt de stappen die een student doorloopt, beslist welke rol het model bij elke stap speelt, en stelt in hoeverre een student erop mag leunen. De opdracht wordt vervolgens gepubliceerd als een deelnamelink in plaats van verspreid als een promptdocument.
+Een builder voor AI-geïntegreerde opdrachten, gebouwd door Joseph Slade aan Oregon State University en beheerd door AI Education Labs, Inc. Het uitgangspunt is dat het alternatief voor een [[conversational-ai|chatbot]] waar alles mag niet verbod is maar structuur: de docent bepaalt de stappen die een student doorloopt, beslist welke rol het model bij elke stap speelt, en stelt in hoeverre een student erop mag leunen. De opdracht wordt vervolgens gepubliceerd als een deelnamelink in plaats van verspreid als een promptdocument.
 
 ## Wat u ermee kunt doen
 
-- **Stel de rol van het model per opdracht in.** De builder biedt presets als tutor, socratische vragensteller, feedbackgever en onderzoeksassistent, plus een eigen prompt, zodat de assistent zich gedraagt zoals de taak vereist.
+- **Stel de rol van het model per opdracht in.** De builder biedt presets als tutor, [[socratic-method|socratische]] vragensteller, feedbackgever en onderzoeksassistent, plus een eigen prompt, zodat de assistent zich gedraagt zoals de taak vereist.
 - **Zet begrenzingen tussen stappen.** Een stap kan vereisen dat een student zijn redenering uitlegt voordat hij verdergaat, en AI-hulp kan per stap worden gemaximeerd — de interface toont een resterend aantal in plaats van onbeperkte toegang.
 - **Kies het werkvlak.** Studenten schrijven op een documentpagina met opmerkingen in de kantlijn, waarbij chat- en notebook-indelingen beschikbaar zijn wanneer die beter bij de taak passen dan een pagina.
 - **Publiceer en volg de redenering, niet alleen de uitvoer.** Een deelnamelink schrijft studenten in, voortgang wordt gaandeweg opgeslagen, en de docent kan het transcript van elke student lezen en exporteren als CSV of Markdown.
 - **Maak een concept met AI en verfijn het daarna.** De setup kan beginnen vanuit een paar vragen, een geüploade bestaande opdracht of een eerdere opdracht, waarbij een assistent aan de docentkant een eerste concept invult.
 
-De gepubliceerde voorbeelden suggereren de beoogde reikwijdte: een natuurkundetaak over bewijs en getuigenis, een biologie-oefening die de redeneerfout in de uitleg van een AI-stagiair diagnosticeert, en een psychologietaak die controleert of een nieuwsbericht de opzet van een studie beschrijft.
+De gepubliceerde voorbeelden suggereren de beoogde reikwijdte: een natuurkundetaak over bewijs en getuigenis, een [[biology-education|biologie-oefening]] die de redeneerfout in de uitleg van een AI-stagiair diagnosticeert, en een psychologietaak die controleert of een nieuwsbericht de opzet van een studie beschrijft.
 
 ## Voor wie het is
 
-Docenten in het hoger onderwijs die willen dat [[learning-design|learning design]] het AI-beleid draagt — dat wil zeggen: die liever begrenzen hoe een model binnen een taak gebruikt mag worden, dan bewaken of het überhaupt gebruikt is. De begrenzingen en rol-instellingen zijn een uitdrukking van [[guardrails|vangrails]] tijdens het ontwerpen, en de app is bedoeld voor cursuswerk, niet voor institutionele chat-implementatie.
+Docenten in het [[higher-ed|hoger onderwijs]] die willen dat [[learning-design|learning design]] het [[educational-policy-ai|AI-beleid]] draagt — dat wil zeggen: die liever begrenzen hoe een model binnen een taak gebruikt mag worden, dan bewaken of het überhaupt gebruikt is. De begrenzingen en rol-instellingen zijn een uitdrukking van [[guardrails|vangrails]] tijdens het ontwerpen, en de app is bedoeld voor cursuswerk, niet voor institutionele chat-implementatie.
 
 ## Opmerkingen en kanttekeningen
 

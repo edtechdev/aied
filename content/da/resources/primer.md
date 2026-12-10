@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Et open source-forfattersystem fra Whartons Generative AI Labs, der forvandler et struktureret interview med en underviser til en kørbar, adaptiv læringssimulation med egne mentor-, øvelses- og feedbackagenter."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
@@ -35,7 +37,7 @@ connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaff
 
 ## Hvad du kan gøre med det
 
-Interviewet kører ét spørgsmål ad gangen: lektionen, de studerendes niveau og forhåndsviden, almindelige misforståelser, underviserens tilgang og hvordan succes vil blive vurderet. Undervisere kan tale eller skrive og kan uploade pensum, lektionsplaner eller [[rubrics|rubrik]]ker. Det, der kommer tilbage, er et designdokument, der dækker mål, scenarieforløb, figurer, indsats og adaptionslogik, som underviseren reviderer og godkender, som de ville gøre med en lektionsplan. Derefter bygger fem agenter det: Intake, Design, Casting Director, Image Generation og Experience Builder, som samler resultatet for én studerende eller en hel klasse.
+Interviewet kører ét spørgsmål ad gangen: lektionen, de studerendes niveau og [[prior-knowledge|forhåndsviden]], almindelige [[misconceptions|misforståelser]], underviserens tilgang og hvordan succes vil blive vurderet. Undervisere kan tale eller skrive og kan uploade pensum, lektionsplaner eller [[rubrics|rubrik]]ker. Det, der kommer tilbage, er et designdokument, der dækker mål, scenarieforløb, figurer, indsats og adaptionslogik, som underviseren reviderer og godkender, som de ville gøre med en lektionsplan. Derefter bygger fem agenter det: Intake, Design, Casting Director, Image Generation og Experience Builder, som samler resultatet for én studerende eller en hel klasse.
 
 Under kørsel står tre agenter over for den studerende. En mentor aktiverer forhåndsviden og bringer misforståelser frem. En øvelsesagent spiller en modpart i rollespil eller en elev i en forklaringsøvelse, hvor den studerende forklarer et begreb og reviderer forklaringen, når der stilles spørgsmål. En feedbackagent arbejder ud fra transskriptionen og drøfter konkrete øjeblikke og hvordan læringen bæres videre ud over scenariet. Hver agent har en figur i verdenen og et undervisningslag, der følger mål og indsamler evidens, og underviseren får individuelle og samlede rapporter.
 

@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## ما يمكنك فعله به
 
-أقوى عنصر في تصميم المقررات هو **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/))، وهو مستشار بالذكاء الاصطناعي يدقّق مقررًا واحدًا في نحو 45 دقيقة. وهو يصنّف كل عنصر مُقيَّم إلى *Bedrock*، أي العمل الذي يجب أن يملكه الطالب دون مساعدة، و*Signature*، أي العمل الذي يكون الذكاء الاصطناعي فيه متعاونًا، ثم يقدّر لكل منهما خطر الاستبدال بالذكاء الاصطناعي. ويختبر المشاريع الكبيرة أمام ذكاء اصطناعي متكاسل وأمام طالب ماكر، وينتهي بتقرير تدقيق استراتيجي يحمل لكل واجب صياغةً عن حالة الذكاء الاصطناعي جاهزةً للّصق. وتذكر الصفحة أن إنسانًا يعتمد كل درجة، وأنه لا يُستعمل أي كاشف ذكاء اصطناعي، وأنه يعمل داخل قواعد البيانات في IU.
+أقوى عنصر في [[learning-design|تصميم المقررات]] هو **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/))، وهو مستشار بالذكاء الاصطناعي يدقّق مقررًا واحدًا في نحو 45 دقيقة. وهو يصنّف كل عنصر مُقيَّم إلى *Bedrock*، أي العمل الذي يجب أن يملكه الطالب دون مساعدة، و*Signature*، أي العمل الذي يكون الذكاء الاصطناعي فيه متعاونًا، ثم يقدّر لكل منهما خطر الاستبدال بالذكاء الاصطناعي. ويختبر المشاريع الكبيرة أمام ذكاء اصطناعي متكاسل وأمام طالب ماكر، وينتهي بتقرير تدقيق استراتيجي يحمل لكل واجب صياغةً عن حالة الذكاء الاصطناعي جاهزةً للّصق. وتذكر الصفحة أن إنسانًا يعتمد كل درجة، وأنه لا يُستعمل أي كاشف ذكاء اصطناعي، وأنه يعمل داخل قواعد البيانات في IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) هو النظير الموجَّه للطلاب: تدقيق منظَّم لاستجابة ذكاء اصطناعي واحدة يذكر فيه المتعلّم جوابه هو أولًا، ويبني [[prompt-engineering|مطالبة]] متعمّدة، ويسم ما يصيبه الناتج وما يخطئه، ويقيّمه، ثم ينقّحه. ويصدّر «ملاحظة استخدام الذكاء الاصطناعي» تسجّل ما قبله المتعلّم وما رفضه، وهذا يجعلها سجلّ [[process-oriented-assessment|عملية]] لا درجة، وطريقًا ملموسًا إلى [[ai-literacy|ثقافة الذكاء الاصطناعي]].
 

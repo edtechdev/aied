@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um sistema de autoria de código aberto dos Generative AI Labs da Wharton que transforma uma entrevista estruturada com um educador em uma simulação de aprendizagem adaptativa e executável, com seu próprio mentor e agentes de prática e feedback."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
 
@@ -35,7 +37,7 @@ O Primer é um [[open-source|sistema de código aberto]] para construir uma [[si
 
 ## O que você pode fazer com ela
 
-A entrevista faz uma pergunta por vez: a aula, o nível e o conhecimento prévio dos estudantes, equívocos comuns, a abordagem do instrutor e como o sucesso será avaliado. Educadores podem falar ou digitar, e enviar programas de curso, planos de aula ou [[rubrics|rubrica]]s. O que volta é um documento de design que cobre objetivos, fluxo do cenário, personagens, apostas e lógica de adaptação, que o educador revisa e aprova como faria com um plano de aula. Cinco agentes então o constroem: Intake, Design, Casting Director, Image Generation e Experience Builder, que monta o resultado para um estudante ou para uma turma inteira.
+A entrevista faz uma pergunta por vez: a aula, o nível e o [[prior-knowledge|conhecimento prévio]] dos estudantes, [[misconceptions|equívocos]] comuns, a abordagem do instrutor e como o sucesso será avaliado. Educadores podem falar ou digitar, e enviar programas de curso, planos de aula ou [[rubrics|rubrica]]s. O que volta é um documento de design que cobre objetivos, fluxo do cenário, personagens, apostas e lógica de adaptação, que o educador revisa e aprova como faria com um plano de aula. Cinco agentes então o constroem: Intake, Design, Casting Director, Image Generation e Experience Builder, que monta o resultado para um estudante ou para uma turma inteira.
 
 Em execução, três agentes ficam diante do estudante. Um mentor ativa o conhecimento prévio e traz à tona equívocos. Um agente de prática faz o papel de uma contraparte em roleplay ou de um tutorado em teachback, em que o estudante explica um conceito e revisa a explicação quando questionado. Um agente de feedback trabalha a partir da transcrição, discutindo momentos específicos e como o aprendizado continua além do cenário. Cada agente tem um personagem no mundo e uma camada instrucional que acompanha objetivos e reúne evidências, e o educador recebe relatórios individuais e agregados.
 

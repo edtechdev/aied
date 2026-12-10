@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## এটি দিয়ে যা করতে পারেন
 
-কোর্স-নকশার জন্য সবচেয়ে শক্তিশালী আইটেম **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) — একটি এআই পরামর্শক যা প্রায় 45 মিনিটে একটি কোর্স নিরীক্ষা করে। এটি প্রতিটি মূল্যায়িত উপাদানকে *Bedrock*, অর্থাৎ যে কাজ শিক্ষার্থীকে সহায়তা ছাড়াই নিজের করতে হবে, এবং *Signature*, অর্থাৎ যে কাজে এআই সহযোগী, এ ভাগ করে, তারপর প্রতিটির এআই-প্রতিস্থাপন ঝুঁকি নির্ণয় করে। এটি বড় প্রকল্পগুলোকে অলস এআই ও চতুর শিক্ষার্থীর বিরুদ্ধে চাপ-পরীক্ষা করে, এবং শেষে একটি Strategic Audit Report দেয় যাতে প্রতিটি অ্যাসাইনমেন্টের জন্য পেস্ট-প্রস্তুত এআই-স্ট্যাটাস ভাষা থাকে। পাতাটি বলে প্রতিটি গ্রেডে একজন মানুষ অনুমোদন দেন, কোনো এআই ডিটেক্টর ব্যবহার হয় না, এবং এটি IU-র ডেটা নিয়মের ভেতরেই কাজ করে।
+[[learning-design|কোর্স-নকশার]] জন্য সবচেয়ে শক্তিশালী আইটেম **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) — একটি এআই পরামর্শক যা প্রায় 45 মিনিটে একটি কোর্স নিরীক্ষা করে। এটি প্রতিটি মূল্যায়িত উপাদানকে *Bedrock*, অর্থাৎ যে কাজ শিক্ষার্থীকে সহায়তা ছাড়াই নিজের করতে হবে, এবং *Signature*, অর্থাৎ যে কাজে এআই সহযোগী, এ ভাগ করে, তারপর প্রতিটির এআই-প্রতিস্থাপন ঝুঁকি নির্ণয় করে। এটি বড় প্রকল্পগুলোকে অলস এআই ও চতুর শিক্ষার্থীর বিরুদ্ধে চাপ-পরীক্ষা করে, এবং শেষে একটি Strategic Audit Report দেয় যাতে প্রতিটি অ্যাসাইনমেন্টের জন্য পেস্ট-প্রস্তুত এআই-স্ট্যাটাস ভাষা থাকে। পাতাটি বলে প্রতিটি গ্রেডে একজন মানুষ অনুমোদন দেন, কোনো এআই ডিটেক্টর ব্যবহার হয় না, এবং এটি IU-র ডেটা নিয়মের ভেতরেই কাজ করে।
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) শিক্ষার্থীমুখী প্রতিরূপ: একটি এআই উত্তরের কাঠামোবদ্ধ নিরীক্ষা, যেখানে শিক্ষার্থী প্রথমে নিজের উত্তর বলে, একটি সচেতন [[prompt-engineering|প্রম্পট]] গড়ে, আউটপুট কী ঠিক ও কী ভুল করে তা চিহ্নিত করে, সেটি স্কোর করে এবং সংশোধন করে। এটি একটি "AI Use Note" রপ্তানি করে যা 기록 করে শিক্ষার্থী কী গ্রহণ ও কী প্রত্যাখ্যান করেছে, ফলে এটি স্কোর নয়, [[process-oriented-assessment|প্রক্রিয়ার]] একটি নথি, এবং [[ai-literacy|এআই সাক্ষরতা]]র দিকে একটি সুনির্দিষ্ট পথ।
 

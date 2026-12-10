@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T11:36:00-05:00"
-updated: "2026-11-16T19:27:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mwalimu wa kivinjari wa bure anayesoma picha ya daftari, PDF au maandishi, kisha anazungumza na mwanafunzi kuyapitia kwa mtindo wa Socratic kwa Kiingereza au Kihispania huku akichora grafu hai ya mawazo anayoyaunganisha anapozungumza."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
@@ -39,11 +41,11 @@ conText ni onyesho dogo safi zaidi la mwelekeo ambao [[intelligent-tutoring|mwal
 
 Mzunguko ni mfupi kwa makusudi. Nyenzo huingia (hadi 10 MB, kurasa nane za PDF au herufi 15,000 za maandishi), mwalimu anaisoma tena, na mazungumzo ni kwa sauti — tovuti inasema mwalimu hatoi alama na haandiki kwa niaba ya mwanafunzi. Grafu ni kitu kinachofanya kikao kiwe na thamani baadaye: inaonyesha mawazo ambayo mwanafunzi aliyaunganisha kwa kweli na yale yaliyobaki huru, jambo mahususi zaidi la kupitia kuliko maandishi ya mazungumzo. Kikao kinaweza kuhamishwa kama faili ya XML ya grafu na kupakiwa tena siku nyingine ili kuendelea, na kitufe cha kufuta kinaifuta mara moja; vinginevyo seva huiacha baada ya saa moja.
 
-Mchanganyiko huo — mwalimu anayezuia jibu, pamoja na rekodi ya kuona ya hoja — uko ndani kabisa ya kile [[scaffolding|ngazi za msaada]] na tafakari ya [[metacognition|metaji]] zinajaribu kufikia, na humpa mwalimu kitu halisi cha kuuliza badala ya insha iliyokamilika au namba sahihi. Msimamo wa tovuti yenyewe ni kwamba matokeo sahihi hayaonyeshi tena ufahamu mara AI ya kizalishaji inaweza kuyazalisha, hivyo mchakato unapaswa kuonekana.
+Mchanganyiko huo — mwalimu anayezuia jibu, pamoja na rekodi ya kuona ya hoja — uko ndani kabisa ya kile [[scaffolding|ngazi za msaada]] na tafakari ya [[metacognition|metaji]] zinajaribu kufikia, na humpa [[teacher-role|mwalimu]] kitu halisi cha kuuliza badala ya insha iliyokamilika au namba sahihi. Msimamo wa tovuti yenyewe ni kwamba matokeo sahihi hayaonyeshi tena ufahamu mara [[generative-ai|AI ya kizalishaji]] inaweza kuyazalisha, hivyo mchakato unapaswa kuonekana.
 
 ## Ni kwa nani
 
-Wanafunzi wanaofanya kazi ya kusoma au seti ya maswali na wanataka kuulizwa badala ya kujibiwa, walimu wanaotaka ukaguzi wa hatari ndogo kama mwanafunzi anaweza kuunganisha mawazo, na waendelezaji wa kitivo wanaotafuta mfano halisi wa ushahidi wa mchakato. Walimu wana mwongozo unaoendana na mtaala kwa Kiingereza, Kihispania, Kireno na Kifaransa; zana yenyewe inaendeshwa kwa Kiingereza na Kihispania, na video ya mwongozo iko kwa Kihispania.
+Wanafunzi wanaofanya kazi ya kusoma au seti ya maswali na wanataka kuulizwa badala ya kujibiwa, walimu wanaotaka ukaguzi wa hatari ndogo kama mwanafunzi anaweza kuunganisha mawazo, na waendelezaji wa kitivo wanaotafuta mfano halisi wa ushahidi wa mchakato. Walimu wana mwongozo unaoendana na [[curriculum-design|mtaala]] kwa Kiingereza, Kihispania, Kireno na Kifaransa; zana yenyewe inaendeshwa kwa Kiingereza na Kihispania, na video ya mwongozo iko kwa Kihispania.
 
 ## Vidokezo na tahadhari
 

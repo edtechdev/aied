@@ -1,9 +1,10 @@
 ---
 title: "כיצד מחקר בינה מלאכותית בחינוך צריך לשלב שוויון, נגישות, פרטיות, אתיקה, ובטיחות פדגוגית?"
 created: "2026-10-12T20:20:00-04:00"
-updated: "2026-10-29T10:45:46-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+audience: [researchers, instructors, instructional designers]
 weight: 60
 
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-12"
     agent: hermes-agent
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 

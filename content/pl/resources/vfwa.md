@@ -1,7 +1,7 @@
 ---
 title: "Ocena pisemna oparta na głosie"
 created: "2026-11-12T13:39:44-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dwuetapowy model oceny i przewodnik wdrożeniowy: obserwowana i nieoceniana rejestracja rozumowania studenta nad nieznanym wcześniej poleceniem, po której następuje oceniana praca pisemna przygotowywana w domu bez ograniczeń w korzystaniu z narzędzi AI, powiązana z pierwszym etapem za pomocą osądu dowodowego, z warunkową obroną ustną (viva) w przypadkach, gdy to powiązanie jest niejasne."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Artykuł stanowiący podstawę jest preprintem na OSF, podlinkowanym z tej samej
 
 ## Dla kogo jest przeznaczone
 
-Kierownicy programów i modułów w szkolnictwie wyższym, którzy nadal chcą, by dłuższe pisanie się liczyło, ale nie ufają już pracy końcowej jako dowodowi rozumowania: prawo, nauki o zdrowiu, nauki humanistyczne i każda dziedzina, w której zadanie jest rozbieżne, a nie ma jednej poprawnej odpowiedzi. Osoby projektujące ocenianie, szukające alternatywy dla [[ai-detection|detekcji]], znajdą tu wyrażony wprost argument. Rozwiązanie nie pasuje tam, gdzie efektem uczenia się jest biegłość w pisanym angielskim, sprawność retoryczna lub opanowanie gatunku, ponieważ te trzeba oceniać bezpośrednio i w bezpiecznych warunkach.
+Kierownicy programów i modułów w [[higher-ed|szkolnictwie wyższym]], którzy nadal chcą, by dłuższe pisanie się liczyło, ale nie ufają już pracy końcowej jako dowodowi rozumowania: prawo, nauki o zdrowiu, nauki humanistyczne i każda dziedzina, w której zadanie jest rozbieżne, a nie ma jednej poprawnej odpowiedzi. Osoby projektujące ocenianie, szukające alternatywy dla [[ai-detection|detekcji]], znajdą tu wyrażony wprost argument. Rozwiązanie nie pasuje tam, gdzie efektem uczenia się jest biegłość w pisanym angielskim, sprawność retoryczna lub opanowanie gatunku, ponieważ te trzeba oceniać bezpośrednio i w bezpiecznych warunkach.
 
 ## Uwagi i zastrzeżenia
 

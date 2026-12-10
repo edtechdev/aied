@@ -1,13 +1,13 @@
 ---
 title: "Vibes DIY"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang tagabuo ng app na may payak na pananalita: ilarawan sa salita ang isang maliit na kasangkapan at makakuha ng gumagana at maibabahaging web app, habang ang mga React package at CLI sa likod nito ay inilabas sa ilalim ng Apache-2.0."
 url: https://vibes.diy/
 source_code: https://github.com/VibesDIY/use-vibes
 author: "The Vibes DIY project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "Apache-2.0"
 last_verified: "2026-09-23"
@@ -28,7 +28,9 @@ connected_concepts: [ai-literacy, open-source, design-thinking, constructivist, 
 translation_of: "resources/vibes-diy"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

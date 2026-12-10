@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
@@ -31,7 +31,7 @@ ai_assist:
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-**ES-LLMs Research Toolkit** er det officielle reproducerbarhedsrepositorium til den [[intelligent-tutoring|intelligente tutor]]-arkitektur, der beskrives i [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], og som adskiller pædagogiske beslutninger fra formuleringen af et svar. Koden har MIT-licens og er organiseret som et forskningsværktøjssæt snarere end en udrulbar tutor: det indeholder den regelbaserede orkestrator og specialiserede agenter, en pædagogisk sikkerhedsbenchmark med 24 scenarier, en Monte Carlo-simulator med fire syntetiske studerendearketyper, en multi-LLM-dommer med en rubrik i syv dimensioner og de menneskelige evalueringsmaterialer, der blev brugt i artiklen.
+**ES-LLMs Research Toolkit** er det officielle reproducerbarhedsrepositorium til den [[intelligent-tutoring|intelligente tutor]]-arkitektur, der beskrives i [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], og som adskiller [[pedagogy|pædagogiske]] beslutninger fra formuleringen af et svar. Koden har MIT-licens og er organiseret som et forskningsværktøjssæt snarere end en udrulbar tutor: det indeholder den regelbaserede orkestrator og specialiserede agenter, en [[pedagogical-safety|pædagogisk sikkerhedsbenchmark]] med 24 scenarier, en [[simulation|Monte Carlo-simulator]] med fire syntetiske studerendearketyper, en multi-LLM-dommer med en rubrik i syv dimensioner og de menneskelige evalueringsmaterialer, der blev brugt i artiklen.
 
 ## Hvad du kan gøre med det
 
@@ -39,7 +39,7 @@ Mappen `benchmark` indeholder sikkerhedssættet med 24 scenarier, herunder tilf�
 
 ## Hvem det er til
 
-Forskere, der vil reproducere eller bestride artiklens sammenligninger, og udviklere, der bygger en begrænsningstung [[llm|LLM]]-tutor og vil have et gennemarbejdet eksempel på en deterministisk orkestrator med et enkelt rendereringstrin. Læringsdesignere kan læse reglerne og rubrikkerne for at se, hvordan en reviderbar [[agentic-ai|multiagent]]-tutorpolitik ser ud, men repositoriet er ikke en kursusklar applikation.
+Forskere, der vil reproducere eller bestride artiklens sammenligninger, og udviklere, der bygger en begrænsningstung [[llm|LLM]]-tutor og vil have et gennemarbejdet eksempel på en deterministisk orkestrator med et enkelt rendereringstrin. Læringsdesignere kan læse reglerne og [[rubrics|rubrikkerne]] for at se, hvordan en reviderbar [[agentic-ai|multiagent]]-tutorpolitik ser ud, men repositoriet er ikke en kursusklar applikation.
 
 ## Noter og forbehold
 

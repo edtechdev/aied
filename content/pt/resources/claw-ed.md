@@ -1,14 +1,14 @@
 ---
 title: "Claw-ED"
 created: "2026-09-23T21:05:00-04:00"
-updated: "2026-09-23T21:05:00-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um assistente docente local-first que transforma o seu próprio currículo em rascunhos editáveis de aulas, materiais para estudantes e slides, usando um modelo que você escolhe."
 url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [application, collection of tools]
+resource_type: [developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

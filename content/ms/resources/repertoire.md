@@ -1,7 +1,7 @@
 ---
 title: "Repertoire"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/repertoire"
 source_updated: "2026-11-19T10:52:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -30,21 +30,21 @@ connected_concepts: [learning-design, guardrails, ai-use-disclosure]
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-Pembina untuk tugasan bersepadu AI, dibina oleh Joseph Slade di Oregon State University dan dikendalikan oleh AI Education Labs, Inc. Premisnya ialah alternatif kepada chatbot tanpa sekatan bukan larangan tetapi struktur: pensyarah menentukan langkah yang dilalui pelajar, memutuskan peranan yang dimainkan model pada setiap langkah, dan menetapkan sejauh mana pelajar boleh bergantung padanya. Tugasan itu kemudian diterbitkan sebagai pautan sertai dan bukannya diedarkan sebagai dokumen prompt.
+Pembina untuk tugasan bersepadu AI, dibina oleh Joseph Slade di Oregon State University dan dikendalikan oleh AI Education Labs, Inc. Premisnya ialah alternatif kepada [[conversational-ai|chatbot]] tanpa sekatan bukan larangan tetapi struktur: pensyarah menentukan langkah yang dilalui pelajar, memutuskan peranan yang dimainkan model pada setiap langkah, dan menetapkan sejauh mana pelajar boleh bergantung padanya. Tugasan itu kemudian diterbitkan sebagai pautan sertai dan bukannya diedarkan sebagai dokumen prompt.
 
 ## Apa yang boleh anda lakukan dengannya
 
-- **Tetapkan peranan model bagi setiap tugasan.** Pembina itu menawarkan pratetap tutor, penyoal Sokratik, penyedia maklum balas dan pembantu penyelidikan, serta prompt tersuai, supaya pembantu itu berkelakuan seperti yang diperlukan oleh tugasan.
+- **Tetapkan peranan model bagi setiap tugasan.** Pembina itu menawarkan pratetap tutor, penyoal [[socratic-method|Sokratik]], penyedia maklum balas dan pembantu penyelidikan, serta prompt tersuai, supaya pembantu itu berkelakuan seperti yang diperlukan oleh tugasan.
 - **Letakkan pagar antara langkah.** Sesuatu langkah boleh mewajibkan pelajar menjelaskan penaakulan mereka sebelum meneruskan, dan bantuan AI boleh dihadkan bagi setiap langkah — antara muka menunjukkan baki kiraan dan bukannya akses tanpa had.
 - **Pilih permukaan kerja.** Pelajar menulis pada halaman dokumen dengan komen di jidar, dengan susun atur sembang dan buku nota tersedia apabila ia lebih sesuai dengan tugasan daripada halaman.
 - **Terbitkan dan pantau penaakulan, bukan hanya output.** Pautan sertai mendaftarkan pelajar, kemajuan disimpan semasa mereka meneruskan kerja, dan pensyarah boleh membaca transkrip setiap pelajar dan mengeksportnya sebagai CSV atau Markdown.
 - **Draf dengan AI, kemudian perhalusi.** Persediaan boleh bermula daripada beberapa soalan, tugasan sedia ada yang dimuat naik atau tugasan sebelumnya, dengan pembantu di pihak pensyarah mengisi draf pertama.
 
-Contoh yang diterbitkan menunjukkan julat yang dimaksudkan: tugasan bukti dan kesaksian dalam fizik, latihan biologi yang mendiagnosis kesilapan penaakulan dalam penjelasan seorang pelatih AI, dan tugasan psikologi yang menyemak sama ada sesuatu berita menggambarkan reka bentuk sesuatu kajian.
+Contoh yang diterbitkan menunjukkan julat yang dimaksudkan: tugasan bukti dan kesaksian dalam fizik, latihan [[biology-education|biologi]] yang mendiagnosis kesilapan penaakulan dalam penjelasan seorang pelatih AI, dan tugasan psikologi yang menyemak sama ada sesuatu berita menggambarkan reka bentuk sesuatu kajian.
 
 ## Untuk siapa ia
 
-Pensyarah dalam pendidikan tinggi yang mahu [[learning-design|reka bentuk pengajaran]] membawa dasar AI — iaitu, yang lebih suka mengehadkan cara model boleh digunakan dalam sesuatu tugasan daripada mengawal sama ada ia digunakan. Pagar dan tetapan peranan ialah ungkapan [[guardrails|pagar keselamatan]] pada masa reka bentuk, dan aplikasi ini disasarkan kepada kerja kursus dan bukannya penggunaan sembang institusi.
+Pensyarah dalam [[higher-ed|pendidikan tinggi]] yang mahu [[learning-design|reka bentuk pengajaran]] membawa [[educational-policy-ai|dasar AI]] — iaitu, yang lebih suka mengehadkan cara model boleh digunakan dalam sesuatu tugasan daripada mengawal sama ada ia digunakan. Pagar dan tetapan peranan ialah ungkapan [[guardrails|pagar keselamatan]] pada masa reka bentuk, dan aplikasi ini disasarkan kepada kerja kursus dan bukannya penggunaan sembang institusi.
 
 ## Nota dan kaveat
 

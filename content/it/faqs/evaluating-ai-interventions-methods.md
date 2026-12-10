@@ -2,11 +2,12 @@
 title: "Quali misure e metodi di ricerca può usare un docente per valutare gli interventi legati all'AI?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 translation_of: faqs/evaluating-ai-interventions-methods
 source_updated: "2026-11-13T00:25:09-05:00"
@@ -25,7 +26,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

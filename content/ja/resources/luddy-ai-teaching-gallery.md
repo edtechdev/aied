@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## できること
 
-コース設計に最も役立つのは **Luddy Course Coach**（[course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)）で、1 つのコースを約 45 分で監査する AI コンサルタントです。評価対象のあらゆる要素を、学生が支援なしに自分で担うべき *Bedrock* と、AI が協働者となる *Signature* に分類し、それぞれについて AI による代替リスクを評価します。大規模なプロジェクトは、手を抜く AI と要領のよい学生に対してストレステストされ、最後に、各課題にそのまま貼り付けられる AI 利用状況の文言を載せた Strategic Audit Report を提示します。このページは、すべての評定は人間が承認すること、AI 検出器は使わないこと、IU のデータ規則の範囲内で動作することを明記しています。
+[[learning-design|コース設計]]に最も役立つのは **Luddy Course Coach**（[course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)）で、1 つのコースを約 45 分で監査する AI コンサルタントです。評価対象のあらゆる要素を、学生が支援なしに自分で担うべき *Bedrock* と、AI が協働者となる *Signature* に分類し、それぞれについて AI による代替リスクを評価します。大規模なプロジェクトは、手を抜く AI と要領のよい学生に対してストレステストされ、最後に、各課題にそのまま貼り付けられる AI 利用状況の文言を載せた Strategic Audit Report を提示します。このページは、すべての評定は人間が承認すること、AI 検出器は使わないこと、IU のデータ規則の範囲内で動作することを明記しています。
 
 **DAIL**（[akesha.github.io/dail](https://akesha.github.io/dail/)）は学生向けの対になるツールで、1 つの AI 応答を構造的に監査するものです。学習者はまず自分の答えを述べ、意図的に [[prompt-engineering|プロンプト]] を組み立て、出力のどこが正しくどこが誤っているかを分類し、点数を付け、修正します。学習者が何を受け入れ何を却下したかを記録した「AI Use Note」を書き出すため、単なる点数ではなく [[process-oriented-assessment|プロセス]] の記録となり、[[ai-literacy|AI リテラシー]] への具体的な入り口になります。
 

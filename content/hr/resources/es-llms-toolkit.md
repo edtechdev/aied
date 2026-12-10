@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
@@ -31,7 +31,7 @@ ai_assist:
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
-**ES-LLMs Research Toolkit** službeni je repozitorij za reproducibilnost arhitekture [[intelligent-tutoring|inteligentnog poučavanja]] opisane u [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], koja pedagoške odluke odvaja od formulacije odgovora. Kod je pod licencom MIT i ustrojen kao istraživački alatni paket, a ne kao tutor za primjenu: sadrži orkestrator utemeljen na pravilima i specijalizirane agente, benchmark pedagoške sigurnosti s 24 scenarija, Monte Carlo simulator s četiri sintetička arhetipa studenata, suca koji rabi više LLM-ova, s rubrikom od sedam dimenzija te materijale za ljudsko vrednovanje rabljene u radu.
+**ES-LLMs Research Toolkit** službeni je repozitorij za reproducibilnost arhitekture [[intelligent-tutoring|inteligentnog poučavanja]] opisane u [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], koja [[pedagogy|pedagoške]] odluke odvaja od formulacije odgovora. Kod je pod licencom MIT i ustrojen kao istraživački alatni paket, a ne kao tutor za primjenu: sadrži orkestrator utemeljen na pravilima i specijalizirane agente, benchmark [[pedagogical-safety|pedagoške sigurnosti]] s 24 scenarija, Monte Carlo [[simulation|simulator]] s četiri sintetička arhetipa studenata, suca koji rabi više LLM-ova, s rubrikom od sedam dimenzija te materijale za ljudsko vrednovanje rabljene u radu.
 
 ## Što možete raditi s tim
 
@@ -39,7 +39,7 @@ Mapa `benchmark` sadrži skup od 24 scenarija sigurnosti, uključujući slučaje
 
 ## Za koga je
 
-Istraživači koji žele reproducirati ili osporiti usporedbe iz rada, i developeri koji grade [[llm|LLM]] tutora s mnogo ograničenja i žele razrađen primjer determinističkog orkestratora s jednim korakom oblikovanja ispisa. Dizajneri nastave mogu pročitati pravila i rubrike da vide kako izgleda provjerljiva [[agentic-ai|višeagentska]] tutorska politika, ali repozitorij nije aplikacija spremna za kolegij.
+Istraživači koji žele reproducirati ili osporiti usporedbe iz rada, i developeri koji grade [[llm|LLM]] tutora s mnogo ograničenja i žele razrađen primjer determinističkog orkestratora s jednim korakom oblikovanja ispisa. Dizajneri nastave mogu pročitati pravila i [[rubrics|rubrike]] da vide kako izgleda provjerljiva [[agentic-ai|višeagentska]] tutorska politika, ali repozitorij nije aplikacija spremna za kolegij.
 
 ## Napomene i upozorenja
 

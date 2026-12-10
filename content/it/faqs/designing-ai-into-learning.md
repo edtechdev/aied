@@ -1,10 +1,11 @@
 ---
 title: "Come dovrebbe essere progettata l'IA nell'esperienza di apprendimento?"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-03T01:45:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
+audience: [instructional designers, instructors]
 connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
@@ -34,7 +35,9 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

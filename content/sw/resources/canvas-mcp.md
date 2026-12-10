@@ -30,15 +30,15 @@ connected_concepts: [agentic-ai, institutional-ai-infrastructure]
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-**Canvas MCP** ni seva ya chanzo huria ya Model Context Protocol ya Vishal Sachdev inayounganisha mteja wa AI na instansi ya Canvas LMS: wakala anaweza kuorodhesha kazi zijazo za mwanafunzi, kusoma kazi na mawasilisho ya kozi, kutuma ujumbe kwa darasa, au kukagua kozi kwa upatikanaji, yote kupitia zana ambazo seva hufichua badala ya uchimbaji wa skrini wa papo hapo.
+**Canvas MCP** ni seva ya [[open-source|chanzo huria]] ya Model Context Protocol ya Vishal Sachdev inayounganisha mteja wa AI na instansi ya Canvas LMS: wakala anaweza kuorodhesha kazi zijazo za mwanafunzi, kusoma kazi na mawasilisho ya kozi, kutuma ujumbe kwa darasa, au kukagua kozi kwa upatikanaji, yote kupitia zana ambazo seva hufichua badala ya uchimbaji wa skrini wa papo hapo.
 
 ## Unachoweza kufanya nacho
 
-Seva hii huja na familia tatu za zana. Zana za mwanafunzi hujibu "nini kinadaiwa wiki hii", "nimewasilisha kila kitu", "nina majaribio mangapi ya maswali yaliyobaki" dhidi ya endpoint za `self` za Canvas zenyewe. Zana za mwalimu huorodhesha na kuunda kazi, kusoma mawasilisho, kuweka alama kwa wingi, kutuma mazungumzo na kuvuta uchanganuzi wa kazi. Zana za mbunifu wa mafunzo hushughulikia ukaguzi wa ubora wa kozi na skana za upatikanaji za WCAG. Hadi zana 128 zinapatikana kwa jumla, ingawa wasifu chaguo-msingi husajili chache zaidi na zana zilizowekewa masharti ya kipengele huongeza idadi. Juu ya zana hizo, ujuzi nane wa wakala hupanga mapishi ya hatua nyingi — mpango wa wiki, ukaguzi wa afya ya kozi asubuhi, mti wa maamuzi wa kuweka alama kwa wingi, mchakato wa mapitio ya marika, ukaguzi wa kozi kabla ya muhula — zinazoweza kusakinishwa katika mawakala zaidi ya 40 kupitia `skills.sh`.
+Seva hii huja na familia tatu za zana. Zana za mwanafunzi hujibu "nini kinadaiwa wiki hii", "nimewasilisha kila kitu", "nina majaribio mangapi ya maswali yaliyobaki" dhidi ya endpoint za `self` za Canvas zenyewe. Zana za mwalimu huorodhesha na kuunda kazi, kusoma mawasilisho, kuweka alama kwa wingi, kutuma mazungumzo na kuvuta [[learning-analytics|uchanganuzi wa kazi]]. Zana za mbunifu wa mafunzo hushughulikia ukaguzi wa ubora wa kozi na skana za upatikanaji za WCAG. Hadi zana 128 zinapatikana kwa jumla, ingawa wasifu chaguo-msingi husajili chache zaidi na zana zilizowekewa masharti ya kipengele huongeza idadi. Juu ya zana hizo, ujuzi nane wa wakala hupanga mapishi ya hatua nyingi — mpango wa wiki, ukaguzi wa afya ya kozi asubuhi, mti wa maamuzi wa kuweka alama kwa wingi, mchakato wa mapitio ya marika, ukaguzi wa kozi kabla ya muhula — zinazoweza kusakinishwa katika mawakala zaidi ya 40 kupitia `skills.sh`.
 
 ## Ni kwa nani
 
-Waalimu wanaotaka wakala ashughulikie usomaji wa kawaida na utumaji ujumbe kuzunguka kozi, na [[institutional-ai-infrastructure|timu za kitaasisi]] zinazotathmini kile wakala aliyeunganishwa na LMS anaweza kufikia kwa kweli. Wabunifu wa mafunzo hupata hapa kitu kilicho karibu zaidi na ukaguzi wa kozi wa kiotomatiki. Mradi ni mfano uliofanyiwa kazi wa [[agentic-ai|zana za mawakala]] katika kiwango cha LMS ya taasisi moja badala ya chatbot ya jumla.
+Waalimu wanaotaka wakala ashughulikie usomaji wa kawaida na utumaji ujumbe kuzunguka kozi, na [[institutional-ai-infrastructure|timu za kitaasisi]] zinazotathmini kile wakala aliyeunganishwa na LMS anaweza kufikia kwa kweli. Wabunifu wa mafunzo hupata hapa kitu kilicho karibu zaidi na ukaguzi wa kozi wa kiotomatiki. Mradi ni mfano uliofanyiwa kazi wa [[agentic-ai|zana za mawakala]] katika kiwango cha LMS ya taasisi moja badala ya [[conversational-ai|chatbot]] ya jumla.
 
 ## Vidokezo na tahadhari
 

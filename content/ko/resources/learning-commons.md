@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mark Zuckerberg와 Priscilla Chan의 교육 이니셔티브가 만든 개방형 AI 인프라로, 표준·교육과정·학습과학 데이터의 지식 그래프, LLM 출력을 평가하는 Evaluators, 교사의 워크플로를 위한 모델 비종속적 agent skills를 제공합니다."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **학생이 보기 전에 생성된 출력을 점수화하십시오.** **Evaluators**는 [[llm|LLM 출력]]의 속성 — 텍스트 복잡도, [[feedback|피드백]], 표준 정렬, 지속 가능한 역량 — 을 측정하며 npm과 PyPI에 Python 및 TypeScript SDK로 제공됩니다. 실제로는 프롬프트나 모형이 바뀔 때의 회귀 점검으로, 후보 모형 간 비교로, 또는 생성된 문항과 설명에 대한 필터로 작동합니다.
 
-**교사 워크플로를 묶으십시오.** **Agent Skills**는 지침, 참조 자료, 가드레일을 개방적이고 모델 비종속적인 형식으로 묶습니다. 이해도 점검, 수준별 수업 차별화, 표준에 정렬된 수업 계획, 수업 준비입니다. 에이전트 프레임워크에 넣거나, 신뢰할 수 있는 교실 워크플로에 얼마나 많은 구조가 필요한지 보여 주는 완성된 템플릿으로 읽을 수 있습니다.
+**교사 워크플로를 묶으십시오.** **Agent Skills**는 지침, 참조 자료, [[guardrails|가드레일]]을 개방적이고 모델 비종속적인 형식으로 묶습니다. 이해도 점검, 수준별 수업 차별화, 표준에 정렬된 수업 계획, 수업 준비입니다. 에이전트 프레임워크에 넣거나, 신뢰할 수 있는 교실 워크플로에 얼마나 많은 구조가 필요한지 보여 주는 완성된 템플릿으로 읽을 수 있습니다.
 
 **교육과정을 학습관리시스템으로 옮기십시오.** Curriculum Sync는 표준 지도를 코스가 LMS에서 실제로 사용할 수 있는 것으로 바꾸는 플랫폼 단계입니다.
 

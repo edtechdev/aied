@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## מה אפשר לעשות איתה
 
-הפריט החזק ביותר לעיצוב קורסים הוא **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), יועץ AI שבודק קורס אחד בכ-45 דקות. הוא ממיין כל רכיב נבחן ל-*Bedrock*, עבודה שהסטודנטים חייבים לבצע בעצמם, ול-*Signature*, עבודה שבה AI הוא שותף, ואז מדרג כל אחד לפי סיכון ההחלפה ב-AI. הוא מעמיד פרויקטים גדולים במבחן מול AI עצלן ומול סטודנט מנוסה, ומסתיים ב-Strategic Audit Report עם ניסוח סטטוס AI מוכן להדבקה לכל מטלה. העמוד מציין שאדם מאשר כל ציון, שאין שימוש בגלאי AI, ושהכלי פועל בתוך כללי הנתונים של IU.
+הפריט החזק ביותר ל[[learning-design|עיצוב קורסים]] הוא **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), יועץ AI שבודק קורס אחד בכ-45 דקות. הוא ממיין כל רכיב נבחן ל-*Bedrock*, עבודה שהסטודנטים חייבים לבצע בעצמם, ול-*Signature*, עבודה שבה AI הוא שותף, ואז מדרג כל אחד לפי סיכון ההחלפה ב-AI. הוא מעמיד פרויקטים גדולים במבחן מול AI עצלן ומול סטודנט מנוסה, ומסתיים ב-Strategic Audit Report עם ניסוח סטטוס AI מוכן להדבקה לכל מטלה. העמוד מציין שאדם מאשר כל ציון, שאין שימוש בגלאי AI, ושהכלי פועל בתוך כללי הנתונים של IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) הוא המקביל הפונה לסטודנטים: ביקורת מובנית של תגובת AI אחת שבה הלומד מציג תחילה את תשובתו שלו, בונה [[prompt-engineering|הנחיה]] מכוונת, מסמן מה הפלט צודק ומה שגוי, מדרג אותו ומתקן. הוא מייצא "AI Use Note" המתעד מה הלומד קיבל ומה דחה, מה שהופך אותו לרשומת [[process-oriented-assessment|תהליך]] ולא לציון, ולמסלול קונקרטי אל [[ai-literacy|אוריינות AI]].
 

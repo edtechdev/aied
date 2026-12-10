@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
@@ -31,7 +31,7 @@ ai_assist:
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-**ES-LLMs Research Toolkit**은 [[intelligent-tutoring|지능형 튜터링]] 아키텍처의 공식 재현 저장소로, [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir(2026)]]에 설명된 이 설계는 교육적 결정을 응답의 문구와 분리합니다. 코드는 MIT 라이선스이며 배포 가능한 튜터가 아니라 연구용 툴킷으로 구성되어 있습니다. 규칙 기반 오케스트레이터와 전문화된 에이전트, 24개 시나리오의 교육적 안전성 벤치마크, 네 가지 합성 학생 원형을 사용하는 몬테카를로 시뮬레이터, 7차원 루브릭을 갖춘 다중 LLM 판정기, 그리고 논문에서 사용한 인간 평가 자료가 포함됩니다.
+**ES-LLMs Research Toolkit**은 [[intelligent-tutoring|지능형 튜터링]] 아키텍처의 공식 재현 저장소로, [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir(2026)]]에 설명된 이 설계는 [[pedagogy|교육적]] 결정을 응답의 문구와 분리합니다. 코드는 MIT 라이선스이며 배포 가능한 튜터가 아니라 연구용 툴킷으로 구성되어 있습니다. 규칙 기반 오케스트레이터와 전문화된 에이전트, 24개 시나리오의 [[pedagogical-safety|교육적 안전성]] 벤치마크, 네 가지 합성 학생 원형을 사용하는 몬테카를로 [[simulation|시뮬레이터]], 7차원 루브릭을 갖춘 다중 LLM 판정기, 그리고 논문에서 사용한 인간 평가 자료가 포함됩니다.
 
 ## 이것으로 할 수 있는 것
 
@@ -39,7 +39,7 @@ ai_assist:
 
 ## 누구를 위한 것인가
 
-논문의 비교를 재현하거나 반박하려는 연구자, 그리고 제약이 많은 [[llm|LLM]] 튜터를 만들면서 결정론적 오케스트레이터와 단일 렌더링 단계의 실제 예를 원하는 개발자입니다. 교수 설계자는 규칙과 루브릭을 읽어 감사 가능한 [[agentic-ai|멀티 에이전트]] 튜터링 정책이 어떤 모습인지 알 수 있지만, 이 저장소는 수업에 바로 쓸 수 있는 애플리케이션이 아닙니다.
+논문의 비교를 재현하거나 반박하려는 연구자, 그리고 제약이 많은 [[llm|LLM]] 튜터를 만들면서 결정론적 오케스트레이터와 단일 렌더링 단계의 실제 예를 원하는 개발자입니다. 교수 설계자는 규칙과 [[rubrics|루브릭]]을 읽어 감사 가능한 [[agentic-ai|멀티 에이전트]] 튜터링 정책이 어떤 모습인지 알 수 있지만, 이 저장소는 수업에 바로 쓸 수 있는 애플리케이션이 아닙니다.
 
 ## 참고사항과 유의점
 

@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:24:14-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Tony Vincents gratis te gebruiken hostingplatform waar docenten door AI gegenereerde klaslokaal-apps publiceren, ze delen via link of QR-code en honderden apps van andere docenten doorbladeren."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
@@ -47,4 +49,4 @@ K-12-docenten die [[generative-ai|generatieve AI]] hebben gebruikt om een kleine
 
 Member en Builder zijn gratis (Builder: 50 apps, 50 MB); Pro kost \$10 per maand of \$60 per jaar voor 500 apps. Toegang is freemium.
 
-Privacy is de sterkere claim, maar zij verschuift de verantwoordelijkheid naar docenten. Teacher Hive maakt geen leerlingaccounts aan, vraagt leerlingen niet om persoonlijke gegevens en draait geen analytics- of advertentiescripts in gepubliceerde apps. Omdat apps openbaar zijn via link, maken de voorwaarden docenten verantwoordelijk om ervoor te zorgen dat hun apps geen namen, e-mailadressen, leerling-ID's of locatie verzamelen. De toegankelijkheidsdekking (WCAG 2.2 AA) geldt voor de eigen pagina's van Teacher Hive, niet voor door docenten gemaakte apps, die ongetest zijn. Er wordt geen opensourcelicentie vermeld, en uptime en gegevensbewaring zijn niet gegarandeerd.
+Privacy is de sterkere claim, maar zij verschuift de verantwoordelijkheid naar docenten. Teacher Hive maakt geen leerlingaccounts aan, vraagt leerlingen niet om persoonlijke gegevens en draait geen [[learning-analytics|analytics]]- of advertentiescripts in gepubliceerde apps. Omdat apps openbaar zijn via link, maken de voorwaarden docenten verantwoordelijk om ervoor te zorgen dat hun apps geen namen, e-mailadressen, leerling-ID's of locatie verzamelen. De toegankelijkheidsdekking (WCAG 2.2 AA) geldt voor de eigen pagina's van Teacher Hive, niet voor door docenten gemaakte apps, die ongetest zijn. Er wordt geen [[open-source|opensourcelicentie]] vermeld, en uptime en gegevensbewaring zijn niet gegarandeerd.

@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Unachoweza kufanya nacho
 
-Awamu nne hupanga ujuzi huo. Uchanganuzi wa kikoa hutoa vipengele na kutenganisha malengo ya kujifunza; ujenzi wa muundo hujenga uhusiano wa masharti ya awali na kuorodhesha hali zinazowezekana, pembezoni na njia za kujifunza; matumizi hushughulikia tathmini inayobadilika kwa BLIM au PoLIM, utengenezaji wa nyenzo binafsi na upangaji wa mihadhara kwa wakati; matengenezo husasisha muundo wakati mtaala unabadilika. Ujuzi wa uthibitishaji hukagua sifa za kihisabati na kielimu kabla muundo hautumike. Mradi unaweka mchakato huo katika Nadharia ya Nafasi za Maarifa, KST inayotegemea umahiri, Uchanganuzi Rasmi wa Dhana na Ubunifu Unaozingatia Ushahidi, pamoja na biblia ya marejeleo zaidi ya 60.
+Awamu nne hupanga ujuzi huo. Uchanganuzi wa kikoa hutoa vipengele na kutenganisha malengo ya kujifunza; ujenzi wa muundo hujenga uhusiano wa masharti ya awali na kuorodhesha hali zinazowezekana, pembezoni na njia za kujifunza; matumizi hushughulikia tathmini inayobadilika kwa BLIM au PoLIM, utengenezaji wa nyenzo binafsi na upangaji wa mihadhara kwa wakati; matengenezo husasisha muundo wakati [[curriculum-design|mtaala]] unabadilika. Ujuzi wa uthibitishaji hukagua sifa za kihisabati na kielimu kabla muundo hautumike. Mradi unaweka mchakato huo katika Nadharia ya Nafasi za Maarifa, KST inayotegemea umahiri, Uchanganuzi Rasmi wa Dhana na Ubunifu Unaozingatia Ushahidi, pamoja na biblia ya marejeleo zaidi ya 60.
 
 ## Ni kwa nani
 

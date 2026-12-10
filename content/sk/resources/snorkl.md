@@ -1,13 +1,13 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
-updated: "2026-11-29T16:10:31-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Nástroj do triedy, ktorý dáva študentom okamžitú spätnú väzbu AI k nahratým hovoreným a kresleným vysvetleniam ich myslenia a učiteľom analytiku týchto vysvetlení."
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]
@@ -26,7 +26,10 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 

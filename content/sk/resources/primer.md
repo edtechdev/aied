@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Open-source autorský systém z Generative AI Labs na Wharton School, ktorý mení štruktúrovaný rozhovor s vzdelávateľom na spustiteľnú adaptívnu vzdelávaciu simuláciu s vlastným mentorom a agentmi na precvičovanie a spätnú väzbu."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
@@ -35,7 +37,7 @@ Primer je [[open-source|open-source systém]] na vytváranie vzdelávacej [[simu
 
 ## Čo s tým môžete robiť
 
-Rozhovor prebieha po jednej otázke: lekcia, úroveň a predchádzajúce znalosti študentov, bežné mylné predstavy, prístup vyučujúceho a spôsob hodnotenia úspechu. Vzdelávatelia môžu hovoriť alebo písať a môžu nahrať sylaby, plány lekcií alebo hodnotiace [[rubrics|rubriky]]. Výsledkom je dizajnový dokument pokrývajúci ciele, priebeh scenára, postavy, stávky a logiku adaptácie, ktorý vzdelávateľ upravuje a schvaľuje tak, ako by schvaľoval plán lekcie. Potom ho zostaví päť agentov: Intake, Design, Casting Director, Image Generation a Experience Builder, ktorý výsledok poskladá pre jedného študenta alebo celú triedu.
+Rozhovor prebieha po jednej otázke: lekcia, úroveň a [[prior-knowledge|predchádzajúce znalosti]] študentov, bežné [[misconceptions|mylné predstavy]], prístup vyučujúceho a spôsob hodnotenia úspechu. Vzdelávatelia môžu hovoriť alebo písať a môžu nahrať sylaby, plány lekcií alebo hodnotiace [[rubrics|rubriky]]. Výsledkom je dizajnový dokument pokrývajúci ciele, priebeh scenára, postavy, stávky a logiku adaptácie, ktorý vzdelávateľ upravuje a schvaľuje tak, ako by schvaľoval plán lekcie. Potom ho zostaví päť agentov: Intake, Design, Casting Director, Image Generation a Experience Builder, ktorý výsledok poskladá pre jedného študenta alebo celú triedu.
 
 Počas behu čelia študentovi traja agenti. Mentor aktivuje predchádzajúce znalosti a odhaľuje mylné predstavy. Agent na precvičovanie hrá partnera v hraní rolí alebo žiaka pri teachbacku, kde študent vysvetlí koncept a pri otázkach vysvetlenie prepracuje. Agent spätnej väzby pracuje s prepisom, rozoberá konkrétne momenty a to, ako sa učenie prenáša mimo scenára. Každý agent má postavu vo svete a inštrukčnú vrstvu, ktorá sleduje ciele a zhromažďuje dôkazy, a vzdelávateľ dostáva individuálne aj súhrnné správy.
 

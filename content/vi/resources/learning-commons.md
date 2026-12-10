@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Hạ tầng AI mở cho sản phẩm giáo dục: một knowledge graph về chuẩn và chương trình giảng dạy, các evaluator để chấm điểm đầu ra LLM, kỹ năng tác tử độc lập với mô hình cho quy trình giáo viên, và Curriculum Sync để nạp chương trình vào hệ thống quản lý học tập."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Chấm điểm đầu ra được tạo trước khi sinh viên nhìn thấy.** **Evaluators** đo các thuộc tính của [[llm|đầu ra LLM]] — độ phức tạp văn bản, [[feedback]], mức căn chỉnh với chuẩn và kỹ năng bền vững — và được phát hành dưới dạng SDK Python và TypeScript trên npm và PyPI. Trên thực tế chúng hoạt động như một kiểm tra hồi quy khi prompt hoặc mô hình thay đổi, như một phép so sánh giữa các mô hình ứng viên, hoặc như một bộ lọc trên các mục và giải thích được tạo.
 
-**Đóng gói một quy trình giáo viên.** **Agent Skills** đóng gói hướng dẫn, tài liệu tham chiếu và rào chắn ở định dạng mở, độc lập mô hình: kiểm tra hiểu bài, phân hóa bài theo bậc, giáo án theo chuẩn và chuẩn bị bài. Chúng có thể được thả vào một khung tác tử hoặc đọc như những mẫu đã hoàn thiện về lượng cấu trúc mà một quy trình lớp học đáng tin cậy cần.
+**Đóng gói một quy trình giáo viên.** **Agent Skills** đóng gói hướng dẫn, tài liệu tham chiếu và [[guardrails|rào chắn]] ở định dạng mở, độc lập mô hình: kiểm tra hiểu bài, phân hóa bài theo bậc, giáo án theo chuẩn và chuẩn bị bài. Chúng có thể được thả vào một khung tác tử hoặc đọc như những mẫu đã hoàn thiện về lượng cấu trúc mà một quy trình lớp học đáng tin cậy cần.
 
 **Đưa chương trình vào hệ thống quản lý học tập.** Curriculum Sync là bước nền tảng biến một bản đồ chuẩn thành thứ mà một học phần thực sự dùng được trong LMS.
 

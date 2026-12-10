@@ -1,7 +1,7 @@
 ---
 title: "Ses Öncelikli Yazılı Değerlendirme"
 created: "2026-11-12T13:40:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "İki aşamalı bir değerlendirme modeli ve uygulama kılavuzu: öğrencinin daha önce görmediği bir istem üzerindeki akıl yürütmesinin gözetim altında, not verilmeden kaydedilmesi; ardından evde YZ araçları sınırsızken tamamlanan notlandırılmış yazılı teslim; iki aşama kanıtsal bir yargıyla birbirine bağlanıyor ve bu bağın belirsiz kaldığı durumlar için koşullu bir sözlü sınav öngörülüyor."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Arkasındaki makale OSF'de bir ön baskıdır ve aynı sayfadan bağlantılıdı
 
 ## Kimler için
 
-Uzun yazmanın hâlâ saymasını isteyen ama nihai bir denemeye akıl yürütme kanıtı olarak artık güvenmeyen yükseköğretim program ve modül yöneticileri: hukuk, sağlık bilimleri, beşeri bilimler ve görevin tek bir doğru yanıt değil ıraksak olduğu her disiplin. [[ai-detection|Algılamaya]] alternatif arayan değerlendirme tasarımcıları savunmayı açıkça bulacak. Öğrenme çıktısı yazılı İngilizcede ustalık, retorik performans ya da tür denetimi olduğunda uygun değildir, çünkü bunların doğrudan ve güvenli biçimde değerlendirilmesi gerekir.
+Uzun yazmanın hâlâ saymasını isteyen ama nihai bir denemeye akıl yürütme kanıtı olarak artık güvenmeyen [[higher-ed|yükseköğretim]] program ve modül yöneticileri: hukuk, sağlık bilimleri, beşeri bilimler ve görevin tek bir doğru yanıt değil ıraksak olduğu her disiplin. [[ai-detection|Algılamaya]] alternatif arayan değerlendirme tasarımcıları savunmayı açıkça bulacak. Öğrenme çıktısı yazılı İngilizcede ustalık, retorik performans ya da tür denetimi olduğunda uygun değildir, çünkü bunların doğrudan ve güvenli biçimde değerlendirilmesi gerekir.
 
 ## Notlar ve uyarılar
 

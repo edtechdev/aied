@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Bukas na imprastrukturang AI para sa mga produktong pang-edukasyon: isang knowledge graph ng mga pamantayan at kurikulum, mga evaluator para sa pagmamarka ng output ng LLM, mga model-agnostic na agent skill para sa mga workflow ng guro, at Curriculum Sync para sa paglo-load ng kurikulum sa isang learning management system."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ Naglalathala ang **Learning Commons** ng tatlong bukas na kasangkapan para sa pa
 
 **Markahan ang nalikhang output bago ito makita ng mga mag-aaral.** Sinusukat ng **Evaluator** ang mga katangian ng [[llm|output ng LLM]] — kompleksidad ng teksto, [[feedback|feedback]], pagtutugma sa pamantayan at mga matibay na kasanayan — at ipinapamahagi bilang Python at TypeScript SDK sa npm at PyPI. Sa praktika, gumagana ang mga ito bilang regression check kapag nagbago ang isang prompt o modelo, bilang paghahambing sa mga kandidatong modelo, o bilang filter sa mga nalikhang item at paliwanag.
 
-**I-package ang isang workflow ng guro.** Pinagsasama-sama ng **Agent Skill** ang mga instruksyon, reperensya at guardrail sa isang bukas at model-agnostic na format: isang check for understanding, tiered lesson differentiation, isang planong aralin na nakaayon sa pamantayan, at paghahanda ng aralin. Maaari silang ilagay sa isang agent framework o basahin bilang mga halimbawang template kung gaano karaming estruktura ang kailangan ng isang maaasahang workflow sa silid-aralan.
+**I-package ang isang workflow ng guro.** Pinagsasama-sama ng **Agent Skill** ang mga instruksyon, reperensya at [[guardrails|guardrail]] sa isang bukas at model-agnostic na format: isang check for understanding, tiered lesson differentiation, isang planong aralin na nakaayon sa pamantayan, at paghahanda ng aralin. Maaari silang ilagay sa isang agent framework o basahin bilang mga halimbawang template kung gaano karaming estruktura ang kailangan ng isang maaasahang workflow sa silid-aralan.
 
 **Ilipat ang isang kurikulum sa isang learning management system.** Ang Curriculum Sync ang hakbang ng plataporma na gumagawa sa isang mapa ng pamantayan tungong isang bagay na aktuwal na magagamit ng isang kurso sa LMS.
 

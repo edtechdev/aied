@@ -4,6 +4,7 @@ created: "2026-10-13T20:20:00-04:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
 connected_podcasts: [friction-is-your-friend]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 У вашей команды есть работающий прототип тьютора и демонстрация для округа через три недели. Или школа-партнёр попросила поставить чат-интерфейс поверх своего курса-хрестоматии, и кто-то говорит, что это работа на две недели. Или рецензент по закупкам вернул раздел о безопасности с одной строкой: что именно вы тестировали?

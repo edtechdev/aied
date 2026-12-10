@@ -1,13 +1,13 @@
 ---
 title: "Vibe-Coding Center"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang field guide para sa edukador sa pagbuo ng isang static na pang-edukasyong website sa tulong ng isang AI coding assistant: apat na Markdown instruction file para sa disenyo, seguridad, privacy ng mag-aaral at pagkukumpuni, kasama ang isang aklatan ng mga kasanayang handa para sa agent at isang mada-download na bundle."
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -27,11 +27,13 @@ connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, d
 translation_of: "resources/vibe-coding-center"
 source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
-Ang **The Vibe-Coding Center** ang libreng field guide ni Miguel Guhlin para sa isang guro na gustong gumawa, sa pamamagitan ng [[vibe-coding|vibe coding]], ng isang maliit na static na pang-edukasyong site sa tulong ng isang AI coding assistant — isang exit ticket, isang quiz, isang portfolio ng klase — nang hindi naipapadala kasama nito ang nakalantad na API key o datos ng mag-aaral.
+Ang **The Vibe-Coding Center** ang libreng field guide ni Miguel Guhlin para sa isang [[teacher-role|guro]] na gustong gumawa, sa pamamagitan ng [[vibe-coding|vibe coding]], ng isang maliit na static na pang-edukasyong site sa tulong ng isang AI coding assistant — isang exit ticket, isang quiz, isang portfolio ng klase — nang hindi naipapadala kasama nito ang nakalantad na API key o datos ng mag-aaral.
 
 ## Ano ang magagawa mo rito
 
@@ -43,7 +45,7 @@ Ipinapakita ng kasamang pahina ng [EduSynth Hub examples](https://mguhlin.github
 
 ## Para kanino ito
 
-Para sa mga guro at [[learning-design|tagadisenyo ng pagkatuto]] sa K-12 at mas mataas na edukasyon na kayang ilarawan ang kasangkapan na gusto nila at handang suriin ang ginawa ng assistant. Angkop din ito sa isang departamentong gusto ng isang pinagsasaluhang checklist bago maglathala ang sinuman ng kasangkapan para sa mag-aaral, at sa mga instruktor na nagtuturo ng [[ai-literacy|AI literacy]] sa pamamagitan ng pagbuo, hindi ng kritisismo.
+Para sa mga guro at [[learning-design|tagadisenyo ng pagkatuto]] sa [[k-12|K-12]] at [[higher-ed|mas mataas na edukasyon]] na kayang ilarawan ang kasangkapan na gusto nila at handang suriin ang ginawa ng assistant. Angkop din ito sa isang departamentong gusto ng isang pinagsasaluhang checklist bago maglathala ang sinuman ng kasangkapan para sa mag-aaral, at sa mga instruktor na nagtuturo ng [[ai-literacy|AI literacy]] sa pamamagitan ng pagbuo, hindi ng kritisismo.
 
 ## Mga Tala at Paalala
 

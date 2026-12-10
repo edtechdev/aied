@@ -1,9 +1,10 @@
 ---
 title: "هل يساعد استخدام الذكاء الاصطناعي طلابي على التعلّم فعلًا؟"
 created: "2026-10-12T18:28:00-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+audience: [instructors]
 weight: 90
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [active-learning]
@@ -27,7 +28,9 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 

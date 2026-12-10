@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Et modell-leaderboard for utdanningsbenchmarks rettet mot lav- og mellominntektsland, som dekker pedagogikk, grunnleggende lese- og skriveferdigheter, SEND, visuell matematikk og flerspråklig ytelse, med kolonner for pris og åpne vekter."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
-Fab AI evaluerer modeller på utdanningsoppgaver som betyr noe der budsjetter, båndbredde og språkdekning er begrenset i [[global-south|lav- og mellominntektslandene]] benchmarken er bygget for, og publiserer resultatene som et sorterbart leaderboard i stedet for en artikkel. Kjernetabellen scorer en pedagogikkbenchmark sammen med SEND, visuell matematikk og visuell resonnering, med egne faner for flerspråklig pedagogikk, grunnleggende lese- og skriveferdigheter og vurdering av høytlesing.
+Fab AI evaluerer modeller på utdanningsoppgaver som betyr noe der budsjetter, båndbredde og språkdekning er begrenset i [[global-south|lav- og mellominntektslandene]] benchmarken er bygget for, og publiserer resultatene som et sorterbart leaderboard i stedet for en artikkel. Kjernetabellen scorer en [[pedagogy|pedagogikkbenchmark]] sammen med SEND, visuell matematikk og visuell resonnering, med egne faner for flerspråklig pedagogikk, grunnleggende lese- og skriveferdigheter og vurdering av høytlesing.
 
 ## Hva du kan gjøre med den
 
-Sammenlign rundt 300 modeller på pedagogikkpoeng som for tiden løper fra de lave nittiårene ned til 21%, og sorter deretter etter det et utdanningsdepartement faktisk må veie: pris per million tokens, antall parametere, åpne vekter og utgivelsesdato. Spredningen i bunnen er den nyttige delen. Åpne modeller under 2B ligger mellom 21% og 43% på pedagogikkbenchmarken, mens frontiermodeller ligger i de lave nittiårene, noe som gjør «kan vi kjøre dette offline på billig maskinvare» til en kvantifisert avveining i stedet for en gjetning.
+Sammenlign rundt 300 modeller på pedagogikkpoeng som for tiden løper fra de lave nittiårene ned til 21%, og sorter deretter etter det et utdanningsdepartement faktisk må veie: pris per million tokens, antall parametere, [[open-source|åpne vekter]] og utgivelsesdato. Spredningen i bunnen er den nyttige delen. Åpne modeller under 2B ligger mellom 21% og 43% på pedagogikkbenchmarken, mens frontiermodeller ligger i de lave nittiårene, noe som gjør «kan vi kjøre dette offline på billig maskinvare» til en kvantifisert avveining i stedet for en gjetning.
 
-Fanen for [[multilingual-learning|flerspråklig]] pedagogikk er grunnen til å bokmerke siden. De fleste utdanningsbenchmarks er kun på engelsk, og spørsmålet om en modells pedagogikk overlever oversettelse, er akkurat det spørsmålet et departement i et flerspråklig system trenger svar på. Dataene kan lastes ned som CSV, slik at sammenligningene kan kjøres på nytt lokalt.
+Fanen for [[multilingual-learning|flerspråklig]] pedagogikk er grunnen til å bokmerke siden. De fleste [[benchmark|utdanningsbenchmarks]] er kun på engelsk, og spørsmålet om en modells pedagogikk overlever oversettelse, er akkurat det spørsmålet et departement i et flerspråklig system trenger svar på. Dataene kan lastes ned som CSV, slik at sammenligningene kan kjøres på nytt lokalt.
 
 ## Hvem den er for
 

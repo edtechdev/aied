@@ -1,7 +1,7 @@
 ---
 title: "AI-vägledning efter ålder"
 created: "2026-11-12T13:54:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En interaktiv guide från Harvards Compass Collaborative som parar nio åldersband från 0–2 till 26–40 med tio utvecklingsdomäner och vid varje skärningspunkt frågar vad som utvecklas, vilken AI-forskning som finns och hur AI kan hjälpa eller hindra – uttryckligen som hypoteser snarare än forskningsresultat."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Det mesta av AI-vägledning för utbildning är skriven för en ålder eller en 
 
 ## Vad du kan göra med den
 
-Välj en roll – vårdnadshavare, lärare från förskola till gymnasium eller i högre utbildning, skolledare, yrkesutbildare, student, forskare eller beslutsfattare – sedan en utvecklingsdomän och ett åldersband, och guiden returnerar en post. Domänerna löper från kognitiva grunder, kunskap och förståelse samt resonemang och metakognition via språk och litteracitet, räknefärdighet, kreativitet, agens och motivation, känslor, social förståelse och interaktion, till relationer. Banden löper från 0–2 till 26–40.
+Välj en roll – vårdnadshavare, lärare från [[k-12|förskola till gymnasium]] eller i högre utbildning, [[administrator|skolledare]], yrkesutbildare, student, forskare eller beslutsfattare – sedan en utvecklingsdomän och ett åldersband, och guiden returnerar en post. Domänerna löper från kognitiva grunder, kunskap och förståelse samt resonemang och [[metacognition|metakognition]] via språk och litteracitet, räknefärdighet, [[creativity|kreativitet]], agens och motivation, känslor, social förståelse och interaktion, till relationer. Banden löper från 0–2 till 26–40.
 
-Varje post har samma form: en kort sammanfattning, en numrerad uppsättning rekommendationer, de utvecklingsprocesser och milstolpar som forskningen redan fastställer för den åldern, sedan de två spekulativa avsnitten – hur AI kan hindra och hur AI kan hjälpa – följt av vidare läsning. Ett genomarbetat exempel vid 15–17 för resonemang och metakognition rekommenderar att man ber tonåringen om ett första försök och en angiven säkerhetsnivå innan AI tillåts, och sedan låter dem använda AI-återkoppling på sitt eget utkast för att hitta saknade belägg eller svaga skäl. Posterna kan laddas ned som PDF.
+Varje post har samma form: en kort sammanfattning, en numrerad uppsättning rekommendationer, de utvecklingsprocesser och milstolpar som forskningen redan fastställer för den åldern, sedan de två spekulativa avsnitten – hur AI kan hindra och hur AI kan hjälpa – följt av vidare läsning. Ett genomarbetat exempel vid 15–17 för resonemang och metakognition rekommenderar att man ber tonåringen om ett första försök och en angiven säkerhetsnivå innan AI tillåts, och sedan låter dem använda [[ai-feedback-quality|AI-återkoppling]] på sitt eget utkast för att hitta saknade belägg eller svaga skäl. Posterna kan laddas ned som PDF.
 
 ## Vem den är för
 
@@ -48,7 +48,7 @@ Varje post har samma form: en kort sammanfattning, en numrerad uppsättning reko
 
 ## Anteckningar och förbehåll
 
-Vägledningen är ärlig om sin egen status. Författarna kallar posterna hypoteser byggda genom abduktivt resonemang från etablerad utvecklingsvetenskap plus tidig, ofta liten, AI-forskning – inte avgörande vägledning, eftersom systematisk evidens om hur AI formar ett växande sinne kan ta ett decennium. Verktyget modellerar noggrant övervägande snarare än rapporterar effekter.
+Vägledningen är ärlig om sin egen status. Författarna kallar posterna hypoteser byggda genom abduktivt resonemang från etablerad [[developmental-psychology|utvecklingsvetenskap]] plus tidig, ofta liten, AI-forskning – inte avgörande vägledning, eftersom systematisk evidens om hur AI formar ett växande sinne kan ta ett decennium. Verktyget modellerar noggrant övervägande snarare än rapporterar effekter.
 
 Två ytterligare gränser spelar roll för undervisning. Rekommendationerna är designpromptar, inte testade interventioner; inget på webbplatsen rapporterar ett utfall. Och åldersbandsstrukturen lägger ett grovt raster på en utveckling som varierar inom banden, mellan kulturer och mellan sammanhang, vilket guiden själv erkänner.
 

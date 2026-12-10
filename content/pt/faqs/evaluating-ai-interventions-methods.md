@@ -1,9 +1,10 @@
 ---
 title: "Que medidas e métodos de pesquisa um instrutor pode usar para avaliar intervenções relacionadas à IA?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

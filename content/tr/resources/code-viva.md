@@ -6,7 +6,7 @@ summary: "Bir programlama dersinde her öğrenci için sözlü kod savunmasını
 url: https://code-viva.pisan.me/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]
@@ -14,7 +14,7 @@ assessment: [oral-assessment, process-oriented-assessment]
 discipline: [cs education]
 audience: [instructors]
 level: [higher ed]
-updated: "2026-10-31T11:14:02-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/code-viva
 source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
@@ -25,7 +25,9 @@ ai_assist:
     date: "2026-10-31"
     agent: hermes-agent
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 

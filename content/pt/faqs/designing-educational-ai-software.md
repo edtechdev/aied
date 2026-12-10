@@ -1,10 +1,11 @@
 ---
 title: "Quais são as melhores práticas e dicas para desenhar software de IA educacional eficaz?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
 connected_podcasts: [friction-is-your-friend]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

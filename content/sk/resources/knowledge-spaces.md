@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Čo s ním môžete robiť
 
-Štyri fázy organizujú zručnosti. Analýza domény extrahuje prvky a rozkladá vzdelávacie ciele; konštrukcia štruktúry buduje prerekvizitný vzťah a vymenúva možné stavy, okraje a učebné cesty; aplikácia pokrýva adaptívne hodnotenie s BLIM alebo PoLIM, personalizované generovanie materiálov a plánovanie prednášok práve včas; údržba aktualizuje štruktúru, keď sa kurikulum zmení. Validačná zručnosť kontroluje matematické a pedagogické vlastnosti predtým, než sa štruktúra použije. Projekt zakladá pipeline na teórii vedomostných priestorov, kompetenčne založenej KST, formálnej konceptovej analýze a dizajne orientovanom na dôkazy, s bibliografiou viac ako 60 referencií.
+Štyri fázy organizujú zručnosti. Analýza domény extrahuje prvky a rozkladá vzdelávacie ciele; konštrukcia štruktúry buduje prerekvizitný vzťah a vymenúva možné stavy, okraje a učebné cesty; aplikácia pokrýva adaptívne hodnotenie s BLIM alebo PoLIM, personalizované generovanie materiálov a plánovanie prednášok práve včas; údržba aktualizuje štruktúru, keď sa [[curriculum-design|kurikulum]] zmení. Validačná zručnosť kontroluje matematické a pedagogické vlastnosti predtým, než sa štruktúra použije. Projekt zakladá pipeline na teórii vedomostných priestorov, kompetenčne založenej KST, formálnej konceptovej analýze a dizajne orientovanom na dôkazy, s bibliografiou viac ako 60 referencií.
 
 ## Pre koho je určený
 

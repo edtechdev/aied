@@ -3,13 +3,14 @@ title: "Стоит ли использовать детекторы ИИ?"
 created: "2026-10-13T13:45:45-04:00"
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 connected_podcasts: [design-dont-detect]
+audience: [instructors, administrators, assessment professionals]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 institutions: [educational-policy-ai, governance]
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 translation_of: faqs/should-we-use-ai-detectors
 source_updated: "2026-11-20T07:49:27-05:00"
@@ -32,7 +33,9 @@ ai_assist:
     role: translation
     date: "2026-11-03"
     agent: hermes-agent
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 Оценка детектора возвращается с пометкой по работе, которую вы уже прочитали дважды, или коллега хочет включить инструмент до следующего срока сдачи эссе, или комиссия по добросовестности просит вас защитить вывод, который держится на проценте. Кто-то в аудитории скажет, что оценка — лишь одна из частей доказательства. То, что вы решаете, уже, чем спор, который за этим следует: может ли это число вообще что-то весить в процедуре о нарушении и что вы поставите на его место, если нет.

@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Spaces"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang libre at MIT-licensed na suite ng sampung Claude Code Agent Skills na gumagawa sa mga materyal ng kurso tungong knowledge graph ayon sa Knowledge Space Theory, mga adaptibong pagtatasa at mga planong personalisadong pagtuturo."
 url: https://github.com/vanderbilt-data-science/knowledge-spaces
@@ -35,7 +35,7 @@ Ang **Knowledge Spaces** ay isang suite ng sampung Claude Code Agent Skills mula
 
 ## Ano ang magagawa mo rito
 
-Apat na yugto ang nag-aayos sa mga skill. Sinusuri ng domain analysis ang mga item at hinihiwa-hiwalay ang mga layunin ng pagkatuto; itinatayo ng structure construction ang relasyong prerekwisito at inililista ang mga feasible state, fringe at learning path; sinasaklaw ng application ang adaptibong pagtatasa gamit ang BLIM o PoLIM, ang paglikha ng personalisadong materyal at ang just-in-time na pagpaplano ng lektura; ina-update ng maintenance ang estruktura kapag nagbago ang kurikulum. Sinusuri ng isang validation skill ang matematikal at pang-edukasyong katangian bago gamitin ang estruktura. Iniaangkla ng proyekto ang pipeline sa Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis at Evidence-Centered Design, na may bibliograpiyang mahigit 60 reperensya.
+Apat na yugto ang nag-aayos sa mga skill. Sinusuri ng domain analysis ang mga item at hinihiwa-hiwalay ang mga layunin ng pagkatuto; itinatayo ng structure construction ang relasyong prerekwisito at inililista ang mga feasible state, fringe at learning path; sinasaklaw ng application ang adaptibong pagtatasa gamit ang BLIM o PoLIM, ang paglikha ng personalisadong materyal at ang just-in-time na pagpaplano ng lektura; ina-update ng maintenance ang estruktura kapag nagbago ang [[curriculum-design|kurikulum]]. Sinusuri ng isang validation skill ang matematikal at pang-edukasyong katangian bago gamitin ang estruktura. Iniaangkla ng proyekto ang pipeline sa Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis at Evidence-Centered Design, na may bibliograpiyang mahigit 60 reperensya.
 
 ## Para kanino ito
 

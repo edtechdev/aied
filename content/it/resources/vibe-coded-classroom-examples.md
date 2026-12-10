@@ -6,7 +6,7 @@ summary: "La galleria di José Antonio Bowen con poco più di trenta simulazioni
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-**Esempi vibe-coded per la classe** è la galleria di José Antonio Bowen con poco più di trenta simulazioni, giochi e visualizzazioni che insegnanti hanno costruito sollecitando un modello di IA, raggruppate per disciplina, ognuna delle quali apre lo strumento funzionante anziché uno screenshot. Si trova sul sito Teaching with AI che accompagna il libro di Bowen e C. Edward Watson, ed è la risposta più concreta che questo corpus abbia trovato alla domanda su che cosa produce il [[vibe-coding|vibe coding]] in un'aula.
+**Esempi vibe-coded per la classe** è la galleria di José Antonio Bowen con poco più di trenta [[simulation|simulazioni]], giochi e [[visualization|visualizzazioni]] che insegnanti hanno costruito [[prompt-engineering|sollecitando]] un modello di IA, raggruppate per disciplina, ognuna delle quali apre lo strumento funzionante anziché uno screenshot. Si trova sul sito Teaching with AI che accompagna il libro di Bowen e C. Edward Watson, ed è la risposta più concreta che questo corpus abbia trovato alla domanda su che cosa produce il [[vibe-coding|vibe coding]] in un'aula.
 
 ## Che cosa puoi farci
 
-Sfoglia sei raggruppamenti: scienze e ingegneria, salute e medicina, scienze sociali e del comportamento, impresa, economia e diritto, arti e scienze umane, e IA e alfabetizzazione informativa. Ogni voce indica il suo autore e il modello che l'ha costruita, e l'ampiezza è il punto: da un esercizio sulla chiralità dell'ibuprofene e una simulazione del trasporto elettronico mitocondriale a un turno infermieristico in cui il paziente peggiora, a una riunione della Federal Reserve del 1979 e a una stanza di Ames la cui geometria è calcolata in tempo reale.
+Sfoglia sei raggruppamenti: scienze e ingegneria, salute e medicina, scienze sociali e del comportamento, impresa, economia e diritto, arti e scienze umane, e IA e [[information-and-media-literacy|alfabetizzazione informativa]]. Ogni voce indica il suo autore e il modello che l'ha costruita, e l'ampiezza è il punto: da un esercizio sulla chiralità dell'ibuprofene e una simulazione del trasporto elettronico mitocondriale a un turno infermieristico in cui il paziente peggiora, a una riunione della Federal Reserve del 1979 e a una stanza di Ames la cui geometria è calcolata in tempo reale.
 
 La seconda metà è una procedura di costruzione. Il primo prompt di Bowen chiede cinque idee, ciascuna con il suo obiettivo di apprendimento, l'azione che uno studente ripete e come lo strumento saprà se lo studente ha risposto bene; il secondo prompt costruisce quella scelta, richiedendo una tabella obiettivo-schermata, un elenco di fonti verificate, una missione con livelli valutati, un feedback che spiega ogni risposta sbagliata, un pulsante «mostrami», etichette per ciò che è reale e ciò che è semplificato, e un unico file HTML che può essere pubblicato su GitHub Pages. Segue una lista di controllo prima della condivisione: giocalo, rispondi di proposito in modo sbagliato, controlla ogni numero, provalo su un telefono e su un proiettore. La sezione di ricerca documenta poi progetti di basi di dati agentiche più ampi.
 

@@ -1,14 +1,14 @@
 ---
 title: "Luddy AI Teaching Gallery"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ang indeks ni Akesha Horton ng mga kasangkapang AI sa pagtuturo na ginawa para sa mga guro at mag-aaral ng Luddy School ng Indiana University: isang consultant sa course audit, isang nakaestrukturang gawain sa tugon ng AI, labing-isang Canvas plugin, isang anim-na-buwang programa para sa guro, at mga gabay para sa guro, bawat isa ay may live na pahina at karamihan ay may source code."
 url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -29,7 +29,9 @@ ai_assist:
 translation_of: "resources/luddy-ai-teaching-gallery"
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
@@ -37,7 +39,7 @@ Ang **Luddy AI Teaching Gallery** ay ang piniling indeks ni Akesha Horton ng mga
 
 ## Ano ang magagawa mo rito
 
-Ang pinakamalakas na item para sa disenyo ng kurso ay ang **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), isang AI consultant na nagsusuri ng isang kurso sa loob ng humigit-kumulang 45 minuto. Inihihiwalay nito ang bawat markadong elemento sa *Bedrock*, gawaing dapat pagmay-arian ng mga mag-aaral nang walang tulong, at *Signature*, gawaing kasama ang AI bilang kolaborador, at pagkatapos ay minamarkahan ang bawat isa para sa panganib ng AI-substitution. Sinusubok nito ang malalaking proyekto laban sa isang tamad na AI at sa isang matalinong mag-aaral, at nagtatapos sa isang Strategic Audit Report na may nakahandang wikang AI-status na maaaring i-paste para sa bawat takdang-aralin. Nakasaad sa pahina na may taong pumipirma sa bawat marka, na walang AI detector na ginagamit, at na gumagana ito sa loob ng mga tuntunin sa datos ng IU.
+Ang pinakamalakas na item para sa [[learning-design|disenyo ng kurso]] ay ang **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), isang AI consultant na nagsusuri ng isang kurso sa loob ng humigit-kumulang 45 minuto. Inihihiwalay nito ang bawat markadong elemento sa *Bedrock*, gawaing dapat pagmay-arian ng mga mag-aaral nang walang tulong, at *Signature*, gawaing kasama ang AI bilang kolaborador, at pagkatapos ay minamarkahan ang bawat isa para sa panganib ng AI-substitution. Sinusubok nito ang malalaking proyekto laban sa isang tamad na AI at sa isang matalinong mag-aaral, at nagtatapos sa isang Strategic Audit Report na may nakahandang wikang AI-status na maaaring i-paste para sa bawat takdang-aralin. Nakasaad sa pahina na may taong pumipirma sa bawat marka, na walang AI detector na ginagamit, at na gumagana ito sa loob ng mga tuntunin sa datos ng IU.
 
 Ang **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) ang katapat nito para sa mag-aaral: isang nakaestrukturang pagsusuri ng isang tugon ng AI kung saan inilalahad muna ng mag-aaral ang sariling sagot, bumubuo ng sinadyang [[prompt-engineering|prompt]], nilalagyan ng label kung ano ang tama at mali sa output, minamarkahan ito, at binabago. Nag-e-export ito ng "AI Use Note" na nagtatala kung ano ang tinanggap at tinanggihan ng mag-aaral, na gumagawa rito na talaan ng [[process-oriented-assessment|proseso]] kaysa sa isang marka, at isang kongkretong daan tungo sa [[ai-literacy|AI literacy]].
 

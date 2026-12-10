@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:46:59-05:00"
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otvoreni temeljni modeli za K-12 obrazovanje s 4B, 9B i 27B parametara, objavljeni zajedno sa smjesom instrukcija, podatkovnim procesom, konfiguracijom finog podešavanja i skupom alata za evaluaciju."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
@@ -45,4 +48,4 @@ Nastavnici i istraživači koji žele ponovljivu K-12 osnovu koju mogu pregledat
 
 ## Napomene i upozorenja
 
-Kod je pod licencijom Apache-2.0; težine i svaki skup podataka i mjerilo treće strane zadržavaju vlastite licence, pa komercijalna primjena traži vlastiti pregled. Manje FP8 preuzimanje ne jamči manju memoriju za posluživanje — Transformers može pri učitavanju dekomprimirati blokovno FP8 težine, zato repozitorij za taj format upućuje na vLLM, a vizijski toranj ostaje nekvantiziran. Autori navode da rezultati na [[benchmark|mjerilima]] ne dokazuju dobitke u učenju u učionici i da rezultati trebaju pregled nastavnika prije uporabe sa stvarnim posljedicama. Njihovi su vlastiti rezultati neujednačeni: vlasnički model i dalje vodi po stopi pobjeda u zadacima postupne potpore, a dijagnostika stanja znanja doseže najviše oko 54%.
+Kod je pod licencijom Apache-2.0; težine i svaki skup podataka i mjerilo treće strane zadržavaju vlastite licence, pa komercijalna primjena traži vlastiti pregled. Manje FP8 preuzimanje ne jamči manju memoriju za posluživanje — Transformers može pri učitavanju dekomprimirati blokovno FP8 težine, zato repozitorij za taj format upućuje na vLLM, a vizijski toranj ostaje nekvantiziran. Autori navode da rezultati na [[benchmark|mjerilima]] ne dokazuju [[learning-gains|dobitke u učenju]] u učionici i da rezultati trebaju pregled nastavnika prije uporabe sa stvarnim posljedicama. Njihovi su vlastiti rezultati neujednačeni: vlasnički model i dalje vodi po stopi pobjeda u zadacima postupne potpore, a dijagnostika stanja znanja doseže najviše oko 54%.

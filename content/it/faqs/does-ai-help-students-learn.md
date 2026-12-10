@@ -2,13 +2,14 @@
 title: "L'uso dell'AI aiuta davvero i miei studenti a imparare?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+audience: [instructors]
 weight: 90
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
 source_updated: "2026-12-01T04:44:19-05:00"
@@ -31,7 +32,9 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

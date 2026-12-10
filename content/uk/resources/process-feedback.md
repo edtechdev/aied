@@ -5,7 +5,7 @@ type: resource
 summary: "Безкоштовна альтернатива виявленню ШІ, побудована на процесі: записує, як саме створювався текст, і перетворює це на звіт для розмови про навчання, а не на вирок."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -29,7 +29,9 @@ translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 

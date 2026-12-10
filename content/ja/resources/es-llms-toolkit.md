@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
@@ -31,7 +31,7 @@ ai_assist:
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-**ES-LLMs Research Toolkit** は、[[intelligent-tutoring|知的個別指導]] アーキテクチャの公式な再現用リポジトリで、[[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir（2026）]] で述べられている設計は、教育的な意思決定を返答の文言から切り離します。コードは MIT ライセンスで、配備できるチューターとしてではなく研究用ツールキットとして構成されています。ルールベースのオーケストレーターと専門エージェント、24 シナリオの教育的安全性ベンチマーク、4 種類の合成学生アーキタイプを用いたモンテカルロ・シミュレーター、7 次元のルーブリックを備えた複数 LLM の判定器、そして論文で用いた人手評価の資料が含まれます。
+**ES-LLMs Research Toolkit** は、[[intelligent-tutoring|知的個別指導]] アーキテクチャの公式な再現用リポジトリで、[[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir（2026）]] で述べられている設計は、[[pedagogy|教育的な意思決定]]を返答の文言から切り離します。コードは MIT ライセンスで、配備できるチューターとしてではなく研究用ツールキットとして構成されています。ルールベースのオーケストレーターと専門エージェント、24 シナリオの[[pedagogical-safety|教育的安全性]]ベンチマーク、4 種類の合成学生アーキタイプを用いたモンテカルロ・[[simulation|シミュレーター]]、7 次元のルーブリックを備えた複数 LLM の判定器、そして論文で用いた人手評価の資料が含まれます。
 
 ## できること
 
@@ -39,7 +39,7 @@ ai_assist:
 
 ## 対象となる人
 
-論文の比較を再現したり反論したりしたい研究者と、制約の多い [[llm|LLM]] チューターを作る開発者で、決定論的なオーケストレーターと単一の描画ステップからなる実例を求める人です。インストラクショナルデザイナーはルールとルーブリックを読むことで、監査可能な [[agentic-ai|マルチエージェント]] の個別指導方針がどのようなものかを知ることができますが、このリポジトリはコースですぐに使えるアプリケーションではありません。
+論文の比較を再現したり反論したりしたい研究者と、制約の多い [[llm|LLM]] チューターを作る開発者で、決定論的なオーケストレーターと単一の描画ステップからなる実例を求める人です。インストラクショナルデザイナーはルールと[[rubrics|ルーブリック]]を読むことで、監査可能な [[agentic-ai|マルチエージェント]] の個別指導方針がどのようなものかを知ることができますが、このリポジトリはコースですぐに使えるアプリケーションではありません。
 
 ## 注記と注意点
 

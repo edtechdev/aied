@@ -17,7 +17,7 @@ level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [assessment-validity, authentic-assessment, rubrics, evaluative-judgment, academic-integrity, human-ai-collaboration, ai-literacy, feedback-literacy, generative-ai, learning-analytics, curriculum-design, equity-in-ai-education, metacognition, trust]
-updated: "2026-11-24T18:00:08-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/designing-university-assessment-ai-2027"
 source_updated: "2026-11-24T18:00:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
@@ -31,13 +31,13 @@ ai_assist:
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-Et gratis redigeret bind fra Routledge (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), der behandler generativ AI som en betingelse, som evaluering må arbejde inden for, snarere end et problem, den kan løse. Atten kapitler i tre afsnit, redigeret fra Deakin Universitys Center for Research in Assessment and Digital Learning, henvender sig til undervisere, studieledere, evalueringsdesignere og institutionelle beslutningstagere.
+Et gratis redigeret bind fra Routledge (2027, DOI 10.4324/9781003780700, CC-BY-NC-ND), der behandler [[generative-ai|generativ AI]] som en betingelse, som evaluering må arbejde inden for, snarere end et problem, den kan løse. Atten kapitler i tre afsnit, redigeret fra Deakin Universitys Center for Research in Assessment and Digital Learning, henvender sig til undervisere, studieledere, evalueringsdesignere og institutionelle beslutningstagere.
 
 ## Bogens argument
 
 Rammeerklæringen, fremsat i Thomas Corbins introduktion, er, at [[assessment|evaluering]] efter generativ AI er et ondt problem i Rittel og Webbers forstand. Modstridende formål såsom assurance, støtte til læring og certificering kan ikke forenes fuldt ud, og hvert forsøg på at rette én aspekt omformer en anden. De sædvanlige reaktioner på usikkerhed, altså klarere politikker, stramme regler og mere præcise designs, er derfor utilstrækkelige i sig selv. Variabilitet mellem institutioner, kurser og opgaver er en forventet træk ved betingelsen, ikke en midlertidig koordinationsfejl.
 
-Tre forpligtelser følger. Gør enhver designdecision til en eksplicit afvejning, der begrundes mod opgavens kontekst, formål og begrænsninger. Skel, om en opgave har til formål at sikre uafhængig produktion gennem invigilation, mundtlig evaluering eller detektion, eller at bedømme bidrag i AI-sammenvundet arbejde. Behandl kapitlerne som ressourcer til situaseret dømmekraft snarere end som en model, der skal overføres uændret.
+Tre forpligtelser følger. Gør enhver designdecision til en eksplicit afvejning, der begrundes mod opgavens kontekst, formål og begrænsninger. Skel, om en opgave har til formål at sikre uafhængig produktion gennem invigilation, [[oral-assessment|mundtlig evaluering]] eller detektion, eller at bedømme bidrag i AI-sammenvundet arbejde. Behandl kapitlerne som ressourcer til situaseret dømmekraft snarere end som en model, der skal overføres uændret.
 
 ## Afsnit I: begrebsmæssige og teoretiske grundlag
 
@@ -45,8 +45,8 @@ Tre forpligtelser følger. Gør enhver designdecision til en eksplicit afvejning
 - **Læring er kollektiv, så evaluering bør det også være** (Fawns, kapitel 2). Studerende lærer sjældent isoleret fra mennesker eller teknologier, men evaluering belønner individuelle præstationer. Design for bidrag til en fælles indsats, udvælg arbejde på tværs af situationer i stedet for at bedømme et enkelt produkt, og erstat integritet baseret på regler og detektion med dialog om etisk praksis.
 - **Måling kommer før sikkerhed** (Lodge, Bearman, Corbin og Dawson, kapitel 3). Al evaluering er en slutning fra et observerbart produkt til læring, der ikke kan observeres, og AI bryder antagelsen om, at produktet er en pålidelig proxy. Angiv, hvilken slutning hver opgave understøtter, og om AI har ændret konstruktet, før du beslutter format, tilladelser eller kriterier.
 - **Originalitet er et fattigt begreb** (Luo, kapitel 4). Nuværende politik behandler al AI-brug som noget, der kompromitterer originalt arbejde, hvilket gengiver en 1700-talsmodel for solitær forfatterskab. Redefinér originalitet pr. opgave ved at spørge, om AI-brug forhindrer de tilsigtede resultater i at blive demonstreret, og omskriv erklæringssproget væk fra en straffende ramme.
-- **Feedback er anerkendelse, ikke kun information** (Tai, Corbin og Flenady, kapitel 5). Effektiv feedback bekræfter den sociale position for såvel den lærende som underviseren, hvilket en model ikke kan. Forbehold menneskelig interaktion til anerkendende øjeblikke, bevar kontinuitet med én bedømmer på tværs af forbundne opgaver, og overfør automatiserbar kommentar snarere end dømmekraft.
-- **Viden er svær at kende** (McArthur, kapitel 6). Videregående uddannelse handler om omstridt, kropsliggjort viden, der indebærer en kender, mens tekstmatchningssoftware i stedet kontrollerer information. Stop med at præsentere lighedsrapporter som plagiatdetektion, omform ejerskab til ansvar for kuratering, og lad fortolkningen forblive den studerendes opgave, selv hvor AI-brug er tilladt.
+- **Feedback er anerkendelse, ikke kun information** (Tai, Corbin og Flenady, kapitel 5). Effektiv feedback bekræfter den sociale position for såvel den lærende som [[teacher-role|underviseren]], hvilket en model ikke kan. Forbehold menneskelig interaktion til anerkendende øjeblikke, bevar kontinuitet med én bedømmer på tværs af forbundne opgaver, og overfør automatiserbar kommentar snarere end dømmekraft.
+- **Viden er svær at kende** (McArthur, kapitel 6). [[higher-ed|Videregående uddannelse]] handler om omstridt, [[embodied-learning|kropsliggjort]] viden, der indebærer en kender, mens tekstmatchningssoftware i stedet kontrollerer information. Stop med at præsentere lighedsrapporter som [[ai-detection|plagiatdetektion]], omform ejerskab til ansvar for kuratering, og lad fortolkningen forblive den studerendes opgave, selv hvor AI-brug er tilladt.
 
 ## Afsnit II: empiriske indsigter
 
@@ -58,8 +58,8 @@ Tre forpligtelser følger. Gør enhver designdecision til en eksplicit afvejning
 
 ## Afsnit III: mulige fremtider
 
-- **Mundtlig evaluering er relationel pædagogik** (Matthews, kapitel 12). Bæredygtig evaluering leverer formålet, og mundtlig evaluering stedet, men kun når den udføres som dialog snarere end identitetsverifikation. Kræv argumentation og direkte interaktion frem for oplæste afhandlinger, og håndter afvejningen mellem pålidelighed og sondering eksplicit.
-- **Humanisering er målestokken** (Nieminen og Bearman, kapitel 13). Debatten centrerer sig om validitet og fremtidige kompetencer og ignorerer, hvad evaluering gør ved studerende som mennesker. Tildel AI til korrigerende feedback, redesign selvvurdering som en løbende proces, og revider sikkerhedspraksis, der mistænker studerende med handicap og minoritetsbaggrund uforholdsmæssigt.
+- **Mundtlig evaluering er relationel [[pedagogy|pædagogik]]** (Matthews, kapitel 12). Bæredygtig evaluering leverer formålet, og mundtlig evaluering stedet, men kun når den udføres som dialog snarere end identitetsverifikation. Kræv argumentation og direkte interaktion frem for oplæste afhandlinger, og håndter afvejningen mellem pålidelighed og sondering eksplicit.
+- **Humanisering er målestokken** (Nieminen og Bearman, kapitel 13). Debatten centrerer sig om validitet og fremtidige kompetencer og ignorerer, hvad evaluering gør ved studerende som mennesker. Tildel AI til korrigerende feedback, redesign [[self-assessment|selvvurdering]] som en løbende proces, og revider sikkerhedspraksis, der mistænker studerende med handicap og minoritetsbaggrund uforholdsmæssigt.
 - **Evaluering vælger, hvilke værktøjer der kommer med** (Swiecki, kapitel 14). Værktøjer er fundamentale for handling, så at tillade eller forbyde dem altid er en designdecision. Udrust de værktøjer, som de lærende allerede bruger, registrér prompts og revisioner sammen med produkterne, og brug genafspilninger til refleksion snarere end overvågning.
 - **Aura skal have en begrundelse** (Pepperell, kapitel 15). Restriktioner på AI bærer en autoritet, der er knyttet til proveniens, og den autoritet holder kun, hvor friktion tjener læring. Begrund hver restriktion ud fra, hvordan læring fungerer, fortæl studerende, hvad den beskytter, og vej inklusionsomkostningerne ved obligatorisk evaluering i realtid.
 - **Attribution erstatter overholdelse af referenceregler** (Eaton, kapitel 16). At citere er et teknisk krav, sammenvundet med et kommercialiseret publiceringssystem, mens attribution er en etos om at anerkende intellektuel oprindelse. Afkobl bedømmelsen fra detaljer i stilarten og spørg studerende, hvem og hvad der har formet deres tænkning.
@@ -72,18 +72,18 @@ Tre forpligtelser følger. Gør enhver designdecision til en eksplicit afvejning
 - **Proces frem for produkt.** Evidensregnskaber, udkast, mundtlig forsvar, genafspillede sessioner og reflekterende beretninger går igen som måder at gøre arbejde synligt på.
 - **Friktion er et designmateriale.** Flere kapitler argumenterer for, at modstand, fejl og usikkerhed er det, læring kræver, og at fjerner man dem, fjerner man grunden til opgaven.
 - **Relationel sikkerhed.** Interaktion mellem underviser og studerende, opretholdt over tid, foreslås som den kontrol, detektion ikke kan levere.
-- **Ligestilling er tidsmæssig og materiel.** Frister, omsorgsbyrde, handicap og adgang til betalte modeller afgør, hvem der kan tillade sig arbejde uden AI-hjælp.
+- **[[equity-in-ai-education|Ligestilling]] er tidsmæssig og materiel.** Frister, omsorgsbyrde, handicap og adgang til betalte modeller afgør, hvem der kan tillade sig arbejde uden AI-hjælp.
 - **Ansvar, ikke originalitet.** Attribution og kuratering afløser renhedstests som standard for at bedømme AI-assisteret arbejde.
 
 ## Hvor bogen halter
 
 De fleste kapitler er begrebsmæssige eller teoretiske, og flere henter deres evidens fra det samme lille udvalg af citerede studier. Kun få rapporterer originale data, og hvor de gør det, er stikprøverne beskedne: otte workshopdeltagere i kapitel 7, elleve interviewpersoner i kapitel 9, seksogtyve studerende bag vignetterne i kapitel 10 og casestudiet med ti uddannelser i kapitel 8. Tal, der anføres andre steder, tilhører andres forskning.
 
-Bindet er også stærkt australsk og britisk i sine politikhenvisninger, og det argumenterer mere, end det måler. Kapitel 17 er bevidst spekulativt, kapitel 3 advarer om, at den anden bane i modellen med to baner endnu ikke er forstået, og kapitel 8 er en implementationsberetning fra én enkelt institution. Omkostninger, platformstyre og K-12-sektoren får lidt opmærksomhed.
+Bindet er også stærkt australsk og britisk i sine politikhenvisninger, og det argumenterer mere, end det måler. Kapitel 17 er bevidst spekulativt, kapitel 3 advarer om, at den anden bane i modellen med to baner endnu ikke er forstået, og kapitel 8 er en implementationsberetning fra én enkelt institution. Omkostninger, platformstyre og [[k-12|K-12]]-sektoren får lidt opmærksomhed.
 
 ## Hvad du kan gøre med det
 
-Læs det afsnit, der matcher din rolle. Undervisere får mest ud af kapitel 1, 4, 6, 11 og 16 om resultater, originalitet, viden, arbejdsmåder og attribution. Studieledere bør starte med kapitel 3, 8 og 18 om slutninger, uddannelsesdækkende design og kortlægning af begrænsninger. Evalueringsdesignere og læringsdesignere vil finde kapitel 2, 5, 9, 12, 14 og 15 mest handlingsorienterede. Enhver, der bygger politik, bør læse kapitel 7 om, hvorfor rådgivning svigter, og kapitel 17 om, hvor overgivelse fører hen.
+Læs det afsnit, der matcher din rolle. Undervisere får mest ud af kapitel 1, 4, 6, 11 og 16 om resultater, originalitet, viden, arbejdsmåder og attribution. Studieledere bør starte med kapitel 3, 8 og 18 om slutninger, uddannelsesdækkende design og kortlægning af begrænsninger. Evalueringsdesignere og læringsdesignere vil finde kapitel 2, 5, 9, 12, 14 og 15 mest handlingsorienterede. Enhver, der bygger politik, bør læse kapitel 7 om, hvorfor rådgivning svigter, og kapitel 17 om, hvor [[cognitive-surrender|overgivelse]] fører hen.
 
 ## Hvem det er til
 

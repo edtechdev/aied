@@ -1,7 +1,7 @@
 ---
 title: "Yaşa Göre YZ Rehberliği"
 created: "2026-11-12T13:41:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Harvard'ın Compass Collaborative girişiminden, 0–2'den 26–40'a dokuz yaş bandını on gelişim alanıyla eşleştiren ve her kesişimde neyin gelişmekte olduğunu, hangi YZ araştırmasının bulunduğunu ve YZ'nin nasıl yardımcı olabileceğini ya da engel olabileceğini soran etkileşimli bir kılavuz — bunları bulgu olarak değil açıkça hipotez olarak sunuyor."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Eğitim için YZ rehberliğinin çoğu tek bir yaş ya da tek bir rol için yaz�
 
 ## Bu kaynakla neler yapılabilir
 
-Bir rol seçin — bakım veren, K–12 ya da yükseköğretim eğitimcisi, yönetici, iş gücü eğitimcisi, öğrenci, araştırmacı ya da politika yapıcı — ardından bir gelişim alanı ve bir yaş bandı; kılavuz tek bir kayıt döndürür. Alanlar bilişsel temeller, bilgi ve anlama, akıl yürütme ve üstbilişten dil ve okuryazarlık, sayısal beceri, yaratıcılık, faillik ve motivasyon, duygu, sosyal anlama ve etkileşime, oradan ilişkilere uzanır. Bantlar 0–2'den 26–40'a kadar gider.
+Bir rol seçin — bakım veren, [[k-12|K–12]] ya da yükseköğretim eğitimcisi, [[administrator|yönetici]], iş gücü eğitimcisi, öğrenci, araştırmacı ya da politika yapıcı — ardından bir gelişim alanı ve bir yaş bandı; kılavuz tek bir kayıt döndürür. Alanlar bilişsel temeller, bilgi ve anlama, akıl yürütme ve [[metacognition|üstbilişten]] dil ve okuryazarlık, sayısal beceri, [[creativity|yaratıcılık]], faillik ve motivasyon, duygu, sosyal anlama ve etkileşime, oradan ilişkilere uzanır. Bantlar 0–2'den 26–40'a kadar gider.
 
-Her kayıt aynı biçimdedir: kısa bir özet, numaralı bir öneri dizisi, araştırmanın o yaş için hâlihazırda ortaya koyduğu gelişimsel süreçler ve dönüm noktaları, ardından iki spekülatif bölüm — YZ'nin nasıl engel olabileceği ve nasıl yardımcı olabileceği — ve sonunda ileri okumalar. Akıl yürütme ve üstbiliş için 15–17 yaşında işlenmiş bir örnek, gence YZ'ye izin vermeden önce bir ilk deneme ve belirtilmiş bir güven düzeyi sorulmasını, ardından kendi taslağına YZ geri bildirimi uygulayarak eksik kanıtları ya da zayıf gerekçeleri bulmasını öneriyor. Kayıtlar PDF olarak indirilebilir.
+Her kayıt aynı biçimdedir: kısa bir özet, numaralı bir öneri dizisi, araştırmanın o yaş için hâlihazırda ortaya koyduğu gelişimsel süreçler ve dönüm noktaları, ardından iki spekülatif bölüm — YZ'nin nasıl engel olabileceği ve nasıl yardımcı olabileceği — ve sonunda ileri okumalar. Akıl yürütme ve üstbiliş için 15–17 yaşında işlenmiş bir örnek, gence YZ'ye izin vermeden önce bir ilk deneme ve belirtilmiş bir güven düzeyi sorulmasını, ardından kendi taslağına [[ai-feedback-quality|YZ geri bildirimi]] uygulayarak eksik kanıtları ya da zayıf gerekçeleri bulmasını öneriyor. Kayıtlar PDF olarak indirilebilir.
 
 ## Kimler için
 
@@ -48,7 +48,7 @@ Hangi yaşta neye izin verileceğine karar veren [[early-childhood-elementary-ai
 
 ## Notlar ve uyarılar
 
-Rehberlik kendi durumu hakkında dürüsttür. Yazarları kayıtları, yerleşik gelişim biliminden ve erken, çoğu zaman küçük ölçekli YZ araştırmasından abdüktif akıl yürütmeyle kurulmuş hipotezler olarak adlandırıyor — kesin rehberlik değil, çünkü YZ'nin gelişen bir zihni nasıl biçimlendirdiğine dair sistematik kanıt on yıl alabilir. Araç, etkileri raporlamak yerine dikkatli bir muhakemeyi örnekliyor.
+Rehberlik kendi durumu hakkında dürüsttür. Yazarları kayıtları, yerleşik [[developmental-psychology|gelişim biliminden]] ve erken, çoğu zaman küçük ölçekli YZ araştırmasından abdüktif akıl yürütmeyle kurulmuş hipotezler olarak adlandırıyor — kesin rehberlik değil, çünkü YZ'nin gelişen bir zihni nasıl biçimlendirdiğine dair sistematik kanıt on yıl alabilir. Araç, etkileri raporlamak yerine dikkatli bir muhakemeyi örnekliyor.
 
 Öğretim açısından iki sınır daha önemlidir. Öneriler test edilmiş müdahaleler değil tasarım istemleridir; sitede hiçbir şey bir sonuç raporlamıyor. Yaş bandı yapısı da, bantların içinde, kültürler arasında ve bağlamlar arasında değişen gelişime kaba bir ızgara dayatıyor; kılavuzun kendisi de bunu kabul ediyor.
 

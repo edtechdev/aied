@@ -1,7 +1,7 @@
 ---
 title: "Snorkl"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ابزاری کلاسی که به دانشجویان بازخورد فوری AI بر توضیح‌های گفتاری و ترسیمی‌شان از تفکر خود می‌دهد و به معلمان تحلیل‌هایی از همان توضیح‌ها."
 url: https://snorkl.app/
@@ -23,10 +23,13 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
 translation_of: "resources/snorkl"
 source_updated: "2026-10-07T09:15:00-04:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
+
 ---
+
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 

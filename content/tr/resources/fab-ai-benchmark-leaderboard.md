@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Düşük ve orta gelirli ülkeleri hedefleyen eğitim benchmark'ları için bir model liderlik tablosu; pedagoji, temel okuryazarlık, SEND, görsel matematik ve çok dilli performansı kapsar ve fiyat ile açık ağırlık sütunları içerir."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-Fab AI, modelleri, benchmark'ın kendileri için inşa edildiği [[global-south|düşük ve orta gelirli ülkelerde]] bütçelerin, bant genişliğinin ve dil kapsamının kısıtlı olduğu yerlerde önemli olan eğitim görevlerinde değerlendirir ve sonuçları bir makale yerine sıralanabilir bir liderlik tablosu olarak yayımlar. Ana tablo, bir pedagoji benchmark'ını SEND, görsel matematik ve görsel akıl yürütmeyle birlikte puanlar; çok dilli pedagoji, temel okuryazarlık ve sesli okuma değerlendirmesi için ayrı sekmeler vardır.
+Fab AI, modelleri, benchmark'ın kendileri için inşa edildiği [[global-south|düşük ve orta gelirli ülkelerde]] bütçelerin, bant genişliğinin ve dil kapsamının kısıtlı olduğu yerlerde önemli olan eğitim görevlerinde değerlendirir ve sonuçları bir makale yerine sıralanabilir bir liderlik tablosu olarak yayımlar. Ana tablo, bir [[pedagogy|pedagoji]] benchmark'ını SEND, görsel matematik ve görsel akıl yürütmeyle birlikte puanlar; çok dilli pedagoji, temel okuryazarlık ve sesli okuma değerlendirmesi için ayrı sekmeler vardır.
 
 ## Bu kaynakla neler yapılabilir
 
-Yaklaşık 300 modeli, şu anda düşük doksanlardan %21'e kadar uzanan pedagoji puanlarında karşılaştırın; ardından bir eğitim bakanlığının gerçekte tartması gerekenlere göre sıralayın: milyon token başına fiyat, parametre sayısı, açık ağırlıklar ve yayımlanma tarihi. Alttaki yayılım, yararlı olan kısımdır. 2B altı açık modeller pedagoji benchmark'ında %21 ile %43 arasında yer alırken öncü modeller düşük doksanlarda yer alır; bu da "bunu ucuz donanımda çevrimdışı çalıştırabilir miyiz" sorusunu bir tahmin yerine sayısallaştırılmış bir takasa dönüştürür.
+Yaklaşık 300 modeli, şu anda düşük doksanlardan %21'e kadar uzanan pedagoji puanlarında karşılaştırın; ardından bir eğitim bakanlığının gerçekte tartması gerekenlere göre sıralayın: milyon token başına fiyat, parametre sayısı, [[open-source|açık ağırlıklar]] ve yayımlanma tarihi. Alttaki yayılım, yararlı olan kısımdır. 2B altı açık modeller pedagoji benchmark'ında %21 ile %43 arasında yer alırken öncü modeller düşük doksanlarda yer alır; bu da "bunu ucuz donanımda çevrimdışı çalıştırabilir miyiz" sorusunu bir tahmin yerine sayısallaştırılmış bir takasa dönüştürür.
 
-[[multilingual-learning|Çok dilli]] pedagoji sekmesi, sayfayı yer imlerine eklemenin nedenidir. Çoğu eğitim benchmark'ı yalnızca İngilizcedir ve bir modelin pedagojisinin çeviriden sağ çıkıp çıkmadığı sorusu, tam da çok dilli bir sistemdeki bakanlığın yanıtlanması gereken sorudur. Veriler CSV olarak indirilebilir, böylece karşılaştırmalar yerel olarak yeniden çalıştırılabilir.
+[[multilingual-learning|Çok dilli]] pedagoji sekmesi, sayfayı yer imlerine eklemenin nedenidir. Çoğu eğitim [[benchmark|benchmark'ı]] yalnızca İngilizcedir ve bir modelin pedagojisinin çeviriden sağ çıkıp çıkmadığı sorusu, tam da çok dilli bir sistemdeki bakanlığın yanıtlanması gereken sorudur. Veriler CSV olarak indirilebilir, böylece karşılaştırmalar yerel olarak yeniden çalıştırılabilir.
 
 ## Kimler için
 

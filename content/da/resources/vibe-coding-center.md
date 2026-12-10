@@ -6,7 +6,7 @@ summary: "En undervisers feltguide til at bygge et statisk uddannelsessite med e
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:41:17-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-**Vibe-Coding Center** er Miguel Guhlins gratis feltguide til en lærer, der vil [[vibe-coding|vibe-kode]] et lille statisk uddannelsessite med en AI-kodeassistent — en exit ticket, en quiz, en klasseportfolio — uden at sende en blottet API-nøgle eller elevdata med.
+**Vibe-Coding Center** er Miguel Guhlins gratis feltguide til en [[teacher-role|lærer]], der vil [[vibe-coding|vibe-kode]] et lille statisk uddannelsessite med en AI-kodeassistent — en exit ticket, en quiz, en klasseportfolio — uden at sende en blottet API-nøgle eller elevdata med.
 
 ## Hvad du kan gøre med det
 
@@ -47,7 +49,7 @@ Den ledsagende [EduSynth Hub-eksempelside](https://mguhlin.github.io/funquiz/exa
 
 ## Hvem den er for
 
-Lærere og [[learning-design|undervisningsdesignere]] i K-12 og videregående uddannelse, der kan beskrive det værktøj, de vil have, og er villige til at tjekke, hvad assistenten producerede. Den passer også til en afdeling, der vil have én fælles tjekliste, før nogen publicerer et elevvendt værktøj, og til undervisere, der underviser i [[ai-literacy|AI-kompetence]] gennem byggeri frem for gennem kritik.
+Lærere og [[learning-design|undervisningsdesignere]] i [[k-12|K-12]] og [[higher-ed|videregående uddannelse]], der kan beskrive det værktøj, de vil have, og er villige til at tjekke, hvad assistenten producerede. Den passer også til en afdeling, der vil have én fælles tjekliste, før nogen publicerer et elevvendt værktøj, og til undervisere, der underviser i [[ai-literacy|AI-kompetence]] gennem byggeri frem for gennem kritik.
 
 ## Noter og forbehold
 

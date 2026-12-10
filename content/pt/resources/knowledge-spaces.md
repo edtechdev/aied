@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## O que você pode fazer com ele
 
-Quatro fases organizam as skills. A análise de domínio extrai itens e decompõe objetivos de aprendizagem; a construção da estrutura monta a relação de pré-requisito e enumera estados viáveis, franjas e caminhos de aprendizagem; a aplicação cobre avaliação adaptativa com BLIM ou PoLIM, geração personalizada de materiais e planejamento de aulas just-in-time; a manutenção atualiza a estrutura quando o currículo muda. Uma skill de validação verifica propriedades matemáticas e educacionais antes que a estrutura seja usada. O projeto fundamenta o pipeline na Teoria dos Espaços de Conhecimento, na KST baseada em competências, na Análise Formal de Conceitos e no Desenho Centrado em Evidências, com uma bibliografia de mais de 60 referências.
+Quatro fases organizam as skills. A análise de domínio extrai itens e decompõe objetivos de aprendizagem; a construção da estrutura monta a relação de pré-requisito e enumera estados viáveis, franjas e caminhos de aprendizagem; a aplicação cobre avaliação adaptativa com BLIM ou PoLIM, geração personalizada de materiais e planejamento de aulas just-in-time; a manutenção atualiza a estrutura quando o [[curriculum-design|currículo]] muda. Uma skill de validação verifica propriedades matemáticas e educacionais antes que a estrutura seja usada. O projeto fundamenta o pipeline na Teoria dos Espaços de Conhecimento, na KST baseada em competências, na Análise Formal de Conceitos e no Desenho Centrado em Evidências, com uma bibliografia de mais de 60 referências.
 
 ## Para quem é
 

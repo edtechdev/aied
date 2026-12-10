@@ -1,14 +1,14 @@
 ---
 title: "Biblioteca de prompts de eLearning e ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Os dois repositórios de design instrucional de Sunil Iyer: uma biblioteca de 22 prompts de IA prontos para copiar e colar, cada um marcado com a teoria de aprendizagem que aplica, e o ActionMap Prompt Studio, um construtor que roda apenas no navegador e transforma uma meta de desempenho e um SOP em um prompt JSON, renderizando a resposta do modelo em uma estrutura fixa e acessível."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-**Biblioteca de prompts de eLearning** é um repositório do GitHub de Sunil Iyer que reúne [[prompt-engineering|prompts de IA]] escritos para designers instrucionais, desenvolvedores de eLearning e gerentes de projetos de L&D. Vinte e dois arquivos de prompt estão em sete pastas de categoria — design instrucional, desenvolvimento de conteúdo, Articulate Storyline e Rise, avaliação, gestão de projetos, QA e revisão, e mídia de IA. Cada arquivo é um bloco de copiar e colar com espaços reservados entre colchetes, e cada um indica a teoria de aprendizagem que aplica; um documento de referência complementar lista sessenta teorias em seis famílias. O argumento do autor é que prompts genéricos produzem conteúdo que parece instrucional sem estar fundamentado em como as pessoas aprendem, e que marcar cada prompt com uma teoria nomeada é o que torna o conjunto utilizável.
+**Biblioteca de prompts de eLearning** é um repositório do GitHub de Sunil Iyer que reúne [[prompt-engineering|prompts de IA]] escritos para designers instrucionais, desenvolvedores de eLearning e gerentes de projetos de L&D. Vinte e dois arquivos de prompt estão em sete pastas de categoria — [[learning-design|design instrucional]], desenvolvimento de conteúdo, Articulate Storyline e Rise, avaliação, gestão de projetos, QA e revisão, e mídia de IA. Cada arquivo é um bloco de copiar e colar com espaços reservados entre colchetes, e cada um indica a [[learning-theories|teoria de aprendizagem]] que aplica; um documento de referência complementar lista sessenta teorias em seis famílias. O argumento do autor é que prompts genéricos produzem conteúdo que parece instrucional sem estar fundamentado em como as pessoas aprendem, e que marcar cada prompt com uma teoria nomeada é o que torna o conjunto utilizável.
 
-**ActionMap Prompt Studio** é o companheiro do mesmo autor que roda apenas no navegador, em [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Ele recebe uma meta de desempenho e um procedimento de origem, seleciona uma teoria principal e uma secundária do mesmo conjunto de sessenta teorias e monta um prompt mestre cuja saída é restrita a JSON. O prompt é copiado à mão para o Gemini, o Claude ou o ChatGPT; a resposta é colada de volta; e uma estrutura de curso fixa a renderiza em um único arquivo `.html` autossuficiente. Nada roda em um servidor, e nenhuma chave de API está envolvida.
+**ActionMap Prompt Studio** é o companheiro do mesmo autor que roda apenas no navegador, em [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Ele recebe uma meta de desempenho e um procedimento de origem, seleciona uma teoria principal e uma secundária do mesmo conjunto de sessenta teorias e monta um prompt mestre cuja saída é restrita a JSON. O prompt é copiado à mão para o Gemini, o Claude ou o [[generative-ai|ChatGPT]]; a resposta é colada de volta; e uma estrutura de curso fixa a renderiza em um único arquivo `.html` autossuficiente. Nada roda em um servidor, e nenhuma chave de API está envolvida.
 
 ## O que você pode fazer com ele
 
@@ -49,7 +51,7 @@ A saída é um único arquivo HTML, que o README diz servir para hospedagem na w
 
 ## Para quem é
 
-Para designers instrucionais e desenvolvedores de tecnologia educacional que querem um ponto de partida marcado com teoria em vez de uma caixa de prompt vazia, e para equipes de L&D que constroem cursos no Articulate Rise ou no Storyline. Serve para quem já sabe qual teoria se encaixa em um projeto e quer o andaime do prompt. É um conjunto de produção profissional voltado à aprendizagem de adultos e no local de trabalho, não uma ferramenta de sala de aula para estudantes.
+Para designers instrucionais e desenvolvedores de tecnologia educacional que querem um ponto de partida marcado com teoria em vez de uma caixa de prompt vazia, e para equipes de L&D que constroem cursos no Articulate Rise ou no Storyline. Serve para quem já sabe qual teoria se encaixa em um projeto e quer o andaime do prompt. É um conjunto de produção profissional voltado à aprendizagem de adultos e no [[professional-training|local de trabalho]], não uma ferramenta de sala de aula para estudantes.
 
 O estúdio serve para a mesma pessoa em um estágio posterior, quando o entregável é um cenário em vez de um documento. Ele pede um procedimento de origem, então é uma ferramenta de trabalho e conformidade antes de ser uma ferramenta de ensino.
 

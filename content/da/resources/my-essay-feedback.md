@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:19:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En underviserstyret AI-feedbackplatform til college-essays: feedbackprompts fra et OER-bibliotek med 200+ typer, strukturerede studerendesrefleksioner over hvert AI-forslag, et underviserdashboard med et AI-genereret klassesammendrag og LTI-integration med Canvas, Blackboard og Moodle."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
-MyEssayFeedback sætter underviseren mellem den studerende og modellen. I stedet for at give studerende en generel chatbot sætter en underviser en opgave, vælger hvilke slags feedback AI'en må give, og læser derefter både udkastene og de studerendes skriftlige refleksioner over, hvad AI'en sagde. Designet satser på, at værdien af [[feedback|AI-feedback]] ligger i den revisionssamtale, den starter, ikke i mængden af kommentarer, den producerer.
+MyEssayFeedback sætter underviseren mellem den studerende og modellen. I stedet for at give studerende en generel [[conversational-ai|chatbot]] sætter en underviser en opgave, vælger hvilke slags feedback AI'en må give, og læser derefter både udkastene og de studerendes skriftlige refleksioner over, hvad AI'en sagde. Designet satser på, at værdien af [[feedback|AI-feedback]] ligger i den revisionssamtale, den starter, ikke i mængden af kommentarer, den producerer.
 
 ## Hvad du kan gøre med det
 
@@ -43,8 +45,8 @@ Refleksionstrinnet er den del, der er værd at studere: det er et eksplicit fors
 
 ## Hvem den er til
 
-Førsteårsundervisere i skrivning og engelskinstitutter, der vil have AI-feedback uden at afgive kontrollen over, hvad den siger; skrivecentre, der supplerer menneskelig tutoring; enkeltstuderende, der vil have struktureret feedback på et udkast uden et kursus; og forældre, der underviser deres børn derhjemme. Grundlæggeren, Eric Kean, har undervist på Western Washington University i to årtier og udvikler åben undervisningsteknologi; Anna Mills, en skriveunderviser hvis arbejde med AI og skrivning citeres bredt, er rådgiver for projektet og skrev dets refleksionsskabeloner.
+Førsteårsundervisere i skrivning og engelskinstitutter, der vil have AI-feedback uden at afgive kontrollen over, hvad den siger; skrivecentre, der supplerer menneskelig tutoring; enkeltstuderende, der vil have struktureret feedback på et udkast uden et kursus; og [[parents-and-families|forældre]], der underviser deres børn derhjemme. Grundlæggeren, Eric Kean, har undervist på Western Washington University i to årtier og udvikler åben undervisningsteknologi; Anna Mills, en skriveunderviser hvis arbejde med AI og skrivning citeres bredt, er rådgiver for projektet og skrev dets refleksionsskabeloner.
 
 ## Noter og forbehold
 
-Siden rapporterer 12.000+ studerende, 700+ kurser og 41.000+ gennemgåede essays — tal fra leverandøren, ikke en uafhængig revision. FERPA-overensstemmelse, GDPR-beredskab og tilgængelighed er ligeledes leverandørens egne påstande; essays kører gennem Azure OpenAI, og siden angiver, at de ikke bruges til at træne modeller, hvilket et distrikt bør bekræfte i databehandleraftalen i stedet for at tage fra marketingsiden. Prisen er freemium og skifter efter målgruppe: et gratis første semester for nye undervisere (efter anmodning, begrænset til tre pr. skole), derefter omkring \$12–15 pr. studerende pr. semester, og et betalt niveau pr. gennemgang for enkeltstuderende med den første gennemgang gratis. Sammenligningstabellen mod ChatGPT Plus, Packback og Grammarly er leverandørens egen. Et UC Davis-partnerskab om PAIRR-projektet er et forskningssamarbejde, ikke offentliggjort evidens for, at platformen forbedrer skrivning.
+Siden rapporterer 12.000+ studerende, 700+ kurser og 41.000+ gennemgåede essays — tal fra leverandøren, ikke en uafhængig revision. FERPA-overensstemmelse, GDPR-beredskab og tilgængelighed er ligeledes leverandørens egne påstande; essays kører gennem Azure OpenAI, og siden angiver, at de ikke bruges til at træne modeller, hvilket et distrikt bør bekræfte i databehandleraftalen i stedet for at tage fra marketingsiden. Prisen er freemium og skifter efter målgruppe: et gratis første semester for nye undervisere (efter anmodning, begrænset til tre pr. skole), derefter omkring \$12–15 pr. studerende pr. semester, og et betalt niveau pr. gennemgang for enkeltstuderende med den første gennemgang gratis. Sammenligningstabellen mod [[generative-ai|ChatGPT]] Plus, Packback og Grammarly er leverandørens egen. Et UC Davis-partnerskab om PAIRR-projektet er et forskningssamarbejde, ikke offentliggjort evidens for, at platformen forbedrer skrivning.

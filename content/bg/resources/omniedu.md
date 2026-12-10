@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:46:59-05:00"
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Отворени фундаментални модели за K–12 с 4B, 9B и 27B параметъра, публикувани заедно с инструкционната смес, конвейера за данни, конфигурацията за фино настройване и инструментариум за оценяване."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Автоматичен машинен превод на тази английска страница, който още не е проверен от носител на езика.*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## Бележки и уточнения
 
-Кодът е под Apache-2.0; теглата и всеки набор от данни и бенчмарк на трета страна запазват собствените си лицензи, така че търговското разгръщане изисква отделен преглед. По-малкото FP8 изтегляне не гарантира по-малка памет за обслужване — Transformers може да разопакова блоково квантизираните FP8 тегла при зареждане, поради което хранилището препраща към vLLM за този формат, а визионната кула остава неквантизирана. Авторите заявяват, че резултатите на [[benchmark|бенчмарк]] не установяват учебни постижения в класната стая и че изходите изискват преглед от преподавател преди използване с последствия. Собствените им резултати са неравномерни: модел със затворен код все още води по дял на победите при скафолдинг, а диагностиката на състоянието на знанията достига най-много около 54%.
+Кодът е под Apache-2.0; теглата и всеки набор от данни и бенчмарк на трета страна запазват собствените си лицензи, така че търговското разгръщане изисква отделен преглед. По-малкото FP8 изтегляне не гарантира по-малка памет за обслужване — Transformers може да разопакова блоково квантизираните FP8 тегла при зареждане, поради което хранилището препраща към vLLM за този формат, а визионната кула остава неквантизирана. Авторите заявяват, че резултатите на [[benchmark|бенчмарк]] не установяват [[learning-gains|учебни постижения]] в класната стая и че изходите изискват преглед от преподавател преди използване с последствия. Собствените им резултати са неравномерни: модел със затворен код все още води по дял на победите при скафолдинг, а диагностиката на състоянието на знанията достига най-много около 54%.

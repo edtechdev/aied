@@ -1,7 +1,7 @@
 ---
 title: "Pentaksiran Bertulis Berasaskan Suara"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/vfwa"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -41,7 +41,7 @@ Kertas di belakangnya ialah pracetak di OSF, dipautkan dari halaman yang sama, d
 
 ## Untuk siapa ia
 
-Ketua program dan modul dalam pendidikan tinggi yang masih mahu penulisan lanjutan dikira tetapi tidak lagi mempercayai esei akhir sebagai bukti penaakulan: undang-undang, sains kesihatan, kemanusiaan dan mana-mana disiplin di mana tugas itu berbeza dan bukannya mempunyai satu jawapan betul. Pereka pentaksiran yang mencari alternatif kepada [[ai-detection|pengesanan AI]] akan mendapati hujahnya dibuat secara eksplisit. Ia tidak sesuai di mana hasil pembelajaran ialah penguasaan bahasa Inggeris bertulis, persembahan retorik atau kawalan genre, kerana perkara itu perlu ditaksir secara langsung dan selamat.
+Ketua program dan modul dalam [[higher-ed|pendidikan tinggi]] yang masih mahu penulisan lanjutan dikira tetapi tidak lagi mempercayai esei akhir sebagai bukti penaakulan: undang-undang, sains kesihatan, kemanusiaan dan mana-mana disiplin di mana tugas itu berbeza dan bukannya mempunyai satu jawapan betul. Pereka pentaksiran yang mencari alternatif kepada [[ai-detection|pengesanan AI]] akan mendapati hujahnya dibuat secara eksplisit. Ia tidak sesuai di mana hasil pembelajaran ialah penguasaan bahasa Inggeris bertulis, persembahan retorik atau kawalan genre, kerana perkara itu perlu ditaksir secara langsung dan selamat.
 
 ## Nota dan kaveat
 

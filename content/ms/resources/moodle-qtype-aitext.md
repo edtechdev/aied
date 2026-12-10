@@ -1,7 +1,7 @@
 ---
 title: "Jenis Soalan Teks AI Moodle"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/moodle-qtype-aitext"
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -44,4 +44,4 @@ Pentadbir dan pembangun Moodle yang sudah menjalankan laman itu, pensyarah yang 
 
 ## Nota dan kaveat
 
-Sumber terbuka di bawah GPL v3 atau lebih baru, tetapi percuma tidak bermakna percuma untuk dijalankan: seseorang membayar untuk API model, dan kualiti penandaan bergantung kepada pilihan model dan reka bentuk prompt. Jawapan teks bebas meninggalkan pelayan Moodle apabila penyedia jauh digunakan, jadi perjanjian data institusi menentukan apa yang boleh dihantar; laluan Ollama yang dihoskan sendiri wujud untuk laman yang tidak boleh menghantar kerja pelajar keluar. Repositori menyatakan tiada kajian ketepatan atau persetujuan yang diterbitkan, jadi pemalam itu tidak boleh diguna pakai atas andaian bahawa penandaan LLM setara dengan penandaan manusia. [[assessment-validity|Kesahan]] perlu ditetapkan secara tempatan terhadap skor manusia sebelum mana-mana gred membawa wajaran. Tingkah laku pendamping ialah kebergantungan keras: memasang jenis soalan sahaja akan meninggalkan soalan tidak boleh digred.
+[[open-source|Sumber terbuka]] di bawah GPL v3 atau lebih baru, tetapi percuma tidak bermakna percuma untuk dijalankan: seseorang membayar untuk API model, dan kualiti penandaan bergantung kepada pilihan model dan [[prompt-engineering|reka bentuk prompt]]. Jawapan teks bebas meninggalkan pelayan Moodle apabila penyedia jauh digunakan, jadi perjanjian data institusi menentukan apa yang boleh dihantar; laluan Ollama yang dihoskan sendiri wujud untuk laman yang tidak boleh menghantar kerja pelajar keluar. Repositori menyatakan tiada kajian ketepatan atau persetujuan yang diterbitkan, jadi pemalam itu tidak boleh diguna pakai atas andaian bahawa penandaan [[llm|LLM]] setara dengan penandaan manusia. [[assessment-validity|Kesahan]] perlu ditetapkan secara tempatan terhadap skor manusia sebelum mana-mana gred membawa wajaran. Tingkah laku pendamping ialah kebergantungan keras: memasang jenis soalan sahaja akan meninggalkan soalan tidak boleh digred.

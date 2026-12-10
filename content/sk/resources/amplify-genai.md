@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Podniková platforma generatívnej AI Vanderbilt University s licenciou MIT, nasadená vo vlastnom účte AWS inštitúcie: vlastní asistenti nad lokálnymi dokumentmi, odpovede s rozšíreným vyhľadávaním, zdieľanie v organizácii a účtovanie nákladov až po jednotlivú správu."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-Amplify GenAI je opačná stávka než celokampusová licencia na komerčného asistenta: inštitúcia prevádzkuje platformu sama vo vlastnom účte Amazon Web Services a platí za to, čo využije. Vanderbilt ju postavil pre vlastnú komunitu, vydal ju pod MIT v troch repozitároch a teraz ju ponúka iným organizáciám ako alternatívu k podnikovým zmluvám za sedadlo — s argumentom, že drahá má byť časť s modelmi, nie počet sedadiel.
+Amplify [[generative-ai|GenAI]] je opačná stávka než celokampusová licencia na komerčného asistenta: inštitúcia prevádzkuje platformu sama vo vlastnom účte Amazon Web Services a platí za to, čo využije. Vanderbilt ju postavil pre vlastnú komunitu, vydal ju pod MIT v troch repozitároch a teraz ju ponúka iným organizáciám ako alternatívu k podnikovým zmluvám za sedadlo — s argumentom, že drahá má byť časť s modelmi, nie počet sedadiel.
 
 ## Čo s ňou môžete robiť
 
-Používatelia vytvárajú vlastných asistentov nahraním dokumentov alebo pripojením dátových zdrojov a asistenti odpovedajú pomocou [[rag|generovania rozšíreného vyhľadávaním]] nad týmto materiálom, nie len zo všeobecného trénovania. Asistentov možno zdieľať v organizácii, reťaziť do jednej konverzácie a vybaviť šablónami promptov; platforma tiež vytvára súbory PowerPoint a Word, diagramy a vizualizácie. Administrátori dostanú to, čo zdieľaná služba potrebuje: účtovanie nákladov až na úroveň správy, limity na používateľa, priečinky a pracovné priestory a SSO, a to všetko v nasadení, ktoré inštitúcia kontroluje.
+Používatelia vytvárajú vlastných asistentov nahraním dokumentov alebo pripojením dátových zdrojov a asistenti odpovedajú pomocou [[rag|generovania rozšíreného vyhľadávaním]] nad týmto materiálom, nie len zo všeobecného trénovania. Asistentov možno zdieľať v organizácii, reťaziť do jednej konverzácie a vybaviť šablónami promptov; platforma tiež vytvára súbory PowerPoint a Word, diagramy a [[visualization|vizualizácie]]. Administrátori dostanú to, čo zdieľaná služba potrebuje: účtovanie nákladov až na úroveň správy, limity na používateľa, priečinky a pracovné priestory a SSO, a to všetko v nasadení, ktoré inštitúcia kontroluje.
 
 Dizajnové rozhodnutie, ktoré je pre [[higher-ed|vysokú školu]] najdôležitejšie, je model účtovania. Vanderbilt uvádza, že pri 1 300 pilotných používateľoch boli náklady na používateľa približne \$3 mesačne vrátane AWS a že polovica týchto používateľov spotrebovala menej ako \$1 mesačne na tokeny — údaje, ktoré univerzita predkladá ako prípadovú štúdiu, nie ako auditovaný benchmark. Účtovanie podľa používania odmeňuje kampus, kde menšina používateľov robí väčšinu práce, čo je bežný tvar zavádzania AI, a umožňuje odpovedať na otázku finančného oddelenia („koľko to stojí na študenta?“) z logov, nie zo zmluvy.
 

@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
@@ -34,7 +36,7 @@ Az **Agentic Builds** Marc Watkins nyitott polca olyan osztálytermi alkalmazás
 
 ## Mire használható
 
-Hat útvonal rendezi a gyűjteményt. Az önálló tanulóalkalmazások egyetlen fókuszált tevékenységet kínálnak, amelyet a diák megnyit, végigcsinál és exportál – a *Pause Before You Prompt* az MI használata előtt a kritikus forrásokat és a fontos kérdéseket kéri számon, a *Sentence Sound Lab* pedig hallhatóvá teszi a mondathosszt. A játékosított alkalmazások és szimulációk a *Career Futures*-tól, az MI-kitettségről és a munkáról szóló, élő adatokból táplálkozó döntési játéktól a *The AI Midway*-ig terjednek, amely a felsőoktatás improvizált és ellentmondásos MI-válaszainak vására. A kutatási és külső adatokra épülő darabok API-kból és archívumokból dolgoznak: a *The Complaint Atlas* a CFPB diákhitel-panaszainak narratíváit a TypeSafe AI Jev-modelljén keresztül olvassa, a *Body of Evidence* pedig kilenc testrendszeren át kérdezi: „honnan tudod?”. A [[desirable-difficulties|kívánatos nehézségek]] olyan építéseket gyűjtenek, amelyek szándékosan lassítják a diákokat – *Omelas: The Classroom Walk*, *The Focus Classroom*, Hemingway *Big Two-Hearted River* című írásának terepkiadása. Az oktatói és kurzustervezési eszközök között van egy feladatútmutató-építő, amely Blackboardba betölthető HTML-t ad. A [galéria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) keresést, „közel az ötletemhez” címkéket és építéskérő űrlapot ad hozzá, így a gyűjtemény egyben tervezési fogadófelület is.
+Hat útvonal rendezi a gyűjteményt. Az önálló tanulóalkalmazások egyetlen fókuszált tevékenységet kínálnak, amelyet a diák megnyit, végigcsinál és exportál – a *Pause Before You Prompt* az MI használata előtt a kritikus forrásokat és a fontos kérdéseket kéri számon, a *Sentence Sound Lab* pedig hallhatóvá teszi a mondathosszt. A játékosított alkalmazások és [[simulation|szimulációk]] a *Career Futures*-tól, az MI-kitettségről és a munkáról szóló, élő adatokból táplálkozó döntési játéktól a *The AI Midway*-ig terjednek, amely a [[higher-ed|felsőoktatás]] improvizált és ellentmondásos MI-válaszainak vására. A kutatási és külső adatokra épülő darabok API-kból és archívumokból dolgoznak: a *The Complaint Atlas* a CFPB diákhitel-panaszainak narratíváit a TypeSafe AI Jev-modelljén keresztül olvassa, a *Body of Evidence* pedig kilenc testrendszeren át kérdezi: „honnan tudod?”. A [[desirable-difficulties|kívánatos nehézségek]] olyan építéseket gyűjtenek, amelyek szándékosan lassítják a diákokat – *Omelas: The Classroom Walk*, *The Focus Classroom*, Hemingway *Big Two-Hearted River* című írásának terepkiadása. Az oktatói és kurzustervezési eszközök között van egy feladatútmutató-építő, amely Blackboardba betölthető HTML-t ad. A [galéria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) keresést, „közel az ötletemhez” címkéket és építéskérő űrlapot ad hozzá, így a gyűjtemény egyben tervezési fogadófelület is.
 
 ## Kinek szól
 

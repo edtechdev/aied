@@ -6,7 +6,7 @@ summary: "Открытая антология из одиннадцати кей
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (editor), with 22 contributing authors"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 for the collection, with a separate Creative Commons license chosen by each author"
 last_verified: "2026-10-28"
@@ -25,7 +25,9 @@ translation_of: resources/okstate-ai-oer-case-studies-doers-2026
 source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 connected_concepts: [open-education, generative-ai, educational-policy-ai, change-management, ai-literacy]
+
 ---
+
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
 «Кейсы ИИ + ООР» — открытая антология под редакцией Кэти Эссмиллер, опубликованная библиотеками Университета штата Оклахома в 2026 году и собирающая одиннадцать кейсов о том, где [[generative-ai|генеративный ИИ]] встречается с [[open-education|открытыми образовательными ресурсами]] в высшем образовании. Она выросла из отчёта 2025 года для DOERS — инициативы по обеспечению устойчивости открытых образовательных ресурсов ради успеха студентов, консорциума из 45 систем высшего образования, охватывающих более 1,000 колледжей.

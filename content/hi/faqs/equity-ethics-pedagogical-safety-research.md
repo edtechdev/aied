@@ -1,9 +1,10 @@
 ---
 title: "शिक्षा अनुसंधान में एआई में समानता, सुगम्यता, निजता, नैतिकता और शैक्षणिक सुरक्षा को कैसे शामिल किया जाना चाहिए?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-07T18:47:42-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+audience: [researchers, instructors, instructional designers]
 weight: 60
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
 methods: [research-methods-aied]
@@ -20,7 +21,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

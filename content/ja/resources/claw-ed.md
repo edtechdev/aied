@@ -1,14 +1,14 @@
 ---
 title: "Claw-ED"
 created: "2026-10-10T22:08:00-04:00"
-updated: "2026-10-10T22:08:00-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "自分のカリキュラムから編集可能な授業案・学生用教材・スライドを作ってくれる、ローカル重視の AI ティーチングアシスタント。モデルは自分で選べます。"
 url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [application, collection of tools]
+resource_type: [developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

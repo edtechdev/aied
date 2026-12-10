@@ -1,10 +1,11 @@
 ---
 title: "كيف أُدمج ثقافة الذكاء الاصطناعي في مقرري؟"
 created: "2026-10-12T16:10:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
+audience: [instructors, instructional designers]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 

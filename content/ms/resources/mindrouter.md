@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/mindrouter"
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -33,7 +33,7 @@ Kebanyakan perbincangan AI kampus bermula dengan model mana yang hendak dibeli d
 
 ## Apa yang boleh anda lakukan dengannya
 
-Halakan alat ke gerbang dan bukannya ke titik akhir vendor. Di belakangnya, MindRouter mengendalikan bahagian yang diperlukan oleh penggunaan bersama: penjadualan perkongsian adil dengan weighted deficit round robin, kuota token dan permintaan setiap pengguna, akses berasaskan peranan dengan SSO pilihan melalui Azure AD/Entra, Google, mana-mana penyedia OIDC atau SAML 2.0, dan pengelogan audit penuh bagi prompt, respons dan artifak. Ejen sampingan GPU melaporkan penggunaan, memori, suhu dan kuasa setiap nod, supaya pentadbir dapat melihat kos tenaga setiap permintaan dan mengalirkan keluar backend dengan baik apabila penyelenggaraan tiba. Ia meliputi lebih daripada sembang: embeddings, penglihatan, penjanaan imej dan video, teks-ke-ucapan dan ucapan-ke-teks, serta OCR dokumen. Ia juga menyertakan pelayan MCP dan kemahiran agen untuk pembantu pengekodan.
+Halakan alat ke gerbang dan bukannya ke titik akhir vendor. Di belakangnya, MindRouter mengendalikan bahagian yang diperlukan oleh penggunaan bersama: penjadualan perkongsian adil dengan weighted deficit round robin, kuota token dan permintaan setiap pengguna, akses berasaskan peranan dengan SSO pilihan melalui Azure AD/Entra, Google, mana-mana penyedia OIDC atau SAML 2.0, dan pengelogan audit penuh bagi prompt, respons dan artifak. Ejen sampingan GPU melaporkan penggunaan, memori, suhu dan kuasa setiap nod, supaya [[administrator|pentadbir]] dapat melihat kos tenaga setiap permintaan dan mengalirkan keluar backend dengan baik apabila penyelenggaraan tiba. Ia meliputi lebih daripada sembang: embeddings, penglihatan, penjanaan imej dan video, [[speech-and-voice-technologies|teks-ke-ucapan]] dan ucapan-ke-teks, serta OCR dokumen. Ia juga menyertakan pelayan MCP dan kemahiran agen untuk pembantu pengekodan.
 
 Hujah untuk sebuah kolej ialah yang dinamakan oleh projek itu: [[institutional-ai-infrastructure|kedaulatan AI institusi]]. Prompt dan dokumen kekal pada infrastruktur yang dikendalikan institusi dan bukannya melalui awan pihak ketiga, yang lebih mudah dipertahankan kepada senat fakulti atau pejabat [[privacy|privasi]] daripada perjanjian pemprosesan data dengan vendor. Sama ada hujah itu bertahan bergantung kepada sama ada institusi mempunyai GPU, kuasa dan kakitangan. Gerbang itu menjadikan pengehosan tempatan terurus, bukan murah.
 
@@ -43,4 +43,4 @@ Kumpulan pengkomputeran penyelidikan dan IT pusat dengan kapasiti GPU sedia ada,
 
 ## Nota dan kaveat
 
-Percuma dan sumber terbuka di bawah Apache-2.0, tetapi kosnya berpindah dan bukannya hilang: perkakasan, elektrik, dan masa kakitangan untuk menjalankan kluster. Perisian ini masih muda mengikut piawaian infrastruktur, dengan tiga penyumbang, satu institusi asal dan keluaran bernombor dalam ratusan tag, jadi sesebuah kolej patut mengujinya secara rintis di sisi perkhidmatan sedia ada dan bukannya sebagai satu-satunya laluan kepada model. Penilaian terbitan tentang tingkah laku penjadualan dan kuota di bawah beban kampus sebenar tiada dalam repositori; kertas PEARC ialah tempat untuk mencari akaun pengarang sendiri.
+Percuma dan [[open-source|sumber terbuka]] di bawah Apache-2.0, tetapi kosnya berpindah dan bukannya hilang: perkakasan, elektrik, dan masa kakitangan untuk menjalankan kluster. Perisian ini masih muda mengikut piawaian infrastruktur, dengan tiga penyumbang, satu institusi asal dan keluaran bernombor dalam ratusan tag, jadi sesebuah kolej patut mengujinya secara rintis di sisi perkhidmatan sedia ada dan bukannya sebagai satu-satunya laluan kepada model. Penilaian terbitan tentang tingkah laku penjadualan dan kuota di bawah beban kampus sebenar tiada dalam repositori; kertas PEARC ialah tempat untuk mencari akaun pengarang sendiri.

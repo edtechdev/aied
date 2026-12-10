@@ -1,7 +1,7 @@
 ---
 title: "Pokyny k AI podle věku"
 created: "2026-11-12T13:39:44-05:00"
-updated: "2026-11-16T19:19:31-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Interaktivní příručka společnosti Compass Collaborative při Harvardu, která spojuje devět věkových pásem od 0–2 do 26–40 s deseti vývojovými doménami a u každého průsečíku se ptá, co se vyvíjí, jaký výzkum AI existuje a jak může AI pomoci nebo uškodit — výslovně jako hypotézy, nikoli zjištění."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Většina pokynů k AI ve vzdělávání je psaná pro jeden věk nebo jednu rol
 
 ## Co s ním můžete dělat
 
-Vyberte roli — pečující osoba, učitel v předškolním, základním či středním vzdělávání nebo ve vysokoškolském vzdělávání, vedoucí pracovník, lektor odborného a firemního vzdělávání, student, výzkumník nebo tvůrce politik — poté vývojovou doménu a věkové pásmo a příručka vrátí jeden záznam. Domény jdou od kognitivních základů, znalostí a porozumění, uvažování a metakognice přes jazyk a gramotnost, numerickou gramotnost, kreativitu, jednání a motivaci, emoce, sociální porozumění a interakci až po vztahy. Pásma jdou od 0–2 do 26–40.
+Vyberte roli — pečující osoba, učitel v předškolním, [[k-12|základním či středním vzdělávání]] nebo ve vysokoškolském vzdělávání, [[administrator|vedoucí pracovník]], lektor odborného a firemního vzdělávání, student, výzkumník nebo tvůrce politik — poté vývojovou doménu a věkové pásmo a příručka vrátí jeden záznam. Domény jdou od kognitivních základů, znalostí a porozumění, uvažování a [[metacognition|metakognice]] přes jazyk a gramotnost, numerickou gramotnost, [[creativity|kreativitu]], jednání a motivaci, emoce, sociální porozumění a interakci až po vztahy. Pásma jdou od 0–2 do 26–40.
 
-Každý záznam má stejný tvar: stručné shrnutí, číslovaný soubor doporučení, vývojové procesy a milníky, které výzkum pro daný věk již stanovil, a poté dvě spekulativní sekce — jak může AI bránit a jak může pomáhat — následované další četbou. Rozpracovaný příklad pro 15–17 u uvažování a metakognice doporučuje požádat dospívajícího o první pokus a uvedenou míru jistoty dříve, než se AI povolí, a poté mu nechat využít zpětnou vazbu AI k vlastnímu konceptu k nalezení chybějících důkazů nebo slabých argumentů. Záznamy lze stáhnout jako PDF.
+Každý záznam má stejný tvar: stručné shrnutí, číslovaný soubor doporučení, vývojové procesy a milníky, které výzkum pro daný věk již stanovil, a poté dvě spekulativní sekce — jak může AI bránit a jak může pomáhat — následované další četbou. Rozpracovaný příklad pro 15–17 u uvažování a metakognice doporučuje požádat dospívajícího o první pokus a uvedenou míru jistoty dříve, než se AI povolí, a poté mu nechat využít [[ai-feedback-quality|zpětnou vazbu AI]] k vlastnímu konceptu k nalezení chybějících důkazů nebo slabých argumentů. Záznamy lze stáhnout jako PDF.
 
 ## Pro koho je určen
 
@@ -48,7 +48,7 @@ Učitelé [[early-childhood-elementary-ai-education|raného dětství]] a zákla
 
 ## Poznámky a výhrady
 
-Příručka je upřímná o svém vlastním statutu. Autoři označují záznamy za hypotézy sestavené abduktivním uvažováním z ustálené vývojové vědy a z raného, často malého výzkumu AI — nikoli za definitivní pokyny, protože systematické důkazy o tom, jak AI utváří vyvíjející se mysl, mohou trvat desetiletí. Nástroj modeluje pečlivé uvažování, místo aby vykazoval účinky.
+Příručka je upřímná o svém vlastním statutu. Autoři označují záznamy za hypotézy sestavené abduktivním uvažováním z ustálené [[developmental-psychology|vývojové vědy]] a z raného, často malého výzkumu AI — nikoli za definitivní pokyny, protože systematické důkazy o tom, jak AI utváří vyvíjející se mysl, mohou trvat desetiletí. Nástroj modeluje pečlivé uvažování, místo aby vykazoval účinky.
 
 Pro výuku jsou podstatná dvě další omezení. Doporučení jsou podněty k designu, nikoli otestované intervence; nic na webu nevykazuje výsledek. A struktura věkových pásem vnucuje hrubou mřížku vývoji, který se liší uvnitř pásem, mezi kulturami i mezi kontexty, což příručka sama přiznává.
 

@@ -1,13 +1,13 @@
 ---
 title: "Vibes DIY"
 created: "2026-09-23T17:45:00-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Um construtor de aplicativos em linguagem simples: descreva uma ferramenta pequena em palavras e receba um aplicativo web funcional e compartilhável, com os pacotes React e a CLI subjacentes liberados sob Apache-2.0."
 url: https://vibes.diy/
 source_code: https://github.com/VibesDIY/use-vibes
 author: "The Vibes DIY project"
-resource_type: [application, collection of tools]
+resource_type: [custom app builder, application, collection of tools]
 access: [freemium]
 license: "Apache-2.0"
 last_verified: "2026-09-23"
@@ -28,7 +28,9 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [ai-literacy, open-source, design-thinking, constructivist, learning-design, vibe-coding]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

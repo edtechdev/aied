@@ -1,14 +1,14 @@
 ---
 title: "teacher.dev"
 created: "2026-10-31T13:02:36-04:00"
-updated: "2026-10-31T13:02:36-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Studio isiyo ya faida inayochapisha programu moja ya bure ya darasani kwa kila siku ya mfululizo wa ujenzi wa umma, kuanzia vitengenezo vya michoro ya kuchapishwa hadi safari ya utulivu na pasi ya ukumbi inayofanya kazi ndani ya kifaa."
 url: https://www.teacher.dev/
 source_code: https://github.com/teacherdotdev
 author: "teacher.dev"
 author_url: https://www.teacher.dev/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 license: "Apache-2.0 (the app source code)"
 last_verified: "2026-10-24"
@@ -34,7 +34,9 @@ translation_of: resources/teacher-dev
 source_updated: "2026-10-24T10:44:33-04:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [edtech-platform, accessibility, game-based-learning, student-engagement, special-education, student-ai-interaction, math-education, science-education, physics-education, chemistry-education, stem-education, english-education]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 

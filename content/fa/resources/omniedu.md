@@ -2,7 +2,7 @@
 
 title: "OmniEdu"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "مدل‌های بنیادین باز K–12 در اندازه‌های 4B، 9B و 27B که همراه با آمیزهٔ دستورها، خط لولهٔ داده، پیکربندی ریزتنظیم و یک جعبه‌ابزار ارزیابی منتشر شده‌اند."
 url: https://github.com/haolpku/Omni-Edu
@@ -21,6 +21,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -30,7 +31,9 @@ ai_assist:
 translation_of: "resources/omniedu"
 source_updated: "2026-11-29T02:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
+
 ---
+
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 

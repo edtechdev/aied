@@ -1,14 +1,14 @@
 ---
 title: "Knižnica promptov pre eLearning a ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dve úložiská Sunila Iyera pre inštrukčný dizajn: knižnica 22 kopírovateľných promptov AI, každý označený teóriou učenia, ktorú aplikuje, a ActionMap Prompt Studio, prehliadačový nástroj, ktorý premieňa cieľ výkonu a SOP na JSON prompt a vykreslí odpoveď modelu v pevnej prístupnej škrupine."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-**Knižnica promptov pre eLearning** je úložisko na GitHub od Sunila Iyera, ktoré zbiera [[prompt-engineering|prompty AI]] napísané pre inštrukčných dizajnérov, vývojárov eLearningu a manažérov projektov L&D. 22 súborov promptov leží v 7 priečinkoch kategórií — inštrukčný dizajn, tvorba obsahu, Articulate Storyline a Rise, hodnotenie, riadenie projektov, QA a revízia a médiá tvorené AI. Každý súbor je blok na skopírovanie a vloženie s náhradníkmi v hranatých zátvorkách a každý uvádza teóriu učenia, ktorú aplikuje; sprievodný referenčný dokument uvádza 60 teórií v 6 rodinách. Autorovo stanovisko je, že všeobecné prompty dávajú obsah, ktorý vyzerá ako výučbový, no nie je zakorenený v tom, ako sa ľudia učia, a že označenie každého promptu pomenovanou teóriou je to, čo robí súbor použiteľným.
+**Knižnica promptov pre eLearning** je úložisko na GitHub od Sunila Iyera, ktoré zbiera [[prompt-engineering|prompty AI]] napísané pre inštrukčných dizajnérov, vývojárov eLearningu a manažérov projektov L&D. 22 súborov promptov leží v 7 priečinkoch kategórií — [[learning-design|inštrukčný dizajn]], tvorba obsahu, Articulate Storyline a Rise, hodnotenie, riadenie projektov, QA a revízia a médiá tvorené AI. Každý súbor je blok na skopírovanie a vloženie s náhradníkmi v hranatých zátvorkách a každý uvádza [[learning-theories|teóriu učenia]], ktorú aplikuje; sprievodný referenčný dokument uvádza 60 teórií v 6 rodinách. Autorovo stanovisko je, že všeobecné prompty dávajú obsah, ktorý vyzerá ako výučbový, no nie je zakorenený v tom, ako sa ľudia učia, a že označenie každého promptu pomenovanou teóriou je to, čo robí súbor použiteľným.
 
-**ActionMap Prompt Studio** je prehliadačový spoločník toho istého autora na adrese [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Preberá cieľ výkonu a zdrojovú procedúru, vyberá primárnu a sekundárnu teóriu z toho istého súboru 60 teórií a zostavuje hlavný prompt, ktorého výstup je obmedzený na JSON. Prompt sa ručne skopíruje do Gemini, Claude alebo ChatGPT; odpoveď sa vloží späť; a pevná škrupina kurzu ju vykreslí do jediného samostatného súboru `.html`. Nič nebeží na serveri a nie je zapojený žiadny API kľúč.
+**ActionMap Prompt Studio** je prehliadačový spoločník toho istého autora na adrese [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Preberá cieľ výkonu a zdrojovú procedúru, vyberá primárnu a sekundárnu teóriu z toho istého súboru 60 teórií a zostavuje hlavný prompt, ktorého výstup je obmedzený na JSON. Prompt sa ručne skopíruje do Gemini, Claude alebo [[generative-ai|ChatGPT]]; odpoveď sa vloží späť; a pevná škrupina kurzu ju vykreslí do jediného samostatného súboru `.html`. Nič nebeží na serveri a nie je zapojený žiadny API kľúč.
 
 ## Čo s tým môžete robiť
 
@@ -49,7 +51,7 @@ Výstupom je jediný súbor HTML, ktorý sa podľa README hodí na webhosting, v
 
 ## Pre koho je to určené
 
-Pre inštrukčných dizajnérov a vývojárov vzdelávacej technológie, ktorí chcú východiskový bod označený teóriou namiesto prázdneho poľa promptu, a pre tímy L&D, ktoré budujú kurzy v Articulate Rise alebo Storyline. Hodí sa tomu, kto už vie, ktorá teória sa hodí na projekt, a chce kostru promptu. Je to súbor pre profesionálnu výrobu zameraný na učenie dospelých a v pracovnom prostredí, nie triedny nástroj pre študentov.
+Pre inštrukčných dizajnérov a vývojárov vzdelávacej technológie, ktorí chcú východiskový bod označený teóriou namiesto prázdneho poľa promptu, a pre tímy L&D, ktoré budujú kurzy v Articulate Rise alebo Storyline. Hodí sa tomu, kto už vie, ktorá teória sa hodí na projekt, a chce kostru promptu. Je to súbor pre profesionálnu výrobu zameraný na učenie dospelých a v [[professional-training|pracovnom prostredí]], nie triedny nástroj pre študentov.
 
 Štúdio sa hodí tomu istému človeku v neskoršej fáze, keď je výstupom scenár, a nie dokument. Vyžaduje zdrojovú procedúru, takže je to nástroj pre pracovisko alebo compliance skôr, než je nástrojom na vyučovanie.
 

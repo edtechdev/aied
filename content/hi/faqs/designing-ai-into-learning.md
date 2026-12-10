@@ -1,10 +1,11 @@
 ---
 title: "एआई को सीखने के अनुभव में कैसे डिज़ाइन किया जाना चाहिए?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-03T01:45:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [designing-educational-ai-software, developing-ai-tutor]
 connected_videos: [ai-adapted-learning-designer]
+audience: [instructional designers, instructors]
 connected_podcasts: [friction-is-your-friend]
 weight: 72
 foundations: [learning-design, reducing-ai-misuse]
@@ -30,7 +31,9 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

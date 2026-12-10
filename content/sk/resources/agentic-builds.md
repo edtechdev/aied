@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Čo s tým môžete robiť
 
-Kolekciu organizuje šesť ciest. Samostatné učebné aplikácie sú jedna sústredená aktivita, ktorú študent otvorí, prejde a exportuje — *Pause Before You Prompt* žiada kritické zdroje a otázky, na ktorých záleží pred použitím AI, a *Sentence Sound Lab* robí dĺžku viet počuteľnou. Herné aplikácie a simulácie idú od *Career Futures*, rozhodovacej hry o vystavení AI a práci napájanej živými dátami, po *The AI Midway*, karneval improvizovaných a protirečivých reakcií vysokého školstva na AI. Výskumné buildy a buildy nad externými dátami čerpajú z API a archívov: *The Complaint Atlas* číta naratívy sťažností na študentské pôžičky z CFPB cez model Jev od TypeSafe AI a *Body of Evidence* sa pýta „ako to viete?“ naprieč deviatimi telesnými systémami. [[desirable-difficulties|Žiaduce ťažkosti]] zhromažďujú buildy, ktoré študentov zámerne spomaľujú — *Omelas: The Classroom Walk*, *The Focus Classroom*, terénne vydanie Hemingwayovej *Big Two-Hearted River*. Nástroje pre fakulty a dizajn kurzov zahŕňajú tvorcu usmernení k zadaniam, ktorý produkuje HTML pripravené pre Blackboard. [Galéria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) pridáva vyhľadávanie, značky „blízko mojej predstavy“ a formulár žiadostí o build, takže kolekcia slúži zároveň ako vstup pre dizajn.
+Kolekciu organizuje šesť ciest. Samostatné učebné aplikácie sú jedna sústredená aktivita, ktorú študent otvorí, prejde a exportuje — *Pause Before You Prompt* žiada kritické zdroje a otázky, na ktorých záleží pred použitím AI, a *Sentence Sound Lab* robí dĺžku viet počuteľnou. Herné aplikácie a [[simulation|simulácie]] idú od *Career Futures*, rozhodovacej hry o vystavení AI a práci napájanej živými dátami, po *The AI Midway*, karneval improvizovaných a protirečivých reakcií [[higher-ed|vysokého školstva]] na AI. Výskumné buildy a buildy nad externými dátami čerpajú z API a archívov: *The Complaint Atlas* číta naratívy sťažností na študentské pôžičky z CFPB cez model Jev od TypeSafe AI a *Body of Evidence* sa pýta „ako to viete?“ naprieč deviatimi telesnými systémami. [[desirable-difficulties|Žiaduce ťažkosti]] zhromažďujú buildy, ktoré študentov zámerne spomaľujú — *Omelas: The Classroom Walk*, *The Focus Classroom*, terénne vydanie Hemingwayovej *Big Two-Hearted River*. Nástroje pre fakulty a dizajn kurzov zahŕňajú tvorcu usmernení k zadaniam, ktorý produkuje HTML pripravené pre Blackboard. [Galéria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) pridáva vyhľadávanie, značky „blízko mojej predstavy“ a formulár žiadostí o build, takže kolekcia slúži zároveň ako vstup pre dizajn.
 
 ## Pre koho je určený
 

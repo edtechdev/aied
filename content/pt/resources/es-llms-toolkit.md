@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
@@ -31,7 +31,7 @@ ai_assist:
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
 
-**ES-LLMs Research Toolkit** é o repositório oficial de reprodutibilidade da arquitetura de [[intelligent-tutoring|tutoria inteligente]] descrita em [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], que separa as decisões pedagógicas da redação de uma resposta. O código é licenciado sob MIT e organizado como um kit de pesquisa, e não como um tutor implantável: ele contém o orquestrador baseado em regras e agentes especializados, um benchmark de segurança pedagógica com 24 cenários, um simulador Monte Carlo com quatro arquétipos de estudantes sintéticos, um juiz multi-LLM com rubrica de sete dimensões e os materiais de avaliação humana usados no artigo.
+**ES-LLMs Research Toolkit** é o repositório oficial de reprodutibilidade da arquitetura de [[intelligent-tutoring|tutoria inteligente]] descrita em [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], que separa as decisões [[pedagogy|pedagógicas]] da redação de uma resposta. O código é licenciado sob MIT e organizado como um kit de pesquisa, e não como um tutor implantável: ele contém o orquestrador baseado em regras e agentes especializados, um benchmark de [[pedagogical-safety|segurança pedagógica]] com 24 cenários, um [[simulation|simulador]] Monte Carlo com quatro arquétipos de estudantes sintéticos, um juiz multi-LLM com rubrica de sete dimensões e os materiais de avaliação humana usados no artigo.
 
 ## O que você pode fazer com ele
 
@@ -39,7 +39,7 @@ A pasta `benchmark` guarda o conjunto de segurança de 24 cenários, incluindo c
 
 ## Para quem é
 
-Pesquisadores que querem reproduzir ou contestar as comparações do artigo, e desenvolvedores que constroem um tutor [[llm|LLM]] com muitas restrições e querem um exemplo resolvido de orquestrador determinístico com uma única etapa de renderização. Designers instrucionais podem ler as regras e rubricas para ver como é uma política de tutoria [[agentic-ai|multiagente]] auditável, mas o repositório não é um aplicativo pronto para um curso.
+Pesquisadores que querem reproduzir ou contestar as comparações do artigo, e desenvolvedores que constroem um tutor [[llm|LLM]] com muitas restrições e querem um exemplo resolvido de orquestrador determinístico com uma única etapa de renderização. Designers instrucionais podem ler as regras e [[rubrics|rubricas]] para ver como é uma política de tutoria [[agentic-ai|multiagente]] auditável, mas o repositório não é um aplicativo pronto para um curso.
 
 ## Observações e ressalvas
 

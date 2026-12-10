@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:41:17-05:00"
-updated: "2026-11-29T11:41:17-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Открытые базовые модели для K–12 размером 4B, 9B и 27B, выпущенные вместе с набором инструкций, конвейером подготовки данных, конфигурацией дообучения и инструментарием для оценки."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
@@ -45,4 +48,4 @@ ai_assist:
 
 ## Примечания и оговорки
 
-Код под лицензией Apache-2.0; веса и каждый сторонний набор данных и бенчмарк сохраняют собственные лицензии, поэтому коммерческое развёртывание требует отдельной проверки. Меньший объём загрузки FP8 не гарантирует меньший объём памяти при обслуживании — Transformers может распаковывать поблочные веса FP8 при загрузке, поэтому репозиторий и указывает на vLLM для этого формата, а визуальный энкодер остаётся неквантованным. Авторы заявляют, что баллы [[benchmark|бенчмарка]] не доказывают прироста обучения в классе и что результаты нуждаются в проверке преподавателем перед использованием с последствиями. Их собственные результаты неровные: проприетарная модель по-прежнему лидирует по доле побед в скаффолдинге, а диагностика состояния знаний упирается в потолок около 54%.
+Код под лицензией Apache-2.0; веса и каждый сторонний набор данных и бенчмарк сохраняют собственные лицензии, поэтому коммерческое развёртывание требует отдельной проверки. Меньший объём загрузки FP8 не гарантирует меньший объём памяти при обслуживании — Transformers может распаковывать поблочные веса FP8 при загрузке, поэтому репозиторий и указывает на vLLM для этого формата, а визуальный энкодер остаётся неквантованным. Авторы заявляют, что баллы [[benchmark|бенчмарка]] не доказывают [[learning-gains|прироста обучения]] в классе и что результаты нуждаются в проверке преподавателем перед использованием с последствиями. Их собственные результаты неровные: проприетарная модель по-прежнему лидирует по доле побед в скаффолдинге, а диагностика состояния знаний упирается в потолок около 54%.

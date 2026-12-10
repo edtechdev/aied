@@ -1,13 +1,13 @@
 ---
 title: "AI + OER Case Studies: A DOERS Project"
 created: "2026-10-31T13:02:36-04:00"
-updated: "2026-10-31T13:02:36-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mkusanyo wa wazi wa tafiti kumi na moja za kesi kuhusu mahali ambapo AI ya kizalishaji inakutana na rasilimali huria za elimu katika elimu ya juu, katika sehemu tatu zenye vipaumbele vinne vya sera, ukihusu mwongozo wa ngazi ya mfumo, maendeleo ya kitaalamu, marekebisho ya vitabu na mazoezi ya darasani."
 url: https://open.library.okstate.edu/ai-oercasestudies/
 author: "Kathy Essmiller (editor), with 22 contributing authors"
 author_url: https://open.library.okstate.edu/ai-oercasestudies/front-matter/about-doers/
-resource_type: [ebook or guide, case study collection]
+resource_type: [case study collection, ebook or guide]
 access: [free]
 license: "CC BY 4.0 for the collection, with a separate Creative Commons license chosen by each author"
 last_verified: "2026-10-28"
@@ -30,7 +30,9 @@ translation_of: resources/okstate-ai-oer-case-studies-doers-2026
 source_updated: "2026-10-28T19:59:58-04:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [open-education, generative-ai, educational-policy-ai, change-management, ai-literacy]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 

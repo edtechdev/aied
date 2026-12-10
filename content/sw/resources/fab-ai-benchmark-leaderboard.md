@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ubao wa alama wa modeli kwa benchmarks za elimu zinazolenga nchi zenye kipato cha chini na cha kati, ukishughulikia ufundishaji, ujuzi wa msingi wa kusoma na kuandika, SEND, hisabati ya kuona na utendaji wa lugha nyingi, ukiwa na safu wima za bei na uzito huria."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Fab AI hutathmini modeli kwenye kazi za elimu zilizo muhimu pale ambapo bajeti, kipimo data na ufunikaji wa lugha vimebanwa katika [[global-south|nchi zenye kipato cha chini na cha kati]] ambazo benchmark imejengwa kwa ajili yake, na huchapisha matokeo kama ubao wa alama unaoweza kupangwa badala ya karatasi ya utafiti. Jedwali kuu hupanga alama benchmark ya ufundishaji pamoja na SEND, hisabati ya kuona na uwazaji wa kuona, ikiwa na vichupo tofauti vya ufundishaji wa lugha nyingi, ujuzi wa msingi wa kusoma na kuandika na tathmini ya kusoma kwa sauti.
+Fab AI hutathmini modeli kwenye kazi za elimu zilizo muhimu pale ambapo bajeti, kipimo data na ufunikaji wa lugha vimebanwa katika [[global-south|nchi zenye kipato cha chini na cha kati]] ambazo benchmark imejengwa kwa ajili yake, na huchapisha matokeo kama ubao wa alama unaoweza kupangwa badala ya karatasi ya utafiti. Jedwali kuu hupanga alama benchmark ya [[pedagogy|ufundishaji]] pamoja na SEND, hisabati ya kuona na uwazaji wa kuona, ikiwa na vichupo tofauti vya ufundishaji wa lugha nyingi, ujuzi wa msingi wa kusoma na kuandika na tathmini ya kusoma kwa sauti.
 
 ## Unachoweza kufanya nacho
 
-Linganisha takriban modeli 300 kwenye alama za ufundishaji ambazo kwa sasa zinaanzia kwenye tisini za mwanzoni hadi 21%, kisha panga kwa kile ambacho wizara ya elimu inapaswa kupima kweli: bei kwa tokeni milioni moja, idadi ya vigezo, uzito huria na tarehe ya kutolewa. Msambao wa chini ndio sehemu yenye manufaa. Modeli huria za chini ya 2B ziko kati ya 21% na 43% kwenye benchmark ya ufundishaji huku modeli za kisasa zikiwa kwenye tisini za mwanzoni, jambo linalogeza "je, tunaweza kuendesha hii nje ya mtandao kwenye maunzi ya bei nafuu" kuwa mabadilishano yaliyopimwa kwa namba badala ya kubahatisha.
+Linganisha takriban modeli 300 kwenye alama za ufundishaji ambazo kwa sasa zinaanzia kwenye tisini za mwanzoni hadi 21%, kisha panga kwa kile ambacho wizara ya elimu inapaswa kupima kweli: bei kwa tokeni milioni moja, idadi ya vigezo, [[open-source|uzito huria]] na tarehe ya kutolewa. Msambao wa chini ndio sehemu yenye manufaa. Modeli huria za chini ya 2B ziko kati ya 21% na 43% kwenye benchmark ya ufundishaji huku modeli za kisasa zikiwa kwenye tisini za mwanzoni, jambo linalogeza "je, tunaweza kuendesha hii nje ya mtandao kwenye maunzi ya bei nafuu" kuwa mabadilishano yaliyopimwa kwa namba badala ya kubahatisha.
 
-Kichupo cha ufundishaji wa [[multilingual-learning|lugha nyingi]] ndio sababu ya kuweka alama kwenye ukurasa huu. Benchmarks nyingi za elimu ni za Kiingereza pekee, na swali la iwapo ufundishaji wa modeli hunusurika tafsiri ndilo swali haswa ambalo wizara katika mfumo wa lugha nyingi inahitaji kujibiwa. Data inaweza kupakuliwa kama CSV, kwa hivyo ulinganisho unaweza kuendeshwa upya kwenye kompyuta yako.
+Kichupo cha ufundishaji wa [[multilingual-learning|lugha nyingi]] ndio sababu ya kuweka alama kwenye ukurasa huu. [[benchmark|Benchmarks]] nyingi za elimu ni za Kiingereza pekee, na swali la iwapo ufundishaji wa modeli hunusurika tafsiri ndilo swali haswa ambalo wizara katika mfumo wa lugha nyingi inahitaji kujibiwa. Data inaweza kupakuliwa kama CSV, kwa hivyo ulinganisho unaweza kuendeshwa upya kwenye kompyuta yako.
 
 ## Ni kwa nani
 

@@ -1,7 +1,7 @@
 ---
 title: "Fab AI benchmark leaderboard"
 created: "2026-11-17T06:39:43-05:00"
-updated: "2026-11-17T13:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een modelleaderboard voor onderwijsbenchmarks gericht op lage- en middeninkomenslanden, met aandacht voor pedagogiek, basisgeletterdheid, SEND, visuele wiskunde en meertalige prestaties, en met kolommen voor prijs en open gewichten."
 url: https://www.fab-ai.org/benchmarks
@@ -26,13 +26,13 @@ connected_concepts: [benchmark, digital-divide, equity-in-ai-education]
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-Fab AI evalueert modellen op onderwijstaken die ertoe doen waar budgetten, bandbreedte en taaldekking beperkt zijn in de [[global-south|lage- en middeninkomenslanden]] waarvoor de benchmark is gebouwd, en publiceert de resultaten als een sorteerbaar leaderboard in plaats van een paper. De kerntabel scoort een pedagogiekbenchmark naast SEND, visuele wiskunde en visueel redeneren, met aparte tabbladen voor meertalige pedagogiek, basisgeletterdheid en de beoordeling van hardop lezen.
+Fab AI evalueert modellen op onderwijstaken die ertoe doen waar budgetten, bandbreedte en taaldekking beperkt zijn in de [[global-south|lage- en middeninkomenslanden]] waarvoor de benchmark is gebouwd, en publiceert de resultaten als een sorteerbaar leaderboard in plaats van een paper. De kerntabel scoort een [[pedagogy|pedagogiekbenchmark]] naast SEND, visuele wiskunde en visueel redeneren, met aparte tabbladen voor meertalige pedagogiek, basisgeletterdheid en de beoordeling van hardop lezen.
 
 ## Wat u ermee kunt doen
 
-Vergelijk ongeveer 300 modellen op pedagogiekscores die momenteel lopen van de lage negentig tot 21%, en sorteer vervolgens op wat een onderwijsministerie daadwerkelijk moet afwegen: prijs per miljoen tokens, aantal parameters, open gewichten en releasedatum. De spreiding aan de onderkant is het nuttige deel. Open modellen onder de 2B zitten tussen 21% en 43% op de pedagogiekbenchmark, terwijl frontiermodellen in de lage negentig zitten, waardoor "kunnen we dit offline draaien op goedkope hardware" een gekwantificeerde afweging wordt in plaats van een gok.
+Vergelijk ongeveer 300 modellen op pedagogiekscores die momenteel lopen van de lage negentig tot 21%, en sorteer vervolgens op wat een onderwijsministerie daadwerkelijk moet afwegen: prijs per miljoen tokens, aantal parameters, [[open-source|open gewichten]] en releasedatum. De spreiding aan de onderkant is het nuttige deel. Open modellen onder de 2B zitten tussen 21% en 43% op de pedagogiekbenchmark, terwijl frontiermodellen in de lage negentig zitten, waardoor "kunnen we dit offline draaien op goedkope hardware" een gekwantificeerde afweging wordt in plaats van een gok.
 
-Het tabblad [[multilingual-learning|meertalige]] pedagogiek is de reden om de pagina te bookmarken. De meeste onderwijsbenchmarks zijn alleen Engelstalig, en de vraag of de pedagogiek van een model een vertaling overleeft, is precies de vraag die een ministerie in een meertalig systeem beantwoord moet krijgen. De data zijn downloadbaar als CSV, zodat de vergelijkingen lokaal opnieuw kunnen worden uitgevoerd.
+Het tabblad [[multilingual-learning|meertalige]] pedagogiek is de reden om de pagina te bookmarken. De meeste [[benchmark|onderwijsbenchmarks]] zijn alleen Engelstalig, en de vraag of de pedagogiek van een model een vertaling overleeft, is precies de vraag die een ministerie in een meertalig systeem beantwoord moet krijgen. De data zijn downloadbaar als CSV, zodat de vergelijkingen lokaal opnieuw kunnen worden uitgevoerd.
 
 ## Voor wie het is
 

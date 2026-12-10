@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
@@ -31,7 +31,7 @@ ai_assist:
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-**ES-LLMs-tutkimustyökalupakki** on virallinen toistettavuusrepositorio [[intelligent-tutoring|älykkään opastuksen]] arkkitehtuurille, joka on kuvattu julkaisussa [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] ja joka erottaa pedagogiset päätökset vastauksen sanamuodosta. Koodi on MIT-lisensoitu ja järjestetty tutkimustyökalupakiksi eikä käyttöön otettavaksi ohjaajaksi: se sisältää sääntöpohjaisen orkestraattorin ja erikoistuneet agentit, 24 skenaarion pedagogisen turvallisuusvertailun, Monte Carlo -simulaattorin, jossa on neljä synteettistä opiskelijatyyppiä, monimallituomarin seitsemän ulottuvuuden ruudukolla sekä paperissa käytetyt ihmisarviointimateriaalit.
+**ES-LLMs-tutkimustyökalupakki** on virallinen toistettavuusrepositorio [[intelligent-tutoring|älykkään opastuksen]] arkkitehtuurille, joka on kuvattu julkaisussa [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] ja joka erottaa [[pedagogy|pedagogiset]] päätökset vastauksen sanamuodosta. Koodi on MIT-lisensoitu ja järjestetty tutkimustyökalupakiksi eikä käyttöön otettavaksi ohjaajaksi: se sisältää sääntöpohjaisen orkestraattorin ja erikoistuneet agentit, 24 skenaarion [[pedagogical-safety|pedagogisen turvallisuusvertailun]], Monte Carlo -[[simulation|simulaattorin]], jossa on neljä synteettistä opiskelijatyyppiä, monimallituomarin seitsemän ulottuvuuden ruudukolla sekä paperissa käytetyt ihmisarviointimateriaalit.
 
 ## Mitä sillä voi tehdä
 
@@ -39,7 +39,7 @@ ai_assist:
 
 ## Kenelle se on tarkoitettu
 
-Tutkijoille, jotka haluavat toistaa tai kyseenalaistaa paperin vertailut, ja kehittäjille, jotka rakentavat rajoiterikasta [[llm|LLM]]-ohjaajaa ja haluavat valmiin esimerkin deterministisestä orkestraattorista, jossa on yksi renderöintivaihe. Opetussuunnittelijat voivat lukea säännöt ja ruudukot nähdäkseen, miltä auditoitava [[agentic-ai|moniagenttinen]] tutorointikäytäntö näyttää, mutta repositorio ei ole kurssivalmis sovellus.
+Tutkijoille, jotka haluavat toistaa tai kyseenalaistaa paperin vertailut, ja kehittäjille, jotka rakentavat rajoiterikasta [[llm|LLM]]-ohjaajaa ja haluavat valmiin esimerkin deterministisestä orkestraattorista, jossa on yksi renderöintivaihe. Opetussuunnittelijat voivat lukea säännöt ja [[rubrics|ruudukot]] nähdäkseen, miltä auditoitava [[agentic-ai|moniagenttinen]] tutorointikäytäntö näyttää, mutta repositorio ei ole kurssivalmis sovellus.
 
 ## Huomioita ja varauksia
 

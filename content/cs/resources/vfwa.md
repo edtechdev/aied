@@ -1,7 +1,7 @@
 ---
 title: "Hlasově orientované písemné hodnocení"
 created: "2026-11-12T13:39:44-05:00"
-updated: "2026-11-16T19:19:31-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dvoufázový model hodnocení a implementační příručka: pozorovaný, neznámkovaný záznam uvažování studenta nad neznámým zadáním, po němž následuje známkovaná písemná práce vypracovaná doma s neomezeným použitím nástrojů AI, propojená s první fází důkazním úsudkem, s podmíněnou ústní obhajobou (viva) v případech, kdy je toto propojení nejasné."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Text, který za tím stojí, je preprint na OSF, odkazovaný ze stejné stránky
 
 ## Pro koho je určen
 
-Vedoucí programů a modulů ve vysokoškolském vzdělávání, kteří chtějí, aby rozsáhlejší psaní stále něco vážilo, ale už nevěří závěrečné eseji jako důkazu uvažování: právo, zdravotnické vědy, humanitní obory a každá disciplína, v níž je úloha divergentní, nikoli s jedinou správnou odpovědí. Kdo navrhuje hodnocení a hledá alternativu k [[ai-detection|detekci]], najde zde argument vyslovený otevřeně. Nehodí se tam, kde je výsledkem učení zvládnutí psané angličtiny, rétorický výkon nebo ovládnutí žánru, protože ty je třeba hodnotit přímo a bezpečně.
+Vedoucí programů a modulů ve [[higher-ed|vysokoškolském vzdělávání]], kteří chtějí, aby rozsáhlejší psaní stále něco vážilo, ale už nevěří závěrečné eseji jako důkazu uvažování: právo, zdravotnické vědy, humanitní obory a každá disciplína, v níž je úloha divergentní, nikoli s jedinou správnou odpovědí. Kdo navrhuje hodnocení a hledá alternativu k [[ai-detection|detekci]], najde zde argument vyslovený otevřeně. Nehodí se tam, kde je výsledkem učení zvládnutí psané angličtiny, rétorický výkon nebo ovládnutí žánru, protože ty je třeba hodnotit přímo a bezpečně.
 
 ## Poznámky a výhrady
 

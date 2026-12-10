@@ -1,7 +1,7 @@
 ---
 title: "AI Tutor Pro dan AI Teaching Assistant Pro"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dua aplikasi web AI percuma tanpa pendaftaran daripada Contact North: AI Tutor Pro untuk pembelajaran dan latihan pelajar, dan AI Teaching Assistant Pro untuk pensyarah membina soalan, silibus, Learning Shorts dan slaid."
 url: https://www.aitutorpro.ca/
@@ -29,7 +29,7 @@ connected_concepts: [generative-ai, intelligent-tutoring, conversational-ai, aut
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-**AI Tutor Pro** ([aitutorpro.ca](https://www.aitutorpro.ca/)) dan **AI Teaching Assistant Pro** ([aiteachingassistantpro.ca](https://www.aiteachingassistantpro.ca/)) ialah dua aplikasi web percuma daripada Contact North | Contact Nord, sebuah rangkaian pendidikan jarak jauh bukan untung di Ontario. Kedua-duanya berkongsi reka bentuk tanpa pendaftaran, dasar privasi dan bahagian belakang ChatGPT, tetapi menghadapi pengguna yang berbeza: AI Tutor Pro ialah ruang [[intelligent-tutoring|tutorial]] tempat pelajar membincangkan sesuatu topik, menyemak apa yang mereka tahu dan membina panduan belajar, manakala AI Teaching Assistant Pro ialah ruang penghasilan tempat pensyarah menjana soalan aneka pilihan dan esei, merangka silibus dan nota pengajaran, serta menyusun video pembelajaran pendek. Kerana kedua-duanya berjalan dalam pelayar tanpa akaun dan menyokong lebih daripada 25 bahasa, ia luar biasa mudah dicuba bersama sesuatu kelas sebelum memutuskan sama ada mahu membenamkannya dalam LMS.
+**AI Tutor Pro** ([aitutorpro.ca](https://www.aitutorpro.ca/)) dan **AI Teaching Assistant Pro** ([aiteachingassistantpro.ca](https://www.aiteachingassistantpro.ca/)) ialah dua aplikasi web percuma daripada Contact North | Contact Nord, sebuah rangkaian pendidikan jarak jauh bukan untung di Ontario. Kedua-duanya berkongsi reka bentuk tanpa pendaftaran, dasar privasi dan bahagian belakang [[generative-ai|ChatGPT]], tetapi menghadapi pengguna yang berbeza: AI Tutor Pro ialah ruang [[intelligent-tutoring|tutorial]] tempat pelajar membincangkan sesuatu topik, menyemak apa yang mereka tahu dan membina panduan belajar, manakala AI Teaching Assistant Pro ialah ruang penghasilan tempat pensyarah menjana soalan aneka pilihan dan esei, merangka silibus dan nota pengajaran, serta menyusun video pembelajaran pendek. Kerana kedua-duanya berjalan dalam pelayar tanpa akaun dan menyokong lebih daripada 25 bahasa, ia luar biasa mudah dicuba bersama sesuatu kelas sebelum memutuskan sama ada mahu membenamkannya dalam LMS.
 
 ## Apa yang anda boleh lakukan dengannya
 
@@ -39,10 +39,10 @@ AI Teaching Assistant Pro menukar bahan kursus menjadi artifak pengajaran: bank 
 
 ## Untuk siapa
 
-Pelajar dalam pengajian tinggi dan pembelajaran dewasa ialah khalayak utama AI Tutor Pro, terutamanya mereka yang bersiap untuk peperiksaan atau mengharungi konsep sukar tanpa tutor. Pensyarah, pereka pengajaran dan pemaju fakulti ialah khalayak AI Teaching Assistant Pro, terutamanya apabila masa penyediaan kursus menjadi kekangan yang mengikat. Kedua-duanya boleh digunakan sebagai pasangan: pensyarah menjana soalan latihan dan silibus dengan satu, dan pelajar mengharungi topik yang terhasil dengan yang lain.
+Pelajar dalam [[higher-ed|pengajian tinggi]] dan [[adult-learning|pembelajaran dewasa]] ialah khalayak utama AI Tutor Pro, terutamanya mereka yang bersiap untuk peperiksaan atau mengharungi konsep sukar tanpa tutor. Pensyarah, pereka pengajaran dan pemaju fakulti ialah khalayak AI Teaching Assistant Pro, terutamanya apabila masa penyediaan kursus menjadi kekangan yang mengikat. Kedua-duanya boleh digunakan sebagai pasangan: pensyarah menjana soalan latihan dan silibus dengan satu, dan pelajar mengharungi topik yang terhasil dengan yang lain.
 
 Owston (2026), menulis sebagai salah seorang pembangun, menggariskan rasional reka bentuk bagi tiga mod AI Tutor Pro dan menghuraikan tiga corak penggunaan dalam [artikel jurnal tersebut](/articles/owston-ai-tutor-pro-pedagogy-privacy-trust-2026/).
 
 ## Nota dan kaveat
 
-Kedua-dua aplikasi itu percuma dan tidak memerlukan maklumat peribadi, tetapi "peribadi dan tanpa nama" tidak sama dengan "tiada data": dasar Contact North menyatakan ia mengumpul log interaksi ChatGPT dan data Google Analytics, menyimpannya di pelayan di Kanada, tidak membenarkan OpenAI melatih model dengannya, dan berkongsi data interaksi dengan OpenAI, yang menyimpannya sehingga 30 hari. AI Tutor Pro tidak disyorkan untuk pengguna bawah 18 tahun tanpa kebenaran ibu bapa atau penjaga. Kiraan interaksi vendor itu ialah angka pemasaran mereka sendiri, bukan data penggunaan bebas, dan label beta pada Pembina Slaid bermaksud outputnya wajar diperiksa sebelum digunakan di bilik darjah. Tiada lesen sumber terbuka dinyatakan, jadi kodnya tidak tersedia untuk pengubahsuaian institusi.
+Kedua-dua aplikasi itu percuma dan tidak memerlukan maklumat peribadi, tetapi "peribadi dan tanpa nama" tidak sama dengan "tiada data": dasar Contact North menyatakan ia mengumpul log interaksi ChatGPT dan data Google Analytics, menyimpannya di pelayan di Kanada, tidak membenarkan OpenAI melatih model dengannya, dan berkongsi data interaksi dengan OpenAI, yang menyimpannya sehingga 30 hari. AI Tutor Pro tidak disyorkan untuk pengguna bawah 18 tahun tanpa kebenaran ibu bapa atau penjaga. Kiraan interaksi vendor itu ialah angka pemasaran mereka sendiri, bukan data penggunaan bebas, dan label beta pada Pembina Slaid bermaksud outputnya wajar diperiksa sebelum digunakan di bilik darjah. Tiada lesen [[open-source|sumber terbuka]] dinyatakan, jadi kodnya tidak tersedia untuk pengubahsuaian institusi.

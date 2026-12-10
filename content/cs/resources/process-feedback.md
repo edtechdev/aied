@@ -5,7 +5,7 @@ type: resource
 summary: "Bezplatná procesní alternativa k detekci AI: zaznamenává, jak text vznikl, a mění to ve zprávu pro rozhovor o učení, nikoli v rozsudek."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -17,7 +17,7 @@ confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
-updated: "2026-11-29T15:36:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 

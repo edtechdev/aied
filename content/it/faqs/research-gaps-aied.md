@@ -2,6 +2,7 @@
 title: "Quali sono le lacune notevoli nella letteratura di ricerca sull'IA nell'istruzione?"
 created: "2026-10-14T22:40:00-04:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+audience: [researchers, instructors]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -12,7 +13,7 @@ research_method: [literature review]
 level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, research-methods-aied]
-updated: "2026-11-15T15:46:40-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: faqs/research-gaps-aied
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 

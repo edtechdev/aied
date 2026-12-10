@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Bu kaynakla neler yapılabilir
 
-Koleksiyonu altı yol düzenler. Bağımsız öğrenme uygulamaları, öğrencinin açıp üzerinde çalıştığı ve dışa aktardığı tek bir odaklı etkinliktir — *Pause Before You Prompt*, YZ kullanmadan önce eleştirel kaynakları ve önemli soruları sorar; *Sentence Sound Lab* ise cümle uzunluğunu duyulabilir kılar. Oyunlaştırılmış uygulamalar ve simülasyonlar, YZ'ye maruz kalma ve emek üzerine canlı verilerle beslenen bir karar oyunu olan *Career Futures*'tan, yükseköğretimin YZ'ye verdiği doğaçlama ve çelişkili yanıtların panayırı olan *The AI Midway*'e uzanır. Araştırma ve dış veri yapımları API'lerden ve arşivlerden beslenir: *The Complaint Atlas*, CFPB öğrenci kredisi şikayet anlatılarını TypeSafe AI'ın Jev modeli üzerinden okur; *Body of Evidence* ise dokuz vücut sistemi boyunca "bunu nereden biliyorsunuz?" diye sorar. [[desirable-difficulties|İstenen zorluklar]], öğrencileri bilinçli olarak yavaşlatan yapımları bir araya getirir — *Omelas: The Classroom Walk*, *The Focus Classroom*, Hemingway'in *Big Two-Hearted River*'ının bir saha baskısı. Öğretim elemanı ve ders tasarımı araçları arasında Blackboard'a hazır HTML üreten bir ödev yönergesi oluşturucu vardır. [Galeri](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) arama, "fikrime yakın" etiketleri ve bir yapım talebi formu ekler; böylece koleksiyon aynı zamanda bir tasarım başvuru kapısı işlevi görür.
+Koleksiyonu altı yol düzenler. Bağımsız öğrenme uygulamaları, öğrencinin açıp üzerinde çalıştığı ve dışa aktardığı tek bir odaklı etkinliktir — *Pause Before You Prompt*, YZ kullanmadan önce eleştirel kaynakları ve önemli soruları sorar; *Sentence Sound Lab* ise cümle uzunluğunu duyulabilir kılar. Oyunlaştırılmış uygulamalar ve [[simulation|simülasyonlar]], YZ'ye maruz kalma ve emek üzerine canlı verilerle beslenen bir karar oyunu olan *Career Futures*'tan, [[higher-ed|yükseköğretimin]] YZ'ye verdiği doğaçlama ve çelişkili yanıtların panayırı olan *The AI Midway*'e uzanır. Araştırma ve dış veri yapımları API'lerden ve arşivlerden beslenir: *The Complaint Atlas*, CFPB öğrenci kredisi şikayet anlatılarını TypeSafe AI'ın Jev modeli üzerinden okur; *Body of Evidence* ise dokuz vücut sistemi boyunca "bunu nereden biliyorsunuz?" diye sorar. [[desirable-difficulties|İstenen zorluklar]], öğrencileri bilinçli olarak yavaşlatan yapımları bir araya getirir — *Omelas: The Classroom Walk*, *The Focus Classroom*, Hemingway'in *Big Two-Hearted River*'ının bir saha baskısı. Öğretim elemanı ve ders tasarımı araçları arasında Blackboard'a hazır HTML üreten bir ödev yönergesi oluşturucu vardır. [Galeri](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) arama, "fikrime yakın" etiketleri ve bir yapım talebi formu ekler; böylece koleksiyon aynı zamanda bir tasarım başvuru kapısı işlevi görür.
 
 ## Kimler için
 

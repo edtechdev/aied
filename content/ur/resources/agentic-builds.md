@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## اس سے آپ کیا کر سکتے ہیں
 
-چھ راستے مجموعے کو منظم کرتے ہیں۔ الگ کھڑی ہونے والی سیکھنے کی ایپس ایک ہی مرکوز سرگرمی ہیں جسے طالب علم کھولتا ہے، کر گزرتا ہے اور برآمد کرتا ہے — *Pause Before You Prompt* AI استعمال سے پہلے تنقیدی ماخذ اور وہ سوالات مانگتی ہے جو اہم ہیں، اور *Sentence Sound Lab* جملے کی لمبائی کو سنی جا سکنے والی بناتی ہے۔ گیمیفائیڈ ایپس اور سمولیشنز *Career Futures* سے لے کر — جو AI کی نمائش اور مزدوری کے بارے میں زندہ ڈیٹا سے چلنے والا فیصلے کا کھیل ہے — *The AI Midway* تک چلتی ہیں، جو اعلیٰ تعلیم کے AI پر بے ساختہ اور متضاد ردعمل کا ایک میلہ ہے۔ تحقیق اور بیرونی ڈیٹا والی ایپس APIs اور آرکائیوز سے مواد لیتی ہیں: *The Complaint Atlas* CFPB کے طلبہ قرض کی شکایت کے بیانات TypeSafe AI کے Jev ماڈل سے پڑھتا ہے، اور *Body of Evidence* نو جسمانی نظاموں میں پوچھتا ہے کہ ”آپ کو کیسے پتہ؟“۔ [[desirable-difficulties|فائدہ مند مشکلات]] ان ایپس کو جمع کرتی ہیں جو جان بوجھ کر طلبہ کو سست کرتی ہیں — *Omelas: The Classroom Walk*، *The Focus Classroom*، ہیمنگوے کی *Big Two-Hearted River* کا فیلڈ ایڈیشن۔ فیکلٹی اور کورس ڈیزائن کے اوزاروں میں اسائنمنٹ کی رہنما ہدایات بنانے والا ایک ٹول ہے جو Blackboard کے لیے تیار HTML خارج کرتا ہے۔ [گیلری](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) تلاش، ”میرے خیال کے قریب“ ٹیگز اور ایپ کی درخواست کا فارم شامل کرتی ہے، چنانچہ مجموعہ ڈیزائن کے لیے درخواستیں وصول کرنے کا کام بھی دیتا ہے۔
+چھ راستے مجموعے کو منظم کرتے ہیں۔ الگ کھڑی ہونے والی سیکھنے کی ایپس ایک ہی مرکوز سرگرمی ہیں جسے طالب علم کھولتا ہے، کر گزرتا ہے اور برآمد کرتا ہے — *Pause Before You Prompt* AI استعمال سے پہلے تنقیدی ماخذ اور وہ سوالات مانگتی ہے جو اہم ہیں، اور *Sentence Sound Lab* جملے کی لمبائی کو سنی جا سکنے والی بناتی ہے۔ گیمیفائیڈ ایپس اور [[simulation|سمولیشنز]] *Career Futures* سے لے کر — جو AI کی نمائش اور مزدوری کے بارے میں زندہ ڈیٹا سے چلنے والا فیصلے کا کھیل ہے — *The AI Midway* تک چلتی ہیں، جو [[higher-ed|اعلیٰ تعلیم]] کے AI پر بے ساختہ اور متضاد ردعمل کا ایک میلہ ہے۔ تحقیق اور بیرونی ڈیٹا والی ایپس APIs اور آرکائیوز سے مواد لیتی ہیں: *The Complaint Atlas* CFPB کے طلبہ قرض کی شکایت کے بیانات TypeSafe AI کے Jev ماڈل سے پڑھتا ہے، اور *Body of Evidence* نو جسمانی نظاموں میں پوچھتا ہے کہ ”آپ کو کیسے پتہ؟“۔ [[desirable-difficulties|فائدہ مند مشکلات]] ان ایپس کو جمع کرتی ہیں جو جان بوجھ کر طلبہ کو سست کرتی ہیں — *Omelas: The Classroom Walk*، *The Focus Classroom*، ہیمنگوے کی *Big Two-Hearted River* کا فیلڈ ایڈیشن۔ فیکلٹی اور کورس ڈیزائن کے اوزاروں میں اسائنمنٹ کی رہنما ہدایات بنانے والا ایک ٹول ہے جو Blackboard کے لیے تیار HTML خارج کرتا ہے۔ [گیلری](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) تلاش، ”میرے خیال کے قریب“ ٹیگز اور ایپ کی درخواست کا فارم شامل کرتی ہے، چنانچہ مجموعہ ڈیزائن کے لیے درخواستیں وصول کرنے کا کام بھی دیتا ہے۔
 
 ## یہ کس کے لیے ہے
 

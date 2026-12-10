@@ -1,7 +1,7 @@
 ---
 title: "Pisana procjena s glasom na prvom mjestu"
 created: "2026-11-12T13:50:00-05:00"
-updated: "2026-11-16T19:24:26-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Dvostupanjski model ocjenjivanja i vodič za provedbu: promatrano i neocjenjivano bilježenje studentova rasuđivanja na nepoznatom zadatku, zatim ocjenjivani pisani rad dovršen kod kuće bez ograničenja na alate umjetne inteligencije i povezan s prvim stupnjem dokaznom prosudbom, s uvjetnim usmenim ispitom ondje gdje je ta veza nejasna."
 url: https://kellywebbdavies.com/vfwa/
@@ -44,7 +44,7 @@ Rad iza toga je pretisak na OSF-u, na koji vodi poveznica s iste stranice, i mje
 
 ## Za koga je
 
-Voditelji programa i modula u visokom obrazovanju koji još žele da se opsežno pisanje računa, ali više ne vjeruju završnom eseju kao dokazu rasuđivanja: pravo, zdravstvene znanosti, humanistika i svaka disciplina u kojoj je zadatak divergentan, a ne s jednim točnim odgovorom. Dizajneri ocjenjivanja koji traže alternativu [[ai-detection|detekciji]] naći će ovdje izričito izložen argument. Model ne odgovara ondje gdje je ishod učenja vladanje pisanim engleskim, retorička izvedba ili kontrola žanra, jer se to mora ocjenjivati izravno i zaštićeno.
+Voditelji programa i modula u [[higher-ed|visokom obrazovanju]] koji još žele da se opsežno pisanje računa, ali više ne vjeruju završnom eseju kao dokazu rasuđivanja: pravo, zdravstvene znanosti, humanistika i svaka disciplina u kojoj je zadatak divergentan, a ne s jednim točnim odgovorom. Dizajneri ocjenjivanja koji traže alternativu [[ai-detection|detekciji]] naći će ovdje izričito izložen argument. Model ne odgovara ondje gdje je ishod učenja vladanje pisanim engleskim, retorička izvedba ili kontrola žanra, jer se to mora ocjenjivati izravno i zaštićeno.
 
 ## Napomene i upozorenja
 

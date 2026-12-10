@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
@@ -31,7 +31,7 @@ ai_assist:
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
-**Výzkumná sada ES-LLMs** je oficiální úložiště pro reprodukovatelnost architektury [[intelligent-tutoring|inteligentního doučování]] popsané v [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], která odděluje pedagogická rozhodnutí od formulace odpovědi. Kód má licenci MIT a je uspořádán jako výzkumná sada, nikoli jako nasaditelný tutor: obsahuje orchestrátor založený na pravidlech a specializované agenty, bezpečnostní benchmark s 24 scénáři, simulátor Monte Carlo se čtyřmi archetypy syntetických studentů, multi-LLM soudce se sedmidimenzionální rubrikou a materiály lidského hodnocení použité v článku.
+**Výzkumná sada ES-LLMs** je oficiální úložiště pro reprodukovatelnost architektury [[intelligent-tutoring|inteligentního doučování]] popsané v [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]], která odděluje [[pedagogy|pedagogická]] rozhodnutí od formulace odpovědi. Kód má licenci MIT a je uspořádán jako výzkumná sada, nikoli jako nasaditelný tutor: obsahuje orchestrátor založený na pravidlech a specializované agenty, [[pedagogical-safety|bezpečnostní benchmark]] s 24 scénáři, [[simulation|simulátor Monte Carlo]] se čtyřmi archetypy syntetických studentů, multi-LLM soudce se sedmidimenzionální rubrikou a materiály lidského hodnocení použité v článku.
 
 ## Co s ním můžete dělat
 
@@ -39,7 +39,7 @@ Složka `benchmark` obsahuje bezpečnostní sadu 24 scénářů včetně přípa
 
 ## Pro koho je určena
 
-Pro výzkumníky, kteří chtějí reprodukovat nebo rozporovat srovnání z článku, a vývojáře, kteří stavějí [[llm|LLM]] tutora silně svázaného omezeními a chtějí rozpracovaný příklad deterministického orchestrátoru s jediným krokem vykreslení. Návrháři výuky si mohou přečíst pravidla a rubriky a vidět, jak vypadá auditovatelná [[agentic-ai|multi-agentní]] politika doučování, ale úložiště není aplikace připravená pro kurz.
+Pro výzkumníky, kteří chtějí reprodukovat nebo rozporovat srovnání z článku, a vývojáře, kteří stavějí [[llm|LLM]] tutora silně svázaného omezeními a chtějí rozpracovaný příklad deterministického orchestrátoru s jediným krokem vykreslení. Návrháři výuky si mohou přečíst pravidla a [[rubrics|rubriky]] a vidět, jak vypadá auditovatelná [[agentic-ai|multi-agentní]] politika doučování, ale úložiště není aplikace připravená pro kurz.
 
 ## Poznámky a upozornění
 

@@ -1,13 +1,13 @@
 ---
 title: "Snorkl"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang kasangkapan sa silid-aralan na nagbibigay sa mga mag-aaral ng agarang feedback ng AI sa nairekord na pasalita at iginuhit na paliwanag ng kanilang pag-iisip, at nagbibigay sa mga guro ng analytics sa mga paliwanag na iyon."
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]
@@ -23,10 +23,13 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
 translation_of: "resources/snorkl"
 source_updated: "2026-10-07T09:15:00-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

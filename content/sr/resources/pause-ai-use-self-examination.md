@@ -1,7 +1,7 @@
 ---
 title: "PAUSE: Самоиспитивање образаца употребе AI (Patterns of AI Use Self-Examination)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Десетоминутна самопровера у прегледачу о томе шта предајете AI-ју, при чему је свака ставка повезана с истраживачким радом који стоји иза ње."
 url: https://anondo1969.github.io/pause/
@@ -11,7 +11,7 @@ author_url: https://orcid.org/0000-0002-1101-3793
 foundations: [cognitive-offloading, critical-thinking, ai-literacy]
 pedagogy: [self-regulated-learning, metacognition]
 ethics: [privacy]
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-09-20"
 level: [higher ed]
@@ -28,7 +28,9 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+
 ---
+
 
 *Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник.*
 

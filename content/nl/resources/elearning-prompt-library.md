@@ -1,14 +1,14 @@
 ---
 title: "eLearning-promptbibliotheek en ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyers twee repositories voor instructional design: een promptbibliotheek met 22 kopieer-en-plakbare AI-prompts die elk zijn gelabeld met de leertheorie die ze toepassen, en ActionMap Prompt Studio, een bouwer die alleen in de browser draait en een prestatiedoel en een SOP omzet in een JSON-prompt en het antwoord van het model weergeeft in een vaste, toegankelijke schil."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-**eLearning-promptbibliotheek** is een GitHub-repository van Sunil Iyer die [[prompt-engineering|AI-prompts]] verzamelt voor instructional designers, eLearning-ontwikkelaars en L&D-projectmanagers. Tweeëntwintig promptbestanden staan in zeven categoriemappen — instructional design, contentontwikkeling, Articulate Storyline en Rise, assessment, projectmanagement, QA en review, en AI-media. Elk bestand is een blok om te kopiëren en plakken met plaatsaanduidingen tussen vierkante haken, en elk bestand noemt de leertheorie die het toepast; een begeleidend referentiedocument somt zestig theorieën in zes families op. De insteek van de auteur is dat generieke prompts content opleveren die er instructief uitziet zonder geworteld te zijn in hoe mensen leren, en dat het labelen van elke prompt met een genoemde theorie is wat de set bruikbaar maakt.
+**eLearning-promptbibliotheek** is een GitHub-repository van Sunil Iyer die [[prompt-engineering|AI-prompts]] verzamelt voor instructional designers, eLearning-ontwikkelaars en L&D-projectmanagers. Tweeëntwintig promptbestanden staan in zeven categoriemappen — [[learning-design|instructional design]], contentontwikkeling, Articulate Storyline en Rise, assessment, projectmanagement, QA en review, en AI-media. Elk bestand is een blok om te kopiëren en plakken met plaatsaanduidingen tussen vierkante haken, en elk bestand noemt de [[learning-theories|leertheorie]] die het toepast; een begeleidend referentiedocument somt zestig theorieën in zes families op. De insteek van de auteur is dat generieke prompts content opleveren die er instructief uitziet zonder geworteld te zijn in hoe mensen leren, en dat het labelen van elke prompt met een genoemde theorie is wat de set bruikbaar maakt.
 
-**ActionMap Prompt Studio** is de metgezel van dezelfde auteur die volledig in de browser draait, op [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Het neemt een prestatiedoel en een bronprocedure, selecteert een primaire en een secundaire theorie uit dezelfde set van zestig theorieën, en stelt een masterprompt samen waarvan de uitvoer tot JSON beperkt blijft. De prompt wordt met de hand in Gemini, Claude of ChatGPT geplakt, het antwoord wordt teruggeplakt, en een vaste cursusschil rendert dat tot één zelfstandig `.html`-bestand. Er draait niets op een server en er komt geen API-sleutel aan te pas.
+**ActionMap Prompt Studio** is de metgezel van dezelfde auteur die volledig in de browser draait, op [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Het neemt een prestatiedoel en een bronprocedure, selecteert een primaire en een secundaire theorie uit dezelfde set van zestig theorieën, en stelt een masterprompt samen waarvan de uitvoer tot JSON beperkt blijft. De prompt wordt met de hand in Gemini, Claude of [[generative-ai|ChatGPT]] geplakt, het antwoord wordt teruggeplakt, en een vaste cursusschil rendert dat tot één zelfstandig `.html`-bestand. Er draait niets op een server en er komt geen API-sleutel aan te pas.
 
 ## Wat u ermee kunt doen
 
@@ -49,7 +51,7 @@ De uitvoer is één HTML-bestand, dat volgens de README geschikt is voor webhost
 
 ## Voor wie het is
 
-Instructional designers en ontwikkelaars van educatieve technologie die een met theorie gelabeld startpunt willen in plaats van een leeg promptvak, en L&D-teams die Articulate Rise- of Storyline-cursussen bouwen. Het past bij iemand die al weet welke theorie bij een project past en het promptskelet wil. Het is een set voor professionele productie, gericht op leren door volwassenen en op de werkplek, geen klassikaal hulpmiddel voor studenten.
+Instructional designers en ontwikkelaars van educatieve technologie die een met theorie gelabeld startpunt willen in plaats van een leeg promptvak, en L&D-teams die Articulate Rise- of Storyline-cursussen bouwen. Het past bij iemand die al weet welke theorie bij een project past en het promptskelet wil. Het is een set voor professionele productie, gericht op leren door volwassenen en [[professional-training|op de werkplek]], geen klassikaal hulpmiddel voor studenten.
 
 De studio past bij dezelfde persoon in een latere fase, wanneer het eindproduct een scenario is in plaats van een document. De studio vraagt om een bronprocedure en is dus eerder een werkplek- of compliance-instrument dan een onderwijsinstrument.
 

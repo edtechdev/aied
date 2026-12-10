@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:19:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En gratis browsertutor, der læser et foto af en notesbog, en PDF eller en tekst og derefter taler den studerende igennem det sokratisk på engelsk eller spansk, mens den tegner en levende graf over de idéer, de forbinder, mens de taler."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
@@ -39,11 +41,11 @@ conText er den reneste lille demonstration af en retning, som [[intelligent-tuto
 
 Løkken er med vilje kort. Materiale kommer ind (op til 10 MB, otte PDF-sider eller 15.000 tegn tekst), tutoren læser det tilbage, og samtalen foregår med stemme — siden siger, at tutoren ikke giver karakter og ikke skriver for den studerende. Grafen er det artefakt, der gør sessionen værdifuld bagefter: den viser, hvilke idéer den studerende faktisk satte i relation, og hvilke der forblev løse, hvilket er en langt mere specifik ting at gennemgå end en chattransskription. Sessionen kan eksporteres som en graf-XML-fil og uploades igen en anden dag for at fortsætte, og sletteknappen sletter den med det samme; ellers kasserer serveren den efter en time.
 
-Den kombination — en tutor, der tilbageholder svaret, plus en visuel registrering af ræsonnementet — ligger lige inden for det, [[scaffolding|støttestrukturer]] og [[metacognition|metakognitiv]] refleksion forsøger at opnå, og den giver en lærer noget konkret at spørge om i stedet for et færdigt essay eller et korrekt tal. Sidens egen ramme er, at et korrekt resultat ikke længere beviser forståelse, når generativ AI kan producere det, så processen skal være synlig.
+Den kombination — en tutor, der tilbageholder svaret, plus en visuel registrering af ræsonnementet — ligger lige inden for det, [[scaffolding|støttestrukturer]] og [[metacognition|metakognitiv]] refleksion forsøger at opnå, og den giver en [[teacher-role|lærer]] noget konkret at spørge om i stedet for et færdigt essay eller et korrekt tal. Sidens egen ramme er, at et korrekt resultat ikke længere beviser forståelse, når [[generative-ai|generativ AI]] kan producere det, så processen skal være synlig.
 
 ## Hvem den er til
 
-Studerende, der arbejder sig gennem en læsning eller et opgavesæt og vil udspørges i stedet for at få svaret, lærere, der vil have et lavrisikotjek af, om en studerende kan forbinde idéer, og fakultetsudviklere, der leder efter et konkret eksempel på procesbevis. Lærere har en læseplansaligneret guide på engelsk, spansk, portugisisk og fransk; selve værktøjet kører på engelsk og spansk, og gennemgangsvideoen er på spansk.
+Studerende, der arbejder sig gennem en læsning eller et opgavesæt og vil udspørges i stedet for at få svaret, lærere, der vil have et lavrisikotjek af, om en studerende kan forbinde idéer, og fakultetsudviklere, der leder efter et konkret eksempel på procesbevis. Lærere har en [[curriculum-design|læseplansaligneret]] guide på engelsk, spansk, portugisisk og fransk; selve værktøjet kører på engelsk og spansk, og gennemgangsvideoen er på spansk.
 
 ## Noter og forbehold
 

@@ -1,10 +1,11 @@
 ---
 title: "मैं अपने पाठ्यक्रम में AI साक्षरता को कैसे शामिल करूँ?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-11-20T17:32:04-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
+audience: [instructors, instructional designers]
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 assessment: [assessment]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

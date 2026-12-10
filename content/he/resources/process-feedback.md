@@ -1,12 +1,12 @@
 ---
 title: "Process Feedback"
 created: "2026-10-12T20:02:00-04:00"
-updated: "2026-11-23T14:45:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "חלופה חופשית מבוססת-תהליך לגילוי בינה מלאכותית: היא מתעדת כיצד יצירת כתיבה הופקה והופכת זאת לדוח לשיחה על למידה ולא לפסק-דין."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -34,7 +34,9 @@ translation_of: resources/process-feedback
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 

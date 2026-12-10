@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-12T19:24:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Un gateway di inferenza con licenza Apache-2.0 dell'Università dell'Idaho che mette davanti a un cluster universitario di nodi GPU vLLM e Ollama un'unica API compatibile con OpenAI, aggiungendo pianificazione equa, quote di token per utente, SSO, log di audit e monitoraggio in tempo reale di GPU ed energia."
 url: https://github.com/ui-insight/MindRouter
@@ -37,7 +37,7 @@ La maggior parte delle discussioni universitarie sull'IA parte da quale modello 
 
 ## Che cosa puoi farci
 
-Punta uno strumento al gateway invece che all'endpoint di un fornitore. Dietro, MindRouter gestisce le parti che servono a una distribuzione condivisa: pianificazione equa con deficit round robin ponderato, quote di token e richieste per utente, accesso basato sui ruoli con SSO opzionale tramite Azure AD/Entra, Google, qualsiasi provider OIDC o SAML 2.0, e registrazione completa di audit di prompt, risposte e artefatti. Un agente sidecar per la GPU riporta utilizzo, memoria, temperatura e potenza per nodo, così un amministratore può vedere il costo energetico per richiesta e svuotare un backend con garbo quando è ora di manutenzione. Copre più della chat — embedding, visione, generazione di immagini e video, sintesi vocale e riconoscimento vocale, OCR di documenti — e fornisce server MCP e competenze agente per assistenti di programmazione.
+Punta uno strumento al gateway invece che all'endpoint di un fornitore. Dietro, MindRouter gestisce le parti che servono a una distribuzione condivisa: pianificazione equa con deficit round robin ponderato, quote di token e richieste per utente, accesso basato sui ruoli con SSO opzionale tramite Azure AD/Entra, Google, qualsiasi provider OIDC o SAML 2.0, e registrazione completa di audit di prompt, risposte e artefatti. Un agente sidecar per la GPU riporta utilizzo, memoria, temperatura e potenza per nodo, così un [[administrator|amministratore]] può vedere il costo energetico per richiesta e svuotare un backend con garbo quando è ora di manutenzione. Copre più della chat — embedding, visione, generazione di immagini e video, [[speech-and-voice-technologies|sintesi vocale e riconoscimento vocale]], OCR di documenti — e fornisce server MCP e competenze agente per assistenti di programmazione.
 
 La ragione per cui un college dovrebbe interessarsene è quella che il progetto nomina: [[institutional-ai-infrastructure|sovranità istituzionale dell'IA]]. Prompt e documenti restano su infrastrutture gestite dall'istituzione anziché passare per un cloud di terzi, cosa più facile da difendere davanti a un senato accademico o a un ufficio [[privacy|privacy]] che un accordo sul trattamento dei dati con un fornitore. Se quell'argomento regga dipende dal fatto che l'istituzione abbia le GPU, la corrente e il personale — il gateway rende l'hosting locale gestibile, non economico.
 
@@ -47,4 +47,4 @@ Gruppi di calcolo per la ricerca e IT centrale con capacità GPU già disponibil
 
 ## Note e avvertenze
 
-Gratuito e open source con licenza Apache-2.0, ma il costo si sposta anziché sparire: hardware, elettricità e tempo del personale per gestire un cluster. Il software è giovane per gli standard dell'infrastruttura — tre contributori, un'unica istituzione di origine e rilasci numerati in centinaia di tag — quindi un college dovrebbe provarlo accanto a un servizio esistente anziché come unica via a un modello. Nel repository non c'è una valutazione pubblicata del comportamento di pianificazione e quote sotto carico reale di un campus; il paper di PEARC è il posto dove cercare il resoconto degli autori.
+Gratuito e [[open-source|open source]] con licenza Apache-2.0, ma il costo si sposta anziché sparire: hardware, elettricità e tempo del personale per gestire un cluster. Il software è giovane per gli standard dell'infrastruttura — tre contributori, un'unica istituzione di origine e rilasci numerati in centinaia di tag — quindi un college dovrebbe provarlo accanto a un servizio esistente anziché come unica via a un modello. Nel repository non c'è una valutazione pubblicata del comportamento di pianificazione e quote sotto carico reale di un campus; il paper di PEARC è il posto dove cercare il resoconto degli autori.

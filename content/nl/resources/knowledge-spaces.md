@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Wat u ermee kunt doen
 
-Vier fasen ordenen de skills. Domeinanalyse extraheert items en splitst leerdoelen uiteen; structuurconstructie bouwt de voorwaardelijke relatie op en somt haalbare toestanden, fringes en leerpaden op; toepassing omvat adaptieve beoordeling met BLIM of PoLIM, gepersonaliseerde materiaalgeneratie en just-in-time lesplanning; onderhoud werkt de structuur bij wanneer een curriculum verandert. Een validatieskill controleert wiskundige en didactische eigenschappen voordat de structuur wordt gebruikt. Het project verankert de pijplijn in Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis en Evidence-Centered Design, met een bibliografie van meer dan 60 referenties.
+Vier fasen ordenen de skills. Domeinanalyse extraheert items en splitst leerdoelen uiteen; structuurconstructie bouwt de voorwaardelijke relatie op en somt haalbare toestanden, fringes en leerpaden op; toepassing omvat adaptieve beoordeling met BLIM of PoLIM, gepersonaliseerde materiaalgeneratie en just-in-time lesplanning; onderhoud werkt de structuur bij wanneer een [[curriculum-design|curriculum]] verandert. Een validatieskill controleert wiskundige en didactische eigenschappen voordat de structuur wordt gebruikt. Het project verankert de pijplijn in Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis en Evidence-Centered Design, met een bibliografie van meer dan 60 referenties.
 
 ## Voor wie het is
 

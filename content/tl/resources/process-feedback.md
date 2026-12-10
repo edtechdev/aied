@@ -1,12 +1,12 @@
 ---
 title: "Process Feedback"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang libre at nakabatay sa prosesong alternatibo sa AI detection: itinatala nito kung paano nalikha ang isang sulatin at ginagawang ulat iyon para sa isang usapan tungkol sa pagkatuto kaysa isang hatol."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -26,7 +26,9 @@ connected_concepts: [academic-integrity, metacognition, writing-education, self-
 translation_of: "resources/process-feedback"
 source_updated: "2026-10-24T08:37:08-04:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 

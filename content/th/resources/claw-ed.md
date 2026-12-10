@@ -1,14 +1,14 @@
 ---
 title: "Claw-ED"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ผู้ช่วยสอน AI แบบทำงานในเครื่องเป็นหลักที่เปลี่ยนหลักสูตรของคุณเองให้เป็นฉบับร่างบทเรียน สื่อสำหรับผู้เรียน และสไลด์ที่แก้ไขได้ โดยใช้แบบจำลองที่คุณเลือก"
 url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [application, collection of tools]
+resource_type: [developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -29,7 +29,9 @@ connected_concepts: [learning-design, online-teaching-and-learning, open-source,
 translation_of: "resources/claw-ed"
 source_updated: "2026-09-23T21:05:00-04:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
+
 ---
+
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 

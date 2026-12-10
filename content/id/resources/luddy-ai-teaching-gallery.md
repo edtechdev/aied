@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Butir terkuat untuk desain mata kuliah adalah **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), konsultan AI yang mengaudit satu mata kuliah dalam sekitar 45 menit. Alat ini memilah setiap elemen yang dinilai ke dalam *Bedrock*, pekerjaan yang harus dijalankan mahasiswa tanpa bantuan, dan *Signature*, pekerjaan yang menjadikan AI kolaborator, lalu menilai masing-masing terhadap risiko penggantian oleh AI. Alat ini menguji proyek besar terhadap AI yang malas dan mahasiswa yang cerdik, lalu ditutup dengan Strategic Audit Report yang memuat rumusan status penggunaan AI siap tempel untuk setiap tugas. Halaman itu menyatakan bahwa manusia menyetujui setiap nilai, bahwa tidak ada detektor AI yang dipakai, dan bahwa alat ini bekerja dalam aturan data IU.
+Butir terkuat untuk [[learning-design|desain mata kuliah]] adalah **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), konsultan AI yang mengaudit satu mata kuliah dalam sekitar 45 menit. Alat ini memilah setiap elemen yang dinilai ke dalam *Bedrock*, pekerjaan yang harus dijalankan mahasiswa tanpa bantuan, dan *Signature*, pekerjaan yang menjadikan AI kolaborator, lalu menilai masing-masing terhadap risiko penggantian oleh AI. Alat ini menguji proyek besar terhadap AI yang malas dan mahasiswa yang cerdik, lalu ditutup dengan Strategic Audit Report yang memuat rumusan status penggunaan AI siap tempel untuk setiap tugas. Halaman itu menyatakan bahwa manusia menyetujui setiap nilai, bahwa tidak ada detektor AI yang dipakai, dan bahwa alat ini bekerja dalam aturan data IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) adalah pasangannya yang berorientasi mahasiswa: audit terstruktur atas satu respons AI, di mana pelajar menyatakan jawabannya sendiri lebih dulu, menyusun [[prompt-engineering|prompt]] yang disengaja, menandai apa yang benar dan apa yang salah pada keluaran, menilainya, lalu merevisi. Alat ini mengekspor „Catatan Penggunaan AI” yang merekam apa yang diterima dan ditolak pelajar, sehingga menjadikannya catatan [[process-oriented-assessment|proses]] alih-alih nilai, sekaligus jalan konkret menuju [[ai-literacy|literasi AI]].
 

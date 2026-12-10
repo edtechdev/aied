@@ -1,7 +1,7 @@
 ---
 title: "edrys-Lite"
 created: "2026-12-02T20:45:00-05:00"
-updated: "2026-12-02T20:45:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Open-sourceová trieda pre vzdialené laboratóriá, ktorá beží v prehliadači: študenti sa pripájajú odkazom, zdieľajú skutočné vybavenie na stanici a spolupracujú v miestnostiach, pričom lokálny vývojový server umožňuje AI agentovi postaviť laboratórium a tútorovi odpovedať študentom počas neho."
 url: https://edrys-labs.github.io/
@@ -33,7 +33,7 @@ ai_assist:
 
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-**edrys-Lite** je trieda pre vzdialené laboratóriá, ktorá beží celá v prehliadači. Vyučujúci napíše triedu ako súbor `lab.yml`, v ktorom pomenuje jej miestnosti, stanice a moduly; študenti otvoria odkaz a ten, kto má stanicu, zdieľa skutočné vybavenie — Arduino, robota, sériový prístroj — so všetkými v miestnosti cez peer-to-peer spojenie. Netreba nič inštalovať na server, nie je tu databáza ani účet: identitou je pár kľúčov vygenerovaný v prehliadači a stav triedy sa synchronizuje cez CRDT, takže dvaja študenti upravujúci ten istý kód si navzájom neprepíšu zmeny.
+**edrys-Lite** je trieda pre vzdialené laboratóriá, ktorá beží celá v prehliadači. [[teacher-role|Vyučujúci]] napíše triedu ako súbor `lab.yml`, v ktorom pomenuje jej miestnosti, stanice a moduly; študenti otvoria odkaz a ten, kto má stanicu, zdieľa skutočné vybavenie — Arduino, robota, sériový prístroj — so všetkými v miestnosti cez peer-to-peer spojenie. Netreba nič inštalovať na server, nie je tu databáza ani účet: identitou je pár kľúčov vygenerovaný v prehliadači a stav triedy sa synchronizuje cez CRDT, takže dvaja študenti upravujúci ten istý kód si navzájom neprepíšu zmeny.
 
 Tam, kde sieť blokuje WebRTC, môže trieda namiesto toho prejsť na WebSocket relay, čo je jediná časť infraštruktúry, ktorú môže inštitúcia potrebovať prevádzkovať sama.
 
@@ -41,7 +41,7 @@ Tam, kde sieť blokuje WebRTC, môže trieda namiesto toho prejsť na WebSocket 
 
 **Stanica** je karta prehliadača pripojená k hardvéru. **Miestnosť** zoskupuje študentov a dá sa presúvať, rozdeliť na menšie skupinové miestnosti alebo uzamknúť, aby ľudí medzi nimi presúval iba vyučujúci. **Modul** je panel — editor, terminál, sériový plotter, videoplocha, kvíz — a moduly spolu komunikujú cez malé API v reálnom čase, takže merania stanice sa môžu objaviť v grafe študenta a študentov kód sa môže spustiť na doske stanice. Projekt prináša knižnicu modulov a šablón laboratórií: embedded systémy pre kurz na TU Bergakademie Freiberg, robotiku ROS2, web-serial štartér a šablónu Arduino Alvik.
 
-Vďaka tomu je to [[virtual-labs|vzdialené laboratórium]] pre triedy, ktoré hardvér naozaj majú, ale nie v dostatočnom množstve, a nie simulátor. Prístroj zostáva skutočný; online sa presúva laboratórny stôl, poradie a miestnosť.
+Vďaka tomu je to [[virtual-labs|vzdialené laboratórium]] pre triedy, ktoré hardvér naozaj majú, ale nie v dostatočnom množstve, a nie [[simulation|simulátor]]. Prístroj zostáva skutočný; online sa presúva laboratórny stôl, poradie a miestnosť.
 
 ### Dvaja agenti
 
@@ -49,7 +49,7 @@ Projekt koncom roka 2026 pridal vrstvu AI a títo dvaja agenti sú zámerne asym
 
 **Agent vyučujúceho** beží v lokálnom vývojovom serveri (`edrys-dev`) a je to váš vlastný kódovací agent — Claude Code alebo Copilot — pripojený cez MCP. Upravuje `lab.yml` a vaše moduly z chatového panela ukotveného vedľa živej triedy a dokáže čítať bežiacu triedu: miestnosti, používateľov, ktorý modul poslal akú správu, aj chyby z vášho vlastného kódu. Tlačidlo „Execute“, ktoré nie je pripojené k ničomu, sa prejaví ako správa, ktorá nikdy nedorazila, a nie ako dohad z konfigurácie.
 
-**Agenta tútora** dostanú študenti cez tlačidlo v lište triedy. Odpovedá na otázky o laboratóriu v študentovom jazyku, dáva nápovedy namiesto riešení, číta aktuálny `lab.yml` a všetko, čo zdieľajú moduly v miestnosti toho študenta. Súbor `tutor.md` vedľa súboru laboratória ho usmerňuje — „úloha 2 je o hodnotách oneskorenia, nedávaj čísla“ — a študenti ten súbor nikdy nedostanú.
+**[[pedagogical-agent|Agenta tútora]]** dostanú študenti cez tlačidlo v lište triedy. Odpovedá na otázky o laboratóriu v študentovom jazyku, dáva nápovedy namiesto riešení, číta aktuálny `lab.yml` a všetko, čo zdieľajú moduly v miestnosti toho študenta. Súbor `tutor.md` vedľa súboru laboratória ho usmerňuje — „úloha 2 je o hodnotách oneskorenia, nedávaj čísla“ — a študenti ten súbor nikdy nedostanú.
 
 Každá otázka spúšťa samostatný proces bez nástrojov, bez MCP serverov a bez akéhokoľvek vášho nastavenia, v prázdnom priečinku, takže študent sa cez tútora nedostane k vašim súborom ani k vášmu shellu. Pri agentoch, ktoré nemajú jediný prepínač „bez nástrojov“, server zakáže každý nástroj a zahodí každú odpoveď, ktorá napriek tomu nejaký použila. Limity sa uplatňujú na každého študenta za hodinu a na celú triedu, chat je medzi prehliadačom a kartou vyučujúceho šifrovaný a študenti sú upozornení, že odpovedá AI a že vyučujúci môže rozhovor čítať.
 
@@ -59,7 +59,7 @@ Kurzy, ktoré už majú prístroje, ale nedokážu k nim posadiť všetkých: em
 
 ## Poznámky
 
-Softvér je zadarmo pod licenciou Mozilla Public License 2.0. **Agenti však nie sú zadarmo v tom istom zmysle**: každá otázka míňa kredit na tom účte, do ktorého je agent prihlásený, a odpovedanie triede na osobnom pláne Claude alebo ChatGPT môže porušiť jeho podmienky, takže trieda potrebuje API kľúč. Tútor potrebuje Node.js 20 alebo novší a lokálneho kódovacieho agenta, čo znamená, že počítač vyučujúceho je súčasťou triedy — karta musí zostať otvorená, kým študenti pracujú.
+Softvér je zadarmo pod licenciou Mozilla Public License 2.0. **Agenti však nie sú zadarmo v tom istom zmysle**: každá otázka míňa kredit na tom účte, do ktorého je agent prihlásený, a odpovedanie triede na osobnom pláne Claude alebo [[generative-ai|ChatGPT]] môže porušiť jeho podmienky, takže trieda potrebuje API kľúč. Tútor potrebuje Node.js 20 alebo novší a lokálneho kódovacieho agenta, čo znamená, že počítač vyučujúceho je súčasťou triedy — karta musí zostať otvorená, kým študenti pracujú.
 
 Obmedzenia sú poctivé. Tútor nevidí študentovu obrazovku ani terminál, takže študenta žiada, aby vložil výstup. `tutor.md` nie je tajný trezor, pretože odhodlaný študent môže tútora prehovoriť, aby ho zopakoval. Obaja agenti robia chyby a projekt to hovorí: vyskúšajte laboratórium ako študent v druhom prehliadači, prečítajte si každý kód, ktorý agent napísal, skôr než sa spustí na stanici, a počas prvých stretnutí sledujte otázky.
 
@@ -67,4 +67,4 @@ Platformu samotnú opisuje konferenčná kapitola — Dietrich, Zug, Aubel a Hya
 
 ## Prečo patrí vedľa virtuálnych a vzdialených laboratórií
 
-Je to konkrétna implementácia usporiadania, ktoré literatúra stále opisuje a len zriedka stavia: skutočné prístroje, vzdialený prístup, viac študentov na jednom zariadení a žiadny server na údržbu. Pedagogiku nesie rovnako ako laboratórny stôl — dizajnová práca je v súbore triedy a v úlohách, nie v platforme —, čo je medzera, ktorú pomenúva scoping review o vzdialených laboratóriách. A umiestňuje pomoc [[llm|LLM]] tam, kde je táto literatúra najredšia, dovnútra laboratórneho stretnutia, nie vedľa neho, s výslovným rozdelením medzi agentom, ktorý stavia, a agentom, ktorý pomáha.
+Je to konkrétna implementácia usporiadania, ktoré literatúra stále opisuje a len zriedka stavia: skutočné prístroje, vzdialený prístup, viac študentov na jednom zariadení a žiadny server na údržbu. [[pedagogy|Pedagogiku]] nesie rovnako ako laboratórny stôl — dizajnová práca je v súbore triedy a v úlohách, nie v platforme —, čo je medzera, ktorú pomenúva [[meta-analysis-systematic-review|scoping review]] o vzdialených laboratóriách. A umiestňuje pomoc [[llm|LLM]] tam, kde je táto literatúra najredšia, dovnútra laboratórneho stretnutia, nie vedľa neho, s výslovným rozdelením medzi agentom, ktorý stavia, a agentom, ktorý pomáha.

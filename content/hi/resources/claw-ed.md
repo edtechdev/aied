@@ -1,14 +1,14 @@
 ---
 title: "Claw-ED"
 created: "2026-09-23T21:05:00-04:00"
-updated: "2026-10-16T06:00:00-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "एक लोकल-फर्स्ट AI शिक्षण सहायक जो आपके अपने पाठ्यक्रम को संपादन-योग्य पाठ प्रारूपों, छात्र सामग्री और स्लाइड में बदलता है — वह मॉडल चुनते हुए जो शिक्षक स्वयं चुनता है, किसी एक निश्चित विक्रेता के बजाय।"
 url: https://sirhanmacx.github.io/Claw-ED
 source_code: https://github.com/SirhanMacx/Claw-ED
 author: "SirhanMacx (MacxLabs)"
 author_url: https://macxlabs.app/
-resource_type: [application, collection of tools]
+resource_type: [developer tool, application, collection of tools]
 access: [free]
 license: "MIT (original code; third-party components keep their own terms)"
 last_verified: "2026-09-23"
@@ -33,7 +33,9 @@ translation_of: resources/claw-ed
 source_updated: "2026-09-23T21:05:00-04:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [learning-design, online-teaching-and-learning, open-source, teacher-ai-competency]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

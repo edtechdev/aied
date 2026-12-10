@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T03:03:00-05:00"
-updated: "2026-11-29T03:03:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mifano huria ya msingi ya K–12 ya 4B, 9B na 27B, iliyotolewa pamoja na mchanganyiko wa maelekezo, mchakato wa data, usanidi wa urekebishaji mahususi na seti ya zana za tathmini."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -29,7 +29,10 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
@@ -45,4 +48,4 @@ Walimu na watafiti wanaotaka msingi wa K–12 unaoweza kurudiwa na kuukagua bada
 
 ## Vidokezo na tahadhari
 
-Msimbo ni Apache-2.0; uzito na kila seti ya data na benchmark ya wahusika wengine hubaki na leseni zao, hivyo usambazaji wa kibiashara unahitaji mapitio yake. Upakuaji mdogo wa FP8 hauhakikishi kumbukumbu ndogo ya uendeshaji — Transformers inaweza kufungua uzito wa FP8 wa kikundi kwa kikundi wakati wa kupakia, ndiyo sababu hazina inaelekeza kwenye vLLM kwa muundo huo, na mnara wa kuona haupunguzwi namba. Waandishi wanasema kwamba alama za [[benchmark|benchmark]] hazithibitishi faida za kujifunza darasani na kwamba matokeo yanahitaji mapitio ya mwalimu kabla ya matumizi yenye matokeo. Matokeo yao wenyewe hayalingani: modeli ya umiliki bado inaongoza kiwango cha ushindi wa ngazi za msaada, na utambuzi wa hali ya maarifa unafikia kilele karibu 54%.
+Msimbo ni Apache-2.0; uzito na kila seti ya data na benchmark ya wahusika wengine hubaki na leseni zao, hivyo usambazaji wa kibiashara unahitaji mapitio yake. Upakuaji mdogo wa FP8 hauhakikishi kumbukumbu ndogo ya uendeshaji — Transformers inaweza kufungua uzito wa FP8 wa kikundi kwa kikundi wakati wa kupakia, ndiyo sababu hazina inaelekeza kwenye vLLM kwa muundo huo, na mnara wa kuona haupunguzwi namba. Waandishi wanasema kwamba alama za [[benchmark|benchmark]] hazithibitishi [[learning-gains|faida za kujifunza]] darasani na kwamba matokeo yanahitaji mapitio ya mwalimu kabla ya matumizi yenye matokeo. Matokeo yao wenyewe hayalingani: modeli ya umiliki bado inaongoza kiwango cha ushindi wa ngazi za msaada, na utambuzi wa hali ya maarifa unafikia kilele karibu 54%.

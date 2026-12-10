@@ -1,7 +1,7 @@
 ---
 title: "Moodle AI Metin Soru Türü"
 created: "2026-11-12T19:20:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Serbest metin yanıtları, soru başına bir isteme ve isteğe bağlı bir puanlama şemasına göre büyük bir dil modeliyle notlandıran açık kaynaklı Moodle soru türü (GPL v3); OpenAI, Azure ya da kendi barındırılan bir Ollama modeli kullanır ve YZ'nin geri bildirimini insan bir notlandırıcıya gösterir."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Siteyi hâlihazırda çalıştıran Moodle yöneticileri ve geliştiricileri, ay
 
 ## Notlar ve uyarılar
 
-GPL v3 ya da sonrası altında açık kaynak, ama ücretsiz, çalıştırması ücretsiz demek değildir: model API'sinin parasını biri öder ve notlandırmanın kalitesi model seçimine ve istem tasarımına bağlıdır. Uzak bir sağlayıcı kullanıldığında serbest metin yanıtlar Moodle sunucusundan ayrılır, bu yüzden neyin gönderilebileceğini kurumun veri anlaşması belirler; öğrenci çalışmasını dışarı gönderemeyen siteler için kendi barındırılan Ollama yolu vardır. Depo yayımlanmış bir doğruluk ya da uyum çalışması belirtmiyor, bu yüzden eklenti LLM notlandırmasının insan notlandırmasına eşdeğer olduğu varsayımıyla benimsenmemelidir — herhangi bir not ağırlık taşımadan önce [[assessment-validity|geçerlilik]] insan puanlarına karşı yerelde kurulmalıdır. Yardımcı davranışlar katı bir bağımlılıktır: soru türünü tek başına kurmak soruları notlandırılamaz bırakır.
+GPL v3 ya da sonrası altında [[open-source|açık kaynak]], ama ücretsiz, çalıştırması ücretsiz demek değildir: model API'sinin parasını biri öder ve notlandırmanın kalitesi model seçimine ve [[prompt-engineering|istem tasarımına]] bağlıdır. Uzak bir sağlayıcı kullanıldığında serbest metin yanıtlar Moodle sunucusundan ayrılır, bu yüzden neyin gönderilebileceğini kurumun veri anlaşması belirler; öğrenci çalışmasını dışarı gönderemeyen siteler için kendi barındırılan Ollama yolu vardır. Depo yayımlanmış bir doğruluk ya da uyum çalışması belirtmiyor, bu yüzden eklenti [[llm|LLM]] notlandırmasının insan notlandırmasına eşdeğer olduğu varsayımıyla benimsenmemelidir — herhangi bir not ağırlık taşımadan önce [[assessment-validity|geçerlilik]] insan puanlarına karşı yerelde kurulmalıdır. Yardımcı davranışlar katı bir bağımlılıktır: soru türünü tek başına kurmak soruları notlandırılamaz bırakır.

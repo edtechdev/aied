@@ -1,14 +1,14 @@
 ---
 title: "LearnHarness"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Un'app desktop gratuita e open source (AGPL-3.0) in cui agenti IA misurano ciò che chi apprende già comprende, pianificano una mappa delle dipendenze verso l'obiettivo, insegnano un passo di ragionamento alla volta e adattano l'esercizio — con un grafo di conoscenza persistente di proposizioni e catene di ragionamento che le sessioni successive leggono invece di ricominciare da zero."
 url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ translation_of: resources/learnharness
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
+
 ---
+
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
 **LearnHarness** è un'applicazione desktop per l'apprendimento [[agentic-ai|assistito da agenti]] che organizza una lezione attorno a [[prior-knowledge|ciò che chi apprende già comprende]] anziché a un elenco di argomenti. Il progetto descrive quattro mosse: **misurare**, sondare le idee da cui dipende l'obiettivo per trovare dove finisce la comprensione; **pianificare**, ricavare una mappa delle dipendenze verso l'obiettivo e mostrarla come mappa della lezione; **insegnare**, procedere un passo di ragionamento alla volta con un ritmo prevedi–spiega–verifica, così che le confusioni vengano riparate prima che qualcosa vi si costruisca sopra; e **esercitare**, un flusso di problemi mirati alle difficoltà specifiche di chi apprende.

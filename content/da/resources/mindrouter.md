@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-12T11:04:00-05:00"
-updated: "2026-11-16T19:19:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En Apache-2.0-inference-gateway fra University of Idaho, der sætter et campusklynge af vLLM- og Ollama-GPU-noder foran ét OpenAI-kompatibelt API og tilføjer fair-share-planlægning, tokenkvoter pr. bruger, SSO, revisionslogning og live GPU- og energiovervågning."
 url: https://github.com/ui-insight/MindRouter
@@ -37,7 +37,7 @@ De fleste campusdiskussioner om AI begynder med, hvilken model man skal købe, o
 
 ## Hvad du kan gøre med den
 
-Peg et værktøj mod gatewayen i stedet for mod en leverandørendpoint. Bag den håndterer MindRouter de dele, en delt installation har brug for: fair-share-planlægning med vægtet deficit round robin, token- og anmodningskvoter pr. bruger, rollebaseret adgang med valgfri SSO via Azure AD/Entra, Google, enhver OIDC-udbyder eller SAML 2.0 samt fuld revisionslogning af prompts, svar og artefakter. En GPU-sidecar-agent rapporterer udnyttelse, hukommelse, temperatur og effekt pr. node, så en administrator kan se energiforbruget pr. anmodning og tømme en backend pænt, når vedligeholdelse er nødvendig. Den dækker mere end chat — embeddings, vision, billed- og videogenerering, tekst-til-tale og tale-til-tekst, dokument-OCR — og leverer MCP-servere og agentfærdigheder til kodeassistenter.
+Peg et værktøj mod gatewayen i stedet for mod en leverandørendpoint. Bag den håndterer MindRouter de dele, en delt installation har brug for: fair-share-planlægning med vægtet deficit round robin, token- og anmodningskvoter pr. bruger, rollebaseret adgang med valgfri SSO via Azure AD/Entra, Google, enhver OIDC-udbyder eller SAML 2.0 samt fuld revisionslogning af prompts, svar og artefakter. En GPU-sidecar-agent rapporterer udnyttelse, hukommelse, temperatur og effekt pr. node, så en [[administrator|administrator]] kan se energiforbruget pr. anmodning og tømme en backend pænt, når vedligeholdelse er nødvendig. Den dækker mere end chat — embeddings, vision, billed- og videogenerering, [[speech-and-voice-technologies|tekst-til-tale]] og tale-til-tekst, dokument-OCR — og leverer MCP-servere og agentfærdigheder til kodeassistenter.
 
 Grunden til, at et college skulle interessere sig for det, er den, projektet selv nævner: [[institutional-ai-infrastructure|institutionel AI-suverænitet]]. Prompts og dokumenter bliver på infrastruktur, institutionen driver, i stedet for at passere gennem en tredjeparts cloud, hvilket er lettere at forsvare over for et fakultetssenat eller et [[privacy|databeskyttelses]]kontor end en databehandleraftale med en leverandør. Om argumentet holder, afhænger af, om institutionen har GPU'erne, strømmen og personalet — gatewayen gør lokal hosting håndterbar, ikke billig.
 
@@ -47,4 +47,4 @@ Forskningscomputing- og centrale IT-grupper med eksisterende GPU-kapacitet, cent
 
 ## Noter og forbehold
 
-Gratis og open source under Apache-2.0, men omkostningerne flytter sig i stedet for at forsvinde: hardware, elektricitet og personaletid til at køre en klynge. Softwaren er ung efter infrastrukturstandarder — tre bidragydere, én oprindelig institution og udgivelser nummereret i hundredvis af tags — så et college bør pilotere den ved siden af en eksisterende tjeneste snarere end som den eneste vej til en model. Der er ingen offentliggjort evaluering af planlægnings- og kvoteadfærd under reel campusbelastning i repositoriet; PEARC-papiret er stedet at lede efter forfatternes egen redegørelse.
+Gratis og [[open-source|open source]] under Apache-2.0, men omkostningerne flytter sig i stedet for at forsvinde: hardware, elektricitet og personaletid til at køre en klynge. Softwaren er ung efter infrastrukturstandarder — tre bidragydere, én oprindelig institution og udgivelser nummereret i hundredvis af tags — så et college bør pilotere den ved siden af en eksisterende tjeneste snarere end som den eneste vej til en model. Der er ingen offentliggjort evaluering af planlægnings- og kvoteadfærd under reel campusbelastning i repositoriet; PEARC-papiret er stedet at lede efter forfatternes egen redegørelse.

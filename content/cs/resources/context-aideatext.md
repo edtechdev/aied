@@ -1,13 +1,13 @@
 ---
 title: "conText"
 created: "2026-11-12T11:07:00-05:00"
-updated: "2026-11-16T19:19:31-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Bezplatný tutor v prohlížeči, který přečte fotografii sešitu, PDF nebo text a potom provede studenta tímto materiálem sokratovskou metodou v angličtině nebo španělštině a přitom živě kreslí graf nápadů, které student během mluvení propojuje."
 url: https://context.aideatext.ai/?lang=en
 author: "AIdeaText"
 author_url: https://aideatext.ai/
-resource_type: [application]
+resource_type: [custom app builder, ai tutor, application]
 access: [free]
 last_verified: "2026-11-12"
 pedagogy: [socratic-method, metacognition, scaffolding]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [socratic-method, knowledge-graph, metacognition, scaffolding, formative-assessment, speech-and-voice-technologies]
+
 ---
+
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*
 
@@ -39,11 +41,11 @@ conText je nejčistší malá ukázka směru, o kterém [[intelligent-tutoring|d
 
 Smyčka je záměrně krátká. Materiál vstoupí (do 10 MB, osm stran PDF nebo 15 000 znaků textu), tutor ho přečte a konverzace probíhá hlasem — web uvádí, že tutor neznámkuje a nepíše za studenta. Graf je artefakt, díky kterému má sezení později cenu: ukazuje, které nápady student skutečně dal do souvislosti a které zůstaly volné, což je mnohem konkrétnější věc k prohlédnutí než přepis chatu. Sezení lze exportovat jako soubor XML grafu a jiný den znovu nahrát a pokračovat, a tlačítko smazání ho okamžitě vymaže; jinak ho server po hodině odstraní.
 
-Právě tato kombinace — tutor, který zadržuje odpověď, plus vizuální záznam uvažování — spadá přesně do toho, co se snaží dosáhnout [[scaffolding|lešení]] a [[metacognition|metakognitivní]] reflexe, a dává učiteli něco konkrétního, na co se lze zeptat, místo hotové eseje nebo správného čísla. Vlastní rámování webu je, že správný výsledek už neprokazuje porozumění, když ho generativní AI dokáže vytvořit, takže proces musí být viditelný.
+Právě tato kombinace — tutor, který zadržuje odpověď, plus vizuální záznam uvažování — spadá přesně do toho, co se snaží dosáhnout [[scaffolding|lešení]] a [[metacognition|metakognitivní]] reflexe, a dává [[teacher-role|učiteli]] něco konkrétního, na co se lze zeptat, místo hotové eseje nebo správného čísla. Vlastní rámování webu je, že správný výsledek už neprokazuje porozumění, když ho [[generative-ai|generativní AI]] dokáže vytvořit, takže proces musí být viditelný.
 
 ## Pro koho je určen
 
-Studenti, kteří procházejí četbu nebo sadu úloh a chtějí být dotazováni, ne nahrazeni odpovědí; učitelé, kteří chtějí nenáročnou kontrolu, zda student dokáže propojit nápady; a rozvojoví pracovníci hledající konkrétní příklad důkazu procesu. Učitelé mají průvodce sladěného s kurikulem v angličtině, španělštině, portugalštině a francouzštině; nástroj sám běží v angličtině a španělštině a instruktážní video je ve španělštině.
+Studenti, kteří procházejí četbu nebo sadu úloh a chtějí být dotazováni, ne nahrazeni odpovědí; učitelé, kteří chtějí nenáročnou kontrolu, zda student dokáže propojit nápady; a rozvojoví pracovníci hledající konkrétní příklad důkazu procesu. Učitelé mají průvodce sladěného s [[curriculum-design|kurikulem]] v angličtině, španělštině, portugalštině a francouzštině; nástroj sám běží v angličtině a španělštině a instruktážní video je ve španělštině.
 
 ## Poznámky a upozornění
 

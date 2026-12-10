@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T11:26:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Vanderbilts MIT-licensierade företagsplattform för generativ AI, distribuerad i institutionens eget AWS-konto: anpassade assistenter över lokala dokument, sökförstärkta svar, delning inom organisationen och kostnadsredovisning ner till det enskilda meddelandet."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-Amplify GenAI är den motsatta satsningen mot en campusövergripande licens till en kommersiell assistent: institutionen driver plattformen själv, i sitt eget Amazon Web Services-konto, och betalar för det den använder. Vanderbilt byggde den för sin egen community, släppte den under MIT i tre repon och erbjuder den nu andra organisationer som ett alternativ till företagsavtal per plats – argumentet är att den dyra delen bör vara modellerna, inte antalet platser.
+Amplify [[generative-ai|GenAI]] är den motsatta satsningen mot en campusövergripande licens till en kommersiell assistent: institutionen driver plattformen själv, i sitt eget Amazon Web Services-konto, och betalar för det den använder. Vanderbilt byggde den för sin egen community, släppte den under MIT i tre repon och erbjuder den nu andra organisationer som ett alternativ till företagsavtal per plats – argumentet är att den dyra delen bör vara modellerna, inte antalet platser.
 
 ## Vad du kan göra med den
 
-Användare bygger anpassade assistenter genom att ladda upp dokument eller ansluta datakällor, och assistenterna svarar med [[rag|retrieval-förstärkt generering]] över materialet i stället för enbart från allmän träning. Assistenterna kan delas inom organisationen, kedjas ihop i en konversation och ges promptmallar; plattformen producerar också PowerPoint- och Word-filer, diagram och visualiseringar. Administratörer får det en delad tjänst behöver: kostnadsredovisning ner till meddelandenivå, gränser per användare, mappar och arbetsytor samt SSO, allt i en driftsättning som institutionen kontrollerar.
+Användare bygger anpassade assistenter genom att ladda upp dokument eller ansluta datakällor, och assistenterna svarar med [[rag|retrieval-förstärkt generering]] över materialet i stället för enbart från allmän träning. Assistenterna kan delas inom organisationen, kedjas ihop i en konversation och ges promptmallar; plattformen producerar också PowerPoint- och Word-filer, diagram och [[visualization|visualiseringar]]. Administratörer får det en delad tjänst behöver: kostnadsredovisning ner till meddelandenivå, gränser per användare, mappar och arbetsytor samt SSO, allt i en driftsättning som institutionen kontrollerar.
 
 Det designbeslut som betyder mest för ett [[higher-ed|college]] är redovisningsmodellen. Vanderbilt rapporterar att med 1 300 pilotanvändare var kostnaden per användare cirka \$3 per månad inklusive AWS, och att hälften av dessa användare förbrukade mindre än \$1 per månad i tokens – siffror som universitetet presenterar som en fallstudie, inte som ett reviderat riktmärke. Förbrukningsbaserad fakturering gynnar en campus där en minoritet av användarna gör det mesta av arbetet, vilket är den normala formen för AI-införande, och den gör ekonomiavdelningens fråga (”vad kostar det här per student?”) besvarbar från loggar i stället för från ett avtal.
 

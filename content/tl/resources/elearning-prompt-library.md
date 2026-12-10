@@ -1,14 +1,14 @@
 ---
 title: "Aklatan ng mga Prompt sa eLearning at ActionMap Prompt Studio (eLearning Prompt Library and ActionMap Prompt Studio)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ang dalawang repository ng instructional design ni Sunil Iyer: isang aklatan ng 22 copy-paste na AI prompt na bawat isa ay may tag ng learning theory na inilalapat nito, at ang ActionMap Prompt Studio, isang browser-only na builder na gumagawa ng JSON prompt mula sa isang performance goal at SOP at nagre-render ng sagot ng modelo sa isang nakapirming accessible na shell."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT (the prompt library; the studio states none)"
 last_verified: "2026-11-28"
@@ -27,13 +27,15 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 translation_of: "resources/elearning-prompt-library"
 source_updated: "2026-11-28T17:58:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
-**eLearning Prompt Library** ay isang GitHub repository ni Sunil Iyer na nagbubuklod ng mga [[prompt-engineering|AI prompt]] na isinulat para sa mga instructional designer, eLearning developer at L&D project manager. Dalawampu't dalawang prompt file ang nakalagay sa pitong folder ng kategorya — instructional design, pagbuo ng nilalaman, Articulate Storyline at Rise, pagtatasa, pamamahala ng proyekto, QA at review, at AI media. Ang bawat file ay isang copy-and-paste na bloke na may mga bracket na placeholder, at bawat isa ay nagpangalan ng learning theory na inilalapat nito; may kasamang reference document na naglilista ng animnapung theory sa anim na pamilya. Ang balangkas ng may-akda ay ito: ang mga generic na prompt ay gumagawa ng nilalamang mukhang instructional ngunit walang pagkakaugat sa kung paano natututo ang mga tao, at ang paglalagay ng tag na theory sa bawat prompt ang dahilan kung bakit nagiging magagamit ang set.
+**eLearning Prompt Library** ay isang GitHub repository ni Sunil Iyer na nagbubuklod ng mga [[prompt-engineering|AI prompt]] na isinulat para sa mga instructional designer, eLearning developer at L&D project manager. Dalawampu't dalawang prompt file ang nakalagay sa pitong folder ng kategorya — [[learning-design|instructional design]], pagbuo ng nilalaman, Articulate Storyline at Rise, pagtatasa, pamamahala ng proyekto, QA at review, at AI media. Ang bawat file ay isang copy-and-paste na bloke na may mga bracket na placeholder, at bawat isa ay nagpangalan ng [[learning-theories|learning theory]] na inilalapat nito; may kasamang reference document na naglilista ng animnapung theory sa anim na pamilya. Ang balangkas ng may-akda ay ito: ang mga generic na prompt ay gumagawa ng nilalamang mukhang instructional ngunit walang pagkakaugat sa kung paano natututo ang mga tao, at ang paglalagay ng tag na theory sa bawat prompt ang dahilan kung bakit nagiging magagamit ang set.
 
-**ActionMap Prompt Studio** ang browser-only na katambal ng parehong may-akda, nasa [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Kumukuha ito ng isang performance goal at isang source procedure, pumipili ng primary at secondary theory mula sa parehong set ng animnapung theory, at bumubuo ng isang master prompt na ang output ay limitado sa JSON. Manu-manong kinokopya ang prompt sa Gemini, Claude o ChatGPT; ipinapadikit pabalik ang sagot; at nire-render ito ng isang nakapirming course shell tungo sa isang self-contained na `.html` file. Walang tumatakbo sa server, at walang API key na kasangkot.
+**ActionMap Prompt Studio** ang browser-only na katambal ng parehong may-akda, nasa [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Kumukuha ito ng isang performance goal at isang source procedure, pumipili ng primary at secondary theory mula sa parehong set ng animnapung theory, at bumubuo ng isang master prompt na ang output ay limitado sa JSON. Manu-manong kinokopya ang prompt sa Gemini, Claude o [[generative-ai|ChatGPT]]; ipinapadikit pabalik ang sagot; at nire-render ito ng isang nakapirming course shell tungo sa isang self-contained na `.html` file. Walang tumatakbo sa server, at walang API key na kasangkot.
 
 ## Ano ang magagawa mo rito
 
@@ -49,7 +51,7 @@ Isang HTML file ang output, na ayon sa README ay angkop sa web hosting, sa Rise 
 
 ## Para kanino ito
 
-Mga instructional designer at educational technology developer na nagnanais ng panimulang punto na may tag na theory kaysa blangkong prompt box, at mga L&D team na gumagawa ng kursong Articulate Rise o Storyline. Angkop ito sa taong alam na kung aling theory ang bagay sa isang proyekto at nagnanais ng prompt scaffold. Isa itong set para sa propesyonal na produksyon na nakatuon sa pagkatuto ng adulto at sa lugar ng trabaho, hindi isang kasangkapan sa silid-aralan para sa mga mag-aaral.
+Mga instructional designer at educational technology developer na nagnanais ng panimulang punto na may tag na theory kaysa blangkong prompt box, at mga L&D team na gumagawa ng kursong Articulate Rise o Storyline. Angkop ito sa taong alam na kung aling theory ang bagay sa isang proyekto at nagnanais ng prompt scaffold. Isa itong set para sa propesyonal na produksyon na nakatuon sa pagkatuto ng adulto at sa [[professional-training|lugar ng trabaho]], hindi isang kasangkapan sa silid-aralan para sa mga mag-aaral.
 
 Angkop ang studio sa parehong tao sa mas huling yugto, kapag scenario na kaysa dokumento ang deliverable. Humihingi ito ng source procedure, kaya isa itong kasangkapan sa lugar ng trabaho o compliance bago maging kasangkapan sa pagtuturo.
 

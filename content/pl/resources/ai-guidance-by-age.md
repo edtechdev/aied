@@ -1,7 +1,7 @@
 ---
 title: "Wskazówki dotyczące AI według wieku"
 created: "2026-11-12T13:39:44-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Interaktywny przewodnik Compass Collaborative przy Harvardzie, który łączy dziewięć przedziałów wiekowych od 0–2 do 26–40 z dziesięcioma domenami rozwojowymi i przy każdym przecięciu pyta, co się rozwija, jakie badania nad AI istnieją i jak AI może pomagać lub przeszkadzać — wprost jako hipotezy, a nie ustalenia."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Większość wskazówek dotyczących AI w edukacji pisana jest dla jednego wieku
 
 ## Co możesz z tym zrobić
 
-Wybierz rolę — opiekun, nauczyciel edukacji przedszkolnej, wczesnoszkolnej, szkolnej lub wyższej, administrator, edukator kształcenia zawodowego i pracowników, student, badacz lub decydent — potem domenę rozwojową i przedział wiekowy, a przewodnik zwróci jeden wpis. Domeny obejmują podstawy poznawcze, wiedzę i rozumienie oraz rozumowanie i metapoznanie, a dalej język i piśmienność, kompetencje matematyczne, kreatywność, sprawczość i motywację, emocje, rozumienie społeczne i interakcję, aż po relacje. Przedziały sięgają od 0–2 do 26–40.
+Wybierz rolę — opiekun, nauczyciel edukacji przedszkolnej, wczesnoszkolnej, [[k-12|szkolnej]] lub wyższej, [[administrator|administrator]], edukator kształcenia zawodowego i pracowników, student, badacz lub decydent — potem domenę rozwojową i przedział wiekowy, a przewodnik zwróci jeden wpis. Domeny obejmują podstawy poznawcze, wiedzę i rozumienie oraz rozumowanie i [[metacognition|metapoznanie]], a dalej język i piśmienność, kompetencje matematyczne, [[creativity|kreatywność]], sprawczość i motywację, emocje, rozumienie społeczne i interakcję, aż po relacje. Przedziały sięgają od 0–2 do 26–40.
 
-Każdy wpis ma ten sam układ: krótkie ujęcie, numerowany zestaw rekomendacji, procesy rozwojowe i kamienie milowe, które badania już ustalają dla danego wieku, a następnie dwie sekcje spekulatywne — jak AI może przeszkadzać i jak może pomagać — po których następują lektury uzupełniające. Opracowany przykład dla przedziału 15–17 w zakresie rozumowania i metapoznania zaleca, by przed dopuszczeniem AI poprosić nastolatka o pierwszą próbę i zadeklarowany poziom pewności, a potem pozwolić mu wykorzystać informację zwrotną AI do własnego szkicu, by znaleźć brakujące dowody lub słabe uzasadnienia. Wpisy można pobrać w formacie PDF.
+Każdy wpis ma ten sam układ: krótkie ujęcie, numerowany zestaw rekomendacji, procesy rozwojowe i kamienie milowe, które badania już ustalają dla danego wieku, a następnie dwie sekcje spekulatywne — jak AI może przeszkadzać i jak może pomagać — po których następują lektury uzupełniające. Opracowany przykład dla przedziału 15–17 w zakresie rozumowania i metapoznania zaleca, by przed dopuszczeniem AI poprosić nastolatka o pierwszą próbę i zadeklarowany poziom pewności, a potem pozwolić mu wykorzystać [[ai-feedback-quality|informację zwrotną AI]] do własnego szkicu, by znaleźć brakujące dowody lub słabe uzasadnienia. Wpisy można pobrać w formacie PDF.
 
 ## Dla kogo jest przeznaczone
 
@@ -48,7 +48,7 @@ Nauczyciele [[early-childhood-elementary-ai-education|edukacji wczesnodziecięce
 
 ## Uwagi i zastrzeżenia
 
-Przewodnik jest uczciwy co do własnego statusu. Autorzy nazywają wpisy hipotezami zbudowanymi przez rozumowanie abdukcyjne z ustalonej nauki o rozwoju oraz z wczesnych, często niewielkich badań nad AI — a nie rozstrzygającymi wskazówkami, ponieważ systematyczne dowody na to, jak AI kształtuje rozwijający się umysł, mogą zająć dekadę. Narzędzie modeluje staranną deliberację, a nie relacjonuje efekty.
+Przewodnik jest uczciwy co do własnego statusu. Autorzy nazywają wpisy hipotezami zbudowanymi przez rozumowanie abdukcyjne z ustalonej [[developmental-psychology|nauki o rozwoju]] oraz z wczesnych, często niewielkich badań nad AI — a nie rozstrzygającymi wskazówkami, ponieważ systematyczne dowody na to, jak AI kształtuje rozwijający się umysł, mogą zająć dekadę. Narzędzie modeluje staranną deliberację, a nie relacjonuje efekty.
 
 Dwa dalsze ograniczenia mają znaczenie dla nauczania. Rekomendacje są podpowiedziami projektowymi, nie przetestowanymi interwencjami; nic na stronie nie relacjonuje wyniku. A struktura przedziałów wiekowych narzuca zgrubną siatkę na rozwój, który różni się wewnątrz przedziałów, między kulturami i między kontekstami, co sam przewodnik przyznaje.
 

@@ -1,7 +1,7 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:25:59-05:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Modelos fundacionales abiertos de K–12 en 4B, 9B y 27B, publicados con la mezcla de instrucciones, la canalización de datos, la configuración de ajuste fino y un conjunto de herramientas de evaluación."
 url: https://github.com/haolpku/Omni-Edu
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -33,7 +34,9 @@ ai_assist:
     role: revision
     date: "2026-12-07"
     agent: hermes-agent
+
 ---
+
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 

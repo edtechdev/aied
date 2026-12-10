@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Webová aplikácia na vytváranie postupných zadaní s AI, v ktorých vyučujúci nastavuje rolu modelu a brány na jeho používanie študentmi a identita študenta zostáva mimo kontextu modelu."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,24 +26,26 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 *Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom.*
 
-Nástroj na tvorbu zadaní s integrovanou AI, ktorý vytvoril Joseph Slade na Oregon State University a prevádzkuje ho AI Education Labs, Inc. Východiskom je, že alternatívou k chatbotu bez obmedzení nie je zákaz, ale štruktúra: vyučujúci definuje kroky, ktorými študent prechádza, rozhoduje, akú rolu model zohráva v každom kroku, a nastavuje, do akej miery sa naň študent môže spoliehať. Zadanie sa potom publikuje ako odkaz na pripojenie, namiesto aby sa distribuovalo ako dokument s promptom.
+Nástroj na tvorbu zadaní s integrovanou AI, ktorý vytvoril Joseph Slade na Oregon State University a prevádzkuje ho AI Education Labs, Inc. Východiskom je, že alternatívou k [[conversational-ai|chatbotu]] bez obmedzení nie je zákaz, ale štruktúra: vyučujúci definuje kroky, ktorými študent prechádza, rozhoduje, akú rolu model zohráva v každom kroku, a nastavuje, do akej miery sa naň študent môže spoliehať. Zadanie sa potom publikuje ako odkaz na pripojenie, namiesto aby sa distribuovalo ako dokument s promptom.
 
 ## Čo s tým môžete robiť
 
-- **Nastavte rolu modelu pre každé zadanie.** Nástroj ponúka predvoľby tútora, sokratovského vypytovača, poskytovateľa spätnej väzby a výskumného asistenta, plus vlastný prompt, takže asistent sa správa tak, ako si úloha vyžaduje.
+- **Nastavte rolu modelu pre každé zadanie.** Nástroj ponúka predvoľby tútora, [[socratic-method|sokratovského vypytovača]], poskytovateľa spätnej väzby a výskumného asistenta, plus vlastný prompt, takže asistent sa správa tak, ako si úloha vyžaduje.
 - **Vložte brány medzi kroky.** Krok môže vyžadovať, aby študent vysvetlil svoje uvažovanie, než postúpi ďalej, a pomoc AI môže byť obmedzená počtom na každom kroku — rozhranie zobrazuje zostávajúci počet, nie neobmedzený prístup.
 - **Vyberte pracovnú plochu.** Študenti píšu na stránke dokumentu s komentármi na okraji; k dispozícii sú aj rozloženia chatu a zošita tam, kde sa úlohe hodia viac než stránka.
 - **Publikujte a sledujte uvažovanie, nielen výstup.** Odkaz na pripojenie zapíše študentov, postup sa priebežne ukladá a vyučujúci si môže prečítať prepis každého študenta a exportovať ho ako CSV alebo Markdown.
 - **Vytvorte návrh s AI, potom ho dolaďte.** Nastavenie môže začať niekoľkými otázkami, nahraným existujúcim zadaním alebo predchádzajúcim zadaním, pričom asistent na strane vyučujúceho vyplní prvý návrh.
 
-Publikované príklady naznačujú zamýšľaný rozsah: úloha z fyziky o dôkazoch a svedectvách, cvičenie z biológie diagnostikujúce chybu v uvažovaní vo vysvetlení AI stážistu a úloha z psychológie overujúca, či spravodajský článok opisuje dizajn štúdie.
+Publikované príklady naznačujú zamýšľaný rozsah: úloha z fyziky o dôkazoch a svedectvách, cvičenie z [[biology-education|biológie]] diagnostikujúce chybu v uvažovaní vo vysvetlení AI stážistu a úloha z psychológie overujúca, či spravodajský článok opisuje dizajn štúdie.
 
 ## Pre koho je to určené
 
-Vyučujúci na vysokých školách, ktorí chcú, aby politiku AI niesol [[learning-design|návrh učenia]] — teda tí, ktorí radšej obmedzia, ako sa model môže používať v rámci úlohy, než aby kontrolovali, či bol použitý. Brány a nastavenia rolí sú vyjadrením [[guardrails|zábran]] už pri návrhu a aplikácia je zameraná na prácu v kurzoch, nie na inštitucionálne nasadenie chatu.
+Vyučujúci na [[higher-ed|vysokých školách]], ktorí chcú, aby [[educational-policy-ai|politiku AI]] niesol [[learning-design|návrh učenia]] — teda tí, ktorí radšej obmedzia, ako sa model môže používať v rámci úlohy, než aby kontrolovali, či bol použitý. Brány a nastavenia rolí sú vyjadrením [[guardrails|zábran]] už pri návrhu a aplikácia je zameraná na prácu v kurzoch, nie na inštitucionálne nasadenie chatu.
 
 ## Poznámky a výhrady
 

@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Tony Vincentによる無料で使えるホスティング・プラットフォーム。教員がAI生成の教室用ウェブアプリを公開し、リンクやQRコードで共有し、他の教員が作った数百のアプリを閲覧できます。"
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
@@ -47,4 +49,4 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 MemberとBuilderは無料です(Builder: アプリ50、50 MB)。Proは月額\$10または年額\$60で、アプリ500です。アクセスはフリーミアムです。
 
-プライバシーはより強い主張ですが、責任を教員へ移します。Teacher Hiveは学生アカウントを作らず、学生に個人情報を尋ねず、公開されたアプリ内で分析や広告のスクリプトを実行しません。アプリはリンクで公開されるため、利用規約は、アプリが名前、メール、学生ID、位置情報を収集しないことを保証する責任を教員に負わせています。アクセシビリティの範囲(WCAG 2.2 AA)はTeacher Hive自身のページに適用され、未検証の教員製アプリには適用されません。オープンソースライセンスは明示されておらず、稼働時間とデータ保持は保証されていません。
+プライバシーはより強い主張ですが、責任を教員へ移します。Teacher Hiveは学生アカウントを作らず、学生に個人情報を尋ねず、公開されたアプリ内で[[learning-analytics|分析]]や広告のスクリプトを実行しません。アプリはリンクで公開されるため、利用規約は、アプリが名前、メール、学生ID、位置情報を収集しないことを保証する責任を教員に負わせています。アクセシビリティの範囲(WCAG 2.2 AA)はTeacher Hive自身のページに適用され、未検証の教員製アプリには適用されません。[[open-source|オープンソース]]ライセンスは明示されておらず、稼働時間とデータ保持は保証されていません。

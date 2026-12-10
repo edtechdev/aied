@@ -6,7 +6,7 @@ summary: "Een veldgids voor docenten over het bouwen van een statische onderwijs
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:41:17-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*
 
-**The Vibe-Coding Center** is Miguel Guhlins gratis veldgids voor een docent die met een AI-codeerassistent een kleine statische onderwijssite wil [[vibe-coding|vibe-coden]] — een exit ticket, een quiz, een klasportfolio — zonder daarbij een blootgestelde API-sleutel of leerlinggegevens mee te leveren.
+**The Vibe-Coding Center** is Miguel Guhlins gratis veldgids voor een [[teacher-role|docent]] die met een AI-codeerassistent een kleine statische onderwijssite wil [[vibe-coding|vibe-coden]] — een exit ticket, een quiz, een klasportfolio — zonder daarbij een blootgestelde API-sleutel of leerlinggegevens mee te leveren.
 
 ## Wat u ermee kunt doen
 
@@ -47,7 +49,7 @@ De bijbehorende pagina met [EduSynth Hub-voorbeelden](https://mguhlin.github.io/
 
 ## Voor wie het is
 
-Docenten en [[learning-design|onderwijsontwerpers]] in het basis-, voortgezet en hoger onderwijs die kunnen beschrijven welke tool ze willen en bereid zijn te controleren wat de assistent heeft opgeleverd. Het past ook bij een vakgroep die één gedeelde checklist wil voordat iemand een tool voor studenten publiceert, en bij docenten die [[ai-literacy|AI-geletterdheid]] onderwijzen via bouwen in plaats van via kritiek.
+Docenten en [[learning-design|onderwijsontwerpers]] in het [[k-12|basis-, voortgezet]] en [[higher-ed|hoger onderwijs]] die kunnen beschrijven welke tool ze willen en bereid zijn te controleren wat de assistent heeft opgeleverd. Het past ook bij een vakgroep die één gedeelde checklist wil voordat iemand een tool voor studenten publiceert, en bij docenten die [[ai-literacy|AI-geletterdheid]] onderwijzen via bouwen in plaats van via kritiek.
 
 ## Opmerkingen en kanttekeningen
 

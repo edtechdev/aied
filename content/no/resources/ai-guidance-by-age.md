@@ -1,7 +1,7 @@
 ---
 title: "AI-veiledning etter alder"
 created: "2026-11-12T13:54:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En interaktiv veiledning fra Harvards Compass Collaborative som kobler ni aldersbånd fra 0–2 til 26–40 med ti utviklingsdomener, og som ved hvert skjæringspunkt spør hva som utvikles, hvilken AI-forskning som finnes og hvordan AI kan hjelpe eller hemme – uttrykkelig som hypoteser snarere enn funn."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Det meste av AI-veiledning for utdanning er skrevet for én alder eller én roll
 
 ## Hva du kan bruke den til
 
-Velg en rolle – foresatt, lærer i grunnskole, videregående eller høyere utdanning, skoleleder, yrkesfaglærer, student, forsker eller beslutningstaker – deretter et utviklingsdomene og et aldersbånd, og veiledningen returnerer én oppføring. Domenene går fra kognitive grunnlag, kunnskap og forståelse samt resonnering og metakognisjon via språk og lese- og skriveferdighet, tallforståelse, kreativitet, handlekraft og motivasjon, emosjon, sosial forståelse og samhandling, til relasjoner. Båndene går fra 0–2 til 26–40.
+Velg en rolle – foresatt, lærer i [[k-12|grunnskole, videregående]] eller høyere utdanning, [[administrator|skoleleder]], yrkesfaglærer, student, forsker eller beslutningstaker – deretter et utviklingsdomene og et aldersbånd, og veiledningen returnerer én oppføring. Domenene går fra kognitive grunnlag, kunnskap og forståelse samt resonnering og [[metacognition|metakognisjon]] via språk og lese- og skriveferdighet, tallforståelse, [[creativity|kreativitet]], handlekraft og motivasjon, emosjon, sosial forståelse og samhandling, til relasjoner. Båndene går fra 0–2 til 26–40.
 
-Hver oppføring har samme form: et raskt sammendrag, et nummerert sett anbefalinger, de utviklingsprosessene og milepælene forskningen allerede fastslår for den alderen, deretter de to spekulative delene – hvordan AI kan hemme og hvordan AI kan hjelpe – fulgt av videre lesning. Et gjennomarbeidet eksempel ved 15–17 for resonnering og metakognisjon anbefaler å be tenåringen om et første forsøk og et oppgitt trygghetsnivå før AI tillates, og deretter la dem bruke AI-tilbakemelding på sitt eget utkast for å finne manglende belegg eller svake begrunnelser. Oppføringene kan lastes ned som PDF.
+Hver oppføring har samme form: et raskt sammendrag, et nummerert sett anbefalinger, de utviklingsprosessene og milepælene forskningen allerede fastslår for den alderen, deretter de to spekulative delene – hvordan AI kan hemme og hvordan AI kan hjelpe – fulgt av videre lesning. Et gjennomarbeidet eksempel ved 15–17 for resonnering og metakognisjon anbefaler å be tenåringen om et første forsøk og et oppgitt trygghetsnivå før AI tillates, og deretter la dem bruke [[ai-feedback-quality|AI-tilbakemelding]] på sitt eget utkast for å finne manglende belegg eller svake begrunnelser. Oppføringene kan lastes ned som PDF.
 
 ## Hvem den er for
 
@@ -48,7 +48,7 @@ Hver oppføring har samme form: et raskt sammendrag, et nummerert sett anbefalin
 
 ## Merknader og forbehold
 
-Veiledningen er ærlig om sin egen status. Forfatterne kaller oppføringene hypoteser bygget gjennom abduktiv resonnering fra etablert utviklingsvitenskap pluss tidlig, ofte liten, AI-forskning – ikke avgjørende veiledning, fordi systematisk evidens om hvordan AI former et voksende sinn kan ta et tiår. Verktøyet modellerer nøye overveielse snarere enn å rapportere effekter.
+Veiledningen er ærlig om sin egen status. Forfatterne kaller oppføringene hypoteser bygget gjennom abduktiv resonnering fra etablert [[developmental-psychology|utviklingsvitenskap]] pluss tidlig, ofte liten, AI-forskning – ikke avgjørende veiledning, fordi systematisk evidens om hvordan AI former et voksende sinn kan ta et tiår. Verktøyet modellerer nøye overveielse snarere enn å rapportere effekter.
 
 To flere grenser betyr noe for undervisning. Anbefalingene er designpåminnelser, ikke testede intervensjoner; ingenting på nettstedet rapporterer et utfall. Og aldersbåndsstrukturen legger et grovt rutenett på en utvikling som varierer innenfor båndene, på tvers av kulturer og på tvers av kontekster, noe veiledningen selv innrømmer.
 

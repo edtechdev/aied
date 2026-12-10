@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otwarty system autorski z Generative AI Labs na Wharton School, który zamienia ustrukturyzowany wywiad z edukatorem w uruchamialną, adaptacyjną symulację edukacyjną z własnym mentorem oraz agentami ćwiczeń i informacji zwrotnej."
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
@@ -35,7 +37,7 @@ Primer to [[open-source|system open source]] do budowania edukacyjnej [[simulati
 
 ## Co można z nim zrobić
 
-Wywiad toczy się jedno pytanie naraz: lekcja, poziom studentów i ich wcześniejsza wiedza, typowe błędne przekonania, podejście wykładowcy i sposób oceny sukcesu. Edukatorzy mogą mówić lub pisać, a także przesyłać sylabusy, plany lekcji lub [[rubrics|rubryk]]i. W odpowiedzi powstaje dokument projektowy obejmujący cele, przebieg scenariusza, postacie, stawki i logikę adaptacji, który edukator poprawia i zatwierdza tak, jak zrobiłby to z planem lekcji. Następnie buduje go pięć agentów: Intake, Design, Casting Director, Image Generation i Experience Builder, który składa wynik dla jednego studenta lub całej klasy.
+Wywiad toczy się jedno pytanie naraz: lekcja, poziom studentów i ich [[prior-knowledge|wcześniejsza wiedza]], typowe [[misconceptions|błędne przekonania]], podejście wykładowcy i sposób oceny sukcesu. Edukatorzy mogą mówić lub pisać, a także przesyłać sylabusy, plany lekcji lub [[rubrics|rubryk]]i. W odpowiedzi powstaje dokument projektowy obejmujący cele, przebieg scenariusza, postacie, stawki i logikę adaptacji, który edukator poprawia i zatwierdza tak, jak zrobiłby to z planem lekcji. Następnie buduje go pięć agentów: Intake, Design, Casting Director, Image Generation i Experience Builder, który składa wynik dla jednego studenta lub całej klasy.
 
 W czasie działania trzej agenci stają naprzeciw studenta. Mentor aktywizuje wcześniejszą wiedzę i wydobywa błędne przekonania. Agent ćwiczeniowy odgrywa partnera w grze fabularnej albo ucznia w ćwiczeniu teachback, w którym student wyjaśnia pojęcie i poprawia wyjaśnienie, gdy jest pytany. Agent informacji zwrotnej pracuje na transkrypcji, omawiając konkretne momenty i to, jak nauka przenosi się poza scenariusz. Każdy agent ma postać w świecie i warstwę dydaktyczną, która śledzi cele i gromadzi dowody, a edukator otrzymuje raporty indywidualne i zbiorcze.
 

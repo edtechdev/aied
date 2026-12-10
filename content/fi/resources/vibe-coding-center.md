@@ -6,7 +6,7 @@ summary: "Kouluttajan kenttäopas staattisen koulutussivuston rakentamiseen teko
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-**The Vibe-Coding Center** on Miguel Guhlinin ilmainen kenttäopas opettajalle, joka haluaa [[vibe-coding|vibe-koodata]] pienen staattisen koulutussivuston tekoälykoodausavustajan kanssa – poistumislipukkeen, visailun, luokan portfolion – viemättä mukana paljastunutta API-avainta tai opiskelijadataa.
+**The Vibe-Coding Center** on Miguel Guhlinin ilmainen kenttäopas [[teacher-role|opettajalle]], joka haluaa [[vibe-coding|vibe-koodata]] pienen staattisen koulutussivuston tekoälykoodausavustajan kanssa – poistumislipukkeen, visailun, luokan portfolion – viemättä mukana paljastunutta API-avainta tai opiskelijadataa.
 
 ## Mitä sillä voi tehdä
 
@@ -47,7 +49,7 @@ Sisarsivu [EduSynth Hub examples](https://mguhlin.github.io/funquiz/examples.htm
 
 ## Kenelle se on tarkoitettu
 
-Opettajille ja [[learning-design|opetussuunnittelijoille]] K–12:ssa ja korkeakoulutuksessa, jotka osaavat kuvata haluamansa työkalun ja ovat valmiita tarkistamaan, mitä avustaja tuotti. Se sopii myös osastolle, joka haluaa yhden jaetun tarkistuslistan ennen kuin kukaan julkaisee opiskelijoille suunnatun työkalun, ja opettajille, jotka opettavat [[ai-literacy|tekoälylukutaitoa]] rakentamisen eikä kritiikin kautta.
+Opettajille ja [[learning-design|opetussuunnittelijoille]] [[k-12|K–12:ssa]] ja [[higher-ed|korkeakoulutuksessa]], jotka osaavat kuvata haluamansa työkalun ja ovat valmiita tarkistamaan, mitä avustaja tuotti. Se sopii myös osastolle, joka haluaa yhden jaetun tarkistuslistan ennen kuin kukaan julkaisee opiskelijoille suunnatun työkalun, ja opettajille, jotka opettavat [[ai-literacy|tekoälylukutaitoa]] rakentamisen eikä kritiikin kautta.
 
 ## Huomioita ja varauksia
 

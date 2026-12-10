@@ -6,7 +6,7 @@ summary: "Mwongozo wa uwanja wa mwalimu wa kujenga tovuti tuli ya elimu kwa msai
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -26,11 +26,13 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-**The Vibe-Coding Center** ni mwongozo wa uwanja wa bure wa Miguel Guhlin kwa mwalimu anayetaka [[vibe-coding|kutengeneza kwa vibe coding]] tovuti ndogo tuli ya elimu kwa msaidizi wa uandishi wa msimbo wa AI — tikiti ya kutoka, jaribio, jalada la darasa — bila kusafirisha ufunguo wa API ulio wazi au data ya wanafunzi pamoja nayo.
+**The Vibe-Coding Center** ni mwongozo wa uwanja wa bure wa Miguel Guhlin kwa [[teacher-role|mwalimu]] anayetaka [[vibe-coding|kutengeneza kwa vibe coding]] tovuti ndogo tuli ya elimu kwa msaidizi wa uandishi wa msimbo wa AI — tikiti ya kutoka, jaribio, jalada la darasa — bila kusafirisha ufunguo wa API ulio wazi au data ya wanafunzi pamoja nayo.
 
 ## Unachoweza kufanya nacho
 
@@ -42,7 +44,7 @@ Ukurasa shirikishi wa [mifano ya EduSynth Hub](https://mguhlin.github.io/funquiz
 
 ## Ni kwa nani
 
-Walimu na [[learning-design|wabunifu wa mafunzo]] katika K-12 na elimu ya juu ambao wanaweza kueleza zana wanayotaka na wako tayari kukagua kile msaidizi alichozalisha. Inafaa pia idara inayotaka orodha moja ya ukaguzi wa pamoja kabla ya mtu yeyote kuchapisha zana inayomkabili mwanafunzi, na waalimu wanaofundisha [[ai-literacy|ujuzi wa AI]] kwa kujenga badala ya kwa uhakiki.
+Walimu na [[learning-design|wabunifu wa mafunzo]] katika [[k-12|K-12]] na [[higher-ed|elimu ya juu]] ambao wanaweza kueleza zana wanayotaka na wako tayari kukagua kile msaidizi alichozalisha. Inafaa pia idara inayotaka orodha moja ya ukaguzi wa pamoja kabla ya mtu yeyote kuchapisha zana inayomkabili mwanafunzi, na waalimu wanaofundisha [[ai-literacy|ujuzi wa AI]] kwa kujenga badala ya kwa uhakiki.
 
 ## Vidokezo na tahadhari
 

@@ -1,13 +1,13 @@
 ---
 title: "Snorkl"
 created: "2026-10-07T09:15:00-04:00"
-updated: "2026-10-07T09:15:00-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Uma ferramenta de sala de aula que dá aos estudantes feedback instantâneo de IA sobre explicações faladas e desenhadas de seu raciocínio, e dá aos professores análises sobre essas explicações."
 url: https://snorkl.app/
 author: "Snorkl"
 author_url: https://snorkl.app/about
-resource_type: [application, collection of activities]
+resource_type: [assessment instrument, application, collection of activities]
 access: [free with account, freemium]
 last_verified: "2026-10-07"
 technology: [multimodal, speech-and-voice-technologies, learning-analytics, generative-ai]
@@ -26,7 +26,10 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [formative-assessment, ai-feedback-quality, feedback, multimodal, speech-and-voice-technologies, learning-analytics, k-12]
+connected_videos: [meet-snorkl-instant-feedback]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

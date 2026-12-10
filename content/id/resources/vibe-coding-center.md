@@ -6,7 +6,7 @@ summary: "Panduan lapangan pendidik untuk membangun situs pendidikan statis deng
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -26,11 +26,13 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-**The Vibe-Coding Center** adalah panduan lapangan gratis Miguel Guhlin bagi guru yang ingin [[vibe-coding|vibe coding]] situs pendidikan statis kecil dengan asisten pengkodean AI — tiket keluar, kuis, portofolio kelas — tanpa ikut menerbitkan kunci API yang terbuka atau data siswa.
+**The Vibe-Coding Center** adalah panduan lapangan gratis Miguel Guhlin bagi [[teacher-role|guru]] yang ingin [[vibe-coding|vibe coding]] situs pendidikan statis kecil dengan asisten pengkodean AI — tiket keluar, kuis, portofolio kelas — tanpa ikut menerbitkan kunci API yang terbuka atau data siswa.
 
 ## Apa yang dapat Anda lakukan dengannya
 
@@ -42,7 +44,7 @@ Halaman [contoh EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) p
 
 ## Untuk siapa
 
-Guru dan [[learning-design|perancang pembelajaran]] di K-12 dan pendidikan tinggi yang dapat mendeskripsikan alat yang mereka inginkan dan bersedia memeriksa apa yang dihasilkan asisten. Ini juga cocok untuk departemen yang menginginkan satu daftar periksa bersama sebelum siapa pun menerbitkan alat yang menghadap siswa, dan untuk dosen yang mengajarkan [[ai-literacy|literasi AI]] melalui pembangunan alih-alih kritik.
+Guru dan [[learning-design|perancang pembelajaran]] di [[k-12|K-12]] dan [[higher-ed|pendidikan tinggi]] yang dapat mendeskripsikan alat yang mereka inginkan dan bersedia memeriksa apa yang dihasilkan asisten. Ini juga cocok untuk departemen yang menginginkan satu daftar periksa bersama sebelum siapa pun menerbitkan alat yang menghadap siswa, dan untuk dosen yang mengajarkan [[ai-literacy|literasi AI]] melalui pembangunan alih-alih kritik.
 
 ## Catatan dan peringatan
 

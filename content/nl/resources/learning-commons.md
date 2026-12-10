@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Open AI-infrastructuur voor onderwijsproducten: een knowledge graph van standaarden en curricula, evaluators om LLM-output te beoordelen, modelagnostische agentskills voor leraarsworkflows en Curriculum Sync om curricula in een learning management system te laden."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Scoor gegenereerde output voordat studenten die zien.** De **Evaluators** meten kenmerken van [[llm|LLM-output]] — tekstcomplexiteit, [[feedback]], aansluiting op standaarden en duurzame vaardigheden — en worden geleverd als Python- en TypeScript-SDK's op npm en PyPI. In de praktijk werken ze als regressiecontrole wanneer een prompt of model verandert, als vergelijking tussen kandidaatmodellen, of als filter op gegenereerde items en uitleg.
 
-**Verpak een leraarsworkflow.** **Agent Skills** bundelen instructies, referenties en guardrails in een open, modelagnostisch formaat: een begripscheck, gedifferentieerde lessen in niveaus, een standaardgericht lesplan en lesvoorbereiding. Ze kunnen in een agentframework worden geplaatst of gelezen worden als uitgewerkte templates voor hoeveel structuur een betrouwbare klasworkflow nodig heeft.
+**Verpak een leraarsworkflow.** **Agent Skills** bundelen instructies, referenties en [[guardrails]] in een open, modelagnostisch formaat: een begripscheck, gedifferentieerde lessen in niveaus, een standaardgericht lesplan en lesvoorbereiding. Ze kunnen in een agentframework worden geplaatst of gelezen worden als uitgewerkte templates voor hoeveel structuur een betrouwbare klasworkflow nodig heeft.
 
 **Verplaats een curriculum naar een learning management system.** Curriculum Sync is de platformstap die een standaardenkaart omzet in iets wat een cursus daadwerkelijk in de LMS kan gebruiken.
 

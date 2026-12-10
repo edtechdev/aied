@@ -1,10 +1,11 @@
 ---
 title: "AI 탐지기를 사용해야 할까요?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-11-29T04:50:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 connected_podcasts: [design-dont-detect]
+audience: [instructors, administrators, assessment professionals]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
@@ -32,7 +33,9 @@ ai_assist:
     role: translation
     date: "2026-11-03"
     agent: hermes-agent
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

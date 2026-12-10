@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Infraestrutura aberta de IA para produtos educacionais: um grafo de conhecimento de padrões e currículos, avaliadores para pontuar a saída de LLMs, agent skills agnósticas de modelo para fluxos de trabalho docentes e o Curriculum Sync para carregar currículos em um sistema de gestão da aprendizagem."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Pontue a saída gerada antes que os estudantes a vejam.** Os **Evaluators** medem atributos da [[llm|saída de LLM]] — complexidade textual, [[feedback|retroalimentação]], alinhamento a padrões e habilidades duradouras — e são distribuídos como SDKs em Python e TypeScript no npm e no PyPI. Na prática, funcionam como uma verificação de regressão quando um prompt ou modelo muda, como comparação entre modelos candidatos ou como filtro sobre itens e explicações gerados.
 
-**Empacote um fluxo de trabalho docente.** As **Agent Skills** reúnem instruções, referências e salvaguardas em um formato aberto e agnóstico de modelo: uma verificação de compreensão, diferenciação de aulas em camadas, um plano de aula alinhado a padrões e preparação de aulas. Elas podem ser inseridas em um framework de agentes ou lidas como modelos prontos de quanta estrutura um fluxo de trabalho escolar confiável exige.
+**Empacote um fluxo de trabalho docente.** As **Agent Skills** reúnem instruções, referências e [[guardrails|salvaguardas]] em um formato aberto e agnóstico de modelo: uma verificação de compreensão, diferenciação de aulas em camadas, um plano de aula alinhado a padrões e preparação de aulas. Elas podem ser inseridas em um framework de agentes ou lidas como modelos prontos de quanta estrutura um fluxo de trabalho escolar confiável exige.
 
 **Leve um currículo para um sistema de gestão da aprendizagem.** O Curriculum Sync é a etapa da plataforma que transforma um mapa de padrões em algo que um curso pode de fato usar no LMS.
 

@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Bạn có thể làm gì với nó
 
-Bốn giai đoạn tổ chức các skill. Phân tích miền trích xuất các đơn vị và phân rã mục tiêu học tập; xây dựng cấu trúc dựng quan hệ tiên quyết và liệt kê các trạng thái khả thi, các rìa và lộ trình học; phần ứng dụng bao gồm đánh giá thích ứng với BLIM hoặc PoLIM, tạo tài liệu cá nhân hóa và lập kế hoạch bài giảng đúng lúc; phần bảo trì cập nhật cấu trúc khi chương trình thay đổi. Một skill kiểm định kiểm tra các tính chất toán học và sư phạm trước khi cấu trúc được dùng. Dự án neo quy trình vào Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis và Evidence-Centered Design, kèm thư mục hơn 60 tài liệu tham khảo.
+Bốn giai đoạn tổ chức các skill. Phân tích miền trích xuất các đơn vị và phân rã mục tiêu học tập; xây dựng cấu trúc dựng quan hệ tiên quyết và liệt kê các trạng thái khả thi, các rìa và lộ trình học; phần ứng dụng bao gồm đánh giá thích ứng với BLIM hoặc PoLIM, tạo tài liệu cá nhân hóa và lập kế hoạch bài giảng đúng lúc; phần bảo trì cập nhật cấu trúc khi [[curriculum-design|chương trình]] thay đổi. Một skill kiểm định kiểm tra các tính chất toán học và sư phạm trước khi cấu trúc được dùng. Dự án neo quy trình vào Knowledge Space Theory, Competence-Based KST, Formal Concept Analysis và Evidence-Centered Design, kèm thư mục hơn 60 tài liệu tham khảo.
 
 ## Dành cho ai
 

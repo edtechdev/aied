@@ -6,7 +6,7 @@ summary: "José Antonio Bowen galériája valamivel több mint harminc tantermi 
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-A **Vibe-kódolt tantermi példák** José Antonio Bowen galériája valamivel több mint harminc szimulációból, játékból és vizualizációból, amelyeket tanárok egy MI-modell utasításával építettek, szakterületek szerint csoportosítva, és mindegyik a működő eszközt nyitja meg, nem képernyőképet. A Bowen és C. Edward Watson könyvét kísérő Teaching with AI oldalon található, és ez a korpusz eddigi legkonkrétabb válasza arra a kérdésre, mit hoz létre a [[vibe-coding|vibe-kódolás]] egy tanteremben.
+A **Vibe-kódolt tantermi példák** José Antonio Bowen galériája valamivel több mint harminc [[simulation|szimulációból]], játékból és [[visualization|vizualizációból]], amelyeket tanárok egy MI-modell [[prompt-engineering|utasításával]] építettek, szakterületek szerint csoportosítva, és mindegyik a működő eszközt nyitja meg, nem képernyőképet. A Bowen és C. Edward Watson könyvét kísérő Teaching with AI oldalon található, és ez a korpusz eddigi legkonkrétabb válasza arra a kérdésre, mit hoz létre a [[vibe-coding|vibe-kódolás]] egy tanteremben.
 
 ## Mire használható
 
-Hat csoportot böngészhet: természettudományok és mérnöki tudományok, egészség és orvostudomány, társadalom- és viselkedéstudományok, üzlet, közgazdaságtan és jog, művészetek és bölcsészettudományok, valamint MI és információs műveltség. Minden tétel megnevezi a szerzőjét és az építéshez használt modellt, és épp a skála a lényeg: az ibuprofén kiralitásával foglalkozó gyakorlattól és a mitokondriális elektrontranszport-szimulációtól egy olyan ápolási műszakig, amelyben a beteg állapota romlik, egy 1979-es Federal Reserve-ülésig és egy Ames-szobáig, amelynek geometriája élőben számolódik.
+Hat csoportot böngészhet: természettudományok és mérnöki tudományok, egészség és orvostudomány, társadalom- és viselkedéstudományok, üzlet, közgazdaságtan és jog, művészetek és bölcsészettudományok, valamint MI és [[information-and-media-literacy|információs műveltség]]. Minden tétel megnevezi a szerzőjét és az építéshez használt modellt, és épp a skála a lényeg: az ibuprofén kiralitásával foglalkozó gyakorlattól és a mitokondriális elektrontranszport-szimulációtól egy olyan ápolási műszakig, amelyben a beteg állapota romlik, egy 1979-es Federal Reserve-ülésig és egy Ames-szobáig, amelynek geometriája élőben számolódik.
 
 A második fele építési eljárás. Bowen első promptja öt ötletet kér, mindegyikhez a tanulási célt, azt a műveletet, amelyet a diák ismétel, és hogy az eszköz honnan tudja, jól oldotta-e meg a diák; a második prompt felépíti a kiválasztottat, és megköveteli a célt képernyőhöz rendelő táblázatot, ellenőrzött forráslistát, egy küldetést osztályozott szintekkel, minden rossz választ megmagyarázó visszajelzést, egy „mutasd meg” gombot, címkéket arról, mi valódi és mi egyszerűsített, és egyetlen HTML-fájlt, amely GitHub Pagesre telepíthető. Ezután megosztás előtti ellenőrzőlista következik: játssza végig, válaszoljon szándékosan rosszat, ellenőrizze minden számot, próbálja ki telefonon és kivetítőn. A kutatási rész ezután nagyobb, ügynökös adatbázis-projekteket dokumentál.
 

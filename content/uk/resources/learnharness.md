@@ -1,14 +1,14 @@
 ---
 title: "LearnHarness"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Безкоштовний настільний застосунок із відкритим кодом (AGPL-3.0), у якому агенти ШІ вимірюють, що учень уже розуміє, планують карту залежностей до мети, навчають по одному кроку міркування за раз і адаптують практику — з постійним графом знань із тверджень і ланцюжків міркувань, який пізніші сесії читають замість того, щоб починати спочатку."
 url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_of: resources/learnharness
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
@@ -28,7 +29,9 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
+
 ---
+
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
 **LearnHarness** — настільний застосунок для [[agentic-ai|навчання за підтримки агентів]], який організовує урок навколо [[prior-knowledge|того, що учень уже розуміє]], а не навколо переліку тем. Проєкт описує чотири кроки: **вимірювання** — зондування ідей, від яких залежить мета, щоб знайти, де розуміння закінчується; **планування** — побудова карти залежностей до мети й показ її як карти уроку; **навчання** — опрацювання одного кроку міркування за раз у ритмі «передбачити–пояснити–перевірити», щоб непорозуміння виправлялися до того, як на них щось будуватимуть; і **практика** — потік задач, націлених на власні труднощі учня.

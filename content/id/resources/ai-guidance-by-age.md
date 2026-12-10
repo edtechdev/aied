@@ -1,7 +1,7 @@
 ---
 title: "Panduan AI menurut Usia"
 created: "2026-11-12T14:30:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Panduan interaktif dari Compass Collaborative Harvard yang memasangkan sembilan rentang usia dari 0–2 hingga 26–40 dengan sepuluh domain perkembangan, dan di setiap persimpangan menanyakan apa yang sedang berkembang, penelitian AI apa yang ada, dan bagaimana AI mungkin membantu atau menghambat — secara eksplisit sebagai hipotesis, bukan temuan."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Sebagian besar panduan AI untuk pendidikan ditulis untuk satu usia atau satu per
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Pilih peran — pengasuh, pendidik K–12 atau pendidikan tinggi, administrator, pendidik tenaga kerja, siswa, peneliti atau pembuat kebijakan — lalu domain perkembangan dan rentang usia, dan panduan mengembalikan satu entri. Domainnya berjalan dari fondasi kognitif, pengetahuan dan pemahaman, serta penalaran dan metakognisi, melalui bahasa dan literasi, numerasi, kreativitas, agensi dan motivasi, emosi, pemahaman dan interaksi sosial, hingga relasi. Rentang usianya berjalan dari 0–2 hingga 26–40.
+Pilih peran — pengasuh, pendidik [[k-12|K–12]] atau pendidikan tinggi, [[administrator|administrator]], pendidik tenaga kerja, siswa, peneliti atau pembuat kebijakan — lalu domain perkembangan dan rentang usia, dan panduan mengembalikan satu entri. Domainnya berjalan dari fondasi kognitif, pengetahuan dan pemahaman, serta penalaran dan [[metacognition|metakognisi]], melalui bahasa dan literasi, numerasi, [[creativity|kreativitas]], agensi dan motivasi, emosi, pemahaman dan interaksi sosial, hingga relasi. Rentang usianya berjalan dari 0–2 hingga 26–40.
 
-Setiap entri berbentuk sama: ringkasan singkat, seperangkat rekomendasi bernomor, proses dan tonggak perkembangan yang sudah ditetapkan penelitian untuk usia itu, lalu dua bagian spekulatif — bagaimana AI mungkin menghambat dan bagaimana AI mungkin membantu — diikuti bacaan lanjutan. Satu contoh terperinci pada 15–17 untuk penalaran dan metakognisi menyarankan meminta remaja memberi percobaan pertama dan tingkat keyakinan yang dinyatakan sebelum mengizinkan AI, lalu meminta mereka memakai umpan balik AI atas draf sendiri untuk menemukan bukti yang hilang atau alasan yang lemah. Entri dapat diunduh sebagai PDF.
+Setiap entri berbentuk sama: ringkasan singkat, seperangkat rekomendasi bernomor, proses dan tonggak perkembangan yang sudah ditetapkan penelitian untuk usia itu, lalu dua bagian spekulatif — bagaimana AI mungkin menghambat dan bagaimana AI mungkin membantu — diikuti bacaan lanjutan. Satu contoh terperinci pada 15–17 untuk penalaran dan metakognisi menyarankan meminta remaja memberi percobaan pertama dan tingkat keyakinan yang dinyatakan sebelum mengizinkan AI, lalu meminta mereka memakai [[ai-feedback-quality|umpan balik AI]] atas draf sendiri untuk menemukan bukti yang hilang atau alasan yang lemah. Entri dapat diunduh sebagai PDF.
 
 ## Untuk siapa
 
@@ -48,7 +48,7 @@ Pendidik [[early-childhood-elementary-ai-education|anak usia dini]] dan K–12 y
 
 ## Catatan dan peringatan
 
-Panduan ini jujur tentang statusnya sendiri. Penulisnya menyebut entri sebagai hipotesis yang dibangun dengan penalaran abduktif dari ilmu perkembangan yang mapan ditambah penelitian AI awal yang sering kali kecil — bukan panduan konklusif, karena bukti sistematis tentang bagaimana AI membentuk pikiran yang sedang berkembang mungkin butuh satu dekade. Alat ini memodelkan pertimbangan yang cermat alih-alih melaporkan efek.
+Panduan ini jujur tentang statusnya sendiri. Penulisnya menyebut entri sebagai hipotesis yang dibangun dengan penalaran abduktif dari [[developmental-psychology|ilmu perkembangan]] yang mapan ditambah penelitian AI awal yang sering kali kecil — bukan panduan konklusif, karena bukti sistematis tentang bagaimana AI membentuk pikiran yang sedang berkembang mungkin butuh satu dekade. Alat ini memodelkan pertimbangan yang cermat alih-alih melaporkan efek.
 
 Dua batas lain penting untuk pengajaran. Rekomendasinya adalah pemicu desain, bukan intervensi yang teruji; tidak ada apa pun di situs yang melaporkan hasil. Dan struktur rentang usia memaksakan kisi kasar pada perkembangan yang bervariasi di dalam rentang, lintas budaya dan lintas konteks, yang diakui panduan itu sendiri.
 

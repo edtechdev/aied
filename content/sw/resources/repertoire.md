@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Programu ya wavuti ya kujenga kazi za AI za hatua kwa hatua ambapo mwalimu huweka jukumu la modeli na vizuizi vya matumizi ya wanafunzi, na utambulisho wa mwanafunzi hubaki nje ya muktadha wa modeli."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,24 +26,26 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Kijenzi cha kazi zinazounganisha AI, kilichojengwa na Joseph Slade katika Oregon State University na kuendeshwa na AI Education Labs, Inc. Dhana ni kwamba mbadala wa chatbot isiyo na vizuizi si marufuku bali muundo: mwalimu hufafanua hatua ambazo mwanafunzi hupitia, huamua jukumu ambalo modeli hucheza katika kila hatua, na huweka kiwango ambacho mwanafunzi anaweza kutegemea modeli. Kazi kisha huchapishwa kama kiungo cha kujiunga badala ya kusambazwa kama waraka wa prompt.
+Kijenzi cha kazi zinazounganisha AI, kilichojengwa na Joseph Slade katika Oregon State University na kuendeshwa na AI Education Labs, Inc. Dhana ni kwamba mbadala wa [[conversational-ai|chatbot]] isiyo na vizuizi si marufuku bali muundo: mwalimu hufafanua hatua ambazo mwanafunzi hupitia, huamua jukumu ambalo modeli hucheza katika kila hatua, na huweka kiwango ambacho mwanafunzi anaweza kutegemea modeli. Kazi kisha huchapishwa kama kiungo cha kujiunga badala ya kusambazwa kama waraka wa prompt.
 
 ## Unaweza kufanya nini nayo
 
-- **Weka jukumu la modeli kwa kila kazi.** Kijenzi hutoa mipangilio ya awali ya mfunzi, mhoji wa Kisokratiki, mtoaji wa maoni na msaidizi wa utafiti, pamoja na prompt maalum, ili msaidizi afanye kama kazi inavyohitaji.
+- **Weka jukumu la modeli kwa kila kazi.** Kijenzi hutoa mipangilio ya awali ya mfunzi, mhoji wa [[socratic-method|Kisokratiki]], mtoaji wa maoni na msaidizi wa utafiti, pamoja na prompt maalum, ili msaidizi afanye kama kazi inavyohitaji.
 - **Weka vizuizi kati ya hatua.** Hatua inaweza kumtaka mwanafunzi aeleze hoja zake kabla ya kuendelea, na msaada wa AI unaweza kuwekewa kikomo kwa kila hatua — kiolesura huonyesha idadi iliyobaki badala ya ufikiaji usio na kikomo.
 - **Chagua uso wa kufanyia kazi.** Wanafunzi huandika kwenye ukurasa wa hati wenye maoni pembeni, huku miundo ya mazungumzo na daftari ikipatikana pale inapofaa kazi zaidi ya ukurasa.
 - **Chapisha na ufuatilie hoja, si matokeo tu.** Kiungo cha kujiunga huwasajili wanafunzi, maendeleo huhifadhiwa kadiri wanavyoendelea, na mwalimu anaweza kusoma nakala ya kila mwanafunzi na kuiuza nje kama CSV au Markdown.
 - **Andika rasimu kwa AI, kisha boresha.** Usanidi unaweza kuanzia maswali machache, kazi iliyopakiwa iliyopo au kazi ya awali, huku msaidizi wa upande wa mwalimu akijaza rasimu ya kwanza.
 
-Mifano iliyochapishwa inaonyesha wigo uliokusudiwa: kazi ya fizikia ya ushahidi na ushuhuda, zoezi la biolojia la kugundua kosa la hoja katika maelezo ya mfanyakazi wa mafunzo wa AI, na kazi ya saikolojia ya kuangalia kama habari inaeleza muundo wa utafiti.
+Mifano iliyochapishwa inaonyesha wigo uliokusudiwa: kazi ya fizikia ya ushahidi na ushuhuda, zoezi la [[biology-education|biolojia]] la kugundua kosa la hoja katika maelezo ya mfanyakazi wa mafunzo wa AI, na kazi ya saikolojia ya kuangalia kama habari inaeleza muundo wa utafiti.
 
 ## Ni kwa nani
 
-Walimu katika elimu ya juu wanaotaka [[learning-design|ubunifu wa kujifunza]] ubebe sera ya AI — yaani, wale wanaopendelea kuweka mipaka ya jinsi modeli inavyoweza kutumika ndani ya kazi kuliko kukagua kama ilitumika. Vizuizi na mipangilio ya majukumu ni dhihirisho la [[guardrails|vizuwezi]] wakati wa kubuni, na programu inalenga kazi za kozi badala ya usambazaji wa mazungumzo wa kitaasisi.
+Walimu katika [[higher-ed|elimu ya juu]] wanaotaka [[learning-design|ubunifu wa kujifunza]] ubebe [[educational-policy-ai|sera ya AI]] — yaani, wale wanaopendelea kuweka mipaka ya jinsi modeli inavyoweza kutumika ndani ya kazi kuliko kukagua kama ilitumika. Vizuizi na mipangilio ya majukumu ni dhihirisho la [[guardrails|vizuwezi]] wakati wa kubuni, na programu inalenga kazi za kozi badala ya usambazaji wa mazungumzo wa kitaasisi.
 
 ## Vidokezo na tahadhari
 

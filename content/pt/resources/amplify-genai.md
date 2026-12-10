@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T20:20:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "A plataforma de IA generativa empresarial da Vanderbilt, licenciada sob MIT e implantada na própria conta da AWS da instituição: assistentes personalizados sobre documentos locais, respostas com recuperação aumentada, compartilhamento em toda a organização e contabilização de custos até a mensagem individual."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-O Amplify GenAI é a aposta contrária a uma licença para todo o campus de um assistente comercial: a instituição opera a plataforma por conta própria, dentro da sua própria conta da Amazon Web Services, e paga pelo que usa. A Vanderbilt a construiu para a sua própria comunidade, publicou-a sob MIT em três repositórios e agora a oferece a outras organizações como alternativa a contratos empresariais por assento — o argumento é que o que deve ser caro são os modelos, não o número de assentos.
+O Amplify [[generative-ai|GenAI]] é a aposta contrária a uma licença para todo o campus de um assistente comercial: a instituição opera a plataforma por conta própria, dentro da sua própria conta da Amazon Web Services, e paga pelo que usa. A Vanderbilt a construiu para a sua própria comunidade, publicou-a sob MIT em três repositórios e agora a oferece a outras organizações como alternativa a contratos empresariais por assento — o argumento é que o que deve ser caro são os modelos, não o número de assentos.
 
 ## O que você pode fazer com ele
 
-Os usuários criam assistentes personalizados carregando documentos ou conectando fontes de dados, e os assistentes respondem com [[rag|geração aumentada por recuperação]] sobre esse material em vez de se basear apenas no treinamento geral. Os assistentes podem ser compartilhados em toda a organização, encadeados em uma mesma conversa e dotados de modelos de prompt; a plataforma também produz arquivos do PowerPoint e do Word, diagramas e visualizações. A administração recebe o que um serviço compartilhado precisa: contabilização de custos até o nível da mensagem, limites por usuário, pastas e espaços de trabalho, e SSO, tudo em uma implantação que a instituição controla.
+Os usuários criam assistentes personalizados carregando documentos ou conectando fontes de dados, e os assistentes respondem com [[rag|geração aumentada por recuperação]] sobre esse material em vez de se basear apenas no treinamento geral. Os assistentes podem ser compartilhados em toda a organização, encadeados em uma mesma conversa e dotados de modelos de prompt; a plataforma também produz arquivos do PowerPoint e do Word, diagramas e [[visualization|visualizações]]. A administração recebe o que um serviço compartilhado precisa: contabilização de custos até o nível da mensagem, limites por usuário, pastas e espaços de trabalho, e SSO, tudo em uma implantação que a instituição controla.
 
 A decisão de projeto que mais importa para uma [[higher-ed|universidade]] é o modelo de contabilização. A Vanderbilt relata que, com 1,300 usuários piloto, seu custo por usuário foi de cerca de \$3 por mês incluindo a AWS, e que metade desses usuários consumiu menos de \$1 por mês em tokens — números que a universidade apresenta como estudo de caso, não como referência auditada. A cobrança por uso recompensa um campus em que uma minoria de usuários faz a maior parte do trabalho, que é a forma normal da adoção de IA, e torna a pergunta do escritório financeiro (“quanto isso custa por estudante?”) respondível a partir de registros, e não de um contrato.
 

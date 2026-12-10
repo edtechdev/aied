@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "교사들이 AI로 생성한 교실용 웹 앱을 게시하고 링크나 QR 코드로 공유하며, 다른 교사들이 만든 수백 개의 앱을 둘러볼 수 있는 Tony Vincent의 무료 사용 호스팅 플랫폼입니다."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
@@ -47,4 +49,4 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 
 Member와 Builder는 무료입니다(Builder: 앱 50개, 50MB). Pro는 월 \$10 또는 연 \$60에 앱 500개입니다. 접근 방식은 프리미엄(freemium)입니다.
 
-프라이버시가 더 강한 주장이지만, 그것은 책임을 교사에게 옮깁니다. Teacher Hive는 학생 계정을 만들지 않고, 학생에게 개인 정보를 요구하지 않으며, 게시된 앱 안에서 분석이나 광고 스크립트를 실행하지 않습니다. 앱이 링크로 공개되기 때문에, 약관은 교사에게 자신의 앱이 이름, 이메일, 학생 ID, 위치를 수집하지 않도록 할 책임을 지웁니다. 접근성 범위(WCAG 2.2 AA)는 Teacher Hive 자체 페이지에 적용되며, 검증되지 않은 교사 제작 앱에는 적용되지 않습니다. 오픈소스 라이선스는 명시되어 있지 않고, 가동 시간과 데이터 보존은 보장되지 않습니다.
+프라이버시가 더 강한 주장이지만, 그것은 책임을 교사에게 옮깁니다. Teacher Hive는 학생 계정을 만들지 않고, 학생에게 개인 정보를 요구하지 않으며, 게시된 앱 안에서 [[learning-analytics|분석]]이나 광고 스크립트를 실행하지 않습니다. 앱이 링크로 공개되기 때문에, 약관은 교사에게 자신의 앱이 이름, 이메일, 학생 ID, 위치를 수집하지 않도록 할 책임을 지웁니다. 접근성 범위(WCAG 2.2 AA)는 Teacher Hive 자체 페이지에 적용되며, 검증되지 않은 교사 제작 앱에는 적용되지 않습니다. [[open-source|오픈소스]] 라이선스는 명시되어 있지 않고, 가동 시간과 데이터 보존은 보장되지 않습니다.

@@ -1,7 +1,7 @@
 ---
 title: "Moodleov tip pitanja s AI tekstom"
 created: "2026-11-12T19:15:00-05:00"
-updated: "2026-11-16T19:24:26-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Moodleov tip pitanja otvorenog koda (GPL v3) koji ocjenjuje odgovore slobodnog teksta velikim jezičnim modelom prema upitu za svako pitanje i neobveznoj shemi ocjenjivanja, koristeći OpenAI, Azure ili samostalno hostani Ollama model i prikazujući AI-jeve povratne informacije ljudskom ocjenjivaču."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Moodleovi administratori i programeri koji već vode stranicu; nastavnici koji �
 
 ## Napomene i upozorenja
 
-Otvorenog koda pod GPL v3 ili novijim, ali besplatno ne znači besplatno za rad: netko plaća API modela, a kvaliteta ocjenjivanja ovisi o odabiru modela i dizajnu upita. Odgovori slobodnog teksta napuštaju Moodleov poslužitelj kad se koristi udaljeni pružatelj, pa ugovor o podacima ustanove određuje što se smije poslati; ruta sa samostalno hostanom Ollamom postoji za stranice koje ne mogu slati studentski rad van. Repozitorij ne navodi objavljenu studiju točnosti ili podudarnosti, pa dodatak ne treba prihvatiti uz pretpostavku da je LLM ocjenjivanje jednako ljudskom — [[assessment-validity|valjanost]] se mora utvrditi lokalno prema ljudskim ocjenama prije nego što ijedna ocjena nosi težinu. Popratna ponašanja tvrda su ovisnost: instalacija samo tipa pitanja ostavlja pitanja bez mogućnosti ocjenjivanja.
+[[open-source|Otvorenog koda]] pod GPL v3 ili novijim, ali besplatno ne znači besplatno za rad: netko plaća API modela, a kvaliteta ocjenjivanja ovisi o odabiru modela i [[prompt-engineering|dizajnu upita]]. Odgovori slobodnog teksta napuštaju Moodleov poslužitelj kad se koristi udaljeni pružatelj, pa ugovor o podacima ustanove određuje što se smije poslati; ruta sa samostalno hostanom Ollamom postoji za stranice koje ne mogu slati studentski rad van. Repozitorij ne navodi objavljenu studiju točnosti ili podudarnosti, pa dodatak ne treba prihvatiti uz pretpostavku da je [[llm|LLM]] ocjenjivanje jednako ljudskom — [[assessment-validity|valjanost]] se mora utvrditi lokalno prema ljudskim ocjenama prije nego što ijedna ocjena nosi težinu. Popratna ponašanja tvrda su ovisnost: instalacija samo tipa pitanja ostavlja pitanja bez mogućnosti ocjenjivanja.

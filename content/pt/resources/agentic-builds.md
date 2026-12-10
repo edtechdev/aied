@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## O que você pode fazer com ele
 
-Seis percursos organizam a coleção. Aplicativos de aprendizagem autônomos são uma atividade focada que o estudante abre, percorre e exporta — *Pause Before You Prompt* pede fontes críticas e as perguntas que importam antes do uso de IA, e *Sentence Sound Lab* torna audível o comprimento das frases. Aplicativos gamificados e simulações vão de *Career Futures*, um jogo de decisão sobre exposição à IA e trabalho alimentado por dados ao vivo, a *The AI Midway*, uma feira das respostas improvisadas e contraditórias do ensino superior à IA. Builds de pesquisa e de dados externos puxam de APIs e arquivos: *The Complaint Atlas* lê narrativas de reclamações sobre empréstimos estudantis do CFPB por meio do modelo Jev da TypeSafe AI, e *Body of Evidence* pergunta “como você sabe disso?” em nove sistemas do corpo. [[desirable-difficulties|Dificuldades desejáveis]] reúne builds que deliberadamente desaceleram os estudantes — *Omelas: The Classroom Walk*, *The Focus Classroom*, uma edição de campo de *Big Two-Hearted River*, de Hemingway. Ferramentas para professores e para o desenho de cursos incluem um construtor de diretrizes de tarefas que gera HTML pronto para o Blackboard. A [galeria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) acrescenta busca, etiquetas “perto da minha ideia” e um formulário de pedido de build, de modo que a coleção também funciona como entrada de projetos.
+Seis percursos organizam a coleção. Aplicativos de aprendizagem autônomos são uma atividade focada que o estudante abre, percorre e exporta — *Pause Before You Prompt* pede fontes críticas e as perguntas que importam antes do uso de IA, e *Sentence Sound Lab* torna audível o comprimento das frases. Aplicativos gamificados e [[simulation|simulações]] vão de *Career Futures*, um jogo de decisão sobre exposição à IA e trabalho alimentado por dados ao vivo, a *The AI Midway*, uma feira das respostas improvisadas e contraditórias do [[higher-ed|ensino superior]] à IA. Builds de pesquisa e de dados externos puxam de APIs e arquivos: *The Complaint Atlas* lê narrativas de reclamações sobre empréstimos estudantis do CFPB por meio do modelo Jev da TypeSafe AI, e *Body of Evidence* pergunta “como você sabe disso?” em nove sistemas do corpo. [[desirable-difficulties|Dificuldades desejáveis]] reúne builds que deliberadamente desaceleram os estudantes — *Omelas: The Classroom Walk*, *The Focus Classroom*, uma edição de campo de *Big Two-Hearted River*, de Hemingway. Ferramentas para professores e para o desenho de cursos incluem um construtor de diretrizes de tarefas que gera HTML pronto para o Blackboard. A [galeria](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) acrescenta busca, etiquetas “perto da minha ideia” e um formulário de pedido de build, de modo que a coleção também funciona como entrada de projetos.
 
 ## Para quem é
 

@@ -1,7 +1,7 @@
 ---
 title: "Galeri Pengajaran AI Luddy"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/luddy-ai-teaching-gallery"
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -36,7 +36,7 @@ ai_assist:
 
 ## Apa yang boleh anda lakukan dengannya
 
-Item terkuat untuk reka bentuk kursus ialah **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), perunding AI yang mengaudit satu kursus dalam masa kira-kira 45 minit. Ia menyusun setiap elemen bergred ke dalam *Bedrock*, kerja yang mesti dimiliki pelajar tanpa bantuan, dan *Signature*, kerja yang AI menjadi kolaborator, kemudian menilai setiap satu untuk risiko penggantian oleh AI. Ia menguji projek besar terhadap AI yang malas dan pelajar yang cerdik, dan berakhir dengan Laporan Audit Strategik yang membawa bahasa status AI sedia tampal bagi setiap tugasan. Halaman itu menyatakan bahawa manusia mengesahkan setiap gred, tiada pengesan AI digunakan, dan ia berfungsi dalam peraturan data IU.
+Item terkuat untuk [[learning-design|reka bentuk kursus]] ialah **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), perunding AI yang mengaudit satu kursus dalam masa kira-kira 45 minit. Ia menyusun setiap elemen bergred ke dalam *Bedrock*, kerja yang mesti dimiliki pelajar tanpa bantuan, dan *Signature*, kerja yang AI menjadi kolaborator, kemudian menilai setiap satu untuk risiko penggantian oleh AI. Ia menguji projek besar terhadap AI yang malas dan pelajar yang cerdik, dan berakhir dengan Laporan Audit Strategik yang membawa bahasa status AI sedia tampal bagi setiap tugasan. Halaman itu menyatakan bahawa manusia mengesahkan setiap gred, tiada pengesan AI digunakan, dan ia berfungsi dalam peraturan data IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) ialah rakan sejawatannya yang berorientasikan pelajar: audit berstruktur bagi satu respons AI yang mana pelajar menyatakan jawapannya sendiri dahulu, membina [[prompt-engineering|prompt]] yang sengaja dirancang, melabel apa yang betul dan salah dalam output itu, memberi markah, dan menyemaknya semula. Ia mengeksport "Nota Penggunaan AI" yang merekodkan apa yang pelajar terima dan tolak, yang menjadikannya rekod [[process-oriented-assessment|proses]] dan bukannya markah, serta laluan konkrit ke arah [[ai-literacy|literasi AI]].
 

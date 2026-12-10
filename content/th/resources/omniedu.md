@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "โมเดลพื้นฐานแบบเปิดสำหรับ K–12 ขนาด 4B, 9B และ 27B ที่เผยแพร่พร้อมชุดคำสั่งสอน กระบวนการจัดการข้อมูล การตั้งค่าการปรับละเอียด และชุดเครื่องมือประเมิน"
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -29,7 +30,9 @@ ai_assist:
 translation_of: "resources/omniedu"
 source_updated: "2026-11-29T02:30:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
+
 ---
+
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -45,4 +48,4 @@ translation_note: "คำแปลนี้สร้างด้วยเคร�
 
 ## ข้อสังเกตและข้อควรระวัง
 
-โค้ดเป็น Apache-2.0 ส่วนน้ำหนักและชุดข้อมูลและเกณฑ์มาตรฐานของบุคคลที่สามทุกชุดยังคงสัญญาอนุญาตของตนเอง การนำไปใช้เชิงพาณิชย์จึงต้องมีการตรวจสอบแยกต่างหาก การดาวน์โหลด FP8 ที่เล็กกว่าไม่ได้ยืนยันว่าจะใช้หน่วยความจำในการให้บริการน้อยลง เพราะ Transformers อาจคลายน้ำหนัก FP8 แบบเป็นบล็อกเมื่อโหลด ซึ่งเป็นเหตุผลที่คลังโค้ดชี้ไปที่ vLLM สำหรับรูปแบบนั้น และหอคอยภาพยังไม่ถูกควอนไทซ์ ผู้เขียนระบุว่าคะแนน[[benchmark|เกณฑ์มาตรฐาน]]ไม่ได้ยืนยันผลการเรียนรู้ในชั้นเรียน และผลลัพธ์ต้องได้รับการตรวจทานจากนักการศึกษาก่อนนำไปใช้ในเรื่องที่มีผลสำคัญ ผลลัพธ์ของพวกเขาเองก็ไม่สม่ำเสมอ โมเดลเชิงพาณิชย์ยังคงนำในอัตราการชนะของนั่งร้านการเรียนรู้ และการวินิจฉัยสภาวะความรู้สูงสุดอยู่ที่ประมาณ 54%
+โค้ดเป็น Apache-2.0 ส่วนน้ำหนักและชุดข้อมูลและเกณฑ์มาตรฐานของบุคคลที่สามทุกชุดยังคงสัญญาอนุญาตของตนเอง การนำไปใช้เชิงพาณิชย์จึงต้องมีการตรวจสอบแยกต่างหาก การดาวน์โหลด FP8 ที่เล็กกว่าไม่ได้ยืนยันว่าจะใช้หน่วยความจำในการให้บริการน้อยลง เพราะ Transformers อาจคลายน้ำหนัก FP8 แบบเป็นบล็อกเมื่อโหลด ซึ่งเป็นเหตุผลที่คลังโค้ดชี้ไปที่ vLLM สำหรับรูปแบบนั้น และหอคอยภาพยังไม่ถูกควอนไทซ์ ผู้เขียนระบุว่าคะแนน[[benchmark|เกณฑ์มาตรฐาน]]ไม่ได้ยืนยัน[[learning-gains|ผลการเรียนรู้]]ในชั้นเรียน และผลลัพธ์ต้องได้รับการตรวจทานจากนักการศึกษาก่อนนำไปใช้ในเรื่องที่มีผลสำคัญ ผลลัพธ์ของพวกเขาเองก็ไม่สม่ำเสมอ โมเดลเชิงพาณิชย์ยังคงนำในอัตราการชนะของนั่งร้านการเรียนรู้ และการวินิจฉัยสภาวะความรู้สูงสุดอยู่ที่ประมาณ 54%

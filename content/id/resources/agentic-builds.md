@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Enam jalur mengorganisasi koleksinya. Aplikasi pembelajaran mandiri adalah satu aktivitas terfokus yang dibuka siswa, dikerjakan dan diekspor — *Pause Before You Prompt* meminta sumber kritis dan pertanyaan yang penting sebelum penggunaan AI, dan *Sentence Sound Lab* membuat panjang kalimat terdengar. Aplikasi bergamifikasi dan simulasi berjalan dari *Career Futures*, gim keputusan tentang paparan AI dan tenaga kerja yang dialiri data langsung, hingga *The AI Midway*, karnaval respons pendidikan tinggi terhadap AI yang improvisatif dan kontradiktif. Karya riset dan data eksternal menarik dari API dan arsip: *The Complaint Atlas* membaca narasi keluhan pinjaman siswa CFPB melalui model Jev dari TypeSafe AI, dan *Body of Evidence* menanyakan "bagaimana Anda tahu itu?" di sembilan sistem tubuh. [[desirable-difficulties|Kesulitan yang diinginkan]] mengumpulkan karya yang sengaja memperlambat siswa — *Omelas: The Classroom Walk*, *The Focus Classroom*, edisi lapangan *Big Two-Hearted River* karya Hemingway. Alat desain fakultas dan mata kuliah mencakup pembangun panduan tugas yang mengeluarkan HTML siap Blackboard. [Galeri](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) menambahkan pencarian, tag "dekat dengan ide saya" dan formulir permintaan karya, sehingga koleksinya sekaligus berfungsi sebagai intake desain.
+Enam jalur mengorganisasi koleksinya. Aplikasi pembelajaran mandiri adalah satu aktivitas terfokus yang dibuka siswa, dikerjakan dan diekspor — *Pause Before You Prompt* meminta sumber kritis dan pertanyaan yang penting sebelum penggunaan AI, dan *Sentence Sound Lab* membuat panjang kalimat terdengar. Aplikasi bergamifikasi dan [[simulation|simulasi]] berjalan dari *Career Futures*, gim keputusan tentang paparan AI dan tenaga kerja yang dialiri data langsung, hingga *The AI Midway*, karnaval respons [[higher-ed|pendidikan tinggi]] terhadap AI yang improvisatif dan kontradiktif. Karya riset dan data eksternal menarik dari API dan arsip: *The Complaint Atlas* membaca narasi keluhan pinjaman siswa CFPB melalui model Jev dari TypeSafe AI, dan *Body of Evidence* menanyakan "bagaimana Anda tahu itu?" di sembilan sistem tubuh. [[desirable-difficulties|Kesulitan yang diinginkan]] mengumpulkan karya yang sengaja memperlambat siswa — *Omelas: The Classroom Walk*, *The Focus Classroom*, edisi lapangan *Big Two-Hearted River* karya Hemingway. Alat desain fakultas dan mata kuliah mencakup pembangun panduan tugas yang mengeluarkan HTML siap Blackboard. [Galeri](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) menambahkan pencarian, tag "dekat dengan ide saya" dan formulir permintaan karya, sehingga koleksinya sekaligus berfungsi sebagai intake desain.
 
 ## Untuk siapa
 

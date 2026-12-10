@@ -1,13 +1,13 @@
 ---
 title: "Code Viva"
 created: "2026-10-24T05:33:18-04:00"
-updated: "2026-11-07T18:48:03-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "एक निःशुल्क ब्राउज़र उपकरण जो प्रोग्रामिंग पाठ्यक्रम के हर छात्र के लिए मौखिक कोड-प्रतिरक्षा का लिखित और समयबद्ध संस्करण चलाता है, और शिक्षक के अनुमोदन हेतु उद्धृत साक्ष्य के साथ अंक प्रस्तावित करता है।"
 url: https://code-viva.netlify.app/
 author: "Code Viva"
 author_url: https://code-viva.netlify.app/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-10-24"
 foundations: [academic-integrity]
@@ -29,7 +29,9 @@ translation_of: resources/code-viva
 source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

@@ -6,7 +6,7 @@ summary: "José Antonio Bowens galleri med drygt trettio klassrumssimuleringar, 
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-**Vibe-kodade klassrumsexempel** är José Antonio Bowens galleri med drygt trettio simuleringar, spel och visualiseringar som lärare har byggt genom att prompta en AI-modell; posterna är ordnade efter ämne och varje post öppnar det körande verktyget i stället för en skärmbild. Galleriet ligger på Teaching with AI-sajten som hör till Bowens och C. Edward Watsons bok, och det är det mest konkreta svar den här korpusen har hittat på frågan om vad [[vibe-coding|vibe-kodning]] producerar i ett klassrum.
+**Vibe-kodade klassrumsexempel** är José Antonio Bowens galleri med drygt trettio [[simulation|simuleringar]], spel och [[visualization|visualiseringar]] som lärare har byggt genom att [[prompt-engineering|prompta]] en AI-modell; posterna är ordnade efter ämne och varje post öppnar det körande verktyget i stället för en skärmbild. Galleriet ligger på Teaching with AI-sajten som hör till Bowens och C. Edward Watsons bok, och det är det mest konkreta svar den här korpusen har hittat på frågan om vad [[vibe-coding|vibe-kodning]] producerar i ett klassrum.
 
 ## Vad du kan göra med den
 
-Bläddra bland sex grupper: naturvetenskap och ingenjörsvetenskap, hälsa och medicin, samhälls- och beteendevetenskap, företagande, ekonomi och juridik, konst och humaniora samt AI och informationskompetens. Varje post anger sin författare och modellen som byggde den, och bredden är poängen – från en kiralitetsövning med ibuprofen och en simulering av mitokondriell elektrontransport till ett vårdskift där patienten försämras, ett Federal Reserve-möte från 1979 och ett Ames-rum vars geometri beräknas live.
+Bläddra bland sex grupper: naturvetenskap och ingenjörsvetenskap, hälsa och medicin, samhälls- och beteendevetenskap, företagande, ekonomi och juridik, konst och humaniora samt AI och [[information-and-media-literacy|informationskompetens]]. Varje post anger sin författare och modellen som byggde den, och bredden är poängen – från en kiralitetsövning med ibuprofen och en simulering av mitokondriell elektrontransport till ett vårdskift där patienten försämras, ett Federal Reserve-möte från 1979 och ett Ames-rum vars geometri beräknas live.
 
 Andra halvan är en byggprocedur. Bowens första prompt ber om fem idéer, var och en med sitt lärandemål, den handling en student upprepar och hur verktyget ska veta om studenten gjorde rätt; den andra prompten bygger den valda idén och kräver en tabell som kopplar lärandemål till skärm, en verifierad källförteckning, ett uppdrag med betygsatta nivåer, återkoppling som förklarar varje fel svar, en ”visa mig”-knapp, etiketter för vad som är verkligt och vad som är förenklat, och en enda HTML-fil som kan driftsättas på GitHub Pages. Sedan följer en checklista före delning: spela det, svara medvetet fel, kontrollera varje siffra, testa det på en telefon och i en projektor. Forskningsavsnittet dokumenterar sedan större agentiska databasprojekt.
 

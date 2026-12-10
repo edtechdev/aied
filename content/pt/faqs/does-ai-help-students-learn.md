@@ -1,9 +1,10 @@
 ---
 title: "Usar IA realmente ajuda meus estudantes a aprender?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+audience: [instructors]
 weight: 90
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [active-learning]
@@ -27,7 +28,9 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

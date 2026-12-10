@@ -1,8 +1,9 @@
 ---
 title: "効果的な AI チューターを開発するためのベストプラクティスは何か？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-11-29T15:58:10-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 74
 type: faq
 foundations: [learner-identity]
@@ -25,7 +26,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Cosa puoi farci
 
-Quattro fasi organizzano le skill. L'analisi di dominio estrae gli elementi e scompone gli obiettivi di apprendimento; la costruzione della struttura crea la relazione di prerequisito ed elenca stati ammissibili, frange e percorsi di apprendimento; l'applicazione copre la valutazione adattiva con BLIM o PoLIM, la generazione personalizzata di materiali e la pianificazione delle lezioni just-in-time; la manutenzione aggiorna la struttura quando un curricolo cambia. Una skill di validazione verifica le proprietà matematiche ed educative prima che la struttura venga usata. Il progetto fonda la pipeline sulla Teoria degli Spazi di Conoscenza, la KST basata sulle competenze, l'analisi formale dei concetti e il design centrato sull'evidenza, con una bibliografia di oltre 60 riferimenti.
+Quattro fasi organizzano le skill. L'analisi di dominio estrae gli elementi e scompone gli obiettivi di apprendimento; la costruzione della struttura crea la relazione di prerequisito ed elenca stati ammissibili, frange e percorsi di apprendimento; l'applicazione copre la valutazione adattiva con BLIM o PoLIM, la generazione personalizzata di materiali e la pianificazione delle lezioni just-in-time; la manutenzione aggiorna la struttura quando un [[curriculum-design|curricolo]] cambia. Una skill di validazione verifica le proprietà matematiche ed educative prima che la struttura venga usata. Il progetto fonda la pipeline sulla Teoria degli Spazi di Conoscenza, la KST basata sulle competenze, l'analisi formale dei concetti e il design centrato sull'evidenza, con una bibliografia di oltre 60 riferimenti.
 
 ## A chi è rivolto
 

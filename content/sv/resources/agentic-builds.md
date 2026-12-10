@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Vad du kan göra med den
 
-Sex spår organiserar samlingen. Fristående lärandeappar är en fokuserad aktivitet som eleven öppnar, arbetar sig igenom och exporterar – *Pause Before You Prompt* frågar efter kritiska källor och de frågor som spelar roll före AI-användning, och *Sentence Sound Lab* gör meningslängd hörbar. Spelifierade appar och simuleringar löper från *Career Futures*, ett beslutsför spel om AI-exponering och arbetsmarknad som matas med livedata, till *The AI Midway*, en karneval över det högre utbildningsväsendets improviserade och motsägelsefulla svar på AI. Byggen med forskning och externa data hämtar från API:er och arkiv: *The Complaint Atlas* läser CFPB:s berättelser om studentlånsklagomål genom TypeSafe AI:s Jev-modell, och *Body of Evidence* frågar ”hur vet du det?” över nio kroppssystem. [[desirable-difficulties|Önskvärda svårigheter]] samlar byggen som medvetet saktar ner studenterna – *Omelas: The Classroom Walk*, *The Focus Classroom*, en fältupplaga av Hemingways *Big Two-Hearted River*. Verktyg för fakultet och kursdesign omfattar en byggare för uppgiftsriktlinjer som producerar HTML som är klar för Blackboard. [Galleriet](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) lägger till sökning, taggen ”nära min idé” och ett formulär för byggförfrågningar, så samlingen fungerar också som ett designintag.
+Sex spår organiserar samlingen. Fristående lärandeappar är en fokuserad aktivitet som eleven öppnar, arbetar sig igenom och exporterar – *Pause Before You Prompt* frågar efter kritiska källor och de frågor som spelar roll före AI-användning, och *Sentence Sound Lab* gör meningslängd hörbar. Spelifierade appar och [[simulation|simuleringar]] löper från *Career Futures*, ett beslutsför spel om AI-exponering och arbetsmarknad som matas med livedata, till *The AI Midway*, en karneval över det [[higher-ed|högre utbildningsväsendets]] improviserade och motsägelsefulla svar på AI. Byggen med forskning och externa data hämtar från API:er och arkiv: *The Complaint Atlas* läser CFPB:s berättelser om studentlånsklagomål genom TypeSafe AI:s Jev-modell, och *Body of Evidence* frågar ”hur vet du det?” över nio kroppssystem. [[desirable-difficulties|Önskvärda svårigheter]] samlar byggen som medvetet saktar ner studenterna – *Omelas: The Classroom Walk*, *The Focus Classroom*, en fältupplaga av Hemingways *Big Two-Hearted River*. Verktyg för fakultet och kursdesign omfattar en byggare för uppgiftsriktlinjer som producerar HTML som är klar för Blackboard. [Galleriet](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) lägger till sökning, taggen ”nära min idé” och ett formulär för byggförfrågningar, så samlingen fungerar också som ett designintag.
 
 ## Vem den är för
 

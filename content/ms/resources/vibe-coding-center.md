@@ -1,7 +1,7 @@
 ---
 title: "Pusat Vibe-Coding"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/vibe-coding-center"
 source_updated: "2026-11-24T09:45:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -31,7 +31,7 @@ ai_assist:
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-**Pusat Vibe-Coding** ialah panduan lapangan percuma Miguel Guhlin untuk guru yang mahu [[vibe-coding|vibe-code]] laman pendidikan statik yang kecil dengan pembantu pengekodan AI — tiket keluar, kuiz, portfolio kelas — tanpa menghantar kunci API yang terdedah atau data pelajar bersamanya.
+**Pusat Vibe-Coding** ialah panduan lapangan percuma Miguel Guhlin untuk [[teacher-role|guru]] yang mahu [[vibe-coding|vibe-code]] laman pendidikan statik yang kecil dengan pembantu pengekodan AI — tiket keluar, kuiz, portfolio kelas — tanpa menghantar kunci API yang terdedah atau data pelajar bersamanya.
 
 ## Apa yang boleh anda lakukan dengannya
 
@@ -43,7 +43,7 @@ Halaman [contoh EduSynth Hub](https://mguhlin.github.io/funquiz/examples.html) p
 
 ## Untuk siapa ia
 
-Guru dan [[learning-design|pereka pengajaran]] dalam K-12 dan pendidikan tinggi yang boleh menerangkan alat yang mereka mahu dan sanggup menyemak apa yang dihasilkan pembantu itu. Ia juga sesuai untuk jabatan yang mahukan satu senarai semak bersama sebelum sesiapa menerbitkan alat untuk pelajar, dan untuk pensyarah yang mengajar [[ai-literacy|literasi AI]] melalui pembinaan dan bukannya melalui kritikan.
+Guru dan [[learning-design|pereka pengajaran]] dalam [[k-12|K-12]] dan [[higher-ed|pendidikan tinggi]] yang boleh menerangkan alat yang mereka mahu dan sanggup menyemak apa yang dihasilkan pembantu itu. Ia juga sesuai untuk jabatan yang mahukan satu senarai semak bersama sebelum sesiapa menerbitkan alat untuk pelajar, dan untuk pensyarah yang mengajar [[ai-literacy|literasi AI]] melalui pembinaan dan bukannya melalui kritikan.
 
 ## Nota dan kaveat
 

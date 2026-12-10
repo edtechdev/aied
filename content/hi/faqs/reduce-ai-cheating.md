@@ -1,10 +1,11 @@
 ---
 title: "मैं अपने पाठ्यक्रम में एआई नकल कैसे कम कर सकता हूँ?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education, top-10-findings-ai-education-instructors]
 connected_videos: [ai-misuse-to-collaboration]
+audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]
 weight: 88
 foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

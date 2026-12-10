@@ -1,13 +1,13 @@
 ---
 title: "Code Viva"
 created: "2026-10-31T13:02:36-04:00"
-updated: "2026-10-31T13:02:36-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Zana ya bure ya kivinjari inayoendesha toleo la maandishi lenye muda la mtihani wa mdomo wa msimbo kwa kila mwanafunzi katika kozi ya programu, ikipendekeza alama zenye ushahidi ulionukuliwa kwa mwalimu kuidhinisha."
 url: https://code-viva.pisan.me/
 author: "Code Viva"
 author_url: https://code-viva.pisan.me/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-11-04"
 foundations: [academic-integrity]
@@ -29,7 +29,9 @@ translation_of: resources/code-viva
 source_updated: "2026-11-04T17:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 

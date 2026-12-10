@@ -6,7 +6,7 @@ summary: "Galari ya José Antonio Bowen ya zaidi ya thelathini uigaji, michezo n
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-**Mifano ya Darasani Iliyoundwa kwa Vibe Coding** ni galari ya José Antonio Bowen inayokusanya zaidi ya thelathini uigaji, michezo na taswira ambazo walimu walijenga kwa kumwelekeza modeli ya AI; vitu hivi vimepangwa kwa fani na kila kimoja hufungua zana inayofanya kazi badala ya picha ya skrini. Galari iko kwenye tovuti ya Teaching with AI inayoambatana na kitabu cha Bowen na C. Edward Watson, na ni jibu la moja kwa moja zaidi ambalo mkusanyiko huu umepata kwa swali la kile [[vibe-coding|vibe coding]] huzalisha darasani.
+**Mifano ya Darasani Iliyoundwa kwa Vibe Coding** ni galari ya José Antonio Bowen inayokusanya zaidi ya thelathini [[simulation|uigaji]], michezo na [[visualization|taswira]] ambazo walimu walijenga kwa [[prompt-engineering|kumwelekeza]] modeli ya AI; vitu hivi vimepangwa kwa fani na kila kimoja hufungua zana inayofanya kazi badala ya picha ya skrini. Galari iko kwenye tovuti ya Teaching with AI inayoambatana na kitabu cha Bowen na C. Edward Watson, na ni jibu la moja kwa moja zaidi ambalo mkusanyiko huu umepata kwa swali la kile [[vibe-coding|vibe coding]] huzalisha darasani.
 
 ## Unachoweza kufanya nacho
 
-Vinjari makundi sita: sayansi na uhandisi, afya na tiba, sayansi ya jamii na tabia, biashara, uchumi na sheria, sanaa na masomo ya kibinadamu, pamoja na AI na ujuzi wa taarifa. Kila kipengele hutaja mwandishi wake na modeli iliyokijenga, na upana ndio hoja — kutoka zoezi la uelekeo wa molekuli za ibuprofen na uigaji wa usafirishaji wa elektroni kwenye mitochondria, hadi zamu ya uuguzi ambapo hali ya mgonjwa inazidi kuzorota, mkutano wa Federal Reserve wa 1979, na chumba cha Ames ambacho jiometri yake huhesabiwa moja kwa moja.
+Vinjari makundi sita: sayansi na uhandisi, afya na tiba, sayansi ya jamii na tabia, biashara, uchumi na sheria, sanaa na masomo ya kibinadamu, pamoja na AI na [[information-and-media-literacy|ujuzi wa taarifa]]. Kila kipengele hutaja mwandishi wake na modeli iliyokijenga, na upana ndio hoja — kutoka zoezi la uelekeo wa molekuli za ibuprofen na uigaji wa usafirishaji wa elektroni kwenye mitochondria, hadi zamu ya uuguzi ambapo hali ya mgonjwa inazidi kuzorota, mkutano wa Federal Reserve wa 1979, na chumba cha Ames ambacho jiometri yake huhesabiwa moja kwa moja.
 
 Nusu ya pili ni mchakato wa kujenga. Ilani ya kwanza ya Bowen huomba mawazo matano, kila moja likiwa na lengo lake la kujifunza, kitendo ambacho mwanafunzi hurudia, na jinsi zana itakavyojua kama mwanafunzi alifanya sawa; ilani ya pili hujenga lile lililochaguliwa, ikihitaji jedwali linalounganisha malengo ya kujifunza na kile kinachoonekana skrini, orodha ya vyanzo iliyothibitishwa, misheni moja yenye ngazi zilizopimwa, mrejesho unaoeleza kila jibu lisilo sahihi, kitufe cha "nionyeshe", lebo zinazoonyesha kilicho halisi na kilichorahisishwa, na faili moja ya HTML inayoweza kuwekwa kwenye GitHub Pages. Kisha orodha ya ukaguzi kabla ya kushiriki: iendeshe, jibu kwa makusudi kitu kisicho sahihi, kagua kila namba, na ijaribu kwenye simu na projekta. Sehemu ya utafiti kisha huandika miradi mikubwa ya hifadhidata inayoendeshwa na mawakala.
 

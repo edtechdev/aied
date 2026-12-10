@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Unachoweza kufanya nacho
 
-Kipengele chenye nguvu zaidi kwa ubunifu wa kozi ni **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), mshauri wa AI anayekagua kozi moja kwa dakika takriban 45. Hupanga kila kipengele kinachopewa alama katika *Bedrock*, kazi ambayo wanafunzi lazima waifanye bila msaada, na *Signature*, kazi ambayo AI ni mshiriki, kisha hupima kila kimoja kwa hatari ya kubadilishwa na AI. Hujaribu miradi mikubwa kwa shinikizo dhidi ya AI legelege na mwanafunzi mwerevu, na huishia na Strategic Audit Report iliyo na lugha ya hali ya AI tayari kubandikwa kwa kila kazi. Ukurasa unasema kwamba mtu huthibitisha kila alama, kwamba hakuna kigunduzi cha AI kinachotumika, na kwamba kinafanya kazi ndani ya kanuni za data za IU.
+Kipengele chenye nguvu zaidi kwa [[learning-design|ubunifu wa kozi]] ni **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), mshauri wa AI anayekagua kozi moja kwa dakika takriban 45. Hupanga kila kipengele kinachopewa alama katika *Bedrock*, kazi ambayo wanafunzi lazima waifanye bila msaada, na *Signature*, kazi ambayo AI ni mshiriki, kisha hupima kila kimoja kwa hatari ya kubadilishwa na AI. Hujaribu miradi mikubwa kwa shinikizo dhidi ya AI legelege na mwanafunzi mwerevu, na huishia na Strategic Audit Report iliyo na lugha ya hali ya AI tayari kubandikwa kwa kila kazi. Ukurasa unasema kwamba mtu huthibitisha kila alama, kwamba hakuna kigunduzi cha AI kinachotumika, na kwamba kinafanya kazi ndani ya kanuni za data za IU.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) ni mwenzake unaomlenga mwanafunzi: ukaguzi uliopangwa wa jibu moja la AI ambapo mwanafunzi kwanza hueleza jibu lake mwenyewe, hujenga [[prompt-engineering|ilani]] ya makusudi, huweka alama kile matokeo anachopata sawa na kile anachokosea, huyapima, na kuyarekebisha. Hutoa „AI Use Note“ inayorekodi kile mwanafunzi alikubali na kile alikataa, jambo linaloifanya kuwa rekodi ya [[process-oriented-assessment|mchakato]] badala ya alama, na njia halisi ya kuingia katika [[ai-literacy|ujuzi wa AI]].
 

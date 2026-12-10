@@ -1,7 +1,7 @@
 ---
 title: "Canvas MCP"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang open-source na MCP server na nagpapahintulot sa Claude, Cursor, Codex at iba pang agent na magbasa at kumilos sa loob ng Canvas LMS — mga kasangkapan para sa mag-aaral, edukador at learning designer, na may naka-gate na write action at opsyonal na anonymization para sa datos ng mag-aaral."
 url: https://github.com/vishalsachdev/canvas-mcp
@@ -31,15 +31,15 @@ translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi 
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
-Ang **Canvas MCP** ay isang open-source na Model Context Protocol server ni Vishal Sachdev na nagkokonekta ng isang AI client sa isang instansiya ng Canvas LMS: makakapaglista ang agent ng mga darating na gawain ng mag-aaral, makakabasa ng mga takdang-aralin at pagsusumite ng isang kurso, makakapagpadala ng mensahe sa isang klase, o makakapagsuri ng isang kurso para sa accessibility, lahat sa pamamagitan ng mga kasangkapan na inilalantad ng server kaysa sa basta pag-scrape ng screen.
+Ang **Canvas MCP** ay isang [[open-source|open-source]] na Model Context Protocol server ni Vishal Sachdev na nagkokonekta ng isang AI client sa isang instansiya ng Canvas LMS: makakapaglista ang agent ng mga darating na gawain ng mag-aaral, makakabasa ng mga takdang-aralin at pagsusumite ng isang kurso, makakapagpadala ng mensahe sa isang klase, o makakapagsuri ng isang kurso para sa accessibility, lahat sa pamamagitan ng mga kasangkapan na inilalantad ng server kaysa sa basta pag-scrape ng screen.
 
 ## Ano ang magagawa mo rito
 
-Tatlong pamilya ng kasangkapan ang ipinapadala ng server. Sinasagot ng mga kasangkapan para sa mag-aaral ang "ano ang due ngayong linggo", "naisumite ko na ba lahat", "ilang pagtatangka sa quiz ang natitira sa akin" gamit ang sariling `self` endpoint ng Canvas. Ang mga kasangkapan para sa edukador ay naglilista at gumagawa ng mga takdang-aralin, nagbabasa ng mga pagsusumite, naggagrado nang bulk, nagpapadala ng mga pag-uusap at kumukuha ng analytics ng takdang-aralin. Sinasaklaw ng mga kasangkapan para sa learning designer ang mga pagsusuri sa kalidad ng kurso at mga WCAG accessibility scan. Hanggang 128 kasangkapan ang magagamit sa kabuuan, bagaman mas kaunti ang nakarehistro sa default na profile at itinataas ng mga feature-gated na kasangkapan ang bilang. Bukod sa mga kasangkapan, may walong agent skill na nagpapakete ng multi-step na recipe — isang lingguhang plano, isang morning course-health check, isang decision tree sa bulk grading, isang pipeline sa peer review, isang course audit bago ang semestre — na mai-install sa mahigit 40 agent sa pamamagitan ng `skills.sh`.
+Tatlong pamilya ng kasangkapan ang ipinapadala ng server. Sinasagot ng mga kasangkapan para sa mag-aaral ang "ano ang due ngayong linggo", "naisumite ko na ba lahat", "ilang pagtatangka sa quiz ang natitira sa akin" gamit ang sariling `self` endpoint ng Canvas. Ang mga kasangkapan para sa edukador ay naglilista at gumagawa ng mga takdang-aralin, nagbabasa ng mga pagsusumite, naggagrado nang bulk, nagpapadala ng mga pag-uusap at kumukuha ng [[learning-analytics|analytics]] ng takdang-aralin. Sinasaklaw ng mga kasangkapan para sa learning designer ang mga pagsusuri sa kalidad ng kurso at mga WCAG accessibility scan. Hanggang 128 kasangkapan ang magagamit sa kabuuan, bagaman mas kaunti ang nakarehistro sa default na profile at itinataas ng mga feature-gated na kasangkapan ang bilang. Bukod sa mga kasangkapan, may walong agent skill na nagpapakete ng multi-step na recipe — isang lingguhang plano, isang morning course-health check, isang decision tree sa bulk grading, isang pipeline sa peer review, isang course audit bago ang semestre — na mai-install sa mahigit 40 agent sa pamamagitan ng `skills.sh`.
 
 ## Para kanino ito
 
-Para sa mga instruktor na gusto ng agent na humawak ng karaniwang pagbasa at pagpapadala ng mensahe sa paligid ng isang kurso, at sa [[institutional-ai-infrastructure|mga pangkat ng institusyon]] na sumusuri kung ano talaga ang naaabot ng isang agent na konektado sa LMS. Nakukuha ng mga learning designer ang pinakamalapit na bagay dito sa isang automatiko na pagsusuri ng kurso. Ang proyekto ay isang ginawang halimbawa ng [[agentic-ai|agentic na tooling]] sa antas ng LMS ng isang institusyon kaysa isang pangkalahatang chatbot.
+Para sa mga instruktor na gusto ng agent na humawak ng karaniwang pagbasa at pagpapadala ng mensahe sa paligid ng isang kurso, at sa [[institutional-ai-infrastructure|mga pangkat ng institusyon]] na sumusuri kung ano talaga ang naaabot ng isang agent na konektado sa LMS. Nakukuha ng mga learning designer ang pinakamalapit na bagay dito sa isang automatiko na pagsusuri ng kurso. Ang proyekto ay isang ginawang halimbawa ng [[agentic-ai|agentic na tooling]] sa antas ng LMS ng isang institusyon kaysa isang pangkalahatang [[conversational-ai|chatbot]].
 
 ## Mga Tala at Paalala
 

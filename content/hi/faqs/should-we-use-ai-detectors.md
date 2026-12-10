@@ -1,7 +1,7 @@
 ---
 title: "क्या हमें एआई डिटेक्टर का उपयोग करना चाहिए?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-11-20T17:32:04-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 translation_of: faqs/should-we-use-ai-detectors
 source_updated: "2026-11-20T07:49:27-05:00"
@@ -9,6 +9,7 @@ translation_note: "यह अंग्रेज़ी पेज का ऑटो
 contributors: [editor]
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 connected_podcasts: [design-dont-detect]
+audience: [instructors, administrators, assessment professionals]
 weight: 85
 foundations: [academic-integrity]
 assessment: [ai-detection, assessment-validity]
@@ -32,7 +33,9 @@ ai_assist:
     role: translation
     date: "2026-11-03"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

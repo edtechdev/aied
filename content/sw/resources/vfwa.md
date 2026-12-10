@@ -1,7 +1,7 @@
 ---
 title: "Tathmini ya Maandishi Inayotanguliza Sauti"
 created: "2026-11-12T14:15:00-05:00"
-updated: "2026-11-16T19:27:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Muundo wa tathmini wa hatua mbili pamoja na mwongozo wa utekelezaji: kunasa kwa uangalizi na bila alama hoja ya mwanafunzi kuhusu ilani asiyoiona kabla, kikifuatiwa na kazi ya maandishi yenye alama inayokamilishwa nyumbani huku zana za AI zikiwa hazizuiliwi, ikihusishwa na hatua ya kwanza kwa hukumu inayotegemea ushahidi, na viva ya masharti pale kaitan hiyo haiko wazi."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Karatasi iliyo nyuma yake ni preprinti kwenye OSF, iliyounganishwa kutoka ukuras
 
 ## Ni kwa nani
 
-Viongozi wa programu na moduli katika elimu ya juu ambao bado wanataka maandishi marefu yahesabiwe lakini hawana imani tena na insha ya mwisho kama ushahidi wa kufikiri: sheria, sayansi za afya, humaniti na taaluma yoyote ambayo kazi yake ni tanzu badala ya jibu moja sahihi. Wabunifu wa tathmini wanaotafuta mbadala wa [[ai-detection|kugundua maudhui ya AI]] wataona hoja ikiwekwa waziwazi. Haifai pale ambapo lengo la kujifunza ni umahiri wa Kiingereza kilichoandikwa, utendaji wa balagha au udhibiti wa aina ya maandishi, kwa kuwa hayo yanapaswa kutathminiwa moja kwa moja na kwa usalama.
+Viongozi wa programu na moduli katika [[higher-ed|elimu ya juu]] ambao bado wanataka maandishi marefu yahesabiwe lakini hawana imani tena na insha ya mwisho kama ushahidi wa kufikiri: sheria, sayansi za afya, humaniti na taaluma yoyote ambayo kazi yake ni tanzu badala ya jibu moja sahihi. Wabunifu wa tathmini wanaotafuta mbadala wa [[ai-detection|kugundua maudhui ya AI]] wataona hoja ikiwekwa waziwazi. Haifai pale ambapo lengo la kujifunza ni umahiri wa Kiingereza kilichoandikwa, utendaji wa balagha au udhibiti wa aina ya maandishi, kwa kuwa hayo yanapaswa kutathminiwa moja kwa moja na kwa usalama.
 
 ## Vidokezo na maelezo ya tahadhari
 

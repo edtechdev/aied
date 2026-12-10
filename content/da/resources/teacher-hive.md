@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:19:09-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Tony Vincents gratis hostingsplatform, hvor undervisere publicerer AI-genererede klasseværelseswebapps, deler dem via link eller QR-kode og gennemser hundredvis af apps lavet af andre undervisere."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*
 
@@ -47,4 +49,4 @@ K-12-undervisere, der har brugt [[generative-ai|generativ AI]] til at bygge et l
 
 Member og Builder er gratis (Builder: 50 apps, 50 MB); Pro koster \$10 om måneden eller \$60 om året for 500 apps. Adgang er freemium.
 
-Privatliv er den stærkere påstand, men den flytter ansvaret over på underviserne. Teacher Hive opretter ingen elevkonti, beder ikke eleverne om personlige oplysninger og kører ingen analyse- eller reklamescripts i publicerede apps. Fordi apps er offentlige via link, gør vilkårene underviserne ansvarlige for at sikre, at deres apps ikke indsamler navne, e-mails, elev-ID'er eller placering. Tilgængelighedsdækningen (WCAG 2.2 AA) gælder Teacher Hives egne sider, ikke undervisernes apps, som ikke er testet. Der angives ingen open source-licens, og oppetid og dataopbevaring garanteres ikke.
+Privatliv er den stærkere påstand, men den flytter ansvaret over på underviserne. Teacher Hive opretter ingen elevkonti, beder ikke eleverne om personlige oplysninger og kører ingen [[learning-analytics|analyse]]- eller reklamescripts i publicerede apps. Fordi apps er offentlige via link, gør vilkårene underviserne ansvarlige for at sikre, at deres apps ikke indsamler navne, e-mails, elev-ID'er eller placering. Tilgængelighedsdækningen (WCAG 2.2 AA) gælder Teacher Hives egne sider, ikke undervisernes apps, som ikke er testet. Der angives ingen [[open-source|open source]]-licens, og oppetid og dataopbevaring garanteres ikke.

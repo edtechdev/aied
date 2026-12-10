@@ -6,7 +6,7 @@ summary: "En fältguide för lärare till att bygga en statisk undervisningswebb
 url: https://mguhlin.github.io/vcc/
 source_code: https://github.com/mguhlin/vcc
 author: "Miguel Guhlin"
-resource_type: [ebook or guide, collection of tools]
+resource_type: [agent skill, ebook or guide, collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-24"
@@ -30,12 +30,14 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, ai-literacy, accessibility, learning-design, design-thinking, generative-ai, privacy]
-updated: "2026-11-29T11:40:30-05:00"
+updated: "2026-12-09T22:45:00-05:00"
+
 ---
+
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-**The Vibe-Coding Center** är Miguel Guhlins gratis fältguide för en lärare som vill [[vibe-coding|vibe-koda]] en liten statisk undervisningssajt med en AI-kodningsassistent – en exit ticket, ett quiz, en klassportfolio – utan att skicka med en exponerad API-nyckel eller elevdata på köpet.
+**The Vibe-Coding Center** är Miguel Guhlins gratis fältguide för en [[teacher-role|lärare]] som vill [[vibe-coding|vibe-koda]] en liten statisk undervisningssajt med en AI-kodningsassistent – en exit ticket, ett quiz, en klassportfolio – utan att skicka med en exponerad API-nyckel eller elevdata på köpet.
 
 ## Vad du kan göra med den
 
@@ -47,7 +49,7 @@ Den medföljande sidan [EduSynth Hub-exempel](https://mguhlin.github.io/funquiz/
 
 ## Vem den är för
 
-Lärare och [[learning-design|instruktionsdesigners]] i K-12 och högre utbildning som kan beskriva verktyget de vill ha och är villiga att kontrollera vad assistenten producerade. Den passar också en institution som vill ha en gemensam checklista innan någon publicerar ett elevvänt verktyg, och lärare som undervisar i [[ai-literacy|AI-kompetens]] genom att bygga i stället för genom kritik.
+Lärare och [[learning-design|instruktionsdesigners]] i [[k-12|K-12]] och [[higher-ed|högre utbildning]] som kan beskriva verktyget de vill ha och är villiga att kontrollera vad assistenten producerade. Den passar också en institution som vill ha en gemensam checklista innan någon publicerar ett elevvänt verktyg, och lärare som undervisar i [[ai-literacy|AI-kompetens]] genom att bygga i stället för genom kritik.
 
 ## Anteckningar och förbehåll
 

@@ -1,14 +1,14 @@
 ---
 title: "eLearning İstek Kütüphanesi ve ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyer'ın iki öğretim tasarımı deposu: her biri uyguladığı öğrenme kuramıyla etiketlenmiş 22 kopyala-yapıştır YZ istek metninden oluşan bir istek kütüphanesi ve bir performans hedefi ile bir SOP'u JSON istek metnine dönüştürüp modelin yanıtını sabit ve erişilebilir bir kabukta işleyen, yalnızca tarayıcıda çalışan bir oluşturucu olan ActionMap Prompt Studio."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-**eLearning İstek Kütüphanesi**, öğretim tasarımcıları, eLearning geliştiricileri ve L&D proje yöneticileri için yazılmış [[prompt-engineering|YZ istek metinlerini]] toplayan Sunil Iyer'ın bir GitHub deposudur. 22 istek dosyası 7 kategori klasöründe yer alır — öğretim tasarımı, içerik geliştirme, Articulate Storyline ve Rise, değerlendirme, proje yönetimi, QA ve inceleme, ve YZ medyası. Her dosya köşeli parantezli yer tutucular içeren bir kopyala-yapıştır bloğudur ve her biri uyguladığı öğrenme kuramını adlandırır; eşlik eden bir başvuru belgesi 60 kuramı 6 ailede listeler. Yazarın çerçevesi, genel istek metinlerinin öğretici görünen ama insanların nasıl öğrendiğine dayanmayan içerik ürettiği ve her istek metnini adlandırılmış bir kuramla etiketlemenin seti kullanılabilir kılan şey olduğu yönündedir.
+**eLearning İstek Kütüphanesi**, öğretim tasarımcıları, eLearning geliştiricileri ve L&D proje yöneticileri için yazılmış [[prompt-engineering|YZ istek metinlerini]] toplayan Sunil Iyer'ın bir GitHub deposudur. 22 istek dosyası 7 kategori klasöründe yer alır — [[learning-design|öğretim tasarımı]], içerik geliştirme, Articulate Storyline ve Rise, değerlendirme, proje yönetimi, QA ve inceleme, ve YZ medyası. Her dosya köşeli parantezli yer tutucular içeren bir kopyala-yapıştır bloğudur ve her biri uyguladığı [[learning-theories|öğrenme kuramını]] adlandırır; eşlik eden bir başvuru belgesi 60 kuramı 6 ailede listeler. Yazarın çerçevesi, genel istek metinlerinin öğretici görünen ama insanların nasıl öğrendiğine dayanmayan içerik ürettiği ve her istek metnini adlandırılmış bir kuramla etiketlemenin seti kullanılabilir kılan şey olduğu yönündedir.
 
-**ActionMap Prompt Studio**, aynı yazarın yalnızca tarayıcıda çalışan yardımcı aracıdır: [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Bir performans hedefi ve bir kaynak prosedür alır, aynı 60 kuramlık setten birincil ve ikincil bir kuram seçer ve çıktısı JSON ile sınırlandırılmış bir ana istek metni derler. İstek metni elle Gemini, Claude veya ChatGPT'ye kopyalanır; yanıt geri yapıştırılır; ve sabit bir kurs kabuğu onu tek bir kendi kendine yeten `.html` dosyası olarak işler. Sunucuda hiçbir şey çalışmaz ve hiçbir API anahtarı devreye girmez.
+**ActionMap Prompt Studio**, aynı yazarın yalnızca tarayıcıda çalışan yardımcı aracıdır: [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Bir performans hedefi ve bir kaynak prosedür alır, aynı 60 kuramlık setten birincil ve ikincil bir kuram seçer ve çıktısı JSON ile sınırlandırılmış bir ana istek metni derler. İstek metni elle Gemini, Claude veya [[generative-ai|ChatGPT]]'ye kopyalanır; yanıt geri yapıştırılır; ve sabit bir kurs kabuğu onu tek bir kendi kendine yeten `.html` dosyası olarak işler. Sunucuda hiçbir şey çalışmaz ve hiçbir API anahtarı devreye girmez.
 
 ## Bu kaynakla neler yapılabilir
 
@@ -49,7 +51,7 @@ Deposu, tek bir kaynak belgeden, bir kimlik avı yanıtı SOP'undan üretilmiş 
 
 ## Kimler için
 
-Boş bir istek metni kutusu yerine kuramla etiketlenmiş bir başlangıç noktası isteyen öğretim tasarımcıları ve eğitim teknolojisi geliştiricileri ile Articulate Rise veya Storyline kursları kuran L&D ekipleri içindir. Hangi kuramın bir projeye uyduğunu zaten bilen ve istek metni iskelesini isteyen birine uygundur. Yetişkin ve iş yeri öğrenmesine yönelik profesyonel bir üretim setidir, öğrenciler için bir sınıf aracı değildir.
+Boş bir istek metni kutusu yerine kuramla etiketlenmiş bir başlangıç noktası isteyen öğretim tasarımcıları ve eğitim teknolojisi geliştiricileri ile Articulate Rise veya Storyline kursları kuran L&D ekipleri içindir. Hangi kuramın bir projeye uyduğunu zaten bilen ve istek metni iskelesini isteyen birine uygundur. Yetişkin ve [[professional-training|iş yeri öğrenmesine]] yönelik profesyonel bir üretim setidir, öğrenciler için bir sınıf aracı değildir.
 
 Studio aynı kişiye daha sonraki bir aşamada, teslimat bir belge değil bir senaryo olduğunda uyar. Bir kaynak prosedür ister, dolayısıyla bir öğretim aracı olmadan önce bir iş yeri veya uyum aracıdır.
 

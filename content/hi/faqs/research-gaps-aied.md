@@ -1,8 +1,9 @@
 ---
 title: "शिक्षा में AI (AIED) पर अनुसंधान साहित्य में उल्लेखनीय अंतराल क्या हैं?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-11-15T16:10:45-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+audience: [researchers, instructors]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

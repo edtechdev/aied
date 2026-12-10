@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otwarta infrastruktura AI dla produktów edukacyjnych: graf wiedzy o standardach i programach nauczania, ewaluatory do oceniania danych wyjściowych LLM, niezależne od modelu umiejętności agentowe dla przepływów pracy nauczyciela oraz Curriculum Sync do wczytywania programów nauczania do systemu zarządzania uczeniem się."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Oceń wygenerowane dane wyjściowe, zanim zobaczą je uczniowie.** **Evaluators** mierzą atrybuty [[llm|danych wyjściowych LLM]] — złożoność tekstu, [[feedback]], zgodność ze standardami i trwałe umiejętności — i są dostarczane jako zestawy SDK dla Pythona i TypeScriptu w npm i PyPI. W praktyce działają jako kontrola regresji przy zmianie promptu lub modelu, jako porównanie kandydujących modeli albo jako filtr generowanych elementów i wyjaśnień.
 
-**Spakuj przepływ pracy nauczyciela.** **Agent Skills** łączą instrukcje, odniesienia i zabezpieczenia w otwartym, niezależnym od modelu formacie: sprawdzenie zrozumienia, wielopoziomowe różnicowanie lekcji, plan lekcji zgodny ze standardami i przygotowanie lekcji. Można je wstawić do frameworka agentowego albo czytać jako opracowane szablony pokazujące, ile struktury potrzebuje niezawodny przepływ pracy w klasie.
+**Spakuj przepływ pracy nauczyciela.** **Agent Skills** łączą instrukcje, odniesienia i [[guardrails|zabezpieczenia]] w otwartym, niezależnym od modelu formacie: sprawdzenie zrozumienia, wielopoziomowe różnicowanie lekcji, plan lekcji zgodny ze standardami i przygotowanie lekcji. Można je wstawić do frameworka agentowego albo czytać jako opracowane szablony pokazujące, ile struktury potrzebuje niezawodny przepływ pracy w klasie.
 
 **Przenieś program nauczania do systemu zarządzania uczeniem się.** Curriculum Sync to krok platformowy, który zamienia mapę standardów w coś, z czego kurs może faktycznie korzystać w LMS.
 

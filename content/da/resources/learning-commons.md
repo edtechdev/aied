@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Åben AI-infrastruktur til uddannelsesprodukter: en vidensgraf over standarder og undervisningsplaner, evaluatorer til at score LLM-output, modeluafhængige agent skills til lærerarbejdsgange og Curriculum Sync til at indlæse undervisningsplaner i et learning management system."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Vurdér genereret output, før eleverne ser det.** **Evaluators** måler egenskaber ved [[llm|LLM-output]] — tekstkompleksitet, [[feedback]], standardoverensstemmelse og varige kompetencer — og leveres som Python- og TypeScript-SDK'er på npm og PyPI. I praksis fungerer de som en regressionskontrol, når en prompt eller model ændres, som en sammenligning på tværs af kandidatmodeller eller som et filter på genererede elementer og forklaringer.
 
-**Pak en lærerarbejdsgang.** **Agent Skills** samler instruktioner, referencer og guardrails i et åbent format, der er uafhængigt af modellen: en forståelseskontrol, niveaudelt undervisningsdifferentiering, en standardtilpasset lektionsplan og lektionsforberedelse. De kan lægges ind i et agentframework eller læses som gennemarbejdede skabeloner for, hvor meget struktur en pålidelig klasseværelsesarbejdsgang kræver.
+**Pak en lærerarbejdsgang.** **Agent Skills** samler instruktioner, referencer og [[guardrails|guardrails]] i et åbent format, der er uafhængigt af modellen: en forståelseskontrol, niveaudelt undervisningsdifferentiering, en standardtilpasset lektionsplan og lektionsforberedelse. De kan lægges ind i et agentframework eller læses som gennemarbejdede skabeloner for, hvor meget struktur en pålidelig klasseværelsesarbejdsgang kræver.
 
 **Flyt en undervisningsplan ind i et learning management system.** Curriculum Sync er platformstrinnet, der gør et standardkort til noget, et kursus faktisk kan bruge i LMS'et.
 

@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T19:44:00-05:00"
-updated: "2026-11-16T19:19:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Vanderbiltin MIT-lisensoitu yritystason generatiivisen tekoälyn alusta, joka asennetaan oppilaitoksen omaan AWS-tiliin: mukautetut avustajat paikallisten asiakirjojen päälle, hakuun perustuvat vastaukset, jakaminen organisaation sisällä ja kustannuslaskenta yksittäiseen viestiin asti."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Amplify GenAI on vastakkainen veto verrattuna kampuslaajuiseen lisenssiin kaupalliseen avustajaan: oppilaitos ajaa alustaa itse omassa Amazon Web Services -tilissään ja maksaa käytöstä. Vanderbilt rakensi sen omalle yhteisölleen, julkaisi sen MIT-lisenssillä kolmessa repossa ja tarjoaa sitä nyt muille organisaatioille vaihtoehtona käyttäjäkohtaisille yrityssopimuksille – väitteenä, että kalliin osan pitäisi olla mallit, ei käyttäjämäärä.
+Amplify [[generative-ai|GenAI]] on vastakkainen veto verrattuna kampuslaajuiseen lisenssiin kaupalliseen avustajaan: oppilaitos ajaa alustaa itse omassa Amazon Web Services -tilissään ja maksaa käytöstä. Vanderbilt rakensi sen omalle yhteisölleen, julkaisi sen MIT-lisenssillä kolmessa repossa ja tarjoaa sitä nyt muille organisaatioille vaihtoehtona käyttäjäkohtaisille yrityssopimuksille – väitteenä, että kalliin osan pitäisi olla mallit, ei käyttäjämäärä.
 
 ## Mitä sillä voi tehdä
 
-Käyttäjät rakentavat mukautettuja avustajia lataamalla asiakirjoja tai yhdistämällä tietolähteitä, ja avustajat vastaavat [[rag|hakuun perustuvan generoinnin]] avulla tuosta aineistosta eivätkä pelkän yleisen koulutusdatan pohjalta. Avustajia voi jakaa organisaation sisällä, ketjuttaa yhteen keskusteluun ja antaa niille kehotepohjia; alusta tuottaa myös PowerPoint- ja Word-tiedostoja, kaavioita ja visualisointeja. Ylläpitäjät saavat sen, mitä jaettu palvelu tarvitsee: kustannuslaskennan viestin tasolle asti, käyttäjäkohtaiset rajat, kansiot ja työtilat sekä SSO:n – kaikki asennuksessa, jota oppilaitos hallitsee.
+Käyttäjät rakentavat mukautettuja avustajia lataamalla asiakirjoja tai yhdistämällä tietolähteitä, ja avustajat vastaavat [[rag|hakuun perustuvan generoinnin]] avulla tuosta aineistosta eivätkä pelkän yleisen koulutusdatan pohjalta. Avustajia voi jakaa organisaation sisällä, ketjuttaa yhteen keskusteluun ja antaa niille kehotepohjia; alusta tuottaa myös PowerPoint- ja Word-tiedostoja, kaavioita ja [[visualization|visualisointeja]]. Ylläpitäjät saavat sen, mitä jaettu palvelu tarvitsee: kustannuslaskennan viestin tasolle asti, käyttäjäkohtaiset rajat, kansiot ja työtilat sekä SSO:n – kaikki asennuksessa, jota oppilaitos hallitsee.
 
 [[higher-ed|Korkeakoulun]] kannalta tärkein suunnittelupäätös on laskentamalli. Vanderbilt raportoi, että 1,300 pilotointikäyttäjällä kustannus käyttäjää kohden oli noin \$3 kuukaudessa AWS mukaan lukien ja että puolet näistä käyttäjistä kulutti alle \$1 kuukaudessa tokeneissa – lukuja, jotka yliopisto esittää tapaustutkimuksena, ei auditoituna vertailuarvona. Käyttöperusteinen laskutus palkitsee kampusta, jossa vähemmistö käyttäjistä tekee suurimman osan työstä, mikä on tekoälyn käyttöönoton tavanomainen muoto, ja se tekee talousosaston kysymykseen (”mitä tämä maksaa opiskelijaa kohden?”) vastaamisen mahdolliseksi lokeista eikä sopimuksesta.
 

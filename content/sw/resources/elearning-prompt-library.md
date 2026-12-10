@@ -1,14 +1,14 @@
 ---
 title: "Maktaba ya Ilani za eLearning na ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Mkusanyiko wa GitHub wa Sunil Iyer wenye hazina mbili za ubunifu wa mafunzo: maktaba ya ilani 22 za AI zinazoweza kunakiliwa na kubandikwa, kila moja ikiwa imewekwa alama ya nadharia ya kujifunza inayotumika, na ActionMap Prompt Studio, kijenzi cha kivinjari pekee kinachogeuza lengo la utendaji na SOP kuwa ilani ya JSON na kuonyesha jibu la modeli katika kiunzi kisichobadilika kinachofikika."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-**Maktaba ya Ilani za eLearning** ni hazina ya GitHub ya Sunil Iyer inayokusanya [[prompt-engineering|ilani za AI]] zilizoandikwa kwa ajili ya wabunifu wa mafunzo, watengenezaji wa eLearning na mameneja wa miradi ya L&D. Faili 22 za ilani ziko katika folda 7 za kategoria — ubunifu wa mafunzo, ukuzaji wa maudhui, Articulate Storyline na Rise, tathmini, usimamizi wa miradi, QA na ukaguzi, na media za AI. Kila faili ni kizuizi cha kunakili na kubandika chenye nafasi zilizowekwa alama katika mabano, na kila moja hutaja nadharia ya kujifunza inayoitumia; hati ya marejeleo inayoandamana nayo inaorodhesha nadharia 60 katika familia 6. Mtazamo wa mwandishi ni kwamba ilani za jumla huzalisha maudhui yanayofanana na ya kielimu bila kuwa na msingi katika jinsi watu wanavyojifunza, na kwamba kuweka alama kwenye kila ilani kwa nadharia iliyotajwa ndiko kunakofanya mkusanyiko huu uweze kutumika.
+**Maktaba ya Ilani za eLearning** ni hazina ya GitHub ya Sunil Iyer inayokusanya [[prompt-engineering|ilani za AI]] zilizoandikwa kwa ajili ya wabunifu wa mafunzo, watengenezaji wa eLearning na mameneja wa miradi ya L&D. Faili 22 za ilani ziko katika folda 7 za kategoria — [[learning-design|ubunifu wa mafunzo]], ukuzaji wa maudhui, Articulate Storyline na Rise, tathmini, usimamizi wa miradi, QA na ukaguzi, na media za AI. Kila faili ni kizuizi cha kunakili na kubandika chenye nafasi zilizowekwa alama katika mabano, na kila moja hutaja [[learning-theories|nadharia ya kujifunza]] inayoitumia; hati ya marejeleo inayoandamana nayo inaorodhesha nadharia 60 katika familia 6. Mtazamo wa mwandishi ni kwamba ilani za jumla huzalisha maudhui yanayofanana na ya kielimu bila kuwa na msingi katika jinsi watu wanavyojifunza, na kwamba kuweka alama kwenye kila ilani kwa nadharia iliyotajwa ndiko kunakofanya mkusanyiko huu uweze kutumika.
 
-**ActionMap Prompt Studio** ni mwenza wa mwandishi huyo huyo unaotumika kwenye kivinjari pekee, katika [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Inachukua lengo la utendaji na utaratibu wa chanzo, huchagua nadharia ya msingi na ya pili kutoka seti ile ile ya nadharia 60, na kuunganisha ilani kuu ambayo matokeo yake yamezuiwa kuwa JSON pekee. Ilani hiyo inanakiliwa kwa mkono ndani ya Gemini, Claude au ChatGPT; jibu linabandikwa nyuma; na kiunzi maalum cha kozi hukionyesha katika faili moja la `.html` linalojitegemea. Hakuna kinachofanya kazi kwenye seva, na hakuna ufunguo wa API unaohusika.
+**ActionMap Prompt Studio** ni mwenza wa mwandishi huyo huyo unaotumika kwenye kivinjari pekee, katika [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Inachukua lengo la utendaji na utaratibu wa chanzo, huchagua nadharia ya msingi na ya pili kutoka seti ile ile ya nadharia 60, na kuunganisha ilani kuu ambayo matokeo yake yamezuiwa kuwa JSON pekee. Ilani hiyo inanakiliwa kwa mkono ndani ya Gemini, Claude au [[generative-ai|ChatGPT]]; jibu linabandikwa nyuma; na kiunzi maalum cha kozi hukionyesha katika faili moja la `.html` linalojitegemea. Hakuna kinachofanya kazi kwenye seva, na hakuna ufunguo wa API unaohusika.
 
 ## Unaweza kufanya nini nayo
 
@@ -49,7 +51,7 @@ Matokeo ni faili moja ya HTML, ambayo README inasema inafaa upangishaji wa wavut
 
 ## Ni kwa nani
 
-Wabunifu wa mafunzo na watengenezaji wa teknolojia za elimu wanaotaka mahali pa kuanzia palipowekwa alama ya nadharia badala ya kisanduku tupu cha ilani, na timu za L&D zinazojenga kozi za Articulate Rise au Storyline. Inafaa mtu ambaye tayari anajua nadharia ipi inafaa mradi na anataka kiunzi cha ilani. Ni seti ya uzalishaji wa kitaaluma inayolenga kujifunza kwa watu wazima na mahali pa kazi, si zana ya darasani kwa wanafunzi.
+Wabunifu wa mafunzo na watengenezaji wa teknolojia za elimu wanaotaka mahali pa kuanzia palipowekwa alama ya nadharia badala ya kisanduku tupu cha ilani, na timu za L&D zinazojenga kozi za Articulate Rise au Storyline. Inafaa mtu ambaye tayari anajua nadharia ipi inafaa mradi na anataka kiunzi cha ilani. Ni seti ya uzalishaji wa kitaaluma inayolenga kujifunza kwa watu wazima na [[professional-training|mahali pa kazi]], si zana ya darasani kwa wanafunzi.
 
 Studio inamfaa mtu huyo huyo katika hatua ya baadaye, wakati matokeo yanayotarajiwa ni senari badala ya hati. Inaomba utaratibu wa chanzo, hivyo ni zana ya mahali pa kazi au ya uzingatiaji wa kanuni kabla ya kuwa zana ya kufundisha.
 

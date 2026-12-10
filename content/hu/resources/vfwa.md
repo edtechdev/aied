@@ -1,7 +1,7 @@
 ---
 title: "Hangalapú írásbeli értékelés"
 created: "2026-11-12T14:05:00-05:00"
-updated: "2026-11-16T19:24:12-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Kétlépcsős értékelési modell és bevezetési útmutató: egy diák érvelésének megfigyelt, nem osztályozott rögzítése egy nem látott promptra, majd egy otthon, korlátozás nélküli MI-eszközökkel elkészített, osztályozott írásbeli beadandó, amelyet bizonyítékértékelés kapcsol az első szakaszhoz, és feltételes szóbeli vizsga ott, ahol ez a kapcsolat nem egyértelmű."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ A mögötte álló tanulmány egy OSF-preprint, ugyanarról az oldalról hivatko
 
 ## Kinek szól
 
-Felsőoktatási program- és modulvezetők, akik továbbra is szeretnék, hogy a hosszabb írás számítson, de már nem bíznak a záró esszében mint az érvelés bizonyítékában: jog, egészségtudományok, humán tudományok és minden olyan szakterület, ahol a feladat divergens, nem pedig egyetlen helyes válasz. Az [[ai-detection|MI-detektálás]] alternatíváját kereső értékeléstervezők kifejezetten megtalálják benne az érvelést. Nem alkalmas ott, ahol a tanulási eredmény az írott angol nyelv elsajátítása, a retorikai teljesítmény vagy a műfaji kontroll, mivel ezeket közvetlenül és biztonságosan kell értékelni.
+[[higher-ed|Felsőoktatási]] program- és modulvezetők, akik továbbra is szeretnék, hogy a hosszabb írás számítson, de már nem bíznak a záró esszében mint az érvelés bizonyítékában: jog, egészségtudományok, humán tudományok és minden olyan szakterület, ahol a feladat divergens, nem pedig egyetlen helyes válasz. Az [[ai-detection|MI-detektálás]] alternatíváját kereső értékeléstervezők kifejezetten megtalálják benne az érvelést. Nem alkalmas ott, ahol a tanulási eredmény az írott angol nyelv elsajátítása, a retorikai teljesítmény vagy a műfaji kontroll, mivel ezeket közvetlenül és biztonságosan kell értékelni.
 
 ## Megjegyzések és fenntartások
 

@@ -6,7 +6,7 @@ summary: "Galeri José Antonio Bowen berisi sedikit lebih dari tiga puluh simula
 url: https://weteachwithai.com/vibe-coding/
 author: "José Antonio Bowen"
 author_url: https://teachingnaked.com/
-resource_type: [collection of tools, ebook or guide]
+resource_type: [app gallery, ebook or guide]
 access: [free]
 last_verified: "2026-11-16"
 foundations: [ai-literacy, learning-design]
@@ -24,15 +24,17 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, generative-ai, simulation, ai-literacy, learning-design, prompt-engineering]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-**Contoh Kelas yang Dibuat dengan Vibe Coding** adalah galeri José Antonio Bowen berisi sedikit lebih dari tiga puluh simulasi, gim dan visualisasi yang dibangun guru dengan meminta sebuah model AI, dikelompokkan menurut disiplin, dan masing-masing membuka alat yang berjalan alih-alih tangkapan layar. Galeri ini berada di situs Teaching with AI yang menyertai buku Bowen dan C. Edward Watson, dan merupakan jawaban paling konkret yang ditemukan korpus ini atas pertanyaan apa yang dihasilkan [[vibe-coding|vibe coding]] di dalam kelas.
+**Contoh Kelas yang Dibuat dengan Vibe Coding** adalah galeri José Antonio Bowen berisi sedikit lebih dari tiga puluh [[simulation|simulasi]], gim dan [[visualization|visualisasi]] yang dibangun guru dengan [[prompt-engineering|prompt]] ke sebuah model AI, dikelompokkan menurut disiplin, dan masing-masing membuka alat yang berjalan alih-alih tangkapan layar. Galeri ini berada di situs Teaching with AI yang menyertai buku Bowen dan C. Edward Watson, dan merupakan jawaban paling konkret yang ditemukan korpus ini atas pertanyaan apa yang dihasilkan [[vibe-coding|vibe coding]] di dalam kelas.
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Telusuri enam kelompok: sains dan teknik, kesehatan dan kedokteran, ilmu sosial dan perilaku, bisnis, ekonomi dan hukum, seni dan humaniora, serta AI dan literasi informasi. Setiap entri menyebutkan penulisnya dan model yang membangunnya, dan rentangnya adalah intinya — dari latihan kiralitas pada ibuprofen dan simulasi transpor elektron mitokondria hingga shift keperawatan tempat kondisi pasien memburuk, rapat Federal Reserve tahun 1979, dan ruang Ames yang geometrinya dihitung secara langsung.
+Telusuri enam kelompok: sains dan teknik, kesehatan dan kedokteran, ilmu sosial dan perilaku, bisnis, ekonomi dan hukum, seni dan humaniora, serta AI dan [[information-and-media-literacy|literasi informasi]]. Setiap entri menyebutkan penulisnya dan model yang membangunnya, dan rentangnya adalah intinya — dari latihan kiralitas pada ibuprofen dan simulasi transpor elektron mitokondria hingga shift keperawatan tempat kondisi pasien memburuk, rapat Federal Reserve tahun 1979, dan ruang Ames yang geometrinya dihitung secara langsung.
 
 Paruh kedua adalah prosedur pembangunan. Prompt pertama Bowen meminta lima ide, masing-masing dengan tujuan pembelajarannya, tindakan yang diulang siswa, dan bagaimana alat itu akan tahu apakah siswa menjawab dengan benar; prompt kedua membangun ide yang dipilih, dengan menuntut tabel tujuan-ke-layar, daftar sumber terverifikasi, satu misi dengan level berperingkat, umpan balik yang menjelaskan setiap jawaban salah, tombol "tunjukkan", label untuk apa yang nyata dan apa yang disederhanakan, dan satu berkas HTML yang dapat di-deploy ke GitHub Pages. Daftar periksa sebelum berbagi menyusul: mainkan, jawab sesuatu dengan sengaja salah, periksa setiap angka, uji di ponsel dan proyektor. Bagian riset kemudian mendokumentasikan proyek basis data agentic yang lebih besar.
 

@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Platform hosting gratis yang dibuat Tony Vincent, tempat guru menerbitkan aplikasi web kelas yang dihasilkan AI, membagikannya lewat tautan atau kode QR, dan menjelajahi ratusan aplikasi buatan guru lain."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
@@ -47,4 +49,4 @@ Guru K–12 yang telah menggunakan [[generative-ai|AI generatif]] untuk membangu
 
 Member dan Builder gratis (Builder: 50 aplikasi, 50 MB); Pro adalah \$10 per bulan atau \$60 per tahun untuk 500 aplikasi. Aksesnya freemium.
 
-Privasi adalah klaim yang lebih kuat, tetapi klaim itu memindahkan tanggung jawab kepada guru. Teacher Hive tidak membuat akun siswa, tidak meminta informasi pribadi siswa, dan tidak menjalankan skrip analitik atau iklan di dalam aplikasi yang diterbitkan. Karena aplikasi bersifat publik lewat tautan, ketentuannya menjadikan guru bertanggung jawab memastikan aplikasi mereka tidak mengumpulkan nama, surel, ID siswa, atau lokasi. Cakupan aksesibilitas (WCAG 2.2 AA) berlaku untuk halaman Teacher Hive sendiri, bukan untuk aplikasi buatan guru, yang belum diuji. Tidak ada lisensi sumber terbuka yang dinyatakan, dan waktu aktif serta retensi data tidak dijamin.
+Privasi adalah klaim yang lebih kuat, tetapi klaim itu memindahkan tanggung jawab kepada guru. Teacher Hive tidak membuat akun siswa, tidak meminta informasi pribadi siswa, dan tidak menjalankan skrip [[learning-analytics|analitik]] atau iklan di dalam aplikasi yang diterbitkan. Karena aplikasi bersifat publik lewat tautan, ketentuannya menjadikan guru bertanggung jawab memastikan aplikasi mereka tidak mengumpulkan nama, surel, ID siswa, atau lokasi. Cakupan aksesibilitas (WCAG 2.2 AA) berlaku untuk halaman Teacher Hive sendiri, bukan untuk aplikasi buatan guru, yang belum diuji. Tidak ada lisensi [[open-source|sumber terbuka]] yang dinyatakan, dan waktu aktif serta retensi data tidak dijamin.

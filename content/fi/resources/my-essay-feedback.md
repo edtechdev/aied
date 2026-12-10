@@ -1,12 +1,12 @@
 ---
 title: "MyEssayFeedback"
 created: "2026-11-12T20:19:00-05:00"
-updated: "2026-11-16T19:19:32-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Opettajan hallitsema tekoälypalautteen alusta korkeakouluesseille: palautekehotukset 200+ tyypin OER-kirjastosta, jäsennellyt opiskelijoiden refleksiot jokaisesta tekoälyehdotuksesta, opettajan kojelauta tekoälyn luomalla luokkayhteenvedolla ja LTI-integraatio Canvasin, Blackboardin ja Moodlen kanssa."
 url: https://myessayfeedback.ai/
 author: "Eric Kean"
-resource_type: [application, prompt or gem library]
+resource_type: [assessment instrument, application, prompt or gem library]
 access: [freemium]
 last_verified: "2026-11-12"
 foundations: [ai-literacy, human-ai-collaboration]
@@ -29,11 +29,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 connected_concepts: [ai-feedback-quality, feedback-literacy, formative-assessment, metacognition, self-regulated-learning, ai-literacy]
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-MyEssayFeedback asettaa opettajan opiskelijan ja mallin väliin. Sen sijaan että opiskelijalle annettaisiin yleinen chatbotti, opettaja asettaa tehtävän, valitsee, millaista palautetta tekoäly saa antaa, ja lukee sitten sekä luonnokset että opiskelijoiden kirjalliset refleksiot siitä, mitä tekoäly sanoi. Suunnittelu lyö vetoa siitä, että [[feedback|tekoälypalautteen]] arvo on muokkauskeskustelussa, jonka se aloittaa, ei sen tuottamien kommenttien määrässä.
+MyEssayFeedback asettaa opettajan opiskelijan ja mallin väliin. Sen sijaan että opiskelijalle annettaisiin yleinen [[conversational-ai|chatbotti]], opettaja asettaa tehtävän, valitsee, millaista palautetta tekoäly saa antaa, ja lukee sitten sekä luonnokset että opiskelijoiden kirjalliset refleksiot siitä, mitä tekoäly sanoi. Suunnittelu lyö vetoa siitä, että [[feedback|tekoälypalautteen]] arvo on muokkauskeskustelussa, jonka se aloittaa, ei sen tuottamien kommenttien määrässä.
 
 ## Mitä sillä voi tehdä
 
@@ -43,8 +45,8 @@ Refleksiovaihe on osa, jota kannattaa tutkia: se on eksplisiittinen yritys tehd�
 
 ## Kenelle se on tarkoitettu
 
-Ensimmäisen vuoden kirjoittamisen opettajille ja englannin laitoksille, jotka haluavat tekoälypalautetta luopumatta vallasta siihen, mitä se sanoo; kirjoituskeskuksille, jotka täydentävät ihmisohjausta; yksittäisille opiskelijoille, jotka haluavat jäsenneltyä palautetta luonnoksesta ilman kurssia; ja kotikoulujen vanhemmille. Perustaja Eric Kean on opettanut Western Washingtonin yliopistossa kaksi vuosikymmentä ja kehittää avointa opetusteknologiaa; Anna Mills, kirjoituksen opettaja, jonka tekoälykirjoittamista koskevaa työtä siteerataan laajasti, neuvoo hanketta ja kirjoitti sen refleksiomallit.
+Ensimmäisen vuoden kirjoittamisen opettajille ja englannin laitoksille, jotka haluavat tekoälypalautetta luopumatta vallasta siihen, mitä se sanoo; kirjoituskeskuksille, jotka täydentävät ihmisohjausta; yksittäisille opiskelijoille, jotka haluavat jäsenneltyä palautetta luonnoksesta ilman kurssia; ja [[parents-and-families|kotikoulujen vanhemmille]]. Perustaja Eric Kean on opettanut Western Washingtonin yliopistossa kaksi vuosikymmentä ja kehittää avointa opetusteknologiaa; Anna Mills, kirjoituksen opettaja, jonka tekoälykirjoittamista koskevaa työtä siteerataan laajasti, neuvoo hanketta ja kirjoitti sen refleksiomallit.
 
 ## Huomioita ja varauksia
 
-Sivusto raportoi 12,000+ opiskelijaa, 700+ kurssia ja 41,000+ arvioitua esseetä – toimittajan ilmoittamia lukuja, ei riippumatonta auditointia. FERPA-vaatimustenmukaisuus, GDPR-valmius ja saavutettavuus ovat niin ikään toimittajan omia väitteitä; esseet kulkevat Azure OpenAI:n kautta, ja sivusto ilmoittaa, ettei niitä käytetä mallien kouluttamiseen, minkä koulupiirin pitäisi vahvistaa tietojenkäsittelysopimuksesta eikä ottaa markkinointisivulta. Hinnoittelu on freemium ja vaihtelee kohderyhmittäin: ilmainen ensimmäinen lukukausi uusille opettajille (pyynnöstä, enintään kolme koulua kohden), sen jälkeen noin \$12–15 opiskelijaa kohden lukukaudessa, ja maksullinen arvostelukohtainen taso yksittäisille opiskelijoille ensimmäisen arvostelun ollessa ilmainen. Vertailutaulukko ChatGPT Plusiin, Packbackiin ja Grammarlyyn on toimittajan oma. Yhteistyö UC Davisin kanssa PAIRR-hankkeessa on tutkimusyhteistyötä, ei julkaistua näyttöä siitä, että alusta parantaa kirjoittamista.
+Sivusto raportoi 12,000+ opiskelijaa, 700+ kurssia ja 41,000+ arvioitua esseetä – toimittajan ilmoittamia lukuja, ei riippumatonta auditointia. FERPA-vaatimustenmukaisuus, GDPR-valmius ja saavutettavuus ovat niin ikään toimittajan omia väitteitä; esseet kulkevat Azure OpenAI:n kautta, ja sivusto ilmoittaa, ettei niitä käytetä mallien kouluttamiseen, minkä koulupiirin pitäisi vahvistaa tietojenkäsittelysopimuksesta eikä ottaa markkinointisivulta. Hinnoittelu on freemium ja vaihtelee kohderyhmittäin: ilmainen ensimmäinen lukukausi uusille opettajille (pyynnöstä, enintään kolme koulua kohden), sen jälkeen noin \$12–15 opiskelijaa kohden lukukaudessa, ja maksullinen arvostelukohtainen taso yksittäisille opiskelijoille ensimmäisen arvostelun ollessa ilmainen. Vertailutaulukko [[generative-ai|ChatGPT]] Plusiin, Packbackiin ja Grammarlyyn on toimittajan oma. Yhteistyö UC Davisin kanssa PAIRR-hankkeessa on tutkimusyhteistyötä, ei julkaistua näyttöä siitä, että alusta parantaa kirjoittamista.

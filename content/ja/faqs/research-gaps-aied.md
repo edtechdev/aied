@@ -1,8 +1,9 @@
 ---
 title: "教育分野のAIに関する研究文献には、どのような注目すべきギャップがあるでしょうか。"
 created: "2026-10-10T23:07:06-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
+audience: [researchers, instructors]
 weight: 45
 type: faq
 foundations: [limitations-in-aied-research]
@@ -26,7 +27,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

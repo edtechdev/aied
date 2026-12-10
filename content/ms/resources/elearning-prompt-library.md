@@ -1,7 +1,7 @@
 ---
 title: "Pustaka Prompt eLearning dan ActionMap Prompt Studio"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/elearning-prompt-library"
 source_updated: "2026-11-28T17:58:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -31,9 +31,9 @@ connected_concepts: [prompt-engineering, learning-design, learning-theories, gen
 
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
-**eLearning Prompt Library** ialah repositori GitHub oleh Sunil Iyer yang mengumpulkan [[prompt-engineering|prompt AI]] yang ditulis untuk pereka pengajaran, pembangun eLearning dan pengurus projek L&D. Dua puluh dua fail prompt berada dalam tujuh folder kategori — reka bentuk pengajaran, pembangunan kandungan, Articulate Storyline dan Rise, pentaksiran, pengurusan projek, QA dan semakan, serta media AI. Setiap fail ialah blok salin-dan-tampal dengan pemegang tempat dalam kurungan, dan setiap satunya menamakan teori pembelajaran yang diterapkannya; dokumen rujukan iringan menyenaraikan enam puluh teori dalam enam keluarga. Bingkai penulis ialah prompt generik menghasilkan kandungan yang kelihatan bersifat pengajaran tanpa berasas pada cara orang belajar, dan menandakan setiap prompt dengan teori bernama itulah yang menjadikan set itu boleh digunakan.
+**eLearning Prompt Library** ialah repositori GitHub oleh Sunil Iyer yang mengumpulkan [[prompt-engineering|prompt AI]] yang ditulis untuk pereka pengajaran, pembangun eLearning dan pengurus projek L&D. Dua puluh dua fail prompt berada dalam tujuh folder kategori — [[learning-design|reka bentuk pengajaran]], pembangunan kandungan, Articulate Storyline dan Rise, pentaksiran, pengurusan projek, QA dan semakan, serta media AI. Setiap fail ialah blok salin-dan-tampal dengan pemegang tempat dalam kurungan, dan setiap satunya menamakan [[learning-theories|teori pembelajaran]] yang diterapkannya; dokumen rujukan iringan menyenaraikan enam puluh teori dalam enam keluarga. Bingkai penulis ialah prompt generik menghasilkan kandungan yang kelihatan bersifat pengajaran tanpa berasas pada cara orang belajar, dan menandakan setiap prompt dengan teori bernama itulah yang menjadikan set itu boleh digunakan.
 
-**ActionMap Prompt Studio** ialah iringan dalam pelayar sahaja oleh penulis yang sama, di [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Ia mengambil matlamat prestasi dan prosedur sumber, memilih teori primer dan sekunder daripada set enam puluh teori yang sama, dan memasang prompt induk yang outputnya terhad kepada JSON. Prompt itu disalin ke Gemini, Claude atau ChatGPT secara manual; balasannya ditampal semula; dan cangkerang kursus yang tetap memaparkannya menjadi satu fail `.html` kendiri. Tiada apa yang berjalan pada pelayan, dan tiada kunci API terlibat.
+**ActionMap Prompt Studio** ialah iringan dalam pelayar sahaja oleh penulis yang sama, di [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Ia mengambil matlamat prestasi dan prosedur sumber, memilih teori primer dan sekunder daripada set enam puluh teori yang sama, dan memasang prompt induk yang outputnya terhad kepada JSON. Prompt itu disalin ke Gemini, Claude atau [[generative-ai|ChatGPT]] secara manual; balasannya ditampal semula; dan cangkerang kursus yang tetap memaparkannya menjadi satu fail `.html` kendiri. Tiada apa yang berjalan pada pelayan, dan tiada kunci API terlibat.
 
 ## Apa yang boleh anda lakukan dengannya
 
@@ -49,7 +49,7 @@ Output ialah satu fail HTML, yang menurut README sesuai untuk hosting web, terap
 
 ## Untuk siapa ia
 
-Pereka pengajaran dan pembangun teknologi pendidikan yang mahukan titik permulaan bertag teori dan bukan kotak prompt kosong, serta pasukan L&D yang membina kursus Articulate Rise atau Storyline. Ia sesuai untuk seseorang yang sudah tahu teori mana yang sesuai dengan sesuatu projek dan mahukan perancah prompt itu. Ia set pengeluaran profesional yang menyasarkan pembelajaran dewasa dan tempat kerja, bukan alat bilik darjah untuk pelajar.
+Pereka pengajaran dan pembangun teknologi pendidikan yang mahukan titik permulaan bertag teori dan bukan kotak prompt kosong, serta pasukan L&D yang membina kursus Articulate Rise atau Storyline. Ia sesuai untuk seseorang yang sudah tahu teori mana yang sesuai dengan sesuatu projek dan mahukan perancah prompt itu. Ia set pengeluaran profesional yang menyasarkan pembelajaran dewasa dan [[professional-training|tempat kerja]], bukan alat bilik darjah untuk pelajar.
 
 Studio itu sesuai untuk orang yang sama pada peringkat kemudian, apabila hasil serahan ialah senario dan bukan dokumen. Ia meminta prosedur sumber, jadi ia alat tempat kerja atau pematuhan sebelum ia menjadi alat pengajaran.
 

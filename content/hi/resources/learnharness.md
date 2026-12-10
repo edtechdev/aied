@@ -1,14 +1,14 @@
 ---
 title: "LearnHarness"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-02T15:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "एक मुफ़्त, ओपन-सोर्स (AGPL-3.0) डेस्कटॉप ऐप जिसमें AI एजेंट मापते हैं कि सीखने वाला पहले से क्या समझता है, लक्ष्य तक की निर्भरता-मानचित्र की योजना बनाते हैं, एक बार में एक तर्क-चरण सिखाते हैं और अभ्यास को अनुकूलित करते हैं — कथनों और तर्क-श्रृंखलाओं के एक स्थायी ज्ञान ग्राफ के साथ, जिसे बाद के सत्र शुरू से शुरू करने के बजाय पढ़ते हैं।"
 url: https://learnharness.ai
 source_code: https://github.com/amosblomqvist/learnharness
 author: "Amos Blomqvist"
 author_url: https://github.com/amosblomqvist
-resource_type: [application, ai tutor]
+resource_type: [ai tutor, application]
 access: [free]
 license: "AGPL-3.0"
 last_verified: "2026-11-02"
@@ -18,6 +18,7 @@ technology: [generative-ai, intelligent-tutoring, llm]
 audience: [learners, instructors, educational technology developers]
 confidence: high
 connected_resources: [deeptutor]
+connected_videos: [learnharness-agent-harness]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ translation_of: resources/learnharness
 source_updated: "2026-11-02T07:40:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 connected_concepts: [agentic-ai, intelligent-tutoring, mastery-learning, scaffolding]
+
 ---
+
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
 **LearnHarness** एक डेस्कटॉप एप्लिकेशन है [[agentic-ai|एजेंट-सहायित]] सीखने के लिए, जो पाठ को किसी विषय-सूची के इर्द-गिर्द नहीं, बल्कि [[prior-knowledge|सीखने वाले की मौजूदा समझ]] के इर्द-गिर्द संगठित करता है। परियोजना चार कदम बताती है: **मापना**, यानी उन विचारों की जाँच करना जिन पर लक्ष्य टिका है, ताकि पता चले कि समझ कहाँ समाप्त होती है; **योजना**, यानी लक्ष्य तक की निर्भरता-मानचित्र निकालना और उसे पाठ-मानचित्र के रूप में दिखाना; **सिखाना**, यानी भविष्यवाणी–व्याख्या–जाँच की लय में एक बार में एक तर्क-चरण पर काम करना, ताकि किसी चीज़ के उन पर बनने से पहले भ्रम ठीक हो जाएँ; और **अभ्यास**, यानी समस्याओं की एक धारा जो सीखने वाले की अपनी कठिनाइयों पर लक्षित हो।

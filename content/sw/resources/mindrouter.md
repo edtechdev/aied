@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-12T11:38:00-05:00"
-updated: "2026-11-16T19:27:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Gateway ya inference ya Apache-2.0 kutoka Chuo Kikuu cha Idaho inayoweka kundi la chuo la nodi za GPU za vLLM na Ollama nyuma ya API moja inayolingana na OpenAI, ikiongeza upangaji wa usawa, kwota za tokeni kwa mtumiaji, SSO, uwekaji kumbukumbu wa ukaguzi na ufuatiliaji wa moja kwa moja wa GPU na nishati."
 url: https://github.com/ui-insight/MindRouter
@@ -37,7 +37,7 @@ Majadiliano mengi ya AI chuoni huanza na modeli ipi ya kununua na huishia kabla 
 
 ## Unachoweza kufanya nacho
 
-Elekeza zana kwenye gateway badala ya kwenye endpoint ya muuzaji. Nyuma yake, MindRouter hushughulikia sehemu ambazo usambazaji wa pamoja unahitaji: upangaji wa usawa wa haki kwa weighted deficit round robin, kwota za tokeni na maombi kwa kila mtumiaji, ufikiaji unaotegemea jukumu na SSO ya hiari kupitia Azure AD/Entra, Google, mtoa huduma yeyote wa OIDC au SAML 2.0, na uwekaji kumbukumbu kamili wa ukaguzi wa ilani, majibu na vitu. Wakala wa pembeni wa GPU huripoti matumizi, kumbukumbu, joto na nishati kwa kila nodi, hivyo msimamizi anaweza kuona gharama ya nishati kwa ombi na kumaliza backend kwa upole matengenezo yanapokaribia. Inashughulikia zaidi ya mazungumzo — embeddings, kuona, uzalishaji wa picha na video, text-to-speech na speech-to-text, OCR ya nyaraka — na hutoa seva za MCP na ujuzi wa wakala kwa wasaidizi wa uandishi wa msimbo.
+Elekeza zana kwenye gateway badala ya kwenye endpoint ya muuzaji. Nyuma yake, MindRouter hushughulikia sehemu ambazo usambazaji wa pamoja unahitaji: upangaji wa usawa wa haki kwa weighted deficit round robin, kwota za tokeni na maombi kwa kila mtumiaji, ufikiaji unaotegemea jukumu na SSO ya hiari kupitia Azure AD/Entra, Google, mtoa huduma yeyote wa OIDC au SAML 2.0, na uwekaji kumbukumbu kamili wa ukaguzi wa ilani, majibu na vitu. Wakala wa pembeni wa GPU huripoti matumizi, kumbukumbu, joto na nishati kwa kila nodi, hivyo [[administrator|msimamizi]] anaweza kuona gharama ya nishati kwa ombi na kumaliza backend kwa upole matengenezo yanapokaribia. Inashughulikia zaidi ya mazungumzo — embeddings, kuona, uzalishaji wa picha na video, [[speech-and-voice-technologies|text-to-speech]] na speech-to-text, OCR ya nyaraka — na hutoa seva za MCP na ujuzi wa wakala kwa wasaidizi wa uandishi wa msimbo.
 
 Sababu ambayo chuo kingejali ni ile inayotajwa na mradi: [[institutional-ai-infrastructure|uhuru wa AI wa kitaasisi]]. Ilani na nyaraka hubaki kwenye miundombinu inayoendeshwa na taasisi badala ya kupita kupitia wingu la mtu wa tatu, jambo ambalo ni rahisi kutetea kwa seneti ya kitivo au ofisi ya [[privacy|faragha]] kuliko makubaliano ya usindikaji wa data na muuzaji. Kama hoja hiyo inashikilia inategemea kama taasisi ina GPU, umeme na wafanyakazi — gateway hufanya uhifadhi wa ndani uweze kusimamiwa, si nafuu.
 
@@ -47,4 +47,4 @@ Kompyuta ya utafiti na makundi ya IT kuu yenye uwezo wa GPU uliopo, vituo vya uf
 
 ## Vidokezo na tahadhari
 
-Bure na chanzo huria chini ya Apache-2.0, lakini gharama huhamia badala ya kutoweka: vifaa, umeme, na muda wa wafanyakazi wa kuendesha kundi. Programu ni changa kwa viwango vya miundombinu — wachangiaji watatu, taasisi moja ya asili, na matoleo yenye namba katika mamia ya lebo — hivyo chuo kinapaswa kuijaribu kando ya huduma iliyopo badala ya kama njia pekee ya kufikia modeli. Tathmini iliyochapishwa ya tabia ya upangaji na kwota chini ya mzigo halisi wa chuo haipo kwenye hazina; karatasi ya PEARC ndiyo mahali pa kutafuta maelezo ya waandishi wenyewe.
+Bure na [[open-source|chanzo huria]] chini ya Apache-2.0, lakini gharama huhamia badala ya kutoweka: vifaa, umeme, na muda wa wafanyakazi wa kuendesha kundi. Programu ni changa kwa viwango vya miundombinu — wachangiaji watatu, taasisi moja ya asili, na matoleo yenye namba katika mamia ya lebo — hivyo chuo kinapaswa kuijaribu kando ya huduma iliyopo badala ya kama njia pekee ya kufikia modeli. Tathmini iliyochapishwa ya tabia ya upangaji na kwota chini ya mzigo halisi wa chuo haipo kwenye hazina; karatasi ya PEARC ndiyo mahali pa kutafuta maelezo ya waandishi wenyewe.

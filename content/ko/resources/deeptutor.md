@@ -1,12 +1,12 @@
 ---
 title: "DeepTutor"
 created: "2026-09-20T17:30:00-04:00"
-updated: "2026-09-20T17:30:00-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "에이전트형 튜터링 프레임워크 DeepTutor의 오픈소스 공개 버전: 검사 가능한 학습자 메모리를 갖추고, 튜터링·문제 생성·숙달 연습·연구·시각화를 하나의 워크스페이스에서 다룹니다."
 url: https://github.com/HKUDS/DeepTutor
 author: "HKU Data Intelligence Lab (HKUDS)"
-resource_type: [developer tool, collection of tools]
+resource_type: [ai tutor, developer tool, collection of tools]
 access: [free]
 license: "Apache 2.0"
 last_verified: "2026-09-20"
@@ -18,6 +18,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 translation_of: resources/deeptutor
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
@@ -28,7 +29,9 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

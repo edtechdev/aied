@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## ما يمكنك فعله بها
 
-ستّ مسارات تنظّم المجموعة. فالتطبيقات التعليمية المستقلة نشاط واحد مركّز يفتحه الطالب ويعمل خلاله ويُصدّره — *Pause Before You Prompt* يطلب مصادر نقدية والأسئلة التي تهمّ قبل استخدام الذكاء الاصطناعي، و*Sentence Sound Lab* يجعل طول الجملة مسموعًا. وتتدرّج التطبيقات المُلعَّبة والمحاكاة من *Career Futures*، لعبة قرارات عن تعرّض العمل للذكاء الاصطناعي تُغذّى ببيانات حيّة، إلى *The AI Midway*، مهرجان كرنفالي لاستجابات التعليم العالي المرتجلة والمتناقضة للذكاء الاصطناعي. وتستقي بناءات البحث والبيانات الخارجية من واجهات برمجة وأرشيفات: *The Complaint Atlas* يقرأ روايات شكاوى قروض الطلاب لدى CFPB عبر نموذج Jev من TypeSafe AI، و*Body of Evidence* يسأل «كيف تعرف ذلك؟» عبر تسعة أجهزة من أجهزة الجسم. ويجمع [[desirable-difficulties|الصعوبات المرغوبة]] بناءات تُبطئ الطلاب عمدًا — *Omelas: The Classroom Walk*، و*The Focus Classroom*، وطبعة ميدانية من *Big Two-Hearted River* لهمنغواي. وتشمل أدوات هيئة التدريس وتصميم المقررات باني إرشادات واجب يُخرج HTML جاهزًا لـBlackboard. ويضيف [المعرض](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) البحث ووسوم «قريب من فكرتي» ونموذج طلب بناء، فيعمل المجموعة كنقطة استقبال تصميمي أيضًا.
+ستّ مسارات تنظّم المجموعة. فالتطبيقات التعليمية المستقلة نشاط واحد مركّز يفتحه الطالب ويعمل خلاله ويُصدّره — *Pause Before You Prompt* يطلب مصادر نقدية والأسئلة التي تهمّ قبل استخدام الذكاء الاصطناعي، و*Sentence Sound Lab* يجعل طول الجملة مسموعًا. وتتدرّج التطبيقات المُلعَّبة و[[simulation|المحاكاة]] من *Career Futures*، لعبة قرارات عن تعرّض العمل للذكاء الاصطناعي تُغذّى ببيانات حيّة، إلى *The AI Midway*، مهرجان كرنفالي لاستجابات [[higher-ed|التعليم العالي]] المرتجلة والمتناقضة للذكاء الاصطناعي. وتستقي بناءات البحث والبيانات الخارجية من واجهات برمجة وأرشيفات: *The Complaint Atlas* يقرأ روايات شكاوى قروض الطلاب لدى CFPB عبر نموذج Jev من TypeSafe AI، و*Body of Evidence* يسأل «كيف تعرف ذلك؟» عبر تسعة أجهزة من أجهزة الجسم. ويجمع [[desirable-difficulties|الصعوبات المرغوبة]] بناءات تُبطئ الطلاب عمدًا — *Omelas: The Classroom Walk*، و*The Focus Classroom*، وطبعة ميدانية من *Big Two-Hearted River* لهمنغواي. وتشمل أدوات هيئة التدريس وتصميم المقررات باني إرشادات واجب يُخرج HTML جاهزًا لـBlackboard. ويضيف [المعرض](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) البحث ووسوم «قريب من فكرتي» ونموذج طلب بناء، فيعمل المجموعة كنقطة استقبال تصميمي أيضًا.
 
 ## لمن هي
 

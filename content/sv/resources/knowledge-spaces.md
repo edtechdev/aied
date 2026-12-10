@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Vad du kan göra med den
 
-Fyra faser organiserar skillsen. Domänanalys extraherar element och delar upp lärandemål; strukturkonstruktion bygger förkunskapsrelationen och räknar upp möjliga tillstånd, fronter och lärvägar; tillämpning täcker adaptiv bedömning med BLIM eller PoLIM, personlig materialgenerering och precis-i-tid-planering av föreläsningar; underhåll uppdaterar strukturen när en läroplan ändras. En valideringsskill kontrollerar matematiska och pedagogiska egenskaper innan strukturen används. Projektet förankrar pipelinen i Knowledge Space Theory, kompetensbaserad KST, formell begreppsanalys och evidenscentrerad design, med en bibliografi på fler än 60 referenser.
+Fyra faser organiserar skillsen. Domänanalys extraherar element och delar upp lärandemål; strukturkonstruktion bygger förkunskapsrelationen och räknar upp möjliga tillstånd, fronter och lärvägar; tillämpning täcker adaptiv bedömning med BLIM eller PoLIM, personlig materialgenerering och precis-i-tid-planering av föreläsningar; underhåll uppdaterar strukturen när en [[curriculum-design|läroplan]] ändras. En valideringsskill kontrollerar matematiska och pedagogiska egenskaper innan strukturen används. Projektet förankrar pipelinen i Knowledge Space Theory, kompetensbaserad KST, formell begreppsanalys och evidenscentrerad design, med en bibliografi på fler än 60 referenser.
 
 ## Vem den är för
 

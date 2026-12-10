@@ -1,14 +1,14 @@
 ---
 title: "Luddy AI Teaching Gallery"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ดัชนีเครื่องมือการสอนด้วยเอไอของ Akesha Horton ที่สร้างขึ้นสำหรับคณาจารย์และนักศึกษาในโรงเรียน Luddy แห่งมหาวิทยาลัยอินเดียนา: ที่ปรึกษาตรวจหลักสูตร กิจกรรมตอบสนองเอไอแบบมีโครงสร้าง ปลั๊กอิน Canvas สิบเอ็ดตัว โครงการคณาจารย์หกเดือน และคู่มือสำหรับคณาจารย์ โดยแต่ละรายการมีหน้าสดและส่วนใหญ่มีซอร์สโค้ด"
 url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -29,7 +29,9 @@ ai_assist:
 connected_concepts: [educational-development, ai-literacy, teacher-ai-competency, curriculum-design, process-oriented-assessment, academic-integrity, feedback, reflection, generative-ai]
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
+
 ---
+
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -37,7 +39,7 @@ connected_resources: [ai-infused-assignment-playbook, master-instructional-desig
 
 ## สิ่งที่คุณทำได้กับเครื่องมือนี้
 
-รายการที่แข็งแรงที่สุดสำหรับการออกแบบคอร์สคือ **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) ที่ปรึกษาเอไอที่ตรวจหลักสูตรหนึ่งวิชาได้ในราว 45 นาที มันจัดทุกองค์ประกอบที่ให้คะแนนออกเป็น *Bedrock* คืองานที่นักศึกษาต้องทำเองโดยไม่ใช้ความช่วยเหลือ และ *Signature* คืองานที่เอไอเป็นผู้ร่วมงาน แล้วให้คะแนนความเสี่ยงจากการถูกเอไอทำแทนในแต่ละรายการ มันท้าทายโครงงานขนาดใหญ่ด้วยการทดสอบกับเอไอแบบขี้เกียจและกับนักศึกษาที่ฉลาดแกมโกง และจบด้วยรายงานการตรวจเชิงกลยุทธ์ที่พกถ้อยคำสถานะการใช้เอไอพร้อมวางใช้สำหรับแต่ละงานมอบหมาย หน้านั้นระบุว่ามนุษย์ลงนามรับรองทุกเกรด ไม่ใช้ตัวตรวจจับเอไอ และทำงานภายใต้กฎข้อมูลของมหาวิทยาลัย
+รายการที่แข็งแรงที่สุดสำหรับ[[learning-design|การออกแบบคอร์ส]]คือ **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)) ที่ปรึกษาเอไอที่ตรวจหลักสูตรหนึ่งวิชาได้ในราว 45 นาที มันจัดทุกองค์ประกอบที่ให้คะแนนออกเป็น *Bedrock* คืองานที่นักศึกษาต้องทำเองโดยไม่ใช้ความช่วยเหลือ และ *Signature* คืองานที่เอไอเป็นผู้ร่วมงาน แล้วให้คะแนนความเสี่ยงจากการถูกเอไอทำแทนในแต่ละรายการ มันท้าทายโครงงานขนาดใหญ่ด้วยการทดสอบกับเอไอแบบขี้เกียจและกับนักศึกษาที่ฉลาดแกมโกง และจบด้วยรายงานการตรวจเชิงกลยุทธ์ที่พกถ้อยคำสถานะการใช้เอไอพร้อมวางใช้สำหรับแต่ละงานมอบหมาย หน้านั้นระบุว่ามนุษย์ลงนามรับรองทุกเกรด ไม่ใช้ตัวตรวจจับเอไอ และทำงานภายใต้กฎข้อมูลของมหาวิทยาลัย
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) คือคู่กันฝั่งนักศึกษา: การตรวจตอบสนองของเอไอหนึ่งครั้งอย่างมีโครงสร้าง ซึ่งผู้เรียนระบุคำตอบของตนเองก่อน สร้าง[[prompt-engineering|พรอมป์]]อย่างตั้งใจ ติดป้ายว่าผลลัพธ์ถูกและผิดตรงไหน ให้คะแนนมัน แล้วแก้ไข มันส่งออก "AI Use Note" ที่บันทึกว่าผู้เรียนยอมรับและปฏิเสธอะไร ซึ่งทำให้มันเป็นบันทึก[[process-oriented-assessment|กระบวนการ]]มากกว่าคะแนน และเป็นเส้นทางรูปธรรมสู่[[ai-literacy|ความรอบรู้เอไอ]]
 

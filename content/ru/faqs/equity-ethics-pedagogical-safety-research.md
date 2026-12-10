@@ -3,6 +3,7 @@ title: "Как исследования ИИ в образовании долж�
 created: "2026-10-13T20:24:00-04:00"
 type: faq
 connected_faqs: [ai-disabled-neurodivergent-learners, ai-guidance-children-under-13, institutional-ai-policy, research-gaps-aied]
+audience: [researchers, instructors, instructional designers]
 weight: 60
 
 ethics: [accessibility, digital-divide, equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -20,7 +21,9 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+
 ---
+
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 

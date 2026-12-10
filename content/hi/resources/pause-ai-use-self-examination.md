@@ -1,7 +1,7 @@
 ---
 title: "पॉज़: एआई उपयोग के पैटर्नों की आत्म-जाँच"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "एआई पर आप क्या ऑफ़लोड करते हैं, इस पर दस मिनट की केवल-ब्राउज़र आत्म-जाँच, जिसमें हर मद्द को उसके पीछे के शोध-पत्र से जोड़ा गया है।"
 url: https://anondo1969.github.io/pause/
@@ -11,7 +11,7 @@ author_url: https://orcid.org/0000-0002-1101-3793
 foundations: [cognitive-offloading, critical-thinking, ai-literacy]
 pedagogy: [self-regulated-learning, metacognition]
 ethics: [privacy]
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-09-20"
 level: [higher ed]
@@ -28,7 +28,9 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, critical-thinking, ai-literacy, self-regulated-learning, metacognition, privacy, cognitive-surrender]
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

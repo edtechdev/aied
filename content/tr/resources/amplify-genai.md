@@ -1,7 +1,7 @@
 ---
 title: "Amplify GenAI"
 created: "2026-11-12T19:20:00-05:00"
-updated: "2026-11-16T19:31:19-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Vanderbilt'in MIT lisanslı kurumsal üretici YZ platformu; bir kurumun kendi AWS hesabında kurulur: yerel belgeler üzerinde özel asistanlar, getirmeyle güçlendirilmiş yanıtlar, kuruluş genelinde paylaşım ve tek tek mesajlara kadar maliyet muhasebesi."
 url: https://www.amplifygenai.org/
@@ -34,11 +34,11 @@ connected_concepts: [rag, open-source, edtech-platform, governance]
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-Amplify GenAI, ticari bir asistana kampüs çapında lisans vermenin tam tersi bir bahistir: kurum platformu kendisi, kendi Amazon Web Services hesabının içinde çalıştırır ve kullandığı kadarını öder. Vanderbilt onu kendi topluluğu için kurdu, üç depoda MIT lisansıyla yayımladı ve şimdi diğer kuruluşlara kişi başı kurumsal sözleşmelere bir alternatif olarak sunuyor — sav şu: pahalı kısım koltuk sayısı değil, modeller olmalı.
+[[generative-ai|Amplify GenAI]], ticari bir asistana kampüs çapında lisans vermenin tam tersi bir bahistir: kurum platformu kendisi, kendi Amazon Web Services hesabının içinde çalıştırır ve kullandığı kadarını öder. Vanderbilt onu kendi topluluğu için kurdu, üç depoda MIT lisansıyla yayımladı ve şimdi diğer kuruluşlara kişi başı kurumsal sözleşmelere bir alternatif olarak sunuyor — sav şu: pahalı kısım koltuk sayısı değil, modeller olmalı.
 
 ## Bu kaynakla neler yapılabilir
 
-Kullanıcılar belge yükleyerek ya da veri kaynakları bağlayarak özel asistanlar kurar ve asistanlar yalnızca genel eğitimden değil, o malzeme üzerinde [[rag|getirmeyle güçlendirilmiş üretim]] ile yanıt verir. Asistanlar kuruluş genelinde paylaşılabilir, tek bir konuşmada zincirlenebilir ve istem şablonlarıyla donatılabilir; platform ayrıca PowerPoint ve Word dosyaları, diyagramlar ve görselleştirmeler üretir. Yöneticiler paylaşılan bir hizmetin ihtiyaç duyduğu şeyleri alır: mesaj düzeyine kadar maliyet muhasebesi, kullanıcı başına sınırlar, klasörler ve çalışma alanları ve SSO; hepsi kurumun denetlediği bir kurulumda.
+Kullanıcılar belge yükleyerek ya da veri kaynakları bağlayarak özel asistanlar kurar ve asistanlar yalnızca genel eğitimden değil, o malzeme üzerinde [[rag|getirmeyle güçlendirilmiş üretim]] ile yanıt verir. Asistanlar kuruluş genelinde paylaşılabilir, tek bir konuşmada zincirlenebilir ve istem şablonlarıyla donatılabilir; platform ayrıca PowerPoint ve Word dosyaları, diyagramlar ve [[visualization|görselleştirmeler]] üretir. Yöneticiler paylaşılan bir hizmetin ihtiyaç duyduğu şeyleri alır: mesaj düzeyine kadar maliyet muhasebesi, kullanıcı başına sınırlar, klasörler ve çalışma alanları ve SSO; hepsi kurumun denetlediği bir kurulumda.
 
 Bir [[higher-ed|kolej]] için en çok önem taşıyan tasarım kararı muhasebe modelidir. Vanderbilt, 1.300 pilot kullanıcıyla kullanıcı başına maliyetinin AWS dahil ayda yaklaşık \$3 olduğunu ve bu kullanıcıların yarısının tokenlarda ayda \$1'den az tükettiğini bildiriyor — üniversitenin denetlenmiş bir kıyaslama değil, vaka çalışması olarak sunduğu rakamlar. Kullanım bazlı faturalama, kullanıcıların bir azınlığının işin çoğunu yaptığı bir kampüsü ödüllendirir; bu, YZ benimsemesinin olağan biçimidir ve finans ofisinin sorusunu ("bunun öğrenci başına maliyeti nedir?") sözleşmeden değil günlüklerden yanıtlanabilir kılar.
 

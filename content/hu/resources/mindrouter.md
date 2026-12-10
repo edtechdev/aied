@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-12T19:40:00-05:00"
-updated: "2026-11-16T19:24:12-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "A University of Idaho Apache-2.0 licencű inferencia-átjárója, amely egy campus GPU-fürtöt (vLLM- és Ollama-csomópontok) egyetlen OpenAI-kompatibilis API mögé tesz, tisztességes ütemezéssel, felhasználónkénti tokenkvótákkal, SSO-val, auditnaplózással és élő GPU- és energiamonitorozással."
 url: https://github.com/ui-insight/MindRouter
@@ -37,7 +37,7 @@ A legtöbb campus MI-vita azzal kezdődik, melyik modellt vegyük meg, és megá
 
 ## Mire használható
 
-Irányíts egy eszközt az átjáróra egy szolgáltatói végpont helyett. Mögötte a MindRouter intézi azokat a részeket, amelyekre egy megosztott telepítésnek szüksége van: tisztességes ütemezés súlyozott deficit round robinnal, felhasználónkénti token- és kéréskvóták, szerepkör-alapú hozzáférés opcionális SSO-val Azure AD/Entra, Google, bármely OIDC-szolgáltató vagy SAML 2.0 felé, valamint teljes auditnaplózás a promptokról, válaszokról és artefaktumokról. Egy GPU-oldali segédagent csomópontonként jelenti a kihasználtságot, a memóriát, a hőmérsékletet és a teljesítményt, így az adminisztrátor láthatja a kérésenkénti energiaköltséget, és karbantartás előtt kecsesen kiüríthet egy backendet. Többre terjed ki, mint a chat – beágyazások, látás, kép- és videógenerálás, szöveg-beszéd és beszéd-szöveg, dokumentum-OCR –, és MCP-kiszolgálókat valamint agent-készségeket szállít kódoló asszisztensekhez.
+Irányíts egy eszközt az átjáróra egy szolgáltatói végpont helyett. Mögötte a MindRouter intézi azokat a részeket, amelyekre egy megosztott telepítésnek szüksége van: tisztességes ütemezés súlyozott deficit round robinnal, felhasználónkénti token- és kéréskvóták, szerepkör-alapú hozzáférés opcionális SSO-val Azure AD/Entra, Google, bármely OIDC-szolgáltató vagy SAML 2.0 felé, valamint teljes auditnaplózás a promptokról, válaszokról és artefaktumokról. Egy GPU-oldali segédagent csomópontonként jelenti a kihasználtságot, a memóriát, a hőmérsékletet és a teljesítményt, így az [[administrator|adminisztrátor]] láthatja a kérésenkénti energiaköltséget, és karbantartás előtt kecsesen kiüríthet egy backendet. Többre terjed ki, mint a chat – beágyazások, látás, kép- és videógenerálás, [[speech-and-voice-technologies|szöveg-beszéd]] és beszéd-szöveg, dokumentum-OCR –, és MCP-kiszolgálókat valamint agent-készségeket szállít kódoló asszisztensekhez.
 
 Az ok, amiért egy főiskolát érdekelhet, az, amit a projekt megnevez: [[institutional-ai-infrastructure|intézményi MI-szuverenitás]]. A promptok és dokumentumok az intézmény által üzemeltetett infrastruktúrán maradnak, nem mennek át egy harmadik fél felhőjén, amit könnyebb megvédeni egy szenátus vagy egy [[privacy|adatvédelmi]] iroda előtt, mint egy beszállítóval kötött adatfeldolgozási megállapodást. Hogy ez az érv megáll-e, attól függ, van-e az intézménynek GPU-ja, energiája és személyzete – az átjáró a helyi hosztolást kezelhetővé teszi, nem olcsóvá.
 
@@ -47,4 +47,4 @@ Meglévő GPU-kapacitással rendelkező kutatási számítástechnikai és közp
 
 ## Megjegyzések és fenntartások
 
-Szabad és nyílt forráskódú Apache-2.0 alatt, de a költség átkerül, nem tűnik el: hardver, áram és a fürt üzemeltetéséhez szükséges személyzeti idő. A szoftver infrastruktúra-mércével fiatal – három közreműködő, egyetlen eredeti intézmény, és több száz tagra számozott kiadások –, ezért egy főiskolának egy meglévő szolgáltatás mellett kell kipróbálnia, nem egyetlen modellútvonalként. Az ütemezés és a kvóták viselkedéséről valós campus-terhelés alatt nem jelent meg értékelés a repository-ban; a PEARC-dolgozat az a hely, ahol a szerzők saját beszámolója megtalálható.
+Szabad és [[open-source|nyílt forráskódú]] Apache-2.0 alatt, de a költség átkerül, nem tűnik el: hardver, áram és a fürt üzemeltetéséhez szükséges személyzeti idő. A szoftver infrastruktúra-mércével fiatal – három közreműködő, egyetlen eredeti intézmény, és több száz tagra számozott kiadások –, ezért egy főiskolának egy meglévő szolgáltatás mellett kell kipróbálnia, nem egyetlen modellútvonalként. Az ütemezés és a kvóták viselkedéséről valós campus-terhelés alatt nem jelent meg értékelés a repository-ban; a PEARC-dolgozat az a hely, ahol a szerzők saját beszámolója megtalálható.

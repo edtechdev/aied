@@ -1,7 +1,7 @@
 ---
 title: "Tipo di domanda AI Text per Moodle"
 created: "2026-11-12T19:26:00-05:00"
-updated: "2026-11-16T19:24:13-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Un tipo di domanda Moodle open source (GPL v3) che valuta risposte in testo libero con un modello linguistico di grandi dimensioni rispetto a un prompt per domanda e a uno schema di punteggio opzionale, usando OpenAI, Azure o un modello Ollama auto-ospitato e mostrando il feedback dell'IA a un valutatore umano."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Amministratori e sviluppatori Moodle che già gestiscono il sito, docenti che vo
 
 ## Note e avvertenze
 
-Open source con GPL v3 o successiva, ma gratuito non significa gratuito da gestire: qualcuno paga l'API del modello, e la qualità della valutazione dipende dalla scelta del modello e dal design del prompt. Le risposte in testo libero lasciano il server Moodle quando si usa un fornitore remoto, quindi l'accordo sui dati dell'istituzione determina cosa può essere inviato; la via Ollama auto-ospitata esiste per i siti che non possono mandare fuori il lavoro degli studenti. Il repository non dichiara alcuno studio pubblicato su accuratezza o concordanza, quindi il plugin non va adottato presumendo che la valutazione LLM equivalga a quella umana — la [[assessment-validity|validità]] va stabilita localmente rispetto ai voti umani prima che qualsiasi voto abbia peso. I comportamenti complementari sono una dipendenza obbligatoria: installare solo il tipo di domanda lascia domande non valutabili.
+[[open-source|Open source]] con GPL v3 o successiva, ma gratuito non significa gratuito da gestire: qualcuno paga l'API del modello, e la qualità della valutazione dipende dalla scelta del modello e dal [[prompt-engineering|design del prompt]]. Le risposte in testo libero lasciano il server Moodle quando si usa un fornitore remoto, quindi l'accordo sui dati dell'istituzione determina cosa può essere inviato; la via Ollama auto-ospitata esiste per i siti che non possono mandare fuori il lavoro degli studenti. Il repository non dichiara alcuno studio pubblicato su accuratezza o concordanza, quindi il plugin non va adottato presumendo che la valutazione [[llm|LLM]] equivalga a quella umana — la [[assessment-validity|validità]] va stabilita localmente rispetto ai voti umani prima che qualsiasi voto abbia peso. I comportamenti complementari sono una dipendenza obbligatoria: installare solo il tipo di domanda lascia domande non valutabili.

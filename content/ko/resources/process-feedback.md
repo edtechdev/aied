@@ -1,12 +1,12 @@
 ---
 title: "프로세스 피드백"
 created: "2026-09-23T17:45:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "AI 탐지의 무료 대안으로, 글의 작성 과정을 기록하여 판결이 아니라 학습에 관한 대화를 위한 보고서로 만들어냅니다."
 url: https://processfeedback.org/
 author: "The Process Feedback project"
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
 foundations: [academic-integrity, ai-literacy]
@@ -30,7 +30,9 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [academic-integrity, metacognition, writing-education, self-regulated-learning, formative-assessment, ai-detection, process-oriented-assessment]
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

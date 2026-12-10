@@ -1,7 +1,7 @@
 ---
 title: "DeepTutor"
 created: "2026-09-27T03:01:09-04:00"
-updated: "2026-10-26T21:20:55-04:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "La publicación de código abierto del marco de tutoría agéntica DeepTutor: un único espacio de trabajo para la tutoría, la generación de preguntas, la práctica de dominio, la investigación y la visualización, con una memoria de quien aprende inspeccionable."
 url: https://github.com/HKUDS/DeepTutor
@@ -18,6 +18,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_of: resources/deeptutor
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
@@ -32,7 +33,9 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, rag, open-source, mastery-learning, knowledge-tracing, automated-question-generation]
+
 ---
+
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 

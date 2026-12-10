@@ -1,9 +1,10 @@
 ---
 title: "AI के संदर्भ में निर्देश लिखने के लिए सर्वोत्तम अभ्यास क्या हैं?"
 created: "2026-09-12T08:13:03-04:00"
-updated: "2026-11-15T16:10:45-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
+audience: [instructors, instructional designers]
 foundations: [academic-integrity, cognitive-offloading]
 assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment]
 ethics: [ai-use-disclosure, multilingual-learning]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

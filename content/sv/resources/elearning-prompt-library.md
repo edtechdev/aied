@@ -1,14 +1,14 @@
 ---
 title: "eLearning-promptbibliotek och ActionMap Prompt Studio"
 created: "2026-11-23T09:12:00-05:00"
-updated: "2026-11-28T17:46:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Sunil Iyers två repositoryn för instruktionsdesign: ett promptbibliotek med 22 kopiera-och-klistra AI-prompter, var och en taggad med den lärandeteori den tillämpar, och ActionMap Prompt Studio, en webbläsarbaserad byggare som förvandlar ett prestationsmål och en SOP till en JSON-prompt och renderar modellens svar i ett fast tillgängligt skal."
 url: https://github.com/linuxsunil/elearning-prompt-library
 source_code: https://github.com/linuxsunil/elearning-prompt-library
 author: "Sunil Iyer"
 author_url: https://github.com/linuxsunil
-resource_type: [application, prompt or gem library]
+resource_type: [prompt or gem library, application]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-23"
@@ -27,13 +27,15 @@ ai_assist:
     date: "2026-11-28"
     agent: hermes-agent
 connected_concepts: [prompt-engineering, learning-design, learning-theories, generative-ai]
+
 ---
+
 
 *Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*
 
-**eLearning-promptbibliotek** är en GitHub-repository av Sunil Iyer som samlar [[prompt-engineering|AI-prompter]] skrivna för instruktionsdesigners, eLearning-utvecklare och L&D-projektledare. 22 promptfiler ligger i 7 kategorimappar — instruktionsdesign, innehållsutveckling, Articulate Storyline och Rise, bedömning, projektledning, QA och granskning samt AI-media. Varje fil är ett kopiera-och-klistra-block med hakparenteser som platshållare, och var och en anger den lärandeteori den tillämpar; ett åtföljande referensdokument listar 60 teorier i 6 familjer. Författarens inramning är att generiska prompter ger innehåll som ser undervisande ut utan att vara förankrat i hur människor lär sig, och att det är taggningen av varje prompt med en namngiven teori som gör uppsättningen användbar.
+**eLearning-promptbibliotek** är en GitHub-repository av Sunil Iyer som samlar [[prompt-engineering|AI-prompter]] skrivna för instruktionsdesigners, eLearning-utvecklare och L&D-projektledare. 22 promptfiler ligger i 7 kategorimappar — [[learning-design|instruktionsdesign]], innehållsutveckling, Articulate Storyline och Rise, bedömning, projektledning, QA och granskning samt AI-media. Varje fil är ett kopiera-och-klistra-block med hakparenteser som platshållare, och var och en anger den [[learning-theories|lärandeteori]] den tillämpar; ett åtföljande referensdokument listar 60 teorier i 6 familjer. Författarens inramning är att generiska prompter ger innehåll som ser undervisande ut utan att vara förankrat i hur människor lär sig, och att det är taggningen av varje prompt med en namngiven teori som gör uppsättningen användbar.
 
-**ActionMap Prompt Studio** är samma författares webbläsarbaserade följeslagare, på [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Den tar ett prestationsmål och en källprocedur, väljer en primär och en sekundär teori ur samma uppsättning på 60 teorier och sätter samman en huvudprompt vars utdata är begränsad till JSON. Prompten kopieras för hand in i Gemini, Claude eller ChatGPT; svaret klistras tillbaka; och ett fast kursskal renderar det till en enda fristående `.html`-fil. Inget körs på en server, och ingen API-nyckel är inblandad.
+**ActionMap Prompt Studio** är samma författares webbläsarbaserade följeslagare, på [linuxsunil/gemini-notebook-actionmap-prompt-studio](https://github.com/linuxsunil/gemini-notebook-actionmap-prompt-studio). Den tar ett prestationsmål och en källprocedur, väljer en primär och en sekundär teori ur samma uppsättning på 60 teorier och sätter samman en huvudprompt vars utdata är begränsad till JSON. Prompten kopieras för hand in i Gemini, Claude eller [[generative-ai|ChatGPT]]; svaret klistras tillbaka; och ett fast kursskal renderar det till en enda fristående `.html`-fil. Inget körs på en server, och ingen API-nyckel är inblandad.
 
 ## Vad du kan göra med det
 
@@ -49,7 +51,7 @@ Utdata är en enda HTML-fil, som README säger passar för webbhotell, inbäddni
 
 ## Vem den är för
 
-Instruktionsdesigners och utvecklare av utbildningsteknik som vill ha en teoriggad utgångspunkt i stället för en tom promptruta, och L&D-team som bygger kurser i Articulate Rise eller Storyline. Det passar någon som redan vet vilken teori som passar ett projekt och vill ha promptstödet. Det är en uppsättning för professionell produktion riktad mot vuxnas lärande och arbetsplatslärande, inte ett klassrumsverktyg för studenter.
+Instruktionsdesigners och utvecklare av utbildningsteknik som vill ha en teoriggad utgångspunkt i stället för en tom promptruta, och L&D-team som bygger kurser i Articulate Rise eller Storyline. Det passar någon som redan vet vilken teori som passar ett projekt och vill ha promptstödet. Det är en uppsättning för professionell produktion riktad mot vuxnas lärande och [[professional-training|arbetsplatslärande]], inte ett klassrumsverktyg för studenter.
 
 Studion passar samma person i ett senare skede, när leveransen är ett scenario snarare än ett dokument. Den kräver en källprocedur, så den är ett arbetsplats- eller efterlevnadsverktyg innan den är ett undervisningsverktyg.
 

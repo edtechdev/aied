@@ -1,7 +1,7 @@
 ---
 title: "Stemmebasert skriftlig vurdering"
 created: "2026-11-12T13:52:00-05:00"
-updated: "2026-11-16T19:27:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En vurderingsmodell i to trinn med implementeringsveiledning: en observert, ikke-vurdert registrering av en students resonnering om en usett oppgave, etterfulgt av en vurdert skriftlig innlevering som gjøres hjemme med AI-verktøy fritt tilgjengelig, koblet til det første trinnet gjennom en bevisvurdering, med en betinget muntlig eksaminasjon når den koblingen er uklar."
 url: https://kellywebbdavies.com/vfwa/
@@ -45,7 +45,7 @@ Artikkelen bak er en preprint på OSF, lenket fra samme side, og det er stedet �
 
 ## Hvem den er for
 
-Program- og modulansvarlige i høyere utdanning som fortsatt vil at lengre skriving skal telle, men ikke lenger stoler på et avsluttende essay som bevis på resonnering: juss, helsefag, humaniora og alle fag der oppgaven er divergent snarere enn ett enkelt riktig svar. Vurderingsdesignere som ser etter et alternativ til [[ai-detection|deteksjon]], vil finne argumentet eksplisitt fremført. Den passer ikke der læringsutbyttet er mestring av skriftlig engelsk, retorisk fremføring eller sjangerkontroll, siden disse må vurderes direkte og sikkert.
+Program- og modulansvarlige i [[higher-ed|høyere utdanning]] som fortsatt vil at lengre skriving skal telle, men ikke lenger stoler på et avsluttende essay som bevis på resonnering: juss, helsefag, humaniora og alle fag der oppgaven er divergent snarere enn ett enkelt riktig svar. Vurderingsdesignere som ser etter et alternativ til [[ai-detection|deteksjon]], vil finne argumentet eksplisitt fremført. Den passer ikke der læringsutbyttet er mestring av skriftlig engelsk, retorisk fremføring eller sjangerkontroll, siden disse må vurderes direkte og sikkert.
 
 ## Merknader og forbehold
 

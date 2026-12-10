@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Otvorená AI infraštruktúra pre vzdelávacie produkty: graf znalostí o štandardoch a vzdelávacích programoch, evaluátory na skórovanie výstupu LLM, agentové zručnosti nezávislé od modelu pre pracovné postupy učiteľov a Curriculum Sync na načítanie vzdelávacích programov do systému riadenia učenia."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Ohodnoťte generovaný výstup skôr, než ho študenti uvidia.** **Evaluators** merajú atribúty [[llm|výstupu LLM]] — zložitosť textu, [[feedback]], zladenie so štandardmi a trvalé zručnosti — a dodávajú sa ako Python a TypeScript SDK na npm a PyPI. V praxi slúžia ako regresná kontrola pri zmene promptu alebo modelu, ako porovnanie kandidátskych modelov alebo ako filter generovaných položiek a vysvetlení.
 
-**Zabaľte pracovný postup učiteľa.** **Agent Skills** zväzujú inštrukcie, referencie a mantinely v otvorenom formáte nezávislom od modelu: kontrola porozumenia, viacúrovňová diferenciácia hodín, plán hodiny zladený so štandardmi a príprava hodín. Dajú sa vložiť do agentového rámca alebo čítať ako vypracované šablóny toho, koľko štruktúry potrebuje spoľahlivý triedny pracovný postup.
+**Zabaľte pracovný postup učiteľa.** **Agent Skills** zväzujú inštrukcie, referencie a [[guardrails|mantinely]] v otvorenom formáte nezávislom od modelu: kontrola porozumenia, viacúrovňová diferenciácia hodín, plán hodiny zladený so štandardmi a príprava hodín. Dajú sa vložiť do agentového rámca alebo čítať ako vypracované šablóny toho, koľko štruktúry potrebuje spoľahlivý triedny pracovný postup.
 
 **Presuňte vzdelávací program do systému riadenia učenia.** Curriculum Sync je platformový krok, ktorý mení mapu štandardov na niečo, čo kurz môže v LMS skutočne použiť.
 

@@ -1,7 +1,7 @@
 ---
 title: "OmniEdu"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: "resources/omniedu"
 source_updated: "2026-11-29T02:30:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -46,4 +46,4 @@ Pensyarah dan penyelidik yang mahukan garis dasar K–12 yang boleh dihasilkan s
 
 ## Nota dan kaveat
 
-Kod ialah Apache-2.0; pemberat dan setiap set data serta penanda aras pihak ketiga mengekalkan lesen mereka sendiri, jadi penggunaan komersial memerlukan semakan sendiri. Muat turun FP8 yang lebih kecil tidak menjamin memori penyajian yang lebih rendah — Transformers mungkin menyahmampat pemberat FP8 blok demi blok semasa muat, sebab itulah repositori menunjuk kepada vLLM untuk format itu, dan menara penglihatan kekal tidak dikuantisasi. Pengarang menyatakan bahawa skor [[benchmark|penanda aras]] tidak menetapkan keuntungan pembelajaran bilik darjah dan output memerlukan semakan pendidik sebelum penggunaan yang berakibat. Keputusan mereka sendiri tidak sekata: model proprietari masih mendahului kadar kemenangan perancah, dan diagnosis keadaan pengetahuan memuncak hampir 54%.
+Kod ialah Apache-2.0; pemberat dan setiap set data serta penanda aras pihak ketiga mengekalkan lesen mereka sendiri, jadi penggunaan komersial memerlukan semakan sendiri. Muat turun FP8 yang lebih kecil tidak menjamin memori penyajian yang lebih rendah — Transformers mungkin menyahmampat pemberat FP8 blok demi blok semasa muat, sebab itulah repositori menunjuk kepada vLLM untuk format itu, dan menara penglihatan kekal tidak dikuantisasi. Pengarang menyatakan bahawa skor [[benchmark|penanda aras]] tidak menetapkan [[learning-gains|keuntungan pembelajaran]] bilik darjah dan output memerlukan semakan pendidik sebelum penggunaan yang berakibat. Keputusan mereka sendiri tidak sekata: model proprietari masih mendahului kadar kemenangan perancah, dan diagnosis keadaan pengetahuan memuncak hampir 54%.

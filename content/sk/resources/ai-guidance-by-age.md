@@ -1,7 +1,7 @@
 ---
 title: "Usmernenia k AI podľa veku"
 created: "2026-11-12T14:10:00-05:00"
-updated: "2026-11-16T19:27:34-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Interaktívny sprievodca Harvardu od Compass Collaborative, ktorý spája deväť vekových pásiem od 0–2 do 26–40 s desiatimi vývinovými oblasťami a na každom priesečníku sa pýta, čo sa vyvíja, aký výskum AI existuje a ako môže AI pomôcť alebo prekážať — výslovne ako hypotézy, nie ako zistenia."
 url: https://compass.gse.harvard.edu/explore/
@@ -38,9 +38,9 @@ Väčšina usmernení k AI vo vzdelávaní je napísaná pre jeden vek alebo jed
 
 ## Čo s tým môžete robiť
 
-Vyberte rolu — opatrovateľ, učiteľ K–12 alebo vysokoškolský pedagóg, administrátor, vzdelávateľ pre pracovnú silu, študent, výskumník alebo tvorca politík —, potom vývinovú oblasť a vekové pásmo a sprievodca vráti jeden záznam. Oblasti idú od kognitívnych základov, vedomostí a porozumenia, uvažovania a metakognície cez jazyk a gramotnosť, numerickú gramotnosť, tvorivosť, konanie a motiváciu, emócie, sociálne porozumenie a interakciu až po vzťahy. Pásma idú od 0–2 do 26–40.
+Vyberte rolu — opatrovateľ, [[k-12|učiteľ K–12]] alebo vysokoškolský pedagóg, [[administrator|administrátor]], vzdelávateľ pre pracovnú silu, študent, výskumník alebo tvorca politík —, potom vývinovú oblasť a vekové pásmo a sprievodca vráti jeden záznam. Oblasti idú od kognitívnych základov, vedomostí a porozumenia, uvažovania a [[metacognition|metakognície]] cez jazyk a gramotnosť, numerickú gramotnosť, [[creativity|tvorivosť]], konanie a motiváciu, emócie, sociálne porozumenie a interakciu až po vzťahy. Pásma idú od 0–2 do 26–40.
 
-Každý záznam má rovnaký tvar: rýchly prehľad, číslovaný súbor odporúčaní, vývinové procesy a medzníky, ktoré výskum pre daný vek už stanovil, potom dve špekulatívne časti — ako môže AI prekážať a ako môže pomôcť — a ďalšie čítanie. Rozpracovaný príklad pre 15–17 rokov v oblasti uvažovania a metakognície odporúča požiadať tínedžera o prvý pokus a uvedenú mieru istoty pred povolením AI, potom nechať ho použiť spätnú väzbu AI na vlastný koncept na nájdenie chýbajúcich dôkazov alebo slabých argumentov. Záznamy sa dajú stiahnuť ako PDF.
+Každý záznam má rovnaký tvar: rýchly prehľad, číslovaný súbor odporúčaní, vývinové procesy a medzníky, ktoré výskum pre daný vek už stanovil, potom dve špekulatívne časti — ako môže AI prekážať a ako môže pomôcť — a ďalšie čítanie. Rozpracovaný príklad pre 15–17 rokov v oblasti uvažovania a metakognície odporúča požiadať tínedžera o prvý pokus a uvedenú mieru istoty pred povolením AI, potom nechať ho použiť [[ai-feedback-quality|spätnú väzbu AI]] na vlastný koncept na nájdenie chýbajúcich dôkazov alebo slabých argumentov. Záznamy sa dajú stiahnuť ako PDF.
 
 ## Pre koho je
 
@@ -48,7 +48,7 @@ Učitelia [[early-childhood-elementary-ai-education|predškolského a raného š
 
 ## Poznámky a upozornenia
 
-Usmernenie je úprimné o svojom vlastnom postavení. Jeho autori nazývajú záznamy hypotézami postavenými abduktívnym uvažovaním z etablovanej vývinovej vedy plus z raného, často malého výskumu AI — nie ako záverečné usmernenie, pretože systematické dôkazy o tom, ako AI formuje vyvíjajúcu sa myseľ, môžu trvať desaťročie. Nástroj modeluje starostlivé uvažovanie, neoznamuje účinky.
+Usmernenie je úprimné o svojom vlastnom postavení. Jeho autori nazývajú záznamy hypotézami postavenými abduktívnym uvažovaním z etablovanej [[developmental-psychology|vývinovej vedy]] plus z raného, často malého výskumu AI — nie ako záverečné usmernenie, pretože systematické dôkazy o tom, ako AI formuje vyvíjajúcu sa myseľ, môžu trvať desaťročie. Nástroj modeluje starostlivé uvažovanie, neoznamuje účinky.
 
 Ďalšie dve obmedzenia sú dôležité pre výučbu. Odporúčania sú dizajnové podnety, nie testované intervencie; nič na stránke neuvádza výsledok. A štruktúra vekových pásiem ukladá hrubú mriežku vývinu, ktorý sa líši v rámci pásiem, medzi kultúrami a medzi kontextami, čo pripúšťa aj samotný sprievodca.
 

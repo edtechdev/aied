@@ -6,7 +6,7 @@ url: https://akesha.github.io/gallery/
 source_code: https://github.com/akesha
 author: "Akesha Horton"
 author_url: https://akesha.github.io/drkesha/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-28"
 foundations: [ai-literacy, curriculum-design]
@@ -19,7 +19,7 @@ connected_concepts: [educational-development, ai-literacy, teacher-ai-competency
 connected_faqs: [faculty-development-ai, faculty-ai-competencies, redesign-assessment-ai-era]
 connected_resources: [ai-infused-assignment-playbook, master-instructional-design]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/luddy-ai-teaching-gallery
 source_updated: "2026-11-28T17:08:50-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
@@ -29,7 +29,9 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+
 ---
+
 
 *Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*
 
@@ -37,7 +39,7 @@ ai_assist:
 
 ## Hva du kan gjøre med den
 
-Det sterkeste elementet for emnedesign er **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), en AI-konsulent som gjennomgår ett emne på omtrent 45 minutter. Den sorterer hvert vurderte element i *Bedrock*, arbeid studentene må gjøre selv uten hjelp, og *Signature*, arbeid der AI er en samarbeidspartner, og vurderer hvert av dem for risiko for AI-substitusjon. Store prosjekter stresstestes mot en lat AI og en smart student, og det hele avsluttes med en Strategic Audit Report med ferdig formulerte AI-statustekster for hver oppgave. Siden opplyser at et menneske godkjenner hver karakter, at ingen AI-detektor brukes, og at verktøyet holder seg innenfor IUs dataregler.
+Det sterkeste elementet for [[learning-design|emnedesign]] er **Luddy Course Coach** ([course-coach-2ms.pages.dev](https://course-coach-2ms.pages.dev/)), en AI-konsulent som gjennomgår ett emne på omtrent 45 minutter. Den sorterer hvert vurderte element i *Bedrock*, arbeid studentene må gjøre selv uten hjelp, og *Signature*, arbeid der AI er en samarbeidspartner, og vurderer hvert av dem for risiko for AI-substitusjon. Store prosjekter stresstestes mot en lat AI og en smart student, og det hele avsluttes med en Strategic Audit Report med ferdig formulerte AI-statustekster for hver oppgave. Siden opplyser at et menneske godkjenner hver karakter, at ingen AI-detektor brukes, og at verktøyet holder seg innenfor IUs dataregler.
 
 **DAIL** ([akesha.github.io/dail](https://akesha.github.io/dail/)) er motstykket for studenter: en strukturert gjennomgang av ett AI-svar der en lærende først formulerer sitt eget svar, bygger en bevisst [[prompt-engineering|ledetekst]], merker hva utdataene har riktig og galt, gir det en skår og reviderer. Det eksporterer en «AI Use Note» som registrerer hva den lærende godtok og avviste, noe som gjør det til en [[process-oriented-assessment|prosess]]registrering i stedet for en skår, og en konkret vei inn i [[ai-literacy|AI-kompetanse]].
 

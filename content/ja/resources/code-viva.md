@@ -1,13 +1,13 @@
 ---
 title: "Code Viva"
 created: "2026-11-02T15:30:00-05:00"
-updated: "2026-11-07T20:21:26-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "プログラミングの授業の全学生に対して、口頭によるコード弁明の筆記・時間制限つき版を実施する無料のブラウザツール。根拠を引用したスコア案を提示し、教員が承認します。"
 url: https://code-viva.netlify.app/
 author: "Code Viva"
 author_url: https://code-viva.netlify.app/
-resource_type: [application]
+resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-10-24"
 foundations: [academic-integrity]
@@ -25,7 +25,9 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 connected_concepts: [oral-assessment, process-oriented-assessment, academic-integrity, cs-education]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

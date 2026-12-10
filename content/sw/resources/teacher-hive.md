@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-16T19:27:35-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Jukwaa la bure la upangishaji la Tony Vincent ambapo walimu huchapisha programu za wavuti za darasani zilizozalishwa na AI, huzishiriki kwa kiungo au msimbo wa QR, na hupitia mamia ya programu zilizotengenezwa na walimu wengine."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -29,7 +29,9 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-literacy, professional-training]
+
 ---
+
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
@@ -47,4 +49,4 @@ Walimu wa K–12 ambao wametumia [[generative-ai|AI zalishi]] kujenga zana ndogo
 
 Member na Builder ni bure (Builder: programu 50, MB 50); Pro ni \$10 kwa mwezi au \$60 kwa mwaka kwa programu 500. Upatikanaji ni freemium.
 
-Faragha ndilo dai lenye nguvu zaidi, lakini huhamishia walimu uwajibikaji. Teacher Hive haiundishi akaunti za wanafunzi, haiwaombi wanafunzi taarifa za kibinafsi, na haiendeshi script za uchanganuzi au matangazo ndani ya programu zilizochapishwa. Kwa sababu programu ni za umma kwa kiungo, masharti huwafanya walimu kuwajibika kuhakikisha programu zao hazikusanyi majina, barua pepe, vitambulisho vya wanafunzi au mahali. Uzingatiaji wa upatikanaji (WCAG 2.2 AA) unahusu kurasa za Teacher Hive yenyewe, si programu zilizotengenezwa na walimu, ambazo hazijajaribiwa. Hakuna leseni ya chanzo huria iliyotajwa, na upatikanaji wa huduma na uhifadhi wa data havikuhakikishiwa.
+Faragha ndilo dai lenye nguvu zaidi, lakini huhamishia walimu uwajibikaji. Teacher Hive haiundishi akaunti za wanafunzi, haiwaombi wanafunzi taarifa za kibinafsi, na haiendeshi script za [[learning-analytics|uchanganuzi]] au matangazo ndani ya programu zilizochapishwa. Kwa sababu programu ni za umma kwa kiungo, masharti huwafanya walimu kuwajibika kuhakikisha programu zao hazikusanyi majina, barua pepe, vitambulisho vya wanafunzi au mahali. Uzingatiaji wa upatikanaji (WCAG 2.2 AA) unahusu kurasa za Teacher Hive yenyewe, si programu zilizotengenezwa na walimu, ambazo hazijajaribiwa. Hakuna leseni ya [[open-source|chanzo huria]] iliyotajwa, na upatikanaji wa huduma na uhifadhi wa data havikuhakikishiwa.

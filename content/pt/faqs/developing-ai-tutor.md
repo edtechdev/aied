@@ -1,8 +1,9 @@
 ---
 title: "Quais são as melhores práticas para desenvolver um tutor de IA eficaz?"
 created: "2026-08-29T20:36:43-04:00"
-updated: "2026-11-15T15:37:46-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer, making-ai-better-at-supporting-learning, checking-whether-educational-ai-works, designing-educational-ai-software]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 74
 type: faq
 foundations: [learner-identity]
@@ -25,7 +26,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 

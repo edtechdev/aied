@@ -1,13 +1,13 @@
 ---
 title: "OmniEdu"
 created: "2026-11-29T11:46:59-05:00"
-updated: "2026-11-29T11:46:59-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Nyílt K–12-es alapmodellek 4B, 9B és 27B paraméterrel, az utasításkeverékkel, az adatfeldolgozó folyamattal, a finomhangolási konfigurációval és egy értékelő eszközkészlettel együtt közzétéve."
 url: https://github.com/haolpku/Omni-Edu
 source_code: https://github.com/haolpku/Omni-Edu
 author: "Hao Liang, Qihan Lin, Meiyi Qiang, Linzhuang Sun, Hengyi Feng, Mingrui Chen, Sizhe Qiu and Wentao Zhang"
-resource_type: [collection of tools, dataset or benchmark]
+resource_type: [developer tool, dataset or benchmark]
 access: [free]
 license: "Apache-2.0 for the code; model weights and third-party datasets keep their own licenses"
 last_verified: "2026-11-29"
@@ -20,6 +20,7 @@ audience: [instructors, researchers, software developers]
 confidence: high
 connected_concepts: [llm-training-and-fine-tuning, open-source, curriculum-design, intelligent-tutoring, scaffolding, multimodal, benchmark]
 connected_articles: [omniedu-open-educational-foundation-models-2026]
+connected_videos: [omniedu-explained]
 contributors: [editor]
 translation_of: resources/omniedu
 source_updated: "2026-11-29T02:30:00-05:00"
@@ -29,7 +30,9 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+
 ---
+
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
@@ -45,4 +48,4 @@ Oktatóknak és kutatóknak, akik egy reprodukálható, megvizsgálható K–12-
 
 ## Megjegyzések és fenntartások
 
-A kód Apache-2.0 licencű; a súlyok és minden harmadik féltől származó adathalmaz és benchmark a saját licencét tartja meg, ezért a kereskedelmi üzembe helyezés külön felülvizsgálatot igényel. A kisebb FP8-as letöltés nem garantál alacsonyabb kiszolgálási memóriaigényt – a Transformers betöltéskor kicsomagolhatja a blokkonkénti FP8-as súlyokat, ezért mutat a repository erre a formátumra a vLLM felé, a látótorony pedig kvantálatlan marad. A szerzők kimondják, hogy a [[benchmark|benchmark]]pontszámok nem bizonyítanak tantermi tanulási nyereséget, és hogy a kimeneteket oktatói felülvizsgálatnak kell megelőznie, mielőtt következményekkel járó felhasználásra kerülnek. Saját eredményeik egyenetlenek: az állványozási nyerési arányban még mindig egy kereskedelmi modell vezet, a tudásállapot-diagnosztika pedig 54% körül tetőzik.
+A kód Apache-2.0 licencű; a súlyok és minden harmadik féltől származó adathalmaz és benchmark a saját licencét tartja meg, ezért a kereskedelmi üzembe helyezés külön felülvizsgálatot igényel. A kisebb FP8-as letöltés nem garantál alacsonyabb kiszolgálási memóriaigényt – a Transformers betöltéskor kicsomagolhatja a blokkonkénti FP8-as súlyokat, ezért mutat a repository erre a formátumra a vLLM felé, a látótorony pedig kvantálatlan marad. A szerzők kimondják, hogy a [[benchmark|benchmark]]pontszámok nem bizonyítanak tantermi [[learning-gains|tanulási nyereséget]], és hogy a kimeneteket oktatói felülvizsgálatnak kell megelőznie, mielőtt következményekkel járó felhasználásra kerülnek. Saját eredményeik egyenetlenek: az állványozási nyerési arányban még mindig egy kereskedelmi modell vezet, a tudásállapot-diagnosztika pedig 54% körül tetőzik.

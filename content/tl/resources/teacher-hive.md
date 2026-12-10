@@ -1,13 +1,13 @@
 ---
 title: "Teacher Hive"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ang libreng plataporma ng hosting ni Tony Vincent kung saan inilalathala ng mga guro ang mga web app para sa silid-aralan na nalikha ng AI, ibinabahagi ang mga ito sa link o QR code, at nagbabasa ng daan-daang app na ginawa ng ibang guro."
 url: https://teacherhive.app/
 author: "Tony Vincent"
 author_url: https://teacherhive.app/about
-resource_type: [application, collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [freemium]
 last_verified: "2026-11-10"
 foundations: [teacher-ai-competency]
@@ -25,7 +25,9 @@ connected_concepts: [teacher-ai-competency, generative-ai, vibe-coding, ai-liter
 translation_of: "resources/teacher-hive"
 source_updated: "2026-11-13T00:25:09-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
@@ -43,4 +45,4 @@ Pangunahing madla ang mga guro sa K–12 na gumamit ng [[generative-ai|generativ
 
 Libre ang Member at Builder (Builder: 50 app, 50 MB); ang Pro ay \$10 kada buwan o \$60 kada taon para sa 500 app. Freemium ang akses.
 
-Ang pribasiya ang mas matibay na pag-aangkin, ngunit inililipat nito ang pananagutan sa mga guro. Walang nilikhang account ng mag-aaral ang Teacher Hive, walang hinihinging personal na impormasyon sa mga mag-aaral, at walang pinapatakbong analytics o script ng patalastas sa loob ng mga nailathalang app. Dahil pampubliko ang mga app sa pamamagitan ng link, itinatakda ng mga tuntunin na responsibilidad ng mga guro na tiyakin na walang kinokolektang pangalan, email, student ID o lokasyon ang kanilang mga app. Ang saklaw ng accessibility (WCAG 2.2 AA) ay para sa sariling mga pahina ng Teacher Hive, hindi sa mga app na gawa ng guro, na hindi pa nasusubukan. Walang nakasaad na open-source license, at hindi ginagarantiyahan ang uptime at pagpapanatili ng datos.
+Ang pribasiya ang mas matibay na pag-aangkin, ngunit inililipat nito ang pananagutan sa mga guro. Walang nilikhang account ng mag-aaral ang Teacher Hive, walang hinihinging personal na impormasyon sa mga mag-aaral, at walang pinapatakbong [[learning-analytics|analytics]] o script ng patalastas sa loob ng mga nailathalang app. Dahil pampubliko ang mga app sa pamamagitan ng link, itinatakda ng mga tuntunin na responsibilidad ng mga guro na tiyakin na walang kinokolektang pangalan, email, student ID o lokasyon ang kanilang mga app. Ang saklaw ng accessibility (WCAG 2.2 AA) ay para sa sariling mga pahina ng Teacher Hive, hindi sa mga app na gawa ng guro, na hindi pa nasusubukan. Walang nakasaad na [[open-source|open-source]] license, at hindi ginagarantiyahan ang uptime at pagpapanatili ng datos.

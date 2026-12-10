@@ -1,7 +1,7 @@
 ---
 title: "DeepTutor"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "نسخهٔ متن‌باز چارچوب آموزش خصوصی عاملی DeepTutor: یک فضای کاری برای آموزش خصوصی، تولید پرسش، تمرین تسلط، پژوهش و مصورسازی، با حافظهٔ یادگیرندهٔ بازرسی‌پذیر."
 url: https://github.com/HKUDS/DeepTutor
@@ -18,6 +18,7 @@ level: [higher ed]
 audience: [instructors, learners, researchers, instructional designers, educational technology developers]
 confidence: high
 connected_resources: [openmaic]
+connected_videos: [deeptutor-ollama-lifelong-tutoring]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,7 +29,9 @@ connected_concepts: [agentic-ai, intelligent-tutoring, personalized-learning, ra
 translation_of: "resources/deeptutor"
 source_updated: "2026-09-20T17:30:00-04:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
+
 ---
+
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 

@@ -1,10 +1,11 @@
 ---
 title: "効果的な教育 AI ソフトウェアを設計するためのベストプラクティスとコツは何か？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [developing-ai-tutor, designing-ai-into-learning, making-ai-better-at-supporting-learning]
 connected_podcasts: [friction-is-your-friend]
+audience: [educational technology developers, software developers, instructional designers]
 weight: 64
 foundations: [learning-design]
 ethics: [accessibility, equity-in-ai-education, pedagogical-safety]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 

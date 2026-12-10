@@ -1,7 +1,7 @@
 ---
 title: "MindRouter"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang Apache-2.0 inference gateway mula sa University of Idaho na nangunguna sa isang cluster ng campus ng vLLM at Ollama GPU node sa likod ng isang OpenAI-compatible API, na nagdaragdag ng fair-share scheduling, per-user na token quota, SSO, audit logging at live na pagsubaybay sa GPU at enerhiya."
 url: https://github.com/ui-insight/MindRouter
@@ -33,7 +33,7 @@ Karamihan sa mga usapan tungkol sa AI sa kampus ay nagsisimula sa kung aling mod
 
 ## Ano ang magagawa mo rito
 
-Itutok ang isang kasangkapan sa gateway sa halip na sa endpoint ng vendor. Sa likod nito, pinangangasiwaan ng MindRouter ang mga bahaging kailangan ng isang pinagsasaluhang deployment: fair-share scheduling na may weighted deficit round robin, per-user na quota sa token at request, role-based access na may opsyonal na SSO sa pamamagitan ng Azure AD/Entra, Google, anumang OIDC provider o SAML 2.0, at buong audit logging ng mga prompt, tugon at artifact. Nag-uulat ang isang GPU sidecar agent ng utilization, memory, temperatura at kuryente ng bawat node, kaya nakikita ng administrator ang gastos sa enerhiya bawat request at maaaring maayos na i-drain ang isang backend kapag may maintenance. Saklaw nito ang higit pa sa chat: embeddings, vision, paggawa ng larawan at video, text-to-speech at speech-to-text, dokumentong OCR. Nagpapadala rin ito ng mga MCP server at agent skill para sa mga coding assistant.
+Itutok ang isang kasangkapan sa gateway sa halip na sa endpoint ng vendor. Sa likod nito, pinangangasiwaan ng MindRouter ang mga bahaging kailangan ng isang pinagsasaluhang deployment: fair-share scheduling na may weighted deficit round robin, per-user na quota sa token at request, role-based access na may opsyonal na SSO sa pamamagitan ng Azure AD/Entra, Google, anumang OIDC provider o SAML 2.0, at buong audit logging ng mga prompt, tugon at artifact. Nag-uulat ang isang GPU sidecar agent ng utilization, memory, temperatura at kuryente ng bawat node, kaya nakikita ng [[administrator|administrator]] ang gastos sa enerhiya bawat request at maaaring maayos na i-drain ang isang backend kapag may maintenance. Saklaw nito ang higit pa sa chat: embeddings, vision, paggawa ng larawan at video, [[speech-and-voice-technologies|text-to-speech]] at speech-to-text, dokumentong OCR. Nagpapadala rin ito ng mga MCP server at agent skill para sa mga coding assistant.
 
 Ang argumento para sa isang kolehiyo ay ang siyang pinangalanan ng proyekto: [[institutional-ai-infrastructure|institutional AI sovereignty]]. Nananatili ang mga prompt at dokumento sa imprastrukturang pinapatakbo ng institusyon sa halip na dumaan sa cloud ng third party, na mas madaling ipagtanggol sa faculty senate o sa isang [[privacy|privacy]] office kaysa sa isang data processing agreement sa isang vendor. Kung nananatili ang argumentong iyon ay nakasalalay sa kung may mga GPU, kuryente at kawani ang institusyon. Ginagawang mapamamahalaan ng gateway ang lokal na pagho-host, hindi murang.
 
@@ -43,4 +43,4 @@ Para sa research computing at central IT group na may umiiral nang kapasidad sa 
 
 ## Mga Tala at Paalala
 
-Libre at open source sa ilalim ng Apache-2.0, ngunit lumilipat ang gastos kaysa mawala: hardware, kuryente, at oras ng kawani para patakbuhin ang kumpol. Bata pa ang software sa pamantayan ng imprastruktura, may tatlong contributor, isang pinagmulang institusyon at mga release na may bilang na daan-daan na tag, kaya dapat subukan ito ng isang kolehiyo sa tabi ng umiiral na serbisyo sa halip na gawing tanging daan patungo sa isang modelo. Walang nakalathalang ebalwasyon ng pag-uugali ng scheduling at quota sa ilalim ng totoong kargada ng kampus sa repository; ang PEARC paper ang dapat tingnan para sa sariling pagsasalaysay ng mga may-akda.
+Libre at [[open-source|open source]] sa ilalim ng Apache-2.0, ngunit lumilipat ang gastos kaysa mawala: hardware, kuryente, at oras ng kawani para patakbuhin ang kumpol. Bata pa ang software sa pamantayan ng imprastruktura, may tatlong contributor, isang pinagmulang institusyon at mga release na may bilang na daan-daan na tag, kaya dapat subukan ito ng isang kolehiyo sa tabi ng umiiral na serbisyo sa halip na gawing tanging daan patungo sa isang modelo. Walang nakalathalang ebalwasyon ng pag-uugali ng scheduling at quota sa ilalim ng totoong kargada ng kampus sa repository; ang PEARC paper ang dapat tingnan para sa sariling pagsasalaysay ng mga may-akda.

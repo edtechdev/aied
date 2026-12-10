@@ -1,14 +1,14 @@
 ---
 title: "Primer"
 created: "2026-11-13T18:05:00-05:00"
-updated: "2026-11-13T18:05:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ウォートンの Generative AI Labs によるオープンソースのオーサリングシステム。教育者への構造化インタビューを、専用のメンター・練習・フィードバックの各エージェントを備えた、実行可能で適応型の学習シミュレーションに変えます。"
 url: https://gail.wharton.upenn.edu/primer/
 source_code: https://github.com/wharton-generative-ai-labs/primer
 author: "Wharton Generative AI Labs, University of Pennsylvania"
 author_url: https://gail.wharton.upenn.edu/
-resource_type: [developer tool]
+resource_type: [custom app builder, developer tool]
 access: [free]
 license: "MIT"
 last_verified: "2026-11-13"
@@ -27,7 +27,9 @@ ai_assist:
     date: "2026-11-13"
     agent: hermes-agent
 connected_concepts: [simulation, open-source, agentic-ai, learning-design, scaffolding, teacher-role]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
@@ -35,7 +37,7 @@ Primer は、レッスンをプログラムする代わりに AI に説明する
 
 ## できること
 
-インタビューは一度に一つの質問を進めます。レッスン、学生のレベルと事前知識、よくある誤解、教員のアプローチ、そして成功をどう評価するかです。教育者は話しても入力してもよく、シラバス、レッスンプラン、[[rubrics|ルーブリック]]をアップロードできます。返ってくるのは、目標、シナリオの流れ、登場人物、利害、適応ロジックを扱う設計文書で、教育者はレッスンプランを扱うのと同じようにそれを修正し承認します。その後、Intake、Design、Casting Director、Image Generation、Experience Builder の 5 つのエージェントが構築し、Experience Builder が 1 人の学生あるいはクラス全体向けに成果物を組み立てます。
+インタビューは一度に一つの質問を進めます。レッスン、学生のレベルと[[prior-knowledge|事前知識]]、よくある[[misconceptions|誤解]]、教員のアプローチ、そして成功をどう評価するかです。教育者は話しても入力してもよく、シラバス、レッスンプラン、[[rubrics|ルーブリック]]をアップロードできます。返ってくるのは、目標、シナリオの流れ、登場人物、利害、適応ロジックを扱う設計文書で、教育者はレッスンプランを扱うのと同じようにそれを修正し承認します。その後、Intake、Design、Casting Director、Image Generation、Experience Builder の 5 つのエージェントが構築し、Experience Builder が 1 人の学生あるいはクラス全体向けに成果物を組み立てます。
 
 実行時には 3 つのエージェントが学生に向き合います。メンターは事前知識を活性化し、誤解を表面化させます。練習エージェントはロールプレイの相手役、または教え返し（teachback）の生徒役を演じ、学生が概念を説明し、問い返されると説明を修正します。フィードバックエージェントは文字起こしに基づいて、特定の場面と、学びがシナリオの外へどう持ち越されるかを話し合います。各エージェントにはシミュレーション世界のキャラクターと、目標を追跡し証拠を集める指導レイヤーがあり、教育者は個別レポートと集計レポートを受け取ります。
 

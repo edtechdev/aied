@@ -1,13 +1,13 @@
 ---
 title: "Repertoire"
 created: "2026-11-19T10:52:00-05:00"
-updated: "2026-11-19T10:52:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Verkkosovellus vaiheittaisten tekoälytehtävien rakentamiseen, jossa opettaja määrittää mallin roolin ja opiskelijan käytön portaat ja opiskelijan henkilöllisyys pidetään poissa mallin kontekstista."
 url: https://repertoirebuilder.org/
 author: "Joseph Slade"
 author_url: https://repertoirebuilder.org/overview
-resource_type: [application]
+resource_type: [custom app builder, application]
 access: [free with account]
 last_verified: "2026-11-19"
 foundations: [learning-design]
@@ -26,25 +26,27 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [learning-design, guardrails, ai-use-disclosure]
+
 ---
+
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*
 
-Tekoälyä integroivien tehtävien rakennustyökalu, jonka Joseph Slade on kehittänyt Oregon State Universityssä ja jota ylläpitää AI Education Labs, Inc. Lähtökohta on, että vaihtoehto rajattomalle chatbotille ei ole kielto vaan rakenne: opettaja määrittää vaiheet, joiden läpi opiskelija kulkee, päättää, minkä roolin malli saa kussakin vaiheessa, ja asettaa rajat sille, kuinka paljon opiskelija voi nojata siihen. Tehtävä julkaistaan tämän jälkeen liittymislinkkinä eikä kehoteasiakirjana.
+Tekoälyä integroivien tehtävien rakennustyökalu, jonka Joseph Slade on kehittänyt Oregon State Universityssä ja jota ylläpitää AI Education Labs, Inc. Lähtökohta on, että vaihtoehto rajattomalle [[conversational-ai|chatbotille]] ei ole kielto vaan rakenne: opettaja määrittää vaiheet, joiden läpi opiskelija kulkee, päättää, minkä roolin malli saa kussakin vaiheessa, ja asettaa rajat sille, kuinka paljon opiskelija voi nojata siihen. Tehtävä julkaistaan tämän jälkeen liittymislinkkinä eikä kehoteasiakirjana.
 
 ## Mitä sillä voi tehdä
 
-- **Aseta mallin rooli tehtäväkohtaisesti.** Rakennustyökalu tarjoaa valmiit asetukset tutorille, sokraattiselle kyselijälle, palautteenantajalle ja tutkimusavustajalle sekä mukautetun kehotteen, jotta avustaja käyttäytyy tehtävän vaatimalla tavalla.
+- **Aseta mallin rooli tehtäväkohtaisesti.** Rakennustyökalu tarjoaa valmiit asetukset tutorille, [[socratic-method|sokraattiselle]] kyselijälle, palautteenantajalle ja tutkimusavustajalle sekä mukautetun kehotteen, jotta avustaja käyttäytyy tehtävän vaatimalla tavalla.
 - **Aseta portaat vaiheiden väliin.** Vaihe voi vaatia opiskelijaa perustelemaan päättelynsä ennen etenemistä, ja tekoälyapu voidaan rajata vaihekohtaisesti — käyttöliittymä näyttää jäljellä olevien käyttökertojen määrän eikä rajatonta pääsyä.
 - **Valitse työskentelyalusta.** Opiskelijat kirjoittavat asiakirjasivulla, jonka marginaalissa on kommentteja; chat- ja muistikirjanäkymät ovat käytettävissä, kun ne sopivat tehtävään sivua paremmin.
 - **Julkaise ja seuraa päättelyä, älä vain tuotosta.** Liittymislinkki ilmoittaa opiskelijat tehtävään, edistyminen tallentuu työn edetessä, ja opettaja voi lukea kunkin opiskelijan keskusteluhistorian ja viedä sen CSV- tai Markdown-muodossa.
 - **Luonnostele tekoälyllä ja viimeistele sitten.** Kokoonpano voi alkaa muutamasta kysymyksestä, ladatusta olemassa olevasta tehtävästä tai aiemmasta tehtävästä, ja opettajan puolen avustaja täyttää ensimmäisen luonnoksen.
 
-Julkaistut esimerkit vihjaavat tarkoitetusta laajuudesta: fysiikan tehtävä näytöstä ja todistajanlausunnoista, biologian harjoitus, jossa diagnosoidaan tekoälyharjoittelijan selityksen päättelyvirhe, ja psykologian tehtävä, jossa tarkistetaan, kuvaako uutinen tutkimuksen asetelmaa.
+Julkaistut esimerkit vihjaavat tarkoitetusta laajuudesta: fysiikan tehtävä näytöstä ja todistajanlausunnoista, [[biology-education|biologian]] harjoitus, jossa diagnosoidaan tekoälyharjoittelijan selityksen päättelyvirhe, ja psykologian tehtävä, jossa tarkistetaan, kuvaako uutinen tutkimuksen asetelmaa.
 
 ## Kenelle se on tarkoitettu
 
-Korkeakoulutuksen opettajille, jotka haluavat tekoälypolitiikan nojaavan [[learning-design|oppimissuunnitteluun]] — eli jotka mieluummin rajaavat, miten mallia voi käyttää tehtävän sisällä, kuin valvovat, onko sitä käytetty. Portaat ja rooliasetukset ovat [[guardrails|suojakaiteiden]] suunnitteluaikainen ilmaus, ja sovellus on suunnattu kurssityöskentelyyn eikä institutionaaliseen chat-käyttöönottoon.
+[[higher-ed|Korkeakoulutuksen]] opettajille, jotka haluavat [[educational-policy-ai|tekoälypolitiikan]] nojaavan [[learning-design|oppimissuunnitteluun]] — eli jotka mieluummin rajaavat, miten mallia voi käyttää tehtävän sisällä, kuin valvovat, onko sitä käytetty. Portaat ja rooliasetukset ovat [[guardrails|suojakaiteiden]] suunnitteluaikainen ilmaus, ja sovellus on suunnattu kurssityöskentelyyn eikä institutionaaliseen chat-käyttöönottoon.
 
 ## Huomioita ja varauksia
 

@@ -1,9 +1,10 @@
 ---
 title: "교수자가 AI 관련 개입을 평가하는 데 사용할 수 있는 측정과 연구 방법은 무엇입니까?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-11-15T15:46:45-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [does-ai-help-students-learn, checking-whether-educational-ai-works, research-gaps-aied]
+audience: [instructors, researchers, faculty developers]
 weight: 55
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
@@ -21,7 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
+
 ---
+
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 

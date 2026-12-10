@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## Što možete raditi s njom
 
-Zbirku organizira šest putova. Samostalne aplikacije za učenje jedna su usredotočena aktivnost koju student otvori, prođe kroz nju i izveze — *Pause Before You Prompt* traži kritične izvore i pitanja koja su važna prije upotrebe umjetne inteligencije, a *Sentence Sound Lab* čini duljinu rečenice čujnom. Igrovne aplikacije i simulacije idu od *Career Futures*, igre odlučivanja o izloženosti umjetnoj inteligenciji i radu koju hrane podaci u stvarnom vremenu, do *The AI Midway*, karnevala improviziranih i proturječnih odgovora visokog obrazovanja na umjetnu inteligenciju. Radovi s istraživanjem i vanjskim podacima crpe iz API-ja i arhiva: *The Complaint Atlas* čita priče o pritužbama na studentske kredite iz CFPB-a kroz Jev model tvrtke TypeSafe AI, a *Body of Evidence* pita „kako to znate?“ kroz devet sustava tijela. [[desirable-difficulties|Poželjne teškoće]] okupljaju radove koji namjerno usporavaju studente — *Omelas: The Classroom Walk*, *The Focus Classroom*, terensko izdanje Hemingwayeve *Big Two-Hearted River*. Alati za nastavnike i dizajn kolegija uključuju graditelja smjernica za zadaće koji ispisuje HTML spreman za Blackboard. [Galerija](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) dodaje pretraživanje, oznake „blizu mojoj ideji“ i obrazac za zahtjev za izradu, pa zbirka služi i kao mjesto za zaprimanje dizajnerskih zamisli.
+Zbirku organizira šest putova. Samostalne aplikacije za učenje jedna su usredotočena aktivnost koju student otvori, prođe kroz nju i izveze — *Pause Before You Prompt* traži kritične izvore i pitanja koja su važna prije upotrebe umjetne inteligencije, a *Sentence Sound Lab* čini duljinu rečenice čujnom. Igrovne aplikacije i [[simulation|simulacije]] idu od *Career Futures*, igre odlučivanja o izloženosti umjetnoj inteligenciji i radu koju hrane podaci u stvarnom vremenu, do *The AI Midway*, karnevala improviziranih i proturječnih odgovora [[higher-ed|visokog obrazovanja]] na umjetnu inteligenciju. Radovi s istraživanjem i vanjskim podacima crpe iz API-ja i arhiva: *The Complaint Atlas* čita priče o pritužbama na studentske kredite iz CFPB-a kroz Jev model tvrtke TypeSafe AI, a *Body of Evidence* pita „kako to znate?“ kroz devet sustava tijela. [[desirable-difficulties|Poželjne teškoće]] okupljaju radove koji namjerno usporavaju studente — *Omelas: The Classroom Walk*, *The Focus Classroom*, terensko izdanje Hemingwayeve *Big Two-Hearted River*. Alati za nastavnike i dizajn kolegija uključuju graditelja smjernica za zadaće koji ispisuje HTML spreman za Blackboard. [Galerija](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) dodaje pretraživanje, oznake „blizu mojoj ideji“ i obrazac za zahtjev za izradu, pa zbirka služi i kao mjesto za zaprimanje dizajnerskih zamisli.
 
 ## Za koga je
 

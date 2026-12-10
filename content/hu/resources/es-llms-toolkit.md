@@ -17,7 +17,7 @@ audience: [researchers, educational technology developers, instructional designe
 level: [middle school]
 connected_concepts: [intelligent-tutoring, llm, agentic-ai, knowledge-tracing, assessment, explainable-ai]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/es-llms-toolkit
 source_updated: "2026-11-28T05:20:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
@@ -31,7 +31,7 @@ ai_assist:
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*
 
-**ES-LLMs Research Toolkit** a [[intelligent-tutoring|intelligens tutorálás]] [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] tanulmányban leírt architektúrájának hivatalos reprodukálhatósági repozitóriuma, amely a pedagógiai döntéseket elválasztja a válasz megfogalmazásától. A kód MIT-licencű, és kutatási eszközkészletként, nem telepíthető tutorként szerveződik: tartalmazza a szabályalapú orchestrátort és a specializált ágenseket, egy 24 forgatókönyves pedagógiai biztonsági benchmarkot, egy Monte Carlo szimulátort négy szintetikus diákarchetípussal, egy több LLM-es bírát hétdimenziós rubrikával, valamint a tanulmányban használt emberi értékelési anyagokat.
+**ES-LLMs Research Toolkit** a [[intelligent-tutoring|intelligens tutorálás]] [[kadir-ensemble-specialized-llms-adaptive-tutoring-2026|Kadir (2026)]] tanulmányban leírt architektúrájának hivatalos reprodukálhatósági repozitóriuma, amely a [[pedagogy|pedagógiai]] döntéseket elválasztja a válasz megfogalmazásától. A kód MIT-licencű, és kutatási eszközkészletként, nem telepíthető tutorként szerveződik: tartalmazza a szabályalapú orchestrátort és a specializált ágenseket, egy 24 forgatókönyves [[pedagogical-safety|pedagógiai biztonsági]] benchmarkot, egy Monte Carlo [[simulation|szimulátort]] négy szintetikus diákarchetípussal, egy több LLM-es bírát hétdimenziós rubrikával, valamint a tanulmányban használt emberi értékelési anyagokat.
 
 ## Mire használható
 
@@ -39,7 +39,7 @@ A `benchmark` mappa tartalmazza a 24 forgatókönyves biztonsági készletet JSO
 
 ## Kinek szól
 
-Kutatók, akik reprodukálni vagy vitatni akarják a tanulmány összehasonlításait, és fejlesztők, akik megkötésekkel teli [[llm|LLM]] tutort építenek, és kidolgozott példát keresnek egy determinisztikus orchestrátorra, egyetlen megjelenítési lépéssel. Az oktatástervezők elolvashatják a szabályokat és rubrikákat, hogy lássák, milyen egy auditálható [[agentic-ai|többágenses]] tutorálási politika, de a repozitórium nem kurzuskész alkalmazás.
+Kutatók, akik reprodukálni vagy vitatni akarják a tanulmány összehasonlításait, és fejlesztők, akik megkötésekkel teli [[llm|LLM]] tutort építenek, és kidolgozott példát keresnek egy determinisztikus orchestrátorra, egyetlen megjelenítési lépéssel. Az oktatástervezők elolvashatják a szabályokat és [[rubrics|rubrikákat]], hogy lássák, milyen egy auditálható [[agentic-ai|többágenses]] tutorálási politika, de a repozitórium nem kurzuskész alkalmazás.
 
 ## Megjegyzések és fenntartások
 

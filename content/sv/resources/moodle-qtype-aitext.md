@@ -1,7 +1,7 @@
 ---
 title: "Moodle-frågetypen AI Text"
 created: "2026-11-12T11:32:00-05:00"
-updated: "2026-11-29T16:10:49-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En frågetyp med öppen källkod för Moodle (GPL v3) som betygsätter fritextsvar med en stor språkmodell mot en prompt per fråga och ett valfritt bedömningsschema, med OpenAI, Azure eller en självdriftad Ollama-modell, och visar AI:ns återkoppling för en mänsklig bedömare."
 url: https://github.com/marcusgreen/moodle-qtype_aitext
@@ -48,4 +48,4 @@ Moodle-administratörer och utvecklare som redan driver sajten, lärare som vill
 
 ## Noteringar och förbehåll
 
-Öppen källkod under GPL v3 eller senare, men gratis betyder inte gratis att driva: någon betalar för modellens API, och bedömningens kvalitet beror på modellval och promptdesign. Fritextsvar lämnar Moodle-servern när en extern leverantör används, så institutionens dataavtal styr vad som får skickas; den självdriftade Ollama-vägen finns för sajter som inte kan skicka studentarbete ut. Repot anger ingen publicerad noggrannhets- eller överensstämmelsestudie, så insticksmodulen bör inte införas med antagandet att LLM-bedömning motsvarar mänsklig bedömning – [[assessment-validity|validitet]] måste fastställas lokalt mot mänskliga poäng innan någon betygspoäng väger något. De medföljande beteendena är ett hårt beroende: att installera enbart frågetypen lämnar frågor utan betygsättning.
+[[open-source|Öppen källkod]] under GPL v3 eller senare, men gratis betyder inte gratis att driva: någon betalar för modellens API, och bedömningens kvalitet beror på modellval och [[prompt-engineering|promptdesign]]. Fritextsvar lämnar Moodle-servern när en extern leverantör används, så institutionens dataavtal styr vad som får skickas; den självdriftade Ollama-vägen finns för sajter som inte kan skicka studentarbete ut. Repot anger ingen publicerad noggrannhets- eller överensstämmelsestudie, så insticksmodulen bör inte införas med antagandet att [[llm|LLM]]-bedömning motsvarar mänsklig bedömning – [[assessment-validity|validitet]] måste fastställas lokalt mot mänskliga poäng innan någon betygspoäng väger något. De medföljande beteendena är ett hårt beroende: att installera enbart frågetypen lämnar frågor utan betygsättning.

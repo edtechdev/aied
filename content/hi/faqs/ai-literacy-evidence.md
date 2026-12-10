@@ -1,9 +1,10 @@
 ---
 title: "उच्च शिक्षा में एआई साक्षरता हस्तक्षेपों पर क्या प्रमाण हैं?"
 created: "2026-08-24T09:52:00-04:00"
-updated: "2026-11-15T16:08:33-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
+audience: [instructors, researchers, administrators]
 weight: 50
 foundations: [ai-literacy]
 assessment: [educational-measurement]
@@ -22,7 +23,9 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+
 ---
+
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 

@@ -1,14 +1,14 @@
 ---
 title: "Agentic Builds"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Isang bukas na istante ng mga app para sa silid-aralan na ginawa sa pamamagitan ng pag-uutos sa isang coding agent, inayos sa anim na landas ng pagtuturo na may mas buong galeriya ng 35 build sa likuran — bawat app ay nagsisimula sa isang suliranin sa pagtuturo at may kasamang sariling AI disclosure."
 url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -27,7 +27,9 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 translation_of: "resources/agentic-builds"
 source_updated: "2026-11-13T12:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+
 ---
+
 
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
 
@@ -35,7 +37,7 @@ translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi 
 
 ## Ano ang magagawa mo rito
 
-Anim na landas ang nag-aayos ng koleksiyon. Ang mga stand-alone na app sa pagkatuto ay isang nakapukos na gawain na binubuksan, ginagawa at ini-export ng mag-aaral — ang *Pause Before You Prompt* ay humihingi ng kritikal na pinagmulan at ng mga tanong na mahalaga bago gumamit ng AI, at ginagawang naririnig ng *Sentence Sound Lab* ang haba ng pangungusap. Ang mga gamified na app at simulasyon ay mula sa *Career Futures*, isang laro ng desisyon tungkol sa pagkakalantad sa AI at paggawa na pinapakain ng live na datos, hanggang sa *The AI Midway*, isang karnabal ng madalian at magkakasalungat na tugon ng mas mataas na edukasyon sa AI. Ang mga build para sa pananaliksik at panlabas na datos ay humihithit mula sa mga API at archive: binabasa ng *The Complaint Atlas* ang mga salaysay ng reklamo sa student loan ng CFPB sa pamamagitan ng Jev model ng TypeSafe AI, at tinatanong ng *Body of Evidence* ang "paano mo nalaman iyon?" sa siyam na sistema ng katawan. Tinipon ng [[desirable-difficulties|mga kanais-nais na kahirapan]] ang mga build na sadyang nagpapabagal sa mga mag-aaral — *Omelas: The Classroom Walk*, *The Focus Classroom*, isang field edition ng *Big Two-Hearted River* ni Hemingway. Kasama sa mga kasangkapan para sa fakulti at sa disenyo ng kurso ang isang tagabuo ng mga patnubay sa takdang-aralin na naglalabas ng HTML na handa para sa Blackboard. Nagdaragdag ang [galeriya](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) ng paghahanap, mga tag na "malapit sa aking ideya" at isang form sa paghingi ng build, kaya nagsisilbi rin ang koleksiyon bilang pasukan sa disenyo.
+Anim na landas ang nag-aayos ng koleksiyon. Ang mga stand-alone na app sa pagkatuto ay isang nakapukos na gawain na binubuksan, ginagawa at ini-export ng mag-aaral — ang *Pause Before You Prompt* ay humihingi ng kritikal na pinagmulan at ng mga tanong na mahalaga bago gumamit ng AI, at ginagawang naririnig ng *Sentence Sound Lab* ang haba ng pangungusap. Ang mga gamified na app at [[simulation|simulasyon]] ay mula sa *Career Futures*, isang laro ng desisyon tungkol sa pagkakalantad sa AI at paggawa na pinapakain ng live na datos, hanggang sa *The AI Midway*, isang karnabal ng madalian at magkakasalungat na tugon ng [[higher-ed|mas mataas na edukasyon]] sa AI. Ang mga build para sa pananaliksik at panlabas na datos ay humihithit mula sa mga API at archive: binabasa ng *The Complaint Atlas* ang mga salaysay ng reklamo sa student loan ng CFPB sa pamamagitan ng Jev model ng TypeSafe AI, at tinatanong ng *Body of Evidence* ang "paano mo nalaman iyon?" sa siyam na sistema ng katawan. Tinipon ng [[desirable-difficulties|mga kanais-nais na kahirapan]] ang mga build na sadyang nagpapabagal sa mga mag-aaral — *Omelas: The Classroom Walk*, *The Focus Classroom*, isang field edition ng *Big Two-Hearted River* ni Hemingway. Kasama sa mga kasangkapan para sa fakulti at sa disenyo ng kurso ang isang tagabuo ng mga patnubay sa takdang-aralin na naglalabas ng HTML na handa para sa Blackboard. Nagdaragdag ang [galeriya](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html) ng paghahanap, mga tag na "malapit sa aking ideya" at isang form sa paghingi ng build, kaya nagsisilbi rin ang koleksiyon bilang pasukan sa disenyo.
 
 ## Para kanino ito
 

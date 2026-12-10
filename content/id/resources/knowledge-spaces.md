@@ -16,7 +16,7 @@ audience: [instructors, instructional designers, educational technology develope
 level: [higher ed]
 connected_concepts: [adaptive-learning, knowledge-graph, assessment, personalized-learning, learning-analytics, curriculum-design, intelligent-tutoring]
 created: "2026-11-28T18:30:00-05:00"
-updated: "2026-11-28T18:30:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 translation_of: resources/knowledge-spaces
 source_updated: "2026-11-27T14:35:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
@@ -34,7 +34,7 @@ ai_assist:
 
 ## Apa yang dapat Anda lakukan dengannya
 
-Empat fase mengorganisasi skill-skill itu. Analisis domain mengekstrak butir dan menguraikan tujuan pembelajaran; konstruksi struktur membangun relasi prasyarat dan menyebutkan keadaan layak, tepi, dan jalur belajar; aplikasi mencakup asesmen adaptif dengan BLIM atau PoLIM, pembuatan materi terpersonalisasi, dan perencanaan kuliah tepat waktu; pemeliharaan memperbarui struktur ketika kurikulum berubah. Satu skill validasi memeriksa sifat matematis dan pendidikan sebelum struktur dipakai. Proyek ini mendasarkan pipeline pada Knowledge Space Theory, KST berbasis kompetensi, Analisis Konsep Formal, dan Evidence-Centered Design, dengan bibliografi lebih dari 60 rujukan.
+Empat fase mengorganisasi skill-skill itu. Analisis domain mengekstrak butir dan menguraikan tujuan pembelajaran; konstruksi struktur membangun relasi prasyarat dan menyebutkan keadaan layak, tepi, dan jalur belajar; aplikasi mencakup asesmen adaptif dengan BLIM atau PoLIM, pembuatan materi terpersonalisasi, dan perencanaan kuliah tepat waktu; pemeliharaan memperbarui struktur ketika [[curriculum-design|kurikulum]] berubah. Satu skill validasi memeriksa sifat matematis dan pendidikan sebelum struktur dipakai. Proyek ini mendasarkan pipeline pada Knowledge Space Theory, KST berbasis kompetensi, Analisis Konsep Formal, dan Evidence-Centered Design, dengan bibliografi lebih dari 60 rujukan.
 
 ## Untuk siapa
 

@@ -1,7 +1,7 @@
 ---
 title: "Learning Commons"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T04:49:27-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Eğitim ürünleri için açık YZ altyapısı: standartlar ve müfredatlar üzerine bir bilgi grafiği, LLM çıktısını puanlamaya yönelik değerlendiriciler, öğretmen iş akışları için modelden bağımsız ajan becerileri ve müfredatları bir öğrenme yönetim sistemine yükleyen Curriculum Sync."
 url: https://learningcommons.org/
@@ -39,7 +39,7 @@ connected_concepts: [curriculum-design, open-source, educational-nlp, agentic-ai
 
 **Üretilen çıktıyı öğrenciler görmeden puanlayın.** **Değerlendiriciler**, [[llm|LLM çıktısının]] niteliklerini ölçer — metin karmaşıklığı, [[feedback|geri bildirim]], standartlara hizalama ve dayanıklı beceriler — ve npm ile PyPI'da Python ve TypeScript SDK'ları olarak yayımlanır. Pratikte bir istem ya da model değiştiğinde regresyon kontrolü, aday modeller arasında karşılaştırma ya da üretilen öğeler ve açıklamalar üzerinde filtre olarak çalışırlar.
 
-**Bir öğretmen iş akışını paketleyin.** **Agent Skills**, talimatları, başvuru kaynaklarını ve koruma kurallarını açık ve modelden bağımsız bir biçimde paketler: anlamayı kontrol etme, katmanlı ders farklılaştırma, standartlarla hizalı ders planı ve derse hazırlık. Bir ajan çerçevesine bırakılabilir ya da güvenilir bir sınıf iş akışının ne kadar yapıya ihtiyaç duyduğuna dair işlenmiş şablonlar olarak okunabilir.
+**Bir öğretmen iş akışını paketleyin.** **Agent Skills**, talimatları, başvuru kaynaklarını ve [[guardrails|koruma kurallarını]] açık ve modelden bağımsız bir biçimde paketler: anlamayı kontrol etme, katmanlı ders farklılaştırma, standartlarla hizalı ders planı ve derse hazırlık. Bir ajan çerçevesine bırakılabilir ya da güvenilir bir sınıf iş akışının ne kadar yapıya ihtiyaç duyduğuna dair işlenmiş şablonlar olarak okunabilir.
 
 **Bir müfredatı öğrenme yönetim sistemine taşıyın.** Curriculum Sync, bir standartlar haritasını bir dersin LMS'te gerçekten kullanabileceği bir şeye dönüştüren platform adımıdır.
 

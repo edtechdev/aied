@@ -7,7 +7,7 @@ url: https://marcwatkins.org/builds/
 source_code: https://github.com/mwatkins03-netizen?tab=repositories
 author: "Marc Watkins"
 author_url: https://marcwatkins.org/about/
-resource_type: [collection of tools]
+resource_type: [app gallery, collection of tools]
 access: [free]
 last_verified: "2026-11-13"
 foundations: [learning-design, agentic-ai]
@@ -26,7 +26,9 @@ ai_assist:
     date: "2026-11-16"
     agent: hermes-agent
 connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agentic-ai, generative-ai, simulation]
+
 ---
+
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
@@ -34,7 +36,7 @@ connected_concepts: [vibe-coding, learning-design, desirable-difficulties, agent
 
 ## できること
 
-コレクションは 6 つの経路で整理されています。単独の学習アプリは、学生が開き、取り組み、書き出せる 1 つの焦点を絞った活動です。*Pause Before You Prompt* は AI を使う前に重要な情報源と問うべき質問を求め、*Sentence Sound Lab* は文の長さを聴いて分かるようにします。ゲーム化されたアプリとシミュレーションは、AI への露出と労働を扱いリアルタイムのデータで動く意思決定ゲーム *Career Futures* から、高等教育のその場しのぎで矛盾した AI への対応をカーニバルにした *The AI Midway* まで及びます。調査と外部データのビルドは API とアーカイブから引きます。*The Complaint Atlas* は CFPB の学生ローン苦情の語りを TypeSafe AI の Jev モデルで読み、*Body of Evidence* は 9 つの身体システムにわたって「どうしてそれが分かるのか」を問います。[[desirable-difficulties|望ましい困難]]は、学生を意図的に立ち止まらせるビルドを集めています。*Omelas: The Classroom Walk*、*The Focus Classroom*、ヘミングウェイの *Big Two-Hearted River* のフィールド版です。教員とコース設計のツールには、Blackboard 対応の HTML を出力する課題ガイドラインのビルダーがあります。[ギャラリー](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html)は検索、「自分のアイデアに近い」タグ、ビルド依頼フォームを加えており、コレクションは設計の受け付け口も兼ねています。
+コレクションは 6 つの経路で整理されています。単独の学習アプリは、学生が開き、取り組み、書き出せる 1 つの焦点を絞った活動です。*Pause Before You Prompt* は AI を使う前に重要な情報源と問うべき質問を求め、*Sentence Sound Lab* は文の長さを聴いて分かるようにします。ゲーム化されたアプリと[[simulation|シミュレーション]]は、AI への露出と労働を扱いリアルタイムのデータで動く意思決定ゲーム *Career Futures* から、[[higher-ed|高等教育]]のその場しのぎで矛盾した AI への対応をカーニバルにした *The AI Midway* まで及びます。調査と外部データのビルドは API とアーカイブから引きます。*The Complaint Atlas* は CFPB の学生ローン苦情の語りを TypeSafe AI の Jev モデルで読み、*Body of Evidence* は 9 つの身体システムにわたって「どうしてそれが分かるのか」を問います。[[desirable-difficulties|望ましい困難]]は、学生を意図的に立ち止まらせるビルドを集めています。*Omelas: The Classroom Walk*、*The Focus Classroom*、ヘミングウェイの *Big Two-Hearted River* のフィールド版です。教員とコース設計のツールには、Blackboard 対応の HTML を出力する課題ガイドラインのビルダーがあります。[ギャラリー](https://mwatkins03-netizen.github.io/The-Grove-Lab/gallery.html)は検索、「自分のアイデアに近い」タグ、ビルド依頼フォームを加えており、コレクションは設計の受け付け口も兼ねています。
 
 ## 対象となる人
 

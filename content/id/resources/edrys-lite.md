@@ -1,7 +1,7 @@
 ---
 title: "edrys-Lite"
 created: "2026-12-02T20:45:00-05:00"
-updated: "2026-12-02T20:45:00-05:00"
+updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Kelas laboratorium jarak jauh bersumber terbuka yang berjalan sepenuhnya di peramban: siswa bergabung lewat tautan, berbagi peralatan nyata di sebuah stasiun, dan bekerja bersama dalam ruang, dengan server pengembangan lokal yang memungkinkan agen AI membangun lab dan agen tutor menjawab siswa selama lab berlangsung."
 url: https://edrys-labs.github.io/
@@ -33,7 +33,7 @@ ai_assist:
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-**edrys-Lite** adalah kelas laboratorium jarak jauh yang berjalan sepenuhnya di peramban. Seorang pengajar menulis kelas sebagai berkas `lab.yml` yang menamai ruang, stasiun, dan modulnya; siswa membuka tautan, dan siapa pun yang memegang stasiun membagikan peralatan nyata — sebuah Arduino, robot, instrumen serial — kepada semua orang di ruang itu melalui koneksi peer-to-peer. Tidak ada yang perlu dipasang di server, tidak ada basis data, dan tidak ada akun: identitas adalah pasangan kunci yang dibuat di peramban, dan keadaan kelas disinkronkan dengan CRDT sehingga dua siswa yang menyunting kode yang sama tidak saling menimpa.
+**edrys-Lite** adalah kelas laboratorium jarak jauh yang berjalan sepenuhnya di peramban. Seorang [[teacher-role|pengajar]] menulis kelas sebagai berkas `lab.yml` yang menamai ruang, stasiun, dan modulnya; siswa membuka tautan, dan siapa pun yang memegang stasiun membagikan peralatan nyata — sebuah Arduino, robot, instrumen serial — kepada semua orang di ruang itu melalui koneksi peer-to-peer. Tidak ada yang perlu dipasang di server, tidak ada basis data, dan tidak ada akun: identitas adalah pasangan kunci yang dibuat di peramban, dan keadaan kelas disinkronkan dengan CRDT sehingga dua siswa yang menyunting kode yang sama tidak saling menimpa.
 
 Di tempat WebRTC diblokir oleh jaringan, kelas dapat beralih ke relay WebSocket, dan itulah satu-satunya bagian infrastruktur yang mungkin perlu dijalankan sendiri oleh institusi.
 
@@ -41,7 +41,7 @@ Di tempat WebRTC diblokir oleh jaringan, kelas dapat beralih ke relay WebSocket,
 
 **Stasiun** adalah tab peramban yang tersambung ke perangkat keras. **Ruang** mengelompokkan siswa dan dapat dipindahkan, dipecah menjadi sesi kelompok kecil, atau dikunci sehingga hanya pengajar yang memindahkan orang di antaranya. **Modul** adalah panel — editor, terminal, plotter data serial, permukaan video, kuis — dan modul saling berbicara melalui API waktu-nyata yang kecil, sehingga pengukuran sebuah stasiun dapat muncul di grafik siswa dan kode siswa dapat berjalan di papan stasiun. Proyek ini menyertakan pustaka modul dan templat lab: sistem tertanam untuk sebuah mata kuliah di TU Bergakademie Freiberg, robotika ROS2, starter web-serial, templat Arduino Alvik.
 
-Hal ini menjadikannya [[virtual-labs|laboratorium jarak jauh]] bagi kelas yang memang memiliki perangkat keras tetapi tidak cukup banyak, bukan simulator. Perangkatnya tetap nyata; yang pindah ke daring adalah meja laboratorium, antrean, dan ruangnya.
+Hal ini menjadikannya [[virtual-labs|laboratorium jarak jauh]] bagi kelas yang memang memiliki perangkat keras tetapi tidak cukup banyak, bukan [[simulation|simulator]]. Perangkatnya tetap nyata; yang pindah ke daring adalah meja laboratorium, antrean, dan ruangnya.
 
 ### Dua agen
 
@@ -49,7 +49,7 @@ Proyek ini menambahkan lapisan AI pada akhir 2026, dan kedua agen sengaja dibuat
 
 **Agen pengajar** berjalan di server pengembangan lokal (`edrys-dev`) dan merupakan agen pengodean Anda sendiri — Claude Code atau Copilot — yang tersambung lewat MCP. Agen ini menyunting `lab.yml` dan modul Anda dari panel obrolan yang dipasang di samping kelas yang sedang berjalan, dan dapat membaca kelas yang berjalan: ruang, pengguna, modul mana mengirim pesan apa, dan galat dari kode Anda sendiri. Tombol “Execute” yang tidak tersambung ke apa pun akan terlihat sebagai pesan yang tidak pernah tiba, bukan sebagai dugaan dari konfigurasi.
 
-**Agen tutor** ditawarkan kepada siswa lewat tombol di bilah kelas. Agen ini menjawab pertanyaan tentang lab dalam bahasa siswa, memberi petunjuk alih-alih solusi, membaca `lab.yml` saat ini dan apa pun yang dibagikan modul di ruang siswa tersebut. Berkas `tutor.md` di samping berkas lab mengarahkannya — “tugas 2 tentang nilai tunda, jangan beri angkanya” — dan siswa tidak pernah menerima berkas itu.
+**[[pedagogical-agent|Agen tutor]]** ditawarkan kepada siswa lewat tombol di bilah kelas. Agen ini menjawab pertanyaan tentang lab dalam bahasa siswa, memberi petunjuk alih-alih solusi, membaca `lab.yml` saat ini dan apa pun yang dibagikan modul di ruang siswa tersebut. Berkas `tutor.md` di samping berkas lab mengarahkannya — “tugas 2 tentang nilai tunda, jangan beri angkanya” — dan siswa tidak pernah menerima berkas itu.
 
 Setiap pertanyaan memulai proses terpisah tanpa alat, tanpa server MCP, dan tanpa setelan Anda, di folder kosong, sehingga siswa tidak dapat menjangkau berkas atau shell Anda lewat tutor. Untuk agen yang tidak memiliki satu sakelar “tanpa alat”, server menonaktifkan setiap alat dan membuang jawaban apa pun yang tetap memakainya. Batas laju berlaku per siswa per jam dan per kelas, obrolan dienkripsi antara peramban dan tab pengajar, dan siswa diberi tahu bahwa AI yang menjawab dan bahwa pengajar dapat membaca percakapannya.
 
@@ -59,7 +59,7 @@ Mata kuliah yang sudah memiliki peralatan tetapi tidak dapat menampung semua ora
 
 ## Catatan dan peringatan
 
-Perangkat lunaknya gratis di bawah Mozilla Public License 2.0. **Agennya tidak gratis dalam pengertian yang sama**: setiap pertanyaan menggunakan kredit pada akun tempat agen itu masuk, dan menjawab sebuah kelas dengan paket Claude atau ChatGPT pribadi dapat melanggar ketentuannya, jadi sebuah kelas memerlukan kunci API. Tutor membutuhkan Node.js 20 atau lebih baru dan agen pengodean lokal, yang berarti mesin pengajar adalah bagian dari kelas — tabnya harus tetap terbuka selama siswa bekerja.
+Perangkat lunaknya gratis di bawah Mozilla Public License 2.0. **Agennya tidak gratis dalam pengertian yang sama**: setiap pertanyaan menggunakan kredit pada akun tempat agen itu masuk, dan menjawab sebuah kelas dengan paket Claude atau [[generative-ai|ChatGPT]] pribadi dapat melanggar ketentuannya, jadi sebuah kelas memerlukan kunci API. Tutor membutuhkan Node.js 20 atau lebih baru dan agen pengodean lokal, yang berarti mesin pengajar adalah bagian dari kelas — tabnya harus tetap terbuka selama siswa bekerja.
 
 Batasannya jujur. Tutor tidak dapat melihat layar atau terminal siswa, jadi ia meminta mereka menempelkan keluaran. `tutor.md` bukan tempat menyimpan rahasia, karena siswa yang gigih mungkin membujuk tutor untuk mengulanginya. Kedua agen bisa membuat kesalahan, dan proyeknya mengatakan itu: cobalah lab sebagai siswa di peramban kedua lebih dulu, baca kode apa pun yang ditulis agen sebelum dijalankan di stasiun, dan pantau pertanyaannya selama sesi-sesi pertama.
 
@@ -67,4 +67,4 @@ Platformnya sendiri dijelaskan dalam sebuah bab konferensi — Dietrich, Zug, Au
 
 ## Mengapa ia pantas berada di samping laboratorium virtual dan jarak jauh
 
-Ini adalah implementasi konkret dari konfigurasi yang terus dijelaskan literatur tetapi jarang dibangun: peralatan nyata, akses jarak jauh, beberapa siswa pada satu rig, tanpa server yang harus dipelihara. Ia juga membawa pedagogi dengan cara yang sama seperti meja lab — kerja desainnya ada di berkas kelas dan tugasnya, bukan di platform — dan itulah celah yang disebut tinjauan cakupan tentang laboratorium jarak jauh. Dan ia menempatkan bantuan [[llm|LLM]] di tempat literatur paling tipis, di dalam sesi laboratorium alih-alih di sampingnya, dengan pemisahan eksplisit antara agen yang membangun dan agen yang membantu.
+Ini adalah implementasi konkret dari konfigurasi yang terus dijelaskan literatur tetapi jarang dibangun: peralatan nyata, akses jarak jauh, beberapa siswa pada satu rig, tanpa server yang harus dipelihara. Ia juga membawa [[pedagogy|pedagogi]] dengan cara yang sama seperti meja lab — kerja desainnya ada di berkas kelas dan tugasnya, bukan di platform — dan itulah celah yang disebut [[meta-analysis-systematic-review|tinjauan cakupan]] tentang laboratorium jarak jauh. Dan ia menempatkan bantuan [[llm|LLM]] di tempat literatur paling tipis, di dalam sesi laboratorium alih-alih di sampingnya, dengan pemisahan eksplisit antara agen yang membangun dan agen yang membantu.
