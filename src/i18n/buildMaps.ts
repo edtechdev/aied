@@ -16,6 +16,7 @@
  */
 import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
+import { isLeanWeb } from './webMode';
 
 function readJson<T>(name: string): T | null {
   const path = resolve(process.cwd(), name);
@@ -38,14 +39,22 @@ export interface NewsIssue {
 
 let newsCache: Record<string, Record<string, NewsIssue>> | undefined;
 
-/** `<locale>` → every site-relative route that has a translated page there. */
+/**
+ * `<locale>` → every site-relative route that has a translated page there.
+ *
+ * Always empty in lean mode: the maps describe the whole content tree, and the
+ * lean build publishes none of those translated routes, so consuming them would
+ * advertise pages that do not exist in `dist/`.
+ */
 export function wholeTranslationMap(): Record<string, string[]> {
+  if (isLeanWeb) return {};
   routesCache ??= readJson<Record<string, string[]>>('.translation-map.json') ?? {};
   return routesCache;
 }
 
-/** `<locale>` → `{'<collection>/<slug>': translated title}`. */
+/** `<locale>` → `{'<collection>/<slug>': translated title}`. Empty in lean mode. */
 export function wholeTitles(): Record<string, Record<string, string>> {
+  if (isLeanWeb) return {};
   titlesCache ??= readJson<Record<string, Record<string, string>>>('.titles-map.json') ?? {};
   return titlesCache;
 }
@@ -56,6 +65,7 @@ export function wholeTitles(): Record<string, Record<string, string>> {
  * so the pass that writes a locale's copy usually did not hold that locale.
  */
 export function wholeNewsletters(): Record<string, Record<string, NewsIssue>> {
+  if (isLeanWeb) return {};
   newsCache ??= readJson('.newsletters-map.json') ?? {};
   return newsCache;
 }

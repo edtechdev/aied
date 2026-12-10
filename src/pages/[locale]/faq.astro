@@ -3,8 +3,12 @@
 // Copy comes from src/i18n/pages/faq.<locale>.ts.
 import { NON_DEFAULT_LOCALES } from '../../i18n/config';
 import FaqPage from '../../components/pages/FaqPage.astro';
+import { isLeanWeb } from '../../i18n/webMode';
 
+// Lean mode publishes the locale landing pages only (see src/i18n/webMode.ts):
+// every other locale route is left unbuilt so the Pages artifact stays small.
 export function getStaticPaths() {
+  if (isLeanWeb) return [];
   return NON_DEFAULT_LOCALES.map((locale) => ({ params: { locale } }));
 }
 

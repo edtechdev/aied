@@ -1,0 +1,143 @@
+---
+/**
+ * Reader-initiated translation for the lean (English-first) build.
+ *
+ * Why this exists: the temporary Pages build publishes the English corpus and a
+ * locale landing page per configured language, and no translated detail pages.
+ * Readers still need a way to read an article in Spanish or Arabic, so the site
+ * offers GTranslate's free widget.
+ *
+ * Two rules shape the markup:
+ *
+ * 1. Nothing third-party loads until the reader asks for it. The script is
+ *    appended on the button's first click, not in <head>, so a visitor who never
+ *    touches the widget talks to no third party and gets no extra bytes.
+ * 2. No explanatory paragraphs under the button: the block is a heading, one
+ *    line of copy and the button. A failed load is reported on the button
+ *    itself, so the widget never leaves a dead control behind.
+ *
+ * GTranslate's free widget translates on the fly in the browser: it does not
+ * create localized URLs and does not add hreflang alternates, which is exactly
+ * the trade-off this temporary build documents in
+ * docs/temporary-localization-publishing.md.
+ */
+import { LOCALES } from '../i18n/config';
+
+// GTranslate names the Chinese scripts differently from this site's locale codes.
+const GT_CODE: Record<string, string> = { zh: 'zh-CN', 'zh-hant': 'zh-TW' };
+const languages = LOCALES.map((l) => GT_CODE[l.code] ?? l.code);
+---
+
+<section class="gtranslate-block" aria-labelledby="gtranslate-heading" data-gtranslate>
+  <h2 id="gtranslate-heading" class="gtranslate-heading">Translate this page</h2>
+  <p class="gtranslate-copy">
+    This page is published in English. To read it in another language, use the
+    free GTranslate widget below, or your browser's own translation.
+  </p>
+
+  <div class="gtranslate-actions">
+    <button type="button" class="gtranslate-button" data-gtranslate-start>
+      Choose a language
+    </button>
+    <div class="gtranslate_wrapper gtranslate-wrapper" data-gtranslate-wrapper></div>
+  </div>
+</section>
+
+<script is:inline define:vars={{ languages: languages }}>
+  // Loaded once, on the reader's click. No tracking, no autoplay, no redirect.
+  (() => {
+    const section = document.querySelector('[data-gtranslate]');
+    if (!section) return;
+    const button = section.querySelector('[data-gtranslate-start]');
+    let started = false;
+
+    function markUntranslatable() {
+      // Math, code, identifiers and DOIs must survive translation verbatim.
+      const selector = 'pre, code, .katex, .math, [data-notranslate], .citation-block';
+      document.querySelectorAll(selector).forEach((el) => {
+        el.setAttribute('translate', 'no');
+        el.classList.add('notranslate');
+      });
+    }
+
+    function start() {
+      if (started) return;
+      started = true;
+      window.gtranslateSettings = {
+        default_language: 'en',
+        languages: languages,
+        wrapper_selector: '[data-gtranslate-wrapper]',
+        switcher_horizontal_position: 'inline',
+        native_language_names: 1,
+        flag_style: '2d',
+      };
+      const script = document.createElement('script');
+      script.src = 'https://cdn.gtranslate.net/widgets/latest/dropdown.js';
+      script.defer = true;
+      script.onerror = () => {
+        // Report the failure on the control itself and let the reader retry.
+        started = false;
+        button.disabled = false;
+        button.textContent = 'Translation unavailable, try again';
+        button.removeAttribute('aria-expanded');
+      };
+      script.onload = () => {
+        markUntranslatable();
+        // The dropdown replaces the button once it renders; leaving a dead
+        // "loading" control beside it is clutter.
+        button.hidden = true;
+      };
+      document.head.appendChild(script);
+      button.setAttribute('aria-expanded', 'true');
+      button.textContent = 'Translation menu loading…';
+      button.disabled = true;
+      setTimeout(markUntranslatable, 1500);
+    }
+
+    button.addEventListener('click', start);
+    // The menu is also offered to keyboard users through the button only: no
+    // focus trap, no hover-only affordance.
+  })();
+</script>
+
+<style>
+  .gtranslate-block {
+    margin: 2rem 0 1rem 0;
+    padding: 1rem 1.1rem;
+    border: 1px solid var(--muted-border-color, #d4d4d4);
+    border-radius: 8px;
+    background: var(--card-background-color, transparent);
+    font-size: 0.92rem;
+  }
+  .gtranslate-heading {
+    margin: 0 0 0.4rem 0;
+    font-size: 1rem;
+  }
+  .gtranslate-copy {
+    margin: 0 0 0.7rem 0;
+    color: var(--muted-color);
+  }
+  .gtranslate-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 0.6rem;
+  }
+  .gtranslate-button {
+    font: inherit;
+    padding: 0.35rem 0.8rem;
+    border-radius: 6px;
+    border: 1px solid var(--muted-border-color, #d4d4d4);
+    background: var(--card-background-color, #fff);
+    color: inherit;
+    cursor: pointer;
+  }
+  .gtranslate-button:hover {
+    border-color: var(--primary, #0172ad);
+  }
+  .gtranslate-button:focus-visible {
+    outline: 2px solid var(--primary, #0172ad);
+    outline-offset: 2px;
+  }
+</style>

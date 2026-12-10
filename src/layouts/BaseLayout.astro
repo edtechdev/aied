@@ -12,6 +12,8 @@ import FaqSidebarList from '../components/FaqSidebarList.astro';
 import PrevNextNav from '../components/PrevNextNav.astro';
 import InstallPrompt from '../components/InstallPrompt.astro';
 import LanguageSwitcher from '../components/LanguageSwitcher.astro';
+import GTranslateWidget from '../components/GTranslateWidget.astro';
+import { isLeanWeb } from '../i18n/webMode';
 import PublicDomainMark from '../components/PublicDomainMark.astro';
 import { localeDir, hasTranslation, DEFAULT_LOCALE } from '../i18n/config';
 import { hasPageCopy, type PageKey } from '../i18n';
@@ -1934,6 +1936,11 @@ const recentConceptItems = recentConcepts.map(c => {
         <a href={`${siteConfig.basePath}/rss.xml`}><Fragment set:html={rssIcon(14)} />{chrome.rss}</a>
       </div>
     </div>
+    {isLeanWeb && (
+      <div class="container">
+        <GTranslateWidget />
+      </div>
+    )}
     <div class="container">
       <footer class="site-footer">
         <!-- Visual badge: the CC0 public-domain mark (an inline SVG, so it takes

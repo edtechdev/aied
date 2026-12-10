@@ -23,6 +23,7 @@
  * content — no code change.
  */
 import siteConfig from '../config/siteConfig';
+import { isLeanWeb } from './webMode';
 
 export const I18N = siteConfig.i18n;
 export const DEFAULT_LOCALE = I18N.defaultLocale;
@@ -30,8 +31,17 @@ export const LOCALES = I18N.locales;
 export const LOCALE_CODES = LOCALES.map((l) => l.code);
 export const NON_DEFAULT_LOCALES = LOCALE_CODES.filter((c) => c !== DEFAULT_LOCALE);
 
-/** Routes that exist as real page-level translations today, one route per page. */
-export const TRANSLATED_ROUTES = ['/', '/ai', '/search', '/resources', '/journal', '/faq', '/concepts', '/news'] as const;
+/**
+ * Routes that exist as real page-level translations today, one route per page.
+ *
+ * In lean mode only the locale landing pages are published, so only `/` counts
+ * as translated: every other route must keep its English URL, or the chrome
+ * (sidebar, type buttons, header icons) would link readers at locale URLs that
+ * the lean build deliberately does not generate.
+ */
+export const TRANSLATED_ROUTES: readonly string[] = isLeanWeb
+  ? ['/']
+  : ['/', '/ai', '/search', '/resources', '/journal', '/faq', '/concepts', '/news'];
 
 export type Locale = string;
 

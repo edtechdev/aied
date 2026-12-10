@@ -77,7 +77,16 @@ jobs:
       # limit and no single page is malformed. build-site-sharded.sh builds two
       # halves that each fit under the ceiling, merges them, and then runs the
       # search index and service worker over the merged output.
-      - run: bash tooling/scripts/build-site-sharded.sh
+      # TEMPORARY (2026-12-10): pages deploys of the full multilingual site
+      # stalled in `syncing_files` — 2,450 MB across 38,065 files against a 1 GB
+      # published-site ceiling — and the deploy action's 10-minute cap aborted
+      # every attempt. The lean build publishes the English corpus plus one
+      # landing page per configured locale. See
+      # docs/temporary-localization-publishing.md. Restore
+      # build-site-sharded.sh once the full site fits the ceiling again; the
+      # full multilingual build stays available locally and is what the
+      # offline-edition exporters use.
+      - run: bash tooling/scripts/build-site-lean.sh
         env:
           NODE_OPTIONS: --max-old-space-size=8192
       - name: Verify output
@@ -89,6 +98,13 @@ jobs:
           # PWA: manifest + service worker must be present
           test -f dist/manifest.webmanifest
           test -f dist/sw.js
+          # Lean mode: the locale landing pages exist, translated detail routes
+          # must not, or the build has quietly gone back to publishing 19k pages.
+          test -f dist/es/index.html
+          test -f dist/ar/index.html
+          test ! -e dist/es/concepts
+          test ! -e dist/es/articles
+          test ! -e dist/ar/news
       - name: Report build size
         id: size
         # Keep the report even when the reporter itself finds an invalid
@@ -116,6 +132,13 @@ jobs:
       - name: Fail if the build-size report is invalid
         if: steps.size.outcome == 'failure'
         run: exit 1
+      - name: Check the lean Pages budget
+        # Policy gate for the temporary lean build: 750 MB published / under the
+        # 1 GB Pages ceiling, with the file count reported against its target.
+        run: |
+          python3 tooling/scripts/check-pages-budget.py \
+            --report reports/build-size/report.json \
+            --config tooling/build-size-budget.json
       # One packaging operation, one Pages artifact. The deploy job only
       # deploys this named artifact; it never downloads, extracts, or re-tars.
       - name: Upload Pages artifact
