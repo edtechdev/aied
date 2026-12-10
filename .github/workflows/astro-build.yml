@@ -146,7 +146,9 @@ jobs:
         uses: actions/deploy-pages@v5
         with:
           artifact_name: github-pages
-          # The 1.7 GB dist tree can take GitHub Pages longer than the
-          # action's default 10 minutes to sync. v5 honors the millisecond
-          # timeout input; v4 ignored it and aborted every run at 10 minutes.
-          timeout: 3600000
+          # Do not set `timeout` here: GitHub clamps it to a 600000 ms maximum, so
+          # a larger value is silently reduced and the run still aborts at ten
+          # minutes (the action logs "timeout value is greater than the allowed
+          # maximum"). A deploy that hangs that long is a Pages-side stall — check
+          # the deployment's status before rerunning; a rerun of the same commit
+          # reuses the same pages_build_version.
