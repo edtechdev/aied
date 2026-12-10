@@ -26,12 +26,12 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Sample and data.** Of 1,110 recruited U.S. sixth graders, 688 remained after excluding 413 who did not complete all focal tasks and 9 who entered random answers, contributing 19,952 data points across 29 training problems under nine between-subject cue conditions (congruent, incongruent, or neutral spacing crossed with congruent, incongruent, or neutral color).
-2. **Congruent cues scaffolded immediate performance.** Congruent spacing congruent color (CSCC, 95% CI [0.0114, 0.129]) and neutral spacing congruent color (NSCC, 95% CI [0.0918, 0.201]) significantly increased the guessing rate, while CSCC (95% CI [-0.109, -0.0155]), congruent spacing neutral color (CSNC, 95% CI [-0.126, -0.0060]) and NSCC (95% CI [-0.144, -0.0507]) significantly reduced the slipping rate.
-3. **Incongruent color acted as a desirable difficulty.** Neutral spacing incongruent color (NSIC) significantly reduced guessing (95% CI [-0.147, -0.0385]) and showed the highest learning rate (0.0379) and the lowest forgetting rate (0.0054) of all nine conditions.
-4. **The retention advantage was close to, but not beyond, statistical significance.** The learning (95% CI [-0.0043, 0.0382]) and forgetting (95% CI [-0.0300, 0.0027]) differences between NSIC and the no-cue condition (NSNC) only approached significance.
-5. **BKT and behavior agreed on most cues.** Five of the eight cue conditions were classified identically by the BKT-based P(G)-P(T) frame and the behavioral measures; CSNC, NSCC and CSCC were consistently scaffolds, and incongruent spacing only (ISNC) and NSIC were consistently desirable difficulties, while the doubly mixed conditions (CSIC, ISCC, ISIC) disagreed across frames.
-6. **Behavioral measures corroborated the BKT pattern.** Mixed-effects regressions outperformed null models for intervention (χ2(9) = 290, p < .001), post-test (χ2(9) = 181.35, p < .001) and delayed post-test accuracy (χ2(9) = 201.76, p < .001), with CSNC the only condition ahead of the no-cue reference at post-test (B = 0.33, p = .011) and delayed post-test (B = 0.30, p = .015).
+1. **The dataset was large enough to model each cue condition separately.** Of 1,110 sixth graders recruited, 688 completed every focal task, contributing 19,952 attempts across 29 order-of-operations problems under nine cue conditions.
+2. **Congruent cues scaffolded immediate performance.** Congruent spacing and color raised students' guessing rate and cut their slipping rate, meaning weaker students could land on the right operation from the highlight while stronger students made fewer careless errors.
+3. **Incongruent color acted as a desirable difficulty.** The neutral-spacing, incongruent-color condition lowered guessing yet produced the highest learning rate of the nine, 0.0379, and the lowest forgetting rate, 0.0054.
+4. **The retention advantage was close to, but not beyond, significance.** The learning and forgetting differences between that condition and no cues at all only approached significance, so the desirable-difficulty reading remains a hypothesis the authors want replicated.
+5. **BKT and behavior agreed on most cues.** Five of the eight cue conditions were classified identically by the model's parameters and by the behavioral measures; the three doubly mixed conditions were where the two frames disagreed.
+6. **Behavioral measures corroborated the BKT pattern.** Regressions beat null models for intervention, post-test and delayed post-test accuracy, and congruent spacing with neutral color was the only condition still ahead of no cues on both later tests.
 
 ## Congruent Cues Scaffold the Moment
 

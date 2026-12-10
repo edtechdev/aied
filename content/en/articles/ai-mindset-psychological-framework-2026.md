@@ -21,15 +21,13 @@ confidence: high
 
 ## Key Findings
 
-1. **Sample and design.** 224 Bavarian schoolteachers (mean age 45, SD = 9.88, range 25–65; 60.83% female; 71.43% from the KI@School project group) completed an online survey from 23 July to 24 November 2025; the SEM converged on n = 205 after 167 iterations using robust maximum likelihood.
-2. **Fit was excellent.** χ²(43) = 41.40, p = .541 (n.s.), CFI = 1.00, TLI = 1.01, RMSEA = 0.00, 90% CI [0.00, 0.04], SRMR = 0.02, with all factor loadings significant (ps < .001) and age and gender as non-significant covariates.
-3. **Variance explained is high for a psychological model.** The model accounted for 62% of the variance in AI use and 46% of the variance in AI competence.
-4. **Competence is the strongest proximal predictor of use.** AI competence → AI use, β = .45, p < .001, the largest single path in the model.
-5. **What predicted AI competence.** Habit β = .31 (p < .001), effort expectancy β = .28 (p = .006), openness β = .15 (p = .013), and AI-related fear β = −.15 (p = .025); need for relatedness was significant but negative, β = −.16 (p = .012).
-6. **What predicted AI use directly.** Habit β = .28 (p = .005), hedonic motivation β = .19 (p = .029) and AI-related fear β = .15 (p = .008).
-7. **Indirect effects through competence.** Openness β = .07 (p = .036), need for relatedness β = −.07 (p = .026), habit β = .14 (p = .011), effort expectancy β = .12 (p = .021) and fear β = −.07 (p = .044) were all significant; dispositional and effort-related predictors thus converted into use mainly via competence.
-8. **Fear is double-edged.** Above and beyond everything else, fear was associated with more AI use directly while simultaneously predicting lower perceived competence, a pattern the authors read through the Threat-Challenge Framework as arousal that mobilizes engagement while eroding confidence.
-9. **What did not matter.** General self-efficacy (β = .00, p = .944 on competence; β = −.04, p = .617 on use), performance expectancy, social influence, need for [[agency|autonomy]], need for competence, self-regulation, agreeableness, conscientiousness, extraversion, neuroticism, acceptance attitudes, age and gender were all non-significant.
+1. **Sample and model.** Two hundred and twenty-four Bavarian schoolteachers (mean age 45, 60.83% female) completed an online survey in 2025, and the structural model, fitted on 205 of them, matched the data closely enough to trust its paths.
+2. **The framework explains a great deal.** The model accounted for 62% of the variance in teachers' AI use and 46% of the variance in their AI competence — high for a psychological model of technology uptake.
+3. **Competence is the strongest proximal predictor of use.** Teachers who felt more competent with AI used it more, and that path was the largest single relationship in the model; the framework's dispositions and appraisals mostly worked through it.
+4. **What built competence, directly and indirectly.** Habit, effort expectancy and openness each predicted higher AI competence, AI-related fear predicted lower competence, and a stronger need for relatedness also went with lower competence — an unexpected negative.
+5. **What built use, directly and indirectly.** Habit, hedonic motivation and fear predicted AI use directly, while openness, habit and effort expectancy also reached use through competence, which is where most of the dispositional influence travelled.
+6. **Fear cuts both ways.** Fear was associated with more AI use while simultaneously predicting lower perceived competence — arousal that mobilizes engagement but erodes confidence, read through the Threat-Challenge Framework.
+7. **Most of the expected suspects did nothing.** General self-efficacy, performance expectancy, social influence, need for [[agency|autonomy]], need for competence, self-regulation, agreeableness, conscientiousness, extraversion, neuroticism, acceptance attitudes, age and gender showed no reliable link to competence or use.
 
 ## The AI Mindset framework and its constructs
 

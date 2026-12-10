@@ -30,12 +30,12 @@ methods: [mixed-methods-research, qualitative-research]
 
 ## Key Findings
 
-1. **AI-supported problems scored higher overall.** Total rubric score rose from 5.95 to 6.65 out of a possible 8 (Δ = 0.70), t(56) = −6.44, p < 0.001, on problems posed for the same operation, 4/5 divided by 2/3.
-2. **The gain came from context and language.** Context scores rose from 1.44 to 1.60 (p = 0.002) and language from 1.63 to 1.74 (p = 0.013), both of which are the dimensions an [[llm|LLM]] is built to produce.
-3. **Content-specific meaning-use improved, from a floor.** Invocation of fraction-division meanings rose from 1.00 to 1.37 (t(56) = −4.51, p < 0.001), a gain from a baseline where every participant scored exactly the minimum.
-4. **Structural quality did not improve.** Problem type (p = 0.322) and solvability (p = 0.083) were unchanged, and the paper attributes that to ceiling effects, since baselines were already 0.98 and 0.89 out of 1.
-5. **Three interaction profiles emerged, and they did not differ significantly.** AI-Assistant was the largest group at 40.35%, followed by AI-Reliant at 33.33% and AI-Collaborative at 26.32%; every one-way comparison returned p ≥ 0.061.
-6. **The dialogic group gained least on general quality.** AI-Collaborative participants showed a general-mathematical gain of 0.07 against 0.43 for AI-Assistant and 0.42 for AI-Reliant, a descriptive reversal the authors flag rather than interpret.
+1. **AI-supported problems scored higher overall.** Pre-service teachers' total rubric scores rose from 5.95 for problems they posed unaided to 6.65 with Gemini, and no participant scored lower with the tool.
+2. **The gain came from context and language.** Context scores rose from 1.44 to 1.60 and language scores improved too — the two dimensions an [[llm|LLM]] is built to produce.
+3. **Content-specific meaning-use improved, from a floor.** Problems invoking a meaning of fraction division rose from 1.00 to 1.37, starting from a baseline where every participant scored exactly the minimum.
+4. **Structural quality did not improve.** Problem type and solvability were unchanged, which the authors attribute to ceiling effects: the baselines were already 0.98 and 0.89 out of 1.
+5. **Three interaction profiles emerged, and they did not differ significantly.** AI-Assistant was the largest group, about 40% of participants, ahead of AI-Reliant and AI-Collaborative, but no comparison between them was reliable.
+6. **The dialogic group gained least on general quality.** AI-Collaborative participants gained 0.07 on the general-mathematical criteria against about 0.43 in the other two groups, a descriptive reversal the authors flag rather than interpret.
 
 ## What the rubric separates
 

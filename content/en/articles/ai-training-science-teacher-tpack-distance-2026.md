@@ -23,10 +23,10 @@ confidence: high
 ## Key Findings
 
 1. **Campus-based participants reported stronger TPACK than distance participants**, 64.0% against 47.4%; lower scores on the 1 to 5 scale index stronger perceived knowledge (1 = strongly agree).
-2. **Formal AI training was rare in both cohorts**: 76.4% of campus-based and 88.7% of distance participants reported none, and mode was not significantly associated with training level (χ² = 7.12, p = .068).
-3. **AI training predicted self-reported TPACK only at the distance university** (F(3, 93) = 3.42, p = .021), where short-course completion predicted weaker reported TPACK than no training (B = 1.83, p = .039).
-4. **The campus-based model was null**: training level did not predict self-reported TPACK (F(3, 85) = 0.615, p = .607), explaining 2.1% of variance.
-5. **Pedagogical knowledge was the weakest component in both institutions**, reported by 53% of campus-based participants, and no component's median reached the strongest possible agreement (p < .001).
+2. **Formal AI training was rare in both cohorts**: 76.4% of campus-based and 88.7% of distance participants reported none, and the two institutions did not differ reliably in training level.
+3. **AI training predicted self-reported TPACK only at the distance university**, where completing a five-credit short course was associated with *weaker* reported TPACK than no training at all — a reversal the authors label exploratory.
+4. **The campus-based model was null**: training level did not predict self-reported TPACK and explained only about 2% of its variance, so contact hours bought nothing measurable there.
+5. **Pedagogical knowledge was the weakest component in both institutions**, reported by 53% of campus-based participants, and no component's median reached the strongest possible level of agreement, leaving readiness preliminary in both cohorts.
 
 ## Design, Sample and Instrument
 

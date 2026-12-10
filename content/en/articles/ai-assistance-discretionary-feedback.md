@@ -20,11 +20,11 @@ methods: [rct]
 
 ## Key Findings
 
-1. AI-assisted feedback drafts increased feedback **provision** by +10.81 percentage points (SE = 1.10, p < 0.001) in a setting where giving feedback was optional, not required.
-2. Feedback **length** grew by +39.79 characters (SE = 3.45, p < 0.001); because submissions without feedback were coded as zero, this estimate captures both more provision and more content per student.
-3. Time spent per character of feedback did not change significantly (0.29 s/char, SE = 0.35, p = 0.41), suggesting AI supported **task initiation** rather than removing the work of reviewing, adapting, and deciding whether to send feedback.
-4. Students rated AI-assisted and non-assisted feedback as equally useful (difference −0.01, SE = 0.06, p = 0.88), so more feedback did not degrade perceived quality or [[student-experience|student experience]].
-5. [[qualitative-research|Qualitative]] interviews showed TAs treated drafts as editable intermediate artifacts that helped them **articulate and verify** comments they already had in mind — not as final outputs to be trusted wholesale.
+1. When feedback was optional rather than required, AI-assisted drafts raised the share of students' submissions that received written feedback by about 11 percentage points.
+2. Feedback also grew longer by roughly 40 characters per submission; because submissions without feedback were coded as zero, that estimate captures both more students getting comments and more comment per student.
+3. Time spent per character of feedback did not change, which suggests AI helped teaching assistants start the task rather than removing the work of reviewing, adapting and deciding whether to send a comment.
+4. Students rated AI-assisted and non-assisted feedback as equally useful, so the extra volume did not come at the cost of perceived quality or [[student-experience|student experience]].
+5. [[qualitative-research|Qualitative]] interviews showed teaching assistants treated drafts as editable intermediate artifacts that helped them articulate and verify comments they already had in mind, not as final outputs to be trusted wholesale.
 
 ## Context: Feedback as Discretionary Work
 

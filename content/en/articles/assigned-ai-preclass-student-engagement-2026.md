@@ -27,12 +27,12 @@ ai_assist:
 
 ## Key Findings
 
-1. **A second use, not a first, moved behavior.** Contributions rose in the next session (β₂ = 0.183) and all future sessions (β₂ = 0.227, both p < 0.05) only after the second assigned opportunity; a first use preceded lower participation (β₁ = −0.151).
-2. **The effect is about 31%.** The qualifying-use estimate for all future sessions corresponds to roughly one extra voluntary contribution every four to five sessions, 31% of the 0.73-contribution mean.
-3. **Nothing changed in the session CAiSEY prepared.** Same-session estimates were near zero for assignment and qualifying use alike (β₁ = −0.040, β₂ = −0.036), so the benefit is lagged.
+1. **A second use, not a first, moved behavior.** Students contributed more in the next session and in every later session, but only after a second assigned opportunity; a first qualifying use actually preceded lower participation in the next class.
+2. **The effect is about 31%.** A second qualifying use corresponds to roughly one extra voluntary contribution every four to five sessions, about 31% above the class average of 0.73 contributions per session.
+3. **Nothing changed in the session CAiSEY prepared.** Same-session estimates for assignment and for qualifying use were both near zero, so the benefit shows up in later classes rather than in the one the tool was used for.
 4. **Take-up was high, but dose was uneven.** Of the 504 students whose two assigned sessions were observed, 92.2%–98.9% submitted a conversation, but only 38.1%–67.0% held one of at least ten minutes.
-5. **Comfort and perceived learning rose; focus and motivation did not.** Later qualifying use predicted greater comfort (λ = 0.131) and deeper perceived learning (λ = 0.124, both p < 0.05); focus (λ = −0.035) and motivation (λ = 0.040) stayed flat.
-6. **The result was robust to the definition of use.** A second assigned opportunity predicted more participation at every conversation-length threshold from four to ten minutes (β₂ = 0.099 to 0.227, all p < 0.05).
+5. **Comfort and perceived learning rose; focus and motivation did not.** Later qualifying use predicted greater comfort speaking up and a deeper sense of learning, while reported focus and motivation stayed flat.
+6. **The result was robust to the definition of use.** A second assigned opportunity predicted more participation at every conversation-length threshold tested, from four minutes up to ten.
 
 ## The intervention: a voice partner that argues back
 

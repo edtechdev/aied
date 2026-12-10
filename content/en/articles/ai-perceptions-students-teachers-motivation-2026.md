@@ -18,17 +18,12 @@ confidence: high
 
 ## Key Findings
 
-**Motivation drives AI perception.** Students' intrinsic motivation to learn with digital media was significantly linked to their perception of AI at the individual level (β = 0.29, p < .001), with the multilevel model explaining 47% of the variance in AI perception; the three-item AI-perception scale (α = .87) asked students whether a machine with AI could help them when stuck, would be practical, and whether they would like to use it.
-
-**Self-efficacy feeds motivation, with a gender gap.** Students' self-efficacy to learn with digital media (3-item scale, α = .75) was positively associated with their motivation (β = 0.43, p < .001), but girls showed lower digital-media self-efficacy than boys (β = −0.17, p < .001) — a gender gap consistent with prior ICT self-efficacy meta-analyses and relevant to [[equity-in-ai-education|equity]].
-
-**Age matters at the class level, not the individual level.** Individual student age was not significant, but older classes showed lower aggregated motivation to learn with digital media (β = −0.91, p < .001), mirroring the well-documented decline in intrinsic motivation from 3rd to 8th grade.
-
-**Teacher motivation transfers to the class.** Teacher motivation to integrate digital media (3-item scale, α = .84) positively predicted class-level student motivation (β = 0.71, p < .01) and was strongly linked to teacher self-efficacy (α = .87; β = 0.86, p < .001); notably, teacher self-efficacy was negatively associated with class-level student motivation (β = −0.63, p < .05) when teacher motivation was controlled — a counterintuitive result the authors attribute to highly self-efficacious teachers possibly implementing more challenging instruction.
-
-**Multilevel design.** A doubly latent ML-SEM on a large Swiss sample (907 students, 53 teachers; 12 primary and 3 lower secondary schools in a school-development program focused on digital-media integration) provides robust evidence. AI perception showed no meaningful between-class variance (ICC below 0.1) and was therefore modeled only at the individual level, while student motivation was decomposed into within- and between-class components; the model fit well (CFI = 1.00, RMSEA = 0.00).
-
-**Implication.** Fostering students' self-efficacy and motivation — especially among female students — plus teacher AI [[teacher-education|teacher education]] (e.g., Tell-Show-Enact-Do learning designs) can promote more positive perceptions of AI in learning, informing [[ai-literacy|AI literacy]] programs in [[k-12]] settings. Limitations include the lack of AI-specific teacher readiness measures, no [[assessment|assessment]] of school infrastructure or students' actual AI access/use, and the absence of fine-grained teacher technological-knowledge indicators.
+1. **Motivation shapes how students see AI.** Students who were more intrinsically motivated to learn with digital media held more positive views of AI, and the model accounted for nearly half the variation in those views across 907 students.
+2. **Self-efficacy feeds motivation, and girls start lower.** Students' digital-media self-efficacy tracked their motivation closely, while girls reported lower digital-media self-efficacy than boys — a gap the authors connect to [[equity-in-ai-education|equity]] in AI literacy.
+3. **Age matters for classes, not individuals.** Individual student age was unrelated to AI perception, but classes with older students showed markedly lower aggregated motivation to learn with digital media, echoing the decline in intrinsic motivation across the grades.
+4. **Teacher motivation reaches the class; teacher confidence cuts against it.** Classes whose teachers were more motivated to integrate digital media had more motivated students, yet teacher self-efficacy was negatively associated with class-level student motivation once teacher motivation was controlled.
+5. **The design supports the claims.** A multilevel model drew on 907 students and 53 teachers in 12 primary and 3 lower secondary schools; AI perception showed too little between-class variation to model at class level, so it was analyzed for individuals only.
+6. **What to do with it.** Build students' self-efficacy and motivation, especially among girls, and give teachers [[teacher-education|teacher education]] of the Tell-Show-Enact-Do kind, informing [[ai-literacy|AI literacy]] programs in [[k-12]] settings; AI-specific teacher readiness and any [[assessment|assessment]] of students' actual AI access went unmeasured.
 
 ## What this means for practice
 

@@ -33,13 +33,13 @@ ai_assist:
 
 ## Key Findings
 
-1. **Two intact classes, 32 students, five weeks.** Seventh-grade students at one Turkish middle school formed the experimental and control groups (16 each) in a nonequivalent pretest–posttest quasi-experiment spanning 13 lesson hours.
-2. **Pre-test equivalence held on all three [[rubrics|rubrics]].** Baseline differences were statistically non-significant (informative text p = .359, multimodal p = .443, AI-assisted writing p = .396), which supports attributing post-test differences to the intervention.
-3. **Informative text writing improved substantially.** Post-test means were 13.5625 for the experimental group against 10.3750 for the control group (MW-U = 30.00, Z = −3.73, p = 0.00, r = 0.66).
-4. **Multimodal text creation moved furthest among the writing outcomes.** Post-test means were 12.812 against 7.1250 (MW-U = 2.50, Z = −4.77, p = 0.000, r = 0.84).
-5. **AI-assisted writing showed the largest effect in the study.** Post-test means were 9.8750 against 3.8125 with no overlap between groups (MW-U = 0.00, Z = −4.885, p = 0.000, r = 0.86).
-6. **Three purpose-built rubrics were reliable.** Cronbach's alpha was .780 for informative text, .934 for multimodal text generation and .930 for AI-assisted writing.
-7. **Students described the method as usable and motivating.** Interviewees reported a positive attitude toward writing, better use of technological tools and AI, and gains in multimodal thinking, which the authors read as support for the product scores.
+1. **Two intact classes of 32 students.** Seventh graders at one Turkish middle school were taught in an experimental class and a control class of sixteen each, in a nonequivalent pretest–posttest design that ran across five weeks and 13 lesson hours.
+2. **Pre-test equivalence held on all three [[rubrics|rubrics]].** Baseline scores did not differ reliably on informative text, multimodal text or AI-assisted writing, which supports attributing the post-test differences to the teaching rather than to the groups.
+3. **Informative text writing improved substantially.** After the teaching, the experimental group's informative texts averaged 13.5625 on the rubric against 10.3750 for the control group, a large effect in the taught group's favor.
+4. **Multimodal text creation improved markedly.** Experimental post-test scores averaged 12.812 against 7.1250 for the control group, a large effect, and students produced these texts on paper as well as with digital tools.
+5. **AI-assisted writing showed the largest effect in the study.** Experimental post-test scores averaged 9.8750 against 3.8125 for the control group, and no control student scored as high as any experimental student.
+6. **Three purpose-built rubrics were reliable.** All three researcher-written rubrics cleared the usual reliability threshold, with the informative text rubric the weakest and the multimodal and AI-assisted rubrics both at or above .93.
+7. **Students described the method as usable and motivating.** Interviewees reported a more positive attitude to writing, better use of digital tools and AI, and gains in multimodal thinking, which the authors read as support for the product scores.
 
 ## What was taught, and how the three outcomes were scored
 

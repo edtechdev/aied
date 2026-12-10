@@ -30,11 +30,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Interest did not move.** Difference-in-differences gave b = −0.044 (p = 0.195, Cohen's d = 0.050), against 6-point means of 4.9 to 5.0 for control and 4.9 to 4.9 for treatment.
-2. **Self-efficacy rose for everyone, not because of the chatbot.** The time effect was significant (β = 0.099, p = 0.0009, Cohen's ƒ2 = 0.025); the group effect (p = 0.1162) and group × time interaction (p = 0.5306, d = 0.023) were not.
-3. **Engagement fell across the board.** The time effect was significant and negative (β = −1.448, p = 0.0494, d = 0.020), with no group effect (p = 0.7214) and no interaction (p = 0.6770, d = 0.021).
-4. **Achievement showed nothing at all.** Group (p = 0.7287), time (p = 0.6262) and interaction (p = 0.7443, d = 0.015) were all non-significant, with raw test means of 0.76 to 0.79 for control and 0.75 to 0.80 for treatment.
-5. **Usage was thin, satisfaction was high, and the two disagreed.** Students logged in 0.89 times per week on average (SD = 1.06) against an assigned once per week, with 68 words per session; on a 0–100 slider they rated enjoyment 80.4, understanding 81.0 and wanting it in all classes 81.9, yet agreed it did not improve their grades (75.9) or interest in marketing (63.7).
+1. **Interest did not move.** Students in both arms rated their individual interest at about 4.9 out of 6 before the semester and again at the end, and the change in the chatbot group was indistinguishable from the change in the control group.
+2. **Self-efficacy rose for everyone, not because of the chatbot.** Confidence in succeeding in the course climbed over the term in both groups, by roughly a fifth of a point on a six-point scale, and climbed no further for students who had the chatbot.
+3. **Engagement fell across the board.** eBook reading dropped from 36.6 minutes a week to 23.3 in the control group and fell by a similar margin in the chatbot group, so the decline cannot be attributed to the treatment.
+4. **Achievement showed nothing at all.** Test scores stayed near three-quarters correct before and after the experiment in both groups, and the chatbot users ended no higher than their classmates, so access to the tool produced no measurable achievement gain.
+5. **Usage was thin, satisfaction high, and the two disagreed.** Students logged in 0.89 times a week against an assigned once a week, yet rated their enjoyment in the low 80s and wanted it in every class, while agreeing it had not improved their grades.
 
 ## How the chatbot and the field experiment were built
 

@@ -23,13 +23,13 @@ foundations: [misconceptions]
 
 ## Key Findings
 
-1. Each verified incorrect submission linked to a governed, single-concept micro-assessment: a deterministic engine alone graded code, while AI generated diagnostics only after learners requested clarification.
-2. In the 5-week, five-module intervention, 90 first-year undergraduates were split into 45 experimental and 45 control students, both completing the same 50 macro-level Python tasks.
-3. Post-intervention overall concept-level mastery was 0.688 (SD = 0.110) experimental versus 0.567 (SD = 0.119) control, t(88) = 4.98, p < 0.001, Cohen's d = 1.05.
-4. ANCOVA adjusting for baseline mastery kept the advantage significant, F(1, 87) = 25.43, p < 0.001, partial η2 = 0.226, with adjusted means of 0.689 and 0.566.
-5. Logs showed sustained, low-friction engagement: 51.3 completed micro-assessment interactions on average (SD = 9.5), 46% outside class, and 44.2 s mean response latency (SD = 8.5).
-6. Within that group, completed micro-assessments (β = 0.42), off-class participation (β = 0.36), and shorter latency (β = −0.29) were associated with mastery, explaining 47% of its variance.
-7. Self-efficacy gains were larger for the experimental group (1.11 versus 0.42; d = 0.68) and post-intervention motivation was higher (3.76 versus 3.16; d = 0.81).
+1. Each verified incorrect submission triggered a single-concept micro-assessment: a deterministic engine alone graded the code, and AI generated a diagnostic only after the learner asked for clarification.
+2. The five-week, five-module intervention covered 90 first-year undergraduates in Taiwan, split evenly between experimental and control groups, both working through the same 50 macro-level Python tasks.
+3. Post-intervention concept-level mastery was higher in the experimental group — about 0.69 against 0.57 on the mastery scale, a large difference by conventional standards.
+4. Adjusting for baseline mastery kept the gap at essentially the same size, so the advantage was not an artifact of the experimental group starting from a stronger position.
+5. Logs showed sustained, low-friction engagement: students completed about 51 micro-assessments each, 46% of them outside class, and answered each one in well under a minute.
+6. Within the experimental group, completing more micro-assessments, taking part outside class and answering faster were all associated with higher mastery, together accounting for about half its variance.
+7. Self-efficacy rose 1.11 points in the experimental group against 0.42 in the control, and post-intervention motivation was higher by a margin the authors treat as large.
 
 ## Keeping grading deterministic while AI supports learning
 

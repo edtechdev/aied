@@ -28,13 +28,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. **The module moved judgment; coursework alone did not.** The intervention arm rose 2.97 to 3.32 on the 1–5 composite while control moved 2.94 to 2.93: a posttest difference of 0.38 points (d = 0.75).
-2. **The pre-specified interaction held.** The multilevel model gave Wald χ2(2) = 60.94, p < 0.001; the mixed ANOVA put the arm by wave interaction at partial η2 = 0.113, medium-to-large by conventional [[benchmark|benchmarks]].
-3. **Retention was partial, not durable.** The delayed gain was 59.9% of the immediate gain within arm and 63.4% control-adjusted, with bootstrap intervals of [42.1%, 69.8%] and [39.1%, 80.1%] that reach below 50%.
-4. **Frequent users gained most.** The arm by use interaction was b = 0.206 (cluster-robust p = 0.040); the gain ran 0.23 scale points at one SD below mean use and 0.48 at one SD above.
-5. **The advantage held for 90.0% of students.** The Johnson-Neyman boundary of 2.30 on the 1–5 use scale sits inside the observed range of 1.33 to 4.80, with 216 of 240 students above it.
-6. **Behavioral intention moved most and faded most.** Its interaction reached partial η2 = 0.091 against 0.036 for ethical sensitivity, yet the raw delayed intention difference was not significant (p = 0.096).
-7. **Every module class improved.** Class-level change ran 0.07 to 0.54 points across eight intervention classes against −0.16 to 0.16 in control classes; the exact within-pair randomization test gave p = 0.008.
+1. **The module moved judgment; coursework alone did not.** The intervention arm rose from 2.97 to 3.32 on the five-point composite while the control arm did not move — a posttest gap the authors treat as substantial for a four-week module.
+2. **The pre-specified interaction held.** Whether the arms converged or diverged across waves was tested as planned, and the resulting interaction was medium-to-large by conventional [[benchmark|benchmarks]], with the gain appearing only in the taught arm.
+3. **Retention was partial, not durable.** Four weeks after the module ended, students kept 59.9% of their immediate gain, and the uncertainty around that estimate reaches below half, so the authors decline to call the effect durable.
+4. **Frequent users gained most.** The module's benefit grew with self-reported daily AI use — 0.23 scale points at the low end of use against 0.48 at the high end — and that gradient survived cluster-robust tests keyed to the sixteen randomized classes.
+5. **The advantage held for nearly all students.** The level of AI use at which the module stops helping sits well inside the observed range, and 216 of the 240 students cleared it, so only a small minority gained nothing.
+6. **Behavioral intention moved most and faded most.** Intention responded to the module more strongly than ethical sensitivity did, yet by the delayed posttest the raw difference in intention was no longer reliable.
+7. **Every module class improved.** All eight intervention classes gained, from 0.07 to 0.54 points, while control classes ranged from a small loss to a small gain, and the exact within-pair randomization test ruled out chance.
 
 ## Summary
 

@@ -32,13 +32,13 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **AI did not directly predict performance.** The path from AI use to teacher performance was β = 0.112, p = .087, with a 95% confidence interval from −0.014 to 0.236 that includes zero, so the direct hypothesis was rejected.
-2. **The effect ran through citizenship behavior.** AI use predicted organizational citizenship behavior at β = 0.370 (p < .001, 95% CI 0.211–0.493), which in turn predicted performance at β = 0.383 (p < .001), giving indirect-only mediation.
-3. **Work-life balance was the strongest direct predictor.** At β = 0.290 (p < .001, 95% CI 0.135–0.410) it was the largest coefficient in the model and partially mediated through citizenship behavior (β = 0.200, p = .002).
-4. **Innovative work behavior mattered, but less.** Its direct path to performance was β = 0.110 (p = .007, 95% CI 0.030–0.180), and it also predicted citizenship behavior at β = 0.262 (p < .001).
-5. **Multicollinearity was checked.** Variance inflation factors across the two endogenous constructs ranged from 1.111 to 1.692, well below the 3.3 cutoff, so the paths are interpretable.
-6. **The design was PLS-SEM on one sample.** Two hundred teachers were recruited by purposive sampling in a single province, with bootstrapping over 5,000 subsamples and no missing data requiring imputation.
-7. **Self-report was the measurement basis.** Both predictors and the outcome came from the same questionnaire, and the authors note this as a threat alongside uneven digital infrastructure in the region.
+1. **AI use did not directly predict performance.** The direct path from AI use to teacher performance was small and not reliably different from zero, so the hypothesis that AI use raises performance on its own was rejected.
+2. **The effect ran through citizenship behavior.** AI use predicted organizational citizenship behavior, and citizenship behavior in turn predicted performance, so AI's contribution to performance was entirely indirect.
+3. **Work-life balance was the strongest direct predictor.** It had the largest direct effect of the three predictors the model started from, and it also worked partly through citizenship behavior.
+4. **Innovative work behavior mattered, but less.** Its direct path to performance was positive and reliable but smaller than work-life balance's, and it too predicted citizenship behavior.
+5. **Multicollinearity was checked and ruled out.** Variance inflation factors for both endogenous constructs ranged from 1.111 to 1.692, far below the conventional 3.3 cutoff, so the paths are not artifacts of overlap between the predictors.
+6. **The design was PLS-SEM on one sample.** Two hundred teachers were recruited by purposive sampling in a single Indonesian province, and significance was tested by bootstrapping rather than by distributional assumptions.
+7. **Self-report was the measurement basis.** Predictors and outcome came from the same questionnaire, which the authors flag as a threat, alongside uneven digital infrastructure across the region.
 
 ## What the model says about AI and performance
 

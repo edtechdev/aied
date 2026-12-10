@@ -18,13 +18,13 @@ institutions: [educational-policy-ai, governance]
 
 ## Key Findings
 
-1. **Moderate overall integration with wide variation.** Across 45 universities the mean AI integration was M = 4.79 (SD = 1.71), range 1.83–7.83 on a 10-point scale — a baseline of substantial but uneven adoption.
-2. **Institution type does not determine integration.** Federal universities had the highest mean (M = 5.25), followed by private (M = 4.76) and state (M = 4.36), but one-way ANOVA found no significant overall difference by type (F(2,42) = 1.01, p = 0.372).
-3. **Age and geography, not governance, predict integration.** Institution age was the strongest predictor (β = 0.43, p = 0.016) and South-West location was also significant (β = 0.31, p = 0.029); institution type was not significant when controlling for these (full model R² = 0.30, F(4,40) = 4.29, p = 0.006).
-4. **Curriculum is the strongest dimension.** Curriculum integration led overall (M = 5.73), with private universities recording their strongest score there (M = 5.87); policy frameworks were weakest overall (M = 4.09), with only 27% of institutions scoring 6+ on formal AI strategies.
-5. **Internal capabilities reinforce each other.** Infrastructure, curriculum, and research intercorrelated strongly (r = 0.79–0.80, all p < 0.001), indicating mutually reinforcing [[governance|institutional]] capacity.
-6. **Network position compounds advantage.** The strongest external relationship — international collaborations × industry partnerships (r = 0.74, p < 0.001) — supports a "connections beget connections" dynamic in which globally connected institutions accrue prestige, funding, and further ties.
-7. **Policy lags practice.** Policy frameworks showed the weakest correlation with other dimensions (notably curriculum, r = 0.43), signaling a disconnect between formal AI strategy and operational curriculum activity.
+1. **Moderate overall integration with wide variation.** Across 45 universities, AI integration averaged 4.79 on a 10-point scale but varied widely, from institutions barely started to institutions well advanced across the six dimensions.
+2. **Institution type does not determine integration.** Federal universities recorded the highest average, followed by private and then state institutions, but the three groups did not differ by more than chance — governance structure was not the deciding factor.
+3. **Age and geography, not governance, predict integration.** Older institutions and those in the South-West integrated more deeply, while institution type lost significance once these were controlled; together the predictors explained about 30% of the variation.
+4. **Curriculum is the strongest dimension.** Curriculum integration led overall and was the strongest dimension for private universities, while policy frameworks were weakest: only 27% of institutions rated themselves at the upper end of the scale on formal AI strategy.
+5. **Internal capabilities reinforce each other.** Infrastructure, curriculum and research moved together so closely that institutions strong in one were almost always strong in the others, a pattern the authors read as mutually reinforcing [[governance|institutional]] capacity.
+6. **Network position compounds advantage.** International collaborations and industry partnerships formed the strongest external pairing: globally connected institutions accrued prestige, funding and further ties, so that connections beget connections.
+7. **Policy lags practice.** Formal AI strategy was only weakly related to what institutions actually did on curriculum and the other dimensions, leaving strategy documents disconnected from operational teaching activity.
 
 ## Methods in Brief
 

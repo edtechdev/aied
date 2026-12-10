@@ -29,13 +29,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across 270 minority ethnic international students at seven UK business schools, facilitating conditions were the strongest predictor of intention to use generative AI (β = 0.369), ahead of social influence (β = 0.281), effort expectancy (β = 0.175) and performance expectancy (β = 0.143).
-2. Intention positively predicted self-reported use frequency (β = 0.400), while facilitating conditions also shaped use directly (β = 0.204), indicating a dual pathway from institutional and personal resources to actual generative AI use.
-3. Generative AI use was positively associated with all four engagement strands, most strongly with agentic engagement (β = 0.429), then behavioral (β = 0.383), emotional (β = 0.371) and cognitive engagement (β = 0.329).
-4. The model explained substantial variance in intention to use (R² = 0.495) and use of generative AI (R² = 0.295), yet only modest engagement variance, ranging from agentic engagement (0.184) down to cognitive engagement (0.108).
-5. Female students showed significantly stronger effects of effort expectancy, performance expectancy, social influence and facilitating conditions on intention than male students, although the male subgroup was small (59 versus 211 respondents).
-6. Prior experience moderated only the effort expectancy–intention path, stronger among low-experience students (difference = 0.286, p = 0.022); the facilitating conditions, performance expectancy and social influence paths did not differ significantly.
-7. Postgraduate students showed significantly stronger facilitating conditions, performance expectancy and social influence effects on intention than undergraduates, whereas the effort expectancy path did not differ by study level.
+1. Across 270 minority ethnic international students at seven UK business schools, facilitating conditions were the strongest predictor of intention to use generative AI, ahead of social influence, effort expectancy and performance expectancy.
+2. Intention positively predicted self-reported use frequency, while facilitating conditions also shaped use directly, indicating a dual pathway from institutional resources and personal intention to actual generative AI use.
+3. Generative AI use was positively associated with all four engagement strands, most strongly with agentic engagement, then behavioral, emotional and cognitive engagement, with every path significant.
+4. The model explained about half the variance in intention to use and just under a third in use, yet only a modest share of engagement, from about a fifth for agentic engagement down to about a tenth for cognitive.
+5. Female students showed stronger effects of effort expectancy, performance expectancy, social influence and facilitating conditions on intention than male students, though the male subgroup was small (59 of 270 respondents).
+6. Prior experience moderated only the effort expectancy–intention path, which was stronger among low-experience students; facilitating conditions, performance expectancy and social influence did not differ.
+7. Postgraduate students showed stronger facilitating conditions, performance expectancy and social influence effects on intention than undergraduates, while the effort expectancy path did not differ by study level.
 
 ## A UTAUT model extended to minority ethnic international students
 

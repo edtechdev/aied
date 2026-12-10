@@ -42,12 +42,12 @@ Drawing on the tension between system efficiency and regulatory engagement, the 
 
 ## Key Findings
 
-- Cluster analysis of 173 college students' human-AI dialogues identified **three collaborative problem-solving modes**: Delegated Reasoning (DR, n=78), Concerted Interpretation (CI, n=55), and Delegated Elaboration (DE, n=40).
-- The **DR group achieved the highest task performance, significantly outperforming the CI group**.
-- **Semantic similarity between human and AI discourse was highest in DR**; CI was significantly lower, with no significant DE-vs-DR difference.
-- The **CI group reported significantly greater self-regulation** than DR; no differences emerged for co-regulation or socially-shared regulation, as generative AI acted reactively rather than as a proactive regulatory partner.
-- Epistemic Network Analysis revealed that DR/DE deploy **delegation/offloading logics** (metacognition tied to invitations), while CI reflects **dialogic co-construction** (metacognition tied to human reasoning and elaboration).
-- The study surfaces a **tension between system efficiency and regulatory depth** — efficient semantic coupling does not equal deep learning, and over-delegation may incur "cognitive debt."
+1. Cluster analysis of 173 college students' human-AI dialogues identified three collaborative modes — Delegated Reasoning, the largest with 78 students, Concerted Interpretation and Delegated Elaboration — distinguished by how each divided the work with the AI.
+2. Students who delegated the reasoning to the AI produced the strongest task performance on the argumentation task, reliably ahead of the group that reasoned dialogically with it.
+3. Human and AI discourse was most alike in the delegation mode and reliably less alike in the collaborative mode, though the two delegation modes did not differ from each other.
+4. The collaborative group reported the most [[self-regulated-learning|self-regulation]] and the delegating group the least, while co-regulation and socially shared regulation did not differ: the AI responded rather than regulated.
+5. Network analysis showed [[metacognition|metacognition]] tied to delegation prompts in the two delegated modes, but tied to students' own reasoning and elaboration in the collaborative mode.
+6. The study sets out an efficiency trade-off: tight semantic coupling with the AI did not mean deeper learning, and handing over higher-order reasoning risked what the authors call cognitive debt.
 
 ## What this means for practice
 

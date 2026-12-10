@@ -30,13 +30,13 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Six randomized trials, every one at some risk of bias.** Of 41 full texts, 35 were excluded, leaving 6 RCTs; RoB 2 rated the overall risk of bias "some concerns" for all six, and only 1 trial had a preregistered protocol.
-2. **Knowledge acquisition rose by 46%.** Four trials covering 110 students in AI arms and 102 in control arms pooled with low heterogeneity (I2 = 20%) under a fixed-effect model: 46% (95% CI 0.18 to 0.73, P = .001).
-3. **The significant contrast was against lectures, not against PBL/CBL.** AI arms were 70% higher than traditional lectures (95% CI 0.24 to 1.15, P = .003) but only 31% higher than PBL/CBL without AI, with an interval crossing zero (95% CI -0.33 to 0.66, P = .07); subgroups did not differ (P = .19).
-4. **Clinical reasoning was never pooled.** Three trials used three instruments, and only two yielded an SMD: 1.34 (95% CI 0.91 to 1.77) for LearnGuide against traditional PBL and 0.90 (95% CI 0.26 to 1.54) for ChatGPT against traditional teaching. COMET matched human tutoring (61.45 against 59.46, P = .058).
-5. **Satisfaction pooled at 0.7.** Three trials with 74 participants, moderate heterogeneity (I2 = 32%), and a fixed-effect generic inverse variance model: SM 0.7 (95% CI 0.47 to 0.92), P < .00001 in the abstract.
-6. **The evidence is mostly about PBL, not CBL.** Four of the six trials tested PBL and two tested CBL, and the review reports no analysis that separates the two formats.
-7. **Most interventions predate the chatbot era.** The review counts four of six as intelligent tutoring systems (COMET, CC-Cruiser, LearnGuide, ChatGPT), and generative AI appears only in the 2024 and 2025 trials.
+1. **Six randomized trials, every one at some risk of bias.** Of 41 full texts assessed, 35 were excluded and six trials remained; all six drew a "some concerns" risk-of-bias rating, and only one had a preregistered protocol.
+2. **Knowledge acquisition rose by 46%.** Four trials pooled with low heterogeneity to put the AI groups 46% higher on objective knowledge tests, though that figure is a standardized effect, not a percentage-point gain in examination scores.
+3. **The significant contrast was against lectures, not against PBL/CBL.** AI arms scored 70% higher than traditional lectures, but only 31% higher than PBL or CBL without AI, and that second comparison's interval crossed zero, so the review cannot show AI beats a small-group session.
+4. **Clinical reasoning was never pooled.** Three trials measured it with three different instruments, so the review pooled nothing; the two that could be standardized came out 1.34 and 0.90, and the oldest trial only matched human tutoring rather than beating it.
+5. **Satisfaction pooled at 0.7.** Three trials with 74 participants produced a pooled satisfaction score of 0.7, but only one of them surveyed a control group, so the number describes how satisfied AI-taught students were, not how much more satisfied than their peers.
+6. **The evidence is mostly about PBL, not CBL.** Four of the six trials tested PBL and two tested CBL, and the review subgrouped by comparator rather than by format, so nothing in it separates what AI adds to one design from the other.
+7. **Most interventions predate the chatbot era.** Four of the six interventions were intelligent tutoring systems, and generative AI appears only in the two newest trials, from 2024 and 2025, which limits how far the pooled result speaks to today's chatbots.
 
 ## What the six trials actually tested
 

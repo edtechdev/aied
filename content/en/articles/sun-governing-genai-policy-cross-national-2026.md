@@ -32,12 +32,12 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Policy framing is differentiated by dimension, not by country.** The mixed-effects model finds a significant overall effect of policy dimension on evaluative sentiment, LR χ2(4) = 103.99, p < 0.001, while neither the country effect nor the policy-dimension × country interaction reaches significance.
-2. **Teaching is the one positively framed dimension.** Its estimated marginal sentiment mean is 0.128 (p = 0.004), meaning university guidance leans toward encouragement when it addresses pedagogy and learning rather than the technology itself.
-3. **GenAI and ethics are the negative poles.** The GenAI dimension shows an estimated marginal mean of −0.320 and the ethics dimension −0.531, both significant at p < 0.001, so caution clusters around the technology in general and around ethical responsibility.
-4. **Student and assessment dimensions are neutral, not positive or negative.** Their estimated marginal means are −0.016 (p = 0.721) and −0.076 (p = 0.107), leaving assessment without a clear evaluative direction even though it is the domain where students feel the most risk.
-5. **National context explains little in this sample.** The country effect is LR χ2(3) = 3.53, p = 0.317, and the policy-dimension × country interaction is LR χ2(12) = 15.51, p = 0.215, so the four national systems look broadly alike across the five dimensions.
-6. **Students experience the guidance as vague and shifting.** Interview participants described the policy as difficult to locate and insufficiently specific to their program, and read relaxed rules as less explicit than the original ban, leaving some to keep "a good distance from AI".
+1. **Policy framing splits by dimension, not by country.** The model found a clear effect of which dimension a statement addressed, while neither national context nor the interaction between dimension and country made a reliable difference.
+2. **Teaching is the one positively framed dimension.** Its estimated sentiment mean of 0.128 means university guidance leans toward encouragement when it addresses pedagogy and learning rather than the technology itself.
+3. **GenAI and ethics are the negative poles.** At −0.320 and −0.531, both reliably below neutral, caution clusters around the technology in general and around ethical responsibility in particular.
+4. **Student and assessment dimensions are neutral.** At −0.016 and −0.076, neither reliably different from zero, they leave assessment without a clear evaluative direction even though it is the domain where students feel the most risk.
+5. **National context explains little in this sample.** The four systems studied — Denmark, the Netherlands, the United Kingdom and the United States — look broadly alike across all five dimensions.
+6. **Students experience the guidance as vague and shifting.** Interviewees described policy as hard to locate and insufficiently specific to their program, and read relaxed rules as less explicit than the original ban, leaving some to keep "a good distance from AI".
 7. **Maneuvering takes four recurring shapes.** Restricting GenAI to supportive functions such as explanation, avoiding it altogether, using it while withholding [[ai-use-disclosure|disclosure]], and using it while reconciling academic norms with anticipated professional expectations.
 
 ## A five-dimension framework for reading policy

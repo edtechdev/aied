@@ -30,12 +30,12 @@ ethics: [digital-divide, differential-effects-across-learner-groups]
 
 ## Key Findings
 
-1. **Sample and design.** TOSCAneo data cover 4,062 students in 136 secondary schools in Germany, with standardized tests at the beginning and end of the 2023/2024 school year.
-2. **Use grew sharply.** GenAI use increased for task-completion (d = 0.35) and learning-oriented use (d = 0.33), with only 5% of students never using GenAI.
-3. **Achievement predicts use.** Lower prior achievement predicted more subsequent GenAI use in all six subjects (task-completion) and in five of six (learning-oriented) (-.28 ≤ β ≤ -.12, all ps < .05).
-4. **Use does not predict achievement.** Neither form predicted subsequent achievement in any subject; item-level growth ranged from d = 0.21 to d = 0.65.
-5. **A task-completion profile predicts lower effort.** It predicted lower subsequent effort in four of six subjects; learning-oriented use predicted higher effort in three (physics β = .39, p < .001).
-6. **Motivation effects were isolated.** No comparable pattern emerged for self-concept or value beliefs.
+1. **Sample and design.** The study follows 4,062 students in 136 secondary schools in one German state across a single school year, with standardized achievement tests at the start and the end rather than self-reported grades.
+2. **Use grew sharply.** Both task-completion use and learning-oriented use rose over the school year by a similar, moderate amount, and only 5% of students reported never using GenAI, so the tools were close to universal.
+3. **Achievement predicts use.** Students who began the year with lower achievement went on to use GenAI more — in all six subjects for task-completion use and in five of six for learning-oriented use — the reverse of what a simple harm story would predict.
+4. **Use does not predict achievement.** Neither form of use forecast later achievement in any of the six subjects, even though the students' own subject scores did rise across the year.
+5. **A task-completion profile predicts lower effort.** Students who leaned on GenAI to finish work reported less effort later in four of six subjects, while learning-oriented use predicted more effort in three, physics most sharply.
+6. **Motivation effects were isolated.** No comparable pattern emerged for self-concept or value beliefs, so the changes ran through effort rather than through students' beliefs about their own ability or the worth of the subject.
 
 ## Does unguided GenAI use help or harm academic development?
 

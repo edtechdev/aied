@@ -26,13 +26,13 @@ The authors built a cross-device platform with pre-class micro-videos, embedded 
 
 ## Key Findings
 
-1. The weighted total course score was 80.04 (SD = 4.12) in the historical control cohort and 84.91 (SD = 3.29) in the intervention cohort, a difference of 4.87 points [2.16, 7.48], p = 0.003, Hedges' g = 1.29.
-2. Creativity thinking moved from 79.50 (SD = 3.97) to 84.38 (SD = 4.59), a difference of 4.88 [1.81, 8.02], p = 0.006, g = 1.09.
-3. Design skills moved from 78.42 (SD = 3.40) to 84.13 (SD = 4.24), a difference of 5.71 [2.98, 8.35], p < 0.001, g = 1.42.
-4. Problem solving moved from 78.58 (SD = 5.85) to 84.94 (SD = 4.30), a difference of 6.36 [2.40, 10.00], p = 0.005, g = 1.23, while presentation (p = 0.100, g = 0.62) and attendance (p = 0.445, g = 0.29) did not separate the cohorts.
-5. Innovation and Motivation rose from 3.64 (SD = 0.55) to 4.16 (SD = 0.70), a change of 0.52 [0.23, 0.83] with favorable responses up from 60.9% to 82.8% (p = 0.0072), and [[self-directed-learning|Self-Directed Learning]] Ability from 3.59 (SD = 0.61) to 4.08 (SD = 0.72), a change of 0.48 [0.22, 0.75] with favorable responses up from 59.4% to 78.1% (p = 0.0058).
-6. Section ratings favored the flipped-learning component (mean = 4.17) and the overall class setting (mean = 4.00) over the GenAI module (mean = 3.63); GenAI scored highest for expanding creative boundaries and offering ideas students might not otherwise have considered (both 4.06) and lowest for saving time in experimentation and preparation (3.00) and direct incorporation into final outcomes (2.94).
-7. The instructor reported that where students previously needed until around Week 11 to complete two samples, many finished two samples by around Week 8 or Week 9, and some were then more willing to try a third sample.
+1. **The intervention cohort finished ahead overall.** Weighted total course score averaged 84.91 against 80.04 for the previous year's cohort, a difference the authors report as a large effect.
+2. **Creativity thinking rose.** It averaged 84.38 in the intervention cohort against 79.50 in the historical control, another large gain on the hundred-point rubric scale used for both cohorts.
+3. **Design skills rose most.** They averaged 84.13 against 78.42, the biggest gain of the rubric dimensions, and the cohort difference was reported as a large effect.
+4. **Problem solving rose, while presentation and attendance did not separate the cohorts.** Problem solving averaged 84.94 against 78.58, a large gain; presentation and attendance showed no reliable difference.
+5. **Motivation and self-directed learning improved.** Innovation and Motivation averaged 4.16 against 3.64 on the survey scale and [[self-directed-learning|Self-Directed Learning]] Ability improved by much the same margin, with the share of favorable responses rising in both cases.
+6. **Students preferred the flipped component to the GenAI module.** Section ratings averaged 4.17 for the flipped-learning component against 3.63 for the GenAI module; GenAI scored best for expanding creative boundaries and offering unfamiliar ideas, and worst for saving time.
+7. **Work moved faster.** The instructor reported that where students previously needed until around Week 11 to complete two samples, many finished two by Week 8 or 9, and some were then more willing to try a third sample.
 
 ## Why GenAI helps early and stops there
 

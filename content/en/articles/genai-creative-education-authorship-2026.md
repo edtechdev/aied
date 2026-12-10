@@ -29,11 +29,11 @@ source_depth: full text
 
 ## Key Findings
 
-1. AI use tracked the learning process but not the product: binary AI use was positively associated with aesthetic judgment (β = 0.28, p = 0.010), skill transfer (β = 0.26, p = 0.01) and, more weakly, perceived support (β = 0.16, p = 0.055), while final artistic performance and performance change showed no corresponding association.
-2. Baseline-adjusted models put AI use alongside quality confidence (β = 0.36, p < 0.001) and display identity (β = 0.29, p < 0.001), with display readiness only marginal (β = 0.15, p < 0.10).
-3. Prior course performance was the most stable predictor of outcomes: baseline score predicted final total (β = 0.46), [[creativity|creativity]] (β = 0.39), authorship (β = 0.37) and completion (β = 0.43), all p < 0.01, and negatively predicted performance change (β = -0.61, p < 0.001) because lower-scoring students had more room to move.
-4. Content-generative AI use was associated with lower evaluated authorship (authorship ANOVA F = 10.34, p < 0.001, η² = 0.137), the strongest signal that AI-shaped artifacts reduce the visibility of students' creative decision-making.
-5. Once prior performance and AI experience were controlled, binary AI use sat close to zero across development-oriented outcomes (standardized coefficients 0.04 to 0.07, none significant); the process variable that did track them was internalization — continuation intention (β = 0.51, p < 0.001), social value orientation (β = 0.28, p < 0.05) and development orientation (β = 0.40, p < 0.001).
+1. AI use tracked the learning process but not the product: students who used AI reported stronger aesthetic judgment and skill transfer and somewhat stronger perceived support, while final artistic performance and performance change showed no corresponding association.
+2. Baseline-adjusted models put AI use alongside greater confidence in the quality of the finished work and a stronger sense of the work as theirs to display, with readiness to present it only marginally higher.
+3. Prior course performance was the most stable predictor of outcomes: baseline score forecast final total, [[creativity|creativity]], authorship and completion, and it negatively predicted performance change because lower-scoring students had more room to move.
+4. Content-generative AI use was associated with lower evaluated authorship: students whose work drew heavily on AI-generated content scored 17.30 on the authorship scale against 19.38 for those who used none — the strongest sign that AI-shaped artifacts hide students' creative decisions.
+5. Once prior performance and AI experience were controlled, AI use sat close to zero across development-oriented outcomes; the process variable that did track them was internalization, which moved with continuation intention, social value orientation and development orientation.
 6. The design is observational: 133 students in one undergraduate art course, with linked administrative and survey data analyzed through baseline-adjusted models, propensity-score adjustment and robustness checks across alternative AI-use definitions.
 
 ## How the study was built

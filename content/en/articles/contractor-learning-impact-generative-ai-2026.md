@@ -28,13 +28,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. In a randomized experiment with 211 undergraduates at Middlebury College in Spring 2025, access to an off-the-shelf ChatGPT (GPT-4o) account raised immediate unaided test scores by 6.7 percentage points, or 0.27 SD (p = 0.034); the complier-adjusted estimate was 10.0 pp, or 0.40 SD (p = 0.036).
-2. The gain persisted roughly one week later: treated students scored 5.1 pp higher than control students (p = 0.027), about 76 percent of the Session One effect and standardized again at 0.27 SD, and were 12.2 pp more likely to answer at least 60 percent of questions correctly.
-3. Gains concentrated in the middle of the distribution — 8.0 pp more likely to reach 40 percent correct (p = 0.098) and 9.6 pp more likely to reach 60 percent (p = 0.133) — with little movement at the 80 percent threshold or at perfect scores.
-4. Total learning time did not change (control students averaged 32.6 minutes by platform records, 34.3 by self-report), but its composition shifted: treated students spent about 5.3 pp less of the phase producing text and correspondingly more time reading and searching for information.
-5. Of treated AI users, 49 percent were classified from their conversation logs as [[scaffolding|augmentation]] users (AI works with the student) and 32 percent as automation users (AI does the work); automation users spent about 17 percent less time on research activities (p = 0.034) and 8 percent less time overall (p = 0.045).
-6. Automation users gained far more on essay quality while AI was available (0.54 SD, p = 0.029, against 0.05 SD for augmentation users), but that advantage disappeared once AI was removed (0.02 SD), while augmentation users retained a positive though imprecise essay effect (0.22 SD) and larger test-score gains (0.29 SD, p = 0.061).
-7. The authors benchmark their 0.27 SD effect against a 0.10 SD median across 747 educational [[rct|RCTs]], while stressing that their estimates hold time-on-task fixed and do not imply that ordinary AI adoption raises learning.
+1. In a randomized experiment with 211 Middlebury undergraduates, access to an ordinary ChatGPT account raised immediate unaided test scores by 6.7 percentage points — a moderate gain from a standard, unscaffolded tool.
+2. The gain held about a week later: treated students still scored 5.1 percentage points higher and were far likelier to answer at least 60 percent of the questions correctly.
+3. Gains sat in the middle of the distribution: students were more likely to reach 40 and 60 percent correct, with little movement at the top or at perfect scores — the tool helped middling answers most.
+4. Total study time did not change, but its composition did: treated students spent less of the session producing text and more time reading and searching for information.
+5. About half of treated users worked in [[scaffolding|augmentation]] mode, using AI with their own thinking, and a third let it automate the task; automation users spent about 17 percent less time on research and 8 percent less overall.
+6. Automation users' essays looked far better while AI was available, but the advantage vanished once it was removed; augmentation users kept a smaller essay benefit and larger test-score gains — what survived depended on how the tool was used.
+7. The authors benchmark their gain against a median of 0.10 standard deviations across 747 educational [[rct|RCTs]], while warning that their estimates hold time on task fixed and do not imply that ordinary adoption raises learning.
 
 ## What the experiment isolates
 

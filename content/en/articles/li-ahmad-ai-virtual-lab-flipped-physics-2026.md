@@ -31,13 +31,13 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. Adjusted achievement was 23.45 (SE = 0.32) for AI-VL, 20.51 for VL, and 16.57 for PL out of 30, F(2, 86) = 113.38, p < 0.001, partial η2 = 0.73.
-2. Overall motivation ordered the same way, adjusted M = 4.67, 4.31, and 3.94, F(2, 86) = 113.37, p < 0.001, partial η2 = 0.73.
-3. Intrinsic motivation showed the largest motivational effect, adjusted M = 4.77, 4.02, and 3.41, F(2, 86) = 132.59, p < 0.001, partial η2 = 0.76.
-4. [[motivation|Extrinsic motivation]] did not differ, F(2, 86) = 3.02, p = 0.054, partial η2 = 0.07, adjusted M = 4.57, 4.59, and 4.47.
-5. Intrinsic cognitive load fell at every step, M = 1.79 (SD = 0.48), 2.59 (SD = 0.52), and 3.41 (SD = 0.57), F(2, 87) = 72.94, p < 0.001, partial η2 = 0.63.
-6. Extraneous cognitive load separated PL (M = 3.17, SD = 0.48) from AI-VL (M = 2.68, SD = 0.44) and VL (M = 2.72, SD = 0.58) but not AI-VL from VL, F(2, 87) = 9.07, p < 0.001, partial η2 = 0.17.
-7. Germane cognitive load rose at every step, M = 3.77 (SD = 0.48), 3.31 (SD = 0.44), and 2.67 (SD = 0.47), F(2, 87) = 42.43, p < 0.001, partial η2 = 0.49.
+1. Grade 9 students in the AI-supported virtual laboratory averaged 23.45 out of 30 on adjusted achievement against 16.57 in the physical laboratory, with the same virtual laboratory without AI in between, and every pair of classes differed reliably.
+2. Overall motivation ordered identically, at 4.67 for the AI-supported class against 3.94 for the physical laboratory on the five-point scale, with the plain virtual laboratory between them and every pair again separated.
+3. Intrinsic motivation showed the largest motivational gap, 4.77 against 3.41, so students who could question the AI agent reported the strongest interest in physics itself.
+4. [[motivation|Extrinsic motivation]] did not differ reliably: all three conditions sat between 4.47 and 4.59, so external reasons for studying physics barely moved whichever laboratory students used.
+5. Perceived intrinsic cognitive load fell at every step, from 1.79 in the AI-supported laboratory to 3.41 in the physical one, meaning AI-supported students found Ohm's law the least complex of the three classes.
+6. Extraneous cognitive load was higher in the physical laboratory (3.17) than in either virtual condition (2.68 with the AI agent), which did not differ from each other, so the AI layer added no unnecessary demands.
+7. Germane cognitive load also rose at every step, reaching 3.77 in the AI-supported laboratory against 2.67 in the physical one, so students working with the agent invested the most effort in organizing the physics.
 
 ## Three conditions, three classes
 

@@ -27,13 +27,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. The knowledge test showed no group difference in gain scores, χ²(2) = 0.825, p = 0.662, so basic knowledge acquisition was comparable across peer collaboration, individual multi-agent work and collaborative multi-agent work.
-2. Final project scores did differ significantly, χ²(2) = 9.09, p = 0.011. The collaborative multi-agent group scored highest (M = 89.64, SD = 3.67), ahead of the individual group (M = 86.45, SD = 2.71) and peer collaboration (M = 85.85, SD = 3.65).
-3. Post hoc tests placed the collaborative multi-agent group above both peer collaboration (p = 0.039) and individual multi-agent work (p = 0.014), while those two did not differ — the project advantage was specific to the paired, AI-supported design task.
-4. Critical thinking awareness gains differed by condition, χ²(2) = 6.298, p = 0.043: the individual multi-agent group rose most (M = 0.41, SD = 0.57), peer collaboration was near flat (M = 0.06, SD = 1.02), and the collaborative multi-agent group declined (M = −0.04, SD = 0.61).
-5. The only significant awareness contrast was individual over collaborative multi-agent work (p = 0.039); peer collaboration did not differ from the individual (p = 0.473) or the collaborative (p = 0.972) groups.
-6. Of 852 valid dialogue turns, 398 learner-initiated turns were coded (235 individual, 163 collaborative). In collaborative pairs the less active partner produced only 27.9% of the pair's turns on average.
-7. [[network-analysis|Epistemic network analysis]] separated the two AI-supported groups (U = 861.00, p = 0.01, r = −0.33): the individual network clustered around analysis and evaluation, the collaborative network around understanding with more distributed links.
+1. Basic knowledge came out even: across the eight-week course, students in peer collaboration, solo multi-agent work and paired multi-agent work gained about the same on the knowledge test.
+2. Final design projects did separate the groups: pairs working with the multi-agent system averaged 89.64 out of 100, clearly ahead of solo multi-agent students and unaided peer pairs, which finished close together.
+3. The paired multi-agent group's project advantage was specific to that configuration: it stood above both solo multi-agent work and peer collaboration, while those two did not differ from each other.
+4. Critical thinking awareness moved the other way: students working alone with the system gained most, about 0.41 points on average, unaided pairs stayed nearly flat, and pairs with the system slipped slightly below where they started.
+5. Among the awareness contrasts, only solo work with the system reliably beat paired work; peer collaboration differed from neither, so the advantage came from working alone with the AI, not from the AI.
+6. In the collaborative pairs, one partner did most of the talking: the less active student produced only about 28% of the pair's learner-initiated turns, so shared work was often one student working.
+7. [[network-analysis|Epistemic network analysis]] separated the two AI-supported groups: solo learners' talk clustered around analysis and evaluation, while pairs' talk clustered around shared understanding with more distributed links — two different cognitive routes.
 
 ## How the comparison was built
 

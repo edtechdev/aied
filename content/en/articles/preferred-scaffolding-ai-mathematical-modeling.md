@@ -23,11 +23,11 @@ The headline result is a divergence between measured performance and preference.
 
 
 ## Key Findings
-1. The final model used 520 observations from 26 participants, rating four dimensions (Situation Understanding, Model Abstraction, Mathematical Representation, and Reflection & Iteration) on a 1–4 rubric, with no missing values.
-2. Descriptively, the Peer role achieved the highest mean score (M = 7.92, SD = 2.54), followed by the TA role (M = 7.62, SD = 2.30) and the Tutor role (M = 7.42, SD = 2.50); the Struggling role obtained the lowest mean score (M = 6.08, SD = 2.51), while the Excellent role scored slightly higher (M = 6.62, SD = 2.32).
-3. In Model Abstraction, the Excellent Student performed significantly worse than the Peer (β = − 0.692, p = .015), TA (β = − 1.039, p < .001), and Tutor (β = − 0.769, p = .005); the Struggling Student performed significantly lower than the Tutor (β = − 0.615, p = .043) and TA (β = − 0.885, p < .001).
-4. In Reflection & Iteration, the Excellent Student (β = 0.692, p = .015) and the Peer (β = 0.769, p = .005) both outperformed the Struggling Student, while Situation Understanding and Mathematical Representation showed no significant differences — the latter a possible AI dependency effect.
-5. Preference and experience ran against competency: students ranked the Tutor most favorably (M = 2.35, SD = 1.02) and the Struggling Student least (M = 4.42, SD = 1.17), χ2 (4, N = 26) = 28.83, p < .001. Self-efficacy, usefulness, and ease of use also differed by role, χ2 (4, N = 26) = 24.85, 32.63, and 36.43, all p < .001, driven entirely by the Struggling role rating lowest, with no significant differences among the other four roles.
+1. Every comparison in the study rests on 520 rubric-rated observations from 26 university students, scored across four modeling dimensions on a four-point scale, with no missing values in the final model.
+2. The Peer role produced the highest overall competency scores and the Struggling Student the lowest. Peer averaged 7.92 on the summed rubric against 6.08 for the Struggling Student, with the Teaching Assistant, Tutor, and Excellent Student falling in between.
+3. Model Abstraction split the roles sharply. The Excellent Student, which hands over complete solutions, scored well below the Peer, Teaching Assistant, and Tutor roles, and the Struggling Student also trailed the Tutor and the Teaching Assistant.
+4. In Reflection & Iteration the ordering shifted: the Excellent Student and the Peer both outperformed the Struggling Student, while Situation Understanding and Mathematical Representation showed no reliable differences between roles — the latter, the authors suggest, a possible sign of AI dependence.
+5. Preference ran against measured performance. Students ranked the Tutor role most favorably and the Struggling Student least, and their ratings of self-efficacy, usefulness, and ease of use split the same way, with the Struggling role lowest and the other four indistinguishable.
 
 ## Five roles as scaffolding configurations
 

@@ -18,12 +18,12 @@ confidence: high
 
 ## Key Findings
 
-1. **A large positive pooled effect across 54 studies.** From 121 effect sizes and 7,431 participants, AI raised [[metacognition|metacognition]] with g = 0.624 (SE = 0.099, p < .001); 107 effects were positive, 13 negative, one null.
-2. **Heterogeneity sat mostly between studies** (Q = 1332.940, p < .001), and the [[meta-analysis-systematic-review|three-level model]] fitted better than either two-level alternative.
-3. **The control condition moderated the effect** (p = .029): largest against teacher instruction or peer interaction (g = 1.057), smallest against no-intervention controls (g = 0.373).
-4. **Measurement source moderated the effect** (p = .027), the sharpest result: self-report g = 0.776, behavioral observation g = 0.514, accuracy ratings g = 0.035.
-5. **Twelve other moderators were non-significant**: publication type, year, subject, task type, setting, [[research-methods-aied|study design]], pretest, level, culture, gender, AI role and AI type.
-6. **Publication bias was detected, and correction raised the estimate.** Egger's regression confirmed asymmetry (t(119) = 4.371, p < .001); trim-and-fill imputed 12 effects and moved pooled g to 0.777.
+1. **AI raised [[metacognition|metacognition]] by a large margin.** Across 54 studies and 121 effect sizes covering 7,431 learners, AI interventions produced a large positive effect, roughly six-tenths of a standard deviation, with 107 of the 121 effects pointing that way.
+2. **The effect varied mostly between studies.** Effects differed far more from one study to another than within studies, which is why the [[meta-analysis-systematic-review|three-level model]] fitted the data better than either two-level alternative.
+3. **What AI was compared against, and for how long, both mattered.** Gains were largest against teacher instruction or peer interaction (1.06) and smallest against no-intervention controls (0.37), and they grew steadily as interventions ran from under a week to 15–20 weeks.
+4. **How metacognition was measured changed the answer.** Self-report questionnaires showed a large effect, behavioral observation a moderate one and accuracy ratings essentially none — the sharpest moderator in the analysis, and the one that limits how far the headline travels.
+5. **Everything else tested made no reliable difference.** Publication type, year, subject, task type, setting, [[research-methods-aied|study design]], pretest, education level, culture, gender, AI role and AI type all failed to moderate the effect.
+6. **Publication bias was present, and correcting for it raised the estimate.** The tests indicated missing small or null results; imputing the dozen effects they implied left the pooled estimate somewhat larger, so the effect survives correction rather than dissolving.
 
 ## Why a three-level model was needed
 

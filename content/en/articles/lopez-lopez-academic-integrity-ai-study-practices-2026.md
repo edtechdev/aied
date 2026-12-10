@@ -21,11 +21,11 @@ confidence: high
 
 1. **AI use is routine.** Students across programs use tools like ChatGPT, Gemini, Copilot, and DeepSeek for brainstorming, explanation, translation, summarization, coding support, feedback, and early drafting.
 2. **Judgments are divided, not settled.** A slight majority rejected the view that using AI in academic tasks is fraud; more than one-third were undecided; a smaller group endorsed the fraud framing.
-3. **Use and perceived value drive permissiveness.** More frequent AI use (χ² = 78.08, p < 0.001) and stronger perceived learning support were associated with more permissive integrity judgments; in ordered logistic regression, frequent use (OR = 0.669) and perceived learning support (OR = 0.581) lowered odds of stricter fraud judgments.
-4. **Perceived [[creativity|creativity]] reduction drives strictness.** Students who believed AI reduced their creativity had significantly higher odds of endorsing stricter fraud judgments (OR = 1.498, p < 0.001).
-5. **Undecided students are engaged, not disengaged.** More than a third of the sample (n = 135) were undecided, yet a majority used AI almost always and nearly all reported it helped them understand topics—indecision reflects genuine ethical uncertainty, not inexperience.
-6. **Independent study time correlated with stricter judgments** (OR = 1.174, p = 0.033), suggesting students who invest more in independent preparation value process, effort, and accountability.
-7. **Perceived dependence, not frequency, predicted negative consequences.** Reported academic failure due to AI was strongly associated with perceived AI dependence (χ² = 25.44, Cramer's V = 0.267) but not with frequency of use.
+3. **Use and perceived value drive permissiveness.** Students who used AI more often, and who felt it supported their learning, judged AI use more permissively; in the ordered regression both frequent use and perceived learning support lowered the odds of calling AI use fraud.
+4. **Perceived [[creativity|creativity]] reduction drives strictness.** Students who believed AI reduced their own creativity were about one and a half times as likely to endorse the fraud framing, so the strictness tracks a fear of losing something rather than how much a student used the tools.
+5. **Undecided students are engaged, not disengaged.** The 135 undecided students, more than a third of the sample, mostly used AI almost always and nearly all said it helped them understand topics, so indecision reflects genuine ethical uncertainty rather than inexperience.
+6. **Independent study time came with stricter judgments.** The more time students spent preparing on their own, the more likely they were to see AI use as fraud, which the authors read as students who invest in the process valuing effort and accountability.
+7. **Perceived dependence, not frequency, predicted negative consequences.** Reported academic failure attributed to AI was strongly associated with feeling dependent on it but not with how often students used it, so the harm students described tracked reliance rather than exposure.
 
 ## What this means for practice
 

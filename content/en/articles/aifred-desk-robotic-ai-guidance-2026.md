@@ -28,12 +28,12 @@ source_depth: full text
 ## Key Findings
 
 1. AIfred is a desk-based robotic arm with a mini projector at the end-effector, using an overhead camera and motion capture to place AI-generated guidance beside handwritten work.
-2. In the math assignment, AIfred and ChatGPT performed comparably while assistance was available (6.7/10 vs. 7.3/10, p = .41), so co-location did not raise supported performance.
-3. Once assistance was withdrawn, ChatGPT-assisted participants fell to 4.4/10 while AIfred-assisted participants held at 7.0/10, a 60% higher short-term transfer score (p = .003).
-4. Three independent art and design professors ranked AIfred drawings first in 33 of 36 cases (92%), second in the remaining three, and never last (Kendall's W = .86).
+2. In the math assignment, AIfred and ChatGPT performed comparably while assistance was available (6.7/10 vs. 7.3/10), so putting the guidance on the desk did not raise supported performance.
+3. Once assistance was withdrawn, ChatGPT-assisted participants fell to 4.4/10 while AIfred-assisted participants held at 7.0/10, a 60% higher short-term transfer score and a reliable difference.
+4. Three independent art and design professors ranked AIfred drawings first in 33 of 36 cases (92%), second in the remaining three, and never last, with strong agreement between the three raters.
 5. Participants averaged 1 physical-digital context switch with AIfred versus 63 with ChatGPT, a 98% reduction, yet both groups rated the disruption as low (1.3/5 vs. 1.7/5).
-6. AIfred scored higher on perceived learning support (4.5/5 vs. 3.4/5, p < .001), innovation (4.5/5 vs. 3.5/5, p < .001) and satisfaction (4.2/5 vs. 3.5/5, p = .04), with no loss in perceived productivity (p = .61).
-7. Mean task completion time was higher with AIfred (349.5 s vs. 259.9 s; p = .02), which the authors read as sustained physical engagement rather than inefficiency.
+6. AIfred scored higher on perceived learning support (4.5/5 vs. 3.4/5), innovation (4.5/5 vs. 3.5/5) and satisfaction (4.2/5 vs. 3.5/5), with no loss in perceived productivity.
+7. Mean task completion time was higher with AIfred (349.5 s vs. 259.9 s), which the authors read as sustained physical engagement rather than inefficiency.
 
 ## A Robotic Arm That Puts Guidance on the Desk
 

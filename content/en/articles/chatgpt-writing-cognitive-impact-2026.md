@@ -21,11 +21,11 @@ confidence: high
 
 ## Key Findings
 
-1. **The hypothesis was falsified in direction, not for absence of an effect.** The predicted group × time interaction was significant (F(70) = 5.889, p = .018), but b = −1.450 showed that participants writing without ChatGPT had the steeper slope.
-2. **The means make the reversal concrete.** The experimental group moved from M = 1.5 to M = 6.94 on the knowledge-test sum, the control group from M = 0.79 to M = 8.29 — a larger gain from a lower start.
-3. **Motivation and interest mattered only for ChatGPT users.** Both entered significant group × covariable interactions (F(70) = 7.183, p = .009 and F(70) = 6.027, p = .017), while adding motivation made group × time non-significant (F(70) = 1.187, p = .280).
-4. **Nothing else predicted the effect, and few elaborations were generated.** [[self-efficacy|Self-efficacy]] for [[self-regulated-learning|self-regulation]] of academic writing, concentration, examples, connections and writing belief were non-significant, while the ChatGPT group produced only 2.25 of its 2.94 examples and 0.88 of 1.81 connections with the tool — a utilization deficiency (Miller, 2000).
-5. **The finding is statistically fragile and the authors say so.** Residuals deviated from normality (Shapiro-Wilk W = 0.96, p = .004), variance assumptions failed in two models, and the level-two sample fell short of N = 50.
+1. The predicted benefit appeared backwards: students writing without ChatGPT gained more from pre-test to post-test than those writing with it, so the tool did not amplify the writing-to-learn task and may have undercut it.
+2. The reversal is visible in the scores: the ChatGPT group finished at 6.94 on the knowledge test, while the unaided group reached 8.29 after starting from a lower base.
+3. Motivation and topic interest mattered only for ChatGPT users: students low in either were disadvantaged by the tool, and once motivation was taken into account the difference in learning over time disappeared.
+4. [[self-efficacy|Self-efficacy]] for [[self-regulated-learning|self-regulation]] of academic writing, concentration and writing beliefs predicted nothing, and students barely used the tool: the ChatGPT group generated only a fraction of the examples and connections it offered, a utilization deficiency.
+5. The authors call the finding fragile: residuals departed from normality, variance assumptions failed in two models, and the sample stayed below the 50 cases the analysis needed.
 
 ## Why a benefit was expected: writing-to-learn theory
 

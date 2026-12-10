@@ -23,11 +23,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. Overall information literacy rose 0.78 points on a 5-point scale in the experimental group against 0.25 for controls, a significant between-group difference (t(58) = 3.53, p < 0.001).
-2. Search skills gained most within-group (+0.87, d = 1.45); source evaluation followed (+0.83, d = 1.28), then information synthesis (+0.73, d = 1.15) and ethical usage awareness (+0.70, d = 1.12).
-3. The recommendation engine reached precision 0.68 and recall 0.61 (F1 = 0.64), improvements of 30.8% and 27.1% over the Boolean keyword baseline (precision 0.52, recall 0.48).
-4. Natural language query handling answered 72.8% of engineering-specific queries correctly, learning-path algorithms aligned with competency at 69.4%, and knowledge graph operations succeeded at 89.1%.
-5. The librarian component absorbed 312 consultations (10.4 per participant), 38.5% about source evaluation and quality, with 73.4% answered within 6 h; [[usability-research|usability]] scored 73.2 versus 62.8 (d = 1.15).
+1. Overall information literacy rose by 0.78 points on a five-point scale in the seminar group against 0.25 among controls — a reliable between-group difference and a large effect.
+2. Search skills improved most within the group, followed by source evaluation, then information synthesis and ethical usage awareness; all four components gained substantially, at roughly comparable magnitudes.
+3. The recommendation engine improved precision and recall by roughly 30% and 27% over a Boolean keyword baseline, a substantial gain for a task where keyword matching had been the default.
+4. Natural language query handling answered 72.8% of engineering-specific queries correctly, knowledge-graph operations succeeded 89.1% of the time, and learning-path alignment with competency ran behind both.
+5. The librarian component absorbed 312 consultations, roughly ten per participant, with 38.5% about source evaluation and most answered within six hours; [[usability-research|usability]] scored well above the comparison condition.
 
 ## Three components, three distinct jobs
 

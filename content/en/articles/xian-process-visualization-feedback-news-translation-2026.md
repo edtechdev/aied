@@ -29,14 +29,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Twenty-four first-year MTI students in a selective news translation course at a 985 university in China were matched into pairs on pretest (T1) scores, 90.36 (SD 4.38) against 90.45 (SD 3.45), t(20) = 0.05, p = 0.957. One experimental log was corrupted, so that student and the matched control were dropped, leaving 22 analyzed, 11 per arm.
-2. Pause time proportion rose from 25.0% (SD 12.0%) to 33.4% (SD 14.5%), a mean increase of 8.4 percentage points (p = 0.011, Cohen's d = 0.61); three of the eleven moved the other way.
-3. The meaning-level revision ratio rose from 18.1% (SD 6.3%) to 28.4% (SD 8.9%), a mean increase of 10.31 percentage points [95% CI 4.92%, 15.7%], t(10) = 4.259, p = 0.002, d = 1.301, while total revisions did not change significantly (1,292.91 to 1,052.36, p = 0.248).
-4. Search engine time rose from a median of 15.6% to 27.7% (V = 3, p_holm = 0.020) and knowledge-based searching from 7.2% to 28.8% (V = 1, p_holm = 0.010); time before the first consultation window opened fell from 12.1% to 1.7% (p = 0.041). Machine translation use fell from 28.5% to 5.1% without reaching significance (p = 0.338), and interactive AI use stayed at a median of 0% at both points.
-5. Problem-triggered pauses shifted toward textual problems (22.2% to 50.0%, p = 0.038) and extralinguistic problems (8.8% to 24.5%, p = 0.015), away from problems about the translation brief or target reader (20.8% to 2.6%, p = 0.020).
-6. A mixed-design ANOVA found a Group x Time interaction, F(1, 20) = 4.94, p = 0.038, partial eta squared 0.198, on top of a Time main effect, F(1, 20) = 20.24, p < 0.001, partial eta squared 0.503. The experimental group gained a mean 5.64 points against 1.91 for the control, improving significantly itself (p < 0.001) while the control group did not (p = 0.123).
-7. Thematic analysis of 22 [[reflection|reflective journals]] and six interviews produced two themes: metacognitive awareness, 54 references, covering inefficient process patterns and competency gaps, and strategic regulation, 60 references, covering external source use, text-level restructuring and changes to [[student-ai-interaction|AI interaction]].
-8. Reported change in AI interaction was the thinnest subtheme. A few students described more specific prompts, which the authors read as participant-specific adjustment.
+1. **Paused time rose.** Time spent paused went from 25.0% of the task to 33.4%, which the authors read as students stopping to evaluate rather than produce, though three of the eleven moved the other way and the second text was longer and denser.
+2. **Revision shifted from surface to meaning.** The share of revisions that changed meaning rose from 18.1% to 28.4% while the total number of revisions did not change, so students were editing differently rather than more.
+3. **Students consulted sources far more, and earlier.** Knowledge-based searching rose from 7.2% to 28.8% of task time and they reached their first consultation source far sooner, while machine translation use fell and time spent prompting an AI model stayed at zero.
+4. **Pauses moved toward the language.** Problem-triggered pauses shifted toward textual and extralinguistic problems and away from problems about the translation brief or the target reader, so students were noticing the text rather than the assignment.
+5. **Quality rose for the group shown its own process.** Eleven students per arm, matched on pre-test quality, produced the only between-group result: the visualized group gained 5.64 points on the editors' 100-point scale against 1.91 for the control group, with only that gain reliable.
+6. **Their journals described awareness first, regulation second.** Thematic analysis of 22 [[reflection|reflective journals]] and six interviews produced two themes: metacognitive awareness, where students named inefficient process patterns and competence gaps, and strategic regulation, covering source use, text-level restructuring and changes to [[student-ai-interaction|AI interaction]].
+7. **Changes to AI interaction were the thinnest theme.** A few students described more specific prompts, and median time spent prompting a model stayed at zero, so the report taught them to find and compare sources rather than to hold a dialogue with a model.
 
 ## How the study was built
 

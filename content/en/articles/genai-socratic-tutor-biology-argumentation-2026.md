@@ -27,13 +27,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. After controlling for baseline TAP scores, the AI group's adjusted post-test argumentation mean was 3.91 against the control group's 3.21 — a difference of 0.70, F(1,121) = 14.23, p < .001, ηp2 = .105.
-2. Gains were asymmetric: rebuttal skills (adjusted M = 2.74 vs. 1.83; d = 0.88) and counter-evidence evaluation (2.89 vs. 1.95; d = 0.98) moved far more than claim formation (d = 0.33).
-3. The experimental group advanced roughly 2.2-fold faster, at 0.214 points per week versus 0.096 for peer discussion, with the group gap widening across the eight weeks.
-4. Coded discourse shifted sharply: acknowledgment of limitations rose from 15.4% to 78.8%, counter-argument integration from 9.6% to 61.5%, and epistemic hedging from 31.2% to 72.1%.
-5. More experimental students reached the top PISA tiers — 18 (29.1%) attained Levels 4–5 against 6 (9.7%) in the control group, χ² = 16.34, Cramér's V = 0.36.
-6. Germane cognitive load rose (M = 4.3 vs. 3.1, d = 1.22) while extraneous load fell (3.2 vs. 3.8), suggesting the tutoring added productive rather than counterproductive demand.
-7. A Critical Thinking × Treatment interaction (β = 0.67, SE = 0.19, p < .001, ΔR2 = .089) shows the benefit was uneven, larger for students who began with stronger [[critical-thinking|critical thinking]].
+1. After controlling for baseline argumentation scores, students taught by the AI Socratic tutor reached an adjusted mean of 3.91 against 3.21 for peer discussion — a moderate-to-large advantage in the quality of written argumentation.
+2. Gains were asymmetric: rebuttal skills rose to 2.74 against 1.83, and counter-evidence evaluation improved by a similar margin, while claim formation moved only modestly.
+3. Students with the AI tutor gained argumentation quality at 0.214 points per week against 0.096 for peer discussion, and the gap widened across the eight weeks.
+4. Coded discourse shifted sharply: acknowledgment of limitations rose from 15.4% to 78.8% of coded turns, and counter-argument integration and epistemic hedging rose comparably, so students were qualifying claims and weighing opposing evidence far more often.
+5. More experimental students reached the top PISA levels: 29.1% attained Levels 4–5 against 9.7% in the control group, so the top bands held a larger share of the tutored class, not just a few strong students.
+6. Germane cognitive load rose (4.3 against 3.1) while extraneous load fell, suggesting the tutoring added productive rather than counterproductive demand: students worked harder on the reasoning itself, not on managing a confusing interface.
+7. The benefit was uneven: the treatment interacted with prior critical thinking, so students who began with stronger [[critical-thinking|critical thinking]] gained more from the tutor than classmates who started weaker.
 
 ## Method and Evidence
 

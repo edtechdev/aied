@@ -29,13 +29,14 @@ verified: [citation, numbers]
 > **Synthesis:** Clinton-Lisell (2026) asked whether a semester-long open [[pedagogy|pedagogy]] project improves college students' information literacy, and whether adding [[generative-ai|generative AI]] tools changes the gain. Two sections of an introductory [[early-childhood-elementary-ai-education|child development]] course at a US public university worked with the instructor to update citations in a 420-page openly licensed textbook. One section used library databases only (n = 55); the other also used Scite.ai and SciSpace (n = 58), for 113 students whose assignments were analyzed. Perceived source-finding skills rose in both sections, from 3.76 to 4.24 on a five-point scale, with no difference in growth between sections. The AI section was likelier to have a recent article approved on first submission and to finish both assignments, but scored lower. Students were not randomly assigned, so none of this is causal.
 
 ## Key Findings
-1. Perceived source skills increased across the semester in both sections, F(1, 84) = 47.30, p < 0.001, partial η2 = 0.36, with the pooled mean moving from 3.76 (SD = 0.55) to 4.24 (SD = 0.52) on a five-point scale.
-2. AI enhancement added nothing to that growth: the interaction was null, F(1, 84) = 0.04, p = 0.85, partial η2 = 0.00, and mean change was 0.48 (SD = 0.59) in the traditional section against 0.50 (SD = 0.71) in the AI-enhanced section.
-3. The sections did not differ overall on perceived source skills, F(1, 84) = 2.99, p = 0.09, partial η2 = 0.03, a difference the paper reports as unreliable.
-4. For the recent article, the distribution of submission attempts differed, χ2(2) = 6.56, p = 0.04, Cramer's V = 0.25: 81.0% of the AI-enhanced section had an article approved on the first submission against 67.3% of the traditional section, and 1.7% submitted none against 14.5%.
-5. For the historical article there was no such difference, χ2(2) = 1.40, p = 0.50, Cramer's V = 0.14, with 75.9% and 69.1% approved on the first attempt.
-6. Summary table scores were high in both sections, 174.73 (SD = 15.40) and 173.86 (SD = 8.87) out of 180, but the distributions differed, Mann-Whitney U = 618.00, p < 0.001, r = 0.44, with the traditional section ranking higher at a mean rank of 65.27 against 39.54.
-7. Completion favored the AI-enhanced section: 96.6% finished both summary tables against 81.8%, χ2(1) = 6.46, p = 0.01, Cramer's V = 0.24.
+
+1. Students in both sections rated their source-finding skill higher at the end of the semester, moving from 3.76 to 4.24 on a five-point scale — a large gain that had nothing to do with AI.
+2. Adding AI tools changed nothing: growth was 0.48 points in the traditional section against 0.50 in the AI-enhanced section, a gap the paper treats as no difference at all.
+3. The sections did not differ overall on perceived source skills, and the author treats the small remaining gap between them as unreliable rather than as an AI effect.
+4. For the recent article, the AI-enhanced section was likelier to have an article approved on first submission — 81.0% against 67.3% — and almost none left the assignment unsubmitted.
+5. The historical article showed no such advantage: first-submission approval was about the same in both sections, at 75.9 and 69.1%, so the AI benefit depended on the task.
+6. Summary-table scores sat near the top of the scale in both sections, but the traditional section's scores ranked higher, so the AI-enhanced section did slightly worse on the graded work.
+7. Completion favored the AI-enhanced section: 96.6% finished both summary tables against 81.8% of the traditional section, so the AI tools kept more students to the end of the project.
 
 ## Two sections, one textbook, no random assignment
 

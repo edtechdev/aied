@@ -25,10 +25,10 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **The prompt moved report viewing.** Among 330 teachers in the main analytic sample, 75.3% of the encouragement group viewed the first-assignment report versus 62.8% of controls, a gain of 12.5 percentage points (p = 0.0141). The first-stage F-statistic was 6.09, below the F > 10 rule of thumb, so the instrument was weak.
-2. **Viewing the report raised next-assignment completion.** The Anderson-Rubin test on the proportion of students completing the second assignment was significant (F = 4.092, p = 0.044; 95% CI [0.022, 2.680]), ruling out a null effect and supporting an increase of at least 2 percentage points. The Fuller(1) point estimate of 0.577 suggested a far larger gain, which the authors read as likely inflated by the weak instrument.
-3. **Starting and value-added outcomes did not move.** The Anderson-Rubin tests were not significant for the proportion starting the second assignment (F = 2.442, p = 0.119) or for value-added scores (F = 0.116, p = 0.733), and the student-level analyses of starting and completing were likewise null.
-4. **Large classes had no room to be encouraged.** Teachers with more than 43 students viewed the first-assignment report at similar high rates whether encouraged or not (77% versus 75%), so the design could not identify an effect there; among teachers with fewer than 44 students, the Anderson-Rubin test on completion gave F = 7.475, p = 0.007, with a lower bound of 0.245 (at least a 24.5 percentage point increase), and students were approximately 60 percentage points more likely to complete (AR F = 44.517, p < 0.001).
+1. **The prompt moved report viewing.** Among teachers new to the platform, 75.3% of the encouragement group opened the first-assignment report against 62.8% of controls, a reliable but modest gain that left the instrument too weak for confident magnitudes.
+2. **Viewing the report raised next-assignment completion.** Tests that stay valid when the instrument is weak ruled out a null effect and put the increase at no less than 2 percentage points; the conventional point estimate reached about 60 percentage points, which the authors judged an artifact.
+3. **Starting and value-added outcomes did not move.** Neither the proportion of students starting the second assignment nor value-added scores showed a reliable effect, at class or student level, so the report appears to work on finishing rather than on beginning or on measured learning.
+4. **Large classes had no room to be encouraged.** In the largest class third, encouragement left report viewing essentially unchanged, so no effect could be estimated there; among teachers with fewer than 44 students, the share of students completing the next assignment rose by at least 24.5 percentage points.
 
 ## A randomized-encouragement design around a teacher prompt
 

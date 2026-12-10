@@ -27,13 +27,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across all 13 experiments, actors who disclosed AI use were trusted less than those who did not; the within-paper meta-analysis of 4,093 observations put the pooled effect at θ = 0.81, z = 10.52, 95 % CI [0.66, 0.96], p < 0.001.
-2. Study 1 (195 undergraduate business students) found students trusted a professor less when she disclosed [[automated-assessment|AI grading]] (M = 2.48, SD = 0.56) than when a human teaching assistant was disclosed (M = 2.87) or nothing was disclosed (M = 2.96), F(2, 192) = 15.92, p < 0.001, η2 = 0.14.
-3. The penalty held when the trustor held more power: Study 2 (85 supervisors with hiring experience) found M = 2.91 for AI disclosure versus M = 4.40 for no disclosure, d = 1.42; Study 3 (345 investors) found M = 4.18 versus M = 5.08 for an investment fund's advertisement, d = 0.69.
-4. Legitimacy carried the effect. In Study 6 (427 panel members) AI disclosure reduced perceived legitimacy and legitimacy in turn raised trust, giving an indirect effect of ab = −0.56, SE = 0.06, 95 % CI [−0.68, −0.43].
-5. Study 10 (753 panel members) showed the disclosure penalty exceeded algorithm aversion: a human who disclosed AI use was trusted least (M = 4.94) compared with an autonomous AI agent (M = 5.61) and a non-disclosing human (M = 5.72), F(2, 750) = 46.07, p < 0.001.
-6. Study 13 (195 panel members) found third-party exposure worse than self-disclosure: exposure M = 2.49, disclosure M = 3.15, no disclosure M = 4.02, F(2, 192) = 37.41, p < 0.001.
-7. The moderators were weak: technology attitude (b = 0.19, z = 5.38) and perceived AI accuracy (b = 0.17, z = 5.35) attenuated the negative effect, while AI familiarity did not (b = 0.00, p = 0.89).
+1. Actors who disclosed AI use were trusted less than those who stayed silent. Across all thirteen experiments, and in a pooled analysis of 4,093 observations, disclosure lowered trust, an effect the authors treat as large.
+2. Students trusted a professor less when she disclosed [[automated-assessment|AI grading]]. Trust sat at 2.48 when AI grading was named, against 2.87 when a human teaching assistant was named, and silence landed at much the same level.
+3. The penalty held even when the person judging held power over the actor. Supervisors with hiring experience trusted an AI-disclosing applicant far less, at 2.91 against 4.40 for silence, and investors judging a fund's advertisement showed the same pattern at smaller scale.
+4. Perceived legitimacy carried the effect. Disclosing AI use made the actor look less legitimate, and lower legitimacy in turn predicted lower trust, which the authors treat as the path through which disclosure does its damage.
+5. The disclosure penalty ran deeper than ordinary algorithm aversion. A human who disclosed AI use was trusted least — below an autonomous AI agent doing the same task, and below a human who said nothing.
+6. Third-party exposure cost more trust than self-disclosure. An outsider revealing AI use drew less trust, at 2.49, than the actor disclosing it voluntarily, at 3.15, and silence was trusted more than either.
+7. The moderators softened the penalty but never removed it. Favorable attitudes toward technology and the belief that AI is accurate each reduced the trust cost, while familiarity with AI and the trustor's own AI use changed nothing.
 
 ## Who the studies actually sampled
 

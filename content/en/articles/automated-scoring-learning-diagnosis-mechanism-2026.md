@@ -30,12 +30,12 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **Writing gains favored the diagnostic routine.** Control rose from 66.57 to 70.15 and Diagnostic Review from 65.56 to 71.48, mean gains of 3.58 and 5.92 points, a between-group difference of 2.35 points (Hedges' g = 1.12, p < 0.001).
-2. **Diagnostic accuracy was higher in Diagnostic Review in all three cycles,** with estimated marginal means of 0.696, 0.721 and 0.775 against 0.590, 0.619 and 0.619 (Hedges' g = 1.35, 1.17, 1.71, all p < 0.001).
-3. **Feedback comprehension showed the strongest association with revision quality** (r = 0.501, p < 0.001), ahead of actionability (r = 0.480) and diagnostic accuracy (r = 0.445).
-4. **Groups diverged more as cycles repeated for four of five outcomes, but not for actionability.** Group by Cycle interactions were significant for diagnostic accuracy (F = 3.57, p = 0.030), comprehension (F = 3.18, p = 0.044), revision quality (F = 4.02, p = 0.019) and self-assessment accuracy (F = 10.31, p < 0.001), but not for actionability (F = 1.63, p = 0.199).
-5. **AI-teacher agreement was moderate and issue-dependent,** at mean F1 = 0.768 (SD = 0.037) in Diagnostic Review against 0.650 (SD = 0.030) in Control, highest at vocabulary word choice (0.824) and lowest for source use/evidence in Control (0.579).
-6. **The routine changed revision type and teacher time.** Control revisions stayed surface-level in 36.5%, 42.4% and 40.6% of coded revisions, and review ran 10.06 to 10.79 minutes per cycle in Diagnostic Review against 7.82 to 8.28 in Control.
+1. **Writing gains favored the diagnostic routine.** Control students rose from 66.57 to 70.15 and Diagnostic Review students from 65.56 to 71.48, mean gains of 3.58 against 5.92 points and a 2.35-point advantage with a large effect size.
+2. **Diagnostic accuracy was higher in Diagnostic Review in all three cycles,** at 0.696, 0.721 and 0.775 against 0.590, 0.619 and 0.619, each a large effect.
+3. **Feedback comprehension showed the strongest association with revision quality,** ahead of actionability and diagnostic accuracy, though all three were positively related to how well students revised.
+4. **Groups diverged more as cycles repeated for four of five outcomes, but not for actionability.** The gap widened across cycles for diagnostic accuracy, comprehension, revision quality and self-assessment accuracy, while actionability stayed level.
+5. **AI-teacher agreement was moderate and issue-dependent,** averaging 0.768 in Diagnostic Review against 0.650 in Control, highest at vocabulary word choice (0.824) and lowest for source use and evidence in Control (0.579).
+6. **The routine changed revision type and teacher time.** Control revisions stayed surface-level in 36.5%, 42.4% and 40.6% of coded revisions, and review ran 10.06–10.79 minutes per cycle in Diagnostic Review against 7.82–8.28 in Control.
 
 ## How the diagnostic-review routine was built and coded
 
