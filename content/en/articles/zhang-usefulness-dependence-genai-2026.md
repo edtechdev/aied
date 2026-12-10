@@ -1,7 +1,7 @@
 ---
 title: "From \"usefulness\" to \"dependence\": the dynamic evolution mechanism of generative AI use behaviors"
 created: "2026-11-04T09:20:30-05:00"
-updated: "2026-11-04T12:00:00-05:00"
+updated: "2026-12-10T07:18:37-05:00"
 type: article
 foundations: [cognitive-offloading, ai-education]
 technology: [generative-ai, llm]
@@ -23,49 +23,62 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: "deepseek/deepseek-v4.1-flash-1017"
+    role: revision
+    date: "2026-12-10"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Renjing Zhang follows 524 Chinese [[higher-ed|university]] students across four waves and 18 months to watch a familiar [[technology-acceptance-model|acceptance]] story turn less tidy: [[generative-ai|generative AI]] usefulness falls sharply after first contact, partly recovers, and yet predicts *less* later [[cognitive-offloading|reliance]], not more. Her chain runs from perceived usefulness through actual use, technology integration and habit, and its indirect effect on academic dependence is negative while its direct effect is indistinguishable from zero, so "high usefulness, efficient use, low dependence" fits better than the spiral her title advertises. The two risk perceptions also split: technological concerns fall steadily while ethical concerns sink and rebound, and [[trust|trust]] overshoots its own baseline. For [[ai-education|AI education]] the signal is that continued [[llm|LLM]] use and problematic reliance are empirically distinct: continuance intention, a [[motivation|motivational]] measure, moved opposite to academic dependence, which makes [[student-ai-interaction|student AI interaction]] a design question rather than a volume question.
+> **Synthesis:** Renjing Zhang followed 524 Chinese [[higher-ed|university]] students across four waves and 18 months to watch a familiar [[technology-acceptance-model|acceptance]] story stop behaving as expected. Perceived [[generative-ai|generative AI]] usefulness was already at its peak in the first wave, fell sharply, then partly recovered, and predicted less later functional [[cognitive-offloading|reliance]] rather than more. The measured chain runs from usefulness through actual use, technology integration and habit, and its indirect effect on academic dependence is negative while the direct effect is close to zero, so high usefulness with efficient use and low dependence fits better than the spiral the title advertises. The two risk perceptions also split: technological concerns fell at every wave while ethical concerns dropped and rebounded, and [[trust|trust]] ended above its own baseline. Continued [[llm|LLM]] use and problematic reliance are, in these data, separable.
 
 ## Key Findings
 
-1. **Eighteen months, four waves, no attrition.** Of 600 [[self-report-measures|questionnaires]] distributed in June 2024, 524 were valid, and every one of those returned at every later wave, covering 12 constructs and 35 items.
-2. **Usefulness traced a U, not the predicted inverted U.** The baseline was already the peak: usefulness fell across the middle waves and partly recovered by the last, without ever returning to where it started.
-3. **Trust dipped, then overshot.** It fell across the first three waves and then rose above its starting level at the last.
-4. **The two risk perceptions diverged.** Technology concerns fell steadily from a high start to a moderate level, while ethical concerns dropped and then climbed back almost to baseline.
-5. **Integration carried only a quarter of habit formation.** Use at T2 predicted habit at T3 mostly directly, with technology integration mediating about a quarter of the association.
-6. **Early trust weakly predicted continuance intention.** Trust at the first wave predicted intention at the last, partly through satisfaction in between, and accounted for little of the variance.
-7. **Usefulness predicted lower dependence.** Its effect on academic dependence was negative and almost entirely indirect through use, integration and habit, with a direct effect indistinguishable from zero; moral disengagement moved the same way.
+1. Eighteen months, four waves, no attrition. Of 600 questionnaires distributed at baseline in June 2024, 524 were valid and every one of those students completed all four waves, answering 35 items covering 12 constructs.
+2. Usefulness had already peaked at the first measurement. It fell from a mean of 5.24 to 4.12 and 4.14 before recovering to 4.65, so the predicted initial rise never appeared and the recovery did not restore the starting level.
+3. Trust fell and then overshot. It declined from 4.38 to 3.96 and 3.92 across the middle waves, then rose to 4.49, significantly above where it began.
+4. The two risk perceptions ran on different clocks. Technology concerns fell at every wave, from 6.08 to 4.02, while ethical concerns dropped from 5.36 to 4.17, held at 4.18, and then returned to 5.28, indistinguishable from baseline.
+5. Habit formed mostly off the cognitive path. Frequency of use predicted later habit largely directly, with technology integration — the sense that AI is woven into one's learning — accounting for about a quarter of the association.
+6. Early trust was a starting block, not an engine. Trust in the first wave predicted continuance intention eighteen months later, partly through satisfaction, but the model accounted for roughly fifteen percent of the variance in that intention.
+7. Usefulness predicted less dependence, not more. Its association with later academic dependence was negative and ran almost entirely through use, integration and habit, with a direct effect near zero; moral disengagement moved the same way.
 
-## Summary
+## Four occasions, one cohort, and what that can support
 
-The paper asks what happens to acceptance constructs after adoption, as a tool moves from exploration to embedding. Zhang's answer is a four-wave panel recruited by convenience from three comprehensive universities in eastern, central and western China, measured every six months from June 2024 to December 2025. Twelve constructs were measured at every wave on 7-point scales, from usefulness and [[trust|trust]] through integration, habit, moral disengagement and academic dependence. Analyses are [[quantitative-research|repeated-measures ANOVA]] with Greenhouse-Geisser correction and Bonferroni contrasts, plus PROCESS mediation with 5,000 bootstrap samples. The measurement model fits acceptably, χ2(528) = 1096.52, CFI = 0.92, RMSEA = 0.045, and Harman's single factor accounts for 25.71% of variance, read as tolerable common-method bias.
+The panel was recruited by convenience from three comprehensive universities in eastern, central and western China, and measured twice a year for three successive half-years. Enrollment was restricted to undergraduates already using a generative AI tool, and the sample is narrow in ways the paper states plainly: 80.7% women, 96.4% humanities and social sciences, one science or engineering student in 524, and only first- and second-year students. Against national figures of about 54% women and 45% science and engineering majors, that describes a group, not a population.
 
-## Study Design and Method
+Twelve constructs were measured at every wave on seven-point scales, 35 items in all, every one traceable to a published instrument and either adopted or adapted. Actual use rests on two items, one a frequency question, and ethical concerns on three — the two weakest scales in the set, with average variance extracted of 0.468 and 0.497 and composite reliability of 0.663 for use. The analysis is [[quantitative-research|quantitative]]: four repeated-measures ANOVAs with Greenhouse-Geisser correction and Bonferroni contrasts, plus bootstrapped mediation. No growth model or latent class model was estimated, so the stage labels in the paper name the ordering of four occasion means, not a fitted curve. Four occasions cannot locate where a stage ends.
 
-Two features matter first. Zhang is explicit that her stage vocabulary names the ordering of four occasion means, not a fitted curve; four occasions cannot locate where a stage ends. And the sample is homogeneous in ways that shape the findings: 80.7% female, 96.4% humanities and social sciences, first- and second-year students only, which the paper flags against national figures of roughly 54% women and 45% science and engineering majors. Retention of 100% across three follow-ups is unusual. All measures are self-report, with actual use on two items (α = 0.704) and ethical concerns on three (α = 0.776, AVE = 0.468), both marginal against the rest of the instrument.
+## A peak already passed, and two clocks of risk
 
-## Four trajectories, and why the split matters
+The trajectory results are the cleanest contribution, and the first contradicts the hypothesis. Zhang expected usefulness to rise and then decline; instead the first occasion was the highest point in the window, followed by a sharp fall, a plateau, and a partial recovery. Her reading is a novelty effect compressed into a window shorter than the six months between waves: 82% of participants already had more than a month of experience at baseline, so the study caught the early peak rather than first contact. The two explanations for the later recovery — end-of-year task pressure raising the tool's value, and better-calibrated expectations letting students match it to tasks — are labeled post hoc, and the design cannot separate them from a policy change or a product release.
 
-The trajectory results are the cleanest contribution. Usefulness never rose: the first occasion was already its peak, which Zhang reads as generative AI compressing the novelty arc into a window shorter than a six-month interval, since 82% of her sample had more than one month of experience at T1. Trust followed the adjustment-then-internalization shape she predicted, but overshot rather than stabilized. The divergence between risk perceptions is the interesting part: concerns about accuracy, privacy and misleading output declined with familiarity, while ethical concerns about bias, opacity and dependency collapsed and then returned almost to baseline. Zhang grounds this in the hierarchy of quality judgments: concrete lower-order attributes are revised quickly, abstract normative ones slowly. Desensitization and re-sensitization are different clocks, not contradictory findings.
+Trust followed the predicted adjustment-then-internalization shape but ended higher than it started, an overshoot the paper treats cautiously, naming statistical regression, sample specificity and chance as alternatives. The divergence between the two risk perceptions is the more interesting result. Concerns about accuracy and privacy declined monotonically as familiarity grew, while ethical concerns about bias, opacity and dependency collapsed in the first interval and then returned almost to baseline. Zhang grounds this in a hierarchy of quality judgments: concrete attributes tied to direct experience are revised quickly, abstract normative ones move with context instead. Re-sensitization is a different clock, not a contradiction — though she notes that the rebound coincided with end-of-term pressure while an earlier exam period produced none, so pressure alone is not sufficient.
 
-## What predicts dependence, and what does not
+## Habit forms mostly off the cognitive path
 
-The dependence results cut against the framing the title sets up, and Zhang says so. Higher initial usefulness predicted lower academic dependence and lower moral disengagement, entirely through the use, integration and habit sequence, direct effects near zero. She reads this as a virtuous cycle: students who find the tool useful use it efficiently rather than leaning on it, and continuance intention correlates –0.37 with academic dependence at T4, so using and being unable to work without are separable. The mediation evidence is thinner than the pathway implies: integration absorbs 23.39% of the use-to-habit association, and the trust model explains R2 = 0.147 with no baseline control, so that coefficient is an association, not an effect on change.
+The habit model is where the paper is most careful about what a mediation coefficient can mean. Use at the second wave predicted habit at the third, and technology integration carried 23.39% of that association, leaving a direct path several times larger. Zhang reads the residual as evidence that dual-process habit formation — cue-driven repetition, the stable context of opening the assistant first when writing, the quick reward of an instant answer — may matter more than the reflective sense of integration. She then states the limit: a residual direct effect is an unexplained association, not a measure of automaticity, and because use and integration were measured at the same wave, reverse causation cannot be excluded.
+
+## Why usefulness predicted less dependence
+
+The dependence result is the one that cuts against the title, and the paper says so. Usefulness at baseline predicted lower academic dependence at the final wave, with the total association running almost entirely through use, integration and habit and the direct path indistinguishable from zero. Moral disengagement showed the same pattern. Two readings are offered, neither tested: useful tools may be treated as instruments rather than crutches, preserving autonomy; or dependence may originate less in usefulness than in the alienation of use motives — deadline pressure, time scarcity, the wish not to think. The zero-order correlations of –0.284 between usefulness and dependence, and of –0.37 between continuance intention and dependence at the final wave, support the separability claim rather than either mechanism.
+
+Trust behaves as an initial condition rather than an engine. Baseline trust predicted continuance intention — a [[motivation|motivational]] measure, not a behavior — eighteen months later at 0.400, about a quarter of it through satisfaction, with an R² of 0.147. Because baseline continuance intention was available but not entered as a covariate, that coefficient is an association across the interval and an upper bound. For [[ai-education|AI education]] the consequence is that continued use and dependence have to be tracked as different outcomes.
 
 ## What this means for practice
 
-- **Instructors.** Design for discerning use rather than reduced use: the students who found the tool most useful were least dependent later. Teach verification and disclosure as part of [[student-ai-interaction|interaction]], since accuracy concerns fade while ethical ones return.
-- **Faculty developers.** Treat ethical concern as cyclical, not solved: it fell to 4.18 and returned to 5.28 with no intervention, so one induction session meets students at an arbitrary point.
-- **Administrators.** Continued use is a poor proxy for dependence in institutional data; the two were negatively correlated at T4. Survey reliance separately from frequency before writing usage-volume policy.
-- **Researchers.** Four waves bought description, not mechanism. Add baseline intention, a third actual-use item, and shorter intervals if the novelty arc is the object.
+- **Instructors.** Design for discerning use, not less use: the students who found the tool most useful were least dependent later. Teach verification and disclosure as part of [[student-ai-interaction|interaction]], since accuracy concerns fade while ethical ones return.
+- **Faculty developers.** Treat ethical concern as cyclical: it fell and returned with no intervention, so one induction session meets students at an arbitrary point. Schedule reflection where pressure peaks.
+- **Administrators.** Continued use is a poor proxy for dependence; the two were negatively related at the final wave. Survey reliance separately from frequency before writing usage-volume policy.
+- **Instructional designers.** Build the behavioral side: fixed AI-free work periods and assignment structures that break the habit of opening the assistant the moment an assignment is opened, since the cognitive route carried only a quarter of the habit association.
+- **Researchers.** Four waves at six-month intervals bought description, not mechanism. Front-load the baseline, test measurement invariance, add a third actual-use item, and fit latent growth models if curve shape is the object.
 
 ## Limitations
 
 - A convenience sample of 524 students at three universities, 80.7% female, 96.4% humanities and social sciences and with no senior students, so the trajectories describe this group only.
-- Actual use rests on two items with α = 0.704 and ethical concerns on an AVE of 0.468, both marginal, and all twelve constructs are self-reported at every wave.
-- The trust-to-intention estimate omits T1 continuance intention as a covariate, so β = 0.400 is a total association across 18 months, best read as an upper bound.
+- All twelve constructs are [[self-report-measures|self-reported]] at every wave; actual use rests on two items and the dependence and moral disengagement items are the most exposed to social desirability.
+- Measurement invariance across waves was not tested — the author's most consequential omission: a mean difference is ambiguous between real change and a shift in scale use.
+- Four occasions cannot distinguish a smooth nonlinear curve from a period effect, identify individual differences in trajectory, or separate a rebound from measurement error at a single occasion.
+- The trust-to-intention estimate omits baseline continuance intention as a covariate, so it is a total association across eighteen months and an upper bound.
 
 ## Citation
 

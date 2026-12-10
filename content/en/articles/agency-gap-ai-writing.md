@@ -2,7 +2,7 @@
 title: "The agency gap in AI-supported writing: How reactive and proactive agent designs shape multimodal reasoning"
 doi: "10.1016/j.caeai.2026.100655"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-10-31T15:37:04-04:00"
+updated: "2026-12-10T07:18:37-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [scaffolding]
@@ -21,55 +21,62 @@ ai_assist:
     role: revision
     date: "2026-10-31"
     agent: hermes-agent
+  - model: "deepseek/deepseek-v4.1-flash-1017"
+    role: revision
+    date: "2026-12-10"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A randomized experiment (n = 79 students and recent graduates of [[medical-education|medical]] and [[nursing-education|nursing]] programs) examining how the **initiative design** of an AI writing agent shapes reasoning, agency, and immediate independent performance. Students completed two [[multimodal|multimodal]] analytical writing tasks over data captured in a high-fidelity ward [[simulation|simulation]] run by teams of four nursing students, which produced a bar chart of time spent per behavior, a communication network and a ward heatmap. Each student worked with either a **reactive agent** (responds only when prompted, n = 39) or a **proactive agent** (initiates sequenced questions and feedback, n = 40). [[generative-ai|GenAI]] literacy was measured with the validated 20-item **GLAT**. The study introduces the **agency gap**: a relational mismatch between the initiative an [[agentic-ai|AI agent]] demands and the learner's capacity to initiate, monitor, evaluate, and internalize AI-supported reasoning — neither an individual deficit nor a fixed property of the system.
+> **Synthesis:** A randomized experiment with 79 [[medical-education|medical]] and [[nursing-education|nursing]] students and recent graduates tested whether the division of initiative in an [[agentic-ai|AI writing agent]] changes how learners reason over [[multimodal|multimodal]] data. Each wrote two analytical responses to visuals from a high-fidelity ward [[simulation|simulation]] — a behavior bar chart, a communication network and a heatmap — with a reactive agent that answered only when prompted (39) or a proactive agent that posed a fixed sequence of questions and feedback (40). [[generative-ai|GenAI]] literacy was measured with a 20-item test before writing, and a second task followed with the agent removed. Proactive dialogue linked concepts, adequate application and constructive engagement; reactive dialogue stayed factual and procedural. Literacy predicted visual data integration, critical thinking and overall quality after support was withdrawn, but agent design showed no direct effect and no interaction with literacy.
 
-## Key findings
+## Key Findings
 
-### RQ1 — Epistemic network structure differs strongly by design
-- ENA (explaining 38.3%/22.7% and 27.5%/26.4% of variance) separated conditions with **large effects** (Cliff's δ = −0.56, −0.78; both p < .001).
-- **Proactive** dialogues: stronger links between conceptual reasoning, adequate reasoning, and constructive [[student-engagement|engagement]] (EP-CS–EP-CP-Adeq, EP-PS–EP-CP-Adeq, I-CON–EP-CP-Adeq) — more integrated epistemic elaboration.
-- **Reactive** dialogues: more factual/procedural/off-task pairings (EP-PS–EP-OFF, EP-OFF–I-ACT) — the learner's own [[regulation|regulation]] is more visible but discourse stays descriptive.
-- The difference is in *how ideas are connected*, not how often categories appear and not the final score.
+1. Agent design changed how ideas were connected, not how often they appeared. Epistemic network analysis separated the conditions with large centroid shifts in both models, and the authors stress this reflects the organization of talk, not category frequency or final score.
+2. Proactive dialogue integrated conceptual reasoning with adequate application and constructive engagement; reactive dialogue organized around factual and procedural exchanges. The strongest reactive-specific pairing linked factual statements to off-task talk, weight 0.27; the proactive network tied conceptual statements to adequate application.
+3. GenAI literacy predicted three of six writing outcomes once the agent was removed: visual data integration (odds ratio 1.14 per standard deviation), critical thinking (1.15) and the composite score (1.11). It did not predict insightfulness, organization and coherence, or linguistic quality.
+4. Performance with the agent predicted performance without it on all six outcomes. The authors read this as continuity and warn it cannot distinguish learning from stable competence.
+5. Neither agent condition nor domain-specific visualization knowledge had a significant unique association with post-support writing, and no literacy-by-design interaction was significant, so neither design was shown to raise scores or steepen literacy slopes.
+6. The condition-specific mediation estimates were suggestive only: a total literacy association appeared in the reactive condition and essentially none in the proactive one, but both indirect effects spanned zero and the formal interaction test did not support moderation.
+7. Learners' reflections yielded three design heuristics: sustain autonomy through contextual and confirmatory feedback, promote integrative reasoning through dialogic scaffolding, and align initiative with expertise and task complexity. Fourteen reflections credited the proactive agent with helping them combine evidence across visuals, ten with its targeted questions.
 
-### RQ2 — GenAI literacy predicts immediate independent performance
-- After AI support was removed, GLAT predicted **Visual Data Integration** (OR 1.14, p = .039), **[[critical-thinking|Critical Thinking]]** (OR 1.15, p = .029), and the **Composite score** (OR 1.11, p = .032) — modest, higher-order effects; not significant for insightfulness, organization, or linguistic quality.
-- AI-supported performance strongly predicted AI-removal performance on all dimensions (all p ≤ .001) — continuity, but cannot distinguish learning from stable competence.
-- No significant condition effect and **no significant literacy-by-design interaction**.
+## The design: one model, two divisions of initiative
 
-### RQ3 — Mediation patterns are suggestive, not confirmatory
-- Reactive condition: significant total literacy→performance association (β = 0.172, p = .020) with direct path remaining (β = 0.140); indirect effect non-significant (95% CI [−0.022, 0.108]).
-- Proactive condition: total and direct coefficients near zero; indirect non-significant.
-- Pattern is *consistent with* smaller literacy-related performance differences under proactive scaffolding, but does **not establish** compensation, mediation, or moderation — hypothesis-generating for future adequately powered tests.
+Both agents shared the same platform, retrieval-augmented generation pipeline, visualization knowledge base and multimodal model, so the contrast was not capability or information access but who initiated support. In the reactive condition generation was triggered only by a learner message: the agent answered the current question, introduced no unsolicited follow-up, and did not choose the next visual, so noticing uncertainty and framing a prompt stayed with the student. In the proactive condition an expert-authored state sequence keyed intervention to the current visual and to which guiding questions had been covered. On entering a visual the agent gave a one-sentence orientation and asked the next unanswered question; after each reply it gave confirmatory, clarifying or corrective feedback against a pre-written statement of the knowledge to convey, then advanced. It asked one question for the bar chart, two for the network and three for the ward map, and never wrote the learner's paragraph.
 
-### RQ4 — Three design heuristics from learner reflections
-1. **Sustain autonomy** through contextual and confirmatory feedback (reactive strength: confirms interpretations, lowers barrier, but redundant for proficient learners).
-2. **Promote integrative reasoning and immediate independent application** through dialogic scaffolding (proactive strength: connects evidence across visuals, prompts self-correction; risks over-scaffolding easy tasks).
-3. **Ensure [[equity-in-ai-education|equity]] through adaptive alignment** of initiative with learner expertise and task complexity — a uniform interaction style may under-support some learners while over-directing others.
+[[ai-literacy|GenAI literacy]] was the 20-item multiple-choice GLAT, corrected for guessing; domain knowledge was a 12-item visualization literacy test. Writing was scored on five criteria — insightfulness, visual data integration, organization and coherence, linguistic quality, and [[critical-thinking|critical thinking]] — on a five-point scale by two coders whose ratings were averaged. Dialogue was coded for epistemic quality on 554 utterances (310 AI, 244 human) and [[student-engagement|engagement]] on 244 learner utterances.
 
-## Interpretation
+## What a dialogue network can and cannot show
 
-- **Process ≠ outcome**: agent design produced large differences in the relational organization of dialogue but no significant direct effect on immediate writing scores — the mechanism is how epistemic work is distributed, not output quality.
-- The agency gap frames the failure modes: **under-support** (low literacy × strongly reactive design) and **over-direction** (high capability × rigidly proactive design), echoing [[scaffolding|scaffolding]]'s expertise-reversal effect and adaptive-scaffolding accounts.
-- Practice: make initiative **visible and adjustable** (request/skip/pause [[prompt-engineering|prompting]]), structure proactive prompts to orient–interpret–connect–synthesize rather than supply answers, and fade prompts as learners demonstrate independence; teach GenAI literacy as part of [[writing-education|academic writing]] ([[ai-literacy|AI literacy]], [[agentic-ai|agentic AI]]).
-- **The testbed was health-professions training, which sharpens the near-transfer limit.** The three visuals were generated from a high-fidelity simulation in which teams of four nursing students (two primary and two secondary nurses) managed acute clinical scenarios in a ward, combining positional tracking, headset audio and Fitbit-measured heart rate into a bar chart of time per behavior, a communication network and a heatmap of communication intensity and peak arousal. Writing analytically over that material rehearses exactly the chart-reading a clinician does, but the post-test ran immediately after the agent was withdrawn, so the design indexes near transfer in a domain whose licensed competency is unaided performance.
-- Limitations: n = 79 underpowered for mediation; medical/nursing sample; immediate AI-removal task measures near transfer, not durable learning; agency gap theorized, not directly measured; no manipulation-check coding of agent turns.
+Epistemic network analysis treats each participant as a network of discourse codes, with edges giving co-occurrence strength inside a four-utterance moving window; conditions are compared by centroid, so separation means the configuration of reasoning differed, not that a code was more frequent or that the writing was better. The first model explained 38.3% and 22.7% of variance and separated conditions with a large effect; the second, adding engagement codes, explained 27.5% and 26.4% and separated them more sharply. In the proactive condition the strong edges ran from conceptual and factual statements to adequate application. In the reactive condition they were factual-to-off-task and off-task-to-active engagement, a procedural organization in which the learner's [[regulation|regulation]] shows in the asking. The authors read this as proactive design externalising planning and monitoring, while reactive design left that orchestration to the student.
+
+## Literacy, near transfer, and a null interaction
+
+The ordinal models, which met their proportional-odds assumption, put literacy's contribution where the task demands evaluation. A one-standard-deviation increase raised the odds of a higher score by 11% to 15% on visual data integration, critical thinking and the composite — educationally relevant, the authors say, but not evidence of learning. The stronger predictor was prior performance with the agent: every criterion carried forward, composite coefficient 0.61, continuity that leaves a single post-test unable to separate learning from stable competence.
+
+The mediation analysis ran by condition, with 5000 bootstrap resamples and only 39 and 40 participants. In the reactive condition the total literacy association was 0.172, the direct path 0.140 and the indirect path 0.032, its interval spanning zero; in the proactive condition the total was 0.029, the direct path 0.007 and the indirect estimate 0.022, its interval also spanning zero. This is what one would expect if a learner-initiated interface leans harder on literacy, but nothing establishes compensation, and the formal interaction tests were null.
+
+## What learners said about initiative
+
+The heuristics come from thematic analysis of 79 reflections, not measured literacy subgroups, and are treated as convergent process evidence. Students with the reactive agent described a responsive partner that supplied context, translated visual features into words and confirmed interpretations; those already visually literate found it redundant and slower than reading the graphs. Students with the proactive agent described being pushed to connect visuals and notice when they were wrong — one said the agent "asked the right questions on what to focus on" (P18) — while others found the prompts unnecessary when the chart was easy.
+
+The accounts describe two failure modes rather than two winners. Under-support is the low-literacy learner facing a strongly reactive interface that demands prompts they cannot yet formulate. Over-direction is the capable learner facing prompts that supply structure they no longer need — the expertise-reversal pattern familiar from [[scaffolding|scaffolding]] research, here a property of the division of labor. That is the agency gap: a mismatch between the initiative an interface demands and the initiative a learner can exercise, neither a deficit in the student nor a fixed property of the system.
 
 ## What this means for practice
 
-- **Learners.** Choose and adjust how much initiative the agent takes rather than accepting its default: proactive prompts demand that you monitor, evaluate, and internalize sequenced questions, while the reactive agent's strength — confirming an interpretation and lowering the barrier to starting — was largely redundant for learners who were already proficient.
-- **Learners.** Do not read strong AI-supported performance as evidence you have learned the move: AI-supported scores predicted post-support scores on every dimension (all p ≤ .001), which the authors note is continuity that cannot distinguish learning from stable competence.
-- **Learners.** Invest in your own [[ai-literacy|GenAI literacy]]: the study found that generative AI literacy predicted independent writing performance once support was removed, and the authors argue that learners with stronger literacy are better positioned to evaluate and internalize useful reasoning strategies.
-- **Designers.** Make initiative visible and adjustable — let learners request, skip, or pause [[prompt-engineering|prompting]] — structure proactive prompts to orient, interpret, connect, and synthesize rather than to supply answers, and fade them as learners demonstrate independence.
-- **Designers.** Align initiative with learner expertise and task complexity to protect [[equity-in-ai-education|equity]]: a uniform interaction style risks under-supporting lower-literacy learners while over-directing the more capable, the two failure modes the agency gap names.
+- **Instructional designers.** Make initiative visible and adjustable — let learners request a question sequence, pause it, skip a prompt, or drop back to on-demand help — so one agent can serve under-supported and over-directed users.
+- **Instructors.** Structure proactive prompts as orient, interpret, connect, synthesize rather than as answers, and fade them once a student can identify evidence and justify an interpretation alone.
+- **Faculty developers.** Put [[prompt-engineering|prompting]] and evaluation inside the [[writing-education|academic writing]] assignment: students compare two prompts, identify an unsupported AI claim, and justify which suggestions they accepted.
+- **Administrators.** Require vendors to disclose when proactive interventions fire, what learner data they use, and how a student can override them; the study supports user control, not opaque profiling.
+- **Researchers.** Pre-register the literacy-by-design interaction and mediation model with a sample sized for them; at 39 and 40 per condition these estimates cannot settle whether design compensates.
 
 ## Limitations
 
-- The study is remote (Prolific recruitment, £8 for roughly one hour) with 79 analyzed participants after excluding 2 whose written responses contained fewer than 20 words; the condition-specific mediation analyses involved only 39 and 40 participants and the authors treat them as exploratory.
-- The a priori power analysis (72 participants, f = 0.25, power 0.80, α = 0.05) covered only the primary two-condition comparison, so the authors explicitly warn it does not guarantee adequate power for secondary models — the literacy-by-design interaction was non-significant in an underpowered design.
-- All participants were current students or recent graduates of medical or nursing programs, and literacy was measured with the 20-item multiple-choice GLAT, so both the sample and the literacy construct are domain-specific to healthcare education.
-- The post-support task was administered immediately after the AI was removed, so it indexes near transfer rather than durable learning; the agency gap itself is theorized rather than directly measured, and no manipulation-check coding of agent turns is reported.
+- **Power.** The 79 were planned for the primary two-condition comparison (72 needed for a medium effect), not for the six secondary models or the mediation, which the authors call exploratory.
+- **Sample.** All were medical or nursing students and recent graduates recruited through Prolific for £8, so results speak to short evidence-synthesis tasks in one health-professions context.
+- **Near transfer only.** The unsupported task came immediately after the supported one, so it measures short-term independent performance, not retention or delayed transfer.
+- **Construct not measured.** The agency gap was theorized, not instrumented; no agency or self-regulation scale was administered, and [[equity-in-ai-education|equity]] claims rest on reflections rather than measured subgroup effects.
+- **Fidelity unchecked.** Although the prompts specified different initiative rules, no independent manipulation-check coding of the realized agent turns is reported.
+- **Instrument.** The GLAT analysis relied on published validation evidence without sample-specific reliability or tests of equivalence across disciplines.
 
 ## Citation
 

@@ -1,7 +1,7 @@
 ---
 title: "Digital and media literacy of pre-service early childhood teachers in the context of digital education: a bibliometric analysis of research trends"
 created: "2026-11-13T09:18:00-05:00"
-updated: "2026-11-13T10:31:00-05:00"
+updated: "2026-12-10T07:18:37-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [bibliometric]
@@ -24,47 +24,57 @@ ai_assist:
     role: revision
     date: "2026-11-13"
     agent: hermes-agent
+  - model: "deepseek/deepseek-v4.1-flash-1017"
+    role: revision
+    date: "2026-12-10"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, information-and-media-literacy, teacher-ai-competency, curriculum-design]
 ---
 
-> **Synthesis:** Janegizova, Mankesh and Taubaeva (2026) map the research literature on digital and [[information-and-media-literacy|media literacy]] in pre-service [[early-childhood-elementary-ai-education|early childhood]] teacher preparation and find a field organized around one idea: a teacher's capacity to use digital technology well. Media literacy sits beside that center rather than inside it, and [[ai-literacy|AI literacy]] barely registers at all. The authors' useful move is not the map but what they build on it — a continuity model in which digital competence, media literacy and AI literacy become layers of a single [[teacher-ai-competency|professional digital judgment]], offered explicitly as a proposition their data cannot test.
+> **Synthesis:** Janegizova, Mankesh and Taubaeva (2026) analyzed 86 publications from 2012 to 2025, drawn from Scopus and the Web of Science Core Collection, to map how research on the digital and [[information-and-media-literacy|media literacy]] of pre-service [[early-childhood-elementary-ai-education|early childhood]] teachers is organized. Using Bibliometrix/Biblioshiny, keyword co-occurrence and thematic mapping, they find a field centered on digital competence and early childhood education, with media literacy attached but weakly integrated and [[ai-literacy|AI literacy]] present yet too sparse to form a cluster of its own. The paper's contribution beyond the map is a proposed Conceptual Continuity Model that treats digital competence, media literacy and AI literacy as complementary dimensions of [[teacher-ai-competency|professional digital judgment]] exercised in decisions about a child's digital experience — a proposition the authors say their data cannot test.
 
 ## Key Findings
 
-1. **The field's center is tool use, not judgment.** Digital competence dominates the keyword network and the most-cited studies, and it is usually defined as the ability to select and use technology in teaching — a capacity that says little about what a four-year-old should encounter.
-2. **Media literacy is cited more than it is studied.** It attaches to [[teacher-education|teacher education]] and digital literacy but stays thin and internally underdeveloped, so a program looking for research on teaching children to read moving-image media will find little to follow.
-3. **AI barely registers.** AI literacy appears in a couple of keyword entries and never reaches the co-occurrence network; the one highly cited AI study asks what predicts attitudes toward [[ai-education|AI education]], not what teachers can do with it.
-4. **Enthusiasm outruns capability.** The best-cited studies report positive attitudes alongside moderate skills and insufficient knowledge, with digital content creation — the work closest to designing a learning experience — the weakest area.
-5. **Programs teach the competence and skip the [[ethics|ethics]].** In Spanish teacher-education study plans in the corpus, digital competence appeared in most programs but the ethical dimension in only a quarter of their teaching guides.
-6. **Candidates and programs disagree about readiness.** Pre-service teachers called themselves unprepared to use technology in preschool practice; their teacher educators thought the support on offer was adequate. Two perceptions, with no observed practice between them.
+1. The literature is small but growing fast: 86 publications from 2012 to 2025 and an annual growth rate of 18.41%, which the authors read as rising activity rather than accumulating evidence.
+2. Digital competence is the field's organizing construct. It is the second most frequent author keyword, after early childhood education, and one of the two most central nodes in the co-occurrence network — the position a concept holds when much of a field is connected through it.
+3. Media literacy is present but under-integrated. It appears 6 times as an author keyword against 19 for digital competence, and its thematic cluster pairs it with [[teacher-education|teacher education]] and digital literacy while carrying the lowest internal density of the five clusters mapped.
+4. AI has arrived without consolidating. AI literacy and "artificial intelligence" each occur twice as keywords, neither forms an independent thematic cluster, and neither appears among the 35 most significant nodes of the network.
+5. The field is nationally concentrated. Spain contributes 31.4% of the corpus, and only 8.14% of its publications are co-authored across countries, so what reads as an international literature is largely a set of national ones.
+6. The most-cited studies report enthusiasm alongside thin capability. A survey of pre-service teachers found positive attitudes toward technology with moderate skills and insufficient knowledge, and where skills were measured directly, digital content creation was the weakest area.
+7. Programs teach the competence and skip the [[ethics|ethics]]. In an analysis of Spanish study plans, digital competence appeared in 78% of them, but only 26.1% of the corresponding teaching guides incorporated an ethical dimension.
 
-## What a citation map can and cannot tell a program
+## What the corpus can and cannot bear
 
-A bibliometric map answers what a field has organized itself around and what it has left at the edges — useful for [[curriculum-design|curriculum]] work, because it shows where a research base exists and where a program will be improvising. It says nothing about study quality: citation counts reward visibility, and a widely cited paper can rest on [[self-report-measures|self-reported]] confidence as easily as on an experiment. The map is also small and lopsided. The corpus is 86 publications, Spain accounts for a third of them, and fewer than one in ten is co-authored across countries. Early childhood practice is culturally specific — ratios, routines, what counts as a suitable app — so a competence model built inside one system does not travel without translation. Read the growth rate as activity in the field, not as accumulation of evidence.
+The corpus was built in two passes and reconciled by hand: a primary search in July 2026 returned 167 records, a narrower sensitivity search in October returned 128, and after duplicate removal, exclusion of 2026, comparison of the two datasets and title-and-abstract screening, 86 peer-reviewed articles remained. That procedure is documented well enough to reproduce, and the authors are unusually careful about status: the article is labeled a systematic review by the journal, but they classify it as a bibliometric analysis and say so explicitly. What the design can bear is a claim about structure — which concepts the field defines itself against, which journals carry it, which countries produce it. What it cannot bear is a claim about quality or effect. Citation counts reward visibility; a keyword network records the vocabulary authors and indexers chose; the ten-paper content analysis adds substance but is deliberately confined to the most-cited decile of a small corpus.
 
-## Three strands that do not add up to one competence
+## A center, a thin edge, and a dispersed field
 
-The paper's real contribution is the reading it puts on its own network. Digital competence, media literacy and AI literacy are not rival claims on syllabus time, the authors argue, but layers of one capacity, each preserving what the previous one built: use technology well, judge the media a child meets critically, then reason about what a generative system is doing and whether it belongs in the room. For early childhood the argument is strongest, because the adult mediates almost everything a young child encounters. Judgment there is developmental before it is technical — whether a four-year-old can use a tool without the tool using the interaction, what a generated image teaches about bodies or families, whether a system should be listening at all. The authors are careful about status, and the page should be too: the continuity model is a proposal drawn from the shape of the literature, not a finding, and no study in the corpus tests the sequence.
+Composition matters as much as shape. Seven journals form Bradford's core and carry 30 of the 86 publications (34.9%), led by Education and Information Technologies and Education Sciences with 8 each; 211 of 228 authors contribute a single paper, so there is no stable community of specialists to whom a program could turn. Spain supplies 27 publications, the United States 8, Turkey 7 and Norway 5, and the average document draws 13.77 citations. Only 7 publications are internationally co-authored. Early childhood practice is nationally specific — ratios, routines, what counts as an appropriate app — so a construct validated inside one system does not travel without translation. Read the growth curve as a field finding its vocabulary, not as a body of evidence thickening.
 
-## What the best-cited studies actually show
+## How the three strands sit in the network
 
-Content analysis of the ten most-cited papers supplies the human detail. The recurring result is a gap between disposition and capability: candidates like the technology, rate themselves moderately skilled, and know less than they think. One training program did move participants from the lowest competence profiles toward the higher ones, but it measured self-perceived competence and reported nothing about what those teachers later did with children. Where the studies examine skills, content creation is weakest. Where they examine programs, the ethics thin out. The most instructive finding is the disagreement: candidates said they were unprepared, their educators said preparation was adequate, and both were reporting an impression. A program that wants to know which is right has to look at what a candidate does with a resource, a child and a constraint.
+The five thematic clusters separate cleanly. The early childhood education cluster has the highest centrality and moderate density; the teacher education–digital literacy–media literacy cluster has high centrality but the lowest density of the five, which is the signature of a theme everyone gestures at and nobody develops; a digital competence–gender–teachers cluster and a preservice teachers–multimedia–computational thinking cluster sit as niches, internally coherent and poorly connected to the rest. AI is the interesting absence: present, twice, and unclustered. On that asymmetry the authors build their model, proposing digital competence as the technological-pedagogical dimension, media literacy as the critical-interpretive one and AI literacy as the algorithmic-ethical one, integrated not as stages but at the point of decision — what the authors call "responsible digital pedagogical mediation". They are explicit that the continuity is a proposition, not a sequence their data demonstrates, and that it does not replace DigCompEdu, TPACK or media-and-information-literacy frameworks so much as shift the unit of analysis from a list of competences to the judgment a teacher exercises over a child's encounter with a resource.
+
+## What the ten most-cited studies actually show
+
+The content analysis supplies the human detail the map cannot. Casillas Martín and colleagues (91 citations) found positive attitudes with moderate skills and insufficient knowledge; Romero-Tena and colleagues (77 citations) moved 535 pre-service teachers from lower to higher [[self-report-measures|self-reported]] competence profiles after training, measuring perception rather than practice; Lim (74 citations, and the highest citation rate per year in the corpus) found digital literacy and self-efficacy associated with perceptions of [[ai-education|AI education]] among 212 teachers; Galindo-Domínguez and Bezanilla (200 pre-service teachers) located the weakness in digital content creation and found competence rising across years of study. Esteve-Mon and colleagues used educational robotics with 114 pre-service teachers and found communication and multimedia skills stronger than technological ones. Masoumi's qualitative study supplies the sharpest finding: candidates judged themselves unprepared for preschool practice while their teacher educators judged the support adequate — two impressions, with no observed practice between them. Bazalgette and Buckingham, the oldest paper in the set, argues from conceptual analysis that young children understand moving-image texts earlier than literacy education assumes, which is the strongest theoretical warrant in the corpus for treating media literacy as more than an add-on.
 
 ## What this means for practice
 
-- **Instructors.** Teach the judgment layer explicitly — choosing and critiquing a resource for a specific age group, deciding what a tool may record — rather than adding another software walkthrough to a competence module.
-- **Program designers.** Audit where the ethical dimension actually sits in course guides, not only in program aims.
-- **Faculty developers.** Stop measuring training with confidence surveys. Ask candidates to evaluate a generated storybook, plan a media discussion, or justify refusing a tool, and score the artifact rather than the feeling.
-- **Researchers.** Build a shared instrument for AI literacy in early childhood preparation, and test the continuity model instead of assuming it.
-- **Administrators.** Treat the field's growth as activity rather than evidence. A small, nationally concentrated literature will not settle a procurement or curriculum question on its own.
+- **Instructors.** Assess judgment, not familiarity: ask candidates to choose a resource for a named age group, say what it teaches and what it records, and defend the choice in writing.
+- **Faculty developers.** Replace confidence surveys with artifact-based tasks — evaluating a generated storybook, planning a media discussion, justifying a refusal — because the corpus shows self-report and capability diverging.
+- **Instructional designers.** Build the ethical and critical-interpretive layer into course materials rather than assuming it follows from tool training; in the study plans examined it was present in roughly a quarter of teaching guides.
+- **Administrators.** Treat the field's growth as activity, not evidence, and do not let a nationally concentrated literature settle a procurement or [[curriculum-design|curriculum]] question on its own.
+- **Researchers.** Test the continuity model rather than assuming it, and build situational instruments that score what a candidate does with a resource, a child and a constraint.
 
 ## Limitations
 
-- Two databases means journals indexed elsewhere and non-English work are largely invisible — a real constraint for a field this nationally concentrated.
-- Bibliometric indicators measure productivity and citation patterns, not study quality, and the content analysis covers only the ten most-cited papers.
-- The window closes at 2025, so the most recent AI-related work is not represented.
-- Keyword co-occurrence reflects authors' and indexers' vocabulary choices; the thematic coding was done without a reported reliability check, and the continuity model is untested.
+- **Design scope.** The study maps a literature, not classroom practice: no indicator in the corpus reports what pre-service teachers do with children, so the map cannot support claims about preparation quality or about children's experience.
+- **Database coverage.** Two databases only; work indexed elsewhere, and non-English work, is largely invisible — a real constraint for a field this nationally concentrated, where a single country supplies 31.4% of the corpus.
+- **Keyword dependence.** Co-occurrence and thematic mapping rest on author keywords, so they are sensitive to terminological drift among digital competence, digital literacy, media literacy and MIL; and bibliometric methods cannot establish causal relationships or show that any program works.
+- **Content analysis and window.** The qualitative layer covers ten papers, coded initially by one author and reviewed by two others with no agreement coefficient, and excluding 2026 removes the newest AI studies from the indicators, so that strand is read through discussion rather than measurement.
+- **Generalisation.** With most of the corpus produced in a handful of countries, the proposed model inherits the institutional assumptions of the systems that produced the literature and needs testing elsewhere before it is used to design a program.
 
 ## Citation
 
