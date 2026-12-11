@@ -14,7 +14,6 @@ export const CONCEPT_REDIRECTS: Record<string, string> = {
   'automated-grading': 'automated-assessment',
   'blended-learning': 'online-teaching-and-learning',
   'block-programming': 'cs-education',
-  'cognitive-load-theory': 'cognitive-offloading',
   'confidence-aware-ai-assessment': 'automated-assessment',
   'dual-process-theory': 'critical-thinking',
   'engagement-metrics': 'student-engagement',

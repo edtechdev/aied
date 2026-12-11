@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 259
+**Total concepts:** 260
 
 ## Foundations of AI in education
 
@@ -12,13 +12,10 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`academic-integrity`** — Academic Integrity — phrases: academic dishonesty; academic integrity; authorship; contract cheating; plagiarism; scientific integrity
 - **`agentic-ai`** — Agentic AI — phrases: agent; agent-based AI; agentic; agentic ai; agents; ai agent; AI agentic systems; ai agents; autonomous agents; multi-agent
 - **`ai-education`** — AI in Education — phrases: ai education; ai in education; aied; artificial intelligence in education
-- **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive load; cognitive offloading; cognitive outsourcing; cognitive-load theory; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
-- **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
 - **`educational-development`** — Educational Development — phrases: academic development; academic developer; academic developers; educator development; faculty development; professional development; staff development; teacher development
 - **`framing-ai-use-for-students`** — Framing AI Use for Students — phrases: ai use framing; communicating AI policy; convincing students of AI; framing ai; framing AI for students; framing AI use; persuading students about AI; student buy-in
 - **`learning-design`** — Learning Design — phrases: course design; course design decisions; instructional design; instructional development; learning design
 - **`misconceptions`** — Misconceptions about AI — phrases: AI misconceptions; learner misconceptions; misconception; misconceptions about AI; student misconceptions about AI
-- **`reducing-ai-misuse`** — Reducing AI Misuse — phrases: ai misuse prevention; AI misuse reduction; mitigating AI misuse; preventing AI misuse; reduce ai misuse; reducing ai misuse
 - **`teacher-role`** — Teaching — phrases: educator role; educators; faculty; instructor; instructors; role of educators; teacher; teacher agency; teacher role; teachers; teaching role
 
 ### AI literacy and competence
@@ -28,6 +25,12 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`critical-ai-literacy`** — Critical AI Literacy — phrases: critical ai literacy; critical ai literacies; critical genai literacy; critical generative ai literacy; critical digital literacy
 - **`information-and-media-literacy`** — Information and Media Literacy — phrases: critical media literacy; digital media literacy; information literacy; information literacy instruction; information seeking; information skills; library instruction; media education; media literacy; news literacy; search skills; source evaluation
 - **`teacher-ai-competency`** — Teacher AI Competency — phrases: teacher ai competence; teacher ai competency; teacher AI readiness; teacher digital competence
+
+### Over-reliance and misuse
+
+- **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive offloading; cognitive outsourcing; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
+- **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
+- **`reducing-ai-misuse`** — Reducing AI Misuse — phrases: ai misuse prevention; AI misuse reduction; mitigating AI misuse; preventing AI misuse; reduce ai misuse; reducing ai misuse
 
 ### The field
 
@@ -80,6 +83,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`activity-theory-aied`** — Activity Theory — phrases: activity systems; activity theory; contradictions in activity systems; third generation activity theory
 - **`behaviorism`** — Behaviorism — phrases: behavioral learning theory; behavioural learning theory; behaviorism; behaviourism
 - **`bloom-taxonomy`** — Bloom's Taxonomy — phrases: bloom's taxonomy; bloom taxonomy; blooms taxonomy; bloom's revised taxonomy; revised bloom's taxonomy; anderson and krathwohl; cognitive taxonomy; taxonomy of educational objectives
+- **`cognitive-load-theory`** — Cognitive Load Theory — phrases: cognitive load; cognitive load theory; cognitive-load theory; element interactivity; working memory load
 - **`cognitive-psychology`** — Cognitive Psychology — phrases: attention; cognitive processing; cognitive psychology; cognitive science; human cognition; memory; working memory
 - **`community-of-inquiry`** — Community of Inquiry — phrases: cognitive presence; coi; community of inquiry; community of inquiry framework; social presence; teaching presence
 - **`constructivist`** — Constructivism — phrases: constructionism; constructivism; constructivist; constructivist learning; constructivist theory
@@ -374,7 +378,6 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - `automated-grading` → **`automated-assessment`**
 - `blended-learning` → **`online-teaching-and-learning`**
 - `block-programming` → **`cs-education`**
-- `cognitive-load-theory` → **`cognitive-offloading`**
 - `confidence-aware-ai-assessment` → **`automated-assessment`**
 - `dual-process-theory` → **`critical-thinking`**
 - `engagement-metrics` → **`student-engagement`**
@@ -398,5 +401,4 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 ## Never linked (no page — mention as plain text)
 
-- `cognitive-load-theory`
 - `dual-process-theory`

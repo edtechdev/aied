@@ -491,15 +491,21 @@ concepts:
     - surrender of judgement
     - surrender to ai
 
+  cognitive-load-theory:
+    title: Cognitive Load Theory
+    aliases:
+    - cognitive load
+    - cognitive load theory
+    - cognitive-load theory
+    - element interactivity
+    - working memory load
   cognitive-offloading:
     title: Cognitive Offloading
     aliases:
     - chatgpt overreliance
     - cognitive delegation
-    - cognitive load
     - cognitive offloading
     - cognitive outsourcing
-    - cognitive-load theory
     - mental offloading
     - offloading cognition
     - over reliance
@@ -2496,11 +2502,8 @@ sections:
     items:
     - ai-education
     - agentic-ai
-    - cognitive-offloading
-    - cognitive-surrender
     - misconceptions
     - framing-ai-use-for-students
-    - reducing-ai-misuse
     - academic-integrity
     - teacher-role
     - learning-design
@@ -2512,6 +2515,11 @@ sections:
     - critical-ai-literacy
     - teacher-ai-competency
     - information-and-media-literacy
+  - label: Over-reliance and misuse
+    items:
+    - cognitive-offloading
+    - cognitive-surrender
+    - reducing-ai-misuse
   - label: The field
     items:
     - history-of-aied
@@ -2564,6 +2572,7 @@ sections:
     - bloom-taxonomy
     - constructivist
     - cognitive-psychology
+    - cognitive-load-theory
     - developmental-psychology
     - executive-function
     - sociocultural-learning
@@ -2844,7 +2853,6 @@ redirects:
   automated-grading: automated-assessment
   blended-learning: online-teaching-and-learning
   block-programming: cs-education
-  cognitive-load-theory: cognitive-offloading
   confidence-aware-ai-assessment: automated-assessment
   dual-process-theory: critical-thinking
   engagement-metrics: student-engagement
@@ -2861,5 +2869,4 @@ redirects:
   student-misconceptions-ai: misconceptions
   zone-of-proximal-development: sociocultural-learning
 never_link:
-- cognitive-load-theory
 - dual-process-theory
