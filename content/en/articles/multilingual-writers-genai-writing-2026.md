@@ -1,6 +1,6 @@
 ---
 title: "“Article laundry” or “tutor in pocket?”: Multilingual writers’ generative AI-assisted writing in professional settings"
-created: "2026-12-11T15:40:00-05:00"
+created: "2026-12-11T14:41:53-05:00"
 updated: "2026-12-11T15:40:00-05:00"
 type: article
 published: "2026"

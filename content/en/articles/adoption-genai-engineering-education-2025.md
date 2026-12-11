@@ -1,6 +1,6 @@
 ---
 title: "Assessing Student Adoption of Generative Artificial Intelligence across Engineering Education from 2023 to 2024"
-created: "2026-12-11T15:00:00-05:00"
+created: "2026-12-11T13:57:27-05:00"
 updated: "2026-12-11T15:00:00-05:00"
 type: article
 published: "2025"

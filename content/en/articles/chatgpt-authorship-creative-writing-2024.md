@@ -1,6 +1,6 @@
 ---
 title: "Can ChatGPT be an author? Generative AI creative writing assistance and perceptions of authorship, creatorship, responsibility, and disclosure"
-created: "2026-12-11T15:40:00-05:00"
+created: "2026-12-11T14:41:53-05:00"
 updated: "2026-12-11T15:40:00-05:00"
 type: article
 published: "2025"

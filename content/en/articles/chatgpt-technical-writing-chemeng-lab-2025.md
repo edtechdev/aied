@@ -1,6 +1,6 @@
 ---
 title: "Work-in-Progress: Leveraging ChatGPT to Support Technical Communication Skills (Writing) in a Senior Chemical Engineering Laboratory Course"
-created: "2026-12-11T15:00:00-05:00"
+created: "2026-12-11T13:57:27-05:00"
 updated: "2026-12-11T15:00:00-05:00"
 type: article
 published: "2025"

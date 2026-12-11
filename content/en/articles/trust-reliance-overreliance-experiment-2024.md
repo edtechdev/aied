@@ -1,6 +1,6 @@
 ---
 title: "Trust and reliance on AI — An experimental study on the extent and costs of overreliance on AI"
-created: "2026-12-11T13:20:00-05:00"
+created: "2026-12-11T13:13:29-05:00"
 updated: "2026-12-11T13:20:00-05:00"
 type: article
 doi: "10.1016/j.chb.2024.108352"

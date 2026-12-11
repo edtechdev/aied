@@ -1,6 +1,6 @@
 ---
 title: "The Vicious Circles of Skill Erosion: A Case Study of Cognitive Automation"
-created: "2026-12-11T13:20:00-05:00"
+created: "2026-12-11T13:13:29-05:00"
 updated: "2026-12-11T13:20:00-05:00"
 type: article
 doi: "10.17705/1jais.00829"

@@ -1,6 +1,6 @@
 ---
 title: "Learners’ AI dependence and critical thinking: The psychological mechanism of fatigue and the social buffering role of AI literacy"
-created: "2026-12-11T13:20:00-05:00"
+created: "2026-12-11T13:13:29-05:00"
 updated: "2026-12-11T13:20:00-05:00"
 type: article
 doi: "10.1016/j.actpsy.2025.105725"

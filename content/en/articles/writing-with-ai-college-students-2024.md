@@ -1,6 +1,6 @@
 ---
 title: "Writing with AI: What College Students Learned from Utilizing ChatGPT for a Writing Assignment"
-created: "2026-12-11T15:40:00-05:00"
+created: "2026-12-11T14:41:53-05:00"
 updated: "2026-12-11T15:40:00-05:00"
 type: article
 published: "2024"
