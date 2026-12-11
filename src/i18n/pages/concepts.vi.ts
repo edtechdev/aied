@@ -34,7 +34,7 @@ const vi: ConceptsStrings = {
   countTemplate: '{count} trang khái niệm, chia thành {strands} mảng.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Cái nhìn bao trùm về chính lĩnh vực này: AI trong giáo dục là gì, nó đã phát triển ra sao, và những chủ đề xuyên suốt (hiểu biết về AI, cộng tác giữa người và AI, quyền tự chủ) định hình mọi mảng khác.',
+      'Cái nhìn bao trùm về chính lĩnh vực này: AI trong giáo dục là gì, nó đã phát triển ra sao, và hiểu biết, cộng tác cùng quyền tự chủ xuyên qua mọi chủ đề khác như thế nào.',
     'Learning and instruction':
       'AI hỗ trợ việc học tập và giảng dạy như thế nào, thông qua các phương pháp sư phạm, lý thuyết học tập và những quá trình hướng tới người học mà AI vận hành bên trong.',
     'Technologies and techniques':

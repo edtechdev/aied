@@ -34,7 +34,7 @@ const zh: ConceptsStrings = {
   countTemplate: '{count} 个概念页面，分为 {strands} 个主题。',
   strandBlurbs: {
     'Foundations of AI in education':
-      '对整个领域的总体概览：教育中的人工智能是什么、它如何演变，以及塑造其余每个主题的贯穿性议题（人工智能素养、人机协作、能动性）。',
+      '对整个领域的总体概览：教育中的人工智能是什么、它如何演变，以及素养、协作与能动性如何贯穿其余每个主题。',
     'Learning and instruction':
       '人工智能如何支持学习与教学，通过它所处的教学法、学习理论与面向学习者的过程来发挥作用。',
     'Technologies and techniques':

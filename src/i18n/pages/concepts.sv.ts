@@ -34,7 +34,7 @@ const sv: ConceptsStrings = {
   countTemplate: '{count} begreppssidor, grupperade i {strands} avsnitt.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Paraplyvyn över själva fältet: vad AI inom utbildningen är, hur det har utvecklats och de övergripande teman (AI-kompetens, samarbete mellan människa och AI, handlingskraft) som formar varje annan gren.',
+      'Paraplyvyn över själva fältet: vad AI inom utbildningen är, hur det har utvecklats och hur kompetens, samarbete och agens går genom varje annat tema.',
     'Learning and instruction':
       'Hur AI stöder lärande och undervisning, genom de pedagogiker, lärandeteorier och processer riktade mot den lärande som AI verkar inom.',
     'Technologies and techniques':

@@ -34,7 +34,7 @@ const ja: ConceptsStrings = {
   countTemplate: '{count}件の概念ページを、{strands}のセクションに分けて掲載しています。',
   strandBlurbs: {
     'Foundations of AI in education':
-      'この分野そのものを俯瞰する見取り図として、教育におけるAIとは何か、どのように発展してきたか、そして他のすべてのセクションを形づくる横断的なテーマ（AIリテラシー、人間とAIの協働、主体性）を示します。',
+      'この分野そのものを俯瞰する見取り図として、教育におけるAIとは何か、どのように発展してきたか、そしてリテラシー、協働、主体性が他のすべてのテーマをどう横断するかを示します。',
     'Learning and instruction':
       'AIが教育と学習をどのように支えるかを、AIがその中で働く教授法、学習理論、学習者に向けたプロセスを通して示します。',
     'Technologies and techniques':

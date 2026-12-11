@@ -34,7 +34,7 @@ const da: ConceptsStrings = {
   countTemplate: '{count} begrebssider, grupperet i {strands} sektioner.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Det overordnede blik på selve feltet: hvad AI i uddannelse er, hvordan det har udviklet sig, og de tværgående temaer (AI-kompetence, menneske-AI-samarbejde, handlekraft), der former alle andre sektioner.',
+      'Det overordnede blik på selve feltet: hvad AI i uddannelse er, hvordan det har udviklet sig, og hvordan kompetence, samarbejde og agens går på tværs af hvert andet tema.',
     'Learning and instruction':
       'Hvordan AI understøtter undervisning og læring gennem de pædagogikker, læringsteorier og elevrettede processer, som AI virker inden for.',
     'Technologies and techniques':

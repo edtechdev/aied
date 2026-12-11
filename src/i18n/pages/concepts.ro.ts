@@ -34,7 +34,7 @@ const ro: ConceptsStrings = {
   countTemplate: '{count} pagini de concepte, grupate în {strands} secțiuni.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Privirea de ansamblu asupra domeniului în sine: ce este AI în educație, cum a evoluat și temele transversale (alfabetizare în AI, colaborare om-AI, agenție) care modelează toate celelalte secțiuni.',
+      'Privirea de ansamblu asupra domeniului în sine: ce este AI în educație, cum a evoluat și cum alfabetizarea, colaborarea și agenția străbat fiecare altă temă.',
     'Learning and instruction':
       'Cum AI sprijină învățarea și predarea, prin pedagogiile, teoriile învățării și procesele orientate spre cursant în care AI funcționează.',
     'Technologies and techniques':

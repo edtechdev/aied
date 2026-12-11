@@ -34,7 +34,7 @@ const en: ConceptsStrings = {
   countTemplate: '{count} concept pages, grouped into {strands} sections.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'The umbrella view of the field itself: what AI in education is, how it evolved, and the cross-cutting themes (AI literacy, human-AI collaboration, agency) that shape every other strand.',
+      'The umbrella view of the field itself: what AI in education is, how it evolved, and how literacy, collaboration and agency cut across every other strand.',
     'Learning and instruction':
       'How AI supports teaching and learning, through the pedagogies, learning theories, and learner-facing processes AI operates within.',
     'Technologies and techniques':

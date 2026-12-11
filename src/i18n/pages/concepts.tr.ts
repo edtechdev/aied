@@ -34,7 +34,7 @@ const tr: ConceptsStrings = {
   countTemplate: '{count} kavram sayfası, {strands} bölümde gruplanmış.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Alanın kendisine şemsiye bakış: eğitimde YZ’nin ne olduğu, nasıl evrildiği ve diğer her kolu biçimlendiren yatay temalar (YZ okuryazarlığı, insan ile YZ işbirliği, eylemlilik).',
+      'Alanın kendisine şemsiye bakış: eğitimde YZ\'nin ne olduğu, nasıl evrildiği ve okuryazarlık, işbirliği ile failliğin diğer her temayı nasıl kestiği.',
     'Learning and instruction':
       'YZ’nin öğretme ve öğrenmeyi nasıl desteklediği: YZ’nin içinde işlediği pedagojiler, öğrenme teorileri ve öğrenene dönük süreçler üzerinden.',
     'Technologies and techniques':

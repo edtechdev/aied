@@ -34,7 +34,7 @@ const ms: ConceptsStrings = {
   countTemplate: '{count} halaman konsep, dikumpulkan dalam {strands} bahagian.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Pandangan payung tentang bidang ini sendiri: apa itu AI dalam pendidikan, bagaimana ia berkembang, dan tema rentas bidang (literasi AI, kerjasama manusia dan AI, agensi) yang membentuk setiap aliran lain.',
+      'Pandangan payung tentang bidang ini sendiri: apa itu AI dalam pendidikan, bagaimana ia berkembang, dan bagaimana literasi, kerjasama dan agensi merentas setiap tema lain.',
     'Learning and instruction':
       'Bagaimana AI menyokong pengajaran dan pembelajaran, melalui pedagogi, teori pembelajaran dan proses berorientasikan pelajar yang menjadi tempat AI beroperasi.',
     'Technologies and techniques':

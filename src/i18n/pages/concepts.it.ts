@@ -34,7 +34,7 @@ const it: ConceptsStrings = {
   countTemplate: '{count} pagine concetto, raggruppate in {strands} sezioni.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'La visione d’insieme del campo stesso: che cosa è l’IA nell’educazione, come si è evoluta e quali temi trasversali (alfabetizzazione all’IA, collaborazione uomo-IA, agentività) plasmano ogni altra sezione.',
+      'La visione d\'insieme del campo stesso: che cosa è l\'IA nell\'educazione, come si è evoluta e come alfabetizzazione, collaborazione e agentività attraversano ogni altro tema.',
     'Learning and instruction':
       'Come l’IA sostiene l’insegnamento e l’apprendimento, attraverso le pedagogie, le teorie dell’apprendimento e i processi centrati sullo studente in cui l’IA opera.',
     'Technologies and techniques':

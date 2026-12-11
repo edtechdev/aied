@@ -34,7 +34,7 @@ const am: ConceptsStrings = {
   countTemplate: '{count} የጽንሰ-ሐሳብ ገጾች፣ በ {strands} ክፍሎች የተከፋፈሉ።',
   strandBlurbs: {
     'Foundations of AI in education':
-      'የመስኩ ጣሪያ እይታ፦ በትምህርት ውስጥ AI ምን እንደሆነ፣ እንዴት እንደዳበለና ሌሎቹን ሁሉ የሚቀርጹት ተሻጋሪ ጭብጦች — የ AI ክህሎት፣ የሰውና AI ትብብር፣ የተማሪ ተነሳሽነት።',
+      'የመስኩ ጣሪያ እይታ፦ በትምህርት ውስጥ AI ምን እንደሆነ፣ እንዴት እንደዳበለ፣ እና ክህሎት፣ ትብብርና ተነሳሽነት ሌሎቹን ሁሉ እንዴት እንደሚያቋርጡ።',
     'Learning and instruction':
       'AI በማስተማርና በመማር ላይ የሚሰጠው ድጋፍ፣ በሚሠራባቸው የማስተማሪያ ዘዴዎች፣ የመማር ንድፈ-ሐሳቦችና የተማሪን የመማር ሂደቶች አማካኝነት።',
     'Technologies and techniques':

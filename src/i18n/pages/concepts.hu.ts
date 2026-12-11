@@ -34,7 +34,7 @@ const hu: ConceptsStrings = {
   countTemplate: '{count} fogalomoldal, {strands} fejezetbe csoportosítva.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'A terület egészének átfogó képe: mi az AI az oktatásban, hogyan fejlődött, és mely átfogó témák (AI-műveltség, ember és AI együttműködése, cselekvőképesség) alakítják a többi fejezetet.',
+      'A terület egészének átfogó képe: mi az AI az oktatásban, hogyan fejlődött, és hogyan hatja át a műveltség, az együttműködés és a cselekvőképesség az összes többi témát.',
     'Learning and instruction':
       'Hogyan támogatja az AI a tanulást és az oktatást azokon a pedagógiákon, tanuláselméleteken és tanulóra irányuló folyamatokon keresztül, amelyekben az AI működik.',
     'Technologies and techniques':

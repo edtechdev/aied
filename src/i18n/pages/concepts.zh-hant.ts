@@ -34,7 +34,7 @@ const zhHant: ConceptsStrings = {
   countTemplate: '{count} 個概念頁面，分為 {strands} 個主題。',
   strandBlurbs: {
     'Foundations of AI in education':
-      '對整個領域的總體概覽：教育中的人工智慧是什麼、它如何演變，以及形塑其餘每個主題的貫穿性議題（人工智慧素養、人機協作、能動性）。',
+      '對整個領域的總體概覽：教育中的人工智慧是什麼、它如何演變，以及素養、協作與能動性如何貫穿其餘每個主題。',
     'Learning and instruction':
       '人工智慧如何支援學習與教學，透過它所處的教學法、學習理論與面向學習者的歷程來發揮作用。',
     'Technologies and techniques':

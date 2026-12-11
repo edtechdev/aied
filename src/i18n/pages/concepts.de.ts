@@ -34,7 +34,7 @@ const de: ConceptsStrings = {
   countTemplate: '{count} Konzeptseiten, in {strands} Abschnitten.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Die übergeordnete Sicht auf das Feld selbst: was KI in der Bildung ist, wie sie sich entwickelt hat und welche übergreifenden Themen (KI-Kompetenz, Zusammenarbeit zwischen Mensch und KI, Handlungsfähigkeit) alle anderen Bereiche prägen.',
+      'Die übergeordnete Sicht auf das Feld selbst: was KI in der Bildung ist, wie sie sich entwickelt hat und wie Kompetenz, Zusammenarbeit und Agency jedes andere Thema durchziehen.',
     'Learning and instruction':
       'Wie KI Lernen und Unterricht unterstützt, über die Pädagogiken, Lerntheorien und Prozesse, die sich an Lernende richten und in denen KI wirkt.',
     'Technologies and techniques':

@@ -34,7 +34,7 @@ const pl: ConceptsStrings = {
   countTemplate: '{count} stron pojęć, pogrupowanych w {strands} działach.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Całościowe spojrzenie na samą dziedzinę: czym jest AI w edukacji, jak się rozwijała i jakie tematy przekrojowe (kompetencje w zakresie AI, współpraca człowieka z AI, sprawczość) kształtują wszystkie pozostałe nurty.',
+      'Całościowe spojrzenie na samą dziedzinę: czym jest AI w edukacji, jak się rozwijała i jak kompetencje, współpraca i sprawczość przenikają każdy inny temat.',
     'Learning and instruction':
       'Jak AI wspiera uczenie się i nauczanie, poprzez pedagogiki, teorie uczenia się i procesy ukierunkowane na uczącego się, w których AI funkcjonuje.',
     'Technologies and techniques':

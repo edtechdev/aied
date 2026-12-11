@@ -34,7 +34,7 @@ const sw: ConceptsStrings = {
   countTemplate: 'Kurasa {count} za dhana, zilizopangwa katika sehemu {strands}.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Mtazamo mwavuli wa uwanja wenyewe: Akili Bandia katika elimu ni nini, ilibadilikaje, na mada zinazovuka makundi (ujuzi wa Akili Bandia, ushirikiano kati ya binadamu na Akili Bandia, uwezo wa mtu kujiamulia) zinazounda kila tawi lingine.',
+      'Mtazamo mwavuli wa uwanja wenyewe: Akili Bandia katika elimu ni nini, ilibadilikaje, na jinsi ujuzi, ushirikiano na uwezo wa kuchukua hatua unavyopita kila mada nyingine.',
     'Learning and instruction':
       'Jinsi Akili Bandia inavyosaidia kujifunza na ufundishaji: kupitia mbinu za ufundishaji, nadharia za kujifunza na michakato inayomlenga mwanafunzi ambamo inafanya kazi.',
     'Technologies and techniques':

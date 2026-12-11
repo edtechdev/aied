@@ -34,7 +34,7 @@ const ko: ConceptsStrings = {
   countTemplate: '{count}개 개념 페이지를 {strands}개 섹션으로 묶었습니다.',
   strandBlurbs: {
     'Foundations of AI in education':
-      '이 분야 자체를 조망하는 틀로서, 교육에서의 인공지능이 무엇인지, 어떻게 발전해 왔는지, 그리고 다른 모든 영역을 형성하는 횡단적 주제(AI 리터러시, 인간과 AI의 협업, 주체성)를 다룹니다.',
+      '이 분야 자체를 조망하는 틀로서, 교육에서의 인공지능이 무엇인지, 어떻게 발전해 왔는지, 그리고 리터러시와 협업, 주체성이 다른 모든 주제를 어떻게 가로지르는지를 다룹니다.',
     'Learning and instruction':
       'AI가 교육과 학습을 어떻게 지원하는지를, AI가 작동하는 교수법과 학습 이론, 학습자 대상 과정을 통해 설명합니다.',
     'Technologies and techniques':

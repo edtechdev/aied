@@ -34,7 +34,7 @@ const ha: ConceptsStrings = {
   countTemplate: 'shafukan raʼayi guda {count}, an raba su cikin sassa {strands}.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Babban kallo kan fannin kansa: menene AI a ilimi, yadda ya bunƙasa, da jigogin da ke ratsa kowane fage (ilimin AI, haɗin gwiwar ɗan adam da AI, ikon yanke shawara) waɗanda ke siffata kowane fage.',
+      'Babban kallo kan fannin kansa: menene AI a ilimi, yadda ya bunƙasa, da yadda ilimi, haɗin gwiwa da ikon yanke shawara ke ratsa kowane fage.',
     'Learning and instruction':
       'Yadda AI ke tallafa wa koyarwa da koyo, ta hanyar dabarun koyarwa, kaʼidojin koyo, da matakan da ke fuskantar ɗalibi da AI ke aiki a cikinsu.',
     'Technologies and techniques':

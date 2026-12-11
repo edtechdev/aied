@@ -34,7 +34,7 @@ const tl: ConceptsStrings = {
   countTemplate: '{count} pahina ng konsepto, na pinagsama-sama sa {strands} seksyon.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Ang malawak na tingin sa larangan mismo: ano ang AI sa edukasyon, paano ito umunlad, at ang mga pangkalahatang tema (AI literacy, pakikipagtulungan ng tao at AI, ahensya) na humuhubog sa bawat ibang strand.',
+      'Ang malawak na tingin sa larangan mismo: ano ang AI sa edukasyon, paano ito umunlad, at paano tumatawid ang literasiya, pakikipagtulungan at ahensya sa bawat ibang tema.',
     'Learning and instruction':
       'Paano sinusuportahan ng AI ang pagtuturo at pagkatuto, sa pamamagitan ng mga pedagogy, teorya ng pagkatuto, at prosesong nakaharap sa mag-aaral na pinapagana ng AI.',
     'Technologies and techniques':

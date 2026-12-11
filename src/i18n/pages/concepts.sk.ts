@@ -34,7 +34,7 @@ const sk: ConceptsStrings = {
   countTemplate: '{count} stránok pojmov, zoskupených do {strands} sekcií.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Zastrešujúci pohľad na samotnú oblasť: čo je AI v edukácii, ako sa vyvíjala a aké prierezové témy (AI gramotnosť, spolupráca človeka a AI, agentnosť) formujú každú ďalšiu vetvu.',
+      'Zastrešujúci pohľad na samotnú oblasť: čo je AI v edukácii, ako sa vyvíjala a ako gramotnosť, spolupráca a agentnosť prechádzajú každou ďalšou témou.',
     'Learning and instruction':
       'Ako AI podporuje učenie a výučbu, cez pedagogické postupy, teórie učenia a procesy orientované na študenta, v ktorých AI pôsobí.',
     'Technologies and techniques':

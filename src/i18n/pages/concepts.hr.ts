@@ -34,7 +34,7 @@ const hr: ConceptsStrings = {
   countTemplate: '{count} stranica pojmova, raspoređenih u {strands} cjelina.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Krovni pogled na samo područje: što je AI u edukaciji, kako se razvio i koje poprečne teme (AI pismenost, suradnja čovjeka i AI-ja, agencija) oblikuju svaku drugu cjelinu.',
+      'Krovni pogled na samo područje: što je AI u edukaciji, kako se razvio i kako pismenost, suradnja i agencija prožimaju svaku drugu temu.',
     'Learning and instruction':
       'Kako AI podupire poučavanje i učenje, kroz pedagogije, teorije učenja i procese usmjerene na učenika u kojima AI djeluje.',
     'Technologies and techniques':

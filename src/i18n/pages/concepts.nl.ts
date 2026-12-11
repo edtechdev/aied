@@ -34,7 +34,7 @@ const nl: ConceptsStrings = {
   countTemplate: '{count} conceptpagina\'s, gegroepeerd in {strands} secties.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'De brede blik op het vakgebied zelf: wat AI in het onderwijs is, hoe het zich ontwikkelde, en de overkoepelende thema\'s (AI-geletterdheid, samenwerking tussen mens en AI, agency) die elke andere sectie vormgeven.',
+      'De brede blik op het vakgebied zelf: wat AI in het onderwijs is, hoe het zich ontwikkelde, en hoe geletterdheid, samenwerking en agency elk ander thema doorkruisen.',
     'Learning and instruction':
       'Hoe AI leren en onderwijzen ondersteunt, via de didactiek, de leertheorieën en de processen gericht op de lerende waarbinnen AI opereert.',
     'Technologies and techniques':

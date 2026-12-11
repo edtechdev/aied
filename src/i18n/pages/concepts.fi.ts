@@ -34,7 +34,7 @@ const fi: ConceptsStrings = {
   countTemplate: '{count} käsitesivua, jaettuna {strands} osastoon.',
   strandBlurbs: {
     'Foundations of AI in education':
-      'Yläkatsaus itse alaan: mitä tekoäly koulutuksessa on, miten se kehittyi ja mitkä läpileikkaavat teemat (tekoälyn lukutaito, ihmisen ja tekoälyn yhteistyö, toimijuus) muovaavat kaikkia muita osastoja.',
+      'Yläkatsaus itse alaan: mitä tekoäly koulutuksessa on, miten se kehittyi ja miten lukutaito, yhteistyö ja toimijuus läpäisevät kaikki muut teemat.',
     'Learning and instruction':
       'Miten tekoäly tukee opetusta ja oppimista niiden pedagogiikkojen, oppimisteorioiden ja oppijaan kohdistuvien prosessien kautta, joiden puitteissa tekoäly toimii.',
     'Technologies and techniques':
