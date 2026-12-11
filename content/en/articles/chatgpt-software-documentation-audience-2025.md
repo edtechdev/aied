@@ -1,6 +1,6 @@
 ---
 title: "ChatGPT for Tailoring Software Documentation for Managers and Developers"
-created: "2026-12-11T17:05:00-05:00"
+created: "2026-12-11T14:50:00-05:00"
 updated: "2026-12-11T17:05:00-05:00"
 type: article
 published: "2025"
@@ -30,7 +30,7 @@ ai_assist:
 
 ## Study Design & Method
 
-The authors took three documentation sets — Amazon, Euronym and Facebook — and wrote one prompt template per audience. The manager template asked for a high-level overview, business benefits and no deep jargon; the developer template asked for technical specification, dependencies and the information needed to implement and modify the code. Both were zero-shot and derived from OpenAI's prompting guidance. Each template produced twelve versions per document, and the authors computed paragraph, header, list, sentence and word counts, plus the Coleman-Liau Index, Flesch Reading Ease and a difficult-word count using standard Python libraries. Code and data are on GitHub.
+The authors took three documentation sets — Amazon, Euronym and Facebook — and wrote one prompt template per audience. The manager template asked for a high-level overview, business benefits and no deep jargon; the developer template asked for technical specification, dependencies and the information needed to implement and modify the code. Both were zero-shot and derived from OpenAI's [[prompt-engineering|prompting guidance]]. Each template produced twelve versions per document, and the authors computed paragraph, header, list, sentence and word counts, plus the Coleman-Liau Index, Flesch Reading Ease and a difficult-word count using standard Python libraries. Code and data are on GitHub.
 
 The expert survey drew 25 professionals, 12 managers and 13 developers, mostly aged 25 to 34 and mostly with three to ten years of experience. Each rater read one of the three originals at random, rated it on understandability, level of detail, alignment with management needs and alignment with technical needs, then rated the two adapted versions in randomized order. The survey also asked about factual errors, inconsistencies and omissions, and the paper does not report those answers.
 
@@ -46,7 +46,7 @@ The expert ratings do separate the two versions, and that is the study's real co
 
 The developer half is where the evidence thins. The narrative says the original documentation was rated "better" for developers than the developer version, but the table shows the developer version at or above the original on two of three documents. And the paper never tests any developer comparison, so the claim that developer adaptation partly failed rests on one document's rating and no inferential test. The four tests it does report are all on manager text: Facebook technical alignment (p = .00015), Euronym manager alignment (p = .00039), Amazon technical alignment (p = .018) and Amazon manager alignment (p = .0027). The study demonstrates that a model can serve a non-expert audience it is explicitly aimed at; it does not demonstrate a two-way tailoring capability.
 
-There is a second gap under the first. The survey asked raters about factual errors, inconsistencies and omissions relative to the source, which is the question that matters for documentation, and no result for those items appears. Without it, the study measures presentation and not accuracy, and a documentation team reading it cannot tell whether the adapted text is true about the software.
+There is a second gap under the first. The survey asked raters about factual errors, inconsistencies and omissions relative to the source, which is the question that matters for documentation, and no result for those items appears. Without it, the study measures presentation and not accuracy, and a documentation team reading it cannot tell whether the adapted text is true about the software, which is the judgment [[ai-literacy|AI literacy]] has to supply when the tool will not.
 
 ## Connection to the broader knowledge base
 
@@ -59,7 +59,7 @@ It also bears on [[writing-education|writing education]]'s genre claim. The genr
 - **Technical writers.** Treat audience rewriting as a real capability with a real limit: a model can move a document toward a named reader, and it will do so by simplifying, which costs the technical reader detail.
 - **Documentation managers.** Ask for correctness review alongside any adapted version. This study's raters were asked about factual errors and the results were not published, so no evidence here supports shipping adapted text unreviewed.
 - **Instructors.** Use the study as a worked case of why one prompt per audience is not a design. The two prompts produced near-identical measured text, which is the pattern to look for in students' own attempts.
-- **[[prompt-engineering|Prompt]] designers.** Specify the reader and the retained content, not only the register. The manager prompt asked for the "why" and "what"; nothing in either prompt asked the model to preserve every technical fact.
+- **Prompt designers.** Specify the reader and the retained content, not only the register. The manager prompt asked for the "why" and "what"; nothing in either prompt asked the model to preserve every technical fact.
 
 ## Limitations
 

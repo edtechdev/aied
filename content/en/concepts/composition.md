@@ -1,7 +1,7 @@
 ---
 title: "Composition"
-created: "2026-12-11T16:10:00-05:00"
-updated: "2026-12-11T16:10:00-05:00"
+created: "2026-12-11T14:30:00-05:00"
+updated: "2026-12-11T18:20:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -31,7 +31,7 @@ ai_assist:
 
 ## Introduction
 
-Composition is the general-education writing course: the one most students take in their first year, where they learn to invent arguments, draft, revise, and reflect on their own process. It is the largest writing-teaching enterprise in higher education and the one most exposed to generative AI, because its assignments are prose that a model can produce in seconds.
+Composition is the general-education writing course: the one most students take in their first year, where they learn to invent arguments, draft, revise, and reflect on their own process. It is the largest writing-teaching enterprise in higher education and the one most exposed to [[generative-ai|generative AI]], because its assignments are prose that a model can produce in seconds.
 
 What distinguishes composition from the neighbouring pages is its object. [[technical-and-professional-writing|Technical and professional writing]] teaches documents judged on accuracy and convention; [[creative-writing|creative writing]] teaches craft in fiction and poetry; [[speaking-and-presentation|speaking and presentation]] teaches the spoken channel. Composition teaches the writer's process, and it grades the trace of that process in a draft. That is why the evidence here keeps returning to stages — invention, drafting, revision — rather than to the finished text.
 
@@ -47,7 +47,7 @@ The studies below are recent and unusually concrete. They disagree about whether
 
 **The professional case is a negotiation, not a substitution.** [[multilingual-writers-genai-writing-2026|Zhang-Wu (2026)]] follows one multilingual writer through a US internship, where she assembled a four-tool pipeline — ChatGPT for drafting, QuillBot for paraphrase, Notion AI for notes, and GPTZero, which she used to check how machine-like her own prose looked. Emails that took 15 to 20 minutes before took minutes. She also ran more than 20 rounds of negotiation with herself and her supervisor about what was hers to send, and by the end said she would not use AI for reports or meeting notes again. The paper calls her continuously agentive; her own closing statement is the better evidence.
 
-**Across 34 classroom studies, the gain is at the error level and the loss is at the thinking level.** [[llm-formative-feedback-writing-review-2026|Jiao and Wang (2026)]] screened 1,401 records down to 34 studies, 29 of them at university level and 23 using a GPT-family model. Fourteen measured writing performance and only three examined feedback quality directly. The pattern they draw from Hattie and Timperley's framework is that AI feedback acts where a correction is local — error, structure, surface — while teacher feedback retains the advantage on feed-forward and self-regulation. Deeper learning appeared under teacher-mediated hybrid designs rather than autonomous use. Feedback literacy was rarely an explicit objective in any study.
+**Across 34 classroom studies, the gain is at the error level and the loss is at the thinking level.** [[llm-formative-feedback-writing-review-2026|Jiao and Wang (2026)]] screened 1,401 records down to 34 studies, 29 of them at university level and 23 using a GPT-family model. Fourteen measured writing performance and only three examined feedback quality directly. The pattern they draw from Hattie and Timperley's framework is that AI [[feedback|feedback]] acts where a correction is local — error, structure, surface — while teacher feedback retains the advantage on feed-forward and self-regulation. Deeper learning appeared under teacher-mediated hybrid designs rather than autonomous use. Feedback literacy was rarely an explicit objective in any study.
 
 ## Why the stage, not the tool, is the unit of design
 
@@ -78,4 +78,4 @@ The review adds the caution that the field is not yet measuring what composition
 
 ## Where the evidence is thin
 
-Only one of these five studies measures learning rather than products or perceptions, and it is a review of other people's designs. Three are single-course or single-writer cases, and the largest survey covers 24 teachers. Nothing here follows students across a semester to see whether revision behavior changes, and nothing measures whether the professional writing Zhang-Wu's participant produced was judged adequate by the people who received it. The composition literature's own traditions — portfolio assessment, peer review, genre awareness — are largely absent from these AI studies, which is the gap a practitioner will notice first.
+Only one of these five studies measures learning rather than products or perceptions, and it is a review of other people's designs. Three are single-course or single-writer cases, and the largest survey covers 24 teachers. Nothing here follows students across a semester to see whether revision behavior changes, and nothing measures whether the professional writing Zhang-Wu's participant produced was judged adequate by the people who received it. The composition literature's own traditions — [[assessment|portfolio assessment]], peer review, genre awareness — are largely absent from these AI studies, which is the gap a practitioner will notice first.

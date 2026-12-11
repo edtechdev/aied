@@ -1,7 +1,7 @@
 ---
 title: "Technical and Professional Writing"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-11T17:20:00-05:00"
+updated: "2026-12-11T18:20:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -35,7 +35,7 @@ Technical and professional writing is the writing a practitioner does at work: l
 
 That difference matters for [[generative-ai|generative AI]], because the model is strong at exactly the part of technical writing that needs no external object and weak at the part that does. It can produce connective prose, section structure, register, and genre conventions from a prompt. It cannot verify a measured value, invent a citation that resolves, or read the instrument. The gap between those two abilities is what the studies below measure, and it is narrower than the enthusiasm suggests and wider than the panic does.
 
-The engineering and professional-communication evidence is here; the general case sits on [[writing-education|writing education]]. The general case for what AI does to writing instruction sits on [[writing-education|writing education]]; the discipline context sits on [[engineering-education|engineering education]]; the assessment questions it raises belong with [[assessment|assessment]] and [[academic-integrity|academic integrity]].
+The engineering and professional-communication evidence is here; the general case for what AI does to writing instruction sits on [[writing-education|writing education]]; the discipline context sits on [[engineering-education|engineering education]]; the assessment questions it raises belong with [[assessment|assessment]] and [[academic-integrity|academic integrity]].
 
 ## What the evidence shows
 

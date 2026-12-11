@@ -1,6 +1,6 @@
 ---
 title: "Generative AI in first-year writing: An early analysis of affordances, limitations, and a framework for the future"
-created: "2026-12-11T15:40:00-05:00"
+created: "2026-12-11T14:35:00-05:00"
 updated: "2026-12-11T15:40:00-05:00"
 type: article
 published: "2024"
@@ -49,7 +49,7 @@ The evidentiary gap sits where the argument is strongest. The paper claims that 
 
 ## Connection to the broader knowledge base
 
-For [[writing-education|writing education]], the paper's contribution is a sequence rather than a verdict. It treats the assignment as a series of bounded tasks, a stance shared with scaffolding research, and it inherits from first-year composition studies the assumption that reflection is where experience becomes transferable knowledge. The adoption finding complicates work on [[ai-literacy|AI literacy]] that assumes familiarity breeds use; here familiarity produced skepticism as often as enthusiasm, and the skeptical students could say why. It also speaks to [[feedback|feedback]] research, since students weighed machine suggestions against human response and frequently preferred the human. What the paper adds is the cost side of that ledger: review time is a real expense, and students priced it. Programs looking for a way to teach with these tools without ceding the curriculum will find the staging logic more portable than the tool list.
+For [[writing-education|writing education]], the paper's contribution is a sequence rather than a verdict. It treats the assignment as a series of bounded tasks, a stance shared with scaffolding research, and it inherits from [[composition|first-year composition]] studies the assumption that reflection is where experience becomes transferable knowledge. The adoption finding complicates work on [[ai-literacy|AI literacy]] that assumes familiarity breeds use; here familiarity produced skepticism as often as enthusiasm, and the skeptical students could say why. It also speaks to [[feedback|feedback]] research, since students weighed machine suggestions against human response and frequently preferred the human. What the paper adds is the cost side of that ledger: review time is a real expense, and students priced it. Programs looking for a way to teach with these tools without ceding the curriculum will find the staging logic more portable than the tool list.
 
 ## What this means for practice
 

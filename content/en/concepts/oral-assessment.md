@@ -1,7 +1,7 @@
 ---
 title: Oral Assessment
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-12-11T15:05:00-05:00"
+updated: "2026-12-11T18:05:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -106,6 +106,18 @@ The oral's integrity rationale is also time-limited: [[corbin-ai-glasses-wearabl
 - **The scale ceiling is the design constraint.** In a workshop with 73 [[cs-education|computing]] educators, oral and interactive assessment was reported as the strongest available evidence of individual understanding and the least scalable remedy. The mitigations participants described were distribution and sampling: shared teaching-assistant pools, [[peer-assessment|peer assessment]] weighted below a [[summative-assessment|final exam]], and calling on a rotating subset of students ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 - **Machine-scored conversation goes lenient where the interviewer scaffolds.** [[challen-conversational-assessment-chat-exams-2026|Challen and Zilles (2026)]] split a [[rubrics|rubric]]-blind interviewer from a hidden evaluator; a blind re-grade of 40 attempts agreed on 35% and awarded the top grade twice where the deployed evaluator gave it 20 times.
 - Timing belongs in the design, not only the format. In a single-group, fifteen-week Foundation Year study, 54 students at CEFR A2 to B1 debated weekly and were rated on a four-point spoken-argument [[rubrics|rubric]] at week 1, week 4 and the end. Two raters at Cohen's kappa 0.82 scored four domains separately, 162 observations each, and the domains diverged: claim clarity climbed from 2.10 to 2.78, use of evidence never left the 2.14 to 2.20 band, and logical organization fell from 2.32 to 2.05. An oral given once samples whichever domains happen to be moving at that point in the term ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+## Implications for Practice
+
+- **Instructors.** Decide what the oral is certifying before choosing a format. A task that asks students to select a response measures recognition, not reactive talk, and the format should follow from the construct rather than the other way round.
+- **Course coordinators.** Price the staffing before promising the format. Twenty-eight contact-hours per semester for fifteen students is the arithmetic that keeps vivas rare, and the AI uses that help are the ones that cut that cost — generating questions from each student's own submission for a lecturer to review — not the ones that judge.
+- **Examiners.** Follow the four credibility conditions when sampling: more than one prober, recorded and auditable sessions, an appeal route, and a certifier who did not consult. Sampling a draw from the student's own work is defensible; covering everything is not affordable.
+- **Program directors.** Treat oral scores as a moderation problem. Instructor-versus-model agreement of ICC 0.73 at midterm and 0.60 at final is not a scale you can compare across sections without a check.
+- **Faculty developers.** Rehearse the format rather than reassure about it. The anxiety a defense produces is social and evaluative, so predictable conditions and practice attempts do more than a general reminder that the exam is low-stakes.
+
+## Where the evidence is thin
+
+Almost every design here is a single-course pilot with a self-selected sample, and the formats differ in stakes as well as in technology, which confounds format with consequence. No study follows students past the course to see whether the oral changed what they could do later, and none tests two formats against the same construct with the same cohort. Bias is catalogued rather than measured: the challenges along gender, ethnicity, language background and disability are named from practice, and no study in this set reports an effect size for any of them. The reliability figures that do exist come from one asynchronous pilot and one vocational trial, and neither reports a generalizability study across tasks, raters and occasions, which is the design a score used for certification would need.
 
 ## Common Misconceptions
 

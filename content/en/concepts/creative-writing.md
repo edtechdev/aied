@@ -1,7 +1,7 @@
 ---
 title: "Creative Writing"
-created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+created: "2026-12-11T14:35:00-05:00"
+updated: "2026-12-11T18:20:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -31,9 +31,9 @@ ai_assist:
 
 ## Introduction
 
-Creative writing is the teaching of craft: fiction, poetry, and the workshop that responds to both. Its assessment differs from [[composition|composition]] in a way that matters here. An argumentative essay is judged on whether the reasoning holds; a poem is judged on whether the choices are the writer's and whether they work. Both judgments are made by a reader, but only the second collapses when the reader cannot tell whose choices they are reading.
+Creative writing is the teaching of craft: fiction, poetry, and the workshop that responds to both, and a branch of [[writing-education|writing education]] whose assessment runs on different evidence from the rest. Its assessment differs from [[composition|composition]] in a way that matters here. An argumentative essay is judged on whether the reasoning holds; a poem is judged on whether the choices are the writer's and whether they work. Both judgments are made by a reader, but only the second collapses when the reader cannot tell whose choices they are reading.
 
-That is the fault line the evidence below keeps finding. [[generative-ai|Generative AI]] is very good at the conventional surface of a genre — the register of a short story, the shape of a lyric — which is exactly the layer a workshop's least experienced writers struggle with and exactly the layer that distinguishes one writer from another least. The result is a genre where AI raises judged quality while flattening the variation that made the writing worth reading.
+Craft is also the part of [[creativity|creativity]] that a course can teach, which is why a tool that supplies it unsettles this genre more than the others. That is the fault line the evidence below keeps finding. [[generative-ai|Generative AI]] is very good at the conventional surface of a genre — the register of a short story, the shape of a lyric — which is exactly the layer a workshop's least experienced writers struggle with and exactly the layer that distinguishes one writer from another least. The result is a genre where AI raises judged quality while flattening the variation that made the writing worth reading.
 
 Three of the four studies here involve school-age writers rather than university workshops. That is a limit of the evidence, not a choice of framing, and it is stated plainly at the end.
 
@@ -51,7 +51,7 @@ Three of the four studies here involve school-age writers rather than university
 
 The four studies measure different things, and they converge on one mechanism: AI supplies the conventional layer, and the conventional layer is what most readers can judge. Asano's readers ranked the human endings highest but with small between-condition gaps, because all four endings were competent. Formosa's readers discounted authorship in proportion to the help, because help is what they could see.
 
-For a workshop, that is a problem with a specific shape. The pedagogy runs on the gap between what a student wrote and what the student could have written, and the discussion that closes it. A generated draft closes the gap before the discussion begins: the text arrives competent, the student's choices are invisible, and the workshop has nothing to respond to except taste. Kangasharju's finding shows the same compression without any AI at all — when a group negotiates a poem, the result is smoother and safer than what one student risks alone. A model is a very agreeable group member.
+For a workshop, that is a problem with a specific shape. The pedagogy runs on the gap between what a student wrote and what the student could have written, and the discussion that closes it. A generated draft closes the gap before the discussion begins: the text arrives competent, the student's choices are invisible, and the workshop has nothing left to [[feedback|respond to]] except taste. Kangasharju's finding shows the same compression without any AI at all — when a group negotiates a poem, the result is smoother and safer than what one student risks alone. A model is a very agreeable group member.
 
 The one encouraging result is Liao's. A companion that asked questions rather than producing text raised how much children wrote and how much they wanted to write. That is the opposite design from the one the other three studies examine: the model as audience, not as author. It is also the design with the weakest outcome measure, since interest development did not move.
 
@@ -74,4 +74,4 @@ The one encouraging result is Liao's. A companion that asked questions rather th
 
 ## Where the evidence is thin
 
-No study here examines a university creative-writing workshop, which is where most of this teaching happens. Two of the four are with children, one is a general-adult vignette experiment, and one is a ranking task on Japanese short stories. Nothing follows a writer across a term to see whether craft develops, and nothing tests the design the field most needs: a model used as a reader rather than a writer. The workshop's own scholarship — revision pedagogy, peer response, the ethics of workshopping — has not yet been studied with these tools.
+No study here examines a university creative-writing workshop, which is where most of this teaching happens. Two of the four are with [[k-12|school-age]] writers, one is a general-adult vignette experiment, and one is a ranking task on Japanese short stories. Nothing follows a writer across a term to see whether craft develops, and nothing tests the design the field most needs: a model used as a reader rather than a writer. The workshop's own scholarship — revision pedagogy, peer response, the ethics of workshopping — has not yet been studied with these tools.
