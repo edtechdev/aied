@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 262
+**Total concepts:** 264
 
 ## Foundations of AI in education
 
@@ -202,9 +202,11 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 ### Writing and communication
 
+- **`composition`** — Composition — phrases: first-year composition; first-year writing; fyc; composition studies; writing studies; freshman composition
+- **`creative-writing`** — Creative Writing — phrases: creative writing pedagogy; fiction writing; poetry writing; writing workshop; workshop pedagogy
 - **`speaking-and-presentation`** — Speaking and Presentation — phrases: speaking; public speaking; presentation; presentations; oral communication; oracy; presentation skills
 - **`technical-and-professional-writing`** — Technical and Professional Writing — phrases: technical writing; professional writing; technical communication; professional communication; technical and professional writing; engineering writing; lab report; lab reports
-- **`writing-education`** — Writing — phrases: academic writing; composition; writing; writing education; writing instruction; writing quality
+- **`writing-education`** — Writing — phrases: academic writing; writing; writing education; writing instruction; writing quality
 
 ### Social sciences
 

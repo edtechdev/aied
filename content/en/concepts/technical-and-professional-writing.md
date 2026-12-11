@@ -1,7 +1,7 @@
 ---
 title: "Technical and Professional Writing"
-created: "2026-12-11T14:40:00-05:00"
-updated: "2026-12-11T14:40:00-05:00"
+created: "2026-12-11T13:45:00-05:00"
+updated: "2026-12-11T16:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ discipline: [engineering education, writing education]
 level: [higher ed]
 audience: [instructors, curriculum designers]
 connected_concepts: [writing-education, engineering-education, assessment, feedback, academic-integrity, ai-literacy, scaffolding, prompt-engineering, generative-ai]
-connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-writing-engineering-reports-2024, chatgpt-technical-writing-chemeng-lab-2025, student-adoption-genai-technical-communication-2025, adoption-genai-engineering-education-2025, ai-resilient-communication-udl-2026]
+connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-writing-engineering-reports-2024, chatgpt-technical-writing-chemeng-lab-2025, student-adoption-genai-technical-communication-2025, adoption-genai-engineering-education-2025, ai-resilient-communication-udl-2026, genai-writing-framework-technical-comm-2025, dialogic-science-communication-llm-2026]
 confidence: high
 contributors: [editor]
 reviewed_by: [editor]
@@ -51,6 +51,10 @@ The engineering and professional-communication evidence is here; the general cas
 
 **The assignment, not the policy, decided what could be delegated.** [[ai-resilient-communication-udl-2026|Cavanaugh (2026)]] built a technical and professional communication course around three steps: a human draft before any AI exposure, an unedited AI draft of the same task, then a structured comparison. For an external press release, 20% preferred the AI version, 48% their own and 32% a hybrid. For an internal memo to the student's own team, nobody preferred the AI version, 68% preferred their own and 32% the hybrid. The same tool, the same course, and a different verdict once the audience became relational.
 
+**Practitioners draw the automation boundary at judgment, not at task type.** [[genai-writing-framework-technical-comm-2025|Getto, Kelley and Vance (2026)]] turn the question into a procedure: inventory the documentation task, run it past four diagnostic questions, then place it on a boundary between rote work a model can own and specialist judgment it cannot. Their suitability tables put documentation at four on a six-point scale, research at five and teaching at six, which is a practitioner judgment rather than a measured one. The framework's value is that it makes the boundary explicit before a prompt is written, and its limit is that nothing in the paper tests whether the boundary holds.
+
+**Training the dialogue, not the monologue, is where the measurable gain sits.** [[dialogic-science-communication-llm-2026|Yacobson, Baram-Tsabari and Amir (2026)]] built a science-communication course around a model that plays an interlocutor, with 37 participants practicing question-and-answer exchanges. Expert-rated performance rose from 0.20 to 0.30 on a three-point scale; interpersonal rapport rose from 0.18 to 0.33, perspective-taking and listening from 0.09 to 0.25, and content from 0.42 to 0.49. Integrity and humility did not move, from 0.11 to 0.13. That is the pattern a cooperative partner predicts: the dimensions a willing interlocutor can reward improve, and the one that requires being challenged does not.
+
 ## Why the genre decides what the tool can carry
 
 Read together, these studies locate the model's competence precisely. It holds the conventions of a genre and the connective tissue between claims. It does not hold the object the document is about. That is why a thermodynamics report gets cleaner in the sections that describe method and worse in the section that cites sources, and why the effect appears in the prose a rubric weights most.
@@ -59,7 +63,7 @@ The rubric is the mechanism. Technical report rubrics reward organization, clari
 
 Cavanaugh's result adds the second half: delegability is a property of the success criterion, not of the tool. A press release is judged against conventions a model has seen thousands of times, so an AI draft is competitive. A memo to your own team is judged on a relationship and a situated judgment, so the same draft is not. The instructional move that follows is to write criteria that are relational or evidential, not merely formal, and then to test whether students can tell which of their criteria survived delegation.
 
-The uncertainty is in the design of the evidence. Five of these six studies are single-course cases with no control group, and the sixth is a repeated cross-section at one institution. None reports a blind score of report quality across conditions. The strongest claim the literature supports is about where the gains and losses land, not how large they are.
+The uncertainty is in the design of the evidence. Six of these eight studies are single-course or single-organization cases with no control group, one is a repeated cross-section at one institution, and one is a framework with no evaluation at all. None reports a blind score of report quality across conditions. The strongest claim the literature supports is about where the gains and losses land, not how large they are.
 
 ## Implications for Practice
 

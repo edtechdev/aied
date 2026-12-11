@@ -61,9 +61,11 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'cognitive-surrender': ['ai surrender', 'cognitive surrender', 'surrender', 'surrender of judgment', 'surrender of judgement', 'surrender to ai'],
   'collaborative-learning': ['collaboration', 'collaborative', 'collaborative learning', 'cooperative learning', 'group learning', 'interprofessional', 'peer learning'],
   'community-of-inquiry': ['cognitive presence', 'coi', 'community of inquiry', 'community of inquiry framework', 'social presence', 'teaching presence'],
+  'composition': ['first-year composition', 'first-year writing', 'fyc', 'composition studies', 'writing studies', 'freshman composition'],
   'computational-thinking': ['computational skills', 'computational thinking'],
   'constructivist': ['constructionism', 'constructivism', 'constructivist', 'constructivist learning', 'constructivist theory'],
   'conversational-ai': ['chatbot', 'chatbots', 'conversational agent', 'conversational agents', 'conversational ai', 'dialogue system', 'dialogue systems', 'dialogue-based tutoring'],
+  'creative-writing': ['creative writing pedagogy', 'fiction writing', 'poetry writing', 'writing workshop', 'workshop pedagogy'],
   'creativity': ['creative', 'creative skills', 'creative thinking', 'creativity', 'divergent thinking'],
   'critical-ai-literacy': ['critical ai literacy', 'critical ai literacies', 'critical genai literacy', 'critical generative ai literacy', 'critical digital literacy'],
   'critical-pedagogy': ['critical education', 'critical educational theory', 'critical pedagogy', 'critical theory'],
@@ -270,5 +272,5 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'vocational-education': ['VET', 'TVET', 'technical and vocational education and training', 'vocational colleges'],
   'well-being': ['mental health', 'student wellbeing', 'well being', 'well-being', 'wellbeing'],
   'worked-examples': ['completion problems', 'example-problem pairs', 'faded worked examples', 'worked example effect', 'worked examples'],
-  'writing-education': ['academic writing', 'composition', 'writing', 'writing education', 'writing instruction', 'writing quality'],
+  'writing-education': ['academic writing', 'writing', 'writing education', 'writing instruction', 'writing quality'],
 };

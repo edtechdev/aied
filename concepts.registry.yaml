@@ -2484,6 +2484,23 @@ concepts:
     - skill atrophy
     - skill decay
     - skill erosion
+  composition:
+    title: Composition
+    aliases:
+    - first-year composition
+    - first-year writing
+    - fyc
+    - composition studies
+    - writing studies
+    - freshman composition
+  creative-writing:
+    title: Creative Writing
+    aliases:
+    - creative writing pedagogy
+    - fiction writing
+    - poetry writing
+    - writing workshop
+    - workshop pedagogy
   speaking-and-presentation:
     title: Speaking and Presentation
     aliases:
@@ -2509,7 +2526,6 @@ concepts:
     title: Writing
     aliases:
     - academic writing
-    - composition
     - writing
     - writing education
     - writing instruction
@@ -2706,6 +2722,8 @@ sections:
   - label: Writing and communication
     items:
     - writing-education
+    - composition
+    - creative-writing
     - technical-and-professional-writing
     - speaking-and-presentation
   - label: Social sciences
