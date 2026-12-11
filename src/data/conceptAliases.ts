@@ -27,6 +27,7 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'ai-education': ['ai education', 'ai in education', 'aied', 'artificial intelligence in education'],
   'ai-feedback-quality': ['ai feedback', 'AI feedback quality', 'automated feedback', 'feedback quality', 'quality of AI feedback'],
   'ai-literacy': ['ai competence', 'ai competency', 'AI fluency', 'ai literacy', 'ai literacy activities', 'AI skills', 'artificial intelligence literacy', 'conscious ai use', 'digital literacy', 'responsible ai use', 'teaching ai literacy'],
+  'ai-literacy-development': ['ai literacy development', 'building ai literacy', 'developing ai literacy', 'ai literacy interventions', 'ai literacy programs', 'ai literacy curriculum'],
   'ai-misuse-learning-harm': ['ai misuse', 'AI-induced learning harm', 'harmful AI use', 'learning harm', 'misuse of ai'],
   'ai-sycophancy': ['affirmation bias', 'agreeable AI', 'AI sycophancy', 'flattering AI', 'sycophancy', 'sycophantic', 'sycophantic AI'],
   'ai-technologies': ['AI systems', 'AI techniques', 'AI technologies', 'artificial intelligence', 'the AI stack'],

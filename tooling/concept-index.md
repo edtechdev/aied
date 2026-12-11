@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 258
+**Total concepts:** 259
 
 ## Foundations of AI in education
 
@@ -13,6 +13,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`agentic-ai`** — Agentic AI — phrases: agent; agent-based AI; agentic; agentic ai; agents; ai agent; AI agentic systems; ai agents; autonomous agents; multi-agent
 - **`ai-education`** — AI in Education — phrases: ai education; ai in education; aied; artificial intelligence in education
 - **`ai-literacy`** — AI Literacy — phrases: ai competence; ai competency; AI fluency; ai literacy; ai literacy activities; AI skills; artificial intelligence literacy; conscious ai use; digital literacy; responsible ai use; teaching ai literacy
+- **`ai-literacy-development`** — AI Literacy Development — phrases: ai literacy development; building ai literacy; developing ai literacy; ai literacy interventions; ai literacy programs; ai literacy curriculum
 - **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive load; cognitive offloading; cognitive outsourcing; cognitive-load theory; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
 - **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
 - **`critical-ai-literacy`** — Critical AI Literacy — phrases: critical ai literacy; critical ai literacies; critical genai literacy; critical generative ai literacy; critical digital literacy

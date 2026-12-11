@@ -196,6 +196,15 @@ concepts:
     - digital literacy
     - responsible ai use
     - teaching ai literacy
+  ai-literacy-development:
+    title: AI Literacy Development
+    aliases:
+    - ai literacy development
+    - building ai literacy
+    - developing ai literacy
+    - ai literacy interventions
+    - ai literacy programs
+    - ai literacy curriculum
   ai-misuse-learning-harm:
     title: AI Misuse and Learning Harm
     aliases:
@@ -2487,6 +2496,7 @@ sections:
     items:
     - ai-education
     - ai-literacy
+    - ai-literacy-development
     - critical-ai-literacy
     - agentic-ai
     - cognitive-offloading
