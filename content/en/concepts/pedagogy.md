@@ -1,7 +1,7 @@
 ---
 title: Pedagogies and Teaching Strategies
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-22T12:23:33-05:00"
+updated: "2026-12-10T19:20:01-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -10,7 +10,12 @@ level: [higher ed, k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-partnerships, online-teaching-and-learning, learning-theories, learning-sciences, learning-gains, learning-design, metaphors-and-analogies, active-learning, collaborative-learning, project-based-learning, case-based-learning, experiential-learning, game-based-learning, socratic-method, scaffolding, learning-by-teaching, self-regulated-learning, culturally-relevant-pedagogy, universal-design-for-learning, critical-pedagogy, teacher-role, teacher-ai-competency, ai-literacy, curriculum-design, higher-ed, k-12, llm-training-and-fine-tuning]
-connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-technology-second-teacher-knowledge-2026, wang-zhang-pedagogical-partnerships-genai-2026, ai-communities-of-inquiry-2026, instructional-guidance-genai-learning, generative-ai-guardrails-harm-learning, agentic-ai-pedagogical-best-practice-2026, jeon-isd-agent-bench-2026, ai-learning-tools-engineering-education-needs, kibar-ilgaz-ai-instructional-design-review-2026, liu-ai-literacy-interventions-meta-analysis-2026, cognitive-distribution-student-genai-interaction-2026]
+connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-technology-second-teacher-knowledge-2026, wang-zhang-pedagogical-partnerships-genai-2026, ai-communities-of-inquiry-2026, instructional-guidance-genai-learning, generative-ai-guardrails-harm-learning, agentic-ai-pedagogical-best-practice-2026, jeon-isd-agent-bench-2026, ai-learning-tools-engineering-education-needs, kibar-ilgaz-ai-instructional-design-review-2026, liu-ai-literacy-interventions-meta-analysis-2026, cognitive-distribution-student-genai-interaction-2026, fowlin-operationalizing-learning-principles-ai]
+ai_assist:
+  - model: openai/gpt-6
+    role: revision
+    date: "2026-12-10"
+    agent: codex
 ---
 > **Pedagogies and teaching strategies** — the methods and approaches educators use to teach and facilitate learning, and the umbrella concept for how teaching happens (in contrast to [[learning-theories|learning theories]], which explains how learning happens). In [[ai-education|AI in education]], pedagogy is central because the choice of teaching strategy shapes how AI tools are deployed: the same generative-AI tool can be a [[scaffolding|scaffold]] under one pedagogy, a [[socratic-method|Socratic]] interlocutor under another, or an answer-generator under a third. Individual pedagogies are documented and treated as the instructional lens through which AI's design and classroom use are evaluated.
 
@@ -40,6 +45,8 @@ Individual teaching strategies and pedagogies form a rich set, organized into fa
 - **[[equity-in-ai-education|equity]]-conscious pedagogies.** [[culturally-relevant-pedagogy|Culturally relevant pedagogy]], [[universal-design-for-learning|Universal Design for Learning]], [[critical-pedagogy|critical pedagogy]], and [[inclusive-learning|inclusive learning]] ensure strategies serve diverse learners.
 
 **Approaches are not sequences, and the difference decides outcomes.** Everything above describes *what kind* of teaching is happening. [[pedagogical-patterns|Pedagogical patterns]] describe the *order* of moves inside a lesson — what students do first, where AI enters, and where human judgment stays — and those tested sequences are documented separately, because the same tool helps or harms depending on its position in the order. Attempting a problem before AI offers help, and receiving hints rather than answers, is the most consistently supported arrangement in the evidence base; putting the assistant first is one of the best-documented ways to depress later unassisted performance. A pedagogy adopted without deciding that order leaves the decisive variable unset.
+
+In [[medical-education|health professions education]], [[fowlin-operationalizing-learning-principles-ai|Fowlin and colleagues (2025)]] propose building a core skill independently before introducing AI as a partner whose suggestions learners critique. For a case discussion, students might first explain their interpretation, then compare it with an AI alternative and defend which details should change their reasoning. The authors offer a design framework. They did not test whether this sequence prevents [[deskilling]].
 
 ## How pedagogy appears in AI in education
 

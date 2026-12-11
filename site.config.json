@@ -215,6 +215,11 @@
     "harness": "Hermes Agent",
     "models": [
       {
+        "id": "openai/gpt-6",
+        "since": "2026-12-10",
+        "note": "Used through Codex for concept-page revision."
+      },
+      {
         "id": "meituan/longcat-2.5:free",
         "since": "2026-11-20",
         "note": "translation model from 2026-11-20, used for the Hindi delta ports and new-page twins written that day"

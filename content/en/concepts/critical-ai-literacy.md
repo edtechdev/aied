@@ -1,7 +1,7 @@
 ---
 title: Critical AI Literacy
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-08T18:32:58-05:00"
+updated: "2026-12-10T19:20:01-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -11,15 +11,19 @@ audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 contributors: [editor]
 ai_assist:
+  - model: openai/gpt-6
+    role: revision
+    date: "2026-12-10"
+    agent: codex
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
 connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026]
 ---
 
-> **Synthesis:** Critical AI literacy treats AI as a designed, historically situated arrangement of power rather than only a tool to operate. Its central questions are who built a system, whose knowledge it carries, who is surveilled, who benefits, and what a learner can refuse. The strand moves [[ai-literacy|AI literacy]] beyond prompt skill and output checking toward [[critical-thinking|critical thinking]] about the conditions that make AI seem inevitable. It is taught through structured critique, metaphor, error analysis, composition, and supervised use rather than through definitions alone. The evidence is largely conceptual and qualitative, with a few small classroom studies and one validated self-report instrument.
+> **Synthesis:** Critical AI literacy treats AI as a designed, historically situated arrangement of power rather than only a tool to operate. Its central questions are who built a system, whose knowledge it carries, who is surveilled, who benefits, and what a learner can refuse. The strand moves [[ai-literacy|AI literacy]] beyond prompt skill and output checking toward [[critical-thinking|critical thinking]] about the conditions that make AI seem inevitable. It is taught through structured critique, metaphor, error analysis, composition, and supervised use rather than through definitions alone. The evidence is largely conceptual and qualitative, with a few small classroom studies and studies of self-report instruments.
 
 ## Questions to Consider
 
@@ -69,6 +73,8 @@ This is not generic [[critical-thinking|critical thinking]] applied to a new obj
 
 **Measurement is preliminary.** Chaaban, Naccache, and Qadhi developed a 23-item critical GenAI literacy survey for academic writing. Four dimensions survived validation: Functional Literacy, Agency and Autonomy, Ethical and Responsible Use, and Reflective Use. Reliability was strong, but absolute fit was weaker than conventional benchmarks, and the instrument measures self-reported perspective rather than writing competence ([[chaaban-critical-genai-literacy-survey-2026|Chaaban et al., 2026]]).
 
+[[bozkurt-3wai-literacy-scale-2026|Bozkurt, Ertan, and Cömert]] found that adults distinguished what they knew about AI, how they used it, and how they understood its ethical implications on a 17-item [[self-report-measures|questionnaire]]. The authors did not observe participants making an ethical decision. To examine that part of critical literacy, an [[teacher-role|instructor]] could ask who can contest a proposed use of AI and what would justify refusing it.
+
 **Teacher educators need design time, not a module.** Baran and colleagues ran three design-based research cycles with seven teacher educators and produced a five-module curriculum with seven Human-Centered AI activities. The modules cover foundational knowledge, ethics and bias, pedagogical integration, implementation and policy, and human-centered AI in education. The study reframes critical literacy as a design practice and positions teacher educators as ethical stewards rather than recipients of a training package ([[human-centered-ai-teacher-educators-2026|Baran et al., 2026]]).
 
 **Care and justice belong in the design from the start.** Bali and colleagues describe a Compassionate Learning Design model with four dimensions: participation, justice, care, and praxis. Their praxis account covers a digital narrative games project in Cairo, a six-week online course in Cape Town, and a university guidelines process at Rhodes. The argument is that care and justice cannot be appended as a closing ethics week; they have to shape the design of the literacy work itself ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali et al., 2026]]).
@@ -79,7 +85,7 @@ This is not generic [[critical-thinking|critical thinking]] applied to a new obj
 
 - Much of the strand is conceptual. Boison, Hosseini, Li and Mroziak, and Favero offer frameworks or position arguments rather than tested interventions.
 - The empirical studies are small and often single-site: three students in Zou, 22 eleventh graders in Burriss, seven teacher educators in Baran, one community college in Minnillo.
-- Measurement is thin. The Chaaban instrument is self-report with weaker absolute fit, and no study here demonstrates that a critical literacy intervention improves later transfer.
+- The Chaaban and Bozkurt instruments provide evidence about how people describe their judgment. Whether instruction changes how learners exercise that judgment in a new setting remains open.
 - The policy analysis codes strategy documents, not classroom practice, and its absolute scores depend on whether profiles or full documents are coded.
 - The critical literature risks treating resistance as an outcome without specifying what learners should be able to do differently. That is a design question the field has not settled.
 

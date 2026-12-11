@@ -1,7 +1,7 @@
 ---
 title: Primary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-04T12:19:03-05:00"
+updated: "2026-12-10T19:20:01-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -10,12 +10,16 @@ confidence: medium
 reviewed_by: [editor]
 contributors: [editor]
 ai_assist:
+  - model: openai/gpt-6
+    role: revision
+    date: "2026-12-10"
+    agent: codex
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-15"
     agent: hermes-agent
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
-connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026]
+connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
 ---
 
 > **Synthesis:** AI in primary education is used mainly to differentiate practice in early literacy and numeracy, to draft materials for teachers, and to give children something to ask questions of. The best-controlled studies show small gains that depend on [[teacher-role|teacher]] orchestration rather than the model, and a trial built to isolate [[adaptive-learning|adaptivity]] found no advantage for it. The evidence supports tutoring, reading, writing, and [[ai-literacy|AI literacy]], and class-level deployment changes what good practice means at ages five to eleven.
@@ -35,7 +39,7 @@ Children have limited keyboard skills, developing [[metacognition]], and a stron
 
 ## What the evidence base can support
 
-- **The literature is broad but shallow.** A review of 31 studies of AI in elementary [[language-learning|language education]] from 2013 to 2025 found the work concentrated on speaking, literacy, and vocabulary, with grammar, listening comprehension, and sign language barely studied. Most were [[qualitative-research|qualitative]] or [[mixed-methods-research|mixed-methods]], with medium samples and no grade band.
+- [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir, and Tiernan]] reviewed 31 elementary [[language-learning|language education]] studies. Speaking, literacy, and vocabulary received the most attention. Few studies addressed grammar, listening comprehension, or sign language, and most used [[qualitative-research|qualitative]] or [[mixed-methods-research|mixed methods]] without specifying a grade. A school choosing a listening activity for first graders should look for evidence about that skill and age group.
 
 - **The strongest primary language trial is modest.** A [[meta-analysis-systematic-review|scoping review]] of 119 reports on AI-mediated tools in primary English included one cluster [[rct|randomized trial]] with 217 second-grade [[multilingual-learning|English learners]]. It found an effect size of .38 on taught words and nonsignificant effects on standardized vocabulary and [[reading-education|reading comprehension]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li and Zhou, 2026]]).
 
@@ -94,6 +98,8 @@ A design that reaches several strands at once is possible. Children aged eight t
 Teaching follows constructionist logic, but with agents rather than paper. Agents appeared in 15 of 25 studies, software-focused devices in 8, and unplugged activities in 3; Teachable Machine, Jibo, Cozmo, and Alexa let children train a model without writing code. Of the 16 studies naming a framework, 8 used constructionism or constructivism and 6 used the ARCS model. The reviewers question the common sequence that teaches rule-based coding before data-driven learning, since machine learning asks a child to curate examples rather than write rules.
 
 What counts as evidence is thinner than what is taught. Surveys appeared in 19 of 25 studies, often as one-off items on readiness or intention, and only 15 of 25 reported any learning outcome. Interviews (11) and artifact [[rubrics|rubrics]] (8) were where conceptual understanding showed up. This is the base beneath the validated [[self-assessment]] scale above: a sound instrument for perceived competence, in a literature that seldom tests demonstrated competence.
+
+Reception and learning also call for different questions. In Taiwan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang, and Wu]] found that students aged 9–12 rated an elementary AI guidebook more favorably than older students rated a different edition after about 30 minutes of use. Age, edition, and teacher guidance varied together. A school can use those ratings to choose activities to pilot, then check what children can do independently.
 
 A systematic map of elementary science research arrives at the same problem from a different corpus. Across 103 Scopus-indexed publications from 2023 to early 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] found outcomes broadening into affective and regulatory territory while epistemic outcomes stayed thin. Few studies asked whether children could separate observation from inference or judge the limits of an AI-generated claim. Their assessment warning is specific to this band: upper elementary performance tasks yield partial explanations, drawings, and gestures, and a scorer that marks a developmentally productive answer as wrong removes the formative value. Contributors to both literatures concentrate in China, the United States, and Hong Kong, and the primary review adds a gender gap, with boys reporting more confidence and readiness (Dai et al., 2020, as reported in Yim and Su).
 

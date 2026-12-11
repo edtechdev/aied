@@ -1,14 +1,19 @@
 ---
 title: Conversational AI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T19:20:01-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 reviewed_by: [editor]
 connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
-connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
+connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026]
+ai_assist:
+  - model: openai/gpt-6
+    role: revision
+    date: "2026-12-10"
+    agent: codex
 ---
 
 > **Conversational AI (CAI) agents** — AI-driven speech- or text-based agents that simulate and automate conversations, from rule-based chatbots to NLP/ML and [[multimodal|multimodal]] LLM-based assistants — are among the most widely used AI interfaces in education, valued for [[teacher-role|teaching]], psychological, and metacognitive support even as technical, cognitive, and [[ethics|ethical]] concerns persist.
@@ -35,6 +40,8 @@ Conversational AI (CAI) is the umbrella term for AI-driven agents that carry on 
 Across problem- and project-based learning studies, general chatbots produced a larger pooled effect than systems customized into course platforms or virtual patients (g = 0.970 vs. 0.455), so delivery mode may matter more than bespoke design ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
 
 The opposite ordering appears when the bespoke system is [[curriculum-design|curriculum]]-tailored rather than platform-hosted. In a pre-registered Flemish [[rct|randomized trial]] with 2,440 secondary students, a general-purpose chatbot produced learning outcomes indistinguishable from traditional instruction (−0.004 SD). A chatbot built for the specific financial-literacy module raised them by 0.126 SD, and the difference ran through completion: the tailored tool lifted module completion 13.2 percentage points against a 23.8% baseline, and the generic tool did not ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Only 25.3% of the randomized sample provided complete post-test data at all, so the estimate rests on how those missing scores are treated. The two results are compatible: a pooled [[meta-analysis-systematic-review|meta-analysis]] estimates the average effect of tool type, while this trial measures the return to designing against one specific curriculum — and only the tailored offer recruited the students who would otherwise have stopped.
+
+A local source collection can change what students find credible. In [[yan-domain-grounded-heritage-chatbot-2026|Yan’s study]], 186 Taiwanese university students rated a chatbot built around a heritage site higher than ChatGPT for cultural grounding and perceived learning. Usability ratings were similar. All students tried ChatGPT first, the interfaces differed, and no knowledge test was given. A course pilot could check interpretation of a new example alongside student ratings.
 
 [[benchmark|Benchmarks]] may overstate how much scaffolding gets taken up: across 9,490 chats in nine datasets, students in real deployments bypassed the chatbot's pedagogical framing at little interpersonal cost to drive the interaction toward their own goals — an instrumental [[help-seeking|help-seeking]] move rather than disengagement ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 
