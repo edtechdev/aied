@@ -1,8 +1,8 @@
 ---
 title: Cognitive Surrender
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-09T12:30:00-05:00"
-source_updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-11T14:10:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -44,10 +44,12 @@ None of the three is the same failure as [[deskilling|deskilling]], which asks w
 | Construct | Core question | Typical harm mechanism | Where it is measured |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|cognitive offloading]] | How much mental work is delegated, and is that calibrated? | Displaced practice: the learner skips the [[desirable-difficulties|beneficial friction]] that builds a skill | RT and accuracy under tool-present versus tool-absent conditions; response-time panels |
-| [[ai-misuse-learning-harm|Over-reliance]] | Is delegation chronic and uncalibrated rather than strategic? | Skill erosion, motivation and self-efficacy loss, literacy debt | Self-report scales, log data, performance on unaided transfer tasks |
+| [[cognitive-offloading|over-reliance]] | Is delegation chronic and uncalibrated rather than strategic? | Skill erosion, motivation and self-efficacy loss, literacy debt | Self-report scales, log data, performance on unaided transfer tasks |
 | Cognitive surrender | Is the learner's own [[evaluative-judgment|evaluative judgment]] engaged before the answer is accepted? | Unchecked acceptance of wrong output, inflated confidence, loss of authorship | Trials where AI advice is correct versus faulty; override and verification behavior |
 
-The three sit on one ladder rather than replacing each other. Offloading is often productive; it turns into over-reliance when it stops being strategic; surrender is the version in which the evaluative step goes missing. The distinctions are drawn in practice as well as theory: the [[young-people-learning-generative-ai-rapid-review-2026|Sydney rapid review]] of 271 empirical papers on PreK-12 [[generative-ai|generative AI]] organizes student behavior into exactly these three categories — surrender, offloading, and [[agency|agency]] — and spreads them across cognitive, [[metacognition|metacognitive]] and affective dimensions. [[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]] cut the same boundary from the other side: instrumental assistance produces output, judgment-bearing assistance supplies the *standard by which output is judged*, and only the second kind reliably displaces the work that develops expertise. Their six criteria — contestability, recoverability, transfer, traceability, distributed responsibility and epistemic plurality — are a surrender diagnostic rather than a usage measure.
+The ladder itself is defined on [[cognitive-offloading|cognitive offloading]]: offloading is often productive, it becomes over-reliance when it stops being strategic, and surrender is the version in which the evaluative step goes missing. The rows above record what changes at each step.
+
+The distinctions are drawn in practice as well as theory: the [[young-people-learning-generative-ai-rapid-review-2026|Sydney rapid review]] of 271 empirical papers on PreK-12 [[generative-ai|generative AI]] organizes student behavior into exactly these three categories — surrender, offloading, and [[agency|agency]] — and spreads them across cognitive, [[metacognition|metacognitive]] and affective dimensions. [[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]] cut the same boundary from the other side: instrumental assistance produces output, judgment-bearing assistance supplies the *standard by which output is judged*, and only the second kind reliably displaces the work that develops expertise. Their six criteria — contestability, recoverability, transfer, traceability, distributed responsibility and epistemic plurality — are a surrender diagnostic rather than a usage measure.
 
 ## The Tri-System account
 
