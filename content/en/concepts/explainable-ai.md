@@ -1,7 +1,7 @@
 ---
 title: Explainable AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-04T12:18:03-05:00"
+updated: "2026-12-11T13:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -91,6 +91,8 @@ Kainth (2026) argues that whether a decision can be contested is settled before 
 The metrics used to certify explanation quality do not measure the fit. In a preregistered study of 166 participants comparing three saliency methods (LIME, Grad-CAM, Guided Backpropagation), satisfaction and trust ratings were flat across conditions, a task measure favored Grad-CAM, and mathematical faithfulness metrics favored Guided Backpropagation — three families of evidence pointing at three different methods ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Some metric–performance relationships ran in the direction opposite to the one the metrics are meant to certify. A faithfulness score is evidence about the model, not about whether a user can act on the explanation.
 
 A recommender can carry explanations and still fail the claim they were meant to support: on single-course Moodle logs, path-based and counterfactual explanations kept ranking quality high while catalog-level popularity bias persisted after fairness training and diversity reranking, and counterfactual stability held only moderately ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Naming the features behind a recommendation says nothing about whether the pool it drew from was fair.
+
+The test is not whether an explanation is trusted but whether it enables a correction. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] compared a highlighted region against a written rationale and found the highlight cut over-reliance by 1.63 points on a medium task and 1.632 on a hard one, with the salient error driving over-reliance to a 0% mean in the hard condition; the written path explanation, which participants preferred, moved less. Explanation quality here is checkability against the case, not fluency of rationale.
 
 ## Teaching explainability as accountability practice
 

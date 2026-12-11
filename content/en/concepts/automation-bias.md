@@ -1,7 +1,7 @@
 ---
 title: Automation Bias
 created: "2026-11-04T18:28:28-05:00"
-updated: "2026-11-29T08:55:00-05:00"
+updated: "2026-12-11T13:05:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
-connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026]
+connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
 ---
 
 > **Synthesis:** Automation bias is the human failure mode that makes an AI-assisted decision wrong even when the system is right. People accept an automated recommendation they would have questioned had they reached the same conclusion themselves, and they stop looking for the evidence that would have contradicted it. In education the decisive judgments are already automated at several points — scores, readiness flags, proctoring verdicts, ground-truth labels, hints — so the bias attaches to whoever signs off on the output. It is less a personality trait than a property of a workflow: it appears where verification is optional, where the output is fluent, and where the checker pays a price for doubting.
@@ -98,6 +98,8 @@ A large share of the literature lists automation bias in a threat model without 
 A different bias sits in the output rather than the user. In Esmeraldas, Ecuador, 90 educational and community actors described image tools altering Afro-Ecuadorian participants' skin tone, hair texture and facial features, one calling it "a form of racism, even if it is digital" — representational harm that no accuracy metric registers ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 A dental-education experiment manipulated only the source label on identical recommendations and found close deference and correction rates under AI and faculty attributions, with estimates too imprecise to establish equivalence [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]].
+
+[[automation-bias-human-ai-review-2025|Romeo and Conti (2025)]] argue the construct has been treated as one error when it is two. Commission errors accept wrong advice; omission errors fail to act when the system stays silent. Across 35 studies, expertise cut commission errors while leaving omission errors flat — in one study of 27 radiologists, false-alarm acceptance fell from 79.7% to 19.8% — and users detected AI misses less readily than false alarms, which is why an explanation can repair the first and cannot reach the second.
 
 ## Where the evidence is thin, mixed, or reversed
 
