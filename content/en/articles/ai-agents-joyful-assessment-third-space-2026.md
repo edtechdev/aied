@@ -4,10 +4,10 @@ doi: "10.22329/jtl.v20i4.11850"
 created: "2026-09-12T19:15:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article
-foundations: [academic-integrity, agency, agentic-ai]
+foundations: [agency, agentic-ai]
 pedagogy: [scaffolding]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, feedback]
+assessment: [assessment, assessment-validity, authentic-assessment, feedback, academic-integrity]
 ethics: [ethics]
 research_method: [position paper, literature review]
 audience: [instructors, assessment professionals, administrators, researchers]

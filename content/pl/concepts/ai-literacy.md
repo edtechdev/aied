@@ -4,7 +4,8 @@ created: "2026-10-15T15:05:00-04:00"
 updated: "2026-12-10T21:12:23-05:00"
 type: concept
 technology: [generative-ai, llm]
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
+foundations: [ai-education, ai-literacy, educational-development]
+assessment: [academic-integrity]
 audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 confidence: high

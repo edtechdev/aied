@@ -4,10 +4,10 @@ doi: "10.1080/13562517.2026.2707601"
 created: "2026-08-26T05:52:00-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article
-foundations: [academic-integrity, cognitive-offloading, critical-thinking]
+foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai]
-assessment: [ai-detection, assessment]
+assessment: [ai-detection, assessment, academic-integrity]
 methods: [qualitative-research]
 ethics: [ethics]
 research_method: [thematic analysis]

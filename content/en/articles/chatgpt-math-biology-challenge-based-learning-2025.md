@@ -4,11 +4,11 @@ doi: "10.3389/feduc.2025.1417642"
 created: "2026-08-19T13:00:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [active-learning]
 technology: [generative-ai]
 methods: [mixed-methods-research]
 ethics: [ethics]
+assessment: [academic-integrity]
 discipline: [biology education]
 level: [higher ed]
 sources: ['raw/papers/chatgpt-math-biology-challenge-based-learning-2025.md']

@@ -4,9 +4,9 @@ doi: "10.3390/aieduc2030029"
 created: "2026-09-16T08:12:19-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking, teacher-role, teacher-ai-competency]
+foundations: [ai-literacy, cognitive-offloading, critical-thinking, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
-assessment: [authentic-assessment, process-oriented-assessment]
+assessment: [authentic-assessment, process-oriented-assessment, academic-integrity]
 ethics: [digital-divide]
 sources: ['raw/papers/teacher-educators-ai-integration-preservice-2026.md']
 confidence: high

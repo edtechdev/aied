@@ -3,10 +3,11 @@ title: "Idées fausses sur l'IA"
 created: "2026-08-12T19:08:47-04:00"
 updated: "2026-12-08T16:37:24-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
+foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
 technology: [generative-ai]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]

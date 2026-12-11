@@ -2,9 +2,10 @@
 title: "Family-school autonomy support for children's responsible use of generative artificial intelligence: a self-determination theory synthesis and developmental research agenda"
 doi: "10.3389/fpsyg.2026.1969217"
 type: article
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [motivation, self-determination-theory]
 ethics: [equity-in-ai-education]
+assessment: [academic-integrity]
 sources: ['raw/papers/family-school-autonomy-support-genai-2026.md']
 confidence: medium
 research_method: [literature review]

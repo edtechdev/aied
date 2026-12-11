@@ -3,12 +3,12 @@ title: 教育における AI 規制
 created: "2026-10-10T22:45:44-04:00"
 updated: "2026-12-10T21:00:55-05:00"
 type: concept
-foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
 level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: concepts/regulation
 source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"

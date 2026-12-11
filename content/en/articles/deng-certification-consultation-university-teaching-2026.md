@@ -20,9 +20,9 @@ ai_assist:
     date: "2026-11-09"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [ai-education, academic-integrity, human-ai-collaboration]
+foundations: [ai-education, human-ai-collaboration]
 pedagogy: [inquiry-based-learning]
-assessment: [assessment, oral-assessment, authentic-assessment, assessment-validity]
+assessment: [assessment, oral-assessment, authentic-assessment, assessment-validity, academic-integrity]
 ---
 > **Synthesis:** Lectures and [[inquiry-based-learning|inquiry-based teaching]] both rest on the premise that what a student hands in reflects what the student learned, and [[generative-ai|generative AI]] breaks that premise for both. Deng (2026) argues that credible certification of ability now requires sampled, face-to-face probing — more human time than any current staffing model supplies — and that the posts providing that time can rebuild the junior rung of the evaluator career ladder that AI is eroding. The evidence he assembles is secondary: unrestricted GPT-4 access raised Turkish high-school practice scores by 48% while lowering later unassisted exam scores by 17%, and in a national survey of 18,664 Chinese doctoral graduates 35.3% had served as teaching assistants, more than 60% of those grading homework. The proposal is a four-level ladder on which certified students hold supervised certification and consultation posts, so learners move from being judged to judging. Deng presents this as a third paradigm of university teaching organized around judging understanding, with lectures and inquiry demoted to ways of learning.
 

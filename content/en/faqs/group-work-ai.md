@@ -5,9 +5,9 @@ updated: "2026-11-26T04:20:00-05:00"
 type: faq
 connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
-assessment: [assessment, group-work, peer-assessment]
+assessment: [assessment, group-work, peer-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review, mixed-methods-research]
 research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]

@@ -2,8 +2,8 @@
 title: "Mbinu Bora za Ufundishaji wa Uandishi katika Muktadha wa AI?"
 created: "2026-10-13T05:30:00-04:00"
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
-foundations: [academic-integrity, cognitive-offloading]
-assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment]
+foundations: [cognitive-offloading]
+assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment, academic-integrity]
 ethics: [ai-use-disclosure, multilingual-learning]
 weight: 80
 audience: [instructors, instructional designers]

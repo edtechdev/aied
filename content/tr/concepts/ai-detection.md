@@ -3,9 +3,9 @@ connected_resources: [process-feedback]
 title: YZ Tespiti
 created: "2026-10-14T21:35:00-04:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment]
+assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 audience: [learners]
 level: [higher ed]

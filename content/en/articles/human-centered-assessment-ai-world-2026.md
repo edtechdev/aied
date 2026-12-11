@@ -11,8 +11,8 @@ research_method: [position paper]
 level: [higher ed]
 audience: [assessment designers, assessment professionals, faculty developers, instructors]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment, ai-detection]
-foundations: [academic-integrity, curriculum-design]
+assessment: [assessment, authentic-assessment, ai-detection, academic-integrity]
+foundations: [curriculum-design]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

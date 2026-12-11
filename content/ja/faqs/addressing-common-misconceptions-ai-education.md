@@ -8,10 +8,10 @@ connected_faqs: [top-10-findings-ai-education-instructors, reduce-ai-cheating, s
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, reducing-ai-misuse, teacher-role, teacher-ai-competency, misconceptions]
+foundations: [ai-literacy, cognitive-offloading, reducing-ai-misuse, teacher-role, teacher-ai-competency, misconceptions]
 pedagogy: [refutation-text]
 technology: [prompt-engineering]
-assessment: [ai-detection, assessment-validity, feedback-literacy]
+assessment: [ai-detection, assessment-validity, feedback-literacy, academic-integrity]
 ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 institutions: [governance]

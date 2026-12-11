@@ -8,10 +8,10 @@ published: "2026-12-07"
 venue: "Frontiers in Education"
 source_url: "https://doi.org/10.3389/feduc.2026.2025713"
 doi: "10.3389/feduc.2026.2025713"
-foundations: [ai-education, interpreting-and-applying-aied-research, limitations-in-aied-research, human-ai-collaboration, academic-integrity]
+foundations: [ai-education, interpreting-and-applying-aied-research, limitations-in-aied-research, human-ai-collaboration]
 pedagogy: [metacognition]
 technology: [generative-ai, llm]
-assessment: [assessment, automated-assessment, assessment-validity, formative-assessment, feedback, educational-measurement, self-assessment]
+assessment: [assessment, automated-assessment, assessment-validity, formative-assessment, feedback, educational-measurement, self-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 discipline: [math education]
 level: [k 12, higher ed, secondary]

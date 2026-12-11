@@ -3,9 +3,10 @@ title: "AI-Assisted Research Competency in Secondary Education: A Framework for 
 created: "2026-09-04T09:07:00-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article
-foundations: [academic-integrity, agency, ai-literacy, critical-thinking]
+foundations: [agency, ai-literacy, critical-thinking]
 pedagogy: [metacognition]
 technology: [generative-ai]
+assessment: [academic-integrity]
 sources: ['raw/papers/aarc-ai-research-competency.md']
 confidence: high
 research_method: [theoretical analysis]

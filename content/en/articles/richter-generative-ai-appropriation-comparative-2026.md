@@ -6,10 +6,10 @@ published: "2026-11-05"
 doi: "10.1080/17439884.2026.2755455"
 type: article
 evidence_context: educational
-foundations: [ai-education, ai-literacy, critical-thinking, agency, academic-integrity]
+foundations: [ai-education, ai-literacy, critical-thinking, agency]
 pedagogy: [student-experience, situated-learning, sociocultural-learning, metacognition, self-regulated-learning, motivation]
 technology: [generative-ai, llm, conversational-ai]
-assessment: [evaluative-judgment]
+assessment: [evaluative-judgment, academic-integrity]
 methods: [qualitative-research]
 ethics: [trust]
 research_method: [interviews, thematic analysis]

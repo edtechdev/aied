@@ -2,10 +2,9 @@
 title: "اضطراب اور تناؤ"
 created: "2026-08-25T09:40:00-04:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
 technology: [affective-computing]
-assessment: [remote-proctoring]
+assessment: [remote-proctoring, academic-integrity]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]

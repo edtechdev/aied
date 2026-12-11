@@ -8,9 +8,9 @@ translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba 
 type: faq
 connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
-assessment: [assessment, group-work, peer-assessment]
+assessment: [assessment, group-work, peer-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review, mixed-methods-research]
 research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]

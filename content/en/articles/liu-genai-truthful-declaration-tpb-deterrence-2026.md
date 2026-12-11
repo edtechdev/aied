@@ -24,9 +24,9 @@ ai_assist:
     date: "2026-11-14"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [academic-integrity, framing-ai-use-for-students]
+foundations: [framing-ai-use-for-students]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, summative-assessment]
+assessment: [assessment, assessment-validity, summative-assessment, academic-integrity]
 methods: [quantitative-research]
 institutions: [educational-policy-ai]
 ethics: [ai-use-disclosure, ai-misuse-learning-harm]

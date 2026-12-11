@@ -17,13 +17,13 @@ export const FACET_VOCAB = {
 
   // Foundations of AI in education (31 concepts) — registry section: Foundations of AI in education
   foundations: [
-    'academic-integrity',
     'agency',
     'agentic-ai',
     'ai-education',
     'ai-literacy',
     'ai-literacy-development',
     'cognitive-offloading',
+    'cognitive-offloading-research',
     'cognitive-surrender',
     'computational-thinking',
     'critical-ai-literacy',
@@ -163,8 +163,9 @@ export const FACET_VOCAB = {
     'virtual-labs',
     'visualization',
   ],
-  // Assessment and measurement (26 concepts) — registry section: Assessment and measurement
+  // Assessment and measurement (27 concepts) — registry section: Assessment and measurement
   assessment: [
+    'academic-integrity',
     'ai-detection',
     'ai-feedback-quality',
     'assessment',

@@ -19,9 +19,9 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [academic-integrity, human-ai-collaboration, agentic-ai]
+foundations: [human-ai-collaboration, agentic-ai]
 technology: [llm, human-in-the-loop-ai]
-assessment: [assessment, automated-assessment, authentic-assessment, oral-assessment, evaluative-judgment]
+assessment: [assessment, automated-assessment, authentic-assessment, oral-assessment, evaluative-judgment, academic-integrity]
 pedagogy: [metacognition, help-seeking]
 ---
 

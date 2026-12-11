@@ -3,10 +3,10 @@ title: "Lạm dụng AI và tổn hại cho việc học"
 created: "2026-11-30T10:28:08-05:00"
 updated: "2026-12-10T23:40:22-05:00"
 type: concept
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: "concepts/ai-misuse-learning-harm"
 source_updated: "2026-12-04T10:35:49-05:00"

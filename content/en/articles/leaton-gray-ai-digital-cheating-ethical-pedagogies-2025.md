@@ -4,10 +4,10 @@ doi: "10.1007/s10805-025-09642-y"
 created: "2026-09-18T05:12:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse, framing-ai-use-for-students]
+foundations: [reducing-ai-misuse, framing-ai-use-for-students]
 pedagogy: [critical-pedagogy, motivation, self-efficacy, self-determination-theory]
 technology: [generative-ai, llm]
-assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [ethics, trust, ai-misuse-learning-harm]
 research_method: [theoretical analysis]

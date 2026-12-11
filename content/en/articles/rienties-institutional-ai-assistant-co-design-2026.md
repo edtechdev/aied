@@ -11,11 +11,11 @@ research_method: [design and evaluation study]
 audience: [researchers, instructors, administrators]
 level: [higher ed]
 technology: [generative-ai]
-foundations: [academic-integrity]
 methods: [design-based-research, mixed-methods-research, qualitative-research]
 institutions: [governance]
 ethics: [privacy]
 pedagogy: [online-teaching-and-learning, student-support-and-success]
+assessment: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

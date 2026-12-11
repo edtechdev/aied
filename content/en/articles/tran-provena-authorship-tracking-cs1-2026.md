@@ -14,11 +14,10 @@ level: [undergraduate]
 audience: [instructors, administrators]
 pedagogy: []
 technology: []
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [qualitative-research]
 institutions: []
 ethics: [trust, privacy]
-foundations: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

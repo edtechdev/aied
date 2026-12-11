@@ -4,10 +4,11 @@ doi: "10.1186/s41239-026-00605-w"
 created: "2026-08-23T14:00:00-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, learning-design]
+foundations: [ai-literacy, learning-design]
 pedagogy: [student-ai-interaction]
 technology: [conversational-ai, generative-ai, pedagogical-agent]
 methods: [mixed-methods-research]
+assessment: [academic-integrity]
 audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/colbran-student-perspectives-genai-chatbots-2026.md']

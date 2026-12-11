@@ -3,7 +3,7 @@ title: "A Student-Centered Framework for Responsible Use of Generative AI in Hig
 created: "2026-08-31T09:06:11-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity, agency, ai-literacy]
+foundations: [agency, ai-literacy]
 pedagogy: [self-regulated-learning]
 technology: [generative-ai]
 ethics: [ethics, trust-calibration]
@@ -14,6 +14,7 @@ audience: [learners, instructors, instructional designers]
 level: [higher ed]
 page_kind: [framework]
 institutions: [governance]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Alsammani (2026) proposes a student-facing framework for responsible [[generative-ai|generative AI]] use in [[higher-ed|higher education]]: ten actionable guidelines organized around three pillars — Learning and Growth, [[ethics|ethics]] and Integrity, and Awareness and Safety. Drawing on a structured interpretive synthesis of 2023–2026 [[research-methods-aied|research]] and major policy frameworks, the paper argues the three pillars are jointly necessary because each addresses a distinct, empirically documented failure mode, and that portable student-facing guidelines can support responsible use by externalizing [[metacognition|metacognitive]] prompts that unguided AI use tends to weaken. The framework is distinctive in being student-facing, course-agnostic, and actionable at the point of decision, and it specifies five empirically testable propositions.

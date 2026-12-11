@@ -7,9 +7,9 @@ authors: ["Meng, Y.", "Zhan, J.", "Chen, R.", "Zhang, Y.", "Yang, P.", "Lu, H.",
 published: "2026"
 venue: "arXiv preprint (PACMHCI)"
 source_url: "https://arxiv.org/abs/2612.09002"
-foundations: [ai-education, academic-integrity, critical-thinking]
+foundations: [ai-education, critical-thinking]
 technology: [generative-ai, llm]
-assessment: [assessment, assessment-validity, evaluative-judgment]
+assessment: [assessment, assessment-validity, evaluative-judgment, academic-integrity]
 methods: [qualitative-research, longitudinal-research]
 institutions: [governance]
 ethics: [ai-use-disclosure]

@@ -8,11 +8,12 @@ authors: ["Michael Grothe-Hammer", "Svenja Hammer", "Lisa Berkel-Otto"]
 venue: "Computers and Education Open"
 doi: "10.1016/j.caeo.2026.100433"
 evidence_context: educational
-foundations: [academic-integrity, learner-identity]
+foundations: [learner-identity]
 pedagogy: [student-ai-interaction, self-regulated-learning]
 technology: [conversational-ai, generative-ai]
 methods: [qualitative-research]
 ethics: [ai-misuse-learning-harm]
+assessment: [academic-integrity]
 research_method: [interviews]
 level: [higher ed]
 audience: [instructors, instructional designers, administrators]

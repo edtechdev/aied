@@ -1,8 +1,8 @@
 ---
 title: "计划行为理论"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high

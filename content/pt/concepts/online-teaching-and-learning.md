@@ -3,9 +3,10 @@ title: Ensino e aprendizagem online
 created: "2026-08-20T04:20:00-04:00"
 updated: "2026-12-10T21:08:53-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
+foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
 technology: [generative-ai]
+assessment: [academic-integrity]
 level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]

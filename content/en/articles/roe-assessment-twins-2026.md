@@ -4,9 +4,9 @@ doi: "10.37074/jalt.2026.9.2.3"
 created: "2026-08-22T17:35:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, authentic-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 audience: [instructors, administrators]
 research_method: [theoretical analysis]
 level: [higher ed]

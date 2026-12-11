@@ -3,9 +3,8 @@ title: Educazione all'inglese (EAP / EFL / ESL)
 created: "2026-10-14T21:55:00-04:00"
 updated: "2026-11-08T13:51:25-05:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [ai-feedback-quality, automated-assessment]
+assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]

@@ -8,10 +8,10 @@ published: "2026"
 venue: "International Journal of Pedagogy Across Humanities 1(1)"
 source_url: https://doi.org/10.5281/zenodo.23762967
 doi: "10.5281/zenodo.23762967"
-foundations: [academic-integrity, ai-literacy, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai]
-assessment: [assessment-validity]
+assessment: [assessment-validity, academic-integrity]
 discipline: [humanities education]
 level: [higher ed]
 audience: [instructors, curriculum designers]

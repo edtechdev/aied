@@ -3,12 +3,12 @@ title: Eğitimde YZ Regülasyonu
 created: "2026-10-14T21:18:00-04:00"
 updated: "2026-11-29T14:05:13-05:00"
 type: concept
-foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
 level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: concepts/regulation
 source_updated: "2026-11-29T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."

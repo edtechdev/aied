@@ -12,10 +12,10 @@ level: [higher ed, undergraduate]
 audience: [instructors, assessment designers, administrators]
 pedagogy: [collaborative-learning, scaffolding]
 technology: [generative-ai, llm, conversational-ai]
-assessment: [process-oriented-assessment, authentic-assessment, peer-assessment, group-work, assessment-validity]
+assessment: [process-oriented-assessment, authentic-assessment, peer-assessment, group-work, assessment-validity, academic-integrity]
 methods: [qualitative-research]
 ethics: [ai-use-disclosure, guardrails]
-foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
+foundations: [framing-ai-use-for-students, reducing-ai-misuse]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

@@ -3,9 +3,8 @@ title: Dichiarazioni sull'uso e la divulgazione dell'IA
 created: "2026-10-14T21:59:00-04:00"
 updated: "2026-12-10T19:39:11-05:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure, ethics, trust]
 connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-under-13, course-ai-policy]
 level: [higher ed]

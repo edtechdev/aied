@@ -3,10 +3,9 @@ title: Authentisches Assessment
 created: "2026-08-13T19:55:03-04:00"
 updated: "2026-12-09T20:35:00-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment, academic-integrity]
 level: [higher ed]
 confidence: high
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]

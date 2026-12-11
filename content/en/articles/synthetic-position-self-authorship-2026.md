@@ -11,10 +11,11 @@ page_kind: [framework]
 research_method: [position paper]
 level: [higher ed]
 audience: [instructors, faculty developers, researchers]
-foundations: [agency, academic-integrity, cognitive-offloading, learner-identity, human-ai-collaboration, theory-development-aied]
+foundations: [agency, cognitive-offloading, learner-identity, human-ai-collaboration, theory-development-aied]
 pedagogy: [constructivist, metacognition, self-directed-learning, motivation, well-being]
 technology: [generative-ai, llm, conversational-ai]
 ethics: [ai-sycophancy]
+assessment: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

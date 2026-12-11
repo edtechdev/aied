@@ -12,8 +12,8 @@ audience: [researchers, instructors]
 level: [higher ed]
 technology: [generative-ai]
 ethics: [ai-use-disclosure]
-assessment: [assessment-validity]
-foundations: [ai-education, academic-integrity]
+assessment: [assessment-validity, academic-integrity]
+foundations: [ai-education]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

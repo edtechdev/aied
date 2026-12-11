@@ -3,12 +3,13 @@ title: "Challenges, opportunities, and observations from a professional developm
 created: "2026-11-19T09:27:58-05:00"
 updated: "2026-11-19T09:30:00-05:00"
 type: article
-foundations: [ai-literacy, teacher-ai-competency, academic-integrity, limitations-in-aied-research]
+foundations: [ai-literacy, teacher-ai-competency, limitations-in-aied-research]
 pedagogy: [professional-training, reflection]
 technology: [generative-ai, prompt-engineering]
 methods: [qualitative-research]
 ethics: [digital-divide, equity-in-ai-education, global-south]
 institutions: [educational-policy-ai, institutional-ai-infrastructure]
+assessment: [academic-integrity]
 research_method: [case study, interviews, thematic analysis]
 discipline: [teacher education, english education]
 level: [higher ed]

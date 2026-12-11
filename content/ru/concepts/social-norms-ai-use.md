@@ -3,10 +3,10 @@ title: Социальные нормы использования ИИ
 created: "2026-10-13T20:22:00-04:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
-foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
+foundations: [framing-ai-use-for-students, learner-identity]
 pedagogy: [collaborative-learning, motivation, help-seeking]
 technology: [generative-ai]
-assessment: [peer-assessment, group-work, ai-detection, remote-proctoring, assessment]
+assessment: [peer-assessment, group-work, ai-detection, remote-proctoring, assessment, academic-integrity]
 ethics: [ai-use-disclosure, trust, equity-in-ai-education, privacy, ai-misuse-learning-harm]
 audience: [instructors, administrators]
 level: [higher ed]

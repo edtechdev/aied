@@ -4,10 +4,10 @@ doi: "10.1007/s10805-026-09757-w"
 created: "2026-09-18T05:09:07-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [ai-literacy, academic-integrity, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai]
-assessment: [self-report-measures, educational-measurement, assessment-validity]
+assessment: [self-report-measures, educational-measurement, assessment-validity, academic-integrity]
 methods: [quantitative-research]
 institutions: [educational-policy-ai]
 ethics: [ethics, ai-misuse-learning-harm, ai-use-disclosure]

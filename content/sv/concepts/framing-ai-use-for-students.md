@@ -3,9 +3,10 @@ title: "Hur AI-användning ramas in för elever"
 created: "2026-10-27T17:23:12-04:00"
 connected_faqs: [course-ai-policy]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high

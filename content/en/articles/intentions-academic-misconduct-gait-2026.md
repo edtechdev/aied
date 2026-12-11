@@ -4,11 +4,10 @@ doi: "10.1080/13562517.2026.2663440"
 created: "2026-10-10T14:10:00-04:00"
 updated: "2026-10-10T14:10:00-04:00"
 type: article
-foundations: [academic-integrity]
 ethics: [ethics]
 pedagogy: [motivation]
 technology: [generative-ai]
-assessment: [ai-detection]
+assessment: [ai-detection, academic-integrity]
 audience: [instructors, administrators]
 level: [higher ed]
 sources: ['raw/papers/intentions-academic-misconduct-gait-2026.md']

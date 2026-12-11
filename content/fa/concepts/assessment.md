@@ -14,9 +14,8 @@ ai_assist:
     agent: hermes-agent
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai, learning-analytics]
-assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, formative-assessment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, formative-assessment, process-oriented-assessment, academic-integrity]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: high

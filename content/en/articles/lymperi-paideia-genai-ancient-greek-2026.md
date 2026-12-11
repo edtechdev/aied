@@ -19,10 +19,10 @@ ai_assist:
     date: "2026-11-09"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [ai-literacy, human-ai-collaboration, critical-thinking, academic-integrity]
+foundations: [ai-literacy, human-ai-collaboration, critical-thinking]
 pedagogy: [socratic-method, storytelling-in-education, reflection]
 technology: [generative-ai]
-assessment: []
+assessment: [academic-integrity]
 methods: []
 institutions: []
 ethics: []

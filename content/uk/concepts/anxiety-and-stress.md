@@ -3,10 +3,9 @@ title: Тривожність і стрес
 created: "2026-10-13T20:15:00-04:00"
 updated: "2026-12-10T23:37:04-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
 technology: [affective-computing]
-assessment: [remote-proctoring]
+assessment: [remote-proctoring, academic-integrity]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]

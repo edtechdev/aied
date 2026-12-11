@@ -4,10 +4,10 @@ created: "2026-09-22T19:50:48-04:00"
 updated: "2026-11-29T04:35:00-05:00"
 weight: 60
 type: faq
-foundations: [academic-integrity, agency]
+foundations: [agency]
 connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 pedagogy: [collaborative-learning]
-assessment: [assessment, group-work, peer-assessment]
+assessment: [assessment, group-work, peer-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review, mixed-methods-research]
 research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]

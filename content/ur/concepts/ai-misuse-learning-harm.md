@@ -3,10 +3,10 @@ title: "AI کا غلط استعمال اور سیکھنے کو نقصان"
 created: "2026-08-12T19:08:47-04:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 updated: "2026-12-11T00:09:00-05:00"
 translation_of: "concepts/ai-misuse-learning-harm"

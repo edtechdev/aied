@@ -4,9 +4,10 @@ doi: "10.1007/s43681-025-00916-0"
 created: "2026-08-22T04:44:37-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, human-ai-collaboration]
+foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, pedagogical-agent]
 ethics: [ethics]
+assessment: [academic-integrity]
 audience: [researchers, instructors]
 research_method: [literature review]
 sources: ['raw/papers/conversational-ai-agents-umbrella-review-2026.md']

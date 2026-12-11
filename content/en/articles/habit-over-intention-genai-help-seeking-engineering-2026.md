@@ -14,10 +14,11 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [help-seeking, self-efficacy]
 technology: [generative-ai, technology-acceptance-model]
 ethics: [ethics]
+assessment: [academic-integrity]
 audience: [instructors, administrators, researchers]
 research_method: [survey, structural equation modeling]
 discipline: [engineering education]

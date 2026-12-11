@@ -6,10 +6,11 @@ translation_of: "concepts/misconceptions"
 source_updated: "2026-12-02T12:30:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
+foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
 technology: [generative-ai]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]

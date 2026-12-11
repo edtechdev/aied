@@ -4,9 +4,8 @@ translation_of: concepts/english-education
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [ai-feedback-quality, automated-assessment]
+assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]

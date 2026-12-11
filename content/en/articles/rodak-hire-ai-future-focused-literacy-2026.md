@@ -9,10 +9,10 @@ published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41898
 doi: "10.14434/jotlt.v12i1.41898"
-foundations: [ai-literacy, human-ai-collaboration, academic-integrity, agency]
+foundations: [ai-literacy, human-ai-collaboration, agency]
 pedagogy: [scaffolding, active-learning, reflection, student-ai-interaction, metaphors-and-analogies]
 technology: [generative-ai, conversational-ai, prompt-engineering]
-assessment: [formative-assessment, self-assessment]
+assessment: [formative-assessment, self-assessment, academic-integrity]
 ethics: [ai-use-disclosure]
 discipline: [writing education, business education]
 level: [higher ed, undergraduate]

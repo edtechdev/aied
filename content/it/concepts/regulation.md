@@ -3,12 +3,12 @@ title: La regolamentazione dell'IA nell'istruzione
 created: "2026-10-14T21:55:00-04:00"
 updated: "2026-12-10T21:32:00-05:00"
 type: concept
-foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
 level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: "concepts/regulation"
 source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"

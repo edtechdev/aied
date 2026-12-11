@@ -4,10 +4,11 @@ doi: "10.53761/6jvtax83"
 created: "2026-08-20T08:10:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article
-foundations: [academic-integrity, curriculum-design, teacher-role]
+foundations: [curriculum-design, teacher-role]
 pedagogy: [student-engagement]
 technology: [generative-ai]
 methods: [mixed-methods-research]
+assessment: [academic-integrity]
 research_method: [case study]
 discipline: [business education]
 audience: [instructors]

@@ -5,11 +5,12 @@ updated: "2026-11-28T18:00:00-05:00"
 type: article
 published: "2026"
 discipline: [library and information science]
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 technology: [generative-ai, llm]
 methods: [meta-analysis-systematic-review]
 institutions: [governance, regulation, institutional-ai-infrastructure]
 ethics: [privacy, automation-bias, explainable-ai, trust]
+assessment: [academic-integrity]
 audience: [librarians, administrators, institutions]
 level: [higher ed]
 page_kind: [synthesis]

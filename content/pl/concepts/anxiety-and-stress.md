@@ -1,7 +1,6 @@
 ---
 title: Lęk i stres (Anxiety and Stress)
 type: concept
-foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -9,7 +8,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 technology: [affective-computing]
-assessment: [remote-proctoring]
+assessment: [remote-proctoring, academic-integrity]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]

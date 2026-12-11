@@ -3,10 +3,11 @@ title: "The 5P Reflection Model for Education in the Generative Artificial Intel
 created: "2026-09-07T09:09:07-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
 methods: [design-based-research]
+assessment: [academic-integrity]
 sources: ['raw/papers/2609.03413.md']
 confidence: high
 research_method: [theoretical analysis]

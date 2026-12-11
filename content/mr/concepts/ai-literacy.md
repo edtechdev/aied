@@ -6,8 +6,9 @@ translation_of: "concepts/ai-literacy"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: concept
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
+foundations: [ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
+assessment: [academic-integrity]
 audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-competencies, addressing-common-misconceptions-ai-education, ai-guidance-children-under-13, verify-ai-output]

@@ -3,7 +3,7 @@ title: "Định khung việc sử dụng AI cho học sinh"
 created: "2026-11-30T10:58:25-05:00"
 updated: "2026-12-10T23:51:42-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 connected_faqs: [course-ai-policy]
 connected_podcasts: [say-why-framing-ai-use]
@@ -12,6 +12,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: "concepts/framing-ai-use-for-students"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."

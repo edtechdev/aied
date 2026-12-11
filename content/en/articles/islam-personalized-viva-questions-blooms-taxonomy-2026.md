@@ -19,8 +19,8 @@ audience: [instructors, assessment designers, researchers, educational technolog
 discipline: [engineering education]
 technology: [generative-ai, llm, human-in-the-loop-ai, conversational-ai]
 pedagogy: [bloom-taxonomy, scaffolding]
-assessment: [oral-assessment, automated-question-generation, authentic-assessment, assessment-validity]
-foundations: [academic-integrity, human-ai-collaboration]
+assessment: [oral-assessment, automated-question-generation, authentic-assessment, assessment-validity, academic-integrity]
+foundations: [human-ai-collaboration]
 ethics: [privacy, ai-use-disclosure]
 contributors: [editor]
 ai_assist:

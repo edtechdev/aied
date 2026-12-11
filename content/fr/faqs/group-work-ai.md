@@ -4,9 +4,9 @@ created: "2026-09-22T19:10:56-04:00"
 updated: "2026-11-29T04:50:00-05:00"
 weight: 60
 type: faq
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
-assessment: [assessment, group-work, peer-assessment]
+assessment: [assessment, group-work, peer-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review, mixed-methods-research]
 research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]

@@ -11,8 +11,8 @@ evidence_context: educational
 confidence: high
 pedagogy: [student-ai-interaction, scaffolding, student-engagement]
 technology: [generative-ai, pedagogical-agent, intelligent-tutoring, simulation]
-assessment: [learning-gains, assessment-validity, formative-assessment]
-foundations: [teacher-role, academic-integrity]
+assessment: [learning-gains, assessment-validity, formative-assessment, academic-integrity]
+foundations: [teacher-role]
 methods: [rct, quantitative-research]
 institutions: [change-management]
 research_method: [experiment]

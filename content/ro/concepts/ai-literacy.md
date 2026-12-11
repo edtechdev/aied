@@ -6,8 +6,9 @@ translation_of: "concepts/ai-literacy"
 source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
+foundations: [ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
+assessment: [academic-integrity]
 audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 contributors: [editor]

@@ -3,9 +3,8 @@ title: Why AI Detection Fails for Academic Integrity
 created: "2026-09-08T01:59:05-04:00"
 updated: "2026-09-19T07:12:05-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment]
+assessment: [ai-detection, assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 sources: ['raw/papers/2608.11256.md']
 research_method: [experiment]

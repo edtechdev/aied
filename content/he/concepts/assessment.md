@@ -5,9 +5,8 @@ created: "2026-10-12T21:26:00-04:00"
 updated: "2026-12-10T18:28:27-05:00"
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai, learning-analytics]
-assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, formative-assessment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, formative-assessment, process-oriented-assessment, academic-integrity]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: high

@@ -3,9 +3,8 @@ title: "Securing the Sandbox: A Rootless Containerized Framework for Process-Ori
 created: "2026-06-09T04:33:04-04:00"
 updated: "2026-09-18T19:55:59-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [scaffolding]
-assessment: [formative-assessment]
+assessment: [formative-assessment, academic-integrity]
 research_method: [system development]
 discipline: [stem education]
 level: [higher ed]

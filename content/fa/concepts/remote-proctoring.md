@@ -6,9 +6,8 @@ translation_of: "concepts/remote-proctoring"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
-foundations: [academic-integrity]
 pedagogy: [online-teaching-and-learning]
-assessment: [process-oriented-assessment, remote-proctoring, summative-assessment]
+assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
 ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high

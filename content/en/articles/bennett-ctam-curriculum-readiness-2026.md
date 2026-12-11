@@ -12,10 +12,10 @@ source_url: "https://doi.org/10.63808/acde.v2i4.391"
 doi: "10.63808/acde.v2i4.391"
 source_depth: full text
 confidence: high
-foundations: [ai-literacy, curriculum-design, academic-integrity]
+foundations: [ai-literacy, curriculum-design]
 pedagogy: [scaffolding]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

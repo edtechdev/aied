@@ -1,8 +1,7 @@
 ---
 title: Ocenianie sumujące (Summative Assessment)
 type: concept
-foundations: [academic-integrity]
-assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
+assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement, academic-integrity]
 level: [higher ed, k 12]
 page_kind: [evaluation]
 confidence: high

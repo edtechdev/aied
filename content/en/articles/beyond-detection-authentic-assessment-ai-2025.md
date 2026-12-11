@@ -4,10 +4,10 @@ doi: "10.3390/educsci15111537"
 created: "2026-08-03T04:33:04-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
-assessment: [ai-detection, assessment, assessment-validity, authentic-assessment]
+assessment: [ai-detection, assessment, assessment-validity, authentic-assessment, academic-integrity]
 audience: [instructors, administrators]
 research_method: [theoretical analysis, position paper]
 page_kind: [commentary]

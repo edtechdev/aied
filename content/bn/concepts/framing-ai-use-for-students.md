@@ -3,12 +3,13 @@ title: শিক্ষার্থীদের জন্য AI ব্যবহ�
 created: "2026-10-27T16:19:59-04:00"
 connected_faqs: [course-ai-policy]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
 source_updated: "2026-12-04T10:35:49-05:00"
 updated: "2026-12-10T19:57:08-05:00"

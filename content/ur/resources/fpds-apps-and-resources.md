@@ -10,10 +10,11 @@ resource_type: [collection of tools]
 access: [free]
 license: "MIT"
 last_verified: "2026-10-24"
-foundations: [academic-integrity, learning-design, educational-development, ai-literacy]
+foundations: [learning-design, educational-development, ai-literacy]
 pedagogy: [online-teaching-and-learning]
 technology: [generative-ai, open-source]
 ethics: [accessibility, universal-design-for-learning]
+assessment: [academic-integrity]
 audience: [instructors, faculty developers, instructional designers]
 level: [higher ed]
 confidence: high

@@ -4,9 +4,8 @@ doi: "10.1016/j.caeai.2026.100668"
 created: "2026-08-23T08:07:04-04:00"
 updated: "2026-10-04T10:40:37-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, llm]
-assessment: [assessment, item-response-theory]
+assessment: [assessment, item-response-theory, academic-integrity]
 methods: [benchmark]
 sources: ['raw/papers/irt-human-genai-mcq-responses.md']
 confidence: high

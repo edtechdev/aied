@@ -8,8 +8,9 @@ source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 type: concept
-foundations: [academic-integrity, ai-education, educational-development]
+foundations: [ai-education, educational-development]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]

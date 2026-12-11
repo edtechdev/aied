@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 type: concept
-foundations: [human-ai-collaboration, teacher-role, academic-integrity]
+foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
 technology: [generative-ai, llm, pedagogical-agent, simulation, simulating-students, virtual-and-augmented-reality, conversational-ai]
-assessment: [automated-assessment, assessment-validity, feedback]
+assessment: [automated-assessment, assessment-validity, feedback, academic-integrity]
 ethics: [trust, ai-use-disclosure, bias-mitigation, inclusive-learning]
 discipline: [medical education, teacher education]
 level: [higher ed]

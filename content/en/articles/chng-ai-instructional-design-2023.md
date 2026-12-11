@@ -8,10 +8,10 @@ authors: ["Ch'ng, L. K."]
 published: "2023"
 venue: "Asian Journal of Distance Education"
 source_url: https://eric.ed.gov/?id=EJ1410083
-foundations: [ai-literacy, human-ai-collaboration, learning-design, academic-integrity]
+foundations: [ai-literacy, human-ai-collaboration, learning-design]
 pedagogy: [constructivist, professional-training, self-directed-learning]
 technology: [generative-ai, prompt-engineering]
-assessment: [authentic-assessment, automated-assessment, automated-question-generation]
+assessment: [authentic-assessment, automated-assessment, automated-question-generation, academic-integrity]
 ethics: [equity-in-ai-education, legal-issues-and-risks]
 research_method: [position paper]
 discipline: [humanities education]

@@ -3,7 +3,7 @@ title: "การกำหนดกรอบการใช้เอไอสำ
 created: "2026-11-30T15:47:40-05:00"
 updated: "2026-12-10T23:48:00-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 connected_faqs: [course-ai-policy]
 connected_podcasts: [say-why-framing-ai-use]
@@ -12,6 +12,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: "concepts/framing-ai-use-for-students"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"

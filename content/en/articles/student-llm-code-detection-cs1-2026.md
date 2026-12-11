@@ -12,10 +12,9 @@ level: [higher ed]
 audience: [instructors, researchers]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment-validity, automated-assessment]
+assessment: [ai-detection, assessment-validity, automated-assessment, academic-integrity]
 methods: [quantitative-research]
 ethics: [ai-use-disclosure]
-foundations: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

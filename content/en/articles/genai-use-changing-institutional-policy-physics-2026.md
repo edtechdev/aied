@@ -4,8 +4,8 @@ doi: "10.1186/s40594-026-00651-w"
 created: "2026-10-06T18:05:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article
-foundations: [academic-integrity, curriculum-design]
-assessment: [authentic-assessment, evaluative-judgment, feedback-literacy]
+foundations: [curriculum-design]
+assessment: [authentic-assessment, evaluative-judgment, feedback-literacy, academic-integrity]
 ethics: [ai-use-disclosure]
 institutions: [educational-policy-ai]
 methods: [mixed-methods-research]

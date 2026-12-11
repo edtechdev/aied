@@ -2,7 +2,7 @@
 title: "انفارمیشن ٹیکنالوجی کی تعلیم"
 created: "2026-09-17T14:06:00-04:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
 pedagogy: [professional-training]
 discipline: [information technology, cs education]
@@ -10,6 +10,7 @@ audience: [administrators, curriculum designers, instructional designers, instru
 level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
+assessment: [academic-integrity]
 updated: "2026-12-10T22:57:02-05:00"
 translation_of: "concepts/information-technology"
 source_updated: "2026-12-04T10:35:49-05:00"

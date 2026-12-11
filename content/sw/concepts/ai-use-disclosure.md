@@ -3,9 +3,8 @@ title: "Taarifa za Matumizi ya AI na za Kudhihirisha"
 created: "2026-10-13T08:06:00-04:00"
 updated: "2026-12-10T22:30:00-05:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure, ethics, trust]
 connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-under-13, course-ai-policy]
 level: [higher ed]

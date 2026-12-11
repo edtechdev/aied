@@ -8,10 +8,10 @@ authors: ["Diwakar Koirala", "Sinjin Ghimire", "Bivek Mishra", "Ramesh Sapkota",
 venue: "Computers in Human Behavior: Artificial Humans (article in press)"
 doi: "10.1016/j.chbah.2026.100431"
 evidence_context: educational
-foundations: [academic-integrity, human-ai-collaboration, ai-literacy]
+foundations: [human-ai-collaboration, ai-literacy]
 pedagogy: [creativity, active-learning, professional-training]
 technology: [generative-ai, llm, conversational-ai, pedagogical-agent]
-assessment: [evaluative-judgment]
+assessment: [evaluative-judgment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 ethics: [bias-mitigation, hallucination-risk]
 discipline: [medical education, learning sciences]

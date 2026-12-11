@@ -4,11 +4,12 @@ doi: "10.1016/j.caeai.2026.100622"
 created: "2026-08-18T14:55:00-04:00"
 updated: "2026-09-19T07:42:07-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
 methods: [mixed-methods-research]
 ethics: [ethics]
+assessment: [academic-integrity]
 audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/10.1016_j.caeai.2026.100622.md']

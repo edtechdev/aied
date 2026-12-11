@@ -10,10 +10,10 @@ author_url: https://www.taylorfrancis.com/books/oa-edit/10.4324/9781003780700/de
 resource_type: [ebook or guide]
 access: [free]
 last_verified: "2026-11-24"
-foundations: [academic-integrity, human-ai-collaboration, ai-literacy]
+foundations: [human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition, professional-training]
 technology: [generative-ai, learning-analytics]
-assessment: [assessment-validity, authentic-assessment, rubrics]
+assessment: [assessment-validity, authentic-assessment, rubrics, academic-integrity]
 level: [higher ed]
 audience: [instructors, curriculum designers, faculty developers, assessment professionals, administrators]
 contributors: [editor]

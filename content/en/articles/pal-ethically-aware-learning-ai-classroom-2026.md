@@ -9,10 +9,10 @@ published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41697
 doi: "10.14434/jotlt.v12i1.41697"
-foundations: [ai-literacy, academic-integrity, critical-thinking, human-ai-collaboration]
+foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 pedagogy: [experiential-learning, case-based-learning, reflection, student-ai-interaction]
 technology: [generative-ai, llm]
-assessment: [self-report-measures, authentic-assessment]
+assessment: [self-report-measures, authentic-assessment, academic-integrity]
 ethics: [ethics, ai-use-disclosure, bias-mitigation]
 methods: [mixed-methods-research, qualitative-research]
 research_method: [case study]

@@ -3,13 +3,12 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 260
+**Total concepts:** 261
 
 ## Foundations of AI in education
 
 ### Essentials
 
-- **`academic-integrity`** — Academic Integrity — phrases: academic dishonesty; academic integrity; authorship; contract cheating; plagiarism; scientific integrity
 - **`agentic-ai`** — Agentic AI — phrases: agent; agent-based AI; agentic; agentic ai; agents; ai agent; AI agentic systems; ai agents; autonomous agents; multi-agent
 - **`ai-education`** — AI in Education — phrases: ai education; ai in education; aied; artificial intelligence in education
 - **`educational-development`** — Educational Development — phrases: academic development; academic developer; academic developers; educator development; faculty development; professional development; staff development; teacher development
@@ -29,6 +28,7 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 ### Over-reliance and misuse
 
 - **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive offloading; cognitive outsourcing; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
+- **`cognitive-offloading-research`** — Cognitive Offloading Research — phrases: cognitive offloading research; offloading evidence; offloading studies
 - **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
 - **`reducing-ai-misuse`** — Reducing AI Misuse — phrases: ai misuse prevention; AI misuse reduction; mitigating AI misuse; preventing AI misuse; reduce ai misuse; reducing ai misuse
 
@@ -263,7 +263,6 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 
 - **`ai-feedback-quality`** — AI Feedback Quality — phrases: ai feedback; AI feedback quality; automated feedback; feedback quality; quality of AI feedback
 - **`assessment`** — Assessment — phrases: assessment; assessment design; assessments; educational assessment; student assessment; take-home assessments
-- **`authentic-assessment`** — Authentic Assessment — phrases: authentic assessment; authentic evaluation; authentic learning tasks; authentic tasks; real-world assessment
 - **`automated-assessment`** — Automated Assessment — phrases: ai grading; auto-scoring; autograding; automated assessment; automated grading; automated scoring; automatic assessment; automatic grading; confidence-aware AI assessment; confidence-aware assessment
 - **`automated-essay-scoring`** — Automated Essay Scoring — phrases: AES; automated essay scoring; automated writing evaluation; automatic essay evaluation; awe; essay grading; essay scoring
 - **`automated-question-generation`** — Automated Question Generation — phrases: AI question generation; AQG; auto-generated questions; automated question generation; item generation; item writing; question generation
@@ -275,20 +274,25 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`group-work`** — Group Work — phrases: collaborative assessment; group assessment; group assessments; group project; group projects; group work; group-based assessment; groupwork; team-based assessment
 - **`oral-assessment`** — Oral Assessment — phrases: oral assessment; oral assessments; oral defence; oral defense; oral exam; oral exams; oral examination; oral examinations; oral viva; viva; viva voce; vivas
 - **`peer-assessment`** — Peer Assessment — phrases: peer assessment; peer feedback; peer grading; peer evaluation; peer review
-- **`process-oriented-assessment`** — Process-Oriented Assessment — phrases: assessment of process; process based assessment; process orientated assessment; process oriented assessment; process-based assessment; process-oriented assessment
 - **`rubrics`** — Rubrics — phrases: rubric; rubrics; scoring rubric; scoring rubrics; grading rubric; grading rubrics; analytic rubric; holistic rubric; marking rubric; performance descriptors
 - **`self-assessment`** — Self-Assessment — phrases: self assessment; self-assessment; self-assessments; self-assess; self-assessment accuracy; self-assessment calibration; self-assessment instrument; self-assessment instruments; self-appraisal; self-check; self-checking; self-evaluation; self-evaluate; self-graded; self-grading
 - **`summative-assessment`** — Summative Assessment — phrases: closed-book exam; examination; final exam; high-stakes test; proctored exam; summative; summative assessment
 
+### Integrity and assessment design
+
+- **`academic-integrity`** — Academic Integrity — phrases: academic dishonesty; academic integrity; authorship; contract cheating; plagiarism; scientific integrity
+- **`ai-detection`** — AI Detection — phrases: ai detection; AI plagiarism detection; ai text detection; AI-generated text detection; authorship detection; detection; plagiarism detection
+- **`authentic-assessment`** — Authentic Assessment — phrases: authentic assessment; authentic evaluation; authentic learning tasks; authentic tasks; real-world assessment
+- **`process-oriented-assessment`** — Process-Oriented Assessment — phrases: assessment of process; process based assessment; process orientated assessment; process oriented assessment; process-based assessment; process-oriented assessment
+- **`remote-proctoring`** — Remote Proctoring — phrases: AI proctoring; automated proctoring; e-proctoring; exam proctoring; online invigilation; online proctoring; remote proctoring
+
 ### Measurement and validity
 
-- **`ai-detection`** — AI Detection — phrases: ai detection; AI plagiarism detection; ai text detection; AI-generated text detection; authorship detection; detection; plagiarism detection
 - **`assessment-validity`** — Assessment Validity — phrases: assessment validity; construct validity; measurement validity; test validity; validation; validity
 - **`educational-measurement`** — Educational Measurement — phrases: assessment theory; educational measurement; educational testing; measurement; measurement practice; measurement theory; psychometric modeling; psychometric modelling; psychometrics; test theory
 - **`item-response-theory`** — Item Response Theory — phrases: classical test theory; ctt; irt; item difficulty; item response theory
 - **`learning-gains`** — Learning Gains — phrases: academic achievement; academic performance; achievement; achievement gap; achievement gaps; learning achievement; learning effectiveness; learning gains; learning outcomes; prior achievement; student achievement
 - **`psychometrically-aware-ai`** — Psychometrically Aware AI — phrases: psychometric AI; psychometric awareness; psychometrically aligned AI; psychometrically aware; psychometrically aware AI
-- **`remote-proctoring`** — Remote Proctoring — phrases: AI proctoring; automated proctoring; e-proctoring; exam proctoring; online invigilation; online proctoring; remote proctoring
 - **`self-report-measures`** — Self-Report Measures — phrases: perceived learning; questionnaire; questionnaires; self-report; self-report bias; self-report data; self-report measures; self-reported; survey instrument; surveys
 
 ## Research methods and evaluation

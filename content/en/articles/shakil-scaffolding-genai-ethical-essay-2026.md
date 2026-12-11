@@ -21,9 +21,9 @@ ai_assist:
 source_depth: full text
 pedagogy: [scaffolding]
 technology: [generative-ai, llm]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ethics, ai-use-disclosure]
-foundations: [academic-integrity, framing-ai-use-for-students]
+foundations: [framing-ai-use-for-students]
 ---
 
 > **Synthesis:** Shakil, Denny, Seo, Hirani, Ma, and Brabrand (2026) report three years of [[generative-ai|GenAI]] use in ethical essay writing in a large first-year [[cs-education|computer systems]] course, analyzing 1,894 responses across six post-essay surveys from 2024 to 2026. Under voluntary-use policies, AI adoption held steady at around two-thirds of students, rising above 90% once a scaffolded responsible-use workflow was introduced in 2026. Students mainly used AI for grammar and style help, tool use diversified beyond ChatGPT, and grade-linked analyses in 2025 and 2026 both showed that AI use did not independently predict essay quality, while marker evaluations indicated high levels of critical engagement when use was scaffolded. The authors conclude that GenAI's pedagogical value depends on how [[assessment|assessment]] design guides students to evaluate and critically engage with AI-generated suggestions, positioning [[scaffolding|scaffolding]], [[ai-use-disclosure|disclosure]], and [[framing-ai-use-for-students|framing]] as the levers that shape [[academic-integrity|academic integrity]] in [[higher-ed|higher education]] [[writing-education|essay writing]] — a lesson with direct implications for policy and practice.

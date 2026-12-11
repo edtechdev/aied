@@ -3,10 +3,10 @@ title: "ChatGPT vs Teachers vs Students: Large-Scale Analysis of Generative AI D
 created: "2026-10-07T07:16:24-04:00"
 updated: "2026-10-07T07:40:00-04:00"
 type: article
-foundations: [academic-integrity, teacher-role, reducing-ai-misuse]
+foundations: [teacher-role, reducing-ai-misuse]
 pedagogy: [anxiety-and-stress]
 technology: [conversational-ai, llm]
-assessment: [ai-detection, assessment]
+assessment: [ai-detection, assessment, academic-integrity]
 methods: [network-analysis, qualitative-research]
 institutions: [governance, educational-policy-ai]
 ethics: [ai-use-disclosure, equity-in-ai-education]

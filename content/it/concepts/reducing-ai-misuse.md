@@ -4,10 +4,10 @@ created: "2026-10-14T22:25:00-04:00"
 updated: "2026-12-10T21:21:20-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]
 technology: [generative-ai, prompt-engineering]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
 source_updated: "2026-12-04T10:35:49-05:00"

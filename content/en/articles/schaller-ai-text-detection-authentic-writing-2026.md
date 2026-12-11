@@ -20,10 +20,10 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [academic-integrity, limitations-in-aied-research]
+foundations: [limitations-in-aied-research]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai, llm, educational-nlp]
-assessment: [ai-detection, assessment-validity]
+assessment: [ai-detection, assessment-validity, academic-integrity]
 methods: [benchmark]
 institutions: []
 ethics: []

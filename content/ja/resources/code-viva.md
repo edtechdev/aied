@@ -10,8 +10,7 @@ author_url: https://code-viva.netlify.app/
 resource_type: [assessment instrument, application]
 access: [free]
 last_verified: "2026-10-24"
-foundations: [academic-integrity]
-assessment: [oral-assessment, process-oriented-assessment]
+assessment: [oral-assessment, process-oriented-assessment, academic-integrity]
 discipline: [cs education]
 audience: [instructors]
 level: [higher ed]

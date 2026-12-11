@@ -9,7 +9,7 @@ published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41840
 doi: "10.14434/jotlt.v12i1.41840"
-foundations: [academic-integrity, teacher-ai-competency, curriculum-design]
+foundations: [teacher-ai-competency, curriculum-design]
 pedagogy: [professional-training]
 technology: [generative-ai]
 institutions: [educational-policy-ai, governance]
@@ -20,6 +20,7 @@ audience: [administrators, faculty developers, instructors, instructional design
 sources: ['raw/papers/benmessaoud-genai-course-materials-faculty-2026.md']
 confidence: high
 methods: [mixed-methods-research]
+assessment: [academic-integrity]
 research_method: [survey]
 source_depth: full text
 contributors: [editor]

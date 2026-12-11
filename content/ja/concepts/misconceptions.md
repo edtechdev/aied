@@ -3,10 +3,11 @@ title: AIに関する誤概念
 created: "2026-10-10T22:45:45-04:00"
 updated: "2026-12-10T20:22:26-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
+foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
 technology: [generative-ai]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]

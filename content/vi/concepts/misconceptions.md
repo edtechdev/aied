@@ -3,10 +3,11 @@ title: "Những quan niệm sai lầm về AI (Misconceptions about AI)"
 created: "2026-11-30T10:58:25-05:00"
 updated: "2026-12-10T23:58:31-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
+foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
 technology: [generative-ai]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]

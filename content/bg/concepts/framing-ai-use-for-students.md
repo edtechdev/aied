@@ -3,9 +3,10 @@ title: Как използването на AI се рамкира за учен
 created: "2026-10-27T16:21:00-04:00"
 connected_faqs: [course-ai-policy]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high

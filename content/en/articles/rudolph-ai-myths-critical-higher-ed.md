@@ -4,7 +4,7 @@ doi: "10.37074/jalt.2025.8.1.1"
 created: "2026-08-15T16:09:27-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, critical-thinking, educational-development]
+foundations: [ai-literacy, critical-thinking, educational-development]
 technology: [generative-ai]
 ethics: [ai-misuse-learning-harm, digital-divide]
 research_method: [theoretical analysis]
@@ -13,6 +13,7 @@ level: [higher ed]
 sources: ['raw/papers/rudolph-ai-myths-critical-higher-ed.md']
 confidence: medium
 institutions: [governance, regulation]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** An editorial from the *Journal of Applied Learning & [[teacher-role|Teaching]]* that critically interrogates the hype surrounding AI and [[generative-ai|generative AI]] (GenAI) in [[higher-ed|higher education]]. The authors dismantle eight entrenched myths about AI — including its supposed autonomy, intelligence, objectivity, and inevitability — and argue that these [[ai-technologies|technologies]] tend to exacerbate inequality, environmental degradation, labor precarity, and academic-integrity erosion. They call on higher-education intellectuals to embed [[ai-literacy|AI literacy]] into curricula and institutional practices as the corrective to uncritical technological optimism.

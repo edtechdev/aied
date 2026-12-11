@@ -13,8 +13,7 @@ sources: ['raw/papers/mohammadi-instructors-cheating-forum-2026.md']
 source_url: "https://arxiv.org/abs/2611.13366"
 source_depth: full text
 confidence: medium
-foundations: [academic-integrity]
-assessment: [assessment, authentic-assessment, ai-detection]
+assessment: [assessment, authentic-assessment, ai-detection, academic-integrity]
 institutions: [educational-policy-ai]
 contributors: [editor]
 ai_assist:

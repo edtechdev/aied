@@ -4,8 +4,8 @@ doi: "10.3389/feduc.2026.1934632"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T09:19:18-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
-assessment: [assessment, educational-measurement, feedback]
+foundations: [ai-literacy]
+assessment: [assessment, educational-measurement, feedback, academic-integrity]
 audience: [instructors, assessment designers, institutions]
 research_method: "instrument development"
 sources: [raw/papers/10.3389_feduc.2026.1934632.md]

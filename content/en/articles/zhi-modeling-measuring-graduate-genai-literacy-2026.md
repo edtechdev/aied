@@ -4,10 +4,10 @@ doi: "10.3389/fpsyg.2026.1883978"
 created: "2026-09-23T12:50:00-04:00"
 updated: "2026-09-23T13:40:00-04:00"
 type: article
-foundations: [ai-literacy, theories-and-frameworks, critical-thinking, academic-integrity]
+foundations: [ai-literacy, theories-and-frameworks, critical-thinking]
 pedagogy: [metacognition, professional-training]
 technology: [generative-ai, prompt-engineering]
-assessment: [educational-measurement, self-report-measures, assessment-validity, psychometrically-aware-ai]
+assessment: [educational-measurement, self-report-measures, assessment-validity, psychometrically-aware-ai, academic-integrity]
 methods: [qualitative-research, quantitative-research, mixed-methods-research]
 ethics: [ai-use-disclosure]
 audience: [instructors, researchers]

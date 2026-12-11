@@ -7,10 +7,10 @@ type: article
 authors: ["Venkata Muttineni", "Karthik Narayan", "Christopher David"]
 venue: "arXiv preprint (cs.CR)"
 evidence_context: educational
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [help-seeking, student-ai-interaction]
 technology: [llm, intelligent-tutoring, rag]
-assessment: [formative-assessment]
+assessment: [formative-assessment, academic-integrity]
 methods: [benchmark]
 ethics: [ai-misuse-learning-harm, privacy, guardrails]
 level: [higher ed]

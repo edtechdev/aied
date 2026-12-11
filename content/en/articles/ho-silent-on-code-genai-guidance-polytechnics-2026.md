@@ -14,11 +14,10 @@ level: [higher ed]
 audience: [administrators, instructors, curriculum designers]
 pedagogy: []
 technology: [generative-ai, llm]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [qualitative-research]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure]
-foundations: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

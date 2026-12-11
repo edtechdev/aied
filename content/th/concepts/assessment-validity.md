@@ -3,8 +3,7 @@ title: ความเที่ยงตรงของการประเม�
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 type: concept
 connected_resources: [vfwa]
-foundations: [academic-integrity]
-assessment: [authentic-assessment, automated-assessment, formative-assessment]
+assessment: [authentic-assessment, automated-assessment, formative-assessment, academic-integrity]
 ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]

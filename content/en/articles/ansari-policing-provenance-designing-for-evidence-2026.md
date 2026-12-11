@@ -18,8 +18,8 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 source_depth: full text
-foundations: [academic-integrity, curriculum-design]
-assessment: [assessment-validity, ai-detection]
+foundations: [curriculum-design]
+assessment: [assessment-validity, ai-detection, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure]
 methods: [qualitative-research]

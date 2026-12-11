@@ -9,8 +9,8 @@ connected_videos: [ai-misuse-to-collaboration]
 audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]
 weight: 88
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 translation_of: faqs/reduce-ai-cheating
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]

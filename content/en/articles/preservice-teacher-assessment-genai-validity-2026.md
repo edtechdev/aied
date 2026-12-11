@@ -7,9 +7,9 @@ authors: ["Sun, S.", "Bai, S."]
 published: "2026"
 venue: "arXiv preprint"
 source_url: "https://arxiv.org/abs/2612.10710"
-foundations: [ai-education, academic-integrity, teacher-ai-competency]
+foundations: [ai-education, teacher-ai-competency]
 technology: [generative-ai, llm]
-assessment: [assessment, assessment-validity, process-oriented-assessment]
+assessment: [assessment, assessment-validity, process-oriented-assessment, academic-integrity]
 discipline: [teacher education]
 level: [higher ed]
 audience: [instructors, researchers]

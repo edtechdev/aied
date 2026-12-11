@@ -3,9 +3,8 @@ title: "A Human Capability Test for Learning Outcomes in the AI Era"
 created: "2026-09-04T09:09:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment]
+assessment: [assessment, authentic-assessment, academic-integrity]
 sources: ['raw/papers/human-capability-test-learning-outcomes-ai.md']
 confidence: high
 research_method: [theoretical analysis]

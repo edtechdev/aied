@@ -3,10 +3,10 @@ title: "Forging ahead or proceeding with caution: Developing policy for generati
 created: "2026-09-18T05:20:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
-foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
+foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, authentic-assessment]
+assessment: [assessment-validity, authentic-assessment, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, ethics]
 research_method: [position paper]

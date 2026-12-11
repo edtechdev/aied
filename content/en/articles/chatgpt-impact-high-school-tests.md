@@ -3,8 +3,9 @@ title: "Little impact of ChatGPT availability on high school student test score 
 created: "2026-05-14T04:33:04-04:00"
 updated: "2026-09-16T15:48:59-04:00"
 type: article
-foundations: [academic-integrity, ai-education, cognitive-offloading]
+foundations: [ai-education, cognitive-offloading]
 technology: [generative-ai, rag]
+assessment: [academic-integrity]
 research_method: [experiment]
 audience: [learners]
 level: [k 12, secondary]

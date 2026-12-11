@@ -3,9 +3,8 @@ title: "Tuyên bố sử dụng và công bố AI (AI Use and Disclosure Stateme
 created: "2026-11-30T10:16:17-05:00"
 updated: "2026-12-11T00:01:48-05:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure, ethics, trust]
 connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-under-13, course-ai-policy]
 level: [higher ed]

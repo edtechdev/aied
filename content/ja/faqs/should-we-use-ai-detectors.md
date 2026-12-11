@@ -8,8 +8,7 @@ connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheatin
 connected_podcasts: [design-dont-detect]
 audience: [instructors, administrators, assessment professionals]
 weight: 85
-foundations: [academic-integrity]
-assessment: [ai-detection, assessment-validity]
+assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 institutions: [educational-policy-ai, governance]

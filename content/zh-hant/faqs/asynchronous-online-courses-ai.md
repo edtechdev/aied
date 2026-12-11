@@ -8,10 +8,10 @@ translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者�
 type: faq
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68
-foundations: [academic-integrity, cognitive-offloading, learning-design]
+foundations: [cognitive-offloading, learning-design]
 pedagogy: [community-of-inquiry, online-teaching-and-learning, self-regulated-learning, student-engagement]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [meta-analysis-systematic-review, rct, mixed-methods-research, design-based-research]
 ethics: [guardrails]
 audience: [instructors, instructional designers]

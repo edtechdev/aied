@@ -3,7 +3,7 @@ title: "Istruzione in Information Technology"
 created: "2026-10-14T22:01:00-04:00"
 updated: "2026-12-10T19:00:36-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
 pedagogy: [professional-training]
 discipline: [information technology, cs education]
@@ -11,6 +11,7 @@ audience: [administrators, curriculum designers, instructional designers, instru
 level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
+assessment: [academic-integrity]
 translation_of: concepts/information-technology
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"

@@ -4,10 +4,11 @@ doi: "10.53761/xwb6h668"
 created: "2026-08-20T08:40:00-04:00"
 updated: "2026-09-19T09:24:40-04:00"
 type: article
-foundations: [academic-integrity, teacher-role]
+foundations: [teacher-role]
 technology: [generative-ai]
 methods: [mixed-methods-research]
 ethics: [ethics]
+assessment: [academic-integrity]
 discipline: [language learning]
 audience: [instructors]
 level: [higher ed]

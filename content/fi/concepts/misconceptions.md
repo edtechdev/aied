@@ -2,10 +2,11 @@
 title: "Väärinkäsityksiä tekoälystä"
 created: "2026-11-12T04:06:21-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
+foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
 technology: [generative-ai]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]

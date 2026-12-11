@@ -3,10 +3,9 @@ title: Ansia e stress
 created: "2026-10-14T22:02:00-04:00"
 updated: "2026-12-10T19:39:57-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
 technology: [affective-computing]
-assessment: [remote-proctoring]
+assessment: [remote-proctoring, academic-integrity]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]

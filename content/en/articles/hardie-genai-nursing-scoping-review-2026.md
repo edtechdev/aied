@@ -20,10 +20,10 @@ ai_assist:
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
-foundations: [academic-integrity, ai-literacy, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [experiential-learning, self-directed-learning]
 technology: [conversational-ai, generative-ai, simulation]
-assessment: [assessment, summative-assessment]
+assessment: [assessment, summative-assessment, academic-integrity]
 ethics: [bias-mitigation, equity-in-ai-education, ethics, privacy]
 ---
 

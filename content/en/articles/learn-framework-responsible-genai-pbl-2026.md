@@ -4,10 +4,11 @@ doi: "10.1007/s40692-026-00398-x"
 created: "2026-08-20T06:50:00-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, problem-based-learning]
 technology: [generative-ai]
 ethics: [ethics]
+assessment: [academic-integrity]
 research_method: [theoretical analysis]
 level: [higher ed]
 sources: ['raw/papers/learn-framework-responsible-genai-pbl-2026.md']

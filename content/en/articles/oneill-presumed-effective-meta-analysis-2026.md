@@ -3,9 +3,9 @@ title: "Presumed Effective: The Manufacturing of an Evidence Base for AI-in-Educ
 created: "2026-09-05T12:00:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
-foundations: [academic-integrity, ai-education, limitations-in-aied-research]
+foundations: [ai-education, limitations-in-aied-research]
 technology: [generative-ai]
-assessment: [assessment-validity, learning-gains, peer-assessment]
+assessment: [assessment-validity, learning-gains, peer-assessment, academic-integrity]
 research_method: [secondary analysis]
 level: [k 12, higher ed, adult learning]
 page_kind: [synthesis, evaluation]

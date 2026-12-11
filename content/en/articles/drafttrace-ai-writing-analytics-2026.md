@@ -11,10 +11,10 @@ level: [higher ed, graduate]
 audience: [instructors, researchers, educational technology developers, learning analytics designers]
 pedagogy: [student-ai-interaction, help-seeking]
 technology: [learning-analytics, educational-nlp, generative-ai, llm, visualization]
-assessment: [process-oriented-assessment]
+assessment: [process-oriented-assessment, academic-integrity]
 methods: [ai-ed-evaluation, quantitative-research]
 ethics: [privacy, ai-use-disclosure]
-foundations: [human-ai-collaboration, academic-integrity]
+foundations: [human-ai-collaboration]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

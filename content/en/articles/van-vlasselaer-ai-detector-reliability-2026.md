@@ -4,9 +4,9 @@ doi: "10.1007/s40979-026-00226-w"
 created: "2026-09-18T04:15:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse, limitations-in-aied-research, teacher-ai-competency]
+foundations: [reducing-ai-misuse, limitations-in-aied-research, teacher-ai-competency]
 technology: [generative-ai, llm, machine-learning]
-assessment: [ai-detection, assessment-validity, summative-assessment]
+assessment: [ai-detection, assessment-validity, summative-assessment, academic-integrity]
 methods: [benchmark, quantitative-research]
 institutions: [educational-policy-ai, governance]
 ethics: [trust, trust-calibration, equity-in-ai-education]

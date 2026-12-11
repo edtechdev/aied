@@ -4,10 +4,10 @@ doi: "10.1007/s40979-026-00234-w"
 created: "2026-09-18T04:13:24-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
+foundations: [framing-ai-use-for-students, reducing-ai-misuse]
 pedagogy: [cognitive-psychology, desirable-difficulties, professional-training]
 technology: [generative-ai, multimodal, speech-and-voice-technologies]
-assessment: [ai-detection, assessment, assessment-validity]
+assessment: [ai-detection, assessment, assessment-validity, academic-integrity]
 ethics: [accessibility, assistive-technology, equity-in-ai-education]
 institutions: [educational-policy-ai, regulation]
 research_method: [policy analysis, theoretical analysis]

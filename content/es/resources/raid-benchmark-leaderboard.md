@@ -9,8 +9,7 @@ author: "Liam Dugan y el equipo de RAID (University of Pennsylvania)"
 resource_type: [dataset or benchmark]
 access: [free]
 last_verified: "2026-11-17"
-assessment: [ai-detection]
-foundations: [academic-integrity]
+assessment: [ai-detection, academic-integrity]
 audience: [researchers, administrators, instructors]
 level: [higher ed]
 source_updated: "2026-11-17T13:05:00-05:00"

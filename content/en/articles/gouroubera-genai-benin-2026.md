@@ -24,10 +24,10 @@ ai_assist:
     date: "2026-11-14"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [cognitive-offloading, academic-integrity, ai-literacy]
+foundations: [cognitive-offloading, ai-literacy]
 pedagogy: [motivation, self-regulated-learning]
 technology: [generative-ai, technology-acceptance-model]
-assessment: [self-report-measures]
+assessment: [self-report-measures, academic-integrity]
 methods: [quantitative-research]
 ethics: [global-south, digital-divide]
 ---

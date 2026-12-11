@@ -13,9 +13,9 @@ level: [higher ed, undergraduate]
 audience: [instructors, curriculum designers, researchers]
 technology: [generative-ai]
 pedagogy: [creativity, self-efficacy]
-assessment: [assessment, authentic-assessment]
+assessment: [assessment, authentic-assessment, academic-integrity]
 methods: [quantitative-research]
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

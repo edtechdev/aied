@@ -4,10 +4,10 @@ doi: "10.1007/s11409-026-09481-1"
 created: "2026-10-06T01:53:34-04:00"
 updated: "2026-10-06T01:53:34-04:00"
 type: article
-foundations: [human-ai-collaboration, limitations-in-aied-research, academic-integrity]
+foundations: [human-ai-collaboration, limitations-in-aied-research]
 pedagogy: [self-regulated-learning, metacognition, motivation]
 technology: [generative-ai, llm, conversational-ai]
-assessment: [self-report-measures, educational-measurement, assessment-validity]
+assessment: [self-report-measures, educational-measurement, assessment-validity, academic-integrity]
 methods: [quantitative-research]
 research_method: [instrument development, structural equation modeling]
 discipline: [writing education, language learning]

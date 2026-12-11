@@ -8,11 +8,12 @@ published: "2026-03-16"
 venue: "Journal of University Teaching and Learning Practice"
 source_url: https://doi.org/10.53761/yf2gt848
 doi: "10.53761/yf2gt848"
-foundations: [academic-integrity, philosophy-of-ai-in-education]
+foundations: [philosophy-of-ai-in-education]
 ethics: [ethics, ai-misuse-learning-harm, trust]
 technology: [generative-ai, conversational-ai]
 methods: [mixed-methods-research]
 institutions: [governance, educational-policy-ai]
+assessment: [academic-integrity]
 research_method: [survey, interviews]
 level: [higher ed]
 audience: [instructors, administrators, researchers]

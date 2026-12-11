@@ -4,10 +4,10 @@ published: "2026-10-21"
 created: "2026-10-28T12:23:31-04:00"
 updated: "2026-11-02T06:45:00-05:00"
 type: article
-foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
+foundations: [framing-ai-use-for-students, reducing-ai-misuse]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai]
-assessment: [process-oriented-assessment]
+assessment: [process-oriented-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 research_method: [literature review]
 level: [higher ed]

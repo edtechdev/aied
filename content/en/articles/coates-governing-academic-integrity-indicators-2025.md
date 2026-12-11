@@ -4,9 +4,9 @@ doi: "10.1007/s10805-025-09639-7"
 created: "2026-09-18T05:08:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse]
+foundations: [reducing-ai-misuse]
 technology: [generative-ai, ai-technologies]
-assessment: [assessment-validity, assessment, ai-detection]
+assessment: [assessment-validity, assessment, ai-detection, academic-integrity]
 methods: [qualitative-research, quantitative-research, mixed-methods-research]
 institutions: [governance, educational-policy-ai]
 ethics: [ai-use-disclosure, trust, ethics]

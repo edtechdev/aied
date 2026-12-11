@@ -3,9 +3,8 @@ title: "Distinguishing Artificial from Authentic: Evaluating LLMs for Detecting 
 created: "2026-07-24T04:33:04-04:00"
 updated: "2026-09-20T03:45:11-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [llm]
-assessment: [ai-detection]
+assessment: [ai-detection, academic-integrity]
 methods: [benchmark]
 audience: [software developers]
 level: [higher ed]

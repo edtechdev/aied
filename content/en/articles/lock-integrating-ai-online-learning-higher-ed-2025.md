@@ -4,7 +4,7 @@ doi: "10.1615/IntJInnovOnlineEdu.2026060433"
 created: "2026-09-05T14:00:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [online-teaching-and-learning, self-regulated-learning]
 technology: [generative-ai, personalized-learning]
 ethics: [equity-in-ai-education, privacy]
@@ -15,6 +15,7 @@ audience: [institutions, instructors, policymakers]
 level: [higher ed]
 page_kind: [synthesis]
 methods: [ai-ed-evaluation]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Lock, Arteaga & Johnson (2025) conduct a two-pronged critical [[meta-analysis-systematic-review|literature review]] of how AI [[ai-technologies|technologies]] are integrated into [[online-teaching-and-learning|online learning]] environments in [[higher-ed|higher education]], narrowing 207 initial citations to 63 for the final review (spanning 32 countries). Their thematic analysis yields four interconnected themes: (1) the types and purposes of AI integration; (2) [[pedagogy|pedagogical]] approaches, centered on [[ai-literacy|AI literacy]] and [[self-regulated-learning|self-regulated learning]]; (3) benefits of using AI in online learning; and (4) challenges spanning [[academic-integrity|academic integrity]], [[equity-in-ai-education|equity]] and bias, [[ethics|ethics]]/[[privacy|privacy]]/surveillance, and [[educational-policy-ai|institutional policy]] gaps. The authors position AI integration as a complex, sociotechnical undertaking that must be anchored in pedagogy and human relationships rather than technology adoption.

@@ -3,13 +3,14 @@ title: Öğrenciler için YZ Kullanımını Çerçevelemek
 created: "2026-10-14T22:00:00-04:00"
 updated: "2026-12-10T23:53:04-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 connected_faqs: [course-ai-policy]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."

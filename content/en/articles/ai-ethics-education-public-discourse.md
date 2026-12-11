@@ -3,7 +3,7 @@ title: A Longitudinal Analysis of Public Discourse on AI Ethics in Education Usi
 created: "2026-07-15T04:33:04-04:00"
 updated: "2026-09-19T07:37:16-04:00"
 type: article
-foundations: [academic-integrity, ai-education, ai-literacy]
+foundations: [ai-education, ai-literacy]
 ethics: [equity-in-ai-education, ethics]
 audience: [researchers, administrators]
 research_method: [longitudinal study]
@@ -12,6 +12,7 @@ sources: ['raw/papers/2607.12295.md']
 confidence: medium
 methods: [quantitative-research]
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Bagale and colleagues (2026) analyze five years of Twitter/X discourse (2019–2024) on [[ethics|AI ethics]] in education and find a public conversation that is overwhelmingly positive (81.65% of 14,201 tweets) but punctuated by four event-driven negative peaks, most decisively around the release of ChatGPT. The study argues that the public is not rejecting AI in [[ai-education|education]] so much as asking for frameworks to use it responsibly, while warning that platform algorithms amplify technically sophisticated and aspirational voices at the expense of teachers and students.

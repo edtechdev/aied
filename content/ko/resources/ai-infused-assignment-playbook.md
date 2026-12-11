@@ -80,7 +80,7 @@ Portfolio이 그것입니다. 부록 A에는 과정을 포착하기 위한 AI–
 
 이것은 실천 안내서이지 실증 연구가 아닙니다. 학생의 AI 사용에 관한 주장은 새로운 데이터가
 아니라 인용된 외부 출처(BestColleges, Campbell, Digital Education Council, Flaherty)에 기대고
-있습니다. \"네트워크 구성\" 틀과 \"이해의 환상(illusion of understanding)\" 프레이밍은 더 넓은
+있습니다. "네트워크 구성" 틀과 "이해의 환상(illusion of understanding)" 프레이밍은 더 넓은
 문헌(Wigmore et al.; Williamson et al.)에서 가져온 것으로, 플레이북 자체의 검증된 결과가 아닌
 교육학적 근거로 제시됩니다. 과제들은 저자가 만든 서식이며, 효과 크기가 보고된 것은
 하나도 없으므로 지역에 맞게 고쳐 평가할 설계로 다루어야 합니다. 2026-10-07에 Zenodo에

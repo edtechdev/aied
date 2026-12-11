@@ -3,10 +3,10 @@ title: Avatares de IA e instrutores sintéticos
 created: "2026-11-04T19:42:56-05:00"
 updated: "2026-12-10T21:45:00-05:00"
 type: concept
-foundations: [human-ai-collaboration, teacher-role, academic-integrity]
+foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
 technology: [generative-ai, llm, pedagogical-agent, simulation, simulating-students, virtual-and-augmented-reality, conversational-ai]
-assessment: [automated-assessment, assessment-validity, feedback]
+assessment: [automated-assessment, assessment-validity, feedback, academic-integrity]
 ethics: [trust, ai-use-disclosure, bias-mitigation, inclusive-learning]
 discipline: [medical education, teacher education]
 level: [higher ed]

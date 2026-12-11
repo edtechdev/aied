@@ -4,9 +4,8 @@ doi: "10.1007/s11423-026-10677-0"
 created: "2026-08-23T10:00:00-04:00"
 updated: "2026-09-23T08:37:10-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [student-engagement]
-assessment: [assessment, authentic-assessment]
+assessment: [assessment, authentic-assessment, academic-integrity]
 research_method: [experiment]
 level: [higher ed]
 sources: ['raw/papers/asynchronous-oral-assessment-2026.md']

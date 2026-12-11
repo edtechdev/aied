@@ -1,9 +1,8 @@
 ---
 title: Oświadczenia o korzystaniu z SI i o jej ujawnianiu
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure, ethics, trust]
 connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-under-13, course-ai-policy]
 level: [higher ed]

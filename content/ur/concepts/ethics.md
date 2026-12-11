@@ -3,10 +3,11 @@ title: "اخلاقیات"
 created: "2026-08-09T10:44:35-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
+assessment: [academic-integrity]
 updated: "2026-11-29T14:08:50-05:00"
 translation_of: "concepts/ethics"
 source_updated: "2026-11-29T08:05:00-05:00"

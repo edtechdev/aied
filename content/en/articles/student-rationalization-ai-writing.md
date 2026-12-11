@@ -3,10 +3,10 @@ title: "\"It's OK Because.\": The Wild West of Student Rationalization of AI Use
 created: "2026-05-29T04:33:04-04:00"
 updated: "2026-09-16T15:58:20-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition]
 technology: [llm]
-assessment: [ai-detection]
+assessment: [ai-detection, academic-integrity]
 methods: [qualitative-research]
 ethics: [ethics]
 research_method: [interviews]

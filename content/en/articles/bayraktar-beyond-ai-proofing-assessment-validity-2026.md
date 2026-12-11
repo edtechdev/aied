@@ -11,9 +11,9 @@ evidence_context: educational
 research_method: [position paper]
 level: [higher ed]
 audience: [instructors, faculty developers, administrators]
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition]
-assessment: [assessment-validity, authentic-assessment, formative-assessment, evaluative-judgment]
+assessment: [assessment-validity, authentic-assessment, formative-assessment, evaluative-judgment, academic-integrity]
 page_kind: [framework]
 contributors: [editor]
 ai_assist:

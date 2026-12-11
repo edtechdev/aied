@@ -4,10 +4,10 @@ doi: "10.55982/openpraxis.18.1.1145"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity, agentic-ai, cognitive-offloading]
+foundations: [agentic-ai, cognitive-offloading]
 pedagogy: [online-teaching-and-learning]
 technology: [generative-ai]
-assessment: [ai-detection]
+assessment: [ai-detection, academic-integrity]
 ethics: [ai-misuse-learning-harm, privacy, trust]
 research_method: [theoretical analysis]
 level: [higher ed]

@@ -3,10 +3,11 @@ title: "Ethical Use of Artificial Intelligence in Engineering Education: A Syste
 created: "2026-08-17T10:30:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article
-foundations: [academic-integrity, educational-development]
+foundations: [educational-development]
 technology: [generative-ai]
 methods: [meta-analysis-systematic-review]
 ethics: [bias-mitigation, equity-in-ai-education, ethics]
+assessment: [academic-integrity]
 discipline: [engineering education]
 audience: [faculty developers]
 level: [higher ed]

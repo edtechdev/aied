@@ -13,11 +13,11 @@ audience: [instructors, curriculum designers, researchers, administrators]
 level: [k 12, higher ed]
 pedagogy: [inquiry-based-learning, scaffolding, problem-solving, tpack]
 technology: [generative-ai, adaptive-learning, personalized-learning, learning-analytics]
-assessment: [assessment-validity]
+assessment: [assessment-validity, academic-integrity]
 methods: [meta-analysis-systematic-review]
 institutions: [governance]
 ethics: [equity-in-ai-education, digital-divide]
-foundations: [academic-integrity, teacher-ai-competency, theories-and-frameworks]
+foundations: [teacher-ai-competency, theories-and-frameworks]
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free

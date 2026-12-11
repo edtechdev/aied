@@ -9,10 +9,9 @@ connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
-foundations: [academic-integrity]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment, academic-integrity]
 level: [higher ed]
 confidence: high
 contributors: [editor]

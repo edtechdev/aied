@@ -4,9 +4,10 @@ doi: "10.14742/ajet.11301"
 created: "2026-09-14T05:10:00-04:00"
 updated: "2026-09-19T10:14:00-04:00"
 type: article
-foundations: [academic-integrity, agency, cognitive-offloading, educational-development, human-ai-collaboration, teacher-role]
+foundations: [agency, cognitive-offloading, educational-development, human-ai-collaboration, teacher-role]
 technology: [generative-ai, technology-acceptance-model]
 methods: [mixed-methods-research]
+assessment: [academic-integrity]
 research_method: [survey, thematic analysis]
 level: [higher ed]
 page_kind: [framework]

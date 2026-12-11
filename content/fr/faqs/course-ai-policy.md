@@ -4,8 +4,8 @@ created: "2026-09-22T19:16:30-04:00"
 updated: "2026-12-03T01:45:00-05:00"
 weight: 70
 type: faq
-foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [framing-ai-use-for-students, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure]
 research_method: [literature review, survey]
 audience: [instructors, curriculum designers]

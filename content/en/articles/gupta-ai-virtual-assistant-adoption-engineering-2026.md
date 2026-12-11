@@ -8,11 +8,12 @@ published: "2026-09-30"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4D7-9A-19836
 doi: "10.18260/B4D7-9A-19836"
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 pedagogy: [student-support-and-success, help-seeking]
 technology: [rag, conversational-ai, llm, technology-acceptance-model]
 methods: [mixed-methods-research, usability-research]
 ethics: [trust]
+assessment: [academic-integrity]
 research_method: [survey, structural equation modeling]
 discipline: [engineering education]
 level: [undergraduate, higher ed]

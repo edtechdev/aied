@@ -2,9 +2,10 @@
 title: "Онлайн-викладання та онлайн-навчання"
 created: "2026-10-13T21:40:00-04:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
+foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
 technology: [generative-ai]
+assessment: [academic-integrity]
 level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]

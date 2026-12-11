@@ -2,13 +2,14 @@
 title: "تعلیم میں AI کی پالیسی"
 created: "2026-08-09T10:44:35-04:00"
 type: concept
-foundations: [academic-integrity, educational-development]
+foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy]
 audience: [administrators, instructors, faculty developers]
 level: [higher ed, k 12]
 confidence: high
 institutions: [governance, regulation]
+assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 updated: "2026-12-11T00:09:00-05:00"
 translation_of: "concepts/educational-policy-ai"

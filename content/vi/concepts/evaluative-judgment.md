@@ -3,9 +3,9 @@ title: "Phán đoán đánh giá (Evaluative Judgment)"
 created: "2026-11-30T10:04:33-05:00"
 updated: "2026-12-11T00:11:42-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [assessment-validity, feedback, formative-assessment]
+assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high

@@ -3,9 +3,8 @@ title: Освіта з англійської мови (EAP / EFL / ESL)
 created: "2026-10-13T20:36:00-04:00"
 updated: "2026-11-28T11:00:00-05:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [ai-feedback-quality, automated-assessment]
+assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]

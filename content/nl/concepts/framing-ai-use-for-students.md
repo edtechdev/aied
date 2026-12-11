@@ -3,11 +3,12 @@ title: AI-gebruik voor leerlingen kaderen
 created: "2026-10-27T17:07:46-04:00"
 connected_faqs: [course-ai-policy]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 audience: [learners]
 level: [higher ed, k 12]
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 confidence: high
 translation_of: concepts/framing-ai-use-for-students
 source_updated: "2026-11-18T16:50:00-05:00"

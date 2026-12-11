@@ -4,9 +4,9 @@ doi: "10.61669/001c.169225"
 created: "2026-09-05T01:20:00-04:00"
 updated: "2026-09-19T07:22:56-04:00"
 type: article
-foundations: [academic-integrity, agentic-ai]
+foundations: [agentic-ai]
 technology: [generative-ai]
-assessment: [ai-detection, assessment, assessment-validity, authentic-assessment, remote-proctoring]
+assessment: [ai-detection, assessment, assessment-validity, authentic-assessment, remote-proctoring, academic-integrity]
 research_method: [theoretical analysis, case study]
 audience: [instructors, assessment professionals, administrators]
 level: [higher ed]

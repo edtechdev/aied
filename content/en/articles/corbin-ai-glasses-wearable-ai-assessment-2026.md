@@ -12,10 +12,10 @@ audience: [instructors, administrators, assessment designers, assessment profess
 level: [higher ed]
 pedagogy: [embodied-learning, distributed-cognition]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, oral-assessment, remote-proctoring]
+assessment: [assessment-validity, oral-assessment, remote-proctoring, academic-integrity]
 institutions: [governance, educational-policy-ai]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning]
-foundations: [academic-integrity, philosophy-of-ai-in-education, theory-development-aied]
+foundations: [philosophy-of-ai-in-education, theory-development-aied]
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free

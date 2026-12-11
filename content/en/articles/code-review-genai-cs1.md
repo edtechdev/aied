@@ -3,10 +3,10 @@ title: Combating Harms of Generative AI in CS1 with Code Review Interviews and a
 created: "2026-05-21T04:33:04-04:00"
 updated: "2026-09-23T08:37:10-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
 technology: [generative-ai]
-assessment: [formative-assessment]
+assessment: [formative-assessment, academic-integrity]
 methods: [mixed-methods-research]
 research_method: [quasi-experiment]
 discipline: [cs education]

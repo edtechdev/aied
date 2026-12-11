@@ -2,10 +2,9 @@
 title: التقويم الموجّه للعملية
 created: "2026-10-12T21:05:00-04:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high

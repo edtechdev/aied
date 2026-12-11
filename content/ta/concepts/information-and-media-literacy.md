@@ -6,10 +6,11 @@ translation_of: "concepts/information-and-media-literacy"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: concept
-foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
+foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
 technology: [generative-ai, llm]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]

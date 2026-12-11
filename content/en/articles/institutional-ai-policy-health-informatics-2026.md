@@ -4,7 +4,7 @@ doi: "10.1093/jamia/ocag150"
 created: "2026-09-15T17:05:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
-foundations: [academic-integrity, curriculum-design]
+foundations: [curriculum-design]
 technology: [generative-ai]
 ethics: [ethics, privacy]
 pedagogy: [professional-training]
@@ -16,6 +16,7 @@ discipline: [medical education, information technology]
 confidence: high
 institutions: [educational-policy-ai, governance]
 methods: [mixed-methods-research, qualitative-research, quantitative-research]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** **Institutional approaches to AI policy and guidance in health informatics and information [[business-education|management education]]** — A convergent [[mixed-methods-research|mixed-methods]] environmental scan of all 48 CAHIIM-accredited health informatics (HI) and health information management (HIM) master's programs in the United States found that 40 programs (83%) published at least one AI-related document, but most of those documents function as advisory guidance rather than formal policy. Content clusters tightly around [[academic-integrity|academic integrity]] and responsible student conduct, while [[privacy|privacy]], intellectual property, health-data [[regulation|regulation]], and equitable access appear far less often, and health-data terms such as electronic health records are absent entirely. Latent Dirichlet Allocation topic modeling identified four themes: academic integrity and [[student-ai-interaction|student AI use]], student use of [[generative-ai|generative AI]] tools, AI and data tools in university research, and [[student-engagement|student engagement]] with ChatGPT. The authors argue that [[educational-policy-ai|academic AI policy]] in HI and HIM education has been separated from [[curriculum-design|curriculum design]] and from healthcare [[governance|governance]] competencies, leaving [[professional-training|professional preparation]] for AI governance outside the reach of the documents that students actually receive.

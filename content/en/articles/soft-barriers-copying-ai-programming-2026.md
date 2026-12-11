@@ -3,9 +3,10 @@ title: "Do Not Copy/Paste: Soft Barriers for Copying in AI-Assisted Programming"
 created: "2026-08-25T09:52:34-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
+foundations: [ai-literacy, cognitive-offloading, learning-design]
 technology: [generative-ai, llm]
 methods: [benchmark]
+assessment: [academic-integrity]
 audience: [instructors, learners]
 discipline: [cs education]
 sources: ['raw/papers/soft-barriers-copying-ai-programming-2026.md']

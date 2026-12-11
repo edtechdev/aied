@@ -3,7 +3,7 @@ title: "सूचना प्रौद्योगिकी शिक्षा"
 created: "2026-09-17T14:06:00-04:00"
 updated: "2026-12-10T18:33:11-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
 pedagogy: [professional-training]
 discipline: [information technology, cs education]
@@ -11,6 +11,7 @@ audience: [administrators, curriculum designers, instructional designers, instru
 level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
+assessment: [academic-integrity]
 translation_of: concepts/information-technology
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"

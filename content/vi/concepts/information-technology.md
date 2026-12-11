@@ -2,7 +2,7 @@
 title: "Giáo dục công nghệ thông tin (Information Technology Education)"
 created: "2026-11-30T10:37:34-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
 pedagogy: [professional-training]
 discipline: [information technology, cs education]
@@ -20,6 +20,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 institutions: [governance]
+assessment: [academic-integrity]
 connected_concepts: [cs-education, stem-education, business-education, vocational-education, higher-ed, professional-training, ai-literacy, academic-integrity, governance, cognitive-offloading, equity-in-ai-education]
 connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai]
 ---

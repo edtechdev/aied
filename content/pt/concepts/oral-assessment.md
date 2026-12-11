@@ -4,10 +4,10 @@ created: "2026-09-23T08:35:38-04:00"
 updated: "2026-12-10T20:34:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]
 technology: [generative-ai, llm, speech-and-voice-technologies]
-assessment: [assessment, assessment-validity, authentic-assessment, automated-assessment, ai-detection]
+assessment: [assessment, assessment-validity, authentic-assessment, automated-assessment, ai-detection, academic-integrity]
 ethics: [trust]
 audience: [instructors, administrators]
 level: [higher ed]

@@ -13,10 +13,9 @@ source_url: "https://doi.org/10.1016/j.chb.2026.109164"
 doi: "10.1016/j.chb.2026.109164"
 source_depth: full text
 confidence: high
-foundations: [academic-integrity]
 pedagogy: [social-norms-ai-use]
 technology: [generative-ai, llm]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 institutions: [educational-policy-ai]
 contributors: [editor]
 ai_assist:

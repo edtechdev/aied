@@ -15,9 +15,8 @@ level: [higher ed, undergraduate]
 audience: [instructors, administrators]
 pedagogy: [collaborative-learning, help-seeking, motivation]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [mixed-methods-research]
-foundations: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

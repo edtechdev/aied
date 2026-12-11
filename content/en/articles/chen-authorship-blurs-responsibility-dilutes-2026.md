@@ -8,10 +8,10 @@ authors: ["Feng Chen", "Jianshan Cheng"]
 venue: "Frontiers in Psychology"
 doi: "10.3389/fpsyg.2026.1997778"
 evidence_context: educational
-foundations: [academic-integrity, agency, learner-identity]
+foundations: [agency, learner-identity]
 pedagogy: [self-efficacy]
 technology: [generative-ai]
-assessment: [self-report-measures]
+assessment: [self-report-measures, academic-integrity]
 methods: [longitudinal-research]
 ethics: [ai-use-disclosure]
 research_method: [longitudinal study]

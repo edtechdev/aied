@@ -20,10 +20,10 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 source_depth: full text
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [student-engagement, self-regulated-learning]
 technology: [generative-ai, conversational-ai]
-assessment: [feedback, feedback-literacy]
+assessment: [feedback, feedback-literacy, academic-integrity]
 methods: [meta-analysis-systematic-review]
 ---
 

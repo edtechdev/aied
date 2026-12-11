@@ -4,10 +4,10 @@ doi: "10.1007/s10805-026-09752-1"
 created: "2026-09-18T05:08:46-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, agency, reducing-ai-misuse]
+foundations: [agency, reducing-ai-misuse]
 pedagogy: [student-ai-interaction, motivation, metacognition]
 technology: [generative-ai, conversational-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, ai-detection]
+assessment: [assessment, assessment-validity, authentic-assessment, ai-detection, academic-integrity]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-misuse-learning-harm, equity-in-ai-education, culturally-relevant-pedagogy]

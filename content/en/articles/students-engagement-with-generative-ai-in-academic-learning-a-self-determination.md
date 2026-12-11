@@ -4,11 +4,12 @@ doi: "10.1016/j.caeai.2026.100606"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
+foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai, learning-analytics]
 methods: [qualitative-research, network-analysis]
 ethics: [privacy]
+assessment: [academic-integrity]
 research_method: [interviews]
 audience: [learners]
 sources: ['raw/papers/10.1016_j.caeai.2026.100606.md']

@@ -3,9 +3,10 @@ title: "\"Why Put in This Much Effort?\": How AI Availability Shapes Students' M
 created: "2026-06-30T04:33:04-04:00"
 updated: "2026-09-19T08:04:44-04:00"
 type: article
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 technology: [llm]
 methods: [qualitative-research]
+assessment: [academic-integrity]
 research_method: [interviews]
 audience: [learners]
 level: [higher ed]

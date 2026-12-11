@@ -3,13 +3,14 @@ title: מדיניות חינוכית לבינה מלאכותית
 created: "2026-10-12T20:10:00-04:00"
 updated: "2026-12-10T19:26:30-05:00"
 type: concept
-foundations: [academic-integrity, educational-development]
+foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy]
 audience: [administrators, instructors, faculty developers]
 level: [higher ed, k 12]
 confidence: high
 institutions: [governance, regulation]
+assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
 source_updated: "2026-12-04T10:35:49-05:00"

@@ -4,10 +4,10 @@ doi: "10.1007/s40979-026-00231-z"
 created: "2026-09-18T04:12:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse, learner-identity]
+foundations: [reducing-ai-misuse, learner-identity]
 pedagogy: [motivation, student-ai-interaction]
 technology: [generative-ai, conversational-ai]
-assessment: [assessment, assessment-validity, authentic-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 methods: [qualitative-research, research-methods-aied]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-misuse-learning-harm, equity-in-ai-education, global-south]

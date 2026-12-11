@@ -8,11 +8,12 @@ authors: ["Rahul Kumar", "Sarah Elaine Eaton"]
 venue: "Critical Education"
 doi: "10.14288/ce.v17i4.187309"
 evidence_context: educational
-foundations: [academic-integrity, ai-education]
+foundations: [ai-education]
 pedagogy: [critical-pedagogy]
 technology: [generative-ai]
 institutions: [educational-policy-ai, governance]
 ethics: [ethics]
+assessment: [academic-integrity]
 research_method: [theoretical analysis]
 level: [higher ed]
 audience: [instructors, administrators, researchers]

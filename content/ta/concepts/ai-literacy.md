@@ -7,8 +7,9 @@ source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 contributors: [editor]
 type: concept
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
+foundations: [ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
+assessment: [academic-integrity]
 audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 ai_assist:

@@ -6,9 +6,9 @@ type: article
 authors: ["Liu, K.", "Hathcoat, J. D.", "Bao, Y.", "Castleton, H. R."]
 published: "2026"
 venue: "Research & Practice in Assessment, 21(3)"
-foundations: [human-ai-collaboration, academic-integrity]
+foundations: [human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai]
-assessment: [automated-essay-scoring, rubrics, assessment-validity, item-response-theory, educational-measurement]
+assessment: [automated-essay-scoring, rubrics, assessment-validity, item-response-theory, educational-measurement, academic-integrity]
 ethics: [ethics]
 methods: [quantitative-research]
 research_method: [instrument development]

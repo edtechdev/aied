@@ -8,8 +8,8 @@ connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
 weight: 88
 audience: [instructors, assessment designers]
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

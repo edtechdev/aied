@@ -12,9 +12,8 @@ ai_assist:
     date: "2026-12-09"
     agent: hermes-agent
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [ai-feedback-quality, automated-assessment]
+assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]

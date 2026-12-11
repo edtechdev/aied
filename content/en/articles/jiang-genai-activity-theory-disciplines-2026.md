@@ -3,8 +3,9 @@ title: "Generative AI across the disciplines: an activity theory perspective on 
 created: "2026-08-25T14:00:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai]
+assessment: [academic-integrity]
 research_method: [survey]
 audience: [learners]
 level: [higher ed]

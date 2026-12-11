@@ -8,8 +8,9 @@ translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum dise
 type: faq
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
+foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 ethics: [hallucination-risk, trust-calibration]
+assessment: [academic-integrity]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]

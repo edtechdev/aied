@@ -3,8 +3,9 @@ title: "Demystify, Use, Reflect, Assess (DURA): An Experience Report on LLM Inte
 created: "2026-07-02T04:33:04-04:00"
 updated: "2026-09-20T04:00:38-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai, llm, rag]
+assessment: [academic-integrity]
 research_method: [case study]
 discipline: [stem education]
 audience: [instructors, curriculum designers]

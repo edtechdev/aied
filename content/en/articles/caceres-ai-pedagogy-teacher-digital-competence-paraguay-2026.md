@@ -15,11 +15,11 @@ level: [higher ed]
 audience: [instructors, administrators]
 pedagogy: [professional-training]
 technology: [generative-ai, learning-analytics, adaptive-learning]
-assessment: [self-report-measures, formative-assessment]
+assessment: [self-report-measures, formative-assessment, academic-integrity]
 methods: [mixed-methods-research, quantitative-research]
 institutions: [educational-policy-ai]
 ethics: [privacy]
-foundations: [ai-literacy, teacher-ai-competency, academic-integrity]
+foundations: [ai-literacy, teacher-ai-competency]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -1,11 +1,12 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-11T10:05:00-05:00"
-source_updated: "2026-12-11T10:05:00-05:00"
+updated: "2026-12-11T11:55:55-05:00"
+source_updated: "2026-12-11T11:55:55-05:00"
 type: concept
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
+foundations: [ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
+assessment: [academic-integrity]
 audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 ai_assist:
@@ -136,6 +137,10 @@ Literacy grows through practice that requires judgment, and the designs that pro
 What develops is not a single ladder. [[guo-ai-literacy-developmental-paces-2026|Guo, Ali and Wong]] order K-12 practice from sensory play and stories through analogy and tangible artifacts, participatory simulation, and team projects, presenting that order as a roadmap inferred across cohorts rather than a demonstrated sequence. [[zhang-ai-literacy-continuum-agentic-2026|Zhang et al.]] propose instead that what develops is the demand a context places on the learner, so a course sequences configurations of demand and not stages of attainment.
 
 Motivation and stance travel with skill. Across 2,086 secondary students in a year-long AI curriculum, those who entered or stayed in a self-determined motivational profile gained most ([[liang-ai-learning-motivation-sdt-2026|Liang et al., 2026]]); among 320 undergraduates, instruction on model limits, critical evaluation and ethics beat skills-based prompting instruction on an objectively scored image task, 9.21 against 7.69 ([[yu-designing-ai-literacy-self-determination-2026|Yu, Lin and Chen, 2026]]). Use arrives earlier than caution: in an exact-age sample of 1,598 students, use rose each year from 12 to 17 while perceived reliability did not move ([[cuenca-rodriguez-genai-use-caution-trajectories-2026|Cuenca-Rodriguez et al., 2026]]).
+
+Three program designs show what a course built this way looks like. [[dumancic-tool-to-method-ai-literacy-history-2026|Dumančič and Stickle (2026)]] ran a 14-week Russian history course as a three-module arc — an essay written without AI, guided experimentation with the tool as a thinking partner, then an optional-use comparative essay — and 15 students moved from hesitant or uncritical use toward task-specific use. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] put a chatbot on the periphery of 13 writing sections (654 students) through peer review, AI review and reflection. [[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay, Cutcliffe and Mears]] describe the same translation at scale for a mostly online university: four non-sequential modules built from UNESCO's student framework, documented as a design case rather than tested.
+
+Where no course exists, students improvise. Of 417 allied health undergraduates at one Ghanaian university, 76.3% reported no prior training in responsible AI use and 40.8% called the guidance they got from staff inadequate ([[ago-prompt-literacy-allied-health-2026|Ago, Kwao and Quranchie, 2026]]).
 
 Two findings bound what instruction can claim. A two-hour workshop changed how French eighth and ninth graders regulated prompts two days later, which is a regulatory stance rather than evidence of durability ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]). And a multi-turn sycophancy study found that a prompting and AI-literacy intervention did not stop participants' own errors being carried into the model's advice or their final answers, though it did reduce positional mimicry; baseline accuracy, not the training, predicted how well people finished.
 

@@ -12,9 +12,9 @@ level: [undergraduate]
 audience: [instructors, researchers, administrators]
 pedagogy: [student-ai-interaction, scaffolding]
 technology: [generative-ai, llm, conversational-ai]
-assessment: [learning-gains]
+assessment: [learning-gains, academic-integrity]
 methods: [rct]
-foundations: [human-ai-collaboration, cognitive-offloading, academic-integrity]
+foundations: [human-ai-collaboration, cognitive-offloading]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

@@ -4,7 +4,6 @@ doi: "10.53761/801ryw41"
 created: "2026-08-20T08:20:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai]
 research_method: [policy analysis]
 level: [higher ed]
@@ -14,6 +13,7 @@ audience: [policymakers, administrators, institutions]
 page_kind: [framework]
 methods: [qualitative-research]
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Adarkwah et al. (2026) conduct a [[qualitative-research|qualitative]] policy analysis of [[generative-ai|generative AI]] (GenAI) policies at 30 highly ranked universities (by 2024 QS rankings) across the top ten countries for AI preparedness, evaluating them through UNESCO's eight-component GenAI framework. The findings reveal significant disparities in policy robustness: core [[ethics|ethical]] and [[governance|governance]] principles are widely embraced, yet critical issues of [[inclusive-learning|inclusion]], [[equity-in-ai-education|equity]], and [[sustainability|sustainability]] — such as internet access, gender parity in AI, and environmental impact — are often overlooked. Nordic countries and New Zealand cover UNESCO's elements more fully than some higher-ranked AI Preparedness Index (AIPI) countries, demonstrating that AIPI ranking does not guarantee strong GenAI [[educational-policy-ai|educational AI policy]]. Notably, no public policies were found for German universities or Tallinn University of Technology. The study urges higher education leaders to develop more inclusive, future-oriented [[higher-ed|higher education]] policies integrating social equity, interdisciplinary experimentation, and sustainability.

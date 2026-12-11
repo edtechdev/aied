@@ -8,9 +8,9 @@ source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
-assessment: [ai-feedback-quality, automated-essay-scoring, peer-assessment]
+assessment: [ai-feedback-quality, automated-essay-scoring, peer-assessment, academic-integrity]
 discipline: [language learning, writing education]
 level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]

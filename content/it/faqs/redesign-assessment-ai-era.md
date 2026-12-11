@@ -7,8 +7,7 @@ connected_faqs: [should-we-use-ai-detectors, reduce-ai-cheating, writing-instruc
 audience: [instructors, assessment designers]
 connected_videos: [authentic-assessment-ai]
 connected_podcasts: [photo-at-the-finish-line]
-foundations: [academic-integrity]
-assessment: [assessment, assessment-validity, authentic-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

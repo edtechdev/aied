@@ -8,7 +8,7 @@ published: "2026-08-21"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B49A-99-29312
 doi: "10.18260/B49A-99-29312"
-foundations: [ai-literacy, critical-thinking, human-ai-collaboration, academic-integrity]
+foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, self-directed-learning, project-based-learning]
 technology: [generative-ai, llm, rag, visualization, prompt-engineering]
 ethics: [hallucination-risk, ai-use-disclosure]
@@ -19,6 +19,7 @@ audience: [instructors, researchers, librarians]
 sources: ['raw/papers/maitra-next-gen-literature-reviews-ai-guide-2026.md']
 confidence: low
 methods: [qualitative-research, design-based-research, ai-assisted-educational-research]
+assessment: [academic-integrity]
 source_depth: full text
 contributors: [editor]
 ai_assist:

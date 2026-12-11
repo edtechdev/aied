@@ -3,8 +3,9 @@ title: "Confident yet Concerned: Inconsistencies in Computing Students' Attitude
 created: "2026-06-18T04:33:04-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [student-engagement]
+assessment: [academic-integrity]
 research_method: [survey]
 audience: [learners]
 level: [higher ed]

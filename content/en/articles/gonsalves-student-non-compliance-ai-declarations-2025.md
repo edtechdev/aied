@@ -3,9 +3,8 @@ title: "Addressing student non-compliance in AI use declarations: implications f
 created: "2026-08-27T11:15:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure]
 level: [higher ed]
 sources: ['raw/papers/gonsalves-student-non-compliance-ai-declarations-2025.md']

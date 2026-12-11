@@ -13,9 +13,9 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment]
+assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 audience: [learners]
 level: [higher ed]

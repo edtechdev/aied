@@ -3,12 +3,13 @@ title: "Innramming av AI-bruk for elever"
 created: "2026-10-27T17:08:00-04:00"
 connected_faqs: [course-ai-policy]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: "concepts/framing-ai-use-for-students"
 source_updated: "2026-11-18T16:50:00-05:00"
 updated: "2026-11-23T17:44:00-05:00"

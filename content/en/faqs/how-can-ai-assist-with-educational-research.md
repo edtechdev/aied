@@ -5,10 +5,10 @@ updated: "2026-11-13T00:25:09-05:00"
 weight: 72
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, reporting-interpreting-aied-research, research-gaps-aied, equity-ethics-pedagogical-safety-research]
-foundations: [academic-integrity, ai-literacy, human-ai-collaboration]
+foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students]
 methods: [research-methods-aied, meta-analysis-systematic-review, qualitative-research, ai-assisted-educational-research]
-assessment: [assessment-validity, educational-measurement]
+assessment: [assessment-validity, educational-measurement, academic-integrity]
 ethics: [ai-use-disclosure, hallucination-risk, privacy]
 research_method: [literature review]
 audience: [researchers, instructors]

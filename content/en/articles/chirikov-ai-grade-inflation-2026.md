@@ -3,9 +3,8 @@ title: "Artificial Intelligence and Grade Inflation"
 created: "2026-09-02T04:31:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, summative-assessment]
+assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, summative-assessment, academic-integrity]
 methods: [quantitative-research]
 research_method: [quasi-experiment]
 audience: [instructors, administrators, researchers, policymakers]

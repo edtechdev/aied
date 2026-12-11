@@ -3,8 +3,8 @@ title: "Правовые вопросы и риски"
 updated: "2026-12-10T22:09:14-05:00"
 created: "2026-10-13T14:59:00-04:00"
 type: concept
-foundations: [academic-integrity, reducing-ai-misuse]
-assessment: [ai-detection, assessment-validity, remote-proctoring]
+foundations: [reducing-ai-misuse]
+assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]
 ethics: [accessibility, ai-use-disclosure, equity-in-ai-education, hallucination-risk, privacy]
 pedagogy: [professional-training]

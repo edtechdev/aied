@@ -16,9 +16,10 @@ audience: [instructors, administrators]
 pedagogy: [sociocultural-learning, pedagogy]
 technology: [generative-ai]
 methods: [qualitative-research]
-foundations: [curriculum-design, ai-literacy, academic-integrity, teacher-role]
+foundations: [curriculum-design, ai-literacy, teacher-role]
 institutions: [educational-policy-ai, institutional-ai-infrastructure]
 ethics: [digital-divide, equity-in-ai-education, global-south]
+assessment: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

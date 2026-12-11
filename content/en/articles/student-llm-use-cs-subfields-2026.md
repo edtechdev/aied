@@ -12,10 +12,10 @@ level: [higher ed]
 audience: [instructors, researchers]
 pedagogy: [self-regulated-learning, metacognition, help-seeking, problem-solving, student-ai-interaction, scaffolding]
 technology: [llm, prompt-engineering, generative-ai]
-assessment: [self-report-measures]
+assessment: [self-report-measures, academic-integrity]
 methods: [quantitative-research]
 ethics: [trust-calibration, hallucination-risk, ai-use-disclosure]
-foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
+foundations: [ai-literacy, human-ai-collaboration]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

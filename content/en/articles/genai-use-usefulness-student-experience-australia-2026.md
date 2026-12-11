@@ -4,9 +4,10 @@ doi: "10.1016/j.caeo.2026.100347"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:23:28-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai]
 ethics: [equity-in-ai-education, trust]
+assessment: [academic-integrity]
 research_method: [survey]
 audience: [instructors, administrators]
 level: [higher ed]

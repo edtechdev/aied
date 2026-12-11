@@ -10,9 +10,9 @@ source_url: https://osf.io/preprints/edarxiv/h982u_v1/
 doi: 10.35542/osf.io/h982u_v1
 evidence_context: educational
 confidence: medium
-foundations: [academic-integrity, agency]
+foundations: [agency]
 technology: [generative-ai]
-assessment: [assessment-validity, evaluative-judgment, process-oriented-assessment, summative-assessment, authentic-assessment]
+assessment: [assessment-validity, evaluative-judgment, process-oriented-assessment, summative-assessment, authentic-assessment, academic-integrity]
 pedagogy: [metacognition, self-regulated-learning]
 ethics: [equity-in-ai-education]
 research_method: [theoretical analysis]

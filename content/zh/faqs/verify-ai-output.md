@@ -4,8 +4,9 @@ created: "2026-09-22T19:41:47-04:00"
 updated: "2026-11-29T01:10:00-05:00"
 weight: 65
 type: faq
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
+foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 ethics: [hallucination-risk, trust-calibration]
+assessment: [academic-integrity]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]

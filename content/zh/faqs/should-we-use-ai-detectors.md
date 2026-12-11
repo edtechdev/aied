@@ -4,10 +4,9 @@ created: "2026-09-22T19:42:07-04:00"
 updated: "2026-11-29T04:35:00-05:00"
 type: faq
 weight: 85
-foundations: [academic-integrity]
 connected_podcasts: [design-dont-detect]
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
-assessment: [ai-detection, assessment-validity]
+assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 audience: [instructors, administrators, assessment professionals]

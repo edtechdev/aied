@@ -4,9 +4,9 @@ doi: "10.1177/0092055X261478622"
 created: "2026-09-12T08:05:00-04:00"
 updated: "2026-11-17T12:05:00-05:00"
 type: article
-foundations: [academic-integrity, ai-literacy, teacher-role]
+foundations: [ai-literacy, teacher-role]
 pedagogy: [student-ai-interaction]
-assessment: [assessment, feedback]
+assessment: [assessment, feedback, academic-integrity]
 methods: [mixed-methods-research]
 research_method: [survey, interviews]
 audience: [instructors, learners]

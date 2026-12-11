@@ -4,9 +4,9 @@ doi: "10.1016/j.caeai.2026.100609"
 created: "2026-08-10T17:08:30-04:00"
 updated: "2026-09-20T06:30:22-04:00"
 type: article
-foundations: [academic-integrity, agentic-ai, ai-education]
+foundations: [agentic-ai, ai-education]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm]
-assessment: [assessment, assessment-validity]
+assessment: [assessment, assessment-validity, academic-integrity]
 research_method: [theoretical analysis]
 sources: ['raw/papers/coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene.md']
 confidence: high

@@ -1,9 +1,8 @@
 ---
 title: Nadzór zdalny nad egzaminami (Remote Proctoring)
 type: concept
-foundations: [academic-integrity]
 pedagogy: [online-teaching-and-learning]
-assessment: [process-oriented-assessment, remote-proctoring, summative-assessment]
+assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
 ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high

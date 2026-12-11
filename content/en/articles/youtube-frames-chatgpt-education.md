@@ -3,10 +3,11 @@ title: "How YouTube Frames ChatGPT Use in Education: An Epistemic Network Analys
 created: "2026-07-10T04:33:04-04:00"
 updated: "2026-09-19T08:49:57-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, teacher-role]
+foundations: [ai-literacy, teacher-role]
 pedagogy: [scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, learning-analytics]
 methods: [qualitative-research, network-analysis]
+assessment: [academic-integrity]
 audience: [learners, instructors]
 level: [higher ed]
 sources: ['raw/papers/2607.08698.md']

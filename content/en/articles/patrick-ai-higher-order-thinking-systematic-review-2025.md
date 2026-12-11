@@ -12,11 +12,11 @@ audience: [instructors, learners, researchers, administrators]
 level: [higher ed, undergraduate, graduate]
 pedagogy: [experiential-learning, metacognition, problem-solving, self-directed-learning, student-ai-interaction, student-experience]
 technology: [generative-ai, llm, conversational-ai, personalized-learning]
-assessment: [authentic-assessment, oral-assessment, feedback, self-report-measures]
+assessment: [authentic-assessment, oral-assessment, feedback, self-report-measures, academic-integrity]
 methods: [meta-analysis-systematic-review, qualitative-research]
 institutions: [educational-policy-ai, governance]
 ethics: [hallucination-risk, bias-mitigation, privacy]
-foundations: [academic-integrity, critical-thinking, ai-literacy, cognitive-offloading, teacher-role, human-ai-collaboration]
+foundations: [critical-thinking, ai-literacy, cognitive-offloading, teacher-role, human-ai-collaboration]
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free

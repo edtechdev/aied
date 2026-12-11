@@ -4,10 +4,10 @@ doi: "10.1007/s40979-026-00233-x"
 created: "2026-09-18T05:10:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, framing-ai-use-for-students, ai-literacy, teacher-ai-competency]
+foundations: [framing-ai-use-for-students, ai-literacy, teacher-ai-competency]
 pedagogy: [pedagogy]
 technology: [generative-ai, edtech-platform]
-assessment: [assessment, assessment-validity, ai-detection]
+assessment: [assessment, assessment-validity, ai-detection, academic-integrity]
 methods: [qualitative-research]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, equity-in-ai-education, privacy]

@@ -4,10 +4,10 @@ doi: "10.1007/s40979-026-00229-7"
 created: "2026-09-18T04:11:33-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse]
+foundations: [reducing-ai-misuse]
 pedagogy: [anxiety-and-stress, online-teaching-and-learning, professional-training, well-being]
 technology: [edtech-platform, learning-analytics]
-assessment: [assessment-validity, remote-proctoring, summative-assessment]
+assessment: [assessment-validity, remote-proctoring, summative-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 institutions: [governance, regulation]
 ethics: [digital-divide, equity-in-ai-education, privacy]

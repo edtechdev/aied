@@ -6,8 +6,8 @@ translation_of: "concepts/legal-issues-and-risks"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
-foundations: [academic-integrity, reducing-ai-misuse]
-assessment: [ai-detection, assessment-validity, remote-proctoring]
+foundations: [reducing-ai-misuse]
+assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]
 ethics: [accessibility, ai-use-disclosure, equity-in-ai-education, hallucination-risk, privacy]
 pedagogy: [professional-training]

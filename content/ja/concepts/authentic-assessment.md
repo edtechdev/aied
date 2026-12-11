@@ -4,10 +4,9 @@ created: "2026-10-10T22:04:01-04:00"
 updated: "2026-12-10T20:28:30-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
-foundations: [academic-integrity]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment, academic-integrity]
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment

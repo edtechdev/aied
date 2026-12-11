@@ -7,8 +7,8 @@ connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, address
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
 weight: 88
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 contributors: [editor]
 translation_of: faqs/reduce-ai-cheating
 source_updated: "2026-11-29T09:15:00-05:00"

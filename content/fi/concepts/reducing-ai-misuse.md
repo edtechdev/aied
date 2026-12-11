@@ -3,10 +3,10 @@ title: Tekoälyn väärinkäytön vähentäminen
 created: "2026-10-27T16:45:36-04:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]
 technology: [generative-ai, prompt-engineering]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
 source_updated: "2026-11-20T07:49:27-05:00"

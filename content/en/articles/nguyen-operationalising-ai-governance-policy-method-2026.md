@@ -8,9 +8,9 @@ authors: ["Nguyen, H. N."]
 venue: "MethodsX"
 doi: "10.1016/j.mex.2026.104063"
 evidence_context: educational
-foundations: [ai-education, academic-integrity]
+foundations: [ai-education]
 technology: [generative-ai]
-assessment: [assessment-validity]
+assessment: [assessment-validity, academic-integrity]
 ethics: [privacy, ai-use-disclosure, guardrails]
 institutions: [governance, educational-policy-ai, institutional-ai-infrastructure]
 research_method: [system development]

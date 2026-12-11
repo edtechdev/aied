@@ -10,7 +10,8 @@ level: [k 12, secondary]
 audience: [administrators, instructors, researchers, policymakers]
 technology: [generative-ai, llm, conversational-ai]
 pedagogy: [student-ai-interaction]
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [academic-integrity]
 confidence: medium
 sources: ['raw/papers/chen-cheating-second-year-chatbots-2026.md']
 source_url: "https://doi.org/10.1007/s11423-026-10587-1"

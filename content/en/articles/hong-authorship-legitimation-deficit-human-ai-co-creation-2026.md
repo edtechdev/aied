@@ -10,10 +10,11 @@ page_kind: [framework]
 research_method: [theoretical analysis]
 discipline: [arts education, design education]
 audience: [researchers, instructors]
-foundations: [agency, human-ai-collaboration, academic-integrity, theory-development-aied]
+foundations: [agency, human-ai-collaboration, theory-development-aied]
 pedagogy: [creativity]
 technology: [generative-ai]
 ethics: [ethics, ai-use-disclosure]
+assessment: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

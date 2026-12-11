@@ -3,10 +3,10 @@ title: "AI in Particle Physics Education: Research Problems and Foundational Ski
 created: "2026-09-11T09:20:00-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article
-foundations: [academic-integrity, cognitive-offloading, curriculum-design]
+foundations: [cognitive-offloading, curriculum-design]
 pedagogy: [problem-solving, transfer-of-learning]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity]
+assessment: [assessment, assessment-validity, academic-integrity]
 sources: ['raw/papers/2609.05719.md']
 confidence: high
 research_method: [case study, survey]

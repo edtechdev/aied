@@ -3,9 +3,8 @@ title: "Revisiting the Performance of Generative Artificial Intelligence on Intr
 created: "2026-08-18T09:20:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, llm]
-assessment: [automated-assessment]
+assessment: [automated-assessment, academic-integrity]
 methods: [benchmark]
 audience: [assessment designers, instructors, researchers]
 discipline: [cs education]

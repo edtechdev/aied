@@ -3,8 +3,9 @@ connected_resources: [pressing-prompts, teacherserver]
 title: Высшее образование
 created: "2026-10-13T14:43:00-04:00"
 type: concept
-foundations: [academic-integrity, ai-education, educational-development]
+foundations: [ai-education, educational-development]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]

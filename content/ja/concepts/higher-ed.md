@@ -3,8 +3,9 @@ title: 高等教育
 created: "2026-10-10T22:38:05-04:00"
 updated: "2026-12-10T20:20:36-05:00"
 type: concept
-foundations: [academic-integrity, ai-education, educational-development]
+foundations: [ai-education, educational-development]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]

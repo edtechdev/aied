@@ -4,9 +4,9 @@ doi: "10.1007/s10805-026-09729-0"
 created: "2026-09-17T20:55:00-04:00"
 updated: "2026-09-19T07:16:01-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse, critical-thinking]
+foundations: [reducing-ai-misuse, critical-thinking]
 technology: [generative-ai, prompt-engineering]
-assessment: [assessment, assessment-validity, summative-assessment, ai-detection, authentic-assessment, learning-gains]
+assessment: [assessment, assessment-validity, summative-assessment, ai-detection, authentic-assessment, learning-gains, academic-integrity]
 ethics: [hallucination-risk, ai-misuse-learning-harm, trust]
 institutions: [educational-policy-ai, governance]
 pedagogy: [prior-knowledge, creativity]

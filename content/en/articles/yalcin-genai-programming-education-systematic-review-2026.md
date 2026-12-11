@@ -5,10 +5,10 @@ updated: "2026-09-25T21:52:24-04:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70341"
-foundations: [academic-integrity, teacher-role]
+foundations: [teacher-role]
 pedagogy: [scaffolding]
 technology: [generative-ai, llm]
-assessment: [feedback]
+assessment: [feedback, academic-integrity]
 methods: [meta-analysis-systematic-review]
 ethics: [ai-misuse-learning-harm]
 research_method: [literature review]

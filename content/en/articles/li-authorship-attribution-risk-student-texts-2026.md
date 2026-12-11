@@ -9,7 +9,7 @@ evidence_context: educational
 technology: [educational-nlp, generative-ai, llm]
 methods: [quantitative-research]
 ethics: [privacy]
-foundations: [academic-integrity]
+assessment: [academic-integrity]
 discipline: [cs education]
 level: [higher ed]
 audience: [researchers, educational technology developers, instructional designers]

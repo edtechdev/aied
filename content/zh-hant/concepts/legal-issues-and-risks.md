@@ -12,8 +12,8 @@ ai_assist:
     date: "2026-12-09"
     agent: hermes-agent
 type: concept
-foundations: [academic-integrity, reducing-ai-misuse]
-assessment: [ai-detection, assessment-validity, remote-proctoring]
+foundations: [reducing-ai-misuse]
+assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]
 ethics: [accessibility, ai-use-disclosure, equity-in-ai-education, hallucination-risk, privacy]
 pedagogy: [professional-training]

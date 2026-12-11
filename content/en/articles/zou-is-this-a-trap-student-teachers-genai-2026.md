@@ -4,10 +4,9 @@ doi: "10.14742/ajet.10549"
 created: "2026-09-14T05:10:00-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [self-efficacy, sociocultural-learning, student-engagement]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [mixed-methods-research]
 ethics: [ai-use-disclosure]
 research_method: [survey, interviews, thematic analysis]

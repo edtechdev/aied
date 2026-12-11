@@ -20,11 +20,12 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [teacher-role, teacher-ai-competency, academic-integrity]
+foundations: [teacher-role, teacher-ai-competency]
 technology: [technology-acceptance-model, generative-ai]
 institutions: [educational-policy-ai, change-management]
 methods: [qualitative-research]
 ethics: [ethics]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Stalboerger, Marshall, Manning and Hong interviewed 22 full-time faculty members in one college of education at a large public R1 university in the Southeastern United States in Fall 2024, then re-interviewed 12 of them (54.5% retention rate) in Fall 2025 and compared each person's two accounts. The modal movement was from conceptual exploration to practical integration, from cautious curiosity to conditional confidence, and from monitoring student use to guiding responsible use — but two participants became more critical of AI over the year and one reported no meaningful change. The within-person design is what makes the page worth reading: acceptance can move backward as faculty learn more.

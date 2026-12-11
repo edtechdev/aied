@@ -20,10 +20,9 @@ ai_assist:
     date: "2026-11-02"
     agent: hermes-agent
 source_depth: full text
-foundations: [academic-integrity]
 pedagogy: [scaffolding, student-engagement]
 technology: [generative-ai, llm]
-assessment: [feedback]
+assessment: [feedback, academic-integrity]
 methods: [meta-analysis-systematic-review]
 ---
 

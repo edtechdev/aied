@@ -9,10 +9,10 @@ published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41701
 doi: "10.14434/jotlt.v12i1.41701"
-foundations: [academic-integrity, ai-literacy, human-ai-collaboration]
+foundations: [ai-literacy, human-ai-collaboration]
 pedagogy: [constructivist, scaffolding, self-efficacy]
 technology: [generative-ai, llm]
-assessment: [self-report-measures]
+assessment: [self-report-measures, academic-integrity]
 research_method: [survey]
 discipline: [cs education, engineering education]
 level: [undergraduate]

@@ -15,11 +15,11 @@ level: [undergraduate]
 audience: [instructors, assessment designers]
 pedagogy: [self-regulated-learning]
 technology: [generative-ai, llm]
-assessment: [assessment, self-report-measures]
+assessment: [assessment, self-report-measures, academic-integrity]
 methods: [mixed-methods-research]
 institutions: [educational-policy-ai]
 ethics: [ai-use-disclosure]
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

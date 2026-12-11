@@ -8,10 +8,9 @@ translation_note: "Traducere automată a acestei pagini în limba engleză, înc
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
-foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high

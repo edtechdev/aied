@@ -3,10 +3,11 @@ title: Dhana Potofu Kuhusu AI
 created: "2026-10-13T05:30:00-04:00"
 updated: "2026-12-10T23:29:08-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
+foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
 technology: [generative-ai]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]

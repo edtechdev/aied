@@ -4,8 +4,9 @@ title: "Enseignement supérieur"
 created: "2026-08-09T10:44:35-04:00"
 updated: "2026-12-08T16:28:35-05:00"
 type: concept
-foundations: [academic-integrity, ai-education, educational-development]
+foundations: [ai-education, educational-development]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]

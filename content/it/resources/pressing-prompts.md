@@ -6,9 +6,10 @@ summary: "Attività e risorse di istruzione superiore ad accesso aperto per porr
 url: https://pressingprompts.org/
 author: "Hannah Rozear, Remi Kalir and Aria Chernik"
 author_url: https://pressingprompts.org/about
-foundations: [ai-literacy, critical-thinking, academic-integrity]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy, inquiry-based-learning, collaborative-learning]
 ethics: [sustainability, digital-divide]
+assessment: [academic-integrity]
 resource_type: [collection of activities]
 access: [free]
 license: "CC BY-NC-SA 4.0"

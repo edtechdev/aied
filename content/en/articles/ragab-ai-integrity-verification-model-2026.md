@@ -20,8 +20,8 @@ ai_assist:
     date: "2026-11-09"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [academic-integrity, ai-education]
-assessment: [assessment, authentic-assessment, assessment-validity, remote-proctoring, ai-detection]
+foundations: [ai-education]
+assessment: [assessment, authentic-assessment, assessment-validity, remote-proctoring, ai-detection, academic-integrity]
 institutions: [governance, educational-policy-ai]
 ---
 > **Synthesis:** Ragab (2026) argues that [[academic-integrity|academic integrity]] now depends less on catching AI-assisted cheating than on verifying independently what a graduate can actually do. The study is a conceptual analysis built on a thematic, non-systematic review of literature on AI misuse, student motivation, online [[assessment|assessment]] risk and detection limits, and it proposes the AI Academic Integrity Verification Model: responsible [[educational-policy-ai|AI policies]], proportionate monitoring with human review, [[authentic-assessment|authentic assessment]], and secure supervised competency assessments at entry, at designated points of degree progression, at the end of each academic year and before graduation. Its case against relying on detection is the false-positive evidence — across 91 TOEFL essays by non-native English writers, seven GPT detectors averaged a 61.22% false-positive rate, 19% of essays were flagged by all seven and 97% by at least one. Ragab defines AI-assisted cheating as AI use that violates institutional policy, misrepresents independent student knowledge or effort, or conceals unauthorized assistance, distinguishing it from responsible use that supports learning without replacing required intellectual work. The model is offered for in-person and online institutions alike, and the author states that it requires empirical evaluation.

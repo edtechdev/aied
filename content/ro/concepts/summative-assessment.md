@@ -6,8 +6,7 @@ translation_of: "concepts/summative-assessment"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
-foundations: [academic-integrity]
-assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
+assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement, academic-integrity]
 level: [higher ed, k 12]
 page_kind: [evaluation]
 confidence: high

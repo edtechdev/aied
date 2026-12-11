@@ -4,10 +4,10 @@ doi: "10.1080/07294360.2025.2476513"
 created: "2026-08-15T19:02:13-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
+foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition, self-regulated-learning, student-engagement]
 technology: [generative-ai, prompt-engineering]
-assessment: [feedback, formative-assessment]
+assessment: [feedback, formative-assessment, academic-integrity]
 research_method: [theoretical analysis]
 audience: [instructors, learners]
 level: [higher ed]

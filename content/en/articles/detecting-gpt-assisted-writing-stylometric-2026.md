@@ -12,10 +12,10 @@ discipline: [writing education]
 level: [higher ed]
 audience: [instructors, researchers]
 technology: [machine-learning, llm, educational-nlp]
-assessment: [ai-detection, assessment-validity, educational-measurement]
+assessment: [ai-detection, assessment-validity, educational-measurement, academic-integrity]
 methods: [quantitative-research, research-methods-aied]
 ethics: [explainable-ai, bias-mitigation, differential-effects-across-learner-groups]
-foundations: [academic-integrity, reducing-ai-misuse, limitations-in-aied-research]
+foundations: [reducing-ai-misuse, limitations-in-aied-research]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

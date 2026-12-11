@@ -6,10 +6,10 @@ type: article
 authors: ["Brent A. Anders", "Anait Akopyan"]
 venue: "arXiv preprint (cs.CY)"
 evidence_context: educational
-foundations: [teacher-role, ai-literacy, academic-integrity]
+foundations: [teacher-role, ai-literacy]
 pedagogy: [professional-training]
 technology: [generative-ai]
-assessment: [assessment, feedback]
+assessment: [assessment, feedback, academic-integrity]
 methods: [qualitative-research]
 institutions: [change-management]
 discipline: [english education]

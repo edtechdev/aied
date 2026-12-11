@@ -4,10 +4,10 @@ created: "2026-08-12T19:08:47-04:00"
 updated: "2026-12-09T03:41:37-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
 source_updated: "2026-12-04T10:35:49-05:00"

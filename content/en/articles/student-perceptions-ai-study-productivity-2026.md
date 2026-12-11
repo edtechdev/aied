@@ -3,9 +3,9 @@ title: "Students' Perceptions of Artificial Intelligence Tools for Study Product
 type: article
 created: "2026-09-17T09:40:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
+foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 technology: [generative-ai]
-assessment: [learning-gains, self-report-measures]
+assessment: [learning-gains, self-report-measures, academic-integrity]
 sources: ['raw/papers/student-perceptions-ai-study-productivity-2026.md']
 confidence: high
 research_method: [survey]

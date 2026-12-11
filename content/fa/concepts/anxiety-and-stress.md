@@ -6,10 +6,9 @@ translation_of: "concepts/anxiety-and-stress"
 source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
-foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
 technology: [affective-computing]
-assessment: [remote-proctoring]
+assessment: [remote-proctoring, academic-integrity]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]

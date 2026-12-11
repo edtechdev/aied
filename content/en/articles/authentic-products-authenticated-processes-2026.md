@@ -4,9 +4,9 @@ doi: "10.1080/02602938.2026.2695376"
 created: "2026-08-03T04:33:04-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai, llm]
-assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, academic-integrity]
 audience: [instructors]
 research_method: [theoretical analysis]
 level: [higher ed]

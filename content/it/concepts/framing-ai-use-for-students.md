@@ -3,13 +3,14 @@ title: Inquadrare l'uso dell'IA per gli studenti
 created: "2026-10-14T21:55:00-04:00"
 updated: "2026-12-10T20:01:01-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [collaborative-learning, motivation]
 connected_faqs: [course-ai-policy]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"

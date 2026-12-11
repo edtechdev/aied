@@ -3,9 +3,10 @@ title: "The LLM Fallacy: Misattribution in AI-Assisted Cognitive Workflows"
 created: "2026-05-07T04:33:04-04:00"
 updated: "2026-09-18T19:55:59-04:00"
 type: article
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, rag]
+assessment: [academic-integrity]
 research_method: [theoretical analysis]
 level: [k 12, higher ed]
 sources: ['raw/papers/kim-llm-fallacy-misattribution-2026.md']

@@ -8,9 +8,9 @@ published: "2026-12-05"
 venue: "EdArXiv preprint"
 source_url: "https://doi.org/10.35542/osf.io/stpr9_v1"
 doi: "10.35542/osf.io/stpr9_v1"
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 ethics: [ai-use-disclosure]
-assessment: [assessment, evaluative-judgment, assessment-validity]
+assessment: [assessment, evaluative-judgment, assessment-validity, academic-integrity]
 institutions: [educational-policy-ai]
 methods: [qualitative-research]
 research_method: [literature review]

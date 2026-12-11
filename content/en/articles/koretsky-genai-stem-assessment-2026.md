@@ -7,10 +7,10 @@ sources: ['raw/papers/koretsky-genai-stem-assessment-2026.md']
 source_url: 'https://doi.org/10.1186/s40594-026-00648-5'
 doi: "10.1186/s40594-026-00648-5"
 confidence: high
-foundations: [academic-integrity, ai-literacy, human-ai-collaboration]
+foundations: [ai-literacy, human-ai-collaboration]
 pedagogy: [pedagogy, situated-learning]
 technology: [generative-ai, llm, human-in-the-loop-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, process-oriented-assessment, oral-assessment, automated-assessment, formative-assessment, summative-assessment, feedback, ai-feedback-quality, evaluative-judgment]
+assessment: [assessment, assessment-validity, authentic-assessment, process-oriented-assessment, oral-assessment, automated-assessment, formative-assessment, summative-assessment, feedback, ai-feedback-quality, evaluative-judgment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 institutions: [educational-policy-ai, governance]
 ethics: [equity-in-ai-education, accessibility]

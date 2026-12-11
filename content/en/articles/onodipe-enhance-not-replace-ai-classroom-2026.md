@@ -25,10 +25,10 @@ ai_assist:
     date: "2026-11-14"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [ai-education, ai-literacy, academic-integrity]
+foundations: [ai-education, ai-literacy]
 pedagogy: [student-engagement, student-ai-interaction, scaffolding]
 technology: [generative-ai, llm]
-assessment: [oral-assessment, formative-assessment, self-report-measures]
+assessment: [oral-assessment, formative-assessment, self-report-measures, academic-integrity]
 methods: [mixed-methods-research, quantitative-research]
 ethics: []
 ---

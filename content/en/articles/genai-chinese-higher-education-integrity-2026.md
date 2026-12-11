@@ -4,9 +4,10 @@ doi: "10.1016/j.caeo.2026.100397"
 created: "2026-08-16T10:19:32-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article
-foundations: [academic-integrity, agency, critical-thinking, philosophy-of-ai-in-education]
+foundations: [agency, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
 methods: [qualitative-research]
+assessment: [academic-integrity]
 research_method: [interviews]
 audience: [learners]
 level: [higher ed]

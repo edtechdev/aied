@@ -9,7 +9,7 @@ published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41671
 doi: "10.14434/jotlt.v12i1.41671"
-foundations: [academic-integrity, ai-literacy, human-ai-collaboration, theories-and-frameworks]
+foundations: [ai-literacy, human-ai-collaboration, theories-and-frameworks]
 pedagogy: [scaffolding, student-ai-interaction]
 technology: [generative-ai, llm]
 ethics: [privacy]
@@ -19,6 +19,7 @@ audience: [instructors, instructional designers]
 sources: ['raw/papers/wells-genai-research-assistant-sociology-2026.md']
 confidence: medium
 methods: [quantitative-research]
+assessment: [academic-integrity]
 source_depth: full text
 contributors: [editor]
 ai_assist:

@@ -3,7 +3,6 @@ title: Ansiedad y estrés
 created: "2026-09-28T20:10:55-04:00"
 updated: "2026-12-10T17:54:28-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -27,7 +26,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 technology: [affective-computing]
-assessment: [remote-proctoring]
+assessment: [remote-proctoring, academic-integrity]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]

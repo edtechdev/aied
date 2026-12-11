@@ -4,9 +4,9 @@ doi: "10.1016/j.ssaho.2026.103418"
 created: "2026-09-04T14:13:20-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
-foundations: [academic-integrity, agentic-ai, ai-literacy, educational-development]
+foundations: [agentic-ai, ai-literacy, educational-development]
 technology: [generative-ai, intelligent-tutoring]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ethics]
 audience: [instructors, administrators, researchers, instructional designers]
 level: [higher ed]

@@ -4,9 +4,9 @@ doi: "10.53761/39ey1895"
 created: "2026-08-20T08:40:00-04:00"
 updated: "2026-09-21T11:27:24-04:00"
 type: article
-foundations: [academic-integrity, agency]
+foundations: [agency]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [mixed-methods-research]
 ethics: [ethics]
 research_method: [survey]

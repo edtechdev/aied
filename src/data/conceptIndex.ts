@@ -19,9 +19,9 @@ export const conceptIndex: ConceptSection[] = [
     heading: 'Foundations of AI in education',
     blurb: 'The umbrella view of the field itself: what AI in education is, how it evolved, and the cross-cutting themes (AI literacy, human-AI collaboration, agency) that shape every other strand.',
     groups: [
-      { label: 'Essentials', items: ['ai-education', 'agentic-ai', 'misconceptions', 'framing-ai-use-for-students', 'academic-integrity', 'teacher-role', 'learning-design', 'educational-development'] },
+      { label: 'Essentials', items: ['ai-education', 'agentic-ai', 'misconceptions', 'framing-ai-use-for-students', 'teacher-role', 'learning-design', 'educational-development'] },
       { label: 'AI literacy and competence', items: ['ai-literacy', 'ai-literacy-development', 'critical-ai-literacy', 'teacher-ai-competency', 'information-and-media-literacy'] },
-      { label: 'Over-reliance and misuse', items: ['cognitive-offloading', 'cognitive-surrender', 'reducing-ai-misuse'] },
+      { label: 'Over-reliance and misuse', items: ['cognitive-offloading', 'cognitive-offloading-research', 'cognitive-surrender', 'reducing-ai-misuse'] },
       { label: 'The field', items: ['history-of-aied', 'interpreting-and-applying-aied-research', 'limitations-in-aied-research', 'philosophy-of-ai-in-education', 'theories-and-frameworks', 'theory-development-aied', 'learning-environments-as-systems', 'critiques-of-ai-in-education'] },
       { label: 'Cross-cutting themes', items: ['human-ai-collaboration', 'agency', 'learner-identity', 'design-thinking', 'curriculum-design', 'critical-thinking', 'computational-thinking'] },
     ],
@@ -68,8 +68,9 @@ export const conceptIndex: ConceptSection[] = [
     heading: 'Assessment and measurement',
     blurb: 'How AI both assesses learners and reshapes how we evaluate AI systems and their impact.',
     groups: [
-      { label: 'Assessment and feedback', items: ['assessment', 'evaluative-judgment', 'feedback', 'feedback-literacy', 'ai-feedback-quality', 'formative-assessment', 'summative-assessment', 'authentic-assessment', 'process-oriented-assessment', 'rubrics', 'group-work', 'eportfolio', 'peer-assessment', 'self-assessment', 'oral-assessment', 'automated-assessment', 'automated-essay-scoring', 'automated-question-generation'] },
-      { label: 'Measurement and validity', items: ['assessment-validity', 'psychometrically-aware-ai', 'educational-measurement', 'item-response-theory', 'self-report-measures', 'ai-detection', 'remote-proctoring', 'learning-gains'] },
+      { label: 'Assessment and feedback', items: ['assessment', 'evaluative-judgment', 'feedback', 'feedback-literacy', 'ai-feedback-quality', 'formative-assessment', 'summative-assessment', 'rubrics', 'group-work', 'eportfolio', 'peer-assessment', 'self-assessment', 'oral-assessment', 'automated-assessment', 'automated-essay-scoring', 'automated-question-generation'] },
+      { label: 'Integrity and assessment design', items: ['academic-integrity', 'ai-detection', 'remote-proctoring', 'process-oriented-assessment', 'authentic-assessment'] },
+      { label: 'Measurement and validity', items: ['assessment-validity', 'psychometrically-aware-ai', 'educational-measurement', 'item-response-theory', 'self-report-measures', 'learning-gains'] },
     ],
   },
   {

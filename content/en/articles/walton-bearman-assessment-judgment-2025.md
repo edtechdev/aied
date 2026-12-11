@@ -4,9 +4,9 @@ doi: "10.1080/02602938.2025.2570328"
 created: "2026-08-25T14:00:00-04:00"
 updated: "2026-09-20T06:30:22-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [qualitative-research]
 research_method: [interviews]
 audience: [learners]

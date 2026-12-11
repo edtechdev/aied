@@ -4,7 +4,7 @@ doi: "10.1007/s10734-026-01706-1"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity, philosophy-of-ai-in-education]
+foundations: [philosophy-of-ai-in-education]
 technology: [generative-ai]
 methods: [qualitative-research]
 ethics: [ethics]
@@ -14,6 +14,7 @@ level: [higher ed]
 sources: ['raw/papers/taylor-lacroix-purpose-before-policy-academic-integrity-2026.md']
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Taylor and LaCroix argue that whether [[generative-ai|generative AI]] use constitutes [[academic-integrity|misconduct]] depends on a prior question: what is the university's purpose? Drawing on an historical and rhetorical account of the Anglo-American university, they analyze mission statements from leading university networks to show that rising GenAI-related misconduct reflects *structural incoherence* in the neo-liberal university, where technological enthusiasm, corporate influence, and policy enforcement often conflict. They conclude that universities cannot credibly enforce integrity standards in the age of AI without first ensuring coherence between their stated missions, [[pedagogy|pedagogical practices]], and approaches to emerging [[ai-technologies|technologies]].

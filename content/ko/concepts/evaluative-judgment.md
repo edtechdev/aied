@@ -3,9 +3,9 @@ title: 평가적 판단
 created: "2026-09-10T05:58:00-04:00"
 updated: "2026-12-10T20:54:59-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [assessment-validity, feedback, formative-assessment]
+assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high

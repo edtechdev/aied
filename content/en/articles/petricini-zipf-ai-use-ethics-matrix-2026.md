@@ -6,9 +6,9 @@ updated: "2026-09-20T16:21:35-04:00"
 type: article
 sources: ['raw/papers/petricini-zipf-ai-use-ethics-matrix-2026.md']
 confidence: high
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 ethics: [ethics, ai-use-disclosure, trust-calibration]
-assessment: [assessment, evaluative-judgment]
+assessment: [assessment, evaluative-judgment, academic-integrity]
 technology: [generative-ai]
 level: [higher ed]
 audience: [instructors, instructional designers]

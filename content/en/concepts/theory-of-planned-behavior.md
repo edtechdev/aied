@@ -3,8 +3,8 @@ title: Theory of Planned Behavior
 created: "2026-11-28T14:35:00-05:00"
 updated: "2026-11-28T16:10:00-05:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high

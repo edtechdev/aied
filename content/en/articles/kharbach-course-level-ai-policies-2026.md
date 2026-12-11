@@ -8,9 +8,9 @@ published: "2026-06"
 venue: "Innovations in Learning: A SUNY-Focused Teaching Journal, 1(2)"
 source_url: "https://doi.org/10.69772/iil.13"
 doi: "10.69772/iil.13"
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity]
+assessment: [assessment, assessment-validity, academic-integrity]
 institutions: [governance]
 ethics: [privacy, equity-in-ai-education]
 research_method: [theoretical analysis]

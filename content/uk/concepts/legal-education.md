@@ -3,10 +3,10 @@ title: "Юридична освіта"
 created: "2026-10-13T23:05:00-04:00"
 updated: "2026-11-28T11:00:00-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
+foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, authentic-assessment]
+assessment: [assessment-validity, authentic-assessment, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, ethics]
 discipline: [legal education]

@@ -13,10 +13,9 @@ level: [undergraduate]
 audience: [instructors, researchers]
 technology: [learning-analytics, student-modeling]
 pedagogy: [video-education, self-regulated-learning]
-assessment: [educational-measurement]
+assessment: [educational-measurement, academic-integrity]
 methods: [quantitative-research]
 ethics: [privacy]
-foundations: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

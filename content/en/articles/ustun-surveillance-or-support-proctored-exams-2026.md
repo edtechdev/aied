@@ -18,11 +18,11 @@ ai_assist:
 reviewed_by: [editor]
 pedagogy: [online-teaching-and-learning]
 technology: [machine-learning, sensor-and-gaze-analytics]
-assessment: [remote-proctoring, assessment-validity]
+assessment: [remote-proctoring, assessment-validity, academic-integrity]
 methods: [meta-analysis-systematic-review]
 ethics: [privacy, bias-mitigation]
 institutions: [educational-policy-ai]
-foundations: [academic-integrity, ai-education]
+foundations: [ai-education]
 ---
 
 > **Synthesis:** Ustun, Kayali, Yavuz and Bozkurt review 32 studies of artificial intelligence-supported proctored online examinations (AI-SPOE) from Scopus and Web of Science, pairing PRISMA selection with Leximancer text mining of abstracts and keywords. They map a tool stack running from face, voice and iris verification to gaze and posture analytics and lockdown browsers, and the four integrity mechanisms those tools serve. The verdict is split: authentication and behavior analysis do catch impersonation and cheating, but false positives, lighting and bandwidth failures, [[anxiety-and-stress|test anxiety]] and [[privacy|privacy]] harms fall hardest on students with the least technical and material margin. The review's recommendation is not more surveillance but [[authentic-assessment|alternative assessment]] alongside human-machine hybrid proctoring.

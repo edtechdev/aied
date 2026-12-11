@@ -3,10 +3,10 @@ title: Освітні дослідження з підтримкою ШІ
 created: "2026-10-13T21:42:00-04:00"
 updated: "2026-11-28T11:00:00-05:00"
 type: concept
-foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
+foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
 methods: [research-methods-aied, meta-analysis-systematic-review, qualitative-research, quantitative-research, ai-ed-evaluation, benchmark, mixed-methods-research]
-assessment: [educational-measurement, learning-gains]
+assessment: [educational-measurement, learning-gains, academic-integrity]
 ethics: [ai-use-disclosure, hallucination-risk, trust]
 audience: [researchers, instructors, faculty developers]
 level: [higher ed]

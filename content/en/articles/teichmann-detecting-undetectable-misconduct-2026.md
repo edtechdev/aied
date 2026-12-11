@@ -4,8 +4,7 @@ doi: "10.1080/02602938.2026.2728036"
 created: "2026-09-10T05:52:45-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article
-foundations: [academic-integrity]
-assessment: [ai-detection, assessment-validity]
+assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [ai-use-disclosure, equity-in-ai-education]
 research_method: [policy analysis, theoretical analysis]
 level: [higher ed]

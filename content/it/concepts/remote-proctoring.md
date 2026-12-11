@@ -3,9 +3,8 @@ title: Sorveglianza degli esami a distanza
 created: "2026-10-14T22:00:00-04:00"
 updated: "2026-11-22T11:00:00-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [online-teaching-and-learning]
-assessment: [process-oriented-assessment, remote-proctoring, summative-assessment]
+assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
 ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high

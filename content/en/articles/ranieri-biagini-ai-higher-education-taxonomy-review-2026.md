@@ -12,11 +12,11 @@ audience: [instructors, curriculum designers, faculty developers, administrators
 level: [higher ed]
 pedagogy: [constructivist, scaffolding, pedagogy, student-support-and-success, self-directed-learning]
 technology: [generative-ai, intelligent-tutoring, adaptive-learning, learning-analytics, conversational-ai, machine-learning]
-assessment: [assessment, feedback, automated-assessment, formative-assessment]
+assessment: [assessment, feedback, automated-assessment, formative-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 institutions: [governance, educational-policy-ai, regulation]
 ethics: [equity-in-ai-education, privacy, bias-mitigation, ethics, hallucination-risk, digital-divide]
-foundations: [ai-education, agentic-ai, agency, academic-integrity, human-ai-collaboration, cognitive-offloading, critical-thinking, theories-and-frameworks, theory-development-aied, limitations-in-aied-research]
+foundations: [ai-education, agentic-ai, agency, human-ai-collaboration, cognitive-offloading, critical-thinking, theories-and-frameworks, theory-development-aied, limitations-in-aied-research]
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free

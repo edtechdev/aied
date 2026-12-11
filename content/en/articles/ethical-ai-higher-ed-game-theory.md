@@ -3,10 +3,10 @@ title: "Mathematical Modelling of Ethical AI Use in Higher Education: A Coordina
 created: "2026-05-28T04:33:04-04:00"
 updated: "2026-09-16T15:58:20-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [motivation]
 technology: [generative-ai, llm]
-assessment: [formative-assessment]
+assessment: [formative-assessment, academic-integrity]
 audience: [administrators, instructors]
 research_method: [theoretical analysis]
 level: [higher ed]

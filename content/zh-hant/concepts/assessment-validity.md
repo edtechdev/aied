@@ -16,8 +16,7 @@ connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept
 connected_resources: [vfwa]
-foundations: [academic-integrity]
-assessment: [authentic-assessment, automated-assessment, formative-assessment]
+assessment: [authentic-assessment, automated-assessment, formative-assessment, academic-integrity]
 ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]

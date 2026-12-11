@@ -4,10 +4,10 @@ created: "2026-10-13T20:01:00-04:00"
 connected_faqs: [reducing-over-reliance, course-ai-policy, verify-ai-output, group-work-ai]
 weight: 68
 type: faq
-foundations: [academic-integrity, cognitive-offloading, learning-design]
+foundations: [cognitive-offloading, learning-design]
 pedagogy: [community-of-inquiry, online-teaching-and-learning, self-regulated-learning, student-engagement]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [meta-analysis-systematic-review, rct, mixed-methods-research, design-based-research]
 ethics: [guardrails]
 audience: [instructors, instructional designers]

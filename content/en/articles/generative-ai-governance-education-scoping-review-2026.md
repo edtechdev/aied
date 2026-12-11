@@ -3,10 +3,10 @@ title: "Generative AI Governance in Education: A Scoping Review of Principles, M
 created: "2026-10-23T09:21:12-04:00"
 updated: "2026-10-23T09:45:00-04:00"
 type: article
-foundations: [ai-literacy, academic-integrity, teacher-role]
+foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
 methods: [meta-analysis-systematic-review, qualitative-research]
-assessment: [assessment, ai-detection]
+assessment: [assessment, ai-detection, academic-integrity]
 institutions: [governance, educational-policy-ai, regulation]
 ethics: [ethics, privacy, equity-in-ai-education, sustainability, ai-use-disclosure]
 research_method: [literature review, policy analysis]

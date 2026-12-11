@@ -3,9 +3,8 @@ title: "अंग्रेज़ी शिक्षा (EAP / EFL / ESL)"
 created: "2026-08-21T12:30:00-04:00"
 updated: "2026-11-20T17:32:04-05:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [ai-feedback-quality, automated-assessment]
+assessment: [ai-feedback-quality, automated-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 discipline: [english education, language learning, writing education]
 level: [higher ed, k 12]

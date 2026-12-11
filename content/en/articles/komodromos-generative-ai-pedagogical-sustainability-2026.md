@@ -9,10 +9,10 @@ venue: "Sustainability 18:11239"
 source_url: https://doi.org/10.3390/su182111239
 doi: "10.3390/su182111239"
 evidence_context: educational
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, human-ai-collaboration, limitations-in-aied-research, critical-thinking]
+foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration, limitations-in-aied-research, critical-thinking]
 pedagogy: [scaffolding, metacognition, self-directed-learning, transfer-of-learning]
 technology: [generative-ai, llm, personalized-learning, conversational-ai]
-assessment: [assessment, assessment-validity, ai-detection, authentic-assessment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, ai-detection, authentic-assessment, process-oriented-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 institutions: [governance, regulation, educational-policy-ai]
 ethics: [sustainability, equity-in-ai-education, digital-divide, privacy, multilingual-learning, accessibility]

@@ -3,9 +3,8 @@ title: "ChatGPT Solves All Tested Qiskit Homework Assignments"
 created: "2026-08-24T09:10:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, llm]
-assessment: [assessment, automated-assessment]
+assessment: [assessment, automated-assessment, academic-integrity]
 methods: [benchmark]
 discipline: [cs education]
 sources: ['raw/papers/chatgpt-qiskit-homework-autogradable-2026.md']

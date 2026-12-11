@@ -13,11 +13,11 @@ level: [higher ed, undergraduate]
 audience: [instructors, assessment designers, curriculum designers, administrators]
 pedagogy: [active-learning, self-directed-learning, student-engagement, problem-solving, online-teaching-and-learning]
 technology: [generative-ai, llm]
-assessment: [assessment, automated-assessment, oral-assessment, authentic-assessment, feedback, ai-feedback-quality, automated-question-generation, assessment-validity, self-report-measures]
+assessment: [assessment, automated-assessment, oral-assessment, authentic-assessment, feedback, ai-feedback-quality, automated-question-generation, assessment-validity, self-report-measures, academic-integrity]
 methods: [research-methods-aied, ai-ed-evaluation, qualitative-research]
 institutions: [change-management]
 ethics: [equity-in-ai-education, inclusive-learning, bias-mitigation]
-foundations: [academic-integrity, teacher-role, critical-thinking, human-ai-collaboration, limitations-in-aied-research]
+foundations: [teacher-role, critical-thinking, human-ai-collaboration, limitations-in-aied-research]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

@@ -4,7 +4,7 @@ doi: "10.1016/j.caeo.2026.100329"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai]
 ethics: [ethics]
 research_method: [longitudinal study]
@@ -14,6 +14,7 @@ level: [higher ed]
 sources: ["raw/papers/10.1016_j.caeo.2026.100329.md"]
 confidence: high
 institutions: [educational-policy-ai]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Parker, Loper, Carter, Hayes, and Karakas (2026) analyze four semesters of survey data from more than 300 students in a Midwestern US [[teacher-education|teacher education]] program to trace the evolving use and [[ethics|ethical]] perceptions of [[generative-ai|generative AI]] after ChatGPT's launch. GenAI use grew substantially, especially for assessment preparation (57% to 83%) and studying (44% to 76%), while students showed growing uncertainty rather than fixed stances about ethical use, and ethical perceptions differed significantly between AI users and non-users.

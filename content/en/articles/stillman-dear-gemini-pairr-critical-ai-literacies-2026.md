@@ -14,10 +14,10 @@ level: [higher ed]
 audience: [instructors, faculty developers, curriculum designers, administrators]
 pedagogy: [metacognition, scaffolding, student-ai-interaction]
 technology: [generative-ai, llm, conversational-ai, prompt-engineering]
-assessment: [feedback, feedback-literacy, formative-assessment, peer-assessment, process-oriented-assessment]
+assessment: [feedback, feedback-literacy, formative-assessment, peer-assessment, process-oriented-assessment, academic-integrity]
 institutions: []
 ethics: [ai-misuse-learning-harm, privacy]
-foundations: [ai-literacy, agency, academic-integrity, cognitive-offloading, critical-thinking]
+foundations: [ai-literacy, agency, cognitive-offloading, critical-thinking]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

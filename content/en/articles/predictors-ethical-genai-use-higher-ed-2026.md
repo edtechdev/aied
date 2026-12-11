@@ -4,7 +4,7 @@ doi: "10.3389/feduc.2026.1942426"
 created: "2026-09-16T11:00:00-04:00"
 updated: "2026-09-19T09:19:18-04:00"
 type: article
-foundations: [academic-integrity, ai-education, ai-literacy, critical-thinking]
+foundations: [ai-education, ai-literacy, critical-thinking]
 technology: [generative-ai]
 ethics: [ethics, privacy]
 audience: [learners, instructors, administrators]
@@ -12,7 +12,7 @@ research_method: [survey, structural equation modeling]
 sources: ['raw/papers/10.3389_feduc.2026.1942426.md']
 confidence: high
 level: [higher ed]
-assessment: [educational-measurement]
+assessment: [educational-measurement, academic-integrity]
 institutions: [governance]
 ---
 

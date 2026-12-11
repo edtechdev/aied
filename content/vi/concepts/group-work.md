@@ -3,10 +3,10 @@ title: "Làm việc nhóm (Group Work)"
 created: "2026-11-30T10:16:17-05:00"
 updated: "2026-11-30T10:16:17-05:00"
 type: concept
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment, peer-assessment]
+assessment: [assessment, authentic-assessment, peer-assessment, academic-integrity]
 connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]

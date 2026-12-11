@@ -2,12 +2,12 @@
 title: "تعلیم میں AI کی ضابطگی"
 created: "2026-08-09T10:44:35-04:00"
 type: concept
-foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
 level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 updated: "2026-11-29T14:06:35-05:00"
 translation_of: "concepts/regulation"
 source_updated: "2026-11-29T08:05:00-05:00"

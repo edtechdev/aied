@@ -8,10 +8,10 @@ translation_note: "Traducere automată a acestei pagini în limba engleză, înc
 type: concept
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 connected_resources: [code-viva]
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]
 technology: [generative-ai, llm, speech-and-voice-technologies]
-assessment: [assessment, assessment-validity, authentic-assessment, automated-assessment, ai-detection]
+assessment: [assessment, assessment-validity, authentic-assessment, automated-assessment, ai-detection, academic-integrity]
 ethics: [trust]
 audience: [instructors, administrators]
 level: [higher ed]

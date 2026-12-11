@@ -1,8 +1,8 @@
 ---
 title: Kwestie i ryzyka prawne (Legal Issues and Risks)
 type: concept
-foundations: [academic-integrity, reducing-ai-misuse]
-assessment: [ai-detection, assessment-validity, remote-proctoring]
+foundations: [reducing-ai-misuse]
+assessment: [ai-detection, assessment-validity, remote-proctoring, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]
 ethics: [accessibility, ai-use-disclosure, equity-in-ai-education, hallucination-risk, privacy]
 pedagogy: [professional-training]

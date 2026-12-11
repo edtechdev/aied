@@ -4,10 +4,10 @@ doi: "10.1007/s10805-026-09760-1"
 created: "2026-09-18T04:45:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, framing-ai-use-for-students]
+foundations: [framing-ai-use-for-students]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, assessment, ai-detection]
+assessment: [assessment-validity, assessment, ai-detection, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [equity-in-ai-education, multilingual-learning, ai-use-disclosure]
 research_method: [policy analysis, theoretical analysis]

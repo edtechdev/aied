@@ -4,9 +4,10 @@ translation_of: concepts/online-teaching-and-learning
 source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
+foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
 technology: [generative-ai]
+assessment: [academic-integrity]
 level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]

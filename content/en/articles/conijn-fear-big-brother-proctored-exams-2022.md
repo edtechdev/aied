@@ -4,9 +4,8 @@ doi: "10.1111/jcal.12651"
 created: "2026-08-25T07:42:00-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [anxiety-and-stress, social-emotional-learning]
-assessment: [assessment, remote-proctoring]
+assessment: [assessment, remote-proctoring, academic-integrity]
 ethics: [equity-in-ai-education, privacy]
 research_method: [survey]
 level: [higher ed]

@@ -16,11 +16,11 @@ research_method: [theoretical analysis]
 page_kind: [commentary]
 level: [higher ed]
 audience: [instructors, administrators, faculty developers, researchers]
-foundations: [academic-integrity, philosophy-of-ai-in-education, ai-education]
+foundations: [philosophy-of-ai-in-education, ai-education]
 pedagogy: [desirable-difficulties, motivation, professional-training]
 technology: [generative-ai]
 ethics: [ai-use-disclosure, ethics]
-assessment: [assessment, evaluative-judgment]
+assessment: [assessment, evaluative-judgment, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

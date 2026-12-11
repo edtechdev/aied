@@ -14,11 +14,11 @@ level: [higher ed]
 audience: [instructors, administrators, assessment designers, researchers]
 pedagogy: []
 technology: [generative-ai, llm]
-assessment: [assessment, automated-assessment, ai-detection, authentic-assessment, oral-assessment, process-oriented-assessment, summative-assessment, assessment-validity]
+assessment: [assessment, automated-assessment, ai-detection, authentic-assessment, oral-assessment, process-oriented-assessment, summative-assessment, assessment-validity, academic-integrity]
 methods: []
 institutions: []
 ethics: [ai-use-disclosure, trust]
-foundations: [academic-integrity, ai-literacy, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

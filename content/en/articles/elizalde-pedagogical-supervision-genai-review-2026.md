@@ -10,8 +10,8 @@ source_url: "https://doi.org/10.3389/feduc.2026.1955869"
 doi: "10.3389/feduc.2026.1955869"
 technology: [generative-ai]
 pedagogy: [self-regulated-learning]
-foundations: [academic-integrity, teacher-ai-competency]
-assessment: [assessment, feedback]
+foundations: [teacher-ai-competency]
+assessment: [assessment, feedback, academic-integrity]
 methods: [meta-analysis-systematic-review, qualitative-research]
 institutions: [governance]
 ethics: [ai-use-disclosure]

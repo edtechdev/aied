@@ -12,8 +12,7 @@ access: [free]
 license: "GPL v3 or later"
 last_verified: "2026-11-12"
 technology: [generative-ai, llm, open-source]
-assessment: [automated-essay-scoring, ai-feedback-quality, formative-assessment]
-foundations: [academic-integrity]
+assessment: [automated-essay-scoring, ai-feedback-quality, formative-assessment, academic-integrity]
 audience: [instructors, educational technology developers, administrators]
 level: [higher ed, k 12]
 translation_of: resources/moodle-qtype-aitext

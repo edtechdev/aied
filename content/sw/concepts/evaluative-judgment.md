@@ -3,9 +3,9 @@ title: Hukumu ya Kutathmini
 created: "2026-10-13T06:05:00-04:00"
 updated: "2026-12-11T00:00:55-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [assessment-validity, feedback, formative-assessment]
+assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high

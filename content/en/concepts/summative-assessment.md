@@ -3,8 +3,7 @@ title: Summative Assessment
 created: "2026-08-19T17:30:00-04:00"
 updated: "2026-12-04T10:35:49-05:00"
 type: concept
-foundations: [academic-integrity]
-assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
+assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement, academic-integrity]
 level: [higher ed, k 12]
 page_kind: [evaluation]
 confidence: high

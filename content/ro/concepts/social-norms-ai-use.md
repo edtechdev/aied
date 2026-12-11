@@ -7,10 +7,10 @@ source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
-foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
+foundations: [framing-ai-use-for-students, learner-identity]
 pedagogy: [collaborative-learning, motivation, help-seeking]
 technology: [generative-ai]
-assessment: [peer-assessment, group-work, ai-detection, remote-proctoring, assessment]
+assessment: [peer-assessment, group-work, ai-detection, remote-proctoring, assessment, academic-integrity]
 ethics: [ai-use-disclosure, trust, equity-in-ai-education, privacy, ai-misuse-learning-harm]
 audience: [instructors, administrators]
 level: [higher ed]

@@ -6,10 +6,10 @@ translation_of: "concepts/reflection"
 source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, llm, conversational-ai]
-assessment: [eportfolio, formative-assessment, authentic-assessment, self-assessment, automated-essay-scoring]
+assessment: [eportfolio, formative-assessment, authentic-assessment, self-assessment, automated-essay-scoring, academic-integrity]
 methods: [qualitative-research, mixed-methods-research]
 audience: [learners, instructors, instructional designers, researchers]
 level: [higher ed, k 12]

@@ -3,9 +3,8 @@ title: "Beyond Detection: How Students Use—and Hide—AI in Online Assessments
 created: "2026-08-27T11:15:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment]
+assessment: [assessment, authentic-assessment, academic-integrity]
 ethics: [ai-use-disclosure]
 research_method: [survey, case study]
 level: [higher ed]

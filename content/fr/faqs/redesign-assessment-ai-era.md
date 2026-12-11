@@ -5,8 +5,7 @@ updated: "2026-12-02T20:30:00-05:00"
 type: faq
 weight: 84
 audience: [instructors, assessment designers]
-foundations: [academic-integrity]
-assessment: [assessment, assessment-validity, authentic-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 source_updated: "2026-12-02T10:35:00-05:00"
 translation_of: faqs/redesign-assessment-ai-era
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."

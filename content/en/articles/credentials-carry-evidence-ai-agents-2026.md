@@ -3,9 +3,9 @@ title: "Credentials That Carry Their Evidence: Credential design, dynamic tierin
 created: "2026-08-24T09:10:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article
-foundations: [academic-integrity, agentic-ai]
+foundations: [agentic-ai]
 technology: [generative-ai, edtech-platform]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 research_method: [theoretical analysis]
 level: [higher ed]
 sources: ['raw/papers/credentials-carry-evidence-ai-agents-2026.md']

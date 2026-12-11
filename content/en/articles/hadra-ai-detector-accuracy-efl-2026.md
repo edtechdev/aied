@@ -4,9 +4,9 @@ doi: "10.1007/s40979-026-00213-1"
 created: "2026-09-18T04:13:00-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse]
+foundations: [reducing-ai-misuse]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment-validity, assessment]
+assessment: [ai-detection, assessment-validity, assessment, academic-integrity]
 methods: [quantitative-research, benchmark]
 institutions: [educational-policy-ai, governance]
 ethics: [equity-in-ai-education, bias-mitigation, trust]

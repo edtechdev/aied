@@ -4,10 +4,10 @@ doi: "10.1016/j.ijedro.2026.100584"
 created: "2026-10-07T07:00:00-04:00"
 updated: "2026-10-07T07:00:00-04:00"
 type: article
-foundations: [human-ai-collaboration, academic-integrity, limitations-in-aied-research, cognitive-offloading]
+foundations: [human-ai-collaboration, limitations-in-aied-research, cognitive-offloading]
 pedagogy: [scaffolding, self-regulated-learning]
 technology: [llm, generative-ai, conversational-ai]
-assessment: [assessment, automated-assessment, ai-detection, feedback]
+assessment: [assessment, automated-assessment, ai-detection, feedback, academic-integrity]
 methods: [meta-analysis-systematic-review]
 ethics: [ai-misuse-learning-harm, equity-in-ai-education]
 institutions: [governance]

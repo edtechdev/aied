@@ -2,8 +2,9 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: Szkolnictwo wyższe
 type: concept
-foundations: [academic-integrity, ai-education, educational-development]
+foundations: [ai-education, educational-development]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]

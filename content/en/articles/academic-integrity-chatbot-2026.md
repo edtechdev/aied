@@ -19,9 +19,8 @@ ai_assist:
     date: "2026-11-03"
     agent: hermes-agent
 source_depth: full text
-foundations: [academic-integrity]
 technology: [conversational-ai, generative-ai]
-assessment: [assessment-validity]
+assessment: [assessment-validity, academic-integrity]
 ethics: [ai-use-disclosure]
 ---
 

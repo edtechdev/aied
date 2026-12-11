@@ -1,10 +1,10 @@
 ---
 title: รูบริก (Rubrics)
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, human-in-the-loop-ai, prompt-engineering]
-assessment: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, peer-assessment, self-assessment, summative-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, peer-assessment, self-assessment, summative-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high

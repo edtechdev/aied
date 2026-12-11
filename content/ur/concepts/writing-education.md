@@ -3,9 +3,9 @@ connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: "تحریر"
 created: "2026-08-09T10:44:35-04:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
-assessment: [ai-feedback-quality, automated-essay-scoring, peer-assessment]
+assessment: [ai-feedback-quality, automated-essay-scoring, peer-assessment, academic-integrity]
 discipline: [language learning, writing education]
 level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]

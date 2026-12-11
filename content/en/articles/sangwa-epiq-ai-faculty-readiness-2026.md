@@ -4,8 +4,8 @@ doi: "10.35542/osf.io/kj4vt_v1"
 created: "2026-04-02T08:44:33-04:00"
 updated: "2026-09-17T02:26:00-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, educational-development, teacher-ai-competency]
-assessment: [assessment-validity]
+foundations: [ai-literacy, educational-development, teacher-ai-competency]
+assessment: [assessment-validity, academic-integrity]
 research_method: [secondary analysis, literature review]
 audience: [faculty developers]
 level: [higher ed]

@@ -3,8 +3,9 @@ title: "From Idea to Classroom in Days: Using Vibe Coding to Create a Programmin
 created: "2026-07-30T04:33:04-04:00"
 updated: "2026-09-20T03:43:02-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, teacher-role]
+foundations: [ai-literacy, teacher-role]
 technology: [adaptive-learning, learning-analytics, personalized-learning, visualization, edtech-platform]
+assessment: [academic-integrity]
 research_method: [system development, case study]
 discipline: [stem education]
 audience: [instructors, learners]

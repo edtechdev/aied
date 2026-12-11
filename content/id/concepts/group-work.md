@@ -2,10 +2,10 @@
 title: "Kerja Kelompok"
 created: "2026-09-10T05:34:38-04:00"
 type: concept
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment, peer-assessment]
+assessment: [assessment, authentic-assessment, peer-assessment, academic-integrity]
 connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]

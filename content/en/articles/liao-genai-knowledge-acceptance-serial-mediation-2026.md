@@ -14,9 +14,9 @@ level: [higher ed, undergraduate]
 audience: [researchers, instructors, curriculum designers]
 pedagogy: [self-efficacy, self-regulated-learning, student-ai-interaction]
 technology: [generative-ai, llm, technology-acceptance-model]
-assessment: [self-report-measures, educational-measurement]
+assessment: [self-report-measures, educational-measurement, academic-integrity]
 methods: [quantitative-research]
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

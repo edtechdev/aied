@@ -12,8 +12,8 @@ ai_assist:
     date: "2026-12-09"
     agent: hermes-agent
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high

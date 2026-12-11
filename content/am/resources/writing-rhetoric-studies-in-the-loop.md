@@ -13,10 +13,10 @@ resource_type: [prompt or gem library, ebook or guide]
 access: [free]
 license: "CC BY-NC-ND 4.0"
 last_verified: "2026-09-24"
-foundations: [ai-literacy, academic-integrity, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [scaffolding, metacognition, student-ai-interaction]
 technology: [generative-ai, prompt-engineering, human-in-the-loop-ai]
-assessment: [feedback, formative-assessment, ai-feedback-quality]
+assessment: [feedback, formative-assessment, ai-feedback-quality, academic-integrity]
 ethics: [bias-mitigation]
 discipline: [writing education, english education]
 audience: [instructors, learners, researchers]

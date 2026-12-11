@@ -4,9 +4,8 @@ doi: "10.1016/j.ssaho.2025.101299"
 created: "2026-08-19T11:30:00-04:00"
 updated: "2026-09-19T09:38:08-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [ai-detection, assessment]
+assessment: [ai-detection, assessment, academic-integrity]
 ethics: [ai-misuse-learning-harm, ethics]
 level: [higher ed]
 sources: ['raw/papers/ssaho-ai-academic-integrity-review-2025.md']

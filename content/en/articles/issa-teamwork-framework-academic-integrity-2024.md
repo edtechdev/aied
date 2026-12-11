@@ -20,9 +20,8 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 source_depth: full text
-foundations: [academic-integrity]
 pedagogy: [collaborative-learning]
-assessment: [group-work, peer-assessment, self-assessment, formative-assessment]
+assessment: [group-work, peer-assessment, self-assessment, formative-assessment, academic-integrity]
 methods: [mixed-methods-research]
 ---
 

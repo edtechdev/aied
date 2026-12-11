@@ -4,10 +4,10 @@ doi: "10.5281/zenodo.23163753"
 created: "2026-10-07T13:49:29-04:00"
 updated: "2026-10-09T00:49:28-04:00"
 type: article
-foundations: [cognitive-offloading, learner-identity, theory-development-aied, theories-and-frameworks, academic-integrity]
+foundations: [cognitive-offloading, learner-identity, theory-development-aied, theories-and-frameworks]
 pedagogy: [self-regulated-learning, self-efficacy, motivation, transfer-of-learning]
 technology: [generative-ai]
-assessment: [assessment-validity, self-assessment, authentic-assessment]
+assessment: [assessment-validity, self-assessment, authentic-assessment, academic-integrity]
 ethics: [equity-in-ai-education, differential-effects-across-learner-groups]
 methods: [research-methods-aied]
 research_method: [theoretical analysis]

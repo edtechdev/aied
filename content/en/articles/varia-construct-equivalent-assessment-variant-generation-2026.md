@@ -4,9 +4,8 @@ doi: "10.35542/osf.io/u6xef_v2"
 created: "2026-09-07T09:09:07-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, authentic-assessment, automated-assessment]
+assessment: [assessment-validity, authentic-assessment, automated-assessment, academic-integrity]
 methods: [benchmark]
 sources: ['raw/papers/varia-construct-equivalent-assessment-variant-generation-2026.md']
 confidence: high

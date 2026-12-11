@@ -14,11 +14,11 @@ level: [higher ed, undergraduate]
 audience: [instructors, curriculum designers]
 pedagogy: [professional-training]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, ai-detection]
+assessment: [assessment-validity, ai-detection, academic-integrity]
 methods: []
 institutions: []
 ethics: []
-foundations: [academic-integrity, ai-literacy, curriculum-design, critiques-of-ai-in-education, reducing-ai-misuse]
+foundations: [ai-literacy, curriculum-design, critiques-of-ai-in-education, reducing-ai-misuse]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

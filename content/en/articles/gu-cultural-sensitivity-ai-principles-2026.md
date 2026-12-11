@@ -17,9 +17,10 @@ page_kind: [evaluation, framework]
 level: [higher ed]
 audience: [administrators, policymakers, curriculum designers, instructors]
 technology: [generative-ai]
-foundations: [academic-integrity, ai-education]
+foundations: [ai-education]
 institutions: [educational-policy-ai, governance]
 ethics: [equity-in-ai-education, inclusive-learning, multilingual-learning, bias-mitigation]
+assessment: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

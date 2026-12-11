@@ -4,10 +4,10 @@ doi: "10.3389/fpsyg.2026.1853790"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [anxiety-and-stress, motivation, self-efficacy, self-regulated-learning, well-being]
 technology: [generative-ai]
 ethics: [ai-misuse-learning-harm, ethics]
+assessment: [academic-integrity]
 research_method: [survey]
 level: [higher ed]
 sources: ['raw/papers/psychological-mechanisms-academic-integrity-ai-2026.md']

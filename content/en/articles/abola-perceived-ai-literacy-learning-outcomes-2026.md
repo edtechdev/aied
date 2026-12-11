@@ -3,7 +3,8 @@ title: "Perceived AI literacy and learning-related outcomes among higher educati
 created: "2026-12-08T04:58:06-05:00"
 updated: "2026-12-09T04:00:05-05:00"
 type: article
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
+assessment: [academic-integrity]
 audience: [administrators, instructors, researchers]
 level: [higher ed]
 research_method: [survey]

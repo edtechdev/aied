@@ -3,8 +3,9 @@ title: "Literasiya sa AI (AI Literacy)"
 created: "2026-11-30T15:47:39-05:00"
 updated: "2026-11-30T15:47:39-05:00"
 type: concept
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
+foundations: [ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
+assessment: [academic-integrity]
 audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 ai_assist:

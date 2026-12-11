@@ -3,9 +3,9 @@ title: "How Instructors Regulate AI in College: Evidence from 31,000 Course Syll
 created: "2026-09-02T04:30:00-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article
-foundations: [academic-integrity, teacher-role]
+foundations: [teacher-role]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 research_method: [longitudinal study]
 audience: [instructors, administrators, policymakers, researchers]
 level: [higher ed]

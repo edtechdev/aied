@@ -3,10 +3,10 @@ title: الحد من إساءة استخدام الذكاء الاصطناعي
 created: "2026-10-12T19:18:00-04:00"
 updated: "2026-12-10T22:49:00-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]
 technology: [generative-ai, prompt-engineering]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 translation_of: concepts/reducing-ai-misuse

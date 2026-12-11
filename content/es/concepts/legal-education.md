@@ -3,10 +3,10 @@ title: "Educación jurídica"
 created: "2026-09-28T20:10:03-04:00"
 updated: "2026-12-07T17:59:55-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
+foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, authentic-assessment]
+assessment: [assessment-validity, authentic-assessment, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, ethics]
 discipline: [legal education]

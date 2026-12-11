@@ -7,11 +7,12 @@ authors: ["Muhammed, A. A.", "Yusuf, M. O."]
 published: "2026-10-28"
 venue: "EdArXiv preprint"
 source_url: https://osf.io/preprints/edarxiv/ac367_v1/
-foundations: [teacher-ai-competency, teacher-role, academic-integrity]
+foundations: [teacher-ai-competency, teacher-role]
 pedagogy: [self-efficacy, professional-training, student-engagement]
 technology: [generative-ai, conversational-ai, technology-acceptance-model]
 ethics: [global-south]
 methods: [qualitative-research]
+assessment: [academic-integrity]
 research_method: [interviews]
 level: [higher ed]
 audience: [faculty developers, administrators]

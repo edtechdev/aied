@@ -3,10 +3,10 @@ title: سوء استخدام الذكاء الاصطناعي والضرر الت
 created: "2026-10-12T15:45:00-04:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
 source_updated: "2026-12-04T10:35:49-05:00"

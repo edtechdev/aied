@@ -4,9 +4,9 @@ doi: "10.1016/j.compcom.2025.102921"
 created: "2026-08-13T17:54:24-04:00"
 updated: "2026-09-19T10:23:54-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [ai-feedback-quality, formative-assessment, peer-assessment]
+assessment: [ai-feedback-quality, formative-assessment, peer-assessment, academic-integrity]
 research_method: [survey]
 discipline: [writing education]
 audience: [learners]

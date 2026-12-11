@@ -3,9 +3,9 @@ title: "'A bit of chaos and madness': The AI Assessment Scale and the work of as
 created: "2026-06-26T04:33:04-04:00"
 updated: "2026-09-19T07:48:34-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, teacher-role]
+foundations: [ai-literacy, teacher-role]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 research_method: [survey]
 audience: [instructors]
 level: [higher ed]

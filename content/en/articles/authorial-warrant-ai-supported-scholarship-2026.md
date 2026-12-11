@@ -14,11 +14,10 @@ audience: [researchers, faculty developers, administrators, policymakers]
 level: [graduate, higher ed]
 pedagogy: [professional-training]
 technology: [generative-ai, llm]
-assessment: []
+assessment: [academic-integrity]
 methods: [ai-assisted-educational-research, research-methods-aied]
 institutions: [governance]
 ethics: [ai-use-disclosure, ethics]
-foundations: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5-preview:free

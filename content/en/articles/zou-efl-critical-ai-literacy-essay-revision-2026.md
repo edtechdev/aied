@@ -6,10 +6,10 @@ published: "2026-11-19"
 doi: "10.1515/iral-2026-0202"
 type: article
 evidence_context: educational
-foundations: [ai-literacy, critical-thinking, agency, learner-identity, academic-integrity]
+foundations: [ai-literacy, critical-thinking, agency, learner-identity]
 pedagogy: [metacognition, self-regulated-learning, student-ai-interaction]
 technology: [generative-ai, llm, prompt-engineering]
-assessment: [evaluative-judgment, feedback]
+assessment: [evaluative-judgment, feedback, academic-integrity]
 methods: [qualitative-research, longitudinal-research]
 ethics: [hallucination-risk, trust-calibration]
 research_method: [case study, interviews, thematic analysis, longitudinal study]

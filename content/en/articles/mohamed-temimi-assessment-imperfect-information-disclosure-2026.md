@@ -4,9 +4,8 @@ doi: "10.1080/02602938.2026.2729791"
 created: "2026-09-10T05:52:45-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [ai-detection, assessment, assessment-validity, authentic-assessment]
+assessment: [ai-detection, assessment, assessment-validity, authentic-assessment, academic-integrity]
 methods: [research-methods-aied]
 ethics: [ai-use-disclosure]
 research_method: [theoretical analysis]

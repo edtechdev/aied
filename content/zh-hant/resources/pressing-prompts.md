@@ -10,9 +10,10 @@ summary: "一套開放取用的高等教育活動與資源，用來對 AI 提出
 url: https://pressingprompts.org/
 author: "Hannah Rozear, Remi Kalir and Aria Chernik"
 author_url: https://pressingprompts.org/about
-foundations: [ai-literacy, critical-thinking, academic-integrity]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy, inquiry-based-learning, collaborative-learning]
 ethics: [sustainability, digital-divide]
+assessment: [academic-integrity]
 resource_type: [collection of activities]
 access: [free]
 license: "CC BY-NC-SA 4.0"

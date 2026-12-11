@@ -4,10 +4,10 @@ translation_of: concepts/legal-education
 source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
-foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
+foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, authentic-assessment]
+assessment: [assessment-validity, authentic-assessment, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, ethics]
 discipline: [legal education]

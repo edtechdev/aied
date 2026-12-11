@@ -8,9 +8,9 @@ translation_note: "این ترجمه به‌صورت ماشینی از صفحه�
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [assessment-validity, feedback, formative-assessment]
+assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high

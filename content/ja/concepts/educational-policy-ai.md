@@ -3,13 +3,14 @@ title: 教育におけるAI政策
 created: "2026-10-10T22:26:05-04:00"
 updated: "2026-12-10T19:47:05-05:00"
 type: concept
-foundations: [academic-integrity, educational-development]
+foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy, course-ai-policy]
 audience: [administrators, instructors, faculty developers]
 level: [higher ed, k 12]
 confidence: high
 institutions: [governance, regulation]
+assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"

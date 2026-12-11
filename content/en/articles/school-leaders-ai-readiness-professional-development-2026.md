@@ -4,12 +4,13 @@ doi: "10.1016/j.caeo.2026.100409"
 created: "2026-09-20T09:23:31-04:00"
 updated: "2026-09-20T09:23:31-04:00"
 type: article
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development, teacher-role]
+foundations: [ai-education, ai-literacy, educational-development, teacher-role]
 pedagogy: [career-development-and-readiness, motivation, professional-training, self-directed-learning]
 technology: [generative-ai, technology-acceptance-model]
 methods: [qualitative-research]
 institutions: [change-management, educational-policy-ai]
 ethics: [equity-in-ai-education, privacy]
+assessment: [academic-integrity]
 audience: [administrators, policymakers, researchers]
 level: [k 12, secondary]
 sources: ['raw/papers/school-leaders-ai-readiness-professional-development-2026.md']

@@ -3,10 +3,9 @@ title: "IdeaLens: Detecting AI ideas in long-form writing"
 created: "2026-10-09T00:23:28-04:00"
 updated: "2026-10-09T01:16:31-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [student-ai-interaction, metacognition]
 technology: [llm, machine-learning]
-assessment: [ai-detection, process-oriented-assessment]
+assessment: [ai-detection, process-oriented-assessment, academic-integrity]
 ethics: [ai-use-disclosure, ai-misuse-learning-harm, trust-calibration]
 methods: [benchmark]
 research_method: [system development]

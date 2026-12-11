@@ -5,10 +5,10 @@ updated: "2026-11-21T09:31:10-05:00"
 type: article
 published: "2026"
 discipline: [cs education]
-foundations: [agency, academic-integrity, cognitive-offloading, agentic-ai]
+foundations: [agency, cognitive-offloading, agentic-ai]
 pedagogy: [self-efficacy, project-based-learning, student-ai-interaction]
 technology: [vibe-coding, generative-ai, llm, prompt-engineering, human-in-the-loop-ai, learning-analytics]
-assessment: [process-oriented-assessment, self-report-measures, authentic-assessment, oral-assessment]
+assessment: [process-oriented-assessment, self-report-measures, authentic-assessment, oral-assessment, academic-integrity]
 methods: [mixed-methods-research, quantitative-research, qualitative-research]
 research_method: [case study, survey, thematic analysis]
 audience: [researchers, instructors, faculty developers]

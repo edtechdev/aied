@@ -4,12 +4,13 @@ doi: "10.1007/s10805-026-09726-3"
 created: "2026-09-18T05:10:00-04:00"
 updated: "2026-09-23T10:28:34-04:00"
 type: article
-foundations: [academic-integrity, theory-development-aied, teacher-ai-competency]
+foundations: [theory-development-aied, teacher-ai-competency]
 pedagogy: [anxiety-and-stress, motivation, professional-training, well-being]
 technology: [generative-ai, technology-acceptance-model]
 methods: [mixed-methods-research, qualitative-research, quantitative-research]
 institutions: [change-management, educational-policy-ai]
 ethics: [ai-use-disclosure, ethics, trust]
+assessment: [academic-integrity]
 research_method: [thematic analysis]
 level: [higher ed]
 audience: [instructors, faculty developers, researchers]

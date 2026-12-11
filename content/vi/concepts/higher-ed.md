@@ -4,8 +4,9 @@ title: "Giáo dục đại học (Higher Education)"
 created: "2026-11-30T10:04:33-05:00"
 updated: "2026-12-10T23:51:43-05:00"
 type: concept
-foundations: [academic-integrity, ai-education, educational-development]
+foundations: [ai-education, educational-development]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]

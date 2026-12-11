@@ -8,9 +8,9 @@ translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者�
 type: faq
 connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
-assessment: [assessment, group-work, peer-assessment]
+assessment: [assessment, group-work, peer-assessment, academic-integrity]
 methods: [meta-analysis-systematic-review, mixed-methods-research]
 research_method: [interviews]
 audience: [instructors, instructional designers, assessment designers]

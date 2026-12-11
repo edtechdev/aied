@@ -12,10 +12,9 @@ audience: [instructors, administrators]
 level: [higher ed]
 pedagogy: [student-engagement]
 technology: [generative-ai]
-assessment: [ai-detection, authentic-assessment, oral-assessment]
+assessment: [ai-detection, authentic-assessment, oral-assessment, academic-integrity]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
-foundations: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

@@ -19,10 +19,10 @@ ai_assist:
     date: "2026-11-10"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [academic-integrity, framing-ai-use-for-students, teacher-role]
+foundations: [framing-ai-use-for-students, teacher-role]
 pedagogy: [student-ai-interaction]
 technology: [generative-ai]
-assessment: [ai-detection]
+assessment: [ai-detection, academic-integrity]
 methods: [qualitative-research]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, trust]

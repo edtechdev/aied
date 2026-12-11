@@ -8,8 +8,8 @@ connected_videos: [ai-misuse-to-collaboration]
 audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]
 weight: 88
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 translation_of: faqs/reduce-ai-cheating
 source_updated: "2026-11-29T09:15:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."

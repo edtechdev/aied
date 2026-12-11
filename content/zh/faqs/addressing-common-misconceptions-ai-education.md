@@ -3,10 +3,10 @@ title: "我们应当如何纠正人们对教育中人工智能的常见误解？
 created: "2026-09-22T19:51:00-04:00"
 updated: "2026-11-19T19:35:52-05:00"
 type: faq
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, reducing-ai-misuse, teacher-role, teacher-ai-competency, misconceptions]
+foundations: [ai-literacy, cognitive-offloading, reducing-ai-misuse, teacher-role, teacher-ai-competency, misconceptions]
 pedagogy: [refutation-text]
 technology: [prompt-engineering]
-assessment: [ai-detection, assessment-validity, feedback-literacy]
+assessment: [ai-detection, assessment-validity, feedback-literacy, academic-integrity]
 ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]

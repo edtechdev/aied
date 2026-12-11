@@ -3,8 +3,8 @@ title: "AI in University Assessment: Evaluating the Opportunities and Risks of A
 created: "2026-09-12T14:05:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, teacher-role]
-assessment: [assessment-validity, automated-assessment, automated-essay-scoring, feedback]
+foundations: [ai-literacy, teacher-role]
+assessment: [assessment-validity, automated-assessment, automated-essay-scoring, feedback, academic-integrity]
 methods: [mixed-methods-research, benchmark, qualitative-research]
 ethics: [bias-mitigation, ethics]
 audience: [instructors, administrators, assessment professionals, institutions, researchers]

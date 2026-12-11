@@ -4,10 +4,10 @@ doi: "10.1007/s40979-026-00220-2"
 created: "2026-09-18T04:11:08-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article
-foundations: [academic-integrity, critical-thinking, teacher-role, teacher-ai-competency]
+foundations: [critical-thinking, teacher-role, teacher-ai-competency]
 pedagogy: [career-development-and-readiness, professional-training, scaffolding, student-ai-interaction, transfer-of-learning]
 technology: [generative-ai, simulation]
-assessment: [assessment-validity, authentic-assessment]
+assessment: [assessment-validity, authentic-assessment, academic-integrity]
 methods: [qualitative-research]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-misuse-learning-harm, ethics, trust]

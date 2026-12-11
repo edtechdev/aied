@@ -2,11 +2,12 @@
 title: "Библиотекари"
 created: "2026-10-13T15:02:00-04:00"
 type: concept
-foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
+foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
 technology: [generative-ai, llm, knowledge-graph, recommender-systems-and-learning-paths, human-in-the-loop-ai, educational-nlp]
 ethics: [trust, trust-calibration, ethics]
 institutions: [governance, educational-policy-ai]
+assessment: [academic-integrity]
 audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium

@@ -4,9 +4,9 @@ title: Виявлення ШІ
 created: "2026-10-13T21:30:00-04:00"
 updated: "2026-12-10T21:00:00-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment]
+assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 audience: [learners]
 level: [higher ed]

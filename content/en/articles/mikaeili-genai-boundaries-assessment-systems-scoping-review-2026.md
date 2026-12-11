@@ -8,9 +8,9 @@ authors: ["Ali Mikaeili", "Reyhaneh Bastani", "Soroush Sabbaghan"]
 venue: "Canadian Journal of Learning and Technology"
 doi: "10.21432/cjlt29380"
 evidence_context: educational
-foundations: [ai-education, academic-integrity, limitations-in-aied-research]
+foundations: [ai-education, limitations-in-aied-research]
 technology: [generative-ai, llm, human-in-the-loop-ai, prompt-engineering]
-assessment: [assessment-validity, automated-assessment, feedback, automated-essay-scoring, formative-assessment, summative-assessment, evaluative-judgment]
+assessment: [assessment-validity, automated-assessment, feedback, automated-essay-scoring, formative-assessment, summative-assessment, evaluative-judgment, academic-integrity]
 methods: [meta-analysis-systematic-review]
 institutions: [governance, educational-policy-ai, institutional-ai-infrastructure]
 ethics: [equity-in-ai-education, privacy, trust, automation-bias, hallucination-risk]

@@ -3,10 +3,11 @@ title: "Information at Media Literacy (Information and Media Literacy)"
 created: "2026-11-30T15:47:39-05:00"
 updated: "2026-11-30T15:47:39-05:00"
 type: concept
-foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
+foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
 technology: [generative-ai, llm]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]

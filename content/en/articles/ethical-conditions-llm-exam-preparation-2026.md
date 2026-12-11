@@ -4,10 +4,10 @@ doi: "10.1016/j.caeo.2026.100323"
 created: "2026-09-01T09:11:26-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, technology-acceptance-model]
 methods: [quantitative-research]
 ethics: [ai-use-disclosure, ethics]
+assessment: [academic-integrity]
 research_method: [survey]
 audience: [instructors, learners, administrators]
 level: [higher ed]

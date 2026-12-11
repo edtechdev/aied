@@ -3,10 +3,11 @@ title: "Năng lực thông tin và truyền thông"
 created: "2026-11-30T10:58:25-05:00"
 updated: "2026-12-11T00:04:52-05:00"
 type: concept
-foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
+foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
 technology: [generative-ai, llm]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]

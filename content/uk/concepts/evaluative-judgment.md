@@ -3,9 +3,9 @@ title: Оцінювальний розсуд
 created: "2026-10-14T00:50:00-04:00"
 updated: "2026-11-28T11:00:00-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [assessment-validity, feedback, formative-assessment]
+assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high

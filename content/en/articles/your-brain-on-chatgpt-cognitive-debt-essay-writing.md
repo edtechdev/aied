@@ -3,9 +3,10 @@ title: "Your Brain on ChatGPT: Accumulation of Cognitive Debt when Using an AI A
 created: "2026-08-25T07:50:00-04:00"
 updated: "2026-11-04T16:51:25-05:00"
 type: article
-foundations: [academic-integrity, agency, cognitive-offloading]
+foundations: [agency, cognitive-offloading]
 pedagogy: [metacognition, student-engagement]
 technology: [generative-ai]
+assessment: [academic-integrity]
 research_method: [experiment]
 sources: ['raw/papers/your-brain-on-chatgpt-cognitive-debt-essay-writing.md']
 confidence: high

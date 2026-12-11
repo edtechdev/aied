@@ -4,10 +4,10 @@ doi: "10.1007/s40979-026-00216-y"
 created: "2026-09-18T04:12:00-04:00"
 updated: "2026-09-20T06:30:22-04:00"
 type: article
-foundations: [academic-integrity, human-ai-collaboration, theory-development-aied, teacher-ai-competency]
+foundations: [human-ai-collaboration, theory-development-aied, teacher-ai-competency]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, human-in-the-loop-ai]
-assessment: [evaluative-judgment, assessment, ai-detection, authentic-assessment]
+assessment: [evaluative-judgment, assessment, ai-detection, authentic-assessment, academic-integrity]
 methods: [research-methods-aied]
 institutions: [governance, educational-policy-ai]
 ethics: [ai-use-disclosure, equity-in-ai-education, trust]

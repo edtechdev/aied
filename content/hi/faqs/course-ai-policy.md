@@ -9,8 +9,8 @@ connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institu
 connected_podcasts: [design-dont-detect]
 weight: 70
 type: faq
-foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [framing-ai-use-for-students, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure]
 research_method: [literature review, survey]
 audience: [instructors, curriculum designers]

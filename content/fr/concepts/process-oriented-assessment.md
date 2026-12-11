@@ -3,10 +3,9 @@ title: Évaluation orientée sur le processus
 created: "2026-09-26T06:54:53-04:00"
 updated: "2026-12-02T19:52:00-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high

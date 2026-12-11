@@ -4,8 +4,7 @@ created: "2026-09-22T19:16:30-04:00"
 updated: "2026-11-23T14:30:00-05:00"
 type: faq
 weight: 85
-foundations: [academic-integrity]
-assessment: [ai-detection, assessment-validity]
+assessment: [ai-detection, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education, trust, privacy, ai-use-disclosure]
 level: [higher ed]
 audience: [instructors, administrators, assessment professionals]

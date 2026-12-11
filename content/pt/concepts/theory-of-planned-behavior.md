@@ -1,8 +1,8 @@
 ---
 title: "Teoria do Comportamento Planejado"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high

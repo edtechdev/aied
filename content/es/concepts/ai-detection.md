@@ -4,9 +4,9 @@ title: Detección de IA
 created: "2026-09-28T20:16:26-04:00"
 updated: "2026-12-07T17:59:55-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment]
+assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 audience: [learners]
 level: [higher ed]

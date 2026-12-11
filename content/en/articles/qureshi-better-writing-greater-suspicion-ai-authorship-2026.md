@@ -6,9 +6,9 @@ type: article
 authors: ["Qureshi, S.", "Akalin, G.", "Bevins, P. S."]
 published: "2026"
 venue: "Research & Practice in Assessment, 21(3)"
-foundations: [human-ai-collaboration, academic-integrity]
+foundations: [human-ai-collaboration]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, ai-detection, rubrics, educational-measurement, automated-essay-scoring]
+assessment: [assessment-validity, ai-detection, rubrics, educational-measurement, automated-essay-scoring, academic-integrity]
 ethics: [ethics]
 methods: [quantitative-research]
 research_method: [instrument development]

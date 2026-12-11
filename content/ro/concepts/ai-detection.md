@@ -7,9 +7,9 @@ source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_resources: [process-feedback]
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
-assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment]
+assessment: [ai-detection, assessment, assessment-validity, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 audience: [learners]
 level: [higher ed]

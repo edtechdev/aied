@@ -9,9 +9,8 @@ venue: "arXiv preprint 2611.21476"
 source_url: https://arxiv.org/abs/2611.21476
 evidence_context: educational
 confidence: medium
-foundations: [academic-integrity]
 technology: [llm, generative-ai]
-assessment: [assessment, assessment-validity, summative-assessment]
+assessment: [assessment, assessment-validity, summative-assessment, academic-integrity]
 methods: [benchmark, quantitative-research]
 ethics: [equity-in-ai-education]
 research_method: [experiment]

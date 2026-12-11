@@ -3,10 +3,9 @@ title: プロセス志向の評価
 created: "2026-10-10T22:45:45-04:00"
 updated: "2026-12-02T19:52:00-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, ai-detection, assessment-validity, authentic-assessment, evaluative-judgment, formative-assessment, process-oriented-assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high

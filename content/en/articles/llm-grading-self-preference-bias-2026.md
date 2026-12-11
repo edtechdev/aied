@@ -3,9 +3,8 @@ title: "Risks of Using Large Language Models in Grading: LLMs and Humans Prefer 
 created: "2026-09-18T14:40:00-04:00"
 updated: "2026-09-19T14:23:47-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [llm, generative-ai]
-assessment: [automated-assessment, assessment, ai-detection, automated-essay-scoring]
+assessment: [automated-assessment, assessment, ai-detection, automated-essay-scoring, academic-integrity]
 methods: [quantitative-research]
 ethics: [bias-mitigation, equity-in-ai-education]
 research_method: [experiment]

@@ -3,10 +3,10 @@ title: Trabajo en grupo
 created: "2026-09-28T21:09:40-04:00"
 updated: "2026-12-04T10:35:49-05:00"
 type: concept
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment, peer-assessment]
+assessment: [assessment, authentic-assessment, peer-assessment, academic-integrity]
 connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]

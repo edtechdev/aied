@@ -4,8 +4,7 @@ doi: "10.1037/stl0000484"
 created: "2026-09-18T13:40:00-04:00"
 updated: "2026-09-26T07:13:32-04:00"
 type: article
-foundations: [academic-integrity]
-assessment: [assessment, authentic-assessment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, authentic-assessment, formative-assessment, process-oriented-assessment, academic-integrity]
 pedagogy: [pedagogical-partnerships, self-regulated-learning, active-learning]
 institutions: [educational-policy-ai, change-management]
 ethics: [ai-use-disclosure]

@@ -6,10 +6,10 @@ connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-in
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]
 technology: [generative-ai, prompt-engineering]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [ai-misuse-learning-harm, cognitive-offloading, academic-integrity, assessment, ai-literacy, scaffolding, self-regulated-learning, metacognition, motivation, prompt-engineering, ai-sycophancy, trust-calibration, framing-ai-use-for-students, cognitive-surrender]

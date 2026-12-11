@@ -3,8 +3,9 @@ title: Alfabetización en IA
 created: "2026-09-25T03:07:36-04:00"
 updated: "2026-12-10T17:49:07-05:00"
 type: concept
-foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
+foundations: [ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
+assessment: [academic-integrity]
 audience: [faculty developers, instructors, learners]
 level: [higher ed, k 12]
 ai_assist:

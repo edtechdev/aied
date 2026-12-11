@@ -14,11 +14,11 @@ level: [higher ed]
 audience: [administrators, faculty developers, policymakers]
 pedagogy: []
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 methods: [mixed-methods-research, quantitative-research]
 institutions: [governance, educational-policy-ai, regulation]
 ethics: [digital-divide, equity-in-ai-education]
-foundations: [ai-literacy, teacher-role, academic-integrity]
+foundations: [ai-literacy, teacher-role]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

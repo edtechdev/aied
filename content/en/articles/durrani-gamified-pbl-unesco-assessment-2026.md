@@ -19,8 +19,8 @@ audience: [instructors, curriculum designers, administrators, assessment designe
 discipline: [business education, information technology]
 technology: [generative-ai, edtech-platform]
 pedagogy: [problem-based-learning, game-based-learning, motivation]
-assessment: [formative-assessment, summative-assessment, ai-detection, automated-assessment]
-foundations: [academic-integrity, ai-literacy]
+assessment: [formative-assessment, summative-assessment, ai-detection, automated-assessment, academic-integrity]
+foundations: [ai-literacy]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

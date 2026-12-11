@@ -19,10 +19,10 @@ ai_assist:
     date: "2026-11-09"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [human-ai-collaboration, agency, academic-integrity]
+foundations: [human-ai-collaboration, agency]
 pedagogy: [self-regulated-learning, metacognition]
 technology: [generative-ai, llm]
-assessment: []
+assessment: [academic-integrity]
 methods: [ai-assisted-educational-research, qualitative-research]
 institutions: []
 ethics: []

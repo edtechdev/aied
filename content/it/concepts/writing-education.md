@@ -4,9 +4,9 @@ title: "Scrittura"
 created: "2026-10-14T21:58:00-04:00"
 updated: "2026-12-10T19:53:06-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
-assessment: [ai-feedback-quality, automated-essay-scoring, peer-assessment]
+assessment: [ai-feedback-quality, automated-essay-scoring, peer-assessment, academic-integrity]
 discipline: [language learning, writing education]
 level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]

@@ -1,10 +1,10 @@
 ---
 title: Refleksja
 type: concept
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
 technology: [generative-ai, llm, conversational-ai]
-assessment: [eportfolio, formative-assessment, authentic-assessment, self-assessment, automated-essay-scoring]
+assessment: [eportfolio, formative-assessment, authentic-assessment, self-assessment, automated-essay-scoring, academic-integrity]
 methods: [qualitative-research, mixed-methods-research]
 audience: [learners, instructors, instructional designers, researchers]
 level: [higher ed, k 12]

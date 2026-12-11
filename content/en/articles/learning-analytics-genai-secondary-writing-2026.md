@@ -4,11 +4,12 @@ created: "2026-09-22T07:34:00-04:00"
 updated: "2026-10-16T13:51:50-04:00"
 type: article
 published: "2026-09-18"
-foundations: [ai-literacy, academic-integrity, agency, critical-thinking]
+foundations: [ai-literacy, agency, critical-thinking]
 pedagogy: [self-regulated-learning, metacognition, student-ai-interaction]
 technology: [learning-analytics, generative-ai, conversational-ai, visualization]
 methods: [mixed-methods-research, quantitative-research]
 ethics: [ai-misuse-learning-harm]
+assessment: [academic-integrity]
 audience: [instructors, learning analytics designers, educational technology developers, researchers]
 level: [secondary, k 12]
 research_method: [system development, user study]

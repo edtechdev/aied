@@ -4,9 +4,9 @@ doi: "10.3102/0013189X251333638"
 created: "2026-08-19T17:10:00-04:00"
 updated: "2026-09-23T08:37:10-04:00"
 type: article
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment, feedback]
+assessment: [assessment, authentic-assessment, feedback, academic-integrity]
 research_method: [literature review]
 level: [higher ed, k 12]
 sources: ['raw/papers/fenton-oral-exams-ai-authentic-assessment-2025.md']

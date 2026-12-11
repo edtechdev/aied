@@ -12,8 +12,7 @@ ai_assist:
     date: "2026-12-09"
     agent: hermes-agent
 type: concept
-foundations: [academic-integrity]
-assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
+assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement, academic-integrity]
 level: [higher ed, k 12]
 page_kind: [evaluation]
 confidence: high

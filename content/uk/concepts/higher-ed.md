@@ -4,8 +4,9 @@ title: Вища освіта
 created: "2026-10-13T21:30:00-04:00"
 updated: "2026-12-11T00:04:13-05:00"
 type: concept
-foundations: [academic-integrity, ai-education, educational-development]
+foundations: [ai-education, educational-development]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [learners, instructors, faculty developers, administrators]
 level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]

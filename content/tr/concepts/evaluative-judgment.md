@@ -3,9 +3,9 @@ title: Değerlendirici Yargı
 created: "2026-10-14T22:05:00-04:00"
 updated: "2026-11-29T14:05:13-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [assessment-validity, feedback, formative-assessment]
+assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high

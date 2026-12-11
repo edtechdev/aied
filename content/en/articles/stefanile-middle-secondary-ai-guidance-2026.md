@@ -5,8 +5,8 @@ updated: "2026-11-18T10:20:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring, conversational-ai]
-foundations: [ai-literacy, academic-integrity, framing-ai-use-for-students]
-assessment: [formative-assessment, authentic-assessment]
+foundations: [ai-literacy, framing-ai-use-for-students]
+assessment: [formative-assessment, authentic-assessment, academic-integrity]
 sources: ['raw/papers/stefanile-middle-secondary-ai-guidance-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111953"
 doi: "10.3390/educsci16111953"

@@ -4,9 +4,9 @@ doi: "10.1016/j.caeai.2025.100497"
 created: "2026-08-24T05:31:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai, learning-analytics]
-assessment: [assessment, authentic-assessment, educational-measurement, formative-assessment]
+assessment: [assessment, authentic-assessment, educational-measurement, formative-assessment, academic-integrity]
 audience: [instructors]
 level: [higher ed]
 sources: ['raw/papers/assessing-student-drive-framework-2025.md']

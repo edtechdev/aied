@@ -2,12 +2,12 @@
 title: רגולציה של בינה מלאכותית בחינוך
 created: "2026-10-12T21:40:00-04:00"
 type: concept
-foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
 level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
+assessment: [academic-integrity]
 translation_of: concepts/regulation
 updated: "2026-12-10T20:41:58-05:00"
 source_updated: "2026-11-30T07:52:09-05:00"

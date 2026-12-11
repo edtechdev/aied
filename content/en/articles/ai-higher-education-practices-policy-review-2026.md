@@ -8,12 +8,13 @@ published: "2026-12-08"
 venue: "Discover Education, 5, 1463"
 source_url: "https://doi.org/10.1007/s44217-026-02555-x"
 doi: "10.1007/s44217-026-02555-x"
-foundations: [academic-integrity, ai-literacy, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-engagement]
 technology: [generative-ai, machine-learning, personalized-learning]
 institutions: [educational-policy-ai, governance, change-management]
 ethics: [equity-in-ai-education, bias-mitigation, privacy, digital-divide]
 methods: [meta-analysis-systematic-review]
+assessment: [academic-integrity]
 level: [higher ed]
 audience: [administrators, policymakers, researchers, faculty developers]
 research_method: [literature review]

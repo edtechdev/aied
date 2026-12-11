@@ -3,9 +3,10 @@ title: "AI Literacy as an Essential Competency: A Review of Frameworks for Integ
 created: "2026-12-06T01:14:29-05:00"
 updated: "2026-12-06T01:14:29-05:00"
 type: article
-foundations: [ai-literacy, curriculum-design, academic-integrity]
+foundations: [ai-literacy, curriculum-design]
 technology: [generative-ai]
 methods: [meta-analysis-systematic-review]
+assessment: [academic-integrity]
 research_method: [literature review]
 level: [higher ed, undergraduate]
 audience: [instructors, curriculum designers, administrators, faculty developers]

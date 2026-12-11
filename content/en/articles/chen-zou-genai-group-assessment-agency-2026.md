@@ -4,10 +4,10 @@ doi: "10.1080/02602938.2026.2730644"
 created: "2026-09-10T05:34:38-04:00"
 updated: "2026-09-23T09:52:53-04:00"
 type: article
-foundations: [academic-integrity, agency]
+foundations: [agency]
 pedagogy: [collaborative-learning]
 technology: [generative-ai]
-assessment: [assessment, group-work]
+assessment: [assessment, group-work, academic-integrity]
 methods: [qualitative-research]
 research_method: [interviews, thematic analysis]
 discipline: [teacher education]

@@ -3,9 +3,8 @@ title: "দূরবর্তী প্রক্টরিং"
 created: "2026-08-20T04:50:00-04:00"
 updated: "2026-11-25T09:57:15-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [online-teaching-and-learning]
-assessment: [process-oriented-assessment, remote-proctoring, summative-assessment]
+assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
 ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high

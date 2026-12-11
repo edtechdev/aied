@@ -6,10 +6,10 @@ connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-in
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
 type: concept
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 pedagogy: [metacognition, motivation, scaffolding, self-regulated-learning]
 technology: [generative-ai, prompt-engineering]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
 source_updated: "2026-11-20T07:49:27-05:00"

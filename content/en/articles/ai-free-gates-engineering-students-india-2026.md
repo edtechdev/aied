@@ -3,12 +3,13 @@ title: "From AI-Free Gates to AI-First Work: How Engineering Students in India N
 created: "2026-10-22T09:23:20-04:00"
 updated: "2026-10-22T09:25:00-04:00"
 type: article
-foundations: [academic-integrity, learner-identity, agency]
+foundations: [learner-identity, agency]
 pedagogy: [student-ai-interaction, career-development-and-readiness, social-norms-ai-use]
 technology: [generative-ai]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 ethics: [global-south]
+assessment: [academic-integrity]
 research_method: [interviews, thematic analysis]
 discipline: [engineering education]
 level: [higher ed, undergraduate]

@@ -4,9 +4,10 @@ doi: "10.1177/00986283261502343"
 created: "2026-11-17T04:18:58-05:00"
 updated: "2026-11-17T09:20:00-05:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 ethics: [ai-misuse-learning-harm]
 methods: [quantitative-research, mixed-methods-research]
+assessment: [academic-integrity]
 research_method: [survey, network analysis]
 audience: [instructors, administrators, curriculum designers]
 level: [higher ed]

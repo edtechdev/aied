@@ -3,9 +3,9 @@ title: "Teaching Intro AI When the Tools Can Do the Homework: A Course Redesign 
 created: "2026-08-10T09:10:02-04:00"
 updated: "2026-09-24T12:02:37-04:00"
 type: article
-foundations: [academic-integrity, ai-education, ai-literacy, learning-design]
+foundations: [ai-education, ai-literacy, learning-design]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ethics]
 audience: [instructors]
 research_method: [case study]

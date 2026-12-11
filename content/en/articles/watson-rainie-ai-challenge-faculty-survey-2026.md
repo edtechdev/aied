@@ -3,10 +3,10 @@ title: "The AI challenge: How college faculty assess the present and future of h
 created: "2026-09-18T08:10:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, critical-thinking, ai-literacy, teacher-ai-competency]
+foundations: [critical-thinking, ai-literacy, teacher-ai-competency]
 pedagogy: [metacognition, student-ai-interaction]
 technology: [generative-ai]
-assessment: [ai-detection, assessment-validity]
+assessment: [ai-detection, assessment-validity, academic-integrity]
 methods: [quantitative-research]
 institutions: [educational-policy-ai, governance, change-management]
 ethics: [ai-misuse-learning-harm, trust, equity-in-ai-education]

@@ -5,8 +5,8 @@ updated: "2026-11-29T11:25:55-05:00"
 type: faq
 weight: 88
 audience: [instructors, assessment designers]
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 source_updated: "2026-11-29T09:15:00-05:00"
 translation_of: faqs/reduce-ai-cheating
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."

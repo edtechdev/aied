@@ -4,9 +4,9 @@ doi: "10.1080/02602938.2026.2686727"
 created: "2026-07-19T04:33:04-04:00"
 updated: "2026-09-20T03:44:50-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, rag]
-assessment: [assessment, authentic-assessment]
+assessment: [assessment, authentic-assessment, academic-integrity]
 methods: [design-based-research]
 audience: [researchers, instructors]
 research_method: [quasi-experiment]

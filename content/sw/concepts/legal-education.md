@@ -2,10 +2,10 @@
 title: Elimu ya Sheria
 created: "2026-10-13T04:48:00-04:00"
 type: concept
-foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
+foundations: [critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
 technology: [generative-ai, llm]
-assessment: [assessment-validity, authentic-assessment]
+assessment: [assessment-validity, authentic-assessment, academic-integrity]
 institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, ethics]
 discipline: [legal education]

@@ -8,10 +8,10 @@ published: "2026-09-30"
 venue: "ASEE Computers in Education"
 source_url: https://doi.org/10.18260/B4B8-9A-63670
 doi: "10.18260/B4B8-9A-63670"
-foundations: [academic-integrity, human-ai-collaboration]
+foundations: [human-ai-collaboration]
 pedagogy: [student-ai-interaction, self-regulated-learning, help-seeking]
 technology: [generative-ai, conversational-ai, learning-analytics, technology-acceptance-model]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [privacy, ai-misuse-learning-harm]
 research_method: [quasi-experiment, secondary analysis]
 discipline: [engineering education]

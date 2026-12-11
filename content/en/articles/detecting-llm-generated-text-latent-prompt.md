@@ -3,9 +3,9 @@ title: "Once a Response, Always a Response: Detecting LLM-generated Text via Lat
 created: "2026-08-09T07:09:19-04:00"
 updated: "2026-09-19T12:17:22-04:00"
 type: article
-foundations: [academic-integrity, ai-education]
+foundations: [ai-education]
 technology: [generative-ai, llm]
-assessment: [ai-detection]
+assessment: [ai-detection, academic-integrity]
 audience: [software developers]
 page_kind: [evaluation]
 sources: ['raw/papers/2608.05741v1.md']

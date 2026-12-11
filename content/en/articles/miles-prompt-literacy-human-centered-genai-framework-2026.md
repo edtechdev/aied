@@ -4,9 +4,10 @@ doi: "10.55982/openpraxis.18.3.1191"
 created: "2026-09-14T11:12:30-04:00"
 updated: "2026-09-19T07:32:15-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, human-ai-collaboration]
+foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [constructivist, critical-pedagogy, metacognition]
 technology: [generative-ai, prompt-engineering]
+assessment: [academic-integrity]
 research_method: [theoretical analysis]
 level: [higher ed]
 page_kind: [framework]

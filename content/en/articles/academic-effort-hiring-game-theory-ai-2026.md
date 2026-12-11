@@ -16,8 +16,8 @@ page_kind: [framework]
 research_method: [theoretical analysis]
 level: [graduate, higher ed]
 audience: [administrators, faculty developers, researchers, policymakers]
-assessment: [assessment-validity, oral-assessment]
-foundations: [theory-development-aied, academic-integrity]
+assessment: [assessment-validity, oral-assessment, academic-integrity]
+foundations: [theory-development-aied]
 institutions: []
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

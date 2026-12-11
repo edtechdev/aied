@@ -3,10 +3,10 @@ title: "AI-assisted assessment and instruction in higher education: Foundations,
 created: "2026-09-18T13:40:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-assessment: [assessment, authentic-assessment, automated-assessment, summative-assessment]
+assessment: [assessment, authentic-assessment, automated-assessment, summative-assessment, academic-integrity]
 technology: [generative-ai, llm]
 institutions: [educational-policy-ai]
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 methods: [research-methods-aied]
 research_method: [position paper, theoretical analysis]
 level: [higher ed]

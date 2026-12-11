@@ -3,9 +3,10 @@ title: "A study of GenAI usage by Design Students: Analysis of Survey Results an
 created: "2026-07-22T04:33:04-04:00"
 updated: "2026-09-20T03:44:50-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai]
 methods: [mixed-methods-research]
+assessment: [academic-integrity]
 research_method: [survey]
 discipline: [design education, writing education]
 audience: [learners]

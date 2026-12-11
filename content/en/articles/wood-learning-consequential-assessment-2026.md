@@ -3,9 +3,8 @@ title: "Learning-consequential assessment: making learning count when students u
 created: "2026-11-18T09:22:29-05:00"
 updated: "2026-11-18T10:00:00-05:00"
 type: article
-assessment: [assessment, assessment-validity, evaluative-judgment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, evaluative-judgment, process-oriented-assessment, academic-integrity]
 technology: [generative-ai]
-foundations: [academic-integrity]
 sources: ['raw/papers/wood-learning-consequential-assessment-2026.md']
 source_url: "https://doi.org/10.35542/osf.io/jt5uf_v2"
 doi: "10.35542/osf.io/jt5uf_v2"

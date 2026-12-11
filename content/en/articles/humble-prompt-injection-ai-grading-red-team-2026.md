@@ -4,9 +4,9 @@ doi: "10.1007/s10805-026-09758-9"
 created: "2026-09-18T04:30:00-04:00"
 updated: "2026-09-19T06:05:00-04:00"
 type: article
-foundations: [academic-integrity, reducing-ai-misuse, human-ai-collaboration, teacher-ai-competency]
+foundations: [reducing-ai-misuse, human-ai-collaboration, teacher-ai-competency]
 technology: [generative-ai, llm, prompt-engineering, ai-technologies]
-assessment: [automated-assessment, assessment-validity, automated-essay-scoring, summative-assessment]
+assessment: [automated-assessment, assessment-validity, automated-essay-scoring, summative-assessment, academic-integrity]
 methods: [ai-ed-evaluation, quantitative-research]
 institutions: [educational-policy-ai, governance]
 ethics: [trust, guardrails, trust-calibration]

@@ -8,9 +8,9 @@ research_method: [theoretical analysis]
 evidence_context: educational
 level: [higher ed, graduate, undergraduate]
 audience: [administrators, assessment designers, policymakers, researchers]
-foundations: [academic-integrity, theories-and-frameworks, theory-development-aied]
+foundations: [theories-and-frameworks, theory-development-aied]
 technology: [generative-ai]
-assessment: [assessment-validity, ai-detection, process-oriented-assessment]
+assessment: [assessment-validity, ai-detection, process-oriented-assessment, academic-integrity]
 institutions: [educational-policy-ai, regulation]
 confidence: medium
 sources: ['raw/papers/meng-synthetic-credentialism-framework-2026.md']

@@ -5,10 +5,10 @@ updated: "2026-11-21T08:20:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
-foundations: [ai-literacy, critical-thinking, academic-integrity]
+foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-experience]
 technology: [generative-ai]
-assessment: [self-report-measures]
+assessment: [self-report-measures, academic-integrity]
 ethics: [ethics, privacy, bias-mitigation, digital-divide, differential-effects-across-learner-groups]
 methods: [quantitative-research]
 research_method: [survey, structural equation modeling]

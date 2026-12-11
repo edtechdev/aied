@@ -15,11 +15,11 @@ level: [higher ed, undergraduate]
 audience: [instructors, administrators, researchers]
 pedagogy: [student-ai-interaction, self-regulated-learning]
 technology: [generative-ai, llm]
-assessment: []
+assessment: [academic-integrity]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
 ethics: []
-foundations: [cognitive-offloading, academic-integrity]
+foundations: [cognitive-offloading]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

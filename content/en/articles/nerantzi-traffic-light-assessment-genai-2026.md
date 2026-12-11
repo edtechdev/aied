@@ -8,10 +8,10 @@ published: "2026-09-10"
 venue: "Open Scholarship of Teaching and Learning"
 source_url: https://doi.org/10.56230/osotl.151
 doi: "10.56230/osotl.151"
-foundations: [academic-integrity, ai-literacy, teacher-role]
+foundations: [ai-literacy, teacher-role]
 pedagogy: [reflection, student-ai-interaction, student-engagement]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment, evaluative-judgment, process-oriented-assessment]
+assessment: [assessment, authentic-assessment, evaluative-judgment, process-oriented-assessment, academic-integrity]
 ethics: [ai-use-disclosure, ethics]
 research_method: [position paper]
 evidence_context: educational

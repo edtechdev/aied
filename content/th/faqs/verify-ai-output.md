@@ -5,8 +5,9 @@ updated: "2026-11-30T15:47:40-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, critical-thinking]
+foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 ethics: [hallucination-risk, trust-calibration]
+assessment: [academic-integrity]
 research_method: [experiment, literature review, survey]
 audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]

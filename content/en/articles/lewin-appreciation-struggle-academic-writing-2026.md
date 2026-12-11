@@ -8,10 +8,10 @@ venue: "Computers and Education Open"
 doi: "10.1016/j.caeo.2026.100435"
 published: "2026-11-15"
 evidence_context: educational
-foundations: [ai-literacy, learner-identity, agency, academic-integrity, human-ai-collaboration]
+foundations: [ai-literacy, learner-identity, agency, human-ai-collaboration]
 pedagogy: [activity-theory-aied, productive-failure, reflection, self-efficacy, student-experience, scaffolding, sociocultural-learning]
 technology: [generative-ai, llm]
-assessment: [feedback, formative-assessment, rubrics]
+assessment: [feedback, formative-assessment, rubrics, academic-integrity]
 methods: [qualitative-research, longitudinal-research]
 ethics: [ai-use-disclosure]
 discipline: [writing education, english education, humanities education]

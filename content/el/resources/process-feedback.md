@@ -9,8 +9,8 @@ author: "The Process Feedback project"
 resource_type: [assessment instrument, application]
 access: [free with account]
 last_verified: "2026-09-23"
-foundations: [academic-integrity, ai-literacy]
-assessment: [formative-assessment]
+foundations: [ai-literacy]
+assessment: [formative-assessment, academic-integrity]
 pedagogy: [self-regulated-learning, metacognition]
 audience: [instructors, learners]
 level: [higher ed, k 12]

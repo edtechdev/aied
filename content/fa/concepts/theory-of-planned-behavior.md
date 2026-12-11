@@ -6,8 +6,8 @@ translation_of: "concepts/theory-of-planned-behavior"
 source_updated: "2026-11-28T16:10:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
+assessment: [academic-integrity]
 audience: [instructors, administrators, researchers]
 level: [higher ed, secondary]
 confidence: high

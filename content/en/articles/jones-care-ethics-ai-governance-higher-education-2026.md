@@ -20,11 +20,11 @@ level: [higher ed]
 audience: [instructors, administrators, institutions, policymakers, faculty developers]
 pedagogy: []
 technology: [generative-ai, learning-analytics]
-assessment: [assessment-validity, ai-detection, remote-proctoring]
+assessment: [assessment-validity, ai-detection, remote-proctoring, academic-integrity]
 methods: []
 institutions: [governance, educational-policy-ai]
 ethics: [equity-in-ai-education, accessibility, bias-mitigation, differential-effects-across-learner-groups, trust]
-foundations: [academic-integrity, ai-literacy, theory-development-aied]
+foundations: [ai-literacy, theory-development-aied]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting

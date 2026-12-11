@@ -7,10 +7,10 @@ authors: ["Kunkel, J."]
 published: "2026-11"
 venue: "arXiv preprint"
 source_url: "https://arxiv.org/abs/2612.08935"
-foundations: [critical-thinking, ai-literacy, philosophy-of-ai-in-education, academic-integrity, critiques-of-ai-in-education]
+foundations: [critical-thinking, ai-literacy, philosophy-of-ai-in-education, critiques-of-ai-in-education]
 pedagogy: [problem-solving, reflection, transfer-of-learning]
 technology: [generative-ai, llm]
-assessment: [assessment, assessment-validity, process-oriented-assessment, formative-assessment, feedback]
+assessment: [assessment, assessment-validity, process-oriented-assessment, formative-assessment, feedback, academic-integrity]
 institutions: [governance, institutional-ai-infrastructure, shadow-ai]
 ethics: [ai-sycophancy, accessibility]
 level: [higher ed]

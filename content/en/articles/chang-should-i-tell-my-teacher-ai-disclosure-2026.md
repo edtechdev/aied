@@ -3,10 +3,10 @@ title: "\"Should I Tell My Teacher?\" Student AI Disclosure Practices, Stigma, a
 created: "2026-08-27T11:15:00-04:00"
 updated: "2026-11-26T12:05:00-05:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [help-seeking, self-regulated-learning, social-emotional-learning]
 technology: [generative-ai]
 ethics: [ai-use-disclosure]
+assessment: [academic-integrity]
 research_method: [survey]
 level: [higher ed]
 sources: ['raw/papers/chang-should-i-tell-my-teacher-ai-disclosure-2026.md']

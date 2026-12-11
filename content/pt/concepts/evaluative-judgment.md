@@ -3,9 +3,9 @@ title: "Juízo avaliativo"
 created: "2026-09-10T05:58:00-04:00"
 updated: "2026-12-10T21:25:54-05:00"
 type: concept
-foundations: [academic-integrity, critical-thinking]
+foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
-assessment: [assessment-validity, feedback, formative-assessment]
+assessment: [assessment-validity, feedback, formative-assessment, academic-integrity]
 audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high

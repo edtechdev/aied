@@ -10,9 +10,9 @@ research_method: [system development, design and evaluation study, user study]
 level: [higher ed]
 audience: [instructors, researchers]
 technology: [educational-nlp, generative-ai, llm, multimodal]
-assessment: [assessment-validity, automated-assessment]
+assessment: [assessment-validity, automated-assessment, academic-integrity]
 ethics: [accessibility, ai-misuse-learning-harm]
-foundations: [academic-integrity, reducing-ai-misuse]
+foundations: [reducing-ai-misuse]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

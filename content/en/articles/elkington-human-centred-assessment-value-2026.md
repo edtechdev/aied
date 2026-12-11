@@ -20,11 +20,11 @@ level: [higher ed]
 audience: [instructors, assessment designers, faculty developers, curriculum designers, administrators]
 pedagogy: [scaffolding, creativity, student-ai-interaction]
 technology: [generative-ai]
-assessment: [authentic-assessment, assessment-validity, feedback, formative-assessment]
+assessment: [authentic-assessment, assessment-validity, feedback, formative-assessment, academic-integrity]
 methods: []
 institutions: []
 ethics: [accessibility, equity-in-ai-education, ai-use-disclosure]
-foundations: [human-ai-collaboration, academic-integrity]
+foundations: [human-ai-collaboration]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting

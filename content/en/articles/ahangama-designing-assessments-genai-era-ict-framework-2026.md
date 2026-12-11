@@ -6,10 +6,10 @@ updated: "2026-09-23T13:20:00-04:00"
 type: article
 sources: ['raw/papers/ahangama-designing-assessments-genai-era-ict-framework-2026.md']
 confidence: medium
-foundations: [academic-integrity, curriculum-design, theories-and-frameworks]
+foundations: [curriculum-design, theories-and-frameworks]
 pedagogy: [scaffolding, career-development-and-readiness]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, summative-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, summative-assessment, academic-integrity]
 methods: [qualitative-research, research-methods-aied]
 institutions: [change-management, educational-policy-ai, governance]
 ethics: [equity-in-ai-education, privacy]

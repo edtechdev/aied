@@ -11,8 +11,9 @@ research_method: [secondary analysis, thematic analysis]
 level: [higher ed, k 12]
 audience: [instructors, researchers, policymakers]
 technology: [generative-ai, llm, conversational-ai]
-foundations: [academic-integrity, ai-literacy, teacher-role]
+foundations: [ai-literacy, teacher-role]
 methods: [mixed-methods-research, qualitative-research, quantitative-research]
+assessment: [academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

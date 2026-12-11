@@ -3,9 +3,9 @@ title: "Measuring How Students Rely on Generative AI in Academic Writing: Develo
 created: "2026-07-17T04:33:04-04:00"
 updated: "2026-09-20T03:45:11-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai]
-assessment: [educational-measurement]
+assessment: [educational-measurement, academic-integrity]
 research_method: [survey]
 discipline: [writing education]
 audience: [researchers, instructors]

@@ -3,8 +3,8 @@ title: "Quelles sont les bonnes pratiques pour enseigner l'écriture dans le con
 created: "2026-09-22T19:14:45-04:00"
 updated: "2026-11-23T14:30:00-05:00"
 type: faq
-foundations: [academic-integrity, cognitive-offloading]
-assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment]
+foundations: [cognitive-offloading]
+assessment: [ai-feedback-quality, assessment-validity, evaluative-judgment, feedback-literacy, peer-assessment, academic-integrity]
 ethics: [ai-use-disclosure, multilingual-learning]
 weight: 80
 audience: [instructors, instructional designers]

@@ -3,9 +3,10 @@ title: オンライン教育と学習
 created: "2026-10-10T22:45:47-04:00"
 updated: "2026-12-10T20:38:00-05:00"
 type: concept
-foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
+foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
 technology: [generative-ai]
+assessment: [academic-integrity]
 level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]

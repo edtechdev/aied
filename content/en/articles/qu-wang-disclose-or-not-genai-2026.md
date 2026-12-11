@@ -4,11 +4,11 @@ doi: "10.1111/bjep.70086"
 created: "2026-08-25T09:50:00-04:00"
 updated: "2026-09-19T09:11:03-04:00"
 type: article
-foundations: [academic-integrity]
 pedagogy: [learning-theories]
 technology: [generative-ai]
 methods: [mixed-methods-research]
 ethics: [trust]
+assessment: [academic-integrity]
 research_method: [survey]
 level: [higher ed]
 sources: ['raw/papers/qu-wang-disclose-or-not-genai-2026.md']

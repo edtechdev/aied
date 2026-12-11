@@ -3,9 +3,8 @@ title: المراقبة عن بعد
 created: "2026-10-12T21:05:00-04:00"
 updated: "2026-11-22T16:05:00-05:00"
 type: concept
-foundations: [academic-integrity]
 pedagogy: [online-teaching-and-learning]
-assessment: [process-oriented-assessment, remote-proctoring, summative-assessment]
+assessment: [process-oriented-assessment, remote-proctoring, summative-assessment, academic-integrity]
 ethics: [equity-in-ai-education, privacy]
 level: [higher ed]
 confidence: high

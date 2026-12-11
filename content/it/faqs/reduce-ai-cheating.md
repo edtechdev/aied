@@ -7,8 +7,8 @@ connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, address
 connected_videos: [ai-misuse-to-collaboration]
 audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

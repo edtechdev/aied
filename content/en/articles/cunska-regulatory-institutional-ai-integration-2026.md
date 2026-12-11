@@ -10,8 +10,8 @@ source_url: "https://doi.org/10.3390/educsci16122046"
 doi: "10.3390/educsci16122046"
 technology: [llm, generative-ai]
 methods: [mixed-methods-research, qualitative-research]
-foundations: [academic-integrity, educational-development, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [educational-development, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 level: [higher ed]
 audience: [administrators, faculty developers, policymakers]
 research_method: [survey, interviews, policy analysis]

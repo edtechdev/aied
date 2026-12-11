@@ -6,8 +6,8 @@ connected_videos: [ai-misuse-to-collaboration]
 audience: [instructors, assessment designers]
 connected_podcasts: [design-dont-detect]
 weight: 88
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
 translation_of: faqs/reduce-ai-cheating

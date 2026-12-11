@@ -8,8 +8,7 @@ connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 weight: 84
 audience: [instructors, assessment designers]
-foundations: [academic-integrity]
-assessment: [assessment, assessment-validity, authentic-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, academic-integrity]
 reviewed_by: [editor]
 contributors: [editor]
 ai_assist:

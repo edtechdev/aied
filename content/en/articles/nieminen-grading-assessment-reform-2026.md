@@ -11,9 +11,9 @@ confidence: high
 evidence_context: educational
 research_method: [theoretical analysis, policy analysis]
 page_kind: [framework]
-foundations: [academic-integrity, learner-identity, agency]
+foundations: [learner-identity, agency]
 technology: [generative-ai]
-assessment: [assessment, summative-assessment, automated-assessment, educational-measurement]
+assessment: [assessment, summative-assessment, automated-assessment, educational-measurement, academic-integrity]
 institutions: [educational-policy-ai, governance, regulation]
 audience: [instructors, assessment designers, administrators, policymakers]
 level: [higher ed]

@@ -4,7 +4,7 @@ doi: "10.1080/1360144X.2026.2680432"
 created: "2026-08-15T07:40:37-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, educational-development, teacher-role, teacher-ai-competency]
+foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 pedagogy: [learning-theories]
 technology: [generative-ai]
 research_method: [theoretical analysis]
@@ -14,6 +14,7 @@ sources: ['raw/papers/laidlaw-genai-identity-crisis-faculty-2026.md']
 confidence: high
 page_kind: [framework]
 institutions: [educational-policy-ai]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** Laidlaw (2026), an autoethnographic "[[reflection|Reflections]] on Practice" piece from a regional Australian university, argues that GenAI integration in [[higher-ed|higher education]] is a **professional identity crisis and ontological transformation**, not a skills gap. Applying threshold concept theory (Meyer & Land), she shows that GenAI exhibits all five threshold characteristics (transformative, troublesome, irreversible, integrative, bounded) and that faculty [[anxiety-and-stress|anxiety]], resistance, and confusion are *necessary components of threshold crossing*, not deficits to be corrected. She argues skills-based training fails because faculty face existential questions about purpose and relevance, and that [[educational-development|academic developers]] must shift from instrumental training to identity-supporting, liminality-honoring practices.

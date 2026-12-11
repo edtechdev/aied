@@ -9,10 +9,10 @@ venue: "Discover Education 5:570"
 source_url: https://doi.org/10.1007/s44217-026-01579-7
 doi: "10.1007/s44217-026-01579-7"
 evidence_context: educational
-foundations: [academic-integrity, teacher-ai-competency, ai-literacy, theories-and-frameworks, limitations-in-aied-research, human-ai-collaboration]
+foundations: [teacher-ai-competency, ai-literacy, theories-and-frameworks, limitations-in-aied-research, human-ai-collaboration]
 pedagogy: [tpack, constructivist, reflection, professional-training, self-efficacy, collaborative-learning]
 technology: [generative-ai, llm, prompt-engineering, conversational-ai]
-assessment: [assessment, self-report-measures, authentic-assessment, evaluative-judgment, feedback]
+assessment: [assessment, self-report-measures, authentic-assessment, evaluative-judgment, feedback, academic-integrity]
 methods: [meta-analysis-systematic-review, mixed-methods-research]
 institutions: [change-management, educational-policy-ai]
 ethics: [ethics, equity-in-ai-education, privacy]

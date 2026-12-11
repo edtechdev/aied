@@ -4,8 +4,7 @@ created: "2026-10-13T14:45:00-04:00"
 updated: "2026-12-10T21:13:41-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 type: concept
-foundations: [academic-integrity]
-assessment: [authentic-assessment, automated-assessment, formative-assessment]
+assessment: [authentic-assessment, automated-assessment, formative-assessment, academic-integrity]
 ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]

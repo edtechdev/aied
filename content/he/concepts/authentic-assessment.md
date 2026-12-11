@@ -3,10 +3,9 @@ title: הערכה אותנטית
 created: "2026-10-12T20:40:00-04:00"
 type: concept
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
-foundations: [academic-integrity]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment]
+assessment: [assessment, assessment-validity, authentic-assessment, formative-assessment, process-oriented-assessment, academic-integrity]
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment

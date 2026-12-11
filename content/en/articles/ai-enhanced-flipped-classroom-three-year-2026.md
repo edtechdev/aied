@@ -15,8 +15,8 @@ ethics: [hallucination-risk, trust]
 technology: [conversational-ai, generative-ai, llm]
 pedagogy: [active-learning, collaborative-learning, constructivist, scaffolding, self-directed-learning, self-regulated-learning, student-ai-interaction, student-engagement]
 methods: [mixed-methods-research]
-foundations: [academic-integrity, critical-thinking, human-ai-collaboration]
-assessment: [assessment, learning-gains, self-report-measures]
+foundations: [critical-thinking, human-ai-collaboration]
+assessment: [assessment, learning-gains, self-report-measures, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash

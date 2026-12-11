@@ -514,6 +514,12 @@ concepts:
     - over-reliance on chatgpt
     - students rely on chatgpt
     - students rely too much on chatgpt
+  cognitive-offloading-research:
+    title: Cognitive Offloading Research
+    aliases:
+    - cognitive offloading research
+    - offloading evidence
+    - offloading studies
   cognitive-psychology:
     title: Cognitive Psychology
     aliases:
@@ -2504,7 +2510,6 @@ sections:
     - agentic-ai
     - misconceptions
     - framing-ai-use-for-students
-    - academic-integrity
     - teacher-role
     - learning-design
     - educational-development
@@ -2518,6 +2523,7 @@ sections:
   - label: Over-reliance and misuse
     items:
     - cognitive-offloading
+    - cognitive-offloading-research
     - cognitive-surrender
     - reducing-ai-misuse
   - label: The field
@@ -2746,8 +2752,6 @@ sections:
     - ai-feedback-quality
     - formative-assessment
     - summative-assessment
-    - authentic-assessment
-    - process-oriented-assessment
     - rubrics
     - group-work
     - eportfolio
@@ -2757,6 +2761,13 @@ sections:
     - automated-assessment
     - automated-essay-scoring
     - automated-question-generation
+  - label: Integrity and assessment design
+    items:
+    - academic-integrity
+    - ai-detection
+    - remote-proctoring
+    - process-oriented-assessment
+    - authentic-assessment
   - label: Measurement and validity
     items:
     - assessment-validity
@@ -2764,8 +2775,6 @@ sections:
     - educational-measurement
     - item-response-theory
     - self-report-measures
-    - ai-detection
-    - remote-proctoring
     - learning-gains
 - heading: Research methods and evaluation
   groups:

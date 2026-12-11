@@ -9,10 +9,10 @@ published: "2026"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41669
 doi: "10.14434/jotlt.v12i1.41669"
-foundations: [ai-literacy, critical-thinking, human-ai-collaboration, academic-integrity]
+foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 pedagogy: [metacognition, reflection, scaffolding, student-ai-interaction]
 technology: [generative-ai, llm, prompt-engineering]
-assessment: [evaluative-judgment, automated-essay-scoring]
+assessment: [evaluative-judgment, automated-essay-scoring, academic-integrity]
 ethics: [trust]
 research_method: [case study, survey, thematic analysis]
 discipline: [humanities education]

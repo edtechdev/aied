@@ -6,10 +6,10 @@ translation_of: "concepts/ai-assisted-educational-research"
 source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
-foundations: [ai-literacy, human-ai-collaboration, academic-integrity]
+foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
 methods: [research-methods-aied, meta-analysis-systematic-review, qualitative-research, quantitative-research, ai-ed-evaluation, benchmark, mixed-methods-research]
-assessment: [educational-measurement, learning-gains]
+assessment: [educational-measurement, learning-gains, academic-integrity]
 ethics: [ai-use-disclosure, hallucination-risk, trust]
 audience: [researchers, instructors, faculty developers]
 level: [higher ed]

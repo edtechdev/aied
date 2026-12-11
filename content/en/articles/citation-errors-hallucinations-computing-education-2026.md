@@ -3,9 +3,8 @@ title: "Testing Our Foundations: Citation Trends, Errors, and Emerging Hallucina
 created: "2026-09-16T09:40:00-04:00"
 updated: "2026-09-19T07:04:04-04:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, llm]
-assessment: [peer-assessment]
+assessment: [peer-assessment, academic-integrity]
 ethics: [hallucination-risk]
 sources: ['raw/papers/citation-errors-hallucinations-computing-education-2026.md']
 confidence: high

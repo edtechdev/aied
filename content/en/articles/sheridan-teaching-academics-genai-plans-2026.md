@@ -9,10 +9,11 @@ page_kind: [synthesis]
 research_method: [survey, thematic analysis]
 level: [higher ed]
 audience: [faculty developers, administrators, researchers]
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 technology: [generative-ai]
 institutions: [educational-policy-ai]
 ethics: [ethics]
+assessment: [academic-integrity]
 confidence: medium
 sources: ['raw/papers/sheridan-teaching-academics-genai-plans-2026.md']
 source_url: "https://doi.org/10.53761/2gwdn219"

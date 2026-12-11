@@ -5,9 +5,9 @@ created: "2026-09-10T15:08:00-04:00"
 updated: "2026-09-19T10:56:42-04:00"
 type: article
 page_kind: [design case]
-foundations: [academic-integrity, curriculum-design, educational-development, framing-ai-use-for-students]
+foundations: [curriculum-design, educational-development, framing-ai-use-for-students]
 technology: [generative-ai]
-assessment: [assessment, authentic-assessment]
+assessment: [assessment, authentic-assessment, academic-integrity]
 methods: [design-based-research]
 pedagogy: [career-development-and-readiness]
 audience: [instructors, faculty developers, instructional designers, curriculum designers]

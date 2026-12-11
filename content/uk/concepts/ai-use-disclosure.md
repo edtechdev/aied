@@ -3,9 +3,8 @@ title: Заяви про використання ШІ та розкриття �
 updated: "2026-12-10T23:35:01-05:00"
 created: "2026-10-13T20:13:30-04:00"
 type: concept
-foundations: [academic-integrity]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure, ethics, trust]
 connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-under-13, course-ai-policy]
 level: [higher ed]

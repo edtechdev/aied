@@ -16,10 +16,10 @@ published: "2027"
 source_depth: full text
 confidence: high
 verified: [citation, numbers, links]
-foundations: [ai-literacy, teacher-ai-competency, teacher-role, academic-integrity, critical-thinking]
+foundations: [ai-literacy, teacher-ai-competency, teacher-role, critical-thinking]
 pedagogy: [tpack, reflection]
 technology: [generative-ai, prompt-engineering]
-assessment: [evaluative-judgment]
+assessment: [evaluative-judgment, academic-integrity]
 methods: [qualitative-research]
 ethics: [trust]
 contributors: [editor]

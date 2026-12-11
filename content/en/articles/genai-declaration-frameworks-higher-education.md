@@ -3,7 +3,7 @@ title: "Structuring Transparency: Developing Domain-Specific Generative AI Decla
 created: "2026-06-12T04:33:04-04:00"
 updated: "2026-09-17T02:26:00-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai, rag]
 research_method: [position paper, theoretical analysis]
 audience: [administrators, instructors]
@@ -12,6 +12,7 @@ sources: ['raw/papers/2606.13389.md']
 confidence: high
 discipline: [cs education]
 institutions: [educational-policy-ai, regulation]
+assessment: [academic-integrity]
 ---
 
 > **Synthesis:** As [[generative-ai|generative AI]] disrupts [[higher-ed|higher education]], institutions increasingly require students to declare AI use. However, generic binary declarations (e.g., "I used GenAI") fail to capture the nuanced application of these tools across different academic tasks. Micallef & Petrovska argue that establishing transparency is key to protecting [[academic-integrity|academic integrity]], promoting [[ai-literacy|AI literacy]], and shifting the focus from policing to professional practice.

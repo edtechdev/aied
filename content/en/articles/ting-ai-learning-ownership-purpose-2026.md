@@ -6,10 +6,10 @@ updated: "2026-11-02T03:05:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [interviews, thematic analysis]
-foundations: [cognitive-offloading, learner-identity, academic-integrity]
+foundations: [cognitive-offloading, learner-identity]
 pedagogy: [motivation, student-ai-interaction]
 technology: [generative-ai]
-assessment: [summative-assessment, process-oriented-assessment]
+assessment: [summative-assessment, process-oriented-assessment, academic-integrity]
 methods: [qualitative-research]
 level: [higher ed, undergraduate]
 audience: [instructors, administrators, researchers, learners]

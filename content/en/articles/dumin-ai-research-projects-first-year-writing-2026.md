@@ -9,10 +9,10 @@ published: "2026-01-09"
 venue: "Journal of Teaching and Learning with Technology"
 source_url: https://doi.org/10.14434/jotlt.v12i1.41808
 doi: "10.14434/jotlt.v12i1.41808"
-foundations: [ai-literacy, critical-thinking, cognitive-offloading, academic-integrity]
+foundations: [ai-literacy, critical-thinking, cognitive-offloading]
 pedagogy: [reflection, student-ai-interaction, metacognition, collaborative-learning]
 technology: [llm, generative-ai, prompt-engineering]
-assessment: [self-assessment]
+assessment: [self-assessment, academic-integrity]
 ethics: [hallucination-risk, bias-mitigation]
 methods: [qualitative-research]
 research_method: [case study]

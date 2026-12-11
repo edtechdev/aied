@@ -4,10 +4,10 @@ doi: "10.1016/j.caeai.2026.100677"
 created: "2026-09-11T11:35:00-04:00"
 updated: "2026-09-19T07:32:15-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, cognitive-offloading]
+foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding]
 technology: [generative-ai]
-assessment: [assessment, assessment-validity]
+assessment: [assessment, assessment-validity, academic-integrity]
 ethics: [equity-in-ai-education]
 audience: [instructors, curriculum designers, researchers, administrators]
 level: [higher ed]

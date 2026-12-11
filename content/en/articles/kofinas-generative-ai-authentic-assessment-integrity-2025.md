@@ -4,9 +4,9 @@ doi: "10.1111/bjet.13585"
 created: "2026-08-28T14:30:00-04:00"
 updated: "2026-09-19T08:33:23-04:00"
 type: article
-foundations: [academic-integrity, learning-design]
+foundations: [learning-design]
 technology: [generative-ai]
-assessment: [ai-detection, assessment, assessment-validity, authentic-assessment]
+assessment: [ai-detection, assessment, assessment-validity, authentic-assessment, academic-integrity]
 ethics: [ai-misuse-learning-harm]
 research_method: [experiment]
 level: [higher ed]

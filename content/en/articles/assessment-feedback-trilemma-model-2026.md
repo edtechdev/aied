@@ -10,9 +10,9 @@ page_kind: [framework, synthesis]
 research_method: [theoretical analysis]
 audience: [instructors, assessment designers, curriculum designers, faculty developers, administrators]
 level: [higher ed]
-foundations: [theories-and-frameworks, academic-integrity, curriculum-design, learning-design]
+foundations: [theories-and-frameworks, curriculum-design, learning-design]
 technology: [generative-ai]
-assessment: [authentic-assessment, assessment-validity, evaluative-judgment, feedback, feedback-literacy, peer-assessment, self-assessment, oral-assessment, automated-assessment, ai-detection]
+assessment: [authentic-assessment, assessment-validity, evaluative-judgment, feedback, feedback-literacy, peer-assessment, self-assessment, oral-assessment, automated-assessment, ai-detection, academic-integrity]
 ethics: [inclusive-learning, sustainability]
 ai_assist:
   - model: "deepseek/deepseek-v4.1-flash"

@@ -4,10 +4,10 @@ created: "2026-09-22T19:42:07-04:00"
 updated: "2026-12-03T01:45:00-05:00"
 weight: 70
 type: faq
-foundations: [academic-integrity, framing-ai-use-for-students, reducing-ai-misuse]
+foundations: [framing-ai-use-for-students, reducing-ai-misuse]
 connected_podcasts: [design-dont-detect]
 connected_faqs: [should-we-use-ai-detectors, redesign-assessment-ai-era, institutional-ai-policy, asynchronous-online-courses-ai, adopting-ai-options-and-issues]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [ai-use-disclosure]
 research_method: [literature review, survey]
 audience: [instructors, curriculum designers]

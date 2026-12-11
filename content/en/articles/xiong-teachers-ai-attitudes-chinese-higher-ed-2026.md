@@ -20,12 +20,13 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation, numbers, links]
-foundations: [ai-literacy, teacher-ai-competency, teacher-role, cognitive-offloading, critical-thinking, academic-integrity, agency]
+foundations: [ai-literacy, teacher-ai-competency, teacher-role, cognitive-offloading, critical-thinking, agency]
 pedagogy: [anxiety-and-stress, professional-training, student-ai-interaction]
 technology: [generative-ai, technology-acceptance-model]
 institutions: [governance, educational-policy-ai]
 ethics: [ai-misuse-learning-harm, trust]
 methods: [qualitative-research]
+assessment: [academic-integrity]
 ---
 > **Synthesis:** Fourteen university teachers across four Chinese [[higher-ed|higher education]] institutions describe [[generative-ai|generative AI]] less as a rival than as an assistant whose limits they are still negotiating. Interviewed for approximately 40–60 min each, the 6 female and 8 male participants produced five interrelated themes, and the through-line is a shift in what "threat" means: their strongest concerns were not about their own replacement but about what AI use does to students' independent thinking, reasoning, originality, and authentic understanding. Acceptance was [[teacher-role|conditional and bounded]] — shaped by pedagogical purpose, disciplinary context, student readiness, and the wish to keep teacher control — and the support teachers asked for went past general encouragement, toward [[ai-literacy|AI literacy]], discipline-sensitive tools, and infrastructure.
 

@@ -3,9 +3,9 @@ title: "Generative AI in Higher Education: A Systematic Review of Opportunities,
 created: "2026-08-11T13:10:53-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy]
+foundations: [ai-literacy]
 technology: [generative-ai, personalized-learning]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [equity-in-ai-education, ethics]
 audience: [researchers, administrators, instructors]
 level: [higher ed]

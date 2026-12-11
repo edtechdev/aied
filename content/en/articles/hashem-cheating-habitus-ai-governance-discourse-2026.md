@@ -8,10 +8,10 @@ published: "2026-10-29"
 venue: "Frontiers in Education"
 source_url: https://doi.org/10.3389/feduc.2026.1953305
 doi: "10.3389/feduc.2026.1953305"
-foundations: [academic-integrity, ai-literacy, theories-and-frameworks]
+foundations: [ai-literacy, theories-and-frameworks]
 pedagogy: [student-engagement, critical-pedagogy]
 technology: [generative-ai]
-assessment: [ai-detection, assessment-validity, process-oriented-assessment, oral-assessment]
+assessment: [ai-detection, assessment-validity, process-oriented-assessment, oral-assessment, academic-integrity]
 ethics: [ai-use-disclosure, equity-in-ai-education, digital-divide, differential-effects-across-learner-groups]
 institutions: [educational-policy-ai, governance]
 methods: [qualitative-research]

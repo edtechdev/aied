@@ -12,10 +12,10 @@ discipline: [library and information science]
 level: [higher ed, undergraduate, graduate]
 audience: [librarians, administrators, researchers]
 technology: [generative-ai, learning-analytics]
-foundations: [ai-literacy, academic-integrity]
+foundations: [ai-literacy]
 pedagogy: [self-regulated-learning]
 methods: [mixed-methods-research]
-assessment: [self-report-measures]
+assessment: [self-report-measures, academic-integrity]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

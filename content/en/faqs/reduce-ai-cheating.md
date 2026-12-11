@@ -8,8 +8,8 @@ connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
 weight: 88
 audience: [instructors, assessment designers]
-foundations: [academic-integrity, ai-literacy, reducing-ai-misuse]
-assessment: [assessment]
+foundations: [ai-literacy, reducing-ai-misuse]
+assessment: [assessment, academic-integrity]
 reviewed_by: [editor]
 contributors: [editor]
 ai_assist:

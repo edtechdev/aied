@@ -4,9 +4,8 @@ doi: "10.3390/aieduc2030026"
 created: "2026-09-16T06:55:00-04:00"
 updated: "2026-12-01T18:15:00-05:00"
 type: article
-foundations: [academic-integrity]
 technology: [generative-ai, human-in-the-loop-ai, rag]
-assessment: [assessment-validity, automated-assessment, feedback, feedback-literacy]
+assessment: [assessment-validity, automated-assessment, feedback, feedback-literacy, academic-integrity]
 ethics: [equity-in-ai-education]
 sources: ['raw/papers/tripartite-feedback-framework-ai-assessment-2026.md']
 confidence: high

@@ -4,9 +4,9 @@ doi: "10.1177/00986283241287203"
 created: "2026-08-15T16:09:27-04:00"
 updated: "2026-09-19T10:03:37-04:00"
 type: article
-foundations: [academic-integrity, ai-literacy, critical-thinking]
+foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
-assessment: [ai-feedback-quality, assessment, feedback]
+assessment: [ai-feedback-quality, assessment, feedback, academic-integrity]
 audience: [learners, instructors]
 research_method: [case study]
 discipline: [writing education]

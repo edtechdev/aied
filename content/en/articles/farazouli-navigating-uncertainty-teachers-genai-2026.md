@@ -4,9 +4,9 @@ doi: "10.1080/03075079.2025.2550766"
 created: "2026-09-03T12:22:25-04:00"
 updated: "2026-09-19T11:14:39-04:00"
 type: article
-foundations: [academic-integrity, educational-development, teacher-role, theory-development-aied]
+foundations: [educational-development, teacher-role, theory-development-aied]
 technology: [generative-ai]
-assessment: [assessment]
+assessment: [assessment, academic-integrity]
 ethics: [equity-in-ai-education]
 pedagogy: [anxiety-and-stress]
 audience: [instructors, faculty developers, researchers]

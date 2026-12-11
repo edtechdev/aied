@@ -2,10 +2,11 @@
 title: "Literasi Informasi dan Media"
 created: "2026-11-05T05:20:00-05:00"
 type: concept
-foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
+foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
 technology: [generative-ai, llm]
 ethics: [trust-calibration]
+assessment: [academic-integrity]
 audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]

@@ -3,8 +3,7 @@ title: "Code similarity does not establish incompetence: longitudinal evidence f
 created: "2026-12-08T04:41:49-05:00"
 updated: "2026-12-09T04:00:05-05:00"
 type: article
-foundations: [academic-integrity]
-assessment: [assessment-validity]
+assessment: [assessment-validity, academic-integrity]
 technology: [generative-ai]
 audience: [instructors, administrators, researchers]
 level: [higher ed]

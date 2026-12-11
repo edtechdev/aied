@@ -3,9 +3,10 @@ title: "Metacognitively discordant completion and the aware pass-through of non-
 created: "2026-08-12T12:37:38-04:00"
 updated: "2026-09-19T10:43:18-04:00"
 type: article
-foundations: [academic-integrity, cognitive-offloading]
+foundations: [cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]
+assessment: [academic-integrity]
 research_method: [theoretical analysis]
 audience: [learners]
 sources: ['raw/papers/metacognitively-discordant-completion-genai-2026.md']
