@@ -35,7 +35,7 @@ verified: [citation, numbers]
 ## Key Findings
 1. **The construct is deliberately broad.** Digital-intelligence literacy covers digital systems, health data and AI in medical contexts, rather than [[ai-literacy|AI literacy]] alone.
 2. **Six domains were specified in advance.** Expert review supported the framework, but empirical factor structure differed in some item assignments.
-3. **Two non-overlapping samples were used.** Exploratory and confirmatory analyses used 344 and 366 students respectively.
+3. **Two non-overlapping samples were used.** Exploratory and confirmatory analyzes used 344 and 366 students respectively.
 4. **The item pool was shortened twice.** A 34-item field test became 33 items and then a 32-item scale after problematic items were removed.
 5. **Internal consistency was strong.** Overall alpha was high, while domain-level coefficients were more modest.
 6. **Relative model comparison favored six factors.** The correlated six-factor model beat the tested alternatives, though overall fit remained limited.
