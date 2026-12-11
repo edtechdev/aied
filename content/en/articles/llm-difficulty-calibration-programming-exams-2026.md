@@ -20,7 +20,7 @@ methods: [ai-ed-evaluation]
 
 1. **AI pass rate tracks student performance.** In a synchronous eight-problem [[summative-assessment|final exam]] where ten models solved alongside 120 students, AI pass rate correlated positively with student pass rate, and a solving-based composite difficulty index correlated negatively with it.
 2. **Strong problem-level calibration across exams.** Across 79 problems from 11 parallel-class final exams, AI overall difficulty tracked problem-level pass rate closely, with non-attempt rate moving the same way; a 26-problem longitudinal data-structures sample behaved the same.
-3. **Boundary condition in introductory courses.** A 106-problem CS101 sample marked the limit: problem-level correlation weakened sharply and exam-level correlation across 16 exams was near zero, with cohort [[writing-education|composition]] dominating exam-level outcomes. Exposure-discount and duplicate-problem perturbation tests did not change the direction of findings.
+3. **Boundary condition in introductory courses.** A 106-problem CS101 sample marked the limit: problem-level correlation weakened sharply and exam-level correlation across 16 exams was near zero, with cohort composition dominating exam-level outcomes. Exposure-discount and duplicate-problem perturbation tests did not change the direction of findings.
 4. **Explicit use-and-abstention boundaries.** The single-reviewer design, unverifiable model identity, and review-output instability mean AI difficulty scales are suitable for problem validation, parallel-class [[bias-mitigation|fairness]] discussion, and longitudinal quality tracking — but must not drive individual student evaluation or automatic grade adjustment.
 
 ## What this means for practice

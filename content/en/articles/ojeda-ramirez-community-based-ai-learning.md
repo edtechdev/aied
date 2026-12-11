@@ -14,7 +14,7 @@ confidence: high
 page_kind: [framework]
 ---
 
-> **Synthesis:** A perspective paper introducing community-based AI learning as a framework that repositions epistemic authority, grounding AI engagement in learners' lived and community-based epistemologies rather than treating AI systems as authoritative knowledge sources. Drawing on community-driven learning and constructionist traditions, the framework rests on three commitments—epistemic [[llm-training-and-fine-tuning|fine-tuning]], redistribution of authority, and situated discernment—that together localize [[ai-literacy|critical AI literacy]] by calibrating trust, foregrounding community knowledge, and supporting collective judgment about when to design with, interrogate, or reject AI. The authors argue that [[equity-in-ai-education|equitable]] [[ai-education|AI education]] requires negotiating authority through place, history, and social context.
+> **Synthesis:** A perspective paper introducing community-based AI learning as a framework that repositions epistemic authority, grounding AI engagement in learners' lived and community-based epistemologies rather than treating AI systems as authoritative knowledge sources. Drawing on community-driven learning and constructionist traditions, the framework rests on three commitments—epistemic [[llm-training-and-fine-tuning|fine-tuning]], redistribution of authority, and situated discernment—that together localize [[critical-ai-literacy|critical AI literacy]] by calibrating trust, foregrounding community knowledge, and supporting collective judgment about when to design with, interrogate, or reject AI. The authors argue that [[equity-in-ai-education|equitable]] [[ai-education|AI education]] requires negotiating authority through place, history, and social context.
 
 ## Key Findings
 
@@ -30,7 +30,7 @@ page_kind: [framework]
 - **Instructors.** Have students evaluate [[generative-ai|AI outputs]] against locally grounded criteria of relevance, harm, and usefulness, treating confident answers as partial and decontextualized claims rather than as reference points for what counts as correct.
 - **Instructors.** Structure a unit in which students design something real for their community — a restaurant concept, a neighborhood tool, a local cultural archive — using AI as a design resource while community knowledge serves as the evaluative standard.
 - **Instructors.** Sequence a community-site visit before AI engagement and bring community practitioners in as co-evaluative judges, so local expertise rather than the model sets the criteria for a good outcome.
-- **Administrators.** Shift [[ai-literacy|critical AI literacy]] from generalized awareness of sociopolitical issues toward situated engagement with AI's consequences for a specific community, and leave room for limitation, refusal, or strategic non-use where critical engagement requires it.
+- **Administrators.** Shift [[critical-ai-literacy|critical AI literacy]] from generalized awareness of sociopolitical issues toward situated engagement with AI's consequences for a specific community, and leave room for limitation, refusal, or strategic non-use where critical engagement requires it.
 - **Researchers.** Treat place, infrastructure, and lived experience as constitutive dimensions of AI learning rather than as context variables, and report whether the three commitments transfer across settings through the practice of epistemic discernment.
 
 ## Limitations

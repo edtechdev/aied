@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-11T11:40:00-05:00"
+updated: "2026-12-11T17:25:00-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -69,6 +69,8 @@ The pattern inside that study is the theoretically interesting one. Intrinsic lo
 The other experiments bound the effect. Harder tasks raised intrinsic load and hurt novices roughly twice as much, without by itself reversing the value of support. Personalized account access helped weaker learners and did not harm stronger ones. Diminishing benefit as expertise grows is not the same as reversal, and only the guidance condition reached the second case.
 
 [[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn and colleagues (2026)]] tested the delivery question directly. Eighty-six undergraduates in nine recitation groups worked a Gauss's law problem with a chatbot-delivered intelligent worked example, a matched static worked example, or a lecture script. All three improved and the conditions did not separate. Four weeks later, in a reduced and selectively self-selected sample, the static example outperformed the script and the two worked-example conditions still did not differ. In free-choice homework, 62–71% of students used only the static example and at most 8% used only the chatbot.
+
+A quasi-experiment with 86 senior high school students in Ghana fits the same pattern: a generative scaffold built to prompt and question rather than solve raised geometry proof scores against a control, and the gain held after adjusting for baseline ([[genai-cognitive-scaffold-geometric-reasoning-2026|Boateng et al., 2026]]). Visualization alone did not build proof skill, so the scaffold supplied guidance rather than display.
 
 Designing for load, in other words, does not require the newest delivery mechanism. The static worked example already implements the theory's prescription, and the conversational version did not add measurable learning.
 

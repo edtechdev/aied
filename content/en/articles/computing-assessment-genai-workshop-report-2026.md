@@ -58,7 +58,7 @@ Participants described calibrating assignments against model capability and watc
 ## Limitations
 - Participants were self-selected twice over—they registered for a workshop on adapting assessment, then chose their room—so educators convinced change is needed are over-represented.
 - Nothing is measured: reports of what worked are self-reports without outcome data, and the one numeric result cited was a five-point drop in exam scores offered as a hypothesis.
-- Room [[writing-education|composition]] was uneven—some rooms had twenty participants and skipped introductions, others four—and sections were evened out by editorial decision.
+- Room composition was uneven—some rooms had twenty participants and skipped introductions, others four—and sections were evened out by editorial decision.
 - This is a snapshot of late July 2026, and several disagreements turn on what models can currently do; participants observed that positions taken six months earlier had not survived.
 
 ## Citation

@@ -61,7 +61,7 @@ The course comparison locates caution at the end of the degree rather than the s
 
 ## What the authors recommend
 
-The recommendations follow the timing of the divergence. [[ai-literacy|Critical AI literacy]] should begin before the gap emerges, ideally by ages 13-14, and be reinforced through 14-17, teaching calibrated reliance — accepting useful outputs, rejecting incorrect ones, and recognizing when evidence is insufficient — rather than general suspicion. Because trust is task-dependent, instruction should separate low-risk, verifiable functions from high-risk ones involving factual claims, citations, theoretical synthesis or methodological decisions.
+The recommendations follow the timing of the divergence. [[critical-ai-literacy|Critical AI literacy]] should begin before the gap emerges, ideally by ages 13-14, and be reinforced through 14-17, teaching calibrated reliance — accepting useful outputs, rejecting incorrect ones, and recognizing when evidence is insufficient — rather than general suspicion. Because trust is task-dependent, instruction should separate low-risk, verifiable functions from high-risk ones involving factual claims, citations, theoretical synthesis or methodological decisions.
 
 The paper sketches a classroom sequence: two plausible AI responses with short source passages, individual judgment followed by paired comparison, a revised unsupported claim, and annotated evidence, so that justified acceptance is rewarded alongside justified rejection. It also recommends formative assessment of the reasoning and recurring [[self-regulated-learning|self-regulation]] prompts such as "What evidence supports this answer?" The authors call this a teaching proposal, not a developmental sequence their survey demonstrated.
 

@@ -50,7 +50,7 @@ The negative *a* and negative *b* multiply into a positive indirect effect, whic
 
 The measure is a composite of intrinsic and extraneous items only. The four germane-load items were dropped because germane load indexes constructive processing rather than task or instructional demand, so the finding applies to those six items and not to cognitive load in all its forms. The item-level CFA nonetheless distinguished the two dimensions (one-factor RMSEA = 0.348; two-factor 0.051), and the sensitivity analysis found positive indirect effects through each separately, with a contrast CI spanning zero.
 
-This is where the study sits closest to [[cognitive-psychology|cognitive load theory]], and furthest from any claim about [[critical-thinking|critical thinking]] as a disposition. Systematic thinking here is a narrow, four-dimension construct — structuring, reasoning, prioritizing, integrating — and the authors explicitly decline to treat it as systems thinking in the broad sense. The 0.303 path from that construct to CPS is the strongest single coefficient in the outcome model.
+This is where the study sits closest to [[cognitive-load-theory|cognitive load theory]], and furthest from any claim about [[critical-thinking|critical thinking]] as a disposition. Systematic thinking here is a narrow, four-dimension construct — structuring, reasoning, prioritizing, integrating — and the authors explicitly decline to treat it as systems thinking in the broad sense. The 0.303 path from that construct to CPS is the strongest single coefficient in the outcome model.
 
 ## The moderator is small in variance and large in interpretation
 

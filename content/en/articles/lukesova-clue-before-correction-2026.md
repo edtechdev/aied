@@ -34,7 +34,7 @@ The underlying, language-agnostic principles are **error elicitation, clue-based
 
 ## Relevance to the knowledge base
 
-This paper is an empirical example of error-driven, autonomy-supporting AI pedagogy. It connects [[productive-failure|productive failure]] and learning-from-mistakes to [[language-learning|language learning]] and [[generative-ai|generative AI]], showing how AI can scaffold learners to diagnose and correct their own errors (clue-before-correction) rather than passively receive fixes. It connects to [[metacognition|metacognition]] (reflective engagement), [[self-regulated-learning|self-regulated learning]] (autonomy), [[cognitive-offloading|Cognitive Load Theory]], and [[feedback|feedback]] (formative, elaborative).
+This paper is an empirical example of error-driven, autonomy-supporting AI pedagogy. It connects [[productive-failure|productive failure]] and learning-from-mistakes to [[language-learning|language learning]] and [[generative-ai|generative AI]], showing how AI can scaffold learners to diagnose and correct their own errors (clue-before-correction) rather than passively receive fixes. It connects to [[metacognition|metacognition]] (reflective engagement), [[self-regulated-learning|self-regulated learning]] (autonomy), [[cognitive-load-theory|Cognitive Load Theory]], and [[feedback|feedback]] (formative, elaborative).
 
 ## What this means for practice
 

@@ -28,7 +28,7 @@ reviewed_by: [editor]
 
 ## Why assessment, not detection, forced the issue
 
-The pressure on faculty, in Zimmer's account, came from assessment rather than AI. A 2025 survey of over 1,000 UK undergraduates found 92% used AI tools in some form, up from 66% a year earlier, and 88% used generative AI for assessments; a Digital Education Council survey of nearly 3,900 students across 16 countries reported 86% usage. Asynchronous written work, he argues, can be completed "almost instantly": in fall 2025 he used OpenAI's [[agentic-ai|agentic]] Atlas browser to finish an entire assignment from his own [[writing-education|composition]] course. [[ai-detection|Detection]] — 14 tools evaluated in 2023 ranged from 33% to 81% accuracy, with false positives of 0% to 32%. General-purpose models complete most asynchronous written assessments.
+The pressure on faculty, in Zimmer's account, came from assessment rather than AI. A 2025 survey of over 1,000 UK undergraduates found 92% used AI tools in some form, up from 66% a year earlier, and 88% used generative AI for assessments; a Digital Education Council survey of nearly 3,900 students across 16 countries reported 86% usage. Asynchronous written work, he argues, can be completed "almost instantly": in fall 2025 he used OpenAI's [[agentic-ai|agentic]] Atlas browser to finish an entire assignment from his own [[composition|composition]] course. [[ai-detection|Detection]] — 14 tools evaluated in 2023 ranged from 33% to 81% accuracy, with false positives of 0% to 32%. General-purpose models complete most asynchronous written assessments.
 
 ## Three modes and one behavioral core
 

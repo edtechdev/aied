@@ -52,7 +52,7 @@ The study's second half interrogates the label. Exit interviews and reflexive [[
 ## Limitations
 - RQ1 rests on fifteen forehead participants and RQ2 on eighteen definition-coded participants from one university community (N = 30, ages 19–43); repeated segments add observations, not learners. Eyeglasses wearers were excluded because lenses occlude the eye tracker's cameras.
 - EDA placement was confounded with collection batch: the first fifteen participants wore wrist EDA, the next fifteen forehead, nobody wore both. Every model also received the complete representation, so no single sensor's contribution is established.
-- Four participant-session EDA recordings were unusable (20 of the 450 segments, 10 of 225 RQ1 test rows), and the complete-case reanalysis altered both training and test [[writing-education|composition]], so it cannot isolate imputation effects.
+- Four participant-session EDA recordings were unusable (20 of the 450 segments, 10 of 225 RQ1 test rows), and the complete-case reanalysis altered both training and test composition, so it cannot isolate imputation effects.
 - Ratings were retrospective after each video and features summarize only the first 120 seconds of segments lasting roughly 140 to 155 seconds; the outcome is reported engagement, not achievement, and all participants shared the same four videos.
 
 ## Citation

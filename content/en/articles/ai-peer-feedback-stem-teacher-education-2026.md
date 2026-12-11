@@ -64,7 +64,7 @@ Because feedback order was assigned at the group level (eight teachers AI-to-pee
 ## Limitations
 
 - The sample was 22 pre-service mathematics teachers in a single required course at one South Korean university, so findings are context-specific.
-- Feedback order was assigned at the group level (eight AI-to-peer, 14 peer-to-AI) rather than randomly, so ordering, group [[writing-education|composition]], task maturity, and carryover cannot be separated.
+- Feedback order was assigned at the group level (eight AI-to-peer, 14 peer-to-AI) rather than randomly, so ordering, group composition, task maturity, and carryover cannot be separated.
 - Task quality was scored with a composite of six equally weighted subdimensions in a small sample, so offsetting gains and declines may cancel.
 - Perceived roles of AI and peer feedback came from post-activity [[self-report-measures|self-report]] and checkbox records, capturing stated reasoning rather than independent evidence of learning.
 - The horizon was a seven-week unit within a 15-week course, so persistence into later design work is unknown.

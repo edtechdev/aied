@@ -38,7 +38,7 @@ verified: [citation, numbers, links]
 3. **The hybrid scenario scored highest.** Its weighted AMERT average was 3.86 against 2.18 for the base scenario, with instructor and peer feedback in between, a large and reliable scenario effect.
 4. **Self-transfer showed the strongest scenario sensitivity.** Transition rates to Level T were 38% under the hybrid scenario against 2% at base, with instructor feedback strength strongly associated with reaching that level and task complexity more weakly so.
 5. **Uniform intervention widened the gap between archetypes.** The metacognitive gap between the deep and low-effort profiles grew from 1.88 (base) to 2.41 (hybrid), which the author calls a mathematically expected consequence of the threshold mechanism and aligns with the Matthew Effect.
-6. **Task complexity showed an inverted-U.** Moderate complexity (0.4–0.6) stimulated metacognitive growth while high complexity (≥ 0.8) inhibited it, consistent with [[cognitive-offloading|Cognitive Load Theory]], and peer feedback alone did not outperform the base scenario.
+6. **Task complexity showed an inverted-U.** Moderate complexity (0.4–0.6) stimulated metacognitive growth while high complexity (≥ 0.8) inhibited it, consistent with [[cognitive-load-theory|Cognitive Load Theory]], and peer feedback alone did not outperform the base scenario.
 7. **The internal check is coherence, not realism.** The Graph Neural Network classified agents by profile with 89% accuracy and a mean consistency score of 0.85, which the author states only confirms that the model's outputs preserve the distinguishability of its inputs.
 
 ## The framework and its theoretical basis

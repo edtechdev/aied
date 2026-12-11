@@ -34,7 +34,7 @@ source_depth: full text
 1. Teachers described moving from answer-oriented instruction toward activities in which learners formulate questions, compare explanations, discuss alternatives, and participate in [[inquiry-based-learning|inquiry]] — intent to design for learner [[agency|agency]].
 2. [[generative-ai|Generative AI]] entered planning as a provisional thinking partner: participants generated and revised lesson ideas, prompts, assessment tasks, sequences, pacing options, and alternative pathways, then adapted the outputs rather than copying them.
 3. Teachers used AI to analyze lessons, generate reflective questions, identify difficulties, and revise subsequent plans — a planning, monitoring, evaluation, and revision cycle read as [[teacher-role|teacher]]-level self-regulation.
-4. [[ai-literacy|Critical AI literacy]] emerged as both a learning-design goal and a condition of teachers' own mediation, with participants asking learners to detect inaccuracies, contradictions, [[bias-mitigation|bias]], and misinformation in AI outputs.
+4. [[critical-ai-literacy|Critical AI literacy]] emerged as both a learning-design goal and a condition of teachers' own mediation, with participants asking learners to detect inaccuracies, contradictions, [[bias-mitigation|bias]], and misinformation in AI outputs.
 5. Exploratory pre-post comparisons showed descriptive gains for reflective teaching (mean difference 0.40), AI-supported planning (0.15), and inquiry-oriented design (0.24), and no change for [[inclusive-learning|differentiated instruction]] (−0.01).
 6. None of the four comparisons was statistically significant after Holm adjustment and every confidence interval included zero, so the questionnaire strand offers only limited directional corroboration.
 

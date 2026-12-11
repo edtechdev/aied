@@ -39,7 +39,7 @@ The authors also describe how the pipeline would extend to a [[pedagogical-agent
 
 Using structured prompts that specified comment type and target video segment, ChatGPT (GPT-3.5) produced **1,000 comments across 20 sessions** for a six-minute instructional clip (500 knowledge, 500 emotional); experienced instructors of Japanese history generated **120 comments** in real time while watching the same clip (75 knowledge, 45 emotional).
 
-- **Part-of-speech [[writing-education|composition]].** ChatGPT leaned on nouns (30.75% of knowledge-support tokens) and used markedly more adjectives than humans (13.99% vs. 6.92% in knowledge support; 12.90% vs. 7.21% in emotional support), while humans used pronouns more evenly across both categories.
+- **Part-of-speech composition.** ChatGPT leaned on nouns (30.75% of knowledge-support tokens) and used markedly more adjectives than humans (13.99% vs. 6.92% in knowledge support; 12.90% vs. 7.21% in emotional support), while humans used pronouns more evenly across both categories.
 - **Structural diversity.** Human comments showed a POS 3-gram diversity ratio of 25.1–38.5%; ChatGPT's was only 5.5–6.2%. ChatGPT produced roughly 7–14× more 3-grams in total but only about 1.5–2× as many unique ones — it reuses the same linguistic structures.
 - **Naturalness of word frequency.** Both comment sets conformed to Zipf's law (R² > 0.95), but ChatGPT showed larger average deviations.
 - **Readability.** ChatGPT scored higher on every readability index (Flesch-Kincaid, Gunning Fog, SMOG, ARI, Coleman-Liau) in both categories — that is, its comments were harder to understand, a mismatch with learners' comprehension levels that the authors flag as especially consequential for novices.

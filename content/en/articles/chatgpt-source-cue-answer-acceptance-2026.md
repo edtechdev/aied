@@ -66,7 +66,7 @@ That makes the study a direct empirical counterpart to [[trust-calibration|trust
 
 ## Limitations
 
-- Convenience recruitment and the sample's [[writing-education|composition]] limit generalization: 103 participants recruited by word of mouth, with 51 university students (49.5%), two doctoral students, 42 reporting other occupations, seven reporting no current occupation, and one retired.
+- Convenience recruitment and the sample's composition limit generalization: 103 participants recruited by word of mouth, with 51 university students (49.5%), two doctoral students, 42 reporting other occupations, seven reporting no current occupation, and one retired.
 - Five trials per source-by-category cell give a brief assessment, and the behavioral difference scores had low internal consistency (α = 0.106 for acceptance, −0.150 for accuracy), which constrains the exploratory correlations.
 - Answer category and objective truth were not fully crossed: reflective and control answers were correct while intuitive answers were incorrect, so the category differences combine answer properties with validity rather than isolating the source cue.
 - The source cue was symbolic rather than a live [[conversational-ai|chatbot]] interaction, and the comparison was against a generic "Computer" label that may itself evoke expectations of arithmetic reliability, so the result says nothing about human or unlabeled baselines.

@@ -34,7 +34,7 @@ source_depth: full text
 4. **Prompting barely closed the gap.** Giving models category names or worked examples increased divergence for most of them; only Mistral-7B improved, leaving the zero-shot baseline closest to teachers.
 5. **Teachers adapt across drafts; models mostly do not.** The teacher changed significantly on five focus types between draft stages, the closest model on three and Mistral-7B on none; teacher Praise rose from about a quarter of comments in first drafts to about five in six in final drafts.
 6. **Adapting to student performance is thin and narrow.** The teacher differentiated high and low performers on Task Constraints and Praise; Gemini and Mistral-24B moved on Clarification, LearnLM on Mistakes, Qwen-70B on Elaboration; the two smallest models never moved.
-7. **A released [[benchmark|benchmark]], not only a finding.** FEEDTYPE publishes annotated teacher and LLM feedback across [[writing-education|composition]], ESL composition and fiction courses, with an automated annotator that matched human labels closely.
+7. **A released [[benchmark|benchmark]], not only a finding.** FEEDTYPE publishes annotated teacher and LLM feedback across [[composition|composition]], ESL composition and fiction courses, with an automated annotator that matched human labels closely.
 
 ## Turning feedback focus into seven annotatable types
 

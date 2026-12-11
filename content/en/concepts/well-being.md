@@ -1,7 +1,7 @@
 ---
 title: Well-Being
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-05T09:55:00-05:00"
+updated: "2026-12-11T17:25:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -80,7 +80,7 @@ A structural equation model of 502 university faculty found AI literacy predicte
 
 **Occupational well-being for administrative staff.** [[zeng-ai-adoption-wellbeing-higher-ed-management-2026|Zeng and Kasim (2026)]] surveyed 320 Guangzhou university management staff and modeled AI adoption through the Job Demands–Resources lens: adoption showed no direct association with occupational well-being, but raised technostress, which lowered well-being, while perceived organizational support buffered that stress path. Adoption intensity cannot stand in for better occupational outcomes, so universities should track technostress and support alongside deployment.
 
-- **Relational densification as the evaluative criterion for AI-supported teacher development:** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] argue that AI supports teachers' socio-emotional development only when it functions as relational infrastructure rather than a symbolic substitute for human accompaniment. They propose **relational densification** as the criterion for judging AI-supported professional-development initiatives — whether they strengthen trust, mentoring, peer support, collaboration, [[pedagogical-safety|psychological safety]], and reduced isolation — and note these relationships have downstream effects on students through classroom climate, [[pedagogy|pedagogical]] responsiveness, and socio-emotional support. The synthesis also cautions that affective data [[governance|governance]] and the political economy of educational AI carry distinct ethical risks, framing [[ai-literacy|critical AI literacy]] as a socio-emotional competence.
+- **Relational densification as the evaluative criterion for AI-supported teacher development:** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] argue that AI supports teachers' socio-emotional development only when it functions as relational infrastructure rather than a symbolic substitute for human accompaniment. They propose **relational densification** as the criterion for judging AI-supported professional-development initiatives — whether they strengthen trust, mentoring, peer support, collaboration, [[pedagogical-safety|psychological safety]], and reduced isolation — and note these relationships have downstream effects on students through classroom climate, [[pedagogy|pedagogical]] responsiveness, and socio-emotional support. The synthesis also cautions that affective data [[governance|governance]] and the political economy of educational AI carry distinct ethical risks, framing [[critical-ai-literacy|critical AI literacy]] as a socio-emotional competence.
 
 - **Ethics and responsible AI:** Well-being is a core ethical consideration in [[ai-education|AI education]], linking to [[ethics|ethics]] and the imperative to design AI that supports rather than harms learners' mental health and belonging.
 

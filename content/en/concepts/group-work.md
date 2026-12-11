@@ -1,7 +1,7 @@
 ---
 title: Group Work
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-11T17:25:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -39,7 +39,7 @@ Group work occupies a distinctive place in [[higher-ed|higher education]] and [[
 
 ## Why group work is difficult by design
 
-- **Free-riding and social loafing.** Some members reduce their contribution and the workload is redistributed onto more engaged peers. Task scope, group size, and [[writing-education|composition]] raise the likelihood; accountability mechanisms and group efficacy reduce it.
+- **Free-riding and social loafing.** Some members reduce their contribution and the workload is redistributed onto more engaged peers. Task scope, group size, and composition raise the likelihood; accountability mechanisms and group efficacy reduce it.
 - **Accountability is relational as well as structural.** In Hong Kong, where one of the group-assessment studies was conducted, [[undergraduate-education|undergraduates]] often chose *not* to report free-riding to protect interpersonal relationships, completing the work themselves instead of confronting the problem. Students' [[agency|agency]] can therefore take the form of pursuing the grade while avoiding the conflict.
 - **The collaboration has to be designed, not assumed.** Where a task can be partitioned into independent subtasks, students take that route and the group becomes a submission format rather than a joint intellectual endeavor. [[chen-zou-genai-group-assessment-agency-2026|Chen and Zou (2026)]] found three of their fifteen groups doing exactly this — dividing the work, working on "individual platforms," and never pooling their individual GenAI capabilities even when coherence was an explicit assessment criterion.
 - **Process versus product.** Group work is strongest when the process is assessed alongside the output, which requires [[peer-assessment|peer assessment]] or other visible intermediates rather than a single final artifact.
