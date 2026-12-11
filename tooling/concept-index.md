@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 260
+**Total concepts:** 262
 
 ## Foundations of AI in education
 
@@ -199,6 +199,11 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`language-learning`** — Language Learning — phrases: efl; english; esl; foreign language; foreign language learning; language acquisition; language education; language learning; second language; second language acquisition; SLA; tefl
 - **`music-education`** — Music Education — phrases: aural skills education; music education; music learning; music pedagogy; musical education
 - **`reading-education`** — Reading Education — phrases: reading assessment; reading comprehension; reading education; reading instruction; reading motivation; readability; text readability
+
+### Writing and communication
+
+- **`speaking-and-presentation`** — Speaking and Presentation — phrases: speaking; public speaking; presentation; presentations; oral communication; oracy; presentation skills
+- **`technical-and-professional-writing`** — Technical and Professional Writing — phrases: technical writing; professional writing; technical communication; professional communication; technical and professional writing; engineering writing; lab report; lab reports
 - **`writing-education`** — Writing — phrases: academic writing; composition; writing; writing education; writing instruction; writing quality
 
 ### Social sciences

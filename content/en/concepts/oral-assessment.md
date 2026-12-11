@@ -1,7 +1,7 @@
 ---
 title: Oral Assessment
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-11-30T08:26:04-05:00"
+updated: "2026-12-11T15:05:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -28,7 +28,7 @@ ai_assist:
     role: revision
     date: "2026-11-30"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed]
+connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
 ---
 
@@ -46,6 +46,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 Oral assessment is one of the oldest assessment formats and, for most of the last century, one of the least fashionable: hard to scale, hard to standardise, hard to defend in an appeals process. [[generative-ai|Generative AI]] has reversed its fortunes. When a written submission can be produced on demand by a model, the assessment value of the artifact collapses, and attention moves to the assessment of the person. A learner who must answer an unfamiliar question out loud, in real time, is at least demonstrably present and thinking.
 
 That reversal is now visible across the research, but unevenly. Some work treats the oral exam as a policy answer to [[academic-integrity|academic integrity]], some designs an automated system to deliver or score oral performance at scale, and some asks what speech itself can and cannot show about understanding. The pages connected below disagree about how much orals actually prove. Read together, they support a narrower and more defensible claim than the one usually made for them.
+
+The assessment format is the subject here. Teaching people to speak well — rehearsal, coaching, presentation design, debate — is a different question with its own evidence, and it sits on [[speaking-and-presentation|speaking and presentation]]. Where the two meet is the viva: an oral assessment is also a performance, and the anxiety a student brings to it is the same anxiety that rehearsal studies measure.
 
 ## What a live performance can certify
 

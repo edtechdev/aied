@@ -49,7 +49,8 @@
       "Overview": "Visión general",
       "Professions": "Profesiones",
       "STEM": "STEM",
-      "Social sciences": "Ciencias sociales"
+      "Social sciences": "Ciencias sociales",
+      "Writing and communication": "Escritura y comunicación"
     },
     "offlineTitle": "Base de conocimiento sobre IA en la educación",
     "offlineNotice": {
@@ -126,7 +127,8 @@
       "Overview": "Vue d'ensemble",
       "Professions": "Professions",
       "STEM": "STIM",
-      "Social sciences": "Sciences sociales"
+      "Social sciences": "Sciences sociales",
+      "Writing and communication": "Écriture et communication"
     },
     "offlineTitle": "Base de connaissances sur l'IA dans l'éducation",
     "offlineNotice": {
@@ -203,7 +205,8 @@
       "Overview": "概述",
       "Professions": "专业领域",
       "STEM": "STEM",
-      "Social sciences": "社会科学"
+      "Social sciences": "社会科学",
+      "Writing and communication": "写作与沟通"
     },
     "offlineTitle": "教育中的人工智能知识库",
     "offlineNotice": {
@@ -278,7 +281,8 @@
       "Overview": "總覽",
       "Professions": "專業領域",
       "STEM": "STEM",
-      "Social sciences": "社會科學"
+      "Social sciences": "社會科學",
+      "Writing and communication": "寫作與溝通"
     },
     "offlineTitle": "教育中人工智慧知識庫",
     "offlineDescription": "這是英文知識庫的機器翻譯，尚未經母語者校對。內容包含概念頁與常見問答頁；文章頁仍為英文。",
@@ -376,7 +380,8 @@
       "Overview": "Überblick",
       "Professions": "Professionen",
       "STEM": "MINT",
-      "Social sciences": "Sozialwissenschaften"
+      "Social sciences": "Sozialwissenschaften",
+      "Writing and communication": "Schreiben und Kommunikation"
     },
     "offlineResourceLabels": {
       "open": "Öffnen",
@@ -444,7 +449,8 @@
       "Overview": "概要",
       "Professions": "専門職",
       "STEM": "STEM",
-      "Social sciences": "社会科学"
+      "Social sciences": "社会科学",
+      "Writing and communication": "ライティングとコミュニケーション"
     },
     "offlineNotice": {
       "publicDomain": "パブリックドメイン",
@@ -536,7 +542,8 @@
       "Roles and audiences": "역할과 대상 독자",
       "Institutions": "제도",
       "Equity and access": "형평성과 접근",
-      "Ethics and responsibility": "윤리와 책임"
+      "Ethics and responsibility": "윤리와 책임",
+      "Writing and communication": "글쓰기와 의사소통"
     },
     "offlineTitle": "교육에서의 인공지능 지식베이스",
     "offlineDescription": "이 문서는 영어 지식베이스의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다. 개념 페이지와 자주 묻는 질문 페이지가 포함되어 있으며, 문서(논문 요약) 페이지는 영어로 되어 있습니다.",
@@ -589,7 +596,8 @@
       "Overview": "Visão geral",
       "Professions": "Profissões",
       "STEM": "STEM",
-      "Social sciences": "Ciências sociais"
+      "Social sciences": "Ciências sociais",
+      "Writing and communication": "Escrita e comunicação"
     },
     "offlineNotice": {
       "publicDomain": "Domínio público",
@@ -690,7 +698,8 @@
       "Overview": "نظرة عامة",
       "Professions": "المهن",
       "STEM": "STEM",
-      "Social sciences": "العلوم الاجتماعية"
+      "Social sciences": "العلوم الاجتماعية",
+      "Writing and communication": "الكتابة والتواصل"
     },
     "offlineTitle": "قاعدة المعارف للذكاء الاصطناعي في التعليم",
     "offlineDescription": "هذه ترجمة آلية لقاعدة المعارف الإنجليزية لم يراجعها بعد ناطق أصلي. وتتضمن صفحات المفاهيم وصفحات الأسئلة الشائعة؛ أما صفحات المقالات فتبقى باللغة الإنجليزية.",
@@ -767,7 +776,8 @@
       "Overview": "סקירה",
       "Professions": "מקצועות",
       "STEM": "STEM",
-      "Social sciences": "מדעי החברה"
+      "Social sciences": "מדעי החברה",
+      "Writing and communication": "כתיבה ותקשורת"
     },
     "offlineTitle": "מאגר הידע לבינה מלאכותית בחינוך",
     "offlineDescription": "זוהי תרגום מכונה של מאגר הידע האנגלי, שלא נבדק עדיין על ידי דובר/ת שפת אם. הוא כולל את עמודי המושגים ואת עמודי השאלות הנפוצות; עמודי המאמרים נותרים באנגלית.",
@@ -847,7 +857,8 @@
       "Overview": "सिंहावलोकन",
       "Professions": "पेशे",
       "STEM": "STEM",
-      "Social sciences": "सामाजिक विज्ञान"
+      "Social sciences": "सामाजिक विज्ञान",
+      "Writing and communication": "लेखन और संचार"
     },
     "llmsTruncated": "यह फ़ाइल चैट या इनजेस्टर में संलग्न करने योग्य आकार में रहने के लिए {total} में से {included} कॉन्सेप्ट पृष्ठ शामिल करती है; शेष पृष्ठ साइट पर प्रकाशित हैं।"
   },
@@ -921,7 +932,8 @@
       "Overview": "Обзор",
       "Professions": "Профессии",
       "STEM": "STEM",
-      "Social sciences": "Социальные науки"
+      "Social sciences": "Социальные науки",
+      "Writing and communication": "Письмо и коммуникация"
     },
     "offlineTitle": "База знаний об ИИ в образовании",
     "offlineDescription": "Это машинный перевод английской базы знаний, ещё не вычитанный носителем языка. Включены страницы понятий и страницы часто задаваемых вопросов; страницы статей остаются на английском языке.",
@@ -971,7 +983,8 @@
       "Overview": "Огляд",
       "Professions": "Професії",
       "STEM": "STEM",
-      "Social sciences": "Соціальні науки"
+      "Social sciences": "Соціальні науки",
+      "Writing and communication": "Письмо та комунікація"
     },
     "offlineTitle": "База знань про ШІ в освіті",
     "offlineDescription": "Це машинний переклад англійської бази знань, який ще не вичитаний носієм мови. Він містить сторінки понять і сторінки поширених питань; сторінки статей залишаються англійською.",
@@ -1048,7 +1061,8 @@
       "Overview": "Panoramica",
       "Professions": "Professioni",
       "STEM": "STEM",
-      "Social sciences": "Scienze sociali"
+      "Social sciences": "Scienze sociali",
+      "Writing and communication": "Scrittura e comunicazione"
     },
     "offlineTitle": "Base di conoscenze sull’IA nell’educazione",
     "offlineDescription": "Questa è una traduzione automatica della base di conoscenze inglese, non ancora revisionata da un madrelingua. Include le pagine concetto e le pagine delle domande frequenti; le pagine articolo restano in inglese.",
@@ -1125,7 +1139,8 @@
       "Overview": "সংক্ষিপ্ত পরিচিতি",
       "Professions": "পেশা",
       "STEM": "STEM",
-      "Social sciences": "সামাজিক বিজ্ঞান"
+      "Social sciences": "সামাজিক বিজ্ঞান",
+      "Writing and communication": "লেখালেখি ও যোগাযোগ"
     },
     "offlineTitle": "শিক্ষায় কৃত্রিম বুদ্ধিমত্তা নলেজ বেস",
     "offlineDescription": "এটি ইংরেজি নলেজ বেসের একটি মেশিন অনুবাদ, যা কোনো নেটিভ স্পিকার দ্বারা এখনও যাচাই করা হয়নি। এতে ধারণা পৃষ্ঠা ও প্রশ্নোত্তর পৃষ্ঠা রয়েছে; নিবন্ধ পৃষ্ঠা ইংরেজিতেই থাকে।",
@@ -1202,7 +1217,8 @@
       "Overview": "جائزہ",
       "Professions": "پیشے",
       "STEM": "STEM",
-      "Social sciences": "سماجی علوم"
+      "Social sciences": "سماجی علوم",
+      "Writing and communication": "تحریر اور مواصلات"
     },
     "offlineTitle": "تعلیم میں AI کا علمی ذخیرہ",
     "offlineDescription": "یہ انگریزی علمی ذخیرے کا مشینی ترجمہ ہے، جسے ابھی کسی مقامی بولنے والے نے جانچا نہیں۔ اس میں تصورات اور عمومی سوالات کے صفحات شامل ہیں؛ مضامین کے صفحات انگریزی ہی رہیں گے۔",
@@ -1279,7 +1295,8 @@
       "Overview": "Gambaran umum",
       "Professions": "Profesi",
       "STEM": "STEM",
-      "Social sciences": "Ilmu sosial"
+      "Social sciences": "Ilmu sosial",
+      "Writing and communication": "Menulis dan komunikasi"
     },
     "offlineTitle": "Basis Pengetahuan AI dalam Pendidikan",
     "offlineDescription": "Ini adalah terjemahan mesin dari basis pengetahuan berbahasa Inggris, yang belum diverifikasi oleh penutur asli. Terdiri dari halaman konsep dan halaman FAQ; halaman artikel tetap berbahasa Inggris.",
@@ -1356,7 +1373,8 @@
       "Overview": "Gambaran keseluruhan",
       "Professions": "Profesion",
       "STEM": "STEM",
-      "Social sciences": "Sains sosial"
+      "Social sciences": "Sains sosial",
+      "Writing and communication": "Penulisan dan komunikasi"
     },
     "offlineTitle": "Pangkalan Pengetahuan AI dalam Pendidikan",
     "offlineDescription": "Ini terjemahan mesin bagi pangkalan pengetahuan bahasa Inggeris dan belum disemak oleh penutur asli. Ia mengandungi halaman konsep dan halaman Soalan Lazim; halaman artikel kekal dalam bahasa Inggeris.",
@@ -1433,7 +1451,8 @@
       "Overview": "Tổng quan",
       "Professions": "Nghề nghiệp",
       "STEM": "STEM",
-      "Social sciences": "Khoa học xã hội"
+      "Social sciences": "Khoa học xã hội",
+      "Writing and communication": "Viết và giao tiếp"
     },
     "offlineTitle": "Cơ sở tri thức về AI trong giáo dục",
     "offlineDescription": "Đây là bản dịch máy từ cơ sở tri thức tiếng Anh, chưa được người bản ngữ kiểm duyệt. Bản dịch bao gồm các trang khái niệm và trang FAQ; các trang bài viết vẫn bằng tiếng Anh.",
@@ -1510,7 +1529,8 @@
       "Overview": "Overzicht",
       "Professions": "Beroepen",
       "STEM": "STEM",
-      "Social sciences": "Sociale wetenschappen"
+      "Social sciences": "Sociale wetenschappen",
+      "Writing and communication": "Schrijven en communicatie"
     },
     "offlineTitle": "Kennisbank over AI in het onderwijs",
     "offlineDescription": "Dit is een machinevertaling van de Engelse kennisbank, nog niet gecontroleerd door moedertaalsprekers. Het bevat de conceptpagina's en FAQ-pagina's; de artikelpagina's blijven in het Engels.",
@@ -1587,7 +1607,8 @@
       "Overview": "Översikt",
       "Professions": "Professioner",
       "STEM": "STEM",
-      "Social sciences": "Samhällsvetenskap"
+      "Social sciences": "Samhällsvetenskap",
+      "Writing and communication": "Skrivande och kommunikation"
     },
     "offlineTitle": "Kunskapsbas om AI i utbildningen",
     "offlineDescription": "Detta är en maskinöversättning av den engelska kunskapsbasen, ännu inte granskad av modersmålstalare. Den innehåller begreppssidorna och de vanliga frågorna; artikelsidorna förblir på engelska.",
@@ -1664,7 +1685,8 @@
       "Overview": "Overblik",
       "Professions": "Professioner",
       "STEM": "STEM",
-      "Social sciences": "Samfundsvidenskab"
+      "Social sciences": "Samfundsvidenskab",
+      "Writing and communication": "Skrivning og kommunikation"
     },
     "offlineTitle": "Vidensbase om kunstig intelligens i uddannelse",
     "offlineDescription": "Dette er en maskinoversættelse af den engelske vidensbase, der endnu ikke er blevet gennemgået af modersmålstalere. Den omfatter begrebssiderne og FAQ-siderne; artikelsiderne forbliver på engelsk.",
@@ -1741,7 +1763,8 @@
       "Overview": "Yleiskatsaus",
       "Professions": "Ammatit",
       "STEM": "STEM",
-      "Social sciences": "Yhteiskuntatieteet"
+      "Social sciences": "Yhteiskuntatieteet",
+      "Writing and communication": "Kirjoittaminen ja viestintä"
     },
     "offlineTitle": "Tekoäly koulutuksessa -tietopankki",
     "offlineDescription": "Tämä on englanninkielisen tietopankin koneellinen käännös, jota syntyperäiset puhujat eivät ole vielä tarkistaneet. Se sisältää käsitesivut ja UKK-sivut; artikkelisivut jäävät englanniksi.",
@@ -1818,7 +1841,8 @@
       "Overview": "Oversikt",
       "Professions": "Profesjoner",
       "STEM": "STEM",
-      "Social sciences": "Samfunnsvitenskap"
+      "Social sciences": "Samfunnsvitenskap",
+      "Writing and communication": "Skriving og kommunikasjon"
     },
     "offlineTitle": "Kunnskapsbase om AI i utdanning",
     "offlineDescription": "Dette er en maskinoversettelse av den engelske kunnskapsbasen, ennå ikke verifisert av morsmålsbrukere. Den inneholder begrepssidene og FAQ-sidene; artikkelsidene er fortsatt på engelsk.",
@@ -1895,7 +1919,8 @@
       "Overview": "Prezentare generală",
       "Professions": "Profesii",
       "STEM": "STEM",
-      "Social sciences": "Științe sociale"
+      "Social sciences": "Științe sociale",
+      "Writing and communication": "Scriere și comunicare"
     },
     "offlineTitle": "Bază de cunoștințe despre IA în educație",
     "offlineDescription": "Aceasta este o traducere automată a bazei de cunoștințe în limba engleză și nu a fost încă verificată de vorbitori nativi. Include paginile de concepte și de întrebări frecvente; paginile de articole rămân în engleză.",
@@ -1972,7 +1997,8 @@
       "Overview": "Áttekintés",
       "Professions": "Szakmák",
       "STEM": "STEM",
-      "Social sciences": "Társadalomtudományok"
+      "Social sciences": "Társadalomtudományok",
+      "Writing and communication": "Írás és kommunikáció"
     },
     "offlineTitle": "Tudásbázis a mesterséges intelligencia oktatási alkalmazásairól",
     "offlineDescription": "Ez a tudásbázis angol változatának gépi fordítása, amelyet még nem ellenőriztek anyanyelvi beszélők. Fogalomoldalakat és GYIK-oldalakat tartalmaz; a cikkösszefoglalók oldalai angolul maradnak.",
@@ -2049,7 +2075,8 @@
       "Overview": "Přehled",
       "Professions": "Profese",
       "STEM": "STEM",
-      "Social sciences": "Společenské vědy"
+      "Social sciences": "Společenské vědy",
+      "Writing and communication": "Psaní a komunikace"
     },
     "offlineTitle": "Znalostní báze AI ve vzdělávání",
     "offlineDescription": "Toto je strojový překlad anglické znalostní báze, dosud neověřený rodilými mluvčími. Obsahuje stránky pojmů a stránky FAQ; stránky článků zůstávají v angličtině.",
@@ -2126,7 +2153,8 @@
       "Overview": "Обзор",
       "Professions": "Професии",
       "STEM": "STEM",
-      "Social sciences": "Социални науки"
+      "Social sciences": "Социални науки",
+      "Writing and communication": "Писане и комуникация"
     },
     "offlineTitle": "База знания за AI в образованието",
     "offlineDescription": "Това е машинен превод на английската база знания, все още непроверен от носители на езика. Съдържа страници с понятия и страници с често задавани въпроси; страниците със статии остават на английски.",
@@ -2203,7 +2231,8 @@
       "Overview": "Prehľad",
       "Professions": "Profesie",
       "STEM": "STEM",
-      "Social sciences": "Spoločenské vedy"
+      "Social sciences": "Spoločenské vedy",
+      "Writing and communication": "Písanie a komunikácia"
     },
     "offlineTitle": "Vedecká databáza o AI v edukácii",
     "offlineDescription": "Toto je strojový preklad anglickej vedeckej databázy, ktorý ešte nebol skontrolovaný rodenými hovorcami. Obsahuje stránky pojmov a stránky často kladených otázok; stránky článkov zostávajú v angličtine.",
@@ -2280,7 +2309,8 @@
       "Overview": "Pregled",
       "Professions": "Profesije",
       "STEM": "STEM",
-      "Social sciences": "Društvene znanosti"
+      "Social sciences": "Društvene znanosti",
+      "Writing and communication": "Pisanje i komunikacija"
     },
     "offlineTitle": "Baza znanja o umjetnoj inteligenciji u edukaciji",
     "offlineDescription": "Ovo je strojni prijevod engleske baze znanja koji izvorni govornici još nisu pregledali. Sadrži stranice pojmova i FAQ-ove; stranice članaka ostaju na engleskom.",
@@ -2357,7 +2387,8 @@
       "Overview": "Επισκόπηση",
       "Professions": "Επαγγέλματα",
       "STEM": "STEM",
-      "Social sciences": "Κοινωνικές επιστήμες"
+      "Social sciences": "Κοινωνικές επιστήμες",
+      "Writing and communication": "Γραφή και επικοινωνία"
     },
     "offlineTitle": "Βάση γνώσεων για την τεχνητή νοημοσύνη στην εκπαίδευση",
     "offlineDescription": "Αυτή είναι μια αυτόματη μετάφραση της αγγλικής βάσης γνώσεων, η οποία δεν έχει ακόμη επαληθευτεί από φυσικούς ομιλητές. Περιλαμβάνει τις σελίδες εννοιών και τις σελίδες συχνών ερωτήσεων· οι σελίδες άρθρων παραμένουν στα αγγλικά.",
@@ -2434,7 +2465,8 @@
       "Overview": "Przegląd",
       "Professions": "Zawody",
       "STEM": "STEM",
-      "Social sciences": "Nauki społeczne"
+      "Social sciences": "Nauki społeczne",
+      "Writing and communication": "Pisanie i komunikacja"
     },
     "offlineTitle": "Baza wiedzy o sztucznej inteligencji w edukacji",
     "offlineDescription": "To jest tłumaczenie maszynowe angielskiej bazy wiedzy, jeszcze niezweryfikowane przez native speakerów. Zawiera strony pojęć i strony FAQ; strony artykułów pozostają po angielsku.",
@@ -2538,7 +2570,8 @@
       "Overview": "Muhtasari",
       "Professions": "Taaluma",
       "STEM": "STEM",
-      "Social sciences": "Sayansi za Kijamii"
+      "Social sciences": "Sayansi za Kijamii",
+      "Writing and communication": "Uandishi na mawasiliano"
     },
     "offlineTitle": "Hifadhi ya Maarifa ya Akili Bandia katika Elimu",
     "offlineDescription": "Hii ni tafsiri ya kawaida ya hifadhi ya maarifa ya Kiingereza ambayo haijakaguliwa bado na mzungumzaji asilia. Inajumuisha kurasa za dhana na kurasa za maswali yanayoulizwa mara nyingi; kurasa za makala zinabaki kwa Kiingereza.",
@@ -2588,7 +2621,8 @@
       "Overview": "Genel bakış",
       "Professions": "Meslekler",
       "STEM": "STEM",
-      "Social sciences": "Sosyal bilimler"
+      "Social sciences": "Sosyal bilimler",
+      "Writing and communication": "Yazma ve iletişim"
     },
     "offlineTitle": "Eğitimde Yapay Zeka Bilgi Tabanı",
     "offlineDescription": "Bu, İngilizce bilgi tabanının henüz bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir. Kavram sayfalarını ve sıkça sorulan sorular sayfalarını içerir; makale sayfaları İngilizce kalır.",
@@ -2696,7 +2730,8 @@
       "Overview": "ภาพรวม",
       "Professions": "วิชาชีพ",
       "STEM": "สะเต็ม",
-      "Social sciences": "สังคมศาสตร์"
+      "Social sciences": "สังคมศาสตร์",
+      "Writing and communication": "การเขียนและการสื่อสาร"
     }
   },
   "ta": {
@@ -2742,7 +2777,8 @@
       "Overview": "மேலோட்டம்",
       "Professions": "தொழில்கள்",
       "STEM": "அறிவியல், தொழில்நுட்பம், பொறியியல் மற்றும் கணிதம்",
-      "Social sciences": "சமூக அறிவியல்"
+      "Social sciences": "சமூக அறிவியல்",
+      "Writing and communication": "எழுத்து மற்றும் தொடர்பு"
     }
   },
   "mr": {
@@ -2788,7 +2824,8 @@
       "Overview": "आढावा",
       "Professions": "व्यवसाय",
       "STEM": "विज्ञान, तंत्रज्ञान, अभियांत्रिकी आणि गणित",
-      "Social sciences": "सामाजिक शास्त्रे"
+      "Social sciences": "सामाजिक शास्त्रे",
+      "Writing and communication": "लेखन आणि संवाद"
     }
   },
   "am": {
@@ -2834,7 +2871,8 @@
       "Overview": "አጠቃላይ እይታ",
       "Professions": "ሙያዎች",
       "STEM": "ሳይንስ፣ ቴክኖሎጂ፣ ምህንድስና እና ሒሳብ",
-      "Social sciences": "ማህበራዊ ሳይንሶች"
+      "Social sciences": "ማህበራዊ ሳይንሶች",
+      "Writing and communication": "ጽሕፈትና ግንኙነት"
     }
   },
   "ha": {
@@ -2880,7 +2918,8 @@
       "Overview": "Bayani na gaba ɗaya",
       "Professions": "Sana'o'i",
       "STEM": "Kimiyya, fasaha, injiniya da lissafi",
-      "Social sciences": "Kimiyyar zamantakewa"
+      "Social sciences": "Kimiyyar zamantakewa",
+      "Writing and communication": "Rubutu da sadarwa"
     }
   },
   "tl": {
@@ -2926,7 +2965,8 @@
       "Overview": "Pangkalahatang-ideya",
       "Professions": "Mga propesyon",
       "STEM": "STEM",
-      "Social sciences": "Agham panlipunan"
+      "Social sciences": "Agham panlipunan",
+      "Writing and communication": "Pagsulat at komunikasyon"
     }
   },
   "fa": {
@@ -2974,7 +3014,8 @@
       "Overview": "نمای کلی",
       "Professions": "حرفه‌ها",
       "STEM": "علوم، فناوری، مهندسی و ریاضی",
-      "Social sciences": "علوم اجتماعی"
+      "Social sciences": "علوم اجتماعی",
+      "Writing and communication": "نوشتن و ارتباط"
     },
     "offlineTitle": "پایگاه دانش هوش مصنوعی در آموزش",
     "offlineNotice": {
@@ -3049,7 +3090,8 @@
       "Overview": "Преглед",
       "Professions": "Професије",
       "STEM": "STEM",
-      "Social sciences": "Друштвене науке"
+      "Social sciences": "Друштвене науке",
+      "Writing and communication": "Писање и комуникација"
     }
   }
 }

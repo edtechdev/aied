@@ -2484,6 +2484,27 @@ concepts:
     - skill atrophy
     - skill decay
     - skill erosion
+  speaking-and-presentation:
+    title: Speaking and Presentation
+    aliases:
+    - speaking
+    - public speaking
+    - presentation
+    - presentations
+    - oral communication
+    - oracy
+    - presentation skills
+  technical-and-professional-writing:
+    title: Technical and Professional Writing
+    aliases:
+    - technical writing
+    - professional writing
+    - technical communication
+    - professional communication
+    - technical and professional writing
+    - engineering writing
+    - lab report
+    - lab reports
   writing-education:
     title: Writing
     aliases:
@@ -2680,9 +2701,13 @@ sections:
     - arts-and-media-education
     - music-education
     - english-education
-    - writing-education
     - reading-education
     - language-learning
+  - label: Writing and communication
+    items:
+    - writing-education
+    - technical-and-professional-writing
+    - speaking-and-presentation
   - label: Social sciences
     items:
     - social-sciences-education
