@@ -2495,9 +2495,6 @@ sections:
   - label: Essentials
     items:
     - ai-education
-    - ai-literacy
-    - ai-literacy-development
-    - critical-ai-literacy
     - agentic-ai
     - cognitive-offloading
     - cognitive-surrender
@@ -2506,9 +2503,15 @@ sections:
     - reducing-ai-misuse
     - academic-integrity
     - teacher-role
-    - teacher-ai-competency
     - learning-design
     - educational-development
+  - label: AI literacy and competence
+    items:
+    - ai-literacy
+    - ai-literacy-development
+    - critical-ai-literacy
+    - teacher-ai-competency
+    - information-and-media-literacy
   - label: The field
     items:
     - history-of-aied
@@ -2527,7 +2530,6 @@ sections:
     - design-thinking
     - curriculum-design
     - critical-thinking
-    - information-and-media-literacy
     - computational-thinking
 - heading: Learning and instruction
   blurb: How AI supports teaching and learning, through the pedagogies, learning theories, and learner-facing processes AI

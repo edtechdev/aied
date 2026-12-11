@@ -12,18 +12,22 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`academic-integrity`** — Academic Integrity — phrases: academic dishonesty; academic integrity; authorship; contract cheating; plagiarism; scientific integrity
 - **`agentic-ai`** — Agentic AI — phrases: agent; agent-based AI; agentic; agentic ai; agents; ai agent; AI agentic systems; ai agents; autonomous agents; multi-agent
 - **`ai-education`** — AI in Education — phrases: ai education; ai in education; aied; artificial intelligence in education
-- **`ai-literacy`** — AI Literacy — phrases: ai competence; ai competency; AI fluency; ai literacy; ai literacy activities; AI skills; artificial intelligence literacy; conscious ai use; digital literacy; responsible ai use; teaching ai literacy
-- **`ai-literacy-development`** — AI Literacy Development — phrases: ai literacy development; building ai literacy; developing ai literacy; ai literacy interventions; ai literacy programs; ai literacy curriculum
 - **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive load; cognitive offloading; cognitive outsourcing; cognitive-load theory; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
 - **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
-- **`critical-ai-literacy`** — Critical AI Literacy — phrases: critical ai literacy; critical ai literacies; critical genai literacy; critical generative ai literacy; critical digital literacy
 - **`educational-development`** — Educational Development — phrases: academic development; academic developer; academic developers; educator development; faculty development; professional development; staff development; teacher development
 - **`framing-ai-use-for-students`** — Framing AI Use for Students — phrases: ai use framing; communicating AI policy; convincing students of AI; framing ai; framing AI for students; framing AI use; persuading students about AI; student buy-in
 - **`learning-design`** — Learning Design — phrases: course design; course design decisions; instructional design; instructional development; learning design
 - **`misconceptions`** — Misconceptions about AI — phrases: AI misconceptions; learner misconceptions; misconception; misconceptions about AI; student misconceptions about AI
 - **`reducing-ai-misuse`** — Reducing AI Misuse — phrases: ai misuse prevention; AI misuse reduction; mitigating AI misuse; preventing AI misuse; reduce ai misuse; reducing ai misuse
-- **`teacher-ai-competency`** — Teacher AI Competency — phrases: teacher ai competence; teacher ai competency; teacher AI readiness; teacher digital competence
 - **`teacher-role`** — Teaching — phrases: educator role; educators; faculty; instructor; instructors; role of educators; teacher; teacher agency; teacher role; teachers; teaching role
+
+### AI literacy and competence
+
+- **`ai-literacy`** — AI Literacy — phrases: ai competence; ai competency; AI fluency; ai literacy; ai literacy activities; AI skills; artificial intelligence literacy; conscious ai use; digital literacy; responsible ai use; teaching ai literacy
+- **`ai-literacy-development`** — AI Literacy Development — phrases: ai literacy development; building ai literacy; developing ai literacy; ai literacy interventions; ai literacy programs; ai literacy curriculum
+- **`critical-ai-literacy`** — Critical AI Literacy — phrases: critical ai literacy; critical ai literacies; critical genai literacy; critical generative ai literacy; critical digital literacy
+- **`information-and-media-literacy`** — Information and Media Literacy — phrases: critical media literacy; digital media literacy; information literacy; information literacy instruction; information seeking; information skills; library instruction; media education; media literacy; news literacy; search skills; source evaluation
+- **`teacher-ai-competency`** — Teacher AI Competency — phrases: teacher ai competence; teacher ai competency; teacher AI readiness; teacher digital competence
 
 ### The field
 
@@ -44,7 +48,6 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`curriculum-design`** — Curriculum Design — phrases: curricular; curriculum; curriculum alignment; curriculum design; curriculum development
 - **`design-thinking`** — Design Thinking — phrases: design process; design thinking
 - **`human-ai-collaboration`** — Human AI Collaboration — phrases: co-pilot; human collaboration; human-ai collaboration; human-ai interaction; human-AI teaming; human-computer interaction; human-machine collaboration; hybrid intelligence
-- **`information-and-media-literacy`** — Information and Media Literacy — phrases: critical media literacy; digital media literacy; information literacy; information literacy instruction; information seeking; information skills; library instruction; media education; media literacy; news literacy; search skills; source evaluation
 - **`learner-identity`** — Learner Identity — phrases: identity development; identity work; learner identity; professional identity; student identity
 
 ## Learning and instruction

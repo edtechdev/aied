@@ -19,9 +19,10 @@ export const conceptIndex: ConceptSection[] = [
     heading: 'Foundations of AI in education',
     blurb: 'The umbrella view of the field itself: what AI in education is, how it evolved, and the cross-cutting themes (AI literacy, human-AI collaboration, agency) that shape every other strand.',
     groups: [
-      { label: 'Essentials', items: ['ai-education', 'ai-literacy', 'ai-literacy-development', 'critical-ai-literacy', 'agentic-ai', 'cognitive-offloading', 'cognitive-surrender', 'misconceptions', 'framing-ai-use-for-students', 'reducing-ai-misuse', 'academic-integrity', 'teacher-role', 'teacher-ai-competency', 'learning-design', 'educational-development'] },
+      { label: 'Essentials', items: ['ai-education', 'agentic-ai', 'cognitive-offloading', 'cognitive-surrender', 'misconceptions', 'framing-ai-use-for-students', 'reducing-ai-misuse', 'academic-integrity', 'teacher-role', 'learning-design', 'educational-development'] },
+      { label: 'AI literacy and competence', items: ['ai-literacy', 'ai-literacy-development', 'critical-ai-literacy', 'teacher-ai-competency', 'information-and-media-literacy'] },
       { label: 'The field', items: ['history-of-aied', 'interpreting-and-applying-aied-research', 'limitations-in-aied-research', 'philosophy-of-ai-in-education', 'theories-and-frameworks', 'theory-development-aied', 'learning-environments-as-systems', 'critiques-of-ai-in-education'] },
-      { label: 'Cross-cutting themes', items: ['human-ai-collaboration', 'agency', 'learner-identity', 'design-thinking', 'curriculum-design', 'critical-thinking', 'information-and-media-literacy', 'computational-thinking'] },
+      { label: 'Cross-cutting themes', items: ['human-ai-collaboration', 'agency', 'learner-identity', 'design-thinking', 'curriculum-design', 'critical-thinking', 'computational-thinking'] },
     ],
   },
   {
