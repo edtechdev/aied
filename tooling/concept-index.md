@@ -3,7 +3,7 @@
 Canonical reference for inline `[[slug]]` linking. Generated from
 `concepts.registry.yaml` — **edit the registry, never this file**.
 
-**Total concepts:** 261
+**Total concepts:** 260
 
 ## Foundations of AI in education
 
@@ -28,7 +28,6 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 ### Over-reliance and misuse
 
 - **`cognitive-offloading`** — Cognitive Offloading — phrases: chatgpt overreliance; cognitive delegation; cognitive offloading; cognitive outsourcing; mental offloading; offloading cognition; over reliance; over-reliance; overreliance; over-reliance on chatgpt; students rely on chatgpt; students rely too much on chatgpt
-- **`cognitive-offloading-research`** — Cognitive Offloading Research — phrases: cognitive offloading research; offloading evidence; offloading studies
 - **`cognitive-surrender`** — Cognitive Surrender — phrases: ai surrender; cognitive surrender; surrender; surrender of judgment; surrender of judgement; surrender to ai
 - **`reducing-ai-misuse`** — Reducing AI Misuse — phrases: ai misuse prevention; AI misuse reduction; mitigating AI misuse; preventing AI misuse; reduce ai misuse; reducing ai misuse
 

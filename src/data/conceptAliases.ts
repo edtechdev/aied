@@ -57,7 +57,6 @@ export const CONCEPT_ALIASES: Record<string, string[]> = {
   'cognitive-diagnosis': ['cognitive diagnosis', 'cognitive diagnostic', 'cognitive diagnostic assessment', 'cognitive modeling', 'cognitive modelling', 'diagnostic inference', 'misconception diagnosis'],
   'cognitive-load-theory': ['cognitive load', 'cognitive load theory', 'cognitive-load theory', 'element interactivity', 'working memory load'],
   'cognitive-offloading': ['chatgpt overreliance', 'cognitive delegation', 'cognitive offloading', 'cognitive outsourcing', 'mental offloading', 'offloading cognition', 'over reliance', 'over-reliance', 'overreliance', 'over-reliance on chatgpt', 'students rely on chatgpt', 'students rely too much on chatgpt'],
-  'cognitive-offloading-research': ['cognitive offloading research', 'offloading evidence', 'offloading studies'],
   'cognitive-psychology': ['attention', 'cognitive processing', 'cognitive psychology', 'cognitive science', 'human cognition', 'memory', 'working memory'],
   'cognitive-surrender': ['ai surrender', 'cognitive surrender', 'surrender', 'surrender of judgment', 'surrender of judgement', 'surrender to ai'],
   'collaborative-learning': ['collaboration', 'collaborative', 'collaborative learning', 'cooperative learning', 'group learning', 'interprofessional', 'peer learning'],

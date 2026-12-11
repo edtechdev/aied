@@ -514,12 +514,6 @@ concepts:
     - over-reliance on chatgpt
     - students rely on chatgpt
     - students rely too much on chatgpt
-  cognitive-offloading-research:
-    title: Cognitive Offloading Research
-    aliases:
-    - cognitive offloading research
-    - offloading evidence
-    - offloading studies
   cognitive-psychology:
     title: Cognitive Psychology
     aliases:
@@ -2523,7 +2517,6 @@ sections:
   - label: Over-reliance and misuse
     items:
     - cognitive-offloading
-    - cognitive-offloading-research
     - cognitive-surrender
     - reducing-ai-misuse
   - label: The field
