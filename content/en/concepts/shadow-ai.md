@@ -1,7 +1,7 @@
 ---
 title: Shadow AI
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -96,6 +96,14 @@ IT and policy staff can turn approval into a routing decision. A gateway that li
 
 Department chairs can build the collegial support that let some teachers develop boundaries and left others without them. The gap that begins as staffing becomes a difference in what students are asked to do.
 
+## Connected Resources
+Three sources address shadow AI directly and cannot be ingested here: two closed-access studies and one trade article. They are linked rather than ingested, so no claim here rests on their findings.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, article 109243, November 2026. Survey evidence from recent workplace AI users, with habit carrying the largest relative-importance weight and personal payment for tools associated with elevated shadow AI.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, February 2026. A practitioner argument that unauthorized use reports an unmet need: faculty drafting lesson plans, researchers spinning up cloud GPUs on departmental cards, and staff pasting sensitive data into consumer tools because the approved path was slower.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM on 214 public sector employees, treating shadow AI as the mechanism linking governance conditions to responsible use.
+
 ## Common Misconceptions
 
 **"Shadow AI is just shadow IT with a new name."** The German study draws the distinction: shadow IT risks attach to infrastructure, while shadow AI risks attach to content, judgment and the record of what was produced.
@@ -107,11 +115,3 @@ Department chairs can build the collegial support that let some teachers develop
 **Students arrive at it differently.** Grammarly was named by students in the Liverpool interviews as a grammar and polish tool rather than an [[generative-ai|AI tool]], and the report notes that many students may not know such software incorporates AI at all, so a use that triggers an [[ai-use-disclosure|disclosure]] obligation can happen without anyone recognizing it as AI use. Seven interviews and 331 free-text comments cannot size the problem; they locate the mechanism, which is a definitional gap rather than concealment. The tool was never sanctioned, and no one decided to hide it ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **"Awareness training solves it."** 94% used the tools and 54% knew the policy, and the 40-point gap did not close when people were told. What closes it is a usable alternative with a short path to approval.
-
-## Connected Resources
-Three sources address shadow AI directly and cannot be ingested here: two closed-access studies and one trade article. They are linked rather than ingested, so no claim here rests on their findings.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, article 109243, November 2026. Survey evidence from recent workplace AI users, with habit carrying the largest relative-importance weight and personal payment for tools associated with elevated shadow AI.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, February 2026. A practitioner argument that unauthorized use reports an unmet need: faculty drafting lesson plans, researchers spinning up cloud GPUs on departmental cards, and staff pasting sensitive data into consumer tools because the approved path was slower.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM on 214 public sector employees, treating shadow AI as the mechanism linking governance conditions to responsible use.

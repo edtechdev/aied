@@ -1,7 +1,7 @@
 ---
 title: Help-Seeking
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-12-11T17:25:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -133,12 +133,6 @@ In fully online [[composition|composition]], availability of the tool is not the
 5. **Support monitoring and agency.** Help-seeking scaffolds should strengthen [[metacognition|metacognition]] and [[self-regulated-learning|self-regulated learning]], guarding against [[cognitive-offloading|Over-Reliance]].
 6. **Reach the students who do not ask.** Outreach can raise help-seeking without touching the learning materials: a pre-registered experiment in large-enrollment undergraduate courses messaged students through an academic chatbot, increasing take-up of tutoring and supplemental instruction, and mediation attributed 17.8% of the grade effect to the rise in help-seeking (p = .041) ([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 
-## Common Misconceptions
-
-- **"Students who need help do not ask for it."** A **pre-registered experiment** in large-enrollment undergraduate courses messaged students through an academic chatbot and found **greater take-up of tutoring and supplemental** support. Nudging moved the behavior, so the barrier was [[prompt-engineering|prompting]] rather than willingness.
-- **"Help-seeking requests are about learning."** **Operational support demand** complicates that assumption: across **4,093 queries**, at least **20.4% asked about the status of a pending submission rather than for knowledge**. A fifth of the demand for help was administrative.
-- **"Using an AI tutor means monitoring your own learning."** In a study of **98 Grade-9 students** using a GenAI tutor, interactions were **dominated by instrumental requests with almost no monitoring or evaluation of their own learning**. Asking for answers is not help-seeking in the sense the construct means.
-
 ## When habit replaces asking
 
 Help-seeking is usually studied as a decision — a judgment about whether asking is worth the cost. A 2026 PLS-SEM study of 392 engineering students and educators in the Philippines suggests that, once [[generative-ai|generative AI]] is embedded, the decision has largely been made already: **habit predicted the displacement of human help-seeking at β = 0.711**, while [[technology-acceptance-model|behavioral intention]] predicted it at β = 0.039, a path statistically indistinguishable from zero. Half the GenAI users in that sample (49.6%) reported asking a person for help less often, and only 15.8% named a human as their first resource when stuck, against 30.4% who named a tool.
@@ -148,3 +142,9 @@ Two implications follow for how help-seeking is scaffolded. First, interventions
 That survey measures the habit; interviews can say how it forms. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg and colleagues (2026)]] describe a loop across 15 Norwegian students: academic friction makes the tool attractive, repeated useful assistance lowers the deliberation before the next use, and recurrent AI-assisted practice changes how working alone feels. Their themes of drawing lines and protecting the thinking self show students resisting the loop themselves, which places the practical lever at availability during difficult work rather than at intention.
 
 Anonymity decides whether a chatbot becomes the substitute for a person. [[zhao-help-seeking-avoidance-gai-anonymity-2026|Zhao and colleagues]] surveyed Chinese university students twice and found interpersonal help-seeking avoidance predicted the tendency to take academic problems to generative AI, with the association strong only where students believed their asking was not identifiable: the simple slope ran from 0.779 a standard deviation above the mean of perceived anonymity to 0.089 below it. Anonymity on its own was unrelated to the tendency. The substitution is relational rather than technical, because what pushes a student toward the tool is the cost of being seen to need help, which course design can lower and a chatbot cannot.
+
+## Common Misconceptions
+
+- **"Students who need help do not ask for it."** A **pre-registered experiment** in large-enrollment undergraduate courses messaged students through an academic chatbot and found **greater take-up of tutoring and supplemental** support. Nudging moved the behavior, so the barrier was [[prompt-engineering|prompting]] rather than willingness.
+- **"Help-seeking requests are about learning."** **Operational support demand** complicates that assumption: across **4,093 queries**, at least **20.4% asked about the status of a pending submission rather than for knowledge**. A fifth of the demand for help was administrative.
+- **"Using an AI tutor means monitoring your own learning."** In a study of **98 Grade-9 students** using a GenAI tutor, interactions were **dominated by instrumental requests with almost no monitoring or evaluation of their own learning**. Asking for answers is not help-seeking in the sense the construct means.

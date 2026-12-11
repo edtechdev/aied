@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Critical Thinking
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T05:40:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -122,12 +122,6 @@ Critical thinking intersects with [[scaffolding|scaffolding]] (designing AI supp
 
 - **Structure of the partnership, not exposure, carries the association.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun and Toker (2026)]] modeled 891 US and Turkish college students with transactive memory systems theory and found that neither self-appraised thinking ability nor confidence in the AI partnership predicted critical-thinking enactment directly. Both fed GenAI familiarity, which in turn predicted only two behaviors: specialization and coordination of labor (b = 0.636) and reflective transformation of output (b = 0.367). Those behaviors predicted critical thinking (b = 0.230 and b = 0.175) with no direct path remaining (CFI = 0.974, RMSEA = 0.048). This is the mechanism-level version of the field's recurring null: hours of use and self-rated competence are not proxies for critical thinking, and what a study measures when it asks about exposure is the input to the chain rather than its outcome.
 
-## Common Misconceptions
-
-- **"A better prompt produces better critical thinking."** **Structured dialogue control, not a better prompt**, separates a fallacy tutor from a debating chatbot: routing each turn through **Toulmin-based intent detection** did the work. The mechanism is the interaction structure rather than the wording.
-- **"GenAI use raises critical thinking directly."** Tested against a mediator, the direct route did not survive: the capacity students bring to [[feedback-literacy|feedback literacy]] is the pathway, and the tool sits upstream of it.
-- **"The meta-analytic effect is uniform."** Across **29 experiments**, GenAI raised higher-order thinking moderately (**g = 0.609**) with critical thinking at **ES = 0.691**. Moderate pooled effects over heterogeneous interventions support the category and not a specific design.
-
 ## Two pathways, one net effect
 
 Whether AI use helps or harms critical thinking depends on which mechanism is measured. A 2026 meta-analytic structural equation model pooling 31 studies and 16,357 learners found **two indirect pathways of nearly equal size running in opposite directions**: AI use raised dependence, which lowered critical thinking (β = −0.212), and raised [[motivation|learning motivation]], which raised it (β = +0.217). The paths almost exactly canceled — total indirect β = 0.004 — leaving a small positive direct effect (β = 0.149) and 40% of variance explained.([[motivational-gain-trumping-cognitive-offloading-2026|Wang et al., 2026]])
@@ -137,3 +131,9 @@ The zero-order correlation in that literature is not significant (r = 0.156, 95%
 **A third pathway runs through engagement, and only for some forms of literacy.** The two-pathway account above assumes AI use acts on critical thinking through dependence and motivation. Ma (2026) adds a route through [[student-engagement|engagement]] and shows it is selective. In a survey of 72 design students after an eight-week course, the composite [[ai-literacy|AI literacy]] score reached critical thinking partly through engagement, with an indirect path of 0.113 against a direct path of 0.285. At the dimension level only *awareness* ran entirely through engagement; *evaluation* held a direct path with no significant indirect one, and *usage* moved neither outcome. The data are self-reported from one small course, which rules out treating the pathway as established, but the pattern does show the route depends on which form of literacy a course teaches ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 Critical thinking can also act earlier, on the route into dependence rather than on its consequences. In a survey of 1,178 Chinese university students, self-reported AI-context critical thinking weakened the association between academic stress and motivation to offload cognitive work ([[li-academic-stress-ai-dependence-2026|Li and Xu, 2026]]). The conditional indirect association with AI dependence fell from 0.138 at low critical-thinking scores to 0.046 at high scores. The measure captured reported tendencies to question AI information and reflect on reasoning, not observed verification, and the cross-sectional design leaves the sequence untested.
+
+## Common Misconceptions
+
+- **"A better prompt produces better critical thinking."** **Structured dialogue control, not a better prompt**, separates a fallacy tutor from a debating chatbot: routing each turn through **Toulmin-based intent detection** did the work. The mechanism is the interaction structure rather than the wording.
+- **"GenAI use raises critical thinking directly."** Tested against a mediator, the direct route did not survive: the capacity students bring to [[feedback-literacy|feedback literacy]] is the pathway, and the tool sits upstream of it.
+- **"The meta-analytic effect is uniform."** Across **29 experiments**, GenAI raised higher-order thinking moderately (**g = 0.609**) with critical thinking at **ES = 0.691**. Moderate pooled effects over heterogeneous interventions support the category and not a specific design.

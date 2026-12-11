@@ -1,7 +1,7 @@
 ---
 title: AI Literacy Development
 created: "2026-12-11T09:40:00-05:00"
-updated: "2026-12-11T17:25:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 source_updated: "2026-12-11T09:40:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
@@ -171,9 +171,3 @@ A worked example of that sequencing comes from [[secondary-education|middle scho
 - **"A workshop is an intervention."** A workshop is a delivery format. What the evidence supports is a design: practice with prediction and revision, in a context where the learner meets the tool again.
 - **"More AI use builds literacy."** Use arrives before caution: among 1,598 students, use rose each year from 12 to 17 while perceived reliability did not move. Exposure alone is not a curriculum.
 - **"Confidence means readiness."** Confidence is a mobilisation resource, not a quality signal, and where it rises without AI-specific pedagogical knowledge it can speed poor design.
-
-## Connected Concepts
-
-- [[ai-literacy|AI Literacy]] — the umbrella: what literacy is, how it is measured, and what it is worth.
-- [[critical-ai-literacy|Critical AI Literacy]] — power, epistemics, and what a learner can refuse.
-- [[teacher-ai-competency|Teacher AI Competency]] — educator standards, professional learning, and how teaching is evaluated.

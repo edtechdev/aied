@@ -1,7 +1,7 @@
 ---
 title: Student Support and Success
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-12-07T09:50:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -99,6 +99,12 @@ Student support connects to [[student-experience|student experience]] as the stu
 
  [[learning-gains|Learning gains]] is the adjacent measurement node: its outcomes are administrative rather than instructional, and the two do not move together.
 
+## Chatbots versus websites for institutional information
+
+Student services increasingly field questions through a conversational assistant, and a 2026 randomized experiment tested the trade-off directly: 299 adults aged 18–25 searched for five pieces of program information through either a university website or a GPT-4o assistant grounded in program PDFs. The chatbot was faster (312 s against 505 s) and more accurate (95.6% against 78.5%, OR = 7.84), and rated better on every perceptual measure except behavioral intention, which did not differ.([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
+
+The exception is the operationally important one: on the question asking who to contact about a course override, the website won, 96.5% to 85.2%. Information tied to a named person or office is where a navigable site still beats a generated answer, so the assistant is better deployed as a layer over the site than as its replacement.
+
 ## Common Misconceptions
 
 **"Predicting which students will struggle is the intervention."** Prediction is the input to support and is not support. The evidence separates them deliberately. An early-warning dashboard that ends in a score has added measurement without adding help.
@@ -108,9 +114,3 @@ Student support connects to [[student-experience|student experience]] as the stu
 **"The outcome ladder collapses: engagement is retention."** Each rung measures something different — opting in, responding, persisting, completing — and a program can move the lower rungs while leaving the upper ones flat. Reporting the responsive share as a success commits precisely that substitution.
 
 **"An equity concern is a reason to stop using the data."** It is a reason to act on scores carefully. Acting on a predictor can distribute support and can distribute suspicion, and the risk concentrates on the students the model classifies least favorably — which makes the remedy governance of the use, not abandonment of the measurement.
-
-## Chatbots versus websites for institutional information
-
-Student services increasingly field questions through a conversational assistant, and a 2026 randomized experiment tested the trade-off directly: 299 adults aged 18–25 searched for five pieces of program information through either a university website or a GPT-4o assistant grounded in program PDFs. The chatbot was faster (312 s against 505 s) and more accurate (95.6% against 78.5%, OR = 7.84), and rated better on every perceptual measure except behavioral intention, which did not differ.([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
-
-The exception is the operationally important one: on the question asking who to contact about a course override, the website won, 96.5% to 85.2%. Information tied to a named person or office is where a navigable site still beats a generated answer, so the assistant is better deployed as a layer over the site than as its replacement.

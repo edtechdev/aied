@@ -1,7 +1,7 @@
 ---
 title: "Composition"
 created: "2026-12-11T14:30:00-05:00"
-updated: "2026-12-11T18:20:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -20,6 +20,8 @@ ai_assist:
     date: "2026-12-11"
     agent: hermes-agent
 ---
+
+> **Composition** — the general-education writing course where students learn to invent arguments, draft, revise, and reflect on their own process, and the writing course most exposed to [[generative-ai|generative AI]] because its assignments are prose a model can produce in seconds. Its object is the writer's process rather than the finished document, which is why the evidence turns on which stage of that process an assignment asks the student to own.
 
 ## Questions to Consider
 
@@ -66,6 +68,10 @@ The review adds the caution that the field is not yet measuring what composition
 - **Graduate instructors and writing centers.** Ask for the prompt log before the essay. Wang's data show prompt quality separated students more than model choice did.
 - **Program directors.** Check whether your course still teaches reflection. Cummings's students priced review time and chose accordingly, and the reflection is where that choice becomes visible.
 
+## Where the evidence is thin
+
+Only one of these five studies measures learning rather than products or perceptions, and it is a review of other people's designs. Three are single-course or single-writer cases, and the largest survey covers 24 teachers. Nothing here follows students across a semester to see whether revision behavior changes, and nothing measures whether the professional writing Zhang-Wu's participant produced was judged adequate by the people who received it. The composition literature's own traditions — [[assessment|portfolio assessment]], peer review, genre awareness — are largely absent from these AI studies, which is the gap a practitioner will notice first.
+
 ## Common Misconceptions
 
 **"A permitted tool improves the writing, so the course worked."** The review finds gains at the error and structure level, which is the level a rubric often scores. Improvement in the scored layer is not evidence of learning in the unscored one.
@@ -75,7 +81,3 @@ The review adds the caution that the field is not yet measuring what composition
 **"Teaching prompting is the new composition curriculum."** Prompt quality mattered in Wang's study, but the students who benefited were the ones who could already describe what they wanted. That description is the writing skill, not a separate one.
 
 **"AI feedback can replace the teacher's response."** The review's consistent finding is the opposite asymmetry: AI corrects, teachers direct. Hybrid designs outperformed autonomous use wherever both were tested.
-
-## Where the evidence is thin
-
-Only one of these five studies measures learning rather than products or perceptions, and it is a review of other people's designs. Three are single-course or single-writer cases, and the largest survey covers 24 teachers. Nothing here follows students across a semester to see whether revision behavior changes, and nothing measures whether the professional writing Zhang-Wu's participant produced was judged adequate by the people who received it. The composition literature's own traditions — [[assessment|portfolio assessment]], peer review, genre awareness — are largely absent from these AI studies, which is the gap a practitioner will notice first.

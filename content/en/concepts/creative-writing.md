@@ -1,7 +1,7 @@
 ---
 title: "Creative Writing"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-11T18:20:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -20,6 +20,8 @@ ai_assist:
     date: "2026-12-11"
     agent: hermes-agent
 ---
+
+> **Creative writing** — the teaching of craft in fiction, poetry, and the workshop that responds to both, judged on whether the choices are the writer's and whether they work. [[generative-ai|Generative AI]] presses hardest on this genre because it supplies the conventional surface a workshop teaches to beginners, so the value of the writing shifts from the text toward the reader and the writer behind it.
 
 ## Questions to Consider
 
@@ -62,6 +64,10 @@ The one encouraging result is Liao's. A companion that asked questions rather th
 - **Program directors.** Write the authorship policy around contribution size, which is what Formosa's readers actually weigh, rather than around tool use as a binary.
 - **Teachers of younger writers.** If you use a model at all, use it as a reader that asks questions. The evidence for it as a co-author is thinner and less encouraging.
 
+## Where the evidence is thin
+
+No study here examines a university creative-writing workshop, which is where most of this teaching happens. Two of the four are with [[k-12|school-age]] writers, one is a general-adult vignette experiment, and one is a ranking task on Japanese short stories. Nothing follows a writer across a term to see whether craft develops, and nothing tests the design the field most needs: a model used as a reader rather than a writer. The workshop's own scholarship — revision pedagogy, peer response, the ethics of workshopping — has not yet been studied with these tools.
+
 ## Common Misconceptions
 
 **"AI raises the quality of student creative writing, so it helps."** It raises the judged quality of average work and narrows the variation. A workshop that exists to develop distinct voices gets less to work with, not more.
@@ -71,7 +77,3 @@ The one encouraging result is Liao's. A companion that asked questions rather th
 **"If the student revised it, it is the student's."** Readers weight the size of the help, not the revision. The disclosure duty the study measures rises with the amount written by someone else, whatever happened afterward.
 
 **"Creative writing is immune because it is personal."** The genre's conventions are the most imitable layer a model has. What is not imitable is a specific writer's risk, which is what a workshop is for.
-
-## Where the evidence is thin
-
-No study here examines a university creative-writing workshop, which is where most of this teaching happens. Two of the four are with [[k-12|school-age]] writers, one is a general-adult vignette experiment, and one is a ranking task on Japanese short stories. Nothing follows a writer across a term to see whether craft develops, and nothing tests the design the field most needs: a model used as a reader rather than a writer. The workshop's own scholarship — revision pedagogy, peer response, the ethics of workshopping — has not yet been studied with these tools.

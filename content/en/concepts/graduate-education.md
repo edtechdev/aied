@@ -1,7 +1,7 @@
 ---
 title: Graduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -115,6 +115,12 @@ Graduate education inherits the sector-wide problems of integrity, [[assessment-
 - Decide what the personal essay measures before deciding what to do about AI; if authenticity matters, assess writing under conditions the applicant cannot delegate.
 - Replace [[ai-detection|detection]] contracts with process evidence: supervised conversations, per-person reflections, and defenses that ask each candidate to explain their contribution.
 
+## GenAI in doctoral development
+
+Doctoral programs adopt GenAI in two directions at once — as a research instrument and as something candidates must learn to teach with — and a 2026 participatory action research study in Cuba tested whether one sequence can serve both. Thirty-four doctoral candidates who also teach worked through a single integrated model (the Dr. I.D.E.A. model) in which research, AI-supported digital and creative-pedagogical competencies were exercised on the same authentic task. All 34 integrated GenAI into a course, 26 sustained a documented redesign for at least three weeks, and 25 were still using AI-supported practice at follow-up.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez and Estrada Molina, 2026]])
+
+The self-reported competence gains (d = 1.69 to 2.10) should be read as perceived change without a comparison group; the durable contribution is the operating layer — co-constructed use categories, individual AI-use logbooks, and mandatory verification in indexed databases.
+
 ## Common Misconceptions
 
 - **"AI decision support teaches clinical judgment."** The pathology study measured accuracy with annotations displayed, in a fixed unaided-then-assisted order, and found 3.9% of correct diagnoses reversed. Retention was not tested.
@@ -124,9 +130,3 @@ Graduate education inherits the sector-wide problems of integrity, [[assessment-
 - **"AI can replace the facilitator without cost."** Multiple-choice gains were equivalent in AI-led problem-based learning, but critical thinking and group process were not, and only 15.8% of surveyed faculty had written any AI-use policy.
 
 - **"Graduate [[ai-literacy|AI literacy]] means tool proficiency."** The graduate framework separates cognitive foundation, operational skills, higher-order thinking, metacognitive reflection, and ethical responsibility.
-
-## GenAI in doctoral development
-
-Doctoral programs adopt GenAI in two directions at once — as a research instrument and as something candidates must learn to teach with — and a 2026 participatory action research study in Cuba tested whether one sequence can serve both. Thirty-four doctoral candidates who also teach worked through a single integrated model (the Dr. I.D.E.A. model) in which research, AI-supported digital and creative-pedagogical competencies were exercised on the same authentic task. All 34 integrated GenAI into a course, 26 sustained a documented redesign for at least three weeks, and 25 were still using AI-supported practice at follow-up.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez and Estrada Molina, 2026]])
-
-The self-reported competence gains (d = 1.69 to 2.10) should be read as perceived change without a comparison group; the durable contribution is the operating layer — co-constructed use categories, individual AI-use logbooks, and mandatory verification in indexed databases.

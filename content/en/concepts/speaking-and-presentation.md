@@ -1,7 +1,7 @@
 ---
 title: "Speaking and Presentation"
-created: "2026-12-11T14:45:00-05:00"
-updated: "2026-12-11T14:45:00-05:00"
+created: "2026-12-11T13:57:27-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -20,6 +20,8 @@ ai_assist:
     date: "2026-12-11"
     agent: hermes-agent
 ---
+
+> **Speaking and presentation** — the teaching of spoken communication: public speaking in general education, presentations and posters inside the disciplines, seminars and viva examinations at the end. What these share is a performance the student cannot edit after the fact, and AI now enters that space as rehearsal partner, as scorer of a recording, and as participant, roles with very different evidence behind them.
 
 ## Questions to Consider
 

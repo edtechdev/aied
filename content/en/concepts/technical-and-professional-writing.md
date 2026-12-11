@@ -1,7 +1,7 @@
 ---
 title: "Technical and Professional Writing"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-11T18:20:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -20,6 +20,8 @@ ai_assist:
     date: "2026-12-11"
     agent: hermes-agent
 ---
+
+> **Technical and professional writing** — the writing a practitioner does at work: laboratory reports, memos, proposals, instructions, and specifications, judged on accuracy about a system and usability by a named audience. [[generative-ai|Generative AI]] covers the part of that work that needs no external object, such as connective prose, structure, and register, and none of the part that requires verifying a measured value or reading an instrument.
 
 ## Questions to Consider
 
@@ -74,6 +76,10 @@ The uncertainty is in the design of the evidence. Six of these nine studies are 
 - **Program directors.** Audit which genres your curriculum sends to industry. Memos, instructions and specifications are the ones employers read, and they are the ones where AI drafts are least adequate.
 - **Writing center and [[feedback|feedback]] staff.** Ask for the prompt before the draft. Prompt specificity separated the strong from the weak users in Das's class more than model choice did.
 
+## Where the evidence is thin
+
+No study here blind-scored report quality, and none followed students into professional practice. The adoption surveys measure what students say they do, not what their documents show. The professional-communication literature that would carry the rhetorical side — audience theory, technical editing, instruction design — is cited in the field's journals but has not been ingested here.
+
 ## Common Misconceptions
 
 **"If the report reads well, the student learned the material."** The evidence separates those two things. Clean prose in a section that needs no evidence is the cheapest thing a model produces.
@@ -83,7 +89,3 @@ The uncertainty is in the design of the evidence. Six of these nine studies are 
 **"Banning the tool restores the old evidence."** Students arrive having used it elsewhere. The workable move is designing criteria the tool cannot satisfy and testing for them.
 
 **"Detection will settle it."** None of these studies found a reliable signal beyond vocabulary, and one of them found even that signal needs a baseline of the student's own speech.
-
-## Where the evidence is thin
-
-No study here blind-scored report quality, and none followed students into professional practice. The adoption surveys measure what students say they do, not what their documents show. The professional-communication literature that would carry the rhetorical side — audience theory, technical editing, instruction design — is cited in the field's journals but has not been ingested here.

@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Writing
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-11T20:05:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -224,18 +224,6 @@ Teach the request, not the tool. The difference between "make this better" and "
 - **Pair multimodal composing with structured peer discussion.** Images and video raised interpretation, analysis and evaluation but not inference, and only discussion restored the inferential work (Lu et al. (2027)).
 - **Build the assistant on the course's own texts, and teach AI literacy before the first demanding assignment.** In an open-textbook composition course, use peaked at 84.44% during the research-proposal week and then fell away, and the errors students reported were rhetorical fit rather than fact ([[powell-chatbot-enhanced-oer-composition-2026|Powell et al. (2026)]]).
 
-## Common Misconceptions
-
-**"AI writing support is just faster writing."** Writing is a process of thinking, not only an output, which is why AI can displace the very mental work that makes it a learning activity. The design guidance that follows is *coaching, not composing*: have the system question and critique outlines while the learner produces the prose. A tool that generates the draft has removed the thinking the assignment existed to develop, however good the draft is.
-
-**"Better writing assessment needs a bigger model."** It needs more samples. Averaging screening waves raised criterion validity where greater capability added little, so the gain came from design rather than scale. Reaching for a larger model when the reliability problem is sampling is the wrong lever.
-
-**"AI feedback and peer feedback are substitutes."** They combine, and the order is doing work. Feedback placed before peer review raised engagement and every IELTS dimension in the study above, which is what a preparatory pass looks like rather than a replacement.
-
-**"Students act on AI feedback when it is offered."** Uptake is selective. Weston and Long (2026) tracked two undergraduate [[biology-education|biology]] teams revising a proposal introduction against instructor-built AI feedback: 10 of 22 comments were addressed, deletions outnumbered additions, and the comments requiring students to judge coherence or claim support were ignored entirely.
-
-**"A model can stand in for the teacher's feedback pattern."** It has not done so in the evidence. Tracking one teacher across draft stages found significant movement on **five** feedback focus types — with *Praise* rising from **26.9%** in initial drafts to **84.9%** in final ones — while the closest model moved on three and the smallest on none, and no model replicated the pattern. Treating that as equivalent loses the trajectory a course is trying to teach.
-
 ## Where the evidence is thin
 
 Most of this literature measures products, perceptions, or one course. In the largest review of classroom studies, 34 studies yielded 14 that measured writing performance and three that examined feedback quality directly, and few followed students past the course. The meta-analytic average is large but heterogeneous enough that the only robust moderator was study quality, which means the field cannot yet say which design produces the effect.
@@ -247,3 +235,15 @@ Learning is rarely the outcome. Engagement, satisfaction and self-efficacy are m
 The bias evidence names mechanisms without quantifying them. Personalization shifts feedback in stereotype-aligned directions, and detectors flag edited non-native writing, but no study in this set reports how large either effect is on a grade. Until one does, both are arguments for withholding attributes and for not adjudicating with detectors, not estimates of harm.
 
 Finally, the literature is overwhelmingly English and undergraduate. Forty-six of 51 second-language feedback studies were English, and samples cluster in Chinese and Middle Eastern universities (Crosthwaite and Sun, 2026). Writing instruction in other languages, in community colleges, and in workplace settings is largely unstudied, which limits how far the design guidance above should travel.
+
+## Common Misconceptions
+
+**"AI writing support is just faster writing."** Writing is a process of thinking, not only an output, which is why AI can displace the very mental work that makes it a learning activity. The design guidance that follows is *coaching, not composing*: have the system question and critique outlines while the learner produces the prose. A tool that generates the draft has removed the thinking the assignment existed to develop, however good the draft is.
+
+**"Better writing assessment needs a bigger model."** It needs more samples. Averaging screening waves raised criterion validity where greater capability added little, so the gain came from design rather than scale. Reaching for a larger model when the reliability problem is sampling is the wrong lever.
+
+**"AI feedback and peer feedback are substitutes."** They combine, and the order is doing work. Feedback placed before peer review raised engagement and every IELTS dimension in the study above, which is what a preparatory pass looks like rather than a replacement.
+
+**"Students act on AI feedback when it is offered."** Uptake is selective. Weston and Long (2026) tracked two undergraduate [[biology-education|biology]] teams revising a proposal introduction against instructor-built AI feedback: 10 of 22 comments were addressed, deletions outnumbered additions, and the comments requiring students to judge coherence or claim support were ignored entirely.
+
+**"A model can stand in for the teacher's feedback pattern."** It has not done so in the evidence. Tracking one teacher across draft stages found significant movement on **five** feedback focus types — with *Praise* rising from **26.9%** in initial drafts to **84.9%** in final ones — while the closest model moved on three and the smallest on none, and no model replicated the pattern. Treating that as equivalent loses the trajectory a course is trying to teach.

@@ -1,7 +1,7 @@
 ---
 title: Assessment Validity
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-11T17:25:00-05:00"
+updated: "2026-12-11T18:44:48-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
@@ -211,14 +211,6 @@ The validity lesson is that a conversation–artifact match can support a claim 
 
 **A grammar edit can change the argument.** In a non-educational randomized study, 100 US adults wrote an essay on whether money leads to happiness; heavy LLM users were more likely to end neutral (66.7% versus 39.5%) and reported less voice and creativity despite equal satisfaction. A counterfactual analysis of 86 pre-LLM essays found that even grammar-only prompts moved conclusions and shifted texts in a common semantic direction ([[how-llms-distort-written-language-2026|Abdulhai et al., 2026]]). For validity, the submitted artifact may no longer support the claim that the writer made the argument; that educational inference is ours, not the study's.
 
-## Common Misconceptions
-
-- **"LLM grading bias is a reason to abandon it."** In a **large-scale national writing assessment**, an LLM scorer showed a **systematic conservative (under-grading) bias** — problematic as a final mark and potentially **useful as a screening** signal. A bias with a known direction is a different instrument from an unpredictable one.
-- **"Grade inflation after AI is speculation."** In a **difference-in-differences study of 500,000+ grades across 319 courses (2018-2025)**, courses with more AI-exposed tasks (writing, coding) **saw the share of A grades rise**. The effect concentrated where tasks were exposed.
-- **"Faculty have adopted AI broadly."** **62.4% (53)** declined to use generative AI at all, and adopters' use was **confined largely to proofreading (43.8%) and clarity checks (34.4%)**. The adoption pattern is cautious and narrow, which changes what a validity argument needs to cover.
-
-**An effect size near 1.0 is a measurement finding before it is a teaching finding.** A twelve-week quasi-experiment with 60 Grade 10 STEM students reported eta-squared of 0.998 for its cognitive test and 0.988 for its observation rubric, values that mean the group variable accounts for essentially all of the post-test variance ([[abouelenein-3d4e-generative-ai-visual-thinking-stem-2026|Abouelenein et al., 2026]]). Arithmetic on the reported t statistics reproduces those figures exactly as t²/(t²+29), which makes them a restatement of the t test rather than an independent estimate of how much the treatment mattered. When a purpose-built test and an unblinded teacher-rated rubric produce that pattern, the informative question is what the instrument measures, not how large the gain is.
-
 ## Performance without capability
 
 A 2026 conceptual framework argues that [[generative-ai|generative AI]] has no uniform effect on validity, because the same tool becomes an engagement amplifier or a cognitive substitute depending on how the assessment is configured. It crosses two dimensions: how much **cognitive responsibility** the student retains, and how much **process** the assessor can see. Four conditions follow, two of which are traps: *cognitive substitute* (low responsibility, low visibility) produces performance without capability; *constrained engagement* (low responsibility, high visibility) shows that a visible reasoning trace documenting uncritical acceptance of model output is still evidence of substitution. Responsibility without evidentiary capture is the mirror failure: educationally sound, evidentially useless.([[performance-without-capability-genai-assessment-validity-2026|Kearney, 2026]])
@@ -230,3 +222,11 @@ The practical claim is narrow and testable: validity depends on whether the evid
 That gap is the whole argument of a 2026 conceptual paper on AI-mediated assessment. [[le-cognitive-offloading-competence-assessment-2026|Le]] separates product acceptance, opportunity to learn and recognition of competence, and shows that a reliable checker can warrant accepting a result while supporting no inference about understanding — and that a well-built error-analysis task can create a genuine learning opportunity without evidence that learning occurred. The paper offers no data; its value is naming the three inferences a submitted product is often asked to carry at once.
 
 The response-level version of the same claim comes from a reanalysis of the mathematics experiment behind Bastani et al. (2025). [[liang-correct-answer-unaided-performance-2026|Liang (2026)]] linked 11,596 practice-test pairs and found that correct practice under general-purpose AI was followed by full credit on the matched unaided problem 16.2% of the time, against 36.8% with textbook and notes.
+
+## Common Misconceptions
+
+- **"LLM grading bias is a reason to abandon it."** In a **large-scale national writing assessment**, an LLM scorer showed a **systematic conservative (under-grading) bias** — problematic as a final mark and potentially **useful as a screening** signal. A bias with a known direction is a different instrument from an unpredictable one.
+- **"Grade inflation after AI is speculation."** In a **difference-in-differences study of 500,000+ grades across 319 courses (2018-2025)**, courses with more AI-exposed tasks (writing, coding) **saw the share of A grades rise**. The effect concentrated where tasks were exposed.
+- **"Faculty have adopted AI broadly."** **62.4% (53)** declined to use generative AI at all, and adopters' use was **confined largely to proofreading (43.8%) and clarity checks (34.4%)**. The adoption pattern is cautious and narrow, which changes what a validity argument needs to cover.
+
+**An effect size near 1.0 is a measurement finding before it is a teaching finding.** A twelve-week quasi-experiment with 60 Grade 10 STEM students reported eta-squared of 0.998 for its cognitive test and 0.988 for its observation rubric, values that mean the group variable accounts for essentially all of the post-test variance ([[abouelenein-3d4e-generative-ai-visual-thinking-stem-2026|Abouelenein et al., 2026]]). Arithmetic on the reported t statistics reproduces those figures exactly as t²/(t²+29), which makes them a restatement of the t test rather than an independent estimate of how much the treatment mattered. When a purpose-built test and an unblinded teacher-rated rubric produce that pattern, the informative question is what the instrument measures, not how large the gain is.
