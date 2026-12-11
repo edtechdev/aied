@@ -1,7 +1,7 @@
 ---
 title: Teacher AI Competency
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-11T09:20:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-11"
     agent: hermes-agent
 audience: [faculty developers, learners, instructors]
 level: [k 12, higher ed]
@@ -96,6 +100,8 @@ A key finding is the **gap between [[self-report-measures|self-reported]] and pe
 The gap is not only between perceived and actual skill but in the *breadth* of what teachers know: a national survey of 2,018 Ukrainian secondary educators found 84% reported using AI in professional practice while only 11% could name a specialized AI service beyond ChatGPT ([[ukraine-ai-literacy-secondary-framework-2026|Marienko, Markova & Semerikov (2026)]]). A second narrowness shows in what teachers volunteer rather than what they can name: 53 in-service teachers tagging their own classroom cases against the OECD AI Literacy Framework described 43 AI-literate practices against only 10 failures ([[ailithub-ai-literacy-case-infrastructure-2026|Wang et al., 2026]]). Their competency selections clustered on practical judgment (evaluating AI outputs, N = 38) and rarely reached societal bias (N = 5), ethical alignment (N = 6) or AI's energy use (N = 9).
 
 A 132-teacher survey in Indonesia found near-universal acceptance alongside thin mechanistic understanding: 96.2% endorsed AI use by teachers, yet only 4.6% named tokenization or decoding and 21.5% believed ChatGPT searched a database or the internet ([[ai-misconceptions-indonesian-k12-teachers-2026|Aji et al. (2026)]]). A favorable attitude is not evidence of a workable mental model of the tool.
+
+The gap is also a difference in which capabilities teachers hold together. A latent profile analysis of 372 Catalan secondary teachers found five configurations, the largest holding 69.1 percent of the sample at low AI knowledge and adoption with moderate data use, and concern about AI barely separating the groups (conditional means 0.517 to 0.600) ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]]). Strong AI knowledge and adoption coexisted with moderate data capability in one profile and the reverse in another, so neither analytics fluency nor AI experimentation can be assumed to carry into the other domain.
 
 - **Use and GenAI training settle attitudes; general confidence does not.** In TALIS 2024, Scandinavian teachers who had used [[generative-ai|GenAI]] scored 0.72 SD higher on benefit agreement and 0.26 SD lower on uncertainty about them, GenAI-specific professional development added 0.20 SD, and users also agreed with misrepresentation concerns more often ([[white-scandinavian-teachers-genai-attitudes-2026|White et al., 2026]]). Among 425 K-12 professionals, epistemic vigilance capacity predicted calibrated AI readiness at β = .675 while autonomous motivation did not (β = .076), and only 143 reported a clear written AI policy ([[song-calibrated-ai-readiness-k12-2026|Song, 2026]]).
 

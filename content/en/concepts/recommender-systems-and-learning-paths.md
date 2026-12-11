@@ -1,7 +1,7 @@
 ---
 title: Recommender Systems and Learning Paths
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-30T08:26:04-05:00"
+updated: "2026-12-11T09:20:00-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -54,6 +54,8 @@ Once dependencies are modeled, a path becomes an optimization problem. [[bayesia
 PersonaPath pushes the sequencing question further by disputing the *unit* of the decision. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] contrast Exercise-Centric recommendation — infer the next item from interaction logs — with Knowledge-Centric planning, in which a planner reads an explicit learner persona, a mastery state and a stated target unit and selects the next textbook, unit and concept from a curriculum hierarchy (347 textbooks, 1,751 units, 4,092 concepts across 77 subjects, with 411 prerequisite edges verified to 99.5% precision at Cohen's κ = 0.93). The distinguishing case is the one logs cannot see: two learners with identical correctness records but different targets need different routes, and only the goal makes that visible. Their closed-loop evaluation of ten LLMs (1B–30B+) separates the dimensions an aggregate metric conflates — DeepSeek-V3.1 reaches 90.9% on prerequisite/[[hallucination-risk|hallucination]] validity but only 44.3% on adaptivity, for a 29.5% final pass rate in Basic Education and 14.6% in [[higher-ed|Higher Education]], and no model exceeds 44.7% on adaptivity anywhere. Two ablations sharpen the diagnosis: removing the mastery field from the persona costs up to 26.1 points of adaptivity while barely moving validity, and one-shot path generation raises validity by as much as 30.8 points while cutting adaptivity by 28.8 — curriculum-conformant sequencing is a far easier target than learner-conditioned sequencing, which is a caution against reporting path quality without a learner-alignment constraint ([[personapath-personalized-learning-paths-2026|Liu et al., 2026]]).
 
 Prerequisite structure also works as a diagnostic lens on the curriculum rather than the learner. [[knowledge-gap-detection-ai-tas|Medhat and colleagues (2026)]] classify student questions to an AI teaching assistant against a GPT-4-extracted prerequisite graph, reaching 80.0% accuracy across 43 labels on 1,340 question events from 164 graduate students, and found topic-level question volume correlated with students' [[self-report-measures|self-reported]] difficulty (Spearman's ρ = 0.491, p = 0.008). The interaction log becomes a map of where the curriculum's ordering is failing learners, at no added assessment burden.
+
+Cold start is the same graph read before any interaction exists. A placement diagnostic for a new learner has to identify the frontier of skills whose prerequisites are verified, and Goh (2026) selects each question by its expected effect on that whole set rather than on one skill's uncertainty ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). Across three simulated course graphs of 25, 72, and 34 skills, that selection cut average questions by 24.1% to 35.3% against independent skill-by-skill questioning, with release precision and frontier recall moving less than 0.1 percentage point. The learners were simulated, so the saving is an operating-point estimate rather than a measured burden.
 
 ## Explaining and Auditing Recommendations
 
