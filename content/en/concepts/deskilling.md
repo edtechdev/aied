@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-11T13:05:00-05:00"
+updated: "2026-12-11T13:25:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -80,6 +80,8 @@ Their fourth study complicates the reassurance. When asked directly, participant
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] rename the problem in [[medical-education|medical education]] as misclassification rather than misuse, and split the failure into de-skilling, never-skilling and mis-skilling. Their SCAN framework asks which interaction mode a given task can bear, which puts the decision at the level of the person and the task rather than the cohort.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] trace the loop inside one accounting firm. The software handled depreciation differentials silently, the accountants lost the ability to compute them, and reliability rather than failure drove the loss: the system was right, so nobody checked, and checking atrophied. Their account of remedies is the one that matters for design, because mindful conduction pays after a delay while reliance pays now, so wherever nothing countervails the fast loop takes the burden.
+
 ## The measurement gap
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names what almost nobody has measured: what happens after the assistant is withdrawn for days or weeks. The paper proposes a washout curve with estimable parameters, four qualitative outcomes (elastic rebound, partial plateau, latent scaffold, over-recovery) and six falsifiable predictions. It reports no data of its own. [[favero-critical-ai-tutors-empower-enslave-2025|Favero's (2025) position paper]] set the vocabulary the later studies test, warning of a generation of cognitively atrophied learners without offering evidence of one.
@@ -99,6 +101,8 @@ One caution belongs here. [[hahn-ai-worked-examples-physics-undergraduate-2026|A
 Orchestrating a human–AI system is a capability in its own right, which the Cognitive Commons framework calls Distributed Mastery. It is not free, and it is not general. Verification literacy predicted metacognitive self-regulation in that same 533-student study (.167) but not critical thinking or problem solving directly.
 
 The honest position is that [[ai-literacy|AI literacy]] lowers risk without removing it. The parts that matter are narrow and teachable: knowing what to delegate, how to check the result, and when to stop asking. [[trust-calibration|Trust calibration]] and [[evaluative-judgment|evaluative judgment]] name the same capability from other directions, and the metacognitive-feedback result shows that a short prompt at the moment of choice can move it.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] makes the teaching target explicit for surgery. The erodible layer is cognitive supervision — noticing that an overlay, prompt or alert is wrong — rather than manual control, so override is written as a graded competency with observable behaviors, scored in both directions: accepting good advice and rejecting bad. The paper is a viewpoint with no trainees or outcome measures, so the curriculum is a proposal, not a tested intervention.
 
 ## Designing against deskilling
 
