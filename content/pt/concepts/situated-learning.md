@@ -1,13 +1,13 @@
 ---
 title: "Aprendizagem situada"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T16:10:00-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -52,10 +52,11 @@ A pesquisa desta base de conhecimento trata a aprendizagem situada não merament
 
 - **Oportunidades e obstáculos.** Uma revisão [[meta-analysis-systematic-review|sistemática]] PRISMA de 60 artigos (três décadas) conclui que a IA pode aumentar a aprendizagem situada — por meio de sistemas adaptativos adequados às necessidades em evolução dos estudantes, tutoria inteligente situada em cenários autênticos, automação de tarefas administrativas e apoio docente orientado por dados —, enquanto os principais obstáculos são a aprendizagem passiva unidirecional da escola tradicional, uma ênfase excessiva em desfechos predefinidos e o conhecimento contextual limitado dos professores. A orientação humana permanece essencial para o fundamento ético.([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **A IA como catalisador que conecta a educação à realidade.** A IA pode atuar como *catalisador* da aprendizagem situada ao conectar a educação com a realidade e com contextos autênticos, habilitando a aprendizagem ancorada em cenários do mundo real.([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **Artefatos mediacionais na investigação autêntica.** Na [[science-education|aprendizagem de ciências]], ferramentas de IA (laboratórios virtuais, simulações, tutoria inteligente) funcionam como "artefatos mediacionais" que estendem a aprendizagem situada ao habilitar comunidades de prática digitais e a travessia de fronteiras entre contextos escolar, do mundo real e interdisciplinares — transformando os estudantes de "quem aprende conhecimento" em "praticantes da ciência".([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **Artefatos mediacionais na investigação autêntica.** Na [[science-education|aprendizagem de ciências]], ferramentas de IA ([[virtual-labs|laboratórios virtuais]], simulações, tutoria inteligente) funcionam como "artefatos mediacionais" que estendem a aprendizagem situada ao habilitar comunidades de prática digitais e a travessia de fronteiras entre contextos escolar, do mundo real e interdisciplinares — transformando os estudantes de "quem aprende conhecimento" em "praticantes da ciência".([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **Dispositivos [[curriculum-design|curriculares]] situados.** O [[ai-literacy|letramento em IA]] pode ser desenvolvido por meio de *Episódios de Aprendizagem Situada* — instrumentos ativos de [[teacher-role|ensino]] (antecipar, produzir, refletir) que constroem competências em IA por meio da [[problem-solving|resolução de problemas]] do mundo real, e não por instrução abstrata.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **Avaliação situada na aprendizagem [[design-based-research|baseada em desenho]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] fundamentaram seu estudo na teoria da aprendizagem situada e na [[pedagogy|pedagogia]] de desenho iterativo, avaliando 80 pôsteres de desenho de estudantes ao longo dos papéis de instrutor, revisor de pares e revisor de projetos. O [[prompt-engineering|prompting]] ciente de papel produziu feedback avaliativo qualitativamente diferente — instrutores encorajadores e orientados ao processo, pares apoiadores e conversacionais, revisores de projetos formais e orientados a resultados —, diferenças que eram epistêmicas, e não meramente estilísticas, colocando em primeiro plano aspectos diferentes da prática de desenho. Isso mostra como a avaliação situada e específica de papel pode ser emulada por um [[llm|LLM]] quando sustentada por uma [[rubrics|rubrica]] semanticamente precisa, e como a avaliação na aprendizagem baseada em desenho emerge da tarefa autêntica e de seus papéis, em vez de ser separada deles.
 - **Ética de IA situada.** O raciocínio ético sobre IA é ele próprio melhor tratado como *situado* — ancorado em contexto cultural-histórico e ecológico, em vez de em princípios abstratos.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+- **O julgamento profissional se comporta como um ato situado, e não como um traço estável.** Sun (2026) pediu que 487 professores de K-12 julgassem quatro vinhetas de ensino com IA generativa quanto à adequação profissional e, em seguida, quanto à intenção de agir, o que produziu 1.948 observações pareadas. Nessa amostra, 453 professores (93,0 por cento) mudaram de julgamento ao menos uma vez, com variância de 0,693 entre professores e 0,628 dentro deles ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). Uma orientação geral de responsabilização não previu o julgamento no nível do caso (b = −0,033), enquanto a integridade profissional o previu (b = 0,289), o que sustenta ensinar julgamento por meio de casos, e não de disposições.
 
 A aprendizagem situada se conecta de perto à [[embodied-learning|aprendizagem incorporada]] (ambas estressam a ancoragem da cognição no contexto e na ação), à [[distributed-cognition|cognição distribuída]] (aprendizagem distribuída por pessoas, ferramentas e contextos), à [[experiential-learning|aprendizagem experiencial]] e à teoria [[constructivist|construtivista]]. Na educação com IA, ela fundamenta a crítica da aprendizagem descontextualizada e desincorporada: o desenho de IA que mantém quem aprende ancorado na prática autêntica preserva a situacionalidade que a aprendizagem durável exige.
 

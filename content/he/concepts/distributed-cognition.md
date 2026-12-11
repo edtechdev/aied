@@ -6,8 +6,8 @@ foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-updated: "2026-11-23T14:00:00-05:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T18:28:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 קוגניציה מבוזרת מספקת הן עדשת תכן והן עדשת הערכה. לתכן, היא שואלת כיצד לחלק עבודה קוגניטיבית בין לומדים לבינה מלאכותית כדי לשמור (ולא להעביר) את הסוכנות, ה[[metacognition|מטאקוגניציה]], והויסות-העצמי של הלומד האנושי. להערכה, היא ממסגרת מחדש את מדדי ההצלחה: במקום לשאול רק "האם הביצועים השתפרו?", DCog שואלת האם הביזור של הקוגניציה תומך בלמידה ממושכת, סוכנות אפיסטמית וצדק חינוכי — נקודת מבט שמתחברת לדאגות [[ai-ed-evaluation|הערכת מערכות בינה מלאכותית בחינוך]] וה[[learning-theories|תיאוריות למידה]] של מאגר הידע.
 
-Fowlin et al. (2026) מבצעים את החלוקה הזו כרצף דו-שלבי: לבנות כשירויות ליבה ללא בינה מלאכותית קודם, ואז להכניס בינה מלאכותית כשותף קוגניטיבי שהצעותיו הסטודנטים מעריכים באופן ביקורתי, כדי למנוע אובדן-כישור הקשור-אוטומציה ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+Fowlin et al. (2026) מבצעים את החלוקה הזו כרצף דו-שלבי: לבנות כשירויות ליבה ללא בינה מלאכותית קודם, ואז להכניס בינה מלאכותית כשותף קוגניטיבי שהצעותיו הסטודנטים מעריכים באופן ביקורתי, כדי למנוע [[deskilling|אובדן-כישור]] הקשור-אוטומציה ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **שליטה מנוכרת לעומת מבוזרת.** מסגרת Cognitive Commons ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) מבחינה בין Internalized Mastery (ידע תחום עמוק במוחות פרטיים) לבין Distributed Mastery (ניהול מערכות אנוש-בינה מלאכותית), וטוענת שהאחרונה תלויה בראשונה באמצעות "Validation Tether": פיקוח יעיל על מערכות מבוזרות/בינה מלאכותית מניח את המומחיות המנוכרת שאותן המערכות עלולות להעביר. זה מחדד את שאלת התכן של DCog — הביזור של הקוגניציה אינו חייב לבוא על חשבון המומחיות שמאמתת אותו.
 

@@ -1,6 +1,7 @@
 ---
 title: Мультимодальный ИИ
 created: "2026-10-13T20:26:00-04:00"
+updated: "2026-12-10T21:16:03-05:00"
 connected_resources: [splatworks]
 type: concept
 foundations: [ai-education, ai-literacy]
@@ -10,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-05T21:30:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -23,7 +24,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
@@ -69,6 +70,8 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 С изображениями рассуждающие модели o4-mini решили 57,7% заданий, а o3 — 52,4%, против 34,0–42,6% у семейства без рассуждения; когда рисунок убирали, модели отказывались, а не угадывали, в 95,4–98,9% прогонов — паттерн воздержания, который тьютор может трактовать как сигнал отсутствующего контекста, а не как ошибку учащегося.
 
 Практическое следствие для дизайна — **контрольная точка визуального заземления** в мультимодальном тьюторстве: намеренный шаг, на котором система описывает то, что видит, прежде чем пытаться найти решение, давая учащемуся или человеческому наблюдателю возможность исправить ошибки восприятия.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **Фотографии — более суровое испытание, чем отрисованные рисунки.** На 100 домашних задачах, которые студенты фотографировали и к которым прилагали чистые цифровые копии, 15 передовых моделей потеряли от 21,0 до 60,0 процентного пункта точности (в среднем 33,9), а 87,8 % проверенных парных провалов были перцептивными — неверно прочитанные глифы, перевёрнутые пространственные отношения или карандашные пометки, принятые за печать ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] добавляют предварительное ограничение: уравнение, график или единица измерения могут присутствовать в отчёте, но никогда не извлекаться из обработанного документа, поэтому несогласие с преподавателем может быть ошибкой извлечения, а не рассуждения, — что делает формат представления частью дизайна оценивания.
 

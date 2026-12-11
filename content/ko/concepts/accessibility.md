@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: 접근성
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -86,4 +86,4 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 - **"보기에 더 나빠진 접근성 기능은 더 나쁜 기능입니다."** 줄무늬 오버레이는 추출을 가장 크게 저하시켰지만(문자 오류 +35.9%, 단어 오류 +38.3%), 타이포그래피와 디자인 전문가 네 명은 수직 줄무늬를 읽을 수 있다고 판단한 반면 대각선 무늬는 실패했습니다. 기계 가독성과 인간 가독성은 별개의 측정이며, 하나를 최적화하면 다른 하나가 나빠질 수 있습니다. 접근성 주장은 어느 독자를 위한 것인지 밝혀야 합니다.
 - **"접근성이란 수용 조치를 뜻합니다."** 신경다양 학생을 위한 디지털 보조 기술에 관한 40편의 연구를 다룬 범위 고찰은 28편이 공식 진단을 참여 조건으로 삼았다는 것을 발견했습니다. 그것은 진단을 관문으로 세우는 모델이며, 필요는 있지만 진단명이 없는 모든 학습자를 배제합니다. 이는 보편적 설계와 정반대입니다.
 - **"중간 크기 효과로 문제가 해결됩니다."** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]]는 29편의 연구를 메타분석하여 중간 크기의 긍정적 효과를 발견했습니다. 그 효과는 실재하지만, 어떤 도구가 어떤 필요에 맞는지는 말해 주지 않습니다. 이질적인 개입들을 평균한 값은 권고가 아닙니다.
-- **"속도와 즉시성은 편의에 불과합니다."** 팔레스타인의 세 대학에 걸친 시각 장애 학부생 21명을 대상으로 한 질적 사례 연구에서, 학습자들은 즉시성을 편의가 아니라 접근성의 기본 요건으로 규정했습니다. 밖에서 보면 사치처럼 보이는 것이 참여의 전제조건입니다.
+- **"속도와 즉시성은 편의에 불과합니다."** 팔레스타인의 세 대학에 걸친 시각 장애 [[undergraduate-education|학부생]] 21명을 대상으로 한 질적 사례 연구에서, 학습자들은 즉시성을 편의가 아니라 접근성의 기본 요건으로 규정했습니다. 밖에서 보면 사치처럼 보이는 것이 참여의 전제조건입니다.

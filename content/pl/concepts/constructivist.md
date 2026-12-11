@@ -7,7 +7,7 @@ pedagogy: [active-learning, collaborative-learning, experiential-learning, learn
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ connected_concepts: [community-of-inquiry, cognitive-psychology, active-learning
 connected_articles: [lee-learner-question-types-ai-education-2026, mishra-control-vs-agency-history-2025, code-to-learn-genai-artifact-construction-2026, ai-writes-code-student-writes-model-2026, ai-vocational-education-training-review, generative-refusal-ai-tools-for-thought, genai-mindtool-generative-learning, ai-agents-constructive-conflict-design-education-2026, hingle-collaborative-ai-literacy-2025, ai-internal-feedback-evaluative-judgments, icap-cognitive-engagement-llm-agents, conversational-ai-tutors-framework, embodied-inquiry-ai-facilitator-physics-2026, beyond-detection-authentic-assessment-ai-2025, teacher-ai-teaming-five-levels, learning-with-machines-toward-a-theory-of-epistemic-co-agency, ojeda-ramirez-community-based-ai-learning, vargas-ai-catalyst-situated-learning-2026, niari-ai-pedagogical-mediator-collaborative-learning, educational-robotics-pathways-2026, cogevolution-student-cognitive-evolution-agent-2026, synthetic-position-self-authorship-2026, stromberg-generative-ai-learning-penalty-secondary-2026]
 contributors: [editor]
 created: "2026-12-01T18:33:38-05:00"
-updated: "2026-12-01T18:33:38-05:00"
+updated: "2026-12-10T22:32:16-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -116,4 +116,4 @@ Konstruktywizm kształtuje także to, jak uczy się samych umiejętności korzys
 
 - **„Nauczanie konstruktywistyczne można rozpoznać po zadawanych pytaniach."** Klasyfikator DeBERTa **klasyfikował faktyczne pytania typu przekazującego wiedzę z precyzją 96,67%, ale pytania facylitatora tylko z 78,79%**, a **każdy model mylił te dwie role wyższego rzędu**. Konstrukt, który liczy się najbardziej, jest tym, z którym automatyczne wykrywanie radzi sobie najgorzej.
 - **„Powierzchowne cechy lekcji ujawniają jej dydaktykę."** Porażka klasyfikatora nie jest szczegółem implementacyjnym. Role facylitatora i konstruktywistyczne są trudnymi przypadkami właśnie dlatego, że definiuje je to, co nauczyciel robi z myśleniem uczącego się, a tej relacji nie da się odtworzyć z samego tekstu pytania.
-- **„Konstruktywizm oznacza, że nauczyciel nie wyjaśnia."** Teoria lokuje uczenie się w konstrukcji dokonywanej przez uczącego się na podstawie doświadczenia, co jest zgodne z nauczaniem bezpośrednim. Traktowanie jej jako zakazu mówienia błędnie odczytuje zarówno teorię, jak i dowody dotyczące rozwiązanych przykładów.
+- **„Konstruktywizm oznacza, że nauczyciel nie wyjaśnia."** Teoria lokuje uczenie się w konstrukcji dokonywanej przez uczącego się na podstawie doświadczenia, co jest zgodne z nauczaniem bezpośrednim. Traktowanie jej jako zakazu mówienia błędnie odczytuje zarówno teorię, jak i dowody dotyczące [[worked-examples|rozwiązanych przykładów]].

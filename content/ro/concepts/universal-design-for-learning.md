@@ -1,9 +1,9 @@
 ---
 title: "Proiectarea universală pentru învățare"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/universal-design-for-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [learning-design]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -44,6 +44,7 @@ UDL se sprijină pe intuiția că variabilitatea cursanților este norma, nu exc
 - **Mijloace multiple de implicare** — „de ce”-ul învățării: modalități variate de a motiva și de a susține interesul, de a conecta la relevanță și de a sprijini [[self-regulated-learning|autoreglarea]].
 - **Mijloace multiple de reprezentare** — „ce”-ul învățării: prezentarea informației în formate variate (text, audio, vizual, interactiv), astfel încât toți cursanții să o poată percepe și înțelege.
 - **Mijloace multiple de acțiune și exprimare** — „cum”-ul învățării: oferirea de modalități variate prin care cursanții să demonstreze ce știu (scris, vorbit, construind, performând).
+- **Cele trei mijloace nu se realizează în același ritm, iar cel mai puțin realizat este și cel mai greu de judecat.** Șase evaluatori au notat un program postsecundar de doi ani pentru studenți cu dizabilități intelectuale față de 26 de indicatori adaptați din Ghidurile UDL. Reprezentarea a însumat în medie 4,50 din 5 indicatori pe deplin îndepliniți (90,0 la sută), față de 6,50 din 11 la acțiune și exprimare (59,1 la sută), unde 19,7 la sută dintre evaluări au fost semnalate, iar acordul corectat pentru șansă a scăzut la .38 de la .78 ([[marino-udl-alignment-intellectual-disability-2026|Marino et al., 2026]]). Indicatorii cu cel mai mic punctaj erau stabilirea obiectivelor de către student, automonitorizarea progresului și retragerea treptată a sprijinului. Acele evaluări măsoară alinierea, nu efectul, iar toți cei șase evaluatori erau persoane din interiorul programului, dintre care trei coautoare.
 
 ### UDL în era IA
 

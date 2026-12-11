@@ -1,7 +1,7 @@
 ---
 title: 지속가능성
 created: "2026-08-28T14:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ AI를 [[environmental-education|지속가능성 교육]]과 성과를 *위한* �
 - **지속가능성 의식을 기르는 AI 통합 교육과정.** [[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]은 AI-SEE 프레임워크(intelligence-driven, green-empowered, responsibility-leading, practice-integrated)를 제안하는데, 이는 AI를 [[curriculum-design|교육과정]] 전반에 걸쳐 인지적 [[scaffolding|비계]]이자 시스템 수준의 지속가능성 분석을 위한 자원으로 통합합니다. 144명의 공학 사례에서, 이것은 지속가능성 의식을 높이고 개인적·학업적·직업적·사회적 수준에 걸친 행동적 [[student-engagement|참여]]를 산출했으며, 교실을 넘어선 사회적 확산이 나타났습니다.
 - **녹색 및 지속가능 교육에서의 AI.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]]은 Sustainable Development Pedagogy의 제약 아래 AI가 지원하는 [[learning-design|교수 설계]]가 교사의 워크플로와 [[pedagogy|교수법적]] 설계를 개선했음을 발견했습니다. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]]은 교사들의 과학/녹색 에너지에서의 AI 실천적 사용과 ESD에 정렬된 자료 개발에의 참여가 — 추상적인 AI 지식이나 태도보다 — 그들이 AI를 [[k-12|녹색 에너지 교육]]에 통합할 역량을 예측했음을 발견했습니다.
 - **가치 기반 프로젝트로서의 지속가능성.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]]은 AI의 지속가능한 교육에 대한 기여가 조건적이고 거버넌스에 의해 매개된다고 주장합니다. 즉, 도입이 기술화와 상품화가 아닌 명시적인 교육적 가치와 인간 중심의 목적에 종속될 때에만 지속가능성을 뒷받침한다는 것입니다. 이것은 지속가능성을 [[ethics|윤리]]와 [[critical-pedagogy|비판적 교수법]]에 연결합니다.
+
+정서적 경로에 대한 증거는 그 틀짓기보다 얇습니다. 소규모 시연에서 오염된 풍경을 생성형으로 채운 이미지는 실제 사진의 약 두 배에 해당하는 전기피부 각성을 만들어 냈지만, 공감과 관리 책임은 측정되지 않았습니다([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## AI 그 자체를 지속가능하게 만들기
 

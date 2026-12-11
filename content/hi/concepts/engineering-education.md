@@ -1,7 +1,7 @@
 ---
 title: इंजीनियरिंग शिक्षा
 created: "2026-08-17T10:45:00-04:00"
-updated: "2026-11-29T15:44:37-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,7 +12,7 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -36,7 +36,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 
 - इंजीनियरिंग एक ऐसा व्यवसाय है जिसमें स्नातकों के निर्णय सार्वजनिक सुरक्षा और अवसंरचना को प्रभावित करते हैं। यदि छात्र डिज़ाइन और [[problem-solving|समस्या समाधान]] कार्य के लिए AI पर निर्भर हों, तो क्या ऐसा है जो किसी विशुद्ध रूप से शैक्षणिक विषय में महत्व नहीं रखता?
 - एक ही विभाग के इंजीनियरिंग प्रशिक्षकों के पास अक्सर AI के मौलिक रूप से भिन्न मानसिक मॉडल होते हैं — कुछ इसे सामाजिक 'एजेंट' मानते हैं, अन्य इसे तकनीकी 'उपकरण'। ये भिन्न फ्रेमिंग छात्रों की सीख में कैसे बदलाव ला सकती हैं कि वे AI से क्या करना सीखते हैं, और यह इस बात पर निर्भर करता है कि उन्हें कौन-सा प्रशिक्षक मिलता है?
-- प्रयोगशाला-आधारित और [[embodied-learning|देहात्मक सीखना]] ने लंबे समय तक इंजीनियरिंग शिक्षा को परिभाषित किया है। यदि AI डिज़ाइन कार्यों का अनुकरण या स्वचालन भी कर सकता है, तो क्या व्यावहारिक अनुभव का महत्व बना रहता है — या जब अभ्यास अनुकरण बन जाता है तो कुछ सचमुच खोया जाता है?
+- [[virtual-labs|प्रयोगशाला]]-आधारित और [[embodied-learning|देहात्मक सीखना]] ने लंबे समय तक इंजीनियरिंग शिक्षा को परिभाषित किया है। यदि AI डिज़ाइन कार्यों का अनुकरण या स्वचालन भी कर सकता है, तो क्या व्यावहारिक अनुभव का महत्व बना रहता है — या जब अभ्यास अनुकरण बन जाता है तो कुछ सचमुच खोया जाता है?
 - एक शोधधारा इंजीनियरिंग समझ का मूल्यांकन छात्रों के इशारों को उनकी वाणी के साथ ट्रैक करके करती है, और पाती है कि इशारा–वाणी का घना युग्मन संगत वैचारिक समझ का संकेत देता है। छात्र के हाथ उसके बारे में क्या उजागर कर सकते हैं जो केवल उनके शब्द छिपा सकते हैं?
 - शोध पाता है कि इंजीनियरिंग में AI पर नैतिक मार्गदर्शन मुख्य रूप से छात्र-केंद्रित और अनुपालन-उन्मुख है, जिसमें प्रशिक्षकों और संस्थाओं के लिए पारस्परिक जवाबदेही कमज़ोर है। इंजीनियरिंग में AI के सुरक्षित उपयोग की जिम्मेदारी वास्तव में किसकी होनी चाहिए?
 
@@ -55,7 +55,8 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 - **[[prompt-engineering|संकेत नीति]] प्रदर्शन की भविष्यवाणी करती है, उपयोग की मात्रा नहीं:** 128 चौथे वर्ष के इंजीनियरिंग छात्रों में, AI क्वेरी दक्षता और AI-चालित समस्या-समाधान शैक्षणिक सफलता के सबसे मजबूत भविष्यवक्ता थे और संचयी GPA को नियंत्रित करने के बाद भी महत्वपूर्ण रहे ([[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]).
 
 - **छात्रों के अपने रूपक उपकरणों से बड़े हैं जो वे प्रदान करते हैं:** [[ai-engineering-education-balancing-act|Kudina (2026)]] ने पाया कि 100 इंजीनियरिंग छात्रों ने LLM का सबसे अधिक मूल्य लेखन सहायता, वैचारिक स्पष्टीकरण और कोडिंग के लिए रखा, फिर भी उन्हें "ओरेकल" और "ट्यूटर" के रूप में ढाला — अधिकार और [[personalized-learning|व्यक्तिगतकरण]] जो एक संभाव्यात्मक पाठ जनरेटर नहीं दे सकता, एक "क्रूएल ऑप्टिमिज़्म" जो उन सत्यापन कौशलों पर निर्भर है जो छात्र अभी भी बना रहे हैं।
-- **AI को अनुशासन में एम्बेड करें, उसके पास नहीं:** एक परियोजना-आधारित थर्मल-इंजीनियरिंग [[curriculum-design|पाठ्यक्रम]] ने मशीन लर्निंग को विद्युत प्रवेशिका, अनुप्रयोग और उन्नत स्तरों पर मौजूदा थर्मल विषयों में शामिल किया, बजाय कंप्यूटर-विज्ञान पाठ्यक्रमों जोड़ने के, और केवल न्यूनतम प्रवेश आवश्यकताओं को पूरा करने वाले स्नातकों ने स्नातकोत्तर सहपाठियों से कमज़ोर परियोजनाएँ उत्पन्न कीं ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]])।
+- **AI को अनुशासन में एम्बेड करें, उसके पास नहीं:** एक परियोजना-आधारित थर्मल-इंजीनियरिंग [[curriculum-design|पाठ्यक्रम]] ने मशीन लर्निंग को विद्युत प्रवेशिका, अनुप्रयोग और उन्नत स्तरों पर मौजूदा थर्मल विषयों में शामिल किया, बजाय कंप्यूटर-विज्ञान पाठ्यक्रमों जोड़ने के, और केवल न्यूनतम प्रवेश आवश्यकताओं को पूरा करने वाले [[undergraduate-education|स्नातकों]] ने स्नातकोत्तर सहपाठियों से कमज़ोर परियोजनाएँ उत्पन्न कीं ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]])।
+- **प्रॉम्प्ट-सीमित ट्यूटरिंग छात्रों को सुधारों से तंत्र तक ले जा सकती है।** एक एकल-भुजा डिज़ाइन-आधारित अध्ययन में, नवीकरणीय-ऊर्जा परिदृश्यों में सुकराती-प्रॉम्प्ट वाले सहायक के साथ काम करने वाले 18 अंतिम-वर्ष के इंजीनियरिंग छात्र मूल-कारण व्याख्याओं की ओर खिसके, जिसमें कोई तुलना शर्त या धारण परीक्षण नहीं था ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|चिगुएर एट अल., 2026]])।
 - **[[intelligent-tutoring|AI ट्यूटरिंग]] और [[quantitative-research|मात्रात्मक]] इंजीनियरिंग पाठ्यक्रमों के लिए प्रतिपुष्टि:** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]] Arthur पेश करते हैं, एक AI शिक्षण सहायक जो स्नातक इंजीनियरिंग अर्थशास्त्र पाठ्यक्रम में कैलकुलेटेड फॉर्मूला प्रश्नों पर वास्तविक-समय, व्यक्तिगत प्रतिपुष्टि देता है — एक ऐसा क्षेत्र जहाँ पेन-और-पेपर, असंरचित समाधानों ने पिछले AI सहायता को रोका है। इसका पूर्ण जीवन-चक्र पाइपलाइन (पहले से ग्रेड किए गए हस्तलिखित प्रस्तुतियों का संकलन, यादृच्छिक-मास्किंग [[machine-learning|डेटा संवर्धन]], प्रति-प्रश्न XGBoost निदान रीढ़, और संवाद-आधारित प्रश्न-बैंक वेब इंटरफ़ेस) [[ai-feedback-quality|AI प्रतिपुष्टि]] के लिए एक स्केलेबल मार्ग प्रदान करता है जो संरचित डिजिटल डेटा के अभाव वाले इंजीनियरिंग पाठ्यक्रमों के लिए है, और ढाँचा अन्य इंजीनियरिंग अनुशासनों में CFQ के लिए सामान्यीकृत होने के लिए डिज़ाइन किया गया है।
 - **स्थिरता के लिए AI, एकीकृत न कि मॉड्यूलर।** चार-स्तंभ AI-SEE ढाँचा (बुद्धि-चालित, हरित-सशक्त, जिम्मेदारी-अगुवा, अभ्यास-एकीकृत) इंजीनियरिंग पाठ्यक्रम में AI को वितरित करता है; एक 144-छात्र परिवहन-इंजीनियरिंग केस में, छात्रों ने व्यक्तिगत, शैक्षणिक, व्यावसायिक और सामाजिक स्तरों पर जुड़ाव की सूचना दी, जिसमें स्थिरता तर्क को परिवारों और सहकर्मी नेटवर्क में ले जाया गया ([[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]])।
 - **उपकरण-समृद्ध स्टूडियो प्रभावकारिता को घटा सकता है बिना उत्पाद में सुधार किए।** एक 27-छात्र वास्तुशिल्प [[arts-and-media-education|डिज़ाइन स्टूडियो]] में, जनरेटिव-AI और [[virtual-and-augmented-reality|XR]] पाइपलाइन का उपयोग करने वाली टीमों ने नियंत्रणों की तुलना में डिज़ाइन [[self-efficacy|स्व-प्रभावशीलता]] (β = −1.675) और परिणाम अपेक्षा (β = −2.088) में बड़ी पूर्व–पश्चात गिरावट दिखाई, जबकि प्रति छात्र एक हेडसेट ने कोई समन्वित सहयोग नहीं उत्पन्न किया ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]])।

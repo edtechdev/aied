@@ -1,13 +1,13 @@
 ---
 title: 認知心理学
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -15,8 +15,8 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -59,6 +59,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 負荷が追跡したのは、努力がどれだけ費やされたかではなく、努力がどう組織されたかでした。GenAIで授業計画を設計する67名の養成段階の教師のうち、質の高い群は報告された努力では差がありませんでしたが(2.85対3.26)、報告された精神的要求(3.09対4.03)とフラストレーション(2.12対3.82)は低かったのです([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fangら (2026)]])。
 
 Mayerのマルチメディア学習の認知的理論（CTML）は、同じ作業記憶の想定を教材そのものに適用し、その処方は例外的に具体的です。学習者は、言葉だけよりも言葉と絵を一緒に用いた方がよく学びます。それは、余分な素材が除外されているとき、授業が一つの連続したまとまりとして提示されるのではなく分割され学習者のペースで進められるとき、対応する言葉と絵が近くかつ同時に現れるとき、そしてナレーションが会話的で親しみやすい人間の声であるときです。形式的なものや機械生成のものではなく。
+
+### 注意：常に測定され、ほとんど定義されない
+
+認知主義は注意をその中核過程の一つに据えながら、その語を緩いままにし、AI 教育の文献はその緩さを引き継いでいます。ここでの研究では、それは三つの異なるものを指します。視線がどこを向くか、心が課題にとどまるか、そして課題がどれだけの制御の努力を動員するかです。それぞれに独自の測定があり、それらを混同することが、精度の数値が論文の間でうまく移らない理由です。
+
+マインドワンダリングの検出は、その緩さのコストを示します。Bodonhelyi らは 60 の研究をレビューし、その後 14 のデータセットを一つの個人非依存のプロトコルの下で再実行しました。平均 AUC は報告されていた 87.6% から、未見の学習者でモデルを検証した時点で 59.1% に下がりました（[[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi 他（2027）]]）。どの様態も偶然水準は上回りましたが、大きく上回ったものはなく、これが教室で[[sensor-and-gaze-analytics|注意を感知する]]ことの正直な現状です。
+
+注意は、AI 利用が劣化させると非難される成果でもあり、証拠はメカニズムによって分かれます。530 人の大学生の間では、デジタル的な気散らしの低さと共起した方略は、意志力ではなく自己調整の方略——目標設定、環境の構造化、時間管理——でした（[[decreasing-digital-distraction-college-online-learning-2026|Shi 他（2026）]]）。6〜7 歳の子ども 13 人と成人 16 人がスキャナーの中で ChatGPT と同じ 5 分間の会話をしました。成人は前頭頭頂（F(1,27) = 8.77, P = 0.006）と顕著性（F(1,27) = 5.65, P = 0.025）のネットワーク内結合がより強く、子どもはそうではありませんでした（[[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus 他（2026）]]）。これは一つの課題における小さな発達上の差であって、注意力の持続時間についての判定ではありません。
+
+実践にとっては、この区別が重要です。「注意」を報告するツールは、通常は視線やオフタスクの分類器を報告しており、どちらも学習者が関与している、あるいは学んでいるという主張を許しません。成果の側については[[student-engagement|学生の関与]]を参照してください。
 
 ### 認知主義と行動主義と構成主義
 

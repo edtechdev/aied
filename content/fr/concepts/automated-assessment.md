@@ -1,7 +1,7 @@
 ---
 title: "Évaluation automatisée"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:55:06-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -110,6 +110,7 @@ Un objectif de conception central au sein de l'évaluation automatisée est la *
 - **Elle améliore la validité de la mesure :** une notation consciente de la confiance renforce l'[[educational-measurement|mesure en éducation]] et la [[assessment-validity|validité de l'évaluation]], en rendant l'incertitude explicite.
 - **Équité et défendabilité :** signaler les cas de faible confiance pour examen réduit le risque de scores erronés avec assurance, en particulier pour des réponses atypiques ou sous-représentées.
 
+- **Les erreurs d'extraction et de notation doivent être comptabilisées séparément.** Trois modèles multimodaux ont noté directement 48 scripts de programmation manuscrits et s'accordaient bien avec l'enseignant. Un pipeline en deux étapes qui extrayait d'abord l'écriture manuscrite sous forme de texte ne s'accordait que modérément : 13 % des réponses étaient vides ou attribuées à la mauvaise sous-question après extraction, et l'exclusion de ces échecs faisait passer son accord absolu de 0,56 à 0,92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury et coll., 2026]]). La leçon pratique est qu'un chiffre unique d'exactitude de notation cache quelle étape a échoué, et qu'un désaccord entre pipelines indépendants peut orienter les scripts concernés vers un humain.
 - **La génération de grilles et les pipelines de notation supervisés par l'enseignant :** [[harmogen-ai-assessment-rubric-generation|Mendonça et al. (2026)]] montrent que des grilles d'évaluation générées par LLM (HARMOGEN-R) peuvent égaler les grilles créées par des humains pour le contenu technique, dans une marge d'équivalence de ±5 points, la génération structurée offrant une plus grande consistance entre modèles. [[ai-assisted-instructor-supervised-grading-feedback|Cruz et al. (2026)]] évaluent un pipeline de notation GPT-4o de bout en bout, dans lequel les notes de l'IA tombaient à moins de 0.5 point de celles de l'enseignant sur 83% des 362 soumissions (MAE 0.31) — ce qui est mieux présenté comme un supplément extensible au jugement de l'enseignant que comme un remplacement de celui-ci.
 
 ## Évaluer l'enseignement plutôt que le travail

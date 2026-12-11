@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: 직장 학습
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,7 +11,7 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [lifelong-learning, adult-learning, vocational-education, educational-development, ai-literacy, simulation, higher-ed, generative-ai, llm, adaptive-learning, personalized-learning, virtual-and-augmented-reality]
-connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, bodek-prompted-to-explore-microlearning-2026, prunuske-cognitive-windows-research-meetings-2026, ai-engineering-computing-workforce-grey-literature-2026, workforce-readiness-smart-manufacturing-wrl-2026, crewscaler-ai-upskilling-framework, ai-coaching-rl-skill-development, adaptive-virtual-patient-psychotherapy-training, astra-atco-training-simulator, ai-adoption-training-public-sector, ithaka-sr-ai-skills-college-graduates-2026, cognitive-commons-ai-expertise-regeneration, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, faculty-development-centers-genai-training-optimization-2026, adaptive-ai-model-teacher-educators-2025, assessing-teachers-ai-literacy-measurement-tools-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, cigerci-primary-teachers-perceptions-ai-mathematics-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, jongkind-genai-patient-medical-communication-2026, cowhitt-deliberative-instructional-agents-2026, morales-cevallos-ai-forensic-science-education-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026]
+connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ismail-affective-domain-ai-healthcare-review-2026, bodek-prompted-to-explore-microlearning-2026, prunuske-cognitive-windows-research-meetings-2026, ai-engineering-computing-workforce-grey-literature-2026, workforce-readiness-smart-manufacturing-wrl-2026, crewscaler-ai-upskilling-framework, ai-coaching-rl-skill-development, adaptive-virtual-patient-psychotherapy-training, astra-atco-training-simulator, ai-adoption-training-public-sector, ithaka-sr-ai-skills-college-graduates-2026, cognitive-commons-ai-expertise-regeneration, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, faculty-development-centers-genai-training-optimization-2026, adaptive-ai-model-teacher-educators-2025, assessing-teachers-ai-literacy-measurement-tools-2026, mesenhoeller-teachers-ai-differentiation-acceptance-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, cigerci-primary-teachers-perceptions-ai-mathematics-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, jongkind-genai-patient-medical-communication-2026, cowhitt-deliberative-instructional-agents-2026, morales-cevallos-ai-forensic-science-education-2026, xiong-teachers-ai-attitudes-chinese-higher-ed-2026, li-resistance-feedback-counselor-training-2026, sobko-ai-tools-physical-education-training-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -49,6 +49,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 - **자발적이고 텍스트만 있는 리허설은 아무것도 움직이지 못했습니다.** 첫 표준화 환자 수업 전에 GPT-4o 환자를 제공받은 1학년 의대생 201명 가운데 49명이 그것을 사용했고, 긴장, 준비도, [[self-efficacy|자기효능감]], 자기 지각 역량은 대조군 84명과 다르지 않았습니다. 이유를 밝힌 비사용자 19명 가운데 6명은 기술 또는 로그인 문제를 들었습니다([[jongkind-genai-patient-medical-communication-2026|Jongkind et al. (2026)]]).
 - **공감 리허설은 고르지 않게 전이됩니다.** 역할 프롬프트를 준 단 한 번의 GPT-4o 대화가 의대생 162명의 자기 평가 커뮤니케이션 역량을 d = 0.58만큼 높였으나 대조군은 없었고([[muller-role-prompted-gpt-empathetic-communication-2026|Müller 외(2026)]]), 17개 연구에 대한 검토는 자신감 향상이 공감 자체의 증거보다 훨씬 흔하다는 것을 발견했습니다([[ismail-affective-domain-ai-healthcare-review-2026|Ismail과 Zafira (2026)]]). [[empathy|공감]]는 그 증거와 그 이면의 측정 문제를 모읍니다.
 - **제약이 있는 일회성 워크숍은 그 제약이 무엇인지를 보여줍니다.** 이란 교수자와 대학원생은 이틀 워크숍에서 문법 드릴, IELTS 프롬프트, 역할극 AI 대화를 만들었고, 제재로 제한된 플랫폼, 도시–농촌 간 연결 격차, 시험 중심 평가를 구속적 제약으로 꼽았습니다([[isaee-ai-efl-teacher-development-workshop-2026|Isaee 외(2026)]]).
+- **구조화된 피드백은 상담자를 훈련시키지만, 점수만으로는 그렇지 않습니다.** 현직 상담사 110명을 대상으로 한 무작위 시험에서, 수퍼비전 형식 피드백의 다섯 모듈은 수퍼바이저가 평정한 응답 품질을 5점 척도에서 0.40~0.51점 높였지만, 논평 없이 같은 점수만 제공한 경우에는 측정 가능한 변화가 없었습니다([[li-resistance-feedback-counselor-training-2026|Li, Xie, and Lan (2026)]]).
 - **평생 학습 통합:** [[lifelong-learning|평생학습]]과 [[adult-learning|성인 학습]] [[research-methods-aied|연구]]는 전문 훈련을 지속 교육에 연결합니다.
 
 - **답하는 대신 숙고하도록 만들어진 에이전트.** [[cowhitt-deliberative-instructional-agents-2026|Cowhitt and Gibson (2026)]]은 교사 전문 학습을 위한 교수 에이전트를 설계하는데, 이 에이전트는 답을 보류하고 교사에게 결정을 정당화하도록 압박하며, 8개 군집에 걸친 33개의 숙고 코드에서 도출되었습니다.
@@ -57,6 +58,7 @@ connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, ism
 - **교수자와 고용주의 우선순위가 갈린다.** 미국 교수자 500명과 고용주 패널을 대상으로 한 설문에서, 26개 AI 기술 중 단 하나(증강된 업무에 대한 현실적 기대 설정)에 대해서만 중요도에 합의했고, 26개 중 단 세 개만이 과반 이상의 교수자에 의해 가르쳐졌습니다([[ithaka-sr-ai-skills-college-graduates-2026|Fried (2026)]]).
 화학 교사 105명을 대상으로 한 6주 AI 지원 프로그램은 도구 유창성이 아니라 전문성의 연구 측면을 겨냥했습니다. 연구 역량은 사회정서적 점검(r = .664, p < .01) 및 AI 사용 준비도(r = .622, p < .01)와 상관했습니다. 측정된 모든 차원이 사전 검사에서 사후 검사로 향상되었고, Cohen's dz는 0.47에서 0.63 사이였습니다. 교사들의 진술은 AI를 정보 검색 도구로 보는 것에서 자신의 판단에 종속된 비계 도구로 보는 쪽으로 옮아갔습니다. 설계는 단일 집단을 두 번 측정한 것이므로, 그 향상이 시간이나 새로움, 반복 검사가 아니라 프로그램 때문이라고 단정할 수 없습니다([[ussenbay-chemistry-teachers-ai-professional-development-2026|Ussenbay 외(2026)]]).
 
+- **한 학기의 AI 과제는 즐거움을 옮겼지 지각된 역량을 옮기지 않았습니다.** [[sobko-ai-tools-physical-education-training-2026|Sobko와 Kravchuk (2026)]]은 코칭 학위의 다섯 강좌에 생성형 AI 과제를 넣고 31명의 학생을 학기 전후로 조사하여 주변 동질성 검정을 적용했습니다. 핵심 이론 및 실천 수업을 즐긴다는 긍정 응답은 21.9퍼센트에서 74.2퍼센트로 올랐고(p < 0.001), AI 지원 수업이 전통 수업보다 더 흥미롭다고 판단한 비율은 31.3퍼센트에서 71.0퍼센트로 올랐습니다(p = 0.05). 열 개 항목 가운데 여섯 개는 움직이지 않았으며, AI 생성 내용에 비판적 평가와 검증이 필요한지도 그중 하나였습니다. 단일 집단이고 비교 조건이 없으므로, 그 향상은 재설계된 강좌나 그 새로움과 분리되지 않습니다.
 - **[[discipline-specific-aied|도메인 특정]] 전문성 개발 증거는 얇다.** [[li-language-educators-genai-review-2026|언어 교육자에 대한 체계적 검토]](Li et al. 2026)는 23개 연구 중 단 세 개만이 구조화된 [[educational-development|전문성 개발]]을 보고했지만, 그렇게 한 연구들은 지식, 자신감, 정체성의 향상으로 수렴했습니다. 구조화된 도메인 특정 훈련(기술적 숙련을 실천적 지혜와 짝짓는 것)이 희소하면서도 효과적이라는 증거이며, 전문성 개발은 인식 제고와 윤리에서 도구의 실습 숙달, AI 강화 수업의 공동 설계로 나아가야 한다는 것입니다.
 - **모형 구축으로서의 교사 교육자 전문성 개발:** [[adaptive-ai-model-teacher-educators-2025|Eyal (2025)]]는 22명의 고등교육 교사 교육자가 적응형 AI 리터러시 모형을 공동 설계한 1년 180시간 강좌를 운영하여, 고정된 역량 사다리를 맥락 적합성, 전문적 필요, 역동적 발달이라는 세 상호 연관 축과 20문항 반성적 [[self-assessment|자기 평가]] 질문지로 대체했습니다. 이 설계의 전제는 AI 리터러시가 상황적이라는 것입니다. 자원이 제한된 환경의 예비 교사, 교과 교사, 교장은 각기 다른 역량을 필요로 하므로, 전문성 개발은 표준화된 [[rubrics|루브릭]]이 아니라 역할 특정 판단을 겨냥해야 합니다.
 

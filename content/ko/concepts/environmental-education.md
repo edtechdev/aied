@@ -1,7 +1,7 @@
 ---
 title: 환경 교육
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:54:43-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -57,11 +57,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 
 두 개의 더 작은 연구가 설계 측면을 다룹니다. 지속가능발전 교수법(Sustainable Development Pedagogy) 제약 아래의 AI 지원 [[learning-design|수업 설계]]는 예비교사들의 수업 계획을 개선했으며 그 효과는 믿기 어려울 만큼 컸습니다(d = 2.80, 28팀, 대조군 없음). 별도로, 재직 교사 122명에 대한 구조방정식 연구는 과학과 녹색 에너지 과제에 대한 *실천적* AI 사용과 ESD에 부합하는 자료 개발에의 참여가 AI 통합 역량을 예측한 반면, 추상적 AI 지식과 태도는 그렇지 않다는 것을 발견했습니다 — 다만 이분법적 [[self-report-measures|설문지]]와 약한 지식 구성이 그것이 얼마나 멀리 전이되는지를 제한합니다.([[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]])([[riandi-teacher-ai-green-energy-education-2026|Riandi et al., 2026]])
 
+야외·현장 기반 환경은 그 자체로 하나의 줄기이며, 가장 빈약한 줄기입니다. 한 예비 고찰은 기록 60건을 확인하고 전문 24편을 평가하여 야외 교육에서의 AI에 관한 연구 12편을 포함했습니다. 응용은 지원 분류, 데이터 품질, 문서화, 가설 생성에 몰려 있었고 거의 모두 중등 또는 연구 환경이었으며, 저자들은 학습 성과 개선에 관한 견실한 증거를 찾지 못했습니다. 그들의 여섯 단계 주기는 [[inquiry-based-learning|탐구]]를 첫 단계에 둡니다. AI는 학생들이 AI 없이 가설을 확정한 뒤인 네 번째 단계에서만 등장하며, 모든 산출물은 관찰, 현장 안내서, 교육자에 비추어 점검됩니다([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## 교육에서 AI의 환경 발자국
 
 이 절반은 증거가 가장 빈약한 곳입니다. AIED 2025 학술대회 논문 전부 396편에 대한 한 검토는 "공개 없는 LLM 도입"을 발견했습니다. 대부분의 프로젝트가 [[llm|LLM]]을 사용하고, 85편이 어떤 연산 비용이든 보고했으며, 57편만이 환경 영향을 언급했습니다. 서로 양립하지 않는 지표들을 사용하여, 이 분야는 자신의 증거를 집계할 수 없습니다. 저자들은 환경 비용을 보고하지 않는 것이 그 자체로 [[ethics|윤리적]] 우려라고 주장하며, [[open-source|오픈 소스]] 방법(상용 모형을 위한 두 개 매개변수의 FLOPs 추정에 CodeCarbon을 더한 것)을 제안합니다.([[aied-carbon-footprint-reporting|Eimler et al., 2026]])
 
-학습자 측면에서, 실시간 LLM 사용 중 지연(latency)과 탄소의 절충을 드러내는 에코 피드백 인터페이스가 컴퓨팅 윤리 강의의 컴퓨터 과학 학부생 89명을 대상으로 연구되었습니다. 학생들은 지연이 낮은 상호작용의 약 45%에서 저탄소 모드를 선택했으나 지연이 높을 때는 5% 미만에서 선택했으며, 지속가능성 인식은 그 선택을 유의미하게 높였습니다. 표본은 작고 이례적으로 기술에 정통하지만, 이것은 발자국 정보가 학습자들을 움직인다는 유일한 직접 증거입니다. 그리고 그것이 구속 조건은 가치가 아니라 인내심임을 시사합니다.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
+학습자 측면에서, 실시간 LLM 사용 중 지연(latency)과 탄소의 절충을 드러내는 에코 피드백 인터페이스가 컴퓨팅 윤리 강의의 컴퓨터 과학 [[undergraduate-education|학부생]] 89명을 대상으로 연구되었습니다. 학생들은 지연이 낮은 상호작용의 약 45%에서 저탄소 모드를 선택했으나 지연이 높을 때는 5% 미만에서 선택했으며, 지속가능성 인식은 그 선택을 유의미하게 높였습니다. 표본은 작고 이례적으로 기술에 정통하지만, 이것은 발자국 정보가 학습자들을 움직인다는 유일한 직접 증거입니다. 그리고 그것이 구속 조건은 가치가 아니라 인내심임을 시사합니다.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
 
 완화(mitigation) 증거는 단일 소비자용 GPU(VRAM 12 GB)에 공개 라이선스 콘텐츠를 갖춘 사내([[cs-education|CS]]) 지식 기반 조수에서 나옵니다. 최상의 경우 질의당 1.8 mWh — 10개 질의씩을 내는 학생 30명의 한 수업에 약 0.54 Wh — 이며, [[llm-training-and-fine-tuning|양자화 인식 미세 조정]](quantization-aware fine-tuning)이 정확도 손실과 [[hallucination-risk|환각]] 상승을 모두 압축 단독이 야기한 수준 안에 억제했습니다. 이것은 공학 벤치마크이지 학습 연구가 아니지만, 발자국 문제가 사용 절제의 도구뿐 아니라 설계 도구(접지(grounding), 양자화, 배치 위치)를 지닌다는 것을 보여 줍니다.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]])
 

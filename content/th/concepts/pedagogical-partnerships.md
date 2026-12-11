@@ -8,7 +8,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-lea
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
 contributors: [editor]
 created: "2026-12-01T23:36:23-05:00"
-updated: "2026-12-01T23:36:23-05:00"
+updated: "2026-12-10T23:34:20-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -86,7 +86,7 @@ updated: "2026-12-01T23:36:23-05:00"
 
 ## ประเด็นการวิจัยหลัก
 
-- หุ้นส่วนปรับปรุง[[learning-gains|ผลการเรียนรู้]] [[student-engagement|การมีส่วนร่วมของผู้เรียน]] [[motivation|แรงจูงใจ]] และความรู้สึกเป็นส่วนหนึ่งหรือไม่ และอย่างไร
+- หุ้นส่วนปรับปรุง[[learning-gains|ผลการเรียนรู้]] [[student-engagement|การมีส่วนร่วมของผู้เรียน]] [[motivation|แรงจูงใจ]] และ[[belonging|ความรู้สึกเป็นส่วนหนึ่ง]]หรือไม่ และอย่างไร
 - เงื่อนไขเชิงความสัมพันธ์ — ความไว้วางใจ ความปลอดภัยทางจิตใจ บทสนทนา ความรับผิดชอบร่วม — ที่จำเป็นต่อการก่อให้เกิดและคงไว้ซึ่งหุ้นส่วน
 - เอไอทั้งเปิดทางและทำให้หุ้นส่วนซับซ้อนขึ้นอย่างไร: ทั้งเมื่อผู้เรียนร่วมออกแบบเครื่องมือและนโยบายเอไอ และเมื่อเรื่องเล่าเชิงข้อบกพร่องเกี่ยวกับเอไอคุกคามความไว้วางใจที่หุ้นส่วนต้องพึ่งพา
 - ความเสมอภาคในหุ้นส่วน: ผู้เรียนกลุ่มใดได้เข้าร่วม เสียงของใครถูกวางเป็นศูนย์กลาง และรูปแบบทั้งชั้นเรียนเทียบกับรูปแบบคัดเลือกกระจายประโยชน์อย่างไร

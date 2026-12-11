@@ -1,7 +1,7 @@
 ---
 title: קיימות
 created: "2026-10-12T19:35:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partn
 - **תכניות לימודים המשולבות AI ובונות מודעות לקיימות.** [[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]] מציעים את מסגרת AI-SEE (מונהג-אינטליגנציה, מועצם-ירוק, מוביל-אחריות, משולב-פרקטיקה), המשלבת AI ברחבי ה[[curriculum-design|תכנית]] כ[[scaffolding|פיגום]] קוגניטיבי ומשאב לניתוח קיימות ברמת המערכת. במקרה הנדסי של 144 סטודנטים, היא שיפרה את מודעות הקיימות והניבה [[student-engagement|מעורבות]] התנהגותית ברמות האישית, האקדמית, המקצועית והחברתית, עם דיפוזיה חברתית מעבר לכיתה.
 - **AI בחינוך ירוק וקים.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] מציאה שעיצוב הוראה בסיוע [[learning-design|AI]] תחת אילוצי פדגוגיית פיתוח בר-קיימא שיפר זרימות עבודה של מורים ועיצוב [[pedagogy|פדגוגי]]. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] מצאו שהשימוש הפרקטי של מורים ב-AI במדע/אנרגיה ירוקה והמעורבות שלהם בפיתוח חומרים מיושרים עם ESD — יותר מידע AI מופשט או גישות — ניבאו את יכולתם לשלב AI ב[[k-12|חינוך אנרגיה ירוקה]].
 - **קיימות כפרויקט מבוסס-ערכים.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]] טוענים שתרומת ה-AI לחינוך בר-קיימא מותנית ומתווכת-מנהל: הוא תומך בקיימות רק כאשר האימוץ כפוף לערכי חינוך מפורשים ולמטרות מונחות-אדם, ולא לטכנולוגיזציה וקומודיפיקציה. הדבר מקשר קיימות ל[[ethics|אתיקה]] ול[[critical-pedagogy|פדגוגיה ביקורתית]].
+
+הראיה לנתיב האפקטיבי דקה יותר מהמסגור. בהדגמה קטנה, תמונות שנוצרו בגנרטיבי של נוף מזוהם הפיקו עוררות אלקטרודרמלית כפולה בקירוב מזו של צילום אמיתי, בעוד שאמפתיה ואחריות-ניהול לא נמדדו ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## הפיכת ה-AI עצמו לביר-קיימא
 

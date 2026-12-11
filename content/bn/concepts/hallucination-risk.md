@@ -1,7 +1,7 @@
 ---
 title: "হ্যালুসিনেশন ঝুঁকি"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:05:00-05:00"
+updated: "2026-12-10T20:44:08-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,9 +11,9 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T21:50:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -38,6 +38,8 @@ ai_assist:
 শিক্ষামূলক এআই-এ হ্যালুসিনেশন বেশ কয়েকটি রূপ নেয়: [[assessment|শিক্ষার্থী মূল্যায়নে]] কল্পিত প্রমাণ, শিক্ষার্থীর জ্ঞানের অতি-আত্মবিশ্বাসী ভুল নির্ণয়, এবং সম্ভাব্যভাবে শোনা কিন্তু ভুল ব্যাখ্যা যা শিক্ষার্থীরা সত্য হিসেবে গ্রহণ করে। শিক্ষায় ঝুঁকি বৃদ্ধি পায় কারণ এআই ও শিক্ষার্থীর মধ্যে জ্ঞানের অসমতার অর্থ হলো শিক্ষার্থী এআই-এর ফলাফল যাচাই করার অবস্থানে দুর্বল। আরেকটি প্রসঙ্গ হলো এআই-উৎপাদিত পাঠ্য পাঠ, যা পাঠ্যপুস্তকের বিকল্প হিসেবে ব্যবহৃত হয়: এমন এক স্নাতকোত্তর কোর্সে যা এইভাবে তার বাণিজ্যিক পাঠ্যপুস্তক প্রতিস্থাপন করেছিল, লগ করা 4,487 পাতার মধ্যে মাত্র প্রায় 0.80% পাতায় APA-শৈলীর পাঠ্য-অন্তর্গত উদ্ধৃতি ছিল, এবং DOI স্ট্রিং মূলত অনুপস্থিত ছিল, ফলে বেশিরভাগ দাবি এই নথির ভেতর থেকে যাচাই করা যায়নি ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]])। এই ট্রেসেবিলিটি ঘাটতি ভুল উত্তর থেকে আলাদা, কারণ পাঠ্যটি কর্তৃত্বপূর্ণভাবে পড়া যায় অথচ এর ভেতরে নিশ্চিতকরণের সীমিত উপায় থাকে।
 
 একটি 125-গবেষণা পর্যালোচনা প্রচলন ও শনাক্তকরণের ঘাটতির একটি পরিসীমা নির্ধারণ করে: হ্যালুসিনেশনের হার 10–40%, যেখানে চিকিৎসা শিক্ষার্থীরা এআই-এর ভুল মাত্র 44–55% সময় শনাক্ত করেছেন ([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]])।
+
+**কিছু কল্পনা জোরে ব্যর্থ হয়, আর এই বিভাজনটাই গুরুত্বপূর্ণ।** যেখানে ফলাফল চালানোযোগ্য, সেখানে এক শ্রেণির ত্রুটি পাঠকের বদলে টুলচেইনই ধরে ফেলে: একটি 96-ঘণ্টার সফটওয়্যার উন্নয়ন কোর্সে সহায়করা অনুপস্থিত লাইব্রেরির উল্লেখ করেছে, পদ্ধতি বানিয়েছে এবং বাতিল এন্ডপয়েন্ট ব্যবহার করেছে — এমন কোডে যা ব্যাকরণগতভাবে সঠিক ছিল, আর ত্রুটিগুলো কম্পাইল বা রান করার সময় প্রকাশ পেয়েছে। দলগুলো ক্রমাগত ইন্টিগ্রেশন, সরকারি ডকুমেন্টেশনের সঙ্গে মিলিয়ে দেখা এবং প্রতিটি প্রস্তাবিত এন্ডপয়েন্টের স্বাধীন পরীক্ষার মাধ্যমে সেগুলো নিয়ন্ত্রণে রেখেছে। যেগুলো ওই যাচাই এড়িয়ে গেছে সেগুলো আরও সূক্ষ্ম — বিশ্বাসযোগ্য দেখতে পাওয়া ফলাফলের ভেতরের যুক্তি-ত্রুটি ও ভুলভাবে সামলানো প্রান্তিক কেস — যা [[human-in-the-loop-ai|মানব পর্যালোচনাকেই]] এখনো ধরতে হয় ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]])।
 
 ঝুঁকিটি ভাষা-নির্ভরও: [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]] ইংরেজিতে ভুল শনাক্তকরণ শক্তিশালী কিন্তু গ্রিক ও চাইনিজে দুর্বল দেখেছেন, সঙ্গে দ্বিতীয় ভাষার লেখার প্রতিক্রিয়ায় হ্যালুসিনেশন ও লেখকের উদ্দেশ্যের ভুল পাঠ দেখা গেছে।
 
@@ -75,3 +77,5 @@ ai_assist:
 - **"ভুলগুলো দেখা গেলেই স্পষ্ট।"** হাতে-লেখা গণিত নির্ণয়কারী একটি এআই **আত্মবিশ্বাস দাবি করে না-থাকা প্রমাণ-উদ্ধৃতি তৈরি করতে পারে**। ব্যর্থতাটি সম্ভাব্যভাবে সঠিক কিন্তু ভুল উত্তর ছিল না; এটি ছিল নির্মিত সমর্থন, নিশ্চিততার সঙ্গে উপস্থাপিত — যা ধরা সবচেয়ে কঠিন, কারণ এটি ঠিক সেই প্রমাণের মতো পড়া যায় যা একজন সতর্ক পাঠক চাইবেন।
 - **"উদ্ধৃতিহীন ফলাফল শুধু বিন্যাসের সমস্যা।"** এমন এক স্নাতকোত্তর কোর্সে যা তার বাণিজ্যিক পাঠ্যপুস্তক এআই-উৎপাদিত পাঠ দিয়ে প্রতিস্থাপন করেছিল, লগ করা 4,487 পাতার মধ্যে মাত্র **প্রায় 0.80% পাতায় APA-শৈলীর পাঠ্য-অন্তর্গত উদ্ধৃতি ছিল**। এটি পুরো সংগ্রহ জুড়ে উৎস-পরিচয়ের অনুপস্থিতি, মাঝে মাঝে বাদ পড়া নয়, এবং এর অর্থ হলো যাচাইয়ের কোনো শুরুর বিন্দু নেই।
 - **"হ্যালুসিনেশন একটি মডেল-উৎপাদন সমস্যা, যা নতুন মডেলগুলো সমাধান করে।"** 125টি গবেষণায় হারের পরিসীমা 10-40%, যা মডেলের চেয়ে কাজ ও বাস্তবায়নের বৈশিষ্ট্য ততটাই। হার হ্রাস প্রকৃত অগ্রগতি, কিন্তু তা এই সত্যকে বদলায় না যে পাঠককে যাচাই করতে সক্ষম হতে হবে।
+
+হারের পরিমাণ একটি সংখ্যা নয়। উচ্চশিক্ষায় উৎপাদক এআই-এর 53টি প্রমাণভিত্তিক গবেষণার একটি পদ্ধতিগত পর্যালোচনায় [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva ও সহকর্মীরা]] জানান যে ক্ষেত্রভেদে কল্পনার হার 12 থেকে 28 শতাংশ, উৎপন্ন কোর্স-বিষয়বস্তুর মাত্র 16 শতাংশ পর্যালোচনার গুণমান-মানদণ্ড পূরণ করে, এবং বদ্ধ-সেট কাজে নির্ভুলতা প্রায় নিখুঁত ছিল, যা আইটেম প্রশিক্ষণ-বিতরণের বাইরে চলে গেলেই ধসে পড়ে। এই ধরনটি যাচাই-নিয়ম নির্ধারণকারী যে কারও জন্য গুরুত্বপূর্ণ: যে মডেল আপনি ইতিমধ্যে করা প্রশ্নে নির্ভরযোগ্য, সে সেই কারণে যে প্রশ্নগুলো আপনি করেননি সেগুলোতেও নির্ভরযোগ্য নয়।

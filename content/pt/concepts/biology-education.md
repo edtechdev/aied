@@ -1,7 +1,7 @@
 ---
 title: Educação em biologia
 created: "2026-08-19T13:10:00-04:00"
-updated: "2026-11-08T11:35:57-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ discipline: [biology education, stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/biology-education
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -39,7 +39,7 @@ connected_articles: [llm-open-ended-questions-biology-statistics-2026, biology-d
 
 ## Introdução
 
-A pesquisa em educação em biologia sobre IA se agrupa em torno de uma tensão: a IA revolucionou a *pesquisa* em biologia (AlphaFold, "ômica", biologia computacional), mas sua adoção na *educação* em biologia foi cautelosa, em meio a preocupações com fraude da IA generativa, desinformação e erosão do pensamento crítico. Os artigos de biologia da base de conhecimento examinam coletivamente como as ferramentas de IA funcionam como assistentes de ensino laboratorial, como o letramento em IA pode ser incorporado aos cursos de biologia, como o pensamento crítico deve ser protegido na era da IA e como ferramentas especializadas de IA apoiam o trabalho de campo e a identificação de espécies.
+A literatura de educação em biologia sobre IA se agrupa em torno de uma tensão. Métodos computacionais transformaram a descoberta biológica (AlphaFold, "ômica", biologia computacional), enquanto a prática de sala de aula avançou com cautela em meio a preocupações com fraude da IA generativa, desinformação e erosão do pensamento crítico. A literatura de biologia examina coletivamente como as ferramentas de IA funcionam como assistentes de ensino laboratorial, como o letramento em IA pode ser incorporado aos cursos de biologia, como o pensamento crítico deve ser protegido na era da IA e como ferramentas especializadas de IA apoiam o trabalho de campo e a identificação de espécies.
 
 ### Principais temas de pesquisa
 
@@ -47,7 +47,7 @@ A pesquisa em educação em biologia sobre IA se agrupa em torno de uma tensão:
 
 **Letramento em IA incorporado aos currículos de biologia.** **[[zha-ai-literacy-biology-case-study|Zha et al.]]** integraram conceitos de aprendizado de máquina e redes neurais a um curso de biologia avançada do ensino médio, constatando ganhos significativos no conhecimento sobre IA e que o contexto da biologia apoiou a aprendizagem sobre IA — evidência de que se deve incorporar o letramento em IA ao [[stem-education|STEM]] em vez de relegá-lo às atividades extracurriculares. **[[chatgpt-math-biology-challenge-based-learning-2025|Elizondo-García et al.]]** usaram o ChatGPT na **aprendizagem baseada em desafios** em cursos de biologia e matemática, constatando que os estudantes valorizavam a imediaticidade, mas se preocupavam com a veracidade, a substituição do [[teacher-role|professor]] e a erosão de habilidades — pedindo códigos de integridade acadêmica e éticas de uso de IA atualizados.
 
-**Pensamento crítico na era da IA.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]** argumentam que, à medida que a IA molda a pesquisa biológica, o **pensamento crítico** — ceticismo, compreensão contextual e raciocínio ético — deve ser deliberadamente cultivado, com a [[human-in-the-loop-ai|supervisão humana]] permanecendo indispensável para validar os produtos da IA e prevenir [[equity-in-ai-education|viés]]. Isso se conecta às preocupações de toda a base de conhecimento com [[reducing-ai-misuse|redução do uso indevido de IA]] e [[cognitive-offloading|descarregamento cognitivo]].
+**Pensamento crítico na era da IA.** **[[critical-thinking-biological-sciences-ai-2025|Papaneophytou & Nicolaou]]** defendem que o ensino de biologia deve tratar o **pensamento crítico** — ceticismo, compreensão contextual, raciocínio ético — como um objetivo de aprendizagem explícito, porque a [[human-in-the-loop-ai|supervisão humana]] permanece indispensável para validar os produtos da IA e proteger contra [[equity-in-ai-education|viés]]. Isso se conecta às preocupações mais amplas de [[reducing-ai-misuse|redução do uso indevido de IA]] e [[cognitive-offloading|descarregamento cognitivo]].
 
 **Prática de argumentação com IA socrática na formação de professores.** Um quase-experimento com 124 futuros professores de biologia constatou que um tutor [[socratic-method|socrático]] com ChatGPT-4 sobre questões sociocientíficas elevou a qualidade da argumentação em relação à discussão offline entre pares (3,91 ajustado contra 3,21, F(1,121) = 14,23, p < .001), com os maiores ganhos nas habilidades de refutação e de contraevidência ([[genai-socratic-tutor-biology-argumentation-2026|Ergasheva et al., 2026]]).
 

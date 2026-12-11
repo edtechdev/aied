@@ -1,7 +1,7 @@
 ---
 title: Alfabetización crítica en IA
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-08T05:33:11-05:00"
+updated: "2026-12-10T17:58:21-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/critical-ai-literacy
-source_updated: "2026-12-08T05:33:11-05:00"
+source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -83,7 +83,7 @@ Esto no es [[critical-thinking|pensamiento crítico]] genérico aplicado a un ob
 ## Límites
 
 - Gran parte de la vertiente es conceptual. Boison, Hosseini, Li y Mroziak, y Favero ofrecen marcos o argumentos de posición, y no intervenciones probadas.
-- Los estudios empíricos son pequeños y a menudo de un solo sitio: tres estudiantes en Zou, 22 estudiantes de undécimo grado en Burriss, 14 formadores de docentes en Baran, un solo community college en Minnillo.
+- Los estudios empíricos son pequeños y a menudo de un solo sitio: tres estudiantes en Zou, 22 estudiantes de undécimo grado en Burriss, siete formadores de docentes en Baran, un solo community college en Minnillo.
 - La medición es escasa. El instrumento de Chaaban es de autoinforme y con un ajuste absoluto más débil, y ningún estudio de esta página demuestra que una intervención de alfabetización crítica mejore la transferencia posterior.
 - El análisis de política codifica documentos de estrategia y no práctica de aula, y sus puntuaciones absolutas dependen de si se codifican perfiles o documentos completos.
 - La literatura crítica corre el riesgo de tratar la resistencia como un resultado sin especificar qué debería poder hacer de otro modo quien aprende. Es una pregunta de diseño que el campo no ha resuelto.

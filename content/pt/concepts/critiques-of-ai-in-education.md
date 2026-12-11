@@ -1,7 +1,7 @@
 ---
 title: Críticas à IA na educação
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ Um segundo conjunto ataca o vocabulário e não o maquinário. Wang e Jin leem d
 
 Um terceiro conjunto desloca a atenção da ferramenta para a infraestrutura ao seu redor. Watson, Morgner e Brezovec tratam a IA generativa como infraestrutura mediadora de sentido e nomeiam o seu mecanismo como *transdução semântica*: o reformatamento de uma demanda educacional — um prompt, uma instrução breve, [[rubrics|uma rubrica]], uma questão de exame, um gênero ou uma política — em uma forma comunicativamente plausível ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner e Brezovec (2026)]]). Como a transdução é seletiva, pode incluir ou excluir. Três lugares voltam a ocorrer: as divisões de acesso e de capacidade, o reconhecimento equivocado por meio de modelos do que soa como uma boa resposta ou um bom estudante, e a deriva normativa no que se entende por pedagogia. A exclusão é frequentemente uma pinça e não uma proibição — as instituições elevam as expectativas quanto ao ritmo, ao acabamento e à fluência idiomática enquanto apertam, ao mesmo tempo, os regimes de autenticidade.
 
+A crítica tem um alvo material que a lista acima omite. Perguntados sobre o que estava em jogo nos seus espaços de aprendizagem, 22 jovens em três locais do Reino Unido nomearam a energia e os dados que os sistemas consomem, o uso não autorizado de trabalho criativo no treinamento e a perda de empregos e de futuros criativos. Eles trataram os três como custos educacionais, e não como [[sustainability|externalidades]], pedindo "transparência, compreensão plena do que estão usando". Contaram também o trabalho que as ferramentas acrescentam: o tempo gasto em estabelecer de onde veio uma saída e como instruir para o que se queria, contraposto à promessa de eficiência. Os alvos são as entradas dos sistemas, e não apenas a sua pedagogia ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
+
 ## Qual é a razão de projeto, segundo as evidências
 
 A contrapartida empírica destas críticas conceituais é uma revisão sistemática de 170 artigos sobre IA agêntica na educação, codificados a partir de títulos e resumos em 23 dimensões ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Os seus achados do lado crítico descrevem um campo que constrói a partir da capacidade técnica em vez da necessidade documentada. Quase metade dos artigos justifica o desenvolvimento aproveitando capacidades de IA (49,4%) ou aumentando o envolvimento (47,6%), enquanto a equidade aparece em apenas 9,4%. A teoria está em grande parte ausente: 90,0% não se apoiam em nenhuma teoria da aprendizagem.
@@ -94,7 +96,7 @@ Decorrem dos argumentos acima, não dos críticos, que em grande parte se recusa
 - **São predominantemente não empíricas.** Uma crítica pode ser convincente e ainda assim estar errada sobre como professores e estudantes de fato se comportam.
 - **Correm o risco de um erro simétrico.** Tratar todo uso de IA como falsa consciência é tão grosseiro quanto tratar toda adoção como progresso.
 - **Estão escritas em grande parte no Norte Global.** A crítica da infraestrutura e da transdução é a exceção parcial, e a sua base de evidências é desigual.
-- **Não dizem aos praticantes o que fazer na segunda-feira.** O seu valor está nas perguntas que tornam possível fazer, e não numa lista de verificação.
+- **Não fornecem um programa.** O que decorre para a prática é um julgamento que você faz em relação ao seu próprio contexto, e não passos que os críticos prescrevem ou uma lista de verificação que eles endossariam.
 
 ## Ideias equivocadas comuns
 

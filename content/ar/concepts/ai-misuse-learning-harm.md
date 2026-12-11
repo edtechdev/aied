@@ -9,7 +9,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T21:42:00-05:00"
 connected_concepts: [self-directed-learning, remote-proctoring, cognitive-offloading, academic-integrity, assessment, self-regulated-learning, motivation, metacognition, scaffolding, generative-ai, student-experience, cognitive-surrender]
 connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rho-disengaged-conversational-behaviors-2026, genai-thoughtless-use-self-directed-learning-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-availability-student-motivation, genai-skill-bypass-literacy, cognitive-shift-ai-education, misiejuk-cognitive-offloading-prompting-2026, cognitive-commons-ai-expertise-regeneration, lodge-loble-cognitive-offloading-2026, ai-overreliance-complex-adaptive-system-2026, academic-erasure-complexity-ai-writing-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, uneven-impact-generative-ai-student-learning-2026, this-is-how-we-ai-teaching-guide-2026]
 ---
@@ -69,7 +69,7 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 
 ## الاعتماد كمسار إلى الإنهاك
 
-يُضرّ سوء الاستخدام بأكثر من الإنجاز. فمسح شمل 276 طالبًا جامعيًا صينيًا ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) نمذج الاعتماد على الذكاء الاصطناعي كوسيط بين موارد المتعلّم الواقية وإنهاك التعلّم، فوجده يحمل الأثر بكامله: فقد خفّضت [[self-efficacy|الكفاءة الذاتية الأكاديمية]] و- بأضعف درجة - دعم [[teacher-role|المعلّم]] الاعتماد على الذكاء الاصطناعي معًا، وهو ما نبّأ بالإنهاك بدوره. وكان المساران غير المباشرين دالّين إحصائيًا ومتوسطين كاملًا — إذ صارت الآثار المباشرة غير دالّة إحصائيًا بمجرّد دخول الاعتماد النموذج — مع كون مسار الكفاءة الذاتية أقواهما. وبقراءتها إلى جانب فجوة الأداء-التعلّم أعلاه، تُمدّد النتيجة كلفة سوء الاستخدام من المعرفة الدائمة المُضْعَفة إلى إنهاك المتعلّم وانفصاله، وهي تقع الآلية في الاعتماد نفسه لا في استخدام الذكاء الاصطناعي بوصفه ذا أثر؛ فالموارد التي تحمي من سوء الاستخدام يبدو أنها تعمل بمنع الاعتماد، لا بمواجهة آثاره بعدًا. ويُنبّه الكتّاب إلى تحفّظ قياسي — فمقياسهم للاعتماد على الذكاء الاصطناعي مُكيَّف من اختبار إدمان الإنترنت ولم تُثبَت صلاحية محتواه للذكاء الاصطناعي — فيُعالَج المسار أفضل معالَجةً كفرضية مُنمذَجة جيدًا منه كحجم أثر مستقر.
+يُضرّ سوء الاستخدام بأكثر من الإنجاز. فمسح شمل 276 [[undergraduate-education|طالبًا جامعيًا]] صينيًا ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) نمذج الاعتماد على الذكاء الاصطناعي كوسيط بين موارد المتعلّم الواقية وإنهاك التعلّم، فوجده يحمل الأثر بكامله: فقد خفّضت [[self-efficacy|الكفاءة الذاتية الأكاديمية]] و- بأضعف درجة - دعم [[teacher-role|المعلّم]] الاعتماد على الذكاء الاصطناعي معًا، وهو ما نبّأ بالإنهاك بدوره. وكان المساران غير المباشرين دالّين إحصائيًا ومتوسطين كاملًا — إذ صارت الآثار المباشرة غير دالّة إحصائيًا بمجرّد دخول الاعتماد النموذج — مع كون مسار الكفاءة الذاتية أقواهما. وبقراءتها إلى جانب فجوة الأداء-التعلّم أعلاه، تُمدّد النتيجة كلفة سوء الاستخدام من المعرفة الدائمة المُضْعَفة إلى إنهاك المتعلّم وانفصاله، وهي تقع الآلية في الاعتماد نفسه لا في استخدام الذكاء الاصطناعي بوصفه ذا أثر؛ فالموارد التي تحمي من سوء الاستخدام يبدو أنها تعمل بمنع الاعتماد، لا بمواجهة آثاره بعدًا. ويُنبّه الكتّاب إلى تحفّظ قياسي — فمقياسهم للاعتماد على الذكاء الاصطناعي مُكيَّف من اختبار إدمان الإنترنت ولم تُثبَت صلاحية محتواه للذكاء الاصطناعي — فيُعالَج المسار أفضل معالَجةً كفرضية مُنمذَجة جيدًا منه كحجم أثر مستقر.
 
 ## الطبيعة المعتمدة على التقييم في الضرر
 

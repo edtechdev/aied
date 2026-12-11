@@ -1,13 +1,13 @@
 ---
 title: 인지 진단
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T18:30:49-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,7 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 - **자동화된 모형 탐색:** 단 하나의 진단 모형이 모든 학습자에게 맞는 것이 아니므로, [[machine-learning|AutoML]] 기반 접근(예: 개인화된 신경 인지 구조 탐색)은 이질적 학습자 프로파일을 위한 진단 모형을 생성합니다 — [[multimodal|다중 양상]] 교육 데이터를 통합하여 정적 [[summative-assessment|시험]] 결과와 단순한 통계 지표에 의존하는 대신 학습 과정의 동적 분석과 학습자별 인지 진단을 가능하게 합니다([[personalized-neural-cognitive-architecture-search-2026|Jia 외, 2026]]).
 - **응답 데이터:** 진단은 평가, 힌트, [[help-seeking|도움 요청]], 과제 시간에 대한 응답을 끌어 씁니다 — 날것 점수보다 풍부한 신호들.
 - **LLM 기반 진단:** 새로운 접근은 [[llm|대규모 언어 모형]]을 사용해 서술형이나 손글씨 작업을 진단하고, 오류 뒤에 있는 구체적 [[misconceptions|오개념]]을 식별합니다(예: 옳은 답이 결함 있는 추론을 숨기는 "정답의 덫"). 2026년 두 결과가 그 진단이 어디까지 미치는지를 한정합니다. [[omniedu-open-educational-foundation-models-2026|OmniEdu(Liang 외, 2026)]]는 진단적 추론을 개방형 4B/9B/27B 계열의 네 가지 능력 중 하나로 감독했고, 지식 상태 진단은 측정된 능력 중 가장 약한 것으로 남았습니다 — 27B에서 54.04%, 9B에서 53.55%로, 세 배의 매개변수로도 간극이 메워지지 않을 정도로 — 반면 [[colearn-agentic-tutor-co-learning-loop-2026|CoLearn(He 외, 2026)]]의 LLM 채점기는 통합 답변에 대해 참된 숙달과 r = 0.68로 상관했으나 가장 약한 능력 계층 내에서는 r ≈ 0.15(r ≈ 0.48 혼합, 0.41 강함)에 그쳐, 진단 신뢰성이 모형의 크기만큼 학습자의 능력 수준을 따름을 보여 줍니다.
+- **생성된 숙달 프로파일이 자동으로 안정적인 것은 아닙니다.** 세 LLM이 학생 69명의 12개 프로그래밍 기술 숙달을 추정했고, 그 프로파일은 DINA 준거와 약하게만 일치했으며 평균 절대 오차는 13.18~14.58퍼센트포인트로, 모든 학생에게 DINA 중앙값을 예측하는 상수 기준선(9.01퍼센트포인트)보다 나빴습니다([[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika 등(2026)]]). 같은 프롬프트를 반복하자 50퍼센트 임계값을 넘나드는 숙달 판정이 10~34퍼센트 발생했으므로, 단일 생성 프로파일은 학습자 상태가 아니라 하나의 잡음 많은 관측으로 다루어야 합니다.
 - **개별 응답이 아니라 집단 규모의 흔한 실수 진단.** [[llm-common-modeling-mistakes-formalisms-2026|Killich 외(2026)]]는 평소의 방향을 뒤집습니다: 한 학습자의 오류를 진단하는 대신, [[llm|대규모 언어 모델]]이 전체 교육 데이터셋에 걸쳐 틀린 정식화를 옳은 것에 매핑하는 후보 버그 수정 변환을 제안하고, 모든 후보는 유지되기 전에 알고리즘적으로 검증됩니다. 6,106쌍의 정답과 오답 명제 논리 정식화에서 이 작업 흐름은 5,156쌍(84.44%)을 설명하는 248개의 변환 군집을 발견하여, 이전 최고 기술의 손으로 고른 실수들의 4,370개(71.57%)에 대비되었고, 문헌에서 전문가가 손으로 식별한 실수들을 회복했습니다. 군집화는 후보를 단일 변환, 동등 변환, 계층적 집단으로 정렬하고, 결과 상관 그래프는 교수자를 위해 시각화될 수 있으며, 동일한 파이프라인은 양상 논리와 정규 표현식으로 전이되어, 하나의 논리합-대-논리곱 변환만으로 그 334쌍 군집의 98.80%를 덮었습니다. 이것은 진단 모형이 적합되기 전에 필요한 오개념 목록으로 가는 한 경로입니다.
 - **오류 시뮬레이션이 아니라 정답 풀이 회복이 병목이다.** 모형은 오답 추적의 95.2%에서 풀이를 구성하고 특정 Eedi 오개념을 0.92 정확도로 시뮬레이션했으나, 정답을 제공하는 것은 여전히 인간 오답 추적과의 일치를 높였습니다(0.52 → 0.56) — 실패는 상류에, 풀이를 회복하는 데 놓여 있습니다([[llm-distractor-generation-student-reasoning-2026|Zengaffinen 외(2026)]]).
 - **OBE 커리큘럼에서의 성과 수준 진단:** [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 외(2026)]]는 성과를 지식 개념으로 다루어 성과 기반 교육에서 학습자가 어떤 강의 성과를 달성했는지 진단하고, 강의 성과와 프로그램 성과 사이의 전문가 검증된 OBE 친화 매핑을 통해(암묵적으로 학습된 어텐션이나 그래프 관계에 대한 명시적 대안으로) 개념 관계를 공급하며, 한 성과의 달성이 다른 것에 미치는 영향을 추정하는 메모리 증강 모듈을 사용합니다 — 실제 공학 프로그램 데이터에서 DKT, DKVMN, EKT, SimpleKT 기준선을 능가하고(89.81% AUC).
@@ -53,6 +54,7 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 - **ID 임베딩을 대신하는 언어 근거 진단.** [[process-grounded-language-cognitive-diagnosis-2026|Liu 외(2026)]]는 이산적 학생, 연습, 개념 식별자를 LLM 구축 개념 도식과 과정 근거 증거로 대체하여, 응답 기록으로부터 각 학생의 사후 상태를 보정합니다. 세 개의 [[math-education|수학]] [[online-teaching-and-learning|플랫폼]] 데이터셋에 걸쳐 이 프레임워크는 XES3G5M에서 83.51% ACC / 85.37% AUC, MOOC에서 87.16% ACC에 도달하며, 향상은 고전적 인지 진단 모형이 저하되는 바로 그 지점에 집중됩니다: 새 개념(KCD 대비 +4.60 ACC)과 결여된 Q-행렬 항목(+4.52). 구조화된 증거를 제거하면 MOOC 정확도가 87.16%에서 78.95%로 붕괴하여, 향상이 모형 규모가 아니라 언어 유래 구조에서 옴을 보여 줍니다.([[process-grounded-language-cognitive-diagnosis-2026|Liu et al., 2026]])
 - **문화적으로 내장된 과제가 AI 분석에 앞설 수 있다.** [[culturally-embedded-ai-diagnostic-assessment-2026|Anggara et al. (2026)]]는 인도네시아의 중학교 1학년 178명이 AI 응답 분석에 앞서 문화적으로 맥락화된 개방형 과제를 수행하게 했습니다. AI 진단은 전문가 평가와 일치했으며(ICC = 0.81), 문화적 내장은 기호적 수학 수행(β = 0.42)과 참여(β = 0.37)와 관련이 있었습니다.
 - **지식 상태만이 아니라 전략 구성도 진단할 수 있습니다.** 문법 게임 행동 36,234건에서 추정한 다섯 차원은 현재 오류 수를 제외하고도 다음 성공을 AUC 0.826으로 예측했으며, 학생들 사이가 아니라 학생 안에서 변했습니다(ICC = 0.14)([[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre 외(2026)]]).
+- **진단은 적합될 뿐 아니라 유지됩니다.** 그래프 진단 모형은 학생, 문항, 개념 사이에 메시지를 전달하므로, 학생 한 명을 추가하면 여러 홉 떨어진 이웃의 임베딩이 흔들리고 오래 확립된 숙달 프로파일이 그 학생들에 관한 새 증거 없이 표류합니다. 각 노드의 임베딩을 단계 고유 절반과 단계 일반 절반으로 나누고 전체 이력이 아니라 최신 단계에서 갱신하는 [[machine-learning|지속 학습]] 래퍼는 순진한 미세조정을 AUC에서 앞서며(ASSIST-17에서 0.7046 대비 0.7108), 전체 재훈련은 여전히 순위 품질에서 앞섭니다(0.6702 대비 0.6950)([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 외, 2026]]).
 
 ## 왜 중요한가
 

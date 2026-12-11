@@ -1,7 +1,7 @@
 ---
 title: "शिक्षा के स्तर"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-12-10T18:32:26-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 `level` मेटाडेटा फ़ील्ड उस शिक्षा-पट्टी का नाम बताता है जिसके बारे में कोई स्रोत है — पट्टियाँ, उम्र नहीं: **preschool**, **primary education**, **middle school**, **secondary**, **K-12**, **higher ed**, **undergraduate**, **graduate**, **adult learning**, **special education**। कुछ विद्यालय-शिक्षा के एक चरण का नाम हैं, दो विश्वविद्यालय के अध्ययन के बेहद भिन्न आधे हिस्सों का नाम हैं, और दो चरण के बजाय एक [[learners|शिक्षार्थी वर्ग]] का नाम हैं। एक स्रोत एक साथ कई पट्टियाँ धारण कर सकता है। शिक्षक-शिक्षा कोई पट्टी नहीं है: वह एक व्यावसायिक क्षेत्र है, जिसे [[discipline-specific-aied|अनुशासन]] के अंतर्गत टैग किया जाता है क्योंकि वह स्नातक और स्नातकोत्तर अध्ययन (पूर्व-सेवा) तथा k 12 और वयस्क शिक्षा (सेवारत) के माध्यम से चलती है।
 
-पट्टी-पेज गहरा काम करते हैं और क्षेत्र के किसी भी पठन के साथ जुड़े रहते हैं। विद्यालय के वर्षों के भीतर: [[early-childhood-elementary-ai-education|प्रारंभिक बाल्यावस्था शिक्षा]] (प्री-स्कूल और आरंभिक वर्ष), [[primary-education|प्राथमिक शिक्षा]] (मोटे तौर पर 5 से 11 वर्ष), और [[secondary-education|माध्यमिक शिक्षा]] (मिडिल और हाई स्कूल एक साथ), जबकि [[k-12]] में पट्टियों के आर-पार के निष्कर्ष समाहित हैं। विश्वविद्यालय के अध्ययन के भीतर: छत्र के रूप में [[higher-ed|उच्च शिक्षा]], बाह्य निर्णय के अधीन पाठ्यक्रम के लिए [[undergraduate-education|स्नातक शिक्षा]], और पर्यवेक्षण, शोध-प्रशिक्षण तथा व्यावसायिक कार्यक्रमों के लिए [[graduate-education|स्नातकोत्तर शिक्षा]]। दोनों सीढ़ियों के बाहर: [[adult-learning|वयस्क शिक्षा]], [[vocational-education|व्यावसायिक शिक्षा]], [[special-education|विशेष शिक्षा]] और [[teacher-education|शिक्षक-शिक्षा]]।
+पट्टी-पेज गहरा काम करते हैं और क्षेत्र के किसी भी पठन के साथ जुड़े रहते हैं। विद्यालय के वर्षों के भीतर: [[early-childhood-elementary-ai-education|प्रारंभिक बाल्यावस्था शिक्षा]] (प्री-स्कूल और आरंभिक वर्ष), [[primary-education|प्राथमिक शिक्षा]] (मोटे तौर पर 5 से 11 वर्ष), और [[secondary-education|माध्यमिक शिक्षा]] (मिडिल और हाई स्कूल एक साथ), जबकि [[k-12]] में पट्टियों के आर-पार के निष्कर्ष समाहित हैं। विश्वविद्यालय के अध्ययन के भीतर: छत्र के रूप में [[higher-ed|उच्च शिक्षा]], बाह्य निर्णय के अधीन पाठ्यक्रम के लिए [[undergraduate-education|स्नातक शिक्षा]], और पर्यवेक्षण, शोध-प्रशिक्षण तथा [[professions-education|पेशेवर कार्यक्रमों]] के लिए [[graduate-education|स्नातकोत्तर शिक्षा]]। दोनों सीढ़ियों के बाहर: [[adult-learning|वयस्क शिक्षा]], [[vocational-education|व्यावसायिक शिक्षा]], [[special-education|विशेष शिक्षा]] और [[teacher-education|शिक्षक-शिक्षा]]।
 
 ## एक पट्टी को दूसरे से क्या अलग बनाता है
 
@@ -85,7 +85,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 ## स्तर-अनुकूल डिज़ाइन वास्तव में क्या बदलता है
 
-- **स्वायत्तता और सहायता।** छोटे शिक्षार्थियों के साथ, कार्य-कठिनाई के बजाय *सहायता के स्तर* को अनुकूलित करें — अधिक [[scaffolding|मड्गद]], मार्गदर्शन या संकेत; कठिनाई-अनुकूलन ने आरंभिक प्राथमिक में कुछ नहीं दिलाया, जबकि दक्षता-नियंत्रण ने अनुकूली छात्रों को पीछे रखा हो सकता है ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, 2026]])।
+- **स्वायत्तता और सहायता।** छोटे शिक्षार्थियों के साथ, कार्य-कठिनाई के बजाय *सहायता के स्तर* को अनुकूलित करें — अधिक [[scaffolding|स्कैफ़ोल्डिंग]], मार्गदर्शन या संकेत; कठिनाई-अनुकूलन ने आरंभिक प्राथमिक में कुछ नहीं दिलाया, जबकि दक्षता-नियंत्रण ने अनुकूली छात्रों को पीछे रखा हो सकता है ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, 2026]])।
 - **पठनीय स्तर।** एक उम्र-अनुसार बना चैटबॉट ने 7–9, 9–11 और 12–14 उम्र के लिए प्रॉम्प्ट चरों का उपयोग किया, और प्रथम से आठवीं कक्षा तक के 63 बच्चों ने उसे एक विश्वसनीय सूचना स्रोत माना ([[vahedian-children-attitudes-ai-chatbot-2026|Martin, 2025]])।
 - **मध्यस्थता।** [[parents-and-families|अभिभावक]] और शिक्षक विद्यालय के वर्षों में मध्यस्थता करते हैं, [[librarians|पुस्तकालय अधिकारी]] और पर्यवेक्षक विश्वविद्यालय के वर्षों में — और विश्वविद्यालय का समकक्ष संरक्षण के बजाय विशेषज्ञता है: इंजीनियरिंग प्लेटफ़ॉर्म ने मानव को वहीं रखा जहाँ एल्गोरिदम सबसे कम आत्मविश्वासी था ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]])।
 - **मूल्यांकन का दाँव।** मिडिल-स्कूल LMS डिज़ाइन एआई को गतिविधि के अनुसार नियंत्रित करता है, अभ्यास मोड में सीमित संकेत रखता है और अंकित आइटमों पर एआई बंद कर देता है ([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) — यह एक सावधानी जिसे माध्यमिक सीखने-के-दंड के साक्ष्य ठोस बनाते हैं ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, 2026]])।

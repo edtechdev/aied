@@ -1,7 +1,7 @@
 ---
 title: 가상현실과 증강현실
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,7 +9,7 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ VR/AR에 대한 가장 강한 증거는 비교적이고 [[discipline-specific-ai
 지식 기반에서 가장 분명한 부정적 결과는 양태의 비교가 아니라 스튜디오 배치에서 나왔습니다. 27-student 건축 설계 스튜디오에서, GenAI와 다중 사용자 XR 파이프라인을 사용한 팀들은 일반 수업 작업 흐름으로 일한 팀들보다 설계 [[self-efficacy|자기효능감]] 자신감(β = −1.675)과 결과 기대(β = −2.088)에서 더 크게 하락했고, 발표에 대한 전문가 패널 평정에서는 유의한 차이가 없었습니다([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). 저자들은 이것을 실제 마찰을 동반한 단계 의존적 보완성 — 잠정적 관념을 외현화하는 GenAI, 공간과 규모 평가를 위한 XR — 과 통제, 차원 충실도, 공유 주의, 모션 쾌적성 문제들로 설명하며, 몰입형 도구가 능력만큼 상호작용 비용도 더한다는 상기입니다.
 
 **문헌은 젊고 흩어져 있습니다.** AI 지원 VR STEM 교육의 서지학적 지도화는 Dimensions에서 2005년에서 2025년 사이 241편의 출판물을 발견했지만, 그중 84.6%가 2023-2025년에 나타났으며, 성장 변곡점은 팬데믹이 아니라 2023년에 있었습니다([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan et al., 2026]]). 인용 성과는 강했습니다. 분야 정규화 점수를 가진 127편 중 92편이 전 세계 평균 이상에 놓였습니다. 그러나 이 분야의 사회적 구조는 얇았습니다. 저자 789명 중 774명이 논문 한 편에만 이름을 올렸고, 게재처 209곳 중 185곳이 한 번만 나타났습니다. 위의 효과 연구들을 저울질하는 독자에게 그 구조가 바로 주의점입니다. 증거의 대부분이 최근 것이고, 지속적인 연구 프로그램을 축적한 연구 집단은 거의 없습니다.
+
+**조직 변수는 양상이 아니라 교실에서의 실행입니다.** 고등교육에서 AI 강화 AR/VR 연구 72편에 대한 체계적 검토([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil과 Santiago, 2026]])는 효과가 단기적이고 자기 보고된 결과에 집중되어 있었고, 여러 연구에서 우호적 경험이 보고되었지만 조건 간 측정 가능한 차이는 없었다는 것을 발견했습니다. 준비도는 태도로 예측되는 것이 아니라 과제 설계와 촉진에서 실행되었습니다.
 
 ## 충실도, 현장감, 진정성의 격차
 

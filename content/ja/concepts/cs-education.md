@@ -2,7 +2,7 @@
 connected_resources: [liascript, code-viva]
 title: CS教育
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ discipline: [stem education, cs education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/cs-education
-source_updated: "2026-11-26T10:35:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [computational-thinking, vibe-coding, stem-education, information-technology, automated-assessment, prompt-engineering, ai-literacy, agentic-ai, curriculum-design, human-ai-collaboration, higher-ed, k-12, educational-robotics, game-based-learning, generative-ai, intelligent-tutoring, cognitive-offloading, teacher-education, professional-training, ai-education, collaborative-learning, prior-knowledge, scaffolding, assessment-validity]
-connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-feedback-live-programming-course-2026, kumar-genai-computing-education-systematic-review-2026, vibe-coding-writing-cs-achievement-2026, tutortrace-learner-behavioral-states-2026, code-review-genai-cs1, dura-llm-cs2, reshaping-cs-education-genai, ase-26-agentic-software-engineering-curriculum, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, trust-reliance-ai-education-2026, constructing-epistemic-ai-literacy-student-ai-co-programming, chatgpt-teachable-agent-programming-lbt-2024, llm-programming-support-governance-cs-education, conversational-agents-novice-programmers-scoping-2025, debugtracker-classroom-debugging, llm-automated-grading-programming-comparison-2026, ai-generated-traces-novice-programmers, student-misconceptions-conditionals-loops-taxonomy, jost-llm-programming-education-learning-outcomes, genai-meta-analysis-programming-learning, golrang-propact-pair-programming-2026, critical-engagement-code-completion, suacode-african-students-motivations, cross-cultural-student-perceptions-genai-computing, neurodivergent-computing-students, microbit-robotics-machine-learning-teacher-training-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, llm-computational-thinking-physics-2026, student-ai-inquiry-types-cs2-2026, chatgpt-qiskit-homework-autogradable-2026, llm-adaptive-programming-error-explanations-2026, soft-barriers-copying-ai-programming-2026, zhang-ml-student-progress-programming-2026, spec-driven-development-ai-agents-sdpbl-2026, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, algorag-rag-theoretical-cs-education-2026, llms-unplugged-teaching-resources-2026, instructional-governance-design-computing-education-2026, judgment-centred-software-engineering-education-2026, llm-graders-computer-science-exams-2026, student-llm-use-cs-subfields-2026, educator-guided-llm-pedagogical-agent-2026, socraticrepair-program-debugging-2026, browser-sized-agents-slm-webllm-tutor-2026, novice-se-students-oversight-genai-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, yalwa-genai-programming-education-sustained-use-2026]
+connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-feedback-live-programming-course-2026, kumar-genai-computing-education-systematic-review-2026, vibe-coding-writing-cs-achievement-2026, tutortrace-learner-behavioral-states-2026, code-review-genai-cs1, dura-llm-cs2, reshaping-cs-education-genai, ase-26-agentic-software-engineering-curriculum, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, trust-reliance-ai-education-2026, constructing-epistemic-ai-literacy-student-ai-co-programming, chatgpt-teachable-agent-programming-lbt-2024, llm-programming-support-governance-cs-education, conversational-agents-novice-programmers-scoping-2025, debugtracker-classroom-debugging, llm-automated-grading-programming-comparison-2026, ai-generated-traces-novice-programmers, student-misconceptions-conditionals-loops-taxonomy, jost-llm-programming-education-learning-outcomes, genai-meta-analysis-programming-learning, golrang-propact-pair-programming-2026, critical-engagement-code-completion, suacode-african-students-motivations, cross-cultural-student-perceptions-genai-computing, neurodivergent-computing-students, microbit-robotics-machine-learning-teacher-training-2026, computational-thinking-educational-robotics-secondary-2026, roboblockly-conversational-block-robotics-ct-2026, edusim-llm-robotic-simulation-education-2026, llm-computational-thinking-physics-2026, student-ai-inquiry-types-cs2-2026, chatgpt-qiskit-homework-autogradable-2026, llm-adaptive-programming-error-explanations-2026, soft-barriers-copying-ai-programming-2026, zhang-ml-student-progress-programming-2026, spec-driven-development-ai-agents-sdpbl-2026, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, algorag-rag-theoretical-cs-education-2026, llms-unplugged-teaching-resources-2026, instructional-governance-design-computing-education-2026, judgment-centred-software-engineering-education-2026, llm-graders-computer-science-exams-2026, student-llm-use-cs-subfields-2026, educator-guided-llm-pedagogical-agent-2026, socraticrepair-program-debugging-2026, browser-sized-agents-slm-webllm-tutor-2026, novice-se-students-oversight-genai-2026, porcaro-ai-grading-benchmark-2026, porcaro-ai-grader-reliability-2026, yalwa-genai-programming-education-sustained-use-2026, database-education-tools-genai-era-2026, misconceptions-cs-mental-models-code-completion-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -82,7 +82,9 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 - **プロジェクトベースのロボット工学：** [[bots-blocks-project-based-robotics-education-2026|Bots and Blocks]]は、機敏で学期にわたる[[project-based-learning|プロジェクト]]を通じてロボット工学のプログラミングを教え、高等教育における理論と実践の乖離に取り組んでいます。
 - **[[learning-gains|学習の成果]]へのLLMの影響：** [[jost-llm-programming-education-learning-outcomes|Jošt et al.（2024年）]]と[[genai-meta-analysis-programming-learning|生成的AIとプログラミング学習のメタ分析]]は、AI支援の道具がプログラミングの達成を助けるのか損なうのかを検討しています。
 
-### AI時代のカリキュラムの変革
+### AI時代におけるカリキュラムの変革
+
+- **データベース科目におけるツールの空白。** 公開されている6つのSQL学習ツールのレビューでは、統合されたGenAIアシスタントを備えるものは1つだけ、データ操作、スキーマ定義、設計のすべてを扱うものも1つだけで、ほとんどの練習サイトは問い合わせの段階で止まっている（[[database-education-tools-genai-era-2026|Zahorodko, 2026]]）。
 
 「生徒はまだ何を手で学ぶべきか」という問いは、今やコンピューティングのプログラムを作り替えています。
 
@@ -99,12 +101,15 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 
 プログラミングはAI支援が最も強力な場所であるため、失敗の様態が最も目に見える場所でもあります。
 
+- **ツールそのものについての誤概念。** 入門Pythonと上級の設計の2科目の学生145名のうち、56.6%が補完の提案が失敗する理由について誤った信念を持ち、29名はツールが他の利用者の保存したコードを取得していると信じていた——そのモデルでは、提案を受け入れることが同僚に相談するように感じられる（[[misconceptions-cs-mental-models-code-completion-2026|Nabid ら（2026）]]）。
 - **信頼は適切な依存と等しくない：** [[trust-reliance-ai-education-2026|AIへの信頼と依存（Pitts et al.）]]は、Pythonの[[problem-solving|問題解決]]において、AIアシスタントへのより高い信頼が、正しい示唆と誤解を招く示唆の間の*より悪い*識別を予測したことを見出しています。[[ai-literacy|AIリテラシー]]と認知的欲求によって調整されます。較正であって確信ではないことが目標なのです。
+- **仕組みを先に据えたアンプラグドのコンピューティング：** 5つの紙と分数の活動で、19名の10代が次のトークンの確率を計算し、自分たちのデータからマルコフ連鎖を構築し、その後、何人かは生成をウェブ検索ではなく確率による語の選択として説明した（[[noh-markov-chains-unplugged-teens-2026|Noh, Morales-Navarro and Kafai（2026）]]）。
 - **認識論的なAIリテラシー：** [[constructing-epistemic-ai-literacy-student-ai-co-programming|Wu（2026年）]]は、生徒とAIの共同プログラミングにおいて、相互作用の78.8%が非熟達志向の目的と信頼できない戦略（外注、検索の求め）に依拠し、高い認識論的な関与を示したのは11.1%のみであったことを示しています。意図的な設計の支援なしには、真正な学習はめったに現れないのです。
 - **AIへの問いは狭く生成のパターンを帯びている。** 830のCS2のプロンプトをGraesserのタクソノミーに対して分類した[[student-ai-inquiry-types-cs2-2026|Amoozadeh and Alipour（2026年）]]は、主張、検証、そして手段的なプロンプトが両方のセッションを支配し、第一世代の生徒がより少ない質問を立て検証に依拠した一方、継続世代の仲間はAIを能動的な問題解決の相手として用いたことを見出しました。
 - **コピー・ペーストの過度の依存に対する構造的な介入：** [[soft-barriers-copying-ai-programming-2026|AI支援のプログラミングにおけるコピーのための柔らかい障壁]]は、軽量な設計上の介入（例えば、AIの出力の盲目的なコピー・ペーストを思いとどまらせる仕組み）を評価し、それらがAIの支援を妨げることなく過度の依存を減らしうることを見出しました — これは、CS教育における[[cognitive-offloading|過度の依存]]のリスクが、学習者の教育や禁止だけでなく教授設計の修正にも適しているという証拠です。
 - **教えるエージェントと生産的な練習：** [[chatgpt-teachable-agent-programming-lbt-2024|ChatGPTを用いた教えることで学ぶ]]は、知識の伸びとコードの質を改善した一方、エージェントがあまりに有能であるため誤り修正の練習を損ないました — 設計上の教訓です。エージェントを*意図的に誤りうるもの*にして、デバッグを保ちましょう。
 - **支援の統治：** [[llm-programming-support-governance-cs-education|90のシステムの範囲設定レビュー]]は、LLMの支援を限界づけ制御するための**PEA枠組み**（Policy、Enforcement、Authority）を導入しています。過度の依存を制限する[[scaffolding|足場づけ]]を設計するための比較の語彙です。
+- **思考の次元は一緒には動かない。** ある中学2年（Year 8）の情報技術の授業58名では、6段階のプロジェクトモデルで包んだエージェントが、26項目の[[self-report-measures|自己報告尺度]]で多視点、統合、創造の得点を上げた一方、[[critical-thinking|批判的思考]]は19.05から19.52で横ばいのままだった。批判的思考が分かれたのは、生徒に直すべき壊れたコードを与え、エージェントの提案に同意するかを尋ねるようプロンプトを書き換えた後だけだった。比較クラスが18.41に対して20.12、総合で77.80に対して86.50である（[[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang ら（2026）]]）。
 
 - **厳格さではなく統治の適合。** [[instructional-governance-design-computing-education-2026|Dickey（2026年）]]は、六次元の統治のプロファイル — 教授学的な根拠づけ、AIの教授的権威、人間の責任、学習者のエージェンシー、文脈の境界、そして評価の可視性 — を提案し、七つの社内の道具と四つの公表されたプログラミングのシステムにわたって、同じモデルが権威と責任を非常に異なる仕方で配分しうることを示しています。責任ある拡大を予測するのは、道具がどれほど厳格かではなく、教授的機能への統治の*適合*です。
 - **適応的なAIチュータリングのための行動的な文脈：** [[tutortrace-learner-behavioral-states-2026|Barron et al.（2026年）]]は、AI支援のPythonコース（N=480）においてIDEのテレメトリから学習者の行動的な文脈をリアルタイムで計算可能にする**TutorTrace**というデータセットとパイプラインを提示しています。それは、AIの問いの前、間、そして全体にわたる活動のタクソノミーを導き、今後の問いが導かれたものか依存的[[help-seeking|援助要請]]を反映するかを分類し（AUROC=.717）、差し迫った問いを予測できます（AUROC=.726）。行動を意識したプロンプトは、予備的な評価において独立した仕事のない問いの間隔を50.0%から20.7%に減らしました。これは、行動的なテレメトリがどう[[intelligent-tutoring|AIのプログラミング・チューター]]を、学習者の明示的な求めだけでなく実際の労力に対して適応的にしうるかを示しています。
@@ -121,6 +126,8 @@ connected_articles: [shakil-code-commits-complexity-genai-2026, mihaylova-llm-fe
 - **神経多様性と協働：** [[neurodivergent-computing-students|神経多様性のあるコンピューティングの生徒]]は、曖昧な協働の構造に対する不快感を報告しています。構造化された課題、より小さく一貫したチーム、そして明示的な役割が[[accessibility|アクセシビリティ]]を改善します — コンピューティングの教室に入ってくるAIの道具のための設計上の教訓です。
 - **文化が知覚される倫理を形づくる：** [[cross-cultural-student-perceptions-genai-computing|カナダと韓国のコンピューティングの生徒]]は、機能的に同一の方針にもかかわらず、同一のAI支援のコーディングの実践を異なって判断しました — 政策の調和は知覚の調和を生みません。[[academic-integrity|学術的誠実性]]と[[equity-in-ai-education|エクイティ]]の関心事です。
 - **協働の[[explainable-ai|透明性]]：** [[student-perception-ai-use-collaboration|Graf et al.]]は、互いのAIの利用についての相手のずれた信念が、特に成績の低い生徒について、より低いプロジェクトの得点を予測することを見出しています。協働的なプログラミングには、透明性の仕組み（開示、共有されたログ）が必要かもしれません。
+
+**AIへの関心はコンピューティングへの関心ではない。** ドイツと米国の大学生397名において三つの潜在構成概念として測定すると、AI、コンピュータサイエンス、STEMへの関心は明確に分離した。1因子モデルと2因子モデルは適合がはるかに悪く、測定の不変性は両国の標本で保たれた（[[bewersdorff-ai-interest-cs-stem-2026|Bewersdorff ら（2026）]]）。年齢、性別、専門分野が説明する分散は、AIへの関心ではCSへの関心のおよそ半分であり、性別の差はAIでより小さかった。AIへの熱意をコンピューティングへの関心の代理として扱う募集の議論は、別の構成概念を測定している。
 
 ### 倫理教育と労働力
 

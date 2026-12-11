@@ -1,13 +1,13 @@
 ---
 title: 分散認知
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -68,7 +68,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 分散認知は設計のレンズであると同時に評価のレンズでもあります。設計については、人間の学習者の[[metacognition|メタ認知]]と自己調整を損なわずに（保ちながら）学習者と AI の間で認知的作業をどう配分するかを問います。評価については、成功指標を捉え直します。すなわち「成績は向上したか」とだけ問う代わりに、DCog は認知の分散が持続的な学習、認識論的行為主体性、教育的公正を支えるかどうかを問います。これは知識ベースの[[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]]と[[learning-theories|学習理論]]の問題につながる視点です。
 
-Fowlin ら（2026）は、その配分を2段階の順序として具体化しています。まず AI なしで中核的な能力を築き、次に AI を認知的パートナーとして導入し、その提案を学生が批判的に評価するようにします。これにより自動化に関連する技能の喪失を防ぎます（[[fowlin-operationalizing-learning-principles-ai|Fowlin ら（2026）]]）。
+Fowlin ら（2026）は、その配分を2段階の順序として具体化しています。まず AI なしで中核的な能力を築き、次に AI を認知的パートナーとして導入し、その提案を学生が批判的に評価するようにします。これにより自動化に関連する[[deskilling|技能の喪失]]を防ぎます（[[fowlin-operationalizing-learning-principles-ai|Fowlin ら（2026）]]）。
 
 **内在化された熟達と分散された熟達。** 認知コモンズの枠組み（[[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]）は、内在化された熟達（個人の心にある深い領域知識）と分散された熟達（人間とAIからなるシステムの統括）を区別し、後者が「検証の係留」を通じて前者に依存すると論じます。すなわち、分散された／AI システムの効果的な監督には、それらのシステムが損ないかねない内在化された専門性が前提となります。これは DCog の設計問題を鋭くします——認知の分散は、それを検証する専門性を犠牲にしてはなりません。
 

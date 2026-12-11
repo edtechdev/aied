@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
 translation_of: concepts/experiential-learning
-source_updated: "2026-12-01T18:15:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-01T20:27:25-05:00"
+updated: "2026-12-10T22:00:05-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -60,6 +60,8 @@ kilka uwzględnionych badań donosi o zmniejszonym szkicowaniu eksploracyjnym i 
 nie musi oznaczać większej głębi iteracyjnej, a uczniowie mogą nie napotykać porażek i ograniczeń materiałowych, które czynią pracę praktyczną
 edukacyjną. Spójne z tym jest to, że sama [[prompt-engineering|inżynieria promptów]] nie podniosła [[creativity|kreatywności]] w omawianych badaniach, podczas gdy operacje wieloetapowe
 (generuj, modyfikuj, wybieraj) tak — co ponownie lokuje uczenie się w osądzie uczącego się, a nie w generowaniu.
+
+Ta kolejność utrzymuje się, gdy konstruktem jest empatia: spośród trzech sposobów nauczania jej studentów studiów magisterskich rzeczywista gra ról z wózkami inwalidzkimi i kombinezonami starzenia dała największy przyrost przed–po, VR był następny, a ćwiczenie z czysto dialogową personą ChatGPT ostatnie ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński i wsp. (2026)]]). Czas ekspozycji spadał w tej samej kolejności, co — jak przyznają autorzy — pozostawia porównanie obciążone zmienną zakłócającą.
 
 Uczenie się przez doświadczenie łączy się z [[active-learning|aktywnym uczeniem się]], [[project-based-learning|uczeniem się opartym na projektach]], [[embodied-learning|uczeniem się ucieleśnionym]], [[simulation|symulacją]], [[educational-robotics|robotyką edukacyjną]] i przygotowaniem zawodowym w [[higher-ed|szkolnictwie wyższym]].
 

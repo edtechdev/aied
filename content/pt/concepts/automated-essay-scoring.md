@@ -1,7 +1,7 @@
 ---
 title: "Correção automatizada de redações"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T20:36:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,7 +10,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,10 @@ A AES está na interseção entre [[automated-assessment|avaliação automatizad
 Sistemas abertos também fazem parte desse quadro: o AiAWE pontua redações argumentativas com um Gemma-3-27B-it adaptado com LoRA, alcançando QWK 0,828 e concordância dentro de ±0,5 da nota humana em 90,56% de 360 redações de avaliação — e relata que a escala do modelo não previu de forma confiável o desempenho corrente abaixo sob adaptação LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **"O modelo com prompting que mais concorda é o melhor corretor de redações."** No ASAP 2.0, a concordância publicada entre os dois avaliadores especialistas é **κ 0,745**, e nenhuma estimativa pontual de modelo com prompting a alcançou: os 22 variaram de **0,155** a **0,727**, e para **18** todo o intervalo ficou abaixo. Um corretor DeBERTa ajustado chegou a **0,809** e uma regra que conta apenas o comprimento da redação chegou a **0,636**, acima de **16 dos 22** modelos, embora todo modelo mantivesse concordância além do comprimento. [[porcaro-ai-grading-benchmark-2026|A linha de base a superar é o corretor treinado, não o modelo da moda]].
+
+## Evidência recente
+
+Um estudo de medição de 2026 colocou o Microsoft Copilot como avaliador ao lado de dez humanos em 100 redações de raciocínio ético. A severidade do Copilot (+0,73 logits) ficou dentro da faixa humana e sua escala de avaliação era ordenada, mas a concordância exata com os pares humanos desabou nos critérios analíticos (B = ,15, C = ,19, D = ,28), mesmo enquanto o alfa de coeficiente subia nesses critérios (por exemplo, de ,85 para ,90). A divisão no nível do critério sustenta o uso suplementar para dimensões estruturadas de rubrica e o julgamento humano para as interpretativas. Ver [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Ideias equivocadas comuns
 

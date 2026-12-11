@@ -1,7 +1,7 @@
 ---
 title: מודלים של אימוץ טכנולוגיה
 created: "2026-10-12T19:30:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -90,6 +90,7 @@ TOE מעצבת אימוץ כמושפע מהקשרים הטכנולוגי, האר
 
 - **מתאמים פסיכולוגיים:** [[acceptance-ai-english-tools-2026|Wu et al.]] בונים על TAM כדי לקשר מוטיבציה, [[self-efficacy|יעילות עצמית]], חרדה, ותפיסת סיכון לקבלה של למידת אנגלית בסיוע בינה מלאכותית.
 - **ביקורת יכולת [[regulation|רגולטורית]]:** [[ai-anxiety-strategic-regulation-writing-2026|Kim]] טוען שמודלי TAM ממוקדי-אימוץ מתייחסים לשימוש כהחלטה יציבה, בעוד שימוש יעיל בבינה מלאכותית הוא תהליך מתמשך של שיפוט, מחיקה, וקליטה סלקטיבית — ממסגר מחדש את [[ai-literacy|אוריינות AI]] כיכולת רגולטורית ו[[critical-thinking|חשיבה ביקורתית]] ולא כקבלה.
+- **רצף הקבלה יכול להתהפך אחרי האימוץ, אך התוצאה נשארת תפיסתית.** בסקר חתך של 467 [[undergraduate-education|סטודנטים לתואר ראשון]] בהנדסה שנותח במידול משוואות מבניות מבוסס-שונות משותפת, [[de-la-cruz-ai-adoption-supported-learning-2026|De La Cruz Mendoza ואח', 2026]] מצאו ששימוש מבוסס ב-AI נקשר לתועלת נתפסת ב-0.935, תועלת נתפסת למעורבות ב-0.521, ומעורבות לביצוע אקדמי נתפס ב-0.257, עם קשר עקיף סדרתי של 0.093. תדירות השימוש נשאה את הקשר הכולל הגדול ביותר לביצועים נתפסים (0.558), ו-91.7 אחוז מהשונות המוסברת היא שונות בדירוג עצמי בן שלושה פריטים שנאסף באותה ישיבה. נתיב ה-0.935 הוא גם האזהרה של המאמר עצמו: יחס הטרוטריט–מונוטריט של 0.908 פירושו ששני המבנים בקושי נבדלים, ולכן המודל נקרא כאיך שהערכות מתכנסות סביב כלי שסטודנטים כבר משתמשים בו, ולא כמש שהשימוש עושה להישג.
 
 הוספת יכולת ממשפחת [[tpack|TPACK]] לצד מסגרות אמונה כמו תיאוריית ההתנהגות המתוכננת כמנבאים מקבילים מזמינה חפיפת מבנים ומשאירה את הסדר הסיבתי של יכולת, גישה ושליטה לא-מוחלט; מודל היכולת–ההחלטה במקום זאת ממקם יכולת AI-TPACK במעלה הזרם של הגישה ושליטה ההתנהגותית הנתפסת ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
@@ -131,6 +132,14 @@ TOE מעצבת אימוץ כמושפע מהקשרים הטכנולוגי, האר
 **ציפיית ביצועים יכולה לשאת יחס שמחקר הקבלה קורא ככוונת שימוש.** במחקר של [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]] ציפיית ביצועים ניבאה אמון-יתר ב-AI ב-B = 0.6107 והייתה המתווך הראשון שדרכו מסוגלות עצמית, מוטיבציה פנימית ו[[motivation|מוטיבציה חיצונית]] הגיעו לאמון-יתר. הנתיב העקיף של הציפייה בלבד היה חיובי לכל שלושת המנבאים, 0.1355 (95% CI [0.0542, 0.2330]) למסוגלות עצמית, ולכן הציפייה לא רק ניבאה האם סטודנטים ישתמשו בכלי.
 
 בסקר של 521 סטודנטים לתואר ראשון במנהל עסקים במצרים, [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen et al. (2026)]] מצאו את הגישה כנתיב החזק ביותר לכוונה ואת החרדה כקשורה חיובית לקלות שימוש נתפסת — מה שהמחברים קוראים כהקשרי, ולא כהיפוך כללי.
+
+הרחבה אחת מ-2026 מוסיפה מנבא שלמשפחת המודלים אין לו מקום: סביבת המארח. בקרב 245 סטודנטים סינים בינלאומיים בבריטניה, כוונת המשך נחזה על ידי שביעות רצון ותועלת נתפסת, כפי שהמודל מצפה, וגם ישירות על ידי [[anxiety-and-stress|לחץ אקדמי]], חסרי-מספיקות לשונית ובידוד חברתי, שהוזנו כנתיבים עצמאיים בלי תיווך דרך אישוש. עומס ושביעות רצון הם מחוברים נפרדים, ולכן הכוונה יכולה לעלות בעוד הכלי אינו נשפט טוב יותר ([[zou-continuance-intention-speaking-practice-ai-2026|Zou ואח', 2026]]).
+
+מדד אימוץ יכול להיות בעל התאמה טובה וריק מהתוצאה שהוא נראה כמסביר. בסקר של 1,828 סטודנטים באוניברסיטה סינית, [[liu-genai-learning-satisfaction-chain-mediation-2026|Liu ועמיתיו]] מצאו שלאוריינטציית אימוץ GenAI לא היה נתיב ישיר לשביעות רצון מלמידה, נתיב שנאמד ב-0.039 ולא מובהק, לעומת אפקט כולל של 0.834. הקשר עבר דרך הימנעות מסיכון AI ולמידה עצמית מוסדרת, ודרך שרשרת סדרתית בין השניים. עבור מחקר הקבלה המשמעות היא שמכשיר מאומת יכול לחזות אימוץ של טכנולוגיה בעוד שאינו אומר דבר על מה הטכנולוגיה עושה ללמידה, משום שהמתווכים נושאים את כל האפקט ומבנה הקבלה אינו נושא ממנו דבר.
+
+**מסוגלות עצמית ואמון יכולים לגבור על מנבאי UTAUT הקלאסיים.** בסקר דו-מחזורי של 349 סטודנטים בני דור Z באוניברסיטה במלזיה, Rosli ועמיתיו הוסיפו [[self-efficacy|מסוגלות עצמית]] ו[[trust|אמון]] נתפס ל-UTAUT. מסוגלות עצמית הייתה המנבא החזק ביותר של כוונה התנהגותית (β = 0.362), לפני ציפיית ביצועים (0.292) ואמון (0.141), בעוד השפעה חברתית (0.041) וציפיית מאמץ (0.163) לא היו מובהקות ([[rosli-genz-ai-adoption-self-efficacy-trust-2026|Rosli ואח', 2026]]). הכוונה נבאה שימוש ב-0.739, והמודל הסביר 75.1% מהכוונה ו-54.5% מהשימוש. מגדר לא תיווך אף נתיב שנבדק; תחום הלימוד תיווך את ציפיית הביצועים ואת האמון, ושניהם היו חזקים יותר בקרב סטודנטים שאינם מהנדסים.
+
+טענת התיווך של ניסיון במאמר חלשה יותר מהנרטיב שלו — כמה מערכי p של הבדלי קבוצה בטבלה של המאמר עצמו עוברים את הספים המקובלים — והעיצוב החתכי אינו יכול לומר אם מסוגלות ואמון מייצרים שימוש או שהשימוש מייצר אותם. עבור משפחת המודלים, התוספת השימושית אינה עוד מקדם נתיב אלא תזכורת שאימוץ יכול להיות מונע על ידי הביטחון של הלומד ופרקטיקות הנתונים של המוסד, ולא רק על ידי תועלת נתפסת.
 
 ## תפיסות מוטעות נפוצות
 

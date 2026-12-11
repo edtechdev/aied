@@ -1,7 +1,7 @@
 ---
 title: 교육 패턴
 created: "2026-09-30T16:20:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,7 @@ connected_resources: [learning-design-wiki]
 
 온라인 데이터베이스 강좌의 13명 학생을 대상으로 한 사전-사후 연구는 7점 만점에 4.25에서 6.83으로 상승했습니다(t(12) ≈ 5.10, p < .001, d = 1.49). 의도적 AI 실패 사례에 기반한 주간 비평-정교화 주기를 사용했으나, 통제 집단이 없어 그 향상을 [[curriculum-design|교육과정]]이나 교사와 분리할 수 없습니다([[pedagogy-ai-mistakes|Hosseini, 2026]]). 72개의 컴퓨팅 교육 연구에 대한 [[meta-analysis-systematic-review|체계적 검토]]는 오류 분석이 *뚜렷한 역량*임을 보고합니다: 학생들은 전통적 프로그래밍 시험 과제보다 LLM 생성 코드를 수정하는 데 유의하게 더 나쁘게 수행했습니다([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). 지식 베이스의 어떤 문서도 오류가 담긴 예시 수업 그 자체의 통제된 시험을 보고하지 않습니다.
 
-### 자기 설명이 있는 해설 예시
+### 자기 설명이 있는 [[worked-examples|해설 예시]]
 
 **증거: 혼재. 두 절반이 갈라진다.** 해설 예시는 완성해야 할 누락된 정당화나 찾아야 할 오류와 함께 제시되고, 학생은 그것을 완성하거나 수리하고, 자신의 추론을 설명하며, 그다음 문제를 시도합니다.
 
@@ -178,7 +178,7 @@ AI가 유능한 산출물을 생산할 수 있기 때문에, 이 패턴들은 �
 ## 맥락과 분야
 
 패턴이 맥락에 요구하는 것을 결정하며, 여러 패턴은 한 설정에서만 검증되었습니다:
-통합 추정치는 그 의존성을 [[quantitative-research|정량적]]으로 만듭니다. 35개의 실험 및 준실험 연구와 175개의 효과 크기에 걸쳐, 생성형 AI가 학부 [[learning-gains|학업 수행]]에 미친 통합 효과는 g = 0.46이었고 교수 모형이 그것을 조절했습니다(Q = 14.63, p = 0.001). 뒤집힌 교실은 효과 크기 7개에서 g = 1.96에 도달했고, 전통적 교실은 g = 0.46, [[self-directed-learning|자기주도 학습]]은 g = 0.26이었습니다([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). 개입 기간도 그것을 조절했으며, 학업 수행 효과는 0~4주에서 g = 5.07이었다가 12주를 넘으면 g = 0.01로 떨어졌습니다. 저자들은 매우 큰 단기 추정치를 일반화 가능한 것이 아니라 서술적인 것으로 다루므로, "교수에서의 AI"에 대한 효과 크기는 하나의 설계에 관한 주장이며, 여기의 패턴들은 그 설계들입니다.
+통합 추정치는 그 의존성을 [[quantitative-research|정량적]]으로 만듭니다. 35개의 실험 및 준실험 연구와 175개의 효과 크기에 걸쳐, 생성형 AI가 [[undergraduate-education|학부생]]의 [[learning-gains|학업 수행]]에 미친 통합 효과는 g = 0.46이었고 교수 모형이 그것을 조절했습니다(Q = 14.63, p = 0.001). 뒤집힌 교실은 효과 크기 7개에서 g = 1.96에 도달했고, 전통적 교실은 g = 0.46, [[self-directed-learning|자기주도 학습]]은 g = 0.26이었습니다([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). 개입 기간도 그것을 조절했으며, 학업 수행 효과는 0~4주에서 g = 5.07이었다가 12주를 넘으면 g = 0.01로 떨어졌습니다. 저자들은 매우 큰 단기 추정치를 일반화 가능한 것이 아니라 서술적인 것으로 다루므로, "교수에서의 AI"에 대한 효과 크기는 하나의 설계에 관한 주장이며, 여기의 패턴들은 그 설계들입니다.
 
 - **온라인과 비동기.** 인출과 간격, 소크라틱 변형들, 자기 설명이 있는 해설 예시, 프롬프트 비계화된 사용, 비동기 [[oral-assessment|구술 평가]], 가르치며 배우기 배포들. 비동기 설정은 *순서화*를 부담 지우게 만듭니다. 왜냐하면 시스템은 학생이 먼저 시도했는지 볼 수 없기 때문입니다.
 - **대면과 혼합.** [[productive-failure|생산적 실패]], 오류 분석, 뒤집힌 변형들, 구술 코드 검토, 각본화된 협력, 개념 변화 연구들. 강의 시간은 종종 대체가 아니라 재배치됩니다. 구술 검토 패턴에서 강의가 영상으로 옮겨가 강의 시간이 인터뷰를 담당할 수 있게 되었습니다.

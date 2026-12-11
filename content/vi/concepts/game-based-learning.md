@@ -1,13 +1,13 @@
 ---
 title: "Học tập dựa trên trò chơi (Game-Based Learning)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:51:43-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: "concepts/game-based-learning"
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -42,6 +42,7 @@ GBL được neo vào các lý thuyết về [[motivation|động lực]], [[stu
 
 - **Hiệu quả của AI-GBL:** Một [[meta-analysis-systematic-review|phân tích tổng hợp]] bao gồm 55 nghiên cứu về học tập dựa trên trò chơi có hỗ trợ AI báo cáo những cải thiện về kiến thức, động lực nội tại và sự tham gia cảm xúc, dù chỉ 4 nghiên cứu (7%) đạt ngưỡng Chất lượng cao của nó và chỉ 4 (7%) là [[rct|RCT]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]). Hiệu quả phụ thuộc vào việc căn chỉnh cơ chế AI với một [[learning-theories|lý thuyết học tập]] được nêu rõ.
 
+- **Các mô hình được học hiếm khi khép vòng lặp, và thử nghiệm sạch thì vô hiệu.** Một tổng quan PRISMA trên 49 nghiên cứu về học máy trong trò chơi phát hiện phần lớn mô hình chỉ dự đoán lối chơi — năm trong 31 mô hình được thẩm định ở cấp người học, hai mô hình dùng một chính sách được học — và thử nghiệm ngẫu nhiên lớn nhất của nó nâng tiến độ trò chơi (5.60 so với 4.49 màn) mà không nâng lợi ích học tập (6.60 so với 6.87 điểm, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda và cộng sự, 2026]]).
 - **[[generative-ai|GenAI]] như tác giả của trò chơi, không phải người chơi:** [[xie-genai-mystery-game-legal-education-2026|Xie và cộng sự (2026)]] cho một mô hình soạn bảy nhân vật và tư liệu tự sự cho một trò chơi nhập vai trinh thám ngoại tuyến, và trò chơi sau đó vượt qua bài giảng của chính giảng viên đó trong một thử nghiệm ngẫu nhiên 42 người mỗi nhánh (partial *η*² = 0.566). Sinh viên không bao giờ dùng AI, nên hiệu ứng thuộc về hình thức.
 
 - **Sinh viên như nhà thiết kế trò chơi thay vì người chơi:** [[karampa-students-game-designers-ai-literacy-2026|Karampa và cộng sự (2026)]] cho 22 học sinh tiểu học từ 8 đến 12 tuổi thiết kế một trò chơi board escape tăng cường về thông tin sai lệch, xếp chồng [[project-based-learning|học tập dựa trên dự án]] với [[design-thinking|tư duy thiết kế]] và khuôn khổ escape room Room2Educ8. Điểm [[ai-literacy|năng lực AI]] tổng hợp trên một bảng hỏi DigComp 3.0 gồm 20 mục tăng từ 3.684 lên 4.309 trên thang 5 điểm, t(21) = −21.086, p < .001, với cả năm lĩnh vực năng lực đều cải thiện. Lớp học tạo ra 11 đề xuất bằng prompt AI và hợp nhất chúng thành một trò chơi có thể xây dựng được. [[self-report-measures|Tự báo cáo]], một lớp học, và không có nhóm đối chứng.
@@ -49,6 +50,8 @@ GBL được neo vào các lý thuyết về [[motivation|động lực]], [[stu
 - **Tách AI thành một huấn luyện viên đối thoại và một cỗ máy điều chỉnh độ khó.** Một môi trường Roblox tăng cường AI cho tư duy tính toán bậc trung học phổ thông ghép một nhân vật phi người chơi GPT-4, giới hạn ở hai đến ba câu và bị cấm đưa ra đáp án, với một cỗ máy dựa trên luật đặt độ khó theo thời gian giải và tỷ lệ lỗi ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]]).
 
 - **Escape room với một chatbot trong trò chơi.** Một công trình xây dựng hai tháng tạo ra một escape room 3D trên trình duyệt cho an ninh mạng K-12, với một bảng GPT-4o nhúng vào như một robot mà học sinh có thể hỏi; giáo viên tham gia vòng lặp thứ hai và bịt một lối tắt trong chuỗi câu đố ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]]).
+
+- **Chuẩn, chứ không phải trò chơi, có thể là đơn vị sinh.** Ashley (2026) đề xuất khuôn khổ Standards-to-Simulation: Perplexity AI nạp một sổ tay chuẩn bị chứng chỉ của bang và sinh ra các mục nháp được gắn thẻ theo năng lực và mức độ tri thức, Gemini Notebook dựng lại bộ đã được thẩm định thành ghi chú học tập, podcast hai giọng và kịch bản video, và các tài sản được xuất sang Kahoot, Genially hoặc một kịch bản thực tế hỗn hợp ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). Khẳng định nói về việc sản xuất chứ không phải việc chơi — thời gian của giảng viên chuyển từ soạn mục sang thẩm định chúng, với mỗi mục được giữ truy nguyên về một bản thiết kế cấp phép. Đây là một khuôn khổ khái niệm không có nhóm thuần tập và không có thước đo kết quả, nên nó không nói gì về việc các trò chơi tạo ra có dạy tốt hơn một sổ tay ôn tập tĩnh hay không.
 
 Một vòng đoán có thể dạy những gì mà việc viết một prompt đơn thuần không dạy được. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo và Driscoll (2026)]] xây dựng PicPrompt, trong đó một người chơi viết một prompt để một mô hình văn bản-thành-hình ảnh kết xuất và những người còn lại quanh bàn đoán prompt gốc trước khi bình chọn cho nỗ lực gần đúng nhất, và chạy nó với 22 học sinh từ lớp 2 đến lớp 9 tại một địa điểm học tập phi chính quy. Viết một prompt và nhìn thấy hình ảnh dạy quan hệ nhân quả, nhưng đoán prompt của người khác từ hình ảnh mới là chỗ cách đọc của người xem hóa ra không phải ý định của người viết, và đó chính là thứ khiến việc chọn từ và tính cụ thể trở nên quan trọng. Kiến thức tự đánh giá về viết prompt tăng từ 2.23 lên 2.73 trên thang bốn điểm (p = .118, d = 0.35), và tỷ lệ những người chưa từng viết prompt giảm từ 8 trên 22 xuống còn 1.
 

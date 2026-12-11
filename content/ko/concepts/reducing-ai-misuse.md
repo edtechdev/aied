@@ -1,7 +1,7 @@
 ---
 title: AI 오용의 감소
 created: "2026-08-12T19:13:02-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 이 개념은 AI의 오용이 지속 가능한 학습을 적극적으로 해친다는 근거 위에 놓여 있습니다 — [[ai-misuse-learning-harm|AI 오용의 학습 피해]]에 기록된 성과-학습 격차 — 당장의 성과를 부풀리는 한편 말입니다. 따라서 개입은 그 해의 메커니즘을 겨냥합니다. 답 복사, [[cognitive-offloading|인지적 외주화]], 동기의 잠식, 학습의 대체입니다. 그것들은 상호 배타적이지 않습니다. 견고한 접근은 구조적 바닥과 교육적 역량 구축을 결합합니다.
 
-오용이 형성되는 메커니즘에는 이제 측정된 연쇄가 있습니다. [[guo-overreliance-genai-feedback-2026|Guo and Dong(2026)]]은 학부생 600명을 설문하고, 낮은 모니터링 집단에서 인식된 인지 부하가 인지적 오프로딩을 β = 0.844로, 높은 집단에서 β = 0.840으로 예측함을 발견했습니다. 이어 오프로딩은 AI 피드백에 대한 과도한 의존을 각각 β = 0.396과 β = 0.506으로 예측했고, 간접 효과는 0.335 [0.069, 0.611]과 0.426 [0.149, 0.648]이었습니다. 부하가 과도한 의존을 직접 예측하기도 했으므로(β = 0.560과 0.419), 오프로딩은 부분 매개자이며, 구조적 지렛대가 공격할 수 있는 선행 요인은 부하 그 자체입니다.
+오용이 형성되는 메커니즘에는 이제 측정된 연쇄가 있습니다. [[guo-overreliance-genai-feedback-2026|Guo and Dong(2026)]]은 [[undergraduate-education|학부생]] 600명을 설문하고, 낮은 모니터링 집단에서 인식된 인지 부하가 인지적 오프로딩을 β = 0.844로, 높은 집단에서 β = 0.840으로 예측함을 발견했습니다. 이어 오프로딩은 AI 피드백에 대한 과도한 의존을 각각 β = 0.396과 β = 0.506으로 예측했고, 간접 효과는 0.335 [0.069, 0.611]과 0.426 [0.149, 0.648]이었습니다. 부하가 과도한 의존을 직접 예측하기도 했으므로(β = 0.560과 0.419), 오프로딩은 부분 매개자이며, 구조적 지렛대가 공격할 수 있는 선행 요인은 부하 그 자체입니다.
 
 ## 왜 구조적 수단이 가장 중요한가
 

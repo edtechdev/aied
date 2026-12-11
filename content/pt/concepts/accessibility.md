@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Acessibilidade
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -90,4 +90,4 @@ Um vídeo com legendas precisas e uma transcrição corretamente marcada é *ace
 - **"Um recurso de acessibilidade que parece pior é pior."** Sobreposições listradas **degradaram a extração ao máximo (+35,9% de erro de caractere, +38,3% de erro de palavra)**, e ainda assim **quatro especialistas em tipografia e desenho julgaram as listras verticais legíveis**, enquanto os padrões diagonais falharam. Legibilidade de máquina e legibilidade humana são medidas separadas, e otimizar uma pode prejudicar a outra. Alegações de acessibilidade precisam declarar para qual leitor são feitas.
 - **"Acessibilidade significa acomodação."** Uma revisão de escopo de **40 estudos** de tecnologias assistivas digitais para estudantes neurodivergentes constatou que **28 condicionavam a participação a um diagnóstico formal**. Esse é um modelo condicionado ao diagnóstico, e ele exclui todo aprendiz que tem necessidades e não tem rótulo — o oposto do desenho universal.
 - **"Efeitos médios resolvem a questão."** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]] fazem uma meta-análise de **29 estudos** e encontram um efeito positivo médio, que é real e também não diz nada sobre qual ferramenta para qual necessidade. A média entre intervenções heterogêneas não é uma recomendação.
-- **"Velocidade e imediatez são conveniências."** Num estudo de caso qualitativo com **21 graduandos com deficiência visual** em três universidades palestinas, os aprendizes enquadraram a imediatez como **requisito fundamental de acessibilidade, e não como conveniência**. O que parece uma gentileza de fora é uma precondição para a participação.
+- **"Velocidade e imediatez são conveniências."** Num estudo de caso qualitativo com **21 [[undergraduate-education|graduandos]] com deficiência visual** em três universidades palestinas, os aprendizes enquadraram a imediatez como **requisito fundamental de acessibilidade, e não como conveniência**. O que parece uma gentileza de fora é uma precondição para a participação.

@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [matt-pocock-skills, context-aideatext]
 contributors: [editor]
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
 connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 created: "2026-12-02T01:55:16-05:00"
-updated: "2026-12-02T01:55:16-05:00"
+updated: "2026-12-10T23:05:13-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -56,6 +56,8 @@ updated: "2026-12-02T01:55:16-05:00"
 แนวทางแบบโสกราตีสเป็นรูปธรรมโดยตรงของหลักการจาก[[llm-training-and-fine-tuning|EduQwen]] : **ให้รางวัลกับ "การชี้นำ" มากกว่า "การตอบ"** อย่างไรก็ตาม การปรับเทียบแบบโสกราตีสในเวลาเรียลไทม์นั้นยากกว่าครูสอนบนกระดาษ : EduQwen ปรับให้เหมาะกับการชี้นำที่ถูกต้องบน[[benchmark|ชุดทดสอบ]]แบบเลือกตอบ ขณะที่ติวเตอร์แบบโสกราตีสสด ๆ ต้องตัดสินใจว่า*เมื่อใด*ควรชี้นำ *เมื่อใด*ควรให้คำใบ้ และ*เมื่อใด*ควรตอบ — โดยอิงสัญญาณของนักเรียนในเวลาเรียลไทม์ [[affective-tutoring|สภาวะทางอารมณ์]]เป็นตัวกำกับที่สำคัญ : นักเรียนที่หงุดหงิดอาจต้องการคำตอบตรงสั้น ๆ ก่อนกลับสู่โหมดโสกราตีส รูปแบบที่เข้มงวดกว่าถอดการสอนออกไปทั้งหมด : ตัวแทนวิชาฟิสิกส์เบื้องต้นที่ถามเท่านั้นขอให้นักเรียนปกป้องการคาดการณ์ที่ถูกต้องต่อตัวแปรที่เปลี่ยนไปหนึ่งตัว (การตรวจจับถ้ำ) และคงให้ข้อความหลังคำตอบที่ถูกต้องแยกไม่ออกจากข้อความหลังคำตอบที่ผิด ([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]])
 
 การออกแบบคำใบ้มีรูปแบบที่มีบันทึกไว้ในอีกโดเมนหนึ่ง ในภารกิจแก้ไขภาษาที่สองกับนักศึกษามหาวิทยาลัย 58 คนในระดับ CEFR A1–B1 การออกแบบให้คำใบ้แบบชี้นำและกำหนดให้ผู้เรียนอนุมานการแก้ไขเองแทนที่จะได้รับมัน ([[lukesova-clue-before-correction-2026|Lukešová และ Jennings, 2026]]) ภาระการรู้คิดที่ลดลงและเส้นทางการแก้ไขเฉพาะบุคคลถูกรายงานเป็นหลักสำหรับผู้เรียนที่มีความรู้เดิมพอจะลงมือกับคำใบ้ และความลึกของข้อเสนอแนะผันแปรตามว่าผู้เรียนพรอมต์ได้ดีเพียงใด การระงับการแก้ไขจึงมีพื้นขั้นต่ำของระดับความสามารถ ซึ่งเป็นปัญหาการปรับเทียบในรูปแบบที่งานศึกษาหนึ่งสามารถวัดได้
+
+ชั้นเชิงบทสนทนาสามารถถูกจำกัดให้อ้างอิงหลักฐานแทนการยืนยัน: เมื่อ ETQ-AI เชิญครูให้โต้แย้งกับข้อคำถามที่มีความเข้าใจผิด การไม่เห็นด้วยคือการตอบสนองที่ตั้งใจไว้ และการยืนหยุดโต้แย้งคือสิ่งที่สำคัญ ([[etq-ai-conversational-teacher-training-2026|Miranda และ Calvani, 2026]])
 
 ## หลักฐานประสิทธิผล
 
@@ -92,7 +94,7 @@ updated: "2026-12-02T01:55:16-05:00"
 
 ความซื่อตรงต่อการออกแบบไม่ได้รับประกันจากการตั้งค่า : ผู้ช่วย ISLE ที่ตั้งค่าเฉพาะงานคืนลำดับการทดสอบก่อนการคาดการณ์ที่นักเรียนสลับไว้ได้ แต่เมื่อถูกกดดันให้ "บอกมาตรง ๆ" ว่าน้ำหนักใดมากกว่า มันกลับสร้างค่ามวลที่ไม่มีใครวัดไว้ ซึ่งก้าวข้ามจากการถามไปสู่การกุข้อมูล ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino และ Damiani (2026)]])
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan และคณะ (2026)]] ทำแผนผังกระบวนการทำงานแบบโสกราตีสด้วย GenAI แปดขั้นในรายวิชาปริญญาตรีหนึ่งรายวิชา และพบว่า 22 จาก 45 บันทึกสะท้อนคิดมีภาษาทางอภิปัญญาอย่างชัดเจน ขณะที่คะแนนของแต่ละขั้นสูง แต่ไม่มีการวัดผลลัพธ์การเรียนรู้ใด ๆ
+[[mikaelyan-socratic-challenger-2026|Mikaelyan และคณะ (2026)]] ทำแผนผังกระบวนการทำงานแบบโสกราตีสด้วย GenAI แปดขั้นในรายวิชา[[undergraduate-education|ระดับปริญญาตรี]]หนึ่งรายวิชา และพบว่า 22 จาก 45 บันทึกสะท้อนคิดมีภาษาทางอภิปัญญาอย่างชัดเจน ขณะที่คะแนนของแต่ละขั้นสูง แต่ไม่มีการวัดผลลัพธ์การเรียนรู้ใด ๆ
 
 ## หลักฐานจากงานวิจัย
 

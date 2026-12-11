@@ -6,7 +6,7 @@ confidence: high
 methods: [research-methods-aied]
 contributors: [editor]
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T21:22:41-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -36,7 +36,7 @@ updated: "2026-12-01T19:02:18-05:00"
 
 Psychologia rozwojowa leży pod kilkoma sąsiednimi pojęciami, nie będąc żadnym z nich. [[cognitive-psychology|Psychologia poznawcza]] wyjaśnia mechanizmy (pamięć roboczą, obciążenie, stronniczość, wydobywanie), ale nic nie mówi o tym, jak te mechanizmy zmieniają się z wiekiem. [[early-childhood-elementary-ai-education|Edukacja wczesnoszkolna]] to strona poziomu: obejmuje przedszkole i szkołę podstawową jako konteksty, a jej nota zakresu mówi wprost, że jej zagadnienia są rozwojowo specyficzne, nie dostarczając opisu rozwojowego. [[parents-and-families|Rodzice i rodziny]] obejmują dom jako kontekst. Żadne z nich nie traktuje samego rozwoju jako ramy wyjaśniającej: powodu, dla którego projekt pasujący do jednej grupy wiekowej zawodzi w innej, i powodu, dla którego twierdzenia o długoterminowych skutkach dla rozwijającego się umysłu są tak trudne do postawienia.
 
-Ta rama ma większe znaczenie w edukacji z SI niż w większości dziedzin, bo narzędzia SI są zwykle oceniane na dorosłych, a potem wdrażane w dół. Chatbot testowany ze studentami trafia do 12-latka przez licencję szkolną; aplikacja do generowania opowieści projektowana dla początkujących czytelników trafia do klas; zabawki SI wchodzą w zabawę, zanim ktokolwiek zapytał, co robią z zabawą. Przeglądy dochodzą do tego samego wniosku z różnych stron: dowody rozwojowe są cienkie, mechanizmy są wiarygodne, a wskazówki powstają przed badaniami.
+Ta rama ma większe znaczenie w edukacji z SI niż w większości dziedzin, bo narzędzia SI są zwykle oceniane na dorosłych, a potem wdrażane w dół. Chatbot testowany z [[undergraduate-education|studentami]] trafia do 12-latka przez licencję szkolną; aplikacja do generowania opowieści projektowana dla początkujących czytelników trafia do klas; zabawki SI wchodzą w zabawę, zanim ktokolwiek zapytał, co robią z zabawą. Przeglądy dochodzą do tego samego wniosku z różnych stron: dowody rozwojowe są cienkie, mechanizmy są wiarygodne, a wskazówki powstają przed badaniami.
 
 ## Etapy i zdolności jako ograniczenia projektowe
 
@@ -49,6 +49,8 @@ Ryzykiem w każdym takim schemacie jest to, że przedziały stają się zgrubnym
 ## Funkcje wykonawcze jako konstrukt operacyjny
 
 Tam, gdzie dowody stają się konkretne co do mechanizmu, zwykle trafiają na funkcje wykonawcze: procesy, które planują, hamują, przełączają i utrzymują informację wystarczająco długo, by jej użyć. Pytanie rozwojowe brzmi, które z nich wspiera dane narzędzie i czy wsparcie trwa dłużej niż narzędzie. Rozdzielenie kompensacji, rusztowania i rozwoju przez Vasileiou i współpracowników jest najostrzejszym sformułowaniem tego rozróżnienia, a opis zależności u nastolatków autorstwa Klarina nazywa tryb porażki: wypierane zdolności wciąż się formują. Konstrukt, jego pomiar i dowody zależności mają teraz własną stronę, [[executive-function|funkcje wykonawcze]].
+
+To, czy chatbot rozwija zdolność, czy tylko ją rusztuje, pozostaje w większości nierozstrzygnięte: z badań, które pewien przegląd zachował na temat treningu funkcji wykonawczych z chatbotem, prawie wszystkie mierzyły przyrosty natychmiast lub na trenowanym zadaniu, a najdłuższa obserwacja, jaką którekolwiek z nich przeprowadziło, trwała miesiąc ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). Przyrostu zmierzonego na końcu treningu nie da się odróżnić od dobrze rusztowanego wykonania.
 
 ## Okres dorastania jako odrębny przypadek
 

@@ -1,6 +1,7 @@
 ---
 title: Tathmini ya AIEd
 created: "2026-10-13T04:44:00-04:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -106,6 +107,7 @@ Viwango vilivyowekwa kwa muktadha vinahitajika: [[zhang-tutormoments-2026|Zhang 
 - **Vitu vya tathmini ya viwekeo vyaanviswe na kujifunza kupimwa, si mbadala.** Viwango vya uwezo wa kufundisha, rubriki za mbinu za kufundisha za mazungumzo na ucheleweshaji wa mwalimu vinapaswa kuthibitishwa dhidi ya faida halisi za kujifunza badala ya kuchukuliwa kama mbadala wao, na ucheleweshaji yenyewe ni mhimili wa tathmini kwa sababu huunda iwapo wanafunzi wanashiriki kabisa ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al., 2026)]]).
 - **Ramani ya bibliometriki inaweza kufichua kile utamaduni wa tathmini unachozawadia.** Katika machapisho 1,403 ya elimu ya matibabu, kazi zinazotajwa zaidi zilipima uwezo wa mifano, hasa utendaji wa ChatGPT katika mitihani ya leseni, wakati masomo ya [[governance|utawala]] yalibaki nyuma, hivyo waandishi wanatoa wito wa tathmini ya kimajaribio ya miundo ya utawala badala ya majaribio zaidi ya uwezo ([[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram et al. (2026)]]).
 - **Tathmini za uamuzi wa wataalam zinahitaji hesabu yao wenyewe ya uaminifu.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] waliwapa wataalam 25 wenye kulingana na taaluma kupima video 92 za [[video-education|hotuba]] zilizozalishwa dhidi ya rubriki iliyoegemezwa kwenye 'ubora wa hotuba ya kawaida ya [[online-teaching-and-learning|MOOC]],' wakihukumu 87% katika au juu ya kiwango (wastani 3.42 ya 5). Kila video ilipimwa mara moja na mkaguzi mmoja (k = 1), hivyo ubuni unasambaza jopo katika corpus kwa gharama ya takwimu ya makubaliano kati ya wapimaji; mfano wa kuingilia kwa nasibu ulihusisha takribani 35% ya tofauti iliyobaki kwa mkaguzi (ICC = 0.35) na karatasi inaripoti vipindi vilivyokusanywa kwa mkaguzi badala ya kiwango kimoja cha usahihi. Tathmini iliyojengwa juu ya uamuzi wa wataalam ni imara tu kama uchanganuzi wa uaminifu unaochapisha.
+- Jopo pia linaweza kukubaliana kwa kukataa kuhukumu. Wafanyakazi watatu wa kitaaluma katika taasisi moja ya elimu ya juu ya New Zealand walipima uainishaji nane wa kazi za kufundisha kwa ajili ya mfumo, wakirudisha makubaliano ya jumla ya 83.33% na kappa ya Fleiss ya 0.73. Hesabu ya pembezoni zilizowekwa ilichukulia "sikubali wala sikatai" yao ya pamoja kuhusu ngazi za pamoja za mfumo kama makubaliano, kwa hivyo kiungo kisichotatuliwa kilipandisha takwimu badala ya kuipunguza. Kwa wapimaji watatu, muda wa 95% unaenda kutoka 0.41 hadi 1.00, ukivuka kutoka makubaliano ya wastani hadi karibu kamili, kwa hivyo takwimu hiyo inathibitisha kuwa aina zilisomeka, si kwamba uainishaji ni sahihi ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Dhana Potofu za Kawaida
 

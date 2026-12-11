@@ -1,6 +1,7 @@
 ---
 title: Jumuiya ya Uchunguzi
 created: "2026-10-13T06:18:00-04:00"
+updated: "2026-12-10T22:36:09-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -9,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -61,7 +62,7 @@ GenAI inazua dhana kwamba viashiria vya uwepo vinaweza kuhusishwa zaidi na wanao
 
 Mapitio ya upeo ya masudio 21 yaligundua ushahidi usio sawa katika uwepo watatu: uwepo wa kijamii ulichunguzwa katika masudio 13, wa kiakili katika 10, na wa kufundisha katika 5 tu, na kila utafiti wa uwepo wa kufundisha uliuchunguza pamoja na uwepo mwingine. Uwepo wa kiakili ulijikita katika uchunguzi na muunganisho, suluhisho lilikuwa dhahiri kidogo zaidi, na miundo ya majadiliano au ya kazi ilifungamana na uwepo wa kiakili wakati mawakala wa kielimu na miundo ya kujieleza kijamii ilifungamana na uwepo wa kijamii ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
 
-Ushahidi wa mtandao wa kiushahidi sasa upo chini ya madai haya: katika majaribio ya karibu ambapo wanafunzi 63 wa Kichina (33 na, 30 bila chatbot ya GPT-4o mini) walitia alama masomo yaliyoshirikiwa kwenye CollaboRead katika kazi tano za kila wiki. [[network-analysis|Uchanganuzi wa mtandao wa maarifa]] ulionyesha darasa lililosaidiwa linaunganisha uwepo wa kijamii na muunganisho na suluhisho wakati darasa la kudhibiti liliunganisha uwepo wa kijamii na kuchochea na uchunguzi (X-axis U = 25.00, p = 0.01, r = 1.00; Y-axis U = 13.00, p = 1.00, r = 0.04). Ushiriki wa kiakili na wa kihisia [[self-report-measures|ulioripotiwa na mwenyewe]] ulikuwa wa juu zaidi katika darasa lililosaidiwa. Uwepo kisha hutofautika ndani ya hali badala ya kati yao: vikundi vya mafanikio ya juu vilizindua maombi 1407 ya maoni katika alama 2319 (60.7%) dhidi ya 737 katika 2167 (34.0%) katika kikundi cha mafanikio ya chini, ambacho kilibaki katika mzunguko wa kujirejelea na kulitumia kwa udhaifu ngazi za msaada.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+Ushahidi wa mtandao wa kiushahidi sasa upo chini ya madai haya: katika jaribio la nusu ambapo [[undergraduate-education|wanafunzi 63 wa shahada ya kwanza]] wa Kichina (33 na, 30 bila chatbot ya GPT-4o mini) walitia alama masomo yaliyoshirikiwa kwenye CollaboRead katika kazi tano za kila wiki. [[network-analysis|Uchanganuzi wa mtandao wa maarifa]] ulionyesha darasa lililosaidiwa linaunganisha uwepo wa kijamii na muunganisho na suluhisho wakati darasa la kudhibiti liliunganisha uwepo wa kijamii na kuchochea na uchunguzi (X-axis U = 25.00, p = 0.01, r = 1.00; Y-axis U = 13.00, p = 1.00, r = 0.04). Ushiriki wa kiakili na wa kihisia [[self-report-measures|ulioripotiwa na mwenyewe]] ulikuwa wa juu zaidi katika darasa lililosaidiwa. Uwepo kisha hutofautika ndani ya hali badala ya kati yao: vikundi vya mafanikio ya juu vilizindua maombi 1407 ya maoni katika alama 2319 (60.7%) dhidi ya 737 katika 2167 (34.0%) katika kikundi cha mafanikio ya chini, ambacho kilibaki katika mzunguko wa kujirejelea na kulitumia kwa udhaifu ngazi za msaada.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Badala ya zana, mshirika wa mazungumzo, au "uwepo wa nne" wa kubuni, GenAI inaeleweka vizuri zaidi kama **hali ya maarifa** — mvuto wa kuwepo unaobadilisha jinsi uwepo unavyotekelezwa, kuelezewa, kuthibitishwa, na kudhibitiwa kupitia matokeo yanayoonekana na mantiki zisizoonekana za data ya mafunzo, za algoriti, na za jukwaa.
 

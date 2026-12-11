@@ -1,13 +1,13 @@
 ---
 title: 心理測定論を意識したAI
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ AIシステムがますます多く応答の採点、困難度の予測、[[feed
 - **ラベルは、その名称よりも多くを、あるいは少なくを測定しうる。** 12件の[[ai-literacy|AIリテラシー]]測定ツールの55の構成概念と272の項目を埋め込むことで、ジャングル対（同じラベルで測定内容が異なる）とジングル対（異なるラベルでほぼ同一の文言）が明らかになり、信頼性がr = 0.49で回復されました。これは、構成概念の区別が項目の文言にまで持ち込まれているかを確認する、収集前の検証です（[[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al.（2026年）]]）。
 - **成果の係留を拒む依存尺度。** 省察的、慎重、無思慮、協働という4つの因子が800件の回答から現れ、異なる形の課題にも当てはまりました（CFI = .91）。課題の瞬間ごとの行動を測定し、それを良い悪いとラベル付けしません（[[genai-reliance-scale-problem-solving-2026|Hou ら（2025）]]）。
 - **潜在能力推定のパイプラインと標準設定:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al.（2026年）]]は、国家的な試験における心理測定論を意識した採点の具体的な手本を提供しています。[[rubrics|ルーブリック]]の項目スコアは直接合計されることはなく、[[item-response-theory|IRT]]モデルに入力され、その潜在能力の推定値はブックマーク標準設定法によって「熟達／熟達に近い／不十分」にカットされます。合格には少なくとも2つの領域が「熟達」、残る1つが少なくとも「熟達に近い」ことが必要です。著者らはそのパイプラインを自動化された形で再現しました（下側のカットでは少なくとも7つのルーブリック項目に正答する確率67%、上側では少なくとも10つで67%）。これにより、AIと人間の項目スコアを生の一致率ではなく、同一の判定基準に照らして比較できるようにしています。
-- **モデルは、主に一つのラベルを予測しながら較正されているように見えることがあります。** GPT-4oとGemini 2.0 Flashに153人の学部生の対話から学習スタイルの次元を推論させると、中程度の正確さが得られましたが、クラスごとの再現率はそれが支配ラベルの予測であることを示しました。直観型と全体型の学習者は過小に同定され、少数事例[[prompt-engineering|プロンプティング]]はバイアスを除くどころか増幅することがありました（[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi、Robb（2026）]]）。
+- **モデルは、主に一つのラベルを予測しながら較正されているように見えることがあります。** GPT-4oとGemini 2.0 Flashに153人の[[undergraduate-education|学部生]]の対話から学習スタイルの次元を推論させると、中程度の正確さが得られましたが、クラスごとの再現率はそれが支配ラベルの予測であることを示しました。直観型と全体型の学習者は過小に同定され、少数事例[[prompt-engineering|プロンプティング]]はバイアスを除くどころか増幅することがありました（[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi、Robb（2026）]]）。
 
 ## つながり
 

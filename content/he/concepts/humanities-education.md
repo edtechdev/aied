@@ -1,14 +1,14 @@
 ---
 title: חינוך במדעי הרוח
 created: "2026-10-12T20:40:00-04:00"
-updated: "2026-11-22T04:30:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
+technology: [generative-ai]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -63,7 +64,7 @@ connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanit
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] מצמצמים את הטענה: החיבור הנבדק כבר התכווץ לדוח של תזה וראיה, כך שמה ש-GenAI מדמה הוא ז'אנר של דוח ולא חשיבה אסאית. בקריאה משותפת, שני המחקרים אומרים שהארטיפקט הפגיע הוא זה שחשיבתו כבר הייתה צפויה וחוזרת על עצמה.
 
-גם האסטרטגיה המוסדית מתועדת. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] מתארת את אוניברסיטת לינגנן כשממקמת את עצמה מחדש כמוסד אמנויות-ליברליות מחקר-כבד בעידן הדיגיטלי, עם אוריינות GenAI חובה לתלמידי תואר ראשון וקורס חובה בשנה הראשונה המכסה מרחבים סמויים, מודלי דיפוזיה, הנחיה, כיול-עדין, הטיה ומידע-מוטעה. הטיעון הוא שהשינוי הוא אינטלקטואלי ולא טכנוצנטרי.
+גם האסטרטגיה המוסדית מתועדת. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] מתארת את אוניברסיטת לינגנן כשממקמת את עצמה מחדש כמוסד אמנויות-ליברליות מחקר-כבד בעידן הדיגיטלי, עם אוריינות GenAI חובה ל[[undergraduate-education|תלמידי תואר ראשון]] וקורס חובה בשנה הראשונה המכסה מרחבים סמויים, מודלי דיפוזיה, הנחיה, כיול-עדין, הטיה ומידע-מוטעה. הטיעון הוא שהשינוי הוא אינטלקטואלי ולא טכנוצנטרי.
 
 ## השלכות למרצים במדעי הרוח
 

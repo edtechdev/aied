@@ -1,7 +1,7 @@
 ---
 title: "Ponto de referência (Benchmark)"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 technology: [generative-ai, llm]
 assessment: [assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
 translation_of: concepts/benchmark
-source_updated: "2026-11-17T08:35:00-05:00"
+source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,7 @@ Os benchmarks servem como fundamento evidente da [[ai-education|pesquisa em IA n
 
 Os benchmarks se conectam à [[ai-ed-evaluation|avaliação de IA na educação]] e à [[assessment-validity|validade da avaliação]] — sem benchmarks rigorosos, as afirmações sobre a eficácia da [[intelligent-tutoring|tutoria com IA]] são inverificáveis. Eles também se cruzam com a [[bias-mitigation|mitigação de viés]], já que o desenho do benchmark pode codificar ou amplificar vieses. A tensão entre desempenho em benchmark e utilidade no mundo real é explorada em vários artigos, conectando-se às preocupações de [[transfer-of-learning|transferência de aprendizagem]] nas aplicações de [[generative-ai|IA generativa]].
 
+- **Benchmarks de diagnóstico expõem excesso de confiança probatória.** No [[llm-cognitive-diagnosis-handwritten-math|MathCog]], todos os 18 LLMs avaliados ficaram abaixo de F1 macro de 0,5 em 3.036 vereditos de matemática manuscrita anotados por professores, atribuindo força probatória em excesso e fabricando citações de evidência, falhas que os autores quantificam com as métricas OverAttr e FalseAttr.
 - **Quando a métrica, e não o sistema, é a falha:** o [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] pontuou BLEU-4 = 0,0000 em todas as 179 questões teóricas de exame de [[cs-education|ciência da computação]], enquanto uma [[rubrics|rubrica]] pedagógica de seis critérios deu 0,7620, porque provas logicamente equivalentes rotineiramente diferem em notação, nomes de variáveis e estratégia de prova. Uma pontuação zero diz mais sobre a sobreposição de n-grams do que sobre a qualidade da resposta, o que é o caso geral contra tratar métricas de superfície como o número de destaque para sistemas de AIED em domínios formais.
 - **Benchmarks contrafactuais no nível do construto.** O CFES-P24 expressa princípios de aprendizagem multimídia como transformações determinísticas e reversíveis de slides, para auditar se as MLLMs respondem a construtos específicos de desenho instrucional em vez de produzir avaliações holísticas plausíveis. Um piloto congelado mostrou reconhecimento de construtos (operação, princípio, reparo, localização de evidência) em 8/8, enquanto o julgamento comparativo (direção 6/8) e a calibração de severidade (0/8) falharam — argumentando por scorecards em camadas em vez de pontuações compostas. ([[cfes-p24-multimodal-slide-auditing-2026|Ma, 2026]])
 - **Fundamente a [[hallucination-risk|alucinação]] e a energia na avaliação, e não apenas na acurácia.** [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]] pontuaram a alucinação como implicação contra os blocos de licença aberta recuperados (κ = 0,76 com julgamento de especialistas) e registraram 1,8 mWh por consulta, e sua ablação colocou a recuperação em primeiro lugar: um LLM local sem recuperação pontuou 52,3%, abaixo da linha de base de 55,4% do TF-IDF.
@@ -93,6 +94,10 @@ Leaderboards de detectores respondem a uma pergunta diferente. O [leaderboard RA
 Alguns benchmarks existem para comparar acesso, e não capacidade. O [Fab AI](/resources/fab-ai-benchmark-leaderboard/) avalia modelos para educação em países de baixa e média renda em pedagogia, letramento fundamental, SEND e raciocínio visual, com colunas de preço, contagem de parâmetros e pesos abertos ao lado da pontuação. A dispersão — modelos de ponta no início da casa dos 90 e modelos abertos sub-2B entre 21% e 43% — torna explícita a escolha de implantação.
 
 A distinção vale a pena ser mantida. Uma pontuação de leaderboard é uma afirmação sobre um conjunto fixo de itens e nunca sobre uma sala de aula, e esses três instrumentos discordam sobre para que serve a medição educacional.
+
+A composição das tarefas é a parte que um leaderboard consegue esconder. O CC-Eval de [[yu-cc-eval-tcsol-benchmark-2026|Yu]] pontua onze modelos gratuitos ou de nível leve em seis tarefas de ensino de peso igual e constata que a dispersão dentro de um mesmo modelo entre tarefas é maior que a dispersão entre modelos: cultura e pragmática correram de 70,5 a 94,9, enquanto o melhor modelo atingiu 8,9% em localizar o padrão do livro didático que um trecho viola.
+
+[[chowdhury-geodial-multimodal-tutoring-dataset-2026|Chowdhury et al. (2026)]] lançaram o GeoDial, 1.341 diálogos de geometria entre professor e estudante nos quais cerca de 45% dos turnos carregam destaques no diagrama; modelos ajustados melhoraram as palavras, mas não os destaques visuais.
 
 ## Ideias equivocadas comuns
 

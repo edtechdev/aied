@@ -1,7 +1,7 @@
 ---
 title: "Teorias e frameworks"
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ Estas explicam mecanismos: elas nomeiam as partes que fazem o trabalho e prevêe
 - **[[tpack|TPACK]]** — o conhecimento docente que mescla tecnologia, pedagogia e conteúdo; o framework padrão para estudos de IA voltados a professores.
 - **[[bloom-taxonomy|Taxonomia de Bloom]]** — o vocabulário compartilhado para a demanda cognitiva das tarefas, usado tanto para codificar itens quanto para sequenciá-los; na IA na educação, tornou-se tanto um problema de medição quanto de desenho.
 - **[[technology-acceptance-model|Modelos de adoção]]** — a intenção como função da utilidade percebida e da facilidade de uso. Usados amplamente o bastante para que a dependência do campo da intenção em vez do comportamento seja uma crítica permanente. [[theory-of-planned-behavior|A teoria do comportamento planejado]] é a outra metade dessa família: mantém a expectativa social de que os modelos de adoção abdicam e explica as lacunas entre intenção e comportamento que a utilidade percebida sozinha não consegue.
-- **Modelo de confirmação de expectativas (ECM)** — a satisfação como confirmação das expectativas prévias, com a continuidade, e não a adoção inicial, como resultado. Em um piloto de um semestre em métodos de sociologia com 24 graduandos, 87% avaliaram o Copilot como bom ou excelente e 91% o recomendariam, mas apenas 57% pretendiam continuar usando-o ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). A lacuna é o ponto do modelo: um usuário satisfeito ainda pode recusar-se a voltar, de modo que satisfação e continuidade precisam de medidas separadas.
+- **Modelo de confirmação de expectativas (ECM)** — a satisfação como confirmação das expectativas prévias, com a continuidade, e não a adoção inicial, como resultado. Em um piloto de um semestre em métodos de sociologia com 24 [[undergraduate-education|graduandos]], 87% avaliaram o Copilot como bom ou excelente e 91% o recomendariam, mas apenas 57% pretendiam continuar usando-o ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). A lacuna é o ponto do modelo: um usuário satisfeito ainda pode recusar-se a voltar, de modo que satisfação e continuidade precisam de medidas separadas.
 - **[[icap-framework|ICAP]]** — classifica o engajamento como passivo, ativo, construtivo, interativo; útil para perguntar que modo uma [[student-ai-interaction|interação com IA]] de fato permite.
 - **[[samr-model|SAMR]]** — da substituição à redefinição. Popular como história de maturidade, fraco como instrumento de medição.
 - **[[universal-design-for-learning|Design universal para a aprendizagem]]**, **[[inclusive-learning|aprendizagem inclusiva]]** e **[[accessibility|acessibilidade]]** — quadros de design para quem é atendido, e os mais frequentemente invocados em trabalho sobre deficiência e [[equity-in-ai-education|equidade]].

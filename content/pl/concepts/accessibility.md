@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
 connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026]
 translation_of: concepts/accessibility
-source_updated: '2026-11-14T08:32:58-05:00'
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T16:57:50-05:00'
-updated: '2026-12-01T16:57:50-05:00'
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -82,4 +82,4 @@ Wideo z dokładnymi napisami i prawidłowo otagowaną transkrypcją jest *dostę
 - **„Funkcja dostępności, która wygląda gorzej, jest gorsza".** Nakładki w paski **najbardziej degradowały ekstrakcję (+35,9% błędu znaków, +38,3% błędu słów)**, a jednak **czterech ekspertów od typografii i projektowania uznało pionowe paski za czytelne**, podczas gdy wzory ukośne zawiodły. Czytelność maszynowa i czytelność dla człowieka to odrębne pomiary, a optymalizacja jednej może szkodzić drugiej. Twierdzenia o dostępności muszą mówić, dla którego czytelnika są przeznaczone.
 - **„Dostępność oznacza dostosowanie".** Przegląd zakresu **40 badań** cyfrowych technologii wspomagających dla uczniów neuroróżnorodnych wykazał, że **28 czyniło formalną diagnozę warunkiem uczestnictwa**. To model warunkowany diagnozą, który wyklucza każdego uczącego się, który ma potrzeby, ale nie ma etykiety — przeciwieństwo projektowania uniwersalnego.
 - **„Średnie efekty rozstrzygają kwestię".** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang i wsp.]] w metaanalizie **29 badań** znajdują średni pozytywny efekt, który jest realny, a jednocześnie nic nie mówi o tym, które narzędzie jest dla której potrzeby. Średnia z heterogenicznych interwencji nie jest rekomendacją.
-- **„Szybkość i natychmiastowość to udogodnienia".** W jakościowym studium przypadku **21 studentów z niepełnosprawnością wzroku** z trzech palestyńskich uniwersytetów uczący się ujmowali natychmiastowość jako **podstawowy wymóg dostępności, a nie udogodnienie**. To, co z zewnątrz wygląda na uprzejmość, jest warunkiem uczestnictwa.
+- **„Szybkość i natychmiastowość to udogodnienia".** W jakościowym studium przypadku **21 [[undergraduate-education|studentów]] z niepełnosprawnością wzroku** z trzech palestyńskich uniwersytetów uczący się ujmowali natychmiastowość jako **podstawowy wymóg dostępności, a nie udogodnienie**. To, co z zewnątrz wygląda na uprzejmość, jest warunkiem uczestnictwa.

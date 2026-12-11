@@ -12,11 +12,11 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 translation_of: concepts/student-modeling
-source_updated: "2026-12-01T18:08:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-02T01:55:20-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -94,7 +94,7 @@ Sygnały fizjologiczne i okoruchowe poszerzają podstawę modelowania: okulograf
 Ukryte błędne przekonania pokazują tę samą porażkę z drugiej strony: [[correct-answer-trap-misconceptions|Imran i Bulathwela (2026)]] odkryli, że dostrojony klasyfikator wychwycił 57.4% poprawnych odpowiedzi osiągniętych poprzez wadliwe rozumowanie, a przy rozpowszechnieniu 1.6% nawet model rozumowania o trafności 83.6% pozostawiał 8 fałszywych alarmów na jedno wykrycie — sygnały opanowania oparte na poprawności są więc i niepełne, i kosztowne w naprawie.
 
 **Sposób walidacji modelu sam jest pytaniem o trafność.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan i Carvalho (2025)]] pokazują, że popularne modele ucznia (BKT, BKT z zanikaniem, AFM) wydają się ujmować ludzkie uczenie się tylko wtedy, gdy dopasowuje się je retrospektywnie do pełnego wielosesyjnego zbioru danych; przy walidacji krzyżowej opartej na czasie (walk-forward) — przewidywaniu przyszłej sesji z wcześniejszych, czyli tak, jak takie modele są faktycznie wdrażane — przeszacowują wyniki, mijają [[retrieval-spacing-interleaving|efekt rozłożenia w czasie]] i błędnie porządkują warunki ćwiczenia. Ponieważ modele z zanikaniem i bez zanikania działały w przekroju sesji mniej więcej tak samo, autorzy wnioskują, że zanikanie jest często wchłaniane przez parametry uczącego się, a nie naprawdę reprezentowane. Lekcja dla całej rodziny jest taka, że wierną reprezentację uczącego się trzeba walidować w sposób, w jaki jest używana — a utożsamianie wyników chwilowych z długoterminowym utrwaleniem daje modele, które wyglądają trafnie, a błędnie przedstawiają uczących się.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi i Robb (2026)]] pokazują tę samą porażkę od strony klasyfikatora: wnioskowanie o wymiarach stylu uczenia się z dialogów [[problem-solving|rozwiązywania problemów]] 153 studentów wyglądało umiarkowanie dobrze pod względem trafności, dopóki czułość na klasę nie ujawniła przewidywania dominującej etykiety, przy czym uczniowie Intuicyjni i Globalni byli systematycznie niedoidentyfikowani, a przykłady few-shot czasem wzmacniały obciążenie klasą większościową.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi i Robb (2026)]] pokazują tę samą porażkę od strony klasyfikatora: wnioskowanie o wymiarach stylu uczenia się z dialogów [[problem-solving|rozwiązywania problemów]] 153 [[undergraduate-education|studentów]] wyglądało umiarkowanie dobrze pod względem trafności, dopóki czułość na klasę nie ujawniła przewidywania dominującej etykiety, przy czym uczniowie Intuicyjni i Globalni byli systematycznie niedoidentyfikowani, a przykłady few-shot czasem wzmacniały obciążenie klasą większościową.
 
 **Aktualizacja może zmienić uczącego się, o którym nie dowiedziano się niczego nowego.** Gdy studenci, ćwiczenia i pojęcia dzielą jeden graf przekazywania wiadomości, zapisanie jednego studenta przy kolejnym odświeżeniu zaburza osadzenia sąsiadów o kilka kroków dalej, więc profil powracającego studenta zmienia się bez nowych dowodów o nim. Otoczka uczenia ciągłego wokół trzech grafowych szkieletów [[cognitive-diagnosis|diagnozy poznawczej]] bije naiwne dostrajanie w większości ustawień, a jednak zapominanie pozostaje ujemne w każdej parze, a na ASSIST-17 z SeGCD otoczka zapominała więcej niż dostrajanie (AF-ACC −0.2093 wobec −0.1654), więc tylko raportowanie per kohorta pokazuje, którzy uczący się się przesunęli ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu i in., 2026]]).
 

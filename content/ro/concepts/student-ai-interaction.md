@@ -1,9 +1,9 @@
 ---
 title: Interacțiunea student–IA
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:17:17-05:00"
 translation_of: "concepts/student-ai-interaction"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [cognitive-offloading]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -74,6 +74,8 @@ Contextul comportamental este un semnal separat de întrebarea în sine: în cel
 Densitatea nu este mecanismul: alternarea studenților între voce și text a aproape dublat rundele de dialog pe minut (1.34 față de 0.75) fără a schimba stăpânirea săptămânală, iar autorii citesc deliberarea mediană de 26 de secunde din canalul scris, înainte de prima tastă, ca pe actul de codare însuși ([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne și Dellarocas (2026)]]).
 
 O buclă de verificare poate rămâne totuși superficială: analiza secvențială cu întârziere a unei implementări de patru săptămâni a unui agent LLM într-un curs universitar de baze de date a găsit un ciclu semnificativ interogare–evaluare–interogare, dar bucle puternice de auto-tranziție în stările de ordin inferior și doar 3.92% dintre interacțiuni ajungând la cogniție de ordin superior ([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]]).
+
+- **Comportamentul de verificare urmărește cât de vizibilă este eroarea, nu cât de productiv este schimbul.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang et al. (2026)]] au realizat un experiment în cadrul căruia 240 de studenți au rezolvat fiecare trei sarcini cu un tutore DeepSeek, în condiții de răspuns corect, subtil greșit și evident greșit, producând 720 de observații la nivel de sarcină. Contestarea explicită a afirmației-țintă a crescut de la 10,3 la 49,6 și la 83,2 la sută între cele trei condiții, însă eroarea evidentă a fost cea mai puțin plăcută (4,24 față de 5,35 pe o scară de șapte puncte), iar eroarea subtilă a atras cea mai multă elaborare (33,2 față de 18,0 la sută). Studiul nu a măsurat retenția sau transferul, așa că împotrivirea semnalează un răspuns vizibil greșit, nu un schimb mai bun.
 
 Dezangajarea conversațională are propria taxonomie — batjocorire, ghosting, oglindire, reținere, răspuns fals — iar între 246 de dialoguri de matematică din gimnaziu doar reținerea a persistat în loc să se rezolve, așa că tiparul dăunător este eșecul de a reveni ([[rho-disengaged-conversational-behaviors-2026|Rho et al. (2026)]]).
 

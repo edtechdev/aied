@@ -1,7 +1,7 @@
 ---
 title: "O vídeo na educação"
 created: "2026-09-05T01:05:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -9,7 +9,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -45,7 +45,7 @@ O vídeo é uma pedra angular da educação contemporânea — especialmente da 
 
 - **Vídeo instrucional gerado e personalizado por IA.** Um fio central pergunta se os estudantes aceitam vídeo produzido por IA e como ele se compara ao conteúdo gravado por humanos. Os [[ai-generated-instructional-videos-computing-ed|levantamentos com estudantes em educação em computação]] sondam percepções e preferências por vídeo instrucional gerado por IA. Em uma grande implantação de campo, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] concluíram que os estudantes preferiram vídeos *personalizados* gerados por IA a aulas gravadas por humanos e não personalizadas — uma preferência em que o efeito de personalização superou o valor depositado em um apresentador humano. A [[ai-video-dual-gatekeeping-2026|pesquisa sobre dupla portaria]] mostra como a supervisão do instrutor ("portaria") ao longo de dois estágios da produção de vídeo por IA gera saída mais fundamentada pedagogicamente, conectando-se ao desenho de [[human-in-the-loop-ai|humano na alça]].
 - **Geração de vídeo adaptativa e estruturada.** O [[courseblueprint-adaptive-video-generation|CourseBlueprint]] oferece um pipeline estruturado que gera vídeo pedagógico adaptativo ancorado em corpora de disciplinas, mostrando que a estrutura pedagógica explícita — e não apenas a [[ai-literacy|fluência em IA]] — impulsiona o vídeo eficaz por IA. O [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] aplica a mesma lógica na escala de aulas inteiras: a partir de 31 aulas de pós-graduação, gerou 209 vídeos para saúde, finanças, energia e um público genérico, e 25 especialistas de domínio pareados que avaliaram 92 deles colocaram 87% no ponto médio ou acima dele, escrito como "a qualidade de uma aula-padrão de MOOC" (média 3,42 de 5), a cerca de \$0,22 de custo de API por minuto — com voz, momento dos slides e layout como defeitos recorrentes.
-- **Um laço de aprendizagem supera uma renderização melhor.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] planejam cada vídeo como um storyboard de objetivos, ativação de pré-requisitos, exemplos resolvidos e sondas diagnósticas, pareado com um quiz que evita os exemplos do vídeo e uma remediação para cada opção errada; 96,9% de 32 instrutores julgaram o laço mais eficaz que um vídeo autônomo.
+- **Um laço de aprendizagem supera uma renderização melhor.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] planejam cada vídeo como um storyboard de objetivos, ativação de pré-requisitos, [[worked-examples|exemplos resolvidos]] e sondas diagnósticas, pareado com um quiz que evita os exemplos do vídeo e uma remediação para cada opção errada; 96,9% de 32 instrutores julgaram o laço mais eficaz que um vídeo autônomo.
 - **Analytics de aprendizagem por vídeo e atenção.** Instrumentar o vídeo revela como quem aprende se engaja. A [[engagement-assessment-video|avaliação de engajamento na aprendizagem por vídeo]] e o [[savvy-student-attention-video-learning|SAVVY]] visualizam a atenção dos estudantes durante a aprendizagem baseada em vídeo, apoiando [[learning-analytics|analytics de aprendizagem]], [[self-regulated-learning|autorregulação]] e alerta precoce de desengajamento. O trabalho de segmentação (por exemplo, [[adhd-video-segmentation-computing-education|segmentação temporal de vídeo]]) adequa o vídeo a diferenças individuais.
 
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou, Kang e Nguyen (2026)]] emparelham um estágio de transcrição por MLLM com um estágio de codificação por LLM apenas textual no GAIVA para trazer confiabilidade de nível humano à análise de vídeo de sala de aula. Prompts de atribuição de papel produziram as transcrições mais equilibradas (acurácia M = 3,24, completude M = 3,86), a dupla codificação por avaliadores alcançou ICCs de 0,89 a 0,99, e a codificação baseada em transcrição do GPT-4o atingiu κ = 0,91 para Colaboração Coordenada — acima do κ humano–humano de 0,83.
@@ -66,6 +66,8 @@ Uma tensão recorrente é se o valor da [[personalized-learning|personalização
 ## Desenho, ética e medição
 
 Produzir vídeo eficaz por IA exige estrutura pedagógica e supervisão humana, e levanta preocupações distintas: apresentadores de IA podem evocar desconforto ou desconfiança (o "vale da estranheza"); o vídeo generativo arrisca imprecisão factual que quem aprende pode não captar; escalar a personalização exige coletar ou inferir atributos de quem aprende, com as consequentes preocupações de [[privacy|privacidade]], viés e [[governance|governança]]; e um subconjunto de quem aprende se opõe à instrução gerada por IA por fundamentos principiados (impacto ambiental, trabalho, automação, [[academic-integrity|integridade acadêmica]]). A medição está igualmente em fluxo — muita evidência repousa sobre preferência declarada e valor percebido, e não sobre resultados objetivos de aprendizagem, portanto os dados de preferência precisam ser lidos ao lado de (frequentemente vindouros) dados de desfecho.
+
+Uma ferramenta voltada ao professor pode começar como uma voltada ao estudante e mudar por causa de quem a testou. [[christensen-reveal-ai-educational-video-2026|Christensen e colegas]] partiram para construir um recomendador que colocasse vídeos selecionados diante dos alunos, e seis grupos focais com educadores, um conselho consultivo e duas rodadas de protótipo o deslocaram para a busca dirigida pelo professor mais discussão com a turma inteira. Os mesmos educadores avaliaram as pontuações de qualidade geradas pelo sistema abaixo do julgamento de um colega, que é a restrição herdada por qualquer desenho de recomendação de vídeo: um professor que tria um clipe precisa saber por que ele se encaixa na aula, e a nota de um modelo não fornece essa razão.
 
 ## Implicações para a prática
 

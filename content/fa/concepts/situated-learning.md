@@ -1,16 +1,16 @@
 ---
 title: "یادگیری موقعیتی (Situated Learning)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 translation_of: "concepts/situated-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -48,6 +48,7 @@ ai_assist:
 - **ابزارهای [[curriculum-design|برنامهٔ درسی]] موقعیتی.** [[ai-literacy|سواد هوش مصنوعی]] را می‌توان از راه *اپیزودهای یادگیری موقعیتی* پرورد — ابزارهای فعال [[teacher-role|تدریس]] (پیش‌بینی، تولید، بازاندیشی) که شایستگی‌های AI را از راه [[problem-solving|حل مسئلهٔ]] جهان واقعی می‌سازند نه از راه آموزش انتزاعی.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli و همکاران، 2023]])
 - **ارزیابی موقعیتی در یادگیری [[design-based-research|طراحی‌بنیان]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar و همکاران (2026)]] مطالعهٔ خود را در نظریهٔ یادگیری موقعیتی و [[pedagogy|پداگوژی]] طراحی تکرارشونده لنگر انداختند و ۸۰ پوستر طراحی دانشجویی را در نقش‌های مدرس، همتاداور و داور گرنت ارزیابی کردند. [[prompt-engineering|promptدهی]] نقش‌محور بازخورد ارزیابیای کیفی متفاوت تولید کرد — مدرسان تشویق‌کننده و فرایندمحور، همتایان پشتیبان و گفت‌وگومحور، داوران گرنت رسمی و پیامدمحور — تفاوت‌هایی که معرفتی بودند نه صرفاً سبکی، و جنبه‌های متفاوتی از عمل طراحی را پیش می‌کشیدند. این نشان می‌دهد چگونه ارزیابی موقعیتی و نقش‌محور را می‌توان با یک [[llm|LLM]] شبیه‌سازی کرد وقتی با یک [[rubrics|روبریک]] از نظر معنایی دقیق داربست‌سازی شود، و چگونه ارزیابی در یادگیری طراحی‌بنیان از تکلیف اصیل و نقش‌هایش برمی‌آید نه اینکه از آن‌ها جدا شود.
 - **اخلاق AI موقعیتی.** استدلال اخلاقی دربارهٔ AI خود بهتر است *موقعیتی* تلقی شود — لنگرانداخته در بافت فرهنگی-تاریخی و بوم‌شناختی نه اصول انتزاعی.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli و همکاران، 2026]])
+- **قضاوت حرفه‌ای همچون کنشی موقعیتی رفتار می‌کند نه خصلتی پایدار.** Sun (2026) از 487 معلم K-12 خواست چهار روایت آموزشی GenAI را نخست از نظر تناسب حرفه‌ای و سپس از نظر قصد اقدام داوری کنند، که 1,948 مشاهدهٔ جفت‌شده پدید آورد. در این نمونه 453 معلم (93.0 درصد) دست‌کم یک بار داوری خود را تغییر دادند، با واریانس 0.693 میان معلمان و 0.628 درون آن‌ها ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). یک جهت‌گیری کلی پاسخ‌گویی نتوانست داوری سطح مورد را پیش‌بینی کند (b = −0.033) در حالی که درستکاری حرفه‌ای آن را پیش‌بینی کرد (b = 0.289)، که آموزش داوری از راه موارد را به‌جای خصلت‌ها پشتیبانی می‌کند.
 
 یادگیری موقعیتی پیوند نزدیکی با [[embodied-learning|یادگیری جسمانی‌شده]] دارد (هر دو بر لنگراندازی شناخت در بافت و کنش تأکید می‌کنند)، با [[distributed-cognition|شناخت توزیع‌شده]] (یادگیری توزیع‌شده میان افراد، ابزارها و بافت‌ها)، با [[experiential-learning|یادگیری تجربی]]، و با نظریهٔ [[constructivist|برساخت‌گرایی]]. در آموزش AI، نقد یادگیری بی‌بافت و بی‌جسم را لنگر می‌اندازد: طراحی AI که یادگیرندگان را در عمل اصیل نگه دارد، همان موقعیت‌بودگی‌ای را حفظ می‌کند که یادگیری پایدار بدان نیاز دارد.
 

@@ -1,13 +1,13 @@
 ---
 title: 문항반응이론
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:06:01-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
 confidence: medium
 translation_of: concepts/item-response-theory
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T09:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,7 @@ IRT는 능력(θ)과 문항 모수(난이도, 변별도, 때로 추측)를 반�
 - **IRT 모수에 대한 배포 전 선별로서의 문항 작성 결함:** [[item-writing-flaws-irt-difficulty-2026|Schmucker and Moore (2026)]]는 문항 작성 결함(IWF) [[rubrics|루브릭]] — 학생 데이터가 필요 없는 영역 일반적인 텍스트 평가 — 이 실증적으로 추정된 IRT 난이도와 변별도를 예측하는지를 시험합니다. [[stem-education|STEM]](물리 과학, [[math-education|수학]], 생명/지구 과학)의 **7,126개 객관식 문항**에서 그들은 자동화되고 LLM이 보조한 코딩을 사용하여 IWF 루브릭이 실증적 IRT 모수에 대한 예측 타당성을 갖는다는 것을 보여주며, 자원 집약적인 파일럿 검사를 보완하거나 부분적으로 대체할 수 있는 확장 가능한 배포 전 선별을 제공합니다.
 - **선택적 AI 채점을 위한 IRT 기반 위험 필터링:** [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]]는 AI가 채점한 손글씨 화학 데이터에 2모수 로지스틱 IRT 모델을 피팅하고, AI 판단을 수용하는 "위험"을 AI의 정규화된 점수와 IRT 예상 신용 획득 확률 사이의 절대 편차(Risk = |s−p|)로 정의합니다. 이 베이지안 기대의 선택된 허용 범위 안의 문항만 수락하는 것은 "놀라운" AI 점수를 [[human-in-the-loop-ai|인간 검토]]를 위해 표시하여, IRT를 순수한 점수 집계 도구에서 [[automated-assessment|자동화 평가]]를 위한 운영적 수용/이관 메커니즘으로 전환합니다 — 이는 더 단순한 부분 신용 기준과 유사한 인간 채점 정렬을 달성하면서 인간 작업 부담은 더 낮췄으나, 그 논리는 비기술적 독자에게 덜 투명합니다.
 - **진단 모델 내부의 보정 계층으로서의 IRT:** PLCD는 연습 수준 반응 위에 IRT에서 영감받은 추측-미끄러짐(guessing-and-slipping) 헤드를 더해, 정확도가 아니라 확률의 질을 개선합니다 — XES3G5M에서 기대 보정 오류가 0.071에서 0.037로 떨어졌습니다 — 이는 IRT를 채점 모델일 뿐 아니라 반응 잡음에 대한 내부 수정으로 만듭니다 ([[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]]).
+- **AI가 허용될 때 AI 바닥값이 추측 점근선을 대체합니다.** 과제를 가동 중인 비서에게 붙여넣는 것이 가장 강력한 저비용 전략인 상황에서는 하한 점근선이 그 전략의 성공률과 같아지며, 0.50의 바닥값은 문항 정보량의 0.33을 보존합니다([[peh-ai-floor-work-sample-tests-2026|Peh et al. (2026)]]).
 
 - **계속 진화하는 은행을 위한 분할 정복 보정:** [[bayesian-consensus-irt-item-banks-2026|Jewsbury et al. (2026)]]는 IRT 재보정을 피팅 문제가 아니라 척도(scaling) 문제로 다룹니다. AI 기반 문항 생성과 특성 기반 모수 예측이 은행을 더 크고, 희박하고, 지속적으로 갱신되게 할 때, 갱신마다 전체 반응 이력을 다시 피팅하는 것은 비용이 점점 커집니다; 그들의 *합의 보정(consensus calibration)*은 대신 각 시기를 한 번 보정하고 새로운 시기를 이미 계산된 이전 사후분포들과 결합합니다. 두 가지 특성이 그것을 기존 IRT 분할 정복 작업과 구분합니다: 시기들이 잠재 척도를 공유하지 않으므로 각 시기는 Haebara 기준에 의해(연결 오류를 연결된 사후분포에 담아) *모든 사후분포 추출치에 대해 별도로* 해결하여 기준 척도에 연결되며, 각 시기는 추정된 사전분포를 기여하는 자체적인 계층적 피팅이므로, 사후분포의 단순 곱에서는 그 사전분포를 나누어내고 합의 사전분포를 재설치해야 합니다 — 사전분포가 고정될 때 베이지안 위원회 기계 규칙으로 환원됩니다. Duolingo 영어 시험의 네 분기 시기에 대한 종합 기준에 대해, 사후분포 평균은 r = .998(난이도)과 .991(로그 변별도)에서 일치했고 사후분포 표준편차는 r = .970과 .920에서, 시기별 노출 최하위 3분위에서 가장 큰 약한 과소산포(SD 비율 0.91–0.98)를 남겼습니다. 이것은 AI가 생성한 문항 은행이 만들어내는 제공 조건을 위해 재설계된 IRT 보정입니다.
 - **IRT가 도구 검증에 얼마나 드물게 기반을 대는지:** [[teacher-role|교사]] [[ai-literacy|AI 리터러시]] 도구에 대한 평가는 IRT의 사용이 아니라 그것의 부재를 정량화합니다. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore and Maat (2026)]]는 COSMIN과 Terwee et al. (2007)에서 개작된 의사결정 행렬에 대해 33개의 도구를 채점했습니다; 구조 타당성은 강했으며, CFA, PLS-SEM 또는 IRT 모델링을 통해 24개(72.7%)가 A 등급이었으나, 어느 것도 IRT나 Rasch를 주된 증거로 사용하지 않았고, 측정 불변성이나 문항 기능 차이(DIF) 증거를 보고한 도구는 5개(15.2%)뿐이었습니다. 저자들은 검증된 역량을 보고된 자신감과 분리하기 위해 [[self-assessment|자기평가]]와 나란히 IRT와 수행 과제를 주장합니다.

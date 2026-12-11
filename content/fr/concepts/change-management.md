@@ -85,7 +85,7 @@ Les [[learning-environments-as-systems|environnements d'apprentissage comme syst
 La refonte d'un cours a un coût que les établissements devraient budgéter plutôt que présumer : adopter un cours intégrant l'IA représentait environ 15 à 20 heures de travail de refonte par cours avant tout ajustement continu [[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]].
 - **L'engagement s'explique par la capacité et la disposition, non par l'enthousiasme.** Un cadre pour la pratique de l'évaluation soutient qu'une adoption inégale de l'IA générative reflète quatre conditions — la capacité, la disposition, et les soutiens et contraintes qui les entourent — plutôt qu'une résistance, et qu'un atelier unique construit un vocabulaire mais pas un jugement ([[aalhe-capacity-disposition-genai-assessment-2026|Miller, 2026]]). Nommer la condition manquante indique à un établissement s'il doit former, doter en ressources ou changer l'incitation.
 
-## Connections to other concepts
+## Connexions avec d'autres concepts
 
 La conduite du changement est le complément institutionnel de l'intégration au niveau de la classe. Elle opérationnalise les conditions systémiques — gouvernance, développement du corps enseignant, [[student-engagement|engagement]] des parties prenantes et garde-fous en matière d'équité — qui permettent à l'innovation pédagogique de prendre racine, reliant la conception des politiques de l'[[educational-policy-ai|IA dans l'éducation]] à la [[governance|gouvernance]], à l'[[educational-development|développement pédagogique]] et aux résultats en matière d'[[equity-in-ai-education|équité]].
 

@@ -1,7 +1,7 @@
 ---
 title: "Juízo avaliativo"
 created: "2026-09-10T05:58:00-04:00"
-updated: "2026-11-29T16:10:00-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -79,7 +79,7 @@ Uma camada adicional diz respeito à *fonte* de um julgamento, não apenas ao se
 A literatura [[collaborative-learning|colaborativa]] e de avaliação da base de conhecimento fornece evidência convergente de que o juízo avaliativo é *aprendível*, *deslocável* e *desenhável* — e de que a IA corta nos dois sentidos.
 
 - **O treinamento baseado em comparação o constrói de forma mensurável.** Em um estudo de 14 semanas com 28 [[teacher-role|professores]] em formação, [[ai-internal-feedback-evaluative-judgments|exemplares fortes, médios e fracos gerados por IA]] ancoraram a comparação iterativa dos rascunhos dos estudantes contra pontos de referência; o foco da avaliação se expandiu de características de superfície da linguagem para conteúdo, organização e coerência — mas o raciocínio permaneceu raso, com a justificativa baseada em exemplos dobrando, enquanto o raciocínio comparativo mais sofisticado permaneceu raro. O julgamento pode ser andaimentado até existir; ele não aparece sob demanda, e a qualidade dos pontos de referência importa.
-- **O design do feedback decide se a agência sobrevive.** Um experimento de campo multissítio e randomizado por *cluster* com 1.176 estudantes do primeiro ano em 48 turmas [[genai-feedback-design-multisite-experiment|comparou quatro condições de feedback]] para argumentação científica: apenas pares, IA generativa direta, IA generativa reflexiva (autoavaliar e depois criticar), e híbrida (autoavaliar + pares + IA generativa). A **condição híbrida produziu o maior ganho de qualidade de argumentação**; o feedback direto de IA generativa arriscou a absorção passiva — estudantes terceirizando o juízo avaliativo ao sistema —, enquanto os designs reflexivo e híbrido preservaram a [[agency|agência epistêmica]] ao forçar o estudante a avaliar primeiro o próprio trabalho. O achado central dos autores é que o valor educacional da IA generativa depende menos do acesso à IA do que de o ambiente de feedback preservar agência, julgamento e propried durante a revisão.
+- **O design do feedback decide se a agência sobrevive.** Um experimento de campo multissítio e randomizado por *cluster* com 1.176 [[undergraduate-education|estudantes do primeiro ano]] em 48 turmas [[genai-feedback-design-multisite-experiment|comparou quatro condições de feedback]] para argumentação científica: apenas pares, IA generativa direta, IA generativa reflexiva (autoavaliar e depois criticar), e híbrida (autoavaliar + pares + IA generativa). A **condição híbrida produziu o maior ganho de qualidade de argumentação**; o feedback direto de IA generativa arriscou a absorção passiva — estudantes terceirizando o juízo avaliativo ao sistema —, enquanto os designs reflexivo e híbrido preservaram a [[agency|agência epistêmica]] ao forçar o estudante a avaliar primeiro o próprio trabalho. O achado central dos autores é que o valor educacional da IA generativa depende menos do acesso à IA do que de o ambiente de feedback preservar agência, julgamento e propried durante a revisão.
 
 - **Uma ferramenta de feedback pode andaimar o julgamento enquanto os professores mantêm a parte relacional.** Com 21 professores do ensino superior usando o PolyFeed, o modelo expôs componentes omitidos (20 de 21 haviam pulado "Atender ao Objetivo de Aprendizagem") e 12 reescreveram o texto do ChatGPT, concentrando-se na dimensão da relação estudante–professor ([[learner-centered-feedback-ai|Aldino et al. (2026)]]).
 
@@ -97,6 +97,7 @@ A literatura [[collaborative-learning|colaborativa]] e de avaliação da base de
 - **O julgamento se registra quando está ligado à revisão, não apenas presente.** Em 67 professores em formação desenhando planos de aula com GenAI, a avaliação explícita era quase ausente no grupo de menor qualidade (0,67 vs 0,00); o que separou a qualidade foi um ciclo bidirecional de avaliação–revisão (CE→RE Z = 2,80, RE→CE Z = 2,50) e um auto-laço de revisão (RE→RE Z = 4,24) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 - **Os critérios dos instrutores podem ser externalizados revisando a saída da IA.** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang et al. (2026)]] inferiram regras de validação reutilizáveis a partir das edições de 16 instrutores sobre feedback de programação gerado por LLM e elevaram o alinhamento com sua intenção pedagógica de 57% para 91%, tornando critérios tácitos inspecionáveis em vez de deixá-los implícitos.
 - **O laço, não a lista de verificação.** O juízo avaliativo com IA opera recursivamente: avaliar contra critérios ocupacionais, aceitar, revisar ou rejeitar e enviar um novo prompt, depois verificar e justificar, retornando à avaliação enquanto o artefato estiver inadequado ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng e Tang (2026)]]).
+- **A coordenação documentada não é evidência de julgamento.** Wood (2026) pediu que 15 estudantes de mestrado em Educação completassem um portfólio por etapas com apoio humano e de IA, e depois analisou 15 folhas de rosto finais ao lado de cinco entrevistas de recordação estimulada e dois portfólios contrastantes examinados de perto ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). Quatorze das quinze folhas de rosto relataram decisões de aceitar, adaptar ou rejeitar, e doze descreveram confiança condicional na IA, mas os dois portfólios contrastantes mostraram que um estudante que pensou sobre uma sugestão e um que a colou podiam escrever relatos comparáveis. O construto que a análise produziu — Orquestração da Aprendizagem — é a coordenação intencional, por parte de quem aprende, de qual trabalho intelectual encomendar, a quem e com que fundamentos, abrangendo julgamento cognitivo-metacognitivo, epistêmico e ético.
 
 ## Como o uso indevido desloca o julgamento
 

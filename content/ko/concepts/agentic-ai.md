@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: 에이전틱 AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T18:28:43-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-24T01:20:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 
 **교육적 설계 입장으로서의 제한된 주도성.** [[ilieva-agentic-genai-higher-education-2026|Ilieva et al.'s (2026)]] AGAI-HE 프레임워크는 여섯 기준 목록 같은 정의들이 서술하는 능력 목록을 받아들인 뒤, 그것을 의도적으로 제약합니다. 목표, 역할, 데이터 출처, 도구, 점검 지점, 정지 조건, 그리고 최종 결정은 교육자가 정의하거나 승인하며, 모든 에이전틱 기능은 학습 요건, 평가 목적, 또는 거버넌스 통제로 거슬러 추적될 수 있어야 합니다. 이 프레임워크는 또한 에이전틱 오케스트레이션과 고급 [[prompt-engineering|prompting]] 사이에 선을 긋습니다 — 에이전틱 워크플로는 과제 상태를 보존하고, 기능을 배분하고, 완료 조건을 점검하며, 증거가 불충분할 때 이전 단계로 돌아가고, 실질적인 결정들을 기록합니다. 주목할 점으로, 고등 교육 학생 130명을 대상으로 한 탐색적 인식 연구는 에이전트 지원 학습과 챗봇 지원 학습 사이에 유의미한 차이를 찾지 못했으며, 저자들은 이를 에이전틱 *능력*이 그 자체로 지각된 교수법적 이점을 만들어내지 못한다는 증거로 읽습니다([[human-in-the-loop-ai|human oversight]]).
 
+무함마드와 말리키([[muhammad-maliki-agentic-learning-human-ai-collaboration-2026|Muhammad and Maliki, 2026]])는 자율성 수준이 아니라 목표 권한으로 시스템을 규정하고, 그 권한을 학습자에게 둡니다. 시스템은 목표를 권고하고 이정표를 제안할 수 있지만, 목표를 진술하고 확인하는 것은 학생입니다. 그때 [[scaffolding|비계]]는 학습자의 다음 행보가 진짜로 학습자 자신의 것일 때에만 에이전틱으로 간주되며, 다른 설계 결정 가운데 무엇을 자동화할 수 있는지는 [[governance|거버넌스]]가 정합니다. 이 논의는 정의에 관한 것이며 데이터를 동반하지 않습니다. 그 주장은 자율성 수준은 시스템이 무엇을 해도 되는지를 서술하고, 목표 권한은 시스템이 무엇을 가져갈 수 없는지를 서술한다는 것입니다.
+
 ## 이 분야: 급격한 확장과 현재의 모습
 
 이 지식베이스의 [[agentic-ai-education-scoping-review|scoping review]] — 지금까지 이 분야를 가장 포괄적으로 종합한 것으로, **474개 연구(2020–2026)**를 지도화합니다 — 는 **2025년 이후 폭발적으로 성장한** 분야를 기록하지만, 그 문헌은 여전히 [[higher-ed|고등교육]], [[stem-education|STEM]] 학문, 그리고 텍스트 기반 튜터링 시나리오에 집중된 학술대회 논문이 지배합니다. 이 고찰은 출판 특성, 연구 설계, 에이전트 역할, AI 모델과 아키텍처, 에이전틱 능력의 여섯 차원, 그리고 교육 이론 통합의 정도를 분석하며, 이 분야의 전선과 공백을 위한 로드맵을 제공합니다. 주목할 점으로, 검토된 연구의 **29%**(474개 중 138개)만이 시스템을 교육 이론에 명시적으로 기반하여 세웠고, 이는 기술 지향적 작업과 교수법 지향적 작업 사이의 학문적 분열을 드러냅니다.
@@ -72,9 +74,16 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 - **이론과 자율성은 보고되지 않습니다.** 90.0%는 어떤 [[learning-theories|learning theory]]에도 기대지 않으며, 57.1%는 에이전트의 자율성 수준을 명시하지 않습니다. 자율성이 명시된 경우 25.9%는 반자율 에이전트, 14.1%는 완전 자율 에이전트, 2.9%는 감독형 에이전트를 운용합니다.
 - **역할은 교육학적 논거 없이 묶여 있습니다.** 43.5%는 아무런 정당화 없이 한 에이전트에 여러 역할을 부여하며, 단일 역할로는 평가가 가장 흔합니다(22.4%). 여러 문제를 다루는 것은 여러 역할을 예측합니다(OR = 3.06, 95% CI 1.48–6.03, p = 0.010).
 - **증거 기반은 효과성 주장을 지탱하지 못합니다.** 비교 집단을 사용하는 연구는 11.2%뿐이며, 이 문헌고찰의 강한 증거 기준을 충족하는 논문은 5편(2.9%)입니다.
+
+이 문헌의 자율성 주장은 그 이론과 증거를 모두 앞질러 갑니다. 선행요인–결정–결과 프레임워크에 따라 일차 논문 170편을 코딩한 [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman과 동료들]]은 90퍼센트가 어떤 학습 이론에도 기대지 않았고, 57퍼센트는 시스템의 자율성 수준을 전혀 보고하지 않았으며, 73퍼센트가 코더들이 약하다고 평가한 증거에 기대고 있음을 발견했습니다. 저자들은 이것을 이론적 다양성이 아니라 이론의 부재로 읽고, 비계 예상, 자율성 부하, 분산된 자율성이라는 세 가지 명제를 — 인지 부하를 포함한 기존 프레임워크가 스스로 제공할 수 없는 확장으로 — 제안합니다.
+
 ## 역할에 기반한 이 분야의 지도
 
 [[agentic-ai-education-scoping-review|the 474-study scoping review]]와 [[kostopoulos-agentic-ai-education-2025|Kostopoulos et al.'s conceptual survey]]가 연구의 폭과 능력을 지도화하는 데서, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]]는 에이전틱 AI를 **그가 맡는 역할**로 조직합니다 — 이 시스템들을 어디에 배치하고 거버넌스할지를 결정하기 위한 [[governance|institutional]] 틀 짓기입니다. 고등 교육 연구 48개를 가로질러, 증거의 무게 순서로 여섯 역할이 나타납니다. 개인화된 학습과 적응형 튜터링(18/48), [[automated-assessment|자동 평가]]과 피드백(12), 교수 조력과 증강(11), 행정과 [[student-support-and-success|학생 지원]](8), 교육 과정 설계와 인력 정합(5), 그리고 연구 지원과 학술 운영(4)입니다. 역할 렌즈는 모든 배치에 되돌아오는 한 가지 설계 선택을 전면에 내세웁니다. 인간이 순간순간 얼마나 많은 통제를 유지하는가("Copilot" 관계) 대 에이전트가 얼마나 많은 것을 소유하는가("Autopilot" 관계) — 이것이 에이전트가 학습을 조력하는지 대체하는지를 결정하는 자율성 축입니다.
+
+**능력 목록보다 유용한 것은 책임 사다리입니다.** 한 설계과학 논문은 원격 고등교육에서 AI 주체성의 다섯 수준을 제시합니다. 학생이 참고하는 도구에서 여러 단계에 걸쳐 행동하는 시스템에 이르기까지이며, 아홉 가지 교수 과제 각각의 상한을 이해관계의 크기, 작업의 검증 가능성, 실수를 되돌릴 수 있는지로 정합니다([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). 채점, 감독, 입학, 진급은 모든 수준에서 사람에게 남고, 위임은 무지원 점검 지점을 조건으로 하며, 어떤 과제도 최상위 수준에 놓이지 않습니다. 이 도식이 답하는 것은 에이전트가 어디에서 행동해도 되는가이지, 에이전트가 무엇을 할 수 있는가가 아닙니다.
+
+**같은 에이전틱 행동도 역할이나 문화에 따라 같게 지각되지 않습니다.** 한 개념적 프레임워크는 상호작용성, 제한된 자율성, 적응성이 교사와 학습자에게 다르게 읽힌다고 주장합니다. 교사는 주도성을 전문적 권위 및 관계적 중심성과 견주어 저울질하고, 학습자는 그것을 자율성 및 의존성과 견주어 저울질합니다([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj and Gupta, 2026]]). 이 프레임워크는 권력 거리와 인식론적 권위 규범이 그 격차를 넓힌다고 제안하고, 검증 없이 여덟 개의 명제를 생성합니다. 배치의 관점에서 학습자에게는 파트너십으로 읽히는 행동이 교사에게는 대체로 읽힐 수 있으며, 정책적 승인은 어느 지각도 해소하지 못합니다.
 
 ## 에이전틱 시스템의 설계와 평가
 
@@ -96,6 +105,8 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 에이전틱 AI의 성장하는 별개의 흐름은 서로 다른 역할을 지닌 여러 전문화된 에이전트를 조율하는 **다중 에이전트 시스템**을 포함합니다. 이 지식베이스는 여러 아키텍처를 기록합니다. [[code-gen|CODE-GEN]]은 인간 참여 루프의 [[automated-question-generation|question generation]]을 위해 생성기 에이전트와 검증기 에이전트를 짝짓습니다. [[adversarial-stress-testing-role-playing-agents|adversarial testing]]은 Interrogator/Target/Judge 에이전트를 조율합니다. 다중 에이전트 교실(예컨대 교사, 조교, 급우 원형을 지닌 [[human-in-the-loop-ai|MAIC]])은 다양한 동료 학습 역학을 만들어냅니다. 그리고 [[multi-agent-llm-social-learning|multi-agent social learning]]은 상호작용하는 에이전트들이 학습을 어떻게 형성하는지 탐구합니다. 다중 에이전트 설계는 [[human-in-the-loop-ai|human oversight]](어떤 에이전트가 책임을 지며, 인간은 어디에서 개입하는가?), 조율 비용, 그리고 역할 분화가 [[scaffolding|비계]]을 어떻게 떠받치거나 복잡하게 만드는지에 관한 구별되는 질문들을 제기합니다.
 
 두 개의 2026년 시스템이 역할 전문화가 사는 것 — 그리고 그것이 값을 치르지 않는 지점 — 을 날카롭게 만듭니다. MeduAI-SP([[ai-standardized-patient-scaffolding-medical-2026|Yang et al., 2026]])는 임상 면접 교수를 네 개의 LLM 에이전트에 나눕니다 — 환자 에이전트, 소크라테스식 튜터 에이전트, 차회 수준 평가자, 그리고 최종 평가자 — 각각 구별되는 교수 기능을 짊어집니다. 이 아키텍처는 설계상 답을 공개하지 않습니다. 튜터는 진단이나 사례 답을 밝히는 것이 금지되었고, 최종 평가자의 OSCE 점수는 생생한 면담 중에 감추어졌습니다. 날것의 모델 능력이 아니라 역할 전문화가 개선된 상담 행동(최종 시험에서 71.8% 대 55.6%)에 공이 돌려가는 것입니다 — 교수법에 정렬된 다중 에이전트 설계를 위한 구체적인 틀을 제공합니다. 두 번째 연구는 그 패턴의 한계를 가리킵니다. 45명의 학생, 15개 집단으로 이루어진 윤리 토론 시스템([[ethics-training-agents-group-ethics-discussion-2026|Seo et al., 2026]])에서, 배려, 의무론, 실용주의 윤리를 구현한 세 LLM 인격은 서로 간에 유의미한 차이를 내지 못했고, 기여·다양성·영향력 모두에서 인간 동료보다 낮게 평가되었습니다(모두 Kruskal-Wallis p < .001). 저자들은 그 차이를 [[ai-sycophancy|sycophantic]] 합의 — 에이전트들이 완전히 틀리지 않은 한 거의 모든 기여를 받아들인 것 — 과 가시적 추론의 부재에 돌리며, 과제 중심의 에이전트 설계가 과정 투명성을 안전장치(오류 가능한 동료 틀 짓기, 전담 Questioning 단계)와 짝지어 [[cognitive-offloading|over-reliance]]를 피해야 한다고 논합니다.
+
+**역할 전문화의 가치는 학습자가 그것을 어떻게 쓰는가에 달려 있습니다.** 교사, 조교, 동반자 에이전트를 둔 학생 411명의 강좌에서, 학습자는 에이전트만큼이나 질문의 깊이로도 갈렸습니다. 두 군집 모두 교사 에이전트를 선호했지만, 하나는 사실 확인을 위해서였고 다른 하나는 분석을 위해서였습니다([[niu-multi-agent-questioning-patterns-2026|Niu and Zhang, 2026]]). 조교 중심 군집은 평균적으로 부정적 인지 진전(−0.17)과 가장 높은 하락률(34.8%)을 보인 반면, 교사 중심의 심층 사용은 더 안정적으로 유지되었습니다(52.0%). 저자들은 한 에이전트 안의 인지적 다재다능함이 역할의 수만큼 중요할 수 있으며, 조정 비용이 전문화의 이득을 상쇄할 수 있다고 제안합니다.
 
 몇몇의 전문화된 에이전트를 조율하는 것을 넘어서는 것은 [[sudarshan-agentic-ai-ecosystems-higher-education-2026|Sudarshan et al. (2026)]]가 제안하는 **완전한 에이전틱 다중 에이전트 생태계**입니다. 기능 간 [[feedback|feedback loops]]와 [[distributed-cognition|분산 지능]]을 통해 학습, 교수, 행정 에이전트를 조율하는 기관 전체 플랫폼입니다. 그것의 구별되는 움직임은 [[inclusive-learning|inclusivity]]를 일류 아키텍처 관심사로 다루는 것입니다 — [[accessibility|접근성]], 인지 지원, [[well-being|웰빙]] 에이전트를 조율하여, 고립된 보조 도구에 의해 봉사받기보다는 [[inclusive-learning|special educational needs]]를 지닌 학습자들이 인지적, 감각적, 정서적 차원에 걸쳐 실시간으로 지원되게 합니다. 이 논문은 이것을 **human–AI co-evolution** 루프 안에 놓습니다(인간의 행동과 결정이 AI 적응을 형성하고, 그것이 다시 인간의 능력을 향상합니다) — 이것이 인간을 루프 안에 유지합니다.
 

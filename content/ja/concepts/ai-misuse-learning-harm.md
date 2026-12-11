@@ -1,7 +1,7 @@
 ---
 title: AIの誤用と学習への害
 created: "2026-10-10T22:09:41-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:26:40-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -9,7 +9,7 @@ pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
 assessment: [assessment]
 confidence: high
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_of: concepts/ai-misuse-learning-harm
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -65,7 +65,7 @@ AIの誤用はAIの利用とは区別されます。利用とは、AIを学習�
 
 ## 燃え尽きへの経路としての依存
 
-誤用が害を与えるのは達成度だけではありません。276人の中国の学部生を対象とした調査（[[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al.（2026）]]）は、AI依存を保護的な学習者資源と学習の燃え尽きとの間の媒介変数としてモデル化し、それが効果の全体を担うことを見出しました。[[self-efficacy|学問的自己効力感]]、そしてより弱く[[teacher-role|教師]]の支援は、いずれもAI依存を低下させ、それが次に燃え尽きを予測しました。両方の間接的な経路は有意かつ完全な媒介でした — 依存がモデルに入ると直接効果は有意でなくなりました — 自己効力感の経路がより強いものでした。上記のパフォーマンスと学習の隔たりと並べて読むと、この結果は誤用のコストを劣化した永続的知識から、学習者の消耗と没落へと広げ、その機構をAI利用そのものではなく依存自体に位置づけます。誤用から守る資源は、その影響を後から打ち消すのではなく、依存を防ぐことで機能するように見えるのです。著者たちは測定上の注意を挙げています — 彼らのAI依存尺度はインターネット依存テストに由来し、AIに対する内容妥当性は確立されていません — したがってこの経路は、確立した効果量というより、よくモデル化された仮説として扱われるべきです。
+誤用が害を与えるのは達成度だけではありません。276人の中国の[[undergraduate-education|学部生]]を対象とした調査（[[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al.（2026）]]）は、AI依存を保護的な学習者資源と学習の燃え尽きとの間の媒介変数としてモデル化し、それが効果の全体を担うことを見出しました。[[self-efficacy|学問的自己効力感]]、そしてより弱く[[teacher-role|教師]]の支援は、いずれもAI依存を低下させ、それが次に燃え尽きを予測しました。両方の間接的な経路は有意かつ完全な媒介でした — 依存がモデルに入ると直接効果は有意でなくなりました — 自己効力感の経路がより強いものでした。上記のパフォーマンスと学習の隔たりと並べて読むと、この結果は誤用のコストを劣化した永続的知識から、学習者の消耗と没落へと広げ、その機構をAI利用そのものではなく依存自体に位置づけます。誤用から守る資源は、その影響を後から打ち消すのではなく、依存を防ぐことで機能するように見えるのです。著者たちは測定上の注意を挙げています — 彼らのAI依存尺度はインターネット依存テストに由来し、AIに対する内容妥当性は確立されていません — したがってこの経路は、確立した効果量というより、よくモデル化された仮説として扱われるべきです。
 
 ## 害の評価依存性
 

@@ -1,7 +1,7 @@
 ---
 title: تجربة الطالب
 created: "2026-10-12T18:35:00-04:00"
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-10T23:12:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,14 +28,14 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
-connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
+connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026, rojas-estrada-zmet-student-perceptions-genai-2026, cognitive-absorption-vision-ai-smart-glasses-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
 > **تجربة الطالب** — كيف يدرك المتعلّمون أدوات الذكاء الاصطناعي ويتفاعلون معها ويتأثرون بها في الإعدادات التعليمية. فمع أكثر من 85 مقالًا في قاعدة المعارف، تُعدّ تجربة الطالب واحدة من أكثر أبعاد [[ai-education|الذكاء الاصطناعي في التعليم]] بحثًا. ويؤثر الذكاء الاصطناعي في الطلاب في اتجاهين إيجابي وسلبي، ويمكن للأداة نفسها أن تساعد وأن تضرّ بحسب كيفية تصميمها واستخدامها.
 
-## Questions to Consider
+## أسئلة تستحق التأمل
 
 - تزعم الصفحة أن الذكاء الاصطناعي يؤثر في الطلاب في اتجاهين إيجابي وسلبي، غالبًا في الوقت نفسه — فالأداة نفسها يمكنها أن تساعد وأن تضرّ بحسب التصميم والاستخدام. فهل يمكنك إعطاء مثال من خبرتك الخاصة حيث ساعد الذكاء الاصطناعي وأضرّ في الوقت نفسه؟
 - وهي تصف "فجوة الأداء–التعلّم": فأداء الطلاب أفضل بالذكاء الاصطناعي لكن أسوأ في المهام اللاحقة بلا مساعدة. فكيف تعتقد أن تلك الفجوة تنشأ، وما الذي يلزم لإغلاقها؟
@@ -43,9 +43,9 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - يسأل [[research-methods-aied|البحث]] عمّا إذا كان مجرد العلم بتوفّر الذكاء الاصطناعي يغيّر جهد الطالب. فهل تعتقد أن الوعي بالذكاء الاصطناعي يجعل الطلاب يعملون بجهد أكبر أو أقل أو بشكل مختلف — وكيف تختبر اعتقادك؟
 - وبالنظر إلى أن الوصول إلى الذكاء الاصطناعي وفعاليته يتفاوتان عبر فئات الطلاب، فما مخاوف الإنصاف التي ترى أنها الأهم عندما يتبنّى مقرر أداة ذكاء اصطناعي، ومن المسؤول عن معالجتها؟
 
-## Introduction
+## مقدمة
 
-### How student experience is studied
+### كيف تُدرَس تجربة الطالب
 
 - **الاستطلاعات واسعة النطاق:** يحلّل [[ai-in-the-wild-college|AI in the Wild]] التفاعلات الحقيقية لآلاف طلاب الجامعات، بينما تربط [[genai-availability-grades-satisfaction|دراسات التوافر والرضا]] الوصول إلى الذكاء الاصطناعي بنتائج الطلاب. وهذه [[self-report-measures|مقاييس تقرير ذاتي]]: فهي تقتنص التصورات والنوايا جيدًا والسلوك تقريبيًا فقط.
 - **عدم الاستخدام موقف معقول، لا فجوة تُغلق.** وجد استطلاع بريطاني عابر للمؤسسات لـ7,087 طالبًا أن 32% لم يستخدموا الذكاء الاصطناعي التوليدي في الدراسة على الإطلاق، مع ذكر غير المستخدمين أنهم يريدون أداء العمل بأنفسهم (86%)، وعدم الدقة (81%)، والمخاوف الأخلاقية أو البيئية ([[genai-student-experiences-uk-he-survey-2026|Gow et al., 2026]]).
@@ -53,35 +53,36 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **الدافعية والفاعلية:** يفحص [[ai-availability-student-motivation|توافر الذكاء الاصطناعي والدافعية]] عمّا إذا كان العلم بتوفّر الذكاء الاصطناعي يغيّر جهد الطالب. ويؤطّر [[aied-unfinished-mission-bypass|مهمة تعليم الذكاء الاصطناعي غير المكتملة]] [[agency|الفاعلية]] و[[motivation|الدافعية]] بوصفهما تحديين مركزيين.
 - **التصورات والمواقف:** تبحث [[genai-usage-design-students-survey|استطلاعات استخدام الذكاء الاصطناعي التوليدي]] و[[student-mental-models-genai|دراسات النماذج الذهنية]] كيف يفهم الطلاب الذكاء الاصطناعي ويثقون به.
 - **أبعاد الإنصاف:** تتقاطع تجربة الطالب مع [[equity-in-ai-education|الإنصاف في تعليم الذكاء الاصطناعي]] — فالوصول إلى الذكاء الاصطناعي وفعاليته يتفاوتان عبر فئات الطلاب.
+- الحجم والتغطية شيئان مختلفان. فوجدت المراجعة التي تقف خلف دراسة 2026 لخمس ثلاثيات صداقة أن [[academic-integrity|النزاهة الأكاديمية]] والأداء قد استوعبتا معظم انتباه الذكاء الاصطناعي التوليدي، بينما بقيت الغاية والانتماء والانخراط والعلاقات واحترام الذات — وهي الشروط التي يعاملها إطار [[well-being|الرفاه]] جوهرَ الحياة الجامعية — في معظمها غير مفحوصة. والاختلال يهمّ عمليًا: فالوجوه التي يصمّم مقرر من أجلها هي الأقل دراسة، والتي تملك أكبر دليل هي التي تعمل عليها سياسة التقويم بالفعل ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
-## Ways AI impacts students
+## كيف يؤثر الذكاء الاصطناعي في الطلاب
 
 يؤثر الذكاء الاصطناعي في الطلاب عبر أبعاد معرفية، ودافعية، و[[affective-computing|وجدانية]]، وهُوِيّة، واجتماعية، وإنصاف. وتشير الأبحاث إلى **آثار إيجابية وسلبية في كل بُعد**، غالبًا في الوقت نفسه — ويعتمد الاتجاه على التصميم والاستخدام.
 
 وتعيد الردود المفتوحة من 2,802 طالبًا ترتيب ذلك التأطير بحسب الفاعل لا بحسب التصميم: فحمل 87% من الردود ترميزًا إيجابيًا و38.2% ترميزًا سلبيًا عبر 4,271 ترميزًا، وكانت الإيجابيات تلتصق بمساعي الطلاب في الدراسة أنفسهم. واستقطبت الدقة وحدها 794 ردًا بنسبة 98.5% سلبيًا، وكانت الردود الـ120 عن التدريس والتقويم المؤسسيين سلبية بنسبة 85.8%، وهو ما يضع الآثار المُثبِّطة في الممارسة المؤسسية لا في الأداة ([[walton-positive-negative-ai-impacts-students-2026|Walton, 2026]]).
 
-### Cognitive impacts
+### الآثار المعرفية
 
 - **إيجابي:** يمكن للذكاء الاصطناعي أن يوفّر [[scaffolding|سقالة]] للتعلّم بـ[[feedback|التغذية الراجعة]] والتلميحات والشروحات، داعمًا الفهم والممارسة و[[help-seeking|طلب المساعدة]]. ويمكن للطلاب استخدام الذكاء الاصطناعي لـ[[ai-literacy|يتعلموا كيف يستخدمونه جيدًا]]، وتحفظ الأدوات المصمّمة جيدًا المتعلّم يؤدي العمل المعرفي (انظر [[does-ai-help-students-learn|هل يساعد الذكاء الاصطناعي الطلاب على التعلّم؟]]).
-- **سلبي:** يمكن للذكاء الاصطناعي أن يقود إلى [[cognitive-offloading|الإفراط في الاعتماد والإحمال المعرفي]]، حيث يفوّض الطلاب الاستدلال الذي يحتاجون ممارسته. وهذه هي **فجوة الأداء–التعلّم**: فأداء الطلاب أفضل *مع* الذكاء الاصطناعي لكن أسوأ في المهام اللاحقة بلا مساعدة (انظر [[ai-misuse-learning-harm|إساءة استخدام الذكاء الاصطناعي وضرر التعلّم]]). وقد يفتّت الإفراط في الاستخدام أيضًا [[metacognition|ما وراء المعرفة]] و[[self-regulated-learning|التعلّم الذاتي التنظيم]].
+- **سلبي:** يمكن للذكاء الاصطناعي أن يقود إلى [[cognitive-offloading|الإفراط في الاعتماد والإحمال المعرفي]]، حيث يفوّض الطلاب الاستدلال الذي يحتاجون ممارسته. وهذه هي **فجوة الأداء–التعلّم**: فأداء الطلاب أفضل *مع* الذكاء الاصطناعي لكن أسوأ في المهام اللاحقة بلا مساعدة (انظر [[ai-misuse-learning-harm|إساءة استخدام الذكاء الاصطناعي وضرر التعلّم]]). وقد يفتّت الإفراط في الاستخدام أيضًا [[metacognition|ما وراء المعرفة]] و[[self-regulated-learning|التعلّم الذاتي التنظيم]]. وفي مسح لمجموعة واحدة على 231 طالبًا يستخدمون نظّارات ذكية مزوّدة بكاميرا، ارتبط الدافع الجوهري بالتعلّم المُدرَك جزئيًا عبر الاستغراق المعرفي، بينما لم يرتبط الدافع الخارجي بذلك ([[cognitive-absorption-vision-ai-smart-glasses-2026|Zhao وGui, 2026]]).
 
-### Motivational impacts
+### الآثار الدافعية
 
 - **إيجابي:** يمكن للذكاء الاصطناعي أن يرفع [[motivation|الدافعية]] و[[student-engagement|المشاركة]] بتقديم دعم مفرد وفوري ومنخفض المخاطر — ما يساعد الطلاب على المثابرة والشعور بالكفاءة (انظر [[self-determination-theory|منظورات تقرير المصير]] على الاستقلالية والكفاءة والانتماء).
 - **الأثر الدافعي يمرّ عبر الدافعية لا عبر الوصول.** لدى 297 طالبًا، لم يكن لدعم الاستقلالية والدافعية المستقلة لاستخدام الذكاء الاصطناعي أثر مباشر في الاندماج (β = 0.070 لكل منهما)، بينما تنبّأت دافعية الطالب بالاندماج عند β = 0.74 ([[genai-motivation-engagement-2026|Ahmed and Sultan (2026)]]).
 - **سلبي:** يمكن للعلم بتوفّر الذكاء الاصطناعي أن يقلّل جهد الطالب ودافعيته للكفاح المثمر ([[ai-availability-student-motivation|توافر الذكاء الاصطناعي والدافعية]]، [[wang-safety-gap-productive-struggle-2026|فجوة الأمان]]). ويمكن للإفراط في الاعتماد أن يفتّت [[agency|الفاعلية]] وإحساس الإنجاز الآتي من أداء العمل بنفسه.
 
-### Affective and well-being impacts
+### الآثار الوجدانية والرفاه
 
 - **إيجابي:** يمكن للذكاء الاصطناعي أن يقدّم مساعدةً منخفضة الضغط وعند الطلب ويقلّل القلق من طرح الأسئلة، داعمًا [[well-being|الرفاهية]] والثقة.
 - **سلبي:** يرتبط استخدام الذكاء الاصطناعي بـ[[anxiety-and-stress|القلق والتوتر]]، بما فيها المخاوف من الاستبدال، والتقويم غير المؤكد، والضغط لمواكبة الجديد. وتوثّق دراسات مثل [[kim-ai-anxiety-comprehensive-analysis|تحليل شامل لقلق الذكاء الاصطناعي]] و[[aivaluate-anxiety-assessment-2026|AIvaluate]] هذه الكلف الوجدانية. ويمكن ل[[shame-guilt-ai-regulation-computing-education|الخزي والذنب]] حول استخدام الذكاء الاصطناعي أن يقود إلى الإخفاء والإفصاح الانتقائي، مضّرًا بالانخراط الصادق ورفاهية [[social-emotional-learning|الوجداني الاجتماعي]]. وهذه الضغوط محلية واجتماعية لا مكتوبة: انظر [[social-norms-ai-use|الأعراف الاجتماعية لاستخدام الذكاء الاصطناعي]]. وشروط التقويم تضيف ضغطها الخاص: يجد [[harerimana-remote-proctoring-nursing-scoping-2026|مراجعة نطاقية للمراقبة عن بعد في تقويم التمريض]] الطلاب قلقين من الاتصال ومن اتهامهم بالغش خطأً، فيصف مستخدمو تطبيق إشراف أول مرة قلقه بأنه مثير للقلق ويبلّغون عن صعوبة التركيز أثناء مراقبتهم، وقرابة الخمس يصطدمون بإخفاقات امتداد المتصفح أو الاتصال رغم الموارد التحضيرية.
 
-### Identity impacts
+### الآثار على الهوية
 
 - **إيجابي:** يمكن للذكاء الاصطناعي أن يدعم [[learner-identity|تشكّل الهوية]] بسقالة الانتماء التأديبي والثقة والطموحات المهنية — مثل مساعدة الطلاب على رؤية أنفسهم ممارسين قادرين.
 - **سلبي:** يمكن للذكاء الاصطناعي أن يهدّد [[learner-identity|هوية المتعلّم]] عبر فقدان التأليف وشكّ الكفاءة — فعندما ينتج الذكاء الاصطناعي العمل، قد يتوقف الطلاب عن الشعور أنه "ملكهم". و[[t2i-competence-paradox-2026|مفارقة الكفاءة]] في المجالات الإبداعية تُظهر سهولة الاستخدام وهي تحُطّ الهوية الحرفية التي يستمدها الطلاب من التأليف.
 
-### Academic-integrity and fairness impacts
+### آثار النزاهة الأكاديمية والإنصاف
 
 - **سلبي:** يمكّن الذكاء الاصطناعي من أشكال جديدة من [[academic-integrity|الغش الأكاديمي]] (مقالات مولّدة بالذكاء الاصطناعي، إتمام غير مصرّح به)، ما يقود نقاشات حول [[reduce-ai-cheating|الكشف والتقليص]]. ويتفاعل هذا مع [[equity-in-ai-education|الإنصاف]]: فالوصول غير المتكافئ إلى أدوات الذكاء الاصطناعي وفهمها يمكنه أن يوسّع الفجوات بين الطلاب.
 
@@ -93,12 +94,12 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 ويمكن للتحقق أن يحوّل كيف يختبر الطلاب السؤال: فطلب شرح عملهم قرئ أولًا اتهامًا، لكن بمجرد أن أطره المنهج مقدمًا بوصفه تربيةً لا مراقبة، أفصحوا عن استخدام الذكاء الاصطناعي بانفتاح أكثر وعاملوا المهام مهامّ تعلّم، في محادثات من خمس إلى عشر دقائق ([[best-response-student-ai-dialog-2026|Mandernach, 2026]]).
 
-### Social and relational impacts
+### الآثار الاجتماعية والعلائقية
 
 - **إيجابي:** يمكن للذكاء الاصطناعي أن يوسّط [[collaborative-learning|التعاون]] و[[human-ai-collaboration|تفاعل الإنسان–الذكاء الاصطناعي]]، داعمًا العمل الجماعي وتفاعل الأقران والوصول إلى وجهات نظر متنوعة.
 - **سلبي:** يمكن للذكاء الاصطناعي أن يقلّل تفاعل الأقران والمعلّم الحقيقي، ويخلق ديناميات [[ai-sycophancy|تملقية]]، و — عند عمله بوصفه زميلًا غير مفصَح عنه — يعيد تشكيل خطاب المجموعة و[[agency|الفاعلية]] بطرق لا يستطيع المتعلّمون رؤيتها أو منازعتها (انظر [[jin-emergent-learner-agency-implicit-hai-2026|الفاعلية الناشئة للمتعلّم في التعاون الضمني بين الإنسان والذكاء الاصطناعي]]).
 
-### Long-run / capability impacts
+### الآثار طويلة المدى والقدرات
 
 - **إيجابي:** يمكن للذكاء الاصطناعي أن يساعد الطلاب على بناء مهارات قابلة للنقل إلى مكان عمل متكامل مع الذكاء الاصطناعي — [[lodge-adaptive-capabilities-genai-future-2026|القدرات التكيّفية]] مثل [[ai-literacy|ثقافة الذكاء الاصطناعي]]، و[[distributed-cognition|الإدراك الموزّع]]، و[[metacognition|ما وراء المعرفة]] — ويرفع التوقعات حول جاهزية مهارات الذكاء الاصطناعي ([[ithaka-sr-ai-skills-college-graduates-2026|توقعات مهارات الذكاء الاصطناعي للخريجين]]).
 - **سلبي:** يمكن لتجربة ذكاء اصطناعي مفرطة الاعتماد أو غير متأملة أن تترك الطلاب أقل قدرة على الأداء بلا ذكاء اصطناعي، وأقل ممارسة للاستدلال المستقل، وغير واثقين من قدراتهم الخاصة (انظر [[ai-misuse-learning-harm|إساءة استخدام الذكاء الاصطناعي وضرر التعلّم]]).
@@ -111,11 +112,13 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 ويمكن للمتوسطات داخل ملفّ إيجابي أن تُخفي ما يشتكي منه الطلاب. ففي الملفّ الخماسي الأبعاد لإطار التشريح، سجّلت الاستقلالية أدنى درجة بين أبعاد المنفعة عند 3.57 من 5، بينما كان الحمل المعلوماتي والضغط المعرفي أكثر القيود التي سمّاها الطلاب تكرارًا، فالفوج الذي قيّم التكامل السريري بأعلى درجة هو نفسه الذي وصف الصيغة بالثقل ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). ورقم رضا واحد كان سيُبلّغ عن ذلك بوصفه موافقة.
 
-## Connections
+ويمكن لطالبين أن يصفا استخدامًا متطابقًا للذكاء الاصطناعي ويعنيا به أشياء مختلفة. ففي [[rojas-estrada-zmet-student-perceptions-genai-2026|دراسة ZMET على 20 طالبًا جامعيًا]] في أربع جامعات أمريكية لاتينية، أسند الطلاب إلى الأداة أحد ثلاثة أدوار — أداة، أو محاور، أو سلطة تعرف سلفًا — واختلفت المشاعر التي جاءت مع الدور أكثر مما اختلف السلوك. فوقع الارتياح للقدرة على البدء جنبًا إلى جنب مع الانقباض من عبور خط، ولم يغيّر أيٌّ منهما ما فعلوه. والمنهج جدير بالملاحظة أيضًا: فقد أبرز استنطاق الاستعارة إسناد الدور الذي كان بند ليكرت عن التواتر سيطمسه.
+
+## الروابط
 
 ترتبط تجربة الطالب بـ[[cognitive-offloading|الإفراط في الاعتماد]] (الاعتماد المفرط على الذكاء الاصطناعي)، و[[ai-literacy|ثقافة الذكاء الاصطناعي]] (مهارات الاستخدام الفعّال)، و[[cognitive-offloading|الإحمال المعرفي]] (كيف يغيّر الذكاء الاصطناعي العمل المعرفي)، و[[student-engagement|المشاركة]] (كيف تقيس أنظمة الذكاء الاصطناعي سلوك الطالب وتستجيب له). وهي العضو الموجّه للمتعلّم في مظلة [[stakeholders|أصحاب المصلحة]]، والموطن لتلخيص كل الطرق التي يؤثر بها الذكاء الاصطناعي في الطلاب.
 
-## Implications for Practice
+## انعكاسات على الممارسة
 
 **For instructors**
 
@@ -132,7 +135,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 
 - أبلغ صراحةً عن حجم مجموعة غير المستخدمين وأسبابها؛ فـ32% من عيّنة من 7,087 طالبًا جماعة سكانية لا بقية متخلّفة.
 
-## Common Misconceptions
+## المفاهيم الخاطئة الشائعة
 
 **«الطلاب الذين يتجنبون الذكاء الاصطناعي متأخرون.»** فعدم الاستخدام موقف مُعلَّل في كثير من الأحيان لا فجوة: مسح بريطاني عابر للمؤسسات على **7,087 طالبًا** وجد أن **32% لم يستخدموا الذكاء الاصطناعي التوليدي للدراسة على الإطلاق**، ممن لم يستخدموه مشيرين إلى رغبتهم في أداء العمل بأنفسهم. واعتبار ذلك عجزًا في التبنّي يقلب النتيجة ويضغط على الطلاب للخروج من اختيار دفاعه ممكن.
 

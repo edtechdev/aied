@@ -1,7 +1,7 @@
 ---
 title: "Thủ thư (Librarians)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:57:21-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -12,7 +12,7 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/librarians"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
 > **Thủ thư** — những chuyên gia thư viện và thông tin, người dạy năng lực thông tin, thực hiện các buổi tư vấn nghiên cứu, xây dựng bộ sưu tập và các hệ thống khám phá tài liệu, và ngày càng ngồi ở vị trí đối tác con người của các công cụ tìm kiếm và gợi ý dựa trên AI. Trong các nghiên cứu, họ xuất hiện như những người xử lý câu hỏi về độ tin cậy mà một mô hình không thể tự giải quyết — liệu một bằng sáng chế, một tiêu chuẩn kỹ thuật hay một báo cáo ngành có đáng để dựa vào hay không — và như những đối tác trong việc đồng thiết kế khóa học và chính sách. Vị trí của họ trong [[ai-education|AI trong giáo dục]] vì thế mang tính kép: vừa là nhà giáo dục dạy đánh giá nguồn và chiến lược tìm kiếm, vừa là [[human-in-the-loop-ai|tầng con người]] bên trong các hệ thống được xây quanh truy xuất AI.
+
+Chọn văn bản là một phần của công việc đó, nơi giờ đã có một công cụ. Giao diện không cần mã của Bird kết hợp một transformer đã được tinh chỉnh với các đặc trưng ngôn ngữ học tính toán để trả về Key Stage, tuổi đọc và danh sách từ vựng được xếp hạng cho một văn bản được dán vào, đạt F1 0,996 trong khi không một họ mô hình đơn lẻ nào tiến gần tới ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Những câu hỏi cần cân nhắc
 
@@ -55,7 +57,7 @@ Căng thẳng này cắt theo cả hai hướng. Những trường hợp AI xử
 
 ## Đồng thiết kế, hợp tác và ai trả chi phí kiểm chứng
 
-Thủ thư cũng xuất hiện như những người đồng thiết kế chứ không phải nhà cung cấp dịch vụ. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand và Fundator]] ghi lại chương trình Partners for Algorithmic Literacy tại Purdue — một cộng đồng học tập sinh viên–giảng viên kéo dài sáu tuần do các thủ thư học thuật điều phối, nơi sinh viên đại học và giảng viên cùng tạo ra [[educational-policy-ai|chính sách]] khóa học về AI và các [[group-work|dự án nhóm]] tích hợp AI. Các tác giả định khung đây là một lựa chọn thay thế cho những tường thuật dựa trên sự thiếu hụt về việc sinh viên [[ai-misuse-learning-harm|lạm dụng AI]], và các phản tư của sinh viên trong chương trình SPIRaL cho thấy năng lực thông tin đang được học lại: người tham gia ban đầu đánh đồng nó với đánh giá nguồn, rồi chuyển dần sang đọc nó như một thực hành học thuật nhiều tầng gắn với [[agency|quyền chủ động]]. Sự chuyển dịch đó — từ kiểm tra nguồn sang phán đoán việc sản xuất tri thức — chính là điều thủ thư được định vị để tạo ra.
+Thủ thư cũng xuất hiện như những người đồng thiết kế chứ không phải nhà cung cấp dịch vụ. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand và Fundator]] ghi lại chương trình Partners for Algorithmic Literacy tại Purdue — một cộng đồng học tập sinh viên–giảng viên kéo dài sáu tuần do các thủ thư học thuật điều phối, nơi [[undergraduate-education|sinh viên đại học]] và giảng viên cùng tạo ra [[educational-policy-ai|chính sách]] khóa học về AI và các [[group-work|dự án nhóm]] tích hợp AI. Các tác giả định khung đây là một lựa chọn thay thế cho những tường thuật dựa trên sự thiếu hụt về việc sinh viên [[ai-misuse-learning-harm|lạm dụng AI]], và các phản tư của sinh viên trong chương trình SPIRaL cho thấy năng lực thông tin đang được học lại: người tham gia ban đầu đánh đồng nó với đánh giá nguồn, rồi chuyển dần sang đọc nó như một thực hành học thuật nhiều tầng gắn với [[agency|quyền chủ động]]. Sự chuyển dịch đó — từ kiểm tra nguồn sang phán đoán việc sản xuất tri thức — chính là điều thủ thư được định vị để tạo ra.
 
 Hai nhánh nữa vạch ra giới hạn của vai trò. [[pearls-epistemic-verification-2026|Khuôn khổ PEARLS]] nêu Access, Legitimacy và Source trong sáu chiều kiểm chứng của nó, và lưu ý rằng việc kiểm chứng tiêu tốn quyền truy cập cơ sở dữ liệu, ngôn ngữ chuyên ngành và đôi khi cả các công cụ trả phí — nên những người học có ít nguồn lực hơn phải gánh gánh nặng lớn hơn để chứng minh việc sử dụng có trách nhiệm, và thủ thư được nêu tên trong số các bên mà việc đồng thiết kế đòi hỏi. [[aarc-ai-research-competency-2026|Khuôn khổ AARC]] làm rõ mục tiêu giảng dạy: kiểm chứng, trích dẫn và phản tư như những cam kết lặp lại, được đánh giá qua chính quá trình nghiên cứu — bao gồm việc phát hiện bịa đặt và thiên kiến — chứ không phải qua sản phẩm. Tổng quan của [[hingle-collaborative-ai-literacy-2025|Hingle và Johri]] cho thấy chính những thiết kế mà thư viện đã dùng có thể chuyển giao: lợi ích của làm việc nhóm đối với năng lực thông tin khái quát hóa sang việc học [[ai-literacy|năng lực AI]], kể cả khi có [[agentic-ai|AI tác tử]] làm đối tác.
 

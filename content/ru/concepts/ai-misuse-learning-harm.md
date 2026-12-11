@@ -1,7 +1,7 @@
 ---
 title: Злоупотребление ИИ и вред обучению
 created: "2026-10-13T20:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T22:04:13-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 
 ## Зависимость как путь к выгоранию
 
-Злоупотребление вредит большему, чем успеваемость. Опрос 276 китайских студентов старших курсов
+Злоупотребление вредит большему, чем успеваемость. Опрос 276 китайских [[undergraduate-education|студентов старших курсов]]
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) моделировал зависимость от ИИ как медиатора между
 защитными ресурсами учащегося и учебным выгоранием и обнаружил, что она несла весь эффект: [[self-efficacy|академическая самоэффективность]]
 и, более слабо, поддержка [[teacher-role|преподавателя]] обе снижали зависимость от ИИ, которая в свою очередь предсказывала выгорание. Оба косвенных пути

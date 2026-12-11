@@ -11,9 +11,9 @@ discipline: [information technology]
 confidence: high
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -41,6 +41,8 @@ ai_assist:
 Institusi menghabiskan tahun-tahun pertama [[generative-ai|AI generatif]] dengan membeli akses: lisensi [[conversational-ai|chatbot]] di sini, asisten penulisan di sana, masing-masing dengan ketentuan dan jalur datanya sendiri. Hasilnya adalah portofolio yang tak ada yang bisa menggambarkannya dalam satu kalimat, dan serangkaian pertanyaan (ke mana prompt itu pergi, siapa yang menyetujui model ini, berapa yang kita belanjakan) yang tak bisa dijawab satu kantor mana pun. Argumen bahwa lapisan ini memediasi makna, bukan sekadar menyampaikan alat, dikembangkan pada [[critiques-of-ai-in-education|Kritik terhadap AI dalam Pendidikan]].
 
 Memperlakukan AI sebagai infrastruktur adalah responsnya. Artinya ada lapisan penyajian bersama, sebuah gateway yang menerapkan aturan institusi pada setiap permintaan, dan telemetri yang cukup untuk melihat biaya, beban, dan kegagalan. Klaim dalam literatur bukan bahwa ini lebih murah. Klaimnya adalah bahwa ini menjadikan institusi pihak yang memutuskan, yang merupakan jenis klaim berbeda dan lebih sulit diuji.
+
+Di sisi pengajaran, lapisan institusional terutama terdaftar sebagai penghalang. Di 31 studi tentang guru bahasa Inggris universitas, kekurangan institusional menghasilkan 68 rujukan terkode tentang frustrasi kompetensi berbanding 51 untuk siswa. Dukungan institusional menyumbang 23 rujukan kepuasan kompetensi dan 5 untuk keterhubungan; [[educational-policy-ai|kebijakan]] yang tidak jelas atau tidak ada adalah salah satu dari empat kendala yang disebut tinjauan itu, di samping pelatihan yang berhenti pada fungsi alat dan dukungan sebaya yang tipis. Institusi yang belum memutuskan dialami sebagai ancaman terhadap kompetensi alih-alih sebagai izin yang ditahan, yang merupakan sisi biaya dari klaim bahwa infrastruktur menjadikan institusi pihak yang memutuskan. Hitungan itu memberatkan perhatian dalam literatur, bukan guru ([[lin-contextual-factors-language-teachers-genai-2026|Lin dkk., 2026]]).
 
 Makalah-makalah yang terkumpul di sini juga memperlebar apa yang dihitung sebagai infrastruktur. Dua di antaranya menyangkut inferensi untuk obrolan dan pengajaran, satu menyangkut kantor registrar, dan satu menyangkut catatan penilaian. Begitu artikulasi mata kuliah, [[learning-analytics|analitik]] beban kerja, dan akumulasi bukti bergantung pada embedding dan panggilan model, kantor belakang sama bagiannya dengan rak GPU. Argumennya adalah bahwa infrastruktur ada di mana pun sebuah institusi diam-diam mendelegasikan suatu keputusan kepada model.
 

@@ -1,7 +1,7 @@
 ---
 title: تحليلات المستشعرات وتتبّع النظرة
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T22:17:25-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -86,6 +86,8 @@ connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-
 والتسمية غالبًا أضعف حلقة. تنبّأ E3Sense بتقييمات المتعلّمين أنفسهم للمقاطع، وكان 63% من تلك التقييمات عند مستويَي الانخراط. فالنموذج يستطيع أن يسجّل نتيجة جيدة بتعلّم التوزيع بدل الحالة. وحين أضاف الباحثون تعريفات المتعلّمين أنفسهم للانخراط، ارتفعت الدقّة من 64.6% إلى 71.5%، ما يشير إلى أن التسميات والإشارات كانت تقيس أشياء مختلفة جزئيًا ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
 
 و[[assessment-validity|التحقّق]] يمكن أن ينفخ النموذج. فقد بلغ معيار قياس لخمسة عشر نموذجًا للتنبّؤ بالألفة من EEG قيمة 0.9853 F1 في تحقّق متقاطع طبقي. أما Group K-Fold المستقلّ عن المحاولة، الذي يحترم البنية الزمنية، فأنزل الذروة إلى 0.6038 F1 مقابل مستوى صدفة 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). فالرقم الأول يصف التسريب؛ والثاني يصف التعلّم.
+
+**التضخّم منهجي، لا خطأ مختبر واحد.** أعاد تشغيل 14 مجموعة بيانات تحت بروتوكول واحد مستقلّ عن الشخص تقليصَ دقة الميدان المُبلَّغة نحو مستوى الصدفة. ففي مجموعة بيانات EEG الصينية صارت قيمة AUC البالغة 87.6% من التقييم الأصلي المعتمد على المستخدم 59.1% حين كان متعلّمو الاختبار غير مرئيين، ولم يتجاوز أي نمط — EEG أو فيديو الوجه أو تتبّع العين أو الإشارات الفسيولوجية — مستوى الصدفة إلا قليلًا ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). وقد ساوى المصنّفات الأبسط النماذج العميقة والاتحادية أو تفوّقت عليها، وهكذا تبدو الإشارة الرقيقة. وشرود الذهن حالة الاختبار؛ والبروتوكول هو الحجة، لأن كل ادعاء بأن مستشعرًا يقرأ حالة ذهنية هو ادعاء بالتعميم على متعلّم لم يره النموذج قط.
 
 والمرافق العصبي ليس درجة. ارتبطت الصور المُعاد بناؤها من EEG بأداء الاختبار عند R² = 0.79 عبر 55 مشاهدة مشارك-فيديو. وأظهرت العناصر المُجابة صحيحًا أيضًا تشابهًا دلاليًا أعلى من الخاطئة. ومع ذلك أنتج مشارك واحد إعادة بناء عالية الجودة وأجاب خطأً، فجودة إعادة البناء لا تُقرأ كصواب ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
 

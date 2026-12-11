@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: 모의
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:47:52-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -44,8 +44,9 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ### AI와 모의
 
 - **AI 추동 환경:** 적응형 모의는 학습자의 상태에 난이도와 시나리오를 조정하며, [[adaptive-learning|적응 학습]]과 [[reinforcement-learning|강화 학습]] 기반 코칭과 연결됩니다.
+- **자격 준비로서의 가상 환자:** 600시간 간호 독일어 과정에 AI 가상 환자 플랫폼을 추가하자 첫 응시 B2 시험 실패율이 66.7%에서 25.0%로 줄었으며(n = 25), 그 이득은 능동적 말하기에 집중되었습니다([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich 외, 2026]]).
 - **[[virtual-and-augmented-reality|가상 환경]]과 AI 계층의 이득은 분리될 수 있습니다.** 3주간의 9학년 옴의 법칙 단원에서 조정된 성취도는 AI 지원 가상 실험실이 30점 만점에 23.45, AI 없는 같은 실험실이 20.51, 물리 실험실이 16.57이었습니다([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li and Ahmad (2026)]]). 학급 단위로 각기 다른 교사가 배정되었으므로, 이는 세 가지 교실 배치를 서술하는 것이지 에이전트 단독의 효과가 아닙니다. 바이러스학 실험실 모듈은 반대 방향의 귀속 문제를 보여 줍니다. 그 학급은 가상 연습을 훨씬 더 자주 통과했지만, 모의가 강좌 그래프, 기반을 둔 조수, 적응적 라우팅과 함께 도착했으므로 그 자체의 기여는 분리될 수 없습니다([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
-- **프롬프트 생성 모의가 손안에 맞춤형 실험실을 넣습니다.** 교수자는 재사용 가능한 프롬프트 틀에서 강좌가 필요로 하는 주제의 브라우저 실행 모델(슬라이더, 애니메이션, 시간 의존적 그래프)을 생성할 수 있으며, 가장 가까운 출판된 모의를 받아들이는 대신 각각을 두 번 검증합니다 — 기술적으로, 그런 다음 알려진 해석해적 해법에 대해([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025)]]).
+- **프롬프트 생성 모의가 손안에 맞춤형 실험실을 넣습니다.** 교수자는 재사용 가능한 프롬프트 틀에서 강좌가 필요로 하는 주제의 브라우저 실행 모델(슬라이더, 애니메이션, 시간 의존적 그래프)을 생성할 수 있으며, 가장 가까운 출판된 모의를 받아들이는 대신 각각을 두 번 검증합니다 — 기술적으로, 그런 다음 알려진 해석해적 해법에 대해([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025]]).
 - **인간 상대방의 자동화.** [[astra-atco-training-simulator|Chew et al. (2026)]]는 항공 교통 관제 모의에 배치되는 전문가 인간 역할극 배우들을 자율적인 [[llm|LLM]] sim-pilot으로 대체하여, 훈련 역량의 병목을 제거합니다. 그들의 미세조정된 음성 파이프라인은 싱가포르 억양의 항공 음성에 대한 단어 오류율을 107.80%에서 23.45%로 낮췄으나, 모든 평가는 구성 요소 수준이었고 훈련생 집단 실행은 없었습니다.
 - **훈련 동반자로서의 적대적 모의 장치.** [[residencyrl-clinical-rl-training-2026|ResidencyRL (Liévin et al., 2026)]]는 57K 사례 시나리오 파이프라인에 걸쳐 적대적으로 행동하도록 만들어진 LLM 환자 모의 장치와 정책 에이전트를 짝짓습니다. 그것들을 상대로 훈련하는 것이 놓친 위험 신호 비율을 약 3분의 1 줄였고, 맹검한 임상의들은 나란히 비교의 87.6%에서 훈련된 에이전트를 선호했습니다.
 - **빠진 사례 상태를 명시적으로 인코딩하십시오.** 다중 에이전트 표준화 환자 시스템은 의도 인식, 사례 기반 응답 생성, 그리고 세션 후 평가를 분리하여, 네 종류의 빠진 정보를 구별합니다 — 임상적으로 음성인 것, 환자에게 알려지지 않은 것, 아직 평가되지 않은 것, 그리고 사례에 없는 것 — 왜냐하면 그것들을 "정상"으로 붕괴시키면 뒷받침되지 않는 임상적 사실을 주입하기 때문입니다([[medeasy-ai-standardized-patients|Gao et al. (2026)]]).
@@ -69,7 +70,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 - **디지털 트윈은 하드웨어 청구서가 붙은 모의이며, 그 청구서가 누가 참여할 수 있는지를 규정합니다.** [[engineering-education|engineering]]과 STEM [[higher-ed|고등 교육]]에서 디지털 트윈에 관한 11개 연구의 [[meta-analysis-systematic-review|systematic review]]는 모든 구현이 실시간 동기화와 함께 작동하는 프로토타입을 제공했으나, 단 세 개만이 통계적으로 유의미한 [[learning-gains|learning gains]]를 보고했음을 발견했습니다. 물리적 장비는 다섯 연구에서 접근을 동시 학생 1–3명으로 제한했으며, 감소된 사회적 상호작용이 여섯 연구에서 가장 많이 언급된 교수법적 도전이었습니다([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al. (2026)]]).
 - **에이전트 기반 모의는 [[metacognition|메타인지]] 이론을 검증 가능한 체계로 모형화할 수 있습니다.** 5수준 AMERT 모델과 NetLogo 모의를 결합한 에이전트 기반 디지털 트윈 발상의 틀은 연구자가 학습자 원형과 과제 조건을 바꾸며 메타인지 궤적을 관찰할 수 있게 했습니다. 다만 저자들은 그 산출물이 가설 생성일 뿐 실제 학습자에 관한 증거가 아니라고 강조합니다([[agent-based-digital-twin-metacognition-2026|Guo, 2026]]). 모의는 달리 관찰하기 어려운 이론을 위한 가상 실험실이 됩니다.
-- **추론 향상은 대본 사례 안에서 측정되었습니다.** 학부 [[medical-education|의학 교육]]에서 AI 기반 임상 모의에 관한 30개 연구의 범위 검토는 그중 23개(76.7%)가 텍스트 기반 가상 환자나 챗봇 위에 세워졌음을 발견했으며, 사례는 대부분 사전 선택된 데이터 요소와 제한된 변이성으로 경계 지어져 있었습니다([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). 따라서 보고된 임상 추론 향상은 잘 정의되지 않은 상황의 관리가 아니라 엄선된 시나리오 안에서의 수행을 서술합니다. 이 검토의 더 지속적인 기여는 과정 증거입니다. 타임스탬프가 찍힌 로그와 전사록은 약한 진단 수행 뒤에 있는 좁은 데이터 수집, 수정되지 않은 가설, 과신을 드러냈으며, 이는 지필 시험으로는 볼 수 없는 것입니다.
+- **추론 향상은 대본 사례 안에서 측정되었습니다.** [[undergraduate-education|학부]] [[medical-education|의학 교육]]에서 AI 기반 임상 모의에 관한 30개 연구의 범위 검토는 그중 23개(76.7%)가 텍스트 기반 가상 환자나 챗봇 위에 세워졌음을 발견했으며, 사례는 대부분 사전 선택된 데이터 요소와 제한된 변이성으로 경계 지어져 있었습니다([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). 따라서 보고된 임상 추론 향상은 잘 정의되지 않은 상황의 관리가 아니라 엄선된 시나리오 안에서의 수행을 서술합니다. 이 검토의 더 지속적인 기여는 과정 증거입니다. 타임스탬프가 찍힌 로그와 전사록은 약한 진단 수행 뒤에 있는 좁은 데이터 수집, 수정되지 않은 가설, 과신을 드러냈으며, 이는 지필 시험으로는 볼 수 없는 것입니다.
 
 - **교육과정이 모의의 가치를 결정하는 단위입니다.** 교육과정 연결 모형(Curricular Bridge Model)은 모의의 수익이 플랫폼 충실도가 아니라 프로그램 전반에 걸쳐 경험이 어떻게 배열되는지 — 맥락 재사용, 추론 요구의 변화, 진전에 먹이는 증거 — 에 달려 있다고 주장합니다([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]]).
 - **모의 내담자가 증거를 앞질렀습니다.** 상담자 교육에서의 생성형 AI에 관한 14개 출처의 범위 검토는 AI 모의 내담자가 지배적인 응용임을 발견했으나, 어떤 연구도 훈련생 역량을 측정하거나, 비교 조건을 사용하거나, 위기 및 위험 평가 시나리오를 시험하지 않았습니다([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman et al., 2026]]).
@@ -79,6 +80,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 모의는 [[active-learning|능동적 학습]], [[adaptive-learning|적응 학습]], 그리고 [[pedagogical-agent|교수 에이전트]]와 연결됩니다. 그것은 경험적이고 [[constructivist|구성주의]] 학습을 위한 기제이며, 적응적이고 현실적인 연습 환경을 생성하는 AI의 능력에 의해 증폭됩니다.
 
 모의 기반 학습은 이제 합성 환자, 학생, 역할극 상대를 포함하며, [[ai-avatars-and-synthetic-instructors|AI 아바타와 합성 교수자]]는 이들의 동의, 공개, 인물 충실도 문제가 장비나 시나리오의 충실도와 같지 않다고 주장합니다.
+
+## 모의라는 말이 더는 맞지 않는 곳
+
+이 문헌에서 세 가지가 모의(simulation)라 불리며, 그것들은 서로 다른 기술을 가르칩니다. **가상 실험실**은 기구를 모의하므로 모든 판독값이 계산되고 모든 실패가 설계됩니다. 그것은 실험의 모형입니다. **원격 실험실**은 아무것도 모의하지 않습니다. 장비와 측정이 실제이고 방만 없는 것입니다. **디지털 트윈**은 물리 시스템의 살아 있는 계산 대응물을 옆에 두므로, 학생은 모형이 예측한 것과 실제 장치가 한 것을 비교할 수 있습니다.
+
+그 구분은 한 연구가 무엇을 주장할 수 있는지에 중요합니다. 가상 실험실을 "모의"라 부르고 원격 실험실을 "직접 실습"이라 부르는 비교는 서로 다른 두 가지를 동시에 시험하는 것이며, 발표된 연구들은 이를 일상적으로 합니다. [[virtual-labs|가상 및 원격 실험실]]은 그 배치와 그에 관한 증거를 다루고, 모의는 세계를 대체하는 모형을 다룹니다.
 
 ## 위임할 수 없는 것
 

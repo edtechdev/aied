@@ -1,13 +1,13 @@
 ---
 title: Pesquisa Baseada em Design
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-11-29T13:50:27-05:00"
+updated: "2026-12-10T21:35:57-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ A DBR não é um design único, mas um laço iterativo, tipicamente composto por
 4. **Refinamento** — analisar dados, revisar o design e iterar (frequentemente ao longo de múltiplos ciclos).
 5. **Saída de teoria e artefato** — produzir tanto uma intervenção utilizável quanto princípios de design generalizáveis ou um modelo validado.
 
-O exemplo canônico de AIEd é o estudo do [[ai-assisted-collaborative-learning-model-dbr|Modelo de Aprendizagem Colaborativa Assistida por IA (AACL)]], que rodou um ciclo de DBR em quatro fases — análise de necessidades, design do modelo, uma implementação em sala de aula de oito semanas com graduandos indonésios, e refinamento do modelo — iterando sobre um ciclo de aprendizagem de quatro estágios (identificação do problema → investigação [[collaborative-learning|colaborativa]] assistida por IA → [[problem-solving|resolução colaborativa de problemas]] → reflexão e apresentação).
+O exemplo canônico de AIEd é o estudo do [[ai-assisted-collaborative-learning-model-dbr|Modelo de Aprendizagem Colaborativa Assistida por IA (AACL)]], que rodou um ciclo de DBR em quatro fases — análise de necessidades, design do modelo, uma implementação em sala de aula de oito semanas com [[undergraduate-education|graduandos]] indonésios, e refinamento do modelo — iterando sobre um ciclo de aprendizagem de quatro estágios (identificação do problema → investigação [[collaborative-learning|colaborativa]] assistida por IA → [[problem-solving|resolução colaborativa de problemas]] → reflexão e apresentação).
 
 ## Como a DBR aparece na pesquisa
 

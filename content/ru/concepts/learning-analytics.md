@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
 
-updated: "2026-11-29T14:00:44-05:00"
+updated: "2026-12-10T22:17:12-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -79,7 +79,7 @@ updated: "2026-11-29T14:00:44-05:00"
 
 Обращённая к учащемуся панель мониторинга не лучше, чем её охват: в исследовании письма в Гонконге среди учащихся 9-го класса классификатор промптов достиг макро-F1 0,757, около трети из 46 студентов открывали три панели мониторинга использования генеративного ИИ, а различия между группами в копировании и ориентированном на обучение [[prompt-engineering|промптинге]] не были надёжными ([[learning-analytics-genai-secondary-writing-2026|Fong и др. (2026)]]).
 
-Аналитика может проверять задание ещё до того, как студент с ним встретится. В четырёх фокус-группах с 26 студентами бакалавриата по STEM воспринимаемая полезность дискуссионной доски шла за когнитивной требовательностью промпта, а не за платформой, поэтому проектный ответ — панель мониторинга для преподавателя, которая классифицирует черновик промпта и предлагает правки ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner и Nugent, 2026]]). У обнаружения зеркальное слепое пятно: сопоставление более 5 000 промптов с банком из 572 вопросов преодолело порог сходства 75 в 121 случае, и ручная проверка подтвердила 74 как поиск решения, поэтому дословное копирование было видно, а пересказ — нет ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry и Dosse, 2026]]).
+Аналитика может проверять задание ещё до того, как студент с ним встретится. В четырёх фокус-группах с 26 студентами [[undergraduate-education|бакалавриата]] по STEM воспринимаемая полезность дискуссионной доски шла за когнитивной требовательностью промпта, а не за платформой, поэтому проектный ответ — панель мониторинга для преподавателя, которая классифицирует черновик промпта и предлагает правки ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner и Nugent, 2026]]). У обнаружения зеркальное слепое пятно: сопоставление более 5 000 промптов с банком из 572 вопросов преодолело порог сходства 75 в 121 случае, и ручная проверка подтвердила 74 как поиск решения, поэтому дословное копирование было видно, а пересказ — нет ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry и Dosse, 2026]]).
 
 Частотное кодирование [[qualitative-research|качественных]] данных — это точка входа, а не приговор: в исследовании с десятью участниками одни преподаватели читали частотные кодировки как продуктивный способ войти в материал, тогда как другие предупреждали, что они скрывают редкие, но критически важные ответы, поэтому конструкция сохраняет связь каждого агрегированного представления с дословным текстом студента ([[wordstream-glass-learning-analytics|Nguyen и др. (2026)]]).
 
@@ -106,6 +106,8 @@ updated: "2026-11-29T14:00:44-05:00"
 - Трасса, собранная для обратной связи, и трасса, собранная для оценки, — это разные поведения: узнав, что запись может быть оценена, учащиеся управляют тем, что она показывает, поэтому лог измеряет презентацию обучения в той же степени, что и само обучение ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins и Lindín Soriano (2026)]] обнаружили, что студенты ожидали действий от сотрудников и учреждений по аналитике риска больше, чем ожидали использовать ту же информацию для собственных решений, — что указывает на разрыв ожиданий в аналитике, подаваемой как поддержка саморегуляции.
+
+- **Ориентированная на семью аналитика — отдельная проблема заинтересованных сторон.** Проектировочные воркшопы и интервью с 16 учениками средней школы и 10 опекунами обнаружили, что полосы освоения давали опекунам мало ориентиров, если не были привязаны к конкретному решению о поддержке, тогда как ученики хотели контроля над тем, когда активируется участие опекуна ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). Один и тот же сигнал прогресса поэтому поддерживает мониторинг для одного члена семьи и пересмотр целей для другого, что является проблемой действенности, а не визуализации.
 
 ## Методы и сетевой анализ
 
@@ -149,6 +151,8 @@ updated: "2026-11-29T14:00:44-05:00"
 Панели мониторинга и системы раннего оповещения концентрируют риск [[automation-bias|автоматизационной предвзятости]]: флаг утверждает суждение, которое человек может принять потому, что оно существует, а не потому, что оно проверено.
 
 При неизменных мультимодальных индикаторах добавление только нарративного объяснения повысило интерпретацию (η² = 0,166) и конструирование смысла (η² = 0,220) у будущих преподавателей, тогда как действенное преобразование не сдвинулось, — узким местом был слой интерпретации, а не данные ([[liu-teaching-analytics-dashboard-2026|Liu и др., 2026]]).
+
+**Панель мониторинга меняет практику, когда преподаватель может изменить работу студента.** Три учителя математики средней школы использовали одну и ту же интерактивную панель на одной и той же задаче и каждый раз следовали одной и той же последовательности — отследить сдачу, вмешаться, побудить к рефлексии, — но ради разных целей: коллективной проверки, тестирования под руководством студента и проверки под руководством преподавателя ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]). Их практику от обычной аналитики отделяла редактируемость. Преподаватель мог изменить работу студента, добавив прямоугольник к рисунку, который должен был показать квадратность, спроецировать её обратно и превратить показ рассуждения студента в контрпример, на который класс должен был ответить. Слой аналитики, который лишь визуализирует рассуждение, оставляет вмешательство на то, что преподаватель сумеет импровизировать.
 
 ## Распространённые заблуждения
 

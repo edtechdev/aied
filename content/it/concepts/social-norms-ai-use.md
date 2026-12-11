@@ -1,7 +1,7 @@
 ---
 title: Norme sociali nell'uso dell'IA
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:18:00-05:00"
+updated: "2026-12-10T20:03:08-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 translation_of: "concepts/social-norms-ai-use"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
@@ -65,11 +65,13 @@ Se i pari non possono vedere accuratamente l'uso dell'IA, allora le regole che s
 
 Questo schema sposta la norma da "usa o non usa" ad "ammetti o non ammetti". Un'aula può avere una forte norma anti-IA sulla carta, un uso diffuso nella pratica, e un equilibrio di silenzio in mezzo, senza che nessuno sia confuso su ciò che la regola dice. Predice anche dove atterra il costo: su chi apprende meno in grado di gestire il rischio sociale, e sui [[equity-in-ai-education|discenti il cui uso visibile comporta conseguenze diverse]].
 
+Una risposta non richiede alcuna rivelazione, e la norma che si forma intorno alla pubblicazione di una risposta non riguarda l'ammettere l'uso. Dove una classe si riunisce in modo anonimo in un server di chat e pubblica le risposte mentre lavora, Wood sostiene che uno o due partecipanti bastano a fissare il tetto di una classe, perché è l'artefatto a trasferirsi, non l'abitudine. La condivisione delle risposte con studenti iscritti allo stesso momento era «il modo più comune» in cui gli intervistati di Costley (2019) imbrogliavano, fatto «senza pensarci molto», e Malik et al. (2023) riportano che il 63,1% degli studenti che hanno intervistato condivideva le risposte d'esame con gli amici «la maggior parte delle volte ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).»
+
 Il lato del docente della stessa emozione è misurabile. [[vassallo-ai-guilt-complex-faculty-2026|Un'indagine sul corpo docente]] che usa un AI Guilt Index a quattro item (alpha di Cronbach = 0,88) ha rilevato un senso di colpa anticipatorio superiore al rimorso esperito: il punteggio medio dell'indice era 2,39 (DS = 1,01), con il 22,9% dei partecipanti sopra il punto intermedio. I non-utenti di IA hanno riferito un senso di colpa *più alto* (M = 3,25, DS = 1,04, n = 8) rispetto agli utenti (n = 101, M = 2,32, DS = 0,97), t(8,39) = 2,00, p = 0,078, e l'item sul rimorso ha separato i gruppi in modo più netto, t(7,79) = 2,44, p = 0,041. L'analisi dei cluster ha prodotto quattro profili: Comfortable Adopters (26,6%), Guilty Non-Users (29,4%), Cautious Users (28,4%) e Morally Distressed Avoiders (15,6%), con differenze confermate sul senso di colpa, F(3, 105) = 22,13, p < 0,001, eta-quadrato = 0,39.
 
 Una norma che fa sentire in colpa le persone che non hanno agito sta operando attraverso l'anticipazione. Questo è un vero meccanismo regolatore, ed è invisibile a qualsiasi audit di policy che guardi solo a ciò che docenti e studenti fanno.
 
-Un'indagine su 409 studenti universitari mette lo stesso meccanismo in una regressione: la rivelazione percepita dei pari e la comodità con i docenti erano i predittori più forti della rivelazione dello studente stesso, davanti alla disattivazione morale ([[qu-wang-disclose-or-not-genai-2026|Qu e Wang (2026)]]). Ciò che uno studente tratta come norma è ciò che crede facciano i propri pari, che è l'impressione che lo studio sulla percezione sopra mostra sistematicamente grossolana. La rivelazione, su questa evidenza, è una risposta a una norma creduta anziché a una regola scritta o a uno standard etico personale.
+Un'indagine su 409 [[undergraduate-education|studenti universitari]] mette lo stesso meccanismo in una regressione: la rivelazione percepita dei pari e la comodità con i docenti erano i predittori più forti della rivelazione dello studente stesso, davanti alla disattivazione morale ([[qu-wang-disclose-or-not-genai-2026|Qu e Wang (2026)]]). Ciò che uno studente tratta come norma è ciò che crede facciano i propri pari, che è l'impressione che lo studio sulla percezione sopra mostra sistematicamente grossolana. La rivelazione, su questa evidenza, è una risposta a una norma creduta anziché a una regola scritta o a uno standard etico personale.
 
 ## Il libro delle regole locale: discipline e aule
 

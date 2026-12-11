@@ -1,7 +1,7 @@
 ---
 title: Valutazione tra pari
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T21:21:20-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Il vincolo decisivo era l'adozione, non la qualità. Un assistente integrato in 
 
 ## La GenAI come scaffolding interno al feedback tra pari e alla valutazione di gruppo
 
-Il test più rigoroso di quanto conti la progettazione è un esperimento randomizzato a grappoli multisito. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] ha randomizzato 48 sezioni in 4 università — 1.176 studenti universitari del primo anno in [[biology-education|biologia]], [[chemistry-education|chimica]] e [[physics-education|fisica]] — a quattro condizioni per l'argomentazione scientifica: solo feedback tra pari, feedback GenAI diretto, feedback GenAI riflessivo (autovalutazione poi critica dell'IA), e un ibrido di autovalutazione → feedback tra pari → critica GenAI. La GenAI diretta superava il feedback tra pari sulla qualità immediata dell'argomentazione ma mostrava un [[transfer-of-learning|transfer]] più debole; le progettazioni riflessiva e ibrida producevano una maggiore ricezione del feedback e apprendimento autoregolato; l'ibrido mostrava il vantaggio più chiaro sull'apprendimento concettuale; entrambe superavano la GenAI diretta sul transfer differito senza IA. Il valore della GenAI, concludono gli autori, dipende meno dall'accesso che dal fatto che l'ambiente preservi l'agentività e la proprietà dello studente durante la revisione.
+Il test più rigoroso di quanto conti la progettazione è un esperimento randomizzato a grappoli multisito. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] ha randomizzato 48 sezioni in 4 università — 1.176 [[undergraduate-education|studenti universitari]] del primo anno in [[biology-education|biologia]], [[chemistry-education|chimica]] e [[physics-education|fisica]] — a quattro condizioni per l'argomentazione scientifica: solo feedback tra pari, feedback GenAI diretto, feedback GenAI riflessivo (autovalutazione poi critica dell'IA), e un ibrido di autovalutazione → feedback tra pari → critica GenAI. La GenAI diretta superava il feedback tra pari sulla qualità immediata dell'argomentazione ma mostrava un [[transfer-of-learning|transfer]] più debole; le progettazioni riflessiva e ibrida producevano una maggiore ricezione del feedback e apprendimento autoregolato; l'ibrido mostrava il vantaggio più chiaro sull'apprendimento concettuale; entrambe superavano la GenAI diretta sul transfer differito senza IA. Il valore della GenAI, concludono gli autori, dipende meno dall'accesso che dal fatto che l'ambiente preservi l'agentività e la proprietà dello studente durante la revisione.
 
 Anche sequenziare il feedback dell'IA prima della discussione tra pari, anziché dopo, ha migliorato i risultati: rispetto al solo feedback tra pari, 122 studenti cinesi di EFL ai quali è stato fornito un feedback integrato IA-pari hanno riportato un maggiore engagement affettivo, comportamentale e cognitivo (η² parziale = 0,29, 0,28, 0,32) e hanno superato i compagni su tutte e quattro le dimensioni della scrittura IELTS, con il valore più alto per il task achievement (d = 1,41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

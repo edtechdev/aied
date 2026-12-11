@@ -12,7 +12,7 @@ page_kind: [framework, synthesis]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/learning-sciences
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T20:45:15-05:00"
 connected_concepts: [learning-theories, cognitive-psychology, pedagogy, learning-design, research-methods-aied, theory-development-aied, design-based-research, teacher-education, educational-development, discipline-specific-aied, intelligent-tutoring, learning-analytics, assessment-validity, educational-measurement, cognitive-offloading, learning-gains, transfer-of-learning, teacher-role, equity-in-ai-education, educational-policy-ai]
 connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive-overgeneralization-adaptive-learning-2026, demographic-signals-llm-student-assessment-2026, learning-paths-patterns-learning-design-2026, pause-ai-cognitive-offloading-self-reflection-2026, perrotta-zero-shot-governance-2026, rachatasumrit-example-problem-ratio-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, sutedjo-faculty-genai-tpack-21-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, genai-support-threaten-learning-k20-expert-consensus-2026, three-pathways-student-ai-interaction-2026, agent-type-feedback-style-self-directed-learning-2026, metacognitive-processes-genai-interaction-logs-2026, sun-student-genai-entanglement-literacy-demands-2026, genai-reliance-human-agency-collaborative-learning-2026, wang-genai-metacognitive-prompting-preconceptions-2026]
 ---
@@ -62,6 +62,9 @@ connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive
 
 - **التقرير الذاتي عن تفريغ المتعلّم نفسه.** يُترجم [[pause-ai-cognitive-offloading-self-reflection-2026|Alam (2026)]] أدبيات [[cognitive-offloading|التفريغ الإدراكي]] إلى PAUSE، وهو فحص ذاتي في المتصفح وحده بأربعة مجالات، كل بند من عصر النماذج اللغوية الكبيرة فيه مرتكز إلى مصدر، بلا مركّب، وبلا تخزين، وبلا نموذج في الإنتاج؛ ونطاقاته وصفية لا معيّرة، والقراءة لا يجوز أن تبرّر قرارات التقويم أو القبول أو التوظيف. وحدوده المعلنة تهم: فالتقرير الذاتي عن التفريغ عرضة للقدرة التي يعالجها، ومن يستخدم الذكاء الاصطناعي كـ[[scaffolding|سقالة]] بقصد يظهر كأنه يفرّغ إدراكيًا في عدة بنود، ويبقى ما إذا كان التفريغ المرتبط بالذكاء الاصطناعي متميزًا عن الاعتماد التقني العام مسألة مفتوحة.
 
+- مسح [[self-report-measures|بالتقرير الذاتي]] لـ909 طلاب نمساويين يجد قراءة واحدة فقط لجلسة روبوت محادثة مفيدة: تنبّأت الكفاءة المُحسّة بالدرجات عند b = 0.09، بينما حرّك [[cognitive-offloading|تفويض]] المعالجة الدرجات بمقدار −0.25 لكل نقطة، مع ارتباط المقياسين عند .51 ([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein et al., 2026]]).
+- **موقف الشريك، لا تقسيم المهمة، هو متغيّر التصميم في [[human-ai-collaboration|التعاون]] الموجَّه للمهارة.** يتيح نموذج واحد لنموذج لغوي كبير أن يتحرّك داخل الجلسة بين الطالب الافتراضي الذي يردّ عليه المبتدئ والمحلّل المشارك الذي يطلب منه شرح استدلاله؛ وفي حالة البرمجة وحّد الوكلاء طول المقطع وراجعوا ترميزاتهم بأنفسهم أقلّ من الباحثين البشر الثلاثة ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+
 - **حيث تكمن الخبرة البشرية.** يُبلّغ [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|Wang et al. (2024)]] عن أوضح تقسيم للعمل: ففي تجربة [[rct|مضبوطة عشوائيًا]] دامت شهرين مع نحو 900 معلم مبتدئ للصفوف K-12 ونحو 1,800 طالب. رفعت الاقتراحات الآنية المستمدة من استدلال معلمين ذوي خبرة إتقان الموضوع بـ4 نقاط مئوية (من 62% إلى 66%، p < 0.01)، وبـ9 نقاط للمعلمين الأقل تقييمًا، بنحو 20 دولارًا لكل معلم سنويًا. وقد حوّلت الاقتراحات التعليم نحو الأسئلة المرشدة. وكانت المكاسب قريبة المدى — فلم تتحرك اختبارات نهاية العام. ويجد [[reichert-human-centered-llm-chatbot-design-teachers-2026|Reichert et al. (2026)]] المعلمين يصلون إلى الموقف ذاته بالتصميم: فستة معلمين في المرحلة الثانوية يصمّمون [[conversational-ai|روبوتات محادثة]] حدّدوا خبيرًا محدودًا، حاملين حدود سلطة (فالمسؤولية عن التعلّم والأمان غير قابلة للتفويض) وحدود خبرة (فالنموذج يفتقر معرفتهم بالطلاب الأفراد)، ومفوّضين عرض المحتوى والتدريب و[[feedback|التغذية الراجعة]] المصحّحة محتفظين بتحديد الأهداف و[[summative-assessment|التقويم الختامي]].
 
 - **القدرة على مستوى الحقل.** مسح [[sutedjo-faculty-genai-tpack-21-2026|Sutedjo, Chowdhury and Liu (2026)]] 127 عضو هيئة تدريس بأداة [[tpack|TPACK]] مُكيَّفة للذكاء الاصطناعي التوليدي: معرفة محتوى ومعرفة محتوى بيداغوجي قوية (M = 4.70–5.15) إلى جانب معرفة تقنية متكاملة أدنى بفارق واضح، مع أدنى TPACK شامل عند 2.55، ومعرفة المحتوى غير مترابطة مع أي مجال متكامل تقنيًا، والمجالات المتكاملة الثلاثة مترابطة ترابطًا عاليًا (r = .81–.91) بما يجعلها قد تعمل كعامل واحد. ويقرأ [[perrotta-zero-shot-governance-2026|Perrotta (2026)]] طبقة الحكم عبر نموذج أولي متوقف لخدمة مدنية في المملكة المتحدة كان أساسه البرمجي مطالبة نظام إضافة إلى خط استرجاع فوق نماذج تجارية، مجادلًا بأن عمومية نماذج الأساس تُتيح إعادة التوجيه السريع إلى أدوات [[educational-policy-ai|السياسات]] وتجعل المخرج المنحرف خطرًا قابلًا للتخفيف فقط على الدوام — إشراف يُطلّ من فوق الحلقة لا يجلس داخلها.
@@ -69,7 +72,7 @@ connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive
 
 - **كيفية استخدام الطلاب لنموذج توليدي تهمّ أكثر من مجرد استخدامه.** وجد ترميز 50 تبادلًا جامعيًا أن 64% كانت مراجعة سلبية أو أسئلة معاملاتية و36% فقط حوارًا استراتيجيًا، وأزاح تكليفٌ مهيكل بالتأمل التوازنَ نحو الحوار ([[three-pathways-student-ai-interaction-2026|زهرة، 2026]]).
 
-- **الاعتماد داخل الشخص يسبق انخفاض [[agency|الوكالة]] المُدركة.** عبر ثلاث موجات بيانات من 342 طالبًا جامعيًا في 85 مجموعة ثابتة في مقرر [[writing-education|كتابة]] [[collaborative-learning|تعاوني]] مدعوم بالذكاء الاصطناعي، تنبّأ اعتمادٌ أعلى من المعتاد على GenAI بوكالة بشرية مُدركة أدنى لاحقًا، بينما كان المسار العكسي أضعف وغير مدعوم إحصائيًا ([[genai-reliance-human-agency-collaborative-learning-2026|وو ولو (2026)]]).
+- **الاعتماد داخل الشخص يسبق انخفاض [[agency|الوكالة]] المُدركة.** عبر ثلاث موجات بيانات من 342 [[undergraduate-education|طالبًا جامعيًا]] في 85 مجموعة ثابتة في مقرر [[writing-education|كتابة]] [[collaborative-learning|تعاوني]] مدعوم بالذكاء الاصطناعي، تنبّأ اعتمادٌ أعلى من المعتاد على GenAI بوكالة بشرية مُدركة أدنى لاحقًا، بينما كان المسار العكسي أضعف وغير مدعوم إحصائيًا ([[genai-reliance-human-agency-collaborative-learning-2026|وو ولو (2026)]]).
 
 - **توزيع استخدام GenAI خيار مؤسسي.** صنّف [[sun-student-genai-entanglement-literacy-demands-2026|صن ودون وريم (2026)]] 102 دراسة في التعليم العالي بحسب كيفية توزيع العمل المعرفي بين الطالب والنظام، فوجد تشابكات «المساعد» و«المُمكِّن» مهيمنة بـ42.16% لكل منهما، قارئًا الاختلال كشرعية مؤسسية لا كقدرة تقنية.
 

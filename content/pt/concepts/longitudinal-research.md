@@ -1,13 +1,13 @@
 ---
 title: Pesquisa longitudinal
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [longitudinal-research, research-methods-aied, quantitative-research]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Os estudos mais fortes estabelecem menos do que seus rótulos sugerem, e as fam�
 
 ## Mudança intraindividual versus diferença entre indivíduos
 
-A distinção que faz mais trabalho é entre um traço estável e um estado específico de ocasião. Xu (2026) mediu o [[feedback-literacy|letramento em feedback de IA]] e o [[student-engagement|engajamento agêntico]] em 480 graduandos chineses três vezes em intervalos de seis semanas e usou um modelo de painel cross-lagged com intercepto aleatório para separar os dois níveis. A correlação do traço estável foi r = 0.315 (p < 0.001); os caminhos cross-lagged intraindividuais contaram uma história diferente sobre qual construto se moveu primeiro. Sem essa separação, uma correlação transversal entre os dois teria sido relatada como evidência de uma relação, e teria sido ambígua: pessoas que são em geral mais letradas em feedback podem também ser em geral mais engajadas, sem que uma coisa mude a outra.
+A distinção que faz mais trabalho é entre um traço estável e um estado específico de ocasião. Xu (2026) mediu o [[feedback-literacy|letramento em feedback de IA]] e o [[student-engagement|engajamento agêntico]] em 480 [[undergraduate-education|graduandos]] chineses três vezes em intervalos de seis semanas e usou um modelo de painel cross-lagged com intercepto aleatório para separar os dois níveis. A correlação do traço estável foi r = 0.315 (p < 0.001); os caminhos cross-lagged intraindividuais contaram uma história diferente sobre qual construto se moveu primeiro. Sem essa separação, uma correlação transversal entre os dois teria sido relatada como evidência de uma relação, e teria sido ambígua: pessoas que são em geral mais letradas em feedback podem também ser em geral mais engajadas, sem que uma coisa mude a outra.
 
 Essa é a contribuição central do desenho. A maioria das perguntas nesta literatura (o feedback de IA constrói engajamento, a dependência corrói a autorregulação, o uso prediz o bem-estar) são perguntas sobre mudança, e uma única medição não responde a uma pergunta sobre mudança, por maior que seja a amostra.
 
@@ -72,6 +72,8 @@ A leitura prática é que um traço medido uma única vez teria escondido o decl
 - **Modelo de curva de crescimento.** Três ou mais ondas modelando intercepto e inclinação. Estabelece a forma e o ritmo da mudança, e a covariação entre processos.
 - **Quase-experimento longitudinal.** Condições comparadas ao longo de medidas repetidas, como no estudo de nove semanas de Melanou e colegas com 87 estudantes em três condições de IA, em que o conhecimento subiu em todos os grupos (F(1, 50) = 29.8) e o desempenho prévio moderou o benefício. Estabelece se uma condição muda uma trajetória; ainda não é atribuição aleatória.
 - **Amostragem de experiência e painéis de log.** Medidas frequentes in situ ou dados de rastro. Estabelece dinâmicas de granularidade fina; fraco em construtos que exigem reflexão.
+- **Painel de entrevistas repetidas, estratificado pela mudança medida.** Três entrevistas semiestruturadas com os mesmos 74 professores da [[k-12|educação básica]] ao longo de dois anos, com 93% de retenção e a qualidade da integração classificada em cada rodada, enviaram as 104 entrevistas de professores cujo nível de prática mudou para a análise de satisfação das necessidades, e as 44 de professores cujo nível não mudou, para a de frustração das necessidades. A fala sobre necessidades é indexada a uma mudança na prática medida, e não tratada como atitude estável, embora a comparação seja entre dois conjuntos de entrevistas, e não um teste do que causou o quê. O autorrelato classifica a amostra em vez de servir de desfecho, e é isso que torna viável um painel escolar de dois anos nesse tamanho ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- O espaçamento precisa ser simétrico além de adequado. Um estudo de três ondas com 54 estudantes do Foundation Year avaliou a argumentação falada na semana 1, na semana 4 e ao final de uma intervenção de quinze semanas, de modo que a primeira janela tem três semanas e a segunda, a maior parte do semestre. Um domínio que só se move entre as avaliações intermediária e final — a qualidade da refutação se moveu, de 2,25 para 2,58 — não pode ser creditado à janela mais longa que ele abrange; o desenho não consegue separar uma habilidade que emerge tarde de uma medição feita tarde. Um ponto médio nominal no primeiro quarto de um semestre embute essa ambiguidade ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Ameaças que pesam em estudos com IA
 

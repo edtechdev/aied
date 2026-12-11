@@ -1,7 +1,7 @@
 ---
 title: Administratorzy (Administrators)
 translation_of: concepts/administrator
-source_updated: '2026-11-14T08:32:58-05:00'
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [ai-literacy]
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T16:57:50-05:00'
-updated: '2026-12-01T16:57:50-05:00'
+updated: "2026-12-10T21:44:39-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*

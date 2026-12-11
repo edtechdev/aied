@@ -1,7 +1,7 @@
 ---
 title: 相互評価
 created: "2026-10-10T22:46:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 
 ## ピアフィードバックとグループ評価の中の足場かけとしての生成 AI
 
-設計がどれほど重要かをめぐる最も厳密な検証は、多地点のクラスター無作為化実験です。[[genai-feedback-design-multisite-experiment|Ateş (2026)]]は、4 つの大学にわたる 48 のセクション——[[biology-education|生物学]]、[[chemistry-education|化学]]、[[physics-education|物理学]]の 1,176 人の一年次学部生——を、科学的な論証についての四つの条件に無作為化しました。ピアフィードバックのみ、直接的な生成 AI フィードバック、省察的な生成 AI フィードバック（自己評価、そして AI による批判）、そして自己評価 → ピアフィードバック → 生成 AI による批判のハイブリッド。直接的な生成 AI は即座の論証の質でピアフィードバックに勝ちましたが、より弱い[[transfer-of-learning|転移]]を示しました。省察的でハイブリッドのデザインは、より強いフィードバックの摂取と自己調整学習を生みました。ハイブリッドは概念的な学習において最も明確な優位を示しました。どちらも、遅延した AI なしの転移において直接的な生成 AI を上回りました。著者らの結論によれば、生成 AI の価値は、アクセスよりも、環境が修正の間、学生の主体性と所有権を保全するかどうかにもっと依ります。
+設計がどれほど重要かをめぐる最も厳密な検証は、多地点のクラスター無作為化実験です。[[genai-feedback-design-multisite-experiment|Ateş (2026)]]は、4 つの大学にわたる 48 のセクション——[[biology-education|生物学]]、[[chemistry-education|化学]]、[[physics-education|物理学]]の 1,176 人の一年次[[undergraduate-education|学部生]]——を、科学的な論証についての四つの条件に無作為化しました。ピアフィードバックのみ、直接的な生成 AI フィードバック、省察的な生成 AI フィードバック（自己評価、そして AI による批判）、そして自己評価 → ピアフィードバック → 生成 AI による批判のハイブリッド。直接的な生成 AI は即座の論証の質でピアフィードバックに勝ちましたが、より弱い[[transfer-of-learning|転移]]を示しました。省察的でハイブリッドのデザインは、より強いフィードバックの摂取と自己調整学習を生みました。ハイブリッドは概念的な学習において最も明確な優位を示しました。どちらも、遅延した AI なしの転移において直接的な生成 AI を上回りました。著者らの結論によれば、生成 AI の価値は、アクセスよりも、環境が修正の間、学生の主体性と所有権を保全するかどうかにもっと依ります。
 
 ピアの議論の*後*ではなく*前*に AI フィードバックを順序づけることも、また成果を高めました。ピアフィードバック単独に対して、AI とピアを統合したフィードバックを与えられた 122 人の中国人 EFL 学生は、より高い感情的、行動的、認知的エンゲージメントを報告しました（偏 η² = 0.29、0.28、0.32）し、四つの IELTS ライティングの側面すべてで上回り、最も大きいのは達成された課題でした（d = 1.41）（[[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]）。
 

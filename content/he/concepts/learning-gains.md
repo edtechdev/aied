@@ -1,7 +1,7 @@
 ---
 title: רווחי למידה
 created: "2026-10-12T22:20:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,7 +11,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:

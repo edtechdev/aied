@@ -1,7 +1,7 @@
 ---
 title: 동기
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:18:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-determination-theory, student-engagement]
@@ -10,7 +10,7 @@ connected_faqs: [ai-anxiety-wellbeing, asynchronous-online-courses-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/motivation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 **AI가 학생 동기에 미치는 영향**은 가장 직접적인 연구 흐름입니다. **[[ai-availability-student-motivation|Tran et al. (2026)]]**는 AI 지원의 이용 가능성이 학생의 동기와 지속성에 어떤 영향을 주는지 살피며, AI가 일을 대신할 때 동기가 침식되는 [[cognitive-offloading|Over-Reliance]] 연구와 연결됩니다. 지속성에 관해서는 짧은 노출로도 충분합니다. 요청 시 대답해 주는 조력자와 십 분을 보낸 것만으로 참가자들은 도움 없는 문제의 0.20을 건너뛰었고, 통제 집단은 0.11이었습니다([[liu-ai-assistance-reduces-persistence-2026|Liu et al., 2026]]). **[[scheu-mobile-chatbot-journaling-motivation-2026|Scheu (2026)]]**는 동기 부여 개입으로서의 모바일 [[conversational-ai|chatbot]] [[reflection|일기 쓰기]]를 탐구합니다. **[[ai-learning-tools-engineering-education-needs|Shao et al. (2026)]]**는 [[engineering-education|engineering education]]에서 학생들이 AI 학습 도구를 채택하게 하는 동기가 무엇인지 살핍니다.
 
 42개 연구 메타분석(효과 크기 56개, 학생 6,059명)에서 GenAI 지원 학습은 동기를 Hedges' g = 0.764(95% CI [0.566, 0.962])만큼 높였습니다 — 그러나 I² = 93.7%이고 95% 예측 구간이 [−0.689, 2.217]이므로, 그 평균은 효과가 거의 영이거나 부정적인 상황들을 가립니다([[genai-learning-motivation-meta-analysis-2026|Fang et al. (2026)]]).
-- **성찰 없는 사용은 동기를 침식하며 — 남성에게 더 그렇습니다.** 숙고 없는 GenAI 사용(답을 검토 없이 받아들이는 것)은 학부생 487명 가운데 더 낮은 동기(β = −0.54)와 더 낮은 [[self-efficacy|자기효능감]](β = −0.37)를 예측했으며, 동기 효과는 남학생에게 유의미하게 더 강한 반면 자기효능감 효과는 여학생에게 더 강했습니다([[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu, 2026]]).
+- **성찰 없는 사용은 동기를 침식하며 — 남성에게 더 그렇습니다.** 숙고 없는 GenAI 사용(답을 검토 없이 받아들이는 것)은 [[undergraduate-education|학부생]] 487명 가운데 더 낮은 동기(β = −0.54)와 더 낮은 [[self-efficacy|자기효능감]](β = −0.37)를 예측했으며, 동기 효과는 남학생에게 유의미하게 더 강한 반면 자기효능감 효과는 여학생에게 더 강했습니다([[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu, 2026]]).
 - **좌절을 줄이는 것은 동기를 유지하는 것과 같지 않습니다.** 세 집단 [[rct|RCT]]에서 비계화된 튜터와 제한 없는 ChatGPT는 좌절을 똑같이 줄였지만(3.21과 3.13 대 4.09), 내재적 동기를 높인 것은 비계화된 튜터뿐이었습니다(2.82 대 2.42, p < .001). ChatGPT는 그렇지 못했습니다(2.64, p = .076)([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner 외(2026)]]).
 
 - **피드백의 질이 같다고 동기 효과도 같은 것은 아닙니다.** 1학년 필자 312명을 대상으로 한 세 집단 RCT에서 AI 생성 피드백과 교수자 피드백은 수정된 에세이를 같은 폭으로 개선했습니다: d = 0.60과 0.59로, 사전에 지정한 ±0.35 SD 구간 안에서 동등했습니다. 그럼에도 교수자 피드백은 AI 피드백보다 내재적 동기를 더 높였고(5.16 대 4.90, d = 0.31), 출처에 대한 지각된 관계성이 그 격차를 매개했으며(간접 0.25, 95% CI [0.12, 0.40]) 직접 효과는 거의 남지 않았습니다([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026|Liu et al. (2026)]]). 수행은 자기효능감이 아니라 피드백 참여를 통해 나타났고, 자기효능감의 간접 경로는 유의미하지 않았습니다. Bassner 실험이 자율성과 답 제공을 분리했다면, 이 실험은 산출물의 질을 일정하게 유지하고 동기적 차이를 학습자가 누구에게 답하는지에서 찾습니다.
@@ -70,9 +70,13 @@ connected_articles: [mirpour-learning-value-self-efficacy-ai-scales-2026, high-s
 
 동기는 학생들이 도구를 어떻게 틀 짓는지를 규정하며, 그 틀 짓기가 [[metacognition|메타인지적]] 수확을 지닙니다. [[cui-motivation-roles-metacognitive-genai-2026|Cui et al. (2026)]]는 협력자 역할 — 로그의 7.5% — 만이 완전한 메타인지 사슬을 산출했음을 발견했으며, 외재적으로 동기 부여된 학생들은 로그의 64.6%에서 GenAI를 대체 도구로 사용하고 고차원적 연결을 산출하지 못했습니다.
 
+두 예측 변수는 서로 바꿔 쓸 수 없습니다. 동기 지향은 고차원 [[metacognition|메타인지]] 코드의 비중을 갈랐습니다. 평가와 정교화가 내재적 메시지의 25.2퍼센트 대 외재적 메시지의 9.4퍼센트였습니다. 그러나 동시출현 네트워크는 어느 축에서도 다르지 않았습니다(ENA1 U = 1740.00, p = 0.26; ENA2 U = 1272.00, p = 0.08). 범주적 격차는 역할에 속했습니다. 대체 도구 로그에는 평가나 정교화가 전혀 없었고, 협력자 로그에는 82.4퍼센트의 모니터링, 평가, 정교화가 있었습니다. 동기는 대화에서 평가적인 부분이 얼마나 되는지를 예측하지, 모니터링 뒤에 평가가 오는지를 예측하지는 않습니다([[cui-motivation-roles-metacognitive-genai-2026|Cui 등, 2026]]).
+
 **동기 향상은 구성 개념 특정적이며, 일반적이지 않습니다.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]]는 5·6학년 학습자 301명을 위한 9주 GenAI 지원 [[writing-education|writing]] 프로그램이 이상적인 L2 쓰기 자아와 학업적 탄력성 — 동기의 지향적 구성 요소와 회복력 구성 요소 — 을 높였으나 성장 마인드셋은 그대로였음을 발견했습니다. 유일한 성장 마인드셋 향상은 통제 집단에 나타났고 다중 비교 교정을 견뎌내지 못했습니다. 학생들은 자신이 이미 아는 어휘로 유창한 글이 쌓이는 것을 보면서 그 변화가 이루어졌다고 설명했고, 이것이 성공적인 쓰기를 도달 가능한 것으로 느끼게 했습니다. 따라서 동기는 AI가 한 칸 올리는 단일 다이얼이 아닙니다. 향상된 것은 자신이 *잘 쓸 수 있다*는 믿음이지, 능력이 노력과 함께 자란다는 믿음이 아니었습니다. GenAI가 그 자체로 관련성 개입이 될 때도 같은 구성 개념 특정성이 나타납니다. [[genai-math-relevance-intervention-2026|Guo, Fryer and Shum (2026)]]는 **고등학생 218명**이 [[math-education|math]]에 대한 개인적 관련성을 겨냥한 [[conversational-ai|chatbot]]과 한 시간의 반구조화된 대화를 나누게 했습니다. 집합적·학급 단위 버전은 동일시로서의 관련성을 높였고(F = 4.35, p = .014, η² = 0.04; 통제 집단 대비 F = 11.11, p = .001, η² = 0.073 — 중간 효과), SEM에서 한 주 뒤 특정 수업에 대한 관련성을 예측했으며(β = 0.18, p < .01), 반면 수학 수업에 대한 흥미는 움직이지 않았습니다(F = 0.29, p = .75, η² = 0.003). 저자들은 이 분리를 용량에 돌립니다. 단 한 차례의 1시간 세션은 관련성 향상이 수업 흥미로 굳어지기에는 너무 짧습니다.
 
 효용 가치 개입이 균일하게 이롭지는 않습니다. 조력이 구비된 버전은 예비 교사들의 지식 통합에서 전반적 향상을 내지 못했고, 높은 지각된 효용 가치를 가지고 들어온 학습자에게는 그것을 *해쳤으며*, 이는 동기 지원을 학습자의 출발점에 맞추어야 한다고 논하는 적성–처치 상호작용입니다([[utility-value-intervention-teach-responsibly-genai-2026|Boos, Eder & Lachner (2026)]]).
+**흥미에는 대상이 있으며, AI도 그 자체로 대상이 될 수 있습니다.** [[bewersdorff-ai-interest-cs-stem-2026|Bewersdorff 등(2026)]]은 독일과 미국 대학생 397명에게 AI, 컴퓨터 과학, STEM에 대한 흥미를 병렬적인 5문항 척도로 측정했고, 3요인 모형이 모든 병합 대안을 앞섰습니다(CFI = .964 대 단일 요인 .564). 상관은 AI를 STEM(r = .44)보다 CS(r = .55)에 더 가깝게 두었지만, 셋 모두 .85 판별 임계값 아래에 머물렀으므로 AI 흥미 점수는 변장한 기술 흥미 점수가 아닙니다. 동기적 측면에서 AI를 구별하는 것은 더 약한 인구통계적 발자국입니다. 나이, 성별, 전공은 AI 흥미의 12퍼센트를 설명했지만 CS 흥미의 25퍼센트를 설명했고, 부모, 또래, 교사의 지각된 기대는 CS의 .11에 비해 .05의 분산만 더했습니다.
+
 **피드백 메시지는 학습자의 성향이 아니라 [[technology-acceptance-model|지각된 유용성]]을 통해 흥미를 움직입니다.** [[jansen-argumentative-writing-feedback-receptivity-2026|Jansen et al. (2026)]]는 논증적 글의 첫 초고 이후 중등 학생 1,507명에게 하나의 표준화된 [[ai-feedback-quality|자동화 피드백]] 메시지를 주었습니다. 전반적 수용성이 상황적 흥미 변화와 관련된 유일한 수용성 차원이었고(관찰된 척도에서 약 0.11점, 대략 54번째 백분위 대 46번째 백분위), 그 효과는 지각된 유용성에 의해 완전히 매개되었으며(간접 β = 0.09, 95% CI [0.06, 0.13]), 유의미한 직접 경로는 남지 않았습니다(β = 0.06, 95% CI [−0.07, 0.16]). 따라서 흥미를 움직인 것은 메시지가 느껴진 가치였지, 학습자의 피드백에 대한 일반적 태도가 아니었습니다.
 
 **교수자의 동기와 지속성**은 교육자들 사이의 동기를 살핍니다. **[[framing-5-percent-problem-teachers-persistence|Framing the 5 Percent Problem]]**는 AI 도구에 대한 교수자의 지속성을 연구하며, **[[teacher-education-ai-literacy-sdt-2026|Chiu et al.]]**는 욕구 지지적인 [[educational-development|professional development]]가 전문적 학습 공동체에서 지속되는 행동적 참여를 북돋음을 발견했습니다.

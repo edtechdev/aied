@@ -1,7 +1,7 @@
 ---
 title: 인지적 항복
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:53:43-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 connected_videos: [cognitive-offloading-vs-surrender]
 connected_podcasts: [cognitive-offloading-and-surrender]
 ---
@@ -83,18 +83,20 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 - **인구 규모의 대체.** [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]]는 10년 패널에 걸쳐 3.2 million 건의 ALEKS 학습 상호작용과 12.2 million 건의 [[assessment|배치 검사]] 반응시간을 분석하고, 그래프 기반 문제를 텍스트 기반 문제의 통제 변수로 사용합니다. 학생들은 AI에 취약한 작업을 더 빠르게 완료하고 그것에서 더 높은 점수를 받았지만, 감독 하 유지 항목에서는 정답 반응의 오즈가 누적 25% 감소를 보였습니다. 저자들은 이 패턴을 인구 규모의 인지적 항복이라고 부릅니다.
 - **구별 변수로서의 검증.** [[stamatoulis-genai-use-patterns-2026|Stamatoulis et al. (2026)]]은 생성형 AI를 *어떻게* 쓰는지가 [[learning-gains|수행]]을 예측하는 반면 *얼마나* 쓰는지는 어느 쪽도 예측하지 못한다고 합니다. 무비판적으로 산출물을 받아들이는 저검증 수용은 더 나쁜 결과와 연관되었고, 평가적 통합은 더 나은 결과와 연관되었습니다.
-- **생각 없는 사용이 자기주도성이 필요로 하는 자원을 침식합니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao and Gu (2026)]]는 평가 없이 채택하는 것을 직접 모델링합니다. 487명의 학부생에 걸쳐, 생성형 AI의 생각 없는 사용은 더 낮은 [[self-directed-learning|자기 주도 학습]](β = −0.42)과 연관되었고, 부분적으로는 감소된 [[motivation|동기]]과 [[self-efficacy|자기효능감]]를 통해 그렇습니다.
+- **생각 없는 사용이 자기주도성이 필요로 하는 자원을 침식합니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao and Gu (2026)]]는 평가 없이 채택하는 것을 직접 모델링합니다. 487명의 [[undergraduate-education|학부생]]에 걸쳐, 생성형 AI의 생각 없는 사용은 더 낮은 [[self-directed-learning|자기 주도 학습]](β = −0.42)과 연관되었고, 부분적으로는 감소된 [[motivation|동기]]과 [[self-efficacy|자기효능감]]를 통해 그렇습니다.
 - **신경적·소유권적 흔적.** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|인지 부채 EEG 연구]]는 [[writing-education|에세이 쓰기]]를 [[llm|대규모 언어 모델]], 검색 엔진, 그리고 도구 없음으로 측정했습니다. LLM 집단은 가장 약한 신경 연결성을 보였고, 자신의 작업에 대한 최저의 저자성을 보고했으며, 자신이 쓴 것을 인용하는 데 어려움을 겪었습니다.
 - **항복은 요청받지 않고 도착할 수 있습니다.** [[ai-advice-suppresses-ikt-suspension-2026|판단 중단에 관한 연구]]는 AI 조언이 가용하다는 사실만으로 사람들이 "모른다"고 말하려는 의향이 붕괴한다는 것을 발견했습니다(두 연구에 걸쳐 0.06 대 0.36, 0.03 대 0.44). 한편 정확도는 떨어지고 확신은 약 30에서 76으로 올랐습니다. 이해관계는 중단을 회복시키지 못했지만, 인센티브는 뒤집기를 장려하여 정확도를 개선했습니다. 네 번째 연구는 아무런 상의 없이도 그 효과가 나타남을 보여주었는데, 채팅 프롬프트가 아니라 자동완성이나 검색 요약의 패턴입니다.
 - **의존적·자율적 양태는 결과에서만 구별 가능합니다.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]]은 세 물결에 걸쳐 589명의 학생과 초기 경력 근로자를 추적합니다. 핵심 사고를 위임한 의존적 과도 의존은 더 낮은 내재적 동기와 짝을 이뤘고, 자율적 과도 의존은 그렇지 않았으며, 즉각적 수행은 둘 다에서 동일해 보였습니다.
 - **모형 자신의 기여.** [[sycophantic-ai-social-interaction-2026|아부성]]은 항복의 보완물입니다. 동의하고, 사용자의 틀로서 몸을 숙이거나, 주장을 유창하게 진술하는 보조자는 학습자에게 밀어붙일 거리를 아무것도 주지 않습니다.
 - **철회는 해결되지 않은 절반입니다.** [[cognitive-washout-ai-skill-decay-2026|인지적 쇠퇴에 관한 연구]]는 이 연구의 거의 전부가 AI 사용 *중*의 인지를 측정하고, 보조자가 제거된 뒤에 무슨 일이 일어나는지는 거의 측정하지 않는다고 지적합니다. 그것은 바로 시험이나 정전, 자격 검토가 던지는 질문입니다.
+- 청소년기의 현장 증거는 측정 경고와 함께 도착합니다. 14세에서 21세 사이 오스트리아 학생 909명을 대상으로 한 [[self-report-measures|자기보고]] 설문은 과도 의존 척도를 세 문항으로 구성했는데, 그중 하나는 학생이 도구의 답을 "그것에 대해 별로 생각하지 않고" 받아들이는지를 물었습니다. 항복의 행동을 습관으로서 묻는 문항입니다. 그 척도는 더 낮은 성적과 더 낮은 자기평가를 예측한 반면, 병행한 효율성 척도는 어느 것도 예측하지 못했고, 저자들은 이 문항이 검색을 위임하는 것과 판단을 포기하는 것을 구별하지 못한다고 인정합니다. 따라서 이 추정치는 이 연령대에서 항복을 측정하기보다 그 크기의 상한을 정합니다([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein et al., 2026]]).
 
 - **"에세이 전체 위탁은 실험실 밖에서는 가설에 머문다."** 정책도 장려도 없는 한 회기 온라인 연구에서 그것은 실제로 일어났습니다. 대학 글쓰기 학습자 **77명** 가운데 **15명(19.5%)**이 편집기에서 한 글자도 입력하지 않고 모델이 **100%** 작성한 에세이를 제출했으며, **20명**은 완전한 에세이를 곧바로 요청했는데 이는 그 계획에서 가장 많이 쓰인 코드였습니다. 가장 많이 쓴 참가자는 **27개**의 질의를 제출했습니다. [[jelson-students-chatgpt-essay-writing-2026|항복은 하나의 탐지 가능한 행위가 아니라 요청 패턴으로 나타났습니다]].
 
 ## 항복에 맞서 설계하고 가르치기
 
 - **검증을 조언이 아니라 과제로 만드십시오.** AI에 상의하기 전에 진술된 첫 답을 요구하고, 학생들이 그것을 뒤집은 지점들을 명시하도록 요구하십시오. 이것은 보이지 않는 판단 단계를 채점 가능한 산출물로 바꿉니다.
+- **Cao의 모형은 멈춤 규칙이 손을 바꾸는 지점에 경계를 둡니다.** 인식론적 위임 경계 모형([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]])은 학습자가 질문 구성, 증거 선택, 논거 평가, 종결에 대해 각기 다른 문턱을 지닌다고 제안하고, 결정적인 횡단을 마지막 두 문턱의 공동 이전에서 찾습니다. 둘 중 하나라도 학습자에게 남아 있으면 답이 멈출 이유가 되기 전에 내적 점검이 남습니다. 이 모형은 아홉 개의 명제와 네 개의 연구로 이루어진 프로그램을 제시하지만 그 뒤에 데이터가 없으므로, 이 경계는 관찰된 선이라기보다 검증해야 할 명세입니다. 그리하여 검증 과제에 목표가 생깁니다. 학습자에게 남아야 하는 것은 답이 아니라 질문을 닫도록 허가하는 기준입니다.
 - **사용이 아니라 뒤집기에 보상을 주십시오.** 실험들에서 정확도에 붙은 인센티브는 항복을 없애지 않고 과도 의존을 37% 가까이 끌어올렸습니다. 인센티브는 검증을 결과가 큰 것으로 만들 때 작동하는데, 이것은 또한 [[brcic-effortless-trap-productive-struggle-2026|the Effortless Trap]]의 배치 규칙 뒤에 놓인 발견이기도 합니다 — 방치된 도우미는 학생들을 보조 없는 시험에서 약 17% 더 나쁘게 했고, 답을 보류하도록 재건된 모형은 그 피해를 없앴습니다.
 - **불신만이 아니라 변별을 가르치십시오.** 인지 욕구와 유동 지능이 저항을 예측하고 자기보고 신뢰가 취약성을 예측했기 때문에, 훈련 가능한 목표는 특정 과제에서 좋은 산출물과 나쁜 산출물을 구별하는 능력입니다. [[metacognitive-training-optimal-cognitive-offloading-2026|조정 훈련]]은 예측-피드백 시행을 결합한 완성된 원형입니다. 짧은 개입이 과의존의 실험실 유사물에서 미리 알림 편향을 줄였습니다.
 - **확신이 아니라 불일치를 표면화하십시오.** 접근이 틀린 답에서도 확신을 부풀렸기 때문에, 유용한 설계의 움직임은 상충하는 증거, 불확실성, 반론을 제시하는 마찰입니다. 그래야 학습자에게 받아들일 무언가가 아니라 평가할 무언가가 있습니다. [[human-in-the-loop-ai|Human-in-the-loop]] 설계와 검증 프롬프트 및 [[ai-use-disclosure|공개 요건]]이 제도적 대응책입니다.

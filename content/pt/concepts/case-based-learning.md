@@ -1,7 +1,7 @@
 ---
 title: "Aprendizagem baseada em casos"
 created: "2026-11-08T16:24:00-05:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T21:35:57-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -10,7 +10,7 @@ audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ A terceira distinção é entre formatos de caso. Um caso narrativo completo pod
 
 ## Por que os casos funcionam
 
-Casos são uma ponte do conhecimento abstrato para o julgamento situado. Eles dão aos aprendizes um contexto em que os conceitos têm consequências e tornam o [[prior-knowledge|conhecimento prévio]] visível: os estudantes precisam notar o que o caso oferece, o que ele deixa ambíguo e quais princípios se aplicam. Na educação profissional, esse é o ponto. A educação jurídica usa casos e diálogo socrático para ensinar os estudantes a ler autoridade, distinguir teses decisórias e raciocinar a partir de precedentes. A [[business-education|educação empresarial]] usa casos para praticar análise sob incerteza, muitas vezes com uma decisão que não tem uma única resposta correta. A educação das profissões da saúde usa casos clínicos para ensaiar diagnóstico, manejo e comunicação antes que pacientes reais estejam em risco.
+Casos são uma ponte do conhecimento abstrato para o julgamento situado. Eles dão aos aprendizes um contexto em que os conceitos têm consequências e tornam o [[prior-knowledge|conhecimento prévio]] visível: os estudantes precisam notar o que o caso oferece, o que ele deixa ambíguo e quais princípios se aplicam. Na educação profissional, esse é o ponto. A educação jurídica usa casos e diálogo socrático para ensinar os estudantes a ler autoridade, distinguir teses decisórias e raciocinar a partir de precedentes. A [[business-education|educação empresarial]] usa casos para praticar análise sob incerteza, muitas vezes com uma decisão que não tem uma única resposta correta. A educação das [[professions-education|profissões da saúde]] usa casos clínicos para ensaiar diagnóstico, manejo e comunicação antes que pacientes reais estejam em risco.
 
 O mecanismo não é simplesmente "exemplos do mundo real". Um caso pode ser realista e ainda ensinar muito pouco se a discussão nunca pedir aos estudantes que discriminem, justifiquem ou comparem. Os desenhos mais fortes usam casos para criar um espaço de problema antes da explicação, que é o elo com a [[productive-failure|falência produtiva]]: os estudantes tentam um caso, encontram os limites do seu modelo atual e então recebem instrução que aborda a lacuna. Casos contrastantes aguçam isso ainda mais. Quando dois casos diferem em uma característica que importa, os aprendizes conseguem ver a característica em vez da história superficial. O estudo existente de um curso de IA generativa de três semanas para 78 estudantes preparatórios de minorias étnicas usou [[teacher-role|modelagem docente]] com casos contrastantes para mover os estudantes da cópia eficiente em direção à cocriação crítica ([[scaffolding-critical-engagement-genai-minority-students|Wang and Bian, 2026]]). Esse é um desenho de comparação de casos, não um teste da aprendizagem baseada em casos em direito ou administração, mas mostra o mecanismo em uma sala de aula real.
 

@@ -1,7 +1,7 @@
 ---
 title: מחקר שמישות
 created: "2026-10-12T19:35:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -58,6 +58,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 - **הערכת כלי למידה AI.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]], ו[[anvil-ai-educational-animations|אנימציות חינוכיות]] מוערכים לשמישות ול-UX.
 - **אינטראקציית רובוט-אדם ו[[conversational-ai|AI שיחתי]].** [[icub-humanoid-storytelling-llm-hri-2025|מחקר המספר ההומנואידי]] הוא מחקר שמישות מפורש של אינטראקציה מונעת-[[llm|מודלי שפה גדולים]]; [[conversational-ai-agents-umbrella-review-2026|סקירת מטרייה של סוכני AI שיחתיים]] מזהה שמישות ואיכות אינטראקציה כנושא חוזר.
 - **עיצוב ועידון.** ממצאי שמישות מזינים עיצוב איטרטיבי (ראו [[design-thinking|חשיבה עיצובית]] ו[[learning-design|עיצוב למידה]]), ומשפרים כלים לפני או לצד בדיקת יעילות.
+- **תכונות-שמישות כאבחון של כשל-עיצוב.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] ממקדת מחדש את חמשת התכונות של נילסן — יכולת-למידה, יעילות, יכולת-זכירה, שגיאה ושביעות-רצון — על סוכני-AI חינוכיים. הטיעון שלה הוא שפער בכל אחת מהן הוא כשל-למידה הטמון בארטיפקט, ולא שימוש-לרעה של סטודנט בו. הטיפולוגיה מושגית ואינה מציעה מדדים.
 - **כלי אחד לאורך הקשרים, והתקרה שמגבילה אותו.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] החזיקו תחום, משימה וכלי קבועים בעוד רמה חינוכית שונתה, כך שדירוגיהם של 144 סטודנטים על 893 תשובות משוב ו-237 דוחות משווים הקשרים ולא תחומים — ורק דיוק נתפס נבדל בין רמות. המחקר מכנה גם את גבול סוג זה של הערכת משתמש: 72.2 עד 86.4 אחוז מהסטודנטים ממוצעו לפחות 4 מתוך 5, והחותמים מציינים שההבדלים הבלתי-מובהקים שלהם לא מבהירים שוויון מכיוון שלא נקבע שוליים מראש.
 - **עיצוב מדרג מדווח כחלק מהממצא.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] ביקשו מ-25 מומחים תואמי-תחום לשפוט 92 הרצאות שנוצרו מחדש מול [[rubrics|מחוון]] מעוגן ב"איכת הרצאת [[online-teaching-and-learning|MOOC]] תקנית", תוך כדי הקצאת כל וידאו למבקר יחיד (k = 1) כדי לפזר את הפאנל על פני יותר מהמאגר במקום לאסוף דירוגים חוזרים. על-המחיר ממודל ולא מוסתר: מודל יירוט-אקראי מייחס כ-35 אחוז משונות השיורית למבקר (ICC = 0.35) והמרווחים מקובצים-מבקר, וזאת הדרך שבה פאנל מומחים יכול לדווח "87 אחוז בפס או מעליו" עם טווח כנה.
 

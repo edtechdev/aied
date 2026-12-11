@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: 고등 교육
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:55:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: concepts/higher-ed
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **고등 교육** — 인공지능이 대학의 [[teacher-role|교수]], 학습, 평가, [[administrator|행정]]에 통합되는 것입니다. 고등 교육은 지식베이스에서 가장 많이 연구된 맥락으로, AI가 대학 수준의 교수, [[educational-policy-ai|기관 정책]], [[student-experience|학생 경험]]을 어떻게 바꾸는지를 검토한 문서가 100편을 넘습니다. 고등 교육에서의 AI는 [[ai-education|AIED]] [[research-methods-aied|연구]]의 지배적 맥락인 동시에 그 긴장이 가장 선명하게 드러나는 곳입니다. [[generative-ai|생성형 AI]]가 약속하는 확장 가능한 [[personalized-learning|개인화]]와 그것이 [[academic-integrity|정직성]], [[cognitive-offloading|학습]], [[privacy|프라이버시]], [[equity-in-ai-education|형평성]]에 미치는 위험 사이의 긴장입니다. 여기에는 학부와 대학원 학습이 모두 포함되며, [[medical-education|의학]]이나 [[business-education|경영]] 같은 전문 과정도 함께 포함됩니다.
+> **고등 교육** — 인공지능이 대학의 [[teacher-role|교수]], 학습, 평가, [[administrator|행정]]에 통합되는 것입니다. 고등 교육은 지식베이스에서 가장 많이 연구된 맥락으로, AI가 대학 수준의 교수, [[educational-policy-ai|기관 정책]], [[student-experience|학생 경험]]을 어떻게 바꾸는지를 검토한 문서가 100편을 넘습니다. 고등 교육에서의 AI는 [[ai-education|AIED]] [[research-methods-aied|연구]]의 지배적 맥락인 동시에 그 긴장이 가장 선명하게 드러나는 곳입니다. [[generative-ai|생성형 AI]]가 약속하는 확장 가능한 [[personalized-learning|개인화]]와 그것이 [[academic-integrity|정직성]], [[cognitive-offloading|학습]], [[privacy|프라이버시]], [[equity-in-ai-education|형평성]]에 미치는 위험 사이의 긴장입니다. 여기에는 학부와 대학원 학습이 모두 포함되며, [[medical-education|의학]]이나 [[business-education|경영]] 같은 [[professions-education|전문 과정]]도 함께 포함됩니다.
 
 ## 생각해 볼 질문들
 
@@ -46,11 +46,15 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 ### 기관 전환
 
+Bryant(2026)은 대학의 [[trust|신뢰]] 위기가 생성형 AI보다 앞선다고 주장합니다. 경쟁, 생산성, 시장의 힘이 제도적 가치의 일차적 동인이 되면서 학위를 거래적으로 만들었고, 2023년 이후의 AI는 자신이 만들지 않은 정당성 문제를 증폭했을 뿐입니다. 그는 훔볼트의 긴장 — 판단의 내적 형성인 Bildung과 지식의 집단적 추구인 Wissenschaft — 을 통해 이 기관을 읽은 뒤, 세 가지 더 살아 있는 긴장을 추가합니다. 연구 대 교수, 거래적 대 변혁적, 교직원 대 학생입니다. 그 균형은 해소해야 할 결함이 아니라 기관이 존재하는 이유이므로 진단 도구로 작동합니다. AI 결정은 무엇을 자동화하는지만이 아니라 형성에 무엇을 하는지로 평가할 수 있습니다([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
+
 [[institutional-change-framework-ai|기관 변화 틀]]은 대학이 AI에 어떻게 적응하는지를 분석합니다. 교실 수준뿐 아니라 정책, 거버넌스, 조직 구조 전반에서입니다. [[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI 틀]]은 교수 준비도를 인식론적, 교수법적, 기관적, 질적 영역을 아우르는 사회기술적 정합성 문제로 재규정합니다. [[universities-ai-era-rethinking|AI 시대에 대학을 다시 생각하기]]는 현재의 기관 모형이 AI 기반 교육을 수용할 수 있는지를 검토합니다. 도입은 고르지 않습니다. [[alrahmi-org-drivers-ai-adoption-he-2026|조직적 동인 연구]]는 기관의 수용을 가능하게 하거나 가로막는 것을 규명하고, [[ai-uk-higher-education-policy-2026|국가 정책 분석]]은 체제적 맥락이 대학의 대응을 어떻게 규정하는지를 보여 줍니다. 구체적인 기관 설계도는 [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin(2026)]]에서 나옵니다. 이 연구는 Lingnan University가 "디지털 시대의 연구 집중적 교양 기관"으로 자리매김하는 과정을 기록하며, 모든 학부생에게 GenAI 리터러시를 의무화하고 공통 핵심 과정 전반에 디지털 리터러시를 편성하면서, [[ethics|윤리]]적 추론과 비판적 판단을 앞세우는 인간 참여형 모형을 개발합니다. 그리고 저자는 교육을 위한 AI로의 전환이 기술중심적 증대가 아니라 지적 전환이라고 주장합니다. 22개의 고등 교육 AI 통합 개입에 대한 거시적 매핑([[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh 외, 2026]])은 전환이 여전히 현실보다 열망에 가깝다는 것을 뒷받침합니다. [[samr-model|SAMR 모형]]으로 등급을 매기면 대부분의 개입이 대체 또는 증대 단계에 머물고, 통합은 [[medical-education|의학]], 공학, [[cs-education|컴퓨터 과학]]에 집중되어 있으며 [[humanities-education|인문학]]의 존재는 미약하고, 증거는 북미와 아시아에 치우쳐 있으며 [[global-south|글로벌 사우스]]의 대표성은 최소입니다.
 
 한 글로벌 비교 지수가 담론-구조 간극을 측정합니다. [[chan-ai-institutionalization-index-global-universities-2026|Chan (2026)]]은 Times Higher Education 2026 순위에 든 100개 대학 전부의 공식 웹사이트를 20개 지표로 구성된 AI 제도화 지수에 따라 코딩했습니다. 상징적 층위는 포화한 반면 구조적 층위는 얇습니다. 100%가 AI 태스크포스와 AI 석사 학위를 보유하지만, 12%만이 임원급 AI 리더십을 두고 있으며, 5%만이 학부생에게 입문 AI 강좌를 요구하고, AI 캠퍼스 서비스를 도입한 대학이 93%임에도 AI 접근성 정책을 공표한 곳은 0%입니다.
 
 제도화는 명성과도 무관한 것으로 드러났으며(순위 상관 r ≈ 0.04), 지역 간 변이는 유의했습니다(ANOVA F = 5.86, p < .001; 북미 M = 0.63 대 유럽 0.51, 아시아 0.50). 여섯 모형의 유형론에서는 대체로 규모가 큰 미국 공립대의 작은 부분집합만이 "깊은 제도화"에 도달했습니다. 저자는 이 지수를 엘리트 상위 100개 대학의 웹사이트만을 대상으로 한 1세대 미검증 측정치로 표시합니다. 점수표가 아니라 비교 지도입니다.
+
+정책 지침은 교육과정이 아니라 분산되어 있습니다. Aslam(2026)의 22개 출처 검토는 미국 상위 100개 대학 어디에도 포괄적 금지가 없고 상위 50개 대학 지침의 94퍼센트가 교수진을 겨냥한다는 것을 발견했으므로, 학생들의 AI 리터러시는 어떤 강좌를 듣는지에 달려 있습니다([[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam, 2026]]).
 
 한 기관이 어떤 형태의 GenAI 사용을 정당한 것으로 인정했는가는 그 자체로 측정 가능합니다. [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn과 Rehm(2026)]]은 인식론적 작업이 학생과 시스템 사이에 어떻게 분배되는가에 따라 102편의 경험적 고등 교육 연구를 분류하고, Assistant(42.16%)와 Enabler(42.16%) 형태가 지배적인 반면 Generator, Reimaginator, Synthesizer를 합쳐도 문헌 집합의 5분의 1에 미치지 않는다는 것을 발견했습니다. 이는 모형이 나머지를 할 수 없어서가 아니라, 주변적 형태들이 저작권을 대학의 개인 역량 논리가 아직 인정하지 않는 방식으로 분배하기 때문입니다. 이들의 설명에 따르면, 고등 교육에서 GenAI에 대한 구속적 제약은 기술적 역량이 아니라 기관적 정당성이므로, 이 문제는 [[academic-integrity|정직성]]과 [[assessment|평가]] 재설계와 같은 정책 영역에 정확히 놓입니다.
 

@@ -1,7 +1,7 @@
 ---
 title: الرفاه
 created: "2026-10-12T17:10:00-04:00"
-updated: "2026-11-29T15:28:23-05:00"
+updated: "2026-12-10T21:42:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-05T09:55:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -91,9 +91,17 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 وجدت مراجعة نطاقية لـ28 دراسة عن الذكاء الاصطناعي الحواري في التعليم العالي أن الرفاه الرقمي قلّما اعتُبر هدفًا تصميميًا صريحًا، إذ قيّمت معظم الدراسات أداء التعلّم أو سهولة الاستخدام أو الرضا أو قبول التقنية بدلًا منه. وتلك هي فجوة التقييم التي تتركها الأدلة مفتوحة، والمبدأ الرابع في المراجعة، الاستخدام المسؤول للذكاء الاصطناعي والرفاه الرقمي، موجود فقط لأن التصاميم المراجَعة لم توفّره ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
+تُقدّم مراجعة للصحة النفسية للشباب الجانب التصميمي من الصورة نفسها. فمراجعة PRISMA لـ57 دراسة عن تدخلات الصحة النفسية الرقمية بالذكاء الاصطناعي للمراهقين والشباب في ماليزيا تُبلغ أن القبول ارتفع من 8.3% إلى 36.8% بعد الاستخدام في دراسة، وهبط من 53.19 إلى 44.62 في أخرى. وهي تقرأ ذلك التباين بوصفه تصميم التفاعل لا التعرّض هو ما يحسم التبنّي، وتنظّم البقية حول المشاركة والتحالف العلاجي والفعالية والأخلاقيات (Mohd Shah وMohd Zaharim، 2026، [*تدخلات الصحة النفسية الرقمية المدعومة بالذكاء الاصطناعي للشباب: مراجعة منهجية لجاهزية الذكاء الاصطناعي ومشاركة المستخدمين والرفاه*](https://doi.org/10.1016/j.chbah.2026.100403)). ويعتريها تحفّظان قبل استخدامها لتبرير خدمة جامعية: فالمراجعة لا تفحص أي سياق تعليمي ولا أي نتيجة تعلّم، فهي تتكلّم على الدعم الذي يطلبه الطلاب لا على التدريس، وقد أعطى تقييمها السداسي البنود الدراسات الـ57 كلها 100%، فلا يمكنها فصل الأدلة الأقوى عن الأضعف.
+
+وحين تنهار البنية التحتية يصير سؤال الرفاه هل يمكن تنشيط الإمكان أصلًا. فقد قابل [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub وShuayb]] تسعة أعضاء هيئة تدريس في غزة، فوجداهم يقرؤون انخفاض درجات الطلاب ذوي الإمكان العالي مساراتٍ مسدودة لا قدرةً مفقودة، ولا يقبلون التعلّم المدعوم بالذكاء الاصطناعي إلا تعزيزًا موجَّهًا مشروطًا بالكهرباء والأجهزة والاتصال والإرشاد. وأدبيات الرفاه تتناول الإجهاد والانتماء داخل مؤسسات عاملة. أما هذا الحساب فيضيف الحالة التي تكون فيها المؤسسة نفسها متضررة وأداة تحتاج طاقةً ونطاقًا تردديًا لا يمكن أن تكون هي التدخّل.
+
+وقد لا تكون علاقة استخدام الذكاء الاصطناعي بالرفاه رتيبة. فـ[[yang-ai-empowerment-paradox-inverted-u-2026|Yang]] يحاجّ، من تحليل نظري لا من بيانات جديدة، بأن التمكين يرتفع حين يقيّم الطلاب الذكاء الاصطناعي بوصفه معزّزًا للكفاءة ثم يهبط متى أكل التفويض الاستقلالية والكفاءة المدركة، مع الإنهاك الرقمي خطوةً وسيطة والفاعلية الذاتية الأكاديمية حدًّا. والحجّة غير مختبرة ويقول مؤلفها ذلك، لكنها تنتج تنبؤًا لم تُصمَّم قاعدة الأدلة الحالية لفحصه: أن الكمية نفسها من استخدام الذكاء الاصطناعي قد تكون مفيدة في مقرر وضارّة في آخر بحسب ما يعتقد الطالب أنه لا يزال يفعله.
+
 ## الرفاه باعتباره اعتبارًا تصميميًا
 
 ثيمة متكررة أن الرفاه ينبغي أن يكون اعتبارًا تصميميًا متعمدًا في الذكاء الاصطناعي في التعليم، لا فكرة متأخرة. وهذا يعني: تصميم ذكاء اصطناعي يدعم العلاقات البشرية بدلًا من استبدالها؛ وضمان قدرة الطلاب على الحفاظ على الفاعلية والثقة بدلًا من تجربة [[anxiety-and-stress|القلق المُحدث بالذكاء الاصطناعي]] أو الإفراط في الاعتماد؛ ودعم قدرة المربّين ورفاههم وهم يدمجون الذكاء الاصطناعي؛ و[[ai-ed-evaluation|تقييم أنظمة الذكاء الاصطناعي]] لا من أجل [[learning-gains|نواتج التعلّم]] فحسب بل أيضًا من أجل آثارها على رفاه الطلاب والمعلمين. يوصل [[research-methods-aied|البحث]] الرفاه بـ [[motivation|التحفيز]] و[[self-regulated-learning|التعلّم موجّه الذات]] و[[student-experience|تجربة الطالب]] (الانتماء والمشاركة). ويجادل [[daoism-ai-education-philosophy-2026|شيه (2026)]] بغاية تعليمية مماثلة: إذ يستبدل المثال المضاد الطاوي "تشينرن" (真人) الأمثلية الخالية من الاحتكاك بـ"التمام المزروع"، معيدًا تصوّر التعلّم بوصفه التكامل المتناسق للذات والمجتمع والكون، ومُصرًّا على أنه "لا يُعدّ أي طالب مجرد مجموعة بيانات تُدار، بل كائنًا كاملًا قادرًا على بلوغ السكينة".
+
+وقد لا يكون السؤال هل يدعم الذكاء الاصطناعي التوليدي الرفاه أو يقوّضه قابلًا للإجابة على مستوى الفعل. ففي خمس ثلاثيات صداقة، رسم الطلاب الحدّ بحسب المخاطر والمهمّة، فاعتبروا فكّ الشيفرة الموجز تحضيرًا وصياغة المقال إحلالًا، وقرأ المؤلفون الطلب نفسه لشرح خطوة بخطوة تعزيزًا حين عمل الطالب المسألة التالية وحده، وإحلالًا حين انتظر النموذج. ورُمزت الحسابات مقابل عناصر مقياس الازدهار الثمانية دون حساب درجة، فهذه شهادة عن [[self-efficacy|القدرة]] و[[deskilling|الضمور]] لا نتيجة رفاه. وما تضيفه أن تكرار الاستخدام لا يستطيع الفصل بينهما ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham وزملاؤه، 2026]]).
 
 **قاعدة الأدلة الاجتماعية العاطفية لا تقول من ينبغي أن يتصرّف.** وجدت [[meta-analysis-systematic-review|مراجعة منهجية]] لـ65 دراسة عند تقاطع الذكاء الاصطناعي و[[social-emotional-learning|التعلّم الاجتماعي العاطفي]] أن قرابة ثلاثة أرباعها لم تذكر أي آثار سياساتية، وأن الأقلية التي ذكرتها قدّمت إرشاداً ضعيفاً يخصّ الفاعلين بشأن الخصوصية و[[teacher-education|تدريب المعلمين]] أو تخصيص الموارد ([[policy-deficit-ai-sel-2026|Tran وLiu وNguyen (2026)]]). فالرفاه كاعتبار تصميمي يملك بالتالي أدلة عن الآثار وأدلة ضئيلة جداً عن المسؤولية، وهو ما يترك سؤال من يصمّم لأجله للمؤسسة لا للأدبيات.
 

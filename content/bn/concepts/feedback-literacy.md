@@ -1,7 +1,7 @@
 ---
 title: "এআই শিক্ষায় ফিডব্যাক সাক্ষরতা"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T20:44:08-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -50,8 +50,8 @@ ai_assist:
 
 ## গবেষণায় ফিডব্যাক সাক্ষরতা কীভাবে প্রকাশ পায়
 
-- **এআই ফিডব্যাকের মূল্যের মoderator হিসেবে ফিডব্যাক সাক্ষরতা:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] দেখান যে ফিডব্যাক সাক্ষরতা ChatGPT গ্রহণযোগ্যতা ও [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]]-এর মধ্যেকার সংযোগকে মoderator করে: যাদের সাক্ষরতা শক্তিশালী, তারা এআই ফিডব্যাক থেকে অধিকতর SRL উপকারিতা অনুভব করেন, আর দুর্বল সাক্ষরতার শিক্ষার্থীরা ন্যূনতম এমনকি নেতিবাচক ([[cognitive-offloading|অতি-নির্ভরতা]]) প্রভাব দেখান। শিক্ষার্থীরা এআই ফিডব্যাক "বুঝতে" পারেন কিনা তা ফিডব্যাক সাক্ষরতার একটি সীমা-শর্ত।
-- **GenAI ব্যবহার থেকে সমালোচনামূলক চিন্তার দিকে পথ হিসেবে ফিডব্যাক সাক্ষরতা:** 421 জন চীনা স্নাতক শিক্ষার্থীর মধ্যে, GenAI ব্যবহারের সঙ্গে [[self-report-measures|স্ব-প্রতিবেদিত]] সমালোচনামূলক চিন্তার সংযোগ প্রায় সম্পূর্ণরূপে GenAI ফিডব্যাক সাক্ষরতার মাধ্যমে চলে (β=0.185, মোট প্রভাবের 71.98%), এবং প্রতিফলিত চিন্তা বৃদ্ধির সঙ্গে সেই পথ আরও শক্তিশালী হয় (মoderated mediation-এর সূচক = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]])।
+- **এআই ফিডব্যাকের মূল্যের মডারেটর হিসেবে ফিডব্যাক সাক্ষরতা:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] দেখান যে ফিডব্যাক সাক্ষরতা ChatGPT গ্রহণযোগ্যতা ও [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]]-এর মধ্যেকার সংযোগকে মডারেট করে: যাদের সাক্ষরতা শক্তিশালী, তারা এআই ফিডব্যাক থেকে অধিকতর SRL উপকারিতা অনুভব করেন, আর দুর্বল সাক্ষরতার শিক্ষার্থীরা ন্যূনতম এমনকি নেতিবাচক ([[cognitive-offloading|অতি-নির্ভরতা]]) প্রভাব দেখান। শিক্ষার্থীরা এআই ফিডব্যাক "বুঝতে" পারেন কিনা তা ফিডব্যাক সাক্ষরতার একটি সীমা-শর্ত।
+- **GenAI ব্যবহার থেকে সমালোচনামূলক চিন্তার দিকে পথ হিসেবে ফিডব্যাক সাক্ষরতা:** 421 জন চীনা [[undergraduate-education|স্নাতক]] শিক্ষার্থীর মধ্যে, GenAI ব্যবহারের সঙ্গে [[self-report-measures|স্ব-প্রতিবেদিত]] সমালোচনামূলক চিন্তার সংযোগ প্রায় সম্পূর্ণরূপে GenAI ফিডব্যাক সাক্ষরতার মাধ্যমে চলে (β=0.185, মোট প্রভাবের 71.98%), এবং প্রতিফলিত চিন্তা বৃদ্ধির সঙ্গে সেই পথ আরও শক্তিশালী হয় (মডারেটেড মধ্যস্থতা-এর সূচক = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]])।
 
 - **ফিডব্যাক সাক্ষরতা এআই-সহায়িত লেখার শিক্ষণ ভবিষ্যদ্বাণী করে:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] দেখতে পান যে এআই-উন্নত নিবন্ধ-লেখার কাজে ফিডব্যাক সাক্ষরতাই নিবন্ধের গ্রেডের একমাত্র উল্লেখযোগ্য ইতিবাচক ভবিষ্যদ্বাণীকারক ছিল, অন্যদিকে [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] একটি AI Feedback Literacy (AIFL) স্কেল তৈরি ও বৈধতা প্রদান করেন এবং দেখান যে এটি ফিডব্যাক গ্রহণ ভবিষ্যদ্বাণী করে।
 - **সাক্ষরতা–যুক্তি লুপ দুই দিকেই চলে।** 399 জন চীনা স্নাতক শিক্ষার্থীর তিন-তরঙ্গ random-intercept প্যানেলে দেখা যায় যে এআই ফিডব্যাক সাক্ষরতা পরবর্তী সক্রিয় যুক্তি ভবিষ্যদ্বাণী করে (β = 0.222), এবং বিপরীত পথও ততটাই শক্তিশালী (β = 0.263); Wald পরীক্ষা তাদের আকার আলাদা করতে পারেনি ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]])।
@@ -77,6 +77,7 @@ ai_assist:
 - **ফিডব্যাক সাক্ষরতা শেখানো যায়, এবং এআই অনুশীলনের উপকরণ সরবরাহ করতে পারে।** একটি ধারণাগত নির্দেশিকায় প্রশিক্ষকদের এআই-উৎপাদিত কাজের নমুনার একটি শ্রেণীবদ্ধ বর্ণালি তৈরি করতে বলা হয় — যা সব, কিছু বা কোনো মানদণ্ড পূরণ করে — তারপর শিক্ষার্থীদের মডেলকৃত সমালোচনা, নির্দেশিত শ্রেণী বিশ্লেষণ ও স্বাধীন মূল্যায়নের মাধ্যমে পরিচালিত করতে হয় ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington and Hock (2026)]])।
 
 - **এআই ফিডব্যাক থেকে স্ব-নিয়ন্ত্রণের পথ হলো ফিডব্যাক সাক্ষরতা।** 520 জন চীনা স্নাতক শিক্ষার্থীর দুই-তরঙ্গ গবেষণায় [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] দেখতে পান যে ফিডব্যাক সাক্ষরতা উৎপাদক এআই ফিডব্যাক ব্যবহার ও পরবর্তী লেখার স্ব-নিয়ন্ত্রণের মধ্যেকার সংযোগের 32.4% বহন করেছে, যেখানে কম লেখা-উদ্বেগের মাধ্যমে এটি 9.1% ছিল।
+- **অনুসন্ধান নিজেই একটি সামর্থ্য, কেবল বেশি খোঁজা নয়।** 489 জন চীনা স্নাতকের সঙ্গে বৈধকৃত একটি 26-আইটেম এআই ফিডব্যাক সাক্ষরতা আচরণ স্কেল তথ্য-অনুসন্ধানকে *অনুসন্ধান ও মিথস্ক্রিয়া* থেকে আলাদা করে: কারণ জিজ্ঞাসা করা, একটি সুপারিশকে চ্যালেঞ্জ করা, এবং তার বিরুদ্ধে প্রমাণ উপস্থাপন করা ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]])। এর আইটেম-নেটওয়ার্ক বিশ্বাসযোগ্যতা-বিচার ও সমালোচনামূলক মিথস্ক্রিয়াকে একটি ঘন গুচ্ছে রাখে, আর পরামর্শ নিজের প্রয়োজনের সঙ্গে মেলে কি না তা বিচার করা এবং বর্তমান কাজে তা প্রয়োগ করাকে অন্য মাত্রাগুলোর সঙ্গে সবচেয়ে শক্তিশালী সেতু হিসেবে দেখায়।
 
 ## এআই শিক্ষায় ফিডব্যাক সাক্ষরতা কেন গুরুত্বপূর্ণ
 
@@ -96,6 +97,6 @@ ai_assist:
 
 ## সাধারণ ভুল ধারণা
 
-- **"এআই ফিডব্যাক সরাসরি সমালোচনামূলক চিন্তা উন্নত করে।"** **421 জন চীনা স্নাতক শিক্ষার্থী**র ক্ষেত্রে, GenAI ব্যবহারের সঙ্গে [[self-report-measures|স্ব-প্রতিবেদিত]] সমালোচনামূলক চিন্তার সংযোগ **ফিডব্যাক সাক্ষরতার মাধ্যমে চলে**। সাক্ষরতাই মধ্যস্থতাকারী, তাই এআই ফিডব্যাক যোগ করার সময় সেটি পড়ার সামর্থ্য গড়ে না তুললে হস্তক্ষেপটি ভুল পদে কাজ করে।
+- **"এআই ফিডব্যাক সরাসরি সমালোচনামূলক চিন্তা উন্নত করে।"** পরিমাণই প্রক্রিয়া নয়: এআই ফিডব্যাক যোগ করার সময় সেটি পড়ার সামর্থ্য গড়ে না তুললে ভুল পদেই কাজ করা হয়, আর [[self-report-measures|স্ব-প্রতিবেদিত]] অর্জন প্রকৃত অর্জন নয়।
 - **"সাক্ষরতা একটি পূর্বশর্ত, ফলাফল নয়।"** **399 জন চীনা স্নাতক শিক্ষার্থীর তিন-তরঙ্গ random-intercept প্যানেল** দেখায় যে এআই ফিডব্যাক সাক্ষরতা **পরবর্তী** সক্রিয় যুক্তি ভবিষ্যদ্বাণী করে (**β = 0.222**), অর্থাৎ লুপটি দুই দিকেই চলে। এটি গতিশীল, একবার অতিক্রম করতে হওয়া কোনো দ্বার নয়।
 - **"কার্যযোগ্যতাই ফিডব্যাককে লেখা বদলাতে সাহায্য করে।"** প্রত্যেকটি **48 জন শিক্ষার্থীর দুটি অক্ষত ক্লাস** জুড়ে তিনটি লেখা-ফিডব্যাক-সংশোধন চক্রে **বোঝাপড়াই সেই মাত্রা** ছিল যা সংশোধনের ফল বহন করেছে। শিক্ষার্থী যা বুঝতে পারে না, তাকে আরও কার্যযোগ্য করে দিলে তা উন্নত হয় না।

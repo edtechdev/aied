@@ -1,7 +1,7 @@
 ---
 title: "تنوع عصبی (Neurodiversity)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,9 +9,9 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 translation_of: "concepts/neurodiversity"
-source_updated: "2026-12-04T18:30:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ ai_assist:
 - **خودِ مرورگران این حوزه آن را فناوری‌رانده توصیف می‌کنند،** که یعنی شواهد مداخله دقیقاً همان‌جا ضعیف است که راهنمایی طراحی قوی‌ترین است.
 
 - **اکنون یک مطالعهٔ مقایسه‌ای برای استفاده از هوش مصنوعی مولد وجود دارد.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji و همکاران (2026)]] ۴۷۷ دانشجوی دانشگاهی و تحصیلات تکمیلی ژاپنی را با و بدون اختلال‌های عصبی تحولی پیمایش کردند و هیچ تفاوت معناداری میان گروه‌ها در استفادهٔ هفتگی، مهارت خودارزیابی‌شده، بهره‌های ادراک‌شده یا نیازهای پشتیبانی نیافتند. تنها تعامل‌های صوتی و تصویری در گروه DD کمی بالاتر بود، پس شکاف تک‌گروهی بالا اکنون یک مقایسه‌کنندهٔ مستقیم دارد.
+
+**موضع آموزشی می‌تواند خودش هدف طراحی باشد.** مطالعهٔ کاربری کوچکی بر 21 بزرگسال جوان، 10 نفر از آن‌ها با ناتوانی فکری و رشدی، یافت شرکت‌کنندگان با تنوع عصبی با یک ربات مبتنی بر LLM همچون شریکی آموزش‌پذیر رفتار کردند و بازخورد و راهنمایی محیطی بیشتری نسبت به شرکت‌کنندگان عصبی‌معمول به آن دادند ([[jin-neurodivergent-teachers-llm-robot-2026|Jin و همکاران، 2026]]). این مطالعه در خانهٔ ساختگی انجام شد و نه در کلاس درس، اما نشان می‌دهد که عاملیت، و نه فقط پشتیبانی تکلیف، به طرح طراحی برای یادگیرندگان با تنوع عصبی تعلق دارد.
 
 ## پیوندها
 

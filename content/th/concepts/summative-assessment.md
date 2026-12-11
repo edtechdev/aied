@@ -10,7 +10,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [remote-proctoring, assessment, formative-assessment, authentic-assessment, automated-assessment, assessment-validity, academic-integrity, ai-ed-evaluation, higher-ed, k-12]
 connected_articles: [llm-grading-assistants-public-health-2026, academic-dishonesty-automated-proctoring-ai-2026, automated-online-exam-proctoring-decade-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, chirikov-ai-grade-inflation-2026, generative-ai-reduced-study-time-math, generative-ai-guardrails-harm-learning, assessing-quality-ai-generated-exams-field-2025, llms-do-not-grade-essays-like-humans-2026, llm-automated-assessment-student-self-explanations, cong-confidence-asag-2026, psyscore-essay-scoring-zpd-feedback, socratic-tests-conversational-assessment, code-review-genai-cs1, responsible-assessment-ai-era-stanford-2026, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, brcic-effortless-trap-productive-struggle-2026, ai-vs-human-assessment-efl-tpck-2026, roe-assessment-twins-2026, ai-grading-handwritten-physics-2026, mesny-innovative-assessment-grading-management-2026, cvengros-grading-handwritten-chemistry-ai-2026, vogt-ai-mcq-recognition-medical-assessment-2026]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-02T02:25:08-05:00"
+updated: "2026-12-10T23:27:13-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -79,7 +79,7 @@ updated: "2026-12-02T02:25:08-05:00"
 - **การให้คะแนนอัตโนมัติต้องการการตรวจสอบเชิงจิตมิติ:** การใช้ LLM ให้เกรดการสอบที่มีเดิมพันสูงต้องการการประเมินความน่าเชื่อถือ ความเป็นธรรม และความเที่ยงตรง ไม่ใช่เพียงความแม่นยำ
 - ความคลาดเคลื่อนในการให้เกรดยังขึ้นกับระดับเกรดด้วย: จากงานสอบสาธารณสุข 32 ชิ้น LLM หลีกเลี่ยงปลายทั้งสองของมาตรวัด — ไม่มีเกรด E หรือ F ปรากฏในโหมดเร็ว — ขณะที่แบบจำลองที่ดีที่สุดตรงกับเกรดของมนุษย์พอดีใน 50.0% และอยู่ในช่วง ±1 เกรดใน 90.6% ([[llm-grading-assistants-public-health-2026|Brevik และคณะ (2026)]])
 - **เอไอยังสามารถสร้างข้อสอบได้:** การสร้างข้อสอบและงานประเมินด้วยความช่วยเหลือของเอไอเป็นการประยุกต์ใช้ในการออกแบบการประเมินเพื่อสรุปผลที่กำลังเกิดขึ้นใหม่ ซึ่งตัวมันเองต้องการการประเมินคุณภาพ
-- **ทบทวนจุดประสงค์ของการให้เกรด ไม่ใช่เพียงรูปแบบ** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais และ Galy (2026)]]วิจารณ์การให้เกรดเพื่อสรุปผลแบบอิงเกณฑ์ปกติตามประเพณีว่าส่งเสริมการเรียนรู้แบบผิวเผินและแตกส่วน ให้การควบคุมหรือความโปร่งใสแก่ผู้เรียนน้อย บั่นทอน[[motivation|แรงจูงใจ]]ภายใน ก่อความเครียดและ[[well-being|ความวิตกกังวล]] และสืบทอดความไม่เท่าเทียม ขณะที่ส่วนใหญ่ประเมินการระลึกได้มากกว่าการประยุกต์ใช้ในโลกจริง พวกเขาวางตำแหน่งการประเมินซ้ำ [[mastery-learning|การให้เกรดตามมาตรฐาน]] และการไม่ให้เกรด (ungrading) เป็นนวัตกรรมที่เน้นการให้เกรดซึ่งสามารถทำให้การปฏิบัติที่หนักไปทางการประเมินเพื่อสรุปผลอ่อนลง พร้อมยอมรับว่าสิ่งเหล่านี้ยังคงเป็นชายขอบใน[[business-education|การศึกษาด้านการจัดการ]]เพราะอุปสรรคเชิงบรรทัดฐาน — การให้เกรดบนเส้นโค้ง การส่งสัญญาณภายนอก (การจัดอันดับ การฝึกงาน การรับรอง) และกรอบคิดแบบเครื่องมือของผู้เรียน — และแนะนำให้ทดลองแบบค่อยเป็นค่อยไปด้วยการสนับสนุนจากสถาบัน
+- **ทบทวนจุดประสงค์ของการให้เกรด ไม่ใช่เพียงรูปแบบ** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais และ Galy (2026)]]วิจารณ์การให้เกรดเพื่อสรุปผลแบบอิงเกณฑ์ปกติตามประเพณีว่าส่งเสริมการเรียนรู้แบบผิวเผินและแตกส่วน ให้การควบคุมหรือความโปร่งใสแก่ผู้เรียนน้อย บั่นทอน[[motivation|แรงจูงใจ]]ภายใน ก่อความเครียดและ[[well-being|ความวิตกกังวล]] และสืบทอดความไม่เท่าเทียม ขณะที่ส่วนใหญ่ประเมินการระลึกได้มากกว่าการประยุกต์ใช้ในโลกจริง พวกเขาวางตำแหน่งการประเมินซ้ำ [[mastery-learning|การให้เกรดตามมาตรฐาน]] และการไม่ให้เกรด (ungrading) เป็นนวัตกรรมที่เน้นการให้เกรดซึ่งสามารถทำให้การปฏิบัติที่หนักไปทางการประเมินเพื่อสรุปผลอ่อนลง พร้อมยอมรับว่าสิ่งเหล่านี้ยังคงเป็นชายขอบใน[[business-education|การศึกษาด้านการจัดการ]]เพราะอุปสรรคเชิงบรรทัดฐาน — การให้เกรดบนเส้นโค้ง การส่งสัญญาณภายนอก (การจัดอันดับ การฝึกงาน การรับรอง) และ[[mindset|กรอบคิด]]แบบเครื่องมือของผู้เรียน — และแนะนำให้ทดลองแบบค่อยเป็นค่อยไปด้วยการสนับสนุนจากสถาบัน
 
 ## ความเข้าใจผิดที่พบบ่อย
 

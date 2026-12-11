@@ -1,7 +1,7 @@
 ---
 title: "Eğitim Kademeleri"
 created: "2026-10-14T07:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 `level` üst veri alanı, bir kaynağın ait olduğu eğitim bandını adlandırır — yaşları değil bantları: **okul öncesi**, **ilköğretim**, **ortaokul**, **ortaöğretim**, **K-12**, **yükseköğretim**, **lisans**, **lisansüstü**, **yetişkin öğrenimi**, **özel eğitim**, **öğretmen eğitimi**. Bazıları okul eğitiminin bir aşamasını adlandırır, ikisi üniversite eğitiminin birbirinden çok farklı yarılarını adlandırır, ikisi bir aşama değil bir [[learners|öğrenen nüfusu]] tanımlar ve biri de öğreten kişileri adlandırır. Bir kaynak aynı anda birden fazla bandı taşıyabilir. Öğretmen eğitimi bir bant değildir: hem lisans hem lisansüstü eğitim boyunca (hizmet öncesi) hem K-12 ve yetişkin öğrenimi boyunca (hizmet içi) geçtiği için [[discipline-specific-aied|disiplin]] etiketiyle etiketlenen profesyonel bir alandır.
 
-Bant sayfaları derin işi yapar ve alanın herhangi bir okunuşuna eşlik etmelidir. Okul yıllarının içinde: [[early-childhood-elementary-ai-education|erken çocukluk eğitimi]] (okul öncesi ve ilk yıllar), [[primary-education|ilköğretim]] (yaklaşık 5–11 yaş) ve [[secondary-education|ortaöğretim]] (ortaokul ile lise birlikte); kesişen bulgular [[k-12]]’de tutulur. Üniversite çalışmasının içinde: çatı olarak [[higher-ed|yükseköğretim]], dışsal muhakeme altındaki ders çalışması için [[undergraduate-education|lisans eğitimi]] ve danışmanlık, araştırma eğitimi ile profesyonel programlar için [[graduate-education|lisansüstü eğitim]]. İki merdivenin dışında: [[adult-learning|yetişkin öğrenimi]], [[vocational-education|mesleki eğitim]], [[special-education|özel eğitim]] ve [[teacher-education|öğretmen eğitimi]].
+Bant sayfaları derin işi yapar ve alanın herhangi bir okunuşuna eşlik etmelidir. Okul yıllarının içinde: [[early-childhood-elementary-ai-education|erken çocukluk eğitimi]] (okul öncesi ve ilk yıllar), [[primary-education|ilköğretim]] (yaklaşık 5–11 yaş) ve [[secondary-education|ortaöğretim]] (ortaokul ile lise birlikte); kesişen bulgular [[k-12]]’de tutulur. Üniversite çalışmasının içinde: çatı olarak [[higher-ed|yükseköğretim]], dışsal muhakeme altındaki ders çalışması için [[undergraduate-education|lisans eğitimi]] ve danışmanlık, araştırma eğitimi ile [[professions-education|profesyonel programlar]] için [[graduate-education|lisansüstü eğitim]]. İki merdivenin dışında: [[adult-learning|yetişkin öğrenimi]], [[vocational-education|mesleki eğitim]], [[special-education|özel eğitim]] ve [[teacher-education|öğretmen eğitimi]].
 
 ## Bir bandı diğerinden ayıran nedir
 

@@ -1,7 +1,7 @@
 ---
 title: KI-Governance
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-10T17:46:14-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
 connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, campus-ai-development]
 translation_of: concepts/governance
-source_updated: "2026-12-09T15:10:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -166,6 +166,8 @@ Die Akkreditierung ist der andere operative Weg: [[isaifan-ai-governance-quality
 Ein konzeptionelles Rahmenwerk aus dem Jahr 2026 definiert Data Governance im Assessment als Entscheidungsinfrastruktur — Strukturen, Politiken, Rollen, Entscheidungsrechte und Rechenschaftspflicht — statt als IT-Compliance-Funktion. Es unterscheidet prädiktive, automatisierte Bewertungs- und generative KI-Familien und wendet dann fünf Praktiken an: Klarheit des Zwecks, Beteiligung der Stakeholder, Transparenz und Dokumentation, Verhältnismäßigkeit und Risikobewertung sowie kontinuierliche Überprüfung. Das Rahmenwerk ist vorgeschlagen und nicht erprobt, doch es verwandelt ethische Prinzipien in Fragen, die eine Institution an eine geplante Nutzung stellen kann. Siehe [[thompson-ethics-ai-assessment-data-governance-2026]].
 
 - **Die Übersetzungslücke, gemessen.** In Lettland hatten 97 von 116 Befragten (83,6 %) GenAI zur Vorbereitung von Lernmaterialien genutzt, während 44 (37,9 %) nicht wussten, ob eine institutionelle Politik existierte, 46 (39,7 %) kein von der Institution bereitgestelltes Werkzeug meldeten und nur fünf (4,3 %) detaillierte Leitlinien dazu nannten, welche Werkzeuge zulässig sind ([[cunska-regulatory-institutional-ai-integration-2026|Cunska, Java & Jurāne-Brēmane, 2026]]). Die Vierschrittfolge der Autoren — institutionelle Prüfung, risikosensible Werkzeug-Governance, Lehre und Mentoring, Monitoring und Evaluation — behandelt den EU AI Act und nationales Recht als Pflichten, die in benannte Verantwortlichkeiten umzusetzen sind, und nicht als Text, der zu verteilen ist.
+
+- **Anbieter-Fallstudien offenbaren die Ebene der verantwortungsvollen Umsetzung nur unzureichend.** In 78 Fallbeispielen zur Implementierung von GenAI im Bildungswesen, veröffentlicht von OpenAI, Anthropic, Microsoft und Google Cloud, erschien eine Wirkungsevaluierung in 56 Prozent und nutzendenzentriertes Design in 54 Prozent, doch Bias-Minderung erschien nur in zwei Fällen und nie mit starker Evidenz ([[gamachchi-genai-implementation-success-factors-2026|Gamachchi et al., 2026]]). Es handelt sich um anbietereigene Erfolgsgeschichten, sodass die Asymmetrie beschreibt, was Anbieter zu dokumentieren wählen; für eine Beschaffungsprüfung kann ein Fall, der einen Lernzuwachs berichtet, dennoch zu Bias-Bewertung, Datenschutz und der organisatorischen Fähigkeit schweigen, die eine Einführung braucht, um zu bestehen.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -5,9 +5,9 @@ pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-01T20:27:25-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -41,6 +41,7 @@ GBL ตั้งอยู่บนทฤษฎี[[motivation|แรงจูง
 - **[[conversational-ai|ตัวแทนสนทนา]]เอไอในเกมจำลอง:** Wenzel, Geiger และ Liening (2026) สร้างกรอบ CAIS-GBL — หลักการออกแบบสี่ข้อและคุณลักษณะการออกแบบสิบห้าข้อสำหรับตัวแทนสนทนาเอไอในการเรียนรู้ผ่านเกมดิจิทัล — จากข้อกำหนดอภิระดับที่ขับเคลื่อนด้วยทฤษฎี ซึ่งครอบคลุมความมีส่วนร่วมเชิงปริชาน เชิงแรงจูงใจ [[affective-computing|เชิงอารมณ์]] และ[[sociocultural-learning|เชิงสังคมวัฒนธรรม]] ด้วยจุดยืน[[equity-in-ai-education|ความเป็นธรรม]]โดยการออกแบบ ตัวแทนที่พวกเขาสร้างขึ้นจริง (Lara) ในเกมจำลองธุรกิจได้รับการตอบรับเชิงบวกด้านความมีส่วนร่วมเชิงปริชานและ[[community-of-inquiry|การมีอยู่ทางสังคม]] และการสนับสนุน[[self-regulated-learning|การเรียนรู้แบบกำกับตนเอง]] ตอบโจทย์ช่องว่างที่พบบ่อยคือ[[formative-assessment|ผลป้อนกลับเพื่อการเรียนรู้]]และการสะท้อนอย่างมีโครงสร้างที่มีจำกัดในเกมจำลอง
 
 - **ประสิทธิผลของ AI-GBL:** [[meta-analysis-systematic-review|การวิเคราะห์อภิมาน]]ที่ครอบคลุมการศึกษา 55 ชิ้นเกี่ยวกับการเรียนรู้ผ่านเกมที่สนับสนุนด้วยเอไอรายงานการเพิ่มขึ้นของความรู้ แรงจูงใจภายใน และความมีส่วนร่วมเชิงอารมณ์ แม้มีเพียง 4 การศึกษา (7%) ที่ผ่านเกณฑ์คุณภาพสูงของมัน และมีเพียง 4 (7%) ที่เป็น[[rct|RCT]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]) ประสิทธิผลขึ้นอยู่กับการจัดกลไกเอไอให้สอดคล้องกับ[[learning-theories|ทฤษฎีการเรียนรู้]]ที่ระบุไว้
+- **แบบจำลองที่เรียนรู้มานั้นแทบไม่ปิดวงจร และการทดลองที่สะอาดก็ให้ผลเป็นศูนย์** การทบทวนแบบ PRISMA ของงานศึกษา 49 ชิ้นเกี่ยวกับ ML ในเกมพบว่าแบบจำลองส่วนใหญ่เพียงทำนายการเล่น — ห้าใน 31 ตัวได้รับการตรวจสอบที่ระดับผู้เรียน และสองตัวใช้กลยุทธ์ที่เรียนรู้มา — และการทดลองแบบสุ่มที่ใหญ่ที่สุดของมันเพิ่มความคืบหน้าในเกม (5.60 เทียบกับ 4.49 ด่าน) โดยไม่เพิ่มผลการเรียนรู้ (6.60 เทียบกับ 6.87 คะแนน, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda และคณะ, 2026]])
 
 - **[[generative-ai|GenAI]] ในฐานะผู้ประพันธ์เกม ไม่ใช่ผู้เล่น:** [[xie-genai-mystery-game-legal-education-2026|Xie และคณะ (2026)]] ให้แบบจำลองร่างตัวละครเจ็ดตัวและเนื้อหาเชิงการเล่าเรื่องสำหรับเกมสวมบทบาทสืบสวนแบบออฟไลน์ และเกมนั้นก็เอาชนะการบรรยายของผู้สอนคนเดียวกันในการทดลองแบบสุ่ม 42 คนต่อกลุ่ม (partial *η*² = 0.566) นักศึกษาไม่เคยใช้เอไอเลย ผลจึงเป็นของรูปแบบเกม
 
@@ -50,7 +51,9 @@ GBL ตั้งอยู่บนทฤษฎี[[motivation|แรงจูง
 
 - **ห้องหนีพร้อมแชตบอตในเกม** การสร้างระยะสองเดือนให้ผลเป็นห้องหนี 3 มิติบนเบราว์เซอร์สำหรับความมั่นคงปลอดภัยไซเบอร์ระดับ K-12 โดยมีแผง GPT-4o ฝังเป็นหุ่นยนต์ที่นักเรียนซักถามได้ ครูเข้าร่วมในการทำซ้ำรอบที่สองและปิดทางลัดในสายโซ่ปริศนา ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]])
 
-รอบการทายสามารถสอนสิ่งที่การเขียนพรอมป์เพียงอย่างเดียวไม่ทำ [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo และ Driscoll (2026)]] สร้าง PicPrompt ซึ่งผู้เล่นคนหนึ่งเขียนพรอมป์ที่แบบจำลองข้อความเป็นภาพเรนเดอร์ และคนที่เหลือบนโต๊ะทายพรอมป์ต้นฉบับก่อนจะลงคะแนนให้ความพยายามที่ใกล้ที่สุด และจัดกิจกรรมกับนักเรียน 22 คนตั้งแต่ชั้นปีที่ 2 ถึง 9 ที่แหล่งเรียนรู้แบบไม่เป็นทางการ การเขียนพรอมป์และเห็นภาพสอนความสัมพันธ์เชิงเหตุและผล แต่การทายพรอมป์ของคนอื่นจากภาพคือจุดที่การอ่านของผู้ชมกลายเป็นสิ่งที่ไม่ใช่เจตนาของผู้เขียน ซึ่งเป็นสิ่งที่ทำให้การเลือกคำและความจำเพาะสำคัญ ความรู้เรื่องการเขียนพรอมป์ที่ประเมินตนเองเพิ่มจาก 2.23 เป็น 2.73 บนมาตรสีระดับ (p = .118, d = 0.35) และสัดส่วนผู้ที่ไม่เคยเขียนพรอมป์เลยลดจาก 8 ใน 22 เหลือ 1
+- **มาตรฐาน ไม่ใช่เกม สามารถเป็นหน่วยกำเนิดได้** Ashley (2026) เสนอกระบวนการ Standards-to-Simulation: Perplexity AI รับคู่มือเตรียมสอบใบรับรองของรัฐเข้ามาและปล่อยข้อสอบฉบับร่างที่ติดป้ายสมรรถนะและระดับความลึกของความรู้ Gemini Notebook สร้างชุดที่ตรวจสอบแล้วขึ้นใหม่เป็นบันทึกการเรียน พอดแคสต์สองเสียง และสคริปต์วิดีโอ แล้วส่งออกสินทรัพย์เหล่านั้นเข้า Kahoot, Genially หรือสถานการณ์ผสานความเป็นจริง ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]) ข้อกล่าวอ้างเกี่ยวกับการผลิตมากกว่าการเล่น — เวลาของคณาจารย์ย้ายจากการเขียนข้อสอบไปสู่การตรวจสอบ และแต่ละข้อคงความสามารถในการตามรอยกลับไปยังพิมพ์เขียวการออกใบอนุญาต มันเป็นกรอบแนวคิดที่ไม่มีกลุ่มตัวอย่างและไม่มีมาตรวัดผลลัพธ์ จึงไม่บอกอะไรว่าผลเกมที่ได้สอนได้ดีกว่าคู่มือทบทวนแบบคงที่หรือไม่
+
+รอบการทายสามารถสอนสิ่งที่การเขียนพรอมป์เพียงอย่างเดียวไม่ทำ [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo และ Driscoll (2026)]] สร้าง PicPrompt ซึ่งผู้เล่นคนหนึ่งเขียนพรอมป์ที่แบบจำลองข้อความเป็นภาพเรนเดอร์ และคนที่เหลือบนโต๊ะทายพรอมป์ต้นฉบับก่อนจะลงคะแนนให้ความพยายามที่ใกล้ที่สุด และจัดกิจกรรมกับนักเรียน 22 คนตั้งแต่ชั้นปีที่ 2 ถึง 9 ที่แหล่งเรียนรู้แบบไม่เป็นทางการ การเขียนพรอมป์และเห็นภาพสอนความสัมพันธ์เชิงเหตุและผล แต่การทายพรอมป์ของคนอื่นจากภาพคือจุดที่การอ่านของผู้ชมกลายเป็นสิ่งที่ไม่ใช่เจตนาของผู้เขียน ซึ่งเป็นสิ่งที่ทำให้การเลือกคำและความจำเพาะสำคัญ ความรู้เรื่องการเขียนพรอมป์ที่ประเมินตนเองเพิ่มจาก 2.23 เป็น 2.73 บนมาตรสี่ระดับ (p = .118, d = 0.35) และสัดส่วนผู้ที่ไม่เคยเขียนพรอมป์เลยลดจาก 8 ใน 22 เหลือ 1
 
 ## การทำเป็นเกม
 

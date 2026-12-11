@@ -1,7 +1,7 @@
 ---
 title: KI-Kompetenz
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-10T17:44:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -196,6 +196,8 @@ Die Vermittlung des Mechanismus kommt vor der Vermittlung der Risiken. Die Fokus
 Ein eigener Strang behandelt KI-Kompetenz als politische und epistemische Praxis: wer das System gebaut hat, wessen Wissen es trägt, wer überwacht wird und was Lernende verweigern können. Dieser Strang hat inzwischen eine eigene Seite unter [[critical-ai-literacy]], die Bewusstseinsbildung, Widerstand, Metapher, Komposition und Politikkritik abdeckt. Seine Anliegen verbinden sich mit [[critical-pedagogy]], [[equity-in-ai-education]] und [[information-and-media-literacy]].
 
 Die soziomaterielle Kritik läuft quer zum Kompetenzrahmen. [[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] argumentiert, dass LLMs den verteilten Charakter von Literalität sichtbar machen und dass Kompetenzrahmenwerke, die die einzelne Person ins Zentrum stellen, keinen Ort für Infrastrukturen haben. [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang und Jin (2026)]] argumentieren, dass die Aufforderung, über KI zu lernen, selbst diejenigen disziplinieren kann, die sich verweigern. [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne (2026)]] fand, dass Studierende, die nur auf Richtigkeit prüften, konzeptuell abgeflachte Arbeit dennoch akzeptierten, während diejenigen, die Nuancierung und Stimme beurteilten, sie neu verfassten.
+
+Die Interventionsbefunde sind dünner, als die Rahmenwerke nahelegen. [[contextual-sycophancy-ai-literacy|Eine Mehrrunden-Studie zu kontextueller Sykophanz]] gab den Teilnehmenden eine Intervention zu Prompting und KI-Kompetenz und fand, dass sie nicht verhinderte, dass eigene Fehler in den Rat des Modells oder in ihre endgültigen Antworten übernommen wurden, obwohl sie positionelle Nachahmung verringerte; die Ausgangsgenauigkeit, nicht das Training, sagte vorher, wie gut die Personen abschlossen.
 
 ## KI-Kompetenz in der MINT-Bildung
 

@@ -1,7 +1,7 @@
 ---
 title: Uczenie się do opanowania (Mastery Learning)
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 pedagogy: [mastery-learning]
@@ -17,7 +17,7 @@ connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutor
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
 contributors: [editor]
 created: "2026-12-01T22:20:52-05:00"
-updated: "2026-12-01T22:20:52-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -61,7 +61,7 @@ Wreszcie dowody ostrzegają przed zakładaniem, że wsparcie generowane przez SI
 
 - **Uczenie się do opanowania we współdzielonej kontroli jest tylko tak efektywne, jak strategia wyboru zadań uczącego się.** Badanie symulacyjne (1,000 [[simulating-students|symulowanych uczących się]] na przebieg, parametry AFM i BKT dopasowane do rzeczywistych logów MathTutor i DataShop) porównało dziewięć strategii wyboru zadań. Efektywność zmienia się o rząd wielkości: unikająca ryzyka strategia „Minimalizuj najgorszą stratę” — wybór umiejętności, której najgorsza strata opanowania jest najmniejsza — daje 30.28x nadmiaru ćwiczeń w rozwiązywaniu równań (28.93x w interpretacji wykresów), wobec średnio 1.73 +/- 0.38 przy pozostałych strategiach. Ukierunkowane ograniczenia systemowe ratują ją chirurgicznie: ograniczenia wyboru zadań obniżają nadmiar do 12.88/14.46x, a przesunięcie wyboru problemów „Preferuj trudniejsze” obniża go do 1.98x (d Cohena = 1.86) — podczas gdy już efektywne strategie pozostają nienaruszone. Implikacja projektowa: ograniczenia powinny być świadome strategii, chroniąc patologicznie samoregulujących się bez obciążania dobrych, a przeprojektowanie najpierw w symulacji pozwala uniknąć wystawiania studentów na 30x nadmiar ćwiczeń, by odkryć poprawkę. ([[simulating-learner-task-selection|Noh i in., 2026]])
 
-Ocenianie oparte na standardach jest odpowiednikiem uczenia się do opanowania po stronie oceniania, a [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais i Galy (2026)]] wskazują je wśród pięciu innowacyjnych praktyk zgodnych z „ocenianiem dla uczenia się”, które edukatorzy szkolnictwa wyższego mogliby przyjąć — ale stwierdzają, że jest ono praktycznie nieobecne w dyskursie kształcenia menedżerskiego. Przypisują to barierom normatywnym: ocenianie na tle normy „na krzywej”, zewnętrzna sygnalizacja (rankingi, staże, akredytacja) oraz instrumentalna mentalność studentów stawiają opór podejściom zorientowanym na opanowanie i pozbawionym ocen. Ich rekomendacja to stopniowe eksperymentowanie — na przykład wprowadzenie opartych na standardach [[rubrics|rubryk]] dla jednego zadania, zanim rozszerzy się je dalej — wspierane koordynacją na poziomie programu i udokumentowanym dorobkiem Scholarship of [[teacher-role|Teaching]] and Learning.
+Ocenianie oparte na standardach jest odpowiednikiem uczenia się do opanowania po stronie oceniania, a [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais i Galy (2026)]] wskazują je wśród pięciu innowacyjnych praktyk zgodnych z „ocenianiem dla uczenia się”, które edukatorzy szkolnictwa wyższego mogliby przyjąć — ale stwierdzają, że jest ono praktycznie nieobecne w dyskursie kształcenia menedżerskiego. Przypisują to barierom normatywnym: ocenianie na tle normy „na krzywej”, zewnętrzna sygnalizacja (rankingi, staże, akredytacja) oraz instrumentalna [[mindset|mentalność]] studentów stawiają opór podejściom zorientowanym na opanowanie i pozbawionym ocen. Ich rekomendacja to stopniowe eksperymentowanie — na przykład wprowadzenie opartych na standardach [[rubrics|rubryk]] dla jednego zadania, zanim rozszerzy się je dalej — wspierane koordynacją na poziomie programu i udokumentowanym dorobkiem Scholarship of [[teacher-role|Teaching]] and Learning.
 
 ## Częste nieporozumienia
 

@@ -1,14 +1,14 @@
 ---
 title: Paydaşlar
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Paydaşlar** — [[ai-education|AI in education]] alanında rol alan, bu alandan etkilenen ve bu alandan sorumlu insan paydaşlarının bütünü; ayrıca aktörlerin kimler olduğuna ilişkin üst kavram. [[ai-education|AI in education]] çok paydaşlı bir alandır: YZ kullanan öğrenenler, onu eğitime entegre eden [[teacher-role|öğretmenler]] ve [[educational-development|öğretim elemanları]], yönetişimini üstlenen [[administrator|yöneticiler]], bu aracın etrafında öğrenme deneyimleri kuran öğretim tasarımcıları ve onu düzenleyen politika yapıcılar. Her kitle farklı ihtiyaçlara, yetkinliklere, rollere ve bakış açılarına sahiptir ve bu kitleler, YZ araçlarının tasarlandığı, yaygınlaştırıldığı ve değerlendirildiği insan bağlamıdır.
+> **Paydaşlar** — [[ai-education|Eğitimde YZ]] alanında rol alan, bu alandan etkilenen ve bu alandan sorumlu insan paydaşlarının bütünü; ayrıca aktörlerin kimler olduğuna ilişkin üst kavram. [[ai-education|eğitimde YZ]] çok paydaşlı bir alandır: YZ kullanan öğrenenler, onu eğitime entegre eden [[teacher-role|öğretmenler]] ve [[educational-development|öğretim elemanları]], yönetişimini üstlenen [[administrator|yöneticiler]], bu aracın etrafında öğrenme deneyimleri kuran öğretim tasarımcıları ve onu düzenleyen politika yapıcılar. Her kitle farklı ihtiyaçlara, yetkinliklere, rollere ve bakış açılarına sahiptir ve bu kitleler, YZ araçlarının tasarlandığı, yaygınlaştırıldığı ve değerlendirildiği insan bağlamıdır.
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -37,7 +37,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Giriş
 
-[[ai-education|AI in education]] temelde insanlarla ilgilidir — işini dönüştürdüğü öğrenenler ve eğitimciler ile onun nasıl kullanılacağına karar veren liderler ve tasarımcılar. Farklı paydaşları anlamak esastır, çünkü aynı YZ sistemi farklı bakış açılarından çok farklı görünür: bir öğrencinin kişiselleştirilmiş destek olarak deneyimlediği bir araç, bir öğretmene akademik dürüstlük riski, bir yöneticiye satın alma ve yönetişim kararı, bir tasarımcıya ise pedagojik bir tercih gibi görünebilir. Bu kitlelerin her biri, kendine özgü ihtiyaçları ve kanıt temeliyle ayrı bir rol olarak incelenir.
+[[ai-education|Eğitimde YZ]] temelde insanlarla ilgilidir — işini dönüştürdüğü öğrenenler ve eğitimciler ile onun nasıl kullanılacağına karar veren liderler ve tasarımcılar. Farklı paydaşları anlamak esastır, çünkü aynı YZ sistemi farklı bakış açılarından çok farklı görünür: bir öğrencinin kişiselleştirilmiş destek olarak deneyimlediği bir araç, bir öğretmene akademik dürüstlük riski, bir yöneticiye satın alma ve yönetişim kararı, bir tasarımcıya ise pedagojik bir tercih gibi görünebilir. Bu kitlelerin her biri, kendine özgü ihtiyaçları ve kanıt temeliyle ayrı bir rol olarak incelenir.
 
 ## Paydaş manzarası
 
@@ -59,7 +59,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Kitleler arasında kimlik
 
-Bu paydaşları birleştiren ortak bir unsur **kimliktir** — YZ’ye ve alana ilişkin olarak kişinin kim olduğu ve kim olmaya doğru ilerlediği duygusu. Kimlik, tek bir gruba ait olmak yerine kitleler arasında dağılmıştır.
+Bu paydaşları birleştiren ortak bir unsur **kimliktir** — YZ’ye ve alana ilişkin olarak kişinin kim olduğu ve kim olmaya doğru ilerlediği duygusu. Kimlik, tek bir gruba [[belonging|ait olmak]] yerine kitleler arasında dağılmıştır.
 
 - **Öğrenen kimliği** — öğrencilerin disiplinsel, mesleki, yaratıcı ve akademik kimliğinin evrimi ([[learner-identity|öğrenen kimliği]]). [[agency|Öğrenen etkenliği]]’den ayrıdır, ancak nedensel olarak ona bağlıdır: ajans [[situated-learning|duruma bağlı]] eyleme geçme kapasitesiyken kimlik, ajanslı eylemlerden biriken ve YZ altında yazarlık kaybı ile yetkinlik kuşkusuyla tehdit edilen kalıcı bir benlik duygusudur.
 - **Öğretmen kimliği** — eğitimcilerin mesleki benlik anlayışı ([[teacher-role|öğretmenlik]]), YZ tarafından yalnızca becerilerden çok amaç ve rol sorusu olarak yeniden şekillendirilir (bkz. [[laidlaw-genai-identity-crisis-faculty-2026|GenAI as identity crisis]]).
@@ -69,7 +69,7 @@ Kimlik, paydaş manzarasının insani çapasıdır: her kitle için YZ’nin des
 
 ## Eğitimde yapay zeka için çıkarımlar
 
-- **Tüm paydaş kümesi için tasarım:** etkili [[ai-education|AI in education]] yalnızca tek bir kitleyi optimize etmek değil, öğrenenlere hizmet etmeli, öğretmenleri desteklemeli, yöneticileri bilgilendirmeli ve politika ile uyumlu olmalıdır.
+- **Tüm paydaş kümesi için tasarım:** etkili [[ai-education|eğitimde YZ]] yalnızca tek bir kitleyi optimize etmek değil, öğrenenlere hizmet etmeli, öğretmenleri desteklemeli, yöneticileri bilgilendirmeli ve politika ile uyumlu olmalıdır.
 - **Role özgü yetkinlikler oluşturun:** öğretmenler, öğrenciler, tasarımcılar ve liderlerin her birine uyarlanmış YZ okuryazarlığı ve desteğe ihtiyacı vardır (bkz. [[ai-literacy|YZ okuryazarlığı]], [[teacher-ai-competency|öğretmen YZ yetkinliği]], [[educational-development|eğitsel gelişim]]).
 - **Düzeyler arasında uyum sağlayın:** yönetişim araştırması, YZ’nin kurumsal liderlik, öğretmen uygulaması ve öğrenci deneyimi parçalı değil uyumlu olduğunda başarılı olduğunu gösterir.
 - **Ebeveynleri ve daha geniş topluluğu göz önünde bulundurun:** aileler, rolü ve kaygılarının açık biçimde ele alınmayı hak eden YZ yaygınlaştırmasının paydaşlarıdır.

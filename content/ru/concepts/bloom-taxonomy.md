@@ -19,6 +19,7 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+methods: [quantitative-research, qualitative-research]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*

@@ -5,9 +5,9 @@ type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T19:38:29-05:00"
 translation_of: "concepts/mixed-methods-research"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,7 @@ Di seluruh 394 studi [[generative-ai|GenAI]] pendidikan tinggi, metode campuran 
 - **Integrasi tanpa penggabungan.** [[wang-reflective-ai-use-engagement-programming-2026|Wang dan Zhao (2026)]] mengoordinasikan survei (N = 131), pengodean manusia atas 66 teks Keterlibatan Kritis, dan log pemrograman (N = 1,423) yang berasal dari sampel berbeda dan tidak pernah digabung, memberikan cabang jejak bebas AI peran uji batas alih-alih peran konfirmatori — setiap jalur diberi tugas inferensial yang berbeda alih-alih dilaporkan berdampingan.
 - **Desain dan evaluasi.** [[genai-feedback-design-multisite-experiment|Eksperimen multisitus tentang desain umpan balik GenAI]] menggabungkan pengukuran hasil eksperimental dengan umpan balik kualitatif dari pembelajar, mengintegrasikan estimasi efek kuantitatif dengan panduan desain.
 - **Bukti proses di dalam uji coba besar.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] memasangkan observasi sistem dan diskusi dengan administrator terhadap evaluasi teracak empat tahun atas 8,708 siswa di delapan semester, yang berdaya untuk mendeteksi efek 0.05 simpangan baku, sehingga studi yang sama menjelaskan kondisi organisasi yang mempertahankan program [[conversational-ai|chatbot]] dan melaporkan nol yang berbatas ketat pada IPK dan persistensi.
+- Sebuah jalur juga dapat kehilangan perbandingan yang menjadi alasan pengumpulannya. Dalam survei berpasangan di tiga kampus, 34 staf dan 234 atau 235 siswa menjawab sepuluh butir paralel, dan teks bebas dari 33 staf dan 121 siswa kemudian digabungkan ke dalam satu analisis tematik. Peringkatnya dapat dibandingkan menurut peran; kisahnya tidak. Divergensi di antara keduanya, staf menilai detektor lebih tinggi daripada siswa sementara teks terbuka kedua peran tidak mendukungnya, ditinggalkan tak terinterpretasi. Integrasi menuntut [[qualitative-research|jalur kualitatif]] membawa variabel pengelompokan yang dibandingkan jalur kuantitatif ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe dkk., 2024]]).
 
 - **Melakukan triangulasi atas fenomena kebijakan.** Studi tentang penundaan privasi siswa dalam EdTech memasangkan dua belas wawancara semiterstruktur dengan audit dokumen 48 platform yang dinilai dua pengode untuk keandalan antar-penilai (rata-rata Cohen's κ = 0.781), menggunakan wawancara untuk menjelaskan mengapa privasi ditunda dan audit untuk menunjukkan pola pengungkapan yang dihasilkan penundaan itu — desain konvergen di mana tidak ada jalur yang sendirian dapat mendukung klaim tersebut ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 

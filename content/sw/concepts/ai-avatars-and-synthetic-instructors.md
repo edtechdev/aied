@@ -1,7 +1,7 @@
 ---
 title: Avatar za AI na Walimu Sanisi
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-12-11T00:05:40-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ Ukurasa huu umeandaliwa kwa jukumu: ni jukumu gani mtu sanisi anachukua, ushahid
 
 ## Majukumu sita ambayo mtu sanisi anaweza kuchukua
 
-**Mwalimu kwenye skrini.** Mtangazaji aliyenakiliwa anawasilisha video iliyorekodiwa. Katika kozi kubwa ya shahada ya kwanza ya mtandaoni, [[personalized-ai-generated-videos-preference-2026|Tomlinson na wenzake (2026)]] walichora matoleo matatu ya kila mada yaliyolengwa kwa nyanja kwa avatar ya HeyGen iliyonakiliwa kutoka kwa mwalimu, yakapitia mapitio kabla ya kuchapishwa, na kusukumwa kwenye LMS.
+**Mwalimu kwenye skrini.** Mtangazaji aliyenakiliwa anawasilisha video iliyorekodiwa. Katika kozi kubwa ya [[undergraduate-education|shahada ya kwanza]] ya mtandaoni, [[personalized-ai-generated-videos-preference-2026|Tomlinson na wenzake (2026)]] walichora matoleo matatu ya kila mada yaliyolengwa kwa nyanja kwa avatar ya HeyGen iliyonakiliwa kutoka kwa mwalimu, yakapitia mapitio kabla ya kuchapishwa, na kusukumwa kwenye LMS.
 
 **Mwalimu wa kibinafsi au wakala wa kielimu.** [[elevate-genai-virtual-tutors|ELEVATE]] inaunda mwalimu wa kibinafsi wa avatar ya 3D anayefanya kazi yote kwenye maunzi ya ndani, akiwa na tabaka inayomkabili mwalimu inayodhibiti utu, sauti, msimamo na mwendo. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] inaeleza jukumu hilo hilo katika vyombo vya habari vya kuzamishwa: wakala anayeongoza, anayeuliza na kueleza.
 
@@ -77,7 +77,7 @@ Mawasiliano ya kozi ni jukumu moja zaidi, na ushahidi wake ni mtiririko wa kazi 
 
 ## Uaminifu unasafiri kupitia uso
 
-Uso sio chombo cha kawaida kwa [[pedagogy|maudhui ya kielimu]]. Katika majaribio mawili yenye jumla ya washiriki 396, [[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis na Kyriakidou-Zacharoudiou (2026)]] waligundua kwamba ishara za utambulisho wa avatar ziliunda tathmini na utekelezaji halisi. Avatar nyeupe, na avatar wanaume wa Kiasia katika miktadha ya STEM, zilikadiriwa kuwa za kuaminika na zenye umahiri zaidi. Avatar wanawake weusi wazima zilikumbana na adhabu zilizoongezeka katika kila kipimo. Washiriki walikubali mwongozo kwa urahisi zaidi kutoka kwa avatar zinazolingana na kundi lao la rangi au taswira yao ya umahiri. Mpangilio ni uamuzi wa kielimu na wa [[equity-in-ai-education|usawa]].
+Uso sio chombo cha kawaida kwa [[pedagogy|maudhui ya kielimu]]. Katika majaribio mawili yenye jumla ya washiriki 396, [[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis na Kyriakidou-Zacharoudiou (2026)]] waligundua kwamba ishara za utambulisho wa avatar ziliunda tathmini na utekelezaji halisi. Avatar nyeupe, na avatar wanaume wa Kiasia katika miktadha ya STEM, zilikadiriwa kuwa za kuaminika na zenye umahiri zaidi. Avatar wanawake weusi wazima zilikumbana na adhabu zilizoongezeka katika kila kipimo. Washiriki walikubali mwongozo kwa urahisi zaidi kutoka kwa avatar zinazolingana na kundi lao la rangi au taswira yao ya umahiri.
 
 Maelezo mawili yanafanya hili kuwa tatizo la ubuni. Nyanja ilirekebisha athari: kazi za STEM na za taratibu ziliongeza upendeleo, ilhali kazi za kutafakari na za baina ya watu zilipunguza. Na upendeleo ulifanya kazi kwa tabia, sio kwa mitazamo inayotamkwa pekee, kumaanisha [[trust-calibration|uaminifu]] wa kujiripoti ungeukosa. Waandishi wanapendekeza avatar za kimtindo au zisizo za kibinadamu sana, kubadilisha avatar mbalimbali kati ya kazi, na kutathmini utekelezaji badala ya kuridhika.([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou, 2026]])
 
@@ -121,6 +121,6 @@ Ukubalikaji ni swali tofauti na ufanisi: [[wang-ai-avatars-tam-doi-adoption-2026
 
 **"Walimu sanisi ni teknolojia moja, kwa hivyo matokeo huhamishwa."** Mhadhiri aliyenakiliwa anayeboresha upendeleo, mwalimu wa kibinafsi anayeboresha ucheleweshaji, na mgonjwa anayeboresha uhalisi wa kimatibabu ni vitu tofauti vyenye mbinu tofauti za kushindwa. Ushahidi kutoka jukumu moja hautoi haki ya madai kuhusu jingine.
 
-**"Muonekano wa avatar ni wa mapambo."** Ishara za utambulisho zilibadilisha makadirio ya uaminifu na utekelezaji halisi wa mwongozo, huku adhabu zikiongezeka kwa avatar wanawake weusi wazima.([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou, 2026]]) Usanidi ni uamuzi wa kielimu na wa usawa.
+**"Muonekano wa avatar ni wa mapambo."** Ishara za utambulisho zilibadilisha makadirio ya uaminifu na utekelezaji halisi wa mwongozo, huku adhabu zikiongezeka kwa avatar wanawake weusi wazima.([[face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning|Anthis and Kyriakidou-Zacharoudiou, 2026]]) Usanidi ni uamuzi wa kielimu na wa [[equity-in-ai-education|usawa]].
 
 **"Mgonjwa aliyeigwa ni mgonjwa wa kawaida, bila gharama."** Wanasaikolojia wanaojiandaa waligundua mgonjwa wao wa mtandaoni kuwa mshirikishi na tayari ameendelea katika tiba, kesi "bora" inayowakilisha kidogo ugumu wa kitabia.([[ai-psychotherapy-training-avatars|Riachi et al., 2026]]) Gharama inapungua; uhalali wa kesi haufuati kiotomatiki.

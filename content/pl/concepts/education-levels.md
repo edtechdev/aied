@@ -1,7 +1,7 @@
 ---
 title: Poziomy edukacji (Levels of Education)
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [ai-education, learner-identity]
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:35:16-05:00"
-updated: "2026-12-01T19:35:16-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -42,7 +42,7 @@ updated: "2026-12-01T19:35:16-05:00"
 
 Pole metadanych `level` nazywa pasmo edukacji, którego dotyczy źródło — pasma, nie wiek: **przedszkole**, **edukacja podstawowa**, **szkoła średnia I stopnia**, **szkoła średnia**, **K-12**, **szkolnictwo wyższe**, **studia licencjackie**, **studia magisterskie i doktoranckie**, **uczenie się dorosłych**, **edukacja specjalna**. Niektóre nazywają etap nauki szkolnej, dwa nazywają zupełnie różne połowy studiów uniwersyteckich, a dwa nazywają [[learners|populację uczących się]], a nie etap. Jedno źródło może obejmować kilka pasm naraz. Kształcenie nauczycieli nie jest pasmem: to pole zawodowe, oznaczone w [[discipline-specific-aied|dyscyplinie]], ponieważ biegnie przez studia licencjackie i magisterskie oraz doktoranckie (kształcenie przygotowujące do zawodu) i przez K-12 oraz uczenie się dorosłych (doskonalenie w trakcie pracy).
 
-Strony pasm wykonują pogłębioną pracę i należą do każdej lektury tego pola. W obrębie lat szkolnych: [[early-childhood-elementary-ai-education|edukacja przedszkolna i wczesnoszkolna]] (przedszkole i pierwsze lata), [[primary-education|edukacja podstawowa]] (mniej więcej od 5. do 11. roku życia) i [[secondary-education|edukacja średnia]] (szkoła średnia I i II stopnia razem), przy czym [[k-12]] gromadzi ustalenia przekrojowe. W obrębie studiów uniwersyteckich: [[higher-ed|szkolnictwo wyższe]] jako pojęcie zbiorcze, [[undergraduate-education|studia licencjackie]] dla zajęć ocenianych z zewnątrz i [[graduate-education|studia magisterskie i doktoranckie]] dla opieki naukowej, szkolenia badawczego i programów zawodowych. Poza obiema drabinami: [[adult-learning|uczenie się dorosłych]], [[vocational-education|kształcenie zawodowe]], [[special-education|edukacja specjalna]] i [[teacher-education|kształcenie nauczycieli]].
+Strony pasm wykonują pogłębioną pracę i należą do każdej lektury tego pola. W obrębie lat szkolnych: [[early-childhood-elementary-ai-education|edukacja przedszkolna i wczesnoszkolna]] (przedszkole i pierwsze lata), [[primary-education|edukacja podstawowa]] (mniej więcej od 5. do 11. roku życia) i [[secondary-education|edukacja średnia]] (szkoła średnia I i II stopnia razem), przy czym [[k-12]] gromadzi ustalenia przekrojowe. W obrębie studiów uniwersyteckich: [[higher-ed|szkolnictwo wyższe]] jako pojęcie zbiorcze, [[undergraduate-education|studia licencjackie]] dla zajęć ocenianych z zewnątrz i [[graduate-education|studia magisterskie i doktoranckie]] dla opieki naukowej, szkolenia badawczego i [[professions-education|programów zawodowych]]. Poza obiema drabinami: [[adult-learning|uczenie się dorosłych]], [[vocational-education|kształcenie zawodowe]], [[special-education|edukacja specjalna]] i [[teacher-education|kształcenie nauczycieli]].
 
 ## Co odróżnia jedno pasmo od drugiego
 

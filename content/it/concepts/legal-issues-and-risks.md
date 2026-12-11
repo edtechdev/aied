@@ -13,8 +13,8 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-updated: "2026-11-24T02:05:00-05:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T20:06:12-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Il diritto d'autore è l'altra questione legale in questo territorio, e va nella
 
 ### Oltre il cancello del campus
 
-Per i programmi professionali l'esposizione non finisce con la laurea. Gutowski e Hurley registrano che le regole di condotta professionale che vincolano gli avvocati in esercizio — il dovere di competenza tecnologica, la riservatezza, la supervisione di chi usa gli strumenti, la sincerità verso il tribunale — si applicano già all'uso dell'IA, e che l'autorità [[hallucination-risk|allucinata]] ha prodotto sanzioni per i professionisti che avevano depositato casi fabbricati. La stessa logica di trasferimento si applica ovunque una licenza, un'iscrizione o un obbligo di legge segua il laureato, ed è per questo che le pagine disciplinari della [[legal-education|formazione giuridica]] e delle [[medical-education|professioni sanitarie]] stanno accanto a questa.
+Per i [[professions-education|programmi professionali]] l'esposizione non finisce con la laurea. Gutowski e Hurley registrano che le regole di condotta professionale che vincolano gli avvocati in esercizio — il dovere di competenza tecnologica, la riservatezza, la supervisione di chi usa gli strumenti, la sincerità verso il tribunale — si applicano già all'uso dell'IA, e che l'autorità [[hallucination-risk|allucinata]] ha prodotto sanzioni per i professionisti che avevano depositato casi fabbricati. La stessa logica di trasferimento si applica ovunque una licenza, un'iscrizione o un obbligo di legge segua il laureato, ed è per questo che le pagine disciplinari della [[legal-education|formazione giuridica]] e delle [[medical-education|professioni sanitarie]] stanno accanto a questa.
 
 ## Domande aperte
 

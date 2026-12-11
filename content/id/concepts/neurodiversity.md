@@ -7,9 +7,9 @@ connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learn
 audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:39:01-05:00"
 translation_of: "concepts/neurodiversity"
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -53,6 +53,8 @@ Dua tinjauan mendefinisikan bentuk bidang ini, dan keduanya menggambarkan fragme
 - **Kelas dasar menunjukkan konsentrasi yang sama.** Sebuah tinjauan cakupan atas EdTech untuk kelas dasar yang inklusif-neuro (3,340 catatan disaring, 93 studi) menemukan bukti terkonsentrasi pada pembelajar autistik dan dukungan akademik serta kognitif yang terindividualisasi, dengan luaran sosial, komunikatif, dan interaksi sebaya terabaikan dan nilai pendidikan tervalidasi terutama oleh peneliti alih-alih oleh pengguna kelas ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|Tinjauan interdisipliner AI untuk disleksia (Dabaghi, D'Urso dan Sciarrone, 2026)]] mencakup 2018–2024 di seluruh 72 studi dan menemukan AI digunakan untuk deteksi, dukungan bantu, dan [[personalized-learning|personalisasi]], dengan alur-alur itu berkembang secara paralel alih-alih terintegrasi, dan bidang ini lebih digerakkan oleh peluang teknologi daripada oleh teori pendidikan yang terkonsolidasi. Penelitian deteksinya ([[sensor-and-gaze-analytics|EEG]], pelacakan mata, model [[machine-learning|pembelajaran mesin]]) menunjukkan janji diagnostik untuk intervensi dini tetapi sering membutuhkan peralatan khusus dan kondisi terkendali, yang membatasi penggunaannya di ruang kelas biasa. Itulah uji praktis yang terus gagal dilewati seluruh alur ini: dukungan harus tertanam dalam mata kuliah yang benar-benar diambil siswa.
+
+Satu studi primer mengamati penggunaan itu sendiri alih-alih menyurveinya belakangan. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett dan Compton (2027)]] meminta 24 siswa, 12 neurodivergen dan 12 neurotipikal, merangkum sumber di Microsoft Copilot dan menarasikan ulang tayangan sesi mereka sendiri. Kedua kelompok merangkum, menyumberkan, memparafrasekan, dan memeriksa; alasannya berbeda. Peserta neurodivergen menyebut kebutuhan pemrosesan mereka, menggunakan alat itu untuk menghemat energi dan mengelola tuntutan eksekutif, menggambarkannya sebagai perancah untuk kerja akademik, dan sebagian memanusiakan interaksinya, sementara kisah neurotipikal berjalan pada kecepatan dan kemudahan.
 
 ## Autisme dan ADHD di ruang kelas
 
@@ -86,6 +88,8 @@ Sisi risikonya memiliki literaturnya sendiri. [[seung-basham-cognitive-offloadin
 - **Para peninjau bidang ini sendiri menggambarkannya sebagai digerakkan teknologi,** yang berarti bukti intervensinya tipis justru di tempat panduan desainnya paling kuat.
 
 - **Sekarang ada studi pembanding untuk penggunaan AI generatif.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] mensurvei 477 mahasiswa universitas dan pascasarjana Jepang dengan dan tanpa gangguan neuroperkembangan dan menemukan tidak ada perbedaan signifikan antar kelompok pada penggunaan mingguan, keterampilan yang dinilai sendiri, manfaat yang dipersepsikan, atau kebutuhan dukungan. Hanya interaksi suara dan gambar yang sedikit lebih tinggi pada kelompok DD, sehingga celah kelompok tunggal di atas kini memiliki satu pembanding langsung.
+
+**Sikap mengajar dapat menjadi sasaran desain.** Studi pengguna kecil atas 21 orang dewasa muda, 10 di antaranya dengan disabilitas intelektual dan perkembangan, menemukan bahwa peserta ND memperlakukan robot bertenaga LLM sebagai mitra yang dapat diajar, memberi lebih banyak umpan balik dan lebih banyak panduan lingkungan daripada peserta NT ([[jin-neurodivergent-teachers-llm-robot-2026|Jin dkk., 2026]]). Studi itu berlangsung di rumah tiruan, bukan ruang kelas, tetapi ia menyarankan bahwa agensi, bukan hanya dukungan tugas, termasuk dalam ringkasan desain bagi pembelajar neurodivergen.
 
 ## Koneksi
 

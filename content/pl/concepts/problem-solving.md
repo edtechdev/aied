@@ -8,7 +8,7 @@ confidence: medium
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026, das-genai-mechanical-engineering-problem-generation-2026]
 translation_of: concepts/problem-solving
-source_updated: "2026-11-30T07:07:31-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-01T23:59:58-05:00"
+updated: "2026-12-10T21:35:30-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -42,6 +42,10 @@ Te same narzędzia mogą jednak podkopywać właśnie tę umiejętność, któr�
 ### Rozwiązywanie problemów w badaniach nad SI w edukacji
 
 Literatura ujmuje rozwiązywanie problemów przez odrębne, lecz zbieżne soczewki. [[llm-critical-thinking-teamwork-review|Przegląd systematyczny PRISMA]] stwierdza, że LLM często generują odpowiedzi niepełne lub błędne, co skłania uczniów do kwestionowania, weryfikowania i poprawiania informacji — zamieniając niedoskonałości modelu w cykle walidacji i korekty, które wzmacniają [[critical-thinking|myślenie krytyczne]] i samodzielność umysłową. Zamiast traktować problemy jako zadane, inne prace wysuwają na pierwszy plan *stawianie problemów*: [[genai-assisted-problem-posing-physics-2026|trenowanie uczniów w generowaniu własnych problemów fizycznych]] wspiera [[transfer-of-learning|transfer]] i samodzielną naukę, a [[dai-chatbots-problem-posing-primary-2026|czatboty generatywnej SI]] poprawiły jakość stawiania problemów przez uczniów szkoły podstawowej i zmniejszyły obciążenie poznawcze w [[inquiry-based-learning|uczeniu się przez dociekanie]].
+
+*Generowanie* problemów to odrębna decyzja projektowa niż ich rozwiązywanie i może zmienić zarówno wyniki, jak i preferencje. W badaniu wewnątrzpodmiotowym z 14 studentami inżynierii mechanicznej Das i współpracownicy porównali oryginalne zadania z podręcznika z wersjami przepisanymi przez [[generative-ai|generatywną SI]] oraz wersjami łączącymi treść podręcznikową z ramowaniem SI ([[das-genai-mechanical-engineering-problem-generation-2026|Das i in., 2026]]). Studenci uzyskali wyższe wyniki na zadaniach generowanych przez SI (6.62) niż na zadaniach podręcznikowych z SI (4.44) i zadaniach podręcznikowych (3.31), ale preferowali wersje podręcznikowe (0.92) nad połączone (0.13) i wersje SI (−0.23). Obciążenie umysłowe nie różniło się w zależności od źródła zadania; różniło się w zależności od tematu, przy kuciu na poziomie 15.13 w skali 20-punktowej wobec zginania na 7.11.
+
+Autorzy odczytują wynik wykonania jako możliwy efekt bogatszej reprezentacji problemu, a nie dowód głębszego uczenia się, i ostrzegają, że próba 14 osób, stała kolejność, zadania z jedną odpowiedzią i jedna wersja modelu czynią to ustalenie eksploracyjnym. Praktyczna implikacja to łączenie generowanych zadań z rusztowaniami, które pomagają uczniom rozłożyć scenariusz, a nie zastępowanie zadań podręcznikowych w całości.
 
 Rusztowanie i ocenianie są równie istotne. [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Adaptacyjne rusztowania SI]] wyprowadzone z eksploracji sekwencji indywidualnych wzorców procesowych uczniów podnoszą skuteczność działań w trakcie zadania we wspólnym rozwiązywaniu problemów [[math-education|matematycznych]] — choć maksymalne rusztowanie zwiększało także zachowania skryptowe. To struktura wewnątrz rusztowania, a nie samo jego istnienie, powstrzymuje je przed przekształceniem się w podawanie odpowiedzi. Tutor LLM kierowany regułami, zbudowany jako diagnoza, wybór intencji i ograniczone generowanie odpowiedzi, utrzymał tutora i uczniów w zamierzonym skrypcie wymiany zdań w 36 z 40 (90%) rzeczywistych sesji klasy 5, a jego bramki chroniące przed zdradzaniem odpowiedzi i dopuszczające wyłącznie ukończenie zadania ograniczyły przedwczesne podawanie odpowiedzi ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu i Sun, 2026]]). Najmocniejsze twierdzenie projektowe autorów jest subtractywne: arytmetyka pozostała poza rolą tutora i została zwrócona uczniowi, po tym jak tutor wygenerował błędną arytmetykę w 4 z 40 sesji.
 

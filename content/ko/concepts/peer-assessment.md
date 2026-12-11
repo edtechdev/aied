@@ -1,7 +1,7 @@
 ---
 title: 동료 평가
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,7 @@ connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-w
 
 ## 동료 피드백과 집단 평가 안에서의 스캐폴딩으로서의 생성형 AI
 
-설계가 얼마나 중요한지를 시험하는 가장 엄밀한 검증은 다기관 군집 무작위 실험입니다. [[genai-feedback-design-multisite-experiment|Ateş (2026)]]는 4개 대학의 48개 분반 — [[biology-education|생물]], [[chemistry-education|화학]], [[physics-education|물리]]의 1학년 학부생 1,176명 — 을 과학 논증에 대한 네 조건으로 무작위 배정했습니다. 동료 피드백 단독, 직접 생성형 AI 피드백, 성찰적 생성형 AI 피드백(자기 평가 후 AI 비평), 그리고 자기 평가 → 동료 피드백 → 생성형 AI 비평의 혼합. 직접 생성형 AI는 즉각적인 논증 품질에서 동료 피드백을 이겼으나 [[transfer-of-learning|전이]]는 더 약했고, 성찰적 설계와 혼합 설계는 더 강한 피드백 수용과 자기조절 학습을 낳았으며, 혼합 설계는 개념 학습에서 가장 분명한 이점을 보였고, 둘 모두 지연된 AI 없는 전이에서 직접 생성형 AI를 능가했습니다. 저자들의 결론은 생성형 AI의 가치가 접근성보다 수정 과정에서 학생 주체성과 소유권을 보존하는지에 달려 있다는 것입니다.
+설계가 얼마나 중요한지를 시험하는 가장 엄밀한 검증은 다기관 군집 무작위 실험입니다. [[genai-feedback-design-multisite-experiment|Ateş (2026)]]는 4개 대학의 48개 분반 — [[biology-education|생물]], [[chemistry-education|화학]], [[physics-education|물리]]의 1학년 [[undergraduate-education|학부생]] 1,176명 — 을 과학 논증에 대한 네 조건으로 무작위 배정했습니다. 동료 피드백 단독, 직접 생성형 AI 피드백, 성찰적 생성형 AI 피드백(자기 평가 후 AI 비평), 그리고 자기 평가 → 동료 피드백 → 생성형 AI 비평의 혼합. 직접 생성형 AI는 즉각적인 논증 품질에서 동료 피드백을 이겼으나 [[transfer-of-learning|전이]]는 더 약했고, 성찰적 설계와 혼합 설계는 더 강한 피드백 수용과 자기조절 학습을 낳았으며, 혼합 설계는 개념 학습에서 가장 분명한 이점을 보였고, 둘 모두 지연된 AI 없는 전이에서 직접 생성형 AI를 능가했습니다. 저자들의 결론은 생성형 AI의 가치가 접근성보다 수정 과정에서 학생 주체성과 소유권을 보존하는지에 달려 있다는 것입니다.
 
 동료 토론 이후가 아니라 이전에 AI 피드백을 순서화하는 것도 결과를 높였습니다. 동료 피드백 단독과 비교하여, AI와 동료를 통합한 피드백을 받은 중국 EFL 학생 122명은 더 높은 정서적, 행동적, 인지적 관여를 보고했고(부분 η² = 0.29, 0.28, 0.32), 네 가지 IELTS 쓰기 차원 모두에서 더 나은 수행을 보였으며, 가장 큰 차이는 과제 달성이었습니다(d = 1.41)([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

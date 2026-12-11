@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:36:27-05:00"
-updated: "2026-12-01T23:36:27-05:00"
+updated: "2026-12-10T22:19:01-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -86,7 +86,7 @@ Partnerstwo pedagogiczne jest powiązane, ale różne od kilku sąsiednich konce
 
 ## Kluczowe wątki badawcze
 
-- Czy i w jaki sposób partnerstwo poprawia [[learning-gains|wyniki uczenia się]], [[student-engagement|zaangażowanie studentów]], [[motivation|motywację]] i poczucie przynależności.
+- Czy i w jaki sposób partnerstwo poprawia [[learning-gains|wyniki uczenia się]], [[student-engagement|zaangażowanie studentów]], [[motivation|motywację]] i [[belonging|poczucie przynależności]].
 - Warunki relacyjne — zaufanie, bezpieczeństwo psychologiczne, dialog, wspólna odpowiedzialność — potrzebne do zawiązania i utrzymania partnerstw.
 - Jak SI zarówno umożliwia, jak i komplikuje partnerstwo: gdy studenci współprojektują narzędzia i polityki SI oraz gdy deficytowe narracje wokół SI zagrażają zaufaniu, od którego partnerstwo zależy.
 - Sprawiedliwość w partnerstwie: którzy studenci mogą uczestniczyć, czyje głosy są w centrum i jak formy obejmujące całą klasę versus formy selektywne rozdzielają korzyści.

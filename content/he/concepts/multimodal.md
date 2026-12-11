@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: בינה מלאכותית רב-מודאלית
 created: "2026-10-12T19:03:00-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -76,6 +76,8 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 עם התמונות, מודלי ההסקה o4-mini פתרו 57.7% מהפריטים ו-o3 52.4%, לעומת 34.0%–42.6% למשפחה שאינה מודלי הסקה; כשהאיור הוסתר, המודלים סירבו ולא ניחשו ב-95.4%–98.9% מהריצות — דפוס הימנעות שחונך יכול להתייחס אליו כאות הקשר חסר ולא כשגיאת לומד.
 
 המשמעות העיצובית המעשית היא **נקודת ביקורת עיגון חזותי** בחונכות רב-מודאלית: שלב מכוון שבו המערכת מתארת מה שהיא רואה לפני ניסיון הפתרון, ונותנת לסטודנט או למפקח אנושי הזדמנות לתקן שגיאות תפישתיות.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **צילומים הם מבחן קשה יותר מאשר איורים מרונדרים.** על 100 בעיות שיעורי בית שסטודנטים צילמו והוצמדו להן עותקים דיגיטליים נקיים, 15 מודלים חזיתיים איבדו 21.0 עד 60.0 נקודות אחוז דיוק (ממוצע 33.9), ו-87.8 אחוז מהכשלים בזוגות שנבדקו היו תפישתיים — גליפים שנקראו שלא כהלכה, יחסים מרחביים שהופכו, או סימני עיפרון שנתפסו כטקסט מודפס ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] מוסיפים אילוץ מוקדם: משוואה, גרף או יחידה יכולים להופיע בדוח אך מעולם לא להיאחזר מהמסמך המעובד, כך שמחלוקת עם המרצה עשויה להיות כשל חילוץ ולא כשל הסקה — מה שהופך את פורמט ההגשה לחלק מתכנון ההערכה.
 

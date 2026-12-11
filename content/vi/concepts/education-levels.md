@@ -1,7 +1,7 @@
 ---
 title: "Các cấp học (Levels of Education)"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-11-30T10:21:09-05:00"
+updated: "2026-12-10T22:56:36-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: "concepts/education-levels"
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -40,9 +40,9 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 ## Giới thiệu
 
-Trường dữ liệu `level` gọi tên bậc giáo dục mà một nguồn đề cập — là bậc, không phải độ tuổi: **mầm non**, **giáo dục tiểu học**, **trung học cơ sở**, **giáo dục trung học**, **K-12**, **giáo dục đại học**, **bậc đại học**, **bậc sau đại học**, **học tập của người lớn**, **giáo dục đặc biệt**. Một số nhãn gọi tên một giai đoạn của giáo dục phổ thông, hai nhãn gọi tên hai nửa rất khác nhau của bậc đại học, và hai nhãn gọi tên một [[learners|nhóm người học]] chứ không phải một giai đoạn. Một nguồn có thể mang nhiều bậc cùng lúc. Giáo dục giáo viên không phải một bậc: đó là một lĩnh vực nghề nghiệp, được gắn thẻ dưới [[discipline-specific-aied|chuyên ngành]] vì nó chạy xuyên qua bậc đại học và bậc sau đại học (giáo viên trước khi vào nghề) và xuyên qua k 12 và học tập của người lớn (giáo viên đang tại chức).
+Trường dữ liệu `level` gọi tên bậc giáo dục của một nguồn — là bậc, không phải độ tuổi: **mầm non**, **giáo dục tiểu học**, **trung học cơ sở**, **giáo dục trung học**, **K-12**, **giáo dục đại học**, **bậc đại học**, **bậc sau đại học**, **học tập của người lớn**, **giáo dục đặc biệt**. Một số nhãn gọi tên một giai đoạn của giáo dục phổ thông, hai nhãn gọi tên hai nửa rất khác nhau của bậc đại học, và hai nhãn gọi tên một [[learners|nhóm người học]] chứ không phải một giai đoạn. Một nguồn có thể mang nhiều bậc cùng lúc. Giáo dục giáo viên không phải một bậc: đó là một lĩnh vực nghề nghiệp, được gắn thẻ dưới [[discipline-specific-aied|chuyên ngành]] vì nó chạy xuyên qua bậc đại học và bậc sau đại học (giáo viên trước khi vào nghề) và xuyên qua k 12 và học tập của người lớn (giáo viên đang tại chức).
 
-Các trang về từng bậc mới là nơi làm công việc chuyên sâu và cần được đọc cùng bất kỳ tìm hiểu nào về lĩnh vực này. Trong những năm phổ thông: [[early-childhood-elementary-ai-education|giáo dục mầm non và đầu cấp]] (mầm non và những năm đầu), [[primary-education|giáo dục tiểu học]] (khoảng 5 đến 11 tuổi), và [[secondary-education|giáo dục trung học]] (trung học cơ sở và trung học phổ thông gộp lại), với [[k-12]] nắm giữ các phát hiện xuyên suốt. Trong bậc đại học: [[higher-ed|giáo dục đại học]] là khái niệm bao trùm, [[undergraduate-education|giáo dục bậc đại học]] dành cho việc học môn học dưới sự đánh giá từ bên ngoài, và [[graduate-education|giáo dục sau đại học]] dành cho việc hướng dẫn, đào tạo nghiên cứu và các chương trình nghề nghiệp. Nằm ngoài hai chiếc thang đó: [[adult-learning|học tập của người lớn]], [[vocational-education|giáo dục nghề nghiệp]], [[special-education|giáo dục đặc biệt]] và [[teacher-education|giáo dục giáo viên]].
+Các trang về từng bậc làm công việc chuyên sâu và cần được đọc cùng bất kỳ tìm hiểu nào về lĩnh vực này. Trong những năm phổ thông: [[early-childhood-elementary-ai-education|giáo dục mầm non và đầu cấp]] (mầm non và những năm đầu), [[primary-education|giáo dục tiểu học]] (khoảng 5 đến 11 tuổi), và [[secondary-education|giáo dục trung học]] (trung học cơ sở và trung học phổ thông gộp lại), với [[k-12]] nắm giữ các phát hiện xuyên suốt. Trong bậc đại học: [[higher-ed|giáo dục đại học]] là khái niệm bao trùm, [[undergraduate-education|giáo dục bậc đại học]] dành cho việc học môn học dưới sự đánh giá từ bên ngoài, và [[graduate-education|giáo dục sau đại học]] dành cho việc hướng dẫn, đào tạo nghiên cứu và [[professions-education|các chương trình nghề nghiệp]]. Nằm ngoài hai chiếc thang đó: [[adult-learning|học tập của người lớn]], [[vocational-education|giáo dục nghề nghiệp]], [[special-education|giáo dục đặc biệt]] và [[teacher-education|giáo dục giáo viên]].
 
 ## Điều gì phân biệt bậc này với bậc khác
 
@@ -63,13 +63,13 @@ Những năm đại học lại tách ra lần nữa. Việc học bậc đại 
 
 ## Năng lực AI như một trình tự phát triển
 
-Bốn thành phần của năng lực AI ở bậc tiểu học đã bao gồm những gì các khuôn khổ sau đại học coi là trình độ cao. Trên 25 nghiên cứu thực nghiệm, [[yim-ai-literacy-primary-schools-review-2025|Yim và Su (2025)]] tìm thấy năng lực số để tương tác với AI ở 19 nghiên cứu, tư duy tính toán ở 10, đạo đức AI ở 10 và năng lực dữ liệu phê phán ở 5. Tác tử thông minh xuất hiện trong 15 nghiên cứu và hoạt động không dùng máy trong 3, nên bậc sớm nhất dạy về AI bằng cách tạo ra và mổ xẻ một mô hình thay vì bằng cách sử dụng nó.
+Bốn thành phần của năng lực AI bậc tiểu học đã gồm những gì khuôn khổ sau đại học coi là trình độ cao. Qua 25 nghiên cứu thực nghiệm, [[yim-ai-literacy-primary-schools-review-2025|Yim và Su (2025)]] thấy năng lực số để tương tác với AI ở 19, tư duy tính toán ở 10, đạo đức AI ở 10 và năng lực dữ liệu phê phán ở 5. Tác tử thông minh xuất hiện trong 15 nghiên cứu và hoạt động không dùng máy trong 3, nên bậc sớm nhất dạy về AI bằng cách tạo và mổ xẻ một mô hình thay vì dùng nó.
 
-Ở bậc trung học, cấu trúc này chuyển thành phán đoán dưới áp lực thời gian. Trên 33 nghiên cứu, mọi công cụ được thử đều dưới 20% ở các câu hỏi sinh học bậc cao trong khi BingChat và Bard đạt 92.11% ở các câu cơ bản ([[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca và cộng sự (2026)]]). Thu hoạch xuất hiện ở nơi học sinh so sánh và bác bỏ đầu ra, và mờ đi ở nơi công cụ làm ra sản phẩm. Những gì học sinh nói là mình học được hầu như không bám theo những gì chúng làm với đầu ra: trong một nghiên cứu 1477 người trả lời, việc học được cảm nhận và một chỉ số tham gia tương quan ở mức 0.052 ([[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta và cộng sự (2026)]]).
+Ở bậc trung học, cấu trúc chuyển thành phán đoán dưới áp lực thời gian. Trên 33 nghiên cứu, mọi công cụ được thử đều dưới 20% ở các câu hỏi sinh học bậc cao trong khi BingChat và Bard đạt 92.11% ở các câu cơ bản ([[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca và cộng sự (2026)]]). Thu hoạch xuất hiện ở nơi học sinh so sánh và bác bỏ đầu ra, và mờ đi ở nơi công cụ làm ra sản phẩm. Điều học sinh nói mình học được hầu như không bám theo điều chúng làm với đầu ra: trong một nghiên cứu 1477 người trả lời, việc học được cảm nhận và một chỉ số tham gia tương quan ở mức 0.052 ([[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta và cộng sự (2026)]]).
 
-Ở bậc đại học, bản lề là năng lực chứ không phải đạo đức. Trong 304 sinh viên đại học và sau đại học, năng lực số dự báo hiệu năng bài tập tự báo cáo (β = 0.393) trong khi nhận thức đạo đức thì không (β = −0.006) ([[kumar-chatgpt-academic-assignments-2025|Kumar và cộng sự (2025)]]). Đến bậc sau đại học, khoảng cách là về phán đoán: nghiên cứu sinh vượt sinh viên đại học d = 1.47 điểm về đạo đức và quyền tự chủ học thuật, và tần suất sử dụng dự báo năng lực ở β = 0.030 một khi đạo đức và tự điều chỉnh đã vào mô hình ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova và cộng sự (2026)]]). Khuôn khổ sau đại học bổ sung thêm phản tư siêu nhận thức, chiều mà bốn thành phần ở bậc tiểu học còn thiếu ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi và cộng sự (2026)]]).
+Ở bậc đại học, bản lề là năng lực chứ không phải đạo đức. Trong 304 sinh viên đại học và sau đại học, năng lực số dự báo hiệu năng bài tập tự báo cáo (β = 0.393) trong khi nhận thức đạo đức thì không (β = −0.006) ([[kumar-chatgpt-academic-assignments-2025|Kumar và cộng sự (2025)]]). Đến bậc sau đại học, khoảng cách là về phán đoán: nghiên cứu sinh vượt sinh viên đại học d = 1.47 điểm về đạo đức và quyền tự chủ học thuật, và tần suất sử dụng dự báo năng lực ở β = 0.030 một khi đạo đức và tự điều chỉnh đã vào mô hình ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova và cộng sự (2026)]]). Khuôn khổ sau đại học thêm phản tư siêu nhận thức, chiều mà bốn thành phần bậc tiểu học còn thiếu ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi và cộng sự (2026)]]).
 
-Đọc như một trình tự, continuum này thay đổi điều mỗi bậc nên đánh giá chứ không phải điều nó nên dạy. Công việc ở bậc tiểu học đòi một hiện vật mà một đứa trẻ có thể giải thích, công việc ở bậc trung học đòi một so sánh mà học sinh có thể biện hộ, và công việc ở bậc sau đại học đòi một bản trình bày về việc những khẳng định nào là của chính ứng viên ([[academic-integrity|liêm chính học thuật]]). Một công cụ đủ tốt ở đầu này không phải là bằng chứng ở đầu kia.
+Đọc như một trình tự, continuum đổi điều mỗi bậc nên đánh giá, không phải điều nó nên dạy. Bậc tiểu học đòi một hiện vật mà trẻ có thể giải thích, bậc trung học đòi một so sánh mà học sinh có thể biện hộ, và bậc sau đại học đòi một bản trình bày về việc khẳng định nào là của chính ứng viên ([[academic-integrity|liêm chính học thuật]]). Một công cụ đủ tốt ở đầu này không phải là bằng chứng ở đầu kia.
 
 ## Nơi bằng chứng tập trung, và nơi còn mỏng
 

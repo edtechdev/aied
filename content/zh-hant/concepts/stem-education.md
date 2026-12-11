@@ -1,9 +1,9 @@
 ---
 title: STEM 教育
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/stem-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
-connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026]
+connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026]
 ---
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
@@ -51,6 +51,8 @@ connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-stud
 - **結果有利於搭鷹架的組別。** 模擬組在對齊課程的 STEM 知識上勝過手作組（M = 3.00 對 2.06；t(28) = 2.23，p = .034，d = 0.82），在 21 世紀能力上亦然（d = 1.52）（[[simulation-assisted-drone-learning-stem-2026|Yeung 等人（2026）]]）。
 - **STEM 中的[[virtual-labs|數位孿生]]：原型跑在實測學習之前。** 一份涵蓋 11 項高等教育研究的 PRISMA 回顧發現，每一項都展示了可運作、與硬體同步的原型，然而只有三項（27.3%）報告了統計上顯著的學習增益，而開發複雜度與社交互動減少是反覆出現的障礙（[[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González 等人，2026]]）。
 - **STEAM [[arts-and-media-education|藝術教育]]中的 AI 輔助規劃：** 一項針對兒童 STEAM 藝術教師的實驗研究（[[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo 與 Tahir 2025]]）發現，ChatGPT 協助的教案在專家評定的品質上優於教師自行產出的教案（中位數 20.5 對 17.6，p = .002，效果量大，由六位教授評分），教師則回報在效率與跨學科整合上有所提升（61% 給予 4 分以上）。這項結果是透過教師的委派方式達成的——最有用的做法是讓 ChatGPT 補足教師自行擬定教案中的內容缺口——這強化了反覆出現的論點：當教師把任務結構化並批判性地評估產出，而不是把整份教案交給模型時，AI 才能提升 STEM／STEAM 的工作。
+
+- **一項涵蓋 122 項中等教育 STEM 研究的回顧，顯示這個領域的目光落在何處。** 聊天機器人與對話代理占研究中的 39.3%，單一學科研究集中在數學與物理，各 28 項研究，而生物與地質合計僅 7 項（[[ai-secondary-stem-education-systematic-review-2026|Osorio-Alfaro 等人（2026）]]）。
 
 ### AI 支援的教學在 STEM 中有多有效：合併估計
 

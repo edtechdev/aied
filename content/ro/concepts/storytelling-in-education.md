@@ -27,7 +27,7 @@ ai_assist:
 
 > **Storytelling-ul în educație** — utilizarea narațiunii ca instrument [[pedagogy|pedagogic]] pentru a implica cursanții, a transmite semnificație și a sprijini construirea cunoașterii, creativitatea și conexiunea emoțională. Storytelling-ul este o modalitate naturală și motivantă prin care cursanții dau sens lumii și este tot mai des combinat cu tehnologia — inclusiv IA și [[educational-robotics|roboți sociali]] — pentru a crea experiențe narative interactive și adaptative. Storytelling-ul digital și cel mediat de roboți pot adăuga interactivitate, [[personalized-learning|personalizare]] și o prezență fizică (întrupare) care lipsesc din storytelling-ul convențional (pe hârtie sau bazat pe diapozitive).
 
-## Questions to Consider
+## Întrebări de reflecție
 
 - Gândiți-vă la o lecție sau la un concept pe care vi-l amintiți viu pentru că a fost prezentat sub forma unei povești. Ce a adus narațiunea în plus față de o simplă explicație și poate această forță să supraviețuiască externalizării către o IA sau un robot?
 - Storytelling-ul mediat de roboți și de LLM răspunde cursantului și sprijină co-crearea. Ce credeți că se câștigă — și ce s-ar putea pierde — atunci când o poveste este co-construită cu o mașină în loc să fie spusă de o persoană?
@@ -35,11 +35,11 @@ ai_assist:
 - Un povestitor robot a crescut implicarea comportamentală și cognitivă în comparație cu hârtia și PowerPoint în [[research-methods-aied|cercetarea]] citată. Aveți încredere că această implicare se traduce în învățare sau noutatea robotului ar putea fi cea care a generat rezultatele?
 - Cum ați putea deosebi situația în care un cursant dă cu adevărat sens unei povești co-create cu IA de cea în care pur și simplu se bucură de experiența interactivă?
 
-## Introduction
+## Introducere
 
 Storytelling-ul este ancorat în [[motivation|motivație]], [[student-engagement|implicarea elevilor]] și [[constructivist|constructivism]] în cadrul [[learning-theories|teoriilor învățării]]. Acesta susține [[language-learning|învățarea limbilor]], [[creativity|creativitatea]], [[social-emotional-learning|învățarea socio-emoțională]] și înțelegerea. În era IA, storytelling-ul [[llm|bazat pe LLM]] și mediat de roboți permite co-crearea, în care elevii și [[agentic-ai|agenții AI]] construiesc povești împreună, precum și o narațiune interactivă care răspunde cursantului.
 
-## How storytelling appears in the research
+## Cum apare povestirea în cercetare
 
 - **Storytelling-ul mediat de roboți:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] utilizează un robot interactiv umanoid de storytelling digital, constatând câștiguri semnificative în implicarea comportamentală și cognitivă comparativ cu metodele pe hârtie și PowerPoint; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] le permite profesorilor să creeze activități de storytelling bazate pe scenarii alimentate de LLM pornind de la conținutul din [[curriculum-design|curriculum]].
 - **Câștigurile de implicare au o mărime cuantificabilă, iar motivația nu a urmat aceeași tendință.** MotiBo s-a clasat cu 27,06% și 30,00% înaintea formatului pe hârtie și PowerPoint în ceea ce privește implicarea comportamentală și cognitivă (ambele p < ,05), în timp ce motivația intrinsecă a crescut cu 20,21% fără a atinge pragul de semnificație statistică (p = ,07). Implicarea a crescut, motivația nu a trecut pragul, iar cvasi-experimentul de cinci zile nu a măsurat niciun rezultat al învățării ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
@@ -52,7 +52,7 @@ Storytelling-ul este ancorat în [[motivation|motivație]], [[student-engagement
 
 Storytelling-ul se conectează cu [[student-engagement|implicarea elevilor]], [[motivation|motivația]], [[creativity|creativitatea]], [[educational-robotics|robotica educațională]], [[language-learning|învățarea limbilor]], [[social-emotional-learning|învățarea socio-emoțională]] și [[educational-robotics|robotica educațională]].
 
-## Common Misconceptions
+## Idei greșite frecvente
 
 **„O poveste co-construită este o poveste spusă.”** Ceea ce se câștigă este fluența și volumul; ceea ce este pus în pericol este autoratul povestitorului. O poveste este o structurare a experienței de către cineva care a ales succesiunea și accentele, astfel că o mașină care furnizează structura a furnizat tocmai partea care poartă semnificația.
 

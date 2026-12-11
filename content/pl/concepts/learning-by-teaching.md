@@ -7,7 +7,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -15,10 +15,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-01T21:47:15-05:00"
+updated: "2026-12-10T22:17:58-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -77,6 +77,8 @@ Dwie kolejne właściwości powtarzają się w dowodach:
 ## Dlaczego to ma znaczenie w edukacji z SI
 
 Uczenie się przez nauczanie jest konstruktywistyczną przeciwwagą opartą na [[active-learning|aktywnym uczeniu się]] wobec dominującego wzorca LLM-a jako tutora. Tam, gdzie tutor udziela odpowiedzi (i ryzykuje [[cognitive-offloading|nadmierne poleganie]]), układ LbT czyni ucznia nauczycielem, wymuszając wyjaśnianie, wykrywanie luk i konstruowanie wiedzy. To sytuuje LbT jako kluczową strategię przekształcania [[generative-ai|generatywnej SI]] z kuli u nogi w narzędzie głębszego uczenia się i wiąże je z [[desirable-difficulties|pożądanymi trudnościami]], [[active-learning|aktywnym uczeniem się]] oraz [[constructivist|konstruktywizmem]] w [[pedagogy|pedagogice]].
+
+**Podopieczny nie musi być na ekranie.** Niewielkie badanie użytkowników wykazało, że neuroróżnorodni młodzi dorośli z niepełnosprawnością intelektualną i rozwojową (IDD) uczyli psa-robota napędzanego LLM, testując jego możliwości, dzieląc polecenia na kroki i wskazując wskazówki w otoczeniu; uczestnicy neurotypowi wydawali głównie polecenia docelowe ([[jin-neurodivergent-teachers-llm-robot-2026|Jin i in., 2026]]). Otoczenie było makietą domu, a nie klasą, więc wynik jest hipotezą projektową dla ucieleśnionych podopiecznych nauczalnych, a nie dowodem na zyski w uczeniu się.
 
 ## Wprowadzanie uczenia się przez nauczanie w praktykę
 

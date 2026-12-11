@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 特殊教育
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-10T17:44:52-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -62,6 +62,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 **AI 生成的干预内容需要预生成控制，而不只是审查。** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] 发现，从业者对共同设计的 Social Story 工具给出很高的可用性评价（SUS 86.8），却指出其图像泛西式、其行为追踪器与目标挂钩的临床判断不匹配——这些是他们本会在生成前就设下的约束。
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková（2026）]]从材料而非对话出发：一个视觉-语言模型读取 Shoebox Tasks 的照片（其设计使目标在物体中可见），并把它们转化为一个由 Nao 人形机器人执行或演示的计划，报告了跨六项任务的计划准确率，且没有学习者数据。
+- **策略教学可迁移到模型生成的文本。** 四名有残疾的高中学生在接受 SRSD 教学后，在主题识别与证据引用上从约 28% 提升到 98% 以上，而在 AI 生成文本上的表现与已发表的文本相当（[[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue 与 Beach（2026）]]）。
 - **挑战性行为是辅导者[[benchmark|基准]]止步之处。**在取自特殊教育与教育心理学文献的 923 段基于案例的对话中，11 个模型中最好的一个在 55.8% 的开放式案例与 43.3% 的长期计划中满足了一项有记录的干预（[[tutor-case-bench-challenging-behaviors-2026|Park 等（2026）]]）。
 
 ## 对特殊教育教师的启示

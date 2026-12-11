@@ -11,7 +11,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-updated: "2026-11-29T16:21:37-05:00"
+updated: "2026-12-10T22:41:00-05:00"
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 ---
@@ -56,12 +56,12 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 
 ## مقدّمة
 
-يحتلّ العمل الجماعي مكانة متميّزة في [[higher-ed|التعليم العالي]] و[[professional-training|التدريب المهني]]: فهو مُقدَّر لبناء التعاون والتواصل والمسؤولية المشتركة، وهو محوري تربويًا في البرامج ذات التوجّه المهني كـ[[teacher-education|تعليم المعلّمين]]. لكن وعدَه لا يتحقّق تلقائيًا. فالمعلّمون والطلاب على حدٍّ سواء يُفيدون بعوائق أمام التعاون الفعّال، والمنتج الجماعي المُدرَّج يحمل ادّعاءين مختلفين في وقت واحد — عمّا أنجزته المجموعة وعمّا تعلّمه كل فرد. والذكاء الاصطناعي، و[[generative-ai|الذكاء الاصطناعي التوليدي]] خاصةً، يضغط على الاثنين: فهو يُغيّر كيف يمكن تقسيم العمل، وكم يسهل دمج المساهمات، وكيف يمكن تمييز تفكير كل عضو عن مخرجات أداة. وجزء كبير من أبحاث التعلّم التعاوني في قاعدة المعارف يمسّ العمل الجماعي، وهذه الصفحة تسقي من عدّة خيوط منه لا من دراسة واحدة.
+يحتلّ العمل الجماعي مكانة متميّزة في [[higher-ed|التعليم العالي]] و[[professional-training|التدريب المهني]]: فهو مُقدَّر لبناء التعاون والتواصل والمسؤولية المشتركة، وهو محوري تربويًا في البرامج ذات التوجّه المهني كـ[[teacher-education|تعليم المعلّمين]]. لكن وعدَه لا يتحقّق تلقائيًا. فالمعلّمون والطلاب على حدٍّ سواء يُفيدون بعوائق أمام التعاون الفعّال، والمنتج الجماعي المُدرَّج يحمل ادّعاءين مختلفين في وقت واحد — عمّا أنجزته المجموعة وعمّا تعلّمه كل فرد. والذكاء الاصطناعي، و[[generative-ai|الذكاء الاصطناعي التوليدي]] خاصةً، يضغط على الاثنين: فهو يُغيّر كيف يمكن تقسيم العمل، وكم يسهل دمج المساهمات، وكيف يمكن تمييز تفكير كل عضو عن مخرجات أداة. وجزء كبير من أبحاث التعلّم التعاوني في قاعدة المعارف يمسّ العمل الجماعي، ويُهمّ منه عدّة خيوط لا دراسة واحدة.
 
 ## لماذا العمل الجماعي صعب بالتصميم
 
 - **التملّص والعمل الاجتماعي المُتعطِّل.** يُقلّل بعض الأعضاء مساهمتهم وتُعاد توزيع عبء العمل على أقران أكثر انخراطًا. ويزيد نطاق المهمّة وحجم المجموعة و[[writing-education|تركيبها]] احتمال ذلك؛ وتُقلّله آليات المساءلة وفعالية المجموعة.
-- **المساءلة علائقية كما بنيوية.** في هونغ كونغ — حيث أُجرِيت إحدى دراسات تقويم المجموعة في قاعدة المعارف — اختار طلاب الدراسات العليا في الغالب *ألّا* يُفيدوا بالتملّص حمايةً للعلاقات الشخصية، مُنجزين العمل بأنفسهم بدل مواجهة المشكلة. لذا يمكن أن تتّخذ [[agency|فاعلية المتعلّم]] الطلاب شكلَ مطاردة الدرجة مع تجنّب الصراع.
+- **المساءلة علائقية كما بنيوية.** في هونغ كونغ — حيث أُجرِيت إحدى دراسات تقويم المجموعة في قاعدة المعارف — اختار [[undergraduate-education|الطلاب الجامعيون]] في الغالب *ألّا* يُبلّغوا عن التملّص حمايةً للعلاقات الشخصية، مُنجزين العمل بأنفسهم بدل مواجهة المشكلة. لذا يمكن أن تتّخذ [[agency|فاعلية المتعلّم]] الطلاب شكلَ مطاردة الدرجة مع تجنّب الصراع.
 - **يجب تصميم التعاون، لا افتراضه.** وحيث يمكن تقسيم مهمّة إلى مهام فرعية مستقلّة، يسلك الطلاب هذا الطريق وتصبح المجموعة صيغة تسليم لا مسعى فكريًا مشتركًا. وجد [[chen-zou-genai-group-assessment-agency-2026|Chen and Zou (2026)]] ثلاثًا من مجموعاتهم الخمس عشرة تفعل هذا تمامًا — تقسيم العمل، والعمل على «منصّات فردية»، وعدم تجميع قدراتهم الفردية على الذكاء الاصطناعي التوليدي أبدًا حتى حين كان التماسك معيار تقويم صريح.
 - **العملية مقابل المنتج.** العمل الجماعي أقوى ما يكون عندما تُقوَّم العملية جنبًا إلى جنب مع المخرجات، ما يتطلّب [[peer-assessment|التقويم بالأقران]] أو وسائط مرئية أخرى لا أثرًا نهائيًا واحدًا.
 - **[[equity-in-ai-education|الإنصاف]] و[[inclusive-learning|الإدماج]].** أعراف المساهمة واللغة والثقة تتوزّع بشكل غير متكافئ داخل المجموعات. و[[neurodivergent-computing-students|يُفيد طلاب ذوو اختلافات عصبية]] بحاجتهم إلى مهام منظّمة وفرق صغيرة متّسقة وأدوار محدّدة صراحةً — متطلّبات تُخفق فيها روتينيًا أدوات تعاون الذكاء الاصطناعي، المُبنية في الغالب لـ«المتعلّم المتوسّط».

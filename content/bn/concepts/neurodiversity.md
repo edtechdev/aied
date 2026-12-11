@@ -7,9 +7,9 @@ connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learn
 audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:57:08-05:00"
 translation_of: "concepts/neurodiversity"
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
@@ -53,6 +53,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **প্রাথমিক শ্রেণিকক্ষেও একই ঘনত্ব দেখা যায়।** নিউরো-অন্তর্ভুক্তিমূলক প্রাথমিক শ্রেণিকক্ষের জন্য এডটেক নিয়ে একটি স্কোপিং পর্যালোচনা (3,340টি রেকর্ড যাচাই, 93টি গবেষণা) দেখে প্রমাণ অটিস্টিক শিক্ষার্থী এবং ব্যক্তিগতকৃত একাডেমিক ও সংজ্ঞানাত্মক সহায়তায় কেন্দ্রীভূত, যেখানে সামাজিক, যোগাযোগগত ও সহপাঠী-মিথস্ক্রিয়ার ফলাফল উপেক্ষিত এবং শিক্ষাগত মূল্য মূলত গবেষকদের দ্বারা যাচাই করা, শ্রেণিকক্ষ-ব্যবহারকারীদের দ্বারা নয় ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola ও Goodacre (২০২৬)]])।
 
 [[dabaghi-ai-dyslexia-education-review-2026|ডিসলেক্সিয়ার জন্য এআই নিয়ে আন্তঃশাস্ত্রীয় পর্যালোচনা (Dabaghi, D'Urso ও Sciarrone, 2026)]] 2018–2024 সময়কালে 72টি গবেষণা কভার করে এবং দেখে এআই ব্যবহৃত হচ্ছে শনাক্তকরণ, সহায়ক সহায়তা ও [[personalized-learning|ব্যক্তিগতকরণে]], এবং এই ধারাগুলো সংহতির বদলে সমান্তরালে বিকশিত হচ্ছে, আর ক্ষেত্রটি সংহত শিক্ষাগত তত্ত্বের চেয়ে প্রযুক্তিগত সুযোগে বেশি চালিত। এর শনাক্তকরণ-গবেষণা ([[sensor-and-gaze-analytics|EEG]], চোখ-ট্র্যাকিং, [[machine-learning|শিক্ষায় এআই-এর কারিগরি ভিত্তি হিসেবে মেশিন লার্নিং]] মডেল) প্রাথমিক হস্তক্ষেপের জন্য রোগনির্ণয়গত প্রতিশ্রুতি দেখায়, তবে প্রায়ই বিশেষ যন্ত্র ও নিয়ন্ত্রিত পরিবেশ দরকার হয়, যা সাধারণ শ্রেণিকক্ষে ব্যবহার সীমিত করে। এটিই ব্যবহারিক পরীক্ষা যা এই পুরো ধারা বারবার ফেল করে: সহায়তা শিক্ষার্থী যে কোর্সটি আসলে পড়ছে তার ভেতরেই গাঁথা হতে হবে।
+
+একটি প্রাথমিক গবেষণা ব্যবহারটিকেই দেখে, পরে জরিপ করে নয়। [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett ও Compton (2027)]] ২৪ জন শিক্ষার্থী — ১২ জন নিউরোডাইভার্জেন্ট ও ১২ জন নিউরোটিপিক্যাল — কে Microsoft Copilot-এ উৎস সারসংক্ষেপ করতে দেন এবং তাদের নিজের সেশনের একটি রিপ্লে বর্ণনা করতে বলেন। দুই দলই সারসংক্ষেপ করেছে, উৎস দিয়েছে, পুনর্বাক্যে বলেছে ও যাচাই করেছে; কারণগুলো ভিন্ন ছিল। নিউরোডাইভার্জেন্ট অংশগ্রহণকারীরা তাদের প্রক্রিয়াকরণ-প্রয়োজনগুলোর নাম দিয়েছেন, শক্তি সঞ্চয় ও নির্বাহী দাবি সামলাতে সরঞ্জামটি ব্যবহার করেছেন, এটিকে একাডেমিক কাজের স্ক্যাফোল্ডিং হিসেবে বর্ণনা করেছেন, এবং কেউ কেউ মিথস্ক্রিয়াটিকে মানবিক রূপ দিয়েছেন, অথচ নিউরোটিপিক্যাল বিবরণ চলেছে গতি ও সুবিধার সূত্রে।
 
 ## শ্রেণিকক্ষে অটিজম ও এডিএইচডি
 
@@ -86,6 +88,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **ক্ষেত্রের নিজের পর্যালোচকেরাই এটিকে প্রযুক্তি-চালিত বলেন,** যার অর্থ নকশা-নির্দেশনা যেখানে সবচেয়ে জোরালো, হস্তক্ষেপ-প্রমাণ ঠিক সেখানেই পাতলা।
 
 - **এখন জেনারেটিভ এআই ব্যবহারের জন্য একটি তুলনাকারী গবেষণা আছে।** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji প্রমুখ (2026)]] নিউরোডেভেলপমেন্টাল ডিসঅর্ডারসহ ও ছাড়া 477 জন জাপানি বিশ্ববিদ্যালয় ও স্নাতকোত্তর শিক্ষার্থীকে জরিপ করেন এবং সাপ্তাহিক ব্যবহার, স্ব-মূল্যায়িত দক্ষতা, অনুভূত সুবিধা ও সহায়তার প্রয়োজনীয়তায় দুই দলের মধ্যে কোনো উল্লেখযোগ্য পার্থক্য পাননি। কেবল কণ্ঠ ও ইমেজ-নির্ভর মিথস্ক্রিয়া DD দলে সামান্য বেশি ছিল, তাই উপরের একক-গোষ্ঠী ফাঁকের এখন একটি সরাসরি তুলনাকারী আছে।
+
+**শেখানোর ভঙ্গিই নকশার লক্ষ্য হতে পারে।** ২১ জন তরুণ প্রাপ্তবয়স্কের, যাদের ১০ জন বৌদ্ধিক ও বিকাশগত প্রতিবন্ধকতাসম্পন্ন, একটি ছোট ব্যবহার-গবেষণায় দেখা গেছে এনডি অংশগ্রহণকারীরা একটি এলএলএম-চালিত রোবটকে শেখানোর যোগ্য অংশীদার হিসেবে ধরেছেন, তাকে এনটি অংশগ্রহণকারীদের চেয়ে বেশি প্রতিক্রিয়া ও বেশি পরিবেশগত নির্দেশনা দিয়েছেন ([[jin-neurodivergent-teachers-llm-robot-2026|Jin প্রমুখ, 2026]])। গবেষণাটি একটি কৃত্রিম বাড়িতে, শ্রেণিকক্ষে নয়, তবুও এটি ইঙ্গিত দেয় যে নিউরোডাইভার্জেন্ট শিক্ষার্থীদের নকশা-ব্রিফে কেবল কাজের সহায়তা নয়, এজেন্সিও থাকা উচিত।
 
 ## সংযোগ
 

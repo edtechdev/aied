@@ -1,7 +1,7 @@
 ---
 title: Gli ambienti di apprendimento come sistemi
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T19:05:44-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ La posizione è un bricolage, e vale la pena essere espliciti su quale tradizion
 **Teoria dell'attività.** La [[activity-theory-aied|teoria dell'attività]] (CHAT) analizza apprendimento e lavoro come sistemi di attività collettiva, orientati all'oggetto e mediati dagli strumenti, composti da soggetto, oggetto, strumenti, comunità, regole e divisione del lavoro. Il suo contributo distintivo è che **le contraddizioni interne al sistema di attività sono la forza motrice dello sviluppo**, non difetti da eliminare — il che la rende uno strumento diagnostico per individuare dove uno strumento di IA ha spostato la divisione del lavoro senza che nessuno abbia concordato lo spostamento.
 
 **Teoria degli attori-reti.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] tratta gli artefatti non umani come partecipanti costitutivi della rete piuttosto che come strumenti usati dagli esseri umani, e modella la creatività come un effetto emergente di reti sociotecniche — un'interazione triadica di stabilizzazione, destabilizzazione e ristabilizzazione ricostruita attraverso problematizzazione, interessamento, reclutamento e mobilitazione. Il suo contributo qui è l'insistenza che un agente IA è un attore nella rete, non lo strumento di un attore, e che i suoi effetti appaiono attraverso la ristabilizzazione della rete piuttosto che attraverso le sue caratteristiche.
+
+Uno spazio di apprendimento è prodotto, non dato, e la sua produzione attraversa i livelli. Leggendo 16 sessioni con 22 giovani attraverso la triade di Lefebvre, Dyer e colleghi collocano i default di addestramento di un modello e i suoi assunti sulla disabilità nello spazio concepito, il desiderio di un discente di vedersi nell'immagine nello spazio vissuto, e il suo cliccare «rigenera» nella pratica spaziale. L'esclusione appare nella collisione dei tre, per cui nulla cambia a livello di corso o di istituzione prima che uno strumento di immagini creato apposta cancelli il bambino che aveva chiesto di sé e del suo amico. I default rappresentazionali sono una proprietà dell'ambiente, verificabile nella [[learning-design|progettazione didattica]] anziché con un [[bias-mitigation|audit dei bias]] da solo ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 **Connettivismo.** Il connettivismo è la tradizione che autorizza più direttamente a trattare un ambiente di apprendimento come una rete di nodi e collegamenti piuttosto che come un contenitore di menti individuali.
 

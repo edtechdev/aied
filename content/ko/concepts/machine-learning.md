@@ -4,9 +4,9 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ connected_articles: [at-risk-students-ml-prediction, trace-course-grade-predicti
 ## 한계와 윤리적 우려
 
 종합된 문헌은 머신러닝의 한계에 대해 솔직합니다. 이득은 종종 [[benchmark|벤치마크]]나 단일 기관의 데이터에서 오며, 재훈련 없이는 일반화되지 않을 수 있습니다. [[sc2r-counterfactual-recourse-educational-2026|SC2R]]와 [[trace-course-grade-prediction-2026|TRACE]] 모두 이를 인정합니다. 과거 채점으로 훈련된 예측 모델은 체계적 편향을 인코딩할 수 있고, 민감한 학생 데이터에 적용된 위험 점수는 [[governance|AI 거버넌스]]와 [[human-in-the-loop-ai|인간 감독]]을 요구하는 [[privacy|프라이버시]]와 [[equity-in-ai-education|형평성]] 우려를 제기합니다. 해석 가능성은 반복되는 긴장입니다. [[reinforcement-learning|RL]] 정책은 해석 가능한 휴리스틱을 능가하면서도 불투명하게 남을 수 있습니다. 그리고 [[pedagogical-safety-rl|보상 해킹]]은 ML 시스템이 측정 가능하게 성공적이면서도 교수학적으로 해로울 수 있음을 보여주며, 이것이 구조적 안전 제약과 감사 인프라가 중요한 이유입니다.
+
+- **선발에서는 역사적 결정이 레이블입니다.** 과거 입학 결과로 훈련된 모델은 능력이 아니라 위원회의 선호를 학습합니다. Li 등의 대학원 입학 모델에서 누적 GPA가 가장 영향력 있는 예측 변수였고 연구 경험과 TOEFL 점수는 상대적으로 적게 기여했으므로, 알고리즘은 기관의 가중치를 재생산하여 그것을 중립적인 점수로 돌려주었습니다. 따라서 그 레이블에 대한 정확도는 편향 질문이기 이전에 [[assessment-validity|타당성]] 질문입니다. 87–89%의 확률로 옳은 분류기는 오류를 고르지 않게 분배하면서도 주어진 유일한 목표에 대해서는 여전히 정확할 수 있습니다([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 검증 관행은 과잉 확신의 또 다른 원천입니다. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]]는 지식 추적 모델(BKT, BKT-with-Forgetting, AFM)이 이용 가능한 모든 세션에 사후적으로 적합될 때 학습 추세를 포착하는 것처럼 보이지만, **시간 기반(워크포워드) 교차 검증** — 실제 배포를 반영하여 이전 세션으로 훈련해 이후 세션을 예측하는 방식 — 하에서는 미래 성과를 과대평가하고, [[retrieval-spacing-interleaving|간격 효과]]를 놓치며, 연습 조건의 순서를 잘못 매긴다고 보여줍니다. 망각 없는 모델은 망각 증강 모델과도 맞먹었는데, 이는 망각이 학습된 것이 아니라 다른 파라미터에 흡수되었음을 시사합니다. 훈련과 배포 분포가 시간적으로 분리될 때 — 종단 학생 데이터에서의 표준 — 강한 표본 내 또는 사후적 적합은 예측 타당성을 보장하지 않습니다.
 

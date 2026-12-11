@@ -10,9 +10,9 @@ level: [higher ed, k 12, adult learning]
 audience: [learners, instructors, researchers]
 connected_faqs: [how-ai-impacts-students, does-ai-help-students-learn, reducing-over-reliance, study-with-ai]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-10T23:53:21-05:00"
 translation_of: "concepts/learners"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

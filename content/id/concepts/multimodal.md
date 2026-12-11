@@ -9,9 +9,9 @@ assessment: [assessment, educational-measurement]
 discipline: [stem education]
 level: [higher ed]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/multimodal"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -68,6 +68,8 @@ Ketika tutor berbasis LLM harus menyelesaikan masalah yang menanamkan makna dala
 Dengan gambar, model penalaran o4-mini menyelesaikan 57,7% soal dan o3 52,4%, versus 34,0%-42,6% untuk keluarga non-penalaran; ketika gambarnya ditahan, model menolak alih-alih menebak dalam 95,4%-98,9% proses — pola abstensi yang dapat diperlakukan tutor sebagai sinyal konteks yang hilang alih-alih kesalahan pembelajar.
 
 Implikasi desain praktisnya adalah **titik pemeriksaan pendasaran visual** dalam tutoring multimodal: langkah sengaja di mana sistem mendeskripsikan apa yang dilihatnya sebelum mencoba solusi, memberi siswa atau pengawas manusia kesempatan mengoreksi kesalahan persepsi.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **Foto adalah uji yang lebih keras daripada gambar hasil render.** Pada 100 soal pekerjaan rumah yang difoto siswa dan dipasangkan dengan salinan digital yang bersih, 15 model terdepan kehilangan 21,0 hingga 60,0 poin persentase akurasi (rata-rata 33,9), dan 87,8 persen kegagalan berpasangan yang diaudit bersifat perseptual — glif yang salah dibaca, hubungan spasial yang terbalik, atau coretan pensil yang dianggap cetakan ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] menambahkan kendala sebelumnya: persamaan, grafik, atau satuan dapat muncul dalam laporan namun tidak pernah terambil dari dokumen yang diproses, sehingga ketidaksesuaian dengan instruktur mungkin merupakan kegagalan ekstraksi alih-alih kegagalan penalaran — yang menjadikan format pengiriman bagian dari desain penilaian.
 

@@ -1,7 +1,7 @@
 ---
 title: "Transferência da aprendizagem"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-29T16:05:24-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,10 @@ Isso se alinha à pesquisa sobre [[intelligent-tutoring|tutoria por IA]] que mos
 4. **Remediação de competência:** Sessões explícitas de prática "sem IA" conseguem reverter a dependência da ferramenta?
 
 A questão da escala temporal agora tem uma formalização. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomeia de *washout* cognitivo o intervalo posterior à retirada do apoio e lhe dá quatro desfechos candidatos: rebote elástico, platô parcial, andaime latente e sobre-recuperação. A reversibilidade, argumenta o artigo, é o que determina a gravidade, e ele propõe um protocolo pré-registrável de três braços e vinte e duas semanas para medi-la. Os estudos acima testaram a transferência horas depois de a assistência terminar, de modo que as semanas seguintes são a parte da primeira pergunta em aberto desta página que permanece genuinamente sem medição.
+
+A lacuna tampouco se limita aos estudos acima. Uma revisão de 41 estudos de ESL/EFL sobre escrita acadêmica assistida por IA generativa encontrou apenas um, Tekir, que usou pós-teste retardado para verificar se os ganhos reflexivos persistiam, e nenhum que demonstre ganhos sobrevivendo à retirada da ferramenta. Nenhum outro estudo incluído retorna aos mesmos escritores depois que o modelo desaparece, de modo que, neste domínio, o intervalo pós-retirada não é medido de forma escassa, mas simplesmente não é medido ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo e Ithindi, 2026]]).
+
+A transferência entre línguas é a forma mais tênue no registro. Em um estudo de quinze semanas de [[english-education|inglês para fins acadêmicos (EAP)]] na Arábia Saudita, a alegação de que estratégias de argumentação passaram para o árabe baseou-se em 18 segmentos autorrelatados de 330 reflexões codificadas, e nenhuma tarefa de argumentação foi executada na primeira língua para verificá-la; os mesmos registros que forneceram a evidência também forneceram a instrução para refletir. A transferência autorrelatada é uma afirmação sobre o que quem aprende acredita ter feito, e não consegue separar generalização de um estudante aprendendo o que uma reflexão deveria conter ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ### Conexões com conceitos relacionados
 

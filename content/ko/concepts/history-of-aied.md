@@ -1,14 +1,14 @@
 ---
 title: 교육에서의 AI의 역사
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T19:43:14-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 **새로운 종류의 능력.** 이전의 AIED 시스템은 인지를 모형화하고 구조화된 교수를 제공했습니다(Anderson 전통). LLM은 개방적 생성을 수행합니다. 즉 에세이, 설명, 코드, 대화를 만들어 내며, 이것은 이전의 ITS가 할 수 없었던 방식으로 학습자의 자율성과 창의성(Papert 전통)을 전면에 내세웁니다. 이것이 바로 현재의 순간이 통제 대 자율성의 긴장을 그토록 날카롭게 다시 점화하는 이유입니다. 즉 같은 도구가 결과를 통제하는 차세대 지능형 튜터로 배치될 수도 있고, 자율성을 증폭하는 창의적 공동 저자이자 사유의 동반자로 배치될 수도 있기 때문입니다.
 
-**접근성 방정식의 반전.** 역사적으로 개인화된 튜터링은 희소하고 비쌌습니다. GenAI는 적응적 일대일 지원을 거의 무료이면서 보편적으로 만들어, 이전 AIED를 규정했던 접근성과 비용의 장벽을 극적으로 낮추었습니다. 그러나 그것은 새로운 위험도 도입했습니다. [[bias-mitigation|알고리즘 편향]], [[hallucination-risk|환각]], 감시, 자료 수집, 교육자의 역량 상실이 그것입니다.
+**접근성 방정식의 반전.** 역사적으로 개인화된 튜터링은 희소하고 비쌌습니다. GenAI는 적응적 일대일 지원을 거의 무료이면서 보편적으로 만들어, 이전 AIED를 규정했던 접근성과 비용의 장벽을 극적으로 낮추었습니다. 그러나 그것은 새로운 위험도 도입했습니다. [[bias-mitigation|알고리즘 편향]], [[hallucination-risk|환각]], 감시, 자료 수집, 교육자의 [[deskilling|역량 상실]]이 그것입니다.
 
 **AI 리터러시와 오용에 관한 되살아난 우려.** 생성형 AI 시대는 [[ai-literacy|AI 리터러시]]를 시급한 문제로 만들고 [[academic-integrity|학문적 진실성]] 논쟁을(탐지 대 대화) 다시 틀짓었으며, 자동화·표준화·인식론적 의존에 관한 오래된 우려를 되살렸습니다. 이것들은 이 분야 최초의 긴장들이 현대적으로 표현된 것입니다.
 

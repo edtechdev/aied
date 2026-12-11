@@ -1,14 +1,14 @@
 ---
 title: 지식 추적
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:15:26-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -56,11 +56,14 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-
 - **대화 기반 KT:** [[huang-interpretable-knowledge-tracing-2026|Huang (2026)]]은 지식 추적을 대화형 교습에 적응시킵니다
 - **LLM 강화:** [[xie-hillm-cd-2026|HiLLM-CD]]는 자동 개념 트리 구성과 계층적 숙련도 추론에 LLM을 사용합니다
 - **의미적, 추천 지향 KT:** [[exrec-exercise-recommendation-knowledge-tracing-2025|ExRec(Ozyurt, Almaci, Feuerriegel과 Sachan, 2025)]]는 구조가 아니라 *입력*을 근거 짓습니다: LLM이 각 질문에 Common Core State Standards for Mathematics에 정렬된 풀이 단계와 지식 개념으로 주석을 달고, 대조 학습이 질문, 풀이 단계, 개념 임베딩을 정렬하며(사전 군집화로 "막대 그래프 해석하기"와 "막대 그래프에서 정보 읽기" 같은 개념 변형을 제거하여 거짓 음성을 없앰), KC 보정 손실이 추적기가 그 개념의 모든 질문에 모형을 실행하여 추론하는 대신 개념 수준 지식 상태를 직접 예측하게 합니다. 보정된 추적기는 이어서 연습 추천을 위한 [[reinforcement-learning|강화학습]] 환경으로 기능하며, 모형 기반 가치 추정이 비평가를 추적기 자체로 초기화합니다. 2,048명의 검사 학생에 걸쳐 평균된 XES3G5M의 네 과제에서 비 RL 기준선은 미미하거나 부정적인 지식 향상을 주었고, 가치 기반 연속 방법은 정책 기반 방법을 능가했으며, 모형 기반 가치 추정은 그것들을 꾸준히 개선했습니다 — 가장 약한 개념 과제에서 가장 날카롭게, 그곳에서는 표적이 매 단계 변합니다. 보고된 향상은 최대 지식 향상률이며 학습 성과가 아니며, 이 파이프라인은 생성된 풀이 단계에 의존하여 그 품질을 추적기가 물려받습니다.
+- **프로그래밍 행동은 적절한 순간에만 신호를 더합니다.** 912명의 CS1 학생이 쓴 Java 과제에서 컴파일 오류와 코드 편집, 제출 시점 같은 시도 수준 특징이 학기에 걸쳐 AUC를 82.14에서 83.51로 끌어올린 반면, 마이닝한 제출 패턴은 첫 컴파일 가능 제출을 예측할 때만 도움이 되었고 이후 제출에서는 정확도를 깎았습니다([[pitts-behavior-informed-student-modeling-programming-2026|Pitts et al., 2027]]).
 - **성과 기반 지식 추적(OKT):** [[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 외(2026)]]는 **강의 성과를 지식 개념 그 자체로** 다루어 성과 기반 교육 체계 안에서 학생 지식을 추적하고, 어텐션이나 그래프 유래 개념 관계 대신 강의 성과와 프로그램 성과 사이의 전문가 검증된 OBE "친화 매핑"을 대체합니다. Memory Augmented Neural Network(MANN)은 각 성과의 달성이 다른 것에 미치는 영향을 모델링하고, 영역 적응 BERT [[llm-training-and-fine-tuning|미세 조정]]이 성과 임베딩을 풍부하게 합니다(GRU 백본이 LSTM을 능가). 실제 [[engineering-education|공학]] 프로그램 LMS 데이터(2,416명 학생, 966개 성과)에서 OKT는 89.81% AUC에 도달하여 DKT, DKVMN, EKT, SimpleKT를 능가했고 — ASSISTments에서는 경쟁적인 결과만 주어, 이 장점이 OBE 고유의 [[curriculum-design|커리큘럼]] 구조에 묶여 있음을 확인합니다.
 - **단일의 최근성 척도가 시퀀스 모형이 사는 것의 대부분을 포착한다.** 핀란드 학생 8,996명의 수학 응답 1,927,265건에서, 문항 식별만으로 AUC .8362에 도달했고, [[item-response-theory|문항 난이도]]에 대한 하나의 최근성 측정을 더하자 .8669로 올라 쿼리 조건부 변환기의 .8690 이득의 93.5%를 회복한 반면, 이력의 128차원 요약은 .8687에 그쳤습니다([[knowledge-tracing-compression-math-2026|Lahtinen & McMullen (2026)]]).
 
 - **스냅샷 전용 추적.** [[skill-acquisition-without-temporal-info|Nagai 외(2026)]]는 학습자 기능 집합 사이의 포함 관계로부터 의사 시간적 순서를 유도하여, 확장하는 기능 집합을 학습 진행으로 다루어 단일 시점 스냅샷도 추적 가능하게 합니다 — 그러나 이 정식화는 기능이 결코 잃히지 않는다고 가정하므로, 퇴행하는 학습자를 위한 배치는 먼저 명시적 망각 메커니즘이 필요합니다.
 - **지식 구성 요소의 세분성 자체가 모델링 결정입니다.** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny와 Meurers(2026)]]는 1,059명의 7학년 학생이 낸 153,819건의 첫 시도 응답에서 언어 교습 위계의 11개 수준에 걸쳐 19개의 지식 구성 요소 모형을 비교했습니다. 승자는 예측 대상에 따라 달라집니다. 세밀한 Actionable Element ID는 학생 차단 예측(RMSE 0.4083)에서 앞섰고, 의미적으로 근거한 Property ID + Exercise Type은 문항 차단 예측(RMSE 0.4243)에서 앞섰습니다. 세밀한 식별자는 또한 거의 영에 가까운 평균 학습률을 보였습니다(Actionable Element ID 0.000).
+
+- **개방형 대화가 새로운 시험 사례입니다.** [[zhou-knowledge-tracing-conversational-assessment-2026|Zhou와 동료들]](2026)은 대학원 데이터 과학 과목(두 학기에 걸쳐 각각 43명과 22명)의 398개 턴 쌍을 주석하고, 네 수준 부분 점수에서 BKT, PFA, DKT, DKT-Sem, LLM 기반 모형을 비교했습니다([[zhou-knowledge-tracing-conversational-assessment-2026|Zhou et al., 2026]]). 부분 점수 LLM-KT 모형이 RMSE 0.296과 AUC 0.656, QWK 0.217로 대부분의 지표에서 앞섰고, 이진 LLM-KT의 AUC는 0.603이었습니다. 다만 RMSE는 상수 예측 기준선 0.305에 대고 0.296–0.313 안에 머물렀고, 도움 요청 사건은 아무것도 더하지 못했습니다. 신호를 실어 나른 것은 도움을 요청했다는 사실이 아니라 학생 발화의 의미 내용이었습니다.
 
 ## 다른 개념들과의 관계
 

@@ -1,7 +1,7 @@
 ---
 title: "LLMの訓練とファインチューニング"
 created: "2026-10-10T22:38:07-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 connected_resources: [omniedu]
@@ -13,7 +13,7 @@ level: [higher ed, k 12]
 confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
 translation_of: concepts/llm-training-and-fine-tuning
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [llm, ai-technologies, rag, prompt-engineering, reinforcement-learning, intelligent-tutoring, adaptive-learning, automated-assessment, automated-essay-scoring, ai-feedback-quality, educational-nlp, simulating-students, student-modeling, open-source, benchmark, assessment-validity, pedagogical-safety, ai-sycophancy, hallucination-risk, privacy, human-in-the-loop-ai, metacognition, scaffolding, ai-education]
-connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026]
+connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -81,6 +81,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 - **安価に、評価の信頼性。** およそ **3,900** の併合された採点済み例で訓練された単一の LoRA アダプターは、五つの小さなオープンモデル（4B〜30B）を、二つの計算機科学の試験にわたって人間の採点者と同等またはそれ以上にし、ペルソナへの感受性をほぼ消し去りました（ドリフト ≤ 0.32 MAE）（[[llm-graders-computer-science-exams-2026|Habibullah (2026)]]）。一つのアダプター、一つのデータセット、複数の基盤モデル。これが実践的な配備の形状です。
 - **選択的な自動化。** 確信度は採点の誤りの信頼できる予測因子でした（β = −0.602、p < .001）。最も確信の低い **20%** の回答を人間の確認に回すことで、ファインチューニングされた GPT-3.5 モデルは r = 0.781 から **r = 0.822** に移り（RMSE 0.5990 → 0.5544）、手作業による採点の仕事をおよそ **80%** 削減しました（[[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar (2026)]]）。ここでのファインチューニングは人間を置き換えていません。人間の注意を手の届くものにしているのです。
 - **手採点していたであろう構成概念を測定すること。** ハンガリー語のファインチューニング済みTransformer（hubert-base-cc、PULI-BERT-Large）は、[[teacher-education|教員養成]] における[[reflection|省察的な文章]]の採点に関して、TF-IDFの特徴量と Qwen3 の埋め込みに対してベンチマークされました（[[reflection-level-classification-hungarian-essays-2026|Csibi et al. (2026)]]）。そしてファインチューニングされた[[multimodal|マルチモーダル]]モデル（Qwen3.5ベース）は、多肢選択式の問題項目の項目特性曲線を再構成できることが示され、3PL と MCM の曲線に符号化された応答のパターンを教えられるのではなく学習しました（[[multimodal-item-parameter-estimation-2026|Ormerod and Kim (2026)]]）。
+- **頑健性の訓練は配備の差の一部を取り戻すが、すべてではない。** モデル自身の検証済みの答えと、合成的に劣化させた見え方に対する自己整合化訓練は、きれいな画像と撮影した宿題画像との間にある平均33.9ポイントの差のうち7.0〜9.0ポイントを取り戻しましたが、その代償としてきれいな画像の精度を2〜3ポイント失いました（[[gao-homework-in-the-wild-mllm-perception-2026|Gao ら（2026年）]]）。モデルが実際に出会う分布に向けて訓練することは行う価値がありますが、その交換は無償ではなく明示的です。
 
 ## 実践におけるパラメータ効率的な適応
 

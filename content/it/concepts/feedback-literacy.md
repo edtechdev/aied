@@ -9,8 +9,8 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: "concepts/feedback-literacy"
-updated: "2026-12-02T18:40:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-10T20:39:56-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -62,7 +62,7 @@ La literacy del feedback è ampiamente inquadrata come un insieme di capacità i
 
 - **La literacy del feedback come moderatore del valore del feedback basato sull'IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] mostrano che la literacy del feedback modera il legame tra accettazione di ChatGPT e [[self-regulated-learning|apprendimento autoregolato]]: gli studenti con literacy più forte percepiscono un beneficio SRL maggiore dal feedback basato sull'IA, mentre quelli con literacy più debole mostrano effetti minimi o addirittura negativi ([[cognitive-offloading|Over-Reliance]]). La literacy del feedback è una condizione limite perché gli studenti possano "dare senso" al feedback dell'IA.
 
-- **La literacy del feedback come percorso dall'uso della GenAI al pensiero critico:** in 421 studenti universitari cinesi, l'associazione tra uso della GenAI e pensiero critico [[self-report-measures|auto-riportato]] passava quasi interamente attraverso la literacy del feedback relativa alla GenAI (β=0,185, 71,98% dell'effetto totale), e tale percorso si rafforzava all'aumentare del pensiero riflessivo (indice di mediazione moderata = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
+- **La literacy del feedback come percorso dall'uso della GenAI al pensiero critico:** in 421 [[undergraduate-education|studenti universitari]] cinesi, l'associazione tra uso della GenAI e pensiero critico [[self-report-measures|auto-riportato]] passava quasi interamente attraverso la literacy del feedback relativa alla GenAI (β=0,185, 71,98% dell'effetto totale), e tale percorso si rafforzava all'aumentare del pensiero riflessivo (indice di mediazione moderata = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 - **La literacy del feedback predice l'apprendimento dalla scrittura assistita dall'IA:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] rilevano che la literacy del feedback era l'unico predittore positivo significativo del voto del saggio in un compito di scrittura del saggio potenziato dall'IA, mentre [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] sviluppano e validano una scala AI Feedback Literacy (AIFL) e mostrano che predice l'adozione del feedback.
 - **Il circuito literacy–engagement funziona in entrambe le direzioni.** Un panel a tre ondate con intercetta casuale su 399 studenti universitari cinesi ha trovato che la literacy del feedback sull'IA prediceva l'agentic engagement successivo (β = 0,222) e che il percorso inverso era altrettanto forte (β = 0,263), con un test di Wald incapace di separarne le grandezze ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]).
 
@@ -79,6 +79,7 @@ La literacy del feedback è ampiamente inquadrata come un insieme di capacità i
 
 - **La literacy del feedback può essere insegnata, e l'IA può fornire il materiale di pratica.** Una guida concettuale fa generare ai docenti uno spettro graduato di campioni di lavoro prodotti dall'IA — che soddisfano tutti, alcuni o nessuno dei criteri — per poi condurre gli studenti attraverso la critica modellata, l'analisi guidata in classe e la valutazione indipendente ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington e Hock (2026)]]).
 - **La literacy del feedback è la via dal feedback dell'IA all'autoregolazione.** In uno studio a due ondate con 520 studenti universitari cinesi, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] ha trovato che la literacy del feedback trasportava il 32,4% dell'associazione tra l'uso del feedback generativo e l'autoregolazione della scrittura successiva, contro il 9,1% attraverso una minore ansia da scrittura.
+- **Il probing è una capacità a sé, non solo più ricerca di informazioni.** Una scala di comportamento a 26 item sulla literacy del feedback dell'IA, validata su 489 studenti universitari cinesi, separa la ricerca di informazioni dal *probing e interazione*: chiedere ragioni, contestare una raccomandazione e presentare evidenze contrarie ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]]). La sua rete di item collocava il giudizio di credibilità e l'interazione critica in un unico cluster denso, con il giudicare se un consiglio si adatta al proprio bisogno e l'applicarlo al compito corrente come i ponti più forti verso le altre dimensioni.
 
 ## Perché la literacy del feedback conta per l'IA in educazione
 
@@ -98,6 +99,6 @@ Agire sul feedback non equivale a migliorare l'artefatto. Tra 22 docenti di mate
 
 ## Idee sbagliate comuni
 
-- **"Il feedback dell'IA migliora direttamente il pensiero critico."** In **421 studenti universitari cinesi**, l'associazione tra uso della GenAI e pensiero critico [[self-report-measures|auto-riportato]] **passava attraverso la literacy del feedback**. La literacy è il mediatore, quindi un intervento che aggiunge feedback dell'IA senza costruire la capacità di leggerlo interviene sul termine sbagliato.
+- **"Il feedback dell'IA migliora direttamente il pensiero critico."** Il volume non è il meccanismo: aggiungere feedback dell'IA senza costruire la capacità di leggerlo interviene sul termine sbagliato, e i guadagni [[self-report-measures|auto-riportati]] non sono guadagni dimostrati.
 - **"La literacy è un prerequisito, non un esito."** Un **panel a tre ondate con intercetta casuale su 399 studenti universitari cinesi** ha trovato la literacy del feedback sull'IA predittiva dell'agentic engagement **successivo** (**β = 0,222**), quindi il circuito funziona in entrambe le direzioni. È dinamica, non un cancello da attraversare una volta sola.
 - **"È l'azionabilità a far cambiare la scrittura grazie al feedback."** Lungo tre cicli di feedback–revisione in **due classi intatte di 48 studenti ciascuna**, **la comprensione è stata la dimensione** che ha portato il guadagno di revisione. Un feedback che lo studente non riesce a decifrare non migliora perché lo si rende più azionabile.

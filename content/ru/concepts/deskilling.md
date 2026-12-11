@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-10T22:31:00-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **Индивидуальный.** Человек больше не может без посторонней помощи делать то, что мог раньше, или так и не научился этому. Прямые свидетельства здесь экспериментальны и недавни.
 
 **Роль.** Работа переклассифицируется так, что части, требующие суждения, переходят к машине, а человеку достаётся остаток. В [[professional-training|обучении на рабочем месте]] и [[vocational-education|профессиональном образовании и подготовке]] потеря — это не забывание, а изменение того, что роль практикует ежедневно.
+
+Уровень роли академики описывают изнутри. В открытом опросе всех 205 сотрудников одной британской школы менеджмента 43 респондента сохранили за собой интерпретацию, контекстуализацию и окончательное авторство собственных кейсов, передав машине написание черновиков, резюмирование и составление вопросов. Потерю они назвали когнитивной, а не редакторской: резюмирование устраняет чтение, через которое поддерживается дисциплинарное суждение, а привычное использование подрывало бы рефлексию, на которой держится работа ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang и Christopoulou, 2026]]). Это самоотчёт об опасаемой, а не наблюдаемой потере, поэтому он фиксирует практику, которую респонденты ожидают перестать практиковать. На уровне роли потеря может также проявляться как уплощение: в опросе 904 китайских университетских преподавателей высокочастотное использование генеративного ИИ ослабляло связь между техноэффективностью и когнитивной обработкой, предсказывавшей педагогические инновации ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie и Zhao, 2026]]).
 
 **Профессия.** Младшие члены пропускают борьбу, которая раньше производила экспертность старших, поэтому запас людей в области, способных проверить машину, истончается. Это проблема коллективного действия, а не личный недостаток.
 
@@ -93,7 +95,7 @@ ai_assist:
 
 Два механизма проверяемы, а не благостны. Делание следствия видимым перед каждым выбором снизило оффлоадинг и подняло последующий неопосредованный успех, что превращает само решение в урок. Требование конкретного запроса — другой: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] вмешивается только тогда, когда вопрос слишком расплывчат, и определяет целевое [[help-seeking|поиск помощи]] через компонент знания, который нужен студенту, и тип скаффолда, который он хочет.
 
-Здесь уместно одно предостережение. [[hahn-ai-worked-examples-physics-undergraduate-2026|Доставляемый чат-ботом интеллектуальный разобранный пример]] на курсе электродинамики для бакалавров не дал преимущества в обучении над статичным; выросло только удобство использования. «С поддержкой ИИ» само по себе не является активным ингредиентом.
+Здесь уместно одно предостережение. [[hahn-ai-worked-examples-physics-undergraduate-2026|Доставляемый чат-ботом интеллектуальный разобранный пример]] на курсе электродинамики для [[undergraduate-education|бакалавров]] не дал преимущества в обучении над статичным; выросло только удобство использования. «С поддержкой ИИ» само по себе не является активным ингредиентом.
 
 ## Хорошо использовать ИИ — это навык, которому нужно учить
 

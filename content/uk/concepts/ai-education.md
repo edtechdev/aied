@@ -1,7 +1,7 @@
 ---
 title: "ШІ в освіті"
 created: "2026-10-13T21:40:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T23:54:30-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,7 +14,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,7 @@ connected_notebooks:
 Покриття понять бази знань закріплене кількома **зонтичними сторінками**, які групують пов’язані поняття в навігаційні жилки. Це добрі точки входу для дослідження галузі:
 
 - **ШІ в освіті** — ця сторінка, огляд галузі та карта всього покриття.
-- **[[ai-literacy|AI literacy]]** — зонтик для розуміння, використання та критичного оцінювання ШІ, що охоплює [[prompt-engineering|prompt engineering]], [[critical-thinking|critical thinking]], [[ethics|AI ethics]] та [[reducing-ai-misuse|responsible use]]. Поряд із нею [[human-ai-collaboration|human–AI collaboration]] та [[agentic-ai|agentic AI]] окреслюють, як люди й ШІ працюють разом.
+- **[[ai-literacy|AI literacy]]** — зонтик для розуміння, використання та критичного оцінювання ШІ, що охоплює [[prompt-engineering|prompt engineering]], [[critical-thinking|critical thinking]], [[ethics|AI ethics]] та [[reducing-ai-misuse|responsible use]]. Поряд із нею [[human-ai-collaboration|human–AI collaboration]] та [[agentic-ai|agentic AI]] окреслюють, як люди й ШІ працюють разом. Її жилка сили та опору — [[critical-ai-literacy|критична ШІ-грамотність]].
 - **[[pedagogy|Pedagogies and teaching strategies]]** — зонтик для того, як відбувається викладання: методи та стратегії викладання, у межах яких працює ШІ ([[active-learning|active]], [[collaborative-learning|collaborative]], [[project-based-learning|project-based]], [[problem-based-learning|problem-based]], [[experiential-learning|experiential]], [[game-based-learning|game-based]], [[socratic-method|Socratic]], [[scaffolding|скаффолдинг]] та інші), включно з окремим контекстом [[online-teaching-and-learning|online teaching and learning]].
 - **[[learning-theories|Learning theories]]** — зонтик для того, як відбувається навчання: теоретичні рамки ([[behaviorism|біхевіоризм]], [[cognitive-psychology|cognitivism]], [[constructivist|constructivism]], [[sociocultural-learning|sociocultural]], когнітивний, [[motivation|motivational]]), що формують дизайн і оцінювання ШІ.
 - **[[ai-technologies|Technologies]]** — зонтик для технічного шару: системи ШІ ([[llm|LLMs]], [[generative-ai|generative AI]], [[multimodal|мультимодальний ШІ]], [[educational-robotics|robotics]]) та методи ([[rag]], [[prompt-engineering|prompt engineering]], [[reinforcement-learning|reinforcement learning]], [[llm-training-and-fine-tuning|model training]], [[agentic-ai|agentic orchestration]]), що живлять AIED. Родина моделювання здобувача — [[knowledge-tracing|knowledge tracing]], [[cognitive-diagnosis|cognitive diagnosis]], [[simulating-students|simulating students]] і системи, що їх споживають ([[intelligent-tutoring|intelligent tutoring]], [[adaptive-learning|adaptive learning]], [[personalized-learning|personalized learning]]) — згрупована під зонтиком [[student-modeling|Learner Modeling and Adaptive Instruction]] в межах цієї технічної жилки.
@@ -123,7 +123,9 @@ connected_notebooks:
 
 ## Рівні та контексти
 
-Той самий інструмент ШІ зустрічає дуже різні умови, і освітній рівень тримають окремо від педагогіки, щоб висновки не переносилися між ними мовчки: [[k-12|школи K-12]], які тепер поділяються на [[early-childhood-elementary-ai-education|раннє дитинство]], [[primary-education|початкову освіту]] та [[secondary-education|середню освіту]]; [[higher-ed|вища освіта]], яка поділяється на [[undergraduate-education|бакалаврат]] і [[graduate-education|аспірантуру]]; та умови поза цими східцями — [[adult-learning|навчання дорослих]], [[vocational-education|професійна освіта й підготовка]], [[special-education|спеціальна освіта]] та [[teacher-education|педагогічна освіта]]. [[education-levels|Рівні освіти]] порівнюють їх. Поняття, дотичні до домену, що перетинають рівні, включають [[universal-design-for-learning|універсальний дизайн для навчання]], [[neurodiversity|нейрорізноманіття]], [[multilingual-learning|багатомовне навчання]] та [[social-emotional-learning|соціально-емоційне навчання]].
+Той самий інструмент ШІ зустрічає дуже різні умови, і освітній рівень тримають окремо від педагогіки, щоб висновки не переносилися між ними мовчки: [[k-12|школи K-12]], які тепер поділяються на [[early-childhood-elementary-ai-education|раннє дитинство]], [[primary-education|початкову освіту]] та [[secondary-education|середню освіту]]; [[higher-ed|вища освіта]], яка поділяється на [[undergraduate-education|бакалаврат]] і [[graduate-education|аспірантуру]]; та умови поза цими східцями — [[adult-learning|навчання дорослих]], [[vocational-education|професійна освіта й підготовка]], [[special-education|спеціальна освіта]] та [[teacher-education|педагогічна освіта]]. [[education-levels|Рівні освіти]] порівнюють їх.
+
+[[rural-education|Сільська освіта]] — це умова, що перетинає ці рівні, зі своїми обмеженнями доступу, кадрів і спільноти. Поняття, дотичні до домену, що перетинають рівні, включають [[universal-design-for-learning|універсальний дизайн для навчання]], [[neurodiversity|нейрорізноманіття]], [[multilingual-learning|багатомовне навчання]] та [[social-emotional-learning|соціально-емоційне навчання]].
 
 ## Той самий інструмент, протилежні проєктувальні рішення
 
@@ -167,7 +169,7 @@ connected_notebooks:
 
 Справедливість, доступ і відповідальність є центральними для ШІ в освіті:
 
-- **Справедливість і доступ:** [[equity-in-ai-education|Equity]], [[differential-effects-across-learner-groups|differential effects across learner groups]] (питання про те, для кого тримається висновок), [[digital-divide|digital divide]], [[bias-mitigation|bias mitigation]], [[culturally-relevant-pedagogy|culturally relevant pedagogy]], [[multilingual-learning|multilingual learning]], [[inclusive-learning|inclusive learning]], [[accessibility|доступність]], [[assistive-technology|assistive technology]], [[neurodiversity|нейрорізноманіття]], [[universal-design-for-learning|universal design for learning]] та дослідження [[global-south|Global South]].
+- **Справедливість і доступ:** [[equity-in-ai-education|Equity]], [[differential-effects-across-learner-groups|differential effects across learner groups]] (питання про те, для кого тримається висновок), [[digital-divide|digital divide]], [[bias-mitigation|bias mitigation]], [[culturally-relevant-pedagogy|culturally relevant pedagogy]], [[multilingual-learning|multilingual learning]], [[inclusive-learning|inclusive learning]], [[accessibility|доступність]], [[assistive-technology|assistive technology]], [[neurodiversity|нейрорізноманіття]], [[universal-design-for-learning|universal design for learning]] та дослідження [[global-south|Global South]]. [[rural-education|Сільська освіта]] — споріднена умова.
 - **Етика та відповідальність:** [[ethics|AI ethics]], [[ai-misuse-learning-harm|AI misuse and learning harm]], [[legal-issues-and-risks|legal issues and risks]], [[ai-use-disclosure|AI use disclosure]], [[guardrails|ґардрейли]], [[privacy|приватність]], [[hallucination-risk|hallucination risk]], [[ai-sycophancy|AI sycophancy]], [[trust|довіра]], [[trust-calibration|trust calibration]], [[automation-bias|automation bias]], [[reducing-ai-misuse|reducing AI misuse]], [[framing-ai-use-for-students|how AI use is framed for students]], [[pedagogical-safety|pedagogical safety]], [[sustainability|сталий розвиток]] та [[cognitive-offloading|cognitive offloading]].
 
 [[meta-analysis-systematic-review|systematic review]] літератури галузі з етики ([[agarwal-ethical-values-norms-aied-2026|Agarwal et al. 2026]], 25 статей) консолідує етику AIED у шість основних етичних цінностей — недискримінацію, керування даними, людський нагляд, доброзичливість, пояснюваність та освітню доречність — і відображає етичні норми на матрицю «стейкхолдер × цінність». Він виявляє, що кінцеві користувачі здебільшого пасивні в етичній літературі (голоси студентів фактично відсутні), і закликає інтегрувати етику в дизайн AIED і збільшити фокус на освітньому (педагогічному) вимірі етики AIED.

@@ -1,7 +1,7 @@
 ---
 title: AI에 대한 오개념
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:12:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ AI에 대한 오개념이 중요한 이유는, 그것이 지식 기반이 [[cogn
 
 ## AI 오개념이란 무엇인가
 
-여기서 말하는 오개념은 모델의 작동 방식에 대한 단순한 무지가 아닙니다. 그것은 학생이 AI와 상호작용하는 방식에 체계적 오류를 낳는, 적극적으로 품고 있고 종종 스스로를 강화하는 믿음입니다. 이것은 [[learning-sciences|학습 과학]]에서 연구되는 영역별 오개념과 직접적으로 유사합니다. 즉 직면할 때까지 안정적이고 그럴듯하며 교정에 저항합니다. 이런 오개념을 바로잡는 것은 [[ai-literacy|AI 리터러시]]와 [[trust-calibration|신뢰 보정]] 교육의 핵심 목표입니다.
+여기서 말하는 오개념은 모델의 작동 방식에 대한 단순한 무지가 아닙니다. 그것은 학생이 AI와 상호작용하는 방식에 체계적 오류를 낳는, 적극적으로 품고 있고 종종 스스로를 강화하는 믿음입니다. 이것은 [[learning-sciences|학습 과학]]에서 연구되는 영역별 오개념과 직접적으로 유사합니다. 즉 직면할 때까지 안정적이고 그럴듯하며 교정에 저항합니다. 이런 오개념을 바로잡는 것은 [[ai-literacy|AI 리터러시]]와 [[trust-calibration|신뢰 보정]] 교육의 핵심 목표입니다. 컴퓨팅 교실에서는 이것이 구체적인 형태로 나타납니다. CS 학생 145명 가운데 56.6퍼센트가 코드 완성이 실패하는 이유에 대해 틀린 믿음을 갖고 있었고, 29명은 그 도구가 다른 사용자들이 저장한 코드를 검색한다고 믿었습니다([[misconceptions-cs-mental-models-code-completion-2026|Nabid 등, 2026]]).
 
 ## 학문적 맥락에서 흔한 오개념
 
@@ -68,6 +68,8 @@ AI에 대한 오개념이 중요한 이유는, 그것이 지식 기반이 [[cogn
 - **친절함-안전의 환상(아동)** — 친절해 보이는 AI는 본질적으로 안전하고 엿볼 가능성이 낮다고 믿는 것입니다. [[children-ai-safety-misconceptions-2026|Leisten 등(2026)]]은 10~16세 아동 71명(*M*age = 12.90)을 조사하고, [[open-source|오픈 소스]] 소셜 로봇 Blossom을 중심으로 여섯 개의 포커스 그룹(n = 36)을 운영하여, 기초 AI 지식은 나이와 함께 안정적으로 증가했지만(*M* = 6점 중 4.41; β = 0.17) 안전에 대한 태도는 여전히 양가적이었음을(중요성 *M* = 2.51, 현재 안전성 *M* = 2.77, 1~4점 척도) 발견했습니다. 12~13세 아동의 "아마도 그들이 좋은 친구라면 그가 그렇게 많이 엿보지 않을 거야"라는 믿음과, AI의 지식이 버튼 하나로 삭제될 수 있다는 믿음, 해킹이 납치로 이어진다는 믿음, 그리고 "와이파이가 뇌로 방사된다"는 믿음이 함께 포착되었습니다.
 
 진실성의 회색 지대에는 두 극단만이 아니라 구조가 있습니다. 학생 20명의 인터뷰와 그들의 채팅 기록 및 강좌 문서는 AI 정책이 사는 다섯 개의 서로 다른 자리 — 교수자의 의도에서 공식 정책, 학생의 자기 정책을 거쳐 실제 실천에 이르기까지 — 를 찾아냈고, 여섯 개 반에서 23가지 서로 다른 합리화도 확인했습니다([[student-rationalization-ai-writing|Kim 등, 2026]]). 그 합리화는 즉흥적이고 사후적이어서, 사용을 이끌기보다 이미 일어난 사용을 설명하기 위해 짜 맞춘 것이었습니다. 엄격한 금지는 사용을 막기보다 오히려 따르고자 하는 학생들의 도덕적 갈등을 심화시켰고, 이는 교정의 목표가 규칙의 문구가 아니라 정책이 사는 자리에 있음을 뜻합니다.
+
+학생은 같은 기계를 동시에 과대평가하고 과소평가할 수 있습니다. 호주 학생 11~13세 열 명과의 포커스 그룹에서 [[mills-genai-misconceptions-middle-school-2026|Mills와 Morrison]]은 생성형 AI가 모든 것을 아는 금고로, 그리고 가장 믿을 만한 출처를 돌려주는 웹 검색으로 묘사되는 것을 기록했습니다. 같은 학생들은 이 도구가 사용자만큼만 똑똑할 수 있다는 반대 믿음도 함께 품고 있었고, 한계를 직접 물었을 때 날조를 언급한 학생은 거의 없었습니다. 오개념 목록에 관한 기존 서술은 대부분 고등 교육에서 나옵니다. 중학생 판본은 기계에 대한 검색 모형을 더하는데, 환각에 관한 경고가 붙을 곳이 거기에 없습니다.
 
 ## 기관 및 공적 AI 신화
 
@@ -94,6 +96,8 @@ AI 오개념은 학습자에게만 국한되지 않습니다. 교육을 형성�
 ## 오개념 바로잡기
 
 교정은 일회성 고지가 아니라, [[metacognition|메타인지]]과 [[self-regulated-learning|자기조절 학습]]을 발전시키는 지속적인 [[ai-literacy|AI 리터러시]] 과정입니다. 그것은 학생(과 그 주변의 성인)이 자신의 의존을 감시하고, 언제 모델을 신뢰하고 언제 의심해야 하는지를 교정하며, 자신의 [[cognitive-offloading|인지적 작업]]을 우회하는 대가를 보게 돕습니다. 오개념은 저항적이기 때문에, 증거와의 직접적인 대면을 통해 다루는 것이 가장 좋습니다. 여기에는 학생들이 AI 오용의 학습적 해악을 종종 *인식하지 못한다*는 발견도 포함됩니다.
+
+대면은 대체가 아닙니다. 기술 부분에서 사전 훈련, 미세조정, 강화 학습을 훑은 60분 워크숍은 검색 믿음을 발견한 그 자리에 남겨 두었습니다. 응답자의 35퍼센트가 여전히 ChatGPT가 인터넷을 검색한다고 말했고(이전에는 36퍼센트), 36명 중 53퍼센트는 세션 중에 모델이 인간 개입 없이 인터넷 자료로 훈련된다는 데 동의했습니다. 방해 요소는 바로 그 부분이 제거하려고 만들어진 것이었습니다. 이는 올바른 설명이 전달되었다고 추론하는 대신 교수 전후 양쪽에서 특정 믿음을 측정해야 한다는 논거입니다([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault 등, 2025]]).
 
 **반박 텍스트는 핵심 교정 기법입니다.** 오개념은 적극적으로 품고 있고 저항적이기 때문에, 가장 직접적인 증거 기반 전략은 [[refutation-text|반박 텍스트]]입니다. 오개념을 명시하고, 그것을 명확히 반박하며, 올바른 개념을 제시하는 교수 텍스트입니다. 이것은 [[learning-theories|학습 과학]]에서 연구되는 영역별 오개념을 교정하는 데 쓰이는 것과 같은 기법 계열로, 여기서는 AI 자체에 관한 학생들의 믿음에 적용됩니다. 이 지식 기반의 [[refutation-text|반박 텍스트]] 개념 페이지는 이것이 [[ai-education|AI 교육]]에서 어떻게 전개되는지를 세 가지 상호 보완적인 방식으로 종합합니다.
 

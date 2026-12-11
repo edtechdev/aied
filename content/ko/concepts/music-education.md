@@ -1,7 +1,7 @@
 ---
 title: 음악 교육
 created: "2026-11-16T20:55:00-05:00"
-updated: "2026-11-16T20:55:00-05:00"
+updated: "2026-12-10T21:07:28-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -12,7 +12,7 @@ level: [k 12, higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ai_assist:
   - model: qwen/qwen4-max:free
@@ -59,7 +59,9 @@ connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedba
 
 ## 참여, 동기, 그리고 교실
 
-교실 연구는 성취보다 동기 주변에 모입니다. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang과 Tang (2026)]]은 중국 네 개 대학의 학부 음악 전공 학생 850명을 한 학기 동안 다섯 차례 설문하여 교실 참여, 몰입, 자기지각 음악 정서 지능을 병렬 성장 과정으로 모델링했는데, 이는 이 클러스터에서 가장 강한 설계이면서도 여전히 자기보고입니다. [[chatgpt-music-education-junior-high-2026|Weng과 Chiang (2026)]]은 대만 중학생 508명에게 가사 학습용 ChatGPT에 대한 태도를 무엇이 형성했는지 물으며, 체험 마케팅의 Sense, Feel, Think, Act, Relate를 [[technology-acceptance-model|기술 수용 모델]]과 결합했습니다. [[middle-school-genai-steam-interactions-2026|Zhao와 Li (2026)]]는 두 개의 STEAM 모듈 — 하나는 수학-공학, 하나는 수학-음악 — 에 걸쳐 여섯 개 협력 집단의 8학년 학생 12명을 관찰하여, 가장 작은 표본이자 유일한 직접 사용 관찰을 보유하고 있습니다.
+교실 연구는 성취보다 동기 주변에 모입니다. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang과 Tang (2026)]]은 중국 네 개 대학의 [[undergraduate-education|학부]] 음악 전공 학생 850명을 한 학기 동안 다섯 차례 설문하여 교실 참여, 몰입, 자기지각 음악 정서 지능을 병렬 성장 과정으로 모델링했는데, 이는 이 클러스터에서 가장 강한 설계이면서도 여전히 자기보고입니다. [[chatgpt-music-education-junior-high-2026|Weng과 Chiang (2026)]]은 대만 중학생 508명에게 가사 학습용 ChatGPT에 대한 태도를 무엇이 형성했는지 물으며, 체험 마케팅의 Sense, Feel, Think, Act, Relate를 [[technology-acceptance-model|기술 수용 모델]]과 결합했습니다. [[middle-school-genai-steam-interactions-2026|Zhao와 Li (2026)]]는 두 개의 STEAM 모듈 — 하나는 수학-공학, 하나는 수학-음악 — 에 걸쳐 여섯 개 협력 집단의 8학년 학생 12명을 관찰하여, 가장 작은 표본이자 유일한 직접 사용 관찰을 보유하고 있습니다.
+
+**근거 기반은 주장의 양이 시사하는 것보다 더 작고 좁습니다.** 이 분야의 체계적 문헌고찰은 2020년에서 2025년 사이에 발표된 실증 연구 열 편을 유지했고, 그중 아홉 편이 MMAT에서 높게 평가되었으며, 중국 대학들에 집중되어 있었고, 좀처럼 함께 묻지 않는 두 질문 — AI가 학습을 바꾸는가, 그리고 학생들이 그것을 수용하는가 — 사이에 나뉘어 있었습니다([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). 거의 모든 결과가 자기보고이며, 그 고찰의 결론은 조건부입니다. 도구가 그것을 필요로 하는 과제와 짝지어질 때 이득이 나타난다는 것입니다. 수용 여부는 측정된 이점보다 자기효능감과 준비도에 달려 있었습니다.
 
 ## 음악 교육자를 위한 함의
 

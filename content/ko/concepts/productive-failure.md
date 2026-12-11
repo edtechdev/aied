@@ -1,7 +1,7 @@
 ---
 title: 생산적 실패
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 이것은 생산적 실패를 [[ai-ed-evaluation|교육에서의 AI 평가]]의 중심 렌즈로 만듭니다. 문제는 AI가 도움이 되는지가 아니라, 지속 가능한 학습이 구축되는 그 고군분투를 **보존하는 방식으로** 도움이 되는지입니다.
 
 ## 교수자와 교수 설계를 위한 시사점
+
+- **첫 번째 시도 뒤에 도구 사용을 두라.** Griffin과 James는 가르침 이전의 시도 순서를 하나의 [[assessment|평가 과제]] 안에 적용하자고 제안합니다. 학생이 비보조 지식으로 초안을 쓰고, 그다음 도구를 선택하고, 그다음 어떤 권고를 실행할지 판단하고, 그다음 소유를 확인합니다. 초안을 날짜가 찍힌 관문으로 만들면 그 순서가 바라는 성향이 아니라 교수자가 검사할 수 있는 것이 됩니다. 저자들은 예시 답안과 모범 답안도 챗봇과 같은 목록에 놓는데, 학생이 과제를 시도하기 전에 둘 중 어느 것을 내놓아도 초안 작성의 고군분투가 사라지기 때문입니다([[griffin-silver-platter-productive-struggle-2025|Griffin and James, 2025]]).
 
 - **교수 이전의 고군분투를 설계하라.** 학생들이 직접 교수에 앞서 문제에 도전한 뒤 정착하도록 학습을 배열하라. 전통적인 교수 우선 접근이 아니라 그렇게 하라.
 - **해결책을 전략적으로 주지 마라.** 답을 넘겨주는 대신 학습자를 인지적으로 계속 참여시키는 단서, 힌트, 안내 질문([[socratic-method|소크라테스식 방법]])으로 비계를 떠받치라.

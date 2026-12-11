@@ -1,7 +1,7 @@
 ---
 title: Docência
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-10T20:16:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-30T16:45:42-05:00"
+source_updated: "2026-12-08T02:36:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ A metáfora dominante na literatura é a *orquestração*: os professores coorde
 
 O maestro é a figura mais precisa do que o solista. [[chen-future-faculty-development-ai-2027|Chen et al. (2026)]] descrevem um professor que coordena expertise em vez de fornecê-la toda, já que em um curso grande com múltiplas turmas um ou dois colegas podem redesenhar as tarefas e [[rubrics|rubricas]] enquanto outros assumem a arquitetura de aprendizagem, a avaliação de ferramentas ou a coleta de evidências. A distribuição deles vem com um piso: cada membro da equipe mantém competência técnica e ética de base, de modo que o papel é regido, e não terceirizado.
 
+O papel de procurador às vezes é literal. Em 19 turmas do ensino fundamental brasileiro, os estudantes mantiveram papel e caneta enquanto o professor fotografava o trabalho deles para um sistema de IA, e o ganho de aprendizagem remontou a uma única sessão de treinamento, e não ao sistema ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al., 2026]]).
+
 ### Papéis docentes em evolução e críticos
 
 Trabalho recente expande a metáfora da orquestração em conceituações de papel mais ricas:
@@ -118,9 +120,15 @@ A substituição é rejeitada por todos os grupos consultados, e o que é visto 
 
 Dois anos de acompanhamento de 74 professores de [[k-12|ensino fundamental II]] em uma comunidade de aprendizagem profissional focada em IA delimitam até onde vai a mudança de papel: 67 não tinham integrado a IA na primeira entrevista, e, na terceira entrevista, 39 ainda a usavam apenas para automatizar tarefas rotineiras, contra 35 trabalhando com alta qualidade. O que se erodiu foi o julgamento e a relação em torno dele. 82% disseram que a produção da IA se sobrepunha a seu julgamento profissional ou o questionava, e 82% descreveram estudantes perguntando primeiro à IA e o professor virando retaguarda — um rebaixamento relatado por voluntários de uma comunidade focada em IA, e não por uma amostra resistente ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
+- **Liderança de colegas, não apenas orquestração da atividade de sala de aula.** Um estudo de desenvolvimento de escala de 2026 define a liderança docente universitária em IA como influência profissional sobre como estudantes, colegas, equipes acadêmicas e instituições entendem, adotam e governam a IA, e valida quatro domínios: direção estratégica, orientação da prática acadêmica, capacitação e governança responsável ([[xie-teacher-ai-leadership-scale-2026|Xie, Phumpatrakom e Lu, 2026]]). A escala de 30 itens ajustou um modelo de quatro fatores correlacionados em uma amostra confirmatória separada e mostrou invariância estrita de gênero, mas todos os itens são autorrelatos de prática percebida e nenhum critério externo foi administrado. A distinção importa para o papel: um professor pode orquestrar bem a IA em uma sala de aula e ainda ter pouca influência sobre a prática de avaliação dos colegas ou sobre as regras institucionais de divulgação.
+
 Esses papéis conectam o trabalho docente à [[distributed-cognition|cognição distribuída]], à [[situated-learning|aprendizagem situada]], à [[embodied-learning|aprendizagem corporificada]] e à [[critical-pedagogy|pedagogia crítica]], e reenquadram o professor como designer e guia ético da [[sociocultural-learning|aprendizagem mediada]] por IA, e não apenas como usuário.
 
 - **As decisões apoiadas por IA se aglomeram onde há dados comportamentais disponíveis.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] revisaram 27 estudos empíricos (2016–2025) e identificaram oito tipos de decisão docente, encontrando o apoio de IA concentrado em decisões instrucionais, de [[feedback|feedback]] e de [[assessment|avaliação]], enquanto decisões curriculares, de ambiente de aprendizagem, emocionais, éticas e administrativas raramente eram apoiadas. Painéis de [[learning-analytics|analítica da aprendizagem]] foram o sistema mais comum, processando texto e dados de log em indicadores comportamentais de desempenho e engajamento; dados [[multimodal|multimodais]] e baseados em interação, sistemas agênticos e desfechos cognitivos, metacognitivos, [[motivation|motivacionais]] e afetivos foram todos comparativamente raros nos estudos revisados. A leitura prática para instrutores é que o espaço de decisão que uma ferramenta de IA abre é delimitado pelos dados que ela exibe, de modo que a seleção de ferramentas é também uma escolha sobre quais decisões de ensino estão sendo instrumentalizadas.
+
+- **Os professores não chegam com uma única postura:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook e Han (2027)]] entrevistaram 30 professores de uma universidade australiana e constataram que suas orientações se dividiam em cerca de dois para um em favor de usos da GenAI centrados no professor na avaliação: protegê-la contra uso indevido, economizar tempo de preparação ou evitá-la. Um conselho de adoção que pressupõe uma única postura disposta atende a cerca de um terço da sala.
+
+Um diagnóstico pode ser construído para esperar que o professor conteste: o ETQ-AI pareia cada um de seus 50 itens de ideias equivocadas com uma camada dialógica que carrega evidência meta-analítica, de modo que o julgamento do professor, e não o veredito da IA, resolve o item ([[etq-ai-conversational-teacher-training-2026|Miranda e Calvani, 2026]]).
 
 ## Como os instrutores deveriam adaptar suas práticas de ensino à IA
 
@@ -138,7 +146,7 @@ A evidência converge em um conjunto de adaptações concretas:
 
 **Planeje para o meio de entrega.** A adaptação não é neutra em relação ao meio: o [[online-teaching-and-learning|ensino on-line]] com IA multiplica tanto as oportunidades ([[personalized-learning|personalização]] escalável, apoio sempre disponível) quanto os riscos (integridade, descarregamento). Desenhe o invólucro de IA tão deliberadamente no on-line quanto no presencial.([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al., 2026]])
 
-**Responda ao tópico, não a cada postagem.** A presença visível foi o fator externo mais creditado pelos estudantes em quatro grupos focais com 26 graduandos de STEM, e o padrão que descreveram foi o de um instrutor que movimenta a discussão, pede que os estudantes respondam uns aos outros e depois responde mais tarde na semana ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner e Nugent, 2026]]). Presença delimitada no nível do tópico bastou; responder a cada postagem não foi o que rendeu o crédito.
+**Responda ao tópico, não a cada postagem.** A presença visível foi o fator externo mais creditado pelos estudantes em quatro grupos focais com 26 [[undergraduate-education|graduandos]] de STEM, e o padrão que descreveram foi o de um instrutor que movimenta a discussão, pede que os estudantes respondam uns aos outros e depois responde mais tarde na semana ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner e Nugent, 2026]]). Presença delimitada no nível do tópico bastou; responder a cada postagem não foi o que rendeu o crédito.
 
 **Decida o que automatizar e o que manter humano.** Um referencial para o ensino on-line mediado por IA trata a presença social como um critério de desenho, e não como um desfecho: três riscos — a automação de tarefas deslocando o engajamento, a empatia diminuída e uma deriva para decisões lideradas pela eficiência — reforçam-se mutuamente, e um ciclo de cinco passos (avaliar–identificar–ajustar–testar–refinar) transforma isso em rotina. A responsabilidade acrescida do instrutor é julgar qual trabalho relacional uma ferramenta pode assumir e qual exige uma pessoa ([[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]).
 

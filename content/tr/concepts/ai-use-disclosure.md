@@ -1,6 +1,6 @@
 ---
 title: "YZ Kullanım ve Açıklama Beyanları"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T23:44:47-05:00"
 created: "2026-10-14T06:55:12-04:00"
 type: concept
 foundations: [academic-integrity]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -53,8 +53,11 @@ YZ kullanım beyanları, öğrencilerin bir ödevde üretken YZ’yi kullanıp k
 
 Açıklama, YZ destekli çalışmayı *görünür* ve dolayısıyla yönetilebilir kılan mekanizmadır — [[academic-integrity|akademik dürüstlük]]’nin karşılığı ve öğrenciler ile öğretmenler arasındaki [[trust|güven]]’ün ön koşuludur. YZ kullanımına ilişkin şeffaflık olmadan eğitimciler, meşru desteği suistimalden ayırt edemez, [[feedback|geri bildirim]]’i kalibre edemez veya eşitlik boşluklarını tespit edemez. Ancak araştırmalar, açıklamanın yalnızca bir politika süreci değil, aynı zamanda bir **[[affective-computing|duygusal]] ve sosyal süreç** olduğunu da ortaya koymaktadır.
 
+Dil öğretmeni eğitiminden farklı bir eksen gelir; burada soru kullanımın beyan edilip edilmediği değil, üretilen biçimin incelenmeye sunulup sunulmadığıdır. Tafazoli ve Stockwell (2026), katkının görünür ve revizyona açık kaldığı kamusal üretkenliği, üretilen biçimin hesap verebilir bir beyan olmadan önemli öğrenci muhakemesinin yerini sessizce aldığı gizli üretkenlikten ayırır ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli ve Stockwell, 2026]]). Bunu bilinçli olarak gizlilik ve izinden ayırırlar: özel taslak yazımı gelişimsel olabilir ve bir sınıf, çıktı sorgulanmadan kabul edildiğinde gizli üretkenliğe ev sahipliği yapabilir. Bu şekilde okunduğunda beyan, hesap verebilirliğin kanıtıdır, hesap verebilirliğin kendisi değil.
+
 ## Araştırmalar ne gösteriyor
 
+- **Değer ile eksik bildirim bir arada var olur.** La Trobe'ta yapılan bir ankette, 50 katılımcının %64'ü YZ kullanımını beyan etmede değer görmüş ve 55 kişiden %60'ı bunun yansıtmayı teşvik ettiğini söylemiş, ancak 50 kişinin %38'i eksik bildirimde bulunduğunu kabul etmiştir ([[ai-declarations-education-scoping-2026|Bellamy, Ross ve Harris, 2026]]).
 - **Açıklama nadirdir ve kaygı kaynaklıdır.** Çalışmalar boyunca öğrencilerin çoğu YZ kullanımını öğretmenlerine açıklamamaktadır. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov ve ark. (2026)]] yalnızca yaklaşık %34’ünün ekonomi öğrencisinin YZ kullanımını itiraf ettiğini ve açıklamanın daha nadir olduğunu, bunun “ceza kaygısı” ile yönlendirildiğini bulmuştur. [[vetter-hidden-cost-disclosure-genai-2026|Vetter ve ark. (2026)]], öğrencilerin %66’sının hiç veya nadiren açıklama yapmadığını ve en önemli nedenin akademik ceza korkusu olduğunu belirlemiştir. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]], King’s [[business-education|İşletme Okulu]]’nda zorunlu bir beyana ilişkin **%74 uyumsuzluk** belgelemiştir.
 - **Belirsiz ve cezalandırıcı politikalar gizlemeyi körükler.** YZ kullanım politikaları net olmadığında, uygulanmadığında veya yasak olduğunda öğrenciler angajman yerine kullanımı gizler. “Belirli durumlarda sınırlı kullanım” politikaları açıklamayı en iyi biçimde öngörür; “izin verilmez” veya “farkında değil” politikaları gizlemeyi öngörür. Net, tutarlı, işbirliğine dayalı politikalar tekrar tekrar çağrılmaktadır.
 - **Yalnızca yaptırım değil, yükümlülük.** Aynı niyete sahip iki kural açıklamayı gizlemeden ayırır: [[mehreen-genai-policy-wording-2026|Mehreen ve ark. (2026)]], dürüstlük dışı çerçevelemenin öğrencilerin kullanımlarını gizlemesiyle izlendiğini, öğrencileri yanlış çıktıdan sorumlu kılmanın ise sahiplenme ve şeffaflıkla izlendiğini bulmuştur.
@@ -73,6 +76,8 @@ Yinelenen bir kurumsal hata, beyanları yasaklanmış kullanımı yakalamanın b
 Ölçek belgelenmiştir: bir ABD kamu politikası yüksek lisans programına yapılan 7.462 başvuru boyunca, imzalı bir YZ kullanmadığına dair yemin beyanı, 2025 başvuru sahiplerinin %56,1’inin ticari bir dedektörün başta YZ tarafından yazılmış olarak sınıflandırdığı bir makaleyi sunmasını engellememiştir ve işaretlenen her makale, 1,5 ile 2,6 puan arası daha düşük bir kabul olasılığıyla ilişkilidir ([[ai-written-admissions-essays-penalized-2026|Isley, Gaebler ve Goel (2026)]]).
 
 [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed ve Temimi (2026)]]’nin modelleme çalışması, açıklamanın işlediği koşulu bir umut olarak değil, bir tasarım eşiği olarak ortaya koyar: açıklanan kullanım, gizli kullanımı yalnızca [[academic-integrity|dürüstlüğün bedeli]] onun sağladığı caydırıcılığın altında kaldığı sürece galip gelir. Bu sınır, tespit güvenilirliğiyle birlikte yükseldiğinden, tespit ve açıklama güvenliği birbirini güçlendirir — ancak yalnızca işaretlenme yanlış pozitif riski, dürüst ve sahtekâr yanıtlara eşit biçimde düştüğünde, bu durumda dürüstlük karşılaştırmalı korumasını korur. Onların tasarım çıkarımı doğrudandır: açıklanan bir YZ kullanımını bir itiraf değil, bir bağlam olarak ele alın; bu, gözetimin en güçlü olduğu ortamlarda dürüstlüğün bedelini düşük tutar ve açıklamayı bir kabulden ziyade [[evaluative-judgment|değerlendirici yargının]] bir gösterimi olarak okuyun. İzin ve açıklama ayrı kaldıraçlardır — izin, kabul edilebilir kullanımın biçimsel sınırını değiştirir; açıklama görünürlüğü değiştirir — ve birindeki başarı, diğeri hakkında hiçbir şey söylemez.
+
+Sıra, iki kaldıraçlı açıklamanın dışarıda bıraktığı üçüncü bir kaldıraçtır. Khan ve arkadaşlarının birkaç öğretim dönemi boyunca geliştirdiği öğrenci kılavuzu yetkilendirmeyi başa alır: 1. Adım “Öğretim Elemanlarına Danışın”dır ve üretken yapay zekaya yalnızca bir öğretim elemanı açıkça onayladığında izin verilir; böylece sonradan yapılan bir beyan onaylanmamış bir kullanımı itiraf etmek yerine onaylanmış bir planı kaydeder. Kullanımdan önce sormak, öğrenci hâlâ seçim yapabiliyorken dürüstlüğün maliyetini düşürür; bu, açıklamayı gizlemeden daha değerli kılan eşiğin ex ante biçimidir ve öğrencinin YZ ile çalışıp sonra politikayı okuyup ardından beyan edip etmeyeceğine karar verdiği sırayı önceden kapatır ([[khan-student-guide-responsible-genai-2026|Khan ve ark., 2026]]).
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]], açıklama etkisinin kendisine dair öneri sunan bir test sunar. Aynı kurs, kör bir çalışma (AlGhamdi 2024) ve şeffaf bir çalışma yürütmüştür ve yalnızca şeffaf kohort YZ’nin rolünü açık biçimde sınırlandırmış ve değerlendirici otoriteyi sorgulamıştır. Kohortlar ve yıllar farklı olduğundan yazar, karşıtlığı nedensel değil, öneri sunan olarak nitelendirir, ama açıklamanın bir feragatnamenin aksine bir öğretim istemi olarak işlediğini savunur — geri bildirimi, doğal karşılanan bir eylemden yansıtmanın nesnesine dönüştürerek, hiçbir kopuş veya direnç belirtisi olmadan.
 
@@ -93,6 +98,8 @@ En çok yenilikçi bulunan 50 ABD üniversitesinin GenAI rehberliğini inceleyen
 - **Eşitlik için tasarlayın.** Disiplinler, dil durumu ve öğrenen geçmişleri arasındaki farklı açıklamalara dikkat edin ve hâlihazırda marjinalleştirilmiş öğrenenler üzerinde eşit olmayan yükler oluşturan mekanizmalardan kaçının.
 
 - **Açıklama ters yönde de işler.** Buradaki her sayfa açıklamayı öğrencinin yükümlülüğü olarak ele alır; [[wu-lam-genai-writing-assessment-professors-2026|Wu ve Lam (2026)]] ile görüşülen yazma profesörleri bunun aynasını istemiştir: öğrencilere bir aracın çalışmalarını değerlendirmek için ne zaman ve nasıl kullanıldığı söylenmeli ve çalışma yüklenmeden önce rızası alınmalıdır. Öğrenci kullanımını okunabilir kılan aynı şeffaflık, bir kurumun değerlendirme uygulamasını öğrenci için okunabilir kılan şeydir.
+
+- Yazarlık düzeyinde ikinci bir ayna daha vardır; burada beyan eden yazar, kuralı gözeten ise mecradır. 2026 tarihli bir mikrobiyoloji eğitimi yorumunun üç yazarı, ChatGPT'yi (GPT-5.5) aşamalı bir sırayla yönlendirmiş ve platform ile sürümü, üstlendiği üç rolü — literatür sentezi, taslak yazımı, dil iyileştirmesi — adlandıran ve tüm içeriğin yazarlar tarafından gözden geçirildiğini, doğrulandığını ve onaylandığını, tam sorumluluğu yazarların üstlendiğini belirten bir beyan yayımlamıştır. Rol düzeyinde ayrıntı, okuyucunun yardımın kapsamını yargılamasını sağlar ve üst sınır mecraya aittir: bir yazarın ne kadar ileri gidebileceği derginin veya yayıncının politikasına bağlıdır, dolayısıyla aynı makale bir mecrada kabul edilebilir, diğerinde değil ([[academic-integrity|akademik dürüstlük]]) ([[ling-human-authors-reflections-scholarly-writing-ai-2026|Ling ve ark., 2026]]).
 
 ## Bağlantılar
 

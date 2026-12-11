@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T19:52:38-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-08"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -67,6 +67,8 @@ Yang ketiga adalah kapasitas. Dalam survei terhadap 412 pustakawan akademik di 3
 
 Pertanyaan pendiri literasi media mengasumsikan pembuat dengan tujuan. Deepfake, kloning suara, dan bot otomatis mematahkan asumsi itu dalam tiga cara: artefak mungkin tidak punya penulis manusia, audiens mungkin sintetis, dan niatnya mungkin optimasi untuk keterlibatan alih-alih persuasi oleh siapa pun.
 
+Pelanggaran keempat lebih senyap: orang di dalam bingkai mungkin bukan pilihan siapa pun. Prompt yang dilucuti gender tetap mengembalikan profesor laki-laki kulit putih bersetelan untuk permintaan kuliah generik di satu seminar media pascasarjana, dan permintaan akan seorang sarjana yang meneliti media mengembalikan pria Asia. Menyebutkan topiknya justru memperburuk: dengan tambahan "on feminism", sang sarjana menghilang dan gambarnya menjadi poster slogan. Literasi media karena itu memiliki objek representasional di samping provenans, sebab prompt tanpa penanda diisi dari distribusi pelatihan dan penghapusan datang sebagai gambar yang masuk akal alih-alih sebagai penolakan, yang menempatkan pembacaan default semacam itu di dalam [[ai-literacy|literasi AI]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **Argumen yang dipersonalisasi adalah model ancaman persuasi saat ini.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] mengacak 900 orang dewasa AS ke debat daring sepuluh menit melawan manusia atau GPT-4, dengan atau tanpa enam bidang demografis biasa. GPT-4 yang tidak dipersonalisasi secara statistik tak dapat dibedakan dari lawan manusia, sementara GPT-4 yang dipersonalisasi menaikkan peluang persetujuan sesudah debat sebesar 81,2% dan lebih persuasif pada 64,4% waktu. Peserta mengenali lawan AI pada sekitar tiga dari empat debat namun tetap bergeser lebih jauh ketika mereka percaya lawannya AI, sehingga deteksi sumber tidak berfungsi sebagai imunisasi. Manipulasinya tak terlihat dalam prosa: ukuran gaya nyaris tidak berbeda antar-kondisi, menempatkan keunggulan pada argumen mana yang dipilih alih-alih bagaimana argumen itu ditulis.
 
 Bukti kurikulum menunjukkan sekolah belum mengejar. Wawancara pakar menggambarkan [[teacher-education|pelatihan guru]] sebagai kendala pengikat alih-alih resistensi siswa, dan berargumen untuk pembingkaian [[critical-pedagogy|pedagogi kritis]] yang memperlakukan evaluasi sebagai praktik etis dan partisipatif alih-alih pelatihan alat. Laporan yang ditugaskan untuk media layanan publik menemukan penyediaan bagi usia 14–19 tahun condong ke keterampilan AI fungsional dan menjauh dari evaluasi kritis, meskipun meninjau lebih dari 40 kerangka dan mewawancarai 35 pakar ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
@@ -93,7 +95,7 @@ Instruktur dapat memperlakukan keluaran detektor sebagai bukti alih-alih putusan
 
 Perancang kurikulum dapat mempertahankan produksi dalam mata kuliah. Membuat media itulah yang membuat kritik menjadi konkret dalam studi yang ditinjau di sini, dan menghasilkan dengan AI hanya mendukungnya ketika siswa memeriksa pilihan yang dibuat alat untuk mereka.
 
-Menilai konstruk sebagai kinerja alih-alih sikap memindahkan titik lemah ke tempat yang terlihat. Dalam uji coba Code Craft delapan minggu dengan 28 mahasiswa Thailand, literasi digital naik dari 1,51 ke 2,82 pada [[rubrics|rubrik]] tiga titik, tetapi mengelola informasi rata-rata 1,92 dan mencipta informasi 2,05 berbanding 2,36 untuk berkomunikasi dan bekerja sama ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij dan Khlaisang, 2026]]). Skor terendah berada pada sisi produksi konstruk, tempat kursus yang berhenti pada pencarian dan evaluasi tidak pernah tiba.
+Menilai konstruk sebagai kinerja alih-alih sikap memindahkan titik lemah ke tempat yang terlihat. Dalam uji coba Code Craft delapan minggu dengan 28 [[undergraduate-education|mahasiswa]] Thailand, literasi digital naik dari 1,51 ke 2,82 pada [[rubrics|rubrik]] tiga titik, tetapi mengelola informasi rata-rata 1,92 dan mencipta informasi 2,05 berbanding 2,36 untuk berkomunikasi dan bekerja sama ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij dan Khlaisang, 2026]]). Skor terendah berada pada sisi produksi konstruk, tempat kursus yang berhenti pada pencarian dan evaluasi tidak pernah tiba.
 
 Pemimpin program dapat menempatkan pustakawan atau spesialis media di dalam alur kerja. Hasil pengajaran terkuat dalam literatur ini datang dari desain yang membangun konsultasi manusia di dalamnya alih-alih menawarkannya setelahnya.
 
@@ -101,7 +103,7 @@ Pengembang fakultas dapat menilai kapasitas staf sebelum jurusan menulis silabus
 
 ## Keterbatasan bukti
 
-Sebagian besar studi di sini kecil, [[self-report-measures|dilaporkan sendiri]], atau keduanya: 236 siswa dalam satu survei, 36 anak dalam satu intervensi, 412 pustakawan menilai diri sendiri. Visibilitas bibliometrik bukan praktik, dan penulis scientometrik mengatakan itu secara eksplisit. Tidak ada studi dalam korpus yang mengevaluasi kurikulum gabungan literasi informasi dan media, dan alat deteksi serta pemeriksa fakta yang direkomendasikan literatur praktik sebagian besar tidak terukur dalam sumber-sumber ini. Klaim bahwa verifikasi bertenaga AI meningkatkan hasil harus diperlakukan sebagai hipotesis desain sampai seseorang mengujinya terhadap kontrol.
+Sebagian besar studi di sini kecil, [[self-report-measures|dilaporkan sendiri]], atau keduanya: 236 siswa dalam satu survei, 36 anak dalam satu intervensi, 412 pustakawan menilai diri sendiri. Visibilitas bibliometrik bukan praktik, dan penulis scientometrik mengatakan itu secara eksplisit. Tidak ada studi dalam korpus yang mengevaluasi kurikulum gabungan literasi informasi dan media, dan alat deteksi serta pemeriksa fakta yang direkomendasikan literatur praktik sebagian besar tidak terukur dalam sumber-sumber ini. Klaim bahwa verifikasi bertenaga AI meningkatkan hasil harus diperlakukan sebagai hipotesis desain sampai seseorang mengujinya terhadap kontrol. Untaian kuasa-dan-perlawanan yang berdekatan dikembangkan pada [[critical-ai-literacy|literasi AI kritis]].
 
 ## Miskonsepsi Umum
 

@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:53:00-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Przyjście [[generative-ai|generatywnej SI]] — szerokiej rodziny obejmującej 
 
 **Nowy rodzaj zdolności.** Wcześniejsze systemy AIED modelowały poznanie i dostarczały ustrukturyzowaną instrukcję (tradycja Andersona). LLM-y realizują otwarte generowanie — tworzą eseje, wyjaśnienia, kod i dialog — co wysuwa na pierwszy plan sprawczość i kreatywność uczącego się (tradycja Paperta) w sposób, którego wcześniejsze ITS nie potrafiły. Dlatego obecny moment tak ostro rozpala napięcie między kontrolą a sprawczością: to samo narzędzie można wdrożyć jako korepetytor inteligentny następnej generacji (kontrolujący wyniki) albo jako twórczego współautora i partnera myślenia (wzmacniającego sprawczość).
 
-**Odwrócenie równania dostępu.** Historycznie spersonalizowane korepetycje były rzadkie i drogie; GenAI uczyniła adaptacyjne wsparcie jeden na jeden niemal darmowym i powszechnym — dramatycznie obniżając bariery dostępności i kosztu, które kształtowały wcześniejszy AIED. Wprowadziła jednak też nowe ryzyka: [[bias-mitigation|stronniczość algorytmiczną]], [[hallucination-risk|halucynacje]], nadzór, zbieranie danych i utratę kompetencji przez edukatorów.
+**Odwrócenie równania dostępu.** Historycznie spersonalizowane korepetycje były rzadkie i drogie; GenAI uczyniła adaptacyjne wsparcie jeden na jeden niemal darmowym i powszechnym — dramatycznie obniżając bariery dostępności i kosztu, które kształtowały wcześniejszy AIED. Wprowadziła jednak też nowe ryzyka: [[bias-mitigation|stronniczość algorytmiczną]], [[hallucination-risk|halucynacje]], nadzór, zbieranie danych i [[deskilling|utratę kompetencji]] przez edukatorów.
 
 **Odnowiona troska o kompetencje w zakresie SI i niewłaściwe korzystanie.** Era generatywnej SI uczyniła [[ai-literacy|kompetencje w zakresie SI]] pilnymi i przeformułowała debaty o [[academic-integrity|uczciwości akademickiej]] (wykrywanie kontra dialog), ożywiając zarazem długotrwałe obawy o automatyzację, standaryzację i zależność epistemiczną. To współczesne wyrazy pierwotnych napięć dziedziny.
 

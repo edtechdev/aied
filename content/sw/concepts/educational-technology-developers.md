@@ -2,6 +2,7 @@
 connected_resources: [playlab]
 title: Watengenezaji wa Teknolojia ya Elimu
 created: "2026-10-13T07:00:00-04:00"
+updated: "2026-12-10T22:25:00-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -10,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -61,6 +62,8 @@ Wadhifa pia unatofautiana na majirani zake. [[learning-design|Muundo wa kujifunz
 **Msingi wa ushahidi ni dhaifu zaidi ya inavyoonekana.** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] ilikagua meta-analyses 14 zinazodai kuwa AI inaboresha elimu na haikugundua yoyote inayothibitisha madai yake: zote mbili zaidi zilifafanua matibabu kama zana badala ya uingiliaji wa mbinu za kufundisha, 61% ya masudio 59 ya msingi yaliyothibitishwa yalikuwa na matatizo ya uhalali, heterogeneity ilikuwa juu kilipo ripotiwa, uchanganuzi wa moderator ulikuwa na nguvu kidogo, na upendeleo wa kuchapisha haukuthibitishwa kwa njia halali kamwe. [[meta-analysis-systematic-review|Meta-analysis]] iliyofutwa bado ilitajwa kama yenye mamlaka na 60% ya makala za baadaye yaliyochaguliwa. Kwa mtengenezaji, "AI inaboresha kujifunza" ni dai la kategoria ya bidhaa, si ingizo la ubuni.
 
 **Ripoti kutokuwa na uhakika na gharama kamili, si usahihi tu.** Kwa [[stanbkt-bayesian-knowledge-tracing|StanBKT]], hoja ya Bayesian hainunui chochote katika utabiri na inanunua kila kitu katika uwezo wa kusema ni athari zipi zilikuwa za kujiamini. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] inaripoti upunguzaji wa urejeshaji, [[llm-training-and-fine-tuning|mafunzo ya kina]] yanayozingatia quantization, VRAM, nishati kwa kila swali na [[hallucination-risk|uzushi]] uliopimwa dhidi ya nyenzo wazi zilizorejeshwa — pamoja na onyo la waandishi wenyewe kwamba mfumo sio mwalimu aliyehakikishwa. Huo ni nidhamu ya [[ai-ed-evaluation|tathmini]] inayofanya dai la utekelezaji liwe na kutafsirika.
+
+**Wastani wa kichwa unaweza kuficha hatua ambamo mfano ulishindwa.** GRACE inafunga uti wa mgongo uliopo wa grafu ya [[cognitive-diagnosis|utambuzi wa kiakili]] ndani ya sasisho la kuendelea: kila embedding ya nodi ya vipimo 128 hugawanyika katika nusu ya kipekee kwa hatua na nusu ya jumla kwa hatua, hivyo idadi ya vigezo na hifadhi ya [[learning-analytics|uchanganuzi wa kujifunza]] kwa kila huluki hubaki thabiti wanafunzi na mazoezi mapya yanapofika. Ilishinda urekebishaji usio na uangalifu kwenye sehemu nyingi za jozi za dataset–uti wa mgongo (AUC 0.7108 dhidi ya 0.7046 kwenye ASSIST-17), lakini mafunzo upya kamili bado yalishinda kwa ubora wa upangaji katika mipangilio mingi, na wastani wa usahaulifu uliotiwa sahihi ulikuwa hasi kila mahali — GRACE ilipoteza usahihi wa hatua za awali zaidi ya fine-tuning kwenye ASSIST-17 (AF-ACC −0.2093 dhidi ya −0.1654). Toa vipimo kwa kila hatua ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu na wenzake, 2026]]).
 
 ## Kubuni pamoja na walimu na wanafunzi
 

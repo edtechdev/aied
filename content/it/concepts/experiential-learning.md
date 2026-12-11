@@ -6,8 +6,8 @@ pedagogy: [active-learning, embodied-learning, experiential-learning, project-ba
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-updated: "2026-11-22T12:30:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - Il ciclo di Kolb descrive l'imparare facendo: esperienza concreta, riflessione, osservazione, concettualizzazione, poi sperimentazione attiva. Pensa a un'abilità che hai davvero imparato. Ha seguito quel ciclo — e una sola lezione avrebbe potuto produrre la stessa profondità?
 - L'apprendimento esperienziale è spesso l'impostazione predefinita nell'educazione su IA, cybersecurity e robotica, dove gli studenti imparano lavorando con strumenti reali. Qual è l'argomento per cui la pratica applicata e pratica chiude il divario teoria-pratica che le lezioni lasciano aperto?
-- Alcuni approcci esperienziali usano ora assistenti di IA all'interno di laboratori virtuali e robot simulati. Quando l''esperienza' stessa è simulata o assistita dall'IA, è ancora genuinamente esperienziale — o l'assenza di conseguenze reali cambia ciò che si impara?
+- Alcuni approcci esperienziali usano ora assistenti di IA all'interno di [[virtual-labs|laboratori virtuali]] e robot simulati. Quando l''esperienza' stessa è simulata o assistita dall'IA, è ancora genuinamente esperienziale — o l'assenza di conseguenze reali cambia ciò che si impara?
 - Quando avete visto 'imparare facendo' non produrre apprendimento? Quali condizioni — riflessione, feedback, un problema reale — sembrano necessarie affinché l'esperienza insegni davvero?
 
 ## Introduzione
@@ -67,6 +67,8 @@ diversi studi inclusi riportano un ridotto schizzo esplorativo e un graduale pro
 non devono significare maggiore profondità iterativa, e gli studenti possono perdere gli incontri col fallimento e coi vincoli materiali che rendono il lavoro pratico
 educativo. Coerentemente con ciò, il solo [[prompt-engineering|prompting]] non ha elevato la [[creativity|creatività]] nel lavoro esaminato, mentre le operazioni multi-step
 (generare, modificare, selezionare) l'hanno fatto — collocando ancora una volta l'apprendimento nel giudizio di chi apprende anziché nella generazione.
+
+L'ordine regge dove il costrutto è l'empatia: su tre modi di insegnarla a studenti di master, il role-play reale con sedie a rotelle e tute dell'invecchiamento ha prodotto il guadagno pre–post più ampio, la VR è venuta dopo, e un esercizio puramente dialogico con una persona ChatGPT è arrivato ultimo ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Anche il tempo di esposizione diminuiva nello stesso ordine, cosa che gli autori ammettono lascia il confronto confuso.
 
 L'apprendimento esperienziale si collega all'[[active-learning|apprendimento attivo]], all'[[project-based-learning|apprendimento basato su progetti]], all'[[embodied-learning|apprendimento incarnato]], alla [[simulation|simulazione]], all'[[educational-robotics|robotica educativa]] e alla preparazione professionale per l'[[higher-ed|istruzione superiore]].
 

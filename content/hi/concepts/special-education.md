@@ -1,10 +1,10 @@
 ---
 title: "विशेष शिक्षा"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:00:58-05:00"
 type: concept
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -58,6 +58,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 **AI-निर्मित हस्तक्षेप सामग्री को केवल समीक्षा नहीं, बल्कि निर्माण-पूर्व नियंत्रणों की आवश्यकता है।** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] ने पाया कि अभ्यासी ने सह-डिज़ाइन किए गए Social Story उपकरण को अत्यधिक उपयोगी (SUS 86.8) बताया, फिर भी उसकी छवियों को आम तौर पर पश्चिमी बताया और उसके व्यवहार ट्रैकर को लक्ष्य-संबद्ध नैदानिक निर्णय से बेमेल बताया — ये बाधाएँ जो वे निर्माण से पहले ही निर्धारित करना चाहते थे।
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] संवाद के बजाय सामग्री से शुरू करते हैं: एक विज़न-भाषा मॉडल Shoebox Tasks की तस्वीरें पढ़ता है, जिन्हें इस तरह बनाया गया है कि लक्ष्य वस्तुओं में दिखाई दे, और उन्हें एक योजना में बदल देता है जिसे एक Nao ह्यूमनॉइड निष्पादित या प्रदर्शित करता है, छह कार्यों में योजना सटीकता की रिपोर्ट करता है और कोई शिक्षार्थी डेटा नहीं।
+- **रणनीति-निर्देश मॉडल-लिखित अनुच्छेदों तक स्थानांतरित होता है।** चार दिव्यांग हाई-स्कूल छात्र SRSD निर्देश के बाद विषय-पहचान और प्रमाण-उद्धरण पर लगभग 28 प्रतिशत से 98 प्रतिशत से ऊपर पहुँचे, और AI-जनित अनुच्छेदों पर प्रदर्शन प्रकाशित अनुच्छेदों के बराबर रहा ([[disciplinary-literacy-srsd-ai-generated-texts-2026|पार्ड्यू और बीच (2026)]])।
 - **चुनौतीपूर्ण व्यवहार वहाँ है जहाँ ट्यूटर [[benchmark|बेंचमार्क]] रुक जाते हैं।** विशेष-शिक्षा और शैक्षिक-मनोविज्ञान साहित्य से लिए गए 923 मामला-आधारित संवादों में से 11 मॉडलों में सर्वश्रेष्ठ ने खुले-अंत मामलों के 55.8% और दीर्घकालिक योजनाओं के 43.3% में प्रलेखित हस्तक्षेप संतुष्ट किया ([[tutor-case-bench-challenging-behaviors-2026|Park एट अल. (2026)]])।
 
 ## विशेष-शिक्षा प्रशिक्षकों के लिए निहितार्थ
@@ -70,6 +71,10 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **ज्ञान-मूल्यात्मक हाशियेकरण के विरुद्ध सतर्क रहें।** [[genai-minoritized-knowledges-disability|आलोचनात्मक दृष्टिकोण]] चेताते हैं कि पश्चिमी-केंद्रित प्रशिक्षण डेटा दिव्यांगता-केंद्रित ज्ञान को हाशिये पर धकेल सकता है — [[equity-in-ai-education|समानता]] के साथ-साथ ज्ञान-मूल्यात्मक न्याय के लिए AI सामग्री और उपकरणों का ऑडिट करें।
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] ने IEP-लक्ष्य वाला AI अध्ययन दोहराया और पाया कि औसत लाभ प्रतिभागी-भीतर मॉडल में टिका नहीं, और ChatGPT तथा मानव रेटिंग के बीच सहमति खराब रही, जो इस बात की चेतावनी है कि AI-प्रारूपित लक्ष्यों को मानव-लिखित लक्ष्यों के समतुल्य न माना जाए।
+
+**सबसे पहले एजेंट जुड़ाव बदलता है, और कभी-कभी वही एकमात्र बदलाव होता है।** डेनमार्क की एक विशेष-शिक्षा कक्षा के आठ न्यूरोडायवर्जेंट छात्रों ने एक गणित सत्र के लिए जनरेटिव एजेंट का उपयोग किया, ऐप-भीतर घटनाएँ दर्ज कीं, और बारह-वस्तु वाली प्रश्नावली का उत्तर दिया, बिना किसी नियंत्रण शर्त और बिना किसी सीख-माप के ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|गोर्चिका और खालिद, 2026]])। छात्र लंबे समय तक कार्य पर टिके रहे और अधिक बार सहायता माँगी। ध्यान में रखने योग्य डिज़ाइन-टिप्पणी यह है कि विषम समूह के लिए, नेटवर्क या फ़ॉर्मेट विफलता के तहत एजेंट की नाज़ुकता एक सुगम्यता-गुण है, कोई इंजीनियरिंग झुंझलाहट नहीं।
+
+**AI को सिखाएँ, केवल उससे सहायता न लें।** एक छोटे गैर-कक्षायी अध्ययन में, एक समावेशी उत्तर-माध्यमिक कार्यक्रम के IDD वाले दस युवा वयस्कों ने LLM-संचालित रोबोट को एक सिखाने योग्य साथी माना, निर्देश समायोजित किए और विफल होने पर पर्यावरणीय संकेतों का उपयोग किया ([[jin-neurodivergent-teachers-llm-robot-2026|जिन एट अल., 2026]])। संक्रमण और विशेष-शिक्षा कार्यक्रमों के लिए डिज़ाइन निहितार्थ यह है कि ऐसी भूमिकाओं का परीक्षण किया जाए जो सीखने वाले की एजेंसी बनाए रखें, और साथ ही उन परिणामों को मापा जाए जिन्हें अध्ययन ने एकत्र नहीं किया।
 
 ## सामान्य भ्रांतियाँ
 

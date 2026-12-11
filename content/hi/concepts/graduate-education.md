@@ -1,14 +1,14 @@
 ---
 title: "स्नातकोत्तर शिक्षा"
 created: "2026-11-20T18:49:23-05:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-19T10:16:37-05:00"
+source_updated: "2026-11-22T12:10:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:

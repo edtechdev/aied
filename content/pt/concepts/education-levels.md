@@ -1,7 +1,7 @@
 ---
 title: "Níveis de ensino"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 O campo de metadados `level` nomeia a faixa de ensino sobre a qual uma fonte trata — faixas, e não idades: **educação infantil**, **ensino fundamental I**, **ensino fundamental II**, **ensino médio**, **K-12**, **ensino superior**, **graduação**, **pós-graduação**, **aprendizagem de adultos**, **educação especial**. Algumas nomeiam uma etapa da escolarização, duas nomeiam as metades muito diferentes do estudo universitário, e duas nomeiam uma [[learners|população de quem aprende]] em vez de uma etapa. Uma fonte pode carregar várias faixas ao mesmo tempo. A educação de professores não é uma faixa: é um campo profissional, marcado sob [[discipline-specific-aied|disciplina]] porque atravessa a graduação e a pós-graduação (formação inicial) e o K-12 e a aprendizagem de adultos (formação continuada).
 
-As páginas de faixa fazem o trabalho profundo e pertencem a qualquer leitura do campo. Dentro dos anos escolares: [[early-childhood-elementary-ai-education|educação infantil e anos iniciais]] (pré-escola e os primeiros anos), [[primary-education|ensino fundamental I]] (aproximadamente dos 5 aos 11 anos) e [[secondary-education|ensino médio]] (ensino fundamental II e ensino médio juntos), com [[k-12]] reunindo os achados transversais. Dentro do estudo universitário: [[higher-ed|ensino superior]] como guarda-chuva, [[undergraduate-education|graduação]] para o trabalho de curso sob julgamento externo e [[graduate-education|pós-graduação]] para orientação, formação em pesquisa e programas profissionais. Fora das duas escadas: [[adult-learning|aprendizagem de adultos]], [[vocational-education|educação profissionalizante]], [[special-education|educação especial]] e [[teacher-education|educação de professores]].
+As páginas de faixa fazem o trabalho profundo e pertencem a qualquer leitura do campo. Dentro dos anos escolares: [[early-childhood-elementary-ai-education|educação infantil e anos iniciais]] (pré-escola e os primeiros anos), [[primary-education|ensino fundamental I]] (aproximadamente dos 5 aos 11 anos) e [[secondary-education|ensino médio]] (ensino fundamental II e ensino médio juntos), com [[k-12]] reunindo os achados transversais. Dentro do estudo universitário: [[higher-ed|ensino superior]] como guarda-chuva, [[undergraduate-education|graduação]] para o trabalho de curso sob julgamento externo e [[graduate-education|pós-graduação]] para orientação, formação em pesquisa e [[professions-education|programas profissionais]]. Fora das duas escadas: [[adult-learning|aprendizagem de adultos]], [[vocational-education|educação profissionalizante]], [[special-education|educação especial]] e [[teacher-education|educação de professores]].
 
 ## O que distingue uma faixa de outra
 

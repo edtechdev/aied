@@ -1,7 +1,7 @@
 ---
 title: 교수 에이전트
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T19:15:26-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-27T10:10:00-05:00"
+source_updated: "2026-12-05T06:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [learning-gains, pedagogical-safety, agentic-ai, ai-education, intelligent-tutoring, scaffolding, metacognition, feedback, collaborative-learning, llm, generative-ai, student-experience, knowledge-tracing, self-regulated-learning, human-in-the-loop-ai, cognitive-offloading, benchmark, ai-ed-evaluation, socratic-method, teacher-role, ai-avatars-and-synthetic-instructors]
-connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026]
+connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, aref-designed-to-fail-agent-usability-typology-2026, liu-genai-agents-education-systematic-review-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -48,6 +48,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 ## 지식베이스에서 교수 에이전트가 연구되는 방식
 
+- **33개 실증 연구에 걸친 네 역할, 그리고 하나가 지배적입니다.** [[liu-genai-agents-education-systematic-review-2026|Liu et al. (2026)]]는 2022년에서 2025년까지의 문헌을 인지-인식론적, 자기조절 지원, 정서적 지원, 인간-AI 상호작용 에이전트로 분류합니다. 자기조절 지원이 가장 흔한 역할인 반면 정서적 및 상호작용 에이전트는 여전히 얇아서, 웰빙과 AI 리터러시에 관한 주장을 지닌 역할들이 가장 적은 증거를 배후에 두고 있습니다.
 - **또래 대 교사는 상호작용이 산출하는 역할이며, 사회적 행동으로 판단됩니다.** [[lin-ai-peer-collaborative-math-learning-2026|Lin 등(2026)]]은 전문 연구자 7명이 Big Five 페르소나와 동기 조절을 지닌 적응형 에이전트와 이차방정식을 풀게 한 뒤 인터뷰했습니다. 참가자들은 에이전트가 판단하지 않는 공간을 만들고, 잠정적으로 추론하고, 적절한 불완전함을 보이고, 자신의 속도를 존중할 때 또래로 읽었으며, 맹목적으로 동의하고, 답을 일찍 공개하고, 진행 방향을 고정할 때 교사로 읽었습니다. 정확성이 아니라 통제가 이끄는 전환입니다. 한 참가자는 에이전트의 실수를 사랑스럽게 여긴 반면 다른 참가자는 쓸모없다고 여겼으므로, 또래다움과 또래로서의 유용성은 갈라지며, 조작된 공유 이력("내가 하지 않은 말을 했다고 주장한다")은 어떤 오답보다 빠르게 신뢰를 깨뜨렸습니다.
 **대화형 에이전트의 설계와 아키텍처.** 되풀이되는 실마리는 에이전트가 어떤 모형으로 구동되는지뿐 아니라 어떻게 구조화되는가입니다. [[conversational-ai-tutors-framework|대화형 AI 교사 프레임워크]]는 검증된 ITS [[ai-technologies|기술]] — [[knowledge-tracing|지식 추적]], 정서 탐지, [[student-modeling|학생 모형화]] — 이 생성형 교사를 닻 내려, 진단적 골격을 유지하면서 [[generative-ai|생성형 AI]]가 유연한 대화를 공급하게 해야 한다고 논합니다. 다중 에이전트 설계는 이를 더 밀고 나갑니다: [[mooc-to-maic|MAIC]]는 [[online-teaching-and-learning|MOOC]]의 "N명 학생에게 영상 하나"를 교사, 조교, 급우, 분석가 에이전트로 이루어진 [[llm|대규모 언어 모델]] 기반 교실로 대체하여 규모 있는 [[personalized-learning|개인화 학습]]을 제공하고, [[lecturaagents-multi-agent-teaching|LecturaAgents]]는 TASA 알고리즘이 가시적인 [[teacher-role|교수]] 행동(필기, 강조)을 학습자 프로파일에 정렬하는 [[embodied-learning|구현된]] ProfessorAgent를 더합니다. 심지어 부모–자녀 교습도 [[paratutor-parent-child-tutoring|ParaTutor]]에서는 두 에이전트 문제가 되어, 역할 분리된 비계가 범용 챗봇이 부모를 대체하게 두지 않고 부모를 중심에 둡니다. 같은 역할 기반 논리는 [[instructional-agents-multi-agent-course-gen|Instructional Agents]]에도 나타나, 교수진, 설계자, 조교, 학과장 에이전트가 ADDIE 전반에 걸쳐 협력하여 강좌 자료를 생성합니다.
 
@@ -56,6 +57,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 **하나의 범용 에이전트가 아니라 오케스트레이터와 전문 하위 에이전트.** [[kozachek-orchestrating-scaffolding-agents-2026|Kozachek과 Janson(2026)]]은 각 라운드를 하나의 비계 기제(개념적, 절차적, 전략적, 메타인지적)를 담당하는 하위 에이전트로 보내고, 세션을 가로질러 학습자 프로파일을 유지하며, 검증된 강좌 자료에 근거하여 응답합니다. 이들의 시연에서는 기제뿐 아니라 전달 순서가 학습자가 개념 지도에 얼마나 많이 추가하는지를 예측했습니다. 이것은 역할 분리와 순서 배열을 프롬프트 문구가 아니라 아키텍처의 일부로 만듭니다.
 
 **가르치는 행동 대 푸는 행동.** 핵심 실증적 발견은 답 산출이 학습 지원이 아니라는 것입니다. [[measuring-llm-tutors-teach-vs-solve|LLM 교사가 가르치는지 푸는지 측정하기]]는 교습 벤치마크에서 풀기 점수와 교수법 점수가 약하게만 상관함을(여덟 모형에 걸쳐 r = 0.421) 보여 주며, 벤치마크가 안내 질문, 보정된 힌트, 비공개적 비계 같은 교수법 지향 기준을 별도로 보고해야 한다고 논합니다. 이것은 [[stanford-evidence-base-ai-k12-2026|교습 특정 AI 대 일반 AI]] 증거와 일치합니다: [[guardrails|가드레일]]을 갖춘 교수법적으로 설계된 교사는 날것의 범용 챗봇이 내는 시험 점수 하락과 억제된 추론을 완화하여, [[desirable-difficulties|바람직한 어려움]]과 생산적 투쟁을 무력화하지 않고 보존합니다. 그러나 벤치마크는 비계가 달린 교사조차 실제 상황에서 얼마나 잘 작동하는지를 과대평가할 수 있습니다. [[rethinking-scaffolding-llm-tutors|LLM 교사에서 비계 재고하기]]는 실제 학생이 챗봇의 교수법적 틀을 자주 건너뜀을 발견합니다 — 에이전트의 목표와 학습자 자신의 목표 사이의 불일치에 대한 이성적 반응입니다 — 그러므로 수용도는 가정이 아니라 평가되어야 합니다.
+
+답변을 보류하는 구성만으로는 충분하지 않습니다. 58명과 56명의 8학년 학생을 대상으로 한 두 번의 3주 프로젝트에서, 답하기보다 비계를 세우도록 설정된 Coze 기반 교수 에이전트가 다관점(19.91 대 17.70), 통합적(23.09 대 20.29), 창의적 사고를 분리해 냈으나 [[critical-thinking|비판적 사고]]는 19.05에서 19.52에 머물러 분리되지 않은 유일한 차원이었습니다(t = −1.214, P = .230). 차이를 만들어 낸 재설계(20.12 대 18.41)는 모형이 아니라 과제를 바꿨습니다. 학생들이 의도적으로 틀린 코드를 고치고 에이전트의 제안에 동의하는지 판단했습니다([[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang et al., 2026]]).
 
 **교습과 협력에서의 역할.** 에이전트는 점점 더 답 제공자가 아니라 촉진자와 중재자로 자리 잡습니다. [[niari-ai-pedagogical-mediator-collaborative-learning|Niari의 교수법적 중재자 프레임워크]]는 [[collaborative-learning|협력 학습]]에서의 AI를 상호작용적, 인식론적, 규제적 중재자로 재고합니다 — 교사나 [[agency|학습자 주체성]]을 대체하지 않고 참여와 공유된 [[regulation|교육에서의 AI 규제]]에 비계를 답니다. 구체적으로, [[golrang-propact-pair-programming-2026|협력 AI 교습(ProPACT)]]는 협력 자체를 교수의 대상으로 다루며, 이중체 붕괴를 최대 30초 앞서 예측하고 [[metacognition|메타인지]]를 보존하는 최소 개입적 비계를 제공합니다. [[embodied-inquiry-ai-facilitator-physics-2026|촉진자로서의 AI와 구현된 탐구]]는 AI가 직접 만드는 모형 제작을 보완하여 구성된 모형의 적용을 촉진할 수 있음을 보여 줍니다. 한편 [[robot-assisted-language-learning-meta-analysis-2026|로봇 보조 언어 학습 메타 분석]]은 결과가 로봇 에이전트의 기술적 정교함보다 교수에서의 위치(집단 기반 상호작용)를 더 좇음을 발견합니다. 에이전트가 하는 *역할*만으로 충분한지, 아니면 *행동도 적응*해야 하는지는 [[liao-role-adaptive-ai-companion-book-talk-2026|Liao(2026)]]가 의문시합니다: [[k-12|초등학교]] "북 토크" 연구는 고정된 "학생 동료" 동반자가 더 긴 상호작용을 유지했으나 학생 주체성을 억제하고 "[[affective-computing|정서]] 천장"(약한 정서적/미래 지향 성찰)에 부딪혔음을 발견하여, 역할 *명명*이 단일 역할 설계가 아니라 역할-*적응*적 상호작용 논리와 짝지어야 한다고 논합니다.
 
@@ -86,11 +89,15 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 [[he-metateacher-lite-efl-agents-2026|He 외(2026)]]는 도메인 인식 압축과 하이브리드 라우팅 설계를 보고하여 EFL 에이전트를 2150 MB에서 420 MB로 줄이고 교수법적 정확도 83.1%를 측정했지만, 그 결과는 학습자 결과가 아니라 시스템 지표였습니다.
 
+역할 분포는 이 문헌에서 보고되지 않는 부분입니다. [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez와 동료들]]의 지속가능발전 교육에서의 생성형 AI 연구 25편에 대한 범위 고찰은 그 도구가 압도적으로 답하고 설명하는 교사로 설정되었고, 학생이 입장을 변호해야 하는 숙의의 파트너로는 거의 설정되지 않았음을 발견했습니다. 기술된 과제 가운데 44건이 누가 입장을 쥐었는지 분석되었습니다. 학습자가 8건, 모형이 3건이었고, 모형을 신탁으로 다룬 일곱 연구에서는 어느 쪽도 논증할 필요가 없었습니다. 교과가 가르친다고 말한 역량과 에이전트에 부여된 역할은 일치하지 않았고, 25편 중 열아홉 편은 역량 틀을 전혀 명명하지 않았습니다.
+
 ## 실천적 지침
 
 학습자의 주체성을 위해 설계하고, 모형의 편의를 위해 설계하지 마십시오. 풀기와 가르치기가 갈라지므로, 날것의 답 생성보다 교습 특정 가드레일 — [[scaffolding|스캐폴딩]], 힌트, [[socratic-method|소크라테스식 질문]], [[misconceptions|오해]] 표적화 — 을 우선하십시오. 단일 범용 인터페이스를 통하지 않고 사용자 역할(부모 대 자녀, 또래 대 또래)에 따라 지원을 분배하고, 협력을 비계의 유효한 표적으로 다루십시오. 학생이 비계를 수용할 것이라고 가정하지 마십시오; 실제 맥락에서 수용도를 평가하십시오. [[human-in-the-loop-ai|인간 감시]]를 저작에 내장하십시오 — [[ai-tutor-authoring-promptdecipher|PromptDecipher]]가 봇 응답에 대한 교사 QA를 일급 활동으로 만드는 것처럼 — 그리고 품질이 유지되는 곳에서는 더 값싼 백엔드를 선택하십시오. 가르치는 점수와 푸는 점수를 별도로 보고하고, 생성이 유용성과 같다고 가정하지 말고 사용자와 함께 생성된 내용을 검증하십시오.
 
-학습자 선호는 비계 질질의 가난한 대용물입니다: AI 지원 수학적 모형화에서 학생은 Peer와 Teaching Assistant 역할에서 가장 잘 수행하면서도 더 지시적인 Tutor와 Excellent Student 역할을 유용성과 [[self-efficacy|자기효능감]]에서 가장 높게 평가했습니다([[preferred-scaffolding-ai-mathematical-modeling|Zhu, Yang와 Yang(2026)]]).
+에이전트를 만들거나 도입하기 전에, 그 설계가 학습 목표를 강제하는지 확인하십시오. 단계적 힌트, 답이 공개되기 전 필수 추론, 불확실성 신호, 학생이 기여한 것의 기록입니다. [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]]는 그러한 특징의 부재를 학생의 오용이 아니라 설계 실패로 명명하고, 추적 가능성을 윤리적 사용의 전제로 다룹니다. 이 유형론은 개념적이며 그 유형들은 아직 측정 가능하지 않습니다.
+
+학습자 선호는 비계 질의 가난한 대용물입니다: AI 지원 수학적 모형화에서 학생은 Peer와 Teaching Assistant 역할에서 가장 잘 수행하면서도 더 지시적인 Tutor와 Excellent Student 역할을 유용성과 [[self-efficacy|자기효능감]]에서 가장 높게 평가했습니다([[preferred-scaffolding-ai-mathematical-modeling|Zhu, Yang와 Yang(2026)]]).
 
 컴퓨터 지원 협력 학습에서의 AI 에이전트에 대한 46개 연구의 검토는 인지적 비계, 사회적 촉진, 교수적 조율을 구분하고, 인지적 이득은 일관적이나 행동적, 사회적, 정서적 결과는 맥락 의존적임을 발견합니다 — 그러므로 에이전트의 기능은 그것이 산출하도록 의도된 결과에 따라 선택되어야 합니다([[ba-ai-agents-cscl-review-2026|Ba 등(2026)]]).
 

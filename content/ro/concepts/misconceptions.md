@@ -1,9 +1,9 @@
 ---
 title: Concepții greșite despre IA
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:17-05:00"
 translation_of: "concepts/misconceptions"
-source_updated: "2026-12-02T12:30:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
@@ -16,7 +16,7 @@ connected_faqs: [addressing-common-misconceptions-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -44,7 +44,7 @@ Concepțiile greșite despre IA contează pentru că sunt precursorul cognitiv a
 
 ## Ce sunt concepțiile greșite despre IA
 
-Aici, o concepție greșită nu este simpla ignoranță a modului în care funcționează un model — ea este o credință deținută activ, adesea auto-întăritoare, care produce erori sistematice în felul în care studenții interacționează cu IA. Ele sunt direct analoage concepțiilor greșite de domeniu studiate în [[learning-sciences|știința învățării]]: stabile, plauzibile și rezistente la corectare până când sunt confruntate. Corectarea lor este un scop central al educației pentru [[ai-literacy|alfabetizarea în IA]] și [[trust-calibration|calibrarea încrederii]].
+Aici, o concepție greșită nu este simpla ignoranță a modului în care funcționează un model — ea este o credință deținută activ, adesea auto-întăritoare, care produce erori sistematice în felul în care studenții interacționează cu IA. Ele sunt direct analoage concepțiilor greșite de domeniu studiate în [[learning-sciences|știința învățării]]: stabile, plauzibile și rezistente la corectare până când sunt confruntate. Corectarea lor este un scop central al educației pentru [[ai-literacy|alfabetizarea în IA]] și [[trust-calibration|calibrarea încrederii]]. În sălile de informatică ele iau forme concrete: dintre 145 de studenți la informatică, 56,6% aveau o credință greșită despre motivul pentru care completarea de cod eșuează, iar 29 credeau că instrumentul recuperează codul stocat al altor utilizatori ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Concepții greșite frecvente în contexte academice
 

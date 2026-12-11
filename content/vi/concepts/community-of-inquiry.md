@@ -8,9 +8,9 @@ technology: [generative-ai]
 level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:41:17-05:00"
 translation_of: "concepts/community-of-inquiry"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -61,7 +61,7 @@ GenAI làm lung lay giả định rằng các chỉ báo của sự hiện diệ
 
 Một tổng quan phạm vi 21 nghiên cứu phát hiện bằng chứng không đồng đều trên ba sự hiện diện: sự hiện diện xã hội được xem xét ở 13 nghiên cứu, nhận thức ở 10, và giảng dạy chỉ ở 5, và mọi nghiên cứu về sự hiện diện giảng dạy đều xem xét nó cùng với một sự hiện diện khác. Sự hiện diện nhận thức tập trung ở khám phá và tích hợp, giải quyết là ít rõ nhất, và các thiết kế thảo luận hay dựa trên nhiệm vụ gắn với sự hiện diện nhận thức trong khi các tác tử sư phạm và những thiết kế biểu đạt xã hội gắn với sự hiện diện xã hội ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
 
-Bằng chứng mạng lưới thực nghiệm giờ đây nằm dưới những khẳng định này: trong một bán thực nghiệm nơi 63 sinh viên đại học Trung Quốc (33 có, 30 không có chatbot GPT-4o mini) chú giải các bài đọc chia sẻ trên CollaboRead qua năm nhiệm vụ hàng tuần. [[network-analysis|Phân tích mạng lưới tri thức luận]] cho thấy lớp được hỗ trợ gắn sự hiện diện xã hội với tích hợp và giải quyết trong khi lớp đối chứng gắn sự hiện diện xã hội với kích hoạt và khám phá (trục X U = 25.00, p = 0.01, r = 1.00; trục Y U = 13.00, p = 1.00, r = 0.04). Mức tham gia nhận thức và cảm xúc [[self-report-measures|tự báo cáo]] cao hơn ở lớp được hỗ trợ. Các sự hiện diện sau đó tách ra bên trong điều kiện chứ không phải giữa các điều kiện: các nhóm thành tích cao khởi xướng 1407 yêu cầu phản hồi trên 2319 chú giải (60.7%) so với 737 trên 2167 (34.0%) ở nhóm thành tích thấp, nhóm này ở lại trong một vòng tự quy chiếu và khai thác giàn giáo một cách yếu ớt.([[genai-social-annotation-epistemic-network-analysis-2026|Pan và cộng sự, 2026]])
+Bằng chứng mạng lưới thực nghiệm giờ đây nằm dưới những khẳng định này: trong một bán thực nghiệm nơi 63 [[undergraduate-education|sinh viên đại học]] Trung Quốc (33 có, 30 không có chatbot GPT-4o mini) chú giải các bài đọc chia sẻ trên CollaboRead qua năm nhiệm vụ hàng tuần. [[network-analysis|Phân tích mạng lưới tri thức luận]] cho thấy lớp được hỗ trợ gắn sự hiện diện xã hội với tích hợp và giải quyết trong khi lớp đối chứng gắn sự hiện diện xã hội với kích hoạt và khám phá (trục X U = 25.00, p = 0.01, r = 1.00; trục Y U = 13.00, p = 1.00, r = 0.04). Mức tham gia nhận thức và cảm xúc [[self-report-measures|tự báo cáo]] cao hơn ở lớp được hỗ trợ. Các sự hiện diện sau đó tách ra bên trong điều kiện chứ không phải giữa các điều kiện: các nhóm thành tích cao khởi xướng 1407 yêu cầu phản hồi trên 2319 chú giải (60.7%) so với 737 trên 2167 (34.0%) ở nhóm thành tích thấp, nhóm này ở lại trong một vòng tự quy chiếu và khai thác giàn giáo một cách yếu ớt.([[genai-social-annotation-epistemic-network-analysis-2026|Pan và cộng sự, 2026]])
 
 Thay vì một công cụ, một đối tác đối thoại, hay một "sự hiện diện thứ tư" mang tính suy đoán, GenAI được hiểu đúng nhất như một **điều kiện tri thức luận** — một ảnh hưởng lan tỏa tái cấu hình cách các sự hiện diện được thực thi, diễn giải, làm chứng cứ và quản trị thông qua cả những đầu ra hữu hình lẫn những logic vô hình về dữ liệu huấn luyện, thuật toán và nền tảng.
 

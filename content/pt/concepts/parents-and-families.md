@@ -1,7 +1,7 @@
 ---
 title: Pais e famílias
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ O que uma criança consegue fazer com uma ferramenta em uma dada idade é uma qu
 ## Os pais como coeducadores em casa
 
 A evidência de desenho mais clara sobre tutoria em casa vem de [[paratutor-parent-child-tutoring|Luo et al. (2026)]], que construíram o ParaTutor para o contexto chinês de tutoria domiciliar após um estudo [[formative-assessment|formativo]] sobre como os pais ajudam com problemas de palavras da matemática. Esse trabalho formativo identificou falhas recorrentes: os pais têm dificuldade de entender a estrutura do problema, frequentemente carecem do conhecimento de conteúdo para apoiá-la, e esbarram em dificuldades de comunicação que quebram a compreensão compartilhada. A resposta de desenho foi a separação de papéis — os pais recebiam orientação de tutoria por chatbots [[agentic-ai|multiagentes]], enquanto as crianças recebiam ancoragem visual para o próprio problema, com apoio condicionado por fases para impedir que as díades pulassem para as respostas. Em uma avaliação com 23 díades de pai e filho (crianças de 10 a 12 anos) em quatro condições, a assistência genérica de [[llm|LLM]] tendeu a deslocar o papel do pai, enquanto a interface com papéis separados manteve os pais entregando e adaptando o apoio, com as crianças permanecendo no raciocínio. A implicação dos autores é específica ao contexto: na [[math-education|educação em matemática]], onde a precisão do modelo é limitada, as crianças não deveriam interagir com o modelo de forma independente.
+
+Um estudo de análise de aprendizagem voltado à família acrescenta a dimensão da representação dos dados. Em oficinas de desenho e entrevistas com 16 estudantes do ensino fundamental II e 10 cuidadores, os cuidadores queriam informações de progresso ligadas a uma decisão concreta de apoio, e não uma barra de domínio nua. Os estudantes queriam controle sobre quando o envolvimento do cuidador era ativado, e nove dos 16 questionaram se as mensagens motivacionais geradas pelo sistema eram escritas por IA e acharam o texto inautêntico como voz de um pai ou mãe ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). A lição de desenho é que compartilhar dados com uma família não é o mesmo que intervir: visibilidade e controle precisam ser separados.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong e Low (2026)]] tratam a família como um ator processual, e seus resultados são tanto sobre comportamento familiar quanto sobre tutoria. Seu [[rct|ensaio randomizado]] com o Conselho Escolar do Distrito de Toronto colocou tutores virtuais humanos sobre a prática do Khan Academy para estudantes com dificuldades do 4º ao 8º ano. No Ano 1, apenas cerca de 45% dos estudantes indicados por [[teacher-role|professores]] compareceram a ao menos uma sessão, com famílias se perdendo em cada passagem de bastão: convite, interesse, criação de conta em uma [[edtech-platform|plataforma de terceiros]], pareamento, comparecimento. No Ano 2, convidar as famílias diretamente por meio de seu próprio professor para um horário semanal fixo e cuidar da matrícula e do agendamento em nome da família elevou a adesão à primeira sessão para 83%. A assiduidade semanal ainda girava em torno de dois quintos, majoritariamente ausência intermitente em vez de abandono; a prática subiu cerca de 17 minutos por semana, e o efeito por intenção de tratar na prova de tema foi de 0,055 DP, com as notas do boletim subindo cerca de 0,08 DP. Remover o atrito mudou quem compareceu, não quanto alguém se manteve.
 

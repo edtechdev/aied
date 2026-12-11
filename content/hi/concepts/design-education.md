@@ -1,7 +1,7 @@
 ---
 title: "डिज़ाइन शिक्षा"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-11-29T15:46:00-05:00"
+updated: "2026-12-10T20:00:58-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -79,6 +79,8 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 - **AI आलोचना कलाकृति से बँधी हो सकती है, प्रॉम्प्ट से नहीं।** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] स्टूडियो प्रतिपुष्टि को डिज़ाइन, नोट्स और पिन के एक साझा बोर्ड और पाँच सीमित गतिविधियों के माध्यम से मार्ग देता है; अध्ययन नकली तैयारी (109 लेबल में से 78% Analyzing या उससे ऊपर) की रिपोर्ट करता है, [[learning-gains|सीखने की उपलब्धि]] की नहीं।
 
 - **एक प्रक्रिया रूब्रिक AI सत्यापन को ही ग्रेडिंग की वस्तु बना सकता है।** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] Merit Report प्रस्तावित करते हैं, एक चार-मापदंड रूब्रिक (प्रलेखित क्यूरेटोरियल संकल्प 20%, टेक्टोनिक अनुवाद 20%, नियम-आधारित तकनीकी सत्यापन 40%, सहकर्मी लेखा-परीक्षण 20%) जो कलाकृति की चमक के बजाय छात्र की प्रलेखित AI-सत्यापन प्रक्रिया को ग्रेड करता है, और जिसका आधार वे [[tpack|TPACK]] विस्तार हैं जिसे AI-Validation Knowledge कहते हैं।
+- **दो-चरणीय अनुक्रम अपने चरणों को उसके अपने तर्क के विरुद्ध भार देता है।** एक दस-सप्ताहीय स्नातक डिज़ाइन संचार मॉड्यूल ने छह सप्ताह व्यक्तिगत अन्वेषण पर खर्च किए, जिसका मूल्य मॉड्यूल अंक का 70% था, फिर चार सप्ताह टीम एकीकरण पर, जिसका मूल्य 30% था, प्रत्येक चरण को लिखित [[reflection|प्रतिबिंब]] के साथ समाप्त करते हुए; 48 छात्रों ने भाग लिया। स्व-रिपोर्ट किया गया इमेज-जनरेशन उपयोग सप्ताह 1 में 74% नए उपयोगकर्ताओं से सप्ताह 10 में 41% नियमित उपयोगकर्ताओं तक पहुँच गया। कोई डिज़ाइन कौशल, परियोजना ग्रेड या तुलना समूह मापा नहीं गया, इसलिए [[assessment-validity|मूल्यांकन की वैधता]] का प्रश्न यह है कि अंक कहाँ बैठते हैं: जिस सहयोगात्मक, समालोचनात्मक-रूप से प्रतिबिंबी चरण पर यह ढाँचा बना है, वही छोटा आधा हिस्सा है ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]])।
+- **सांस्कृतिक विश्लेषण को प्रॉम्प्ट से जोड़ने ने आँकी गई गुणवत्ता बढ़ाई, पर पैकेज और प्रामाणिकता दावे को सीमित करते हैं।** [[tang-leong-cultural-analysis-workflow-design-quality-2026|टैंग और लियोंग (2026)]] ने एक सांस्कृतिक-रचनात्मक डिज़ाइन पाठ्यक्रम में सामग्री–व्यवहार–आत्मा कार्ड कार्यप्रवाह की तुलना मुक्त-रूप प्रॉम्प्टिंग से की; आठ blinded निर्णायकों ने 170 छात्रों की 199 प्रस्तुतियों को ग्यारह मानदंडों पर आँका, कुल 1,082 रेटिंग्स, और समर्थित काम का औसत सात-बिंदु पैमाने पर 3.64 के मुकाबले 4.37 था। 0.73-बिंदु का अंतर (CR1 95% CI [0.34, 1.12]) सभी दस द्वितीयक मानदंडों पर चला, पर रूब्रिक एक ही आयाम की तरह व्यवहार करता रहा: मानदंड r = .77 पर सहसंबद्ध थे और एक घटक ने विचरण का 79.0 प्रतिशत वहन किया, इसलिए निर्णायकों ने समग्र प्रभाव दर्ज किया। आवंटन साबुत कक्षा के अनुसार था, और समर्थित प्रस्तुतियों में से केवल 42.9 प्रतिशत को प्रलेखित जनरेशन सत्र तक ट्रेस किया जा सका, इसलिए यह कार्यप्रवाह को पैकेज के रूप में समर्थन देता है, प्रभाव को प्रॉम्प्ट-कपलिंग में स्थापित किए बिना।
 
 ## जनरेटिव AI के दौर में स्टूडियो और समीक्षा
 
@@ -87,6 +89,8 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 उपकरण-व्यवस्था प्रक्रिया के दोनों सिरों पर असहज थी। शुरुआत में, टीमों के पास प्रॉम्प्ट में एन्कोड करने के लिए अभी कोई विचार नहीं थे; बाद में, समृद्ध अवधारणाओं ने [[prompt-engineering|प्रॉम्प्टिंग]] को आसान बनाया पर बाधा-पालन की अपेक्षाएँ बढ़ा दीं, और जब सटीकता मायने रखती थी तो छात्र SketchUp और Revit पर लौट गए। उन्होंने आयामी-विश्वसनीयता की विफलता बताई — "मैंने इसे 10 फीट की दीवार का 3D मॉडल बनाने को कहा था, वह 10 फीट की नहीं थी" — सेकंड से मिनट तक की एसेट-विलंबता, और साझा ध्यान जो तब भटक जाता था जब टीम के सदस्य मॉडल के अलग-अलग हिस्सों को देखते थे। हर प्रतिभागी को हेडसेट देने से अपने-आप [[collaborative-learning|समन्वित सहयोग]] उत्पन्न नहीं हुआ।
 
 स्टूडियो की जवाबदेहियाँ वास्तव में बदलीं। डिज़ाइन स्टूडियो में जनरेटिव मॉडलों के एक अनुदैर्ध्य अध्ययन में, [[genai-architectural-design-studios|Gül et al. (2026)]] आरंभिक विचार-जनन में GenAI को दृश्य प्रेरक के रूप में उपयोग करने को, विकास के दौरान समाधान-क्षेत्र का विस्तार करने वाले संयोजनात्मक उपयोग से अलग करते हैं, और [[pedagogy|पाठगत]] समस्या को पहुँच के बजाय सक्षमता में रखते हैं: मॉडलों में भेद करने और उन्हें सजगता से उपयोग करने की पहचान के बिना, प्रचुर आउटपुट [[design-thinking|design fixation]] और सौंदर्यात्मक लॉक-इन उत्पन्न करता है। उनका निष्कर्ष [[teacher-role|प्रशिक्षक की भूमिका]] को शिल्प के हस्तांतरण से, यह कोच करने की ओर ले जाता है कि रचनात्मक खोज को कब, कैसे और क्यों सौंपना है।
+
+प्रतियोगिता स्टूडियो से भिन्न साधन है, और अंतर इसमें है कि वह क्या प्रमाणित कर सकती है। जनवरी 2025 में, लिवरपूल स्कूल ऑफ़ आर्किटेक्चर के 20 छात्रों ने 45, 75 और 90 मिनट के तीन ब्रीफ़ लिए और पहले प्रॉम्प्ट से लेकर रैंक किए गए और प्रदर्शित काम तक तीन दिनों के भीतर पहुँचे, और लेखक कठिनाई का श्रेय घड़ी और ब्रीफ़ को देते हैं, मॉडल को नहीं। पुरस्कार, एक नया उपकरण, तीन गहन दिन और एक स्व-चयनित समूह — इनमें से हर एक अकेले उत्साह की व्याख्या कर सकता है, इसलिए यह प्रारूप [[assessment-validity|मूल्यांकन-वैधता]] का प्रश्न उतना ही उठाता है जितना शिक्षण का: यह बाध्यता के तहत काम उत्पन्न करता है, बिना यह दिखाए कि बाध्यता ने कुछ सिखाया ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|मेडेल-वेरा और ब्रिटन, 2026]])।
 
 ## व्यावसायिक गठन और विनियमन
 

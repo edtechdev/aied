@@ -4,10 +4,10 @@ type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T18:33:38-05:00"
-updated: "2026-12-01T18:33:38-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -59,6 +59,16 @@ Teoria obciążenia poznawczego (CLT) to najszerzej stosowane ramy kognitywistyc
 Obciążenie odzwierciedlało raczej organizację wysiłku niż jego ilość: wśród 67 przyszłych nauczycieli projektujących konspekty lekcji z generatywną AI grupa o wyższej jakości nie różniła się w deklarowanym wysiłku (2.85 wobec 3.26), ale zgłaszała niższe wymagania umysłowe (3.09 wobec 4.03) i frustrację (2.12 wobec 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang i in. (2026)]]).
 
 Kognitywna teoria uczenia się multimedialnego Mayera (CTML) stosuje te same założenia o pamięci roboczej do samych materiałów, a jej zalecenia są niezwykle konkretne: uczący się osiągają lepsze wyniki, gdy słowa i obrazy występują razem niż gdy są tylko słowa, gdy materiał zbędny jest wyłączony, gdy lekcja jest podzielona na segmenty i tempo dyktuje użytkownik, a nie prezentowana jako jeden ciągły blok, gdy odpowiadające sobie słowa i obrazy pojawiają się blisko i w tym samym czasie, oraz gdy narracja jest konwersacyjna i w przyjaznym ludzkim głosie, a nie formalna lub generowana maszynowo.
+
+### Uwaga: mierzona stale, rzadko definiowana
+
+Kognitywizm umieścił uwagę wśród swoich procesów rdzeniowych, a potem pozostawił ten termin luźny, a literatura o AI w edukacji przeniosła tę luźność dalej. W przywoływanych tu badaniach nazywa on trzy różne rzeczy: gdzie pada spojrzenie, czy umysł pozostaje przy zadaniu i ile wysiłku kontrolnego rekrutuje zadanie. Każda ma własną miarę, a mieszanie ich jest przyczyną, dla której liczby dotyczące dokładności źle podróżują między artykułami.
+
+Wykrywanie błądzenia myśli pokazuje koszt tej luźności. Bodonhelyi i współpracownicy przejrzeli 60 badań, a następnie ponownie uruchomili 14 zbiorów danych w jednym protokole niezależnym od osoby: średnie AUC spadło z 87.6% raportowanych do 59.1%, gdy model testowano na niewidzianych uczących się ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi i in., 2027]]). Każda modalność pozostała powyżej losowej i żadna nie przekroczyła jej znacznie — i to jest uczciwy stan wiedzy dla [[sensor-and-gaze-analytics|wykrywania uwagi za pomocą czujników]] w klasach.
+
+Uwaga jest też wynikiem, o którego degradację oskarża się korzystanie z AI, a dowody rozdzielają się ze względu na mechanizm. Wśród 530 studentów strategiami współwystępującymi z mniejszym rozproszeniem cyfrowym były strategie samoregulacji — wyznaczanie celów, porządkowanie środowiska, zarządzanie czasem — a nie siła woli ([[decreasing-digital-distraction-college-online-learning-2026|Shi i in., 2026]]). Trzynaścioro dzieci w wieku od sześciu do siedmiu lat i szesnastu dorosłych odbyło w skanerze tę samą pięciominutową rozmowę z ChatGPT; dorośli pokazali silniejszą łączność wewnątrz sieci w sieciach czołowo-ciemieniowej (F(1,27) = 8.77, P = 0.006) i istotności (F(1,27) = 5.65, P = 0.025), a dzieci nie ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus i in., 2026]]). To mała różnica rozwojowa w jednym zadaniu, a nie wyrok o zdolności koncentracji.
+
+Dla praktyki rozróżnienie ma znaczenie: narzędzie, które raportuje „uwagę", zwykle raportuje spojrzenie albo klasyfikator odejścia od zadania, a żadne z nich nie upoważnia do twierdzenia, że uczący się jest zaangażowany albo się uczy. Stronę wynikową omawia [[student-engagement|zaangażowanie studentów]].
 
 ### Kognitywizm a behawioryzm i konstruktywizm
 

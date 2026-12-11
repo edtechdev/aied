@@ -1,7 +1,7 @@
 ---
 title: "এআইইডি-তে গবেষণা-পদ্ধতি"
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-29T15:27:48-05:00"
+updated: "2026-12-10T19:57:08-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -14,7 +14,7 @@ methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -88,7 +88,7 @@ ai_assist:
 
 মিশ্র-পদ্ধতি গবেষণা পরিমাণগত ও গুণগত ধারা একত্রিত করে — প্রায়শই ক্রমানুসারে (যেমন, QUAL→QUAN→qual) — যাতে গুণগত তথ্য পরিমাণগত ফলাফল ব্যাখ্যা বা প্রসঙ্গ দেয়। [[genai-over-reliance-learning-2026|জেনএআই ও টেকসই শিখন নিয়ে একটি মিশ্র-পদ্ধতি গবেষণা]] তিন-তরঙ্গ জরিপের সাথে শিক্ষক-সাক্ষাৎকার যুক্ত করে; [[t2i-competence-paradox-2026|দক্ষতা-বিরোধাভাস গবেষণা]] প্রশিক্ষক-ফোকাস গ্রুপ, শিক্ষার্থী-জরিপ এবং অনুবর্তী সাক্ষাৎকার ব্যবহার করে।
 
-- **শক্তি:** ত্রিকোণীকরণ আস্থা বাড়ায়; পরিমাণগত বিস্তৃতি plus গুণগত গভীরতা; অপ্রত্যাশিত ফলাফল ব্যাখ্যা করে এবং প্রক্রিয়া ও মাত্রার মধ্যে সেতু গড়ে তোলে।
+- **শক্তি:** ত্রিকোণীকরণ আস্থা বাড়ায়; পরিমাণগত বিস্তৃতি এবং গুণগত গভীরতা; অপ্রত্যাশিত ফলাফল ব্যাখ্যা করে এবং প্রক্রিয়া ও মাত্রার মধ্যে সেতু গড়ে তোলে।
 - **সীমাবদ্ধতা:** জটিল, সম্পদ-নির্ভর, এবং পদ্ধতিগতভাবে দাবিদার; যত্নসহকারে নকশা না হলে সংযোগ অগভীর হতে পারে; প্রতিটি ধারার দুর্বলতাও বহন করে (যেমন, স্ব-প্রতিবেদন)।
 - **আদর্শ উদাহরণ:** [[genai-over-reliance-learning-2026|Gao et al. (2026)]], [[t2i-competence-paradox-2026|Liu et al., 2026]], [[same-ai-different-pathways|Shen (2026)]], [[fouad-bentley-trust-utility-gap-physics-2026|Fouad et al. (2026)]]।
 
@@ -192,6 +192,8 @@ DBR [[rct|পরীক্ষা]]-র কারণগত নিয়ন্ত�
 বাস্তবে শিক্ষায় এআই গবেষণা কখনোই পরিচ্ছন্নভাবে একটি পরম্পরার মধ্যে পড়ে না। সবচেয়ে শক্তিশালী প্রমাণ ত্রিকোণীকরণ করে: একটি গণনামূলক বা ব্যবহারযোগ্যতা মূল্যায়ন প্রতিষ্ঠা করে যে একটি সিস্টেম কাজ করে, একটি পরীক্ষা প্রতিষ্ঠা করে যে এটি শিখন ঘটায়, পরিমাণগত যন্ত্র ধারণাগুলো পরিমাপ করে, এবং গুণগত কাজ প্রক্রিয়া ও অর্থ উন্মোচন করে — একসাথে একটি সরঞ্জাম শিখনে সাহায্য করে কি না *এবং কীভাবে ও কেন* তা উত্তর দেয়।
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] একটি গ্রন্থপঞ্জিমূলক ধারা যোগ করেন যা এই চারটির থেকে আলাদা: একটি ক্ষেত্রের ধারণাগত বিকাশ অনুসরণ করতে 407টি রেকর্ড co-word ও co-authorship নেটওয়ার্ক দ্বারা ম্যাপ করা। লেখক স্পষ্টভাবে বলেন যে এর উপর নির্মিত SWOT পাঠ একটি ব্যাখ্যামূলক উপকরণ, স্বাধীন বিশ্লেষণাত্মক কৌশল নয়, যা এই পরম্পরায় সংশ্লেষণ ও বিশ্লেষণের সীমানা চিহ্নিত করে।
+
+বিষয়-মডেলিং সেই গ্রন্থপঞ্জিমূলক ধারাকে পুরো কর্পাস জুড়ে বিস্তৃত করে এবং একটি সময়-অক্ষ যোগ করে। ২০১৬ থেকে ২০২৫ সালের মধ্যে প্রকাশিত ৫,৮২১টি সারাংশে ফিট করা দশ-বিষয়ক একটি LDA প্রতিটি সারাংশকে তার সর্বোচ্চ-সম্ভাবনার বিষয়ে বরাদ্দ করে, তারপর সেই একক স্থির ফিটের বছর-ভিত্তিক অংশ থেকে পরিবর্তন পড়ে। নকশাটি এমন সীমা বহন করে যা তথ্যে নেই। একটি বিষয়ের কমতে থাকা অংশ কমে যাওয়া কার্যকলাপের মতোই পুনঃশ্রেণিবিন্যাসও নির্দেশ করে, কারণ সামান্য শব্দভাণ্ডার-পার্থক্যে একটি সারাংশ প্রতিবেশী লেবেলের মধ্যে সরে যায়, আর দশটি লেবেল লেখক নিজেই মডেল থেকে পড়েছেন, কোনো দ্বিতীয় কোডার বা রিপোর্ট করা সমন্বয়-মান ছাড়াই। একটি [[meta-analysis-systematic-review|পদ্ধতিগত পর্যালোচনার]] বিপরীতে, এখানে সারাংশগুলো যাচাই বা মূল্যায়ন করে কিছু নেই ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]])।
 
 - **"একটি পরিসংখ্যান গণনা হওয়ার পরেই বিশ্বস্ত হতে পারে।"** বেঞ্চমার্ক প্রথমে পরীক্ষককেই পরীক্ষা করে। ছয়টি নামকৃত পরিসংখ্যান-সেট ছাড়া প্রতিটি প্রোব ও প্রতিটি রায় একটি রোপিত প্রভাবসহ ও প্রভাববিহীন সিমুলেটেড গ্রেডারে চালানো হয়েছে, এবং যে পরিমাপের পরীক্ষা রোপিত প্রভাবটি খুঁজে পায়নি তা ফলাফল হিসেবে নয়, অপরিমাপকৃত হিসেবে রিপোর্ট করা হয়েছে। এর প্রতিবেদনগুলো নিজস্ব মার্কডাউন ও কোড থেকে তৈরি, ফলে প্রতিটি মুদ্রিত সংখ্যা তার উৎস ফাইল ও ক্ষেত্রের সাথে সংযুক্ত থাকে এবং বিল্ড-সময়ে পুনরায় গণনা হয়। কোনো বাস্তব ফলাফল পড়ার আগেই [[porcaro-ai-grading-benchmark-2026|একটি রায় হলো একটি নকশা-সিদ্ধান্ত যা পরীক্ষা করা যায়]]।
 

@@ -1,7 +1,7 @@
 ---
 title: 법적 쟁점과 위험
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:04:31-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 ### 캠퍼스 문 밖으로
 
-전문 프로그램의 경우 노출은 졸업에서 끝나지 않습니다. Gutowski and Hurley는 실무 변호사를 구속하는 전문가 행위 규칙 — 기술적 능력의 의무, 도구를 사용하는 타인에 대한 감독, 법정에 대한 정직(candour) — 이 이미 AI 사용에 적용된다고 기록하며, 조작된 사건을 제출한 실무자들에게 [[hallucination-risk|환각이 만들어낸]] 법적 근거가 제재를 낳았습니다. 같은 전이 논리는 면허, 등록, 법정 의무가 졸업생을 따르는 모든 곳에 적용되며, 이것이 [[legal-education|법학 교육]]과 [[medical-education|보건 전문 분야]]의 학문 페이지가 이 페이지 곁에 자리해야 하는 이유입니다.
+[[professions-education|전문 프로그램]]의 경우 노출은 졸업에서 끝나지 않습니다. Gutowski and Hurley는 실무 변호사를 구속하는 전문가 행위 규칙 — 기술적 능력의 의무, 도구를 사용하는 타인에 대한 감독, 법정에 대한 정직(candour) — 이 이미 AI 사용에 적용된다고 기록하며, 조작된 사건을 제출한 실무자들에게 [[hallucination-risk|환각이 만들어낸]] 법적 근거가 제재를 낳았습니다. 같은 전이 논리는 면허, 등록, 법정 의무가 졸업생을 따르는 모든 곳에 적용되며, 이것이 [[legal-education|법학 교육]]과 [[medical-education|보건 전문 분야]]의 학문 페이지가 이 페이지 곁에 자리해야 하는 이유입니다.
 
 ## 열린 질문들
 

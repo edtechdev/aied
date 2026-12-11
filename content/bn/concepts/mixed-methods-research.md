@@ -1,7 +1,7 @@
 ---
 title: "মিশ্র-পদ্ধতি গবেষণা"
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-11-25T07:37:49-05:00"
+updated: "2026-12-10T19:57:08-05:00"
 type: concept
 research_method: [survey]
 confidence: high
@@ -9,7 +9,7 @@ methods: [mixed-methods-research, qualitative-research, quantitative-research, r
 connected_concepts: [research-methods-aied, qualitative-research, quantitative-research, educational-measurement, learning-gains, theory-development-aied, ai-ed-evaluation, student-experience]
 connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, same-ai-different-pathways, genai-feedback-design-multisite-experiment, hazra-safetutors-pedagogical-safety-2026, becker-chatgpt-typology-physics-2026, edtech-privacy-deferral-2026, bluesky-aied-discourse-social-media-analysis-2026]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -50,6 +50,7 @@ ai_assist:
 - **একত্রীকরণ কিন্তু একীভূতকরণ নয়।** [[wang-reflective-ai-use-engagement-programming-2026|Wang and Zhao (2026)]] একটি জরিপ (N = 131), 66টি Critical Engagement পাঠ্যের মানব কোডিং, এবং প্রোগ্রামিং লগ (N = 1,423) সমন্বয় করেছেন; এগুলো ভিন্ন নমুনা থেকে আসে এবং কখনো একীভূত হয় না। তাঁরা এআই-মুক্ত চিহ্ন-শাখাকে নিশ্চিতকারী ভূমিকার পরিবর্তে একটি সীমা-পরীক্ষার ভূমিকা দিয়েছেন — প্রতিটি ধারাকে পাশাপাশি বিবৃত করার পরিবর্তে একটি স্বতন্ত্র অনুমানমূলক কাজ দেওয়া হয়েছে।
 - **নকশা ও মূল্যায়ন।** [[genai-feedback-design-multisite-experiment|GenAI প্রতিক্রিয়া নকশা নিয়ে একটি বহু-স্থানীয় পরীক্ষা]] পরীক্ষামূলক ফলাফল পরিমাপকে শিক্ষার্থীদের গুণগত প্রতিক্রিয়ার সঙ্গে একত্রিত করে, পরিমাণগত প্রভাব-অনুমানকে নকশা-নির্দেশনার সঙ্গে সংযুক্ত করে।
 - **একটি বড় পরীক্ষার মধ্যে প্রক্রিয়া-প্রমাণ।** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] সিস্টেম পর্যবেক্ষণ ও প্রশাসকদের সঙ্গে আলোচনাকে আটটি সেমিস্টার জুড়ে 8,708 জন শিক্ষার্থীর চার-বর্ষীয় এলোমেলো মূল্যায়নের সঙ্গে জুড়ে দিয়েছেন, যা 0.05 standard deviations প্রভাব শনাক্ত করার জন্য পর্যাপ্ত ক্ষমতাসম্পন্ন; ফলে একই গবেষণা [[conversational-ai|চ্যাটবট]] কর্মসূচি টিকিয়ে রাখার সাংগঠনিক শর্ত ব্যাখ্যা করে এবং GPA ও অব্যাহততা সম্পর্কে কঠোরভাবে সীমাবদ্ধ শূন্য-ফলাফল প্রকাশ করে।
+- একটি ধারা তার যে তুলনার জন্য সংগ্রহ করা হয়েছিল তা-ও হারাতে পারে। তিন ক্যাম্পাসে একটি মিলিত জরিপে ৩৪ জন কর্মী ও ২৩৪ বা ২৩৫ জন শিক্ষার্থী দশটি সমান্তরাল আইটেমের উত্তর দেন, তারপর ৩৩ জন কর্মী ও ১২১ জন শিক্ষার্থীর মুক্ত-লেখা একটি থিম্যাটিক বিশ্লেষণে একত্র করা হয়। রেটিংগুলো ভূমিকা অনুসারে তুলনা করা যেত; বিবরণগুলো যেত না। তাদের মধ্যে বিচ্যুতি — কর্মীরা শিক্ষার্থীদের চেয়ে ডিটেক্টরকে উচ্চতর রেট দেন, অথচ কোন ভূমিকার মুক্ত-লেখই ডিটেক্টরকে সমর্থন করেনি — ব্যাখ্যাহীন থেকে যায়। একত্রীকরণের জন্য দরকার যে [[qualitative-research|গুণগত ধারাটি]] সেই গ্রুপিং-চলকটি বহন করে যা পরিমাণগত ধারা তুলনা করে ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe প্রমুখ, 2024]])।
 
 - **একটি নীতি-ঘটনার ত্রিভুজন।** শিক্ষা-প্রযুক্তিতে শিক্ষার্থী-গোপনীয়তা স্থগিতকরণ নিয়ে একটি গবেষণা বারোটি আধা-কাঠামোবদ্ধ সাক্ষাৎকারকে 48-প্ল্যাটফর্মের একটি নথি-নিরীক্ষার সঙ্গে জুড়ে দিয়েছে, যা দুজন কোডার দ্বারা পারস্পরিক-রেটার বিশ্বাসযোগ্যতার জন্য মূল্যায়ন করা হয়েছে (গড় Cohen's κ = 0.781); সাক্ষাৎকারগুলো ব্যাখ্যা করে কেন গোপনীয়তা পিছিয়ে দেওয়া হয়, আর নিরীক্ষা দেখায় সেই স্থগিতকরণ কী প্রকাশ-ধরন তৈরি করে — এমন একটি অভিসারী নকশা যেখানে কোনো একক ধারা alone দাবিটিকে সমর্থন করতে পারত না ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]])।
 

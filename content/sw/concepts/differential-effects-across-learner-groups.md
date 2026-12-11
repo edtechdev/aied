@@ -1,6 +1,6 @@
 ---
 title: Athari Tofauti Kati ya Vikundi vya Wanafunzi
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-12-10T22:47:19-05:00"
 created: "2026-10-13T04:41:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Haijalengi kurudia maenea jirani. [[equity-in-ai-education|Usawa katika Elimu ya
 
 **Wastani unaweza kuboreka huku mgawanyo ukigawanyika.** [[li-visual-ai-equity-tension-2026|Li na wengine (2026)]] waligundua kuwa mwalimu wa AI wa kuona mwenye muundo alipimwa juu zaidi kwa urahisi wa matumizi na ufanisi unaohisiwa kuliko chatbot ya maandishi, lakini data hiyo hiyo ilionyesha alama za chini kutoka kwa wanafunzi wenye uzoja wa awali usiofurahisha wa chatbot na kutoka kwa wale wanaofanya kazi kwenye kompyuta kibao au simu badala ya kompyuta ya kubebwa.
 
+Ukubwa wa pengo la kikundi cha wanafunzi hutegemea kipimo kipi cha ushiriki kilipimwa. Profaili tatu fiche za utu zilizotolewa kutoka kwa wanafunzi 412 zilipanga kwa usawa katika [[student-engagement|ushiriki]] wa kiakili, wa tabia na wa kihisia, hata hivyo umbali kati ya miisho ulikuwa mkubwa zaidi kwenye tabia (−1.32 hadi 0.39 wastani sanifu, χ² ya jumla = 211.70) na mdogo zaidi kwenye ufahamu (−0.91 hadi 0.29, χ² = 75.99). Utofautishaji wa kikundi kidogo kwa hivyo huonekana mkubwa au wa wastani kulingana na chombo kilichochaguliwa, jambo linalofanya ukubwa wa mapengo usilinganishwe kati ya masomo yaliyotumia vipimo tofauti vya ushiriki, na linafanya kipimo kuwa sehemu ya dai badala ya maelezo ya uchanganuzi ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
+
 **Sifa za kidemografia kwa kawaida hufanywa simulizi.** Demografia halisi ya wanafunzi mara chache huambatishwa kwa maingizo ya mfano, hivyo ukaguzi hutoa persona badala yake. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto na Hovy (2026)]] waliendesha mifano sita iliyoboreshwa kwa maagizo katika kazi tatu za kielimu chini ya hali za mfano-chaguo-msingi, persona-wazi, na historia-ya-kifichuanio — 192,480 wito wa inference — na wakapata kwamba persona wazi na historia za mazungumzo *zisizo wazi* zote zinabadilisha tabia ya mfano. Tofauti yao inastahili kuhifadhiwa: ufahamu wa tofauti za wanafunzi unaweza kuwa unaotakiwa (kurekebisha maoni kwa lugha ya kwanza ya mwanafunzi), huku uvuvuzi ule ule ukiumia wakati unabadilisha hukumu ya kazi zinazofanana.
 
 **Ukaguzi wa wanafunzi halisi upo, na unaweza kusaidia madai ya makutano.** [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al. (2026)]] walichanganua kumbukumbu za miaka miwili za MATHia kutoka wanafunzi 8,549 na wakapata ushahidi ambao ukaguzi wa persona za kuigwa hauwezi kutoa: pengo la kiwango cha msingi cha msomaji chipukizi la .1007 kati ya wanafunzi wa kike mwaka 2021–2022, tofauti zilizofikia .0926 kati ya wanafunzi wa Kihispania mwaka 2022–2023, na takwimu 8 kati ya 12 za kabila-kwa-kikundi-cha-kusoma zilikuwa na umuhimu kati ya wasomaji wasio chipukizi dhidi ya 1 tu kati ya 12 kati ya wasomaji chipukizi.
@@ -101,6 +103,8 @@ Utafiti wa jinsia hapa unagawika katika iwapo zana huwatendea wanafunzi kwa njia
 
 Muhula wa shughuli za ujuzi wa AI zisizo na gharama kubwa unaweza kuhamisha kujiamini kwa njia tofauti kwa vikundi tofauti. [[petricini-ai-literacy-communication-equity-2026|Petricini na Cruz (2026)]] waliingiza shughuli kumi kuanzia wiki ya 2 hadi ya 11 ya kozi ya mahubiri isiyo ya moja kwa moja na wakachanganua majibu 133 yanayoweza kutumika kutoka wanafunzi 200 waliojisajili; uwezo unaothaminiwa ulishuka kwa jumla, kutoka 5.63 hadi 5.12 kwenye kipimo cha 1–7, na upunguaji huo haukukuwa sawa. Wanafunzi wanaojitambulisha kama wa kike waliandikisha upunguaji wenye umuhimu kutoka awali hadi baada kwenye vipengele viwili vya uwezo, wakati wanafunzi wanaojitambulisha kama wa kiume walipungua kwenye kipengele kimoja na wakapanda kwenye thamani ya kozi, na wanafunzi wanaojitambulisha kama wa kiume walijiamini zaidi kwenye mtihani wa baada kuhusu kutumia chombo chochote chipya katika kozi (p = .02). Muingiliano hule hule ulipea wanafunzi wanaojitambulisha kama weupe upunguaji wenye umuhimu kwenye vitengo vyote vitatu vya msukosuko na msongo, ikijumuisha hangaiko kuhusu utendaji kutoka 2.67 hadi 1.90, wakati wanafunzi wa rangi, kabila au urithi nyingine walionyesha hakuna mabadiliko yenye umuhimu kwenye hata moja yao.
 
+- **Maoni huweka mwandishi katika nafasi, si maandishi tu.** Ukaguzi wa ngazi ya sehemu wa jozi 250,368 za maoni ([[gender-agentic-writer-llm-feedback-2026|Du na Cukurova, 2026]]) uligundua profaili ya kike ilipata hukumu zaidi ya ngazi ya kazi na mwongozo mdogo wa ngazi ya mchakato kutoka GPT-4o-mini, mabadiliko yasiyoonekana katika alama za mwitikio mzima yaliyogeuka pale moduli ya maoni ilipowekwa isiyobadilika.
+
 ## Rangi, kabila, na wanafunzi wanaotengwa
 
 Mwelekeo huu ni mdogo kwa idadi ya makala na mkubwa kwa mbinu, kwa sababu ushahidi ni kuhusu kile AI *inafanya* na sifa ya kidemografia mara inapopata.
@@ -115,13 +119,16 @@ Mwelekeo huu ni mdogo kwa idadi ya makala na mkubwa kwa mbinu, kwa sababu ushahi
 - **Ustadi wa kidijitali, si matumizi ya AI, ndio mpatanishi.** [[ai-divide-ses-personality-primary-education-2026|Wang na wenzio (2026)]] walifanya mfano wa data ya utafiti na rejista ya kitaifa kutoka kwa wanafunzi 4,497 wa Darasa la 6 nchini Uholanzi na wakapata kwamba uhusiano kati ya sifa za utu na utendaji wa kitaaluma ulipitia ustadi wa kidijitali badala ya ukali wa matumizi ya AI, na tofauti katika ustadi wa kidijitali zikitawaliwa na utu zaidi ya hali ya kiuchumi — na faida za SES zikifanya kazi bila kujali mwingiliano wa AI. Mfumo wa kawaida wa SES-pekee haukamiliki.
 - **Jiografia inaweza kuwa kizuizi kinachofunga.** [[arc-hubs-k12-ai-robotics-rural-2026|Simulizi la ARC]] la elimu ya roboti na AI ya [[k-12]] inaripoti kuwa ushiriki wa vijijini katika FIRST LEGO League ulipungua katika msimu wa mbali wa 2020 na haukurejea kamwe huku ushiriki wa mijini ukipungua polepole, na unatambua uongozi wa kiufundi wa ndani unaodumu — si vifaa au [[curriculum-design|mtaala]] — kama kizuizi kinachosambaa kijiografia.
 - **Wanafunzi wazima ni kesi tofauti ya kubuni,** inayoshughulikiwa na [[adult-learning|Kujifunza kwa Wazima]] na kazi ya andragogi ya hifadhi ya maarifa badala ya masomo ya K-12.
-- **Upatikanaji bado unazuia kila kitu kingine:** ona [[digital-divide|Pengo la Kidijitali]] na kuthibitishwa kwamba [[access-not-enough-ai-tutoring-2026|upatikanaji wa mafunzo ya AI ya kufundisha hautoshi]] bila muunganiko wa [[pedagogy|kielimu]].
+- **Upatikanaji bado unazuia kila kitu kingine:** ona [[digital-divide|Pengo la Kidijitali]] na kuthibitishwa kwamba [[access-not-enough-ai-tutoring-2026|upatikanaji wa ualimu wa AI hautoshi]] bila muunganisho wa [[pedagogy|kielimu]].
+- Kiwango cha elimu ni mhimili tofauti ambao ramani hii bado haijautoa. Sampuli za vyuo vikuu katika utafiti wa uandishi wa GenAI kwa ujumla huripoti faida, wakati jaribio la miezi miwili na wanafunzi 100 wa Sekondari ya Kwanza huko Hong Kong linapata chatbot iliyooanishwa na hatua ikiwa sawa na, na kwenye insha ya kwanza nyuma ya, kikundi cha udhibiti cha mafundisho ya mchakato kilichotumia mifano iliyofanywa kazi na kazi za kikundi badala yake (15.93 dhidi ya 16.23, na 13.87 dhidi ya 16.61). Waandishi wanasoma utofauti huo kama ukomavu katika [[self-regulated-learning|kujifunza kwa kujidhibiti]] na katika matumizi ya zana, jambo linalofanya kiwango kuwa nadharia kuhusu uwezo wa udhibiti inayoweza kujaribiwa kwa kila mwanafunzi badala ya kategoria ya kidemografia inayotabiri tokeo la mwanafunzi mmoja ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]).
 
 ## Historia ya kielimu
 
 Historia ya kielimu ni mhimili tofauti ambao ramani ya kikundi-kwa-kikundi ya ukurasa huu haikuweza kubeba bado: zana ile ile inaweza kusambaza manufaa yake bila usawa katika fani badala ya kati ya demografia za wanafunzi.
 
-- **Zana inaweza kuvutia fani moja na kupunguza nyingine.** Katika utafiti wa quasi-mjaribio wa wiki mbili na wanafunzi 130 wa kwanza katika timu za fani mchanganyiko, [[generative-ai|ChatGPT]] iliongeza [[student-engagement|mvutano]] wa kimwili kwa wanafunzi wa STEM na ikapunguza kwa wanafunzi wasio-STEM (Q = 9.87, p < .05), na maelezo yaliyoandikwa bila ChatGPT yalipata alama za juu zaidi katika utofauti na muunganiko wa mawazo ya fani ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu na wengine (2026)]]).
+- **Zana inaweza kuvutia fani moja na kupunguza nyingine.** Katika utafiti wa quasi-mjaribio wa wiki mbili na [[undergraduate-education|wanafunzi 130 wa shahada ya kwanza]] katika timu za fani mchanganyiko, [[generative-ai|ChatGPT]] iliongeza [[student-engagement|mvutano]] wa kimwili kwa wanafunzi wa STEM na ikapunguza kwa wanafunzi wasio-STEM (Q = 9.87, p < .05), na maelezo yaliyoandikwa bila ChatGPT yalipata alama za juu zaidi katika utofauti na muunganiko wa mawazo ya fani ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu na wengine (2026)]]).
+
+- **Mkondo wa masomo, si uwezo.** Katika sampuli ya mikondo mitatu ya wanafunzi 1,025 wa [[secondary-education|sekondari]], njia kutoka mitazamo ya AI hadi uwezo unaohisiwa ilikuwa na nguvu zaidi katika Sayansi ya Jamii (β = 0.611, 95% CI 0.518 hadi 0.697, R² = 0.374) na dhaifu zaidi katika Teknolojia (β = 0.463, 95% CI 0.358 hadi 0.644, R² = 0.214). Sayansi ya Jumla ilikaa katikati (β = 0.488, 95% CI 0.410 hadi 0.564, R² = 0.238). Pengo la Sayansi ya Jamii–Sayansi ya Jumla pekee lilikuwa na umuhimu (0.123, p = 0.041); waandishi wanasoma mpangilio kama mfiduo wa mtaala badala ya uwezo ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
 
 ## Pale ambapo ushahidi unakosekana
 

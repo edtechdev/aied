@@ -11,9 +11,9 @@ ethics: [ai-use-disclosure, trust, equity-in-ai-education, privacy, ai-misuse-le
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-12-10T19:35:18-05:00"
 translation_of: "concepts/social-norms-ai-use"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ Jika rekan tidak dapat melihat penggunaan AI secara akurat, maka aturan yang ber
 
 Pola itu memindahkan norma dari "pakai atau jangan pakai" ke "akui atau jangan akui." Sebuah kelas dapat memiliki norma anti-AI yang kuat di atas kertas, penggunaan yang luas dalam praktik, dan keseimbangan diam di antaranya, tanpa ada yang bingung tentang apa kata aturannya. Pola itu juga memprediksi di mana biayanya mendarat: pada siswa yang paling tidak mampu mengelola risiko sosial, dan pada [[equity-in-ai-education|siswa yang penggunaan terlihatnya membawa konsekuensi berbeda]].
 
+Jawaban tidak memerlukan pengungkapan, dan norma yang terbentuk di sekitar memposting jawaban bukan tentang mengakui penggunaan. Ketika sebuah kelas berkumpul secara anonim di server obrolan dan memposting jawaban saat mereka mengerjakan, Wood berargumen bahwa satu atau dua peserta sudah cukup untuk menetapkan plafon sebuah kelas, karena yang berpindah adalah artefaknya, bukan kebiasaannya. Berbagi jawaban dengan siswa yang terdaftar bersamaan adalah "cara paling umum" responden di Costley (2019) menyontek, dilakukan "tanpa banyak berpikir", dan Malik dkk. (2023) melaporkan 63,1% siswa yang mereka wawancarai berbagi jawaban ujian dengan teman "sebagian besar waktu" ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
 Sisi instruktur dari emosi yang sama dapat diukur. [[vassallo-ai-guilt-complex-faculty-2026|Sebuah survei fakultas]] yang menggunakan Indeks Rasa Bersalah AI empat item (alpha Cronbach = 0.88) menemukan rasa bersalah antisipatif melebihi penyesalan yang dialami: skor indeks rata-rata adalah 2.39 (SD = 1.01), dengan 22.9% peserta di atas titik tengah. Bukan-pengguna AI melaporkan rasa bersalah yang *lebih tinggi* (M = 3.25, SD = 1.04, n = 8) daripada pengguna (n = 101, M = 2.32, SD = 0.97), t(8.39) = 2.00, p = .078, dan item penyesalan memisahkan kelompok lebih tajam, t(7.79) = 2.44, p = .041. Analisis klaster menghasilkan empat profil: Pengadopsi Nyaman (26.6%), Bukan-Pengguna yang Merasa Bersalah (29.4%), Pengguna Hati-hati (28.4%), dan Penghindar yang Tertekan Secara Moral (15.6%), dengan perbedaan terkonfirmasi pada rasa bersalah, F(3, 105) = 22.13, p < .001, eta-squared = 0.39.
 
 Norma yang membuat orang yang belum bertindak merasa bersalah bekerja melalui antisipasi. Itu adalah mekanisme regulatif yang nyata, dan tidak terlihat oleh audit kebijakan mana pun yang hanya melihat apa yang dilakukan fakultas dan siswa.
 
-Survei terhadap 409 mahasiswa sarjana menempatkan mekanisme yang sama ke dalam regresi: pengungkapan rekan yang dipersepsikan dan kenyamanan dengan instruktur adalah prediktor terkuat bagi pengungkapan siswa sendiri, di atas pelepasan moral ([[qu-wang-disclose-or-not-genai-2026|Qu dan Wang (2026)]]). Apa yang dianggap siswa sebagai norma adalah apa yang mereka yakini dilakukan rekan-rekannya, yaitu kesan yang ditunjukkan studi persepsi di atas secara sistematis kasar. Pengungkapan, menurut bukti ini, adalah respons terhadap norma yang diyakini alih-alih terhadap aturan tertulis atau standar etis pribadi.
+Survei terhadap 409 [[undergraduate-education|mahasiswa sarjana]] menempatkan mekanisme yang sama ke dalam regresi: pengungkapan rekan yang dipersepsikan dan kenyamanan dengan instruktur adalah prediktor terkuat bagi pengungkapan siswa sendiri, di atas pelepasan moral ([[qu-wang-disclose-or-not-genai-2026|Qu dan Wang (2026)]]). Apa yang dianggap siswa sebagai norma adalah apa yang mereka yakini dilakukan rekan-rekannya, yaitu kesan yang ditunjukkan studi persepsi di atas secara sistematis kasar. Pengungkapan, menurut bukti ini, adalah respons terhadap norma yang diyakini alih-alih terhadap aturan tertulis atau standar etis pribadi.
 
 ## Buku aturan lokal: disiplin dan kelas
 

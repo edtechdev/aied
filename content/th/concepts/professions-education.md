@@ -8,7 +8,7 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ contributors: [editor]
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-01T23:59:55-05:00"
+updated: "2026-12-10T23:58:14-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -53,6 +53,8 @@ updated: "2026-12-01T23:59:55-05:00"
 ทุกวิชาชีพในที่นี้รับรองดุลยพินิจที่ไม่สามารถจ้างคนอื่นทำแทนได้ และตอนนี้ทุกวิชาชีพต้องพิสูจน์ว่าดุลยพินิจนั้นถูกใช้จริง มีการตอบสนองที่เกิดซ้ำสามแบบ แบบแรกคือการย้ายหลักฐานให้ใกล้การปฏิบัติมากขึ้น: สถานี OSCE การลงนามรับรองทางคลินิก การวิจารณ์งานในสตูดิโอ การเยี่ยมตรวจทางการสอน แบบที่สองคือการเฝ้าดูผู้เข้าสอบแทนที่จะดูชิ้นงาน ซึ่งคือที่มาของการคุมสอบทางไกลและการคุมสอบในห้อง และวรรณกรรมพยาบาลตีราคาไว้ด้วยการเฝ้าระวังและความเสมอภาค แบบที่สามคือการเปลี่ยนสิ่งที่ด่านถาม ตามข้อโต้แย้งเรื่อง[[assessment-validity|ความเที่ยงตรง]]ที่ว่าการทดสอบโครงสร้างที่ผิดนั้นแย่กว่าการทดสอบที่ยากแต่ถูกโครงสร้าง
 
 วิชาชีพมีข้อได้เปรียบที่สาขาวิชาไม่มี: องค์กรภายนอกที่ขอให้กำหนดด่านใหม่ได้ พวกเขาก็มีความเสี่ยงที่สอดคล้องกัน คือด่านเคลื่อนช้ากว่าเครื่องมือ การศึกษาเรื่องการสอบกฎหมายของอิตาลีเป็นกรณีที่ชัดที่สุดของวิชาชีพที่วัดด่านของตนเองเทียบกับแบบจำลอง แทนที่จะถกเถียงกันเรื่องมัน
+
+**ในบางวิชาชีพ รายงานคือสิ่งที่ถูกยื่นเป็นหลักฐาน** การศึกษานิติวิทยาศาสตร์มีข้อจำกัดด้านพยานหลักฐานที่สาขาอื่นส่วนใหญ่ไม่มี: บันทึกเป็นลายลักษณ์อักษรของการสร้างภาพเหตุการณ์ขึ้นใหม่คือตัวผลงานเอง เอกสารที่ลื่นไหลจึงเป็นข้อกล่าวอ้างเกี่ยวกับพยานหลักฐาน ไม่ใช่ฉบับร่าง ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall และ Preece, 2026]]) ผู้เขียนโต้แย้งว่าสิ่งนี้ทำให้จุดอ่อนของเอไอเชิงสร้างสรรค์คมชัดขึ้นและทำให้การใช้งานของมันแคบลงในหลักสูตรนิติวิทยาศาสตร์เมื่อเทียบกับการอุดมศึกษาทั่วไป และว่าการให้เหตุผลของวิธีการและการตรวจจับข้อบกพร่องคือทักษะที่อยู่รอดในระบบที่สามารถผลิตข้อความร้อยแก้วที่ยอมรับได้ บทความนี้เป็นการทบทวน ไม่ใช่การทดลอง
 
 ## นัยสำหรับหลักสูตรวิชาชีพ
 

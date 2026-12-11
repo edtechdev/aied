@@ -1,9 +1,9 @@
 ---
 title: Analitica învățării
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:02-05:00"
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 pedagogy: [student-engagement]
@@ -98,6 +98,8 @@ O linie complementară vizează *interpretarea* analiticii înseși. Cadrul FACT
 - O urmă colectată pentru feedback și una colectată pentru o notă sunt comportamente diferite: odată ce învățăceii știu că o înregistrare poate fi evaluată, ei gestionează ce arată ea, așa că jurnalul măsoară prezentarea învățării la fel de mult ca învățarea ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins și Lindín Soriano (2026)]] au constatat că studenții se așteptau ca personalul și instituțiile să acționeze pe baza analiticii de risc mai mult decât se așteptau să folosească aceleași informații pentru propriile decizii, indicând un decalaj de așteptare în analitica prezentată ca sprijin pentru autoreglare.
+
+- **Analitica adresată familiei este o problemă distinctă de părți interesate.** Ateliere de proiectare și interviuri cu 16 elevi de gimnaziu și 10 îngrijitori au constatat că barele de stăpânire le ofereau îngrijitorilor puține indicații dacă nu erau legate de o decizie concretă de sprijin, în timp ce elevii își doreau control asupra momentului în care este activată implicarea îngrijitorilor ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). Același semnal de progres susține astfel monitorizarea pentru un membru al familiei și revizuirea obiectivelor pentru celălalt, ceea ce este o problemă de acționabilitate, nu de vizualizare.
 
 ## Metode și analiza de rețea
 

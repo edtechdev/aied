@@ -1,9 +1,9 @@
 ---
 title: "تصورات نادرست دربارهٔ هوش مصنوعی (Misconceptions about AI)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:12:54-05:00"
 translation_of: "concepts/misconceptions"
-source_updated: "2026-12-02T12:30:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
@@ -16,7 +16,7 @@ connected_faqs: [addressing-common-misconceptions-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -44,7 +44,7 @@ ai_assist:
 
 ## تصورات نادرست دربارهٔ AI چه هستند
 
-تصور نادرست در اینجا صرفاً ناآگاهی از نحوهٔ کار یک مدل نیست — باوری است فعالانه در دست، و اغلب خودتقویت‌کننده، که خطاهای نظام‌مند در تعامل دانشجویان با AI تولید می‌کند. این تصورات مستقیماً با تصورات نادرست حوزه‌ای که در [[learning-sciences|علم یادگیری]] مطالعه می‌شوند قیاس‌پذیرند: پایدار، باورپذیر و مقاوم در برابر اصلاح تا زمانی که با آن‌ها روبه‌رو نشوند. اصلاح آن‌ها هدفی محوری در آموزش [[ai-literacy|سواد هوش مصنوعی]] و [[trust-calibration|کالیبراسیون اعتماد]] است.
+تصور نادرست در اینجا صرفاً ناآگاهی از نحوهٔ کار یک مدل نیست — باوری است فعالانه در دست، و اغلب خودتقویت‌کننده، که خطاهای نظام‌مند در تعامل دانشجویان با AI تولید می‌کند. این تصورات مستقیماً با تصورات نادرست حوزه‌ای که در [[learning-sciences|علم یادگیری]] مطالعه می‌شوند قیاس‌پذیرند: پایدار، باورپذیر و مقاوم در برابر اصلاح تا زمانی که با آن‌ها روبه‌رو نشوند. اصلاح آن‌ها هدفی محوری در آموزش [[ai-literacy|سواد هوش مصنوعی]] و [[trust-calibration|کالیبراسیون اعتماد]] است. در کلاس‌های رایانه شکل‌های مشخصی به خود می‌گیرند: از 145 دانشجوی علوم رایانه، 56.6% باوری نادرست دربارهٔ دلیل شکست تکمیل کد داشتند و 29 نفر باور داشتند ابزار کد ذخیره‌شدهٔ کاربران دیگر را بازیابی می‌کند ([[misconceptions-cs-mental-models-code-completion-2026|Nabid و همکاران، 2026]]).
 
 ## تصورات نادرست رایج در بافت‌های دانشگاهی
 

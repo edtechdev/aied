@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 title: YZ Hakkında Yanlış Kanılar
 created: "2026-10-14T21:35:00-04:00"
 type: concept
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ YZ hakkındaki yanlış kanılar önemlidir, çünkü bilgi tabanının [[cognit
 
 ## YZ yanlış kanıları nedir
 
-Buradaki bir yanlış kanı, bir modelin nasıl çalıştığına dair sadece bir cehalet değildir — YZ ile etkileşimde sistematik hatalar üreten, etkin olarak benimsenen, çoğu zaman kendini güçlendiren bir inançtır. [[learning-sciences|Öğrenme biliminde]] incelenen alan yanlış kanılarına doğrudan benzerler: karşılarına çıkılana kadar istikrarlı, makul ve düzeltmeye dirençli. Onları düzeltmek, [[ai-literacy|YZ okuryazarlığı]] ve [[trust-calibration|güven kalibrasyonu]] eğitiminin çekirdek amacıdır.
+Buradaki bir yanlış kanı, bir modelin nasıl çalıştığına dair sadece bir cehalet değildir — YZ ile etkileşimde sistematik hatalar üreten, etkin olarak benimsenen, çoğu zaman kendini güçlendiren bir inançtır. [[learning-sciences|Öğrenme biliminde]] incelenen alan yanlış kanılarına doğrudan benzerler: karşılarına çıkılana kadar istikrarlı, makul ve düzeltmeye dirençli. Onları düzeltmek, [[ai-literacy|YZ okuryazarlığı]] ve [[trust-calibration|güven kalibrasyonu]] eğitiminin çekirdek amacıdır. Bilgi işlem sınıflarında somut biçimler alırlar: 145 bilgisayar bilimi öğrencisinin %56,6'sı kod tamamlamanın neden başarısız olduğuna dair yanlış bir inanca sahipti ve 29'u aracın diğer kullanıcıların depolanmış kodunu getirdiğine inanıyordu ([[misconceptions-cs-mental-models-code-completion-2026|Nabid ve ark., 2026]]).
 
 ## Akademik bağlamlarda yaygın yanlış kanılar
 
@@ -68,6 +68,8 @@ Buradaki bir yanlış kanı, bir modelin nasıl çalıştığına dair sadece bi
 - **Samimiyet-güvenlik yanılsıması (çocuklar)** — dostça görünen bir YZ’nin doğası gereği güvenli ve casusluk yapma olasılığı daha düşük olduğuna inanmak. [[children-ai-safety-misconceptions-2026|Leisten ve ark. (2026)]], 10–16 yaş arası 71 çocuğu (*M*age = 12,90) inceledi ve [[open-source|açık kaynak]] sosyal robot Blossom çevresinde altı odak grup (n = 36) yürüttü; temel YZ bilgisinin yaşla güvenilir şekilde arttığını (*M* = 6 üzerinden 4,41; β = 0,17) bulurken güvenlik tutumlarının belirsiz kaldığını (önem *M* = 2,51, mevcut güvenlik *M* = 2,77, 1–4 ölçeğinde) gördü; bunlar 12–13 yaşındaki bir çocuğun "belki iyi arkadırsa bu kadar casusluk yapmaz" inancında ve YZ bilgisinin bir düğmeye basıldığında silinebileceği, hacklemenin kaçırmaya yol açtığı ve "wifi’nin beyne ışıdığı" inançlarında yakalandı.
 
 **Dürüstlük gri bölgesinin iki uçtan ibaret olmayan bir yapısı vardır.** 20 öğrenciyle yapılan görüşmeler, sohbet kayıtları ve ders belgeleriyle birlikte, YZ politikasının yaşadığı beş ayrı alan buldu: öğretim elemanının niyetinden resmî politikaya, öğrencinin kendi politikasından fiilî uygulamaya kadar; ayrıca altı sınıfta 23 ayrı akılcılaştırma ([[student-rationalization-ai-writing|Kim ve ark., 2026]]). Akılcılaştırmalar, kullanımı yönlendirmek için değil, çoktan gerçekleşmiş kullanımı açıklamak için bir araya getirilmiş, duruma ve sonradan üretilmiş gerekçelerdi. Katı bir yasak, kullanımı engellemekten çok uymak isteyen öğrencilerde ahlaki çatışmayı yoğunlaştırdı; bu da düzeltme hedefini kuralın ifadesinde değil politika alanında konumlandırır.
+
+Bir öğrenci aynı makineyi hem abartabilir hem küçümseyebilir. 11–13 yaşlarındaki on Avustralyalı öğrenciyle yapılan odak gruplarında [[mills-genai-misconceptions-middle-school-2026|Mills ve Morrison]], üretici YZ'nin her şeyi bilen bir kasa ve en güvenilir kaynağı döndüren bir web araması olarak tanımlandığını kaydetti. Aynı öğrenciler, aracın ancak kullanıcısı kadar akıllı olabileceği yönünde karşıt inancı da taşıyordu ve sınırları doğrudan sorulduğunda neredeyse hiçbiri uydurmayı adlandırmadı. Yanlış kanı envanterlerine ilişkin mevcut anlatılar büyük ölçüde yükseköğretimden çekilmiştir. Ortaokul sürümü, makinenin bir arama modelini ekler; uydurma konusundaki bir uyarının tutunacak hiçbir yeri yoktur.
 
 ## Kurumsal ve kamusal YZ mitleri
 
@@ -94,6 +96,8 @@ Bu genişlik, bilgi tabanının yanlış kanıları tamamen öğrenciye dönük 
 ## Yanlış kanıları düzeltmek
 
 Düzeltme tek seferlik bir açıklama değil, [[metacognition|metabiliş]] ve [[self-regulated-learning|öz düzenlemeli öğrenme]] geliştiren süregelen bir [[ai-literacy|YZ okuryazarlığı]] sürecidir: öğrencilere (ve çevrelerindeki yetişkinlere) bağımlılıklarını izlemelerinde, bir modele ne zaman güvenip ne zaman itiraz edeceklerini kalibre etmelerinde ve kendi [[cognitive-offloading|bilişsel işlerini]] baypas etmenin bedelini görmelerinde yardım etmek. Yanlış kanılar dirençli olduğundan, en iyi kanıtla doğrudan yüzleşme yoluyla ele alınırlar — öğrencilerin YZ kötüye kullanımının öğrenme zararını çoğu zaman *algılamadıkları* bulgusu dahil.
+
+Yüzleşme, yerinden etme değildir. Teknik bölümü ön eğitim, ince ayar ve pekiştirmeli öğrenmeyi anlatan altmış dakikalık bir atölye, arama inancını bulduğu yerde bıraktı: katılımcıların %35'i hâlâ ChatGPT'nin internette arama yaptığını söyledi, önceki oran %36'ydı; 36 kişiden 53'ü oturum sırasında modelin insan müdahalesi olmadan internet materyaliyle eğitildiğine katılmıştı. Çeldirici, bölümün ortadan kaldırmak için kurulduğu inançtı; bu da doğru bir açıklamanın yerine oturduğunu varsaymak yerine öğretimin her iki tarafında özgül inancı ölçmek için bir argümandır ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault ve ark., 2025]]).
 
 **Çürütme metni çekirdek bir düzeltme tekniğidir.** Yanlış kanılar etkin olarak benimsendiğinden ve dirençli olduğundan, en doğrudan kanıta dayalı strateji [[refutation-text|çürütme metni]]dir — yanlış kanıyı belirten, onu açıkça çürüten ve doğru kavramı sunan bir öğretim metni. Bu, [[learning-theories|öğrenme biliminde]] incelenen alan yanlış kanılarını düzeltmek için kullanılan aynı teknik ailesidir, burada YZ’nin kendisi hakkındaki öğrenci inançlarına uygulanır. Bilgi tabanının [[refutation-text|çürütme metni]] kavram sayfası, bunun [[ai-education|eğitimde Yapay Zeka]] bağlamında nasıl geçerli olduğunu üç tamamlayıcı şekilde sentezler:
 

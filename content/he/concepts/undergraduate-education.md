@@ -1,7 +1,7 @@
 ---
 title: לימודי תואר ראשון
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-23T15:00:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -97,7 +97,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 ## קשרים
 
-לימודי תואר ראשון יושבים בין שתי רצועות שנחקרו בשיטות שונות. [[secondary-education|חינוך תיכון]] מניח נוכחות חובה, מבוגר שמתווך את הכלי, וכיתה כיחידת ההצבה. הוראה בלימודי תואר ראשון מניחה לומדים שקובעים את שעותיהם ומתייחסת לקורס כיחידה. [[higher-ed|השכלה גבוהה]] היא המסגרת הרחבה — [[governance|ממשל]], [[educational-development|התפתחות סגל]], רכש ותכניות מקצועיות — ורוב הראיה על דיוק ניקוד ו[[educational-policy-ai|מדיניות מוסדית]] יושבת שם. [[graduate-education|לימודי תואר שני]] מזיזה את יחידת העבודה מקורס למחקר מפוקח, שם השאלה הופכת לשאלת שיפוט. [[education-levels|רמות החינוך]] מציגה את מלוא סט הרצועות.
+לימודי תואר ראשון יושבים בין שתי רצועות שנחקרו בשיטות שונות. [[secondary-education|חינוך תיכון]] מניח נוכחות חובה, מבוגר שמתווך את הכלי, וכיתה כיחידת ההצבה. הוראה בלימודי תואר ראשון מניחה לומדים שקובעים את שעותיהם ומתייחסת לקורס כיחידה. [[higher-ed|השכלה גבוהה]] היא המסגרת הרחבה — [[governance|ממשל]], [[educational-development|התפתחות סגל]], רכש ותוכניות [[professions-education|מקצועיות]] — ורוב הראיה על דיוק ניקוד ו[[educational-policy-ai|מדיניות מוסדית]] יושבת שם. [[graduate-education|לימודי תואר שני]] מזיזה את יחידת העבודה מקורס למחקר מפוקח, שם השאלה הופכת לשאלת שיפוט. [[education-levels|רמות החינוך]] מציגה את מלוא סט הרצועות.
 
 ## השלכות לפרקטיקה
 

@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "গঠনবাদ"
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T15:35:39-05:00"
+updated: "2026-12-10T21:13:34-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [community-of-inquiry, cognitive-psychology, active-learning, learning-by-teaching, scaffolding, self-regulated-learning, collaborative-learning, experiential-learning, project-based-learning, embodied-learning, learning-design, generative-ai, intelligent-tutoring, cognitive-offloading, agency, critical-thinking, ai-literacy, misconceptions, learning-theories, behaviorism, chemistry-education, theory-development-aied, productive-failure]
 connected_articles: [lee-learner-question-types-ai-education-2026, mishra-control-vs-agency-history-2025, code-to-learn-genai-artifact-construction-2026, ai-writes-code-student-writes-model-2026, ai-vocational-education-training-review, generative-refusal-ai-tools-for-thought, genai-mindtool-generative-learning, ai-agents-constructive-conflict-design-education-2026, hingle-collaborative-ai-literacy-2025, ai-internal-feedback-evaluative-judgments, icap-cognitive-engagement-llm-agents, conversational-ai-tutors-framework, embodied-inquiry-ai-facilitator-physics-2026, beyond-detection-authentic-assessment-ai-2025, teacher-ai-teaming-five-levels, learning-with-machines-toward-a-theory-of-epistemic-co-agency, ojeda-ramirez-community-based-ai-learning, vargas-ai-catalyst-situated-learning-2026, niari-ai-pedagogical-mediator-collaborative-learning, educational-robotics-pathways-2026, cogevolution-student-cognitive-evolution-agent-2026, synthetic-position-self-authorship-2026, stromberg-generative-ai-learning-penalty-secondary-2026]
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -115,4 +115,4 @@ ai_assist:
 
 - **"প্রশ্ন দেখেই গঠনবাদী শিক্ষণ শনাক্ত করা যায়।"** একটি DeBERTa শ্রেণিবদ্ধক **তথ্যমূলক জ্ঞান-সঞ্চারক প্রশ্ন 96.67% নির্ভুলতায় শ্রেণিবদ্ধ করেছে কিন্তু সহায়তাকারী প্রশ্ন মাত্র 78.79%-এ**, এবং **প্রতিটি মডেল দুটি উচ্চতর-ক্রমের ভূমিকা গুলিয়ে ফেলেছে**। সবচেয়ে গুরুত্বপূর্ণ গঠনটি হলো সেটিই যা স্বয়ংক্রিয় শনাক্তকরণ সবচেয়ে খারাপভাবে সামলায়।
 - **"পাঠের পৃষ্ঠতলীয় বৈশিষ্ট্য তার শিক্ষাগত পদ্ধতি প্রকাশ করে।"** শ্রেণিবদ্ধকের ব্যর্থতা বাস্তবায়নের খুঁটিনাটি নয়। সহায়তাকারী ও গঠনবাদী ভূমিকা কঠিন ক্ষেত্রগুলো ঠিক এই কারণেই যে এগুলো নির্ধারিত হয় শিক্ষক শিক্ষার্থীর চিন্তা নিয়ে কী করেন তা দিয়ে, এবং সেই সম্পর্ক কেবল প্রশ্নের টেক্সট থেকে উদ্ধার করা যায় না।
-- **"গঠনবাদ মানে শিক্ষক ব্যাখ্যা করেন না।"** তত্ত্বটি শিখনকে শিক্ষার্থীর অভিজ্ঞতা থেকে নির্মাণে স্থাপন করে, যা সরাসরি নির্দেশনায় সঙ্গে সঙ্গতিপূর্ণ। এটিকে বলা-নিষেধ হিসেবে দেখা তত্ত্ব ও কার্য-উদাহরণের প্রমাণ উভয়কেই ভুল পড়ে।
+- **"গঠনবাদ মানে শিক্ষক ব্যাখ্যা করেন না।"** তত্ত্বটি শিখনকে শিক্ষার্থীর অভিজ্ঞতা থেকে নির্মাণে স্থাপন করে, যা সরাসরি নির্দেশনায় সঙ্গে সঙ্গতিপূর্ণ। এটিকে বলা-নিষেধ হিসেবে দেখা তত্ত্ব ও [[worked-examples|কার্য-উদাহরণের]] প্রমাণ উভয়কেই ভুল পড়ে।

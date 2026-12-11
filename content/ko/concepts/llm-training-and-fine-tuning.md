@@ -1,7 +1,7 @@
 ---
 title: LLM 훈련과 미세 조정
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-12-10T21:06:39-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 connected_resources: [omniedu]
@@ -14,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [llm, ai-technologies, rag, prompt-engineering, reinforcement-learning, intelligent-tutoring, adaptive-learning, automated-assessment, automated-essay-scoring, ai-feedback-quality, educational-nlp, simulating-students, student-modeling, open-source, benchmark, assessment-validity, pedagogical-safety, ai-sycophancy, hallucination-risk, privacy, human-in-the-loop-ai, metacognition, scaffolding, ai-education]
-connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026]
+connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -77,10 +77,11 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 그 패턴은 매우 다른 과제들에 걸쳐 반복됩니다.
 
 - **교육과정 접지.** 인도 지식 체계에 접지된 24,795개 예시의 다국어 지시 데이터셋은 7B 미세 조정을 만들어 5인 판정 패널에서 **6.39**를 기록하게 했습니다(1,201개의 층화 문항에 대한 중앙값). 이것은 배포 비용의 일부로 강한 일반 참조 모델과 **0.15** 이내의 차이입니다. 한편 같은 기반 모델은 미세 조정 없이는 IKS 특정 차원에서 **거의 제로에 가까운** 점수를 기록했습니다([[iks-instruct-dataset-indian-knowledge|Singaravelu et al., 2026]]). "일반적으로 유능한 것"과 "여기에서 유능한 것" 사이의 그 간극이 도메인 적응의 전부입니다. 저자들이 보고한 반직관적 세부 사항도 주목하십시오. 품질은 데이터 정제와 함께 단조롭게 상승하지 *않았습니다*.
+- **[[curriculum-design|교육과정]] 구조화 자료는 표본 효율적입니다.** 약 2,300개 표본의 동일 예산 아래에서 인민교육출판사 교과서의 K-12 [[knowledge-graph|지식 그래프]]에서 도출한 질의응답 쌍으로 미세 조정한 모형이 여덟 개 주류 지시 문장 말뭉치의 같은 크기 조각을 앞섰고, 그 이득은 훈련된 교과 밖으로도 전이되었습니다. 교육과정 구조가 교육용 훈련 자료를 구별 짓는 요소라는 증거입니다([[liang-k12-kgraph-curriculum-knowledge-graph-2026|Liang 외(2026)]]).
 - **값싸게 얻는 평가 신뢰성.** 대략 **3,900**개의 모아진 채점 예시에 훈련된 단일 LoRA 어댑터는 다섯 개의 작은 공개 모델(4B–30B)을 두 개의 컴퓨터 과학 시험에 걸쳐 인간 채점자와 동등 이상으로 끌어올렸고, 페르소나 민감도를 거의 지웠습니다(드리프트 ≤ 0.32 MAE)([[llm-graders-computer-science-exams-2026|Habibullah, 2026]]). 하나의 어댑터, 하나의 데이터셋, 여러 기반 모델 — 이것이 실천적 배포의 형태입니다.
 - **선택적 자동화.** 자신감은 채점 오차의 신뢰할 만한 예측 변수였습니다(β = −0.602, p < .001). 가장 자신감 없는 응답의 하위 **20%**를 인간 검토로 라우팅하는 것이 미세 조정된 GPT-3.5 모델을 r = 0.781에서 **r = 0.822**(RMSE 0.5990 → 0.5544)로 옮기면서 수동 채점 작업을 약 **80%** 줄였습니다([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]). 여기서 미세 조정은 인간을 대체하는 것이 아닙니다. 인간의 주의를 감당 가능하게 만드는 것입니다.
 - **손으로 채점하지 않아도 될 구성개념의 측정.** 미세 조정된 헝가리 트랜스포머(hubert-base-cc, PULI-BERT-Large)는 [[teacher-education|교사 훈련]]에서 [[reflection|성찰]] 서술 채점을 위해 TF-IDF 특징과 Qwen3 임베딩과 비교 벤치마킹되었고([[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]), 미세 조정된 [[multimodal|다중 모달]] 모델(Qwen3.5 기반)이 객관식 문항의 문항 특성 곡선을 재구성함이 보여졌습니다. 3PL과 MCM 곡선에 인코딩된 응답 패턴을 알려지지 않고 학습한 것입니다([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]).
-- **[[curriculum-design|교육과정]] 구조화 자료는 표본 효율적입니다.** 약 2,300개 표본의 동일 예산 아래에서 인민교육출판사 교과서의 K-12 [[knowledge-graph|지식 그래프]]에서 도출한 질의응답 쌍으로 미세 조정한 모형이 여덟 개 주류 지시 문장 말뭉치의 같은 크기 조각을 앞섰고, 그 이득은 훈련된 교과 밖으로도 전이되었습니다. 교육과정 구조가 교육용 훈련 자료를 구별 짓는 요소라는 증거입니다([[liang-k12-kgraph-curriculum-knowledge-graph-2026|Liang 외(2026)]]).
+- **견고성 훈련은 배포 격차의 일부를 되사올 뿐, 전부를 되사지는 못합니다.** 모델이 스스로 검증한 답과 합성적으로 열화된 뷰에 대한 자기 정렬 훈련은 깨끗한 숙제 이미지와 촬영된 숙제 이미지 사이의 평균 33.9포인트 격차 가운데 7.0~9.0포인트를 회복했으나, 깨끗한 이미지 정확도 2~3포인트를 대가로 치렀습니다([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al., 2026]]). 모델이 실제로 만나게 될 분포를 향해 훈련하는 것은 할 만한 일이지만, 그 맞교환은 공짜가 아니라 명시적입니다.
 
 ## 실천에서의 파라미터 효율적 적응
 

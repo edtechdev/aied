@@ -1,13 +1,13 @@
 ---
 title: علم النفس المعرفي
 created: "2026-10-12T21:18:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T21:25:00-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -23,8 +23,8 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -67,6 +67,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 تتبّع الحملُ كيفيةَ تنظيم الجهد لا مقدار ما أُنفق منه: فمن بين 67 طالب معلّم يصمّمون خطط دروس بالذكاء الاصطناعي التوليدي، لم تختلف المجموعة الأعلى جودة في الجهد المبلَّغ عنه (2.85 مقابل 3.26) لكنها أبلغت عن طلب ذهني أدنى (3.09 مقابل 4.03) وإحباط أدنى (2.12 مقابل 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 وتطبق نظرية ماير المعرفية للتعلّم متعدد الوسائط (CTML) فرضيات الذاكرة العاملة ذاتها على المواد ذاتها، ووصفاتها ملموسة بشكل غير معتاد: يتعلم المتعلّمون أفضل من الكلمات والصور معًا من الكلمات وحدها، وعند إقصاء المادة الخارجية، وعندما يكون الدرس مقسّمًا وبإيقاع المستخدم لا معروضًا كوحدة متصلة واحدة، وعندما تظهر الكلمات والصور المتقابلة قريبةً وفي الوقت نفسه، وعندما يكون السرد حواريًا وبصوت بشري ودود لا رسميًا أو مولَّدًا آليًا.
+
+### الانتباه: يُقاس باستمرار ونادرًا ما يُعرَّف
+
+وضعت الإدراكية الانتباه بين عملياتها الجوهرية ثم تركت المصطلح فضفاضًا، وقد حملت أدبيات تعليم الذكاء الاصطناعي هذا الارتخاء معها. فهو في الدراسات هنا يسمّي ثلاثة أشياء مختلفة: إلى أين تتوجّه النظرة، وهل يبقى الذهن على المهمة، ومقدار جهد الضبط الذي تستدعيه المهمة. ولكل منها مقياسه، وخلطها هو سبب سوء انتقال أرقام الدقة بين الأوراق.
+
+ويُظهر كشف الشرود الذهني كلفةَ ذلك الارتخاء. فقد راجع Bodonhelyi وزملاؤه 60 دراسة، ثم أعادوا تشغيل 14 مجموعة بيانات تحت بروتوكول واحد مستقلّ عن الشخص: فهبط متوسط AUC من 87.6% كما أُبلِغ عنه إلى 59.1% عندما اختُبر النموذج على متعلّمين لم يرهم ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). وبقي كل وسيط فوق الصدفة ولم يتجاوزها بأي مقدار يُذكر، وهذه هي الحال الأمينة للفن في [[sensor-and-gaze-analytics|استشعار الانتباه]] داخل الصفوف.
+
+والانتباه أيضًا نتيجة يُتَّهم استخدام الذكاء الاصطناعي بإضعافها، والأدلة تنقسم بحسب الآلية. فبين 530 طالبًا جامعيًا، كانت الاستراتيجيات التي تزامنت مع تشتّت رقمي أدنى هي استراتيجيات التنظيم الذاتي — تحديد الأهداف، وتهيئة البيئة، وإدارة الوقت — لا القوة الإرادية ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). وأجرى ثلاثة عشر طفلًا بين السادسة والسابعة وستة عشر راشدًا المحادثة نفسها التي استمرت خمس دقائق مع ChatGPT داخل ماسح؛ فأظهر الراشدون ترابطًا أقوى داخل الشبكة الجبهية-الجدارية (F(1,27) = 8.77، P = 0.006) وشبكة البروز (F(1,27) = 5.65، P = 0.025)، ولم يُظهر الأطفال ذلك ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). وهذا فرق نمائي صغير في مهمة واحدة، لا حكم على مدى الانتباه.
+
+وبالنسبة للممارسة يهمّ التمييز: فالأداة التي تبلّغ عن «انتباه» تبلّغ في الأغلب عن نظرة أو عن مصنّف خارج المهمة، ولا يرخّص أيٌّ منهما الادعاء بأن المتعلّم منخرط أو متعلّم. انظر [[student-engagement|انخراط الطلاب]] لجانب النتيجة.
 
 ### الإدراكية مقابل السلوكية والبنائية
 

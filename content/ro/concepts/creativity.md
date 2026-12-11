@@ -1,9 +1,9 @@
 ---
 title: "Creativitate"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/creativity"
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [critical-thinking, design-thinking]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -43,6 +43,7 @@ Creativitatea acoperă capătul de gândire divergentă al spectrului cognitiv �
 - **Amplificare:** IA poate acționa ca partener de gândire divergentă — făcând brainstorming de alternative, generând contraargumente și oferind perspective pe care învățăcelul nu le-ar lua în considerare. Configurațiile [[agentic-ai|multi-agent]] specializate pe roluri pot reface diversitatea ideilor.
 
 - **Formularea de probleme ca sarcină de creativitate.** Printre 154 de studenți și profesori din Chile, Mexic și Peru, doar 4.0% până la 10.1% dintre problemele create au atins maximul de șase indicii necesare, iar evaluatorii LLM au fost de acord cu oamenii la un kappa ponderat cuadratic peste 0.30 ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya et al. (2026)]]).
+- **Fluxul de lucru decide proprietatea.** Într-un experiment randomizat de compunere de cântece cu 380 de participanți, cei care au păstrat deciziile emoționale și lirice au raportat o proprietate psihologică și o autenticitate expresivă mai puternice, iar propriile explicații scrise ale cântecelor au fost mai profunde ([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]]).
 - **Modalitatea se potrivește cu faza creativă.** Într-un experiment 2 × 2 cu 120 de studenți la artă și design, IA pe bază de text în timpul divergenței a depășit IA generativă de imagini la performanța creativă divergentă (diferență medie 0.823, p ajustat Holm < 0.001) ([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]). Avantajul generării de imagini la convergență nu a supraviețuit corecției Holm (p ajustat = 0.052), iar nicio secvență — inclusiv Text-to-Image — nu a depășit alternativele la performanța creativă finală. Câștigurile la nivel de fază nu s-au însumat într-un produs superior.
 - **Riscul de omogenizare:** asistența cu un singur model poate reduce diversitatea ideilor între studenți, astfel încât același model produce rezultate convergente. Aceasta este o amenințare directă la creativitate în [[writing-education|educația scrisului]] și în [[design-education|educația designului]].
 - **Omogenizarea este o proprietate a implementării, nu a asistenței IA ca atare.** Într-un experiment de scriere cu 247 de participanți, atât asistența cu un model, cât și cea cu două modele au ridicat calitatea eseului (Δ = 0.332 și 0.234 față de control), însă doar condiția cu două modele a readus diversitatea ideilor între participanți la nivelul de bază ([[multi-agent-llm-social-learning|Kumar et al. (2026)]]). Rezultatele convergente în cauză sunt produse de *un* model folosit de toți, așa că pârghia de proiectare este numărul și distinctivitatea asistenților, nu prezența IA.

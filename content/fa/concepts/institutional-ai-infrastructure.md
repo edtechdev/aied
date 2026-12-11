@@ -1,9 +1,9 @@
 ---
 title: "زیرساخت AI نهادی (Institutional AI Infrastructure)"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T18:12:54-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]

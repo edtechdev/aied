@@ -1,14 +1,14 @@
 ---
 title: "Rezolvarea de probleme"
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:01:19-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: "concepts/problem-solving"
-source_updated: "2026-11-30T07:07:31-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -42,6 +42,10 @@ Totuși aceleași instrumente pot eroda exact competența pe care pretind că o 
 ### Rezolvarea de probleme în cercetarea despre educația cu IA
 
 Literatura abordează rezolvarea de probleme prin lentile distincte, dar convergente. [[llm-critical-thinking-teamwork-review|O revizuire sistematică PRISMA]] constată că LLM-urile produc adesea răspunsuri incomplete sau incorecte, determinându-i pe studenți să pună la îndoială, să verifice și să îmbunătățească informația — transformând imperfecțiunile modelului în cicluri de validare și corectare care întăresc [[critical-thinking|gândirea critică]] și independența mentală. În loc să trateze problemele ca date, alte lucrări pun în prim-plan *formularea problemelor*: [[genai-assisted-problem-posing-physics-2026|antrenarea studenților să își genereze propriile probleme de fizică]] susține [[transfer-of-learning|transferul]] și studiul individual, iar [[dai-chatbots-problem-posing-primary-2026|chatboturile GenAI]] au îmbunătățit calitatea formulării problemelor la elevii din primar și au redus încărcarea cognitivă în [[inquiry-based-learning|învățarea bazată pe investigație]].
+
+*Generarea* de probleme este o decizie de proiectare separată de rezolvarea de probleme și poate schimba atât performanța, cât și preferința. Într-un studiu intra-subiect cu 14 studenți la inginerie mecanică, Das și colegii au comparat probleme originale din manual cu versiuni rescrise de [[generative-ai|IA generativă]] și versiuni care combinau conținutul din manual cu formularea IA ([[das-genai-mechanical-engineering-problem-generation-2026|Das et al., 2026]]). Studenții au obținut scoruri mai mari la problemele generate de IA (6,62) decât la cele din manual plus IA (4,44) sau la cele din manual (3,31), dar au preferat versiunile din manual (0,92) în fața celor combinate (0,13) și a celor generate de IA (−0,23). Cererea mentală nu a diferit după sursa problemei; ea a diferit după temă, cu forjarea la 15,13 pe scara de 20 de puncte, față de îndoire la 7,11.
+
+Autorii citesc rezultatul de performanță ca pe un posibil efect al unei reprezentări mai bogate a problemei, iar nu ca pe o dovadă a unei învățări mai profunde, și avertizează că eșantionul de 14 persoane, ordinea fixă, problemele cu un singur răspuns și o singură versiune de model fac constatarea exploratorie. Implicația practică este să împerechezi problemele generate cu schele care îi ajută pe studenți să deslușească scenariul, iar nu să înlocuiești de tot problemele din manual.
 
 Sprijinul de tip schelă și evaluarea sunt de asemenea centrale. [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Schelele IA adaptive]] derivate din extragerea de secvențe din tiparele de proces ale fiecărui student sporesc performanța în sarcină la rezolvarea colaborativă de probleme de [[math-education|matematică]] — deși sprijinul de tip schelă la nivel maxim a crescut și comportamentul de scriptare. Structura din interiorul schelei, nu doar prezența ei, este ceea ce o împiedică să se prăbușească în simplă dare de răspunsuri. Un tutor LLM ghidat de reguli, construit ca diagnosticare, selecție a intenției și generare constrânsă de răspuns, a ținut tutorul și studenții la scenariul intenționat de alternare a turnurilor de vorbire în 36 din 40 (90%) de sesiuni reale de clasa a V-a, iar porțile sale anti-dezvăluire și de finalizare au redus darea prematură de răspunsuri ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu și Sun, 2026]]). Cea mai puternică afirmație de design a autorilor este una substractivă: aritmetica a rămas în afara rolului tutorului și a fost returnată studentului, după ce tutorul a produs aritmetică incorectă în 4 din 40 de sesiuni.
 

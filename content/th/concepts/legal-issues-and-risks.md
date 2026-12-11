@@ -1,7 +1,7 @@
 ---
 title: ประเด็นและความเสี่ยงทางกฎหมาย (Legal Issues and Risks)
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
@@ -23,7 +23,7 @@ connected_concepts: [academic-integrity, ai-detection, remote-proctoring, assess
 connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, wright-transcription-not-generation-2026, harerimana-remote-proctoring-nursing-scoping-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, gutowski-hurley-genai-policy-legal-education-2025, qian-governing-genai-higher-ed-policy-2026, crompton-governing-genai-higher-ed-delphi-2026, sharma-judgment-visible-genai-assessment-2026, shin-ai-policies-sld-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026]
 contributors: [editor]
 created: "2026-12-01T22:20:48-05:00"
-updated: "2026-12-01T22:20:48-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -78,7 +78,7 @@ updated: "2026-12-01T22:20:48-05:00"
 
 ### เลยประตูมหาวิทยาลัยออกไป
 
-สำหรับหลักสูตรวิชาชีพ ความเสี่ยงไม่ได้จบที่การสำเร็จการศึกษา Gutowski และ Hurley บันทึกว่ากฎความประพฤติวิชาชีพที่ผูกพันทนายความผู้ปฏิบัติงาน — หน้าที่ด้านสมรรถนะทางเทคโนโลยี การรักษาความลับ การกำกับดูแลผู้อื่นที่ใช้เครื่องมือ และความซื่อตรงต่อศาล — ติดอยู่กับการใช้เอไอแล้ว และ[[hallucination-risk|การกุข้อมูล]]ของหลักฐานอ้างอิงได้นำไปสู่การลงโทษผู้ปฏิบัติงานที่ยื่นคดีซึ่งถูกกุขึ้น ตรรกะการถ่ายโอนเดียวกันนี้ใช้ในทุกที่ที่มีใบอนุญาต การขึ้นทะเบียน หรือหน้าที่ตามกฎหมายติดตามบัณฑิตไป ซึ่งเป็นเหตุผลว่าทำไมหน้า[[legal-education|การศึกษากฎหมาย]]และหน้า[[medical-education|การศึกษาวิชาชีพสุขภาพ]]จึงควรอยู่ข้างหน้านี้
+สำหรับ[[professions-education|หลักสูตรวิชาชีพ]] ความเสี่ยงไม่ได้จบที่การสำเร็จการศึกษา Gutowski และ Hurley บันทึกว่ากฎความประพฤติวิชาชีพที่ผูกพันทนายความผู้ปฏิบัติงาน — หน้าที่ด้านสมรรถนะทางเทคโนโลยี การรักษาความลับ การกำกับดูแลผู้อื่นที่ใช้เครื่องมือ และความซื่อตรงต่อศาล — ติดอยู่กับการใช้เอไอแล้ว และ[[hallucination-risk|การกุข้อมูล]]ของหลักฐานอ้างอิงได้นำไปสู่การลงโทษผู้ปฏิบัติงานที่ยื่นคดีซึ่งถูกกุขึ้น ตรรกะการถ่ายโอนเดียวกันนี้ใช้ในทุกที่ที่มีใบอนุญาต การขึ้นทะเบียน หรือหน้าที่ตามกฎหมายติดตามบัณฑิตไป ซึ่งเป็นเหตุผลว่าทำไมหน้า[[legal-education|การศึกษากฎหมาย]]และหน้า[[medical-education|การศึกษาวิชาชีพสุขภาพ]]จึงควรอยู่ข้างหน้านี้
 
 ## คำถามที่ยังเปิดอยู่
 

@@ -2,7 +2,7 @@
 title: 교육 기술 개발자
 connected_resources: [playlab]
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,8 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 **증거 기반은 보이는 것보다 약합니다.** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]]는 AI가 교육을 향상시킨다고 주장한 14개의 [[meta-analysis-systematic-review|메타분석]]을 감사하여, 그 어느 것도 주장을 정당화하지 못한다고 밝혔습니다. 두 편을 제외한 모두가 처치(treatment)를 교수법적 개입이 아닌 도구로 정의했고, 검증된 1차 연구 59편 중 61%에 타당성 문제가 있었으며, 보고된 모든 곳에서 이질성이 높았고, 조절자 분석은 검정력이 부족했으며, 출판 편향은 한 번도 타당하게 평가되지 않았습니다. 철회된 메타분석이 이후 표집 논문의 60%에서 여전히 권위 있는 인용으로 사용되었습니다. 개발자에게 "AI가 학습을 향상시킨다"는 것은 제품 범주에 대한 주장이지, 설계 투입물이 아닙니다.
 
 **정확성만이 아니라 불확실성과 전체 비용을 보고하십시오.** [[stanbkt-bayesian-knowledge-tracing|StanBKT]]의 경우, 베이지안 추론은 예측에서는 아무것도 사지 못하지만, 어떤 효과가 신용할 만한지 말할 수 있게 해 준다는 점에서 모든 것을 사들입니다. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]]는 검색 제거 실험, 양자화 인식 [[llm-training-and-fine-tuning|미세조정]], VRAM, 질의당 에너지, 그리고 검색된 오픈 자료에 대해 측정된 [[hallucination-risk|환각]]을 보고합니다. 저자들 스스로 그 시스템은 검증된 튜터가 아니라는 단서를 달았습니다. 이것이 배포 주장을 검증 가능하게 만드는 [[ai-ed-evaluation|평가]] 규율입니다.
+
+**헤드라인 평균은 모형이 더 나빠진 단계를 감출 수 있습니다.** GRACE는 기존 그래프 [[cognitive-diagnosis|인지 진단]] 백본을 지속적 갱신으로 감쌉니다. 128차원 노드 임베딩 각각이 단계 고유 절반과 단계 일반 절반으로 나뉘므로, 새 학생과 연습이 들어와도 매개변수 수와 개체별 [[learning-analytics|학습 분석]] 저장량이 고정됩니다. GRACE는 대부분의 데이터셋–백본 조합에서 순진한 미세 조정을 앞섰지만(ASSIST-17에서 AUC 0.7108 대 0.7046), 대부분의 설정에서 전체 재훈련이 순위 품질에서 여전히 이겼고, 부호 있는 평균 망각은 모든 곳에서 음수였습니다. GRACE는 ASSIST-17에서 미세 조정보다 초기 단계 정확성을 더 많이 잃었습니다(AF-ACC −0.2093 대 −0.1654). 단계별 지표를 출하하십시오([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## 교사 및 학습자와의 공동 설계
 

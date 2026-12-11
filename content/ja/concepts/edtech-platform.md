@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: エドテック・プラットフォーム
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 - **独自のプラットフォーム**は研究への障壁を生みます。[[adaptive-learning|適応学習]]実験を再現または拡張したい研究者は、しばしば少数の閉じたプラットフォームに閉じ込められます。
 - **オープンなプラットフォーム**はこの障壁を下げます。**OATutor**は、ITS の原理に基づいて構築られた最初のオープンソースの適応個別指導システムです——MIT ライセンスのコードベースとクリエイティブ・コモンズの代数内容ライブラリ、[[knowledge-tracing|知識追跡]]による習熟度推定、組み込みの A/B テストを持ち、研究者がエンドツーエンドのシステム全体をフォークし、実験し、公開できます。([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **透明性は前もって組み込まれている。** 同じ48のプラットフォーム方針の監査において、データ収集と第三者共有は比較的よく開示されていた一方、AI 固有の開示と説明責任は遅れをとり、48のプラットフォームのうち16（33%）は、目に見える AI 機能がありながら意味のある AI 開示をしていませんでした（[[edtech-privacy-deferral-2026|Nair & Greenstadt（2026）]]）。
+- **開放性は研究上の便宜としてのみならず、採用としても現れる。** 学習管理システム内の AI に関する43件の研究において、Moodle は実装の44.4%を担っており、著者らはこれを REST API と LTI サポートによるものとしている。Canvas と Blackboard は主にエンタープライズ分析の API を通じて参入した（[[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha ら（2026）]]）。
 - **LMS の API は、ゲーム統合型プラットフォームが評価できるものを制限する。** Blackboard の内容から遊べる世界を生成したハイパーゲーミフィケーションの試行は、多肢選択式や自由記述の問題を描画できませんでした。なぜなら、学生スコープのトークンは問題内容を返さず、実行時の解答を投稿するためのエンドポイントが存在しなかったからです（[[hypergamification-game-engine-lms|Yusubov ら（2026）]]）。
 - **隔離とコストはプラットフォーム設計の変数である。** VISMATIC は、ルートレスのコンテナ——JupyterHub とは異なり、横方向の移動とホストの侵害を防ぐ——を、API 水準のプロセス・テレメトリと対にし、10〜20台分の定格の単一 Raspberry Pi 5 ノード上で19人の学生と1,880件の記録されたイベントを動かしています（[[vismatic-secure-sandbox-cs-education|Arroyo ら（2026）]]）。
 

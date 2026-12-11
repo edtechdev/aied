@@ -1,7 +1,7 @@
 ---
 title: ИИ-аватары и синтетические преподаватели
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-28T20:20:00-05:00"
+updated: "2026-12-10T22:35:52-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
@@ -45,7 +45,7 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avata
 
 ## Шесть ролей, которые может занимать синтетический человек
 
-**Преподаватель на экране.** Клонированный ведущий проводит записанное видео. В большом онлайн-курсе для бакалавриата [[personalized-ai-generated-videos-preference-2026|Tomlinson и др. (2026)]] отрисовали три адаптированных к предметной области варианта каждой темы с аватаром HeyGen, клонированным с преподавателя, проверили их до публикации и выложили в LMS.
+**Преподаватель на экране.** Клонированный ведущий проводит записанное видео. В большом онлайн-курсе для [[undergraduate-education|бакалавриата]] [[personalized-ai-generated-videos-preference-2026|Tomlinson и др. (2026)]] отрисовали три адаптированных к предметной области варианта каждой темы с аватаром HeyGen, клонированным с преподавателя, проверили их до публикации и выложили в LMS.
 
 **Репетитор или педагогический агент.** [[elevate-genai-virtual-tutors|ELEVATE]] строит 3D-аватара-репетитора, работающего целиком на локальном оборудовании, со слоем для преподавателя, управляющим персоной, голосом, позицией и темпом. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] описывает ту же роль в иммерсивных медиа: агент, который направляет, задаёт вопросы и объясняет.
 

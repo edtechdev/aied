@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "Privacy"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T20:21:36-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: "concepts/privacy"
-source_updated: "2026-11-24T10:35:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ La privacy è la precondizione per un'IA affidabile nell'educazione. Poiché i s
 
 - **Competenze e autorità falliscono separatamente.** Un framework di Hypothesis and Theory per la protezione dei dati degli studenti individua due fallimenti contrastanti: insegnanti che riconoscono un problema di privacy ma mancano dell'autorità o di un'alternativa approvata per agire, e istituzioni che offrono servizi tutelati mentre gli insegnanti divulgano informazioni non necessarie o accettano inferenze non supportate ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Esso tratta ciascuna decisione di raccogliere, trasmettere, inferire o divulgare dati degli studenti come unità di analisi, con competenza dimostrata e abilitazione istituzionale misurate separatamente.
 
+**I docenti sono sorvegliati dagli stessi sistemi che sorvegliano gli studenti.** Un'indagine AAUP del 2026 ha raccolto resoconti di IA che scansionava i programmi dei corsi alla ricerca di termini come DEI o genere, di account di posta universitari usati da aziende esterne, e di funzioni di chatbot dentro piattaforme obbligatorie senza interruttore di disattivazione ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Nulla di questo è stato descritto come oggetto di consenso, e i rispondenti hanno detto di non poter sapere quali protezioni si applicassero. Vale la pena separarlo dal proctoring: il sistema non guarda uno studente sostenere un esame, guarda la persona assunta per insegnare, attraverso un'infrastruttura che l'istituzione controlla e che il fornitore può leggere.
+
 ## Sicurezza dei bambini e protezioni K-12
 
 Gli ambienti [[k-12]] richiedono garanzie di privacy più forti perché chi apprende è minorenne. Questo estende la privacy oltre la protezione dei dati fino alla [[pedagogical-safety|sicurezza pedagogica]]: gli strumenti che usano i bambini non devono solo proteggere i loro dati, ma anche proteggerli dal danno. La [[child-safety-genai|ricerca sulla sicurezza dei bambini]] mostra che i classificatori di sicurezza generici spesso non riescono a rilevare prompt non sicuri legati all'educazione provenienti da bambini, avvertendo che le scuole non possono dare per scontato che le garanzie standard dei modelli proteggano gli utenti più giovani — hanno bisogno di valutazioni specifiche per l'infanzia, test fondati su incidenti reali e [[human-in-the-loop-ai|supervisione umana]]. L'inquadramento collega la privacy all'[[equity-in-ai-education|equità]]: chi è protetto dalle pratiche di sicurezza e privacy predefinite riflette la sicurezza e l'autonomia di chi il sistema tratta come non negoziabili.
@@ -90,6 +92,8 @@ Gli ambienti [[k-12]] richiedono garanzie di privacy più forti perché chi appr
 - **Le soglie di età sono previste dalla legge, non dal contratto.** Un prodotto i cui termini dicono "13 anni o più" non elude per questo la COPPA: la norma si applica quando un servizio è rivolto ai bambini o il fornitore ha effettiva conoscenza che un utente ha meno di 13 anni, quindi il controllo dell'età e la minimizzazione dei dati appartengono ai termini di dispiegamento, non al testo del fornitore. A norma degli articoli 8 e 12 del GDPR la soglia equivalente è generalmente 16 anni per il consenso parentale verificabile, con un'informativa adeguata all'età ([[stefanile-middle-secondary-ai-guidance-2026|Stefanile, 2026]]).
 
 ## La privacy nella pratica
+
+- **De-identificare il video, non solo il verbale.** La cartoonification in tempo reale del feed di ciascuno studente durante discussioni su temi sensibili alzava il tono emotivo espresso e nello stesso tempo rimuoveva il volto identificabile: un progetto dal lato della cattura che conserva il segnale delle [[learning-analytics|learning analytics]] che un modulo di consenso non fornisce ([[eze-anderson-worsley-cartoonification-visual-privacy-2026|Eze, Anderson e Worsley, 2026]]).
 
 - **Trattare la privacy come requisito progettuale, non come ripensamento politico.** L'esempio di [[teachlm-post-training-llms-education|TeachLM]] mostra che consenso, anonimizzazione e trattamento sicuro dei dati possono essere integrati nella stessa pipeline dei dati — un modello per approvvigionare eticamente i dati autentici che rendono efficaci i [[intelligent-tutoring|tutor di IA]].
 - **Progettare per la minimizzazione dei dati.** Prediligere approcci che raccolgono solo ciò che l'adattamento richiede (IA edge/federata, elaborazione sul dispositivo) anziché accumulare per default i dati di interazione. [[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati et al. (2026)]] ne dimostrano una forma federata concreta per la [[cognitive-diagnosis|diagnosi cognitiva]]: più [[llm|API LLM]] commerciali collaborano alla diagnosi aggiungendo localmente rumore di differential privacy ε-local alle previsioni di ciascun modello prima dell'aggregazione, così nessun fornitore vede i dati grezzi degli studenti — un'architettura che tutela la privacy e mantiene funzionale l'[[intelligent-tutoring|istruzione con tutor di IA]] senza centralizzare le traiettorie sensibili degli studenti. L'apprendimento federato consente anche **analitiche inter-istituzionali senza condivisione dei dati**: [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]] addestrano un modello multitask di rischio accademico tra più istituzioni tramite aggregazione federata, così i dati grezzi degli studenti restano locali e vengono condivisi solo i parametri del modello — un'alternativa collaborativa, che tutela la privacy, alle [[learning-analytics|learning analytics]] centralizzate, che conserva la sovranità sui dati catturando al contempo pattern inter-istituzionali.
@@ -102,6 +106,8 @@ Gli ambienti [[k-12]] richiedono garanzie di privacy più forti perché chi appr
 ## Collegamenti
 
 La privacy si collega alle [[learning-analytics|learning analytics]] (il raccoglitore di dati), alla [[personalized-learning|personalizzazione]] (il consumatore di dati), al [[k-12]] (protezioni rafforzate), all'[[ethics|etica]] (il quadro normativo), alla [[regulation|regolamentazione]] (requisiti legali), alla [[governance|governance]] (responsabilità istituzionale), all'[[equity-in-ai-education|equità]] (chi è protetto), alla [[pedagogical-safety|sicurezza pedagogica]] (protezione dei bambini) e alla [[educational-policy-ai|politica educativa sull'IA]] (risposte politiche). È uno dei vincoli fondativi che qualsiasi dispiegamento responsabile di IA nell'educazione deve soddisfare — il motivo per cui, nell'inquadramento della knowledge base, un'IA affidabile inizia da dati affidabili.
+
+**Il monitoraggio dell'attenzione arriverebbe come infrastruttura ad alto rischio.** I segnali di cui ha bisogno sono biometrici, e il benchmark che ne ha trovato l'accuratezza scarsa (si veda [[sensor-and-gaze-analytics|analisi dei sensori e dello sguardo]]) nota che secondo l'AI Act dell'UE tali sistemi sarebbero probabilmente classificati ad alto rischio. Il monitoraggio continuo, aggiungono gli autori, invita agli effetti panopticon e Hawthorne: gli studenti che performano l'attenzione per l'algoritmo anziché impegnarsi con il materiale ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Una capacità che funziona male e costa così tanto da dispiegare deve giustificarsi due volte.
 
 ## Idee sbagliate comuni
 

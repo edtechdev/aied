@@ -1,7 +1,7 @@
 ---
 title: איכות המשוב של בינה מלאכותית
 created: "2026-10-12T21:29:00-04:00"
-updated: "2026-11-29T13:06:59-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
 foundations: [ai-literacy]
@@ -10,7 +10,7 @@ assessment: [ai-feedback-quality, automated-assessment, feedback, formative-asse
 confidence: high
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -34,7 +34,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
-connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026]
+connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026]
 connected_resources: [my-essay-feedback]
 ---
 
@@ -103,8 +103,8 @@ connected_resources: [my-essay-feedback]
   פיגום: חומרים מיוצרים הם תחרותיים כאשר סביבת הלמידה מספקת את המשוב ההסברי שהשיעור
   עצמו אינו מספק.
 
-איכות הנחשבת-על-ידי-תלמיד מעורבת יותר מאשר קבילות: 77 מתוך 93 סטודנטים לתואר
-ראשון מצאו את משוב הבינה המלאכותית קל-להבנה, אך 68 מצאו אותו חוזר-ונשנה ו-79
+איכות הנחשבת-על-ידי-תלמיד מעורבת יותר מאשר קבילות: 77 מתוך 93
+[[undergraduate-education|סטודנטים לתואר ראשון]] מצאו את משוב הבינה המלאכותית קל-להבנה, אך 68 מצאו אותו חוזר-ונשנה ו-79
 סותר-עצמו; רק 31 הסכימו שהוא מציין כתיבה מורכבת או יצירתית, ו-81.7% העדיפו ציון
 אנושי לעבודה סופית ששווה 40% מהציון
 ([[when-students-prefer-ai-scoring-feedback-2026|ילדירים-ארבאסלי ושות' (2026)]]).
@@ -129,6 +129,8 @@ connected_resources: [my-essay-feedback]
   עם הגשות-חוזרות תכופות חזות ביצועים גרועים יותר (B = −0.33, p = .001), ולכן
   מעורבות ושביעות-רצון אינן פרוקסי
   ל[[learning-gains|למידה]].
+
+- **דירוג חיובי אינו מזהה מה הלומד עושה אחר כך.** [[jin-feedback-engagement-ideation-support-2026|Jin ו-Li (2026)]] ערכו ניתוחים משניים חקרניים של שני מאגרי כתיבה שפורסמו, וזיווגו 1,095 מצבי מאמר סמוכים מ-115 לומדים דוברי אנגלית באוניברסיטה בדרום קוריאה עם 582 מפגשי כתיבה טיעונית מ-47 כותבים ב-CoAuthor. מתוך 893 חילופים שדורגו 4–5, 664 (74.4 אחוז) הותירו את המאמר ללא שינוי, וב-CoAuthor אימוץ הצעות גבוה ב-10 נקודות אחוז לווה ב-0.167 נקודות יותר תמיכת אידיאציה נתפסת וב-0.107 נקודות פחות בעלות על הטקסט. דירוג מתעד קליטה ועריכה מתעדת הקשה, ולכן המחברים מציעים לשאול את הלומדים אם הם רוצים הסבר נוסף, שינוי מוצע, או לשמור על הניסוח.
 
 - **סיווג משוב [[benchmark|בבנצ'מרקים]]:**
   [[teaching-feedback-classification-benchmark|בנצ'מרקי משוב בין-לשוניים]] מעריכים
@@ -358,7 +360,7 @@ connected_resources: [my-essay-feedback]
   מדויק ([[luo-eaton-ai-student-feedback-ethics-2026|לואו ואיטון (2026)]]).
 - **כיול:** האם המערכת יודעת מתי היא אינה-בטוחה?
   ([[automated-assessment|הערכה מודעת-אמון בבינה מלאכותית]])
-- **מה שעוזר מיד אחרי שסטודנט אומר שהוא מבולבל.** ב-1,718 אינטראקציות חונכות טבעיות, הרחבה קונקרטית — אנלוגיות, השוואות, דוגמאות פתורות — הכפילה את הסיכויים להחזרת הבנה, בעוד תשובות ארוכות יותר העלו בלבול חוזר; עידוד והתנצלות לא הראו קשר שניתן לזהות ([[sharmin-micro-level-ai-feedback-studychat-tutoring-2026|Sharmin et al. (2026)]]).
+- **מה שעוזר מיד אחרי שסטודנט אומר שהוא מבולבל.** ב-1,718 אינטראקציות חונכות טבעיות, הרחבה קונקרטית — אנלוגיות, השוואות, [[worked-examples|דוגמאות פתורות]] — הכפילה את הסיכויים להחזרת הבנה, בעוד תשובות ארוכות יותר העלו בלבול חוזר; עידוד והתנצלות לא הראו קשר שניתן לזהות ([[sharmin-micro-level-ai-feedback-studychat-tutoring-2026|Sharmin et al. (2026)]]).
 
 הארכיטקטורה יכולה להיות חשובה יותר מן המחבר. [[yap-liu-ai-hybrid-feedback-performance-2026|Yap and Liu (2026)]] ביקשו ממחנכים לכתוב משוב מבוסס-כללים מתוך קריטריונים, מיפויי פריטים ורצועות ביצוע, ואז השתמשו במודל רק כדי להרחיב אותו בפידפורוורד. הסטודנטים דירגו את ההיברידי הזה באופן דומה למשוב מיוצר-בינה מלאכותית לחלוטין בכללותו, אך בעלי ביצועים בינוניים העדיפו את גרסת הבינה המלאכותית בלבד ובעלי ביצועים חזקים דירגו את ההיברידי גבוה יותר.
 
@@ -410,6 +412,12 @@ connected_resources: [my-essay-feedback]
 תשובה נכונה בתור הראשון יכולה להיות שגויה עד השלישי: לאורך 11 מודלים, 12.7 אחוז עברו לתשובה שגויה תחת לחץ סמכות, ולכן איכות המשוב חייבת להימדד לאורך אינטראקציה ולא בתגובה הראשונה ([[liu-educational-sycophancy-2026|Liu & Korolova, 2026]]).
 
 - **רווחי איכות מגיעים מתמיכת המבקר, לא מהפלט הגולמי.** מתרגלים שהשתמשו ב-FeedbackWriter אימצו 51.3% מההצעות ותיקנו 11.3% מהחלטות הרובריקה של הבינה המלאכותית, ואז מסרו הערות ארוכות יותר עם כיסוי רובריקה רחב יותר; איכות השיפוץ עלתה ב-d = 0.50 ללא רווח במבחן-אחרי ([[lu-ai-mediated-feedback-feedbackwriter-rct-2026|Lu et al., 2026]]).
+
+**כלי יכול לצלוח במדדי דיוק ועדיין להיות המקום הלא-נכון להיראות בו.** Rasooli ועמיתיו ביקשו מ-29 תלמידי תיכון בסינגפור לעבור תרחישי משוב של מורה, עמית ובינה מלאכותית, וויסות ההערות של הבינה המלאכותית התנהל כמעט כולו על בסיס אינפורמטיבי — דיוק, כשירות, תועלת — בעוד אותם תלמידים טיפלו בהערות של מורה ושל עמית דרך אמון, יחסים, פחד ממבוכה וכוונה נתפסת ([[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli ואח', 2026]]). במקום שבו רצו הכרה, הם נמנעו מחשיפה לכלי ופנו לאדם. רובריקת איכות שמדרגת בהירות וספציפיות מודדת אפוא חצי ממה שהערה עושה כשהיא ניתנת בידי אדם; החצי היחסי חסר ערוץ בכלי, ועליו לספק אותו מסביבו.
+
+## עדויות אחרונות
+
+מודל פרקטי מ-2026 מגדיר את איכות משוב הבינה המלאכותית לתכנוני יחידות מינהליות דרך מבנה בן ארבעה חלקים: לנקוב בקריטריון הרובריקה, להצביע על הראיה שהוגשה או על הפער, להסביר מדוע זה חשוב, ולהציע צעד המשך אפשרי. המודל מפריד בין סוכן ביקורת ומשוב לבין סוכן אימון אופציונלי, מרחיק את הסוכן ממערכת הניהול, ומחייב אישור אנושי לפני כל תקשורת עם היחידה. המחברים אינם מדווחים על מדד מהימנות בין-שופטים או על מדד חזרתיות, ולכן המבנה הוא הגדרת איכות ולא ראיה להסכמה. ראו [[wells-ai-assessment-partner-administrative-services-2026]].
 
 ## תפיסות מוטעות נפוצות
 

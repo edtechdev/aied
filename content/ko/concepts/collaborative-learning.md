@@ -1,7 +1,7 @@
 ---
 title: 협력 학습
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:04:17-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-12-06T09:42:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ connected_resources: [nowcomment]
 **구성물로서의 협력 대 구조물로서의 모둠 활동.** 협력 학습은 더 넓은 이론입니다. 지식은 공동 활동과 대화를 통해 함께 구성됩니다. [[group-work|모둠 활동]]은 그것의 가장 구체적인 제도적 구현입니다 — 공동의 결과물, 흔히 공동의 성적을 만들어내는 팀 말입니다. 둘은 밀접하게 관련되어 있지만 동일하지 않습니다. 집단은 진정한 협력 없이도 돌아갈 수 있고(과제가 독립적인 부분으로 나뉘고 결과물만 병합되는 경우), 협력은 형식적인 집단 없이도 일어날 수 있습니다(짝, 학급 전체 대화, 인간–[[student-ai-interaction|AI 상호작용]]). AI는 바로 이 간극에 가장 강하게 작용합니다 — [[chen-zou-genai-group-assessment-agency-2026|Chen and Zou (2026)]]는 과제가 공동 작업을 요구한 적이 없어 개인의 [[generative-ai|생성형 AI]] 활용이 집단적 역량으로 결코 발전하지 못한 집단과, 공동 성적이 생성형 AI 사용을 조정 문제로 만든 집단을 함께 발견했습니다. [[group-work|모둠 활동]] 페이지는 이러한 역학을 심층적으로 다루며, 이 페이지는 협력 학습 전체에 더 넓은 시야를 유지합니다.
 
 **AI를 협력 파트너로**는 집단 학습에서 AI의 역할을 탐구합니다. **[[polished-artifacts-fragile-engagement-2026|Kimmerle]]**는 학습자들이 AI를 활용해 세련된 지식 결과물을 만들어낼 때 인식론적 노력이 줄어드는 위험을 개념화하며, 인지적 갈등을 보존하는 논쟁적 파트너로서 AI를 구조화할 것을 주장합니다. 이를 교실 규모에서 검증한 [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash & Connell Pensky (2025)]]는 사회과학 입문 수업 학생(n = 154)에게 논증적 에세이를 쓰게 하고 ChatGPT, Gemini, Claude와 같은 [[llm|대규모 언어 모델]]의 비평을 받아 이를 수용하거나 반박하게 한 뒤, 맹검 코더가 응답의 92.7%에서 성찰, 87.8%에서 LLM 주장에 대한 적극적 반박을 확인했습니다(평가자 간 κ = 0.81–0.89). 이는 학습자들이 비평의 인지적 갈등을 항복하지 않고 보존한 [[critical-thinking|비판적]] 소비자로 행동했음을 보여주는 증거입니다. **[[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]**는 AI와의 협력적 [[problem-solving|문제 해결]]에서 감정이 어떤 역할을 하는지를 살핍니다. **[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]**는 [[ai-literacy|AI 리터러시]] 함양을 위한 협력적 접근을 탐구합니다.
+
+**역할별 에이전트가 자동으로 역할별 협력을 낳지는 않습니다.** 학생 411명의 온라인 강좌에서 AI 교사, 조수, 동반자에게 던진 질문 224건은 세 가지 전략으로 군집되었습니다. 교사에게는 빠른 사실 질문, 조수와 동반자에게는 나뉜 절차 질문, 더 깊은 분석 질문은 교사에게 남겼습니다([[niu-multi-agent-questioning-patterns-2026|Niu and Zhang, 2026]]). AI가 관여한 대화는 인간 또래 대화보다 더 자주 수준을 올렸지만(35.2% 대 20.5%) 무관한 내용도 훨씬 많이 담았으며(24.0% 대 8.2%), 인간 대화는 더 자주 종합에 머물렀습니다(33.0% 대 23.4%). 이 연구는 그 대비를 분업으로 읽습니다. 에이전트는 전환을 가속하고, 또래 대화는 탐구의 흐름을 유지합니다.
 
 촉진자의 지지는 학생들이 반대 의견을 내는 에이전트를 받아들이는지에 관해 관찰된 가장 강력한 요인입니다. 열두 개의 학제간 팀에서 교수 촉진자가 자신들의 AI 통합에 영향을 미친 팀은 그것을 팀의 일부로 더 높게 평가했고(M = 3.08 대 2.64), 그 피드백을 더 유용하게 여겼습니다(M = 3.44 대 2.93)([[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]]).
 
@@ -98,7 +100,8 @@ AI 지원 협력 작업에 대해 현재 이용 가능한 유일한 메타분석
 ### ICAP 프레임워크: 협력을 최고의 참여 방식으로
 
 협력 학습은 [[icap-framework|ICAP 프레임워크]](Interactive–Constructive–Active–Passive)의 정상을 차지합니다. *상호작용적* 방식 — 대화를 통해 의미를 공동 구성하고, 입장을 방어하고, 함께 문제를 해결하는 것 — 은 Chi의 분류에서 가장 깊은 지식 변화를 산출합니다. 이것은 ICAP을 협력적 교수법의 정당화이자 AI에 대한 설계 제약으로 동시에 만듭니다. ([[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]나 [[golrang-propact-pair-programming-2026|ProPACT]]가 그런 것처럼) 토론을 매개하는 AI는 *상호작용적* 참여를 유지하는 바로 그 점에서 가치 있습니다. 집단을 대신해 답하거나 인지적 갈등을 매끄럽게 덮는 AI는 협력을 단순한 *능동적* 또는 *수동적* 방식으로 격하시킬 수 있습니다. ICAP 기반 주석([[icap-cognitive-engagement-llm-agents|협력적 대화 참여의 확장된 ICAP 측정]] 참조)과 촉진 시점 연구는 모두 상호작용적 담론의 질을 관심 대상 결과로 다루며, 협력 학습을 [[student-engagement|학생 참여]]와 ICAP 위계에 뿌리내립니다.([[icap-cognitive-engagement-llm-agents|Do 외, 2026]])([[llm-facilitation-timing-online-discussions|Tsirmpas 외, 2026]])
-- **생성형 AI는 튜터 자리가 아니라 사회자 자리를 차지할 수 있습니다.** Chen et al. (2026)은 학부생 64명을 대상으로 16주 준실험을 수행했고, 두 조건 모두 AI 에이전트와 구조화된 플랫폼을 갖추었으며 오직 조절 비계만 달랐습니다. 적응형 SSRL 에이전트 대 정적 디지털 워크시트였습니다([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). 적응형 집단은 참여의 평등은 높았지만 강도는 높지 않았는데, 이는 더 많은 발화가 아니라 재분배의 특징입니다.
+- **생성형 AI는 튜터 자리가 아니라 사회자 자리를 차지할 수 있습니다.** Chen et al. (2026)은 [[undergraduate-education|학부생]] 64명을 대상으로 16주 준실험을 수행했고, 두 조건 모두 AI 에이전트와 구조화된 플랫폼을 갖추었으며 오직 조절 비계만 달랐습니다. 적응형 SSRL 에이전트 대 정적 디지털 워크시트였습니다([[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]). 적응형 집단은 참여의 평등은 높았지만 강도는 높지 않았는데, 이는 더 많은 발화가 아니라 재분배의 특징입니다.
+- **재분배는 평가와 이의 제기에 유리합니다.** 학생 71명을 대상으로 한 균형 교차 설계에서 GenAI 촉진은 증거 사용, 평가, 이의 제기, 수정의 확률을 높이는 한편 질문, 설명, 제안, 결정의 확률을 낮췄습니다([[zhang-collaborative-knowledge-construction-genai-2026|Zhang et al., 2026]]).
 - **조절 개시가 전략적 적응을 앞지릅니다.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts 외(2026)]]는 시뮬레이션된 메타인지 에이전트로 14개 예비 교사 집단이 에너지에 관한 60분 탐구를 하는 동안 촉구했습니다. 58개의 촉구에 걸쳐 집단은 55% 이후에 조절을 개시했지만 전략적으로 적응한 경우는 16%에 그쳤고, 공유된 관점의 부재에 관한 촉구는 가장 적게 수용되어 노골적인 방어를 불러일으켰습니다.
 - **상호작용적이라고 자동으로 더 깊은 것은 아닙니다.** 학부생 87명을 대상으로 한 8주 준실험에서, 생성형 AI 다중 에이전트 시스템과 함께 작업한 짝은 최고의 설계 프로젝트를 산출했습니다(같은 시스템의 개인 작업 86.45에 대해 M = 89.64). 비판적 사고 자각의 향상은 반대 방향이었습니다. 개인 작업에서 가장 컸고(M = 0.41), 또래 협력에서는 거의 평평했으며(M = 0.06), 짝 AI 조건에서는 약간 부정적이었습니다(M = -0.04)([[bjet-many-hands-make-light-work-2026|Chu, Dai와 Zhai (2026)]]). 구성은 사고의 양이 아니라 어떤 종류의 사고가 활성화되는지를 바꾸었습니다.
 
@@ -122,6 +125,8 @@ AI 지원 협력 작업에 대해 현재 이용 가능한 유일한 메타분석
 - 적응형 지원에 대한 직접적인 메타분석 추정치가 이제 존재합니다. 80편의 논문(2004–2023)에 보고된 83개의 실험 및 준실험 연구에 걸쳐, 협력 활동에 맞춘 지원은 g = .73, 95% CI [.56, .90]으로 모였으며, 개인 지식에서 가장 크고(g = .93) 정서에서 가장 작았습니다(g = .28)([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 
 - **LLM에 부여된 역할은 산출물이 아니라 협력을 바꿉니다.** 예비 교사 210명을 대상으로 [[xu-llm-role-configurations-preservice-teachers-2026|Xu, Lu와 Yang (2026)]]은 지지적 역할이 AI 리터러시를 높이고 정신적 부하를 낮춘 반면, 도전적 역할은 더 높은 정신적 노력에서 통합 밀도를 거의 두 배로 높였다는 것을 발견했습니다.
+
+연결감이 학생이 모형과 만든 것을 공유하게 만들지는 않습니다. 직업 교육 컴퓨팅 학생 300명을 대상으로 한 설문에서 [[liu-psychological-needs-knowledge-practices-vocational-2026|Liu]]는 자율성과 유능감이 개인 탐구와 지식 공유 모두와 연관되지만, 관계성은 탐구와만 연관되고 지각된 효과성과는 그것을 통해서만 간접적으로 연관됨을 발견했습니다. 이 비대칭은 익숙한 교실 양상을 설명합니다. 집단을 좋아하는 학생도 여전히 혼자 준비하는데, 공유 행동에는 주변의 따뜻한 분위기보다 과제에 내장된 이유가 필요하기 때문입니다.
 
 ## 흔한 오해
 

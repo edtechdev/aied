@@ -1,7 +1,7 @@
 ---
 title: Uso indevido de IA e dano à aprendizagem
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:11:45-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ O conceito central, articulado em [[genai-performance-vs-learning|Yan (2025)]], 
 
 ## A dependência como caminho para o esgotamento
 
-O uso indevido prejudica mais do que o desempenho. Uma pesquisa com 276 universitários chineses ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modelou a dependência de IA como mediadora entre os recursos protetivos do estudante e o esgotamento com a aprendizagem, e constatou que ela carregava todo o efeito: a [[self-efficacy|autoeficácia acadêmica]] e, mais fracamente, o apoio do [[teacher-role|professor]] reduziram ambos a dependência de IA, que por sua vez previu o esgotamento. Ambos os caminhos indiretos foram significativos e totalmente mediadores — os efeitos diretos tornaram-se não significativos quando a dependência entrou no modelo —, com o caminho da autoeficácia sendo o mais forte dos dois. Lido em conjunto com a lacuna entre desempenho e aprendizagem acima, o resultado estende o custo do uso indevido do conhecimento durável degradado para a exaustão e o desengajamento do estudante, e localiza o mecanismo na própria dependência, e não no uso de IA como tal: os recursos que protegem contra o uso indevido parecem funcionar prevenindo a dependência, e não contrarrestando seus efeitos depois. Os autores apontam uma ressalva de mensuração — a Escala de Dependência de IA deles é adaptada do Teste de Dependência de Internet e sua validade de conteúdo para a IA não foi estabelecida —, então a via é melhor tratada como uma hipótese bem modelada do que como um tamanho de efeito assentado.
+O uso indevido prejudica mais do que o desempenho. Uma pesquisa com 276 [[undergraduate-education|universitários]] chineses ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) modelou a dependência de IA como mediadora entre os recursos protetivos do estudante e o esgotamento com a aprendizagem, e constatou que ela carregava todo o efeito: a [[self-efficacy|autoeficácia acadêmica]] e, mais fracamente, o apoio do [[teacher-role|professor]] reduziram ambos a dependência de IA, que por sua vez previu o esgotamento. Ambos os caminhos indiretos foram significativos e totalmente mediadores — os efeitos diretos tornaram-se não significativos quando a dependência entrou no modelo —, com o caminho da autoeficácia sendo o mais forte dos dois. Lido em conjunto com a lacuna entre desempenho e aprendizagem acima, o resultado estende o custo do uso indevido do conhecimento durável degradado para a exaustão e o desengajamento do estudante, e localiza o mecanismo na própria dependência, e não no uso de IA como tal: os recursos que protegem contra o uso indevido parecem funcionar prevenindo a dependência, e não contrarrestando seus efeitos depois. Os autores apontam uma ressalva de mensuração — a Escala de Dependência de IA deles é adaptada do Teste de Dependência de Internet e sua validade de conteúdo para a IA não foi estabelecida —, então a via é melhor tratada como uma hipótese bem modelada do que como um tamanho de efeito assentado.
 
 ## A natureza do dano dependente da avaliação
 

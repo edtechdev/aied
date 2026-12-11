@@ -1,6 +1,7 @@
 ---
 title: Wazazi na Familia
 created: "2026-10-13T05:20:00-04:00"
+updated: "2026-12-10T22:25:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -10,7 +11,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -51,6 +52,8 @@ Kile mtoto anachoweza kufanya na zana katika umri fulani ni swali la maendeleo b
 ## Wazazi kama waelimishaji wanaosaidiwa nyumbani
 
 Ushahidi wazi zaidi wa kubuni kuhusu ufundishaji nyumbani unatokana na [[paratutor-parent-child-tutoring|Luo et al. (2026)]], waliojenga ParaTutor kwa muktadha wa Kichina wa ufundishaji nyumbani baada ya utafiti wa [[formative-assessment|mwanzoni]] kuhusu jinsi wazazi wanavyosaidia katika maswali ya hesabu ya kuwasilisha matatizo. Kazi hiyo ya mwanzo ilitambua kushindwa kurudiarudia: wazazi wanataabika kuelewa muundo wa tatizo, mara nyingi hawana maarifa ya maudhui ya kuyategemeza, na wanakumbana na ugumu wa mawasiliano unaovunja ufahamu wa pamoja. Jibu la kubuni lilikuwa kutenganisha majukumu — wazazi walipokea mwongozo wa ufundishaji kupitia chatbots za [[agentic-ai|mawakala wengi]] huku watoto wakipokea misingi ya kuona kwa tatizo lenyewe, na msaada uliovunjwa kwa awamu ili kuzuia jozi kuvuka kwenda majibu moja kwa moja. Katika tathmini ya jozi 23 za mzazi na mtoto (watoto wenye umri wa miaka 10–12) katika hali nne, msaada wa kawaida wa [[llm|mifano mikubwa ya lugha]] ulionyesha mwelekeo wa kuchukua nafasi ya jukumu la mzazi, huku kiolesura kilichotenganisha majukumu kikiwaweka wazazi wakitoa na kurekebisha msaada huku watoto wakibaki katika hoja. Implikisheni ya waandishi ni mahususi ya muktadha: katika [[math-education|elimu ya hisabati]], ambapo usahihi wa mfano ni mdogo, watoto hawapaswi kuwasiliana na mfano kwa uhuru.
+
+Utafiti wa uchanganuzi wa data unaowaelekea familia unaongeza kipimo cha uwakilishi wa data. Katika warsha za ubuni na mahojiano na wanafunzi 16 wa shule ya kati na walezi 10, walezi walitaka taarifa za maendeleo zihusishwe na uamuzi mahususi wa msaada badala ya upau mtupu wa umahiri. Wanafunzi walitaka udhibiti wa wakati ushiriki wa mlezi unawashwa, na tisa kati ya 16 walihoji kama jumbe za motisha zilizozalishwa na mfumo ziliandikwa na AI na waliona maneno hayo hayana ukweli kama sauti ya mzazi ([[borchers-family-learning-analytics-homework-2026|Borchers na wenzake, 2026]]). Somo la ubuni ni kwamba kushiriki data na familia si sawa na kuingilia kati: uonekano na udhibiti lazima vitenganishwe.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong na Low (2026)]] wanachukua kaya kama mshiriki wa utaratibu, na matokeo yao ni kuhusu tabia ya familia kiasi kile kama ni kuhusu ufundishaji. [[rct|Jaribio lao la nasibu]] na Bodi ya Shule ya Toronto liliweka waelimishaji wa kidijitali wa binadamu juu ya mazoezi ya Khan Academy kwa wanafunzi wa Darasa 4–8 waliokuwa na matatizo. Katika Mwaka 1, takribani 45% tu ya wanafunzi walioainishwa na [[teacher-role|mwalimu]] walihudhuria hata kipindi kimoja, familia zikipotea kila hatua ya uhamisho: mwaliko, nia, kuunda akaunti kwenye [[edtech-platform|jukwaa la mtu wa tatu]], kuunganisha, na kufika. Katika Mwaka 2, kualika familia moja kwa moja kupitia mwalimu wao mwenyewe kwa wakati maalum wa kila wiki na kushughulikia usajili na ratiba kwa niaba ya familia kulipandisha kujiingiza kwa kipindi cha kwanza hadi 83%. Mahudhurio ya kila wiki bado yalikaa karibu na mbili kati ya tano, kwa kiasi kikubwa kwa sababu ya kutokuwepo kwa vipindi badala ya kutoroka; mazoezi yalipanda dakika 17 kwa wiki, na athari ya nia ya kutibu kwenye mtihani wa mada ilikuwa 0.055 SD, huku alama za kadi za ripoti zikipanda kuhusu 0.08 SD. Kuondoa vizuizi kulibadilisha nani alifika, si kiasi cha mtu yeyote aliyedumu.
 

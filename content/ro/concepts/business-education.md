@@ -1,9 +1,9 @@
 ---
 title: "Educația pentru afaceri"
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:04:22-05:00"
 translation_of: "concepts/business-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T17:35:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [ai-education, discipline-specific-aied, generative-ai, ai-literacy, case-based-learning, curriculum-design, assessment, ethics, academic-integrity, technology-acceptance-model, teacher-role, higher-ed, stem-education]
-connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026]
+connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -59,6 +59,8 @@ IA în educația pentru afaceri este o ramură în creștere, [[discipline-speci
 - **[[automated-assessment|Notarea automată]] a lucrărilor de afaceri are nevoie de validare pe textele-țintă.** Pe 60 de postări de marketing ale studenților dintr-o simulare BrandSim, [[automated-scoring-marketing-posts-agreement-2026|Li (2026)]] a constatat că un [[llm|LLM]] a atins doar ICC(2,1) = .435 față de media umană — regulile deterministe .091, un hibrid cu ponderi egale .266 —, în timp ce adăugarea unor ancore scrise de cercetător a ridicat LLM la .846 fără a modifica vreun scor al studenților.
 - **O alternativă din educația pentru afaceri notează procesul, nu subiectul.** Într-un program de ucenicie pentru diploma de analist de afaceri din primul an, notarea cerea iterație documentată și [[collaborative-learning|colaborare]] între colegi, iar studenții care au folosit GenAI i-au contestat contraargumentele în loc să le trimită ca atare ([[alam-process-oriented-collaborative-essays-2026|Alam și Jackson, 2026]]).
 - **Predarea IA ca element de prim rang al proiectării proceselor.** [[ai-decision-checkpoints-bpm-education-2026|Jalali (2026)]] plasează un punct de control decizional cu IA în fiecare fază a ciclului de viață BPM, în șase module ale unui curs cu 152 de studenți, astfel încât studenții construiesc un agent LLM funcțional de preluare a cererilor și apoi descoperă la un punct de control că adevărata blocare este o coadă de investigare a fraudelor cu două persoane.
+
+- **Educația contabilă are propria curbă de adoptare, măsurată față de practică.** Printre 345 de părți interesate kuweitiene, practicienii din audit au evaluat competența tehnică a absolvenților mult sub modul în care au evaluat-o educatorii contabili (d = 0.91). Studenții au raportat de asemenea mult mai puțină încredere în propria pregătire pentru IA decât instructorii lor (2.78 față de 3.42). Un model structural pe același sondaj din 2021 a constatat că legătura IA cu calitatea educațională percepută trecea prin pregătirea tehnologică instituțională, nu direct ([[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed & Alrashed, 2026]]). Cifra de 31.4 la sută privind acuratețea evaluării pe care o raportează pentru porțile de calitate de tip Jidoka provine din model, nu dintr-o comparație controlată.
 
 ## Educația economică și managerială
 

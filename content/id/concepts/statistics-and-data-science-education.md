@@ -1,7 +1,7 @@
 ---
 title: "Pendidikan Statistika dan Ilmu Data"
 created: "2026-10-27T03:59:50-04:00"
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,7 +10,7 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,13 @@ Untaian kedua menanyakan apa yang terjadi pada datanya sendiri. Generasi data si
 
 ## Perancah untuk Alat-Alat Disiplin
 
-Hasil positif paling jelas menyangkut alat yang dibangun untuk mata kuliah tertentu dan bahasa tertentu. Sebuah [[intelligent-tutoring|tutor AI]] khusus yang dibungkus di sekitar API terkelola, dengan system prompt untuk membimbing alih-alih menjawab, diterapkan dalam mata kuliah pemrograman R selama satu semester untuk mahasiswa S1 psikologi ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% hingga 84% siswa menggunakannya pada minggu-minggu yang relevan untuk ujian, mereka [[self-report-measures|melaporkan sendiri]] menghabiskan 53% waktu alat belajar mereka dengannya dibandingkan 8% untuk alat [[generative-ai|AI generatif]] yang belum diperiksa, penggunaan turun ke 50% hingga 58% setelah konten mingguan tidak lagi dihitung untuk ujian, dan naik kembali ke 64% pada minggu sebelum [[oral-assessment|ujian lisan]]. Adopsi yang mengikuti kalender penilaian begitu erat adalah pengingat bahwa penerimaan alat adalah fenomena perilaku belajar, bukan hanya sinyal kualitas.
+Hasil positif paling jelas menyangkut alat yang dibangun untuk mata kuliah tertentu dan bahasa tertentu. Sebuah [[intelligent-tutoring|tutor AI]] khusus yang dibungkus di sekitar API terkelola, dengan system prompt untuk membimbing alih-alih menjawab, diterapkan dalam mata kuliah pemrograman R selama satu semester untuk [[undergraduate-education|mahasiswa S1]] psikologi ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% hingga 84% siswa menggunakannya pada minggu-minggu yang relevan untuk ujian, mereka [[self-report-measures|melaporkan sendiri]] menghabiskan 53% waktu alat belajar mereka dengannya dibandingkan 8% untuk alat [[generative-ai|AI generatif]] yang belum diperiksa, penggunaan turun ke 50% hingga 58% setelah konten mingguan tidak lagi dihitung untuk ujian, dan naik kembali ke 64% pada minggu sebelum [[oral-assessment|ujian lisan]]. Adopsi yang mengikuti kalender penilaian begitu erat adalah pengingat bahwa penerimaan alat adalah fenomena perilaku belajar, bukan hanya sinyal kualitas.
 
 Kualitas perancah penting secara independen dari akses. Perbandingan eksperimental antara akses terpandu dan akses [[llm|model bahasa besar]] tanpa batas menemukan bahwa pelatihan eksplisit dalam perancah yang berfokus pada penalaran — petunjuk bertahap, verifikasi — menghasilkan kinerja mandiri yang lebih baik dan kalibrasi [[self-assessment|penilaian diri]] yang lebih baik daripada ketergantungan tanpa kritik, yang menempatkan kerja pendidikan pada interaksi yang terstruktur alih-alih pada modelnya. Untaian aksesibilitas melakukan gerakan serupa untuk artefaknya: pipeline JavaScript sekitar 1.500 baris menurunkan parameter desain taktil dari dimensi pelat, menawarkan lima pembangun grafik modular, dan menghasilkan STL siap cetak dalam waktu kurang dari 250 milidetik dengan pelabelan [[assistive-technology|Braille]] dan bahasa Inggris dalam satu lintasan. Secara opsional, ia menggunakan model [[multimodal|multimodal]] untuk mengekstrak spesifikasi grafik dari gambar yang diunggah dengan tinjauan [[teacher-role|guru]] yang wajib sebelum dicetak. Generasi dipasangkan dengan pemeriksaan manusia dalam kedua desain.
 
 - **Umpan balik AI empat fase menggerakkan berpikir kritis.** Dalam mata kuliah analitika sarjana, siklus terstruktur atas elisitasi, inkuiri, pembingkaian ulang, dan konsolidasi menghasilkan keunggulan teradjust 5.64 poin di atas komentar instruktur, dengan deduksi formal yang tidak bergerak ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Ujian lisan adalah format yang tidak dapat dikerjakan chatbot untuk Anda.** Penguji percakapan dua model yang berakar pada PDF mata kuliah dijalankan dalam mata kuliah statistik sarjana, dan sebelas dari sembilan belas mahasiswa menggunakannya untuk latihan formatif pada minggu sebelum ujian ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji dkk. (2026)]]). Enam yang juga kembali untuk sesi sumatif tanpa risiko memperoleh rata-rata 42,57 dari 46 pada ujian mata kuliah berbanding 39,2 bagi tiga belas yang tidak, sementara nilai sumatif yang diberikan bot hampir tidak mengikuti nilai ujian sama sekali. Kedua lengan menunjuk arah berlawanan: sebagai latihan, dialog itu layak dijadwalkan; sebagai nilai, ia belum menjadi pengukuran. Pembedaan itulah argumen disiplin ini sendiri untuk mempertahankan ujian lisan di tempat konstruknya adalah penalaran di bawah pertanyaan.
 
 ## Apa yang Belum Ditetapkan oleh Bukti
 
@@ -76,6 +78,7 @@ Kualitas perancah penting secara independen dari akses. Perbandingan eksperiment
 - **Adopsi bukan pembelajaran.** Bukti tutor R adalah penggunaan, laporan diri, dan prediksi, dari 49 responden pretest dan 34 posttest dalam satu mata kuliah di satu universitas.
 - **Sebagian besar perancah bersifat satu lokasi dan tidak direplikasi**, dan kerangka kurikulum ilmu data yang bertanggung jawab digambarkan para penulisnya sebagai konseptual dan belum teruji.
 - **Tidak ada studi yang menguji transfer ke praktik data nyata**, yang justru merupakan hasil yang dipedulikan disiplin ini: apakah siswa yang belajar pada materi hasil generasi dapat menyelidiki data nyata.
+- **Pada tingkat sekolah, distribusi peran terbalik.** Di antara dua belas studi yang disaring dari 490 catatan, delapan mengodekan AI sebagai subjek yang seharusnya dipahami siswa, tiga sebagai alat, dan satu sebagai konteks untuk probabilitas, dan tidak ada yang membandingkan pembelajaran dengan dan tanpa AI. Siklus yang diajarkan juga berhenti lebih awal: menganalisis data muncul di semua 11 studi yang menggambarkan aktivitas belajar dan menafsirkan hasil di sepuluh, tetapi mengumpulkan atau mempertimbangkan data di delapan dan merumuskan pertanyaan investigatif hanya di dua. Satu-satunya ukuran efek, d = 0,21 pada 94 siswa yang dipasangkan, berasal dari penilaian [[machine-learning|konsep machine learning]] yang tidak mencakup interpretasi data ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implikasi bagi AI dalam Pendidikan
 

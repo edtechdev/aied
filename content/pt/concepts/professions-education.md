@@ -1,7 +1,7 @@
 ---
 title: Educação em profissões
 created: "2026-11-16T22:40:00-05:00"
-updated: "2026-11-16T22:40:00-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Essa estrutura determina como a IA generativa chega. Em uma disciplina avaliada 
 Cada profissão aqui certifica um julgamento que não pode ser terceirizado, e cada uma agora precisa provar que o julgamento foi exercido. Três respostas se repetem. A primeira é mover a evidência para mais perto da prática: estações de OSCE, validação clínica, crítica de ateliê, rodadas de ensino. A segunda é observar o candidato, e não o artefato, que é onde entram o proctoring remoto e a fiscalização, e que a literatura de enfermagem precifica em vigilância e equidade. A terceira é mudar o que o portão pede, seguindo o argumento de [[assessment-validity|validade]] de que um teste do construto errado é pior que um teste difícil do construto certo.
 
 As profissões têm uma vantagem que as disciplinas não têm: um órgão externo a quem se pode pedir que redefina o portão. Elas também têm o risco correspondente, que é o de o portão se mover mais devagar que a ferramenta. O estudo italiano de exames jurídicos é o caso mais claro de uma profissão medindo seu próprio portão contra um modelo, em vez de discutir sobre ele.
+
+**Em algumas profissões o relatório é a peça probatória.** A educação em ciências forenses carrega uma restrição probatória que a maioria das disciplinas não tem: o relato escrito de uma reconstrução é ele próprio o produto do trabalho, de modo que um documento fluente é uma afirmação sobre evidência, e não um rascunho ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall e Preece, 2026]]). Os autores argumentam que isso torna as fraquezas da IA generativa mais agudas e seus usos mais estreitos em programas forenses do que no ensino superior em geral, e que a justificação de método e a detecção de falhas são as habilidades que sobrevivem a um sistema capaz de produzir prosa aceitável. O artigo é uma revisão, não um ensaio.
 
 ## Implicações para os programas profissionais
 

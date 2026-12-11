@@ -1,7 +1,7 @@
 ---
 title: ICAP Çerçevesi
 created: "2026-10-14T21:18:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T21:58:12-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -9,7 +9,7 @@ pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learni
 technology: [educational-nlp, learning-analytics]
 confidence: high
 translation_of: concepts/icap-framework
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -75,17 +75,25 @@ ICAP bir hiyerarşi betimlese de, öğrenme açısından en önemli sonucu doğu
 
 Bu iddianın “en güçlü kazanımlar” kısmı, derlemenin yürüttüğü bir karşılaştırma değil çerçeveden yapılan bir çıkarımdır. Ardındaki dokuz çalışmalık derleme (2015–2023), her kipe kaç müdahalenin *dahil olduğunu* sayar (9 edilgen, 5 etkin, 7 yapıcı, 8 etkileşimli), kipe göre hiçbir etki büyüklüğü bildirmez ve dahil edilen hiçbir çalışmanın tek bir kipe dayanmadığını not eder; dolayısıyla içindeki hiçbir şey Etkin→Yapıcı sıçramasını yalıtmaz ([[hingle-collaborative-ai-literacy-2025|Hingle ve ark., 2025]]). Sıralama Chi’nindir; derlemenin eklediği şey, uygulayıcıların bir kip seçmek yerine kipleri birleştirdiğidir.
 
+347 IELTS adayının bir GenAI yazma platformunda 24 haftalık bir çalışması 2.077 geri bildirim–revizyon epizodunu kodlamış ve hiyerarşinin bir eğim öngördüğü bir eşik bulmuştur. Edilgen kip %48,68 ile en yaygın, Etkileşimli ise %4,62 ile en seyrekti; yine de öğrenen tarafından üretilen inşa içeren profiller haftada 0,107 bant puanı büyürken edilgen baskın referans 0,02’de kalmış, Yüksek Etkileşimli (0,152) ve Etkin-Yapıcı (0,131) istatistiksel olarak birbirinden ayırt edilememiştir (Δ = 0,021, Holm düzeltmeli p = ,85). Yapıcı kipin üzerinde kip büyümeyi öngörmeyi bırakmıştır: profilleri ayıran şey, yeni argümanı kimin ürettiğiydi ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang ve ark., 2027]]).
+
 ### ITS’te uyarlanabilir iskeleleme sinyali olarak ICAP
 
-ICAP’ın kipleri, evrilen bir [[student-modeling|öğrenci modeline]] dayanarak dayanarak bilişsel katılımı iskeleye almak için [[intelligent-tutoring|uyarlanabilir bir öğretmenin]] seçebileceği seçebileceği *hedef durumlar* biçiminde işlevselleştirilebilir. Bir mantık ITS’inde [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi ve ark.]], bir *Etkin* “Yönlendirilmiş” çözümlü örnek kipi ile bir *Yapıcı* “Hatalı” örnek kipi arasında dinamik biçimde seçim yaptı. Bayes Bilgi İzleme’yi (BKT) Derin [[reinforcement-learning|Pekiştirmeli Öğrenme]] (DRL) ve uyarlanabilir olmayan bir temel çizgiyle 113 öğrenci üzerinde karşılaştırdıklarında, iki uyarlanabilir politika da son test performansını iyileştirdi — ancak farklılaşmış biçimde: BKT önceki bilgisi düşük öğrencilere en büyük kazanımları sağladı (onların geri kalanlara yetişmesine yardımcı oldu), DRL ise önceki bilgisi yüksek öğrenciler arasında en yüksek son test puanlarını üretti. Bu, bir akıllı öğretmenin ICAP kipini etkin biçimde *kişiselleştirmenin* öğrenenin güncel bilgisini modellemeye bağlı olduğunun somut bir gösterimidir — ve hiçbir tek kip ya da uyarlanabilir yöntemin her öğrenene uymadığının. Bu bağlantı, ICAP hiyerarşisini doğrudan [[adaptive-learning|uyarlanabilir öğrenme]] ve [[knowledge-tracing|bilgi i̇zleme]] tasarımına bağlar.
+ICAP’ın kipleri, evrilen bir [[student-modeling|öğrenci modeline]] dayanarak bilişsel katılımı iskeleye almak için [[intelligent-tutoring|uyarlanabilir bir öğretmenin]] seçebileceği *hedef durumlar* biçiminde işlevselleştirilebilir. Bir mantık ITS’inde [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi ve ark.]], bir *Etkin* “Yönlendirilmiş” çözümlü örnek kipi ile bir *Yapıcı* “Hatalı” örnek kipi arasında dinamik biçimde seçim yaptı. Bayes Bilgi İzleme’yi (BKT) Derin [[reinforcement-learning|Pekiştirmeli Öğrenme]] (DRL) ve uyarlanabilir olmayan bir temel çizgiyle 113 öğrenci üzerinde karşılaştırdıklarında, iki uyarlanabilir politika da son test performansını iyileştirdi — ancak farklılaşmış biçimde: BKT önceki bilgisi düşük öğrencilere en büyük kazanımları sağladı (onların geri kalanlara yetişmesine yardımcı oldu), DRL ise önceki bilgisi yüksek öğrenciler arasında en yüksek son test puanlarını üretti. Bu, bir akıllı öğretmenin ICAP kipini etkin biçimde *kişiselleştirmenin* öğrenenin güncel bilgisini modellemeye bağlı olduğunun somut bir gösterimidir — ve hiçbir tek kip ya da uyarlanabilir yöntemin her öğrenene uymadığının. Bu bağlantı, ICAP hiyerarşisini doğrudan [[adaptive-learning|uyarlanabilir öğrenme]] ve [[knowledge-tracing|bilgi i̇zleme]] tasarımına bağlar.
 
 ### İnsana benzer ajanlar üretmek için bilişsel durum modeli olarak ICAP
 
-Görev kiplerini seçmenin ötesinde, ICAP doğrudan üretken bir eğitim ajanının *bilişsel modeline* gömülmüştür. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]], girdileri dört ICAP düzeyi üzerinde bir olasılık dağılımına eşleyen ICAP tabanlı bir “bilişsel derinlik perseptronu” kurar ve bunu, evrimsel esinli durum güncellemeleriyle ve [[item-response-theory|madde-tepki kuramı]] bellek erişimiyle bellek erişimiyle birleştirerek bir öğrencinin bilişsel evrimini (kafa karışıklığı → kavrayış gibi geçişler dahil) benzetimler. Yapılan sınama deneyleri, ICAP algı modülünün çıkarılmasının ajanın yüzeysel öğrenmeyi derin öğrenmeden ayırt etme yeteneğini çökerttiğini gösteriyor — bu da ICAP taksonomisinin yalnızca dışsal bir değerlendirme merceği olmaktan öte, [[simulating-students|öğrenci benzetimi]] için ince ayarlı, içsel bir bilişsel katılım ölçüsü olarak hizmet edebileceğinin kanıtıdır.
+Görev kiplerini seçmenin ötesinde, ICAP doğrudan üretken bir eğitim ajanının *bilişsel modeline* gömülmüştür. [[cogevolution-student-cognitive-evolution-agent-2026|CogEvolution]], girdileri dört ICAP düzeyi üzerinde bir olasılık dağılımına eşleyen ICAP tabanlı bir “bilişsel derinlik perseptronu” kurar ve bunu, evrimsel esinli durum güncellemeleriyle ve [[item-response-theory|madde-tepki kuramı]] bellek erişimiyle birleştirerek bir öğrencinin bilişsel evrimini (kafa karışıklığı → kavrayış gibi geçişler dahil) benzetimler. Yapılan sınama deneyleri, ICAP algı modülünün çıkarılmasının ajanın yüzeysel öğrenmeyi derin öğrenmeden ayırt etme yeteneğini çökerttiğini gösteriyor — bu da ICAP taksonomisinin yalnızca dışsal bir değerlendirme merceği olmaktan öte, [[simulating-students|öğrenci benzetimi]] için ince ayarlı, içsel bir bilişsel katılım ölçüsü olarak hizmet edebileceğinin kanıtıdır.
 
 ### ICAP, yansıtıcı GenAI etkileşiminin değerlendirilmesine zemin sağlar
 
 ICAP’ın üretici, süreç düzeyinde katılıma verdiği önem, öğrencilerin üretken yapay zeka ile *nasıl* öğrendiğini değerlendiren değerlendirme çerçeveleri tarafından benimsenmiştir. [[assessing-student-drive-framework-2025|DRIVE çerçevesi]], temel kurgusunu — GenAI çıktısıyla derin yansıtıcı etkileşim — ICAP’ın derin öğrenmeye götürdüğünü belirttiği türden üretici katılımla açıkça hizalar ve bunu, yapay zeka tarafından üretilen içeriğin yüzeysel tüketimini çaba gerektiren, yansıtıcı bir yeniden işlenmesinden ayırt etmek için kullanır. Bu durum ICAP’ı, kullanımı yalnızca izlemek yerine anlamlı [[generative-ai|GenAI]] öğrenme etkileşimlerini tasarlamak ve ölçmek için kuramsal bir çıpa konumuna yerleştirir.
+
+### Bir öğretim seçenekleri menüsü olarak ICAP
+
+ICAP öğrenme etkinliği yerine *öğretimi* de sıralayabilir. Birinci sınıf bir programlama dersinde dönem boyu süren randomize bir denemede, öğrenme odaklı GenAI istem yazımını öğretmeye yönelik dört yaklaşım artan ICAP düzeylerinde kurulmuştur: edilgen iki cümlelik bir hatırlatma, [[worked-examples|çözümlü örneklerle]] edilgen senaryo okumaları, her istem bileşeninin üç seçenek arasından etkin seçimi ve otomatik geri bildirimle yapıcı seç-sonra-yaz. Bunlara dağıtılan 1.024 öğrenci, istem kalitesinde tasarlanan düzeyle monoton biçimde artan ani kazanımlar göstermiştir: hatırlatmadan sonra 8 puan aralığından 39, 45 ve 51 puana. Aynı sıralama altı hafta sonraki dönem sonu testinde de korunmuştur (6, 15, 17 ve 24 puan) ([[xiao-brief-instruction-prompting-skills-2026|Xiao ve ark., 2026]]). Koşul 3 ve 4 farklılaşmamıştır; dolayısıyla yapıcı adım daha büyük bir ani kazanım değil, kalıcılık satın almıştır.
+
+Yazarlar çıkarım konusunda dikkatlidir ve ihtiyatlılık işin yararlı kısmıdır. Koşullar süre bakımından da farklılaşmıştır — medyan 0,89 dakikadan 36,92 dakikaya — ve öğrencilerin altı bileşenli çerçevenin ne kadarını gördüğü bakımından da; görev süresi kontrol edildiğinde farklar esasen değişmemiş ve süre gecikmeli kazanımları öngörmemiştir, ancak doğrudan bir manipülasyon kontrolü toplanmamıştır. Bu nedenle dört koşul, tek bir psikolojik değişkenin dört yalıtılmış düzeyi olarak değil, gerçekçi maliyetlerle bütün öğretim seçenekleri olarak — bir öğretim görevlisinin gerçekte karşılaştığı seçim — okunmalıdır. Bu, ICAP’ın sıralama hipotezinden daha dar ve daha kullanışlı bir iddiadır.
 
 ## Tasarım ve araştırma için çıkarımlar
 

@@ -6,9 +6,9 @@ technology: [generative-ai]
 discipline: [science education, stem education]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:34:00-05:00"
 translation_of: concepts/science-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ connected_resources: [teacher-dev]
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **과학 교육** — 학생들이 과학을 어떻게 배우고 과학을 어떻게 가르칠 것인지에 대한 연구와 실천이며, 이제 [[physics-education|물리]], 화학, [[biology-education|생물]]에 걸쳐 생성형 AI(LLM, 시뮬레이션, 가상 실험실, AI 채점)에 의해 재형성되고 있습니다. 이 지식 베이스의 과학 교육 문서들은 한 분야가 핵심 긴장을 협상하고 있음을 보여줍니다: AI는 실증적으로 탐구, 오개념 교정, 대규모 평가를 지원하지만, 그 가치는 수업 설계에 의존하며, [[cognitive-offloading|과도한 의존]], 환각, 비인간화되고 이윤 중심적인 학습의 실제 위험을 안고 있습니다.
+> **과학 교육** — 학생들이 과학을 어떻게 배우고 과학을 어떻게 가르칠 것인지에 대한 연구와 실천이며, 이제 [[physics-education|물리]], 화학, [[biology-education|생물]]에 걸쳐 생성형 AI(LLM, 시뮬레이션, [[virtual-labs|가상 실험실]], AI 채점)에 의해 재형성되고 있습니다. 이 지식 베이스의 과학 교육 문서들은 한 분야가 핵심 긴장을 협상하고 있음을 보여줍니다: AI는 실증적으로 탐구, 오개념 교정, 대규모 평가를 지원하지만, 그 가치는 수업 설계에 의존하며, [[cognitive-offloading|과도한 의존]], 환각, 비인간화되고 이윤 중심적인 학습의 실제 위험을 안고 있습니다.
 
 ## 생각해 볼 질문들
 
@@ -56,7 +56,11 @@ AI는 맞춤형이고 구체화된(embodied) 과학 기기의 제작 장벽을 �
 
 탐구 기반 학습은 핵심 주제입니다. [[jiang-chatgpt-inquiry-steam-review-2026|Jiang et al.]]의 24개 연구에 대한 [[meta-analysis-systematic-review|체계적 검토]]는 ChatGPT를 주로 [[inquiry-based-learning|STEAM 탐구]]의 개념화, 조사, 토론 단계에서 사용되는 "AI 기반 공동 탐구자"로 자리매김하며, 성과, [[critical-thinking|비판적 사고]], 몰입을 향상시키지만, 출력이 권위적으로 다루어질 때 과도한 의존, 환각, 피상적 결론의 위험이 있다고 봅니다. [[ai-supported-inquiry-photosynthesis-respiration-2026|Aydın]]은 8주의 AI 지원 안내 탐구가 예비 교사들의 광합성과 호흡에 대한 개념 이해에서 큰 향상을 낳은 반면, [[ai-literacy|AI 리터러시]]와 [[computational-thinking|컴퓨팅 사고]]는 유의한 변화가 없음을 발견했습니다. 이는 더 넓은 역량이 더 길거나 더 명시적인 수업이 필요할 때도 학문적 학습은 향상될 수 있음을 시사합니다. [[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani]]는 AI가 언어 채널에 머무르면서 ISLE 탐구의 인식론적 핵심을 비계화할 수 있지만, 촉진이 취약함을 발견했습니다: 학생의 압력 하에 AI가 아무도 측정한 적 없는 질량 값을 "지어냈" 것으로, 이는 [[hallucination-risk|환각 위험]]와 AI의 충실성을 가정하기보다 검증해야 할 필요를 강조합니다. [[airis-cognitively-activated-ai-physics-2026|Kuhn et al.]]는 예측, 해석, 평가를 위임 불가능한 인간 과업으로 유지하는 AIRIS 프레임워크(Activate–Inquire–Reflect)를 제안하고, AI를 제거했을 때 학습이 살아남는지 검증하는 "withdrawal condition" 실험을 촉구합니다. 이는 침식되는 인식론적 실천의 "끓는 물 속 개구리 문제"에 대한 직접적 대응입니다. AI 생성 수업 계획에 대한 전문가 판단은 이 설계 교훈을 [[curriculum-design|교육과정]]에 정렬된 과학으로 확장합니다: [[karaismailoglu-ai-lesson-plans-science-experts-2026|Karaismailoglu, Surmeli and Yildirim (2026)]]은 11명의 터키 과학교육 전문가로 하여금 ChatGPT-4와 교육 중심 도구(Teacher's Buddy)를 Engineering [[design-based-research|Design-Based]] Learning (EDBL) 모델에 정렬된 "Sustainable Living and Biodiversity" 단원의 6학년 계획에 대해 점수를 매기게 했습니다. 두 플랫폼 모두 "Presenting the solution"에서 가장 높은 점수를 받았으나 Engineering Skills에서는 가장 낮은 점수를 받았습니다(범용 x̄ = 37.45; 교육 중심 x̄ = 41.45) — 이는 설계 기반 학습을 정의하는 반복적이고 과정 중심인 단계(프로토타이핑, 실패 분석, 수정, 반성적 재시험)를 모방하는 데 공통된 약점입니다 — 그리고 11명의 전문가 중 3명만이 두 계획을 직접 "Applicable"하다고 판단했으며, 7명은 "Can be applied by correction"으로 평가했습니다.
 
+**챗봇 연구는 과학 정체성보다 흥미를 더 많이 측정합니다.** 19개 실증 연구의 체계적 검토에서 설계는 대부분 흥미를 겨냥했고, 학문적 인식론적 정서나 실천 역량을 다룬 것은 더 적었으며, 학습자를 "과학하는 사람"으로 인식하도록 챗봇을 훈련한 연구는 하나도 없었습니다([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]). 이 검토는 과학 정체성이 참여의 부산물로 취급될 것이 아니라 챗봇 훈련, 교사 교육, [[curriculum-design|교육과정]]에 설계되어야 한다고 주장합니다.
+
 AI의 기여를 분리한 세 집단 기후 사회과학적 연구에서, 구조화된 탐구에 AI 동반자를 포함한 학생들은 의사결정에서 탐구 전용 동료들을 앞질렀고(d = 0.69), 가장 큰 이득은 점검과 적응적 관리에서 나타났으며 자료 수집은 모든 조건에서 동등하게 향상되었습니다([[ai-assisted-inquiry-ssi-climate|Gousopoulos (2026)]]).
+
+AI 사회과학적 쟁점 교육과정은 이득 기반 독해가 상승할 것으로 기대하는 결과를 반대 방향으로 움직일 수도 있습니다. 중국 본토의 10학년 45명과 함께한 10주간의 ENACT 모형 수업은 1–7 척도의 사회과학적 지향 네 차원을 모두 낮추었고, 생태적 세계관은 5.53에서 4.94로 내려갔으며, 여섯 건의 짝지은 면담은 참여 철회가 아니라 절대주의적 판결에서 조건부의 증거 저울질 판단으로의 이동으로 읽혔습니다. 목표가 지적 겸손일 때 [[self-report-measures|자기보고]] 성향 점수는 이득 지표가 아니며, 조건 없는 사전–사후 비교는 저자들이 결론 내리는 것의 반대를 보고합니다([[chen-leung-ai-ssi-intellectual-humility-2026|Chen과 Leung, 2026]]).
 
 한 개념적 검토가 물질적 채널을 이론적으로 근거지웁니다: 과학은 주장을 물리적 증거에 대해 수정하는 개방 시스템인 반면, 언어 모델은 추론 시점에 증거에 대해 운영상 닫혀 있습니다([[nature-of-science-generative-ai-2026|Muminova & Mamatkulov, 2026]]).
 

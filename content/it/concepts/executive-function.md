@@ -1,7 +1,7 @@
 ---
 title: Funzione esecutiva
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T20:18:33-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/executive-function
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 connected_concepts: [metacognition, cognitive-offloading, self-regulated-learning, cognitive-psychology, developmental-psychology, special-education, neurodiversity, scaffolding, assistive-technology, conversational-ai, generative-ai, teacher-role, higher-ed, k-12, longitudinal-research]
 connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, le-cunff-neurodivergent-students-genai-higher-ed-2027]
@@ -74,11 +74,15 @@ Lo studio di [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder e Stratchan]] s
 
 Il risultato mette in guardia dal trattare la funzione esecutiva come una cosa sola. Il task-switching prediceva la prestazione in una situazione sociale impegnativa. Inibizione e autoregolazione autovalutata no. Il campione era piccolo e l'analisi dei livelli collassava tre livelli, quindi questo è un segnale prima che un effetto stabilito.
 
+Bambini e adulti sottoposti a un compito identico con ChatGPT differivano nel modo in cui venivano impegnate le loro reti di controllo — l'accoppiamento frontoparietale–salience era più forte negli adulti e correlava con la creatività solo lì, benché la creatività misurata fuori dallo scanner fosse simile nei due gruppi ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]). Un punteggio di compito può restare allo stesso livello tra le età mentre la macchina esecutiva che vi sta dietro si va ancora assemblando.
+
 ## Sostegno, accomodamento e il quadro etico
 
 La revisione di [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh e Natoli]] su 28 studi sull'IA per studenti universitari con ADHD tratta la tecnologia come un vuoto di sostegno prima che un problema diagnostico. Gli strumenti vanno da classificatori spiegabili a pianificatori adattivi e agenti conversazionali. La revisione riporta promesse e un confine: un modello pupillometrico raggiunge AUROC 0,856, mentre un classificatore SVM raggiunge una accuratezza del 66,1–68,8%, sotto quanto richiederebbe un uso clinico.
 
 La loro discussione etica si generalizza oltre l'ADHD. Accomodamento, privacy, consenso e dipendenza eccessiva appartengono alla stessa domanda. Uno strumento che compensa bene può rimuovere la pratica che avrebbe costruito la capacità, e l'apprendente meno capace di giudicare quel compromesso è spesso quello che ha più bisogno della compensazione. Questo è un argomento per abbinare il sostegno a lavoro periodico senza assistenza, non per negare il sostegno.
+
+Il quadro dell'accomodamento raramente arriva all'interfaccia, benché sia l'interfaccia a fissare la domanda cognitiva. Studenti neurodivergenti che riassumevano in Copilot descrivevano sessioni lunghe come «un incubo di scorrimento» e perdevano il filo di ciò che conteneva ciascun thread di conversazione, un attrito che nominavano come un difetto di progettazione che penalizzava loro anziché come un deficit personale ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett e Compton (2027)]]). Mantenere il segno attraverso i thread è lavoro di memoria di lavoro, e un'interfaccia che lo lascia all'apprendente glielo addebita per l'architettura della piattaforma.
 
 ## Dove sta andando il costrutto
 

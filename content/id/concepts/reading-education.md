@@ -1,7 +1,7 @@
 ---
 title: "Pendidikan Membaca"
 created: "2026-11-08T00:00:00-05:00"
-updated: "2026-11-08T00:00:00-05:00"
+updated: "2026-12-10T19:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -14,7 +14,7 @@ connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/reading-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -56,7 +56,7 @@ Itu adalah hasil pengukuran, bukan studi hasil, dan halaman ini menjaga perbedaa
 
 ## Menilai Membaca
 
-Penilaian membaca adalah tempat AI paling sering muncul sebagai perangkat penghemat kerja. Studi kasus praktisi Almirabi membangun AI-Mediated Motivational Reading Assessment di sekitar enam kuis pilihan ganda dengan 53 mahasiswa sarjana EFL dengan L1 Arab, bergerak dari bagian bacaan buku teks ke bagian bacaan yang dihasilkan AI, dari penyampaian daring tanpa pengawasan ke kertas dengan pengawasan ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Skor naik dari 69.4% pada kuis buku teks menjadi rata-rata siklus 76.5%, dengan agregat AI 4.2 poin di atas kuis buku teks setelah kuis tanpa pengawasan dikecualikan. Penulisnya eksplisit bahwa sumber bagian bacaan, penyampaian, pengawasan, dan urutan tidak diisolasi dan bahwa [[motivation|motivasi]] tidak pernah diukur, sehingga datanya konsisten dengan manfaat motivasional alih-alih bukti adanya manfaat itu.
+Penilaian membaca adalah tempat AI paling sering muncul sebagai perangkat penghemat kerja. Studi kasus praktisi Almirabi membangun AI-Mediated Motivational Reading Assessment di sekitar enam kuis pilihan ganda dengan 53 [[undergraduate-education|mahasiswa sarjana]] EFL dengan L1 Arab, bergerak dari bagian bacaan buku teks ke bagian bacaan yang dihasilkan AI, dari penyampaian daring tanpa pengawasan ke kertas dengan pengawasan ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Skor naik dari 69.4% pada kuis buku teks menjadi rata-rata siklus 76.5%, dengan agregat AI 4.2 poin di atas kuis buku teks setelah kuis tanpa pengawasan dikecualikan. Penulisnya eksplisit bahwa sumber bagian bacaan, penyampaian, pengawasan, dan urutan tidak diisolasi dan bahwa [[motivation|motivasi]] tidak pernah diukur, sehingga datanya konsisten dengan manfaat motivasional alih-alih bukti adanya manfaat itu.
 
 Studi kedua bergerak ke arah lain, memperlakukan umpan balik AI sebagai proses yang berpusat pada siswa alih-alih kemudahan pemberian skor. Dalam kuasi-eksperimen dua bulan dengan 200 siswa kelas tujuh di Shenzhen, [[feedback|umpan balik]] yang didukung ChatGPT atas membaca bahasa Mandarin menghasilkan keuntungan 30.40 poin pada ukuran umpan balik dan 17.95 pada orientasi umpan balik, berbanding penurunan di kelas umpan balik konvensional ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). Mekanisme yang diklaim adalah [[feedback-literacy|literasi umpan balik]], bukan pemahaman, dan pertanyaan [[assessment|penilaian]] — apakah skor berarti hal yang sama di seluruh kondisi — dibiarkan terbuka.
 
@@ -92,7 +92,11 @@ Lininya kaya pengukuran dan miskin hasil. Ada instrumen tervalidasi (AIR), model
 
 Fluensi sekolah dasar awal adalah pengecualian sejauh ini: di satu sekolah, siswa kelas satu dan dua yang mencatat minimal 10 menit per minggu selama 6 minggu mengungguli teman sebaya berbobot rendah (g = 0.56), sebuah kontras dosis alih-alih sebuah uji coba ([[burns-ai-tutor-reading-growth-2026|Burns dan Morton (2026)]]).
 
+Uji terbesar atas tutor membaca AI sejauh ini adalah respons dosis, bukan uji coba. Di Irlandia Utara, 5.004 murid di P3, P5, P7, dan Year 8 menggunakan Amira Learning di 114 sekolah. Peningkatan pada ukuran membaca platform itu sendiri naik dari ukuran efek 0,06 di bawah 10 menit per minggu menjadi 0,45 pada 30 menit atau lebih. Perbandingan berpasangan atas 778 pasangan menempatkan perbedaan tingkat teratas pada 0,25. Hanya 7,03% murid mencapai dosis yang dimaksudkan, dan setiap ukuran berasal dari dalam platform, sehingga kurvanya menggambarkan latihan pada tugas Amira sebanyak pertumbuhan membaca ([[afonso-reading-with-ai-northern-ireland-2026|Afonso dan Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes dan kolega (2026)]] menguji apakah chatbot membantu pembaca dalam eksperimen praterdaftar dengan 344 siswa Year 10 di tujuh sekolah menengah Inggris. Setiap siswa membaca dua bacaan sejarah dengan LLM, dengan membuat catatan, atau dengan keduanya; tiga hari kemudian, membuat catatan saja mengungguli LLM pada retensi literal (d = 0.44), pemahaman (d = 0.38), dan ingatan bebas (d = 0.21). LLM + Catatan memulihkan sebagian pada dua yang pertama tetapi tidak pada ingatan bebas (beta = -0.08, p = .854). Siswa menilai LLM lebih mudah, lebih membantu, dan lebih menyenangkan sementara mendapat skor lebih rendah, dan 25.63% dari mereka dalam kondisi gabungan menyalin lebih dari 70% kata-katanya ke dalam catatan mereka.
+
+**Literasi fondasional awal adalah masalah desain yang berbeda.** Sebuah panduan Fab AI 2026 berargumen bahwa tutor membaca AI harus mengetahui pemetaan bunyi–simbol bahasa sasaran, memperkenalkan bunyi dalam urutan yang tervalidasi, dan menyediakan teks yang dapat didekode — kemampuan yang sebagian besar tidak diuji oleh alat membaca umum dan tolok ukur tutoring AI yang ada ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo dan Davidson, 2026]]).
 
 ## Miskonsepsi Umum
 

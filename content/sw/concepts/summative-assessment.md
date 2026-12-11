@@ -1,6 +1,7 @@
 ---
 title: Tathmini ya Mwisho
 created: "2026-10-13T05:52:00-04:00"
+updated: "2026-12-10T23:09:28-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -9,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -58,10 +59,16 @@ Utafiti wa hifadhi hii ya maarifa unarekodi jinsi AI ya kizalishaji imeunda upya
 
 Mada muhimu katika hifadhi hii ya maarifa ni kwamba **muundo wa tathmini ya mwisho huamua uwezo wake wa kustahimili AI** — kadiri kazi inavyohitaji utendaji wa moja kwa moja, wa mtu-mtu, wa kupimwa kwa binafsi, ndivyo ni vigumu zaidi kwa wanafunzi kuchukua nafasi ya AI kwa kujifunza kwao wenyewe.
 
+Uwezekano wa kuambukizwa ni sifa ya jibu, si ya ugumu wa kipengele. Kipengele ambacho mfano huijibu peke yake ni tatizo kwa mwanafunzi anayeuliza; kipengele ambacho jibu lake linaweza kuchapishwa kwenye kituo cha darasa ni tatizo kwa kila aliyeandikishwa, kwa sababu kinachozunguka ni jibu badala ya mfano, jambo linalobadilisha njia ya mkato ya mwanafunzi mmoja kuwa tatizo la [[academic-integrity|uadilifu]] kwa darasa. Wood anadai kuwa mshiriki mmoja au wawili wanaochapisha katika [[social-norms-ai-use|seva ya mazungumzo]] ya kozi wanatosha kuweka kikomo cha darasa, na kwamba mfano huria ulikwisha pita vipengele vyake vya PHIL 007 kwa C- hadi C+ ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
+Mtihani wa kitabu kilichofungwa huondoa msaidizi kwenye kikao, si kwenye maandalizi. Katika kozi ya immunolojia ya mwaka wa tatu, kikundi kimoja kilihimizwa kufanya kazi kupitia maswali ya marudio yenye muundo na Copilot kabla ya mtihani wa kitabu kilichofungwa wenye thamani ya 20% ya alama ya mwisho; wastani wa Mtihani wa 2 ulikuwa 14.31 kati ya 20 bila kuhimizwa na 14.60 na hicho, bila tofauti yenye umuhimu. Kwa sababu hakuna msaidizi aliyekuwa mezani, ulinganisho unahusu marudio badala ya ubadilishaji, na alama inathibitisha utendaji bila msaada katika kikao hicho bila kuonyesha jinsi kujifunza nyuma yake kulizalishwa ([[assessment-validity|uhalali wa tathmini]]) ([[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]).
+
 Miundo inayostahimili AI hulinda alama badala ya kuifikiria upya: mitihani yenye uangalizi na ya mdomo huimarisha maadili na taratibu zilizopo, kwa hivyo mageuzi yanasimama kwenye nakala ya matokeo badala ya kile ambacho alama inawakilisha ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
 - **[[oral-assessment|Mitihani ya mdomo]] na tathmini.** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]] anadai kwamba mtihani wa mdomo ni muundo wa tathmini ya mwisho wa teknolojia ndogo, unaostahimili AI kwa asili: majadiliano yake ya muda halisi na ya mwingiliano hupima ufahamu, [[critical-thinking|ufikiri mahususi]], na hoja badala ya kukariri, huzuia wanafunzi kutumia AI kuzalisha na kukariri majibu, na kinaakisi mazoezi ya kitaalamu. [[socratic-tests-conversational-assessment|Mitihani ya Socratic]] na [[code-review-genai-cs1|mahojiano ya mapitio ya kodi]] yanapanua hili hadi tathmini ya mwisho ya mabadiliko, ya mazungumzo, na ya msingi wa mahojiano.
 - **Vipimo vya vitabu vya kufungwa, vilivyo na uangalizi, na bila msaada.** [[generative-ai-reduced-study-time-math|Ushahidi]] na [[stromberg-generative-ai-learning-penalty-secondary-2026|data ya uwanja ya kiwango kikubwa]] zinaonyesha kuwa mitihani ya vitabu vya kufungwa yenye uangalizi — si kazi za nyumbani au za nyumbani zilizopandishwa — ni ishara inayoaminika ya kujifunza halisi wanafunzi wanapotumia AI. Miundo ya [[responsible-assessment-ai-era-stanford-2026|tathmini yenye uwajibikisho]] hujumlisha vipimo hivi bila msaada ndani ya kubuni upya unaoelekezwa na uhalali. Ambapo mitihani inabaki mtandaoni, [[remote-proctoring|uangalizi wa mbali]] huchukua jukumu hilo, na mapitio mawili ya korpusi ya uangalizi wa kiotomatiki yanapata wasiwasi wa faragha na [[bias-mitigation|haki]] pamoja na faida za kugundua ([[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra, 2026]], [[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]).
+
+- Mtihani wa mazungumzo pia umejaribiwa katika jukumu la tathmini ya mwisho, na kuuendesha si sawa na kuujaribu. Boti ile ile iliyotegemea kozi iliyoendesha mazungumzo ya mazoezi ilifanya mtihani wa kuiga wa maswali kumi na matano uliotolewa kutoka rubriki huku vipengele vya mtihani vikiondolewa, ukichukuliwa na wanafunzi sita tu baada ya mtihani rasmi, bila matokeo na wakilipwa vocha ya euro 50 bila kujali utendaji. Alama zilizopimwa na binadamu kutoka kikao hicho zilihusiana na mtihani kwa ρ = −0.14 — sufuri ambayo kesi sita haziwezi kuitofautisha na uhusiano wa wastani upande wowote. Hiyo ni uwezekano na makubaliano ya cheo katika hatari sifuri, si alama ya rekodi ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]).
 
 - **Panga kazi nyeti na pacha inayothibitisha.** [[roe-assessment-twins-2026|Roe, Perkins na Giray (2026)]] wanahifadhi kazi nyeti ya GenAI kwa thamani yake ya kujifunza lakini wanaipanga na kazi ya pili inayotathmini matokeo yale yale, ikifanya alama iwe inayotegemeana kupitia kizingiti cha uthibitisho au uzito ili pacha ithibitishe matokeo.
 
@@ -80,7 +87,7 @@ Fasihi ya tathmini ya hifadhi hii ya maarifa inasisitiza kwa uthabiti kwamba [[a
 - **Ukadiriaji wa kiotomatiki unahitaji uchunguzi wa kisaikolojia:** kutumia LLM kukadiria mitihani yenye hatari kubwa kunahitaji tathmini ya uaminifu, haki, na uhalali, si usahihi tu.
 - Makosa ya ukadiriaji pia hutegemea alama: katika uwasilishaji 32 wa mtihani wa afya ya umma, LLM ziliepuka miisho ya skela — hakuna E au F ilitokea katika hali ya haraka — huku mfano bora zaidi ukilingana na alama ya binadamu kwa usahihi kwa 50.0% na ndani ya alama ±1 kwa 90.6% ([[llm-grading-assistants-public-health-2026|Brevik et al. (2026)]]).
 - **AI inaweza pia kuzalisha mitihani:** uzalishaji wa mitihani na kazi unaosaidiwa na AI ni matumizi ya kubuni ya mwisho yanayoibuka ambayo yenyewe yanahitaji tathmini ya ubora.
-- **Zingatia upya madhumuni ya ukadiriaji, si muundo tu.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais na Galy (2026)]] wanakosoa ukadiriaji wa jadi wa mwisho, unaorejelea kiwango cha sanifu, kwa kuhimiza kujifunza kwa urahisi na kwa vipande, kuwapa wanafunzi udhibiti au uwazi mdogo, kudhuru [[motivation|motisha]] ya ndani, kuchochea mafadhaiko na [[well-being|wasiwasi]], na kuendeleza kutokuwa na usawa huku wakipima zaidi kukariri badala ya matumizi ya ulimwengu halisi. Wanaweka tathmini upya, [[mastery-learning|ukadiriaji unaotegemea viwango]], na kuacha kukadiria kama maboresho yanayolenga ukadiriaji ambayo yanaweza kupunguza mazoezi yenye uzito wa mwisho, huku wakitambua kwamba haya yanabaki ya kando katika [[business-education|elimu ya usimamizi]] kwa sababu ya vizingiti vya kawaida — ukadiriaji kwa mkunjo, ishara za nje (orodha, mafunzo ya kazi, uthibitisho), na mawazo ya zana ya wanafunzi — na wanapendekeza majaribio ya kupungua yenye msaada wa taasisi.
+- **Zingatia upya madhumuni ya ukadiriaji, si muundo tu.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais na Galy (2026)]] wanakosoa ukadiriaji wa jadi wa mwisho, unaorejelea kiwango cha sanifu, kwa kuhimiza kujifunza kwa urahisi na kwa vipande, kuwapa wanafunzi udhibiti au uwazi mdogo, kudhuru [[motivation|motisha]] ya ndani, kuchochea mafadhaiko na [[well-being|wasiwasi]], na kuendeleza kutokuwa na usawa huku wakipima zaidi kukariri badala ya matumizi ya ulimwengu halisi. Wanaweka tathmini upya, [[mastery-learning|ukadiriaji unaotegemea viwango]], na kuacha kukadiria kama maboresho yanayolenga ukadiriaji ambayo yanaweza kupunguza mazoezi yenye uzito wa mwisho, huku wakitambua kwamba haya yanabaki ya kando katika [[business-education|elimu ya usimamizi]] kwa sababu ya vizingiti vya kawaida — ukadiriaji kwa mkunjo, ishara za nje (orodha, mafunzo ya kazi, uthibitisho), na mawazo ya [[mindset|mawazo ya zana]] ya wanafunzi — na wanapendekeza majaribio ya kupungua yenye msaada wa taasisi.
 
 ## Dhana Potofu za Kawaida
 

@@ -1,7 +1,7 @@
 ---
 title: "Livelli di istruzione"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T19:00:36-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: "concepts/education-levels"
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 Il campo metadati `level` nomina la fascia di istruzione di cui tratta una fonte — fasce, non età: **scuola dell'infanzia**, **scuola primaria**, **scuola secondaria di primo grado**, **scuola secondaria di secondo grado**, **K-12**, **università**, **triennio**, **magistrale e dottorato**, **apprendimento in età adulta**, **istruzione speciale**. Alcune nominano una fase della scolarizzazione, due nominano le metà molto diverse del percorso universitario e due nominano una [[learners|popolazione di studenti]] anziché una fase. Una fonte può riportare contemporaneamente più fasce. La formazione degli insegnanti non è una fascia: è un campo professionale, etichettato sotto la [[discipline-specific-aied|disciplina]] perché attraversa il triennio e la magistrale (formazione iniziale) e la K-12 e l'apprendimento in età adulta (formazione in servizio).
 
-Le pagine delle singole fasce fanno il lavoro di approfondimento e vanno lette insieme a qualsiasi lettura del campo. Dentro gli anni della scuola: l'[[early-childhood-elementary-ai-education|educazione della prima infanzia]] (la scuola dell'infanzia e i primi anni), l'[[primary-education|istruzione primaria]] (all'incirca dai 5 agli 11 anni) e l'[[secondary-education|istruzione secondaria]] (scuola secondaria di primo e di secondo grado insieme), con [[k-12]] che raccoglie i risultati trasversali. Dentro il percorso universitario: l'[[higher-ed|istruzione superiore]] come ombrello, gli [[undergraduate-education|studi di primo ciclo]] per il lavoro di corso sotto giudizio esterno e l'[[graduate-education|istruzione di livello magistrale e dottorale]] per supervisione, formazione alla ricerca e programmi professionali. Fuori dalle due scale: l'[[adult-learning|apprendimento in età adulta]], l'[[vocational-education|istruzione e formazione professionale]], l'[[special-education|istruzione speciale]] e la [[teacher-education|formazione degli insegnanti]].
+Le pagine delle singole fasce fanno il lavoro di approfondimento e vanno lette insieme a qualsiasi lettura del campo. Dentro gli anni della scuola: l'[[early-childhood-elementary-ai-education|educazione della prima infanzia]] (la scuola dell'infanzia e i primi anni), l'[[primary-education|istruzione primaria]] (all'incirca dai 5 agli 11 anni) e l'[[secondary-education|istruzione secondaria]] (scuola secondaria di primo e di secondo grado insieme), con [[k-12]] che raccoglie i risultati trasversali. Dentro il percorso universitario: l'[[higher-ed|istruzione superiore]] come ombrello, gli [[undergraduate-education|studi di primo ciclo]] per il lavoro di corso sotto giudizio esterno e l'[[graduate-education|istruzione di livello magistrale e dottorale]] per supervisione, formazione alla ricerca e [[professions-education|programmi professionali]]. Fuori dalle due scale: l'[[adult-learning|apprendimento in età adulta]], l'[[vocational-education|istruzione e formazione professionale]], l'[[special-education|istruzione speciale]] e la [[teacher-education|formazione degli insegnanti]].
 
 ## Cosa distingue una fascia dall'altra
 

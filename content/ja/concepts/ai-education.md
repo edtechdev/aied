@@ -1,7 +1,7 @@
 ---
 title: 教育におけるAI
 created: "2026-09-22T14:35:13-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:17:32-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -70,7 +70,7 @@ connected_notebooks:
 ナレッジベースの概念の網羅は、関連する概念をたどりやすい系統にまとめるいくつかの**最上位概念ページ**によって支えられています。これらはこの分野を探るのに良い入口です。
 
 - **教育におけるAI** — このページで、分野の概観と、すべての項目への地図です。
-- **[[ai-literacy|AIリテラシー]]** — AIを理解し、使い、批判的に評価するための最上位概念で、[[prompt-engineering|プロンプトエンジニアリング]]、[[critical-thinking|批判的思考]]、[[ethics|AI倫理]]、[[reducing-ai-misuse|責任ある利用]]にまたがります。あわせて、[[human-ai-collaboration|人間とAIの協働]]と[[agentic-ai|エージェント型AI]]が、人とAIがどのように協働するかを枠づけます。
+- **[[ai-literacy|AIリテラシー]]** — AIを理解し、使い、批判的に評価するための最上位概念で、[[prompt-engineering|プロンプトエンジニアリング]]、[[critical-thinking|批判的思考]]、[[ethics|AI倫理]]、[[reducing-ai-misuse|責任ある利用]]にまたがります。あわせて、[[human-ai-collaboration|人間とAIの協働]]と[[agentic-ai|エージェント型AI]]が、人とAIがどのように協働するかを枠づけます。その権力と抵抗の系統は[[critical-ai-literacy|批判的AIリテラシー]]です。
 - **[[pedagogy|教授法と教育戦略]]** — 教えることがどのように行われるかの最上位概念です。AIがその中で働く教育方法と戦略([[active-learning|アクティブラーニング]]、[[collaborative-learning|協調学習]]、[[project-based-learning|プロジェクトベース学習]]、[[problem-based-learning|問題基盤型学習]]、[[experiential-learning|経験学習]]、[[game-based-learning|ゲームベース学習]]、[[socratic-method|ソクラテス式問答法]]、[[scaffolding|足場かけ]]など)を扱い、[[online-teaching-and-learning|オンライン教育と学習]]という独特な文脈も含みます。
 - **[[learning-theories|学習理論]]** — 学習がどのように起こるかの最上位概念です。AIの設計と評価を形づくる理論的枠組み([[behaviorism|行動主義]]、[[cognitive-psychology|認知主義]]、[[constructivist|構成主義]]、[[sociocultural-learning|社会文化的学習]]、認知的、[[motivation|動機づけ]])を扱います。
 - **[[ai-technologies|技術]]** — 技術的な層の最上位概念です。AIEDを支えるAIシステム([[llm|LLM]]、[[generative-ai|生成AI]]、[[multimodal|マルチモーダル]]、[[educational-robotics|ロボティクス]])と手法([[rag|RAG]]、[[prompt-engineering|プロンプトエンジニアリング]]、[[reinforcement-learning|強化学習]]、[[llm-training-and-fine-tuning|モデル訓練]]、[[agentic-ai|エージェント型オーケストレーション]])を扱います。学習者モデリングの系列、すなわち[[knowledge-tracing|知識トレーシング]]、[[cognitive-diagnosis|認知診断]]、[[simulating-students|学生のシミュレーション]]と、これらを利用するシステム([[intelligent-tutoring|知的個別指導]]、[[adaptive-learning|適応学習]]、[[personalized-learning|個別最適化学習]])は、この技術系統の中で[[student-modeling|学習者モデリングと適応的な指導]]という最上位概念のもとにまとめられています。
@@ -126,7 +126,9 @@ AIが指導と学習をどのように支えるかは、この分野の中心で
 
 ## 教育段階と文脈
 
-同じAIツールでも、出会う場面は大きく異なります。そこで教育段階は教授法から切り離して保たれ、知見がそれらの間で無自覚に転用されないようにしています。[[k-12|K-12の学校]]は、現在では[[early-childhood-elementary-ai-education|幼児期]]、[[primary-education|初等教育]]、[[secondary-education|中等教育]]に分かれます。[[higher-ed|高等教育]]は[[undergraduate-education|学部]]と[[graduate-education|大学院]]の課程に分かれます。そしてそれらの梯子の外にある場面、すなわち[[adult-learning|成人学習]]、[[vocational-education|職業教育訓練]]、[[special-education|特別支援教育]]、[[teacher-education|教員養成]]があります。[[education-levels|教育の段階]]がそれらを比較します。段階を横断する領域隣接の概念には、[[universal-design-for-learning|学習のユニバーサルデザイン]]、[[neurodiversity|ニューロダイバーシティ]]、[[multilingual-learning|多言語学習]]、[[social-emotional-learning|社会情動的学習]]があります。
+同じAIツールでも、出会う場面は大きく異なります。教育段階は教授法から切り離して保たれ、知見が無自覚に転用されないようにしています。[[k-12|K-12の学校]]は、現在では[[early-childhood-elementary-ai-education|幼児期]]、[[primary-education|初等教育]]、[[secondary-education|中等教育]]に分かれます。[[higher-ed|高等教育]]は[[undergraduate-education|学部]]と[[graduate-education|大学院]]の課程に分かれます。そしてそれらの梯子の外にある場面、すなわち[[adult-learning|成人学習]]、[[vocational-education|職業教育訓練]]、[[special-education|特別支援教育]]、[[teacher-education|教員養成]]があります。[[education-levels|教育の段階]]がそれらを比較します。
+
+[[rural-education|農村教育]]は、これらの段階を横断する場面であり、アクセス、教職員配置、コミュニティ固有の制約を伴います。段階を横断する領域隣接の概念には、[[universal-design-for-learning|学習のユニバーサルデザイン]]、[[neurodiversity|ニューロダイバーシティ]]、[[multilingual-learning|多言語学習]]、[[social-emotional-learning|社会情動的学習]]があります。
 
 ## 同じ道具、反対の設計選択
 
@@ -169,7 +171,7 @@ AIが機能するかどうかをどうやって知るかは、それ自体が一
 
 公正さ、アクセス、責任は、教育におけるAIの中心です。
 
-- **公平性とアクセス:** [[equity-in-ai-education|公平性]]、[[differential-effects-across-learner-groups|学習者グループ間の差異的効果]](ある知見が誰に当てはまるかという問い)、[[digital-divide|デジタルデバイド]]、[[bias-mitigation|バイアス軽減]]、[[culturally-relevant-pedagogy|文化的に応答的な教授法]]、[[multilingual-learning|多言語学習]]、[[inclusive-learning|包摂的な学習]]、[[accessibility|アクセシビリティ]]、[[assistive-technology|支援技術]]、[[neurodiversity|ニューロダイバーシティ]]、[[universal-design-for-learning|学習のユニバーサルデザイン]]、[[global-south|グローバルサウス]]の研究です。
+- **公平性とアクセス:** [[equity-in-ai-education|公平性]]、[[differential-effects-across-learner-groups|学習者グループ間の差異的効果]](ある知見が誰に当てはまるかという問い)、[[digital-divide|デジタルデバイド]]、[[bias-mitigation|バイアス軽減]]、[[culturally-relevant-pedagogy|文化的に応答的な教授法]]、[[multilingual-learning|多言語学習]]、[[inclusive-learning|包摂的な学習]]、[[accessibility|アクセシビリティ]]、[[assistive-technology|支援技術]]、[[neurodiversity|ニューロダイバーシティ]]、[[universal-design-for-learning|学習のユニバーサルデザイン]]、[[global-south|グローバルサウス]]の研究です。[[rural-education|農村教育]]は関連する場面です。
 - **倫理と責任:** [[ethics|AI倫理]]、[[ai-misuse-learning-harm|AIの不正利用と学習上の害]]、[[legal-issues-and-risks|法的問題とリスク]]、[[ai-use-disclosure|AI利用の開示]]、[[guardrails|ガードレール]]、[[privacy|プライバシー]]、[[hallucination-risk|ハルシネーションのリスク]]、[[ai-sycophancy|AIの追従性]]、[[trust|信頼]]、[[trust-calibration|信頼の較正]]、[[automation-bias|自動化バイアス]]、[[reducing-ai-misuse|AIの不正利用の削減]]、[[framing-ai-use-for-students|学生に対するAI利用の位置づけ]]、[[pedagogical-safety|教育上の安全性]]、[[sustainability|持続可能性]]、[[cognitive-offloading|認知のオフローディング]]です。
 
 この分野の倫理文献の[[meta-analysis-systematic-review|系統的レビュー]]([[agarwal-ethical-values-norms-aied-2026|Agarwalら 2026]]、25件の論文)は、AIEDの倫理を6つの主要な倫理的価値、すなわち無差別、データの管理、人の監督、善意、説明可能性、教育上の適合性に統合し、倫理規範をステークホルダー対価値のマトリクスに位置づけています。そこではエンドユーザーが倫理文献の中でほとんど受動的であり(学生の声は事実上存在しません)、倫理をAIEDの設計に統合することと、AIED倫理の教育的(教授法的)次元にもっと焦点を当てることの必要性が指摘されています。

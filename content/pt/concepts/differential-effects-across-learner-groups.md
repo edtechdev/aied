@@ -1,7 +1,7 @@
 ---
 title: "Efeitos diferenciais entre grupos de estudantes"
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T20:03:05-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Ela deliberadamente não duplica suas vizinhas. [[equity-in-ai-education|Equidad
 
 **Uma média pode melhorar enquanto a distribuição se divide.** [[li-visual-ai-equity-tension-2026|Li et al. (2026)]] constataram que um tutor estruturado de IA visual recebeu avaliações de usabilidade e de eficácia percebida mais altas do que um chatbot de texto; os mesmos dados, no entanto, mostraram avaliações mais baixas de estudantes com experiência prévia desconfortável com chatbots e de estudantes que trabalhavam em tablet ou celular em vez de laptop.
 
+O tamanho de uma lacuna entre grupos de estudantes depende de qual dimensão de engajamento foi medida. Três perfis latentes de personalidade extraídos de 412 estudantes ordenaram-se de forma idêntica em [[student-engagement|engajamento]] cognitivo, comportamental e afetivo, mas a distância entre os extremos foi maior no comportamento (−1,32 a 0,39 médias padronizadas, χ² omnibus = 211,70) e menor na cognição (−0,91 a 0,29, χ² = 75,99). Um contraste de subgrupo, portanto, parece grande ou moderado dependendo do instrumento escolhido, o que torna os tamanhos de lacuna incomparáveis entre estudos que operacionalizaram o engajamento de formas diferentes, e faz da dimensão parte da afirmação, e não um detalhe da análise ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
+
 **Atributos demográficos costumam ser simulados.** Raramente dados demográficos reais dos estudantes são anexados às entradas do modelo, então as auditorias fornecem personas em seu lugar. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto e Hovy (2026)]] executaram seis modelos ajustados por instrução em três tarefas educacionais sob condições de padrão do modelo, persona explícita e histórico implícito — 192.480 chamadas de inferência — e concluíram que tanto as personas explícitas quanto os históricos de conversa *implícitos* movem o comportamento do modelo. Sua distinção vale a pena guardar: a consciência das diferenças entre quem aprende pode ser desejável (ajustar o feedback para a primeira língua de alguém), enquanto a mesma sensibilidade é um dano quando desloca o julgamento de trabalhos idênticos.
 
 **Auditorias com estudantes reais existem, e podem sustentar afirmações interseccionais.** [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al. (2026)]] analisaram dois anos de logs do MATHia de 8.549 estudantes e encontraram evidências que auditorias com personas simuladas não podem fornecer: uma lacuna de taxa-base de leitores emergentes de 0,1007 entre estudantes do sexo feminino em 2021–2022, diferenças chegando a 0,0926 entre estudantes hispânicos em 2022–2023, e 8 de 12 estatísticas de raça por grupo de leitura significativas entre não leitores emergentes, contra apenas 1 de 12 entre leitores emergentes.
@@ -103,6 +105,8 @@ A pesquisa sobre gênero aqui se divide entre se as ferramentas tratam quem apre
 - **A sensibilidade do modelo é uma propriedade do modelo, não uma constante.** No [[edufair-bench-pedagogical-fairness-llm-tutors-2026|EduFair-Bench]], cinco tutores de 7B a 70B foram auditados ao longo de nove níveis demográficos: o Qwen2.5-7B excedeu o limiar de viés |r| ≥ 0,10 em 7 de 12 células domínio-por-dimensão, enquanto o LLaMA-3.1-8B o excedeu uma vez. O treinamento específico de pedagogia reduziu alguns vieses e aumentou outros.
 - **Uma correção de eixo único pode deixar um grupo em situação pior:** estudantes de gênero diverso comprimidos em uma categoria "Gênero Desconhecido" tiveram as menores taxas de verdadeiro positivo sob todo método de justiça, e nenhum método de eixo único melhorou seu tratamento — a variação de rótulo de grupo notada acima, dentro de um modelo preditivo de alerta precoce em vez de um tutor ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
 
+- **O feedback posiciona quem escreve, e não apenas o texto.** Uma auditoria ao nível de trecho com 250.368 pares de trechos de feedback ([[gender-agentic-writer-llm-feedback-2026|Du e Cukurova, 2026]]) encontrou que o perfil feminino recebeu mais julgamento ao nível da tarefa e menos orientação ao nível do processo do GPT-4o-mini, um deslocamento invisível nas pontuações da resposta inteira que se invertia quando o módulo de feedback era mantido constante.
+
 Um semestre de atividades de letramento em IA de baixo impacto pode mover a confiança de formas diferentes para grupos diferentes. [[petricini-ai-literacy-communication-equity-2026|Petricini e Cruz (2026)]] inseriram dez atividades ao longo das semanas 2 a 11 de um curso assíncrono de oratória e analisaram 133 respostas utilizáveis de 200 estudantes matriculados; a competência percebida caiu no geral, de 5,63 para 5,12 em uma escala de 1–7, e o declínio foi desigual. Estudantes que se identificam como mulheres registraram quedas significativas do pré para o pós em dois itens de competência, enquanto estudantes que se identificam como homens caíram em um e ganharam no valor do curso, e os estudantes que se identificam como homens se avaliaram mais alto no pós-teste quanto a usar qualquer nova ferramenta no curso (p = .02). A mesma intervenção produziu nos estudantes que se identificam como brancos uma queda significativa em todos os três itens de pressão e tensão, incluindo a preocupação com o desempenho de 2,67 para 1,90, enquanto estudantes de outras identidades raciais, étnicas ou de origem não mostraram mudança significativa em nenhum deles.
 
 ## Raça, etnia e estudantes minoritizados
@@ -120,12 +124,15 @@ Esta vertente é pequena em contagem de artigos e forte em mecanismo, porque a e
 - **A geografia pode ser a restrição determinante.** [[arc-hubs-k12-ai-robotics-rural-2026|O relato da ARC]] sobre educação em robótica e IA no [[k-12|K-12]] informa que a participação rural na FIRST LEGO League caiu na temporada remota de 2020 e nunca se recuperou, enquanto a participação urbana gradualmente se recuperou, e identifica a mentoria técnica local sustentada — não os kits nem o [[curriculum-design|currículo]] — como a restrição distribuída geograficamente.
 - **Estudantes adultos são um caso de desenho à parte,** cobertos por [[adult-learning|Aprendizagem de Adultos]] e pelo trabalho de andragogia da base de conhecimento, e não por estudos de K-12.
 - **O acesso ainda condiciona todo o resto:** ver [[digital-divide|Divisão digital]] e o achado de que [[access-not-enough-ai-tutoring-2026|o acesso à tutoria por IA não basta]] sem integração [[pedagogy|pedagógica]].
+- O nível educacional é um eixo diferencial que este mapa ainda não carrega. Amostras universitárias na pesquisa sobre escrita com GenAI geralmente relatam ganhos, enquanto um ensaio de dois meses com 100 estudantes do primeiro ano do secundário em Hong Kong encontra um chatbot alinhado ao estágio empatado com — e, na primeira redação, atrás de — um controle de instrução de processo que usou exemplos trabalhados e trabalho em grupo em seu lugar (15,93 contra 16,23, e 13,87 contra 16,61). Os autores leem o contraste como maturidade na [[self-regulated-learning|aprendizagem autorregulada]] e no uso de ferramentas, o que faz do nível uma hipótese sobre capacidade regulatória, testável por estudante, e não uma categoria demográfica que prevê o resultado de um estudante ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau et al., 2026]]).
 
 ## Formação disciplinar
 
 A formação disciplinar é um eixo diferencial que o mapa grupo a grupo desta página ainda não carregava: a mesma ferramenta pode distribuir seu benefício de forma desigual entre os campos do saber, e um corpus que agrega STEM e humanidades pode esconder exatamente essa desigualdade.
 
-- **Uma ferramenta pode engajar uma disciplina e desengajar outra.** Em um quase-experimento de duas semanas com 130 graduandos em equipes de disciplinas mistas, o [[generative-ai|ChatGPT]] elevou o [[student-engagement|engajamento]] dos estudantes de STEM e o reduziu para os estudantes de outras áreas (Q = 9,87, p < .05), e as anotações escritas sem ChatGPT pontuaram mais alto em diversidade e integração de ideias disciplinares ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+- **Uma ferramenta pode engajar uma disciplina e desengajar outra.** Em um quase-experimento de duas semanas com 130 [[undergraduate-education|graduandos]] em equipes de disciplinas mistas, o [[generative-ai|ChatGPT]] elevou o [[student-engagement|engajamento]] dos estudantes de STEM e o reduziu para os estudantes de outras áreas (Q = 9,87, p < .05), e as anotações escritas sem ChatGPT pontuaram mais alto em diversidade e integração de ideias disciplinares ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+
+- **Percurso acadêmico, e não habilidade.** Em uma amostra de três percursos com 1.025 estudantes do [[secondary-education|ensino médio]], o caminho das atitudes em relação à IA para a competência percebida foi mais forte em Ciências Sociais (β = 0,611; IC 95% 0,518 a 0,697; R² = 0,374) e mais fraco em Tecnologia (β = 0,463; IC 95% 0,358 a 0,644; R² = 0,214). Ciências Gerais ficou entre eles (β = 0,488; IC 95% 0,410 a 0,564; R² = 0,238). Apenas a lacuna entre Ciências Sociais e Ciências Gerais foi significativa (0,123; p = 0,041); os autores leem a ordenação como exposição curricular, e não como habilidade ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
 
 ## Onde falta evidência
 

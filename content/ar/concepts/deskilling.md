@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **الفرد.** لم يعد الشخص يستطيع أن يفعل دون مساعدة ما كان يفعله من قبل، أو لم يتعلّمه قط. والدليل المباشر هنا تجريبي وحديث.
 
 **الدور.** تُصنَّف الوظيفة تصنيفًا جديدًا بحيث تنتقل الأجزاء التي تتطلب حكمًا إلى الآلة ويحتفظ الشخص بالبقية. وفي [[professional-training|التدريب المهني]] و[[vocational-education|التعليم المهني]]، الخسارة ليست نسيانًا بل تغيّرًا في ما يتدرّب عليه الدور يوميًا.
+
+يصف الأكاديميون مستوى الدور من الداخل. في مسح مفتوح الأسئلة شمل جميع الموظفين الـ205 في كلية إدارة بريطانية واحدة، أبقى 43 مستجيبًا التفسير والسياق والتأليف النهائي لحالاتهم بأنفسهم مع تسليمهم الصياغة والتلخيص وكتابة الأسئلة. وسمّوا الخسارة معرفية لا تحريرية: فالتلخيص يزيل القراءة التي يُصان بها الحكم التخصصي، والاستخدام المعتاد سيثبّط التأمل الذي يعتمد عليه العمل ([[enang-educators-perspectives-chatgpt-professional-identity-2026|إينانغ وكريستوبولو، 2026]]). وهو تبليغ ذاتي عن خسارة متوقّعة لا مُلاحَظة، فيحدّد الممارسة التي يتوقّع المستجيبون التوقّف عنها. وعلى مستوى الدور قد تظهر الخسارة أيضًا تسطيحًا: ففي مسح شمل 904 معلّمين جامعيين صينيين، أضعف الاستخدام عالي التكرار للذكاء الاصطناعي التوليدي الصلة بين الكفاءة التقنية والصياغة المعرفية التي تنبّأت بالابتكار البيداغوجي ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|شيه وتشاو، 2026]]).
 
 **المهنة.** يتخطى الأعضاء المبتدئون الصراع الذي كان يُنتج خبرة كبار المهنة، فيتراجع مخزون المجال من الأشخاص القادرين على فحص الآلة. وهذه مشكلة عمل جماعي لا إخفاق شخصي.
 
@@ -93,7 +95,7 @@ ai_assist:
 
 وآليتان قابلتان للاختبار لا للتمنّي. فجعل النتيجة مرئية قبل كل اختيار خفّض التفريغ ورفع النجاح اللاحق دون مساعدة، وهو ما يحوّل القرار نفسه إلى الدرس. واشتراط طلب محدّد هو الثانية: فـ[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] لا يتدخّل إلا حين يكون السؤال غامضًا جدًا، ويُعرّف [[help-seeking|طلب المساعدة]] الموجّه بمكوّن المعرفة الذي يحتاجه الطالب ونوع السقالة التي يريدها.
 
-وتحذير واحد ينتمي إلى هنا. فـ[[hahn-ai-worked-examples-physics-undergraduate-2026|مثال محلول ذكي يُقدَّم عبر روبوت محادثة]] في مقرر تمهيدي في الكهروديناميكا لم يُنتج ميزة تعلّمية على مثال ساكن؛ بل ارتفعت قابلية الاستخدام وحدها. و«مدعوم بالذكاء الاصطناعي» ليس بذاته هو المكوّن الفعّال.
+وتحذير واحد ينتمي إلى هنا. فـ[[hahn-ai-worked-examples-physics-undergraduate-2026|مثال محلول ذكي يُقدَّم عبر روبوت محادثة]] في مقرر [[undergraduate-education|جامعي]] في الكهروديناميكا لم يُنتج ميزة تعلّمية على مثال ساكن؛ بل ارتفعت قابلية الاستخدام وحدها. و«مدعوم بالذكاء الاصطناعي» ليس بذاته هو المكوّن الفعّال.
 
 ## الاستخدام الجيد للذكاء الاصطناعي مهارة يجب تعليمها
 

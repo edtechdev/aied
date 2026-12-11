@@ -1,7 +1,7 @@
 ---
 title: 教育における倫理
 created: "2026-10-10T21:53:10-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,7 +9,7 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ connected_notebooks:
 - **利用の増加は倫理的合意より速い。** 米国の[[teacher-education|教員養成]]プログラムで4学期にわたり、学生の生成AI利用は評価準備で57%から83%へ、学習で44%から76%へと上昇し、「わからない」という倫理的回答は着実に増え、AI利用者は非利用者よりも学術的なAI利用をより倫理的だと評価しました（[[longitudinal-ai-usage-ethics-policy-teacher-education-2026|Parker et al.（2026）]]）。
 
 **倫理はこの分野の中心だが、成果として扱われることはまれである。** 394件のGenAI高等教育研究を通じて、倫理と学術的誠実性は最も対象にされにくい成果の一つであり、ガバナンスの実践は報告が不足していました（[[mapping-genai-higher-ed-scoping-review|Lin et al.（2026）]]）。
-- **規範的枠組みは互換ではありません。** 151人のスペイン人学部生のうち、道徳的公平性は試験準備でLLMを使う意図の必要条件でしたが（d = 0.338）、十分な予測変数ではなく、帰結主義的（β = 0.350）と義務論的（β = 0.329）判断はそうでした — 学生は複数の規範的枠組みを適用します（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al.（2026）]]）。
+- **規範的枠組みは互換ではありません。** 151人のスペイン人[[undergraduate-education|学部生]]のうち、道徳的公平性は試験準備でLLMを使う意図の必要条件でしたが（d = 0.338）、十分な予測変数ではなく、帰結主義的（β = 0.350）と義務論的（β = 0.329）判断はそうでした — 学生は複数の規範的枠組みを適用します（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al.（2026）]]）。
 - **共有された多次元構造。** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]]の6つのテーマ — データ倫理・アルゴリズム倫理・教育学的倫理にまたがるもの — は、基礎的な原理（透明性、説明責任、公平性、自律性）から行動上の帰結へと至る相互接続された因果連鎖を形づくり、責任あるAI利用が個人の意識と同じくらい明確な制度的指針に依存していることを浮き彫りにします。
 - **倫理的顕在性は教育水準とともに高まります。** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić（2026）]]は、スロベニアの小・中・高等教育にわたる1,299人の学生を調査し、生成AIの倫理的課題の知覚される重要度が教育水準とともに単調に上昇することを見出しました。自己評価のAI知識や生成AIへの慣れは検出可能なものを何も加えなかったため、先行する知識ではなく、水準という軸が倫理的関心を組織化しているのです。
 - 倫理的な問いは、信頼を妨げるのではなく、信頼とともに増大しました。モデルに頼るようになった職前教師にとって、著作性と説明責任がより切迫したものになったからです。この研究は、その不快さを倫理的判断の発達として読み解いており、誰が何を設計したかについての不確実性の高まりは、採用への抵抗ではなく、パートナーシップの一段階を示すものです（[[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange, 2026]]）。
@@ -94,7 +94,7 @@ connected_notebooks:
 
 知識ベースにおける大きな理論的転換は、普遍主義的で原理に基づく「チェックリスト」倫理を批判し、状況埋め込み型・生態学的・変容的な説明を支持するものです。
 
-- **状況埋め込み型AI倫理。** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al.（2026）]]は、ブロンフェンブレンナーの生態的システム理論を文化史的[[activity-theory-aied|活動理論]]と融合させ、AIを、その倫理的含意が歴史的に産出され局所的に交渉される、非中立な社会技術的集合体として枠づけます。7つの国の事例を通じて、教員はAI利用の道徳的な門番として位置づけられながら、構造的・制度的・認識論的な支援を欠いており、このフレームワークは[[ai-literacy|AIリテラシー]]を技術的スキルを超えて、監視資本主義と環境危害への抵抗を含む、批判的・政治的・生態学的な主体性へと拡張します。
+- **状況埋め込み型AI倫理。** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al.（2026）]]は、ブロンフェンブレンナーの生態的[[learning-environments-as-systems|システム理論]]を文化史的[[activity-theory-aied|活動理論]]と融合させ、AIを、その倫理的含意が歴史的に産出され局所的に交渉される、非中立な社会技術的集合体として枠づけます。7つの国の事例を通じて、教員はAI利用の道徳的な門番として位置づけられながら、構造的・制度的・認識論的な支援を欠いており、このフレームワークは[[ai-literacy|AIリテラシー]]を技術的スキルを超えて、監視資本主義と環境危害への抵抗を含む、批判的・政治的・生態学的な主体性へと拡張します。
 - **状況的な実践への転換。** [[ai-ethics-bibliometric-2026|282本の論文の書誌計量分析]]は、AI倫理の言説が2021年以降、技術的な順守のみならず、専門的判断、信頼、[[human-ai-collaboration|人間とAIの協働]]、解釈的実践を軸に倫理を枠づけるようになっていることを示しています — 教育は概念上重要な文脈です。
 - **パートナーシップ倫理。** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al.（2026）]]は、環境倫理学者のキャロリン・マーチャントに依拠して、相互依存、多様性への尊敬、包摂性、説明責任、長期的な持続可能性からなるパートナーシップ倫理を、対話に基づく代替案として提案し、スウェーデンの調査とフォーカスグループのデータのうち、参加者の31%が促されずに倫理に言及したことを報告しています。
 - **責任の文化史的な説明。** この再枠づけは倫理を[[learning-theories|学習理論]]と[[teacher-ai-competency|教師の AI リテラシー]]に結びつけます。責任あるAI利用は、チェックリストへの個人的な順守ではなく、文脈に敏感で集合的で変容的な主体性として扱われます。454人の大学教員を対象とした調査はその枠づけを支持しています。AI倫理的知識は、技術的なAI知識から統合された教授能力への経路を媒介し（β = 0.186）、それを教育学的・内容知識へと先へ導きました（[[ethically-mediated-ai-tpack-china-2026|Chen et al.（2026）]]）。

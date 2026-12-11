@@ -1,12 +1,13 @@
 ---
 title: AIEd katika Taaluma
 created: "2026-10-13T06:18:00-04:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -31,7 +32,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - Mfundishaji wa hisabati anayefanikiwa katika maoni ya sahihi/mbaya anaweza kushindwa katika sayansi za kibinadamu, ambapo tafsiri na uandishi wa kazi ni muhimu zaidi kuliko usahihi. Taaluma yako mwenyewe inafafanua nini kama 'maoni mazuri'?
 - Utafiti katika wanafunzi 560 uligundua kuwa uhusiano wa taaluma unatabiri mara ngapi na kwa uwazi wanafunzi wanavyotumia [[generative-ai|AI ya kizazi]]. Kwa nini taaluma inaweza kutumika kama 'mfumo wa shughuli' mzima unaounda matumizi ya AI — badala ya AI kuwa zana ya upendezio kila mahali?
 - 'Kitendo cha kiakili' kinachopitiwa kwa AI ni cha taaluma-mahususi: hesabu katika hisabati, msimbo katika CS, kuandika katika uandishi. Kama kutegemea kupita kiasi kuonekana tofauti katika kila uwanja, ungegundua nini katika wako?
-- AI inamaanisha nini kwa taaluma ambayo mbinu yake ya kielimu ya saini ni kazi ya maabara ya vitendo, au kufanya maana ya tafsiri, badala ya [[problem-solving|utatuzi wa matatizo]]? Kuna somo lolote ambapo AI inapaswa kuwa na jukumu dogo?
+- AI inamaanisha nini kwa taaluma ambayo mbinu yake ya kielimu ya saini ni kazi ya [[virtual-labs|maabara]] ya vitendo, au kufanya maana ya tafsiri, badala ya [[problem-solving|utatuzi wa matatizo]]? Kuna somo lolote ambapo AI inapaswa kuwa na jukumu dogo?
 - Taaluma kadhaa — sheria, historia, sanaa — zimebaki hafifu katika utafiti wa elimu ya AI. Matumizi ya AI ya taaluma ipi yanastahili umakini zaidi, na nini AI nzuri katika uwanja hilo ingeweza kuheshimu ambayo zana za jumla hazifanyi?
 
 ## Utangulizi
@@ -68,7 +69,7 @@ Hifadhi ya maarifa ina kurasa za dhana mahususi kwa maeneo kadhaa ya somo:
 
 Nyuzi kadhaa hupitia taaluma zote, ingawa zinaendelea tofauti katika kila moja:
 
-- **Taaluma kama mfumo wa shughuli.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] wanaonyesha, kati ya wanafunzi 560 wa chuo kikuu katika nyanja tano za kitaaluma, kuwa uhusiano wa taaluma unahusishwa kwa kiasi kikubwa na **mara ya matumizi na mazoezi ya kufichua** ya wanafunzi ya GenAI — taaluma hufanya kazi kama [[activity-theory-aied|mifumo ya shughuli]] ambayo kanuni, sera, na matarajio ya wadhifa zinaunda jinsi wanafunzi wanavyoshirikiana na kufichua GenAI. Hii ni ushahidi wa moja kwa moja kwa dhana ya msingi ya hifadhi ya maarifa kwamba AI katika elimu si ya upendezio wa taaluma.
+- **Taaluma kama mfumo wa shughuli.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]] wanaonyesha, kati ya wanafunzi 560 wa [[undergraduate-education|shahada ya kwanza]] katika nyanja tano za kitaaluma, kuwa uhusiano wa taaluma unahusishwa kwa kiasi kikubwa na **mara ya matumizi na mazoezi ya kufichua** ya wanafunzi ya GenAI — taaluma hufanya kazi kama [[activity-theory-aied|mifumo ya shughuli]] ambayo kanuni, sera, na matarajio ya wadhifa zinaunda jinsi wanafunzi wanavyoshirikiana na kufichua GenAI. Hii ni ushahidi wa moja kwa moja kwa dhana ya msingi ya hifadhi ya maarifa kwamba AI katika elimu si ya upendezio wa taaluma.
 - **Muundo wa "taaluma-mchanganyiko" yenyewe unategemea taaluma.** [[xia-ai-interdisciplinary-higher-education-review-2026|Xia et al. (2026)]] katika mapitio yao ya [[meta-analysis-systematic-review|PRISMA]] ya masudio 59 wanaorodha aina sita za elimu ya taaluma-mchanganyiko ambayo AI inaonekana: muunganishaji wa STEM (n = 26), vikundi vya wanafunzi wenye mandhari ya taaluma-mchanganyiko (n = 14), nyanja zisizo za STEM (n = 10), maudhui ya kujifunza ya taaluma-mchanganyiko (n = 10), muunganishaji wa ndani ya STEM (n = 8), na STEAM (n = 2). Usambazaji ni ugunduzi wa ngazi ya taaluma, si wa ngazi ya zana: taaluma-mchanganyiko inayosaidiwa na AI inaongozwa sana na STEM, na vikundi vya wanafunzi wenye mandhari ya taaluma-mchanganyiko vinasomwa mara nyingi zaidi kuliko nyanja zisizo za STEM ambazo vikundi hivyo vimekusudiwa kuziunganisha. Mapitio yanaonyesha zaidi kuwa kazi zile zile za AI zinajirudia katika miktadha hii — msaidizi (n = 43), mtathmini (n = 22), wakala (n = 14), mfuatiliaji (n = 9) — wakati athari zao za kiakili, za tabia na za kihisia zinatofautiana kwa taaluma na mshiriki, huku wanafunzi wakisomwa zaidi kwa wingi (n = 57), walimu wakifuata (n = 26) na wafanyakazi wa utawala wakichunguzwa kidogo kabisa (n = 4).
 - **Ufundishaji na maoni.** Mifumo ya ufundishaji ya AI ([[intelligent-tutoring|Ufundishaji wa AI]], [[intelligent-tutoring|ufafanuzi wa akili bandia]], [[feedback|maoni]], [[ai-feedback-quality|ubora wa maoni ya AI]]) inaonekana katika karibu kila taaluma, kutoka [[math-education|hisabati]] na [[physics-education|fizikia]] hadi maoni ya [[writing-education|uandishi]] na [[language-learning|lugha]]. Taaluma huunda kile kinachohesabika kama maoni mazuri — sahihi/mbaya katika hisabati, ubora wa hoja katika uandishi, ufasaha katika lugha.
 - **Tathmini na upimaji.** [[automated-assessment|tathmini ya kiotomatiki]], [[automated-assessment|Alama za Kiotomatiki]], [[automated-essay-scoring|kupima insha kwa kiotomatiki]], na [[formative-assessment|tathmini ya mchakato]] zinafanywa upya na AI katika taaluma, lakini dhana za alama zinatofautiana (usahihi wa taratibu dhidi ya kina cha tafsiri dhidi ya uwezo wa mawasiliano).
@@ -109,7 +110,7 @@ Mkusanyiko huu unafuatia fasihi pana zaidi: mapitio ya [[xia-ai-interdisciplinar
 
 Nyuzi ya kitaaluma ni nyembamba zaidi katika ushahidi huo: mapitio ya kimfumo ya masomo 26 katika elimu ya kitaaluma na mafunzo yaligundua hakuna hata moja iliyofanywa katika miktadha ya mahali pa kazi licha ya tabia ya kazi ya VET, majaribio matano ya ubahatishaji tu, na miundo mitatu tu inayowapa wanafunzi jukumu hai ([[ai-vocational-education-training-review|Deutscher et al. (2026)]]).
 
-## Taaluma zilizokosewa
+## Taaluma zisizowakilishwa vya kutosha
 
 Taaluma kadhaa zimebaki hafifu katika hifadhi ya maarifa na ni wagombea wazuri kwa kupokea kwa baadaye:
 

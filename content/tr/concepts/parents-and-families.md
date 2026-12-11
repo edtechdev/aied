@@ -1,7 +1,7 @@
 ---
 title: Aileler ve Ebeveynler
 created: "2026-10-14T07:59:02-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Bir çocuğun belirli bir yaşta bir araçla neler yapabileceği bir tercih mese
 ## Evde eş eğitmen olarak ebeveynler
 
 Ev içi özel ders üzerine en net tasarım kanıtı, ebeveynlerin matematiksel problemlerde nasıl yardım ettiğine ilişkin bir [[formative-assessment|biçimlendirici]] çalışmanın ardından Çin ev özel dersi bağlamı için ParaTutor’u geliştiren [[paratutor-parent-child-tutoring|Luo ve ark. (2026)]]’dan gelir. Bu biçimlendirici çalışma yinelenen başarısızlıkları belirlemiştir: ebeveynler problemin yapısını anlamakta zorlanır, onu desteklemek için gereken içerik bilgisinden sıklıkla yoksundur ve ortak anlayışı bozan iletişim güçlükleriyle karşılaşır. Tasarım yanıtı rol ayrımıydı — ebeveynler özel ders rehberliğini [[agentic-ai|çok ajanlı]] sohbet botları aracılığıyla alırken, çocuklar problemin kendisi için görsel temellendirme aldı; ikililerin doğrudan cevaplara atlamasını önlemek için de evre kilitli (phase-gated) destek uygulandı. Dört koşul üzerinde 23 ebeveyn–çocuk ikilisiyle (10–12 yaş arası çocuklar) yürütülen değerlendirmede sıradan [[llm|büyük dil modelleri]] desteği ebeveynin rolünü geriletme eğilimindeydi; rol ayrımı sağlayan arayüz ise ebeveynlerin desteği sunmaya ve uyarlamaya devam etmesini, çocukların ise muhakemenin içinde kalmasını sağladı. Yazarların çıkarımı bağlama özgüdür: model doğruluğunun sınırlı olduğu [[math-education|matematik eğitimi]] gibi alanlarda çocukların modele tek başına etkileşimde bulunmaması gerekir.
+
+Aileye dönük bir öğrenme analitiği çalışması, veri temsili boyutunu ekler. 16 ortaokul öğrencisi ve 10 bakım veren kişiyle yürütülen tasarım atölyelerinde ve görüşmelerde, bakım verenler çıplak bir ustalık çubuğu yerine somut bir destek kararına bağlanmış ilerleme bilgisi istedi. Öğrenciler, bakım veren katılımının ne zaman etkinleştirileceği üzerinde kontrol istedi ve 16 öğrencinin dokuzu sistem tarafından üretilen motivasyon mesajlarının YZ tarafından yazılıp yazılmadığını sorgulayarak ifadeleri bir ebeveyn sesi olarak yapay buldu ([[borchers-family-learning-analytics-homework-2026|Borchers ve ark., 2026]]). Tasarım dersi şudur: bir aileyle veri paylaşmak, müdahale etmekle aynı şey değildir; görünürlük ile kontrol ayrılmalıdır.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong ve Low (2026)]] ev halkını usule dayalı bir eylem öznesi olarak ele alır ve bulguları özel ders kadar aile davranışı hakkındadır. Toronto İlkokul-Ortaokul Kurulu ile yürüttükleri [[rct|rastgele atamalı deneyinde]], güçlük çeken 4–8. sınıf öğrencilerine Khan Academy alıştırmalarının yerine insan sanal özel ders öğretmenleri konumlandırılmıştır. Birinci yılda [[teacher-role|öğretmen]] tarafından aday gösterilen öğrencilerin yalnızca yaklaşık \%45’i tek bir oturuma bile katılmış, aileler her devir teslim noktasında kaybedilmişti: davet, ilgi, [[edtech-platform|üçüncü taraf bir platform]]da hesap açma, eşleştirme, oturuma gelme. İkinci yılda aileler doğrudan kendi öğretmenleri aracılığıyla sabit bir haftalık zamana davet edilip kayıt ve programlama işlemleri ailenin adına yürütüldüğünde ilk oturuma katılım \%83’e yükseldi. Haftalık katılım hâlâ yaklaşık beşte ikinin çevresinde kaldı; bu çoğunlukla bırakma değil, aralıklı devamsızlıktı. Alıştırmalar haftada yaklaşık 17 dakika arttı ve konu testi üzerindeki niyet-e göre-tedavi etkisi 0,055 standart sapma oldu, karnede notlar yaklaşık 0,08 standart sapma yükseldi. Sürtünmeyi kaldırmak kimin geldiğini değiştirdi, kimsenin sürdürdüğü miktarı değil.
 

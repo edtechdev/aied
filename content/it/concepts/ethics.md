@@ -1,7 +1,7 @@
 ---
 title: Etica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,7 +9,7 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ L'uso etico dell'IA non è solo questione di principi ma di come le persone coin
 - **L'uso cresce più rapidamente del consenso etico.** Lungo quattro semestri in un programma statunitense di [[teacher-education|formazione docenti]], l'uso di IA generativa da parte degli studenti è salito dal 57% all'83% per la preparazione alla valutazione e dal 44% al 76% per lo studio, mentre le risposte etiche 'incerto' aumentavano costantemente e gli utenti di IA ne valutavano l'uso accademico più etico dei non utenti ([[longitudinal-ai-usage-ethics-policy-teacher-education-2026|Parker et al. (2026)]]).
 
 **L'etica è centrale nel campo ma raramente un esito.** Su 394 studi sull'IA generativa nell'istruzione superiore, l'etica e l'integrità accademica erano tra gli esiti meno indagati, e le pratiche di governance erano sotto-rappresentate ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
-- **Le cornici normative non sono intercambiabili.** Tra 151 studenti universitari spagnoli, l'equità morale era una condizione necessaria per l'intenzione di usare gli LLM nella preparazione agli esami (d = 0,338) ma non un predittore sufficiente, mentre lo erano i giudizi consequenzialista (β = 0,350) e deontologico (β = 0,329) — gli studenti applicano molteplici cornici normative ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
+- **Le cornici normative non sono intercambiabili.** Tra 151 [[undergraduate-education|studenti universitari]] spagnoli, l'equità morale era una condizione necessaria per l'intenzione di usare gli LLM nella preparazione agli esami (d = 0,338) ma non un predittore sufficiente, mentre lo erano i giudizi consequenzialista (β = 0,350) e deontologico (β = 0,329) — gli studenti applicano molteplici cornici normative ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella et al. (2026)]]).
 - **Una struttura multidimensionale condivisa.** I sei temi di [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]] — che spaziano dall'etica dei dati, all'etica degli algoritmi, all'etica pedagogica — formano una catena causale interconnessa che va dai principi fondamentali (trasparenza, responsabilità, equità, autonomia) agli esiti comportamentali, sottolineando che l'uso responsabile dell'IA dipende tanto da percorsi istituzionali chiari quanto dalla consapevolezza individuale.
 
 - **La salienza etica cresce con il livello di istruzione.** [[licardo-students-ethical-challenges-genai-2026|Licardo e Šindić (2026)]] hanno sondato 1.299 studenti sloveni tra scuola primaria, scuola secondaria e istruzione superiore, e hanno rilevato che l'importanza percepita delle sfide etiche della GenAI cresceva monotonicamente con il livello. La conoscenza dell'IA autovalutata e la familiarità non aggiungevano nulla di rilevabile, così che è l'asse del livello, piuttosto che la conoscenza pregressa, a organizzare la preoccupazione etica.
@@ -98,7 +98,7 @@ L'inquadramento civico pone una domanda diversa da quella dell'integrità. [[civ
 
 Un importante spostamento teorico nella knowledge base è la critica dell'etica universalista e fondata sui principi, in favore di resoconti situati, ecologici e trasformativi:
 
-- **Etica situata dell'IA.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] fondono la teoria dei sistemi ecologici di Bronfenbrenner con la [[activity-theory-aied|Teoria dell'Attività]] storico-culturale per inquadrare l'IA come un assemblaggio socio-tecnico non neutro le cui implicazioni etiche sono storicamente prodotte e localmente negoziate. Attraverso sette casi nazionali, gli insegnanti sono posizionati come guardiani morali dell'uso dell'IA pur mancando di supporto strutturale, istituzionale ed epistemico — e il framework estende l'[[ai-literacy|alfabetizzazione sull'IA]] oltre le abilità tecniche verso un'agentività critica, politica ed ecologica, inclusa la resistenza al capitalismo della sorveglianza e al danno ambientale.
+- **Etica situata dell'IA.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al. (2026)]] fondono la [[learning-environments-as-systems|teoria dei sistemi ecologici]] di Bronfenbrenner con la [[activity-theory-aied|Teoria dell'Attività]] storico-culturale per inquadrare l'IA come un assemblaggio socio-tecnico non neutro le cui implicazioni etiche sono storicamente prodotte e localmente negoziate. Attraverso sette casi nazionali, gli insegnanti sono posizionati come guardiani morali dell'uso dell'IA pur mancando di supporto strutturale, istituzionale ed epistemico — e il framework estende l'[[ai-literacy|alfabetizzazione sull'IA]] oltre le abilità tecniche verso un'agentività critica, politica ed ecologica, inclusa la resistenza al capitalismo della sorveglianza e al danno ambientale.
 - **Lo spostamento verso la pratica situata.** [[ai-ethics-bibliometric-2026|Un'analisi bibliometrica di 282 articoli]] mostra che il discorso sull'etica dell'IA post-2021 inquadra sempre più l'etica attorno al giudizio professionale, alla fiducia, alla [[human-ai-collaboration|collaborazione umano-IA]] e alla pratica interpretativa, anziché alla sola conformità tecnica — con l'educazione come contesto concettualmente importante.
 - **Etica della partnership.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] attingono all'etica ambientale di Carolyn Merchant per proporre un'etica della partnership — interdipendenza reciproca, rispetto della diversità, inclusività, responsabilità e sostenibilità a lungo termine — come alternativa fondata sul dialogo, e riportano dati svedesi di indagine e focus group in cui il 31% dei partecipanti ha sollevato spontaneamente questioni etiche.
 - **Un resoconto storico-culturale della responsabilità.** Questo riformulare collega l'etica alle [[learning-theories|teorie dell'apprendimento]] e alla [[teacher-ai-competency|competenza in IA dei docenti]]: l'uso responsabile dell'IA è trattato come agentività contestuale, collettiva e trasformativa, anziché come conformità individuale a liste di controllo. Un'indagine su 454 insegnanti universitari supporta questa lettura: la conoscenza etica sull'IA ha mediato il percorso dalla conoscenza tecnica dell'IA alla competenza didattica integrata (β = 0,186) e l'ha incanalata oltre, attraverso la conoscenza pedagogica e disciplinare ([[ethically-mediated-ai-tpack-china-2026|Chen et al. (2026)]]).

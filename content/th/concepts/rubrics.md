@@ -12,7 +12,7 @@ contributors: [editor]
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
 connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
 translation_of: concepts/rubrics
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T00:48:40-05:00"
-updated: "2026-12-02T00:48:40-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -75,7 +75,7 @@ updated: "2026-12-02T00:48:40-05:00"
 
 ความสอดคล้องระหว่างผู้ประเมินรับรองว่ารูบริกใช้ได้ ไม่ได้รับรองว่ามันเทียบเท่าเครื่องมือที่มันเข้าแทนที่ อาจารย์ห้าคนในการประชุมสร้างมาตรฐาน EAP ให้คะแนนบทความเดียวกันห้าชิ้นด้วยรูบริกที่ร่างโดย ChatGPT ซึ่งทีมของตนได้[[human-in-the-loop-ai|เขียนใหม่]] รายงานสหสัมพันธ์ภายในชั้นที่ 0.935; บทความเหล่านั้นถูกเลือกให้ครอบคลุมช่วงคะแนน และไม่มีอาจารย์คนใดใช้รูบริกที่โมดูลจะใช้หากไม่มีการทดลองนี้ ความล้มเหลวของฉบับร่างเองคือมาตรวัดช่วงที่แยกตามปริมาณมากกว่าคุณภาพ บทความที่พัฒนาสองความคิดได้ดีจึงได้คะแนนเท่ากับบทความที่พัฒนาหกความคิดอย่างตื้นเขิน — การแก้ไข ไม่ใช่ตัวแบบ คือสิ่งที่ความสอดคล้องนั้นวัด ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang และ Wang, 2026]])
 
-โครงสร้างแบบแยกมิติไม่ใช่การรับประกันความเชื่อมั่น ในการเปรียบเทียบห้ามิติของเรียงความวิศวกรรมระดับปริญญาตรี ยี่สิบฉบับ ผู้ประเมินที่ผ่านการอบรมสองคนซึ่งใช้รูบริกและกระบวนการปรับเทียบเดียวกันเห็นตรงกันที่ 0.471 ในด้านการคิดเชิงวิพากษ์ และ 0.706 ในด้านการรู้เท่าทันสารสนเทศ ขณะที่สหสัมพันธ์ภายในชั้นแบบรวมอ่านได้ 0.784 คือความสอดคล้องโดยรวมที่ดีซึ่งตั้งอยู่บนมิติที่ต่ำกว่าเกณฑ์ของผู้เขียนเอง มิติที่ผู้ประเมินแบ่งปันกันไม่ได้นั้นเป็นตัวพาความแตกต่างของรุ่นซึ่งบทความถือเป็นข้อค้นพบ การแยกรูบริกออกเป็นมิติซื้อการวินิจฉัยและต้องจ่ายด้วยความสามารถในการเปรียบเทียบ สัมประสิทธิ์ระดับช่องจึงควรอยู่ข้างคะแนนระดับช่องในฐานะ[[assessment-validity|หลักฐานความตรง]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang และคณะ, 2025]])
+โครงสร้างแบบแยกมิติไม่ใช่การรับประกันความเชื่อมั่น ในการเปรียบเทียบห้ามิติของเรียงความวิศวกรรม[[undergraduate-education|ระดับปริญญาตรี]]ยี่สิบฉบับ ผู้ประเมินที่ผ่านการอบรมสองคนซึ่งใช้รูบริกและกระบวนการปรับเทียบเดียวกันเห็นตรงกันที่ 0.471 ในด้านการคิดเชิงวิพากษ์ และ 0.706 ในด้านการรู้เท่าทันสารสนเทศ ขณะที่สหสัมพันธ์ภายในชั้นแบบรวมอ่านได้ 0.784 คือความสอดคล้องโดยรวมที่ดีซึ่งตั้งอยู่บนมิติที่ต่ำกว่าเกณฑ์ของผู้เขียนเอง มิติที่ผู้ประเมินแบ่งปันกันไม่ได้นั้นเป็นตัวพาความแตกต่างของรุ่นซึ่งบทความถือเป็นข้อค้นพบ การแยกรูบริกออกเป็นมิติซื้อการวินิจฉัยและต้องจ่ายด้วยความสามารถในการเปรียบเทียบ สัมประสิทธิ์ระดับช่องจึงควรอยู่ข้างคะแนนระดับช่องในฐานะ[[assessment-validity|หลักฐานความตรง]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang และคณะ, 2025]])
 
 ## ตัวอย่างงาน บทความหลักฐาน และการสร้างบรรทัดฐาน
 

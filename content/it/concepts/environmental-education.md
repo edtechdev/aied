@@ -1,7 +1,7 @@
 ---
 title: "Educazione ambientale"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ A livello di [[curriculum-design|curricolo]], il framework AI-SEE integra l'IA i
 
 Due studi più piccoli coprono il lato della progettazione. La [[learning-design|progettazione didattica]] assistita dall'IA sotto vincoli di Sustainable Development Pedagogy ha migliorato i piani di lezione dei docenti pre-servizio con un effetto implausibilmente ampio (d = 2,80, 28 team, nessun gruppo di controllo). Separatamente, uno studio con equazioni strutturali su 122 docenti in servizio ha rilevato che l'uso *pratico* dell'IA su compiti di scienze ed energia verde, più il coinvolgimento nello sviluppo di materiali allineati all'ESS, prediceva la capacità di integrazione dell'IA, mentre la conoscenza astratta dell'IA e gli atteggiamenti non lo facevano — sebbene un [[self-report-measures|questionario]] dicotomico e un costrutto di conoscenza debole limitino quanto il risultato si generalizzi.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
 
+Le impostazioni all'aperto e sul campo sono un filone a sé, e il più sottile. Una rassegna preliminare ha identificato 60 record, valutato 24 testi completi e incluso 12 studi sull'IA nell'educazione all'aperto; le applicazioni si concentravano sulla classificazione assistita, la qualità dei dati, la documentazione e la generazione di ipotesi, quasi tutte in contesti secondari o di ricerca, e gli autori non hanno trovato evidenze robuste di migliori esiti di apprendimento. Il loro ciclo in sei fasi mette l'[[inquiry-based-learning|indagine]] al primo posto: l'IA compare solo nella quarta fase, dopo che gli studenti hanno formulato ipotesi senza di essa, e ogni output è verificato contro l'osservazione, le guide di campo e l'educatore ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## L'impronta ambientale dell'IA nell'educazione
 
 Questa metà è dove il corpus è più sottile. Una rassegna di tutti i 396 articoli dei proceedings di AIED 2025 ha trovato un'"adozione di LLM senza dichiarazione": la maggior parte dei progetti usa [[llm|LLM]], 85 articoli hanno riportato un costo computazionale qualsiasi, e solo 57 hanno menzionato l'impatto ambientale — usando metriche incompatibili, così che il campo non può aggregare la propria evidenza. Gli autori sostengono che il mancato rispetto della rendicontazione del costo ambientale è esso stesso una preoccupazione [[ethics|etica]], e propongono un metodo [[open-source|open source]] (CodeCarbon più una stima dei FLOPs a due parametri per i modelli proprietari).([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
-Dal lato di chi apprende, un'interfaccia di eco-feedback che espone il compromesso latenza–carbonio durante l'uso dal vivo di LLM è stata studiata con 89 studenti undergraduate di informatica in un corso di etica dell'informatica: gli studenti sceglievano la modalità a minor carbonio in circa il 45% delle interazioni a bassa latenza ma in meno del 5% ad alta latenza, e la consapevolezza della sostenibilità aumentava significativamente quella scelta. Il campione è piccolo e insolitamente ben informato sul piano tecnico, ma è l'unica evidenza diretta nel corpus che l'informazione sull'impronta sposti gli studenti in generale — e suggerisce che il vincolo vincolante sia la pazienza, non i valori.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
+Dal lato di chi apprende, un'interfaccia di eco-feedback che espone il compromesso latenza–carbonio durante l'uso dal vivo di LLM è stata studiata con 89 [[undergraduate-education|studenti universitari]] di informatica in un corso di etica dell'informatica: gli studenti sceglievano la modalità a minor carbonio in circa il 45% delle interazioni a bassa latenza ma in meno del 5% ad alta latenza, e la consapevolezza della sostenibilità aumentava significativamente quella scelta. Il campione è piccolo e insolitamente ben informato sul piano tecnico, ma è l'unica evidenza diretta nel corpus che l'informazione sull'impronta sposti gli studenti in generale — e suggerisce che il vincolo vincolante sia la pazienza, non i valori.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
 
 L'evidenza sulla mitigazione proviene da un assistente per base di conoscenza di [[cs-education|informatica]] on-premise su una singola GPU di consumo (12 GB di VRAM) con contenuti in licenza aperta: 1,8 mWh per query al meglio — circa 0,54 Wh per una classe di 30 studenti che inviano dieci query ciascuno — con un [[llm-training-and-fine-tuning|fine-tuning]] consapevole della quantizzazione che conteneva sia la perdita di accuratezza sia l'aumento del [[hallucination-risk|rischio di allucinazione]] che la sola compressione aveva causato. È un benchmark ingegneristico, non uno studio di apprendimento, ma mostra che la domanda sull'impronta ha leve di progettazione (grounding, quantizzazione, ubicazione del dispiegamento), non solo leve di disciplina d'uso.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen, 2026]])
 

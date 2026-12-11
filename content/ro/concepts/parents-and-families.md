@@ -1,7 +1,7 @@
 ---
 title: "Părinți și familii"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:09:03-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: "concepts/parents-and-families"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ Ce poate face un copil cu un instrument la o anumită vârstă este o întrebare
 ## Părinții ca educatori la domiciliu
 
 Cele mai clare dovezi de proiectare privind tutoratul la domiciliu provin de la [[paratutor-parent-child-tutoring|Luo et al. (2026)]], care au construit ParaTutor pentru contextul chinezesc de meditații la domiciliu, după un studiu [[formative-assessment|formativ]] despre felul în care părinții ajută la problemele de matematică formulate textual. Acea muncă formativă a identificat eșecuri recurente: părinții se străduiesc să înțeleagă structura problemei, adesea nu au cunoștințele de conținut necesare și întâmpină dificultăți de comunicare care rup înțelegerea comună. Răspunsul de proiectare a fost separarea rolurilor — părinții primeau îndrumare de tutorat prin chatboturi [[agentic-ai|multi-agent]], iar copiii primeau ancorare vizuală pentru problema în sine, cu sprijin etapizat care să împiedice diadele să sară la răspunsuri. Într-o evaluare cu 23 de diade părinte–copil (copii de 10–12 ani) în patru condiții, asistența generică a unui [[llm|LLM]] tindea să înlocuiască rolul părintelui, în vreme ce interfața cu roluri separate i-a menținut pe părinți în postura de a oferi și adapta sprijin, iar pe copii în raționament. Implicația autorilor este specifică contextului: în [[math-education|educația matematică]], unde acuratețea modelului este limitată, copiii nu ar trebui să interacționeze independent cu modelul.
+
+Un studiu de analitici orientate spre familie adaugă dimensiunea reprezentării datelor. În ateliere de design și interviuri cu 16 elevi de gimnaziu și 10 îngrijitori, îngrijitorii au vrut informații despre progres legate de o decizie concretă de sprijin, iar nu o bară de stăpânire goală. Elevii au vrut control asupra momentului activării implicării îngrijitorului, iar nouă dintre cei 16 au pus sub semnul întrebării dacă mesajele motivaționale generate de sistem erau scrise de IA și au găsit formularea neautentică ca voce a unui părinte ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). Lecția de design este că a împărtăși date cu o familie nu este același lucru cu a interveni: vizibilitatea și controlul trebuie separate.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong și Low (2026)]] tratează gospodăria ca actor procedural, iar rezultatele lor privesc la fel de mult comportamentul familiei, cât și tutoratul. [[rct|Studiul randomizat]] realizat împreună cu Consiliul Școlar din Toronto a plasat tutori virtuali umani peste exercițiile Khan Academy pentru elevii cu dificultăți din clasele 4–8. În primul an, doar aproximativ 45% dintre elevii nominalizați de [[teacher-role|profesor]] au participat măcar la o sesiune, familiile pierzându-se la fiecare predare: invitație, interes, crearea contului pe o [[edtech-platform|platformă terță]], potrivire, prezentare. În al doilea an, invitarea familiilor direct prin propriul lor profesor, la o oră săptămânală fixă, și gestionarea înscrierii și a programării în numele familiei au ridicat participarea la prima sesiune la 83%. Prezența săptămânală a rămas totuși în jur de două cincimi, mai ales absențe intermitente decât abandon; exersarea a crescut cu circa 17 minute pe săptămână, iar efectul intenției de tratament asupra testului tematic a fost de 0,055 SD, cu notele din carnetul de note mai mari cu aproximativ 0,08 SD. Eliminarea fricțiunii a schimbat cine se prezintă, nu cât de mult perseverează cineva.
 

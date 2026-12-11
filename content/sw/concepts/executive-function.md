@@ -1,7 +1,7 @@
 ---
 title: "Utendaji Mkuu"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-10T23:48:35-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ connected_notebooks:
     url: https://notebooklm.link.google/Q0iPRc8FGXFu
 connected_videos: [why-students-use-ai]
 translation_of: concepts/executive-function
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -76,11 +76,15 @@ Utafiti wa [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder na Stratchan]] kw
 
 Matokeo yanaonya dhidi ya kuchukulia utendaji mkuu kama kitu kimoja. Kubadilisha kazi kulitabiri utendaji katika hali ya kijamii inayohitaji sana. Uzuiaji na udhibiti unaojitangaza haukufanya hivyo. Sampuli ilikuwa ndogo na uchanganuzi wa ngazi uliunganisha viwango vitatu, hivyo hii ni ishara badala ya matokeo yaliyotulia.
 
+Watoto na watu wazima waliopewa kazi ile ile ya ChatGPT walitofautiana katika jinsi mitandao yao ya udhibiti ilivyohusika — muunganisho wa frontoparietal–salience ulikuwa imara zaidi kwa watu wazima na ulifuatilia ubunifu hapo pekee, ingawa ubunifu uliopimwa nje ya skena ulikuwa sawa kwa makundi yote mawili ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]). Alama ya kazi inaweza kukaa katika kiwango kile kile kwa umri wote huku mashine ya utendaji iliyo nyuma yake ikiwa bado inajikusanya.
+
 ## Msaada, marekebisho na mfumo wa maadili
 
 Mapitio ya [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh na Natoli]] ya tafiti 28 kuhusu AI kwa wanafunzi wa chuo kikuu wenye ADHD yanachukulia teknolojia kama pengo la msaada badala ya pengo la utambuzi. Zana zinaanzia viainishaji vinavyoweza kuelezewa hadi vipanga vya kubadilika na mawakala wa mazungumzo. Mapitio yanaripoti ahadi na mpaka: modeli ya pupillometriki ilifikia AUROC 0.856, wakati kiainishaji cha SVM kilifikia usahihi wa asilimia 66.1 hadi 68.8, chini ya kile ambacho matumizi ya kliniki yangehitaji.
 
 Mjadala wao wa maadili unajumlishwa zaidi ya ADHD. Marekebisho, faragha, ridhaa na utegemezi kupita kiasi ni sehemu ya swali lile lile. Zana inayofidia vizuri inaweza kuondoa mazoezi ambayo yangelijenga uwezo, na mwanafunzi asiye na uwezo mkubwa wa kuhukumu ubadilishanaji huo mara nyingi ni yule anayehitaji fidia zaidi. Hiyo ni hoja ya kuoanisha msaada na kazi ya mara kwa mara bila msaada, si ya kunyima msaada.
+
+Mfumo wa marekebisho mara chache hufikia kiolesura, ingawa kiolesura ndicho huweka mahitaji. Wanafunzi wenye tofauti za neva wakifupisha katika Copilot walielezea vikao virefu kama "ndoto ya kusogeza" na walipoteza ufuatiliaji wa kile kila uzi wa mazungumzo ulibeba, msuguano walioutaja kama kushindwa kwa muundo uliowaadhibu badala ya upungufu wa kibinafsi ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett na Compton (2027)]]). Kuhifadhi nafasi ya mtu kati ya nyuzi ni kazi ya kumbukumbu ya kufanya, na kiolesura kinachomwachia mwanafunzi kazi hiyo kinamtoza kwa usanifu wa jukwaa.
 
 ## Dhana inaelekea wapi
 

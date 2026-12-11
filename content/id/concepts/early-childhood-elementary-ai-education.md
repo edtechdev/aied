@@ -10,9 +10,9 @@ level: [k 12, preschool]
 confidence: high
 connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
 connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 translation_of: "concepts/early-childhood-elementary-ai-education"
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,8 @@ Karena pembelajar muda lebih rentan dan kurang mampu mengatur diri dalam penggun
 Perbandingan empat negara mempertajam kesenjangan kurikulum: pedoman anak usia dini nasional Jepang, Korea Selatan, dan Tiongkok tidak memuat rujukan literasi AI eksplisit (rencana aksi tingkat kota Shanghai satu-satunya pengecualian, tanpa menentukan progresi belajar), sementara Australia hanya menunjukkan keselarasan terbatas dan tidak merata, paling kuat dalam berinteraksi dengan agen AI, absen dalam memahami hubungan manusia-AI, sehingga literasi AI diserahkan ke rumah ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen dkk. (2026)]]).
 
 Jendela neuroimaging pertama atas pertanyaan ini datang dengan kehati-hatian: anak usia 6-7 tahun yang melakukan percakapan lisan lima menit dengan ChatGPT di dalam pemindai MRI menunjukkan konektivitas intra-jaringan yang lebih lemah daripada orang dewasa pada jaringan kontrol frontoparietal, salience, dan atensi dorsal, pada skor kreativitas yang setara, dan tidak memiliki kopling kreativitas-konektivitas yang ditunjukkan orang dewasa. Karena fungsi eksekutif itu masih imatur di kelas satu, penulis membaca hasilnya sebagai relevan bagi debat usia minimum, sekaligus menandai perancu pembingkaian dan ketiadaan kontrol tanpa ChatGPT sebagai batas atas apa yang dapat disimpulkannya ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus dkk. (2026)]]).
+
+**Dalam lingkungan anak usia dini, AI generatif telah tiba sebagai perangkat lunak kantor.** Tujuh puluh lima pendidik Australia menggambarkan penggunaan [[generative-ai|AI generatif]] untuk administrasi, perencanaan dan penilaian, komunikasi keluarga, dan pengembangan profesional, dan tidak satu pun selama waktu kontak dengan anak ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani dkk., 2027]]). Manfaatnya adalah waktu dan perancah analitis untuk dokumentasi; biayanya terakumulasi seiring keluasan, dari privasi anak dan nada yang tidak autentik pada satu tujuan hingga alienasi profesional dan kekhawatiran tata kelola data pada empat tujuan. Kebijakan sektor yang mengasumsikan penggunaan di ruang kelas akan mengarah ke pintu yang salah.
 
 ## Miskonsepsi Umum
 

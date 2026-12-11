@@ -7,8 +7,8 @@ pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T23:48:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Alanın tarihi doğrusal bir ilerleme değil, etkileri hâlâ yankılanan bir di
 
 **Yeni bir yetenek türü.** Önceki AIED sistemleri bilişi modelleyip yapılandırılmış öğretim sunuyordu (Anderson geleneği). LLM’ler ise açık uçlu üretim gerçekleştiriyor — kompozisyon, açıklama, kod ve diyalog üretiyor — ve bu da önceki ITS’lerin asla yapamadığı biçimlerde öğrenen özerkliğini ve yaratıcılığı (Papert geleneği) öne çıkarıyor. İşte bu nedenle günümüz anı denetim karşısında özerklik gerilimini bu denli keskin biçimde yeniden alevlendiriyor: aynı araç hem sonuçları denetleyen yeni nesil bir akıllı öğretmen olarak hem de özerkliği büyüten yaratıcı bir ortak yazar ve düşünce ortağı olarak konuşlandırılabilir.
 
-**Erişim denkleminin tersine dönmesi.** Tarihsel olarak kişiselleştirilmiş özel ders kıt ve pahalıydı; GenAI uyarlanabilir birebir desteği neredeyse bedelsiz ve evrensel hale getirerek önceki AIED’yi biçimlendiren erişilebilirlik ve maliyet engellerini köklü biçimde düşürdü. Ancak yeni riskleri de beraberinde getirdi: [[bias-mitigation|algoritmik önyargı]], [[hallucination-risk|halüsinasyon]], gözetim, veri toplama ve eğitimcilerin beceri kaybı.
+**Erişim denkleminin tersine dönmesi.** Tarihsel olarak kişiselleştirilmiş özel ders kıt ve pahalıydı; GenAI uyarlanabilir birebir desteği neredeyse bedelsiz ve evrensel hale getirerek önceki AIED’yi biçimlendiren erişilebilirlik ve maliyet engellerini köklü biçimde düşürdü. Ancak yeni riskleri de beraberinde getirdi: [[bias-mitigation|algoritmik önyargı]], [[hallucination-risk|halüsinasyon]], gözetim, veri toplama ve eğitimcilerin [[deskilling|beceri kaybı]].
 
 **YZ okuryazarlığı ve kötüye kullanım konusunda tazelenen kaygı.** Üretken yapay zeka dönemi [[ai-literacy|YZ okuryazarlığı]] meseleini acil kıldı ve [[academic-integrity|akademik dürüstlük]] tartışmalarını (tespit karşısında diyalog) yeniden çerçeveledi; oysa bu tartışmalar otomasyon, standardizasyon ve epistemik bağımlılık konusundaki uzun süreli kaygıları canlandırdı. Bunlar alanın özgün gerilimlerinin modern dışavurumlarıdır.
 

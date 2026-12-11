@@ -1,13 +1,13 @@
 ---
 title: Навчання на основі ігор
 created: "2026-10-13T21:50:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-11T00:04:13-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -48,6 +48,8 @@ GBL спирається на теорії [[motivation|мотивація]], [[
 
 - **Ефективність ШІ у GBL:** [[meta-analysis-systematic-review|Метааналіз]] 55 досліджень навчання на основі ігор із підтримкою ШІ повідомляє про здобутки в знаннях, внутрішній мотивації та афективній залученості, хоча лише 4 дослідження (7%) подолали його планку високої якості, і лише 4 (7%) були [[rct|РКВ]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]). Ефективність залежала від узгодження механізму ШІ із заявленою [[learning-theories|теорією навчання]].
 
+- **Навчені моделі рідко замикають цикл, і чисте випробування дало нуль.** Огляд PRISMA 49 досліджень ML в іграх виявив, що більшість моделей лише передбачають гру — п’ять із 31 були валідовані на рівні учня, дві використовували навчену політику, — а його найбільше рандомізоване випробування підняло прогрес у грі (5.60 проти 4.49 рівня), не піднявши навчальних здобутків (6.60 проти 6.87 бала, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
+
 - **[[generative-ai|GenAI]] як автор гри, а не її гравець:** [[xie-genai-mystery-game-legal-education-2026|Xie та співавт. (2026)]] дали моделі написати сімох персонажів і наративний матеріал для офлайнової детективної рольової гри, і ця гра потім перевершила лекцію того самого викладача в рандомізованому дослідженні по 42 учасники на групу (часткова *η*² = 0,566). Студенти жодного разу не використовували ШІ, тож ефект належить формату.
 
 - **Студенти як дизайнери ігор, а не гравці:** [[karampa-students-game-designers-ai-literacy-2026|Karampa et al. (2026)]] дали 22 учням початкової школи віком 8–12 років спроєктувати доповнену гру-квест «втеча з кімнати» про дезінформацію, поєднавши [[project-based-learning|навчання на основі проєктів]] із [[design-thinking|дизайн-мисленням]] і фреймворком ескейп-кімнат Room2Educ8. Складова [[ai-literacy|ШІ-грамотність]] за опитувальником DigComp 3.0 із 20 пунктів зросла з 3,684 до 4,309 за п’ятибальною шкалою, t(21) = −21,086, p < .001, причому покращилися всі п’ять компетентнісних сфер. Клас згенерував 11 пропозицій за допомогою підказок ШІ й об’єднав їх в одну гру, яку можна було реалізувати. [[self-report-measures|Самозвіт]], один клас, без контрольної групи.
@@ -55,6 +57,8 @@ GBL спирається на теорії [[motivation|мотивація]], [[
 - **Розділіть ШІ на тренера діалогу й рушій складності.** Освітнє середовище Roblox із підтримкою ШІ для обчислювального мислення учнів старшої школи поєднувало неігрового персонажа на GPT-4, обмеженого двома-трьома реченнями й позбавленого права давати відповіді, з рушієм на правилах, що задавав складність за часом до розв’язку та частотою помилок ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]]).
 
 - **Кімнати-квести з чатботом у грі.** Двомісячна розробка дала браузерну 3D-кімнату-квест для кібербезпеки K-12, із панеллю GPT-4o, вбудованою як робот, якого студенти можуть розпитувати; викладачі долучилися до другої ітерації й закрили скорочений шлях у ланцюжку головоломок ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]]).
+
+- **Стандарт, а не гра, може бути генеративною одиницею.** Ashley (2026) пропонує фреймворк Standards-to-Simulation: Perplexity AI поглинає посібник з підготовки до державної сертифікації та видає чернетки пунктів, позначених компетентностями й рівнями глибини знань, Gemini Notebook перебудовує валідований набір як навчальні нотатки, двоголосі подкасти та відеосценарії, а активи експортуються в Kahoot, Genially або сценарій змішаної реальності ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). Твердження стосується виробництва, а не гри — час викладачів переміщується з написання пунктів на їх валідацію, причому кожен пункт лишається простежуваним до ліцензійного блакитного відбитка. Це концептуальний фреймворк без когорти й без міри результату, тож він нічого не каже про те, чи навчають отримані ігри краще за статичний довідник для повторення.
 
 Раунд вгадування може навчити того, чого не дає саме написання підказки. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo і Driscoll (2026)]] створили PicPrompt, у якому один гравець пише підказку, яку відтворює модель «текст-у-зображення», а решта за столом вгадує оригінальну підказку, перш ніж проголосувати за найближчу спробу; вони провели це з 22 учнями з 2 по 9 клас на неформальному майданчику навчання. Написання підказки й перегляд зображення вчать причинно-наслідкового зв’язку, але вгадування чужої підказки за зображенням — це місце, де прочитання глядача виявляється не тим, що мав на увазі автор, і саме це робить вибір слів і конкретність важливими. Самооцінене знання про написання підказок зросло з 2,23 до 2,73 за чотирибальною шкалою (p = .118, d = 0.35), а частка тих, хто ніколи не писав підказки, впала з 8 із 22 до 1.
 

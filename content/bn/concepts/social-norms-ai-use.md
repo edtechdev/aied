@@ -1,7 +1,7 @@
 ---
 title: "এআই ব্যবহারের সামাজিক রীতি"
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-11-25T07:38:49-05:00"
+updated: "2026-12-10T19:57:08-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -16,7 +16,7 @@ contributors: [editor]
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -56,11 +56,13 @@ ai_assist:
 
 এই ধরণ রীতিকে “ব্যবহার করো বা করো না” থেকে সরিয়ে “স্বীকার করো বা করো না”-এ নিয়ে যায়। একটি শ্রেণিকক্ষ কাগজে শক্তিশালী এআই-বিরোধী রীতি, অনুশীলনে ব্যাপক ব্যবহার, আর তার মাঝে নীরবতার ভারসাম্য রাখতে পারে — নিয়মটি কী বলে সে বিষয়ে কেউ বিভ্রান্ত না হয়েই। এটি খরচ কোথায় পড়বে তাও পূর্বাভাস দেয়: যে শিক্ষার্থীরা সামাজিক ঝুঁকি সবচেয়ে কম পরিচালনা করতে পারেন তাদের ওপর, এবং [[equity-in-ai-education|যাদের দৃশ্যমান ব্যবহারের ফলাফার আলাদা]] তাদের ওপর।
 
+একটি উত্তর দেওয়ার জন্য কোনো প্রকাশ দরকার হয় না, আর তা পোস্ট করার চারপাশে যে রীতি গড়ে ওঠে তা ব্যবহার স্বীকার করা নিয়ে নয়। যেখানে একটি শ্রেণি একটি চ্যাট সার্ভারে নাম-না-জানিয়ে জমায়েত হয় এবং কাজ করতে করতে উত্তর পোস্ট করে, সেখানে Wood যুক্তি দেন, এক বা দুইজন অংশগ্রহণকারীই একটি শ্রেণির সিলিং ঠিক করার জন্য যথেষ্ট, কারণ হস্তান্তরিত হয় ফলাফলটি, অভ্যাসটি নয়। একই সময়ে ভর্তি থাকা শিক্ষার্থীদের সঙ্গে উত্তর-বিনিময় ছিল Costley (2019)-এর উত্তরদাতাদের কাছে প্রতারণার "সবচেয়ে সাধারণ উপায়", যা করা হতো "বেশি ভাবনা ছাড়াই", এবং Malik ও সহকর্মীরা (2023) জানান তাঁদের সাক্ষাৎকার নেওয়া 63.1% শিক্ষার্থী বন্ধুদের সঙ্গে পরীক্ষার উত্তর "বেশিরভাগ সময়" বিনিময় করেন ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]])।
+
 একই আবেগের শিক্ষক-পক্ষ পরিমাপযোগ্য। [[vassallo-ai-guilt-complex-faculty-2026|শিক্ষকদের ওপর একটি জরিপ]] চার-আইটেম এআই গিল্ট ইনডেক্স (Cronbach's alpha = 0.88) ব্যবহার করে দেখেছে যে পূর্বাভাসিত অপরাধবোধ অভিজ্ঞ অনুতাপকে ছাড়িয়ে গেছে: গড় ইনডেক্স স্কোর ছিল 2.39 (SD = 1.01), এবং 22.9% অংশগ্রহণকারী মধ্যবিন্দুর ওপরে ছিলেন। এআই-এর অ-ব্যবহারকারীরা *বেশি* অপরাধবোধ জানিয়েছেন (M = 3.25, SD = 1.04, n = 8), ব্যবহারকারীদের চেয়ে (n = 101, M = 2.32, SD = 0.97), t(8.39) = 2.00, p = .078; অনুতাপ আইটেমটি দলগুলোকে আরও তীক্ষ্ণভাবে আলাদা করেছে, t(7.79) = 2.44, p = .041। ক্লাস্টার বিশ্লেষণে চারটি প্রোফাইল পাওয়া গেছে: Comfortable Adopters (26.6%), Guilty Non-Users (29.4%), Cautious Users (28.4%) এবং Morally Distressed Avoiders (15.6%), অপরাধবোধে পার্থক্য নিশ্চিত হয়েছে, F(3, 105) = 22.13, p < .001, eta-squared = 0.39।
 
 এমন রীতি যা কোনো কাজ না করাও মানুষকে অপরাধবোধী করে, সেটি পূর্বাভাসের মাধ্যমে কাজ করে। এটি একটি বাস্তব নিয়ন্ত্রণ প্রক্রিয়া, এবং শিক্ষক ও শিক্ষার্থীরা আসলে কী করেন তা-ই শুধু দেখে এমন কোনো নীতি-অডিটের কাছে এটি অদৃশ্য।
 
-409 জন স্নাতক শিক্ষার্থীর ওপর একটি জরিপ একই প্রক্রিয়াকে রিগ্রেশনে রেখেছে: সহপাঠীদের প্রকাশ সম্পর্কে ধারণা এবং শিক্ষকদের সঙ্গে স্বাচ্ছন্দ্য ছিল নিজের প্রকাশের সবচেয়ে শক্তিশালী ভবিষ্যদ্বাণী, নৈতিক বিচ্ছিন্নতার আগে ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]])। শিক্ষার্থী যেটিকে রীতি মনে করে তা হলো সহপাঠীরা কী করেন বলে তাঁরা বিশ্বাস করেন — আর উপরের ধারণা-গবেষণা দেখিয়েছে যে এই ছাপ ক্রমাগত মোটামুটি। প্রাপ্ত প্রমাণে প্রকাশ হলো বিশ্বসৃষ্ট রীতির প্রতিক্রিয়া, লিখিত নিয়ম বা ব্যক্তিগত নৈতিক মানদণ্ডের নয়।
+409 জন [[undergraduate-education|স্নাতক]] শিক্ষার্থীর ওপর একটি জরিপ একই প্রক্রিয়াকে রিগ্রেশনে রেখেছে: সহপাঠীদের প্রকাশ সম্পর্কে ধারণা এবং শিক্ষকদের সঙ্গে স্বাচ্ছন্দ্য ছিল নিজের প্রকাশের সবচেয়ে শক্তিশালী ভবিষ্যদ্বাণী, নৈতিক বিচ্ছিন্নতার আগে ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]])। শিক্ষার্থী যেটিকে রীতি মনে করে তা হলো সহপাঠীরা কী করেন বলে তাঁরা বিশ্বাস করেন — আর উপরের ধারণা-গবেষণা দেখিয়েছে যে এই ছাপ ক্রমাগত মোটামুটি। প্রাপ্ত প্রমাণে প্রকাশ হলো বিশ্বসৃষ্ট রীতির প্রতিক্রিয়া, লিখিত নিয়ম বা ব্যক্তিগত নৈতিক মানদণ্ডের নয়।
 
 ## স্থানীয় নিয়মপুস্তিকা: শাস্ত্র ও শ্রেণিকক্ষ
 

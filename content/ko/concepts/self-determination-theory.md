@@ -1,7 +1,7 @@
 ---
 title: 자기결정이론
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-11-29T16:06:07-05:00"
+updated: "2026-12-10T20:01:50-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-24T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -52,19 +52,25 @@ SDT는 점점 더 학습자 대상 및 교수자 대상 AI 시스템 모두에 �
 
 - **가용성은 사용이 아닙니다.** 5–8학년 학생 406명이 두 번 글을 쓰되 한 번은 디지털 도구 없이, 한 번은 생성형 AI를 선택적으로 쓸 수 있게 한 연구에서, 자율성 충족은 떨어졌고(Δ = −0.28) 평균 조절은 안정적으로 유지되었으며 AI 사용 정도는 프로파일 소속을 예측하지 못했습니다([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder & Grahl (2026)]]).
 
+한 영국 대학의 15명(교직원 8명, 학생 7명)을 대상으로 한 단일 기관 인터뷰 연구는 이 연구들이 일정하게 유지하는 조건 하나를 문제 삼습니다. 평가가 그 과제에 걸려 있는지 여부입니다. 참가자들은 같은 도구를 낮은 부담의 아이디어 발상 단계에서는 필요 지지적으로(가장 많이 나온 사용 코드, 11회 언급), 성적이 걸리자 필요 좌절적으로 서술했으며, 그때는 [[ai-detection|탐지 표시]]를 피하는 것이 자료에 몰두하는 것을 대체하는 동기가 되었습니다. 저자들은 유능감이 같은 행위 안에서 충족되고 좌절된다고 읽습니다 — 완료 시점에 충족되며, 바로 그것이 유능감이 요구하는 내면화를 건너뛰게 합니다 — 그리고 이를 효율 침식 역설(Efficiency-Erosion Paradox)이라 부릅니다. 이 독해는 측정된 것이 아니라 해석적입니다([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 자율성이, 용이함이 아니라, 여기서 동기 향상을 떠맡았습니다. 세 갈래 [[rct|RCT]]는 학습자가 자기 해결책을 만들어 가도록 유지한 힌트 보류 튜터만이 내재적 동기를 높였으며(2.82 대 2.42), 답을 제공하는 무제한 ChatGPT는 그렇지 않았다는 것을(2.64, p = .076) 발견했습니다([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
 집단적 수준에서, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]]는 18개의 ChatGPT-4o 매개 수학적 모델링 활동을 집단적 자율성, 유능감, 관계성에 비추어, 그리고 [[sociocultural-learning|사회적으로 공유된 조절]] 특징과 함께 분류했습니다. ChatGPT-4o는 유능감과 자율성에는 효과적인 것으로 판정되었으나 관계성에서는 제한적이었고, 그것을 직접 겨냥한 활동은 거의 없었습니다.
 
-구성적(배열적) 검증이 그 논점을 날카롭게 합니다. 498명의 의학 학부생 사이에서, GAI 사용은 필요 충족과 약하게만 연관되었고(β = 0.155) 높은 참여에 불필요한 것으로 드러났으며, 유능감 필요 충족이 가장 강한 배열에서의 핵심 조건이었습니다([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
+구성적(배열적) 검증이 그 논점을 날카롭게 합니다. 498명의 의학 [[undergraduate-education|학부생]] 사이에서, GAI 사용은 필요 충족과 약하게만 연관되었고(β = 0.155) 높은 참여에 불필요한 것으로 드러났으며, 유능감 필요 충족이 가장 강한 배열에서의 핵심 조건이었습니다([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
 **학습 분위기에서 AI 사용으로 향하는 이중 경로.** [[dual-ai-learning-pathways-sdt-2026|Shen and Arunrugstichai (2026)]]는 SDT를 행동적 참여의 훅 모형과 통합하여, GenAI 사용이 건설적 지원에서 강박적 의존에 이르기까지 하는 이유를 설명합니다. 서로 다른 고등학교 배경과 현재 맥락(중국과 태국)을 가진 **대학생 508명**의 횡단적 설문 자료에서, **고등학교 압력 대 자율성 지지**에 대한 회고적 보고는 학생들이 대학에 들어와 따랐던 두 경로 가운데 어느 쪽인지를 차별적으로 예측했습니다 — 하나는 건설적이고 자율적인 GenAI 사용으로 향하고, 다른 하나는 강박적 의존으로 향합니다. 결과는 횡단적 다집단 분석에 걸쳐 일관되었습니다. 이 모형은 SDT 동기 과정을 AI가 지원하는 학습의 지각된 질에 연결하여, 자율성 지지를 학생을 의존적이 아니라 생산적인 AI 사용으로 이끄는 수단으로 틀짓습니다.
+
+자율성의 지렛대는 도구에 학생이 부여하는 의미이지, 그 자체로 선택의 여지가 아닙니다. 디자인 전공 학부생 333명 사이에서, 지각된 자율성은 AI 윤리(.584), 사회적 선을 위한 AI(.558), AI에 대한 긍정적 태도(.533)를 모형 안의 어떤 변인보다 강하게 예측했습니다. [[self-regulated-learning|자기조절 학습]]으로 가는 간접 경로(.287)는 직접 경로(.203)보다 컸고, [[critical-thinking|비판적 사고]]는 같은 지각에 훨씬 약하게(.180에서 .287) 기여했습니다. 따라서 자율성 지지는 학생이 그 도구에 어떤 가치가 있다고 믿는지를 통해 규제된 AI 학습에 도달하며, 이는 필요 충족 설명이 명시하지 않은 표상적 경로입니다([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
 
 - **언어 학습에서의 ChatGPT와 SDT 필요:** [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]]는 25명의 말레이시아 대학생을 대상으로 SDT 렌즈를 사용하여, ChatGPT가 [[language-learning|영어 학습]]에서 자율성, 관계성, 유능감을 지원한다는 것을 발견했습니다 — 문법, 쓰기, 대화 과제를 향상시키면서 [[teacher-role|교육자]]들이 고차원적 훈련에 집중할 수 있게 합니다.
 
 **교수자 자신의 AI가 매개하는 실천에 적용된 SDT.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]]는 SDT를 교수자들이 [[learning-analytics|학습 분석]]과 생성형 AI를 [[learning-design|학습 설계]]에 통합하는 방식에 대한 해석적 렌즈로 사용하여 — 교수자들의 기본 필요(자율성, 유능감, 관계성)를 지지하는 것이 그들의 설계 작업이 요구하는 창조적 [[problem-solving|문제 해결]]을 북돋운다는 것을 발견했습니다. 그들의 ENA 분석에서 GenAI 사용은 학생의 자기결정을 위한 설계(예: 학생들과 공동으로 [[rubrics|루브릭]]을 만들어 내는 평가 설계)와 연관되어, SDT를 학습자에게서 필요 지지적인 AI가 매개하는 환경을 구축하는 교육자들로 확장합니다.
 
 교수자 자신에게도 AI 협업은 양면을 지닙니다. 대학 교수자 468명을 대상으로 한 세 차례의 파동 연구는 그것이 심리적 이용 가능성을 통해 업무 참여를 높이는 한편 업무 소외를 통해 그것을 낮추었으며, [[teacher-ai-competency|디지털 역량]]이 첫 경로를 강화하고 두 번째 경로를 약화시켰다는 것을 발견했습니다([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
+
+대학 영어 교사 31개 연구에 걸쳐, 교사를 둘러싼 상황 요인들은 지지의 양이 아니라 필요에 따라 고르지 않게 나뉩니다. 학생 지지는 유능감 충족에 대한 61건의 코딩된 언급을 차지한 반면, 기관 지지는 23건, 동료는 15건이었습니다. 기관의 결함은 유능감 좌절 언급 68건을 낳은 반면, 학생에게서는 51건, 동료에게서는 없었습니다. 이 검토는 어떤 요인도 자율성을 충족시켰다는 분명한 증거를 보고하지 않았으나, 기관 정책이 자율성 좌절 언급 5건을 제공하므로 빈 충족 칸이 보고된 좌절과 공존합니다. 충족과 좌절은 따로 코딩되며, 이 수치는 한 연구가 어떤 요인을 얼마나 논의하는지를 반영합니다([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 공동 주체성(co-agency) 틀은 AI가 매개하는 교육에서 SDT의 도달 범위를 한정합니다. 그것은 자율성, 유능감, 관계성이 발생하는 상황을 바꾸지만, 권력과 데이터 소유권, 책임에 관한 [[equity-in-ai-education|형평성]]은 다루지 않은 채로 두며, 그래서 그 저자들은 인간의 인식론적 책임을 이론 바깥의 양보할 수 없는 조건으로 설정합니다([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
 

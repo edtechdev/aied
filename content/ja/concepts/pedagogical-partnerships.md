@@ -1,7 +1,7 @@
 ---
 title: 教授学的パートナーシップ
 created: "2026-10-10T22:46:00-04:00"
-updated: "2026-11-29T15:58:33-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 - **AI システムの共設計者としての青少年。** 参加型デザインのアプローチは、歴史的に周縁化されてきた学生を、自らの教室に影響を及ぼす AI システムの設計におけるパートナーとして関与させ、学生の価値観と[[ethics|倫理]]的コミットメントを表面化させます（[[chang-co-designing-ai-youth-relational-privacy-2025|Chang (2025)]]）。
 - **設計への入力としての学生の生の現実。** entangled pedagogy のような枠組みは、学生が AI とともに航海する複雑で「乱雑な」現実を照らし出し、政策と指針は、上から押しつけるのではなく、学生の生きられた経験に照らして学生と共に設計されるべきだと論じます（[[fawns-entangled-pedagogy-genai-students-2026|Fawns (2026)]]）。
 
+- パートナーシップの限界は、どれだけ声を許すかではなく、解釈の権威がどこにあるかにある。ある英国の大学の生成 AI 研究では、訓練を受けた 2 人の学生大使が目標の設定を助け、最初のオープンコードを生み出したため、評価の境界が学生自身の言葉で現れました。その後、上級の教員がそれらのコードを[[self-determination-theory|自己決定理論]]に写像する演繹的なパスを実行し、そのパスが主要な知見を決めました。報告にはコーダー間一致の数値も否定的な事例もなく、パートナーシップは接地されたカテゴリーを買い、枠組みは教員に残したままでした。これは声の格差を埋めるよりも狭い主張です（[[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]）。
+
 これらの柱は一つの核心的主張を共有しています。[[ai-education|教育における AI]]と共に生きることになる人々——学生——が、それを形づくることに意味ある形で関与しなければ、生み出されるツール、政策、実践は、信頼できず、不公正で、あるいは非効果的である危険を冒す、ということです。
 
 ## 関連概念との関係
@@ -89,7 +91,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 ## 主要な研究テーマ
 
-- パートナーシップが[[learning-gains|学習の成果]]、[[student-engagement|エンゲージメント]]、[[motivation|動機づけ]]、帰属意識を改善するかどうか、またどのように改善するか。
+- パートナーシップが[[learning-gains|学習の成果]]、[[student-engagement|エンゲージメント]]、[[motivation|動機づけ]]、[[belonging|帰属意識]]を改善するかどうか、またどのように改善するか。
 - パートナーシップを実現し持続させるために必要な、関係的な条件——信頼、心理的安全性、対話、共有された責任。
 - AI がパートナーシップをどう可能にし、またどう複雑にするか——学生が AI ツールと政策を共設計するにつれて、そして AI をめぐる欠陥視の物語がパートナーシップの依って立つ信頼を脅かすにつれて。
 - パートナーシップにおける公正性——どの学生が参加できるのか、誰の声が中心に据えられるのか、クラス全体型と選抜型のどちらが恩恵をどう分配するのか。

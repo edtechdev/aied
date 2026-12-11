@@ -1,13 +1,13 @@
 ---
 title: Cognição distribuída
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T19:42:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -33,11 +33,11 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 ## Perguntas para refletir
 
-- A cognição distribuída diz que o pensamento não está confinado a uma única mente, mas espalhado por pessoas, ferramentas e ambientes. Quando você usa uma calculadora, um app de notas ou um assistente de IA, onde o \"pensamento\" de fato acontece?
+- A cognição distribuída diz que o pensamento não está confinado a uma única mente, mas espalhado por pessoas, ferramentas e ambientes. Quando você usa uma calculadora, um app de notas ou um assistente de IA, onde o "pensamento" de fato acontece?
 - Se a cognição está distribuída por um humano e uma IA, quem é responsável quando o resultado está errado — e quem responde pela aprendizagem?
-- Um framework distingue a \"agência funcional\" da IA (ela pode influenciar resultados) da \"responsabilidade moral\" (que permanece humana). Essa distinção se sustenta na prática, ou a responsabilidade se embaralha quando os humanos não conseguem entender o que o sistema fez?
-- Sistemas humano-IA que distribuem o raciocínio de forma mais eficiente tendem a produzir o maior desempenho em tarefas, mas a menor [[self-regulated-learning|aprendizagem autorregulada]]. Por que tornar um sistema \"mais inteligente\" no nível do grupo deixaria o estudante individual mais fraco?
-- O argumento dos \"Bens Comuns Cognitivos\" sustenta que a maestria distribuída depende de expertise internalizada — você não consegue supervisionar eficazmente um sistema de IA que não compreende profundamente. Como isso desafia a ideia de que a IA nos permite pular o trabalho duro da aprendizagem?
+- Um framework distingue a "agência funcional" da IA (ela pode influenciar resultados) da "responsabilidade moral" (que permanece humana). Essa distinção se sustenta na prática, ou a responsabilidade se embaralha quando os humanos não conseguem entender o que o sistema fez?
+- Sistemas humano-IA que distribuem o raciocínio de forma mais eficiente tendem a produzir o maior desempenho em tarefas, mas a menor [[self-regulated-learning|aprendizagem autorregulada]]. Por que tornar um sistema "mais inteligente" no nível do grupo deixaria o estudante individual mais fraco?
+- O argumento dos "Bens Comuns Cognitivos" sustenta que a maestria distribuída depende de expertise internalizada — você não consegue supervisionar eficazmente um sistema de IA que não compreende profundamente. Como isso desafia a ideia de que a IA nos permite pular o trabalho duro da aprendizagem?
 
 ## Introdução
 
@@ -74,11 +74,11 @@ A base de conhecimento trata a cognição distribuída ao lado de suas tradiçõ
 
 ## Por que importa para o desenho e a avaliação da IA
 
-A cognição distribuída fornece tanto uma lente de desenho quanto uma lente de avaliação. Para o desenho, ela pergunta como repartir o trabalho cognitivo entre estudantes e IA para preservar (e não erodir) a agência, a [[metacognition|metacognição]] e a autorregulação do estudante humano. Para a avaliação, ela reformula as métricas de sucesso: em vez de perguntar apenas \"o desempenho melhorou?\", a DCog pergunta se a distribuição da cognição sustenta aprendizagem durável, agência epistêmica e justiça educacional — uma perspectiva que conecta às preocupações de [[ai-ed-evaluation|avaliação de IA]] e [[learning-theories|teorias da aprendizagem]] da base de conhecimento.
+A cognição distribuída fornece tanto uma lente de desenho quanto uma lente de avaliação. Para o desenho, ela pergunta como repartir o trabalho cognitivo entre estudantes e IA para preservar (e não erodir) a agência, a [[metacognition|metacognição]] e a autorregulação do estudante humano. Para a avaliação, ela reformula as métricas de sucesso: em vez de perguntar apenas "o desempenho melhorou?", a DCog pergunta se a distribuição da cognição sustenta aprendizagem durável, agência epistêmica e justiça educacional — uma perspectiva que conecta às preocupações de [[ai-ed-evaluation|avaliação de IA]] e [[learning-theories|teorias da aprendizagem]] da base de conhecimento.
 
-Fowlin et al. (2026) operacionalizam essa repartição como uma sequência de duas fases: construir primeiro as competências centrais sem IA, depois introduzir a IA como parceira cognitiva cujas sugestões os estudantes avaliam criticamente, para prevenir a desqualificação relacionada à automação ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+Fowlin et al. (2026) operacionalizam essa repartição como uma sequência de duas fases: construir primeiro as competências centrais sem IA, depois introduzir a IA como parceira cognitiva cujas sugestões os estudantes avaliam criticamente, para prevenir a [[deskilling|desqualificação]] relacionada à automação ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
-**Maestria internalizada versus distribuída.** O framework dos Bens Comuns Cognitivos ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) distingue Maestria Internalizada (conhecimento profundo de domínio em mentes individuais) de Maestria Distribuída (orquestrar sistemas humano–IA) e argumenta que a segunda depende da primeira por meio de uma \"Amarra de Validação\": a supervisão eficaz de sistemas distribuídos/de IA pressupõe a expertise internalizada que esses sistemas podem minar. Isso aguça a questão de desenho da DCog — a distribuição da cognição não pode vir ao custo da expertise que a valida.
+**Maestria internalizada versus distribuída.** O framework dos Bens Comuns Cognitivos ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) distingue Maestria Internalizada (conhecimento profundo de domínio em mentes individuais) de Maestria Distribuída (orquestrar sistemas humano–IA) e argumenta que a segunda depende da primeira por meio de uma "Amarra de Validação": a supervisão eficaz de sistemas distribuídos/de IA pressupõe a expertise internalizada que esses sistemas podem minar. Isso aguça a questão de desenho da DCog — a distribuição da cognição não pode vir ao custo da expertise que a valida.
 
 ## Ideias equivocadas comuns
 

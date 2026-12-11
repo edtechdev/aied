@@ -1,9 +1,9 @@
 ---
 title: Sudul Global
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:14:11-05:00"
 translation_of: "concepts/global-south"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ technology: [generative-ai]
 ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
-connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
+connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
 connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ Cercetarea dominantă despre IA și tehnologia educațională a fost dominată i
 - **Echitatea este dimensiunea cea mai puțin studiată din întreaga regiune.** O [[meta-analysis-systematic-review|revizuire de tip scoping]] PRISMA-ScR a 75 de studii din Sudul Global (2022–2025) a constatat că echitatea este cea mai puțin examinată dintre cele cinci arii ale sale, în ciuda centralității ei pentru educația incluzivă, și a raportat un decalaj între pozițiile etice declarate ale studenților și comportamentul lor ([[nguyen-genai-global-south-review-2026|Nguyen și Perkins, 2026]]).
 
 - **Baza de dovezi din educația medicală este concentrată în două țări.** O revizuire de tip scoping a IA în educația medicală din țările cu venituri mici și medii a filtrat 8.136 de înregistrări până la 33 de studii, dintre care doar patru din țări cu venituri mici, iar China și India au contribuit cu cel mai mare număr ([[ma-ai-medical-education-lmic-2026|Ma și colaboratorii (2026)]]). Autorii semnalează [[research-methods-aied|designul căutării]] limitat la limba engleză ca o cauză probabilă a dezechilibrului și refuză să claseze țările după adoptarea națională a IA, pentru că mediile de politică și investițiile publice nu au fost evaluate în mod consecvent.
+
+- **Ruralitatea dincolo de regiuni:** [[rural-education|Educația rurală]] acoperă constrângerile de acces, de personal și de clase cu efective multiple care se repetă în școlile rurale din Sudul Global și din Nordul Global, în loc să trateze ruralitatea ca pe un sinonim pentru vreuna dintre cele două.
 
 ## Implicații
 

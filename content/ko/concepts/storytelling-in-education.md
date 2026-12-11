@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 스토리텔링
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-12-10T20:07:26-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **AI에 대한 균형추로서의 디지털 스토리텔링:** [[generative-ai|생성형 AI]]가 부상하면서, 디지털 스토리텔링은 AI가 결여한 정서적·문화적·서사적 역량을 위한 수단으로 새롭게 조명됩니다. 예술·[[design-education|디자인 교육]]의 [[project-based-learning|프로젝트 기반 학습]] 모델에서, 학생들은 지역 문화유산을 92점의 디지털 스토리텔링 작품에 걸친 [[multimodal|멀티모달 AI]] 서사로 번역하여, 스토리텔링이 AI 시대에 인간의 창의성을 어떻게 유지하는지를 보여주었습니다.
 
 - **생성된 서사는 만들기 쉽고 일관성을 유지하기 어렵습니다.** STEM 학생 22명을 대상으로 AI 생성 상호작용 픽션은 서사 명료성(M = 4.11)과 길이(M = 4.14)에서 좋은 평가를 받았지만, 참여는 중립적 중간점(M = 3.08)에 머물렀고 이야기 내용의 일관성이 가장 약했습니다(M = 2.92)([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). 공동 창작은 이야기가 제 역할을 해야 하는 층위에서 그 약점을 물려받습니다.
+- **공동 창작의 비용은 저자성보다 구조에 떨어집니다.** 두 차례 4일 워크숍에 걸쳐 8–14세 어린이 19명이 제안 버튼(10명)이나 고정 프롬프트(9명)로 글을 썼습니다. 제안 집단은 받아들인 것의 73%를 수정했고, 배경 세부는 78% 수용한 반면 줄거리 전환은 48%만 수용했으며, [[agency|소유감]]은 72.00 대 75.56으로 보고했습니다. 그런데도 그들의 이야기는 서사성에서 55.00 대 70.22를 기록했는데, 이는 집단 비교에서의 기술적 차이입니다. 문장 수준의 저자성은 살아남았지만, 이야기를 떠받치는 구조는 그렇지 못했습니다([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 - **이야기는 평가의 틀이지, 단지 산출물의 목적지가 아닙니다.** 터키의 한 유치원에서 22명의 어린이가 모든 이미지 프롬프트를 작성하는 교사와 함께 그림책을 만들었습니다. 생성된 이미지에 대한 그들의 판단은 이야기 적합성에 관한 것이었습니다. 네 후보 중 어느 것을 반이 남길지, "조종사 같은" 추가 사물이 어울리는지, 요청한 꽃이 빠져서 그 이미지가 못생겼는지 — 그리고 "안경을 쓴 나비는 있을 수 없어" 같은 개연성 판단과 나란히 놓였습니다([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). 스토리텔링은 반이 산출물을 특징별로 점검할 이유를 주었으며, 그것이 도구에 대한 그들의 추론을 비로소 가시화한 것입니다.
 

@@ -1,7 +1,7 @@
 ---
 title: "Educația în design"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: "concepts/design-education"
-source_updated: "2026-12-04T09:55:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Ea este de asemenea distinctă de [[design-thinking|gândirea de design]], o met
 - **O rubrică de proces poate face din verificarea IA obiectul notat.** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] propun Merit Report, o rubrică cu patru criterii (voință curatorială documentată 20%, traducere tectonică 20%, validare tehnică bazată pe reguli 40%, audit între colegi 20%) care notează procesul documentat de verificare a IA al unui student, nu finisajul artefactului, garantată de o extindere [[tpack|TPACK]] pe care o numesc AI-Validation Knowledge.
 - **O secvență în două faze își ponderează fazele împotriva propriei rațiuni.** Un modul universitar de comunicare în design de zece săptămâni a alocat șase săptămâni explorării individuale, valorând 70% din nota modulului, apoi patru săptămâni integrării în echipă, valorând 30%, încheind fiecare fază cu o [[reflection|reflecție]] scrisă; au participat 48 de studenți. Utilizarea auto-raportată a generării de imagini a trecut de la 74% utilizatori noi în săptămâna 1 la 41% utilizatori obișnuiți în săptămâna 10. Nu au fost măsurate nicio competență de design, nicio notă de proiect și niciun grup de comparație, așa că întrebarea de [[assessment-validity|validitate a evaluării]] este acolo unde se situează notele: faza colaborativă și critic-reflexivă în jurul căreia este construit cadrul este jumătatea minoritară ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
 
-- **Cuplarea analizei culturale la prompt a ridicat calitatea judecată.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang și Leong (2026)]] au comparat un flux de lucru cu carduri Material–Comportament–Spirit cu promptarea liberă în cadrul unui curs; judecătorii în orb au notat lucrările sprijinite cu 0,73 puncte mai sus pe o scală de șapte puncte, deși pachetul nu a fost descompus.
+- **Cuplarea analizei culturale la prompt a ridicat calitatea judecată, dar pachetul și proveniența limitează afirmația.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang și Leong (2026)]] au comparat un flux de lucru cu carduri Material–Comportament–Spirit cu promptarea liberă într-un curs de design cultural-creativ; opt judecători în orb au notat 199 de lucrări de la 170 de studenți pe unsprezece criterii, 1.082 de evaluări în total, iar lucrările sprijinite au însumat în medie 4,37 față de 3,64 pe o scală de șapte puncte. Diferența de 0,73 puncte (IC 95% CR1 [0,34, 1,12]) s-a menținut pe toate cele zece criterii secundare, însă rubrica s-a comportat ca o singură dimensiune: criteriile au corelat la r = .77, iar o componentă a purtat 79,0 la sută din varianță, așa că judecătorii au înregistrat o impresie generală. Alocarea s-a făcut pe clase intacte, iar doar 42,9 la sută dintre lucrările sprijinite puteau fi urmărite până la o sesiune de generare documentată, așa că rezultatul sprijină fluxul de lucru ca pachet, fără a localiza efectul în cuplarea promptului.
 
 ## Studioul și critica sub IA generativă
 

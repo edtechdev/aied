@@ -9,9 +9,9 @@ level: [undergraduate, higher ed]
 confidence: medium
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/undergraduate-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -111,7 +111,7 @@ Mahasiswa tahun pertama tiba dengan kebiasaan yang terbentuk di sekolah dan sedi
 
 ## Koneksi
 
-Pendidikan sarjana berada di antara dua tingkat yang dipelajari dengan metode berbeda. [[secondary-education|Pendidikan menengah]] berasumsi kehadiran wajib, orang dewasa yang menjadi perantara alat, dan ruang kelas sebagai satuan penerapan. Pengajaran sarjana berasumsi pembelajar yang mengatur waktunya sendiri dan memperlakukan kursus sebagai satuan. [[higher-ed|Pendidikan tinggi]] adalah bingkai yang lebih luas - [[governance|tata kelola AI]], [[educational-development|pengembangan dosen]], pengadaan, dan program profesional - dan sebagian besar bukti tentang akurasi pemberian nilai serta [[educational-policy-ai|kebijakan institasional]] berada di sana. [[graduate-education|Pendidikan pascasarjana]] menggeser satuan kerja dari mata kuliah ke penelitian terbimbing, tempat pertanyaannya menjadi pertimbangan. [[education-levels|Tingkat pendidikan]] menyajikan set lengkap tingkat itu.
+Pendidikan sarjana berada di antara dua tingkat yang dipelajari dengan metode berbeda. [[secondary-education|Pendidikan menengah]] berasumsi kehadiran wajib, orang dewasa yang menjadi perantara alat, dan ruang kelas sebagai satuan penerapan. Pengajaran sarjana berasumsi pembelajar yang mengatur waktunya sendiri dan memperlakukan kursus sebagai satuan. [[higher-ed|Pendidikan tinggi]] adalah bingkai yang lebih luas - [[governance|tata kelola AI]], [[educational-development|pengembangan dosen]], pengadaan, dan [[professions-education|program profesional]] - dan sebagian besar bukti tentang akurasi pemberian nilai serta [[educational-policy-ai|kebijakan institasional]] berada di sana. [[graduate-education|Pendidikan pascasarjana]] menggeser satuan kerja dari mata kuliah ke penelitian terbimbing, tempat pertanyaannya menjadi pertimbangan. [[education-levels|Tingkat pendidikan]] menyajikan set lengkap tingkat itu.
 
 ## Implikasi bagi Praktik
 

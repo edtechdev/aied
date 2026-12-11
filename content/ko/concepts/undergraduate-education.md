@@ -1,7 +1,7 @@
 ---
 title: 학부 교육
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-15T06:35:59-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-15T06:35:59-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **종합:** 학부 교육은 AI가 가장 큰 규모의 수업과 가장 표준화된 [[assessment|평가]]를 만나는 곳입니다. 한 명의 교수자가 공유 루브릭 아래 수백 명의 학생을 가르치는 1·2학년 관문 강좌입니다. 이 수준의 시험들은 모델이 아니라 설계를 따라 갈립니다. 강좌 자체의 교수법으로 구축된 튜터는 교실 내 [[active-learning|능동 학습]]을 능가한 반면, 교수적 통합 없이 배포된 잘 기반된 강좌 어시스턴트는 성적과 참여를 낮췄습니다. 가장 강한 증거는 규모의 [[feedback|피드백]], [[help-seeking|도움 요청]] [[scaffolding|비계]], 검증된 학습 자료, 행정 마감을 움직이는 아웃리치에 관한 것이며, 가장 약한 증거는 범용 어시스턴트가 학생들이 무보조로 할 수 있는 것을 높여 준다는 주장에 관한 것입니다.
+> **종합:** 학부 교육은 AI가 가장 큰 규모의 수업과 가장 표준화된 [[assessment|평가]]를 만나는 곳입니다. 한 명의 교수자가 공유 [[rubrics|루브릭]] 아래 수백 명의 학생을 가르치는 1·2학년 관문 강좌입니다. 이 수준의 시험들은 모델이 아니라 설계를 따라 갈립니다. 강좌 자체의 교수법으로 구축된 튜터는 교실 내 [[active-learning|능동 학습]]을 능가한 반면, 교수적 통합 없이 배포된 잘 기반된 강좌 어시스턴트는 성적과 참여를 낮췄습니다. 가장 강한 증거는 규모의 [[feedback|피드백]], [[help-seeking|도움 요청]] [[scaffolding|비계]], 검증된 학습 자료, 행정 마감을 움직이는 아웃리치에 관한 것이며, 가장 약한 증거는 범용 어시스턴트가 학생들이 무보조로 할 수 있는 것을 높여 준다는 주장에 관한 것입니다.
 
 ## 생각해 볼 질문들
 
@@ -111,7 +111,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 ## 연결
 
-학부는 서로 다른 방법으로 연구되는 두 구간 사이에 있습니다. [[secondary-education|중등 교육]]은 의무 출석, 도구를 매개하는 성인, 배포 단위로서의 교실을 가정합니다. 학부 교수는 스스로 시간을 정하는 학습자를 가정하고 강좌를 단위로 취급합니다. [[higher-ed|고등 교육]]는 더 넓은 틀 — [[governance|AI 거버넌스]], [[educational-development|교수자 개발]], 조달, 전문 프로그램 — 이며, 채점 정확도와 [[educational-policy-ai|기관 정책]]에 관한 증거의 대부분이 거기에 있습니다. [[graduate-education|대학원 교육]]은 작업의 단위를 수업에서 지도 하 연구로 옮기며, 그곳에서 질문은 판단이 됩니다. [[education-levels|교육의 수준]]가 구간 전체를 제시합니다.
+학부는 서로 다른 방법으로 연구되는 두 구간 사이에 있습니다. [[secondary-education|중등 교육]]은 의무 출석, 도구를 매개하는 성인, 배포 단위로서의 교실을 가정합니다. 학부 교수는 스스로 시간을 정하는 학습자를 가정하고 강좌를 단위로 취급합니다. [[higher-ed|고등 교육]]는 더 넓은 틀 — [[governance|AI 거버넌스]], [[educational-development|교수자 개발]], 조달, [[professions-education|전문 프로그램]] — 이며, 채점 정확도와 [[educational-policy-ai|기관 정책]]에 관한 증거의 대부분이 거기에 있습니다. [[graduate-education|대학원 교육]]은 작업의 단위를 수업에서 지도 하 연구로 옮기며, 그곳에서 질문은 판단이 됩니다. [[education-levels|교육의 수준]]가 구간 전체를 제시합니다.
 
 ## 실천을 위한 함의
 

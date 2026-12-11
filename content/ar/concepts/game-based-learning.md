@@ -6,8 +6,8 @@ pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
+updated: "2026-12-10T21:55:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -49,6 +49,7 @@ connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-b
 - **وكلاء [[conversational-ai|الذكاء الاصطناعي الحواري]] في ألعاب المحاكاة:** يستنبط Wenzel وGeiger وLiening (2026) إطار CAIS-GBL — أربعة مبادئ تصميم وخمسة عشر ميزة تصميم لوكلاء الذكاء الاصطناعي الحواريين في التعلّم القائم على الألعاب الرقمي — من ميتامتطلبات مدفوعة بالنظرية تمتدّ على الانخراط المعرفي والدافعي و[[affective-computing|الانفعالي]] و[[sociocultural-learning|الاجتماعي الثقافي]]، بموقف [[equity-in-ai-education|إنصاف]] بالتصميم. وكان وكيلهم المُجسَّد (Lara) في لعبة محاكاة أعمال قد تلقّى قبولًا إيجابيًا للحضور المعرفي و[[community-of-inquiry|الاجتماعي]] ودعم [[self-regulated-learning|التعلّم موجّه الذات]]، معالجًا الفجوة الشائعة المتمثلة في [[formative-assessment|التغذية الراجعة التكوينية]] المحدودة والتأمّل المهيكل في ألعاب المحاكاة.
 
 - **فعّالية AI-GBL:** تجد [[meta-analysis-systematic-review|مراجعة بَعدية]] تغطي 55 دراسة عن التعلّم القائم على الألعاب المدعوم بالذكاء الاصطناعي آثارًا إيجابية على المعرفة والدافعية الجوهرية والانخراط الانفعالي، لكن 4 دراسات فقط (7%) بلغت عتبة الجودة العالية عندها و4 فقط (7%) كانت [[rct|تجارب عشوائية مضبوطة]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt، 2026]]). وتوقّفت الفعّالية على مواءمة آلية الذكاء الاصطناعي مع [[learning-theories|نظرية تعلّم]] مُصرَّح بها.
+- **نادرًا ما تُغلق النماذج المتعلَّمة الحلقة، والتجربة النظيفة كانت صفرية.** وجد استعراض PRISMA لـ49 دراسة عن التعلّم الآلي في الألعاب أن معظم النماذج تتنبأ باللعب فقط — خمسة من 31 تحقّقت على مستوى المتعلّم، واثنان استخدما سياسة متعلَّمة — وأن أكبر تجربة عشوائية فيه رفعت تقدّم اللعبة (5.60 مقابل 4.49 مستوى) دون رفع مكاسب التعلّم (6.60 مقابل 6.87 نقطة، p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
 
 - **[[generative-ai|الذكاء الاصطناعي التوليدي]] مؤلّف اللعبة لا لاعبها:** جعل [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] نموذجًا يصوغ سبع شخصيات ومادة سردية للعبة أدوار غامضة حضورية، ثم تغلّبت اللعبة على محاضرة المدرّس نفسه في تجربة عشوائية من 42 مشاركًا لكل ذراع (إيتا تربيع جزئية = 0.566). ولم يستخدم الطلاب الذكاء الاصطناعي قط، فالأثر ينتمي إلى الصيغة.
 
@@ -57,6 +58,8 @@ connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-b
 - **افصل الذكاء الاصطناعي إلى مدرب حوار ومحرك صعوبة.** قرن بيئة Roblox معزّزة بالذكاء الاصطناعي للتفكير الحسابي في المرحلة الثانوية العليا شخصيةً غير لاعبة من GPT-4، محدودة بجملتين إلى ثلاث وممنوعة من إعطاء الأجوبة، بمحرك قائم على القواعد يضبط الصعوبة من زمن الحل ومعدّل الخطأ ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]]).
 
 - **غرف الهروب مع روبوت محادثة داخل اللعبة.** أنتج بناء دام شهرين غرفة هروب ثلاثية الأبعاد قائمة على المتصفح لتعليم الأمن السيبراني في المرحلتين K-12، مع لوحة GPT-4o مضمّنة بوصفها روبوتًا يمكن للطلاب سؤاله؛ وانضمّ المعلّمون إلى التكرار الثاني وأغلقوا طريقًا مختصرًا في سلسلة الألغاز ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]]).
+
+- **قد يكون المعيار لا اللعبة هو الوحدة التوليدية.** يقترح Ashley (2026) إطار «من المعايير إلى المحاكاة»: يبتلع Perplexity AI دليل تحضير شهادة على مستوى الولاية ويُخرج بنودًا مسوّدة موسومة بالكفايات ومستويات عمق المعرفة، ويعيد Gemini Notebook بناء المجموعة المتحقَّق منها ملاحظاتٍ دراسية وبودكاست بصوتين ونصوص فيديو، وتُصدَّر الأصول إلى Kahoot أو Genially أو سيناريو واقع مختلط ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). فالادعاء يخص الإنتاج لا اللعب — ينتقل وقت هيئة التدريس من تأليف البنود إلى التحقق منها، مع إبقاء كل بند قابلًا للتتبّع إلى مخطط الترخيص. وهو إطار تصوري بلا فوج وبلا مقياس مخرَج، فلا يقول شيئًا عن كون الألعاب الناتجة تعلّم أفضل من دليل مراجعة ساكن.
 
 يمكن لجولة تخمين أن تعلّم ما لا تعلمه كتابة المطالبة وحدها. فقد أنشأ [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo and Driscoll (2026)]] لعبة PicPrompt، التي يكتب فيها لاعب مطالبة يُصيّرها نموذج نص-إلى-صورة ويخمّن بقية الحضور المطالبة الأصلية قبل التصويت على أقرب محاولة، وأجروها مع 22 طالبًا عبر الصفوف من 2 إلى 9 في موقع تعلّم غير رسمي. فتعلّم كتابة المطالبة ورؤية الصورة العلاقة بين السبب والنتيجة، لكن تخمين مطالبة شخص آخر من الصورة هو حيث يظهر أن قراءة المشاهد ليست نيّة الكاتب، وهذا ما يجعل اختيار الكلمات والتحديد مهمّين. فانتقلت المعرفة الذاتية بكتابة المطالبات من 2.23 إلى 2.73 على مقياس من أربع نقاط (p = .118، d = 0.35)، وانخفضت حصّة من لم يكتبوا مطالبة قط من 8 من 22 إلى 1.
 

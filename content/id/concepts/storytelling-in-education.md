@@ -9,9 +9,9 @@ level: [k 12]
 confidence: high
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-12-10T19:40:42-05:00"
 translation_of: "concepts/storytelling-in-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,7 @@ Storytelling berakar pada [[motivation|motivasi]], [[student-engagement|keterlib
 - **Narasi dan kreativitas:** Storytelling mendukung [[creativity|kreativitas]] dan perkembangan [[language-learning|bahasa]], serta digunakan untuk meningkatkan motivasi dan keterlibatan dalam lingkungan [[k-12|K-12]].
 - **Storytelling digital sebagai penyeimbang AI:** Ketika [[generative-ai|AI generatif]] makin dominan, storytelling digital dibingkai ulang sebagai wahana bagi kapasitas emosional, kultural, dan naratif yang tidak dimiliki AI. Dalam model [[project-based-learning|pembelajaran berbasis proyek]] untuk pendidikan seni dan [[design-education|pendidikan desain]], siswa menerjemahkan warisan budaya lokal menjadi narasi [[multimodal|AI multimodal]] dalam 92 karya storytelling digital, menunjukkan bagaimana storytelling menopang kreativitas manusia di era AI.
 - **Narasi hasil generasi mudah diproduksi dan sulit dijaga koherensinya.** Dengan 22 mahasiswa STEM, fiksi interaktif hasil AI dinilai baik pada kejelasan narasi (M = 4,11) dan panjangnya (M = 4,14), tetapi keterlibatan berada di titik netral (M = 3,08) dan koherensi isi cerita paling lemah (M = 2,92) ([[ai-generated-interactive-fiction-education-2026|Rogosch et al. (2026)]]). Ko-kreasi mewarisi kelemahan itu justru pada lapisan tempat sebuah cerita seharusnya bekerja.
+- **Biaya ko-kreasi jatuh pada struktur, bukan kepengarangan.** Di seluruh dua lokakarya empat hari, 19 anak berusia 8–14 menulis dengan tombol saran (10) atau prompt tetap (9). Kelompok saran memodifikasi 73% dari apa yang mereka terima, menerima detail latar 78% dari waktu dan belokan plot hanya 48%, dan melaporkan [[agency|kepemilikan]] 72,00 berbanding 75,56. Cerita mereka tetap memperoleh skor 55,00 pada narativitas berbanding 70,22, perbedaan deskriptif dalam perbandingan kohort. Kepengarangan pada tingkat kalimat bertahan; struktur yang membawa sebuah cerita tidak ([[han-ai-story-suggestions-childrens-writing-2026|Han dkk., 2026]]).
 
 - **Cerita adalah bingkai evaluatif, bukan sekadar tujuan keluaran.** Di sebuah prasekolah Turki, 22 anak membuat buku bergambar bersama guru yang menulis setiap prompt gambar. Penilaian mereka atas gambar yang dihasilkan ialah tentang kesesuaian cerita, yaitu mana dari empat kandidat yang akan dipertahankan kelas, apakah objek tambahan "seperti pilot" pantas ada, apakah sebuah gambar jelek karena bunga yang diminta tidak muncul, di samping penilaian plausibilitas seperti "kupu-kupu berkacamata tidak mungkin ada" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Storytelling memberi kelas itu alasan untuk memeriksa keluaran fitur demi fitur, yang justru membuat penalaran mereka tentang alat itu terlihat sama sekali.
 

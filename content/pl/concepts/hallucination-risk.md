@@ -9,9 +9,9 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-10T21:47:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -80,3 +80,5 @@ Wykrycie to jedno; skłonność do patrzenia to drugie. [[lau-critical-thinking-
 - **„Błędy są oczywiste, gdy się pojawiają.”** SI diagnozująca odrębną matematykę mogła **sfabrykować cytaty dowodowe, których nie było, twierdząc zarazem pewność**. Awarją nie była wiarygodnie brzmiąca, ale błędna odpowiedź; było to wymyślone wsparcie przedstawione z pewnością, czyli najtrudniejszy do złapania rodzaj, bo czyta się dokładnie jako dowód, którego staranny czytelnik by chciał.
 - **„Wynik bez cytowań to problem formatowania.”** Na kursie magisterskim, który zastąpił komercyjny podręcznik lekturami generowanymi przez SI, tylko **około 0,80% z 4 487 zalogowanych stron zawierało przypis w tekście w stylu APA**. To brak proweniencji w całym zbiorze, a nie okazjonalne pominięcie, i oznacza, że weryfikacja nie ma punktu startowego.
 - **„Halucynacja to problem generowania w modelu, który nowsze modele rozwiązują.”** Zakres wskaźników obejmuje 10-40% w 125 badaniach, co jest właściwością zadania i wdrożenia w równym stopniu co modelu. Obniżenie wskaźnika to realny postęp i nie zmienia tego, że czytelnik musi móc sprawdzić.
+
+Wskaźniki błędów nie są jedną liczbą. Przegląd systematyczny 53 badań empirycznych nad generatywną SI w szkolnictwie wyższym autorstwa [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhievej i współpracowników]] podaje wskaźniki fabrykacji zależne od dziedziny, między 12 a 28 procent, tylko 16 procent generowanych treści kursowych spełniających kryteria jakości przeglądu oraz niemal doskonałą trafność w zadaniach zamkniętego zbioru, która załamała się, gdy pozycje wyszły poza rozkład treningowy. Wzorzec ma znaczenie dla każdego, kto ustala regułę weryfikacji: model, który jest rzetelny w pytaniach już zadanych, nie jest przez to rzetelny w tych, których jeszcze nie zadano.

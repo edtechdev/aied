@@ -1,13 +1,13 @@
 ---
 title: संज्ञानात्मक मनोविज्ञान
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-11-29T15:45:16-05:00"
+updated: "2026-12-10T18:01:51-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -19,8 +19,8 @@ ai_assist:
     role: translation
     date: "2026-11-20"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -63,6 +63,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 भार ने यह ट्रैक किया कि प्रयास कैसे संगठित हुआ, यह नहीं कि कितना व्यय हुआ: GenAI के साथ पाठ-योजना डिज़ाइन करने वाले 67 प्री-सर्विस शिक्षकों में, उच्च-गुणवत्ता वाला समूह रिपोर्ट किए गए प्रयास में भिन्न नहीं था (2.85 बनाम 3.26), फिर भी उसने कम मानसिक माँग (3.09 बनाम 4.03) और कम झुंझलाहट (2.12 बनाम 3.82) रिपोर्ट की ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang एट अल. (2026)]])।
 
 मेयर का मल्टीमीडिया सीखने का संज्ञानात्मक सिद्धांत (CTML) इन्हीं कार्यशील-स्मृति मान्यताओं को सामग्री पर लागू करता है, और इसके निर्देश असाधारण रूप से ठोस हैं: शिक्षार्थी शब्दों और चित्रों को एक साथ पढ़ने से केवल शब्दों से बेहतर सीखते हैं, जब अप्रासंगिक सामग्री हटा दी जाए, जब पाठ को खंडों में विभाजित कर शिक्षार्थी की गति से पढ़ाया जाए न कि एक निरंतर इकाई के रूप में प्रस्तुत किया जाए, जब संबंधित शब्द और चित्र एक-दूसरे के पास और एक ही समय पर दिखाई दें, और जब कथन संवादात्मक और मित्रवत मानव स्वर में हो न कि औपचारिक या मशीन-जनित।
+
+### ध्यान: लगातार मापा जाता, शायद ही परिभाषित
+
+संज्ञानात्मकतावाद ने ध्यान को अपनी मूल प्रक्रियाओं में रखा और फिर शब्द को ढीला छोड़ दिया, और AI शिक्षा साहित्य उसी ढीलापन को आगे ढोता है। यहाँ के अध्ययनों में यह तीन अलग चीज़ों का नाम है: दृष्टि कहाँ जाती है, मन कार्य पर रहता है या नहीं, और कार्य कितना नियंत्रण-प्रयास माँगता है। हर एक का अपना माप है, और इन्हें मिलाना ही कारण है कि सटीकता के आँकड़े पत्रों के बीच बुरी तरह स्थानांतरित होते हैं।
+
+मन-भटकने की पहचान उस ढीलापन की कीमत दिखाती है। Bodonhelyi और सहयोगियों ने 60 अध्ययनों की समीक्षा की, फिर एक व्यक्ति-स्वतंत्र प्रोटोकॉल के तहत 14 डेटासेट दोबारा चलाए: औसत AUC 87.6% के रिपोर्ट मान से गिरकर 59.1% हो गया जब मॉडल को अनदेखे शिक्षार्थियों पर परखा गया ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]])। हर माध्यम संयोग से ऊपर रहा और कोई भी उससे बहुत आगे नहीं निकला, जो कक्षाओं में [[sensor-and-gaze-analytics|ध्यान संवेदन]] की ईमानदार स्थिति है।
+
+ध्यान एक ऐसा परिणाम भी है जिसे AI उपयोग बिगाड़ने का आरोप झेलता है, और प्रमाण तंत्र के अनुसार बँटता है। 530 कॉलेज विद्यार्थियों में, कम डिजिटल विचलन के साथ सह-घटित रणनीतियाँ स्व-नियमन वाली थीं — लक्ष्य-निर्धारण, परिवेश-संरचना, समय-प्रबंधन — इच्छाशक्ति नहीं ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]])। छह से सात वर्ष के तेरह बच्चों और सोलह वयस्कों ने स्कैनर में ChatGPT के साथ वही पाँच-मिनट की बातचीत की; वयस्कों ने फ्रंटोपैराइटल (F(1,27) = 8.77, P = 0.006) और सैलिएंस नेटवर्क (F(1,27) = 5.65, P = 0.025) में मज़बूत अंतः-नेटवर्क कनेक्टिविटी दिखाई, बच्चों ने नहीं ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]])। यह एक कार्य में एक छोटा विकासात्मक अंतर है, ध्यान-अवधि पर फैसला नहीं।
+
+व्यवहार के लिए यह भेद मायने रखता है: जो उपकरण "ध्यान" रिपोर्ट करता है वह प्रायः दृष्टि या अ-कार्य वर्गीकर्ता रिपोर्ट कर रहा होता है, और इनमें से कोई भी इस दावे का लाइसेंस नहीं देता कि शिक्षार्थी संलग्न है या सीख रहा है। परिणाम-पक्ष के लिए [[student-engagement|छात्र संलग्नता]] देखें।
 
 ### संज्ञानात्मकतावाद बनाम व्यवहारवाद और रचनावाद
 

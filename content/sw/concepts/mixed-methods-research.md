@@ -1,12 +1,13 @@
 ---
 title: Utafiti wa Mbinu Mchanganyiko
 created: "2026-10-13T05:30:00-04:00"
+updated: "2026-12-10T22:58:14-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -56,6 +57,7 @@ Katika masomo 394 ya [[generative-ai|GenAI]] katika elimu ya juu, mbinu mchangan
 - **Uunganishaji bila kuunganisha data.** [[wang-reflective-ai-use-engagement-programming-2026|Wang na Zhao (2026)]] wanaratibu dodoso (N = 131), uwekaji wa kodi wa binadamu wa maandishi 66 ya Critical Engagement, na kumbukumbu za programu (N = 1,423) zinazotoka sampuli tofauti na hazijawahi kuunganishwa, wakitoa tawi la kumbukumbu bila AI jukumu la kupima mipaka badala ya la kuthibitisha — kila mwelekeo unapewa kazi tofauti ya kuhitimisha badala ya kuripotiwa kando kando.
 - **Kubuni na kutathmini.** [[genai-feedback-design-multisite-experiment|Jaribio la maeneo mengi kuhusu kubuni kwa maoni ya GenAI]] linaunganisha upimaji wa matokeo wa kijaribio na maoni ya kina kutoka kwa wanafunzi, likijumuisha ukadiriaji wa athari ya kimahesabu na mwongozo wa kubuni.
 - **Ushahidi wa mchakato ndani ya jaribio kubwa.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]] wanaunganisha uchunguzi wa mfumo na majadiliano na [[administrator|wasimamizi]] dhidi ya tathmini ya nasibu ya miaka minne ya wanafunzi 8,708 katika semesta nane, yenye nguvu ya kugundua athari za 0.05 ya mabadiliko ya kiwango, hivyo utafiti huo huo unaelezea masharti ya shirika yaliyodumisha mpango wa [[conversational-ai|chatbot]] na kuripoti matokeo ya bure yaliyowekwa mipaka mikali kwa GPA na kudumu.
+- Tawi pia linaweza kupoteza ulinganisho ambao liliokusanywa kwa ajili yake. Katika uchunguzi uliolinganishwa katika kampasi tatu, wafanyakazi 34 na wanafunzi 234 au 235 walijibu vipengele kumi sambamba, na maandishi huru kutoka kwa wafanyakazi 33 na wanafunzi 121 kisha yakaunganishwa katika uchanganuzi mmoja wa mada. Alama ziliweza kulinganishwa kwa jukumu; masimulizi hayakuweza. Tofauti kati yao — wafanyakazi wakiipa vipimo vya kugundua alama za juu kuliko wanafunzi wakati hakuna jukumu lolote ambalo maandishi yake huru yaliyaunga mkono — iliachwa bila kufasirika. Uunganishaji unahitaji [[qualitative-research|tawi la ubora]] kubeba kigezo cha makundi ambacho tawi la kimahesabu linalinganisha ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
 - **Kupima-pembe-tatu tukio la sera.** Utafiti wa kuahirishwa kwa faragha ya mwanafunzi katika EdTech unaunganisha mahojano ya kujiteua kimuondo kumi na mbili na ukaguzi wa nyaraka za majukwaa 48 uliopimwa na waweka kodi wawili kwa uaminifu kati ya wapimaji (wastani wa Cohen's κ = 0.781), ukitumia mahojano kuelezea kwa nini faragha inaahirishwa na ukaguzi kuonyesha mchoro wa ufichuzi ambao uahirishaji huleta — muundo wa kukutana ambao hakuna mwelekeo peke yake ungeweza kuthibitisha dai ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 

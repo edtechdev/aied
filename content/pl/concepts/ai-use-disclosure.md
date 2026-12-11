@@ -10,9 +10,9 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 translation_of: concepts/ai-use-disclosure
-source_updated: '2026-11-30T07:29:16-05:00'
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:46-05:00'
-updated: '2026-12-01T17:08:46-05:00'
+updated: "2026-12-10T21:45:04-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -49,8 +49,11 @@ Deklaracje korzystania z SI wymagają od studentów lub zachęcają ich, by stwi
 
 Ujawnianie jest mechanizmem, który czyni pracę wspomaganą SI *widoczną*, a więc zarządzalną — odpowiednikiem [[academic-integrity|uczciwości akademickiej]] i warunkiem wstępnym [[trust|zaufania]] między studentami a prowadzącymi. Bez przejrzystości co do korzystania z SI edukatorzy nie potrafią odróżnić legalnego wsparcia od przewinienia, skalibrować [[feedback|informacji zwrotnej]] ani wykryć luk równościowych. Badania pokazują jednak, że ujawnianie jest także **[[affective-computing|afektywnym]] i społecznym procesem**, a nie tylko procesem polityki.
 
+Odrębna oś pochodzi z kształcenia nauczycieli języków, gdzie pytanie nie brzmi, czy użycie zostało zadeklarowane, lecz czy wygenerowana forma została udostępniona do zbadania. Tafazoli i Stockwell (2026) odróżniają generatywność publiczną, w której wkład pozostaje widoczny i otwarty na rewizję, od generatywności ukrytej, w której wygenerowana forma po cichu zastępuje doniosłe rozumowanie uczącego się bez rozliczalnego ujawnienia ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli i Stockwell, 2026]]). Oddzielają to od prywatności i zgody celowo: prywatne szkicowanie może być rozwojowe, a klasa może gościć ukrytą generatywność, gdy wynik jest przyjmowany bez przesłuchania. Czytana w ten sposób deklaracja jest dowodem rozliczalności, a nie samą rozliczalnością.
+
 ## Co pokazują badania
 
+- **Wartość i niedoszacowanie raportowania współistnieją.** W ankiecie na La Trobe 64% z 50 respondentów dostrzegało wartość w deklarowaniu korzystania z SI, a 60% z 55 stwierdziło, że skłania to do refleksji, mimo to 38% z 50 przyznało się do niedoszacowania raportowania ([[ai-declarations-education-scoping-2026|Bellamy, Ross i Harris, 2026]]).
 - **Ujawnianie jest rzadkie i napędzane lękiem.** W różnych badaniach większość studentów nie ujawnia korzystania z SI prowadzącym. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov i in. (2026)]] stwierdzili, że tylko ~34% studentów ekonomii przyznało się do korzystania z SI, a ujawnianie było rzadsze, napędzane „lękiem przed karą”. [[vetter-hidden-cost-disclosure-genai-2026|Vetter i in. (2026)]] stwierdzili, że 66% studentów nigdy lub rzadko ujawniało, a strach przed karą akademicką był najczęstszym powodem. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] udokumentował **74% niezgodności** z obowiązkową deklaracją w King's [[business-education|Business School]].
 - **Niejednoznaczne i karzące polityki napędzają ukrywanie.** Gdy polityki korzystania z SI są niejasne, nieegzekwowane lub stanowią zakazy, studenci ukrywają korzystanie, zamiast się angażować. Polityki „ograniczone użycie w pewnych sytuacjach” najlepiej przewidują ujawnianie; polityki „niedozwolone” lub „brak wiedzy o zasadach” przewidują ukrywanie. Jasne, spójne, współtworzone polityki są wielokrotnie postulowane.
 - **Obowiązek, nie tylko sankcja.** Dwie reguły o tej samej intencji rozdzielają ujawnianie od ukrywania: [[mehreen-genai-policy-wording-2026|Mehreen i in. (2026)]] stwierdzili, że ramowanie przez nieuczciwość wiązało się z ukrywaniem korzystania przez studentów, podczas gdy uczynienie studentów odpowiedzialnymi za niedokładny wynik wiązało się z odpowiedzialnością i przejrzystością.

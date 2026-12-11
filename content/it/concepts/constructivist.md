@@ -1,7 +1,7 @@
 ---
 title: Costruttivismo
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:21:20-05:00"
 connected_resources: [vibes-diy]
 type: concept
 foundations: [learning-design]
@@ -9,7 +9,7 @@ pedagogy: [active-learning, collaborative-learning, experiential-learning, learn
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -128,4 +128,4 @@ Il costruttivismo plasma anche il modo in cui l'alfabetizzazione sull'IA stessa 
 
 - **«Si può riconoscere l'insegnamento costruttivista dalle domande che vengono poste.»** Un classificatore DeBERTa **ha classificato le domande fattuali di trasmissione della conoscenza con una precisione del 96,67%, ma le domande di facilitazione solo con il 78,79%**, e **ogni modello ha confuso i due ruoli di ordine superiore**. Il costrutto che conta di più è quello che il rilevamento automatizzato gestisce peggio.
 - **«I tratti superficiali di una lezione ne rivelano la pedagogia.»** Il fallimento del classificatore non è un dettaglio implementativo. I ruoli di facilitatore e di costruttivista sono i casi difficili proprio perché sono definiti da ciò che l'insegnante fa con il pensiero di chi apprende, e quella relazione non è recuperabile dal solo testo della domanda.
-- **«Il costruttivismo significa che l'insegnante non spiega.»** La teoria colloca l'apprendimento nella costruzione che chi apprende fa a partire dall'esperienza, il che è compatibile con l'istruzione diretta. Trattarlo come un divieto di dire fraintende sia la teoria sia le evidenze sugli esempi svolti.
+- **«Il costruttivismo significa che l'insegnante non spiega.»** La teoria colloca l'apprendimento nella costruzione che chi apprende fa a partire dall'esperienza, il che è compatibile con l'istruzione diretta. Trattarlo come un divieto di dire fraintende sia la teoria sia le evidenze sugli [[worked-examples|esempi svolti]].

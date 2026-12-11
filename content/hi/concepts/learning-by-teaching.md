@@ -1,7 +1,7 @@
 ---
 title: पढ़ाकर सीखना
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-11-29T15:51:56-05:00"
+updated: "2026-12-10T20:41:30-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -80,6 +80,8 @@ LLM-आधारित सिखाने योग्य एजेंट के
 ## एआई शिक्षा में यह क्यों मायने रखता है
 
 पढ़ाकर सीखना प्रबल LLM-के-रूप में-ट्यूटर पैटर्न का रचनात्मक, [[active-learning|सक्रिय अधिगम]] प्रतिपूरक है। जहाँ एक ट्यूटर उत्तर देता है (और [[cognitive-offloading|अति-निर्भरता]] का जोखिम उठाता है), वहीं पढ़ाकर सीखने की व्यवस्था छात्र को शिक्षक बनाती है, जिससे व्याख्या, अंतराल-पहचान और ज्ञान निर्माण मजबूरी से होते हैं। यह पढ़ाकर सीखना को [[generative-ai|जेनरेटिव एआई]] को बैसाखी से गहरी सीखने के उपकरण में बदलने की एक प्रमुख रणनीति के रूप में स्थापित करता है, और इसे [[desirable-difficulties|वांछनीय कठिनाइयाँ]], [[active-learning|सक्रिय अधिगम]], और [[constructivist|कंस्ट्रक्टिविज़्म]] [[pedagogy|शिक्षाशास्त्र और शिक्षण रणनीतियाँ]] से जोड़ता है।
+
+**शिष्य का स्क्रीन पर होना आवश्यक नहीं है।** एक छोटे उपयोगकर्ता अध्ययन में पाया गया कि IDD वाले न्यूरोडाइवर्जेंट युवा वयस्कों ने एक LLM-संचालित रोबोट कुत्ते को उसकी क्षमताओं को परखकर, आदेशों को चरणों में तोड़कर, और पर्यावरणीय संकेतों की ओर इशारा करके सिखाया; न्यूरोटिपिकल प्रतिभागियों ने अधिकतर सीधे लक्ष्य-आदेश जारी किए ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]])। सेटिंग कक्षा के बजाय एक नकली घर थी, इसलिए परिणाम देहधारी सिखाने-योग्य एजेंटों के लिए एक डिज़ाइन परिकल्पना है, सीख लाभ का प्रमाण नहीं।
 
 ## पढ़ाकर सीखने का अभ्यास में उतारना
 

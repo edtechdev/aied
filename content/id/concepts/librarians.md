@@ -10,9 +10,9 @@ institutions: [governance, educational-policy-ai]
 audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-11-04T02:51:21-05:00"
+updated: "2026-12-10T19:35:00-05:00"
 translation_of: "concepts/librarians"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
 > **Pustakawan** — profesional perpustakaan dan informasi yang mengajarkan literasi informasi, menjalankan konsultasi riset, membangun koleksi dan sistem penemuan, dan makin sering menjadi mitra manusia bagi alat pencarian dan rekomendasi AI. Dalam penelitian basis pengetahuan ini mereka muncul sebagai orang-orang yang menangani pertanyaan kredibilitas yang tidak dapat diselesaikan model — apakah sebuah paten, standar teknis, atau laporan industri layak diandalkan — dan sebagai mitra dalam ko-desain mata kuliah dan kebijakan. Tempat mereka dalam [[ai-education|AI dalam pendidikan]] karena itu ganda: sebagai pendidik yang mengajarkan evaluasi sumber dan strategi pencarian, dan sebagai [[human-in-the-loop-ai|lapisan manusia]] di dalam sistem yang dibangun di sekitar pengambilan berbasis AI.
+
+Pemilihan teks adalah salah satu bagian pekerjaan itu yang kini memiliki alatnya. Antarmuka tanpa kode Bird memadukan transformer yang disetel halus dengan fitur linguistik komputasional untuk mengembalikan Key Stage, usia baca, dan kosakata berperingkat bagi teks yang ditempel, mencapai F1 0,996 di mana tidak ada keluarga model tunggal yang mendekatinya ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Pertanyaan yang Perlu Dipertimbangkan
 
@@ -55,9 +57,11 @@ Ketegangan itu memotong dua arah. Kasus yang paling buruk ditangani AI adalah pe
 
 ## Ko-desain, kemitraan, dan siapa yang membayar verifikasi
 
-Pustakawan juga muncul sebagai ko-perancang alih-alih penyedia layanan. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand, dan Fundator]] mendokumentasikan Partners for Algorithmic Literacy di Purdue — komunitas belajar siswa–fakultas enam minggu yang difasilitasi pustakawan akademik, di mana mahasiswa sarjana dan fakultas bersama-sama menghasilkan [[educational-policy-ai|kebijakan]] mata kuliah AI dan [[group-work|proyek kelompok]] terintegrasi AI. Penulis membingkainya sebagai alternatif bagi narasi defisit tentang [[ai-misuse-learning-harm|penyalahgunaan AI]] oleh siswa, dan refleksi siswa program SPIRaL menunjukkan literasi informasi yang dipelajari ulang: peserta awalnya menyamakannya dengan evaluasi sumber, lalu bergerak menuju pembacaan sebagai praktik ilmiah berlapis yang terkait dengan [[agency|agensi pembelajar]]. Pergeseran itu — dari memeriksa sumber ke menilai produksi pengetahuan — adalah pergeseran yang berada dalam posisi dihasilkan pustakawan.
+Pustakawan juga muncul sebagai ko-perancang alih-alih penyedia layanan. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand, dan Fundator]] mendokumentasikan Partners for Algorithmic Literacy di Purdue — komunitas belajar siswa–fakultas enam minggu yang difasilitasi pustakawan akademik, di mana [[undergraduate-education|mahasiswa sarjana]] dan fakultas bersama-sama menghasilkan [[educational-policy-ai|kebijakan]] mata kuliah AI dan [[group-work|proyek kelompok]] terintegrasi AI. Penulis membingkainya sebagai alternatif bagi narasi defisit tentang [[ai-misuse-learning-harm|penyalahgunaan AI]] oleh siswa, dan refleksi siswa program SPIRaL menunjukkan literasi informasi yang dipelajari ulang: peserta awalnya menyamakannya dengan evaluasi sumber, lalu bergerak menuju pembacaan sebagai praktik ilmiah berlapis yang terkait dengan [[agency|agensi pembelajar]]. Pergeseran itu — dari memeriksa sumber ke menilai produksi pengetahuan — adalah pergeseran yang berada dalam posisi dihasilkan pustakawan.
 
 Dua alur lain menetapkan batas peran itu. [[pearls-epistemic-verification-2026|Kerangka PEARLS]] menyebut Access, Legitimacy, dan Source di antara enam dimensi verifikasinya dan mencatat bahwa verifikasi mengonsumsi akses basis data, bahasa disiplin, dan kadang alat berbayar — sehingga pembelajar dengan sumber daya lebih sedikit memikul beban lebih besar untuk membuktikan penggunaan yang bertanggung jawab, dan pustakawan disebut di antara pihak yang dibutuhkan ko-desain. [[aarc-ai-research-competency-2026|Kerangka AARC]] membuat tujuan instruksionalnya eksplisit: memverifikasi, menyitasi, dan merefleksi sebagai komitmen berulang, dinilai melalui proses penelitian — termasuk mendeteksi fabrikasi dan bias — alih-alih melalui produknya. Tinjauan [[hingle-collaborative-ai-literacy-2025|Hingle dan Johri]] menunjukkan bahwa desain yang sudah digunakan perpustakaan dapat dialihkan: manfaat kerja kelompok bagi literasi informasi dapat digeneralisasi ke pembelajaran [[ai-literacy|literasi AI]], termasuk dengan [[agentic-ai|agen AI]] sebagai mitra.
+
+Peran itu juga memiliki sisi tenaga kerja yang tidak diukur studi-studi di atas. Murph berargumen bahwa jawaban profesi terhadap AI generatif hampir seluruhnya mengarah ke siswa — sesi prompting sekali jalan, slide etika untuk penulis tahun pertama — sementara apa yang dilakukan alat itu terhadap tugas pustakawan sendiri tidak ditanyakan. Paparan itu terkonsentrasi di bawah garis profesional: staf pendukung yang diminta mencoba Copilot, dan karyawan siswa yang jam kerjanya menjadi tumpuan perpustakaan. Bagian pekerjaan yang membangun pertimbangan juga yang paling mudah diserahkan, risiko [[deskilling|deskilling]] yang mendahului keputusan kepegawaian apa pun. Kepustakawanan adalah 82,5% perempuan, yang menjadikan lapisan yang dibiarkan profesi tanpa pelatihan sebagai pertanyaan distribusional alih-alih pertanyaan penjadwalan ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Implikasi bagi AI dalam pendidikan
 

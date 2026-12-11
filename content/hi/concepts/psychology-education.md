@@ -1,7 +1,7 @@
 ---
 title: "मनोविज्ञान शिक्षा"
 created: "2026-11-20T18:49:23-05:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:29:17-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,7 +11,7 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
@@ -48,7 +48,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## मनोविज्ञान साहित्य पर क्यों हावी है
 
-आयतन की व्याख्या तीन शर्तें करती हैं। मनोविज्ञान विभाग प्रतिभागी-पूल चलाते हैं, इसलिए कुछ सैकड़ स्नातक-प्रारंभिक विद्यार्थियों को सर्वेक्षण पूरा कराने के लिए भर्ती करना लगभग मुफ़्त पड़ता है। शिक्षण और सीखने का अनुसंधान विषय में अच्छी तरह स्थापित है, जिससे शिक्षकों को पाठ्यक्रम-स्तरीय कार्य प्रकाशित करने का मार्ग मिलता है जिसे चिकित्सा और कानून मुख्यतः मान्यता-प्राप्ति के ज़रिए करते हैं। और जिन संरचनाओं का क्षेत्र अध्ययन करता है — प्रेरणा, स्व-प्रभावशीलता, प्रतिपुष्टि, [[critical-thinking|आलोचनात्मक सोच]] — वही संरचनाएँ एआई साहित्य मापना चाहता है, जिससे मनोविज्ञान उपकरण विकसित और वैध करने के लिए प्राकृतिक स्थान बनता है।
+आयतन की व्याख्या तीन शर्तें करती हैं। मनोविज्ञान विभाग प्रतिभागी-पूल चलाते हैं, इसलिए कुछ सौ [[undergraduate-education|स्नातक]] विद्यार्थियों को सर्वेक्षण पूरा कराने के लिए भर्ती करना लगभग मुफ़्त पड़ता है। शिक्षण और सीखने का अनुसंधान विषय में अच्छी तरह स्थापित है, जिससे शिक्षकों को पाठ्यक्रम-स्तरीय कार्य प्रकाशित करने का मार्ग मिलता है जिसे चिकित्सा और कानून मुख्यतः मान्यता-प्राप्ति के ज़रिए करते हैं। और जिन संरचनाओं का क्षेत्र अध्ययन करता है — प्रेरणा, स्व-प्रभावशीलता, प्रतिपुष्टि, [[critical-thinking|आलोचनात्मक सोच]] — वही संरचनाएँ एआई साहित्य मापना चाहता है, जिससे मनोविज्ञान उपकरण विकसित और वैध करने के लिए प्राकृतिक स्थान बनता है।
 
 परिणाम ऐसा साहित्य है जिसमें विषय विषय नहीं, स्थापना है। पाँच विश्वविद्यालयों के 991 स्नातक-प्रारंभिक विद्यार्थियों का सर्वेक्षण, जिनमें से 300 मनोविज्ञान प्रमुख हैं, आपको बताता है कि सामान्य विद्यार्थी एआई का उपयोग कैसे करते हैं; यह आपको नहीं बताता कि क्या मनोविज्ञान डिग्री को सांख्यिकी पाठ्यक्रम अनिवार्य करना चाहिए जिसमें उपकरण पर प्रतिबंध है। दोनों प्रश्न पूछने योग्य हैं, और दूसरा वह है जिसके लिए अंतर है।
 
@@ -69,6 +69,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya and Brown]] ने परामर्श-शिक्षार्थियों के लिए GPT-4o को सिम्युलेटेड ग्राहक के रूप में उपयोग किया। नौ प्रतिलेख और एक चार-सदस्यीय फ़ोकस समूह पतला साक्ष्य है, पर पैटर्न विशिष्ट है: [[simulation|सिम्युलेटर]] ने प्रदर्शन-चिंता घटाई और आत्मविश्वास बनाया, जबकि ग्राहक जल्दी सहमत हो जाता था, कोई भावनात्मक बारीकी नहीं लाता और सांस्कृतिक रूप से तटस्थ रहता — ठीक वही प्रतिरोध और पहचान-गतिकी हटाता जिनका अभ्यास करने के लिए परामर्श-प्रशिक्षण मौजूद है।
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] ने 286 मनोविज्ञान विद्यार्थियों और मनोचिकित्सा-शिक्षार्थियों को छह डोमेनों पर मॉडल किया और प्रत्येक में तीन से चार गुप्त वर्ग पाए। कोई औसत शिक्षार्थी नहीं: उपेक्षा, सीखने की चिंता, नौकरी-चिंता और जोखिम-चिंता अलग-अलग प्रोफ़ाइलें बनाते हैं, और प्रोफ़ाइलें इस बात से भिन्न होती हैं कि उपकरण एक प्रतिपुष्टि-सहायक है या उपचार-सिफ़ारिशकर्ता।
+
+एक दूसरा सिमुलेटेड-क्लाइंट अध्ययन चिंता से मूल्यांकन की ओर बढ़ता है। [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez और González-Martín (2026)]] ने 21 अंतिम-वर्ष के विद्यार्थियों से एक LLM रोगी का साक्षात्कार कराकर कोलंबिया स्क्रीन स्कोर कराया: आत्मविश्वास बढ़ा, पर 38.1% ने रोगी को उच्च-जोखिम श्रेणी से नीचे रखा, और ट्रांसक्रिप्ट कोडिंग ने त्रुटियों को उन प्रश्नों में बाँटा जो कभी पूछे नहीं गए और उन प्रकटीकरणों में जो बाद में वापस लिए गए।
 
 ## मनोविज्ञान के विद्यार्थी क्या जानते, मानते और करते हैं
 

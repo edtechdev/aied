@@ -1,7 +1,7 @@
 ---
 title: 교육과정 설계
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:58:05-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -58,13 +58,17 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 **교육과정 매핑과 분석**은 AI를 활용해 기존 교육과정을 이해합니다. **[[ai-assisted-se-curriculum-syllabus-analysis-2026|Geng et al.]]**는 AI 지원 소프트웨어 공학 과정의 강의계획서 23개를 분석해 공통 주제 — [[prompt-engineering|프롬프트 엔지니어링]], AI를 활용한 코드 리뷰, [[ethics|윤리적 고려사항]] — 를 찾아내고, 도구 활용 능력과 기초 지식의 균형을 강조하는 설계 지침을 도출했습니다. **[[coursegraph-cs-course-comparison-2026|CourseGraph]]**는 계산적 방법을 적용해 여러 기관의 컴퓨터 과학 강좌 구조를 비교합니다.
 
+**범위는 강의계획서만이 아니라 도구 산출물의 속성일 수 있습니다.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]]는 응답 분산(response dispersion), 곧 AI 응답에 제시된 구성개념 가운데 해당 강좌가 아직 가르치지 않은 비중을 측정하고, 검색과 프롬프팅을 강좌 자료로 제한하여 이를 제시된 구성개념의 38%에서 7%로 줄였습니다. 따라서 교육과정 설계는 학생이 따르는 순서만이 아니라 조수가 지켜야 할 경계를 정하는 일도 포함합니다.
+
 가중치는 교육과정 분석이 보고하는 것을 바꿉니다. [[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath et al. (2026)]]은 GPT-o3-mini가 48개 평가 각각에 대해 일곱 가지 기업 역량 전반에 100%를 배분하도록 하여 전문가 가중치에 대해 Krippendorff's alpha 0.81에 이르렀으나, 기술 설명이 명시적으로 언급하지 않는 역량에서는 일치도가 음수(-0.19)로 돌아섰습니다.
 
 감사는 재설계의 전반부가 아니라 그 자체로 하나의 단계가 될 수 있습니다. [[rodafinos-llm-curriculum-audit-2026|Rodafinos (2026)]]는 프로그램 검토를 한 번의 회의 안에 들어맞는 네 개의 감사 프롬프트 — 교육과정 건강 점검, 사명 적합성 검사, 강좌별 역량 매핑, 성과 태깅 단계 — 로 배열하고, 이어서 채용 공고와 학문 기준으로부터 역량 매핑을 수행하며, 수정은 선택적인 세 번째 단계로 남겨 둡니다. 어떤 역량도 최소 두 개의 뒷받침 신호 없이는 핵심 우선순위가 되지 않으며, 이는 노동시장 조사가 교육과정을 결정하지 못하게 막습니다. 이 분리를 작동하게 만드는 것은 거버넌스 층위입니다. 실행 간에 일정하게 유지되는 Curriculum Evidence Pack, 버전·운영자·모형을 기록하는 프롬프트 로그, 반복 실행 점검, 그리고 승인 기구와 연결된 결정 로그가 있어, [[llm|LLM]] 산출물은 발견이 아니라 타임스탬프가 찍힌 산물로서 위원회 심의에 들어갑니다.
 
+[[chen-genai-competence-framework-engineering-curriculum-2025|Chen et al. (2025)]]는 개정 수준(amendment level)을 교육과정 변경의 단위로 제안합니다. 프로그램 검토 후 기존의 모든 모듈을 고·중·저 개정으로 분류하면, 교직원이 내용을 다시 쓸지, 기술 내용에 생성 AI 응용을 더할지, 아니면 내용은 그대로 두고 [[assessment|평가]]만 재설계할지가 정해집니다. 이 분류가 역량 진술을 작업 계획과 비용 추정으로 바꾸며, 저개정 모듈을 예외가 아니라 전형적 사례로 만듭니다. 다만 이는 제안에 그칩니다. 어떤 프로그램도 이를 실행하지 않았고, 논문은 결과를 보고하지 않습니다.
+
 **모듈 구조는 현재 내용보다 오래갑니다.** 분야가 검토 주기보다 빠르게 움직이는 패턴이 반복됩니다: [[ai-literacy|AI 리터러시]], 비판적 평가, 편향 탐지, [[ethics|윤리]]의 안정적 핵심을 두고, 전공별·지역에서 이용 가능한 도구 내용을 모듈로 붙여 6~12개월마다 재검토하는 것입니다([[bursic-ai-residency-education-curriculum-2026|Bursic 등(2026)]]). 대학원 [[medical-education|의학 교육]]이 제시된 사례지만 원칙은 일반화됩니다: 프로그램은 도구 교체에도 살아남는 역량에 헌신하고, 도구 특화 층위는 교체 일정을 잡습니다.
 
-**윤리 내용에는 인식만이 아니라 대처 프레임워크가 필요합니다.** AI 교육과정이 없는 학부생 584명에서, 역량은 윤리 인식을 높였고(β = 0.644), 그것은 불안을 높였습니다(β = 0.439). 문제가 어떻게 규제되는지 가르치지 않은 채 문제만 지목하면, 인식이 스트레스 요인이 됩니다([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 외(2026)]]).
+**윤리 내용에는 인식만이 아니라 대처 프레임워크가 필요합니다.** AI 교육과정이 없는 [[undergraduate-education|학부생]] 584명에서, 역량은 윤리 인식을 높였고(β = 0.644), 그것은 불안을 높였습니다(β = 0.439). 문제가 어떻게 규제되는지 가르치지 않은 채 문제만 지목하면, 인식이 스트레스 요인이 됩니다([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 외(2026)]]).
 
 **AI 리터러시 통합**은 여러 학문에 걸쳐 AI 역량을 내장합니다. **[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]**은 모든 연령과 교육 단계에 적용 가능한 단계적 AI 리터러시 프레임워크를 제공하며 2·3차 [[digital-divide|디지털 격차]]를 다룹니다. **[[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]]**는 AI 리터러시가 상호작용 양식을 통해 어떻게 발달하는지를 검토합니다. **[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]**는 AI 리터러시 교육과정 개발의 협력적 접근을 탐구하며 [[collaborative-learning|협력 학습]]과 연결됩니다.
 
@@ -101,6 +105,8 @@ K-12 [[machine-learning|머신러닝]] 활동 설계는 표면에 머물러 있�
 **교육과정 통합은 포장이 아니라 처치 그 자체다.** 사전 등록된 플랑드르 [[rct|시험]]은 2,440명의 중등학생을 학급 내에서 전통적 수업, 범용 [[conversational-ai|챗봇]], 또는 동일한 기반 모델로 금융 리터러시 모듈을 위해 구축한 챗봇에 무작위 배정했다. 범용 도구는 전통적 수업과 동등했고(−0.004 SD), 맞춤형 도구는 즉각적 학습을 0.126 SD 높였다. 이는 모듈 완료율을 13.2퍼센트포인트 끌어올림으로써 달성되었으며, 범용 도구는 아무것도 움직이지 못했다([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). 교육과정 설계자에게 이 결과는 ‘만들 것인가 살 것인가’라는 질문을 다시 틀 짓게 한다. 성과는 기반 모델이 아니라 연습, 피드백, 범위를 가르친 순서에 맞춘 데서 나왔다. 같은 연구는 완료를 주시해야 할 교육과정 설계 성과로 만든다. 표본 대부분이 모듈을 끝내지 못했고 학습 추정치는 그 결측 점수를 어떻게 다루는지에 달려 있기 때문이다.
 
 **통합 양식을 가르는 것은 사용 빈도가 아니라 정렬의 깊이입니다.** 경영 모듈 사례 17건에서 여섯 개는 생성 AI를 교수·학습·평가 전반에 체계적으로 내장했고(구성적), 아홉 개는 일관성 없이, 두 개는 산발적으로 그렇게 했습니다. 구성적 사례들이 가장 강한 참여, 역량, 교육과정 관련성 결과를 보고했습니다([[zhou-constructive-alignment-genai-business-2026|Zhou et al. (2026)]]).
+
+Schofield와 Zhou(2025)는 프로그램이 아니라 모듈을 위한 5단계 정렬 순서를 제안합니다. AI 사용을 동사·목적어·기준을 갖춘 의도된 학습 성과로 쓰고, 그것을 입증할 [[assessment|평가]]를 설계하고, 도구를 선택하고, 활동을 구축한 뒤, 점검합니다. 첫 단계가 논지를 떠받칩니다. 구성적 정렬은 구조만 제공할 뿐이며, [[ai-literacy|AI 리터러시]]가 무엇으로 구성되는지에 대해서는 침묵하기 때문입니다. 따라서 허용된 도구를 나열한 모듈은 성과가 아니라 허가를 기록한 것입니다. 점검은 나중에 덧붙이는 일이 아니라 하나의 단계로 제안되며, 모듈은 아직 존재하지 않는 프로그램 성과에 정렬할 수 없습니다([[schofield-rethinking-ai-integration-higher-education-2025|Schofield and Zhou, 2025]]).
 
 **비판적 검토 아래 놓인 구성적 정렬 조언.** 위의 출처들이 실천에서의 정렬을 보고하는 곳에서, [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]]는 지침 자체를 하나의 담론으로 읽습니다. 2022년 11월부터 2025년 4월까지 발표된 회색 문헌 14편 — 대부분 기관 페이지와 중앙에 자리한 [[educational-development|학습·교수 부서]]의 장들 — 에 대한 [[qualitative-research|비판적 담론 분석]]은 구성적 정렬이 효율성 문제로 제시되는 것을 발견했습니다. 생성 AI는 [[rubrics|루브릭]]을 작성하는 "효과적이고 효율한 방법", 과정을 "간소화하는" 것으로 의인화되어 "교육 전문가이자 조수", "스파링 파트너", "교수 설계에서의 지능형 조수"로 묘사되는 한편, 교직원은 "교과 내용 전문성"만 제공하고 도구가 "학습 목표 개발, 강좌 내용 구성 ... 및 강좌 구성요소 정렬의 중노동"을 떠맡았습니다. 복사·붙여넣기 프롬프트 요령과 번호가 매겨진 템플릿은 구성적 정렬을 표준화 가능한 산물로 규정하며 세 가지 실패 양식을 낳았습니다. 수행성(정렬된 것처럼만 보이는 정렬), 상황적·비판적 맥락의 지움, 그리고 정렬과 구성적 차원을 혼동하는 피상적 구성적 정렬입니다. 이들의 처방은 교육과정 설계 작업 흐름을 재배열합니다 — 교육자는 구성적 정렬의 어떤 부분도 위임하기 전에 그것을 지휘하고, 평가하고, 거부할 만큼 잘 이해해야 하며 — 도구는 지역 정책, 루브릭, 졸업 역량에 기반한 기관 [[rag|검색 증강]] 에이전트로 한정하고, [[educational-development|개발자]] 관계를 대체하지 않고 확장하는 "경계적 튜터" 역할을 둡니다.
 

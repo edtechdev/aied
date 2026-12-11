@@ -1,7 +1,7 @@
 ---
 title: Niewłaściwe korzystanie z SI i szkoda w uczeniu się (AI Misuse and Learning Harm)
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: '2026-11-14T08:32:58-05:00'
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:46-05:00'
-updated: '2026-12-01T17:08:46-05:00'
+updated: "2026-12-10T21:21:16-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -61,7 +61,7 @@ Podstawowa koncepcja, sformułowana w [[genai-performance-vs-learning|Yan i wsp.
 
 ## Zależność jako ścieżka do wypalenia
 
-Niewłaściwe korzystanie szkodzi nie tylko osiągnięciom. Badanie ankietowe 276 chińskich studentów studiów licencjackich
+Niewłaściwe korzystanie szkodzi nie tylko osiągnięciom. Badanie ankietowe 276 chińskich [[undergraduate-education|studentów studiów licencjackich]]
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang i wsp., 2026]]) modelowało zależność od SI jako mediator między
 ochronnymi zasobami uczącego się a wypaleniem w uczeniu się, i stwierdziło, że niosła cały efekt: [[self-efficacy|akademickie poczucie własnej skuteczności]]
 oraz, słabiej, wsparcie [[teacher-role|nauczyciela]] obniżały zależność od SI, która z kolei przewidywała wypalenie. Obie ścieżki pośrednie

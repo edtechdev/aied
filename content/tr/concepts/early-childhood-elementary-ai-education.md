@@ -1,7 +1,7 @@
 ---
 title: Erken Çocukluk Eğitimi
 created: "2026-10-14T07:20:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, computational-thinking]
 pedagogy: [well-being]
@@ -10,7 +10,7 @@ level: [k 12, preschool]
 confidence: high
 connected_resources: [ai-guidance-by-age]
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -92,11 +92,13 @@ Epistemik boşluk, erken fen eğitiminin ona en çok ihtiyaç duyduğu yerdedir.
 
 ## Gelişimsel ve eşitlik boyutları
 
-Küçük öğrenenler daha kırılgan oldukları ve YZ kullanımlarını daha zayıf öz düzenleyebildikleri için bu küme, **yetişkinlerce iskelelemeyi** (ebeveynler, vasiler ve öğretmenler), **yaşa uygun tasarımı** ve YZ, oyunun, keşfin ve çaba gerektiren öğrenmenin gelişimsel işini desteklemek yerine yerine geçerse [[cognitive-offloading|aşırı yüklenme]] ve [[well-being|zarar]] riskini vurgular. Eşitlik canlı bir kaygıdır: YZ’nin zenginleştirdiği erken öğrenmeye (ya da koruyucu yetişkin rehberliğine) erişim eşit dağılmamaktadır ve bu durum [[digital-divide|dijital uçurum]] ile [[equity-in-ai-education|eşitlik]] kavramlarına bağlanır. Kanıt tabanının büyük bölümü nedensel olmaktan çok keşfedici veya tasarıma dayalı olmaya devam etmektedir.
+Küçük öğrenenler daha kırılgan oldukları ve YZ kullanımlarını daha zayıf öz düzenleyebildikleri için bu küme, **yetişkinlerce iskelelemeyi** (ebeveynler, vasiler ve öğretmenler), **yaşa uygun tasarımı** ve YZ, oyunun, keşfin ve çaba gerektiren öğrenmenin gelişimsel işini desteklemek yerine geçerse [[cognitive-offloading|aşırı yüklenme]] ve [[well-being|zarar]] riskini vurgular. Eşitlik canlı bir kaygıdır: YZ’nin zenginleştirdiği erken öğrenmeye (ya da koruyucu yetişkin rehberliğine) erişim eşit dağılmamaktadır ve bu durum [[digital-divide|dijital uçurum]] ile [[equity-in-ai-education|eşitlik]] kavramlarına bağlanır. Kanıt tabanının büyük bölümü nedensel olmaktan çok keşfedici veya tasarıma dayalı olmaya devam etmektedir.
 
 Dört ülke karşılaştırması müfredat boşluğunu keskinleştirir: Japonya, Güney Kore ve Çin’in ulusal erken çocukluk kılavuzlarında hiçbir açık YZ okuryazarlığı atfı yoktur (Şangay’ın şehir düzeyi eylem planı tek istisnadır ve hiçbir öğrenme ilerlemesi belirtmez); Avustralya ise yalnızca sınırlı, eşitsiz bir hizalama gösterir — YZ ajanlarıyla etkileşimde en güçlü, insan–YZ ilişkilerini anlamada yok — YZ okuryazarlığını eve bırakır ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen ve ark. (2026)]]).
 
 Bu soruya ilişkin ilk nörogörüntüleme penceresi bir ihtiyatla gelmektedir: Manyetik rezonans cihazında ChatGPT ile beş dakikalık sözlü bir konuşma yürüten 6–7 yaşındaki çocuklar, eşleştirilmiş yaratıcılık puanlarında frontoparietal kontrol, belirginlik ve dorsal dikkat ağlarında yetişkinlerden daha zayıf ağ-içi bağlantı gösterdi; yetişkinlerde görülen yaratıcılık–bağlantı ilişkisinden de yoksundu. Bu yönetici işlevler birinci sınıfta hâlâ olgunlaşmadığından yazarlar, sonucu asgari yaş tartışmasıyla ilgili olarak okumaktadır; buna karşın çerçeveleme karışıklığını ve ChatGPT’siz bir kontrol grubunun yokluğunu, bulgunun ne ölçüde kesin sonuç doğurduğuna dair sınırlar olarak belirtmektedir ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus ve ark. (2026)]]).
+
+**Erken çocukluk ortamlarında üretken YZ, bir ofis yazılımı olarak geldi.** Yetmiş beş Avustralyalı eğitimci, [[generative-ai|üretken YZ]]’yi yönetim, planlama ve değerlendirme, aile iletişimi ve mesleki gelişim için kullandığını, hiçbirinin ise çocuklarla temas süresinde kullanmadığını bildirdi ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani ve ark., 2027]]). Fayda, belgeleme için zaman ve analitik iskelelemedir; maliyet ise kapsamla birikir: tek bir kullanım amacında çocuk mahremiyeti ve yapay ton, dört amaca çıkıldığında mesleki yabancılaşma ve veri yönetişimi kaygıları. Sınıf içi kullanımı varsayan bir sektör politikası yanlış kapıyı hedeflemiş olur.
 
 ## Yaygın yanlış anlamalar
 

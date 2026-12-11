@@ -1,12 +1,12 @@
 ---
 title: 混合研究法
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T20:03:56-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_of: concepts/mixed-methods-research
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -53,6 +53,9 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 - **プールを伴わない統合。** [[wang-reflective-ai-use-engagement-programming-2026|WangとZhao（2026年）]]は、調査（N = 131）、66のCritical Engagementテキストの人間によるコーディング、そしてプログラミングログ（N = 1,423）を調整します。それらは異なる標本から来ており、決して統合されることはありません。AIを含まない追跡の枝には、確証的なものではなく境界検定の役割が割り当てられています。すなわち、各方法に、並べて報告されるのではなく、異なる推論上の仕事が与えられているのです。
 - **デザインと評価。** [[genai-feedback-design-multisite-experiment|生成AIフィードバックデザインに関する多地点実験]]は、実験的な成果測定を、学習者からの定性的なフィードバックと組み合わせ、定量的な効果推定とデザインの指針を統合します。
 - **大規模試験の中の過程の証拠。** [[mata-sustaining-ai-enabled-student-support-2026|Mataら（2026年）]]は、システムの観察と管理者との討議を、8学期にわたる8,708人の学生の4年間のランダム化評価と対にさせました。この評価は0.05標準偏差の効果を検出する検出力を持ち、同じ研究が、[[conversational-ai|チャットボット]]プログラムを維持した組織的な条件を説明し、GPAと継続について密接に限定されたヌルを報告しています。
+
+- 層は、それが集められた比較を失うこともある。3つのキャンパスでの対応づけられた調査では、34人の職員と234人または235人の学生が10の並行項目に回答し、続いて33人の職員と121人の学生の自由記述が1つの主題分析にまとめられた。評定は役割ごとに比較できたが、語りは比較できなかった。両者の乖離——職員は学生より検出器を高く評定したが、どちらの役割の自由記述も検出器を支持しなかった——は解釈できないまま残された。統合には、[[qualitative-research|質的な層]]が、量的な層が比較するグループ変数を担うことが必要である（[[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]）。
+
 - **政策上の現象のトリアンギュレーション。** EdTechにおける学生プライバシーの先送りに関するある研究は、12件の半構造化インタビューを、2名のコーダーが評者間信頼性のために採点した48のプラットフォームの文書監査（平均Cohen's κ = 0.781）と対にさせています。インタビューを用いて、なぜプライバシーが先送りされるのかを説明し、監査を用いて、先送りが生み出す開示のパターンを示しています。これは収束的なデザインであり、どの方法だけでも主張を支えることはできませんでした（[[edtech-privacy-deferral-2026|Nair & Greenstadt、2026年]]）。
 
 ## 強みと限界

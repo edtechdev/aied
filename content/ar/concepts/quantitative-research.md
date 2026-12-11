@@ -1,8 +1,8 @@
 ---
 title: البحث الكمي
 created: "2026-10-12T18:45:00-04:00"
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-12-02T18:40:00-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
+updated: "2026-12-10T21:08:48-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]

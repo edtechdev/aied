@@ -1,9 +1,9 @@
 ---
 title: "خلاقیت (Creativity)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 translation_of: "concepts/creativity"
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [critical-thinking, design-thinking]
@@ -13,7 +13,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -43,6 +43,7 @@ ai_assist:
 - **تقویت:** AI می‌تواند به‌مثابه شریکی در تفکر واگرا عمل کند — طوفان فکری گزینه‌ها، تولید استدلال‌های مخالف، و عرضهٔ دیدگاه‌هایی که یادگیرنده ممکن است در نظر نگیرد. پیکربندی‌های [[agentic-ai|چندعاملی]] نقش‌تخصص‌یافته می‌توانند تنوع ایده‌ای را بازگردانند.
 
 - **مسئله‌سازی به‌مثابه تکلیف خلاقیت.** میان 154 دانشجو و معلم در شیلی، مکزیک و پرو، تنها 4.0% تا 10.1% از مسئله‌های نوشته‌شده به حداکثر شش سرنخ لازم رسیدند، و داوران LLM با انسان‌ها با کاپای وزنی درجه‌دوم بالاتر از 0.30 توافق کردند ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya و همکاران (2026)]]).
+- **جریان کار مالکیت را تعیین می‌کند.** در آزمایشی تصادفی‌شده با 380 شرکت‌کننده در ترانه‌سرایی، شرکت‌کنندگانی که تصمیم‌های عاطفی و شعری را خودشان نگه داشتند مالکیت روانی و اصالت بیانی قوی‌تری گزارش کردند و توضیح‌های نوشتهٔ خودشان دربارهٔ ترانه‌ها عمیق‌تر بود ([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang، 2026]]).
 - **وجه با مرحلهٔ خلاق هم‌خوان است.** در یک آزمایش ۲ × ۲ با 120 دانشجوی هنر و طراحی، AI متنی در مرحلهٔ واگرایی در عملکرد خلاق واگرا از AI تصویرساز پیشی گرفت (تفاوت میانگین 0.823، p تعدیل‌شدهٔ Holm < 0.001) ([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]). برتری تصویرسازی در همگرایی پس از تصحیح Holm پایدار نماند (p تعدیل‌شده = 0.052)، و هیچ توالی — از جمله متن‌به‌تصویر — در عملکرد خلاق نهایی از گزینه‌های دیگر پیشی نگرفت. بهره‌های سطح مرحله به محصول برتر جمع نمی‌شدند.
 - **خطر همگن‌سازی:** یاری یک مدل واحد می‌تواند تنوع ایده‌ها را میان دانشجویان کاهش دهد، چون همان مدل خروجی‌های همگرا تولید می‌کند. این تهدیدی مستقیم برای خلاقیت در [[writing-education|آموزش نوشتار]] و [[design-education|آموزش طراحی]] است.
 - **همگن‌سازی ویژگی استقرار است، نه کمک AI به‌مثابه چنین.** در یک آزمایش نوشتاری با 247 شرکت‌کننده، کمک یک‌مدلی و دومدلی هر دو کیفیت مقاله را بالا برد (Δ = 0.332 و 0.234 در برابر کنترل)، اما تنها شرط دومدلی تنوع ایده در میان شرکت‌کنندگان را به خط پایه بازگرداند ([[multi-agent-llm-social-learning|Kumar و همکاران (2026)]]). خروجی‌های همگرای مورد بحث توسط *یک* مدلِ استفاده‌شده توسط همه تولید می‌شوند، پس اهرم طراحی شمار و تمایز دستیارها است نه حضور AI.

@@ -1,7 +1,7 @@
 ---
 title: AI 사용 및 공개 진술
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:37:53-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -53,8 +53,11 @@ AI 사용 선언은 학생이 어떤 과제에서 생성형 AI를 썼는지, 어
 
 공개는 AI 지원 작업을 *가시적으로* 만들어 따라서 통치 가능하게 하는 메커니즘입니다 — [[academic-integrity|학문적 진실성]]의 대응물이자 학생과 교수 사이의 [[trust|신뢰]]의 전제 조건입니다. AI 사용에 대한 투명성이 없으면 교육자는 정당한 지원과 부정행위를 구별하거나 [[feedback|피드백]]를 보정하거나 형평성의 격차를 탐지할 수 없습니다. 그러나 연구는 공개가 또한 **[[affective-computing|정서적]]이고 사회적인 과정**이지 정책의 문제만이 아님을 보여 줍니다.
 
+언어 교사 교육에서 다른 축이 나옵니다. 여기서 질문은 사용이 선언되었는지가 아니라 생성된 형식이 검토 가능하게 제시되었는지입니다. Tafazoli와 Stockwell(2026)은 기여가 가시적으로 남아 수정에 열려 있는 공적 생성성(public generativity)과, 생성된 형식이 책임 있는 공개 없이 학습자의 중대한 추론을 조용히 대체하는 은폐된 생성성(hidden generativity)을 구별합니다([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli & Stockwell, 2026]]). 그들은 이것을 프라이버시 및 허가와 의도적으로 분리합니다. 사적 초안 작성은 발달적일 수 있고, 산출물이 심문 없이 수용될 때 교실은 은폐된 생성성을 품을 수 있습니다. 이렇게 읽으면 선언은 책임의 증거이지 책임 그 자체가 아닙니다.
+
 ## 연구가 보여 주는 것
 
+- **가치와 과소 보고는 공존합니다.** La Trobe 설문에서 응답자 50명 중 64%가 AI 사용을 선언하는 것에서 가치를 보았고 55명 중 60%가 그것이 성찰을 촉발했다고 말했지만, 50명 중 38%는 과소 보고를 인정했습니다([[ai-declarations-education-scoping-2026|Bellamy, Ross & Harris, 2026]]).
 - **공개는 드물고 불안에 의해 이끌립니다.** 연구 전반에 걸쳐 대부분의 학생은 AI 사용을 교수에게 공개하지 않습니다. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov 외(2026)]]는 경제학 학생의 약 34%만이 AI 사용을 인정했으며 공개는 더 드물어, "처벌 불안"에 의해 이끌어진다는 것을 발견했습니다. [[vetter-hidden-cost-disclosure-genai-2026|Vetter 외(2026)]]는 학생의 66%가 공개를 전혀 또는 거의 하지 않았으며, 학문적 제재에 대한 두려움이 가장 큰 이유라는 것을 발견했습니다. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves(2025)]]는 킹스 [[business-education|비즈니스 스쿨]]의 의무적 선언에 대한 **74%의 미준수**를 기록했습니다.
 - **모호하고 처벌적인 정책이 은폐를 이끕니다.** AI 사용 정책이 불분명하거나 집행되지 않거나 금지적일 때, 학생은 참여하기보다 사용을 숨깁니다. "특정 상황에서의 제한적 사용" 정책이 공개를 가장 잘 예측하며, "허용되지 않음" 또는 "인지하지 못함" 정책은 은폐를 예측합니다. 명확하고 일관되며 협력적인 정책이 반복적으로 요구됩니다.
 - **제재만이 아니라 의무입니다.** 같은 의도를 지닌 두 규칙이 공개와 은폐를 갈라놓습니다. [[mehreen-genai-policy-wording-2026|Mehreen 외(2026)]]는 부정직 틀짓기가 학생의 사용 은폐와 연관된 반면, 부정확한 산출물에 대해 학생에게 책임을 지우는 것은 주인의식과 투명성과 연관된다는 것을 발견했습니다.
@@ -70,7 +73,9 @@ AI 사용 선언은 학생이 어떤 과제에서 생성형 AI를 썼는지, 어
 
 그 규모는 기록되어 있습니다. 미국 공공정책 석사 프로그램에 대한 지원 7,462건에 걸쳐, 서명된 AI 금지 확약서는 2025년 지원자의 56.1%가 상업적 탐지기가 주로 AI가 쓴 것으로 분류한 에세이 한 편을 제출하는 것을 막지 못했으며, 표시된 에세이 한 편마다 입학 확률이 1.5퍼센트포인트에서 2.6퍼센트포인트 낮은 것과 연관되었습니다([[ai-written-admissions-essays-penalized-2026|Isley, Gaebler와 Goel(2026)]]).
 
-[[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed와 Temimi(2026)]]의 모형화 작업은 공개가 작동하는 조건을 희망이 아니라 설계 기준으로 제시합니다. 공개된 사용은 [[academic-integrity|정직의 비용]]이 그것이 사들이는 억제력 아래에 머무를 때에만 숨겨진 사용을 이깁니다. 그 한계는 탐지의 신빙성과 함께 높아지므로, 탐지와 공개의 안전성은 서로를 강화합니다 — 그러나 표시될 위험이 정직한 응답과 부정직한 응답에 똑같이 떨어질 때에만, 이 경우 정직은 비교우위를 갖춘 보호를 유지합니다. 그들의 설계 함의는 직접적입니다. 선언된 AI 사용을 자백이 아니라 맥락으로 다루어, 감시가 가장 강한 환경에서 바로 정직의 비용을 낮게 유지하고, 공개를 시인이 아니라 [[evaluative-judgment|평가적 판단]]의 표시로 읽는 것입니다. 허용과 공개는 별개의 지렛대입니다 — 허용은 허용되는 사용의 형식적 경계를 바꾸고, 공개는 가시성을 바꿉니다 — 하나에서의 성공은 다른 것에 대해 아무것도 말해 주지 않습니다.
+[[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed와 Temimi(2026)]]의 모형화 작업은 공개가 작동하는 조건을 희망이 아니라 설계 기준으로 제시합니다. 공개된 사용은 [[academic-integrity|정직의 비용]]이 그것이 사들이는 억제력 아래에 머무를 때에만 숨겨진 사용을 이깁니다. 그 한계는 탐지의 신빙성과 함께 높아지므로, 탐지와 공개의 안전성은 서로를 강화합니다 — 그러나 표시될 위험이 정직한 응답과 부정직한 응답에 똑같이 떨어질 때에만, 이 경우 정직은 비교우위를 갖춘 보호를 유지합니다. 그들의 설계 함의는 직접적입니다. 선언된 AI 사용을 자백이 아니라 맥락으로 다루어, 감시가 가장 강한 환경에서 바로 정직의 비용을 낮게 유지하고, 공개를 인정이 아니라 [[evaluative-judgment|평가적 판단]]의 표시로 읽는 것입니다. 허용과 공개는 별개의 지렛대입니다 — 허용은 허용되는 사용의 형식적 경계를 바꾸고, 공개는 가시성을 바꿉니다 — 하나에서의 성공은 다른 것에 대해 아무것도 말해 주지 않습니다.
+
+순서는 두 지렛대 설명이 빠뜨린 세 번째 지렛대입니다. Khan과 동료들이 여러 교수 학기에 걸쳐 다듬은 학생 지침은 승인을 먼저 둡니다. 1단계는 "교수자와 상의하라"이며, 생성형 AI는 교수자가 명시적으로 승인한 곳에서만 허용되므로, 나중에 이루어지는 선언은 승인되지 않은 일을 고백하는 것이 아니라 승인된 계획을 기록합니다. 사용 전에 묻는 것은 학생이 아직 선택할 수 있을 때 정직의 비용을 낮추며, 이는 공개를 은폐보다 가치 있게 만드는 기준의 사전적 형태이고, 학생이 AI로 작업한 뒤 정책을 읽고 공개 여부를 결정하는 순서를 미리 차단합니다([[khan-student-guide-responsible-genai-2026|Khan 외, 2026]]).
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi(2026)]]는 공개 효과 자체에 대한 암시적인 시험을 제공합니다. 같은 강좌가 눈을 가린 연구(AlGhamdi 2024)와 투명한 연구를 운영했으며, 투명한 집단만이 AI의 역할을 명시적으로 경계짓고 평가적 권위에 의문을 제기했습니다. 집단과 연도가 다르므로 저자들은 그 대비를 인과적이기보다 암시적인 것으로 부르지만, 공개가 고지 사항이 아니라 교수적 프롬프트로 작동하여 피드백을 당연시되는 행위에서 성찰의 대상으로 변형시켰으며, 이탈이나 저항의 징후는 없었다고 주장합니다.
 
@@ -89,6 +94,7 @@ AI 사용 선언은 학생이 어떤 과제에서 생성형 AI를 썼는지, 어
 - **신뢰를 쌓도록 교수진을 훈련하십시오, 탐지에 의존하지 말고.** 공개 다음에 고발이 뒤따라서는 안 됩니다. 교수진은 신뢰할 수 없는 AI 탐지기에 기대기보다 신뢰를 쌓는 대화를 배워야 합니다.
 - **형평성을 위해 설계하십시오.** 학문 분야, 언어 지위, 학생 배경에 걸친 공개의 차이에 주목하고, 이미 소외된 학습자에게 고르지 않은 부담을 지우는 메커니즘을 피하십시오.
 - **공개는 반대 방향으로도 흐릅니다.** 이곳의 모든 페이지는 공개를 학생의 의무로 다루지만, [[wu-lam-genai-writing-assessment-professors-2026|Wu와 Lam(2026)]]이 인터뷰한 글쓰기 교수들은 그 거울상을 요구했습니다. 도구가 학생의 작업을 평가하는 데 언제 어떻게 쓰이는지를 학생에게 알리고, 작업이 업로드되기 전에 동의를 구해야 한다는 것입니다. 학생의 사용을 읽을 수 있게 만드는 같은 투명성이 기관의 평가 실천을 학생에게 읽을 수 있게 만듭니다.
+- 두 번째 거울은 원고 수준에 있습니다. 여기서 공개하는 사람은 저자이고 규칙을 지키는 이는 게재지입니다. 2026년 미생물학 교육 논평의 저자 세 명은 단계적 순서로 ChatGPT(GPT-5.5)를 프롬프트하고, 플랫폼과 버전, 그것이 수행한 세 가지 역할 — 문헌 종합, 초안 작성, 언어 다듬기 — 을 밝히며, 모든 내용을 저자들이 검토하고 검증하고 승인했으며 전적인 책임을 진다고 밝히는 선언을 발표했습니다. 역할 수준의 세분성은 독자가 지원의 범위를 판단하게 하며, 상한은 게재지에 속합니다. 저자가 어디까지 갈 수 있는지는 저널이나 출판사의 정책에 달려 있어, 같은 원고가 한 매체에서는 수용되고 다른 매체에서는 그렇지 않을 수 있습니다([[academic-integrity|학문적 진실성]]) ([[ling-human-authors-reflections-scholarly-writing-ai-2026|Ling 외, 2026]]).
 
 ## 연결
 

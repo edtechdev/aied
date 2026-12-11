@@ -1,7 +1,7 @@
 ---
 title: Autoavaliação
 created: "2026-09-21T11:21:57-04:00"
-updated: "2026-11-29T16:05:24-05:00"
+updated: "2026-12-10T21:35:57-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -54,7 +54,7 @@ Ambas importam em um [[assessment|design de avaliação]] da era da IA, e import
 
 As práticas que caem sob esse título são familiares: autoatribuição de nota contra uma rubrica, autorrevisão de um rascunho antes da submissão, autoverificação de soluções de problemas, [[reflection|prompts reflexivos]] perguntando o que um aprendiz faria diferente, e tarefas de predição em que um estudante estima seu desempenho e depois compara. Seu propósito é desenvolvimental. Um estudante que revisa seu próprio rascunho contra critérios está ensaiando a avaliação que a revisão por pares e o feedback do instrutor também treinam, e está construindo o padrão interno que usará quando ninguém estiver observando.
 
-A evidência de que a técnica funciona, e sobre qual versão funciona, vem principalmente da escrita e da pesquisa em aprendizagem autorregulada. Em um estudo comparativo de literacia de feedback, graduandos do primeiro ano (N = 118 na China, 56 em um grupo GenAI e 62 em um grupo de pares) trabalharam em três ciclos de autoavaliação ao longo de um semestre. A vantagem do grupo GenAI sobre o grupo de pares foi pequena, apenas 0,17 pontos de escala (eta quadrado parcial = 0,03), e a conclusão prática do estudo é a que recorre: a autoavaliação precisa de suporte. Rubricas pré-treinadas, diretrizes de prompt e planilhas de trabalho são o que separa um ciclo de autoavaliação que constrói [[feedback-literacy|literacia de feedback]] de um que produz [[cognitive-offloading|descarga cognitiva]].
+A evidência de que a técnica funciona, e sobre qual versão funciona, vem principalmente da escrita e da pesquisa em aprendizagem autorregulada. Em um estudo comparativo de literacia de feedback, [[undergraduate-education|graduandos]] do primeiro ano (N = 118 na China, 56 em um grupo GenAI e 62 em um grupo de pares) trabalharam em três ciclos de autoavaliação ao longo de um semestre. A vantagem do grupo GenAI sobre o grupo de pares foi pequena, apenas 0,17 pontos de escala (eta quadrado parcial = 0,03), e a conclusão prática do estudo é a que recorre: a autoavaliação precisa de suporte. Rubricas pré-treinadas, diretrizes de prompt e planilhas de trabalho são o que separa um ciclo de autoavaliação que constrói [[feedback-literacy|literacia de feedback]] de um que produz [[cognitive-offloading|descarga cognitiva]].
 
 A autoavaliação também é onde o ciclo da [[self-regulated-learning|aprendizagem autorregulada]] se torna visível como uma habilidade, e não como uma disposição. Em um estudo de graduação em estatística, estudantes que receberam treinamento explícito em suporte focado no raciocínio (dicas por passos e prompts de verificação) tiveram melhor desempenho em uma tarefa posterior tentada sem assistência de modelo e mostraram melhor calibragem da autoavaliação do que estudantes que se apoiaram no modelo de forma acrítica. A parte interessante é a segunda medida: as estimativas do grupo treinado sobre sua própria compreensão se alinharam melhor com o que eles realmente conseguiam fazer. Uma técnica voltada à reflexão mudou uma propriedade de medição do aprendiz.
 

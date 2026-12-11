@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 비디오
 created: "2026-09-05T01:05:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T20:03:46-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -9,7 +9,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -45,7 +45,7 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 - **AI가 생성하고 개인화하는 수업용 비디오.** 핵심적인 흐름 가운데 하나는 학생들이 AI가 만든 비디오를 받아들이는지, 그리고 그것이 인간이 녹화한 콘텐츠와 어떻게 비교되는지를 묻습니다. [[ai-generated-instructional-videos-computing-ed|컴퓨팅 교육에서의 학생 설문]]은 AI 생성 수업용 비디오에 대한 인식과 선호를 살핍니다. 대규모 현장 배포에서 [[personalized-ai-generated-videos-preference-2026|Tomlinson et al.(2026)]]는 학생들이 개인화되지 않은 인간 녹화 강의보다 AI가 생성한 *개인화된* 비디오를 선호한다는 것을 발견했습니다. 이 선호에서는 개인화 효과가 인간 진행자에게 부여되는 가치를 앞질렀습니다. [[ai-video-dual-gatekeeping-2026|이중 게이트키핑 연구]]는 AI 비디오 제작의 두 단계에 걸친 교수자 감독("게이트키핑")이 어떻게 더 교수법적으로 토대를 둔 출력을 산출하는지를 보여주며, [[human-in-the-loop-ai|휴먼 인 더 루프]] 설계와 연결됩니다.
 - **적응적이고 구조화된 비디오 생성.** [[courseblueprint-adaptive-video-generation|CourseBlueprint]]는 교육과정 말뭉치에 토대를 두고 적응적 교수법 비디오를 생성하는 구조화된 파이프라인을 제공하며, 효과적인 AI 비디오를 이끄는 것이 명시적인 교수법 구조 — [[ai-literacy|AI 유창성]]만이 아님 — 임을 보여줍니다. [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]]는 전체 강의 규모에서 같은 논리를 적용합니다. 대학원 강의 31개로부터 의료, 금융, 에너지, 일반 청중을 위한 비디오 209개를 생성했고, 분야가 부합하는 전문가 25명이 그 가운데 92개를 평가하여 87%를 "표준 MOOC 강의의 질"이라 쓰인 중간점 이상에 두었으며(5점 만점에 평균 3.42), 분당 API 비용은 약 \$0.22이었습니다. 음성, 슬라이드 타이밍, 레이아웃이 반복되는 결함이었습니다.
-- **더 나은 렌더보다 나은 것은 학습 루프입니다.** [[pivot-generative-video-tutors-stem-2026|Ma et al.(2026)]]는 각 비디오를 목표, 선수 지식 활성화, 풀이된 예시, 진단 탐사의 스토리보드로 계획하고, 비디오의 예시를 피하는 퀴즈와 각 오답 선택지에 대한 보정 학습을 짝지었습니다. 32명의 교수자 가운데 96.9%가 그 루프가 단독 비디오보다 더 효과적이라고 판단했습니다.
+- **더 나은 렌더보다 나은 것은 학습 루프입니다.** [[pivot-generative-video-tutors-stem-2026|Ma et al.(2026)]]는 각 비디오를 목표, 선수 지식 활성화, [[worked-examples|풀이된 예시]], 진단 탐사의 스토리보드로 계획하고, 비디오의 예시를 피하는 퀴즈와 각 오답 선택지에 대한 보정 학습을 짝지었습니다. 32명의 교수자 가운데 96.9%가 그 루프가 단독 비디오보다 더 효과적이라고 판단했습니다.
 - **비디오 학습 분석과 주의.** 비디오에 계측을 도입하면 학습자가 어떻게 참여하는지가 드러납니다. [[engagement-assessment-video|비디오 학습에서의 참여 평가]]와 [[savvy-student-attention-video-learning|SAVVY]]는 비디오 기반 학습 중 학생의 주의를 시각화하여 [[learning-analytics|학습 분석]], [[self-regulated-learning|자기조절]], 그리고 무관심에 대한 조기 경고를 뒷받침합니다. 분절 작업(예: [[adhd-video-segmentation-computing-education|시간적 비디오 분절]])은 비디오를 개인차에 맞춥니다.
 
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou, Kang and Nguyen(2026)]]은 GAIVA에서 MLLM 전사 단계와 텍스트 전용 LLM 코딩 단계를 짝지어 교실 비디오 분석에 인간 수준의 신뢰도를 부여합니다. 역할 배정 프롬프트가 가장 균형 잡힌 전사본을 산출했고(정확도 M = 3.24, 완전성 M = 3.86), 평가자 이중 코딩은 0.89에서 0.99의 ICC에 도달했으며, GPT-4o의 전사본 기반 코딩은 협력적 협업에서 κ = 0.91로 인간 간 κ = 0.83을 웃돌았습니다.
@@ -65,6 +65,8 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 ## 설계, 윤리, 그리고 측정
 
 효과적인 AI 비디오를 생산하려면 교수법적 구조와 인간의 감독이 필요하며, 그것은 별개의 우려를 제기합니다. AI 진행자는 불편감이나 불신을 불러일으킬 수 있습니다("불쾌한 골짜기"). 생성 비디오는 학습자가 잡아내지 못할 수 있는 사실적 부정확성의 위험이 있습니다. 개인화를 확장하려면 학습자 속성을 수집하거나 추론해야 하며, 그에 따른 [[privacy|프라이버시]], 편향, [[governance|AI 거버넌스]] 우려가 따릅니다. 그리고 학습자 가운데 일부는 AI 생성 교수를 원칙적인 이유로(환경 영향, 노동, 자동화, [[academic-integrity|학문적 진실성]]) 거부합니다. 측정 또한 혼란 속에 있습니다. 많은 증거가 객관적 학습 성과가 아니라 표명된 선호와 지각된 가치에 놓여 있으므로, 선호 데이터는 (종종 곧 도래할) 성과 데이터와 나란히 읽혀야 합니다.
+
+교사용 도구는 학생용 도구로 시작해 누가 시험했는지에 따라 바뀔 수 있습니다. [[christensen-reveal-ai-educational-video-2026|Christensen과 동료들]]은 선별된 비디오를 학생들에게 보여 주는 추천기를 만들려 했으나, 교육자 포커스 그룹 6회, 자문 위원회, 두 차례 프로토타입 라운드를 거치며 교사 주도 검색과 전반 토론으로 옮겨 갔습니다. 같은 교육자들은 시스템이 생성한 품질 점수를 동료의 판단보다 낮게 평가했는데, 이것이 모든 비디오 추천 설계가 물려받는 제약입니다. 클립을 심사하는 교사는 그것이 왜 그 수업에 맞는지를 알아야 하고, 모형의 평점은 그 이유를 제공하지 않습니다.
 
 ## 실천을 위한 함의
 

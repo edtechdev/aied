@@ -1,14 +1,14 @@
 ---
 title: 構成主義
 created: "2026-10-10T21:53:11-04:00"
-updated: "2026-11-29T15:58:54-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -123,4 +123,4 @@ connected_resources: [vibes-diy]
 
 - **「どんな問いをしたかを見れば、構成主義的な授業かどうかが分かる。」** DeBERTa 分類器は、**事実を伝達する知識伝達型の問いを 96.67% の精度で分類しましたが、促進者の問いは 78.79% しか分類できず**、**どのモデルも二つの高次の役割を取り違えました**。最も重要な構成概念こそ、自動検出が最も苦手とするものなのです。
 - **「授業の表面的な特徴が、その教授法を明らかにする。」** 分類器の失敗は実装の細部ではありません。促進者と構成主義者の役割が難しいのは、まさにそれらが、学習者の思考に対して教師が何をするかによって定義されるからであり、その関係は問いのテキストだけからは復元できないのです。
-- **「構成主義とは、教師が説明しないことである。」** この理論は、学習が経験からの学習者自身の構築にあると位置づけるものであり、直接教授と両立します。それを「教えないこと」の禁止とみなすのは、理論と、worked example に関する証拠の双方を読み違えています。
+- **「構成主義とは、教師が説明しないことである。」** この理論は、学習が経験からの学習者自身の構築にあると位置づけるものであり、直接教授と両立します。それを「教えないこと」の禁止とみなすのは、理論と、[[worked-examples|例題]]に関する証拠の双方を読み違えています。

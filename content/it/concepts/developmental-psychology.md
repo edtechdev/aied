@@ -1,7 +1,7 @@
 ---
 title: Psicologia dello sviluppo
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T20:00:06-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026]
@@ -36,7 +36,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 La psicologia dello sviluppo si trova sotto diversi concetti vicini senza essere nessuno di essi. La [[cognitive-psychology|psicologia cognitiva]] spiega i meccanismi (memoria di lavoro, carico, bias, recupero) ma non dice nulla su come quei meccanismi cambino con l'età. L'[[early-childhood-elementary-ai-education|educazione della prima infanzia]] è una pagina di livello: copre la scuola dell'infanzia e la primaria come contesti, e la sua nota di ambito dice esplicitamente che le sue preoccupazioni sono specificamente evolutive senza fornire la descrizione evolutiva. I [[parents-and-families|genitori e le famiglie]] coprono la casa come contesto. Ciò che nessuno di essi fa è trattare lo sviluppo stesso come quadro esplicativo: la ragione per cui una progettazione adatta a una fascia d'età fallisce in un'altra, e la ragione per cui le affermazioni sugli effetti a lungo termine su una mente in sviluppo sono così difficili da avanzare.
 
-Quel quadro conta di più nell'educazione con l'IA che nella maggior parte dei campi, perché gli strumenti di IA vengono tipicamente valutati su adulti e poi diffusi verso il basso. Un chatbot testato con undergraduate arriva a un dodicenne attraverso una licenza scolastica; un'app di generazione di storie pensata per i primi lettori arriva in classe; i giocattoli IA entrano nel gioco prima che qualcuno si chieda cosa fanno al gioco. Le revisioni continuano a giungere alla stessa conclusione da direzioni diverse: l'evidenza evolutiva è sottile, i meccanismi sono plausibili e le linee guida si scrivono prima della ricerca.
+Quel quadro conta di più nell'educazione con l'IA che nella maggior parte dei campi, perché gli strumenti di IA vengono tipicamente valutati su adulti e poi diffusi verso il basso. Un chatbot testato con [[undergraduate-education|studenti universitari]] arriva a un dodicenne attraverso una licenza scolastica; un'app di generazione di storie pensata per i primi lettori arriva in classe; i giocattoli IA entrano nel gioco prima che qualcuno si chieda cosa fanno al gioco. Le revisioni continuano a giungere alla stessa conclusione da direzioni diverse: l'evidenza evolutiva è sottile, i meccanismi sono plausibili e le linee guida si scrivono prima della ricerca.
 
 ## Stadi e capacità come vincoli di progettazione
 
@@ -49,6 +49,8 @@ Il rischio di tutti questi schemi è che le fasce diventino proxy grossolani. Un
 ## La funzione esecutiva come costrutto operativo
 
 Lì dove l'evidenza diventa specifica sul meccanismo, di solito approda sulla funzione esecutiva: i processi che pianificano, inibiscono, cambiano e mantengono l'informazione abbastanza a lungo per usarla. La domanda evolutiva è quali di questi processi uno strumento sostenuto, e se il sostegno sopravvive allo strumento. La separazione tra compensazione, impalcatura e sviluppo di Vasileiou e colleghi è la formulazione più netta della distinzione, e la descrizione di Klarin sulla dipendenza adolescenziale nomina la modalità di fallimento: le capacità che vengono spostate sono ancora in formazione. Il costrutto, la sua misurazione e l'evidenza sulla dipendenza hanno ora una pagina propria, la [[executive-function|funzione esecutiva]].
+
+Se un chatbot sviluppi una capacità o si limiti a supportarla è in gran parte irrisolto: tra gli studi che una revisione ha trattenuto sull'addestramento della funzione esecutiva tramite chatbot, quasi tutti misuravano guadagni immediati o sul compito addestrato, e il follow-up più lungo condotto da uno di essi durava un mese ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). Un guadagno misurato alla fine dell'addestramento non può separare una capacità sviluppata da una prestazione ben sostenuta.
 
 ## L'adolescenza come caso distinto
 

@@ -1,7 +1,7 @@
 ---
 title: Valutazione automatizzata dei saggi
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T20:17:32-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,7 +10,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -97,6 +97,10 @@ L'AES si colloca all'intersezione tra [[automated-assessment|valutazione automat
 Anche i sistemi aperti fanno parte di questo quadro: AiAWE valuta saggi argomentativi con una Gemma-3-27B-it adattata tramite LoRA, raggiungendo QWK 0,828 e concordanza entro ±0,5 dal punteggio umano sul 90,56% di 360 saggi di valutazione — e riporta che la scala del modello non prediceva in modo affidabile la prestazione a valle sotto adattamento LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **«Il modello promptato che concorda meglio è il correttore di saggi più forte.»** Su ASAP 2.0 la concordanza pubblicata tra i due valutatori esperti è **κ 0,745**, e nessuna stima puntuale di un modello promptato la raggiungeva: i 22 andavano da **0,155** a **0,727**, e per **18** l'intero intervallo restava sotto. Un correttore DeBERTa fine-tuned raggiungeva **0,809** e una regola che conta solo la lunghezza del saggio raggiungeva **0,636**, sopra **16 dei 22** modelli, sebbene ogni modello mantenesse una concordanza oltre la lunghezza. [[porcaro-ai-grading-benchmark-2026|La baseline da battere è il correttore addestrato, non il modello di turno]].
+
+## Evidenze recenti
+
+Uno studio di misurazione del 2026 ha inserito Microsoft Copilot come valutatore accanto a dieci umani su 100 saggi di ragionamento etico. La severità di Copilot (+0,73 logit) cadeva nell'intervallo umano e la sua scala di valutazione era ordinata, ma la concordanza esatta con le coppie umane crollava sui criteri analitici (B = 0,15, C = 0,19, D = 0,28) anche mentre l'alfa saliva su quegli stessi criteri (per esempio da 0,85 a 0,90). La separazione a livello di criterio sostiene un uso supplementare per le dimensioni strutturate della rubrica e il giudizio umano per quelle interpretative. Si veda [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Idee sbagliate comuni
 

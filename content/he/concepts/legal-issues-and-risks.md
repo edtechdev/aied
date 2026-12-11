@@ -1,7 +1,7 @@
 ---
 title: בעיות משפטיות וסיכונים
 created: "2026-10-12T19:00:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:43:07-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 ### מעבר לשער הקמפוס
 
-לתוכניות מקצועיות החשיפה אינה מסתיימת בסיום הלימודים. Gutowski and Hurley רושמים שכללי ההתנהגות המקצועיים המחייבים עורכי-דין העוסקים בעיסוקם — חובת המיומנות הטכנולוגית, סודיות, פיקוח על אחרים המשתמשים בכלים, גילוי-לב כבוד בית-המשפט — כבר מצורפים לשימוש ב-AI, וש[[hallucination-risk|סמכות מוזהת]] הובילה לסנקציות על פרקטיקים שהגישו תיקים בדויים. אותה לוגיקת העברה חלה בכל מקום שבו רישיון, רישום או חובה סטטוטורית עוקבים אחר הבוגר, וזו הסבה שעמודי התחום של [[legal-education|חינוך משפטי]] ו[[medical-education|מקצועות הבריאות]] שייכים לצד זה.
+ל[[professions-education|תוכניות מקצועיות]] החשיפה אינה מסתיימת בסיום הלימודים. Gutowski and Hurley רושמים שכללי ההתנהגות המקצועיים המחייבים עורכי-דין העוסקים בעיסוקם — חובת המיומנות הטכנולוגית, סודיות, פיקוח על אחרים המשתמשים בכלים, גילוי-לב כבוד בית-המשפט — כבר מצורפים לשימוש ב-AI, וש[[hallucination-risk|סמכות מוזהת]] הובילה לסנקציות על פרקטיקים שהגישו תיקים בדויים. אותה לוגיקת העברה חלה בכל מקום שבו רישיון, רישום או חובה סטטוטורית עוקבים אחר הבוגר, וזו הסבה שעמודי התחום של [[legal-education|חינוך משפטי]] ו[[medical-education|מקצועות הבריאות]] שייכים לצד זה.
 
 ## שאלות פתוחות
 

@@ -1,7 +1,7 @@
 ---
 title: חינוך למוזיקה
 created: "2026-11-16T20:55:00-05:00"
-updated: "2026-11-23T15:00:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -12,7 +12,7 @@ level: [k 12, higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -59,7 +59,9 @@ connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedba
 
 ## מעורבות, מוטיבציה והכיתה
 
-מחקרי כיתה מתקבצים סביב מוטיבציה ולא סביב הישג. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang ו-Tang (2026)]] סקרו 850 סטודנטים למוזיקה לתאר ראשון בארבע אוניברסיטאות סיניות חמש פעמים לאורך סמסטר ומידלו מעורבות כיתתית, זרימה ואינטליגנציה רגשית מוזיקלית מודפסת עצמית כתהליכי צמיחה מקבילים, וזה העיצוב החזק ביותר באשכול ועדיין דיווח-עצמי. [[chatgpt-music-education-junior-high-2026|Weng ו-Chiang (2026)]] שאלו את 508 תלמידי חטיבת ביניים בטייוואן מה עיצב את גישתם ל-ChatGPT ללמידת מילות שיר, וחיברו את Sense, Feel, Think, Act ו-Relate של שיווק חווייתי ל[[technology-acceptance-model|מודל קבלת טכנולוגיה]]. [[middle-school-genai-steam-interactions-2026|Zhao ו-Li (2026)]] צפו בשניים-עשר תלמידי כיתה ח' בשש קבוצות שיתוף בשני מודולי STEAM, אחד מתמטיקה-הנדסה ואחד מתמטיקה-מוזיקה, וזה המדגם הקטן ביותר והתצפית הישירה היחידה על שימוש.
+מחקרי כיתה מתקבצים סביב מוטיבציה ולא סביב הישג. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang ו-Tang (2026)]] סקרו 850 סטודנטים למוזיקה ב[[undergraduate-education|תואר ראשון]] בארבע אוניברסיטאות סיניות חמש פעמים לאורך סמסטר ומידלו מעורבות כיתתית, זרימה ואינטליגנציה רגשית מוזיקלית מודפסת עצמית כתהליכי צמיחה מקבילים, וזה העיצוב החזק ביותר באשכול ועדיין דיווח-עצמי. [[chatgpt-music-education-junior-high-2026|Weng ו-Chiang (2026)]] שאלו את 508 תלמידי חטיבת ביניים בטייוואן מה עיצב את גישתם ל-ChatGPT ללמידת מילות שיר, וחיברו את Sense, Feel, Think, Act ו-Relate של שיווק חווייתי ל[[technology-acceptance-model|מודל קבלת טכנולוגיה]]. [[middle-school-genai-steam-interactions-2026|Zhao ו-Li (2026)]] צפו בשניים-עשר תלמידי כיתה ח' בשש קבוצות שיתוף בשני מודולי STEAM, אחד מתמטיקה-הנדסה ואחד מתמטיקה-מוזיקה, וזה המדגם הקטן ביותר והתצפית הישירה היחידה על שימוש.
+
+**בסיס-הראיות קטן וצר יותר מכמות-הטענות.** סקירה שיטתית של התחום שמרה עשרה מחקרים אמפיריים שפורסמו בין 2020 ל-2025, תשעה מהם הוערכו גבוה ב-MMAT, מרוכזים באוניברסיטאות סיניות ומחולקים בין שתי שאלות שנדירות נשאלות יחד: אם AI משנה את הלמידה, ואם סטודנטים מקבלים אותו ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). כמעט כל תוצאה היא דיווח-עצמי, ומסקנת הסקירה מותנית: רווחים מופיעים היכן שהכלי מותאם למשימה שזקוקה לו. הקבלה נשענה על יעילות-עצמית ומוכנות ולא על תועלת נמדדת.
 
 ## השלכות למחנכי מוזיקה
 

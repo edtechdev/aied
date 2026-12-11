@@ -1,7 +1,7 @@
 ---
 title: "Neurodiversidade"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:26:29-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -57,6 +57,8 @@ A [[assistive-tech-neurodivergent-higher-ed-review-2026|revisão de escopo PRISM
 - **As salas de aula do ensino fundamental mostram a mesma concentração.** Uma revisão de escopo de EdTech para salas de aula primárias neuroinclusivas (3.340 registros triados, 93 estudos) constatou evidência concentrada em aprendizes autistas e apoio acadêmico e cognitivo individualizado, com desfechos sociais, comunicativos e de interação entre pares negligenciados e o valor educacional validado principalmente por pesquisadores, e não pelos usuários da sala de aula ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola e Goodacre (2026)]]).
 
 A [[dabaghi-ai-dyslexia-education-review-2026|revisão interdisciplinar de IA para dislexia (Dabaghi, D'Urso e Sciarrone, 2026)]] cobre 2018–2024 ao longo de 72 estudos e conclui haver IA usada para detecção, apoio assistivo e [[personalized-learning|personalização]], com essas vertentes evoluindo em paralelo em vez de em integração, e o campo sendo mais impulsionado por oportunidade tecnológica que por teoria educacional consolidada. Sua pesquisa de detecção ([[sensor-and-gaze-analytics|EEG]], rastreamento ocular, modelos de [[machine-learning|aprendizado de máquina]]) mostra promessa diagnóstica para intervenção precoce, mas frequentemente precisa de equipamento especializado e condições controladas, o que limita o uso em salas de aula comuns. Esse é o teste prático que toda essa vertente continua falhando: o apoio precisa estar embutido na disciplina que o estudante realmente está cursando.
+
+Um estudo primário observa o próprio uso, em vez de pesquisá-lo retrospectivamente. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett e Compton (2027)]] reuniram 24 estudantes, 12 neurodivergentes e 12 neurotípicos, que resumiram fontes no Microsoft Copilot e narraram uma reprodução da própria sessão. Ambos os grupos resumiram, citaram fontes, reformularam e verificaram; os motivos diferiram. Os participantes neurodivergentes nomearam suas necessidades de processamento, usaram a ferramenta para conservar energia e administrar demandas executivas, descreveram-na como andaime para o trabalho acadêmico, e alguns humanizaram a interação, enquanto os relatos neurotípicos giraram em torno de velocidade e conveniência.
 
 ## Autismo e TDAH na sala de aula
 
@@ -90,6 +92,8 @@ O lado do risco tem sua própria literatura. [[seung-basham-cognitive-offloading
 - **Os próprios revisores do campo o descrevem como impulsionado pela tecnologia,** o que significa que a evidência de intervenção é fina exatamente onde a orientação de desenho é mais forte.
 
 - **Já existe um estudo comparador para o uso de IA generativa.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] levantaram 477 estudantes universitários e de pós-graduação japoneses com e sem transtornos neurodesenvolvimentais e não encontraram diferença significativa entre os grupos quanto ao uso semanal, às habilidades autoavaliadas, aos benefícios percebidos ou às necessidades de apoio. Apenas as interações por voz e imagem ficaram ligeiramente mais altas no grupo com transtornos neurodesenvolvimentais, de modo que a lacuna de grupo único acima agora tem um comparador direto.
+
+**Uma postura de ensino pode ser o alvo do desenho.** Um pequeno estudo de usuários com 21 jovens adultos, 10 deles com deficiências intelectuais e de desenvolvimento, constatou que os participantes ND trataram um robô movido a LLM como um parceiro ensinável, dando-lhe mais feedback e mais orientação ambiental que os participantes NT ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). O estudo ocorreu em uma casa simulada, não em uma sala de aula, mas sugere que a agência, e não apenas o apoio à tarefa, pertence ao briefing de desenho para aprendizes neurodivergentes.
 
 ## Conexões
 

@@ -1,7 +1,7 @@
 ---
 title: Identidade de quem aprende
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ A identidade de quem aprende diz respeito a quem alguém entende que é, e a que
 
 As notas são uma relação, e não apenas um símbolo: os estudantes passam a se ver por meio delas, de modo que uma reforma que mantém o histórico intacto mantém essa relação intacta também ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
+A identidade pode ser ameaçada pelo lado da instituição sem qualquer pergunta sobre quem escreveu o trabalho. Em um estudo de quinze entrevistas em uma universidade britânica, os participantes descreveram as [[educational-policy-ai|regras vagas sobre IA]] como desvalorizadoras do próprio diploma: uma folha de papel que certifica uma nota alta não diz nada sobre se o portador fez o trabalho. Os autores leem a perda como a identidade que a credencial deveria conferir, e não como uma queixa processual. A desvalorização do diploma foi codificada 7 vezes. Essa ameaça passa pelo reconhecimento, e não pela autoria: o esforço de quem aprende permanece intacto enquanto a garantia institucional para reivindicá-lo se adelgaça, o que é uma falha diferente do paradoxo de competência acima ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 ## Por que a identidade importa para a IA na educação
 
 A identidade é um construto motivacional e desenvolvimental distinto de (mas conectado a) habilidades e crenças correlatas. Enquanto a [[self-efficacy|autoeficácia]] diz respeito a *eu consigo fazer isso?*, a identidade diz respeito a *quem sou eu — e quem estou me tornando?* Ela se constrói por meio da participação, do reconhecimento e da autoria — ao ver a si mesmo refletido em um domínio e ter essa autovisão validada. A IA remodela as condições sob as quais a identidade se forma porque muda *quem faz o trabalho*, *o que conta como contribuição própria* e *se quem aprende se sente reconhecido como autor de sua aprendizagem*. Isso faz da identidade uma preocupação de desenho de primeira ordem, e não um fator "soft" periférico.
@@ -57,6 +59,7 @@ Uma condição de autoria distinta, e não apenas uma ameaça à autoria: quando
 ## A identidade na pesquisa da base de conhecimento
 
 - **Identidade criativa:** o **[[t2i-competence-paradox-2026|paradoxo da competência em T2I]]** captura como a facilidade de uso pode minar a identidade baseada no ofício de estudantes de arte e design.
+- **A identidade científica é específica do domínio — e a própria ferramenta pode ser uma reconhecedora.** Uma revisão sistemática de 19 estudos empíricos sobre chatbots de IA na [[science-education|educação científica]] constatou que a maioria dos desenhos visava o interesse dos estudantes pela ciência, enquanto o modelo refinado de identidade científica do campo acrescenta afeto epistêmico disciplinar, competência em práticas científicas e reconhecimento como "pessoa da ciência" por pares e chatbots. Nenhum estudo revisado treinou um chatbot para reconhecer os estudantes desse modo, embora o reconhecimento seja o componente que faz da ferramenta um participante da formação da identidade, e não apenas uma fonte de conteúdo ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **A autoria sentida pode se desacoplar da originalidade real.** Estudantes de design construindo sites com IA avaliaram sua autoria como alta (67/100, satisfação 6,4/7, qualidade percebida 6,1/7), mas essas avaliações não rastreavam nada mensurável: seus desenhos eram mais homogêneos que sem IA, e a autoria sentida se correlacionou com a originalidade medida em r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Identidade profissional:** múltiplos estudos tratam o impacto da IA sobre a **identidade profissional** — por exemplo, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** argumentam que os egressos precisam de *capacidades adaptativas* ([[ai-literacy|letramento em IA]], [[distributed-cognition|cognição distribuída]], [[metacognition|metacognição]]) precisamente para poder sustentar uma identidade profissional viável em um futuro integrado à IA, em vez de serem definidos por — ou definidos fora por — suas ferramentas. Os julgamentos sobre GenAI também podem se dividir por contexto temporal, além da autoria: entrevistados julgaram o uso de IA inapropriado para a aprendizagem, mas legítimo ou esperado no trabalho profissional futuro — "Como estudante, preciso aprender; como profissional, preciso produzir" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Identidade pós-humana e híbrida:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teorizam o **estudante pós-humano**, cuja cognição é genuinamente híbrida e distribuída entre sistemas [[biology-education|biológicos]] e artificiais — um reenquadramento da própria formação de identidade na era da IA cognitiva.

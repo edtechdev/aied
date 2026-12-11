@@ -1,9 +1,9 @@
 ---
 title: 知識追蹤
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T15:10:00-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/knowledge-tracing"
-source_updated: "2026-12-09T15:10:00-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -54,7 +54,7 @@ ai_assist:
 - **僅憑快照的追蹤。** [[skill-acquisition-without-temporal-info|Nagai 等人（2026）]]從學習者技能集合之間的包含關係，誘導出偽時間順序，把擴張中的技能集合視為學習進展，使單一時間點的快照仍可追蹤——但該形式化假定技能永不喪失，因此對會退步的學習者部署時，必須先有明確的遺忘機制。
 - **知識元件粒度本身就是一項建模決定。** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny 與 Meurers（2026）]]在語言家教階層的 11 個層級上，以 1,059 名七年級學生的 153,819 筆首次作答，比較 19 個知識元件模型。勝出者取決於預測目標：細粒度的 Actionable Element ID 在依學生分組的預測中領先（RMSE 0.4083），而語意扎根的 Property ID + Exercise Type 在依題目分組的預測中領先（RMSE 0.4243）。細粒度識別碼的平均學習率也接近零（Actionable Element ID 0.000）。
 
-- **開放式對話成了新的檢驗場景。** Zhou 等人（2026）標註了一門資料科學研究所課程（兩學期分別為 43 人與 22 人）的 398 個對話輪對，並在四級部分得分上比較 BKT、PFA、DKT、DKT-Sem 與基於 LLM 的模型（[[zhou-knowledge-tracing-conversational-assessment-2026|Zhou 等（2026）]]）。部分得分 LLM-KT 模型在多數指標上領先——RMSE 0.296、AUC 0.656、QWK 0.217——而二元 LLM-KT 的 AUC 為 0.603；但 RMSE 始終落在 0.296–0.313，與恆定預測基線 0.305 相差無幾，求助行為沒有帶來增益。承載訊號的是學生話語的語意內容，而不是他們是否求助這項事實。
+- **開放式對話成了新的檢驗場景。** [[zhou-knowledge-tracing-conversational-assessment-2026|Zhou 等人]]（2026）標註了一門資料科學研究所課程（兩學期分別為 43 人與 22 人）的 398 個對話輪對，並在四級部分得分上比較 BKT、PFA、DKT、DKT-Sem 與基於 LLM 的模型（[[zhou-knowledge-tracing-conversational-assessment-2026|Zhou 等（2026）]]）。部分得分 LLM-KT 模型在多數指標上領先——RMSE 0.296、AUC 0.656、QWK 0.217——而二元 LLM-KT 的 AUC 為 0.603；但 RMSE 始終落在 0.296–0.313，與恆定預測基線 0.305 相差無幾，求助行為沒有帶來增益。承載訊號的是學生話語的語意內容，而不是他們是否求助這項事實。
 
 - **程式行為只在適當時點提供訊號。** 在 912 名 CS1 學生的 Java 作業中，編譯錯誤、程式碼編輯與提交時間等嘗試層面特徵使跨學期的 AUC 由 82.14 提升到 83.51，而挖掘出的提交模式只有在預測首次可編譯提交時才有幫助，在後續提交上反而損失準確率（[[pitts-behavior-informed-student-modeling-programming-2026|Pitts 等（2027）]]）。
 ## 與相關概念的連結

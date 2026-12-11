@@ -1,9 +1,9 @@
 ---
 title: "شکاف دیجیتال (Digital Divide)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
@@ -11,7 +11,7 @@ type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 contributors: [editor]
 ai_assist:
@@ -90,7 +90,7 @@ AI لایه‌های تازه‌ای به پیامدهای برابری‌محو
 
 ## پیوندها با مفاهیم مرتبط
 
-شکاف دیجیتال دغدغه‌ای محوری در پژوهش [[equity-in-ai-education|برابری]] است، به‌شدت به [[ai-literacy|سواد هوش مصنوعی]] گره خورده (که به‌عنوان سازوکاری محوری برای پرداختن به موانع ساختاری جای گرفته است)، و به [[ethics|اخلاق]] و [[bias-mitigation|کاهش سوگیری]] (زیرا سوگیری الگوریتمی به‌طور نامتناسبی بر گروه‌های حاشیه‌نشین اثر می‌گذارد). به [[ai-education|آموزش AI]] و [[higher-ed|آموزش عالی]] پیوند می‌خورد چون بافت‌هایی که شکاف‌های دسترسی و توانمندی در آن‌ها بروز می‌کند، و به [[student-experience|تجربهٔ دانشجو]] مربوط است چون شکل می‌دهد چه کسی می‌تواند به‌طور معنادار در یادگیری شکل‌گرفته با AI مشارکت کند.
+شکاف دیجیتال دغدغه‌ای محوری در پژوهش [[equity-in-ai-education|برابری]] است، به‌شدت به [[ai-literacy|سواد هوش مصنوعی]] گره خورده (که به‌عنوان سازوکاری محوری برای پرداختن به موانع ساختاری جای گرفته است)، و به [[ethics|اخلاق]] و [[bias-mitigation|کاهش سوگیری]] (زیرا سوگیری الگوریتمی به‌طور نامتناسبی بر گروه‌های حاشیه‌نشین اثر می‌گذارد). به [[ai-education|آموزش AI]] و [[higher-ed|آموزش عالی]] پیوند می‌خورد چون بافت‌هایی که شکاف‌های دسترسی و توانمندی در آن‌ها بروز می‌کند، و به [[student-experience|تجربهٔ دانشجو]] مربوط است چون شکل می‌دهد چه کسی می‌تواند به‌طور معنادار در یادگیری شکل‌گرفته با AI مشارکت کند. آموزش روستایی و از راه دور یکی از بافت‌هایی است که این شکاف‌ها در آن تشدید می‌شوند؛ نگاه کنید به [[rural-education|آموزش روستایی]].
 
 ## پیامدها برای عمل
 

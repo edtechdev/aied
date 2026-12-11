@@ -1,7 +1,7 @@
 ---
 title: Sviluppo della teoria nell'IA nell'educazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ Un crescente insieme di articoli crea esplicitamente nuova teoria per l'era dell
 La posizione sintetica aggiunge una candidatura rivale che enuncia invece proposizioni: nomina la *promozione sintetica* e la *sospensione autoriale* — un sé densamente espresso ma non autore — e prevede un'interazione di crossover in cui l'autorialità e la coerenza attribuite a una narrativa di decisione di vita si muovono in direzioni opposte ([[synthetic-position-self-authorship-2026|Du et al. (2026)]]).
 - **Agentivismo.** [[yan-agentivism-learning-theory-ai-2026|Yan e Gašević (2026)]] propongono l'Agentivismo come teoria dell'apprendimento di medio raggio per l'[[human-ai-collaboration|interazione umano-IA]], definendo l'apprendimento come crescita duratura della capacità umana anziché come completamento riuscito di un compito con l'IA, e specificando quattro meccanismi: agentività delegata, monitoraggio e verifica epistemica, interiorizzazione ricostruttiva, e transfer con supporto ridotto. Ciò che lo separa dalle altre candidature in questa pagina è la falsificabilità: enuncia sei proposizioni, tra cui che l'apprendimento è più forte quando l'IA preserva la responsabilità dello studente nella definizione del problema, nella fissazione dei criteri e nella giustificazione rispetto a quando fornisce le risposte, e che richiedere la verifica dovrebbe migliorare la performance differita mentre la ripetuta delega a basso attrito senza ricostruzione dovrebbe indebolire la calibrazione che gli studenti hanno della propria competenza.
 
-La teorizzazione dal lato dell'insegnante fa ora lo stesso impegno di verificabilità: il Capability–Decision Model colloca la capacità [[tpack|AI-TPACK]] a monte dell'atteggiamento e del controllo comportamentale percepito e nomina quattro condizioni di disconferma — fallimento della mediazione, collasso discriminante, nullità della moderazione e ridondanza del contesto — sebbene il modello resti non verificato ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+La teorizzazione dal lato dell'insegnante fa ora lo stesso impegno di verificabilità: il Capability–Decision Model colloca la capacità [[tpack|AI-TPACK]] a monte dell'atteggiamento e del [[theory-of-planned-behavior|controllo comportamentale percepito]] e nomina quattro condizioni di disconferma — fallimento della mediazione, collasso discriminante, nullità della moderazione e ridondanza del contesto — sebbene il modello resti non verificato ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Co-agentività epistemica.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Learning with Machines]] costruisce "verso una teoria della co-agentività epistemica", un modello informato dalla teoria su come studenti e sistemi GenAI producono congiuntamente conoscenza e comprensione.
 - **Ciclo di partnership cognitiva.** [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] propone il Cognitive Partnership Cycle, un modello ricorsivo a sei fasi — Domanda umana, Espansione dell'IA, Riflessione umana, Integrazione, Revisione e Nuova domanda — che colloca l'apprendimento in un cambiamento della posizione cognitiva del discente anziché nella sofisticazione del prompt, e nomina quattro modalità di fallimento in cui la stessa ricorsione sostituisce o distorce il pensiero.
@@ -100,6 +100,8 @@ Un ulteriore contributo di quadro di riferimento è la tipologia AI×Ed di [[ris
 ## Il problema dell'uso della teoria in AIEd
 
 La teorizzazione del campo è diseguale. [[limitations-in-aied-research|I limiti della ricerca in AIEd]] documenta che gli studi AIEd usano frequentemente la teoria debolmente o acriticamente — una ricorrente debolezza metodologica accanto alle lacune di riproducibilità e misurazione. Le revisioni rilevano che molti articoli AIED applicano la teoria superficialmente o per niente (ad es., [[llm-critical-thinking-teamwork-review|revisioni della letteratura]] che notano pochi studi che fondano gli interventi sulla teoria dell'apprendimento). Questo rende lo sviluppo *della teoria* — e l'uso *della teoria* — una questione di qualità tanto quanto un output accademico, collegandosi ai [[research-methods-aied|metodi di ricerca]] e alla [[ai-ed-evaluation|valutazione in AIEd]].
+
+Lo sviluppo di un quadro teorico ha una fase prima della falsificazione: se le persone che applicherebbero una tassonomia ne leggono le categorie allo stesso modo. Tre membri del personale accademico di un istituto neozelandese di istruzione professionale e terziaria hanno valutato otto classificazioni dell'AI-Teacher Teaching Tasks Spectrum e hanno restituito un kappa di Fleiss di 0,73, letto come sostanziale e offerto come primo passo di un'agenda iterativa di [[ai-ed-evaluation|valutazione dei quadri teorici]]. Il controllo ha un tetto — il panel ha approvato i gradini procedurali, ha declinato di giudicare i gradini di applicazione condivisa e valutativi, e si è diviso sul lavoro creativo e ispirazionale — quindi la leggibilità per tre lettori è stabilita mentre l'allocazione centrale del quadro resta non verificata ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Relazione con la filosofia dell'IA nell'educazione
 

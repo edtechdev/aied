@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
 connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-02T01:26:41-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -73,7 +73,7 @@ Regulacja emocjonalna to kluczowa kompetencja SEL o bezpośrednich konsekwencjac
 ### Wstyd, poczucie winy i reakcje emocjonalne na korzystanie z SI
 Emocje regulują *to, jak* studenci czynią korzystanie z SI widocznym. [[shame-guilt-ai-regulation-computing-education|„Stuck in a Spiral"]] (19 studentów informatyki) wykazało, że wstyd i poczucie winy działają jako społeczne regulatory korzystania z SI, napędzając zachowania ukrywające i selektywne ujawnianie oraz tworząc cykle ograniczonej sprawczości. [[ai-anxiety-strategic-regulation-writing-2026|Lęk związany z SI]] można przekształcić w strategiczną regulację SI jako zasobu do uczenia się. Łączy to świadomość społeczną i samokierowanie w SEL z [[academic-integrity|uczciwością akademicką]] i odpowiedzialnym korzystaniem z SI.
 
-### Zaufanie i przynależność
+### Zaufanie i [[belonging|przynależność]]
 SEL wspiera uczenie się relacyjne i spójność społeczną. [[finkelstein-principled-ai-education-2025|Edukacja o SI oparta na zasadach]] i [[ai-chatbot-collective-efficacy-collaborative-learning|chatboty SI w uczeniu się we współpracy]] łączą się z **przynależnością** i zbiorową skutecznością — wspólnym przekonaniem o zdolności zespołu do realizacji zadań. Premortem Brookings podkreśla, że nadmierne poleganie na SI zagraża dobrostanowi społeczno-emocjonalnemu, relacjom nauczyciel–rówieśnicy oraz [[privacy|prywatności]]/bezpieczeństwu studentów — wymiarom przynależności i poczucia więzi. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Zaufanie między nauczycielem a studentem]] ma kluczowe znaczenie dla tego, czy SI jest postrzegana jako wspierająca.
 
 Jest tu ostrzejsza krawędź przynależności: empatia szukana u SI może być karana. [[shastry-gray-empathy-offloading-2026|Shastry i Gray (2026)]] poprosili uczestników o przeczytanie o uczniu w trudnej sytuacji, który zwrócił się do [[conversational-ai|chatbota]], przyjaciela, terapeuty albo do nikogo. W warunku z chatbotem uczestnicy prywatnie zgłaszali najmniejszą gotowość do odciążenia się, a następnie używali najwięcej słów obojętności wobec tego ucznia i oceniali go jako bardziej obcego i zdesperowanego. Rówieśnicza ocena drogi przez SI potęguje ukrywanie opisane powyżej, dlatego normy ujawniania należą do projektowania SEL, a nie wyłącznie do polityki uczciwości.

@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -56,7 +56,7 @@ Narażenie oceniania w humanistyce jest mierzone, a nie zakładane. [[villanueva
 
 [[corbin-essay-time-genai-2026|Corbin i in. (2026)]] zawężają to twierdzenie: oceniany esej już wcześniej skurczył się do raportu z tezą i dowodami, więc to, co generatywna SI symuluje, to gatunek raportu, a nie myślenie eseistyczne. Czytane razem, oba badania mówią, że narażony artefakt to ten, którego myślenie jest już szablonowe.
 
-Dokumentowana jest też strategia instytucjonalna. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] opisuje, jak Lingnan University przepozycjonował się jako instytucja sztuk wyzwolonych o silnym profilu badawczym w erze cyfrowej, z obowiązkową kompetencją w zakresie generatywnej SI dla studentów studiów licencjackich i wymaganym kursem pierwszego roku obejmującym przestrzenie ukryte, modele dyfuzyjne, promptowanie, dostrajanie, uprzedzenia i dezinformację. Argument brzmi, że zmiana jest intelektualna, a nie technocentryczna.
+Dokumentowana jest też strategia instytucjonalna. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] opisuje, jak Lingnan University przepozycjonował się jako instytucja sztuk wyzwolonych o silnym profilu badawczym w erze cyfrowej, z obowiązkową kompetencją w zakresie generatywnej SI dla [[undergraduate-education|studentów studiów licencjackich]] i wymaganym kursem pierwszego roku obejmującym przestrzenie ukryte, modele dyfuzyjne, promptowanie, dostrajanie, uprzedzenia i dezinformację. Argument brzmi, że zmiana jest intelektualna, a nie technocentryczna.
 
 ## Konsekwencje dla nauczycieli humanistyki
 

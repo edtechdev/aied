@@ -1,7 +1,7 @@
 ---
 title: 자동화 에세이 채점
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,7 +10,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,10 @@ AES는 [[automated-assessment|자동화 평가]], [[writing-education|쓰기]], 
 개방형 시스템도 이 그림의 일부입니다. AiAWE는 LoRA로 적응된 Gemma-3-27B-it로 논증적 에세이를 채점하여 QWK 0.828와 360개 평가 에세이의 90.56%에서 인간 점수와 ±0.5 이내의 합의에 도달하며, LoRA 적응 아래에서 모델 규모가 하류 수행을 믿을 만하게 예측하지 못했다고 보고합니다([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **"가장 잘 합의하는 프롬프트 모델이 가장 강한 에세이 채점기다."** ASAP 2.0에서 두 전문 평가자 사이의 공개된 합의는 **κ 0.745**이며, 어떤 프롬프트 모델의 점추정치도 거기에 도달하지 못했습니다. 22개 모델은 **0.155**에서 **0.727**에 걸쳐 있었고, **18개**는 전체 구간이 그 아래에 있었습니다. 미세조정된 DeBERTa 채점기는 **0.809**에 도달했고, 에세이 길이만 세는 규칙은 **0.636**으로 **22개 중 16개** 모델을 앞섰습니다. 다만 모든 모델이 길이를 넘어서는 합의를 유지했습니다. [[porcaro-ai-grading-benchmark-2026|이겨야 할 기준선은 훈련된 채점기이지, 길 건너의 모델이 아닙니다]].
+
+## 최근 근거
+
+2026년의 한 측정 연구는 윤리적 추론 에세이 100편에 대해 Microsoft Copilot을 열 명의 인간 평가자와 나란히 채점자로 투입했습니다. Copilot의 엄격도(+0.73 로짓)는 인간 범위 안에 들었고 그 평정 척도는 순서를 갖추었지만, 분석적 준거에서 인간 쌍과의 정확 일치는 무너졌습니다(B = .15, C = .19, D = .28). 바로 그 준거들에서 계수 알파는 오히려 올랐습니다(예: .85에서 .90). 준거 수준의 이 분열은 구조화된 루브릭 차원에는 보조적 사용을, 해석이 필요한 차원에는 인간 판단을 지지합니다. [[liu-copilot-essay-rater-ethical-reasoning-2026|Liu 등(2026)]]을 보십시오.
 
 ## 흔한 오해
 

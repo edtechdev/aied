@@ -8,9 +8,9 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-02T02:54:11-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -44,6 +44,7 @@ UDL opiera się na spostrzeżeniu, że zmienność uczniów jest normą, a nie w
 - **Wiele sposobów zaangażowania** — „dlaczego" uczenia się: różnorodne sposoby motywowania i podtrzymywania zainteresowania, łączenia z istotnością oraz wspierania [[self-regulated-learning|samoregulacji]].
 - **Wiele sposobów reprezentacji** — „co" uczenia się: prezentowanie informacji w różnych formatach (tekst, dźwięk, obraz, interakcja), aby wszyscy uczniowie mogli je postrzegać i rozumieć.
 - **Wiele sposobów działania i ekspresji** — „jak" uczenia się: oferowanie uczniom różnych sposobów pokazania, co wiedzą (pisanie, mówienie, budowanie, działanie sceniczne).
+- **Trzy środki nie są realizowane w tym samym tempie, a ten realizowany najsłabiej najtrudniej ocenić.** Sześcioro oceniających oceniło dwuletni program policealny dla studentów z niepełnosprawnością intelektualną względem 26 wskaźników zaadaptowanych z Wytycznych UDL. Reprezentacja osiągnęła średnio 4.50 z 5 wskaźników w pełni spełnionych (90.0 proc.), wobec 6.50 z 11 dla działania i ekspresji (59.1 proc.), gdzie 19.7 proc. ocen oznaczono flagą, a zgodność korygowana o przypadek spadła z .78 do .38 ([[marino-udl-alignment-intellectual-disability-2026|Marino i in., 2026]]). Najniżej ocenione wskaźniki to wyznaczanie celów przez studenta, samomonitorowanie postępów i wycofywanie wsparcia. Oceny te mierzą zgodność, a nie efekt, a wszystkie osoby oceniające były związane z programem, w tym troje jako współautorzy.
 
 ### UDL w erze AI
 
@@ -67,7 +68,7 @@ UDL zamienia „napraw ucznia" w „napraw projekt". Dla nauczycieli i projektan
 **Zaangażowanie — oferuj wiele sposobów rozbudzenia i podtrzymania motywacji.**
 - Pozwól uczniom wybrać sposób zaangażowania: uczenie oparte na problemach, na grach, dyskusję lub pracę we własnym tempie.
 - Wykorzystaj AI do wydobycia istotności — spersonalizowane przykłady, powiązania z rzeczywistością lub wybór tematu — zamiast jednego ogólnego zadania.
-- *Przykład:* Kurs wykorzystuje AI do generowania różnych przepracowanych przykładów powiązanych z zainteresowaniami uczniów (biznes, zdrowie, sztuka), pozwalając im wybrać kontekst, który ich motywuje.
+- *Przykład:* Kurs wykorzystuje AI do generowania różnych [[worked-examples|przepracowanych przykładów]] powiązanych z zainteresowaniami uczniów (biznes, zdrowie, sztuka), pozwalając im wybrać kontekst, który ich motywuje.
 
 **Reprezentacja — prezentuj informacje w wielu formatach.**
 - Oferuj tę samą treść jako tekst, dźwięk, wideo i interakcję — AI może automatycznie generować podpisy, transkrypcje, streszczenia i alternatywne wyjaśnienia na różnych poziomach czytania.

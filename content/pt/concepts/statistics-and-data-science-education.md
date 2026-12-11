@@ -8,9 +8,9 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:54:41-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -67,11 +67,13 @@ Um segundo eixo pergunta o que acontece com os próprios dados. A geração de d
 
 ## Dar andaimento às ferramentas da disciplina
 
-Os resultados positivos mais claros dizem respeito a ferramentas construídas para um curso específico e uma linguagem específica. Um [[intelligent-tutoring|tutor de IA]] criado especificamente, envolvendo uma API hospedada e com prompt de sistema para orientar em vez de responder, foi implantado em um curso semestral de programação em R para graduandos de psicologia ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% a 84% dos estudantes o usaram em semanas relevantes para a prova, eles [[self-report-measures|autorrelataram]] gastar 53% do seu tempo de ferramentas de estudo com ele contra 8% para ferramentas de [[generative-ai|IA generativa]] não validadas, o uso caiu para 50% a 58% quando o conteúdo semanal deixou de contar para a prova, e voltou a 64% na semana anterior ao [[oral-assessment|exame oral]]. Uma adoção que acompanha o calendário de avaliação tão de perto é um lembrete de que a absorção de uma ferramenta é um fenômeno de comportamento de estudo, e não apenas um sinal de qualidade.
+Os resultados positivos mais claros dizem respeito a ferramentas construídas para um curso específico e uma linguagem específica. Um [[intelligent-tutoring|tutor de IA]] criado especificamente, envolvendo uma API hospedada e com prompt de sistema para orientar em vez de responder, foi implantado em um curso semestral de programação em R para [[undergraduate-education|graduandos]] de psicologia ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% a 84% dos estudantes o usaram em semanas relevantes para a prova, eles [[self-report-measures|autorrelataram]] gastar 53% do seu tempo de ferramentas de estudo com ele contra 8% para ferramentas de [[generative-ai|IA generativa]] não validadas, o uso caiu para 50% a 58% quando o conteúdo semanal deixou de contar para a prova, e voltou a 64% na semana anterior ao [[oral-assessment|exame oral]]. Uma adoção que acompanha o calendário de avaliação tão de perto é um lembrete de que a absorção de uma ferramenta é um fenômeno de comportamento de estudo, e não apenas um sinal de qualidade.
 
 A qualidade do andaimento importa independentemente do acesso. Uma comparação experimental entre acesso guiado e acesso irrestrito a [[llm|grandes modelos de linguagem]] constatou que o treinamento explícito em andaimento voltado ao raciocínio — dicas passo a passo, verificação — produziu melhor desempenho independente e melhor calibração de [[self-assessment|autoavaliação]] do que a confiança acrítica, o que localiza o trabalho educacional na interação estruturada, e não no modelo. O eixo de acessibilidade faz um movimento semelhante com o artefato: um pipeline em JavaScript de aproximadamente 1.500 linhas deriva parâmetros de desenho tátil a partir das dimensões da placa, oferece cinco construtores modulares de gráficos e produz STL pronto para impressão em menos de 250 milissegundos, com rotulagem em [[assistive-technology|braille]] e em inglês em uma única passagem. Opcionalmente, usa um modelo [[multimodal|IA multimodal]] para extrair especificações de gráfico de uma imagem enviada, com revisão obrigatória do [[teacher-role|professor]] antes da impressão. A geração está pareada com uma verificação humana nos dois desenhos.
 
 - **O feedback de IA em quatro fases moveu o pensamento crítico.** Em uma disciplina de análise de dados da graduação, um ciclo estruturado de elicitação, investigação, reenquadramento e consolidação produziu uma vantagem ajustada de 5,64 pontos sobre os comentários do instrutor, com a dedução formal inalterada ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**O exame oral é o formato que um chatbot não pode fazer no lugar do estudante.** Um examinador conversacional de dois modelos, ancorado nos PDFs do curso, foi executado em uma disciplina de bacharelado em estatística, e onze de dezenove estudantes o usaram para prática formativa na semana anterior à prova ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). Os seis que também voltaram para uma sessão somativa sem consequências obtiveram, em média, 42,57 de 46 na prova da disciplina, contra 39,2 dos treze que não voltaram, enquanto as notas somativas atribuídas pelo bot quase não acompanharam as notas da prova. Os dois braços apontam em direções opostas: como prática, o diálogo vale a pena ser agendado; como nota, ele ainda não é uma medida. Essa distinção é o próprio argumento da disciplina para manter o exame oral onde o construto é raciocinar sob questionamento.
 
 ## O que a evidência ainda não estabelece
 
@@ -80,6 +82,7 @@ A qualidade do andaimento importa independentemente do acesso. Uma comparação 
 - **Adoção não é aprendizagem.** A evidência do tutor de R é de uso, autorrelato e predição, a partir de 49 respondentes no pré-teste e 34 no pós-teste, em um curso de uma universidade.
 - **A maioria dos andaimentos é de um único local e não replicada**, e o framework curricular de ciência de dados responsável é descrito por seus autores como conceitual e não testado.
 - **Nenhum estudo testa a transferência para a prática com dados reais**, que é o resultado com que a disciplina realmente se importa: se um estudante que aprendeu com material gerado consegue investigar dados reais.
+- **No nível escolar, a distribuição de papéis se inverte.** Entre doze estudos triados a partir de 490 registros, oito codificaram a IA como o assunto que os estudantes deveriam compreender, três como ferramenta e um como o contexto da probabilidade, e nenhum comparou aprendizagem com e sem IA. O ciclo ensinado também parava cedo: a análise de dados apareceu em todos os 11 estudos que descreviam atividades de aprendizagem e a interpretação de resultados em dez, mas a coleta ou consideração de dados em oito e a formulação de questões investigativas em apenas dois. O único tamanho de efeito, d = 0,21 em 94 estudantes pareados, veio de uma avaliação de [[machine-learning|conceitos de aprendizagem de máquina]] que não cobria a interpretação de dados ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implicações para a IA na educação
 

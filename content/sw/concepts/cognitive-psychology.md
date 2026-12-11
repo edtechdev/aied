@@ -1,12 +1,13 @@
 ---
 title: Saikolojia ya Kiakili
 created: "2026-10-13T05:24:00-04:00"
+updated: "2026-12-10T21:57:49-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -18,8 +19,8 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -62,6 +63,16 @@ Nadharia ya Mzigo wa Kiakili (CLT) ni fremu ya kiakili inayotumika zaidi katika 
 Mzigo ulifuata jinsi jitihada zilivyopangwa, si kiasi kilichotumika: kati ya walimu 67 wa mafunzo ya awali waliokuwa wakibuni mipango ya masomo kwa GenAI, kikundi chenye ubora wa juu hakikutofautiana kwa jitihada zilizoripotiwa (2.85 dhidi ya 3.26) lakini kiliripoti mahitaji ya kiakili ya chini (3.09 dhidi ya 4.03) na kuchanganyikiwa kidogo (2.12 dhidi ya 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang na wenzake (2026)]]).
 
 Nadharia ya Kiakili ya Mayer ya Kujifunza kwa Vyombo vingi (CTML) inatumia dhana zile zile za kumbukumbu ya kazi kwa nyenzo zenyewe, na maagizo yake ni ya kipekee kwa uwazi: wanafunzi hufanya vizuri zaidi kutoka maneno na picha pamoja kuliko maneno peke yake, wakati nyenzo za nje zimeondolewa, wakati somo limegawanywa na linaendeshwa na mtumiaji badala ya kuwasilishwa kama kipimo kimoja cha kuendelea, wakati maneno na picha yanayolingana yanaonekana karibu na kwa wakati ule ule, na wakati simulizi ni ya mazungumzo na ya sauti ya kibinadamu ya kirafiki badala ya rasmi au iliyozalishwa na mashine.
+
+### Umakini: hupimwa kila wakati, hufafanuliwa mara chache
+
+Cognitivism iliweka umakini miongoni mwa michakato yake ya msingi kisha ikaacha neno hilo legelege, na fasiri ya elimu ya AI imebeba ulegevu huo mbele. Katika masudio hapa linataja vitu vitatu tofauti: wapi mtazamo unaelekea, kama akili inabaki kwenye kazi, na ni kiasi gani cha jitihada ya udhibiti kazi inavuta. Kila kimoja kina kipimo chake, na kuchanganya hivyo ndiyo sababu takwimu za usahihi husafiri vibaya kati ya makala.
+
+Ugunduzi wa kutangatanga kwa akili unaonyesha gharama ya ulegevu huo. Bodonhelyi na wenzake walipitia masudio 60, kisha wakaura udhibiti upya seti 14 za data chini ya itifaki moja isiyotegemea mtu: AUC ya wastani ilishuka kutoka 87.6% kama ilivyoripotiwa hadi 59.1% mara mfano ulipojaribiwa kwa wanafunzi wasioonekana ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Kila njia ilibaki juu ya bahati nasibu na hakuna iliyopita kwa mbali, ambayo ndiyo hali ya uaminifu ya sanaa hii kwa [[sensor-and-gaze-analytics|kuhisi umakini]] katika madarasa.
+
+Umakini pia ni tokeo ambalo matumizi ya AI yanashutumiwa kudhoofisha, na ushahidi unagawanyika kwa mbinu. Miongoni mwa wanafunzi 530 wa chuo kikuu, mikakati iliyoshirikiana na usumbufu mdogo wa kidijitali ilikuwa ya kujidhibiti — kuweka malengo, kupanga mazingira, kusimamia muda — si nguvu ya mapenzi ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Watoto kumi na watatu wenye umri wa miaka sita hadi saba na watu wazima kumi na sita walifanya mazungumzo yale yale ya dakika tano na ChatGPT katika kichanganuzi; watu wazima walionyesha muunganiko wenye nguvu zaidi ndani ya mtandao wa mbele-parietali (F(1,27) = 8.77, P = 0.006) na mitandao ya umashuhuri (F(1,27) = 5.65, P = 0.025), na watoto hawakufanya hivyo ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Hiyo ni tofauti ndogo ya maendeleo katika kazi moja, si hukumu kuhusu muda wa umakini.
+
+Kwa mazoezi, tofauti hiyo ni muhimu: zana inayoripoti "umakini" kwa kawaida huripoti mtazamo au kigawanyaji cha kazi zisizo za kazi, na hakuna kimoja kinachoruhusu dai kuwa mwanafunzi ameshiriki au anajifunza. Ona [[student-engagement|ushiriki wa mwanafunzi]] kwa upande wa tokeo.
 
 ### Cognitivism dhidi ya behaviorism na constructivism
 

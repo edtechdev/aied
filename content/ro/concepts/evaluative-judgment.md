@@ -1,9 +1,9 @@
 ---
 title: Judecată evaluativă
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:05:41-05:00"
 translation_of: "concepts/evaluative-judgment"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
@@ -90,6 +90,8 @@ Literatura despre [[collaborative-learning|învățarea colaborativă]] și desp
 - **Judecata se înregistrează când este conectată la revizuire, nu doar când este prezentă.** La 67 de profesori în formare care proiectau planuri de lecție cu GenAI, evaluarea explicită era aproape absentă în grupul de calitate inferioară (0.67 vs 0.00); ceea ce a separat calitatea a fost un ciclu bidirecțional evaluare–revizuire (CE→RE Z = 2.80, RE→CE Z = 2.50) și o buclă de autorevizuire (RE→RE Z = 4.24) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 - **Criteriile instructorilor pot fi externalizate prin revizuirea rezultatului IA.** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang et al. (2026)]] au inferat reguli de validare reutilizabile din editările a 16 instructori asupra feedbackului de programare generat de LLM și au ridicat alinierea cu intenția lor pedagogică de la 57% la 91%, făcând criteriile tacite inspectabile, în loc să le lase nespuse.
 - **Bucla, nu lista de verificare.** Judecata evaluativă a IA rulează recursiv: evaluează față de criterii ocupaționale, acceptă, revizuiește sau respinge și re-formulează promptul, apoi verifică și justifică, revenind la evaluare cât timp artefactul este necorespunzător ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng și Tang (2026)]]).
+
+- **Coordonarea documentată nu este dovadă de judecată.** Wood (2026) a pus 15 studenți de masterat în educație să completeze un portofoliu etapizat cu sprijin uman și de IA, apoi a analizat 15 fișe finale alături de cinci interviuri de reamintire stimulată și două portofolii contrastante examinate îndeaproape ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). Paisprezece din cincisprezece fișe au raportat decizii de acceptare, adaptare sau respingere, iar douăsprezece au descris o încredere condiționată în IA, însă cele două portofolii contrastante au arătat că un student care a gândit o sugestie și unul care a lipit-o puteau scrie relatări comparabile. Constructul produs de analiză — Orchestrarea Învățării — este coordonarea intenționată de către învățăcei a ce muncă intelectuală să comande, de la cine și pe ce temeiuri, acoperind judecata cognitiv-metacognitivă, epistemică și etică.
 
 ## Cum deplasează utilizarea abuzivă judecata
 

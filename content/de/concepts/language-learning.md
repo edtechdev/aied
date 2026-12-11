@@ -1,7 +1,7 @@
 ---
 title: Sprachenlernen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-10T17:44:57-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [mglearn]
 translation_of: concepts/language-learning
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ Designqualität, nicht Nutzungsfrequenz, trug den Motivationseffekt in einem von
 **GenAI-gestütztes Schreiben auf Primarstufenniveau.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] führten ein neunwöchiges Meinungs-Schreibprogramm mit 301 Lernenden der Klassen 5 und 6 in Ostchina durch, wobei acht intakte Klassen zufällig dem Programm oder konventionellem Unterricht zugewiesen wurden. Das Programm hob das ideale L2-Schreib-Selbst der Lernenden (angepasste Mittelwertdifferenz 0,20) und akademische Auftriebskraft (0,17) und steigerte verhaltensbezogenes und emotionales Engagement, bewegte aber weder Wachstumsdenken noch kognitives oder metakognitives Engagement oder [[rubrics|rubrikbewertete]] Organisation –, unter den Schreibdimensionen verbesserte sich nur der Sprachgebrauch. Zwei Merkmale des Designs zählen für Sprachlehrende: Prompting wurde explizit gelehrt, über eine kategorisierte Bank von Prompts, verknüpft mit bestimmten Schreibzielen, und GenAI-Feedback wurde neben dem Vergleich mit Lehrendenfeedback und wiederholter Überarbeitung genutzt. Die Autorschaftsgewinne, die Lernende berichteten, ruhten auf jener Instruktionsstruktur statt auf dem Werkzeug für sich, und die Autoren benennen reduziertes [[metacognition|Selbstmonitoring]] und abkürzungsorientierte Strategien als die dauerhaften Risiken.
 
 **GenAI-Grammatikunterricht wirkt über Überarbeitung, nicht über Kommentar.** In einem zehnwöchigen Quasi-Experiment mit 88 äthiopischen EFL-Studierenden steigerten Zyklen aus Entwurf, Prompt, Reflexion und Überarbeitung die Grammatik (η² = 0,499) und das gesamte Schreiben, und die Inhaltswerte stiegen, obwohl der Prompt inhaltliches Feedback ausschloss ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
+
+Lernende, die denselben Chatbot nutzen, regulieren ihr Grammatiklernen nicht auf dieselbe Weise. In einem zehnwöchigen DeepSeek-Modul mit 55 chinesischen EFL-Undergraduates ergaben drei kognitiv-motivationale Profile unterschiedliche Strategienetze: Die Gruppe mit hoher sachbezogener Beanspruchung durchlief einen geschlossenen Zyklus aus explizitem Wissen, Monitoring, impliziter Übung und Feedback, die Gruppe mit hoher Belastung pendelte zwischen impliziter Übung und korrigierendem Feedback, und eine kleine Gruppe mit geringer Belastung blieb planungszentriert ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). Die Autoren schlagen kurze Check-ins zu wahrgenommener Schwierigkeit und Bedürfnisbefriedigung vor, um zu entscheiden, welche Lernenden eine strukturiertere Prompt-Routine brauchen.
 
 ## Folgerungen für Sprachlehrende
 

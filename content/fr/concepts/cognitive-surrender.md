@@ -1,7 +1,7 @@
 ---
 title: "Capitulation cognitive"
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:53:22-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 connected_videos: [cognitive-offloading-vs-surrender]
 connected_podcasts: [cognitive-offloading-and-surrender]
 ---
@@ -100,6 +100,7 @@ Les constats de laboratoire rejoignent des travaux de terrain et d'observation q
 ## Concevoir et enseigner contre la capitulation
 
 - **Faire de la vérification le devoir, et non le conseil.** Exigez une première réponse énoncée avant que l'IA ne soit consultée, et demandez aux étudiants de nommer les points où ils l'ont corrigée. Cela transforme une étape de jugement invisible en un artefact évaluable.
+- **Le modèle de Cao place la frontière là où la règle d'arrêt change de mains.** Le modèle de la frontière de délégation épistémique ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) propose que les apprenants tiennent des seuils distincts pour la formulation de la question, la sélection des preuves, l'évaluation des warrants et la clôture, et situe le franchissement décisif dans le transfert conjoint des deux derniers : en retenir un seul laisse une vérification interne avant que la réponse ne devienne la raison de s'arrêter. Il énonce neuf propositions et un programme de quatre études sans données derrière elles, si bien que la frontière est une spécification à tester plutôt qu'une ligne observée. Cela donne à l'exercice de vérification sa cible : ce qui doit rester avec l'étudiant n'est pas la réponse, mais le standard qui autorise à clore la question.
 - **Récompenser les corrections, et non l'usage.** Dans les expériences, des incitations attachées à l'exactitude ont fait monter le délestage vers 37% sans éliminer la capitulation ; les incitations fonctionnent lorsqu'elles rendent la vérification lourde de conséquences, ce qui est aussi le constat derrière [[brcic-effortless-trap-productive-struggle-2026|le piège de l'effort sans peine]] et sa règle de placement — un assistant laissé sans garde-fou a rendu les étudiants environ 17% moins bons à un examen sans aide, et un modèle reconstruit qui retenait les réponses a effacé le préjudice.
 - **Enseigner le discernement, et pas seulement la méfiance.** Parce que le besoin de cognition et l'intelligence fluide prédisaient la résistance alors que la confiance auto-déclarée prédisait la vulnérabilité, la cible entraînable est la capacité de distinguer une bonne production d'une mauvaise sur une tâche précise. [[metacognitive-training-optimal-cognitive-offloading-2026|L'entraînement au calibrage]] par des essais de prédiction suivis de rétroaction en est le prototype abouti : une brève intervention a réduit le biais de rappel dans un analogue de laboratoire de la dépendance excessive.
 - **Faire apparaître le désaccord plutôt que la confiance.** Parce que l'accès a gonflé la confiance même sur de mauvaises réponses, le geste de conception utile est une friction qui présente des preuves contradictoires, des incertitudes ou des contre-arguments, afin que l'apprenant ait quelque chose à évaluer au lieu de quelque chose à accepter. Les dispositifs [[human-in-the-loop-ai|avec intervention humaine]] dotés d'invites de vérification et les [[ai-use-disclosure|exigences de divulgation]] en sont les contreparties institutionnelles.

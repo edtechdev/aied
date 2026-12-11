@@ -1,7 +1,7 @@
 ---
 title: 학습의 전이
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:45:15-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,10 @@ AI를 사용하는 학생들은 AI가 사용 가능한 작업에서 **즉각적�
 2. **영역 차이:** 잘 구조화된 영역(수학) 대 잘 구조화되지 않은 영역(글쓰기)에서 전이가 더 좋습니까?
 3. **개인차:** 높은 [[prior-knowledge|사전 지식]] 학생들이 초보자보다 전이 손실을 덜 겪습니까?
 4. **기술 교정:** 명시적인 "AI 제외" 연습 세션이 도구 의존을 역전시킬 수 있습니까?
+
+위의 연구들만의 문제가 아닙니다. GenAI 보조 학술 글쓰기에 관한 ESL/EFL 연구 41편을 검토한 결과, 성찰적 이득이 지속되는지를 지연 사후 시험으로 확인한 연구는 Tekir 하나였고, 도구를 철회한 뒤에도 이득이 남는다는 것을 입증한 연구는 없었습니다. 포함된 다른 어떤 연구도 모형이 사라진 뒤 같은 필자에게 돌아가지 않으므로, 이 영역에서 철회 이후 구간은 얇게 측정된 것이 아니라 측정되지 않은 것입니다([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
+
+언어를 가로지르는 전이는 기록에서 가장 빈약한 형태입니다. 사우디아라비아에서 진행된 15주 [[english-education|EAP]] 연구에서, 논증 전략이 아랍어로 옮겨 갔다는 주장은 부호화된 성찰 330건 가운데 18건의 자기보고 구절에 기대고 있었고, 그것을 확인할 제1언어 논증 과제는 실행되지 않았습니다. 증거를 제공한 동일한 로그가 성찰하라는 지시도 제공했습니다. 자기보고 전이는 학습자가 자신이 무엇을 했다고 믿는지에 대한 진술이며, 일반화와 학생이 성찰이 무엇을 담아야 하는지를 배우는 것을 구별하지 못합니다([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ### 관련 개념들과의 연결
 

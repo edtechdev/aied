@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "تفکر طراحی (Design Thinking)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-10T18:06:08-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ confidence: low
 connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
 connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:

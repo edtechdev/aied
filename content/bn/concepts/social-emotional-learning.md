@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই-যুগের গবেষণায় সামাজিক-আবেগিক শিখন"
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-25T08:40:54-05:00"
+updated: "2026-12-10T18:19:02-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
 connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -71,7 +71,7 @@ ai_assist:
 ### লজ্জা, অপরাধবোধ ও এআই-ব্যবহারের আবেগীয় প্রতিক্রিয়া
 আবেগ নির্ধারণ করে যে শিক্ষার্থীরা এআই-ব্যবহার কীভাবে দৃশ্যমান করে। [[shame-guilt-ai-regulation-computing-education|সর্পিলে আবদ্ধ]] (19জন কম্পিউটিং শিক্ষার্থী) পেয়েছে যে লজ্জা ও অপরাধবোধ এআই-ব্যবহারের সামাজিক নিয়ামক হিসেবে কাজ করে, গোপন আচরণ ও নির্বাচনী প্রকাশকে চালিত করে এবং হ্রাসপ্রাপ্ত সংকল্প-স্বাধীনতার চক্র তৈরি করে। [[ai-anxiety-strategic-regulation-writing-2026|এআই-উদ্বেগ]]কে একটি শিখন-সম্পদ হিসেবে এআই-এর কৌশলগত নিয়ন্ত্রণে রূপান্তর করা যায়। এগুলো SEL-এর সামাজিক সচেতনতা ও আত্ম-ব্যবস্থাপনাকে [[academic-integrity|শিক্ষাগত সততা]] ও দায়িত্বশীল এআই-ব্যবহারের সঙ্গে যুক্ত করে।
 
-### বিশ্বাস ও অন্তর্ভুক্তির অনুভূতি
+### বিশ্বাস ও [[belonging|অন্তর্ভুক্তির অনুভূতি]]
 SEL সম্পর্ক-ভিত্তিক শিখন ও সামাজিক সংহতিকে সমর্থন করে। [[finkelstein-principled-ai-education-2025|নীতিগত এআই শিক্ষা]] ও [[ai-chatbot-collective-efficacy-collaborative-learning|সহযোগিতামূলক শিখনের জন্য এআই চ্যাটবট]] **অন্তর্ভুক্তির অনুভূতি** ও সামূহিক কার্যকারিতার সঙ্গে যুক্ত — একটি দলের কাজ সম্পাদনের ক্ষমতায় বিশ্বাসের ভাগ-ভাগিনা। ব্রুকিংসের premortem জোর দিয়ে বলে যে এআই-এর অতি-নির্ভরতা সামাজিক-আবেগিক সুস্থতা, শিক্ষক-সহকর্মী সম্পর্ক এবং শিক্ষার্থীর [[privacy|গোপনীয়তা]]/নিরাপত্তাকে হুমকি দেয় — যা অন্তর্ভুক্তি ও সংযুক্তির মাত্রা। [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|শিক্ষক-শিক্ষার্থী বিশ্বাস]] কেন্দ্রীয় বিষয় যে এআই-কে সহায়ক হিসেবে দেখা হয় কিনা।
 
 অন্তর্ভুক্তির অনুভূতির ক্ষেত্রে এখানে একটি তীক্ষ্ণ দিক রয়েছে: এআই-এর কাছ থেকে সহানুভূতি চাওয়ার শাস্তি হতে পারে। [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]] অংশগ্রহণকারীদের এমন একজন কষ্টে থাকা শিক্ষার্থীর কথা পড়তে বলেছেন যে [[conversational-ai|চ্যাটবট]], একজন বন্ধু, একজন থেরাপিস্ট বা কাউকে না বলে গিয়েছিল। চ্যাটবট-অবস্থায় অংশগ্রহণকারীরা ব্যক্তিগতভাবে সবচেয়ে কম ইচ্ছা প্রকাশ করেছেন অর্পণ করার, তারপর সেই শিক্ষার্থী সম্পর্কে সবচেয়ে বেশি উদাসীনতার শব্দ ব্যবহার করেছেন এবং তাকে আরও অচেনা ও আরও হতাশাগ্রস্ত হিসেবে রেট করেছেন। এআই-এর কাছে যাওয়ার পথটির প্রতি সহকর্মী-বিচার উপরের গোপনতাকে আরও জটিল করে তোলে, যার কারণে প্রকাশ-নীতি SEL নকশার অন্তর্ভুক্ত হওয়া উচিত, শুধু সততা-নীতিতে নয়।

@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
 connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:17:12-05:00"
-updated: "2026-12-01T21:17:12-05:00"
+updated: "2026-12-10T23:23:27-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -51,7 +51,7 @@ updated: "2026-12-01T21:17:12-05:00"
 
 **[[equity-in-ai-education|ความเสมอภาค]]และบริบท** กรอบแนวคิดหนึ่งเชื่อมการออกแบบร่วมด้วยเอไอเชิงสร้างสรรค์เข้ากับ[[open-education|แนวปฏิบัติทางการศึกษาแบบเปิด]]เพื่อสนับสนุนการสอน STEM ที่นำด้วยการสืบเสาะในบริบทที่มีทรัพยากรจำกัด โดยใช้[[multilingual-learning|หลายภาษา]]ที่เอไอสร้างขึ้น และ[[simulation|แบบจำลองสถานการณ์]]ที่สอดคล้องกับบริบท
 
-**การเปรียบเทียบหลักฐานโดยมีเอไอเป็นนั่งร้าน** [[ai-information-extraction-undergraduate-thesis-2026|An et al. (2026)]] แสดงให้เห็นว่าระบบสกัดข้อมูลที่ขับเคลื่อนด้วยเอไอเปลี่ยนการทบทวนวรรณกรรมระดับปริญญาตรีจากการสรุปไปสู่**การจัดระเบียบและการเปรียบเทียบหลักฐาน** — ผู้เรียนเคลื่อนจากการอ่านแบบแยกส่วนไปสู่การเปรียบเทียบข้ามการศึกษาและการให้เหตุผลบนฐานหลักฐาน เพื่อสนับสนุนการเรียนรู้บนฐานการวิจัยและการทำวิทยานิพนธ์ให้สำเร็จ สิ่งนี้ทำให้เป็นรูปธรรมว่า[[generative-ai|เอไอ]]สามารถเป็นนั่งร้านให้กระบวนการสืบเสาะในการวิจัยระดับปริญญาตรีสาขา[[stem-education|STEM]]ได้อย่างไร
+**การเปรียบเทียบหลักฐานโดยมีเอไอเป็นนั่งร้าน** [[ai-information-extraction-undergraduate-thesis-2026|An et al. (2026)]] แสดงให้เห็นว่าระบบสกัดข้อมูลที่ขับเคลื่อนด้วยเอไอเปลี่ยนการทบทวนวรรณกรรม[[undergraduate-education|ระดับปริญญาตรี]]จากการสรุปไปสู่**การจัดระเบียบและการเปรียบเทียบหลักฐาน** — ผู้เรียนเคลื่อนจากการอ่านแบบแยกส่วนไปสู่การเปรียบเทียบข้ามการศึกษาและการให้เหตุผลบนฐานหลักฐาน เพื่อสนับสนุนการเรียนรู้บนฐานการวิจัยและการทำวิทยานิพนธ์ให้สำเร็จ สิ่งนี้ทำให้เป็นรูปธรรมว่า[[generative-ai|เอไอ]]สามารถเป็นนั่งร้านให้กระบวนการสืบเสาะในการวิจัยระดับปริญญาตรีสาขา[[stem-education|STEM]]ได้อย่างไร
 
 ## เหตุใดการเรียนรู้แบบสืบเสาะจึงสำคัญต่อการบูรณาการเอไอ
 

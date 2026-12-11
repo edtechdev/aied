@@ -1,13 +1,13 @@
 ---
 title: "Tâm lý học nhận thức (Cognitive Psychology)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T22:53:57-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: "concepts/cognitive-psychology"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -15,8 +15,8 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -29,21 +29,21 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 - Dạy kèm bằng AI được xây trên một "ẩn dụ máy tính" — coi tâm trí như một hệ thống xử lý thông tin có những giới hạn trí nhớ. Ẩn dụ đó mạnh ở đâu, và có thể bỏ sót điều gì quan trọng về cách con người học?
 - Một công cụ AI làm cho một nhiệm vụ trở nên dễ dàng: nó giải thích bước tiếp theo, giảm ma sát, và người học thể hiện rất tốt trong khi dùng nó. Đó có được tính là [[teacher-role|giảng dạy]] thành công? Bạn sẽ biết bằng cách nào liệu người học giờ có thể làm việc đó mà không cần công cụ?
 - Lý thuyết Tải nhận thức phân biệt tải nội tại, tải ngoại lai và tải có ích cho việc hình thành lược đồ. Nếu bạn thiết kế một trợ lý AI, loại tải nào bạn sẽ cố ý giảm, và loại nào bạn sẽ cẩn trọng KHÔNG loại bỏ?
-- Nếu một người học biết mình có thể giảm tải trí nhớ và lập luận cho AI, khi nào đó là một chiến lược khôn ngoan và khi nào là một lối tắt lặng lẽ ngăn cản việc học? Điều gì quyết định sự khác biệt?
-- Thuyết nhận thức giả định kiến thức có thể được chia thành các thành phần và được theo dõi theo thời gian. Điều gì có thể bị mất khi chúng ta rút gọn sự hiểu biết của một người học thành một tập các thành phần kiến thức có thể truy vết?
+- Nếu người học biết mình có thể giảm tải trí nhớ và lập luận cho AI, khi nào đó là chiến lược khôn ngoan và khi nào là lối tắt lặng lẽ ngăn việc học? Điều gì quyết định khác biệt?
+- Thuyết nhận thức giả định kiến thức chia được thành các thành phần và theo dõi được theo thời gian. Điều gì có thể mất đi khi ta rút gọn hiểu biết của người học thành một tập thành phần kiến thức truy vết được?
 
 ## Giới thiệu
 
-Tâm lý học nhận thức là truyền thống lý thuyết học tập coi việc học như một sự thay đổi trong các biểu diễn tinh thần bên trong — khái niệm, lược đồ và thủ tục được giữ trong trí nhớ — thay vì như một sự thay đổi trong hành vi quan sát được. Vốn từ về xử lý thông tin của nó (chú ý, mã hóa, truy xuất, trí nhớ làm việc có giới hạn) đã cung cấp cả ngôn ngữ chẩn đoán cho khó khăn học tập lẫn kiến trúc phía sau [[intelligent-tutoring|dạy kèm thông minh]] và [[knowledge-tracing|truy vết kiến thức]]: những hệ thống suy ra trạng thái bên trong của người học và thích ứng theo đó. Nó vẫn là hệ quy chiếu cho [[metacognition|siêu nhận thức]], [[desirable-difficulties|những khó khăn có ích]] và [[self-regulated-learning|học tập tự điều chỉnh]].
+Tâm lý học nhận thức là truyền thống lý thuyết học tập coi việc học như một sự thay đổi trong các biểu diễn tinh thần bên trong — khái niệm, lược đồ và thủ tục được giữ trong trí nhớ — thay vì như một sự thay đổi trong hành vi quan sát được. Vốn từ xử lý thông tin của nó (chú ý, mã hóa, truy xuất, trí nhớ làm việc có giới hạn) cung cấp cả ngôn ngữ chẩn đoán khó khăn học tập lẫn kiến trúc phía sau [[intelligent-tutoring|dạy kèm thông minh]] và [[knowledge-tracing|truy vết kiến thức]]: những hệ thống suy ra trạng thái bên trong của người học và thích ứng theo đó. Nó vẫn là hệ quy chiếu cho [[metacognition|siêu nhận thức]], [[desirable-difficulties|những khó khăn có ích]] và [[self-regulated-learning|học tập tự điều chỉnh]].
 
 [[seeing-cognitive-representations-eeg-reconstruction|Su và cộng sự (2026)]] tái tạo hình ảnh từ EEG của người học trong các video khoa học và phát hiện độ trung thực của biểu diễn đi cùng hiệu năng bài kiểm tra (hệ số hồi quy 0.8481, R² = 0.79) — bằng chứng trực tiếp rằng một thước đo biểu diễn bên trong có thể chỉ báo mức mã hóa.
 
 ## Những ý tưởng cốt lõi
 
-- **Học tập là sự thay đổi trong các biểu diễn tinh thần bên trong.** Thuyết nhận thức cho rằng học tập bao gồm việc tiếp thu, lưu giữ và tái tổ chức kiến thức trong trí nhớ — khái niệm, lược đồ và thủ tục — chứ không chỉ là sự thay đổi trong phản ứng quan sát được. Điều người học *biết và có thể nhớ lại* mới quan trọng, không chỉ điều họ làm.
-- **Ẩn dụ xử lý thông tin (máy tính).** Tâm trí được coi là một hệ thống xử lý thông tin với những năng lực và điểm nghẽn — [[item-response-theory|đo lường]] năng lực tiềm ẩn, giới hạn trí nhớ làm việc, mã hóa và truy xuất — đúng là mô hình đã khiến dạy kèm bằng AI (một chương trình máy tính mô hình hóa và thích ứng với nhận thức của người học) trở thành một sự ăn khớp tự nhiên.
-- **Chú ý và trí nhớ có giới hạn.** Trí nhớ làm việc có năng lực hạn chế; việc học bền vững đòi hỏi mã hóa vào trí nhớ dài hạn qua luyện tập nhắc lại, khai triển và [[retrieval-spacing-interleaving|luyện tập truy xuất]]. Điều này kết nối thuyết nhận thức với [[research-methods-aied|nghiên cứu]] về [[cognitive-offloading|giảm tải nhận thức]] (ủy thác trí nhớ/xử lý cho công cụ bên ngoài) và với "khoảng cách hiệu năng–học tập" khi AI bỏ qua truy xuất và luyện tập.
-- **Siêu nhận thức điều tiết nhận thức.** [[metacognition]] — việc giám sát và kiểm soát tư duy của chính mình — là một cấu trúc thuần nhận thức, và nó giải thích vì sao việc người học hiệu chỉnh khi nào nên dựa vào AI lại quan trọng cho việc học (xem [[cognitive-offloading|giảm tải nhận thức]] và [[self-regulated-learning|học tập tự điều chỉnh]]).
+- **Học tập là sự thay đổi trong các biểu diễn tinh thần bên trong.** Thuyết nhận thức cho rằng học tập là tiếp thu, lưu giữ và tái tổ chức kiến thức trong trí nhớ — khái niệm, lược đồ, thủ tục — chứ không chỉ là thay đổi trong phản ứng quan sát được. Điều người học *biết và có thể nhớ lại* mới quan trọng, không chỉ điều họ làm.
+- **Ẩn dụ xử lý thông tin (máy tính).** Tâm trí được coi là một hệ thống xử lý thông tin với những năng lực và điểm nghẽn — [[item-response-theory|đo lường]] năng lực tiềm ẩn, giới hạn trí nhớ làm việc, mã hóa và truy xuất — đúng là mô hình khiến dạy kèm bằng AI (chương trình mô hình hóa và thích ứng với nhận thức người học) trở thành ăn khớp tự nhiên.
+- **Chú ý và trí nhớ có giới hạn.** Trí nhớ làm việc có năng lực hạn chế; việc học bền vững đòi hỏi mã hóa vào trí nhớ dài hạn qua luyện tập nhắc lại, khai triển và [[retrieval-spacing-interleaving|luyện tập truy xuất]]. Nó kết nối thuyết nhận thức với [[research-methods-aied|nghiên cứu]] về [[cognitive-offloading|giảm tải nhận thức]] (ủy thác trí nhớ/xử lý cho công cụ bên ngoài) và với "khoảng cách hiệu năng–học tập" khi AI bỏ qua truy xuất và luyện tập.
+- **Siêu nhận thức điều tiết nhận thức.** [[metacognition]] — giám sát và kiểm soát tư duy của chính mình — là cấu trúc thuần nhận thức, giải thích vì sao người học hiệu chỉnh khi nào nên dựa vào AI lại quan trọng cho việc học (xem [[cognitive-offloading|giảm tải nhận thức]] và [[self-regulated-learning|học tập tự điều chỉnh]]).
 - **Kiến thức có thể phân tách và truy vết.** AIED theo thuyết nhận thức giả định kiến thức của người học có thể được biểu diễn thành các thành phần và được theo dõi theo thời gian — nền tảng của [[knowledge-tracing|truy vết kiến thức]], [[cognitive-diagnosis|chẩn đoán nhận thức]] và [[item-response-theory|lý thuyết đáp ứng mục]]. Tính truy vết cũng là một quy tắc tính điểm. Bốn quy tắc cập nhật [[knowledge-tracing|truy vết kiến thức]] chạy trên cùng các chuỗi sự kiện ASSISTments: việc ghi công cho bất kỳ lần hoàn thành nào có trợ giúp tuyên bố 93.9% các cặp sinh viên–kỹ năng đã thành thạo, so với 72.8% khi các dòng có trợ giúp được đọc là những lần thử đầu tiên thất bại. Các cặp mà quy tắc dễ dãi tuyên bố sớm về sau đạt độ chính xác không có trợ giúp 0.709, so với 0.857 ở những nơi các quy tắc đồng thuận ([[crediting-assisted-work-inflates-mastery-2026|Srivastava, 2026]]). Mô hình chỉ theo dõi được điều mà quy tắc bằng chứng cho phép nó đếm.
 
 ## Thuyết nhận thức và AI trong giáo dục
@@ -58,7 +58,17 @@ Lý thuyết Tải nhận thức (CLT) là khuôn khổ nhận thức được �
 
 Tải theo dõi cách nỗ lực được tổ chức, không phải nỗ lực đã tiêu bao nhiêu: trong 67 giáo viên trước khi vào nghề thiết kế kế hoạch bài học với GenAI, nhóm chất lượng cao hơn không khác biệt về nỗ lực tự báo cáo (2.85 so với 3.26) nhưng báo cáo nhu cầu tinh thần thấp hơn (3.09 so với 4.03) và mức bực bội thấp hơn (2.12 so với 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang và cộng sự (2026)]]).
 
-Lý thuyết Nhận thức về Học tập Đa phương tiện của Mayer (CTML) áp dụng cùng các giả định về trí nhớ làm việc cho chính các tài liệu, và các khuyến nghị của nó cụ thể một cách bất thường: người học tiếp thu tốt hơn từ lời và hình cùng nhau so với chỉ từ lời; khi vật liệu ngoại lai được loại trừ; khi một bài học được chia đoạn và để người học tự điều nhịp thay vì trình bày như một đơn vị liên tục; khi lời và hình tương ứng xuất hiện gần nhau và cùng lúc; và khi lời thuyết minh mang tính hội thoại và bằng một giọng người thân thiện thay vì trang trọng hay do máy tạo.
+Lý thuyết Nhận thức về Học tập Đa phương tiện của Mayer (CTML) áp dụng cùng các giả định về trí nhớ làm việc cho chính các tài liệu, và các khuyến nghị của nó rất cụ thể: người học tiếp thu tốt hơn từ lời và hình cùng nhau so với chỉ từ lời; khi vật liệu ngoại lai được loại trừ; khi một bài học được chia đoạn và để người học tự điều nhịp thay vì trình bày như một đơn vị liên tục; khi lời và hình tương ứng xuất hiện gần nhau và cùng lúc; và khi lời thuyết minh mang tính hội thoại và bằng một giọng người thân thiện thay vì trang trọng hay do máy tạo.
+
+### Chú ý: được đo liên tục, hiếm khi được định nghĩa
+
+Thuyết nhận thức đặt chú ý vào nhóm quá trình cốt lõi rồi để thuật ngữ lỏng lẻo, và văn liệu giáo dục AI kế thừa sự lỏng lẻo đó. Ở đây nó chỉ ba thứ khác nhau: ánh mắt hướng về đâu, tâm trí có ở lại với nhiệm vụ không, và nhiệm vụ đòi bao nhiêu nỗ lực kiểm soát. Mỗi thứ có phép đo riêng; gộp chúng lại khiến các con số độ chính xác không so sánh được giữa các bài báo.
+
+Phát hiện tâm trí lang thang cho thấy cái giá của sự lỏng lẻo đó. Bodonhelyi và cộng sự xem xét 60 nghiên cứu rồi chạy lại 14 bộ dữ liệu dưới một giao thức không phụ thuộc cá nhân: AUC trung bình giảm từ 87.6% như báo cáo xuống 59.1% khi mô hình kiểm định trên người học chưa từng thấy ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi và cộng sự, 2027]]). Mọi phương thức đều trên mức ngẫu nhiên và không phương thức nào vượt xa, đó là hiện trạng trung thực của việc [[sensor-and-gaze-analytics|cảm nhận chú ý]] trong lớp học.
+
+Chú ý cũng là kết quả bị cho là bị việc dùng AI làm suy giảm, và bằng chứng tách theo cơ chế. Trong 530 sinh viên đại học, những chiến lược đi cùng với ít xao nhãng kỹ thuật số hơn là chiến lược tự điều chỉnh — đặt mục tiêu, cấu trúc môi trường, quản lý thời gian — chứ không phải ý chí ([[decreasing-digital-distraction-college-online-learning-2026|Shi và cộng sự, 2026]]). Mười ba trẻ sáu đến bảy tuổi và mười sáu người lớn có cùng cuộc trò chuyện năm phút với ChatGPT trong máy quét; người lớn cho thấy kết nối trong mạng mạnh hơn ở mạng trước trán - đỉnh (F(1,27) = 8.77, P = 0.006) và mạng nổi bật (F(1,27) = 5.65, P = 0.025), trẻ em thì không ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus và cộng sự, 2026]]). Đó là khác biệt phát triển nhỏ trong một nhiệm vụ, không phải phán quyết về khoảng chú ý.
+
+Với thực tiễn, sự phân biệt này quan trọng: công cụ báo cáo "chú ý" thường chỉ báo cáo ánh mắt hoặc bộ phân loại lệch nhiệm vụ, và cả hai đều không cho phép khẳng định người học đang tham gia hay đang học. Xem [[student-engagement|sự tham gia của sinh viên]] về phía kết quả.
 
 ### Thuyết nhận thức so với thuyết hành vi và thuyết kiến tạo
 
@@ -74,15 +84,15 @@ Một thực nghiệm năm 2026 cho phía trí nhớ của ranh giới đó mộ
 
 ## Hàm ý cho thiết kế và nghiên cứu
 
-1. **Thiết kế cho sự nội hóa, không chỉ cho hiệu năng.** AIED theo thuyết nhận thức nên được đánh giá dựa trên việc người học có thể truy xuất và áp dụng kiến thức *mà không có* công cụ hay không — chứ không dựa trên hiệu năng có trợ giúp. Đây là [[ai-misuse-learning-harm|khoảng cách hiệu năng–học tập]] và là lý do để đo [[transfer-of-learning|chuyển giao]] khi không có trợ giúp.
+1. **Thiết kế cho sự nội hóa, không chỉ cho hiệu năng.** AIED theo thuyết nhận thức nên được đánh giá theo việc người học có truy xuất và áp dụng được kiến thức *khi không có* công cụ hay không — không theo hiệu năng có trợ giúp. Đây là [[ai-misuse-learning-harm|khoảng cách hiệu năng–học tập]] và là lý do để đo [[transfer-of-learning|chuyển giao]] khi không có trợ giúp.
 2. **Biểu diễn người học, đừng chỉ phản hồi.** Gắn [[student-modeling|mô hình hóa người học]] và [[knowledge-tracing|truy vết kiến thức]] có cấu trúc vào đối thoại AI để hệ thống thích ứng với kiến thức được suy ra thay vì phản hồi trôi chảy nhưng mù quáng.([[educlaw-bench-pedagogical-llm-agents-2026|Lee và cộng sự, 2026]])
-3. **Tôn trọng giới hạn trí nhớ làm việc.** Áp dụng Lý thuyết Tải nhận thức cho UX của AI: giảm tải ngoại lai (ma sát, giao diện quá tải) trong khi bảo tồn xử lý có ích ([[desirable-difficulties|vất vả có ích]], luyện tập truy xuất) thay vì giảm thiểu mọi đòi hỏi nhận thức.
-4. **Hiệu chỉnh siêu nhận thức.** Bởi [[metacognition|siêu nhận thức]] chi phối khi nào người học chọn giảm tải, việc dạy sự hiệu chỉnh (biết mình thực sự có thể làm gì khi không có trợ giúp) là câu trả lời của thuyết nhận thức cho sự phụ thuộc quá mức (xem [[cognitive-offloading|giảm tải nhận thức]]).
+3. **Tôn trọng giới hạn trí nhớ làm việc.** Áp dụng Lý thuyết Tải nhận thức cho UX AI: giảm tải ngoại lai (ma sát, giao diện quá tải), bảo tồn xử lý có ích ([[desirable-difficulties|vất vả có ích]], luyện tập truy xuất) thay vì giảm thiểu mọi đòi hỏi nhận thức.
+4. **Hiệu chỉnh siêu nhận thức.** Vì [[metacognition|siêu nhận thức]] chi phối khi nào người học chọn giảm tải, dạy sự hiệu chỉnh (biết mình thực sự làm được gì khi không có trợ giúp) là câu trả lời của thuyết nhận thức cho sự phụ thuộc quá mức (xem [[cognitive-offloading|giảm tải nhận thức]]).
 
-Phát triển là một câu hỏi riêng: các cơ chế này được coi là ổn định, trong khi [[developmental-psychology|tâm lý học phát triển]] hỏi chúng thay đổi theo tuổi như thế nào và điều đó có nghĩa gì cho việc dùng AI theo nhóm tuổi.
+Phát triển là câu hỏi riêng: các cơ chế này được coi là ổn định, trong khi [[developmental-psychology|tâm lý học phát triển]] hỏi chúng thay đổi theo tuổi như thế nào và điều đó có nghĩa gì cho việc dùng AI theo nhóm tuổi.
 
 ## Những hiểu lầm phổ biến
 
-- **"Biểu diễn tinh thần là không quan sát được, nên các khẳng định nhận thức về học tập chỉ là giả định."** Việc tái tạo hình ảnh từ **EEG** của người học trong các video khoa học phát hiện **độ trung thực của biểu diễn đi cùng hiệu năng bài kiểm tra** (hệ số hồi quy **0.8481, R² = 0.79**). Tiền đề nhận thức về biểu diễn bên trong là có thể đo được, và phép đo đó dự báo kết cục.
-- **"R² cao nghĩa là biểu diễn giải thích được việc học."** R² = 0.79 là một liên hệ mạnh giữa độ trung thực và hiệu năng trên cùng tài liệu. Nó không xác lập rằng nâng cao độ trung thực sẽ nâng cao hiệu năng, mà đó mới là khẳng định can thiệp.
-- **"Các thành phần kiến thức chỉ là một hư cấu mô hình hóa tiện lợi."** Tính phân tách được chính là điều khiến [[knowledge-tracing|truy vết kiến thức]] và [[cognitive-diagnosis|chẩn đoán nhận thức]] trở nên khả thi, và các phương pháp này hiệu quả đến mức giả định đó đúng. Coi nó là hư cấu sẽ vứt bỏ lý do các phương pháp tạo ra được các ước lượng dùng được — trong khi coi nó là sự thật lại phóng đại điều một mô hình đã khớp nói với bạn về một tâm trí.
+- **"Biểu diễn tinh thần là không quan sát được, nên các khẳng định nhận thức về học tập chỉ là giả định."** Tái tạo hình ảnh từ **EEG** của người học trong video khoa học phát hiện **độ trung thực của biểu diễn đi cùng hiệu năng bài kiểm tra** (hệ số hồi quy **0.8481, R² = 0.79**). Tiền đề nhận thức về biểu diễn bên trong đo được, và phép đo đó dự báo kết cục.
+- **"R² cao nghĩa là biểu diễn giải thích được việc học."** R² = 0.79 là liên hệ mạnh giữa độ trung thực và hiệu năng trên cùng tài liệu. Nó không xác lập rằng nâng độ trung thực sẽ nâng hiệu năng — mà đó mới là khẳng định can thiệp.
+- **"Các thành phần kiến thức chỉ là một hư cấu mô hình hóa tiện lợi."** Tính phân tách chính là điều khiến [[knowledge-tracing|truy vết kiến thức]] và [[cognitive-diagnosis|chẩn đoán nhận thức]] khả thi, và các phương pháp hiệu quả đến mức giả định đó đúng. Coi đó là hư cấu sẽ vứt bỏ lý do các phương pháp tạo ra ước lượng dùng được — còn coi đó là sự thật lại phóng đại điều một mô hình đã khớp nói về một tâm trí.

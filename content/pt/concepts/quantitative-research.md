@@ -1,14 +1,14 @@
 ---
 title: Pesquisa quantitativa
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -30,10 +30,10 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 ## Perguntas para refletir
 
-- \"Estudantes que usam um [[intelligent-tutoring|tutor de IA]] pontuam mais alto\" — antes de ler, essa é uma afirmação sobre causação ou sobre correlação, e qual peça única de evidência converteria uma na outra?
+- "Estudantes que usam um [[intelligent-tutoring|tutor de IA]] pontuam mais alto" — antes de ler, essa é uma afirmação sobre causação ou sobre correlação, e qual peça única de evidência converteria uma na outra?
 - Uma pesquisa transversal pode testar um modelo mediacional complexo, mas nunca estabelecer causação. Por que duas variáveis poderiam se correlacionar numa pesquisa mesmo quando nenhuma causa a outra? Você consegue pensar numa forma de ser genuinamente enganado por tal correlação na educação?
-- Instrumentos quantitativos são tão bons quanto aquilo que medem — e a página nota que instrumentos podem medir o construto errado. Quando você preenche uma pesquisa de autorrelato sobre \"confiança\" ou \"engajamento\", o que ela poderia de fato estar capturando em seu lugar, e como você descobriria?
-- Um RCT atribui aleatoriamente estudantes a condições para estimar um efeito causal. O que torna a atribuição aleatória poderosa, e que problemas práticos e éticos surgem quando o \"tratamento\" é uma ferramenta de IA possivelmente útil que está sendo negada a alguns estudantes?
+- Instrumentos quantitativos são tão bons quanto aquilo que medem — e a página nota que instrumentos podem medir o construto errado. Quando você preenche uma pesquisa de autorrelato sobre "confiança" ou "engajamento", o que ela poderia de fato estar capturando em seu lugar, e como você descobriria?
+- Um RCT atribui aleatoriamente estudantes a condições para estimar um efeito causal. O que torna a atribuição aleatória poderosa, e que problemas práticos e éticos surgem quando o "tratamento" é uma ferramenta de IA possivelmente útil que está sendo negada a alguns estudantes?
 - Desenhos longitudinais acompanham os mesmos estudantes ao longo do tempo — essenciais para distinguir desempenho inflado pela IA de aprendizagem durável. Por que um único retrato de notas altas falharia em revelar se a aprendizagem de fato aconteceu?
 - O trabalho quantitativo fornece amplitude e poder causal; o trabalho qualitativo fornece profundidade e significado. Antes de ler o emparelhamento, onde você acha que números isoladamente mais provavelmente o enganaram sobre uma alegação de aprendizagem, e que método você acrescentaria para verificá-la?
 

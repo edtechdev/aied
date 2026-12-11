@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:01:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-08"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -67,6 +67,8 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 השאלות המייסדות של אוריינות מדיה הניחו יוצר עם כוונה. דיפ־פייקים, שיבוט קול ובוטים אוטומטיים שוברים את ההנחה בשלוש דרכים: ייתכן שלחפץ אין מחבר אנושי, הקהל עשוי להיות סינתטי, והכוונה עשויה להיות אופטימיזציה למעורבות ולא שכנוע בידי מישהו.
 
+שבר רביעי שקט יותר: האדם שבפריים עשוי להיות בחירה של אף אחד. הנחיות שנשללו מהן מגדר עדיין החזירו פרופסור גבר לבן בחליפה עבור בקשה כללית להרצאה בסמינר מדיה בתארים מתקדמים, ובקשה לחוקר העוסק במחקר מדיה החזירה גבר אסייתי. מתן שם לנושא החמיר את המצב: עם "על פמיניזם" החוקר נעלם והתמונה הפכה לפוסטר של סלוגנים. לאוריינות מדיה יש אפוא אובייקט ייצוגי לצד הפרובננס, משום שהנחיה לא-מסומנת מתמלאת מהתפלגות האימון והמחיקה מגיעה כתמונה סבירה ולא כסירוב, מה שמציב את קריאת ברירות-המחדל האלה בתוך [[ai-literacy|אוריינות AI]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **הטיעון המותאם-אישית הוא מודל איום השכנוע הנוכחי.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] הקצו באקראי 900 מבוגרים אמריקאים לדיונים מקוונים בני עשר דקות מול אדם או GPT-4, עם או בלי שישה שדות דמוגרפיים רגילים. GPT-4 לא-מותאם היה בלתי-ניתן-להבחנה סטטיסטית מיריב אנושי, בעוד GPT-4 מותאם העלה את סיכויי ההסכמה לאחר הדיון ב-81.2% והיה משכנע יותר ב-64.4% מהמקרים. המשתתפים זיהו יריב AI בכשלושה מתוך ארבעה דיונים, אך הוסטו רחוק יותר כשהאמינו שהיריב הוא AI, ולכן זיהוי המקור לא פעל כחיסון. המניפולציה הייתה בלתי-נראית בפרוזה: מדדי סגנון השתנו מעט בין התנאים, מה שממקם את היתרון באילו טיעונים נבחרו ולא באופן שבו הם נכתבו.
 
 ראיות תכנית הלימודים מרמזות שבתי הספר לא הדביקו את הפער. ראיונות המומחים מתארים את [[teacher-education|הכשרת המורים]] כאילוץ המכריע ולא את התנגדות הסטודנטים, וטוענים בעד מסגור [[critical-pedagogy|פדגוגיה ביקורתית]] שמתייחס להערכה כפרקטיקה אתית ומשתתפת ולא כהכשרה בכלים. דוח שהוזמן עבור מדיה ציבורית מצא שההיצע לבני 14–19 נוטה לכישורי AI פונקציונליים ולהתרחק מהערכה ביקורתית, אף שסקר יותר מ‑40 מסגרות וראיין 35 מומחים ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
@@ -93,7 +95,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 **להשאיר את ההפקה בתכנית הלימודים.** יצירת מדיה הייתה הפדגוגיה שהפכה את הביקורת למוחשית; יצירה עם AI יכולה לתמוך בה רק אם הסטודנטים בוחנים את הבחירות שהכלי עשה עבורם.
 
-הערכת המבנה כביצוע ולא כגישה מקדמת את הנקודה החלשה לפנינו. בניסוי Code Craft של שמונה שבועות עם 28 סטודנטים תת-חוג תאילנדים, אוריינות דיגיטלית עלתה מ-1.51 ל-2.82 ב[[rubrics|מברין]] בן-שלושה נקודות, אך ניהול מידע הגיע בממוצע ל-1.92 ויצירת מידע ל-2.05 מול 2.36 לתקשורת ועבודה עם אחרים ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij and Khlaisang, 2026]]). הציונים הנמוכים ביותר ישבו בצד הייצור של המבנה, שם קורס שעוצר בחיפוש ובהערכה לעולם לא מגיע.
+הערכת המבנה כביצוע ולא כגישה מקדמת את הנקודה החלשה לפנינו. בניסוי Code Craft של שמונה שבועות עם 28 [[undergraduate-education|סטודנטים לתואר ראשון]] תאילנדים, אוריינות דיגיטלית עלתה מ-1.51 ל-2.82 ב[[rubrics|מברין]] בן-שלושה נקודות, אך ניהול מידע הגיע בממוצע ל-1.92 ויצירת מידע ל-2.05 מול 2.36 לתקשורת ועבודה עם אחרים ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij and Khlaisang, 2026]]). הציונים הנמוכים ביותר ישבו בצד הייצור של המבנה, שם קורס שעוצר בחיפוש ובהערכה לעולם לא מגיע.
 
 **למקם ספרן או מומחה מדיה בתוך זרימת העבודה.** התוצאה ההוראתית החזקה ביותר בספרות הזאת מגיעה מעיצוב שבו התייעצות אנושית הייתה מובנית, ולא הוצעה בדיעבד.
 
@@ -101,7 +103,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 ## מגבלות הראיות
 
-רוב המחקרים כאן קטנים, [[self-report-measures|מדווחים-עצמית]] או שניהם: 236 סטודנטים בסקר אחד, 36 ילדים בהתערבות אחת, 412 ספרנים שמדרגים את עצמם. נראות ביבליומטרית אינה פרקטיקה, ומחברי הסקירה הביבליומטרית אומרים זאת במפורש. אין בקורפוס מחקר שמעריך תכנית לימודים משולבת של אוריינות מידע ומדיה, וכלי הגילוי ובדיקת העובדות שהספרות המקצועית ממליצה עליהם ברובם אינם מדודים במקורות האלה. יש להתייחס לטענה שאימות מונחה AI משפר תוצאות כהשערת עיצוב עד שמישהו יבחן אותה מול קבוצת ביקורת.
+רוב המחקרים כאן קטנים, [[self-report-measures|מדווחים-עצמית]] או שניהם: 236 סטודנטים בסקר אחד, 36 ילדים בהתערבות אחת, 412 ספרנים שמדרגים את עצמם. נראות ביבליומטרית אינה פרקטיקה, ומחברי הסקירה הביבליומטרית אומרים זאת במפורש. אין בקורפוס מחקר שמעריך תכנית לימודים משולבת של אוריינות מידע ומדיה, וכלי הגילוי ובדיקת העובדות שהספרות המקצועית ממליצה עליהם ברובם אינם מדודים במקורות האלה. יש להתייחס לטענה שאימות מונחה AI משפר תוצאות כהשערת עיצוב עד שמישהו יבחן אותה מול קבוצת ביקורת. ציר הכוח וההתנגדות הסמוך מפותח בעמוד [[critical-ai-literacy|אוריינות AI ביקורתית]].
 
 ## תפיסות מוטעות נפוצות
 

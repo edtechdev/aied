@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Спеціальна освіта
 created: "2026-10-13T21:33:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-11T00:04:13-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -58,6 +58,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 **Вміст втручань, згенерований ШІ, потребує контролів до генерації, а не лише перевірки після.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] виявили, що практики високо оцінили зручність спільно спроєктованого інструменту Social Story (SUS 86.8), але назвали його зображення узагальнено західними, а трекер поведінки — невідповідним клінічному судженню, пов’язаному з цілями, тобто обмеженнями, які вони встановили б до генерації.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] виходить із матеріалів, а не з розмови: візуально-мовна модель читає фотографії Shoebox Tasks — сконструйованих так, що мета видима в самих об’єктах — і перетворює їх у план, який гуманоїд Nao виконує або демонструє, повідомляючи про точність плану на шести завданнях і без даних здобувачів.
+- **Навчання стратегій переноситься на написані моделлю уривки.** Четверо старшокласників з інвалідністю перейшли приблизно з 28 відсотків до понад 98 відсотків у визначенні теми та цитуванні доказів після навчання за SRSD, і результативність на згенерованих ШІ уривках зрівнялася з опублікованими ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue and Beach (2026)]]).
 - **Проблемна поведінка — це місце, де [[benchmark|бенчмарки]] тьюторів зупиняються.** З 923 діалогів, заземлених на кейсах зі літератури зі спеціальної освіти та освітньої психології, найкраща з 11 моделей задовольнила задокументоване втручання в 55,8% відкритих кейсів і 43,3% довгострокових планів ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Наслідки для викладачів спеціальної освіти
@@ -70,6 +71,11 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **Оберігайтеся від епістемічної маргіналізації.** [[genai-minoritized-knowledges-disability|Критичні погляди]] застерігають, що західноцентричні навчальні дані можуть маргіналізувати знання, зцентровані на інвалідності, — перевіряйте вміст і інструменти ШІ на епістемічну справедливість поряд із [[equity-in-ai-education|справедливість]].
 
 [[randolph-ai-special-education-replication-2026|Randolph та співавтори (2026)]] повторили дослідження ШІ за цілями IEP і виявили, що середня перевага не збереглася в моделі в межах учасника, з поганою узгодженістю між оцінками ChatGPT і людськими, що застерігає від розгляду згенерованих ШІ цілей як еквівалентних написаним людьми.
+
+**Залученість — це перше, що змінює агент, і може бути єдиним.** Вісім нейровідмінних студентів у данському класі спеціальної освіти користувалися генеративним агентом одну сесію з математики, залишили логи подій у застосунку та відповіли на опитувальник із дванадцяти пунктів, без умови контролю й без міри навчання ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca and Khalid, 2026]]). Студенти довше лишалися на завданні й частіше просили допомоги. Проєктна нотатка, яку варто зберегти: для гетерогенної групи крихкість агента за мережевого чи форматного збою є властивістю доступності, а не інженерною прикрістю.
+
+**Вчіть ШІ, а не лише отримуйте від нього допомогу.** У невеликому дослідженні поза класом десять молодих дорослих з інтелектуальними та розвитковими порушеннями (IDD) в інклюзивній післясередній програмі трактували робота на основі LLM як партнера, якого можна навчати, коригуючи інструкції та використовуючи середовищні підказки, коли він не справлявся ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Проєктний висновок для програм переходу та спеціальної освіти — перевіряти ролі, що зберігають агенцію здобувача, вимірюючи при цьому результати, яких дослідження не збирало.
+
 
 ## Поширені хибні уявлення
 

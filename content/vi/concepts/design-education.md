@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục thiết kế (Design Education)"
 created: "2026-11-30T10:18:40-05:00"
-updated: "2026-11-30T10:18:40-05:00"
+updated: "2026-12-10T23:51:43-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: "concepts/design-education"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -72,6 +72,7 @@ Trang này cũng phân biệt với [[design-thinking|tư duy thiết kế]], m�
 - **Phê bình bằng AI có thể được gắn vào sản phẩm thay vì vào lệnh.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] định tuyến phản hồi studio qua một bảng chung gồm các thiết kế, ghi chú và ghim cùng năm hoạt động có giới hạn; nghiên cứu báo cáo mức sẵn sàng được mô phỏng (78% trong 109 nhãn đạt mức Phân tích trở lên), chứ không phải [[learning-gains|thành quả học tập]].
 - **Một rubric quá trình có thể biến việc kiểm chứng AI thành đối tượng được chấm điểm.** [[human-ai-collaboration-design-education-rubric-2026|Orhon và cộng sự (2026)]] đề xuất Báo cáo Merit, một rubric bốn tiêu chí (ý chí tuyển chọn được ghi chép 20%, chuyển dịch kiến tạo 20%, kiểm chứng kỹ thuật dựa trên quy tắc 40%, kiểm toán đồng đẳng 20%) chấm điểm quá trình kiểm chứng AI được sinh viên ghi chép thay vì độ bóng bẩy của sản phẩm, được bảo chứng bởi một phần mở rộng [[tpack|TPACK]] mà họ gọi là Kiến thức Kiểm chứng AI.
 - **Một trình tự hai giai đoạn đánh trọng số các giai đoạn trái với chính lý lẽ của nó.** Một mô-đun truyền thông thiết kế đại học kéo dài mười tuần dành sáu tuần cho việc khám phá cá nhân chiếm 70% điểm mô-đun, rồi bốn tuần cho việc tích hợp nhóm chiếm 30%, kết thúc mỗi giai đoạn bằng một bài [[reflection|phản tư]] viết; 48 sinh viên đã tham gia. Việc sử dụng tạo hình ảnh tự báo cáo chuyển từ 74% người dùng mới ở tuần 1 xuống 41% người dùng thường xuyên ở tuần 10. Không có kỹ năng thiết kế, điểm dự án hay nhóm so sánh nào được đo, nên câu hỏi về [[assessment-validity|giá trị đánh giá]] nằm ở chỗ điểm số được phân bổ: giai đoạn cộng tác, phản tư có tính phê phán — giai đoạn mà khung này được xây dựng xoay quanh — lại là nửa nhỏ hơn ([[huang-dual-phase-design-learning-generative-ai-2026|Huang và cộng sự, 2026]]).
+- **Gắn phân tích văn hóa vào prompt nâng chất lượng được đánh giá, nhưng cả gói và nguồn gốc giới hạn khẳng định này.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang và Leong (2026)]] so sánh một quy trình thẻ Chất liệu–Hành vi–Tinh thần với việc đặt prompt tự do trong một khóa học thiết kế sáng tạo văn hóa; tám giám khảo được làm mù đánh giá 199 bài nộp của 170 sinh viên trên mười một tiêu chí, tổng cộng 1,082 lượt đánh giá, và các bài được hỗ trợ đạt trung bình 4.37 so với 3.64 trên thang bảy điểm. Khoảng cách 0.73 điểm (KTC 95% CR1 [0.34, 1.12]) xuất hiện trên cả mười tiêu chí phụ, nhưng rubric hành xử như một chiều duy nhất: các tiêu chí tương quan ở r = .77 và một thành phần mang 79.0 phần trăm phương sai, nên các giám khảo ghi nhận một ấn tượng tổng thể. Việc phân bổ theo lớp nguyên vẹn, và chỉ 42.9 phần trăm số bài được hỗ trợ có thể truy nguyên về một phiên sinh có ghi chép, nên điều này ủng hộ quy trình như một gói mà không định vị được hiệu ứng ở việc gắn prompt.
 
 ## Studio và phê bình dưới tác động của AI tạo sinh
 

@@ -1,7 +1,7 @@
 ---
 title: Avaliação entre pares
 created: "2026-08-13T17:54:24-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ O padrão se generaliza para a escrita profissional. [[gift-ai-pairr-business-wr
 
 ## A IA generativa como andaimento dentro do feedback entre pares e da avaliação em grupo
 
-O teste mais rigoroso de quanto o desenho importa é um experimento agrupado e randomizado, multissítios. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] randomizou 48 turmas em 4 universidades — 1.176 estudantes do primeiro ano em [[biology-education|biologia]], [[chemistry-education|química]] e [[physics-education|física]] — para quatro condições de argumentação científica: apenas feedback entre pares, feedback direto de IA generativa, feedback reflexivo de IA generativa (autoavaliação e depois crítica da IA), e um híbrido de autoavaliação → feedback entre pares → crítica de IA generativa. A IA generativa direta superou o feedback entre pares na qualidade imediata da argumentação, mas mostrou [[transfer-of-learning|transferência]] mais fraca; os desenhos reflexivo e híbrido produziram maior incorporação do feedback e aprendizagem autorregulada; o híbrido mostrou a vantagem mais clara na aprendizagem conceitual; ambos superaram a IA generativa direta na transferência retardada sem IA. O valor da IA generativa, concluem os autores, depende menos do acesso do que de o ambiente preservar a autonomia e a propriedade do estudante durante a revisão.
+O teste mais rigoroso de quanto o desenho importa é um experimento agrupado e randomizado, multissítios. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] randomizou 48 turmas em 4 universidades — 1.176 [[undergraduate-education|estudantes de graduação]] do primeiro ano em [[biology-education|biologia]], [[chemistry-education|química]] e [[physics-education|física]] — para quatro condições de argumentação científica: apenas feedback entre pares, feedback direto de IA generativa, feedback reflexivo de IA generativa (autoavaliação e depois crítica da IA), e um híbrido de autoavaliação → feedback entre pares → crítica de IA generativa. A IA generativa direta superou o feedback entre pares na qualidade imediata da argumentação, mas mostrou [[transfer-of-learning|transferência]] mais fraca; os desenhos reflexivo e híbrido produziram maior incorporação do feedback e aprendizagem autorregulada; o híbrido mostrou a vantagem mais clara na aprendizagem conceitual; ambos superaram a IA generativa direta na transferência retardada sem IA. O valor da IA generativa, concluem os autores, depende menos do acesso do que de o ambiente preservar a autonomia e a propriedade do estudante durante a revisão.
 
 Sequenciar o feedback de IA antes da discussão entre pares, e não depois dela, também elevou os resultados: contra apenas o feedback entre pares, 122 estudantes chineses de inglês como língua estrangeira que receberam feedback integrado de IA mais pares relataram maior engajamento afetivo, comportamental e cognitivo (η² parcial = 0,29, 0,28, 0,32) e superaram os demais em todas as quatro dimensões de escrita do IELTS, sendo a maior no cumprimento da tarefa (d = 1,41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

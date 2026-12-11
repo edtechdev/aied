@@ -1,7 +1,7 @@
 ---
 title: 評価
 created: "2026-10-10T21:52:56-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 connected_resources: [idstack, lesson-md, master-instructional-design, designing-university-assessment-ai-2027]
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
@@ -13,7 +13,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/assessment
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, formative-assessment, automated-assessment, authentic-assessment, assessment-validity, educational-measurement, automated-essay-scoring, automated-question-generation, oral-assessment, summative-assessment, item-response-theory, psychometrically-aware-ai, learning-analytics, feedback, feedback-literacy, academic-integrity, ai-detection, ai-ed-evaluation, eportfolio, speech-and-voice-technologies, peer-assessment]
-connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026]
+connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026, mejia-faculty-ai-use-assessment-tasks-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -49,10 +49,13 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
 - **形成的評価:** [[ai-technologies|AIシステム]]は、形成的な評価項目を規模に応じて生成・検証・適応させ、[[summative-assessment|総括的]]な評価だけでなく、進行中の指導に情報を与えます。
 - **学習分析と測定:** [[learning-analytics|学習分析]]と[[educational-measurement|教育測定]]は、評価のデータを学習の過程に結びつけ、[[item-response-theory|項目応答理論]]、[[knowledge-tracing|知識追跡]]、[[student-modeling|学習者モデル化]]を用いて成績を解釈します。[[razavi-powers-item-difficulty-llm-2026|Razavi and Powers(2026)]]は、測定の入力としてのLLMによる項目難易度推定を実証しています。RaschのIRTモデルで較正された5,170問のK-5の数学と読みの項目にわたり、GPT-4oのゼロショットの評定は真の難易度と中程度から強い相関を示し(r = 0.83 数学、r = 0.81 読み)ましたが、学年によって異なりました。一方、特徴に基づくアプローチ(LLMで抽出した特徴を木構造モデルに入れるもの)は、r = 0.87に達する相関を得ました。この調査は、試験の専門家のための実用的な7段階のワークフローを提供するとともに、K-5の数学と読みを超える一般化可能性は不明であると注意しています。
 - **フィードバックのループ:** AIによる評価は、ますます、評価から学習へと循環を閉じる[[feedback|フィードバックのループ]]に流れ込みます。
+- **報告された利用は設計に集中し、分析の端で細くなる。** メキシコとチリの5大学の25名の教員を対象とした探索的調査では、18名が評価にAIを使ったと報告した。15名が活動の計画・設計に、15名が測定具の開発に使ったのに対し、学生の解答を分析するために使ったのは5名だった（[[mejia-faculty-ai-use-assessment-tasks-2026|Mejía González ら（2026）]]）。最も多い理由は教材開発（12名）で、レビューやフィードバック（5名）は大きく後れをとった。少なくとも一つの領域でAIを除外した14名のうち、7名は専門的判断や文脈を理由に挙げた。この計数は非確率標本を記述するものであり、普及率として提示することはできないが、利用が評価サイクル全体に及ぶという主張を限定する。というのも、学生の解答を解釈する段階こそ、この集団で利用が落ち込んだ場所だからである。
 - **ルーブリックが基準を再現可能にする:** [[rubrics|ルーブリック]]は、ある作品の読み方を擁護可能なものに変える次元とレベルの記述を明示し、モデルが採点するときに読む仕様である。分析的ルーブリックは次元を分けるので不一致を診断でき、総合的ルーブリックは作品全体を読み、速いが決定的な弱点を隠しうる。生成AIは流暢な出力を必要に応じて生み出せるため、最近のルーブリック研究は対象を製品から過程へと移し([[rubrics-genai-process-based-assessment-2026|Oviedo & Díaz（2026）]])、ルーブリックの精緻化を[[automated-assessment|自動評価]]の信頼性の一部として扱う([[zhao-ai-supported-grading-rubric-refinement-2026|Zhao et al.（2026）]])。
 - **電子ポートフォリオ評価:** [[eportfolio|電子ポートフォリオ]]は、時間をかけて生徒の成果物と省察を集め、過程に基づいたAIに頑健な評価形式とします。生成AIは、ポートフォリオの*過程*を助けることができます——フィードバックを生成し、[[scaffolding|省察に足場をかけ]]、そして(適切な[[rubrics|ルーブリック設計]]によって)評価を支える——一方、ポートフォリオが推論の痕跡と下書きに置く重点は、AIによる捏造に抵抗します。[[ni-lam-multiliteracies-ai-portfolio-2026|AI支援によるポートフォリオ評価]]と[[sutama-chatgpt-eportfolio-speaking-2026|EFLのスピーキングのためのChatGPT+電子ポートフォリオ]]は、AIがポートフォリオの体験と学習者の[[feedback-literacy|フィードバック・リテラシー]]の両方を高められることを示しています。
 - **自由記述の採点の信頼性はモデルに依存する:** [[pecuchova-automated-grading-open-ended-genai-2026|Pecuchova, Benko & Drlik(2025)]]は、1,885件の自由記述のソフトウェア工学の解答について、11のGenAIおよび文埋め込みモデルを2人の専門の採点者と比較しました。ほぼ完全な一致に達したのはGPTo1のみ(Fleissのカッパ0.82)で、参照に基づくモデルは正しいが言い回しが異なる解答を罰しました。GPTo1は監督なしで展開可能と判断された唯一のモデルでしたが、独自のAPIコストを伴うため、著者らは、資源が限られた環境では、進んだモデルと手頃な選択肢を組み合わせる、あるいは[[human-in-the-loop-ai|人間の監督]]を伴うハイブリッドな戦略を勧めています。42件の実証研究(2023年–2025年)を対象としたPRISMA準拠の[[meta-analysis-systematic-review|システマティックレビュー]]は、採点の分野全体にわたって、この条件的な信頼性の像を裏づけています。LLMは閉じた形式と短答の課題では人間の採点者と一致しますが、複雑で自由記述の、あるいは主観的な仕事では人間の判断を完全には置き換えられず、一様な採点の偏りは生じませんでした——モデルはときに寛大で、ときに厳しく、そしてしばしば極端な得点を避けました([[jukiewicz-chatgpt-teacher-assessment-feedback-2026|Jukiewicz and Wyrwa, 2026]])。反復的なルーブリックの精緻化は、高リスクな[[medical-education|医学]]の現場で、LLMの自由記述採点を人間に近い信頼性へと押し上げられます。[[olvet-genai-scoring-open-ended-medical-2026|Olvet et al.(2026)]]は、教員が誤りのパターン分析に基づいて分析ルーブリックと総合的ルーブリックを繰り返し改訂した後、GPT-4が臨床実習前の4問のうち3問で教員の採点者と実質的からほぼ完全な一致に達したこと(重み付けカッパは最大0.94)を、総合的ルーブリックの残りの1問が中程度の一致(κw = 0.54)にとどまったこととともに見いだしました——これは、人間在環のルーブリック設計の見返りと、総合的で合成された課題におけるその限界の両方を示しています。
 - **AI支援による口頭・パフォーマンス評価。** ある[[vocational-education|TVET(技術・職業教育訓練)]]の設計調査は、評価を文字中心の形式から、LLMに支援された対話的な[[oral-assessment|口頭評価]]へと移します。4つのコホートにわたり、33人中21人の学習者が音声の課題を現実的と評価し、リアルタイムに話すことが書かれたポートフォリオよりも能力をよく反映することに異を唱えた者はいませんでした。一方、同一の問いに対する語数はコホート間で5倍から8倍までばらつき、9人の学習者は2語から13語で答え、全員が正解でした。このシステムは、単一のノートパソコン上でMistral 7Bとfaster-whisperを用いて最大12人の同時の学習者にサービスを提供する形でオフラインで動作し、録音は90日後に削除し、採点の判断は評価者に残されました——職場向けの資格における[[human-in-the-loop-ai|人間在環]]評価設計の一例です。([[ai-supported-oral-assessment-tvet-2026|Adams, 2026]])
+
+**教師たちは、GenAI を評価に用いるものとみなすか、それに対して身を守るものとみなすかで分かれる。** オーストラリアの大学教員30名への現象学的インタビューから、評価の領域で五つのカテゴリーが生じた。GenAI の出力を刺激として批評する（7名）、その正確さを批評する（3名）、不正使用から評価を守る（8名）、準備の効率化（8名）、回避（4名）である。学生中心が33%、教師中心が67%だった（[[ellis-university-teacher-orientations-genai-2027|Ellis ら（2027）]]）。同じ分裂はプログラム設計や卒業生の資質でも繰り返され、著者たちはこれを三つの別々の決定ではなく、一つの志向として読んでいる。
 
 ## 妥当性と測定の課題
 
@@ -77,6 +80,8 @@ AIは根本的な[[assessment-validity|妥当性]]の問いを提起します。
 ## AI時代における評価の再設計
 
 評価に関する文献における建設的な問いは、「どうすれば生徒がAIを使うのを防げるか」ではなく、「どうすれば生徒が、将来の仕事を映す文脈で、それを思慮深く使えるようにできるか」です。これは評価を次のものの周りに捉え直します。
+
+Griffin と James は、同じ規則の時間的な版を提案しています。ある課題で道具が許可されるかどうかを決める代わりに、課題はまず学生の支援なしの草稿を順序づけ——道具の使用に対して適用された、指導ではなく[[productive-failure|指導前の試行]]の順序です——次に道具の選択、次にどの提案を実装するかについての判断、そして最後に所有の確認を置きます。彼らの分析の単位は道具ではなく使用であり、そのため模範解答や模範的な答案も、リリースされた模範解答が学生が構築するはずだった応答を供給する以上、チャットボットと同じカテゴリーに入ります。彼らは模範解答を最初の草稿の後ろに移すでしょう。この枠組みは提案されたもので、試行されたものではありません（[[griffin-silver-platter-productive-struggle-2025|Griffin and James, 2025]]）。
 
 - **AIの利用を見えるようにし評価する、本物らしく過程に基づいた課題。** [[authentic-assessment|本物らしい評価]]——価値があり現実的な課題における生徒の成績を検討すること——は、AIの挑戦への主要な対応です。[[llm|LLM]]がもっともらしく再現できるどんな課題もその妥当性を失うため、本物らしさは、リアルタイムの[[collaborative-learning|協働]]、デジタルおよび社会的な貢献、個人の意味形成を中心に再設計されなければなりません。これは、[[zhan-boud-du-authentic-assessment-scoping-review-2025|本物らしい評価のための設計枠組み]]、[[authentic-products-authenticated-processes-2026|本物らしい成果物と認証された過程]]、そして[[tool-invariant-framework-agentic-ai|道具に依存しない過程の評価]]に結びつきます。
 - **妥当性の証拠に根ざした責任ある評価設計**([[responsible-assessment-ai-era-stanford-2026|ASSESSMENT et al., 2026]])
@@ -106,6 +111,10 @@ AIは根本的な[[assessment-validity|妥当性]]の問いを提起します。
 - **革新的な実践は、複数の問題に同時に取り組みうます。** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy(2026)]]は、[[authentic-assessment|本物らしい評価]]、自己評価と[[peer-assessment|仲間評価]]、再評価、[[mastery-learning|基準に基づく採点]]、そして評価を与えないこと(ungrading)という、互いを強め合う5つの実践の組が、「学習のための評価」というパラダイムに沿うことで、生成AI時代に、従来型の総括的で規範参照的な採点の害(表層的な学習、侵食された[[motivation|内発的な動機づけ]]、ストレスと不安、不平等、損なわれた[[academic-integrity|誠実性]])に対抗しうると論じています。彼らは、分野によって採用のむらがあることを見いだしています——自己評価と仲間評価が主流である一方、採点に焦点を当てた革新は周辺にとどまる——そして、教育者に対して、段階的な実験と[[governance|制度的]]な支援に支えられ、評価と採点の革新にもっと積極的かつ相互的に関わるよう求めています。
 
 - **AIを介した評価は多様化しています。** [[aivaluate-anxiety-assessment-2026|AIvaluate]]は、LLMで拡張された[[conversational-ai|対話エージェント]]が、パフォーマンスに基づく評価中の[[anxiety-and-stress|生徒の不安]]を減らしたことを示しています。[[asynchronous-oral-assessment-2026|Pentland(2026)]]は、非同期の口頭評価がより高い関与を提供し、専門職に関連すると知覚されたことを見いだしています。[[graph-its-adaptive-algorithms-2026|グラフベースのITS]]は、適応的な知識状態の追跡を用いて評価に情報を与えます。
+
+## 最近のエビデンス
+
+2026 年の実務者による報告は、5 名・2 年間の AI と評価の実践共同体について、AI が第六の評価の役割を生むのではないと論じている。代わりにそれは、既存の五つの役割をより緊密なループへと圧縮する。25 名の教員によるライティングのプロジェクトは計画したルーブリックを達成できなかったが教員向けの資源を生み、チャットボットは年次報告の補助へと範囲を縮小され、教員評議会のデジタルリテラシー認定は 53 対 33 で否決された後、任意の枠組みとして再構成された。この事例は、機関の方針を待つのではなく、同僚を介した能力構築を支持している。[[foster-ai-assessment-leadership-community-practice-2026]]を参照のこと。
 
 ## よくある誤解
 

@@ -1,7 +1,7 @@
 ---
 title: "Những quan niệm sai lầm về AI (Misconceptions about AI)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T10:58:25-05:00"
+updated: "2026-12-10T23:58:31-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -13,7 +13,7 @@ connected_faqs: [addressing-common-misconceptions-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/misconceptions"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ---
 
@@ -44,7 +44,7 @@ Quan niệm sai lầm về AI quan trọng vì chúng là tiền đề nhận th
 
 ## Quan niệm sai lầm về AI là gì
 
-Một quan niệm sai lầm ở đây không phải chỉ là sự thiếu hiểu biết về cách một mô hình hoạt động — đó là một niềm tin được giữ một cách chủ động, thường tự củng cố, tạo ra những lỗi có hệ thống trong cách sinh viên tương tác với AI. Chúng tương đồng trực tiếp với các quan niệm sai lầm trong lĩnh vực được nghiên cứu trong [[learning-sciences|khoa học học tập]]: ổn định, khả tín và kháng lại sự sửa chữa cho đến khi bị đối diện. Sửa chữa chúng là một mục tiêu cốt lõi của giáo dục [[ai-literacy|năng lực AI]] và [[trust-calibration|hiệu chuẩn niềm tin]].
+Một quan niệm sai lầm ở đây không phải chỉ là sự thiếu hiểu biết về cách một mô hình hoạt động — đó là một niềm tin được giữ một cách chủ động, thường tự củng cố, tạo ra những lỗi có hệ thống trong cách sinh viên tương tác với AI. Chúng tương đồng trực tiếp với các quan niệm sai lầm trong lĩnh vực được nghiên cứu trong [[learning-sciences|khoa học học tập]]: ổn định, khả tín và kháng lại sự sửa chữa cho đến khi bị đối diện. Sửa chữa chúng là một mục tiêu cốt lõi của giáo dục [[ai-literacy|năng lực AI]] và [[trust-calibration|hiệu chuẩn niềm tin]]. Trong các lớp học khoa học máy tính, chúng mang những hình thức cụ thể: trong 145 sinh viên khoa học máy tính, 56.6% giữ một niềm tin sai về lý do việc gợi ý hoàn thành mã thất bại, và 29 người tin rằng công cụ truy xuất mã đã lưu của những người dùng khác ([[misconceptions-cs-mental-models-code-completion-2026|Nabid và cộng sự, 2026]]).
 
 ## Những quan niệm sai lầm phổ biến trong bối cảnh học thuật
 
@@ -60,6 +60,8 @@ Một quan niệm sai lầm ở đây không phải chỉ là sự thiếu hiể
 - **Ảo ảnh thân thiện-an toàn (trẻ em)** — tin rằng một AI có vẻ thân thiện thì vốn dĩ an toàn và ít có khả năng do thám hơn. [[children-ai-safety-misconceptions-2026|Leisten và cộng sự (2026)]] khảo sát 71 trẻ từ 10–16 tuổi (*M*age = 12.90) và chạy sáu nhóm tập trung (n = 36) quanh robot xã hội [[open-source|mã nguồn mở]] Blossom, phát hiện kiến thức AI nền tảng tăng một cách đáng tin cậy theo tuổi (*M* = 4.41 trên 6; β = 0.17) trong khi thái độ về an toàn vẫn lưỡng lự (mức quan trọng *M* = 2.51, an toàn hiện tại *M* = 2.77 trên thang 1–4), được ghi lại qua niềm tin của một đứa trẻ 12–13 tuổi rằng "có lẽ nếu họ là bạn tốt thì anh ấy không do thám nhiều như vậy" — cùng với niềm tin rằng kiến thức của AI có thể bị xóa bằng một lần bấm nút, rằng bị hack sẽ dẫn đến bị bắt cóc, và rằng "wifi bức xạ vào não".
 
 Vùng xám liêm chính có một cấu trúc, không chỉ hai cực. Các cuộc phỏng vấn với 20 sinh viên, cùng với nhật ký trò chuyện và tài liệu khóa học của họ, tìm thấy năm vị trí riêng biệt nơi chính sách AI tồn tại, từ ý định của giảng viên qua chính sách chính thức và tự chính sách của sinh viên đến thực hành thực tế, cộng với 23 lý lẽ biện minh riêng biệt trong sáu nhóm ([[student-rationalization-ai-writing|Kim và cộng sự, 2026]]). Các lý lẽ biện minh mang tính tùy nghi và hậu nghiệm, được lắp ghép để giải thích việc sử dụng đã xảy ra thay vì để hướng dẫn nó. Một lệnh cấm nghiêm ngặt không ngăn được việc sử dụng nhiều bằng việc làm gay gắt thêm xung đột đạo đức ở những sinh viên muốn tuân thủ, điều này đặt mục tiêu sửa chữa ở vị trí chính sách chứ không phải ở phát biểu của quy tắc.
+
+Một sinh viên có thể vừa đánh giá quá cao vừa đánh giá quá thấp cùng một cỗ máy. Trong các nhóm tập trung với mười sinh viên Úc từ 11 đến 13 tuổi, [[mills-genai-misconceptions-middle-school-2026|Mills và Morrison]] ghi nhận AI sinh tạo được mô tả như một kho lưu trữ biết mọi thứ và như một cuộc tìm kiếm web trả về nguồn dễ tin nhất. Chính những sinh viên đó cũng giữ niềm tin ngược lại rằng công cụ chỉ có thể thông minh ngang với người dùng nó, và gần như không ai nêu việc bịa đặt khi được hỏi trực tiếp về các giới hạn. Những mô tả hiện có về các bộ kiểm kê quan niệm sai lầm phần lớn rút ra từ giáo dục đại học. Phiên bản trung học cơ sở bổ sung một mô hình truy xuất về cỗ máy, thứ mà một lời cảnh báo về ảo giác không có gì để bám vào.
 
 ## Những huyền thoại về AI ở cấp thể chế và công chúng
 

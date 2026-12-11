@@ -1,13 +1,13 @@
 ---
 title: "शिक्षार्थी मॉडलिंग और अनुकूली शिक्षण"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-20T17:32:04-05:00"
+updated: "2026-12-10T18:01:51-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -15,7 +15,7 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -94,7 +94,9 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 छिपे भ्रम इसी विफलता को दूसरी ओर से दिखाते हैं: [[correct-answer-trap-misconceptions|Imran and Bulathwela (2026)]] ने पाया कि एक फ़ाइन-ट्यून किए गए वर्गीकर्ता ने दोषपूर्ण तर्क से पहुँचे सही उत्तरों में से 57.4% को पकड़ा, और 1.6% प्रसार पर भी एक 83.6%-शुद्ध तर्क मॉडल ने प्रति पहचान 8 झूठे अलार्म छोड़े — इसलिए सहीपन-आधारित दक्षता संकेत अपूर्ण भी हैं और उन्हें सुधारना महँगा भी।
 
 **एक मॉडल का वैधीकरण कैसे होता है, यह स्वयं एक वैधता प्रश्न है।** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] दिखाते हैं कि लोकप्रिय छात्र मॉडल (BKT, BKT-with-Forgetting, AFM) मानव सीखने को तभी पकड़ने के रूप में दिखते हैं जब उन्हें पूर्ण बहु-सत्र डेटासेट पर पश्चवर्ती रूप से फ़िट किया जाता है; समय-आधारित (वॉक-फ़ॉरवर्ड) क्रॉस-वैधीकरण के तहत — भविष्य के सत्र को पिछले सत्रों से भविष्यवाणी करना, जिस तरीके से ऐसे मॉडल वास्तव में तैनात होते हैं — वे प्रदर्शन को अधिक आँकते हैं, [[retrieval-spacing-interleaving|स्पेसिंग प्रभाव]] को चूकते हैं, और अभ्यास शर्तों को गलत क्रम में रखते हैं। क्योंकि विस्मरण-संवर्धित और विस्मरण-रहित मॉडल सत्रों में लगभग बराबर प्रदर्शन करते हैं, लेखकों का निष्कर्ष है कि विस्मरण अक्सर छात्र पैरामीटरों में अवशोषित हो जाता है, न कि सचमुच प्रतिनिधित्व प्राप्त करता। इस परिवार के लिए सबक यह है कि एक वफादार शिक्षार्थी प्रतिनिधित्व को जिस तरीके से उसका उपयोग होता है, उसी तरीके से वैधीकृत होना चाहिए — और क्षणिक प्रदर्शन को दीर्घकालिक अवधारणा से मिला देना ऐसे मॉडल देता है जो सटीक दिखते हैं फिर भी शिक्षार्थियों को गलत प्रस्तुत करते हैं।
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi और Robb (2026)]] इसी विफलता को वर्गीकर्ता के पक्ष से दिखाते हैं: 153 स्नातक छात्रों के [[problem-solving|समस्या-समाधान]] संवादों से शैली-अनुमान आयामों का अनुमान सटीकता पर मध्यम दिखा, जब तक कि प्रति-वर्ग रिकॉल ने प्रमुख-लेबल पूर्वानुमान को उजागर न किया, जिसमें Intuitive और Global शिक्षार्थी व्यवस्थित रूप से कम पहचाने गए और कुछ-उदाहरण कभी-कभी बहुसंख्यक-वर्ग पूर्वाग्रह को बढ़ा देते थे।
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi और Robb (2026)]] इसी विफलता को वर्गीकर्ता के पक्ष से दिखाते हैं: 153 [[undergraduate-education|स्नातक]] छात्रों के [[problem-solving|समस्या-समाधान]] संवादों से शैली-अनुमान आयामों का अनुमान सटीकता पर मध्यम दिखा, जब तक कि प्रति-वर्ग रिकॉल ने प्रमुख-लेबल पूर्वानुमान को उजागर न किया, जिसमें Intuitive और Global शिक्षार्थी व्यवस्थित रूप से कम पहचाने गए और कुछ-उदाहरण कभी-कभी बहुसंख्यक-वर्ग पूर्वाग्रह को बढ़ा देते थे।
+
+**एक अद्यतन ऐसे शिक्षार्थी को भी बदल सकता है जिसके बारे में कुछ नया नहीं सीखा गया।** जब विद्यार्थी, अभ्यास और अवधारणाएँ एक ही संदेश-पारक ग्राफ़ साझा करते हैं, तो अगले रीफ़्रेश पर एक विद्यार्थी का नामांकन कई हॉप दूर के पड़ोसियों के एम्बेडिंग में गड़बड़ी डालता है, इसलिए लौटते विद्यार्थी की प्रोफ़ाइल उसके बारे में नए प्रमाण के बिना हिल जाती है। तीन ग्राफ़ [[cognitive-diagnosis|संज्ञानात्मक-निदान]] बैकबोन के चारों ओर एक सतत-अधिगम आवरण अधिकांश सेटिंग्स में भोली फ़ाइन-ट्यूनिंग को हराता है, फिर भी हर जोड़ी के लिए विस्मरण ऋणात्मक बना रहता है और ASSIST-17 पर SeGCD के साथ आवरण ने फ़ाइन-ट्यूनिंग से अधिक भुलाया (AF-ACC −0.2093 बनाम −0.1654), इसलिए केवल प्रति-कोहॉर्ट रिपोर्टिंग दिखाती है कि कौन-से शिक्षार्थी हिले ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]])।
 
 ## LLM-युग की मॉडलिंग
 
@@ -113,6 +115,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 ## अन्य अवधारणाओं से संबंध
 
 शिक्षार्थी मॉडलिंग और अनुकूली शिक्षण [[learning-analytics|लर्निंग एनालिटिक्स]] ([[visualization|डैशबोर्ड]] और हस्तक्षेप), [[formative-assessment|निर्माणकारक मूल्यांकन]] (विश्लेषण-चालित मूल्यांकन), और [[feedback|प्रतिपुष्टि]] (वह जो प्रणाली शिक्षार्थी को बताती है) में प्रवाहित होते हैं। यह AI for education की एक मूल धागे के रूप में [[ai-education|शिक्षा में AI]] से जुड़ता है।
+
+## डिजिटल-ट्विन शब्दावली
+
+किसी छात्र-मॉडल को **डिजिटल ट्विन** कहना आम हो गया है, और यह रूपक एक उपयोगी विचार और एक मिथ्या विचार ढोता है। उपयोगी: मॉडल को जीवंत डेटा से अद्यतन रखा जा सकता है और आगे चलाया जा सकता है, जो [[simulating-students|सिम्युलेटेड विद्यार्थियों]] को औसत के बजाय किसी विशेष शिक्षार्थी जैसा व्यवहार करने के लिए चाहिए। मिथ्या: प्रयोगशाला-उपकरण का ट्विन किसी भौतिक प्रणाली की अवस्था को ठीक-ठीक दर्शाता है, और कोई छात्र-मॉडल ऐसा नहीं करता — वह विरल प्रमाण से त्रुटि के साथ अनुमान लगाता है।
+
+इसलिए यह शब्द उपकरणों और [[virtual-labs|वर्चुअल और रिमोट लैबों]] के लिए रखने योग्य है, और जब विषय कोई व्यक्ति हो तो इसे "मॉडल" से बदलना बेहतर है। शिक्षार्थी के ट्विन को मशीन की तरह आधार-सत्य के विरुद्ध अंशांकित नहीं किया जा सकता।
 
 ## सामान्य भ्रांतियाँ
 

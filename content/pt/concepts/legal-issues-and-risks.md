@@ -1,7 +1,7 @@
 ---
 title: "Questões e riscos legais"
 created: "2026-09-18T05:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 - As ferramentas de detecção não conseguem identificar a autoria de forma confiável. Se o instrumento não consegue estabelecer o fato em questão, sobre o que um caso de má conduta está de fato se apoiando?
 - Os dados de supervisão e de detecção por IA são gerados em escala e retidos indefinidamente. Quem carrega a exposição jurídica por esses dados, a instituição ou seu fornecedor?
-- Quando uma política proíbe \"o uso da IA\" sem distinguir [[wright-transcription-not-generation-2026|transcrição de geração]], a regra está protegendo a integridade ou penalizando uma adaptação por deficiência?
+- Quando uma política proíbe "o uso da IA" sem distinguir [[wright-transcription-not-generation-2026|transcrição de geração]], a regra está protegendo a integridade ou penalizando uma adaptação por deficiência?
 
 ## Introdução
 
@@ -64,7 +64,7 @@ O problema de evidência fica por baixo disso. A saída do detector é a evidên
 
 ### Acessibilidade e deficiência
 
-[[wright-transcription-not-generation-2026|Wright (2026)]] argumenta que as proibições abrangentes de \"uso da IA\" são excessivamente inclusivas porque não distinguem a transcrição de fala para texto e o OCR da redação generativa, e que estudantes com condições que afetam o controle motor fino, a legibilidade da caligrafia ou a precisão de digitação historicamente dependeram justamente dessas ferramentas — incluindo produtos autônomos de voz para texto como o Dragon NaturallySpeaking, vários dos quais foram descontinuados ou degradados, com a transcrição movida por IA preenchendo a lacuna funcional. Wright observa que a interseção entre deficiência, tecnologia assistiva e política de má conduta com IA é pouco explorada e que a escala desse deslocamento não foi mensurada empiricamente. A exposição é de forma simples: uma regra que remove o meio principal de um estudante produzir trabalho legível é uma regra que pode precisar de um processo de adaptação para sobreviver. [[shin-ai-policies-sld-2026|Shin]] documenta o mesmo vazio pelo lado da política para estudantes com dificuldades específicas de aprendizagem, e o trabalho da base de conhecimento sobre [[assistive-technology|tecnologia assistiva]] e [[neurodiversity|neurodiversidade]] fornece os termos em torno.
+[[wright-transcription-not-generation-2026|Wright (2026)]] argumenta que as proibições abrangentes de "uso da IA" são excessivamente inclusivas porque não distinguem a transcrição de fala para texto e o OCR da redação generativa, e que estudantes com condições que afetam o controle motor fino, a legibilidade da caligrafia ou a precisão de digitação historicamente dependeram justamente dessas ferramentas — incluindo produtos autônomos de voz para texto como o Dragon NaturallySpeaking, vários dos quais foram descontinuados ou degradados, com a transcrição movida por IA preenchendo a lacuna funcional. Wright observa que a interseção entre deficiência, tecnologia assistiva e política de má conduta com IA é pouco explorada e que a escala desse deslocamento não foi mensurada empiricamente. A exposição é de forma simples: uma regra que remove o meio principal de um estudante produzir trabalho legível é uma regra que pode precisar de um processo de adaptação para sobreviver. [[shin-ai-policies-sld-2026|Shin]] documenta o mesmo vazio pelo lado da política para estudantes com dificuldades específicas de aprendizagem, e o trabalho da base de conhecimento sobre [[assistive-technology|tecnologia assistiva]] e [[neurodiversity|neurodiversidade]] fornece os termos em torno.
 
 ### Equidade linguística e a fronteira apoio–substituição
 
@@ -86,7 +86,7 @@ O direito autoral é a outra questão jurídica neste território, e corre na di
 
 ### Além do portão do campus
 
-Para programas profissionais, a exposição não termina na formatura. Gutowski e Hurley registram que as regras de conduta profissional que vinculam advogados em exercício — o dever de competência tecnológica, a confidencialidade, a supervisão de outros que usam as ferramentas, a franqueza para com o tribunal — já se vinculam ao uso de IA, e que a [[hallucination-risk|autoridade alucinada]] produziu sanções para profissionais que protocolaram casos fabricados. A mesma lógica de transferência se aplica onde quer que uma licença, um registro ou um dever estatutário siga o egresso, razão pela qual as páginas de disciplina de [[legal-education|educação jurídica]] e das [[medical-education|profissões de saúde]] pertencem ao lado desta.
+Para [[professions-education|programas profissionais]], a exposição não termina na formatura. Gutowski e Hurley registram que as regras de conduta profissional que vinculam advogados em exercício — o dever de competência tecnológica, a confidencialidade, a supervisão de outros que usam as ferramentas, a franqueza para com o tribunal — já se vinculam ao uso de IA, e que a [[hallucination-risk|autoridade alucinada]] produziu sanções para profissionais que protocolaram casos fabricados. A mesma lógica de transferência se aplica onde quer que uma licença, um registro ou um dever estatutário siga o egresso, razão pela qual as páginas de disciplina de [[legal-education|educação jurídica]] e das [[medical-education|profissões de saúde]] pertencem ao lado desta.
 
 ## Questões abertas
 

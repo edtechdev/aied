@@ -1,13 +1,13 @@
 ---
 title: Psicologia cognitiva
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:19:19-05:00"
+updated: "2026-12-10T18:27:33-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -23,8 +23,8 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -67,6 +67,16 @@ La teoria del carico cognitivo (CLT) è il quadro cognitivista più ampiamente a
 Il carico seguiva come lo sforzo era organizzato, non quanto se ne spendeva: tra 67 docenti in formazione che progettavano piani di lezione con la GenAI, il gruppo di qualità superiore non differiva sullo sforzo dichiarato (2,85 vs 3,26) ma riportava una domanda mentale inferiore (3,09 vs 4,03) e una frustrazione inferiore (2,12 vs 3,82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 La teoria cognitiva dell'apprendimento multimediale di Mayer (CTML) applica gli stessi assunti sulla memoria di lavoro ai materiali stessi, e le sue prescrizioni sono insolitamente concrete: chi apprende ottiene risultati migliori da parole e immagini insieme piuttosto che dalle sole parole, quando il materiale estraneo è escluso, quando una lezione è segmentata e al ritmo dell'utente anziché presentata come un'unità continua, quando parole e immagini corrispondenti appaiono vicine e nello stesso momento, e quando la narrazione è conversazionale e con una voce umana amichevole anziché formale o generata da una macchina.
+
+### Attenzione: misurata costantemente, definita raramente
+
+Il cognitivismo ha collocato l'attenzione tra i suoi processi centrali e poi ha lasciato il termine vago, e la letteratura sull'educazione con l'IA ha portato avanti quella vaghezza. Negli studi qui raccolti nomina tre cose diverse: dove punta lo sguardo, se la mente resta sul compito, e quanto sforzo di controllo il compito recluta. Ognuna ha la propria misura, e confonderle è la ragione per cui le cifre di accuratezza viaggiano male tra articoli.
+
+Il rilevamento del vagabondaggio mentale mostra il costo di quella vaghezza. Bodonhelyi e colleghi hanno revisionato 60 studi, poi hanno rieseguito 14 dataset sotto un unico protocollo indipendente dalla persona: l'AUC media è scesa dall'87,6% riportato al 59,1% una volta testato il modello su studenti mai visti ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Ogni modalità restava sopra il caso e nessuna lo superava di molto, che è lo stato onesto dell'arte per [[sensor-and-gaze-analytics|percepire l'attenzione]] nelle classi.
+
+L'attenzione è anche un esito che si accusa l'uso dell'IA di degradare, e l'evidenza si divide per meccanismo. Tra 530 studenti universitari, le strategie che co-occorrevano con una minore distrazione digitale erano quelle di autoregolazione — definizione degli obiettivi, strutturazione dell'ambiente, gestione del tempo — non la forza di volontà ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Tredici bambini di sei-sette anni e sedici adulti hanno tenuto la stessa conversazione di cinque minuti con ChatGPT in uno scanner; gli adulti mostravano una connettività intra-rete più forte nelle reti frontoparietale (F(1,27) = 8,77, P = 0,006) e di salienza (F(1,27) = 5,65, P = 0,025), e i bambini no ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). È una piccola differenza evolutiva in un compito, non un verdetto sulle capacità di attenzione.
+
+Per la pratica la distinzione conta: uno strumento che riporta «attenzione» di solito riporta lo sguardo o un classificatore di fuori-compito, e nessuno dei due autorizza l'affermazione che chi apprende sia coinvolto o stia imparando. Si veda [[student-engagement|coinvolgimento degli studenti]] per il lato dell'esito.
 
 ### Cognitivismo vs. comportamentismo e costruttivismo
 

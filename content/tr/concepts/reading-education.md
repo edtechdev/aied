@@ -1,7 +1,7 @@
 ---
 title: Okuma Eğitimi
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:45:13-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -13,7 +13,7 @@ level: [primary education, k 12, higher ed]
 connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
 translation_of: concepts/reading-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Bu bir ölçüm sonucudur, bir sonuç çalışması değildir ve ayrım önemlid
 
 ## Okumayı Değerlendirmek
 
-Okuma değerlendirmesi, YZ'nin en sık işgücü tasarrufu sağlayan aygıt olarak göründüğü yerdir. Almirabi'nin uygulayıcı vaka çalışması, YZ Aracılı Motivasyonel Okuma Değerlendirmesini 53 Arapça-L1 EFL lisans öğrencisiyle altı çoktan seçmeli kısa sınav etrafında kurdu; ders kitabı parçasından YZ üretimi parçalara, gözetimsiz çevrimiçi uygulamadan gözetimli kâğıda geçti ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Puanlar ders kitabı sınavındaki %69,4'ten %76,5'lik bir döngü ortalamasına yükseldi; gözetimsiz sınavlar dışlandığında YZ toplamı ders kitabı sınavının 4,2 puan üzerindeydi. Yazar, parça kaynağının, uygulamanın, gözetimin ve sıranın yalıtılmadığını ve [[motivation|motivasyonun]] hiç ölçülmediğini açıkça belirtir; dolayısıyla veriler bir motivasyonel yararla tutarlıdır, onun kanıtı değildir.
+Okuma değerlendirmesi, YZ'nin en sık işgücü tasarrufu sağlayan aygıt olarak göründüğü yerdir. Almirabi'nin uygulayıcı vaka çalışması, YZ Aracılı Motivasyonel Okuma Değerlendirmesini 53 Arapça-L1 EFL [[undergraduate-education|lisans öğrencisiyle]] altı çoktan seçmeli kısa sınav etrafında kurdu; ders kitabı parçasından YZ üretimi parçalara, gözetimsiz çevrimiçi uygulamadan gözetimli kâğıda geçti ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Puanlar ders kitabı sınavındaki %69,4'ten %76,5'lik bir döngü ortalamasına yükseldi; gözetimsiz sınavlar dışlandığında YZ toplamı ders kitabı sınavının 4,2 puan üzerindeydi. Yazar, parça kaynağının, uygulamanın, gözetimin ve sıranın yalıtılmadığını ve [[motivation|motivasyonun]] hiç ölçülmediğini açıkça belirtir; dolayısıyla veriler bir motivasyonel yararla tutarlıdır, onun kanıtı değildir.
 
 İkinci bir çalışma ters yöne gider ve YZ geri bildirimini puanlama kolaylığı değil öğrenci merkezli bir süreç olarak ele alır. Shenzhen'de 200 yedinci sınıf öğrencisiyle iki aylık yarı deneysel bir çalışmada, Çince okumada ChatGPT destekli [[feedback|geri bildirim]], bir geri bildirim ölçüsünde 30,40 puanlık ve geri bildirim yöneliminde 17,95'lik kazanım üretti; geleneksel geri bildirim sınıfında ise düşüşler görüldü ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen ve ark., 2026]]). İddia edilen mekanizma anlama değil [[feedback-literacy|geri bildirim okuryazarlığıdır]] ve [[assessment|değerlendirme]] sorusu — puanların koşullar arasında aynı anlama gelip gelmediği — açık bırakılmıştır.
 
@@ -92,11 +92,15 @@ Disleksili öğrenenler için 2018'den 2024'e 72 çalışmanın [[meta-analysis-
 
 ## Kanıtların Gösterdiği ve Göstermediği
 
-Hat ölçüm açısından zengin, sonuç açısından yoksuldur. Doğrulanmış araçlar (AIR), doğrulanmış güçlük modelleri (CLARA, Bird) ve giderek büyüyen bir üretim ile sadeleştirme araçları kümesi vardır. Bir okuma müdahalesini anlama kazanımlarına bağlayan çok az kontrollü çalışma vardır ve değerlendirme çalışmalarının birkaçı parça kaynağını uygulamayla ya da gözetimle karıştırır. Örneklem büyüklükleri küçüktür: okuma değerlendirmesi vakasında 53 öğrenci, uyarlanmış okumalar çalışmasında 24, en büyük yarı deneyde 200 yedinci sınıf öğrencisi. Kanıt, yerleşik bir etkiyi değil bir tasarım uzayını belgeler.
+Hat ölçüm açısından zengin, sonuç açısından yoksuldur. Doğrulanmış araçlar (AIR), doğrulanmış güçlük modelleri (CLARA, Bird) ve giderek büyüyen bir üretim ile sadeleştirme araçları kümesi vardır. Bir okuma müdahalesini anlama kazanımlarına bağlayan çok az kontrollü çalışma vardır ve değerlendirme çalışmalarının birkaçı parça kaynağını uygulamayla ya da gözetimle karıştırır. Örneklem büyüklükleri küçüktür: okuma değerlendirmesi vakasında 53 öğrenci, uyarlanmış okumalar çalışmasında 24, en büyük yarı deneyde 200 yedinci sınıf öğrencisi (2026 Kuzey İrlanda değerlendirmesi dışında). Kanıt, yerleşik bir etkiyi değil bir tasarım uzayını belgeler.
 
 Erken ilkokul akıcılığı şu ana kadarki istisnadır: bir okulda, 6 hafta boyunca haftada en az 10 dakika kaydı olan birinci ve ikinci sınıf öğrencileri düşük dozlu akranlarını geride bıraktı (g = 0,56); bu bir deneyden ziyade bir doz karşılaştırmasıdır ([[burns-ai-tutor-reading-growth-2026|Burns ve Morton (2026)]]).
 
+Şimdiye kadarki en büyük YZ okuma özel dersi testi bir deney değil, bir doz-yanıt çalışmasıdır. Kuzey İrlanda'da P3, P5, P7 ve Year 8'deki 5.004 öğrenci 114 okulda Amira Learning'i kullandı. Platformun kendi okuma ölçütündeki gelişme, haftada 10 dakikanın altında 0,06'lık bir etki büyüklüğünden 30 dakika ve üzerinde 0,45'e yükseldi. 778 çiftin eşleştirilmiş karşılaştırması en üst katman farkını 0,25 olarak koydu. Öğrencilerin yalnızca %7,03'ü amaçlanan doza ulaştı ve tüm ölçütler platformun içinden geldi; dolayısıyla eğri, okuma gelişimi kadar Amira'nın görevlerindeki pratiği de betimler ([[afonso-reading-with-ai-northern-ireland-2026|Afonso ve Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes ve arkadaşları (2026)]], yedi İngiliz ortaokulunda 344 onuncu sınıf öğrencisiyle ön kayıtlı bir deneyde bir sohbet robotunun okurlara yardımcı olup olmadığını sınadı. Her öğrenci iki tarih parçasını bir LLM ile, not alma ile ya da her ikisiyle okudu; üç gün sonra not alma tek başına LLM'yi gerçek hatırlamada (d = 0,44), anlamada (d = 0,38) ve serbest geri çağırmada (d = 0,21) geçti. LLM + Notlar ilk ikide bir miktar yer kazandı ancak serbest geri çağırmada kazanmadı (beta = −0,08; p = ,854). Öğrenciler LLM'i daha kolay, daha yardımcı ve daha keyifli bulduklarını bildirdi ama daha düşük puan aldılar ve birleşik koşuldakilerin %25,63'ü ifadesinin %70'inden fazlasını notlarına kopyaladı.
+
+**Erken temel okuryazarlık ayrı bir tasarım sorunudur.** 2026 tarihli bir Fab AI kılavuzu, bir YZ okuma özel dersinin hedef dilin ses–simge eşlemesini bilmesi, sesleri doğrulanmış bir sırayla sunması ve çözümlenebilir metin sağlaması gerektiğini savunur — genel okuma araçlarının ve mevcut YZ özel ders kıyaslamalarının büyük ölçüde sınamadığı yetenekler ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo ve Davidson, 2026]]).
 
 ## Yaygın yanlış anlamalar
 

@@ -1,7 +1,7 @@
 ---
 title: רווחה
 created: "2026-10-12T19:25:00-04:00"
-updated: "2026-11-29T15:45:03-05:00"
+updated: "2026-12-10T19:26:30-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-05T09:55:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -85,9 +85,17 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 הנתון הברור ביותר לשכיחות במוסד אחד מגיע מסקר באוניברסיטה בריטית גדולה אחת, שבו רבע מ-2,020 משיבים דיווחו על שימוש בבינה מלאכותית יוצרת לתמיכה בבריאות הנפשית בחצי השנה הקודמת. [[lambert-genai-mental-health-support-students-2026|Lambert and colleagues (2026)]] מצאו שהשימוש התרכז בקרב סטודנטים עם רווחה נמוכה יותר בסולם רווחה חיובית מאומת, סטודנטים עם מוגבלות מוצהרת, סטודנטים בגילים 26 עד 29, וסטודנטים המזדהים כאסייתים — ו-2.7% אמרו שפנו לכלי בעודם חווים מחשבות של פגיעה עצמית. זהו נתיב תמיכה הפועל מחוץ לשירותי ייעוץ, ולכן המחברים טוענים שאוניברסיטאות צריכות לצפות אותו ולא להתייחס אליו כאל חידוש. המגבלות תלולות: מוסד אחד, שיעור תגובה של 9.1%, ושימוש מדווח-עצמי.
 
+סקירת בריאות נפש של צעירים מספקת את צד העיצוב של אותה תמונה. סקירת PRISMA של 57 מחקרים על התערבויות דיגיטליות לבריאות נפשית מבוססות AI לבני נוער ולצעירים במלזיה מדווחת שהקבלה עלתה מ-8.3% ל-36.8% אחרי שימוש במחקר אחד וירדה מ-53.19 ל-44.62 באחר. היא קוראת את הפער כעיצוב אינטראקציה שקובע אימוץ ולא כחשיפה, ומארגנת את השאר סביב מעורבות, ברית טיפולית, אפקטיביות ואתיקה (Mohd Shah & Mohd Zaharim, 2026, [*התערבויות דיגיטליות לבריאות נפשית מבוססות AI לצעירים: סקירה שיטתית של מוכנות AI, מעורבות משתמשים ורווחה*](https://doi.org/10.1016/j.chbah.2026.100403)). שתי הסתייגויות חלות לפני שמשתמשים בה כדי להצדיק שירות בקמפוס. הסקירה אינה בוחנת שום סביבה חינוכית ושום תוצאת למידה, ולכן היא מדברת על התמיכה שהסטודנטים פונים אליה ולא על הוראה, והערכת ששת הפריטים שלה דירגה את כל 57 המחקרים שנכללו ב-100%, ולכן אינה יכולה להבדיל בין ראיה חזקה לחלשה.
+
+תחת קריסת תשתיות שאלת הרווחה הופכת לשאלה אם הפוטנציאל יכול להיות מופעל בכלל. [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub ו-Shuayb]] ראיינו תשעה חברי סגל בעזה ומצאו שהם קראו את ירידת הציונים של סטודנטים בעלי פוטנציאל גבוה כמסלולים חסומים ולא כיכולת אבודה, וקיבלו למידה נתמכת-AI רק כתוספת מודרכת המותנית בחשמל, במכשירים, בקישוריות ובליווי. ספרות הרווחה עוסקת במתח ובשייכות בתוך מוסדות מתפקדים. החשבון הזה מוסיף את המקרה שבו המוסד עצמו נפגע וכלי שזקוק לחשמל ולרוחב פס אינו יכול להיות ההתערבות.
+
+היחס בין שימוש ב-AI לרווחה עשוי שלא להיות מונוטוני. [[yang-ai-empowerment-paradox-inverted-u-2026|Yang]] טוען, מניתוח תיאורטי ולא מנתונים חדשים, שההגברה עולה כשסטודנטים מעריכים את ה-AI כמגביר מסוגלות ואז יורדת כשההאצלה שוחקת אוטונומיה ומסוגלות נתפסת, כששחיקה דיגיטלית היא שלב התיווך ומסוגלות עצמית אקדמית היא הגבול. הטענה לא נבדקה והמחבר עצמו אומר זאת, אך היא מייצרת תחזית שבסיס הראיות הנוכחי אינו מתוכנן לבדוק: שאותה כמות שימוש ב-AI יכולה להועיל בקורס אחד ולהזיק באחר בהתאם למה שהסטודנט מאמין שהוא עדיין עושה.
+
 ## רווחה כשיקול עיצוב
 
 נושא חוזר הוא שרווחה צריכה להיות שיקול עיצוב מודע בבינה מלאכותית בחינוך, לא מחשבה שנייה. זה אומר: לתכנן AI שיתמוך בקשרים אנושיים במקום להחליף אותם; להבטיח שסטודנטים יוכלו לשמור על סוכנות וביטחון במקום לחוות [[anxiety-and-stress|חרדה מושרית AI]] או הסתמכות מופרזת; לתמוך ביכולת וברווחה של המחנכים כשהם משלבים AI; ו[[ai-ed-evaluation|להעריך מערכות AI]] לא רק על פי [[learning-gains|תוצאות הלמידה]] אלא גם על פי האפקטים שלהן על רווחת הסטודנטים והמורים. [[research-methods-aied|מחקר]] מחבר רווחה ל[[motivation|מוטיבציה]], ל[[self-regulated-learning|וויסוס עצמי]] ול[[student-experience|חוויית הסטודנט]] (שייכות ומעורבות). [[daoism-ai-education-philosophy-2026|Xie (2026)]] טוען לטלוס חינוכי מתאים: האידאל הנגדי הדאואיסטי "ז'נרן" (真人) מחליף אופטימיזציה חלקית ב"שלמות מטופחת", ומדמיין מחדש למידה כאינטגרציה הרמונית של עצמו, חברה וקוסמוס, ועומד על כך ש"אף סטודנט אינו סט נתונים לניהול בלבד, אלא ישות שלמה המסוגלת להשיג שוויון נפש."
+
+האם GenAI תומך ברווחה או מערער אותה עשוי שלא להיות ניתן להכרעה ברמת הפעולה. בחמישה שלישיות חברות, סטודנטים הניחו את הגבול לפי הסיכון והמטלה, תפסו פענוח-תמליל קצר כהכנה וטיוטת חיבור כהחלפה, והמחברים קראו את אותה בקשה להסבר כמגבירה כשהסטודנט פתר את הבעיה הבאה לבדו וכמחליפה כשהמתין למודל. הדיווחים קודדו מול שמונת מרכיבי סולם Flourishing בלי חישוב ציון, ולכן זו עדות על [[self-efficacy|מסוגלות]] ועל [[deskilling|ניוון]], לא תוצאת רווחה. מה שהיא מוסיפה הוא שתדירות שימוש אינה יכולה להבדיל בין השניים ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 **בסיס הראיות החברתי-רגשי אינו אומר מי צריך לפעול.** [[meta-analysis-systematic-review|סקירה שיטתית]] של 65 מחקרים בצומת של AI ו[[social-emotional-learning|למידה חברתית-רגשית]] מצאה שכמעט שלושה רבעים לא הזכירו השלכות מדיניות כלל, והמיעוט שכן עשה זאת סיפק הנחיה מועטה לגבי שחקנים ספציפיים בנושאי פרטיות, [[teacher-education|הכשרת מורים]] או הקצאת משאבים ([[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]). רווחה כשיקול עיצוב מחזיקה אפוא ראיות על אפקטים ומעט מאוד על אחריות, מה שמשאיר את השאלה מי מעצב למענה בידי המוסד ולא בידי הספרות.
 

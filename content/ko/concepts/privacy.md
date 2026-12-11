@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 프라이버시
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:24:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-11-24T10:35:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 
 - **역량과 권한은 따로 실패합니다.** 학습자 데이터 보호를 위한 가설-이론 틀은 두 가지 대조적인 실패를 지명합니다. 프라이버시 문제를 알아보지만 그에 대해 행동할 권한이나 승인된 대안이 없는 교사, 그리고 보호된 서비스를 제공하면서도 교사가 불필요한 정보를 공개하거나 근거 없는 추론을 받아들이는 기관입니다([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). 이 틀은 학습자 데이터를 수집, 전송, 추론, 공개하는 각 결정을 분석 단위로 다루며, 입증된 역량과 기관적 가능화를 따로 측정합니다.
 
+**교수진은 학생을 지켜보는 바로 그 시스템으로 감시받습니다.** 2026년 AAUP 설문은 AI가 DEI나 젠더 같은 용어를 찾아 강의계획서를 스캔한 사례, 외부 업체가 사용하는 대학 이메일 계정, 필수 플랫폼 안에 끌 수 있는 스위치 없이 들어간 챗봇 기능에 관한 진술을 수집했습니다([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). 이 가운데 동의를 받았다고 서술된 것은 없었고, 응답자들은 어떤 보호 장치가 적용되는지 알 수 없다고 말했습니다. 이것은 원격 감독과 구분할 가치가 있습니다. 시스템이 시험을 치르는 학생을 지켜보는 것이 아니라, 기관이 통제하고 공급업체가 읽을 수 있는 인프라를 통해 가르치도록 고용된 사람을 지켜보고 있습니다.
+
 ## 아동 안전과 K-12 보호
 
 [[k-12]] 환경은 학습자가 미성년자이므로 더 강한 프라이버시 보호를 요구합니다. 이것은 프라이버시를 데이터 보호를 넘어 [[pedagogical-safety|교수법적 안전과 심리적 안전]]로 확장합니다. 아동이 쓰는 도구는 그들의 데이터를 보호하는 데 그치지 않고 그들을 해악으로부터도 보호해야 합니다. [[child-safety-genai|아동 안전 연구]]는 일반 목적의 안전 분류기가 아동으로부터 비롯된 교육 관련 비안전 프롬프트를 탐지하는 데 종종 실패하며, 학교가 표준 모형 보호 장치가 어린 사용자를 보호한다고 가정할 수 없다고 경고합니다 — 아동 특정 평가, 사건에 근거한 시험, 그리고 [[human-in-the-loop-ai|인간의 감독]]이 필요합니다. 이러한 틀짓기는 프라이버시를 [[equity-in-ai-education|형평성]]에 연결합니다. 기본적인 안전과 프라이버시 실천에 의해 보호되는 사람이 누구인가는 그 시스템이 누구의 안전과 자율성을 양보할 수 없는 것으로 다루는지를 반영합니다.
@@ -90,6 +92,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **프라이버시를 정책의 사후 대책이 아니라 설계 요건으로 다루십시오.** [[teachlm-post-training-llms-education|TeachLM]] 사례는 동의, 익명화, 안전한 데이터 취급이 데이터 파이프라인 자체에 내장될 수 있음을 보여 줍니다 — [[intelligent-tutoring|AI 튜터]]를 효과적으로 만드는 실제 데이터를 윤리적으로 확보하는 모형입니다.
 - **데이터 최소화를 위해 설계하십시오.** 상호작용 데이터를 기본으로 쌓아 두는 대신 적응이 요구하는 것만 수집하는 접근(엣지·연합 AI, 기기 내 처리)을 택하십시오. [[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati 외(2026)]]는 이것을 [[cognitive-diagnosis|인지 진단]]에 대해 구체적인 연합 형태로 보여 줍니다. 여러 상업용 [[llm|대규모 언어 모델]] API가 집계 전에 각 모형의 예측에 국소적으로 ε-국소 차등 프라이버시 노이즈를 더해 진단에 협력하므로, 어떤 제공업체도 원시 학생 데이터를 보지 못합니다 — 민감한 학습자 궤적을 중앙 집중화하지 않으면서 [[intelligent-tutoring|AI 튜터링]]을 작동 상태로 유지하는 프라이버시 보존 구조입니다. 연합 학습은 또한 **데이터 공유 없는 기관 간 분석**을 가능하게 합니다. [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 외(2026)]]는 연합 집계를 통해 기관들에 걸쳐 다중과업 학업 위험 모형을 훈련하여 원시 학습자 데이터는 로컬에 남고 모형 매개변수만 공유되게 합니다 — 중앙 집중식 [[learning-analytics|학습 분석]]에 대한 협력적이고 프라이버시를 보존하는 대안으로, 기관 간 패턴을 포착하면서 데이터 주권을 유지합니다.
 - **정체성을 관리하기보다 제거하십시오.** [[intelligent-tutoring|AI Tutor Pro]]는 학생에게 계정이 필요 없고 프로필을 남기지 않도록 구축되었습니다. 이 프라이버시 모형은 정체성 위험을 사후에 통치하는 대신 제거하는 설계 선택입니다([[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston, 2026]]). 대부분의 프라이버시 조언은 기관에게 감사하고 최소화하고 동의하라고 요구합니다. 이것은 더 저렴한 구조적 대안이며, 도구가 학습자가 누구인지 알 필요가 없는 곳이라면 어디에나 적용됩니다.
+- **기록이 아니라 영상을 비식별화하십시오.** 민감한 주제를 다루는 토론 중 각 학생의 피드를 실시간으로 만화화하는 것은 식별 가능한 얼굴을 제거하면서 표현된 정서적 어조를 높였습니다. 이는 동의서가 제공하지 못하는 [[learning-analytics|학습 분석]] 신호를 지키는 수집 측면의 설계입니다([[eze-anderson-worsley-cartoonification-visual-privacy-2026|Eze, Anderson and Worsley, 2026]]).
 - **교수법보다 먼저 테넌시를 선택하십시오.** Wells(2026)는 공공 챗봇이 아니라 대학이 라이선스를 보유한 Copilot에서 사회학 연구 보조 파일럿을 운영하여 학생의 작업이 기관의 Microsoft 365 환경 안에 머물게 했고, 접근을 다섯 개 단위의 훈련 모듈과 80%를 통과 기준으로 하는 다섯 문항 퀴즈 뒤에 두었습니다([[wells-genai-research-assistant-sociology-2026|Wells (2026)]]). 프라이버시 통제와 역량 관문이 하나의 배포 결정으로 함께 출시되었습니다.
 - **명시적이고 정보에 근거한 동의를 확보하십시오.** 학습자 데이터가 AI 개발이나 개선에 쓰이는 곳에서는 기관이 수집, 저장, 사용에 대해 투명해야 하며 — 학생에게는 의무화된 플랫폼이 아니라 실제 선택이 있어야 합니다.
 - **누가 보호되는지를 감사하십시오.** 프라이버시 보호 장치는 일부 학습자만을 보호하는 것으로 기본 설정되어서는 안 됩니다. [[equity-in-ai-education|형평성]]은 연령, 언어, 장애, 사회경제적 선에 걸쳐 같은 배려가 적용되도록 요구합니다.
@@ -97,6 +100,8 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 ## 연결
 
 프라이버시는 [[learning-analytics|학습 분석]](데이터 수집자), [[personalized-learning|개인화 학습]](데이터 소비자), [[k-12]](강화된 보호), [[ethics|윤리]](규범적 체계), [[regulation|교육에서의 AI 규제]](법적 요건), [[governance|AI 거버넌스]](기관적 책임), [[equity-in-ai-education|형평성]](누가 보호되는가), [[pedagogical-safety|교수법적 안전과 심리적 안전]](아동 보호), [[educational-policy-ai|교육 AI 정책]](정책적 대응)와 연결됩니다. 이는 교육에서 책임 있는 AI 배치가 충족해야 할 근본적 제약 중 하나입니다 — 지식베이스의 틀짓기에서 신뢰할 수 있는 AI가 신뢰할 수 있는 데이터에서 시작하는 이유입니다.
+
+**주의 모니터링은 고위험 인프라로 도착할 것입니다.** 그것이 필요로 하는 신호는 생체 인식이며, 그 정확도가 얇다고 밝힌 벤치마크는([[sensor-and-gaze-analytics|센서 및 시선 분석]] 참조) EU AI Act 아래에서 그러한 시스템이 고위험으로 분류될 가능성이 높다고 지적합니다. 저자들은 연속 모니터링이 판옵티콘과 호손 효과를 불러들인다고 덧붙입니다. 학생들이 자료에 참여하는 것이 아니라 알고리즘을 위해 주의를 수행하게 된다는 것입니다([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi 등, 2027]]). 형편없이 작동하면서 배치에 이만큼의 비용이 드는 능력은 두 번 정당화되어야 합니다.
 
 ## 흔한 오해
 

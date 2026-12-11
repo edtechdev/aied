@@ -1,7 +1,7 @@
 ---
 title: Awatary SI i syntetyczni nauczyciele
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: '2026-11-22T12:10:00-05:00'
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
@@ -22,7 +22,7 @@ ai_assist:
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
 created: '2026-12-01T17:08:46-05:00'
-updated: '2026-12-01T17:08:46-05:00'
+updated: "2026-12-10T22:32:16-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -45,7 +45,7 @@ Materiał jest zorganizowany według ról: jaką rolę zajmuje syntetyczny czło
 
 ## Sześć ról, które może przyjąć syntetyczny człowiek
 
-**Nauczyciel na ekranie.** Sklonowany prezenter prowadzi nagrany wykład wideo. W dużym internetowym kursie licencjackim [[personalized-ai-generated-videos-preference-2026|Tomlinson i wsp. (2026)]] wyrenderowali trzy dopasowane dziedzinowo warianty każdego tematu za pomocą awatara HeyGen sklonowanego z nauczyciela, przejrzeli je przed publikacją i wgrali do LMS.
+**Nauczyciel na ekranie.** Sklonowany prezenter prowadzi nagrany wykład wideo. W dużym internetowym kursie [[undergraduate-education|licencjackim]] [[personalized-ai-generated-videos-preference-2026|Tomlinson i wsp. (2026)]] wyrenderowali trzy dopasowane dziedzinowo warianty każdego tematu za pomocą awatara HeyGen sklonowanego z nauczyciela, przejrzeli je przed publikacją i wgrali do LMS.
 
 **Tutor lub agent pedagogiczny.** [[elevate-genai-virtual-tutors|ELEVATE]] buduje awatara-tutora 3D działającego w całości na lokalnym sprzęcie, z warstwą dla nauczyciela kontrolującą personę, głos, postawę i tempo. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] opisuje tę samą rolę w mediach immersyjnych: agent, który prowadzi, pyta i wyjaśnia.
 

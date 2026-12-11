@@ -1,12 +1,13 @@
 ---
 title: Uigaji
 created: "2026-10-13T06:25:00-04:00"
+updated: "2026-12-10T22:40:29-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -18,7 +19,7 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 connected_resources: [openmaic, primer]
 ---
@@ -58,6 +59,8 @@ Uigaji upo katika kiini cha mbinu za [[pedagogy|kufundisha]] za [[experiential-l
 - **Uigaji uliobuniwa pamoja na mwalimu na AI.** Uigaji shirikishi unaosaidia kujifunza kwa dhana na maendeleo ya uwezo ni adimu katika nyanja za vitendo, na uzalishaji wa GenAI mara nyingi haina uhalali wa kipaza sauti. Katika [[stem-education|elimu ya STEM inayotegemea drone]], uigaji uliobuniwa pamoja na mwalimu na AI uliowekwa katika mtaala wa vitendo vingine sawa ulitathminiwa na ubuni wa awali–jambo la karibu kati ya wanafunzi 30 wa sekondari, kuchunguza iwapo mafunzo yanayosaidiwa na uigaji hutoa [[learning-gains|matokeo ya kujifunza]] bora ([[simulation-assisted-drone-learning-stem-2026|Yeung, 2026]]). Kando na hilo, viwango vya [[agentic-ai|mawakala wengi]] vya [[benchmark|benchmark]] kama ASTRA hutumia mawakala wenye akili ya kijamii walioigwa kujifunza ushirikiano wenye usawa wa washiriki katika [[cs-education|programu za kuanzia]] ([[astra-multi-agent-tutoring-benchmark-2026|Oyelere, 2026]]).
 - **[[agency|Udhibiti wa mwanafunzi]] katika uigaji unatekelezwa, si kutolewa.** Jaribio la 2 × 2 katika uigaji wa kundi ([[learner-agency-ai-simulation-2026|Su, Nair na Nagashima 2026]]) liliwapa wanafunzi kadhaa sliders za parameta, kadhaa mwakala wa mazungumzo wa hiari na kadhaa yote mawili; kila hali iliboreshwa, lakini hakuna kifaa kilichotoa tofauti ya kuaminika baada ya [[prior-knowledge|maarifa ya awali]] kudhibitiwa (p = .849 na p = .108). Kile kilichotabiri [[learning-gains|maendeleo]] ni wanafunzi waliko na walidhibiti parameta kwa muda gani: matumizi ya slider yanayoendelea katika somo ngumu zaidi kwa dhana yalihusishwa kwa chanya na maendeleo, na tabia hiyo sawa katika somo rahisi zaidi kwa hasi. Kwa wajenzi wa uigaji maana ni kwamba kutoa vidhibiti si uingiliaji — kusaidia wanafunzi kuamua kile cha kubadilisha, na kurekodi kile kilichobadilika, ni.
 
+- **Wagonjwa pepe kama maandalizi ya leseni:** kuongeza jukwaa la mgonjwa pepe wa AI kwenye kozi ya Kijerumani ya uuguzi ya saa 600 kulipunguza kushindwa kwa mtihani wa B2 kwa jaribio la kwanza kutoka 66.7% hadi 25.0% (n = 25), huku faida ikijikita katika kuzungumza kwa vitendo ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich et al. (2026)]]).
+
 Gharama na muundo wa uwasilishaji ni maswali yanayoweza kutenganishwa na uaminifu. Jaribio la vikohorti viwili liliendesha kesi moja ya mgonjwa wa LLM na wanafunzi 19 wa mwaka wa kwanza wa matibabu kwa takriban dola za Marekani 2 kwa mwanafunzi kwa kikao, pamoja na saa moja ya muda wa mwanachama mmoja wa kitivo na mmoja wa wafanyakazi kwa kikao cha kikundi kilichowezeshwa ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). Uwasilishaji wa kikundi uliowezeshwa na mkutano wa solo wa kompyuta ndogo haukuonyesha tofauti yoyote inayoweza kugundulika katika vipengele tisa vilivyoandikwa sawa (r = 0.02 hadi 0.11) na wastani sawa wa jumla, hivyo kile uwezeshaji unaongeza hakionekani katika tathmini za wanafunzi.
 
 - **Uwakala ni tabaka lililobuniwa, si sifa ya teknolojia.** [[theelen-classroom-simulations-four-layer-framework-2026|Theelen na wenzake (2026)]] hupanga uigaji kwa mazoezi yanayowakilishwa, hali iliyoigwa, jinsi uwakala na urekebishaji vinavyogawanywa, na jinsi kujifunza kunavyopangwa, badala ya kiwango cha kuzama.
@@ -73,13 +76,19 @@ Gharama na muundo wa uwasilishaji ni maswali yanayoweza kutenganishwa na uaminif
 - **Mtaala ni kitengo kinachoamua thamani ya uigaji.** Mfano wa Daraja la Mtaala (Curricular Bridge Model) unasema kuwa faida ya uigaji inategemea jinsi uzoefu unavyopangwa mfululizo katika programu — kutumia tena muktadha, utofauti wa mahitaji ya kufikiri, na ushahidi unaoingia katika maendeleo — badala ya uaminifu wa jukwaa ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]]).
 
 - Waigaji wa wanafunzi hushindwa jaribio la uaminifu pale inapojalisha: hata mfano bora uliorekebishwa ulikosa makosa ambayo wanafunzi halisi hufanya, na [[prompt-engineering|kuandika ilani]] kulifanya vibaya zaidi, hivyo muigaji lazima apimwe kabla ya kuaminiwa ([[simulated-students-tutoring-dialogues-2026|Scarlatos et al. (2026)]]).
-- **Faida za hoja zilipimwa ndani ya kesi zilizoandikwa.** Mapitio ya upeo ya masudio thelathini ya uigaji wa kliniki unaotegemea AI katika [[medical-education|elimu ya matibabu]] ya shahada ya kwanza yaligundua ishirini na tatu kati yao (76.7%) zilijengwa juu ya wagonjwa wa mtandaoni au chatbots ya maandishi, na kesi nyingi zilikuwa na mipaka, zenye vipengele vya data vilivyochaguliwa mapema na utofauti mdogo ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Hivyo faida zilizoripotiwa za hoja ya kliniki zinaelezea utendaji ndani ya hali iliyoratibiwa, si usimamizi wa hali isiyobainishwa vizuri. Mchango unaodumu zaidi wa mapitio ni ushahidi wa mchakato: kumbukumbu zenye alama za muda na nakala zilifichua ukusanyaji mwembamba wa data, nadharia zisizorekebishwa na kujiamini kupita kiasi nyuma ya utendaji dhaifu wa utambuzi, jambo ambalo mtihani wa maandishi hauwezi kuona.
+- **Faida za hoja zilipimwa ndani ya kesi zilizoandikwa.** Mapitio ya upeo ya masudio thelathini ya uigaji wa kliniki unaotegemea AI katika [[undergraduate-education|shahada ya kwanza]] ya [[medical-education|elimu ya matibabu]] yaligundua ishirini na tatu kati yao (76.7%) zilijengwa juu ya wagonjwa wa mtandaoni au chatbots ya maandishi, na kesi nyingi zilikuwa na mipaka, zenye vipengele vya data vilivyochaguliwa mapema na utofauti mdogo ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Hivyo faida zilizoripotiwa za hoja ya kliniki zinaelezea utendaji ndani ya hali iliyoratibiwa, si usimamizi wa hali isiyobainishwa vizuri. Mchango unaodumu zaidi wa mapitio ni ushahidi wa mchakato: kumbukumbu zenye alama za muda na nakala zilifichua ukusanyaji mwembamba wa data, nadharia zisizorekebishwa na kujiamini kupita kiasi nyuma ya utendaji dhaifu wa utambuzi, jambo ambalo mtihani wa maandishi hauwezi kuona.
 - **Wateja walioigwa walipita ushahidi.** Mapitio ya upeo ya vyanzo 14 kuhusu AI ya kizalishaji katika elimu ya washauri yaligundua wateja walioigwa na AI kuwa matumizi yanayotawala, lakini hakuna somo lililopima uwezo wa mwanafunzi, lililotumia sharti la ulinganisho au lililojaribu hali za mgogoro na tathmini ya hatari ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman et al., 2026]]).
 ### Mahusiano
 
 Uigaji unaungana na [[active-learning|kujifunza kwa shughuli]], [[adaptive-learning|kujifunza kufaa]], na [[pedagogical-agent|mwakala wa kibunifu]]. Ni mbinu ya kujifunza kwa [[constructivist|ujenzi wa maarifa]] ya uzoefu na inaimarishwa na uwezo wa AI wa kuzalisha mazingira ya mazoezi yanayobadilika na ya kuaminika.
 
 Kujifunza kwa msingi wa uigaji sasa kunajumuisha wagonjwa, wanafunzi na wenzi wa uchezaji wa nafasi walioigwa, na [[ai-avatars-and-synthetic-instructors|avatar za AI]] inasema kuwa maswali yao ya ridhaa, ufichuzi na uaminifu wa mtu si sawa na uaminifu wa vifaa au hali.
+
+## Pale uigaji unapoacha kuwa neno sahihi
+
+Vitu vitatu huitwa uigaji katika fasihi hii, na vinafundisha ujuzi tofauti. **Maabara pepe** huiga vifaa, kwa hivyo kila kipimo huhesabiwa na kila kushindwa hubuniwa; ni mfano wa jaribio. **Maabara ya mbali** haiigi kitu chochote, kwa sababu vifaa na kipimo ni halisi na ni chumba tu kinachokosekana. **Pacha wa kidijitali** huweka mwenzake hai wa kikokotozi wa mfumo halisi kando yake, kwa hivyo mwanafunzi anaweza kulinganisha kile modeli ilitabiri na kile kifaa kilifanya.
+
+Tofauti hiyo ni muhimu kwa kile utafiti unaweza kudai. Ulinganisho unaoita maabara pepe "uigaji" na maabara ya mbali "kwa mikono" unajaribu vitu viwili tofauti kwa wakati mmoja, na tafiti zilizochapishwa hufanya hivi kwa kawaida. [[virtual-labs|Maabara pepe na za mbali]] inashughulikia mipangilio na ushahidi juu yao; uigaji unashughulikia modeli inayobadilisha ulimwengu.
 
 ## Kile kisichoweza kukabidhiwa
 

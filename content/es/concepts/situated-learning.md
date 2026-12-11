@@ -1,15 +1,15 @@
 ---
 title: Aprendizaje situado
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T17:53:46-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 translation_of: concepts/situated-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ La investigación trata el aprendizaje situado no solo como una teoría abstract
 - **Dispositivos de [[curriculum-design|diseño curricular]] situados.** La [[ai-literacy|alfabetización en IA]] puede desarrollarse mediante *Episodios de Aprendizaje Situado*: instrumentos activos de [[teacher-role|enseñanza]] (anticipar, producir, reflexionar) que construyen competencias en IA a través de la [[problem-solving|resolución de problemas]] del mundo real y no de la instrucción abstracta.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **Evaluación situada en el aprendizaje [[design-based-research|basado en el diseño]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] fundamentaron su estudio en la teoría del aprendizaje situado y en la [[pedagogy|pedagogía]] del diseño iterativo, y evaluaron 80 pósteres de diseño del estudiantado en los roles de docente, revisor par y revisor de subvenciones. El [[prompt-engineering|prompting]] consciente del rol produjo retroalimentación evaluativa cualitativamente distinta —docentes que animan y se orientan al proceso, pares que apoyan y conversan, revisores de subvenciones formales y orientados a los resultados—, diferencias que eran epistémicas y no meramente estilísticas, al poner en primer plano aspectos distintos de la práctica del diseño. Esto muestra cómo una evaluación situada y específica de cada rol puede ser emulada por un [[llm|LLM]] cuando se le dota de andamiaje mediante una [[rubrics|rúbrica]] semánticamente precisa, y cómo la evaluación en el aprendizaje basado en el diseño emerge de la tarea auténtica y de sus roles en lugar de separarse de ellos.
 - **Ética situada de la IA.** El razonamiento ético sobre la IA se trata mejor, también, como algo *situado*: anclado en el contexto cultural-histórico y ecológico y no en principios abstractos.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+
+- **El juicio profesional se comporta como un acto situado y no como un rasgo estable.** Sun (2026) pidió a 487 docentes de K-12 juzgar cuatro viñetas docentes con IA generativa por su adecuación profesional y luego por su intención de actuar, lo que produjo 1.948 observaciones emparejadas. En esa muestra 453 docentes (93,0 por ciento) cambiaron su juicio al menos una vez, con una varianza de 0,693 entre docentes y 0,628 dentro de cada uno ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). Una orientación general a la rendición de cuentas no predijo el juicio a nivel de caso (b = −0,033), mientras que la integridad profesional sí (b = 0,289), lo que respalda enseñar el juicio mediante casos y no mediante disposiciones.
 
 El aprendizaje situado conecta estrechamente con el [[embodied-learning|aprendizaje corporeizado]] (ambos subrayan el anclaje de la cognición en el contexto y la acción), con la [[distributed-cognition|cognición distribuida]] (el aprendizaje distribuido entre personas, herramientas y contextos), con el [[experiential-learning|aprendizaje experiencial]] y con la teoría [[constructivist|constructivista]]. En la educación con IA fundamenta la crítica del aprendizaje descontextualizado y descorporeizado: un diseño de IA que mantiene a quien aprende anclado en la práctica auténtica preserva la situacionalidad que exige un aprendizaje duradero.
 

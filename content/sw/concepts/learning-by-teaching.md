@@ -8,7 +8,8 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+updated: "2026-12-11T00:01:54-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -21,7 +22,7 @@ ai_assist:
     date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -80,6 +81,7 @@ Vipaumbele viwili zaidi vinajirudia katika hifadhi ya maarifa:
 
 Kujifunza kwa kufundisha ni mwelekeo wa kina, [[active-learning|kujifunza kwa shughuli]] unaopingana na mifumo inayotawala ya LLM-kama-mwalimu. Pale mwalimu anapotoa majibu (na kuhatarisha [[cognitive-offloading|Kutegemea Kupita Kiasi]]), mpango wa LbT unafanya mwanafunzi kuwa mwalimu, ikilazimu maelezo, kugundua mapengo, na uundaji wa maarifa. Hii inaweka LbT kama mkakati muhimu wa kubadilisha [[generative-ai|AI ya kizalishaji]] kutoka tegemezi hadi zana ya kujifunza kwa kina, na kuunganisha na [[desirable-difficulties|changamoto zinazotamanika]], [[active-learning|kujifunza kwa shughuli]], na [[constructivist|ujenzi wa maarifa]] [[pedagogy|mbinu za kufundisha]].
 
+**Mwanafunzi anayefundishwa hahitaji kuwa kwenye skrini.** Utafiti mdogo wa watumiaji uligundua kuwa vijana wazima wenye tofauti za neva (neurodivergent) na IDD walifundisha mbwa roboti inayoendeshwa na LLM kwa kujaribu uwezo wake, kugawanya maagizo katika hatua, na kuonyesha ishara za mazingira; washiriki wenye ukuaji wa kawaida wengi walitoa maagizo ya lengo ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Mazingira yalikuwa nyumba ya kuigwa badala ya darasa, hivyo matokeo ni dhana ya ubuni kwa mawakala wanaofundishwa wenye mwili, si ushahidi wa faida za kujifunza.
 ## Kutekeleza Kujifunza kwa Kufundisha katika Mbinu
 
 ### Mifumo ya kubuni kwa mwanafunzi wa AI

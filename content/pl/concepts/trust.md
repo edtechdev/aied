@@ -8,7 +8,7 @@ confidence: high
 connected_concepts: [explainable-ai, trust-calibration, ai-literacy, critical-thinking, cognitive-offloading, educational-robotics, ethics, intelligent-tutoring, ai-sycophancy, human-ai-collaboration, remote-proctoring, social-norms-ai-use]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026]
 translation_of: concepts/trust
-source_updated: "2026-12-01T10:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-02T02:54:11-05:00"
+updated: "2026-12-10T22:31:30-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -77,7 +77,7 @@ Przejrzystość może być najsilniejszą drogą do zaufania, nawet gdy zaufanie
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] wspiera ujęcie zaufania do algorytmów jako **zależnego od funkcji, a nie globalnego**: ani awersja do algorytmów, ani ich aprecjacja nie opisywały tych 13 studentów, którzy jednocześnie ufali ChatGPT w zakresie informacji zwrotnej na poziomie powierzchniowym i nie ufali mu jako oceniającemu. Ich zaufanie było warunkowane nadzorem prowadzącego, a sceptycyzm wynikał z ograniczeń kontekstowych SI — błędnego odczytu zeskanowanego pisma ręcznego („przestawiła mi nazwisko i myśli, że popełniłem błędy w pisowni, choć ich nie popełniłem”), nieznajomości systemu oceniania prowadzącego i chronicznego optymizmu — a nie z technofobii, co sugeruje, że miary zaufania należy rozłożyć według funkcji, którą SI pełni, i stawek z nią związanych.
 
-Trzy wymiary wiarygodności źródła mogą się rozchodzić: siedemnastu studentów filologii angielskiej jako języka obcego przyznało asystentowi pisania SI szeroką ekspertyzę, wątpiło w jego wiarygodność głównie z powodu tego, co platforma zachowywała, i najniżej oceniło jego życzliwość — pułap ich polegania tkwił w trosce, a nie w kompetencji ([[bounded-reliance-ai-writing-feedback-2026|Serpil i Mor, 2026]]).
+Trzy wymiary wiarygodności źródła mogą się rozchodzić: siedemnastu [[undergraduate-education|studentów studiów licencjackich]] filologii angielskiej jako języka obcego przyznało asystentowi pisania SI szeroką ekspertyzę, wątpiło w jego wiarygodność głównie z powodu tego, co platforma zachowywała, i najniżej oceniło jego życzliwość — pułap ich polegania tkwił w trosce, a nie w kompetencji ([[bounded-reliance-ai-writing-feedback-2026|Serpil i Mor, 2026]]).
 
 Wskazówki wiarygodności mogą zwiększać poleganie na błędnych odpowiedziach: dodanie cytowań i sygnałów autorytetu do interfejsu debaty podniosło porzucenie trafnego osądu na rzecz stanowiska SI z 15.0% do 31.8%, podczas gdy wstrzymanie rekomendowanego stanowiska obniżyło tę zmianę do 5.7–8.2% ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo i in., 2026]]).
 

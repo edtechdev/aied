@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: 自我调节学习
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-10T17:46:05-05:00"
 type: concept
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, llm, personalized-learning]
@@ -14,7 +14,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/self-regulated-learning
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -182,6 +182,7 @@ SRL 理论的一条基础原则是：自我[[regulation|教育中的人工智能
 - **[[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg 等]]**发现，大语言模型被编织进一个*分层的[[help-seeking|求助行为（Help-Seeking）]]生态*，而非取代人类支持：学生先独立尝试任务，然后把 ChatGPT 当作低门槛的第一步，找同伴协商概念，就高风险问题请教讲师。他们偏好**工具性求助**（提示、分步指导）胜过**执行性求助**（直接答案），行使有选择的[[trust|信任]]并对照课程材料验证输出——这一四阶段过程（判断是否需要帮助、选择向谁求助、决定帮助的类型、评判所获帮助）可以被测量并教授。
 - **[[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif 与 Dickson-Deane]]**把生成式人工智能的使用框定为**[[cognitive-offloading|认知外包]]**，它可以是*搭了支架的*（学习者批判并改编人工智能输出，保有[[agency|学习者自主性]]与意义建构），也可以是*替代性的*（学习者几乎不加验证就接受输出，把控制权让给工具）。在一项对 267 名 IT [[graduate-education|研究生]]的研究中，同一工具可以支撑也可以短路 SRL，取决于学习者策略——自信的用户在目标设定与监控中表现出能动性；较不自信的用户则把生成式人工智能看作捷径或不当行为。
 - **[[lim-bannert-student-regulation-genai-chatbot-2026|Lim 与 Bannert]]**具体展示了风险：学生自愿使用了一款生成式人工智能聊天机器人（73%）并在论文上得分更高，但他们把理解与综合卸载给了它（让聊天机器人"只提取主要意思"），几乎没有进行任何规划或监控——把关键的调节决策外包了出去。这反映了一种**产出赤字**：学生拥有 SRL 知识，却不能自发地部署它，因此生成式人工智能工具应在查询显示卸载时提示反思（一个监控支架）。
+- **是画像，而不是统一的聊天机器人效应。** 在一个为期 10 周、55 名中国 EFL 本科生的 DeepSeek 语法模块中，高相关画像运行了一个从显性知识经监控、隐性练习到纠正性反馈的封闭循环。高负荷画像在隐性练习与反馈之间往返，而一个四名学习者的低负荷组始终以计划为中心（[[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang 与 Hao，2026]]）。作者提议对负荷与需求满足做简短的定期询问，以选择支架。
 - **[[song-genai-learning-partner-srl-over-time-2026|Song 等]]**论证，SRL 既是一种**稳定的性向**，也是一种**动态的状态**：个体基线前后一致，但元认知知识与[[well-being|幸福感（Well-Being）]]在一学期内系统性下降，由评估截止日期驱动。他们表明，当生成式人工智能获得个人的、时间性的与情境性的数据时，它可以充当依情境而知的**[[pedagogical-agent|学习伙伴]]**——支持学生而不取代他们的努力。这反驳了仅凭基线性向做"一次适用所有人"式[[personalized-learning|个性化]]。
 - **[[de-barba-srl-genai-2026|de Barba]]**从理论上扩展 SRL，论证该领域已收窄到面向任务的调节，以及教育技术中可优化的行为代理。该文提出一个跨尺度的**学习者自主性**说明——调节（任务之内）、整合（跨时间与情境）、定位（批判性地相对于框定学习的条件）——作为算法中介环境的设计取向。
 - **自我调节缓冲但不能抵消卸载的伤害。**[[layer-sensitive-cognitive-offloading-writing-2026|Chen（2026）]]显示，在生成式人工智能辅助的写作中，自我调节式写作削弱——但不消除——深度[[cognitive-offloading|认知外包]]与无人工智能的独立结果之间的负向关联：卸载×SRL 的交互为正（B = 0.22），把伤害的斜率从 −0.54（低 SRL）拉平到 −0.33（高 SRL），但没有抵消它。一项"有限支持"条件——把委派限度与强制性反思配对——产生了最强的独立表现，证据是：元认知调节部分保护了学习者，却无法完全补偿把认知工作本身委派出去。

@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: सिमुलेशन
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T19:24:44-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -43,6 +43,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ### AI और सिमुलेशन
 
 - **AI-संचालित वातावरण:** अनुकूली सिमुलेशन किसी शिक्षार्थी की स्थिति के अनुसार कठिनाई और परिदृश्यों को समायोजित करती हैं, जो [[adaptive-learning|अनुकूली अधिगम]] और [[reinforcement-learning|रीनफ़ोर्समेंट लर्निंग]]-आधारित कोचिंग से जुड़ती हैं।
+- **लाइसेंस-तैयारी के रूप में वर्चुअल रोगी:** 600-घंटे के नर्सिंग जर्मन पाठ्यक्रम में एक AI वर्चुअल-रोगी प्लेटफ़ॉर्म जोड़ने से प्रथम-प्रयास B2 परीक्षा विफलताएँ 66.7% से 25.0% हुईं (n = 25), और लाभ सक्रिय बोलने में केंद्रित था ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich एट अल. (2026)]])।
 
 - **[[virtual-and-augmented-reality|आभासी वातावरण]] और AI परत अलग-अलग लाभ हैं।** तीन-सप्ताह की कक्षा 9 ओम के नियम इकाई में, समायोजित उपलब्धि AI-समर्थित आभासी प्रयोगशाला के साथ 30 में से 23.45, उसी प्रयोगशाला के बिना AI के साथ 20.51 और भौतिक प्रयोगशाला में 16.57 रही ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li और Ahmad (2026)]])। अपरिवर्तित कक्षाओं को अलग-अलग शिक्षक के साथ नियुक्त किया गया था, इसलिए यह तीन कक्षा-व्यवस्थाओं का वर्णन है, अकेले एजेंट का नहीं। एक वायरोलॉजी प्रयोगशाला मॉड्यूल उल्टी श्रेय-समस्या दिखाता है: उसकी कक्षा ने आभासी अभ्यास कहीं अधिक बार पास किया, लेकिन सिमुलेशन एक कोर्स ग्राफ़, एक आधारित सहायक और अनुकूली रूटिंग के साथ आया था, इसलिए उसका अपना योगदान अलग नहीं किया जा सकता ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])।
 
@@ -87,7 +88,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 - **एजेंट-आधारित सिमुलेशन एक [[metacognition|अतिज्ञान]] सिद्धांत को परीक्षण-योग्य प्रणाली के रूप में प्रतिरूपित कर सकता है।** पाँच-स्तरीय AMERT मॉडल को NetLogo सिमुलेशन के साथ जोड़ने वाला एक एजेंट-आधारित डिजिटल-ट्विन-प्रेरित ढाँचा शोधकर्ताओं को शिक्षार्थी आदर्श-प्रकार और कार्य-स्थितियाँ बदलने तथा अतिज्ञानात्मक प्रक्षेपपथ देखने देता है, हालाँकि लेखक ज़ोर देते हैं कि आउटपुट परिकल्पना-निर्माण है, वास्तविक शिक्षार्थियों के बारे में साक्ष्य नहीं ([[agent-based-digital-twin-metacognition-2026|Guo, 2026]])। सिमुलेशन ऐसे सिद्धांत के लिए आभासी प्रयोगशाला बन जाता है जिसे अन्यथा देखना कठिन है।
 
-- **तर्क-लाभ स्क्रिप्टेड केसों के भीतर मापे गए थे।** स्नातक [[medical-education|चिकित्सा शिक्षा]] में AI-आधारित नैदानिक सिमुलेशन के तीस अध्ययनों की एक स्कॉपिंग समीक्षा ने पाया कि उनमें से तेईस (76.7%) पाठ-आधारित आभासी रोगियों या चैटबॉट पर बने थे, और केस अधिकतर सीमांकित थे, पूर्व-चयनित डेटा तत्वों और सीमित परिवर्तनशीलता के साथ ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]])। इसलिए नैदानिक तर्क में बताए गए लाभ एक क्यूरेटेड परिदृश्य के भीतर प्रदर्शन का वर्णन करते हैं, किसी अस्पष्ट-परिभाषित परिदृश्य के प्रबंधन का नहीं। समीक्षा का अधिक टिकाऊ योगदान प्रक्रिया-साक्ष्य है: टाइमस्टैम्प वाले लॉग और प्रतिलेखों ने कमज़ोर नैदानिक प्रदर्शन के पीछे संकीर्ण डेटा-संग्रह, असंशोधित परिकल्पनाएँ और अति-आत्मविश्वास उजागर किए, जो एक लिखित परीक्षा नहीं देख सकती।
+- **तर्क-लाभ स्क्रिप्टेड केसों के भीतर मापे गए थे।** [[undergraduate-education|स्नातक]] [[medical-education|चिकित्सा शिक्षा]] में AI-आधारित नैदानिक सिमुलेशन के तीस अध्ययनों की एक स्कॉपिंग समीक्षा ने पाया कि उनमें से तेईस (76.7%) पाठ-आधारित आभासी रोगियों या चैटबॉट पर बने थे, और केस अधिकतर सीमांकित थे, पूर्व-चयनित डेटा तत्वों और सीमित परिवर्तनशीलता के साथ ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]])। इसलिए नैदानिक तर्क में बताए गए लाभ एक क्यूरेटेड परिदृश्य के भीतर प्रदर्शन का वर्णन करते हैं, किसी अस्पष्ट-परिभाषित परिदृश्य के प्रबंधन का नहीं। समीक्षा का अधिक टिकाऊ योगदान प्रक्रिया-साक्ष्य है: टाइमस्टैम्प वाले लॉग और प्रतिलेखों ने कमज़ोर नैदानिक प्रदर्शन के पीछे संकीर्ण डेटा-संग्रह, असंशोधित परिकल्पनाएँ और अति-आत्मविश्वास उजागर किए, जो एक लिखित परीक्षा नहीं देख सकती।
 
 - **पाठ्यक्रम ही वह इकाई है जो सिमुलेशन का मूल्य तय करती है।** पाठ्यक्रम-सेतु मॉडल तर्क देता है कि सिमुलेशन पर प्रतिफल इस पर निर्भर है कि अनुभवों को किसी कार्यक्रम में कैसे क्रमबद्ध किया जाता है — संदर्भ का पुन:उपयोग, तर्कणा-मांगों में विविधता, प्रगति को पोषित करने वाला साक्ष्य — न कि प्लेटफ़ॉर्म की निष्ठा पर ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]])।
 
@@ -98,6 +99,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 सिमुलेशन [[active-learning|सक्रिय अधिगम]], [[adaptive-learning|अनुकूली अधिगम]], और [[pedagogical-agent|शिक्षाशास्त्रीय एजेंट]] से जुड़ती है। यह अनुभवजन्य और [[constructivist|कंस्ट्रक्टिविज़्म]] सीखने की एक क्रियाविधि है और अनुकूली, यथार्थपूर्ण अभ्यास वातावरण उत्पन्न करने की AI की क्षमता से बढ़ती है।
 
 सिमुलेशन-आधारित अधिगम में अब संश्लेषित रोगी, विद्यार्थी और रोल-प्ले साथी शामिल हैं, और [[ai-avatars-and-synthetic-instructors|AI अवतार और सिंथेटिक प्रशिक्षक]] तर्क देता है कि उनकी सहमति, प्रकटीकरण और व्यक्ति-निष्ठा के प्रश्न उपकरण या परिदृश्य-निष्ठा के प्रश्नों से भिन्न हैं।
+
+## सिमुलेशन कहाँ सही शब्द होना बंद कर देता है
+
+इस साहित्य में तीन चीज़ों को सिमुलेशन कहा जाता है, और वे अलग-अलग कौशल सिखाती हैं। एक **वर्चुअल प्रयोगशाला** उपकरण का सिमुलेशन करती है, इसलिए हर रीडिंग गणना की जाती है और हर विफलता डिज़ाइन की गई होती है; यह एक प्रयोग का मॉडल है। एक **रिमोट प्रयोगशाला** कुछ भी सिमुलेट नहीं करती, क्योंकि उपकरण और मापन वास्तविक हैं और केवल कमरा गायब है। एक **डिजिटल ट्विन** किसी भौतिक प्रणाली का जीवंत कम्प्यूटेशनल समकक्ष उसके पास रखता है, ताकि छात्र तुलना कर सके कि मॉडल ने क्या भविष्यवाणी की और रिग ने क्या किया।
+
+यह अंतर इस बात के लिए मायने रखता है कि कोई अध्ययन क्या दावा कर सकता है। जो तुलना वर्चुअल प्रयोगशाला को "सिमुलेशन" और रिमोट प्रयोगशाला को "प्रत्यक्ष" कहती है, वह एक साथ दो अलग चीज़ें परख रही है, और प्रकाशित अध्ययन यह नियमित रूप से करते हैं। [[virtual-labs|वर्चुअल और रिमोट प्रयोगशालाएँ]] व्यवस्थाओं और उन पर प्रमाण को कवर करती हैं; सिमुलेशन उस मॉडल को कवर करता है जो दुनिया की जगह लेता है।
 
 ## क्या प्रत्यायोजित नहीं किया जा सकता
 

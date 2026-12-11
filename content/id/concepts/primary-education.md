@@ -8,9 +8,9 @@ level: [primary education, k 12]
 confidence: medium
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 translation_of: "concepts/primary-education"
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ Sistem tidak pernah menjadi seluruh perlakuan. Guru memutuskan siapa yang menggu
 
 - **Umpan balik adaptif mengungguli panduan generik yang dirancang baik.** Dalam eksperimen within-subject terpraregistrasi, 155 siswa kelas lima dan enam Jerman merevisi enam rancangan singkat, tiga dengan umpan balik LLM atas teks mereka sendiri dan tiga dengan panduan tulisan ahli yang dicocokkan strukturnya, nadanya, dan panjangnya. Kualitas rancangan median naik dari 2 menjadi 3 di bawah panduan generik dan dari 2 menjadi 5 di bawah umpan balik adaptif ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham et al., 2026]]).
 
-- **Program menulis [[generative-ai|GenAI]] sembilan minggu menggerakkan afek, bukan kedalaman.** Dengan 301 siswa kelas 5 dan 6 di Tiongkok timur yang ditugaskan per kelas, program itu menaikkan diri ideal menulis bahasa kedua dan daya apung akademik serta memperbaiki penggunaan bahasa. Ia tidak menggerakkan pola pikir berkembang, keterlibatan kognitif atau metakognitif, atau organisasi, dan efeknya kecil: η² parsial 0,030 untuk [[motivation|motivasi]] dan 0,014 untuk penggunaan bahasa ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
+- **Program menulis [[generative-ai|GenAI]] sembilan minggu menggerakkan afek, bukan kedalaman.** Dengan 301 siswa kelas 5 dan 6 di Tiongkok timur yang ditugaskan per kelas, program itu menaikkan diri ideal menulis bahasa kedua dan daya apung akademik serta memperbaiki penggunaan bahasa. Ia tidak menggerakkan [[mindset|pola pikir berkembang]], keterlibatan kognitif atau metakognitif, atau organisasi, dan efeknya kecil: η² parsial 0,030 untuk [[motivation|motivasi]] dan 0,014 untuk penggunaan bahasa ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
 - **Menapis menulis dengan perbandingan model mengungguli skor rubrik dalam skala besar.** Tujuh LLM menilai menulis informatif kelas 3-6 secara berpasangan alih-alih terhadap skor rubrik absolut; skor bertemu dengan penilai peneliti (r = 0,59-0,73), rata-rata skor tiga gelombang mengklasifikasikan kemahiran ELA pada AUC = 0,82-0,86, dan model yang lebih mahal menambahkan sedikit validitas ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
 
@@ -81,7 +81,7 @@ Umpan balik kontingen atas upaya anak sendiri melakukan apa yang tidak dapat dil
 
 - **Pengetahuan AI tumbuh seiring usia; penilaian keselamatan tidak.** Di antara 71 anak berusia 10 hingga 16 tahun, pengetahuan AI dasar naik seiring usia, β = 0,17. Penilaian tentang betapa pentingnya keselamatan AI (M = 2,51) dan betapa amannya AI sekarang (M = 2,77) berkelompok di dekat titik tengah skala empat poin, tanpa efek usia. Seorang anak berusia 12 tahun bernalar bahwa "jika mereka teman baik, dia tidak terlalu mengintip" ([[children-ai-safety-misconceptions-2026|Leisten et al., 2026]]).
 
-- **Mengajarkan tentang AI menghasilkan keuntungan [[self-report-measures|laporan diri]] yang besar.** Sebuah meta-analisis atas 16 studi yang mengajarkan AI itu sendiri memadukan 57 ukuran efek dari 3.837 siswa K-12 pada g = 0,892, dengan heterogenitas pada I² = 94,68%.
+- **Mengajarkan tentang AI menghasilkan keuntungan terukur yang besar.** Sebuah meta-analisis atas 16 studi yang mengajarkan AI itu sendiri memadukan 57 ukuran efek dari 3.837 siswa K-12 pada g = 0,892, dengan heterogenitas pada I² = 94,68%. Setiap efeknya positif, dan penyesuaian untuk hasil nol yang hilang membuat estimasi gabungan tetap signifikan ([[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu et al., 2026]]).
 
 - **Skala laporan diri tervalidasi ada untuk tahun dasar atas.** Kuesioner [[self-assessment|Penilaian Diri]] Literasi AI 15 butir mencakup belajar tentang AI, cara AI bekerja, dan kehidupan dengan AI untuk kelas 4 hingga 6, dengan CFI = 0,994 dan alpha = 0,934. Penulisnya menyatakan bahwa ia mengukur kompetensi yang dipersepsikan, bukan yang didemonstrasikan ([[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan and Srikoon, 2025]]).
 
@@ -89,11 +89,15 @@ Literasi AI di sini bukan satu [[curriculum-design|kurikulum]] yang disederhanak
 
 Tahun dasar membawa bukti paling sedikit dari pita mana pun: lima dari 118 studi yang ditinjau mencakup anak usia dini hingga dasar bawah, berbanding dua puluh tujuh di dasar atas, dan tidak satu pun dari sembilan instrumen tervalidasi mencatat proses bekerja dengan AI ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
+Usia mengubah apa yang didapat seorang anak dari percakapan yang sama: lima belas anak berusia enam dan tujuh tahun yang diberi tugas ChatGPT lima menit yang identik menghasilkan divergensi kreatif yang lebih sedikit daripada enam belas orang dewasa, dan jaringan kontrol serta saliensi mereka terlibat lebih lemah ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]).
+
 ## Isi literasi AI, dan apa yang diukur studi-studi
 
 Tinjauan 2025 atas 25 studi empiris dasar mengisi kandungan klaim itu: konstruk yang dipetakan memiliki empat untaian, dan diajarkan dalam proporsi sangat tidak merata. [[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]] menemukan literasi digital untuk berinteraksi dengan AI pada 19 dari 25 studi, pemikiran komputasional pada 10, etika AI pada 10, dan literasi data kritis hanya pada 5.
 
 Unit pengodean karenanya menjangkau satu untaian dari empat. Untaian yang akan memungkinkan anak berusia sembilan tahun melihat bagaimana data pelatihan membentuk apa yang dikatakan pengelompok adalah yang paling sering dilewati oleh literatur. Yim dan Su membaca pola itu sebagai pembingkaian teknis yang mendorong implikasi sosial ke peran pendukung.
+
+Desain yang menjangkau beberapa untaian sekaligus adalah mungkin. Anak berusia delapan hingga dua belas tahun membangun gim pelarian tentang disinformasi, menggunakan AI untuk menyusun proposal dan menempatkan chatbot yang tidak dapat diandalkan di dalam gim, dan literasi AI rata-rata naik sekitar 0,6 poin pada skala lima poin dengan kelima area DigComp membaik ([[karampa-students-game-designers-ai-literacy-2026|Karampa et al., 2026]]).
 
 Pengajaran mengikuti logika konstruksionis, tetapi dengan agen alih-alih kertas. Agen muncul pada 15 dari 25 studi, perangkat berfokus perangkat lunak pada 8, dan aktivitas tanpa perangkat pada 3; Teachable Machine, Jibo, Cozmo, dan Alexa memungkinkan anak melatih model tanpa menulis kode. Dari 16 studi yang menyebut kerangka, 8 menggunakan konstruksionisme atau konstruktivisme dan 6 menggunakan model ARCS. Para peninjau mempertanyakan urutan umum yang mengajarkan pengodean berbasis aturan sebelum pembelajaran berbasis data, karena pembelajaran mesin meminta anak memilih contoh alih-alih menulis aturan.
 
@@ -102,6 +106,8 @@ Apa yang dihitung sebagai bukti lebih tipis daripada apa yang diajarkan. Survei 
 Peta sistematis penelitian sains dasar sampai pada masalah yang sama dari korpus berbeda. Di antara 103 publikasi terindeks Scopus dari 2023 hingga awal 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] menemukan hasil melebar ke wilayah afektif dan regulatif sementara hasil epistemik tetap tipis. Sedikit studi bertanya apakah anak dapat memisahkan observasi dari inferensi atau menilai batas klaim yang dihasilkan AI. Peringatan penilaian mereka khas pita ini: tugas kinerja dasar atas menghasilkan penjelasan sebagian, gambar, dan gestur, dan penilai yang menandai jawaban yang produktif secara perkembangan sebagai salah menghapus nilai formatifnya. Kontributor pada kedua literatur berkonsentrasi di Tiongkok, Amerika Serikat, dan Hong Kong, dan tinjauan dasar menambahkan kesenjangan gender, dengan anak laki-laki melaporkan keyakinan dan kesiapan lebih banyak (Dai et al., 2020, sebagaimana dilaporkan dalam Yim and Su).
 
 ## Keputusan desain yang penting pada jenjang ini
+
+Ide-ide siswa simulasi adalah bantuan perencanaan dengan bias yang diketahui: di antara 49 pelajaran sains, ide yang dihasilkan LLM melampaui cakupan pengetahuan dan tingkat bacaan kelas sasaran lebih sering pada pelajaran sekolah dasar dan menengah pertama, dan prompt tingkat kelas yang eksplisit memperbaiki sebagian besar model ([[llm-simulating-student-scientific-thinking-2026|Nguyen dan Cao, 2026]]).
 
 - **Terapkan pada tingkat kelas, bukan tingkat perangkat.** Layar bersama dengan guru mengetik prompt menahan keluaran di dalam tinjauan orang dewasa, dan alur kerja bermediasi guru dapat menjangkau siswa yang tidak pernah menyentuh alatnya. Desain tanpa perangkat Brasil adalah kasus paling jelas: kertas dan pena untuk anak, kamera dan server untuk guru.
 - **Hitung tenaga verifikasi.** Guru dalam uji numerasi menghargai daftar latihan siap pakai tetapi menyebut memotret, menunggu, dan mengoreksi galat pengenalan sebagai biayanya. Beban kerja berasosiasi negatif dengan keuntungan, paling jelas untuk tuntutan mental, −2,569.
@@ -112,6 +118,8 @@ Peta sistematis penelitian sains dasar sampai pada masalah yang sama dari korpus
 - **Putuskan di mana data berada sebelum memilih model.** [[llm|Model bahasa]] kecil di-host sekolah berukuran 1B hingga 13B parameter, hanya dapat dijangkau di jaringan sekolah dengan lalu lintas keluar dilarang, menukar kedalaman penalaran dengan privasi arsitektural. Ujiannya adalah apakah pemimpin dapat menjelaskan dan mengendalikan apa yang terjadi pada data anak ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]]).
 - **Perlakukan keterampilan, bukan akses, sebagai tuas [[equity-in-ai-education|keadilan]].** Di antara 4.497 siswa kelas 6 di Belanda, literasi digital alih-alih intensitas penggunaan AI memediasi hubungan antara latar belakang dan [[learning-gains|capaian]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
 - Delapan guru dasar di Korea Selatan dengan latar belakang ilmu komputer yang minim bertemu dua pekan sekali selama enam bulan dan bergerak dari memilih alat ke membangun generator kuis, aplikasi pengumpulan data, dan mitra percakapan mereka sendiri ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Mereka menggambarkan pelatihan teknologi sekali jalan sebagai sesuatu yang tidak mereka kembali lagi sesudahnya, dan mengaitkan perubahan itu dengan pengalaman sukses kecil serta tempat tetap untuk membawa pekerjaan yang belum selesai.
+
+**Prompting adalah celah literasi yang muncul lebih dulu.** Anak berusia tujuh hingga dua belas tahun dalam lokakarya daring lima hari melatih model di Teachable Machine, membuat media dengan alat generatif dan mendiskusikan implikasi sosial AI, dan kesulitan yang berulang adalah spesifikasi: mereka tidak dapat menyatakan apa yang mereka inginkan cukup tepat agar sebuah alat dapat bertindak atasnya ([[famaye-children-ai-literacy-online-workshop-2026|Famaye, Abimbade dan Adisa, 2026]]). Para penulis membaca perjuangan itu sebagai substansi literasi AI pada usia ini alih-alih masalah kegunaan. Sesi bias mereka tidak menghasilkan temuan bias, yang layak diketahui sebelum mengutip lokakarya itu untuk salah satunya.
 
 ## Koneksi
 

@@ -1,7 +1,7 @@
 ---
 title: "Analytique de l'apprentissage"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:50:29-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -113,6 +113,8 @@ Une ligne complémentaire cible l'*interprétation* de l'analytique elle-même. 
 - Une trace recueillie pour la rétroaction et une trace recueillie pour une note correspondent à des comportements différents : dès que les apprenants savent qu'un enregistrement peut être évalué, ils gèrent ce qu'il montre, si bien que le journal mesure la présentation de l'apprentissage autant que l'apprentissage lui-même ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins et Lindín Soriano (2026)]] ont constaté que les étudiants attendaient du personnel et des institutions qu'ils agissent sur l'analytique des élèves à risque davantage qu'ils ne s'attendaient à mobiliser eux-mêmes ces mêmes informations pour leurs propres décisions, ce qui signale un écart d'attentes dans une analytique présentée comme un soutien à l'autorégulation.
+
+- **L'analytique tournée vers les familles est un problème de partie prenante distinct.** Des ateliers de conception et des entretiens avec 16 collégiens et 10 proches aidants ont constaté que les barres de maîtrise offraient peu de repères aux proches tant qu'elles n'étaient pas rattachées à une décision de soutien concrète, tandis que les élèves voulaient contrôler le moment où l'implication des proches était activée ([[borchers-family-learning-analytics-homework-2026|Borchers et coll., 2026]]). Le même signal de progression soutient donc la surveillance pour un membre de la famille et la révision des objectifs pour l'autre, ce qui est un problème d'exploitabilité et non de visualisation.
 
 ## Méthodes et analyse de réseaux
 

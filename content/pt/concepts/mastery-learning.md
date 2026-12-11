@@ -6,9 +6,9 @@ technology: [adaptive-learning, personalized-learning]
 assessment: [assessment]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 translation_of: concepts/mastery-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -68,7 +68,7 @@ Por fim, a evidência alerta contra pressupor que o apoio gerado por IA é unifo
 
 - **A aprendizagem para o domínio com controle compartilhado é tão eficiente quanto a estratégia de seleção de tarefas de quem aprende.** Um estudo de simulação (1.000 [[simulating-students|estudantes simulados]] por execução, com parâmetros de AFM e BKT ajustados a logs reais do MathTutor e do DataShop) comparou nove estratégias de seleção de tarefas. A eficiência varia numa ordem de magnitude: a estratégia avessa ao risco "Minimizar a Pior Perda" — escolher a habilidade cuja pior perda de domínio é a menor — produz 30,28x de sobreprática em resolução de equações (28,93x em interpretação de gráficos), contra 1,73 +/- 0,38 em média para as outras estratégias. Restrições direcionadas do sistema a resgatam cirurgicamente: restrições de seleção de tarefas cortam a sobreprática para 12,88/14,46x, e um viés de seleção de problemas de "Preferir Mais Difícil" a corta para 1,98x (d de Cohen = 1,86) — enquanto estratégias já eficientes não são afetadas. A implicação de desenho: as restrições devem ser conscientes da estratégia, protegendo autorreguladores patológicos sem taxar os bons, e o redesenho guiado por simulação evita expor estudantes a 30x de sobreprática para descobrir a solução. ([[simulating-learner-task-selection|Noh et al., 2026]])
 
-A avaliação baseada em padrões é a contraparte avaliativa da aprendizagem para o domínio, e [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] a identificam entre cinco práticas inovadoras alinhadas à "avaliação para a aprendizagem" que educadores do ensino superior poderiam adotar — mas a constatam praticamente ausente do discurso da educação em gestão. Eles atribuem isso a barreiras normativas: a atribuição de notas por curva referenciada à norma, a sinalização externa (rankings, estágios, credenciamento) e a mentalidade instrumental dos estudantes resistem todos a abordagens de domínio sem notas. A recomendação deles é a experimentação incremental — por exemplo, introduzir [[rubrics|rubricas]] baseadas em padrões para uma única tarefa antes de escalar —, apoiada por coordenação no nível do programa e evidência documentada de Scholarship of [[teacher-role|Teaching]] and Learning.
+A avaliação baseada em padrões é a contraparte avaliativa da aprendizagem para o domínio, e [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]] a identificam entre cinco práticas inovadoras alinhadas à "avaliação para a aprendizagem" que educadores do ensino superior poderiam adotar — mas a constatam praticamente ausente do discurso da educação em gestão. Eles atribuem isso a barreiras normativas: a atribuição de notas por curva referenciada à norma, a sinalização externa (rankings, estágios, credenciamento) e a [[mindset|mentalidade]] instrumental dos estudantes resistem todos a abordagens de domínio sem notas. A recomendação deles é a experimentação incremental — por exemplo, introduzir [[rubrics|rubricas]] baseadas em padrões para uma única tarefa antes de escalar —, apoiada por coordenação no nível do programa e evidência documentada de Scholarship of [[teacher-role|Teaching]] and Learning.
 
 ## Ideias equivocadas comuns
 

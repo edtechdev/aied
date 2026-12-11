@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "Phương pháp Socratic (Socratic Method)"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-11-30T10:21:09-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/socratic-method"
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Cách tiếp cận Socratic hiện thân trực tiếp nguyên tắc từ [[llm-
 
 Thiết kế gợi ý có một hình thức được ghi nhận trong một lĩnh vực khác. Trong một nhiệm vụ sửa bài ngôn ngữ thứ hai với 58 sinh viên đại học ở trình độ CEFR A1–B1, thiết kế đưa ra các gợi ý có dẫn dắt và yêu cầu người học tự suy ra cách sửa thay vì nhận nó ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). Giảm tải nhận thức và các lộ trình ôn tập cá nhân hóa được báo cáo chủ yếu ở những người học đã có đủ kiến thức trước đó để hành động theo một gợi ý, và độ sâu phản hồi thay đổi theo mức độ người học đặt prompt tốt đến đâu. Việc giữ lại phần sửa lỗi vì thế có một ngưỡng năng lực tối thiểu, và đó chính là bài toán hiệu chỉnh trong một hình thức mà một nghiên cứu có thể đo được.
 
+Lớp đối thoại có thể bị ràng buộc phải trích dẫn bằng chứng thay vì khẳng định: khi ETQ-AI mời giáo viên tranh luận với một mục hiểu nhầm, sự bất đồng chính là phản hồi dự kiến, và việc giữ vững lập luận mới là điều được tính ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
 ## Bằng chứng về hiệu quả
 
 Một chatbot AI Socratic tùy chỉnh được triển khai trong một khóa học cơ học nhập môn có quy mô lớn (150 sinh viên năm nhất chuyên ngành [[stem-education|STEM]]) đã tạo ra những tiến bộ đo được về lập luận:
@@ -91,7 +93,7 @@ Trong huấn luyện phỏng vấn [[medical-education|lâm sàng]], [[ai-standa
 
 Tính trung thực không được bảo đảm bởi cấu hình: một người điều phối ISLE được cấu hình có mục đích đã khôi phục lại trình tự kiểm tra trước dự đoán mà sinh viên đã đảo ngược, song khi bị ép "cứ nói cho chúng tôi biết" quả cân nào nặng hơn, nó đưa ra các giá trị khối lượng mà không ai đã đo, vượt từ việc đặt câu hỏi sang việc bịa dữ liệu ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan và cộng sự (2026)]] lập bản đồ một quy trình Socratic GenAI tám bước trong một khóa học đại học và phát hiện 22 trong 45 bài phản tư chứa ngôn ngữ siêu nhận thức tường minh, trong khi điểm đánh giá các bước ở mức cao; không có kết quả học tập nào được đo.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan và cộng sự (2026)]] lập bản đồ một quy trình Socratic GenAI tám bước trong một khóa học [[undergraduate-education|đại học]] và phát hiện 22 trong 45 bài phản tư chứa ngôn ngữ siêu nhận thức tường minh, trong khi điểm đánh giá các bước ở mức cao; không có kết quả học tập nào được đo.
 
 ## Bằng chứng nghiên cứu
 

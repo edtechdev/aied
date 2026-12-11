@@ -10,7 +10,7 @@ level: [higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-literacy, designing-ai-into-learning, designing-educational-ai-software, asynchronous-online-courses-ai]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-10T22:40:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -41,7 +41,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
@@ -104,6 +104,8 @@ connected_podcasts: [friction-is-your-friend]
 
 سلسلة MOOC من ثلاثة مقررات تجعل سير عمل المصمّم نفسه موضوع التعليم، فتفصل العروض الخاصة بالأدوات عن مبادئ التصميم الدائمة لتبقى المادة صالحة بعد إصدارات النماذج ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
 
+**الرعاية والعدالة التزامان في زمن التصميم، لا وحدة ختامية.** يصف ثلاثة مطوّرين تعليميين يعملون في مصر وجنوب أفريقيا نموذج تصميم تعلّم رحيم مبنيًّا على المشاركة والعدالة والرعاية والممارسة، ويستخدمونه للاحتجاج بأن مقررات محو أمية الذكاء الاصطناعي ينبغي أن تُرسي الوعي النقدي قبل تقديم الأدوات ([[bali-compassionate-learning-design-critical-ai-literacies-2026|بالي وباليت وغاتشاغو، 2026]]). وفي روايتهم يصل أسبوع أخلاقيات في ختام المقرر بعد أن يكون الطلاب قد كوّنوا عادات مع الأدوات. والنتيجة التصميمية أن من يتكلّم، ومعرفة من تُمثَّل، ومن يتحمّل الكلفة، يجب أن تُحسم عند اختيار الأنشطة لا عند تدقيق الخطة الدراسية.
+
 ## كيف يحدّد تصميم التعلّم مكاسب التعلّم
 
 تصميم التعلّم هو الرافعة التي تقرّر هل يُنتج الذكاء الاصطناعي [[learning-gains|مكاسب تعلّم]] أم مجرد أداء متضخّم بالذكاء الاصطناعي. وأدلة قاعدة المعارف متّسقة على ذلك: **الأداة نفسها من الذكاء الاصطناعي تُنتج مكاسب كبيرة أو ضررًا صافيًا تبعًا لكيفية تصميم تجربة التعلّم حولها.** فقد أظهر [[instructional-guidance-genai-learning|Hou et al.]] أن إطار مطالبة من خمس خطوات مؤسَّسًا على نظرية التعلّم حسّن النتائج المعرفية ذات الترتيب الأعلى تحسّنًا دالًّا، بينما لم يفعل الوصول إلى الذكاء الاصطناعي وحده؛ وإطارا [[genai-mindtool-generative-learning|الأداة الذهنية]] و[[airis-cognitively-activated-ai-physics-2026|AIRIS]] يحفظان العمل المعرفي للمتعلّم حتى تنتج مكاسب دائمة (لا كفاءة في المهمّة). واختيارات التصميم التي تحمي [[learning-gains|مكاسب التعلّم]] — سقالة تقتضي محاولة من الطالب، و[[formative-assessment|تقييمًا تكوينيًا]] بمقاييس نتائج بلا مساعدة، وبنية تربوية تُبقي المتعلّم هو الفاعل — تعكس نتيجة الميدان (انظر [[learning-gains|مكاسب التعلّم]]) بأن الذكاء الاصطناعي مكسب قوي عندما يُدرِّب وضرر عندما يُجيب. وعلى العكس، تقع الدروس المدمجة بالذكاء الاصطناعي سيئة التصميم فريسةً لـ[[cognitive-offloading|فجوة الأداء والتعلّم]]، حيث يحجب النجاح الظاهري غياب التعلّم.
@@ -124,6 +126,8 @@ connected_podcasts: [friction-is-your-friend]
 
 **اعتمد إطارًا على مستوى المبادئ بالإضافة إلى نموذج تعليمي.** النموذج على مستوى المقرّر يُهيكل تصميمًا واحدًا؛ والإطار المنشور يضع المعايير التي ينبغي أن تُحقّقها تصاميم عديدة. ومثال يستحق القراءة كاملةً هو *التعلّم القوي بالتقنية الناشئة* من Digital Promise، الذي ينظّم إرشاده تحت ثلاثة مبادئ — قائم على الأدلة، ومتمركز حول المتعلّم، وبانٍ للمهارات — كل منها موسَّع إلى ممارسات واستراتيجيات، ويربط [[privacy|الخصوصية]] و[[explainable-ai|قابلية التفسير]] والعدالة بممارسات معيّنة كالتزامات سلامة لا إضافات اختيارية.([[powerful-learning-with-emerging-technology-2025|Mills, 2025]])
 **طابق تهيئة الذكاء الاصطناعي مع المهمّة لا مع التطوّر.** يميّز [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] أربع طبقات — المطالبة، والسياق، والمنصة (harness)، والحلقة المتحقَّقة — ويطبّق مبدأ الطبقة الكافية بأدنى حدّ: استخدم أقلّ تهيئة تعقيدًا قادرة على نتيجة قابلة للتحقق، لأن التنسيق المضافة تجلب تكاليف التنسيق والتحقق والخصوصية والفهم.
+
+**الموضع قرار ثانٍ: أي بيئة يُوضع النموذج داخلها.** شغّل مقرر فنون حاسوبية للسنة الثالثة مكوّن [[generative-ai|Stable Diffusion]] مبنيًّا سلفًا داخل TouchDesigner، بيئة البرمجة البصرية القائمة على العُقد التي كان الطلاب يبنون فيها أصلًا، فجُهّز التضمين المحلي ومزج البيانات النصية والبصرية قبل أن يلمس الطلاب النموذج. وذهب جهدهم إلى ما فعله النموذج بمادتهم لا إلى تجميع حزمة استدلال، وأيّد 13% بشدّة و45% أيّدوا أن الصيغة المدمجة أكثر بديهية من الأنظمة التوليدية التي يعرفونها، بينما كان 38% محايدين ([[leng-digital-art-education-computational-art-module-2026|لينغ، 2026]]).
 
 **استخدم مسارات عمل متعددة الوكلاء بأدوار لإنتاج المحتوى.** بدل مطالبة عامّة واحدة، انسّق وكلاء/أدوارًا متميّزة (عضو هيئة تدريس، ومصمّم تعليمي، ومنسّق مقرّر) تتعاون عبر خطّ معرَّف — وهذا يحاكي كيفية عمل فرق المقرّرات الحقيقية ويُنتج موادّ أكثر اكتمالًا من مطالبة واحدة.([[instructional-agents-multi-agent-course-gen|Yao, 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang, 2025]])
 

@@ -1,7 +1,7 @@
 ---
 title: "পরিমাণগত গবেষণা"
 created: "2026-08-24T02:05:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T18:59:26-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
@@ -10,7 +10,7 @@ methods: [quantitative-research, research-methods-aied]
 connected_concepts: [longitudinal-research, research-methods-aied, qualitative-research, mixed-methods-research, educational-measurement, item-response-theory, rct, learning-gains, student-engagement, self-efficacy, technology-acceptance-model, self-report-measures]
 connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, acceptance-ai-english-tools-2026, tian-genai-learning-adoption-pathways-2026, teacher-education-ai-literacy-sdt-2026, jin-glat-genai-literacy-assessment, ai-lms-middle-school-longitudinal, adaptive-pretesting-retention, synthetic-educational-data-structural-fidelity-2026, liu-course-integrated-ai-tutoring-rct-2026, sriram-ethical-ai-medical-education-bibliometric-2026, li-nursing-genai-interaction-self-regulated-learning-2026, wang-ai-disruption-design-innovation-competence-2026]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

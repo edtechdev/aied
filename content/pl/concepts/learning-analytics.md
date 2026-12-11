@@ -1,7 +1,7 @@
 ---
 title: Analityka uczenia się (Learning Analytics)
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 pedagogy: [student-engagement]
@@ -21,7 +21,7 @@ connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-01T21:47:15-05:00"
+updated: "2026-12-10T21:41:37-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -72,7 +72,7 @@ Dwóm agentom kodującym dano te same dane kursu i trzy specyfikacje; każdy zbu
 
 Pulpit dla uczącego się jest tak dobry, jak jego zasięg: w hongkońskim badaniu pisania w klasie 9 klasyfikator promptów osiągnął makro F1 na poziomie 0.757, około jedna trzecia z 46 studentów otworzyła trzy pulpity korzystania z generatywnej SI, a różnice między grupami w kopiowaniu i [[prompt-engineering|promptowaniu]] zorientowanym na uczenie się nie były wiarygodne ([[learning-analytics-genai-secondary-writing-2026|Fong i in. (2026)]]).
 
-Analityka może audytować zadanie, zanim student je spotka. W czterech grupach fokusowych z 26 studentami kierunków STEM postrzegana użyteczność forum dyskusyjnego szła za wymaganiami poznawczymi promptu, a nie za platformą, dlatego odpowiedzią projektową jest pulpit prowadzącego, który klasyfikuje projekt promptu i sugeruje poprawki ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner i Nugent, 2026]]). Wykrywanie ma lustrzaną martwą plamkę: dopasowanie ponad 5 000 promptów do banku 572 pytań przekroczyło próg podobieństwa 75 w 121 przypadkach, a ręczny przegląd potwierdził 74 jako poszukujące rozwiązania, więc dosłowne kopiowanie było widoczne, a parafraza nie ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry i Dosse, 2026]]).
+Analityka może audytować zadanie, zanim student je spotka. W czterech grupach fokusowych z 26 [[undergraduate-education|studentami kierunków STEM]] postrzegana użyteczność forum dyskusyjnego szła za wymaganiami poznawczymi promptu, a nie za platformą, dlatego odpowiedzią projektową jest pulpit prowadzącego, który klasyfikuje projekt promptu i sugeruje poprawki ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner i Nugent, 2026]]). Wykrywanie ma lustrzaną martwą plamkę: dopasowanie ponad 5 000 promptów do banku 572 pytań przekroczyło próg podobieństwa 75 w 121 przypadkach, a ręczny przegląd potwierdził 74 jako poszukujące rozwiązania, więc dosłowne kopiowanie było widoczne, a parafraza nie ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry i Dosse, 2026]]).
 
 Kodowanie częstościowe danych [[qualitative-research|jakościowych]] to punkt wejścia, nie wyrok: w badaniu z dziesięcioma uczestnikami niektórzy prowadzący czytali kodowania częstościowe jako produktywną drogę, a inni ostrzegali, że zacierają rzadkie, ale krytyczne odpowiedzi, więc projekt utrzymuje każdy widok zagregowany połączony z dosłownym tekstem studenta ([[wordstream-glass-learning-analytics|Nguyen i in. (2026)]]).
 
@@ -98,6 +98,8 @@ Dopełniająca linia celuje w *interpretację* samej analityki. Ramy FACTRIA [[f
 - Ślad gromadzony na potrzeby informacji zwrotnej i ślad gromadzony na potrzeby oceny to różne zachowania: gdy uczący się wiedzą, że rekord może być oceniany, zarządzają tym, co pokazuje, więc dziennik mierzy prezentację uczenia się równie mocno jak samo uczenie się ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins i Lindín Soriano (2026)]] stwierdzili, że studenci oczekiwali, iż pracownicy i instytucje będą działać na podstawie analityki osób zagrożonych bardziej, niż oczekiwali, że sami wykorzystają te same informacje do własnych decyzji, co wskazuje na lukę oczekiwań w analityce przedstawianej jako wsparcie samoregulacji.
+
+- **Analityka skierowana do rodzin to odrębny problem interesariuszy.** Warsztaty projektowe i wywiady z 16 uczniami szkoły średniej I stopnia i 10 opiekunami wykazały, że paski opanowania dawały opiekunom niewiele wskazówek, o ile nie były powiązane z konkretną decyzją o wsparciu, podczas gdy uczniowie chcieli kontroli nad tym, kiedy aktywowane jest zaangażowanie opiekuna ([[borchers-family-learning-analytics-homework-2026|Borchers i in., 2026]]). Ten sam sygnał postępu wspiera więc monitorowanie u jednego członka rodziny, a rewizję celów u drugiego, co jest problemem możliwości działania, a nie wizualizacji.
 
 ## Metody i analiza sieciowa
 
@@ -141,6 +143,8 @@ Instrumentacja na poziomie procesu to kolejny krok w dół od warstwy opisowej. 
 Pulpity i systemy wczesnego alertu koncentrują ryzyko [[automation-bias|stronniczości automatyzacji]]: flaga ogłasza osąd, który człowiek może przyjąć, bo istnieje, a nie dlatego, że został sprawdzony.
 
 Przy stałych wskaźnikach multimodalnych samo dodanie narracji wyjaśniającej podniosło interpretację przyszłych nauczycieli (η² = 0.166) i konstruowanie znaczenia (η² = 0.220), podczas gdy transformacja w działanie się nie zmieniła — wąskim gardłem była warstwa interpretacji, a nie dane ([[liu-teaching-analytics-dashboard-2026|Liu i in., 2026]]).
+
+**Pulpit zmienia praktykę, gdy nauczyciel może zmienić pracę studenta.** Trzech nauczycieli matematyki ze szkoły średniej użyło tego samego interaktywnego pulpitu na tym samym zadaniu i za każdym razem przechodziło tę samą sekwencję — monitorowanie zgłoszenia, interwencja, zachęta do refleksji — ale ku różnym celom: zbiorowej weryfikacji, testowaniu kierowanemu przez studenta i walidacji kierowanej przez nauczyciela ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma i Olsher, 2027]]). Tym, co oddzielało ich praktykę od zwykłej analityki, była możliwość edycji. Nauczyciel mógł zmienić zgłoszenie studenta, dodając prostokąt do rysunku mającego pokazać kwadratowość, rzutować je z powrotem i zamienić prezentację rozumowania studenta w kontrprzykład, na który klasa musiała odpowiedzieć. Warstwa analityki, która jedynie wizualizuje rozumowanie, zostawia interwencję temu, co nauczyciel zdoła zaimprowizować.
 
 ## Częste nieporozumienia
 

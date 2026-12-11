@@ -1,7 +1,7 @@
 ---
 title: AI の誤用を減らす
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 この概念は、AI の誤用が即時の成績を膨らませながらも、永続的な学習に積極的に害を及ぼすという証拠——[[ai-misuse-learning-harm|AIの誤用と学習への害]]に記録された成績と学習の乖離——に依拠しています。したがって介入は、その害の機構を標的とします。答えの丸写し、[[cognitive-offloading|認知的作業の外部委託]]、動機づけの侵食、そして学習の置き換えです。それらは互いに排他的ではありません。堅牢なアプローチは、構造的な下地と教育的な能力構築を組み合わせます。
 
-**誤用が形成される機制には、いま測定された連鎖があります。** [[guo-overreliance-genai-feedback-2026|Guo と Dong（2026年）]]は 600 人の学部生を調査し、知覚された認知的負荷が認知的オフロードを予測することを見出しました（低モニタリング群で β = 0.844、高モニタリング群で β = 0.840）。オフロードは次に、AI フィードバックへの過度な依存を予測し（それぞれ β = 0.396 と β = 0.506）、間接効果は 0.335 [0.069, 0.611] と 0.426 [0.149, 0.648] でした。負荷は過度な依存を直接にも予測したため（β = 0.560 と 0.419）、オフロードは部分媒介であり、構造的な梃子が攻撃できる先行要因は負荷そのものです。
+**誤用が形成される機制には、いま測定された連鎖があります。** [[guo-overreliance-genai-feedback-2026|Guo と Dong（2026年）]]は 600 人の[[undergraduate-education|学部生]]を調査し、知覚された認知的負荷が認知的オフロードを予測することを見出しました（低モニタリング群で β = 0.844、高モニタリング群で β = 0.840）。オフロードは次に、AI フィードバックへの過度な依存を予測し（それぞれ β = 0.396 と β = 0.506）、間接効果は 0.335 [0.069, 0.611] と 0.426 [0.149, 0.648] でした。負荷は過度な依存を直接にも予測したため（β = 0.560 と 0.419）、オフロードは部分媒介であり、構造的な梃子が攻撃できる先行要因は負荷そのものです。
 
 ## なぜ構造的な梃子が最も重要か
 

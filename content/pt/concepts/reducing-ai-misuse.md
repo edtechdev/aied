@@ -1,7 +1,7 @@
 ---
 title: Reduzir o uso indevido de IA
 created: "2026-08-12T19:13:02-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 O conceito repousa na evidência de que o uso indevido de IA prejudica ativamente a aprendizagem durável — a lacuna desempenho–aprendizagem documentada em [[ai-misuse-learning-harm|uso indevido de IA]] —, ainda que infle o desempenho imediato. As intervenções visam, portanto, os mecanismos desse dano: copiar respostas, [[cognitive-offloading|descarregamento cognitivo]], erosão da motivação e deslocamento da aprendizagem. Elas não são mutuamente exclusivas; uma abordagem robusta combina um piso estrutural com construção educativa de capacidade.
 
-O mecanismo pelo qual o uso indevido se forma tem agora uma cadeia medida por trás. [[guo-overreliance-genai-feedback-2026|Guo e Dong (2026)]] pesquisaram 600 graduandos e encontraram a carga cognitiva percebida predizendo o descarregamento cognitivo com β = 0.844 no grupo de baixo monitoramento e β = 0.840 no de alto. O descarregamento então predisse a dependência excessiva do feedback de IA com β = 0.396 e β = 0.506, respectivamente, com efeitos indiretos de 0.335 [0.069, 0.611] e 0.426 [0.149, 0.648]. A carga também predisse a dependência excessiva diretamente (β = 0.560 e 0.419), de modo que o descarregamento é um mediador parcial, e o antecedente que uma alavanca estrutural pode atacar é a própria carga.
+O mecanismo pelo qual o uso indevido se forma tem agora uma cadeia medida por trás. [[guo-overreliance-genai-feedback-2026|Guo e Dong (2026)]] pesquisaram 600 [[undergraduate-education|graduandos]] e encontraram a carga cognitiva percebida predizendo o descarregamento cognitivo com β = 0.844 no grupo de baixo monitoramento e β = 0.840 no de alto. O descarregamento então predisse a dependência excessiva do feedback de IA com β = 0.396 e β = 0.506, respectivamente, com efeitos indiretos de 0.335 [0.069, 0.611] e 0.426 [0.149, 0.648]. A carga também predisse a dependência excessiva diretamente (β = 0.560 e 0.419), de modo que o descarregamento é um mediador parcial, e o antecedente que uma alavanca estrutural pode atacar é a própria carga.
 
 ## Por que as alavancas estruturais mais importam
 

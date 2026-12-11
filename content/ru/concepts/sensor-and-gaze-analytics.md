@@ -1,7 +1,7 @@
 ---
 title: Аналитика сенсоров и взгляда
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-28T20:05:00-05:00"
+updated: "2026-12-10T22:35:11-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -18,10 +18,10 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -82,6 +82,8 @@ connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-
 Метка часто оказывается слабейшим звеном. E3Sense предсказывал собственные оценки сегментов учащимися, и 63% этих оценок приходились на два вовлечённых уровня. Модель может показать хороший результат, выучив распределение, а не состояние. Когда исследователи добавили собственные определения вовлечённости, данные учащимися, точность выросла с 64,6% до 71,5%, что говорит о том, что метки и сигналы отчасти измеряли разные вещи ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
 
 [[assessment-validity|Валидация]] может завысить модель. Бенчмарк пятнадцати моделей для предсказания знакомости по ЭЭГ достиг 0,9853 F1 при стратифицированной кросс-валидации. Group K-Fold, независимый от испытаний и уважающий временную структуру, снизил пик до 0,6038 F1 против уровня случайности 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). Первое число описывает утечку; второе описывает научение.
+
+**Завышение системно, а не ошибка одной лаборатории.** Повторный прогон 14 наборов данных по единому протоколу, не зависящему от человека, срезал сообщаемую в поле точность почти до случайности. На китайском наборе ЭЭГ AUC 87,6% из исходной оценки, зависевшей от пользователя, стал 59,1%, как только тестовые учащиеся оказались невидимыми, и ни одна модальность — ЭЭГ, видео лица, айтрекинг или физиологические сигналы — не превзошла случайность намного ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi и др., 2027]]). Более простые классификаторы сравнялись с глубокими и федеративными моделями или превзошли их, и именно так выглядит слабый сигнал. Блуждание ума — это тестовый случай; протокол — это аргумент, потому что любое утверждение, что датчик считывает психическое состояние, есть утверждение об обобщении на учащегося, которого модель никогда не видела.
 
 Нейронный коррелят — не балл. Реконструированные по ЭЭГ изображения коррелировали с результатами теста на уровне R² = 0,79 по 55 наблюдениям «участник — видео». Правильно отвеченные пункты также показывали более высокое семантическое сходство, чем неправильные. И всё же один участник дал реконструкции высокого качества и ответил неверно, поэтому качество реконструкции нельзя читать как правильность ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
 

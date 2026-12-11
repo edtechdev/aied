@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
 connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:55:16-05:00"
-updated: "2026-12-02T01:55:16-05:00"
+updated: "2026-12-10T00:00:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -73,7 +73,7 @@ updated: "2026-12-02T01:55:16-05:00"
 ### ความละอาย ความรู้สึกผิด และการตอบสนองทางอารมณ์ต่อการใช้ AI
 อารมณ์กำกับ*วิธีที่*ผู้เรียนทำให้การใช้ AI ของตนเป็นที่ประจักษ์ [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (นักศึกษาวิทยาการคอมพิวเตอร์ 19 คน) พบว่าความละอายและความรู้สึกผิดทำหน้าที่เป็นตัวกำกับทางสังคมของการใช้ AI ผลักดันพฤติกรรมการปิดบังและการเปิดเผยแบบเลือกสรร และสร้างวงจรของการลดถอยภาวะผู้กระทำ [[ai-anxiety-strategic-regulation-writing-2026|ความวิตกกังวลเกี่ยวกับ AI]]สามารถเปลี่ยนรูปเป็นการกำกับใช้ AI เป็นแหล่งเรียนรู้อย่างมีกลยุทธ์ สิ่งเหล่านี้เชื่อมการตระหนักรู้ทางสังคมและการจัดการตนเองของ SEL เข้ากับ[[academic-integrity|ความซื่อสัตย์ทางวิชาการ]]และการใช้ AI อย่างรับผิดชอบ
 
-### ความไว้วางใจและความรู้สึกเป็นส่วนหนึ่ง
+### ความไว้วางใจและ[[belonging|ความรู้สึกเป็นส่วนหนึ่ง]]
 SEL สนับสนุนการเรียนรู้เชิงความสัมพันธ์และความเชื่อมแน่นทางสังคม [[finkelstein-principled-ai-education-2025|การศึกษาด้าน AI ที่มีหลักการ]]และ[[ai-chatbot-collective-efficacy-collaborative-learning|แชตบอต AI เพื่อการเรียนรู้ร่วมกัน]]เชื่อมโยงกับ**ความรู้สึกเป็นส่วนหนึ่ง**และความเชื่อในความสามารถร่วมกันของทีม — ความเชื่อร่วมกันว่าทีมสามารถทำงานให้สำเร็จได้ การวิเคราะห์ล่วงหน้าแบบ premortem ของ Brookings เน้นว่าการพึ่งพา AI มากเกินไปคุกคามสุขภาวะทางสังคมและอารมณ์ ความสัมพันธ์ระหว่างครูกับเพื่อน และ[[privacy|ความเป็นส่วนตัว]]/ความปลอดภัยของผู้เรียน — ซึ่งเป็นมิติของความรู้สึกเป็นส่วนหนึ่งและความเชื่อมโยง [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|ความไว้วางใจระหว่างครูกับผู้เรียน]]เป็นปัจจัยกลางว่าผู้เรียนจะรับรู้ว่า AI สนับสนุนตนหรือไม่
 
 ความรู้สึกเป็นส่วนหนึ่งในที่นี้มีขอบที่คมกว่าเดิม: ความเห็นอกเห็นใจที่แสวงหาจาก AI อาจถูกลงโทษได้ [[shastry-gray-empathy-offloading-2026|Shastry และ Gray (2026)]]ให้ผู้เข้าร่วมอ่านเรื่องราวของนักศึกษาที่กำลังทุกข์ใจซึ่งไปหา[[conversational-ai|แชตบอต]] เพื่อน นักบำบัด หรือไม่ไปหาใครเลย ในเงื่อนไขแชตบอต ผู้เข้าร่วมรายงานความเต็มใจที่จะถ่ายโอนภาระทางอารมณ์ออกไปน้อยที่สุดโดยส่วนตัว จากนั้นใช้คำที่แสดงความเฉยเมยต่อนักศึกษาผู้นั้นมากที่สุด และให้คะแนนว่าเป็นคนแปลกหน้าและสิ้นหวังมากกว่า การตัดสินของเพื่อนต่อเส้นทางที่พึ่ง AI ซ้ำเติมการปิดบังที่บันทึกไว้ข้างต้น ซึ่งเป็นเหตุให้บรรทัดฐานการเปิดเผยควรอยู่ในงานออกแบบ SEL ไม่ใช่เพียงในนโยบายความซื่อสัตย์

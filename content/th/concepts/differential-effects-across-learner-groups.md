@@ -13,7 +13,7 @@ connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, 
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
 connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-01T19:02:16-05:00"
+updated: "2026-12-10T21:35:25-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -94,6 +94,8 @@ updated: "2026-12-01T19:02:16-05:00"
 
 กิจกรรมการรู้เท่าทัน AI ที่มีความเสี่ยงต่ำหนึ่งภาคการศึกษาสามารถขยับความมั่นใจต่างกันในกลุ่มต่าง ๆ [[petricini-ai-literacy-communication-equity-2026|Petricini และ Cruz (2026)]]ฝังกิจกรรมสิบอย่างไว้ในสัปดาห์ที่ 2 ถึง 11 ของรายวิชาการพูดในที่สาธารณะแบบอะซิงโครนัส และวิเคราะห์คำตอบที่ใช้ได้ 133 ชุดจากนักเรียนที่ลงทะเบียน 200 คน ความสามารถที่รับรู้ลดลงโดยรวม จาก 5.63 เป็น 5.12 บนสเกล 1–7 และการลดลงไม่สม่ำเสมอ นักศึกษาที่ระบุว่าเป็นหญิงมีภาวการณ์ลดลงอย่างมีนัยสำคัญก่อนถึงหลังเรียนในข้อความสามารถสองข้อ ขณะที่นักศึกษาที่ระบุว่าเป็นชายลดลงหนึ่งข้อและเพิ่มขึ้นในคุณค่าของรายวิชา และนักศึกษาที่ระบุว่าเป็นชายให้คะแนนตนเองสูงกว่าหลังการทดสอบในด้านการใช้เครื่องมือใหม่ใด ๆ ในรายวิชา (p = .02) การแทรกแซงเดียวกันทำให้นักศึกษาที่ระบุว่าเป็นคนผิวขาวลดลงอย่างมีนัยสำคัญในข้อความกดดันและความตึงเครียดทั้งสามข้อ รวมถึงความกังวลเรื่องผลการเรียนจาก 2.67 เป็น 1.90 ขณะที่นักศึกษาที่มีอัตลักษณ์ทางเชื้อชาติ ชาติพันธุ์ หรือมรดกอื่น ๆ ไม่แสดงการเปลี่ยนแปลงที่มีนัยสำคัญในข้อใดเลย
 
+- **ผลป้อนกลับจัดตำแหน่งผู้เขียน ไม่ใช่แค่ข้อความ** การตรวจสอบระดับช่วงข้อความของคู่ข้อความป้อนกลับ 250,368 คู่ ([[gender-agentic-writer-llm-feedback-2026|Du และ Cukurova, 2026]]) พบว่าโปรไฟล์เพศหญิงได้รับวิจารณญาณระดับภาระงานมากกว่าและคำแนะนำระดับกระบวนการน้อยกว่าจาก GPT-4o-mini ซึ่งเป็นการเลื่อนที่มองไม่เห็นในคะแนนระดับคำตอบทั้งหมด และกลับทิศเมื่อโมดูลข้อป้อนกลับถูกตรึงไว้คงที่
+
 ## เชื้อชาติ ชาติพันธุ์ และผู้เรียนกลุ่มชาติพันธุ์ส่วนน้อย
 
 สายงานนี้เล็กในแง่จำนวนบทความแต่แข็งแรงในแง่กลไก เพราะหลักฐานเกี่ยวกับสิ่งที่ AI ทำ*กับ*คุณลักษณะทางประชากรเมื่อมันมีคุณลักษณะนั้นแล้ว
@@ -115,7 +117,9 @@ updated: "2026-12-01T19:02:16-05:00"
 
 ภูมิหลังทางสาขาวิชาเป็นแกนความแตกต่างอีกแกนหนึ่ง: เครื่องมือเดียวกันสามารถกระจายประโยชน์ไม่สม่ำเสมอข้ามสาขา แทนที่จะข้ามกลุ่มประชากรของผู้เรียน
 
-- **เครื่องมือหนึ่งสามารถดึงดูดสาขาหนึ่งและผลักอีกสาขาหนึ่งออกไป** ในการทดลองกึ่งทดลองสองสัปดาห์กับนักศึกษาปริญญาตรี 130 คนในทีมข้ามสาขา [[generative-ai|ChatGPT]]เพิ่ม[[student-engagement|การมีส่วนร่วม]]ทางกายภาพสำหรับนักศึกษา STEM และลดลงสำหรับนักศึกษาที่ไม่ใช่ STEM (Q = 9.87, p < .05) และบันทึกที่เขียนโดยไม่ใช้ ChatGPT ได้คะแนนสูงกว่าในด้านความหลากหลายและการบูรณาการแนวคิดทางสาขาวิชา ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu และคณะ (2026)]])
+- **เครื่องมือหนึ่งสามารถดึงดูดสาขาหนึ่งและผลักอีกสาขาหนึ่งออกไป** ในการทดลองกึ่งทดลองสองสัปดาห์กับ[[undergraduate-education|นักศึกษาปริญญาตรี]] 130 คนในทีมข้ามสาขา [[generative-ai|ChatGPT]]เพิ่ม[[student-engagement|การมีส่วนร่วม]]ทางกายภาพสำหรับนักศึกษา STEM และลดลงสำหรับนักศึกษาที่ไม่ใช่ STEM (Q = 9.87, p < .05) และบันทึกที่เขียนโดยไม่ใช้ ChatGPT ได้คะแนนสูงกว่าในด้านความหลากหลายและการบูรณาการแนวคิดทางสาขาวิชา ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu และคณะ (2026)]])
+
+- **เส้นทางการศึกษา ไม่ใช่ความสามารถ** ในกลุ่มตัวอย่างสามเส้นทางของนักเรียน[[secondary-education|มัธยมศึกษา]] 1,025 คน เส้นทางจากทัศนคติต่อเอไอไปสู่สมรรถนะที่รับรู้แข็งแรงที่สุดในสายสังคมศาสตร์ (β = 0.611, 95% CI 0.518 ถึง 0.697, R² = 0.374) และอ่อนที่สุดในสายเทคโนโลยี (β = 0.463, 95% CI 0.358 ถึง 0.644, R² = 0.214) วิทยาศาสตร์ทั่วไปอยู่ระหว่างกลาง (β = 0.488, 95% CI 0.410 ถึง 0.564, R² = 0.238) มีเพียงช่องว่างระหว่างสังคมศาสตร์กับวิทยาศาสตร์ทั่วไปที่มีนัยสำคัญ (0.123, p = 0.041) ผู้เขียนอ่านลำดับนี้ว่าเป็นการสัมผัสเนื้อหาตามหลักสูตร มากกว่าความสามารถ ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana และคณะ (2027)]])
 
 ## จุดที่หลักฐานยังขาดหาย
 

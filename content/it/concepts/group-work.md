@@ -1,7 +1,7 @@
 ---
 title: Lavoro di gruppo
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/group-work"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ Il lavoro di gruppo occupa un posto distintivo nell'[[higher-ed|istruzione super
 ## Perché il lavoro di gruppo è difficile per progettazione
 
 - **Parassitismo e oziosità sociale.** Alcuni membri riducono il proprio contributo e il carico di lavoro viene ridistribuito sui compagni più impegnati. L'ampiezza del compito, la dimensione del gruppo e la [[writing-education|composizione]] aumentano la probabilità; i meccanismi di responsabilizzazione e l'efficacia del gruppo la riducono.
-- **La responsabilizzazione è relazionale oltre che strutturale.** A Hong Kong — dove è stato condotto uno degli studi sulla valutazione di gruppo della base di conoscenza — gli studenti universitari spesso sceglievano di *non* segnalare il parassitismo per proteggere le relazioni interpersonali, completando essi stessi il lavoro invece di affrontare il problema. L'[[agency|agentività di chi apprende]] degli studenti può quindi assumere la forma di perseguire il voto evitando il conflitto.
+- **La responsabilizzazione è relazionale oltre che strutturale.** A Hong Kong — dove è stato condotto uno degli studi sulla valutazione di gruppo della base di conoscenza — gli [[undergraduate-education|studenti universitari]] spesso sceglievano di *non* segnalare il parassitismo per proteggere le relazioni interpersonali, completando essi stessi il lavoro invece di affrontare il problema. L'[[agency|agentività di chi apprende]] degli studenti può quindi assumere la forma di perseguire il voto evitando il conflitto.
 - **La collaborazione va progettata, non data per scontata.** Quando un compito può essere partizionato in sotto-compiti indipendenti, gli studenti imboccano quella strada e il gruppo diventa un formato di consegna piuttosto che un'intrapresa intellettuale congiunta. [[chen-zou-genai-group-assessment-agency-2026|Chen e Zou (2026)]] hanno riscontrato che tre dei loro quindici gruppi facevano esattamente questo — dividendo il lavoro, lavorando su "piattaforme individuali," e non mettendo mai in comune le proprie capacità individuali con la GenAI anche quando la coerenza era un criterio di valutazione esplicito.
 - **Processo versus prodotto.** Il lavoro di gruppo è più forte quando il processo è valutato insieme all'output, il che richiede una [[peer-assessment|valutazione tra pari]] o altri intermedi visibili anziché un singolo artefatto finale.
 - **[[equity-in-ai-education|Equità]] e [[inclusive-learning|inclusione]].** Le norme di contributo, la lingua e la fiducia si distribuiscono in modo diseguale all'interno dei gruppi. Gli [[neurodivergent-computing-students|studenti neurodivergenti]] riferiscono di aver bisogno di compiti strutturati, squadre piccole e stabili e ruoli esplicitamente definiti — requisiti che gli strumenti di collaborazione con l'IA, spesso costruiti per lo studente "medio," regolarmente non riescono ad accogliere.

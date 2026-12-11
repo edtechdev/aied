@@ -1,14 +1,14 @@
 ---
 title: 生産的失敗
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_of: concepts/productive-failure
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -76,6 +76,8 @@ PFの枠組みは、**代理的な失敗**、**解決策の多様性**、**適�
 これは、生産的失敗を[[ai-ed-evaluation|教育におけるAIを評価する]]ための中心的なレンズにします。問いは、AIが助けになるかどうかではなく、AIが、**永続的な学習が築かれるあのものがきを保つ**仕方で助けになるかどうかです。
 
 ## 教授者と教授設計への含意
+
+- **最初の試行の後ろに道具の使用を門で区切る。** Griffin と James は、指導前試行の順序を単一の[[assessment|評価課題]]の内部に適用することを提案しています。学生は支援なしの知識から草稿を書き、次に道具を選び、次にどの提案を実装するかを判断し、最後に所有を確認します。草稿を日付のある関門にすることで、この順序は、期待するしかない性向ではなく、教授者が検査できるものになります。著者たちはまた、模範解答や模範的な答案をチャットボットと同じリストに置きます。学生が課題に挑む前にどちらかを公開すれば、草稿を書くもがきが取り除かれるからです（[[griffin-silver-platter-productive-struggle-2025|Griffin and James, 2025]]）。
 
 - **教授の前に、もがきのために設計する。** 生徒が直接的な教授の前に問題に挑むように学習を配列し、その後で統合します——伝統的な教授優先のやり方ではなく。
 - **解決策を戦略的に差し控える。** 学習者を認知的に従事させ続ける([[socratic-method|ソクラテス式問答法]])のようなヒント、手がかり、導きの問いで足場をかけます。答えを手渡すのではなく。

@@ -1,7 +1,7 @@
 ---
 title: "Aprendizagem personalizada"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -113,6 +113,8 @@ Um quarto eixo é o *público*, e não o indivíduo: o [[bespoke-industry-person
 A personalização pode superar um apresentador humano: em um curso online grande (493 respondentes), os estudantes classificaram vídeos personalizados gerados por IA acima dos gravados por humanos e não personalizados (classificação média 2,26 contra 2,69) e 88,4% classificaram algum vídeo personalizado em primeiro lugar, contra 73,8% para os gravados por humanos ([[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]]).
 
 A personalização também pode reunir as três variáveis de quem aprende num único pipeline numa plataforma real de segunda língua: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi et al. (2026)]] combinam modelos de preferência, proficiência e engajamento sobre registros do NedBox de 7.346 aprendizes. Eles ranqueiam materiais com o recomendador leve EASE (AUROC 0,955), rerranqueiam os dez primeiros por estimativas de proficiência do DeepIRT (melhor MCC 0,34) e filtram itens que uma floresta de sobrevivência sinaliza como de alto risco de abandono (índice C 0,662). A dificuldade de entrada de cada aprendiz é definida no nível cuja probabilidade prevista de resposta correta fica mais próxima de 0,75.
+
+A preferência que um sistema de personalização lê pode ser uma que ele mesmo produziu. Em dois experimentos de laboratório com 61 estudantes de engenharia, a preferência por recomendações semelhantes acompanhou o que os participantes haviam recebido: mediana 4,5 na coorte sem acurácia contra 6,0 nas duas com ranking acurado. Perguntar sobre a preferência antes, e não depois, da tarefa também a moveu, 3,0 contra 6,0 em coortes de 15 e 16. Um [[recommender-systems-and-learning-paths|recomendador]] que se adapta à preferência declarada está em parte ajustando-se à exposição que ele próprio criou ([[songer-choice-diversity-educational-recommender-systems-2024|Songer e Yamamoto, 2024]]).
 
 **A IA generativa reabre a questão dos estilos de aprendizagem sem resolvê-la.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela e Kodagoda (2026)]] revisaram 41 estudos que mapeiam a IA generativa sobre VARK, Kolb, Felder-Silverman e Honey & Mumford, e constataram que o valor está na flexibilidade multimodal — o mesmo conteúdo em vários formatos ao mesmo tempo —, e não em casar uma preferência fixa de estilo. A revisão também registra a crítica de longa data de que as teorias de estilos de aprendizagem carecem de evidência empírica robusta.
 

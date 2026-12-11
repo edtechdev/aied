@@ -16,12 +16,12 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-02T01:26:41-05:00"
+updated: "2026-12-10T22:32:16-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -82,6 +82,8 @@ Każde z powyższych zastosowań zależy od łańcucha: zdarzenie fizjologiczne 
 Etykieta jest często najsłabszym ogniwem. E3Sense przewidywał własne oceny segmentów przez uczących się, a 63% tych ocen mieściło się na dwóch poziomach zaangażowania. Model może uzyskać dobry wynik, ucząc się rozkładu, a nie stanu. Gdy badacze dodali własne definicje zaangażowania podane przez uczących się, dokładność wzrosła z 64.6% do 71.5%, co sugeruje, że etykiety i sygnały mierzyły częściowo różne rzeczy ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan i in., 2026]]).
 
 [[assessment-validity|Walidacja]] może zawyżać model. Test porównawczy piętnastu modeli do przewidywania znajomości na podstawie EEG osiągnął 0.9853 F1 w warstwowej walidacji krzyżowej. Grupowa walidacja K-Fold niezależna od prób, która respektuje strukturę czasową, obniżyła szczyt do 0.6038 F1 wobec poziomu losowego 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara i Halloluwa, 2026]]). Pierwsza liczba opisuje wyciek informacji; druga opisuje uczenie się.
+
+**Zawyżenie jest systematyczne, a nie błędem jednego laboratorium.** Ponowne uruchomienie 14 zbiorów danych w jednym protokole niezależnym od osoby ścięło raportowaną w dziedzinie dokładność w stronę poziomu losowego. Na chińskim zbiorze EEG AUC 87.6% z oryginalnej oceny zależnej od użytkownika spadło do 59.1%, gdy uczący się w teście byli niewidziani, a żadna modalność — EEG, wideo twarzy, eye tracking czy sygnały fizjologiczne — nie przekroczyła poziomu losowego o wiele ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi i in., 2027]]). Prostsze klasyfikatory dorównywały modelom głębokim i sfederowanym albo je biły, co jest tym, jak wygląda cienki sygnał. Błądzenie myśli jest przypadkiem testowym; protokół jest argumentem, bo każde twierdzenie, że czujnik odczytuje stan umysłu, jest twierdzeniem o generalizacji do uczącego się, którego model nigdy nie widział.
 
 Korelat neuronalny nie jest wynikiem punktowym. Zrekonstruowane obrazy z EEG korelowały z wynikami testu przy R² = 0.79 w 55 obserwacjach uczestnik–film. Pozycje z poprawną odpowiedzią wykazywały też wyższe podobieństwo semantyczne niż pozycje z błędną. Jednak jeden uczestnik uzyskał wysokiej jakości rekonstrukcje i odpowiedział błędnie, więc jakości rekonstrukcji nie można odczytywać jako poprawności ([[seeing-cognitive-representations-eeg-reconstruction|Su i in., 2026]]).
 

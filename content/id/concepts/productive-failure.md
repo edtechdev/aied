@@ -7,9 +7,9 @@ pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, me
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ Tema utama dalam [[research-methods-aied|penelitian]] basis pengetahuan ini adal
 Hal ini menjadikan kegagalan produktif sebagai lensa sentral untuk [[ai-ed-evaluation|mengevaluasi AI dalam pendidikan]]: pertanyaannya bukan apakah AI membantu, melainkan apakah ia membantu dengan cara yang **memelihara pergulatan yang melaluinya pembelajaran tahan lama dibangun**.
 
 ## Implikasi bagi instruktur dan desain instruksional
+
+- **Gerbangi penggunaan alat di balik percobaan pertama.** Griffin dan James mengusulkan menerapkan urutan mencoba-sebelum-instruksi di dalam satu [[assessment|tugas penilaian]]: siswa menyusun draf dari pengetahuan tanpa bantuan, lalu memilih alat, lalu menilai rekomendasi mana yang akan diterapkan, lalu mengonfirmasi kepemilikan. Menjadikan draf sebagai gerbang bertanggal mengubah pengurutan itu menjadi sesuatu yang dapat diperiksa instruktur alih-alih disposisi yang diharapkan. Para penulis juga menempatkan contoh teladan dan jawaban model pada daftar yang sama dengan chatbot, dengan alasan bahwa merilis salah satunya sebelum siswa mencoba tugas menghapus pergulatan menyusun draf ([[griffin-silver-platter-productive-struggle-2025|Griffin dan James, 2025]]).
 
 - **Rancang untuk pergulatan sebelum pengajaran.** Urutkan pembelajaran agar siswa mencoba masalah sebelum pengajaran langsung, lalu konsolidasikan — alih-alih pendekatan tradisional yang mengutamakan pengajaran.
 - **Tahan solusi secara strategis.** Rancah dengan petunjuk, klue, dan pertanyaan pemandu ([[socratic-method|metode sokratis]]) yang menjaga keterlibatan kognitif siswa alih-alih menyerahkan jawaban.

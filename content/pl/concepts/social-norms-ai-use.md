@@ -14,7 +14,7 @@ contributors: [editor]
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-02T01:26:41-05:00"
+updated: "2026-12-10T22:04:39-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -63,7 +63,7 @@ Stronę nauczycielską tej samej emocji można zmierzyć. [[vassallo-ai-guilt-co
 
 Norma, która sprawia, że ludzie, którzy nic nie zrobili, czują się winni, działa przez antycypację. To realny mechanizm regulacyjny i jest niewidoczny dla każdego audytu polityki, który patrzy tylko na to, co robią kadra i studenci.
 
-Badanie 409 studentów pierwszego stopnia ujmuje ten sam mechanizm w regresji: postrzegane ujawnianie przez rówieśników i komfort z nauczycielami były najsilniejszymi predyktorami własnego ujawniania studenta, wyprzedzając odłączanie moralne ([[qu-wang-disclose-or-not-genai-2026|Qu i Wang (2026)]]). To, co student traktuje jako normę, to to, w co wierzy, że robią jego rówieśnicy — a to wrażenie, jak pokazuje powyższe badanie percepcji, jest systematycznie zgrubne. Ujawnianie, zgodnie z tymi dowodami, jest reakcją na normę, w którą się wierzy, a nie na zapisaną regułę czy osobisty standard etyczny.
+Badanie 409 [[undergraduate-education|studentów pierwszego stopnia]] ujmuje ten sam mechanizm w regresji: postrzegane ujawnianie przez rówieśników i komfort z nauczycielami były najsilniejszymi predyktorami własnego ujawniania studenta, wyprzedzając odłączanie moralne ([[qu-wang-disclose-or-not-genai-2026|Qu i Wang (2026)]]). To, co student traktuje jako normę, to to, w co wierzy, że robią jego rówieśnicy — a to wrażenie, jak pokazuje powyższe badanie percepcji, jest systematycznie zgrubne. Ujawnianie, zgodnie z tymi dowodami, jest reakcją na normę, w którą się wierzy, a nie na zapisaną regułę czy osobisty standard etyczny.
 
 ## Lokalny zbiór reguł: dyscypliny i klasy
 

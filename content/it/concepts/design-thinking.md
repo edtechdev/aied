@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Pensiero progettuale (Design Thinking)"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T06:32:22-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ Il design thinking si colloca all'intersezione tra creatività, mestiere e criti
 - **Il design thinking come competenza dello studente in sviluppo.** L'[[genai-usage-design-students-survey|uso della GenAI da parte degli studenti di design]] al Politecnico di Milano ha riportato un uso molto frequente concentrato negli stadi iniziali, pesantemente improntati all'ideazione — eppure un'adozione elevata non riduceva la paternità percepita del progetto né la creatività, informando direttamente i dibattiti sull'[[ai-literacy|alfabetizzazione sull'IA]] e sull'[[academic-integrity|integrità accademica]] a proposito della paternità d'autore e della trasparenza del processo.
 - **L'IA nella pedagogia del design e nei quadri per educatori.** Il design thinking struttura anche il modo in cui gli educatori costruiscono apprendimento supportato dall'IA. [[gaide-vibe-coding-k12-teachers|GAIDE]] offre un quadro fondato sul design thinking per gli insegnanti K-12 che creano strumenti basati sull'IA attraverso il [[vibe-coding|vibe coding]], elevando l'alfabetizzazione all'IA degli insegnanti e sostenendo l'apprendere creando come [[educational-development|sviluppo educativo professionale]] e [[professional-training|apprendimento sul posto di lavoro]]. L'indagine [[dot-framework-survey-2026|DOT Framework]] (n=72) fonda il design thinking nella teoria dei sistemi aperti e ha rilevato che chi pratica usa frequentemente il prompting iterativo e la generazione di contenuti ma sottoutilizza l'analisi dei bisogni e i cicli di feedback — un divario tra pratica e teoria che rende operativa l'IA come collaboratore co-intelligente fallibile sotto la supervisione [[human-in-the-loop-ai|IA con intervento umano]]. Persino [[social-robot-study-companions|co-creare robot sociali aperti]] con gli studenti ha applicato il Double Diamond (una variante del design thinking), riprogettando la costruzione attorno all'accessibilità così che la riparabilità e i principi dell'[[open-source|open source]] diventino luoghi di apprendimento continuo.
 
-**La mentalità stessa è misurabile, e si muove lungo un programma.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] hanno validato cinque dimensioni della mentalità del design thinking in 409 studenti di fashion film che usano l'AIGC e hanno trovato gli studenti del terzo anno più alti su tutte e cinque, con il ragionamento abduttivo (0.865) e la fiducia creativa (0.760) come differenze standardizzate più ampie — un esito di [[design-education|formazione al design]] che le alternative generate da sole non dimostrano.
+**La [[mindset|mentalità]] stessa è misurabile, e si muove lungo un programma.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] hanno validato cinque dimensioni della mentalità del design thinking in 409 studenti di fashion film che usano l'AIGC e hanno trovato gli studenti del terzo anno più alti su tutte e cinque, con il ragionamento abduttivo (0.865) e la fiducia creativa (0.760) come differenze standardizzate più ampie — un esito di [[design-education|formazione al design]] che le alternative generate da sole non dimostrano.
 
 ## Indicazioni pratiche
 

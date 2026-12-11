@@ -1,7 +1,7 @@
 ---
 title: 家长与家庭
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-18T03:14:49-05:00"
+updated: "2026-12-10T17:43:27-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-p
 ## 作为家庭共同教育者的家长
 
 关于家庭辅导最清晰的设计证据来自[[paratutor-parent-child-tutoring|Luo 等人（2026）]]，他们在中国家庭辅导的情境下，先对家长如何辅导数学应用题进行了一项[[formative-assessment|形成性]]研究，然后构建了 ParaTutor。该形成性研究发现反复出现的失败：家长难以理解问题的结构，往往缺乏支持问题解决所需的内容知识，并且会遇到破坏共同理解的沟通困难。设计上的回应是角色分离——家长通过[[agentic-ai|多智能体]]聊天机器人获得辅导指引，孩子则获得针对问题本身的可视化落地，配合分阶段的支持，阻止二人组直接跳到答案。在四项条件、23 组亲子二人组（孩子年龄 10–12 岁）的评估中，通用[[llm|大语言模型（LLM）]]辅助倾向于排挤家长的角色，而角色分离界面则让家长持续提供并调整支持，同时让孩子留在推理过程之中。作者给出的启示是情境特定的：在[[math-education|数学教育]]这类模型准确度有限的领域，孩子不应独立与模型互动。
+
+一项面向家庭的分析研究补充了数据呈现这一维度。在与 16 名中学生和 10 位照护者的设计工作坊与访谈中，照护者希望进度信息与一个具体的支持决定挂钩，而不是一根光秃秃的掌握度进度条。学生希望对何时启动照护者的参与拥有控制权，而 16 人中有 9 人质疑系统生成的激励信息是否由 AI 撰写，并认为那种措辞作为家长的声音并不真实（[[borchers-family-learning-analytics-homework-2026|Borchers 等，2026]]）。设计上的教训是：与家庭共享数据并不等于干预——可见性与控制必须分开。
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos、Dong 和 Low（2026）]]把家庭当作程序性行动者，他们的结果既关乎家庭行为，也关乎辅导。他们与多伦多学区委员会合作的[[rct|随机试验]]，为 4–8 年级学习困难的学生在 Khan Academy 练习之上安排了真人线上辅导老师。第一年，由[[teacher-role|教师]]提名的学生中只有约 45% 参加过一次辅导，家庭在每一次交接中流失：邀请、表达兴趣、在[[edtech-platform|第三方平台]]上创建账号、匹配、出席。第二年，由孩子自己的教师以固定每周时段直接邀请家庭，并代为处理报名与排课，首次到课率提高到 83%。每周到课率仍徘徊在五分之二左右，多数是间歇性缺勤而非退出；每周练习时间增加约 17 分钟，课题测验的意向治疗效应为 0.055 SD，成绩单分数上升约 0.08 SD。消除摩擦改变了谁来出席，而没有改变任何人能坚持多久。
 

@@ -1,7 +1,7 @@
 ---
 title: "Délestage cognitif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:53:22-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, does-ai-help-students
 confidence: high
 connected_resources: [pause-ai-use-self-examination, student-guide-to-ai]
 translation_of: concepts/cognitive-offloading
-source_updated: "2026-12-08T02:20:00-05:00"
+source_updated: "2026-12-08T23:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -220,6 +220,8 @@ La même logique transforme le façonnement de la récompense en outil de concep
 **La dépendance excessive apparaît comme un défi nommé dans toutes les disciplines, et non comme l'anomalie d'une seule étude.** Dans une revue de 66 études sur l'IA générative dans l'[[inquiry-based-learning|apprentissage par investigation]], [[yahya-generative-ai-inquiry-based-learning-review-2026|Yahya et al. (2026)]] ont trouvé une dépendance excessive ou un délestage cognitif signalé dans 16 études (24.2%), derrière l'inexactitude à 31.8%. Le schéma est rapporté par les études primaires plutôt que mesuré par la revue, dont les auteurs n'ont évalué ni la qualité des études ni le biais de publication.
 
 **La configuration de contournement a un prix civique que les études sur l'apprentissage ne facturent pas.** [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz et Castro Samayoa (2026)]] soutiennent que le délestage volontaire de l'investigation, de l'analyse, de l'évaluation et de la synthèse atrophie la pratique dont dépend la citoyenneté démocratique. Leur règle de séquencement est la distinction contournement/étayage énoncée de manière développementale : l'arithmétique avant les calculatrices, les conventions de citation avant les gestionnaires de références, et un robot conversationnel introduit après la compétence plutôt qu'à sa place. Ils nomment aussi le cadrage qui rend le contournement attrayant, à savoir le postulat d'efficience selon lequel le but des devoirs scolaires est de finir vite.
+
+Le délestage a aussi un profil par étape à l'intérieur d'une tâche, et pas seulement une profondeur. Des entretiens avec 19 étudiants de premier cycle en physique rédigeant des essais computationnels ont trouvé l'effet de l'IA générative distribué de façon inégale sur le cycle de modélisation : les étudiants déléguaient le diagnostic lors du débogage, 12 des 19 de leur propre aveu, tandis que la validation des résultats leur restait ([[fredly-physics-genai-computational-modeling-2026|Fredly, Zwickl & Odden (2026)]]). Cinq ont soumis du code qu'ils ne pouvaient pas expliquer, et les neuf étudiants qui estimaient l'utiliser le plus efficacement avaient gardé des demandes réduites à de petites étapes déjà comprises.
 
 Les données causales plus récentes séparent l'achèvement de la tâche de son apprentissage. Dans une expérience factorielle 2×2 menée auprès de 24 étudiants canadiens de premier cycle, les débutants disposant de ChatGPT réussissaient 410.7 tests générés sur 500, contre 80.7 sans lui, tandis que les étudiants intermédiaires n'y gagnaient rien et réussissaient mieux avec des ressources conventionnelles ([[chen-genai-programming-understanding-2026|Chen et al., 2026]]). Une étude distincte portant sur 22 programmeurs a constaté que GitHub Copilot produisait un avantage de performance de 14.09 points et une charge de travail plus faible pendant la tâche, sans bénéfice lors d'un retest sans assistance environ une semaine plus tard ([[gardella-copilot-fast-forgettable-2026|Gardella et al., 2026]]). Le délestage peut accroître la production tout en laissant intacte la capacité de la produire.
 

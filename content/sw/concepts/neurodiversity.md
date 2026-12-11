@@ -1,6 +1,6 @@
 ---
 title: Utofauti wa Neva
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T22:59:30-05:00"
 created: "2026-10-13T06:05:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -53,6 +53,8 @@ Mapitio mawili yanafafanua umbo la uwanja, na yote mawili yanaelezea kugawanyika
 - **Madarasa ya msingi yanaonyesha mkusanyiko ule ule.** Mapitio ya scoping ya EdTech kwa madarasa ya msingi yanayojumuisha utofauti wa neva (rekodi 3,340 zilizochujwa, masudio 93) yaligundua ushahidi umejikita kwa wanafunzi wa tawahudi na msaada wa kibinafsi wa kitaaluma na kiakili, huku matokeo ya kijamii, ya mawasiliano, na ya mwingiliano wa wenzao yakipuuzwa na thamani ya kielimu ikithibitishwa zaidi na watafiti badala ya watumiaji wa darasani ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|Mapitio ya fani mbalimbali ya AI kwa dyslexia (Dabaghi, D'Urso na Sciarrone, 2026)]] yanashughulikia 2018–2024 katika masudio 72 na yanagundua AI inayotumika kwa kugundua, msaada wa kisaidizi, na [[personalized-learning|ubinafsishaji]], na mwelekeo huo unabadilika kwa sambamba badala ya kuunganishwa, na uwanja ukiendesha zaidi na fursa ya kiteknolojia badala ya nadharia thabiti ya elimu. Utafiti wake wa kugundua ([[sensor-and-gaze-analytics|EEG]], ufuatiliaji wa jicho, mifano ya [[machine-learning|kujifunza kwa mashine]]) unaonyesha ahadi ya utambuzi kwa uingiliaji wa mapema lakini mara nyingi inahitaji vifaa mahususi na hali zilizodhibitiwa, ambazo zinazuia matumizi katika madarasa ya kawaida. Hiyo ndiyo jaribio la vitendo ambalo mwelekeo huu wote unashindwa: msaada unapaswa kuingizwa katika kozi ambayo mwanafunzi anachukua kweli.
+
+Utafiti mmoja wa msingi unaangalia matumizi yenyewe badala ya kuyachunguza baadaye. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett na Compton (2027)]] walikuwa na wanafunzi 24, 12 wenye utofauti wa neva na 12 wenye neva ya kawaida, wakifupisha vyanzo katika Microsoft Copilot na kusimulia marudio ya kipindi chao wenyewe. Vikundi vyote viwili vilifupisha, vilitaja vyanzo, vilibadilisha maneno na kukagua; sababu zilitofautiana. Washiriki wenye utofauti wa neva walitaja mahitaji yao ya uchakataji, walitumia zana hiyo kuhifadhi nishati na kudhibiti mahitaji ya utendaji, waliielezea kama ngazi ya msaada kwa kazi za kitaaluma, na wengine waliipa sura ya kibinadamu, wakati masimulizi ya wenye neva ya kawaida yalitegemea kasi na urahisi.
 
 ## Ubinafsi na ADHD katika darasa
 
@@ -86,6 +88,8 @@ Upande wa hatari una fasihi yake. [[seung-basham-cognitive-offloading-swld-2026|
 - **Wakaguzi wa uwanja wenyewe wanauelezea kuwa ukiendeshwa na teknolojia,** ambayo inamaanisha kuwa ushahidi wa uingiliaji ni dhaifu hasa mahali ambapo mwongozo wa ubuni ni wenye nguvu zaidi.
 
 - **Sasa kuna utafiti wa kulinganisha kwa matumizi ya AI ya kizalishaji.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji na wenzake (2026)]] walichunguza wanafunzi 477 wa chuo kikuu na wa shahada ya uzamivu wa Kijapani wenye na wasio na matatizo ya maendeleo ya neva, wakagundua hakuna tofauti yenye umuhimu kati ya vikundi kuhusu matumizi ya kila wiki, ujuzi unaotathminiwa nafsi, faida zinazotazamika au mahitaji ya msaada. Ni tu mwingiliano wa sauti na wa picha uliopanda kidogo katika kikundi cha DD, hivyo pengo la kikundi kimoja kilicho hapo juu sasa lina utafiti mmoja wa kulinganisha moja kwa moja.
+
+**Mwelekeo wa kufundisha unaweza kuwa lengo la ubuni.** Utafiti mdogo wa watumiaji wa watu wazima wachanga 21, 10 wakiwa na ulemavu wa kiakili na wa maendeleo, uligundua kuwa washiriki wenye ND walimchukulia roboti inayoendeshwa na LLM kama mshirika anayeweza kufundishwa, wakimpa maoni zaidi na mwongozo zaidi wa kimazingira kuliko washiriki wenye NT ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Utafiti ulifanyika katika nyumba ya kuiga, si darasani, lakini unadokeza kwamba wakala, si msaada wa kazi pekee, unastahili kuwa katika muhtasari wa ubuni kwa wanafunzi wenye utofauti wa neva.
 
 ## Mahusiano
 

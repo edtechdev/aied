@@ -1,7 +1,7 @@
 ---
 title: Kufundisha
 created: "2026-10-13T14:30:00-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-10T22:30:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-30T16:45:42-05:00"
+source_updated: "2026-12-08T02:36:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ Nadharia inayoongoza katika hifadhi ya maarifa ni *uratibu*: walimu huratibu wan
 
 Mpiga miongozo ni taswira sahihi zaidi kuliko mwimbaji peke yake. [[chen-future-faculty-development-ai-2027|Chen et al. (2026)]] wanamweleza mwalimu anayeratibu utaalamu badala ya kuutoa wote, kwa kuwa katika kozi kubwa yenye sehemu nyingi wenzake mmoja au wawili wanaweza kubuni upya kazi na [[rubrics|rubriki]] huku wengine wakichukua usanifu wa kujifunza, tathmini ya zana au ukusanyaji wa ushahidi. Ugawaji wao una sakafu: kila mwanachama wa timu anabaki na uwezo wa msingi wa kiufundi na wa maadili, hivyo jukumu linaongozwa badala ya kukabidhiwa nje.
 
+Jukumu la kuwakilisha wakati mwingine ni la kweli. Katika madarasa 19 ya msingi ya Brazil, wanafunzi waliendelea na karatasi na kalamu wakati mwalimu alipiga picha kazi yao kwa mfumo wa AI, na faida ya kujifunza ilifuatilia kipindi kimoja cha mafunzo badala ya mfumo ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al., 2026]]).
+
 ### Majukumu ya walimu yanayobadilika na mahususi
 
 Kazi ya hivi karibuni inapanua nadharia ya uratibu hadi dhana tajiri za jukumu:
@@ -118,11 +120,17 @@ Majukumu haya yanaunganisha kazi ya mwalimu na [[distributed-cognition|akili ili
 
 - **Mtafsiri wa utawala hadi masharti ya darasa.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz na Torrez Meruvia (2026)]] wanasanisha vyanzo 137 katika jukumu la *uongozi wa kifalsafa* lenye awamu tatu: hukumu ya kimaadili kabla ya matumizi, mwongozo wa kufundisha wakati wake, na tafsiri ya sera. Hapa mwalimu anabadilisha mwongozo wa kimataifa — faragha, uwazi, uwajibikaji — kuwa masharti ya ilani, masharti ya tathmini na katazo wanafunzi wanaoweza kuona likitekelezwa. Mfano halisi wa mapitio unaweka taarifa zinazomtambulisha mtu nje ya ilani na kufanya uigaji uwe wazi badala ya kutangazwa. Jukumu hilo linatolewa kwa hoja badala ya kupimwa: mapitio hayaripoti jaribio la kama uongozi wa kifalsafa hubadilisha mazoezi.
 
+- **Uongozi wa wenzake, si uratibu wa shughuli za darasa pekee.** Utafiti wa 2026 wa kuendeleza kipimo unafafanua uongozi wa AI wa mwalimu wa chuo kikuu kama ushawishi wa kitaaluma juu ya jinsi wanafunzi, wenzake, timu za kitaaluma, na taasisi wanavyoelewa, wanavyopitisha na wanavyosimamia AI, na unathibitisha nyanja nne: mwelekeo wa kimkakati, mwongozo wa mazoezi ya kitaaluma, kujenga uwezo, na utawala wenye uwajibikaji ([[xie-teacher-ai-leadership-scale-2026|Xie, Phumpatrakom na Lu, 2026]]). Kipimo cha vipengele 30 kililingana na muundo wa vipengele vinne vilivyohusiana katika sampuli tofauti ya uthibitisho na kilionyesha uthabiti mkali wa kijinsia, lakini vipengele vyote ni ripoti za kibinafsi za mazoezi yanayohisiwa na hakuna kigezo cha nje kilichotumika. Tofauti ni muhimu kwa jukumu: mwalimu anaweza kuratibu AI vizuri katika darasa moja na bado kuwa na ushawishi mdogo kwenye mazoezi ya tathmini ya wenzake au kanuni za ufichuzi za taasisi.
+
 - **Maamuzi yanayosaidiwa na AI yanakusanyika pale data ya tabia inapatikana.** [[ai-supported-lecturer-decision-making-2026|Köroğlu na wenzake (2026)]] walipitia masomo 27 ya kiufundi (2016–2025) na walitambua aina nane za maamuzi ya wato wafundishaji, wakipata msaada wa AI umejizatiti kwenye maamuzi ya mafundisho, [[feedback|maoni]] na [[assessment|tathmini]] wakati maamuzi ya mtaala, mazingira ya kujifunza, hisia, maadili na utawala yalisaidiwa kidogo. Dashibodi za [[learning-analytics|uchanganuzi wa kujifunza]] zilikuwa mfumo wa kawaida zaidi, zikiendesha maandishi na data ya kumbukumbu kuwa viashiria vya tabia vya utendaji na mwingiliano; data ya [[multimodal|multimodal]] na inayotegemea mwingiliano, mifumo ya wakala na matokeo ya ufahamu, utambuzi, [[motivation|motisha]] na hisia yote yalikuwa ya kipekee kwa kulinganishwa katika mkusanyiko uliopitiwa. Kusomo kwa vitendo kwa wato wafundishaji ni kwamba nafasi ya maamuzi ambayo zana ya AI inafungua ina mipaka ya data inayoonyesha, kwa hivyo uteuzi wa zana pia ni uchaguzi wa maamuzi gani ya kufundisha yanapata rasilimali.
 
 Kubadilishwa kunakataliwa na kila kundi lililoulizwa, na kile kinachoonwa kuwa cha kukabidhiwa ni kidogo. Miongoni mwa washiriki 20 waliochukuliwa kutoka kwa waelimishaji, wanafunzi, na watengenezaji wa kielimu, teknolojia ilifasiriwa kama msaada badala ya ubadilishaji: sehemu pekee ya jukumu ambayo washiriki wangeikabidhi ni uwasilishaji wa taarifa, huku hukumu, utambuzi, na uwajibikaji vikielezwa kuwa vinapanuka badala ya kupungua ([[krebs-educator-roles-higher-education-interviews-2026|Krebs na wenzake, 2026]]). Msongo katika maelezo hayo ni wa ndani yake: washiriki hao hao walieleza jukumu kuwa linakua na kuwa gumu zaidi kuweka mipaka, jambo ambalo halingani na hadithi ya kubadilishwa wala na hadithi rahisi ya uongezaji.
 
 Miaka miwili ya kufuatilia walimu 74 wa [[k-12|shule za kati]] katika jumuiya moja ya kitaalamu ya kujifunza inayolenga AI huweka mipaka ya umbali ambao mabadiliko ya jukumu hufikia: 67 hawakuwa wameunganisha AI katika mahojiano ya kwanza, na kufikia mahojiano ya tatu 39 bado walikuwa wanaitumia tu kufanya kazi za kawaida ziwe za kiotomatiki, huku 35 wakifanya kazi kwa ubora wa juu. Kilichomomonyoka ni hukumu na uhusiano unaoizunguka. 82% walisema matokeo ya AI yalipindua au kuhoji hukumu yao ya kitaaluma, na 82% walieleza wanafunzi wakiuliza AI kwanza na mwalimu kugeuka kuwa msaidizi wa akiba — kushushwa cheo kulikoripotiwa na wajitoleaji katika jumuiya inayolenga AI badala ya sampuli inayopinga ([[chiu-k12-sdt-longitudinal-2026|Chiu (2026)]]).
+- **Walimu hawaji na msimamo mmoja:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook na Han (2027)]] walihoji walimu 30 katika chuo kikuu kimoja cha Australia na wakapata mielekeo yao imegawanyika takribani mbili kwa moja kuelekea matumizi yanayolenga mwalimu ya GenAI katika tathmini: kuilinda dhidi ya matumizi mabaya, kuokoa muda wa maandalizi, au kuiepuka. Ushauri wa kupitisha unaodhani msimamo mmoja wa kupenda unashughulikia takribani theluthi moja ya chumba.
+
+Uchunguzi unaweza kujengwa ukitarajia mwalimu kupinga: ETQ-AI huunganisha kila kipengele chake 50 cha dhana potofu na tabaka la mazungumzo lenye ushahidi wa uchanganuzi wa jumla, hivyo hukumu ya mwalimu badala ya hukumu ya AI ndiyo inayosuluhisha kipengele ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
 ## Jinsi wato wafundishaji wanapaswa kubadilisha mazoezi yao ya kufundisha kwa AI
 
 Ushahidi wa hifadhi ya maarifa unakusanyika kwa mkusanyiko wa mabadiliko halisi:
@@ -139,7 +147,7 @@ Ushahidi wa hifadhi ya maarifa unakusanyika kwa mkusanyiko wa mabadiliko halisi:
 
 **Panga kwa ajili ya njia ya uwasilishaji.** Mabadiliko si ya vyombo: [[online-teaching-and-learning|kufundisha mtandaoni]] na AI inazidisha fursa zote mbili ([[personalized-learning|ubinafsishaji]] unaoweza kupanuliwa, msaada wa wakati wote) na hatari (uaminifu, upakuaji). Buni mhusika wa AI kwa kusudi sawa katika miktadha ya mtandaoni na ya ana kwa ana.([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas et al. (2026)]])
 
-**Jibu kwenye mjadala, si kila chapisho.** Uwepo unaoonekana ni kipengele cha nje ambacho wanafunzi walikiheshimu zaidi katika vikundi vinne vya majadiliano na wanafunzi 26 wa shahada ya kwanza wa STEM, na muundo walioueleza ni wa mkufunzi anayechochea mjadala, anawaomba wanafunzi kujibu wao kwa wao, kisha anajibu baadaye katika wiki ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner na Nugent, 2026]]). Uwepo wenye mipaka katika ngazi ya mjadala ulitosha; kujibu kila chapisho hakukuwa kile kilichopata sifa.
+**Jibu kwenye mjadala, si kila chapisho.** Uwepo unaoonekana ni kipengele cha nje ambacho wanafunzi walikiheshimu zaidi katika vikundi vinne vya majadiliano na wanafunzi 26 wa [[undergraduate-education|shahada ya kwanza]] wa STEM, na muundo walioueleza ni wa mkufunzi anayechochea mjadala, anawaomba wanafunzi kujibu wao kwa wao, kisha anajibu baadaye katika wiki ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner na Nugent, 2026]]). Uwepo wenye mipaka katika ngazi ya mjadala ulitosha; kujibu kila chapisho hakukuwa kile kilichopata sifa.
 
 **Amua ni nini cha kufanyia otomatiki na ni nini cha kubaki cha binadamu.** Mfumo wa kufundisha mtandaoni unaopitishwa na AI unachukua uwepo wa kijamii kama kigezo cha ubunifu badala ya matokeo: hatari tatu — kuotomatisha kazi kunapochukua ushirikiano, kupungua kwa huruma, na kuelekea maamuzi yanayoongozwa na ufanisi — zinajumuisha kila moja, na mzunguko wa hatua tano wa tathmini–tambua–rekebisha–jaribia–boresha huugeuza kuwa kawaida. Wajibu wa ziada wa mwalimu ni kuhukumu ni kazi gani ya mahusiano zana inaweza kuchukua na ipi inahitaji mtu ([[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]).
 

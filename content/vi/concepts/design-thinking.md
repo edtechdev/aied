@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Tư duy thiết kế nằm ở giao điểm của sáng tạo, thủ công và p
 
 - **AI trong sư phạm thiết kế và các khuôn khổ cho nhà giáo dục.** Nó cũng định hình cách giáo viên xây dựng các trải nghiệm học tập có AI hỗ trợ. [[gaide-vibe-coding-k12-teachers|GAIDE]] đưa ra một khuôn khổ dựa trên Tư duy thiết kế cho giáo viên K-12 tạo công cụ có AI thông qua [[vibe-coding|vibe coding]], nâng cao năng lực AI của giáo viên và hỗ trợ học tập bằng cách tạo ra như [[educational-development|phát triển giáo dục]] và [[professional-training]]. [[dot-framework-survey-2026|Khảo sát về Khuôn khổ DOT]] (n=72) đặt tư duy thiết kế vào lý thuyết hệ thống mở và phát hiện người thực hành thường dùng tạo prompt lặp và tạo nội dung nhưng ít dùng đánh giá nhu cầu và các vòng phản hồi — một khoảng cách thực hành so với lý thuyết, khoảng cách vận hành hóa AI như một cộng sự đồng trí tuệ có thể sai dưới sự giám sát của [[human-in-the-loop-ai]]. Ngay cả [[social-robot-study-companions|việc cùng tạo các robot xã hội mở]] với sinh viên cũng áp dụng Double Diamond (một biến thể của tư duy thiết kế), thiết kế lại việc chế tạo quanh khả năng tiếp cận để khả năng sửa chữa và các nguyên tắc [[open-source]] trở thành nơi học tập tiếp diễn.
 
-**Bản thân tư duy đó là đo lường được, và nó chuyển dịch qua một chương trình.** [[design-thinking-aigc-fashion-film-2026|Liu và cộng sự (2026)]] kiểm chứng năm chiều của tư duy thiết kế trên 409 sinh viên thiết kế phim thời trang có dùng AIGC và phát hiện sinh viên năm thứ ba cao hơn ở cả năm chiều, với lập luận suy nghiệm (0.865) và sự tự tin sáng tạo (0.760) là những khác biệt chuẩn hóa lớn nhất — một kết quả của [[design-education|giáo dục thiết kế]] mà riêng việc tạo ra các phương án không chứng minh được.
+**Bản thân [[mindset|tư duy]] đó là đo lường được, và nó chuyển dịch qua một chương trình.** [[design-thinking-aigc-fashion-film-2026|Liu và cộng sự (2026)]] kiểm chứng năm chiều của tư duy thiết kế trên 409 sinh viên thiết kế phim thời trang có dùng AIGC và phát hiện sinh viên năm thứ ba cao hơn ở cả năm chiều, với lập luận suy nghiệm (0.865) và sự tự tin sáng tạo (0.760) là những khác biệt chuẩn hóa lớn nhất — một kết quả của [[design-education|giáo dục thiết kế]] mà riêng việc tạo ra các phương án không chứng minh được.
 
 ## Hướng dẫn thực tiễn
 

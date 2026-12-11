@@ -1,7 +1,7 @@
 ---
 title: Kuelekeza Matumizi ya AI kwa Wanafunzi
 created: "2026-10-13T10:07:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T23:04:55-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ Kwa sababu ufahamu wa kanuni peke yake haubadilishi tabia, kuelekeza kunachofaa 
 
 Uwezo wa moja kwa moja wa kuelekeza katika hifadhi ya maarifa ni kutoa *sababu* ya kazi ya mpaka kwa kila kazi, iliyoandikwa kama inayozungumzwa na wanafunzi ("utafanya…", "tutafanya…"). [[mccorkle-aligned-genai-course-policy-2025|Kesi ya kubuni ya McCorkle (2025)]] inarekodi mbinu: baada ya mazungumzo ya ofisi kufichua kuwa wanafunzi waliokuwa wamesoma marufuku hawakuamini kwamba yaliwahusu, alijenga upya sera ili kila matumizi yanayoruhusiwa au yasiyoruhusiwa ya GenAI yahalalishwe na [[assessment|tathmini]] mahususi inayolinda — kwa mfano, msaada wa GenAI na malengo ya kujifunza hauruhusiwi kwa sababu "Ninathmini uwezo wako wa kutunga malengo ya kujifunza yanayomhusu, yanayopimika, na ya kiwango kinachofaa" — na alitoa mantiki hiyo katika mtaala na katika vikumbusho vya muda unaofaa ndani ya maelekezo ya kazi. Kuelekeza kwa mantiki ni hatua ya [[equity-in-ai-education|usawa]] kama ilivyo ya kufikirisha: inadhani maarifa ya msingi yanayoshirikiwa kuhusu uandishi, ubunifu, na ushahidi, na hubadilisha sera kuwa mazungumzo badala ya hukumu ([[academic-integrity|uadilifu wa kitaaluma]]).
 
+Wanafunzi huchukulia utangulizi kama kanuni. Katika mahojiano saba na maoni 331 ya maandishi huru katika chuo kikuu kimoja, kanuni inayofunga ilielezewa kama ya idara na ya mwalimu binafsi, huku [[educational-policy-ai|mwongozo wa chuo kikuu]] ukiwa mandharinyuma, na waandishi wanaelezea ufahamu wa washiriki wa maudhui yake kuwa wa juu juu: wengi waliisoma kwa haraka au walidhani, na kadhaa walichanganya kanuni za AI ya kizalishaji na kanuni za jumla za uadilifu. Swali la kiutendaji likawa "je, hili linaruhusiwa hapa," likijibiwa kutokana na kile alichokwisha kukubali mpiga alama, na wanafunzi waliomba kesi badala ya maneno — "wanahitaji mifano ili wanafunzi wajue tu. Sawa. Kama nini ni haki na nini si?" [[worked-examples|Mifano iliyofanyiwa kazi]] kwa kila kazi hubeba fremu hiyo ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 ### Elekeza upya wasiwasi na kutokuwa na uhakiki kuwa uwezo wa kutathmini
 
 Utafiti wa [[mixed-methods-research|mbinu mchanganyiko]] juu ya [[writing-education|uandishi]] wa kitaaluma uligundua kuwa [[anxiety-and-stress|wasiwasi wa AI]] ni kizuizi si rahisi: wanafunzi waliokuwa na wasiwasi kuhusu usahihi na wizi wa kitaaluma walikuwa *na uwezekano mkubwa zaidi* wa kuthibitisha, kulinganisha, na kurekebisha matokeo ya AI badala ya kuyakubali bila uhakiki. Utafiti unaelekeza [[ai-literacy|ujuzi wa AI]] kidogo kama kukubaliwa na zaidi kama **uwezo wa udhibiti** — uwezo wa kuuliza maswali juu ya matokeo, kurekebisha kwa kuteua, na kudumisha uwajibikisho wa uandishi.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Kuelekeza matumizi ya AI kwa wanafunzi kunamaanisha kuendekeza wasiwasi wa tija kuelekea tathmini, si kuzimwa.
@@ -74,6 +76,10 @@ Utafiti wa [[mixed-methods-research|mbinu mchanganyiko]] juu ya [[writing-educat
 ### Tumia ujumbe unaolengwa kuunda tabia mahususi
 
 Ujumbe mdogo, uliobuniwa vizuri, unaweza kubadilisha tabia. **Ujumbe wa kinga** kuhusu kushindwa kwa ChatGPT uliongeza nia za wanafunzi za kuthibitisha taarifa zinazotolewa na AI na tabia yao halisi ya uthibitishaji.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Vilevile, kuonya wanafunzi kuhusu kushindwa kwa AI peke yake kuliongeza [[help-seeking|kutafuta msaada]] katika mfumo wa [[intelligent-tutoring|ufundishaji mahiri]] — mwelekeo wa *tahadhari iliyosawazishwa* badala ya kutokuaminiana kwa ujumla.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Hizi zinaelekeza kanuni ya jumla: elekeza mipaka ya zana kwa kweli, na wanafunzi husawazisha tabia yao ipasavyo badala ya kuiamini kupita kiasi au kuikataa.
+
+Kikumbusho cha sentensi mbili kinatosha kubadilisha kile wanafunzi wanauliza, na mabadiliko hayo hupita muda wa kozi. Katika jaribio la nasibu la muhula mzima na wanafunzi 1,024 wa mwaka wa kwanza wa upangaji programu, kusoma tu kwamba GenAI inapaswa kutenda kama mkufunzi badala ya chanzo cha majibu — bila mazoezi, maoni, au kikao cha kuimarisha — kulipandisha uhamasishaji unaoelekezwa kwa kujifunza kwa pointi 8 mara moja na kwa 6 katika mtihani wa mwisho wa muhula wiki sita baadaye. Faida ilikaa hasa katika vipengele ambavyo ujumbe unavitaja: ngazi za ulinzi zilipanda pointi 21.7 na itifaki ya ulezi 22.3, wakati vipengele vingine vinne karibu havikusonga ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+Utafiti pia unaweka mipaka ya dai. Kufundisha vipengele sita kwa uwazi kulipata pointi 39 hadi 51, na hakuna hali yoyote kati ya nne iliyotofautiana kwenye alama za mtihani wa mwisho, hivyo ujumbe wa kuelekeza ni sakafu ya kudumu ya jinsi wanafunzi wanavyouliza zana badala ya njia ya kufikia mafanikio. Kinachobadilika ni tafsiri ya kawaida — zana kama chanzo cha majibu au kama mkufunzi — ndiyo sababu toleo dogo zaidi la ujumbe bado linafanya kazi.
 
 ### Pata idhini na upitishaji, si upatikanaji tu
 
@@ -97,6 +103,7 @@ Uelekezaji pia huweka thamani ya cheti cha kufuata: kwa wataalamu ~1,750 wa kuaj
 - **Tumia ujumbe wa kweli na unaolengwa** (mfano, kinga na onyo la kushindwa) ambalo hujenga tahadhari iliyosawazishwa badala ya uaminifu au kutokuaminiana kwa ujumla.
 - **Panga zana kufuatana na awamu ya kujifunza.** Dai la vitendo kuu la ripoti ya makubaliano ya wataalam 30 ni mpangilio: pata mawazo kwanza bila GenAI, kisha uitumie kuimarisha na kudumisha yale yaliyojifunzwa, kisha weka mbele mawazo yako mwenyewe unapotumia mawazo hayo katika miktadha mipya ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon na wengine, 2026]]). Ushauri wake kwa wanafunzi ni mkubwa zaidi: maendeleo ya muda mfupi ya utendaji hupunguza kujifunza kunahitajika kwa mafanikio ya muda mrefu.
 - **Uza kusudi.** Unganisha matumizi ya AI na kujifunza kwa muda mrefu na [[agency|wakala wa mwanafunzi]] ya mwanafunzi, na unganisha ujumbe na msaada unaobadilisha nia kuwa upitishaji.
+- **Fanya mpangilio wenyewe uwe fremu.** Kuweka idhini katika Hatua 1 ya mwongozo wa hatua 16 kunaweka matumizi ya AI kama kitu ambacho mwanafunzi anaomba ruhusa kabla ya kuanza badala ya [[ai-use-disclosure|ufichuzi]] unaofanywa wakati wa kuwasilisha, na kuunganisha kila fursa na hatari yake ndani ya hati moja ya sehemu sita kunazuia orodha yoyote kuwa ujumbe. Mpangilio ulirekebishwa kutokana na kuchanganyikiwa kwa wanafunzi badala ya kuandikwa mara moja: karatasi za dakika zilizoripoti kutokuwa na uhakika kuhusu ni kiasi gani cha ukaguzi wa matokeo kilichohitajika zilizalisha hatua za uthibitishaji na kuzingatia maadili, na washiriki 22 wa kongamano waliomba kitu cha haraka cha kushauriana katikati ya kazi kilizalisha infographic inayofupisha hatua 1–8 na 9–16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Dhana Potofu za Kawaida
 

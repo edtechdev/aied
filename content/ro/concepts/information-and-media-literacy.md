@@ -1,9 +1,9 @@
 ---
 title: "Alfabetizare informațională și mediatică"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
@@ -20,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -99,7 +99,7 @@ Dezvoltatorii personalului academic pot evalua capacitatea angajaților înainte
 
 ## Unde dovezile sunt subțiri
 
-Majoritatea studiilor de aici sunt mici, bazate pe [[self-report-measures|autoevaluare]] sau ambele: 236 de studenți într-un sondaj, 36 de copii într-o intervenție, 412 bibliotecari care se autoevaluează. Vizibilitatea bibliometrică nu este practică, iar autorii scientometrici o spun explicit. Niciun studiu revizuit aici nu evaluează un curriculum combinat de alfabetizare informațională și mediatică, iar instrumentele de detectare și de verificare a faptelor pe care le recomandă literatura de practică sunt în mare parte nemăsurate în aceste surse. Afirmația că verificarea alimentată de IA îmbunătățește rezultatele ar trebui tratată ca o ipoteză de proiectare până când cineva o testează față de un grup de control.
+Majoritatea studiilor de aici sunt mici, bazate pe [[self-report-measures|autoevaluare]] sau ambele: 236 de studenți într-un sondaj, 36 de copii într-o intervenție, 412 bibliotecari care se autoevaluează. Vizibilitatea bibliometrică nu este practică, iar autorii scientometrici o spun explicit. Niciun studiu revizuit aici nu evaluează un curriculum combinat de alfabetizare informațională și mediatică, iar instrumentele de detectare și de verificare a faptelor pe care le recomandă literatura de practică sunt în mare parte nemăsurate în aceste surse. Afirmația că verificarea alimentată de IA îmbunătățește rezultatele ar trebui tratată ca o ipoteză de proiectare până când cineva o testează față de un grup de control. Firul adiacent al puterii și al rezistenței este dezvoltat în [[critical-ai-literacy|alfabetizarea critică în IA]].
 
 ## Idei greșite frecvente
 

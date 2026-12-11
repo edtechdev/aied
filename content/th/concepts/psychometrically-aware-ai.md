@@ -7,7 +7,7 @@ confidence: medium
 connected_concepts: [educational-measurement, assessment-validity, item-response-theory, automated-assessment, ai-ed-evaluation, llm, limitations-in-aied-research, ai-education]
 connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loop-ai-scoring-national-assessment-2026, assessment-latent-structure-human-llm-2026, llm-psychometric-calibration-cdp, llm-item-difficulty-prediction, cong-confidence-asag-2026, multimodal-item-parameter-estimation-2026, competency-based-education-genai-production-2026, ai-grading-handwritten-physics-2026, razavi-powers-item-difficulty-llm-2026, ai-literacy-measurement-conceptual-landscape-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-01T23:59:55-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -49,7 +49,7 @@ updated: "2026-12-01T23:59:55-05:00"
 - **ป้ายกำกับหนึ่งอาจวัดได้มากหรือน้อยกว่าชื่อของมัน** การฝังโครงสร้าง 55 โครงสร้างและข้อคำถาม 272 ข้อจากเครื่องมือวัด[[ai-literacy|การรู้เท่าทันเอไอ]] 12 ชิ้น เผยให้เห็นคู่แบบ jangle (ชื่อเดียวกัน แต่วิธีวัดต่างกัน) และคู่แบบ jingle (ชื่อต่างกัน แต่ถ้อยคำเกือบเหมือนกัน) พร้อมกู้คืนความเชื่อมั่นได้ที่ r = 0.49 ซึ่งเป็นการตรวจก่อนเริ่มเก็บข้อมูลว่าความแตกต่างระหว่างโครงสร้างยังคงอยู่ในถ้อยคำของข้อคำถาม ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al. (2026)]])
 - **มาตรวัดความพึ่งพิงที่ปฏิเสธการยึดโยงกับผลลัพธ์** ปัจจัยสี่ประการ — การใช้แบบไตร่ตรอง ระมัดระวัง ไม่คิดหน้าคิดหลัง และแบบร่วมมือ — ปรากฏจากคำตอบ 800 ชุด และคงตัวข้ามภารกิจที่มีรูปร่างต่างกัน (CFI = .91) โดยวัดพฤติกรรมเป็นรายช่วงเวลาของภารกิจ แทนที่จะตีตราว่าดีหรือไม่ดี ([[genai-reliance-scale-problem-solving-2026|Hou et al. (2025)]])
 - **กระบวนการประเมินความสามารถแฝงและการกำหนดมาตรฐาน:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] ให้แม่แบบที่เป็นรูปธรรมสำหรับการให้คะแนนที่ตระหนักถึงหลักการวัดในการสอบระดับชาติ คะแนนรายข้อตาม[[rubrics|เกณฑ์การให้คะแนน]]ไม่ถูกนำมาบวกกันโดยตรง แต่ป้อนเข้าแบบจำลอง[[item-response-theory|IRT]] ซึ่งการประมาณความสามารถแฝงถูกตัดด้วยวิธีกำหนดมาตรฐานแบบ Bookmark ออกเป็น Proficient / Close to Proficiency / Insufficient โดยการผ่านต้องมีส่วนที่ได้ระดับ Proficient อย่างน้อยสองส่วน และส่วนที่เหลืออีกหนึ่งส่วนต้องได้อย่างน้อย Close to Proficiency ผู้เขียนจำลองกระบวนการนั้นในรูปแบบอัตโนมัติ (ความน่าจะเป็น 67% ที่จะตอบข้อตามเกณฑ์ได้ถูกอย่างน้อย 7 ข้อสำหรับจุดตัดล่าง และอย่างน้อย 10 ข้อสำหรับจุดตัดบน) ทำให้คะแนนรายข้อจากเอไอและจากมนุษย์ถูกเปรียบเทียบกับเกณฑ์การตัดสินเดียวกัน แทนที่จะดูเพียงความสอดคล้องดิบ
-- **แบบจำลองอาจดูเหมือนสอบเทียบแล้ว ทั้งที่ส่วนใหญ่พยากรณ์ป้ายเดียว** การให้ GPT-4o และ Gemini 2.0 Flash อนุมานมิติสไตล์การเรียนรู้จากบทสนทนาของนักศึกษาปริญญาตรี 153 คน ให้ความแม่นยำระดับปานกลาง ซึ่งเมื่อดูการเรียกคืนรายชั้นแล้วพบว่าเป็นการพยากรณ์ป้ายที่เด่นที่สุด โดยผู้เรียนแบบ Intuitive และ Global ถูกระบุได้น้อยเกินไป และ[[prompt-engineering|การพรอมป์]]แบบ few-shot บางครั้งขยายอคติแทนที่จะขจัดมัน ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi และ Robb (2026)]])
+- **แบบจำลองอาจดูเหมือนสอบเทียบแล้ว ทั้งที่ส่วนใหญ่พยากรณ์ป้ายเดียว** การให้ GPT-4o และ Gemini 2.0 Flash อนุมานมิติสไตล์การเรียนรู้จากบทสนทนาของ[[undergraduate-education|นักศึกษาปริญญาตรี]] 153 คน ให้ความแม่นยำระดับปานกลาง ซึ่งเมื่อดูการเรียกคืนรายชั้นแล้วพบว่าเป็นการพยากรณ์ป้ายที่เด่นที่สุด โดยผู้เรียนแบบ Intuitive และ Global ถูกระบุได้น้อยเกินไป และ[[prompt-engineering|การพรอมป์]]แบบ few-shot บางครั้งขยายอคติแทนที่จะขจัดมัน ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi และ Robb (2026)]])
 
 ## ความเชื่อมโยง
 

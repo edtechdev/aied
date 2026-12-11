@@ -7,9 +7,9 @@ technology: [generative-ai, multimodal, simulation]
 ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
-updated: "2026-11-08T14:14:01-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/virtual-and-augmented-reality"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Bukti kontra sama informatifnya. Dalam meta-analisis pertama atas intervensi ber
 Hasil negatif terjelas dalam basis pengetahuan datang dari penerapan studio alih-alih perbandingan modalitas: dalam studio desain arsitektur berisi 27 siswa, tim yang menggunakan pipeline GenAI plus XR multi-pengguna mengalami penurunan kepercayaan [[self-efficacy|efikasi diri]] desain (β = −1.675) dan ekspektasi hasil (β = −2.088) yang lebih besar daripada tim yang bekerja dengan alur kerja kursus normal, tanpa perbedaan signifikan dalam penilaian panel pakar atas presentasi mereka ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Penulis menjelaskannya sebagai komplementaritas yang bergantung fase dengan gesekan nyata — GenAI untuk mengeksternalkan gagasan tentatif, XR untuk evaluasi spasial dan skala — di samping masalah kendali, kesetiaan dimensi, atensi bersama dan kenyamanan gerak, sebuah pengingat bahwa perkakas imersif menambah biaya interaksi sekaligus kapabilitas.
 
 **Literaturnya muda dan tersebar.** Pemetaan bibliometrik pendidikan STEM VR bertenaga AI menemukan 241 publikasi di Dimensions antara 2005 dan 2025, tetapi 84.6% di antaranya muncul pada 2023-2025, dengan infleksi pertumbuhan pada 2023 alih-alih pada pandemi ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan et al., 2026]]). Kinerja sitasinya kuat: 92 dari 127 publikasi dengan skor dinormalisasi-bidang berada pada atau di atas rata-rata global. Struktur sosial bidangnya ternyata tipis, dengan 774 dari 789 penulis dikreditkan pada satu makalah dan 185 dari 209 venue muncul sekali. Bagi pembaca yang menimbang studi efek di atas, struktur itu adalah kata hati-hati: sebagian besar bukti masih mutakhir, dan sedikit kelompok riset yang telah mengakumulasi program berkelanjutan.
+
+**Penataan di ruang kelas, bukan modalitas, adalah variabel pengorganisasinya.** Sebuah tinjauan sistematis atas 72 studi AR/VR yang diperkaya AI di pendidikan tinggi ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil dan Santiago, 2026]]) menemukan efek yang terkonsentrasi pada hasil jangka pendek yang dilaporkan sendiri, dengan pengalaman yang menyenangkan tetapi tanpa perbedaan terukur antar-kondisi pada beberapa studi; kesiapan diwujudkan dalam desain tugas dan fasilitasi, bukan diprediksi oleh sikap.
 
 ## Kesetiaan, kehadiran dan kesenjangan keaslian
 

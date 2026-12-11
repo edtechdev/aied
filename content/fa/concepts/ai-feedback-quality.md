@@ -1,9 +1,9 @@
 ---
 title: "کیفیت بازخورد AI (AI Feedback Quality)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:03:05-05:00"
 translation_of: "concepts/ai-feedback-quality"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
@@ -15,7 +15,7 @@ technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, formative-assessment]
 confidence: high
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
-connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026]
+connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,7 +23,6 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 ---
-
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 
 > **کیفیت بازخورد AI** — دقت، سودمندی، به‌هنگام بودن و ارزش [[pedagogy|پداگوژیک]] بازخوردی که سامانه‌های AI برای یادگیرندگان تولید می‌کنند. با فراگیر شدن بازخورد تولیدشده با AI در آموزش، فهم اینکه چه چیزی بازخورد را اثربخش می‌کند — و کجا کوتاه می‌آید — برای تضمین اینکه AI از یادگیری پشتیبانی کند و نه آن را تضعیف، حیاتی است.
@@ -54,6 +53,8 @@ ai_assist:
 مقایسه‌ای کنترل‌شده مؤلفهٔ بازخورد را از سامانهٔ انطباقی جدا می‌کند: با همان سامانهٔ [[intelligent-tutoring|آموزش]] تشخیصی، یادگیرندگانی که بازخورد خودکار بی‌درنگ می‌گرفتند در یک سنجش چهارامتیازی ریاضی از 1.90 به 3.54 رسیدند در برابر 1.90 به 2.85 بدون آن (F(1, 76) = 9.24، p = .003، d = 0.73) ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin و همکاران (2026)]]).
 
 - **یک توالی بازخورد پشتیبان‌کننده می‌تواند همچنان به یادگیری زیان بزند.** [[sequenced-ai-feedback-learning|Cao و همکاران (2026)]] یافتند تشویق → راهنما → پاسخ درست نمرات پس‌آزمون را پایین آورد (B = −0.83، p = .02) هرچند تشویق ادراک‌شده را بالا برد، و ارسال دوبارهٔ مکرر عملکرد بدتری را پیش‌بینی کرد (B = −0.33، p = .001)، پس درگیری و رضایت جانشین [[learning-gains|یادگیری]] نیستند.
+
+- **امتیاز مساعد مشخص نمی‌کند یادگیرنده بعد چه می‌کند.** [[jin-feedback-engagement-ideation-support-2026|Jin و Li (2026)]] تحلیل‌های ثانویهٔ اکتشافی بر دو پیکرهٔ منتشرشدهٔ نوشتار انجام دادند و 1,095 وضعیت مقالهٔ مجاور از 115 زبان‌آموز دانشگاهی کرهٔ جنوبی را با 582 نشست نوشتار استدلالی از 47 نویسندهٔ CoAuthor جفت کردند. از 893 تبادل با امتیاز 4–5، 664 مورد (74.4 درصد) مقاله را بی‌تغییر گذاشت، و در CoAuthor پذیرش پیشنهاد 10 واحد درصد بالاتر با 0.167 واحد پشتیبانی ایده‌پردازی ادراک‌شدهٔ بیشتر و 0.107 واحد مالکیت متن کمتر همراه بود. امتیاز دریافت را ثبت می‌کند و ویرایش یک ضربهٔ کلید را، پس نویسندگان پیشنهاد می‌کنند از یادگیرندگان پرسیده شود آیا توضیح دیگری می‌خواهند، تغییری پیشنهادی، یا نگه‌داشتن جمله‌بندی.
 
 - **چرخهٔ بازخورد دستور زبان و بازنگری نوشتار، اطمینان و آگاهی فرازبانی را جابه‌جا کرد.** [[wordofa-genai-grammar-instruction-efl-2026|Wordofa و Abo (2026)]] یافتند شرط پیش‌نویس–تأمل–بازنگری پشتیبانی‌شده با AI پس از هم‌پراشیدن نمرات پیش‌آزمون در هر پنج بُعد نوشتار از آموزش متعارف بهتر عمل کرد (F(5, 77) = 20.885، η² جزئی = 0.576)، با [[self-efficacy|خودکارآمدی]] نوشتار در η² جزئی = 0.254.
 - **[[benchmark|محک‌های]] طبقه‌بندی بازخورد:** [[teaching-feedback-classification-benchmark|محک‌های بازخورد بین‌زبانی]] می‌سنجند که آیا طبقه‌بندی کیفیت بازخورد میان زبان‌ها و بافت‌های آموزشی منتقل می‌شود، و به [[ai-ed-evaluation|ارزیابی AI در آموزش]] پیوند می‌خورد.
@@ -106,6 +107,7 @@ ai_assist:
 مدلی که نقش یادگیرنده را بازی می‌کند همان مدلی نیست که باید آن مواجهه را داوری کند. در AI SimBot [[kim-ai-simbot-nursing-communication-2026|Kim و Pankhania (2026)]]، 98 دانشجوی پرستاری پیش از مجوز با یک بیمار مجازی 17 ساله که GPT-4o بازی می‌کرد مصاحبه کردند، و بازخورد آن مدل در برابر روبریک هیئت علمی نادرست و بیش از حد مثبت از کار درآمد. نقش ارزیاب به O3-mini منتقل شد که داوری‌هایش بهتر در روبریک زمینه داشت، با هزینهٔ حدود پنجاه سنت برای هر دانشجو برای کل خط لولهٔ گفتار. وفاداری به شخصیت و دقت ارزیابی دو الزام جدا هستند و نمی‌توان فرض کرد یک استقرار هر دو را برمی‌آورد.
 
 - **بهره‌های دقت سطحی به استدلال نمی‌رسند.** یک فراتحلیل PRISMA بر 44 مطالعه (حدود 28,400 دانشجو، 19 کشور) اثر تجمیعی متوسطی برای سامانه‌های بازخورد انطباقی یافت (g = 0.42) اما شیبی تند: دستور زبان و دقت سطحی بیشترین بهبود را داشتند (g = 0.74) در حالی که کیفیت استدلال هیچ اثر معناداری نشان نداد (g = 0.09) ([[al-washahi-ai-adaptive-feedback-meta-analysis-2026|Al Washahi، 2026]]).
+
 ## ابعاد کیفیت
 
 کیفیت بازخورد AI چند بُعد را دربرمی‌گیرد:
@@ -151,6 +153,10 @@ ai_assist:
 - **بهره‌های کیفیت از پشتیبانی داور می‌آید، نه از خروجی خام.** دستیاران آموزشی که از FeedbackWriter استفاده می‌کردند 51.3% از پیشنهادهای AI را پذیرفتند و 11.3% از داوری‌های روبریکی AI را اصلاح کردند، سپس نظرات طولانی‌تری با پوشش روبریکی گسترده‌تر دادند؛ کیفیت بازنگری d = 0.50 بالا رفت بی‌آنکه بهرهٔ پس‌آزمون داشته باشد ([[lu-ai-mediated-feedback-feedbackwriter-rct-2026|Lu و همکاران، 2026]]).
 
 **ابزاری می‌تواند در دقت نمرهٔ خوبی بگیرد و همچنان جای نادرستی برای دیده‌شدن باشد.** Rasooli و همکاران 29 دانش‌آموز دبیرستانی سنگاپوری را از سناریوهای بازخورد معلم، همتا و AI گذراندند، و تنظیم نظرات AI تقریباً کاملاً بر مبناهای اطلاعاتی — دقت، شایستگی، سودمندی — جریان داشت، در حالی که همان دانش‌آموزان نظرات معلم و همتا را از راه اعتماد، رابطه، ترس از شرمندگی و نیت ادراک‌شده مدیریت کردند ([[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli و همکاران، 2026]]). آنجا که به‌رسمیت‌شناختن می‌خواستند، از ابزار افشا نمی‌کردند و در عوض از یک انسان می‌پرسیدند. پس روبریک کیفیتی که شفافیت و مشخص بودن را نمره می‌دهد نیمی از کاری را می‌سنجد که یک نظر وقتی انسان می‌دهد انجام می‌دهد؛ نیمهٔ رابطه‌ای در ابزار هیچ کانالی ندارد و باید پیرامون آن تأمین شود.
+
+## شواهد اخیر
+
+یک مدل کاربردی 2026 کیفیت بازخورد AI را برای طرح‌های واحد اداری با ساختاری چهاربخشی تعریف می‌کند: نام بردن ملاک روبریک، اشاره به شواهد یا شکاف ارسالی، توضیح دلیل اهمیت آن، و پیشنهاد یک اقدام بعدی عملی. این مدل یک عامل بازبینی‌و‌بازخورد را از یک عامل کوچینگ اختیاری جدا می‌کند، عامل را بیرون از سامانهٔ مدیریت نگه می‌دارد، و پیش از هر ارتباط واحد، تأیید انسانی را الزامی می‌داند. نویسندگان هیچ آمار پایایی میان‌ارزیاب یا تکرارپذیری گزارش نمی‌کنند، پس این ساختار یک تعریف کیفیت است نه شاهد توافق. ← [[wells-ai-assessment-partner-administrative-services-2026]].
 
 ## تصورات نادرست رایج
 

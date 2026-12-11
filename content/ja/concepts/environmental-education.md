@@ -1,7 +1,7 @@
 ---
 title: 環境教育
 created: "2026-10-10T22:31:14-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:52:46-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -57,11 +57,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 
 二つの小さな研究が設計面を扱っています。持続可能な開発の教育学の制約のもとでの AI に支援された[[learning-design|指導設計]]は、ありそうにないほど大きな効果（d = 2.80、28 チーム、対照群なし）で、養成段階の教員の授業計画を改善しました。別に、122 名の現職教員を対象とした構造方程式の研究は、科学とグリーンエネルギーの課題における*実践的な* AI の利用と、ESD に沿った教材開発への参加が AI 統合能力を予測する一方、抽象的な AI の知識と態度は予測しないことを見出しました——ただし、二分法的な[[self-report-measures|質問紙]]と弱い知識の構成要素が、その及ぶ範囲を制限しています。（[[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]]）（[[riandi-teacher-ai-green-energy-education-2026|Riandi (2026)]]）
 
+野外やフィールドに基づく場は、それ自体が一つの流れであり、最も薄いものです。予備的なレビューは60件の記録を特定し、24件の全文を評価して、野外教育におけるAIの12研究を採用しました。応用は支援付きの分類、データ品質、記録、仮説生成に集まり、ほとんどが中等教育か研究の場で、著者らは学習成果の改善について頑健な証拠を見出しませんでした。彼らの6段階のサイクルは[[inquiry-based-learning|探究]]を最初に置きます。AIが現れるのは第4段階のみで、学生がAIなしで仮説を確定した後であり、すべての出力は観察、フィールドガイド、教育者に照らして確認されます（[[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese他（2026年）]]）。
+
 ## 教育における AI の環境的フットプリント
 
 この半分は、コーパスが最も薄いところです。AIED 2025 の proceedings の全 396 本の論文のレビューは、「開示なき LLM の採用」を見出しました。ほとんどのプロジェクトは[[llm|LLM]]を用い、85 本の論文がいかなる計算コストも報告し、わずか 57 本だけが環境への影響に言及しました——互換性のない指標を用いているため、この分野は自分自身の証拠を集計できません。著者たちは、環境コストを報告しないこと自体が[[ethics|倫理的]]な懸念であると論じ、独自モデル向けの二パラメータ FLOPs 推定を伴う CodeCarbon という[[open-source|オープンソース]]の方法を提案しています。（[[aied-carbon-footprint-reporting|Eimler (2026)]]）
 
-学習者側では、ライブの LLM 利用中の遅延と炭素のトレードオフを露出するエコフィードバックのインターフェースが、コンピューティング倫理のコースの 89 名のコンピュータサイエンスの学部生を対象に研究されました。学生は低遅延のやり取りのおおよそ 45% で低炭素モードを選びましたが、高遅延では 5% 未満でした。そして持続可能性の意識はその選択を有意に高めました。標本は小さく、技術的に異常に通じた集団ですが、それは、フットプリントの情報が学習者を動かすということについてのコーパスで唯一の直接的な証拠です——そしてそれは、拘束条件が価値観ではなく忍耐であることを示唆しています。（[[llm-environmental-impact-student-usage-2026|Kim et al. (2026)]]）
+学習者側では、ライブの LLM 利用中の遅延と炭素のトレードオフを露出するエコフィードバックのインターフェースが、コンピューティング倫理のコースの 89 名のコンピュータサイエンスの[[undergraduate-education|学部生]]を対象に研究されました。学生は低遅延のやり取りのおおよそ 45% で低炭素モードを選びましたが、高遅延では 5% 未満でした。そして持続可能性の意識はその選択を有意に高めました。標本は小さく、技術的に異常に通じた集団ですが、それは、フットプリントの情報が学習者を動かすということについてのコーパスで唯一の直接的な証拠です——そしてそれは、拘束条件が価値観ではなく忍耐であることを示唆しています。（[[llm-environmental-impact-student-usage-2026|Kim et al. (2026)]]）
 
 緩和の証拠は、単一の民生用 GPU（12 GB VRAM）上に、オープンにライセンスされた内容とともに設置されたオンプレミスの[[cs-education|CS]]ナレッジベースアシスタントから来ています。最も良い場合でクエリあたり 1.8 mWh——30 名のクラスがそれぞれ 10 件のクエリを送る場合、およそ 0.54 Wh——であり、量子化を意識した[[llm-training-and-fine-tuning|ファインチューニング]]が、圧縮のみによって生じた正確性の低下と[[hallucination-risk|幻覚]]の増加の両方を抑えていました。それは学習研究ではなく工学上のベンチマークですが、フットプリントの問題が設計上の梃子（接地、量子化、展開の場所）を持つことを示しています。利用の節制という梃子だけでなく。（[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]]）
 

@@ -1,7 +1,7 @@
 ---
 title: "AI अवतार और सिंथेटिक प्रशिक्षक"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T15:46:04-05:00"
+updated: "2026-12-10T20:50:00-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ AI अवतार किसी मॉडल द्वारा संचाल�
 
 ## एक सिंथेटिक मानव की छह भूमिकाएँ
 
-**स्क्रीन पर प्रशिक्षक।** एक क्लोन किया गया प्रस्तुतकर्ता रिकॉर्ड किया गया वीडियो देता है। एक बड़े ऑनलाइन स्नातक पाठ्यक्रम में [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] ने प्रशिक्षक से क्लोन किए HeyGen अवतार के साथ हर विषय के तीन डोमेन-अनुकूलित रूप बनाए, प्रकाशन से पहले समीक्षा की, और उन्हें LMS पर भेजा।
+**स्क्रीन पर प्रशिक्षक।** एक क्लोन किया गया प्रस्तुतकर्ता रिकॉर्ड किया गया वीडियो देता है। एक बड़े ऑनलाइन [[undergraduate-education|स्नातक]] पाठ्यक्रम में [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] ने प्रशिक्षक से क्लोन किए HeyGen अवतार के साथ हर विषय के तीन डोमेन-अनुकूलित रूप बनाए, प्रकाशन से पहले समीक्षा की, और उन्हें LMS पर भेजा।
 
 **ट्यूटर या शैक्षिक एजेंट।** [[elevate-genai-virtual-tutors|ELEVATE]] एक 3D अवतार ट्यूटर बनाता है जो पूरी तरह स्थानीय हार्डवेयर पर चलता है, जिसमें व्यक्तित्व, आवाज़, रुख और गति को नियंत्रित करने वाली शिक्षक-उन्मुख परत है। [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] वही भूमिका इमर्सिव मीडिया में बताता है: एक एजेंट जो मार्गदर्शन करता है, प्रश्न पूछता है और व्याख्या करता है।
 

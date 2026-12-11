@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-10T20:51:44-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **個人。** その人は以前できたことを、あるいは一度も学ばなかったことを、自力ではできなくなる。ここでの直接のエビデンスは実験的で最近のものである。
 
 **役割。** 仕事が再分類され、判断を要する部分が機械へ移り、人は残りを保つ。[[professional-training|専門職訓練]]と[[vocational-education|職業教育]]では、損失は忘却ではなく、その役割が日々何を実践するかの変化である。
+
+学者たちは役割のレベルを内側から描写している。英国のある経営学部の全職員205人を対象とした自由回答式の調査では、43人の回答者が、起草、要約、問いの作成を引き渡す一方で、自分たちのケースの解釈、文脈化、最終的な著作権は保持していた。彼らはその損失を編集上のものではなく認知的であると名指しした。要約は、学問的な判断が維持される読解を取り除き、習慣的な使用はその仕事が依存する省察を妨げるだろうというのである（[[enang-educators-perspectives-chatgpt-professional-identity-2026|EnangとChristopoulou（2026年）]]）。これは観察された損失ではなく恐れられた損失の自己報告であり、回答者がやめることを予想している実践を位置づけるものである。役割のレベルでは、損失は平坦化として現れることもある。中国の大学教員904人の調査では、高頻度の生成的AI利用が、教育学的な革新を予測した認知的クラフティングと技術的効力感の結びつきを弱めていた（[[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|XieとZhao（2026年）]]）。
 
 **専門職。** 若手はかつて先輩の専門知を生んだ苦闘を飛ばすので、機械を検査できる人材という分野の蓄積が薄くなる。これは個人的な失敗ではなく、集合行為の問題である。
 
@@ -93,7 +95,7 @@ ai_assist:
 
 二つのメカニズムは願望ではなく検証可能である。各選択の前に結果を可視化することはオフローディングを減らし、後の自力成功を高めた。これは決定そのものを授業にする。特定の問いを要求することがもう一方である。[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]は問いが曖昧すぎるときだけ介入し、狙いを定めた[[help-seeking|援助要請]]を、学生が必要とする知識構成要素と、彼らが欲する足場の型によって定義する。
 
-ここで一つ注意を加えておく。学部の電気力学の授業における[[hahn-ai-worked-examples-physics-undergraduate-2026|チャットボットで届けられる知的な例題]]は、静的な例題に対して学習上の優位を生まなかった。上昇したのは使いやすさだけだった。「AI支援」はそれ自体では有効成分ではない。
+ここで一つ注意を加えておく。[[undergraduate-education|学部]]の電気力学の授業における[[hahn-ai-worked-examples-physics-undergraduate-2026|チャットボットで届けられる知的な例題]]は、静的な例題に対して学習上の優位を生まなかった。上昇したのは使いやすさだけだった。「AI支援」はそれ自体では有効成分ではない。
 
 ## AIをうまく使うことは教えられなければならない技能である
 

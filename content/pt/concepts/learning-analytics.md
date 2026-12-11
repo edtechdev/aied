@@ -1,7 +1,7 @@
 ---
 title: Analítica de aprendizagem
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T20:45:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -79,7 +79,7 @@ Dois agentes de codificação, recebendo os mesmos dados de curso e três especi
 
 Um painel voltado ao estudante é tão bom quanto seu alcance: em um estudo de escrita do 9º ano em Hong Kong, um classificador de prompts alcançou macro F1 de 0,757, cerca de um terço dos 46 estudantes abriu os três painéis de uso de GenAI, e as diferenças de grupo na cópia e no [[prompt-engineering|prompting]] orientado à aprendizagem não foram confiáveis ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
-A analítica pode auditar a tarefa antes de o estudante encontrá-la. Em quatro grupos focais com 26 estudantes de graduação em STEM, a utilidade percebida de um fórum de discussão acompanhou a demanda cognitiva do prompt, e não a plataforma, e é por isso que a resposta de desenho é um painel para o instrutor que classifica um rascunho de prompt e sugere revisões ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner e Nugent, 2026]]). A detecção tem o ponto cego espelhado: ao cruzar mais de 5.000 prompts com um banco de 572 questões, 121 ultrapassaram o limiar de similaridade de 75, e a revisão manual confirmou 74 como busca de solução, de modo que a cópia literal era visível e a paráfrase não ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry e Dosse, 2026]]).
+A analítica pode auditar a tarefa antes de o estudante encontrá-la. Em quatro grupos focais com 26 [[undergraduate-education|estudantes de graduação]] em STEM, a utilidade percebida de um fórum de discussão acompanhou a demanda cognitiva do prompt, e não a plataforma, e é por isso que a resposta de desenho é um painel para o instrutor que classifica um rascunho de prompt e sugere revisões ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner e Nugent, 2026]]). A detecção tem o ponto cego espelhado: ao cruzar mais de 5.000 prompts com um banco de 572 questões, 121 ultrapassaram o limiar de similaridade de 75, e a revisão manual confirmou 74 como busca de solução, de modo que a cópia literal era visível e a paráfrase não ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry e Dosse, 2026]]).
 
 Uma codificação de frequência de dados [[qualitative-research|qualitativos]] é um ponto de entrada, não um veredito: em um estudo com dez participantes, alguns instrutores leram as codificações de frequência como uma entrada produtiva, enquanto outros alertaram que elas obscurecem respostas raras mas críticas, então o desenho mantém toda visão agregada ligada de volta ao texto literal dos estudantes ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
@@ -106,6 +106,8 @@ Uma linha complementar mira a *interpretação* da própria analítica. O framew
 - Um traço coletado para feedback e um coletado para nota são comportamentos diferentes: quando quem aprende sabe que um registro pode ser avaliado, passa a gerenciar o que ele mostra, de modo que o log mede a apresentação da aprendizagem tanto quanto a aprendizagem ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins e Lindín Soriano (2026)]] constataram que os estudantes esperavam que a equipe e as instituições agissem sobre a analítica de risco mais do que esperavam usar a mesma informação para suas próprias decisões, o que aponta para uma lacuna de expectativa na analítica apresentada como apoio à autorregulação.
+
+- **A analítica voltada às famílias é um problema distinto de parte interessada.** Oficinas de desenho e entrevistas com 16 estudantes do ensino fundamental II e 10 cuidadores constataram que as barras de domínio davam pouca orientação aos cuidadores a menos que estivessem amarradas a uma decisão concreta de apoio, enquanto os estudantes queriam controlar quando o envolvimento do cuidador era ativado ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). O mesmo sinal de progresso, portanto, sustenta monitoramento para um membro da família e revisão de metas para o outro, o que é um problema de acionabilidade, e não de visualização.
 
 ## Métodos e análise de redes
 
@@ -153,6 +155,8 @@ A instrumentação em nível de processo é o próximo passo para baixo da camad
 Painéis e sistemas de alerta precoce concentram o risco de [[automation-bias|viés de automação]]: um sinalizador afirma um julgamento que uma pessoa pode aceitar porque existe, e não porque foi verificado.
 
 Manter os indicadores multimodais constantes e acrescentar apenas uma explicação narrativa elevou a interpretação (η² = 0,166) e a construção de sentido (η² = 0,220) de professores pré-serviço, enquanto a transformação acionável não se moveu — a camada de interpretação, e não os dados, era o gargalo ([[liu-teaching-analytics-dashboard-2026|Liu et al., 2026]]).
+
+**Um painel muda a prática quando o professor consegue mudar o trabalho do estudante.** Três professores de matemática do ensino médio usaram o mesmo painel interativo na mesma tarefa e seguiram a mesma sequência todas as vezes — monitorar uma submissão, intervir, provocar reflexão —, mas com fins diferentes: verificação coletiva, teste conduzido pelo estudante e validação conduzida pelo professor ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]). O que separou sua prática da analítica comum foi a editabilidade. O professor podia alterar a submissão de um estudante, acrescentando um retângulo a um desenho que deveria mostrar quadratura, projetá-la de volta e transformar uma exibição do raciocínio do estudante em um contraexemplo que a turma tinha de responder. Uma camada analítica que apenas visualiza o raciocínio deixa a intervenção para o que o professor conseguir improvisar.
 
 ## Ideias equivocadas comuns
 

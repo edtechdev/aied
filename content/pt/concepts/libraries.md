@@ -1,7 +1,7 @@
 ---
 title: "Bibliotecas"
 created: "2026-11-08T16:20:00-05:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
 translation_of: concepts/libraries
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ As bibliotecas oferecem instrução sobre IA antes de terem um [[curriculum-desi
 A capacidade da equipe é a restrição recorrente no trabalho de pesquisa: 412 bibliotecários acadêmicos de 38 instituições nigerianas foram estudados quanto às suas estratégias de [[student-engagement|engajamento de estudantes]] no letramento informacional e na instrução sobre IA, e o desenvolvimento de pessoal reaparece nas revisões como a intervenção que as bibliotecas pedem ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). A questão operacional não é se treinar a equipe, mas se o treinamento está vinculado a um serviço que a biblioteca decidiu oferecer.
 
 O quadro de pessoal é onde as revisões discordam da narrativa de substituição. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole e Osuagwu (2026)]] fizeram uma busca PRISMA que reduziu 1.684 registros a 42 estudos e encontraram transformação de papéis, e não substituição: postos dedicados de bibliotecário de IA, funções de IA absorvidas no trabalho de referência, instrução, metadados e gestão, e cinco agrupamentos recorrentes de competências liderados por IA e por [[statistics-and-data-science-education|letramento em dados]] e [[critical-thinking|avaliação crítica]] da saída da máquina. Seu achado sobre treinamento é o prático — a literatura espera [[professional-training|requalificação]] enquanto relata pouco apoio estruturado para ela.
+
+Essa literatura conta a requalificação como disponível ou ausente; um comentário de instituição única pergunta quem está dentro dela. Murph argumenta que programas para o pessoal da biblioteca significam administradores e [[librarians|bibliotecários]], enquanto o pessoal de apoio e os estudantes bolsistas que executam boa parte do trabalho que as ferramentas agora alcançam ficam de fora — estudantes que são empregados sob a Lei de Padrões Justos do Trabalho de 1938 emendada e de cujas horas de baixo salário a biblioteca depende. Supervisores que pedem àqueles com menos capacidade de recusar que experimentem uma ferramenta de IA transformam a adoção em um teste feito com as pessoas de menor posição, o que faz da lacuna de treinamento uma questão de quem conta como pessoal antes de ser uma questão de horas ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Acesso público como questão de IA
 

@@ -1,7 +1,7 @@
 ---
 title: "هوش مصنوعی در آموزش (AI in Education)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-10T17:59:05-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -20,7 +20,7 @@ connected_notebooks:
     url: https://notebooklm.link.google/YWqTAVViBwzo
 
 translation_of: "concepts/ai-education"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -54,7 +54,7 @@ ai_assist:
 پوشش مفهومی این حوزه بر چند **صفحهٔ چتر** استوار است که مفاهیم مرتبط را در رشته‌هایی قابل‌پیمایش گروه‌بندی می‌کنند. این صفحه‌ها نقطه‌های ورود خوبی برای کاوش در حوزه‌اند:
 
 - **هوش مصنوعی در آموزش** — نمای کلی حوزه و نقشه‌ای به همهٔ پوشش آن.
-- **[[ai-literacy|سواد هوش مصنوعی]]** — چتر درک، استفاده و ارزشیابی انتقادی AI، شامل [[prompt-engineering|مهندسی prompt]]، [[critical-thinking|تفکر انتقادی]]، [[ethics|اخلاق AI]] و [[reducing-ai-misuse|استفادهٔ مسئولانه]]. در کنار آن، [[human-ai-collaboration|همکاری انسان–AI]] و [[agentic-ai|AI عاملیتی]] چارچوب می‌دهند که انسان و AI چگونه با هم کار می‌کنند.
+- **[[ai-literacy|سواد هوش مصنوعی]]** — چتر درک، استفاده و ارزشیابی انتقادی AI، شامل [[prompt-engineering|مهندسی prompt]]، [[critical-thinking|تفکر انتقادی]]، [[ethics|اخلاق AI]] و [[reducing-ai-misuse|استفادهٔ مسئولانه]]. در کنار آن، [[human-ai-collaboration|همکاری انسان–AI]] و [[agentic-ai|AI عاملیتی]] چارچوب می‌دهند که انسان و AI چگونه با هم کار می‌کنند. رشتهٔ قدرت و مقاومتش [[critical-ai-literacy|سواد هوش مصنوعی انتقادی]] است.
 - **[[pedagogy|پداگوژی‌ها و راهبردهای تدریس]]** — چتر چگونگی تدریس: روش‌ها و راهبردهای تدریسی که AI درون آن‌ها عمل می‌کند ([[active-learning|فعال]]، [[collaborative-learning|مشارکتی]]، [[project-based-learning|پروژه‌محور]]، [[problem-based-learning|مسئله‌محور]]، [[experiential-learning|تجربی]]، [[game-based-learning|بازی‌محور]]، [[socratic-method|سقراطی]]، [[scaffolding|داربست‌بندی]] و بیشتر)، از جمله بافت متمایز [[online-teaching-and-learning|تدریس و یادگیری آنلاین]].
 - **[[learning-theories|نظریه‌های یادگیری]]** — چتر چگونگی یادگیری: چارچوب‌های نظری ([[behaviorism|رفتارگرایی]]، [[cognitive-psychology|شناخت‌گرایی]]، [[constructivist|سازه‌گرایی]]، [[sociocultural-learning|اجتماعی‌فرهنگی]]، شناختی، [[motivation|انگیزشی]]) که طراحی و ارزشیابی AI را شکل می‌دهند.
 - **[[ai-technologies|فناوری‌ها]]** — چتر لایهٔ فنی: سامانه‌های AI ([[llm|LLMها]]، [[generative-ai|AI مولد]]، [[multimodal|چندوجهی]]، [[educational-robotics|رباتیک]]) و روش‌هایی ([[rag|RAG]]، [[prompt-engineering|مهندسی prompt]]، [[reinforcement-learning|یادگیری تقویتی]]، [[llm-training-and-fine-tuning|آموزش مدل]]، [[agentic-ai|هماهنگ‌سازی عاملیتی]]) که AIED را توان می‌دهند. خانوادهٔ مدل‌سازی یادگیرنده — [[knowledge-tracing|ردگیری دانش]]، [[cognitive-diagnosis|تشخیص شناختی]]، [[simulating-students|شبیه‌سازی دانشجویان]] و سامانه‌هایی که آن‌ها را مصرف می‌کنند ([[intelligent-tutoring|آموزش هوشمند]]، [[adaptive-learning|یادگیری انطباقی]]، [[personalized-learning|یادگیری شخصی‌سازی‌شده]]) — زیر چتر [[student-modeling|مدل‌سازی یادگیرنده و آموزش انطباقی]] درون همین رشتهٔ فنی گروه‌بندی می‌شود.
@@ -110,7 +110,9 @@ ai_assist:
 
 ## سطوح و زمینه‌ها
 
-همان ابزار AI به محیط‌های بسیار متفاوتی برمی‌خورد، و سطح تحصیلی از پداگوژی جدا نگه داشته می‌شود تا یافته‌ها بی‌صدا از یکی به دیگری منتقل نشوند: [[k-12|مدارس K-12]] که اکنون به [[early-childhood-elementary-ai-education|دوران اول کودکی]]، [[primary-education|آموزش ابتدایی]] و [[secondary-education|آموزش متوسطه]] تقسیم می‌شود؛ [[higher-ed|آموزش عالی]] که به [[undergraduate-education|کارشناسی]] و [[graduate-education|تحصیلات تکمیلی]] تقسیم می‌شود؛ و محیط‌های بیرون این نردبان‌ها: [[adult-learning|یادگیری بزرگسالان]]، [[vocational-education|آموزش و پرورش فنی‌وحرفه‌ای]]، [[special-education|آموزش استثنایی]] و [[teacher-education|تربیت معلم]]. [[education-levels|سطوح آموزش]] آن‌ها را مقایسه می‌کند. مفاهیم هم‌جوار با حوزه که از سطوح می‌گذرند شامل [[universal-design-for-learning|طراحی همگانی برای یادگیری]]، [[neurodiversity|تنوع عصبی]]، [[multilingual-learning|یادگیری چندزبانه]] و [[social-emotional-learning|یادگیری اجتماعی-هیجانی]] است.
+همان ابزار AI به محیط‌های بسیار متفاوتی برمی‌خورد. سطح تحصیلی از پداگوژی جدا نگه داشته می‌شود تا یافته‌ها بی‌صدا از یکی به دیگری منتقل نشوند: [[k-12|مدارس K-12]] که اکنون به [[early-childhood-elementary-ai-education|دوران اول کودکی]]، [[primary-education|آموزش ابتدایی]] و [[secondary-education|آموزش متوسطه]] تقسیم می‌شود؛ [[higher-ed|آموزش عالی]] که به [[undergraduate-education|کارشناسی]] و [[graduate-education|تحصیلات تکمیلی]] تقسیم می‌شود؛ و محیط‌های بیرون این نردبان‌ها: [[adult-learning|یادگیری بزرگسالان]]، [[vocational-education|آموزش و پرورش فنی‌وحرفه‌ای]]، [[special-education|آموزش استثنایی]] و [[teacher-education|تربیت معلم]]. [[education-levels|سطوح آموزش]] آن‌ها را مقایسه می‌کند.
+
+[[rural-education|آموزش روستایی]] محیطی است که از این سطوح می‌گذرد و محدودیت‌های دسترسی، نیروی انسانی و جامعهٔ خود را دارد. مفاهیم هم‌جوار با حوزه که از سطوح می‌گذرند شامل [[universal-design-for-learning|طراحی همگانی برای یادگیری]]، [[neurodiversity|تنوع عصبی]]، [[multilingual-learning|یادگیری چندزبانه]] و [[social-emotional-learning|یادگیری اجتماعی-هیجانی]] است.
 
 ## یک ابزار، انتخاب‌های طراحی متضاد
 
@@ -154,7 +156,7 @@ AI هم چگونگی ارزیابی ما از یادگیرندگان و هم چ�
 
 انصاف، دسترسی و مسئولیت در هوش مصنوعی در آموزش محوری‌اند:
 
-- **برابری و دسترسی:** [[equity-in-ai-education|برابری]]، [[differential-effects-across-learner-groups|اثرهای متفاوت در گروه‌های یادگیرنده]] (پرسش این‌که یک یافته برای چه کسی برقرار است)، [[digital-divide|شکاف دیجیتال]]، [[bias-mitigation|کاهش سوگیری]]، [[culturally-relevant-pedagogy|پداگوژی فرهنگ‌مرتبط]]، [[multilingual-learning|یادگیری چندزبانه]]، [[inclusive-learning|یادگیری فراگیر]]، [[accessibility|دسترس‌پذیری]]، [[assistive-technology|فناوری کمکی]]، [[neurodiversity|تنوع عصبی]]، [[universal-design-for-learning|طراحی همگانی برای یادگیری]] و مطالعات [[global-south|جنوب جهانی]].
+- **برابری و دسترسی:** [[equity-in-ai-education|برابری]]، [[differential-effects-across-learner-groups|اثرهای متفاوت در گروه‌های یادگیرنده]] (پرسش این‌که یک یافته برای چه کسی برقرار است)، [[digital-divide|شکاف دیجیتال]]، [[bias-mitigation|کاهش سوگیری]]، [[culturally-relevant-pedagogy|پداگوژی فرهنگ‌مرتبط]]، [[multilingual-learning|یادگیری چندزبانه]]، [[inclusive-learning|یادگیری فراگیر]]، [[accessibility|دسترس‌پذیری]]، [[assistive-technology|فناوری کمکی]]، [[neurodiversity|تنوع عصبی]]، [[universal-design-for-learning|طراحی همگانی برای یادگیری]] و مطالعات [[global-south|جنوب جهانی]]. [[rural-education|آموزش روستایی]] محیطی مرتبط است.
 - **اخلاق و مسئولیت:** [[ethics|اخلاق AI]]، [[ai-misuse-learning-harm|سوءاستفاده از AI و آسیب یادگیری]]، [[legal-issues-and-risks|مسائل و ریسک‌های حقوقی]]، [[ai-use-disclosure|افشای استفاده از AI]]، [[guardrails|خطوط راهنما]]، [[privacy|حریم خصوصی]]، [[hallucination-risk|ریسک توهم‌زنی]]، [[ai-sycophancy|چاپلوسی AI]]، [[trust|اعتماد]]، [[trust-calibration|کالیبراسیون اعتماد]]، [[automation-bias|سوگیری خودکارسازی]]، [[reducing-ai-misuse|کاهش سوءاستفاده از AI]]، [[framing-ai-use-for-students|نحوهٔ چارچوب‌بندی استفاده از AI برای دانشجویان]]، [[pedagogical-safety|ایمنی پداگوژیک]]، [[sustainability|پایداری]] و [[cognitive-offloading|تخلیهٔ شناختی]].
 
 یک [[meta-analysis-systematic-review|مرور نظام‌مند]] ادبیات اخلاق این حوزه ([[agarwal-ethical-values-norms-aied-2026|Agarwal و همکاران 2026]]، 25 مقاله) اخلاق AIED را در شش ارزش اخلاقی اصلی تجمیع می‌کند — عدم‌تبعیض، سرپرستی داده، نظارت انسانی، حسن نیت، تبیین‌پذیری و تناسب آموزشی — و هنجارهای اخلاقی را بر ماتریسی از ذی‌نفع در برابر ارزش نقشه می‌کند. این مرور کاربران نهایی را در ادبیات اخلاق تا حد زیادی منفعل می‌یابد (صدای دانشجویان عملاً غایب است) و خواستار ادغام اخلاق در طراحی AIED و توجه بیشتر به بُعد آموزشی (پداگوژیک) اخلاق AIED می‌شود.

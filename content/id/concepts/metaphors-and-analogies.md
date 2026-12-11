@@ -10,9 +10,9 @@ level: [higher ed]
 confidence: high
 connected_concepts: [ai-literacy, critical-thinking, misconceptions, student-ai-interaction, pedagogical-agent, learning-design, educational-development, engineering-education, cs-education, cognitive-offloading, trust-calibration, equity-in-ai-education, teacher-role, explainable-ai, student-engagement, higher-ed]
 connected_articles: [roe-perkins-furze-metaphors-critical-ai-literacy-2025, student-reception-genai-analogies-computing-2026, fear-awe-genai-metaphor-workshops-2025, engineering-faculty-metaphors-ai-understanding-2026, genai-professionalization-metaphors-2026, thermomix-genai-education-analogy-2026, anvil-ai-educational-animations, ai-engineering-education-balancing-act, code-anchor-multi-view-visualization, stillman-dear-gemini-pairr-critical-ai-literacies-2026, daoism-ai-education-philosophy-2026, rodak-hire-ai-future-focused-literacy-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-12-10T19:14:26-05:00"
 translation_of: "concepts/metaphors-and-analogies"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ Siswa menunjukkan rentang yang serupa. [[genai-professionalization-metaphors-202
 
 Temuan lintas-sektornya adalah bahwa metafora bersifat diagnostik bagi harapan. Seorang siswa yang menyebut LLM sebagai oracle tidak sekadar menggunakan kata yang berwarna. Label itu memprediksi apa yang akan dilakukan siswa ketika modelnya salah, dan apa yang akan diyakini siswa tentang verifikasi. Dosen yang menyebutnya mesin pencari tidak sekadar tidak tepat. Label itu memprediksi apa yang akan mereka minta siswa lakukan dengannya. Itulah sebabnya program [[educational-development|pengembangan pendidikan]] dapat menggunakan elisitasi metafora sebelum kebijakan atau desain ulang penilaian, dan mengapa [[engineering-education|pendidikan teknik]] dan [[cs-education|pendidikan ilmu komputer]] membutuhkan percakapan [[discipline-specific-aied|spesifik disiplin]] alih-alih satu definisi institusi.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] mendorong metafora asisten ke dalam silabus: 72 mahasiswa sarjana mempekerjakan asisten bernama, menulis deskripsi pekerjaan dan ruang lingkup pekerjaannya. Pembingkaian itu mengubah pertanyaan yang diajukan siswa, dari apakah penggunaan AI diizinkan menjadi apakah sebuah tugas berada di dalam pekerjaan yang telah mereka definisikan. Daftar ruang lingkup setiap siswa mengecualikan salin-tempel tanpa pengungkapan dan tugas yang sudah selesai, sementara 81% mempekerjakan asisten untuk soal latihan dan koreksi.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] mendorong metafora asisten ke dalam silabus: 72 [[undergraduate-education|mahasiswa sarjana]] mempekerjakan asisten bernama, menulis deskripsi pekerjaan dan ruang lingkup pekerjaannya. Pembingkaian itu mengubah pertanyaan yang diajukan siswa, dari apakah penggunaan AI diizinkan menjadi apakah sebuah tugas berada di dalam pekerjaan yang telah mereka definisikan. Daftar ruang lingkup setiap siswa mengecualikan salin-tempel tanpa pengungkapan dan tugas yang sudah selesai, sementara 81% mempekerjakan asisten untuk soal latihan dan koreksi.
 
 Sebuah alur [[philosophy-of-ai-in-education|filosofis]] mendorong metafora ke arah yang berbeda: [[daoism-ai-education-philosophy-2026|Xie (2026)]] mengusulkan "Zhenren" sebagai kontra-ideal bagi pembelajar yang dikelola algoritma, memperlakukan citra itu sebagai cara untuk berargumen tentang tujuan pendidikan alih-alih untuk menjelaskan proses teknis.
 

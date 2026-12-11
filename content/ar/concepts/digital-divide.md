@@ -7,8 +7,8 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
-updated: "2026-11-29T12:46:38-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
+updated: "2026-12-08T05:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 connected_resources: [public-ai-libraries]
 ---
@@ -94,12 +94,13 @@ connected_resources: [public-ai-libraries]
 
 - **قد تكون هذه الفجوة أضيق مما كانت عليه فجوة الإنترنت.** بمطابقة استخدام الذكاء الاصطناعي التوليدي في كل بلد لعام 2025 مع سنة الإنترنت ذات الاستخدام الإجمالي المماثل، كانت فجوة التعليم أصغر في 13 من 16 بلدًا أمكن مطابقتها، من أصل 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **لطبقةٍ قدرةٌ تجلس داخل الوصول.** فقد أبلغ محاضِرون يدفعون اشتراكًا شهريًا بـ\$20 بأنفسهم عن أخطاء أكثر ووظائف مقيّدة مقارنةً بزملاء على حسابات مؤسسية مدفوعة، وهي فجوة في ما تستطيع الأداة فعله لا في إمكانية بلوغه ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+- طبقة مدفوعة تشتري جوابًا أفضل لا حكمًا مختلفًا، وخادم محادثة للمقرر قد يشارك الفرق. ففي مجموعات مسائل الاختيار من متعدد في مقرر فلسفة واحد، سجّل ChatGPT-3.5، المجاني طوال الوقت، من C- إلى C+، بينما سجّل ChatGPT-4 من A- إلى A على مدى ثلاثة أرباع سنوية، بفارق 16.25 نقطة في أضيق فصل. ولأن جوابًا منشورًا يخدم كل المسجّلين من اشتراك واحد، فإن فجوة الوصول المدفوع تحدّ ما يستطيع الطالب إنتاجه وحده لا ما تستطيع دفعة تقديمه ([[summative-assessment|التقويم الختامي]]) ([[wood-genai-online-summative-assessment-discord-2025|وود، 2025]]).
 
 يعيد [[kreutz-media-repertoires-2026|Kreutz (2026)]] تأطير المستوى الثالث خاصيةً لبنية الحصيلة الإعلامية: ففجوة الذكاء الاصطناعي هي الفرصة غير المتكافئة لبناء حصيلة إعلامية متعلقة بالتعلّم يُدمج فيها الذكاء الاصطناعي التوليدي مع الكتب المدرسية والمصادر المتخصصة والدعم الاجتماعي للتحقق، لا مجرد الوصول أو الكفاءة.
 
 ## الروابط بالمفاهيم ذات الصلة
 
-الفجوة الرقمية همّ جوهري في بحوث [[equity-in-ai-education|الإنصاف]]، مرتبطة ارتباطًا وثيقًا بـ[[ai-literacy|ثقافة الذكاء الاصطناعي]] (التي تُوضع كآلية محورية لمعالجة العوائق البنيوية)، وبـ[[ethics|الأخلاقيات]] و[[bias-mitigation|تخفيف الانحياز]] (إذ يؤثّر التحيّز الخوارزمي بشكل غير متناسب في المجموعات المهمَّشة). وهي تتّصل بـ[[ai-education|الذكاء الاصطناعي في التعليم]] و[[higher-ed|التعليم العالي]] كإعدادات تظهر فيها فجوات الوصول والقدرة، وتتعلّق بـ[[student-experience|تجربة الطالب]] لأنها تُشكّل من يستطيع المشاركة ذي معنىً في التعلّم المُشكَّل بالذكاء الاصطناعي.
+الفجوة الرقمية همّ جوهري في بحوث [[equity-in-ai-education|الإنصاف]]، مرتبطة ارتباطًا وثيقًا بـ[[ai-literacy|ثقافة الذكاء الاصطناعي]] (التي تُوضع كآلية محورية لمعالجة العوائق البنيوية)، وبـ[[ethics|الأخلاقيات]] و[[bias-mitigation|تخفيف الانحياز]] (إذ يؤثّر التحيّز الخوارزمي بشكل غير متناسب في المجموعات المهمَّشة). وهي تتّصل بـ[[ai-education|الذكاء الاصطناعي في التعليم]] و[[higher-ed|التعليم العالي]] كإعدادات تظهر فيها فجوات الوصول والقدرة، وتتعلّق بـ[[student-experience|تجربة الطالب]] لأنها تُشكّل من يستطيع المشاركة ذي معنىً في التعلّم المُشكَّل بالذكاء الاصطناعي. والتعليم الريفي والنائي أحد السياقات التي تتراكم فيها تلك الفجوات؛ انظر [[rural-education|التعليم الريفي]] لأدلّة ذلك السياق نفسه.
 
 ## ما يعنيه هذا للممارسة
 

@@ -1,7 +1,7 @@
 ---
 title: "Avatar AI dan Instruktur Sintetis"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-04T19:42:56-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: "concepts/ai-avatars-and-synthetic-instructors"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ Halaman ini disusun menurut peran: peran mana yang ditempati manusia sintetis, b
 
 ## Enam peran yang dapat ditempati manusia sintetis
 
-**Dosen di layar.** Presenter hasil kloning membawakan video yang direkam. Dalam sebuah mata kuliah sarjana daring berskala besar, [[personalized-ai-generated-videos-preference-2026|Tomlinson dkk. (2026)]] merender tiga varian setiap topik yang disesuaikan dengan domain menggunakan avatar HeyGen yang dikloning dari dosen, ditinjau sebelum publikasi, dan dikirim ke LMS.
+**Dosen di layar.** Presenter hasil kloning membawakan video yang direkam. Dalam sebuah mata kuliah [[undergraduate-education|sarjana]] daring berskala besar, [[personalized-ai-generated-videos-preference-2026|Tomlinson dkk. (2026)]] merender tiga varian setiap topik yang disesuaikan dengan domain menggunakan avatar HeyGen yang dikloning dari dosen, ditinjau sebelum publikasi, dan dikirim ke LMS.
 
 **Tutor atau agen pedagogis.** [[elevate-genai-virtual-tutors|ELEVATE]] membangun tutor avatar 3D yang berjalan sepenuhnya pada perangkat keras lokal, dengan lapisan yang menghadap guru untuk mengendalikan persona, suara, sikap, dan tempo. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] mendeskripsikan peran yang sama dalam media imersif: agen yang membimbing, bertanya, dan menjelaskan.
 

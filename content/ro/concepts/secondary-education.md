@@ -1,9 +1,9 @@
 ---
 title: "Învățământ secundar"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:07:31-05:00"
 translation_of: "concepts/secondary-education"
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
@@ -79,6 +79,8 @@ Aceiași studenți adoptă cel mai repede. În Elveția, 84% dintre tinerii de 1
 Utilizarea la acest nivel este aproape universală; dovezile sunt în mare parte o descriere a ei. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] au sintetizat 33 de studii: 26 descriau cum a fost folosită tehnologia, față de 7 care examinau schimbarea la studenți, și doar 21 au colectat date originale din clasă. Aproape toate au fost inițiate de profesori și desfășurate izolat, ceea ce este tiparul pe care cifra de 84% adoptare îl ascunde — profesori individuali care experimentează, nu departamente care reproiectează.
 
 Ceea ce revizuirea stabilește este condiționat. Feedbackul a fost cea mai puternică aplicare, feedbackul lexical personalizat aproape dublând scorurile într-un studiu inclus, în timp ce delegarea completă a îngustat învățarea, iar compararea sau respingerea rezultatului a aprofundat-o. Acuratețea a urmat dificultatea sarcinii, nu disciplina: BingChat și Bard au ajuns la 92.11% la întrebări de biologie de bază, fiecare instrument a coborât sub 20% la itemi de ordin superior, iar notarea automată a ajuns la 50.8% acord cu evaluatorii umani. Cercetarea prin sondaj indică profunzimea, nu dozajul, întrucât [[wu-genai-secondary-innovation-digital-literacy-2026|Wu și Zhang (2025)]] au constatat că profunzimea utilizării urma capacitatea de inovare auto-evaluată, iar frecvența nu, într-un design transversal în care căile reformulează corelațiile.
+
+**Utilizarea este structurată de descărcarea cognitivă, nu de intenția de adoptare.** Într-un sondaj pe 3.415 elevi din secundar, descărcarea cognitivă a avut cele mai puternice asocieri cu crearea de conținut și rezolvarea de probleme (β = 0.615), producția creativă (β = 0.412) și formularea de prompturi (β = 0.407), în timp ce cunoașterea operațională a GenAI s-a asociat cel mai puternic cu evaluarea critică (β = 0.340). Modelul a explicat 37.9% din varianța creării de conținut și 17.9% din cea a evaluării critice, iar autorii tratează căile drept specificări direcționale, iar nu efecte cauzale ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
 Adoptarea urmează intenția; anxietatea acționează ulterior. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang și An (2026)]] au constatat că [[anxiety-and-stress|anxietatea față de IA]] nu era legată de intenție (β = 0.056, p = 0.123), dar era negativă pentru toate cele trei comportamente, cel mai puternic pentru aplicarea rezultatului (β = −0.247), într-un model în care utilitatea conducea, iar așteptările adulților depășeau capacitatea. Măsurarea este și ea la nivel de proiect-pilot: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi și Taibi (2026)]] au reținut trei factori dintr-o scală de atitudini cu 19 itemi, pe 93 de studenți, fără un model confirmatoriu.
 

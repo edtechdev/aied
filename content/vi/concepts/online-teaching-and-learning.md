@@ -1,7 +1,7 @@
 ---
 title: "Dạy và học trực tuyến (Online Teaching and Learning)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Dạy và học trực tuyến có một số hình thức liên quan, chia sẻ
 - **Giáo dục từ xa.** Các chương trình được thiết kế cho người học học từ xa, thường ở quy mô lớn và xuyên khu vực (ví dụ hơn 200K người học của Open University). Giáo dục từ xa là nơi hỗ trợ AI 24/7 gắn với bối cảnh và sự bất khả thi của việc giám sát trực tiếp trở nên nổi bật nhất. Bằng chứng so sánh từ đào tạo giáo viên Nam Phi cho thấy phương tiện tự nó gắn với mức sẵn sàng. [[ai-training-science-teacher-tpack-distance-2026|Mnguni và cộng sự (2026)]] báo cáo khoảng cách về TPACK [[self-report-measures|tự báo cáo]] cho việc [[science-education|dạy khoa học]] tích hợp AI là 64.0% so với 47.4% giữa sinh viên năm cuối ở chương trình tại trường và chương trình từ xa, với Kiến thức Sư phạm yếu nhất ở cả hai cơ sở. Mô thức này cảnh báo rằng các chương trình từ xa không thể giả định cùng một kiểu đào tạo AI tạo ra cùng một mức sẵn sàng, và chính thiết kế của việc đào tạo, chứ không phải sự hiện diện của nó, là điều khác biệt.
 
 Hai cơ sở cùng ghi danh vào một khóa bất đồng bộ đã không tạo ra tương tác xuyên cơ sở cho ít nhất một trong 19 sinh viên, nên việc cùng đăng ký là một sự kiện về lịch trình chứ không phải một thiết kế tạo ra bối cảnh bạn học mà một khóa trực tuyến giả định ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**Hiệu ứng gộp là nhỏ và không đồng nhất.** Một phân tích tổng hợp 17 nghiên cứu (22 độ lớn hiệu ứng) trong học tập trực tuyến tìm thấy Hedges' g gộp = 0.357 (95% CI [0.148, 0.566], p = 0.006) với I² = 74.945%. Các ước lượng phân nhóm cao hơn về mặt mô tả ở hình thức kết hợp (g = 0.480) so với khóa trực tuyến hoàn toàn (g = 0.242), và ở các can thiệp kéo dài 4–8 tuần (g = 0.548), nhưng các tác giả gọi những mô thức này là thăm dò vì một số phân nhóm chỉ dựa trên ít nghiên cứu ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana & Susilana, 2026]]). Ước lượng này ủng hộ một lợi ích trung bình khiêm tốn, không phải một lợi ích đồng đều; ước lượng cho khóa trực tuyến hoàn toàn là ước lượng áp dụng cho các khóa không có thành phần trực tiếp.
 
 ## Cơ hội và lợi ích của AI đối với việc dạy và học trực tuyến
 
@@ -111,6 +113,7 @@ Dù giảng viên chọn sự kết hợp nào, một ràng buộc nên định 
 
 - **Học tập chủ động và tương tác.** Ưu tiên các chiến lược giữ cho sinh viên làm và nghĩ thay vì tiếp nhận thụ động — [[active-learning|học tập chủ động]], bài tập tương tác và đối thoại [[socratic-method|Socratic]]. AI khơi gợi lập luận (thay vì cung cấp đáp án) bảo tồn sự vất vả có ích và những [[desirable-difficulties|khó khăn đáng mong muốn]] vốn xây dựng việc học bền vững.
 - **Hỗ trợ có giàn giáo, có hướng dẫn.** Dùng [[scaffolding|giàn giáo]] mờ dần khi người học tiến bộ, và thiết kế các hỗ trợ [[self-regulated-learning|học tập tự điều chỉnh]] để người học tự định hướng việc học của mình thay vì phụ thuộc vào công cụ.
+- **Thiết kế cho sự gián đoạn, không chỉ cho sự tham gia.** Một người học quay lại sau một cuộc gọi công việc phải tái dựng xem họ đã ở đâu trước khi có thể tiếp tục. Một khuôn khổ khái niệm ánh xạ điều này và bốn nhu cầu khác của người học sang thiết kế có AI hỗ trợ và đề xuất một ghi chú tái khởi động ngắn, câu hỏi chưa được giải quyết, và một bước tiếp theo khả thi ([[shen-psychological-barriers-ai-online-learning-2026|Shen và cộng sự, 2026]]). Chính khuôn khổ đó cảnh báo rằng các lời nhắc thường xuyên và những gợi ý mờ đục có thể trở thành một gánh nặng mới, nên hỗ trợ tái khởi động nên là tùy chọn và im lặng trong những khoảng làm việc liên tục.
 - **Học tập cộng tác và dựa trên thảo luận.** Cấu trúc các thảo luận trực tuyến và [[group-work|làm việc nhóm]] một cách có chủ đích; dùng các hoạt động [[collaborative-learning|học tập cộng tác]] và, khi AI tham gia, hiệu chỉnh việc điều phối và vai trò bạn học của nó.
 - **Thiết kế vai trò là can thiệp, không phải công cụ.** Trong một khóa sau đại học trực tuyến, việc luân phiên giao các vai trò điều phối viên, nhà phân tích và người lập luận cho [[learners|người học]] cùng một đối tác AI sinh tạo đã nâng điểm nội dung sơ đồ tư duy nhóm từ M = 3.65 lên M = 4.59 trên thang SOLO 1-5 (z = 3.771, p < 0.001), trong khi số lượng nút và nhánh vẫn phẳng về mặt thống kê ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng và cộng sự (2026)]]).
 - **Đánh giá thực chất, để lộ quá trình.** Chuyển hướng sang [[authentic-assessment|đánh giá thực chất]] và các bài đánh giá nắm bắt quá trình — bản nháp, bảo vệ miệng, tự giải thích, [[eportfolio|hồ sơ]] phản tư — vốn kháng AI hơn và làm lộ ra sự hiểu biết thực sự.

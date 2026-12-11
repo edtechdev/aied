@@ -10,9 +10,9 @@ confidence: medium
 connected_concepts: [arts-and-media-education, creativity, embodied-learning, assessment-validity, ai-feedback-quality, inclusive-learning, self-regulated-learning]
 connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, lee-ai-music-quiz-disciplinary-thinking-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, chatgpt-music-education-junior-high-2026, middle-school-genai-steam-interactions-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-11-28T19:35:00-05:00"
+updated: "2026-12-10T22:55:14-05:00"
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -20,6 +20,7 @@ ai_assist:
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
+discipline: [music education]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -58,7 +59,9 @@ ai_assist:
 
 ## Вовлечённость, мотивация и класс
 
-Исследования в классах группируются вокруг мотивации, а не достижений. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang и Tang (2026)]] опросили 850 студентов бакалавриата по музыке в четырёх китайских университетах пять раз в течение семестра и моделировали вовлечённость в занятиях, поток и самооценку музыкального эмоционального интеллекта как параллельные процессы роста; это самый сильный дизайн в кластере, и он всё равно основан на самоотчётах. [[chatgpt-music-education-junior-high-2026|Weng и Chiang (2026)]] спросили 508 тайваньских учеников средней школы, что формирует их отношение к ChatGPT при изучении текстов песен, соединив Sense, Feel, Think, Act и Relate из экспериментального маркетинга с [[technology-acceptance-model|моделью принятия технологий]]. [[middle-school-genai-steam-interactions-2026|Zhao и Li (2026)]] наблюдали двенадцать учеников восьмого класса в шести группах сотрудничества на двух модулях STEAM — одном по математике и инженерии, одном по математике и музыке, — что даёт самую маленькую выборку и единственное прямое наблюдение за использованием.
+Исследования в классах группируются вокруг мотивации, а не достижений. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang и Tang (2026)]] опросили 850 [[undergraduate-education|студентов бакалавриата]] по музыке в четырёх китайских университетах пять раз в течение семестра и моделировали вовлечённость в занятиях, поток и самооценку музыкального эмоционального интеллекта как параллельные процессы роста; это самый сильный дизайн в кластере, и он всё равно основан на самоотчётах. [[chatgpt-music-education-junior-high-2026|Weng и Chiang (2026)]] спросили 508 тайваньских учеников средней школы, что формирует их отношение к ChatGPT при изучении текстов песен, соединив Sense, Feel, Think, Act и Relate из экспериментального маркетинга с [[technology-acceptance-model|моделью принятия технологий]]. [[middle-school-genai-steam-interactions-2026|Zhao и Li (2026)]] наблюдали двенадцать учеников восьмого класса в шести группах сотрудничества на двух модулях STEAM — одном по математике и инженерии, одном по математике и музыке, — что даёт самую маленькую выборку и единственное прямое наблюдение за использованием.
+
+**База доказательств меньше и уже, чем предполагает объём заявлений.** Систематический обзор этой области отобрал десять эмпирических исследований, опубликованных между 2020 и 2025 годами, девять из которых получили высокую оценку по MMAT; они сосредоточены в китайских университетах и разделены между двумя вопросами, которые редко задают вместе: меняет ли ИИ обучение и принимают ли его студенты ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Почти каждый результат основан на самоотчётах, и вывод обзора условен: выигрыш появляется там, где инструмент соответствует задаче, которая в нём нуждается. Принятие зависело от самоэффективности и готовности, а не от измеренной пользы.
 
 ## Следствия для преподавателей музыки
 

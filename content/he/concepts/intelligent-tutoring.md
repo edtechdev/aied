@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: חונך אינטליגנטי
 created: "2026-10-12T19:02:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ connected_articles: [tararina-its-educational-achievement-systematic-review-2026
 
 הופעתם של [[llm|מודלי שפה גדולים]] יצרה מתח פרודוקטיבי בתחום החונכות. מערכות חונכות אינטליגנטיות (ITS) מסורתיות מציעות דיוק ושקיפות — אתם יודעים בדיוק מדוע המערכת קיבלה החלטה מסוימת — אך חסרות גמישות. חונכי LLM מציעים דיאלוג טבעי וידע רחב אך עלולים להזות, להגזים בפיגום, או לעקוף למידה לחלוטין. [[research-methods-aied|מחקר]] מודרני חוקר בהיקף גובר **גישות היברידיות** המשלבות רכיבי ITS מובנים עם גמישות של LLM. [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora & MacLellan (2025)]] מדגימים זאת באופן קונקרטי במערכת ה-ITS Apprentice Tutor College Algebra: מתן מבנה הממשק של החונך לצד אומדני המיומנות הבסיאניים מ[[knowledge-tracing|עקיבה אחר ידע]] ל-GPT-4 בתוך ההנחיה העלתה את אבחון הטעויות הלוגיות מ-40% ל-81% בפירוק לגורמים (וזיהוי הטעויות בכללותו ל-87.8%) וייצרה רמזים ממוקדי טעות בשיעור של ~66% — ראיה ישירה ששיבוץ LLM במסגרת המובנית של ITS מעניק עיגון ליצירה, מערער אבחונות מוזיות, ומייצר משוב מתקן מודע-הקשר, אף אם כשליש מהרמזים נותרו כלליים מדי, שגויים, או חושפי תשובה.
 
+היברידי אינו ארכיטקטורה אחת. מאמר עמדה מ-2026 מאת [[hooshyar-neuro-symbolic-ai-education-third-wave-2026|Hooshyar ואח']] מבחין בין שילוב רופף, הדוק ומעורב, ומציב שלושה מבחנים לעיצוב נוירו-סימבולי בעל משמעות: הידע החינוכי חייב להיות ניתן-לפעולה מכונה, הוא חייב להשפיע על למידה או הסקה באופן מזוהה, ותרומתו חייבת להיות ניתנת-לבדיקה ולעדכון. לפי אמת מידה זו, הצבת רובריקה או מסמך תכנית-לימודים בתוך הנחיה אינה שילוב; כלל קדם שמגביל מודל לומד או אילוץ פדגוגי מפורש שבודק רמז מיוצר יכולים להיות כאלה. ההבחנה נותנת למעצבים דרך לומר איזה חלק בחונך ההיברידי עושה עבודה חינוכית — ואיזה חלק הוא רק ממשק רהוט.
+
 מעקות בטיחות מכויילים בדרך כלל ליחידה הלא-נכונה. [[muttineni-llm-tutor-cross-session-leakage-2026|Muttineni et al. (2026)]] מראים שבדיקות לכל תור ולכל מפגש משחררות פתרון עובד לווריאנט תרגול ממוספר מחדש, משום שאף אחד מערכי הבעיה שהוקצו אינו מופיע בו; התאמה לפי מבנה הפתרון המוקלד של התגובה, לכל לומד ולאורך מפגשים, צמצמה את הדליפה ב-86% וב-82% בעוד שהשלמה כנה נשארה ב-98%.
 
 אימון פדגוגיה לתוך המודל הוא מסלול שונה מהנחיה עליו: LearnLM ערבבה נתונים פדגוגיים ב[[llm-training-and-fine-tuning|פוסט-אימון]] של Gemini, ומומחי חינוך העדיפו אותה על GPT-4o (+31%), Claude 3.5 Sonnet (+11%) ו-Gemini 1.5 Pro הבסיסי (+13%), ובגלל שאומנה בשיתוף ולא עברה fine-tuning לאחר מכן — השיפורים ישרדו שחרורי מודל בסיס עתידיים ([[learnlm-improving-gemini-learning|LearnLM Team (2025)]]).
@@ -99,6 +101,8 @@ TeachLM טוענת שהמרכיב הנדיר הוא אינטראקציה אות�
 
 - **שוויון סטטיסטי לחונכות מומחה אנושית.** לאורך 2,469 סשנים מ-2,383 מבוגרים, חונכות בינה מלאכותית משוכללת הייתה שווה לחונכות מומחה אנושית חיה אחד-על-אחד ב[[learning-gains|רווחי למידה]] ב-GRE (p=.015 מול גבולות של ±0.25 סטיות תקן; הפרש מותאם של 0.58 נקודות אחוז בלבד), ושתיהן גברו על בקרת וידאו בכ-שש נקודות; שישה מתוך שנים-עשר חונכים עברו מבחני שוויון בודדים, כאשר Gemma 4 31B התאימה רווחי אנושיים בעלות נמוכה פי 918 לכל נקודת אחוז ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al. (2026)]]).
 
+- **רווחים שווים יכולים להסתיר חליפין דק יותר.** השוואה בתוך-תלמיד של 24 תלמידי תיכון מצאה שהחונך מבוסס הבינה המלאכותית היה נכון ב-405 מתוך 434 פלטים מתמטיים (93.32%) אך נכון רק ב-272 מתוך 307 שיפוטים של עבודת תלמיד (88.60%), 13 מהם שגיאות של ממש ([[li-ai-vs-human-tutor-mathematics-2026|Li ו-Johnson, 2026]]). המפגשים נמשכו 19 תורות דיאלוג לעומת 47 עם מומחה אנושי, והתלמידים השתמשו ב-108 מילים לעומת 294.
+
 - **מיקרו-התאמה אישית מבוססת-הנחיה של חונך LLM (2026):** [[prompt-engineering-personalization-ai-teaching-assistant-2026|Basu, Kakar & Goel (2026)]] מתאימים אישית את עוזרת ה[[llm|הוראה]] Jill Watson [[rag]] [[teacher-role|במתמטיקה]] ברמת השאלות הבודדות, כולה באמצעות הנדסת הנחיות — התנאת תגובות על שש ממדי לומד ([[metacognition|מטאקוגניציה]] ו[[self-assessment|הערכה עצמית]], הפשטה, רמת פירוט, תפיסה, עיבוד, הבנה) וסיווג הדרישה הקוגניטיבית של כל שאילתה עם מסווג [[cognitive-diagnosis|טקסונומיית בלום]], מה שייצר 96 פרופילי לומד ללא אימון מחדש של המודל. ניתוח NLP של 2,910 תגובות ומחקר אנושי מצאו הבדלים ניתני-מידת ותפיסה בהפשטת התגובות, רמת הפירוט, המורכבות וסגנון העיבוד, מיושרים להשפעות המכוונות. הדבר מדגים התאמת צורת-תגובה (ולא של תוכן) כמסלול סקלבי ומודולרי להתנהגות [[adaptive-learning|אדפטיבית]] בחונך פרוס.
 - **העברה קרובה בלי רווחי מבחן סטנדרטי בקנה מידה כיתתי.** [[learnlm-eedi-expanded-rct-2026|LearnLM Team, Google and Eedi (2026)]] הקצו באקראי 1,179 תלמידים ב-10 בתי ספר ממלכתיים בבריטניה לארבע זרועות ל-10 שבועות. לאחר התמיכה, 56.5-56.9% ענו נכון על שאלת אבחון שנייה לעומת 43.4% תחת תיקון סטנדרטי; אפקטי Star Maths היו -0.01 עד +0.02 סטיות תקן. החונכים אישרו 94.7% מ-94,385 טיוטות ללא שינוי, ו-6 שגיאות ב-114,935 טיוטות נתפסו לפני שהגיעו לתלמידים.
 - **התאמת סוג המעורבות הקוגניטיבית, לא רק עוצמתה.** [[adaptive-scaffolding-cognitive-engagement-its|Tithi et al. (2026)]] קיימו את רמת הקושי קבועה ושינו את צורת הדוגמה-המעובדת — מודרכת (פעילה) או buggy (קונסטרוקטיבית) — באמצעות כלל BKT ומדיניות deep-RL, כששתיהן גברו על הקצאה אקראית (מבחן סיכום 72.3 ו-72.5 לעומת 65.7).
@@ -112,7 +116,7 @@ TeachLM טוענת שהמרכיב הנדיר הוא אינטראקציה אות�
 - **עוזר סוקרטי ייעודי-קורס הפיק רווחי תפיסה קטנים.** מתוך 4,587 סקרי סופו של קורס, תלמידים שהשתמשו ב-Spark דירגו תמיכה ובהירות מעט גבוה יותר ממי שלא השתמשו (Cliff's delta 0.041 ו-0.079), ללא הבדל בסנטימנט ההערות, מה שהמחברים מפרשים כתואם לתפקיד MKO ולא כראיה ללמידה ([[west-spark-support-clarity-asynchronous-2026|West et al., 2026]]).
 - **רציונל העיצוב כטענת אמון.** [[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston (2026)]] מפריד בין תרגול אחזור, דיאלוג מודרך ושיחה קולית כשלושה מצבים, וטוען שאנונימיות, תשובות מוגבלות-OpenStax ואימות Wolfram Alpha הם מה שהופך כלי למידה חינמי למומלץ; המאמר מדווח על דוגמאות אימוץ אך לא על תוצאות למידה.
 
-### Key ITS concepts
+### מושגי ITS מרכזיים
 
 - **[[knowledge-tracing|עקיבה אחר ידע]]** — מידול מה שתלמיד יודע לאורך זמן (בסיאני, למידה עמוקה, מבוסס IRT)
 - **[[cognitive-diagnosis|אבחון קוגניטיבי]]** — הערכה עדינה של אילו רכיבי ידע ו[[misconceptions|תפישות מוטעות]] הלומד מחזיק; השותף מצד ההערכה ל[[knowledge-tracing|עקיבה אחר ידע]] המאכיל את ההחלטה הפדגוגית של החונך
@@ -122,11 +126,11 @@ TeachLM טוענת שהמרכיב הנדיר הוא אינטראקציה אות�
 - **[[desirable-difficulties|מאבק פרודוקטיבי]]** — מתן מרחב לתלמידים להיאבק בקושי במקום לסייע יותר מדי
 - **[[feedback|לולאות משוב]]** — מחזורי המשוב ב-ITS שמאבחנים, מדריכים ומאמתים
 
-### Historical context
+### רקע היסטורי
 
 תחום ה-ITS הפיק מערכות מצוינות (Cognitive Tutors, Andes, AutoTutor) וממשיך להתפתח. המתח בין ITS מובנות לבין חונכות LLM פתוחה נחקר ב[[zerkouk-comprehensive-review-its-2025|סקירת ה-ITS המקיפה של Zerkouk et al.]] שמקטלגת את ההתפתחות הזו. המתח בין ITS מובנות לחונכות LLM פתוחה נחקר גם במחקר על [[correct-answer-trap-ai-tutor|מלכודת התשובה הנכונה]] וב[[rethinking-scaffolding-llm-tutors|מחשבה מחודשת על פיגום לחונכי LLM]].
 
-### AI tutoring with LLMs: practical guidance
+### חונכות בינה מלאכותית עם מודלי שפה: הדרכה מעשית
 
 For instructors deploying AI tutors and developers building them, the knowledge base's findings translate into concrete practice:
 
@@ -137,11 +141,15 @@ For instructors deploying AI tutors and developers building them, the knowledge 
 
 **Design for pedagogical structure, not frequency.** The educational payoff of AI tutoring depends on *how* the tool is used and designed, not on how often it is used. Instructor-designed tutors scoped to course objectives, learner proficiency, and a curated knowledge base outperform unstructured general-purpose [[conversational-ai|chatbot]] use.([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee and Kwon, 2026]]) A preregistered randomized field experiment tested that claim against the realistic alternative rather than an AI-free baseline: 86 students in an online-MBA corporate-finance module were assigned to a tutor grounded in the module's own lectures, readings and problem sets or to a holdout that kept standard resources with consumer AI freely available, and tutored students gained 6.63 more points of 55 (95% CI [+1.95, +11.31], p = .007) while the share of short written answers at relational quality or better rose from 8% to 49% against 8% to 27%. Channel was the null margin — voice nearly doubled interaction density and cost 2.8× more to deliver, yet weekly mastery differed by −0.01 points of 11 (p = .98) — which makes delivery format an adoption and engagement lever rather than a learning technology. The holdout did not close the gap either: the nine students reporting external-AI use gained no more than the eight reporting none (+10.3 versus +12.8 of 55, p = .45).
 
+- **האירוח העצמי הוא אילוץ פריסה, לא רק העדפת פרטיות.** מסגרת חונכות וייטנאמית מארחת מודל בעצמה משום שרישומי תלמידים אינם יכולים לצאת מהמדינה ומודלים כלליים אינם מעוגנים בתכנית הלימודים הלאומית ([[nguyen-deepe-f-vietnamese-agentic-llm-2026|Nguyen ואח', 2026]]). מפענח ה-LastSet שלה בוחר קבוצה קטנה של ערכי הקשר שמורים פעם אחת בכל תור ומדווח פענוח מהיר עד פי 3.1 ב-256k אסימונים, בפער של כשתי נקודות מהדיוק של שיטה צפופה במבחנים המדווחים. ההערכה טכנית; לא נמדדו תוצאות למידה של תלמידים.
+
 **Use iterative live evaluation to keep improving.** Because LLMs are opaque, treat evaluation as the engine of improvement: instrument a small set of quality and [[student-engagement|engagement metrics]], run live experiments on models, [[prompt-engineering|prompting]], personalization, and agents, and let data drive changes — the same discipline Khan Academy applies to its [[k-12|חינוך גן ותיכון]] tutor (Khanmigo).([[ai-tutoring-quality-k12-methodologies-2026|Udeshi, 2026]])
 
 **Support the learner's autonomy, competence, and relatedness.** AI tutors work best when they feel like a safe, structured practice space rather than an answer machine. Provide immediate, nonjudgmental [[feedback|משוב]]; scope the tutor to the learner's level so competence is achievable; and preserve learner agency by keeping the tutor a complement to (not a substitute for) other instruction.([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee and Kwon, 2026]])
 
 **Guard against answer disclosure.** The central failure mode of LLM tutoring is giving the answer away, which inflates immediate performance while undermining durable learning. Use Socratic prompting, calibrated hints, and non-disclosive scaffolding — and measure outcomes on unassisted, [[transfer-of-learning|transfer]] tasks, not just in-tool performance.([[measuring-llm-tutors-teach-vs-solve|Yao et al., 2026]])([[socratic-method|השיטה הסוקרטית]])
+
+**מעקות בטיחות מחזיקים רק אם הם יושבים מחוץ למודל.** פריסה בפיזיקה אכפה את סולם הרמזים שלה באמצעות מסווג זול שדחה הודעות מחוץ-לנושא לפני שהמודל היקר רץ. היא דחתה על הסף שאלות על שיעורי בית שנאספו או על מבחנים, השהתה את החונך לשאר היום אחרי שלוש דחיות, ונעלה פתרון בעיות בתאריכי בחינה שחושבו מלוח הקורס ולא ממשהו שהתלמיד אמר ([[benslama-depthstem-misconception-anchored-physics-2026|Benslama, 2026]]). העיגון שלה היה רשימת ההרצאות, קטלוג ה[[misconceptions|תפיסות המוטעות]] ודף הנוסחאות המודפס שהתלמידים יכלו להביא לבחינה, כך שמה שאפשר היה לעיין בו בחדר ומה שהחונך יכול היה לצטט היו מסמך אחד, ושום תמלול לא נשמר בשרת.
 
 - **הפניות במספרים בלבד מכשילות אחזור.** בחונך RAG דו-לשוני לקורס מדע נתונים של 400 סטודנטים, פוסטים שציטטו "P2 Q10" נאחזרו גרוע עד ששלב חילוץ שכתב אותם לשאלות עצמאיות, ולאחריו 97.46% מההפניות לתכנות נפתרו ([[multi-sourced-ai-tutor-non-native-english-2026|Shen et al. (2026)]]).
 
@@ -152,7 +160,7 @@ For instructors deploying AI tutors and developers building them, the knowledge 
 
 - **More scaffolding and more context are not automatically better.** A 2×2 randomized trial with 132 introductory Python students compared four GPT-4o teaching assistants differing only in system prompt and supplied context, and the Socratic assistant with full problem context - the configuration closest to pedagogical intuition - was rated significantly less supportive of task completion (mean rank 48.63, μ = 3.53) than the other three (χ²(3) = 12.14, p = .007). Socratic conditions sent more queries (μ = 11.1 per problem without context) while no-context students wrote longer messages, doing the contextual work themselves, and the lowest share of full-comprehension post-task explanations (48%) and the highest external-LLM use (23%) also fell in the Socratic + Full Context condition ([[guardrails-ai-teaching-assistants-programming-2026|Eastwood et al. 2026]]).
 
-### AI tutoring as a spectrum of relational intensity
+### חונכות בינה מלאכותית כספקטרום של עוצמת הקשר
 
 A unifying lens from [[turano-ai-tutoring-not-a-monolith-2026|the Stanford SCALE / NSSA brief (Turano et al. 2026)]] reframes AI tutoring as **not a monolith but a spectrum** defined by *relational intensity* — the depth and consistency of the human connection between student and tutor. The brief maps models from fully human-led tutoring (in-person or remote), through **human-led with AI support** (AI assists the tutor behind the scenes) and **AI-led with human support** (a human oversees and intervenes), to **AI-only tutoring** (no direct human oversight). The central finding: as direct human relationships decrease, the evidence base becomes thinner, and unresolved questions accumulate about student safety, developmental impact, and long-term efficacy.
 
@@ -169,7 +177,9 @@ This relational-intensity framing is the "not a monolith" counterpoint to the fi
 
 שאלת העיצוב היא אפוא איזה מחמשת תפקודי החונכות — אבחון והתאמה, משוב ופיגום, תרגול, קשר ואחריות — מבוצע על ידי מי, וכיצד מתאמים את המסירות. סקירת הראיות שלהם מספקת את צד העלות של אותו טיעון: חונכות אנושית עולה כ-1,022 עד 3,100 דולר לתלמיד בשנה, מול 15 דולר לתלמיד בשנה עבור Khanmigo, בעוד שרק 20 מתוך 800 מאמרים על חונכות K-12 מבוססת LLM הציעו ראיה סיבתית חזקה ואף אחד מהם לא בהקשר של K-12 בארה"ב.
 
-### Practical design and development guidance
+**אוריינות יסוד מוסיפה רף איכות ייחודי-לשפה.** מדריך Fab AI מ-2026 לחונכי קריאה מבוססי בינה מלאכותית מפרט שני עמודים — תוכן ובסיס ידע, ורצף הוראה — על פני שמונה תחומים, מדיוק צליל–סמל ועד התאמת התמיכה, ובעודו מציין שרוב הראיות מגיעות מחונכות אנושית ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo ו-Davidson, 2026]]).
+
+### הדרכה מעשית לעיצוב ופיתוח
 
 **Design for learning, not just performance.** The strongest causal finding is that unguarded AI tutors raise assisted practice performance but *reduce* unassisted learning — the [[ai-misuse-learning-harm|performance–learning gap]]. Guardrail against answer-copying by scaffolding **hints instead of answers** (require a student attempt before revealing output), and verify gains on unassisted, closed-book measures rather than in-tool performance.([[generative-ai-guardrails-harm-learning|Bastani, 2025]])([[genai-performance-vs-learning|Yan, 2025]])
 
@@ -188,6 +198,8 @@ Yet off-the-shelf models may not supply that evidence: [[worden-foundationalassi
 Effective tutoring requires continual adaptation: [[zhang-tutormoments-2026|Zhang et al. (2026)]] evaluate whether LM tutors adapt to learners' evolving understanding at teacher-annotated decision points. They find frontier models default toward over-helpfulness and rarely push for rigor, and that evaluation-aware prompting improves but does not fully solve adaptivity. Each additional impasse turn lowered next-turn recovery odds by 12.7%, and questioning lost value with depth (scripted question × depth AOR = 0.78) while addressing the student's error grew more beneficial (AOR = 1.14) — a tutor's escalation, not just its answer-withholding, must change as an impasse persists ([[guided-ai-tutor-impasse-resolution-2026|Ahtisham et al. (2026)]]). A systematic view of the RL-driven branch of this adaptation comes from [[riedmann-reinforcement-learning-education-review-2026|Riedmann, Schaper & Lugrin (2025)]], whose review of 89 RL-in-education studies finds classical RL policies more consistently effective than Deep RL and RL adaptation delivering significant gains more often for guidance-related tasks (hints, [[feedback|משוב]]) than for content scheduling — evidence that how an ITS adapts scaffolding matters as much as which algorithm it uses.
 
 שני מחקרים חדשים בודקים מי שולט בתזמון העזרה, ואף אחד מהם לא מוצא ניצחון פשוט. בניסוי מבוקר עם 90 תלמידים, יזימה פרואקטיבית של החונך לא הניבה רווח ממוצע על פני תמיכה ריאקטיבית (צמיחה של .14 מול .13 במיומנות CT בפסאודו-קוד, p = .81) והשתלבה באופן שלילי עם מיומנות ראשונית (β = −0.48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). מדיניות למידת-חיזוק שקבעה מתי תלמידים יכולים לפתוח LLM קיבלה 5.11 במבחן סיכום ללא עזרה מול 4.03 עם גישה בלתי מוגבלת (t(71) = 2.51, p = .014, d = 0.59) ולא השתנתה באופן מובהק לעומת מצב ללא גישה כלל ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
+
+**אומדני שליטה יורשים כל מה שהמודל משמיט.** עקיבה בייסיאנית אחר ידע על שנתיים של יומני MATHia מ-8,549 תלמידים עקבה אחר פער אמיתי בשליטה בתשובה ראשונה בין קוראים מתפתחים לכאלה שאינם, .687 מול .776, וחזה פער בקירוב זהה ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar ואח', 2026]]). מדדי הוגנות מצטברים נראו מתונים, עם שוויון סטטיסטי של −0.077, אך מיומנויות בודדות כמו החלת חזקות הפיקו פערי חיזוי של 26%. מודל העקיבה אחר ידע לא יצר את הנחיתות; הוא שיחזר קושי בקריאה שלא מידל אף פעם, וזה מספיק כדי שהרצף התרגולי יהיה שגוי עבור אותם תלמידים.
 
 ## תפיסות מוטעות נפוצות
 

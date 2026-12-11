@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 自動問題生成
 created: "2026-10-10T22:09:46-04:00"
-updated: "2026-11-29T15:58:33-05:00"
+updated: "2026-12-10T20:18:12-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -67,12 +67,16 @@ AQGにおける中心的な課題は**品質管理**です。
 
 - **ハルシネーションのリスク：** LLMは事実として誤った問題を生成しえます。[[generate-then-validate-question-gen|Generate-Then-Validate]]は、専用の検証フェーズがこれを大幅に減らすことを示しており、[[hallucination-risk|ハルシネーションのリスク]]は全体を通じて認識されている懸念事項です。
 - **概念の抽出こそが本当のボトルネックである：** [[cassano-llm-mcq-video-transcripts-2026|Cassano 他（2026）]]では、生成された 15 項目（5.84%）が完全に誤りと評定され、そのすべてが問題の作成ではなく、先行する概念抽出の段階に由来していました。したがって、生成の前に概念リストを見直せば、損害の大半を捉えられます。
+- **妨害選択肢の質は、繰り返し現れる弱い次元である。** 8つの生成構成から得たカザフ語の48項目を通じて、専門家は妨害選択肢を最も低く評定し（5段階中 M = 2.93）、プロンプトの言語による評定の差が最も大きいのは妨害選択肢であり、その評定は参加者の明瞭さとほとんど連動しませんでした（r = 0.339）（[[orynbekova-llm-mcq-kazakh-evaluation-2026|Orynbekova 他（2026）]]）。
 - **難易度の調整：** 生成された問題は適切な難易度に調整される必要があります。[[llm-difficulty-calibration-programming-exams-2026|難易度調整の研究]]は、AIの難易度推定が生徒の成績と強く相関すること（例：rho ≈ −0.87）を示し、より良い項目選択を可能にしますが、高リスクな[[ai-misuse-learning-harm|誤用]]には警戒が必要です。[[razavi-powers-item-difficulty-llm-2026|Razavi and Powers（2026）]]はこれをK-5の数学と読解の項目（N = 5170）に拡張し、ラッシュIRTモデルの下で調整を行いました。GPT-4oのゼロショット難易度評価は真の難易度と中程度から強度の相関を示しました（数学で r = 0.83、読解で r = 0.81）が、学年によって異なりました。一方、特徴量ベースのアプローチ——LLMが抽出した認知的・言語的特徴量を木ベースモデルに入力するもの——では、最大で r = 0.87 の相関に達しました。この研究の構造化された特徴量抽出（例：統語的な複雑さ、[[cognitive-offloading|認知的負荷]]、妨害選択肢の巧妙さ）と、実践的な7ステップのワークフローは、生成項目を調整する際の手本となりますが、低学年での範囲制限に関する知見と一般化に関する注意事項は、高リスクな使用に対する警告となっています。こうした切り離しはメタデータに固有でありえます。10 週間のデータサイエンス研究では、生成された難易度ラベルがモデル自身の[[bloom-taxonomy|ブルーム]]の水準をほぼ完全に追跡する一方、学生の成績とは無関係のままでした（[[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]）。
 
 - **大規模な学生の知覚に関するエビデンス：** [[johnson-student-ratings-automatically-generated-questions-2025|Johnson et al.（2025）]]は、VitalSource Bookshelf電子リーダーのCoachMe練習機能における、自動生成された穴埋め項目に関する5,214,211件の学生・問題セッションを分析しました。
 評価はまれで——1,000セッションあたり3.31件の高評価と2.00件の低評価——低評価は、文の重要度（オッズ比2.38）、解答の重要度（1.64）、解答の品詞といった生成器が制御する特徴と連動していた一方、高評価のモデルはほぼ空でした。2つの重要度変数にしきい値を設けることで、低評価率は1,000セッションあたり約1.62件まで下がり、学生のエンドユーザー評価が生成の調整に使える実用的な品質信号になることが示されます。
 
 - 平均的な心理測定学的な同等性は、項目単位での不足を覆い隠しえます。医学教育に関する153の報告を対象とした[[meta-analysis-systematic-review|スコーピングレビュー]]では、AIによる項目生成が人間の難易度や識別力と一致することもありましたが、ある生理学の比較試験では、ChatGPTの項目40個中9個だけがすべての理想的な基準を満たし、教員の項目では40個中19個が満たしていました（[[genai-medical-education-transformation-review-2026|Zhao et al.（2026）]]）。
+
+反復的な洗練に関する最大規模の実地試験は、逆の方向を示します。91の大学のクラスにわたって、生成・判定・修正のループで作られた項目は、2パラメータの項目応答モデルの下で、難易度と識別力の両方において専門家が作成したAP統計の問題と一致しましたが、AIの項目はやや易しめでした（[[assessing-quality-ai-generated-exams-field-2025|Isley 他（2025）]]）。試験レベルでの同等性は——あるコースでそれが欠けていたのと同じく——パイプラインと、それに与えられた教員の教材の性質です。
+
 - **本番試験における見分けがつきにくさと、レビューが実際に除去するもの：** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al.（2026）]]は、AI生成の多肢選択問題30問と国家ライセンス試験の多肢選択問題30問を、119人の5年生[[medical-education|医学部生]]が受ける評価対象のタブレット試験に組み込み、AI項目はコース自身の教材からChatGPT-4oとGemini 1.5 Proによって起草され、専門家パネルが82%を採用し18.2%を問題ありとして除外しました。生徒の出所の推定は2種類の項目間で差がなく、項目の難易度、妨害選択肢の分布、カリキュラムとの整合性の認識は統計的に区別できませんでした。これは品質の結果ではなく*見分けがつきにくさ*の結果であり、著者らがこのワークフローの利点を、教員の労力を作成からレビューへ移すものであって、除去するものではないと述べている理由です。一つの探索的な差は残りました。Geminiの項目はライセンス試験の項目より難しく（p = 0.028）、ChatGPTの項目はそうではありませんでした（p = 0.984）。
 - **課題依存性：** 生成の信頼性は項目の種類によって異なります。[[cong-confidence-asag-2026|短答問題の採点]]と[[self-referential-l2-writing-llm-assessment|分析的作文評価]]は、自由記述や作文の項目は、構造化された項目よりも生成も採点も確実に行うのが難しいことを示しています。
 - **認知的品質：** [[llm-educational-question-cognitive-depth|認知的深さの評価]]は、生成された項目が高次の成果を意識して設計しない限り、低次の思考に偏りうることを示しています。

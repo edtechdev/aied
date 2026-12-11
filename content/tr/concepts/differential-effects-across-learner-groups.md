@@ -1,7 +1,7 @@
 ---
 title: Öğrenen Grupları Arasındaki Farklı Etkiler
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-10T23:45:57-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 
 ## Giriş
 
-“YZ, *bu tür* bir öğrenci için işe yarıyor mu?” sorusunun içinde iki soru gizlidir. Birincisi etkilerle ilgilidir: bir aracın farklı gruplar için farklı çıktılar üretip üretmediği. İkincisi kullanımla ilgilidir: farklı grupların aynı aracı farklı biçimde benimsemesi, erişmesi ya da onunla etkileşime girmesi; bu, hiçbir farklı etki olmadan çıktıları şekillendirebilir. İki soru da grup grup yanıtlanır ve literatür bazı yerlerde açıkça kısa kalır.
+“YZ, *bu tür* bir öğrenci için işe yarıyor mu?” sorusunun içinde iki soru gizlidir. Birincisi etkilerle ilgilidir: bir aracın farklı gruplar için farklı çıktılar üretip üretmediği. İkincisi kullanımla ilgilidir: farklı grupların aynı aracı farklı biçimde benimsemesi, erişmesi ya da onunla etkileşime girmesi; bu, hiçbir farklı etki olmadan çıktıları şekillendirebilir. İki soru da grup düzeyinde yanıtlanır ve literatür bazı yerlerde açıkça kısa kalır.
 
 Komşularının tekrarı olmak kasıtlı biçimde değildir. [[equity-in-ai-education|Eğitimde YZ’de Eşitlik]] normatif ve yapısal çerçeveyi taşır — erişim, temsil ve çıktı eşitliği ve eğitimde YZ’nin *ne yapması gerektiğine* dair sav. [[inclusive-learning|Kapsayıcı Öğrenme]], [[universal-design-for-learning|Evrensel Öğrenme Tasarımı]] dâhil tasarım çerçevesini taşır. [[digital-divide|Dijital Uçurum]] erişim ve beceri katmanlarını kapsar. [[neurodiversity|Nöroçeşitlilik]], [[special-education|Özel Eğitim]], [[accessibility|erişilebilirlik]] ve [[multilingual-learning|Çok Dilli Öğrenme]] tek gruplara derinlemesine iner. Bu sayfada kalan, gruplar arası kanıt haritası ve değerlendirme sorusudur: bu etkiler nasıl tahmin edilir, hangi gruplar hiç incelenir ve bir grup düzeyindeki bulgu size ne yapma yetkisi verir.
 
@@ -59,6 +59,8 @@ Komşularının tekrarı olmak kasıtlı biçimde değildir. [[equity-in-ai-educ
 **Alt grup analizleri genellikle soruyu yanıtlamak için fazla küçüktür.** [[ai-tutoring-micro-rct-gcse-science-2026|GCSE fen mikro-RCT’si]] olağanüstü biçimde açıktır: uygulama–durum etkileşimi 0,57 puan olmuştur (%95 GA −2,25 ila 3,39), tabakalandırılmış tahminler bir grup için g = 0,28 (%95 GA −0,04 ila 0,59), diğer grup için g = 0,35 (%95 GA 0,18 ila 0,52) olarak verilmiştir. Sıfırı kapsayan bir alt grup aralığı, sınıf genelinde bir kuralın değil, yerel bir pilotun sorusudur.
 
 **Ortalama iyileşirken dağılım yarılabilir.** [[li-visual-ai-equity-tension-2026|Li ve ark. (2026)]], yapılandırılmış bir görsel YZ ders yardımcısının kullanılabilirlik ve algılanan etkililik açısından bir metin sohbet robotundan daha yüksek puan aldığını, ancak aynı verilerin daha önce sohbet robotlarıyla rahatsız edici deneyim yaşamış öğrenenlerden ve dizüstü bilgisayar yerine tablet ya da telefonla çalışanlardan daha düşük değerlendirmeler gösterdiğini bulmuştur.
+
+Öğrenen grubu arasındaki bir farkın büyüklüğü, hangi katılım boyutunun ölçüldüğüne bağlıdır. 412 öğrenciden çıkarılan üç gizil kişilik profili, bilişsel, davranışsal ve duygusal [[student-engagement|katılım]] üzerinde aynı sırayla dizilmiş, ancak uçlar arasındaki mesafe davranışta en geniş (−1,32 ile 0,39 standartlaştırılmış ortalama, genel χ² = 211,70), bilişte ise en dar (−0,91 ile 0,29, χ² = 75,99) olmuştur. Dolayısıyla bir alt grup karşıtlığı, seçilen ölçme aracına göre büyük ya da orta görünür; bu da katılımı farklı biçimde işlevselleştiren çalışmalar arasında fark büyüklüklerini karşılaştırılamaz kılar ve boyutu analizin bir ayrıntısı değil iddianın bir parçası yapar ([[xia-personality-profiles-ai-engagement-2026|Xia ve ark., 2026]]).
 
 **Demografik nitelikler genellikle benzetilir.** Gerçek öğrenen demografik verileri nadiren model girdilerine bağlanır, bu nedenle denetimler yerine kişilikler sağlar. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto ve Hovy (2026)]], model varsayılanı, açık kişilik ve örtük geçmiş koşulları altında üç eğitim görevi boyunca altı talimata göre ayarlanmış model çalıştırmış — 192.480 çıkarım çağrısı — ve hem açık kişiliklerin hem *örtük* konuşma geçmişlerinin model davranışını değiştirdiğini bulmuştur. Ayrımları saklanmaya değerdir: öğrenen farklılıklarının farkında olmak istenebilir (bir öğrenenin ana diline göre geri bildirimi ayarlamak), aynı duyarlılık ise özdeş çalışmanın yargısını kaydırdığında bir zarardır.
 
@@ -99,6 +101,7 @@ Buradaki cinsiyet araştırması, araçların öğrencilere farklı davranıp da
 - **Tek eksenli bir düzeltme bir grubu daha kötü durumda bırakabilir:** “Bilinmeyen Cinsiyet” kategorisine indirgenen cinsiyet çeşitli öğrenciler, her adalet yöntemi altında en düşük gerçek pozitif oranlarına sahip olmuş ve hiçbir tek eksenli yöntem onların muamelesini iyileştirmemiştir — bir ders yardımcısı yerine öngörücü bir erken uyarı modelinin içinde, yukarıda belirtilen grup etiketi çeşitliliği ([[fairness-theatre-early-warning-systems-2026|McConvey ve ark. (2026)]]).
 
 Düşük riskli YZ okuryazarlığı etkinliklerinden oluşan bir dönem, farklı gruplar için güveni farklı biçimde hareket ettirebilir. [[petricini-ai-literacy-communication-equity-2026|Petricini ve Cruz (2026)]], eşzamansız bir konuşma dersinin 2. ila 11. haftaları arasına on etkinlik yerleştirmiş ve 200 kayıtlı öğrenciden 133 kullanılabilir yanıtı analiz etmiştir; algılanan yeterlilik genel olarak düşmüştür, 1–7 ölçeğinde 5,63’ten 5,12’ye, ve düşüş eşit değildi. Kadın olarak tanımlayan öğrenciler iki yeterlilik maddesinde önemli ön-son düşüşü gösterirken, erkek olarak tanımlayan öğrenciler bir maddede düşmüş ve dersin değeriyle ilgili kazanç sağlamış; erkek olarak tanımlayan öğrenciler ayrıca son testte dersteki yeni bir aracı kullanma konusunda kendilerini daha yüksek değerlendirmiştir (p = ,02). Aynı müdahale, beyaz olarak tanımlayan öğrencilere üç baskı ve gerginlik maddesinin tamamında önemli bir düşüş getirmiştir; performans kaygısı 2,67’den 1,90’a düşmüştür; diğer ırksal, etnik ya da miras kimliklerine sahip öğrenciler ise bunların hiçbirinde önemli bir değişiklik göstermemiştir.
+- **Geri bildirim yalnızca metni değil yazarı da konumlandırır.** 250.368 geri bildirim aralığı çiftinin aralık düzeyinde denetimi ([[gender-agentic-writer-llm-feedback-2026|Du ve Cukurova, 2026]]), kadın profilinin GPT-4o-mini'den daha fazla görev düzeyinde yargı ve daha az süreç düzeyinde rehberlik aldığını bulmuştur; bu kayma, tüm yanıt puanlarında görünmez ve geri bildirim modülü sabit tutulduğunda tersine döner.
 
 ## Irk, etnik köken ve azınlıkta kalmış öğrenciler
 
@@ -116,11 +119,14 @@ Bu başlık makale sayısı olarak küçük, mekanizma olarak güçlüdür; çü
 - **Yetişkin öğrenenler ayrı bir tasarım durumudur**, K-12 çalışmalarından ziyade [[adult-learning|Yetişkin Öğrenme]] ve andragoji literatürü tarafından kapsanır.
 - **Erişim hâlâ diğer her şeyi belirler:** bkz. [[digital-divide|Dijital Uçurum]] ve [[access-not-enough-ai-tutoring-2026|YZ ders desteğine erişimin]], [[pedagogy|pedagojik]] bütünleştirme olmadan yeterli olmadığı bulgusu.
 
+- Eğitim düzeyi, bu haritanın henüz taşımadığı bir farklılık eksenidir. GenAI yazma araştırmasındaki üniversite örneklemleri genellikle kazanç bildirirken, Hong Kong'da 100 Orta Bir öğrencisiyle yapılan iki aylık bir deneme, aşamaya uygun bir sohbet robotunun işlenmiş örnekler ve grup çalışması kullanan bir süreç talimatı kontrolüyle eşit düzeyde ve ilk denemede onun gerisinde kaldığını bulmuştur (15,93'e karşı 16,23 ve 13,87'ye karşı 16,61). Yazarlar bu karşıtlığı [[self-regulated-learning|öz düzenlemeli öğrenmede]] ve araç kullanımında olgunluk olarak okur; bu da düzeyi, tek bir öğrencinin sonucunu öngören demografik bir kategori değil, öğrenen başına sınanabilir bir düzenleyici kapasite hipotezi yapar ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau ve ark., 2026]]).
+
 ## Disipliner geçmiş
 
 Disipliner geçmiş, bir başka farklılık eksenidir: aynı araç yararını öğrenci demografisi üzerinden değil, alanlar arasında eşit olmayan biçimde dağıtabilir.
 
-- **Bir araç bir disiplini katılıma çekebilir, diğerini bağlılıktan çıkarabilir.** Karma disiplinli ekiplerde 130 lisans öğrencisiyle iki haftalık bir yarı-deneyde, [[generative-ai|ChatGPT]] STEM öğrencileri için fiziksel [[student-engagement|katılımı]] yükseltmiş, STEM dışı öğrenciler için düşürmüştür (Q = 9,87, p < .05) ve ChatGPT olmadan yazılan notlar disipliner fikirlerin çeşitliliği ve bütünleşimi açısından daha yüksek puan almıştır ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu ve ark. (2026)]]).
+- **Bir araç bir disiplini katılıma çekebilir, diğerini bağlılıktan çıkarabilir.** Karma disiplinli ekiplerde 130 [[undergraduate-education|lisans öğrencisiyle]] iki haftalık bir yarı-deneyde, [[generative-ai|ChatGPT]] STEM öğrencileri için fiziksel [[student-engagement|katılımı]] yükseltmiş, STEM dışı öğrenciler için düşürmüştür (Q = 9,87, p < .05) ve ChatGPT olmadan yazılan notlar disipliner fikirlerin çeşitliliği ve bütünleşimi açısından daha yüksek puan almıştır ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu ve ark. (2026)]]).
+- **Akademik iz, yetenek değil.** 1.025 [[secondary-education|ortaöğretim]] öğrencisinden oluşan üç izli bir örneklemde, YZ tutumlarından algılanan yetkinliğe giden yol en güçlü Sosyal Bilimlerde (β = 0,611, %95 GA 0,518–0,697, R² = 0,374) ve en zayıf Teknolojide (β = 0,463, %95 GA 0,358–0,644, R² = 0,214) olmuştur. Genel Bilim ikisinin arasında yer almıştır (β = 0,488, %95 GA 0,410–0,564, R² = 0,238). Yalnızca Sosyal Bilimler–Genel Bilim farkı anlamlıdır (0,123, p = 0,041); yazarlar bu sıralamayı yetenekten çok müfredat maruziyeti olarak okur ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana ve ark. (2027)]]).
 
 ## Kanıtın eksik olduğu yerler
 

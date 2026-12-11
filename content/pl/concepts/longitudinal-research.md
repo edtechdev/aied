@@ -1,7 +1,7 @@
 ---
 title: Badania podłużne (Longitudinal Research)
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 research_method: [literature review]
@@ -16,7 +16,7 @@ ai_assist:
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
 created: "2026-12-01T22:20:52-05:00"
-updated: "2026-12-01T22:20:52-05:00"
+updated: "2026-12-10T22:18:31-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -42,7 +42,7 @@ Mocniejsze badania ustalają mniej, niż sugerują ich etykiety, a rodziny proje
 
 ## Zmiana wewnątrzosobowa a różnica międzyosobowa
 
-Rozróżnienie, które robi najwięcej pracy, przebiega między stabilną cechą a stanem specyficznym dla okazji. Xu (2026) trzykrotnie, w sześciotygodniowych odstępach, zmierzył [[feedback-literacy|umiejętność korzystania z informacji zwrotnej SI]] i [[student-engagement|zaangażowanie sprawcze]] u 480 chińskich studentów i zastosował model panelowy z losowym wyrazem wolnym oraz opóźnieniami krzyżowymi, aby rozdzielić oba poziomy. Korelacja stabilnej cechy wyniosła r = 0.315 (p < 0.001); wewnątrzosobowe ścieżki krzyżowe z opóźnieniem opowiadały inną historię o tym, który konstrukt poruszył się pierwszy. Bez tego rozdziału korelację przekrojową między obiema zmiennymi podano by jako dowód związku, a byłaby ona niejednoznaczna: osoby, które na ogół lepiej korzystają z informacji zwrotnej, mogą też być na ogół bardziej zaangażowane, choć żadna z tych właściwości nie zmienia drugiej.
+Rozróżnienie, które robi najwięcej pracy, przebiega między stabilną cechą a stanem specyficznym dla okazji. Xu (2026) trzykrotnie, w sześciotygodniowych odstępach, zmierzył [[feedback-literacy|umiejętność korzystania z informacji zwrotnej SI]] i [[student-engagement|zaangażowanie sprawcze]] u 480 chińskich [[undergraduate-education|studentów studiów licencjackich]] i zastosował model panelowy z losowym wyrazem wolnym oraz opóźnieniami krzyżowymi, aby rozdzielić oba poziomy. Korelacja stabilnej cechy wyniosła r = 0.315 (p < 0.001); wewnątrzosobowe ścieżki krzyżowe z opóźnieniem opowiadały inną historię o tym, który konstrukt poruszył się pierwszy. Bez tego rozdziału korelację przekrojową między obiema zmiennymi podano by jako dowód związku, a byłaby ona niejednoznaczna: osoby, które na ogół lepiej korzystają z informacji zwrotnej, mogą też być na ogół bardziej zaangażowane, choć żadna z tych właściwości nie zmienia drugiej.
 
 To jest zasadniczy wkład tego projektu. Większość pytań w tej literaturze (czy informacja zwrotna od SI buduje zaangażowanie, czy poleganie na niej eroduje samoregulację, czy korzystanie przewiduje dobrostan) to pytania o zmianę, a pojedynczy pomiar nie odpowie na pytanie o zmianę niezależnie od tego, jak duża jest próba.
 

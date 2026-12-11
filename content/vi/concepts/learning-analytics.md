@@ -1,7 +1,7 @@
 ---
 title: "Phân tích học tập (Learning Analytics)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-10T23:51:43-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ Hai tác tử lập trình được cho cùng dữ liệu khóa học và ba đ�
 
 Một bảng điều khiển hướng tới người học chỉ tốt bằng khả năng tiếp cận của nó: trong một nghiên cứu viết văn lớp 9 ở Hồng Kông, một bộ phân loại prompt đạt macro F1 là 0.757, khoảng một phần ba trong 46 học sinh mở ba bảng điều khiển mức dùng GenAI, và khác biệt giữa các nhóm về việc sao chép và [[prompt-engineering|đặt prompt]] định hướng học tập không đáng tin cậy ([[learning-analytics-genai-secondary-writing-2026|Fong và cộng sự (2026)]]).
 
-Phân tích có thể kiểm toán bài tập trước khi sinh viên gặp nó. Trong bốn nhóm thảo luận với 26 sinh viên đại học STEM, mức độ hữu ích được cảm nhận của một bảng thảo luận bám theo yêu cầu nhận thức của prompt chứ không phải nền tảng, đó là lý do phản ứng thiết kế là một bảng điều khiển cho giảng viên phân loại một prompt nháp và đề xuất chỉnh sửa ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner và Nugent, 2026]]). Việc phát hiện có điểm mù đối xứng: đối chiếu hơn 5,000 prompt với một ngân hàng 572 câu hỏi đã vượt ngưỡng tương đồng 75 ở 121 prompt, và đánh giá thủ công xác nhận 74 là tìm kiếm lời giải, nên việc sao chép nguyên văn thì thấy được còn diễn đạt lại thì không ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry và Dosse, 2026]]).
+Phân tích có thể kiểm toán bài tập trước khi sinh viên gặp nó. Trong bốn nhóm thảo luận với 26 sinh viên [[undergraduate-education|đại học]] STEM, mức độ hữu ích được cảm nhận của một bảng thảo luận bám theo yêu cầu nhận thức của prompt chứ không phải nền tảng, đó là lý do phản ứng thiết kế là một bảng điều khiển cho giảng viên phân loại một prompt nháp và đề xuất chỉnh sửa ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner và Nugent, 2026]]). Việc phát hiện có điểm mù đối xứng: đối chiếu hơn 5,000 prompt với một ngân hàng 572 câu hỏi đã vượt ngưỡng tương đồng 75 ở 121 prompt, và đánh giá thủ công xác nhận 74 là tìm kiếm lời giải, nên việc sao chép nguyên văn thì thấy được còn diễn đạt lại thì không ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry và Dosse, 2026]]).
 
 Một mã hóa tần suất dữ liệu [[qualitative-research|định tính]] là một điểm vào, không phải một phán quyết: trong một nghiên cứu mười người tham gia, một số giảng viên đọc các mã hóa tần suất như một cách tiếp cận hiệu quả trong khi những người khác cảnh báo chúng che khuất các phản hồi hiếm nhưng quan trọng, nên thiết kế giữ mọi góc nhìn tổng hợp liên kết ngược về văn bản nguyên văn của sinh viên ([[wordstream-glass-learning-analytics|Nguyen và cộng sự (2026)]]).
 
@@ -98,6 +98,8 @@ Một hướng bổ trợ nhắm vào chính việc *diễn giải* phân tích.
 - Một vết được thu thập để lấy phản hồi và một vết được thu thập để chấm điểm là những hành vi khác nhau: một khi người học biết một bản ghi có thể bị đánh giá, họ quản lý những gì nó thể hiện, nên nhật ký đo lường cách trình bày việc học nhiều như chính việc học ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins và Lindín Soriano (2026)]] phát hiện sinh viên kỳ vọng đội ngũ và cơ sở sẽ hành động dựa trên phân tích rủi ro nhiều hơn là họ kỳ vọng dùng cùng thông tin đó cho các quyết định của chính mình, chỉ ra một khoảng cách kỳ vọng trong phân tích được trình bày như hỗ trợ tự điều chỉnh.
+
+- **Phân tích hướng tới gia đình là một bài toán bên liên quan riêng.** Các hội thảo thiết kế và phỏng vấn với 16 học sinh trung học cơ sở và 10 người chăm sóc phát hiện các thanh mức thành thạo cung cấp ít hướng dẫn cho người chăm sóc trừ khi được gắn với một quyết định hỗ trợ cụ thể, trong khi học sinh muốn kiểm soát khi nào sự tham gia của người chăm sóc được kích hoạt ([[borchers-family-learning-analytics-homework-2026|Borchers và cộng sự, 2026]]). Cùng một tín hiệu tiến bộ vì thế hỗ trợ việc giám sát cho một thành viên gia đình và việc điều chỉnh mục tiêu cho thành viên kia, đó là một bài toán khả năng hành động chứ không phải một bài toán trực quan hóa.
 
 ## Phương pháp và phân tích mạng lưới
 
@@ -141,6 +143,8 @@ Thiết bị đo ở cấp quá trình là bước đi xuống tiếp theo của
 Bảng điều khiển và hệ thống cảnh báo sớm tập trung rủi ro [[automation-bias|thiên lệch tự động hóa]]: một cờ khẳng định một phán đoán mà một người có thể chấp nhận vì nó tồn tại chứ không phải vì nó đã được kiểm tra.
 
 Giữ các chỉ báo đa phương thức cố định và chỉ thêm một lời giải thích tường thuật đã nâng khả năng diễn giải của giáo viên trước khi vào nghề (η² = 0.166) và việc kiến tạo ý nghĩa (η² = 0.220), trong khi việc chuyển hóa thành hành động không thay đổi — tầng diễn giải, không phải dữ liệu, là nút thắt ([[liu-teaching-analytics-dashboard-2026|Liu và cộng sự, 2026]]).
+
+**Một bảng điều khiển thay đổi thực hành khi giáo viên có thể thay đổi bài làm của sinh viên.** Ba giáo viên toán trung học dùng cùng một bảng điều khiển tương tác trên cùng một nhiệm vụ và tuân theo cùng một trình tự mỗi lần — theo dõi một bài nộp, can thiệp, gợi mở phản tư — nhưng hướng tới những mục đích khác nhau: kiểm chứng tập thể, kiểm tra do sinh viên dẫn dắt, và thẩm định do giáo viên dẫn dắt ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]). Điều tách thực hành của họ khỏi phân tích thông thường là khả năng chỉnh sửa. Giáo viên có thể thay đổi bài nộp của một sinh viên, thêm một hình chữ nhật vào một hình vẽ nhằm thể hiện tính vuông, chiếu nó trở lại, và biến một màn trình bày lập luận của sinh viên thành một phản ví dụ mà cả lớp phải trả lời. Một lớp phân tích chỉ trực quan hóa lập luận để việc can thiệp lại cho những gì giáo viên có thể ứng biến.
 
 ## Những hiểu lầm phổ biến
 

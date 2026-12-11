@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:

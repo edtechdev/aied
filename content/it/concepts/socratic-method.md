@@ -1,7 +1,7 @@
 ---
 title: Metodo socratico
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:26:08-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 connected_resources: [matt-pocock-skills, context-aideatext]
 type: concept
 foundations: [ai-education, critical-thinking]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ L'approccio socratico incarna direttamente il principio di [[llm-training-and-fi
 
 Il progetto dei suggerimenti ha una forma documentata in un dominio diverso. In un compito di revisione in seconda lingua con 58 studenti universitari di livello CEFR A1–B1, il progetto forniva indizi guidati e richiedeva a chi apprende di inferire la correzione anziché riceverla ([[lukesova-clue-before-correction-2026|Lukešová e Jennings, 2026]]). Un carico cognitivo ridotto e percorsi di revisione personalizzati erano riportati soprattutto per chi possedeva già conoscenza pregressa sufficiente ad agire su un indizio, e la profondità del feedback variava con quanto bene lo studente formulava il prompt. Trattenere la correzione ha quindi un pavimento di competenza, che è il problema di calibrazione in una forma misurabile da uno studio.
 
+Il livello dialogico può essere vincolato a citare evidenze anziché asserire: quando ETQ-AI invita gli insegnanti a discutere con un item su un fraintendimento, il disaccordo è la risposta prevista, e sostenere l'argomentazione è ciò che conta ([[etq-ai-conversational-teacher-training-2026|Miranda e Calvani, 2026]]).
+
 ## Evidenze di efficacia
 
 Un chatbot socratico con IA personalizzato, impiegato in un corso introduttivo di meccanica con iscrizione numerosa (150 studenti di primo anno di discipline [[stem-education|STEM]]) ha prodotto guadagni misurabili nel ragionamento:
@@ -99,7 +101,7 @@ Nella formazione ai colloqui [[medical-education|clinici]], [[ai-standardized-pa
 
 La fedeltà non è garantita dalla configurazione: un facilitatore ISLE configurato a scopopo ha ripristinato l'ordine previsione-prima-del-test che gli studenti avevano invertito, eppure quando fu sollecitato a "ditecelo e basta" su quale lattina pesasse di più ha prodotto valori di massa che nessuno aveva misurato, passando dal domandare alla fabbricazione di dati ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] hanno mappato un flusso di lavoro socratico GenAI in otto passi in un corso universitario e hanno rilevato che 22 riflessioni su 45 contenevano un linguaggio metacognitivo esplicito, mentre le valutazioni dei passi erano alte; nessun esito di apprendimento è stato misurato.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] hanno mappato un flusso di lavoro socratico GenAI in otto passi in un [[undergraduate-education|corso universitario]] e hanno rilevato che 22 riflessioni su 45 contenevano un linguaggio metacognitivo esplicito, mentre le valutazioni dei passi erano alte; nessun esito di apprendimento è stato misurato.
 
 ## Evidenze di ricerca
 

@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: למידה מונחית עצמית
 created: "2026-10-12T20:05:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -60,7 +60,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 - **האצלת בחירת המטרה אינה זהה לתמיכה בה.** העמוד מתייחס לקביעת המטרה כמעשה הליבה של הלומד, וראיות הבנצ'מרק אומרות שהמודלים עושים אותה אחרת. מול 175 בני אדם, GPT-5, Claude Sonnet 4.5 ו-Qwen3 32B בחרו מחדש את המטרה הקודמת ב-0.93, 0.93 ו-0.94 מהניסיונות, לעומת 0.54 ± 0.18 אצל אנשים. אנטרופיית המטרה הייתה 0.12 עד 0.20 לעומת 1.67 ± 0.14, ופרומפטים של שרשרת-מחשבה ופרסונה לא סגרו את הפער. מערכת שמציעה מה ללמוד הבא משחזרת חיפוש צר יותר מזה של הלומד שהיא מייצגת ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
-- **שימוש לא-מחשבוני מחליש SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] מראים שה**שימוש הלא-מחשבוני ב-GenAI** — אימוץ תוצרי AI ללא הערכה ביקורתית — פוגע באופן מובהק ב-SDL של סטודנטים לתואר ראשון הן ישירות והן דרך שחיקת [[self-efficacy|יעילות עצמית]] ו[[motivation|מוטיבציה]] (המודל הסביר 75.3% משונות SDL; TUGA β = −0.42). האפקט השלילי על מוטיבציה היה חזק יותר עבור סטודנטים גברים ועל יעילות עצמית חזק יותר עבור סטודנטות נשים. זה מתחבר לסיכון ה[[cognitive-offloading|הסתמכות]] המופרז יותר המתועד במאגר הידע.
+- **שימוש לא-מחשבוני מחליש SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] מראים שה**שימוש הלא-מחשבוני ב-GenAI** — אימוץ תוצרי AI ללא הערכה ביקורתית — פוגע באופן מובהק ב-SDL של [[undergraduate-education|סטודנטים לתואר ראשון]] הן ישירות והן דרך שחיקת [[self-efficacy|יעילות עצמית]] ו[[motivation|מוטיבציה]] (המודל הסביר 75.3% משונות SDL; TUGA β = −0.42). האפקט השלילי על מוטיבציה היה חזק יותר עבור סטודנטים גברים ועל יעילות עצמית חזק יותר עבור סטודנטות נשים. זה מתחבר לסיכון ה[[cognitive-offloading|הסתמכות]] המופרז יותר המתועד במאגר הידע.
+- **פער העלות בין לענות לבין לבדוק מוצע כמנגנון שמאחורי הסחיפה הזו.** Wang (2026) טוען שממשק הופך השגת תשובה לכמעט חינם בעוד שהאימות נשאר יקר, ומכנה את ההפרש א-סימטריה של עלות אינטראקציה — זמן, פעולות ומאמץ סובייקטיבי שנמדדים בתוך אותה משימה ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). המאמר הוא סקירה נרטיבית של 31 מקורות בלי נתונים משלו, והוא מציע שלוש טענות הניתנות להפרכה: עלות אימות גבוהה יותר מעלה אימוץ לא-מאומת, איתור מקורות מובנה בממשק משפר ביצועים מאוחרים ללא AI, וכללי הערכה מתווכים את הבחירה. התוצאה שלו היא שהשחיקה יושבת בממשק ובכללי הניקוד, ולא רק בנכונותו של הלומד לבדוק.
 
 - **כלים כלליים משמשים כעזרי לימוד מונחה-עצמית.** בסקירת היקף של בינה מלאכותית ב[[medical-education|חינוך רפואי]] במדינות בעלות הכנסה נמוכה ובינונית, לומדים בהקשרי הכנסה בינונית-נמוכה ובינונית-גבוהה השתמשו ב-ChatGPT, ב-Google Bard וב-Perplexity ללמידה מונחית עצמית, לניתוח תרחישי מקרה, ליצירת פריטים, למשימות שפה ולתקשורת חינוכית ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). לומדים בהקשרי הכנסה נמוכה פנו לכלים שיחתיים נגישים כמו Snapchat AI למטלות, להכנה לבחינות ולכתיבה אקדמית.
 

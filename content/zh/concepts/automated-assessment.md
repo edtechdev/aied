@@ -1,7 +1,7 @@
 ---
 title: 自动化评估
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-10T17:46:24-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -13,7 +13,7 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **分维度一致性显示评分者无法察觉变化之处：**[[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0（Hasan 等，2026）]]把一个 LLM 评判器与全部人类评分来源——标准化病人和第三方评分者——的共识做了校验，在三维度临床沟通量表上，仅凭转录文本就达到 Pearson 0.759 与 ICC(A,1) 0.746，落在单个人类评分者的分布范围之内而非之外。其最弱的维度是 Be Explicit（各候选评判器的相关性为 0.414–0.598），而这恰恰是唯一一个分数在两次接触间没有可测量变化的维度（Δ = 0.014，p = 0.1204）——因此分维度一致性可以提前指示自动评分者无法体现改进的维度。
 
 - **仅凭转录文本的评分同样可能失败。** 与上文所报告的转录文本一致性相对，[[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo 等（2026）]]发现了相反的结果：一个 LLM 仅凭转录文本为 28 名麻醉科住院医师的术前访视评分，与专家的一致性在 PGY-1 上为组内相关系数 0.36、在 PGY-3 上为 −0.46，且一致性界限很宽。
+- **提取错误与评分错误需要分开记账。** 三个多模态模型直接为 48 份手写编程脚本评分，与讲师高度一致。而一个先把笔迹提取为文本的两阶段流水线只呈中等一致：13% 的答案在提取后为空或被错配到其他小题，排除这些失败后其绝对一致性从 0.56 升至 0.92（[[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury 等，2026]]）。实践上的教训是，单一的评分准确率数字掩盖了是哪一阶段失败，而独立流水线之间的分歧可以把受影响的脚本转给人工处理。
 ### 置信感知评估
 
 自动化评估内的一个核心设计目标是**置信感知**：人工智能评估系统在给出分数的同时报告校准后的不确定性，而不是发出一个毫无限定的单一预测。置信感知的评分器不仅产出一个分数或分类，还会表明自己有多确定，使低置信度的个案可以被标记出来交由人工复核，并让用户校准他们对系统的[[trust|信任]]。这是负责任的自动化评估的核心，并与[[psychometrically-aware-ai|具备心理测量意识的 AI]]和[[trust-calibration|信任校准]]紧密相连。

@@ -1,7 +1,7 @@
 ---
 title: "Toplayıcı Değerlendirme"
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-29T14:00:44-05:00"
+updated: "2026-12-11T00:07:16-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -62,12 +62,18 @@ Araştırma, üretici YZ'nin toplayıcı değerlendirme manzarasını iki yönde
 
 Araştırmadaki temel tema şudur: **toplayıcı biçim, YZ direncini belirler** — bir görev canlı, yüz yüze ve bireysel olarak araştırılmış performans ne kadar gerektirirse, öğrencilerin kendi öğrenmelerinin yerine YZ ikame etmeleri o kadar zorlaşır.
 
+Aktarılabilirlik, maddenin zorluğunun değil yanıtın bir özelliğidir. Bir modelin tek başına yanıtladığı madde, ona danışan öğrenci için bir sorundur; yanıtı bir sınıf kanalına gönderilebilen bir madde ise kayıtlı herkes için sorundur, çünkü dolaşan model değil yanıttır ve bu, bir öğrencinin kısayolunu sınıf için bir [[academic-integrity|dürüstlük]] sorununa dönüştürür. Wood, bir ders [[social-norms-ai-use|sohbet sunucusunda]] paylaşım yapan bir ya da iki katılımcının bir sınıfın tavanını belirlemeye yettiğini ve ücretsiz modelin kendi PHIL 007 maddelerini C- ile C+ arasında geçtiğini savunur ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
+Kitapsız bir sınav, asistanı oturumdan çıkarır, hazırlıktan değil. Üçüncü sınıf bir immünoloji dersinde bir kohort, final notunun %20’sini oluşturan kitapsız bir sınavdan önce Copilot ile yapılandırılmış tekrar soruları üzerinde çalışmaya teşvik edildi; 2. Test ortalamaları teşvik olmadan 20 üzerinden 14,31, teşvikle 14,60 oldu ve anlamlı biçimde farklılaşmadı. Masada asistan bulunmadığı için karşılaştırma ikameyi değil tekrarı ilgilendirir ve not, o oturumdaki yardımsız performansı belgelerken arkasındaki öğrenmenin nasıl üretildiğini göstermez ([[assessment-validity|değerlendirme geçerliliği]]) ([[zhang-closed-book-test-preparation-genai-2026|Zhang ve ark., 2026]]).
+
 YZ’ye dirençli biçimler notu savunur ama onu yeniden düşünmez: gözetimli sınavlar ve sözlü sınavlar mevcut değerleri ve uygulamaları istikrara kavuşturur, bu nedenle reform transkriptte durur, notun temsil ettiklerinde durmaz ([[nieminen-grading-assessment-reform-2026|Nieminen ve ark. (2026)]]).
 
-- **[[oral-assessment|Sözlü sınavlar]] ve değerlendirmeler.** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]], sözlü sınavın düşük teknolojili, doğal olarak YZ'ye dirençli bir toplayıcı biçim olduğunu savunur: gerçek zamanlı, etkileşimli diyaloğu anlamayı, [[critical-thinking|critical thinking]] ve akıl yürütmeyi test eder, ezberden değil; öğrencilerin YZ kullanarak yanıt üretmesini ve ezberlemesini engeller ve mesleki uygulamayı yansıtır. [[socratic-tests-conversational-assessment|Socratic tests]] ve [[code-review-genai-cs1|code-review interviews]] bunu dinamik, konuşmaya dayalı ve görüşme temelli toplayıcı değerlendirmeye uzatır.
-- **Kitapsız, gözetimli, yardımsız ölçütler.** [[generative-ai-reduced-study-time-math|Evidence]] ve [[stromberg-generative-ai-learning-penalty-secondary-2026|large-scale field data]], öğrenciler YZ kullandığında şişirilmiş ödev veya ev işi değil, gözetimli kitapsız sınavların gerçek öğrenmenin güvenilir sinyali olduğunu gösterir. [[responsible-assessment-ai-era-stanford-2026|Responsible assessment]] çerçeveleri, bu yardımsız ölçütleri geçerlilik odaklı bir yeniden tasarım içinde gömer. Sınavlar çevrimiçi kaldığında, [[remote-proctoring|remote proctoring]] bu rolü üstlenir ve otomatik gözetimin iki incelemesi, tespit kazançlarının yanı sıra gizlilik ve [[bias-mitigation|fairness]] kaygıları bulur ([[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra, 2026]], [[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]).
+- **[[oral-assessment|Sözlü sınavlar]] ve değerlendirmeler.** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]], sözlü sınavın düşük teknolojili, doğal olarak YZ'ye dirençli bir toplayıcı biçim olduğunu savunur: gerçek zamanlı, etkileşimli diyaloğu anlamayı, [[critical-thinking|eleştirel düşünme]] ve akıl yürütmeyi test eder, ezberden değil; öğrencilerin YZ kullanarak yanıt üretmesini ve ezberlemesini engeller ve mesleki uygulamayı yansıtır. [[socratic-tests-conversational-assessment|Socratic tests]] ve [[code-review-genai-cs1|code-review interviews]] bunu dinamik, konuşmaya dayalı ve görüşme temelli toplayıcı değerlendirmeye uzatır.
+- **Kitapsız, gözetimli, yardımsız ölçütler.** [[generative-ai-reduced-study-time-math|Kanıt]] ve [[stromberg-generative-ai-learning-penalty-secondary-2026|geniş ölçekli saha verisi]], öğrenciler YZ kullandığında şişirilmiş ödev veya ev işi değil, gözetimli kitapsız sınavların gerçek öğrenmenin güvenilir sinyali olduğunu gösterir. [[responsible-assessment-ai-era-stanford-2026|Sorumlu değerlendirme]] çerçeveleri, bu yardımsız ölçütleri geçerlilik odaklı bir yeniden tasarım içinde gömer. Sınavlar çevrimiçi kaldığında, [[remote-proctoring|uzaktan gözetim]] bu rolü üstlenir ve otomatik gözetimin iki incelemesi, tespit kazançlarının yanı sıra gizlilik ve [[bias-mitigation|adalet]] kaygıları bulur ([[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra, 2026]], [[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]).
 
 - **Korumasız bir görevi onaylayan bir ikizle eşleştirin.** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]], YZ'ye karşı korumasız bir görevi öğrenme değeri için korur ama aynı sonuçları değerlendiren ikinci bir görevle eşler; notu onaylayıcı bir eşik veya ağırlıklandırma aracılığıyla karşılıklı bağımlı kılar, böylece ikiz sonucu sertifikalar.
+
+- Konuşmaya dayalı sınavcı toplayıcı rolde de denenmiştir ve onu çalıştırmak onu sınamakla aynı şey değildir. Pratik diyalogları yürüten ders temelli bot, sınav maddeleri çıkarılmış rubrikten on beş soruluk bir deneme sınavına girmiş; yalnızca altı öğrenci resmi sınavdan sonra, hiçbir sonuç doğurmadan ve performanstan bağımsız olarak 50 euroluk bir hediye çekiyle katılmıştır. O oturumdan insan puanlamalı puanlar sınavla ρ = −0,14 düzeyinde korelasyon gösterdi — altı vakanın iki yönde orta düzey bir ilişkiden ayırt edemediği bir sıfır sonuç. Bu, sıfır riskte fizibilite ve sıra uyumudur, kayda geçen bir not değil ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji ve ark., 2026]]).
 
 ## Yüksek getirili ve standart toplayıcı değerlendirme
 
@@ -85,7 +91,7 @@ Değerlendirme literatürü, tutarlı biçimde [[assessment|değerlendirme]] de�
 
 - Puanlama hatası ayrıca nota bağımlıdır: 32 halk sağlığı sınavı gönderimi üzerinden, LLM'ler ölçeğin uçlarından kaçındı — hızlı kipte hiç E veya F görülmedi — en iyi model insan notuyla tam olarak %50,0'de ve ±1 not aralığında %90,6'da eşleşti ([[llm-grading-assistants-public-health-2026|Brevik et al. (2026)]]).
 - **YZ ayrıca sınav üretebilir:** YZ destekli sınav ve görev üretimi, kendi başına kalite değerlendirmesi gerektiren yeni ortaya çıkan bir toplayıcı tasarım uygulamasıdır.
-- **Yalnızca biçimi değil, puanlamanın amacını yeniden düşünün.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]], yüzeysel ve parçalı öğrenmeyi teşvik eden, öğrencilere az denetim veya şeffaflık veren, içsel [[motivation|motivasyon]] zedelenen, stresi ve [[well-being|anxiety]] besleyen ve gerçek dünya uygulamasından ziyade büyük ölçüde hatırlamayı değerlendirirken eşitsizlikleri sürdüren geleneksel toplayıcı, norm referanslı puanlamayı eleştirir; yeniden değerlendirmeyi, [[mastery-learning|standards-based grading]] ve puan vermemeyi, toplayıcı ağırlıklı uygulamayı yumuşatabilecek puanlama odaklı yenilikler olarak konumlandırır; bunların [[business-education|yönetim eğitiminde]] normatif engeller — eğriye göre puanlama, dışsallaşan sinyalleme (sıralamalar, stajlar, akreditasyon) ve öğrencilerin araçsal zihniyeti — nedeniyle marjinal kaldığını kabul eder ve kurumsal destekle kademeli denemeler önerir.
+- **Yalnızca biçimi değil, puanlamanın amacını yeniden düşünün.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]], yüzeysel ve parçalı öğrenmeyi teşvik eden, öğrencilere az denetim veya şeffaflık veren, içsel [[motivation|motivasyon]] zedelenen, stresi ve [[well-being|kaygı]] besleyen ve gerçek dünya uygulamasından ziyade büyük ölçüde hatırlamayı değerlendirirken eşitsizlikleri sürdüren geleneksel toplayıcı, norm referanslı puanlamayı eleştirir; yeniden değerlendirmeyi, [[mastery-learning|standartlara dayalı puanlama]] ve puan vermemeyi, toplayıcı ağırlıklı uygulamayı yumuşatabilecek puanlama odaklı yenilikler olarak konumlandırır; bunların [[business-education|yönetim eğitiminde]] normatif engeller — eğriye göre puanlama, dışsallaşan sinyalleme (sıralamalar, stajlar, akreditasyon) ve öğrencilerin araçsal [[mindset|zihniyeti]] — nedeniyle marjinal kaldığını kabul eder ve kurumsal destekle kademeli denemeler önerir.
 
 ## Yaygın yanlış anlamalar
 

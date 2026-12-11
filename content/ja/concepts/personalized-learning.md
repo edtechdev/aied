@@ -1,7 +1,7 @@
 ---
 title: パーソナライズド・ラーニング（個別最適化学習）
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:53:51-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -110,6 +110,8 @@ Bernstein と Sibia（2026）は、興味のパーソナライズと専門性の
 パーソナライズは、3つの学習者変数を一つのパイプラインにまとめて、実際の第二言語プラットフォーム上で組み立てることもできます。[[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi ら（2026）]]は、7,346 名の学習者の NedBox ログ上で、選好、熟達度、エンゲージメントのモデルを組み合わせています。
 彼らは軽量な EASE 推薦器（AUROC 0.955）で教材を順位づけ、上位 10 件を DeepIRT の熟達度推定で再順位づけし（最良 MCC 0.34）、生存フォレストが高いドロップアウト・リスクと判定した項目を除外します（C-index 0.662）。
 各学習者の入口難易度は、正答の予測確率が 0.75 に最も近い水準に設定されます。
+
+パーソナライズ・システムが読み取る選好は、それ自身が生み出したものでありうる。61名の工学専攻学生を対象とした二つの実験室実験では、類似した推薦への選好が、参加者が実際に提示されたものと対応していました。精度のないコホートでは中央値4.5だったのに対し、正確に順位づけされた二つのコホートではいずれも6.0でした。選好の質問をタスクの後ではなく前に置くと、これも動きました。15人と16人のコホートで3.0対6.0です。述べられた選好に適応する[[recommender-systems-and-learning-paths|推薦器]]は、部分的には、それ自身が作った露出に適合しているのです（[[songer-choice-diversity-educational-recommender-systems-2024|SongerとYamamoto（2024年）]]）。
 
 **生成 AI は学習スタイルの問いを再び開いたが、決着はつけていない。** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela and Kodagoda (2026)]] は、生成 AI を VARK、Kolb、Felder-Silverman、Honey & Mumford に対応づけた 41 件の研究をレビューし、その価値は固定的なスタイルの選好に合わせることではなく、マルチモーダルな柔軟性——同じ内容を複数の形式で同時に提供すること——にあると見出しました。このレビューはまた、学習スタイル理論には堅牢な実証的証拠が欠けているという長年の批判も記録しています。
 

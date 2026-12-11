@@ -1,7 +1,7 @@
 ---
 title: Laboratorios virtuales y remotos
 created: "2026-12-01T17:45:00-05:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-10T17:56:05-05:00"
 type: concept
 pedagogy: [experiential-learning, active-learning]
 technology: [simulation, virtual-and-augmented-reality, llm]
@@ -10,7 +10,7 @@ audience: [instructors, curriculum designers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/virtual-labs
-source_updated: "2026-12-05T05:55:00-05:00"
+source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,7 @@ El trabajo de laboratorio es donde la educación científica conserva su pretens
 
 La distinción no es pedante. En un laboratorio remoto la medición es real, la muestra se consume y el equipamiento puede atascarse; lo que falta es la presencia física. En un laboratorio virtual nada puede atascarse, lo que elimina tanto la frustración como la lección. Leer la evidencia como si «laboratorio en línea» fuera un único tratamiento es cómo se equivoca una decisión curricular.
 
-## Tres arreglos, y dónde encajan los gemelos digitales
+## Tres arreglos, dos variantes y dónde encajan los gemelos digitales
 
 El laboratorio físico ofrece contacto no mediado con la materia, y su valor didáctico está unido a ese contacto: la calibración, la contaminación, una lectura que no se estabiliza. El laboratorio remoto conserva el aparato y elimina la sala, y por eso el mismo equipo puede servir a una escuela rural, a un segundo campus y a un estudiante que no puede desplazarse. El laboratorio virtual no conserva ninguno de los dos y a cambio se vuelve infinitamente repetible, inspeccionable y barato.
 

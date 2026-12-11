@@ -7,8 +7,8 @@ pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T12:46:38-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T21:42:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -52,6 +52,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ### الذكاء الاصطناعي والمحاكاة
 
 - **بيئات مقودة بالذكاء الاصطناعي:** تُعدّل المحاكاة التكيفية الصعوبة والسيناريوهات وفقًا لحالة المتعلم، مرتبطةً بـ[[adaptive-learning|التعلّم التكيفي]] والتدريب القائم على [[reinforcement-learning|التعلم المعزز]].
+- **المرضى الافتراضيون تحضيرًا للترخيص:** أدّت إضافة منصة مرضى افتراضيين بالذكاء الاصطناعي إلى مقرر ألماني للتمريض مدّته 600 ساعة إلى خفض رسوب المحاولة الأولى في امتحان B2 من 66.7% إلى 25.0% (ن = 25)، مع تركّز المكسب في التحدّث النشط ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich وزملاؤه (2026)]]).
 - **[[virtual-and-augmented-reality|البيئة الافتراضية]] وطبقة الذكاء الاصطناعي مكسبان منفصلان.** في وحدة قانون أوم للصف التاسع على مدى ثلاثة أسابيع، بلغ التحصيل المُعدَّل 23.45 من 30 مع مختبر افتراضي مدعوم بالذكاء الاصطناعي، و20.51 مع المختبر نفسه بلا ذكاء اصطناعي، و16.57 في مختبر فيزيائي ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li و Ahmad (2026)]]). وقد أُسندت الفصول السليمة إلى معلّم مختلف لكل منها، فهذا يصف ثلاثة ترتيبات صفية لا الوكيل وحده. وتُظهر وحدة مختبر علم الفيروسات مشكلة نسبة الإسناد المعاكسة: ففصلُها اجتاز الممارسة الافتراضية في أحيان أكثر بكثير، لكن المحاكاة وصلت مع مخطط مقرر ومساعد مؤسَّس وتوجيه تكيفي، فلا يمكن عزل إسهامها الذاتي ([[ai-multifactorial-virology-lab-teaching-2026|ليو وآخرون، 2026]]).
 
 - **محاكاة مولّدة بالمحفزات تضع مختبرًا مخصصًا في المتناول.** يستطيع المعلمون توليد نماذج تعمل في المتصفح للموضوع الذي يحتاجه مقرر من قالب محفز قابل لإعادة الاستخدام (منزلقات، وحركة، ورسوم بيانية معتمدة على الزمن)، متحققين من كل نموذج مرتين - تقنيًا، ثم مقابل الحل التحليلي المعروف - بدلًا من قبول أقرب محاكاة منشورة ([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025]]).
@@ -82,7 +83,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **الوكالة طبقة مصممة، لا خاصية للتقنية.** يصنّف [[theelen-classroom-simulations-four-layer-framework-2026|Theelen et al. (2026)]] المحاكاة بحسب الممارسة الممثَّلة، والموقف المحاكى، وكيف تُوزَّع الوكالة والتكيّف، وكيف يُنظَّم التعلّم، لا بحسب مستوى الغمر.
 - **التوأم الرقمي محاكاة بفاتورة أجهزة، والفاتورة تشكّل من يمكنه المشاركة.** وجدت [[meta-analysis-systematic-review|مراجعة منهجية]] لـ11 دراسة عن التوائم الرقمية في [[engineering-education|هندسة]] [[higher-ed|التعليم العالي]] وSTEM أن كل تنفيذ سلّم نموذجًا أوليًا يعمل بمزامنة في الزمن الحقيقي، لكن ثلاثة فقط أبلغوا عن [[learning-gains|مكاسب تعلّم]] ذات دلالة إحصائية. حدّت المنشآت الفيزيائية الوصول إلى 1–3 طلاب متزامنين في خمس دراسات، وكانت إحياء التفاعل الاجتماعي تحدّي التعليم الأكثر ذكرًا، في ست منها ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al. (2026)]]).
 - **يمكن للمحاكاة القائمة على الوكلاء أن تنمذج [[metacognition|نظرية في ما وراء المعرفة]] كنظام قابل للاختبار.** أتاح إطار قائم على الوكلاء مستوحى من التوائم الرقمية يجمع نموذج AMERT الخماسي المستويات مع محاكاة NetLogo للباحثين تغيير أنماط المتعلمين وظروف المهمة ومراقبة المسارات ما وراء المعرفية، وإن كان المؤلفون يشددون على أن المخرج توليد فرضيات لا دليلًا عن متعلمين حقيقيين ([[agent-based-digital-twin-metacognition-2026|Guo, 2026]]). فتصير المحاكاة مختبرًا افتراضيًا لنظرية يصعب رصدها بغير ذلك.
-- **قُيست مكاسب الاستدلال داخل حالات مكتوبة السيناريوهات.** وجدت مراجعة نطاق لثلاثين دراسة عن المحاكاة السريرية المقودة بالذكاء الاصطناعي في [[medical-education|التعليم الطبي]] الجامعي أن ثلاثًا وعشرين منها (76.7%) بُنيت على مرضى افتراضيين نصيين أو روبوتات محادثة، وكانت الحالات في الغالب مُحدَّدة الحدود، ذات عناصر بيانات منتقاة سلفًا وتنوعٍ محدود ([[hernandez-ai-clinical-simulation-scoping-2026|هرنانديز رينكون وآخرون، 2026]]). فالمكاسب المبلَّغ عنها في الاستدلال السريري تصف الأداء داخل سيناريو منتقى، لا إدارة سيناريو غير محدَّد المعالم. والمساهمة الأكثر دواماً في المراجعة هي دليل العملية: كشفت السجلات والنصوص المؤرَّخة تجميعًا ضيقًا للبيانات وفرضياتٍ غير منقَّحة وثقةً مفرطة وراء الأداء التشخيصي الضعيف، وهو ما لا يستطيع امتحان مكتوب رؤيته.
+- **قُيست مكاسب الاستدلال داخل حالات مكتوبة السيناريوهات.** وجدت مراجعة نطاق لثلاثين دراسة عن المحاكاة السريرية المقودة بالذكاء الاصطناعي في [[undergraduate-education|التعليم الجامعي]] [[medical-education|الطبي]] أن ثلاثًا وعشرين منها (76.7%) بُنيت على مرضى افتراضيين نصيين أو روبوتات محادثة، وكانت الحالات في الغالب مُحدَّدة الحدود، ذات عناصر بيانات منتقاة سلفًا وتنوعٍ محدود ([[hernandez-ai-clinical-simulation-scoping-2026|هرنانديز رينكون وآخرون، 2026]]). فالمكاسب المبلَّغ عنها في الاستدلال السريري تصف الأداء داخل سيناريو منتقى، لا إدارة سيناريو غير محدَّد المعالم. والمساهمة الأكثر دواماً في المراجعة هي دليل العملية: كشفت السجلات والنصوص المؤرَّخة تجميعًا ضيقًا للبيانات وفرضياتٍ غير منقَّحة وثقةً مفرطة وراء الأداء التشخيصي الضعيف، وهو ما لا يستطيع امتحان مكتوب رؤيته.
 
 - **المنهج هو الوحدة التي تحدد قيمة المحاكاة.** يجادل نموذج الجسر المنهجي بأن عائد المحاكاة يتوقف على كيفية تسلسل الخبرات عبر برنامج — إعادة استخدام السياق، وتنويع مطالب الاستدلال، والأدلة التي تُغذّي التقدّم — لا على أمانة المنصة ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]]).
 - **العملاء المحاكَون سبقوا الأدلة.** وجدت مراجعة نطاق لـ14 مصدرًا عن الذكاء الاصطناعي التوليدي في إعداد المرشدين أن العملاء المحاكَين بالذكاء الاصطناعي هم التطبيق المهيمن، لكن لا دراسة قاست كفاءة المتدرِّب، ولا استخدمت شرط مقارنة، ولا اختبرت سيناريوهات الأزمات وتقييم المخاطر ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|فان باتن-فريمان وآخرون، 2026]]).
@@ -92,6 +93,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ترتبط المحاكاة بـ[[active-learning|التعلّم النشط]] و[[adaptive-learning|التعلّم التكيفي]] و[[pedagogical-agent|الوكيل البيداغوجي]]. وهي آلية للتعلّم التجريبي و[[constructivist|البنائي]] وتُضخّمها قدرة الذكاء الاصطناعي على توليد بيئات ممارسة تكيفية وواقعية.
 
 يتضمن التعلّم القائم على المحاكاة الآن مرضى وطلابًا وشركاء تقمص أدوار اصطناعيين، ويجادل [[ai-avatars-and-synthetic-instructors|الصور الرمزية بالذكاء الاصطناعي والمدرّسون الاصطناعيون]] بأن أسئلة الموافقة والإفصاح وأمانة الشخص فيها ليست هي نفسها أسئلة أمانة المعدات أو السيناريو.
+
+## أين تتوقف المحاكاة عن أن تكون الكلمة الصحيحة
+
+ثلاثة أشياء تُسمّى محاكاة في هذه الأدبيات، وكل واحدة تُعلّم مهارات مختلفة. فـ**المختبر الافتراضي** يحاكي الجهاز، فكل قراءة محسوبة وكل فشل مصمّم؛ إنه نموذج للتجربة. و**المختبر عن بُعد** لا يحاكي شيئًا، لأن العتاد والقياس حقيقيان ولا يغيب إلا المكان. و**التوأم الرقمي** يحتفظ بنظير حسابي حيّ لنظام فيزيائي إلى جانبه، فيستطيع الطالب مقارنة ما تنبّأ به النموذج بما فعله الجهاز.
+
+ويهمّ هذا التمييز فيما يمكن لدراسة أن تدّعيه. فمقارنة تسمّي المختبر الافتراضي «محاكاة» والمختبر عن بُعد «عمليًا» تختبر أمرين مختلفين في وقت واحد، والدراسات المنشورة تفعل ذلك بانتظام. ويغطّي [[virtual-labs|المختبرات الافتراضية وعن بُعد]] الترتيبات والأدلة عليها؛ أما المحاكاة فتغطّي النموذج الذي يحلّ محلّ العالم.
 
 ## ما لا يمكن تفويضه
 

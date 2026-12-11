@@ -9,7 +9,8 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
+updated: "2026-12-10T23:29:08-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -91,6 +92,10 @@ AES iko katika makutano ya [[automated-assessment|tathmini ya kiotomatiki]], [[w
 Mifumo ya wazi ni sehemu ya picha hii pia: AiAWE hupima insha za mabishano kwa Gemma-3-27B-it iliyobadilishwa kwa LoRA, ikifikia QWK 0.828 na makubaliano ndani ya ±0.5 ya alama ya binadamu katika 90.56% ya insha 360 za tathmini — na inaripoti kwamba kiwango cha mfano hakitabiri utendaji wa chini kwa uaminifu chini ya mabadiliko ya LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **"Mfano uliopewa ilani unaokubaliana zaidi ndiye kipima cha insha chenye nguvu zaidi."** Kwenye ASAP 2.0 makubaliano yaliyochapishwa kati ya wapima wawili wataalam ni **κ 0.745**, na hakuna makadirio ya pointi ya mfano uliopewa ilani yaliyofika hapo: mifano 22 ilianzia **0.155** hadi **0.727**, na kwa **18** muda wote ulilala chini. Kipima cha DeBERTa kilichorekebishwa kilifika **0.809** na kanuni inayohesabu urefu wa insha pekee ilifika **0.636**, juu ya mifano **16 kati ya 22**, ingawa kila mfano ulihifadhi makubaliano zaidi ya urefu. [[porcaro-ai-grading-benchmark-2026|Kiwango cha kushinda ni kipima kilichofunzwa, si mfano wa barabarani]].
+
+## Ushahidi wa hivi karibuni
+
+Utafiti wa kipimo wa 2026 uliingiza Microsoft Copilot kama mpima pamoja na binadamu kumi kwenye insha 100 za hoja za kimaadili. Ukali wa Copilot (+0.73 logits) ulianguka ndani ya wigo wa binadamu na kipimo chake cha alama kilikuwa kimepangwa, lakini makubaliano kamili na jozi za binadamu yaliporomoka kwenye vigezo vya uchanganuzi (B = .15, C = .19, D = .28) hata wakati alpha ya mgawo ilipanda kwenye vigezo hivyo (k.m., .85 hadi .90). Mgawanyiko wa kiwango cha kigezo unaunga mkono matumizi ya nyongeza kwa vipimo vya rubriki vilivyopangwa na hukumu ya binadamu kwa vile vinavyohitaji tafsiri. Tazama [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Dhana Potofu za Kawaida
 

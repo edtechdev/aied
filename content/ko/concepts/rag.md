@@ -1,7 +1,7 @@
 ---
 title: RAG (검색 증강 생성)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T14:49:13-05:00"
+updated: "2026-12-10T19:15:26-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -51,8 +51,9 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 - **근거 짓기는 원천 검사만큼만 좋습니다:** 의도적으로 불일치시킨 원천 카드를 알아차린 참가자는 12명 중 1명뿐이었으므로, 출처 라벨은 검증의 초대가 아니라 권위의 인장처럼 작용할 수 있습니다([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 - **근거 짓기는 피드백이 어떻게 평가되는지를 개선했지, 학생이 그것으로 무엇을 하는지는 바꾸지 못했습니다.** AI 검토 도구에 검색을 더하자 두 [[graduate-education|대학원]] 글쓰기 코호트에서 지각된 품질(d = 0.45)과 유용성(d = 0.67)이 높아졌지만, 지각된 실행 가능성은 움직이지 않았습니다(d = −0.06)([[hughes-rag-ai-feedback-implementation-2026|Hughes 외(2026)]]).
 - **커리큘럼에 근거한 튜터링:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]는 관련 커리큘럼 자료를 검색하여 튜터링 응답에 반영함으로써 강좌 콘텐츠와의 정렬을 보장합니다.
+- **정확한 답도 범위를 벗어날 수 있습니다.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]]는 *응답 분산*을 명명합니다. 질의 시점에 다루어진 교육과정을 넘어서는 구성개념이며, 사실적 정확성과 무관합니다. 프로그래밍 학생 106명의 무작위 시험에서 교육과정에 근거한 구성은 제시한 구성 가운데 범위 밖 개념을 38%에서 7%로 줄였고, 전문가 평정 정확도는 가장 적게, 교육과정 정렬은 가장 크게 움직였습니다.
 - **강좌 지식 그래프 위에서의 검색:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]]처럼 문서 색인에 기반한 검색을 넘어, 검색은 강좌의 [[knowledge-graph|지식 그래프]] 위에서도 이루어질 수 있습니다. 바이러스학 실험 모듈에서 어시스턴트는 오직 그 그래프에 근거해서만 답했고, 어시스턴트와 적응적 라우팅, 시뮬레이션으로 가르친 학급이 아무 변화 없는 학급보다 나은 성과를 보였습니다([[ai-multifactorial-virology-lab-teaching-2026|Liu 외, 2026]]).
-- **기관 통제를 위한 사내 배포:** CourseChat은 로컬 벡터 데이터베이스와 Ollama가 서비스하는 8B 모형을 갖춘 로컬 엣지 호스트에서 학부 [[business-education|경영학 교육]]을 위한 다강좌 RAG 튜터를 운영하여, 강좌 자료와 학생 대화를 캠퍼스 인프라에 머물게 합니다. 더 큰 후보 모형들이 지연 게이트를 통과하지 못하면서, 모형 선택은 하드웨어와 서빙을 함께 고려하는 결정이 되었습니다([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **기관 통제를 위한 사내 배포:** CourseChat은 로컬 벡터 데이터베이스와 Ollama가 서비스하는 8B 모형을 갖춘 로컬 엣지 호스트에서 [[undergraduate-education|학부]] [[business-education|경영학 교육]]을 위한 다강좌 RAG 튜터를 운영하여, 강좌 자료와 학생 대화를 캠퍼스 인프라에 머물게 합니다. 더 큰 후보 모형들이 지연 게이트를 통과하지 못하면서, 모형 선택은 하드웨어와 서빙을 함께 고려하는 결정이 되었습니다([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **커리큘럼에 근거한 검색은 시간에서 두각을 드러내지 못했습니다.** Aila는 Oak National Academy의 품질 검증된 커리큘럼 계획에서 검색하며, 그 시험에서 교사들은 비교 집단 수업 준비 시간의 0.76을 썼습니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). 보고서는 이를 일반 [[generative-ai|ChatGPT]] 시험의 0.69와 비슷하게 읽으므로, 검증된 커리큘럼 콘텐츠에 근거한 것이 두 집단을 구별한 요인이 아니었습니다.
 
 
@@ -67,6 +68,8 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 검색은 답을 인용하는 것이 아니라 단계적으로 논증해야 하는 영역에도 쓰입니다. [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]]는 선별된 이론적 컴퓨터 과학 문제에서 검색하며, 핵심 문장이 일치하는지가 아니라 추론 단계가 드러나는지를 기준으로 채점됩니다.
 
 - **학생의 말 대신 요약으로 검색하기(LC-RAG).** 협력적 대화는 지식베이스와 의미적 연결이 없는 경우가 많습니다. 학생들이 "그 위치 블록을 저기에 놓아"라고 말하므로, 대화만 사용하는 검색기는 무관한 청크를 반환하며, 저자들의 예시는 물리와 컴퓨팅 교과서에서 끌어온 1990년대 만화에 관한 구절입니다. 로그 맥락화 RAG는 LLM이 각 작업 구간을 대화와 환경 로그(어떤 모형 구성 요소를 편집 중인지)로 요약하게 한 뒤, 그 요약으로 검색합니다. 216개의 협력적 모델링 구간과 GPT-4o가 판정한 다섯 임베딩 모형에서, 네 모형에서 대화 기준선을 이겼고(승률 0.403에서 0.620), 더 좁은 청크 집합을 검색했습니다(7,386개 중 267개에 대해 167개 고유). 한 모형에서는 요약이 일반 교과서 코퍼스보다 과제에 더 특정해져서 졌습니다. 질의 범위와 코퍼스 범위는 의도적으로 맞추어야 합니다([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn et al., 2025]]).
+
+**검토된 시스템 가운데 검색과 자율성, 기억을 결합한 것은 없습니다.** 2024년과 2026년 사이에 발표된 15개 연구의 종합은 여섯 개가 검색을 전혀 쓰지 않았고, 셋만이 에이전트 요소와 검색을 짝지었으며, 자기 행동의 결과로 갱신되는 학습자 프로필을 더한 것은 하나도 없음을 발견했습니다([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). 그 논문은 실행 결과를 보고하는 대신 네 부분으로 된 아키텍처와 평가 프로토콜을 제안합니다. 결과가 아니라 조사로 읽으면, 그것은 개인화 시스템이 보통 멈추는 지점을 표시합니다. 답을 근거 짓고 나서, 학습자가 그 답으로 무엇을 했는지를 기억하는 것입니다.
 
 ## RAG 대 파인튜닝
 

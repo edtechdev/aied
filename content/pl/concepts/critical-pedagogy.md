@@ -1,7 +1,7 @@
 ---
 title: Pedagogika krytyczna
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
@@ -14,11 +14,11 @@ ai_assist:
     role: translation
     date: '2026-12-01'
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 contributors: [editor]
 created: "2026-12-01T18:33:38-05:00"
-updated: "2026-12-01T18:33:38-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -87,6 +87,8 @@ W pedagogice krytycznej edukatorzy nie są neutralnymi przekaźnikami umiejętno
 **Dla badaczy**
 
 - Raportuj rozkład trybów zaangażowania na zajęciach, a nie tylko średnie użycie, ponieważ średnia ukrywa, czy jakakolwiek praktyka krytyczna istnieje.
+
+Krytyczna kompetencja w zakresie SI stosuje tę postawę pedagogiczną wprost do systemów SI; praktyki klasowe i dowody znajdziesz na stronie [[critical-ai-literacy|krytyczna kompetencja w zakresie SI]].
 
 ## Częste nieporozumienia
 

@@ -1,9 +1,9 @@
 ---
 title: "انسان در حلقه (Human-in-the-Loop)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:04:40-05:00"
 translation_of: "concepts/human-in-the-loop-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -25,7 +25,6 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, automation-bias, guardrails, formative-assessment, automated-assessment, scaffolding, teacher-role, ai-literacy, intelligent-tutoring, feedback, student-experience, self-regulated-learning, metacognition, educational-development, generative-ai, agency, pedagogical-safety, trust-calibration, agentic-ai, cognitive-offloading, cognitive-surrender, student-support-and-success]
 connected_articles: [shi-human-ai-complementarity-safety-2026, zhai-science-literacy-generative-ai-coherence-2026, fonteles-embodied-learning-human-in-the-loop-multimodal-2026, lee-learner-question-types-ai-education-2026, ilieva-agentic-genai-higher-education-2026, ko-hughes-vsd-student-centered-its-2026, human-in-the-loop-ai-scoring-national-assessment-2026, ai-teammate-task-distribution-medical-training-2026, agentic-ai-education-scoping-review, becerra-aicofe-feedback-2026, calibrating-trustworthiness-llm-education-2026, code-gen, cong-confidence-asag-2026, chen-teacharena-language-agents-realistic-teaching-2026, llm-difficulty-calibration-programming-exams-2026, llms-do-not-grade-essays-like-humans-2026, kim-ai-andragogy-2026, scaffolding-systematic-reviews-2026, ai-assisted-instructor-supervised-grading-feedback, lopez-pernas-llm-appropriate-student-support-2026, breideband-community-builder-cobi-2026, cvengros-grading-handwritten-chemistry-ai-2026, falahat-chatgpt-grading-pharmacy-exams-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-standardized-patient-scaffolding-medical-2026, tripartite-feedback-framework-ai-assessment-2026, adapted-stories-social-story-intervention-2026, edubehaviors-auditable-coding-educational-dialogues-2026, nlp-student-evaluation-teaching-scoping-review-2026, llm-grading-assistants-public-health-2026, when-students-prefer-ai-scoring-feedback-2026, student-query-demand-hybrid-ai-support-2026, in-the-loop-educational-ai-learning-sciences-2026, tuo-armada-multi-agent-debate-overreliance-2026, capodieci-humanities-hil-2026, teeni-control-ai-by-design-human-learning-2026, liu-teachers-detect-ai-factual-errors-2026, perez-human-in-loop-ai-assessment-review-2026]
 ---
-
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 
 > **انسان در حلقه** — الگوی طراحی‌ای که در آن [[ai-technologies|سامانه‌های AI]] آموزشی عامدانه تولید خودکار را با قضاوت خبرهٔ انسانی درهم‌می‌بافند و کیفیت و ایمنی [[pedagogy|پداگوژیک]] را در حین مقیاس‌پذیری تولید حفظ می‌کنند. HITL به‌جای خودکارسازی کامل ارزیابی، بازخورد یا آموزش، یک انسان (مدرس، خبرهٔ موضوع، یا یادگیرنده) را در حلقهٔ تصمیم نگه می‌دارد، جایی که قضاوت او بالاترین ارزش حاشیه‌ای را دارد — برای ارزیابی کیفیت، داوری موارد مرزی، و حفاظت از [[agency|عاملیت]] و ایمنی. پرسش محوری طراحی این نیست که *آیا* انسان بگنجانیم، بلکه این است که در *کجای* خط لوله نظارت او ارزشمندترین و کم‌جانشین‌ترین است.
@@ -135,6 +134,9 @@ Kim، Baek و Kwak (2026) HITL را به [[video-education|ویدئوی آموز
 
 [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] این بازرسی را در ۳۰۳ معلم ابتدایی که دوازده پاسخ AI با خطاهای کاشته‌شده را بازبینی می‌کردند سنجیدند: 49.2% هیچ چیزی را علامت نزدند، و شکاف تشخیص سیگنال (d′ = 0.287، c = 1.105) شکست را در بی‌میلی به علامت‌زدن می‌یابد نه در ناتوانی از تمایز.
 
+## شواهد اخیر
+
+یک مورد عملی ارزیابی در 2026 یک GPT سفارشی را در بازبینی سطح اول 1,226 گزارش نهادی در یک دانشگاه قرار داد. چرخهٔ مشاهده‌شدهٔ سطح اول از پنج ماه به دو ماه کوتاه شد و ارزیابان زمان هر گزارش را از 30 تا 60 دقیقه به حدود 15 دقیقه برآورد کردند، اما هر گویهٔ شواهد، نمره و نظری که AI انتخاب کرده بود به‌دست انسان راستی‌آزمایی می‌شد و بازبینی سطح دوم بی‌تغییر ماند. این مورد AI با انسان در حلقه را به‌عنوان ضریب‌افزای ظرفیت بازقالب‌بندی می‌کند که ترکیب تکلیف را تغییر می‌دهد — از یافتن شواهد و پیش‌نویس بازخورد به راستی‌آزمایی و داوری — نه صرفاً هزینه‌ای برای ایمنی. ← [[perez-human-in-loop-ai-assessment-review-2026]].
 
 ## تصورات نادرست رایج
 

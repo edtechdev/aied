@@ -4,11 +4,11 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T15:28:00-05:00"
+updated: "2026-12-10T21:08:54-05:00"
 connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
 connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -54,6 +54,8 @@ ai_assist:
 ## সীমা ও নৈতিক উদ্বেগ
 
 সংশ্লেষিত সাহিত্য মেশিন লার্নিংয়ের সীমা সম্পর্কে স্পষ্টভাবে কথা বলে। লাভগুলো প্রায়ই [[benchmark|বেঞ্চমার্ক]] বা একক-প্রতিষ্ঠানের তথ্য থেকে আসে এবং পুনঃপ্রশিক্ষণ ছাড়া সাধারণীকরণ নাও হতে পারে; [[sc2r-counterfactual-recourse-educational-2026|SC2R]] ও [[trace-course-grade-prediction-2026|TRACE]] উভয়ই এটি স্বীকার করে। ঐতিহাসিক গ্রেডিংয়ে প্রশিক্ষিত ভবিষ্যদ্বাণীমূলক মডেলগুলোতে ব্যবস্থাগত পক্ষপাত ধারণ করা যায়, এবং সংবেদনশীল শিক্ষার্থী তথ্যে প্রয়োগ করা ঝুঁকি স্কোর [[privacy|গোপনীয়তা]] ও [[equity-in-ai-education|সমতা]]-র উদ্বেগ তৈরি করে যার জন্য [[governance|শাসন]] ও [[human-in-the-loop-ai|মানব তত্ত্বাবধান]] প্রয়োজন। ব্যাখ্যাযোগ্যতা একটি পুনরাবৃত্ত উত্তেজনা — [[reinforcement-learning|আরএল]] নীতিগুলো ব্যাখ্যাযোগ্য হিউরিস্টিকের চেয়ে ভালো কাজ করতে পারে অথচ অস্বচ্ছ থাকে। এবং [[pedagogical-safety-rl|পুরস্কার হ্যাকিং]] দেখায় যে একটি এমএল ব্যবস্থা পরিমাপযোগ্যভাবে সফল হতে পারে অথচ শিক্ষাগতভাবে ক্ষতিকর, যার কারণে স্থাপত্য-সংক্রান্ত নিরাপত্তা নিষেধাজ্ঞা ও অডিট অবকাঠামো গুরুত্বপূর্ণ।
+
+- **নির্বাচনে ঐতিহাসিক সিদ্ধান্তই লেবেল।** অতীত ভর্তি-ফলাফলে প্রশিক্ষিত একটি মডেল যোগ্যতার বদলে কমিটির পছন্দ শেখে: Li প্রমুখের স্নাতকোত্তর-ভর্তি মডেলে ক্রমবর্ধমান GPA ছিল সবচেয়ে প্রভাবশালী পূর্বাভাসক, অথচ গবেষণা-অভিজ্ঞতা ও TOEFL স্কোর তুলনামূলকভাবে কম অবদান রেখেছে, তাই অ্যালগরিদমটি একটি প্রাতিষ্ঠানিক ভার পুনরুৎপাদন করে তা নিরপেক্ষ স্কোর হিসেবে ফিরিয়ে দিয়েছে। সেই লেবেলের বিপরীতে নির্ভুলতা তাই পক্ষপাতের প্রশ্নের আগে একটি [[assessment-validity|বৈধতা]]-প্রশ্ন: 87–89% সময় সঠিক একটি শ্রেণিবিন্যাসক তার ত্রুটিগুলো অসমভাবে বিতরণ করেও যে একমাত্র লক্ষ্য তাকে দেওয়া হয়েছিল তা দিয়েই নির্ভুল থাকতে পারে ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]])।
 
 বৈধতা অনুশীলনও অতি-আত্মবিশ্বাসের একটি উৎস। [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] দেখিয়েছেন যে জ্ঞান-ট্রেসিং মডেলগুলো (BKT, BKT-with-Forgetting, AFM) সমস্ত উপলব্ধ সেশনে পশ্চাৎগতভাবে ফিট করলে শিক্ষণ প্রবণতা ধারণ করছে বলে মনে হয়, কিন্তু **সময়-ভিত্তিক (walk-forward) ক্রস-ভ্যালিডেশন**-এ — আগের সেশনে প্রশিক্ষণ দিয়ে পরের সেশন ভবিষ্যদ্বাণী করা, যা বাস্তব মোতায়েনের প্রতিফলন — তারা ভবিষ্যৎ কর্মক্ষমতা বেশি অনুমান করে, [[retrieval-spacing-interleaving|ব্যবধান প্রভাব]] ধরতে ব্যর্থ হয় এবং অনুশীলন শর্তগুলোর ক্রম ভুল করে। বিস্মৃতি-মুক্ত মডেলগুলো বিস্মৃতি-সংযোজিত মডেলের সমান কাজ করেছে, যা নির্দেশ করে যে বিস্মৃতি শিখার পরিবর্তে অন্য প্যারামিটারে শোষিত হয়েছে। যখন প্রশিক্ষণ ও মোতায়েন বণ্টন সময়গতভাবে আলাদা হয় — দীর্ঘমেয়াদী শিক্ষার্থী তথ্যের ক্ষেত্রে যা স্বাভাবিক — তখন শক্তিশালী ইন-স্যাম্পল বা পশ্চাৎগত ফিট ভবিষ্যদ্বাণী বৈধতার গ্যারান্টি দেয় না।
 

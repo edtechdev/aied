@@ -11,9 +11,9 @@ audience: [instructors, instructional designers, administrators, researchers, le
 page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T19:12:15-05:00"
 translation_of: "concepts/differential-effects-across-learner-groups"
-source_updated: "2026-11-25T09:35:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Halaman ini sengaja tidak menduplikasi tetangganya. [[equity-in-ai-education|Kea
 
 **Rata-rata dapat membaik sementara distribusinya terbelah.** [[li-visual-ai-equity-tension-2026|Li dkk. (2026)]] menemukan tutor AI visual terstruktur dinilai lebih tinggi dalam kegunaan dan efektivitas yang dipersepsikan daripada chatbot teks, namun data yang sama menunjukkan penilaian lebih rendah dari pembelajar yang memiliki pengalaman chatbot sebelumnya yang tidak nyaman dan dari mereka yang bekerja di tablet atau ponsel alih-alih laptop.
 
+Besarnya kesenjangan antarkelompok pembelajar bergantung pada dimensi keterlibatan mana yang diukur. Tiga profil kepribadian laten yang ditarik dari 412 siswa memberi urutan identik pada [[student-engagement|keterlibatan]] kognitif, perilaku, dan afektif, namun jarak antara ekstremnya paling lebar pada perilaku (−1,32 hingga 0,39 rata-rata terstandardisasi, χ² omnibus = 211,70) dan paling sempit pada kognisi (−0,91 hingga 0,29, χ² = 75,99). Kontras subkelompok karenanya tampak besar atau sedang tergantung instrumen yang dipilih, yang membuat ukuran kesenjangan tak dapat dibandingkan lintas studi yang mengoperasionalkan keterlibatan secara berbeda, dan menjadikan dimensinya bagian dari klaim alih-alih detail analisis ([[xia-personality-profiles-ai-engagement-2026|Xia dkk., 2026]]).
+
 **Atribut demografis biasanya disimulasikan.** Demografi siswa nyata jarang dilekatkan pada masukan model, sehingga audit menyediakan persona sebagai gantinya. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto dan Hovy (2026)]] menjalankan enam model yang disetel instruksi pada tiga tugas pendidikan dalam kondisi default model, persona eksplisit, dan riwayat implisit — 192,480 panggilan inferensi — dan menemukan bahwa persona eksplisit maupun riwayat percakapan *implisit* sama-sama menggeser perilaku model. Perbedaan yang mereka buat layak dipertahankan: kesadaran akan perbedaan siswa bisa diinginkan (menyesuaikan umpan balik dengan bahasa pertama seorang siswa), sementara kepekaan yang sama menjadi kerugian ketika ia menggeser penilaian atas karya yang identik.
 
 **Audit dengan pembelajar nyata memang ada, dan dapat mendukung klaim interseksional.** [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar dkk. (2026)]] menganalisis log MATHia selama dua tahun dari 8.549 siswa dan menemukan bukti yang tidak dapat disediakan audit persona simulasi: kesenjangan laju dasar pembaca pemula sebesar .1007 di antara siswa perempuan pada 2021–2022, perbedaan yang mencapai .0926 di antara siswa Hispanik pada 2022–2023, dan 8 dari 12 statistik ras-menurut-kelompok-baca yang signifikan di antara pembaca non-pemula berbanding hanya 1 dari 12 di antara pembaca pemula.
@@ -101,6 +103,8 @@ Penelitian gender di sini terbagi menjadi apakah alat memperlakukan siswa secara
 
 Satu semester aktivitas literasi AI berisiko rendah dapat menggerakkan kepercayaan diri secara berbeda untuk kelompok yang berbeda. [[petricini-ai-literacy-communication-equity-2026|Petricini dan Cruz (2026)]] menanamkan sepuluh aktivitas pada minggu 2 hingga 11 mata kuliah berbicara publik asinkron dan menganalisis 133 respons terpakai dari 200 siswa terdaftar; kompetensi yang dipersepsikan turun secara keseluruhan, dari 5.63 menjadi 5.12 pada skala 1–7, dan penurunannya tidak merata. Siswa yang mengidentifikasi diri perempuan mencatat penurunan signifikan pra-ke-pasca pada dua item kompetensi, sementara siswa yang mengidentifikasi diri laki-laki turun pada satu item dan naik pada nilai mata kuliah, dan siswa yang mengidentifikasi diri laki-laki menilai diri mereka lebih tinggi pada pascates dalam menggunakan alat baru apa pun di mata kuliah (p = .02). Intervensi yang sama memberi siswa yang mengidentifikasi diri putih penurunan signifikan pada ketiga item tekanan-dan-ketegangan, termasuk kekhawatiran tentang kinerja dari 2.67 menjadi 1.90, sementara siswa dengan identitas ras, etnis, atau warisan lain tidak menunjukkan perubahan signifikan pada semua item itu.
 
+- **Umpan balik memosisikan penulis, bukan hanya teks.** Audit tingkat rentang atas 250.368 pasangan rentang umpan balik ([[gender-agentic-writer-llm-feedback-2026|Du dan Cukurova, 2026]]) menemukan profil perempuan menerima lebih banyak penilaian tingkat tugas dan lebih sedikit panduan tingkat proses dari GPT-4o-mini, pergeseran yang tak terlihat dalam skor respons keseluruhan dan berbalik ketika modul umpan balik ditahan konstan.
+
 ## Ras, etnis, dan siswa dari kelompok minoritas
 
 Untaian ini kecil dalam jumlah artikel dan kuat dalam mekanisme, karena buktinya adalah tentang apa yang dilakukan AI *dengan* atribut demografis begitu ia memilikinya.
@@ -116,12 +120,15 @@ Untaian ini kecil dalam jumlah artikel dan kuat dalam mekanisme, karena buktinya
 - **Geografi dapat menjadi kendala pengikat.** [[arc-hubs-k12-ai-robotics-rural-2026|Catatan ARC]] tentang pendidikan robotika dan AI [[k-12]] melaporkan bahwa partisipasi FIRST LEGO League di pedesaan turun pada musim jarak jauh 2020 dan tidak pernah pulih sementara partisipasi perkotaan berangsur pulih, dan mengidentifikasi pendampingan teknis lokal yang berkelanjutan — bukan kit atau [[curriculum-design|kurikulum]] — sebagai kendala yang terdistribusi secara geografis.
 - **Pembelajar dewasa adalah kasus desain tersendiri,** yang dicakup oleh [[adult-learning|Pembelajaran Dewasa]] dan kerja andragogi basis pengetahuan ini alih-alih oleh studi K-12.
 - **Akses tetap menjadi gerbang bagi semua yang lain:** lihat [[digital-divide|Kesenjangan Digital]] dan temuan bahwa [[access-not-enough-ai-tutoring-2026|akses ke tutoring AI tidaklah cukup]] tanpa integrasi [[pedagogy|pedagogis]].
+- Tingkat pendidikan adalah sumbu diferensial yang belum dibawa peta ini. Sampel universitas dalam penelitian menulis dengan GenAI umumnya melaporkan perolehan, sementara uji coba dua bulan dengan 100 siswa Secondary One di Hong Kong menemukan chatbot yang selaras tahap setara dengan, dan pada esai pertama di bawah, kontrol instruksi proses yang memakai contoh kerja dan kerja kelompok sebagai gantinya (15,93 berbanding 16,23, dan 13,87 berbanding 16,61). Para penulis membaca kontras itu sebagai kematangan dalam [[self-regulated-learning|regulasi diri dalam belajar]] dan dalam penggunaan alat, yang menjadikan tingkat pendidikan hipotesis tentang kapasitas regulasi yang dapat diuji per pembelajar alih-alih kategori demografis yang memprediksi hasil satu siswa ([[lau-genai-secondary-writing-cognitive-processes-2026|Lau dkk., 2026]]).
 
 ## Latar belakang disipliner
 
 Latar belakang disipliner adalah sumbu diferensial yang belum dibawa peta kelompok-demi-kelompok halaman ini: alat yang sama dapat mendistribusikan manfaatnya secara tidak merata antar bidang alih-alih antar demografi siswa.
 
-- **Sebuah alat dapat melibatkan satu disiplin dan melepaskan disiplin lain.** Dalam kuasi-eksperimen dua pekan dengan 130 mahasiswa pada tim multidisiplin, [[generative-ai|ChatGPT]] menaikkan [[student-engagement|keterlibatan]] fisik bagi mahasiswa STEM dan menurunkannya bagi mahasiswa non-STEM (Q = 9.87, p < .05), dan catatan yang ditulis tanpa ChatGPT mendapat nilai lebih tinggi dalam keragaman dan integrasi gagasan disipliner ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+- **Sebuah alat dapat melibatkan satu disiplin dan melepaskan disiplin lain.** Dalam kuasi-eksperimen dua pekan dengan 130 [[undergraduate-education|mahasiswa]] pada tim multidisiplin, [[generative-ai|ChatGPT]] menaikkan [[student-engagement|keterlibatan]] fisik bagi mahasiswa STEM dan menurunkannya bagi mahasiswa non-STEM (Q = 9.87, p < .05), dan catatan yang ditulis tanpa ChatGPT mendapat nilai lebih tinggi dalam keragaman dan integrasi gagasan disipliner ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+
+- **Jalur akademik, bukan kemampuan.** Dalam sampel tiga jalur berisi 1.025 siswa [[secondary-education|sekolah menengah]], jalur dari sikap AI ke kompetensi yang dipersepsikan paling kuat di Ilmu Sosial (β = 0,611, 95% CI 0,518 hingga 0,697, R² = 0,374) dan paling lemah di Teknologi (β = 0,463, 95% CI 0,358 hingga 0,644, R² = 0,214). Sains Umum berada di antara keduanya (β = 0,488, 95% CI 0,410 hingga 0,564, R² = 0,238). Hanya selisih Ilmu Sosial–Sains Umum yang signifikan (0,123, p = 0,041); para penulis membaca urutannya sebagai paparan kurikuler alih-alih kemampuan ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana dkk. (2027)]]).
 
 ## Di mana buktinya hilang
 

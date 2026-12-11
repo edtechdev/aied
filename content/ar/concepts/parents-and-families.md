@@ -10,7 +10,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T21:08:48-05:00"
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
 connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026]
 connected_resources: [ai-guidance-by-age]
@@ -57,7 +57,9 @@ connected_resources: [ai-guidance-by-age]
 
 أوضح دليل تصميمي على الدرس المنزلي يأتي من [[paratutor-parent-child-tutoring|Luo et al. (2026)]]، الذين بنوا ParaTutor لسياق الدرس المنزلي الصيني بعد دراسة [[formative-assessment|تكوينية]] لطريقة مساعدة الآباء في مسائل الكلام الرياضية. وقد حدد ذلك العمل التكويني إخفاقات متكررة: يصعب على الآباء فهم بنية المسألة، وكثيرًا ما يفتقرون إلى معرفة المحتوى لدعمها، ويصطدمون بصعوبات تواصل تكسر الفهم المشترك. وكان الاستجابة التصميمية هي فصل الأدوار — فقد تلقى الآباء إرشادًا في الدرس الخاص عبر روبوتات محادثة [[agentic-ai|متعددة الوكلاء]] في حين تلقى الأطفال تأسيسًا بصريًا للمسألة ذاتها، مع دعم مقيد بالمراحل لمنع الزوجين من القفز إلى الأجوبة. وفي تقييم مع 23 زوجًا من الأب/الأم والطفل (أطفال في سن 10–12) عبر أربع شروط، مال الدعم العام بـ [[llm|النماذج اللغوية الكبيرة]] إلى إزاحة دور الأب/الأم، في حين أبقت الواجهة الفاصلة للأدوار الآباء يقدمون الدعم ويكيفونه مع بقاء الأطفال في الاستدلال. ومقتضى المؤلفين خاص بالسياق: في [[math-education|تعليم الرياضيات]]، حيث دقة النموذج محدودة، لا ينبغي للأطفال أن يتفاعلوا مع النموذج باستقلال.
 
-يتعامل [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong and Low (2026)]] مع الأسرة المعيشية كفاعل إجرائي، ونتائجهم تخص سلوك الأسرة بقدر ما تخص الدرس الخاص. ففي [[rct|تجربتهم العشوائية المضبوطة]] مع مجلس مدارس منطقة تورنتو، وضعوا مدرسين خصوصيين بشريين افتراضيين فوق تدريب Khan Academy لطلاب الصفوف 4–8 المتعثرين. في السنة الأولى، لم يحضر سوى نحو 45% من الطلاب الذين رشحهم [[teacher-role|المعلم]] حتى جلسة واحدة، مع فقدان الأسر عند كل تسليم: الدعوة، والاهتمام، وإنشاء الحساب على [[edtech-platform|منصة طرف ثالث]]، والمطابقة، والحضور. وفي السنة الثانية، رفع دعوة الأسر مباشرةً عبر معلمهم الخاص لوقت أسبوعي ثابت ومعالجة التسجيل والجدولة نيابةً عن الأسرة نسبة قبول الجلسة الأولى إلى 83%. وبقي الحضور الأسبوعي قريبًا من الخمسين بالمئة تقريبًا، معظمه غياب متقطع لا انسحاب؛ وارتفع التدريب نحو 17 دقيقة أسبوعيًا، وكان أثر نية المعالجة على اختبار الموضوع 0.055 انحرافًا معياريًا، مع ارتفاع درجات بطاقة التقارير نحو 0.08 انحرافًا معياريًا. فتغيير الاحتكاك غيّر من حضر، لا مقدار ما صمد عليه أحد.
+وتضيف دراسة تحليلات موجَّهة إلى الأسرة بُعد تمثيل البيانات. في ورش تصميم ومقابلات مع 16 طالبًا في المرحلة المتوسطة و10 من مقدّمي الرعاية، أراد مقدّمو الرعاية معلومات عن التقدّم مرتبطة بقرار دعم ملموس لا شريط إتقان مجرّد. وأراد الطلاب التحكّم في متى تُفعَّل مشاركة مقدّم الرعاية، وشكّ تسعة من الـ16 في أن الرسائل التحفيزية المولَّدة من النظام مكتوبة بالذكاء الاصطناعي فوجدوا صياغتها غير أصيلة كصوت أحد الوالدين ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). ودرس التصميم أن مشاركة البيانات مع الأسرة ليست هي التدخّل نفسه: فلا بدّ من فصل الرؤية عن التحكّم.
+
+يتعامل [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong and Low (2026)]] مع الأسرة المعيشية كفاعل إجرائي، ونتائجهم تخص سلوك الأسرة بقدر ما تخص الدرس الخاص. ففي [[rct|تجربتهم العشوائية المضبوطة]] مع مجلس مدارس منطقة تورنتو، وضعوا مدرسين خصوصيين بشريين افتراضيين فوق تدريب Khan Academy لطلاب الصفوف 4–8 المتعثرين. في السنة الأولى، لم يحضر سوى نحو 45% من الطلاب الذين رشحهم [[teacher-role|المعلم]] حتى جلسة واحدة، مع فقدان الأسر عند كل تسليم: الدعوة، والاهتمام، وإنشاء الحساب على [[edtech-platform|منصة طرف ثالث]]، والمطابقة، والحضور. وفي السنة الثانية، رفع دعوة الأسر مباشرةً عبر معلمهم الخاص لوقت أسبوعي ثابت ومعالجة التسجيل والجدولة نيابةً عن الأسرة نسبة قبول الجلسة الأولى إلى 83%. وبقي الحضور الأسبوعي قريبًا من الخُمسين، معظمه غياب متقطع لا انسحاب؛ وارتفع التدريب نحو 17 دقيقة أسبوعيًا، وكان أثر نية المعالجة على اختبار الموضوع 0.055 انحرافًا معياريًا، مع ارتفاع درجات بطاقة التقارير نحو 0.08 انحرافًا معياريًا. فتغيير الاحتكاك غيّر من حضر، لا مقدار ما صمد عليه أحد.
 
 ## الأصحاب وأدوات القراءة في المنزل
 

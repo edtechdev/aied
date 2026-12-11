@@ -1,7 +1,7 @@
 ---
 title: 가르치며 배우기
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -76,6 +76,8 @@ LLM 기반 teachable agents의 중심 설계 과제는, LLM이 기본적으로 �
 ## AI 교육에서 이것이 중요한 이유
 
 가르치며 배우기는 지배적인 LLM-튜터 패턴에 대한 구성주의적 [[active-learning|능동적 학습]] 대응물입니다. 학습자에게 답을 주는 곳에서는([[cognitive-offloading|과의존]]의 위험이 있음), LbT 구성은 학생을 교사로 만들어 설명, 격차 탐지, 지식 구성을 강제합니다. 이것은 LbT를 [[generative-ai|생성형 AI]]를 지팡이에서 더 깊은 학습을 위한 도구로 바꾸는 핵심 전략으로 위치시키며, [[desirable-difficulties|바람직한 어려움]], [[active-learning|능동적 학습]], 그리고 [[constructivist|구성주의]] [[pedagogy|교수법과 교수 전략]]과 연결됩니다.
+
+**학습자가 화면 속에 있을 필요는 없습니다.** 소규모 사용자 연구에서 IDD가 있는 신경다양성 청년들은 LLM 기반 로봇 개의 기능을 시험하고, 명령을 단계로 나누고, 환경적 단서를 가리키며 그 로봇 개를 가르쳤습니다. 신경전형 참가자들은 대부분 목표 명령을 내렸습니다([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). 이 설정은 교실이 아니라 모의 가정이었으므로, 이 결과는 구체화된 가르침 가능 에이전트를 위한 설계 가설이지 학습 이득의 증거가 아닙니다.
 
 ## 가르치며 배우기를 실천에 옮기기
 

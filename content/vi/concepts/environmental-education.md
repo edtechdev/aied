@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục môi trường (Environmental Education)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-11T00:11:22-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/environmental-education"
-source_updated: "2026-11-30T06:42:37-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
@@ -59,7 +59,7 @@ Các bối cảnh ngoài trời và dựa trên thực địa là một nhánh r
 
 Nửa này là nơi bằng chứng mỏng nhất. Một tổng quan trên toàn bộ 396 bài trong kỷ yếu AIED 2025 phát hiện "việc tiếp nhận LLM mà không công bố": hầu hết các dự án dùng [[llm|LLM]], 85 bài báo cáo bất kỳ chi phí tính toán nào, và chỉ 57 bài đề cập đến tác động môi trường — sử dụng những chỉ số không tương thích, nên lĩnh vực không thể tổng hợp bằng chứng của chính mình. Các tác giả lập luận rằng việc không báo cáo chi phí môi trường tự nó là một mối quan tâm [[ethics|đạo đức]], và đề xuất một phương pháp [[open-source|mã nguồn mở]] (CodeCarbon cộng với một ước lượng FLOPs hai tham số cho các mô hình độc quyền).([[aied-carbon-footprint-reporting|Eimler và cộng sự, 2026]])
 
-Về phía người học, một giao diện phản hồi sinh thái phơi bày sự đánh đổi giữa độ trễ và carbon trong khi dùng LLM trực tiếp đã được nghiên cứu với 89 sinh viên khoa học máy tính năm cuối ở một khóa đạo đức tính toán: sinh viên chọn chế độ ít carbon hơn trong khoảng 45% các tương tác có độ trễ thấp nhưng dưới 5% khi độ trễ cao, và nhận thức về tính bền vững làm tăng đáng kể lựa chọn đó. Mẫu nhỏ và có hiểu biết kỹ thuật cao một cách bất thường, nhưng đây là bằng chứng trực tiếp duy nhất cho thấy thông tin về dấu chân có tác động đến người học, dù chỉ một chút — và nó gợi ý rằng ràng buộc quyết định là sự kiên nhẫn, không phải các giá trị.([[llm-environmental-impact-student-usage-2026|Kim và cộng sự, 2026]])
+Về phía người học, một giao diện phản hồi sinh thái phơi bày sự đánh đổi giữa độ trễ và carbon trong khi dùng LLM trực tiếp đã được nghiên cứu với 89 [[undergraduate-education|sinh viên đại học]] ngành khoa học máy tính trong một khóa đạo đức tính toán: sinh viên chọn chế độ ít carbon hơn trong khoảng 45% các tương tác có độ trễ thấp nhưng dưới 5% khi độ trễ cao, và nhận thức về tính bền vững làm tăng đáng kể lựa chọn đó. Mẫu nhỏ và có hiểu biết kỹ thuật cao một cách bất thường, nhưng đây là bằng chứng trực tiếp duy nhất cho thấy thông tin về dấu chân có tác động đến người học, dù chỉ một chút — và nó gợi ý rằng ràng buộc quyết định là sự kiên nhẫn, không phải các giá trị.([[llm-environmental-impact-student-usage-2026|Kim và cộng sự, 2026]])
 
 Bằng chứng về giảm thiểu đến từ một trợ lý cơ sở tri thức [[cs-education|khoa học máy tính]] đặt tại chỗ trên một GPU tiêu dùng duy nhất (12 GB VRAM) với nội dung được cấp phép công khai: tốt nhất là 1.8 mWh mỗi truy vấn — khoảng 0.54 Wh cho một lớp 30 sinh viên gửi mười truy vấn mỗi người — với [[llm-training-and-fine-tuning|tinh chỉnh]] nhận biết lượng tử hóa kiềm chế cả sự mất mát độ chính xác lẫn sự gia tăng [[hallucination-risk|ảo giác]] mà chỉ nén mô hình gây ra. Đây là một chuẩn đối sánh kỹ thuật, không phải một nghiên cứu học tập, nhưng nó cho thấy câu hỏi về dấu chân có những đòn bẩy thiết kế (neo vào dữ liệu, lượng tử hóa, vị trí triển khai), không chỉ những đòn bẩy kỷ luật sử dụng.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen và cộng sự (2026)]])
 

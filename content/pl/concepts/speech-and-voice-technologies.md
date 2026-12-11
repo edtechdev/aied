@@ -11,7 +11,7 @@ discipline: [language learning]
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-02T01:55:20-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -29,7 +29,7 @@ updated: "2026-12-02T01:55:20-05:00"
 
 ## Pytania do rozważenia
 
-- Informacja zwrotna z ASR bardziej pomaga uczniom mocniejszym niż słabszym: w jednym z badań ankietowych 325 chińskich studentów zysk z zachowań refleksyjnych i motywacji był słaby i nieistotny statystycznie przy niskiej biegłości, a wyraźnie silniejszy na poziomach średnim i wysokim. Jeśli narzędzie podnosi średnią, a jednocześnie poszerza lukę, czy to sukces?
+- Informacja zwrotna z ASR bardziej pomaga uczniom mocniejszym niż słabszym: w jednym z badań ankietowych 325 chińskich [[undergraduate-education|studentów]] zysk z zachowań refleksyjnych i motywacji był słaby i nieistotny statystycznie przy niskiej biegłości, a wyraźnie silniejszy na poziomach średnim i wysokim. Jeśli narzędzie podnosi średnią, a jednocześnie poszerza lukę, czy to sukces?
 - Narracja TTS dorównywała własnemu głosowi wykładowcy pod względem rozumienia, koncentracji i ogólnej oceny — ale TTS w formacie dialogu przewyższał TTS z jednym mówcą w rozumieniu i zaangażowaniu poznawczym, brzmiąc przy tym *mniej* naturalnie. Co byś wybrał na pierwsze wprowadzenie pojęcia, a co do gęstego omówienia procedury krok po kroku?
 - Dwa ustalenia przeczą intuicji: studenci, którzy podczas zadań tłumaczeniowych najintensywniej czytali wynik pracy SI, mieli najsłabszą płynność wypowiedzi, a uczeń, który odpowiedział dwoma słowami, został oceniony jako poprawny, podczas gdy pełniejsza odpowiedź ustna została zakwestionowana. Na ile interfejs głosowy mierzy płynność werbalną, a nie zrozumienie?
 - Agent głosowy z brytyjskim akcentem był traktowany jako narzędzie, podczas gdy agenci z akcentem indyjskim i afroamerykańskim byli antropomorfizowani i traktowani jak rówieśnicy w [[k-12]] [[group-work|pracy grupowej]]. Jeśli akcent zmienia to, jak uczeń odnosi się do agenta, kto powinien decydować, z jakim głosem produkt edukacyjny trafia na rynek?

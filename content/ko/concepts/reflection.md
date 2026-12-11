@@ -12,9 +12,9 @@ level: [higher ed, k 12]
 page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:40:57-05:00"
 translation_of: "concepts/reflection"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -83,6 +83,8 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 다른 연구자들은 성찰을 평가 기계장치 안에 위치시킵니다. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha와 Hidayat(2026)]]은 구조화된 성찰을 사후에 덧붙이는 요소가 아니라 다음 피드백 주기를 재보정하는 살아 있는 입력으로 만듭니다. [[pedlow-genai-selfassessment-2026|Pedlow와 Maldon(2026)]]은 학기 전후의 [[self-assessment|자기평가]] 안에 안내된 성찰을 심어 GenAI와 함께하는 [[academic-integrity|정직성]]과 윤리적 확신에 이르는 경로로 삼습니다.
 
 가장 유용한 경고는 [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard와 Prilop(2026)]]에게서 나옵니다. 덴마크 상급중등학교 8곳(교사 59명, 학생 48명)을 1년간 연구한 이들은 설명, 창작, 영감, 개선이라는 네 가지 GenAI 실천이 열한 개의 과정으로 확장되며, 각 과정이 성찰적 사고를 지지할 수도 대체할 수도 있음을 발견했습니다.
+
+생성된 이미지는 빈틈을 메우는 것이 아니라 드러낼 수 있습니다. AI가 생성한 시각 자료로 성찰 과제를 설명한 1학년 학생 열 명에 대한 [[al-muhtadi-ai-reflective-visuals-assessments-2026|탐색적 연구]]에서, 학생들은 가치가 그림 자체가 아니라 프롬프트를 쓰고, 빈약하거나 부정확한 이미지를 판정하고, 수정하는 순환에 있었으며, 실패한 시도가 종종 오해를 드러냈다고 보고했습니다. 이 연구는 규모가 작고 단일 강좌이며 학생들이 말한 것에 기반하므로, 학습에 관한 주장이 아니라 설계 가설을 뒷받침합니다. 교정이 곧 과제일 때 산출물이 유용하다는 것입니다.
 
 ## AI 성찰 파트너는 보이지 않게 실패할 수 있습니다
 

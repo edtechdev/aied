@@ -1,7 +1,7 @@
 ---
 title: Uundaji wa Nadharia katika AI katika Elimu
 created: "2026-10-13T06:00:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -58,7 +58,7 @@ Kundi linalokua la makala linaunda wazi nadharia mpya kwa enzi ya AI badala ya k
 Msimamo wa bandia unaongeza ombi la ushindani ambalo linatangaza madai: linataja *matangazo ya bandia* na *usimamizi wa uandishi* — nafsi inayosautiwa kwa wingi lakini isiyoandikwa — na linatabiri mwingiliano wa kupishana ambapo uandishi na ulinganifu wa hadithi ya maamuzi ya maisha vilivyokadiriwa husonga kwa mwelekeo tofauti ([[synthetic-position-self-authorship-2026|Du et al. (2026)]]).
 - **Agentivism.** [[yan-agentivism-learning-theory-ai-2026|Yan and Gašević (2026)]] wanapendekeza Agentivism kama kiwango cha kati ya [[human-ai-collaboration|mwingiliano wa binadamu-AI]], wakifafanua kujifunza kama ukuaji wa kudumu wa uwezo wa binadamu badala ya kukamilisha kazi kwa mafanikio na AI, na wakitaja mifumo minne: wakala uliokabidhiwa, ufuatiliaji na uhakiki wa kiakili, uingizaji upya wa ndani, na uhamisho chini ya msaada uliopunguzwa. Kile kinachoitenga kwa maombi mengine kwenye ukurasa huu ni uwezo wa kukanushwa: inatangaza madhai sita, ikijumuisha kuwa kujifunza ni imara zaidi wakati AI inahifadhi uwajibikisho wa mwanafunzi kwa kuweka muundo wa shida, kuweka vigezo na udhibitisho kuliko inapotolea majibu, na kuwa kuhitaji uhakiki kunapaswa kuboresha utendaji ulioahirika huku ukabidhiwa mara kwa mara bila upya usio na mwendo usiozui ukiwapunguza wanafunzi urekebishaji wao wa uwezo wao wenyewe.
 
-Kutunga nadharia upande wa mwalimu sasa unafanya dhamana ileile ya kufanyiwa majaribio: Mfumo wa Uwezo–Maamuzi unaweka uwezo wa [[tpack|AI-TPACK]] juu ya mtazamo na udhibiti wa tabia unaohusika, na unataja hali nne za kukanusha — kushindwa kwa upatanishi, kuanguka kwa ubaguzi, ubatili wa kudhibiti, na upitishaji wa muktadha — ingawa mfano unabaki haujafanyiwa majaribio ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+Kutunga nadharia upande wa mwalimu sasa unafanya dhamana ileile ya kufanyiwa majaribio: Mfumo wa Uwezo–Maamuzi unaweka uwezo wa [[tpack|AI-TPACK]] juu ya mtazamo na [[theory-of-planned-behavior|udhibiti wa tabia unaohusika]], na unataja hali nne za kukanusha — kushindwa kwa upatanishi, kuanguka kwa ubaguzi, ubatili wa kudhibiti, na upitishaji wa muktadha — ingawa mfano unabaki haujafanyiwa majaribio ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Wakala mwenza wa kiakili.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Kujifunza na Mashine]] inajenga "kuelekea nadharia ya wakala mwenza wa kiakili," mfano unaoelekezwa na nadharia wa jinsi wanafunzi na mifumo ya GenAI wanavyozalisha maarifa na ufahamu kwa pamoja.
 - **Msingi wa kiasili uliopungua (ACB).** [[absent-cognitive-baseline-2026|Msingi wa Kiasili Uliopungua]] inatunga nadharia ya pengo la kimuundo katika [[self-assessment|tathmini binafsi]] ya kitaaluma ya wanafunzi wenye uzoefu wa AI kutoka mwanzo — mfumo wa vipimo vitatu unaoeleza kwa nini wanafunzi wanakadiria kupita kujifunza kwao wakati AI inapanda utendaji.
@@ -97,7 +97,9 @@ Kitendawili cha msuguano kinatoa upanuzi mwingine wa nadharia iliyokwishakithiri
 
 ## Tatizo la matumizi ya nadharia katika AIEd
 
-Utungaji wa nadharia wa uwanja hautofautiani kikamilifu. [[limitations-in-aied-research|Vikomo katika utafiti wa AIEd]] vinarekodi kuwa masudio ya AIEd mara nyingi yanatumia nadharia kwa udhaifu au bila kufikiri — udhaifu wa mbinu unaojirudia pamoja na mapengo ya kurudia na ya upimaji. Mapitio yanagundua masudio mengi ya AIEd yanatumia nadharia kwa unene au pasipo kabisa (mfano, [[llm-critical-thinking-teamwork-review|mapitio ya fasihi]] yanayoonya masudio machache yanaweka uingiliaji katika nadharia ya kujifunza). Hii inafanya maendeleo ya nadharia — na matumizi ya nadharia — kuwa wasiwasi wa ubora kiasi kile kama pato la kitaaluma, ikihusiana na [[research-methods-aied|mbinu za utafiti]] na [[ai-ed-evaluation|tathmini ya aIEd]].
+Utungaji wa nadharia wa uwanja hautofautiani kikamilifu. [[limitations-in-aied-research|Vikomo katika utafiti wa AIEd]] vinarekodi kuwa masudio ya AIEd mara nyingi yanatumia nadharia kwa udhaifu au bila kufikiri — udhaifu wa mbinu unaojirudia pamoja na mapengo ya kurudia na ya upimaji. Mapitio yanagundua masudio mengi ya AIEd yanatumia nadharia kwa unene au pasipo kabisa (mfano, [[llm-critical-thinking-teamwork-review|mapitio ya fasihi]] yanayoonya masudio machache yanaweka uingiliaji katika nadharia ya kujifunza). Hii inafanya maendeleo ya nadharia — na matumizi ya nadharia — kuwa wasiwasi wa ubora kiasi kile kama pato la kitaaluma, ikihusiana na [[research-methods-aied|mbinu za utafiti]] na [[ai-ed-evaluation|tathmini ya AIEd]].
+
+Uendelezaji wa mfumo una hatua kabla ya kukanushwa: iwapo watu ambao wangetumia uainishaji wanasoma aina zake kwa namna moja. Wafanyakazi watatu wa kitaaluma katika taasisi moja ya New Zealand ya ufundi na ya elimu ya juu walipima uainishaji nane wa Wigo wa Kazi za Ufundishaji wa AI-Mwalimu na kurudisha kappa ya Fleiss ya 0.73, ikisomwa kama kubwa na kutolewa kama hatua ya kwanza katika ajenda ya [[ai-ed-evaluation|tathmini ya mfumo]] inayorudiwa. Ukaguzi huo una dari — jopo liliidhinisha ngazi za kiutaratibu, likakataa kuhukumu ngazi za matumizi ya pamoja na za tathmini, na likagawanyika kuhusu kazi ya ubunifu na ya kuhamasisha — kwa hivyo uwezo wa kusomeka kwa wasomaji watatu umethibitishwa wakati ugawaji mkuu wa mfumo unabaki bila kupimwa ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Uhusiano na falsafa ya AI katika elimu
 

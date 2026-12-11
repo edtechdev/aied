@@ -1,7 +1,7 @@
 ---
 title: Uso improprio dell'IA e danno all'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:53:23-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ Il concetto centrale, articolato in [[genai-performance-vs-learning|distinguere 
 
 ## La dipendenza come percorso verso il burnout
 
-L'uso improprio danneggia più del risultato. Un'indagine su 276 studenti universitari cinesi
+L'uso improprio danneggia più del risultato. Un'indagine su 276 [[undergraduate-education|studenti universitari]] cinesi
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) ha modellato la dipendenza dall'IA come mediatrice tra
 risorse protettive del discente e burnout da apprendimento, e ha trovato che portava l'intero effetto: l'[[self-efficacy|auto-efficacia accademica]]
 e, più debolmente, il supporto degli [[teacher-role|insegnanti]] riducevano entrambi la dipendenza dall'IA, che a sua volta prediceva il burnout. Entrambi i percorsi indiretti

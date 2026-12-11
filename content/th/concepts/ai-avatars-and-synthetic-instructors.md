@@ -14,7 +14,7 @@ contributors: [editor]
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: '2026-11-22T12:10:00-05:00'
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: '2026-12-01T17:08:43-05:00'
-updated: '2026-12-01T17:08:43-05:00'
+updated: "2026-12-10T23:39:22-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -45,7 +45,7 @@ updated: '2026-12-01T17:08:43-05:00'
 
 ## หกบทบาทที่มนุษย์สังเคราะห์สามารถครองได้
 
-**ผู้สอนบนหน้าจอ** ผู้นำเสนอที่ถูกโคลนส่งวิดีโอที่บันทึกไว้ ในรายวิชาปีหนึ่งขนาดใหญ่ออนไลน์ [[personalized-ai-generated-videos-preference-2026|Tomlinson และคณะ (2026)]] เรนเดอร์ตัวแปรที่ปรับให้เข้ากับสาขาวิชาของแต่ละหัวข้อสามแบบด้วยอวตาร HeyGen ที่โคลนจากผู้สอน ตรวจทานก่อนเผยแพร่ และส่งขึ้น LMS
+**ผู้สอนบนหน้าจอ** ผู้นำเสนอที่ถูกโคลนส่งวิดีโอที่บันทึกไว้ ในรายวิชา[[undergraduate-education|ระดับปริญญาตรี]]ขนาดใหญ่ออนไลน์ [[personalized-ai-generated-videos-preference-2026|Tomlinson และคณะ (2026)]] เรนเดอร์ตัวแปรที่ปรับให้เข้ากับสาขาวิชาของแต่ละหัวข้อสามแบบด้วยอวตาร HeyGen ที่โคลนจากผู้สอน ตรวจทานก่อนเผยแพร่ และส่งขึ้น LMS
 
 **ติวเตอร์หรือตัวแทนทางการสอน** [[elevate-genai-virtual-tutors|ELEVATE]] สร้างติวเตอร์อวตาร 3D ที่ทำงานทั้งหมดบนฮาร์ดแวร์ภายในเครื่อง โดยมีชั้นที่หันหน้าสู่ครูควบคุมบุคลิกภาพ เสียง จุดยืน และจังหวะ [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] อธิบายบทบาทเดียวกันในสื่อแบบดื่มด่ำ: เอเจนต์ที่ชี้นำ ตั้งคำถาม และอธิบาย
 

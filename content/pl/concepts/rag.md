@@ -1,7 +1,7 @@
 ---
 title: RAG (Retrieval-Augmented Generation) – generowanie wspomagane wyszukiwaniem
 translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T00:23:42-05:00"
+updated: "2026-12-10T21:36:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -46,8 +46,9 @@ Lokalny wariant tego wzorca jest udokumentowany dla [[physics-education|nauczani
 - **Ugruntowanie jest tak dobre, jak przegląd źródeł:** tylko 1 z 12 uczestników zauważył celowo niedopasowaną kartę źródła, więc etykieta pochodzenia może działać jak pieczęć autorytetu, a nie zaproszenie do weryfikacji wyszukanego materiału ([[veriforge-narrative-drafting-scaffolding-2026|Sun i in. (2026)]]).
 - **Ugruntowanie poprawiło to, jak oceniano informację zwrotną, a nie to, co studenci z nią zrobili.** Dodanie wyszukiwania do narzędzia recenzji SI podniosło postrzeganą jakość (d = 0.45) i użyteczność (d = 0.67) w dwóch kohortach pisania na studiach [[graduate-education|magisterskich]], podczas gdy postrzegana możliwość działania nie zmieniła się (d = −0.06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes i in. (2026)]]).
 - **Tutoring oparty na programie nauczania:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] wyszukuje odpowiednie materiały programowe, aby dostarczać kontekst odpowiedziom korepetytora, zapewniając zgodność z treścią kursu.
+- **Poprawna odpowiedź może być poza zakresem.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu i Lee, 2026]] nazywają *rozproszenie odpowiedzi*: konstrukty wykraczające poza program nauczania zrealizowany do momentu zapytania, niezależnie od trafności faktycznej. W randomizowanym badaniu ze 106 studentami programowania konfiguracja ugruntowana w programie obcięła konstrukty poza zakresem z 38% do 7% tych, które przedstawiła, podczas gdy trafność oceniana przez ekspertów zmieniła się najmniej, a dopasowanie do programu najbardziej.
 - **Wyszukiwanie w grafie wiedzy kursu:** poza wyszukiwaniem po indeksie dokumentów, takim jak w [[retrieval-augmented-tutoring-algorithm-kite|KITE]], wyszukiwanie może też działać na [[knowledge-graph|grafie wiedzy]] kursu: w module laboratorium wirusologii asystent odpowiadał wyłącznie z tego grafu, a klasa uczona z asystentem, adaptacyjnym routingiem i symulacją przewyższyła klasę niezmienioną ([[ai-multifactorial-virology-lab-teaching-2026|Liu i in., 2026]]).
-- **Wdrożenie lokalne dla kontroli instytucjonalnej:** CourseChat prowadzi wielokursowego korepetytora RAG dla [[business-education|edukacji menedżerskiej]] na studiach licencjackich na lokalnych hostach brzegowych z lokalną bazą wektorową i modelem 8B serwowanym przez Ollama, utrzymując materiały kursu i dialog studentów w infrastrukturze kampusu; wybór modelu stał się wspólną decyzją sprzętowo-serwisową, gdy większe kandydatury nie przeszły progu opóźnienia ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **Wdrożenie lokalne dla kontroli instytucjonalnej:** CourseChat prowadzi wielokursowego korepetytora RAG dla [[undergraduate-education|studiów licencjackich]] w [[business-education|edukacji menedżerskiej]] na lokalnych hostach brzegowych z lokalną bazą wektorową i modelem 8B serwowanym przez Ollama, utrzymując materiały kursu i dialog studentów w infrastrukturze kampusu; wybór modelu stał się wspólną decyzją sprzętowo-serwisową, gdy większe kandydatury nie przeszły progu opóźnienia ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **Wyszukiwanie ugruntowane w programie nauczania nie wyróżniło się w zakresie czasu.** Aila wyszukuje w zweryfikowanych jakościowo planach programowych Oak National Academy, a nauczyciele w jej badaniu poświęcili 0.76 czasu na przygotowanie lekcji w porównaniu z grupą kontrolną ([[roy-aila-lesson-planning-teacher-choices-2026|Roy i in., 2026]]). Raport czyta to jako podobne do 0.69 z ogólnego badania [[generative-ai|ChatGPT]], więc to nie ugruntowanie w zweryfikowanych treściach programowych je różniło.
 - **Indeksowanie podręczników i materiałów:** [[book-level-synthetic-textbook-organization|Syntetyczna organizacja podręcznika]] indeksuje treści edukacyjne do wyszukiwania. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] rozszerza wyszukiwanie na diagramy strukturalne.
 - **Integracja z potokiem treningowym:** [[llm-training-and-fine-tuning|Pedagogiczny trening LLM]] wykorzystuje RAG, aby ugruntować trening korepetytora w najlepszych praktykach edukacyjnych.
@@ -61,6 +62,8 @@ Lokalny wariant tego wzorca jest udokumentowany dla [[physics-education|nauczani
 
 Wyszukiwanie służy też dziedzinom, w których odpowiedź jest argumentowana krokami, a nie cytowana: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] wyszukuje w wyselekcjonowanych pytaniach z teoretycznej informatyki i jest oceniany po tym, czy kroki rozumowania się pojawiają, a nie czy pasuje kluczowe zdanie.
 
+
+**Żaden zrecenzowany system nie łączy wyszukiwania, autonomii i pamięci.** Synteza piętnastu badań opublikowanych między 2024 a 2026 r. znalazła sześć bez jakiegokolwiek wyszukiwania, tylko trzy łączące element agentowy z wyszukiwaniem i żadnego dodającego profil uczącego się, który aktualizuje się na podstawie wyniku własnych działań ([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). Artykuł proponuje czteroczęściową architekturę i protokół ewaluacji, a nie raportuje przebiegu. Czytany jako przegląd, a nie wynik, wskazuje, gdzie systemy personalizacji zwykle się zatrzymują: na ugruntowaniu odpowiedzi, a potem na zapamiętaniu, co uczący się z nią zrobił.
 
 ## RAG a dostrajanie
 

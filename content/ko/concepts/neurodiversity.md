@@ -1,7 +1,7 @@
 ---
 title: 신경다양성
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:06:45-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -52,6 +52,8 @@ AI 시대에 이 규정은 슬로건이 아니라 하나의 설계 시험이 됩
 - **초등 교실은 같은 집중을 보여 줍니다.** 신경포용적 초등 교실을 위한 에듀테크 범위 검토(기록 3,340건 선별, 연구 93편)는 증거가 자폐 학습자와 개별화된 학업·인지 지원에 집중되어 있고, 사회적, 의사소통적, 또래 상호작용 결과는 소외되었으며, 교육적 가치는 주로 교실 사용자가 아니라 연구자에 의해 검증되었음을 발견했습니다([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre(2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|난독증을 위한 AI의 학제간 고찰(Dabaghi, D'Urso and Sciarrone, 2026)]]은 2018-2024년 연구 72편을 대상으로, AI가 탐지, 보조 지원, [[personalized-learning|개인화]]에 쓰이고 있으며 이 갈래들이 통합되지 않고 나란히 진화하고 있고, 이 분야가 통합된 교육 이론보다는 기술적 기회에 더 많이 이끌린다는 것을 발견합니다. 탐지 연구([[sensor-and-gaze-analytics|EEG]], 시선 추적, [[machine-learning|머신러닝]] 모델)는 조기 개입을 위한 진단적 가능성을 보여 주지만, 흔히 특수 장비와 통제된 조건을 필요로 하여 보통 교실에서의 쓰임을 제한합니다. 이것이 이 흐름 전체가 계속 통과하지 못하는 실천적 시험입니다. 지원은 학생이 실제로 수강하고 있는 강좌에 안착해야 합니다.
+
+한 1차 연구는 사후 설문 대신 사용 자체를 관찰합니다. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett and Compton (2027)]]는 학생 24명(신경다양성 12명, 신경전형 12명)이 Microsoft Copilot에서 자료를 요약하고 자신의 세션을 재생하며 해설하게 했습니다. 두 집단 모두 요약하고, 출처를 밝히고, 바꿔 쓰고, 점검했습니다. 이유가 달랐습니다. 신경다양성 참가자는 자신의 정보처리 필요를 언급하고, 에너지를 아끼고 실행 요구를 관리하려 도구를 사용했으며, 학업 작업을 위한 비계로 서술했고, 일부는 상호작용을 인간화했습니다. 반면 신경전형 참가자의 서술은 속도와 편의에 머물렀습니다.
 
 ## 교실에서의 자폐와 ADHD
 
@@ -84,6 +86,8 @@ AI 시대에 이 규정은 슬로건이 아니라 하나의 설계 시험이 됩
 - **범주의 경계가 연구마다 달라,** "같은" 신경 유형의 연구 간 비교가 제한됩니다. 그리고 메타분석의 범주 간 차이는 유의하지 않은 것으로 보고되었습니다.
 - **이 분야의 고찰자들 스스로가 기술 주도적이라고 서술하는데,** 이는 개입에 대한 증거가 설계 지침이 가장 강한 바로 그 지점에서 얇다는 것을 뜻합니다.
 - **이제 생성형 AI 사용에 대한 비교 집단 연구가 나왔습니다.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]]는 신경발달 장애가 있는 집단과 없는 집단의 일본 대학·대학원생 477명을 조사하여, 주간 사용, 자기 평가 기술, 지각된 혜택, 지원 필요에서 집단 간 유의미한 차이를 발견하지 못했습니다. 음성과 이미지 상호작용에서만 DD 집단이 약간 높았으므로, 위의 단일 집단 격차에는 이제 하나의 직접적인 비교 사례가 존재합니다.
+
+**교수 태도가 설계 목표가 될 수 있습니다.** 지적 및 발달 장애가 있는 10명을 포함한 청년 21명의 소규모 사용자 연구는 신경다양성 참가자가 LLM 기반 로봇을 가르칠 수 있는 파트너로 대하고, 신경전형 참가자보다 더 많은 피드백과 더 많은 환경 안내를 주었음을 발견했습니다([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). 이 연구는 교실이 아니라 모의 가정에서 이루어졌지만, 신경다양성 학습자를 위한 설계 브리프에는 과제 지원만이 아니라 주체성도 들어가야 함을 시사합니다.
 
 ## 연결
 

@@ -9,9 +9,9 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 connected_resources: [teacher-dev]
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-12-10T19:25:00-05:00"
 translation_of: "concepts/chemistry-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -42,6 +42,8 @@ Pendidikan kimia telah menjadi ranah yang subur bagi penelitian AI dalam pendidi
 ### Tema penelitian utama
 
 **Desain laboratorium dan eksperimen yang didukung AI** merupakan kekuatan khas penelitian pendidikan kimia. **[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]** mengintegrasikan [[conversational-ai|chatbot]] AI ke dalam laboratorium kimia analitik tingkat sarjana lanjut: siswa memakai AI untuk **merancang panduan laboratorium**, melaksanakannya secara langsung, dan memvalidasikannya dengan profesional sertifikasi — secara signifikan meningkatkan kepercayaan diri eksperimental dan keterampilan [[critical-thinking|berpikir kritis]]/[[problem-solving|pemecahan masalah]] sambil menggeser peran staf dari demonstrasi "resep" ke pembimbingan. Alur [[philosophy-experimentation-ai-chemistry-2026|filsafat eksperimentasi]] menelaah bagaimana AI menyusun ulang epistemologi, ontologi (prediksi AI dalam ruang "liminal"), dan metodologi eksperimen kimia, serta memperingatkan adanya **[[agency|pergeseran agensi]]** dan ketergantungan berlebih.
+
+**Apa yang disertifikasi oleh ujian praktik.** Asesmen khas kimia analitik adalah praktikum laboratorium, dan Luzyanin berargumen bahwa asesmen itu menilai konstruk yang salah: siswa yang mereproduksi metode tercetak hingga target rendemen dan kemurnian telah menunjukkan kepatuhan pada resep, sementara pengoperasian instrumen, penelusuran kesalahan, dan pertimbangan keselamatan — yang dicari laboratorium analitik saat merekrut — tidak tercatat. Perbaikan yang diusulkan adalah membuat praktikum menjadi *open-book*, menempatkannya dalam [[inquiry-based-learning|kerja laboratorium berbasis inkuiri]] tempat siswa menyesuaikan dan mempertahankan metode, serta menambahkan [[oral-assessment|ujian lisan]]. Kasus itu disusun dari studi yang dikutip dan pengajaran penulisnya; desain ulangnya tidak dievaluasi ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
 
 **Pengajaran berbasis konteks dan berbasis inkuiri** memakai AI di dalam [[pedagogy|pedagogi]] yang terstruktur. **[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]** memadukan **model instruksional 7E** dengan simulasi PhET dan tutoring ChatGPT untuk kimia Kelas 10, dan menemukan prestasi serta keterlibatan yang secara signifikan lebih tinggi daripada pengajaran inkuiri saja atau pengajaran konvensional — menunjukkan sinergi antara kontekstualisasi, inkuiri terstruktur, dan AI adaptif. Hal ini terhubung dengan kerangka [[constructivist|konstruktivisme]] dan [[personalized-learning|pembelajaran yang dipersonalisasi]].
 

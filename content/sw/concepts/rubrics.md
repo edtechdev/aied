@@ -1,7 +1,7 @@
 ---
 title: "Rubriki"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-10T22:37:57-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -13,7 +13,7 @@ confidence: high
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
 connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
 translation_of: concepts/rubrics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Nguzo ambayo rubriki ya bidhaa inaidhani kwa utulivu ni kwamba kazi inabeba usha
 
 [[guo-sophistication-without-clarity-genai-delegation-2026|Guo na wenzake (2026)]] wanaweka upotevu katika kigezo kimoja: uandishi wa wanafunzi wao ulipata pointi 14.9 za urahisi wa kusomwa za Flesch katika mihula miwili bila AI kuhusika, wakati majibu ya mfano ya zero-shot yenye urefu unaolingana kwa ilani zile zile yalipata pointi 22.9 chini ya maandishi ya wanafunzi. Seli ya rubriki inayotunuku msamiati wa hali ya juu kwa hivyo hulipa kile ambacho ukabidhishaji usiohaririwa hutoa bure na kuadhibu ufasaha ambao kozi ilikuwa ikijenga, jambo linalofanya kigezo hicho kuwa kigeuza cha ukabidhishaji badala ya ishara ya ubora.
 
+Mahali uzito wa rubriki unapokaa huamua kile modeli inaweza kukipata kwa gharama ndogo, kwa hivyo uzito ni sifa ya uadilifu badala ya kipimo kisichoegemea upande. Ubunifu upya wa High wa masomo ya filamu ulivihamisha: rubriki ya insha iliyoachishwa ilipa muhtasari 20% na majadiliano 25%, na mbadala unaweka 10% kwa kichwa, 25% kwa muhtasari mfupi na 15% kwa bango. Pia inaongeza [[creativity|ubunifu]] wa kichwa, muhtasari mfupi na bango kama kigezo ambacho kazi yake ni kutenganisha kazi zilizo juu ya wastani na wastani badala ya kuzawadia ubora, jambo linalofanya kigezo kiwe kitenganishi kati ya ngazi badala ya ishara ya ubora ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
+
 Hoja hiyo imerudiwa, kwa tofauti, katika fasihi ya utafiti. [[human-ai-collaboration-design-education-rubric-2026|Ripoti ya Merit]] inaongeza [[tpack|TPACK]] kwa uwezo wa nne, Maarifa ya Uthibitishaji wa AI, kwa msingi kwamba rubriki inayoelekezwa kwa mchakato ni nzuri tu kadri uwezo wa mwalimu wa kuhukumu pato la uwezekano ulivyo. [[lasekan-making-learning-visible-genai-assessment-2026|Lasekan (2026)]] na [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] wote wanafanya uonekano wa hukumu kuwa tatizo la ubunifu: rubriki inapaswa kufanya njia ya hoja ionekane, si dai la mwisho peke yake. Uzi wa kawaida ni kwamba rubriki si tena msaada wa uwekaji alama tu bali maelezo ya kile kinachohesabiwa kama kazi ya mwanafunzi mwenyewe.
 
 ## Kubuni rubriki kwa kazi inayoonekana ya AI
@@ -63,6 +65,8 @@ Baadhi ya kazi hii ya ubunifu sasa inafanywa na miundo. [[harmogen-ai-assessment
 
 Utafiti wa kiubora wa waelimishaji wanaohamia rubriki ya uchanganuzi inayojua AI uliripoti uwekaji alama unaoteteweka zaidi wakati vigezo vilipotaja mchakato, ushiriki na matumizi ya maadili ya AI, wakati matumizi ya AI yaliyofichwa yalibaki yasiyogundulika [[estaphan-ai-aware-rubric-transition-2026|Estaphan et al. (2026)]].
 
+Vigezo vya mchakato vinaweza pia kushindwa kutoa ishara yoyote. Kwenye rubriki ya CREATE iliyotumika kwa maelekezo 21 yaliyowasilishwa, kigezo cha [[prompt-engineering|kubuni maelekezo]] kilikuwa na wastani wa 1.00 na yote 21 yalipimwa kama Mwanzo, wakati kigezo cha kutathmini hakikupimwa; wanafunzi walikuwa wameombwa kujaribu maelekezo yao tu "ikiwa wako tayari", kwa hivyo kazi haikuhitaji rasimu ya pili ambayo kigezo kilikusudiwa kuigundua. Mwandishi mmoja alipima karatasi za kazi na uaminifu kati ya wapimaji haukujaribiwa kamwe, jambo linalofanya kiwango cha chini kuwa sifa ya kazi na chombo badala ya ya wanafunzi ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
+
 ## Rubriki na uwekaji alama wa kiotomatiki
 
 Mara rubriki inaposomwa na mashine, inakuwa kiolesura kati ya muundo na alama. [[zhao-ai-supported-grading-rubric-refinement-2026|Zhao na wenzake (2026)]] walijaribu mchakato wa uwekaji alama wa LLM katika kozi mbili za kompyuta ambao ulifanya uamuzi huo huo wa kibainari wa kuwepo au kutokuwepo kwenye kila kipengele cha rubriki ambao mpimaji wa kibinadamu hufanya, ukirejesha hadi mawasilisho matano yaliyopimwa kwa mkono hapo awali kama mifano ya few-shot. Makubaliano ya AI–binadamu yalifikia 89–100%, na kutokubaliana kukawa chombo cha kurekebisha rubriki badala ya sababu ya kutoamini muundo. [[rubric-aware-grading-rec-cbm|REC-CBM]] hufanya rubriki kuwa uwakilishi wa ndani wa muundo, ili hoja iliyo nyuma ya alama iweze kuchunguzwa — jibu kwa pingamizi kwamba mpimaji mweusi sahihi hautumiki kwa sababu mwalimu hawezi kuuthibitisha.
@@ -72,6 +76,10 @@ Takwimu za kutegemewa katika fasihi hii ni za masharti, na sharti ni rubriki. [[
 [[yasar-llms-iterative-pedagogical-design-2026|Urekebishaji wa rubriki wa kurudia]] pamoja na GPT-4 uliinua makubaliano ya LLM–binadamu kwenye mabango 80 ya ubunifu kutoka 54.75% hadi 81.25%, ukichukulia rubriki kama kiolesura kinachoweza kurekebishwa kati ya nia ya kielimu na uamuzi wa mashine badala ya chombo kisichobadilika.
 
 Kiwango cha ubainifu cha rubriki yenyewe huweka kikomo: katika insha 39,500 na rubriki 144, makubaliano kamili yalikuwa 89% kwenye rubriki za ngazi mbili, yakashuka hadi 46% kwenye zile za ngazi tano, na kupanda tena hadi 83% pale mfano ulipokuwa na ujasiri ([[kainth-classification-vs-generative-ai-grading-2026|Kainth, 2026]]). Rubriki zenye uchanganuzi mzuri ndizo kwa hivyo mpaka wa kile mfano unaweza kuweka alama kwa usahihi, kwa hivyo ngazi za ziada hununua utofautishaji ambao mpimaji wa binadamu anaweza kutumia badala ya makubaliano ambayo mashine inaweza kuiga.
+
+Makubaliano kati ya wapimaji yanathibitisha uwezekano wa kutumika wa rubriki, si usawa wake na chombo iliichokibadilisha. Wahadhiri watano katika mkutano wa usawazishaji wa EAP walipima maandishi yale yale matano kwa rubriki iliyoandaliwa na ChatGPT ambayo timu yao ilikuwa [[human-in-the-loop-ai|imeandika upya]], wakiripoti uwiano wa ndani ya darasa wa 0.935; maandishi yalichaguliwa kufunika wigo wa alama, na hakuna mhadhiri aliyetumia rubriki ambayo moduli ingeitumia vinginevyo. Kushindwa kwa rasimu yenyewe kulikuwa kipimo cha ngazi kilichotenganishwa kwa wingi badala ya ubora, kwa hivyo maandishi yanayokuza mawazo mawili vizuri yalipata alama kama yale yanayokuza sita kwa hafifu — marekebisho, si modeli, ndiyo yanayopimwa na makubaliano hayo ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang na Wang, 2026]]).
+
+Muundo wa uchanganuzi si dhamana ya uaminifu. Katika ulinganisho wa vipimo vitano vya insha ishirini za uhandisi za [[undergraduate-education|shahada ya kwanza]], wapimaji wawili waliopimwa wakifanya kazi kwa rubriki moja na usawazishaji mmoja walikubaliana kwa 0.471 kuhusu kufikiri kwa kina na 0.706 kuhusu ujuzi wa taarifa, wakati uwiano wa ndani ya darasa ulioshirikishwa ulisoma 0.784, makubaliano mazuri kwa ujumla yakitegemea kipimo kilichoanguka chini ya kizingiti cha waandishi wenyewe. Kipimo ambacho wapimaji hawakuweza kushirikiana nacho kilibeba tofauti ya kikundi ambayo karatasi inaichukulia kama matokeo. Kugawanya rubriki katika vipimo kunanunua utambuzi na kunagharimu ulinganifu, kwa hivyo mgawo wa ngazi ya seli unapaswa kukaa kando ya alama ya ngazi ya seli kama [[assessment-validity|ushahidi wa uhalali]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang et al., 2025]]).
 
 ## Mifano bora, makala za kielekezi na usawazishaji
 

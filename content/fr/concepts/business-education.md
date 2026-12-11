@@ -1,7 +1,7 @@
 ---
 title: "Enseignement de la gestion et du management"
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:50:11-05:00"
 type: concept
 foundations: [ai-education, curriculum-design]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/business-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T17:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [ai-education, discipline-specific-aied, generative-ai, ai-literacy, case-based-learning, curriculum-design, assessment, ethics, academic-integrity, technology-acceptance-model, teacher-role, higher-ed, stem-education]
-connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026]
+connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -65,6 +65,7 @@ L'IA dans l'enseignement de la gestion est un volet [[discipline-specific-aied|d
 - **La validité de l'évaluation dans les cours de gestion est mesurable, pas seulement signalée comme une lacune.** Dans huit cohortes d'un cours de finance de première année (75 404 notes de questions), l'avantage des quiz non surveillés sur l'examen final surveillé a doublé après ChatGPT tandis que les scores surveillés ne bougeaient pas, et les auteurs estiment que 60 % de la marge exploitable avait été réalisée, 70 % dès 2024 ([[rodriguez-longarela-genai-unsupervised-assessment-finance-2026|Rodríguez Longarela & McGrath, 2026]]). La distorsion a porté sur les items conceptuels plutôt que sur les calculs, si bien que c'est au niveau des pondérations des notes du cours qu'une école de commerce peut d'abord l'observer.
 - **La [[automated-assessment|notation automatisée]] des travaux de gestion exige une validation sur les textes ciblés.** Sur 60 publications marketing d'étudiants issues d'une simulation BrandSim, [[automated-scoring-marketing-posts-agreement-2026|Li (2026)]] a constaté qu'un [[llm|LLM]] n'atteignait qu'un ICC(2,1) = .435 avec la moyenne humaine — les règles déterministes .091, un hybride à poids égaux .266 — alors que l'ajout de repères rédigés par le chercheur faisait monter le LLM à .846 sans modifier aucune note d'étudiant.
 - **Une alternative en enseignement de la gestion note le processus, pas le sujet.** Dans un apprentissage de première année du diplôme de Business Analyst, la notation exigeait une itération documentée et une [[collaborative-learning|collaboration]] entre pairs, et les étudiants qui recouraient à l'IA générative contestaient ses contre-arguments plutôt que de les reprendre tels quels ([[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]).
+- **La formation comptable a sa propre courbe d'adoption, mesurée à l'aune de la pratique.** Parmi 345 parties prenantes koweïtiennes, les praticiens de l'audit évaluaient la compétence technique des diplômés bien en dessous de l'évaluation des enseignants de comptabilité (d = 0,91). Les étudiants déclaraient aussi bien moins de confiance dans leur propre préparation à l'IA que leurs enseignants (2,78 contre 3,42). Un modèle structurel sur la même enquête de 2021 trouve que le lien entre l'IA et la qualité éducative perçue passait par la préparation technologique de l'établissement plutôt que directement ([[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed & Alrashed, 2026]]). Le chiffre de 31,4 % d'exactitude évaluative qu'il rapporte pour des portes de qualité de type Jidoka provient du modèle, et non d'une comparaison contrôlée.
 - **Enseigner l'IA comme élément de conception de processus à part entière.** [[ai-decision-checkpoints-bpm-education-2026|Jalali (2026)]] place un point de contrôle des décisions d'IA à chaque phase du cycle de vie de la gestion des processus d'affaires, dans six modules d'un cours de 152 étudiants, si bien que les étudiants construisent un agent fonctionnel de prise en charge par LLM puis découvrent, à un point de contrôle, que le véritable goulot d'étranglement est une file d'attente à deux personnes pour les enquêtes anti-fraude.
 
 ## Enseignement de l'économie et du management

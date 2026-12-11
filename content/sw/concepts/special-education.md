@@ -9,7 +9,8 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
+updated: "2026-12-10T23:29:08-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,7 +23,7 @@ ai_assist:
     date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -57,6 +58,7 @@ Elimu maalum ni uwanja ambao uwezo wa AI wa kubinafsisha na kubadilika unatoa ah
 
 **Maudhui ya uingiliaji yanayozalishwa na AI yanahitaji vidhibiti vya kabla ya kuzalisha, si tu mapitio.** [[adapted-stories-social-story-intervention-2026|Enkhjargal na wenzake (2026)]] waligundua wataalam wameipima zana ya Hadithi za Kijamii iliyobuniwa pamoja kuwa na urahisi wa matumizi mkubwa (SUS 86.8) hata hivyo waliiita picha zake za kijumla za Kimagharibi na kifuatiliaji cha tabia yake hakilingani na hukumu ya kliniki inayohusiana na malengo — vikwazo ambavo wangaviweka kabla ya kuzalisha.
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] anaanza kutoka kwenye nyenzo badala ya mazungumzo: mfano wa lugha na kuona husoma picha za Kazi za Sanduku la Viatu, zilizobuniwa ili lengo lionekane katika vitu, na kuzigeuza kuwa mpango ambao Nao humanoid hutekeleza au kuonyesha, akiripoti usahihi wa mpango katika kazi sita na hakuna data ya mwanafunzi.
+- **Mafunzo ya mikakati huhamishwa hadi vifungu vilivyoandikwa na mfano.** Wanafunzi wanne wa shule ya upili wenye ulemavu walipanda kutoka takriban asilimia 28 hadi zaidi ya asilimia 98 katika kutambua mada na kunukuu ushahidi baada ya mafunzo ya SRSD, na utendaji kwenye vifungu vilivyozalishwa na AI ulilingana na vile vilivyochapishwa ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue na Beach (2026)]]).
 - **Tabia yenye changamoto ndipo [[benchmark|vipimo vya walimu]] vinapoishia.** Kati ya majadiliano 923 yaliyotegemea kesi yaliyotolewa kutoka fasihi ya elimu maalum na saikolojia ya elimu, bora kati ya mifano 11 ilitimiza uingiliaji ulioandikwa katika 55.8% ya kesi zilizo wazi na 43.3% ya mipango ya muda mrefu ([[tutor-case-bench-challenging-behaviors-2026|Park na wenzake (2026)]]).
 
 ## Mabadiliko kwa waalimu wa elimu maalum
@@ -69,6 +71,10 @@ Elimu maalum ni uwanja ambao uwezo wa AI wa kubinafsisha na kubadilika unatoa ah
 - **Linda dhidi ya kutenga kwa maarifa.** [[genai-minoritized-knowledges-disability|Mitazamo ya kuchunguzi]] inaonya kuwa data ya mafunzo inayoelekea Magharibi inaweza kutenga maarifa yanayojikita kwenye ulemavu — kagua maudhui na zana za AI kwa haki ya maarifa pamoja na [[equity-in-ai-education|usawa]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] alirudia utafiti wa AI wa malengo ya IEP na kugundua kuwa faida ya wastani haikudumu chini ya mfumo wa ndani ya mshiriki, huku makubaliano duni kati ya ChatGPT na makadirio ya binadamu, jambo linalotahadharisha dhidi ya kuchukua malengo yaliyoandaliwa na AI kama sawa na yale yaliyoandikwa na binadamu.
+
+**Ushiriki ni kitu cha kwanza ambacho wakala hubadilisha, na kinaweza kuwa kitu pekee.** Wanafunzi wanane wenye tofauti za neva katika darasa la elimu maalum la Denmark walitumia wakala wa kizazi kwa kipindi kimoja cha hisabati, wakarekodi matukio ya ndani ya programu, na kujibu dodoso la vipengele kumi na viwili, bila hali ya kudhibiti na bila kipimo cha kujifunza ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca na Khalid, 2026]]). Wanafunzi walikaa kwenye kazi kwa muda mrefu zaidi na wakaomba msaada mara nyingi zaidi. Dokezo la ubuni linalofaa kuhifadhiwa ni kwamba, kwa kundi lenye tofauti nyingi, udhaifu wa wakala chini ya kushindwa kwa mtandao au muundo ni sifa ya ufikiaji badala ya kero ya kiinjiniya.
+
+**Fundisha AI, usipokee msaada wake pekee.** Katika utafiti mdogo usio wa darasani, vijana kumi wazima wenye IDD katika programu jumuishi ya baada ya sekondari walimchukulia roboti inayoendeshwa na LLM kama mshirika anayeweza kufundishwa, wakirekebisha maagizo na kutumia ishara za mazingira iliposhindwa ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Athari ya ubuni kwa programu za mpito na elimu maalum ni kujaribu majukumu yanayohifadhi wakala wa mwanafunzi, huku kupima matokeo ambayo utafiti haukukusanya.
 
 ## Dhana Potofu za Kawaida
 

@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục mầm non và đầu cấp tiểu học"
 created: "2026-11-30T10:13:06-05:00"
-updated: "2026-11-30T10:13:06-05:00"
+updated: "2026-12-10T23:12:41-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -10,7 +10,7 @@ connected_faqs: [ai-guidance-children-under-13]
 level: [k 12, preschool]
 confidence: high
 translation_of: "concepts/early-childhood-elementary-ai-education"
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -91,6 +91,8 @@ Vì người học nhỏ tuổi dễ bị tổn thương hơn và ít có khả 
 Một so sánh bốn quốc gia làm rõ thêm khoảng trống chương trình học: các hướng dẫn giáo dục mầm non cấp quốc gia của Nhật Bản, Hàn Quốc và Trung Quốc không chứa tham chiếu tường minh nào đến năng lực AI (kế hoạch hành động cấp thành phố của Thượng Hải là ngoại lệ duy nhất, và cũng không quy định tiến trình học tập), trong khi Australia chỉ cho thấy sự gắn kết hạn chế và không đồng đều — mạnh nhất ở việc tương tác với tác tử AI, vắng mặt ở việc hiểu các quan hệ người–AI — khiến năng lực AI bị để lại cho gia đình ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen và cộng sự (2026)]]).
 
 Một cửa sổ hình ảnh thần kinh đầu tiên về câu hỏi này đến kèm một lưu ý: trẻ 6–7 tuổi trò chuyện bằng lời năm phút với ChatGPT trong một máy MRI cho thấy kết nối trong mạng yếu hơn so với người lớn ở các mạng kiểm soát trán-đỉnh, mạng nổi bật và mạng chú ý lưng, ở điểm số sáng tạo tương đương, và thiếu sự ghép nối giữa sáng tạo và kết nối mà người lớn thể hiện. Vì các chức năng điều hành đó vẫn chưa trưởng thành ở lớp một, các tác giả đọc kết quả như có liên quan đến cuộc tranh luận về độ tuổi tối thiểu — đồng thời chỉ ra một yếu tố gây nhiễu về cách định khung và việc thiếu nhóm đối chứng không dùng ChatGPT như những giới hạn về điều mà nghiên cứu này có thể kết luận ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus và cộng sự (2026)]]).
+
+**Trong các bối cảnh giáo dục mầm non, AI sinh tạo đã đến như phần mềm văn phòng.** Bảy mươi lăm nhà giáo dục Australia mô tả việc dùng [[generative-ai|AI sinh tạo]] cho hành chính, lập kế hoạch và đánh giá, giao tiếp với gia đình và phát triển nghề nghiệp, và không ai dùng trong thời gian tiếp xúc trực tiếp với trẻ ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani và cộng sự, 2027]]). Lợi ích là thời gian và giàn giáo phân tích cho việc ghi chép; cái giá tích lũy theo độ bao phủ, từ quyền riêng tư của trẻ và giọng điệu thiếu chân thực ở một mục đích tới sự tha hóa nghề nghiệp và lo ngại về quản trị dữ liệu ở bốn mục đích. Một chính sách ngành giả định việc dùng trong lớp học sẽ nhắm sai cửa.
 
 ## Những hiểu lầm phổ biến
 

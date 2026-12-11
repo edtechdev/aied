@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: التربية الخاصة
 created: "2026-10-12T21:50:00-04:00"
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-10T21:55:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -62,6 +62,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 **المحتوى التدخلي المولّد بالذكاء الاصطناعي يحتاج ضوابط قبل التوليد لا المراجعة فحسب.** وجد [[adapted-stories-social-story-intervention-2026|Enkhjargal وآخرون (2026)]] أن الممارسين صنّفوا أداة القصة الاجتماعية المصممة مشتركًا عالية القابلية للاستخدام (SUS 86.8) مع أنهم وصفوا صورها بالغربية تعميميًا ومتعقّب سلوكها بأنه غير مطابق للحكم السريري المرتبط بالأهداف — وهي قيود كانوا ليضعوها قبل التوليد.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] تنطلق من المواد لا من المحادثة: فيقرأ نموذج رؤية-لغة صور مهام Shoebox — المصمَّمة بحيث يكون الهدف مرئيًا في الأشياء — ويحوّلها إلى خطة ينفّذها إنسان آلي بشري الشكل (Nao) أو يعرضها، مبلّغًا عن دقة الخطة عبر ست مهام ودون بيانات متعلّمين.
+- **تعليم الاستراتيجية ينتقل إلى المقاطع المكتوبة بالنموذج.** انتقل أربعة طلاب في المرحلة الثانوية من ذوي الإعاقة من نحو 28 في المئة إلى ما فوق 98 في المئة في تحديد الموضوع والاستشهاد بالأدلة بعد تعليم SRSD، وطابق أداؤهم على المقاطع المولَّدة بالذكاء الاصطناعي أداءهم على المنشورة ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue وBeach (2026)]]).
 - **السلوك الصعب هو حيث تتوقف [[benchmark|معايير]] اختبار المدرّسين.** فمن بين 923 حوارًا مرتكزًا على حالات مستمدًّا من أدبيات التربية الخاصة وعلم النفس التربوي، حقّق أفضل 11 نموذجًا تدخّلًا موثّقًا في 55.8% من الحالات المفتوحة و43.3% من الخطط الطويلة الأمد ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## دلالات على مدرّسي التربية الخاصة
@@ -74,6 +75,10 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **احرس من الإهمال المعرفي.** تحذّر [[genai-minoritized-knowledges-disability|المنظورات النقدية]] من أن بيانات التدريب الغربية المركزية قد تُهمّش المعرفة المتمركزة حول الإعاقة — فدقّق محتوى وأدوات الذكاء الاصطناعي من أجل العدالة المعرفية إلى جانب [[equity-in-ai-education|الإنصاف]].
 
 أعاد [[randolph-ai-special-education-replication-2026|Randolph وآخرون (2026)]] دراسة أهداف IEP بالذكاء الاصطناعي فوجدوا أن متوسط الأفضلية لم يصمد في نموذج داخل المشارك، مع توافق ضعيف بين تقييمات ChatGPT والتقييمات البشرية، وهو ما يحذّر من معاملة الأهداف المصوغة بالذكاء الاصطناعي كمعادلٍ للأهداف المكتوبة بشريًا.
+
+**الانخراط أول ما يغيّره الوكيل، وقد يكون الشيء الوحيد.** استخدم ثمانية طلاب ذوي تنوّع عصبي في صف تربية خاصة دنماركي وكيلًا توليديًا لجلسة رياضيات واحدة، وسجّلوا أحداثًا داخل التطبيق، وأجابوا استبيانًا من اثني عشر بندًا، دون شرط ضابط ودون مقياس تعلّم ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca وKhalid، 2026]]). فبقي الطلاب على المهمة مدة أطول وطلبوا المساعدة أكثر. وملاحظة التصميم الجديرة بالحفظ هي أنه، لمجموعة غير متجانسة، فإن هشاشة الوكيل عند فشل الشبكة أو التنسيق خاصية إتاحة لا إزعاج هندسي.
+
+**علّم الذكاء الاصطناعي، لا تلقَّ المساعدة منه فقط.** في دراسة صغيرة خارج الصف، تعامل عشرة شبان بالغين من ذوي الإعاقات الذهنية والنمائية في برنامج ما بعد ثانوي شامل مع روبوت مدعوم بنموذج لغوي كبير كشريك قابل للتعليم، فعدّلوا التعليمات واستخدموا إشارات بيئية حين فشل ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). ودلالة التصميم لبرامج الانتقال والتربية الخاصة هي اختبار الأدوار التي تحفظ فاعلية المتعلّم، مع قياس نواتج لم تجمعها الدراسة.
 
 ## المفاهيم الخاطئة الشائعة
 

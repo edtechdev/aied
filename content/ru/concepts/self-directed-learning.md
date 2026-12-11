@@ -2,6 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Самонаправленное обучение
 created: "2026-10-13T20:55:00-04:00"
+updated: "2026-12-10T22:17:53-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -9,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -22,7 +23,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 
 ---
 
@@ -51,7 +52,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 - **Учащиеся хотят думающего партнёра, а не оракула.** Опрошенные взрослые учащиеся хотели, чтобы ИИ провоцировал рефлексию и верифицировал, а не выдавал ответы, и оставлял за ними контроль над [[recommender-systems-and-learning-paths|учебным путём]], а не предписывал его ([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 - **Делегирование выбора цели — не то же самое, что его поддержка.** Постановка цели — ключевой акт учащегося, и данные бенчмарка говорят, что модели делают это иначе. Против 175 человек GPT-5, Claude Sonnet 4.5 и Qwen3 32B повторно выбирали предыдущую цель в 0,93, 0,93 и 0,94 испытаний против 0,54 ± 0,18 у людей. Энтропия целей составила от 0,12 до 0,20 против 1,67 ± 0,14, и промпты chain-of-thought и персоны не закрыли разрыв. Система, предлагающая, что учить дальше, воспроизводит более узкий поиск, чем учащийся, которого она замещает ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
-- **Бездумное использование подрывает СНО.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] показывают, что **бездумное использование GenAI** — принятие результатов ИИ без критической оценки — значительно вредит СНО студентов бакалавриата как напрямую, так и через разрушение [[self-efficacy|самоэффективность]] и [[motivation|мотивация]] (модель объяснила 75,3% дисперсии СНО; TUGA β = −0,42). Негативный эффект на мотивацию был сильнее у студентов мужского пола, а на самоэффективность — сильнее у студенток. Это связывается с более широким риском [[cognitive-offloading|чрезмерной опоры]].
+- **Бездумное использование подрывает СНО.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] показывают, что **бездумное использование GenAI** — принятие результатов ИИ без критической оценки — значительно вредит СНО [[undergraduate-education|студентов бакалавриата]] как напрямую, так и через разрушение [[self-efficacy|самоэффективность]] и [[motivation|мотивация]] (модель объяснила 75,3% дисперсии СНО; TUGA β = −0,42). Негативный эффект на мотивацию был сильнее у студентов мужского пола, а на самоэффективность — сильнее у студенток. Это связывается с более широким риском [[cognitive-offloading|чрезмерной опоры]].
+- **Разрыв в издержках между получением ответа и его проверкой предлагается как механизм этого дрейфа.** Wang (2026) утверждает, что интерфейс делает получение ответа почти бесплатным, тогда как проверка остаётся дорогой, и называет эту разницу асимметрией издержек взаимодействия — время, операции и субъективное усилие, сопоставляемые в рамках одной и той же задачи ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). Статья — нарративный обзор 31 источника без собственных данных, и она предлагает три фальсифицируемых положения: более высокая ожидаемая стоимость проверки повышает непроверенное принятие; встроенный в интерфейс поиск источников улучшает последующую работу без ИИ; правила оценивания модерируют выбор. Следствие в том, что эрозия сидит в интерфейсе и правилах оценивания, а не только в готовности учащегося проверять.
 
 - **Ненаправленное использование в масштабе популяции.** Среди 4 062 учащихся 136 немецких средних школ использование GenAI для выполнения заданий и для обучения росло в течение одного учебного года (d = 0,35 и 0,33), причём лишь 5% учащихся никогда не пользовались инструментами; более низкие предшествующие достижения предсказывали больше последующего использования во всех шести предметах, однако ни одна из форм использования не предсказывала последующие достижения ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
 

@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: Simulazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T19:50:16-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -48,6 +48,7 @@ La simulazione sta al cuore delle [[experiential-learning|esperienziali]] e dell
 ### IA e simulazione
 
 - **Ambienti alimentati dall'IA:** le simulazioni adattive aggiustano difficoltà e scenari allo stato dello studente, collegandosi all'[[adaptive-learning|apprendimento adattivo]] e al coaching basato sull'[[reinforcement-learning|apprendimento per rinforzo]].
+- **Pazienti virtuali come preparazione all'abilitazione:** aggiungere una piattaforma di pazienti virtuali con IA a un corso di tedesco infermieristico di 600 ore ha ridotto gli insuccessi al primo tentativo dell'esame B2 dal 66,7% al 25,0% (n = 25), con il guadagno concentrato nel parlato attivo ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich et al. (2026)]]).
 - **L'[[virtual-and-augmented-reality|ambiente virtuale]] e lo strato di IA sono guadagni separabili.** In un'unità di tre settimane sulla legge di Ohm in classe 9, il rendimento aggiustato era 23,45 su 30 con un laboratorio virtuale supportato dall'IA, 20,51 con lo stesso laboratorio senza IA e 16,57 in un laboratorio fisico ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li e Ahmad (2026)]]). Classi intatte sono state assegnate con un docente diverso ciascuna, quindi questo descrive tre sistemazioni d'aula, non l'agente da solo.
 Un modulo di laboratorio di virologia mostra il problema di attribuzione opposto: la sua classe superava la pratica virtuale molto più spesso, ma la simulazione arrivava con un grafo del corso, un assistente fondato sul materiale e un instradamento adattivo, così il suo contributo specifico non può essere isolato ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 
@@ -71,7 +72,7 @@ Il costo e il formato di erogazione sono questioni separabili dalla fedeltà. Un
 
 - **Il gioco di ruolo mette lo studente nella parte.** Laddove gli agenti simulati forniscono la controparte, il gioco di ruolo dà quella parte allo studente. [[remind-robot-mediated-roleplay-antibullying-2026|Sanoubari e colleghi (2026)]] hanno fatto guardare a 18 bambini di 9-10 anni una scena di bullismo interpretata da robot sociali, ragionare sulla posizione di ciascun personaggio, quindi provare a difendersi manovrando un avatar robotico, e hanno riportato guadagni nell'[[self-efficacy|autoefficacia]] percepita nel difendere, più credenze meglio calibrate sul fatto che affrontare un bullo lo fermi effettivamente. Il loro inquadramento, il robot-mediated applied drama, mantiene un facilitatore umano nel ruolo del Forum Theatre e confina l'automazione al controllo della narrazione, il che è un promemoria utile del fatto che la parte impegnativa del gioco di ruolo è la riflessione anziché il macchinario. [[lock-integrating-ai-online-learning-higher-ed-2025|Lock, Arteaga e Johnson (2025)]] collocano il gioco di ruolo accanto alla simulazione tra le strategie su cui si basa l'[[online-teaching-and-learning|apprendimento online]] supportato dall'IA.
 
-- **I guadagni di ragionamento sono stati misurati dentro casi scritti a copione.** Una revisione di scoping di trenta studi sulla simulazione clinica basata sull'IA nella [[medical-education|formazione medica]] di primo ciclo ha trovato che ventitré di essi (76,7%) si basavano su pazienti virtuali o chatbot testuali, e i casi erano per lo più delimitati, con elementi di dati preselezionati e variabilità limitata ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Quindi i guadagni riportati nel ragionamento clinico descrivono la prestazione dentro uno scenario curato, non la gestione di uno scenario mal definito. Il contributo più duraturo della revisione è l'evidenza di processo: log con marca temporale e trascrizioni hanno esposto una raccolta dati ristretta, ipotesi mai riviste ed eccesso di fiducia dietro prestazioni diagnostiche deboli, che un esame scritto non può vedere.
+- **I guadagni di ragionamento sono stati misurati dentro casi scritti a copione.** Una revisione di scoping di trenta studi sulla simulazione clinica basata sull'IA nell'ambito della [[medical-education|formazione medica]] [[undergraduate-education|universitaria]] di primo ciclo ha trovato che ventitré di essi (76,7%) si basavano su pazienti virtuali o chatbot testuali, e i casi erano per lo più delimitati, con elementi di dati preselezionati e variabilità limitata ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Quindi i guadagni riportati nel ragionamento clinico descrivono la prestazione dentro uno scenario curato, non la gestione di uno scenario mal definito. Il contributo più duraturo della revisione è l'evidenza di processo: log con marca temporale e trascrizioni hanno esposto una raccolta dati ristretta, ipotesi mai riviste ed eccesso di fiducia dietro prestazioni diagnostiche deboli, che un esame scritto non può vedere.
 
 - **Studenti simulati:** i modelli del comportamento studentesco consentono ai [[research-methods-aied|ricercatori]] e ai progettisti di testare [[intelligent-tutoring|sistemi di tutoring]] e [[curriculum-design|curriculum]] prima della messa in esercizio effettiva, fondando lo [[student-modeling|modellamento dello studente]] e il [[knowledge-tracing|tracciamento delle conoscenze]].
 
@@ -101,6 +102,12 @@ Il costo e il formato di erogazione sono questioni separabili dalla fedeltà. Un
 La simulazione si collega all'[[active-learning|apprendimento attivo]], all'[[adaptive-learning|apprendimento adattivo]] e al [[pedagogical-agent|agente pedagogico]]. È un meccanismo per l'apprendimento esperienziale e [[constructivist|costruttivista]] ed è amplificata dalla capacità dell'IA di generare ambienti di pratica adattivi e realistici.
 
 L'apprendimento basato sulla simulazione include ora pazienti, studenti e partner di gioco di ruolo sintetici, e [[ai-avatars-and-synthetic-instructors|avatar IA]] sostiene che le loro questioni di consenso, divulgazione e fedeltà della persona non sono le stesse della fedeltà delle attrezzature o degli scenari.
+
+## Dove la simulazione smette di essere la parola giusta
+
+Tre cose vengono chiamate simulazione in questa letteratura, e insegnano competenze diverse. Un **laboratorio virtuale** simula l'apparato, quindi ogni lettura è calcolata e ogni guasto è progettato; è un modello di un esperimento. Un **laboratorio remoto** non simula nulla, perché l'attrezzatura e la misura sono reali e manca solo la stanza. Un **gemello digitale** tiene accanto a un sistema fisico una controparte computazionale viva, così uno studente può confrontare ciò che il modello ha previsto con ciò che il banco ha fatto.
+
+La distinzione conta per ciò che uno studio può affermare. Un confronto che chiama «simulazione» un laboratorio virtuale e «pratico» un laboratorio remoto sta testando due cose diverse insieme, e gli studi pubblicati lo fanno abitualmente. I [[virtual-labs|laboratori virtuali e remoti]] coprono le sistemazioni e l'evidenza su di esse; la simulazione riguarda il modello che sostituisce il mondo.
 
 ## Che cosa non può essere delegato
 

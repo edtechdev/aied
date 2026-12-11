@@ -10,7 +10,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutor
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
 contributors: [editor]
 created: "2026-12-01T19:35:16-05:00"
-updated: "2026-12-01T19:35:16-05:00"
+updated: "2026-12-10T23:34:20-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -71,6 +71,8 @@ updated: "2026-12-01T19:35:16-05:00"
 - **แพลตฟอร์มแบบกรรมสิทธิ์เฉพาะ**สร้างอุปสรรคต่อการวิจัย: นักวิจัยที่ต้องการทำซ้ำหรือขยายการทดลอง[[adaptive-learning|การเรียนแบบปรับเหมาะ]]มักถูกจำกัดไว้กับแพลตฟอร์มปิดจำนวนน้อย
 - **แพลตฟอร์มเปิด**ลดอุปสรรคนี้ **OATutor** เป็นระบบสอนพิเศษแบบปรับเหมาะโอเพนซอร์สระบบแรกที่สร้างบนหลักการ ITS — ฐานโค้ดสัญญาอนุญาต MIT พร้อมคลังเนื้อหาพีชคณิตแบบ Creative Commons การประมาณระดับความเชี่ยวชาญด้วย[[knowledge-tracing|การติดตามความรู้]] และการทดสอบ A/B ในตัว — เปิดทางให้นักวิจัยแยกโค้ด ทดลอง และเผยแพร่ระบบครบวงจรทั้งหมด ([[oatutor-open-source-adaptive-tutor-2023|Pardos และคณะ, 2023]])
 - **ความโปร่งใสถูกเปิดเผยไว้ล่วงหน้าเท่านั้น** ในการตรวจสอบนโยบายแพลตฟอร์ม 48 แห่งชุดเดียวกัน การเก็บข้อมูลและการแบ่งปันกับบุคคลที่สามถูกเปิดเผยค่อนข้างดี ขณะที่การเปิดเผยและการรับผิดชอบที่จำเพาะต่อเอไอล้าหลัง และแพลตฟอร์ม 16 จาก 48 แห่ง (33%) ไม่มีการเปิดเผยเรื่องเอไออย่างมีความหมายเลยแม้จะมีฟีเจอร์เอไอที่มองเห็นได้ ([[edtech-privacy-deferral-2026|Nair และ Greenstadt, 2026]])
+
+- **ความเปิดเผยปรากฏเป็นการนำไปใช้ ไม่ใช่เพียงความสะดวกในการวิจัย** จากการศึกษา 43 ชิ้นเกี่ยวกับเอไอภายในระบบจัดการการเรียนรู้ Moodle เป็นเจ้าบ้านของการนำไปใช้ถึง 44.4% ซึ่งผู้เขียนอธิบายว่ามาจาก REST API และการรองรับ LTI ส่วน Canvas และ Blackboard เข้ามาส่วนใหญ่ผ่าน API เชิงวิเคราะห์ระดับองค์กร ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha และคณะ, 2026]])
 
 - **API ของ LMS จำกัดสิ่งที่แพลตฟอร์มที่ผสานเกมสามารถประเมินได้** การนำร่อง hypergamification ที่สร้างโลกที่เล่นได้จากเนื้อหา Blackboard ไม่สามารถแสดงคำถามแบบเลือกตอบหรือแบบปลายเปิดได้ เพราะโทเคนที่จำกัดขอบเขตนักเรียนไม่ส่งคืนเนื้อหาคำถาม และไม่มีจุดเชื่อมต่อสำหรับส่งคำตอบระหว่างเล่น ([[hypergamification-game-engine-lms|Yusubov และคณะ, 2026]])
 

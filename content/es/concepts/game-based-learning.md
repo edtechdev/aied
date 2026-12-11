@@ -1,13 +1,13 @@
 ---
 title: Aprendizaje basado en juegos
 created: "2026-09-28T18:19:10-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-10T17:51:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -55,6 +55,8 @@ El GBL se fundamenta en las teorías de la [[motivation|motivación]], la [[stud
 - **Separe la IA en un entrenador de diálogo y un motor de dificultad.** Un entorno Roblox mejorado con IA para el pensamiento computacional de secundaria superior emparejó un personaje no jugador basado en GPT-4, limitado a dos o tres frases y al que se impedía dar respuestas, con un motor basado en reglas que fijaba la dificultad a partir del tiempo hasta la solución y la tasa de error ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang y Kanjug, 2026]]).
 
 - **Salas de escape con un chatbot integrado en el juego.** Una construcción de dos meses produjo una sala de escape 3D en el navegador para ciberseguridad en K-12, con un panel de GPT-4o integrado como un robot al que el estudiantado puede preguntar; el profesorado se sumó a la segunda iteración y cerró un atajo en la cadena de puzles ([[na-yang-escape-room-cybersecurity-2026|Na y Yang (2026)]]).
+
+- **El estándar, y no el juego, puede ser la unidad generativa.** Ashley (2026) propone el marco De los Estándares a la Simulación: Perplexity AI ingiere un manual estatal de preparación para la certificación y emite ítems en borrador etiquetados por competencias y niveles de profundidad del conocimiento, Gemini Notebook reconstruye el conjunto validado como apuntes de estudio, pódcast a dos voces y guiones de vídeo, y los materiales se exportan a Kahoot, Genially o a un escenario de realidad mixta ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). La afirmación es sobre la producción y no sobre el juego: el tiempo del profesorado pasa de redactar ítems a validarlos, con cada ítem mantenido trazable a un plan de estudios para la licencia. Es un marco conceptual sin cohorte ni medida de resultados, así que no dice nada sobre si los juegos resultantes enseñan mejor que un manual de repaso estático.
 
 Una ronda de adivinanzas puede enseñar lo que escribir un prompt por sí solo no enseña. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo y Driscoll (2026)]] crearon PicPrompt, en el que una persona escribe un prompt que un modelo de texto a imagen convierte en imagen y el resto de la mesa adivina el prompt original antes de votar por el intento más cercano, y lo aplicaron con 22 estudiantes de 2.º a 9.º grado en un espacio de aprendizaje informal. Escribir un prompt y ver la imagen enseña causa y efecto, pero adivinar el prompt de otra persona a partir de la imagen es donde la lectura de quien mira resulta no ser la intención de quien lo escribió, y eso es lo que hace que la elección de palabras y la especificidad importen. El conocimiento autoevaluado sobre escritura de prompts pasó de 2,23 a 2,73 en una escala de cuatro puntos (p = 0,118, d = 0,35), y la proporción de quienes nunca habían escrito un prompt cayó de 8 de 22 a 1.
 

@@ -1,7 +1,7 @@
 ---
 title: हैलुसिनेशन जोखिम
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,7 +12,7 @@ confidence: high
 methods: [ai-ed-evaluation]
 contributors: [editor]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 ai_assist:
   - model: stepfun/step-5-preview:free
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
 
@@ -43,7 +43,9 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 
 इस ज्ञान-आधार के लेखों में दर्ज शैक्षणिक AI में हैलुसिनेशन कई रूपों में आता है: [[assessment|विद्यार्थी आकलन]] में मनगढ़ा साक्ष्य, शिक्षार्थी के ज्ञान का अति-आत्मविश्वासी गलत निदान, और ऐसी विश्वसनीय लेकिन गलत व्याख्याएँ जिन्हें विद्यार्थी सत्य मान लेते हैं। जोखिम शिक्षा में इसलिए बढ़ता है क्योंकि AI और शिक्षार्थी के बीच ज्ञान की असमानता का अर्थ है कि शिक्षार्थी AI के उत्पादनों को सत्यापित करने की स्थिति में नहीं है। एक और स्थिति AI-जनित पाठ्य-सामग्री है जो पाठ्यपुस्तक का स्थान लेती है: एक स्नातकोत्तर पाठ्यक्रम ने जिसने अपने व्यावसायिक पाठ्यपुस्तक को इस प्रकार बदला, 4,487 लॉग किए गए पृष्ठों में केवल लगभग 0.80% पर APA-शैली का इन-टेक्स्ट संदर्भ था और DOI स्ट्रिंग लगभग अनुपस्थित थीं, इसलिए अधिकांश दावों की कलाकृति के भीतर से जाँच संभव नहीं थी ([[sidorkin-ai-generated-course-readings-2026|सिदोरकिन, 2026]]). यह अनुरूपता-अंतराल एक गलत उत्तर से अलग है, क्योंकि पाठ आधिकारिक पढ़ा जाता है जबकि पुष्टि के आंतरिक साधन सीमित रहते हैं।
 
-125 अध्ययनों की एक समीक्षा व्यापकता और पहचान-अंतराल पर एक सीमा रखती है: 10–40% की हैलुसिनेशन दरें, जिसमें चिकित्सा विद्यार्थी AI की त्रुटियों को केवल 44–55% मौकों पर पहचानते हैं ([[genai-higher-education-systematic-review-2026|रथनायके (2026)]]).
+125 अध्ययनों की एक समीक्षा व्यापकता और पहचान-अंतराल पर एक सीमा रखती है: 10–40% की हैलुसिनेशन दरें, जिसमें चिकित्सा विद्यार्थी AI की त्रुटियों को केवल 44–55% मौकों पर पहचानते हैं ([[genai-higher-education-systematic-review-2026|रथनायके (2026)]])।
+
+**कुछ मनगढ़ंत बातें ज़ोर से विफल होती हैं, और यह बँटवारा मायने रखता है।** जहाँ आउटपुट निष्पादन-योग्य होता है, वहाँ एक वर्ग की त्रुटि पाठक के बजाय टूलचेन पकड़ लेता है: 96 घंटे के एक सॉफ़्टवेयर विकास पाठ्यक्रम में सहायकों ने अनुपस्थित लाइब्रेरीज़ का संदर्भ दिया, नए तरीके गढ़े और पदावनत एंडपॉइंट्स ऐसे कोड में इस्तेमाल किए जो वाक्य-रचना की दृष्टि से सही था, और त्रुटियाँ कंपाइल या रन टाइम पर सामने आईं। टीमों ने उन्हें निरंतर एकीकरण, आधिकारिक प्रलेखन के विरुद्ध जाँच और हर सुझाए गए एंडपॉइंट के स्वतंत्र परीक्षण से नियंत्रित किया। उन जाँचों से जो बच गया वह अधिक सूक्ष्म था — विश्वसनीय दिखने वाले आउटपुट के भीतर तर्क-त्रुटियाँ और बिना संभाले गए कोने के मामले — और यही वह विफलता-विधि है जिसे [[human-in-the-loop-ai|मानव समीक्षा]] को अभी भी पकड़ना होता है ([[fontela-schenone-ai-tools-software-development-management-2026|फोंटेला और शेनेनोन, 2026]])।
 
 जोखिम भाषा-निर्भर भी है: [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]] ने पाया कि त्रुटि-पहचान अंग्रेज़ी के लिए मज़बूत थी लेकिन ग्रीक और चीनी के लिए कमज़ोर, जिसमें L2 लेखन प्रतिपुष्टि में हैलुसिनेशन और लेखक के आशय की गलत पढ़न शामिल थीं।
 
@@ -81,3 +83,5 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 - **"त्रुटियाँ जब होती हैं तभी स्पष्ट होती हैं।"** हस्तलिखित गणित का निदान करते हुए AI **ऐसे साक्ष्य उद्धरण गढ़ सकता था जो थे ही नहीं, और साथ में आत्मविश्वास का दावा करता था**। विफलता कोई विश्वसनीय-पर-गलत उत्तर नहीं थी; वह निश्चय के साथ प्रस्तुत आविष्कारक समर्थन था, जिसे पकड़ना सबसे कठिन है क्योंकि वह ठीक वही साक्ष्य पढ़ने में आता है जो सावधान पाठक चाहेगा।
 - **"उद्धरण-रहित आउटपुट एक स्वरूपण समस्या है।"** एक स्नातक पाठ्यक्रम जिसने अपनी वाणिज्यिक पाठ्यपुस्तक को AI-जनित पठन-सामग्री से बदला, वहाँ **4,487 दर्ज पृष्ठों में से केवल लगभग 0.80% में APA-शैली का पाठ-आंतरिक उद्धरण था**। यह उद्गम-सूचना का कॉर्पस-स्तरीय अभाव है, कभी-कभार छूट नहीं, और इसका अर्थ है कि सत्यापन के पास कोई प्रारंभ-बिंदु नहीं है।
 - **"भ्रम एक मॉडल-जनन समस्या है जिसे नए मॉडल हल कर देते हैं।"** यह दर-सीमा 125 अध्ययनों में 10 से 40% तक फैली है, जो कार्य और तैनाती का भी उतना ही गुण है जितना मॉडल का। दर में कमी वास्तविक प्रगति है और इस तथ्य को नहीं बदलती कि पाठक को जाँच सकने योग्य होना चाहिए।
+
+त्रुटि दरें एक ही संख्या नहीं हैं। उच्च शिक्षा में जनरेटिव AI के 53 अनुभवजन्य अध्ययनों की एक व्यवस्थित समीक्षा में [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva एवं सहलेखक]] डोमेन-विशिष्ट मनगढ़ंत दरें 12 से 28 प्रतिशत के बीच बताते हैं, जनरेट किए गए पाठ्यक्रम-सामग्री का केवल 16 प्रतिशत समीक्षा के गुणवत्ता मानदंड पूरा करता है, और बंद-समुच्चय कार्यों पर लगभग-पूर्ण सटीकता रहती है जो मदों के प्रशिक्षण-वितरण से बाहर जाते ही ढह जाती है। यह पैटर्न हर उस व्यक्ति के लिए मायने रखता है जो सत्यापन-नियम तय करता है: जो मॉडल उन प्रश्नों पर विश्वसनीय है जो आपने पहले ही पूछ लिए हैं, वह उन प्रश्नों पर इस कारण विश्वसनीय नहीं हो जाता जो आपने नहीं पूछे।

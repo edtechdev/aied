@@ -8,9 +8,9 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-02T02:54:08-05:00"
+updated: "2026-12-10T23:05:13-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -43,6 +43,7 @@ UDL ตั้งอยู่บนข้อสังเกตว่าควา�
 - **การมีส่วนร่วมหลายรูปแบบ** — คำถาม "ทำไม" ของการเรียนรู้: วิธีที่หลากหลายในการสร้างแรงจูงใจและรักษาความสนใจ เชื่อมโยงกับสิ่งที่เกี่ยวข้อง และสนับสนุน[[self-regulated-learning|การกำกับตนเอง]]
 - **การนำเสนอหลายรูปแบบ** — คำถาม "อะไร" ของการเรียนรู้: การนำเสนอข้อมูลในรูปแบบที่หลากหลาย (ข้อความ เสียง ภาพ แบบปฏิสัมพันธ์) เพื่อให้ผู้เรียนทุกคนรับรู้และเข้าใจได้
 - **การลงมือทำและการแสดงออกหลายรูปแบบ** — คำถาม "อย่างไร" ของการเรียนรู้: การเสนอวิธีที่หลากหลายให้ผู้เรียนแสดงสิ่งที่รู้ (การเขียน การพูด การสร้าง การแสดง)
+- **หลักการทั้งสามไม่ได้ถูกทำให้เกิดในอัตราเดียวกัน และข้อที่เกิดน้อยที่สุดก็ตัดสินได้ยากที่สุด** ผู้ให้คะแนนหกคนให้คะแนนหลักสูตรหลังมัธยมศึกษาสองปีสำหรับนักศึกษาที่มีความบกพร่องทางสติปัญญาเทียบกับตัวชี้วัด 26 ข้อที่ดัดแปลงจากแนวทาง UDL การนำเสนอเฉลี่ย 4.50 จาก 5 ตัวชี้วัดที่บรรลุเต็ม (ร้อยละ 90.0) เทียบกับ 6.50 จาก 11 สำหรับการลงมือทำและการแสดงออก (ร้อยละ 59.1) โดยร้อยละ 19.7 ของการให้คะแนนถูกติดธง และความสอดคล้องที่แก้ไขด้วยโอกาสลดลงเหลือ .38 จาก .78 ([[marino-udl-alignment-intellectual-disability-2026|Marino และคณะ, 2026]]) ตัวชี้วัดที่ได้คะแนนต่ำที่สุดคือการตั้งเป้าหมายโดยผู้เรียน การติดตามความก้าวหน้าด้วยตนเอง และการลดการสนับสนุนลงทีละน้อย คะแนนเหล่านี้วัดความสอดคล้องไม่ใช่ผลลัพธ์ และผู้ให้คะแนนทั้งหกคนเป็นคนในหลักสูตร สามในนั้นเป็นผู้เขียนร่วม
 
 ### UDL ในยุคเอไอ
 
@@ -66,7 +67,7 @@ UDL เปลี่ยน "แก้ที่ผู้เรียน" เป็
 **การมีส่วนร่วม — เสนอวิธีที่หลากหลายในการจุดประกายและรักษาแรงจูงใจ**
 - ให้ผู้เรียนเลือกวิธีมีส่วนร่วม: แบบใช้ปัญหาเป็นฐาน แบบใช้เกม แบบอภิปราย หรือแบบเรียนตามจังหวะของตนเอง
 - ใช้เอไอเพื่อเผยความเกี่ยวข้อง — ตัวอย่างเฉพาะบุคคล การเชื่อมโยงกับโลกจริง หรือการเลือกหัวข้อ — แทนงานทั่วไปงานเดียว
-- *ตัวอย่าง:* รายวิชาหนึ่งใช้เอไอสร้างตัวอย่างที่ทำไว้แล้วหลากหลายผูกกับความสนใจของผู้เรียนต่างกัน (ธุรกิจ สุขภาพ ศิลปะ) ให้นักเรียนเลือกบริบทที่จูงใจพวกเขา
+- *ตัวอย่าง:* รายวิชาหนึ่งใช้เอไอสร้าง[[worked-examples|ตัวอย่างที่ทำไว้แล้ว]]หลากหลายผูกกับความสนใจของผู้เรียนต่างกัน (ธุรกิจ สุขภาพ ศิลปะ) ให้นักเรียนเลือกบริบทที่จูงใจพวกเขา
 
 **การนำเสนอ — นำเสนอข้อมูลในหลายรูปแบบ**
 - เสนอเนื้อหาเดียวกันเป็นข้อความ เสียง วิดีโอ และแบบปฏิสัมพันธ์ — เอไอสามารถสร้างคำบรรยายภาพ บทถอดความ บทสรุป และคำอธิบายทางเลือกในระดับการอ่านต่าง ๆ ได้อัตโนมัติ

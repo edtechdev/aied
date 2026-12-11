@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T21:58:12-05:00"
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Etkenik YZ
 created: "2026-10-14T21:45:00-04:00"
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-11-24T01:20:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,8 @@ Etkenik YZ, öğrenme hedeflerine ulaşmak için çok adımlı iş akışların�
 
 **Eğitimsel bir tasarım duruşu olarak sınırlı etkenlik.** [[ilieva-agentic-genai-higher-education-2026|Ilieva ve ark.'nın (2026)]] AGAI-HE çerçevesi, altı ölçütlü kontrol listesi gibi tanımların tarif ettiği yetenek listesini kabul eder, sonra onu kasıtlı olarak kısıtlar: hedefler, roller, veri kaynakları, araçlar, denetim noktaları, durdurma koşulları ve nihai kararlar eğitimcilerce tanımlanır veya onaylanır ve her etkenik işlev bir öğrenme gereksinimine, değerlendirme amacına veya yönetişim denetimine izlenebilir olmalıdır. Çerçeve ayrıca etkenik orkestrasyon ile ileri [[prompt-engineering|istek metni]] arasında bir çizgi çizer — etkenik bir iş akışı görev durumunu korur, işlevleri tahsis eder, tamamlanma koşullarını denetler, kanıt yetersiz olduğunda önceki aşamalara döner ve önemli kararları kaydeder. Dikkate değer olarak, 130 yükseköğretim öğrencisiyle yapılan keşifsel algı çalışması, ajan destekli ile sohbet robotu destekli öğrenme arasında anlamlı bir fark bulmadı; yazarlar bunu etkenik *yeteneğin* kendi başına algılanan bir pedagojik avantaj üretmediğine dair kanıt olarak okurlar ([[human-in-the-loop-ai|insan gözetimi]]).
 
+Muhammad ve Maliki ([[muhammad-maliki-agentic-learning-human-ai-collaboration-2026|Muhammad ve Maliki, 2026]]), sistemi özerklik düzeyiyle değil hedef yetkisiyle sınırlar ve bu yetkiyi öğrenene verir: sistem hedefler önerebilir ve kilometre taşları önerebilir, öğrenci ise hedefi dile getirip onaylar. Bir [[scaffolding|iskele]] ancak öğrenenin bir sonraki hamlesi gerçekten kendisinin olduğunda etkenik sayılır ve diğer tasarım kararlarından hangilerinin otomatikleştirilebileceğine [[governance|yönetişim]] karar verir. Anlatı tanımsaldır ve hiç veri taşımaz; iddiası, özerklik düzeyinin bir sistemin ne yapabileceğini, hedef yetkisinin ise neyi alamayacağını betimlediğidir.
+
 ## Alan: hızlı genişleme ve mevcut şekil
 
 Bilgi tabanının [[agentic-ai-education-scoping-review|kapsam derlemesi]] — bugüne kadarki alanın en kapsamlı sentezi, **474 çalışmayı (2020–2026)** eşleyerek — **2025'ten bu yana patlayıcı biçimde** büyümüş ama edebiyatı hâlâ [[higher-ed|yükseköğretim]], [[stem-education|STEM disiplinleri]] ve metne dayalı öğretmenlik senaryolarında yoğunlaşmış konferans bildirileriyle domine edilen bir alanı belgeler. Derleme, yayın özelliklerini, çalışma tasarımlarını, aracı rollerini, YZ modellerini ve mimarileri, etkenik yeteneğin altı boyutunu ve eğitim kuramı bütünleşmesinin kapsamını analiz ederek alanın sınırları ve boşlukları için bir yol haritası sunar. Dikkate değer olarak, incelenen çalışmaların yalnızca **%29'u** (474'ten 138'i) sistemlerini açıkça eğitim kuramına temellendirdi; bu, teknik odaklı ile pedagojik odaklı çalışma arasındaki disiplinler arası ayrımı ortaya koyuyor.
@@ -72,9 +74,16 @@ Bilgi tabanının [[agentic-ai-education-scoping-review|kapsam derlemesi]] — b
 - **Kuram ve özerklik raporlanmıyor.** %90,0'ı herhangi bir [[learning-theories|öğrenme kuramına]] dayanmıyor ve %57,1'i aracının özerkliğini belirtmiyor. Özerkliğin belirtildiği yerlerde %25,9'u yarı özerk, %14,1'i tam özerk ve %2,9'u gözetimli aracılar kullanıyor.
 - **Roller pedagojik bir gerekçe olmadan birleştiriliyor.** %43,5'i tek bir aracıya gerekçesiz olarak birden çok rol veriyor; değerlendirme en yaygın tek rol (%22,4). Birden çok sorunu ele almak, birden çok rolü öngörüyor (OR = 3,06, %95 GA 1,48–6,03, p = 0,010).
 - **Kanıt tabanı etkililik iddialarını taşıyamıyor.** Yalnızca %11,2'si bir karşılaştırma grubu kullanıyor ve 5 makale (%2,9) derlemenin güçlü kanıt ölçütlerini karşılıyor.
+
+Bu literatürdeki özerklik iddiaları hem kuramını hem kanıtını aşar. 170 birincil makaleyi öncüller–kararlar–sonuçlar çerçevesine göre kodlayan [[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ve meslektaşları]], yüzde 90'ının hiçbir öğrenme kuramına dayanmadığını, yüzde 57'sinin sistemin özerklik düzeyini hiç bildirmediğini ve yüzde 73'ünün kodlayıcıların zayıf olarak derecelendirdiği kanıtlara dayandığını bulmuştur. Yazarlar bunu kuramsal çeşitlilik değil kuramsal yokluk olarak okur ve mevcut çerçevelerin — bilişsel yük dahil — tek başına sağlayamayacağı üç önerme önerir: iskele beklentisi, özerklik yükü ve dağıtılmış özerklik.
+
 ## Alanın role dayalı bir haritası
 
 [[agentic-ai-education-scoping-review|474 çalışmalık kapsam derlemesi]] ve [[kostopoulos-agentic-ai-education-2025|Kostopoulos ve ark.'nın kavramsal taraması]] araştırma genişliğini ve yeteneği eşlediği yerlerde, [[baradziej-agentic-ai-higher-education-2026|Baradziej (2026)]] etkenik YZ'yi **oynadığı role göre** düzenler — bu sistemleri nerede konuşlandıracağınıza ve yöneteceğinize karar vermek için bir [[governance|kurumsal]] çerçeveleme. 48 yükseköğretim çalışması boyunca, kanıt ağırlığı sırasına göre altı rol ortaya çıkar: kişiselleştirilmiş öğrenme ve uyarlanabilir öğretmenlik (18/48), [[automated-assessment|otomatik değerlendirme]] ve geri bildirim (12), öğretim yardımı ve güçlendirme (11), idari ve [[student-support-and-success|öğrenci desteği]] (8), müfredat tasarımı ve işgücü hizalaması (5) ve araştırma desteği ile akademik işlemler (4). Rol merceği, her konuşlandırmada yinelenen bir tasarım seçimini ön plana çıkarır: insanın an be an ne kadar kontrolü elinde tuttuğu (bir "Kopilot" ilişkisi) ile aracının ne kadar sahibi olduğu (bir "Otopilot" ilişkisi) — aracının öğrenmeyi iskeleyeleyip iskeleyelemediğini belirleyen özerklik ekseni.
+
+**Bir sorumluluk merdiveni, bir yetenek listesinden daha yararlıdır.** Bir tasarım bilimi makalesi, uzaktan yükseköğretimde beş düzey YZ etkenliği ortaya koyar — öğrencinin danıştığı bir araçtan birkaç adım boyunca hareket eden bir sisteme — ve dokuz öğretim görevinin her birini risk düzeyi, işin doğrulanabilirliği ve bir hatanın geri alınıp alınamayacağıyla sınırlar ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Notlandırma, gözetim, kabul ve ilerleme her düzeyde insanlarda kalır, devretme yardımsız bir kontrol noktasına koşulludur ve hiçbir görev en üst düzeyde yer almaz. Şema bir aracının nerede hareket edebileceğini yanıtlar, bir aracının ne yapabileceğini değil.
+
+**Aynı etkenik davranış, rollere ve kültürlere göre aynı biçimde algılanmaz.** Kavramsal bir çerçeve, etkileşimselliğin, sınırlı özerkliğin ve uyarlanabilirliğin öğretmenler ve öğrenenler tarafından farklı okunduğunu savunur: öğretmenler inisiyatifi mesleki otorite ve ilişkisel merkezilikle tartarken öğrenenler özerklik ve bağımlılıkla tartar ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj ve Gupta, 2026]]). Güç mesafesi ve epistemik otorite normlarının bu açığı genişlettiğini öne sürer ve sınamadan sekiz önerme üretir. Konuşlandırma açısından, bir öğrenene ortaklık gibi görünen bir davranış bir öğretmene yerinden edilme gibi görünebilir ve bir politika onayı iki algıdan hiçbirini çözmez.
 
 ## Etkenik sistemlerin tasarımı ve değerlendirmesi
 
@@ -103,6 +112,8 @@ Birkaç uzmanlaşmış aracıyı orkestre etmenin ötesinde bir adım, [[sudarsh
 - **Sosyal olarak zeki çok aracılı öğretmenlik.** ASTRA gibi sosyal olarak zeki çok aracılı öğretmenlik prototipleri, öğrenenlerin YZ ile ikili gruplarda nasıl koordine olduğunu, farklılaştırılmış Öğretmen ve Kolaylaştırıcı aracıları kullanarak koordinasyonu ve dengeli katılımı istemeyi inceler. Çerçevenin iz temelli değerlendirmesi, [[cs-education|tanıtım programlamasında]] etkileşimin, katılım dengesinin ve doğrulamanın yeniden üretilebilir analizini mümkün kılar.
 
 **Kurumsal bir yanıt: alıcı değil, katılımcı üye olarak öğrenen.** [[jingru-fan-agentic-university-collaborative-agents-2026|Fan ve ark. (2026)]], uzmanlaşmış ajanların kişisel hedefleri, [[multimodal|çok kipli]] etkinlikleri ve katmanlı değerlendirmeyi birbirine bağlayan revize edilebilir bir Yetenek Programı sürdürdüğü, öğrenenin kendi kanıtını ve itirazlarını sonraki revizyonlara taşıyan düzeltilebilir bir “İnsan Düğümü”nün bulunduğu insan katılımlı çok ajanlı bir örgütlenme örneği kurar. 96 simüle öğrenen vakası boyunca en yakın çok ajanlı tabana karşı avantaj [[assessment|değerlendirme tasarımında]] yoğunlaşmıştır: [[assessment-validity|Değerlendirme Geçerliliğinde]] 19,32 puan daha yüksek (%95 GA [17,55, 21,04]) ve yetenek kapsamında 5,89 puan daha yüksek, kişiselleştirme ise ayrışmamıştır (1,35 puan, aralık sıfırı kesmektedir). 32 öğrenenli rastgele bir çalışmada nesnel 50 puanlık bir testteki bilgi kazancı 12,19’a karşı 5,61 puan olmuştur.
+
+**Rol uzmanlaşması ancak öğrenenin onu kullanması kadar iyidir.** Öğretmen, Asistan ve Yol Arkadaşı ajanlarının yer aldığı 411 öğrencilik bir derste, öğrenenler ajan kadar soru derinliğine göre de ayrılmıştır: iki küme de Öğretmen'i tercih etmiş, biri olgusal açıklama diğeri analiz için ([[niu-multi-agent-questioning-patterns-2026|Niu ve Zhang, 2026]]). Asistan odaklı küme ortalama negatif bilişsel ilerleme (−0,17) ve en yüksek düşüş oranını (%34,8) gösterirken Öğretmen odaklı derinlemesine kullanım daha istikrarlı kalmıştır (%52,0). Yazarlar bir ajan içindeki bilişsel çok yönlülüğün rol sayısı kadar önemli olabileceğini ve koordinasyon maliyetinin uzmanlaşmayı dengeleyebileceğini öne sürer.
 
 ## Merkezi gerilim: otomasyon ve öğrenme
 

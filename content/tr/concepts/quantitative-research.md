@@ -1,6 +1,6 @@
 ---
 title: Niceliksel Araştırma
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 created: "2026-10-14T21:36:00-04:00"
 type: concept
 assessment: [educational-measurement]
@@ -8,7 +8,7 @@ research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

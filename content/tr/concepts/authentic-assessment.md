@@ -1,7 +1,7 @@
 ---
 title: Özgün Değerlendirme
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-10T23:54:45-05:00"
 type: concept
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 foundations: [academic-integrity]
@@ -11,7 +11,7 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,10 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 
 Özgün değerlendirme, YZ çağında [[assessment|değerlendirme]]’ın nasıl yeniden düşünüldüğünün kalbinde yer alır. [[assessment-validity|Değerlendirme geçerliliği]] (değerlendirme iddia ettiği şeyi ölçüyor mu?), [[formative-assessment|biçimlendirici değerlendirme]] (öğrenmeyi bilgilendiren özgün görevler) ve [[academic-integrity|akademik dürüstlük]] (tespitten, YZ kullanımının beklendiği ve beyan edildiği görevler tasarlamaya geçiş) ile bağlantılıdır. Bilgi tabanının değerlendirme yeniden tasarımı literatüründe merkezi bir yanıttır.
 
+Bauschard, bir göreve ağırlık veren şeyin mesleki pratiğe benzemesi değil, işi kabul ya da reddetme yetkisine sahip bir seyirci ve öğrenenin üzerine düşen sonuçlar olduğunu savunur. Gerçek bir topluluğun kullanacağı bir proje, bir ekibi bağlayan bir karar ya da daha genç bir öğrencinin ilerlemesinden sorumlu olmak, her biri bir şeyi riske atar; tasarım koşulu ise riskin telafi edilebilir kalmasıdır, böylece öğrenci onu tutmak için kurulmuş bir yapının içinde başarısız olabilir. Sınıf dışından kimsenin reddedemeyeceği gerçekçi bir simülasyon bu nedenle bir alıştırma olarak kalır; o yüzden açık, YZ'ye izin verilen bir işi [[oral-assessment|güvenliğe alınmış sözlü savunmayla]] eşleştirir ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
+
+Washbourn, bu biçimleri [[generative-ai|üretken YZ]]'ye dirençli kılan özelliklerin aynı zamanda onları açığa çıkarıcı kıldığını ve tasarım literatürünün bu maliyeti nadiren fiyatlandırdığını savunur. Bir öğrenci bir sunumu ya da portfolyoyu hazırlamak için model kullanabilir, ama bilmediği bir soruyu yanıtlarken izlenmek veya kendi süreci hakkında yazarken öz eleştirel olmak için kullanamaz. Ona göre baskı en çok kaygı bozukluğu, otizm ya da başka ek öğrenme gereksinimleri olan öğrencilere düşer ve iş yükü ile mali kaygılarla birleşir; dolayısıyla daha özgün bir biçim, bu nedenle daha [[inclusive-learning|kapsayıcı]] olan değildir. Bu kaymanın sonuçları iyileştirdiği mi yoksa kaygı mı eklediği sorusunu sektörün kanıtla değil iddiayla yanıtladığını savunur ([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
+
 ## Özgünlüğün evrimi
 
 - **1990’larda kökenler — değerli entelektüel görevler:** Wiggins (1990), özgün değerlendirmeyi "değerli entelektüel görevler üzerinde öğrenci performansının" doğrudan incelenmesi olarak önermiştir; standartlaştırılmış testlere bir denge.
@@ -78,6 +82,7 @@ Bilgi tabanının değerlendirme yeniden tasarımı literatürü, özgünlüğü
 - [[fenton-oral-exams-ai-authentic-assessment-2025|Sözlü sınavların yeniden değerlendirilmesi]], sözlü sınavı/değerlendirmeyi doğal olarak YZ’ye dirençli düşük teknolojili özgün bir alternatif olarak konumlandırır — gerçek zamanlı, etkileşimli diyaloji kavrayışı, [[critical-thinking|eleştirel düşünceyi]] ve muhakemeyi (ezberi değil) sınar, profesyonel uygulamayı yansıtır ve öğrencilerin YZ kullanarak cevap üretmesini ve ezberlemesini önler. Lise ve yükseköğretimde [[oral-assessment|sözlü değerlendirme]]’ı yeniden getirmek için somut bir dizi pratik öneri (açık rubrikler, standartlaştırılmış içerik, değerlendirici eğitimi, [[prompt-engineering|istek metni]] yönergeleri, [[bias-mitigation|yanlılık azaltma]]) sunar.
 - [[eportfolio|E-portföy değerlendirmesi]], YZ uydurmasına direnen bir başka özgün, süreç temelli biçimdir: [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]], sosyal katkı portfolyolarını üretken YZ’ye karşı en dayanıklı özgün biçimler arasında tanımlar ve [[beyond-detection-authentic-assessment-ai-2025|Beyond Detection]], muhakemeyi gerçek zamanlı olarak sorgulayan açıklamalı portfolyolar ve kayıtlı gezinmeler önerir. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] ve [[sutama-chatgpt-eportfolio-speaking-2026|Laksana vd. (2026)]], üretken YZ’nin portföy sürecine — geri bildirim, taslak hazırlama, yansıma — yardımcı olabileceğini gösterirken portföyün muhakeme izlerinin ve taslaklarının özgünlüğü koruduğunu ortaya koyar.
 - **Özgünlük ölçütleri YZ kullanımını kendileri kısıtlayabilir.** [[chen-zou-genai-group-assessment-agency-2026|Chen ve Zou (2026)]], öğrencilerden bir grup sunumunu kendi birinci elden öğretim deneyimlerine dayandırmalarını ve paylaşılan sınıf gözlemlerini üzerine yansıtmalarını isteyen bir rubriğin, on beş öğrenci grubundan yedisini Üretken YZ kullanımlarını *kasten azaltmaya* yönelttiğini buldu. Öğrenciler, aracın epistemik talebi karşılayamayacağını savundu — "YZ yalnızca yazdığın anı bilir" — çünkü sınıf arkadaşlarının ve [[teacher-role|öğretmenin]] sahip olduğu boylamsal, duruma bağlı bilgiden yoksundu. Her iki katman da önemliydi: görevin özgünlüğü ve kendi düşüncesini bir gruba katkı olarak sunmanın ilişkisel özgünlüğü, ağır YZ kullanımını akranlardan bedava yararlanma olarak yeniden çerçeveledi. Tasarım çıkarımı, özgün, deneyime dayalı ölçütlerin zorlamadan bile değerlendirici iş gördüğüdür — politika beyanlarının sunamadığı bir kısıtlama gerekçesi sağlarlar.
+- Direnç, kısıtlama gerekçesinden çok ikamenin maliyeti üzerinden de tasarlanabilir. High'ın film çalışmaları yeniden tasarımı, uydurulmuş bir tür filminin adı belirli bir tür kuramını sahnelemesini ve son on beş yılın iki Hollywood tür filminin üzerine inşa edilmesini ister; bu ilişkiler yalnızca yazılı [[reflection|yansımada]], %25 ve %15 ağırlıkla işaretlenir. Gerekçesi, bir modelin sinopsisi kolayca uydurduğu, tür kuramlarını izlemesi gerektiğinde daha az başarılı olduğu ve iki belirli yeni filmin tür öğelerini kullanması gerektiğinde daha da kötüleştiğidir; böylece her kısıtlama, akıcı genel çıktının iyi puan aldığı alanı daraltır. Bu bir tasarım bahsidir: hiçbir YZ yazımı teslim iki rubriğe karşı da puanlanmamıştır ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
 
 - **Savunmasız bir görevi daha az savunmasız bir görevle ikizleyin.** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]], Üretken YZ’ye savunmasız bir görevi aynı çıktıları değerlendiren ikinci bir görevle eşleştirir; her birinin diğerini çapraz kontrol edebilmesi için ikisini birbirine yakın planlar ve notu doğrulayıcı bir eşik veya ağırlıklandırma aracılığıyla birbirine bağımlı kılar.
 

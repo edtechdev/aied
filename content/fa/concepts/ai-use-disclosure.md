@@ -1,9 +1,9 @@
 ---
 title: "بیانیه‌های استفاده و افشای AI (AI Use and Disclosure Statements)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:03:13-05:00"
 translation_of: "concepts/ai-use-disclosure"
-source_updated: "2026-12-03T02:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [academic-integrity]
@@ -15,7 +15,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,7 @@ ai_assist:
 
 ## پژوهش چه نشان می‌دهد
 
+- **ارزش و کم‌گزارشی هم‌زمان وجود دارند.** در پیمایشی در La Trobe، 64% از 50 پاسخ‌دهنده ارزشی در اعلام استفاده از AI دیدند و 60% از 55 گفتند آن را به تأمل وامی‌داشت، اما 38% از 50 اعتراف کردند کم‌گزارشی کرده‌اند ([[ai-declarations-education-scoping-2026|Bellamy، Ross و Harris، 2026]]).
 - **افشا نادر و اضطراب‌محور است.** در مطالعات مختلف، بیشتر دانشجویان استفاده از AI را به مدرسان افشا نمی‌کنند. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov و همکاران (2026)]] یافتند که تنها ~34% دانشجویان اقتصاد استفاده از AI را پذیرفتند و افشا نادرتر بود و «اضطراب جریمه» محرک آن. [[vetter-hidden-cost-disclosure-genai-2026|Vetter و همکاران (2026)]] یافتند 66% دانشجویان هرگز یا به‌ندرت افشا کردند و ترس از جریمهٔ دانشگاهی دلیل نخست بود. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] **74% عدم پیروی** از یک اعلامیهٔ الزام‌آور را در [[business-education|دانشکدهٔ بازرگانی]] King's مستند کرد.
 - **سیاست‌های مبهم و تنبیهی پنهان‌کاری را می‌رانند.** وقتی سیاست‌های استفاده از AI روشن نباشند، اجرا نشوند یا ممنوعیت باشند، دانشجویان استفاده را پنهان می‌کنند نه اینکه با آن درگیر شوند. سیاست‌های «استفادهٔ محدود در موقعیت‌های خاص» بهترین پیش‌بینی‌کنندهٔ افشا هستند؛ سیاست‌های «مجاز نیست» یا «بی‌خبرم» پنهان‌کاری را پیش‌بینی می‌کنند. بارها بر سیاست‌های روشن، یکدست و مشارکتی تأکید شده است.
 - **تکلیف، نه فقط جریمه.** دو قاعده با یک نیت واحد، افشا را از پنهان‌کاری جدا می‌کنند: [[mehreen-genai-policy-wording-2026|Mehreen و همکاران (2026)]] یافتند که چارچوب‌بندی «بی‌صداقتی» با پنهان‌کردن استفاده از سوی دانشجویان هم‌راه بود، در حالی که پاسخ‌گو کردن دانشجویان در برابر خروجی نادرست با مالکیت و شفافیت هم‌راه بود.

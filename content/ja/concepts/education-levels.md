@@ -1,7 +1,7 @@
 ---
 title: 教育の水準
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 `level` メタデータフィールドは、その情報源が扱う教育のバンドを示す。年齢ではなくバンドである：**preschool**、**primary education**、**middle school**、**secondary**、**K-12**、**higher ed**、**undergraduate**、**graduate**、**adult learning**、**special education**。このうち一部は学校教育の段階を指し、2つは大学での学びの大きく異なる前半と後半を指し、さらに2つは段階ではなく[[learners|学習者集団]]を指す。1つの情報源に複数のバンドを同時に付与できる。教員養成はバンドではない。これは専門分野であり、学部・大学院での学び（職前養成）と k 12 および成人学習（現職研修）の両方にまたがるため、[[discipline-specific-aied|分野]]の下でタグ付けされる。
 
-各段階のページが掘り下げた検討を担っており、この分野を読み解くうえで欠かせない読み物となる。学校教育の年次では、[[early-childhood-elementary-ai-education|幼児教育]]（就学前と小学校の最初の数年）、[[primary-education|初等教育]]（おおよそ5歳から11歳）、[[secondary-education|中等教育]]（中学校と高等学校をまとめたもの）があり、[[k-12]]がこれらを横断する知見を扱う。大学での学びでは、[[higher-ed|高等教育]]が全体を包む枠組みであり、[[undergraduate-education|学部教育]]は外部の評価に服する履修科目を、[[graduate-education|大学院教育]]は指導、研究訓練、専門職プログラムを扱う。この2つの階梯の外側には、[[adult-learning|成人学習]]、[[vocational-education|職業教育]]、[[special-education|特別支援教育]]、[[teacher-education|教員養成]]がある。
+各段階のページが掘り下げた検討を担っており、この分野を読み解くうえで欠かせない読み物となる。学校教育の年次では、[[early-childhood-elementary-ai-education|幼児教育]]（就学前と小学校の最初の数年）、[[primary-education|初等教育]]（おおよそ5歳から11歳）、[[secondary-education|中等教育]]（中学校と高等学校をまとめたもの）があり、[[k-12]]がこれらを横断する知見を扱う。大学での学びでは、[[higher-ed|高等教育]]が全体を包む枠組みであり、[[undergraduate-education|学部教育]]は外部の評価に服する履修科目を、[[graduate-education|大学院教育]]は指導、研究訓練、[[professions-education|専門職プログラム]]を扱う。この2つの階梯の外側には、[[adult-learning|成人学習]]、[[vocational-education|職業教育]]、[[special-education|特別支援教育]]、[[teacher-education|教員養成]]がある。
 
 ## ある区分を他の区分と区別するもの
 

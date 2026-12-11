@@ -1,7 +1,7 @@
 ---
 title: "সামাজিক বিজ্ঞান শিক্ষায় এআই"
 created: "2026-11-16T22:30:00-05:00"
-updated: "2026-11-25T06:20:24-05:00"
+updated: "2026-12-10T21:08:54-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -14,7 +14,7 @@ contributors: [editor]
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -60,7 +60,7 @@ ai_assist:
 
 **মনোবিজ্ঞান: অধ্যয়নের চেয়ে বেশি নমুনা নেওয়া হয়েছে।** এই শাস্ত্রের এখন নিজস্ব পাতা আছে, [[psychology-education|মনোবিজ্ঞান শিক্ষা]], কারণ ক্লাস্টারের বাকি অংশের চেয়ে এটি বেশি কোর্স-স্তরের প্রমাণ বহন করে। নিচেরটি ক্লাস্টার-স্তরের সারাংশ এবং এটি টিকে থাকার কারণ। বেশিরভাগ মনোবিজ্ঞান প্রমাণ এমন গবেষণা থেকে আসে, যারা মনোবিজ্ঞানের পাঠ্যক্রম পরীক্ষা না করে সুবিধাজনক অংশগ্রহণকারী হিসেবে মনোবিজ্ঞানের শিক্ষার্থীদের নিয়োগ করে। কেবল চারটি ব্যতিক্রম নিজেই কোর্সটিকে লক্ষ্য করে। [[richmond-nicholls-genai-psych-feedback-ai-literacies|রিচমন্ড ও নিকোলস]] দ্বিতীয় বর্ষের মনোবিজ্ঞানের "Media Assignment"-এ সহকর্মী মূল্যায়নের জায়গায় ChatGPT বসিয়েছেন, এমন একটি কাজে যা প্রকাশিত একটি নিবন্ধকে মিডিয়া রিলিজ ও ভিডিওতে রূপ দেয়। [[ai-tutor-statistical-programming-adoption-2026|প্রেও ও সহকর্মীরা]] টুবিঙেনের মনোবিজ্ঞানের স্নাতকদের জন্য এক সেমিস্টারের R প্রোগ্রামিং কোর্সে "R-Tutor" মোতায়েন করেছেন, যা পূর্ব-নিবন্ধিত ও দীর্ঘমেয়াদী।
 
-আরও দুটি পরীক্ষা করে মনোবিজ্ঞানের শিক্ষার্থীরা কী জানেন এবং কীভাবে বিচার করেন। [[mental-health-literacy-students-llms-2026|রিখটার ও সহকর্মীরা]] 150 জন মনোবিজ্ঞানের শিক্ষার্থীর কাছে এবং চারটি LLM-এর কাছে 30টি মানসিক-স্বাস্থ্য বিবৃতি রেখেছেন, প্রতিটি 80 বার করে। [[reed-ai-literacy-ethical-judgment-scenarios-2026|রিড ও সহকর্মীরা]] 531 জন স্নাতকের মধ্যে ছয়টি ভিন্নেট ব্যবহার করে পরীক্ষা করেছেন যে এআই সাক্ষরতা প্রয়োগিক নৈতিক বিচারকে ভবিষ্যদ্বাণী করে কি না।
+আরও দুটি পরীক্ষা করে মনোবিজ্ঞানের শিক্ষার্থীরা কী জানেন এবং কীভাবে বিচার করেন। [[mental-health-literacy-students-llms-2026|রিখটার ও সহকর্মীরা]] 150 জন মনোবিজ্ঞানের শিক্ষার্থীর কাছে এবং চারটি LLM-এর কাছে 30টি মানসিক-স্বাস্থ্য বিবৃতি রেখেছেন, প্রতিটি 80 বার করে। [[reed-ai-literacy-ethical-judgment-scenarios-2026|রিড ও সহকর্মীরা]] 531 জন [[undergraduate-education|স্নাতকের]] মধ্যে ছয়টি ভিন্নেট ব্যবহার করে পরীক্ষা করেছেন যে এআই সাক্ষরতা প্রয়োগিক নৈতিক বিচারকে ভবিষ্যদ্বাণী করে কি না।
 
 বাকিটা সাধারণ শিক্ষার্থী সম্পর্কে। [[cognitive-psychology|জ্ঞানীয় মনোবিজ্ঞান]], [[developmental-psychology|বিকাশমূলক মনোবিজ্ঞান]], [[motivation|প্রেরণা]] এবং [[self-efficacy|আত্ম-কার্যকারিতা]] হলো শিক্ষা কীভাবে কাজ করে, তা নিয়ে পাতা — মনোবিজ্ঞানের কোর্স কীভাবে পড়ানো হয়, তা নয়। একটি অনুকরণীয় এআই-সহায়ক প্রবন্ধ কাজে শুধুমাত্র প্রতিক্রিয়া সাক্ষরতা প্রবন্ধের গ্রেডের উল্লেখযোগ্য ভবিষ্যদ্বাণী ছিল (β = 0.46, p = 0.017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]])।
 
@@ -70,13 +70,13 @@ ai_assist:
 
 সমাজবিজ্ঞান তিনটি গবেষণা থেকে বেড়ে পাঁচটিতে পৌঁছেছে। [[dixon-buchmann-llm-reliability-sociology-quiz-2026|ডিক্সন ও বুচম্যান]] ChatGPT, DeepSeek এবং Gemini-কে দুই সপ্তাহ প্রতিদিন 20 আইটেমের সমাজবিজ্ঞান কুইজ দিয়েছেন এবং 0.91 থেকে 1.00 সম্মিলিত kappa পেয়েছেন, যেখানে অমত প্রয়োগ দাবি করা দুটি আইটেমে কেন্দ্রীভূত ছিল। [[malik-chatgpt-cognitive-tool-sociology-writing-2025|Malik]] 18 জন সমাজবিজ্ঞানের শিক্ষার্থীর সাক্ষাৎকার নিয়েছেন, যারা ChatGPT-কে রূপরেখা ও তত্ত্ব স্পষ্টকরণের জন্য চিন্তার সঙ্গী হিসেবে বর্ণনা করেছেন, পাশাপাশি নিজস্ব কণ্ঠ হারানো নিয়ে উদ্বিগ্ন ছিলেন। [[garcia-alonso-chatgpt-acceptance-social-science-students-2024|গার্সিয়া-অ্যালোনসো ও সহকর্মীরা]] 216 জন স্প্যানিশ সামাজিক বিজ্ঞানের শিক্ষার্থীকে জরিপ করেছেন এবং দেখেছেন যে শিক্ষকদের প্রশিক্ষণপ্রাপ্ত শিক্ষার্থীরা হাতিয়ারটিতে *কম* আত্মবিশ্বাসী ছিলেন।
 
-**সমাজবিজ্ঞান: তিনটি গবেষণা।** [[student-genai-use-views-writing|কুজনেটসভ, শিলি ও বেকার]] 504 জন সমাজবিজ্ঞানের শিক্ষার্থীকে জরিপ করেছেন এবং আরও 12 জনের সাক্ষাৎকার নিয়েছেন।দুই-তৃতীয়াংশ নির্বাচনভাবে এআই ব্যবহার করেন, প্রধানত অনুবর্তী প্রশ্ন, পাঠ্য সারাংশ এবং অনুশীলন প্রশ্নের জন্য। 81% কোনো না কোনো নির্দেশনা পেয়েছিলেন এবং মাত্র 46% সেটিকে খুব পরিষ্কার মনে করেছেন।
+**সমাজবিজ্ঞান: তিনটি গবেষণা।** [[student-genai-use-views-writing|কুজনেটসভ, শিলি ও বেকার]] 504 জন সমাজবিজ্ঞানের শিক্ষার্থীকে জরিপ করেছেন এবং আরও 12 জনের সাক্ষাৎকার নিয়েছেন। দুই-তৃতীয়াংশ নির্বাচনভাবে এআই ব্যবহার করেন, প্রধানত অনুবর্তী প্রশ্ন, পাঠ্য সারাংশ এবং অনুশীলন প্রশ্নের জন্য। 81% কোনো না কোনো নির্দেশনা পেয়েছিলেন এবং মাত্র 46% সেটিকে খুব পরিষ্কার মনে করেছেন।
 
 [[wells-genai-research-assistant-sociology-2026|Wells]] কোর্সের কেসটি রিপোর্ট করেন: 3000-স্তরের একটি গবেষণা পদ্ধতি কোর্সে 24 জন শিক্ষার্থী আটটি ধাপে সজ্জিত কর্মশালার মধ্যে ছয়টিতে Copilot ব্যবহার করেছেন, কিন্তু প্রস্তাবনা লেখার জন্য এটি ব্যবহারে নিষেধ করা হয়েছিল। [[farazouli-navigating-uncertainty-teachers-genai-2026|ফারাজৌলি ও সহকর্মীরা]] শিক্ষাদানের দিক থেকে বিষয়টিতে আসেন, 24 জন সুইডিশ শিক্ষক — সমাজবিজ্ঞান, দর্শন, আইন ও শিক্ষা — মূল্যায়ন কর্মশালায় এআই-উৎপাদিত কাজ নিয়ে যুক্তি দিয়েছেন।
 
 ক্লিনিক্যাল কেসটি সত্যিই শাস্ত্রনির্দিষ্ট এবং এখানে সবচেয়ে শক্তিশালী নকশা রয়েছে। সাইকোথেরাপি প্রশিক্ষণের জন্য [[adaptive-virtual-patient-psychotherapy-training|একটি অভিযোজিত ভার্চুয়াল রোগী]] 20 জন ক্লিনিশিয়ান ও প্রশিক্ষণার্থীর সঙ্গে 1,033টি বার্তা চালিয়েছে। থেরাপিস্টের সহানুভূতি ও অন্বেষণের সঙ্গে উন্মোচন বেড়েছে। অন্তর্নিহিত তথ্যে অন্বেষণ সহানুভূতির চেয়ে প্রায় 78 গুণ বেশি কাজ করেছে, অথচ মোতায়েন করা ব্যবস্থায় সেটিকে তিন গুণ বেশি ওজন দেওয়া হয়েছে, ফলে যে প্রশিক্ষণার্থীরা তার বিরুদ্ধে অনুশীলন করেন, তারা সিমুলেটর যেটিকে পুরস্কৃত করে, সেটির দিকে অপটিমাইজ করার ঝুঁকিতে পড়েন।
 
-ভূগোল সাহিত্যে শুধুমাত্র [[environmental-education|পরিবেশ শিক্ষা]]-র মাধ্যমে পৌঁছায়। আপনি যদি সমাজবিজ্ঞান বা মনোবিজ্ঞান পড়ান, তবে যা আছে, তা হলো ওই গবেষণাগুলো। প্রমাণের আকারই হলো finding: সমাজবিজ্ঞানের জন্য একটি জরিপ, একটি কোর্স কেস এবং একটি শিক্ষক গবেষণা; মনোবিজ্ঞানের জন্য চারটি কোর্স গবেষণা।
+ভূগোল সাহিত্যে শুধুমাত্র [[environmental-education|পরিবেশ শিক্ষা]]-র মাধ্যমে পৌঁছায়। আপনি যদি সমাজবিজ্ঞান বা মনোবিজ্ঞান পড়ান, তবে যা আছে, তা হলো ওই গবেষণাগুলো। প্রমাণের আকারই হলো ফলাফল: সমাজবিজ্ঞানের জন্য একটি জরিপ, একটি কোর্স কেস এবং একটি শিক্ষক গবেষণা; মনোবিজ্ঞানের জন্য চারটি কোর্স গবেষণা।
 
 ## সামাজিক বিজ্ঞান শিক্ষকদের জন্য প্রভাব
 

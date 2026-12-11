@@ -7,7 +7,7 @@ technology: [educational-robotics]
 discipline: [language learning]
 level: [k 12]
 confidence: high
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_of: concepts/storytelling-in-education
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T23:03:00-05:00"
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
 ---
@@ -54,6 +54,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **السرد الرقمي كوزن مقابل للذكاء الاصطناعي:** مع صعود [[generative-ai|الذكاء الاصطناعي التوليدي]]، يُعاد تأطير السرد الرقمي كوسيط للقدرات العاطفية والثقافية والسردية التي يفتقر إليها الذكاء الاصطناعي. وفي نموذج [[project-based-learning|تعلّم قائم على المشاريع]] لتعليم الفنون و[[design-education|التصميم]]، ترجم الطلاب التراث الثقافي المحلي إلى سرديات [[multimodal|الذكاء الاصطناعي متعدد الوسائط]] متعددة الوسائط عبر 92 عملًا من أعمال السرد الرقمي، مُبيّنين كيف يُدام الإبداع البشري في عصر الذكاء الاصطناعي.
 - **السرد المولّد سهل الإنتاج وصعب الإبقاء على تماسكه.** مع 22 طالبًا في STEM، حصل الخيال التفاعلي المولّد بالذكاء الاصطناعي على تقييم جيد في وضوح السرد (M = 4.11) والطول (M = 4.14)، لكن الاندماج جلس عند نقطة المنتصف المحايدة (M = 3.08)، وكان تماسك محتوى القصة الأضعف (M = 2.92) ([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). والإنشاء المشترك يرث ذلك الضعف في الطبقة التي يُفترض أن تؤدي فيها القصة عملها.
 
+- **كلفة الإنشاء المشترك تقع على البنية لا على التأليف.** عبر ورشتين مدتهما أربعة أيام، كتب 19 طفلًا بين 8 و14 عامًا بزر اقتراح (10) أو مطالبات ثابتة (9). فقد عدّلت مجموعة الاقتراح 73% مما قبلته، وقبلت تفاصيل المكان 78% من الوقت واستدارات الحبكة 48% فقط، وأبلغت عن [[agency|ملكية]] قدرها 72.00 مقابل 75.56. ومع ذلك سجّلت قصصهم 55.00 في السردية مقابل 70.22، وهو فرق وصفي في مقارنة بين مجموعتين. فالتأليف على مستوى الجملة نجا؛ أما البنية التي تحمل القصة فلم تنجُ ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 - **القصة هي الإطار التقويمي، لا مجرّد وجهة للمخرَج.** في مدرسة تمهيدية تركية، بنى 22 طفلًا كتبًا مصوّرة مع مُعلِّمة كتبت كل مطالبة صورة. وكانت أحكامهم على الصور المولَّدة تدور حول ملاءمتها للقصة — أيّ مرشّح من أربعة سيُبقيه الصف، وهل جسم إضافي مثل طيّار ينتمي إليها، وهل الصورة قبيحة لأن زهرة طُلبت فلم تظهر — تُقرَن بأحكام معقولية من قبيل «فراشة ترتدي نظّارة لا يمكن أن توجد» ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). ومنح السرد القصصي الصفّ سببًا ليفحص المخرجات سمةً بسمة، وهذا ما جعل تفكيرهم حول الأداة مرئيًّا أصلًا.
 
 يرتبط السرد القصصي بـ [[student-engagement|اندماج الطلاب]] و[[motivation|التحفيز]] و[[creativity|الإبداع]] و[[educational-robotics|الروبوتات في التعليم]] و[[language-learning|تعلّم اللغات]] و[[social-emotional-learning|التعلّم الاجتماعي-العاطفي]] و[[educational-robotics|الروبوتات في التعليم]].

@@ -2,7 +2,7 @@
 title: AI 탐지
 connected_resources: [process-feedback]
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
@@ -14,7 +14,7 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13]
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-detection
-source_updated: "2026-11-16T20:30:23-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,8 @@ AI 탐지는 [[academic-integrity|학문적 진실성]], [[generative-ai|생성�
 - **탐지와 회피는 하나의 상업 시장의 양면입니다.** [[roe-ai-humanizers-legitimacy-assessment-2026|Roe et al. (2026)]]은 AI 텍스트를 다시 써서 탐지를 피하는 서비스인 AI 휴머나이저 사이트 55개를 목록화했고, 분석한 세 곳이 모두 구글 첫 페이지에 있었으며, 프리미엄 등급과 제휴 프로그램으로 판매되고 있음을 발견했습니다. 그들의 정치경제학적 논증은 탐지기 정책에 중요합니다. 탐지 판매자는 저자성의 분류를 팔고 휴머나이저는 그 분류를 바꾸겠다는 약속을 파는데, 따라서 탐지 우선 체제는 회피에 실패하는 데 그치지 않고 유료 회피에 대한 수요를 만들어 냅니다. 그 사이트들은 정당성을 가정하는 것이 아니라 수행합니다. 텍스트 상자 아래에 설명 없는 대학·기업 로고를 두고, 검증 불가능한 사용자 주장(대략 300만 명, 학생 1만 명, 세 사이트에서 150만 명)과 99.8%~100% 성공 주장, "1.6조 매개변수"라는 신비화를 내세우며, 어느 곳도 등록된 사업장 주소를 갖고 있지 않았습니다. 탐지 결정에 관한 귀결은 도구를 차단해도 그 뒤의 수요 구조가 사라지지 않는다는 것입니다.
 - **집행은 품행이 아니라 학술 자본으로 학생을 분류할 수 있습니다(제안된 주장이며, 측정되지 않음).** UNESCO와 OECD 발간물 네 편에 기대어, [[hashem-cheating-habitus-ai-governance-discourse-2026|Hashem (2026)]]은 더 강한 학문적 지식과 [[prompt-engineering|프롬프트]] 리터러시가 학생이 AI 출력을 수용 가능한 학술 문체로 수정하게 한다고 주장합니다. 그렇다면 AI 지원의 가시성은 취한 도움의 양이 아니라 [[equity-in-ai-education|학술 자본]]을 추적하며, 탐지 주도 집행은 그 자본의 필터가 됩니다. 이 논문은 신고나 제재 결과에 관한 데이터가 없는 담화 분석이며, 이 주장을 AI 사용 양상, 탐지 결과, 부정행위 결정에 관한 비교 증거가 필요한 가설로 제시합니다.
 
+- 탐지는 또한 잘못된 대상에 관한 증거로 읽힙니다. 직원 33명과 학생 121명의 자유 응답에서 응답자들은 도구를 아이디어를 감사하는 것으로 묘사했습니다. 한 학생은 0% 점수를 아이디어는 독창적이었다고 설명하면서도 ChatGPT가 문법을 고쳤다고 인정했고, 다른 이들은 기관의 공개 정책과 달리 생성형 AI가 금지되어 있다고 믿었습니다. 직원 평정은 7점 척도에서 탐지기를 5.382로, 학생은 4.885로 두었으며 차이 검정은 없었고, 어느 역할에서도 자유 응답으로 탐지기를 옹호하지 않았습니다. 표시(flag)를 텍스트 특징이 아니라 아이디어에 대한 평결로 읽는 것은 어떤 임계값으로도 고칠 수 없는 오류입니다([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
+
 ## AI 탐지기를 (쓰거나 쓰려 하지) 말아야 하는 이유
 
 [[bassett-ai-detectors-education-2026|Bassett 외(2026)]]는 생성형 AI 탐지를 교육에서 **전혀 사용해서는 안 된다**고 주장하며, 그 근거는 "조심하라"를 넘어 "이것은 개념적으로 건전하지 못하다"에 이릅니다. 그들의 논증은 AI 탐지기에 의존하는 것에 반대하는 이유를 모읍니다.
@@ -130,6 +132,12 @@ Bassett 외는 AI 탐지가 감시와 처벌로 해결할 수 없는 문제에 �
 - **탐지 신뢰성 주의.** AI와 학문적 정직성에 대한 [[meta-analysis-systematic-review|체계적 고찰]]은 표절·AI 탐지 도구가 AI 생성 작업에 의존할 수 없으며, 다중 평가 방법과 수동 검토와 짝지어야 한다고 결론 내립니다. 이는 탐지가 제한적이고 상황에 따른 도구임을 뒷받침합니다([[ssaho-ai-academic-integrity-review-2025|Balalle and Pannilage, 2025]]).
 - **탐지를 넘어서: 감시가 아닌 대화.** 그랜드캐니언 대학교의 학습 검증 프레임워크에 대한 실천자 보고([[best-response-student-ai-dialog-2026|Mandernach 2026]])는 [[student-ai-interaction|학생의 AI 사용]]에 대한 최선의 대응이 탐지가 아니라 대화라고 주장합니다. 탐지기가 신뢰할 수 없고(비원어민 작가에게 편향되어) 있으므로, GCU는 "학생이 AI를 썼는가?"를 묻는 것을 그만두고 대신 학생이 짧은 대화에서 이해를 보이게 합니다. 이는 탐지를 막다른 길로, 검증을 좋은 교수로 다루는 [[authentic-assessment|평가 재설계]]의 연장입니다.
 - **의존이 확신을 앞지르며, 그 대가는 교수에 있습니다.** 고등 교육 전문가 20명을 대상으로 한 조사에서 15명이 기관이 AI 탐지 소프트웨어에 크게 의존한다고 보고한 반면 확신을 표명한 이는 4명뿐이었고, 응답자들은 [[learning-design|교수 설계]]와 학생 멘토링을 밀어내는 단속에서 오는 "[[pedagogy|교수법적]] 소진"을 기술했습니다([[evaluation-age-ai-output-evidence-2026|Chowdhury와 Khan(2026)]]).
+
+**탐지에 대한 가장 강한 기술적 사례도 여전히 잘못된 것을 측정합니다.** AIDetx2는 923,162개 표본에 걸쳐 한 파이프라인에서 세 과제 — 인간 대 AI 분류, 생성 모형 귀속, 혼합 구간 위치 파악 — 를 처리했습니다. 미세 조정된 BERT는 AUPRC 0.948에 도달했고 경량 모형은 0.931이었습니다([[silva-aidetx2-explainable-ai-text-detection-2026|Silva et al., 2026]]). 모든 AI 텍스트가 다섯 개의 개방 가중치 모형에서 나왔으므로 벤치마크의 정답은 기원이 합성적이며, 시대(era)가 교란 요인으로 작용했습니다. 그것이 바로 위의 반론이 실제 제출물로 전이되지 않는다고 말하는 통제 조건입니다. 알려진 출처로 검증된 탐지기는 정작 중요한 사례에서는 검증되지 않은 것입니다.
+
+## 최근 증거
+
+2026년 평정 연구에서 교수자들의 AI 저자성 판단은 고민감도·저특이도 선별기처럼 작동했습니다. 가장 민감한 절단점에서 66개의 양성 표시 가운데 41개가 인간이 쓴 글에 관한 것이었고, 위발견률은 62.1%였습니다. 저자들은 채점 중 형성된 의심이 비행 판정을 위한 증거 기반으로 채택될 수 없으며, 중대한 결정에서 AI 탐지를 대체해서는 안 된다고 결론짓습니다. [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]]를 보십시오.
 
 ## 흔한 오해
 

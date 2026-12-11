@@ -1,12 +1,12 @@
 ---
 title: "Análise de Perfil Latente"
 created: "2026-09-20T12:39:59-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psy
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-> **A análise de perfil latente (LPA)** — um método centrado na pessoa que ordena uma amostra em subgrupos não observados (perfis) quando cada caso é descrito por várias variáveis ao mesmo tempo. É o membro de indicadores contínuos da família de modelagem de mistura; sua irmã **análise de classe latente (LCA)** aplica a mesma lógica a indicadores categóricos. Ambas fazem uma pergunta diferente da dos modelos [[quantitative-research|centrados na variável]] que dominam a pesquisa em IA na educação: não "quanto X prediz Y em média", mas "quantos tipos diferentes de aprendiz, [[teacher-role|professor]] ou gestor se escondem dentro dessa média". Nesta base de conhecimento, o método mostra que uma única ferramenta de IA cai de formas muito diferentes entre subgrupos — cinco perfis de consciência ética entre graduandos de Gana, seis tipologias de prontidão entre gestores de educação ucranianos, quatro perfis de aceitação de [[generative-ai|IA generativa]] entre professores pré-serviço taiwaneses.
+> **A análise de perfil latente (LPA)** — um método centrado na pessoa que ordena uma amostra em subgrupos não observados (perfis) quando cada caso é descrito por várias variáveis ao mesmo tempo. É o membro de indicadores contínuos da família de modelagem de mistura; sua irmã **análise de classe latente (LCA)** aplica a mesma lógica a indicadores categóricos. Ambas fazem uma pergunta diferente da dos modelos [[quantitative-research|centrados na variável]] que dominam a pesquisa em IA na educação: não "quanto X prediz Y em média", mas "quantos tipos diferentes de aprendiz, [[teacher-role|professor]] ou gestor se escondem dentro dessa média". Nesta base de conhecimento, o método mostra que uma única ferramenta de IA cai de formas muito diferentes entre subgrupos — cinco perfis de consciência ética entre [[undergraduate-education|graduandos]] de Gana, seis tipologias de prontidão entre gestores de educação ucranianos, quatro perfis de aceitação de [[generative-ai|IA generativa]] entre professores pré-serviço taiwaneses.
 
 ## Questões a considerar
 
@@ -71,6 +71,7 @@ Nenhuma estatística única seleciona a solução; a retenção é um juízo fei
 - **[[explainable-ai|Interpretabilidade]] e tamanho do perfil.** O estudo de perfis de confiança em IA manteve três clusters embora o índice de Calinski–Harabasz preferisse dois, porque três eram interpretáveis, e ele nota que um coeficiente de silhueta de 0,288 sinaliza separação fraca ou limítrofe. Chen e colegas advertem que seu menor perfil (14,06 por cento de 128 casos) pode ser instável, e o menor perfil do estudo de Gana contém apenas 23 estudantes, o que seus autores propõem fundir.
 - **Estabilidade sob reamostragem.** A estabilidade bootstrap é a verificação honesta de se os perfis recorreriam em uma nova amostra: o índice ajustado de Rand médio foi 0,385 para a solução ucraniana de seis classes, mas 0,989 em 100 inicializações aleatórias no estudo de confiança em IA — o mesmo design nominal, peso evidencial muito diferente.
 - **Testes bootstrap de razão de verossimilhança (BLRT)** e o teste de Lo–Mendell–Rubin são companheiros padrão do BIC e da entropia na literatura mais ampla de modelagem de mistura, mas os estudos de perfil nesta base de conhecimento não os relatam. Onde uma página relata apenas BIC e entropia, trate a contagem de classes como provisória.
+- A entropia mede com que clareza uma solução separa os casos, não quanto ela explica. Uma análise de perfil latente do engajamento de 412 estudantes universitários com [[generative-ai|IA generativa]] classificou com mais clareza no nível das facetas do que no nível dos traços — entropia 0,983 contra 0,891 — e retornou os mesmos três perfis com proporções diferentes, porém os autores não relatam validade preditiva incremental clara para nenhum desfecho de engajamento. Eles localizam o valor da solução mais fina na diferenciação e descrição dos perfis, e não na predição. Afinar a atribuição e melhorar a predição são conquistas separadas, e só a segunda justifica preferir um modelo mais rico quando o desfecho é a finalidade da análise ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 - **A verificação de razão de verossimilhança que este corpus de outra forma omite.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] retiveram quatro perfis (entropia 0,824) de 379 estudantes de negócios e relataram a decisão de Lo–Mendell–Rubin: significativa em quatro (p = 0,035) e não significativa em cinco (p = 0,376).
 - **Retenção defendida com a solução rival e um teste de razão de verossimilhança.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] relatam que uma solução de quatro perfis ajustou os 102 estudantes ligeiramente melhor, mas não melhorou significativamente e deixou uma menor classe em 12,7 por cento, de modo que retêm três perfis (entropia ,89) em vez do modelo numericamente melhor ajustado. Relatar a solução perdedora e o que a desqualificou é o que torna a contagem de classes retida um juízo que os leitores podem verificar, e a medida de uso de IA de 12 itens construída para o propósito do estudo — validada em uma amostra separada de 85 que os autores chamam de preliminar — marca a outra fronteira de sua evidência.
 

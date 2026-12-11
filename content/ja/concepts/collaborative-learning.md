@@ -1,7 +1,7 @@
 ---
 title: 協働学習
 created: "2026-10-10T22:03:49-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:02:14-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-11-24T08:15:00-05:00"
+source_updated: "2026-12-06T09:42:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ connected_resources: [nowcomment]
 **構成概念としての協働と構造としてのグループワーク。** 協働学習はより広い理論である。知識は共同活動と対話を通じて共構築される。[[group-work|グループワーク]]はその最も具体的で形式的な実装であり、共通の成果物、そしてしばしば共通の評定を生み出すチームである。両者は密接に関係するが同一ではない。グループは真正の協働なしに機能しうる（課題が独立した部分に分割され、作業が単に統合されるだけの場合）し、協働は形式的なグループなしにも生じうる（ペア、学級全体の対話、あるいは人間と[[student-ai-interaction|AIの相互作用]]）。AIが最も強く圧力をかけるのはまさにこの隙間である——[[chen-zou-genai-group-assessment-agency-2026|Chen and Zou (2026)]]は、課題が共同作業を要求しなかったために個々の[[generative-ai|GenAI]]実践が集団的能力へと決して発展しなかったグループと、共有された評定がGenAI利用を調整の問題に変えたグループとを見出した。[[group-work|グループワーク]]はこれらの力学を詳細に検討し、協働学習はより広い枠組みである。
 
 **協働パートナーとしてのAI**は、グループ学習におけるAIの役割を検討する。**[[polished-artifacts-fragile-engagement-2026|Kimmerle]]**は、学習者がAIを使って洗練された知識成果物を作り出す際に認識的努力が低下するリスクを概念化し、認知的葛藤を保持する議論のパートナーとして構造化されたAIを提唱する。これを教室規模で検証した[[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash & Connell Pensky (2025)]]は、社会科学の入門科目の学生（n = 154）に論証的なエッセイを書かせ、ChatGPT、Gemini、Claudeなどの[[llm|LLM]]から批評を受け、それを踏まえて取り込むか反論させた。盲検化されたコーダーは、応答の92.7%に内省を、87.8%にLLMの主張への積極的な反論を認めた（評価者間κ = 0.81–0.89）。これは、学習者が批評の認知的葛藤を放棄するのではなく保持する[[critical-thinking|批判的]]な受け手として行動したことの証拠である。**[[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]**は、感情がAIとの協働的な[[problem-solving|問題解決]]をどのように形づくるかを検討する。**[[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]**は、[[ai-literacy|AIリテラシー]]育成への協働的アプローチを探究する。
+
+**役割特化のエージェントは、役割特化の協働を自動的には生まない。** 411人の学生が参加したオンラインコースでは、AIのTeacher、Assistant、Companionへの224件の質問が3つの方略に分類された。Teacherへの素早い事実確認の質問、AssistantとCompanionに分かれた手続き的な質問、そしてTeacherに取っておかれるより深い分析的な質問である（[[niu-multi-agent-questioning-patterns-2026|Niu and Zhang, 2026]]）。AIが関与する対話は、人間のピア対話よりも頻繁にエスカレートした（35.2%対20.5%）が、無関係な内容もはるかに多く運んだ（24.0%対8.2%）。一方、人間の対話はより頻繁に統合の水準にとどまった（33.0%対23.4%）。この研究はその対比を分業として読む。エージェントは移行を加速し、ピア対話は探究の筋を維持する。
 
 ファシリテーターによる是認は、学生があえて異を唱えるエージェントを受け入れるかどうかについて、観察された中で最も強く働く要因である。12の多職種連携チームにおいて、教員ファシリテーターがAIの統合に影響を与えたチームは、AIをよりチームの一部として評価し（M = 3.08 対 2.64）、そのフィードバックをより有用と評価した（M = 3.44 対 2.93）（[[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]]）。
 
@@ -99,7 +101,8 @@ AIが支援する協働作業について利用可能な唯一のメタ分析的
 ### ICAPフレームワーク：最も高い関与様式としての協働
 
 協働学習は、[[icap-framework|ICAPフレームワーク]]（Interactive–Constructive–Active–Passive）の最上位を占める。*相互作用的*様式——対話を通じて意味を共構築する、立場を擁護する、共同で解決する——は、Chiの分類において最も深い知識の変化を生み出す。これによりICAPは、協働的な教授法の正当化であると同時に、AIに対する設計制約となる。議論を媒介するAI（[[spritz-ai-disciplinary-mediation-student-teams-2026|Spritz]]や[[golrang-propact-pair-programming-2026|ProPACT]]のように）は、*相互作用的*関与を維持するときにこそ価値を持つ。グループに代わって答えてしまうAIや、認知的葛藤をならしてしまうAIは、協働を単なる*能動的*あるいは*受動的*様式へと格下げしうる。ICAPに基づくアノテーション（[[icap-cognitive-engagement-llm-agents|協働的対話の拡張ICAP測定]]を参照）とファシリテーションのタイミングに関する研究は、いずれも相互作用的談話の質を関心のある成果として扱い、協働学習を[[student-engagement|学生エンゲージメント]]とICAPの階層に基づけている（[[icap-cognitive-engagement-llm-agents|Do et al., 2026]]）（[[llm-facilitation-timing-online-discussions|Tsirmpas et al., 2026]]）。
-- **GenAIはチューターの席ではなくモデレーターの席に着くことができる。** Chen et al. (2026)は、64名の学部生を対象に16週間の準実験を行い、両条件ともにAIエージェントと構造化されたプラットフォームを備え、調整の足場かけのみが異なった。すなわち、適応的なSSRLエージェントと静的なデジタルワークシートである（[[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]）。適応群は参加の平等性が高かったが強度は高くなく、これは発話量の増加ではなく再配分の特徴である。
+- **GenAIはチューターの席ではなくモデレーターの席に着くことができる。** Chen et al. (2026)は、64名の[[undergraduate-education|学部生]]を対象に16週間の準実験を行い、両条件ともにAIエージェントと構造化されたプラットフォームを備え、調整の足場かけのみが異なった。すなわち、適応的なSSRLエージェントと静的なデジタルワークシートである（[[chen-genai-team-moderator-cscl-shared-regulation-2026|Chen et al., 2026]]）。適応群は参加の平等性が高かったが強度は高くなく、これは発話量の増加ではなく再配分の特徴である。
+- **再配分は評価と挑戦に有利に働く。** 71人の学生を対象としたカウンターバランスされたクロスオーバーでは、GenAIのファシリテーションが証拠の使用、評価、挑戦、修復の確率を高める一方、質問、説明、提案、意思決定を下げた（[[zhang-collaborative-knowledge-construction-genai-2026|Zhang et al., 2026]]）。
 - **調整の開始は、戦略的な適応を上回る。** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]]は、シミュレートされたメタ認知エージェントを用いて、エネルギーに関する60分間の探究の間に14の教員養成課程のグループに働きかけた。58回の働きかけのうち、グループが調整を開始したのは55%であったが、戦略的に適応したのはわずか16%であり、共有された視点の欠如に関する働きかけは最も受け入れられず、あからさまな防御的反応を引き出した。
 - **相互作用的であることが自動的に深いとは限らない。** 87名の学部生を対象とした8週間の準実験では、GenAIマルチエージェントシステムと協働したペアが最も優れた設計プロジェクトを生み出した（M = 89.64、同じシステムでの単独作業は86.45）。批判的思考の意識の向上は逆の方向を示した。単独が最大（M = 0.41）、ピア協働はほぼ横ばい（M = 0.06）、AIとペアを組む条件ではわずかに負であった（M = -0.04）（[[bjet-many-hands-make-light-work-2026|Chu, Dai and Zhai (2026)]]）。構成が変えたのは、思考の量ではなく、どの種類の思考が活性化されるかであった。
 
@@ -126,6 +129,8 @@ AIが支援する協働作業について利用可能な唯一のメタ分析的
 - 適応的支援については、直接的なメタ分析的推定値がすでに得られている。80本の論文(2004–2023)で報告された83件の実験および準実験研究において、協働活動に合わせて調整された支援は g = .73、95% CI [.56, .90] に統合され、個人の知識で最大(g = .93)、情動で最小(g = .28)であった([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]])。
 
 - **LLMに割り当てられた役割は、出力だけでなく協働そのものを変える。** 210名の教員養成課程の学生を対象に、[[xu-llm-role-configurations-preservice-teachers-2026|Xu, Lu and Yang (2026)]]は、支持的役割がAIリテラシーを高め精神的な負荷を下げた一方、挑戦的役割はより高い精神的努力の下で統合の密度をおよそ2倍にしたことを見出した。
+
+つながりを感じることは、学生がモデルと作ったものを共有するようにはしない。職業系のコンピューティング学生300人を対象とした調査で、[[liu-psychological-needs-knowledge-practices-vocational-2026|Liu]]は、自律性と有能感が個人的な探究と知識共有の両方と関連する一方、関係性は探究とのみ関連し、それを通じて知覚された有効性とのみ間接的に関連することを見出した。この非対称性は、よくある教室のパターンを説明する。集団を好む学生でも一人で準備するのは、共有行動には、その周りの温かい気風ではなく、課題に組み込まれた理由が必要だからである。
 
 ## よくある誤解
 

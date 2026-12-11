@@ -1,7 +1,7 @@
 ---
 title: "সংবেদক ও দৃষ্টি বিশ্লেষণ"
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-11-25T07:49:20-05:00"
+updated: "2026-12-10T21:08:54-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -13,9 +13,9 @@ level: [higher ed, k 12]
 confidence: medium
 contributors: [editor]
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -38,7 +38,7 @@ ai_assist:
 
 ## ভূমিকা
 
-সংবেদক ও দৃষ্টি বিশ্লেষণ এমন পদ্ধতির একটি পরিবারকে বোঝায়, যা শিক্ষার্থীর শারীরিক পরিমাপকে শিক্ষামূলক অনুমানে রূপ দেয়। এই পরিমাপের মধ্যে রয়েছে চোখ কোথায় স্থির হয় এবং কতক্ষণ থাকে, মাথার ত্বকের বৈদ্যুতিক কার্যকলাপ, ঘাম-গ্রন্থির প্রতিক্রিয়া, হৃদস্পন্দনের মধ্যে স্পন্দন-ভিত্তিক পরিবর্তন, এবং মাথা ও ধড়ের অবস্থান ও গতি। অনুমানের মধ্যে রয়েছে মনোযোগ, নিয়োজন, জ্ঞানীয় বোঝা, বিভ্রান্তি, চাপ এবং মূল্যায়ন পরিবেশে সন্দেহ।এখানে ফোকাস হলো পরিমাপের স্তর: বিস্তৃত কর্মসূচি ও তার দাবির জন্য, দেখুন [[affective-computing|আবেগ-গণনা]]; কোনো অনুমান পাওয়ার পর শিক্ষক সহায়ক কীভাবে কাজ করবে, তা জানতে দেখুন [[affective-tutoring|আবেগ-ভিত্তিক শিক্ষণ সহায়তা]]।
+সংবেদক ও দৃষ্টি বিশ্লেষণ এমন পদ্ধতির একটি পরিবারকে বোঝায়, যা শিক্ষার্থীর শারীরিক পরিমাপকে শিক্ষামূলক অনুমানে রূপ দেয়। এই পরিমাপের মধ্যে রয়েছে চোখ কোথায় স্থির হয় এবং কতক্ষণ থাকে, মাথার ত্বকের বৈদ্যুতিক কার্যকলাপ, ঘাম-গ্রন্থির প্রতিক্রিয়া, হৃদস্পন্দনের মধ্যে স্পন্দন-ভিত্তিক পরিবর্তন, এবং মাথা ও ধড়ের অবস্থান ও গতি। অনুমানের মধ্যে রয়েছে মনোযোগ, নিয়োজন, জ্ঞানীয় বোঝা, বিভ্রান্তি, চাপ এবং মূল্যায়ন পরিবেশে সন্দেহ। এখানে ফোকাস হলো পরিমাপের স্তর: বিস্তৃত কর্মসূচি ও তার দাবির জন্য, দেখুন [[affective-computing|আবেগ-গণনা]]; কোনো অনুমান পাওয়ার পর শিক্ষক সহায়ক কীভাবে কাজ করবে, তা জানতে দেখুন [[affective-tutoring|আবেগ-ভিত্তিক শিক্ষণ সহায়তা]]।
 
 আকর্ষণটি সোজা। [[self-report-measures|স্ব-প্রতিবেদন]] পশ্চাদ্দৃষ্টিপ্রসূত ও স্থূল, এবং কুইজ কয়েকটি মুহূর্তে শিখন নমুনা করে। সংবেদকগুলো অবিচ্ছিন্নভাবে চলে এবং শিক্ষার্থীর সচেতন প্রচেষ্টা কম লাগে। এই সংমিশ্রণ সংবেদনকে [[learning-analytics|শিখন বিশ্লেষণ]] ও [[student-modeling|শিক্ষার্থী মডেলিং]]-এর কেন্দ্রীয় করে তুলেছে, এবং এমন এক বিশাল সাহিত্য তৈরি করেছে যেখানে সংবেদন প্রযুক্তিগতভাবে উল্লেখযোগ্য কিন্তু ব্যাখ্যা ক্ষীণ।
 
@@ -81,6 +81,8 @@ ai_assist:
 লেবেল প্রায়শই দুর্বলতম সংযোগ। E3Sense শিক্ষার্থীদের নিজস্ব খণ্ড-মূল্যায়ন ভবিষ্যদ্বাণী করেছে, এবং ওই মূল্যায়নের 63% দুটি নিয়োজিত স্তরে ছিল। একটি মডেল অবস্থা না শিখে বণ্টন শিখে ভালো স্কোর করতে পারে। যখন গবেষকরা শিক্ষার্থীদের নিজস্ব নিয়োজন-সংজ্ঞা যোগ করেছেন, নির্ভুলতা 64.6% থেকে 71.5%-এ উঠেছে, যা ইঙ্গিত করে যে লেবেল ও সংকেত আংশিক ভিন্ন জিনিস মাপছিল ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]])।
 
 [[assessment-validity|বৈধতা]] মডেলকে ফুলিয়ে তুলতে পারে। EEG-ভিত্তিক পরিচিতি ভবিষ্যদ্বাণীর জন্য পনেরোটি মডেলের একটি বেঞ্চমার্ক স্তরীভূত ক্রস-ভ্যালিডেশনে 0.9853 F1 অর্জন করেছে। সময়-কাঠামোকে সম্মান করে ট্রায়াল-স্বাধীন Group K-Fold শীর্ষ মান 25% সম্ভাবনা-স্তরের বিপরীতে 0.6038 F1-এ নামিয়ে এনেছে ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]])। প্রথম সংখ্যাটি ফাঁক ফাঁস বর্ণনা করে; দ্বিতীয়টি শিখন বর্ণনা করে।
+
+**এই স্ফীতিটি পদ্ধতিগত, এক ল্যাবের ভুল নয়।** একটি ব্যক্তি-নিরপেক্ষ প্রোটোকলের অধীনে 14টি ডেটাসেট পুনরায় চালালে ক্ষেত্রের প্রতিবেদিত নির্ভুলতা দৈবের দিকে নেমে এসেছে। চীন EEG ডেটাসেটে মূল ব্যবহারকারী-নির্ভর মূল্যায়নের 87.6% AUC পরীক্ষার শিক্ষার্থীরা অদেখা হওয়ার পর 59.1% হয়েছে, এবং কোনো মোডালিটি — EEG, মুখের ভিডিও, চোখ অনুসরণ বা শারীরবৃত্তীয় সংকেত — দৈবের চেয়ে উল্লেখযোগ্যভাবে বেশি অতিক্রম করেনি ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi প্রমুখ, 2027]])। সরল শ্রেণিবিন্যাসকগুলো গভীর ও ফেডারেটেড মডেলের সমান বা তার চেয়ে ভালো করেছে, যা একটি পাতলা সংকেতের চেহারা। মনের বিচরণ এখানে পরীক্ষার কেস; প্রোটোকলটাই যুক্তি, কারণ সংবেদক একটি মানসিক 상태 পড়ে এমন প্রতিটি দাবিই এমন একজন শিক্ষার্থীর কাছে সাধারণীকরণের দাবি যাকে মডেল কখনো দেখেনি।
 
 নিউরাল সহ-সম্পর্ক কোনো স্কোর নয়। EEG থেকে পুনর্গঠিত ছবি 55 জন অংশগ্রহণকারী-ভিডিও পর্যবেক্ষণ জুড়ে পরীক্ষার কর্মক্ষমতার সঙ্গে R² = 0.79 হারে সম্পর্কিত ছিল। সঠিক উত্তর দেওয়া আইটেমগুলোও ভুলগুলোর চেয়ে বেশি শার্থক সাদৃশ্য দেখিয়েছে। তবু একজন অংশগ্রহণকারী উচ্চ-মানের পুনর্গঠন তৈরি করে ভুল উত্তর দিয়েছেন, তাই পুনর্গঠনের গুণমানকে সঠিকতা হিসেবে পড়া যাবে না ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]])।
 

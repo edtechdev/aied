@@ -1,7 +1,7 @@
 ---
 title: למידה חברתית-רגשית
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-23T13:30:00-05:00"
+updated: "2026-12-10T18:14:49-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -81,7 +81,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ### בושה, אשמה ותגובות רגשיות לשימוש בבינה מלאכותית
 רגשות מווסתים *כיצד* סטודנטים הופכים את השימוש בבינה מלאכותית לגלוי. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (19 סטודנטים למחשוב) מצא שבושה ואשמה פועלות כווסתים חברתיים של השימוש בבינה מלאכותית, ומניעות התנהגויות הסתרה וחשיפה סלקטיבית ויוצרות מעגלים של סוכנות מוקטנת. [[ai-anxiety-strategic-regulation-writing-2026|חרדת AI]] ניתנת להפיכה לויסות אסטרטגי של בינה מלאכותית כמשאב למידה. אלה מקשרים את המודעות החברתית ואת הניהול העצמי של SEL ל[[academic-integrity|יושרה אקדמית]] ולשימוש אחראי בבינה מלאכותית.
 
-### אמון ושייכות
+### אמון ו[[belonging|שייכות]]
 SEL תומכת בלמידה יחסית בקוהזיה חברתית. [[finkelstein-principled-ai-education-2025|חינוך עקרוני בבינה מלאכותית]] ו[[ai-chatbot-collective-efficacy-collaborative-learning|צ'אטבוטים של בינה מלאכותית ללמידה שיתופית]] מתחברים ל**שייכות** ויעילות קולקטיבית — האמונה המשותפת ביכולתה של קבוצה להשלים משימות. ה"פרמורטם" של Brookings מדגיש שהסתמכות מופרזת על בינה מלאכותית מאיימת על רווחה חברתית-רגשית, על יחסי מורה-עמיתים, ועל ה[[privacy|פרטיות]]/בטיחות הסטודנטים — ממדי שייכות וקשריות. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|אמון מורה-סטודנט]] הוא מרכזי לשאלה האם בינה מלאכותית נתפסת כתומכת.
 
 לשייכות יש כאן קצה חד יותר: אמפתיה שמבקשים מ-AI יכולה להיענש. [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]] ביקשו ממשתתפים לקרוא על סטודנט במצוקה שפנה ל[[conversational-ai|צ'אטבוט]], לחבר, למטפל, או לאיש. בתנאי הצ'אטבוט המשתתפים דיווחו בפרטיות על הנכונות הנמוכה ביותר להעביר את האמפתיה לידי אחרים, ואז השתמשו במספר הרב ביותר של מילות אדישות על אותו סטודנט ודירגו אותו כזר ונואש יותר. שיפוט עמיתים של המסלול הפונה ל-AI מעצים את ההסתרה שתועדה לעיל, ולכן נורמות גילוי שייכות לעיצוב SEL ולא רק למדיניות יושרה.

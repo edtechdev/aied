@@ -1,7 +1,7 @@
 ---
 title: "Le calibrage de la confiance"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-10T17:49:19-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -73,8 +73,10 @@ Les perceptions sociales associées à l'agent, et non l'exactitude, ont fondé 
 
 [[du-yuan-epistemic-dependence-2026|Du et Yuan (2026)]] séparent la *dépendance productive* de la *dépendance nuisible* à l'aide de six critères diagnostiques — contestabilité, récupérabilité, transfert, traçabilité, responsabilité distribuée et pluralité épistémique — et distinguent l'assistance instrumentale (aider à produire un résultat) de l'assistance porteuse de jugement (fournir les normes par lesquelles le résultat est jugé), cette dernière étant le lieu où la dépendance devient éducativement déterminante.
 
+- **La confiance-croyance et la volonté de s'appuyer se séparent en profils, et c'est l'écart entre les deux qui coûte.** Une analyse de profils latents portant sur 502 étudiants de licence rédigeant un mémoire a dégagé trois groupes : 53,0 % disposés à s'appuyer sur l'IA générative tout en n'ayant que des croyances modérées sur sa qualité, et 28,1 % portant de fortes croyances mais seulement une intention modérée ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang et coll., 2026]]). L'anxiété d'écriture augmentait d'un profil à l'autre, de 2,636 à 2,931 puis 3,237, la plus forte dans le groupe à fortes croyances, et l'engagement cognitif portait 35,49 % du contraste de faible confiance tandis que l'engagement comportemental n'en portait rien. Le plan est transversal, mais les profils excluent de lire le calibrage sur un score de confiance unique : savoir quelle croyance est haute compte autant que son niveau.
 - **Les étudiants peuvent lire la faillibilité délibérée d'un agent pair comme un dysfonctionnement.** Dans l'étude Copa, on annonçait aux étudiants que l'agent pouvait se tromper et on leur demandait d'évaluer ses suggestions. Lorsqu'une suggestion dégradait leur modèle, plusieurs concluaient que l'agent avait fourni une information incorrecte et passaient à l'essai-erreur plutôt qu'à un réexamen du raisonnement. Une conception qui protège l'agentivité épistémique en retenant les réponses suppose donc une compétence de calibrage que les étudiants de cette étude ne possédaient pas encore, ce qui constitue une contrainte plus forte pour les conceptions d'agents pairs que pour les agents tuteurs ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn et al., 2025]]).
 - **Le calibrage exige une vérification, pas une exposition.** [[trust-ai-assistants-consistently-wrong-2026|Jones et al. (2026)]] ont constaté qu'un modèle faux à chaque échange précédent persuadait encore 48% des participants lorsqu'ils ne recevaient aucun retour, contre 21% de dépendance à un modèle systématiquement exact une fois le retour arrivé.
+- **Retenir les réponses peut faire bouger la confiance et la dépendance dans des directions différentes.** Dans une étude pré-post auprès de 40 étudiants de troisième cycle, un agent socratique qui refusait les réponses directes a élevé la confiance tandis que la dépendance auto-déclarée restait stable et que la facilité d'usage perçue baissait, ce que les auteurs lisent comme un glissement vers une confiance critique plutôt que de commodité ([[sun-socratic-questioning-trust-reliance-2026|Sun et coll., 2026]]). Le plan est une étude à groupe unique sans témoin, si bien que le découplage est suggestif plutôt que causal.
 
 ### Le calibrage comme problème de conception
 
@@ -85,6 +87,8 @@ L'IA peut aussi enseigner cette compétence par ses propres sorties de probabili
 L'implication pour la conception est une typologie d'utilisateurs à deux dimensions — l'*aptitude* à vérifier les productions d'un [[conversational-ai|agent conversationnel]] croisée avec la *motivation* à le faire — qui prédit quels utilisateurs se caleront mal dans quelle direction. Les auteurs l'associent à deux familles d'interventions qui doivent opérer ensemble : les affordances d'[[explainable-ai|interprétabilité]] (justifications, citations, signaux d'incertitude) qui rendent l'évaluation possible, et les mécanismes d'engagement qui la font réellement advenir, disposés selon le modèle du fromage suisse de Reason en huit propositions testables. La [[ai-literacy|littératie en IA]] est positionnée comme la couche durable sous-jacente aux deux, faisant passer les utilisateurs d'une case de la typologie à l'autre. Le recadrage importe pour l'éducation parce qu'il déplace la responsabilité : si les citations transparentes ne sont pas cliquées dans la population générale, alors simplement exposer les étudiants aux explications de l'IA ne les calibrera pas — l'affordance doit être conçue pour contraindre la vérification.
 
 - **Une justification peut absorber la morsure de la contradiction sans rendre la confiance mieux calibrée.** Dans quatre expériences de scénario (N = 859), une recommandation d'IA en conflit avec le jugement d'un éducateur physique a fait baisser la confiance en la machine de 5.42 à 4.31 (d = 1.061) ; fournir une justification a réduit cette pénalité de -0.811 à -0.182, bien que l'exactitude du conseil n'ait jamais été établie ([[yang-ai-advice-agreement-trust-self-efficacy-pe-2026|Yang (2026)]]).
+
+- **Une étiquette de capacité déplace les évaluations sans déplacer la réponse.** Dans une étude de scénario entre sujets ([[dai-perceived-ai-intelligence-wellbeing-2026|Dai, 2026]]), 884 étudiants universitaires voyaient une réponse d'IA identique sous une étiquette de profil haute ou basse intelligence : le groupe haute intelligence notait la personnalisation perçue 3,46 contre 2,65, l'auto-efficacité académique 3,35 contre 2,86 et le bien-être académique 3,33 contre 2,89, avec une association sérielle passant par la personnalisation et l'auto-efficacité de 0,089. Parce que la réponse ne changeait jamais, le résultat est un effet d'étiquetage et non une preuve sur des systèmes plus capables, et il place le texte de profil aux côtés de la fluidité et des étiquettes de source parmi ce autour de quoi les apprenants calibrent.
 
 Un troisième levier agit sur la structure même de l'interaction : remplacer une recommandation unique par un [[tuo-armada-multi-agent-debate-overreliance-2026|débat multi-agents dont la position agrégée est retenue (Tuo et al., 2026)]] a ramené le basculement préjudiciable vers une position erronée de l'IA de 42–60.5% à 5.7–8.2% chez 186 participants. Le levier est protecteur plutôt que correctif : les participants partis d'un jugement erroné ne retrouvaient la décision correcte que dans 30.6% et 24.7% des essais, en dessous du hasard pour un choix binaire.
 

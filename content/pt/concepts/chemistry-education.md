@@ -1,7 +1,7 @@
 ---
 title: "Educação em química"
 created: "2026-08-19T12:55:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T20:20:00-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ A educação em química se tornou um domínio fértil para a pesquisa em IA na 
 ### Temas centrais da pesquisa
 
 **O laboratório e o projeto experimental apoiados por IA** são uma força distintiva da pesquisa em educação em química. **[[ai-supported-experimental-design-chemistry-2026|Yim e Lui]]** integraram [[conversational-ai|chatbots]] de IA a um laboratório de química analítica de ciclo superior da graduação: estudantes usaram IA para **projetar manuais de laboratório**, implementaram-nos na prática e tiveram-nos validados por profissionais de certificação — aumentando significativamente a confiança experimental e as habilidades de [[critical-thinking|pensamento crítico]] e [[problem-solving|resolução de problemas]], ao mesmo tempo que deslocavam o papel da equipe da demonstração "de receita" para a orientação. A vertente da [[philosophy-experimentation-ai-chemistry-2026|filosofia da experimentação]] examina como a IA remodela a epistemologia, a ontologia (previsões de IA em um espaço "liminar") e a metodologia dos experimentos de química, e alerta sobre **[[agency|deslocamento de agência]]** e dependência excessiva.
+
+**O que o exame prático certifica.** A avaliação característica da química analítica é o prático de laboratório, e Luzyanin argumenta que ele avalia o construto errado: um estudante que reproduz um método impresso até um rendimento e uma pureza-alvo demonstrou conformidade com uma receita, enquanto operação de instrumentos, diagnóstico de falhas e julgamento de segurança — aquilo para que um laboratório analítico contrata — ficam sem registro. O remédio proposto é tornar o prático de livro aberto, situá-lo no [[inquiry-based-learning|trabalho laboratorial por investigação]], em que os estudantes adaptam e defendem um método, e acrescentar uma [[oral-assessment|defesa oral]]. O argumento é montado a partir de estudos citados e da docência do autor; o redesenho não é avaliado ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
 
 **O ensino contextualizado e baseado em investigação** usa IA dentro de [[pedagogy|pedagogias]] estruturadas. **[[context-based-ai-secondary-chemistry-2026|Abdikayumova e Madybekova]]** combinaram o **modelo instrucional 7E** com simulações PhET e tutoria com ChatGPT para química do 10º ano, encontrando desempenho e engajamento significativamente maiores que o ensino apenas por investigação ou o convencional — demonstrando a sinergia entre contextualização, investigação estruturada e IA adaptativa. Isso se conecta aos frameworks [[constructivist|construtivistas]] e de [[personalized-learning|aprendizagem personalizada]].
 

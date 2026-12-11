@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "การคิดเชิงออกแบบ (Design Thinking)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-10T23:05:13-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ confidence: low
 connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
 connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ ai_assist:
 
 - **เอไอในการสอนออกแบบและกรอบของนักการศึกษา** มันยังกำหนดวิธีที่ครูสร้างประสบการณ์การเรียนรู้ที่หนุนด้วยเอไอ [[gaide-vibe-coding-k12-teachers|GAIDE]] เสนอกรอบที่อิงการคิดเชิงออกแบบสำหรับครู K-12 ที่สร้างเครื่องมือขับเคลื่อนด้วยเอไอผ่าน[[vibe-coding|vibe coding]] ซึ่งยกระดับการรู้เท่าทันเอไอของครูและสนับสนุนการเรียนรู้ผ่านการสร้างในฐานะ[[educational-development|การพัฒนาการศึกษา]]และ[[professional-training|การฝึกอบรมวิชาชีพ]] [[dot-framework-survey-2026|การสำรวจกรอบ DOT]] (n=72) วางรากฐานการคิดเชิงออกแบบในทฤษฎีระบบเปิด และพบว่าผู้ปฏิบัติใช้การออกแบบพรอมต์แบบวนซ้ำและการสร้างเนื้อหาบ่อยครั้ง แต่ใช้การประเมินความต้องการและวงจรผลป้อนกลับน้อยเกินไป — ช่องว่างระหว่างการปฏิบัติกับทฤษฎีซึ่งทำให้เอไอเป็นเสมือนผู้ร่วมมือเชิงปัญญาที่มีโอกาสผิดพลาดได้ภายใต้การกำกับ[[human-in-the-loop-ai|โดยมนุษย์อยู่ในวงจร]] แม้แต่[[social-robot-study-companions|การร่วมสร้างหุ่นยนต์สังคมแบบเปิด]]กับนักศึกษาก็ใช้ Double Diamond (รูปแบบหนึ่งของการคิดเชิงออกแบบ) โดยออกแบบการสร้างใหม่โดยยึดการเข้าถึง จนหลักการซ่อมแซมได้และ[[open-source|โอเพนซอร์ส]]กลายเป็นพื้นที่ของการเรียนรู้ต่อเนื่อง
 
-**กรอบความคิดเองก็วัดได้ และมันเปลี่ยนแปลงข้ามหลักสูตร** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] ตรวจสอบความตรงของมิติกรอบความคิดการคิดเชิงออกแบบทั้งห้ามิติในนักศึกษาภาพยนตร์แฟชั่นที่ใช้ AIGC จำนวน 409 คน และพบว่านักศึกษาชั้นปีที่สามมีคะแนนสูงกว่าในทั้งห้ามิติ โดยการให้เหตุผลแบบอไดักทีฟ (0.865) และความมั่นใจเชิงสร้างสรรค์ (0.760) มีผลต่างมาตรฐานมากที่สุด — ซึ่งเป็นผลลัพธ์ของ[[design-education|การศึกษาการออกแบบ]]ที่การสร้างทางเลือกเพียงอย่างเดียวไม่สามารถเป็นหลักฐานยืนยันได้
+**[[mindset|กรอบความคิด]]เองก็วัดได้ และมันเปลี่ยนแปลงข้ามหลักสูตร** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] ตรวจสอบความตรงของมิติกรอบความคิดการคิดเชิงออกแบบทั้งห้ามิติในนักศึกษาภาพยนตร์แฟชั่นที่ใช้ AIGC จำนวน 409 คน และพบว่านักศึกษาชั้นปีที่สามมีคะแนนสูงกว่าในทั้งห้ามิติ โดยการให้เหตุผลแบบอไดักทีฟ (0.865) และความมั่นใจเชิงสร้างสรรค์ (0.760) มีผลต่างมาตรฐานมากที่สุด — ซึ่งเป็นผลลัพธ์ของ[[design-education|การศึกษาการออกแบบ]]ที่การสร้างทางเลือกเพียงอย่างเดียวไม่สามารถเป็นหลักฐานยืนยันได้
 
 ## แนวทางปฏิบัติ
 

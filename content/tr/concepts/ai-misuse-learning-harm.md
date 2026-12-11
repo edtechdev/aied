@@ -1,7 +1,7 @@
 ---
 title: YZ Yanlış Kullanımı ve Öğrenmeye Zarar
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T23:50:04-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ YZ yanlış kullanımı, YZ kullanımından farklıdır. Kullanım, YZ’yi öğ
 
 ## Bağımlılığın tükenmişliğe giden bir yol olması
 
-Yanlış kullanım yalnızca başarıdan fazlasına zarar verir. 276 Çinli üniversite öğrencisi üzerinde yapılan bir ankette ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang ve ark., 2026]]), YZ bağımlılığı, koruyucu öğrenen kaynakları ile öğrenme tükenmişliği arasında aracı olarak modellenmiş ve etkinin tamamını taşıdığı bulunmuştur: [[self-efficacy|akademik özyeterlilik]] ve daha zayıf biçimde [[teacher-role|öğretmen]] desteği, YZ bağımlılığını azaltmış; bu da sırayla tükenmişliği öngörmüştür. Her iki dolaylı yol da anlamlı ve tam aracılık edici çıkmış — bağımlılık modele girdiğinde doğrudan etkiler anlamlılığını yitirmiş — özyeterliliğin yolu ikisinden daha güçlü olmuştur. Yukarıdaki performans–öğrenme uçurumuyla birlikte okunduğunda, sonuç, yanlış kullanımın bedelini düşmüş kalıcı bilgiden öğrenenin tükenmişliğine ve kopmasına uzatır ve mekanizmayı YZ kullanımının kendisinde değil, bağımlılığın kendisinde konumlandırır: yanlış kullanıma karşı koruyan kaynaklar, etkilerine sonradan karşı koyarak değil, bağımlılığı önleyerek iş görüyor gibi görünür. Yazarlar bir ölçüm uyarısında bulunur — YZ Bağımlılık Ölçeği İnternet Bağımlılık Testinden uyarlanmıştır ve YZ için içerik geçerliliği henüz kanıtlanmamıştır — dolayısıyla yol, yerleşik bir etki büyüklüğünden çok, iyi modellenmiş bir hipotez olarak ele alınmalıdır.
+Yanlış kullanım yalnızca başarıdan fazlasına zarar verir. 276 Çinli [[undergraduate-education|üniversite öğrencisi]] üzerinde yapılan bir ankette ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang ve ark., 2026]]), YZ bağımlılığı, koruyucu öğrenen kaynakları ile öğrenme tükenmişliği arasında aracı olarak modellenmiş ve etkinin tamamını taşıdığı bulunmuştur: [[self-efficacy|akademik özyeterlilik]] ve daha zayıf biçimde [[teacher-role|öğretmen]] desteği, YZ bağımlılığını azaltmış; bu da sırayla tükenmişliği öngörmüştür. Her iki dolaylı yol da anlamlı ve tam aracılık edici çıkmış — bağımlılık modele girdiğinde doğrudan etkiler anlamlılığını yitirmiş — özyeterliliğin yolu ikisinden daha güçlü olmuştur. Yukarıdaki performans–öğrenme uçurumuyla birlikte okunduğunda, sonuç, yanlış kullanımın bedelini düşmüş kalıcı bilgiden öğrenenin tükenmişliğine ve kopmasına uzatır ve mekanizmayı YZ kullanımının kendisinde değil, bağımlılığın kendisinde konumlandırır: yanlış kullanıma karşı koruyan kaynaklar, etkilerine sonradan karşı koyarak değil, bağımlılığı önleyerek iş görüyor gibi görünür. Yazarlar bir ölçüm uyarısında bulunur — YZ Bağımlılık Ölçeği İnternet Bağımlılık Testinden uyarlanmıştır ve YZ için içerik geçerliliği henüz kanıtlanmamıştır — dolayısıyla yol, yerleşik bir etki büyüklüğünden çok, iyi modellenmiş bir hipotez olarak ele alınmalıdır.
 
 ## Zararın değerlendirmeye bağımlı doğası
 
@@ -88,7 +88,7 @@ Sistemi atlatma literatürüne (ipucu suiistimali, sistematik tahmin) diyalog ç
 **Öğretim elemanları için**
 
 - Öğrencilere aracın yardımcı olup olmadığını sormayın; desteksiz performansı ölçün. Zarar gören grubun öznel bildirimi rahatlatıcı ve yanlıştı.
-- Görev görev, ikame yerine tamamlama için tasarlayın ve YZ kullanılmadan önce öğrencinin neyi üretmesi gerektiğini belirtin.
+- İkame yerine tamamlama için görev görev tasarlayın ve YZ kullanılmadan önce öğrencinin neyi üretmesi gerektiğini belirtin.
 - Alıştırma notları yükselirken desteksiz puanların sabit kalmasına ya da düşmesine dikkat edin: harekete geçilmesi gereken imza bu ayrışmadır, bir veri kalitesi sorunu değil.
 - Çerçevelemede gelişimsel kaygıyı ciddiye alın. Eleştirel düşünme ve özerklik kayıplarını dile getiren öğrenciler bir kurala direnmiyor, zararın mekanizmasını betimliyor.
 

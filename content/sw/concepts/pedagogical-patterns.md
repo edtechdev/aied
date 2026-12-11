@@ -11,7 +11,8 @@ confidence: high
 connected_faqs: [designing-ai-into-learning]
 contributors: [editor]
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-11T00:03:19-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -84,7 +85,7 @@ Somo moja la uwanja linalojaribu mpangilio kamili na mwalimu aliyeongozwa lilitu
 
 Somo la kabla-baada ya wanafunzi 13 katika kozi ya hifadhidata ya mtandaoni liliinuka kutoka 4.25 hadi 6.83 kati ya 7 (t(12) ≈ 5.10, p < .001, d = 1.49) kwa kutumia mizunguko ya kila wiki ya ukosoaji-na-urekebishaji iliyojengwa juu ya matukio ya kushindwa ya AI kwa makusudi, lakini bila kikundi cha kudhibiti faida haiwezi kutenganishwa na [[curriculum-design|mtaala]] au mkufunzi ([[pedagogy-ai-mistakes|Hosseini, 2026]]). [[meta-analysis-systematic-review|Mapitio ya kimfumo]] ya masudio 72 ya elimu ya kompyuta yanaripoti kuwa uchanganuzi wa makosa ni *uwezo tofauti*: wanafunzi walifanya vizuri zaidi dhaifu katika kusahihisha kodi iliyozalishwa na LLM kuliko katika kazi za mtihani wa programu za kawaida ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). Hakuna makala katika hifadhi ya maarifa inayoripoti jaribio linalodhibitiwa la mafunzo ya mfano yenye makosa kama yenyewe.
 
-### Mifano iliyofanyiwa kazi na ujuzi wa kujielezea
+### [[worked-examples|Mifano iliyofanyiwa kazi]] na ujuzi wa kujielezea
 
 **Ushahidi: mchanganyiko — nusu mbili zinatofautiana.** Mfano uliofanyiwa kazi huonyeshwa pamoja na visababishi vilivyopotea vya kukamilisha, au vikosa vya kupata; mwanafunzi hukamilisha au hurekebisha, anaelezea mawazo yake, kisha hujaribu tatizo linalofuata.
 
@@ -176,7 +177,7 @@ Jaribio lililosajiliwa mapema na watu wazima 375 liligundua mazungumzo ya dhanap
 
 ## Miktadha na taaluma
 
-Mfumo huamua kile muktadha unahitaji, na mifumo kadhaa ilijaribiwa katika mazingira moja tu. Makadirio yaliyoungwa hufanya utegemezi huo kuwa [[quantitative-research|wa kiasi]]. Katika masudio 35 ya majaribio na ya karibu-majaribio na athari 175, athari iliyoungwa ya AI ya kizalishaji kwenye [[learning-gains|utendaji wa kitaaluma]] wa shahada ya kwanza ilikuwa g = 0.46, na mtindo wa kufundisha uliidhibiti (Q = 14.63, p = 0.001). Madarasa yaliyogeuzwa yalifikia g = 1.96 kutoka athari 7, madarasa ya kawaida g = 0.46, na [[self-directed-learning|kujifunza kwa kujiongoza]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Muda wa uingiliaji uliidhibiti pia, huku athari ya utendaji wa kitaaluma ikishuka kutoka g = 5.07 kwa wiki 0 hadi 4 hadi g = 0.01 zaidi ya wiki 12. Waandishi wanachukulia makadirio makubwa sana ya muda mfupi kama ya maelezo badala ya ya jumla, hivyo ukubwa wa athari kwa "AI katika kufundisha" ni dai kuhusu ubuni, na mifumo hapa ndio ubuni hizo.
+Mfumo huamua kile muktadha unahitaji, na mifumo kadhaa ilijaribiwa katika mazingira moja tu. Makadirio yaliyoungwa hufanya utegemezi huo kuwa [[quantitative-research|wa kiasi]]. Katika masudio 35 ya majaribio na ya karibu-majaribio na athari 175, athari iliyoungwa ya AI ya kizalishaji kwenye [[learning-gains|utendaji wa kitaaluma]] wa [[undergraduate-education|shahada ya kwanza]] ilikuwa g = 0.46, na mtindo wa kufundisha uliidhibiti (Q = 14.63, p = 0.001). Madarasa yaliyogeuzwa yalifikia g = 1.96 kutoka athari 7, madarasa ya kawaida g = 0.46, na [[self-directed-learning|kujifunza kwa kujiongoza]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Muda wa uingiliaji uliidhibiti pia, huku athari ya utendaji wa kitaaluma ikishuka kutoka g = 5.07 kwa wiki 0 hadi 4 hadi g = 0.01 zaidi ya wiki 12. Waandishi wanachukulia makadirio makubwa sana ya muda mfupi kama ya maelezo badala ya ya jumla, hivyo ukubwa wa athari kwa "AI katika kufundisha" ni dai kuhusu ubuni, na mifumo hapa ndio ubuni hizo.
 
 - **Mtandaoni na bila kufuatana.** Kukumbua na nafasi, toleo vya Socratic, mifano iliyofanyiwa kazi pamoja na kujielezea, matumizi yaliyozungukwa na ngazi za msaada za ilani, [[oral-assessment|tathmini ya mdomo]] bila kufuatana, na utekelezaji wa kujifunza kwa kufundisha. Mipangilio bila kufuatana hufanya *mpangilio* kuwa muhimu, kwa sababu mfumo hauwezi kuona kama mwanafunzi alijaribu kwanza.
 - **Ana kwa ana na mchanganyiko.** [[productive-failure|Kushindwa kwa tija]], uchanganuzi wa makosa, toleo vya kubadilisha, mapitio ya kodi ya mdomo, ushirikiano ulioandikwa, na masudio ya mabadiliko ya dhana. Wakati wa darasa mara nyingi hutengwa upya badala ya kubadilishwa — katika mfumo wa mapitio ya mdomo, hotuba zilihamia kwenye video ili wakati wa darasa uweze kushikilia mahojiano.

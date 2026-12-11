@@ -1,9 +1,9 @@
 ---
 title: Învățarea limbilor
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:01:18-05:00"
 translation_of: "concepts/language-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_resources: [mglearn]
@@ -67,9 +67,13 @@ De ce un cursant continuă să exerseze cu o mașină nu este întotdeauna o jud
 
 Calitatea designului, nu frecvența utilizării, a purtat efectul motivațional într-un tutor construit de instructor: la 74 de studenți de licență care foloseau un GPT de japoneză circumscris cursului, frecvența utilizării în afara clasei nu a arătat corelație semnificativă cu autonomia, competența sau apartenența, în timp ce cursanții au evaluat tutorul ridicat pentru [[self-directed-learning|învățarea autodirijată]] (M = 4.39) și au citat siguranța afectivă (60.8%) ([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee & Kwon, 2026]]).
 
+**Noutatea, nu doar designul, stabilește durata de viață a practicii de vorbire.** Într-un curs de 15 săptămâni în care 25 de studenți saudiți specializați în engleză au exersat cu un bot comercial de conversație, nota la vorbire a crescut de la 8.40 la 11.00 pe o scală de 20 de puncte, fără grup de control, iar studenții au descris o plăcere inițială care s-a transformat în plictiseală pe măsură ce aceleași fraze se repetau ([[ai-chatbots-efl-conversational-skills-saudi-2026|Hameed și Savaram (2026)]]).
+
 **Scrierea susținută de GenAI la nivel primar.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] au desfășurat un program de scriere de opinie de nouă săptămâni cu 301 cursanți din clasele a 5-a și a 6-a în estul Chinei, cu opt clase intacte repartizate aleatoriu la program sau la instruire convențională. Programul a ridicat sinele ideal de scriere L2 al cursanților (diferență medie ajustată 0.20) și reziliența academică (0.17) și a ridicat implicarea comportamentală și emoțională, dar nu a mișcat mentalitatea de creștere, implicarea cognitivă sau metacognitivă, nici organizarea notată cu [[rubrics|rubrică]] — între dimensiunile scrierii, doar utilizarea limbii s-a îmbunătățit. Două caracteristici ale designului contează pentru profesorii de limbi: promptingul a fost predat explicit, printr-o bancă categorizată de prompturi legate de obiective de scriere specifice, iar feedbackul GenAI a fost folosit alături de compararea cu feedbackul profesorului și revizuirea repetată. Câștigurile de autoritate raportate de cursanți s-au sprijinit pe acea structură instrucțională, nu pe instrument ca atare, iar autorii numesc [[metacognition|automonitorizarea]] redusă și strategiile orientate spre scurtături drept riscuri persistente.
 
 **Instruirea gramaticală cu GenAI funcționează prin revizuire, nu prin comentariu.** Într-un cvasi-experiment de zece săptămâni cu 88 de studenți etiopieni EFL, ciclurile schiță–prompt–reflecție–revizuire au ridicat gramatica (η² = 0.499) și scrierea în ansamblu, iar scorurile de conținut au crescut deși promptul interzicea feedback pe conținut ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
+
+Cursanții care folosesc același chatbot nu își reglează învățarea gramaticii la fel. Într-un modul DeepSeek de 10 săptămâni cu 55 de studenți chinezi de licență EFL, trei profiluri cognitive-motivaționale au produs rețele de strategii diferite: grupul cu încărcare germane ridicată a parcurs un ciclu închis explicit–monitorizare–implicit–feedback, grupul cu încărcare ridicată a oscilat între practică implicită și feedback corectiv, iar un grup mic cu încărcare scăzută a rămas centrat pe planificare ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). Autorii propun verificări scurte ale dificultății percepute și ale satisfacerii nevoilor pentru a decide care cursanți au nevoie de o rutină de prompturi mai structurată.
 
 ## Implicații pentru instructorii de limbi
 

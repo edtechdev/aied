@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, assessment, educational-measurement, automated-assessment, automated-question-generation, assessment-validity, feedback, ai-feedback-quality, feedback-literacy, self-assessment, learning-analytics, personalized-learning, adaptive-learning, scaffolding, self-regulated-learning, human-in-the-loop-ai, intelligent-tutoring, ai-ed-evaluation, summative-assessment, reflection]
 connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeling-competency-assessment-2026, nicola-richmond-programwide-assessment-genai-2025, ai-feedback-enactment-workflow-2026, care-full-feedback-genai, feedback-futures-genai, sequenced-ai-feedback-learning, learner-centered-feedback-ai, automated-scoring-learning-diagnosis-mechanism-2026, ai-internal-feedback-evaluative-judgments, cotal-formative-assessment-scoring-2026, automated-formative-assessments-a-level-sciences, ai-generated-feedback-higher-ed, ai-learning-tools-engineering-education-needs, genai-teacher-feedback-comparison, chatgpt-feedback-engagement-genai, code-gen, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, automated-grading-linux-bash-examinations-large-language-models, instructor-ai-roles-chatgpt-formative-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, roe-assessment-twins-2026, harmogen-ai-assessment-rubric-generation, ai-assisted-instructor-supervised-grading-feedback, adaptive-scaffolding-cognitive-engagement-its, yasar-llms-iterative-pedagogical-design-2026, auto-marking-short-answer-science-2026, gpt4-feedback-student-activation-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, mesny-innovative-assessment-grading-management-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, ai-feedback-adaptivity-children-plans-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, mendonca-llm-feedback-perceived-usefulness-programming-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, student-llm-use-ai-question-difficulty-data-science-2026, mcnamara-aim-cai-continuous-assessment-2026, etq-ai-conversational-teacher-training-2026, assessment-feedback-trilemma-model-2026, lee-ai-music-quiz-disciplinary-thinking-2026, cassano-llm-mcq-video-transcripts-2026]
 translation_of: concepts/formative-assessment
-source_updated: "2026-12-02T03:50:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-01T20:27:25-05:00"
+updated: "2026-12-10T23:40:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -55,7 +55,7 @@ updated: "2026-12-01T20:27:25-05:00"
 - **ไปป์ไลน์การให้คะแนนเพื่อการเรียนรู้:** [[cotal-formative-assessment-scoring-2026|CoTAL]] เชื่อมการพรอมป์แบบลูกโซ่ความคิดเข้ากับ[[active-learning|การเรียนรู้แบบลงมือทำ]]และการออกแบบที่ยึดหลักฐาน เพื่อให้ได้การให้คะแนนเพื่อการเรียนรู้ที่สามารถทั่วไปได้ พร้อม[[prompt-engineering|วิศวกรรมพรอมป์]]ที่มีมนุษย์อยู่ในวงจร
 - **การประเมินความถี่สูงที่[[automated-assessment|ให้คะแนนอัตโนมัติ]]:** [[automated-formative-assessments-a-level-sciences|การประเมินเพื่อการเรียนรู้แบบอัตโนมัติในวิทยาศาสตร์ระดับ A-level]] ตรวจสอบผลของการประเมินเพื่อการเรียนรู้ความถี่สูงที่ให้คะแนนอัตโนมัติต่อ[[learning-gains|ผลการเรียนรู้]] การทบทวนขอบเขตของการให้คะแนนคำตอบสั้นอัตโนมัติใน[[science-education|วิทยาศาสตร์ศึกษา]] (2017–ต้นปี 2024) ยืนยันว่ากรณีการใช้คำตอบสั้นเพื่อการเรียนรู้นี้เป็นสาขาที่มีแรงส่งจริง: แบบจำลองตระกูล BERT ครองการให้คะแนนอัตโนมัติจนถึงปี 2021 ก่อนที่การพรอมป์[[llm|LLM]] ขนาดใหญ่จะเข้ามาตั้งแต่ราวปี 2022 และแบบจำลองที่เสริมด้วยโดเมน [[rubrics|ตระหนักถึงรูบริก]] และแบบลูกโซ่ความคิดได้ผลดีที่สุด กระนั้น ข้อเรียกร้องของการทบทวนให้ประเมินอย่างครอบคลุมและช่องว่างด้าน[[bias-mitigation|ความเป็นธรรม]]และการอธิบายที่ยังไม่คลี่คลาย เตือนไม่ให้ขยายระบบเช่นนี้ไปใช้แบบ[[summative-assessment|สรุปผล]]หรือความเสี่ยงสูงโดยไม่มีตัวกลาง ([[auto-marking-short-answer-science-2026|Morley และคณะ, 2026]])
 
-- **แบบทดสอบที่ทำเป็นเกมอาจสนุกได้โดยไม่มีการสอน** นักศึกษาปริญญาตรีสาขาดนตรีวิทยาสามสิบสี่คนให้คะแนนแบบทดสอบเอไอแบบปรับตัวต่ำที่สุดเมื่อเทียบกับการสอนแบบทบทวนตามปกติ (M = 2.74 จาก 5) และแตกเป็น 21 ต่อ 13 ในเรื่องว่าจะแนะนำหรือไม่ ขณะที่การแนะนำนั้นสัมพันธ์กับความรู้สึกขณะใช้งานแอป (การใช้ในอนาคต 3.52 เทียบกับ 1.54) มากกว่าความเข้าใจเนื้อหา (3.81 เทียบกับ 3.62, p = 0.420) ([[lee-ai-music-quiz-disciplinary-thinking-2026|Lee และคณะ (2026)]])
+- **แบบทดสอบที่ทำเป็นเกมอาจสนุกได้โดยไม่มีการสอน** [[undergraduate-education|นักศึกษาปริญญาตรี]]สาขาดนตรีวิทยาสามสิบสี่คนให้คะแนนแบบทดสอบเอไอแบบปรับตัวต่ำที่สุดเมื่อเทียบกับการสอนแบบทบทวนตามปกติ (M = 2.74 จาก 5) และแตกเป็น 21 ต่อ 13 ในเรื่องว่าจะแนะนำหรือไม่ ขณะที่การแนะนำนั้นสัมพันธ์กับความรู้สึกขณะใช้งานแอป (การใช้ในอนาคต 3.52 เทียบกับ 1.54) มากกว่าความเข้าใจเนื้อหา (3.81 เทียบกับ 3.62, p = 0.420) ([[lee-ai-music-quiz-disciplinary-thinking-2026|Lee และคณะ (2026)]])
 
 ## ผลป้อนกลับที่สร้างโดยเอไอ
 
@@ -88,6 +88,8 @@ updated: "2026-12-01T20:27:25-05:00"
 
 การจับคู่บทบาทของเอไอกับระดับผลสัมฤทธิ์เป็นการเคลื่อนของการออกแบบที่เกี่ยวข้อง: ครูวิทยาศาสตร์ก่อนประจำการอธิบาย ChatGPT ว่าเป็นติวเตอร์ผู้อดทนสำหรับผู้เรียนที่อ่อน เป็นโค้ชส่วนตัวสำหรับผู้เรียนระดับกลาง และเป็นคู่ซ้อมทางปัญญาสำหรับผู้เรียนที่เก่ง ขณะที่ผู้สอนยังคงเป็นผู้ให้คำอธิบายสุดท้ายของเนื้อหาที่ยาก ([[instructor-ai-roles-chatgpt-formative-assessment-2026|Ratniyom และคณะ, 2026]])
 
+การแข่งขันทำงานทั้งสองทางเมื่อการอนุมานเกี่ยวกับความเข้าใจผิดของครูเอง ไม่ใช่งานของผู้เรียน ETQ-AI จับคู่แบบสอบถามวินิจฉัยกับชั้น Gemini ที่ได้รับพรอมป์ตให้อ้างหลักฐาน[[meta-analysis-systematic-review|จากการวิเคราะห์อภิมาน]] เพื่อให้ครูโต้กลับได้ และการตัดสินของมันตรงกับคณะผู้เชี่ยวชาญใน 96.8% ของข้อคำถามมาตรฐาน ขณะที่ครูให้คะแนนคำตอบเหล่านั้นว่าชัดเจนและนำไปปฏิบัติได้มากกว่าความเห็นคงที่ของผู้เขียน ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani (2026)]])
+
 ## การแลกเปลี่ยนในการออกแบบ
 
 | มิติ | ความเหมาะสมกับเอไอ | สิ่งที่มนุษย์ต้องรับผิดชอบ |
@@ -119,6 +121,7 @@ updated: "2026-12-01T20:27:25-05:00"
 - **การประเมินเพื่อการเรียนรู้ที่สนับสนุนด้วยเทคโนโลยีเป็นคุณสมบัติของระบบ ไม่ใช่เครื่องมือ** [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] นิยามมันว่าเป็นผลรวมของขีดความสามารถทางเทคโนโลยี การกำกับดูแลเชิงการสอน ความเป็นผู้กระทำของผู้เรียน และวิจารณญาณของมนุษย์ และโต้แย้งว่าคุณค่าของมันอยู่ที่การรักษาวงจรหลักฐาน–ผลป้อนกลับ–การสะท้อน–การลงมือทำ มากกว่าอยู่ที่ระบบอัตโนมัติ
 
 - **ออกแบบการประเมินให้ชิ้นงานไม่อาจแทนกระบวนการได้:** [[huda-formative-assessment-cognitive-offloading-2026|Huda และ Syafira (2026)]] สร้างการประเมินเพื่อการเรียนรู้ของรายวิชาระดับปริญญาตรีรายวิชาหนึ่งขึ้นใหม่โดยยึดฉบับร่างสามฉบับ การป้องกันปากเปล่าที่บันทึกไว้ห้านาทีต่อฉบับ และการเปรียบเทียบกับเหตุผลเดิมของผู้เรียนเอง พวกเขารายงานความเป็นไปได้จากนักศึกษา 30 คนในชั้นเรียนเดียว ไม่ใช่ผลที่วัดได้ หลักการนี้ถ่ายโอนได้: เมื่อ[[cognitive-offloading|การถ่ายภาระทางปัญญา]]เป็นความเสี่ยง หลักฐานของการเรียนรู้ต้องเป็นกระบวนการที่แบบจำลองไม่อาจผลิตแทนผู้เรียนได้
+ไม่มีระบบเพื่อการเรียนรู้ใดควรบีบผู้ฟังสองกลุ่มของตนให้เหลือคำตัดสินเดียว ในการใช้งานฟิสิกส์ภาคเรียนแรก การตรวจก่อนเรียน การโหวตในชั้นเรียน รอบการฝึก และแบบทดสอบทั้งหมดรายงานเทียบกับ[[misconceptions|แค็ตตาล็อกความเข้าใจผิด]]ชุดเดียว วงจรของผู้เรียน (คำใบ้ที่ผันตามสถานการณ์ โปรไฟล์ความเข้าใจผิดส่วนบุคคล มุมมองความพร้อมสอบ) แยกจากวงจรการสอน ซึ่งเผยความชุกของความเข้าใจผิดแต่ละข้อสำหรับชั้นเรียน จำนวนผู้ที่มั่นใจแต่ผิด และจุดที่สับสนที่สุดที่จัดกลุ่มไว้ก่อนการพบกันครั้งถัดไป ([[benslama-depthstem-misconception-anchored-physics-2026|Benslama, 2026]]) การตรวจก่อนเรียนให้คะแนนจากการทำเสร็จไม่ใช่ความถูกต้อง เพราะหน้าที่ของมันคือการวินิจฉัย และข้อมูลการฝึกยังมองไม่เห็นสำหรับผู้สอนโดยเจตนา เพื่อให้การฝึกยังซื่อตรง
 
 ## ความเสี่ยง: การประเมินในฐานะการเฝ้าระวัง
 

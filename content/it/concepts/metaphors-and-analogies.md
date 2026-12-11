@@ -1,7 +1,7 @@
 ---
 title: "Metafore e analogie"
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-29T16:01:00-05:00"
+updated: "2026-12-10T19:47:29-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/metaphors-and-analogies
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ Gli studenti mostrano una gamma simile. [[genai-professionalization-metaphors-20
 
 Il risultato trasversale è che la metafora è diagnostica dell'aspettativa. Uno studente che chiama un LLM un oracolo non sta semplicemente usando una parola colorita. L'etichetta predice che cosa farà lo studente quando il modello sbaglia, e che cosa crederà sulla verifica. Un docente che lo chiama motore di ricerca non sta semplicemente essendo impreciso. L'etichetta predice che cosa chiederà agli studenti di fare con esso. È per questo che i programmi di [[educational-development|sviluppo educativo professionale]] possono usare l'elicitazione delle metafore prima di ridisegnare politiche o valutazioni, e perché [[engineering-education|ingegneria — educazione]] e [[cs-education|educazione informatica]] hanno bisogno di conversazioni [[discipline-specific-aied|specifiche per disciplina]] anziché di un'unica definizione istituzionale.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] ha portato la metafora dell'assistente nel programma di studi: 72 studenti universitari hanno assunto un assistente con un nome, ne hanno scritto la descrizione del lavoro e l'ambito di attività. L'inquadramento ha cambiato la domanda che gli studenti si ponevano: da se l'uso dell'IA fosse consentito a se un compito rientrasse nel lavoro che avevano definito. L'elenco dei compiti di ogni studente escludeva il copia-incolla non dichiarato e i compiti già svolti, mentre l'81% ha assunto l'assistente per domande di esercitazione e correzione di bozze.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] ha portato la metafora dell'assistente nel programma di studi: 72 [[undergraduate-education|studenti universitari]] hanno assunto un assistente con un nome, ne hanno scritto la descrizione del lavoro e l'ambito di attività. L'inquadramento ha cambiato la domanda che gli studenti si ponevano: da se l'uso dell'IA fosse consentito a se un compito rientrasse nel lavoro che avevano definito. L'elenco dei compiti di ogni studente escludeva il copia-incolla non dichiarato e i compiti già svolti, mentre l'81% ha assunto l'assistente per domande di esercitazione e correzione di bozze.
 
 Un filone [[philosophy-of-ai-in-education|filosofico]] spinge la metafora in un'altra direzione: [[daoism-ai-education-philosophy-2026|Xie (2026)]] propone lo "Zhenren" come contro-ideale rispetto allo studente gestito dall'algoritmo, trattando l'immagine come un modo per argomentare sugli scopi educativi anziché per spiegare un processo tecnico.
 

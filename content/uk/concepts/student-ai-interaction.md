@@ -1,7 +1,7 @@
 ---
 title: Взаємодія здобувача зі ШІ
 created: "2026-10-13T22:15:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-10T23:25:51-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-27T09:45:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -62,6 +62,12 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 
 Взаємодія, а не інструмент, визначає шлях: у польовому експерименті з майже 1 000 здобувачів математики старшої школи необмежений GPT-4 підвищив результати практики на 48%, але знизив результати іспиту без допомоги на 17%, тоді як та сама модель, обмежена підказками, розробленими викладачем, підвищила практику на 127% і значною мірою звела цей дефіцит ([[naim-bypass-offload-scaffold-llm-learning-2026|Лі, 2026]]).
 
+Оцінювання відповіді студента, а не запитання, додає відсутню половину цієї картини. Рамка прийняття, побудована на дослідженнях підзвітного мовлення, кодує кожну відповідь студента на хід ШІ від рівня 0 (без прийняття, тема змінена) через рівень 1 (повторення, переказ, визнання) і рівень 2 (уточнення, розширення, розбудова, наполягання на міркуванні, заперечення) до рівня 3 (зв’язок з іншим поняттям, гіпотеза, застосування принципу).
+
+Застосована до 112 ініційованих студентами обмінів із 18 [[undergraduate-education|студентами бакалаврату]] в тьюторі з термодинаміки, вона показала, що 71,4% відповідей досягли рівня 2 і 11,6% — рівня 3, рівень 1 був рідкісним (3,6%), а 13,4% не показали жодного прийняття; розподіл описує якість ініційованого діалогу, а не базову частку за всіма 648 зареєстрованими взаємодіями ([[kim-student-questioning-physics-tutoring-2026|Kim і Jho, 2026]]). Те саме дослідження показує, чому одиниця має значення: простого підтвердження від тьютора було достатньо, щоб студент розширив поняття на модель Ейнштейна — хід рівня 3, якого жодна таксономія запитань не зафіксувала б.
+
+Те, чим студент вважає інструмент, сортує обмін різкіше, ніж його мотивація. Серед 120 журналів від 24 китайських студентів бакалаврату журнали «інструмента-заміни» не містили оцінювання чи розширення взагалі (0,0% кожного) і віддавали 46,9% повідомлень плануванню, тоді як журнали «співпрацівника» розміщували 82,4% повідомлень у моніторингу, оцінюванні та розширенні й були єдиною групою з повним шестикроковим ланцюгом. Роль також тісно відстежувала мотивацію (V Крамера = 0,58), тож метакогнітивний профіль діалогу позначає те, що студент зробив з інструментом у цій розмові, а не сталу властивість здобувача ([[cui-motivation-roles-metacognitive-genai-2026|Cui та співавт., 2026]]).
+
 Контрольоване завдання кодування дає числові результати для цих типів взаємодії. [[shen-ai-skill-formation-2026|Shen і Tamkin (2026)]] рандомізували 52 працюючих розробників для вивчення незнайомої бібліотеки Python з асистентом GPT-4o або без нього і кодували кожен запит за записами екрана. Виникло шість патернів, і три, які зберігали когнітивну роботу за здобувачем, дали значно вищі результати за три, що її передавали: лише концептуальні запитання (65%), гібридне пояснення коду (68%) і генерація-потім-розуміння (86%) проти делегування ШІ (39%), прогресуючої залежності (35%) та ітеративного налагодження через ШІ (24%). Делегування було найшвидшим патерном — 19,5 хвилини; налагодження через асистента було і повільнішим (31 хвилина), і найгіршим. Порядок говорить, що вирішальний крок — чи розвиває обмін модель здобувача, чи її заміщає.
 
 Те, чи ефективно здобувачі формулювали підказки, а не скільки, відстежувало успіх: Ефективність запитів до ШІ та вирішення проблем, кероване ШІ, були найсильнішими предикторами академічної успішності серед 128 студентів інженерії і залишалися значущими після контролю на середній бал ([[isaza-chatgpt-engineering-prompting-2026|Ісаса Домінгес і співавтори (2026)]]).
@@ -71,6 +77,8 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 Щільність не є механізмом: чергування здобувачів між голосом і текстом майже подвоїло кількість ходів діалогу за хвилину (1,34 проти 0,75), не змінивши щотижневого майстерства, а автори прочитали медіанне 26-секундне обмірковування перед першим натисканням клавіші в наборі як сам акт кодування ([[ai-tutor-modality-randomized-field-experiment-2026|Ян, Ван Альстін і Делларокас (2026)]]).
 
 Цикл верифікації може залишатися поверховим: аналіз послідовностей із запізненням чотиритижневого розгортання LLM-агента на курсі баз даних для студентів виявив значущий цикл «запит–оцінювання–запит», проте сильні цикли самопереходів у межах нижчих станів і лише 3,92% взаємодій, що досягали вищого рівня пізнання ([[li-dbagent-llm-educational-agent-cs-2026|Лі і співавтори (2026)]]).
+
+- **Верифікаційна поведінка відстежує, наскільки помилка видима, а не наскільки продуктивний обмін.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang та співавт. (2026)]] провели внутрішньоучасницький експеримент, у якому 240 студентів бакалаврату виконали по три завдання з тьютором DeepSeek в умовах точної, тонко неправильної та очевидно неправильної відповіді, що дало 720 спостережень на рівні завдання. Явне заперечення цільового твердження зросло з 10,3 до 49,6 і до 83,2 відсотка за трьома умовами, проте очевидна помилка була найменш приємною (4,24 проти 5,35 за семибальною шкалою), а тонка помилка викликала найбільше розширення (33,2 проти 18,0 відсотка). Дослідження не вимірювало ні утримання, ні перенесення, тож опір позначає видимо неправильну відповідь, а не кращий обмін.
 
 Розмовна незалученість має власну таксономію — кепкування, зникнення, дзеркалення, утримання, хибна відповідь — і серед 246 діалогів з математики в середній школі лише утримання не розв’язувалося, тож згубним є патерн нездатності відновитися ([[rho-disengaged-conversational-behaviors-2026|Rho та співавт. (2026)]]).
 

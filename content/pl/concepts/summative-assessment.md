@@ -11,7 +11,7 @@ connected_concepts: [remote-proctoring, assessment, formative-assessment, authen
 connected_articles: [llm-grading-assistants-public-health-2026, academic-dishonesty-automated-proctoring-ai-2026, automated-online-exam-proctoring-decade-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, chirikov-ai-grade-inflation-2026, generative-ai-reduced-study-time-math, generative-ai-guardrails-harm-learning, assessing-quality-ai-generated-exams-field-2025, llms-do-not-grade-essays-like-humans-2026, llm-automated-assessment-student-self-explanations, cong-confidence-asag-2026, psyscore-essay-scoring-zpd-feedback, socratic-tests-conversational-assessment, code-review-genai-cs1, responsible-assessment-ai-era-stanford-2026, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, brcic-effortless-trap-productive-struggle-2026, ai-vs-human-assessment-efl-tpck-2026, roe-assessment-twins-2026, ai-grading-handwritten-physics-2026, mesny-innovative-assessment-grading-management-2026, cvengros-grading-handwritten-chemistry-ai-2026, vogt-ai-mcq-recognition-medical-assessment-2026]
 contributors: [editor]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-02T02:25:08-05:00"
+updated: "2026-12-10T22:04:55-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -80,7 +80,7 @@ Literatura o ocenianiu konsekwentnie podkreśla, że [[assessment|ocenianie]] je
 - **Automatyczne punktowanie wymaga osądu psychometrycznego:** używanie LLM-ów do oceniania egzaminów wysokiej stawki wymaga ewaluacji rzetelności, sprawiedliwości i trafności, a nie tylko dokładności.
 - Błąd oceniania zależy też od oceny: w 32 pracach egzaminacyjnych z zakresu zdrowia publicznego LLM-y unikały krańców skali — w trybie szybkim nie pojawiła się żadna ocena E ani F — podczas gdy najlepszy model trafił dokładnie w ocenę człowieka w 50,0% przypadków i w granicach ±1 oceny w 90,6% ([[llm-grading-assistants-public-health-2026|Brevik i wsp. (2026)]]).
 - **SI potrafi też generować egzaminy:** generowanie egzaminów i zadań wspomagane przez SI to rodzące się zastosowanie w projektowaniu sumującym, które samo wymaga ewaluacji jakości.
-- **Przemyśl cel oceniania, nie tylko format.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais i Galy (2026)]] krytykują tradycyjne sumujące ocenianie normatywne za zachęcanie do powierzchownego, fragmentarycznego uczenia się, dawanie studentom niewielkiej kontroli i przejrzystości, szkodzenie wewnętrznej [[motivation|motywacji]], podsycanie stresu i [[well-being|lęku]] oraz utrwalanie nierówności, oceniając w dużej mierze pamięć, a nie zastosowanie w realnym świecie. Umieszczają ponowne ocenianie, [[mastery-learning|ocenianie oparte na standardach]] i ungrading jako innowacje skoncentrowane na ocenianiu, które mogą złagodzić praktykę silnie sumującą, przyznając zarazem, że pozostają one marginalne w [[business-education|edukacji menedżerskiej]] z powodu barier normatywnych — oceniania na krzywej, zewnętrznego sygnalizowania (rankingi, staże, akredytacja) i instrumentalnej mentalności studentów — i zalecają stopniowe eksperymentowanie ze wsparciem instytucjonalnym.
+- **Przemyśl cel oceniania, nie tylko format.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais i Galy (2026)]] krytykują tradycyjne sumujące ocenianie normatywne za zachęcanie do powierzchownego, fragmentarycznego uczenia się, dawanie studentom niewielkiej kontroli i przejrzystości, szkodzenie wewnętrznej [[motivation|motywacji]], podsycanie stresu i [[well-being|lęku]] oraz utrwalanie nierówności, oceniając w dużej mierze pamięć, a nie zastosowanie w realnym świecie. Umieszczają ponowne ocenianie, [[mastery-learning|ocenianie oparte na standardach]] i ungrading jako innowacje skoncentrowane na ocenianiu, które mogą złagodzić praktykę silnie sumującą, przyznając zarazem, że pozostają one marginalne w [[business-education|edukacji menedżerskiej]] z powodu barier normatywnych — oceniania na krzywej, zewnętrznego sygnalizowania (rankingi, staże, akredytacja) i instrumentalnej [[mindset|mentalności]] studentów — i zalecają stopniowe eksperymentowanie ze wsparciem instytucjonalnym.
 
 ## Częste nieporozumienia
 

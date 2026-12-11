@@ -1,12 +1,12 @@
 ---
 title: "Analisi del profilo latente"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:01:53-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psy
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-> **L'analisi del profilo latente (LPA)** è un metodo centrato sulla persona che ripartisce un campione in sottogruppi non osservati (profili) quando ogni caso è descritto da più variabili contemporaneamente. È il membro a indicatori continui della famiglia dei modelli a mistura; il suo gemello, l'**analisi delle classi latenti (LCA)**, applica la stessa logica a indicatori categorici. Entrambi pongono una domanda diversa da quella dei modelli [[quantitative-research|centrati sulle variabili]] che dominano la ricerca sull'IA nell'educazione: non "quanto X predice Y in media", ma "quanti tipi diversi di studente, [[teacher-role|docente]] o dirigente si nascondono dentro quella media". In questa knowledge base il metodo mostra che uno stesso strumento di IA ha effetti molto diversi tra sottogruppi: cinque profili di consapevolezza etica tra studenti universitari ghanesi, sei tipologie di prontezza tra dirigenti dell'istruzione ucraini, quattro profili di accettazione dell'[[generative-ai|IA generativa]] tra insegnanti taiwanesi in formazione.
+> **L'analisi del profilo latente (LPA)** è un metodo centrato sulla persona che ripartisce un campione in sottogruppi non osservati (profili) quando ogni caso è descritto da più variabili contemporaneamente. È il membro a indicatori continui della famiglia dei modelli a mistura; il suo gemello, l'**analisi delle classi latenti (LCA)**, applica la stessa logica a indicatori categorici. Entrambi pongono una domanda diversa da quella dei modelli [[quantitative-research|centrati sulle variabili]] che dominano la ricerca sull'IA nell'educazione: non "quanto X predice Y in media", ma "quanti tipi diversi di studente, [[teacher-role|docente]] o dirigente si nascondono dentro quella media". In questa knowledge base il metodo mostra che uno stesso strumento di IA ha effetti molto diversi tra sottogruppi: cinque profili di consapevolezza etica tra [[undergraduate-education|studenti universitari]] ghanesi, sei tipologie di prontezza tra dirigenti dell'istruzione ucraini, quattro profili di accettazione dell'[[generative-ai|IA generativa]] tra insegnanti taiwanesi in formazione.
 
 ## Domande da considerare
 
@@ -67,6 +67,7 @@ Nessuna statistica singola seleziona la soluzione; il corpus tratta la ritenzion
 - **[[explainable-ai|Interpretabilità]] e numerosità dei profili.** Lo studio di profilatura della fiducia nell'IA ha mantenuto tre cluster benché l'indice di Calinski–Harabasz ne preferisse due, perché tre erano interpretabili, e osserva che un coefficiente di silhouette di 0,288 segnala una separazione debole o ai limiti. Chen e colleghi avvertono che il loro profilo più piccolo (14,06 per cento di 128 casi) può essere instabile, e nello studio ghanese il profilo più piccolo conta solo 23 studenti, che gli autori propongono di fondere.
 - **Stabilità sotto ricampionamento.** La stabilità bootstrap è il controllo onesto sul fatto che i profili ricorrerebbero in un nuovo campione: l'indice di Rand aggiustato medio è stato 0,385 per la soluzione ucraina a sei classi ma 0,989 su 100 inizializzazioni casuali nello studio sulla fiducia nell'IA — lo stesso disegno nominale, un peso probatorio molto diverso.
 - **I test bootstrap del rapporto di verosimiglianza (BLRT)** e il test di Lo–Mendell–Rubin sono compagni standard del BIC e dell'entropia nella più ampia letteratura sui modelli a mistura, ma gli studi di profilatura in questa knowledge base non li riportano. Quando una pagina riporta solo BIC ed entropia, trattate il numero di classi come provvisorio.
+- L'entropia misura con quanta nettezza una soluzione ordina i casi, non quanto spiega. Un'analisi dei profili latenti sul coinvolgimento di 412 studenti universitari con l'[[generative-ai|IA generativa]] ha classificato in modo più netto a livello di sfaccettatura che a livello di tratto — entropia ,983 contro ,891 — e ha restituito gli stessi tre profili con quote diverse, eppure gli autori non riportano alcuna chiara validità predittiva incrementale per nessun esito di coinvolgimento. Collocano il valore della soluzione più fine nella differenziazione e descrizione dei profili anziché nella predizione. Affinare l'assegnazione e migliorare la predizione sono risultati separati, e solo il secondo giustifica preferire un modello più ricco quando l'esito è ciò per cui l'analisi esiste ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 
 - **Il controllo del rapporto di verosimiglianza che questo corpus omette altrimenti.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] hanno trattenuto quattro profili (entropia 0,824) da 379 studenti di economia e riportato la decisione di Lo–Mendell–Rubin: significativa a quattro (p = 0,035) e non significativa a cinque (p = 0,376).
 - **Ritenzione difesa con la soluzione rivale e un test del rapporto di verosimiglianza.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] riportano che una soluzione a quattro profili si adattava ai 102 studenti leggermente meglio ma non migliorava in modo significativo e lasciava una classe minima al 12,7 per cento, perciò trattengono tre profili (entropia 0,89) anziché il modello numericamente meglio adattante. Riportare la soluzione perdente e che cosa l'ha squalificata è ciò che rende il numero di classi trattenuto un giudizio che i lettori possono verificare, e la misura dell'uso dell'IA in 12 item costruita appositamente per lo studio — validata su un campione separato di 85 che gli autori definiscono preliminare — segna l'altro confine della sua evidenza.

@@ -7,9 +7,9 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:07-05:00"
-updated: "2026-12-01T23:12:07-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -45,9 +45,12 @@ updated: "2026-12-01T23:12:07-05:00"
 การทบทวนสองชิ้นกำหนดรูปร่างของสาขานี้ และทั้งคู่บรรยายถึงความกระจัดกระจายมากกว่าการรวมศูนย์
 
 [[assistive-tech-neurodivergent-higher-ed-review-2026|การทบทวนขอบเขตแบบ PRISMA-ScR (Rempel et al., 2026)]] ค้นหาฐานข้อมูลห้าแห่งและงานตีพิมพ์หนึ่งทศวรรษ (2015–2025) คัดกรอง 766 บันทึกเหลือ 40 การศึกษาเชิงประจักษ์เกี่ยวกับเทคโนโลยีสิ่งอำนวยความสะดวกดิจิทัลสำหรับนักศึกษาที่มีความหลากหลายทางประสาทใน[[higher-ed|อุดมศึกษา]] สาขานี้จัดเรียงใหม่รอบ[[generative-ai|เอไอเชิงสร้างสรรค์]] — 15 จาก 40 การศึกษา — โดยรูปแบบสมจริงดื่มด่ำมาเป็นอันดับสองที่ 11 การศึกษา ข้อวิจารณ์หลักของมันเป็นข้อวิจารณ์ด้านการออกแบบ: การจัดสิ่งอำนวยความสะดวกเป็นรายบุคคลและเครื่องมือเฉพาะชนิดระบบประสาทที่จัดวางรอบการวินิจฉัยอย่างเป็นทางการไม่สามารถจัดการกับความแตกต่างเชิงหน้าที่ที่ตัดข้ามชนิดระบบประสาทได้ จึงแนะนำให้ใช้การออกแบบถ้วนหน้าและการพัฒนาอย่างมีส่วนร่วมแทน มันยังตั้งข้อสังเกตว่าเครื่องมือที่สมจริงดื่มด่ำที่สุดกลับขยายขนาดได้น้อยที่สุด
+
 - **ห้องเรียนระดับประถมแสดงความเข้มข้นแบบเดียวกัน** การทบทวนขอบเขตเกี่ยวกับเอ็ดเทคสำหรับห้องเรียนประถมที่รองรับผู้เรียนหลากหลายทางประสาท (คัดกรอง 3,340 บันทึก, 93 การศึกษา) พบหลักฐานกระจุกอยู่ที่ผู้เรียนออทิสติกและการสนับสนุนทางวิชาการและทางปัญญาเป็นรายบุคคล โดยผลลัพธ์ด้านสังคม การสื่อสาร และปฏิสัมพันธ์กับเพื่อนถูกละเลย และคุณค่าทางการศึกษาถูกยืนยันโดยนักวิจัยเป็นหลักมากกว่าผู้ใช้ในห้องเรียน ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]])
 
 [[dabaghi-ai-dyslexia-education-review-2026|การทบทวนสหวิทยาการเกี่ยวกับเอไอสำหรับดิสเล็กเซีย (Dabaghi, D'Urso และ Sciarrone, 2026)]] ครอบคลุมปี 2018–2024 ใน 72 การศึกษา และพบว่าเอไอถูกใช้เพื่อการตรวจคัดกรอง การสนับสนุนด้วยสิ่งอำนวยความสะดวก และ[[personalized-learning|การปรับให้เฉพาะบุคคล]] โดยสายงานเหล่านี้วิวัฒน์ขนานกันมากกว่าจะบูรณาการเข้าหากัน และสาขานี้ขับเคลื่อนด้วยโอกาสทางเทคโนโลยีมากกว่าทฤษฎีการศึกษาที่รวมเป็นหนึ่ง งานวิจัยด้านการตรวจคัดกรองของมัน ([[sensor-and-gaze-analytics|คลื่นไฟฟ้าสมอง]] การติดตามการมอง และแบบจำลอง[[machine-learning|การเรียนรู้ของเครื่อง]]) แสดงคำมั่นด้านการวินิจฉัยเพื่อการแทรกแซงตั้งแต่เนิ่น ๆ แต่บ่อยครั้งต้องใช้อุปกรณ์เฉพาะทางและสภาวะที่ควบคุมได้ ซึ่งจำกัดการใช้ในห้องเรียนปกติ นั่นคือบททดสอบเชิงปฏิบัติที่สายงานทั้งหมดนี้ยังสอบไม่ผ่านซ้ำแล้วซ้ำเล่า: การสนับสนุนต้องฝังอยู่ในรายวิชาที่ผู้เรียนกำลังเรียนอยู่จริง
+
+งานศึกษาปฐมภูมิชิ้นหนึ่งเฝ้าดูการใช้งานเองแทนที่จะสำรวจย้อนหลัง [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett และ Compton (2027)]] ให้ผู้เรียน 24 คน ซึ่งเป็นผู้ที่มีความหลากหลายทางระบบประสาท 12 คนและผู้ที่มีระบบประสาททั่วไป 12 คน สรุปแหล่งข้อมูลใน Microsoft Copilot และเล่าการเล่นซ้ำของเซสชันของตนเอง ทั้งสองกลุ่มสรุป หาแหล่งที่มา ถอดความ และตรวจสอบ แต่เหตุผลต่างกัน ผู้เข้าร่วมที่มีความหลากหลายทางระบบประสาทระบุความต้องการด้านการประมวลผลของตน ใช้เครื่องมือเพื่อประหยัดพลังงานและจัดการกับข้อเรียกร้องด้านการทำงานบริหาร บรรยายว่ามันเป็นนั่งร้านสำหรับงานวิชาการ และบางคนทำให้ปฏิสัมพันธ์ดูเป็นของมนุษย์มากขึ้น ขณะที่เรื่องเล่าของผู้ที่มีระบบประสาททั่วไปขับเคลื่อนด้วยความเร็วและความสะดวก
 
 ## ออทิสซึมและสมาธิสั้นในห้องเรียน
 
@@ -80,7 +83,9 @@ updated: "2026-12-01T23:12:07-05:00"
 - **ขอบเขตหมวดหมู่แตกต่างกันข้ามการศึกษา** การเปรียบเทียบข้ามงานศึกษาของ "ชนิดระบบประสาทเดียวกัน" จึงมีจำกัด — และความแตกต่างระหว่างหมวดหมู่ในการวิเคราะห์อภิมานถูกรายงานว่าไม่มีนัยสำคัญ
 - **ผู้ทบทวนของสาขาเองบรรยายสาขานี้ว่าขับเคลื่อนด้วยเทคโนโลยี** ซึ่งหมายความว่าหลักฐานการแทรกแซงบางพอดีในจุดที่คำแนะนำด้านการออกแบบแข็งแรงที่สุด
 
-- **ตอนนี้มีงานศึกษาเปรียบเทียบสำหรับการใช้เอไอเชิงสร้างสรรค์แล้ว** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] สำรวจนักศึกษามหาวิทยาลัยและบัณฑิตศึกษาในญี่ปุ่น 477 คนที่มีและไม่มีความผิดปกติทางพัฒนาการทางระบบประสาท และพบว่าไม่มีความแตกต่างอย่างมีนัยสำคัญระหว่างกลุ่มในด้านการใช้งานรายสัปดาห์ ทักษะที่ประเมินตนเอง ประโยชน์ที่รับรู้ หรือความต้องการการสนับสนุน เฉพาะปฏิสัมพันธ์ด้วยเสียงและภาพที่สูงกว่าเล็กน้อยในกลุ่ม DD ช่องว่างแบบกลุ่มเดียวข้างต้นจึงมีตัวเปรียบเทียบโดยตรงหนึ่งตัวแล้ว
+- **ตอนนี้มีงานศึกษาเปรียบเทียบสำหรับการใช้เอไอเชิงสร้างสรรค์แล้ว** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji และคณะ (2026)]] สำรวจนักศึกษามหาวิทยาลัยและบัณฑิตศึกษาในญี่ปุ่น 477 คนที่มีและไม่มีความผิดปกติทางพัฒนาการทางระบบประสาท และพบว่าไม่มีความแตกต่างอย่างมีนัยสำคัญระหว่างกลุ่มในด้านการใช้งานรายสัปดาห์ ทักษะที่ประเมินตนเอง ประโยชน์ที่รับรู้ หรือความต้องการการสนับสนุน เฉพาะปฏิสัมพันธ์ด้วยเสียงและภาพที่สูงกว่าเล็กน้อยในกลุ่ม DD ช่องว่างแบบกลุ่มเดียวข้างต้นจึงมีตัวเปรียบเทียบโดยตรงหนึ่งตัวแล้ว
+
+**จุดยืนของการสอนสามารถเป็นเป้าหมายของการออกแบบได้** การศึกษาผู้ใช้ขนาดเล็กกับผู้ใหญ่ตอนต้น 21 คน ซึ่ง 10 คนมีความพิการทางสติปัญญาและพัฒนาการ พบว่าผู้เข้าร่วมที่มีความหลากหลายทางระบบประสาท (ND) มองหุ่นยนต์ที่ขับเคลื่อนด้วย LLM เป็นหุ้นส่วนที่สอนได้ โดยให้ข้อเสนอแนะและคำแนะนำด้านสิ่งแวดล้อมมากกว่าผู้เข้าร่วมที่มีระบบประสาททั่วไป (NT) ([[jin-neurodivergent-teachers-llm-robot-2026|Jin และคณะ, 2026]]) การศึกษาเกิดขึ้นในบ้านจำลอง ไม่ใช่ในห้องเรียน แต่ชี้ให้เห็นว่าความเป็นผู้กระทำ ไม่ใช่เพียงการสนับสนุนงาน ควรอยู่ในโจทย์การออกแบบสำหรับผู้เรียนที่มีความหลากหลายทางระบบประสาท
 
 ## ความเชื่อมโยง
 

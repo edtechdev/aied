@@ -2,9 +2,9 @@
 connected_resources: [splatworks]
 title: "AI چندوجهی (Multimodal AI)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 translation_of: "concepts/multimodal"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [ai-education, ai-literacy]
@@ -14,7 +14,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,8 @@ AI چندوجهی به یادگیرندگان امکان می‌دهد محتو�
 با تصویر، مدل‌های استدلالی o4-mini 57.7% سؤال‌ها و o3 52.4% را حل کردند، در برابر 34.0%-42.6% برای خانوادهٔ غیراستدلالی؛ وقتی شکل دریغ می‌شد، مدل‌ها در 95.4%-98.9% اجراها به‌جای حدس زدن امتناع کردند — الگویی از خودداری که مربی می‌تواند آن را نشانهٔ کمبود بافت بداند نه خطای یادگیرنده.
 
 پیامد طراحی در عمل، یک **نقطهٔ وارسی زمینه‌سازی بصری** در آموزش هوشمند چندوجهی است: گامی آگاهانه که در آن سامانه پیش از کوشش برای حل، آنچه می‌بیند را توصیف می‌کند و به دانش‌آموز یا ناظر انسانی فرصت می‌دهد خطاهای ادراکی را تصحیح کند.([[syal-multimodal-dialogue-stem-2026|Syal و همکاران، 2026]])
+
+- **عکس‌ها آزمون سخت‌تری از شکل‌های رندرشده‌اند.** بر 100 مسئلهٔ تکلیف که دانشجویان از آن‌ها عکس گرفته و با نسخه‌های دیجیتال پاک همراه کرده بودند، 15 مدل پیشرو 21.0 تا 60.0 واحد درصد دقت را از دست دادند (میانگین 33.9)، و 87.8 درصد از شکست‌های جفت‌شدهٔ بررسی‌شده ادراکی بود — بدخوانی نویسه‌ها، روابط فضایی معکوس، یا رد مداد که چاپ پنداشته شده بود ([[gao-homework-in-the-wild-mllm-perception-2026|Gao و همکاران، 2026]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu و همکاران (2026)]] قید پیشینی می‌افزایند: یک معادله، نمودار یا واحد می‌تواند در گزارش حاضر باشد اما هرگز از سند پردازش‌شده بازیابی نشود، پس ناسازگاری با مدرس ممکن است شکست استخراج باشد نه شکست استدلال — و همین قالب ارسال را بخشی از طراحی ارزیابی می‌کند.
 

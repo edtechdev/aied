@@ -1,14 +1,14 @@
 ---
 title: 知识追踪
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-12-09T15:10:00-05:00"
+updated: "2026-12-10T17:46:38-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-12-09T15:10:00-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-
 
 - **知识成分的粒度本身就是一个建模决定。**[[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny 与 Meurers（2026）]]在一个语言辅导层级体系的 11 个层级上比较了 19 个知识成分模型，数据为来自 1,059 名七年级学生的 153,819 条首次作答。胜出者取决于预测目标：细粒度的 Actionable Element ID 在学生分块预测上领先（RMSE 0.4083），而语义上更有依据的 Property ID + Exercise Type 在题目分块预测上领先（RMSE 0.4243）。细粒度标识符还显示出接近零的平均学习率（Actionable Element ID 0.000）。
 
-- **开放式对话成了新的检验场景。** Zhou 等人（2026）标注了一门数据科学研究生课程（两个学期分别为 43 人与 22 人）的 398 个对话轮对，并在四级部分得分上比较 BKT、PFA、DKT、DKT-Sem 与基于 LLM 的模型（[[zhou-knowledge-tracing-conversational-assessment-2026|Zhou 等（2026）]]）。部分得分 LLM-KT 模型在多数指标上领先——RMSE 0.296、AUC 0.656、QWK 0.217——而二元 LLM-KT 的 AUC 为 0.603；但 RMSE 始终落在 0.296–0.313，与恒定预测基线 0.305 相差无几，求助行为没有带来增益。承载信号的是学生话语的语义内容，而不是他们是否求助这一事实。
+- **开放式对话成了新的检验场景。** [[zhou-knowledge-tracing-conversational-assessment-2026|Zhou 等人]]（2026）标注了一门数据科学研究生课程（两个学期分别为 43 人与 22 人）的 398 个对话轮对，并在四级部分得分上比较 BKT、PFA、DKT、DKT-Sem 与基于 LLM 的模型（[[zhou-knowledge-tracing-conversational-assessment-2026|Zhou 等（2026）]]）。部分得分 LLM-KT 模型在多数指标上领先——RMSE 0.296、AUC 0.656、QWK 0.217——而二元 LLM-KT 的 AUC 为 0.603；但 RMSE 始终落在 0.296–0.313，与恒定预测基线 0.305 相差无几，求助行为没有带来增益。承载信号的是学生话语的语义内容，而不是他们是否求助这一事实。
 
 - **编程行为只在恰当的时点提供信号。** 在 912 名 CS1 学生的 Java 作业中，编译错误、代码编辑与提交时间等尝试层面的特征使跨学期的 AUC 从 82.14 提升到 83.51，而挖掘出的提交模式只有在预测首次可编译提交时才有帮助，在后续提交上反而损失准确率（[[pitts-behavior-informed-student-modeling-programming-2026|Pitts 等（2027）]]）。
 ## 与其他概念的关系

@@ -1,7 +1,7 @@
 ---
 title: 센서 및 시선 분석
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -86,6 +86,8 @@ AI와 [[embodied-learning|체화 학습]]을 짝지은 23편의 연구에 대한
 라벨이 흔히 가장 약한 고리입니다. E3Sense는 학습자 자신의 구간 평정을 예측했고, 그 평정의 63%가 두 개의 참여 수준에 몰려 있었습니다. 모형은 상태가 아니라 분포를 학습함으로써 좋은 점수를 얻을 수 있습니다. 연구자들이 참여에 대한 학습자 자신의 정의를 추가했을 때 정확도는 64.6%에서 71.5%로 올랐으며, 이는 라벨과 신호가 부분적으로 다른 것을 측정하고 있었음을 시사합니다([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
 
 [[assessment-validity|타당화]]는 모형을 부풀릴 수 있습니다. EEG 기반 친숙도 예측을 위한 열다섯 모형의 벤치마크는 층화 교차 검증에서 0.9853 F1에 도달했습니다. 시간적 구조를 존중하는 시행 독립적 Group K-Fold는 최고치를 25%의 우연 수준에 맞서 0.6038 F1로 떨어뜨렸습니다([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). 첫 번째 숫자는 누출을 설명하고, 두 번째 숫자는 학습을 설명합니다.
+
+**이 부풀림은 체계적이며, 한 실험실의 실수가 아닙니다.** 하나의 개인 독립 프로토콜 아래 14개 데이터셋을 다시 실행하자 이 분야가 보고한 정확도는 우연 수준 쪽으로 잘렸습니다. 중국 EEG 데이터셋에서 원래 사용자 의존적 평가의 87.6% AUC는 테스트 학습자가 미지가 되자 59.1%가 되었고, EEG, 얼굴 영상, 시선 추적, 생리 신호 가운데 어느 양상도 우연을 크게 벗어나지 못했습니다([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). 더 단순한 분류기가 심층 및 연합 모형과 맞먹거나 능가했습니다. 이것이 얇은 신호의 모습입니다. 마음 방황이 시험 사례이고, 프로토콜이 논증입니다. 센서가 정신 상태를 읽는다는 모든 주장은 모델이 한 번도 본 적 없는 학습자에게 일반화된다는 주장이기 때문입니다.
 
 신경 상관물은 점수가 아닙니다. EEG에서 재구성한 이미지는 55개의 참가자-영상 관측에 걸쳐 시험 수행과 R² = 0.79로 상관했습니다. 정답 문항은 오답보다 더 높은 의미 유사성도 보였습니다. 그러나 한 참가자는 고품질 재구성을 산출하고도 틀리게 답했으므로, 재구성 품질을 정답성으로 읽을 수는 없습니다([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
 

@@ -7,9 +7,9 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-01T23:12:11-05:00"
+updated: "2026-12-10T21:34:20-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -48,6 +48,8 @@ Dwa przeglądy wyznaczają kształt tej dziedziny i oba opisują rozdrobnienie, 
 - **Klasy wczesnoszkolne pokazują tę samą koncentrację.** Przegląd zakresu technologii edukacyjnych dla neuroinkluzywnych klas wczesnoszkolnych (przesiew 3,340 rekordów, 93 badania) wykazał koncentrację dowodów na uczniach autystycznych oraz na zindywidualizowanym wsparciu akademickim i poznawczym, przy pominiętych wynikach społecznych, komunikacyjnych i związanych z interakcjami z rówieśnikami; wartość edukacyjną walidowali głównie badacze, a nie użytkownicy w klasie ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola i Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|Interdyscyplinarny przegląd SI w dysleksji (Dabaghi, D'Urso i Sciarrone, 2026)]] obejmuje lata 2018–2024 i 72 badania; autorzy stwierdzają, że SI wykorzystuje się do wykrywania, wsparcia asystującego i [[personalized-learning|personalizacji]], przy czym te nurty rozwijają się równolegle, a nie we wzajemnej integracji, a dziedziną kieruje raczej możliwość technologiczna niż skonsolidowana teoria edukacyjna. Badania nad wykrywaniem ([[sensor-and-gaze-analytics|EEG]], okulografia, modele [[machine-learning|uczenia maszynowego]]) wykazują obiecujący potencjał diagnostyczny dla wczesnej interwencji, ale często wymagają specjalistycznego sprzętu i kontrolowanych warunków, co ogranicza ich użycie w zwykłych klasach. To jest ów praktyczny test, którego cały ten nurt wciąż nie zdaje: wsparcie musi być wbudowane w kurs, na który uczeń faktycznie uczęszcza.
+
+Jedno badanie pierwotne przygląda się samemu użytkowaniu, a nie ankietuje je po fakcie. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett i Compton (2027)]] poprosili 24 studentów, 12 neuroróżnorodnych i 12 neurotypowych, o streszczenie źródeł w Microsoft Copilot i opowiedzenie na głos odtworzenia własnej sesji. Obie grupy streszczały, podawały źródła, parafrazowały i sprawdzały; różniły się powody. Uczestnicy neuroróżnorodni nazywali swoje potrzeby przetwarzania, używali narzędzia, by oszczędzać energię i zarządzać wymaganiami funkcji wykonawczych, opisywali je jako rusztowanie pracy akademickiej, a niektórzy uczłowieczali interakcję, podczas gdy relacje neurotypowe opierały się na szybkości i wygodzie.
 
 ## Autyzm i ADHD w klasie
 
@@ -81,6 +83,8 @@ Strona ryzyka ma własną literaturę. [[seung-basham-cognitive-offloading-swld-
 - **Sami recenzenci dziedziny opisują ją jako napędzaną technologią,** co znaczy, że dowody interwencyjne są cienkie dokładnie tam, gdzie wskazówki projektowe są najmocniejsze.
 
 - **Istnieje już badanie porównawcze dotyczące korzystania z generatywnej SI.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] przebadali 477 japońskich studentów uniwersytetów i studiów magisterskich z zaburzeniami neurorozwojowymi i bez nich i nie stwierdzili istotnej różnicy między grupami w tygodniowym użyciu, samoocenie umiejętności, postrzeganych korzyściach ani potrzebach wsparcia. Jedynie interakcje głosowe i obrazowe wypadły nieco wyżej w grupie z zaburzeniami neurorozwojowymi, więc opisana wyżej luka jednej grupy ma teraz jedno bezpośrednie porównanie.
+
+**Postawa nauczycielska może być celem projektu.** Niewielkie badanie użytkowników z 21 młodymi dorosłymi, w tym 10 z niepełnosprawnością intelektualną i rozwojową, wykazało, że uczestnicy neuroróżnorodni traktowali robota napędzanego LLM jako partnera, którego można uczyć, dając mu więcej informacji zwrotnej i więcej wskazówek środowiskowych niż uczestnicy neurotypowi ([[jin-neurodivergent-teachers-llm-robot-2026|Jin i in., 2026]]). Badanie odbywało się w makiecie domu, a nie w klasie, ale sugeruje, że sprawczość, a nie tylko wsparcie zadaniowe, należy do briefu projektowego dla uczniów neuroróżnorodnych.
 
 ## Powiązania
 

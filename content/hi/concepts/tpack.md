@@ -1,7 +1,7 @@
 ---
 title: "टेक्नोलॉजिकल पेडागॉजिकल कंटेंट नॉलेज (TPACK)"
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-11-29T13:19:19-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
 translation_of: concepts/tpack
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -40,7 +40,7 @@ connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-lite
 - एक आम धारणा यह है कि जो शिक्षक 'तकनीकी रूप से चतुर' है, वह एआई के साथ पढ़ाने के लिए तैयार है। यह धारणा कहाँ असफल हो सकती है — उदाहरण के लिए, जब तकनीकी रूप से दक्ष शिक्षक भी एआई का उपयोग पेडागॉजिक रूप से उथले या कंटेंट-रूप से अशुद्ध तरीके से करता है? ऐसी 'सक्षमता' कैसी दिखेगी जिसे एक साधारण तकनीकी-कौशल परीक्षण छोड़ देती है?
 - एआई युग TPACK में प्रौद्योगिकी को निष्क्रिय उपकरण से एक सक्रिय एजेंट में बदल देता है जो योजना बना सकता है, सामग्री उत्पन्न कर सकता है और ट्यूटर की भूमिका निभा सकता है। यदि शिक्षक का कार्य किसी उपकरण को चलाने से उस एआई के संचालन में बदल जाए जो स्वयं कार्य करता है, तो इसके लिए कौन-सा नया ज्ञान आवश्यक होता है — और क्या कोई स्थिर चेकलिस्ट इसे समाहित कर सकती है?
 - पेज सुझाव देता है कि व्यावसायिक विकास को केवल उपकरणों के बजाय प्रतिच्छेदन बिंदुओं को प्रशिक्षित करना चाहिए। अपने द्वारा उपस्थित या डिज़ाइन किए गए पिछले प्रौद्योगिकी प्रशिक्षण पर विचार करें। क्या वह ज्यादातर 'सॉफ़्टवेयर का उपयोग कैसे करें' था, या उसने प्रौद्योगिकी के साथ कंटेंट और पेडागॉजी को एक साथ बनाया? आप किस दृष्टिकोण से अपेक्षा करेंगे कि वह कक्षा प्रथाओं को अधिक बदलेगा, और क्यों?
-- शोधने में अलग-अलग 'शिक्षक आर्किटाइप' पाए गए — ऑप्टिमाइज़र, क्रिएटर, निष्क्रिय पर्यवेक्षक — जिन्हें अलग-अलग प्रकार का सहयोग लाभ पहुँचाता है। एआई का उपयोग करते समय आप सबसे अधिक किस आर्किटाइप जैसे लगते हैं, और आपको लगता है कि किस प्रकार का [[scaffolding|मड्गद]] आपको सबसे अधिक मदद करेगा? क्या आपके शिक्षार्थी आपको वैसे ही वर्णित करेंगे जैसे आप स्वयं को करते हैं?
+- शोधने में अलग-अलग 'शिक्षक आर्किटाइप' पाए गए — ऑप्टिमाइज़र, क्रिएटर, निष्क्रिय पर्यवेक्षक — जिन्हें अलग-अलग प्रकार का सहयोग लाभ पहुँचाता है। एआई का उपयोग करते समय आप सबसे अधिक किस आर्किटाइप जैसे लगते हैं, और आपको लगता है कि किस प्रकार का [[scaffolding|स्कैफ़ोल्डिंग]] आपको सबसे अधिक मदद करेगा? क्या आपके शिक्षार्थी आपको वैसे ही वर्णित करेंगे जैसे आप स्वयं को करते हैं?
 - कुछ [[research-methods-aied|शोधकर्ता]] तर्क देते हैं कि प्रभावी एआई एकीकरण शिक्षक के विश्वासों और सक्षमता की अनुभूति से उत्पन्न होता है, न कि केवल उनके ज्ञान से। एआई की भूमिका के बारे में आप क्या मानते हैं, और वह विश्वास — आपके तकनीकी कौशल से अधिक — यह कैसे आकार दे सकता है कि आप उसका एकीकरण क्या करते हैं और कैसे करते हैं?
 
 ## परिचय
@@ -113,9 +113,13 @@ TPACK ज्ञान आधार के प्रमाण आधार के
 **मध्यस्थता मुख्यतः उपयोग-सुगमता से होकर चलती है।** [[ai-literacy-tpack-preservice-2026|झाओ (2026)]] ने 423 प्री-सर्विस शिक्षकों में [[ai-literacy|एआई साक्षरता]] और TPACK से गहन अधिगम तक छह अप्रत्यक्ष मार्गों का परीक्षण किया: [[technology-acceptance-model|अनुभूत उपयोग-सुगमता]] के माध्यम से TPACK सबसे बड़ा था (0.212) और उपयोगिता के माध्यम से एआई साक्षरता सबसे छोटी (0.033), इसलिए एकीकरण ज्ञान उपयोगिता के बजाय [[usability-research|उपयोग-सुगमता]] से होकर काम करता था।
 **एआई के मामले में घटक समान भार नहीं रखते।** 988 प्री-सर्विस शिक्षकों में, TCK (β = 0.67) और TPK (β = 0.41) ने एकीकृत एआई-TPACK का पूर्वानुमान लगाया जबकि अकेला TK नहीं (β = −0.10, p = 0.066), और एकीकृत TPACK ने GenAI के प्रति अभिवृत्ति का पूर्वानुमान लगाया (β = 0.75) ([[khalil-tpack-preservice-genai-attitudes-2026|खलील एट अल., 2026]])।
 
+**दमन, साधारण मध्यस्थता नहीं।** 469 चीनी प्री-सर्विस शिक्षकों में, TPACK ने अनुभूत उपयोग-सुगमता बढ़ाई (β = 0.44) जबकि अनुभूत उपयोगिता तक इसका सशर्त मार्ग ऋणात्मक था (β = −0.26), जबकि द्विचर सहसंबंध धनात्मक था (r = 0.34) ([[guo-tpack-tam-preservice-teachers-genai-2026|गुओ एट अल. (2026)]])।
+
 **संसाधन-बाधा के अंतर्गत अमल, संशोधन नहीं।** सोमालीलैंड के एक विश्वविद्यालय के व्याख्याताओं ने उपयोग का वर्णन किया जो संस्थागत समर्थन, अनुपस्थित नीति और \\$20 मासिक सदस्यता से आकार पाता है जिसका भुगतान वे स्वयं करते थे — संदर्भ जिसे TPACK अपने घटक बदले बिना समायोजित कर लेता है ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]])।
 
 - **स्व-प्रभावशीलता सक्षमता नहीं है।** शिक्षक शिक्षा के 29 विद्यार्थियों पर GenAI साक्षरता प्रशिक्षण के एक डिज़ाइन-आधारित अध्ययन में पाया गया कि एक ही कार्यशाला ने AI सक्षमता स्व-प्रभावशीलता बढ़ाई, पर पेडागॉजी या मूल्यांकन सक्षमता नहीं, और TPACK-रूब्रिक पाठ-योजनाओं ने रचनात्मक GenAI अनुप्रयोग पर सबसे कम अंक दिए (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le एट अल., 2026]])।
+
+- **TPACK वह नाम देता है जो बदलता है जब योजना एआई-सहायित हो जाती है।** चौंतीस प्रारंभिक प्री-सर्विस शिक्षकों ने एकीकृत गणित और विज्ञान विधि पाठ्यक्रम में पहले पारंपरिक रूप से और फिर जनरेटिव एआई के साथ वही 5E पाठ योजना बनाई, और चो (2026) ने उनके चिंतन को TPACK, प्रौद्योगिकी स्वीकृति मॉडल और गतिविधि सिद्धांत के माध्यम से पढ़ा ([[cho-beyond-content-delivery-lesson-planning-2026|चो, 2026]])। प्रतिभागियों ने कंटेंट-वितरक से अधिगम-सुविधाकर्ता की ओर बढ़ने का वर्णन किया, जबकि इस पर ज़ोर दिया कि यह तय करना कि कोई अंतर-पाठ्यक्रम संबंध प्रामाणिक है या कोई विभेदित प्रकार उपयुक्त है, उन्हीं का काम रहा — पेडागॉजिकल और कंटेंट घटक ही तय करते थे कि तकनीकी आउटपुट का मूल्य क्या है। अध्ययन अनुभव बताता है, योजना की गुणवत्ता नहीं।
 
 ## डिज़ाइन निहितार्थ
 

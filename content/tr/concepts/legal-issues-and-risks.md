@@ -1,7 +1,7 @@
 ---
 title: "Hukukî Sorunlar ve Riskler"
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-11T00:00:29-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -68,7 +68,7 @@ Altta yatan asıl sorun delil sorunudur. Algılayıcı çıktısı en sık başv
 
 ### Belirsiz kurallar, tutarsız uygulama
 
-[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski ve Hurley (2025)]], netliği savunulabilir uygulamanın ön koşulu olarak, bir nezaket olarak değil ele alır ve hukuk fakültesi politikalarının kapsamlı [[governance|YZ yönetişimi]] yönetişimden hiç politika belirtmemesine kadar uzandığını, çoğunun yorumlama ve uygulamayı tek tek öğretim elemanlarına bıraktığını bildirir. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]], ABD üniversitelerinde aynı çeşitliliği bunun kadar farklı olan destek ekosistemleriyle birlikte bulur; [[crompton-governing-genai-higher-ed-delphi-2026|Crompton (2026)]] ise uzman görüş birliğinin yönetişimin parçalı olduğu yönünde olduğunu bildirir. Kimsenin tam olarak ifade edemediği bir kural altında disiplin cezası alan bir öğrenci, önce usul ve adalet üzerine bir ihtilafla karşı karşıyadır; [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] çözümün bunları çıkarsayan gözetim yerine muhakeme ve sorumluluğu görünür kılan bir [[assessment|değerlendirme tasarımı]] olduğunu savunur. [[watson-rainie-ai-challenge-faculty-survey-2026|Watson ve Rainie’nin (2026)]] 1.057 ABD’li öğretim üyesini kapsayan anketi aynı tutarsızlığı ters yönden gösterir: katılımcıların %87’si kendi düzeyde ödev kurallarını yazarken yalnızca %48’i kurumlarının yazılı yönergeleri, %35’i bölümlerinin olduğunu söylemiştir; böylece tek bir kurumun içindeki öğrenciler bireysel olarak kaleme alınmış politikaların bir yamalı dokusuyla karşılaşır. Bu belgelerin altındaki yapısal yanıt incedir — vakaların %55’inde bir çalışma grubu veya gözetim grubu, ancak genel eğitim çıktısı olarak [[ai-literacy|YZ okuryazarlığı]] yalnızca %13’ünde benimsenmiştir — ve bu hukukî olarak önemlidir, çünkü kurumun hiç benimsemediği bir kuralı uygulamayı savunmak zordur.
+[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski ve Hurley (2025)]], netliği savunulabilir uygulamanın ön koşulu olarak, bir nezaket olarak değil ele alır ve hukuk fakültesi politikalarının kapsamlı [[governance|YZ yönetişiminden]] hiç politika belirtmemesine kadar uzandığını, çoğunun yorumlama ve uygulamayı tek tek öğretim elemanlarına bıraktığını bildirir. [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]], ABD üniversitelerinde aynı çeşitliliği bunun kadar farklı olan destek ekosistemleriyle birlikte bulur; [[crompton-governing-genai-higher-ed-delphi-2026|Crompton (2026)]] ise uzman görüş birliğinin yönetişimin parçalı olduğu yönünde olduğunu bildirir. Kimsenin tam olarak ifade edemediği bir kural altında disiplin cezası alan bir öğrenci, önce usul ve adalet üzerine bir ihtilafla karşı karşıyadır; [[sharma-judgment-visible-genai-assessment-2026|Sharma (2026)]] çözümün bunları çıkarsayan gözetim yerine muhakeme ve sorumluluğu görünür kılan bir [[assessment|değerlendirme tasarımı]] olduğunu savunur. [[watson-rainie-ai-challenge-faculty-survey-2026|Watson ve Rainie’nin (2026)]] 1.057 ABD’li öğretim üyesini kapsayan anketi aynı tutarsızlığı ters yönden gösterir: katılımcıların %87’si kendi düzeyde ödev kurallarını yazarken yalnızca %48’i kurumlarının yazılı yönergeleri, %35’i bölümlerinin olduğunu söylemiştir; böylece tek bir kurumun içindeki öğrenciler bireysel olarak kaleme alınmış politikaların bir yamalı dokusuyla karşılaşır. Bu belgelerin altındaki yapısal yanıt incedir — vakaların %55’inde bir çalışma grubu veya gözetim grubu, ancak genel eğitim çıktısı olarak [[ai-literacy|YZ okuryazarlığı]] yalnızca %13’ünde benimsenmiştir — ve bu hukukî olarak önemlidir, çünkü kurumun hiç benimsemediği bir kuralı uygulamayı savunmak zordur.
 
 [[coates-governing-academic-integrity-indicators-2025|Coates, Croucher ve Calderon (2025)]], zayıflığı daha üst akışta, öğrenci davranışında veya araç kalitesinde değil yönetişimde konumlandırır. Tasarım ve geliştirmeden analiz, raporlama, değerlendirme ve iyileştirmeye uzanan sekiz boyut altında 130 maddeden oluşan akademik dürüstlük gösterge çerçeveleri, yönetim kurulları ve komiteler için yönetişim soruları olarak yazılmıştır: kurumun en üst konseyi değerlendirme süreçleri ve sonuçları hakkında güncelleme alıyor mu, temel performans göstergeleri değerlendirme kalitesini kapsıyor mu, oryantasyon ve uyum programları akademik dürüstlüğü içeriyor mu ve sözleşmeyle hile yapma vakalarını bildirmek için basit bir yol var mı. Reform programları yönetişim mimarilerini, yönetişim rollerini üstlenen kişileri ve değerlendirmeyi destekleyen teknolojileri ile kaynakları hedef alır; bu tür gelişimin [[regulation|eğitimde YZ regülasyonu]] düzenlemeden, [[benchmark|kıyaslamadan]] ve kurumlar arası rekabetten gelen dış imkânlar olmadan verim vermeyeceğini savunurlar. Hukukî maruziyet açısından çıkarım, savunulabilir bir duruşun kendi uygulamasını bilmeye ve belgelemeye dayandığıdır — bir karar itiraza uğradığında kurumun ihtiyaç duyduğu bilginin aynısı.
 
@@ -78,7 +78,7 @@ Farklı bir maruziyet araçların içinde yer alır. [[humble-prompt-injection-a
 
 ### Kampüs kapısının ötesine
 
-Meslekî programlar için maruziyet mezuniyetle bitmez. Gutowski ve Hurley, çalışan avukatları bağlayan mesleki davranış kurallarının — teknolojik yeterlilik görevi, gizlilik, bu araçları kullananların denetimi, mahkeme karşısında samimiyet — YZ kullanımına şimdiden bağlı olduğunu ve [[hallucination-risk|uydurma yetki]] alanının, uydurma davalar sunan uygulayıcılar için yaptırımlar doğurduğunu kaydeder. Aynı devir mantığı, lisans, kayıt veya yasal bir görevin mezunu takip ettiği her yerde geçerlidir; bu nedenle [[legal-education|Hukuk Eğitimi]] ile [[medical-education|sağlık meslekleri]] disiplin sayfaları bu sayfanın yanında yer alır.
+[[professions-education|Meslekî programlar]] için maruziyet mezuniyetle bitmez. Gutowski ve Hurley, çalışan avukatları bağlayan mesleki davranış kurallarının — teknolojik yeterlilik görevi, gizlilik, bu araçları kullananların denetimi, mahkeme karşısında samimiyet — YZ kullanımına şimdiden bağlı olduğunu ve [[hallucination-risk|uydurma yetki]] alanının, uydurma davalar sunan uygulayıcılar için yaptırımlar doğurduğunu kaydeder. Aynı devir mantığı, lisans, kayıt veya yasal bir görevin mezunu takip ettiği her yerde geçerlidir; bu nedenle [[legal-education|Hukuk Eğitimi]] ile [[medical-education|sağlık meslekleri]] disiplin sayfaları bu sayfanın yanında yer alır.
 
 ### Sahiplik ve kamu malı sorusu
 

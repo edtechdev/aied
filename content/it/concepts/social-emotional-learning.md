@@ -1,7 +1,7 @@
 ---
 title: Apprendimento socio-emotivo
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T18:29:31-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/social-emotional-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -81,7 +81,7 @@ La regolazione emotiva è una competenza SEL chiave con conseguenze dirette sull
 ### Vergogna, senso di colpa e risposte emotive all'uso dell'IA
 Le emozioni regolano *come* gli studenti rendono visibile il proprio uso dell'IA. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (19 studenti di informatica) ha rilevato che vergogna e senso di colpa agiscono come regolatori sociali dell'uso dell'IA, alimentando comportamenti di nascondimento e rivelazione selettiva e creando cicli di ridotta agentività. L'[[ai-anxiety-strategic-regulation-writing-2026|ansia da IA]] può essere trasformata in regolazione strategica dell'IA come risorsa di apprendimento. Questi elementi collegano la consapevolezza sociale e l'autogestione del SEL all'[[academic-integrity|integrità accademica]] e all'uso responsabile dell'IA.
 
-### Fiducia e senso di appartenenza
+### Fiducia e [[belonging|senso di appartenenza]]
 Il SEL sostiene l'apprendimento relazionale e la coesione sociale. La [[finkelstein-principled-ai-education-2025|Principled AI education]] e gli [[ai-chatbot-collective-efficacy-collaborative-learning|chatbot IA per l'apprendimento collaborativo]] si collegano al **senso di appartenenza** e all'efficacia collettiva — la convinzione condivisa nella capacità di una squadra di portare a termine i compiti. Il premortem di Brookings sottolinea che l'eccessivo affidamento sull'IA minaccia il benessere socio-emotivo, le relazioni fra insegnanti e pari e la [[privacy|privacy]]/sicurezza degli studenti — dimensioni del senso di appartenenza e della connessione. La [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|fiducia insegnante-studente]] è centrale nel determinare se l'IA è percepita come di supporto.
 
 C'è un lato più tagliente dell'appartenenza: l'empatia cercata dall'IA può essere penalizzata. [[shastry-gray-empathy-offloading-2026|Shastry e Gray (2026)]] hanno fatto leggere ai partecipanti la storia di uno studente in difficoltà che si era rivolto a un [[conversational-ai|chatbot]], a un amico, a un terapeuta o a nessuno. Nella condizione del chatbot i partecipanti dichiaravano privatamente la minore disponibilità a scaricare, ma poi usavano il maggior numero di parole di indifferenza verso quello studente e lo valutavano come più estraneo e più disperato. Il giudizio dei pari verso la via che cerca l'IA si somma al nascondimento documentato sopra, ed è per questo che le norme di dichiarazione appartengono alla progettazione del SEL e non solo alle politiche di integrità.

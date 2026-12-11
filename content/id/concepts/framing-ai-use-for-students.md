@@ -10,8 +10,8 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T19:33:07-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ Karena kesadaran aturan saja tidak menggeser perilaku, pembingkaian yang efektif
 
 Tuas pembingkaian paling langsung dalam basis pengetahuan adalah menyediakan *alasan* bagi suatu batas, tugas demi tugas, disusun seolah-olah berbicara kepada siswa ("Anda akan...", "kami akan..."). [[mccorkle-aligned-genai-course-policy-2025|Kasus desain McCorkle (2025)]] mendokumentasikan mekanismenya: setelah percakapan jam kantor mengungkap bahwa siswa yang telah membaca larangan tidak percaya larangan itu berlaku bagi mereka, ia membangun ulang kebijakan sehingga setiap penggunaan GenAI yang diizinkan atau tidak diizinkan dibenarkan oleh [[assessment|penilaian]] spesifik yang dilindunginya, misalnya bantuan GenAI untuk tujuan pembelajaran tidak diizinkan karena "saya menilai kemampuan Anda menyusun tujuan pembelajaran yang spesifik, terukur, dan pada tingkat yang tepat", dan ia menyampaikan rasional itu baik dalam silabus maupun sebagai pengingat tepat waktu di dalam instruksi tugas. Pembingkaian melalui rasional adalah langkah [[equity-in-ai-education|ekuitas]] sebanyak langkah persuasif: ia mengandaikan lebih sedikit pengetahuan latar bersama tentang kepengarangan, orisinalitas, dan atribusi, dan ia mengubah kebijakan menjadi dialog alih-alih vonis ([[academic-integrity|integritas akademik]]).
 
+Siswa memperlakukan preseden sebagai aturan. Dalam tujuh wawancara dan 331 komentar teks bebas di satu universitas, aturan yang mengikat digambarkan sebagai aturan departemen dan guru individu, dengan [[educational-policy-ai|panduan universitas]] sebagai latar, dan para penulis menggambarkan pemahaman peserta tentang isinya sebagai dangkal: banyak yang membacanya sekilas atau menganggapnya, dan beberapa mencampuradukkan aturan AI generatif dengan aturan integritas umum. Pertanyaan yang berlaku menjadi "apakah ini diizinkan di sini", yang dijawab dari apa yang sudah diterima seorang penilai, dan siswa meminta contoh alih-alih prosa — "mereka butuh contoh supaya siswa tahu. Oke. Seperti apa yang adil dan apa yang tidak?" [[worked-examples|Contoh kerja]] per tugas karena itu membawa bingkai itu ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands dkk., 2026]]).
+
 ### Membingkai ulang kecemasan dan ketidakpastian menjadi kompetensi evaluatif
 
 Sebuah studi [[mixed-methods-research|metode campuran]] tentang [[writing-education|penulisan]] akademik menemukan bahwa [[anxiety-and-stress|kecemasan AI]] bukan sekadar penghalang: siswa yang khawatir tentang akurasi dan plagiarisme *lebih* cenderung memverifikasi, memeriksa silang, dan merevisi keluaran AI alih-alih menerimanya tanpa kritik. Studi itu membingkai [[ai-literacy|literasi AI]] kurang sebagai penerimaan dan lebih sebagai **kompetensi regulatif**, yaitu kapasitas untuk mempertanyakan keluaran, merevisi secara selektif, dan mempertahankan tanggung jawab kepengarangan.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Membingkai penggunaan AI bagi siswa berarti menyalurkan kecemasan yang produktif menuju evaluasi, bukan menekannya.
@@ -74,6 +76,10 @@ Sebuah studi [[mixed-methods-research|metode campuran]] tentang [[writing-educat
 ### Gunakan pesan bertarget untuk membentuk perilaku tertentu
 
 Pesan kecil yang dirancang dengan baik dapat menggeser perilaku. Sebuah **pesan inokulasi** tentang kerentanan ChatGPT meningkatkan niat siswa untuk memverifikasi informasi yang diberikan AI dan perilaku verifikasi mereka yang sebenarnya.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Demikian pula, sekadar memperingatkan siswa tentang kerentanan AI meningkatkan [[help-seeking|pencarian bantuan]] dalam sistem [[intelligent-tutoring|tutoring cerdas]], sebuah bingkai *kehati-hatian terkalibrasi* alih-alih ketidakpercayaan menyeluruh.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Ini menunjuk pada prinsip umum: bingkai batas alat secara jujur, dan siswa akan mengalibrasi perilaku mereka sesuai dengan itu alih-alih terlalu percaya atau menolaknya.
+
+Pengingat dua kalimat sudah cukup untuk mengubah apa yang ditanyakan siswa, dan perubahannya bertahan lebih lama daripada mata kuliahnya. Dalam uji acak sepanjang semester dengan 1.024 siswa pemrograman tahun pertama, membaca hanya bahwa GenAI seharusnya bertindak sebagai tutor alih-alih sumber jawaban, tanpa latihan, umpan balik, atau sesi penguat, menaikkan prompting berorientasi belajar sebesar 8 poin persentase segera dan 6 poin pada ujian akhir semester enam minggu kemudian. Keuntungannya berada tepat pada komponen yang disebut pesan itu: pagar pengaman naik 21,7 poin dan protokol tutoring 22,3, sementara empat komponen lainnya hampir tidak bergerak ([[xiao-brief-instruction-prompting-skills-2026|Xiao dkk., 2026]]).
+
+Studi itu juga membatasi klaimnya. Mengajarkan keenam komponen secara eksplisit memperoleh 39 hingga 51 poin, dan tidak satu pun dari empat kondisi berbeda pada skor ujian akhir, sehingga pesan pembingkaian adalah lantai yang tahan lama bagi cara siswa menanyai alat itu alih-alih jalan menuju capaian. Yang diubahnya adalah tafsiran bawaan, alat sebagai sumber jawaban atau sebagai tutor, itulah sebabnya versi terkecil dari pesan itu tetap bekerja.
 
 ### Pastikan penerimaan dan penggunaan, bukan hanya akses
 
@@ -97,6 +103,7 @@ Bingkai itu juga memberi harga pada kredensial di hilir: dengan sekitar 1.750 pr
 - **Gunakan pesan yang jujur dan bertarget** (misalnya inokulasi dan peringatan kerentanan) yang membangun kehati-hatian terkalibrasi alih-alih kepercayaan atau ketidakpercayaan menyeluruh.
 - **Urutkan alat sesuai fase belajar.** Klaim praktis utama laporan konsensus 30 pakar adalah sebuah urutan: peroleh gagasan lebih dahulu tanpa GenAI, lalu gunakan ia untuk memperkuat dan mengonsolidasikan apa yang telah dipelajari, kemudian utamakan pemikiran sendiri ketika menerapkan gagasan itu dalam konteks baru ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Nasihatnya bagi siswa lebih blak-blakan: keuntungan kinerja jangka pendek memotong jalan pintas pembelajaran yang dibutuhkan bagi keberhasilan jangka panjang.
 - **Jual tujuannya.** Hubungkan penggunaan AI dengan pembelajaran yang tahan lama dan [[agency|agensi]] pembelajar, dan pasangkan pesan dengan dukungan yang mengubah niat menjadi adopsi.
+- **Jadikan urutannya sendiri sebagai bingkai.** Menempatkan otorisasi di Langkah 1 dari panduan 16 langkah membingkai penggunaan AI sebagai sesuatu yang siswa minta izinnya sebelum memulai alih-alih [[ai-use-disclosure|pengungkapan]] yang dibuat saat pengumpulan, dan memasangkan setiap peluang dengan risikonya di dalam satu dokumen enam bagian mencegah salah satu daftar menjadi pesannya. Urutan itu direvisi dari kebingungan pembelajar alih-alih ditulis sekali jadi: kertas menit yang melaporkan ketidakpastian tentang seberapa banyak pemeriksaan keluaran yang diperlukan menghasilkan langkah verifikasi dan pertimbangan etis, dan 22 peserta konferensi yang meminta sesuatu yang cepat untuk dikonsultasikan di tengah tugas menghasilkan infografis yang memadatkan langkah 1–8 dan 9–16 ([[khan-student-guide-responsible-genai-2026|Khan dkk., 2026]]).
 
 ## Miskonsepsi Umum
 

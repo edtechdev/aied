@@ -8,8 +8,8 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-updated: "2026-11-22T11:00:00-05:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T20:15:00-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -49,13 +49,15 @@ La narrazione si fonda sulle [[learning-theories|teorie dell'apprendimento]] del
 
 - **Narrazione mediata da robot:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] usa un robot di narrazione digitale interattiva dall'aspetto umano, riscontrando guadagni significativi nel coinvolgimento comportamentale e cognitivo rispetto ai metodi basati su carta e PowerPoint; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] consente agli insegnanti di creare attività di narrazione scenarizzate e basate su LLM a partire dai contenuti del [[curriculum-design|curricolo]].
 
-- **I guadagni di coinvolgimento hanno una grandezza, e la motivazione non ha seguito.** MotiBo ha chiuso avanti del 27,06% e del 30,00% rispetto a carta e PowerPoint sul coinvolgimento comportamentale e cognitivo (entrambi p < ,05), mentre la motivazione intrinseca è cresciuta del 20,21% senza raggiungere la significatività (p = ,07). Il coinvolgimento si è mosso, la motivazione non ha superato la soglia, e il quasi-esperimento di cinque giorni non misurava alcun esito di apprendimento ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
+- **I guadagni di coinvolgimento hanno una grandezza, e la motivazione non ha seguito.** MotiBo ha chiuso avanti del 27,06% e del 30,00% rispetto a carta e PowerPoint sul coinvolgimento comportamentale e cognitivo (entrambi p < 0,05), mentre la motivazione intrinseca è cresciuta del 20,21% senza raggiungere la significatività (p = 0,07). Il coinvolgimento si è mosso, la motivazione non ha superato la soglia, e il quasi-esperimento di cinque giorni non misurava alcun esito di apprendimento ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
 
 - **HRI narrativa co-creativa:** [[icub-humanoid-storytelling-llm-hri-2025|Lo studio narrativo su iCub]] esplora la co-creazione di storie tra umani e robot, integrando modelli generativi per un'interazione contestualmente appropriata.
 - **Narrazione e creatività:** la narrazione sostiene la [[creativity|creatività]] e lo sviluppo del [[language-learning|linguaggio]], ed è usata per aumentare la motivazione e il coinvolgimento nei contesti [[k-12]].
-- **La narrazione digitale come contrappeso all'IA:** con l'ascesa della [[generative-ai|IA generativa]], la narrazione digitale viene ridefinita come veicolo delle capacità emotive, culturali e narrative che l'IA non possiede. In un modello di [[project-based-learning|apprendimento basato su progetti]] per l'educazione artistica e [[design-education|progettuale]], gli studenti hanno tradotto il patrimonio culturale locale in narrazioni [[multimodal|AI multimodale]] attraverso 92 opere di narrazione digitale, dimostrando come la narrazione sostenga la creatività umana nell'era dell'IA.
+- **La narrazione digitale come contrappeso all'IA:** con l'ascesa della [[generative-ai|IA generativa]], la narrazione digitale viene ridefinita come veicolo delle capacità emotive, culturali e narrative che l'IA non possiede. In un modello di [[project-based-learning|apprendimento basato su progetti]] per l'educazione artistica e [[design-education|progettuale]], gli studenti hanno tradotto il patrimonio culturale locale in narrazioni [[multimodal|multimodali]] attraverso 92 opere di narrazione digitale, dimostrando come la narrazione sostenga la creatività umana nell'era dell'IA.
 
 - **La narrazione generata è facile da produrre e difficile da mantenere coerente.** Con 22 studenti STEM, la fiction interattiva generata dall'IA otteneva buone valutazioni su chiarezza narrativa (M = 4,11) e lunghezza (M = 4,14), ma il coinvolgimento si fermava al punto neutro (M = 3,08) e la coerenza del contenuto narrativo era la dimensione più debole (M = 2,92) ([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). La co-creazione eredita quella debolezza proprio nello strato in cui una storia dovrebbe fare il suo lavoro.
+
+- **Il costo della co-creazione ricade sulla struttura, non sulla paternità.** In due laboratori di quattro giorni, 19 bambini di 8–14 anni hanno scritto con un pulsante di suggerimento (10) o con prompt fissi (9). Il gruppo con il pulsante ha modificato il 73% di ciò che aveva accettato, ha accettato dettagli di ambientazione nel 78% dei casi e svolte della trama solo nel 48%, e ha riportato una [[agency|titolarità]] di 72,00 contro 75,56. Le loro storie hanno comunque ottenuto 55,00 sulla narratività contro 70,22, una differenza descrittiva in un confronto tra coorti. La paternità a livello di frase è sopravvissuta; la struttura che sostiene una storia no ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 La narrazione si collega al [[student-engagement|engagement degli studenti]], alla [[motivation|motivazione]], alla [[creativity|creatività]], all'[[educational-robotics|robot nell'educazione]], al [[language-learning|apprendimento delle lingue]], al [[social-emotional-learning|apprendimento socio-emotivo]] e all'[[educational-robotics|robot nell'educazione]].
 

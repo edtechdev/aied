@@ -1,7 +1,7 @@
 ---
 title: 법학 교육
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-29T16:08:00-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -47,7 +47,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 현재 증거 기반은 빈약하고 정책 중심적입니다. 한 편의 실질적인 논문이 무게의 대부분을 지고 있습니다. [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski와 Hurley(2025)]]는 ABA 인증 미국 로스쿨들의 기관별 생성 AI 정책을 조사·비교하고 거버넌스 틀을 제안했습니다. 이 불균형 자체가 하나의 발견이며, 그것은 감추지 않고 분명히 서술됩니다.
 
-실험적 증거가 나오기 시작했습니다. [[xie-genai-mystery-game-legal-education-2026|Xie 등(2026)]]은 법학 학부생 84명을 GenAI가 작성한 추리 역할극 게임 집단 또는 같은 교수자의 강의 집단에 무작위 배정했고, 게임 집단은 지식 및 추론 사후 검사에서 훨씬 높은 점수를 받았습니다(부분 *η*² = 0.566).
+실험적 증거가 나오기 시작했습니다. [[xie-genai-mystery-game-legal-education-2026|Xie 등(2026)]]은 법학 [[undergraduate-education|학부생]] 84명을 GenAI가 작성한 추리 역할극 게임 집단 또는 같은 교수자의 강의 집단에 무작위 배정했고, 게임 집단은 지식 및 추론 사후 검사에서 훨씬 높은 점수를 받았습니다(부분 *η*² = 0.566).
 
 ## 법학 교육에서 AI가 나타나는 양상
 
@@ -57,6 +57,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 - **리더보드가 아닌 과제별 프로파일.** 블라인드 프로토콜 하에서 인간 변호사 시험 수준에 도달한 동일한 범용 모델들(누적 점수 100점 중 26–79)은 모두 엄격한 형식 제약 하에서 목표 지향적 법률 계획을 요구하는 공증인 시험에는 실패했고, 시험에 의도적으로 심어 둔 함정에 속았습니다([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **법학저널, 모의재판(moot court), 지도.** 투고 심사, 변론 준비, 그리고 과거 시험·모범 답안·강의 자료로 훈련된 커스텀 모델을 사용하는 [[student-support-and-success|학업 지원]] 프로그램.
 - **평가와 진실성.** 되풀이되는 문제 사례들입니다. 공개되지 않은 문서 작성, 존재하지 않는 권위 있는 자료의 인용, 그리고 더 이상 독자적 분석을 측정하지 않는 시험.
+- **한 명의 학자가 만들 수 있는 시뮬레이션 의뢰인.** 1학년 헌법 튜토리얼은 배우 기반 의뢰인 면담을, 프로그래밍 경험이 없는 법학 학자가 AI 코딩 도구로 약 500달러에 만든 음성 에이전트로 바꾸었습니다. 응답자 23명 가운데 18명이 비례 심사 기준을 적용하는 데 도움이 되었다고 답했고, 전사록은 사실과 법률의 구분이 고르지 않게 유지되었음을 보여 주었습니다([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 - **82편 문헌의 범위 검토, 대부분 비경험적.** [[lorteau-sarro-ai-legal-education-2025|Lorteau와 Sarro(2025)]]는 26개국에서 나온 82편의 문헌을 정리했으며, 74%가 2023년 이후에 등장했고 경험적 연구는 22편뿐이었습니다. 도움 없는 모델은 로스쿨 평가를 통과하지만 학생보다 낮은 순위에 머물고, 상세한 지시와 제공된 권위 자료로 성능이 향상되지만 신뢰할 만해지지는 않습니다. 이 검토가 제시하는 실용적 용도는 생성 자료, 시뮬레이션, 글쓰기 코칭, AI 기술 교육이며, 중심 위험은 수동적 의존이고 [[assessment-validity|평가]]가 압력 지점입니다.
 
 ## 정책 증거가 보여 주는 것

@@ -2,9 +2,9 @@
 connected_resources: [process-feedback]
 title: "تشخیص AI (AI Detection)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:04:40-05:00"
 translation_of: "concepts/ai-detection"
-source_updated: "2026-12-04T08:28:38-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,6 @@ institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, llm, generative-ai, assessment, assessment-validity, authentic-assessment, ai-literacy, cognitive-offloading, equity-in-ai-education, bias-mitigation, higher-ed, ai-education, legal-issues-and-risks]
 connected_articles: [roe-ai-humanizers-legitimacy-assessment-2026, hashem-cheating-habitus-ai-governance-discourse-2026, lieske-ai-proposals-counter-ai-cheating-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, evaluation-age-ai-output-evidence-2026, best-response-student-ai-dialog-2026, detecting-llm-generated-text-latent-prompt, ivory-psychology-assessment-integrity-2026, llm-detecting-llm-generated-content-education, beyond-detection-authentic-assessment-ai-2025, responsible-assessment-ai-era-stanford-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, student-rationalization-ai-writing, socially-fluent-ai-identity-detection, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, ai-written-admissions-essays-penalized-2026, detecting-gpt-assisted-writing-stylometric-2026, angelier-ai-detection-pitfalls-inclusive-assessment-2026, argus-academic-integrity-genai-2026, student-llm-code-detection-cs1-2026, kazakh-ai-text-detectors-2026, making-ai-work-for-students-ofs-2026, qureshi-better-writing-greater-suspicion-ai-authorship-2026]
 ---
-
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 
 > **تشخیص AI** — [[ai-technologies|فناوری‌ها]] و روش‌هایی که برای شناسایی محتوای تولیدشده با AI در تکالیف دانشگاهی به کار می‌رود، و پرسش گسترده‌تر دربارهٔ اینکه نهادهای آموزشی چگونه باید به خطر استفادهٔ دانشجویان از مدل‌های زبانی بزرگ (LLM) برای تولید کاری که از خودشان نیست پاسخ دهند. این حوزه رویکردهای مبتنی بر طبقه‌بند، تکنیک‌های prompt پنهان و درست‌نمایی، واترمارک‌گذاری و تحلیل سبک‌شناختی را در بر می‌گیرد — و به‌طور فزاینده، بحث‌هایی دربارهٔ محدودیت‌های تشخیص و ارزش بازطراحی ارزیابی به‌جای پلیس‌گری آن.
@@ -133,6 +132,10 @@ Bassett و همکاران نتیجه می‌گیرند که تشخیص AI راه
 - **تکیه از اطمینان پیشی می‌گیرد، به بهای تدریس.** در نظرسنجی از ۲۰ متخصص آموزش عالی، ۱۵ نفر تکیهٔ سنگین نهادی بر نرم‌افزار تشخیص AI را گزارش کردند در حالی که فقط ۴ نفر به آن اطمینان داشتند، و پاسخ‌دهندگان «[[pedagogy|فرسودگی پداگوژیک]]» ناشی از پلیس‌گری را توصیف کردند که [[learning-design|طراحی آموزشی]] و راهنمایی دانشجو را کنار زده بود ([[evaluation-age-ai-output-evidence-2026|Chowdhury & Khan (2026)]]).
 
 **قوی‌ترین استدلال فنی برای تشخیص هنوز چیز اشتباهی را می‌سنجد.** AIDetx2 سه تکلیف را در یک خط لوله روی 923,162 نمونه انجام داد: طبقه‌بندی انسان در برابر AI، نسبت‌دهی به مدل تولیدکننده، و مکان‌یابی قطعه‌های ترکیبی. BERT تنظیم‌شده به AUPRC 0.948 در برابر 0.931 برای مدل‌های سبک رسید ([[silva-aidetx2-explainable-ai-text-detection-2026|Silva et al., 2026]]). تمام متن AI از پنج مدل open-weight آمده بود، پس حقیقت مبنای بنچمارک در اصل مصنوعی است، و دوره به‌عنوان مخدوش‌کننده عمل کرد. این‌ها همان شرایط کنترل‌شده‌ای است که اعتراض بالا می‌گوید به ارسال‌های واقعی منتقل نمی‌شود: تشخیص‌دهنده‌ای که بر منشأ معلوم اعتبارسنجی شده، بر موردی که اهمیت دارد اعتبارسنجی نشده است.
+
+## شواهد اخیر
+
+داوری اعضای هیئت علمی دربارهٔ نویسندگی AI در مطالعهٔ ارزیاب 2026 مانند یک غربالِ بسیار حساس و کم‌ویژه رفتار کرد: در حساس‌ترین آستانه، 41 پرچم مثبت از 66 پرچم مربوط به نوشتار انسان‌نویس بود، با نرخ کشف کاذب 62.1%. نویسندگان نتیجه می‌گیرند که تردیدی که در حین نمره‌دهی شکل می‌گیرد مبنای شاهد قابل‌پذیرش برای یافتهٔ تخلف نیست و نباید در تصمیم‌های پرپیامد جانشین تشخیص AI شود. ← [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]].
 
 ## تصورات نادرست رایج
 

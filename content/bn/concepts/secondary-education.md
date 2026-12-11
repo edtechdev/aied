@@ -1,7 +1,7 @@
 ---
 title: "মাধ্যমিক শিক্ষায় এআই"
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-25T06:00:43-05:00"
+updated: "2026-12-10T18:19:02-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -11,7 +11,7 @@ contributors: [editor]
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027]
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -78,6 +78,8 @@ ai_assist:
 এই স্তরে ব্যবহার প্রায় সার্বজনীন; প্রমাণ মূলত তারই বর্ণনা। [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] 33টি গবেষণা সংশ্লেষণ করেছেন: 26টি প্রযুক্তি কীভাবে ব্যবহৃত হয়েছে তা বর্ণনা করেছে, 7টি শিক্ষার্থীর পরিবর্তন পরীক্ষা করেছে, এবং মাত্র 21টি মূল শ্রেণীকক্ষের তথ্য সংগ্রহ করেছে। প্রায় সবগুলো শিক্ষক-উদ্যোগী এবং বিচ্ছিন্নভাবে পরিচালিত, যা 84% গ্রহণ সংখ্যা যে ধাঁচ লুকিয়ে রাখে তাই — ব্যক্তিগত শিক্ষকদের পরীক্ষা, বিভাগের পুনর্নকশা নয়।
 
 পর্যালোচনা যা প্রতিষ্ঠা করে তা শর্তসাপেক্ষ। প্রতিক্রিয়া ছিল সবচেয়ে শক্তিশালী প্রয়োগ, যেখানে অন্তর্ভুক্ত একটি গবেষণায় উপযোগী শব্দভাণ্ডার প্রতিক্রিয়া নম্বর প্রায় দ্বিগুণ করেছে, অথচ সম্পূর্ণ অর্পণ শিখন সংকুচিত করেছে এবং আউটপুট তুলনা বা প্রত্যাখ্যান তাকে গভীর করেছে। নির্ভুলতা বিষয়ের চেয়ে কাজের কঠিনতা অনুসরণ করেছে: BingChat ও Bard মৌলিক জীববিজ্ঞান প্রশ্নে 92.11% পৌঁছেছে, প্রতিটি টুল উচ্চতর ক্রমের আইটেমে 20%-এর নিচে নেমেছে, এবং স্বয়ংক্রিয় মূল্যায়ন মানব মূল্যায়কদের সাথে 50.8% মিল অর্জন করেছে। জরিপভিত্তিক কাজ গভীরতার দিকে ইঙ্গিত করে, মাত্রার দিকে নয়, কারণ [[wu-genai-secondary-innovation-digital-literacy-2026|Wu and Zhang (2025)]] দেখেছেন যে ব্যবহারের গভীরতা স্ব-মূল্যায়িত উদ্ভাবন সামর্থ্যের সাথে মিলেছে, কিন্তু ফ্রিকোয়েন্সি মেলেনি, এমন এক ক্রস-সেকশনাল নকশায় যার পথগুলো কেবল পারস্পরিক সম্পর্ক পুনরাবৃত্তি করে।
+
+**ব্যবহার গঠিত হয় অফলোডিং দ্বারা, গ্রহণের অভিপ্রায় দ্বারা নয়।** 3,415 মাধ্যমিক শিক্ষার্থীর এক জরিপে, জ্ঞানীয় অফলোডিংয়ের সবচেয়ে শক্তিশালী সংযোগ ছিল বিষয়বস্তু সৃষ্টি ও সমস্যা সমাধানের সঙ্গে (β = 0.615), সৃজনশীল উৎপাদনের সঙ্গে (β = 0.412) এবং প্রম্পটিংয়ের সঙ্গে (β = 0.407), অথচ কার্যকরী জেনএআই জ্ঞান সবচেয়ে শক্তিশালীভাবে যুক্ত ছিল সমালোচনামূলক মূল্যায়নের সঙ্গে (β = 0.340)। মডেলটি বিষয়বস্তু সৃষ্টিতে ভ্যারিয়েন্সের 37.9% এবং সমালোচনামূলক মূল্যায়নে 17.9% ব্যাখ্যা করেছে, এবং লেখকরা পথগুলোকে কারণিক প্রভাব নয়, দিকনির্দেশক স্পেসিফিকেশন হিসেবে বিবেচনা করেন ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]])।
 
 গ্রহণ ইচ্ছা অনুসরণ করে; উদ্বেগ পরে কাজ করে। [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] দেখেছেন যে [[anxiety-and-stress|এআই উদ্বেগ]] ইচ্ছার সাথে সম্পর্কহীন (β = 0.056, p = 0.123), কিন্তু তিনটি আচরণের ক্ষেত্রেই নেতিবাচক, সবচেয়ে বেশি আউটপুট প্রয়োগে (β = −0.247), এমন একটি মডেলে যেখানে উপযোগিতা এগিয়ে ছিল এবং প্রাপ্তবয়স্কদের প্রত্যাশা সামর্থ্যকে ছাড়িয়ে গেছে। পরিমাপও pilot-মানের: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] 93 শিক্ষার্থীর ওপর 19-আইটেমের মনোভাব স্কেল থেকে তিনটি ফ্যাক্টর ধরে রেখেছেন, কোনো confirmatory মডেল ছাড়াই।
 

@@ -12,7 +12,7 @@ confidence: medium
 connected_concepts: [ai-literacy, information-and-media-literacy, libraries, evaluative-judgment, critical-thinking, academic-integrity, human-in-the-loop-ai, human-ai-collaboration, recommender-systems-and-learning-paths, knowledge-graph, scaffolding, inquiry-based-learning, research-methods-aied, higher-ed, learners]
 connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, genai-academic-search-workshop, maybee-disruptive-partnerships-sap-2025, aarc-ai-research-competency-2026, pearls-epistemic-verification-2026, hingle-collaborative-ai-literacy-2025, ithaka-sr-ai-skills-college-graduates-2026, bird-multimodal-educational-literature-2026, cognitive-offloading-llm-synthesis-writing, citation-errors-hallucinations-computing-education-2026]
 translation_of: concepts/librarians
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,12 +21,14 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:20:52-05:00"
-updated: "2026-12-01T22:20:52-05:00"
+updated: "2026-12-10T21:41:58-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
 > **Bibliotekarze (Librarians)** — bibliotekarze i specjaliści informacji, którzy uczą kompetencji informacyjnych, prowadzą konsultacje badawcze, budują kolekcje i systemy odkrywania oraz coraz częściej stoją jako ludzki odpowiednik narzędzi SI do wyszukiwania i rekomendacji. W badaniach pojawiają się jako osoby, które zajmują się pytaniem o wiarygodność, którego model nie potrafi rozstrzygnąć — czy patent, norma techniczna albo raport branżowy zasługuje na zaufanie — oraz jako partnerzy we współprojektowaniu kursów i polityk. Ich miejsce w [[ai-education|SI w edukacji]] jest więc podwójne: jako edukatorzy uczący oceny źródeł i strategii wyszukiwania oraz jako [[human-in-the-loop-ai|warstwa ludzka]] wewnątrz systemów zbudowanych wokół wyszukiwania opartego na SI.
+
+Dobór tekstu to ta część pracy, w której narzędzie już istnieje. Interfejs Birda działający bez kodowania łączy dostrojony transformer z cechami lingwistyki obliczeniowej, by dla wklejonego tekstu zwracać etap kształcenia (Key Stage), wiek czytelniczy i uszeregowane słownictwo, osiągając F1 = 0.996, podczas gdy żadna pojedyncza rodzina modeli nie była blisko ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Pytania do rozważenia
 
@@ -55,7 +57,7 @@ Napięcie tnie w obie strony. Przypadki, z którymi SI radziła sobie najgorzej,
 
 ## Współprojektowanie, partnerstwo i kto płaci za weryfikację
 
-Bibliotekarze pojawiają się też jako współprojektanci, a nie usługodawcy. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand i Fundator]] dokumentują Partners for Algorithmic Literacy na Purdue — sześciotygodniową społeczność uczącą się studentów i kadry, prowadzoną przez bibliotekarzy akademickich, w której studenci pierwszego stopnia i kadra wspólnie tworzą kursowe [[educational-policy-ai|polityki]] dotyczące SI oraz [[group-work|projekty grupowe]] zintegrowane z SI. Autorzy ujmują to jako alternatywę dla deficytowych narracji o [[ai-misuse-learning-harm|nadużywaniu SI przez studentów]], a refleksje studentów z programu SPIRaL pokazują kompetencje informacyjne uczone się na nowo: uczestnicy początkowo utożsamiali je z oceną źródeł, a potem przesuwali się ku czytaniu ich jako wielowarstwowej praktyki naukowej związanej z [[agency|sprawczością]]. To przesunięcie — od sprawdzania źródeł do osądzania produkcji wiedzy — jest tym, które bibliotekarz jest usytuowany wytwarzać.
+Bibliotekarze pojawiają się też jako współprojektanci, a nie usługodawcy. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand i Fundator]] dokumentują Partners for Algorithmic Literacy na Purdue — sześciotygodniową społeczność uczącą się studentów i kadry, prowadzoną przez bibliotekarzy akademickich, w której [[undergraduate-education|studenci pierwszego stopnia]] i kadra wspólnie tworzą kursowe [[educational-policy-ai|polityki]] dotyczące SI oraz [[group-work|projekty grupowe]] zintegrowane z SI. Autorzy ujmują to jako alternatywę dla deficytowych narracji o [[ai-misuse-learning-harm|nadużywaniu SI przez studentów]], a refleksje studentów z programu SPIRaL pokazują kompetencje informacyjne uczone się na nowo: uczestnicy początkowo utożsamiali je z oceną źródeł, a potem przesuwali się ku czytaniu ich jako wielowarstwowej praktyki naukowej związanej z [[agency|sprawczością]]. To przesunięcie — od sprawdzania źródeł do osądzania produkcji wiedzy — jest tym, które bibliotekarz jest usytuowany wytwarzać.
 
 Dwa dalsze wątki wyznaczają granice roli. [[pearls-epistemic-verification-2026|Rama PEARLS]] wymienia dostęp, prawowitość i źródło wśród sześciu wymiarów weryfikacji i zauważa, że weryfikacja pochłania dostęp do baz danych, język dyscypliny, a czasem płatne narzędzia — więc uczący się z mniejszymi zasobami ponoszą większy ciężar udowodnienia odpowiedzialnego użycia, a bibliotekarze są wymieniani wśród stron, których wymaga współprojektowanie. [[aarc-ai-research-competency-2026|Rama AARC]] czyni cel dydaktyczny wyraźnym: weryfikuj, cytuj i reflektuj jako powracające zobowiązania, oceniane przez proces badawczy — w tym wykrywanie fabrykacji i stronniczości — a nie przez produkt. [[hingle-collaborative-ai-literacy-2025|Przegląd Hingle i Johri]] pokazuje, że te same projekty, których biblioteki już używają, przenoszą się dalej: korzyści pracy grupowej dla kompetencji informacyjnych uogólniają się na uczenie [[ai-literacy|kompetencji w zakresie SI]], także z [[agentic-ai|agentami SI]] jako partnerami.
 

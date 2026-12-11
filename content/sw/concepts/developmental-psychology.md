@@ -1,7 +1,7 @@
 ---
 title: "Saikolojia ya Maendeleo"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-10T22:36:05-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -9,7 +9,7 @@ methods: [research-methods-aied]
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026]
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ ai_assist:
 
 Saikolojia ya maendeleo inakaa chini ya dhana kadhaa jirani bila kuwa moja yao. [[cognitive-psychology|Saikolojia ya kiakili]] inaeleza utaratibu (kumbukumbu ya kazi, mzigo, upendeleo, ukumbusho) lakini haisemi chochote kuhusu jinsi utaratibu huo unavyobadilika kwa umri. [[early-childhood-elementary-ai-education|Elimu ya watoto wadogo]] ni ukurasa wa ngazi: unashughulikia shule ya awali na elimu ya msingi kama miktadha, na kidokezo chake cha wigo kinasema wazi kwamba masuala yake ni mahususi kimaendeleo bila kutoa maelezo ya maendeleo. [[parents-and-families|Wazazi na familia]] unashughulikia nyumbani kama muktadha. Hakuna kati yao inayochukulia maendeleo yenyewe kama mfumo wa maelezo: sababu ubunifu unaofaa kikundi kimoja cha umri unashindwa katika kingine, na sababu madai kuhusu athari za muda mrefu kwenye akili inayokua ni magumu sana kutolewa.
 
-Mfumo huo ni muhimu zaidi katika elimu ya AI kuliko katika fani nyingi, kwa sababu zana za AI kwa kawaida hupimwa kwa watu wazima na kisha kutumwa chini. Chatbot iliyojaribiwa na wanafunzi wa shahada ya kwanza inamfikia mtoto wa miaka 12 kupitia leseni ya shule; programu ya kuzalisha hadithi iliyoundwa kwa wasomaji wa mwanzo inafika madarasa; vichezeo vya AI vinaingia kwenye mchezo kabla ya mtu yeyote kuuliza vinafanya nini kwa mchezo. Mapitio yanaendelea kufikia hitimisho lile lile kutoka pande tofauti: ushahidi wa maendeleo ni mwembamba, utaratibu unawezekana, na mwongozo unaandikwa mbele ya utafiti.
+Mfumo huo ni muhimu zaidi katika elimu ya AI kuliko katika fani nyingi, kwa sababu zana za AI kwa kawaida hupimwa kwa watu wazima na kisha kutumwa chini. Chatbot iliyojaribiwa na [[undergraduate-education|wanafunzi wa shahada ya kwanza]] inamfikia mtoto wa miaka 12 kupitia leseni ya shule; programu ya kuzalisha hadithi iliyoundwa kwa wasomaji wa mwanzo inafika madarasa; vichezeo vya AI vinaingia kwenye mchezo kabla ya mtu yeyote kuuliza vinafanya nini kwa mchezo. Mapitio yanaendelea kufikia hitimisho lile lile kutoka pande tofauti: ushahidi wa maendeleo ni mwembamba, utaratibu unawezekana, na mwongozo unaandikwa mbele ya utafiti.
 
 ## Hatua na uwezo kama vikwazo vya ubunifu
 
@@ -49,6 +49,8 @@ Hatari katika mipango yote kama hiyo ni kwamba makundi yanakuwa vibadala vibaya.
 ## Kazi za utendaji kama dhana inayotumika
 
 Pale ushahidi unapokuwa mahususi kuhusu utaratibu, kwa kawaida unaishia kwenye kazi za utendaji: michakato inayopanga, kuzuia, kubadilisha na kushikilia taarifa kwa muda wa kutosha kuitumia. Swali la maendeleo ni ipi ya hizo ambayo zana fulani inasaidia, na kama msaada huo unadumu zaidi ya zana. Utenganishaji wa Vasileiou na wenzake wa fidia, ngazi za msaada na maendeleo ndio tamko lililo wazi zaidi la tofauti hiyo, na maelezo ya Klarin kuhusu utegemezi wa vijana yanataja namna ya kushindwa: uwezo unaoondolewa bado unakua. Dhana hiyo, upimaji wake na ushahidi wa utegemezi sasa vina ukurasa wao, [[executive-function|kazi za utendaji]].
+
+Kama chatbot inakuza uwezo au inaunga mkono tu bado hakujatatuliwa kwa kiasi kikubwa: kati ya tafiti ambazo mapitio moja yalibakiza kuhusu mafunzo ya kazi za utendaji kwa chatbot, karibu zote zilipima mafanikio mara moja au kwenye kazi iliyofunzwa, na ufuatiliaji mrefu zaidi ambao wowote ulifanya ulikuwa mwezi mmoja ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). Mafanikio yaliyopimwa mwishoni mwa mafunzo hayawezi kutenganisha uwezo uliokuzwa na utendaji ulioungwa mkono vizuri.
 
 ## Ujana kama kisa tofauti
 

@@ -1,7 +1,7 @@
 ---
 title: Automatisiertes Assessment
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-10T17:46:14-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -13,7 +13,7 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: concepts/automated-assessment
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,7 @@ Ein eigener Denkmodus des Modells ist ein zweiter Konfigurationshebel: Bei 32 an
 - **HITL-Bewertung für ein groß angelegtes nationales Schreib-Assessment (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] skalieren promptbasierte [[llm|Große Sprachmodelle]]-Bewertung auf eine echte folgenreiche spanische Schreibprüfung (etwa 5.000–6.000 Antworten pro Jahr) und erreichen 60–80% Itemgenauigkeit und über 90% Ausgabekonsistenz über eine 15-items analytische Rubrik hinweg, wobei ein deterministischer NLP-Prüfer das LLM beim Rechtschreibitem ersetzt (100% Konsistenz). Ihr charakteristischer Beitrag ist entscheidungsorientierte Validierung über modellzentrierte Metriken: Der systematische Unterbenotungs-Bias der KI, über [[item-response-theory|IRT]]-und-Bookmark in Kompetenzstufen konvertiert, erzeugt Durchgefallen-/Bestanden-Diskrepanzen in 15,3–16,5% der Fälle –, die alle durch den [[human-in-the-loop-ai|Human-in-the-Loop]]-Arbeitsablauf zur Expertenprüfung geleitet werden, wodurch die einer vollen menschlichen Bewertung bedürfenden Antworten um mindestens 50% sinken, während die Entscheidungsqualität erhalten bleibt. Das verankert hybrides Benoten im operativen Assessment statt in Proof-of-Concept-Datensätzen.
 - **Übereinstimmung pro Dimension zeigt, wo ein Beurteiler Veränderung nicht erkennen kann:** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0 (Hasan et al., 2026)]] validierte einen LLM-Judge gegen den Konsens aller menschlichen Bewertungsquellen – standardisierte Patienten und Dritte – an einer dreidimensionalen Rubrik klinischer Kommunikation und erreichte allein aus Transkripten Pearson 0,759 und ICC(A,1) 0,746, innerhalb der Streuung der einzelnen menschlichen Beurteilenden statt außerhalb. Seine schwächste Dimension war Be Explicit (Korrelationen von 0,414–0,598 über Kandidaten-Judges), und das war auch die einzige Dimension, deren Scores sich über die zwei Begegnungen hinweg nicht messbar bewegten (Δ = 0,014, p = 0,1204) –, daher kann Übereinstimmung pro Dimension vorab anzeigen, bei welchen Dimensionen ein automatisierter Beurteiler keine Verbesserung zeigen kann.
 - **Nur-Transkript-Benotung kann ebenfalls scheitern.** Gegen die oben berichtete Übereinstimmung der Transkripte fanden [[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo et al. (2026)]] das Gegenteil: Ein LLM benotete die präoperativen Visiten von 28 Anästhesistinnen und Anästhesisten in Weiterbildung allein anhand von Transkripten und stimmte mit Expertinnen und Experten bei einer Intraklassen-Korrelation von 0,36 für PGY-1 und −0,46 für PGY-3 überein, mit weiten Übereinstimmungsgrenzen.
+- **Extraktions- und Benotungsfehler müssen getrennt abgerechnet werden.** Drei multimodale Modelle benoteten 48 handgeschriebene Programmierlösungen direkt und stimmten gut mit der Lehrkraft überein. Eine zweistufige Pipeline, die zunächst die Handschrift als Text extrahierte, stimmte nur mäßig überein: 13 Prozent der Antworten waren nach der Extraktion leer oder der falschen Teilfrage zugeordnet, und der Ausschluss dieser Fehler hob ihre absolute Übereinstimmung von 0,56 auf 0,92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury et al., 2026]]). Die praktische Lehre ist, dass eine einzelne Benotungsgenauigkeitszahl verbirgt, welche Stufe versagt hat, und dass Uneinigkeit zwischen unabhängigen Pipelines die betroffenen Lösungen an einen Menschen weiterleiten kann.
 
 ### Konfidenzbewusstes Assessment
 

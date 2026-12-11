@@ -1,7 +1,7 @@
 ---
 title: "Giảng dạy (Teaching)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T13:00:45-05:00"
+updated: "2026-12-10T22:57:49-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 connected_podcasts: [teacher-role-curator-of-learning]
 connected_videos: [redefining-educator-roles]
 translation_of: "concepts/teacher-role"
-source_updated: "2026-11-30T16:45:42-05:00"
+source_updated: "2026-12-08T02:36:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Vì thế, việc khuyến khích có ý nghĩa nhất ở nơi việc dùng bá
 
 Người nhạc trưởng là hình ảnh chính xác hơn người độc tấu. [[chen-future-faculty-development-ai-2027|Chen và cộng sự (2026)]] mô tả một giáo viên phối hợp chuyên môn thay vì tự cung cấp toàn bộ chuyên môn, bởi trong một khóa học lớn nhiều lớp, một hai đồng nghiệp có thể thiết kế lại nhiệm vụ và [[rubrics|rubric]] trong khi những người khác đảm nhận kiến trúc học tập, đánh giá công cụ hoặc thu thập bằng chứng. Cách phân phối đó đi kèm một mức sàn: mọi thành viên trong nhóm vẫn giữ năng lực kỹ thuật và đạo đức nền tảng, nên vai trò này được chỉ huy chứ không bị thuê ngoài.
 
+Vai trò đại diện đôi khi theo nghĩa đen. Trong 19 lớp tiểu học Brazil, học sinh giữ giấy bút trong khi giáo viên chụp ảnh bài làm của các em cho một hệ thống AI, và mức tăng học tập bắt nguồn từ một buổi tập huấn duy nhất chứ không từ hệ thống ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues và cộng sự, 2026]]).
+
 ### Những vai trò giáo viên đang tiến hóa và mang tính phê phán
 
 Các công trình gần đây mở rộng ẩn dụ điều phối thành những khái niệm hóa vai trò phong phú hơn:
@@ -105,6 +107,8 @@ Các công trình gần đây mở rộng ẩn dụ điều phối thành nhữn
 
 - **Người dịch chuyển quản trị thành các điều kiện lớp học.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz và Torrez Meruvia (2026)]] tổng hợp 137 nguồn thành một vai trò *lãnh đạo triết học* với ba pha: phán đoán đạo đức trước khi dùng, hướng dẫn sư phạm trong khi dùng, và chuyển dịch chính sách. Ở đây giáo viên chuyển hóa hướng dẫn siêu quốc gia — quyền riêng tư, minh bạch, trách nhiệm giải trình — thành các điều kiện prompt, điều kiện đánh giá và những lời từ chối mà học sinh có thể thấy đang được thực thi. Ví dụ minh họa của tổng quan giữ thông tin nhận dạng cá nhân ra khỏi prompt và làm cho việc mô phỏng trở nên tường minh thay vì chỉ được công bố. Vai trò này được lập luận chứ không được đo lường: tổng quan không báo cáo phép kiểm nào về việc liệu lãnh đạo triết học có thay đổi thực hành hay không.
 
+- **Lãnh đạo đồng nghiệp, không chỉ điều phối hoạt động lớp học.** Một nghiên cứu phát triển thang đo năm 2026 định nghĩa lãnh đạo AI của giảng viên đại học là ảnh hưởng nghề nghiệp đến cách sinh viên, đồng nghiệp, nhóm học thuật và thể chế hiểu, tiếp nhận và quản trị AI, và kiểm định bốn lĩnh vực: định hướng chiến lược, hướng dẫn thực hành học thuật, xây dựng năng lực, và quản trị có trách nhiệm ([[xie-teacher-ai-leadership-scale-2026|Xie, Phumpatrakom và Lu, 2026]]). Thang 30 mục khớp một mô hình bốn yếu tố tương quan trong một mẫu khẳng định riêng và cho thấy bất biến giới tính nghiêm ngặt, nhưng mọi mục đều là tự báo cáo về thực hành được cảm nhận và không có tiêu chí ngoài nào được áp dụng. Sự phân biệt quan trọng với vai trò: một giáo viên có thể điều phối AI tốt trong một lớp mà vẫn ít ảnh hưởng đến thực hành đánh giá của đồng nghiệp hay quy định công bố của thể chế.
+
 Những vai trò này nối công việc của giáo viên với [[distributed-cognition|nhận thức phân tán]], [[situated-learning|học tập tình huống]], [[embodied-learning|học tập nhập thân]] và [[critical-pedagogy|sư phạm phê phán]], đồng thời tái định hình giáo viên như một nhà thiết kế và người dẫn dắt đạo đức của [[sociocultural-learning|học tập qua trung giới]] bằng AI chứ không chỉ là người dùng.
 
 - **Các quyết định được AI hỗ trợ tập trung ở nơi có dữ liệu hành vi.** [[ai-supported-lecturer-decision-making-2026|Köroğlu và cộng sự (2026)]] tổng quan 27 nghiên cứu thực nghiệm (2016–2025) và xác định tám loại quyết định của người giảng dạy, thấy hỗ trợ AI tập trung vào các quyết định giảng dạy, [[feedback|phản hồi]] và [[assessment|đánh giá]] trong khi các quyết định về chương trình, môi trường học tập, cảm xúc, đạo đức và hành chính hiếm khi được hỗ trợ. Bảng điều khiển [[learning-analytics|phân tích học tập]] là hệ thống phổ biến nhất, xử lý dữ liệu văn bản và nhật ký thành các chỉ báo hành vi về hiệu suất và mức độ tham gia; dữ liệu [[multimodal|đa phương thức]] và dựa trên tương tác, các hệ thống tác tử và các kết quả nhận thức, siêu nhận thức, [[motivation|động lực]] và cảm xúc đều tương đối hiếm trong các nghiên cứu được tổng quan. Cách đọc thực tiễn cho người giảng dạy là không gian quyết định mà một công cụ AI mở ra bị giới hạn bởi dữ liệu nó hiển thị, nên việc chọn công cụ cũng là lựa chọn về việc những quyết định giảng dạy nào đang được cung cấp nguồn lực.
@@ -112,6 +116,10 @@ Những vai trò này nối công việc của giáo viên với [[distributed-c
 Sự thay thế bị từ chối bởi mọi nhóm được hỏi, và điều được coi là có thể ủy thác thì hẹp. Trên 20 người tham gia gồm nhà giáo dục, sinh viên và nhà phát triển giáo dục, công nghệ được định khung như hỗ trợ chứ không phải thay thế: phần duy nhất của vai trò mà người tham gia sẵn sàng trao đi là truyền đạt thông tin, trong khi phán đoán, chẩn đoán và trách nhiệm giải trình được mô tả là đang mở rộng chứ không thu hẹp ([[krebs-educator-roles-higher-education-interviews-2026|Krebs và cộng sự, 2026]]). Căng thẳng trong tường thuật đó nằm ngay bên trong nó: chính những người tham gia ấy mô tả vai trò vừa đang lớn lên vừa khó giới hạn hơn, điều không khớp với câu chuyện thay thế cũng không khớp với một câu chuyện bổ sung giản đơn.
 
 Hai năm theo dõi 74 giáo viên [[k-12|K-12]] trong một cộng đồng học tập nghề nghiệp tập trung vào AI cho thấy giới hạn của sự chuyển dịch vai trò: 67 người chưa tích hợp AI ở lần phỏng vấn đầu, và đến lần thứ ba vẫn còn 39 người chỉ dùng nó để tự động hóa các nhiệm vụ thường nhật, so với 35 người làm việc ở chất lượng cao. Điều bị bào mòn là phán đoán và mối quan hệ quanh nó. 82% nói rằng đầu ra của AI ghi đè hoặc đặt dấu hỏi lên phán đoán nghề nghiệp của họ, và 82% mô tả việc học sinh hỏi AI trước và giáo viên trở thành người dự phòng — một sự giáng chức được báo cáo bởi những người tình nguyện trong một cộng đồng tập trung vào AI, chứ không phải bởi một mẫu kháng cự ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+- **Giáo viên không đến với một lập trường duy nhất:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook và Han (2027)]] phỏng vấn 30 giáo viên tại một trường đại học Úc và thấy định hướng của họ chia khoảng hai-một nghiêng về các cách dùng GenAI lấy giáo viên làm trung tâm trong đánh giá: bảo vệ đánh giá khỏi lạm dụng, tiết kiệm thời gian chuẩn bị, hoặc né tránh. Lời khuyên tiếp nhận giả định một lập trường sẵn lòng duy nhất chỉ nói với khoảng một phần ba khán phòng.
+
+Một chẩn đoán có thể được xây để chờ giáo viên phản biện: ETQ-AI ghép mỗi mục trong 50 hiểu lầm của nó với một lớp đối thoại mang bằng chứng phân tích tổng hợp, để phán đoán của giáo viên chứ không phải phán quyết của AI giải quyết mục đó ([[etq-ai-conversational-teacher-training-2026|Miranda và Calvani, 2026]]).
 
 ## Cách người giảng dạy nên thích ứng thực hành dạy học của mình với AI
 
@@ -129,7 +137,7 @@ Bằng chứng hội tụ về một tập hợp những thích ứng cụ thể
 
 **Lập kế hoạch cho phương tiện truyền đạt.** Thích ứng không trung tính về phương tiện: [[online-teaching-and-learning|giảng dạy trực tuyến]] với AI nhân lên cả cơ hội ([[personalized-learning|cá nhân hóa]] có thể mở rộng, hỗ trợ luôn sẵn) và rủi ro (liêm chính, giảm tải nhận thức). Hãy thiết kế lớp bọc AI một cách có chủ đích trong môi trường trực tuyến cũng như trực tiếp.([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas và cộng sự, 2026]])
 
-**Trả lời theo mạch thảo luận, không phải từng bài đăng.** Sự hiện diện có thể thấy là yếu tố bên ngoài được sinh viên ghi nhận nhiều nhất trong bốn nhóm thảo luận với 26 sinh viên đại học STEM, và mẫu hình họ mô tả là một người giảng dạy thúc đẩy thảo luận, yêu cầu sinh viên phản hồi lẫn nhau, rồi trả lời muộn hơn trong tuần ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner và Nugent, 2026]]). Sự hiện diện có giới hạn ở cấp độ mạch thảo luận là đủ; trả lời từng bài đăng không phải điều giành được sự ghi nhận đó.
+**Trả lời theo mạch thảo luận, không phải từng bài đăng.** Sự hiện diện có thể thấy là yếu tố bên ngoài được sinh viên ghi nhận nhiều nhất trong bốn nhóm thảo luận với 26 [[undergraduate-education|sinh viên đại học]] STEM, và mẫu hình họ mô tả là một người giảng dạy thúc đẩy thảo luận, yêu cầu sinh viên phản hồi lẫn nhau, rồi trả lời muộn hơn trong tuần ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner và Nugent, 2026]]). Sự hiện diện có giới hạn ở cấp độ mạch thảo luận là đủ; trả lời từng bài đăng không phải điều giành được sự ghi nhận đó.
 
 **Quyết định điều gì tự động hóa và điều gì giữ cho con người.** Một khung cho giảng dạy trực tuyến qua trung giới AI coi sự hiện diện xã hội là một tiêu chí thiết kế chứ không phải một kết quả: ba rủi ro — tự động hóa nhiệm vụ lấn át sự tham gia, sự đồng cảm suy giảm, và xu hướng nghiêng về những quyết định do hiệu quả dẫn dắt — củng cố lẫn nhau, và một vòng lặp năm bước đánh giá–nhận diện–điều chỉnh–thử nghiệm–tinh chỉnh biến điều đó thành thường lệ. Trách nhiệm gia tăng của người giảng dạy là phán đoán công việc quan hệ nào một công cụ có thể đảm nhận và công việc nào cần một con người ([[dyer-social-presence-literacy-ai-2026|Dyer và cộng sự, 2026]]).
 

@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Accessibilità
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:00:36-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -90,4 +90,4 @@ Un video con sottotitoli accurati e una trascrizione correttamente etichettata �
 - **"Una funzionalità di accessibilità che sembra peggiore è peggiore."** Le sovrapposizioni a strisce **hanno degradato l'estrazione più di ogni altra cosa (+35,9% di errore sui caratteri, +38,3% di errore sulle parole)**, eppure **quattro esperti di tipografia e design hanno giudicato leggibili le strisce verticali**, mentre i motivi diagonali fallivano. La leggibilità per la macchina e la leggibilità per la persona sono misurazioni separate, e ottimizzare l'una può danneggiare l'altra. Le affermazioni sull'accessibilità devono dire a quale lettore si rivolgono.
 - **"Accessibilità significa accomodamento."** Una revisione di scoping di **40 studi** sulle tecnologie assistive digitali per studenti neurodivergenti ha trovato che **28 rendevano una diagnosi formale una condizione di partecipazione**. È un modello vincolato alla diagnosi, ed esclude ogni discente che ha bisogni ma nessuna etichetta — l'opposto della progettazione universale.
 - **"Gli effetti medi chiudono la questione."** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]] meta-analizzano **29 studi** e trovano un effetto positivo medio, che è reale e insieme non dice nulla su quale strumento serva a quale bisogno. La media tra interventi eterogenei non è una raccomandazione.
-- **"Velocità e immediatezza sono comodità."** In uno studio di caso qualitativo su **21 studenti universitari ipovedenti** in tre università palestinesi, i discenti inquadravano l'immediatezza come un **requisito fondante di accessibilità, non una comodità**. Ciò che dall'esterno sembra una gentilezza è una precondizione per la partecipazione.
+- **"Velocità e immediatezza sono comodità."** In uno studio di caso qualitativo su **21 [[undergraduate-education|studenti universitari]] ipovedenti** in tre università palestinesi, i discenti inquadravano l'immediatezza come un **requisito fondante di accessibilità, non una comodità**. Ciò che dall'esterno sembra una gentilezza è una precondizione per la partecipazione.

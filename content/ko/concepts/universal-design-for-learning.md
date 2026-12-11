@@ -1,7 +1,7 @@
 ---
 title: 보편적 학습 설계
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:52:55-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -48,10 +48,13 @@ UDL은 학습자 다양성이 예외가 아니라 규범이라는 통찰 위에 
 - **참여의 다양한 수단** — 학습의 "왜": 흥미를 자극하고 유지하는 다양한 방식, 관련성과의 연결, 그리고 [[self-regulated-learning|자기 조절]] 지원.
 - **표상의 다양한 수단** — 학습의 "무엇": 모든 학습자가 지각하고 이해할 수 있도록 정보를 다양한 형식(텍스트, 오디오, 시각, 상호작용)으로 제시하는 것.
 - **행동과 표현의 다양한 수단** — 학습의 "어떻게": 학습자가 자신이 아는 것을 보여 줄 다양한 방식(쓰기, 말하기, 만들기, 공연하기)을 제공하는 것.
+- **세 수단은 같은 비율로 실현되지 않으며, 가장 덜 실현된 수단이 판단하기 가장 어렵습니다.** 평가자 여섯 명이 지적 장애가 있는 학생을 위한 2년제 고등교육 프로그램을 UDL 지침에서 각색한 지표 26개에 비추어 평정했습니다. 표상은 5개 지표 가운데 평균 4.50개가 완전히 충족되어(90.0%) 행동과 표현의 11개 가운데 6.50개(59.1%)와 대비되었고, 후자에서는 평정의 19.7%가 표시되었으며 우연 보정 일치도가 .78에서 .38로 떨어졌습니다([[marino-udl-alignment-intellectual-disability-2026|Marino et al., 2026]]). 가장 낮게 평정된 지표는 학생 주도의 목표 설정, 진도에 대한 자기 점검, 지원의 점진적 철회였습니다. 이 평정들은 효과가 아니라 정렬을 측정하며, 평가자 여섯 명은 모두 프로그램 내부자였고 그중 세 명은 공저자였습니다.
 
 ### AI 시대의 UDL
 
-[[generative-ai|생성 AI]]는 UDL에 새로운 기회와 새로운 위험을 함께 만듭니다. AI는 표상을 개인화하고 대안적 경로를 제공하여 [[personalized-learning|개인화 학습]]과 접근성을 뒷받침할 수 있습니다. 하지만 AI는 편향을 인코딩하고, 지배적인 의사소통 방식을 전제하며, 학습자 행위성을 줄일 경우 참여 원칙을 약화시킬 수 있습니다. [[research-methods-aied|연구]]와 [[ai-misuse-learning-harm|aI의 오용과 학습에 대한 해]] 및 형평성에 관한 연구는 AI 도구가 포용적 원칙으로 설계되지 않으면 [[equity-in-ai-education|형평성]] 격차를 재생산한다는 것을 보여 줍니다. 따라서 UDL은 AI가 어떻게 배치되는지와, AI 리터러시와 평가가 학습자 다양성에 걸쳐 공정하도록 어떻게 설계되는지를 함께 알려 줍니다.
+[[generative-ai|생성 AI]]는 UDL에 새로운 기회와 새로운 위험을 함께 만듭니다. AI는 표상을 개인화하고 대안적 경로를 제공하여 [[personalized-learning|개인화 학습]]과 접근성을 뒷받침할 수 있습니다. 하지만 AI는 편향을 인코딩하고, 지배적인 의사소통 방식을 전제하며, 학습자 행위성을 줄일 경우 참여 원칙을 약화시킬 수 있습니다. [[research-methods-aied|연구]]와 [[ai-misuse-learning-harm|AI 오용과 학습 피해]] 및 형평성에 관한 연구는 AI 도구가 포용적 원칙으로 설계되지 않으면 [[equity-in-ai-education|형평성]] 격차를 재생산한다는 것을 보여 줍니다. 따라서 UDL은 AI가 어떻게 배치되는지와, AI 리터러시와 평가가 학습자 다양성에 걸쳐 공정하도록 어떻게 설계되는지를 함께 알려 줍니다.
+
+**시점은 전달의 세부 사항이 아니라 접근성의 속성입니다.** 예비 교사 네 명이 느린 학습자와의 영어 연습을 위해 제미나이 에이전트를 [[educational-robotics|라즈베리 파이 5 로봇]]에 올려 보고, 내용보다 속도가 참여를 먼저 결정한다는 것을 발견했습니다. 응답이 너무 빠르거나 후속 질문이 곧바로 이어지면 대화가 끝납니다. 이들은 또한 UDL을 스스로 고안하기보다 주어진 틀 안에서 실행했습니다. 간단한 어휘, 짧은 응답, 반복, 격려하는 피드백, 음성 옵션을 아우르는 UDL 지향 시스템 프롬프트 참조 자료에서 출발한 것으로, 이는 독자적 설계보다 맥락적 적응이라는 주장을 뒷받침합니다([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee and Kim, 2026]]).
 
 설계에 의한 형평성(equity-by-design)은 이 입장을 구현하는 구체적인 방법 가운데 하나입니다. Wenzel, Geiger, Liening(2026)은 사업 [[simulation|모의]] 게임에서 AI [[conversational-ai|대화형 에이전트]]를 위한 CAIS-GBL 프레임워크를 보편적 학습 설계와 조화되는 명시적인 **equity-by-design** 접근법에 근거 지으며, 인지적, [[motivation|동기적]], [[affective-computing|정서적]], [[sociocultural-learning|사회문화적]] 참여에 걸친 메타 요구사항을 도출합니다. 그 설계 원칙과 특징들은 강점, 도전, 흥미에서의 개별 학습자 차이를 다루는 것을 목표로 합니다. 이것은 적응적이고 AI 지원되는 [[game-based-learning|게임 기반 학습]]의 설계에 UDL 원칙을 적용한 구체적인 사례입니다. 도구는 세 가지 UDL 원칙 모두를 섬기면서도 강사의 결정 폭을 좁힐 수 있습니다. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]]는 그런 이유로 도구를 UDL 원칙에 대응시키는 것이 필요하지만 충분하지는 않다고 주장하며, 그 점검 항목으로 연례 탈전문직화 감사와 공급자 의존 등록부를 제안합니다.
 
@@ -68,7 +71,7 @@ UDL은 "학습자를 고치는 것"을 "설계를 고치는 것"으로 바꿉니
 **참여 — 동기를 자극하고 유지하는 여러 방법을 제공하라.**
 - 학습자가 어떻게 참여할지 선택하게 하라: 문제 기반, 게임 기반, 토론, 혹은 자기 속도 옵션.
 - AI를 사용하여 관련성을 표면화하라. 단일한 범용 과업이 아니라 개인화된 예시, 실제 세상과의 연결, 혹은 주제 선택권을 제공하라.
-- *사례:* 한 강의는 AI를 사용하여 서로 다른 학습자 흥미(비즈니스, 건강, 예술)와 연결된 다양한 풀이된 예시를 생성하고, 학생들이 자신을 동기부여하는 맥락을 고르게 합니다.
+- *사례:* 한 강의는 AI를 사용하여 서로 다른 학습자 흥미(비즈니스, 건강, 예술)와 연결된 다양한 [[worked-examples|풀이된 예시]]를 생성하고, 학생들이 자신을 동기부여하는 맥락을 고르게 합니다.
 
 **표상 — 정보를 여러 형식으로 제시하라.**
 - 같은 내용을 텍스트, 오디오, 영상, 상호작용으로 제공하라. AI는 자막, 전사록, 요약, 그리고 다른 읽기 수준의 대안적 설명을 자동 생성할 수 있습니다.

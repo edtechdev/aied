@@ -1,7 +1,7 @@
 ---
 title: グローバル・サウス
 created: "2026-10-10T22:31:13-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:19:57-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
+connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
 connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
@@ -59,13 +59,15 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **制度的な統合と構造的な不平等：** [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al.（2026）]]の45のナイジェリアの大学（連邦/州/私立）の比較的な内容分析は、AIの統合が統治の形態ではなく、制度の歴史と地理的な位置によって予測されること、そして国際的なつながりと産業界のネットワークのつながりが互いを強め合うこと（r = 0.74）を見出しました。したがってよくつながった制度は有利を積み重ね、他の制度はさらに遅れます。それは[[digital-divide|デジタル的な不平等]]を、学習者の水準だけでなく、[[higher-ed|高等教育]]の制度自身の構造的な能力にも位置づけます。
 - **構造的な制約の下でのデジタルな媒介としての[[educational-development|学術的な発達]]：** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]]は、二つの南アフリカの歴史的に不利な立場の制度にわたる12人の学術的な発達を担う者と学習の設計者にインタビューし、グローバル・サウスの文献がしばしば曖昧にする分析的な線を引きます。すなわち、**デジタル的な不平等**は分配的なもので、原理上は再分配とアクセスを通じて答えられる一方、**アルゴリズム的な植民地性**は認識論的なもので、完全なアクセスの下でも保たれます。なぜならそれはシステムが何を符号化し、誰の知識を中心に置くかに内在するからです。その二つは絡み合っていますが、異なる応答を要求し、制度は二重に位置づけられています — インフラの不足によって排除され、そして含まれるときには、他の知識と規範を符号化する輸入されたシステムによって従属させられます。制度的なAIの修辞（「実践というより成果」）は、指導の物質的な現実と緩く結びついて届いたため、発達を担う者たちは、世界のデジタル変革の言説を文脈的に実行可能な実践に翻訳しました。すなわち、仲間の場で道具を試し意図的に「壊す」こと、技能よりも判断を貫くこと、そしてまだ獲得しつつある専門性を投影することの情動的な費用を引き受けることです。
 - **認識論的な周辺化：** [[genai-minoritized-knowledges-disability|Tali-Otmani]]は、西洋中心の訓練データが非西洋的で障害を中心に据えた知識を周辺化すると論じ、グローバル・サウスの懸念を[[equity-in-ai-education|公平性]]と[[culturally-relevant-pedagogy|文化的に関連する教育学]]につなげます。
-- **グローバル・サウスにおける障害と[[inclusive-learning|包摂]]：** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026）]] — 三つのパレスチナの大学にわたる21人の視覚障害のある学部生についての[[qualitative-research|質的な]]事例研究 — は、生成AIが[[inclusive-learning|障害のある学習者]]にとってデジタル的なもの、地理的なもの、そして社会経済的な隔たりを橋渡けし、[[technology-acceptance-model|技術受容]]の研究を、[[usability-research|使いやすさ]]、手頃さ、そして[[accessibility|アクセシビリティ]]が互いを強め合う障害の文脈にまで広げることを見出しました。
+- **グローバル・サウスにおける障害と[[inclusive-learning|包摂]]：** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026）]] — 三つのパレスチナの大学にわたる21人の視覚障害のある[[undergraduate-education|学部生]]についての[[qualitative-research|質的な]]事例研究 — は、生成AIが[[inclusive-learning|障害のある学習者]]にとってデジタル的なもの、地理的なもの、そして社会経済的な隔たりを橋渡けし、[[technology-acceptance-model|技術受容]]の研究を、[[usability-research|使いやすさ]]、手頃さ、そして[[accessibility|アクセシビリティ]]が互いを強め合う障害の文脈にまで広げることを見出しました。
 - **資源の制約の下での地域のストレス要因を念頭に置いた設計：** BashirとAfzal（2026）は、[[culturally-aware-student-stress-chatbot-2026|Sukoon]]を、記録された不整合へのグローバル・サウスからの設計の応答として構築しました。すなわち、メンタルヘルスの[[conversational-ai|チャットボット]]は主に西洋のデータセットで訓練され圧倒的に英語圏である一方、パキスタンの学生は学問的なもの、経済的なもの、家族のもの、そして対人関係のストレス要因に同時に向き合い、恥のために[[parents-and-families|親]]、[[teacher-role|教員]]、あるいはピアに情動的な困難を打ち明けられないことが多いのです。著者らの実践上の制約は、彼らのモデルと同じくらい示唆に富んでいます。すなわち、低い資源要件のための、ホストされたAPIを通じた無料アクセスの[[open-source|オープンソース]]の[[llm|大規模言語モデル（LLM）]]、地域の大学のための軽量なFlaskの展開、「道具は利用できるがしばしば高価である」という障壁の列挙、そして有料モデルへの不平等なアクセスが一般的な依存のリスクとして掲げられていることです。彼らはまた、分類器がパキスタンの学生を代表しない公的に利用可能なデータセットで訓練されたことを指摘し、母集団についての結論を引き出す前に、地域で収集されたDASS-21のデータに取り組むことを約束しています。
 - **アフリカの高等教育からの薄く道具に固有の評価の証拠：** 2023年から2025年の間に公表された実証的な研究の[[genai-assessment-african-higher-education-review-2026|PRISMA 2020に準拠したシステマティックレビュー]]は、研究をわずか10件しか見つけられず、それらはナイジェリアと南アフリカに集中し、ほぼ例外なくChatGPTについて行われていたため、アフリカの高等教育において生成AIのために評価を作り直すことについて知られていることは、測定された[[learning-gains|学習の伸び]]ではなく、小標本で単一の制度に基づく[[self-report-measures|自己報告]]の研究に依拠しています — レビューの著者らは、自分たちの提言を確立された効果ではなく方向性として枠づけています。
 
 - **公平性はこの地域全体で最も研究が少ない次元である。** 75のグローバル・サウスの研究（2022〜2025年）のPRISMA-ScRによる[[meta-analysis-systematic-review|スコーピングレビュー]]は、公平性が五つの領域の中で最も調べられていないものの一つである一方、包摂的な教育にとってその中心的な重要性にもかかわらず、学生の述べた倫理的な立場とその行動の間に隔たりがあることを報告しました（[[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]）。
 
 - **医学教育の証拠基盤は二つの国に集中している。** 低・中所得国にわたる医学教育におけるAIのスコーピングレビューは、8,136件の記録を33件の研究に絞り込み、そのうち低所得国からのものはわずか4件で、中国とインドが最も多く寄与していました（[[ma-ai-medical-education-lmic-2026|Ma et al.（2026）]]）。著者らは、英語のみによる[[research-methods-aied|検索設計]]がこの不均衡の主な原因である可能性を指摘し、政策環境と公的投資が一貫して評価されていなかったため、国のAI採用を基準に国を順位づけすることは控えています。
+
+- **地域をまたぐ農村性：** [[rural-education|農村教育]]は、グローバル・サウスとグローバル・ノースの双方の農村の学校で繰り返し現れる、アクセス、教職員配置、複式学級の制約を扱うものであり、農村性をどちらかの同義語として扱うものではありません。
 
 ## 含意
 

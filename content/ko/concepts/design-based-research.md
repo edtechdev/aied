@@ -1,13 +1,13 @@
 ---
 title: 설계 기반 연구
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ DBR은 단일 설계가 아니라 일반적으로 다음을 포함하는 반복�
 4. **정제** — 데이터를 분석하고, 설계를 수정하며, (종종 여러 주기에 걸쳐) 반복하는 것.
 5. **이론과 산출물의 산출** — 사용 가능한 개입과 일반화 가능한 설계 원칙, 또는 검증된 모형을 함께 산출하는 것.
 
-전범적인 AIEd 사례는 [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) Model 연구]]입니다. 이 연구는 4단계 DBR 주기 — 요구 분석, 모형 설계, 인도네시아 학부생을 대상으로 한 8주간의 교실 구현, 모형 정제 — 를 실행하며, 4단계 학습 주기(문제 파악 → AI가 지원하는 [[collaborative-learning|협력적]] 탐구 → 협력적 [[problem-solving|문제 해결]] → 성찰과 발표) 위에서 반복했습니다.
+전범적인 AIEd 사례는 [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) Model 연구]]입니다. 이 연구는 4단계 DBR 주기 — 요구 분석, 모형 설계, 인도네시아 [[undergraduate-education|학부생]]을 대상으로 한 8주간의 교실 구현, 모형 정제 — 를 실행하며, 4단계 학습 주기(문제 파악 → AI가 지원하는 [[collaborative-learning|협력적]] 탐구 → 협력적 [[problem-solving|문제 해결]] → 성찰과 발표) 위에서 반복했습니다.
 
 ## DBR이 연구에 나타나는 방식
 

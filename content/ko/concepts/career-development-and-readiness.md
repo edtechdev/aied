@@ -1,14 +1,14 @@
 ---
 title: 진로 개발과 준비도
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:53:13-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [professional-training, ai-literacy, self-efficacy, motivation, anxiety-and-stress, higher-ed, student-experience, well-being, student-support-and-success]
-connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026]
+connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -55,7 +55,7 @@ AI가 직업을 변화시키면서 교육의 진로 개발에서의 역할은 �
 - **고용주는 기술 목록만이 아니라 신호에 반응합니다.** [[boyd-swan-employer-responses-genai-2026|Boyd-Swan과 Reynolds(2026)]]는 미국 채용 전문가 약 1,750명을 [[student-ai-interaction|학생의 AI 사용]]에 대한 두 가지 프레이밍에 무작위 배정한 뒤, 그 밖에는 유사한 이력서를 평가하게 했습니다. AI를 보조 도구로 프레이밍한 경우 우려는 소폭만 높아졌고 지원자에게 불이익을 주지 않았습니다. 반면 학생의 노력과 능력을 대체하는 것으로 프레이밍한 경우 면접 가능성과, 더 급격하게는 급여 협상 의향이 낮아졌으며, GPA가 높은 지원자가 더 큰 불이익을 받았습니다. 두 처치 집단 모두 대면 시험을 안심시키는 해법으로 꼽았고, 이는 준비도가 자격이 고용주가 받아들일 증거를 여전히 담고 있는지에 달려 있음을 뜻합니다.
 - **AI가 배제된 채용 심사는 업무가 요구하는 것을 더 이상 보증하지 못합니다.** 인도 공학 전공 학생과 최근 졸업생 23명과의 인터뷰에서 한 명을 제외한 모두가 AI를 배제한 배치 심사를 준비하는 데 AI를 사용했고, 졸업생들은 첫날부터 AI를 기대하는 직장을 묘사했습니다. 따라서 신호 이론에 따르면 AI의 도움으로 만든 CGPA는 더 이상 비용으로 지원자를 구분하지 못합니다([[ai-free-gates-engineering-students-india-2026|Goutham & Gu (2026)]]).
 - **인력 역량에 관한 결정으로서의 수업 정책.** [[mccorkle-aligned-genai-course-policy-2025|McCorkle(2025)]]의 설계 사례는 과제 단위에서 그 트레이드오프를 분명히 합니다. 한 학기 프로젝트의 각 단계마다 교수자가 떠오르는 [[generative-ai|GenAI]] 인력 역량(목표 설정을 위한 프롬프팅, 이미지 생성, 스크립트 작성, [[speech-and-voice-technologies|텍스트 음성 변환]] 내레이션)을 기초 기술을 평가할 필요성과 짝지어, 역량이 이기는 곳에서만 AI를 허용합니다. 이는 분리된 AI 수업을 추가하는 대신 기존 과제 안에 고용주가 가치 있게 여기는 업무 흐름 기술([[prompt-engineering|프롬프트 엔지니어링]], [[llm|LLM]] 출력 평가)을 쌓아 올리는 구체적인 방법입니다.
-- **AI가 이미 진로 준비 자체를 매개합니다.** [[loidl-chatgpt-career-development-2026|Loidl, Cao and Huang(2026)]]는 중서부 R1 대학 한 곳의 학부생 102명을 조사하여 약 81%가 이전 12개월간 취업 가능성 관련 활동에 ChatGPT를 사용했음을 발견했습니다. 이력서(52.94%), 직장 내 의사소통(38.24%), 자기소개서(35.29%)가 주를 이루며, 인터뷰는 이를 업무의 외주화가 아니라 맞춤화와 예행연습으로 읽었습니다. 따라서 진로 준비도는 이 페이지가 달리 서술하는 역량 위에만이 아니라 도구가 이미 매개하는 준비 위에 세워져야 합니다.
+- **AI가 이미 진로 준비 자체를 매개합니다.** [[loidl-chatgpt-career-development-2026|Loidl, Cao and Huang(2026)]]는 중서부 R1 대학 한 곳의 [[undergraduate-education|학부생]] 102명을 조사하여 약 81%가 이전 12개월간 취업 가능성 관련 활동에 ChatGPT를 사용했음을 발견했습니다. 이력서(52.94%), 직장 내 의사소통(38.24%), 자기소개서(35.29%)가 주를 이루며, 인터뷰는 이를 업무의 외주화가 아니라 맞춤화와 예행연습으로 읽었습니다. 따라서 진로 준비도는 이 페이지가 달리 서술하는 역량 위에만이 아니라 도구가 이미 매개하는 준비 위에 세워져야 합니다.
 - **사용 방식이 학생들이 취업 가능성으로 여기는 것을 재편합니다.** 마드리드의 한 대학에서 열린 여덟 개 포커스 그룹(학생 30명)에서 ChatGPT 사용자들은 효율성, AI 제안의 선별, 산출물 다듬기를 꼽은 반면, 비사용자들은 숙고, 독창성, 팀워크를 꼽았습니다. 팀워크 언급 9건 중 8건이 비사용자에게서 나왔습니다([[calle-martinez-chatgpt-employability-soft-skills-2026|Calle-Martinez 등 2026]]). 저자들은 두 경로를 보조된 자율성과 느린 창의성이라 부르며, 둘 다 측정되지는 않았다고 주의합니다.
 - **분야별 준비도 틀.** [[workforce-readiness-smart-manufacturing-wrl-2026|스마트 제조를 위한 인력 준비도]]와 [[ai-engineering-computing-workforce-grey-literature-2026|공학·컴퓨팅 인력의 미래]]는 일반적인 취업 가능성을 [[discipline-specific-aied|분야별]] 역량 틀로 옮깁니다.
 - **교수진이 AI로 대체될 것이라 기대하는 것, 그리고 그것이 아닌 것.** AI에 초점을 둔 [[engineering-education|공학]] 학과에서 진행된 10건의 인터뷰에서 교수진은 생성형 AI가 업무를 어떻게 재편할지에 대해 의견이 갈렸고, 코딩, [[writing-education|글쓰기]], 정보 업무를 단기적으로 취약한 것으로 지목했지만 그러한 기대를 뒷받침하는 노동시장 근거는 제시하지 않았습니다([[sadik-ai-ready-engineering-talent-faculty-2026|Sadik (2026)]]).
@@ -63,6 +63,8 @@ AI가 직업을 변화시키면서 교육의 진로 개발에서의 역할은 �
 - **이론적 토대.** [[kim-ai-anxiety-comprehensive-analysis|AI Anxiety 종합 분석]]은 **AI에 의한 대체에 대한 두려움**을 AI 불안의 주요 동인으로 지목합니다. 이것이 이 개념이 정면으로 다루는 진로 차원입니다.
 - **LLM 진로 조언에는 서구적 기본값이 깔려 있습니다.** 아프리카 10개국에서 초급 컴퓨팅 일자리가 무엇을 요구하는지 물었을 때, 여섯 개 모형이 지역 생태계, 언어 요구, 국가 정책을 인식한 것은 35.4%에 불과했습니다. 그래서 기술적 조언은 전이되지만 맥락은 전이되지 않습니다([[eze-llm-career-guidance-african-computing-2026|Eze, Lunn, Berhane(2026)]]).
 - 준비도의 일부는 돈으로 살 수 있는 수행입니다. 말하기 기술 면접은 채용 관문이며, 이에 대한 인간 코칭은 시간당 \$150–\$300에 이르러 대부분의 학생에게 예행연습을 값으로 매겨 배제하는 반면, 코딩 플랫폼은 알고리즘을 조용히 훈련시킵니다. 그래서 다중 에이전트 예행연습 플랫폼은 형평성 조치로 틀이 잡히지만, 그 증거는 채용 결과가 아니라 사용성과 스트레스에 관한 30분짜리 실험실 연구입니다([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
+- **AI 면접 에이전트와의 예행연습은 대체가 아니라 준비로 평가되었습니다.** 베트남과 튀르키예의 경영학 학생 136명이 쓴 성찰 일기 952편에서, [[meletiadou-ai-interview-agents-employability-2026|Meletiadou(2026)]]는 반복 연습과 피드백이 두드러진다고 보았고, 동시에 일기의 72.1%가 시뮬레이션의 한계와 인간 면접의 지속적 가치를 지목했습니다.
 
 ## 보호적이면서 발달적인 목표로서의 진로 준비도
 

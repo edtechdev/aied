@@ -1,7 +1,7 @@
 ---
 title: "Hiệu ứng khác biệt giữa các nhóm người học (Differential Effects Across Learner Groups)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-10T22:57:49-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, administrators, researchers, le
 page_kind: [evaluation, synthesis]
 confidence: medium
 translation_of: "concepts/differential-effects-across-learner-groups"
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Nghiên cứu về giới ở đây chia thành hai câu hỏi: liệu công c�
 
 Một học kỳ gồm các hoạt động nâng cao năng lực AI với rủi ro thấp có thể làm thay đổi sự tự tin theo cách khác nhau ở các nhóm khác nhau. [[petricini-ai-literacy-communication-equity-2026|Petricini và Cruz (2026)]] lồng ghép mười hoạt động vào các tuần 2 đến 11 của một khóa nói trước công chúng không đồng bộ và phân tích 133 phản hồi dùng được từ 200 sinh viên đã đăng ký; năng lực cảm nhận giảm trên toàn bộ, từ 5.63 xuống 5.12 trên thang 1–7, và mức giảm không đồng đều. Sinh viên tự nhận là nữ có mức giảm đáng kể từ trước đến sau ở hai mục năng lực, trong khi sinh viên tự nhận là nam giảm ở một mục và tăng ở mục giá trị của khóa học, và sinh viên tự nhận là nam tự đánh giá cao hơn ở lần đo sau về việc dùng bất kỳ công cụ mới nào trong khóa học (p = .02). Cùng can thiệp đó khiến sinh viên tự nhận là người Da trắng giảm đáng kể ở cả ba mục áp lực và căng thẳng, bao gồm lo lắng về thành tích từ 2.67 xuống 1.90, trong khi sinh viên thuộc các bản sắc chủng tộc, sắc tộc hoặc di sản khác không cho thấy thay đổi có ý nghĩa ở bất kỳ mục nào.
 
+- **Phản hồi định vị người viết, không chỉ văn bản.** Một kiểm toán ở mức đoạn trên 250,368 cặp đoạn phản hồi ([[gender-agentic-writer-llm-feedback-2026|Du và Cukurova, 2026]]) thấy hồ sơ nữ nhận nhiều phán đoán ở mức nhiệm vụ và ít hướng dẫn ở mức quy trình hơn từ GPT-4o-mini, một dịch chuyển vô hình trong điểm toàn phản hồi và đảo ngược khi mô-đun phản hồi được giữ nguyên.
+
 ## Chủng tộc, sắc tộc và học sinh thuộc nhóm thiểu số
 
 Nhánh này ít về số bài báo nhưng mạnh về cơ chế, bởi bằng chứng nói về việc AI làm gì *với* một thuộc tính nhân khẩu học khi nó đã có thuộc tính đó.
@@ -117,7 +119,9 @@ Nhánh này ít về số bài báo nhưng mạnh về cơ chế, bởi bằng c
 
 Nền tảng ngành học là một trục khác biệt tiếp theo: cùng một công cụ có thể phân bố lợi ích không đồng đều giữa các lĩnh vực thay vì giữa các nhóm nhân khẩu học.
 
-- **Một công cụ có thể gắn kết ngành này và làm ngành khác xa rời.** Trong một bán thực nghiệm hai tuần với 130 sinh viên đại học làm việc trong các nhóm liên ngành, [[generative-ai|ChatGPT]] làm tăng [[student-engagement|gắn kết]] thể chất ở sinh viên STEM và làm giảm ở sinh viên ngoài STEM (Q = 9.87, p < .05), và các ghi chú viết không có ChatGPT đạt điểm cao hơn về tính đa dạng và tích hợp các ý tưởng chuyên ngành ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu và cộng sự (2026)]]).
+- **Một công cụ có thể gắn kết ngành này và làm ngành khác xa rời.** Trong một bán thực nghiệm hai tuần với 130 [[undergraduate-education|sinh viên đại học]] làm việc trong các nhóm liên ngành, [[generative-ai|ChatGPT]] làm tăng [[student-engagement|gắn kết]] thể chất ở sinh viên STEM và làm giảm ở sinh viên ngoài STEM (Q = 9.87, p < .05), và các ghi chú viết không có ChatGPT đạt điểm cao hơn về tính đa dạng và tích hợp các ý tưởng chuyên ngành ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu và cộng sự (2026)]]).
+
+- **Ngành học, không phải năng lực.** Trong một mẫu ba ngành gồm 1,025 học sinh [[secondary-education|trung học]], đường đi từ thái độ với AI đến năng lực được cảm nhận mạnh nhất ở Khoa học Xã hội (β = 0.611, 95% CI 0.518 đến 0.697, R² = 0.374) và yếu nhất ở Công nghệ (β = 0.463, 95% CI 0.358 đến 0.644, R² = 0.214). Khoa học Tự nhiên nằm giữa (β = 0.488, 95% CI 0.410 đến 0.564, R² = 0.238). Chỉ khoảng cách Khoa học Xã hội–Khoa học Tự nhiên có ý nghĩa (0.123, p = 0.041); các tác giả đọc thứ tự này là mức phơi nhiễm chương trình chứ không phải năng lực ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana và cộng sự (2027)]]).
 
 ## Nơi bằng chứng còn thiếu
 

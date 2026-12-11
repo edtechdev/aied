@@ -9,7 +9,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,8 +26,8 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
-updated: "2026-11-29T14:00:44-05:00"
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
+updated: "2026-12-10T23:59:56-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -63,6 +63,7 @@ updated: "2026-11-29T14:00:44-05:00"
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] konuşmadan değil materyallerden başlar: bir görsel-dil modeli, hedefin nesnelerde görünür olması için tasarlanmış Shoebox Tasks fotoğraflarını okur ve bunları bir Nao insansı robotunun yürüttüğü ya da gösterdiği bir plana dönüştürür; altı görev boyunca plan doğruluğu bildirilir ve hiçbir öğrenen verisi kullanılmaz.
 
+- **Strateji öğretimi, model tarafından yazılmış metinlere aktarılır.** Dört engelli lise öğrencisi, SRSD öğretiminden sonra tema belirleme ve kanıt göstermede yaklaşık yüzde 28'den yüzde 98'in üzerine çıktı ve YZ üretimi metinlerdeki performans yayımlanmış metinlerle eşleşti ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue ve Beach (2026)]]).
 - **Zorlayıcı davranış, öğretmen [[benchmark|kıyaslamalarının]] durduğu yerdir.** Özel eğitim ve eğitim psikolojisi literatüründen derlenen 923 vakaya dayalı diyalogda 11 modelin en iyisi, açık uçlu vakaların %55,8’inde ve uzun vadeli planların %43,3’ünde belgelenmiş bir müdahaleyi karşılamıştır ([[tutor-case-bench-challenging-behaviors-2026|Park ve ark. (2026)]]).
 
 ## Özel eğitim öğretim elemanları için çıkarımlar
@@ -75,6 +76,10 @@ updated: "2026-11-29T14:00:44-05:00"
 - **Epistemik marjinalleşmeye karşı koruma sağlayın.** [[genai-minoritized-knowledges-disability|Eleştirel bakış açıları]], Batı merkezli eğitim verisinin engellilik merkezli bilgiyi marjinalleştirebileceği konusunda uyarır — [[equity-in-ai-education|eşitlik]] yanında YZ içeriğini ve araçlarını epistemik adalet açısından denetleyin.
 
 [[randolph-ai-special-education-replication-2026|Randolph ve ark. (2026)]], IEP hedefine ilişkin YZ çalışmasını yinelemiş ve ortalama avantajın katılımcı içi bir modelde korunmadığını, ChatGPT ile insan puanlamaları arasındaki uyumun da zayıf olduğunu bulmuştur; bu, YZ tarafından taslaklanan hedefleri insan yazımı hedeflerle eşdeğer saymama konusunda uyarır.
+
+**Bir ajanın değiştirdiği ilk şey katılımdır ve tek şey o olabilir.** Danimarka'da bir özel eğitim sınıfındaki sekiz nöroçeşitli öğrenci, bir matematik oturumu boyunca üretici bir ajan kullandı, uygulama içi olayları kaydetti ve on iki maddelik bir anket yanıtladı; kontrol koşulu ve öğrenme ölçüsü yoktu ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca ve Khalid, 2026]]). Öğrenciler görevde daha uzun kaldı ve daha sık yardım istedi. Akılda tutulmaya değer tasarım notu şudur: heterojen bir grup için ajanın ağ ya da biçim hatası karşısındaki kırılganlığı bir mühendislik sıkıntısı değil, bir erişilebilirlik özelliğidir.
+
+**YZ'ye öğretin, yalnızca ondan yardım almayın.** Küçük, sınıf dışı bir çalışmada, kapsayıcı bir lisansüstü programa devam eden zihinsel ve gelişimsel engelli (IDD) on genç yetişkin, LLM destekli bir robotu öğretilebilir bir ortak olarak ele aldı; başarısız olduğunda yönergeleri ayarladı ve çevresel ipuçlarını kullandı ([[jin-neurodivergent-teachers-llm-robot-2026|Jin ve ark., 2026]]). Geçiş ve özel eğitim programları için tasarım çıkarımı, öğrenen etkenliğini koruyan rolleri sınamak ve çalışmanın toplamadığı sonuçları ölçmektir.
 
 ## Yaygın yanlış anlamalar
 

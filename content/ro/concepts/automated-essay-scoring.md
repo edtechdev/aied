@@ -1,9 +1,9 @@
 ---
 title: Evaluarea automată a eseurilor
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:00:24-05:00"
 translation_of: "concepts/automated-essay-scoring"
-source_updated: "2026-12-02T10:05:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_podcasts: [compressed-to-the-middle]
 connected_videos: [demystifying-ai-grading]
@@ -92,6 +92,10 @@ AES se situează la intersecția dintre [[automated-assessment|evaluarea automat
 Sistemele deschise fac parte și ele din această imagine: AiAWE notează eseuri argumentative cu un Gemma-3-27B-it adaptat cu LoRA, atingând QWK 0.828 și acord în limita a ±0.5 față de scorul uman pe 90.56% din 360 de eseuri de evaluare — și raportează că scara modelului nu a prezis în mod fiabil performanța ulterioară sub adaptarea LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **„Modelul promptat care se acordă cel mai bine este cel mai puternic notator de eseuri.”** Pe ASAP 2.0, acordul publicat între cei doi evaluatori experți este **κ 0.745**, iar niciun model promptat nu a atins estimarea punctuală: cele 22 au variat de la **0.155** la **0.727**, iar pentru **18** întregul interval s-a situat sub. Un notator DeBERTa reglat fin a atins **0.809**, iar o regulă care numără doar lungimea eseului a atins **0.636**, peste **16 din 22** de modele, deși fiecare model a păstrat un acord dincolo de lungime. [[porcaro-ai-grading-benchmark-2026|Baza de depășit este notatorul antrenat, nu modelul de ultimă generație]].
+
+## Dovezi recente
+
+Un studiu de măsurare din 2026 a introdus Microsoft Copilot ca evaluator alături de zece oameni pe 100 de eseuri de raționament etic. Severitatea Copilot (+0,73 logits) s-a situat în intervalul uman și scara sa de notare a fost ordonată, dar acordul exact cu perechile umane s-a prăbușit pe criteriile analitice (B = .15, C = .19, D = .28), chiar dacă alfa coeficientului a crescut pe acele criterii (de exemplu, de la .85 la .90). Diviziunea pe nivel de criteriu susține folosirea suplimentară pentru dimensiunile structurate ale rubricii și judecata umană pentru cele interpretative. Vezi [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Idei greșite frecvente
 

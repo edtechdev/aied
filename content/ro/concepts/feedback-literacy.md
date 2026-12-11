@@ -1,9 +1,9 @@
 ---
 title: Alfabetizarea în feedback
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:13:48-05:00"
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
@@ -82,6 +82,8 @@ Alfabetizarea în feedback este încadrată pe scară largă ca un set de capaci
 - **Alfabetizarea în feedback poate fi predată, iar IA poate furniza materialul de exersare.** Un ghid conceptual le cere instructorilor să genereze un spectru notat de eșantioane de lucru ale IA — care îndeplinesc toate, unele sau niciunul dintre criterii —, apoi să îi conducă pe studenți prin critica modelată, analiza ghidată în clasă și evaluarea independentă ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington și Hock (2026)]]).
 
 - **Alfabetizarea în feedback este ruta de la feedbackul oferit de IA la autoreglare.** Într-un studiu în două valuri pe 520 de studenți chinezi, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] a constatat că alfabetizarea în feedback a purtat 32,4% din asocierea dintre folosirea feedbackului oferit de IA generativă și autoreglarea ulterioară a scrierii, față de 9,1% prin anxietatea mai scăzută legată de scriere.
+
+- **Sondarea este o capacitate de sine stătătoare, nu doar mai multă căutare.** O scală de 26 de itemi privind comportamentul de alfabetizare în feedbackul oferit de IA, validată pe 489 de studenți chinezi, separă căutarea de informații de *sondare și interacțiune*: cererea de motive, contestarea unei recomandări și prezentarea de dovezi împotriva ei ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]]). Rețeaua ei de itemi a plasat judecarea credibilității și interacțiunea critică într-un singur cluster dens, iar judecarea dacă un sfat se potrivește nevoii proprii și aplicarea lui la sarcina curentă s-au dovedit cele mai puternice punți către celelalte dimensiuni.
 
 ## De ce contează alfabetizarea în feedback pentru IA în educație
 

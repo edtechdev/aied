@@ -1,7 +1,7 @@
 ---
 title: פרשנות ויישום מחקר AIED
 created: "2026-10-12T19:05:00-04:00"
-updated: "2026-11-23T04:42:57-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -116,8 +116,9 @@ connected_podcasts: [performance-illusion]
 
 - **הטענה מגיעה מהספק, על המדדים של הספק.** זה עדיין יכול להיות אינפורמטיבי — ספק [[intelligent-tutoring|AI tutoring]] אחד מדווח על מדד מעורבות המכוון נגד מומחים אנושיים ב-F1 0.83, עם שיפורים המגיעים מיותר מ-40 ניסויים בחמישה חודשים ([[ai-tutoring-quality-k12-methodologies-2026|Udeshi et al., 2026]]) — אך הקונסטרוקט, המעריכים והמדד הם בחירות של הספק. בקשו את קבוצת ההשוואה ואת התוצאה ללא סיוע.
 - **ניקוד ממוחשב מטופל כפתור.** הסכם גבוה עם מעריכים אנושיים הוא אמינות, לא איכות. במחקר ניקוד אחד, מעריכים אנושיים הסכימו עם קונצנזוס מרובה-מעריכים ב-כ-r = 0.88, כך שציונים ממוחשבים סביב r = 0.85 היו כבר בתקרת המדידה של המשימה עצמה ([[know-when-to-trust-ai-scoring-reliability-2026|Know When to Trust AI Scoring]]).
-- **רשימת ההפניות עושה עבודה כבדה.** שלושים רשומות הפניה המכילות מידע ביבליוגרפי מקרי-לבדיקה אושרו ב-14 מאמרי [[cs-education|computing-education]], כולם מ-2025 ו-2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026)]]). אם טענה נשענת על ציטוט, בדקו את הציטוט.
+- **רשימת ההפניות עושה עבודה כבדה.** שלושים רשומות הפניה המכילות מידע ביבליוגרפי מקרי-לבדיקה אושרו ב-14 מאמרי [[cs-education|computing-education]], כולם מ-2025 ו-2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). אם טענה נשענת על ציטוט, בדקו את הציטוט.
 - **אף אחד לא מדד את ההתנהגות שמדיניותכם תלויה בה.** בין 493 רשומות ייחודיות ו-14 מחקרי עדיפות, אף מחקר לא מדד אם האימות הצליח *ו*מה הלומד עשה איתו לאחר מכן, שנשפט מול סטנדרט עצמאי של איכות פלט ([[verification-quality-reliance-calibration-genai-2026|verification and reliance calibration]]). מדיניויות קורס תלויות בדיוק בהתנהגות הזו.
+- **הטענה עוסקת במקום שבו נמצאת תשומת-הלב, לא במה שעובד.** ממצא ש[[language-learning|למידת שפות]] היא האזור הצומח ביותר של AI בחינוך מגיע ממודל-נושאים של 5,821 תקצירים באינדקס אחד, באנגלית בלבד, 2016–2025, שסודרו לעשרה נושאים. בקשו כל אחד מאלה, וגם כיצד הוקצו התוויות, כי גודלו של נושא סופר תקצירים שמשתמשים באוצר-המילים שלו. היכן שכל תקציר מוקצה לנושא בעל ההסתברות הגבוהה ביותר, ירידה בחלק יכולה להיות סיווג-מחדש ולא פחות עבודה, ולכן קו-המגמה מתאר כתיבה ולא למידה ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## אם אתם בונים או קונים כלי
 

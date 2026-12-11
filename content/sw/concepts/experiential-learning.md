@@ -1,12 +1,13 @@
 ---
 title: Kujifunza kwa Uzoefu
 created: "2026-10-13T10:05:00-04:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: concepts/experiential-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -30,7 +31,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - Mzunguko wa Kolb unaelezea kujifunza kwa kufanya: uzoefu halisi, tafakari, uchunguzi, kutunga dhana, kisha majaribio ya vitendo. Fikiri ujuzi ambao umeweza kweli kujifunza. Je, ulifuata mtiririko huo — na je, hotuba peke yake ingeweza kutoa kina kile kile?
 - Kujifunza kwa uzoefu mara nyingi ni mbinu chaguo-msingi katika elimu ya AI, usalama wa mtandao, na roboti, ambapo wanafunzi hujifunza kwa kufanya kazi na zana halisi. Hoja gani inaelezea kwa nini mazoezi ya vitendo na yanayotumika hufunga pengo la nadharia–mazoezi ambalo hotuba huliachi wazi?
-- Mbinu zingine za uzoefu sasa zinatumia wasaidizi wa AI ndani ya maabara pepe na roboti zilizotengwa. Wakati 'uzoefu' wenyewe unatengwa au unasaidiwa na AI, je, bado ni wa uzoefu kweli — au kuwepo kwa hakuna ya matokeo halisi hubadilisha kile kinachojifunzwa?
+- Mbinu zingine za uzoefu sasa zinatumia wasaidizi wa AI ndani ya [[virtual-labs|maabara pepe]] na roboti zilizotengwa. Wakati 'uzoefu' wenyewe unatengwa au unasaidiwa na AI, je, bado ni wa uzoefu kweli — au kuwepo kwa hakuna ya matokeo halisi hubadilisha kile kinachojifunzwa?
 - Umewahi kuona 'kujifunza kwa kufanya' kikishindwa kutoa kujifunza lini? Ni masharti gani — tafakari, maoni, tatizo halisi — yanaonekana kuwa muhimu ili uzoefu ufundishe kweli?
 
 ## Utangulizi
@@ -51,6 +52,8 @@ Kujifunza kwa uzoefu una uhusiano wa karibu na [[active-learning|kujifunza kwa s
 ## Aina mbili za kujifunza kwa vitendo katika mtaala unaosaidiwa na AI
 
 Mapitio ya mada ya masudio 32 yaliyopitishwa na wataalam ya kujifunza kwa vitendo katika elimu ya [[design-education|ubuni]] inayosaidiwa na AI ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) yanadai kuwa AI inapanga upya kujifunza kwa uzoefu badala ya kuubadilisha, na yanatoa tofauti ambayo vyanzo vingine vya hifadhi ya maarifa huelekea kuvunja: *Kujifunza kwa Vitendo kwa Mwili*, ambacho hutegemea kitendo cha mwili, zana, na nyenzo, na *Kujifunza kwa Vitendo kwa Kiakili*, ambacho hukua kupitia uendeshaji unaoendelea, hukumu, na marekebisho ya matokeo yaliyozalishwa na AI. Zote mbili hufuata mzunguko ule ule wa kitendo–maoni–tafakari–ukamilishaji, lakini hupata maoni kutoka vyanzo tofauti — upinzani wa nyenzo wa ulimwengu halisi katika hali ya kwanza, lugha na matokeo ya kuona katika ya pili — hivyo hazipaswi kuchukuliwa kama zinazolingana au kama mbadala. Onyo la mapitio ni kuwa ufanisi wa uzalishaji linaweza kukandamiza awamu ya uchunguzi: masudio kadhaa yaliyojumuishwa yanaripoti kupungua kwa michoro ya uchunguzi na majaribio hatua kwa hatua, hivyo mizunguko mingi zaidi inayowezeshwa na AI haimaanishi kina kikuu zaidi cha mizunguko, na wanafunzi wanaweza kukosa mikutano ya kushindwa na vikwazo vya nyenzo ambavyo hufanya kazi ya vitendo iwe ya kielimu. Kwa kulingana na hili, [[prompt-engineering|kutoa ilani]] peke yake hakukuongeza [[creativity|ubunifu]] katika kazi iliyopitishwa, wakati shughuli za hatua nyingi (zalisha, rekebisha, chagua) zilifanya hivyo — tena zikiweka kujifunza katika hukumu ya mwanafunzi badala ya katika uzalishaji.
+
+Mpangilio huo unashikilia pale dhana ni huruma: kati ya njia tatu za kuifundisha kwa wanafunzi wa shahada ya uzamili, uchezaji wa nafasi halisi kwa viti vya magurudumu na suti za kuzeeka ulizalisha ongezeko kubwa zaidi la kabla–baada, VR ikafuata, na zoezi la mazungumzo pekee la mfano wa ChatGPT likawa la mwisho ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Muda wa kujifunua ulipungua kwa mpangilio huo huo, jambo ambalo waandishi wanakiri linaacha ulinganisho ukiwa na machafuko.
 
 Kujifunza kwa uzoefu unaungana na [[active-learning|kujifunza kwa shughuli]], [[project-based-learning|kujifunza kwa msingi wa mradi]], [[embodied-learning|kujifunza kwa mwili]], [[simulation|uigaji]], [[educational-robotics|roboti katika elimu]], na maandalizi ya kitaaluma ya [[higher-ed|elimu ya juu]].
 

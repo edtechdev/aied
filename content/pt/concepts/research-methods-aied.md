@@ -1,7 +1,7 @@
 ---
 title: Métodos de pesquisa em AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -201,6 +201,8 @@ Uma vertente metodológica distinta — a [[usability-research|pesquisa de usabi
 Na prática, a pesquisa em IA na educação raramente se encaixa liminarmente em uma única tradição. A evidência mais forte triangula: uma avaliação computacional ou de usabilidade estabelece que um sistema funciona, um experimento estabelece que ele causa aprendizagem, os instrumentos quantitativos mensuram os construtos, e o trabalho qualitativo revela os mecanismos e os significados —, respondendo juntos tanto *se* uma ferramenta ajuda a aprendizagem quanto *como e por quê*.
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] acrescenta uma vertente bibliométrica que se distingue dessas quatro: mapear 407 registros por co-ocorrência de palavras e rede de coautoria para traçar o desenvolvimento conceitual de um campo. O autor é explícito que a leitura SWOT construída sobre isso é um dispositivo interpretativo, e não uma técnica analítica independente, o que marca a fronteira entre síntese e análise nessa tradição.
+
+A modelagem de tópicos estende essa vertente bibliométrica ao corpus inteiro e acrescenta um eixo temporal. Uma LDA de dez tópicos ajustada a 5.821 resumos publicados entre 2016 e 2025 atribui cada resumo ao seu tópico de maior probabilidade e então lê a mudança a partir das proporções ano a ano desse único ajuste estático. O desenho carrega limites que os dados não carregam. A queda de proporção de um tópico registra reclassificação tão prontamente quanto menos atividade, porque um resumo se move entre rótulos vizinhos por pequenas diferenças de vocabulário, e os dez rótulos foram lidos do modelo pelo próprio autor, sem um segundo codificador e sem valor de coerência relatado. Diferentemente de uma [[meta-analysis-systematic-review|revisão sistemática]], nada tria ou avalia os resumos ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 - **"Uma estatística pode ser confiada assim que é calculada."** O benchmark verifica a verificação primeiro. Cada sonda e cada veredito, exceto seis conjuntos nomeados de estatísticas, foi executado em avaliadores simulados com um efeito plantado e sem ele, e uma medida cuja verificação não encontrou o efeito plantado foi relatada como não medida, e não como resultado. Seus relatórios são gerados a partir de seu próprio markdown e código, de modo que cada número impresso se vincula ao arquivo e ao campo de onde veio e é recalculado na construção. [[porcaro-ai-grading-benchmark-2026|Um veredito é uma decisão de design que pode ser testada]] antes que qualquer resultado real seja lido.
 

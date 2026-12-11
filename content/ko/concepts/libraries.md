@@ -12,9 +12,9 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:56:41-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 직원 역량은 설문 연구에서 되풀이되는 제약입니다. 나이지리아 38개 기관의 학술 사서 412명을 대상으로 정보 리터러시와 AI 교육에서의 [[student-engagement|학생 참여]] 전략을 연구했고, 직원 개발은 도서관이 요구하는 개입으로 여러 고찰에 걸쳐 되풀이됩니다([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). 운영상의 질문은 직원을 훈련할지 여부가 아니라 그 훈련이 도서관이 운영하기로 결정한 서비스와 연결되어 있는지입니다.
 
 인력 문제에서 고찰들은 대체 서사와 어긋납니다. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole과 Osuagwu(2026)]]는 PRISMA 검색으로 1,684건의 레코드를 42편의 연구로 좁혔고, 대체가 아니라 역할의 변형을 발견했습니다. 즉 전담 AI 사서 직위, 참고·교육·메타데이터·관리 업무로 흡수된 AI 업무, 그리고 AI와 [[statistics-and-data-science-education|데이터 리터러시]], 기계 산출물에 대한 [[critical-thinking|비판적 평가]]가 이끄는 다섯 가지 되풀이되는 역량 군집입니다. 특히 실용적인 것은 훈련에 관한 발견입니다. 문헌은 [[professional-training|재교육(reskilling)]]을 기대하면서도 그에 대한 구조적 지원은 거의 보고하지 않습니다.
+
+그 문헌은 재교육을 가용하거나 부재한 것으로 집계하는데, 한 단일 기관의 논평은 그 안에 누가 들어 있는지를 묻습니다. Murph는 도서관 직원을 위한 프로그램이 행정가와 [[librarians|사서]]를 뜻한다고 주장합니다. 반면 도구가 이제 닿는 업무의 상당 부분을 처리하는 지원 직원과 근로장학생 직원은 그 바깥에 남습니다. 이들은 수정된 1938년 공정노동기준법 아래의 근로자이며, 도서관은 그들의 저임금 노동 시간에 의존합니다. 가장 거절하기 어려운 사람들에게 AI 도구를 시험해 보라고 요구하는 감독자는 도입을 가장 발언권이 적은 사람들에 대한 시험 운영으로 바꾸며, 이는 훈련 격차를 시간의 문제이기 전에 누가 직원으로 집계되는지의 문제로 만듭니다([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## 공공 접근이라는 AI 질문
 

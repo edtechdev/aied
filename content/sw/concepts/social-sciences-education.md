@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya Sayansi za Jamii"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-11T00:04:52-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -13,7 +13,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -61,7 +61,7 @@ Usomaji wa uaminifu ni kwamba kundi hili linajua zaidi kuhusu jinsi AI inavyotum
 
 **Saikolojia: imechukuliwa sampuli mara nyingi zaidi kuliko ilivyosomwa.** Taaluma sasa ina ukurasa wake, [[psychology-education|elimu ya saikolojia]], kwa sababu inabeba ushahidi wa kiwango cha kozi zaidi ya kundi lote kwa pamoja. Kinachofuata ni muhtasari wa kiwango cha kundi na sababu inayouwepo. Ushahidi mwingi wa saikolojia unatoka kwa masudio yanayowachukua wanafunzi wa saikolojia kama washiriki wanaofaa badala ya kuchunguza mtaala wa saikolojia. Vighairi vinne vinaangalia kozi yenyewe. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond na Nicholls]] walibadilisha tathmini ya wenzio katika "Kazi ya Vyombo vya Habari" ya mwaka wa pili wa saikolojia kwa ChatGPT, katika kazi inayogeuza makala iliyochapishwa kuwa tangazo la vyombo vya habari na video. [[ai-tutor-statistical-programming-adoption-2026|Préau na wenzake]] walitekeleza "R-Tutor" katika kozi ya programu ya R ya muhula mzima kwa wanafunzi wa shahada ya kwanza ya saikolojia huko Tübingen, iliyosajiliwa mapema na ya muda mrefu.
 
-Mbili zaidi zinajaribu kile wanafunzi wa saikolojia wanajua na jinsi wanavyohukumu. [[mental-health-literacy-students-llms-2026|Richter na wenzake]] waliweka madai 30 ya afya ya akili kwa wanafunzi 150 wa saikolojia, na kwa LLM nne katika mikimbio 80 kila moja. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed na wenzake]] walijaribu iwapo ujuzi wa AI unatabiri hukumu ya kimaadili inayotumika kwa wanafunzi 531 wa shahada ya kwanza, wakitumia vinyago sita.
+Mbili zaidi zinajaribu kile wanafunzi wa saikolojia wanajua na jinsi wanavyohukumu. [[mental-health-literacy-students-llms-2026|Richter na wenzake]] waliweka madai 30 ya afya ya akili kwa wanafunzi 150 wa saikolojia, na kwa LLM nne katika mikimbio 80 kila moja. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed na wenzake]] walijaribu iwapo ujuzi wa AI unatabiri hukumu ya kimaadili inayotumika kwa wanafunzi 531 wa [[undergraduate-education|shahada ya kwanza]], wakitumia vinyago sita.
 
 Kilichobaki ni kuhusu wanafunzi kwa ujumla. [[cognitive-psychology|Saikolojia ya utambuzi]], [[developmental-psychology|saikolojia ya maendeleo]], [[motivation|motisha]] na [[self-efficacy|uwezo binafsi]] ni kurasa kuhusu jinsi kujifunza kunavyofanya kazi, si kuhusu jinsi kozi ya saikolojia inavyofundishwa. Katika kazi ya insha inayoiga msaada wa AI, ujuzi wa maoni ulikuwa kitabiri kimoja tu cha maana cha alama ya insha (β = 0.46, p = 0.017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]).
 

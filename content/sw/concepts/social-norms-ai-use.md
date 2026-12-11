@@ -1,7 +1,7 @@
 ---
 title: Mila ya Matumizi ya AI
 created: "2026-10-13T05:30:00-04:00"
-updated: "2026-11-08T13:14:21-05:00"
+updated: "2026-12-10T22:58:32-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
@@ -61,11 +61,13 @@ Kama marika hawawezi kuona matumizi ya AI kwa usahihi, basi kanuni zinazojitokez
 
 Mtindo huo unaelekeza upya norm kutoka "tumia au usitumie" hadi "kiri au usikiri." Darasa linaweza kuwa na norm kali ya kupinga AI kwa karatasi, matumizi ya kueneza katika mazoezi, na usawa wa kimya katikati, bila mtu yeyote kuchanganyikiwa kuhusu kile kanuni inasema. Inatabiri pia mahali gharama inaangukia: kwa wanafunzi ambao ni wanaoweza kidogo zaidi kudhibiti hatari ya kijamii, na kwa [[equity-in-ai-education|wanafunzi ambao matumizi yao yanayoonekana yana matokeo tofauti]].
 
+Jibu halihitaji kufichua, na kanuni inayojitokeza kuzunguka kuwasilisha jibu si kuhusu kukiri matumizi. Pale darasa linapokusanyika kwa njia isiyojulikana katika seva ya mazungumzo na kuwasilisha majibu wanapofanya kazi, Wood anadai kuwa mshiriki mmoja au wawili wanatosha kuweka kikomo cha darasa, kwa sababu kazi huhamishwa badala ya tabia. Kushiriki majibu na wanafunzi waliojiandikisha kwa wakati mmoja ulikuwa "njia ya kawaida zaidi" ambayo washiriki katika Costley (2019) walidanganya, wakifanya hivyo "bila kufikiria sana," na Malik et al. (2023) wanaripoti 63.1% ya wanafunzi waliowahoji wakishiriki majibu ya mtihani na marika "mara nyingi zaidi ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]])."
+
 Upande wa mwalimu wa hisia ile ile unaweza kupimwa. [[vassallo-ai-guilt-complex-faculty-2026|Utafiti wa wataalam]] ukitumia Kipimo cha Hatua Nne cha Hatia ya AI (Cronbach's alpha = 0.88) kiligundua hatia ya kutabiriwa ikipita toba iliyopata: alama ya wastani ya kipimo ilikuwa 2.39 (SD = 1.01), na washiriki 22.9% walikuwa juu ya katikati. Wasiotumia AI waliripoti hatia *ya juu zaidi* (M = 3.25, SD = 1.04, n = 8) kuliko watumiaji (n = 101, M = 2.32, SD = 0.97), t(8.39) = 2.00, p = .078, na kipengele cha toba kiligawanya vikundi kwa ukali zaidi, t(7.79) = 2.44, p = .041. Uchanganuzi wa makundi ulizalisha profaili nne: Waokaji wenye Faraja (26.6%), Wasiotumia wenye Hatia (29.4%), Watumiaji wenye Uangalifu (28.4%) na Waepukao wenye Huzuni ya Maadili (15.6%), na tofauti zilithibitishwa kwa hatia, F(3, 105) = 22.13, p < .001, eta-squared = 0.39.
 
 Norm inayowafanya watu ambao hawajatenda wahisi hatia inafanya kazi yake kupitia kutabiriwa. Hilo ni mchakato wa kweli wa udhibiti, na haionekani kwa ukaguzi wowote wa sera unaoangalia tu kile wataalam na wanafunzi wanafanya.
 
-Utafiti wa wanafunzi 409 wa shahada ya kwanza unaweka utaratibu huo huo katika urejeshaji: kufichua kwa marika wanaodhaniwa na faraja na waelimishaji zilikuwa vihitaji vyenye nguvu zaidi vya kufichua kwa mwanafunzi mwenyewe, mbele ya kutojihusisha kimaadili ([[qu-wang-disclose-or-not-genai-2026|Qu na Wang (2026)]]). Kile mwanafunzi anachukulia kama mila ni kile anachoamini marika wake wanafanya, ambayo ni taswira ambayo utafiti wa mtazamo ulio juu unaonyesha kuwa mbaya kwa utaratibu. Kufichua, kwa ushahidi huu, ni jibu kwa mila inayoaminika badala ya kanuni iliyoandikwa au kiwango cha maadili cha kibinafsi.
+Utafiti wa [[undergraduate-education|wanafunzi 409 wa shahada ya kwanza]] unaweka utaratibu huo huo katika urejeshaji: kufichua kwa marika wanaodhaniwa na faraja na waelimishaji zilikuwa vihitaji vyenye nguvu zaidi vya kufichua kwa mwanafunzi mwenyewe, mbele ya kutojihusisha kimaadili ([[qu-wang-disclose-or-not-genai-2026|Qu na Wang (2026)]]). Kile mwanafunzi anachukulia kama mila ni kile anachoamini marika wake wanafanya, ambayo ni taswira ambayo utafiti wa mtazamo ulio juu unaonyesha kuwa mbaya kwa utaratibu. Kufichua, kwa ushahidi huu, ni jibu kwa mila inayoaminika badala ya kanuni iliyoandikwa au kiwango cha maadili cha kibinafsi.
 
 ## Kitabu cha kanuni za mahali hapo: taaluma na madarasa
 

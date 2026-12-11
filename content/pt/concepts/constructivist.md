@@ -2,14 +2,14 @@
 connected_resources: [vibes-diy]
 title: Construtivismo
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -124,4 +124,4 @@ O construtivismo também molda como o próprio letramento em IA é ensinado. Se 
 
 - **"É possível detectar o ensino construtivista a partir das perguntas feitas."** Um classificador DeBERTa **classificou perguntas factuais de transmissor de conhecimento com 96,67% de precisão, mas perguntas de facilitador com apenas 78,79%**, e **todos os modelos confundiram os dois papéis de ordem superior**. O construto que mais importa é aquele que a detecção automatizada trata pior.
 - **"Características superficiais de uma aula revelam sua pedagogia."** A falha do classificador não é um detalhe de implementação. Os papéis de facilitador e construtivista são os casos difíceis justamente porque são definidos pelo que o professor faz com o pensamento de quem aprende, e essa relação não é recuperável apenas do texto da pergunta.
-- **"O construtivismo significa que o professor não explica."** A teoria localiza a aprendizagem na construção que quem aprende faz a partir da experiência, o que é compatível com instrução direta. Tratá-la como uma proibição de dizer lê mal tanto a teoria quanto a evidência sobre exemplos resolvidos.
+- **"O construtivismo significa que o professor não explica."** A teoria localiza a aprendizagem na construção que quem aprende faz a partir da experiência, o que é compatível com instrução direta. Tratá-la como uma proibição de dizer lê mal tanto a teoria quanto a evidência sobre [[worked-examples|exemplos resolvidos]].

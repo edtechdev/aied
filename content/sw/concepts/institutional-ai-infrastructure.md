@@ -1,7 +1,7 @@
 ---
 title: "Miundombinu ya AI ya Taasisi"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T23:48:35-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -13,7 +13,7 @@ confidence: high
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -41,6 +41,8 @@ ai_assist:
 Taasisi zilitumia miaka ya kwanza ya [[generative-ai|AI ya kizalishaji]] kununua ufikiaji: leseni ya [[conversational-ai|chatbot]] hapa, msaidizi wa uandishi pale, kila moja na masharti yake na njia yake ya data. Matokeo ni jalada la zana ambalo hakuna anayeweza kulielezea kwa sentensi moja, na seti ya maswali (ile ilani ilienda wapi, nani aliidhinisha modeli hii, tulitumia kiasi gani) ambayo hakuna ofisi moja inayoweza kuyajibu. Hoja kwamba safu hii inapatanisha maana badala ya kutoa zana tu inaendelezwa chini ya [[critiques-of-ai-in-education|Ukosoaji wa AI katika Elimu]].
 
 Kuchukulia AI kama miundombinu ni jibu. Inamaanisha safu ya pamoja ya utoaji wa huduma, lango linalotumia kanuni za taasisi kwa kila ombi, na telemetria ya kutosha kuona gharama, mzigo na kushindwa. Dai katika fasihi si kwamba hii ni bei nafuu. Ni kwamba inafanya taasisi kuwa upande unaoamua, jambo ambalo ni dai la aina tofauti na gumu zaidi kulijaribu.
+
+Kwa upande wa ufundishaji tabaka la kitaasisi hujitokeza hasa kama kikwazo. Katika tafiti 31 za walimu wa Kiingereza wa vyuo vikuu, upungufu wa kitaasisi ulizalisha marejeleo 68 yaliyowekwa msimbo ya kuchanganyikiwa kwa umahiri dhidi ya 51 kwa wanafunzi. Msaada wa kitaasisi unachukua marejeleo 23 ya kuridhika kwa umahiri na 5 ya uhusiano; [[educational-policy-ai|sera]] isiyo wazi au isiyokuwepo ni moja ya vikwazo vinne ambavyo mapitio yanataja, kando ya mafunzo yaliyoishia kwenye utendaji wa zana na msaada mwembamba wa wenzao. Taasisi ambayo haijaamua inahisiwa kama tishio kwa umahiri badala ya ruhusa iliyozuiwa, na hiyo ndiyo upande wa gharama wa dai kwamba miundombinu hufanya taasisi kuwa upande unaoamua. Hesabu hizo zinapima msisitizo katika fasihi, si walimu ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Makala zilizokusanywa hapa pia zinapanua kile kinachohesabiwa kama miundombinu. Mbili zinahusu uelekezaji kwa mazungumzo na kufundisha, moja inahusu ofisi ya msajili, na moja inahusu rekodi za tathmini. Mara tu uunganishaji wa kozi, [[learning-analytics|uchanganuzi]] wa mzigo wa kazi na mkusanyiko wa ushahidi vinapotegemea embeddings na miito ya modeli, ofisi ya nyuma ni sehemu ya safu kama vile rafu ya GPU. Hoja ni kwamba miundombinu iko mahali popote ambapo taasisi imekabidhi kwa utulivu uamuzi kwa modeli.
 
@@ -126,9 +128,9 @@ Uongozi wa IT na maktaba wanaweza kufanya lango kuwa mahali panapotekelezwa sera
 
 Wafanyakazi wa fedha na ununuzi wanaweza kupima gharama kabla ya kuchagua msambazaji. Leseni ya kila mahali, majukwaa yanayohudumiwa na malango yanayopima hupendelea maumbo tofauti ya matumizi, na njia pekee ya kujua lipi ni la bei nafuu ni kupima tokeni, watumiaji hai na mzigo wa kilele. Huduma ya Purdue ilifikia watumiaji karibu 1000 kwa takribani \$100,000 za maunzi; jaribio linalohudumiwa linaripoti takribani \$3 kwa mtumiaji kwa mwezi. Takwimu hizo hazilinganishwi bila kipimo cha msingi kile kile.
 
-Vituo vya kufundisha na kujifunza vinaweza kuchukulia majaribio kwenye viwango vya bure kama majaribio. Zana za bure ndizo sababu waelimishaji wengi wanaweza kujaribu kitu chochote kabisa, na huja bila njia ya ukaguzi, bila upendeleo wa kiasi na na masharti yanayoweza kubadilika. Jaribio linalofanikiwa linapaswa kuhamia umbo ambalo taasisi inaweza kulitawala.
+Vituo vya kufundisha na kujifunza vinaweza kuchukulia majaribio kwenye viwango vya bure kama majaribio. Zana za bure ndizo sababu waelimishaji wengi wanaweza kujaribu kitu chochote kabisa, na huja bila njia ya ukaguzi, bila upendeleo wa kiasi na masharti yanayoweza kubadilika. Jaribio linalofanikiwa linapaswa kuhamia umbo ambalo taasisi inaweza kulitawala.
 
-Viongozi wa shule wasio na kituo cha data bado wanaweza kuendesha modeli ya ndani. Kompyuta ya mezani iliyorekebishwa yenye GPU ya kiwango cha kuingia inahudumia modeli ndogo kwa jengo, na faida ya faragha ni ya kifizikia badala ya ya kimkataba. Bado ni mfumo wa uhifadhi, hivyo uwekaji kumbukumbu na ufikiaji vinabaki maamuzi ya ubunifu.
+Viongozi wa shule wasio na kituo cha data bado wanaweza kuendesha modeli ya ndani. Kompyuta ya mezani iliyorekebishwa yenye GPU ya kiwango cha kuingia inahudumia modeli ndogo kwa jengo, na faida ya faragha ni ya kifizikia badala ya ile ya kimkataba. Bado ni mfumo wa uhifadhi, hivyo uwekaji kumbukumbu na ufikiaji vinabaki maamuzi ya ubunifu.
 
 Wakuu wa idara wanaweza kuangalia zaidi ya dirisha la mazungumzo. Uunganishaji wa kozi, uchanganuzi wa mzigo wa kazi, uwekaji lebo na rekodi za tathmini ni mahali ambapo taasisi tayari zimekabidhi maamuzi kwa modeli, na mifumo hiyo inahitaji utawala ule ule kama chatbot, mara nyingi ikiwa chini ya uangalizi mdogo zaidi.
 

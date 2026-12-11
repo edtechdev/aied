@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
 connected_articles: [self-directed-growth-generative-ai-learning-analytics, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026]
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:48:42-05:00"
-updated: "2026-12-02T00:48:42-05:00"
+updated: "2026-12-10T22:03:36-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -46,7 +46,7 @@ Jedno i drugie ma znaczenie w [[assessment|projektowaniu oceniania]] w erze AI, 
 
 Praktyki wchodzące pod to hasło są znane: samodzielne ocenianie według rubryki, samodzielny przegląd szkicu przed oddaniem, samokontrola rozwiązań zadań, [[reflection|prompty refleksyjne]] pytające, co uczący się zrobiłby inaczej, oraz zadania predykcyjne, w których student szacuje swoje wyniki, a potem je porównuje. Ich cel jest rozwojowy. Student, który przegląda własny szkic według kryteriów, ćwiczy ocenę, którą trenuje także recenzja rówieśnicza i informacja zwrotna od wykładowcy, i buduje wewnętrzny standard, którego użyje, gdy nikt nie patrzy.
 
-Dowody, że technika działa, i dotyczące tego, która jej wersja działa, pochodzą głównie z badań nad pisaniem i nad samoregulowanym uczeniem się. W badaniu porównawczym nad kompetencją w zakresie informacji zwrotnej studenci pierwszego roku (N = 118 w Chinach, 56 w grupie GenAI i 62 w grupie rówieśniczej) przeszli przez trzy cykle samooceny w ciągu jednego semestru. Przewaga grupy GenAI nad grupą rówieśniczą była niewielka i wynosiła tylko 0.17 punktu skali (częściowe eta kwadrat = 0.03), a praktyczny wniosek z badania jest ten, który się powtarza: samoocena wymaga rusztowania. Wstępnie wytrenowane rubryki, wytyczne do promptów i karty pracy to to, co odróżnia cykl samooceny budujący [[feedback-literacy|kompetencję w zakresie informacji zwrotnej]] od cyklu produkującego [[cognitive-offloading|odciążenie poznawcze]].
+Dowody, że technika działa, i dotyczące tego, która jej wersja działa, pochodzą głównie z badań nad pisaniem i nad samoregulowanym uczeniem się. W badaniu porównawczym nad kompetencją w zakresie informacji zwrotnej studenci [[undergraduate-education|pierwszego roku]] (N = 118 w Chinach, 56 w grupie GenAI i 62 w grupie rówieśniczej) przeszli przez trzy cykle samooceny w ciągu jednego semestru. Przewaga grupy GenAI nad grupą rówieśniczą była niewielka i wynosiła tylko 0.17 punktu skali (częściowe eta kwadrat = 0.03), a praktyczny wniosek z badania jest ten, który się powtarza: samoocena wymaga rusztowania. Wstępnie wytrenowane rubryki, wytyczne do promptów i karty pracy to to, co odróżnia cykl samooceny budujący [[feedback-literacy|kompetencję w zakresie informacji zwrotnej]] od cyklu produkującego [[cognitive-offloading|odciążenie poznawcze]].
 
 Samoocena jest też miejscem, w którym cykl [[self-regulated-learning|samoregulowanego uczenia się]] staje się widoczny jako umiejętność, a nie dyspozycja. W badaniu ze statystyki na studiach licencjackich studenci, którzy otrzymali wyraźne szkolenie w zakresie rusztowania skoncentrowanego na rozumowaniu (podpowiedzi krok po kroku i prompty weryfikacyjne), wypadli lepiej w późniejszym zadaniu wykonywanym bez pomocy modelu i wykazali lepszą kalibrację samooceny niż studenci, którzy bezkrytycznie opierali się na modelu. Ciekawy jest drugi wskaźnik: szacunki własnego rozumienia w grupie szkolonej lepiej zgadzały się z tym, co faktycznie potrafiła zrobić. Technika nastawiona na refleksję zmieniła właściwość pomiarową uczącego się.
 

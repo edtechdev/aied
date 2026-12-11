@@ -1,7 +1,7 @@
 ---
 title: Incrementi di apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-08T14:01:53-05:00"
+updated: "2026-12-10T18:30:13-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -11,7 +11,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -54,13 +54,13 @@ Risultati chiave della knowledge base:
 - La **[[burneo-can-edtech-close-learning-gaps-2026|meta-analisi della Banca Mondiale]]** aggrega 191 dimensioni d'effetto provenienti da 14 RCT per stimare che l'EdTech adattiva e abilitata dall'IA aumenti l'apprendimento di circa 0,125 ds in media — al di sopra della mediana degli RCT in educazione — pur non riscontrando alcun vantaggio dell'IA generativa rispetto agli strumenti adattivi precedenti.
 - **Gli incrementi sono interazioni contenuto-trattamento, non costanti.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit et al. (2025)]] mostrano che il rapporto ottimale tra esempi e problemi dipende dal contenuto di conoscenza: la pura [[retrieval-spacing-interleaving|pratica di recupero]] produce incrementi maggiori per i fatti verbatim, mentre la pratica integrata con esempi (alternanza di esempi svolti e problemi) produce incrementi maggiori per le abilità generalizzabili — evidenza diretta del fatto che «più pratica» non è sempre meglio e che gli incrementi dipendono dall'adattare il programma di addestramento alla componente di conoscenza che si sta apprendendo.
 
-### Il problema della misurazione nell'era dell'IA
+## Il problema della misurazione nell'era dell'IA
 
 Un tema centrale della ricerca sugli incrementi di apprendimento nella knowledge base è che **l'IA generativa può gonfiare la performance apparente senza produrre incrementi di apprendimento** — e che la scelta della misura di esito determina se questo risulti visibile. La [[generative-ai-reduced-study-time-math|ricerca]] e i [[stromberg-generative-ai-learning-penalty-secondary-2026|dati sul campo su larga scala]] mostrano una netta divergenza: l'uso dell'IA migliora i punteggi sui compiti assistiti dall'IA *abbassando* al contempo i punteggi su misure sorvegliate, a libro chiuso e non assistite. La [[genai-performance-vs-learning|ricerca su performance e apprendimento]] e le [[young-people-learning-generative-ai-rapid-review-2026|rassegne rapide]] distinguono pertanto la performance immediata supportata dall'IA dall'apprendimento durevole, e trattano le misure sommativo non assistite (vedi [[summative-assessment|valutazione sommativa]]) come il segnale affidabile di autentici incrementi di apprendimento.
 
 Anche la linea di base può essere gonfiata. Su 39 domande di pretest di fisica, le risposte corrette sono aumentate fino al 36% rispetto all'autunno 2024 — circa il 15% in media — con cali sulle domande in cui lo strumento rispondeva in modo errato, per cui un confronto pre/post può registrare un incremento che l'insegnamento non ha mai prodotto ([[smith-online-pretests-generative-ai-physics-2026|Smith et al., 2026]]). Il pretest che fissa il punto di partenza ha bisogno delle stesse condizioni non assistite del post-test.
 
-### Cosa mostra la ricerca sull'efficacia
+## Cosa mostra la ricerca sull'efficacia
 
 Attraverso gli [[rct|RCT]], le [[meta-analysis-systematic-review|meta-analisi]] e gli studi sul campo della knowledge base emerge un quadro coerente di **efficacia nell'apprendimento** (quali interventi di IA producano effettivamente incrementi di apprendimento, e di quale entità):
 
@@ -79,7 +79,7 @@ Attraverso gli [[rct|RCT]], le [[meta-analysis-systematic-review|meta-analisi]] 
 - **Nell'IA mediata dall'insegnante, la preparazione ha spostato gli incrementi e lo strumento no.** In 19 classi di matematica di scuole pubbliche brasiliane, gli studenti delle classi tenute da docenti formati hanno superato il gruppo di controllo, ma l'aggiunta del sistema AIED-U a quella formazione non ha prodotto alcun ulteriore incremento di apprendimento, e il carico di lavoro dei docenti era associato negativamente agli incrementi ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]).
 - **Il tutoring con IA può eguagliare il tutoring umano esperto negli incrementi ai test standardizzati.** In una valutazione con 2.383 partecipanti, il tutoring con IA aggregato era statisticamente equivalente al tutoring umano esperto negli incrementi di apprendimento al GRE (p = 0,015), con entrambi al di sopra di un controllo senza tutoring; gli autori propongono il costo per punto percentuale di incremento come unità di confronto tra tutor ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al., 2026]]).
 
-### Una mappa a livello di campo degli effetti dell'IA su apprendimento e rendimento
+## Una mappa a livello di campo degli effetti dell'IA su apprendimento e rendimento
 
 Il corpus della knowledge base — meta-analisi, RCT, quasi-esperimenti e studi sul campo — supporta un quadro articolato, a volte contraddittorio. I risultati si raggruppano in effetti positivi, negativi e condizionati.
 
@@ -114,7 +114,7 @@ Il corpus della knowledge base — meta-analisi, RCT, quasi-esperimenti e studi 
 - **L'IBL assistita dall'IA sostiene la creatività ma non necessariamente la risoluzione di problemi.** [[mujib-ai-ibl-creative-math-2026|Mujib et al.]] hanno migliorato la performance creativa e gli atteggiamenti, ma non la risoluzione critica dei problemi.
 - **L'[[student-experience|esperienza dello studente]] diverge dagli incrementi misurati.** [[absent-cognitive-baseline-2026|Gli studenti nativi dell'IA sopravvalutano il proprio apprendimento]], e [[ai-literacy-assessment-misalignment|l'autovalutazione non si allinea con la performance]] — le percezioni degli incrementi non sono evidenza affidabile di essi.
 
-### Le stime meta-analitiche degli incrementi di apprendimento sono gonfiate — da leggere con cautela
+## Le stime meta-analitiche degli incrementi di apprendimento sono gonfiate — da leggere con cautela
 
 I numeri sugli incrementi di apprendimento che dominano la sintesi di efficacia di questa pagina — in particolare le dimensioni d'effetto aggregate provenienti da meta-analisi — devono essere letti con una forte riserva: un'ondata di meta-ricerche mostra che le stime di sintesi positive del campo sono gonfiate da bias di pubblicazione, incoerenza dei costrutti e scorciatoie metodologiche.
 
@@ -127,23 +127,13 @@ I numeri sugli incrementi di apprendimento che dominano la sintesi di efficacia 
 
 **Conclusione sui numeri degli incrementi riportati sopra:** tratta le grandi dimensioni d'effetto aggregate dell'IA come limiti superiori, non come stime puntuali. Privilegia l'evidenza sugli incrementi di apprendimento proveniente da [[rct|RCT]] e studi sul campo ben progettati, con misure di esito standardizzate e non assistite (l'RCT sulle barriere di sicurezza, gli esperimenti Khanmigo e NUMI e la meta-analisi della Banca Mondiale sull'EdTech citate sopra), e leggi gli incrementi meta-analitici come provvisori e probabilmente sovrastimati finché la qualità delle sintesi non migliorerà. Il problema sopravvive anche alla correzione: tra gli articoli pubblicati dopo la ritrazione di una delle meta-analisi sottoposte ad audit, il 60% continuava a citarla come supporto autorevole per grandi incrementi di apprendimento con ChatGPT e nessuno ne riconosceva la ritrazione, per cui una stima ritirata continua a propagarsi. Questo è il motivo per cui la pagina [[limitations-in-aied-research|Limitations in AIEd Research]] documenta ora in dettaglio la crisi dell'evidenza meta-analitica.
 
-### Misurare ciò che conta
+## Misurare ciò che conta
 
 Gli incrementi di apprendimento si collegano alla [[assessment-validity|validità della valutazione]] — se le [[assessment|valutazioni]] non riescono a catturare la comprensione più profonda, le misure degli incrementi di apprendimento risultano fuorvianti. Si intersecano inoltre con l'[[cognitive-offloading|iperaffidamento]] e con il [[cognitive-offloading|offloading cognitivo]], laddove i miglioramenti apparenti della performance possono mascherare perdite di apprendimento, e con gli [[rct|ECA]] (trial randomizzati come disegno gold standard per individuare incrementi di apprendimento causali), e con le [[meta-analysis-systematic-review|meta-analisi]] (aggregazione delle dimensioni d'effetto tra studi per stabilire l'evidenza di efficacia del campo).
 
 - **Incrementi pre/post significativi da una [[pedagogy|pedagogia]] basata sugli errori dell'IA:** il corso di progettazione di database di [[pedagogy-ai-mistakes|Hosseini (2026)]] (n=13) ha mostrato incrementi di apprendimento ampi e significativi su item pre/post identici (media 4,25→6,83/7, *d* di Cohen = 1,49, *p* < 0,001), con incrementi non correlati alla fiducia pregressa nell'IA o nei database — il disegno integrato con l'IA di critica e raffinamento ha avvantaggiato gli studenti a prescindere dalle percezioni iniziali.
 
 Gli esperimenti più recenti segnano un confine a questo schema anziché contraddirlo. I principianti a cui è stato dato ChatGPT superavano molti più test generati dei principianti senza (410,7 contro 80,7) mentre la loro comprensione non migliorava, e gli studenti intermedi non guadagnavano nulla ([[chen-genai-programming-understanding-2026|Chen et al., 2026]]). Un secondo esperimento ha rilevato che il vantaggio di 14,09 punti di Copilot spariva a un retest non assistito una settimana dopo ([[gardella-copilot-fast-forgettable-2026|Gardella et al., 2026]]). La persistenza è l'eccezione in questa letteratura, per cui uno studio che la riporta è evidenza sul compito e sul progetto del supporto, non sull'assistenza dell'IA in generale.
-
-## Idee sbagliate comuni
-
-**«I punteggi sono saliti, quindi l'intervento ha prodotto apprendimento.»** È l'errore definitorio che questa pagina esiste per prevenire, e i dati sul campo mostrano entrambe le direzioni contemporaneamente: l'uso dell'IA migliora i punteggi nei compiti assistiti dall'IA mentre *abbassa* i punteggi su misure sorvegliate, a libro chiuso e non assistite ([[generative-ai-reduced-study-time-math|Rismanchian, 2026]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]). La scelta della misura determina se l'inflazione è visibile, perciò un incremento in un compito in cui l'IA è consentita è un'affermazione sulla performance nel compito, non sull'[[genai-performance-vs-learning|apprendimento]].
-
-**«La meta-analisi lo chiarisce: l'effetto è grande.»** La direzione dell'aggregazione e la sua ampiezza sono fatti diversi, e l'ampiezza raramente sopravvive allo scrutinio. [[genai-meta-analysis-programming-learning|La meta-analisi sull'IA generativa nella programmazione]] trova grandi incrementi di *produttività* accanto a **nessun incremento di apprendimento significativo** (g ≈ 0). [[burneo-can-edtech-close-learning-gaps-2026|La meta-analisi della Banca Mondiale]], che aggrega 191 dimensioni dell'effetto da 14 RCT, stima circa 0,125 DS per l'EdTech adattiva e abilitata dall'IA — rispettabile rispetto all'RCT educativo mediano, ma **senza alcun vantaggio dell'IA generativa rispetto agli strumenti adattivi precedenti**. Citare gli studi dell'era GPT come un salto di categoria sovrastima ciò che l'evidenza aggregata mostra.
-
-**«Più pratica e più [[personalized-learning|personalizzazione]] aiutano sempre.»** L'entità di un incremento dipende da ciò che si sta addestrando, non da quanto supporto viene fornito. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit et al. (2025)]] riportano che il mix ottimale di esempi svolti e problemi cambia con l'abilità obiettivo: la pura pratica di recupero produce incrementi maggiori per i fatti verbatim, mentre l'alternanza di esempi e problemi produce incrementi maggiori per le abilità generalizzabili. E [[lak2026-hint-button-unproductive-use|la ricerca sui pulsanti di suggerimento]] trova che il volume dei suggerimenti è associato negativamente all'apprendimento. Lo stesso «supporto» che aiuta una componente di conoscenza può sprecarne un'altra.
-
-**«Un risultato a un post-test differito è automaticamente un risultato di apprendimento durevole.»** Il differimento è necessario e non sufficiente. Ciò che distingue l'apprendimento durevole in questo corpus è la misurazione *non assistita* in condizioni differite, insieme all'evidenza che l'effetto non è portato dallo scaffolding che sarà assente al trasferimento.
 
 ## Implicazioni per la pratica
 
@@ -164,3 +154,13 @@ Gli esperimenti più recenti segnano un confine a questo schema anziché contrad
 - Pre-registra la misura di esito e dichiara se è consentita l'IA o non assistita. La direzione del risultato può capovolgersi solo per questa scelta.
 - Riporta le dimensioni dell'effetto rispetto a un confronto nominato, non rispetto a «approcci tradizionali» in astratto. Il risultato della Banca Mondiale è interpretabile solo perché nomina la propria classe di confronto.
 - Distingui esplicitamente l'inflazione della performance dallo spostamento dell'apprendimento, poiché i due implicano rimedi diversi — riprogettazione del compito contro re-insegnamento.
+
+## Idee sbagliate comuni
+
+**«I punteggi sono saliti, quindi l'intervento ha prodotto apprendimento.»** È l'errore definitorio che questa pagina esiste per prevenire, e i dati sul campo mostrano entrambe le direzioni contemporaneamente: l'uso dell'IA migliora i punteggi nei compiti assistiti dall'IA mentre *abbassa* i punteggi su misure sorvegliate, a libro chiuso e non assistite ([[generative-ai-reduced-study-time-math|Rismanchian, 2026]]; [[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg (2026)]]). La scelta della misura determina se l'inflazione è visibile, perciò un incremento in un compito in cui l'IA è consentita è un'affermazione sulla performance nel compito, non sull'[[genai-performance-vs-learning|apprendimento]].
+
+**«La meta-analisi lo chiarisce: l'effetto è grande.»** La direzione dell'aggregazione e la sua ampiezza sono fatti diversi, e l'ampiezza raramente sopravvive allo scrutinio. [[genai-meta-analysis-programming-learning|La meta-analisi sull'IA generativa nella programmazione]] trova grandi incrementi di *produttività* accanto a **nessun incremento di apprendimento significativo** (g ≈ 0). [[burneo-can-edtech-close-learning-gaps-2026|La meta-analisi della Banca Mondiale]], che aggrega 191 dimensioni dell'effetto da 14 RCT, stima circa 0,125 DS per l'EdTech adattiva e abilitata dall'IA — rispettabile rispetto all'RCT educativo mediano, ma **senza alcun vantaggio dell'IA generativa rispetto agli strumenti adattivi precedenti**. Citare gli studi dell'era GPT come un salto di categoria sovrastima ciò che l'evidenza aggregata mostra.
+
+**«Più pratica e più [[personalized-learning|personalizzazione]] aiutano sempre.»** L'entità di un incremento dipende da ciò che si sta addestrando, non da quanto supporto viene fornito. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit et al. (2025)]] riportano che il mix ottimale di esempi svolti e problemi cambia con l'abilità obiettivo: la pura pratica di recupero produce incrementi maggiori per i fatti verbatim, mentre l'alternanza di esempi e problemi produce incrementi maggiori per le abilità generalizzabili. E [[lak2026-hint-button-unproductive-use|la ricerca sui pulsanti di suggerimento]] trova che il volume dei suggerimenti è associato negativamente all'apprendimento. Lo stesso «supporto» che aiuta una componente di conoscenza può sprecarne un'altra.
+
+**«Un risultato a un post-test differito è automaticamente un risultato di apprendimento durevole.»** Il differimento è necessario e non sufficiente. Ciò che distingue l'apprendimento durevole in questo corpus è la misurazione *non assistita* in condizioni differite, insieme all'evidenza che l'effetto non è portato dallo scaffolding che sarà assente al trasferimento.

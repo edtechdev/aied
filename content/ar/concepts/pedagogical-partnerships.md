@@ -9,7 +9,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T22:16:26-05:00"
 connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
 ---
@@ -75,6 +75,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 - **الشراكة للحفاظ على الثقة التربوية.** في مواجهة عدم يقين الذكاء الاصطناعي و"عار الذكاء الاصطناعي"، تُقدّم ممارسات الشراكة التي تُغذّي *الثقة التربوية* — علاقة تعلّم واثقة ومتبادلة منفتحة على عدم اليقين ومُتّجَهة معًا عبر الحوار — سبيلًا للحفاظ على النواة العلائقية للتعليم ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **الشباب مصممون مشاركون لأنظمة الذكاء الاصطناعي.** تُشرك مقاربات التصميم التشاركي الطلاب المهمّشين تاريخيًا شركاءً في تصميم أنظمة الذكاء الاصطناعي التي ستؤثر في صفوفهم، مُظهِرةً قيم الطلاب والتزاماتهم [[ethics|الأخلاقية]] ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **حقائق الطلاب المعيشة بوصفها مدخلًا للتصميم.** تُنير أطر كالتربية المتشابكة الحقائق المعقّدة "الفوضوية" التي يتنقل فيها الطلاب مع الذكاء الاصطناعي، مجادلةً بأن السياسات والإرشادات ينبغي أن تُصمَّم مشتركةً مع الطلاب في ضوء خبراتهم المعيشية لا أن تُفرض من الأعلى ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
+- إن حدّ الشراكة يقع حيث تجلس السلطة التفسيرية، لا في مقدار الصوت الذي تُتيحه. في دراسة جامعية بريطانية عن الذكاء الاصطناعي التوليدي، ساعد سفيران طلابيان مدرَّبان على وضع الأهداف وأنتجا أول الترميزات المفتوحة، ولذلك ظهرت حدود التقويم بمصطلحات الطلاب أنفسهم؛ ثم أجرى أعضاء الهيئة الأكاديمية الأقدم تمريرًا استنباطيًا أسند تلك الترميزات إلى [[self-determination-theory|نظرية التحديد الذاتي]]، وهذا التمرير هو ما حسم النتيجة الرئيسية. ولا يقدّم التقرير رقم اتفاق بين المرمِّزين ولا حالة سالبة. فقد اشترت الشراكة فئاتٍ مؤسَّسة على الأرض وتركت الإطار لدى الهيئة، وهو ادعاء أضيق من سدّ فجوة صوتية ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
 وهذه الخطوط تتقاسم ادعاءً جوهريًا: أن الناس الذين سيحيون مع [[ai-education|الذكاء الاصطناعي في التعليم]] — الطلاب — يجب أن يُشركوا إشراكًا ذا معنى في تشكيله، وإلا فإن الأدوات والسياسات والممارسات الناتجة معرّضة لأن تكون غير موثوقة أو غير منصفة أو غير فعّالة.
 
@@ -93,7 +94,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 ## موضوعات البحث الرئيسية
 
-- ما إذا كانت الشراكة تحسّن [[learning-gains|نتائج التعلّم]] و[[student-engagement|مشاركة الطلاب]] و[[motivation|الدافعية]] والإحساس بالانتماء، وكيف تفعل ذلك.
+- ما إذا كانت الشراكة تحسّن [[learning-gains|نتائج التعلّم]] و[[student-engagement|مشاركة الطلاب]] و[[motivation|الدافعية]] و[[belonging|الإحساس بالانتماء]]، وكيف تفعل ذلك.
 - الشروط العلائقية — الثقة، والأمان النفسي، والحوار، والمسؤولية المشتركة — اللازمة لإيجاد الشراكات والحفاظ عليها.
 - كيف يُتيح الذكاء الاصطناعي الشراكة ويعقّدها في الوقت نفسه: إذ يصمّم الطلاب أدوات الذكاء الاصطناعي وسياساته مشتركةً، وبينما تهدد الروايات النقصية حوله الثقة التي تقوم عليها الشراكة.
 - الإنصاف في الشراكة: أي الطلاب يشاركون، وأيّ الأصوات يُمركز، وكيف يوزّع شكلا الصف الكامل والانتقائي المنفعة.

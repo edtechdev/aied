@@ -1,7 +1,7 @@
 ---
 title: サステナビリティ
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_of: concepts/sustainability
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -58,6 +58,8 @@ AI 教育におけるサステナビリティは、重なり合う3つの枠組�
 - **サステナビリティ意識を涵養する AI 統合型カリキュラム。** [[liu-ai-sustainable-engineering-education-2026|Liu 他 (2026)]]は AI-SEE 枠組み(知性駆動・グリーン賦権・責任牽引・実践統合)を提案します。これは AI を[[curriculum-design|カリキュラム]]全体にわたって認知的[[scaffolding|足場かけ]]およびシステムレベルのサステナビリティ分析のための資源として統合するものです。144人の学生を対象とした工学の事例では、個人的・学問的・職業的・社会的な水準にわたって行動的な[[student-engagement|関与]]を生み出し、教室を超えた社会的な拡散とともに、サステナビリティ意識を高めました。
 - **グリーン教育と持続可能な教育における AI。** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]]は、持続可能な開発の教授法の制約の下での AI 支援による[[learning-design|教授設計]]が、教師のワークフローと[[pedagogy|教授学的]]な設計を改善することを見出しました。[[riandi-teacher-ai-green-energy-education-2026|Riandi 他 (2026)]]は、教師の科学・グリーンエネルギー分野における AI の実践的な利用と、ESD に沿った教材の開発への関与が——抽象的な AI の知識や態度よりも——AI を[[k-12|グリーンエネルギー教育]]に統合する能力を予測することを見出しました。
 - **価値に基づく営みとしてのサステナビリティ。** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]]は、AI の持続可能な教育への貢献は条件的でガバナンスを介在すると論じています。導入が技術化や商品化ではなく、明示的な教育的価値と人間中心の目的に従属するときにのみ、AI はサステナビリティを支えるのです。これはサステナビリティを[[ethics|教育における倫理]]と[[critical-pedagogy|批判的教育学]]に結びつけます。
+
+感情的な経路についての証拠は、その枠づけよりも薄いものです。小規模な実演では、汚染された風景を生成的に埋めた画像が、実際の写真のおよそ2倍の皮膚電気的覚醒を生みましたが、共感と管理責任（stewardship）は測定されていませんでした（[[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]）。
 
 ## AI 自身を持続可能にする
 

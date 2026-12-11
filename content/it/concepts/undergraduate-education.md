@@ -1,7 +1,7 @@
 ---
 title: Studi di primo ciclo
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:21:20-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -115,7 +115,7 @@ Gli studenti del primo anno arrivano con abitudini formate a scuola e poco stand
 
 ## Connessioni
 
-L'undergraduate si colloca tra due fasce studiate con metodi diversi. La [[secondary-education|secondaria]] presuppone frequenza obbligatoria, un adulto che media lo strumento e l'aula come unità di adozione. L'insegnamento universitario presuppone discenti che fissano i propri orari e tratta il corso come l'unità. La [[higher-ed|istruzione superiore]] è il quadro più ampio — [[governance|governance dell'IA]], [[educational-development|sviluppo del corpo docente]], acquisti e programmi professionali — e la maggior parte dell'evidenza sull'accuratezza della correzione e sulla [[educational-policy-ai|policy istituzionale]] si trova lì. La [[graduate-education|formazione post-laurea]] sposta l'unità di lavoro dal corso alla ricerca supervisionata, dove la domanda diventa il giudizio. [[education-levels|Livelli di istruzione]] espone l'intero insieme di fasce.
+L'undergraduate si colloca tra due fasce studiate con metodi diversi. La [[secondary-education|secondaria]] presuppone frequenza obbligatoria, un adulto che media lo strumento e l'aula come unità di adozione. L'insegnamento universitario presuppone discenti che fissano i propri orari e tratta il corso come l'unità. La [[higher-ed|istruzione superiore]] è il quadro più ampio — [[governance|governance dell'IA]], [[educational-development|sviluppo del corpo docente]], acquisti e [[professions-education|programmi professionali]] — e la maggior parte dell'evidenza sull'accuratezza della correzione e sulla [[educational-policy-ai|policy istituzionale]] si trova lì. La [[graduate-education|formazione post-laurea]] sposta l'unità di lavoro dal corso alla ricerca supervisionata, dove la domanda diventa il giudizio. [[education-levels|Livelli di istruzione]] espone l'intero insieme di fasce.
 
 ## Implicazioni per la pratica
 

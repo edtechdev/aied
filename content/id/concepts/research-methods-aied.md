@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
-updated: "2026-11-04T02:20:32-05:00"
+updated: "2026-12-10T19:33:53-05:00"
 translation_of: "concepts/research-methods-aied"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -193,6 +193,8 @@ Untaian metodologis yang berbeda — [[usability-research|penelitian kegunaan da
 Dalam praktiknya, penelitian AI dalam pendidikan jarang jatuh dengan rapi ke dalam satu tradisi. Bukti terkuat melakukan triangulasi: evaluasi komputasional atau kegunaan menetapkan bahwa suatu sistem berhasil, eksperimen menetapkan bahwa ia menyebabkan pembelajaran, instrumen kuantitatif mengukur konstruknya, dan kerja kualitatif mengungkap mekanisme serta maknanya — bersama-sama menjawab baik *apakah* suatu alat membantu pembelajaran maupun *bagaimana dan mengapa*.
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]] menambahkan untaian bibliometrik yang berdiri terpisah dari keempatnya: memetakan 407 catatan melalui jaringan ko-kata dan ko-kepengarangan untuk melacak perkembangan konseptual suatu bidang. Penulis menegaskan bahwa pembacaan SWOT yang dibangun di atasnya adalah perangkat interpretatif, bukan teknik analitis independen, yang menandai batas antara sintesis dan analisis dalam tradisi ini.
+
+Pemodelan topik memperluas untaian bibliometrik itu ke seluruh korpus dan menambahkan sumbu waktu. LDA sepuluh topik yang dipasang pada 5.821 abstrak yang diterbitkan antara 2016 dan 2025 menetapkan setiap abstrak ke topik dengan probabilitas tertinggi, lalu membaca perubahan dari proporsi tahun ke tahun dari satu pemasangan statis itu. Desainnya membawa batas yang tidak dibawa datanya. Penurunan proporsi sebuah topik mencatat reklasifikasi sama mudahnya dengan berkurangnya aktivitas, karena sebuah abstrak berpindah antara label bertetangga pada perbedaan kosakata yang kecil, dan sepuluh label itu dibaca langsung dari model oleh penulisnya, tanpa pengode kedua dan tanpa nilai koherensi yang dilaporkan. Berbeda dari [[meta-analysis-systematic-review|tinjauan sistematis]], tidak ada yang menyaring atau menilai abstraknya ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 - **"Sebuah statistik dapat dipercaya begitu ia dihitung."** Tolok ukur memeriksa pemeriksanya lebih dulu. Setiap probe dan setiap putusan kecuali enam kumpulan statistik yang disebutkan dijalankan pada penilai tersimulasi dengan efek yang ditanamkan dan tanpanya, dan ukuran yang pemeriksaannya tidak menemukan efek tertanam dilaporkan sebagai tidak terukur alih-alih sebagai hasil. Laporannya dihasilkan dari markdown dan kode mereka sendiri, sehingga setiap angka yang dicetak tertaut ke berkas dan bidang asalnya serta dihitung ulang saat pembangunan. [[porcaro-ai-grading-benchmark-2026|Sebuah Putusan adalah keputusan desain yang dapat diuji]] sebelum hasil nyata apa pun dibaca.
 

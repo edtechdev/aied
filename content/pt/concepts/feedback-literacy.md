@@ -1,7 +1,7 @@
 ---
 title: Letramento em feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T21:08:53-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,7 +10,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -60,9 +60,9 @@ O letramento em feedback é amplamente enquadrado como um conjunto de capacidade
 
 ## Como o letramento em feedback aparece na pesquisa
 
-- **O letramento em feedback como moderador do valor do feedback por IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] mostram que o letramento em feedback modera a ligação entre a aceitação do ChatGPT e a [[self-regulated-learning|aprendizagem autorregulada]]: estudantes com letramento mais forte percebem maior benefício de ARS no feedback por IA, enquanto estudantes com letramento mais fraco mostram efeitos mínimos ou até negativos ([[cognitive-offloading|dependência excessiva]]). O letramento em feedback é uma condição de contorno para que os estudantes consigam \"dar sentido\" ao feedback por IA.
+- **O letramento em feedback como moderador do valor do feedback por IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] mostram que o letramento em feedback modera a ligação entre a aceitação do ChatGPT e a [[self-regulated-learning|aprendizagem autorregulada]]: estudantes com letramento mais forte percebem maior benefício de ARS no feedback por IA, enquanto estudantes com letramento mais fraco mostram efeitos mínimos ou até negativos ([[cognitive-offloading|dependência excessiva]]). O letramento em feedback é uma condição de contorno para que os estudantes consigam "dar sentido" ao feedback por IA.
 
-- **O letramento em feedback como via do uso da GenAI para o pensamento crítico:** em 421 estudantes de graduação chineses, a associação do uso de GenAI com o [[self-report-measures|pensamento crítico autorrelatado]] passava quase inteiramente pelo letramento em feedback em GenAI (β=0,185, 71,98% do efeito total), e essa via se fortalecia à medida que o pensamento reflexivo subia (índice de mediação moderada = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
+- **O letramento em feedback como via do uso da GenAI para o pensamento crítico:** em 421 [[undergraduate-education|estudantes de graduação]] chineses, a associação do uso de GenAI com o [[self-report-measures|pensamento crítico autorrelatado]] passava quase inteiramente pelo letramento em feedback em GenAI (β=0,185, 71,98% do efeito total), e essa via se fortalecia à medida que o pensamento reflexivo subia (índice de mediação moderada = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
 - **O letramento em feedback prediz a aprendizagem na escrita assistida por IA:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] concluem que o letramento em feedback foi o único preditor positivo significativo da nota na redação em uma tarefa de redação aprimorada por IA, enquanto [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] desenvolvem e validam uma escala de Letramento em Feedback por IA (AIFL) e mostram que ela prediz a incorporação do feedback.
 - **O ciclo letramento–engajamento corre nos dois sentidos.** Um painel de intercepto aleatório de três ondas com 399 estudantes de graduação chineses constatou que o letramento em feedback por IA predizia o engajamento agêntico posterior (β = 0,222) e que o caminho inverso era igualmente forte (β = 0,263), com um teste de Wald incapaz de separar suas magnitudes ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]).
@@ -88,11 +88,13 @@ O letramento em feedback é amplamente enquadrado como um conjunto de capacidade
 
 - **O letramento em feedback é a rota do feedback de IA para a autorregulação.** Em um estudo de duas ondas com 520 estudantes chineses de graduação, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] constatou que o letramento em feedback carregou 32,4% da associação entre o uso de feedback de IA generativa e a autorregulação da escrita posterior, contra 9,1% por meio de menor ansiedade de escrita.
 
+- **Sondar é uma capacidade por direito próprio, não apenas mais busca.** Uma escala de 26 itens de comportamento de letramento em feedback por IA, validada com 489 estudantes de graduação chineses, separa a busca de informação da *sondagem e interação*: pedir razões, contestar uma recomendação e apresentar evidências contrárias a ela ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]]). Sua rede de itens colocou o julgamento de credibilidade e a interação crítica em um único agrupamento denso, com julgar se um conselho se ajusta à própria necessidade e aplicá-lo à tarefa atual como as pontes mais fortes para as outras dimensões.
+
 - **O letramento em feedback pode ser ensinado, e a IA pode fornecer o material de prática.** Um guia conceitual orienta os instrutores a gerar um espectro graduado de amostras de trabalho de IA — que atendem a todos, a alguns e a nenhum dos critérios — e então conduzir os estudantes por crítica modelada, análise guiada em classe e avaliação independente ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington e Hock (2026)]]).
 
 ## Por que o letramento em feedback importa para a IA na educação
 
-A IA muda o feedback em duas direções que ambas elevam as apostas do letramento em feedback. Primeiro, a IA aumenta drasticamente o *volume e a imediatez* do feedback ([[ai-feedback-quality|qualidade do feedback por IA]], [[feedback|Loop de Feedback]]), de modo que os estudantes confrontam muito mais feedback que precisam triar e avaliar. Segundo, o feedback gerado por IA carrega riscos distintos — imprecisão, [[hallucination-risk|alucinação]] e a \"ilusão de domínio\" — que exigem habilidades de [[critical-thinking|avaliação crítica]] e vigilância contra a dependência excessiva e a [[llm-fallacy-misattribution|atribuição equivocada]]. O letramento em feedback se torna, portanto, um componente central do [[ai-literacy|letramento em IA]]: saber não apenas como fazer prompting de uma IA para obter feedback, mas como julgar se o feedback vale a pena ser acatado e como convertê-lo em aprendizagem genuína, em vez de conclusão de tarefa.
+A IA muda o feedback em duas direções que ambas elevam as apostas do letramento em feedback. Primeiro, a IA aumenta drasticamente o *volume e a imediatez* do feedback ([[ai-feedback-quality|qualidade do feedback por IA]], [[feedback|Loop de Feedback]]), de modo que os estudantes confrontam muito mais feedback que precisam triar e avaliar. Segundo, o feedback gerado por IA carrega riscos distintos — imprecisão, [[hallucination-risk|alucinação]] e a "ilusão de domínio" — que exigem habilidades de [[critical-thinking|avaliação crítica]] e vigilância contra a dependência excessiva e a [[llm-fallacy-misattribution|atribuição equivocada]]. O letramento em feedback se torna, portanto, um componente central do [[ai-literacy|letramento em IA]]: saber não apenas como fazer prompting de uma IA para obter feedback, mas como julgar se o feedback vale a pena ser acatado e como convertê-lo em aprendizagem genuína, em vez de conclusão de tarefa.
 
 [[ai-feedback-ecosystem-higher-education-2026|Bearman e colegas (2026)]] acrescentam mais uma demanda a essa lista. No estudo de oficina deles, os estudantes não estavam gerenciando uma fonte de feedback, mas uma rede: pesavam os comentários dos educadores contra a saída da IA, as rubricas, os materiais do curso e os pares, e, quando o feedback humano era lento, continuavam trabalhando com a IA como solução provisória, revisando depois caso ela os tivesse enganado. Os autores sugerem que os estudantes podem agir como seu próprio humano-no-circuito ao gerenciar essas relações, da tarefa granular à trajetória mais ampla, o que é, ele mesmo, uma capacidade de letramento em feedback. O aviso deles é que são os comentários finos ou tardios dos educadores o que empurra os estudantes rumo a fontes não verificadas.
 
@@ -108,6 +110,6 @@ Agir sobre o feedback não é o mesmo que melhorar o artefato. Entre 22 professo
 
 ## Ideias equivocadas comuns
 
-- **"O feedback por IA melhora o pensamento crítico diretamente."** Em **421 estudantes de graduação chineses**, a associação do uso de GenAI com o [[self-report-measures|pensamento crítico autorrelatado]] **passou pelo letramento em feedback**. O letramento é o mediador, de modo que uma intervenção que acrescenta feedback por IA sem construir a capacidade de lê-lo ataca o termo errado.
+- **"O feedback por IA melhora o pensamento crítico diretamente."** Volume não é mecanismo: acrescentar feedback por IA sem construir a capacidade de lê-lo ataca o termo errado, e ganhos [[self-report-measures|autorrelatados]] não são ganhos demonstrados.
 - **"O letramento é uma pré-condição, não um resultado."** Um **painel de intercepto aleatório de três ondas com 399 estudantes de graduação chineses** constatou que o letramento em feedback por IA prediz o engajamento agêntico **posterior** (**β = 0,222**), de modo que o ciclo corre nos dois sentidos. Ele é dinâmico, e não um portão a atravessar uma única vez.
 - **"A acionabilidade é o que faz o feedback mudar a escrita."** Ao longo de três ciclos de escrita–feedback–revisão em **duas turmas intactas de 48 estudantes cada**, **a compreensão foi a dimensão** que carregou o retorno da revisão. Um feedback que o estudante não consegue interpretar não melhora por ser tornado mais acionável.

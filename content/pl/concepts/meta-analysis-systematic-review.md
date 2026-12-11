@@ -10,7 +10,7 @@ methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-ai
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, rct, ai-ed-evaluation, ai-assisted-educational-research, benchmark, educational-measurement, assessment-validity, learning-gains, summative-assessment, ai-education, higher-ed, simulation]
 connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-programming-learning, ai-vocational-education-training-review, ai-collaborative-learning-systematic-review, genai-higher-education-systematic-review-2026, zerkouk-comprehensive-review-its-2025, chatgpt-critical-creative-thinking-review, stanford-evidence-base-ai-k12-2026, liu-ai-literacy-interventions-meta-analysis-2026, genai-writing-performance-meta-analysis-2026, ai-literacy-heptagon-2026, genai-scenario-based-healthcare-education-2026, alsheikh-mapping-ai-integration-higher-education-2026, agarwal-ethical-values-norms-aied-2026, li-language-educators-genai-review-2026, dabaghi-ai-dyslexia-education-review-2026, riedmann-reinforcement-learning-education-review-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, teacher-intervention-k12-ai-based-instruction-2026, chen-digital-ai-foreign-language-skills-meta-analysis-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yalcin-genai-programming-education-systematic-review-2026, genai-cognitive-offloading-learner-agency-review-2026, khodjaev-genai-outcomes-meta-analysis-2026, tie-responsible-genai-use-academic-writing-review-2026, kim-ai-embodied-learning-review-2026, govea-sotomayor-personalized-learning-meta-analysis-2026]
 translation_of: concepts/meta-analysis-systematic-review
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-03T22:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:48:40-05:00"
-updated: "2026-12-01T22:48:40-05:00"
+updated: "2026-12-10T22:02:30-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -151,6 +151,8 @@ W krajobrazie metodologicznym meta-analiza i przegląd systematyczny to rodzina 
 ## GenSI w uczeniu się przez scenariusze w ochronie zdrowia
 
 - **Przegląd GenSI w uczeniu się przez scenariusze w ochronie zdrowia zgodny z PRISMA 2020.** Neto i współpracownicy (2026) systematycznie przeszukali pięć baz danych (9 listopada 2025) w poszukiwaniu recenzowanych badań nad GenSI w edukacji zdrowotnej opartej na scenariuszach, przypadkach, problemach i [[simulation|symulacji]], przesiewając 1,151 rekordów do 23 włączonych badań ocenionych za pomocą [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Ich synteza tematyczna ujawniła sześć przekrojowych wątków zakotwiczonych w [[prompt-engineering|projektowaniu promptów]] jako specyfikacji dydaktycznej oraz udokumentowała luki w standaryzacji walidacji, projektach podłużnych i porównawczych oraz kwantyfikacji efektywności — wzorzec rygorystycznego, [[medical-education|dziedzinowego]] przeglądu systematycznego GenSI.
+
+**Literatura o informacji zwrotnej od SI jest duża, niedawna i skoncentrowana.** Przegląd zakresowy z 2026 roku przesiał ponad 32 000 rekordów, aby włączyć 104 badania opublikowane między 2008 a 2024 rokiem: dominują projekty eksperymentalne (49) i metody mieszane (44), 55 badań pochodziło z krajów azjatyckich (30 z Chin, 15 z USA), a ChatGPT był badanym narzędziem w 41 ([[lipnevich-ai-driven-feedback-scoping-review-2026|Lipnevich i wsp., 2026]]). Braki mają większe znaczenie niż liczby. Próby K-12, kraje o niskich dochodach i uczący się neuroróżnorodni są ledwie reprezentowani, więc połączone oszacowanie z tej literatury jest oszacowaniem o studentach szkolnictwa wyższego w kilku systemach korzystających z jednego komercyjnego modelu.
 
 ## Częste nieporozumienia
 

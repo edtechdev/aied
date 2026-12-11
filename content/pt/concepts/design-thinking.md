@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Pensamento de design (Design thinking)"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ O design thinking fica na interseção da criatividade, do ofício e da crítica
 
 - **IA na pedagogia do desenho e frameworks de educadores.** O design thinking também estrutura como os educadores constroem aprendizagem apoiada por IA. [[gaide-vibe-coding-k12-teachers|O GAIDE]] oferece um framework baseado em design thinking para professores do K-12 criarem ferramentas movidas por IA via [[vibe-coding|vibe coding]], elevando o letramento em IA dos professores e apoiando o aprender-criando como [[educational-development|desenvolvimento educacional]] e [[professional-training|formação profissional]]. A [[dot-framework-survey-2026|pesquisa do Framework DOT]] (n=72) fundamenta o design thinking na teoria de sistemas abertos e constatou que os praticantes usam frequentemente prompting iterativo e geração de conteúdo, mas subutilizam a avaliação de necessidades e os ciclos de feedback — uma lacuna prática-versus-teoria que operacionaliza a IA como colaborador cointeligente falível sob supervisão de [[human-in-the-loop-ai|humano no circuito]]. Até mesmo a [[social-robot-study-companions|cocriação de robôs sociais abertos]] com estudantes aplicou o Diamante Duplo (uma variante do design thinking), redesenhando a construção em torno da acessibilidade para que a reparabilidade e os princípios de [[open-source|código aberto]] se tornem lugares de aprendizagem continuada.
 
-**A mentalidade ela mesma é mensurável, e se move ao longo de um programa.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validaram cinco dimensões da mentalidade de design thinking em 409 estudantes de cinema de moda que usam AIGC e descobriram que os estudantes do terceiro ano eram mais altos nas cinco, com raciocínio abdutivo (0,865) e confiança criativa (0,760) como as maiores diferenças padronizadas — um resultado de [[design-education|educação em design]] que alternativas geradas sozinhas não evidenciam.
+**A [[mindset|mentalidade]] ela mesma é mensurável, e se move ao longo de um programa.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validaram cinco dimensões da mentalidade de design thinking em 409 estudantes de cinema de moda que usam AIGC e descobriram que os estudantes do terceiro ano eram mais altos nas cinco, com raciocínio abdutivo (0,865) e confiança criativa (0,760) como as maiores diferenças padronizadas — um resultado de [[design-education|educação em design]] que alternativas geradas sozinhas não evidenciam.
 
 ## Orientação prática
 

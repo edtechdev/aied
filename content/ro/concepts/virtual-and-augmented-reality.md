@@ -1,7 +1,7 @@
 ---
 title: Realitate virtuală și augmentată
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,7 +9,7 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: "concepts/virtual-and-augmented-reality"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Contra-dovezile sunt la fel de instructive. În prima meta-analiză a intervenț
 Cel mai clar rezultat negativ vine dintr-o implementare de atelier, nu dintr-o comparație de modalități. Într-un atelier de design arhitectural cu 27 de studenți, echipele care au folosit un pipeline GenAI plus XR multi-utilizator au scăzut mai mult la încrederea în [[self-efficacy|autoeficacitate]] de design (β = −1.675) și la așteptarea privind rezultatul (β = −2.088) decât echipele care au lucrat după fluxul obișnuit al cursului, fără diferență semnificativă în evaluările panelului de experți asupra prezentărilor lor ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Autorii explică rezultatul printr-o complementaritate dependentă de fază, cu frecare reală — GenAI pentru externalizarea ideilor provizorii, XR pentru evaluarea spațială și de scară —, alături de probleme de control, fidelitate dimensională, atenție partajată și confort la mișcare, o reamintire că instrumentarul imersiv adaugă costuri de interacțiune, nu doar capacitate.
 
 **Literatura este tânără și dispersată.** O cartografiere bibliometrică a educației STEM cu VR asistat de IA a găsit 241 de publicații în Dimensions între 2005 și 2025, dar 84.6% dintre ele au apărut în 2023-2025, cu inflexiunea de creștere în 2023, nu la pandemie ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan et al., 2026]]). Performanța citărilor a fost puternică: 92 din 127 de publicații cu scoruri normalizate pe domeniu se situau la sau peste media globală. Structura socială a domeniului era însă subțire, cu 774 din 789 de autori creditați pe o singură lucrare și 185 din 209 venue-uri apărând o singură dată. Pentru un cititor care cântărește studiile de efect de mai sus, această structură este rezerva: cea mai mare parte a dovezilor este recentă, iar puține grupuri de cercetare au acumulat un program susținut.
+
+**Punerea în practică în clasă, nu modalitatea, este variabila organizatoare.** O revizuire sistematică a 72 de studii AR/VR îmbogățite cu IA în învățământul superior ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil și Santiago, 2026]]) a constatat efecte concentrate în rezultate pe termen scurt și autoevaluate, cu experiențe favorabile, dar fără nicio diferență măsurabilă între condiții în mai multe studii; disponibilitatea se manifesta în designul sarcinii și în facilitare, nu era prezisă de atitudini.
 
 ## Fidelitate, prezență și decalajul de autenticitate
 

@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Myślenie projektowe leży na przecięciu kreatywności, rzemiosła i krytyki �
 
 - **SI w pedagogice projektowania i w ramach dla edukatorów.** Kształtuje też to, jak nauczyciele konstruują wspierane przez SI doświadczenia uczenia się. [[gaide-vibe-coding-k12-teachers|GAIDE]] proponuje opartą na myśleniu projektowym ramę dla nauczycieli K-12 tworzących narzędzia oparte na SI przez [[vibe-coding|vibe coding]], podnosząc ich kompetencje w zakresie SI i wspierając uczenie się przez tworzenie jako [[educational-development|rozwój edukacyjny]] i [[professional-training|szkolenie zawodowe]]. [[dot-framework-survey-2026|Badanie ramy DOT]] (n=72) zakotwicza myślenie projektowe w teorii systemów otwartych i stwierdza, że praktycy często stosują iteracyjne promptowanie i generowanie treści, ale niedostatecznie wykorzystują diagnozę potrzeb i pętle informacji zwrotnej — luka między praktyką a teorią, która operacjonalizuje SI jako omylnego współinteligentnego współpracownika pod nadzorem [[human-in-the-loop-ai|człowieka w pętli]]. Nawet [[social-robot-study-companions|współtworzenie otwartych robotów społecznych]] ze studentami zastosowało Double Diamond (wariant myślenia projektowego), przeprojektowując budowę wokół dostępności tak, by naprawialność i zasady [[open-source|open source]] stały się miejscami ciągłego uczenia się.
 
-**Sam sposób myślenia jest mierzalny i zmienia się w trakcie programu.** [[design-thinking-aigc-fashion-film-2026|Liu i wsp. (2026)]] zwalidowali pięć wymiarów nastawienia do myślenia projektowego u 409 studentów projektowania filmu mody korzystających z AIGC i stwierdzili, że studenci trzeciego roku byli wyżej we wszystkich pięciu, przy czym największe standaryzowane różnice dotyczyły rozumowania abdukcyjnego (0.865) i twórczej pewności (0.760) — wyniku [[design-education|edukacji projektowej]], którego same wygenerowane alternatywy nie dowodzą.
+**[[mindset|Sam sposób myślenia]] jest mierzalny i zmienia się w trakcie programu.** [[design-thinking-aigc-fashion-film-2026|Liu i wsp. (2026)]] zwalidowali pięć wymiarów nastawienia do myślenia projektowego u 409 studentów projektowania filmu mody korzystających z AIGC i stwierdzili, że studenci trzeciego roku byli wyżej we wszystkich pięciu, przy czym największe standaryzowane różnice dotyczyły rozumowania abdukcyjnego (0.865) i twórczej pewności (0.760) — wyniku [[design-education|edukacji projektowej]], którego same wygenerowane alternatywy nie dowodzą.
 
 ## Praktyczne wskazówki
 

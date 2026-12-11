@@ -2,7 +2,7 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: 教育開発
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T19:58:25-05:00"
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role, teacher-ai-competency]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [teacher-ai-competency, teacher-role, ai-literacy, metaphors-and-analogies, educational-policy-ai, higher-ed, k-12, learning-design, curriculum-design, professional-training, teacher-education, learning-sciences, educational-technology-developers, stakeholders]
-connected_articles: [jordan-faculty-ai-oer-creation-2025, crompton-faculty-technology-integration-standards-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, nicola-richmond-programwide-assessment-genai-2025, engineering-faculty-metaphors-ai-understanding-2026, fear-awe-genai-metaphor-workshops-2025, roe-perkins-furze-metaphors-critical-ai-literacy-2025, governing-unseen-ai-literacy-language-teachers-2026, sangwa-epiq-ai-faculty-readiness-2026, teacher-ai-adoption-confidence, institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-tpack-preservice-math-teachers, crewscaler-ai-upskilling-framework, ai-assessment-scale-reform, pchl-he-framework-genai-content-creation-2026, genai-pd-ai-pck-learning-gain-2026, genai-higher-education-systematic-review-2026, laidlaw-genai-identity-crisis-faculty-2026, zuo-instructor-power-genai-writing-2026, reflective-triangle-model-teacher-ai-2026, sutedjo-faculty-genai-tpack-21-2026, intelligent-tpack-pd-intervention-hongkong-2025, instructional-design-proficiency-masters-math-2026, talebzadeh-ai-group-activity-roles-2026, farazouli-navigating-uncertainty-teachers-genai-2026, chick-faculty-development-ethical-ai-2026, vassallo-ai-guilt-complex-faculty-2026, watson-rainie-ai-challenge-faculty-survey-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, physics-faculty-learning-community-ai-2026, faculty-ai-well-being-social-supports-2026, ai-competence-framework-landscape-2026, fajardo-ramos-teacher-education-ai-agenda-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, ma-ai-corpus-language-teaching-coi-2026, white-scandinavian-teachers-genai-attitudes-2026, yuan-teacher-need-satisfaction-genai-2026, bodek-prompted-to-explore-microlearning-2026, bursic-ai-residency-education-curriculum-2026, early-childhood-ai-holistic-competencies-review-2026, dangol-relief-or-displacement-teachers-generative-ai-2026, robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, wang-legacy-curriculum-ai-cte-renewal-2026, aalhe-capacity-disposition-genai-assessment-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, jiang-faculty-development-japan-2027, tian-transnational-faculty-development-governance-2027, ho-invariant-core-faculty-development-2027, sheridan-teaching-academics-genai-plans-2026]
+connected_articles: [jordan-faculty-ai-oer-creation-2025, crompton-faculty-technology-integration-standards-2026, bilgic-sever-ethical-dimensions-ai-higher-ed-2026, nicola-richmond-programwide-assessment-genai-2025, engineering-faculty-metaphors-ai-understanding-2026, fear-awe-genai-metaphor-workshops-2025, roe-perkins-furze-metaphors-critical-ai-literacy-2025, governing-unseen-ai-literacy-language-teachers-2026, sangwa-epiq-ai-faculty-readiness-2026, teacher-ai-adoption-confidence, institutional-change-framework-ai, genai-policies-higher-ed-computing, ai-tpack-preservice-math-teachers, crewscaler-ai-upskilling-framework, ai-assessment-scale-reform, pchl-he-framework-genai-content-creation-2026, genai-pd-ai-pck-learning-gain-2026, genai-higher-education-systematic-review-2026, laidlaw-genai-identity-crisis-faculty-2026, zuo-instructor-power-genai-writing-2026, reflective-triangle-model-teacher-ai-2026, sutedjo-faculty-genai-tpack-21-2026, intelligent-tpack-pd-intervention-hongkong-2025, instructional-design-proficiency-masters-math-2026, talebzadeh-ai-group-activity-roles-2026, farazouli-navigating-uncertainty-teachers-genai-2026, chick-faculty-development-ethical-ai-2026, vassallo-ai-guilt-complex-faculty-2026, watson-rainie-ai-challenge-faculty-survey-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, physics-faculty-learning-community-ai-2026, faculty-ai-well-being-social-supports-2026, ai-competence-framework-landscape-2026, fajardo-ramos-teacher-education-ai-agenda-2026, ussenbay-chemistry-teachers-ai-professional-development-2026, ma-ai-corpus-language-teaching-coi-2026, white-scandinavian-teachers-genai-attitudes-2026, yuan-teacher-need-satisfaction-genai-2026, bodek-prompted-to-explore-microlearning-2026, bursic-ai-residency-education-curriculum-2026, early-childhood-ai-holistic-competencies-review-2026, dangol-relief-or-displacement-teachers-generative-ai-2026, robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, wang-legacy-curriculum-ai-cte-renewal-2026, aalhe-capacity-disposition-genai-assessment-2026, chen-future-faculty-development-ai-2027, ji-judgement-space-dialogic-inquiry-2027, jiang-faculty-development-japan-2027, tian-transnational-faculty-development-governance-2027, ho-invariant-core-faculty-development-2027, sheridan-teaching-academics-genai-plans-2026, li-faculty-readiness-responsible-ai-integration-2026]
 connected_videos: [educators-ai-evolution]
 connected_podcasts: [orchestrators-not-sages]
 ---
@@ -157,6 +157,9 @@ AI の専門職的な開発を計画する教員開発者、学術的な指導�
 コホートモデルの実例は、ある大学図書館から報告されている。[[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]]は、Knowlesの成人学習原理とCLEARプロンプトフレームワークに基づき、4週間の講習、自主的なプロジェクト開発、ピアフィードバックを組み合わせた8週間のプログラムに対して、7名の教員に謝金を支給した。AIへの習熟度の向上は小幅であったのに対し、OERへの習熟度の向上はより大きく、著者らは、謝金および非常勤講師への支払いを可能にした労働組合協定を、事務的な手続きではなく介入の一部として扱っている。
 
 教育者は、道具の更新だと受け取った職能開発を避けて通ります。教育者、学生、教育開発の担当者への同じインタビューの中で、抵抗を招いた AI 研修は技術的な手順の説明でした。参加者が使えると述べたのは、自分の専門科目と、すでに行っている意思決定に結びついた支援であり、その採用は作業負荷と、教育の開発を任意のものとして扱う研究業績の文化によって制限されていました（[[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]）。これは採用の問題を、技能の不足から、どれだけワークショップの内容を積んでも埋まらない誘因の問題へと移します。
+
+教員が機関の方針についてどう考えているかは、実践を変えるかどうかを左右します。18の機関の教員374人を対象とした調査で、[[li-faculty-readiness-responsible-ai-integration-2026|Liら]]は、知覚された方針の支援が心理的な準備と関連し、準備が関与、革新、責任ある実践と関連することを見出しました。知覚された方針から関与への直接の経路は有意ではなく、責任ある実践への小さな直接経路は残りました。教育センターにとっての実践的な読みは、方針を公表することは介入ではないということです。教員が方針を支援として経験して初めて、それは教室で行うことに届きます。
+**実践的判断が目的であり、それは委任できない。**経営教育の議論は、生成AIが、洗練された情報生産を理解の証拠として扱う既存の習慣を露わにすると主張し、代わりに、特定の状況で何が善く適切かを熟慮する能力であるフロネーシスを組織化する目的として提案します（[[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron and Meekins, 2026]]）。解釈学が方法を提供します。理解は状況づけられ、対話的で、改訂可能であるため、カリキュラムは手続きの再現ではなく、事例の解釈を通じて働きます。専門的判断は自分の先入見を吟味することに依存しており、責任なく選択肢を生成するシステムにはそれができません。
 
 ## よくある誤解
 

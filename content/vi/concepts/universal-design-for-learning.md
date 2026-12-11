@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế phổ quát cho học tập (Universal Design for Learning)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -16,10 +16,10 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/universal-design-for-learning"
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -44,6 +44,7 @@ UDL dựa trên nhận định rằng sự biến thiên của người học l�
 - **Nhiều phương thức tham gia** — "vì sao" của việc học: những cách đa dạng để tạo động lực và duy trì hứng thú, kết nối với sự liên quan, và hỗ trợ [[self-regulated-learning|tự điều chỉnh]].
 - **Nhiều phương thức biểu đạt** — "cái gì" của việc học: trình bày thông tin ở nhiều định dạng khác nhau (văn bản, âm thanh, hình ảnh, tương tác) để mọi người học có thể cảm nhận và hiểu được.
 - **Nhiều phương thức hành động và diễn đạt** — "như thế nào" của việc học: đưa ra những cách đa dạng để người học thể hiện điều họ biết (viết, nói, xây dựng, trình diễn).
+- **Ba phương thức không được hiện thực hóa cùng một tốc độ, và phương thức ít được hiện thực hóa nhất lại khó đánh giá nhất.** Sáu người chấm điểm một chương trình sau trung học hai năm dành cho sinh viên có khuyết tật trí tuệ theo 26 chỉ báo được chuyển thể từ Hướng dẫn UDL. Biểu đạt đạt trung bình 4.50 trên 5 chỉ báo được đáp ứng đầy đủ (90.0 phần trăm), so với 6.50 trên 11 ở hành động và diễn đạt (59.1 phần trăm), nơi 19.7 phần trăm số đánh giá bị gắn cờ và độ đồng thuận đã hiệu chỉnh theo ngẫu nhiên giảm xuống .38 từ .78 ([[marino-udl-alignment-intellectual-disability-2026|Marino và cộng sự, 2026]]). Các chỉ báo được chấm thấp nhất là đặt mục tiêu do người học dẫn dắt, tự giám sát tiến bộ và rút dần hỗ trợ. Những điểm này đo mức độ căn chỉnh chứ không đo hiệu ứng, và cả sáu người chấm đều là người trong chương trình, ba người trong đó là đồng tác giả.
 
 ### UDL trong kỷ nguyên AI
 
@@ -67,7 +68,7 @@ UDL chuyển "sửa người học" thành "sửa thiết kế". Với giảng v
 **Tham gia — đưa ra nhiều cách để khơi gợi và duy trì động lực.**
 - Hãy để người học chọn cách họ tham gia: các phương án dựa trên vấn đề, dựa trên trò chơi, thảo luận, hoặc tự điều chỉnh nhịp độ.
 - Dùng AI để làm nổi bật sự liên quan — ví dụ cá nhân hóa, kết nối với thế giới thực, hoặc lựa chọn chủ đề — thay vì một nhiệm vụ chung chung duy nhất.
-- *Ví dụ:* Một khóa học dùng AI để sinh ra các ví dụ đã giải đa dạng gắn với những mối quan tâm khác nhau của người học (kinh doanh, y tế, nghệ thuật), để sinh viên chọn bối cảnh tạo động lực cho mình.
+- *Ví dụ:* Một khóa học dùng AI để sinh ra các [[worked-examples|ví dụ đã giải]] đa dạng gắn với những mối quan tâm khác nhau của người học (kinh doanh, y tế, nghệ thuật), để sinh viên chọn bối cảnh tạo động lực cho mình.
 
 **Biểu đạt — trình bày thông tin ở nhiều định dạng.**
 - Cung cấp cùng một nội dung dưới dạng văn bản, âm thanh, video và tương tác — AI có thể tự động sinh phụ đề, bản chép lời, bản tóm tắt và các cách giải thích thay thế ở những trình độ đọc khác nhau.

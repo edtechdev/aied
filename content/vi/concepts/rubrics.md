@@ -1,7 +1,7 @@
 ---
 title: "Tiêu chí đánh giá (Rubrics)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-11-30T10:24:19-05:00"
+updated: "2026-12-10T23:51:42-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/rubrics"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -75,7 +75,7 @@ Các con số độ tin cậy trong tài liệu này là có điều kiện, và
 
 Sự đồng thuận giữa những người chấm chứng nhận rubric dùng được, chứ không chứng nhận nó tương đương với công cụ mà nó thay thế. Năm giảng viên trong một buổi chuẩn hóa EAP đã chấm cùng năm bài viết bằng một rubric do ChatGPT soạn thảo mà nhóm của họ đã [[human-in-the-loop-ai|viết lại]], báo cáo hệ số tương quan nội lớp 0.935; các bài viết được chọn để trải khắp dải điểm, và không giảng viên nào dùng rubric mà mô-đun lẽ ra sẽ đặt. Thất bại của bản nháp nằm ở một thang mức được phân tách theo số lượng chứ không theo chất lượng, nên một bài phát triển tốt hai ý được chấm ngang với một bài phát triển sáu ý một cách nông — chính việc chỉnh sửa, không phải mô hình, là thứ mà sự đồng thuận đo lường ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang và Wang, 2026]]).
 
-Cấu trúc phân tích không phải là bảo đảm độ tin cậy. Trong một so sánh năm chiều trên hai mươi bài luận kỹ thuật bậc đại học, hai người đánh giá được huấn luyện làm việc từ cùng một rubric và cùng một buổi hiệu chỉnh đạt mức đồng thuận 0.471 ở tư duy phê phán và 0.706 ở năng lực thông tin, trong khi hệ số tương quan nội lớp gộp đọc là 0.784, một mức đồng thuận tổng thể tốt dựa trên một chiều nằm dưới ngưỡng của chính các tác giả. Chiều mà những người chấm không chia sẻ được lại mang khác biệt nhóm mà bài báo coi là một phát hiện. Việc tách một rubric thành các chiều mua lấy chẩn đoán và phải trả giá bằng khả năng so sánh, nên hệ số ở cấp ô cần đứng cạnh điểm số ở cấp ô như [[assessment-validity|bằng chứng hiệu lực]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang và cộng sự, 2025]]).
+Cấu trúc phân tích không phải là bảo đảm độ tin cậy. Trong một so sánh năm chiều trên hai mươi bài luận kỹ thuật [[undergraduate-education|bậc đại học]], hai người đánh giá được huấn luyện làm việc từ cùng một rubric và cùng một buổi hiệu chỉnh đạt mức đồng thuận 0.471 ở tư duy phê phán và 0.706 ở năng lực thông tin, trong khi hệ số tương quan nội lớp gộp đọc là 0.784, một mức đồng thuận tổng thể tốt dựa trên một chiều nằm dưới ngưỡng của chính các tác giả. Chiều mà những người chấm không chia sẻ được lại mang khác biệt nhóm mà bài báo coi là một phát hiện. Việc tách một rubric thành các chiều mua lấy chẩn đoán và phải trả giá bằng khả năng so sánh, nên hệ số ở cấp ô cần đứng cạnh điểm số ở cấp ô như [[assessment-validity|bằng chứng hiệu lực]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang và cộng sự, 2025]]).
 
 ## Bài mẫu, bài neo và chuẩn hóa
 

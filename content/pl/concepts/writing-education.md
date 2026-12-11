@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Pisanie (Writing)
 translation_of: concepts/writing-education
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-02T02:54:11-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -69,7 +69,7 @@ Zgodność jest właściwością tekstów, a nie oceniającego: [[automated-scor
 - **Uczciwość akademicka:** dane ankietowe komplikują wprost ramę pilnowania: wśród 504 studentów socjologii ([[student-genai-use-views-writing|Kuznetsov i wsp., 2026]]) 65 procent korzystało z GenAI przy zajęciach, ale tylko 3 procent do generowania tekstu zadania, a 2 procent do wytworzenia pełnego szkicu, przy czym obawa przed przewinieniem akademickim była drugim najczęstszym zmartwieniem (28 procent), a około jedna czwarta zgłaszała brak jakichkolwiek wytycznych (19 procent) lub wytyczne, które uznała za niejasne. W świetle tych danych problemem edukacji pisarskiej jest niejasność co do dozwolonego użycia, a nie powszechne generowanie tekstu. [[nash-preservice-teachers-classroom-ai-policies-2026|Nash i Burriss (2026)]] pokazują, jak taka niejasność powstaje na poziomie klasy. Kodując własne klasowe [[educational-policy-ai|polityki dotyczące SI]] 27 [[teacher-education|przyszłych]] nauczycieli języka angielskiego, stwierdzili, że 26 z 27 dopuszczało jakieś użycie [[generative-ai|generatywnej SI]], ale w przytłaczającej większości na warunkach określonych przez nauczyciela, przy czym 22 z 27 pozwalało na SI przy generowaniu pomysłów i burzy mózgów, a zabraniało komponowania przez SI zdań, akapitów lub prac. Granice rzadko były operacjonalizowane — jeden z uczestników pozwalał SI „rozpocząć myślenie" i ogłaszał „tu powinna przebiegać granica", nie mówiąc gdzie — a wiele polityk jednocześnie zakazywało zgłaszania tekstu SI i czyniło studentów odpowiedzialnymi za tekst SI, który zgłosili, co jest sprzecznością uniemożliwiającą studentom zgodność z zasadami. Dwadzieścia dwie z 27 polityk milczały całkowicie o czytaniu, oddając pracę nad rozumieniem wspieraną przez SI bez żadnych wytycznych.
 - **Granica przesuwa się wraz z zadaniem, a nie z narzędziem.** W 192 zapisach praktyki redagowanie było odpowiedzialne w 21 z 22 przypadków, podczas gdy tworzenie szkicu było odpowiedzialne w 11, sporne w 9 i problematyczne w 13, więc to oceniana zdolność, a nie narzędzie, wyznacza kategorię ([[tie-responsible-genai-use-academic-writing-review-2026|Tie, Gil Ortega i Zhao (2026)]]). Zaledwie cztery badania zdefiniowały granicę, zaprojektowały wokół niej interwencję i sprawdziły, czy decyzje były z nią zgodne.
 
-- **Polityka rozjeżdża się w pięciu miejscach.** Przeprowadzając wywiady z 20 studentami studiów licencjackich, Kim i współpracownicy wyróżniają pięć odrębnych miejsc polityki dotyczącej SI — intencję wykładowcy, politykę formalną, interpretację studenta, politykę własną i praktykę — oraz katalogują 23 racjonalizacje, w większości doraźne i post hoc, wyjaśniające, dlaczego reguły w jednym miejscu rzadko kształtują zachowanie w innym ([[student-rationalization-ai-writing|Kim i wsp. (2026)]]).
+- **Polityka rozjeżdża się w pięciu miejscach.** Przeprowadzając wywiady z 20 [[undergraduate-education|studentami studiów licencjackich]], Kim i współpracownicy wyróżniają pięć odrębnych miejsc polityki dotyczącej SI — intencję wykładowcy, politykę formalną, interpretację studenta, politykę własną i praktykę — oraz katalogują 23 racjonalizacje, w większości doraźne i post hoc, wyjaśniające, dlaczego reguły w jednym miejscu rzadko kształtują zachowanie w innym ([[student-rationalization-ai-writing|Kim i wsp. (2026)]]).
 - **Ocenianie to miejsce, w którym kończą się wytyczne.** W wywiadach z 24 wykładowcami pisania z Chin kontynentalnych, Hongkongu, Makau i Singapuru sześciu podało, że nie ma instytucjonalnej reguły, czy wolno im oceniać prace studentów za pomocą SI, a konsekwencją byli koledzy odmawiający z zasady, siedzący obok kolegów, którzy już to robią ([[wu-lam-genai-writing-assessment-professors-2026|Wu i Lam (2026)]]).
 - **Zgodność może maskować brak dociekania (wymazanie akademickie).** Na podstawie 49 relacji edukatorów [[academic-erasure-complexity-ai-writing-2026|Nwagboso i Atuba (2026)]] nazywają *wymazaniem akademickim* płynność, która spełnia wszelkie powierzchniowe kryteria, omijając epistemiczny wysiłek argumentacji, i wskazują jako jej źródło kulturę oceniania, w której rubryki nagradzające gładkość czynią użycie SI racjonalną odpowiedzią, a nie przewinieniem.
 - [[corbin-essay-time-genai-2026|Corbin i wsp. (2026)]] cofają to źródło dalej: oceniany esej stał się już raportem badawczym — teza, dowody, powtórzony wniosek — porzucając eseistyczną próbę, której wartość leżała w myśleniu, jakie pisanie wytwarzało.

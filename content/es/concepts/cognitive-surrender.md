@@ -1,7 +1,7 @@
 ---
 title: Rendición cognitiva
 created: "2026-09-28T21:09:18-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T17:51:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -15,9 +15,9 @@ connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,7 @@ Los hallazgos de laboratorio coinciden con el trabajo de campo y observacional q
 ## Diseñar y enseñar contra la rendición
 
 - **Haga de la verificación la tarea, no el consejo.** Exija una primera respuesta declarada antes de consultar a la IA y exija al estudiantado que nombre los puntos en los que la anuló. Esto convierte un paso de juicio invisible en un artefacto calificable.
+- **El modelo de Cao sitúa la frontera donde la regla de parada cambia de manos.** El modelo de la Frontera de Delegación Epistémica ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) propone que quien aprende sostiene umbrales separados para el encuadre de la pregunta, la selección de evidencia, la evaluación del fundamento y el cierre, y localiza el cruce decisivo en la transferencia conjunta de los dos últimos: si uno de ellos se retiene, queda una comprobación interna antes de que la respuesta se convierta en la razón para detenerse. El trabajo expone nueve proposiciones y un programa de cuatro estudios sin datos detrás, así que la frontera es una especificación por poner a prueba y no una línea observada. Eso da a la asignación de verificación su objetivo: lo que debe quedar con el estudiante no es la respuesta, sino el criterio que autoriza a cerrar la pregunta.
 - **Premie las anulaciones, no el uso.** En los experimentos, los incentivos ligados a la precisión elevaron la descarga hacia el 37% sin eliminar la rendición; los incentivos funcionan cuando hacen que comprobar tenga consecuencias, que es también el hallazgo que está detrás de la regla de colocación de [[brcic-effortless-trap-productive-struggle-2026|la Trampa Sin Esfuerzo]]: un ayudante sin salvaguardas dejó al estudiantado un 17% peor en un examen sin ayuda, y un modelo reconstruido que retenía las respuestas eliminó el daño.
 - **Enseñe a discriminar, no solo a desconfiar.** Como la necesidad de cognición y la inteligencia fluida predecían resistencia, mientras que la confianza autoinformada predecía vulnerabilidad, el objetivo entrenable es la capacidad de distinguir la buena salida de la mala en una tarea concreta. [[metacognitive-training-optimal-cognitive-offloading-2026|El entrenamiento en calibración]] con ensayos de predicción más retroalimentación es el prototipo ya desarrollado: una intervención breve redujo el sesgo de recuerdo en un análogo de laboratorio de la dependencia excesiva.
 - **Saque a la superficie el desacuerdo en lugar de la confianza.** Como el acceso inflaba la confianza incluso con respuestas erróneas, la jugada de diseño útil es una fricción que presente evidencia contradictoria, incertidumbres o contraargumentos, de modo que quien aprende tenga algo que evaluar en lugar de algo que aceptar. Los diseños con [[human-in-the-loop-ai|intervención humana en el circuito]], con peticiones de verificación y [[ai-use-disclosure|requisitos de declaración]], son la contraparte institucional.

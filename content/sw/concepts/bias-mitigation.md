@@ -1,6 +1,6 @@
 ---
 connected_resources: [writing-rhetoric-studies-in-the-loop]
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-12-11T00:05:53-05:00"
 title: Kupunguza Upendeleo
 created: "2026-10-13T06:34:00-04:00"
 type: concept
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-27T01:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -91,6 +91,8 @@ Utafiti wa hifadhi hii ya maarifa unaonyesha mikakati kadhaa inayokamiliana:
 - **Ukaguzi wa mfumo mzima:** [[antiskillbench-persona-skills-privacy-2026|ukaguzi wa ujuzi-wa-persona]] na ukaguzi wa mfumo kama utafiti wa kichujio cha kibaba unaonyesha thamani ya kukagua miundo katika hali za utambulisho kabla ya utekelezaji.
 - **Upimaji wa haki unakosekana kwa kiasi kikubwa mahali uchanganuzi unapopanua.** Mapitio ya wigo ya PRISMA-ScR ya masudio 421 yanayotumia NLP katika tathmini ya wanafunzi ya kufundisha yalipata kipimo rasmi cha haki katika masudio 8 tu (1.9%) na hatari ya matumizi ya taasisi katika 18, huku mipaka ya utafiti ikionekana katika 70.5% na ulinzi wa faragha katika 42.3%; waandishi wanasoma kuwa kuwepo kwa njia moja kama [[llm|LLM]] inapanua repertoa ya kiufundi bila kupata kwa uwiano katika uthibitishaji au kuripoti matumizi yenye uwajibikisho ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **Ukubwa wa kikundi si mbadala wa hasara:** mbili kati ya mbinu sita za haki za baada ya tukio zilielekeza marekebisho kwa vikundi vilivyokuwa na faida tayari kwa sababu zilitumia ukubwa wa kikundi kufafanua hasara; kugawa upya hasara kwa tofauti iliyoshuhudiwa ilielekeza mbinu moja lakini iliacha nyingine ikigeuka matabiri sifuri — kikomo cha kile ambacho kupunguza kwa baada ya tukio kinaweza kudai ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+- **Kutokuwa na upendeleo katika ilani hakuondoi ubaguzi katika uzalishaji wa picha; kunauhamisha.** Katika semina ya uzamili ya vyombo vya habari ambapo wanafunzi waliandika ilani zisizo na jinsia, ombi la jumla la profesa anayetoa mhadhara lilirudisha maprofesa wanaume weupe waliovaa suti katika marudio matatu, na wanawake walionekana tu katika la nne na la tano. Kundi tupu lilijazwa kutoka usambazaji wa mafunzo badala ya maneno ya ilani. Kutaja mada kulibadilisha picha badala yake: kuongeza "kuhusu ufeministi" kulibadilisha mwanazuoni na bango la kaulimbiu. Ilani isiyoegemea upande hufanya kazi kama kipimo cha [[generative-ai|uelekeo wa awali wa mfano]], si kama tiba yake ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] walilinganisha uwekaji upya wa uzito na upunguzaji upendeleo wa kishindani katika seti mbili za data za utabiri na kugundua kuwa hakuna mmoja uliotawala: mafunzo ya kishindani yaliongeza usahihi katika ASSISTments huku yakipanua vipimo viwili vya tofauti, na mtindo huo ukageuka katika OULAD.
 

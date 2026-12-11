@@ -8,7 +8,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -24,9 +24,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T22:45:00-05:00"
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -58,6 +58,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 
 تغطّي **[[dabaghi-ai-dyslexia-education-review-2026|المراجعة بينية التخصصات للذكاء الاصطناعي في عُسر القراءة (Dabaghi, D'Urso and Sciarrone, 2026)]]** السنوات 2018–2024 عبر 72 دراسةً وتجد الذكاء الاصطناعي مستخدمًا في الكشف والدعم المساعد و[[personalized-learning|التخصيص]]، مع تطوّر هذه الخيوط بالتوازي لا بالتكامل، وكون الميدان مدفوعًا بالفرصة التقنية أكثر من كون مدفوعًا بنظرية تربوية مُوحَّدة. يُظهر بحثها في الكشف ([[sensor-and-gaze-analytics|تخطيط الدماغ الكهربائي]]، وتتبّع العين، ونماذج [[machine-learning|تعلّم الآلة]]) وعدًا تشخيصيًّا للتدخّل المبكّر لكنه يحتاج غالبًا إلى عتاد مُتخصِّص وظروف مضبوطة، وهو ما يحدّ من الاستخدام في الصفوف العادية. وهذا هو الاختبار العملي الذي يُخفِق فيه هذا الخيط كله باستمرار: على الدعم أن يكون مُدمَجًا في المقرر الذي يدرسه الطالب فعلًا.
 
+وثمة دراسة أولية تراقب الاستخدام نفسه بدل مسحه لاحقًا. فقد جعل [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff وDommett وCompton (2027)]] 24 طالبًا، 12 من ذوي الخصوصية العصبية المتنوعة و12 نموذجيًا عصبيًا، يلخّصون مصادر في Microsoft Copilot ويعلّقون على إعادة عرض جلستهم. فلخّصت المجموعتان وأرجعتا المصادر وأعادت الصياغة وتحققّتا؛ لكن الأسباب اختلفت. فالمشاركون من ذوي الخصوصية العصبية المتنوعة سمّوا احتياجات معالجتهم، واستخدموا الأداة لتوفير الطاقة وإدارة المتطلبات التنفيذية، ووصفوها كسقالة للعمل الأكاديمي، وأنسن بعضهم التفاعل، بينما دارت روايات النموذجيين عصبيًا على السرعة والملاءمة.
+
 ## التوحد واضطراب نقص الانتباه مع فرط الحركة في الصفّ
 
 وجد **[[neurodivergent-computing-students|استقصاءٌ لـ24 طالب حوسبة ذوي تنوّع عصبي (توحديون و/أو مصابون باضطراب نقص الانتباه مع فرط الحركة) و20 قرينًا نموذجيًّا عصبيًّا]]**، مع أربع مقابلات معمّقة، انزعاجًا معتدًّا به من المهام التي تفتقر البنية الواضحة أو تحمل توقّعات غامضة — وأن البنى ذاتها التي تُلائم المتعلّمين النموذجيين عصبيًّا في [[active-learning|التعلّم النشط]] التعاوني قد تستبعد قرناءهم ذوي التنوّع العصبي. يقدّمها المؤلفون كأوّلية ومن أوائل الدراسات التي تُمركِز أصواتَ ذوي التنوّع العصبي في [[cs-education|تعليم الحوسبة]]، وهو أيضًا مقياسٌ لمدى قِلّة الدليل.
@@ -87,8 +89,10 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **كلُّ ما هنا تقريبًا مجموعةٌ واحدة.** التحليل البعدي للإعاقة بلا مُقارِن نموذجي عصبيًّا، فهو يُثبِت أن التدخّلات أفادت، لا أنها أفادت هذه الفئة بشكل مختلف.
 - **العيّنات صغيرة.** أربعة وعشرون طالبًا وأربع مقابلات في دراسة الحوسبة؛ 17 و10 في دراسة فيديو اضطراب نقص الانتباه مع فرط الحركة؛ و72 دراسةً في مراجعة عُسر القراءة مع خيوط ما تزال غير مقترنة.
 - **تختلف حدود الفئات عبر الدراسات،** فالمقارنة بين الدراسات لـ«النمط العصبي نفسه» محدودة — والفروق بين الفئات في التحليل البعدي مُبلَّغ عنها كغير معتدّ بها.
-- **يصف مراجعو الميدان ذاته الميدانَ بأنه مدفوع بالتقنية،**
+- **يصف مراجعو الميدان ذاته الميدانَ بأنه مدفوع بالتقنية،** وهو ما يعني أن دليل التدخّل رقيقٌ بالضبط حيث تكون إرشادات التصميم أقوى.
 - **توجد الآن دراسة مقارنة لاستخدام الذكاء الاصطناعي التوليدي.** مسح [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] 477 طالبًا جامعيًا وخريجًا يابانيًا بوجود اضطرابات النمو العصبي وبدونها، فلم يجد فرقًا معتدًّا بين المجموعتين في الاستخدام الأسبوعي أو المهارات المقيَّمة ذاتيًا أو الفوائد المدرَكة أو حاجات الدعم. لم يرتفع إلا التفاعل الصوتي والتفاعل مع الصور في مجموعة الاضطرابات النمائية، فلذلك صار للفجوة أحادية المجموعة أعلاه مُقارِن مباشر واحد. وهو ما يعني أن دليل التدخّل رقيقٌ بالضبط حيث تكون إرشادات التصميم أقوى.
+
+**يمكن أن يكون الموقف التعليمي هو هدف التصميم.** وجدت دراسة مستخدمين صغيرة على 21 شابًا، 10 منهم بإعاقات ذهنية ونمائية، أن المشاركين من ذوي الخصوصية العصبية المتنوعة عاملوا روبوتًا مدعومًا بنموذج لغوي كبير كشريك قابل للتعليم، فأعطوه تغذية راجعة وتوجيهًا بيئيًا أكثر من المشاركين النموذجيين عصبيًا ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). وكانت الدراسة في منزل مُحاكى لا في صف، لكنها تشير إلى أن الفاعلية، لا دعم المهمة وحده، تنتمي إلى موجز تصميم المتعلّمين ذوي الخصوصية العصبية المتنوعة.
 
 ## صلات
 

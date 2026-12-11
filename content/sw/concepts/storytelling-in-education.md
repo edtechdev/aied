@@ -1,6 +1,7 @@
 ---
 title: "Hadithi katika Elimu"
 created: "2026-10-13T06:28:00-04:00"
+updated: "2026-12-10T22:59:09-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -8,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -51,6 +52,7 @@ Kusimulia hadithi kumejikita katika nadharia za [[motivation|motisha]], [[studen
 - **Hadithi za kidijitali kama kizuizi dhidi ya AI:** Kadiri [[generative-ai|AI ya kizazi]] inavyopanda, hadithi za kidijitali zinatafsiriwa upya kama gari la uwezo wa kihisia, wa kitamaduni, na wa hadithi ambao AI kinakosa. Katika mfano wa [[project-based-learning|kujifunza kwa msingi wa mradi]] kwa elimu ya sanaa na [[design-education|ubunifu]], wanafunzi walitafsiri urithi wa kitamaduni wa ndani kuwa simulizi za [[multimodal|AI ya modaliti nyingi]] katika kazi 92 za hadithi za kidijitali, na kuonyesha jinsi hadithi zinavyodumisha ubunifu wa binadamu katika nyakati za AI.
 
 - **Hadithi zinazozalishwa ni rahisi kuzalisha na ngumu kuziweka zenye mshikamano.** Kwa wanafunzi 22 wa STEM, hadithi za kubuni za mwingiliano zilizozalishwa na AI zilipimwa vizuri kwa uwazi wa hadithi (M = 4.11) na urefu (M = 4.14), lakini ushiriki ulikaa katikati ya upande wowote (M = 3.08) na mshikamano wa maudhui ya hadithi ulikuwa dhaifu zaidi (M = 2.92) ([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). Uundaji pamoja unarithi udhaifu huo katika tabaka ambalo hadithi inapaswa kufanya kazi yake.
+- **Gharama ya uundaji pamoja inaangukia muundo, si uandishi.** Katika warsha mbili za siku nne, watoto 19 wenye umri wa miaka 8–14 waliandika kwa kitufe cha mapendekezo (10) au ilani zisizobadilika (9). Kikundi cha mapendekezo kilibadilisha 73% ya kile kilichokubali, kilikubali maelezo ya mazingira kwa 78% ya muda na zamu za njama kwa 48% pekee, na kikaripoti [[agency|umiliki]] wa 72.00 dhidi ya 75.56. Hadithi zao hata hivyo zilipata 55.00 kwa usimulizi dhidi ya 70.22, tofauti ya maelezo katika ulinganisho wa kikundi. Uandishi katika ngazi ya sentensi ulisalia; muundo unaobeba hadithi haukusalia ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 - **Hadithi ni mfumo wa kutathmini, si lengo la matokeo peke yake.** Katika shule ya awali ya Kituruki, watoto 22 walijenga vitabu vya picha wakiwa na mwalimu aliyeandika kila ilani ya picha. Hukumu zao kuhusu picha zilizozalishwa zilihusu ufaafu wa hadithi — ni yupi kati ya wachaguo wanne darasa lingehifadhi, iwapo kitu cha ziada "kama rubani" kilifaa, iwapo picha ilikuwa mbaya kwa sababu ua lililoombwa lilikosekana — zikiwekwa kando ya hukumu za uwezekano kama "kipepeo mwenye miwani hawezi kuwepo" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Usimulizi wa hadithi uliipa darasa sababu ya kuchunguza matokeo kipengele kwa kipengele, jambo ambalo ndilo lililofanya hoja zao kuhusu zana zionekane kabisa.
 

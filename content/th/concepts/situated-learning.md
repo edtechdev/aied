@@ -5,9 +5,9 @@ foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:37-05:00"
-updated: "2026-12-02T01:26:37-05:00"
+updated: "2026-12-10T23:05:13-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -44,10 +44,11 @@ updated: "2026-12-02T01:26:37-05:00"
 
 - **โอกาสและอุปสรรค** [[meta-analysis-systematic-review|การทบทวนอย่างเป็นระบบ]]แบบ PRISMA ของบทความ 60 ชิ้น (สามทศวรรษ) พบว่าเอไอสามารถเสริมการเรียนรู้เชิงสถานการณ์ได้ — ผ่านระบบปรับตัวที่ปรับให้เข้ากับความต้องการที่เปลี่ยนแปลงของผู้เรียน การติวเตอร์อัจฉริยะในสถานการณ์จริง ระบบอัตโนมัติของงานธุรการ และการสนับสนุนครูที่ขับเคลื่อนด้วยข้อมูล — ขณะที่อุปสรรคหลักคือการเรียนรู้แบบรับทางเดียวของโรงเรียนดั้งเดิม การเน้นผลลัพธ์ที่กำหนดไว้ล่วงหน้ามากเกินไป และความรู้เชิงบริบทของครูที่มีจำกัด การชี้แนะของมนุษย์ยังจำเป็นสำหรับฐานจริยธรรม ([[vargas-situated-learning-ai-review-2024|Vargas et al., 2024]])
 - **เอไอในฐานะตัวเร่งที่เชื่อมการศึกษาเข้ากับความเป็นจริง** เอไอสามารถทำหน้าที่เป็น *ตัวเร่ง* ของการเรียนรู้เชิงสถานการณ์โดยเชื่อมการศึกษาเข้ากับความเป็นจริงและบริบทจริง ทำให้การเรียนรู้ยึดกับสถานการณ์โลกจริง ([[vargas-ai-catalyst-situated-learning-2026|Vargas et al., 2026]])
-- **สิ่งประดิษฐ์สื่อกลางในการสืบเสาะจริง** ใน[[science-education|การเรียนรู้วิทยาศาสตร์]] เครื่องมือเอไอ (ห้องแล็บเสมือน การจำลอง การติวเตอร์อัจฉริยะ) ทำหน้าที่เป็น "สิ่งประดิษฐ์สื่อกลาง" ที่ขยายการเรียนรู้เชิงสถานการณ์โดยเปิดทางให้ชุมชนแห่งการปฏิบัติดิจิทัลและการข้ามพรมแดนระหว่างโรงเรียน โลกจริง และบริบทข้ามสาขา — เปลี่ยนผู้เรียนจาก "ผู้เรียนรู้ความรู้" เป็น "นักปฏิบัติทางวิทยาศาสตร์" ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **สิ่งประดิษฐ์สื่อกลางในการสืบเสาะจริง** ใน[[science-education|การเรียนรู้วิทยาศาสตร์]] เครื่องมือเอไอ ([[virtual-labs|ห้องแล็บเสมือน]] การจำลอง การติวเตอร์อัจฉริยะ) ทำหน้าที่เป็น "สิ่งประดิษฐ์สื่อกลาง" ที่ขยายการเรียนรู้เชิงสถานการณ์โดยเปิดทางให้ชุมชนแห่งการปฏิบัติดิจิทัลและการข้ามพรมแดนระหว่างโรงเรียน โลกจริง และบริบทข้ามสาขา — เปลี่ยนผู้เรียนจาก "ผู้เรียนรู้ความรู้" เป็น "นักปฏิบัติทางวิทยาศาสตร์" ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **กลไก[[curriculum-design|หลักสูตร]]แบบฝังบริบท** [[ai-literacy|การรู้เท่าทันเอไอ]]สามารถพัฒนาได้ผ่าน *Episodes of Situated Learning* — เครื่องมือ[[teacher-role|การสอน]]เชิงรุก (คาดการณ์ สร้าง สะท้อน) ที่สร้างสมรรถนะเอไอผ่าน[[problem-solving|การแก้ปัญหา]]ในโลกจริงแทนการสอนเชิงนามธรรม ([[panciroli-ai-literacy-episodes-situated-learning|Panciroli et al., 2023]])
 - **การประเมินแบบฝังบริบทในการเรียนรู้[[design-based-research|แบบอิงการออกแบบ]]** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] ยึดการศึกษาของตนกับทฤษฎีการเรียนรู้เชิงสถานการณ์และ[[pedagogy|ศาสตร์การสอน]]การออกแบบแบบวนซ้ำ ประเมินโปสเตอร์ออกแบบของนักเรียน 80 ชิ้นในบทบาทผู้สอน ผู้ตรวจทานโดยเพื่อน และผู้ตรวจทานทุน การเขียนพรอมป์ที่รับรู้บทบาทให้[[prompt-engineering|ผลป้อนกลับ]]เชิงประเมินที่ต่างกันเชิงคุณภาพ — ผู้สอนให้กำลังใจและเน้นกระบวนการ เพื่อนร่วมสนับสนุนและเป็นกันเอง ผู้ตรวจทานทุนเป็นทางการและเน้นผลลัพธ์ — ความต่างเหล่านี้เป็นเชิงญาณวิทยา ไม่ใช่เพียงเชิงโวหาร และทำให้แง่มุมต่าง ๆ ของการปฏิบัติการออกแบบเด่นขึ้น สิ่งนี้แสดงว่าการประเมินที่ฝังบริบทและจำเพาะบทบาทสามารถจำลองด้วย[[llm|LLM]]ได้เมื่อมี[[rubrics|เกณฑ์การประเมิน]]ที่แม่นยำเชิงความหมายเป็นนั่งร้าน และการประเมินในการเรียนรู้แบบอิงการออกแบบเกิดขึ้นจากงานจริงและบทบาทของงานนั้นแทนที่จะแยกออกจากกัน
 - **จริยธรรมเอไอเชิงสถานการณ์** การให้เหตุผลเชิงจริยธรรมเกี่ยวกับเอไอเองก็ควรถูกมองว่า *ฝังอยู่ในบริบท* — ยึดกับบริบททางวัฒนธรรม-ประวัติศาสตร์และนิเวศวิทยา มากกว่าหลักการนามธรรม ([[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al., 2026]])
+- **วิจารณญาณเชิงวิชาชีพทำงานเป็นการกระทำเชิงสถานการณ์ มากกว่าคุณลักษณะที่คงที่** Sun (2026) ให้ครู K-12 จำนวน 487 คน ตัดสินสถานการณ์การสอนด้วย GenAI สี่สถานการณ์ในแง่ความเหมาะสมทางวิชาชีพ แล้วจึงตัดสินความตั้งใจที่จะลงมือทำ เกิดการสังเกตแบบจับคู่ 1,948 ครั้ง ในกลุ่มตัวอย่างนั้น ครู 453 คน (ร้อยละ 93.0) เปลี่ยนวิจารณญาณอย่างน้อยหนึ่งครั้ง โดยมีความแปรปรวนระหว่างครู 0.693 และภายในตัวครูเอง 0.628 ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]) แนวโน้มความรับผิดชอบโดยทั่วไปไม่สามารถทำนายวิจารณญาณระดับกรณีได้ (b = −0.033) ขณะที่ความซื่อตรงทางวิชาชีพทำนายได้ (b = 0.289) ซึ่งสนับสนุนการสอนวิจารณญาณผ่านกรณีศึกษามากกว่าผ่านคุณลักษณะนิสัย
 
 การเรียนรู้เชิงสถานการณ์เชื่อมโยงอย่างใกล้ชิดกับ[[embodied-learning|การเรียนรู้ผ่านร่างกาย]] (ทั้งสองเน้นการฝังปริชานในบริบทและการกระทำ) [[distributed-cognition|ปริชานแบบกระจาย]] (การเรียนรู้ที่กระจายไปทั่วผู้คน เครื่องมือ และบริบท) [[experiential-learning|การเรียนรู้จากประสบการณ์]] และทฤษฎี[[constructivist|คอนสตรัคติวิสต์]] ในการศึกษาเอไอ มันเป็นฐานของการวิจารณ์การเรียนรู้ที่หลุดจากบริบทและแยกจากร่างกาย: การออกแบบเอไอที่ยึดผู้เรียนไว้ในการปฏิบัติจริงจะรักษาความเป็นสถานการณ์ที่การเรียนรู้ที่ยั่งยืนต้องมี
 

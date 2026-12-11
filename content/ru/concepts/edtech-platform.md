@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
-updated: "2026-11-29T16:10:42-05:00"
+updated: "2026-12-10T22:30:28-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -80,10 +80,13 @@ updated: "2026-11-29T16:10:42-05:00"
 - **Открытые платформы** понижают этот барьер. **OATutor** — первая система адаптивного тьюторства с открытым исходным кодом, построенная на принципах ITS — кодовая база под лицензией MIT с библиотекой содержания по алгебре под лицензией Creative Commons, оценкой мастерства [[knowledge-tracing|трассирование знаний]] и встроенным A/B-тестированием, — позволяющая исследователям делать форк, экспериментировать и публиковать полную сквозную систему.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **Прозрачность сосредоточена в начале.** В том же аудите 48 платформенных политик сбор данных и передача третьим сторонам раскрывались сравнительно хорошо, тогда как раскрытие, специфичное для ИИ, и подотчётность отставали, и 16 из 48 платформ (33%) не давали осмысленного раскрытия в отношении ИИ, несмотря на видимые функции ИИ ([[edtech-privacy-deferral-2026|Nair и Greenstadt, 2026]]).
 
+- **Открытость проявляется и во внедрении, а не только в удобстве для исследования.** В 43 исследованиях ИИ внутри систем управления обучением Moodle приняла 44,4% реализаций, что авторы объясняют её REST API и поддержкой LTI; Canvas и Blackboard входили в основном через корпоративные аналитические API ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha и др., 2026]]).
+
 - **API LMS ограничивает то, что может оценивать интегрированная с игрой платформа.** Пилот гипергеймификации, генерировавший играбельный мир из содержания Blackboard, не мог отрисовать вопросы с множественным выбором или с открытым ответом, потому что токены, ограниченные областью студента, не возвращали содержания вопросов и не существовало эндпоинта для отправки ответов во время выполнения ([[hypergamification-game-engine-lms|Yusubov и др., 2026]]).
-- **Изоляция и стоимость — это переменные дизайна платформы.** VISMATIC сочетает бескорневые контейнеры — которые, в отличие от JupyterHub, предотвращают боковое перемещение и компрометацию хоста, — с телеметрией процессов на уровне API, работая с 19 студентами и 1 880 зарегистрированными событиями на одном узле Raspberry Pi 5, рассчитанном на 10–20 ([[vismatic-secure-sandbox-cs-education|Arroyo и др. (2026)]]).
 
 Платформа может управлять тем, когда и где происходит оцениваемая работа, а не только тем, что она оценивает: saval.app по своему замыслу предназначена только для аудиторной работы, и преподаватель запускает код викторины для конкретной сессии во время запланированного занятия. Благодаря предотвращению копирования и вставки и журналам аудита, доступным для запроса после каждой сессии, вопрос добросовестности снимается самими рамками доставки, а не решается детектором ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
+
+- **Изоляция и стоимость — это переменные дизайна платформы.** VISMATIC сочетает бескорневые контейнеры — которые, в отличие от JupyterHub, предотвращают боковое перемещение и компрометацию хоста, — с телеметрией процессов на уровне API, работая с 19 студентами и 1 880 зарегистрированными событиями на одном узле Raspberry Pi 5, рассчитанном на 10–20 ([[vismatic-secure-sandbox-cs-education|Arroyo и др. (2026)]]).
 
 ### AI-нативные платформы преобразуют онлайновое образование
 

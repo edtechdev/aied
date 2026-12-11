@@ -1,7 +1,7 @@
 ---
 title: 실제적 평가
 created: "2026-08-13T19:55:03-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:52:21-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -11,7 +11,7 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,10 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 
 실제적 평가는 [[assessment|평가]]가 AI 시대에 어떻게 다시 생각되고 있는지의 중심에 있습니다. 이는 [[assessment-validity|평가 타당도]](평가가 주장하는 것을 측정하는가?), [[formative-assessment|형성평가]](학습에 정보를 주는 실제적 과제), [[academic-integrity|학문적 진실성]](탐지에서 AI 사용이 기대되고 선언되는 과제 설계로의 이동)와 연결됩니다. 이것은 지식베이스의 평가 재설계 문헌에서 핵심적인 대응입니다.
 
+Bauschard는 과제에 이해관계를 부여하는 것이 직업적 실천과의 유사성이 아니라 그 작업을 수용하거나 거부할 권한을 지닌 청중, 그리고 학습자에게 떨어지는 결과라고 주장합니다. 실제 공동체가 사용할 프로젝트, 팀을 구속하는 결정, 또는 어린 학생의 진전에 대한 책임은 각각 무언가를 위험에 놓으며, 설계 조건은 그 위험이 회복 가능하게 남는 것입니다. 그래야 학생이 자신을 잡아 주도록 만들어진 구조 안에서 실패할 수 있습니다. 따라서 교실 밖의 누구도 거부할 수 없는 현실적 시뮬레이션은 여전히 연습이며, 그래서 그는 개방적이고 AI가 허용된 작업을 [[oral-assessment|통제된 구술 변론]]과 짝짓습니다([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
+
+Washbourn은 이 형식들을 [[generative-ai|생성형 AI]]에 저항하게 만드는 속성이 바로 그것들을 노출시키는 속성이며, 설계 문헌은 그 비용을 좀처럼 값 매기지 않는다고 주장합니다. 학생은 모형을 써서 발표나 포트폴리오를 준비할 수 있지만, 낯선 질문에 답하는 모습을 지켜보이거나 자신의 과정에 관해 글로 자기비판하는 데는 쓸 수 없습니다. 그녀의 설명에 따르면 압력은 불안 장애, 자폐, 또는 다른 추가 학습 요구를 지닌 학생에게 가장 세게 떨어지고 업무량과 재정과 겹칩니다. 따라서 더 실제적인 형식이 그로 인해 더 [[inclusive-learning|포용적]]인 것은 아닙니다. 그 전환이 성과를 개선하는지 불안을 더하는지는 이 분야가 증거가 아니라 단언으로 답해 온 질문이라고 그녀는 주장합니다([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
+
 ## 실제성의 진화
 
 - **1990년대 기원 — 가치 있는 지적 과제:** Wiggins(1990)는 실제적 평가를 "가치 있는 지적 과제에 대한 학생 수행"에 대한 직접적인 검토로 제시하며, 표준화 시험에 대한 균형추로 삼았습니다.
@@ -72,6 +76,7 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 - [[fenton-oral-exams-ai-authentic-assessment-2025|구두 시험 재고]]는 구두 시험·평가를 본질적으로 AI에 잘 견디는 저기술적 대안으로 자리매김합니다. 실시간의 상호적 대화는 암기가 아니라 이해, [[critical-thinking|비판적 사고]], 추론을 검증하고, 전문적 실천을 반영하며, 학생이 AI로 답을 생성해 외우는 것을 막습니다. 이 논문은 명확한 루브릭, 표준화된 내용, 평가자 훈련, [[prompt-engineering|프롬프트]] 지침, [[bias-mitigation|편향 완화]]라는 구체적 실천 권고를 제공하며, [[oral-assessment|구두 평가]]를 고등학교와 고등 교육에 되돌릴 것을 제안합니다.
 - [[eportfolio|전자 포트폴리오 평가]]는 AI 위조에 저항하는 또 다른 실제적·과정 중심 형태입니다. [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du(2025)]]는 사회적 기여 포트폴리오를 생성형 AI에 가장 강건한 실제적 형태로 짚으며, [[beyond-detection-authentic-assessment-ai-2025|Beyond Detection]]은 추론을 실시간으로 파고드는 주석이 달린 포트폴리오와 녹화된 해설을 권합니다. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni와 Lam(2026)]], [[sutama-chatgpt-eportfolio-speaking-2026|Laksana 외(2026)]]는 생성형 AI가 포트폴리오 과정 — 피드백, 초안 작성, 성찰 — 을 도울 수 있음을 보여 주며, 포트폴리오의 추론 흔적과 초안이 실제성을 보존합니다.
 - **실제성 준거 자체가 AI 사용을 억제할 수 있습니다.** [[chen-zou-genai-group-assessment-agency-2026|Chen과 Zou(2026)]]는 학생이 조별 발표를 자신의 직접적인 교수 경험에 근거에 붙이고 공유된 교실 관찰을 성찰하도록 요구하는 루브릭이 열다섯 개 학생 조 중 일곱 조로 하여금 GenAI 사용을 *의도적으로 줄이게* 했다고 발견했습니다. 학생들은 그 도구가 인식론적 요구를 충족할 수 없다고 — "AI는 당신이 타이핑할 때 그 순간만 안다"고 — 주장했는데, 도구가 동급생과 [[teacher-role|교수자]]가 가진 종단적이고 상황 속의 지식을 결여했기 때문입니다. 두 층위가 모두 중요했습니다. 과제의 실제성과 집단에 자신의 사유를 기여하는 관계적 실제성이었고, 이는 많은 AI 사용을 동료에 대한 무임승차로 재규정했습니다. 설계상 시사점은, 실제적이고 경험에 근거한 준거가 강제 없이도 평가적인 일을 한다는 것입니다. 그것은 정책 문장이 줄 수 없는 자제의 이유를 공급합니다.
+- 저항은 억제의 이유가 아니라 대체의 비용을 통해서도 설계될 수 있습니다. High의 영화학 재설계는 지명된 장르 이론을 구현하고 지난 15년의 할리우드 장르 영화 두 편을 토대로 삼는, 발명된 장르 영화를 요구하며, 그 관계는 서면 [[reflection|성찰]]에서만 25%와 15%로 표시됩니다. 그의 근거는 모형이 시놉시스를 쉽게 발명하지만 장르 이론을 따라야 할 때는 덜 잘하고, 특정 최근 영화 두 편의 장르 요소를 사용해야 할 때는 더 나빠지므로, 각 제약이 유창한 일반적 산출물이 좋은 점수를 받는 공간을 좁힌다는 것입니다. 그것은 여전히 설계상의 내기입니다. 어느 루브릭에 대해서도 AI가 쓴 제출물은 채점되지 않았습니다([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
 - **취약한 과제와 덜 취약한 과제를 짝지으십시오.** [[roe-assessment-twins-2026|Roe, Perkins & Giray(2026)]]는 GenAI에 취약한 과제와 같은 결과를 평가하는 두 번째 과제를 짝짓고, 서로 교차 검증할 수 있도록 가깝게 일정을 잡으며, 확인적 임계값이나 가중치를 통해 점수를 상호의존적으로 만듭니다.
 
 [[sharma-judgment-visible-genai-assessment-2026|Sharma(2026)]]는 정직성 중심 설계와 실제적 설계가 같은 것이 아니며, 그 차이가 양식이 아니라 인식론적이라고 주장합니다. 실제성은 과제가 가치 있는 현실의 실천을 반영하는지를 묻고, 정직성 중심 설계는 학습자가 자신의 결정을 정당화하고 학문적 기준에 비추어 책임을 질 수 있는지를 묻습니다. 이는 정직성을 현실주의의 부차적 산물이 아니라 과제 구조에 내장된 명시적이고 평가 가능한 준거로 만듭니다. 그가 제시하는 실천들 — 주석이 달린 결정의 흔적, GenAI가 기여한 주장의 검증, 구두 변론과 대화적 책임, 버전 이력이 있는 초안 차이 — 은 분명히 실제적 평가의 형태이지만, 현실성을 위해서가 아니라 그것이 드러내는 [[evaluative-judgment|판단]]을 위해 선택된 것입니다. 이것은 겉으로 실제적이면서도 실질적으로는 위조 가능한 과제에 대한 유용한 교정입니다. 그의 주의사항도 이 페이지에 해당합니다. 문서화된 추론을 요구하는 것은 [[reflection|성찰]]적 담론에 더 능숙한 학습자에게 특권을 주며, 증거로서의 판단은 "기계적으로 검증 가능한 것이 아니라 관계적이고 상황 속에 남는다"고 했으므로, 그 설계는 고유한 해석-신뢰성 부담을 짊어집니다.

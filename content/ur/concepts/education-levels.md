@@ -13,9 +13,9 @@ ethics: [differential-effects-across-learner-groups, equity-in-ai-education, pri
 discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-10T22:56:49-05:00"
 translation_of: "concepts/education-levels"
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 `level` میٹاڈیٹا فیلڈ اُس تعلیمی پٹی کا نام دیتا ہے جس سے کوئی ماخذ متعلق ہے — پٹیاں، عمریں نہیں: **پری اسکول**، **ابتدائی تعلیم**، **مڈل اسکول**، **ثانوی**، **K-12**، **اعلیٰ تعلیم**، **انڈرگریجویٹ**، **گریجویٹ**، **بالغ سیکھنا**، **خصوصی تعلیم**، **استاد کی تعلیم**۔ کچھ اسکول کی کسی مرحلے کا نام دیتے ہیں، دو یونیورسٹی تعلیم کے بالکل مختلف نصف حصوں کا، دو کسی مرحلے کے بجائے [[learners|سیکھنے والوں کی آبادی]] کا۔ ایک ماخذ بیک وقت کئی پٹیاں رکھ سکتا ہے۔ استاد کی تعلیم کوئی پٹی نہیں: یہ ایک پیشہ ورانہ میدان ہے جو [[discipline-specific-aied|شعبے]] کے تحت ٹیگ ہے، کیونکہ یہ انڈرگریجویٹ اور گریجویٹ تعلیم (خدمت سے پہلے) اور K-12 اور بالغ سیکھنے (دورانِ خدمت) کے اندر چلتی ہے۔
 
-پٹیوں کے صفحات گہرا کام کرتے ہیں اور میدان کے ہر مطالعے کے ساتھ پڑھنے کے حقدار ہیں۔ اسکول کے سالوں کے اندر: [[early-childhood-elementary-ai-education|ابتدائی بچپن کی تعلیم]] (پری اسکول اور پہلے سال)، [[primary-education|ابتدائی تعلیم]] (تقریباً 5 سے 11 سال)، اور [[secondary-education|ثانوی تعلیم]] (مڈل اور ہائی اسکول مل کر)، اور [[k-12]] بین الشعبہ نتائج اپنے پاس رکھتا ہے۔ یونیورسٹی تعلیم کے اندر: [[higher-ed|اعلیٰ تعلیم]] بطور چھتری، [[undergraduate-education|انڈرگریجویٹ تعلیم]] بیرونی فیصلے کے تابع کورس ورک کے لیے، اور [[graduate-education|گریجویٹ تعلیم]] نگرانی، تحقیقی تربیت اور پیشہ ورانہ پروگراموں کے لیے۔ دونوں سیڑھیوں کے باہر: [[adult-learning|بالغ سیکھنا]]، [[vocational-education|پیشہ ورانہ تعلیم]]، [[special-education|خصوصی تعلیم]] اور [[teacher-education|استاد کی تعلیم]]۔
+پٹیوں کے صفحات گہرا کام کرتے ہیں اور میدان کے ہر مطالعے کے ساتھ پڑھنے کے حقدار ہیں۔ اسکول کے سالوں کے اندر: [[early-childhood-elementary-ai-education|ابتدائی بچپن کی تعلیم]] (پری اسکول اور پہلے سال)، [[primary-education|ابتدائی تعلیم]] (تقریباً 5 سے 11 سال)، اور [[secondary-education|ثانوی تعلیم]] (مڈل اور ہائی اسکول مل کر)، اور [[k-12]] بین الشعبہ نتائج اپنے پاس رکھتا ہے۔ یونیورسٹی تعلیم کے اندر: [[higher-ed|اعلیٰ تعلیم]] بطور چھتری، [[undergraduate-education|انڈرگریجویٹ تعلیم]] بیرونی فیصلے کے تابع کورس ورک کے لیے، اور [[graduate-education|گریجویٹ تعلیم]] نگرانی، تحقیقی تربیت اور [[professions-education|پیشہ ورانہ پروگراموں]] کے لیے۔ دونوں سیڑھیوں کے باہر: [[adult-learning|بالغ سیکھنا]]، [[vocational-education|پیشہ ورانہ تعلیم]]، [[special-education|خصوصی تعلیم]] اور [[teacher-education|استاد کی تعلیم]]۔
 
 ## ایک سطح کو دوسری سے کیا ممتاز کرتا ہے
 

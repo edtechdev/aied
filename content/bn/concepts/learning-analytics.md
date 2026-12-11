@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষণ বিশ্লেষণ"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-10T20:30:51-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -14,7 +14,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -75,7 +75,7 @@ ai_assist:
 
 একটি শিক্ষার্থী-মুখী ড্যাশবোর্ড তার পৌঁছানোর মতোই ভালো: হংকংয়ের একটি 9ম শ্রেণির লেখার গবেষণায় একটি প্রম্পট ক্লাসিফায়ার 0.757 ম্যাক্রো F1-এ পৌঁছেছে, 46 জন শিক্ষার্থীর প্রায় এক-তৃতীয়াংশ তিনটি GenAI-ব্যবহার ড্যাশবোর্ড খুলেছে এবং কপি করা ও শিক্ষণ-মুখী [[prompt-engineering|প্রম্পটিং]]-এ দলীয় পার্থক্য নির্ভরযোগ্য ছিল না ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]])।
 
-বিশ্লেষণ শিক্ষার্থীর সামনে আসার আগেই অ্যাসাইনমেন্ট নিরীক্ষা করতে পারে। 26 জন STEM স্নাতকের সাথে চারটি ফোকাস গ্রুপে, একটি আলোচনা বোর্ডের অনুভূত উপযোগিতা প্ল্যাটফর্মের বদলে প্রম্পটের জ্ঞানগত চাহিদা অনুসরণ করেছে, তাই নকশা প্রতিক্রিয়া হলো একটি প্রশিক্ষক ড্যাশবোর্ড যা একটি খসড়া প্রম্পট শ্রেণিবদ্ধ করে এবং সংশোধনের পরামর্শ দেয় ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]])। শনাক্তকরণের আয়না-প্রতিবিম্ব অন্ধবিন্দু আছে: 572-প্রশ্নের ব্যাংকের বিপরীতে 5,000-এর বেশি প্রম্পট মিলিয়ে 121টিতে 75 সাদৃশ্য থ্রেশহোল্ড অতিক্রম করেছে, এবং হাতে পর্যালোচনা 74টিকে সমাধান-সন্ধানী হিসেবে নিশ্চিত করেছে, তাই হুবহু কপি দৃশ্যমান ছিল এবং প্যারাফ্রেজ ছিল না ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]])।
+বিশ্লেষণ শিক্ষার্থীর সামনে আসার আগেই অ্যাসাইনমেন্ট নিরীক্ষা করতে পারে। 26 জন STEM [[undergraduate-education|স্নাতক]] শিক্ষার্থীর সঙ্গে চারটি ফোকাস গ্রুপে, একটি আলোচনা বোর্ডের অনুভূত উপযোগিতা প্ল্যাটফর্মের বদলে প্রম্পটের জ্ঞানগত চাহিদা অনুসরণ করেছে, তাই নকশা প্রতিক্রিয়া হলো একটি প্রশিক্ষক ড্যাশবোর্ড যা একটি খসড়া প্রম্পট শ্রেণিবদ্ধ করে এবং সংশোধনের পরামর্শ দেয় ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]])। শনাক্তকরণের আয়না-প্রতিবিম্ব অন্ধবিন্দু আছে: 572-প্রশ্নের ব্যাংকের বিপরীতে 5,000-এর বেশি প্রম্পট মিলিয়ে 121টিতে 75 সাদৃশ্য থ্রেশহোল্ড অতিক্রম করেছে, এবং হাতে পর্যালোচনা 74টিকে সমাধান-সন্ধানী হিসেবে নিশ্চিত করেছে, তাই হুবহু কপি দৃশ্যমান ছিল এবং প্যারাফ্রেজ ছিল না ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]])।
 
 [[qualitative-research|গুণগত]] তথ্যের একটি ফ্রিকোয়েন্সি এনকোডিং একটি প্রবেশবিন্দু, রায় নয়: দশ-অংশগ্রহণকারীর একটি গবেষণায়, কিছু প্রশিক্ষক ফ্রিকোয়েন্সি এনকোডিংকে একটি উৎপাদনশীল প্রবেশপথ হিসেবে পড়েছেন আবার অন্যরা সতর্ক করেছেন যে তা বিরল কিন্তু গুরুত্বপূর্ণ প্রতিক্রিয়া ঢেকে রাখে, তাই নকশাটি প্রতিটি সমষ্টিগত দৃশ্যকে হুবহু শিক্ষার্থী পাঠ্যে ফিরে সংযুক্ত রাখে ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]])।
 
@@ -102,6 +102,8 @@ ai_assist:
 - প্রতিক্রিয়ার জন্য সংগৃহীত একটি ট্রেস এবং গ্রেডের জন্য সংগৃহীত একটি ট্রেস ভিন্ন আচরণ: শিক্ষার্থীরা একবার জানলে যে একটি রেকর্ড মূল্যায়ন করা হতে পারে, তারা তা কী দেখায় তা পরিচালনা করে, তাই লগ শিক্ষণের উপস্থাপনাকে শিক্ষণের মতোই পরিমাপ করে ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]])।
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins and Lindín Soriano (2026)]] দেখেন যে শিক্ষার্থীরা ঝুঁকিতে থাকা শিক্ষার্থীদের বিশ্লেষণ নিয়ে কর্মী ও প্রতিষ্ঠানের কাছে পদক্ষেপ প্রত্যাশা করে বেশি, নিজের সিদ্ধান্তে একই তথ্য ব্যবহারের প্রত্যাশা করে কম — যা স্ব-নিয়ন্ত্রণ সমর্থন হিসেবে উপস্থাপিত বিশ্লেষণে একটি প্রত্যাশা-ব্যবধান নির্দেশ করে।
+
+- **পরিবারমুখী বিশ্লেষণ একটি আলাদা অংশীদার-সমস্যা।** 16 জন মাধ্যমিক শিক্ষার্থী ও 10 জন পরিচর্যাকারীর সঙ্গে নকশা-কর্মশালা ও সাক্ষাৎকারে দেখা গেছে, দক্ষতা-দণ্ড পরিচর্যাকারীদের খুব কম পথনির্দেশ দেয় যদি না তা কোনো মূর্ত সহায়তা-সিদ্ধান্তের সঙ্গে বাঁধা থাকে, অথচ শিক্ষার্থীরা চেয়েছে কখন পরিচর্যাকারীর সম্পৃক্ততা চালু হবে তা নিজেরা নিয়ন্ত্রণ করতে ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]])। ফলে একই অগ্রগতি-সংকেত এক পরিবার-সদস্যের জন্য তদারকি আর অন্যজনের জন্য লক্ষ্য-পুনর্বিবেচনা সমর্থন করে — এটি দৃশ্যায়নের সমস্যা নয়, কার্যকরযোগ্যতার সমস্যা।
 
 ## পদ্ধতি ও নেটওয়ার্ক বিশ্লেষণ
 
@@ -145,6 +147,8 @@ ai_assist:
 ড্যাশবোর্ড ও প্রারম্ভিক-সতর্কতা ব্যবস্থা [[automation-bias|অটোমেশন পক্ষপাত]]-এর ঝুঁকি কেন্দ্রীভূত করে: একটি চিহ্ন একটি রায় দাবি করে যা একজন ব্যক্তি গ্রহণ করতে পারে কারণ তা বিদ্যমান, কারণ তা যাচাই করা হয়েছিল বলে নয়।
 
 মাল্টিমোডাল সূচক ধ্রুবক রেখে কেবল একটি বর্ণনামূলক ব্যাখ্যা যোগ করলে প্রাক-সেবা শিক্ষকদের ব্যাখ্যা (η² = 0.166) ও অর্থ নির্মাণ (η² = 0.220) বেড়েছে, অথচ কার্যকরযোগ্য রূপান্তর নড়েনি — ব্যাখ্যা স্তর, তথ্য নয়, ছিল বাধা ([[liu-teaching-analytics-dashboard-2026|Liu et al., 2026]])।
+
+**একটি ড্যাশবোর্ড অনুশীলন বদলায় যখন শিক্ষক শিক্ষার্থীর কাজ বদলাতে পারেন।** তিনজন মাধ্যমিক গণিত শিক্ষক একই কার্যপত্রে একই ইন্টারঅ্যাকটিভ ড্যাশবোর্ড ব্যবহার করেছেন এবং প্রতিবার একই ক্রম অনুসরণ করেছেন — জমা পর্যবেক্ষণ, হস্তক্ষেপ, প্রতিফলনে উৎসাহ — কিন্তু ভিন্ন লক্ষ্যে: সমষ্টিগত যাচাই, শিক্ষার্থী-পরিচালিত পরীক্ষা, এবং শিক্ষক-পরিচালিত প্রমাণীকরণ ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]])। তাদের অনুশীলনকে সাধারণ বিশ্লেষণ থেকে যা আলাদা করেছে তা হলো সম্পাদনযোগ্যতা। শিক্ষক শিক্ষার্থীর জমা বদলাতে পারতেন — বর্গত্ব দেখানোর জন্য আঁকা একটি চিত্রে একটি আয়তক্ষেত্র যোগ করে তা ফিরিয়ে প্রক্ষেপণ করে শিক্ষার্থীর যুক্তিপ্রদর্শনকে এমন একটি পাল্টা-উদাহরণে পরিণত করতে পারতেন যা শ্রেণিকে উত্তর দিতে হয়। যে বিশ্লেষণ-স্তর কেবল যুক্তি দৃশ্যমান করে, সেটি হস্তক্ষেপকে শিক্ষক যা নিজে থেকে করতে পারেন তার ওপর ছেড়ে দেয়।
 
 ## সাধারণ ভুল ধারণা
 

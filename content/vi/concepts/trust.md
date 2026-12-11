@@ -1,7 +1,7 @@
 ---
 title: "Niềm tin (Trust)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-11T00:01:30-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, human-ai-collaboration]
 technology: [educational-robotics, intelligent-tutoring]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [explainable-ai, trust-calibration, ai-literacy, critical-thinking, cognitive-offloading, educational-robotics, ethics, intelligent-tutoring, ai-sycophancy, human-ai-collaboration, remote-proctoring, social-norms-ai-use]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026]
 translation_of: "concepts/trust"
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ Tính minh bạch có thể là con đường mạnh nhất dẫn vào niềm ti
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] ủng hộ một cách giải thích niềm tin vào thuật toán **theo chức năng chứ không phải toàn cục**: cả sự ác cảm thuật toán lẫn sự trân trọng thuật toán đều không mô tả được 13 sinh viên này, những người đồng thời tin ChatGPT cho phản hồi bề mặt và không tin nó với tư cách người chấm điểm. Niềm tin của họ có điều kiện là sự giám sát của giảng viên, và sự hoài nghi của họ bắt nguồn từ các giới hạn theo bối cảnh của AI — đọc sai chữ viết tay đã quét ("nó viết sai họ của tôi và nó tưởng tôi mắc lỗi chính tả trong khi tôi không mắc"), không biết hệ thống đánh giá của giảng viên, và sự tích cực kinh niên — chứ không phải từ chứng sợ công nghệ, gợi ý rằng các thước đo niềm tin nên được phân rã theo chức năng mà AI thực hiện và theo mức độ hệ trọng gắn với nó.
 
-Ba chiều của Độ tin cậy Nguồn có thể tách rời nhau: mười bảy sinh viên đại học EFL đã trao cho một trợ lý viết AI chuyên môn rộng, nghi ngờ độ tin cậy của nó chủ yếu vì những gì nền tảng lưu giữ, và đánh giá thiện chí của nó thấp nhất - trần của sự phụ thuộc nằm ở sự quan tâm, không phải ở năng lực ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
+Ba chiều của Độ tin cậy Nguồn có thể tách rời nhau: mười bảy [[undergraduate-education|sinh viên đại học]] EFL đã trao cho một trợ lý viết AI chuyên môn rộng, nghi ngờ độ tin cậy của nó chủ yếu vì những gì nền tảng lưu giữ, và đánh giá thiện chí của nó thấp nhất - trần của sự phụ thuộc nằm ở sự quan tâm, không phải ở năng lực ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
 
 Các tín hiệu về độ tin cậy có thể làm tăng sự phụ thuộc vào câu trả lời sai: thêm trích dẫn và tín hiệu thẩm quyền vào một giao diện tranh luận đã làm tăng việc từ bỏ một phán đoán đúng để theo lập trường của AI từ 15.0% lên 31.8%, trong khi việc giữ kín một lập trường được khuyến nghị làm giảm việc chuyển đổi đó xuống 5.7–8.2% ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo và cộng sự, 2026]]).
 
@@ -86,6 +86,7 @@ Niềm tin vào AI cũng không bám theo mức độ tiếp nhận của từng
 ## Niềm tin vào AI bám theo trạng thái tâm lý, không phải phạm trù nhân khẩu
 
 [[trust-in-ai-psychological-profiles-ml-2026|Kumar và cộng sự (2026)]] phân nhóm 107 sinh viên tại một HBCU công lập theo khả năng phục hồi, căng thẳng được cảm nhận và niềm tin vào AI, và phát hiện ba hồ sơ trong đó **niềm tin vào AI tách rời khỏi sự tự tin vào chính mình**. Các hồ sơ gồm một nhóm có khả năng phục hồi cao, căng thẳng thấp với niềm tin vào AI thuận lợi; một nhóm căng thẳng vừa phải giữ niềm tin vào AI *cao nhất* trong ba nhóm bất chấp áp lực; và một nhóm có khả năng phục hồi tâm lý gần bằng nhóm tiếp nhận nhưng niềm tin vào AI thấp rõ rệt. Căng thẳng và niềm tin vào AI phân tách các cụm mạnh nhất (eta bình phương từng phần 0.528 và 0.521 so với 0.315 của khả năng phục hồi), và giới tính là biến nhân khẩu duy nhất liên hệ có ý nghĩa với tư cách thành viên, trong khi liên kết [[stem-education|STEM]], trình độ học vấn, tình trạng việc làm và nhóm tuổi đều không có ý nghĩa. Hai hàm ý tiếp theo. Thứ nhất, niềm tin thấp vào AI không phải là đại diện cho sự thiếu tự tin hay thiếu quen thuộc kỹ thuật, bởi những người hoài nghi là nhóm kiên cường nhất và nặng STEM nhất, điều mà các tác giả đọc như sự hoài nghi đã hiệu chỉnh chứ không phải sự kháng cự. Thứ hai, bởi các cụm chỉ tách biệt yếu (silhouette 0.288, với chỉ số Calinski-Harabasz ưu tiên hai cụm), chúng nên được coi là các hồ sơ chồng lấp thay vì những kiểu sinh viên riêng biệt. Các phát hiện đến từ một thể chế và một khảo sát [[self-report-measures|tự báo cáo]] cắt ngang, nên chúng xác lập rằng niềm tin biến thiên theo trạng thái tâm lý, chứ không phải vì sao.
+Một cấu hình thứ hai cho thấy hai nửa của niềm tin tách rời nhau. Phân tích hồ sơ tiềm ẩn trên 502 sinh viên năm cuối Trung Quốc đang viết luận văn phát hiện một nhóm có niềm tin vào năng lực của GenAI cao trong khi ý định phụ thuộc vào nó vẫn ở mức vừa phải, và hồ sơ đó mang mức lo âu viết cao nhất; nhóm ít tin tưởng mang mức thấp nhất ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang, Ni và Shi (2026)]]).
 
 ## Niềm tin giữa người với người trong giáo dục
 

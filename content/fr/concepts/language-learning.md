@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: "Apprentissage des langues"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:48:11-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
 connected_faqs: [ai-support-reading-comprehension]
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -79,9 +79,13 @@ La raison pour laquelle un apprenant continue de s'exercer avec une machine n'es
 
 La qualité de la conception, et non la fréquence d'usage, a porté l'effet motivationnel dans un tuteur construit par l'enseignant : sur 74 étudiants de premier cycle utilisant un GPT japonais cantonné au cours, la fréquence d'usage hors classe ne montrait aucune corrélation significative avec l'autonomie, la compétence ou le sentiment d'appartenance, tandis que les apprenants évaluaient très positivement le tuteur pour l'[[self-directed-learning|apprentissage autodirigé]] (M = 4.39) et citaient la sécurité affective (60.8%) ([[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee & Kwon, 2026]]).
 
+**La nouveauté, et pas seulement la conception, fixe la durée de vie de la pratique orale.** Dans un cours de 15 semaines où 25 étudiants saoudiens de licence d'anglais se sont entraînés avec un agent conversationnel commercial, la note d'expression orale est passée de 8,40 à 11,00 sur une échelle de 20 sans groupe témoin, et les étudiants décrivaient un plaisir initial tournant à l'ennui à mesure que les mêmes formules revenaient ([[ai-chatbots-efl-conversational-skills-saudi-2026|Hameed et Savaram (2026)]]).
+
 **L'écriture soutenue par l'IA générative au niveau du primaire.** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] ont mené un programme d'écriture d'opinion de neuf semaines auprès de 301 élèves de 5e et 6e année de l'Est de la Chine, huit classes intactes ayant été attribuées aléatoirement au programme ou à un enseignement conventionnel. Le programme a élevé le soi idéal en écriture L2 des apprenants (différence moyenne ajustée de 0.20) et leur résilience scolaire (0.17), et a accru l'engagement comportemental et émotionnel, mais il n'a pas modifié l'état d'esprit de croissance, ni l'engagement cognitif ou métacognitif, ni l'organisation évaluée par [[rubrics|grille]] — parmi les dimensions de l'écriture, seul l'usage de la langue s'est amélioré. Deux traits de la conception importent pour les enseignants de langue : la sollicitation était enseignée explicitement, par une banque d'invites catégorisées rattachées à des objectifs d'écriture spécifiques, et la rétroaction de l'IA générative était utilisée conjointement à une comparaison avec la rétroaction de l'enseignant et à des révisions répétées. Les gains d'auctorialité que les apprenants ont rapportés reposaient sur cette structure pédagogique plutôt que sur l'outil seul, et les auteurs désignent la réduction de l'[[metacognition|autosurveillance]] et les stratégies orientées vers le raccourci comme les risques permanents.
 
 **L'enseignement de la grammaire assisté par l'IA générative agit par la révision, et non par le commentaire.** Dans une quasi-expérience de dix semaines menée auprès de 88 étudiants éthiopiens d'anglais langue étrangère, les cycles brouillon–invite–réflexion–révision ont élevé la grammaire (η² = 0.499) et la qualité globale de l'écriture, et les scores de contenu ont augmenté bien que l'invite interdise toute rétroaction sur le contenu ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa et Abo, 2026]]).
+
+Les apprenants qui utilisent le même agent conversationnel ne régulent pas l'apprentissage de la grammaire de la même façon. Dans un module DeepSeek de 10 semaines réunissant 55 étudiants chinois de premier cycle en anglais langue étrangère, trois profils cognitivo-motivationnels ont produit des réseaux de stratégies différents : le groupe à forte pertinence cognitive déroulait un cycle fermé explicite–surveillance–implicite–rétroaction, le groupe à forte charge alternait entre pratique implicite et rétroaction corrective, et un petit groupe à faible charge restait centré sur la planification ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). Les auteurs proposent de brefs points d'étape sur la difficulté perçue et la satisfaction des besoins pour décider quels apprenants ont besoin d'une routine d'invites plus structurée.
 
 ## Implications pour les enseignants de langue
 

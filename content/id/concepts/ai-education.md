@@ -1,7 +1,7 @@
 ---
 title: "AI dalam Pendidikan"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T19:48:30-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,7 +14,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: "concepts/ai-education"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,7 @@ Sebuah [[history-of-aied|perspektif sejarah]] yang menjadi tonggak, **[[mishra-c
 Cakupan konsep basis pengetahuan ini dianchor oleh beberapa **halaman payung** yang mengelompokkan konsep-konsep terkait menjadi untaian yang dapat dinavigasi. Ini adalah titik masuk yang baik untuk menjelajahi bidang tersebut:
 
 - **AI dalam Pendidikan** — halaman ini, ikhtisar bidang dan peta ke seluruh cakupan.
-- **[[ai-literacy|Literasi AI]]** — payung untuk memahami, menggunakan, dan mengevaluasi AI secara kritis, mencakup [[prompt-engineering|prompt engineering]], [[critical-thinking|berpikir kritis]], [[ethics|etika AI]], dan [[reducing-ai-misuse|penggunaan yang bertanggung jawab]]. Di sampingnya, [[human-ai-collaboration|kolaborasi manusia–AI]] dan [[agentic-ai|AI agensik]] membingkai bagaimana manusia dan AI bekerja sama.
+- **[[ai-literacy|Literasi AI]]** — payung untuk memahami, menggunakan, dan mengevaluasi AI secara kritis, mencakup [[prompt-engineering|prompt engineering]], [[critical-thinking|berpikir kritis]], [[ethics|etika AI]], dan [[reducing-ai-misuse|penggunaan yang bertanggung jawab]]. Di sampingnya, [[human-ai-collaboration|kolaborasi manusia–AI]] dan [[agentic-ai|AI agensik]] membingkai bagaimana manusia dan AI bekerja sama. Untaian kuasa-dan-perlawanannya adalah [[critical-ai-literacy|literasi AI kritis]].
 - **[[pedagogy|Pedagogi dan strategi pengajaran]]** — payung untuk bagaimana pengajaran terjadi: metode dan strategi pengajaran yang menjadi ruang operasi AI ([[active-learning|aktif]], [[collaborative-learning|kolaboratif]], [[project-based-learning|berbasis proyek]], [[problem-based-learning|berbasis masalah]], [[experiential-learning|bersifat pengalaman]], [[game-based-learning|berbasis permainan]], [[worked-examples|contoh yang dikerjakan]], [[socratic-method|Sokratik]], [[scaffolding|perancah]], dan lainnya), termasuk konteks khusus [[online-teaching-and-learning|pengajaran dan pembelajaran daring]].
 - **[[learning-theories|Teori pembelajaran]]** — payung untuk bagaimana pembelajaran terjadi: kerangka teoretis ([[behaviorism|behaviorisme]], [[cognitive-psychology|kognitivisme]], [[constructivist|konstruktivisme]], [[sociocultural-learning|sosiokultural]], kognitif, [[motivation|motivasional]]) yang membentuk desain dan evaluasi AI.
 - **[[ai-technologies|Teknologi]]** — payung untuk lapisan teknis: sistem AI ([[llm|LLM]], [[generative-ai|AI generatif]], [[multimodal|AI multimodal]], [[educational-robotics|robotika]]) dan teknik ([[rag]], [[prompt-engineering|prompt engineering]], [[reinforcement-learning|pembelajaran penguatan]], [[llm-training-and-fine-tuning|pelatihan model]], [[agentic-ai|orkestrasi agensik]]) yang menggerakkan AIED. Keluarga pemodelan pembelajar — [[knowledge-tracing|penelusuran pengetahuan]], [[cognitive-diagnosis|diagnosis kognitif]], [[simulating-students|simulasi siswa]], dan sistem yang mengonsumsinya ([[intelligent-tutoring|tutoring cerdas]], [[adaptive-learning|pembelajaran adaptif]], [[personalized-learning|pembelajaran terpersonalisasi]]) — dikelompokkan di bawah payung [[student-modeling|Pemodelan Pembelajar dan Instruksi Adaptif]] dalam untaian teknis ini.
@@ -123,7 +123,9 @@ Klaster tempat sebuah subjek jatuh juga menentukan halaman mana yang memiliki bu
 
 ## Tingkat dan konteks
 
-Alat AI yang sama bertemu dengan pengaturan yang sangat berbeda, dan tingkat pendidikan dijaga terpisah dari pedagogi agar temuan tidak diam-diam berpindah di antaranya: [[k-12|sekolah K-12]], yang kini terbagi menjadi [[early-childhood-elementary-ai-education|pendidikan anak usia dini]], [[primary-education|pendidikan dasar]] dan [[secondary-education|pendidikan menengah]]; [[higher-ed|pendidikan tinggi]], yang terbagi menjadi studi [[undergraduate-education|sarjana]] dan [[graduate-education|pascasarjana]]; serta pengaturan di luar tangga itu, [[adult-learning|pembelajaran dewasa]], [[vocational-education|pendidikan dan pelatihan vokasional]], [[special-education|pendidikan khusus]], dan [[teacher-education|pendidikan guru]]. [[education-levels|Jenjang pendidikan]] membandingkannya. Konsep yang berdekatan dengan domain dan melintasi tingkat meliputi [[universal-design-for-learning|desain universal untuk pembelajaran]], [[neurodiversity|keberagaman neurologis]], [[multilingual-learning|pembelajaran multibahasa]], dan [[social-emotional-learning|pembelajaran sosial-emosional]].
+Alat AI yang sama bertemu dengan pengaturan yang sangat berbeda. Tingkat pendidikan tetap terpisah dari pedagogi agar temuan tidak diam-diam berpindah: [[k-12|sekolah K-12]], yang kini terbagi menjadi [[early-childhood-elementary-ai-education|pendidikan anak usia dini]], [[primary-education|pendidikan dasar]] dan [[secondary-education|pendidikan menengah]]; [[higher-ed|pendidikan tinggi]], yang terbagi menjadi studi [[undergraduate-education|sarjana]] dan [[graduate-education|pascasarjana]]; serta pengaturan di luar tangga itu, [[adult-learning|pembelajaran dewasa]], [[vocational-education|pendidikan dan pelatihan vokasional]], [[special-education|pendidikan khusus]], dan [[teacher-education|pendidikan guru]]. [[education-levels|Jenjang pendidikan]] membandingkannya.
+
+[[rural-education|Pendidikan pedesaan]] adalah pengaturan yang melintasi tingkat-tingkat ini, dengan kendala akses, tenaga pengajar, dan komunitasnya sendiri. Konsep yang berdekatan dengan domain dan melintasi tingkat meliputi [[universal-design-for-learning|desain universal untuk pembelajaran]], [[neurodiversity|keberagaman neurologis]], [[multilingual-learning|pembelajaran multibahasa]], dan [[social-emotional-learning|pembelajaran sosial-emosional]].
 
 ## Alat yang sama, pilihan desain yang berlawanan
 
@@ -167,7 +169,7 @@ Lapisan institusional adalah tempat keputusan AI benar-benar dibuat dan dipertah
 
 Keadilan, akses, dan tanggung jawab adalah sentral bagi AI dalam pendidikan:
 
-- **Ekuitas dan akses:** [[equity-in-ai-education|Ekuitas]], [[differential-effects-across-learner-groups|efek diferensial di antara kelompok pembelajar]] (pertanyaan untuk siapa sebuah temuan berlaku), [[digital-divide|kesenjangan digital]], [[bias-mitigation|mitigasi bias]], [[culturally-relevant-pedagogy|pedagogi relevan secara budaya]], [[multilingual-learning|pembelajaran multibahasa]], [[inclusive-learning|pembelajaran inklusif]], [[accessibility|aksesibilitas]], [[assistive-technology|teknologi asistif]], [[neurodiversity|neurodiversitas]], [[universal-design-for-learning|desain universal untuk pembelajaran]], dan studi [[global-south|Global Selatan]].
+- **Ekuitas dan akses:** [[equity-in-ai-education|Ekuitas]], [[differential-effects-across-learner-groups|efek diferensial di antara kelompok pembelajar]] (pertanyaan untuk siapa sebuah temuan berlaku), [[digital-divide|kesenjangan digital]], [[bias-mitigation|mitigasi bias]], [[culturally-relevant-pedagogy|pedagogi relevan secara budaya]], [[multilingual-learning|pembelajaran multibahasa]], [[inclusive-learning|pembelajaran inklusif]], [[accessibility|aksesibilitas]], [[assistive-technology|teknologi asistif]], [[neurodiversity|neurodiversitas]], [[universal-design-for-learning|desain universal untuk pembelajaran]], dan studi [[global-south|Global Selatan]]. [[rural-education|Pendidikan pedesaan]] adalah pengaturan terkait.
 - **Etika dan tanggung jawab:** [[ethics|etika AI]], [[ai-misuse-learning-harm|penyalahgunaan AI dan kerugian pembelajaran]], [[legal-issues-and-risks|isu dan risiko hukum]], [[ai-use-disclosure|pengungkapan penggunaan AI]], [[guardrails|pagar pengaman]], [[privacy|privasi]], [[hallucination-risk|risiko halusinasi]], [[ai-sycophancy|sikofansi AI]], [[trust|kepercayaan]], [[trust-calibration|kalibrasi kepercayaan]], [[automation-bias|bias otomasi]], [[reducing-ai-misuse|mengurangi penyalahgunaan AI]], [[framing-ai-use-for-students|bagaimana penggunaan AI dibingkai untuk siswa]], [[pedagogical-safety|keselamatan pedagogis]], [[sustainability|keberlanjutan]], dan [[cognitive-offloading|cognitive offloading]].
 
 Sebuah [[meta-analysis-systematic-review|tinjauan sistematis]] terhadap literatur etika bidang ini ([[agarwal-ethical-values-norms-aied-2026|Agarwal et al. 2026]], 25 artikel) mengonsolidasi etika AIED menjadi enam nilai etika utama — non-diskriminasi, pengelolaan data, pengawasan manusia, goodwill, keterjelasan, dan kesesuaian pendidikan — dan memetakan norma etika ke matriks pemangku-kepentingan-lawan-nilai. Ia menemukan pengguna akhir sebagian besar pasif dalam literatur etika (suara siswa nyaris tidak ada) dan menyerukan integrasi etika ke dalam desain AIED serta fokus yang lebih besar pada dimensi pendidikan (pedagogis) dari etika AIED.

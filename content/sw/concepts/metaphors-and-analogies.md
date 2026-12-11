@@ -1,7 +1,7 @@
 ---
 title: "Tashbihi na Ulinganifu"
 created: "2026-11-08T12:50:00-05:00"
-updated: "2026-11-29T04:05:00-05:00"
+updated: "2026-12-10T22:36:09-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/metaphors-and-analogies
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -65,7 +65,7 @@ Wanafunzi wanaonyesha wigo kama huo. [[genai-professionalization-metaphors-2026|
 
 Ugunduzi unaopita kote ni kwamba tashbihi ni kichunguzi cha matarajio. Mwanafunzi anayeita LLM orakuli hautumii tu neno la kupendeza. Lebo hiyo inatabiri mwanafunzi atafanya nini wakati mfano unakosea, na atakachokiamini kuhusu uthibitishaji. Mwanafunzi wa kitivo anayeita injini ya utafutaji hakosei tu kwa kutokuwa sahihi. Lebo hiyo inatabiri atakachowaomba wanafunzi kufanya nayo. Ndiyo sababu programu za [[educational-development|maendeleo ya kielimu]] zinaweza kutumia uchukuzi wa tashbihi kabla ya kubuni upya sera au tathmini, na kwa nini [[engineering-education|elimu ya uhandisi]] na [[cs-education|elimu ya sayansi ya kompyuta]] zinahitaji mazungumzo [[discipline-specific-aied|mahususi kwa taaluma]] badala ya ufafanuzi mmoja wa taasisi nzima.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] alisukuma tashbihi ya msaidizi hadi kwenye mtaala: wanafunzi 72 wa shahada ya kwanza waliajiri msaidizi aliyetajwa jina, wakaandika maelezo ya kazi yake na wigo wa kazi. Ufafanuzi huo ulibadilisha swali walilouliza wanafunzi, kutoka kama matumizi ya AI yanaruhusiwa hadi kama kazi fulani iko ndani ya kazi waliyoifasili. Orodha ya wigo ya kila mwanafunzi iliondoa kunakili na kubandika bila kufichua na kukamilisha kazi, wakati 81% waliajiri msaidizi kwa maswali ya mazoezi na kusahihisha maandishi.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] alisukuma tashbihi ya msaidizi hadi kwenye mtaala: [[undergraduate-education|wanafunzi 72 wa shahada ya kwanza]] waliajiri msaidizi aliyetajwa jina, wakaandika maelezo ya kazi yake na wigo wa kazi. Ufafanuzi huo ulibadilisha swali walilouliza wanafunzi, kutoka kama matumizi ya AI yanaruhusiwa hadi kama kazi fulani iko ndani ya kazi waliyoifasili. Orodha ya wigo ya kila mwanafunzi iliondoa kunakili na kubandika bila kufichua na kukamilisha kazi, wakati 81% waliajiri msaidizi kwa maswali ya mazoezi na kusahihisha maandishi.
 
 Kipengele cha [[philosophy-of-ai-in-education|falsafa]] kinasukuma tashbihi upande mwingine: [[daoism-ai-education-philosophy-2026|Xie (2026)]] anapendekeza "Zhenren" kama kielelezo kinyume cha mwanafunzi anayesimamiwa na algoriti, akichukulia taswira hiyo kama njia ya kujadili malengo ya elimu badala ya kueleza mchakato wa kiufundi.
 

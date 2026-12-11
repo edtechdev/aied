@@ -1,7 +1,7 @@
 ---
 title: 모둠 활동
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-11-29T16:06:00-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-as
 ## 모둠 활동이 설계상 어려운 이유
 
 - **무임승차와 사회적 태만.** 일부 구성원이 기여를 줄이면 작업량은 더 많이 참여하는 동료들에게 재분배됩니다. 과제 범위, 모둠 규모, [[writing-education|구성]]이 그 가능성을 높이며, 책무 메커니즘과 모둠 효능감은 그것을 줄입니다.
-- **책무는 구조적일 뿐만 아니라 관계적이기도 합니다.** 홍콩 — 지식베이스의 모둠 평가 연구 가운데 하나가 수행된 곳 — 에서 학부생들은 대인 관계를 보호하기 위해 무임승차를 보고하지 *않* 하는 경우가 많았고, 문제와 맞서기보다 스스로 일을 완수했습니다. 따라서 학생들의 [[agency|학습자 주체성]]은 갈등을 피하면서 성적을 추구하는 형태를 취할 수 있습니다.
+- **책무는 구조적일 뿐만 아니라 관계적이기도 합니다.** 홍콩 — 지식베이스의 모둠 평가 연구 가운데 하나가 수행된 곳 — 에서 [[undergraduate-education|학부생]]들은 대인 관계를 보호하기 위해 무임승차를 보고하지 *않* 하는 경우가 많았고, 문제와 맞서기보다 스스로 일을 완수했습니다. 따라서 학생들의 [[agency|학습자 주체성]]은 갈등을 피하면서 성적을 추구하는 형태를 취할 수 있습니다.
 - **협동은 설계되어야지, 가정되어서는 안 됩니다.** 과제가 독립적인 하위 과제들로 나뉠 수 있는 곳에서 학생들은 그 길을 택하고, 모둠은 공동의 지적 노력이 아니라 제출 형식이 됩니다. [[chen-zou-genai-group-assessment-agency-2026|Chen and Zou(2026)]]는 자신들의 열다섯 모둠 가운데 정확히 이것을 하는 세 모둠을 발견했습니다. 일을 나누고, "개인 플랫폼"에서 작업하며, 정합성이 명시적인 평가 기준이었는데도 개인의 GenAI 역량을 한데 모으지 않은 것입니다.
 - **과정 대 산출물.** 모둠 활동은 과정이 출력과 나란히 평가될 때 가장 강하며, 이는 단일 최종 산출물이 아니라 [[peer-assessment|동료 평가]]나 보이는 중간 단계들을 요구합니다.
 - **[[equity-in-ai-education|형평성]]과 [[inclusive-learning|포용]].** 기여 규범, 언어, 자신감은 모둠 안에서 불균등하게 분배됩니다. [[neurodivergent-computing-students|신경다양성 학생들]]은 구조화된 과제, 일관된 소규모 팀, 명시적으로 정의된 역할이 필요하다고 보고합니다. "평균적" 학습자를 염두에 두고 만들어진 AI 협동 도구들이 늘 수용하지 못하는 요건입니다.

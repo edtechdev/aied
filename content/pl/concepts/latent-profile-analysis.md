@@ -4,7 +4,7 @@ type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -15,12 +15,12 @@ connected_concepts: [quantitative-research, mixed-methods-research, research-met
 connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psychological-adaptation-ai-japanese-learning-2026, liang-ai-learning-motivation-sdt-2026, trust-in-ai-psychological-profiles-ml-2026, teachers-ai-belief-profiles-talis-2024-2026]
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-01T21:47:15-05:00"
+updated: "2026-12-10T22:17:39-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
-> **Analiza profili ukrytych (LPA)** — metoda zorientowana na osobę, która dzieli próbę na nieobserwowalne podgrupy (profile), gdy każdy przypadek jest opisywany jednocześnie przez kilka zmiennych. To członek rodziny modelowania mieszanego oparty na wskaźnikach ciągłych; jej siostrzana **analiza klas ukrytych (LCA)** stosuje tę samą logikę do wskaźników kategorycznych. Obie zadają inne pytanie niż modele [[quantitative-research|zorientowane na zmienne]], które dominują w badaniach nad SI w edukacji. Zamiast pytać, ile średnio X przewiduje Y, pytają, ile różnych rodzajów uczącego się, [[teacher-role|nauczyciela]] czy menedżera kryje się wewnątrz tej średniej. Metoda pokazuje, że jedno narzędzie SI trafia bardzo różnie do różnych podgrup: pięć profili świadomości etycznej wśród ghańskich studentów, sześć typologii gotowości wśród ukraińskich menedżerów edukacji, cztery profile akceptacji [[generative-ai|generatywnej SI]] wśród tajwańskich przyszłych nauczycieli.
+> **Analiza profili ukrytych (LPA)** — metoda zorientowana na osobę, która dzieli próbę na nieobserwowalne podgrupy (profile), gdy każdy przypadek jest opisywany jednocześnie przez kilka zmiennych. To członek rodziny modelowania mieszanego oparty na wskaźnikach ciągłych; jej siostrzana **analiza klas ukrytych (LCA)** stosuje tę samą logikę do wskaźników kategorycznych. Obie zadają inne pytanie niż modele [[quantitative-research|zorientowane na zmienne]], które dominują w badaniach nad SI w edukacji. Zamiast pytać, ile średnio X przewiduje Y, pytają, ile różnych rodzajów uczącego się, [[teacher-role|nauczyciela]] czy menedżera kryje się wewnątrz tej średniej. Metoda pokazuje, że jedno narzędzie SI trafia bardzo różnie do różnych podgrup: pięć profili świadomości etycznej wśród ghańskich [[undergraduate-education|studentów studiów licencjackich]], sześć typologii gotowości wśród ukraińskich menedżerów edukacji, cztery profile akceptacji [[generative-ai|generatywnej SI]] wśród tajwańskich przyszłych nauczycieli.
 
 ## Pytania do rozważenia
 

@@ -1,9 +1,9 @@
 ---
 title: Calibrarea încrederii
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:03:29-05:00"
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
@@ -66,8 +66,12 @@ Percepțiile sociale legate de agent, nu acuratețea, au construit credibilitate
 
 [[du-yuan-epistemic-dependence-2026|Du și Yuan (2026)]] separă *încrederea productivă* de *dependența dăunătoare* folosind șase criterii diagnostice — contestabilitate, recuperabilitate, transfer, trasabilitate, responsabilitate distribuită și pluralitate epistemică — și disting asistența instrumentală (care ajută la producerea unui rezultat) de asistența purtătoare de judecată (care furnizează standardele după care rezultatul este judecat), aceasta din urmă fiind locul unde încrederea devine semnificativă din punct de vedere educațional.
 
+- **Încrederea ca convingere și disponibilitatea de a te baza pe IA se separă în profiluri, iar nepotrivirea poartă costul.** O analiză de profiluri latente pe 502 studenți din anul terminal care își scriau lucrarea de licență a rezolvat trei grupuri: 53.0 la sută dispuși să se bazeze pe GenAI, dar cu convingeri doar moderate despre calitatea ei, și 28.1 la sută cu convingeri puternice, dar cu intenție doar moderată ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang et al., 2026]]). Anxietatea legată de scriere a crescut de-a lungul profilurilor de la 2.636 la 2.931 la 3.237, cea mai mare în grupul cu convingeri puternice, iar angajamentul cognitiv a purtat 35.49 la sută din contrastul de încredere scăzută, în timp ce angajamentul comportamental nu a purtat nimic. Designul este transversal, dar profilurile exclud citirea calibrării dintr-un singur scor de încredere: care convingere este ridicată contează tot atât de mult cât cât de ridicată este.
+
 - **Studenții pot citi falibilitatea deliberată a unui agent egal ca defecțiune.** În studiul Copa, studenților li s-a spus că agentul ar putea greși și li s-a cerut să evalueze sugestiile acestuia. Când o sugestie le-a degradat modelul, mai mulți au concluzionat că agentul dăduse informații incorecte și au trecut la încercare și eroare, în loc să reexamineze raționamentul. Un design care protejează agentivitatea epistemică prin reținerea răspunsurilor presupune astfel o abilitate de calibrare pe care studenții din acest studiu nu o aveau încă, ceea ce este o constrângere mai puternică pentru designurile cu agent egal decât pentru agenții de tutorat ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn et al., 2025]]).
 - **Calibrarea are nevoie de un control, nu de expunere.** [[trust-ai-assistants-consistently-wrong-2026|Jones et al. (2026)]] au constatat că un model greșit în fiecare schimb anterior a convins încă 48% dintre participanți când nu au primit feedback, față de 21% încredere într-unul constant acurat odată ce feedbackul a apărut.
+
+- **Reținerea răspunsurilor poate mișca încrederea și dependența în direcții diferite.** Într-un studiu pre-post cu 40 de studenți postuniversitari, un agent socratic care refuza răspunsurile directe a ridicat încrederea, în timp ce dependența auto-raportată a rămas constantă și ușurința percepută de utilizare a scăzut, ceea ce autorii citesc ca o deplasare spre o încredere critică, nu bazată pe confort ([[sun-socratic-questioning-trust-reliance-2026|Sun et al., 2026]]). Designul este un studiu cu un singur grup, fără control, așa că decuplarea este sugestivă, nu cauzală.
 
 ### Calibrarea ca problemă de proiectare
 
@@ -77,6 +81,8 @@ Tratarea decalibrării pure ca deficit al utilizatorului — ceva ce se rezolvă
 
 Implicația de proiectare este o tipologie bidimensională a utilizatorilor — *abilitatea* de a verifica rezultatele unui [[conversational-ai|chatbot]] intersectată cu *motivația* de a o face — care prezice ce utilizatori se vor decalibra în ce direcție. Autorii o împerechează cu două familii de intervenții care trebuie să acționeze împreună: facilități de [[explainable-ai|interpretabilitate]] (rațiuni, citări, semnale de incertitudine) care fac evaluarea posibilă, și mecanisme de implicare care fac evaluarea să se întâmple efectiv, stratificate prin modelul brânzei elvețiene al lui Reason în opt propoziții testabile. [[ai-literacy|Alfabetizarea în IA]] este poziționată ca stratul durabil de sub ambele, mutând utilizatorii între celulele tipologiei. Reîncadrarea contează pentru educație pentru că mută responsabilitatea: dacă citările transparente nu sunt accesate în populația generală, atunci simpla expunere a studenților la explicațiile IA nu îi va calibra — facilitatea trebuie proiectată astfel încât să impună verificarea.
 - **O rațiune poate absorbi înțepătura contradicției fără a face încrederea mai bine calibrată.** În patru experimente de scenariu (N = 859), o recomandare IA care contrazicea judecata unui educator fizic a scăzut încrederea în mașină de la 5.42 la 4.31 (d = 1.061); furnizarea unei rațiuni a redus această penalizare de la -0.811 la -0.182, deși acuratețea sfatului nu a fost niciodată stabilită ([[yang-ai-advice-agreement-trust-self-efficacy-pe-2026|Yang (2026)]]).
+
+- **O etichetă de capacitate mișcă evaluările fără a mișca răspunsul.** Într-un studiu de scenariu între subiecți ([[dai-perceived-ai-intelligence-wellbeing-2026|Dai, 2026]]), 884 de studenți universitari au văzut un răspuns IA identic sub o etichetă de profil de inteligență ridicată sau scăzută: grupul cu inteligență ridicată a evaluat personalizarea percepută la 3.46 față de 2.65, autoeficacitatea academică la 3.35 față de 2.86 și bunăstarea academică la 3.33 față de 2.89, cu o asociere serială prin personalizare și autoeficacitate de 0.089. Deoarece răspunsul nu s-a schimbat niciodată, rezultatul este un efect de etichetare, nu o dovadă despre sisteme mai capabile, și așază textul profilului alături de fluență și etichetele de sursă ca ceva în jurul căruia învățăceii își calibrează încrederea.
 
 O a treia pârghie acționează asupra structurii interacțiunii înseși: înlocuirea unei recomandări unice cu o [[tuo-armada-multi-agent-debate-overreliance-2026|dezbatere multi-agent a cărei poziție agregată este reținută (Tuo et al., 2026)]] a redus trecerea dăunătoare la o poziție IA incorectă de la 42–60.5% la 5.7–8.2% printre 186 de participanți. Pârghia este protectoare, nu corectivă — participanții care au început cu o judecată greșită au recuperat decizia corectă în doar 30.6% și 24.7% dintre încercări, sub nivelul întâmplării pentru o alegere binară.
 

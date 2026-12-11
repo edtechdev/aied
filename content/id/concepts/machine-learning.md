@@ -4,9 +4,9 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/machine-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Aplikasi yang berbeda adalah pengawasan ujian otomatis. Sistem pembelajaran mend
 ## Batasan dan kekhawatiran etis
 
 Literatur yang disintesis terbuka tentang batasan pembelajaran mesin. Keuntungan sering berasal dari data [[benchmark|tolok ukur]] atau satu institusi dan mungkin tidak tergeneralisasi tanpa pelatihan ulang; [[sc2r-counterfactual-recourse-educational-2026|SC2R]] dan [[trace-course-grade-prediction-2026|TRACE]] keduanya mengakui hal ini. Model prediktif yang dilatih pada penilaian historis dapat mengodekan bias sistemik, dan skor risiko yang diterapkan pada data siswa yang sensitif memunculkan kekhawatiran [[privacy|privasi]] dan [[equity-in-ai-education|keadilan]] yang menuntut [[governance|tata kelola AI]] dan [[human-in-the-loop-ai|pengawasan manusia]]. Interpretabilitas adalah ketegangan yang berulang — kebijakan [[reinforcement-learning|RL]] dapat mengungguli heuristik yang dapat diinterpretasikan sambil tetap tidak transparan. Dan [[pedagogical-safety-rl|pembajakan imbalan]] menunjukkan bahwa sistem ML dapat berhasil secara terukur sementara merugikan secara pedagogis, itulah sebabnya batasan keselamatan arsitektural dan infrastruktur audit menjadi penting.
+
+- **Dalam seleksi, keputusan historis adalah labelnya.** Model yang dilatih pada hasil penerimaan masa lalu mempelajari preferensi komite alih-alih kecakapan: dalam model penerimaan pascasarjana Li et al., IPK kumulatif adalah prediktor paling berpengaruh sementara pengalaman riset dan skor TOEFL menyumbang relatif sedikit, sehingga algoritme mereproduksi pembobotan institusional dan mengembalikannya sebagai skor netral. Akurasi terhadap label itu karenanya merupakan pertanyaan [[assessment-validity|validitas]] sebelum menjadi pertanyaan bias: pengklasifikasi yang benar 87–89% dari waktu dapat mendistribusikan kesalahannya secara tidak merata dan tetap akurat menurut satu-satunya sasaran yang diberikan kepadanya ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 Praktik validasi adalah sumber kepercayaan berlebih yang lain. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, dan Carvalho (2025)]] menunjukkan bahwa model pelacakan pengetahuan (BKT, BKT-with-Forgetting, AFM) tampak menangkap tren pembelajaran ketika dipasang secara retrospektif pada semua sesi yang tersedia, namun di bawah **validasi silang berbasis waktu (walk-forward)** — melatih pada sesi lebih awal untuk memprediksi sesi berikutnya, meniru penerapan nyata — model tersebut melebih-lebihkan kinerja masa depan, melewatkan [[retrieval-spacing-interleaving|efek jarak]], dan salah mengurutkan kondisi latihan; model tanpa forgetting bahkan menyamai model yang diperkaya forgetting, menandakan forgetting terserap ke parameter lain alih-alih dipelajari. Ketika distribusi pelatihan dan penerapan terpisah secara temporal — norma untuk data siswa longitudinal — kecocokan in-sample atau retrospektif yang kuat bukan jaminan validitas prediktif.
 

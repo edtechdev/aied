@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement des STIM"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-10T17:48:53-05:00"
 type: concept
 foundations: [computational-thinking]
 technology: [intelligent-tutoring]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 translation_of: concepts/stem-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
-connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026]
+connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -59,6 +59,8 @@ La section disciplines répartit les pages de matières en quatre groupes — [[
 - **Les résultats favorisaient le groupe étayé.** Le groupe simulation a davantage gagné que le groupe pratique sur les connaissances STIM alignées sur le programme (M = 3,00 contre 2,06 ; t(28) = 2,23, p = .034, d = 0,82) et sur les compétences du 21e siècle (d = 1,52) ([[simulation-assisted-drone-learning-stem-2026|Yeung et al. (2026)]]).
 - **Les [[virtual-labs|jumeaux numériques]] en STIM : les prototypes devancent l'apprentissage mesuré.** Une revue PRISMA de 11 études dans l'enseignement supérieur a constaté que chacune démontrait un prototype fonctionnel synchronisé avec le matériel, mais que trois seulement (27,3 %) rapportaient des gains d'apprentissage statistiquement significatifs, la complexité du développement et la réduction des interactions sociales étant les obstacles récurrents ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al., 2026]]).
 - **Planification assistée par l'IA dans l'[[arts-and-media-education|éducation artistique]] STEAM :** une étude expérimentale portant sur des enseignants d'arts STEAM pour enfants ([[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo et Tahir 2025]]) a montré que les plans de cours assistés par ChatGPT surpassaient ceux générés par les enseignants sur la qualité évaluée par des experts (médiane 20.5 contre 17.6, p = .002, effet important, six professeurs évaluateurs), les enseignants déclarant des gains en efficacité et en intégration interdisciplinaire (61% donnant une note de 4 ou plus). Le résultat passait par la méthode de délégation de l'enseignant — le plus utilement en demandant à ChatGPT de combler les lacunes de contenu d'une leçon esquissée par l'enseignant lui-même — ce qui renforce le point récurrent que l'IA élève le travail STIM/STEAM lorsque l'enseignant structure la tâche et évalue de manière critique les productions, plutôt que de remettre tout le plan au modèle.
+
+- **Une revue de 122 études sur les STIM au secondaire montre où le champ regarde.** Les agents conversationnels et chatbots représentaient 39,3 % des études, les travaux mono-disciplinaires se concentraient sur les mathématiques et la physique à 28 études chacune, et la biologie et la géologie réunies en totalisaient 7 ([[ai-secondary-stem-education-systematic-review-2026|Osorio-Alfaro et coll. (2026)]]).
 
 ### L'efficacité de l'enseignement soutenu par l'IA en STIM, en synthèse
 

@@ -1,7 +1,7 @@
 ---
 title: "Năng lực thông tin và truyền thông"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T10:58:25-05:00"
+updated: "2026-12-11T00:04:52-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
 pedagogy: [critical-pedagogy]
@@ -12,7 +12,7 @@ level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -91,14 +91,14 @@ Giảng viên có thể coi đầu ra của một công cụ phát hiện là b�
 
 Nhà thiết kế chương trình có thể giữ việc sản xuất trong khóa học. Việc làm ra phương tiện là điều làm cho phê phán trở nên cụ thể trong các nghiên cứu được xem xét ở đây, và việc tạo sinh bằng AI chỉ hỗ trợ điều đó khi sinh viên xem xét những lựa chọn mà công cụ đã thực hiện thay cho họ.
 
-Chấm điểm cấu trúc như hiệu năng thay vì thái độ đưa điểm yếu vào tầm nhìn. Trong một thử nghiệm Code Craft kéo dài tám tuần với 28 sinh viên đại học Thái Lan, năng lực số tăng từ 1.51 lên 2.82 trên một [[rubrics|rubric]] ba điểm, nhưng quản lý thông tin đạt trung bình 1.92 và tạo thông tin 2.05 so với 2.36 ở giao tiếp và làm việc với người khác ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij và Khlaisang, 2026]]). Những điểm thấp nhất nằm ở phía sản xuất của cấu trúc, nơi một khóa học dừng ở tìm kiếm và đánh giá sẽ không bao giờ đến được.
+Chấm điểm cấu trúc như hiệu năng thay vì thái độ đưa điểm yếu vào tầm nhìn. Trong một thử nghiệm Code Craft kéo dài tám tuần với 28 [[undergraduate-education|sinh viên đại học]] Thái Lan, năng lực số tăng từ 1.51 lên 2.82 trên một [[rubrics|rubric]] ba điểm, nhưng quản lý thông tin đạt trung bình 1.92 và tạo thông tin 2.05 so với 2.36 ở giao tiếp và làm việc với người khác ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij và Khlaisang, 2026]]). Những điểm thấp nhất nằm ở phía sản xuất của cấu trúc, nơi một khóa học dừng ở tìm kiếm và đánh giá sẽ không bao giờ đến được.
 
 Lãnh đạo chương trình có thể đưa một cán bộ thư viện hoặc chuyên gia truyền thông vào bên trong quy trình làm việc. Kết quả giảng dạy mạnh nhất trong tài liệu này đến từ một thiết kế trong đó tư vấn của con người được xây dựng sẵn thay vì được chào mời sau đó.
 
 Người phát triển đội ngũ giảng viên có thể đánh giá năng lực của nhân viên trước khi một khoa viết đề cương. Khoảng thiếu được đo nằm ở việc thiết kế mục tiêu và đánh giá kết quả, không phải ở việc sử dụng công cụ.
 
 ## Nơi bằng chứng còn mỏng
-Hầu hết các nghiên cứu ở đây đều nhỏ, [[self-report-measures|tự báo cáo]] hoặc cả hai: 236 sinh viên trong một khảo sát, 36 trẻ em trong một can thiệp, 412 cán bộ thư viện tự đánh giá. Khả năng hiển thị trắc lượng thư mục không phải là thực tiễn, và chính các tác giả trắc lượng học nói rõ điều đó. Không nghiên cứu nào được xem xét ở đây đánh giá một chương trình tích hợp năng lực thông tin và truyền thông, và các công cụ phát hiện và kiểm chứng sự thật mà tài liệu thực tiễn khuyến nghị phần lớn không được đo lường trong các nguồn này. Khẳng định rằng kiểm chứng do AI hỗ trợ cải thiện kết quả nên được coi là một giả thuyết thiết kế cho tới khi có người kiểm chứng nó với một nhóm đối chứng.
+Hầu hết các nghiên cứu ở đây đều nhỏ, [[self-report-measures|tự báo cáo]] hoặc cả hai: 236 sinh viên trong một khảo sát, 36 trẻ em trong một can thiệp, 412 cán bộ thư viện tự đánh giá. Khả năng hiển thị trắc lượng thư mục không phải là thực tiễn, và chính các tác giả trắc lượng học nói rõ điều đó. Không nghiên cứu nào được xem xét ở đây đánh giá một chương trình tích hợp năng lực thông tin và truyền thông, và các công cụ phát hiện và kiểm chứng sự thật mà tài liệu thực tiễn khuyến nghị phần lớn không được đo lường trong các nguồn này. Khẳng định rằng kiểm chứng do AI hỗ trợ cải thiện kết quả nên được coi là một giả thuyết thiết kế cho tới khi có người kiểm chứng nó với một nhóm đối chứng. Nhánh quyền lực và kháng cự lân cận được phát triển ở [[critical-ai-literacy|năng lực AI phê phán]].
 
 ## Những hiểu lầm phổ biến
 

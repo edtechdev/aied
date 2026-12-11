@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [motivation, student-experience, affective-computing, affective-tutoring, self-regulated-learning, teacher-ai-competency, educational-development, professional-training, cognitive-offloading, student-engagement, ai-education, learning-theories]
 connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:48:42-05:00"
-updated: "2026-12-02T00:48:42-05:00"
+updated: "2026-12-10T22:03:50-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -51,7 +51,7 @@ Badanie wywiadów z jednego ośrodka, obejmujące piętnaście osób na jednym b
 
 Autonomia, a nie łatwość, niosła tu przyrost motywacyjny. Trzyramienne [[rct|RCT]] wykazało, że korepetytor z wstrzymywaniem podpowiedzi, który pozwalał uczącym się budować własne rozwiązanie, był jedynym ramieniem, które podniosło motywację wewnętrzną (2.82 vs 2.42), podczas gdy nieograniczony ChatGPT, który dostarcza odpowiedź, tego nie zrobił (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner i in. (2026)]]).
 
-Test konfiguracyjny wyostrza ten punkt: wśród 498 studentów medycyny korzystanie z GAI było tylko słabo powiązane z zaspokojeniem potrzeb (β = 0.155) i okazało się niekonieczne dla wysokiego zaangażowania, podczas gdy zaspokojenie potrzeby kompetencji było warunkiem rdzeniowym w najsilniejszej konfiguracji ([[genai-learning-engagement-medical-undergraduates-2026|He i in. (2026)]]).
+Test konfiguracyjny wyostrza ten punkt: wśród 498 [[undergraduate-education|studentów medycyny]] korzystanie z GAI było tylko słabo powiązane z zaspokojeniem potrzeb (β = 0.155) i okazało się niekonieczne dla wysokiego zaangażowania, podczas gdy zaspokojenie potrzeby kompetencji było warunkiem rdzeniowym w najsilniejszej konfiguracji ([[genai-learning-engagement-medical-undergraduates-2026|He i in. (2026)]]).
 
 Na poziomie zbiorowym [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya i Yildiz Durak (2026)]] sklasyfikowali 18 aktywności modelowania matematycznego zapośredniczonych przez ChatGPT-4o względem zbiorowej autonomii, kompetencji i relacyjności, obok cech [[sociocultural-learning|społecznie współdzielonej regulacji]]. ChatGPT-4o uznano za skuteczny dla kompetencji i autonomii, ale ograniczony w relacyjności, i niewiele aktywności bezpośrednio ją adresowało.
 

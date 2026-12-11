@@ -12,7 +12,7 @@ connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/reading-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ ai_assist:
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
 connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T00:23:42-05:00"
+updated: "2026-12-10T21:39:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -56,7 +56,7 @@ To wynik pomiarowy, a nie badanie skutków, i to rozróżnienie ma znaczenie. Ż
 
 ## Ocenianie czytania
 
-Ocena czytania to obszar, w którym AI najczęściej pojawia się jako urządzenie oszczędzające pracę. Studium przypadku praktyka autorstwa Almirabiego zbudowało AI-Mediated Motivational Reading Assessment wokół sześciu quizów wielokrotnego wyboru z 53 studentami EFL z L1 arabskim na poziomie licencjackim, przechodząc od fragmentu z podręcznika do fragmentów generowanych przez AI, od nieproktorowanego dostarczania online do nadzorowanego dostarczania papierowego ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Wyniki wzrosły z 69.4% w quizie podręcznikowym do średniej cyklu 76.5%, przy czym zagregowany wynik AI był o 4.2 punktu wyższy niż quiz podręcznikowy, gdy wykluczono quizy nieproktorowane. Autor wyraźnie zaznacza, że źródło fragmentu, sposób dostarczenia, nadzór i kolejność nie zostały wyizolowane, a [[motivation|motywacja]] nie była w ogóle mierzona, więc dane są spójne z korzyścią motywacyjną, a nie są jej dowodem.
+Ocena czytania to obszar, w którym AI najczęściej pojawia się jako urządzenie oszczędzające pracę. Studium przypadku praktyka autorstwa Almirabiego zbudowało AI-Mediated Motivational Reading Assessment wokół sześciu quizów wielokrotnego wyboru z 53 [[undergraduate-education|studentami studiów licencjackich]] EFL z L1 arabskim, przechodząc od fragmentu z podręcznika do fragmentów generowanych przez AI, od nieproktorowanego dostarczania online do nadzorowanego dostarczania papierowego ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Wyniki wzrosły z 69.4% w quizie podręcznikowym do średniej cyklu 76.5%, przy czym zagregowany wynik AI był o 4.2 punktu wyższy niż quiz podręcznikowy, gdy wykluczono quizy nieproktorowane. Autor wyraźnie zaznacza, że źródło fragmentu, sposób dostarczenia, nadzór i kolejność nie zostały wyizolowane, a [[motivation|motywacja]] nie była w ogóle mierzona, więc dane są spójne z korzyścią motywacyjną, a nie są jej dowodem.
 
 Drugie badanie idzie w przeciwnym kierunku, traktując informację zwrotną AI jako proces zorientowany na ucznia, a nie jako udogodnienie w ocenianiu. W dwumiesięcznym quasi-eksperymencie z 200 siódmoklasistami w Shenzhen [[feedback|informacja zwrotna]] wspierana przez ChatGPT na temat czytania po chińsku dała wzrost o 30.40 punktu w mierze informacji zwrotnej i 17.95 w orientacji na informację zwrotną, wobec spadków w klasie z konwencjonalną informacją zwrotną ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen i in., 2026]]). Wskazywany mechanizm to [[feedback-literacy|kompetencja w zakresie informacji zwrotnej]], a nie rozumienie, a pytanie o [[assessment|ocenianie]] — czy wyniki znaczą to samo w różnych warunkach — pozostaje otwarte.
 
@@ -88,11 +88,15 @@ Dla uczniów z dysleksją przegląd 72 badań z lat 2018–2024 prowadzony zgodn
 
 ## Co dowody pokazują, a czego nie pokazują
 
-Ten wątek jest bogaty w pomiary, a ubogi w wyniki. Istnieją zwalidowane narzędzia (AIR), zwalidowane modele trudności (CLARA, Bird) i rosnący zestaw narzędzi do generowania i upraszczania. Jest bardzo niewiele badań kontrolowanych, które łączą interwencję czytelniczą z zyskami w rozumieniu, a kilka badań oceniających myli źródło fragmentu ze sposobem dostarczenia lub z nadzorem. Próby są małe: 53 studentów w studium przypadku oceny czytania, 24 w badaniu dopasowanych lektur, 200 siódmoklasistów w największym quasi-eksperymencie. Dowody dokumentują przestrzeń projektową, a nie ustalony efekt.
+Ten wątek jest bogaty w pomiary, a ubogi w wyniki. Istnieją zwalidowane narzędzia (AIR), zwalidowane modele trudności (CLARA, Bird) i rosnący zestaw narzędzi do generowania i upraszczania. Jest bardzo niewiele badań kontrolowanych, które łączą interwencję czytelniczą z zyskami w rozumieniu, a kilka badań oceniających myli źródło fragmentu ze sposobem dostarczenia lub z nadzorem. Próby są małe: 53 studentów w studium przypadku oceny czytania, 24 w badaniu dopasowanych lektur, 200 siódmoklasistów w największym quasi-eksperymencie poza ewaluacją z Irlandii Północnej z 2026 r. Dowody dokumentują przestrzeń projektową, a nie ustalony efekt.
 
 Płynność we wczesnej edukacji elementarnej jest jak dotąd wyjątkiem: w jednej szkole pierwszoklasiści i drugoklasiści, którzy logowali się co najmniej 10 minut tygodniowo przez 6 tygodni, uzyskali większy przyrost niż rówieśnicy o niskiej dawce (g = 0.56), co jest kontrastem dawek, a nie badaniem ([[burns-ai-tutor-reading-growth-2026|Burns i Morton (2026)]]).
 
+Największym dotychczas testem korepetytora czytania opartego na SI jest relacja dawka–odpowiedź, a nie próba kontrolowana. W Irlandii Północnej 5004 uczniów w klasach P3, P5, P7 i Year 8 korzystało z Amira Learning w 114 szkołach. Poprawa na własnej miarze czytania platformy rosła od wielkości efektu 0,06 poniżej 10 minut tygodniowo do 0,45 przy 30 minutach lub więcej. Dopasowane porównanie 778 par dało różnicę najwyższego przedziału na poziomie 0,25. Tylko 7,03% uczniów osiągnęło zamierzoną dawkę, a każda miara pochodziła z wnętrza platformy, więc krzywa opisuje praktykę na zadaniach Amiry równie mocno jak wzrost czytania ([[afonso-reading-with-ai-northern-ireland-2026|Afonso i Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes i współpracownicy (2026)]] sprawdzili, czy chatbot pomaga czytelnikom, w prerejestrowanym eksperymencie z 344 uczniami Year 10 z siedmiu angielskich szkół średnich. Każdy uczeń czytał dwa fragmenty historyczne z LLM, z notowaniem albo z oboma; trzy dni później samo notowanie pokonało LLM w dosłownym zapamiętywaniu (d = 0.44), rozumieniu (d = 0.38) i swobodnym odtwarzaniu (d = 0.21). LLM + notatki odzyskały nieco gruntu w dwóch pierwszych miarach, ale nie w swobodnym odtwarzaniu (beta = -0.08, p = .854). Uczniowie ocenili LLM jako łatwiejszy, bardziej pomocny i przyjemniejszy, mimo że uzyskali niższe wyniki, a 25.63% osób w warunku łączonym skopiowało ponad 70% jego sformułowań do notatek.
+
+**Wczesna alfabetyzacja podstawowa to inny problem projektowy.** Przewodnik Fab AI z 2026 r. argumentuje, że korepetytor czytania oparty na SI musi znać mapowanie dźwięk–symbol docelowego języka, wprowadzać dźwięki w zwalidowanej kolejności i dostarczać tekst dekodowalny — zdolności, których ogólne narzędzia do czytania i istniejące benchmarki tutoringu SI w dużej mierze nie testują ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo i Davidson, 2026]]).
 
 ## Częste błędne przekonania
 

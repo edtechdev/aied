@@ -1,7 +1,7 @@
 ---
 title: "社会科学教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-19T04:10:00-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## クラスタの薄い領域
 
-**心理学：研究されるよりも標本として使われる。** この分野は現在、独自のページ[[psychology-education|心理学教育]]を持つ。クラスタの他の領域を合わせたよりも多くの授業レベルの証拠を担っているからである。以下はクラスタレベルの要約と、それが存在する理由である。心理学の証拠の大半は、心理学のカリキュラムを検討するのではなく、心理学の学生を便宜的な参加者として募集する研究から来ている。四つの例外は授業そのものを見ている。[[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]]は、2年次の心理学「Media Assignment」でピア評価をChatGPTに置き換えた。これは公表論文をメディア向けリリースと動画に変える課題である。[[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]]はTübingenの心理学部生向けの1学期にわたるRプログラミング授業で「R-Tutor」を展開した。事前登録された縦断研究である。
+**心理学：研究されるよりも標本として使われる。** この分野は現在、独自のページ[[psychology-education|心理学教育]]を持つ。クラスタの他の領域を合わせたよりも多くの授業レベルの証拠を担っているからである。以下はクラスタレベルの要約と、それが存在する理由である。心理学の証拠の大半は、心理学のカリキュラムを検討するのではなく、心理学の学生を便宜的な参加者として募集する研究から来ている。四つの例外は授業そのものを見ている。[[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]]は、2年次の心理学「Media Assignment」でピア評価をChatGPTに置き換えた。これは公表論文をメディア向けリリースと動画に変える課題である。[[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]]はTübingenの心理学の[[undergraduate-education|学部生]]向けの1学期にわたるRプログラミング授業で「R-Tutor」を展開した。事前登録された縦断研究である。
 
 さらに二つは、心理学の学生が何を知り、どう判断するかを検証している。[[mental-health-literacy-students-llms-2026|Richter and colleagues]]は30のメンタルヘルスに関する記述を150人の心理学学生に、そして4つのLLMに各80回の実行で提示した。[[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]]は6つのヴィネットを用い、531人の学部生でAIリテラシーが応用的な倫理判断を予測するかを検証した。
 

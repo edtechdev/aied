@@ -8,9 +8,9 @@ pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
 assessment: [assessment]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:36:30-05:00"
 translation_of: "concepts/ai-misuse-learning-harm"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 
 ## নির্ভরতা: ক্লান্তির পথ
 
-অপব্যবহার অর্জনের চেয়ে বেশি ক্ষতি করে। 276 চীনা স্নাতক শিক্ষার্থীর একটি সমীক্ষা
+অপব্যবহার অর্জনের চেয়ে বেশি ক্ষতি করে। 276 চীনা [[undergraduate-education|স্নাতক]] শিক্ষার্থীর একটি সমীক্ষা
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang ও অন্যান্য, 2026]]) এআই-নির্ভরতাকে
 সুরক্ষাকর শিক্ষার্থী-সম্পদ ও শিখন-ক্লান্তির মধ্যকার মধ্যস্থকারী হিসেবে মডেল করে, এবং দেখে এটিই পুরো প্রভাব বহন করেছে: [[self-efficacy|শিক্ষাগত স্ব-কার্যকারিতা]]
 এবং আরও দুর্বলভাবে, [[teacher-role|শিক্ষকের]] সহায়তা — দুটোই এআই-নির্ভরতা কমিয়েছে, যা ফলস্বরূপ ক্লান্তির পূর্বাভাস দিয়েছে। উভয় পরোক্ষ পথই

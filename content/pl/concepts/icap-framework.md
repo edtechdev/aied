@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [active-learning, collaborative-learning, student-engagement, learning-analytics, constructivist, learning-design, metacognition, ai-literacy, human-in-the-loop-ai, limitations-in-aied-research]
 connected_articles: [icap-cognitive-engagement-llm-agents, hingle-collaborative-ai-literacy-2025, interactive-learning-dashboards-engagement, multimodal-learning-genai, llm-facilitation-timing-online-discussions, adaptive-scaffolding-cognitive-engagement-its, cogevolution-student-cognitive-evolution-agent-2026, assessing-student-drive-framework-2025]
 translation_of: concepts/icap-framework
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:17:13-05:00"
-updated: "2026-12-01T21:17:13-05:00"
+updated: "2026-12-10T21:56:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -84,6 +84,12 @@ Poza wyborem trybów zadań ICAP został wbudowany bezpośrednio w *model poznaw
 ### ICAP zakotwicza ocenianie refleksyjnej interakcji z generatywną SI
 
 Nacisk ICAP na zaangażowanie generatywne, na poziomie procesu, został przyjęty przez ramy oceniania, które ewaluują *jak* studenci uczą się z generatywną SI. [[assessing-student-drive-framework-2025|Ramy DRIVE]] wprost wiążą swój konstrukt rdzeniowy — głęboką refleksyjną interakcję z wynikiem generatywnej SI — z rodzajem zaangażowania generatywnego, które ICAP wskazuje jako prowadzące do głębszego uczenia się, i używają go do odróżnienia powierzchownej konsumpcji od wysiłkowego, refleksyjnego przepracowywania treści wygenerowanych przez SI. Lokuje to ICAP jako zakotwiczenie teoretyczne dla projektowania i mierzenia znaczących interakcji edukacyjnych z [[generative-ai|generatywną SI]], a nie jedynie śledzenia użycia.
+
+### ICAP jako uporządkowane menu opcji dydaktycznych
+
+ICAP może też porządkować *nauczanie*, a nie aktywność uczenia się. W trwającym semestr badaniu randomizowanym na kursie programowania pierwszego roku cztery podejścia do nauczania promptowania z generatywną SI zorientowanego na uczenie się zbudowano na rosnących poziomach ICAP: pasywną dwuzdaniową przypominajkę, pasywne czytanie scenariuszy z [[worked-examples|przykładami rozwiązań]], aktywne wybieranie każdego komponentu promptu z trzech opcji oraz konstruktywne wybierz-i-napisz z automatyczną informacją zwrotną. 1 024 studentów przydzielonych do tych warunków wykazało natychmiastowe przyrosty jakości promptów rosnące monotonicznie z zaprojektowanym poziomem, od 8 punktów procentowych po przypominajce do 39, 45 i 51. To samo uporządkowanie utrzymało się w teście końcowym sześć tygodni później (6, 15, 17 i 24 punkty) ([[xiao-brief-instruction-prompting-skills-2026|Xiao i in., 2026]]). Warunki 3 i 4 nie różniły się, więc krok konstruktywny kupił trwałość, a nie większy natychmiastowy przyrost.
+
+Autorzy są ostrożni w wnioskowaniu i ta ostrożność jest najbardziej użyteczna. Warunki różniły się także czasem trwania, od mediany 0,89 do 36,92 minuty, i tym, jak dużą część sześciokomponentowej ramy studenci widzieli; kontrola czasu zadania pozostawiła różnice zasadniczo bez zmian, a czas nie przewidywał opóźnionych przyrostów, ale nie zebrano bezpośredniej kontroli manipulacji. Cztery warunki najlepiej więc czytać jako kompletne opcje dydaktyczne przy realistycznych kosztach — wybór, przed którym faktycznie stoi nauczyciel — a nie jako cztery odizolowane poziomy jednej zmiennej psychologicznej. To twierdzenie węższe niż hipoteza porządkowania ICAP i bardziej użyteczne.
 
 ## Implikacje dla projektowania i badań
 

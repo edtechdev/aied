@@ -1,13 +1,13 @@
 ---
 title: Ситуативне навчання
 created: "2026-10-13T22:55:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-11T00:06:50-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -48,10 +48,11 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 
 - **Можливості та перешкоди.** [[meta-analysis-systematic-review|Систематичний огляд]] PRISMA 60 статей (три десятиліття) виявляє, що ШІ може посилювати ситуативне навчання — через адаптивні системи, підлаштовані під змінні потреби студентів, інтелектуальне репетиторство, ситуатоване в автентичних сценаріях, автоматизацію адміністративних завдань та підтримку викладачів на основі даних — тоді як головні перешкоди — одностороннє пасивне навчання традиційної школи, надмірний акцент на заздалегідь визначених результатах та обмежені контекстуальні знання викладачів. Людське керівництво залишається необхідним для етичного заземлення.([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **ШІ як каталізатор, що з’єднує освіту з реальністю.** ШІ може діяти як *каталізатор* ситуативного навчання, з’єднуючи освіту з реальністю та автентичними контекстами, уможливлюючи навчання, заземлене в реальних сценаріях.([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **Медіаційні артефакти в автентичному дослідженні.** У [[science-education|навчанні науці]] інструменти ШІ (віртуальні лабораторії, симуляції, інтелектуальне репетиторство) функціонують як «медіаційні артефакти», які розширюють ситуативне навчання, уможливлюючи цифрові спільноти практики та перетин кордонів між шкільним, реальним та міждисциплінарним контекстами — перетворюючи студентів із «здобувачів знань» на «наукових практиків».([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **Медіаційні артефакти в автентичному дослідженні.** У [[science-education|навчанні науці]] інструменти ШІ ([[virtual-labs|віртуальні лабораторії]], симуляції, інтелектуальне репетиторство) функціонують як «медіаційні артефакти», які розширюють ситуативне навчання, уможливлюючи цифрові спільноти практики та перетин кордонів між шкільним, реальним та міждисциплінарним контекстами — перетворюючи студентів із «здобувачів знань» на «наукових практиків».([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **Ситуативні пристрої [[curriculum-design|навчального плану]].** [[ai-literacy|ШІ-грамотність]] може розвиватися через *епізоди ситуативного навчання* — активні інструменти [[teacher-role|викладання]] (передбачай, продукуй, рефлексуй), які будують компетентності в галузі ШІ через реальний [[problem-solving|вирішення задач]], а не через абстрактну інструкцію.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **Ситуативне оцінювання в навчанні, заснованому на [[design-based-research|дизайні]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] заземлили своє дослідження в теорії ситуативного навчання та ітеративній [[pedagogy|педагогіки]] дизайну, оцінюючи 80 дизайнерських плакатів студентів за ролями інструктора, рецензента-ровесника та рецензента-грантовця. Освідомлений щодо ролей [[prompt-engineering|промптинг]] давав якісно різний оцінювальний зворотний зв’язок — інструктори: заохочувальний та орієнтований на процес, ровесники: підтримувальний та розмовний, грантові рецензенти: формальний та орієнтований на результати — відмінності, які були епістемічними, а не лише стилістичними, виводячи на передній план різні аспекти практики дизайну. Це показує, як ситуативне, специфічне для ролей оцінювання може бути емульоване [[llm|LLM]], коли його забезпечено семантично точною [[rubrics|рубрикою]], і як оцінювання в навчанні, заснованому на дизайні, виникає з автентичного завдання та його ролей, а не відокремлюється від них.
 - **Ситуативна етика ШІ.** Етичне мислення щодо ШІ само найкраще розглядати як *ситуативне* — заземлене в культурно-історичному та екологічному контексті, а не в абстрактних принципах.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+- **Професійне судження поводиться як ситуативний акт, а не як стабільна риса.** Sun (2026) попросив 487 учителів K-12 оцінити чотири навчальні віньєтки з GenAI на професійну доречність, а потім на намір діяти, отримавши 1 948 парних спостережень. У цій вибірці 453 учителі (93,0 відсотка) змінили своє судження принаймні раз, із дисперсією 0,693 між учителями та 0,628 усередині них ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). Загальна орієнтація на підзвітність не передбачила судження на рівні кейса (b = −0,033), тоді як професійна доброчесність його передбачила (b = 0,289), що підтримує навчання судження через кейси, а не через диспозиції.
 
 Ситуативне навчання тісно пов’язується з [[embodied-learning|втілене навчання]] (обидва підкреслюють заземлення когніції в контексті та дії), [[distributed-cognition|розподілена когніція]] (навчання, розподілене між людьми, інструментами та контекстами), [[experiential-learning|досвідницьке навчання]] та [[constructivist|конструктивізм]] теорією. В освіті ШІ воно заземлює критику деконтекстуалізованого, розпростертого навчання: дизайн ШІ, який тримає здобувачів прив’язаними до автентичної практики, зберігає ту ситуативність, якої потребує тривале навчання.
 

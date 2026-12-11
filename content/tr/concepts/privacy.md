@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Gizlilik
 created: "2026-10-14T21:38:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-11-24T10:35:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ Gizlilik, eğitimde güvenilir YZ’nin ön koşuludur. YZ sistemleri veriyle iy
 
 - **Yetkinlik ve yetki ayrı ayrı başarısızlığa uğrar.** Öğrenen verisini koruma alanında bir Hipotez ve Kuram çerçevesi iki zıt başarısızlığı adlandırır: bir gizlilik sorununu fark eden ancak bu konuda harekete geçmek için yetkisi ya da onaylanmış bir alternatifi olmayan öğretmenler ile, öğretmenlerin gereksiz bilgi açıkladığı veya desteksiz çıkarımları kabul ettiği koruyucu hizmetler sunan kurumlar ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Bu çerçeve, öğrenen verisini toplama, aktarma, çıkarım yapma veya açıklama kararının her birini analiz birimi sayar; kanıtlanmış yetkinlik ile kurumsal olanak sağlama ayrı ayrı ölçülür.
 
+**Öğretim üyeleri de öğrencileri izleyen aynı sistemler tarafından gözetleniyor.** 2026 tarihli bir AAUP anketi, YZ'nin ders izlencelerini DEI ya da toplumsal cinsiyet gibi terimler için taramasına, dış firmaların kullandığı üniversite e-posta hesaplarına ve zorunlu platformlar içinde kapatma düğmesi olmayan sohbet robotu özelliklerine ilişkin anlatıları topladı ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Bunların hiçbiri rıza verilmiş olarak tanımlanmadı ve katılımcılar hangi korumaların geçerli olduğunu öğrenemediklerini söyledi. Bunu sınav gözetiminden ayırmak gerekir: sistem bir öğrencinin sınava girişini izlemiyor, kurumun denetlediği ve satıcının okuyabildiği altyapı üzerinden ders vermek üzere işe alınmış kişiyi izliyor.
+
 ## Çocuk güvenliği ve K-12 korumaları
 
 [[k-12]] ortamları, öğrenenler reşit olmadığı için daha güçlü gizlilik önlemleri gerektirir. Bu, gizliliği veri korumasının ötesine taşıyarak [[pedagogical-safety|pedagojik]] uzanır: çocukların kullandığı araçlar yalnızca verilerini korumamalı, aynı zamanda onları zarardan korumalıdır. [[child-safety-genai|Çocuk güvenliği araştırması]], genel amaçlı güvenlik sınıflandırıcılarının çocuklardan gelen eğitimle ilgili güvensiz istek metinlerini sıklıkla tespit edemediğini ve okulların standart model önlemlerinin daha genç kullanıcıları koruduğunu varsayamayacağını — çocuğa özgü değerlendirme, olaya dayalı sınama ve [[human-in-the-loop-ai|insan gözetimi]] gerektiğini — uyarır. Bu çerçeveleme, gizliliği [[equity-in-ai-education|eşitlik]] ile bağlar: varsayılan güvenlik ve gizlilik uygulamalarıyla kimin korunduğu, bir sistemin kimin güvenliğini ve özerkliğini pazarlık dışı saydığını yansıtır.
@@ -78,6 +80,7 @@ Gizlilik, eğitimde güvenilir YZ’nin ön koşuludur. YZ sistemleri veriyle iy
 - **Gizliliği bir politika sonrası düşüncesi değil, tasarım gereksinimi olarak ele alın.** [[teachlm-post-training-llms-education|TeachLM]] örneği, rıza, anonimleştirme ve güvenli veri ele almanın veri hattının kendisine inşa edilebileceğini gösterir — [[intelligent-tutoring|YZ özel ders uygulamalarını]] etkili kılan özgün verinin etik kaynaklandırılması için bir model.
 - **Veri minimizasyonu için tasarlayın.** Etkileşim verisini varsayılan olarak biriktirmek yerine yalnızca uyarlamanın gerektirdiğini toplayan yaklaşımları (uç/federe YZ, cihaz üzerinde işleme) yeğleyin. [[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati ve ark. (2026)]], bunun [[cognitive-diagnosis|bilişsel tanılama]] için somut bir feder biçimini gösterir: birden çok ticari [[llm|büyük dil modelleri]] API’si, bir araya getirmeden önce her modelin tahminine yerel olarak ε-yerel diferansiyel gizlilik gürültüsü ekleyerek teşhisde işbirliği yapar, böylece hiçbir sağlayıcı ham öğrenci verisini görmez — hassas öğrenen yörüngelerini merkezîleştirmeden [[intelligent-tutoring|YZ özel ders uygulamasını]] işlevsel kıtan, gizliliği koruyan bir mimari. Feder öğrenme ayrıca **veri paylaşımı olmadan kurumlar arası analitik** olanağı verir: [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch ve ark. (2026)]], feder araya getirme yoluyla kurumlar arasında çok görevli bir akademik risk modeli eğitir; ham öğrenen verisi yerel kalır ve yalnızca model parametreleri paylaşılır — veri egemenliğini korurken kurumlar arası örüntüleri yakalayan, merkezî [[learning-analytics|öğrenme analitiği]] işbirlikçi, gizliliği koruyan bir alternatif.
 - **Kimliği yönetmek yerine ortadan kaldırın.** [[intelligent-tutoring|YZ özel ders uygulaması]], öğrencilerin hesaba gerek duymadığı ve profil bırakmadığı biçimde inşa edilmiştir: gizlilik modeli, kimlik riskini sonradan yönetmek yerine ortadan kaldıran bir tasarım seçimidir ([[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston, 2026]]). Çoğu gizlilik önerisi kurumlardan denetleme, minimizasyon ve rıza istemektedir; bu daha ucuz yapısal bir alternatiftir ve bir aracın öğrenenin kim olduğunu bilmesine gerek kalmadığı her yerde geçerlidir.
+- **Kaydı değil, videoyu kimliksizleştirin.** Hassas konuların tartışıldığı sırada her öğrencinin akışının gerçek zamanlı karikatürleştirilmesi, tanımlanabilir yüzü ortadan kaldırırken ifade edilen duygusal tonu yükseltti; bu, bir rıza formunun sağlamadığı [[learning-analytics|öğrenme analitiği]] sinyalini koruyan yakalama tarafı bir tasarımdır ([[eze-anderson-worsley-cartoonification-visual-privacy-2026|Eze, Anderson ve Worsley, 2026]]).
 - **Kiracılığı pedagojiden önce seçin.** Wells (2026), öğrenci çalışmalarının kurumun Microsoft 365 ortamı içinde kalması için sosyoloji araştırma asistanı pilotunu bir kamu sohbet robotu yerine üniversite lisanslı Copilot üzerinde yürüttü ve erişimi beş ünitelik bir eğitim modülü ile geçme notu %80 olan beş maddelik bir sınav arkasına kilitledi ([[wells-genai-research-assistant-sociology-2026|Wells (2026)]]). Gizlilik denetimi ile yetkinlik eşiği tek bir konuşlandırma kararı olarak birlikte yayına alındı.
 - **Açık ve bilgilendirilmiş rızayı güvence altına alın.** Öğrenen verisinin YZ geliştirmesini veya iyileştirmesini finanse ettiği yerlerde, kurumlar toplama, saklama ve kullanım konusunda şeffaf olmalı ve öğrencilerin zorunlu platformlar yerine gerçek seçenekleri olmalıdır.
 - **Kimin korunduğunu denetleyin.** Gizlilik önlemleri yalnızca bazı öğrencileri koruyacak biçimde varsayılan olmamalıdır; [[equity-in-ai-education|eşitlik]], aynı özenin yaş, dil, engellilik ve sosyoekonomik hatlar boyunca geçerli olmasını gerektirir.
@@ -85,6 +88,8 @@ Gizlilik, eğitimde güvenilir YZ’nin ön koşuludur. YZ sistemleri veriyle iy
 ## Bağlantılar
 
 Gizlilik, [[learning-analytics|öğrenme analitiği]] (veri toplayıcı), [[personalized-learning|kişiselleştirilmiş öğrenme]] (veri tüketicisi), [[k-12]] (güçlendirilmiş korumalar), [[ethics|etik]] (normatif çerçeve), [[regulation|eğitimde YZ regülasyonu]] (yasal gereksinimler), [[governance|YZ yönetişimi]] (kurumsal sorumluluk), [[equity-in-ai-education|eşitlik]] (kim korunur), [[pedagogical-safety|pedagojik]] (çocuk koruma) ve [[educational-policy-ai|eğitimde YZ politikası]] bağlanır. Eğitimde her sorumlu YZ konuşlandırmasının karşılaması gereken temel kısıtlardan biridir: güvenilir YZ’nin güvenilir veriyle başlamasının gerekçesi.
+
+**Dikkat izleme, yüksek riskli bir altyapı olarak gelirdi.** İhtiyaç duyduğu sinyaller biyometriktir ve doğruluklarını zayıf bulan kıyaslama (bkz. [[sensor-and-gaze-analytics|sensör ve bakış analitiği]]), AB YZ Yasası kapsamında bu tür sistemlerin büyük olasılıkla yüksek riskli sınıflandırılacağını not eder. Yazarlar, sürekli izlemenin panoptikon ve Hawthorne etkilerini davet ettiğini ekler: öğrenciler materyalle ilgilenmek yerine algoritma için dikkat sergiler ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi ve ark., 2027]]). Kötü çalışan ve konuşlandırılması bu kadar pahalıya gelen bir yetenek kendini iki kez gerekçelendirmek zorundadır.
 
 ## Yaygın yanlış anlamalar
 

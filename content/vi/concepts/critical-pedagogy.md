@@ -1,14 +1,14 @@
 ---
 title: "Sư phạm phê phán (Critical Pedagogy)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
 ethics: [equity-in-ai-education, ethics]
 confidence: high
 translation_of: "concepts/critical-pedagogy"
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_resources: [pressing-prompts]
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
@@ -87,6 +87,8 @@ Dưới sư phạm phê phán, nhà giáo dục không phải người truyền 
 **Đối với nhà nghiên cứu**
 
 - Báo cáo phân bố các chế độ gắn kết trong lớp học, không chỉ mức sử dụng trung bình, vì giá trị trung bình che giấu việc liệu có thực hành phê phán nào tồn tại hay không.
+
+Năng lực AI phê phán áp dụng lập trường sư phạm này vào chính các hệ thống AI; xem [[critical-ai-literacy|năng lực AI phê phán]] để biết các thực hành lớp học và bằng chứng.
 
 ## Những hiểu lầm thường gặp
 

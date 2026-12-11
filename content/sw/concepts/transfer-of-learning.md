@@ -8,8 +8,9 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
+updated: "2026-12-10T23:51:13-05:00"
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
@@ -89,7 +90,9 @@ Ushahidi mdogo unaonyesha uhamishaji unawezekana wakati:
 - **AI inatumika kwa mazoezi ya [[formative-assessment|mchakato]], sio ya [[summative-assessment|mwisho]]** — ngazi za msaada wakati wa kujifunza, sio wakati wa tathmini
 - **Muundo wa mazoezi unalingana na maarifa yanayohamishwa.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] wanagundua kuwa faida za mazoezi ya urejeshaji mara nyingi zishindwa kuhamishwa kwa matatizo yasiyofahamika — zinaimarisha kumbukumbu ya utaratibu bila kuwezesha matumizi yake katika miktadha mipya — na kuwa ujumuishaji wa kudumu kwa matumizi mapya unahitaji kuunganisha mazoezi na mifano iliyofanya kazi inayounga mkono uundaji wa ujuzi; uwiano bora wa mfano–tatizo hivyo inategemea iwapo maudhui ni ukweli wa maneno au ujuzi unaoweza kujumuishwa.
 - **Utaalam wa mwanafunzi unapatanishwa** — zana inabadilisha msaada kwa utayari badala ya kudumu kutoa msaada kamili
+
 - **Uhamishaji kama kigezo kinachotenganisha kujifunza kutoka msaada.** [[yan-agentivism-learning-theory-ai-2026|Yan na Gašević (2026)]] wanajenga nadharia yao ya kujifunza kwa binadamu-AI kuzunguka uhamishaji chini ya msaada uliopunguzwa: utendaji unaosaidiwa unahesabiwa kama kujifunza tu iwapo uwezo unadumu msaada unapoondolewa, ambayo hufanya uhamishaji kuwa jaribio badala ya matokeo mmoja kati ya kadhaa. Pendekezo lao ni la mwelekeo, kwamba kuhitaji ukaguzi wa chanzo au udhibitishaji wakati wa kazi inayosaidiwa na AI unapaswa kuboresha utendaji ulioahirishwa, wakati kuweka kwa wengine bila ujenzi kwa mara nyingi kwa urahisi kupunguza upatanishi wa wanafunzi wa uwezo wao wenyewe.
+
 - **Mwongozo unapatikana pamoja na kazi.** Dhidi ya muundo wa uhamishaji hasi katika jedwali hapo juu, kulinganisha kwa washiriki 36 kuligundua wanafunzi waliosaidiwa na roboti ya mezani walishikilia alama yao ya 7.0/10 msaada ulipoondolewa wakati wanafunzi waliosaidiwa na ChatGPT walipungua hadi 4.4/10, alama ya uhamishaji wa muda mfupi ya 60% ya juu ([[aifred-desk-robotic-ai-guidance-2026|Orlando et al. (2026)]]). Matokeo ni uhamishaji wa muda mfupi uliopimwa takribani dakika 35 baada ya kazi, bila jaribio la kuhifadhi lililoahirishwa, katika washiriki 36 katika chuo kimoja.
 
 Hii inalingana na utafiti wa [[intelligent-tutoring|Mafunzo ya AI]] unaoonyesha kwamba zana mahususi za mafunzo zenye vizuizi vya kieledu hushinda [[conversational-ai|chatbots]] za matumizi ya jumla, na kanuni za [[scaffolding|ngazi za msaada]] kuhusu kupunguza msaada polepole uwezo unavyokua.
@@ -102,6 +105,10 @@ Hii inalingana na utafiti wa [[intelligent-tutoring|Mafunzo ya AI]] unaoonyesha 
 4. **Urekebishaji wa ujuzi:** Je, vipindi vya mazoezi ya wazi ya "AI-imezimwa" vinaweza kubadilisha utegemezi wa zana?
 
 Swali la kipimo cha muda sasa lina usanifu rasmi. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] analiita kipindi cha baada ya kuondolewa "cognitive washout" na kutoa matokeo manne yanayowezekana: urejeshaji wa elastic, uwanda wa sehemu, kiunzi fichu na urejeshaji kupita kiasi. Kurudishika, karatasi inadai, ndiko kunakoamua ukali, na inapendekeza itifaki ya majaribio ya mikono mitatu ya wiki ishirini na mbili inayoweza kusajiliwa mapema ili kuipima. Masudio yaliyo hapo juu yalijaribu uhamishaji saa chache baada ya msaada kuisha, hivyo wiki zilizofuata ni sehemu ya swali la kwanza lililo wazi la ukurasa huu ambalo bado halijapimwa kweli.
+
+Pengo hilo halikomei kwenye tafiti zilizo juu. Mapitio ya tafiti 41 za ESL/EFL za uandishi wa kitaaluma unaosaidiwa na GenAI yalipata moja, ya Tekir, iliyotumia upimaji wa baadaye wa kuchelewa kuhakiki kama faida za tafakari zilidumu, na hakuna inayoonyesha faida zikibaki baada ya zana kuondolewa. Hakuna utafiti mwingine uliojumuishwa unaorudi kwa waandishi hao hao mara modeli inapotoweka, hivyo katika nyanja hii kipindi cha baada ya kuondolewa hakipimwi kwa hafifu bali hakipimwi kabisa ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
+
+Uhamishaji kati ya lugha ndio aina nyembamba zaidi katika rekodi. Katika utafiti wa wiki kumi na tano wa [[english-education|EAP]] nchini Saudi Arabia, dai kwamba mikakati ya hoja ilihamia kwa Kiarabu lilitegemea sehemu 18 za kujiripoti kati ya tafakari 330 zilizowekwa msimbo, na hakuna kazi ya hoja iliyoendeshwa katika lugha ya kwanza kuihakiki; kumbukumbu zile zile zilizotoa ushahidi pia zilitoa maelekezo ya kutafakari. Uhamishaji unaojiripoti ni kauli kuhusu kile wanafunzi wanaamini walifanya, na hauwezi kutenganisha uhamishaji wa jumla na mwanafunzi anayejifunza kile tafakari inapaswa kuwa ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ### Mahusiano na dhana zinazohusiana
 

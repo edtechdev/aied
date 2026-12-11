@@ -1,7 +1,7 @@
 ---
 title: "सेंसर और गेज़ एनालिटिक्स"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:41:30-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -86,6 +86,8 @@ connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-
 लेबल अक्सर सबसे कमज़ोर कड़ी होता है। E3Sense ने शिक्षार्थियों की अपनी खंड-रेटिंग का अनुमान लगाया, और उन रेटिंग का 63% दो सहभागी स्तरों पर था। कोई मॉडल अवस्था के बजाय वितरण सीखकर अच्छा स्कोर कर सकता है। जब शोधकर्ताओं ने सहभागिता की शिक्षार्थियों की अपनी परिभाषाएँ जोड़ीं, तो सटीकता 64.6% से 71.5% हो गई, जो संकेत देता है कि लेबल और संकेत कुछ हद तक अलग चीज़ें माप रहे थे ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]])।
 
 [[assessment-validity|वैधता-निर्धारण]] मॉडल को फुला सकता है। EEG-आधारित परिचय-पूर्वानुमान के लिए पंद्रह मॉडलों के बेंचमार्क ने स्तरीकृत क्रॉस-वैलिडेशन में 0.9853 F1 पाया। परीक्षण-स्वतंत्र Group K-Fold, जो कालिक संरचना का सम्मान करता है, शिखर को 25% संयोग-स्तर के विरुद्ध 0.6038 F1 तक गिरा दिया ([[eeg-familiarity-automated-assessment-2026|Nanayakkara और Halloluwa, 2026]])। पहला आँकड़ा रिसाव बताता है; दूसरा सीखना।
+
+**यह फुलाव व्यवस्थित है, किसी एक प्रयोगशाला की भूल नहीं।** 14 डेटासेटों को एक ही व्यक्ति-स्वतंत्र प्रोटोकॉल के अंतर्गत दोबारा चलाने ने क्षेत्र की रिपोर्ट की गई सटीकता को संयोग-स्तर की ओर काट दिया। चीन EEG डेटासेट पर मूल उपयोगकर्ता-निर्भर मूल्यांकन का 87.6% AUC 59.1% हो गया जब परीक्षण-शिक्षार्थी अनदेखे रहे, और कोई भी माध्यम — EEG, चेहरे का वीडियो, नेत्र-अनुरेखण या शारीरिक संकेत — संयोग से बहुत आगे नहीं निकला ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]])। सरल वर्गीकर्ता गहरे और संघीय मॉडलों के बराबर या उनसे बेहतर रहे, जो पतले संकेत जैसा दिखता है। मन-भटकना परीक्षण-मामला है; तर्क प्रोटोकॉल है, क्योंकि कोई भी दावा कि एक संवेदक मानसिक अवस्था पढ़ता है, उस शिक्षार्थी तक सामान्यीकरण का दावा है जिसे मॉडल ने कभी नहीं देखा।
 
 कोई तंत्रिका-सहसंबंध स्कोर नहीं है। EEG से पुनर्निर्मित छवियाँ 55 प्रतिभागी-वीडियो अवलोकनों में R² = 0.79 पर परीक्षण-प्रदर्शन से सहसंबद्ध रहीं। सही उत्तर वाले प्रश्नों ने ग़लत वालों की तुलना में अधिक अर्थ-समानता भी दिखाई। फिर भी एक प्रतिभागी ने उच्च-गुणवत्ता पुनर्निर्माण दिया और ग़लत उत्तर दिया, इसलिए पुनर्निर्माण-गुणवत्ता को सत्यता के रूप में नहीं पढ़ा जा सकता ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]])।
 

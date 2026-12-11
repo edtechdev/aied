@@ -1,7 +1,7 @@
 ---
 title: Madres, padres y familias
 created: "2026-09-28T20:10:26-04:00"
-updated: "2026-11-15T10:16:27-05:00"
+updated: "2026-12-10T17:50:03-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ Lo que un niño puede hacer con una herramienta a una edad determinada es una cu
 ## Las familias como coeducadoras en casa
 
 La evidencia de diseño más clara sobre la tutoría en el hogar proviene de [[paratutor-parent-child-tutoring|Luo et al. (2026)]], que construyeron ParaTutor para el contexto chino de tutoría doméstica tras un estudio [[formative-assessment|formativo]] sobre cómo ayudan las familias con los problemas de matemáticas enunciados en palabras. Ese trabajo formativo identificó fallos recurrentes: a las familias les cuesta entender la estructura del problema, a menudo carecen de los conocimientos de contenido para apoyarlo y se topan con dificultades de comunicación que rompen la comprensión compartida. La respuesta de diseño fue la separación de roles: las madres y los padres recibían orientación tutorial mediante chatbots de [[agentic-ai|múltiples agentes]], mientras que los niños recibían un anclaje visual del propio problema, con apoyo por fases para evitar que la díada saltara directamente a las respuestas. En una evaluación con 23 díadas madre/padre-hijo (niños de 10 a 12 años) en cuatro condiciones, la asistencia genérica de un [[llm|LLM]] tendía a desplazar el papel de la persona adulta, mientras que la interfaz con roles separados mantenía a las familias ofreciendo y adaptando el apoyo y a los niños dentro del razonamiento. La implicación de los autores es específica del contexto: en [[math-education|educación matemática]], donde la precisión del modelo es limitada, los niños no deberían interactuar con el modelo de forma independiente.
+
+Un estudio de analítica orientada a las familias añade la dimensión de la representación de los datos. En talleres de diseño y entrevistas con 16 estudiantes de secundaria y 10 personas cuidadoras, estas querían información sobre el progreso vinculada a una decisión concreta de apoyo y no una mera barra de dominio. El estudiantado quería control sobre cuándo se activaba la implicación de la persona cuidadora, y nueve de las 16 personas dudaban de si los mensajes motivacionales generados por el sistema estaban escritos por IA y consideraban que el lenguaje era poco auténtico como voz de una madre o un padre ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). La lección de diseño es que compartir datos con una familia no es lo mismo que intervenir: la visibilidad y el control tienen que separarse.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong y Low (2026)]] tratan el hogar como un actor procedimental, y sus resultados tienen tanto que ver con el comportamiento de las familias como con la tutoría. Su [[rct|ensayo aleatorizado]] con el Toronto District School Board asignó tutores humanos virtuales sobre la práctica de Khan Academy a estudiantes de 4.º a 8.º grado con dificultades. En el año 1, solo alrededor del 45% del estudiantado propuesto por el [[teacher-role|profesorado]] asistió siquiera a una sesión, con familias que se perdían en cada traspaso: la invitación, el interés, la creación de la cuenta en una [[edtech-platform|plataforma de terceros]], el emparejamiento y la asistencia. En el año 2, invitar a las familias directamente a través de su propio docente para un horario semanal fijo y encargarse de la matriculación y la programación en nombre de la familia elevó la participación en la primera sesión al 83%. La asistencia semanal seguía rondando los dos quintos, en su mayoría ausencias intermitentes más que abandono; la práctica aumentó unos 17 minutos por semana, y el efecto por intención de tratar en la prueba de la materia fue de 0,055 DE, con las notas del boletín subiendo alrededor de 0,08 DE. Eliminar la fricción cambió quién se presentaba, no cuánto tiempo se mantenía nadie.
 

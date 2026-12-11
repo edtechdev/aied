@@ -1,7 +1,7 @@
 ---
 title: נורמות חברתיות של שימוש ב-AI
 created: "2026-10-12T20:00:00-04:00"
-updated: "2026-11-23T04:42:57-05:00"
+updated: "2026-12-10T19:43:07-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
@@ -69,11 +69,13 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 הדפוק הזה מעביר את הנורמה מ"להשתמש או לא להשתמש" ל"להודות או לא להודות." לכיתה יכולה להיות נורמה אנטי-AI חזקה על הנייר, שימוש נפוץ בפרקטיקה, ושיווי-משקל של שקט ביניהם, בלי שאף אחד יהיה מבולבל על מה שהכלל אומר. זה חוזה גם היכן העלות נופלת: על לומדים שהם הפחות מסוגלים לנהל את הסיכון-החברתי, ועל [[equity-in-ai-education|לומדים שהשימוש-הגלוי שלהם נושא השלכות שונות]].
 
-הצד-המרצה של אותה רגש מדיד. [[vassallo-ai-guilt-complex-faculty-2026|סקירת סגל]] באמצעות אינדקס-אשמת-AI בן ארבעה פריטים (Cronbach's alpha = 0.88) מצאה שאשמה-ציפוית עולה על חרטה-מחווית: ציון-האינדקס הממוצע היה 2.39 (SD = 1.01), עם 22.9% מהמשתתפים מעל נקודת-האמצע. לא-משתמשים ב-AI דיווחו על אשמה *גבוהה יותר* (M = 3.25, SD = 1.04, n = 8) ממשתמשים (n = 101, M = 2.32, SD = 0.97), t(8.39) = 2.00, p = .078, ופריט-החרטה הפריד את הקבוצות בחריפות רבה יותר, t(7.79) = 2.44, p = .041. ניתוח-אשכולות הפיק ארבעה פרופילים: מאמצים-נוחים (26.6%), לא-משתמשים-אשמים (29.4%), משתמשים-נזהרים (28.4%) ונמנעים-בסבל-מוסרי (15.6%), עם הבדלים שאושרו על אשמה, F(3, 105) = 22.13, p < .001, eta-squared = 0.39.
+תשובה אינה מחייבת חשיפה, והנורמה שנוצרת סביב פרסום תשובה אינה עוסקת בהודאה בשימוש. כאשר כיתה נאספת בעילום שם בשרת צ'אט ומפרסמת תשובות תוך כדי עבודה, Wood טוען שמספיקים משתתף אחד או שניים כדי לקבוע את תקרת הכיתה, משום שהחפץ מועבר ולא ההרגל. שיתוף תשובות עם סטודנטים הרשומים במקביל היה "הדרך הנפוצה ביותר" שבה נענו המשתתפים אצל Costley (2019) בבחינה, "בלי הרבה מחשבה", ו-Malik ועמיתים (2023) מדווחים ש-63.1% מהסטודנטים שראיינו שיתפו תשובות בחינה עם חברים "רוב הזמן ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]])."
+
+הצד-המרצה של אותו רגש מדיד. [[vassallo-ai-guilt-complex-faculty-2026|סקירת סגל]] באמצעות אינדקס-אשמת-AI בן ארבעה פריטים (Cronbach's alpha = 0.88) מצאה שאשמה-ציפוית עולה על חרטה-מחווית: ציון-האינדקס הממוצע היה 2.39 (SD = 1.01), עם 22.9% מהמשתתפים מעל נקודת-האמצע. לא-משתמשים ב-AI דיווחו על אשמה *גבוהה יותר* (M = 3.25, SD = 1.04, n = 8) ממשתמשים (n = 101, M = 2.32, SD = 0.97), t(8.39) = 2.00, p = .078, ופריט-החרטה הפריד את הקבוצות בחריפות רבה יותר, t(7.79) = 2.44, p = .041. ניתוח-אשכולות הפיק ארבעה פרופילים: מאמצים-נוחים (26.6%), לא-משתמשים-אשמים (29.4%), משתמשים-נזהרים (28.4%) ונמנעים-בסבל-מוסרי (15.6%), עם הבדלים שאושרו על אשמה, F(3, 105) = 22.13, p < .001, eta-squared = 0.39.
 
 נורמה שגורמת לאנשים שלא פעלו להרגיש אשמים עושה את עבודתה דרך ציפיה. זהו מנגנון-רגולטורוי אמיתי, והוא בלתי-נראה לכל ביקורת-מדיניות שמסתכלת רק על מה שחברי-הסגל והסטודנטים עושים.
 
-סקר של 409 סטודנטים לתואר ראשון מכניס את אותו מנגנון לרגרסיה: חשיפה נתפסת של עמיתים ונוחות עם מרצים היו המנבאים החזקים ביותר לחשיפה של הסטודנט עצמו, לפני ניתוק מוסרי ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]]). מה שסטודנט מתייחס אליו כנורמה הוא מה שהוא מאמין שעמיתיו עושים, וזה הרושם שמחקר התפיסה לעיל מראה שהוא גס באופן שיטתי. חשיפה, לפי ראיה זו, היא תגובה לנורמה נאמנת ולא לכלל כתוב או לסטנדרט אתי אישי.
+סקר של 409 [[undergraduate-education|סטודנטים לתואר ראשון]] מכניס את אותו מנגנון לרגרסיה: חשיפה נתפסת של עמיתים ונוחות עם מרצים היו המנבאים החזקים ביותר לחשיפה של הסטודנט עצמו, לפני ניתוק מוסרי ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]]). מה שסטודנט מתייחס אליו כנורמה הוא מה שהוא מאמין שעמיתיו עושים, וזה הרושם שמחקר התפיסה לעיל מראה שהוא גס באופן שיטתי. חשיפה, לפי ראיה זו, היא תגובה לנורמה נאמנת ולא לכלל כתוב או לסטנדרט אתי אישי.
 
 ## ספר-הכללים המקומי: משמעת וכיתות
 

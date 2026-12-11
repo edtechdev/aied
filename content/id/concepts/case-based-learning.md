@@ -1,7 +1,7 @@
 ---
 title: "Pembelajaran Berbasis Kasus"
 created: "2026-11-08T00:00:00-05:00"
-updated: "2026-11-08T00:00:00-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -53,7 +53,7 @@ Pembedaan ketiga adalah di antara format kasus. Kasus naratif penuh dapat mencap
 
 ## Mengapa kasus berhasil
 
-Kasus adalah jembatan dari pengetahuan abstrak ke pertimbangan tersituasi. Kasus memberi pembelajar sebuah konteks di mana konsep memiliki konsekuensi, dan membuat [[prior-knowledge|pengetahuan awal]] terlihat: siswa harus memperhatikan apa yang ditawarkan kasus, apa yang dibiarkannya ambigu, dan prinsip mana yang berlaku. Dalam pendidikan profesional, itulah intinya. [[legal-education|Pendidikan hukum]] menggunakan kasus dan dialog Sokratik untuk mengajar siswa membaca otoritas, membedakan holding, dan bernalar dari preseden. Pendidikan bisnis menggunakan kasus untuk melatih analisis di bawah ketidakpastian, sering kali dengan keputusan yang tidak memiliki satu jawaban benar. Pendidikan profesi kesehatan menggunakan kasus klinis untuk melatih diagnosis, penatalaksanaan, dan komunikasi sebelum pasien nyata berisiko.
+Kasus adalah jembatan dari pengetahuan abstrak ke pertimbangan tersituasi. Kasus memberi pembelajar sebuah konteks di mana konsep memiliki konsekuensi, dan membuat [[prior-knowledge|pengetahuan awal]] terlihat: siswa harus memperhatikan apa yang ditawarkan kasus, apa yang dibiarkannya ambigu, dan prinsip mana yang berlaku. Dalam pendidikan profesional, itulah intinya. [[legal-education|Pendidikan hukum]] menggunakan kasus dan dialog Sokratik untuk mengajar siswa membaca otoritas, membedakan holding, dan bernalar dari preseden. Pendidikan bisnis menggunakan kasus untuk melatih analisis di bawah ketidakpastian, sering kali dengan keputusan yang tidak memiliki satu jawaban benar. Pendidikan [[professions-education|profesi kesehatan]] menggunakan kasus klinis untuk melatih diagnosis, penatalaksanaan, dan komunikasi sebelum pasien nyata berisiko.
 
 Mekanismenya bukan sekadar "contoh dunia nyata." Sebuah kasus dapat realistis tetapi tetap mengajarkan sangat sedikit jika diskusinya tidak pernah meminta siswa membedakan, membenarkan, atau membandingkan. Rancangan yang lebih kuat menggunakan kasus untuk menciptakan ruang masalah sebelum penjelasan, yang merupakan kaitan ke [[productive-failure|kegagalan produktif]]: siswa mencoba sebuah kasus, menemui batas model mereka saat ini, lalu menerima instruksi yang menjawab kesenjangan itu. Kasus kontras mempertajamnya lebih jauh. Ketika dua kasus berbeda pada fitur yang penting, pembelajar dapat melihat fitur itu alih-alih kisah permukaannya. Studi yang ada tentang kursus GenAI tiga minggu untuk 78 siswa persiapan etnis minoritas menggunakan pemodelan [[teacher-role|guru]] dengan kasus kontras untuk menggerakkan siswa dari penyalinan yang efisien menuju ko-kreasi kritis ([[scaffolding-critical-engagement-genai-minority-students|Wang and Bian, 2026]]). Itu adalah rancangan perbandingan kasus, bukan uji pembelajaran berbasis kasus dalam hukum atau bisnis, tetapi itu menunjukkan mekanismenya di kelas nyata.
 

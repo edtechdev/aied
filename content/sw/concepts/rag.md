@@ -1,7 +1,7 @@
 ---
 title: RAG (Uzalishaji Ulioboreshwa na Upatikanaji)
 created: "2026-10-13T06:20:00-04:00"
-updated: "2026-11-29T14:49:21-05:00"
+updated: "2026-12-10T22:30:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -57,9 +57,11 @@ Toleo la kienyeji la mfumo huu limeandikwa kwa [[physics-education|ufundishaji w
 
 - **Uelimishaji unaozibua katika mtaala:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] hupata nyenzo za mtaala husika ili kuelimisha majibu ya ufafanuzi, kuhakikisha ulingano na maudhui ya kozi.
 
+- **Jibu sahihi linaweza kuwa nje ya upeo.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]] wanataja *utawanyiko wa majibu*: dhana zilizo nje ya mtaala uliofunzwa wakati wa swali, bila kujali usahihi wa ukweli. Katika jaribio la nasibu na wanafunzi 106 wa programu, usanidi uliozibuliwa katika mtaala ulipunguza dhana zilizo nje ya upeo kutoka 38% hadi 7% ya zile zilizowasilishwa, wakati usahihi uliokadiriwa na wataalamu ulisogea kidogo zaidi na ulinganifu wa mtaala ukasogea zaidi.
+
 - **Upatikanaji juu ya grafu ya maarifa ya kozi:** zaidi ya upatikanaji wa faharasa ya nyaraka kama ule wa [[retrieval-augmented-tutoring-algorithm-kite|KITE]], upatikanaji unaweza pia kuendeshwa juu ya [[knowledge-graph|grafu ya maarifa]] ya kozi: katika moduli ya maabara ya virolojia msaidizi alijibu tu kutoka grafu hiyo, na darasa lililofundishwa kwa msaidizi, uelekezaji unaobadilika na uigaji lilifanya vizuri zaidi kuliko darasa lisilobadilika ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 
-- **Usambazaji wa ndani ya taasisi kwa udhibiti wa taasisi:** CourseChat inaendesha mtafsiri wa RAG wa kozi nyingi kwa elimu ya [[business-education|biashara]] ya shahada ya kwanza kwenye kompyuta za kando za ndani zenye hifadhidata ya vekta za ndani na mfano wa 8B unaohudumiwa na Ollama, ikihifadhi nyenzo za kozi na mazungumzo ya wanafunzi kwenye miundombinu ya chuo; uchaguzi wa mfano ukawa uamuzi wa pamoja wa vifaa na uendeshaji wakati wagombea wakubwa walishindwa kipimo cha kuchelewa ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **Usambazaji wa ndani ya taasisi kwa udhibiti wa taasisi:** CourseChat inaendesha mtafsiri wa RAG wa kozi nyingi kwa elimu ya [[business-education|biashara]] ya [[undergraduate-education|shahada ya kwanza]] kwenye kompyuta za kando za ndani zenye hifadhidata ya vekta za ndani na mfano wa 8B unaohudumiwa na Ollama, ikihifadhi nyenzo za kozi na mazungumzo ya wanafunzi kwenye miundombinu ya chuo; uchaguzi wa mfano ukawa uamuzi wa pamoja wa vifaa na uendeshaji wakati wagombea wakubwa walishindwa kipimo cha kuchelewa ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 
 - **Upatikanaji uliozibuliwa katika mtaala haukujitenga kwa muda.** Aila hupata kutoka mipango ya mtaala iliyohakikiwa kwa ubora ya Oak National Academy, na walimu katika jaribio lake walitumia 0.76 ya muda wa maandalizi ya somo wa kundi la kulinganisha ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). Ripoti inasoma hiyo kama inayofanana na 0.69 ya jaribio la jumla la [[generative-ai|ChatGPT]], hivyo kuzibua katika maudhui ya mtaala yaliyothibitishwa si kitu kilichowatenganisha.
 
@@ -78,6 +80,8 @@ Toleo la kienyeji la mfumo huu limeandikwa kwa [[physics-education|ufundishaji w
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]] anaelezea RAG ya kozi inayotanguliza ndani ya nchi ambayo hugeuza kundi la nyenzo na ilani zilizochaguliwa na [[teacher-role|mwalimu]] kuwa nakala kwa wanafunzi, kwa hivyo miktadha iliyochapishwa hubaki imegandishwa wakati mwalimu anaendelea kufanya kazi kwenye kozi hai.
 
 Upatikanaji pia huhudumia nyanja ambako jibu hujadiliwa kwa hatua badala ya kunukuliwa: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] hupata juu ya maswali ya sayansi ya kompyuta ya kinadharia yaliyochujwa na hupimwa kwa iwapo hatua za hoja zinaonekana, si kwa iwapo sentensi muhimu inalingana.
+
+**Hakuna mfumo uliopitiwa unaounganisha upatikanaji, uhuru na kumbukumbu.** Muhtasari wa tafiti kumi na tano zilizochapishwa kati ya 2024 na 2026 uligundua sita zisizo na upatikanaji wowote, tatu tu zinazochanganya kipengele cha wakala na upatikanaji, na hakuna inayoongeza wasifu wa mwanafunzi unaojisasisha kutoka matokeo ya vitendo vyake mwenyewe ([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). Karatasi inapendekeza usanifu wa sehemu nne na itifaki ya tathmini badala ya kuripoti utekelezaji. Ikisomwa kama utafiti wa awali badala ya matokeo, inaonyesha mahali mifumo ya ubinafsishaji kwa kawaida inapoishia: kuzibua jibu, kisha kukumbuka kile mwanafunzi alichokifanya nacho.
 
 ## RAG dhidi ya kurekebisha-mzana
 

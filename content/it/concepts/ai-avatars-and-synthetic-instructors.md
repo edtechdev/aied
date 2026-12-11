@@ -1,7 +1,7 @@
 ---
 title: Avatar IA e istruttori sintetici
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Questa pagina è organizzata per ruolo: quale ruolo occupa l'umano sintetico, qu
 
 ## Sei ruoli che un umano sintetico può occupare
 
-**Istruttore sullo schermo.** Un presentatore clonato tiene il video registrato. In un grande corso universitario online, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] hanno reso tre varianti di ogni argomento adattate al dominio con un avatar HeyGen clonato dall'insegnante, revisionate prima della pubblicazione e caricate sull'LMS.
+**Istruttore sullo schermo.** Un presentatore clonato tiene il video registrato. In un grande corso [[undergraduate-education|universitario]] online, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] hanno reso tre varianti di ogni argomento adattate al dominio con un avatar HeyGen clonato dall'insegnante, revisionate prima della pubblicazione e caricate sull'LMS.
 
 **Tutor o agente pedagogico.** [[elevate-genai-virtual-tutors|ELEVATE]] costruisce un tutor avatar 3D che gira interamente su hardware locale, con uno strato rivolto all'insegnante che controlla persona, voce, postura e ritmo. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] descrive lo stesso ruolo nei media immersivi: un agente che guida, pone domande e spiega.
 

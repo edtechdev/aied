@@ -1,7 +1,7 @@
 ---
 title: 音声・音声合成技術
 created: "2026-10-10T22:54:28-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## 検討すべき問い
 
-- ASR フィードバックは、得意な学習者には不得意な学習者よりもよく効きます。中国の学部生 325 名を対象としたある調査では、内省的行動と動機づけの報いは低熟達度では弱く有意ではなく、中程度・高熟達度で著しく強くなりました。平均を押し上げる一方で差を広げるツールは、成功と言えるでしょうか。
+- ASR フィードバックは、得意な学習者には不得意な学習者よりもよく効きます。中国の[[undergraduate-education|学部生]] 325 名を対象としたある調査では、内省的行動と動機づけの報いは低熟達度では弱く有意ではなく、中程度・高熟達度で著しく強くなりました。平均を押し上げる一方で差を広げるツールは、成功と言えるでしょうか。
 - TTS ナレーションは、理解、集中度、総合評価において教員自身の声と同等でした——しかし対話形式の TTS は、単一話者の TTS よりも理解と認知的関与で上回った一方、*自然さでは劣る*と聞こえました。概念の最初の導入にはどちらを選び、濃密な手順の説明にはどちらを選ぶでしょうか。
 - 直観に反する 2 つの所見があります。通訳課題の際に AI の出力を最もよく読んだ学生は、発話の流暢さが最も弱く、2 語で答えた学習者は正解とされた一方、より充実した口頭の答えは不適切と判定されました。音声インターフェースは、理解ではなく言語的な流暢さをどの程度測っているでしょうか。
 - イギリス英語のアクセントを持つ音声エージェントは道具として扱われ、インド系およびアフリカ系アメリカ人のアクセントを持つエージェントは擬人化され、[[k-12]]の[[group-work|グループ活動]]において仲間として扱われました。アクセントが学習者とエージェントとの関係を変えるとすれば、教育製品がどの声を載せるかを決めるのは誰であるべきでしょうか。

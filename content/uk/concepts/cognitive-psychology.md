@@ -1,13 +1,13 @@
 ---
 title: Когнітивна психологія
 created: "2026-10-13T22:00:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-10T22:36:54-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -19,8 +19,8 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
 
@@ -64,6 +64,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 Когнітивна теорія мультимедійного навчання Маєра (CTML) застосовує ті самі припущення про робочу пам’ять до самих матеріалів, і її приписи є надзвичайно конкретними: здобувачі краще засвоюють зі слів і зображень разом, ніж зі слів самих; коли зайвий матеріал виключено; коли урок сегментовано й іде в темпі користувача, а не подається як один безперервний блок; коли відповідні слова й зображення з’являються близько один до одного і водночас; і коли нарація розмовна та в дружньому людському голосі, а не формальна або згенерована машиною.
 
 ### Когнітивізм проти біхевіоризму та конструктивізму
+
+### Увага: вимірювана постійно, визначувана рідко
+
+Когнітивізм поставив увагу серед своїх основних процесів і залишив термін вільним, а література про ШІ в освіті перенесла цю вільність далі. У тутешніх дослідженнях він називає три різні речі: куди спрямований погляд, чи лишається розум на завданні і скільки зусиль контролю завдання залучає. Кожна має власну міру, і саме їхнє змішування робить показники точності погано переносними між статтями.
+
+Виявлення блукання думок показує ціну цієї вільності. Бодонгелі та колеги оглянули 60 досліджень, а потім перезапустили 14 наборів даних за єдиним протоколом, незалежним від особи: середній AUC впав із 87,6%, як повідомлялося, до 59,1%, щойно модель перевірили на небачених здобувачах ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Кожна модальність лишалася вище випадкового рівня, і жодна не перевищувала його набагато — це чесний стан мистецтва для [[sensor-and-gaze-analytics|сенсорного вимірювання уваги]] в аудиторіях.
+
+Увага є й результатом, який звинувачують у деградації через ШІ, і докази розходяться за механізмом. Серед 530 студентів коледжів стратегії, що супроводжувалися меншим цифровим відволіканням, були саморегуляторними — постановка цілей, структурування середовища, управління часом, — а не силою волі ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Тринадцять дітей віком від шести до семи років і шістнадцять дорослих провели ту саму п’ятихвилинну розмову з ChatGPT у сканері; дорослі показали сильнішу зв’язність у межах мережі в фронтопарієтальній (F(1,27) = 8,77, P = 0,006) і салієнтній мережах (F(1,27) = 5,65, P = 0,025), а діти — ні ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Це мала розвиткова різниця в одному завданні, а не вирок тривалості уваги.
+
+Для практики розрізнення важливе: інструмент, що повідомляє «увагу», зазвичай повідомляє погляд або класифікатор відволікання, і жодне з цього не дає підстав стверджувати, що здобувач залучений чи навчається. Про бік результату див. [[student-engagement|залученість студентів]].
 
 - **проти [[behaviorism|біхевіоризм]]:** Біхевіоризм пояснює навчання як спостережувану поведінкову зміну через підкріплення й тренування; когнітивізм наполягає на внутрішніх поданнях і слідах психічних станів. Практика ШІ часто показує розрив «конструктивізм на словах, біхевіоризм на ділі», проте когнітивістські проєктування (моделювання студента, відстеження знань) відмінні від чистого біхевіористського тренування й зворотного зв’язку, бо вони *представляють припущене знання здобувача та адаптуються до нього*, а не лише підкріплюють відгуки.
 - **проти [[constructivist|конструктивізму]]:** Конструктивізм стверджує, що [[learners|здобувачі]] активно конструюють сенс через досвід; когнітивізм наголошує на точному кодуванні (часто попередньо структурованого) знання й навички. На когнітивістське походження AIED (структуровані домени, явні компоненти знань) конструктивісти іноді посилають критику, що воно надто біхевіористське або надто передавальне, тоді як когнітивізм відповідає, що саме представлення й відстеження знань уможливлює справді адаптивне навчання.

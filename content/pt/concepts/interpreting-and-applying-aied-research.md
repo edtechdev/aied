@@ -1,7 +1,7 @@
 ---
 title: "Interpretar e aplicar a pesquisa em AIEd"
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -118,6 +118,8 @@ Traduções simples, para que você possa passar o olho por um estudo ou uma pá
 - **A correção automatizada é tratada como resolvida.** Alta concordância com corretores humanos é confiabilidade, não qualidade. Em um estudo de correção, corretores humanos concordavam com o consenso multirreator em cerca de r = 0,88, portanto notas automatizadas perto de r = 0,85 já estavam no teto de medição da própria tarefa ([[know-when-to-trust-ai-scoring-reliability-2026|Know When to Trust AI Scoring]]).
 - **A lista de referências está fazendo trabalho pesado.** Trinta entradas de referência contendo informação bibliográfica verificavelmente fabricada foram confirmadas ao longo de 14 artigos de [[cs-education|educação em computação]], todos de 2025 e 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Se uma afirmação repousa sobre uma citação, verifique a citação.
 - **Ninguém mediu o comportamento de que sua política depende.** Ao longo de 493 registros deduplicados e 14 estudos prioritários, nenhum estudo mediu se a verificação teve sucesso *e* o que quem aprende fez então com ela, julgado contra um padrão independente de qualidade de saída ([[verification-quality-reliance-calibration-genai-2026|verificação e calibração de confiança]]). As políticas de disciplinas dependem exatamente desse comportamento.
+
+- **A afirmação é sobre onde repousa a atenção, não sobre o que funciona.** Um achado de que a [[language-learning|aprendizagem de línguas]] é a área de crescimento mais rápido da IA na educação vem de um modelo de tópicos de 5.821 resumos em um único índice, apenas em inglês, 2016–2025, classificados em dez temas. Peça cada um desses itens e como os rótulos foram atribuídos, porque o tamanho de um tema conta resumos que usam seu vocabulário. Onde cada resumo vai para o tópico de maior probabilidade, uma queda de participação pode significar reclassificação, e não menos trabalho, de modo que a linha de tendência descreve a escrita, e não a aprendizagem ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Se você está construindo ou comprando uma ferramenta
 

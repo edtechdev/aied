@@ -1,14 +1,14 @@
 ---
 title: הפער הדיגיטלי
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T20:24:23-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 connected_resources: [public-ai-libraries]
 ---
@@ -95,12 +95,13 @@ connected_resources: [public-ai-libraries]
 
 - **הפער הזה עשוי להיות רדוד מזה של האינטרנט.** בהשוואת השימוש בבינה מלאכותית גנרטיבית ב-2025 בכל מדינה לשנת האינטרנט שבה היה שימוש כללי דומה, פער החינוך היה קטן יותר ב-13 מתוך 16 מדינות שניתן היה להתאים, מתוך 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **שכבת יכולת יושבת בתוך הגישה.** מרצים ששילמו בעצמם מנוי חודשי של 20 דולר דיווחו על יותר שגיאות ופונקציונליות מוגבלת מאשר עמיתיהם בחשבונות מוסדיים בתשלום, פער במה שהכלי יכול לעשות ולא בשאלה האם ניתן להגיע אליו ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+- שכבה בתשלום קונה תשובה טובה יותר, לא פסק דין אחר, ושרת צ'אט של קורס יכול לחלוק את ההבדל. בשאלוני בחירה מרובה של קורס פילוסופיה אחד, ChatGPT-3.5, שהיה חינמי לאורך כל הדרך, קיבל C- עד C+, בעוד ש-ChatGPT-4 קיבל A- עד A על פני שלושה רבעונים, פער של 16.25 נקודות בסמסטר הצר ביותר. מפני שתשובה מפורסמת משרתת את כל הנרשמים ממנוי אחד, פער הגישה בתשלום תוחם את מה שסטודנט יכול להפיק לבדו ולא את מה שמחזור יכול להגיש ([[summative-assessment|הערכה מסכמת]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] ממסגר מחדש את הרמה השלישית כתכונה של מבנה הרפרטואר: פער הבינה המלאכותית הוא ההזדמנות הלא-שווה לבנות רפרטואר מדיה הקשור ללמידה, שבו בינה מלאכותית יוצרת משולבת בספרי לימוד, במקורות מומחים ובתמיכה חברתית לאימות — ולא רק בגישה או בכשירות.
 
 ## קשרים למושגים קשורים
 
-הפער הדיגיטלי הוא חשש ליבה של מחקר ה[[equity-in-ai-education|שוויון בחינוך]], קשור הדוק ל[[ai-literacy|אוריינות בינה מלאכותית]] (הממוקמת כמנגנון מרכזי לטיפול במחסומים מבניים), ול[[ethics|אתיקה]] ול[[bias-mitigation|מיתון הטיה]] (מכיוון שהטיה אלגוריתמית משפיעה ללא-פרופורציה על קבוצות שוליות). הוא מתחבר ל[[ai-education|בינה מלאכותית בחינוך]] ול[[higher-ed|השכלה גבוהה]] כהקשרים שבהם פערי גישה ויכולת מתבטאים, ומתייחס ל[[student-experience|חוויית הסטודנט]] כפי שהוא מעצב מי יכול להשתתף באופן משמעותי בלמידה מושפעת-בינה-מלאכותית.
+הפער הדיגיטלי הוא חשש ליבה של מחקר ה[[equity-in-ai-education|שוויון בחינוך]], קשור הדוק ל[[ai-literacy|אוריינות בינה מלאכותית]] (הממוקמת כמנגנון מרכזי לטיפול במחסומים מבניים), ול[[ethics|אתיקה]] ול[[bias-mitigation|מיתון הטיה]] (מכיוון שהטיה אלגוריתמית משפיעה ללא-פרופורציה על קבוצות שוליות). הוא מתחבר ל[[ai-education|בינה מלאכותית בחינוך]] ול[[higher-ed|השכלה גבוהה]] כהקשרים שבהם פערי גישה ויכולת מתבטאים, ומתייחס ל[[student-experience|חוויית הסטודנט]] כפי שהוא מעצב מי יכול להשתתף באופן משמעותי בלמידה מושפעת-בינה-מלאכותית. חינוך כפרי ומרוחק הוא אחד ההקשרים שבהם הפערים האלה מצטברים; ראו [[rural-education|חינוך כפרי]].
 
 ## מה זה אומר לפרקטיקה
 

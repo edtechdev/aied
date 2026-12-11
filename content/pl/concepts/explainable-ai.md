@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
 connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026]
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-01T20:27:25-05:00"
+updated: "2026-12-10T22:17:25-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -93,6 +93,8 @@ Kainth (2026) argumentuje, że to, czy decyzję można zakwestionować, rozstrzy
 **To, co model mówi, że wykorzystał, zależy od rodziny modeli tak samo jak od danych.** W siedmiu modelach na jednej kohorcie [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar i in. (2026)]] stwierdzili, że podejścia symboliczne opierały się na czynnikach poznawczych i [[motivation|motywacyjnych]], modele subsymboliczne na aspektach poznawczych, wyuczonej wiedzy i płci, a oba w dużej mierze pomijały czynniki metakognitywne, podczas gdy model neuronowo-symboliczny użył bardziej zintegrowanego zestawu. Ci sami studenci i te same wskaźniki dały różne opisy tego, co istotne, więc zgodność z [[learning-theories|teorią uczenia się]] staje się twierdzeniem o atrybucjach, a nie o dokładności.
 
 Metryki używane do poświadczania jakości wyjaśnień nie mierzą dopasowania. W przedrejestrowanym badaniu z 166 uczestnikami porównującym trzy metody istotności (LIME, Grad-CAM, Guided Backpropagation) oceny satysfakcji i zaufania były płaskie między warunkami, miara zadaniowa faworyzowała Grad-CAM, a matematyczne metryki wierności faworyzowały Guided Backpropagation — trzy rodziny dowodów wskazujące na trzy różne metody ([[kares-xai-evaluation-alignment-2027|Kares i in., 2027]]). Niektóre relacje między metryką a wynikiem biegły w kierunku przeciwnym do tego, który metryki mają poświadczać. Wynik wierności jest dowodem o modelu, a nie o tym, czy użytkownik może działać na podstawie wyjaśnienia.
+
+Rekomendator może nieść wyjaśnienia i nadal nie spełniać twierdzenia, które miały wspierać: na dziennikach Moodle z jednego kursu wyjaśnienia oparte na ścieżkach i kontrfaktyczne utrzymywały wysoką jakość rankingowania, podczas gdy obciążenie popularnością na poziomie katalogu utrzymywało się po treningu sprawiedliwości i przetasowaniu różnorodności, a stabilność kontrfaktyczna była tylko umiarkowana ([[fair-explainable-edu-recommendations|Evangelista i Bukhari (2026)]]). Wskazanie cech stojących za rekomendacją nie mówi nic o tym, czy pula, z której ją czerpano, była sprawiedliwa.
 
 ## Nauczanie wyjaśnialności jako praktyki rozliczalności
 

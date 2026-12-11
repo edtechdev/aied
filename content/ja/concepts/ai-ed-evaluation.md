@@ -1,7 +1,7 @@
 ---
 title: AI教育の評価（AI Ed Evaluation）
 created: "2026-10-10T22:09:41-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:54:58-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ level: [higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods, reporting-interpreting-aied-research]
 confidence: high
 methods: [benchmark]
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_of: concepts/ai-ed-evaluation
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -109,6 +109,7 @@ AI教育の評価の中心的な対象は、**学習の伸び（learning gain）
 - **評価スイートを測定された学習にアンカー付けし、代理指標にはしない。** 教育能力ベンチマーク、会話的教育学ルーブリック、チューターの遅延は、実際の学習の伸びの代用品としてではなく、それに対して検証されるべきであり、遅延自体が評価軸です。なぜなら遅延は学生がそもそも関与するかどうかを形づくるからです（[[studentbench-ai-human-tutoring-gre-2026|Northcutt et al.（2026）]]）。
 - **計量書誌学的な地図は、評価の文化が何を報いるかを露わにしうる。** 1,403件の医療教育の刊行物にわたって、最も引用された著作はモデルの能力を測定しており、とりわけ医学の国家試験におけるChatGPTの成績が筆頭で、[[governance|aIガバナンス]]の学術は後れを取っていました。したがって著者らは、より多くの能力テストではなく、統治の枠組みの実証的な評価を求めています（[[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram ら（2026）]]）。
 - **専門家判断による評価は、それ自体の信頼性の会計を必要とする。** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al.（2026）]]は、25人の領域適合の専門家に、「標準的な[[online-teaching-and-learning|MOOC]]講義の品質」を基準としたルーブリックで92本の生成された[[video-education|講義動画]]を評価させ、87%が基準以上と判定しました（5点中平均3.42）。すべての動画は1人の評価者により1回だけ評価されたため（k = 1）、この設計は評定者間一致の統計を犠牲にしてパネルをコーパス全体に広げています。ランダム切片モデルは残差分散の約35%を評価者に帰属させ（ICC = 0.35）、論文は単一の精度値ではなく評価者クラスタリングされた区間を報告しています。専門家判断に基づく評価は、公表される信頼性分析と同じ強さしか持ちえません。
+- パネルは、判断しないことで一致することもできます。ニュージーランドの一つの高等教育機関の3名の学術スタッフが、ある枠組みの8つの教育課題分類を評定し、全体の一致率83.33%とFleissのカッパ0.73を返しました。固定周辺度の計算は、枠組みの共有された段階についての彼らの共通の「どちらでもない」を合意として数えたため、未解決の蝶番は統計を下げるのではなく上げました。評定者が3名の場合、95%区間は0.41から1.00に及び、中程度からほぼ完全な一致にわたるため、この数値が確立するのは、カテゴリが読み取れたことであり、分類が正しいことではありません（[[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh他（2025年）]]）。
 
 ## よくある誤解
 

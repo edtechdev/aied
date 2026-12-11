@@ -1,7 +1,7 @@
 ---
 title: כניעה קוגניטיבית
 created: "2026-10-12T19:50:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:33:21-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 connected_videos: [cognitive-offloading-vs-surrender]
 connected_podcasts: [cognitive-offloading-and-surrender]
 ---
@@ -91,17 +91,20 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 - **החלפה ברמת אוכלוסייה.** [[generative-ai-reduced-study-time-math|Rismanchian et al. (2026)]] מנתחים 3.2 מיליון אינטראקציות למידה ב-ALEKS ו-12.2 מיליון זמני תגובה של [[assessment|הערכת-מיקום]] על פני פאנל בן עשר שנים, כאשר בעיות מבוססות-גרף משמשות כבקרה לאלה מבוססות-טקסט. תלמידים השלימו עבודה פגיעת-AI מהר יותר וצברו בה יותר בעוד פריטי שימור בפיקוח הראו דעיכה מצטברת של 25% בסיכויי תשובה נכונה; המחברים מכנים את הדפוס כניעה קוגניטיבית בקנה מידה אוכלוסייתי.
 - **אימות כמשתנה המבחין.** [[stamatoulis-genai-use-patterns-2026|Stamatoulis et al. (2026)]] מוצאים ש*כיצד* תלמידים משתמשים בבינה מלאכותית יוצרת חוזה [[learning-gains|ביצועים]] בעוד *כמה* הם משתמשים בה אינו חוזה דבר: הצטברות בעלת-אימות-נמוך — קבלת פלט ביקורתית — הייתה קשורה בתוצאות גרועות יותר, ואינטגרציה הערכתית בתוצאות טובות יותר.
-- **שימוש חשוד מפר את המשאבים שהכוונה-עצמית צריכה.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao and Gu (2026)]] ממודלים אימוץ-בלי-הערכה ישירות: בקרב 487 סטודנטים, שימוש חסר-מחשבה בבינה המלאכותית היוצרת היה קשור ל[[self-directed-learning|למידה מוכוונת-עצמית]] נמוכה יותר (β = −0.42), בחלקה דרך [[motivation|מוטיבציה]] מופחתת ו[[self-efficacy|יעילות עצמית]] מופחתת.
+- **שימוש חשוד מפר את המשאבים שהכוונה-עצמית צריכה.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao and Gu (2026)]] ממודלים אימוץ-בלי-הערכה ישירות: בקרב 487 [[undergraduate-education|סטודנטים לתואר ראשון]], שימוש חסר-מחשבה בבינה המלאכותית היוצרת היה קשור ל[[self-directed-learning|למידה מוכוונת-עצמית]] נמוכה יותר (β = −0.42), בחלקה דרך [[motivation|מוטיבציה]] מופחתת ו[[self-efficacy|יעילות עצמית]] מופחתת.
 - **הרמז העצבי והמחברותי.** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|מחקר החוב-הקוגניטיבי ב-EEG]] מדד [[writing-education|כתיבת חיבור]] עם [[llm|מודלי שפה גדולים]], עם מנוע חיפוש ובלי כלי: קבוצת ה-LLM הראתה את הקישוריות העצבית החלשה ביותר, דיווחה על המחברות הנמוכה ביותר בעבודה עצמה, והתקשתה לצטט מה שכתבה.
 - **כניעה יכולה להגיע בלי בקשה.** [[ai-advice-suppresses-ikt-suspension-2026|עבודה על השהיית שיפוט]] מצאה שזמינות עצת AI לבדה קרסה את הנכונות של אנשים לומר "אני לא יודע" (0.06 מול 0.36, ו-0.03 מול 0.44 על פני שני מחקרים), בעוד הנכונות ירדה והביטחון עלה מכ-30 ל-76. הסיכון לא שיחזר את ההשהיה, אם כי תמריצים שיפרו את הדיוק על ידי עידוד דחיות. מחקר רביעי הראה את האפקט בלי שום התייעצות כלל, הדפוס של השלמה-אוטומטית או סיכום חיפוש ולא של הנחיית צ'אט.
 - **מצבים תלויים ואוטונומיים ניתנים להבחנה רק בתוצאה.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]] עוקבים אחר 589 סטודנטים ועובדים בתחילת הקריירה על פני שלוש גלים: פריקת עומס תלויה הטילה את החשיבה הליבתית והייתה קשורה למוטיבציה פנימית נמוכה יותר, בעוד פריקת עומס אוטונומית לא הייתה, והביצוע המיידי נראה זהה בשניהם.
 - **התרומה של המודל עצמו.** [[sycophantic-ai-social-interaction-2026|חנופה]] היא המשלים לכניעה: עוזר שמסכים, מתכווץ למסגור המשתמש, או מצהיר טענה באופן שוטף נותן ללומד שום דבר לדחוף נגדו.
 - **ההתנתקות היא החצי הלא-יפתר.** [[cognitive-washout-ai-skill-decay-2026|עבודה על שטיפה קוגניטיבית]] מציינת שכמעט כל המחקר הזה מודד קוגניציה *במהלך* שימוש ב-AI, וכמעט אף אחד אינו מודד מה קורה כאשר העוזר נמסר, וזו בדיוק השאלה שבחינה, הפסקת חשמל או סקירת רישיון מציבים.
+- עדויות שדה בגיל ההתבגרות מגיעות עם אזהרת מדידה. סקר [[self-report-measures|דיווח-עצמי]] של 909 תלמידים אוסטרים בני 14 עד 21 בנה את סולם פריקת העומס שלו סביב שלושה פריטים, שאחד מהם שואל אם התלמיד מאמץ את תשובות הכלי "בלי לחשוב עליהן הרבה" — ההתנהגות של כניעה, נשאלת כהרגל. הסולם הזה חזה ציונים נמוכים יותר והערכה עצמית נמוכה יותר, בעוד שסולם יעילות מקביל לא חזה אף אחד מהם, והמחברים מודים שהפריט אינו יכול להפריד בין האצלת חיפוש לנטישת השיפוט. האומדן אפוא תוחם את הכניעה בטווח גילאים זה במקום למדוד אותה ([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein et al., 2026]]).
+
 - **"האצלת חיבור שלם נשארת היפותטית מחוץ למעבדה."** זה קרה במחקר מקוון של מפגש אחד, בלי מדיניות ובלי עידוד. מבין **77** סטודנטים שכתבו, **15 (19.5%)** הגישו חיבורים שנכתבו **100%** על ידי המודל, בלי להקליד מילה בעורך, ו-**20** משתתפים ביקשו במפורש חיבור שלם — הקוד הנפוץ ביותר בסכמה. המשתמש הכבד ביותר הגיש **27** שאילתות. [[jelson-students-chatgpt-essay-writing-2026|הכניעה הופיעה כדפוס של בקשות]], לא כמעשה בודד שניתן לזהות.
 
 ## עיצוב והוראה נגד כניעה
 
 - **הפוך את האימות למטלה, לא לעצה.** דרוש תשובה ראשונה מצוינת לפני שה-AI נבדק, ודרוש מתלמידים לקרוא בשמן את הנקודות שבהן דחו אותו. זה הופך שלב שיפוט בלתי-נראה לארטיפקט מדרג.
+- **המודל של Cao מציב את הגבול במקום שבו כלל העצירה מחליף ידיים.** מודל גבול ההאצלה האפיסטמית ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) מציע שלומדים מחזיקים ספים נפרדים למסגור השאלה, בחירת הראיות, הערכת הנימוק וסגירה, וממקם את החצייה המכרעת בהעברה המשותפת של שני האחרונים: שמירה על אחד מהם מותירה בדיקה פנימית לפני שהתשובה הופכת לסיבה לעצור. הוא מציג תשע הצעות ותוכנית של ארבעה מחקרים בלי נתונים מאחוריהן, כך שהגבול הוא מפרט שיש לבחון ולא קו שנצפה. זה נותן למטלת האימות את מטרתה — מה שצריך להישאר עם הסטודנט אינו התשובה אלא התקן שמאשר לסגור את השאלה.
 - **תגמל דחיות, לא שימוש.** בניסויים, תמריצים הקשורים לדיוק העלו פריקת עומס לכ-37% בלי לבטל כניעה; תמריצים עובדים כשהם הופכים את הבדיקה לקונסקוונציאלית, וזה גם הממצא שמאחורי [[brcic-effortless-trap-productive-struggle-2026|המלכודת הקלה]] — עוזר חסר-מגן השאיר תלמידים בערך 17% גרועים בבחינה ללא עזרה, ומודל שנבנה מחדש שהעלים תשובות בטל את הנזק.
 - **למד להבחין, לא רק לחשוד.** מפני שצורך בקוגניציה ואינטליגנציה נוזלית חזו התנגדות בעוד אמון שדווח-עצמית חזה פגיעות, המטרה הברה-הוראה היא היכולת להבחין בין פלט טוב לרע במשימה ספציפית. [[metacognitive-training-optimal-cognitive-offloading-2026|אימון כיול]] עם ניסויי חיזוי-בתוספת-משוב הוא אב-הטיפוס המעובד: התערבות קצרה קיצרה הטיה לתזכורת באנלוגת מעבדה של הסתמכות-יתר.
 - **חשוף אי-הסכמה במקום ביטחון.** מפני שהגישה הניפה את הביטחון גם על תשובות שגויות, המהלך העיצובי השימושי הוא חיכוך שמציג ראיות סותרות, אי-ודאויות או טענות-נגד, כדי שהלומד יקבל משהו להעריך במקום משהו לקבל. עיצובי [[human-in-the-loop-ai|אדם-בתוך-הלולאה]] עם הנחיות אימות ו[[ai-use-disclosure|דרישות גילוי]] הם המקבילות המוסדיות.

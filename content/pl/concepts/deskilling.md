@@ -8,10 +8,10 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 translation_of: concepts/deskilling
-source_updated: "2026-11-30T08:32:35-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -47,7 +47,7 @@ W tych badaniach powracają trzy odrębne poziomy utraty, często ze sobą miesz
 
 **Rola.** Praca jest przeklasyfikowana tak, że części wymagające osądu przechodzą do maszyny, a osobie zostaje reszta. W [[professional-training|szkoleniu zawodowym]] i [[vocational-education|kształceniu zawodowym]] utrata nie polega na zapominaniu, lecz na zmianie tego, co rola ćwiczy codziennie.
 
-Akademicy opisują poziom roli od środka. W ankiecie z otwartym pytaniem obejmującej wszystkich 205 pracowników jednej brytyjskiej szkoły zarządzania 43 respondentów zachowało interpretację, kontekstualizację i ostateczne autorstwo własnych przypadków, oddając pisanie szkiców, streszczanie i układanie pytań. Utratę nazwali poznawczą, a nie redakcyjną: streszczanie usuwa czytanie, przez które utrzymuje się osąd dyscyplinarny, a nawykowe korzystanie zniechęcałoby do refleksji, na której ta praca polega ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang i Christopoulou, 2026]]). To samoopis obawianej, a nie zaobserwowanej utraty, więc lokalizuje on praktykę, którą respondenci spodziewają się porzucić.
+Akademicy opisują poziom roli od środka. W ankiecie z otwartym pytaniem obejmującej wszystkich 205 pracowników jednej brytyjskiej szkoły zarządzania 43 respondentów zachowało interpretację, kontekstualizację i ostateczne autorstwo własnych przypadków, oddając pisanie szkiców, streszczanie i układanie pytań. Utratę nazwali poznawczą, a nie redakcyjną: streszczanie usuwa czytanie, przez które utrzymuje się osąd dyscyplinarny, a nawykowe korzystanie zniechęcałoby do refleksji, na której ta praca polega ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang i Christopoulou, 2026]]). To samoopis obawianej, a nie zaobserwowanej utraty, więc lokalizuje on praktykę, którą respondenci spodziewają się porzucić. Na poziomie roli utrata może się też pojawić jako spłaszczenie: w ankiecie 904 chińskich nauczycieli akademickich częste korzystanie z generatywnej SI osłabiło związek między techno-skutecznością a poznawczym kształtowaniem pracy, które przewidywało innowację pedagogiczną ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie i Zhao, 2026]]).
 
 **Zawód.** Młodsi członkowie pomijają zmaganie, które kiedyś wytwarzało ekspertyzę seniorów, więc pula osób zdolnych do sprawdzenia maszyny rzednie. To problem działania zbiorowego, a nie osobista porażka.
 
@@ -95,7 +95,7 @@ Kierunek wyznacza nie narzędzie, lecz tryb interakcji. W ankiecie 533 studentó
 
 Dwa mechanizmy są testowalne, a nie życzeniowe. Uczynienie konsekwencji widoczną przed każdym wyborem ograniczyło odciążanie i podniosło późniejszy samodzielny sukces, co zamienia samą decyzję w lekcję. Wymaganie konkretnej prośby jest drugim: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] interweniuje tylko wtedy, gdy pytanie jest zbyt niejasne, i definiuje ukierunkowane [[help-seeking|poszukiwanie pomocy]] przez komponent wiedzy, którego student potrzebuje, i typ rusztowania, którego chce.
 
-Jedno ostrzeżenie jest tu na miejscu. [[hahn-ai-worked-examples-physics-undergraduate-2026|Inteligentny rozwiązany przykład dostarczany przez chatbota]] na kursie elektrodynamiki na studiach licencjackich nie dał przewagi w uczeniu się nad przykładem statycznym; wzrosła tylko użyteczność. „Wspomagane przez SI” nie jest samo w sobie składnikiem aktywnym.
+Jedno ostrzeżenie jest tu na miejscu. [[hahn-ai-worked-examples-physics-undergraduate-2026|Inteligentny rozwiązany przykład dostarczany przez chatbota]] na kursie [[undergraduate-education|elektrodynamiki na studiach licencjackich]] nie dał przewagi w uczeniu się nad przykładem statycznym; wzrosła tylko użyteczność. „Wspomagane przez SI” nie jest samo w sobie składnikiem aktywnym.
 
 ## Dobre korzystanie z SI to umiejętność, której trzeba nauczać
 

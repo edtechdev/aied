@@ -1,14 +1,14 @@
 ---
 title: "中等教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-19T04:10:00-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 この学段での利用はほぼ全員に及んでいるが、エビデンスの大半はその記述にとどまる。[[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]]は33研究を統合した。うち26は技術がどう使われたかを記述するもので、生徒の変化を調べたのは7であり、独自の教室データを収集したのは21にすぎなかった。ほぼすべてが教師の発意で、孤立した形で実施されていた。これは84%という導入率が隠している構図——個々の教師が試しているのであって、教科部門が再設計しているのではない——そのものである。
 
 このレビューが確かに示すことは条件付きである。最も強力な応用はフィードバックで、含まれた1研究では語彙に合わせたフィードバックが得点をほぼ2倍にした。一方、全面的な委任は学習を狭め、出力を比較したり退けたりすることが学習を深めた。正答率は教科ではなく課題の難易度に沿って変化した。BingChatとBardは基礎的な生物学の問題で92.11%に達したが、高次の問題ではすべてのツールが20%を下回り、自動採点と人間の評価者の一致度は50.8%だった。調査研究は投与量ではなく深さを指し示している。[[wu-genai-secondary-innovation-digital-literacy-2026|Wu and Zhang (2025)]]は、利用の深さが自己評価のイノベーション能力と連動する一方、頻度はそうではないことを見いだしたが、これは横断的デザインであり、パスは相関を言い換えているにすぎない。
+
+**利用は採用の意図ではなく、オフローディングによって構造化されています。**3,415 人の中等教育の学生への調査では、認知的オフローディングが内容の作成と問題解決（β = 0.615）、創造的な制作（β = 0.412）、プロンプト（β = 0.407）と最も強い関連を持ち、操作的な GenAI の知識は批判的評価と最も強く関連していました（β = 0.340）。モデルは内容の作成の分散の 37.9%、批判的評価の 17.9% を説明し、著者らは経路を因果効果ではなく方向性を示す仕様として扱っています（[[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]）。
 
 導入は意図に従い、不安はその後で作用する。[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]]は、[[anxiety-and-stress|AI不安]]が意図とは無関係(β = 0.056, p = 0.123)でありながら、3つの行動すべてに負の効果を持ち、とりわけ出力の活用で強い(β = −0.247)ことを見いだした。このモデルでは有用性が主導し、大人の期待が能力を上回っていた。測定も予備研究の水準にとどまる。[[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]]は、93人の生徒に対する19項目の態度尺度から3因子を保持したが、確認的モデルはなかった。
 

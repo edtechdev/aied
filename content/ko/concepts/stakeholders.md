@@ -1,14 +1,14 @@
 ---
 title: AI 교육의 이해관계자
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## 집단을 가로지르는 정체성
 
-이러한 이해관계자에게 공통으로 얽혀 있는 실은 **정체성**, 즉 AI와 그 분야에 대해 자신이 누구이며 되어 가고 있는지에 대한 감각입니다. 지식베이스는 정체성을 어느 한 집단에 속하는 것이 아니라 집단들에 분산된 것으로 다룹니다.
+이러한 이해관계자에게 공통으로 얽혀 있는 실은 **정체성**, 즉 AI와 그 분야에 대해 자신이 누구이며 되어 가고 있는지에 대한 감각입니다. 지식베이스는 정체성을 어느 한 집단에 [[belonging|소속되는]] 것이 아니라 집단들에 분산된 것으로 다룹니다.
 
 - **학습자 정체성** — 학생의 진화하는 학문적·직업적·창조적·학문적 정체성([[learner-identity|학습자 정체성]]). 이는 [[agency|학습자 주체성]]와 구분되지만 인과적으로 연결되어 있습니다. agency는 행동할 수 있는 [[situated-learning|상황적]] 역량인 반면, 정체성은 주체적 행위로부터 축적되는 지속적인 자아 감각이며, AI 아래에서 저자성 상실과 역능에 대한 의심에 의해 위협받습니다.
 - **교수자 정체성** — 교육자의 전문적 자기 이해([[teacher-role|교수]])로, AI에 의해 기술만의 문제가 아니라 목적과 역할의 문제로 다시 형성됩니다([[laidlaw-genai-identity-crisis-faculty-2026|GenAI를 정체성의 위기로 보기]] 참고).

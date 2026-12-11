@@ -2,7 +2,7 @@
 title: 교육에서 AI에 대한 비판
 type: concept
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 research_method: [literature review]
 confidence: high
 foundations: [ai-education, philosophy-of-ai-in-education, theories-and-frameworks]
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 못했습니다."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 세 번째 무리는 주목을 도구에서 그 주변 인프라로 돌린다. Watson, Morgner, Brezovec는 생성형 AI를 의미 매개 인프라로 다루고, 그 기제를 *의미 전도(semantic transduction)*라 명명한다. 즉 교육적 요구 — 프롬프트, 과제지, [[rubrics|루브릭]], 시험 문제, 장르, 정책 — 를 의사소통상 그럴듯한 형식으로 재포맷하는 것이다 ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec, 2026]]). 전도는 선택적이므로 포함하거나 배제할 수 있다. 세 가지 양상이 반복된다. 접근과 역량의 격차, 좋은 답안이나 좋은 학생이 어떤 말투를 가져야 하는지에 대한 템플릿을 통한 오인식, 그리고 교수법이 의미하는 바의 규범적 이탈. 배제는 금지보다 집게가 될 때가 많다. 기관이 속도, 다듬짐, 관용적 유창성에 대한 기대를 높이는 동시에 진정성 규제를 강화하기 때문이다.
 
+이 비판에는 위 목록이 빠뜨린 물질적 표적이 있습니다. 자신의 학습 공간에서 무엇이 걸려 있는지를 물었을 때, 영국 세 지역의 청소년 22명은 시스템이 소비하는 에너지와 데이터, 훈련에서 창작물이 무단으로 사용되는 것, 일자리와 창작의 미래가 사라지는 것을 꼽았습니다. 그들은 이 셋을 [[sustainability|외부효과]]가 아니라 교육적 비용으로 다뤘고, "투명성, 자신이 무엇을 쓰고 있는지에 대한 완전한 이해"를 요구했습니다. 그들은 도구가 더하는 노동도 셈에 넣었습니다. 산출물이 어디서 왔는지, 원하는 것을 얻으려면 어떻게 프롬프트해야 하는지 확인하는 데 드는 시간을 효율의 약속과 견주었습니다. 표적은 교수법만이 아니라 시스템의 투입물입니다([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
+
 ## 증거로 본 설계 근거
 
 이런 개념적 비판에 대응하는 실증적 연구는 제목과 초록을 기준으로 23개 차원에서 코딩된, 교육 분야 행위적 AI 논문 170편의 체계적 문헌고찰이다 ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al., 2026]]). 그 리뷰의 비판적 발견은 문서화된 필요가 아니라 기술적 역량에서 출발해 구축하는 분야를 묘사한다. 논문의 거의 절반이 AI 역량 활용(49.4%)이나 참여도 제고(47.6%)로 개발을 정당화하는 반면, 형평성은 9.4%에서만 나타난다. 이론은 대체로 부재하다. 90.0%는 어떤 학습 이론도 다루지 않는다.
@@ -94,7 +96,7 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 - **대부분 비실증적이다.** 비판이 타당하더라도 교사와 학생이 실제로 어떻게 행동하는지에 대해 틀릴 수 있다.
 - **대칭적 오류의 위험.** 모든 AI 사용을 잘못된 의식으로 간주하는 것은 모든 채택을 진보로 간주하는 것만큼 조악하다.
 - **대부분 글로벌 북(전세계 북반구)에서 쓰였다.** 인프라와 전도 비판이 부분적으로 예외이며, 그 근거 기반은 고르지 않다.
-- **실천가에게 월요일에 무엇을 할지 알려 주지 않는다.** 그 가치는 체크리스트가 아니라 질문 가능하게 만드는 질문에 있다.
+- **강령을 제공하지 않는다.** 실천을 위해 남는 것은 비판자들이 규정한 단계나 그들이 동의할 체크리스트가 아니라, 자신의 상황에 비추어 내리는 판단입니다.
 
 ## 흔한 오해
 

@@ -1,7 +1,7 @@
 ---
 title: Uchanganuzi wa Vihisi na Mtazamo
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-12-11T00:04:27-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -82,6 +82,8 @@ Kila matumizi hapo juu yanategemea mnyororo: tukio la kifiziolojia au kitabia, k
 Lebo mara nyingi ndicho kiungo dhaifu zaidi. E3Sense ilitabiri makadirio ya wanafunzi wenyewe ya sehemu, na 63% ya makadirio hayo yalikuwa katika ngazi mbili za ushiriki. Modeli inaweza kupata alama nzuri kwa kujifunza usambazaji badala ya hali. Watafiti walipoongeza fasili za wanafunzi wenyewe za ushiriki, usahihi ulipanda kutoka 64.6% hadi 71.5%, jambo linalodokeza kwamba lebo na ishara zilikuwa zikipima vitu tofauti kwa kiasi ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan na wenzake, 2026]]).
 
 [[assessment-validity|Uthibitishaji]] unaweza kuongeza modeli kupita kiasi. Kipimo cha modeli kumi na tano kwa utabiri wa uzoefu unaotegemea EEG kilifikia F1 ya 0.9853 chini ya uthibitishaji mtambuka wa tabaka. Group K-Fold isiyotegemea jaribio, inayoheshimu muundo wa muda, ilishusha kilele hadi F1 ya 0.6038 dhidi ya kiwango cha nafasi cha 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara na Halloluwa, 2026]]). Namba ya kwanza inaeleza uvujaji; ya pili inaeleza kujifunza.
+
+**Ongezeko ni la kimfumo, si kosa la maabara moja.** Kuendesha upya seti 14 za data chini ya itifaki moja isiyotegemea mtu kulipunguza usahihi ulioripotiwa wa uwanja kuelekea kiwango cha bahati nasibu. Kwenye seti ya data ya EEG ya China, AUC ya 87.6% kutoka tathmini ya awali iliyotegemea mtumiaji ikawa 59.1% mara tu wanafunzi wa majaribio walipokuwa wasioonekana, na hakuna modaliti — EEG, video ya uso, ufuatiliaji wa macho au ishara za kifiziolojia — iliyopita kiwango cha bahati nasibu kwa kiasi kikubwa ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Viainishaji rahisi vililingana na au kuzidi modeli za kina na za shirikishi, ambayo ndiyo inavyoonekana ishara nyembamba. Kuzurura kwa akili ni kesi ya jaribio; itifaki ndiyo hoja, kwa sababu kila dai kwamba kihisi husoma hali ya kiakili ni dai kuhusu kujumlisha kwa mwanafunzi ambaye modeli haijawahi kumwona.
 
 Uhusiano wa neva sio alama. Picha zilizojengwa upya kutoka EEG zilihusiana na utendaji wa mtihani kwa R² = 0.79 kwa mitazamo 55 ya mshiriki-video. Vipengele vilivyojibiwa kwa usahihi pia vilionyesha ufanano mkubwa wa kimaana kuliko visivyo sahihi. Lakini mshiriki mmoja alizalisha picha za ubora wa juu na akajibu kimakosa, kwa hivyo ubora wa ujenzi upya hauwezi kusomwa kama usahihi ([[seeing-cognitive-representations-eeg-reconstruction|Su na wenzake, 2026]]).
 

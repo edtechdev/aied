@@ -1,7 +1,7 @@
 ---
 title: "छात्रों का अनुकरण"
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -9,7 +9,7 @@ technology: [cognitive-diagnosis, generative-ai, intelligent-tutoring, knowledge
 audience: [instructors]
 confidence: high
 translation_of: concepts/simulating-students
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [learners, simulation, student-modeling, ai-assisted-educational-research, knowledge-tracing, cognitive-diagnosis, agentic-ai, pedagogical-agent, intelligent-tutoring, adaptive-learning, personalized-learning, generative-ai, llm, learning-analytics, teacher-role, ai-avatars-and-synthetic-instructors]
+connected_concepts: [learners, simulation, virtual-labs, student-modeling, ai-assisted-educational-research, knowledge-tracing, cognitive-diagnosis, agentic-ai, pedagogical-agent, intelligent-tutoring, adaptive-learning, personalized-learning, generative-ai, llm, learning-analytics, teacher-role, ai-avatars-and-synthetic-instructors]
 connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, radmehr-alps-simulated-students-long-horizon-2026, rudolph-llm-simulated-counselling-clients-2026, hachimi-ii-learner-behavior-modeling-student-simulation-2026, tutorloop-sensor-cognitive-feedback-2026, llm-student-simulation-teacher-insights, llm-student-simulation-misconception-faithfulness, llm-educational-simulation-adhd, simulating-students-java-programming-errors-llms, adaptive-virtual-patient-psychotherapy-training, medeasy-ai-standardized-patients, simulating-students-diverse-cognitive-levels-2025, inside-llm-student-simulator-reasoning-2026, teachlm-post-training-llms-education, educasim-cs1-instructional-practice, bondurant-shaughnessy-ai-pedagogies-practice-2026, cogevolution-student-cognitive-evolution-agent-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, studentsim-llm-student-simulators, ai-web-agents-lesson-design-2025, simulating-learner-task-selection, durable-skills-measurement-ai-teammates-2026, agent-based-educational-science-2026, meds-math-education-digital-shadows-2026, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, llm-distractor-generation-student-reasoning-2026, llm-simulating-student-scientific-thinking-2026, simulated-students-tutoring-dialogues-2026, simulating-novice-students-machine-unlearning-2026, student-development-agent-risk-free-simulation-2025, preservice-teachers-noticing-ai-simulations-2026, beagle-grounded-learner-emulation-2026, llm-goal-selection-self-directed-learning-2026]
 ---
 
@@ -83,6 +83,8 @@ CogEvolution स्थिर व्यक्तित्व के बजाय 
 
 **अनुकरणित क्लाइंट स्पष्टीकरण का चरण हटा देते हैं, और प्रशिक्षु का व्यवहार उसी का अनुसरण करता है।** [[rudolph-llm-simulated-counselling-clients-2026|Rudolph एवं सहयोगी (2026)]] ने GeCCo श्रेणी प्रणाली के तहत 64 मानव-मानव चैट परामर्श भूमिका-नाट्यों की तुलना 74 मानव-LLM बातचीतों (Mixtral 8x7B, 4-बिट) से की और पाया कि LLM क्लाइंट अपने प्रॉम्प्ट में अंतर्निहित समस्या को सीधे प्रकट कर देते हैं, उसके इर्द-गिर्द घूमते नहीं। परिणामस्वरूप परामर्शदाता कोडित व्यवहार के 17.63% में समस्या-समाधान तक पहुँचे, मानव क्लाइंट के साथ 10.67% के मुकाबले, सुविधाजनक मध्यस्थता की तुलना में तथ्यात्मक प्रतिबिंब पर अधिक निर्भर रहे, और सत्र अधिक बार औपचारिकताओं के साथ बंद किए (11.95% बनाम 5.95%)। डिज़ाइन-परिणाम यह है कि मुख्यतः अनुकरणित क्लाइंटों पर बना पाठ्यक्रम सत्र के दूसरे आधे भाग का प्रशिक्षण देता है: अनिच्छुक विवरण निकालना ही वह चीज़ है जिसे अनुकरणित क्लाइंट छोड़ देता है, इसलिए ऐसा प्रॉम्प्ट जो क्लाइंट को रोकता है उसे बहाल कर देता है।
 
+एक अनुकरणित रोगी बिना व्यवहार-परिवर्तन के प्रमाण के अनुभूत लाभ उत्पन्न कर सकता है। भूमिका-प्रॉम्प्ट वाली एक GPT-4o बातचीत ने चिकित्सा छात्रों की स्व-आँकी संचार सक्षमता 0.94 अंक बढ़ाई, जबकि उन्होंने इसकी प्रतिपुष्टि को कितना उपयोगी आँका, यह लाभ से असंबंधित था और किसी नियंत्रण समूह ने अभ्यास को नवीनता से अलग नहीं किया ([[muller-role-prompted-gpt-empathetic-communication-2026|मुलर एट अल., 2026]])।
+
 ## ज्ञान आधार से संबंध
 
 छात्रों का अनुकरण [[simulation|सिमुलेशन]], [[student-modeling|शिक्षार्थी मॉडलिंग और अनुकूली शिक्षण]], और [[knowledge-tracing|ज्ञान अनुरेखण]] के चौराहे पर स्थित है। यह शिक्षा में [[generative-ai|जनरेटिव-AI]] का एक विशिष्ट उपयोग है (शिक्षार्थियों को पढ़ाने के बजाय उन्हें मॉडल करना) और [[agentic-ai|एजेंटिक AI]] बहु-एजेंट प्रणालियों का एक अनुप्रयोग। यह [[intelligent-tutoring|इंटेलिजेंट ट्यूटरिंग]], [[adaptive-learning|अनुकूली अधिगम]], [[personalized-learning|व्यक्तिगत शिक्षा]], और [[teacher-role|शिक्षक भूमिका]] विकास का समर्थन करता है, और [[professional-training|व्यावसायिक प्रशिक्षण]] (जैसे, [[special-education|विशेष शिक्षा]] और [[medical-education|चिकित्सा शिक्षा]] संदर्भ) में रोगी-अनुकरण के साथ अतिव्याप्त करता है। प्रतिमान स्तर पर, [[agent-based-educational-science-2026|Zhang, Jiang और Tang (2026)]] इसे मूल्यांकन से आगे बढ़ाते हैं: उनकी स्थिति पेपर तर्क देती है कि शैक्षिक विज्ञान अपने सिद्धांत और अपने डेटा तथा विधि-उपकरण के बीच एक संरचनात्मक बेमेल से पीड़ित है, और एजेंट-आधारित शैक्षिक विज्ञान प्रस्तावित करती है, जिसमें एजेंट शिक्षार्थियों, शिक्षकों, [[parents-and-families|माता-पिता]] और साथियों को मॉडल करते हैं जबकि अनुकरण उपकरण स्वयं — व्यक्तिगत एजेंट नहीं — शोध उपकरण का काम करता है, समय-विस्तारित विकासात्मक प्रक्षेप-पथ और प्रतिगामी (counterfactual) डिज़ाइन उत्पन्न करता है जिन्हें कक्षाओं में चलाना धीमा, महँगा या नैतिक रूप से असंभव है, तथा अनुभवजन्य डेटा को अंशांकन, सत्यापन और सीमा शर्तों के रूप में पुनर्गठित करता है। पेपर इनमें से किसी का अनुभवजन्य सत्यापन की सूचना नहीं देता: छात्र विकास एजेंट केवल संकल्पनात्मक रूप से निर्दिष्ट हैं, और लेखकों की अपनी समीक्षा स्वीकार करती है कि [[llm|LLM]] व्यक्तिगतों के बीच के अंतर को अभी भी नहीं पाते हैं और जननात्मक सामाजिक अनुकरण का सत्यापन क्षेत्र की अनसुलझी चुनौती बना हुआ है, इसलिए यह दावा कि अनुकरण प्रमाण और पुनरुक्ति के कामकाज को बदल देगा, एक प्रस्ताव है, प्रदर्शित परिणाम नहीं।
@@ -94,6 +96,8 @@ CogEvolution स्थिर व्यक्तित्व के बजाय 
 मुख्य अंतर **एक वास्तविक शिक्षार्थी का प्रतिनिधित्व** और **एक संश्लेषित शिक्षार्थी का निर्माण** के बीच है। [[student-modeling|शिक्षार्थी मॉडलिंग और अनुकूली शिक्षण]] किसी वास्तविक छात्र की एक संगणकीय प्रतिनिधित्व बनाने का अभ्यास है — वह क्या जानते हैं, क्या महसूस करते हैं, और क्या चाहते हैं — ताकि अनुकूली प्रणालियाँ *उस* शिक्षार्थी के लिए शिक्षण को व्यक्तिगत बना सकें। इसके विपरीत, छात्रों का अनुकरण माँग पर काल्पनिक शिक्षार्थियों को *बनाता* है, किसी वास्तविक व्यक्ति की सेवा करने के लिए नहीं, बल्कि किसी समूह के स्थान पर खड़े होने के लिए, जिससे शिक्षाशास्त्र और [[ai-technologies|AI प्रणालियों]] का ऑफ़लाइन परीक्षण किया जा सके।
 
 दोनों एक-दूसरे के पूरक हैं, प्रतिस्पर्धी नहीं। एक उच्च-निष्ठा अनुकरणित छात्र आमतौर पर एक छात्र मॉडल *समाहित* करता है (एक संज्ञानात्मक अवस्था, एक भ्रम समुच्चय, एक [[student-engagement|संलग्नता]] प्रोफ़ाइल) और उन्हीं निर्माणों पर निर्भर करता है जिन्हें [[student-modeling|शिक्षार्थी मॉडलिंग और अनुकूली शिक्षण]] और [[knowledge-tracing|ज्ञान अनुरेखण]] औपचारिक बनाते हैं। साझा वैधता चुनौती दोनों में एक ही है: प्रतिनिधित्व को शिक्षार्थी की सच्ची अवस्था को निष्ठावान रूप से प्रतिबिंबित करना चाहिए, प्रणाली के डिफ़ॉल्ट व्यवहार को नहीं। लेकिन *उद्देश्य* भिन्न है — छात्र मॉडलिंग एक वास्तविक शिक्षार्थी का निदान करती है ताकि उस पर कार्य किया जा सके; अनुकरण शिक्षार्थियों को गढ़ता है ताकि परीक्षण या प्रशिक्षण किया जा सके। यही कारण है कि अनुकरणित-छात्र शोध का उपयोग AI के ऑडिट में बढ़ता हुआ होता है (नीचे देखें) जबकि छात्र-मॉडलिंग शोध सजीव [[adaptive-learning|अनुकूली अधिगम]] और [[personalized-learning|व्यक्तिगत शिक्षा]] की ओर अभिमुख रहता है।
+
+**डिजिटल ट्विन** शब्द इसके दोनों पक्षों के लिए प्रयोग होता है और नहीं होना चाहिए। किसी प्रयोगशाला-उपकरण का ट्विन उपकरण की अवस्थाओं का प्रतिबिंब होता है और [[virtual-labs|वर्चुअल और रिमोट लैब्स]] के साथ बैठता है; किसी शिक्षार्थी का ट्विन एक छात्र मॉडल है जिसे इतना अद्यतन रखा जाता है कि उसे आगे चलाया जा सके — जो ठीक वही है जिसकी एक अनुकरणित छात्र को आवश्यकता होती है, और इसीलिए अनुकरणित छात्र डेटा मॉडल उधार लेते हैं पर रूपक नहीं।
 
 दर्पण प्रश्न विपरीत दिशा में चलता है। [[ai-avatars-and-synthetic-instructors|AI अवतार और सिंथेटिक प्रशिक्षक]] सिखाने वाले व्यक्ति का अनुकरण करता है, सीखने वाले का नहीं, इसलिए अनुकरणित छात्र किसी विधि को परख के सामने रखते हैं जबकि सिंथेटिक प्रशिक्षक शिक्षार्थी के सामने खड़े होते हैं, जो लाभार्थी और निर्णायक दोनों है।
 

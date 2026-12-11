@@ -9,8 +9,8 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
-updated: "2026-11-29T13:37:50-05:00"
-source_updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-12-10T20:21:05-05:00"
+source_updated: "2026-12-05T09:55:00-05:00"
 translation_of: concepts/well-being
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
@@ -25,7 +25,7 @@ ai_assist:
     date: '2026-10-11'
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -82,13 +82,21 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 **教師においては、コンピテンスは職務満足度を介してのみウェルビーイングに到達する。** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı et al. (2026)]] は現職教師350名をモデル化し、[[ai-literacy|AIリテラシー]]がすべてのAI-[[tpack|TPACK]]構成要素を強く規定すること(β = 0.65〜0.73)を見出したが、構成要素は満足度に対して異なる作用を示した。すなわち、AI技術的内容知識は満足度を高める一方(β = 0.41)、技術的知識単独では満足度を低下させた(β = −0.30)。さらに満足度はその効果を情動的、心理的、社会的ウェルビーイングへと伝え(β = 0.42、0.68、0.57)、直接経路はいずれも残らなかった——ただしこのモデルは満足度の11パーセントしか説明していない。
 
+単一機関における最も明確な有病率の数値は、英国のある大規模大学での調査から得られています。2,020名の回答者の4分の1が、過去6か月に精神的健康の支援のために生成的AIを利用したと報告しました。[[lambert-genai-mental-health-support-students-2026|Lambert ら（2026）]]は、利用が、妥当性を確認されたポジティブ・ウェルビーイング尺度でウェルビーイングが低い学生、障害を申告した学生、26〜29歳の学生、アジア系と自認する学生に集中していることを見出しました。そして2.7%は、自傷の念を抱いているときにツールに助けを求めたと述べました。これはカウンセリング・サービス外で稼働する支援経路であり、だからこそ著者らは、大学がそれを目新しさとして扱うのではなく予期すべきだと論じます。限界は厳しいものです。単一機関、9.1%の回答率、そして自己申告の利用です。
+
+青年の精神的健康に関するレビューが、同じ光景の設計側を供給します。マレーシアの青年と若年成人を対象とした AI 対応デジタル精神的健康介入の 57 研究の PRISMA レビューは、ある研究では利用後に受容が 8.3% から 36.8% へ上昇し、別の研究では 53.19 から 44.62 へ低下したと報告しています。レビューはこの分岐を、曝露ではなく相互作用の設計が採用を決めたものとして読み、残りを関与、治療的同盟、有効性、倫理を中心に整理しています（Mohd Shah & Mohd Zaharim, 2026, [*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)）。キャンパスのサービスを正当化するために使う前に、二つの注意が当てはまります。このレビューは教育の場も学習の成果も検討していないため、教育ではなく学生が手を伸ばす支援について語っており、その 6 項目の評価は含まれた 57 研究すべてを 100% と採点したため、より強い証拠と弱い証拠を区別できません。
+
 高等教育における会話型AIの28研究を対象としたスコーピングレビューは、デジタル・ウェルビーイングが明示的な設計目標として考慮されることはまれであり、ほとんどの研究が代わりに学習パフォーマンス、ユーザビリティ、満足度、技術受容を評価していたことを見出しました。それがエビデンスの残した評価のギャップであり、レビューの第4の原理である「責任あるAI利用とデジタル・ウェルビーイング」は、レビュー対象の設計がそれを供給しなかったからこそ存在しています（[[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar（2026）]]）。
 
-単一機関における最も明確な有病率の数値は、英国のある大規模大学での調査から得られています。2,020名の回答者の4分の1が、過去6か月に精神的健康の支援のために生成的AIを利用したと報告しました。[[lambert-genai-mental-health-support-students-2026|Lambert ら（2026）]]は、利用が、妥当性を確認されたポジティブ・ウェルビーイング尺度でウェルビーイングが低い学生、障害を申告した学生、26〜29歳の学生、アジア系と自認する学生に集中していることを見出しました。そして2.7%は、自傷の念を抱いているときにツールに助けを求めたと述べました。これはカウンセリング・サービス外で稼働する支援経路であり、だからこそ著者らは、大学がそれを目新しさとして扱うのではなく予期すべきだと論じます。限界は厳しいものです。単一機関、9.1%の回答率、そして自己申告の利用です。
+インフラの崩壊のもとでは、ウェルビーイングの問いは、潜在能力がそもそも発動されうるかどうかになります。[[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub と Shuayb]]はガザの 9 名の教員にインタビューし、彼らが高潜在能力の学生の成績低下を、失われた能力ではなく遮られた経路として読み、AI 支援の学習を、電力、端末、接続性、メンタリングを条件とする案内付きの拡張としてのみ受け入れていることを見出しました。ウェルビーイングの文献は、機能している機関の内部のストレスと所属に関わります。この報告は、機関そのものが損なわれ、電力と帯域を必要とするツールが介入になりえない場合を加えます。
+
+AI 利用とウェルビーイングの関係は単調でないかもしれません。[[yang-ai-empowerment-paradox-inverted-u-2026|Yang]]は、新しいデータではなく理論的分析から、学生が AI をコンピテンシーを高めるものと評価する間はエンパワーメントが上昇し、委任が自律性と知覚されたコンピテンシーを侵食すると低下する、と論じます。デジタル・バーンアウトが媒介する段階であり、学業的自己効力感が境界です。この議論は検証されておらず、著者自身もそう述べていますが、現在の証拠基盤が確認するようには設計されていない予測を立てます。同じ量の AI 利用が、学生が自分はまだ何をしていると信じているかによって、ある科目では助けになり、別の科目では害になりうる、という予測です。
 
 ## 設計上の考慮事項としてのウェルビーイング
 
 繰り返し現れるテーマは、ウェルビーイングがAI教育における意図的な設計上の考慮事項であるべきであり、後回しにしてはならないということです。それは次を意味します。人間の関係を支えるAIを設計し、置き換えるAIではないこと。学生が[[anxiety-and-stress|AIによって引き起こされる不安]]や過度な依存を経験するのではなく、主体性と自信を維持できるようにすること。AIを統合する中で教育者の能力とウェルビーイングを支えること。そしてAIシステムを[[learning-gains|学習成果]]だけでなく、学生と教師のウェルビーイングへの影響についても[[ai-ed-evaluation|評価]]することです。[[research-methods-aied|研究]]はウェルビーイングを[[motivation|動機づけ]]、[[self-regulated-learning|自己調整学習]]、[[student-experience|学生体験]]（所属感と関与）に接続します。[[daoism-ai-education-philosophy-2026|Xie（2026）]]は、対応する教育学的な目的を主張します。道家の「真人」という対抗的な理想は、摩擦のない最適化を「涵養された全体性」で置き換え、自己・社会・宇宙の調和的な統合としての学習を再想像し、「学生は管理される単なるデータセットではなく、平静を達成できる全体の存在である」と主張します。
+
+GenAI がウェルビーイングを支えるのか損なうのかは、行為の水準では答えられないかもしれません。5 組の友人トリオでは、学生は賭け金と課題によって線を引き、短い解説の解読を準備、エッセイの起草を代替として扱い、著者らは同じ「手順の説明」の要求を、学生が次の問題を一人で解いたときは拡張、モデルを待ったときは置き換えとして読みました。語りは 8 つの繁栄尺度（Flourishing Scale）の要素に照らしてコード化され、スコアは計算されていないため、これは[[self-efficacy|能力]]と[[deskilling|萎縮]]についての証言であり、ウェルビーイングの成果ではありません。付け加わるのは、利用の頻度が両者を分けられないということです（[[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]）。
 
 **社会情動的エビデンス基盤は、誰が行動すべきかを語ってはいない。** AIと[[social-emotional-learning|社会情動的学習]]の交差領域にある65件の研究を対象とした[[meta-analysis-systematic-review|システマティックレビュー]]では、4分の3近くが政策への含意にまったく言及しておらず、言及した少数の研究も、プライバシー、[[teacher-education|教員研修]]、資源配分について行為者ごとの指針をほとんど示していなかった([[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]])。したがって、設計上の考慮事項としてのウェルビーイングについては、効果に関するエビデンスはあっても責任に関するエビデンスはほとんどなく、誰がそのために設計するのかという問いは、文献ではなく機関に委ねられることになる。
 

@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই-এর সমালোচনা"
 created: "2026-11-21T14:03:40-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T18:59:49-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -16,7 +16,7 @@ contributors: [editor]
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
 connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -57,6 +57,8 @@ ai_assist:
 
 তৃতীয় একটি গুচ্ছ মনোযোগ সরঞ্জাম থেকে তার চারপাশের অবকাঠামোর দিকে সরিয়ে নেয়। Watson, Morgner এবং Brezovec উৎপাদক এআইকে অর্থ-মধ্যস্থতাকারী অবকাঠামো হিসেবে দেখেন এবং এর প্রক্রিয়ার নাম দেন *semantic transduction*: কোনো শিক্ষাগত দাবিকে — একটি প্রম্পট, সংক্ষিপ্ত বিবরণ, [[rubrics|মূল্যায়ন-রুব্রিক]], পরীক্ষার প্রশ্ন, ধারা বা নীতি — যোগাযোগমূলকভাবে বিশ্বাসযোগ্য রূপে পুনঃবিন্যাস করা ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner এবং Brezovec, 2026]])। যেহেতু রূপান্তর নির্বাচনমূলক, তাই এটি অন্তর্ভুক্ত বা বর্জন করতে পারে। তিনটি ক্ষেত্র বারবার আসে: প্রবেশাধিকার ও সামর্থ্যের বিভাজন, ভালো উত্তর বা ভালো শিক্ষার্থী কেমন শোনায় তার ছাঁচের মাধ্যমে ভুল-স্বীকৃতি, এবং শিক্ষাবিদ্যা বলে কী বোঝা তাতে নীতিগত বিচ্যুতি। বর্জন প্রায়শই নিষেধাজ্ঞা নয়, বরং একটি চিমটির মতো — প্রতিষ্ঠান একদিকে গতি, মার্জিততা ও সাবলীলতার প্রত্যাশা বাড়ায়, অন্যদিকে একই সময়ে প্রামাণিকতা-নিয়ন্ত্রণ কঠোর করে।
 
+এই সমালোচনার একটি বস্তুগত লক্ষ্য আছে যা উপরের তালিকাটি বাদ দেয়। তাদের শিখন-স্থানে কী ঝুঁকিতে ছিল জিজ্ঞাসা করা হলে যুক্তরাজ্যের তিনটি সাইট জুড়ে 22 জন তরুণ সিস্টেমগুলোর যে শক্তি ও উপাত্ত খরচ করে, প্রশিক্ষণে সৃজনশীল কাজের অননুমোদিত ব্যবহার, এবং চাকরি ও সৃজনশীল ভবিষ্যতের ক্ষতি উল্লেখ করেন। তাঁরা তিনটিকেই [[sustainability|বহিঃস্থতা]] হিসেবে নয়, বরং শিক্ষাগত খরচ হিসেবে দেখেন এবং "স্বচ্ছতা, আমরা কী ব্যবহার করছি তার পূর্ণ বোঝাপড়া" দাবি করেন। তাঁরা সরঞ্জামগুলোর যে শ্রম যোগ করে তাও গণনায় নেন: কর্মদক্ষতার প্রতিশ্রুতির বিপরীতে একটি ফলের উৎস কোথায় এবং কাঙ্ক্ষিত জিনিসের জন্য কীভাবে প্রম্পট করতে হবে তা স্থির করতে ব্যয় করা সময়। লক্ষ্যগুলো কেবল pedagogy নয়, বরং সিস্টেমগুলোর ইনপুট ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]])।
+
 ## প্রমাণের ভিত্তিতে নকশার যুক্তি কী
 
 এই ধারণাগত সমালোচনাগুলোর অভিজ্ঞতামূলক প্রতিরূপ হলো 170টি এজেন্টিক-এআই-ইন-এডুকেশন গবেষণাপত্রের একটি পদ্ধতিগত পর্যালোচনা, যা শিরোনাম ও সারাংশ থেকে 23টি মাত্রায় কোড করা হয়েছে ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]])। এর সমালোচনা-পক্ষের ফলাফল এমন একটি ক্ষেত্র বর্ণনা করে যা নথিভুক্ত চাহিদার চেয়ে প্রযুক্তিগত সামর্থ্য থেকে নির্মিত। প্রায় অর্ধেক গবেষণাপত্র এআই সামর্থ্য কাজে লাগানোর মাধ্যমে (49.4%) বা নিয়োজন বৃদ্ধির মাধ্যমে (47.6%) উন্নয়নকে ন্যায্যতা দেয়, অথচ ইকুইটি মাত্র 9.4%-এ উপস্থিত হয়। তত্ত্ব বেশিরভাগই অনুপস্থিত: 90.0% কোনো শিখন তত্ত্ব ব্যবহার করেনি।
@@ -93,7 +95,7 @@ ai_assist:
 - **এদের বেশিরভাগই অ-অভিজ্ঞতামূলক।** কোনো সমালোচনা সুসংগত হতে পারে, আবার শিক্ষক ও শিক্ষার্থীরা আসলে কীভাবে আচরণ করেন সে বিষয়ে ভুলও হতে পারে।
 - **এদের প্রতিসম ভুলের ঝুঁকি রয়েছে।** সব এআই ব্যবহারকে মিথ্যা চেতনা হিসেবে দেখা যেমন স্থূল, তেমনি সব গ্রহণযোগ্যতাকে অগ্রগতি হিসেবে দেখাও।
 - **এগুলো বেশিরভাগই বৈশ্বিক উত্তরে লেখা।** অবকাঠামো ও রূপান্তর-সমালোচনাই আংশিক ব্যতিক্রম, এবং তার প্রমাণ-ভিত্তিও অসম।
-- **এরা কর্মীদের সোমবার কী করতে হবে তা বলে না।** এদের মূল্য হলো তারা যে প্রশ্নগুলোকে জিজ্ঞাসাযোগ্য করে তোলে, কোনো চেকলিস্টে নয়।
+- **এরা কোনো কর্মসূচি দেয় না।** অনুশীলনের জন্য যা আসে তা আপনার নিজের প্রেক্ষাপটের বিপরীতে নেওয়া বিচার, সমালোচকেরা যে পদক্ষেপ নির্দেশ করেন তা নয়, বা তাঁরা যে চেকলিস্ট অনুমোদন করবেন তাও নয়।
 
 ## সাধারণ ভুল ধারণা
 

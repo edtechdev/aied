@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: 비판적 사고
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T18:37:20-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
+connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection, critical-ai-literacy]
 connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, ma-ai-literacy-critical-thinking-design-education-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, dillig-bohmer-isse-critical-thinking-genai-classroom-2026, li-academic-stress-ai-dependence-2026]
 ---
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -48,15 +48,21 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 이 지식베이스의 글들은 비판적 사고를 [[design-based-research|설계 기반]] 및 실증적 렌즈로 탐구합니다. [[ai-agents-constructive-conflict-design-education-2026|적대적 AI 에이전트]]는 초보 설계자에게 재고를 촉구하는 건설적 갈등을 연출합니다. 비판적 재평가를 강제하는 소크라테스식 변형입니다. [[genai-can-harm-teaching-rct-2026|교수에서의 생성형 AI에 관한 무작위 대조 시험 연구]]는 표층적 결과에 최적화하는 AI 도구가 더 깊은 학습으로 이끄는 비판적 사고를 부지불식간에 억누를 수 있는지 묻습니다. 측정된 증거는 이 지점을 날카롭게 합니다. 비판적 사고가 움직이는지는 AI 매개 피드백과 과제가 어떻게 설계되는지, 그리고 학습자의 [[metacognition|메타인지적]] 조절에 달려 있지, 모형에 접근할 수 있는지에 달려 있지 않습니다.
 
+성향은 AI 사용의 하류에만 있는 것이 아니라 상류에도 작용합니다. 디자인 전공 [[undergraduate-education|학부생]] 333명을 대상으로 한 설문에서, 자기보고된 비판적 사고 — 복잡한 문제에 대한 계획, 도전적 개념에 대한 열의 — 는 AI와 함께하는 [[self-regulated-learning|자기조절 학습]]을 베타 = .324로 예측했으며, 이는 모형에서 가장 큰 계수였고 그 총효과 가운데 .131만이 도구에 대한 학생들의 인식을 거쳤습니다. 따라서 자신을 비판적 사고자로 서술하는 학생들은 AI에 관한 특정한 견해를 지니지 않고도 AI 지원 학습을 조절했습니다. 이는 AI 사용이 그들의 사고에 무엇을 했는지 묻는 이 문헌의 대부분이 검증하는 방향과 반대입니다([[xia-autonomy-critical-thinking-srl-ai-2026|Xia 등, 2026]]).
+
 생성형 AI 사용과 자기보고한 비판적 사고 사이의 연결은 거의 전적으로 생성형 AI [[feedback-literacy|피드백 리터러시]]를 통해 이루어졌습니다. 중국 학부생 421명에서, 피드백 리터러시가 전체 연관의 71.98%를 매개했으며(β=0.185), 남은 직접 경로는 덜 성찰적인 학생에게서만 양이었고(β=0.177) 더 성찰적인 학생에게서는 유의미하지 않았습니다([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan 외(2026)]]).
 
 [[abao-genai-critical-thinking-stem-review-2026|Abao 외(2026)의 리뷰]]는 STEM 연구 17편을 통해 이 질문을 인지적 책임의 문제로 다시 틀 짓습니다. 중요한 것은 학습자가 어떤 결과를 낳는 추론을 스스로 보유하고, 공유하고, 위임하는가이지, 얼마나 많이 또는 얼마나 정교하게 프롬프트를 쓰는가가 아닙니다. 기술적으로 강력한 프롬프트도 추론을 넘겨버릴 수 있는 반면, 평범한 프롬프트가 평가적 교환을 시작할 수 있습니다.
+
+한 예비 교사 강좌에서 양식을 결정한 것은 모형 접근이 아니라 과제 유형이었습니다. 학생 33명의 성찰 82편에 걸쳐, 코칭 및 프롬프트 엔지니어링 과제는 판단과 유연성을 산출한 반면, 학습의 주도권은 과제가 전문적·인식론적 함의를 물을 때에만 나타났습니다([[dillig-bohmer-isse-critical-thinking-genai-classroom-2026|Dillig, Böhmer와 Isso, 2026]]). 따라서 기술 집합만의 결과는 학생이 아니라 과제를 서술하는 것일 수 있습니다.
 
 **이 코퍼스는 또한 측정이 아니라 논증의 형태로 비관적 독해를 담고 있습니다.** [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz와 Castro Samayoa(2026)]]는 지배적인 사용 양상이 모형에 대한 접근이 아니라 비판적 사고를 침식한다고 주장합니다. 그들은 사고가 오직 연습을 통해서만 개선된다는 듀이의 주장과, 세 가지 기제 — 제거된 마찰, [[automation-bias|자동화 편향]], 효율성 프레임 — 에 근거합니다. Zhao 등과의 긴장은 실재하며 코퍼스 안에서 해소되지 않았습니다. 그들의 메타분석적 이득 g = 0.609는 설계된 개입을 서술하는 반면, Muñiz와 Castro Samayoa는 전형적 사용을 서술합니다. 함께 읽으면 두 편은 설계 변수가 중요하다는 데 동의하고, 관리되지 않은 기본값이 어떤 모습인지에 대해서는 의견을 달리합니다.
 
 **조절 주장에 대한 [[meta-analysis-systematic-review|메타분석적]] 닻.** 29개 실험에 걸쳐 생성형 AI는 고차원적 사고를 중간 정도 높였으며(g = 0.609), 비판적 사고는 ES = 0.691로, [[problem-solving|문제 해결]](0.745)보다 낮고 [[creativity|창의성]](0.444)보다 높았으며, 8–16주 개입(0.759)과 높은 자기조절 학습(SRL) 학습자(0.284에 대비 0.863)에서 가장 강했습니다([[zhao-genai-higher-order-thinking-meta-2026|Zhao 외(2025)]]).
 
 [[chatgpt-critical-creative-thinking-review|ChatGPT의 사고에 대한 영향에 관한 고찰]]들은 혼합된 발견을 기록합니다. AI는 의도적으로 사용될 때(예컨대 학생에게 AI가 만든 논증을 비판하게 하는 것) 비판적 분석을 [[scaffolding|스캐폴딩]]할 수 있지만, 답변 엔진으로 쓰일 때는 사고를 질식시킬 수 있습니다. 이 긴장은 자기보고한 AI 역량이 실제 비판적 평가 능력을 훨씬 웃돈다는 [[ai-literacy-assessment-misalignment|Zhang (2026)]] 연구와 연결됩니다. AI와 함께하는 비판적 사고에 관한 HCI 연구 80편에 대한 비판적 고찰은, 이 분야가 자신이 거의 정의하지 않는 것을 측정하고 있음을 발견했습니다. 80편 중 23편만이 자신들이 비판적 사고를 어떻게 이해하는지 밝혔고, 49편(61%)이 수행이 아니라 자기보고로 그것을 평가했으며, 42편(52%)은 대조군을 쓰지 않았습니다([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]).
+
+그 발산의 일부는 구조적입니다. 잘 구조화된 [[stem-education|STEM]] 및 프로그래밍 과제에서 검토된 연구들은 비판적 사고를 논리적 오류를 찾아내고, 해법을 주어진 규칙과 대조해 점검하고, 중간 단계를 정당화하는 것으로 다루었으며, 템플릿 기반 생성은 창의성 저하와 나란히 놓였습니다. 잘 구조화되지 않은 과제에서는 대안 해법을 비교하고, 입장을 논증하고, 선택한 경로를 방어하는 것으로 다루었고, 아이디어 유창성·다양성·참신성에서 이득이 보고되었습니다. 명시된 준거에 대한 오류 탐지와 해법 공간의 탐색은 서로 다른 성취이며, 하나에서의 이득은 다른 하나의 증거가 아닙니다([[liu-instructional-problem-solving-llm-review-2027|Liu 등, 2027]]).
 
 [[critical-thinking-paradox-genai-learning-2026|Lin과 Al-Hada(2026)]]는 그 혼합된 그림을 산출물-과정의 분리로 읽습니다. 생성형 AI는 과제의 질은 높이면서 그 뒤에 있는 보조 없고 지연된 전이는 낮출 수 있으므로, 학습은 AI 지원 산출물이 아니라 보조 없는 지연 수행으로 판단되어야 합니다.
 
@@ -89,7 +95,7 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 ## 다른 개념과의 연결
 
-비판적 사고는 [[scaffolding|스캐폴딩]](인지적 요구를 유지하는 AI 지원을 설계하는 것), [[prompt-engineering|프롬프트 엔지니어링]](비판적 분석을 끌어내는 질문을 만드는 것), [[cognitive-offloading|과잉 의존]](AI를 언제 믿고 언제 의심할지 아는 것)과 교차합니다. 비판적 사고는 [[academic-integrity|학문적 진실성]]에 기초적이며, [[k-12]]와 [[higher-ed|고등 교육]] 맥락 모두에서 [[ai-literacy|AI 리터러시]] 프레임워크의 핵심 차원으로 기능합니다.
+비판적 사고는 [[scaffolding|스캐폴딩]](인지적 요구를 유지하는 AI 지원을 설계하는 것), [[prompt-engineering|프롬프트 엔지니어링]](비판적 분석을 끌어내는 질문을 만드는 것), [[cognitive-offloading|과잉 의존]](AI를 언제 믿고 언제 의심할지 아는 것)과 교차합니다. 비판적 사고는 [[academic-integrity|학문적 진실성]]에 기초적이며, [[k-12]]와 [[higher-ed|고등 교육]] 맥락 모두에서 [[ai-literacy|AI 리터러시]] 프레임워크의 핵심 차원으로 기능합니다. 그 비판의 권력·인식론적 판본은 [[critical-ai-literacy|비판적 AI 리터러시]]에서 전개됩니다.
 
 - **고차원적 사고를 위한 도발로서의 AI 오류:** [[pedagogy-ai-mistakes|Hosseini(2026)]]는 데이터베이스 강좌에서 학생이 AI가 만든 실수를 캐묻게 하여 블룸의 고차원적 수준(Analyze, Evaluate, Create)을 작동시킵니다. 교과 역량에서 유의미한 사전/사후 향상(Cohen's *d*=1.49)이 나타났습니다.
 - **AI 산출물에 대한 비판은 문제 해결의 부산물이 아니라 스캐폴딩할 수 있는 기술입니다.** 관련 물리 문제만 푼 집단은 매끈한 AI 풀이를 받아들이거나 자신의 [[misconceptions|오해]]에서 그것을 비판한 반면, MAPS [[rubrics|루브릭]]의 안내를 받은 성찰은 빠진 통합과 정의되지 않은 표기에 대한 전문가 정합적 비판을 만들어 냈습니다([[probing-ai-generated-physics-solutions-2026|Borse 외(2026)]]).
@@ -115,6 +121,10 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 ## 두 경로, 하나의 순효과
 
-AI 사용이 [[critical-thinking|비판적 사고]]를 돕는지 해치는지는 어떤 기제를 측정하느냐에 달려 있습니다. 31개 연구와 학습자 16,357명을 통합한 2026년 메타분석적 구조방정식 모형은 **거의 같은 크기로 반대 방향으로 달리는 두 간접 경로**를 발견했습니다. AI 사용은 의존을 높여 비판적 사고를 낮추었고(β = −0.212), [[motivation|학습 동기]]를 높여 비판적 사고를 높였습니다(β = +0.217). 두 경로는 거의 정확히 상쇄되었습니다 — 총 간접 β = 0.004 — 작은 양의 직접 효과(β = 0.149)와 설명된 분산 40%를 남겼습니다.([[motivational-gain-trumping-cognitive-offloading-2026|Wang 외, 2026]])
+AI 사용이 비판적 사고를 돕는지 해치는지는 어떤 기제를 측정하느냐에 달려 있습니다. 31개 연구와 학습자 16,357명을 통합한 2026년 메타분석적 구조방정식 모형은 **거의 같은 크기로 반대 방향으로 달리는 두 간접 경로**를 발견했습니다. AI 사용은 의존을 높여 비판적 사고를 낮추었고(β = −0.212), [[motivation|학습 동기]]를 높여 비판적 사고를 높였습니다(β = +0.217). 두 경로는 거의 정확히 상쇄되었습니다 — 총 간접 β = 0.004 — 작은 양의 직접 효과(β = 0.149)와 설명된 분산 40%를 남겼습니다.([[motivational-gain-trumping-cognitive-offloading-2026|Wang 외, 2026]])
 
 그 문헌의 영차 상관은 유의하지 않으며(r = 0.156, 95% CI [−0.040, 0.353]), 이것은 연구가 결과만 측정할 때 상쇄가 보이는 모습입니다. 설계 함의는 [[cognitive-offloading|오프로딩]]이 도구의 속성이 아니라 과제가 어떻게 설정되는지의 속성이라는 것입니다. 종단 간 답을 보류하는 도구와 평가를 강제하는 메타인지 점검점이 균형을 동기 경로 쪽으로 밀어냅니다.
+
+**세 번째 경로는 참여를 거치며, 그것도 일부 형태의 리터러시에만 해당합니다.** 위의 두 경로 설명은 AI 사용이 의존과 동기라는 두 경로를 통해 비판적 사고에 작용한다고 가정합니다. Ma(2026)는 [[student-engagement|참여]]를 거치는 경로를 하나 더하고, 그것이 선택적임을 보여 줍니다. 8주 강좌 이후 디자인 학생 72명을 대상으로 한 설문에서, 복합 [[ai-literacy|AI 리터러시]] 점수는 부분적으로 참여를 통해 비판적 사고에 도달했고, 간접 경로는 0.113으로 직접 경로 0.285에 대비되었습니다. 차원 수준에서는 *인식*만이 전적으로 참여를 거쳤고, *평가*는 유의미한 간접 경로 없이 직접 경로를 지녔으며, *사용*은 어느 결과도 움직이지 않았습니다. 자료는 하나의 작은 강좌에서 자기보고된 것이므로 이 경로를 확립된 것으로 다룰 수는 없지만, 이 양상은 경로가 강좌가 가르치는 리터러시의 형태에 달려 있음을 보여 줍니다([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
+
+비판적 사고는 그 결과가 아니라 의존으로 들어가는 경로에서 더 일찍 작용할 수도 있습니다. 중국 대학생 1,178명을 대상으로 한 설문에서, 자기보고된 AI 맥락의 비판적 사고는 학업 스트레스와 인지적 작업을 위임하려는 동기 사이의 연관을 약화시켰습니다([[li-academic-stress-ai-dependence-2026|Li와 Xu, 2026]]). AI 의존과의 조건부 간접 연관은 비판적 사고 점수가 낮을 때 0.138에서 높을 때 0.046으로 떨어졌습니다. 이 측정은 AI 정보를 의심하고 추론을 성찰하는 보고된 경향을 포착했지 관찰된 검증을 포착하지 않았으며, 횡단면 설계는 순서를 시험하지 못합니다.

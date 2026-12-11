@@ -1,14 +1,14 @@
 ---
 title: Ricerca quantitativa
 created: "2026-10-14T22:02:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T19:00:47-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: "concepts/quantitative-research"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:

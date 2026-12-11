@@ -2,9 +2,9 @@
 connected_resources: [process-feedback]
 title: 自我調節學習
 created: "2026-12-09T03:26:58-05:00"
-updated: "2026-12-09T03:26:58-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/self-regulated-learning"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -173,6 +173,7 @@ AI 工具可以在這個循環的不同位置進入：
 - **[[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg 等]]**發現 LLM 是織入一個*分層的[[help-seeking|求助]]生態系*，而不是取代人類支持：學生先獨立嘗試任務，接著把 ChatGPT 當作低門檻的第一步，再向同儕尋求概念協商，最後就高風險問題請教教師。他們偏好**工具性求助**（提示、逐步引導）勝過**執行性求助**（直接給答案），行使選擇性的[[trust|信任]]並以課程材料驗證產出——這是一個四階段歷程（判斷是否需要協助、選擇向誰求助、決定協助的類型、評判所獲得的協助），可以被測量也可以被教導。
 - **[[atif-dickson-deane-scaffold-shortcut-genai-srl-2026|Atif 與 Dickson-Deane]]**把 GenAI 使用框架為**[[cognitive-offloading|認知卸載]]**，它可以是*鷹架式*的（學習者批判並調適 AI 產出，保住[[agency|能動性]]與意義建構），也可以是*替代式*的（學習者以最低限度的驗證接受產出，把控制權移轉給工具）。在一項 267 名[[graduate-education|研究生]] IT 學生的研究中，同一個工具可能依學習者策略而為 SRL 架設鷹架或提供捷徑——有信心的使用者在目標設定與監控上展現能動性；信心較低的使用者則把 GenAI 視為捷徑或不當行為。
 - **[[lim-bannert-student-regulation-genai-chatbot-2026|Lim 與 Bannert]]**具體呈現了風險：學生自願使用 GenAI 聊天機器人（73%）並在文章上得到較高分數，但他們卸載了理解與綜合（要聊天機器人「只摘出重點」），幾乎沒有進行規劃或監控——把關鍵的調節決定外包出去。這反映一種**產出赤字**：學生擁有 SRL 知識卻不會自發地動用它，因此當查詢顯示出卸載時，GenAI 工具應促發反思（一種監控鷹架）。
+- **是輪廓差異，而不是聊天機器人一致的單一效果。** 在一門為期 10 週、55 位中國 EFL 大學部學生的 DeepSeek 文法單元中，高關聯組運行一個從外顯知識、監控、隱性練習到矯正性回饋的封閉循環。高負荷組在隱性練習與回饋之間往返，而一個四名學習者的低負荷組則停留在以規劃為中心（[[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang 與 Hao（2026）]]）。作者建議以簡短的檢核了解負荷與需求滿足，來選擇鷹架。
 - **[[song-genai-learning-partner-srl-over-time-2026|Song 等]]**證明 SRL 同時是**穩定的性向**與**動態的狀態**：個人的基線相當一致，但後設認知知識與[[well-being|身心福祉]]會在一學期中系統性地下降，由評量截止期限所驅動。他們顯示，當 GenAI 被給予個人、時間與情境資料時，可以扮演具情境意識的**[[pedagogical-agent|學習夥伴]]**——支持學生而不取代他們的努力。這反對僅依基線性向做「一次適用所有人」的[[personalized-learning|個人化]]。
 - **[[de-barba-srl-genai-2026|de Barba]]**在理論上擴展 SRL，主張該領域已窄化為任務導向的調節，以及教育科技中可最佳化的行為代理指標。該論文提出一套跨尺度的**學習者能動性**論述——調節（任務之內）、整合（跨時間與情境），以及定位（批判性地相對於框構學習的條件）——作為演算法中介環境的設計取向。
 - **自我調節能緩衝，但不能取消卸載的傷害。** [[layer-sensitive-cognitive-offloading-writing-2026|Chen（2026）]]顯示，在 GenAI 輔助寫作中，自我調節寫作會減弱——但不消除——深度[[cognitive-offloading|認知卸載]]與獨立無 AI 成果之間的負向關聯：卸載與 SRL 的交互作用為正向（B = 0.22），把傷害從斜率 −0.54（低 SRL）壓平到 −0.33（高 SRL），但沒有取消它。一個把委派限制與強制反思配對的有限支持條件，產生最強的獨立表現，這是後設認知調節部分保護學習者、卻無法完全補償把認知工作委派出去的證據。

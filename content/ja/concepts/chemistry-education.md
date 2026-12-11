@@ -1,7 +1,7 @@
 ---
 title: 化学教育
 created: "2026-10-10T22:31:19-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:13:59-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -42,6 +42,8 @@ connected_resources: [teacher-dev]
 ### 主要な研究テーマ
 
 **AI支援の実験室と実験計画**は、化学教育研究の特有の強みです。**[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]**は、学部上級の分析化学の実験室にAI[[conversational-ai|チャットボット]]を統合しました。学生はAIを用いて**実験の手引きを設計**し、それを実際に手を動かして実施し、認証の専門家に検証してもらいました。実験への自信と[[critical-thinking|批判的思考]]/[[problem-solving|問題解決]]の技能が著しく高まり、スタッフの役割は「レシピ通り」の実演から導きへと移りました。[[philosophy-experimentation-ai-chemistry-2026|実験の哲学]]の系譜は、AIが化学実験の認識論、存在論（「境界的な」空間におけるAIの予測）、方法論をどう再構築するかを検討し、**[[agency|主体性の移譲]]**と過度の依存を警告しています。
+
+**実験実技試験が何を認定するのか。** 分析化学を代表する評価は実験実技であり、Luzyaninはそれが誤った構成概念を評定していると論じる。印刷された方法を目標の収率と純度まで再現した学生は、レシピへの従順さを示したにすぎず、機器の操作、故障の切り分け、安全の判断——分析の実験室が雇用する能力——は記録されない。提案される改善は、実技をオープンブックにし、学生が方法を適応させ擁護する[[inquiry-based-learning|探究基盤の実験]]に置き、さらに[[oral-assessment|口頭弁護]]を加えることである。この論は引用された研究と著者自身の教授から組み立てられており、再設計は評価されていない（[[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin（2026）]]）。
 
 **文脈基盤型と探究基盤型の教授法**は、構造化された[[pedagogy|教育法]]の中でAIを用います。**[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]**は、第10学年の化学において**7E教授モデル**をPhETシミュレーションとChatGPTによる個別指導と組み合わせ、探究のみの教授や従来型の教授よりも著しく高い達成度と関与を見出しました — 文脈化、構造化された探究、適応的なAIの相乗効果を実証しています。これは[[constructivist|構成主義]]と[[personalized-learning|個別化学習]]の枠組みにつながります。
 

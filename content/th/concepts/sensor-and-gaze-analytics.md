@@ -10,9 +10,9 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:37-05:00"
-updated: "2026-12-02T01:26:37-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -81,6 +81,8 @@ updated: "2026-12-02T01:26:37-05:00"
 ป้ายกำกับมักเป็นข้อต่อที่อ่อนแอที่สุด E3Sense ทำนายคะแนนช่วงที่ผู้เรียนให้เอง และ 63% ของคะแนนเหล่านั้นอยู่ที่สองระดับที่มีการมีส่วนร่วม ตัวแบบจะทำคะแนนได้ดีโดยการเรียนรู้การกระจายตัวแทนที่จะเรียนรู้สภาวะ เมื่อนักวิจัยเพิ่มนิยามการมีส่วนร่วมของผู้เรียนเอง ความแม่นยำเพิ่มจาก 64.6% เป็น 71.5% ซึ่งชี้ว่าป้ายกำกับกับสัญญาณกำลังวัดสิ่งที่ต่างกันบางส่วน ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan และคณะ, 2026]])
 
 [[assessment-validity|ความเที่ยงตรงของการประเมิน]]สามารถทำให้ตัวแบบดูดีเกินจริง เกณฑ์เปรียบเทียบของตัวแบบสิบห้าตัวสำหรับการทำนายความคุ้นเคยจาก EEG ได้ 0.9853 F1 ภายใต้การตรวจสอบไขว้แบบแบ่งชั้น Group K-Fold ที่เคารพโครงสร้างเชิงเวลา ทำให้ค่าสูงสุดลดลงเหลือ 0.6038 F1 เทียบกับระดับสุ่ม 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara และ Halloluwa, 2026]]) ตัวเลขแรกบรรยายการรั่วไหลของข้อมูล ตัวเลขที่สองบรรยายการเรียนรู้
+
+**การพองเกินจริงนี้เป็นเชิงระบบ ไม่ใช่ความผิดพลาดของห้องแล็บเดียว** การรันชุดข้อมูล 14 ชุดใหม่ภายใต้โปรโตคอลเดียวที่ไม่ขึ้นกับบุคคลทำให้ความแม่นยำที่สาขารายงานลดลงเข้าใกล้ระดับสุ่ม บนชุดข้อมูล EEG ของจีน ค่า AUC 87.6% จากการประเมินแบบพึ่งผู้ใช้ดั้งเดิมกลายเป็น 59.1% เมื่อผู้เรียนที่ใช้ทดสอบไม่เคยถูกเห็นมาก่อน และไม่มีรูปแบบสัญญาณใด — EEG วิดีโอใบหน้า การติดตามสายตา หรือสัญญาณสรีรวิทยา — ที่เอาชนะระดับสุ่มได้มากนัก ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi และคณะ, 2027]]) ตัวจำแนกที่เรียบง่ายกว่าทำได้เท่ากับหรือดีกว่าตัวจำแนกแบบดีพและแบบเฟดเดอเรต ซึ่งเป็นสิ่งที่สัญญาณที่บางเฉียบดูเป็น การใจลอยเป็นกรณีทดสอบ โปรโตคอลคือข้อโต้แย้ง เพราะทุกข้อกล่าวอ้างว่าเซนเซอร์อ่านสภาวะทางจิตได้นั้นเป็นการกล่าวอ้างเกี่ยวกับการสรุปอ้างอิงไปยังผู้เรียนที่แบบจำลองไม่เคยเห็น
 
 ความสัมพันธ์เชิงประสาทไม่ใช่คะแนน ภาพที่สร้างขึ้นใหม่จาก EEG สหสัมพันธ์กับผลการทดสอบที่ R² = 0.79 จากข้อสังเกตผู้เข้าร่วม–วิดีโอ 55 ข้อ ข้อที่ตอบถูกยังแสดงความคล้ายคลึงเชิงความหมายสูงกว่าข้อที่ตอบผิด แต่ผู้เข้าร่วมคนหนึ่งสร้างภาพคุณภาพสูงได้และตอบผิด ดังนั้นคุณภาพของการสร้างภาพใหม่จึงอ่านเป็นความถูกต้องไม่ได้ ([[seeing-cognitive-representations-eeg-reconstruction|Su และคณะ, 2026]])
 

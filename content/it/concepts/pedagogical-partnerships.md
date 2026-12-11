@@ -1,7 +1,7 @@
 ---
 title: "Partnership pedagogiche"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,8 @@ L'intersezione tra partnership pedagogica e IA è uno dei filoni in più rapida 
 - **Giovani come co-progettisti di sistemi di IA.** Gli approcci di progettazione partecipativa coinvolgono studenti storicamente minorizzati come partner nella progettazione dei sistemi di IA che incideranno sulle loro aule, portando in superficie i valori e gli impegni [[ethics|etici]] degli studenti ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **Le realtà vissute dagli studenti come input progettuale.** Framework come la "entangled pedagogy" illuminano le realtà complesse e "disordinate" che gli studenti attraversano con l'IA, sostenendo che politiche e linee guida vadano co-progettate con gli studenti alla luce delle loro esperienze vissute, anziché imposte dall'alto ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
 
+- Il limite di una partnership sta in dove risiede l'autorità interpretativa, non in quanta voce ammette. Nello studio di un'università britannica sull'IA generativa, due Student Ambassador formati hanno aiutato a fissare gli obiettivi e hanno prodotto i primi codici aperti, ed è per questo che il confine della valutazione è emerso nei termini degli studenti; il personale accademico senior ha poi condotto il passaggio deduttivo che ha mappato quei codici sulla [[self-determination-theory|teoria dell'autodeterminazione]], e quel passaggio ha deciso il risultato principale. Il rapporto non fornisce alcuna cifra di accordo tra codificatori e nessun caso negativo. La partnership ha comprato categorie radicate e ha lasciato la cornice al personale, il che è un'affermazione più stretta della chiusura di un divario di voce ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 Questi filoni condividono un'affermazione centrale: le persone che vivranno con l'[[ai-education|IA nell'educazione]] — gli studenti — devono essere coinvolte in modo significativo nel modellarla, altrimenti gli strumenti, le politiche e le pratiche che ne derivano rischiano di essere inaffidabili, inique o inefficaci.
 
 ## Relazioni con i concetti correlati
@@ -94,7 +96,7 @@ La partnership pedagogica è correlata a, ma distinta da, diversi concetti vicin
 
 ## Temi di ricerca principali
 
-- Se e in che modo la partnership migliori gli [[learning-gains|esiti di apprendimento]], il [[student-engagement|coinvolgimento degli studenti]], la [[motivation|motivazione]] e il senso di appartenenza.
+- Se e in che modo la partnership migliori gli [[learning-gains|esiti di apprendimento]], il [[student-engagement|coinvolgimento degli studenti]], la [[motivation|motivazione]] e il [[belonging|senso di appartenenza]].
 - Le condizioni relazionali — fiducia, sicurezza psicologica, dialogo, responsabilità condivisa — necessarie per far nascere e sostenere le partnership.
 - Come l'IA insieme abiliti e complichi la partnership: via via che gli studenti co-progettano strumenti e politiche di IA, e via via che le narrative deficitarie sull'IA minacciano la fiducia su cui la partnership si fonda.
 - L'equità nella partnership: quali studenti riescono a partecipare, quali voci sono messe al centro, e come le forme a livello di intera classe rispetto a quelle selettive distribuiscano il beneficio.

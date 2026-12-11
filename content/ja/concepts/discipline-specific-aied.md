@@ -1,13 +1,13 @@
 ---
 title: 各学問分野における AIEd
 created: "2026-10-10T22:31:18-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - 正誤のフィードバックに長けた数学の家庭教師は、解釈や著作が正しさよりも重要になる人文学では失敗するかもしれません。あなた自身の分野は、何が「良いフィードバック」と見なされるかをどう定義しているでしょうか。
 - 560 名の学生を対象とした研究では、所属する分野が学生が[[generative-ai|生成的 AI]]をどれほどの頻度で、どれほど公然と使うかを予測することがわかりました。なぜ分野は、AI がどこでも中立的な道具であるのではなく、AI 利用を形づくる一つの「活動システム」全体として働くことがありうるでしょうか。
 - AI にオフロードされる「認知的行為」は分野特異的です。数学では計算、CS ではコード、執筆では作文。過剰依存が各分野で異なって見えるのであれば、あなたの分野ではそれをどう検出するでしょうか。
-- 手わざの実験室作業や、[[problem-solving|問題解決]]ではなく解釈的な意味形成が特徴的な教授法である分野にとって、AI は何を意味するでしょうか。AI がほとんど役割を果たすべきでない科目はあるでしょうか。
+- 手わざの[[virtual-labs|実験室]]作業や、[[problem-solving|問題解決]]ではなく解釈的な意味形成が特徴的な教授法である分野にとって、AI は何を意味するでしょうか。AI がほとんど役割を果たすべきでない科目はあるでしょうか。
 - いくつかの分野——法学、歴史学、芸術——は AI 教育研究において薄いままです。どの分野の AI 利用が最も注目に値し、そしてその分野での良い AI は、汎用的なツールが尊重しない何を尊重しなければならないでしょうか。
 
 ## はじめに
@@ -65,7 +65,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 
 いくつかの糸はすべての分野を横切りますが、それぞれで異なって展開します。
 
-- **分野は活動システムである。** [[jiang-genai-activity-theory-disciplines-2026|Jiang ら（2026）]]は、5 つの学問領域にわたる 560 名の学部生について、所属する分野が学生の GenAI の**利用頻度と開示の実践**と有意に関連することを示しました。分野は、学生が GenAI にどう関わり、それをどう開示するかを形づくる規範、方針、役割期待を持つ[[activity-theory-aied|活動システム]]として機能するのです。これは、教育における AI が分野中立的ではないことの直接の証拠です。
+- **分野は活動システムである。** [[jiang-genai-activity-theory-disciplines-2026|Jiang ら（2026）]]は、5 つの学問領域にわたる 560 名の[[undergraduate-education|学部生]]について、所属する分野が学生の GenAI の**利用頻度と開示の実践**と有意に関連することを示しました。分野は、学生が GenAI にどう関わり、それをどう開示するかを形づくる規範、方針、役割期待を持つ[[activity-theory-aied|活動システム]]として機能するのです。これは、教育における AI が分野中立的ではないことの直接の証拠です。
 - **「学際的」であることの形そのものが、分野によって決まります。** [[xia-ai-interdisciplinary-higher-education-review-2026|Xia らの（2026）]]59 件の研究の[[meta-analysis-systematic-review|PRISMA]]レビューは、AI が登場する 6 つの形の学際的教育を分類します。STEM の統合（n = 26）、学際的な学生の背景を持つコホート（n = 14）、非 STEM 分野（n = 10）、学際的な学習内容（n = 10）、STEM 間の統合（n = 8）、STEAM（n = 2）。この分布は分野水準の発見であり、ツール水準のものではありません。AI 支援の学際性は圧倒的に STEM に宿主され、学際的な背景を持つコホートは、それらが架橋することになっている非 STEM 分野よりも頻繁に研究されています。レビューはさらに、同じ AI の機能がこれらの環境にわたって再帰することを示します——アシスタント（n = 43）、評価者（n = 22）、エージェント（n = 14）、モニター（n = 9）——その認知的・行動的・感情的効果は分野と利害関係者によって異なり、学生が圧倒的に最も研究され（n = 57）、教師が次（n = 26）、管理職はほとんど調べられていません（n = 4）。
 - **家庭教師利用とフィードバック。** AI 家庭教師システム（[[intelligent-tutoring|AI 家庭教師利用]]、[[intelligent-tutoring|インテリジェント家庭教師]]、[[feedback|フィードバック]]、[[ai-feedback-quality|AI フィードバック品質]]）は、[[math-education|数学]]と[[physics-education|物理学]]の家庭教師から[[writing-education|執筆]]と[[language-learning|言語]]のフィードバックまで、ほぼすべての分野に登場します。何が良いフィードバックと見なされるかは分野によって形づくられます——数学では正誤、執筆では議論の質、言語では流暢さです。
 - **評価と査定。** [[automated-assessment|自動評価]]、[[automated-assessment|自動採点]]、[[automated-essay-scoring|自動エッセイ採点]]、[[formative-assessment|形成的評価]]は AI によって分野横断的に再構想されますが、採点される構成概念は異なります（手続き的な正確さ対解釈的な深さ対伝達能力）。

@@ -7,7 +7,7 @@ research_method: [system development, user study, interviews]
 page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_of: concepts/usability-research
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
@@ -21,9 +21,9 @@ ai_assist:
     role: translation
     date: '2026-10-11'
     agent: hermes-agent
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -55,6 +55,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 - **AI学習ツールの評価。** [[rhaimi-productivemath-2025|ProductiveMath]]、[[supplynet-visual-exploratory-learning|SupplyNet]]、[[anvil-ai-educational-animations|教育アニメーション]]は、ユーザビリティとUXについて評価されています。
 - **ヒューマン–ロボットおよび[[conversational-ai|会話型AI]]の相互作用。** [[icub-humanoid-storytelling-llm-hri-2025|人型ストーリーテリング研究]]は[[llm|大規模言語モデル（LLM）]]を動力とする相互作用の明示的なユーザビリティ調査であり、[[conversational-ai-agents-umbrella-review-2026|会話型AIエージェントのアンブレラレビュー]]は、ユーザビリティと相互作用の質を繰り返し現れるテーマとして特定しています。
 - **デザインと洗練。** ユーザビリティの知見は反復的デザインに還流します（[[design-thinking|デザイン思考]]と[[learning-design|学習デザイン]]を参照）。効果検証と並行して、あるいはそれに先立ってツールを改善します。
+- **設計の失敗を診断するものとしてのユーザビリティ属性。** [[aref-designed-to-fail-agent-usability-typology-2026|Aref（2026）]]は、ニールセンの五つの属性——学習しやすさ、効率、記憶しやすさ、エラー、満足度——を教育用AIエージェントに向け直します。いずれかに隙間があることは、学生による誤用ではなく、成果物に組み込まれた学習の失敗だというのが彼女の論点です。この類型は概念的なもので、測定手段は提供しません。
 - **文脈を横断する単一の測定器具、そしてそれを制限する上限。** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonçaら（2026）]]は、領域・課題・測定器具を一定に保ちながら教育水準を変化させたため、144名の学生による893件のフィードバック回答と237件の報告の評価は、分野ではなく文脈を比較できます——そして水準間で異なったのは知覚された正確さのみでした。この研究はまた、この種のユーザー評価の限界も名指ししています。学生の72.2%から86.4%が平均して5点中4点以上をつけており、著者らは事前に許容幅が設定されていないため、有意差がないことは同等性を立証するものではないと述べています。
 - **結果の一部として報告される評価者デザイン。** [[bespoke-industry-personalized-lecture-videos-2026|Puechら（2026）]]は、25名の領域適合の専門家に「標準的な[[online-teaching-and-learning|MOOC]]講義の質」にアンカーした[[rubrics|ルーブリック]]で92本の再生成講義を評価させ、各動画を単一の評価者に割り当て（k = 1）て、反復評価を集める代わりにパネルをコーパスのより広い範囲に分散させました。トレードオフは隠されるのではなくモデル化されています。ランダム切片モデルは残差分散の約35%を評価者に帰属させ（ICC = 0.35）、区間は評価者ごとにクラスタ化されています。専門家パネルが「87%が基準以上」を正直な幅とともに報告できるのは、このためです。
 

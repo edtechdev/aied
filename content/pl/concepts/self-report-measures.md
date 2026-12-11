@@ -1,7 +1,7 @@
 ---
 title: Miary samoopisowe (Self-Report Measures)
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-30T09:56:36-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [ai-literacy]
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-02T01:26:41-05:00"
+updated: "2026-12-10T22:04:18-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*

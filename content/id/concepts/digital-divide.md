@@ -6,9 +6,9 @@ type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 connected_resources: [public-ai-libraries]
 ---
@@ -96,9 +96,11 @@ Pengajaran AI terstruktur di sekolah adalah katalis psikologis tetapi bukan peme
 
 - **Tingkat kapabilitas berada di dalam akses.** Dosen yang membayar langganan bulanan \$20 sendiri melaporkan lebih banyak galat dan fungsionalitas terbatas daripada kolega pada akun institusional berbayar, sebuah kesenjangan dalam hal apa yang dapat dilakukan alat, bukan apakah ia terjangkau ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
+- Strata berbayar membeli jawaban yang lebih baik, bukan putusan yang berbeda, dan server obrolan mata kuliah dapat membagikan perbedaannya. Pada set soal pilihan ganda satu mata kuliah filsafat, ChatGPT-3.5, yang gratis sepanjang waktu, memperoleh nilai C- hingga C+, sementara ChatGPT-4 memperoleh A- hingga A pada tiga kuartal, selisih 16,25 poin pada semester tersempit. Karena jawaban yang dipasang melayani semua yang terdaftar dari satu langganan, kesenjangan akses berbayar membatasi apa yang dapat dihasilkan seorang siswa sendirian alih-alih apa yang dapat dikumpulkan satu kohort ([[summative-assessment|penilaian sumatif]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
 ## Koneksi ke konsep terkait
 
-Kesenjangan digital adalah kekhawatiran inti penelitian [[equity-in-ai-education|keadilan]], terkait erat dengan [[ai-literacy|literasi AI]] (yang diposisikan sebagai mekanisme sentral untuk menangani hambatan struktural), serta dengan [[ethics|etika]] dan [[bias-mitigation|mitigasi bias]] (karena bias algoritmik berdampak tidak proporsional pada kelompok marginal). Ini terhubung dengan [[ai-education|AI dalam pendidikan]] dan [[higher-ed|pendidikan tinggi]] sebagai latar tempat jurang akses dan kapabilitas terwujud, dan berkaitan dengan [[student-experience|pengalaman siswa]] karena membentuk siapa yang dapat berpartisipasi secara bermakna dalam pembelajaran yang dibentuk AI.
+Kesenjangan digital adalah kekhawatiran inti penelitian [[equity-in-ai-education|keadilan]], terkait erat dengan [[ai-literacy|literasi AI]] (yang diposisikan sebagai mekanisme sentral untuk menangani hambatan struktural), serta dengan [[ethics|etika]] dan [[bias-mitigation|mitigasi bias]] (karena bias algoritmik berdampak tidak proporsional pada kelompok marginal). Ini terhubung dengan [[ai-education|AI dalam pendidikan]] dan [[higher-ed|pendidikan tinggi]] sebagai latar tempat jurang akses dan kapabilitas terwujud, dan berkaitan dengan [[student-experience|pengalaman siswa]] karena membentuk siapa yang dapat berpartisipasi secara bermakna dalam pembelajaran yang dibentuk AI. Persekolahan pedesaan dan terpencil adalah salah satu latar tempat kesenjangan itu saling bertumpuk; lihat [[rural-education|pendidikan pedesaan]].
 
 ## Apa artinya bagi praktik
 

@@ -1,9 +1,9 @@
 ---
 title: Predarea
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T17:59:36-05:00"
 translation_of: "concepts/teacher-role"
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-08T02:36:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
@@ -105,6 +105,8 @@ Lucrări recente extind metafora orchestrării în conceptualizări mai bogate a
 - **Adoptarea nu este aceeași pârghie ca performanța.** La 200 de profesori din Sumatra de Nord, folosirea IA nu a avut efect direct asupra performanței didactice (β = 0,112, p = .087), în timp ce comportamentul de cetățenie organizațională a mediat relația la β = 0,370, așa că munca colaborativă suplimentară din jurul instrumentului, nu instrumentul însuși, este cea care convertește folosirea în performanță ([[ai-use-teacher-performance-north-sumatra-2026|Sherly et al. (2027)]]).
 
 - **Traducător al guvernanței în condiții de clasă.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz și Torrez Meruvia (2026)]] sintetizează 137 de surse într-un rol de *leadership filosofic* cu trei faze: judecată etică înainte de folosire, îndrumare pedagogică în timpul ei și traducere a politicii. Aici profesorul convertește îndrumarea supranațională — confidențialitate, transparență, responsabilitate — în condiții de prompt, condiții de evaluare și refuzuri pe care studenții le pot vedea aplicate. Exemplul lucrat al recenziei ține informațiile de identificare personală în afara prompturilor și face modelarea explicită, nu anunțată. Rolul este argumentat, nu măsurat: recenzia nu raportează niciun test al faptului dacă leadershipul filosofic schimbă practica.
+
+- **Conducerea colegilor, nu doar orchestrarea activității din clasă.** Un studiu de dezvoltare a unei scale din 2026 definește leadershipul universitar în IA al profesorilor drept influența profesională asupra modului în care studenții, colegii, echipele academice și instituțiile înțeleg, adoptă și guvernează IA, și validează patru domenii: direcție strategică, îndrumare a practicii academice, construirea capacității și guvernanță responsabilă ([[xie-teacher-ai-leadership-scale-2026|Xie, Phumpatrakom și Lu, 2026]]). Scala de 30 de itemi s-a potrivit unui model cu patru factori corelați într-un eșantion confirmatoriu separat și a arătat invarianță strictă de gen, dar toți itemii sunt auto-raportări ale practicii percepute și nu a fost administrat niciun criteriu extern. Distincția contează pentru rol: un profesor poate orchestra bine IA într-o singură clasă și totuși poate avea puțină influență asupra practicii de evaluare a colegilor sau asupra regulilor instituționale de divulgare.
 
 Aceste roluri leagă munca didactică de [[distributed-cognition|cogniția distribuită]], [[situated-learning|învățarea situată]], [[embodied-learning|învățarea încorporată]] și [[critical-pedagogy|pedagogia critică]], și recadrează profesorul ca proiectant și ghid etic al [[sociocultural-learning|învățării mediate]] de IA, nu doar ca utilizator.
 

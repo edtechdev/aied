@@ -10,8 +10,8 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-updated: "2026-11-29T13:26:08-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-10T21:21:20-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -41,7 +41,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## Domande da considerare
 
-- Il feedback dell'ASR aiuta chi apprende con livelli più alti più di quelli con livelli più bassi: in un sondaggio su 325 studenti universitari cinesi, il ritorno del comportamento riflessivo e della motivazione era debole e non significativo a bassa competenza e cresceva marcatamente più forte ai livelli medio e alto. Se uno strumento alza la media allargando il divario, è un successo?
+- Il feedback dell'ASR aiuta chi apprende con livelli più alti più di quelli con livelli più bassi: in un sondaggio su 325 [[undergraduate-education|studenti universitari]] cinesi, il ritorno del comportamento riflessivo e della motivazione era debole e non significativo a bassa competenza e cresceva marcatamente più forte ai livelli medio e alto. Se uno strumento alza la media allargando il divario, è un successo?
 - La narrazione TTS eguagliava la voce dell'insegnante stesso su comprensione, concentrazione e valutazione complessiva — ma il TTS in formato dialogo batteva il TTS a unico parlante su comprensione e impegno cognitivo pur suonando *meno* naturale. Quale sceglieresti per una prima introduzione a un concetto, e quale per una procedura densa illustrata passo passo?
 - Due risultati vanno contro l'intuizione: gli studenti che leggevano più pesantemente l'output dell'IA durante i compiti di interpretariato avevano la fluidità di eloquio più debole, e chi rispondeva in due parole veniva marcato corretto mentre una risposta parlata più completa veniva segnalata. Quanto un'interfaccia vocale misura la fluidità verbale anziché la comprensione?
 - Un agente vocale con accento britannico veniva trattato come uno strumento, mentre gli agenti con accenti indiano e afroamericano venivano antropomorfizzati e trattati come pari nel [[k-12]] [[group-work|lavoro di gruppo]]. Se l'accento cambia il modo in cui chi apprende si relaziona a un agente, chi dovrebbe decidere con quale voce un prodotto educativo viene rilasciato?

@@ -1,7 +1,7 @@
 ---
 title: ハルシネーション・リスク
 created: "2026-10-10T22:38:13-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-10T20:36:44-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
@@ -44,6 +44,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 教育におけるAIのハルシネーションは、このナレッジベースの記事に記録されたいくつかの形を取ります。[[assessment|学生の評価]]におけるでっち上げの証拠、学習者の知識の過信に基づく誤診断、そして学生が真実として受け入れるもっともらしく聞こえるが誤った説明です。教育においてリスクが増幅されるのは、AIと学習者の間の知識の非対称性により、学習者がAIの出力を検証する立場に乏しいからです。さらに一つの状況は、教科書の代わりとなるAI生成のコース教材です。商業的な教科書をこのように置き換えた大学院のコースでは、記録された4,487ページのうち約0.80%にしかAPA形式の本文中引用がなく、DOI文字列は事実上存在しなかったため、ほとんどの主張は当の資料の内部から検証できませんでした([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]])。この追跡可能性のギャップは、誤った答えとは異なります。テキストは権威ありと読み取れるのに、内的な確認手段をほとんど提供しないからです。
 
 125研究に及ぶレビューは、頻度と検出のギャップに幅を与えています。ハルシネーション率は10–40%で、医学生がAIの誤りを検出できたのは44–55%にとどまりました([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]])。
+
+**大きく失敗する捏造もあり、その分かれ目は重要である。** 出力が実行可能な場合、ある種の誤りは読み手ではなくツールチェーンが捕まえる。96時間のソフトウェア開発コースでは、アシスタントが存在しないライブラリを参照し、メソッドを捏造し、非推奨のエンドポイントを使ったが、コードは構文的には正しく、誤りはコンパイル時や実行時に表面化した。チームは継続的インテグレーション、公式ドキュメントとの照合、提案されたすべてのエンドポイントの独立したテストでそれを封じ込めた。そうした検査をすり抜けたものはより微妙だった——もっともらしく見える出力の中の論理エラーと、扱いを誤ったエッジケース——であり、これこそが[[human-in-the-loop-ai|人間によるレビュー]]がなお捕まえなければならない失敗様式である（[[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]）。
 
 リスクは言語にも依存します。[[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]]は、誤りの検出が英語では良好な一方でギリシャ語と中国語では弱く、L2の作文フィードバックにハルシネーションや著者の意図の誤読が生じることを見出しました。
 
@@ -81,3 +83,5 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 - **「誤りは現れれば明らかである。」** 手書きの数学を診断するAIは、**確信を主張しながら、存在しない証拠の引用をでっち上げる**ことがありました。失敗はもっともらしいが誤った答えではなく、確信とともに提示された捏造された裏づけであり、注意深い読み手がまさに求める証拠のように読めるため、最も捕まえにくい種類のものです。
 - **「引用のない出力は書式の問題である。」** 市販の教科書をAI生成の読解資料に置き換えた大学院のコースでは、**4,487ページの記録のうちAPA形式の本文中の引用を含んでいたのは約0.80%**だけでした。それは時折の省略ではなくコーパス水準の出自の不在であり、検証に出発点がないことを意味します。
 - **「ハルシネーションは新しいモデルが解決するモデル世代の問題である。」** その率の幅は125研究にわたって10〜40%であり、モデルと同じくらい課題と配備の性質です。率の低下は確かな進歩ですが、読み手が点検できなければならないことを変えはしません。
+
+誤り率は一つの数値ではない。高等教育における生成AIの53の実証研究を対象とした系統的レビューで、[[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhievaら]]は、領域固有のでっち上げ率が12〜28%であること、生成されたコース内容のうちレビューの品質基準を満たしたのはわずか16%であること、そして閉じた集合の課題ではほぼ完璧な正確さを示す一方、項目が訓練分布の外に出るとそれが崩れたことを報告している。このパターンは、検証の規則を定めるすべての人にとって重要である。すでに尋ねた問いに対して信頼できるモデルは、そうでない問いに対しても信頼できるわけではない。

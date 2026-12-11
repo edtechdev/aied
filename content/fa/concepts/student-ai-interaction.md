@@ -1,9 +1,9 @@
 ---
 title: "تعامل دانشجو و AI (Student-AI Interaction)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:12:54-05:00"
 translation_of: "concepts/student-ai-interaction"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -74,6 +74,8 @@ ai_assist:
 چگالی سازوکار نیست: جایگزین کردن دانشجویان میان صدا و متن نوبت‌های گفت‌وگو در دقیقه را نزدیک به دو برابر کرد (1.34 در برابر 0.75) بی‌آنکه تسلط هفتگی را تغییر دهد، و نویسندگان میانهٔ 26 ثانیه تأمل پیش از نخستین ضربهٔ کلید در کانال تایپی را خود کنش رمزگذاری می‌خوانند ([[ai-tutor-modality-randomized-field-experiment-2026|Yang، Van Alstyne و Dellarocas (2026)]]).
 
 یک حلقهٔ راستی‌آزمایی باز هم می‌تواند سطحی بماند: تحلیل تأخیری ترتیبی روی یک استقرار چهارهفته‌ای agent مبتنی بر LLM در یک درس پایگاه دادهٔ کارشناسی چرخهٔ معنادار پرسش–ارزیابی–پرسش را یافت، اما حلقه‌های خودگذار قوی در وضعیت‌های مرتبهٔ پایین و تنها 3.92% تعامل‌ها رسیده به شناخت مرتبهٔ بالا ([[li-dbagent-llm-educational-agent-cs-2026|Li و همکاران (2026)]]).
+
+- **رفتار راستی‌آزمایی از میزان دیدنی‌بودن خطا پیروی می‌کند، نه از مولد بودن تبادل.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang و همکاران (2026)]] آزمایشی درون‌فردی اجرا کردند که در آن 240 دانشجوی کارشناسی هر یک سه تکلیف را با مربی DeepSeek در شرایط درست، به‌طور ظریف نادرست و آشکارا نادرست کامل کردند، که 720 مشاهده در سطح تکلیف پدید آورد. به چالش کشیدن صریح ادعای هدف از 10.3 به 49.6 و سپس 83.2 درصد در سه شرایط بالا رفت، اما خطای آشکار کمترین لذت را داشت (4.24 در برابر 5.35 در مقیاس هفت‌نقطه‌ای) و خطای ظریف بیشترین بسط را برانگیخت (33.2 در برابر 18.0 درصد). مطالعه هیچ سنجهٔ نگه‌داشت یا انتقال را اندازه نگرفت، پس پس‌زدن نشانهٔ پاسخ آشکارا نادرست است نه تبادل بهتر.
 
 ناپیوستگی گفت‌وگویی تاکسونومی خود را دارد — تمسخر، ناپدید شدن، آینه‌سازی، خودداری، پاسخ نادرست — و در 246 گفت‌وگوی ریاضی دورهٔ راهنمایی تنها خودداری پایدار ماند و حل نشد، پس الگوی آسیب‌زا ناتوانی در بازیابی است ([[rho-disengaged-conversational-behaviors-2026|Rho و همکاران (2026)]]).
 

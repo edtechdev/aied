@@ -85,7 +85,7 @@ TeachLM soutient que l'ingrédient rare est l'interaction authentique apprenant-
 
 Les systèmes tutorat intelligent représentent l'un des domaines les plus anciens et les plus étudiés de l'[[ai-education|IA en éducation]]. À la différence des tuteurs à base de LLM à usage général, les ITS utilisent traditionnellement des approches structurées : modèles du domaine (quoi enseigner), [[student-modeling|modèles de l'étudiant]] (ce que l'apprenant sait) et modèles pédagogiques (comment enseigner). Ces composants permettent un suivi fin de la progression de l'étudiant, le diagnostic des idées fausses et le séquencement adaptatif.
 
-### Key ITS research
+### Principaux travaux de recherche sur les ITS
 
 - **Essais micro-randomisés d'une plateforme de tutorat :** [[ai-tutoring-micro-rct-gcse-science-2026|Harrison et al. (2026)]] ont mené une évaluation randomisée individuelle multi-sites de quatre semaines de Medly en [[biology-education|biologie]], [[chemistry-education|chimie]] et [[physics-education|physique]] de GCSE, avec 644 des 929 étudiants ayant passé le post-test ; l'affectation à la plateforme a produit un g de Hedges = 0.33 (IC à 95% de 0.18 à 0.48) par rapport à des révisions [[self-directed-learning|autonomes]] usuelles, avec des estimations positives dans les trois matières et aucune preuve d'impact différentiel selon le désavantage (Pupil Premium g = 0.28 contre non-Pupil Premium g = 0.35).
 
@@ -114,7 +114,7 @@ Les systèmes tutorat intelligent représentent l'un des domaines les plus ancie
 
 - **Transfert proche sans gains aux tests standardisés à l'échelle de la classe.** [[learnlm-eedi-expanded-rct-2026|LearnLM Team, Google et Eedi (2026)]] ont randomisé 1,179 étudiants de 10 écoles publiques britanniques entre quatre bras pendant 10 semaines. Après l'accompagnement, 56.5-56.9% ont répondu correctement à une seconde question diagnostique, contre 43.4% sous remédiation standard ; les effets sur Star Maths allaient de −0.01 à +0.02 ET. Les tuteurs ont approuvé 94.7% des 94,385 brouillons sans modification, et 6 erreurs sur 114,935 brouillons ont été interceptées avant d'atteindre les étudiants.
 
-### Key ITS concepts
+### Concepts clés des ITS
 
 - **[[knowledge-tracing|Traçage des connaissances]]** — modéliser ce qu'un étudiant sait au fil du temps (bayésien, apprentissage profond, fondé sur l'IRT)
 - **[[cognitive-diagnosis|Diagnostic cognitif]]** — évaluation fine des composantes de connaissances et des [[misconceptions|idées fausses]] que détient un apprenant ; la contrepartie côté évaluation du [[knowledge-tracing|traçage des connaissances]], qui alimente la décision pédagogique du tuteur
@@ -124,11 +124,11 @@ Les systèmes tutorat intelligent représentent l'un des domaines les plus ancie
 - **[[desirable-difficulties|Struggle productive]]** — laisser les étudiants se confronter à la difficulté plutôt que de trop les aider
 - **[[feedback|Boucles de rétroaction]]** — les cycles de rétroaction des ITS, qui diagnostiquent, guident et vérifient
 
-### Historical context
+### Contexte historique
 
 Le champ des ITS a produit des systèmes marquants (Cognitive Tutors, Andes, AutoTutor) et continue d'évoluer. L'[[zerkouk-comprehensive-review-its-2025|revue complète des ITS de Zerkouk et al.]] recense cette évolution. La tension entre les ITS structurés et le tutorat ouvert à base de LLM est explorée dans la recherche sur [[correct-answer-trap-ai-tutor|le piège de la réponse correcte]] et sur [[rethinking-scaffolding-llm-tutors|la reconsidération de l'étayage pour les tuteurs à base de LLM]].
 
-### AI tutoring with LLMs: practical guidance
+### Tutorat par IA avec les LLM : conseils pratiques
 
 Pour les enseignants qui déploient des tuteurs d'IA et les développeurs qui les construisent, les conclusions se traduisent en pratiques concrètes :
 
@@ -159,7 +159,7 @@ Pour les enseignants qui déploient des tuteurs d'IA et les développeurs qui le
 
 - **Davantage d'étayage et davantage de contexte ne sont pas automatiquement meilleurs.** Un essai randomisé 2×2 avec 132 étudiants débutants en Python a comparé quatre assistants pédagogiques GPT-4o ne différant que par l'invite système et le contexte fourni, et l'assistant socratique avec le contexte complet du problème — la configuration la plus proche de l'intuition pédagogique — a été jugé significativement moins favorable à l'achèvement de la tâche (rang moyen 48.63, μ = 3.53) que les trois autres (χ²(3) = 12.14, p = .007). Les conditions socratiques ont envoyé plus de requêtes (μ = 11.1 par problème sans contexte) tandis que les étudiants sans contexte écrivaient des messages plus longs, effectuant eux-mêmes le travail de contextualisation, et la part la plus faible d'explications post-tâche à pleine compréhension (48%) ainsi que l'usage externe de LLM le plus élevé (23%) se trouvaient également dans la condition socratique avec contexte complet ([[guardrails-ai-teaching-assistants-programming-2026|Eastwood et al. 2026]]).
 
-### AI tutoring as a spectrum of relational intensity
+### Le tutorat par IA comme spectre d'intensité relationnelle
 
 Une grille de lecture unificatrice issue de [[turano-ai-tutoring-not-a-monolith-2026|la note du Stanford SCALE / NSSA (Turano et al. 2026)]] recadre le tutorat par IA comme **non pas un monolithe mais un spectre** défini par l'*intensité relationnelle* — la profondeur et la constance du lien humain entre l'étudiant et le tuteur. La note situe les modèles depuis le tutorat entièrement piloté par l'humain (en présentiel ou à distance), en passant par **humain avec soutien de l'IA** (l'IA assiste le tuteur en coulisses) et **IA avec soutien humain** (un humain supervise et intervient), jusqu'au **tutorat uniquement par IA** (aucune supervision humaine directe). La conclusion centrale : à mesure que les relations humaines directes diminuent, la base de données probantes s'amincit, et les questions non résolues s'accumulent quant à la sécurité des étudiants, à l'impact sur le développement et à l'efficacité à long terme.
 
@@ -178,7 +178,7 @@ La question de conception devient donc de savoir laquelle des cinq fonctions du 
 
 **La littératie fondamentale ajoute une barre de qualité propre à la langue.** Un guide Fab AI de 2026 destiné aux tuteurs de lecture par IA spécifie deux piliers — contenu et base de connaissances, et séquence pédagogique — déclinés en huit domaines, de l'exactitude son-symbole à l'ajustement du soutien, tout en notant que l'essentiel des preuves provient du tutorat humain ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo et Davidson, 2026]]).
 
-### Practical design and development guidance
+### Conseils pratiques de conception et de développement
 
 **Concevoir pour l'apprentissage, pas seulement pour la performance.** Le résultat causal le plus solide est que les tuteurs d'IA sans garde-fou augmentent la performance en pratique assistée mais *réduisent* l'apprentissage non assisté — l'[[ai-misuse-learning-harm|fossé performance-apprentissage]]. Prémunissez-vous contre la copie de réponses en étayant par des **indices plutôt que des réponses** (exiger une tentative de l'étudiant avant de révéler le résultat), et vérifiez les gains sur des mesures non assistées, à livre fermé, plutôt que sur la performance dans l'outil.([[generative-ai-guardrails-harm-learning|Bastani, 2025]])([[genai-performance-vs-learning|Yan, 2025]])
 

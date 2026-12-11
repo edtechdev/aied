@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: Yükseköğretim
 created: "2026-10-14T21:28:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: concepts/higher-ed
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Yükseköğretim** — yapay zekanın üniversite [[teacher-role|öğretimine]], öğrenmeye, değerlendirmeye ve [[administrator|yönetimine]] entegrasyonu. Yükseköğretim, bu literatürün en çok çalışılmış bağlamıdır; yapay zekanın üniversite düzeyinde öğretimi, [[educational-policy-ai|kurumsal politikayı]] ve [[student-experience|öğrenci deneyimini]] nasıl dönüştürdüğünü inceleyen 100’den fazla çalışma içerir. Eğitimde yapay zeka hem [[ai-education|AIED]] [[research-methods-aied|araştırması]]nın baskın ortamı hem de gerilimlerinin en görünür olduğu yerdir — [[generative-ai|üretken yapay zeka]]nın ölçeklenebilir [[personalized-learning|kişiselleştirme]] vaadi ile [[academic-integrity|dürüstlük]], [[cognitive-offloading|öğrenme]], [[privacy|gizlilik]] ve [[equity-in-ai-education|eşitlik]] riskleri arasındaki gerilim. Hem lisans hem lisansüstü eğitimi kapsar; [[medical-education|tıp]] ve [[business-education|işletme]] gibi mesleki programları da dahildir.
+> **Yükseköğretim** — yapay zekanın üniversite [[teacher-role|öğretimine]], öğrenmeye, değerlendirmeye ve [[administrator|yönetimine]] entegrasyonu. Yükseköğretim, bu literatürün en çok çalışılmış bağlamıdır; yapay zekanın üniversite düzeyinde öğretimi, [[educational-policy-ai|kurumsal politikayı]] ve [[student-experience|öğrenci deneyimini]] nasıl dönüştürdüğünü inceleyen 100’den fazla çalışma içerir. Eğitimde yapay zeka hem [[ai-education|AIED]] [[research-methods-aied|araştırması]]nın baskın ortamı hem de gerilimlerinin en görünür olduğu yerdir — [[generative-ai|üretken yapay zeka]]nın ölçeklenebilir [[personalized-learning|kişiselleştirme]] vaadi ile [[academic-integrity|dürüstlük]], [[cognitive-offloading|öğrenme]], [[privacy|gizlilik]] ve [[equity-in-ai-education|eşitlik]] riskleri arasındaki gerilim. Hem lisans hem lisansüstü eğitimi kapsar; [[medical-education|tıp]] ve [[business-education|işletme]] gibi [[professions-education|mesleki programları]] da dahildir.
 
 ## Düşünülmesi Gereken Sorular
 
@@ -50,11 +50,15 @@ Yükseköğretimde yapay zeka araştırması üniversitenin her işlevini kapsar
 
 ### Kurumsal dönüşüm
 
+Bryant (2026), üniversitenin [[trust|güven]] krizinin üretken YZ'den önce başladığını savunur: rekabet, verimlilik ve piyasa güçleri kurumsal değerlerin başlıca sürükleyicileri haline gelmiş, dereceyi işlemsel kılmıştır; 2023'ten beri YZ ise yaratmadığı bir meşruiyet sorununu büyütmüştür. Kurumu Humboldt'un Bildung — yargının içe dönük oluşumu — ile Wissenschaft — bilginin kolektif arayışı — arasındaki gerilimi üzerinden okur, ardından üç yaşayan gerilim daha ekler: öğretime karşı araştırma, işlemsel olana karşı dönüştürücü olan, personele karşı öğrenciler. Denge, çözülmesi gereken bir kusur değil kurumun var oluş nedeni olduğu için bu bir tanı aracı olarak işler: bir YZ kararı yalnızca neyi otomatikleştirdiğiyle değil, oluşuma ne yaptığıyla değerlendirilebilir ([[bryant-university-of-trust-generative-distrust-2026|Bryant, 2026]]).
+
 [[institutional-change-framework-ai|Kurumsal değişim çerçeveleri]], üniversitelerin yapay zekaya yalnızca sınıf düzeyinde değil, politika, yönetişim ve örgütsel yapı boyunca nasıl uyum sağladığını analiz eder. [[sangwa-epiq-ai-faculty-readiness-2026|EPIQ-AI çerçevesi]], öğretim üyesi hazır bulunuşluğunu epistemik, pedagojik, kurumsal ve kalite alanlarını içeren bir sosyoteknik uyum sorunu olarak yeniden çerçeveliyor. [[universities-ai-era-rethinking|YZ çağında üniversiteleri yeniden düşünmek]], mevcut kurumsal modellerin YZ kaynaklı eğitimi karşılayıp karşılayamayacağını inceliyor. Benimseme tek tip değildir: [[alrahmi-org-drivers-ai-adoption-he-2026|örgütsel itici güç araştırması]] kurumsal benimsemeyi olanaklı kılanı veya engelleyeni belirlerken, [[ai-uk-higher-education-policy-2026|ulusal politika analizleri]] sistemik bağlamın üniversite tepkilerini nasıl şekillendirdiğini gösteriyor. Somut bir kurumsal plan [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]]’dan gelir; Qin, Lingnan Üniversitesi’nin “Dijital Çağda Araştırma Yoğun Bir Liberal Sanatlar Kurumu” olarak yeniden konumlandırmasını belgeliyor; tüm lisans öğrencileri için GenAI okuryazarlığını zorunlu kılıyor ve dijital okuryazarlığı Ortak Temel programın her yerine yerleştirirken [[ethics|etik]] muhakemeyi ve eleştirel muhakemeyi öne çıkaran bir insan-denetiminde model geliştiriyor — eğitim için yapay zeka dönüşümünün teknomerkezci bir takviye değil, entelektüel bir dönüşüm olduğunu savunuyor. 22 yükseköğretim YZ entegrasyonu müdahalesinin makro düzeyde haritalanması ([[alsheikh-mapping-ai-integration-higher-education-2026|AlSheikh ve ark., 2026]]), dönüşümün gerçeklikten çok bir özlemmiş olmaya devam ettiğini pekiştiriyor: [[samr-model|SAMR modeli]] kriterlerine göre değerlendirildiğinde müdahalelerin çoğu Yerine Koyma veya Güçlendirme düzeyinde kalıyor, entegrasyon [[medical-education|tıp]], mühendislik ve [[cs-education|bilgisayar bilimi]] alanlarında yoğunlaşıyor ve [[humanities-education|beşeri bilimler]] varlığı çok az; kanıtlar ise Kuzey Amerika ve Asya’ya yığılırken [[global-south|Küresel Güney]] temsili en alt düzeyde.
 
 Küresel karşılaştırmalı bir endeks, söylem–yapı uçurumunu ölçer. [[chan-ai-institutionalization-index-global-universities-2026|Chan (2026)]], Times Higher Education 2026 sıralamasındaki tüm 100 üniversitenin resmi web sitelerini 20 göstergeli bir YZ Kurumsallaşma Endeksi’ne göre kodladı. Simgesel katman doyarken yapısal katman ince: %100’ünün bir YZ çalışma grubu ve yüksek lisans düzeyinde bir YZ derecesi varken, yalnızca %12’sinde üst düzey YZ liderliği bulunuyor, %5’i lisans öğrencilerine giriş düzeyinde bir YZ dersi zorunlu tutuyor ve %93’ü YZ kampüs hizmeti sunmasına rağmen %0’ı bir YZ erişilebilirlik politikası yayımlıyor.
 
 Kurumsallaşma ayrıca prestijden bağımsız çıktı (sıra korelasyonu r ≈ 0,04), önemli bölgesel çeşitlilik gösterdi (ANOVA F = 5,86, p < ,001; Kuzey Amerika M = 0,63 karşısında Avrupa 0,51, Asya 0,50) ve yalnızca küçük bir alt kümesinin — çoğunlukla büyük ölçekli ABD devlet üniversitelerinin — “derin kurumsallaşmaya” ulaştığı altı modelli bir tipolojiye sahip. Yazar, endeksi seçkin ilk 100’ün birinci nesil, doğrulanmamış, yalnızca web sitesine dayalı bir ölçüsü olarak nitelendiriyor — karşılaştırmalı bir harita, bir puan cetveli değil.
+
+Politika rehberliği müfredat temelli değil, merkeziyetsizdir. Aslam'ın (2026) 22 kaynaklık incelemesi, ilk 100 ABD üniversitesi genelinde kapsamlı bir yasak bulamadı ve ilk 50'den gelen rehberliğin %94'ü öğretim üyelerine yönelikti; dolayısıyla öğrencilerin YZ okuryazarlığı hangi dersleri aldıklarına bağlıdır ([[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam, 2026]]).
 
 Bir kurumun hangi GenAI kullanım biçimlerini meşru kıldığı da ölçülebilir bir olgudur. [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn ve Rehm (2026)]], 102 ampirik yükseköğretim çalışmasını epistemik işin öğrenci ile sistem arasında nasıl dağıtıldığına göre ayırdı: Asistan (%42,16) ile Olanak Sağlayıcı (%42,16) uygulamaları baskın çıktı, Üretici, Yeniden Kurgulayıcı ve Bütünleştiriciler ise beşte birin altında kaldı. Bu boşluk, modellerin geri kalanını yapamamasından değildir: marjinal biçimler yazarlığı, üniversitenin bireysel yetkinlik mantığının henüz tanımadığı biçimlerde dağıtır. Onların hesabına göre yükseköğretimde GenAI üzerindeki bağlayıcı kısıt teknik yetenekten çok kurumsal meşruiyettir; bu da soruyu [[academic-integrity|dürüstlük]] ve [[assessment|değerlendirme]] reformuyla aynı politika ve değerlendirme yeniden tasarımı alanına doğrudan yerleştirir.
 

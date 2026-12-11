@@ -1,7 +1,7 @@
 ---
 title: 학생 지원과 성공
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:06:52-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,7 +15,7 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
-connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
+connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026, beyond-helpline-number-students-safer-gpai-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -58,6 +58,7 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 연구는 다섯 기능으로 군집되며, 군집 경계가 중요한 이유는 그것들이 다른 증거를 담고 있기 때문입니다.
 
 AI 지원 학습자 지원에 관한 61개 연구 검토는 이 분야가 [[adaptive-learning|적응형 시스템]]과 [[personalized-learning|개인화]](41건의 사용), 프로파일링과 예측(30건)에 집중되어 있고 챗봇과 추천기가 인테이크와 일상적 질의를 처리함을 발견했습니다. 그것은 간극도 발견했습니다: 학습자 전환 단계를 다룬 개입은 없었고, 학생 하위 집단을 명명한 연구는 두 편뿐이어서 대부분 시스템의 일반 학습자는 통계적 평균이었습니다([[cefa-ai-learner-support-review-2026|Cefa 외, 2026]]).
+정서적 지원을 위해 범용 챗봇을 쓰는 학생들은 의뢰(referral)가 아니라 연결로 설계된 에스컬레이션을 원했습니다. 워크숍 참가자 23명은 관여 유지, 실행 가능한 안내, 도달 가능한 목적지, 조정된 긴급도를 명시했습니다([[beyond-helpline-number-students-safer-gpai-2026|Dash et al., 2026]]).
 
 **외부 연락과 소통.** 제도는 대규모로 학생에게 메시지를 보내며, 가장 강한 평가들은 그것이 무언가를 변화시키는지 검증합니다. California State University, Northridge의 비생성형 문자 메시지 챗봇 CSUNny에 대한 4년 무작위 연구는 두 학부생 코호트(N = 8,708)를 여덟 학기에 걸쳐 추적했습니다([[mata-sustaining-ai-enabled-student-support-2026|Mata, Russell & Page, 2026]]). 2018년 7월 31일에 보낸 등록 알림은 처치 학생들이 8월 16일까지 등록할 가능성을 34퍼센트 포인트 높였고, 9월 15일까지는 2포인트만 높였습니다. Early Start 알림은 6월 7일까지 등록을 11포인트, 6월 22일까지는 20포인트 높였습니다. 수용성은 유지되어 연간 거부율이 4%를 넘지 않았습니다. Georgia State University의 사전 등록된 다중 학기 시험은 두 개의 대형 비동기 강좌(N = 1,568과 N = 915)의 학생들에게 주 2–3회의 맞춤 메시지를 보내 61%의 통제 집단에 비해 A나 B를 받을 확률을 4퍼센트 포인트 높였고, 각 강좌에서 DFW 비율을 약 3포인트 이동시켰습니다([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 

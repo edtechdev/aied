@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Educación especial
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-12-08T15:00:00-05:00"
+updated: "2026-12-10T17:49:46-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,9 +10,9 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 translation_of: concepts/special-education
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,7 @@ La educación especial es un ámbito en el que la capacidad de personalización 
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] parte de los materiales y no de la conversación: un modelo de visión-lenguaje lee fotografías de Shoebox Tasks —diseñadas de modo que el objetivo sea visible en los propios objetos— y las convierte en un plan que un humanoide Nao ejecuta o demuestra, informando de la precisión del plan en seis tareas y sin datos de estudiantado.
 
+- **La instrucción en estrategias se transfiere a pasajes escritos por el modelo.** Cuatro estudiantes de secundaria con discapacidad pasaron de alrededor del 28 por ciento a más del 98 por ciento en la identificación del tema y la citación de evidencia tras la instrucción SRSD, y su rendimiento en pasajes generados por IA igualó al obtenido en pasajes publicados ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue y Beach (2026)]]).
 - **La conducta desafiante es donde se detienen los [[benchmark|puntos de referencia]] de tutoría.** De 923 diálogos basados en casos extraídos de la literatura de educación especial y de psicología educativa, el mejor de 11 modelos satisfizo una intervención documentada en el 55,8% de los casos abiertos y en el 43,3% de los planes a largo plazo ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Implicaciones para el profesorado de educación especial

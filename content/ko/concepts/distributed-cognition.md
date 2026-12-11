@@ -1,13 +1,13 @@
 ---
 title: 분산 인지
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:15:26-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 분산 인지는 설계 렌즈이자 평가 렌즈를 모두 제공합니다. 설계를 위해서는 인간 학습자의 행위성, [[metacognition|메타인지]], 자기 조절을 보존하는(침식하지 않는) 방향으로 인지적 작업을 학습자와 AI 사이에 어떻게 배분할 것인지를 묻습니다. 평가를 위해서는 성공 지표를 다시 틀 짓습니다. "수행이 향상되었는가?"만 묻는 대신, DCog는 인지의 분배가 지속 가능한 학습, 인식론적 행위성, 교육적 정의를 뒷받침하는지를 묻습니다. 이것은 지식 기반의 [[ai-ed-evaluation|교육 분야 AI 개입 평가]]와 [[learning-theories|학습 이론]] 관심사와 연결되는 관점입니다.
 
-Fowlin et al. (2026)은 그 배분을 2단계 서열로 구현합니다. 먼저 AI 없이 핵심 역량을 쌓고, 이어서 AI를 학생이 비판적으로 평가하는 제안을 하는 인지적 동료로 도입하여, 자동화와 관련된 기술 퇴화(deskilling)를 막는 것입니다([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+Fowlin et al. (2026)은 그 배분을 2단계 서열로 구현합니다. 먼저 AI 없이 핵심 역량을 쌓고, 이어서 AI를 학생이 비판적으로 평가하는 제안을 하는 인지적 동료로 도입하여, 자동화와 관련된 기술 퇴화([[deskilling|deskilling]])를 막는 것입니다([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **내면화된 숙달 대 분산된 숙달.** Cognitive Commons 프레임워크([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]])는 개별 마음에 깊은 영역 지식을 둔 내면화된 숙달(Internalized Mastery)과 인간-AI 시스템을 조율하는 분산된 숙달(Distributed Mastery)을 구별하고, 후자가 "Validation Tether"을 통해 전자에 의존한다고 주장합니다. 분산/AI 시스템의 효과적인 감독은 그러한 시스템이 약화시킬 수 있는 내면화된 전문성을 전제한다는 것입니다. 이것은 DCog 설계 질문을 예리하게 합니다. 인지의 분배는 그것을 검증하는 전문성의 대가를 치러서는 안 됩니다.
 

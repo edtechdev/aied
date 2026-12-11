@@ -1,7 +1,7 @@
 ---
 title: "الفيديو في التعليم"
 created: "2026-10-12T20:10:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T22:20:00-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -9,7 +9,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -45,7 +45,7 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 - **الفيديو التعليمي المُولّد والمُخصّص بالذكاء الاصطناعي.** خيط محوري يسأل عما إذا كان الطلاب يقبلون الفيديو المُنتَج بالذكاء الاصطناعي وكيف يقارن بالمحتوى المُسجَّل بشريًا. فتفحص [[ai-generated-instructional-videos-computing-ed|استبيانات الطلاب في تعليم الحوسبة]] التصوّرات والتفضيلات للفيديو التعليمي المُولّد بالذكاء الاصطناعي. وفي نشر ميداني كبير، وجد [[personalized-ai-generated-videos-preference-2026|توملينسون وزملاؤه (2026)]] أن الطلاب فضّلوا الفيديوهات المُولّدة بالذكاء الاصطناعي *المُخصّصة* على المحاضرات البشرية المُسجَّلة غير المُخصّصة — تفضيل تغلّب فيه أثر التخصيص على القيمة الموضوعة على مُقدّم بشري. ويُظهر [[ai-video-dual-gatekeeping-2026|بحث البوّابة المزدوجة]] كيف يُنتج إشراف المعلّمين ("الحراسة") عبر مرحلتَي إنتاج فيديو الذكاء الاصطناعي مُخرَجًا أكثر تأسيسًا تربويًا، مرتبطًا بتصميم [[human-in-the-loop-ai|البشر في الحلقة]].
 - **توليد الفيديو التكيّفي والمنظّم.** يُقدّم [[courseblueprint-adaptive-video-generation|CourseBlueprint]] مسارًا منظّمًا يولّد فيديوًا تربويًا تكيفيًا مُؤسَّسًا على مجموعات المقرّر، مُظهرًا أن البنية التربوية الصريحة — لا [[ai-literacy|طلاقة الذكاء الاصطناعي]] فحسب — هي التي تقود فيديو الذكاء الاصطناعي الفعّال. ويطبّق [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] المنطق نفسه على مستوى المحاضرة كاملة: من 31 محاضرة دراسات عليا ولّد 209 فيديوهات لجماهير الرعاية الصحية والمالية والطاقة وجمهور عام، ووضع 25 خبيرًا مطابقًا للمجال يُقيّمون 92 منها 87% عند نقطة المنتصف أو فوقها المكتوبة كـ"جودة محاضرة MOOC قياسية" (متوسط 3.42 من 5)، بتكلفة API نحو 0.22 دولار للدقيقة — مع كون الصوت وتوقيت الشرائح والتخطيط العيوب المتكرّرة.
-- **حلقة تعلّم تتفوّق على تصيير أفضل.** يُخطّط [[pivot-generative-video-tutors-stem-2026|ما وزملاؤه (2026)]] كل فيديو كسلسلة مشاهد من الأهداف وتنشيط المتطلّبات السابقة والأمثلة المُحلولة ومجسّات التشخيص، مقترنةً باختبار يتجنّب أمثلة الفيديو ومعالجة لكل خيار خاطئ؛ فحكم 96.9% من 32 مدرّبًا أن الحلقة أكثر فعالية من فيديو قائم بذاته.
+- **حلقة تعلّم تتفوّق على تصيير أفضل.** يُخطّط [[pivot-generative-video-tutors-stem-2026|ما وزملاؤه (2026)]] كل فيديو كسلسلة مشاهد من الأهداف وتنشيط المتطلّبات السابقة و[[worked-examples|الأمثلة المُحلولة]] ومجسّات التشخيص، مقترنةً باختبار يتجنّب أمثلة الفيديو ومعالجة لكل خيار خاطئ؛ فحكم 96.9% من 32 مدرّبًا أن الحلقة أكثر فعالية من فيديو قائم بذاته.
 - **تحليلات تعلّم الفيديو والانتباه.** يكشف تجهيز الفيديو كيف ينخرط المتعلّمون. فيُصوّر [[engagement-assessment-video|تقييم الانخراط في تعلّم الفيديو]] و[[savvy-student-attention-video-learning|SAVVY]] انتباه الطلاب خلال التعلّم القائم على الفيديو، داعمين [[learning-analytics|تحليلات التعلّم]] و[[self-regulated-learning|التنظيم الذاتي]] والإنذار المبكر بالانفصال. ويُصمّم عمل التقسيم (مثل [[adhd-video-segmentation-computing-education|التقسيم الزماني للفيديو]]) الفيديو على الفروق الفردية.
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou وKang وNguyen (2026)]] يقترنان مرحلة نسخ بنموذج لغوي كبير متعدد الوسائط بمرحلة ترميز بنموذج لغوي نصي في GAIVA لإضفاء موثوقية بمستوى البشر على تحليل فيديو الصف. أنتجت مطالبات إسناد الأدوار أكثر النصوص توازناً (دقة M = 3.24، واكتمال M = 3.86)، وبلغ الترميز المزدوج للمقيّمين ICC من 0.89 إلى 0.99، ووصل ترميز GPT-4o القائم على النص إلى κ = 0.91 في التعاون المنسّق — فوق κ = 0.83 بين البشر.
 - **قراءة عصبية لترميز الفيديو.** كانت إعادات بناء إطارات الفيديو المشاهَدة من [[sensor-and-gaze-analytics|تخطيط الدماغ الكهربائي]] أكثر تشابهًا دلاليًا في الأسئلة المُجابة صوابًا (M = 71.43) منها في الخاطئة (M = 62.30, p < .001)، وكان الاختلال الزمني المنهجي — إعادات بناء تشبه إطارات سابقة — قابلًا للقياس كمقياس تشتّت مرتبط بالأداء ([[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]]).
@@ -62,6 +62,8 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 ## التصميم والأخلاقيات والقياس
 
 يقتضي إنتاج فيديو ذكاء اصطناعي فعّال بنية تربوية وإشرافًا بشريًا، ويُثير مخاوف متميّزة: قد يُحرّض مُقدّمو الذكاء الاصطناعي انزعاجًا أو عدم ثقة ("الوادي غير المألوف")؛ ويُخاطر الفيديو التوليدي بعدم دقة واقعية قد لا يكشفها المتعلّمون؛ ويتطلّب توسيع التخصيص جمع خصائص المتعلّمين أو استنتاجها، مع ما يرافقها من مخاوف [[privacy|خصوصية]] وتحيز و[[governance|حكومة]]؛ وتعترض مجموعة فرعية من المتعلّمين على التعليم المُولَّد بالذكاء الاصطناعي لأسباب مبدئية (الأثر البيئي، والعمل، والتشغيل الآلي، و[[academic-integrity|النزاهة الأكاديمية]]). والقياس في تغيّر كذلك — يستند كثير من الدليل إلى التفضيل المُعلَن والقيمة المُدرَكة بدلًا من نواتج التعلّم الموضوعية، لذا يجب قراءة بيانات التفضيل إلى جانب بيانات النواتج (القادمة في كثير من الأحيان).
+
+وقد تبدأ أداة موجّهة للمعلّمين أداةً موجّهة للطلاب وتتغيّر بحسب من اختبرها. فقد انطلق [[christensen-reveal-ai-educational-video-2026|Christensen وزملاؤه]] لبناء مُوصٍ يضع فيديوهات مختارة أمام التلاميذ، ثم نقلته ست مجموعات تركيز للمربّين ومجلس استشاري وجولتان من النماذج الأولية إلى بحث يوجّهه المعلّم مع نقاش للصف بأكمله. وقيّم المربّون أنفسهم درجات الجودة المُولَّدة للنظام دون حكم زميل، وهذا هو القيد الذي يرثه أي تصميم لتوصية الفيديوهات: فالمعلّم الذي يفحص مقطعًا يحتاج أن يعرف لماذا يناسب الدرس، وتقييم النموذج لا يوفّر ذلك السبب.
 
 ## إرشادات عملية
 

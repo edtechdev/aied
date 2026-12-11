@@ -1,9 +1,9 @@
 ---
 title: Declarații de utilizare și dezvăluire a IA
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:03:46-05:00"
 translation_of: "concepts/ai-use-disclosure"
-source_updated: "2026-12-03T02:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [academic-integrity]
@@ -15,7 +15,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -53,6 +53,7 @@ O altă axă provine din formarea profesorilor de limbi, unde întrebarea nu est
 
 ## Ce arată cercetarea
 
+- **Valoarea și subraportarea coexistă.** Într-un sondaj La Trobe, 64% din 50 de respondenți au văzut valoare în declararea folosirii IA și 60% din 55 au spus că îi îndeamnă la reflecție, însă 38% din 50 au recunoscut că o subraportează ([[ai-declarations-education-scoping-2026|Bellamy, Ross & Harris, 2026]]).
 - **Dezvăluirea este rară și determinată de anxietate.** În studii, majoritatea studenților nu își dezvăluie utilizarea IA instructorilor. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] au constatat că doar ~34% dintre studenții la economie au recunoscut utilizarea IA, iar dezvăluirea a fost și mai rară, determinată de „anxietatea legată de sancțiune”. [[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] au constatat că 66% dintre studenți nu au dezvăluit niciodată sau au dezvăluit rar, frica de sancțiune academică fiind motivul principal. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] a documentat **74% neconformare** cu o declarație obligatorie la [[business-education|Școala de Afaceri]] King’s.
 - **Politicile ambigue și punitive favorizează ascunderea.** Când politicile privind utilizarea IA sunt neclare, neaplicate sau interzic utilizarea, studenții ascund folosirea în loc să se angajeze. Politicile de tipul „utilizare limitată în anumite situații” prezic cel mai bine dezvăluirea; politicile de tipul „nu este permisă” sau „nu sunt la curent” prezic ascunderea. Se cer în mod repetat politici clare, consecvente și construite în colaborare.
 - **Obligația, nu doar sancțiunea.** Două reguli cu aceeași intenție separă dezvăluirea de ascundere: [[mehreen-genai-policy-wording-2026|Mehreen et al. (2026)]] au constatat că formularea în termeni de necinste se asocia cu ascunderea utilizării de către studenți, în timp ce responsabilizarea studenților pentru rezultate inexacte se asocia cu asumarea și transparența.

@@ -1,7 +1,7 @@
 ---
 title: Educação de graduação
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-15T06:35:59-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-15T06:35:59-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
 
-> **Síntese:** A educação de graduação é onde a IA encontra as maiores turmas e a [[assessment|avaliação]] mais padronizada: cursos introdutórios de primeiro e segundo ano em que um instrutor ensina várias centenas de estudantes segundo uma rubrica compartilhada. Os ensaios neste nível se dividem pelo design, não pelo modelo. Um tutor construído a partir da própria pedagogia de um curso superou a [[active-learning|aprendizagem ativa]] em sala de aula, enquanto um assistente de curso bem fundamentado, implantado sem integração instrucional, reduziu notas e participação. A evidência mais forte diz respeito a [[feedback|retroalimentação]] em escala, a [[help-seeking|busca de ajuda]] com [[scaffolding|andaimes]], a material de estudo verificado e a contato ativo que move prazos administrativos; a mais fraca diz respeito a afirmações de que um assistente geral eleva o que os estudantes conseguem fazer sem auxílio.
+> **Síntese:** A educação de graduação é onde a IA encontra as maiores turmas e a [[assessment|avaliação]] mais padronizada: cursos introdutórios de primeiro e segundo ano em que um instrutor ensina várias centenas de estudantes segundo uma [[rubrics|rubrica]] compartilhada. Os ensaios neste nível se dividem pelo design, não pelo modelo. Um tutor construído a partir da própria pedagogia de um curso superou a [[active-learning|aprendizagem ativa]] em sala de aula, enquanto um assistente de curso bem fundamentado, implantado sem integração instrucional, reduziu notas e participação. A evidência mais forte diz respeito a [[feedback|retroalimentação]] em escala, a [[help-seeking|busca de ajuda]] com [[scaffolding|andaimes]], a material de estudo verificado e a contato ativo que move prazos administrativos; a mais fraca diz respeito a afirmações de que um assistente geral eleva o que os estudantes conseguem fazer sem auxílio.
 
 ## Perguntas para refletir
 
@@ -111,7 +111,7 @@ Os estudantes de primeiro ano chegam com hábitos formados na escola e pouca bas
 
 ## Conexões
 
-A graduação se situa entre duas faixas estudadas com métodos diferentes. A [[secondary-education|educação secundária]] pressupõe frequência obrigatória, um adulto que media a ferramenta e a sala de aula como unidade de implantação. O ensino de graduação pressupõe aprendizes que definem seus próprios horários e trata o curso como unidade. O [[higher-ed|ensino superior]] é o quadro mais amplo — [[governance|governança]], [[educational-development|desenvolvimento docente]], compras e programas profissionais — e a maior parte da evidência sobre precisão de correção e [[educational-policy-ai|política institucional]] está ali. A [[graduate-education|pós-graduação]] desloca a unidade de trabalho dos cursos para a pesquisa supervisionada, onde a questão se torna o julgamento. Os [[education-levels|níveis educacionais]] apresentam o conjunto completo de faixas.
+A graduação se situa entre duas faixas estudadas com métodos diferentes. A [[secondary-education|educação secundária]] pressupõe frequência obrigatória, um adulto que media a ferramenta e a sala de aula como unidade de implantação. O ensino de graduação pressupõe aprendizes que definem seus próprios horários e trata o curso como unidade. O [[higher-ed|ensino superior]] é o quadro mais amplo — [[governance|governança]], [[educational-development|desenvolvimento docente]], compras e [[professions-education|programas profissionais]] — e a maior parte da evidência sobre precisão de correção e [[educational-policy-ai|política institucional]] está ali. A [[graduate-education|pós-graduação]] desloca a unidade de trabalho dos cursos para a pesquisa supervisionada, onde a questão se torna o julgamento. Os [[education-levels|níveis educacionais]] apresentam o conjunto completo de faixas.
 
 ## Implicações para a prática
 

@@ -8,7 +8,7 @@ pedagogy: [active-learning, collaborative-learning, experiential-learning, learn
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [community-of-inquiry, cognitive-psychology, active-learning, learning-by-teaching, scaffolding, self-regulated-learning, collaborative-learning, experiential-learning, project-based-learning, embodied-learning, learning-design, generative-ai, intelligent-tutoring, cognitive-offloading, agency, critical-thinking, ai-literacy, misconceptions, learning-theories, behaviorism, chemistry-education, theory-development-aied, productive-failure]
 connected_articles: [lee-learner-question-types-ai-education-2026, mishra-control-vs-agency-history-2025, code-to-learn-genai-artifact-construction-2026, ai-writes-code-student-writes-model-2026, ai-vocational-education-training-review, generative-refusal-ai-tools-for-thought, genai-mindtool-generative-learning, ai-agents-constructive-conflict-design-education-2026, hingle-collaborative-ai-literacy-2025, ai-internal-feedback-evaluative-judgments, icap-cognitive-engagement-llm-agents, conversational-ai-tutors-framework, embodied-inquiry-ai-facilitator-physics-2026, beyond-detection-authentic-assessment-ai-2025, teacher-ai-teaming-five-levels, learning-with-machines-toward-a-theory-of-epistemic-co-agency, ojeda-ramirez-community-based-ai-learning, vargas-ai-catalyst-situated-learning-2026, niari-ai-pedagogical-mediator-collaborative-learning, educational-robotics-pathways-2026, cogevolution-student-cognitive-evolution-agent-2026, synthetic-position-self-authorship-2026, stromberg-generative-ai-learning-penalty-secondary-2026]
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T22:35:52-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -126,4 +126,4 @@ updated: "2026-11-29T13:55:17-05:00"
 
 - **«Конструктивистское преподавание можно распознать по задаваемым вопросам.»** Классификатор DeBERTa **классифицировал фактологические вопросы-передачи знаний с точностью 96.67%, но вопросы-фасилитации лишь с 78.79%**, и **каждая модель путала две роли высшего порядка**. Конструкт, который значим больше всего, — тот, с которым автоматическое обнаружение справляется хуже всего.
 - **«Поверхностные признаки урока раскрывают его педагогику.»** Провал классификатора — не деталь реализации. Роли фасилитатора и конструктивиста — трудные случаи именно потому, что определяются тем, что преподаватель делает с мышлением учащегося, а это отношение не восстановимо из одного текста вопросов.
-- **«Конструктивизм означает, что преподаватель не объясняет.»** Теория помещает обучение в конструирование учащимся из опыта, что совместимо с прямым обучением. Трактовка этого как запрета на рассказ неверно читает и теорию, и свидетельства о проработанных примерах.
+- **«Конструктивизм означает, что преподаватель не объясняет.»** Теория помещает обучение в конструирование учащимся из опыта, что совместимо с прямым обучением. Трактовка этого как запрета на рассказ неверно читает и теорию, и свидетельства о [[worked-examples|проработанных примерах]].

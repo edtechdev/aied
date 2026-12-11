@@ -1,7 +1,7 @@
 ---
 title: न्यूरोडायवर्सिटी
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:42:10-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -53,6 +53,8 @@ AI के दौर में यह ढांचा एक नारे के 
 - **प्राथमिक कक्षाएँ वही संकेंद्रण दिखाती हैं।** न्यूरो-समावेशी प्राथमिक कक्षाओं के लिए EdTech की स्कोपिंग समीक्षा (3,340 रिकॉर्ड छाँटे गए, 93 अध्ययन) ने साक्ष्य को ऑटिस्टिक शिक्षार्थियों तथा व्यक्तिगत शैक्षणिक और संज्ञानात्मक सहायता पर केंद्रित पाया, जिसमें सामाजिक, संवादात्मक और सहकर्मी-अंतःक्रिया परिणाम उपेक्षित रहे और शैक्षणिक मूल्य मुख्य रूप से शोधकर्ताओं द्वारा वैध ठहराया गया, कक्षा-उपयोगकर्ताओं द्वारा नहीं ([[gibson-neuro-inclusive-edtech-scoping-2026|गिब्सन, टेर्वोला और गुडाकर (2026)]])।
 
 [[dabaghi-ai-dyslexia-education-review-2026|डिस्लेक्सिया के लिए AI पर अंतर्विषयीय समीक्षा (Dabaghi, D'Urso और Sciarrone, 2026)]] 2018–2024 के 72 अध्ययनों को कवर करती है और पाती है कि AI का उपयोग पहचान, सहायक सहयोग और [[personalized-learning|वैयक्तिकरण]] के लिए होता है, जिन धागे एकीकरण के बजाय समानांतर विकसित होते हैं, और यह क्षेत्र एकत्रित शैक्षणिक सिद्धांत से अधिक तकनीकी अवसर से चलित है। इसका पहचान-संबंधी शोध ([[sensor-and-gaze-analytics|EEG]], आई-ट्रैकिंग, [[machine-learning|मशीन लर्निंग]] मॉडल) प्रारंभिक हस्तक्षेप के लिए नैदानिक संभावनाएँ दिखाता है लेकिन अक्सर विशेष उपकरणों और नियंत्रित परिस्थितियों की आवश्यकता होती है, जो सामान्य कक्षाओं में उपयोग को सीमित करती है। यही व्यावहारिक परीक्षा है जिसमें यह पूरा धागा लगातार असफल हो रहा है: सहयोग को उस पाठ्यक्रम में ही जमा होना चाहिए जो छात्र असल में पढ़ रहा है।
+
+एक प्राथमिक अध्ययन उपयोग को बाद में सर्वेक्षित करने के बजाय उसे स्वयं देखता है। [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett और Compton (2027)]] ने 24 छात्रों — 12 न्यूरोडाइवर्जेंट और 12 न्यूरोटिपिकल — से Microsoft Copilot में स्रोतों का सारांश बनवाया और अपने ही सत्र का पुनःप्ले सुनाकर बतवाया। दोनों समूहों ने सारांश बनाए, स्रोत दिए, पुनर्वाक्यांकित किया और जाँचा; कारण अलग थे। न्यूरोडाइवर्जेंट प्रतिभागियों ने अपनी प्रसंस्करण-आवश्यकताएँ नामित कीं, ऊर्जा बचाने और कार्यकारी माँगों को संभालने के लिए उपकरण का उपयोग किया, उसे शैक्षणिक कार्य के लिए स्कैफ़ोल्डिंग बताया, और कुछ ने अंतःक्रिया को मानवीय बनाया, जबकि न्यूरोटिपिकल विवरण गति और सुविधा पर चले।
 
 ## कक्षा में ऑटिज़्म और ADHD
 
@@ -86,6 +88,8 @@ icipants डिज़ाइन (17 ADHD, 10 गैर-ADHD) में सभी 
 - **श्रेणी सीमाएँ अध्ययनों में भिन्न हैं,** इसलिए "एक ही" न्यूरोटाइप की अध्ययनों के बीच तुलना सीमित है — और मेटा-विश्लेषण में श्रेणियों के बीच के अंतर गैर-महत्वपूर्ण बताए गए हैं।
 - **क्षेत्र के अपने समीक्षाकार इसे तकनीक-चालित बताते हैं,**
 - **जनरेटिव AI उपयोग के लिए अब एक तुलनात्मक अध्ययन मौजूद है।** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji एट अल. (2026)]] ने न्यूरोविकासात्मक (न्यूरोडेवलपमेंटल) विकारों वाले और बिना वाले छात्रों सहित 477 जापानी विश्वविद्यालय और स्नातकोत्तर छात्रों का सर्वेक्षण किया और साप्ताहिक उपयोग, स्व-आकलित कौशल, अनुभूत लाभ या सहायता-आवश्यकताओं पर दोनों समूहों में कोई उल्लेखनीय अंतर नहीं पाया। केवल आवाज़ और छवि अंतःक्रियाएँ DD समूह में हल्का-सा अधिक रहीं, इसलिए ऊपर की एकल-समूह खाई के पास अब एक सीधा तुलनात्मक आधार है। जिसका अर्थ है कि हस्तक्षेप सबूत ठीक वहीं पतला है जहाँ डिज़ाइन मार्गदर्शन सबसे मज़बूत है।
+
+**शिक्षण-रुख ही डिज़ाइन-लक्ष्य हो सकता है।** 21 युवा वयस्कों के एक छोटे उपयोगकर्ता अध्ययन में, जिनमें 10 बौद्धिक और विकासात्मक अक्षमताओं वाले थे, पाया गया कि ND प्रतिभागियों ने LLM-संचालित रोबोट को सिखाने योग्य साथी माना, और NT प्रतिभागियों की तुलना में उसे अधिक प्रतिक्रिया तथा अधिक पर्यावरणीय मार्गदर्शन दिया ([[jin-neurodivergent-teachers-llm-robot-2026|Jin एट अल., 2026]])। अध्ययन कक्षा में नहीं, एक नकली घर में था, पर यह संकेत देता है कि न्यूरोडाइवर्जेंट शिक्षार्थियों के डिज़ाइन-ब्रीफ़ में केवल कार्य-समर्थन नहीं, एजेंसी भी शामिल होनी चाहिए।
 
 ## संबंध
 

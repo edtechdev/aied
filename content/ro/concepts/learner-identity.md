@@ -1,9 +1,9 @@
 ---
 title: "Identitatea învățăcelului"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:14:49-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -55,6 +55,7 @@ O condiție distinctă a autoratului, nu doar o amenințare la adresa lui: când
 ## Identitatea în cercetare
 
 - **Identitatea creativă:** **[[t2i-competence-paradox-2026|paradoxul competenței T2I]]** surprinde modul în care ușurința de utilizare poate submina identitatea bazată pe meșteșug a studenților la artă și design.
+- **Identitatea științifică este specifică domeniului — iar instrumentul însuși poate fi un recunoscător.** O revizuire sistematică a 19 studii empirice despre chatboți de IA în [[science-education|educația științifică]] a constatat că majoritatea designurilor vizau interesul studenților pentru știință, în timp ce modelul rafinat de identitate științifică al domeniului adaugă afectul epistemic disciplinar, competența în practicile științifice și recunoașterea ca „persoană de știință” din partea colegilor și a chatboților. Niciun studiu revizuit nu a antrenat un chatbot să îi recunoască pe studenți în acest fel, deși recunoașterea este componenta care face din instrument un participant la formarea identității, nu doar o sursă de conținut ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Autoratul simțit se poate decupla de originalitatea reală.** Studenții la design care construiau site-uri cu IA și-au evaluat autoratul ca ridicat (67/100, satisfacție 6.4/7, calitate percepută 6.1/7), dar acele evaluări nu urmăreau nimic măsurabil: designurile lor erau mai omogene decât fără IA, iar autoratul simțit a corelat cu originalitatea măsurată la r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Identitatea profesională:** mai multe studii tratează impactul IA asupra **identității profesionale** — de exemplu, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** susțin că absolvenții au nevoie de *capacități adaptive* ([[ai-literacy|alfabetizarea în IA]], [[distributed-cognition|cogniție distribuită]], [[metacognition|metacogniție]]) exact pentru a putea susține o identitate profesională viabilă într-un viitor integrat cu IA, în loc să fie definiți — sau definiți în afara — de instrumentele lor. Judecățile despre GenAI se pot împărți după contextul temporal, la fel ca după autorat: intervievații au judecat utilizarea IA nepotrivită pentru învățare, dar legitimă sau așteptată în munca profesională viitoare — „Ca student trebuie să învăț, ca profesionist trebuie să produc” ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Identitate post-umană și hibridă:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teoretizează **învățăcelul post-uman**, a cărui cogniție este cu adevărat hibridă și distribuită între sisteme [[biology-education|biologice]] și artificiale — o reîncadrare a formării identității înseși în era IA cognitive.

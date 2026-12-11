@@ -1,7 +1,7 @@
 ---
 title: "Đánh giá thực chất (Authentic Assessment)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-11-30T10:10:11-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -11,7 +11,7 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: "concepts/authentic-assessment"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:

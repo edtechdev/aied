@@ -1,7 +1,7 @@
 ---
 title: 探究学習
 created: "2026-10-10T22:38:10-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:53:51-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 
 **[[equity-in-ai-education|公平性]]と文脈。** 概念的な枠組みは、生成AIの共同設計と[[open-education|オープンな教育的実践]]を結びつけ、資源の乏しい文脈で探究主導のSTEAM教育を支えます。AIが生成した、[[multilingual-learning|多言語]]の、文脈的に即した[[simulation|シミュレーション]]を用います。
 
-**AIによる足場かけを施された証拠の比較。** [[ai-information-extraction-undergraduate-thesis-2026|Anら(2026)]]は、AIを活用した情報抽出システムが、学部生の文献レビューを要約から**証拠の組織化と比較**へと移行させるしかたを示しています——学生が孤立した読解から、研究に基づく学習と論文の完成を支える、研究横断的な比較と証拠に基づく正当化へと動くのです。これは[[generative-ai|AI]]が[[stem-education|STEM]]の学部生の研究において探究の過程をどう足場かけできるかを具体化しています。
+**AIによる足場かけを施された証拠の比較。** [[ai-information-extraction-undergraduate-thesis-2026|Anら(2026)]]は、AIを活用した情報抽出システムが、[[undergraduate-education|学部生]]の文献レビューを要約から**証拠の組織化と比較**へと移行させるしかたを示しています——学生が孤立した読解から、研究に基づく学習と論文の完成を支える、研究横断的な比較と証拠に基づく正当化へと動くのです。これは[[generative-ai|AI]]が[[stem-education|STEM]]の学部生の研究において探究の過程をどう足場かけできるかを具体化しています。
 
 ## なぜ探究学習がAIの統合にとって重要なのか
 
@@ -67,6 +67,8 @@ IBLの問い駆動で過程に焦点を当てた構造は、生産的なAI利用
 ### 生産的な失敗と探究
 
 [[productive-failure|生産的な失敗(PF)]]は探究学習の最も構造化された親戚です。学習者は直接的な指導の*前に*問題を探究し解決策を生成し、その後で統合します。両者は、学習者によって生成された試み(失敗したものも含む)が[[prior-knowledge|既存知識を活性化]]し、指導から学ぶ準備を整えるという前提を共有します。AI時代のPFの[[research-methods-aied|研究]]は、AIが探究を短絡させるのではなくどう足場かけるべきかを鋭くしています。[[kim-ai-productive-failure-adult-2026|Kimら(2026)]]は、問題の探究と解決策の生成を通じて苦闘を保つAIの設計原則を導き出しました。[[puech-pedagogical-steering-llm-productive-failure-2025|Puechら(2025)]]は、LLMチューターが答えを差し控え複数回の試みを促すよう操舵できることを示しました。[[lukesova-clue-before-correction-2026|clue-before-correction]]の課題は、学習者に推論を続けさせる、手がかりに基づく(直接的なものではない)足場かけの例です。これらは探究とPFを、AIが永続的な学びが形づくられる[[desirable-difficulties|生産的な苦闘]]を取り除いてはならないという、より広い要請につなげます。
+
+この小論は、[[productive-failure|生産的な失敗]]の順序が開いたままにしている区別を引きます。地図を差し控えることと、指導を差し控えることの間の区別です。Bauschardは初心者についてKirschner、Sweller、Clarkに譲ります——機械の化学の答えを判断する学生は、まず化学を教えられていなければならない——ので、探究が先送りするのは確立された知識ではありません。大人が差し控えるのは、受け継がれた前提という枠であり、その仕事がどれほどの価値を持つかについての予測を含みます。一方、問いを試みるのに必要な知識は、そのまま教えられます。地図を差し控えることは、教える量を減らす決定ではなく、どの枠を取り除くかについての決定になるのです（[[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard（2026年）]]）。
 
 屋外の野外の場面では、同じ要請が空間的になります。生成AIは、学習者が証拠に出会う*前に*、彼らが気づくことを先に構造化しうるので、生成された説明を観察と最初の解釈が記録されるまで差し控える「野外優先」の順序が探究を守ります([[geoscience-field-learning-genai-2026|Choi, 2026]]))。
 

@@ -14,9 +14,9 @@ confidence: medium
 connected_resources: [public-ai-libraries]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Perpustakaan membawa instruksi AI sebelum mereka memiliki [[curriculum-design|ku
 Kapasitas staf adalah kendala yang berulang dalam pekerjaan survei: 412 pustakawan akademik di 38 institusi Nigeria diteliti strategi [[student-engagement|keterlibatan]] siswa mereka dalam literasi informasi dan instruksi AI, dan pengembangan staf berulang di seluruh tinjauan sebagai intervensi yang diminta perpustakaan ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). Pertanyaan operasionalnya bukan apakah akan melatih staf, melainkan apakah pelatihan itu terikat pada sebuah layanan yang telah diputuskan perpustakaan untuk dijalankan.
 
 Kepegawaian adalah tempat tinjauan-tinjauan itu berbeda dengan narasi penggantian. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole dan Osuagwu (2026)]] menjalankan pencarian PRISMA yang menyempitkan 1.684 rekaman menjadi 42 studi dan menemukan transformasi peran alih-alih penggantian: pos pustakawan AI khusus, tugas AI yang diserap ke dalam pekerjaan rujukan, instruksi, metadata, dan manajemen, serta lima kluster kompetensi yang berulang yang dipimpin oleh literasi AI dan [[statistics-and-data-science-education|literasi data]] serta [[critical-thinking|evaluasi kritis]] atas keluaran mesin. Temuan pelatihan mereka adalah yang praktis — literatur mengharapkan [[professional-training|pelatihan ulang keterampilan]] sementara melaporkan sedikit dukungan terstruktur untuk itu.
+
+Literatur itu menghitung pelatihan ulang sebagai tersedia atau tidak ada; satu komentar satu-institusi bertanya siapa yang ada di dalamnya. Murph berargumen bahwa program bagi staf perpustakaan berarti administrator dan [[librarians|pustakawan]], sementara staf pendukung dan pegawai mahasiswa program kerja yang menangani banyak pekerjaan yang kini dijangkau alat itu dibiarkan di luar — mahasiswa yang berstatus karyawan di bawah Fair Labor Standards Act 1938 yang diamendemen dan yang jam kerjanya berupah rendah menjadi sandaran perpustakaan. Penyelia yang meminta mereka yang paling tidak mampu menolak untuk mencoba alat AI mengubah adopsi menjadi uji coba pada orang-orang dengan kedudukan paling lemah, yang menjadikan kesenjangan pelatihan sebagai pertanyaan tentang siapa yang dihitung sebagai staf sebelum menjadi pertanyaan tentang jam kerja ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Akses publik sebagai pertanyaan AI
 

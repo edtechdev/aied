@@ -13,7 +13,7 @@ connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, 
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
 connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T21:51:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -96,6 +96,8 @@ Badania nad płcią dzielą się tu na to, czy narzędzia traktują uczących si
 
 Semestr aktywności dotyczących kompetencji w zakresie SI o niskiej stawce może przesunąć pewność siebie różnie w różnych grupach. [[petricini-ai-literacy-communication-equity-2026|Petricini i Cruz (2026)]] włączyli dziesięć aktywności między 2. a 11. tygodniem asynchronicznego kursu wystąpień publicznych i przeanalizowali 133 użyteczne odpowiedzi od 200 zapisanych studentów; postrzegane kompetencje spadły ogólnie, z 5.63 do 5.12 w skali 1–7, a spadek był nierówny. Studenci identyfikujący się jako kobiety zgłosili istotne spadki od pomiaru początkowego do końcowego w dwóch pozycjach dotyczących kompetencji, podczas gdy studenci identyfikujący się jako mężczyźni spadli w jednej i zyskali w ocenie wartości kursu, a oni sami ocenili się wyżej w pomiarze końcowym pod względem korzystania z dowolnego nowego narzędzia na kursie (p = .02). Ta sama interwencja dała studentom identyfikującym się jako biali istotny spadek we wszystkich trzech pozycjach dotyczących presji i napięcia, w tym w obawie o wyniki z 2.67 do 1.90, podczas gdy studenci innych tożsamości rasowych, etnicznych lub dziedzictwa kulturowego nie wykazali istotnej zmiany w żadnej z nich.
 
+- **Informacja zwrotna ustawia piszącego, nie tylko tekst.** Audyt na poziomie fragmentów 250 368 par fragmentów informacji zwrotnej ([[gender-agentic-writer-llm-feedback-2026|Du i Cukurova, 2026]]) wykazał, że profil żeński otrzymywał więcej osądu na poziomie zadania i mniej wskazówek na poziomie procesu od GPT-4o-mini, co jest przesunięciem niewidocznym w wynikach całych odpowiedzi, a które odwróciło się, gdy moduł informacji zwrotnej był stały.
+
 ## Rasa, pochodzenie etniczne i uczniowie z grup mniejszościowych
 
 Ten nurt jest mały pod względem liczby artykułów, a mocny w mechanizmie, ponieważ dowody dotyczą tego, co SI robi *z* atrybutem demograficznym, gdy już go ma.
@@ -117,7 +119,9 @@ Ten nurt jest mały pod względem liczby artykułów, a mocny w mechanizmie, pon
 
 Zaplecze dyscyplinowe to kolejna oś zróżnicowania: to samo narzędzie może rozkładać swoją korzyść nierówno między dziedzinami, a nie między grupami demograficznymi uczniów.
 
-- **Narzędzie może angażować jedną dyscyplinę i wygaszać zaangażowanie w innej.** W dwutygodniowym eksperymencie quasi-eksperymentalnym ze 130 studentami w zespołach mieszanych dyscyplinarnie [[generative-ai|ChatGPT]] podniósł fizyczne [[student-engagement|zaangażowanie]] studentów kierunków STEM i obniżył je u studentów kierunków innych niż STEM (Q = 9.87, p < .05), a notatki pisane bez ChatGPT uzyskały wyższe wyniki w różnorodności i integracji idei dyscyplinowych ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+- **Narzędzie może angażować jedną dyscyplinę i wygaszać zaangażowanie w innej.** W dwutygodniowym eksperymencie quasi-eksperymentalnym ze 130 [[undergraduate-education|studentami studiów licencjackich]] w zespołach mieszanych dyscyplinarnie [[generative-ai|ChatGPT]] podniósł fizyczne [[student-engagement|zaangażowanie]] studentów kierunków STEM i obniżył je u studentów kierunków innych niż STEM (Q = 9.87, p < .05), a notatki pisane bez ChatGPT uzyskały wyższe wyniki w różnorodności i integracji idei dyscyplinowych ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
+
+- **Tor akademicki, nie zdolność.** W próbie 1 025 uczniów szkół [[secondary-education|średnich]] z trzech torów ścieżka od postaw wobec SI do postrzeganej kompetencji była najsilniejsza w naukach społecznych (β = 0.611, 95% CI 0.518 do 0.697, R² = 0.374) i najsłabsza w technologii (β = 0.463, 95% CI 0.358 do 0.644, R² = 0.214). Nauki przyrodnicze ogólne leżały między nimi (β = 0.488, 95% CI 0.410 do 0.564, R² = 0.238). Istotna była tylko różnica nauki społeczne–nauki przyrodnicze ogólne (0.123, p = 0.041); autorzy odczytują ten porządek jako ekspozycję programową, a nie zdolność ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana i in. (2027)]]).
 
 ## Gdzie brakuje dowodów
 

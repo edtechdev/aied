@@ -1,14 +1,14 @@
 ---
 title: التعليم الثانوي
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-22T17:00:00-05:00"
+updated: "2026-12-10T20:56:05-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 يتبع التبنّي النية؛ ويعمل القلق بعدها. وجد [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang وAn (2026)]] أن [[anxiety-and-stress|قلق الذكاء الاصطناعي]] غير مرتبط بالنية (β = 0.056, p = 0.123) لكنه سلبي لكل السلوكيات الثلاثة، أقواها تطبيق المخرج (β = −0.247)، في نموذج تقدّم فيه المنفعة وتفوّقت فيه توقعات البالغين على القدرة. والقياس أيضًا من درجة أولية: أبقى [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi وTaibi (2026)]] ثلاثة عوامل من مقياس مواقف من 19 بندًا على 93 طالبًا، بلا نموذج تأكيدي.
 
 ولهذا يصبح سؤال التقويم هو ما الذي يصدّقه منتج مكتمل. وجد [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta وآخرون (2026)]] أن التعلّم المتصور شبه غير مرتبط بمؤشر انخراط للقراءة والتعديل والإضافة إلى المخرج (ارتباط مجمّع 0.052)، واستعرض [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] ارتباطات المعدل التراكمي 0.31 في الكتابة و0.18 في الرياضيات التي هي في الغالب مقارنات بين مستخدمين وغير مستخدمين. اجمع المطالبة واستجابة المسوّدة والمراجعات، وصحّح العملية لا الصفحة.
+
+**الاستخدام يُبنى بالتفريغ لا بنيّة التبنّي.** في مسح لـ3,415 طالبًا في المرحلة الثانوية، ارتبط التفريغ المعرفي بأقوى الارتباطات بإنشاء المحتوى وحلّ المشكلات (β = 0.615)، والإنتاج الإبداعي (β = 0.412)، وصياغة المطالبات (β = 0.407)، بينما ارتبطت معرفة الذكاء الاصطناعي التوليدي التشغيلية بأقوى ارتباط بالتقويم النقدي (β = 0.340). وفسّر النموذج 37.9% من تباين إنشاء المحتوى و17.9% من تباين التقويم النقدي، ويعامل المؤلفون المسارات مواصفات اتجاهية لا آثارًا سببية ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
 ## المدرسة الإعدادية والمراهقة المبكرة
 

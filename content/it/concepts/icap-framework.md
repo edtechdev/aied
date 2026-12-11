@@ -8,8 +8,8 @@ pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learni
 technology: [educational-nlp, learning-analytics]
 confidence: high
 translation_of: concepts/icap-framework
-updated: "2026-11-29T13:23:43-05:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T18:25:54-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Sebbene ICAP descriva una gerarchia, lo spostamento più consequenziale per l'ap
 
 La parte "guadagni maggiori" di quell'affermazione è un'inferenza dal framework, non un confronto eseguito dalla rassegna. La revisione di nove studi che la sostiene (2015–2023) conta quante volte gli interventi *includevano* ciascuna modalità (9 passiva, 5 attiva, 7 costruttiva, 8 interattiva), non riporta alcuna dimensione dell'effetto per modalità, e nota che nessuno studio incluso si basava su una sola modalità, quindi nulla in essa isola il salto Attivo→Costruttivo ([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]). L'ordinamento è di Chi; ciò che la revisione aggiunge è che i professionisti combinano le modalità anziché sceglierne una.
 
+Uno studio di 24 settimane su 347 candidati IELTS su una piattaforma di scrittura GenAI ha codificato 2.077 episodi di revisione del feedback e ha trovato una soglia in cui la gerarchia predice un gradiente. La modalità passiva era quella modale al 48,68% e l'interattiva la più rara al 4,62%, eppure i profili che contenevano una costruzione generata da chi apprende crescevano di 0,107 punti di band a settimana contro 0,02 del riferimento dominato dalla passività, mentre l'Alta Interattività (0,152) e l'Attivo-Costruttivo (0,131) erano statisticamente indistinguibili (Δ = 0,021, p aggiustato con Holm = ,85). Oltre il Costruttivo la modalità smetteva di predire la crescita: ciò che separava i profili era chi produceva il nuovo argomento ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
+
 ### ICAP come segnale di impalcatura adattiva negli ITS
 
 Le modalità di ICAP possono essere operazionalizzate come *stati obiettivo* tra cui un [[intelligent-tutoring|tutor adattivo]] sceglie per fornire impalcatura al coinvolgimento cognitivo sulla base di un [[student-modeling|modello dello studente]] in evoluzione. In un ITS logico, [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al.]] sceglievano dinamicamente tra una modalità *Attiva* di esempi svolti "Guidati" e una modalità *Costruttiva* di esempi "Errati". Confrontando il Bayesian Knowledge Tracing (BKT) con il Deep [[reinforcement-learning|Reinforcement Learning]] (DRL) e una linea di base non adattiva su 113 studenti, entrambe le politiche adattive miglioravano la prestazione al post-test — ma in modo differenziato: il BKT dava i guadagni maggiori agli studenti con conoscenze pregresse basse (aiutandoli a recuperare), mentre il DRL produceva i punteggi post-test più alti tra gli studenti con conoscenze pregresse alte. Questa è una dimostrazione concreta del fatto che *personalizzare* efficacemente la modalità ICAP di un tutor intelligente dipende dalla modellazione della conoscenza attuale dello studente — e che nessuna singola modalità o metodo adattivo si adatta a ogni studente. Questo collega la gerarchia ICAP direttamente alla progettazione dell'[[adaptive-learning|apprendimento adattivo]] e del [[knowledge-tracing|knowledge tracing]].
@@ -90,6 +92,12 @@ Oltre a selezionare le modalità del compito, ICAP è stato incorporato direttam
 ### ICAP come ancoraggio della valutazione dell'interazione riflessiva con la GenAI
 
 L'enfasi di ICAP sul coinvolgimento generativo e a livello di processo è stata adottata dai framework di valutazione che valutano *come* gli studenti imparano con l'IA generativa. [[assessing-student-drive-framework-2025|Il framework DRIVE]] allinea esplicitamente il suo costrutto centrale — l'interazione riflessiva profonda con l'output della GenAI — al tipo di coinvolgimento generativo che ICAP identifica come conducente a un apprendimento più profondo, e lo usa per distinguere il consumo superficiale dalla rielaborazione laboriosa e riflessiva dei contenuti generati dall'IA. Questo posiziona ICAP come ancoraggio teorico per progettare e misurare interazioni di apprendimento significative con la [[generative-ai|GenAI]] piuttosto che limitarsi a tracciare l'uso.
+
+### ICAP come menù ordinato di opzioni didattiche
+
+ICAP può anche ordinare l'*istruzione* anziché l'attività di apprendimento. In una sperimentazione randomizzata di un semestre in un corso di programmazione del primo anno, quattro approcci per insegnare il prompting GenAI orientato all'apprendimento sono stati costruiti a livelli ICAP ascendenti: un promemoria passivo di due frasi, letture passive di scenari con [[worked-examples|esempi svolti]], selezione attiva di ciascun componente del prompt tra tre opzioni, e scrittura costruttiva seleziona-poi-scrivi con feedback automatizzato. I 1.024 studenti distribuiti tra essi mostravano guadagni immediati di qualità del prompt che crescevano monotonicamente con il livello progettato, da 8 punti percentuali dopo il promemoria a 39, 45 e 51. Lo stesso ordinamento reggeva a un post-test di fine semestre sei settimane dopo (6, 15, 17 e 24 punti) ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Le condizioni 3 e 4 non differivano, quindi il passo costruttivo comprava durabilità anziché un guadagno immediato maggiore.
+
+Gli autori sono cauti con l'inferenza, e la cautela è la parte utile. Le condizioni differivano anche per durata, da una mediana di 0,89 a 36,92 minuti, e per quanto del framework a sei componenti gli studenti vedessero; controllare per il tempo sul compito lasciava le differenze essenzialmente invariate e il tempo non prediceva i guadagni ritardati, ma non è stato raccolto alcun controllo diretto della manipolazione. Le quattro condizioni vanno quindi lette come opzioni didattiche complete a costi realistici — la scelta che un docente affronta davvero — anziché come quattro livelli isolati di un'unica variabile psicologica. È un'affermazione più stretta dell'ipotesi di ordinamento di ICAP e più utilizzabile.
 
 ## Implicazioni per la progettazione e la ricerca
 

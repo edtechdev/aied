@@ -10,9 +10,9 @@ connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cog
 connected_notebooks:
 connected_videos: [why-students-use-ai]
 
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 translation_of: "concepts/executive-function"
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -75,11 +75,15 @@ Studi [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder dan Stratchan]] atas 4
 
 Hasil itu mengingatkan agar tidak memperlakukan fungsi eksekutif sebagai satu hal. Peralihan tugas memprediksi kinerja dalam situasi sosial yang menuntut. Inhibisi dan regulasi yang dilaporkan sendiri tidak. Sampelnya kecil dan analisis tingkat memadatkan tiga level, jadi ini adalah sinyal, bukan efek yang sudah mapan.
 
+Anak-anak dan orang dewasa yang diberi tugas ChatGPT yang identik berbeda dalam cara jaringan kendali mereka dilibatkan — kopling frontoparietal–salience lebih kuat pada orang dewasa dan hanya di sana mengikuti kreativitas, meskipun kreativitas yang diukur di luar pemindai serupa pada kedua kelompok ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus dkk. (2026)]]). Skor tugas dapat berada pada tingkat yang sama lintas usia sementara mesin eksekutif di belakangnya masih tersusun.
+
 ## Dukungan, akomodasi, dan bingkai etis
 
 Tinjauan [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh, dan Natoli]] atas 28 studi tentang AI untuk mahasiswa penyandang ADHD memperlakukan teknologi itu sebagai kesenjangan dukungan, bukan diagnostik. Alatnya berkisar dari pengklasifikasi yang dapat dijelaskan hingga perencana adaptif dan agen konversasional. Tinjauan itu melaporkan janji dan sebuah batas: model pupillometri mencapai AUROC 0,856, sementara pengklasifikasi SVM mencapai akurasi 66,1% hingga 68,8%, di bawah apa yang dibutuhkan penggunaan klinis.
 
-Pembahasan etis mereka merumut ke luar ADHD. Akomodasi, privasi, persetujuan, dan ketergantungan berlebih termasuk dalam pertanyaan yang sama. Alat yang mengkompensasi dengan baik dapat menghapus latihan yang sebenarnya akan membangun kapasitas itu, dan pembelajar yang paling tidak mampu menilai pertukaran itu justru sering kali yang paling membutuhkan kompensasi. Itu adalah argumen untuk memasangkan dukungan dengan pekerjaan tanpa bantuan secara berkala, bukan untuk menahan dukungan.
+Pembahasan etis mereka meluas ke luar ADHD. Akomodasi, privasi, persetujuan, dan ketergantungan berlebih termasuk dalam pertanyaan yang sama. Alat yang mengkompensasi dengan baik dapat menghapus latihan yang sebenarnya akan membangun kapasitas itu, dan pembelajar yang paling tidak mampu menilai pertukaran itu justru sering kali yang paling membutuhkan kompensasi. Itu adalah argumen untuk memasangkan dukungan dengan pekerjaan tanpa bantuan secara berkala, bukan untuk menahan dukungan.
+
+Kerangka akomodasi jarang menjangkau antarmuka, padahal antarmukalah yang menetapkan tuntutannya. Mahasiswa neurodivergen yang meringkas di Copilot menggambarkan sesi panjang sebagai "mimpi buruk yang bergulir" dan kehilangan jejak tentang apa yang dimuat setiap utas percakapan, gesekan yang mereka sebut sebagai kegagalan desain yang merugikan mereka alih-alih sebagai defisit pribadi ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett dan Compton (2027)]]). Mempertahankan posisi seseorang di antara utas adalah kerja memori kerja, dan antarmuka yang menyerahkannya kepada pembelajar membebankan arsitektur platform kepadanya.
 
 ## Ke mana konstruk ini menuju
 

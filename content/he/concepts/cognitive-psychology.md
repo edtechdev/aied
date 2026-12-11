@@ -6,8 +6,8 @@ pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-23T13:45:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
+updated: "2026-12-10T18:10:11-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -23,8 +23,8 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -67,6 +67,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 עומס עקב אחרי איך המאמץ אורגן, לא אחרי כמה ממנו הוצא: בקרב 67 מורים טרום-שירות שעיצבו תכניות שיעור עם GenAI, הקבוצה באיכות גבוהה יותר לא נבדלה במאמץ המדווח (2.85 לעומת 3.26) אך דיווחה על דרישה מנטלית נמוכה יותר (3.09 לעומת 4.03) ועל תסכול נמוך יותר (2.12 לעומת 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 תיאוריית הלמידה המולטימדיה הקוגניטיבית של מייר (CTML) מיישמת את אותן הנחות זיכרון-עבודה על החומרים עצמם, והמרשמים שלה יוצאים דופן בקונקרטיותם: לומדים מצליחים יותר ממילים ותמונות יחד מאשר ממילים בלבד, כאשר חומר חיצוני מוחרג, כאשר שיעור מפולח וקצוב-על-ידי-משתמש ולא מוצג כיחידה מתמשכת אחת, כאשר מילים ותמונות תואמות מופיעות בסמוך ובאותו זמן, וכאשר קרייה שיחתית ובקול אנושי ידידותי ולא פורמלי או מיוצר-מכונה.
+
+### קשב: נמדד כל העת, מוגדר לעתים רחוקות
+
+קוגניטיביזם שם את הקשב בין התהליכים המרכזיים שלו ואז השאיר את המונח רופף, וספרות החינוך מבוססת-הבינה-המלאכותית נשאה את הרופפות הזו הלאה. במחקרים כאן הוא מציין שלושה דברים שונים: לאן המבט מופנה, האם התודעה נשארת במשימה, וכמה מאמץ של שליטה המשימה מגייסת. לכל אחד מדד משלו, והעירבוב ביניהם הוא הסיבה שנתוני דיוק עוברים רע בין מאמרים.
+
+זיהוי נדידת מחשבות מראה את המחיר של הרופפות הזו. בודונהלי ועמיתיו סקרו 60 מחקרים, ואז הריצו מחדש 14 מערכי נתונים תחת פרוטוקול אחד שאינו תלוי באדם: ה-AUC הממוצע ירד מ-87.6% כפי שדווח ל-59.1% ברגע שהמודל נבחן על לומדים שלא נראו ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). כל מודאליות נשארה מעל לניחוש, ואף אחת לא עברה אותו בהרבה, וזה המצב הכנה של הידע לחישה של קשב ב[[sensor-and-gaze-analytics|כיתות]].
+
+קשב הוא גם תוצאה שאימוץ AI מואשם בהרס שלה, והראיות מתפצלות לפי מנגנון. בקרב 530 סטודנטים בקולג', האסטרטגיות שהתרחשו לצד הסחה דיגיטלית נמוכה היו אסטרטגיות של ויסות עצמי — הצבת יעדים, ארגון הסביבה, ניהול זמן — ולא כוח רצון ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). שלושה-עשר ילדים בני שש עד שבע ושישה-עשר מבוגרים ניהלו את אותה שיחה בת חמש דקות עם ChatGPT בסורק; אצל מבוגרים נמצא חיבור חזק יותר בתוך-הרשת בקדם-מצחי (F(1,27) = 8.77, P = 0.006) וברשת הבולטות (F(1,27) = 5.65, P = 0.025), ואצל הילדים לא ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). זה הבדל התפתחותי קטן במשימה אחת, לא פסק דין על טווחי קשב.
+
+לפרקטיקה, ההבחנה חשובה: כלי שמדווח "קשב" מדווח בדרך כלל מבט או מסווג חוסר-משימה, ושניהם אינם מתירים את הטענה שהלומד מעורב או לומד. ראו [[student-engagement|מעורבות סטודנטים]] לצד של התוצאה.
 
 ### קוגניטיביזם לעומת ביהביוריזם וקונסטרוקטיביזם
 

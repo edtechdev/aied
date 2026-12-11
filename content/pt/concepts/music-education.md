@@ -1,7 +1,7 @@
 ---
 title: Educação musical
 created: "2026-11-16T20:55:00-05:00"
-updated: "2026-11-16T20:55:00-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,9 @@ Sistemas adaptativos prometem o ciclo que a prática individual não consegue fo
 
 ## Engajamento, motivação e sala de aula
 
-Os estudos em sala de aula se concentram em motivação, e não em desempenho. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang e Tang (2026)]] pesquisaram 850 estudantes de graduação em música de quatro universidades chinesas cinco vezes ao longo de um semestre e modelaram engajamento em sala de aula, flow e inteligência emocional musical autopercebida como processos paralelos de crescimento, o que é o design mais forte do conjunto e ainda assim autorrelato. [[chatgpt-music-education-junior-high-2026|Weng e Chiang (2026)]] perguntaram a 508 estudantes dos anos finais do ensino fundamental de Taiwan o que moldava sua atitude em relação ao ChatGPT para aprender letras de música, unindo Sense, Feel, Think, Act e Relate do marketing experiencial ao [[technology-acceptance-model|modelo de aceitação de tecnologia]]. [[middle-school-genai-steam-interactions-2026|Zhao e Li (2026)]] observaram doze estudantes do 8º ano em seis grupos colaborativos ao longo de dois módulos STEAM, um de matemática e engenharia, outro de matemática e música, com a menor amostra e a única observação direta de uso.
+Os estudos em sala de aula se concentram em motivação, e não em desempenho. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang e Tang (2026)]] pesquisaram 850 [[undergraduate-education|estudantes de graduação]] em música de quatro universidades chinesas cinco vezes ao longo de um semestre e modelaram engajamento em sala de aula, flow e inteligência emocional musical autopercebida como processos paralelos de crescimento, o que é o design mais forte do conjunto e ainda assim autorrelato. [[chatgpt-music-education-junior-high-2026|Weng e Chiang (2026)]] perguntaram a 508 estudantes dos anos finais do ensino fundamental de Taiwan o que moldava sua atitude em relação ao ChatGPT para aprender letras de música, unindo Sense, Feel, Think, Act e Relate do marketing experiencial ao [[technology-acceptance-model|modelo de aceitação de tecnologia]]. [[middle-school-genai-steam-interactions-2026|Zhao e Li (2026)]] observaram doze estudantes do 8º ano em seis grupos colaborativos ao longo de dois módulos STEAM, um de matemática e engenharia, outro de matemática e música, com a menor amostra e a única observação direta de uso.
+
+**A base de evidência é menor e mais estreita do que o volume de afirmações sugere.** Uma revisão sistemática do campo manteve dez estudos empíricos publicados entre 2020 e 2025, nove avaliados como altos no MMAT, concentrados em universidades chinesas e divididos entre duas questões raramente feitas juntas: se a IA muda a aprendizagem e se os estudantes a aceitam ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Quase todo desfecho é autorrelatado, e a conclusão da revisão é condicional: ganhos aparecem onde a ferramenta é combinada com uma tarefa que precisa dela. A aceitação girou em torno de autoeficácia e prontidão, e não de benefício medido.
 
 ## Implicações para educadores musicais
 

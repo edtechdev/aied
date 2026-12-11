@@ -1,7 +1,7 @@
 ---
 title: 教育における AI への批判
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 
 第三の群れは、注意を道具そのものから、それを取り巻くインフラへと移します。Watson、Morgner、Brezovec は生成 AI を意味を媒介するインフラとして扱い、そのメカニズムを*意味転導（semantic transduction）*——教育的要求、すなわちプロンプト、ブリーフ、[[rubrics|ルーブリック]]、試験問題、ジャンル、あるいは政策を、伝達上もっともらしい形式へと再フォーマットすること——と名づけます（[[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner and Brezovec, 2026]]）。転導は選択的であるため、何かを取り込むことも、排除することもあります。三つの場が繰り返し現れます。アクセスと能力の格差、「よい回答」や「よい学生」がどのような声をもつかというテンプレートを通じた誤認、そして教育学が何を意味すると理解されるかという規範的なずれです。排除は、禁止というよりしばしば挟撃です。機関は、ペース、仕上げ、慣用的な流暢さについての期待を高めると同時に、真正性のレジームを締めつけるのです。
 
+この批判には、上の一覧が省いている物質的な対象があります。自分たちの学びの場で何が争点になっているかを尋ねられた、英国の三つの拠点にわたる 22 人の若者たちは、システムが消費するエネルギーとデータ、訓練における創造的著作物の無断使用、そして仕事と創造的な未来の喪失を挙げました。彼らはこの三つすべてを[[sustainability|外部性]]ではなく教育上のコストとして扱い、「透明性、自分たちが何を使っているのかの完全な理解」を求めました。彼らはツールが加える労働も数え上げています。出力がどこから来たのかを突き止め、望むものを引き出すためにどうプロンプトすればよいかを探る時間を、効率という約束と引き比べているのです。標的はシステムの入力であって、その教育学だけではありません（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]）。
+
 ## 設計の根拠を証拠から読み解く
 
 こうした概念的な批判に対する実証的な対応物は、タイトルと抄録から 23 の次元でコード化された、教育におけるエージェンティックAI に関する 170 本の論文の系統的レビューです（[[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al., 2026]]）。その批判側の知見は、文書化された必要性ではなく技術的な能力から構築する分野を描き出しています。論文のほぼ半数は、AI の能力を活用すること（49.4%）やエンゲージメントを高めること（47.6%）で開発を正当化しており、公平性が現れるのはわずか 9.4% です。理論はほとんど欠けています。90.0% は学習理論を一切扱っていません。
@@ -94,7 +96,7 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 - **おもに非経験的です。** 批判は首尾一貫していても、教師や学生が実際にどのように振る舞うかについては誤りうます。
 - **対称的な誤りの危険があります。** すべての AI 利用を虚偽意識として扱うことは、すべての採用を進歩として扱うのと同じくらい粗雑です。
 - **大部分がグローバル・ノースで書かれています。** インフラと転導の批判が部分的な例外であり、その証拠基盤は均一ではありません。
-- **実践者に月曜日に何をすべきかは示しません。** その価値は、チェックリストにあるのではなく、問いを問いうるものにするところにあります。
+- **実践のプログラムを与えるわけではありません。** 実践について従うのは、批判者が処方する手順や、彼らが推奨するであろうチェックリストではなく、自らの状況に照らして下す判断です。
 
 ## よくある誤解
 

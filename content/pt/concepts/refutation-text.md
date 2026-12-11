@@ -36,12 +36,12 @@ connected_articles: [ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, ak
 
 ## Perguntas para refletir
 
-- Você já \"corrigiu\" a ideia errada de um estudante simplesmente apresentando a resposta certa, só para ver o equívoco ressurgir mais tarde? A crença sobrevive porque é ativamente sustentada, e não porque faltava informação. O que isso reenquadra sobre por que sua correção falhou?
+- Você já "corrigiu" a ideia errada de um estudante simplesmente apresentando a resposta certa, só para ver o equívoco ressurgir mais tarde? A crença sobrevive porque é ativamente sustentada, e não porque faltava informação. O que isso reenquadra sobre por que sua correção falhou?
 - Um texto de refutação declara o equívoco explicitamente, o refuta e oferece a concepção correta — diferentemente de um texto expositivo padrão, que apenas apresenta a verdade. Por que nomear a ideia errada em voz alta ajudaria a mudá-la, quando ensinar apenas a ideia certa aparentemente não ajuda?
-- A pesquisa é mista sobre se o diálogo personalizado por IA supera o texto de refutação estático: em um estudo, o diálogo interativo produziu mudança de crença maior e mais rápida; em outro, textos bem elaborados superaram um chat de IA com prompting. O que poderia explicar esses resultados contraditórios, e o que isso lhe diz sobre \"a interatividade é sempre melhor\"?
+- A pesquisa é mista sobre se o diálogo personalizado por IA supera o texto de refutação estático: em um estudo, o diálogo interativo produziu mudança de crença maior e mais rápida; em outro, textos bem elaborados superaram um chat de IA com prompting. O que poderia explicar esses resultados contraditórios, e o que isso lhe diz sobre "a interatividade é sempre melhor"?
 - A IA agora consegue gerar textos de refutação eficazes que igualam a qualidade dos escritos por especialistas, e até gerar equívocos para semear discussão estruturada entre pares. A ideia de ensinar deliberadamente a partir de ideias erradas geradas por IA parece arriscada ou produtiva para você — e sob que condições você a experimentaria?
 - Os efeitos da refutação parecem concentrados entre estudantes de alto desempenho e moderados por epistemologia e [[metacognition|metacognição]]. Se a técnica ajuda mais os fortes, que obrigações isso cria para um instrutor que a usa com uma turma heterogênea?
-- Antes de continuar a leitura, nomeie um equívoco que você tem hoje sobre uma matéria que ensina, e imagine escrever você mesmo a afirmação \"errada\" explícita e sua refutação. O que esse exercício revelou sobre como é difícil escrever uma boa refutação?
+- Antes de continuar a leitura, nomeie um equívoco que você tem hoje sobre uma matéria que ensina, e imagine escrever você mesmo a afirmação "errada" explícita e sua refutação. O que esse exercício revelou sobre como é difícil escrever uma boa refutação?
 
 ## Introdução
 

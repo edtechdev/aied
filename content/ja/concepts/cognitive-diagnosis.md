@@ -1,13 +1,13 @@
 ---
 title: 認知的診断
 created: "2026-10-10T22:31:19-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 - **個別化された学習経路のためのベイジアンDINA：** [[bayesian-cognitive-diagnosis-personalized-learning-paths|Feng and Huang (2026)]]は、ベイジアンDINAの模型（EdNetデータセットで訓練、N=5,000）を知識空間理論と最短の矯正経路のアルゴリズムと統合して個別化された学習経路を生成し、[[cognitive-offloading|認知的負荷]]の媒介的な役割を隠れマルコフ模型の状態遷移によって実証的に検証します（120名の学生で検証済み）— 従来型のDINA模型の疎散性に起因する収束の問題と、個別化された経路の有効性の背後にある未検証の心理学的な仕組みの両方に取り組んでいます。
 - **IDの埋め込み表現に代わる言語に基づく診断。** [[process-grounded-language-cognitive-diagnosis-2026|Liuら (2026)]]は、個別の学生、問題、概念の識別子を、LLMが構築した概念のスキーマと過程に基づく証拠に置き換え、応答の記録からそれぞれの学生の事後状態を較正します。三つの[[math-education|数学]][[online-teaching-and-learning|基盤]]のデータセットにわたって、この枠組みはXES3G5Mで83.51% ACC / 85.37% AUC、MOOCで87.16% ACCに達し、その向上は古典的な認知的診断の模型が劣化するまさにその箇所に集中しています。新しい概念（KCDに対して+4.60 ACC）と欠落したQ行列の項目（+4.52）です。構造化された証拠を取り除くと、MOOCの精度は87.16%から78.95%に崩れます。したがって、改善は模型の規模ではなく言語に由来する構造から来ています。（[[process-grounded-language-cognitive-diagnosis-2026|Liu et al. (2026)]]）
 - **戦略の構成は診断でき、知識状態だけではない。** 36,234件の文法ゲームの行動から推定した5つの次元は、現在の誤り数を除外したまま次の成功をAUC 0.826で予測し、学習者の間ではなく学習者の内側で変動しました（ICC = 0.14）（[[configuration-aware-diagnostic-adaptive-scaffolding-2026|Geoffre et al. (2026)]]）。
+- **生成された熟達プロファイルが、自動的に安定したプロファイルになるわけではありません。**3 つの LLM が 69 人の学生について 12 のプログラミング技能にわたる熟達を推定しましたが、そのプロファイルは DINA の参照と弱くしか一致せず、平均絶対誤差は 13.18 から 14.58 パーセントポイントで、すべての学生に DINA の中央値を予測する定数の基準線（9.01 ポイント）よりも悪いものでした（[[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika 他（2026）]]）。同じプロンプトを繰り返すと、50% の閾値をまたぐ熟達の判定が 10 から 34 パーセント動いたので、単一の生成されたプロファイルは学習者の状態ではなく一つの雑音の多い観測として扱うべきです。
+- **診断は当てはめるだけでなく、維持されます。**グラフの診断モデルは学生、練習問題、概念の間でメッセージをやり取りするので、一人の学生を加えると数ホップ離れた隣人の埋め込みが揺らぎ、長く確立された熟達のプロファイルが、それらの学生についての新しい証拠なしに漂います。各ノードの埋め込みを段階に固有の半分と段階に共通の半分に分け、全履歴ではなく最新の段階で更新する[[machine-learning|継続学習]]のラッパーは、素朴なファインチューニングを AUC で上回り（ASSIST-17 で 0.7108 対 0.7046）、一方で完全な再訓練は順位の質でなお先行します（0.6950 対 0.6702）（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 他（2026）]]）。
 
 ## なぜ重要なのか
 

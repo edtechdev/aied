@@ -8,9 +8,9 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:59:43-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,13 @@ Drugi nurt pyta, co dzieje się z samymi danymi. Generowanie danych syntetycznyc
 
 ## Rusztowanie narzędzi dyscypliny
 
-Najjaśniejsze pozytywne wyniki dotyczą narzędzi zbudowanych dla konkretnego kursu i konkretnego języka. Zbudowany do tego celu [[intelligent-tutoring|korepetytor SI]] opakowany wokół hostowanego API, z promptem systemowym każącym prowadzić, a nie odpowiadać, wdrożono na semestralnym kursie programowania w R dla studentów psychologii na studiach licencjackich ([[ai-tutor-statistical-programming-adoption-2026|Préau i wsp., 2026]]): 76% do 84% studentów używało go w tygodniach istotnych dla egzaminu, [[self-report-measures|deklarowali]] oni, że spędzali z nim 53% czasu przeznaczonego na narzędzia do nauki wobec 8% dla niesprawdzonych narzędzi [[generative-ai|generatywnej SI]], użycie spadło do 50% do 58%, gdy cotygodniowe treści przestały liczyć się do egzaminu, i wzrosło do 64% w tygodniu przed [[oral-assessment|egzaminem ustnym]]. Tak bliskie podążanie adopcji za kalendarzem oceniania przypomina, że przyjmowanie narzędzia jest zjawiskiem zachowań związanych z nauką, a nie tylko sygnałem jakości.
+Najjaśniejsze pozytywne wyniki dotyczą narzędzi zbudowanych dla konkretnego kursu i konkretnego języka. Zbudowany do tego celu [[intelligent-tutoring|korepetytor SI]] opakowany wokół hostowanego API, z promptem systemowym każącym prowadzić, a nie odpowiadać, wdrożono na semestralnym kursie programowania w R dla studentów psychologii [[undergraduate-education|na studiach licencjackich]] ([[ai-tutor-statistical-programming-adoption-2026|Préau i wsp., 2026]]): 76% do 84% studentów używało go w tygodniach istotnych dla egzaminu, [[self-report-measures|deklarowali]] oni, że spędzali z nim 53% czasu przeznaczonego na narzędzia do nauki wobec 8% dla niesprawdzonych narzędzi [[generative-ai|generatywnej SI]], użycie spadło do 50% do 58%, gdy cotygodniowe treści przestały liczyć się do egzaminu, i wzrosło do 64% w tygodniu przed [[oral-assessment|egzaminem ustnym]]. Tak bliskie podążanie adopcji za kalendarzem oceniania przypomina, że przyjmowanie narzędzia jest zjawiskiem zachowań związanych z nauką, a nie tylko sygnałem jakości.
 
 Jakość rusztowania ma znaczenie niezależnie od dostępu. Eksperymentalne porównanie dostępu kierowanego z nieograniczonym dostępem do [[llm|LLM]] wykazało, że wyraźne szkolenie w zakresie rusztowania skoncentrowanego na rozumowaniu — wskazówki krok po kroku, weryfikacja — dawało lepsze samodzielne wyniki i lepszą kalibrację [[self-assessment|samooceny]] niż bezkrytyczne poleganie, co lokuje pracę edukacyjną w ustrukturyzowanej interakcji, a nie w modelu. Nurt dostępności wykonuje podobny ruch wobec artefaktu: potok w JavaScript liczący około 1 500 linii wyprowadza dotykowe parametry projektowe z wymiarów płytki, oferuje pięć modułowych kreatorów wykresów i wytwarza gotowe do druku pliki STL w czasie poniżej 250 milisekund, z jednoprzebiegowym [[assistive-technology|opisem w alfabecie Braille'a]] i po angielsku. Opcjonalnie wykorzystuje [[multimodal|model multimodalny]] do wydobycia specyfikacji wykresu z przesłanego obrazu, z obowiązkową [[teacher-role|kontrolą nauczyciela]] przed drukiem. W obu projektach generowanie łączy się z ludzką kontrolą.
 
 - **Czterofazowa informacja zwrotna SI poruszyła myślenie krytyczne.** Na kursie analityki na studiach licencjackich ustrukturyzowany cykl wydobywania, dociekania, przeformułowania i konsolidacji dał skorygowaną przewagę 5,64 punktu nad komentarzami wykładowcy, przy niezmienionym wnioskowaniu dedukcyjnym ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin i wsp. (2026)]]).
+
+**Egzamin ustny to format, którego chatbot nie zaliczy za ciebie.** Oparty na plikach PDF kursu egzaminator konwersacyjny zbudowany z dwóch modeli działał na licencjackim kursie statystyki, a jedenaście z dziewiętnastu studentów używało go do ćwiczeń kształtujących w tygodniu przed egzaminem ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji i wsp. (2026)]]). Sześcioro, którzy wrócili także na niepunktowaną sesję podsumowującą, uzyskało średnio 42,57 z 46 na egzaminie kursowym wobec 39,2 u trzynaściorga pozostałych, podczas gdy ich oceny podsumowujące wystawione przez bota ledwie pokrywały się z ocenami egzaminacyjnymi. Oba ramiona wskazują w przeciwne strony: jako ćwiczenie dialog wart jest zaplanowania; jako ocena nie jest jeszcze pomiarem. To rozróżnienie jest własnym argumentem dyscypliny za utrzymaniem egzaminu ustnego tam, gdzie konstruktem jest rozumowanie pod pytaniem.
 
 ## Czego dowody jeszcze nie ustalają
 

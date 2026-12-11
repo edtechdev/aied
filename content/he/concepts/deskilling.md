@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-10T20:33:21-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **פרטני.** האדם כבר אינו יכול לעשות ללא סיוע את מה שיכול היה קודם, או שמעולם לא למד זאת. הראיות הישירות כאן הן ניסוייות ומהשנים האחרונות.
 
 **תפקידי.** עבודה מסווגת מחדש כך שהחלקים הדורשים שיפוט עוברים למכונה והאדם שומר את השארית. ב[[professional-training|הכשרה מקצועית]] וב[[vocational-education|חינוך מקצועי]] האובדן אינו שכחה אלא שינוי במה שהתפקיד מתרגל מדי יום.
+
+אנשי אקדמיה מתארים את רמת התפקיד מבפנים. בסקר עם שאלה פתוחה של כל 205 אנשי הסגל בבית ספר אחד לניהול בבריטניה, 43 נשאלים שמרו על פרשנות, הקשרה ומחברות סופית של המקרים שלהם בעוד שהעבירו את הניסוח, הסיכום וכתיבת השאלות. הם מנו את האובדן כקוגניטיבי ולא כעריכתי: הסיכום מסיר את הקריאה שדרכה נשמר שיפוט דיסציפלינרי, ושימוש הרגלי ירתיע את ההשתקפות שהעבודה תלויה בה ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). זה דיווח-עצמי של אובדן שנחשש ולא של אובדן שנצפה, ולכן הוא ממקם את הפרקטיקה שהנשאלים מצפים להפסיק לתרגל. ברמת התפקיד האובדן יכול להופיע גם כשטיחה: בסקר של 904 מורים באוניברסיטה בסין, שימוש תדיר בבינה מלאכותית יוצרת החליש את הקשר בין יעילות-טכנולוגית לבין העיצוב הקוגניטיבי שחזה חדשנות פדגוגית ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie and Zhao, 2026]]).
 
 **מקצועי.** חברי המקצוע הזוטרים מדלגים על המאבק שהיה מפיק מומחיות בכירה, כך שמלאי האנשים בשדה שמסוגלים לבדוק את המכונה הולך ומתדלדל. זו בעיית פעולה קולקטיבית, לא כשל אישי.
 
@@ -93,7 +95,7 @@ ai_assist:
 
 שני מנגנונים ניתנים לבדיקה ולא רק לשאיפה. הפיכת התוצאה לגלויה לפני כל בחירה הפחיתה פריקה והעלתה הצלחה מאוחרת ללא סיוע, וכך הפכה את ההחלטה עצמה לשיעור. דרישה לבקשה ממוקדת היא האחר: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] מתערב רק כששאלה מעורפלת מדי, ומגדיר [[help-seeking|בקשת עזרה]] ממוקדת לפי מרכיב הידע שהסטודנט זקוק לו ולפי סוג הפיגום שהוא רוצה.
 
-אזהרה אחת שייכת לכאן. [[hahn-ai-worked-examples-physics-undergraduate-2026|דוגמה פתורה חכמה שנמסרה בצ'אטבוט]] בקורס אלקטרודינמיקה לתואר ראשון לא הניבה יתרון למידה על פני דוגמה סטטית; רק שמישות עלתה. "נתמך ב-AI" אינו המרכיב הפעיל בפני עצמו.
+אזהרה אחת שייכת לכאן. [[hahn-ai-worked-examples-physics-undergraduate-2026|דוגמה פתורה חכמה שנמסרה בצ'אטבוט]] בקורס אלקטרודינמיקה [[undergraduate-education|לתואר ראשון]] לא הניבה יתרון למידה על פני דוגמה סטטית; רק שמישות עלתה. "נתמך ב-AI" אינו המרכיב הפעיל בפני עצמו.
 
 ## שימוש טוב ב-AI הוא מיומנות שחייבים ללמד
 

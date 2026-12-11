@@ -1,7 +1,7 @@
 ---
 title: 환각 위험
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-10T20:38:04-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
@@ -44,6 +44,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 교육 분야 AI의 환각은 이 지식베이스의 문서들에 기록된 여러 형태를 취합니다. [[assessment|학생 평가]]에서의 날조된 증거, 학습자 지식에 대한 지나치게 확신에 찬 오진, 그리고 학생들이 진실로 받아들이는 그럴듯하게 들리는 틀린 설명이 그것입니다. 이 위험은 교육에서 증폭됩니다. AI와 학습자 사이의 지식 비대칭 때문에 학습자가 AI 산출물을 검증할 위치에 잘 서지 못하기 때문입니다. 또 하나의 배경은 교과서를 대신하는 AI가 생성한 강의 읽을거리입니다. 상업용 교재를 이런 방식으로 대체한 한 대학원 강의에서, 기록된 4,487쪽 중 약 0.80%만이 APA 형식의 본문 내 인용을 담고 있었고 DOI 문자열은 사실상 없어서, 대부분의 주장은 산출물 내에서 감사될 수 없었습니다([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026)]]). 그 추적 가능성 격차는 틀린 답과는 별개의 것입니다. 텍스트가 권위 있어 읽히면서도 내적 확인 수단은 제한적이기 때문입니다.
 
 125개 연구 검토는 유병률과 탐지 격차에 범위를 제시합니다. 환각률은 10–40%이며, 의대생은 AI 오류를 44–55%의 경우에만 탐지했습니다([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]).
+
+**어떤 날조는 크게 실패하며, 그 구분이 중요합니다.** 산출물이 실행 가능한 곳에서는 한 부류의 오류를 읽는 사람이 아니라 도구 사슬이 잡아냅니다. 96시간짜리 소프트웨어 개발 강좌에서 조교들은 문법적으로 올바른 코드 안에서 없는 라이브러리를 참조하고, 메서드를 만들어 내고, 폐기된 엔드포인트를 사용했으며, 그 오류는 컴파일이나 실행 시점에 드러났습니다. 팀들은 지속적 통합, 공식 문서 대조, 제안된 모든 엔드포인트에 대한 독립적 시험으로 그것들을 억제했습니다. 그 점검을 빠져나간 것은 더 미묘했습니다 — 설득력 있어 보이는 산출물 안의 논리 오류와 잘못 처리된 경계 사례 — 이며, 이것이 [[human-in-the-loop-ai|인간 검토]]가 여전히 잡아내야 하는 실패 방식입니다([[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]).
 
 그 위험은 언어에도 의존합니다. [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite와 Sun(2026)]]은 오류 탐지가 영어에서는 강하지만 그리스어와 중국어에서는 더 약하다는 것을 발견했으며, L2 쓰기 피드백에서 환각과 저자 의도의 오독이 나타났습니다.
 
@@ -81,3 +83,5 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 - **"오류는 나타날 때 분명하다."** 손글씨 수학을 진단하던 AI는 **확신을 주장하면서 없던 증거 인용을 날조**할 수 있었습니다. 그 실패는 그럴듯하지만 틀린 답이 아니었습니다. 확신과 함께 제시된, 만들어 낸 뒷받침이었고, 이것이 잡아내기 가장 어려운 종류입니다. 신중한 독자가 바로 원할 만한 증거처럼 읽히기 때문입니다.
 - **"인용이 없는 산출물은 형식 문제다."** 상업용 교재를 AI 생성 읽을거리로 대체한 한 대학원 강의에서, **기록된 4,487쪽 중 약 0.80%만이 APA 형식의 본문 내 인용을 담고 있었습니다**. 그것은 간헐적 누락이 아니라 말뭉치 수준의 출처 부재이며, 검증에 출발점이 없다는 뜻입니다.
 - **"환각은 더 새로운 모델이 해결하는 모델 생성 문제다."** 그 비율 범위는 125개 연구에 걸쳐 10-40%이며, 이는 모델만큼이나 과제와 배포의 속성입니다. 비율 감소는 진정한 진전이지만, 독자가 확인할 수 있어야 한다는 점을 바꾸지는 않습니다.
+
+오류율은 하나의 숫자가 아닙니다. 고등교육에서 생성형 AI를 다룬 실증 연구 53편에 대한 체계적 검토는 [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva와 동료들]]이 영역별 날조율이 12에서 28퍼센트 사이라는 것, 생성된 강의 내용 가운데 검토의 질 기준을 충족한 것은 16퍼센트뿐이라는 것, 그리고 폐쇄형 과제에서는 거의 완벽한 정확도를 보였으나 문항이 훈련 분포 밖으로 나가면 그것이 무너졌다는 것을 보고합니다. 이 패턴은 검증 규칙을 세우는 사람에게 중요합니다. 이미 물어본 질문에서 신뢰할 만한 모형이 아직 묻지 않은 질문에서도 그렇다는 것은 아닙니다.

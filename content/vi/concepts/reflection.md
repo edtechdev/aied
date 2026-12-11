@@ -1,7 +1,7 @@
 ---
 title: "Phản tư (Reflection)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-11-30T10:10:11-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -15,7 +15,7 @@ connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reduci
 confidence: high
 contributors: [editor]
 translation_of: "concepts/reflection"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -79,6 +79,8 @@ Tính xác thực là vấn đề nóng. [[5p-reflection-model-genai-2026|Kadel 
 Những người khác định vị phản tư bên trong chính bộ máy đánh giá. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha và Hidayat (2026)]] biến phản tư có cấu trúc thành một đầu vào sống, tái hiệu chuẩn chu trình phản hồi tiếp theo, thay vì một phần bổ sung sau khi xong việc. [[pedlow-genai-selfassessment-2026|Pedlow và Maldon (2026)]] nhúng phản tư có hướng dẫn vào [[self-assessment|tự đánh giá]] trước và sau học kỳ như một con đường dẫn tới [[academic-integrity|liêm chính]] và sự tự tin về mặt đạo đức với GenAI.
 
 Lời cảnh báo hữu ích nhất đến từ [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard và Prilop (2026)]], với nghiên cứu kéo dài một năm tại tám trường trung học phổ thông Đan Mạch (59 giáo viên, 48 học sinh) phát hiện bốn thực hành GenAI — giải thích, tạo ra, truyền cảm hứng, cải thiện — mở rộng thành mười một quá trình, mỗi quá trình đều có thể hỗ trợ tư duy phản tư hoặc thay thế nó.
+
+Một hình ảnh được tạo sinh có thể làm lộ ra một khoảng trống thay vì lấp đầy nó. Trong [[al-muhtadi-ai-reflective-visuals-assessments-2026|một nghiên cứu thăm dò với mười sinh viên năm thứ nhất]] minh họa các bài tập phản tư bằng hình ảnh do AI tạo ra, sinh viên cho biết giá trị nằm ở chu trình đặt lệnh, đánh giá một hình ảnh kém hoặc không chính xác, rồi sửa lại — chứ không phải ở bản thân bức hình, và thường chính lần thất bại mới làm lộ ra một hiểu nhầm. Nghiên cứu này nhỏ, chỉ trong một khóa học và dựa trên lời kể của sinh viên, nên nó ủng hộ một giả thuyết thiết kế hơn là một khẳng định về học tập: sản phẩm hữu ích khi chính việc chỉnh sửa là bài tập.
 
 ## Một đối tác phản tư AI có thể thất bại một cách vô hình
 

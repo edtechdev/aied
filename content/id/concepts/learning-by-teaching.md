@@ -7,9 +7,9 @@ technology: [generative-ai, intelligent-tutoring]
 assessment: [feedback]
 discipline: [cs education]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/learning-by-teaching"
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -76,6 +76,8 @@ Dua kegunaan lebih lanjut berulang di seluruh basis pengetahuan:
 ## Mengapa ini penting dalam pendidikan AI
 
 Belajar dengan mengajar adalah padanan konstruktif dan [[active-learning|pembelajaran aktif]] dari pola dominan LLM-sebagai-tutor. Jika tutor memberi jawaban (dan berisiko [[cognitive-offloading|Ketergantungan Berlebih]]), tatanan LbT menjadikan siswa sebagai guru, memaksakan penjelasan, deteksi celah, dan konstruksi pengetahuan. Ini memosisikan LbT sebagai strategi kunci untuk mengubah [[generative-ai|AI generatif]] dari tongkat penopang menjadi alat bagi pembelajaran yang lebih mendalam, dan menghubungkannya dengan [[desirable-difficulties|kesulitan yang diinginkan]], [[active-learning|pembelajaran aktif]], serta [[constructivist|konstruktivisme]] [[pedagogy|pedagogi]].
+
+**Tutee tidak harus berada di layar.** Sebuah studi pengguna berskala kecil menemukan bahwa orang dewasa muda neurodivergen dengan IDD mengajari anjing robot bertenaga LLM dengan menguji kemampuannya, memecah perintah menjadi langkah-langkah, dan menunjuk isyarat lingkungan; peserta neurotipikal sebagian besar langsung mengeluarkan perintah sasaran ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Pengaturannya adalah rumah tiruan, bukan ruang kelas, sehingga hasilnya merupakan hipotesis desain bagi agen yang dapat diajar secara berwujud, bukan bukti perolehan belajar.
 
 ## Menerapkan belajar dengan mengajar dalam praktik
 

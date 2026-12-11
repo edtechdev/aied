@@ -1,7 +1,7 @@
 ---
 title: 자기보고식 측정
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:47:03-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,7 +14,7 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -79,7 +79,9 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 
 행동 흔적은 자기보고 척도가 구분하지 못하는 학습자들을 구분할 수 있습니다. [[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]]은 에세이 저자성이 80%에서 2%까지 걸친 과도 의존 프로파일들 사이에서 자기보고 인지 부하가 유의하게 다르지 않았음을 발견했으며, 가장 많이 위임한 학습자들은 그럼에도 가장 높은 정신적 요구를 보고했습니다.
 
-두 문항만으로도 이 간극을 만들어 낼 수 있습니다. [[martinez-genai-accessibility-minnesota-educators-2026|미네소타 교육자 설문]]에서 83.1%가 생성형 AI가 접근성에 이롭다는 진술에 동의했으나, 그 목적으로 사용한다고 보고한 사람은 31.9%였습니다. 두 번째 문항은 모두 선택 방식이었으므로, 선택하지 않은 응답은 "사용하지 않음"과 "그 선택지를 보지 못함"을 뒤섞습니다. 이는 교육자에 관한 발견이 아니라 문항 표현의 산물입니다. [[ai-literacy-assessment-misalignment|자기보고적 측정과 객관적 측정을 병행하여 만든 한 연구]]는 [[teacher-role|교사]] 288명의 표본에서 **자기보고와 객관적 요인 사이의 약한 합치(r = 0.07에서 r = 0.24)**를 발견했으며, 확인적 요인 분석은 두 측정 모두의 구성 타당성을 떠받치면서 **자기보고와 객관적 요인 사이의 낮은 상관**을 보였습니다. 두 도구는 신뢰로웠습니다. 단지 다른 것을 측정했을 뿐입니다. 288명의 전체 표본에서 객관적 요인과 자기보고 요인 사이의 상관은 r = 0.07에서 r = 0.24로 뻗었고, [[latent-profile-analysis|잠재 프로파일 분석]]은 객관적 측정에서는 낮은 점수를 받으면서 자신을 높게 평가한 교사 43명을, 그 반대 패턴을 보인 59명에 대비하여 발견했습니다.
+[[ai-literacy-assessment-misalignment|자기보고적 측정과 객관적 측정을 병행하여 만든 한 연구]]는 [[teacher-role|교사]] 288명의 표본에서 **자기보고와 객관적 요인 사이의 약한 합치(r = 0.07에서 r = 0.24)**를 발견했으며, 확인적 요인 분석은 두 측정 모두의 구성 타당성을 떠받치면서 **자기보고와 객관적 요인 사이의 낮은 상관**을 보였습니다. 두 도구는 신뢰로웠습니다. 단지 다른 것을 측정했을 뿐입니다.
+
+두 문항만으로도 이 간극을 만들어 낼 수 있습니다. [[martinez-genai-accessibility-minnesota-educators-2026|미네소타 교육자 설문]]에서 83.1%가 생성형 AI가 접근성에 이롭다는 진술에 동의했으나, 그 목적으로 사용한다고 보고한 사람은 31.9%였습니다. 두 번째 문항은 모두 선택 방식이었으므로, 선택하지 않은 응답은 "사용하지 않음"과 "그 선택지를 보지 못함"을 뒤섞습니다. 이는 교육자에 관한 발견이 아니라 문항 표현의 산물입니다. 288명의 전체 표본에서 객관적 요인과 자기보고 요인 사이의 상관은 r = 0.07에서 r = 0.24로 뻗었고, [[latent-profile-analysis|잠재 프로파일 분석]]은 객관적 측정에서는 낮은 점수를 받으면서 자신을 높게 평가한 교사 43명을, 그 반대 패턴을 보인 59명에 대비하여 발견했습니다.
 
 [[jin-glat-genai-literacy-assessment|GLAT]]는 반대 방향에서 같은 결론에 이릅니다. 그것의 20문항 수행 기반 검사는 83명의 학생을 대상으로 한 피험자 내 연구에서 [[generative-ai|GenAI]] 지원 학습 과제에서의 수행을 예측했으며, **자기보고된 ChatGPT 리터러시는 그렇지 못했습니다**. 저자들의 틀 짓기는 직설적입니다. 이 영역의 도구들은 압도적으로 자기보고 설문에 의존하며, 그것은 "지각된 것이 아니라 실제 역량을 포착하며 편향과 과대평가에 취약합니다."
 
@@ -128,12 +130,15 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - **신뢰도와 구조.** 요인 타당화된 도구들은 이 말뭉치에서 되돌아옵니다. [[teacher-education-ai-literacy-sdt-2026|자기결정이론에 기반한 교사의 AI 리터러시 측정]]에서부터 [[technology-acceptance-model|TAM]]과 SEM으로 모델링된 수용 척도, [[acceptance-ai-english-tools-2026|AI 지원 언어 도구에 관한 연구들]]에 이르기까지.
 - **집단이 비교될 때의 불변성.** 집단에 걸쳐 다르게 행동하는 척도는 비교를 떠받밀 수 없습니다. [[same-ai-different-pathways|Multigroup SEM work]]는 간접 효과와 나란히 측정 불변성 검사(구성, 측정, 등간)를 보고하며, [[genai-thoughtless-use-self-directed-learning-2026|a Switzerland–China comparison]]은 내재적 가치만이 측정 불변성에 이르고 등간 불변성에는 이르지 못함을 발견했습니다 — 숨기지 않고 밝힌 한계이며, 그것의 국가 간 차이가 무엇을 의미할 수 있는지를 제약하는 한계입니다.
 - **역량이 구성 개념인 곳에 수행 대안.** GLAT의 20개 객관식 항목은 자기보고가 역량 주장을 감당할 수 없기 때문에 존재합니다.
+- **타당화된 척도도 처치를 볼 수 없는 응답자가 필요합니다.** 목적에 맞게 만든 26문항 깊은 사고 척도(α = .899, KMO = .848, 네 차원, 학생 166명으로 예비 시험)는 학생들이 어느 학급에 에이전트가 있었는지 아는 학급 간 시험의 유일한 결과였으므로, 86.50 대 77.80 비교는 인지하는 집단 사이의 자기보고 차이입니다([[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang 외, 2026]]).
 
 **이 영역의 대부분 도구는 신뢰도를 보고하고 거의 어느 것도 타당도를 보고하지 않습니다.** [[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach 외(2026)]]는 AI 리터러시 연구 36개에 대한 Su 등의 고찰을 인용하며, 도구의 63.8%가 신뢰도 증거를 보고하고 타당도 증거를 보고한 것은 20% 미만이었음을 밝힙니다. 같은 고찰은 [[k-12]] 프레임워크 50개 가운데 생성형 AI 전용 도구를 27문항 GAIAS 하나만 발견했습니다. 척도가 내적으로 일관적이라는 것은 그것이 제목에 명명된 구성개념을 측정하는지에 관해 아무것도 말하지 않습니다.
 
 최근의 한 교수 설문은 그 실패를 극단적 형태로 보여줍니다. [[moreira-choez-explainable-ml-faculty-digital-competence-2026|Moreira-Choez et al. (2026)]]는 대학 교수 315명에게 300문항을 실시하고 전체 척도에 대해 α = 0.997을 보고했으며 요인 분석은 돌리지 않았지만, Naive Bayes 모형은 응답자 315명 중 314명을 낮음·중간·높음 역량 구간으로 올바르게 분류했습니다(정확도 0.9968). 항목들이 거의 중복처럼 행동하는 도구는 독립적 정보를 거의 담고 있지 않기 때문에 소수의 인구통계 및 기관 변수만으로 거의 완벽하게 예측될 수 있습니다. 저자들은 SHAP 분석에서 소속이 가장 큰 전역 기여자임을 발견했고, 세 구간을 정의하는 절단점은 유지되지 않았습니다.
 
 사전-사후 문항 표현은 그것이 보고하는 변화를 만들어낼 수 있습니다. AI 시뮬레이션 환자의 두 코호트 시범에서, [[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]는 만남 전 문항은 기대로, 만남 후 문항은 경험으로 표현하여, 차이 점수가 기대와 기억을 비교하게 되었습니다. 그들의 잠정 BSLS-P는 실시들에 걸쳐 −0.39에서 0.87까지의 하위척도 알파를 반환했고, 함께 움직이지 않는 문항 집합도 여전히 심리적 안전성 주장을 담고 있었습니다.
+
+문구가 일관되어도 부풀림은 사라지지 않습니다. 60분 도서관 워크숍이 1학년 43명을 같은 5점 문항으로 사전·사후에 설문했을 때, ChatGPT가 어떻게 작동하는지 이해한다는 동의는 38%에서 85%로, 프롬프트 자신감은 51%에서 79%로 올랐습니다. 모형이 출력을 생성하는 방식에 관한 단일 객관식 문항은 33%에서 44%로 움직였습니다. 한 번의 세션에서 그만큼 큰 자신감 상승이 그만큼 작은 지식 상승 옆에 있는 것은, 자신감 문항이 [[learning-gains|학습 이득]]이 아니라 세션에 대한 반응임을 표시합니다([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault 외, 2025]]).
 
 ## 표집, 응답, 그리고 무응답
 
@@ -144,6 +149,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - [[ai-pedagogical-orientation|A faculty study]]는 572명의 초대 수상자 가운데 90명의 [[stem-education|STEM]] 교수 — 16% — 에 기댑니다.
 - [[student-genai-use-views-writing|A sociology survey]]는 844명의 초대인 가운데 504명의 응답자를 얻었으며, 저자들은 응답률이 질문에 따라 달랐음을 지적합니다.
 - [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|A Delphi study]]는 첫 라운드를 응답자 17명으로 마쳤으며, 그것이 명료하게 밝히는 한계입니다.
+- 응답률이 낮은 것과 별개로 결측 파동은 그 자체의 결함입니다. 한 10주 학부 디자인 모듈에서 47명의 학생이 1주차에 태도 설문에 답하고 37명이 10주차에 답했으며, 보고서는 두 번 모두 답한 사람이 몇 명인지 결코 밝히지 않으므로 집단 수준 변화가 짝지은 표본 없이 서술됩니다. 검정도 효과크기도 신뢰구간도 나타나지 않지만, 자기보고된 이미지 생성 사용의 이동(신규 사용자 74%에서 정규 사용자 41%로)은 강좌 설계에 귀속됩니다(Huang et al., 2026). 이는 통계적 문제이기 전에 [[assessment-validity|평가 타당도]] 문제입니다. 이탈과 변화가 교란되었고, 짝지은 차이는 인쇄된 것으로부터 계산될 수 없습니다([[huang-dual-phase-design-learning-generative-ai-2026|Huang 외, 2026]]).
 
 자기 선택이 이것을 복합시킵니다. [[chatgpt-inoculation-training-verification-2026|An inoculation study]]는 참가자 782명을 모집하여 자기보고된 ChatGPT 사용자라는 편의 표집으로부터 유효한 사례 100건을 유지했습니다. [[genai-assisted-problem-posing-physics-2026|a physics study]]는 학생들이 추가 학점 과제에 자기 선택하게 했으며, 이것이 견해를 순응적인 쪽으로 기울이고 회의론자들을 배제했을 가능성이 있습니다.
 
@@ -172,6 +178,7 @@ connected_articles: [adaptive-pretesting-retention, ai-literacy-assessment-misal
 - 단일 출처 설계를 살피십시오. 예측 변수와 결과가 모두 한 시점에서 같은 설문으로부터 나온다면, 그 연관성들은 제안된 이론만큼이나 공통 방법 분산과도 일관됩니다.
 - 만족도를 학습 결과가 아니라 설계 신호로 다루십시오. 높은 만족도와 검증되지 않은 학습은 AI 도구 평가의 표준 구성이며, 이 말뭉치는 둘이 갈라짐을 보입니다.
 - 자기 작업을 보여주는 연구를 선호하십시오. 밝혀진 응답률, 밝혀진 한계, 그리고 묻는 데서 오지 않는 최소한 하나의 증거 출처.
+- **어느 방향이 향상인지 점검하십시오.** 10주 AI 사회-과학 쟁점 단원은 1–7 지향 척도의 네 차원 모두에서 떨어졌고(생태적 세계관 5.53에서 4.94), 저자들은 그 하락을 면담 증거로부터의 성장으로 읽습니다. 겸손이 목표인 곳에서는 더 낮은 점수가 학습의 예측된 결과입니다([[chen-leung-ai-ssi-intellectual-humility-2026|Chen과 Leung, 2026]]).
 
 ## 흔한 오해
 

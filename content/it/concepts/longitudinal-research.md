@@ -1,7 +1,7 @@
 ---
 title: Ricerca longitudinale
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T20:02:04-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
@@ -42,7 +42,7 @@ Gli studi più forti stabiliscono meno di quanto le loro etichette suggeriscano,
 
 ## Cambiamento within-person contro differenza between-person
 
-La distinzione che lavora di più è fra un tratto stabile e uno stato legato all'occasione. Xu (2026) ha misurato la [[feedback-literacy|feedback literacy]] sull'IA e il [[student-engagement|coinvolgimento agentico]] in 480 undergraduate cinesi tre volte a intervalli di sei settimane, e ha usato un modello panel cross-lagged a intercept casuali per separare i due livelli. La correlazione del tratto stabile era r = 0,315 (p < 0,001); i percorsi cross-lagged within-person raccontavano una storia diversa su quale costrutto si fosse mosso per primo. Senza quella separazione, una correlazione cross-sectional tra i due sarebbe stata riportata come evidenza di una relazione, e sarebbe stata ambigua: persone generalmente più alfabetizzate in fatto di feedback possono anche essere generalmente più coinvolte, senza che l'una cambi l'altra.
+La distinzione che lavora di più è fra un tratto stabile e uno stato legato all'occasione. Xu (2026) ha misurato la [[feedback-literacy|feedback literacy]] sull'IA e il [[student-engagement|coinvolgimento agentico]] in 480 [[undergraduate-education|studenti universitari]] cinesi tre volte a intervalli di sei settimane, e ha usato un modello panel cross-lagged a intercept casuali per separare i due livelli. La correlazione del tratto stabile era r = 0,315 (p < 0,001); i percorsi cross-lagged within-person raccontavano una storia diversa su quale costrutto si fosse mosso per primo. Senza quella separazione, una correlazione cross-sectional tra i due sarebbe stata riportata come evidenza di una relazione, e sarebbe stata ambigua: persone generalmente più alfabetizzate in fatto di feedback possono anche essere generalmente più coinvolte, senza che l'una cambi l'altra.
 
 Questo è il contributo centrale del disegno. La maggior parte delle domande in questa letteratura (il feedback dell'IA costruisce coinvolgimento, la dipendenza erode l'autoregolazione, l'uso predice benessere) sono domande sul cambiamento, e una singola misurazione non può rispondere a una domanda sul cambiamento per quanto grande sia il campione.
 
@@ -72,6 +72,8 @@ La lettura pratica è che un tratto misurato una volta avrebbe nascosto il decli
 - **Modello di curva di crescita.** Tre o più ondate che modellano intercept e pendio. Stabilisce forma e ritmo del cambiamento, e covarianza fra processi.
 - **Quasi-esperimento longitudinale.** Condizioni confrontate su misure ripetute, come nello studio di nove settimane di Melanou e colleghi su 87 studenti in tre condizioni di IA, dove la conoscenza è salita in tutti i gruppi (F(1, 50) = 29,8) e il rendimento precedente moderava il beneficio. Stabilisce se una condizione cambia una traiettoria; resta senza assegnazione casuale.
 - **Experience sampling e pannelli di log.** Misure in situ frequenti o dati di traccia. Stabiliscono dinamiche a grana fine; deboli sui costrutti che richiedono riflessione.
+- **Pannello di interviste ripetute, stratificato per cambiamento misurato.** Tre interviste semi-strutturate con gli stessi 74 [[k-12|insegnanti K-12]] nell'arco di due anni, con il 93% di ritenzione, e la qualità dell'integrazione classificata a ogni tornata, hanno indirizzato le 104 interviste di docenti il cui livello di pratica era cambiato all'analisi dei bisogni soddisfatti e le 44 di docenti il cui livello non era cambiato a quella dei bisogni frustrati. Il discorso sui bisogni è indicizzato a un cambiamento nella pratica misurata anziché trattato come atteggiamento stabile, sebbene il confronto sia tra due insiemi di interviste, non un test di ciò che ha causato cosa. L'autodichiarazione classifica il campione anziché fungere da esito, ed è questo che rende fattibile a questa scala un pannello biennale a livello di scuola ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- La spaziatura deve essere simmetrica oltre che adeguata. Uno studio a tre ondate su 54 studenti del Foundation Year ha valutato l'argomentazione orale alla settimana 1, alla settimana 4 e alla fine di un intervento di quindici settimane, quindi la prima finestra dura tre settimane e la seconda la maggior parte del semestre. Un dominio che si muove solo tra la valutazione intermedia e quella finale — la qualità della confutazione lo ha fatto, da 2,25 a 2,58 — non può essere attribuito alla finestra più lunga che copre; il disegno non può separare un'abilità che emerge tardi da una misurazione presa tardi. Un punto medio nominale nel primo quarto di un semestre costruisce quell'ambiguità ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Minacce che mordono negli studi sull'IA
 

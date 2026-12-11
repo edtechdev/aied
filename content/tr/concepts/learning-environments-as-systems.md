@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 title: Öğrenme Ortamları olarak Sistemler
 created: "2026-11-23T11:20:00-05:00"
 type: concept
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ Duruş bir bricolage'dır (yığma isidir) ve hangi geleneğin ödünç alındı
 **Etkinlik teorisi.** [[activity-theory-aied|Etkinlik teorisi]] (CHAT), öğrenmeyi ve işi, özne, nesne, araçlar, topluluk, kurallar ve iş bölümünden oluşan araç-aracılı, nesne yönelimli, kolektif etkinlik sistemleri olarak inceler. Onun ayırt edici katkısı, **etkinlik sistemi içindeki çelişkilerin gelişmenin itici gücü olması**, ortadan kaldırılacak kusurlar olmamasıdır — bu, bir YZ aracının iş bölümünü kimsenin bu değişime rıza vermeden nasıl kaydırdığını bulmak için onu tanı aracı haline getirir.
 
 **Aktör-ağ teorisi.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]], insan-olmayan artifact'ları insanlar tarafından kullanılan araçlar olmaktan ziyade kurucu ağ katılımcıları olarak ele alır ve yaratıcılığı sosyo-teknik ağların belirgin bir etkisi olarak modeller — problematize etme (problematization), ilgi uyandırma (interessement), kaydetme (enrollment) ve seferber etme (mobilization) üzerinden izlenen stabilizasyon, destabilizasyon ve yeniden stabilizasyon oyunlarının üçlü etkileşimi olarak. Buradaki katkısı, bir YZ ajanının ağda bir araç değil bir aktör olduğu ısrarıdır ve etkilerinin onun özelliklerinden ziyade ağın yeniden stabilizasyonu üzerinden ortaya çıkmasıdır.
+
+Bir öğrenme alanı verili değil üretilir ve üretimi düzeyler arasında kesişir. 22 gençle yapılan 16 oturumu Lefebvre’in üçlüsü üzerinden okuyan Dyer ve meslektaşları, bir modelin eğitim varsayılanlarını ve engellilikle ilgili kabullerini tasarlanan alana, bir öğrencinin kendisini resimde görme isteğini yaşanan alana ve “yeniden oluştur”a tıklamasını mekânsal pratiğe yerleştirir. Dışlama, üçünün çarpışmasında ortaya çıkar; bu yüzden kendisini ve arkadaşını isteyen çocuğu amaç yapılmış bir görsel aracı silmeden ne ders ne de kurum düzeyinde hiçbir şey değişir. Temsil varsayılanları bir ortam özelliğidir; yalnızca [[bias-mitigation|önyargı denetimi]] ile değil, [[learning-design|öğrenme tasarımı]] içinde sınanabilir ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer ve ark., 2026]]).
 
 **Bağlantıcılık (Connectivism).** Bağlantıcılık, bir öğrenme ortamını bireysel zihinler için bir kap yerine düğümlerden ve bağlantılardan oluşan bir ağ olarak ele almayı en doğrudan meşrulaştıran gelenektir.
 

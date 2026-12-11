@@ -1,7 +1,7 @@
 ---
 title: Edukacja wczesnodziecięca (Early Childhood Education)
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 connected_resources: [ai-guidance-by-age]
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -91,6 +91,8 @@ Ponieważ mali uczniowie są bardziej wrażliwi i słabiej potrafią samoregulow
 Porównanie czterech krajów wyostrza lukę programową: krajowe wytyczne wczesnego dzieciństwa Japonii, Korei Południowej i Chin nie zawierają wyraźnych odniesień do kompetencji w zakresie SI (wyjątkiem jest miejski plan działania Szanghaju, który nie określa progresji uczenia się), podczas gdy Australia pokazuje jedynie ograniczone, nierówne dostosowanie — najsilniejsze w interakcji z agentami SI, nieobecne w rozumieniu relacji człowiek–SI — pozostawiając kompetencje w zakresie SI domowi ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen i wsp. (2026)]]).
 
 Pierwsze okno neuroobrazowe na to pytanie przychodzi z zastrzeżeniem: dzieci w wieku 6–7 lat prowadzące pięciominutową rozmowę mówioną z ChatGPT w skanerze MRI wykazywały słabszą łączność wewnątrz sieci niż dorośli w sieciach kontroli czołowo-ciemieniowej, istotności i uwagi grzbietowej, przy dopasowanych wynikach kreatywności, i nie miały sprzężenia kreatywność–łączność, które pokazywali dorośli. Ponieważ te funkcje wykonawcze są jeszcze niedojrzałe w pierwszej klasie, autorzy czytają wynik jako istotny dla debaty o minimalnym wieku — zaznaczając jednocześnie zakłócenie ramowania i brak kontroli bez ChatGPT jako ograniczenia tego, co on rozstrzyga ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus i wsp. (2026)]]).
+
+**W placówkach wczesnego dzieciństwa generatywna SI przybyła jako oprogramowanie biurowe.** Siedemdziesięciu pięciu australijskich nauczycieli opisało korzystanie z [[generative-ai|generatywnej SI]] przy administracji, planowaniu i ocenianiu, komunikacji z rodzinami i rozwoju zawodowym, a żaden nie używał jej podczas kontaktu z dziećmi ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani i wsp., 2027]]). Korzyścią jest czas i rusztowanie analityczne dla dokumentacji; koszt kumuluje się wraz z szerokością zastosowań, od prywatności dziecka i nieautentycznego tonu przy jednym celu po alienację zawodową i obawy o zarządzanie danymi przy czterech. Polityka sektorowa, która zakłada użycie w klasie, mierzyłaby w niewłaściwe drzwi.
 
 ## Częste błędne wyobrażenia
 

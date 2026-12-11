@@ -1,6 +1,7 @@
 ---
 title: Kujifunza Kihisia na Kijamii
 created: "2026-10-13T06:10:00-04:00"
+updated: "2026-12-10T21:50:52-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -11,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -71,7 +72,7 @@ Udhibiti wa kihisia ni uwezo msingi wa SEL wenye matokeo ya moja kwa moja ya kuj
 ### Aibu, hatia, na majibu ya kihisia kwa matumizi ya AI
 Hisia hudhibiti *jinsi* wanafunzi wanavyofanya matumizi ya AI yaonekane. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (wanafunzi 19 wa kompyuta) iligundua kuwa aibu na hatia hufanya kazi kama wadhibiti wa kijamii wa matumizi ya AI, wakisukuma tabia za kuficha na ufichuli unaoteua na kuunda mizunguko ya kupungua kwa uwezo. [[ai-anxiety-strategic-regulation-writing-2026|Wasiwasi wa AI]] unaweza kubadilishwa kuwa udhibiti wa kimkakati wa AI kama rasilimali ya kujifunza. Hizi zinaunganisha ufahamu wa kijamii na usimamizi wa nafsi vya SEL na [[academic-integrity|uadilifu wa kitaaluma]] na matumizi ya AI yenye uwajibikisho.
 
-### Uaminifu na kuhisi kuwa wa pamoja
+### Uaminifu na [[belonging|kuhisi kuwa wa pamoja]]
 SEL inaunga kujifunza kwa mahusiano na muungano wa kijamii. [[finkelstein-principled-ai-education-2025|Elimu ya AI yenye kanuni]] na [[ai-chatbot-collective-efficacy-collaborative-learning|chatbot za AI kwa kujifunza kwa ushirikiano]] zinaungana na **kuhisi kuwa wa pamoja** na ufanisi wa pamoja — imani ya pamoja katika uwezo wa timu wa kukamilisha kazi. Premortem ya Brookings inasisitiza kuwa kutegemea sana AI kinatishia ustawi wa kihisia na kijamii, mahusiano ya mwalimu–wenzake, na [[privacy|faragha]]/usalama wa mwanafunzi — vipimo vya kuhisi kuwa wa pamoja na muungano. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Uaminifu wa mwalimu–mwanafunzi]] ni wa kati kwa kama AI inahisiwa kama inayounga.
 
 ### Uendelevu, mwelekeo wa mawazo, na mapambano yenye tija

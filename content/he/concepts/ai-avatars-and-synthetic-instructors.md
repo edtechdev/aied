@@ -1,7 +1,7 @@
 ---
 title: אווטארים של בינה מלאכותית ומדריכים סינתטיים
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-23T13:30:00-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avata
 
 ## שישה תפקידים שאדם סינתטי יכול למלא
 
-**מרצה על המסך.** מגיש משוכפל מעביר וידאו מוקלט. בקורס תואר ראשון גדול ומקוון, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] רינדרו שלוש גרסאות מותאמות-תחום של כל נושא באמצעות אווטאר HeyGen משוכפל מהמרצה, שנסקרו לפני פרסום והועלו ל-LMS.
+**מרצה על המסך.** מגיש משוכפל מעביר וידאו מוקלט. בקורס [[undergraduate-education|תואר ראשון]] גדול ומקוון, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] רינדרו שלוש גרסאות מותאמות-תחום של כל נושא באמצעות אווטאר HeyGen משוכפל מהמרצה, שנסקרו לפני פרסום והועלו ל-LMS.
 
 **חונך או סוכן פדגוגי.** [[elevate-genai-virtual-tutors|ELEVATE]] בונה חונך אווטאר תלת-ממדי שרץ כולו על חומרה מקומית, עם שכבה הפונה למורה ששולטת בפרסונה, בקול, בעמדה ובקצב. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] מתאר את אותו תפקיד במדיה טובלת: סוכן שמנחה, שואל ומסביר.
 

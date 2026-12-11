@@ -1,14 +1,14 @@
 ---
 title: Ortaöğretim
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T21:58:12-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Aynı öğrenciler en hızlı benimseyenlerdir. İsviçre'de 14–19 yaş arası
 Bu düzeyde kullanım neredeyse evrenseldir; kanıt ise çoğunlukla bunun bir betimlemesidir. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca vd. (2026)]] 33 çalışmayı bütünleştirmiştir: 26'sı teknolojinin nasıl kullanıldığını betimlerken 7'si öğrenci değişimini incelemiştir ve yalnızca 21'i özgün sınıf verisi toplamıştır. Neredeyse tamamı öğretmen başlatmalı ve izole biçimde yürütülmüştür; bu, %84'ük benimseme rakamının gizlediği kalıptır — bireysel öğretmenler deney yapıyor, bölümler yeniden tasarlamıyor.
 
 Derlemenin ortaya koyduğu şey koşulludur. Geri bildirim en güçlü uygulama olmuştur; dahil edilen bir çalışmada kişiselleştirilmiş sözcük dağarcığı geri bildirimi puanları neredeyse ikiye katlamıştır. Tam devretme ise öğrenmeyi daraltmış, çıktıyı karşılaştırmak ya da reddetmek onu derinleştirmiştir. Doğruluk branştan ziyade görev zorluğunu izlemiştir: BingChat ve Bard temel biyoloji sorularında %92,11'e ulaşmış, her araç üst düzey maddelerde %20'nin altına düşmüş ve otomatik puanlama insan değerlendirmecilerle %50,8 uzlaşıya ulaşmıştır. Anket çalışmaları dozdan ziyade derinliğe işaret etmektedir; [[wu-genai-secondary-innovation-digital-literacy-2026|Wu ve Zhang (2025)]], kullanım derinliğinin kullanım sıklığına değil kendini bildirilen yenilikçilik yetkinliğini izlediğini bulmuştur; bu kesitsel tasarımda yollar korelasyonları yeniden ifade etmektedir.
+
+**Kullanım, benimseme niyetinden değil, bilişsel yük aktarımından yapılanır.** 3.415 ortaöğretim öğrencisiyle yapılan bir ankette bilişsel yük aktarımı, içerik oluşturma ve problem çözmeyle (β = 0,615), yaratıcı üretimle (β = 0,412) ve istem yazmayla (β = 0,407) en güçlü ilişkilere sahipti; işlevsel GenAI bilgisi ise en güçlü biçimde eleştirel değerlendirmeyle (β = 0,340) ilişkiliydi. Model, içerik oluşturmadaki varyansın %37,9'unu ve eleştirel değerlendirmedeki varyansın %17,9'unu açıklamıştır; yazarlar yolları nedensel etkiler değil yönlü belirtimler olarak ele almaktadır ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby vd., 2027]]).
 
 Benimseme niyeti izler; kaygı ondan sonra etkiler. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang ve An (2026)]], [[anxiety-and-stress|YZ kaygısının]] niyetle ilişkisiz olduğunu (β = 0,056, p = 0,123) ancak üç davranışın da olumsuz olduğunu, en güçlü şekilde ise çıktıyı uygulamayla (β = −0,247) bulmuştur; modelde yarar öncüdür ve yetişkin beklentileri yetkinliğe üstün gelmiştir. Ölçüm aynı zamanda pilot düzeydedir: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi ve Taibi (2026)]] 93 öğrenci üzerinde 19 maddelik bir tutum ölçeğinden üç faktör tutmuştir, doğrulayıcı bir model yoktur.
 

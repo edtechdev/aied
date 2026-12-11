@@ -1,14 +1,14 @@
 ---
 title: Divisão digital
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 connected_resources: [public-ai-libraries]
 ---
@@ -93,12 +93,13 @@ A instrução escolar estruturada em IA é um catalisador psicológico, mas não
 - **A provisão virtual não escapa automaticamente à conta de equipamentos.** Uma [[meta-analysis-systematic-review|revisão sistemática]] de 11 estudos de gêmeos digitais no ensino superior de STEM encontrou custos de hardware de \$2.000-\$15.000 por nó funcional de estação de trabalho em quatro estudos, com entidades físicas limitando o acesso a 1–3 estudantes simultâneos em cinco, e nenhum estudo incluído produziu uma análise de retorno sobre o investimento ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-Gonzalez et al. (2026)]]). A revisão [[benchmark|compara]] esse custo de entrada contra equipamentos físicos de caracterização que custam de \$30.000 a mais de \$150.000.
 - **Esta divisão pode ser mais rasa do que a da internet foi.** Pareando o uso de IA generativa de 2025 de cada país com o ano da internet de uso geral comparável, a lacuna educacional foi menor em 13 dos 16 países que puderam ser pareados, de 35 ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Um patamar de capacidade existe dentro do acesso.** Docentes que pagavam por conta própria uma assinatura mensal de \$20 relataram mais erros e funcionalidades restritas em comparação com colegas em contas institucionais pagas — uma divisão no que a ferramenta consegue fazer, e não em se ela é alcançável ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+- Uma camada paga compra uma resposta melhor, não um veredito diferente, e um servidor de chat do curso pode compartilhar a diferença. Nos conjuntos de problemas de múltipla escolha de um curso de filosofia, o ChatGPT-3.5, gratuito o tempo todo, pontuou de C- a C+, enquanto o ChatGPT-4 pontuou de A- a A nos três trimestres, uma diferença de 16,25 pontos no trimestre mais estreito. Como uma resposta publicada serve a todos os matriculados a partir de uma única assinatura, a divisão de acesso pago limita o que um estudante consegue produzir sozinho, e não o que uma turma consegue entregar ([[summative-assessment|avaliação somativa]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] reenquadra o terceiro nível como uma propriedade da estrutura de repertório: a lacuna de IA é a oportunidade desigual de construir um repertório midiático relacionado à aprendizagem no qual a IA generativa é combinada com livros didáticos, fontes especializadas e apoio social para verificação, e não apenas acesso ou competência.
 
 ## Conexões com conceitos relacionados
 
-A divisão digital é uma preocupação central da pesquisa em [[equity-in-ai-education|equidade na educação com IA]], estreitamente ligada ao [[ai-literacy|letramento em IA]] (posicionado como um mecanismo central para abordar barreiras estruturais), e à [[ethics|ética]] e à [[bias-mitigation|mitigação de viés]] (já que o viés algorítmico afeta desproporcionalmente grupos marginalizados). Ela se conecta a [[ai-education|IA na educação]] e ao [[higher-ed|ensino superior]] como os contextos em que as lacunas de acesso e de capacidade se manifestam, e se relaciona com a [[student-experience|experiência do estudante]] à medida que molda quem pode participar significativamente da aprendizagem moldada pela IA.
+A divisão digital é uma preocupação central da pesquisa em [[equity-in-ai-education|equidade na educação com IA]], estreitamente ligada ao [[ai-literacy|letramento em IA]] (posicionado como um mecanismo central para abordar barreiras estruturais), e à [[ethics|ética]] e à [[bias-mitigation|mitigação de viés]] (já que o viés algorítmico afeta desproporcionalmente grupos marginalizados). Ela se conecta a [[ai-education|IA na educação]] e ao [[higher-ed|ensino superior]] como os contextos em que as lacunas de acesso e de capacidade se manifestam, e se relaciona com a [[student-experience|experiência do estudante]] à medida que molda quem pode participar significativamente da aprendizagem moldada pela IA. A escolarização rural e remota é um contexto em que essas lacunas se acumulam; veja [[rural-education|educação rural]].
 
 ## O que isso significa na prática
 

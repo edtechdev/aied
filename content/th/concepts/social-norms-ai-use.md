@@ -14,7 +14,7 @@ connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detector
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T01:55:16-05:00"
-updated: "2026-12-02T01:55:16-05:00"
+updated: "2026-12-10T23:27:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -63,7 +63,7 @@ updated: "2026-12-02T01:55:16-05:00"
 
 บรรทัดฐานที่ทำให้คนที่ยังไม่ได้ลงมือทำรู้สึกผิดกำลังทำงานผ่านการคาดการณ์ล่วงหน้า นั่นคือกลไกกำกับที่มีจริง และมันมองไม่เห็นสำหรับการตรวจสอบนโยบายใด ๆ ที่ดูเพียงสิ่งที่คณาจารย์และผู้เรียนทำ
 
-การสำรวจนักศึกษาระดับปริญญาตรี 409 คนวางกลไกเดียวกันนี้ไว้ในสมการถดถอย: การรับรู้ว่าผู้อื่นเปิดเผยและความสบายใจกับผู้สอนเป็นตัวทำนายที่แข็งแกร่งที่สุดของการเปิดเผยของผู้เรียนเอง เหนือกว่าการปลดปล่อยทางศีลธรรม ([[qu-wang-disclose-or-not-genai-2026|Qu และ Wang (2026)]]) สิ่งที่ผู้เรียนถือว่าเป็นบรรทัดฐานคือสิ่งที่พวกเขาเชื่อว่าเพื่อนทำ ซึ่งเป็นการรับรู้ที่การศึกษาด้านการรับรู้ข้างต้นแสดงว่าเป็นแบบหยาบอย่างเป็นระบบ การเปิดเผยตามหลักฐานนี้เป็นการตอบสนองต่อบรรทัดฐานที่เชื่อว่ามีอยู่ มากกว่าต่อกฎที่เขียนไว้หรือต่อมาตรฐานทางจริยธรรมส่วนบุคคล
+การสำรวจ[[undergraduate-education|นักศึกษาระดับปริญญาตรี]] 409 คนวางกลไกเดียวกันนี้ไว้ในสมการถดถอย: การรับรู้ว่าผู้อื่นเปิดเผยและความสบายใจกับผู้สอนเป็นตัวทำนายที่แข็งแกร่งที่สุดของการเปิดเผยของผู้เรียนเอง เหนือกว่าการปลดปล่อยทางศีลธรรม ([[qu-wang-disclose-or-not-genai-2026|Qu และ Wang (2026)]]) สิ่งที่ผู้เรียนถือว่าเป็นบรรทัดฐานคือสิ่งที่พวกเขาเชื่อว่าเพื่อนทำ ซึ่งเป็นการรับรู้ที่การศึกษาด้านการรับรู้ข้างต้นแสดงว่าเป็นแบบหยาบอย่างเป็นระบบ การเปิดเผยตามหลักฐานนี้เป็นการตอบสนองต่อบรรทัดฐานที่เชื่อว่ามีอยู่ มากกว่าต่อกฎที่เขียนไว้หรือต่อมาตรฐานทางจริยธรรมส่วนบุคคล
 
 ## คู่มือกฎของท้องถิ่น: สาขาวิชาและชั้นเรียน
 

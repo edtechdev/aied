@@ -1,7 +1,7 @@
 ---
 title: וידאו בחינוך
 created: "2026-10-12T19:55:00-04:00"
-updated: "2026-11-23T13:45:00-05:00"
+updated: "2026-12-10T19:43:07-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -9,7 +9,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -49,7 +49,7 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 - **וידאו הוראה המיוצר ומותאם-אישית על ידי בינה מלאכותית.** חוט מרכזי שואל האם תלמידים מקבלים וידאו המיוצר על ידי בינה מלאכותית וכיצד הוא משווה לתוכן המוקלט על ידי אדם. [[ai-generated-instructional-videos-computing-ed|סקרי תלמידים בחינוך מחשבים]] חוקרים תפיסות והעדפות לוידאו הוראה המיוצר על ידי בינה מלאכותית. בפריסת שדה גדולה, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] מצאו שתלמידים העדיפו וידאו המיוצר על ידי בינה מלאכותית ומותאם-אישית על הרצאות מוקלטות-אדם לא-מותאמות-אישית — העדפה שבה אפקט ההתאמה האישית עלה על הערך שניתן למציג אנושי. [[ai-video-dual-gatekeeping-2026|מחקר שמירה כפולה]] מראה כיצד פיקוח מרצה ("שמירה") על פני שני שלבים של ייצור וידאו בינה מלאכותית מייצר פלט מעוגן-פדגוגית יותר, ומתחבר לעיצוב של [[human-in-the-loop-ai|אדם בלולאה]].
 - **יצירת וידאו אדפטיבית ומובנית.** [[courseblueprint-adaptive-video-generation|CourseBlueprint]] מציע צינור מובנה שמייצר וידאו פדגוגי אדפטיבי מעוגן בקורפוסי קורס, ומראה שמבנה פדגוגי מפורש — ולא רק [[ai-literacy|שטף בינה מלאכותית]] — מניע וידאו בינה מלאכותית אפקטיבי. [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] מיישם את אותה הלוגיקה בקנה מידה של הרצאה שלמה: מ-31 הרצאות לתואר שני הוא ייצר 209 סרטונים לבריאות, פיננסים, אנרגיה וקהל גנרי, ו-25 מומחים תואמי-תחום המדרגים 92 מהם הציבו 87% בנקודת האמצע או מעליה שנכתבה כ"איכות של הרצאות MOOC סטנדרטית" (ממוצע 3.42 מתוך 5), בעלות API של כ-\$0.22 לדקה — כאשר קול, תזמון שקופיות ופריסה היו הפגמים החוזרים.
-- **לולאת למידה מנציחה עיבוד טוב יותר.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] מתכננים כל וידאו כסטוריבורד של מטרות, הפעלת ידע קודם, דוגמאות מעובדות ובדיקות אבחוניות, מקושר לחידון הנמנע מדוגמאות הווידאו ולתיקון לכל אופציה שגויה; 96.9% מתוך 32 מרצים שפטו שהלולאה יותר אפקטיבית מווידאו עצמאי.
+- **לולאת למידה מנציחה עיבוד טוב יותר.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] מתכננים כל וידאו כסטוריבורד של מטרות, הפעלת ידע קודם, [[worked-examples|דוגמאות מעובדות]] ובדיקות אבחוניות, מקושר לחידון הנמנע מדוגמאות הווידאו ולתיקון לכל אופציה שגויה; 96.9% מתוך 32 מרצים שפטו שהלולאה יותר אפקטיבית מווידאו עצמאי.
 - **אנליטיקת למידה של וידאו ותשומת לב.** כרית וידאו חושפת כיצד לומדים מתערבים. [[engagement-assessment-video|הערכת מעורבות בלמידת וידאו]] ו[[savvy-student-attention-video-learning|SAVVY]] ממחישים תשומת לב של תלמיד במהלך למידה מבוססת-וידאו, ותומכים ב[[learning-analytics|אנליטיקת למידה]], ב[[self-regulated-learning|ויסות עצמי]], ובאזהרה מוקדמת על ניתוק. עבודת פלח (למשל, [[adhd-video-segmentation-computing-education|פלח וידאו זמני]]) מתאימה וידאו להבדלים אינדיבידואליים.
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou, Kang and Nguyen (2026)]] מצמדים שלב תמלול MLLM עם שלב קידוד LLM טקסטואלי בלבד ב-GAIVA כדי להביא אמינות ברמת-אדם לניתוח וידאו כיתתי. הנחיות הקצאת-תפקידים הפיקו את התמלולים המאוזנים ביותר (דיוק M = 3.24, שלמות M = 3.86), קידוד כפול של מדרגים הגיע ל-ICC של 0.89 עד 0.99, וקידוד מבוסס-תמלול של GPT-4o הגיע ל-κ = 0.91 עבור שיתוף פעולה מתואם — מעל κ = 0.83 של אדם-אדם.
 - **קריאה נוירונית של קידוד וידאו.** שחזורי [[sensor-and-gaze-analytics|EEG]] של פריימים שניצפו היו דומים סמנטית יותר עבור שאלות שנענו נכון (M = 71.43) מאשר עבור שאלות שנענו בטעות (M = 62.30, p < .001), וחוסר יישור זמני שיטתי — שחזורים שדמו לפריימים קודמים — היה ניתן לכימות כמדד פיזור הקשור לביצועים ([[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]]).
@@ -66,6 +66,8 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 ## עיצוב, אתיקה ומידה
 
 ייצור וידאו בינה מלאכותית אפקטיבי דורש מבנה פדגוגי ופיקוח אנושי, ומעלה דאגות נבדלות: מציגים של בינה מלאכותית עלולים לעורר אי-נוחות או חוסר אמון ("עמק המסתורין"); וידאו יוצר מסכן אי-דיוק עובדתי שלומדים עלולים לא לתפוס; קנה מידה של התאמה אישית דורש איסוף או הסקת תכונות לומד, עם דאגות [[privacy|פרטיותיות]], הטיה ו[[governance|ממשל]] הנלוות; ותת-קבוצה של לומדים מתנגדים על עקרונות להוראה המיוצרת על ידי בינה מלאכותית (השפעה סביבתית, כוח עבודה, אוטומציה, [[academic-integrity|יושר אקדמי]]). המידה היא גם כן במהפך — ראיה רבה נשענת על העדפה מוצהרת וערך נתפס ולא על תוצאות למידה אובייקטיביות, ולכן נתוני העדפה צריכים להיקרא לצד (לרוב צפויים) נתוני תוצאה.
+
+כלי שפונה למורים יכול להתחיל ככלי שפונה לסטודנטים ולהשתנות בגלל מי שבדק אותו. [[christensen-reveal-ai-educational-video-2026|Christensen ועמיתיו]] יצאו לבנות ממליץ שמציב סרטונים נבחרים מול תלמידים, ושש קבוצות מיקוד של מחנכים, מועצה מייעצת ושני סבבי אב-טיפוס העבירו אותו לחיפוש בהובלת מורה ולדיון בכיתה שלמה. אותם מחנכים דירגו את ציוני האיכות שהמערכת מייצרת מתחת לשיקול הדעת של עמית, וזו המגבלה שכל עיצוב של המלצת סרטונים יורש: מורים שמסננים קטע צריכים לדעת למה הוא מתאים לשיעור, ודירוג של מודל אינו מספק את הסיבה הזו.
 
 ## השלכות לפרקטיקה
 

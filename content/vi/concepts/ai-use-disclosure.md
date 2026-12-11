@@ -1,7 +1,7 @@
 ---
 title: "Tuyên bố sử dụng và công bố AI (AI Use and Disclosure Statements)"
 created: "2026-11-30T10:16:17-05:00"
-updated: "2026-11-30T10:16:17-05:00"
+updated: "2026-12-11T00:01:48-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: "concepts/ai-use-disclosure"
-source_updated: "2026-11-30T07:29:16-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -49,8 +49,11 @@ Khai báo sử dụng AI yêu cầu hoặc mời gọi sinh viên nêu rõ liệ
 
 Công bố là cơ chế khiến công việc có AI hỗ trợ trở nên *hữu hình* và do đó có thể quản trị — đối tác của [[academic-integrity|liêm chính học thuật]] và là điều kiện tiên quyết cho [[trust|niềm tin]] giữa sinh viên và giảng viên. Không có tính minh bạch về việc dùng AI, nhà giáo dục không thể phân biệt hỗ trợ chính đáng với hành vi sai trái, không thể hiệu chỉnh [[feedback|phản hồi]], hay phát hiện các khoảng cách công bằng. Nhưng nghiên cứu cho thấy công bố còn là một **quá trình [[affective-computing|tình cảm]] và xã hội**, không chỉ là một quá trình chính sách.
 
+Một trục khác đến từ đào tạo giáo viên ngôn ngữ, nơi câu hỏi không phải là việc sử dụng có được khai báo hay không mà là hình thức được sinh tạo có được đưa ra để xem xét hay không. Tafazoli và Stockwell (2026) phân biệt tính sinh tạo công khai, trong đó một đóng góp vẫn hiển thị và mở cho việc sửa đổi, với tính sinh tạo ẩn, trong đó hình thức được sinh tạo lặng lẽ thay thế lập luận có hệ quả của người học mà không có sự công bố có trách nhiệm ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli & Stockwell, 2026]]). Họ tách điều này khỏi quyền riêng tư và sự cho phép một cách có chủ ý: việc soạn thảo riêng tư có thể mang tính phát triển, và một lớp học có thể chứa tính sinh tạo ẩn khi đầu ra được chấp nhận mà không bị chất vấn. Đọc theo cách này, một lời khai báo là bằng chứng của trách nhiệm giải trình chứ không phải bản thân trách nhiệm giải trình.
+
 ## Nghiên cứu cho thấy gì
 
+- **Giá trị và việc báo cáo thiếu cùng tồn tại.** Trong một khảo sát của La Trobe, 64% của 50 người trả lời thấy giá trị trong việc khai báo sử dụng AI và 60% của 55 người cho rằng nó thúc đẩy sự phản tư, song 38% của 50 người thừa nhận đã báo cáo thiếu ([[ai-declarations-education-scoping-2026|Bellamy, Ross & Harris, 2026]]).
 - **Công bố là hiếm và bị thúc đẩy bởi lo âu.** Qua nhiều nghiên cứu, phần lớn sinh viên không công bố việc dùng AI với giảng viên. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov và cộng sự (2026)]] phát hiện chỉ khoảng 34% sinh viên kinh tế thừa nhận dùng AI và việc công bố còn hiếm hơn, được thúc đẩy bởi "lo âu vì bị trừng phạt". [[vetter-hidden-cost-disclosure-genai-2026|Vetter và cộng sự (2026)]] phát hiện 66% sinh viên không bao giờ hoặc hiếm khi công bố, với nỗi sợ bị trừng phạt học thuật là lý do hàng đầu. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] ghi nhận **74% không tuân thủ** một khai báo bắt buộc tại [[business-education|Trường Kinh doanh]] King's.
 - **Những chính sách mơ hồ và mang tính trừng phạt thúc đẩy việc che giấu.** Khi các chính sách sử dụng AI không rõ ràng, không được thực thi, hoặc là lệnh cấm, sinh viên che giấu việc dùng thay vì tham gia. Các chính sách "sử dụng có giới hạn trong một số tình huống" dự báo công bố tốt nhất; các chính sách "không được phép" hoặc "không được biết" dự báo việc che giấu. Những chính sách rõ ràng, nhất quán và được xây dựng hợp tác được kêu gọi lặp đi lặp lại.
 - **Nghĩa vụ, không chỉ chế tài.** Hai quy tắc có cùng ý định lại tách công bố khỏi che giấu: [[mehreen-genai-policy-wording-2026|Mehreen và cộng sự (2026)]] phát hiện cách định khung theo hướng gian dối đi liền với việc sinh viên che giấu việc dùng, trong khi việc buộc sinh viên chịu trách nhiệm về đầu ra không chính xác đi liền với quyền sở hữu và tính minh bạch.

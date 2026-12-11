@@ -1,13 +1,13 @@
 ---
 title: Ricerca con metodi misti
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T20:07:14-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: "concepts/mixed-methods-research"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,7 @@ Di 394 studi sull'[[generative-ai|IA generativa]] nell'istruzione superiore, 213
 - **Integrazione senza pooling.** [[wang-reflective-ai-use-engagement-programming-2026|Wang e Zhao (2026)]] coordinano un'indagine (N = 131), la codifica umana di 66 testi di Critical Engagement, e log di programmazione (N = 1.423) che provengono da campioni diversi e non vengono mai fusi, assegnando al ramo della traccia senza IA un ruolo di verifica dei limiti anziché uno confermativo — a ciascun filone è assegnato un compito inferenziale distinto invece di essere riportati uno accanto all'altro.
 - **Progettazione e valutazione.** [[genai-feedback-design-multisite-experiment|Un esperimento multisito sulla progettazione del feedback di IA generativa]] combina la misurazione sperimentale degli esiti con feedback qualitativo da chi apprende, integrando la stima quantitativa dell'effetto con la guida alla progettazione.
 - **Evidenza di processo dentro un grande trial.** [[mata-sustaining-ai-enabled-student-support-2026|Mata e colleghi (2026)]] abbinano l'osservazione del sistema e le discussioni con gli amministratori a una valutazione randomizzata quadriennale di 8.708 studenti su otto semestri, potenziata per rilevare effetti di 0,05 deviazioni standard, sicché lo stesso studio spiega le condizioni organizzative che hanno sostenuto un programma di [[conversational-ai|chatbot]] e riporta nulli strettamente limitati su GPA e persistenza.
+- Un filone può anche perdere il confronto per cui era stato raccolto. In un'indagine appaiata su tre campus, 34 membri del personale e 234 o 235 studenti hanno risposto a dieci item paralleli, e il testo libero di 33 membri del personale e 121 studenti è stato poi aggregato in un'unica analisi tematica. I punteggi potevano essere confrontati per ruolo; i resoconti no. La divergenza tra essi — il personale che valutava i rilevatori più in alto degli studenti mentre il testo aperto di nessuno dei due ruoli li approvava — è rimasta non interpretabile. L'integrazione richiede che il [[qualitative-research|filone qualitativo]] porti la variabile di raggruppamento che il filone quantitativo confronta ([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
 - **Triangolare un fenomeno di politica.** Uno studio sul rinvio della privacy degli studenti nell'EdTech abbina dodici colloqui semi-strutturati a un audit documentale di 48 piattaforme valutato da due codificatori per l'affidabilità inter-valutatore (κ di Cohen medio = 0,781), usando i colloqui per spiegare perché la privacy viene rinviata e l'audit per mostrare il pattern di divulgazione che il rinvio produce — un progetto convergente in cui nessun filone da solo potrebbe sostenere l'affermazione ([[edtech-privacy-deferral-2026|Nair e Greenstadt, 2026]]).
 

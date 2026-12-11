@@ -7,9 +7,9 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-02T02:54:08-05:00"
+updated: "2026-12-10T23:58:14-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -49,6 +49,7 @@ updated: "2026-12-02T02:54:08-05:00"
 - **การประเมินเครื่องมือการเรียนรู้ด้วยเอไอ** [[rhaimi-productivemath-2025|ProductiveMath]] [[supplynet-visual-exploratory-learning|SupplyNet]] และ[[anvil-ai-educational-animations|แอนิเมชันการศึกษา]]ถูกประเมินด้านการใช้งานและ UX
 - **ปฏิสัมพันธ์ระหว่างมนุษย์กับหุ่นยนต์และ[[conversational-ai|เอไอสนทนา]]** [[icub-humanoid-storytelling-llm-hri-2025|การศึกษาการเล่าเรื่องด้วยฮิวแมนนอยด์]]เป็นการศึกษาการใช้งานปฏิสัมพันธ์ที่ขับเคลื่อนด้วย[[llm|LLM]]อย่างชัดเจน [[conversational-ai-agents-umbrella-review-2026|การทบทวนแบบร่มของตัวแทนเอไอสนทนา]]ระบุการใช้งานและคุณภาพปฏิสัมพันธ์เป็นแก่นที่ปรากฏซ้ำ
 - **การออกแบบและการปรับปรุง** ผลการวิจัยการใช้งานป้อนการออกแบบแบบวนซ้ำ (ดู[[design-thinking|การคิดเชิงออกแบบ]]และ[[learning-design|การออกแบบการเรียนรู้]]) ปรับปรุงเครื่องมือก่อนหรือควบคู่กับการทดสอบประสิทธิผล
+- **คุณลักษณะการใช้งานในฐานะการวินิจฉัยความล้มเหลวของการออกแบบ** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] นำคุณลักษณะห้าประการของ Nielsen — ความสามารถในการเรียนรู้ ประสิทธิภาพ ความสามารถในการจดจำ ข้อผิดพลาด และความพึงพอใจ — มาใช้กับตัวแทนเอไอทางการศึกษา ข้อโต้แย้งของเธอคือช่องว่างในคุณลักษณะใดก็ตามคือความล้มเหลวทางการเรียนรู้ที่ฝังอยู่ในตัวสิ่งประดิษฐ์ ไม่ใช่การใช้ผิดของผู้เรียน อนุกรมวิธานนี้เป็นเชิงแนวคิดและไม่ได้เสนอมาตรวัดใด ๆ
 - **เครื่องมือวัดเดียวข้ามบริบท และเพดานที่จำกัดมัน** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça และคณะ (2026)]] ตรึงขอบเขตงาน ภาระงาน และเครื่องมือวัดให้คงที่ ขณะที่ระดับการศึกษาแปรผัน คะแนนของนักศึกษา 144 คนต่อคำตอบผลป้อนกลับ 893 ชิ้นและรายงาน 237 ชิ้นจึงเปรียบเทียบบริบทมากกว่าสาขาวิชา — และมีเพียงการรับรู้ความแม่นยำที่ต่างกันข้ามระดับ การศึกษายังระบุขีดจำกัดของการประเมินผู้ใช้แบบนี้: นักศึกษา 72.2 ถึง 86.4 เปอร์เซ็นต์ได้คะแนนเฉลี่ยอย่างน้อย 4 จาก 5 และผู้เขียนระบุว่าความแตกต่างที่ไม่มีนัยสำคัญของพวกเขาไม่ได้พิสูจน์ความเท่าเทียม เพราะไม่ได้กำหนดขอบเขตความคลาดเคลื่อนไว้ล่วงหน้า
 - **การออกแบบผู้ให้คะแนนที่รายงานเป็นส่วนหนึ่งของข้อค้นพบ** [[bespoke-industry-personalized-lecture-videos-2026|Puech และคณะ (2026)]] ให้ผู้เชี่ยวชาญที่ตรงสาขา 25 คนตัดสินบรรยายที่สร้างใหม่ 92 ครั้งเทียบกับ[[rubrics|เกณฑ์การให้คะแนน]]ที่ยึดกับ "คุณภาพของการบรรยาย[[online-teaching-and-learning|MOOC]]มาตรฐาน" โดยมอบวิดีโอแต่ละชิ้นให้ผู้ตรวจหนึ่งคน (k = 1) เพื่อกระจายคณะผู้ตรวจไปยังชุดบรรยายให้มากที่สุด แทนการเก็บคะแนนซ้ำ การแลกเปลี่ยนนี้ถูกจำลองไว้ ไม่ใช่ซ่อน: แบบจำลองจุดตัดสุ่มกำหนดความแปรปรวนคงเหลือประมาณ 35 เปอร์เซ็นต์ให้ผู้ตรวจ (ICC = 0.35) และช่วงความเชื่อมั่นถูกจัดกลุ่มตามผู้ตรวจ ซึ่งเป็นวิธีที่คณะผู้เชี่ยวชาญรายงานว่า "87 เปอร์เซ็นต์อยู่ที่หรือสูงกว่าเกณฑ์" พร้อมช่วงที่ซื่อตรง
 

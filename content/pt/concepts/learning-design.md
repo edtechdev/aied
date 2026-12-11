@@ -1,7 +1,7 @@
 ---
 title: Desenho da aprendizagem
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:08:53-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -92,6 +92,8 @@ O codesenho é a parte da prática de desenho em que o trabalho relacional é me
 
 Uma série de três MOOCs faz do fluxo de trabalho do próprio designer o objeto da instrução, separando demonstrações específicas de ferramentas dos princípios de desenho duradouros, para que o material sobreviva a novas versões de modelo ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
 
+**Cuidado e justiça são compromissos de tempo de design, não um módulo final.** Três desenvolvedoras educacionais que atuam no Egito e na África do Sul descrevem um modelo de design compassivo da aprendizagem construído sobre participação, justiça, cuidado e práxis, e o usam para argumentar que cursos de letramento em IA deveriam estabelecer a consciência crítica antes de introduzir as ferramentas ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt e Gachago, 2026]]). No relato delas, uma semana de ética no fim de um curso chega depois que os estudantes já formaram hábitos com as ferramentas. A consequência de design é que quem fala, de quem é o conhecimento representado e quem arca com o custo precisam ser resolvidos quando as atividades são escolhidas, e não quando o programa é auditado.
+
 ## Como o desenho da aprendizagem determina ganhos de aprendizagem
 
 O desenho da aprendizagem é a alavanca que decide se a IA produz [[learning-gains|ganhos de aprendizagem]] ou apenas desempenho inflado por IA. A evidência é consistente nisso: **a mesma ferramenta de IA rende grandes ganhos ou dano líquido, dependendo de como a experiência de aprendizagem é desenhada em torno dela.** [[instructional-guidance-genai-learning|Hou et al.]] mostraram que um referencial de prompting em cinco passos fundamentado em teoria da aprendizagem melhorou significativamente desfechos cognitivos de ordem superior, enquanto o acesso à IA sozinho não o fez; os referenciais de [[genai-mindtool-generative-learning|ferramenta mental]] e [[airis-cognitively-activated-ai-physics-2026|AIRIS]] preservam o trabalho cognitivo de quem aprende, para que resultem ganhos duráveis (e não eficiência de tarefa). Escolhas de desenho que protegem os [[learning-gains|ganhos de aprendizagem]] — andaimes que exigem uma tentativa do estudante, [[formative-assessment|avaliação formativa]] com medidas de desfecho sem auxílio e estrutura pedagógica que mantém quem aprende como agente — espelham o achado do campo (ver [[learning-gains|ganhos de aprendizagem]]) de que a IA é um ganho forte quando orienta e um dano quando responde. Inversamente, aulas integradas com IA mal desenhadas caem na [[cognitive-offloading|lacuna desempenho–aprendizagem]], em que o sucesso aparente mascara ausência de aprendizagem.
@@ -110,6 +112,8 @@ O modelo também é uma lista do que ele deixa de fora. Revendo as cinco fases d
 
 **Adote um referencial de princípios além de um modelo instrucional.** Um modelo no nível do curso estrutura um desenho; um referencial publicado define os critérios que muitos desenhos deveriam satisfazer. Um exemplo que vale ler por inteiro é o *Powerful Learning with Emerging Technology*, da Digital Promise, que organiza sua orientação sob três princípios — Baseado em Evidência, Centrado em Quem Aprende, Construtor de Habilidades —, cada um expandido em práticas e estratégias, e vincula [[privacy|privacidade]], [[explainable-ai|explicabilidade]] e justiça a práticas particulares como obrigações de segurança, e não como extras opcionais.([[powerful-learning-with-emerging-technology-2025|Mills et al., 2025]])
 **Case a configuração de IA com a tarefa, não com a sofisticação.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] distingue quatro camadas — prompt, contexto, arnês e ciclo verificado — e aplica um princípio de camada minimamente suficiente: use a configuração menos complexa capaz de um resultado verificável, já que orquestração adicional traz custos de coordenação, verificação, privacidade e compreensão.
+
+**A colocação é uma segunda decisão: em qual ambiente o modelo fica.** Um módulo de arte computacional do 3º ano rodou um componente pré-construído de [[generative-ai|Stable Diffusion]] dentro do TouchDesigner, o ambiente de programação visual baseado em nós em que os estudantes já construíam, de modo que a incorporação local e a mistura de dados textuais e visuais foram tratadas antes de os estudantes tocarem no modelo. O esforço deles foi para o que o modelo fazia com o seu material, e não para montar uma pilha de inferência, e 13% concordaram fortemente, com 45% concordando, que a versão incorporada era mais intuitiva que os sistemas generativos que já conheciam, enquanto 38% ficaram neutros ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **Use fluxos de trabalho multiagente baseados em papéis para produção de conteúdo.** Em vez de um prompt genérico, orquestre agentes/papéis distintos (corpo docente, designer instrucional, coordenador de curso) que colaboram por um pipeline definido — isso espelha como equipes reais de curso trabalham e rende materiais mais completos do que um único prompt.([[instructional-agents-multi-agent-course-gen|Yao et al., 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang et al. (2025)]])
 

@@ -1,7 +1,7 @@
 ---
 title: 学習デザイン
 created: "2026-10-10T22:38:12-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:37:34-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -92,6 +92,8 @@ Ailaの試行は、そのパターンに計画時間の数字を与えます。�
 
 3つのコースからなるMOOCのシリーズは、デザイナー自身のワークフローを指導の対象にし、道具に固有のデモンストレーションを、モデルのリリースを生き延びる恒久的な設計原理から切り分けています([[quintana-generative-ai-learning-design-partner-2025|Quintanaら(2025)]])。
 
+**ケアと正義は設計時のコミットメントであり、締めくくりのモジュールではない。** エジプトと南アフリカで働く3人の教育開発者は、参加、正義、ケア、実践を土台とする慈悲深い学習デザインのモデルを記述し、それを使って、AIリテラシーのコースは道具を導入する前に批判的意識を確立すべきだと論じる（[[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt and Gachago, 2026]]）。彼らの説明では、コースの終わりに置かれた倫理の週は、学生がすでに道具との習慣を形づくった後にやって来る。設計上の帰結は、誰が語るのか、誰の知識が表象されるのか、誰がコストを負うのかを、シラバスを監査するときではなく、活動を選ぶときに決めなければならないということである。
+
 ## 学習デザインが学習成果をどう決めるか
 
 学習デザインは、AIが[[learning-gains|学習成果]]を生むのか、それともAIによって膨らんだ成績にすぎないのかを決める梃子です。このナレッジベースの証拠は一貫しています。**同じAIツールでも、その周囲の学習経験がどう設計されるかによって、大きな成果にも純損失にもなります。**[[instructional-guidance-genai-learning|Houら]]は、学習理論に裏づけられた5段階のプロンプティングの枠組みが高次の認知的成果を有意に改善したのに対し、AIへのアクセスだけでは改善しなかったことを示しました。[[genai-mindtool-generative-learning|マインドツール]]と[[airis-cognitively-activated-ai-physics-2026|AIRIS]]の枠組みは、学習者の認知的作業を保つことで、課題効率ではなく持続的な成果が生じるようにします。[[learning-gains|学習成果]]を守る設計上の選択——学生による試行を求める足場かけ、非支援条件での成果測定を伴う[[formative-assessment|形成的評価]]、学習者を主体であり続けさせる教授法的な構造——は、AIはコーチするときには強い成果となり、答えるときには害になるという分野の知見(→[[learning-gains|学習成果]])を反映しています。逆に、設計のまずいAI統合の授業は、見かけ上の成功が学習の欠如を覆い隠す[[cognitive-offloading|成績–学習の乖離]]に陥ります。
@@ -110,6 +112,8 @@ AI支援の学習経験を構築するインストラクショナルデザイナ
 
 **インストラクショナルデザインのモデルに加えて、原理レベルの枠組みも採用する。** コースレベルのモデルは1つの設計を構造化しますが、公表された枠組みは、多くの設計が満たすべき基準を定めます。全文を読む価値のある例は、Digital Promiseの*Powerful Learning with Emerging Technology*です。これは3つの原理——Evidence-Based、Learner-Centered、Skill-Building——の下に指針を組織し、それぞれを実践と戦略に展開し、[[privacy|プライバシー]]、[[explainable-ai|説明可能性]]、公平性を、任意の付加事項ではなく安全上の義務として特定の実践に結びつけています。([[powerful-learning-with-emerging-technology-2025|Mills, 2025]])
 **AIの構成を、洗練度ではなく課題に合わせる。** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko(2026年)]]は、プロンプト、コンテキスト、ハーネス、検証済みループという4つの層を区別し、最小限に十分な層の原理を適用します。検証可能な結果を出せる最も複雑でない構成を用いるべきです。なぜなら、編成を加えるごとに調整・検証・プライバシー・理解のコストが伴うからです。
+
+**配置は第二の決定である。モデルをどの環境の内側に置くか。** 3年次の計算芸術のモジュールは、あらかじめ構築された[[generative-ai|Stable Diffusion]]のコンポーネントをTouchDesigner（学生がすでに使いこなしていたノードベースのビジュアルプログラミング環境）の内側で動かしたため、ローカルへの埋め込みやテキストと視覚データの混合は、学生がモデルに触れる前に処理されていた。彼らの労力は推論スタックの組み立てではなく、モデルが自分たちの素材に何をするかに向かった。組み込み版は、すでに知っていた生成システムよりも直感的だと、13%が強く同意し45%が同意した一方、38%は中立だった（[[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]）。
 
 **コンテンツ制作に役割に基づくマルチエージェントのワークフローを用いる。** 1つの汎用的なプロンプトの代わりに、定義されたパイプラインを通じて協働する、別個のエージェント／役割(教育担当教員、インストラクショナルデザイナー、コースコーディネーター)を編成してください——これは実際のコースチームの働き方を反映し、単一のプロンプトよりも完全な教材を生み出します。([[instructional-agents-multi-agent-course-gen|Yao, 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang, 2025]])
 

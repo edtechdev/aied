@@ -1,7 +1,7 @@
 ---
 title: "Chức năng điều hành (Executive Function)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-11T00:03:45-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/executive-function"
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [metacognition, cognitive-offloading, self-regulated-learning, cognitive-psychology, developmental-psychology, special-education, neurodiversity, scaffolding, assistive-technology, conversational-ai, generative-ai, teacher-role, higher-ed, k-12, longitudinal-research]
 connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sidorkin-extended-executive-cognition-2025, wilder-adhd-ai-interview-eye-tracking-2025, ayasrah-executive-function-learning-difficulties-scale-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, sharma-chatgpt-dependency-executive-dysfunction-stress-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, papasideri-cognitive-offloading-genai-narrative-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, le-cunff-neurodivergent-students-genai-higher-ed-2027]
@@ -76,11 +76,15 @@ Nghiên cứu của [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder và Stra
 
 Kết quả này cảnh báo không nên coi chức năng điều hành là một thứ duy nhất. Việc chuyển đổi nhiệm vụ dự báo hiệu năng trong một tình huống xã hội đòi hỏi cao. Ức chế và sự điều chỉnh tự báo cáo thì không. Mẫu nhỏ và phân tích bậc đã gộp ba mức lại, nên đây là một tín hiệu chứ không phải một hiệu ứng đã ổn định.
 
+Trẻ em và người lớn được giao cùng một nhiệm vụ ChatGPT khác nhau ở cách các mạng lưới điều hành của họ được huy động — sự ghép nối giữa mạng trán-đỉnh và mạng nổi bật mạnh hơn ở người lớn và chỉ tương quan với sáng tạo ở nhóm này, dù mức sáng tạo đo ngoài máy quét là tương tự ở cả hai nhóm ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus và cộng sự (2026)]]). Điểm nhiệm vụ có thể nằm cùng một mức giữa các độ tuổi trong khi bộ máy điều hành phía sau nó vẫn đang được lắp ráp.
+
 ## Hỗ trợ, điều chỉnh và khung đạo đức
 
 Tổng quan của [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh và Natoli]] trên 28 nghiên cứu về AI cho sinh viên đại học mắc ADHD coi công nghệ này là một khoảng trống về hỗ trợ chứ không phải về chẩn đoán. Các công cụ trải từ bộ phân loại có thể giải thích đến các bộ lập kế hoạch thích ứng và tác tử hội thoại. Bài tổng quan báo cáo cả hứa hẹn lẫn một ranh giới: một mô hình dựa trên phản xạ đồng tử đạt AUROC 0.856, trong khi một bộ phân loại SVM đạt độ chính xác 66,1 đến 68,8 phần trăm, thấp hơn mức mà việc dùng lâm sàng đòi hỏi.
 
 Thảo luận đạo đức của họ khái quát hóa vượt ra ngoài ADHD. Điều chỉnh, quyền riêng tư, sự đồng thuận và sự phụ thuộc quá mức thuộc cùng một câu hỏi. Một công cụ bù trừ tốt có thể loại bỏ việc luyện tập lẽ ra đã xây dựng năng lực, và người học ít có khả năng phán đoán sự đánh đổi đó nhất thường lại là người cần sự bù trừ nhất. Đó là một lập luận cho việc ghép hỗ trợ với công việc không có trợ giúp định kỳ, chứ không phải để từ chối hỗ trợ.
+
+Khung điều chỉnh hiếm khi chạm tới giao diện, dù chính giao diện đặt ra mức đòi hỏi. Những sinh viên thần kinh đa dạng đang tóm tắt trong Copilot mô tả những phiên dài là "một cơn ác mộng cuộn trang" và mất dấu việc mỗi luồng hội thoại chứa gì, một ma sát mà họ nêu như một thất bại thiết kế trừng phạt họ chứ không phải một khiếm khuyết cá nhân ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett và Compton (2027)]]). Giữ được vị trí của mình qua các luồng là công việc của trí nhớ làm việc, và một giao diện để mặc việc đó cho người học đang tính phí họ cho kiến trúc của nền tảng.
 
 ## Cấu trúc này đang đi về đâu
 

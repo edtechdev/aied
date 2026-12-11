@@ -9,7 +9,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
-updated: "2026-11-29T14:00:44-05:00"
+updated: "2026-12-10T22:34:14-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -75,6 +75,7 @@ updated: "2026-11-29T14:00:44-05:00"
 - **Партнёрство для сохранения педагогического доверия.** Перед лицом вызванной ИИ неопределённости и «стыда за ИИ» практики партнёрства, которые nurtured (пестуют) *педагогическое доверие* — уверенные, взаимные отношения обучения, открытые к неопределённости и совместно навигационные через диалог, — предлагают способ поддерживать relational core (реляционное ядро) образования ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **Молодёжь как совпроектировщики систем ИИ.** Подходы партисипаторного проектирования вовлекают исторически minoritized (маргинализованных) студентов как партнёров в проектировании систем ИИ, которые будут затрагивать их аудитории, surfaced students' values (выявляя ценности студентов) и [[ethics|этические]] обязательства ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **Жизненные реалии студентов как вход проектирования.** Рамки, такие как entangled pedagogy (переплетённая педагогика), illuminates the complex, «messy» realities (освещают сложные, «запутанные» реалии), с которыми студенты navigate (справляются) с ИИ, утверждая, что политика и руководство должны быть совместно спроектированы со студентами в свете их жизненного опыта, а не навязаны сверху ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
+- Предел партнёрства — это то, где находится интерпретативная власть, а не то, сколько голоса оно допускает. В исследовании генеративного ИИ в одном британском университете два обученных студенческих посла помогли задать цели и создали первые открытые коды, поэтому граница оценивания возникла на языке самих студентов; затем старшие академические сотрудники провели дедуктивный проход, который отобразил эти коды на [[self-determination-theory|теорию самодетерминации]], и этот проход определил главную находку. В отчёте нет ни показателя согласия между кодировщиками, ни негативного случая. Партнёрство дало обоснованные категории и оставило рамку за персоналом, а это более узкое утверждение, чем закрытие разрыва в голосе ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde и др., 2026]]).
 
 Эти нити разделяют основное утверждение: люди, которые будут жить с [[ai-education|ИИ в образовании]] — студенты, — должны быть meaningfully engaged (осмысленно вовлечены) в его формирование, иначе resulting tools, policies, and practices (полученные инструменты, политики и практики) рискуют быть ненадёжными, несправедливыми или неэффективными.
 
@@ -95,7 +96,7 @@ updated: "2026-11-29T14:00:44-05:00"
 
 ## Ключевые исследовательские темы
 
-- Улучшает ли партнёрство и как [[learning-gains|результаты обучения]], [[student-engagement|вовлечённость студентов]], [[motivation|мотивация]] и чувство принадлежности.
+- Улучшает ли партнёрство и как [[learning-gains|результаты обучения]], [[student-engagement|вовлечённость студентов]], [[motivation|мотивация]] и [[belonging|чувство принадлежности]].
 - Реляционные условия — доверие, психологическая безопасность, диалог, общая ответственность, — необходимые для возникновения партнёрств и их поддержания.
 - Как ИИ одновременно enables and complicates (дает возможности и осложняет) партнёрство: по мере того как студенты совместно проектируют инструменты и политики ИИ, и по мере того как дефицитные нарративы вокруг ИИ угрожают доверию, от которого зависит партнёрство.
 - Справедливость в партнёрстве: каким студентам дозволено участвовать, чьи голоса центрируются, и как формы всего класса в противопоставление избирательным формам распределяют выгоду.

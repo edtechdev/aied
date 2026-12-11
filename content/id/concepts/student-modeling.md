@@ -5,9 +5,9 @@ type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-12-10T18:47:00-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -98,7 +98,9 @@ Sinyal fisiologis dan tatapan memperluas basis pemodelan: pelacakan mata, EEG, a
 Miskonsepsi tersembunyi menunjukkan kegagalan yang sama dari sisi lain: [[correct-answer-trap-misconceptions|Imran dan Bulathwela (2026)]] menemukan pengklasifikasi yang disetel halus menangkap 57.4% jawaban benar yang dicapai melalui penalaran cacat, dan pada prevalensi 1.6% bahkan model penalaran berakurasi 83.6% meninggalkan 8 alarm palsu per deteksi — sehingga sinyal penguasaan berbasis kebenaran tidak lengkap sekaligus mahal untuk diperbaiki.
 
 **Bagaimana sebuah model divalidasi itu sendiri adalah pertanyaan validitas.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, dan Carvalho (2025)]] menunjukkan bahwa model pembelajar populer (BKT, BKT-with-Forgetting, AFM) tampak menangkap pembelajaran manusia hanya ketika dicocokkan secara retrospektif pada kumpulan data multi-sesi penuh; di bawah validasi silang berbasis waktu (walk-forward) — memprediksi sesi mendatang dari sesi sebelumnya, sebagaimana model semacam itu sebenarnya diterapkan — model tersebut melebih-lebihkan kinerja, melewatkan [[retrieval-spacing-interleaving|efek spasi]], dan salah mengurutkan kondisi latihan. Karena model yang ditambah peluruhan dan yang tanpa peluruhan berkinerja kira-kira setara di seluruh sesi, para penulis menyimpulkan bahwa peluruhan sering kali diserap ke dalam parameter pembelajar alih-alih benar-benar direpresentasikan. Pelajarannya bagi keluarga ini adalah bahwa representasi siswa yang setia harus divalidasi sebagaimana ia digunakan — dan bahwa mencampuradukkan kinerja sesaat dengan retensi jangka panjang menghasilkan model yang tampak akurat namun salah merepresentasikan siswa.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi dan Robb (2026)]] menunjukkan kegagalan yang sama dari sisi pengklasifikasi: menyimpulkan dimensi gaya belajar dari dialog [[problem-solving|pemecahan masalah]] 153 mahasiswa tampak sedang pada akurasi hingga recall per kelas menyingkap prediksi label dominan, dengan siswa Intuitive dan Global secara sistematis kurang teridentifikasi dan contoh few-shot kadang memperkuat bias kelas mayoritas.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi dan Robb (2026)]] menunjukkan kegagalan yang sama dari sisi pengklasifikasi: menyimpulkan dimensi gaya belajar dari dialog [[problem-solving|pemecahan masalah]] 153 [[undergraduate-education|mahasiswa sarjana]] tampak sedang pada akurasi hingga recall per kelas menyingkap prediksi label dominan, dengan siswa Intuitive dan Global secara sistematis kurang teridentifikasi dan contoh few-shot kadang memperkuat bias kelas mayoritas.
+
+**Sebuah pembaruan dapat merevisi pembelajar yang tidak ada hal baru dipelajari tentangnya.** Ketika siswa, latihan, dan konsep berbagi satu graf message-passing, mendaftarkan satu siswa pada penyegaran berikutnya mengganggu embedding tetangga beberapa hop jauhnya, sehingga profil siswa yang kembali bergeser tanpa bukti baru tentang siswa itu. Pembungkus continual-learning di sekitar tiga tulang punggung [[cognitive-diagnosis|diagnosis kognitif]] berbasis graf mengalahkan penyetelan halus naif di sebagian besar pengaturan, tetapi lupa tetap negatif untuk setiap pasangan dan pada ASSIST-17 dengan SeGCD pembungkus itu lebih banyak lupa daripada penyetelan halus (AF-ACC −0,2093 berbanding −0,1654), sehingga hanya pelaporan per kohort yang menunjukkan pembelajar mana yang bergeser ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Pemodelan era LLM
 
@@ -117,6 +119,12 @@ Estimator kotak hitam juga dapat disuling menjadi model kecil yang menjelaskan d
 ## Koneksi ke konsep lain
 
 Pemodelan pembelajar dan pengajaran adaptif mengalir ke [[learning-analytics|analitik pembelajaran]] ([[visualization|dasbor]] dan intervensi), [[formative-assessment|penilaian formatif]] (penilaian yang digerakkan analitik), dan [[feedback|umpan balik]] (apa yang dikatakan sistem kepada pembelajar). Ia terhubung ke [[ai-education|AI dalam pendidikan]] sebagai untaian inti AI untuk pendidikan.
+
+## Kosakata kembar digital
+
+Menyebut model siswa sebagai **kembar digital** telah menjadi hal biasa, dan metafora itu membawa satu gagasan yang berguna dan satu yang keliru. Yang berguna: sebuah model dapat dijaga mutakhir dari data langsung dan dijalankan ke depan, dan itulah yang dibutuhkan [[simulating-students|siswa tersimulasi]] agar berperilaku seperti pembelajar tertentu alih-alih rata-rata. Yang keliru: kembar dari sebuah rig laboratorium mencerminkan keadaan sistem fisik secara persis, dan tidak ada model siswa yang melakukan itu — ia menyimpulkan, dengan galat, dari bukti yang jarang.
+
+Jadi istilah itu layak dipertahankan untuk peralatan dan untuk [[virtual-labs|laboratorium virtual dan jarak jauh]], dan layak diganti dengan "model" ketika subjeknya adalah manusia. Kembar seorang pembelajar tidak dapat dikalibrasi terhadap kebenaran dasar seperti kembar sebuah mesin.
 
 ## Miskonsepsi Umum
 

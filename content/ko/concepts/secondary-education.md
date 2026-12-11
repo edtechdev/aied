@@ -1,14 +1,14 @@
 ---
 title: 중등 교육
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-15T06:35:09-05:00"
+updated: "2026-12-10T18:29:13-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 이 구간에서 사용은 거의 보편적입니다. 증거는 대부분 그것에 대한 서술입니다. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca 외(2026)]]는 33건을 종합했습니다. 26건은 기술이 어떻게 사용되었는지 서술한 반면 학생 변화를 검토한 것은 7건이었고, 원래의 교실 데이터를 수집한 것은 21건뿐이었습니다. 거의 모두 교사 주도이고 고립되어 진행되었는데, 이것이 84% 도입 수치가 감추는 패턴입니다. 학과가 재설계하는 것이 아니라 개별 교사가 실험하는 것입니다.
 
 이 검토가 확립하는 것은 조건부입니다. 피드백이 가장 강한 응용이었고, 포함된 한 연구에서는 맞춤 어휘 피드백이 점수를 거의 두 배로 올린 반면, 완전 위임은 학습을 좁혔고 산출물을 비교하거나 거부하는 것은 학습을 깊게 했습니다. 정확도는 과목보다 과제 난이도를 추적했습니다. BingChat과 Bard는 기초 생물학 문항에서 92.11%에 도달했지만, 모든 도구가 고차 문항에서는 20% 미만이었고, 자동 채점은 인간 평가자와 50.8% 일치에 도달했습니다. 설문 연구는 사용량보다 깊이를 가리킵니다. [[wu-genai-secondary-innovation-digital-literacy-2026|Wu와 Zhang(2025)]]은 횡단면 설계에서 사용 깊이가 자기 평정 혁신 역량을 추적한 반면 빈도는 그렇지 않음을 발견했으며, 그 경로들은 상관을 다시 진술합니다.
+
+**사용은 도입 의향이 아니라 인지적 외주화로 구조화됩니다.** 중등 학생 3,415명을 대상으로 한 설문에서, 인지적 외주화는 콘텐츠 생성 및 문제 해결(β = 0.615), 창의적 생산(β = 0.412), 프롬프트 작성(β = 0.407)과 가장 강하게 연관되었고, 조작적 생성형 AI 지식은 비판적 평가(β = 0.340)와 가장 강하게 연관되었습니다. 이 모형은 콘텐츠 생성 변량의 37.9%와 비판적 평가 변량의 17.9%를 설명했으며, 저자들은 이 경로들을 인과 효과가 아니라 방향성 있는 명세로 다룹니다([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby 외, 2027]]).
 
 도입은 의향을 따릅니다. 불안은 이후에 작용합니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang과 An(2026)]]은 [[anxiety-and-stress|AI 불안]]이 의향과 무관하지만(β = 0.056, p = 0.123) 세 행동 모두에는 부적이며, 산출물 적용에서 가장 강하다는 것을 발견했습니다(β = −0.247). 유용성이 선행하고 성인 기대가 역량보다 상위인 모형에서였습니다. 측정도 파일럿 수준입니다. [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi와 Taibi(2026)]]는 학생 93명의 19문항 태도 척도에서 세 요인을 유지했으며, 확인적 모형은 없었습니다.
 

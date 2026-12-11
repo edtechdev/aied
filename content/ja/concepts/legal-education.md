@@ -1,7 +1,7 @@
 ---
 title: 法学教育
 created: "2026-10-10T22:38:12-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -47,7 +47,7 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 
 現在、証拠の基盤は薄く政策に偏っています。1つの重要な記事がこのページを支えています。[[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley(2025年)]]は、ABA承認の米国の法科大学院全体にわたる制度的な生成AIの方針を調査・比較し、統治の枠組みを提案しました。その不均衡自体が知見であり、このページはそれを糊塗せずに示しています。
 
-実験的な証拠が届き始めています。[[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]]は、84 人の法学部の学部生を、生成AIが著したミステリーのロールプレイゲームか、同じ教員による講義に無作為に割り当てました。ゲーム群は知識と推論の事後テストではるかに高い得点でした（partial *η*² = 0.566）。
+実験的な証拠が届き始めています。[[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]]は、84 人の法学の[[undergraduate-education|学部生]]を、生成AIが著したミステリーのロールプレイゲームか、同じ教員による講義に無作為に割り当てました。ゲーム群は知識と推論の事後テストではるかに高い得点でした（partial *η*² = 0.566）。
 
 ## 法学教育にAIがどう現れるか
 
@@ -57,6 +57,8 @@ connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-gena
 - **順位表ではなく課題固有の能力の輪郭。** 盲検の手順の下、人間の司法試験水準に達した(累計得点26–79／100)同じ既製品のモデルはすべて、厳格な形式的制約の下での目標指向的な法律計画を要する公証人の試験に失敗しました——そしてその中に埋め込まれた意図的な罠に惑わされました([[llm-turing-test-italian-legal-exams-2026|Bertoliら(2026年)]])。
 - **ジャーナル、模擬裁判、指導。** 投稿の審査、弁論の準備、そして過去の試験・模範解答・コース教材で訓練された独自のモデルを用いる[[student-support-and-success|学業支援]]のプログラム。
 - **評価と誠実性。** 繰り返し現れる問題事例。開示されない起案、実在しない権威への引用、そして補助なしの分析を測らなくなった試験。
+
+- **一人の研究者が作れる模擬依頼人。** 1年次の憲法のチュートリアルでは、アクターによる依頼人面接を、プログラミング経験のない法学の研究者が AI コーディングツールで約500ドルをかけて作った音声エージェントに置き換えました。23人の回答者のうち18人が、比例原則の適用に役立ったと述べ、記録された対話からは事実と法の区分が不均一に保たれていたことが示されました（[[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]）。
 
 - **82件のスコーピングレビュー、その大半は非実証的。** [[lorteau-sarro-ai-legal-education-2025|Lorteau and Sarro (2025)]]は 26 か国からの 82 件の研究を写像し、74% が 2023 年以降に現れ、実証的なものは 22 件だけでした。支援なしのモデルは法科大学院の評価に合格しますが学生より下に位置し、詳細な指示と供給された権威によって性能は改善するものの、信頼できるものにはなりません。レビューの実用的な用途は、生成された教材、シミュレーション、ライティングの指導、AI 技能の教育です。中心的なリスクは受動的な依存であり、[[assessment-validity|評価]]がその圧力点です。
 

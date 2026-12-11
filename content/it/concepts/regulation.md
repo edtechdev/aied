@@ -1,7 +1,7 @@
 ---
 title: La regolamentazione dell'IA nell'istruzione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 foundations: [academic-integrity]
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: "concepts/regulation"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ I sistemi [[agentic-ai|agentici]] aprono un ulteriore divario. In un'analisi doc
 **Il divario è anche di evidenze, non solo di tempistica.** [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski and Hurley (2025)]] caratterizzano un settore professionale come intento a fare politica sotto la pressione del tempo e senza una base di evidenze con cui farla: la maggior parte delle [[legal-education|law schools]] statunitensi accreditate ABA ha assunto posizioni generalmente proibitive, riservando al tempo stesso la discrezionalità ai singoli docenti, e gli autori riportano l'assenza di consenso sulle pratiche di disclosure o di citazione e un tasso di risposta di circa il 15% all'indagine sulle politiche dell'ABA del 2024. La loro risposta normativa — linee guida chiare qualunque sia la posizione, il coinvolgimento degli [[stakeholders|stakeholder]] nella stesura, e una governance progettata per essere flessibile e rivista periodicamente — coincide con il [[crompton-governing-genai-higher-ed-delphi-2026|global Delphi consensus]], che tratta analogamente il mantenimento delle politiche come un meccanismo istituzionale ricorrente anziché un compito una tantum. [[coates-governing-academic-integrity-indicators-2025|Coates, Croucher and Calderon (2025)]] aggiungono la dipendenza inversa: il loro programma di riforma della governance conclude che è improbabile che lo sviluppo istituzionale dia i suoi frutti senza un abilitazione esterna da parte della regolamentazione, del benchmarking e della competizione tra istituzioni, rendendo gli enti di qualità e le agenzie regolamentari — e il confronto che impongono tra istituzioni — la condizione perché la riforma interna della governance metta radici.
 
 Un audit delle politiche di privacy delle [[edtech-platform|piattaforme EdTech]] offre a questa dipendenza un'istanza concreta. Su 48 piattaforme, la raccolta dei dati è stata divulgata in modo relativamente buono (media 1,81 su 2), mentre la disclosure sull'IA (0,90) e la responsabilità (1,07) erano in ritardo, e il 33% non forniva alcuna disclosure significativa sull'IA nonostante funzionalità di IA visibili. Le piattaforme [[k-12]] statunitensi hanno ottenuto il punteggio complessivo più alto (M = 7,47 contro 5,50 per l'istruzione superiore [[higher-ed|higher education]] statunitense) senza però guadagnare nulla in disclosure sull'IA o responsabilità. La regolamentazione, concludono gli autori, eleva solo ciò che nomina, per cui regole applicabili e standard di procurement piuttosto che impegni volontari devono rendere la [[privacy]] una condizione dell'adozione ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+
+Quali principi acquisiscano un meccanismo segue dove il diritto esterno crea un obbligo determinato. Su 73 politiche IA a livello di istituto di università tedesche, austriache e svizzere, le cinque dimensioni dell'IA responsabile si separavano nettamente sull'operazionalizzazione: trasparenza al 74,3%, supervisione umana al 57,1%, responsabilità al 37,1% e [[equity-in-ai-education|equità]] al 32,9%. Egloffstein e Heil spiegano il gradiente con l'ancoraggio giuridico — un dovere di dichiarazione rende la trasparenza economica da operazionalizzare, l'articolo 22 del GDPR e le regole dell'AI Act UE sulla valutazione automatizzata danno alla supervisione un obbligo determinato da citare, mentre responsabilità ed equità richiedono definizioni di ruolo, procedure di ricorso e strumenti autorizzati. È una spiegazione che il disegno non può testare, offerta anziché dimostrata ([[egloffstein-assessment-ai-policies-2026|Egloffstein e Heil, 2026]]).
 
 ## Connessioni
 

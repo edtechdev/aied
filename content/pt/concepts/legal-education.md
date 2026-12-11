@@ -1,7 +1,7 @@
 ---
 title: "Educação jurídica"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T21:36:01-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,7 @@ A educação jurídica prepara estudantes para uma profissão licenciada com sua
 
 A base de evidência é atualmente fina e carregada de política. Um artigo substancial ancora a página: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski e Hurley (2025)]] levantaram e compararam políticas institucionais de IA generativa entre faculdades de direito dos EUA aprovadas pela ABA e propuseram um framework de governança. Esse desequilíbrio é ele próprio um achado, e a página o sinaliza em vez de o encobrir.
 
-A evidência experimental começa a chegar: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] randomizaram 84 estudantes de graduação em direito para um jogo de role-play de mistério escrito por GenAI ou para a aula expositiva do mesmo instrutor, e o grupo do jogo pontuou muito mais alto em um pós-teste de conhecimento e raciocínio (η² parcial = 0,566).
+A evidência experimental começa a chegar: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] randomizaram 84 [[undergraduate-education|estudantes de graduação]] em direito para um jogo de role-play de mistério escrito por GenAI ou para a aula expositiva do mesmo instrutor, e o grupo do jogo pontuou muito mais alto em um pós-teste de conhecimento e raciocínio (η² parcial = 0,566).
 
 ## Como a IA aparece na educação jurídica
 
@@ -61,6 +61,7 @@ A evidência experimental começa a chegar: [[xie-genai-mystery-game-legal-educa
 - **Perfis específicos por tarefa, não um ranking.** Sob um protocolo cego, os mesmos modelos prontos para uso que alcançaram níveis humanos no exame da Ordem (notas cumulativas 26–79 de 100) todos falharam no exame de tabelionato, que exige planejamento jurídico dirigido a objetivos sob restrições formais estritas — e foram enganados por armadilhas deliberadas embutidas nele ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Revistas, tribunais simulados e orientação.** Triagem de submissões, preparação de advocacia e programas de [[student-support-and-success|apoio acadêmico]] usando modelos personalizados treinados em provas passadas, respostas-modelo e materiais de disciplina.
 - **Avaliação e integridade.** Os casos-problema recorrentes: redação não divulgada, citação de autoridade inexistente e provas que já não medem a análise sem ajuda.
+- **Clientes simulados que um único acadêmico consegue construir.** Um tutorial de direito constitucional do primeiro ano trocou entrevistas de cliente com atores por um agente de voz que um acadêmico de direito sem nenhuma experiência em programação construiu com ferramentas de programação por IA por cerca de 500 dólares; 18 de 23 respondentes disseram que ele os ajudou a aplicar o teste de proporcionalidade, e as transcrições mostraram a divisão entre fato e direito se sustentando de forma desigual ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **Uma revisão de escopo de 82 trabalhos, majoritariamente não empírica.** [[lorteau-sarro-ai-legal-education-2025|Lorteau e Sarro (2025)]] mapeiam 82 trabalhos de 26 países; 74% apareceram depois de 2023 e apenas 22 eram empíricos. Modelos sem ajuda passam em avaliações de faculdades de direito, mas ficam abaixo dos estudantes, e o desempenho melhora com instruções detalhadas e autoridade fornecida sem se tornar confiável. Os usos práticos da revisão são materiais gerados, simulações, coaching de escrita e instrução em habilidades de IA; seu risco central é a dependência passiva, com a [[assessment-validity|avaliação]] como ponto de pressão.
 

@@ -1,7 +1,7 @@
 ---
 title: आलोचनात्मक शिक्षाशास्त्र
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T15:45:16-05:00"
+updated: "2026-12-10T20:24:07-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
@@ -93,6 +93,8 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 **शोधकर्ताओं के लिए**
 
 - कक्षाओं में भागीदारी के ढंगों का वितरण रिपोर्ट करें, केवल औसत उपयोग नहीं, क्योंकि औसत यह छिपा देता है कि कोई आलोचनात्मक अभ्यास है या नहीं।
+
+क्रिटिकल AI साक्षरता इस शैक्षणिक रुख को विशेष रूप से AI प्रणालियों पर लागू करती है; कक्षा-अभ्यासों और साक्ष्य के लिए [[critical-ai-literacy|क्रिटिकल AI साक्षरता]] देखें।
 
 ## सामान्य भ्रांतियाँ
 

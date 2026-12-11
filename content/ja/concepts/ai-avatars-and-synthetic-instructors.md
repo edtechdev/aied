@@ -1,7 +1,7 @@
 ---
 title: AIアバターと合成講師
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ AIアバターは、モデルによって駆動される、レンダリングさ
 
 ## 合成された人間が占めうる6つの役割
 
-**画面上の講師。** クローン化されたプレゼンターが録画映像を届けます。大規模なオンライン学部科目で、[[personalized-ai-generated-videos-preference-2026|Tomlinson ら(2026年)]]は、教員からクローン化した HeyGen アバターで各トピックの3つの領域特化型変種をレンダリングし、公開前にレビューし、LMS に配信しました。
+**画面上の講師。** クローン化されたプレゼンターが録画映像を届けます。大規模なオンライン[[undergraduate-education|学部]]科目で、[[personalized-ai-generated-videos-preference-2026|Tomlinson ら(2026年)]]は、教員からクローン化した HeyGen アバターで各トピックの3つの領域特化型変種をレンダリングし、公開前にレビューし、LMS に配信しました。
 
 **チューターまたは教授学的エージェント。** [[elevate-genai-virtual-tutors|ELEVATE]]は、完全にローカルなハードウェア上で動作する3Dアバターチューターを構築し、ペルソナ、声、立場、ペースを制御する教師向けの層を備えています。[[aclime-pedagogical-agents-extended-reality-2026|ACLIME]]は、没入型メディアにおける同じ役割を描写します。導き、問い、説明するエージェントです。
 

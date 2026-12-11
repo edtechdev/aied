@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-01T19:02:16-05:00"
+updated: "2026-12-10T21:35:25-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -68,7 +68,7 @@ updated: "2026-12-01T19:02:16-05:00"
 
 การรู้คิดแบบกระจายให้ทั้งเลนส์สำหรับการออกแบบและเลนส์สำหรับการประเมิน สำหรับการออกแบบ มันถามว่าจะแบ่งสรรงานทางปัญญาระหว่างผู้เรียนกับเอไออย่างไรเพื่อรักษา (ไม่ใช่กัดกร่อน) ความเป็นผู้กระทำ [[metacognition|เมตาคอกนิชัน]] และการกำกับตนเองของผู้เรียนที่เป็นมนุษย์ สำหรับการประเมิน มันวางกรอบตัวชี้วัดความสำเร็จใหม่: แทนที่จะถามเพียงว่า "ผลการปฏิบัติงานดีขึ้นหรือไม่" DCog ถามว่าการกระจายของการรู้คิดสนับสนุนการเรียนรู้ที่ยั่งยืน ความเป็นผู้กระทำเชิงญาณวิทยา และความเป็นธรรมทางการศึกษาหรือไม่ มุมมองนั้นเชื่อมโยงกับข้อกังวลของ[[ai-ed-evaluation|การประเมินเอไอในการศึกษา]]และ[[learning-theories|ทฤษฎีการเรียนรู้]]
 
-Fowlin และคณะ (2026) นำการแบ่งสรรนั้นไปปฏิบัติเป็นลำดับสองระยะ: สร้างสมรรถนะหลักโดยไม่มีเอไอก่อน แล้วจึงนำเอไอเข้ามาเป็นหุ้นส่วนทางปัญญาที่ผู้เรียนประเมินข้อเสนอของมันอย่างมีวิจารณญาณ เพื่อป้องกันการสูญเสียทักษะที่เกี่ยวข้องกับระบบอัตโนมัติ ([[fowlin-operationalizing-learning-principles-ai|Fowlin และคณะ (2026)]])
+Fowlin และคณะ (2026) นำการแบ่งสรรนั้นไปปฏิบัติเป็นลำดับสองระยะ: สร้างสมรรถนะหลักโดยไม่มีเอไอก่อน แล้วจึงนำเอไอเข้ามาเป็นหุ้นส่วนทางปัญญาที่ผู้เรียนประเมินข้อเสนอของมันอย่างมีวิจารณญาณ เพื่อป้องกัน[[deskilling|การสูญเสียทักษะ]]ที่เกี่ยวข้องกับระบบอัตโนมัติ ([[fowlin-operationalizing-learning-principles-ai|Fowlin และคณะ (2026)]])
 
 **ความเชี่ยวชาญที่เป็นภายในเทียบกับความเชี่ยวชาญแบบกระจาย** กรอบ Cognitive Commons ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) แยกความเชี่ยวชาญที่เป็นภายใน (ความรู้เชิงโดเมนอันลึกซึ้งในจิตของแต่ละบุคคล) ออกจากความเชี่ยวชาญแบบกระจาย (การกำกับระบบมนุษย์–เอไอ) และให้เหตุผลว่าอย่างหลังขึ้นอยู่กับอย่างแรกผ่าน "เชือกผูกเชิงตรวจสอบ" (Validation Tether): การกำกับดูแลระบบแบบกระจายหรือระบบเอไออย่างมีประสิทธิผลตั้งสมมติฐานถึงความเชี่ยวชาญที่เป็นภายในซึ่งระบบเหล่านั้นอาจกัดกร่อนได้ สิ่งนี้ทำให้คำถามการออกแบบของ DCog คมขึ้น — การกระจายของการรู้คิดต้องไม่แลกมาด้วยความเชี่ยวชาญที่ใช้ตรวจสอบมัน
 

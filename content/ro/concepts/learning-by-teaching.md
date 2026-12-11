@@ -1,9 +1,9 @@
 ---
 title: Învățarea prin predare
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/learning-by-teaching"
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -77,6 +77,8 @@ Două alte valențe apar recurent în dovezi:
 ## De ce contează în educația cu IA
 
 Învățarea prin predare este contra-punctul constructiv, de [[active-learning|învățare activă]], la tiparul dominant al LLM-ului ca tutore. Acolo unde un tutore dă răspunsuri (și riscă [[cognitive-offloading|supra-dependența]]), un aranjament LbT îl face pe student profesor, forțând explicarea, detectarea lacunelor și construirea cunoștințelor. Aceasta poziționează LbT ca strategie-cheie pentru a transforma [[generative-ai|IA generativă]] dintr-o cârjă într-un instrument pentru învățare mai profundă și îl conectează la [[desirable-difficulties|dificultățile dezirabile]], la [[active-learning|învățarea activă]] și la [[constructivist|constructivism]] [[pedagogy|pedagogic]].
+
+**Tutelatul nu trebuie să fie pe un ecran.** Un mic studiu cu utilizatori a constatat că tineri adulți neurodivergenți cu dizabilități intelectuale și de dezvoltare au învățat un câine-robot alimentat de un LLM testându-i capacitățile, împărțind comenzile în pași și arătând spre indicii din mediu; participanții neurotipici au emis în mare parte comenzi-țintă ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Cadrul a fost o locuință simulată, nu o sală de clasă, așa că rezultatul este o ipoteză de design pentru agenți predabili întruchipați, nu o dovadă de câștiguri de învățare.
 
 ## Punerea învățării prin predare în practică
 

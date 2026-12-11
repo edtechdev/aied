@@ -1,7 +1,7 @@
 ---
 title: 総括的評価
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:07:08-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -9,7 +9,7 @@ level: [higher ed, k 12]
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_of: concepts/summative-assessment
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -59,10 +59,15 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 ナレッジベースの主要なテーマは、**総括的評価の形式が AI への頑健性を決める**ということです。課題がその場での、対面の、個人ごとに掘り下げられたパフォーマンスを求めるほど、学生が自分の学習を AI で代行することは難しくなります。
 
+移転可能性は、項目の難しさではなく答えの性質である。モデルが単独で答える項目は、それを参照する学生にとっての問題である。答えがクラスのチャンネルに投稿されうる項目は、登録する全員にとっての問題である。循環するのはモデルではなく答えであり、それによって一人の学生の近道がクラス全体の[[academic-integrity|インテグリティ]]の問題に変わるからだ。Woodは、コースの[[social-norms-ai-use|チャットサーバー]]に投稿する1人か2人の参加者でクラスの上限が決まること、そして無料のモデルがすでに彼自身のPHIL 007の項目をC−からC+で通過していたことを論じる（[[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]）。
+
+閉鎖式の試験は、受験の場からアシスタントを除くが、準備から除くわけではない。3年次の免疫学コースでは、1つのコホートが、最終評価の20%を占める閉鎖式試験の前に、Copilotで構造化された復習問題に取り組むよう促された。テスト2の平均は、促しなしで20点中14.31、促しありで14.60であり、有意差はなかった。机の上にアシスタントがいなかったため、この比較は置換ではなく復習に関するものであり、その評定はその受験時点での支援なしのパフォーマンスを証明するが、その背景の学習がどう生み出されたかは示さない（[[assessment-validity|評価の妥当性]]）（[[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]）。
+
 AI耐性のある形式は、成績を再考するのではなく成績を守るものである。監視付きの試験や口述試験は既存の価値観や慣行を安定化させるため、改革は成績が何を表すかではなく、成績証明書の段階で止まってしまう（[[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]）。
 
 - **[[oral-assessment|口述試験]]と評価。** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]]は、口述試験が低技術的で本質的に AI に頑健な総括的評価形式であると論じています。そのリアルタイムで対話的なやり取りは、暗記ではなく理解、[[critical-thinking|批判的思考]]、推論を試し、学生が AI で答えを生成して暗記することを防ぎ、専門職の実践を反映しています。[[socratic-tests-conversational-assessment|ソクラテス式テスト]]と[[code-review-genai-cs1|コードレビュー面接]]は、これを動的で対話的・面接形式の総括的評価に拡張しています。
-- **閉鎖式・監督下・無支援の測定。** [[generative-ai-reduced-study-time-math|証拠]]と[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模なフィールドデータ]]は、学生が AI を使う場合、水増しされた宿題や持ち帰り課題ではなく、監督下の閉鎖式試験が実際の学習の信頼できるシグナルであることを示しています。[[responsible-assessment-ai-era-stanford-2026|責任ある評価]]の枠組みは、これらの無支援の測定を妥当性に基づく再設計の中に組み込んでいます。試験がオンラインのまま行われる場合、[[remote-proctoring|リモート監督]]がその役割を担い、自動監督に関するコーパスの2つのレビューは、検出の成果と並んでプライバシーと[[bias-mitigation|公平性]]の懸念を見出しています（[[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra (2026)]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]）。
+- **閉鎖式・監督下・無支援の測定。** [[generative-ai-reduced-study-time-math|証拠]]と[[stromberg-generative-ai-learning-penalty-secondary-2026|大規模なフィールドデータ]]は、監視付きの閉鎖式試験——水増しされた宿題や持ち帰りの課題ではなく——が、学生が AI を使う際の実際の学習の信頼できる信号であることを示しています。[[responsible-assessment-ai-era-stanford-2026|責任ある評価]]の枠組みは、これらの無支援の測定を妥当性駆動型の再設計の中に埋め込みます。試験がオンラインのままである場合、[[remote-proctoring|遠隔監視]]がその役割を引き継ぎ、自動監視に関する2つのレビューは、検出の利得と並んでプライバシーと[[bias-mitigation|公平性]]の懸念を見出しています（[[automated-online-exam-proctoring-decade-review-2026|Malhotra et al. (2026)]]、[[academic-dishonesty-automated-proctoring-ai-2026|Malhotra et al. (2026)]]）。
+- 会話型の試験官も総括の役割で試されているが、それを運用することはそれを検証することと同じではない。実践対話を走らせたのと同じコース準拠のボットが、評価基準から抽出し試験項目を除いた15問の模擬試験を実施した。受験したのは6人だけで、公式試験の後であり、成績に影響せず、パフォーマンスにかかわらず50ユーロの商品券が支払われた。そのセッションの人間による評定は試験とρ = −0.14で相関した——6件では、どちら向きにも中程度の関連と区別できないヌルである。これはゼロ・ステークスでの実現可能性と順位一致であり、記録上の評定ではない（[[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]）。
 
 - **脆弱な課題を確認する双子と対にする。** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]]は、学習上の価値のために GenAI に脆弱な課題を残しつつ、同じ成果を評価する第2の課題と対にします。確認的な閾値や重み付けを通じて評点を相互依存にすることで、双子の課題が結果を認定する仕組みです。
 
@@ -81,7 +86,7 @@ AI耐性のある形式は、成績を再考するのではなく成績を守る
 - **自動採点には心理測定上の精査が必要である:** 高リスクな試験を LLM で採点するには、正確さだけでなく信頼性、公平性、妥当性の評価が必要です。
 - 採点誤差は成績帯にも依存します。公衆衛生学の試験提出物32件を通じて、LLM は尺度の両端を避けました——高速モードでは E も F も現れませんでした——一方、最良のモデルは人間の評点と 50.0% で完全に一致し、±1 段階以内では 90.6% で一致しました（[[llm-grading-assistants-public-health-2026|Brevik 他 (2026)]]）。
 - **AI は試験を生成することもできる:** AI による試験・課題の生成支援は、それ自体が品質評価を必要とする総括的評価設計上の新興の応用です。
-- **形式だけでなく評点の目的を見直す。** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]]は、伝統的な総括的で規範参照的な評点が、表層的で断片的な学習を助長し、学生に統制や透明性をほとんど与えず、内発的[[motivation|動機づけ]]を損ない、ストレスと[[well-being|不安]]を煽り、不平等を永続させながら、実世界での応用ではなくほぼ想起力を評価していると批判します。彼らは再評価、[[mastery-learning|スタンダードに基づく評点]]、ungrading を、総括的評価偏重の実践を和らげうる評点中心の革新として位置づけます。同時に、これらが[[business-education|管理教育]]では周辺的なにとどまっていることを認めます。その理由は規範的な障壁——相対評価、外的なシグナル（順位、インターンシップ、認証）、学生の道具的態度——にあり、制度的な支援を得た漸進的な実験を推奨しています。
+- **形式だけでなく評点の目的を見直す。** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy (2026)]]は、伝統的な総括的で規範参照的な評点が、表層的で断片的な学習を助長し、学生に統制や透明性をほとんど与えず、内発的[[motivation|動機づけ]]を損ない、ストレスと[[well-being|不安]]を煽り、不平等を永続させながら、実世界での応用ではなくほぼ想起力を評価していると批判します。彼らは再評価、[[mastery-learning|スタンダードに基づく評点]]、ungrading を、総括的評価偏重の実践を和らげうる評点中心の革新として位置づけます。同時に、これらが[[business-education|管理教育]]では周辺的なにとどまっていることを認めます。その理由は規範的な障壁——相対評価、外的なシグナル（順位、インターンシップ、認証）、学生の道具的な[[mindset|マインドセット]]——にあり、制度的な支援を得た漸進的な実験を推奨しています。
 
 ## よくある誤解
 

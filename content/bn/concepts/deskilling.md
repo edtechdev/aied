@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-10T20:51:12-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **ব্যক্তি।** মানুষটি আর সহায়তা ছাড়া করতে পারে না যা আগে করতে পারত, বা কখনো শেখেনি। এখানকার প্রত্যক্ষ প্রমাণ পরীক্ষামূলক ও সাম্প্রতিক।
 
 **ভূমিকা।** একটি চাকরি পুনর্বর্গ করা হয়, ফলে বিচার-দাবিদার অংশগুলি যন্ত্রের কাছে চলে যায় আর ব্যক্তি অবশিষ্টাংশ ধরে রাখে। [[professional-training|পেশাগত প্রশিক্ষণ]] ও [[vocational-education|বৃত্তিমূলক শিক্ষায়]] ক্ষতিটি বিস্মৃতি নয়, বরং ভূমিকাটি দৈনিক কী অনুশীলন করে তার পরিবর্তন।
+
+শিক্ষাবিদেরা ভূমিকা-স্তরটিকে ভেতর থেকে বর্ণনা করেন। যুক্তরাজ্যের একটি ব্যবস্থাপনা স্কুলের সব 205 জন কর্মীর ওপর একটি খোলা-প্রশ্ন সমীক্ষায় 43 জন উত্তরদাতা তাঁদের নিজেদের কেসের ব্যাখ্যা, প্রাসঙ্গিকীকরণ ও চূড়ান্ত লেখকত্ব ধরে রেখেছিলেন, অথচ খসড়া লেখা, সারসংক্ষেপণ ও প্রশ্ন-রচনা হস্তান্তর করেছিলেন। তাঁরা ক্ষতিটিকে সম্পাদনার বদলে জ্ঞানমূলক নাম দিয়েছিলেন: সারসংক্ষেপণ সেই পাঠটিই সরিয়ে দেয় যার মধ্য দিয়ে শাস্ত্রীয় বিচার টিকে থাকে, আর অভ্যাসগত ব্যবহার সেই প্রতিফলনকে নিরুৎসাহিত করবে যার ওপর কাজটি নির্ভর করে ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang ও Christopoulou, 2026]])। এটি প্রত্যাশিত, পর্যবেক্ষিত নয় এমন ক্ষতির স্ব-প্রতিবেদন, তাই এটি চিহ্নিত করে উত্তরদাতারা কোন অনুশীলনটি করা বন্ধ করবেন বলে আশা করেন। ভূমিকা-স্তরে ক্ষতিটি একটি সমতলীকরণ হিসেবেও প্রকাশ পেতে পারে: চীনের 904 জন বিশ্ববিদ্যালয় শিক্ষকের একটি জরিপে উচ্চ-কম্পাঙ্কের জেনারেটিভ-এআই ব্যবহার প্রযুক্তি-সক্ষমতা ও সেই জ্ঞানমূলক ক্রাফটিংয়ের মধ্যকার সংযোগ দুর্বল করে দিয়েছিল যা শিক্ষাগত উদ্ভাবনের পূর্বানুমান করেছিল ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie ও Zhao, 2026]])।
 
 **পেশা।** জুনিয়র সদস্যরা সেই সংগ্রাম এড়িয়ে যায় যা আগে জ্যেষ্ঠ বিশেষজ্ঞতা তৈরি করত, ফলে ক্ষেত্রের সেই মানুষদের ভান্ডার পাতলা হয়ে যায় যাঁরা যন্ত্র যাচাই করতে পারেন। এটি একটি সমষ্টিগত-কর্ম সমস্যা, ব্যক্তিগত ব্যর্থতা নয়।
 
@@ -93,7 +95,7 @@ ai_assist:
 
 দুটি প্রক্রিয়া আকাঙ্ক্ষামূলক নয়, পরীক্ষণযোগ্য। প্রতিটি পছন্দের আগে পরিণতিটি দৃশ্যমান করা অফলোডিং কমিয়েছে ও পরে সহায়তাহীন সাফল্য বাড়িয়েছে, যা সিদ্ধান্তটিকেই পাঠে পরিণত করে। নির্দিষ্টভাবে চাওয়া বাধ্যতামূলক করা অন্যটি: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] কেবল তখনই হস্তক্ষেপ করে যখন প্রশ্নটি খুবই অস্পষ্ট, এবং লক্ষ্যভিত্তিক [[help-seeking|সহায়তা চাওয়াকে]] সংজ্ঞায়িত করে শিক্ষার্থীর প্রয়োজনীয় জ্ঞান-উপাদান ও যে ধরনের সহায়তা-কাঠামো সে চায় তার দ্বারা।
 
-এখানে একটি সতর্কতা প্রযোজ্য। [[hahn-ai-worked-examples-physics-undergraduate-2026|একটি চ্যাটবট-প্রদত্ত বুদ্ধিদীপ্ত সমাধান-উদাহরণ]] একটি স্নাতক তড়িৎ-গতিবিজ্ঞান কোর্সে স্থির উদাহরণের চেয়ে কোনো শিখন-সুবিধা তৈরি করেনি; কেবল ব্যবহারযোগ্যতা বেড়েছে। "এআই-সমর্থিত" নিজে থেকে সক্রিয় উপাদান নয়।
+এখানে একটি সতর্কতা প্রযোজ্য। [[hahn-ai-worked-examples-physics-undergraduate-2026|একটি চ্যাটবট-প্রদত্ত বুদ্ধিদীপ্ত সমাধান-উদাহরণ]] একটি [[undergraduate-education|স্নাতক]] তড়িৎ-গতিবিজ্ঞান কোর্সে স্থির উদাহরণের চেয়ে কোনো শিখন-সুবিধা তৈরি করেনি; কেবল ব্যবহারযোগ্যতা বেড়েছে। "এআই-সমর্থিত" নিজে থেকে সক্রিয় উপাদান নয়।
 
 ## এআই ভালোভাবে ব্যবহার করা একটি দক্ষতা, যা শেখাতে হয়
 

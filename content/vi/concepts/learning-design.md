@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế học tập (Learning Design)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T10:58:25-05:00"
+updated: "2026-12-11T00:05:06-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -14,7 +14,7 @@ connected_videos: [ai-adapted-learning-designer]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Thiết kế học tập là ngành bắc cầu của [[ai-education|AI trong gi
 Đồng thiết kế là phần của thực hành thiết kế nơi công việc quan hệ là khó thay thế nhất. [[zeivots-postdigital-co-design-genai-2025|Zeivots và cộng sự (2025)]] coi [[generative-ai|GenAI]] như một người cộng tác không đáng tin cậy thay vì một công cụ soạn thảo, và xây một trình tự ba giai đoạn quanh chính sự không đáng tin đó: mô hình khơi gợi, đa dạng hóa và điều phối, trong khi nhóm chất vấn các cách định khung của nó, tạo ra những phản tự sự và tự nắm giữ việc cân nhắc. Điều còn lại thuộc về con người là việc thương lượng - những tiếng nói nào đang vắng mặt, cách định khung nào cả nhóm chọn, và sự hiểu biết chung sẽ là gì. Bài báo là một diễn đàn tập thể của mười chín tác giả không có thực nghiệm, nên trình tự đó là một đề xuất về thực hành chứ không phải một phương pháp đã được kiểm chứng.
 
 Một chuỗi MOOC ba khóa đặt chính quy trình làm việc của nhà thiết kế làm đối tượng giảng dạy, tách các minh họa đặc thù theo công cụ khỏi những nguyên tắc thiết kế trường tồn để tài liệu vẫn sống qua các lần phát hành mô hình ([[quintana-generative-ai-learning-design-partner-2025|Quintana và cộng sự (2025)]]).
+
+**Sự quan tâm và công bằng là những cam kết ở thời điểm thiết kế, không phải một mô-đun kết thúc.** Ba nhà phát triển giáo dục làm việc ở Ai Cập và Nam Phi mô tả một mô hình thiết kế học tập nhân ái được xây trên sự tham gia, công bằng, quan tâm và praxis, và dùng nó để lập luận rằng các khóa học về năng lực AI nên thiết lập ý thức phê phán trước khi giới thiệu các công cụ ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt và Gachago, 2026]]). Trong cách kể của họ, một tuần về đạo đức ở cuối khóa học đến sau khi sinh viên đã hình thành thói quen với các công cụ. Hệ quả thiết kế là ai được nói, tri thức của ai được đại diện và ai gánh chi phí phải được quyết định khi các hoạt động được chọn, không phải khi đề cương được kiểm toán.
 
 ## Thiết kế học tập quyết định kết quả học tập như thế nào
 

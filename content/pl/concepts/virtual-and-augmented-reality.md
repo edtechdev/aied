@@ -9,7 +9,7 @@ discipline: [medical education, stem education]
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
 connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-02T02:54:11-05:00"
+updated: "2026-12-10T22:32:16-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -72,6 +72,8 @@ Dowód przeciwny jest równie pouczający. W pierwszej metaanalizie interwencji 
 Najczystszy wynik negatywny pochodzi z wdrożenia w studiu, a nie z porównania modalności. W studiu projektowania architektonicznego z 27 studentami zespoły korzystające z potoku GenAI i wieloużytkownikowego XR odnotowały większy spadek pewności [[self-efficacy|własnej skuteczności]] projektowej (β = −1.675) i oczekiwania co do wyniku (β = −2.088) niż zespoły pracujące w normalnym trybie kursu, bez istotnej różnicy w ocenach prezentacji przez panel ekspertów ([[genai-xr-architectural-design-education-2026|Xiao i in., 2026]]). Autorzy wyjaśniają to komplementarnością zależną od fazy, z realnym tarciem — GenAI do uzewnętrzniania wstępnych pomysłów, XR do oceny przestrzennej i skali — obok problemów z kontrolą, wiernością wymiarową, wspólną uwagą i komfortem ruchu, co przypomina, że narzędzia immersyjne dodają koszty interakcji, a nie tylko możliwości.
 
 **Literatura jest młoda i rozproszona.** Mapowanie bibliometryczne edukacji STEM z VR wspieraną przez AI znalazło 241 publikacji w Dimensions w latach 2005–2025, ale 84.6% z nich ukazało się w latach 2023-2025, z punktem przegięcia wzrostu w 2023, a nie w czasie pandemii ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan i in., 2026]]). Wydajność cytowań była wysoka: 92 ze 127 publikacji z znormalizowanymi względem pola wynikami znajdowało się na poziomie średniej globalnej lub powyżej. Struktura społeczna dziedziny była jednak cienka — 774 z 789 autorów miało na koncie jedną publikację, a 185 z 209 miejsc publikacji pojawiło się raz. Dla czytelnika ważącego powyższe badania efektów ta struktura jest zastrzeżeniem: większość dowodów jest świeża, a niewiele grup badawczych zbudowało trwały program.
+
+**Zmienną organizującą jest realizacja w klasie, a nie modalność.** Systematyczny przegląd 72 badań nad AR/VR wzmacnianą przez AI w szkolnictwie wyższym ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil i Santiago, 2026]]) wykazał efekty skoncentrowane na krótkoterminowych, samoopisowych wynikach, z przychylnymi doświadczeniami, ale bez mierzalnej różnicy między warunkami w kilku badaniach; gotowość realizowała się w projekcie zadania i facylitacji, a nie była przewidywana przez postawy.
 
 ## Wierność, obecność i luka autentyczności
 

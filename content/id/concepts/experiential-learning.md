@@ -7,9 +7,9 @@ level: [higher ed]
 confidence: high
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/experiential-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
 
 - Siklus Kolb menggambarkan belajar dengan melakukan: pengalaman konkret, refleksi, observasi, konseptualisasi, lalu eksperimentasi aktif. Pikirkan satu keterampilan yang benar-benar Anda pelajari. Apakah keterampilan itu mengikuti loop tersebut, dan mungkinkah ceramah saja menghasilkan kedalaman yang sama?
 - Pembelajaran eksperiensial sering menjadi bawaan dalam pendidikan AI, keamanan siber, dan robotika, tempat siswa belajar dengan bekerja menggunakan alat nyata. Apa argumen bahwa praktik langsung dan terapan menutup kesenjangan teori-praktik yang dibiarkan terbuka oleh ceramah?
-- Sebagian pendekatan eksperiensial kini menggunakan asisten AI di dalam laboratorium virtual dan robot tersimulasi. Ketika 'pengalaman' itu sendiri disimulasikan atau dibantu AI, apakah ia masih benar-benar eksperiensial, atau apakah tidak adanya konsekuensi nyata mengubah apa yang dipelajari?
+- Sebagian pendekatan eksperiensial kini menggunakan asisten AI di dalam [[virtual-labs|laboratorium virtual]] dan robot tersimulasi. Ketika 'pengalaman' itu sendiri disimulasikan atau dibantu AI, apakah ia masih benar-benar eksperiensial, atau apakah tidak adanya konsekuensi nyata mengubah apa yang dipelajari?
 - Kapan Anda pernah melihat 'belajar dengan melakukan' gagal menghasilkan pembelajaran? Kondisi apa, yakni refleksi, umpan balik, atau masalah nyata, yang tampaknya diperlukan agar pengalaman benar-benar mengajar?
 
 ## Pendahuluan
@@ -47,6 +47,8 @@ Pembelajaran eksperiensial berhubungan erat dengan [[active-learning|pembelajara
 ## Dua bentuk pembelajaran hands-on dalam kurikulum berbantuan AI
 
 Tinjauan tematik atas 32 studi telaah sejawat tentang pembelajaran hands-on dalam [[design-education|pendidikan desain]] berbantuan AI ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) berargumen bahwa AI menata ulang alih-alih menggantikan pembelajaran eksperiensial, dan menarik sebuah pembedaan yang cenderung dilebur oleh sumber lain: *Embodied Hands-on*, yang bergantung pada tindakan tubuh, alat, dan material, serta *Cognitive Hands-on*, yang berkembang melalui pengoperasian berkelanjutan, pertimbangan, dan penyesuaian keluaran yang dihasilkan AI. Keduanya menjalankan siklus tindakan-umpan balik-refleksi-penyempurnaan yang sama, tetapi menarik umpan balik dari sumber yang berbeda, yakni resistensi material dunia nyata pada kasus pertama dan hasil bahasa serta visual pada kasus kedua, sehingga keduanya tidak boleh diperlakukan sebagai setara atau sebagai pengganti. Kehati-hatian tinjauan itu adalah bahwa efisiensi generasi dapat memampatkan fase eksploratif: beberapa studi yang disertakan melaporkan berkurangnya sketsa eksploratif dan trial-and-error bertahap, sehingga lebih banyak iterasi yang dimungkinkan AI tidak berarti kedalaman iteratif yang lebih besar, dan siswa dapat melewatkan perjumpaan dengan kegagalan serta kendala material yang membuat kerja hands-on mendidik. Sejalan dengan itu, [[prompt-engineering|pemberian prompt]] semata tidak meningkatkan [[creativity|kreativitas]] dalam karya yang ditinjau, sedangkan operasi bertahap (hasilkan, ubah, pilih) meningkatkannya, sekali lagi menempatkan pembelajaran pada pertimbangan siswa alih-alih pada generasinya.
+
+Urutan itu bertahan ketika konstruknya adalah empati: dari tiga cara mengajarkannya kepada mahasiswa magister, bermain peran nyata dengan kursi roda dan pakaian penuaan menghasilkan perolehan pra–pasca terbesar, VR menyusul, dan latihan persona ChatGPT yang sepenuhnya dialogis berada di urutan terakhir ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński dkk. (2026)]]). Waktu paparan menurun dalam urutan yang sama, yang diakui para penulis membuat perbandingannya terkonfundir.
 
 Pembelajaran eksperiensial terhubung dengan [[active-learning|pembelajaran aktif]], [[project-based-learning|pembelajaran berbasis proyek]], [[embodied-learning|pembelajaran terwujud]], [[simulation|simulasi]], [[educational-robotics|robotika pendidikan]], dan persiapan profesional [[higher-ed|pendidikan tinggi]].
 

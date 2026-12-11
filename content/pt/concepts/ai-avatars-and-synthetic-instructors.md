@@ -1,7 +1,7 @@
 ---
 title: Avatares de IA e instrutores sintéticos
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Esta página está organizada por papel: qual papel o humano sintético ocupa, q
 
 ## Seis papéis que um humano sintético pode ocupar
 
-**Instrutor na tela.** Um apresentador clonado entrega vídeo gravado. Em um curso de graduação on-line grande, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] renderizaram três variantes de cada tópico adaptadas ao domínio com um avatar HeyGen clonado do instrutor, revisadas antes da publicação e enviadas ao LMS.
+**Instrutor na tela.** Um apresentador clonado entrega vídeo gravado. Em um curso on-line grande de [[undergraduate-education|graduação]], [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] renderizaram três variantes de cada tópico adaptadas ao domínio com um avatar HeyGen clonado do instrutor, revisadas antes da publicação e enviadas ao LMS.
 
 **Tutor ou agente pedagógico.** O [[elevate-genai-virtual-tutors|ELEVATE]] constrói um tutor em avatar 3D que roda inteiramente em hardware local, com uma camada voltada ao professor que controla persona, voz, postura e ritmo. O [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] descreve o mesmo papel em mídia imersiva: um agente que orienta, questiona e explica.
 

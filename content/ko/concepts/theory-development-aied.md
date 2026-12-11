@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 인공지능의 이론 개발
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T20:57:30-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 종합적 입장은 명제를 제시하는 경쟁적 시도를 하나 더합니다. 그것은 *합성 촉진*과 *저자됨의 유예* — 밀도 높게 목소리를 내면서도 저자 지어지지 않은 자아 — 에 이름을 붙이고, 한 인생 결정 서사의 평정된 저자됨과 일관성이 반대 방향으로 움직이는 교차 상호작용을 예측합니다([[synthetic-position-self-authorship-2026|Du et al. (2026)]]).
 - **에이전티비즘.** [[yan-agentivism-learning-theory-ai-2026|Yan and Gašević (2026)]]는 에이전티비즘을 [[human-ai-collaboration|인간-AI 상호작용]]을 위한 중범위 학습 이론으로 제안하며, 학습을 AI와 함께하는 과제 완수의 성공이 아니라 인간 능력의 지속적 성장으로 정의하고, 네 메커니즘을 명시합니다. 즉 위임된 자율성, 인식론적 점검과 검증, 재구성적 내면화, 축소된 지원하에서의 전이입니다. 이 페이지의 다른 시도들과 그것을 갈라놓는 것은 반증 가능성입니다. 이것은 여섯 명제를 제시하는데, AI가 문제 틀짓기, 기준 설정, 정당화에 관한 학습자의 책임을 보존할 때 그것이 답을 공급할 때보다 학습이 더 강하며, 검증을 요구하는 것이 지연된 수행을 향상시키는 반면 재구성 없는 되풀이되는 저마찰 위임은 학습자의 자신의 유능감에 관한 보정을 약화시켜야 한다는 것이 포함됩니다.
 
-교사 측 이론화는 이제 같은 검증 가능성 약속을 합니다. 역량–결정 모형은 [[tpack|AI-TPACK]] 역량을 태도와 지각된 행동 통제의 상류에 놓고 네 반증 조건 — 매개의 실패, 판별 붕괴, 조절 무효, 맥락 중복 — 에 이름을 붙이지만, 모형은 검정되지 않은 채 남아 있습니다([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+교사 측 이론화는 이제 같은 검증 가능성 약속을 합니다. 역량–결정 모형은 [[tpack|AI-TPACK]] 역량을 태도와 [[theory-of-planned-behavior|지각된 행동 통제]]의 상류에 놓고 네 반증 조건 — 매개의 실패, 판별 붕괴, 조절 무효, 맥락 중복 — 에 이름을 붙이지만, 모형은 검정되지 않은 채 남아 있습니다([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **인식론적 공동 자율성.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Learning with Machines]]는 학습자와 GenAI 시스템이 어떻게 공동으로 지식과 이해를 생산하는지에 관한 이론에 기초한 모형인 "인식론적 공동 자율성의 이론을 향하여"를 세웁니다.
 - **인지적 동반자 관계 순환.** [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]]는 여섯 단계의 재귀적 모형인 인지적 동반자 관계 순환(인간의 질문, AI의 확장, 인간의 성찰, 통합, 수정, 새로운 질문)을 제안하며, 학습을 프롬프트의 정교함이 아니라 학습자의 인지적 위치의 변화에 위치시키고, 같은 재귀가 사고를 대체하거나 왜곡하는 네 가지 실패 양식을 명명합니다.
@@ -68,7 +68,7 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 - **인지 관리.** [[credential-cognitive-stewardship-ai-assessment|Credential and cognitive stewardship]]는 AI가 만연한 평가 맥락에서 지식과 학습을 보호할 [[governance|제도적]] 책임을 이론화합니다.
 - **공동 [[regulation|교육에서의 AI 규제]]과 인식론적 선제성.** [[ai-cognitive-partner-co-regulation-learning|공동 조절에서의 인지적 동반자로서의 AI]]는 집행 기능, [[metacognition|메타인지]], 분산 인지, [[sociocultural-learning|사회문화]]적 발달을 발달 모형으로 통합하며, [[epistemic-proactivity-math|인식론적 선제성]]은 [[math-education|수학]]에서 AI에 대한 학생들의 행위자적 태도를 이론화합니다.
 - **인간-GAI [[student-engagement|참여]] 패러다임.** [[strydom-human-gai-paradigms-2026|Strydom (2026)]]는 개인적 인식론적 신념의 다차원 모형에 토대를 둔 일곱 실행되는 인간-GAI 참여 패러다입(경계하는, 가능성 중심의, 증강된, 개척하는, 공생하는, 가치 기반의, [[equity-in-ai-education|형평성]])을 제시하여 이 분야의 "이론 결핍"을 다룹니다. 이것은 개인들이 AI에 관해 스스로를 다르게 위치시키는 방식에 관한 도구 중심이 아니라 인식론적 이론입니다.
-- **생태학적 공동 자율성 틀.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]는 [[generative-ai|생성형 AI]]가 인식론적 권위를 교사에게서 학생에게로, 다시 기계로 재배정한다고 주장하며, 관계적·규제적([[self-regulated-learning|SRL 순환]]에 대응)·[[pedagogy|교수법적]](교사 도입 연속선)의 세 상호 의존적 차원으로 공동 자율성을 정의하는 틀을 도입하며, 모두가 인간 인식론적 책무성(이의 제기 가능성, 출처, 도덕적·지적 공로의 위임 불가)이라는 양보할 수 없는 조건에 의해 제약됩니다. 이것은 [[agency|학습자 주체성]]를 [[usability-research|사용성]] 관심사가 아니라 *인식론적* 설계 문제로 위치시키며, 기관에 GenAI 통합을 다스리는 데 "균형"보다 더 정밀한 언어를 제공합니다.
+- **생태학적 공동 자율성 틀.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]는 [[generative-ai|생성형 AI]]가 인식론적 권위를 교사에게서 학생에게로, 다시 기계로 재배정한다고 주장하며, 관계적·규제적([[self-regulated-learning|SRL 순환]]에 대응)·[[pedagogy|교수법적]](교사 도입 연속선)의 세 상호 의존적 차원으로 공동 자율성을 정의하는 틀을 도입하며, 모두가 인간 인식론적 책무성(이의 제기 가능성, 출처, 도덕적·지적 공로의 위임 불가)이라는 양보할 수 없는 조건에 의해 제약됩니다. 이것은 [[agency|학습자 주체성]]을 [[usability-research|사용성]] 관심사가 아니라 *인식론적* 설계 문제로 위치시키며, 기관에 GenAI 통합을 다스리는 데 "균형"보다 더 정밀한 언어를 제공합니다.
 - **관계적 인식론적 자율성과 인식론적 의존.** [[du-yuan-epistemic-dependence-2026|Du & Yuan (2026)]]는 AI가 매개하는 의존이 판단을 보존하는 때와 그것을 대체하는 때에 관한 비판적-통합적 설명을 제공합니다. 그들은 생산적 의존/해로운 의존 경계를 여섯 진단 기준(이의 제기 가능성, 회복 가능성, 전이, 추적 가능성, 분산된 책임, 인식론적 다원성)을 통해 운용화하고, 네 사회기술적 경로(유창한 권위, 마찰 없는 위임, 불투명한 종합, 제도화된 의존)를 추적합니다. 그들의 규범적 제안인 **관계적 인식론적 자율성**은 명시적 비대칭 — AI는 상호적 책임이나 정당한 권위 없이 추론을 형성할 수 있다 — 을 유지하면서 관계적 자율성과 인식론적 공동 자율성 노선을 확장하며, 제도적 수준에서 책임과 인식론적 정의를 통합합니다. AI와 함께하는 학습에 관한 이론으로서, 이것은 이 분야의 질문을 AI가 돕는지 해치는지에서 어떤 인식론적 행위가 보존되고, 변형되고, 대체되는지로 옮기며, 단순한 사용이 아니라 *의존의 설계*를 교수법적·제도적 개입의 대상으로 만듭니다.
 
 모형의 산출물은 그 지위가 요구하는 공동체적 보증 없이 집단적 지식의 지위로 올라섭니다. Webb 등(2026)이 의사-cPCK라고 부르는 것이며, 이 분야에 더 나은 인터페이스가 아니라 새로운 이론적 구성개념이 필요한 이유입니다([[webb-pck-genai-2026|Webb 등, 2026]]).
@@ -96,6 +96,8 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 ## AIEd의 이론 사용 문제
 
 이 분야의 이론화는 고르지 못합니다. [[limitations-in-aied-research|AIEd 연구의 한계]]는 AIEd 연구가 이론을 흔히 빈약하거나 비판적이지 않게 사용함을 문서화합니다. 이것은 재현 가능성과 측정의 공백과 나란히 반복되는 방법론적 약점입니다. 고찰들은 많은 AIEd 논문이 이론을 피상적으로 또는 전혀 적용함을 발견합니다(예컨대 소수의 연구만이 개입을 학습 이론에 기반을 둔다고 지적하는 [[llm-critical-thinking-teamwork-review|문헌 고찰]]). 이것은 이론 *개발* — 그리고 이론 *사용* — 을 학문적 산출물만큼이나 질적 관심사로 만들며, [[research-methods-aied|연구 방법]]과 [[ai-ed-evaluation|교육 분야 AI 개입 평가]]에 연결됩니다.
+
+틀 개발에는 반증 이전의 단계가 있습니다. 적용할 사람들이 분류 체계의 범주를 같은 방식으로 읽는지입니다. 뉴질랜드의 한 직업·고등 교육 기관의 교직원 세 명이 AI-교사 교수 과제 스펙트럼(AI-Teacher Teaching Tasks Spectrum)의 분류 여덟 가지를 평정하여 Fleiss' kappa 0.73을 얻었고, 이는 상당한 일치로 읽혀 반복적인 [[ai-ed-evaluation|틀 평가]] 의제의 첫걸음으로 제시되었습니다. 이 점검에는 천장이 있습니다. 패널은 절차적 단계들은 승인했으나 공유 적용과 평가 단계는 판단하지 않았고, 창조적·영감적 작업에 대해서는 의견이 갈렸습니다. 따라서 세 명의 독자에게 읽힌다는 점은 확립되었지만 틀의 핵심 배분은 검정되지 않은 채 남습니다([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## 교육에서의 AI의 철학과의 관계
 

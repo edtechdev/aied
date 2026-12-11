@@ -10,9 +10,9 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 translation_of: concepts/ai-use-disclosure
-source_updated: '2026-11-30T07:29:16-05:00'
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:43-05:00'
-updated: '2026-12-01T17:08:43-05:00'
+updated: "2026-12-10T22:43:17-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -49,8 +49,11 @@ updated: '2026-12-01T17:08:43-05:00'
 
 การเปิดเผยคือกลไกที่ทำให้งานที่ใช้เอไอช่วย*มองเห็นได้*และจึงกำกับได้ — คู่กันกับ[[academic-integrity|ความซื่อสัตย์ทางวิชาการ]]และเป็นเงื่อนไขเบื้องต้นของ[[trust|ความไว้วางใจ]]ระหว่างนักศึกษากับอาจารย์ หากไม่มีความโปร่งใสเรื่องการใช้เอไอ นักการศึกษาไม่สามารถแยกแยะการสนับสนุนที่ชอบธรรมออกจากการประพฤติผิด ปรับเทียบ[[feedback|ผลป้อนกลับ]] หรือตรวจจับช่องว่างด้านความเสมอภาคได้ แต่งานวิจัยเปิดเผยว่าการเปิดเผยยังเป็น**กระบวนการ[[affective-computing|เชิงอารมณ์]]และเชิงสังคม** มิใช่เพียงกระบวนการเชิงนโยบาย
 
+แกนที่แตกต่างอีกแกนมาจากการศึกษาของครูภาษา ซึ่งคำถามไม่ใช่ว่าการใช้ถูกประกาศหรือไม่ แต่เป็นว่ารูปแบบที่เครื่องสร้างขึ้นถูกเปิดให้ตรวจสอบหรือไม่ Tafazoli และ Stockwell (2026) แยก "ภาวะกำเนิดสาธารณะ" (public generativity) ซึ่งการมีส่วนร่วมยังมองเห็นได้และเปิดให้แก้ไข ออกจาก "ภาวะกำเนิดซ่อนเร้น" (hidden generativity) ซึ่งรูปแบบที่เครื่องสร้างขึ้นแทนที่การให้เหตุผลของผู้เรียนที่มีนัยสำคัญอย่างเงียบ ๆ โดยไม่มีการเปิดเผยที่รับผิดชอบ ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli & Stockwell, 2026]]) พวกเขาแยกเรื่องนี้ออกจากความเป็นส่วนตัวและการอนุญาตโดยเจตนา: การร่างในที่ส่วนตัวสามารถเป็นการพัฒนาได้ และห้องเรียนหนึ่งสามารถรองรับภาวะกำเนิดซ่อนเร้นได้เมื่อผลลัพธ์ถูกยอมรับโดยไม่ถูกสอบถาม เมื่ออ่านเช่นนี้ คำประกาศจึงเป็นหลักฐานของความรับผิดชอบ มากกว่าตัวความรับผิดชอบเอง
+
 ## งานวิจัยแสดงอะไร
 
+- **คุณค่ากับการรายงานต่ำอยู่ร่วมกัน** ในการสำรวจที่มหาวิทยาลัย La Trobe ผู้ตอบ 50 คน 64% เห็นคุณค่าของการประกาศการใช้เอไอ และ 55 คน 60% กล่าวว่ามันกระตุ้นให้ไตร่ตรอง ขณะที่ 50 คน 38% ยอมรับว่ารายงานการใช้ต่ำกว่าความจริง ([[ai-declarations-education-scoping-2026|Bellamy, Ross และ Harris, 2026]])
 - **การเปิดเผยหาได้ยากและขับเคลื่อนด้วยความกังวล** จากหลายการศึกษา นักศึกษาส่วนใหญ่ไม่เปิดเผยการใช้เอไอต่ออาจารย์ [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov และคณะ (2026)]] พบว่านักศึกษาเศรษฐศาสตร์เพียง ~34% ยอมรับว่าใช้เอไอ และการเปิดเผยยิ่งหายากกว่าเดิม ขับเคลื่อนด้วย "ความวิตกกังวลเรื่องบทลงโทษ" [[vetter-hidden-cost-disclosure-genai-2026|Vetter และคณะ (2026)]] พบว่านักศึกษา 66% ไม่เคยหรือไม่ค่อยเปิดเผย โดยความกลัวบทลงโทษทางวิชาการเป็นเหตุผลอันดับหนึ่ง [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] บันทึก**การไม่ปฏิบัติตาม 74%** ของคำประกาศบังคับที่ King's [[business-education|Business School]]
 - **นโยบายที่คลุมเครือและลงโทษขับเคลื่อนการปิดบัง** เมื่อนโยบายการใช้เอไอไม่ชัดเจน ไม่ถูกบังคับใช้ หรือเป็นคำสั่งห้าม นักศึกษาก็ซ่อนการใช้แทนที่จะมีส่วนร่วม นโยบาย "ใช้ได้อย่างจำกัดในบางสถานการณ์" พยากรณ์การเปิดเผยได้ดีที่สุด ส่วนนโยบาย "ไม่อนุญาต" หรือ "ไม่ทราบ" พยากรณ์การปิดบัง มีการเรียกร้องซ้ำ ๆ ให้นโยบายชัดเจน สม่ำเสมอ และร่วมกันสร้าง
 - **พันธะ ไม่ใช่เพียงบทลงโทษ** กฎสองข้อที่มีเจตนาเดียวกันแยกการเปิดเผยออกจากการปิดบัง: [[mehreen-genai-policy-wording-2026|Mehreen และคณะ (2026)]] พบว่าการวางกรอบแบบความไม่ซื่อสัตย์สัมพันธ์กับนักศึกษาที่ซ่อนการใช้ ขณะที่การทำให้นักศึกษารับผิดชอบต่อผลผลิตที่ไม่แม่นยำสัมพันธ์กับความเป็นเจ้าของและความโปร่งใส

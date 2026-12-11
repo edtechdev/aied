@@ -1,14 +1,14 @@
 ---
 title: História da IA na Educação
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T20:06:33-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ A chegada da [[generative-ai|IA generativa]] — uma família ampla que inclui [
 
 **Um novo tipo de capacidade.** Os sistemas anteriores de AIED modelavam a cognição e entregavam instrução estruturada (a tradição Anderson). Os LLMs realizam geração aberta — produzindo ensaios, explicações, código e diálogo —, o que coloca em primeiro plano a agência e a criatividade do aprendiz (a tradição Papert) de formas que os ITS anteriores não conseguiam. É por isso que o momento atual reacende a tensão controle-vs-agência tão agudamente: a mesma ferramenta pode ser implantada como um tutor inteligente de próxima geração (controlando resultados) ou como um coescritor e parceiro de pensamento criativo (amplificando a agência).
 
-**Uma reversão da equação do acesso.** Historicamente, a tutoria personalizada era escassa e cara; a GenAI tornou o apoio um-a-um adaptativo quase gratuito e universal — baixando drasticamente as barreiras de acessibilidade e custo que moldaram a AIED anterior. Mas ela também introduziu novos riscos: [[bias-mitigation|viés algorítmico]], [[hallucination-risk|alucinação]], vigilância, coleta de dados e a desqualificação dos educadores.
+**Uma reversão da equação do acesso.** Historicamente, a tutoria personalizada era escassa e cara; a GenAI tornou o apoio um-a-um adaptativo quase gratuito e universal — baixando drasticamente as barreiras de acessibilidade e custo que moldaram a AIED anterior. Mas ela também introduziu novos riscos: [[bias-mitigation|viés algorítmico]], [[hallucination-risk|alucinação]], vigilância, coleta de dados e a [[deskilling|desqualificação dos educadores]].
 
 **Renovada preocupação com o letramento em IA e o uso indevido.** A era da IA generativa tornou o [[ai-literacy|letramento em IA]] urgente e reenquadrou os debates de [[academic-integrity|integridade acadêmica]] (detecção vs. diálogo), ao mesmo tempo que reviveu preocupações antigas sobre automação, padronização e dependência epistêmica. Essas são as expressões modernas das tensões originais do campo.
 

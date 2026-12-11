@@ -1,7 +1,7 @@
 ---
 title: ספריות
 created: "2026-11-08T13:45:00-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T20:33:21-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
 translation_of: concepts/libraries
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 קיבולת הצוות היא האילוץ החוזר בעבודת הסקרים: 412 ספרנים אקדמיים ב-38 מוסדות ניגריים נחקרו באשר לאסטרטגיות [[student-engagement|המעורבות]] שלהם עם סטודנטים באוריינות מידע ובהוראת AI, ופיתוח צוות חוזר לאורך הסקירות כהתערבות שהספריות מבקשות ([[dada-librarians-information-literacy-ai-nigeria-2026|דאדה, 2026]]). השאלה התפעולית אינה אם להכשיר צוות אלא אם ההכשרה קשורה לשירות שהספרייה החליטה להפעיל.
 
 כוח האדם הוא המקום שבו הסקירות חולקות על נרטיב התחלופה. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole and Osuagwu (2026)]] הפעילו חיפוש PRISMA שצמצם 1,684 רשומות ל-42 מחקרים ומצאו טרנספורמציה של תפקידים ולא החלפה: משרות ספרן בינה מלאכותית ייעודיות, חובות בינה מלאכותית שנספגו בעבודת ייעוץ, הוראה, מטא-נתונים וניהול, וחמישה אשכולות כשירות חוזרים שבראשם אוריינות בינה מלאכותית ו[[statistics-and-data-science-education|אוריינות נתונים]] ו[[critical-thinking|הערכה ביקורתית]] של פלט מכונה. ממצא ההכשרה שלהם הוא המעשי — הספרות מצפה ל[[professional-training|הסבה מקצועית]] בעודה מדווחת מעט תמיכה מובנית לכך.
+
+הספרות הזו מונה הסבה מקצועית כזמינה או כחסרה; פרשנות של מוסד אחד שואלת מי נמצא בתוכה. Murph טוען שתוכניות לצוות ספריות מתכוונות למנהלים ול[[librarians|ספרנים]], בעוד שצוות התמיכה וסטודנטים-עובדים במשרה חלקית שמטפלים בחלק גדול מהעבודה שהכלים מגיעים אליה כיום נותרו בחוץ — סטודנטים שהם עובדים לפי חוק תקני העבודה ההוגנים משנת 1938 כפי שתוקן, ושעל שעותיהם בשכר נמוך הספרייה נשענת. מפקחים שמבקשים מאלה שהכי פחות יכולים לסרב לנסות כלי AI הופכים את האימוץ לניסוי על האנשים עם המעמד הנמוך ביותר, מה שהופך את פער ההכשרה לשאלה של מי נחשב לצוות לפני שהיא שאלה של שעות ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## גישה ציבורית כשאלת AI
 

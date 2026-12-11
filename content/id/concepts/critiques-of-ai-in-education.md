@@ -13,9 +13,9 @@ methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 connected_concepts: [philosophy-of-ai-in-education, critical-pedagogy, limitations-in-aied-research, theory-development-aied, misconceptions, ai-literacy, agency, cognitive-offloading, equity-in-ai-education, digital-divide, institutional-ai-infrastructure, educational-policy-ai, governance, sustainability, teacher-role, educational-development, higher-ed, trust, automation-bias, critical-thinking]
 connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026, komodromos-generative-ai-pedagogical-sustainability-2026, videla-why-education-cannot-be-automated-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, tlili-double-edged-sword-oer-generative-ai-2026, fajardo-ramos-teacher-education-ai-agenda-2026, li-mroziak-reorienting-critical-ai-literacy, ai-literacy-power-knowledge, caeai-ai-companions-learning-over-performance-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, beyond-agent-label-agentic-ai-governance-2026, ma-ai-cal-rct-rural-china-2026]
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 translation_of: "concepts/critiques-of-ai-in-education"
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ Klaster kedua menyerang kosakata, bukan mesinnya. Wang dan Jin membaca dokumen k
 
 Klaster ketiga mengalihkan perhatian dari alat ke infrastruktur di sekitarnya. Watson, Morgner, dan Brezovec memperlakukan AI generatif sebagai infrastruktur yang memediasi makna dan menamai mekanismenya *transduksi semantik*: pengubahan format suatu tuntutan pendidikan, sebuah permintaan (prompt), brief, [[rubrics|rubrik]], soal ujian, genre, atau kebijakan, menjadi bentuk yang komunikatif dan masuk akal ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, dan Brezovec, 2026]]). Karena transduksi bersifat selektif, ia dapat menyertakan atau mengecualikan. Tempat kemunculannya berulang tiga: kesenjangan akses dan kapabilitas, salah pengakuan melalui templat tentang bagaimana jawaban baik atau siswa baik terdengar, dan pergeseran normatif dalam apa yang dianggap sebagai pedagogi. Pengecualian itu sering kali berbentuk cengkeraman, bukan larangan: institusi menaikkan ekspektasi soal kecepatan, kerapian, dan kefasihan idiomatik, sekaligus mengetatkan regim keaslian.
 
+Kritik ini memiliki sasaran material yang tidak disebutkan dalam daftar di atas. Ketika ditanya apa yang dipertaruhkan di ruang belajar mereka, 22 orang muda di tiga lokasi di Inggris menyebut energi dan data yang dikonsumsi sistem, penggunaan karya kreatif tanpa izin dalam pelatihan, serta hilangnya pekerjaan dan masa depan kreatif. Mereka memperlakukan ketiganya sebagai biaya pendidikan, bukan sebagai [[sustainability|eksternalitas]], dan meminta "transparansi, pemahaman penuh tentang apa yang mereka gunakan." Mereka juga menghitung tenaga tambahan yang dibawa alat-alat itu: waktu untuk menelusuri dari mana sebuah keluaran berasal dan cara menyusun prompt untuk apa yang diinginkan, ditimbang dengan janji efisiensi. Sasaran mereka adalah masukan sistem, bukan hanya pedagoginya ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
+
 ## Apa Rasional Desainnya, Menurut Bukti
 
 Padanan empiris dari kritik konseptual ini adalah tinjauan sistematis atas 170 makalah AI agensik dalam pendidikan yang dikodekan dari judul dan abstrak pada 23 dimensi ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al. (2026)]]). Temuan sisi kritik menggambarkan bidang yang membangun dari kemampuan teknis, bukan dari kebutuhan terdokumentasi. Hampir separuh makalah membenarkan pengembangan dengan memanfaatkan kemampuan AI (49,4%) atau meningkatkan keterlibatan (47,6%), sementara keadilan muncul hanya pada 9,4%. Teori nyaris tidak ada: 90,0% tidak melibatkan teori pembelajaran apa pun.
@@ -94,7 +96,7 @@ Hal-hal ini mengikuti argumen di atas, bukan para pengkritik, yang sebagian besa
 - **Mereka sebagian besar non-empiris.** Sebuah kritik bisa saja masuk akal dan tetap salah soal bagaimana guru dan siswa sebenarnya berperilaku.
 - **Mereka berisiko melakukan kesalahan simetris.** Memperlakukan semua penggunaan AI sebagai kesadaran palsu sama kasarnya dengan memperlakukan semua adopsi sebagai kemajuan.
 - **Mereka ditulis sebagian besar di Global Utara.** Kritik infrastruktur dan transduksi adalah pengecualian sebagian, dan basis buktinya tidak merata.
-- **Mereka tidak memberi tahu praktisi apa yang harus dilakukan pada hari Senin.** Nilai mereka ada pada pertanyaan-pertanyaan yang membuatnya dapat ditanyakan, bukan pada sebuah daftar periksa.
+- **Mereka tidak menyediakan program.** Apa yang mengikuti bagi praktik adalah pertimbangan yang Anda buat terhadap konteks Anda sendiri, bukan langkah yang diresepkan para pengkritik atau daftar periksa yang mereka setujui.
 
 ## Miskonsepsi Umum
 

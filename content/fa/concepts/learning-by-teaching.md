@@ -1,9 +1,9 @@
 ---
 title: "یادگیری با تدریس (Learning by Teaching)"
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 translation_of: "concepts/learning-by-teaching"
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
@@ -12,7 +12,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -77,6 +77,8 @@ ai_assist:
 ## چرا در آموزش AI اهمیت دارد
 
 یادگیری با تدریس نقطهٔ مقابل سازنده و [[active-learning|یادگیری فعال]] در برابر الگوی غالب LLM-به‌عنوان-معلم است. جایی که معلم پاسخ می‌دهد (و خطر [[cognitive-offloading|اتکای بیش‌ازحد]] را در پی دارد)، چیدمان LbT دانشجو را معلم می‌کند و توضیح، شکافیابی و ساختن دانش را اجباری می‌کند. این LbT را راهبردی کلیدی برای تبدیل [[generative-ai|AI مولد]] از عصا به ابزاری برای یادگیری عمیق‌تر می‌کند و آن را به [[desirable-difficulties|دشواری‌های مطلوب]]، [[active-learning|یادگیری فعال]] و [[pedagogy|پداگوژی]] [[constructivist|برساخت‌گرا]] پیوند می‌دهد.
+
+**شاگرد لازم نیست روی صفحه باشد.** یک مطالعهٔ کاربری کوچک یافت که بزرگسالان جوان با تنوع عصبی و دارای ناتوانی فکری و رشدی (IDD) به یک سگ رباتیک مبتنی بر LLM آموزش دادند؛ توانایی‌هایش را آزمودند، فرمان‌ها را به گام‌ها شکستند و به نشانه‌های محیطی اشاره کردند، در حالی که شرکت‌کنندگان عصبی‌معمول بیشتر فرمان‌های هدف را صادر می‌کردند ([[jin-neurodivergent-teachers-llm-robot-2026|Jin و همکاران، 2026]]). این بافت یک خانهٔ ساختگی بود و نه کلاس درس، پس نتیجه فرضیه‌ای طراحی برای عامل‌های آموزش‌پذیر بدنمند است و نه شاهدی بر دستاورد یادگیری.
 
 ## به‌کارگیری یادگیری با تدریس در عمل
 

@@ -1,6 +1,6 @@
 ---
 title: Риск галлюцинаций
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-10T22:17:53-05:00"
 created: "2026-10-13T20:15:00-04:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
 
@@ -48,6 +48,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 Галлюцинации в образовательном ИИ принимают несколько форм: сфабрикованные свидетельства в [[assessment|оценивании студентов]], избыточно уверенное ошибочное диагностирование знаний учащегося и правдоподобно звучащие, но неверные объяснения, которые студенты принимают за истину. Риск усиливается в образовании, потому что асимметрия знаний между ИИ и учащимся означает, что учащийся плохо подготовлен к проверке выводов ИИ. Ещё одна область — сгенерированные ИИ материалы курса, заменяющие учебник: в курсе магистратуры, заменившем таким образом коммерческий учебник, только около 0,80% из 4 487 зарегистрированных страниц содержали цитату в тексте в стиле APA, а строки DOI практически отсутствовали, поэтому большинство утверждений нельзя было проверить изнутри артефакта ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]). Этот пробел в прослеживаемости отличается от неверного ответа, потому что текст читается как авторитетный, предлагая при этом ограниченные внутренние средства подтверждения.
 
 Обзор 125 исследований задаёт диапазон для распространённости и разрыва в обнаружении: частоты галлюцинаций 10–40%, при этом студенты-медики обнаруживали ошибки ИИ только в 44–55% случаев ([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]).
+
+**Некоторые фабрикации проваливаются громко, и это разделение важно.** Там, где вывод исполним, один класс ошибок ловится инструментарием, а не читателем: в 96-часовом курсе по разработке программного обеспечения ассистенты ссылались на отсутствующие библиотеки, выдумывали методы и использовали устаревшие эндпоинты в синтаксически корректном коде, и ошибки всплывали при компиляции или запуске. Команды сдерживали их непрерывной интеграцией, проверками по официальной документации и независимым тестированием каждого предложенного эндпоинта. То, что уходило от этих проверок, было тоньше — логические ошибки и неверно обработанные граничные случаи внутри убедительно выглядящего вывода, — и это тот режим отказа, который [[human-in-the-loop-ai|человеческая проверка]] всё ещё должна поймать ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]).
 
 Риск зависит и от языка: [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]] обнаружили, что обнаружение ошибок сильно для английского, но слабее для греческого и китайского, при этом в обратной связи по письму на втором языке встречались галлюцинации и неверное прочтение авторского замысла.
 
@@ -85,3 +87,5 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 - **«Ошибки очевидны, когда появляются».** ИИ, диагностирующий рукописную математику, мог **фабриковать цитаты-свидетельства, которых там не было, заявляя при этом уверенность**. Отказом был не правдоподобный, но неверный ответ; это была выдуманная поддержка, поданная с уверенностью, — труднейший для поимки вид, потому что он читается именно как свидетельство, которого хотел бы внимательный читатель.
 - **«Вывод без цитат — проблема форматирования».** В курсе магистратуры, заменившем коммерческий учебник сгенерированными ИИ материалами для чтения, лишь **около 0,80% из 4 487 зарегистрированных страниц несли внутритекстовую цитату в стиле APA**. Это отсутствие происхождения на уровне корпуса, а не случайный пропуск, и оно означает, что верификации не с чего начать.
 - **«Галлюцинация — проблема генерации модели, которую решат более новые модели».** Диапазон частот простирается на 10–40% по 125 исследованиям, что является свойством задачи и развёртывания в той же мере, что и модели. Снижение частоты — реальный прогресс, и оно не меняет того, что читатель должен быть способен проверить.
+
+Частоты ошибок — это не одно число. Систематический обзор 53 эмпирических исследований генеративного ИИ в высшем образовании, выполненный [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva и коллегами]], сообщает о предметно-специфичных частотах фабрикации от 12 до 28 процентов, о том, что лишь 16 процентов сгенерированного содержания курса соответствовали критериям качества обзора, и о почти идеальной точности на закрытых наборах задач, которая рушилась, как только пункты выходили за пределы обучающего распределения. Эта картина важна для всякого, кто устанавливает правило проверки: модель, надёжная на вопросах, которые вы уже задавали, не становится от этого надёжной на тех, которые вы ещё не задавали.

@@ -1,7 +1,7 @@
 ---
 title: "جنوب جهانی (Global South)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:12:53-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/global-south"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -17,7 +17,7 @@ ai_assist:
     role: translation
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
+connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
 connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
@@ -59,6 +59,8 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **برابری کم‌مطالعه‌ترین بُعد در سراسر منطقه است.** یک [[meta-analysis-systematic-review|مرور دامنه‌ای]] PRISMA-ScR از 75 مطالعهٔ جنوب جهانی (2022–2025) برابری را کم‌بررسی‌شده‌ترین حوزه از پنج حوزهٔ خود یافت، با وجود مرکزیت آن برای آموزش فراگیر، و شکافی میان مواضع اخلاقی اعلام‌شدهٔ دانشجویان و رفتارشان گزارش کرد ([[nguyen-genai-global-south-review-2026|Nguyen و Perkins، 2026]]).
 
 - **پایهٔ شواهد آموزش پزشکی در دو کشور متمرکز است.** یک مرور دامنه‌ای از AI در آموزش پزشکی در کشورهای کم‌درآمد و با درآمد متوسط 8,136 رکورد را غربال کرد تا به 33 مطالعه رسید، که تنها چهار مورد از کشورهای کم‌درآمد بود و چین و هند بیشترین شمار را داشتند ([[ma-ai-medical-education-lmic-2026|Ma و همکاران (2026)]]). نویسندگان [[research-methods-aied|طراحی جست‌وجوی]] انگلیسی‌فقط خود را علت محتمل این عدم توازن می‌دانند و از رتبه‌بندی کشورها بر پایهٔ پذیرش ملی AI خودداری می‌کنند، زیرا محیط‌های سیاستی و سرمایه‌گذاری عمومی به‌طور یکدست ارزیابی نشده بودند.
+
+- **روستایی‌بودن در میان مناطق:** [[rural-education|آموزش روستایی]] محدودیت‌های دسترسی، نیروی انسانی و کلاس‌های چندپایه را در بر می‌گیرد که در مدارس روستایی سراسر جنوب جهانی و شمال جهانی تکرار می‌شوند، نه اینکه روستایی‌بودن را مترادف یکی از این دو بگیرد.
 
 ## پیامدها
 

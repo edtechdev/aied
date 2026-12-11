@@ -7,9 +7,9 @@ foundations: [learning-design]
 pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learning-theories]
 technology: [educational-nlp, learning-analytics]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T18:24:00-05:00"
 translation_of: "concepts/icap-framework"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ Meskipun ICAP menggambarkan hierarki, pergeseran paling konsekuensial bagi pembe
 
 Bagian "perolehan terkuat" dari klaim itu adalah inferensi dari kerangka alih-alih perbandingan yang dijalankan tinjauan tersebut. Tinjauan sembilan studi di baliknya (2015–2023) menghitung berapa banyak intervensi yang *menyertakan* tiap mode (9 pasif, 5 aktif, 7 konstruktif, 8 interaktif), tidak melaporkan ukuran efek per mode, dan mencatat bahwa tidak ada studi yang disertakan bergantung pada satu mode saja, sehingga tidak ada apa pun di dalamnya yang mengisolasi lompatan Aktif→Konstruktif ([[hingle-collaborative-ai-literacy-2025|Hingle dkk., 2025]]). Urutannya adalah urutan Chi; yang ditambahkan tinjauan itu adalah bahwa para praktisi menggabungkan mode alih-alih memilih satu.
 
+Sebuah studi 24 minggu atas 347 kandidat IELTS pada platform menulis GenAI mengode 2.077 episode umpan balik–revisi dan menemukan ambang tempat hierarki itu memprediksi gradien. Mode Pasif adalah mode modal pada 48,68% dan Interaktif yang paling jarang pada 4,62%, tetapi profil yang memuat konstruksi hasil pembelajar tumbuh 0,107 pita poin per minggu berbanding 0,02 bagi rujukan yang didominasi pasif, sementara Interaktif Tinggi (0,152) dan Aktif-Konstruktif (0,131) secara statistik tidak dapat dibedakan (Δ = 0,021, p disesuaikan Holm = 0,85). Di atas Konstruktif, mode berhenti memprediksi pertumbuhan: yang memisahkan profil-profil itu adalah siapa yang menghasilkan argumen baru ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
+
 ### ICAP sebagai sinyal perancahan adaptif dalam ITS
 
 Mode-mode ICAP dapat dioperasionalkan sebagai *keadaan target* yang dipilih [[intelligent-tutoring|tutor adaptif]] untuk merancah keterlibatan kognitif berdasarkan [[student-modeling|model siswa]] yang terus berkembang. Dalam sebuah ITS untuk logika, [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi dkk.]] secara dinamis memilih antara mode *Aktif* "Terbimbing" dengan contoh yang dikerjakan dan mode *Konstruktif* "Buggy" dengan contoh yang mengandung kesalahan. Membandingkan Bayesian Knowledge Tracing (BKT) dengan Deep [[reinforcement-learning|Reinforcement Learning]] (DRL) dan garis dasar non-adaptif pada 113 siswa, kedua kebijakan adaptif memperbaiki kinerja pascates — tetapi secara berbeda: BKT memberi perolehan terbesar kepada siswa berpengetahuan awal rendah (membantu mereka mengejar), sementara DRL menghasilkan skor pascates tertinggi di antara siswa berpengetahuan awal tinggi. Ini adalah demonstrasi konkret bahwa *mempersonalisasi* mode ICAP sebuah tutor cerdas secara efektif bergantung pada pemodelan pengetahuan pembelajar saat ini — dan bahwa tidak ada satu mode atau metode adaptif pun yang cocok untuk setiap pembelajar. Hal ini menghubungkan hierarki ICAP langsung ke desain [[adaptive-learning|pembelajaran adaptif]] dan [[knowledge-tracing|pelacakan pengetahuan]].
@@ -82,6 +84,12 @@ Melampaui pemilihan mode tugas, ICAP telah disematkan langsung ke dalam *model k
 ### ICAP menjadi jangkar penilaian interaksi GenAI reflektif
 
 Penekanan ICAP pada keterlibatan generatif pada tingkat proses telah diadopsi oleh kerangka penilaian yang mengevaluasi *bagaimana* siswa belajar dengan AI generatif. [[assessing-student-drive-framework-2025|Kerangka DRIVE]] secara eksplisit menyelaraskan konstruk intinya — interaksi reflektif mendalam dengan keluaran GenAI — dengan jenis keterlibatan generatif yang diidentifikasi ICAP sebagai pengarah pembelajaran lebih mendalam, dan menggunakannya untuk membedakan konsumsi permukaan dari pengolahan ulang yang reflektif dan penuh usaha atas konten yang dihasilkan AI. Hal ini memposisikan ICAP sebagai jangkar teoretis untuk merancang dan mengukur interaksi pembelajaran [[generative-ai|GenAI]] yang bermakna alih-alih sekadar melacak penggunaan.
+
+### ICAP sebagai menu berurutan pilihan instruksional
+
+ICAP juga dapat mengurutkan *instruksi*, bukan aktivitas belajar. Dalam uji acak selama satu semester pada mata kuliah pemrograman tahun pertama, empat pendekatan untuk mengajarkan pemberian prompt GenAI yang berorientasi belajar dibangun pada tingkat ICAP yang menanjak: pengingat dua kalimat yang pasif, bacaan skenario pasif dengan [[worked-examples|contoh yang dikerjakan]], pemilihan aktif setiap komponen prompt dari tiga opsi, dan pemilihan-lalu-menulis konstruktif dengan umpan balik otomatis. Ke-1.024 siswa yang dialokasikan ke kondisi tersebut menunjukkan perolehan langsung dalam kualitas prompt yang naik monoton mengikuti tingkat yang dirancang, dari 8 poin persentase setelah pengingat menjadi 39, 45, dan 51. Urutan yang sama bertahan pada pascates akhir semester enam minggu kemudian (6, 15, 17, dan 24 poin) ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Kondisi 3 dan 4 tidak berbeda, sehingga langkah konstruktif membeli daya tahan alih-alih perolehan langsung yang lebih besar.
+
+Para penulis berhati-hati dengan inferensinya, dan kehati-hatian itu adalah bagian yang berguna. Kondisi-kondisi itu juga berbeda dalam durasi, dari median 0,89 hingga 36,92 menit, dan dalam seberapa banyak kerangka enam komponen yang dilihat siswa; mengontrol waktu pada tugas membuat perbedaan itu pada dasarnya tidak berubah dan waktu tidak memprediksi perolehan tertunda, tetapi tidak ada pemeriksaan manipulasi langsung yang dikumpulkan. Keempat kondisi itu karenanya paling baik dibaca sebagai opsi instruksional lengkap pada biaya yang realistis — pilihan yang benar-benar dihadapi instruktur — alih-alih sebagai empat tingkat terisolasi dari satu variabel psikologis. Itu klaim yang lebih sempit daripada hipotesis pengurutan ICAP, dan klaim yang lebih dapat digunakan.
 
 ## Implikasi bagi desain dan penelitian
 

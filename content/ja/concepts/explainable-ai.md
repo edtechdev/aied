@@ -1,7 +1,7 @@
 ---
 title: 説明可能AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -101,6 +101,8 @@ Kainth（2026）は、ある決定に異議を唱えうるかどうかは、説�
 **モデルが何を使ったと言うかは、データと同じくらいモデル族に依存します。** 一つのコホート上の7つのモデルにわたって、[[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar ら（2026）]]は、記号的なアプローチが認知的・[[motivation|動機づけ]]的要因に傾き、サブシンボリックなモデルが認知的側面、学習された知識、性別に傾き、両方がメタ認知的要因を概ね見落とす一方、神経記号モデルはより統合された集合を用いたことを見出しました。同じ学生と同じ指標が、何が重要だったかについて異なる説明を生んだため、[[learning-theories|学習理論]]との整合は、正確さについてではなく帰属についての主張になります。
 
 説明の質を認証するために用いられる指標は、適合を測っていません。166人の参加者を対象に三つの顕著性手法（LIME、Grad-CAM、Guided Backpropagation）を比較した事前登録研究では、満足度と信頼の評価は条件間で横ばいであり、課題の指標はGrad-CAMを支持し、数学的な誠実性の指標はGuided Backpropagationを支持しました — 三つの証拠の系列が三つの異なる手法を指し示したのです（[[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]）。指標と性能の関係の一部は、その指標が認証するはずの方向とは逆向きに走っていました。誠実性のスコアはモデルについての証拠であり、利用者が説明に基づいて行動できるかどうかについての証拠ではありません。
+
+推薦は説明を備えていても、その説明が支えるはずだった主張に失敗しうる。単一コースの Moodle ログにおいて、経路ベースの説明と反実仮想の説明はランキングの質を高いまま保った一方、カタログ水準の人気度バイアスは公平性の訓練と多様性の再ランキングの後も残り、反実仮想の安定性も中程度にとどまった（[[fair-explainable-edu-recommendations|Evangelista & Bukhari（2026）]]）。推薦の背後にある特徴量を名指すことは、その推薦が引いてきた母集団が公平であったかどうかについては何も語らない。
 
 ## 説明責任の実践として説明可能性を教える
 

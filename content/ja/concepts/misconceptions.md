@@ -1,7 +1,7 @@
 ---
 title: AIに関する誤概念
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T20:22:26-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ ethics: [trust-calibration]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_of: concepts/misconceptions
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ AIに関する誤概念が重要なのは、それが、ナレッジベースが
 
 ## AIの誤概念とは何か
 
-ここでの誤概念は、モデルがどう働くかについての単なる無知ではありません。それは、学生がAIとどう相互作用するかに体系的な誤りを生み出す、積極的に抱かれ、しばしば自己強化的な信念です。それらは[[learning-sciences|学習科学]]で研究されてきた領域の誤概念と直接的に類比関係にあります。すなわち、直面させられるまで、安定していてもっともらしく、訂正に抵抗するのです。それらを正すことは[[ai-literacy|aIリテラシー]]と[[trust-calibration|信頼の較正（Trust calibration）]]の教育の核心的な目標です。
+ここでの誤概念は、モデルがどう働くかについての単なる無知ではありません。それは、学生がAIとどう相互作用するかに体系的な誤りを生み出す、積極的に抱かれ、しばしば自己強化的な信念です。それらは[[learning-sciences|学習科学]]で研究されてきた領域の誤概念と直接的に類比関係にあります。すなわち、直面させられるまで、安定していてもっともらしく、訂正に抵抗するのです。それらを正すことは[[ai-literacy|aIリテラシー]]と[[trust-calibration|信頼の較正（Trust calibration）]]の教育の核心的な目標です。 コンピューティングの教室では、それは具体的な形をとります。145人のCS学生のうち56.6%がコード補完が失敗する理由について誤った信念を持ち、29人がそのツールは他の利用者が保存したコードを検索すると考えていました（[[misconceptions-cs-mental-models-code-completion-2026|Nabidら（2026年）]]）。
 
 ## 学術的文脈におけるよくある誤概念
 
@@ -68,6 +68,8 @@ AIに関する誤概念が重要なのは、それが、ナレッジベースが
 - **（子どもの）親しみやすさ–安全性の錯覚** — 親しみやすそうなAIは本質的に安全で、覗き見しそうにないと信じること。[[children-ai-safety-misconceptions-2026|Leistenら（2026年）]]は、10～16歳の71名の子ども（*M*age = 12.90）に調査を行い、[[open-source|オープンソース]]のソーシャルロボットBlossomをめぐって6つのフォーカスグループ（n = 36）を実施し、基礎的なAI知識が年齢とともに確実に上昇すること（*M* = 6点中4.41。β = 0.17）を、安全性についての態度は両義的であり続けたこと（重要性 *M* = 2.51、現在の安全性 *M* = 2.77。1～4尺度）と対比させました。これは12～13歳の子どもの信念 — 「たぶん、もし彼らが良い友達なら、彼はそんなに覗かないよ」 — に捉えられています。これと並んで、AIの知識はボタン一つで消去できるという信念、ハッキングが誘拐につながるという信念、「Wi-Fiが脳に放射される」という信念もありました。
 
 誠実性の灰色地帯には、二つの極だけでなく構造があります。学生 20 人へのインタビューと、そのチャットログおよびコース文書は、AI の方針が生きる 5 つの異なる場所——教員の意図から正式な方針、学生自身の方針、実際の実践まで——と、6 つの分類にわたる 23 の異なる合理化を見出しました（[[student-rationalization-ai-writing|Kim et al., 2026]]）。合理化はその場しのぎで事後的であり、利用を導くためではなく、すでに起きた利用を説明するために組み立てられていました。厳格な禁止は利用を防ぐというより、従おうとする学生の道徳的な葛藤を強めました。したがって訂正の対象は、学生ではなく方針の場所にあります。
+
+学生は同じ機械を同時に過大評価も過小評価もしうる。11〜13歳のオーストラリアの学生10人を対象としたフォーカスグループで、[[mills-genai-misconceptions-middle-school-2026|MillsとMorrison]]は、生成AIが何でも知る金庫として、また最も信頼しやすい情報源を返すウェブ検索として語られるのを記録した。同じ学生たちは、ツールは利用者と同じだけしか賢くなれないという逆の信念も抱いており、限界について直接尋ねられたときに捏造を挙げた者はほとんどいなかった。誤概念の目録に関する既存の記述は、大半が高等教育から引き出されている。中学校版は、機械についての検索モデルを付け加える。それに対しては、ハルシネーションについての警告は何も引っかかる先を持たない。
 
 ## 制度的・公共的なAI神話
 
@@ -94,6 +96,8 @@ AIの誤概念は学習者に限りません。教育を形作る大人たちの
 ## 誤概念を正すこと
 
 訂正は一度きりの開示ではなく、[[metacognition|メタ認知]]と[[self-regulated-learning|自己調整学習]]を発達させる継続的な[[ai-literacy|aIリテラシー]]の過程です。すなわち、学生（とその周りの大人たち）が、自分の依存を監視し、いつ信じていつ問うべきかを較正し、自らの[[cognitive-offloading|認知的作業]]を迂回する代償を見るのを助けることです。誤概念は抵抗するため、それらは証拠との直接的な対決を通じて対処されるのが最善です。そこには、学生がAIの誤用の学習上の害をしばしば*知覚しない*という知見も含まれます。
+
+対決は置き換えではありません。技術的な部分が事前学習、微調整、強化学習をたどった60分のワークショップは、検索という信念をそれが見つけた場所に置き去りにしました。回答者の35%が依然としてChatGPTはインターネットを検索すると述べ、それは実施前の36%と変わりませんでした。また36人中53%が、セッション中にモデルは人間の関与なしにインターネットの素材で訓練されていると同意していました。邪魔をしたのは、その部分が取り除くために作られた当のものでした。したがって、正しい説明が届いたと推論するのではなく、指導の前後で特定の信念を測定すべきだという論拠になります（[[archambault-chatgpt-workshop-ai-literacy-2025|Archambaultら（2025年）]]）。
 
 **反論テキストは核心的な訂正技法です。** 誤概念は積極的に抱かれ抵抗するため、最も直接的な証拠に基づく方略は[[refutation-text|反論テキスト]]です。すなわち、誤概念を述べ、それを明示的に反論し、正しい概念を提示する教学的テキストです。これは、[[learning-theories|学習科学]]で研究されてきた領域の誤概念を正すために用いられるのと同じ技法の一群であり、ここではAI自体についての学生の信念に適用されます。ナレッジベースの[[refutation-text|反論テキスト]]の概念ページは、これが[[ai-education|教育におけるAI]]において3つの補完的な仕方で展開するかを統合しています。
 

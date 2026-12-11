@@ -1,9 +1,9 @@
 ---
 title: Infrastructura instituțională de IA
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T18:14:36-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 type: concept

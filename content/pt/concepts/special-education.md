@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Educação especial
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:08:53-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -62,6 +62,7 @@ A educação especial é um domínio no qual a capacidade da IA de personalizaç
 **O conteúdo de intervenção gerado por IA precisa de controles pré-geração, e não apenas de revisão.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] constataram que praticantes avaliaram a ferramenta de História Social codesenhada como altamente usável (SUS 86,8), mas chamaram suas imagens de genericamente ocidentais e seu rastreador de comportamento de descompassado com o julgamento clínico ligado a metas — restrições que eles teriam estabelecido antes da geração.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] parte dos materiais, e não da conversa: um modelo de visão-linguagem lê fotografias de Shoebox Tasks — desenhadas para que o objetivo fique visível nos próprios objetos — e as converte em um plano que um humanoide Nao executa ou demonstra, relatando precisão de plano em seis tarefas e nenhum dado de aprendizes.
+- **A instrução de estratégias se transfere para passagens escritas por modelo.** Quatro estudantes do ensino médio com deficiências passaram de cerca de 28 por cento para acima de 98 por cento na identificação de tema e citação de evidências após instrução SRSD, e o desempenho em passagens geradas por IA igualou o de passagens publicadas ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue e Beach (2026)]]).
 - **O comportamento desafiador é onde os [[benchmark|benchmarks]] de tutoria param.** De 923 diálogos fundamentados em casos extraídos da literatura de educação especial e de psicologia educacional, o melhor de 11 modelos satisfez uma intervenção documentada em 55,8% dos casos abertos e 43,3% dos planos de longo prazo ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Implicações para instrutores de educação especial
@@ -74,6 +75,10 @@ A educação especial é um domínio no qual a capacidade da IA de personalizaç
 - **Proteja-se contra a marginalização epistêmica.** As [[genai-minoritized-knowledges-disability|perspectivas críticas]] alertam que dados de treinamento ocidentocêntricos podem marginalizar o conhecimento centrado na deficiência — audite o conteúdo e as ferramentas de IA quanto a justiça epistêmica junto com a [[equity-in-ai-education|equidade]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] repetiram o estudo sobre IA e metas de IEP e constataram que a vantagem média não sobreviveu a um modelo intra-participante, com baixa concordância entre o ChatGPT e as avaliações humanas, o que adverte contra tratar metas redigidas por IA como equivalentes às redigidas por humanos.
+
+**O engajamento é a primeira coisa que um agente muda, e pode ser a única.** Oito estudantes neurodivergentes em uma sala de aula de educação especial na Dinamarca usaram um agente generativo por uma sessão de matemática, com eventos registrados no aplicativo e um questionário de doze itens respondido, sem condição de controle e sem medida de aprendizagem ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca e Khalid, 2026]]). Os estudantes permaneceram mais tempo na tarefa e pediram ajuda com mais frequência. A nota de design que vale guardar é que, para um grupo heterogêneo, a fragilidade do agente sob falha de rede ou de formato é uma propriedade de acessibilidade, e não um incômodo de engenharia.
+
+**Ensine a IA, e não apenas receba ajuda dela.** Em um pequeno estudo fora de sala de aula, dez jovens adultos com deficiência intelectual e de desenvolvimento (IDD) em um programa pós-secundário inclusivo trataram um robô movido a LLM como parceiro ensinável, ajustando instruções e usando pistas ambientais quando ele falhava ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). A implicação de design para programas de transição e de educação especial é testar papéis que preservem a agência de quem aprende, medindo desfechos que o estudo não coletou.
 
 ## Ideias equivocadas comuns
 

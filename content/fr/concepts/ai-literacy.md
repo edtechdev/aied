@@ -1,7 +1,7 @@
 ---
 title: "Littératie en IA"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:47:20-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -167,6 +167,8 @@ Les preuves de classe portant sur des dispositifs délibérément *brefs* sont p
 
 **La progression elle-même a été spécifiée pour le primaire et le secondaire.** La revue de 118 enregistrements de Guo, Ali et Wong ordonne le construit sur quatre niveaux scolaires — jeu sensoriel et récits, analogie et artefacts tangibles, simulation participative, puis projets d'équipe — et présente cet ordre comme une feuille de route inférée de cohortes différentes plutôt que comme une séquence démontrée ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
+- **La progression selon les exigences de littératie est proposée, et non démontrée.** [[zhang-ai-literacy-continuum-agentic-2026|Zhang et coll. (2026)]] proposent un cadre développemental où ce qui se développe est l'exigence qu'un contexte place sur l'apprenant, et non le stade d'atteinte de l'apprenant. Leur synthèse abductive de 33 travaux et de cinq cadres existants constate que ces cadres couvrent bien la littératie générative et traitent maigrement l'action déléguée, la supervision des processus et la responsabilité distribuée. Parce que les zones sont des configurations d'exigence plutôt que des stades, un cours ne peut pas les séquencer comme des étapes et doit plutôt décider quelle configuration ses tâches d'évaluation créent ; les auteurs offrent cet ordonnancement comme une proposition assortie de cinq priorités de recherche, et non comme une séquence validée.
+
 Une revue PRISMA de 39 études STEAM (2016–2025) a constaté que ces mises en œuvre développaient principalement des littératies techniques — concepts fondamentaux de l'IA, pensée informatique, [[statistics-and-data-science-education|littératie des données]] — tout en sous-développant la conscience éthique, l'imagination créative, et la création, la gestion et la conception avec l'IA, si bien que des unités intégrées à une discipline peuvent encore manquer les éléments d'ordre supérieur ([[niri-steam-ai-literacy-review-2026|Niri et al., 2026)]]).
 
 Le construit est contesté précisément là où les éducateurs sont concernés. Une revue de 34 études sur la littératie en IA dans la formation des enseignants a constaté que le champ manque de consensus sur ce que la littératie en IA signifie pour les éducateurs professionnels, par distinction d'avec la littératie numérique générale, et que le cadre de compétences en IA pour les enseignants de l'UNESCO spécifie 15 compétences réparties sur cinq dimensions, tout en fonctionnant comme une référence politique mondiale plutôt que comme une orientation pour la mise en œuvre. Les enseignants de l'[[ai-integration-instructional-design-collaboratory-2026|atelier collaboratif interinstitutionnel de préparation des enseignants]] traitaient la littératie en IA comme une dimension intégrée de la [[professional-training|préparation professionnelle]] plutôt que comme une compétence technologique séparée, si bien que l'on attendait des candidats qu'ils auditent, comparent et justifient les productions de l'IA dans les travaux disciplinaires, plutôt qu'ils ne démontrent une familiarité avec les outils.
@@ -193,6 +195,8 @@ Enseigner le mécanisme vient avant d'enseigner les risques. Les groupes de disc
 Un courant distinct traite la littératie en IA comme une pratique politique et épistémique : qui a construit le système, quel savoir il porte, qui est surveillé, et ce que les apprenants peuvent refuser. Ce courant dispose désormais de sa propre page à [[critical-ai-literacy]], couvrant la conscientisation, la résistance, la métaphore, la composition et la critique des politiques. Ses préoccupations rejoignent la [[critical-pedagogy]], l'[[equity-in-ai-education]] et l'[[information-and-media-literacy]].
 
 La critique sociomatérielle traverse le cadre des compétences. [[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] soutient que les LLM rendent visible le caractère distribué de la littératie, et que les cadres de compétences centrés sur l'individu n'ont nulle part où placer les infrastructures. [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang et Jin (2026)]] soutiennent que l'injonction d'apprendre l'IA peut elle-même discipliner ceux qui refusent. [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne (2026)]] a constaté que les étudiants qui ne contrôlaient que l'exactitude acceptaient encore des travaux conceptuellement aplatis, tandis que ceux qui jugeaient la nuance et la voix les réécrivaient.
+
+Les preuves d'intervention sont plus minces que ne le laissent entendre les cadres. [[contextual-sycophancy-ai-literacy|Une étude multi-tours de la sycophantie contextuelle]] a proposé une intervention portant sur la formulation d'invites et la littératie en IA et a constaté qu'elle n'empêchait pas les erreurs des participants d'être reprises dans les conseils du modèle ou dans leurs réponses finales, même si elle réduisait le mimétisme positionnel ; c'est la précision de départ, et non la formation, qui prédisait la qualité de l'aboutissement.
 
 ## La littératie en IA dans l'enseignement STIM
 
@@ -245,6 +249,8 @@ La littératie numérique apparaît comme un résultat et pas seulement comme un
 La littératie en IA se mesure par des échelles auto-déclarées et des tests de performance, et les deux divergent. Les enseignants surestiment leurs compétences en IA d'environ 40 %, et les mesures fondées sur la performance prédisent bien mieux l'intégration en classe que les enquêtes de confiance (r d'environ 0,72 contre 0,31). Les études d'intervention reproduisent l'écart : les attitudes générales et la conscience métacognitive ne prédisaient ni la régulation de l'interaction avec les LLM ni les scores, tandis que les comportements précis qu'un atelier modifiait, eux, les prédisaient.
 
 La littérature sur les instruments est désormais vaste et conceptuellement désordonnée. Les revues trouvent de nombreux construits sous une même étiquette, 37 des 47 instruments reposant sur l'auto-déclaration, et peu de preuves de critère. Une structure factorielle validée n'est pas une preuve de capacité. Le détail, la fiabilité et les preuves de validité au niveau des instruments relèvent de la [[educational-measurement|mesure en éducation]], des [[self-report-measures|mesures auto-déclarées]] et de la [[assessment-validity|validité de l'évaluation]].
+
+- **Une mesure d'artefacts codés par grille montre que les éléments ne s'agrègent pas.** [[huang-ai-literacy-preservice-academic-performance-2026|Huang et coll. (2026)]] ont codé les mémoires de 98 enseignants en formation initiale d'un cours de 16 semaines selon six éléments de littératie en IA, puis régressé les scores d'examen final sur ces éléments. L'application était le seul élément avec un effet principal (coefficient 0,03, p = 0,024), le modèle retenu expliquait 36 % de la variance, et deux des trois interactions triples étaient négatives, si bien qu'un étudiant peut manifester davantage de compétence codée et obtenir un score plus faible. Le codage relevait des preuves dans un mémoire plutôt qu'une compétence, et les tests d'éléments n'étaient pas ajustés sur 98 étudiants, si bien que les signes des interactions sont des hypothèses plutôt qu'un résultat curriculaire.
 
 ## Connexions entre concepts
 

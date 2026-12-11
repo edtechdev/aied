@@ -1,13 +1,13 @@
 ---
 title: 게임 기반 학습
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-12-10T20:46:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -41,11 +41,13 @@ GBL은 [[motivation|동기]], [[student-engagement|학생 참여]], [[active-lea
 - **모의 게임에서의 AI [[conversational-ai|대화 에이전트]]:** Wenzel, Geiger, and Liening (2026)은 디지털 게임 기반 학습에서의 AI 대화 에이전트를 위한 네 가지 설계 원칙과 열다섯 가지 설계 특성으로 이루어진 CAIS-GBL 틀을 인지적, 동기적, [[affective-computing|정서적]], [[sociocultural-learning|사회문화적]] 참여에 걸친 이론 기반 메타 요건으로부터 도출하며, [[equity-in-ai-education|형평성]]에 의한 설계 입장을 취합니다. 경영 모의 게임에서의 그들이 구현한 에이전트(Lara)는 인지적·[[community-of-inquiry|사회적 현존]]과 [[self-regulated-learning|자기조절 학습]] 지원에 대해 긍정적으로 받아들여졌으며, 모의 게임에서 흔한 간극인 제한된 [[formative-assessment|형성적]] 피드백과 구조화된 성찰의 부재를 다룹니다.
 
 - **AI-GBL 효과:** AI 지원 게임 기반 학습에 관한 55개 연구의 [[meta-analysis-systematic-review|메타분석]]은 지식, 내재적 동기, 정서적 참여에 긍정적 효과를 발견하지만, 단 4개 연구(7%)만이 High-quality 기준을 충족했고 단 4개(7%)만이 [[rct|RCT]]였습니다([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]). 효과는 AI 메커니즘을 명시된 [[learning-theories|학습 이론]]과 정렬하는 데 달렸습니다.
+- **학습된 모형은 좀처럼 순환을 닫지 못하고, 깔끔한 시험은 영(0)이었습니다.** 게임 속 머신러닝 연구 49건에 대한 PRISMA 고찰은 대부분의 모형이 플레이를 예측할 뿐임을 발견했고(31개 중 5개만 학습자 수준에서 검증되었고, 2개가 학습된 정책을 사용), 그중 가장 큰 무작위 시험은 게임 진행을 높였지만(5.60 대 4.49 레벨) 학습 이득은 높이지 못했습니다(6.60 대 6.87점, p = 0.67)([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda 등, 2026]]).
 
 - **플레이어가 아니라 게임의 저자로서의 [[generative-ai|GenAI]]:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]]는 모델이 오프라인 추리 역할극 게임을 위해 일곱 인물과 서사 자료의 초안을 쓰게 했고, 그 게임은 42명 단위 무작위 시험에서 같은 교수자의 강의를 앞섰습니다(부분 *η*² = 0.566). 학생들은 AI를 전혀 사용하지 않았으므로, 효과는 형식에 속합니다.
 - **플레이어가 아니라 게임 설계자로서의 학생들:** [[karampa-students-game-designers-ai-literacy-2026|Karampa et al. (2026)]]는 8-12세 초등학생 22명이 허위정보에 관한 증강 현실 탈출 보드게임을 설계하게 했고, [[project-based-learning|프로젝트 기반 학습]]에 [[design-thinking|디자인 사고]]와 Room2Educ8 탈출방 틀을 쌓았습니다. 20문항 DigComp 3.0 설문의 종합 [[ai-literacy|AI 리터러시]]는 5점 척도에서 3.684에서 4.309로 상승했고, t(21) = −21.086, p < .001이었으며, 다섯 역량 영역이 모두 향상되었습니다. 학급은 AI 프롬프트로 11개의 제안을 만들어 하나의 만들 수 있는 게임으로 합쳤습니다. [[self-report-measures|자기보고]]이며, 한 학급이고, 통제 집단이 없습니다.
 - **AI를 대화 코치와 난이도 엔진으로 나누십시오.** 상위 중등 컴퓨팅 사고를 위한 AI 강화 Roblox 환경은 두세 문장으로 제한되고 답을 주지 못하는 GPT-4 비플레이어 캐릭터를, 해결 시간과 오류율로 난이도를 설정하는 규칙 기반 엔진과 짝지었습니다([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]]).
 - **게임 내 챗봇이 있는 탈출방.** 두 달간의 제작으로 K-12 사이버보안을 위한 브라우저 기반 3D 탈출방이 만들어졌으며, 학생들이 질문할 수 있는 로봇으로 GPT-4o 패널이 내장되었습니다. 교사들은 두 번째 반복에 참여하여 퍼즐 연쇄의 지름길을 막았습니다([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]]).
+- **생성 단위는 게임이 아니라 표준일 수 있습니다.** Ashley(2026)는 Standards-to-Simulation 프레임워크를 제안합니다. Perplexity AI가 주(州) 자격 준비 매뉴얼을 읽어 역량과 지식 깊이 수준에 태그된 문항 초안을 산출하고, Gemini Notebook이 검증된 문항 집합을 학습 노트, 두 목소리 팟캐스트, 영상 대본으로 다시 만들며, 자산은 Kahoot, Genially 또는 혼합 현실 시나리오로 내보내집니다([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). 이 주장은 플레이가 아니라 생산에 관한 것입니다. 교수자의 시간이 문항 저작에서 검증으로 옮겨 가고, 각 문항은 면허 청사진으로 추적 가능하게 유지됩니다. 이것은 코호트도 결과 측정도 없는 개념적 프레임워크이므로, 그렇게 만들어진 게임이 정적 복습 매뉴얼보다 더 잘 가르치는지에 대해서는 아무것도 말하지 않습니다.
 
 추측 라운드는 프롬프트를 혼자 작성하는 것만으로는 가르칠 수 없는 것을 가르칠 수 있습니다. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo and Driscoll (2026)]]은 PicPrompt를 만들었습니다. 한 플레이어가 프롬프트를 작성하면 텍스트-이미지 모델이 그것을 렌더링하고, 같은 테이블의 나머지 학생들은 가장 가까운 시도에 투표하기 전에 원래 프롬프트를 추측합니다. 그들은 비형식 학습 사이트에서 2학년에서 9학년까지의 학생 22명과 함께 이를 실행했습니다. 프롬프트를 작성하고 이미지를 보는 것은 인과를 가르치지만, 이미지에서 다른 사람의 프롬프트를 추측하는 것은 보는 사람의 독해가 쓰는 사람의 의도와 다르다는 것이 드러나는 지점이며, 그것이 단어 선택과 구체성을 중요하게 만드는 것입니다. 자기 평정 프롬프트 작성 지식은 4점 척도에서 2.23에서 2.73으로 움직였고(p = .118, d = 0.35), 프롬프트를 한 번도 작성해 본 적이 없는 학생의 비율은 22명 중 8명에서 1명으로 줄었습니다.
 

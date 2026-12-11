@@ -9,7 +9,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-06T09:17:55-05:00"
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
 connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026]
 ---
@@ -48,6 +48,8 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 والدرجات علاقة بقدر ما هي رمز: فالطلاب يأتون لرؤية أنفسهم من خلالها، لذا فالإصلاح الذي يُبقي كشف الدرجات سليمًا يُبقي تلك العلاقة سليمةً أيضًا ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
+ويمكن أن تُهدَّد الهوية من جهة المؤسسة دون أي سؤال عن مَن كتب العمل. ففي دراسة بخمسة عشر مقابلة في جامعة بريطانية واحدة، وصف المشاركون [[educational-policy-ai|قواعد الذكاء الاصطناعي الغامضة]] بأنها تُبخّس قيمة الشهادة نفسها: فورقة تشهد بدرجة عالية لا تقول شيئًا عن هل أدّى حاملها العمل. ويقرأ المؤلفون الخسارة بوصفها الهوية التي كانت الشهادة مقيَّدة بمنحها لا شكوى إجرائية. وقد رُمِّز تبخيس الشهادة سبع مرات. وهذا التهديد يمرّ عبر الاعتراف لا التأليف: فجهد المتعلّم سليم بينما يترقّق الضمان المؤسسي للمطالبة به، وهو إخفاق مختلف عن مفارقة الكفاءة أعلاه ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|بلومردي وآخرون، 2026]]).
+
 ## لماذا تهم الهوية في الذكاء الاصطناعي في التعليم
 
 الهوية بناء دافعي وتطوري متميز عن (لكنه متصل بـ) القدرات والمعتقدات ذات الصلة. فحيث تخصّ [[self-efficacy|الكفاءة الذاتية]] السؤال *أأستطيع فعل هذا؟*، تخص الهوية السؤال *من أنا — ومن أصير؟* وهي تُبنى عبر المشاركة والتقدير والتأليف — عبر رؤية الذات منعكسةً في مجال دراسي وتلك الرؤية مُصدَّقة. ويُعيد الذكاء الاصطناعي تشكيل الشروط التي تتكون فيها الهوية لأنه يُغيّر *من يؤدي العمل*، و*ما يُعدّ مساهمةً للشخص نفسه*، و*هل يشعر المتعلّم بأنه مُعترف به بوصفه مؤلفًا لتعلّمه*. وهذا يجعل الهوية همًا تصميميًا من الدرجة الأولى لا عاملًا "ناعمًا" هامشيًا.
@@ -61,6 +63,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 ## الهوية في أبحاث قاعدة المعارف
 
 - **الهوية الإبداعية:** تلتقط **[[t2i-competence-paradox-2026|مفارقة كفاءة النص إلى الصورة]]** كيف تستطيع سهولة الاستخدام أن تُقوّض الهوية القائمة على الحِرفة لطلاب الفن والتصميم.
+- **هوية العلم خاصة بالمجال — والأداة نفسها قد تكون مُعترِفًا.** وجدت مراجعة منهجية لـ19 دراسة تجريبية عن روبوتات المحادثة بالذكاء الاصطناعي في [[science-education|تعليم العلوم]] أن معظم التصاميم استهدفت اهتمام الطلاب بالعلوم، بينما يضيف نموذج هوية العلم المُنقَّح في المجال الانفعال المعرفي التخصصي، والكفاءة في الممارسات العلمية، والاعتراف بوصف الطالب «شخصًا علميًا» من الأقران وروبوتات المحادثة. ولم تُدرّب أي دراسة مراجَعة روبوت محادثة على الاعتراف بالطلاب بتلك الطريقة، مع أن الاعتراف هو المكوّن الذي يجعل الأداة مشاركًا في تكوين الهوية لا مجرد مصدر محتوى ([[cheung-science-identity-ai-chatbots-systematic-review-2026|تشيونغ، 2026]]).
 - **التأليف المُدرك قد ينفصل عن الأصالة الفعلية.** قيّم طلاب التصميم الذين بنوا مواقع إلكترونية بالذكاء الاصطناعي تأليفهم بدرجة عالية (67/100، والرضا 6.4/7، والجودة المُدركة 6.1/7)، ومع ذلك لم تُتّبع تلك التقييمات لأي شيء قابل للقياس: فقد كانت تصاميمهم أكثر تجانسًا منها دون ذكاء اصطناعي، وارتبط التأليف المُدرك بالأصالة المقيسة عند r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 
 - **قد لا يحكم غرضٌ معلَن قرارًا بشأن الذكاء الاصطناعي.** أجرى [[ting-ai-learning-ownership-purpose-2026|Ting وآخرون (2026)]] مقابلات مع 14 طالبًا جامعيًا ورمّزوا كل مقابلة لعلاقة [[self-determination-theory|الغرض]] — أي نيّة ذات معنى شخصي للإسهام بما يتجاوز الذات — وخيارات الطالب المتعلقة بالذكاء الاصطناعي. ولم يُجرِ الاتصال إلا بعضهم: فرفض أحدهم الذكاء الاصطناعي لأن كلفته البيئية والبشرية تناقض غرضه، وترك ثلاثة للهوية المهنية المستقبلية تشكيل خياراتهم («يسهم في عالم النفس الذي سأكونه في العالم يومًا ما»). وآخرون لديهم إحساس واضح بالغرض بالقدر نفسه لم يصنعوا ذلك الربط، ووصفوا الغرض والذكاء الاصطناعي بأنهما «منفصلان نوعًا ما»، فامتلاك هوية تستحق الحماية ليس هو نفسه الانتفاع بها. وتفصل الورقة أيضًا الأسباب التي يقدّمها الطلاب لإبقاء العمل لهم — تطوير المهارة، و[[evaluative-judgment|الملكية والفخر]]، والاعتراض الأخلاقي — وهي تصل عبر آليات مختلفة ولا ينبغي جمعها في دافع واحد.

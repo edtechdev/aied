@@ -1,7 +1,7 @@
 ---
 title: 教育分野におけるAIの理論発展
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T20:54:58-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_of: concepts/theory-development-aied
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -55,7 +55,7 @@ AI時代のために既存の枠組みを応用するのではなく、明示的
 総合的立場は、命題を述べるもう一つの対抗的な試みを加えます。それは*合成的促進*と*著作的宙づり*——声は濃密にあるが著作されていない自己——を名指し、人生の決断に関する物語の評価された著作性と一貫性が逆方向に動く交差交互作用を予測します（[[synthetic-position-self-authorship-2026|Du et al.（2026）]]）。
 - **エージェンティビズム。** [[yan-agentivism-learning-theory-ai-2026|Yan and Gašević（2026）]]は、[[human-ai-collaboration|人間とAIの相互作用]]のための中範囲の学習理論としてエージェンティビズムを提案し、AIを用いた成功した課題達成ではなく、人間の能力の持続的な成長として学習を定義し、4つのメカニズムを特定します。委任されたエージェンシー、認識的監視と検証、再構築的内面化、支援縮小下での転移です。このページの他の試みとそれを分かつのは反証可能性です。それは6つの命題を述べ、そこには、AIが答えを供給するよりも学習者が問題構成、基準設定、正当化の責任を保持するときに学習がより強まること、そして検証を要求することが遅延された成績を向上させる一方、再構築なしの繰り返される低摩擦の委任が学習者の自己の有能さに関する較正を弱めるべきであることが含まれます。
 
-教師側の理論化は今や同じ検証可能性の約束を立てています。ケイパビリティ・意思決定モデルは[[tpack|AI-TPACK]]能力を態度と知覚された行動制御の上流に順序づけ、4つの反証条件——媒介の失敗、判別の崩壊、調整の無効、文脈の冗長性——を名指しますが、モデルは未検証のままです（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
+教師側の理論化は今や同じ検証可能性の約束を立てています。ケイパビリティ・意思決定モデルは[[tpack|AI-TPACK]]能力を態度と[[theory-of-planned-behavior|知覚された行動制御]]の上流に順序づけ、4つの反証条件——媒介の失敗、判別の崩壊、調整の無効、文脈の冗長性——を名指しますが、モデルは未検証のままです（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
 
 - **認識的共働性。** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Learning with Machines]]は、学習者と生成AIシステムが共に知識と理解を生み出す仕組みの、理論に基づくモデルである「認識的共働性の理論へ」を構築しています。
 - **認知的パートナーシップ・サイクル。** [[page-cognitive-partnership-cycle-human-ai-2026|Page（2026）]]は認知的パートナーシップ・サイクルを提案します。人間の問い、AIによる拡張、人間の省察、統合、改訂、新しい問いという6段階の再帰的モデルであり、学習をプロンプトの洗練ではなく学習者の認知的立場の変化に位置づけ、同じ再帰が思考の代わりになったり歪めたりする4つの失敗様態を名指します。
@@ -95,6 +95,8 @@ AI時代のために既存の枠組みを応用するのではなく、明示的
 ## AIEdにおける理論使用の問題
 
 この分野の理論化は一様ではありません。[[limitations-in-aied-research|AIEd研究の限界]]は、AIEd研究がしばしば理論を弱く、あるいは無批判に使うことを記録しています——再現性と測定の空白と並ぶ、反復する方法論的な弱点です。レビューは、多くのAIEd論文が理論を表面的に、あるいはまったく応用しないことを見出しています（例えば、介入を学習理論に基づかせる研究が少ないことを指摘する[[llm-critical-thinking-teamwork-review|文献レビュー]]）。これは理論の*発展*——および理論の*使用*——を、学問的な産出と同じくらい質の関心事とするものであり、[[research-methods-aied|研究方法]]と[[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]]につながります。
+
+枠組みの開発には、反証の前の段階があります。適用する側が、その分類のカテゴリを同じように読むかどうかです。ニュージーランドの一つの職業・高等教育機関の3名の学術スタッフが、AI-Teacher Teaching Tasks Spectrumの8つの分類を評定し、Fleissのカッパ0.73を返しました。これは相当な一致として読まれ、反復的な[[ai-ed-evaluation|枠組み評価]]の議題における第一歩として提示されています。この確認には天井があります。パネルは手続き的な段階を支持し、共有された適用と評価の段階を判断することを辞退し、創造的で鼓舞する仕事については分裂しました。したがって3名の読者にとっての読みやすさは確立された一方で、枠組みの中心的な配分は未検証のままです（[[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh他（2025年）]]）。
 
 ## 教育分野におけるAIの哲学との関係
 

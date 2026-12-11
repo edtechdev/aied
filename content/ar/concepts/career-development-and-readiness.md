@@ -7,8 +7,8 @@ pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-29T08:05:00-05:00"
-updated: "2026-11-29T15:28:23-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [professional-training, ai-literacy, self-efficacy, motivation, anxiety-and-stress, higher-ed, student-experience, well-being, student-support-and-success]
-connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026]
+connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-employer-responses-genai-2026, ai-literacy-graduate-employability-2026, mccorkle-aligned-genai-course-policy-2025, wang-career-adapt-abilities-ai-anxiety-english-2026, ai-literacy-career-adaptability-business-2026, calle-martinez-chatgpt-employability-soft-skills-2026, ithaka-sr-ai-skills-college-graduates-2026, workforce-readiness-smart-manufacturing-wrl-2026, ai-engineering-computing-workforce-grey-literature-2026, post-covid-ict-career-aspirations, kim-ai-anxiety-comprehensive-analysis, duan-ai-anxiety-career-decisions-college-2026, ustun-ai-anxiety-job-finding-anxiety-2026, dag-ai-perceptions-career-anxiety-health-2026, ai-attitude-latent-profiles-career-development-2026, sadik-ai-ready-engineering-talent-faculty-2026, kong-ai-employability-cognitive-engagement-2026, nyale-ai-integrated-workplaces-digital-capability-2026, lu-career-cognitions-genai-exploration-2026, meletiadou-ai-interview-agents-employability-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -67,7 +67,7 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 
 - **بوابات التوظيف الخالية من الذكاء الاصطناعي تكفّ عن تصديق ما تتطلّبه الوظيفة.** في مقابلات مع 23 طالبًا وخرّيجًا هندسيًا هنديًا، استخدم الجميع إلا واحدًا الذكاء الاصطناعي للتحضّر لبوابات التوظيف التي استبعدته، بينما وصف الخرّيجون أماكن عمل تتوقّع الذكاء الاصطناعي من اليوم الأول، فوفق نظرية الإشارة لم يعد معدّل تراكمي أُنجز بمساعدة الذكاء الاصطناعي يفصل المرشّحين بالكلفة ([[ai-free-gates-engineering-students-india-2026|Goutham & Gu (2026)]]).
 - **سياسة المقرر كقرار كفاءة قوى عاملة.** فحالة التصميم التي يقدّمها [[mccorkle-aligned-genai-course-policy-2025|McCorkle's (2025)]] تجعل المقايضة صريحة على مستوى المهمة: فلكل خطوة في مشروع الفصل الدراسي، يُقابل المعلّم كفاءة ناشئة في قوى العمل [[generative-ai|بالذكاء الاصطناعي التوليدي]] (المطالبة بالأهداف، وتوليد الصور، وكتابة السكربتات، وسرد [[speech-and-voice-technologies|تحويل النص إلى كلام]]) بضرورة تقييم مهارة تأسيسية، ولا يسمح بالذكاء الاصطناعي إلا حيث تفوز الكفاءة. وتلك طريقة ملموسة لبناء مهارات سير العمل التي يُقدّرها أرباب العمل ([[prompt-engineering|هندسة المطالبات]]، وتقييم مخرَج [[llm|النماذج اللغوية الكبيرة]]) في المهام القائمة بدل إضافة مقرر ذكاء اصطناعي منفصل.
-- **الذكاء الاصطناعي يتوسّط إعداد المسار المهني نفسه أصلًا.** فقد مسح [[loidl-chatgpt-career-development-2026|Loidl, Cao and Huang (2026)]] 102 طالبًا جامعيًا في جامعة R1 واحدة بوسط الغرب الأمريكي، فوجدا أن نحو 81% منهم استخدموا ChatGPT في أنشطة مرتبطة بالقابلية للتوظيف في الأشهر الاثني عشر السابقة، تصدّرتها السير الذاتية (52.94%)، وتواصل مكان العمل (38.24%)، وخطابات التقديم (35.29%)، وهو ما تقرؤه المقابلات عملَ تخصيص وتمرين لا تفويضًا خارجيًا؛ فيلزم إذن أن تُبنى الجاهزية المهنية على إعداد تتوسّطه الأداة أصلًا، لا على القدرات التي تصفها هذه الصفحة وحدها.
+- **الذكاء الاصطناعي يتوسّط إعداد المسار المهني نفسه أصلًا.** فقد مسح [[loidl-chatgpt-career-development-2026|Loidl, Cao and Huang (2026)]] 102 [[undergraduate-education|طالبًا جامعيًا]] في جامعة R1 واحدة بوسط الغرب الأمريكي، فوجدا أن نحو 81% منهم استخدموا ChatGPT في أنشطة مرتبطة بالقابلية للتوظيف في الأشهر الاثني عشر السابقة، تصدّرتها السير الذاتية (52.94%)، وتواصل مكان العمل (38.24%)، وخطابات التقديم (35.29%)، وهو ما تقرؤه المقابلات عملَ تخصيص وتمرين لا تفويضًا خارجيًا؛ فيلزم إذن أن تُبنى الجاهزية المهنية على إعداد تتوسّطه الأداة أصلًا، لا على القدرات التي تستهدفها أطر الجاهزية المهنية وحدها.
 
 - **نمط الاستخدام يعيد تنظيم ما يعدّه الطلاب قابليةً للتوظيف.** في ثماني مجموعات تركيز في جامعة مدريدية (30 طالباً)، نسب مستخدمو ChatGPT الفضل إلى الكفاءة وفرز اقتراحات الذكاء الاصطناعي وصقل المخرجات، بينما نسب غير المستخدمين الفضل إلى التروّي والأصالة والعمل الجماعي — وقد جاءت 8 من 9 إشارات للعمل الجماعي من غير المستخدمين ([[calle-martinez-chatgpt-employability-soft-skills-2026|كالي-مارتينيز وآخرون 2026]]). ويسمّي المؤلفون المسارين الاستقلالية المُساعَدة والإبداع البطيء، ويحذّرون من أن أياً منهما لم يُقَس.
 
@@ -79,6 +79,8 @@ connected_articles: [ai-free-gates-engineering-students-india-2026, boyd-swan-em
 - **نصائح المسار المهني بالنموذج اللغوي الكبير تحمل افتراضًا غربيًّا.** حين سُئلت ستة نماذج عمّا تتطلّبه وظائف الحوسبة المبتدئة في عشر دول أفريقية، عرفت النُّظُم المحلية والاحتياجات اللغوية والسياسات الوطنية 35.4% من الوقت فقط، فالنصائح التقنية تنتقل والسياق لا ينتقل ([[eze-llm-career-guidance-african-computing-2026|Eze, Lunn and Berhane, 2026]]).
 
 - وجزء من الجاهزية أداءٌ يمكن شراؤه: فالمقابلة التقنية الشفهية بوابة توظيف، والتدريب البشري عليها يكلّف 150–300 دولار في الساعة، وهو ما يُخرج التدرّب من متناول معظم الطلاب، بينما تُدرّب منصّات البرمجة الخوارزميات في صمت. ولذلك يُؤطَّر نظام تدريب متعدّد الوكلاء بوصفه إجراءً إنصافيًّا، مع أن الدليل دراسة مخبرية مدتها 30 دقيقة عن قابلية الاستخدام والإجهاد لا عن مخرجات التوظيف ([[fernando-multi-agent-scaffolding-articulation-gap-2026|Fernando, 2026]]).
+
+- **التمرين مع وكيل مقابلات بالذكاء الاصطناعي كان يُقدَّر إعدادًا لا بديلًا.** عبر 952 يومية تأمّلية من 136 طالب أعمال في فيتنام وتركيا، وجد [[meletiadou-ai-interview-agents-employability-2026|ميليتيادو (2026)]] أن التدريب المتكرّر والتغذية الراجعة بارزان، بينما سمّت 72.1% من اليوميات حدود المحاكاة والقيمة المستمرة للمقابلة البشرية.
 
 ## الجاهزية المهنية كهدف واقٍ وتنموي
 

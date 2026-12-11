@@ -1,13 +1,13 @@
 ---
 title: למידה מוצבת
 created: "2026-10-12T22:00:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -56,10 +56,11 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 
 - **הזדמנויות ומכשולים.** סקירה שיטתית PRISMA [[meta-analysis-systematic-review|מטא-אנליזה]] של 60 מאמרים (שלושה עשורים) מוצאת ש-AI יכולה להגביר למידה מוצבת — דרך מערכות אדפטיביות המותאמות לצרכים המתפתחים של תלמידים, חונכות חכמה המוצבת בתרחישים אותנטיים, אוטומציה של משימות מינהליות, ותמיכת מורה מונעת-נתונים — בעוד שהמכשולים העיקריים הם הלמידה הפסיבית חד-כיוונית של בית-הספר המסורתי, הדגשה-יתר על תוצאות מוגדרות-מראש, והידע ההקשרי המוגבל של מורים. הדרכה אנושית נשארת חיונית לעיגון אתי.([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **AI כמזרז המקשר חינוך למציאות.** AI יכולה לפעול כ*מזרז* ללמידה מוצבת על ידי חיבור חינוך למציאות ולהקשרים אותנטיים, ואפשרות למידה מעוגנת בתרחישי עולם-אמיתיים.([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **ארטיפקטים מתווכים בחקירה אותנטית.** ב[[science-education|למידת מדע]], כלי AI (מעגנות וירטואליות, סימולציות, חונכות חכמה) מתפקדים כ"ארטיפקטים מתווכים" שמרחיבים למידה מוצבת על ידי אפשרות קהילות נוהר דיגיטליות וחציית-גבול בין בית-ספר, עולם-אמיתיים והקשרים בין-תחומיים — ומשנים תלמידים מ"לומדי ידע" ל"מבצעי-מדע".([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **ארטיפקטים מתווכים בחקירה אותנטית.** ב[[science-education|למידת מדע]], כלי AI ([[virtual-labs|מעבדות וירטואליות]], סימולציות, חונכות חכמה) מתפקדים כ"ארטיפקטים מתווכים" שמרחיבים למידה מוצבת על ידי אפשרות קהילות נוהר דיגיטליות וחציית-גבול בין בית-ספר, עולם-אמיתיים והקשרים בין-תחומיים — ומשנים תלמידים מ"לומדי ידע" ל"מבצעי-מדע".([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **מכשירי [[curriculum-design|תכנית לימודים]] מוצבים.** אוריינות ב[[ai-literacy|AI]] ניתנת לפיתוח דרך *פרקי למידה מוצבתים* — כלי הוראה [[teacher-role|אקטיביים]] (צפה מראש, הפיק, רפלקט) שבונים מיומנויות AI דרך [[problem-solving|פתרון בעיות]] עולם-אמיתיים ולא דרך הנחיה מופשטת.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **הערכה מוצבת בלמידה מבוססת-[[design-based-research|עיצוב]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] עיגנו את מחקריהם בתיאוריית הלמידה-המוצבת ובפדגוגיית עיצוב איטרטיבית של [[pedagogy|פדגוגיה]], והעריכו 80 פוסטרי-עיצוב תלמידים תפקידי מורה, מבקר-עמיתים ומבקר-מענקים. הנחיה מודעת-תפקיד של [[prompt-engineering|הנחיה]] ייצרה משוב הערכה שונה איכותית — מורים מעודדים ומוכווני-תהליך, עמיתים תומכים ושיחתיים, מבקרי מענקים רשמיים ומוכווני-תוצאה — הבדלים שהיו אפיסטמולוגיים ולא רק סגנוניים, ומקדמים פנים שונים של נוהר עיצוב. הדבר מראה כיצד הערכה מוצבת ותלוית-תפקיד ניתנת לחקוי על ידי [[llm|LLM]] כשהיא מפוגמת עם [[rubrics|מחוון]] סמנטי-מדויק, וכיצד הערכה בלמידה מבוססת-עיצוב מתעוררת מהמשימה האותנטית ותפקידיה ולא נפרדת מהם.
 - **אתיקת AI מוצבת.** היגיון אתי על AI נכון להיטפל בו כמוצב עצמו — מעוגן בהקשר תרבותי-היסטורי ואקולוגי ולא בעקרונות מופשטים.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+- **שיפוט מקצועי מתנהג כמעשה מוצב ולא כתכונה יציבה.** Sun (2026) ביקש מ-487 מורי K-12 לשפוט ארבעה תרחישי הוראה עם GenAI לפי התאמה מקצועית, ואחר כך לפי כוונה לפעול, והפיק 1,948 תצפיות מזווגות. במדגם הזה 453 מורים (93.0 אחוזים) שינו את שיפוטם לפחות פעם אחת, עם שונות של 0.693 בין מורים ו-0.628 בתוך כל מורה ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). נטייה כללית לאחריות לא הצליחה לחזות שיפוט ברמת המקרה (b = −0.033) בעוד שיושרה מקצועית חזה אותו (b = 0.289), וזה תומך בהוראת שיפוט דרך מקרים ולא דרך נטיות.
 
 - **תרחישים ונכסים לשימוש חוזר כתשתית.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] מפעיל למידה מוצבת כתרחיש — מטרה, סוכנים מומחים-לתפקיד, ידע ניתן לשאילתה וספסל-עבודה בעל מצב — בתוספת זיכרון נכסים ששומר רשומות תהליך ועקבות התנסות עם מקורן כדי שתרחישים מאוחרים יותר יוכלו לשלוף פרקטיקה קודמת. שני ניסויים אקראיים תלת-זרועיים רשומים-מראש מצאו יתרון של 7.0 נקודות ברווח למידה על פני עוזר גולמי בהנמקה משפטית (d = 0.56) וחלק גדול יותר שהגיע לשליטה בקריטריון בתכנות תחרותי (68% לעומת 45%), בעוד שהנחיית אותו מודל לפעול כמורה לא הניבה תועלת ניתנת לזיהוי. זהו מבחן נדיר של הטענה שהמצב וסביבת-העבודה נושאים יותר מהלמידה מאשר ההסבר השיחתי.
 

@@ -1,7 +1,7 @@
 ---
 title: 기관 AI 인프라
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T20:38:33-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 기관들은 [[generative-ai|생성형 AI]]의 초기 몇 년간 접근 권한을 구매하는 데 보냈습니다. 여기서는 [[conversational-ai|챗봇]] 라이선스, 저기서는 작문 어시스턴트, 각각 고유한 약관과 고유한 데이터 경로를 가지고 있었습니다. 그 결과는 아무도 한 문장으로 설명할 수 없는 포트폴리오와, 어느 단일 부서도 답할 수 없는 질문들(그 프롬프트는 어디로 갔는가, 누가 이 모델을 승인했는가, 우리는 얼마를 썼는가)입니다. 이 계층이 도구를 전달하는 데 그치지 않고 의미를 매개한다는 논변은 [[critiques-of-ai-in-education|교육에서의 AI에 대한 비판]]에서 전개됩니다.
 
 AI를 인프라로 취급하는 것이 그 대응입니다. 이는 공유 서빙 계층, 모든 요청에 기관의 규칙을 적용하는 게이트웨이, 그리고 비용, 부하, 장애를 볼 수 있을 만큼 충분한 텔레메트리를 의미합니다. 문헌의 주장은 이것이 더 저렴하다는 것이 아닙니다. 기관이 결정하는 주체가 되게 만든다는 것이며, 이는 다른 종류의 주장이자 검증하기 더 어려운 주장입니다.
+
+교수 측면에서 기관 계층은 주로 장애물로 등록됩니다. 대학 영어 교사를 대상으로 한 31개 연구에 걸쳐, 기관의 미비는 역량 좌절에 관한 부호화된 언급 68건을 낳았고, 학생에 관해서는 51건이었습니다. 기관 지원은 역량 충족 언급 23건과 관계성 언급 5건을 설명합니다. 불명확하거나 결여된 [[educational-policy-ai|정책]]은 이 검토가 지목하는 네 가지 제약 가운데 하나이며, 도구 기능에서 멈춘 연수와 빈약한 동료 지원이 그 옆에 있습니다. 결정하지 않은 기관은 보류된 허가가 아니라 역량에 대한 위협으로 경험되며, 이것이 인프라가 기관을 결정하는 주체로 만든다는 주장의 비용 측면입니다. 이 계수들은 교사가 아니라 문헌의 관심도를 가중합니다([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 여기 모인 논문들은 인프라로 간주되는 것의 범위도 넓힙니다. 둘은 채팅과 교수를 위한 추론을 다루고, 하나는 교무처를, 하나는 평가 기록을 다룹니다. 교과 연계, 워크로드 [[learning-analytics|분석]], 증거 축적이 임베딩과 모델 호출에 의존하게 되면, 백오피스는 GPU 랙만큼이나 스택의 일부가 됩니다. 인프라란 기관이 조용히 모델에 결정을 위임한 곳이라면 어디든이라는 것이 논지입니다.
 

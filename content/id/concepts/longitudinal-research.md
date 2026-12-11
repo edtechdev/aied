@@ -7,9 +7,9 @@ confidence: high
 methods: [longitudinal-research, research-methods-aied, quantitative-research]
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-10T19:33:33-05:00"
 translation_of: "concepts/longitudinal-research"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Studi yang lebih kuat menetapkan lebih sedikit daripada yang disiratkan labelnya
 
 ## Perubahan dalam diri orang versus perbedaan antar orang
 
-Perbedaan yang paling banyak bekerja adalah antara watak stabil dan keadaan khas kesempatan. Xu (2026) mengukur [[feedback-literacy|literasi umpan balik AI]] dan [[student-engagement|keterlibatan agensik]] pada 480 mahasiswa sarjana Tiongkok tiga kali dengan interval enam minggu, dan menggunakan model panel silang-lambat intercept acak untuk memisahkan kedua tingkat itu. Korelasi watak stabil adalah r = 0,315 (p < 0,001); jalur silang-lambat dalam diri orang menceritakan kisah berbeda tentang konstruk mana yang bergerak lebih dulu. Tanpa pemisahan itu, korelasi potong lintang antara keduanya akan dilaporkan sebagai bukti hubungan, dan ia akan ambigu: orang yang umumnya lebih literat umpan balik mungkin juga umumnya lebih terlibat, tanpa satu mengubah yang lain.
+Perbedaan yang paling banyak bekerja adalah antara watak stabil dan keadaan khas kesempatan. Xu (2026) mengukur [[feedback-literacy|literasi umpan balik AI]] dan [[student-engagement|keterlibatan agensik]] pada 480 [[undergraduate-education|mahasiswa sarjana]] Tiongkok tiga kali dengan interval enam minggu, dan menggunakan model panel silang-lambat intercept acak untuk memisahkan kedua tingkat itu. Korelasi watak stabil adalah r = 0,315 (p < 0,001); jalur silang-lambat dalam diri orang menceritakan kisah berbeda tentang konstruk mana yang bergerak lebih dulu. Tanpa pemisahan itu, korelasi potong lintang antara keduanya akan dilaporkan sebagai bukti hubungan, dan ia akan ambigu: orang yang umumnya lebih literat umpan balik mungkin juga umumnya lebih terlibat, tanpa satu mengubah yang lain.
 
 Inilah kontribusi inti desain itu. Sebagian besar pertanyaan dalam literatur ini (apakah umpan balik AI membangun keterlibatan, apakah ketergantungan mengikis regulasi diri, apakah penggunaan memprediksi kesejahteraan) adalah pertanyaan tentang perubahan, dan satu pengukuran tidak dapat menjawab pertanyaan tentang perubahan sebesar apa pun sampelnya.
 
@@ -72,6 +72,8 @@ Pembacaan praktisnya adalah bahwa watak yang diukur satu kali akan menyembunyika
 - **Model kurva pertumbuhan.** Tiga gelombang atau lebih yang memodelkan intercept dan slope. Menetapkan bentuk dan laju perubahan, serta kovariasi antar proses.
 - **Kuasi-eksperimen longitudinal.** Kondisi dibandingkan lintas ukuran berulang, seperti dalam studi sembilan minggu Melanou dan rekan atas 87 siswa dalam tiga kondisi AI, di mana pengetahuan naik di semua kelompok (F(1, 50) = 29,8) dan capaian sebelumnya memoderasi manfaatnya. Menetapkan apakah suatu kondisi mengubah trajektori; tetap bukan penugasan acak.
 - **Experience sampling dan panel log.** Ukuran in-situ yang sering atau data jejak. Menetapkan dinamika terperinci; lemah pada konstruk yang membutuhkan refleksi.
+- **Panel wawancara berulang, terstratifikasi menurut perubahan terukur.** Tiga wawancara semi-terstruktur dengan 74 guru [[k-12|K-12]] yang sama selama dua tahun, dengan retensi 93%, dan kualitas integrasi diklasifikasikan pada setiap putaran, mengirim 104 wawancara dari guru yang tingkat praktiknya berubah ke analisis kepuasan kebutuhan dan 44 dari guru yang tingkatnya tidak berubah ke frustrasi kebutuhan. Pembicaraan tentang kebutuhan diindeks pada perubahan praktik yang terukur alih-alih diperlakukan sebagai sikap stabil, meskipun perbandingannya adalah antara dua kumpulan wawancara, bukan uji tentang apa yang menyebabkan apa. Laporan diri mengklasifikasikan sampel alih-alih berfungsi sebagai hasil, itulah yang membuat panel tingkat sekolah selama dua tahun layak pada ukuran ini ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- Jarak antargelombang harus simetris sekaligus memadai. Studi tiga gelombang atas 54 siswa Tahun Fondasi menilai argumentasi lisan pada minggu 1, minggu 4, dan akhir intervensi lima belas minggu, sehingga jendela pertama panjangnya tiga minggu dan jendela kedua sebagian besar semester. Domain yang hanya bergerak antara penilaian tengah dan akhir, kualitas bantahan bergerak dari 2,25 ke 2,58, tidak dapat dikreditkan pada jendela lebih panjang yang direntangnya; desain itu tidak dapat memisahkan keterampilan yang muncul terlambat dari pengukuran yang diambil terlambat. Titik tengah nominal pada kuartal pertama semester membangun ambiguitas itu ke dalam desain ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed dkk., 2026]]).
 
 ## Ancaman yang menggigit dalam studi AI
 

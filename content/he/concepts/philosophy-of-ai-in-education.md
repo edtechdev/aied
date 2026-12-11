@@ -1,14 +1,14 @@
 ---
 title: פילוסופיה של בינה מלאכותית בחינוך
 created: "2026-10-12T19:28:00-04:00"
-updated: "2026-11-23T13:45:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:

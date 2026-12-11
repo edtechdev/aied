@@ -1,7 +1,7 @@
 ---
 title: AIED 연구 방법
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:01:18-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -197,6 +197,8 @@ AIED 연구 전체에 영향을 미치는 **관통하는 한계**를 의식하�
 실제로 교육에서의 AI 연구가 하나의 전통에 깔끔히 들어가는 경우는 드뭅니다. 가장 강한 증거는 삼각검증입니다. 계산적 또는 사용성 평가가 시스템이 작동함을 세우고, 실험이 그것이 학습을 일으킴을 세우며, 양적 기구가 구성 개념을 측정하고, 질적 작업이 메커니즘과 의미를 드러냅니다. 이것들이 함께 도구가 학습에 도움이 되는지와 *방식과 이유*에 답합니다.
 
 [[bulut-technology-supported-formative-assessment-2026|Bulut(2026)]]는 이 넷과 구분되는 서지학적 갈래를 더합니다. 407건의 기록을 동시출현 단어와 공저 네트워크로 지도화하여 한 분야의 개념적 발달을 추적하는 것입니다. 저자는 그 위에 세운 SWOT 독해가 독립적인 분석 기법이 아니라 해석적 장치임을 분명히 밝히며, 이것이 이 전통에서 종합과 분석의 경계를 표시합니다.
+
+주제 모형화는 그 서지학적 갈래를 전체 코퍼스로 확장하고 시간 축을 더합니다. 2016년에서 2025년 사이에 발표된 초록 5,821건에 적합된 10개 주제 LDA는 각 초록을 가장 확률이 높은 주제에 할당한 뒤, 그 단일 정적 적합의 연도별 비중에서 변화를 읽습니다. 이 설계는 데이터가 지니지 않은 한계를 함께 지닙니다. 어떤 주제의 비중 하락은 활동 감소만큼이나 재분류를 반영합니다. 초록은 작은 어휘 차이로 이웃 레이블 사이를 옮겨 다니기 때문입니다. 그리고 열 개의 레이블은 저자가 모형에서 직접 읽어 낸 것으로, 제2 코더도 보고된 일치도 값도 없습니다. [[meta-analysis-systematic-review|체계적 검토]]와 달리, 초록을 선별하거나 평가하는 단계가 없습니다([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 - **"통계는 계산되면 신뢰할 수 있다."** 그 벤치마크는 먼저 검사 자체를 검사합니다. 명명된 여섯 통계 집합을 제외한 모든 탐침과 모든 판정은 효과를 심어 놓은 경우와 심지 않은 경우의 모의 채점자에게 실행되었고, 검사가 심어 놓은 효과를 찾지 못한 측정은 결과가 아니라 미측정으로 보고되었습니다. 그 보고서는 자체 마크다운과 코드에서 생성되므로, 인쇄된 모든 숫자는 그것이 나온 파일과 필드에 연결되고 빌드 시 다시 계산됩니다. 실제 결과를 읽기 전에 [[porcaro-ai-grading-benchmark-2026|판정은 검사할 수 있는 설계 결정]]입니다.
 

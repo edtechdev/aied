@@ -1,7 +1,7 @@
 ---
 title: Educazione della prima infanzia
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T15:58:08-05:00"
+updated: "2026-12-10T19:01:45-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, computational-thinking]
 pedagogy: [well-being]
@@ -9,7 +9,7 @@ connected_faqs: [ai-guidance-children-under-13]
 level: [k 12, preschool]
 confidence: high
 translation_of: "concepts/early-childhood-elementary-ai-education"
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ Poiché i giovani studenti sono più vulnerabili e meno capaci di autoregolare i
 Un confronto tra quattro paesi acuisce il divario curricolare: gli orientamenti nazionali per la prima infanzia di Giappone, Corea del Sud e Cina non contengono alcun riferimento esplicito all'alfabetizzazione sull'IA (il piano d'azione a livello cittadino di Shanghai è la sola eccezione, e non specifica progressioni di apprendimento), mentre l'Australia mostra solo un allineamento limitato e irregolare — più forte nell'interazione con gli agenti di IA, assente nella comprensione delle relazioni uomo–IA — lasciando l'alfabetizzazione sull'IA alla famiglia ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen et al. (2026)]]).
 
 Una prima finestra di neuroimaging su questa questione arriva con un monito: bambini di 6–7 anni che tenevano una conversazione parlata di cinque minuti con ChatGPT dentro uno scanner MRI hanno mostrato una connettività intra-rete più debole degli adulti nelle reti di controllo frontoparietale, di salienza e di attenzione dorsale, a punteggi di creatività equiparati, e mancavano dell'accoppiamento creatività–connettività che mostravano gli adulti. Poiché quelle funzioni esecutive sono ancora immature in prima elementare, gli autori leggono il risultato come rilevante per il dibattito sull'età minima — segnalando al contempo un confondimento di framing e l'assenza di un controllo senza ChatGPT come limiti a ciò che il risultato può stabilire ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]).
+
+**Nei contesti della prima infanzia l'IA generativa è arrivata come software d'ufficio.** Settantacinque educatrici e educatori australiani hanno descritto l'uso dell'[[generative-ai|IA generativa]] per l'amministrazione, la programmazione e la valutazione, la comunicazione con le famiglie e lo sviluppo professionale, e nessuno durante il tempo di contatto con i bambini ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]]). Il beneficio è tempo e scaffolding analitico per la documentazione; il costo cresce con l'ampiezza degli usi, dalla privacy dei bambini e dal tono inautentico con un solo scopo all'alienazione professionale e alle preoccupazioni sulla governance dei dati con quattro. Una politica di settore che presuppone l'uso in classe mirerebbe alla porta sbagliata.
 
 ## Idee sbagliate comuni
 

@@ -1,9 +1,9 @@
 ---
 title: 信任校準
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,7 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 
 - **學生會把同儕代理的刻意易錯讀成故障。** 在 Copa 研究中，學生被告知該代理可能會出錯，並被要求評估它的建議。當某個建議使他們的模型變差時，有幾位學生認定代理提供了錯誤資訊，於是改用試誤法，而不再重新檢視其推理。因此，以「不給答案」來保護知識能動性的設計，預設了一種本研究中的學生尚未具備的校準能力；這對同儕代理設計構成比家教型代理更強的約束（[[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn 等人，2025]]）。
 - **校準需要查核，而不是曝光。** [[trust-ai-assistants-consistently-wrong-2026|Jones 等人（2026）]]發現，一個在先前每一次互動中都答錯的模型，在參與者得不到回饋時仍說服了 48% 的人；相對地，一旦有回饋，參與者對一個始終準確的模型的依賴程度為 21%。
+- **不給答案可以讓信任與依賴朝不同方向移動。** 在一項 40 位研究生的前後測研究中，一個拒絕直接給答案的蘇格拉底式代理提高了信任，而自陳依賴維持不變、知覺易用性下降；作者把這讀成從便利導向的信任轉向批判性的信任（[[sun-socratic-questioning-trust-reliance-2026|Sun 等人，2026]]）。這是一項沒有對照組的單組研究，因此這種脫鉤是提示性的，而非因果性的。
 
 ### 校準作為設計問題
 

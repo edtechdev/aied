@@ -14,7 +14,7 @@ confidence: medium
 connected_concepts: [academic-integrity, ai-detection, remote-proctoring, assessment-validity, privacy, regulation, governance, educational-policy-ai, ai-use-disclosure, accessibility, assistive-technology, neurodiversity, equity-in-ai-education, student-experience, hallucination-risk, reducing-ai-misuse]
 connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, wright-transcription-not-generation-2026, harerimana-remote-proctoring-nursing-scoping-2026, automated-online-exam-proctoring-decade-review-2026, academic-dishonesty-automated-proctoring-ai-2026, gutowski-hurley-genai-policy-legal-education-2025, qian-governing-genai-higher-ed-policy-2026, crompton-governing-genai-higher-ed-delphi-2026, sharma-judgment-visible-genai-assessment-2026, shin-ai-policies-sld-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, watson-rainie-ai-challenge-faculty-survey-2026]
 translation_of: concepts/legal-issues-and-risks
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:20:52-05:00"
-updated: "2026-12-01T22:20:52-05:00"
+updated: "2026-12-10T21:33:10-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -78,7 +78,7 @@ Prawo autorskie to drugie pytanie prawne w tym obszarze i biegnie w kierunku prz
 
 ### Poza bramą kampusu
 
-W programach zawodowych ekspozycja nie kończy się na dyplomie. Gutowski i Hurley odnotowują, że zasady etyki zawodowej wiążące praktykujących prawników — obowiązek kompetencji technologicznej, poufność, nadzór nad innymi korzystającymi z narzędzi, szczerość wobec trybunału — już teraz dotyczą korzystania z SI, a [[hallucination-risk|halucynowane]] autorytety doprowadziły do sankcji wobec praktyków, którzy złożyli sfabrykowane sprawy. Ta sama logika przeniesienia działa wszędzie tam, gdzie za absolwentem idzie licencja, rejestracja lub obowiązek ustawowy, i dlatego strony dyscyplin [[legal-education|Edukacja prawnicza]] oraz [[medical-education|zawody zdrowotne]] należą obok tej.
+W [[professions-education|programach zawodowych]] ekspozycja nie kończy się na dyplomie. Gutowski i Hurley odnotowują, że zasady etyki zawodowej wiążące praktykujących prawników — obowiązek kompetencji technologicznej, poufność, nadzór nad innymi korzystającymi z narzędzi, szczerość wobec trybunału — już teraz dotyczą korzystania z SI, a [[hallucination-risk|halucynowane]] autorytety doprowadziły do sankcji wobec praktyków, którzy złożyli sfabrykowane sprawy. Ta sama logika przeniesienia działa wszędzie tam, gdzie za absolwentem idzie licencja, rejestracja lub obowiązek ustawowy, i dlatego strony dyscyplin [[legal-education|Edukacja prawnicza]] oraz [[medical-education|zawody zdrowotne]] należą obok tej.
 
 ## Pytania otwarte
 

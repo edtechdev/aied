@@ -1,7 +1,7 @@
 ---
 title: Sosyal-Duygusal Öğrenme
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T21:58:12-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ Duygusal düzenleme, doğrudan öğrenme sonuçları doğuran temel bir SEL yetk
 ### YZ kullanımına duygusal yanıtlar: utanç, suçluluk
 Duygular, öğrencilerin YZ kullanımını *nasıl* görünür kıldığını düzenler. [[shame-guilt-ai-regulation-computing-education|“Bir Sarmalın İçinde”]] (19 bilişim öğrencisi), utanç ve suçluluğun YZ kullanımının toplumsal düzenleyicileri olarak işlev gördüğini, saklama davranışlarını ve seçici ifşayı yönlendirdiğini ve etkenliğin azaldığı döngüler yarattığını bulmuştur. [[ai-anxiety-strategic-regulation-writing-2026|YZ kaygısı]], YZ’nin bir öğrenme kaynağı olarak stratejik düzenlenmesine dönüştürülebilir. Bunlar SEL’in toplumsal farkındalık ve öz yönetimini [[academic-integrity|akademik dürüstlük]] ve sorumlu YZ kullanımına bağlar.
 
-### Güven ve aidiyet
+### Güven ve [[belonging|aidiyet]]
 SEL ilişkisel öğrenmeyi ve toplumsal uyumu destekler. [[finkelstein-principled-ai-education-2025|İlkeli YZ eğitimi]] ve [[ai-chatbot-collective-efficacy-collaborative-learning|işbirlikçi öğrenme için YZ sohbet robotları]], **aidiyet** ve kolektif etkililikle — bir ekibin görevleri yerine getirebileceğine ilişkin paylaşılan inanç — bağlantılıdır. Brookings makalesindeki ölüm öncesi (premortem) çerçevelemesi, YZ’ye aşırı bel bağlamanın sosyal-duygusal iyi oluşu, öğretmen-akran ilişkilerini ve öğrencinin [[privacy|gizlilik]]/güvenliğini tehdit ettiğini vurgular — bunlar aidiyet ve bağlılığın boyutlarıdır. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Öğretmen-öğrenci güveni]], YZ’nin destekleyici olarak algılanıp algılanmadığının merkezindedir.
 
 Burada aidiyetin daha keskin bir kenarı vardır: YZ’den istenen empati cezalandırılabilir. [[shastry-gray-empathy-offloading-2026|Shastry ve Gray (2026)]], katılımcılara sıkıntıdaki bir öğrencinin bir [[conversational-ai|sohbet robotuna]], bir arkadaşına, bir terapiste ya da kimseye gitmediğini anlatan metinler okutmuştur. Sohbet robotu koşulunda katılımcılar özel olarak en az devretme isteği bildirmiş, ardından o öğrenci hakkında en çok kayıtsızlık sözcüğünü kullanmış ve öğrenciyi daha yabancı ve daha çaresiz olarak derecelendirmiştir. YZ’ye başvurma yolunun akran yargısı, yukarıda belgelenen gizlemeyi pekiştirir; bu nedenle açıklama normları yalnızca dürüstlük politikasına değil SEL tasarımına aittir.

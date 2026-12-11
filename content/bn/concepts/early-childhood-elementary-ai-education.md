@@ -1,7 +1,7 @@
 ---
 title: "প্রাথমিক শিক্ষা"
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-11-25T07:48:17-05:00"
+updated: "2026-12-10T19:00:47-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, ai-literacy, computational-thinking]
@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-thinking, educational-robotics, pedagogical-agent, game-based-learning, experiential-learning, ai-education, math-education, writing-education, well-being, agency, pedagogical-safety, trust-calibration, equity-in-ai-education, digital-divide, parents-and-families]
 connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026]
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -89,6 +89,8 @@ ai_assist:
 একটি চার-দেশ তুলনা পাঠ্যক্রমের ব্যবধানকে তীক্ষ্ণ করে: জাপান, দক্ষিণ কোরিয়া ও চীনের জাতীয় প্রারম্ভিক শিশুশিক্ষা নির্দেশিকায় স্পষ্ট এআই-সাক্ষরতার উল্লেখ নেই (সাংহাইয়ের শহর-স্তরীয় কর্ম পরিকল্পনা হলো একমাত্র ব্যতিক্রম, যা কোনো শিক্ষণ অগ্রগতি নির্দিষ্ট করে না), অথচ অস্ট্রেলিয়া কেবল সীমিত ও অসম সামঞ্জস্য দেখায় — এআই সংস্থার সাথে যোগাযোগে সবচেয়ে শক্তিশালী, মানব-এআই সম্পর্ক বোঝাপড়ায় অনুপস্থিত — ফলে এআই-সাক্ষরতা বাড়ির দিকে ঠেলে দেওয়া হয় ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen et al. (2026)]])।
 
 এই প্রশ্নে প্রথম নিউরোইমেজিং ঝলক একটি সতর্কতা নিয়ে আসে: 6–7 বছর বয়সীরা এমআরআই স্ক্যানারে ChatGPT-র সাথে পাঁচ মিনিটের কথ্য কথোপকথন করার পর, মিলিত সৃজনশীলতা স্কোরে প্রাপ্তবয়স্কদের তুলনায় frontoparietal control, salience ও dorsal attention নেটওয়ার্কে দুর্বল অন্তঃ-নেটওয়ার্ক সংযোগ দেখিয়েছেন এবং প্রাপ্তবয়স্কদের দেখানো সৃজনশীলতা–সংযোগ যুগলাভাবের অভাব ছিল। যেহেতু প্রথম শ্রেণিতে এই নির্বাহী কাজগুলো এখনো অপরিণত, লেখকরা ফলাফলটিকে সর্বনিম্ন-বয়স বিতর্কের সাথে প্রাসঙ্গিক বলে পড়েছেন — পাশাপাশি একটি framing confound ও কোনো- ChatGPT নিয়ন্ত্রণের অনুপস্থিতিকে সীমাবদ্ধতা হিসেবে চিহ্নিত করেছেন যা কতটা নিষ্পত্তি করা যায় তা সীমিত করে ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]])।
+
+**প্রারম্ভিক শিশুশিক্ষার পরিবেশে জেনারেটিভ এআই এসেছে অফিস সফটওয়্যার হিসেবে।** পঁচাত্তরজন অস্ট্রেলীয় শিক্ষাবিদ [[generative-ai|জেনারেটিভ এআই]] প্রশাসন, পরিকল্পনা ও মূল্যায়ন, পরিবার-যোগাযোগ এবং পেশাগত উন্নয়নে ব্যবহারের কথা বর্ণনা করেছেন, কিন্তু শিশুদের সঙ্গে সরাসরি যোগাযোগের সময় কেউই তা ব্যবহার করেননি ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]])। সুবিধা হলো সময় ও নথিকরণের জন্য বিশ্লেষণমূলক সহায়ক কাঠামো; খরচ বিস্তারের সঙ্গে জমা হয় — একটি উদ্দেশ্যে শিশুর গোপনীয়তা ও অপ্রামাণিক সুর থেকে শুরু করে চারটি উদ্দেশ্যে পেশাগত বিচ্ছিন্নতা ও উপাত্ত-শাসন উদ্বেগ পর্যন্ত। যে খাত-নীতি শ্রেণিকক্ষে ব্যবহার ধরে নেয়, তা ভুল দরজায় আঘাত করবে।
 
 ## সাধারণ ভুল ধারণা
 

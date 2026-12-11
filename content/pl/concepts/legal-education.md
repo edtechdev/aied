@@ -15,7 +15,7 @@ confidence: medium
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
 connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026]
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:20:52-05:00"
-updated: "2026-12-01T22:20:52-05:00"
+updated: "2026-12-10T22:18:18-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -43,7 +43,7 @@ Edukacja prawnicza przygotowuje studentów do licencjonowanego zawodu z własnym
 
 Baza dowodowa jest obecnie cienka i zdominowana przez politykę. Jeden obszerny artykuł dźwiga większość ciężaru: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski i Hurley (2025)]] przebadali i porównali instytucjonalne polityki dotyczące generatywnej SI w szkołach prawa w USA zatwierdzonych przez ABA oraz zaproponowali ramy zarządzania. Ta asymetria sama w sobie jest ustaleniem i została wyrażona wprost, a nie zamieciona pod dywan.
 
-Dowody eksperymentalne zaczynają napływać: [[xie-genai-mystery-game-legal-education-2026|Xie i wsp. (2026)]] losowo przydzielili 84 studentów prawa na studiach pierwszego stopnia do gry fabularnej typu mystery autorstwa generatywnej SI albo do wykładu tego samego prowadzącego, a grupa z grą uzyskała znacznie wyższe wyniki w teście wiedzy i rozumowania (częściowa *η*² = 0.566).
+Dowody eksperymentalne zaczynają napływać: [[xie-genai-mystery-game-legal-education-2026|Xie i wsp. (2026)]] losowo przydzielili 84 [[undergraduate-education|studentów prawa na studiach pierwszego stopnia]] do gry fabularnej typu mystery autorstwa generatywnej SI albo do wykładu tego samego prowadzącego, a grupa z grą uzyskała znacznie wyższe wyniki w teście wiedzy i rozumowania (częściowa *η*² = 0.566).
 
 ## Jak SI pojawia się w edukacji prawniczej
 
@@ -54,6 +54,7 @@ Dowody eksperymentalne zaczynają napływać: [[xie-genai-mystery-game-legal-edu
 - **Profile zależne od zadania, nie ranking.** W ślepym protokole te same modele „prosto z pudełka", które osiągnęły ludzkie poziomy egzaminu adwokackiego (wyniki skumulowane 26–79 na 100), wszystkie oblały egzamin notarialny, który wymaga celowego planowania prawnego w ścisłych ograniczeniach formalnych — i dały się zwieść celowym pułapkom w nim osadzonym ([[llm-turing-test-italian-legal-exams-2026|Bertoli i wsp. (2026)]]).
 - **Czasopisma, symulacje rozpraw i doradztwo.** Wstępna selekcja zgłoszeń, przygotowanie argumentacji oraz programy [[student-support-and-success|wsparcia akademickiego]] korzystające z dostrojonych modeli trenowanych na wcześniejszych egzaminach, wzorcowych odpowiedziach i materiałach kursowych.
 - **Ocenianie i uczciwość.** Powracające przypadki problemowe: nieujawnione redagowanie, cytowanie nieistniejących źródeł oraz egzaminy, które nie mierzą już samodzielnej analizy.
+- **Symulowani klienci, których potrafi zbudować jedna osoba akademicka.** Ćwiczenia z prawa konstytucyjnego na pierwszym roku zastąpiły rozmowy z klientem prowadzone przez aktorów agentem głosowym, którego nauczyciel akademicki bez doświadczenia programistycznego zbudował narzędziami do kodowania z SI za około 500 USD; 18 z 23 respondentów stwierdziło, że pomogło im to zastosować test proporcjonalności, a transkrypcje pokazały, że podział na fakty i prawo utrzymywał się nierówno ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **Przegląd zakresu obejmujący 82 prace, w większości nieempiryczny.** [[lorteau-sarro-ai-legal-education-2025|Lorteau i Sarro (2025)]] mapują 82 prace z 26 krajów; 74% ukazało się po 2023 r., a tylko 22 były empiryczne. Modele bez wsparcia zdają ocenianie na studiach prawniczych, ale plasują się poniżej studentów, a wyniki poprawiają się przy szczegółowych instrukcjach i dostarczonych autorytetach, nie stając się przy tym niezawodne. Praktyczne zastosowania przeglądu to generowane materiały, symulacje, coaching pisania i nauczanie umiejętności SI; jego główne ryzyko to bierne poleganie, z [[assessment-validity|ocenianiem]] jako punktem nacisku.
 

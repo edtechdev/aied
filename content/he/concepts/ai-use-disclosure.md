@@ -1,7 +1,7 @@
 ---
 title: הצהרות שימוש וגילוי בבינה מלאכותית
 created: "2026-10-12T22:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:26:30-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-11-16T05:33:47-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -57,8 +57,11 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 
 גילוי הוא המנגנון שהופך עבודה בסיוע בינה מלאכותית *גלויה* ולכן ניתנת לממשל — הנגד של [[academic-integrity|יושר אקדמי]] והתנאי הקודם ל[[trust|אמון]] בין סטודנטים למרצים. ללא שקיפות לגבי שימוש בבינה מלאכותית, מחנכים אינם מסוגלים להבחין בין תמיכה לגיטימית להתנהגות בלתי הולמת, לכייל [[feedback|משוב]], או לגלות פערי שוויון. אך המחקר חושף שגילוי הוא גם **תהליך [[affective-computing|אפקטיבי]] וחברתי**, ולא רק תהליך מדיניות.
 
+ציר אחר מגיע מחינוך מורי שפה, שבו השאלה אינה אם השימוש מוצהר אלא אם הצורה המיוצרת הועמדה לבדיקה. Tafazoli ו-Stockwell (2026) מבדילים בין גנרטיביות פומבית, שבה תרומה נשארת גלויה ופתוחה לתיקון, לבין גנרטיביות נסתרת, שבה צורה מיוצרת מחליפה בשקט את ההיגיון המשמעותי של הלומד בלי גילוי אחראי ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli & Stockwell, 2026]]). הם מפרידים זאת בכוונה מפרטיות ומהרשאה: טיוטה פרטית יכולה להיות התפתחותית, וכיתה יכולה לארח גנרטיביות נסתרת כאשר הפלט מתקבל בלי תחקור. בקריאה הזו, הצהרה היא ראיה לאחריותיות ולא האחריותיות עצמה.
+
 ## מה המחקר מראה
 
+- **ערך ותת-דיווח מתקיימים יחד.** בסקר ב-La Trobe, 64% מ-50 משיבים ראו ערך בהצהרה על שימוש בבינה מלאכותית ו-60% מ-55 אמרו שהיא עוררה הרהור, ובכל זאת 38% מ-50 הודו שהם מדווחים פחות מדי ([[ai-declarations-education-scoping-2026|Bellamy, Ross & Harris, 2026]]).
 - **גילוי הוא נדיר ומונע-חרדה.** לאורך מחקרים, רוב הסטודנטים אינם חושפים שימוש בבינה מלאכותית למרצים. [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] מצאו שרק ~34% מסטודנטים לכלכלה הודו בשימוש בבינה מלאכותית, וגילוי היה נדיר יותר, ומונע מ"חרדת עונש". [[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] מצאו ש-66% מהסטודנטים לא חשיפו או חשיפו לעיתים נדירות, עם פחד מעונש אקדמי כסיבה המובילה. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] מתעד **74% אי-תאימות** עם הצהרה מחייבת בבית הספר ל[[business-education|עסקים]] של קינגס.
 - **מדיניות דו-משמעותית ועונשית מניעה הסתרה.** כאשר מדיניות שימוש בבינה מלאכותית אינן ברורות, לא נאכפות, או הן איסורים, סטודנטים מסתירים שימוש במקום להיענות. מדיניות "שימוש מוגבל במצבים מסוימים" מנבאות גילוי ביתר העוצמה; מדיניות "אסור" או "לא מודעים" מנבאות הסתרה. מדיניות ברורה, עקבית ושיתופית נקראות לחזרה.
 - **החובה, ולא רק הסנקציה.** שני כללים בעלי אותה כוונה מפצלים גילוי מהסתרה: [[mehreen-genai-policy-wording-2026|Mehreen et al. (2026)]] מצאו שמסגור חוסר-הגינות נקשר לכך שסטודנטים הסתירו את השימוש שלהם, בעוד שהטלת אחריות על פלט לא-מדויק נקשרה לבעלות ולשקיפות.
@@ -79,6 +82,8 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 
 עבודת המידול של [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed and Temimi (2026)]] מספקת את התנאי שלפיו גילוי עובד, כפי שהוא מבוטא כסף עיצוב ולא כתקווה: שימוש מוצהר גובר על שימוש נסתר רק כאשר [[academic-integrity|עלות הכנות]] נשארת מתחת להרתעה שהוא קונה. מכיוון שהגבול הזה עולה עם אמינות הגילוי, גילוי ובטיחות הגילוי מחזקים זה את זה — אך רק אם סיכון החיוב-השווא של סימון נופל על תגובות כנות ולא-כנות כאחד, ובמקרה זה כנות שומרת את ההגנה היחסית שלה. ההשלמה שלהם לעיצוב היא ישירה: התייחסו לשימוש מוצהר בבינה מלאכותית כהקשר ולא כהודאה, מה ששומר את עלות הכנות נמוכה בדיוק בהקשרים שבהם הניטור החזק ביותר, וקראו גילוי כהדגמה של [[evaluative-judgment|שיפוט הערכתי]] ולא כהודאה. הרשאה וגילוי הם דוושות נפרדות — הרשאה משנה את הגבול הפורמלי של השימוש המקובל, גילוי משנה את הנראות — והצלחה באחד אינה אומרת דבר על האחר.
 
+הסדר הוא מנוף שלישי שחשבון שני המנופים מפספס. מדריך הסטודנטים ש-Khan ועמיתיו זיקקו לאורך כמה סמסטרים הוראה מציב את ההרשאה ראשונה: שלב 1 הוא ״התייעצו עם המרצים״, ובינה מלאכותית יוצרת מותרת רק היכן שמרצה אישר אותה במפורש, כך שהצהרה שנעשית אחר כך מתעדת תוכנית מאושרת ולא מתוודה על לא-מאושרת. שאלה לפני השימוש מורידה את מחיר הכנות בעוד הסטודנט עדיין יכול לבחור, וזו הצורה מראש של הסף שהופך גילוי למשתלם מהסתרה, והיא חוסמת את הרצף שבו סטודנט עובד עם בינה מלאכותית, אחר כך קורא את המדיניות, ואז מחליט אם לגלות ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
+
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] מציע מבחן מכרז לאפקט הגילוי עצמו. אותו הקורס הרצה מחקר עיוור (AlGhamdi 2024) ואחד שקוף, ורק הקוהורט השקוף הגביל במפורש את תפקיד הבינה המלאכותית ושאל בסמכות ההערכתית. מכיוון שהקוהורטים והשנים נבדלים, המחבר מכנה את הניגוד כמכרז ולא סיבתי, אך טוען שגילוי פעל כהנחיה הוראה ולא כהסתייגות — והופך משוב מפעולה שנלקחת כמובנת מאליה לאובייקט רפלקציה, ללא סימן לניתוק או התנגדות.
 
 בסקירת ההנחיות של GenAI ב-50 האוניברסיטאות האמריקאיות המדורגות כחדשניות ביותר, [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] ממקם את הגילוי בגבול בין סיוע להצגה מוטעית: היכן שבינה מלאכותית מותרת, מוסדות מנחים סטודנטים להודות, לצטט או לתעד אחרת סיוע בינה מלאכותית במקום להציג פלטים כשלהם לחלוטין, עם ספריות — לא משרדי יושר — מחזיקות בסמכות על סטנדרטי ציטוט ומקור. המסגור של ספריות MIT שבינה מלאכותית אינה מחברת, ומשאירה את המחברים אחראים לתעד כיצד כלים תרמו, מדגים את הדפוס, ו-Qian קורא גילוי בו-זמנית כנורמת יושר, כעקרון עיצוב שמפחית דו-משמעות לפני הגשה, וכאחד מארבעה עמודי יושר לצד אחריות, [[equity-in-ai-education|שוויון]] ו[[privacy|פרטיות]]. זהו אותו שימוש לא-פורנזי שהסעיף מתאר, וזו הסיבה ש-Qian ממליץ להנציח ספריות כסמכות הציטוט במקום להרחיב גילוי.
@@ -96,6 +101,7 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 - **אמנו סגל לבנות אמון, לא להסתמך על גילוי.** גילוי לא צריך להיעדות לעולם בהאשמה; סגל צריך ללמוד שיחות בניית-אמון במקום להישען על גלאי בינה מלאכותית בלתי מהימנים.
 - **עצבו לשוויון.** שימו לב לגילוי דיפרנציאלי בין תחומי דעת, סטטוס לשוני ורקעות סטודנטים, והימנעו ממנגנונים שמטילים נטל לא שווה על לומדים שנמצאים כבר בשוליים.
 - **הגילוי פועל גם בכיוון ההפוך.** כל עמוד כאן מתייחס לגילוי כאל חובת הסטודנט, ופרופסורים לכתיבה שרואיינו על ידי [[wu-lam-genai-writing-assessment-professors-2026|Wu and Lam (2026)]] ביקשו את המראה שלו: יש לומר לסטודנטים מתי וכיצד נעשה שימוש בכלי כדי להעריך את עבודתם, ולבקש את הסכמתם לפני שהעבודה מועלית. אותה שקיפות שהופכת שימוש סטודנטים לקריא היא מה שהופך את פרקטיקת ההערכה של המוסד לקריאה לסטודנט.
+- מראה שנייה יושבת ברמת כתב היד, שבה המגלה הוא המחבר ושומר-הכללים הוא הבמה. שלושה מחברים של פרשנות חינוך למיקרוביולוגיה מ-2026 הנחו את ChatGPT (GPT-5.5) ברצף מדורג ופרסמו הצהרה שנקבה בפלטפורמה ובגרסה, בשלושת התפקידים שמילא — סינתזה של ספרות, טיוטה ועידון לשוני — וקבעה שכל התוכן נסקר, אומת ואושר בידי המחברים, שנושאים באחריות מלאה. פירוט ברמת התפקיד מאפשר לקורא לשפוט את היקף הסיוע, והתקרה שייכת לבמה: עד כמה מחבר רשאי להגיע תלוי במדיניות כתב-העת או המו״ל, כך שאותו כתב יד יכול להיות מקובל בכתב-עת אחד ופסול באחר ([[academic-integrity|יושר אקדמי]]) ([[ling-human-authors-reflections-scholarly-writing-ai-2026|Ling et al., 2026]]).
 
 ## קשרים
 

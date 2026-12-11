@@ -1,7 +1,7 @@
 ---
 title: Educación empresarial
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T17:55:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -30,9 +30,9 @@ discipline: [business education]
 level: [higher ed]
 confidence: high
 connected_concepts: [ai-education, discipline-specific-aied, generative-ai, ai-literacy, case-based-learning, curriculum-design, assessment, ethics, academic-integrity, technology-acceptance-model, teacher-role, higher-ed, stem-education]
-connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026]
+connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026]
 translation_of: concepts/business-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T17:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -74,6 +74,8 @@ La IA en la educación empresarial es una línea creciente de la [[ai-education|
 - **La [[automated-assessment|calificación automatizada]] de trabajos de negocios necesita validación sobre los textos destinatarios.** Sobre 60 publicaciones de marketing de estudiantado de una simulación BrandSim, [[automated-scoring-marketing-posts-agreement-2026|Li (2026)]] encontró que un [[llm|LLM]] alcanzó solo un ICC(2,1) = 0,435 con la media humana —reglas deterministas 0,091, un híbrido de igual ponderación .266— mientras que añadir anclas redactadas por el investigador elevó el LLM a 0,846 sin cambiar ninguna puntuación del estudiantado.
 - **Una alternativa en la educación empresarial califica el proceso, no el tema.** En un grado de aprendiz de Analista de Negocios de primer año, la calificación exigía iteración documentada y [[collaborative-learning|colaboración]] entre pares, y el estudiantado que usó IA generativa discutía sus contraargumentos en lugar de entregarlos ([[alam-process-oriented-collaborative-essays-2026|Alam y Jackson, 2026]]).
 - **Enseñar la IA como elemento de diseño de procesos de primera clase.** [[ai-decision-checkpoints-bpm-education-2026|Jalali (2026)]] coloca un punto de control de decisión sobre IA en cada fase del ciclo de vida de BPM a lo largo de seis módulos de un curso de 152 estudiantes, de modo que el estudiantado construye un agente de admisión funcional con LLM y luego descubre, en un punto de control, que el cuello de botella real es una cola de dos personas de investigación de fraude.
+
+- **La educación contable tiene su propia curva de adopción, medida contra la práctica.** Entre 345 actores implicados kuwaitíes, el personal auditor valoró la competencia técnica de las personas egresadas muy por debajo de como la valoraban los educadores contables (d = 0,91). El estudiantado también declaró mucha menos confianza en su propia preparación en IA que sus docentes (2,78 frente a 3,42). Un modelo estructural sobre esa misma encuesta de 2021 encontró que el vínculo de la IA con la calidad educativa percibida pasaba por la preparación tecnológica institucional y no era directo ([[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed y Alrashed, 2026]]). La cifra de exactitud de la evaluación del 31,4 por ciento que informa para las puertas de calidad al estilo Jidoka proviene del modelo, no de una comparación controlada.
 
 ## La enseñanza de la economía y la gestión
 

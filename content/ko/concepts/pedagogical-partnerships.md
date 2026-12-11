@@ -1,7 +1,7 @@
 ---
 title: 교육학적 동반자 관계
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 - **교수학적 신뢰를 보존하는 동반자 관계.** AI로 인한 불확실성과 "AI 수치심(AI shame)"에 직면하여, *교수학적 신뢰* — 불확실성에 열려 있고 대화를 통해 함께 항해하는 자신감 있고 호혜적인 학습 관계 — 를 키우는 동반자 관계 실천은 교육의 관계적 핵심을 유지하는 길을 제공합니다([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **AI 시스템의 공동 설계자로서의 청소년.** 참여적 설계 접근은 역사적으로 소외된 학생들을 자신들의 교실에 영향을 미칠 AI 시스템을 설계하는 데 동반자로 참여시켜, 학생들의 가치와 [[ethics|윤리]]적 헌신을 드러냅니다([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **설계 투입물로서의 학생들의 살아온 현실.** entangled pedagogy와 같은 틀은 학생들이 AI와 함께 항해하는 복잡하고 "지저분한" 현실을 조명하며, 정책과 지침이 그들의 살아온 경험에 비추어 학생들과 공동 설계되어야지 위에서 부과되어서는 안 된다고 주장합니다([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
+- 동반자 관계의 한계는 얼마나 많은 목소리를 허용하는지가 아니라 해석적 권위가 어디에 있는지입니다. 한 영국 대학의 생성형 AI 연구에서 훈련받은 학생 대사 두 명이 목표 설정을 도왔고 첫 개방 코딩을 산출했으며, 그래서 평가 경계가 학생들 자신의 언어로 드러났습니다. 이후 선임 학술 직원들이 그 코드를 [[self-determination-theory|자기결정이론]]에 대응시키는 연역적 패스를 수행했고, 그 패스가 핵심 발견을 결정했습니다. 보고서는 코더 간 일치도 수치도, 부정 사례도 제시하지 않습니다. 동반자 관계는 근거 있는 범주를 얻었지만 틀은 직원들에게 남았으며, 이는 목소리 격차를 해소했다는 것보다 좁은 주장입니다([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
 이 흐름들은 하나의 핵심 주장을 공유합니다. [[ai-education|교육 분야의 AI]]와 함께 살아갈 사람들 — 학생들 — 이 그것을 형성하는 데 의미 있게 참여해야 하며, 그렇지 않으면 결과로 나오는 도구, 정책, 실천이 신뢰받을 수 없거나, 불공평하거나, 비효과적일 위험이 있다는 것입니다.
 
@@ -90,7 +91,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 ## 주요 연구 주제
 
-- 동반자 관계가 [[learning-gains|학습 결과]], [[student-engagement|학생 참여]], [[motivation|동기]], 소속감을 개선하는지, 어떻게 개선하는지.
+- 동반자 관계가 [[learning-gains|학습 결과]], [[student-engagement|학생 참여]], [[motivation|동기]], [[belonging|소속감]]을 개선하는지, 어떻게 개선하는지.
 - 동반자 관계를 만들어 내고 유지하는 데 필요한 관계적 조건 — 신뢰, 심리적 안전, 대화, 공유 책임.
 - AI가 동반자 관계를 어떻게 가능하게도 하고 복잡하게도 하는지: 학생들이 AI 도구와 정책을 공동 설계하는 것, 그리고 AI를 둘러싼 결손 서사가 동반자 관계가 의존하는 신뢰를 위협하는 것.
 - 동반자 관계에서의 공평성: 어떤 학생들이 참여하게 되는지, 누구의 목소리가 중심에 놓이는지, 학급 전체 형태와 선발적 형태가 혜택을 어떻게 분배하는지.

@@ -9,7 +9,7 @@ discipline: [medical education, stem education]
 connected_concepts: [simulation, embodied-learning, multimodal, situated-learning, experiential-learning, game-based-learning, professional-training, generative-ai, prompt-engineering, agentic-ai, pedagogical-agent, rag, intelligent-tutoring, visualization, medical-education, accessibility, inclusive-learning, trust-calibration, cognitive-offloading, edtech-platform, arts-and-media-education, ai-avatars-and-synthetic-instructors]
 connected_articles: [genai-ar-physics-simulation-prompt-2026, mixed-reality-engineering-learning, medgame-llm-medical-education-gamification, tech-enhanced-tabletop-cybersecurity-education, genai-xr-architectural-design-education-2026, ai-ive-pbl-vocational-design-creativity-2026, luminote-llm-vr-stage-lighting-education-2026]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-02T02:54:08-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -72,6 +72,8 @@ updated: "2026-12-02T02:54:08-05:00"
 ผลลบที่ชัดเจนที่สุดมาจากการใช้งานในสตูดิโอ ไม่ใช่จากการเปรียบเทียบสื่อรูปแบบ ในสตูดิโอออกแบบสถาปัตยกรรมกับนักศึกษา 27 คน ทีมที่ใช้ไปป์ไลน์ GenAI บวก XR แบบหลายผู้ใช้มีความเชื่อมั่นใน[[self-efficacy|การรับรู้ความสามารถของตน]]ด้านการออกแบบลดลงมากกว่า (β = −1.675) และความคาดหวังต่อผลลัพธ์ลดลงมากกว่า (β = −2.088) เมื่อเทียบกับทีมที่ทำงานตามกระบวนการรายวิชาปกติ โดยไม่มีความแตกต่างอย่างมีนัยสำคัญในการให้คะแนนการนำเสนอโดยคณะผู้เชี่ยวชาญ ([[genai-xr-architectural-design-education-2026|Xiao และคณะ, 2026]]) ผู้เขียนอธิบายว่าเป็นความเสริมกันที่ขึ้นกับระยะพร้อมแรงเสียดทานจริง — GenAI สำหรับทำให้ความคิดที่ยังไม่ลงตัวปรากฏภายนอก XR สำหรับการประเมินเชิงพื้นที่และขนาด — ควบคู่กับปัญหาการควบคุม ความเที่ยงตรงของมิติ การแบ่งความสนใจ และความสบายในการเคลื่อนไหว ซึ่งเป็นเครื่องเตือนว่าเครื่องมือแบบดื่มด่ำเพิ่มต้นทุนด้านปฏิสัมพันธ์พอ ๆ กับเพิ่มความสามารถ
 
 **วรรณกรรมนี้ยังใหม่และกระจัดกระจาย** การทำแผนที่บรรณมิติของการศึกษา STEM ด้วย VR ที่เปิดใช้เอไอพบสิ่งพิมพ์ 241 ชิ้นใน Dimensions ระหว่างปี 2005 ถึง 2025 แต่ 84.6% ของสิ่งพิมพ์เหล่านั้นปรากฏในปี 2023-2025 โดยจุดเปลี่ยนของการเติบโตอยู่ที่ปี 2023 ไม่ใช่ที่ช่วงการระบาด ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan และคณะ, 2026]]) ผลด้านการอ้างอิงแข็งแรง: สิ่งพิมพ์ 92 จาก 127 ชิ้นที่มีคะแนนปรับตามสาขาอยู่ที่หรือเหนือค่าเฉลี่ยโลก อย่างไรก็ตาม โครงสร้างทางสังคมของสาขานี้บาง — ผู้เขียน 774 จาก 789 คนได้รับการระบุในบทความเพียงชิ้นเดียว และวารสาร/เวที 185 จาก 209 แห่งปรากฏเพียงครั้งเดียว สำหรับผู้อ่านที่กำลังชั่งน้ำหนักการศึกษาผลข้างต้น โครงสร้างนั้นคือข้อควรระวัง: หลักฐานส่วนใหญ่เป็นของใหม่ และมีกลุ่มวิจัยไม่กี่กลุ่มที่สั่งสมโครงการต่อเนื่องได้
+
+**การนำไปใช้ในชั้นเรียน ไม่ใช่รูปแบบสื่อ คือตัวแปรที่จัดระเบียบ** การทบทวนอย่างเป็นระบบของการศึกษา AR/VR ที่เสริมด้วยเอไอ 72 ชิ้นในอุดมศึกษา ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil และ Santiago, 2026]]) พบว่าผลกระทบกระจุกอยู่ในผลลัพธ์ระยะสั้นที่รายงานตนเอง โดยมีประสบการณ์เชิงบวกแต่ไม่พบความแตกต่างที่วัดได้ระหว่างเงื่อนไขในหลายการศึกษา ความพร้อมถูกนำไปปฏิบัติในการออกแบบภาระงานและการอำนวยความสะดวก ไม่ได้ถูกทำนายด้วยเจตคติ
 
 ## ความเที่ยงตรง การปรากฏอยู่ และช่องว่างของความจริงแท้
 

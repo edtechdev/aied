@@ -1,7 +1,7 @@
 ---
 title: "Bản sắc người học (Learner Identity)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T10:58:25-05:00"
+updated: "2026-12-11T00:12:44-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -55,6 +55,7 @@ Một điều kiện quyền tác giả riêng biệt, không chỉ là một m�
 ## Bản sắc trong nghiên cứu
 
 - **Bản sắc sáng tạo:** **[[t2i-competence-paradox-2026|nghịch lý năng lực T2I]]** nắm bắt cách sự dễ dùng có thể bào mòn bản sắc dựa trên thủ công của sinh viên nghệ thuật và thiết kế.
+- **Bản sắc khoa học mang tính đặc thù lĩnh vực — và chính công cụ có thể là một bên công nhận.** Một tổng quan hệ thống 19 nghiên cứu thực nghiệm về chatbot AI trong [[science-education|giáo dục khoa học]] phát hiện hầu hết các thiết kế nhắm vào hứng thú của học sinh với khoa học, trong khi mô hình bản sắc khoa học đã được tinh luyện của lĩnh vực bổ sung thêm cảm xúc nhận thức luận mang tính chuyên ngành, năng lực trong các thực hành khoa học, và sự công nhận là một "người làm khoa học" từ bạn bè và chatbot. Không nghiên cứu nào được xem xét huấn luyện một chatbot để công nhận học sinh theo cách đó, dù sự công nhận chính là thành phần khiến công cụ trở thành một bên tham gia vào việc hình thành bản sắc chứ không chỉ là một nguồn nội dung ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Quyền tác giả được cảm nhận có thể tách rời khỏi tính nguyên bản thực tế.** Sinh viên thiết kế xây dựng trang web bằng AI tự đánh giá quyền tác giả của mình rất cao (67/100, mức hài lòng 6.4/7, chất lượng được cảm nhận 6.1/7), nhưng những đánh giá đó không bám vào điều gì đo được: các thiết kế của họ đồng nhất hơn so với khi không có AI, và quyền tác giả được cảm nhận tương quan với tính nguyên bản được đo ở mức r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux và cộng sự, 2026]]).
 - **Bản sắc nghề nghiệp:** nhiều nghiên cứu xem xét tác động của AI lên **bản sắc nghề nghiệp** — chẳng hạn, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge và cộng sự (2026)]]** lập luận rằng sinh viên tốt nghiệp cần *năng lực thích ứng* ([[ai-literacy|năng lực AI]], [[distributed-cognition]], [[metacognition]]) chính là để có thể duy trì một bản sắc nghề nghiệp khả thi trong một tương lai tích hợp AI, thay vì bị định nghĩa bởi — hoặc bị loại ra bởi — các công cụ của mình. Các phán đoán về GenAI cũng có thể phân tách theo bối cảnh thời gian cũng như theo quyền tác giả: người được phỏng vấn coi việc dùng AI là không phù hợp để học nhưng hợp lý hoặc được kỳ vọng trong công việc nghề nghiệp tương lai — "Là sinh viên tôi phải học, là người chuyên nghiệp tôi phải sản xuất" ([[sun-governing-genai-policy-cross-national-2026|Sun và cộng sự (2026)]]).
 - **Bản sắc hậu nhân loại và lai ghép:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** lý thuyết hóa **người học hậu nhân loại**, người mà nhận thức thực sự là lai ghép và phân tán giữa các hệ thống [[biology-education|sinh học]] và nhân tạo — một cách định khung lại chính việc hình thành bản sắc trong thời đại AI nhận thức.

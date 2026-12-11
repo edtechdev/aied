@@ -1,7 +1,7 @@
 ---
 title: 학습 설계
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:39:06-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Aila 시험은 그 양상에 계획 시간 수치를 붙입니다. 무작위 배
 
 3개 강좌로 된 MOOC 시리즈는 설계자 자신의 워크플로를 교수의 대상으로 삼아, 도구 특정 시연과 오래 유효한 설계 원칙을 분리하여 자료가 모형 출시를 넘어 살아남게 합니다([[quintana-generative-ai-learning-design-partner-2025|Quintana 등(2025)]]).
 
+**돌봄과 정의는 마무리 모듈이 아니라 설계 시점의 약속입니다.** 이집트와 남아프리카공화국에서 일하는 교육 개발자 세 명은 참여, 정의, 돌봄, 실천(praxis)에 기초한 연민적 학습 설계 모형을 서술하고, 그것으로 AI 리터러시 강좌가 도구를 소개하기 전에 비판적 의식을 확립해야 한다고 주장합니다([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt and Gachago, 2026]]). 그들의 설명에서 강좌 말미의 윤리 주간은 학생들이 이미 도구와 함께 습관을 형성한 뒤에 도착합니다. 설계상의 귀결은 누가 말하는지, 누구의 지식이 대표되는지, 누가 비용을 지는지가 교육 과정을 감사할 때가 아니라 활동을 고를 때 정해져야 한다는 것입니다.
+
 ## 학습 설계가 학습 향상을 결정하는 방식
 
 학습 설계는 AI가 [[learning-gains|학습 향상]]을 만들어 내는지 아니면 단지 AI가 부풀린 수행만을 만들어 내는지를 가르는 지렛대입니다. 이 지식베이스의 근거는 이 점에서 일관됩니다. **같은 AI 도구라도 그것을 둘러싼 학습 경험이 어떻게 설계되는가에 따라 큰 향상을 내기도 하고 순손해를 내기도 합니다.** [[instructional-guidance-genai-learning|Hou 등]]은 학습 이론에 기반한 5단계 프롬프트 설계 프레임워크가 상위 수준의 인지적 성과를 유의미하게 개선한 반면 AI에의 접근만으로는 그렇지 않았음을 보여 주었고, [[genai-mindtool-generative-learning|마음도구]]와 [[airis-cognitively-activated-ai-physics-2026|AIRIS]] 프레임워크는 학습자의 인지적 작업을 보존하여 과제 효율이 아니라 지속적인 향상이 만들어지게 합니다. [[learning-gains|학습 성과]]를 보호하는 설계 선택, 즉 학생의 시도를 요구하는 스캐폴딩, 도움을 받지 않은 결과 측정이 동반되는 [[formative-assessment|형성 평가]], 학습자를 행위자로 남겨 두는 교수법적 구조는 이 분야의 발견을 그대로 반영합니다(참고: [[learning-gains|학습 성과]]). AI는 코칭할 때는 강한 향상을, 답을 줄 때는 해가 됩니다. 반대로 잘못 설계된 AI 통합 수업은 겉보기 성공이 학습의 부재를 가리는 [[cognitive-offloading|수행-학습 격차]]에 빠집니다.
@@ -114,6 +116,8 @@ AI 지원 학습 경험을 만드는 수업 설계자, 강좌 개발자, 엔지�
 
 **수업 설계 모형 외에 원칙 수준의 프레임워크도 도입합니다.** 강좌 차원의 모형은 하나의 설계를 구조화하지만, 공개된 프레임워크는 많은 설계가 충족해야 할 기준을 설정합니다. 전문을 읽어 볼 만한 예로 Digital Promise의 *Powerful Learning with Emerging Technology*는 근거 기반, 학습자 중심, 역량 구축이라는 세 가지 원칙 아래 지침을 조직하고, 각 원칙을 실천과 전략으로 확장하며, [[privacy|프라이버시]], [[explainable-ai|설명 가능성]], 공정성을 선택적 부가물이 아니라 특정 실천에 부수되는 안전 의무로 붙입니다.([[powerful-learning-with-emerging-technology-2025|Mills 등, 2025]])
 **AI 설정을 과제에 맞추고 정교함에 맞추지 않습니다.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]]는 프롬프트, 맥락, 하네스, 검증된 순환이라는 네 개의 층위를 구분하고, 검증 가능한 결과를 낼 수 있는 가장 덜 복잡한 설정을 쓰는 최소 충분 층위 원칙을 적용합니다. 오케스트레이션을 더할수록 조율, 검증, 프라이버시, 이해의 비용이 따르기 때문입니다.
+
+**배치는 두 번째 결정입니다: 모형이 어느 환경 안에 앉는가.** 3학년 계산 예술 모듈은 학생들이 이미 구축해 온 노드 기반 시각 프로그래밍 환경인 TouchDesigner 안에서 미리 만들어진 [[generative-ai|Stable Diffusion]] 구성 요소를 실행했으므로, 로컬 임베딩과 텍스트·시각 자료의 혼합은 학생들이 모형을 만지기 전에 처리되었습니다. 학생들의 노력은 추론 스택을 조립하는 데가 아니라 모형이 자기 자료에 한 일로 향했고, 13%가 매우 동의하고 45%가 동의하여 내장 버전이 이미 알고 있던 생성 시스템보다 직관적이라고 답했으며 38%는 중립이었습니다([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **콘텐츠 제작에는 역할 기반 다중 에이전트 작업 흐름을 사용합니다.** 하나의 일반적인 프롬프트 대신, 정의된 파이프라인을 통해 협력하는 서로 다른 에이전트와 역할(담당 교수, 수업 설계자, 강좌 코디네이터)을 조율하십시오. 이는 실제 강좌 팀이 일하는 방식을 그대로 반영하며 단일 프롬프트보다 더 완결된 자료를 산출합니다.([[instructional-agents-multi-agent-course-gen|Instructional Agents]])([[wang-multi-agent-systems-learning-designers-2025|Wang 등, 2025]])
 

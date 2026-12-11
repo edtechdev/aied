@@ -1,7 +1,7 @@
 ---
 title: סביבות למידה כמערכות
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-cont
 
 **תאוריית רשת האקטורים.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] מתייחסת לרכיבים לא-אנושיים כמשתתפים מכוננים ברשת ולא ככלים שבהם אנשים משתמשים, וממדלת יצירתיות כאפקט נבע של רשתות סוציו-טכניות — אינטראקציה טריאדית של יציבות, אי-יציבות ויציבות-מחדש, שמתועדת דרך הפרובלמטיזציה, הרציית-העניין, רישום ומוביליזציה. התרומה שלה כאן היא ההתעקשות שסוכן בינה מלאכותית הוא אקטור ברשת, לא מכשיר של אחד, ושהשפעותיו מופיעות דרך יציבותה-מחדש של הרשת ולא דרך תכונותיה.
 
+מרחב למידה נוצר, לא ניתן, ויצירתו חותכת את הרמות. בקריאת 16 מפגשים עם 22 צעירים דרך השילוש של Lefebvre, Dyer ועמיתיו מציבים את ברירות המחדל של אימון המודל ואת הנחותיו על מוגבלות במרחב המתוכנן (conceived), את רצונו של לומד לראות את עצמו בתמונה במרחב הנחווה (lived), ואת לחיצתו על "recreate" בפרקטיקה המרחבית. הדרה מופיעה בהתנגשות של השלושה, ולכן שום דבר ברמת הקורס או המוסד אינו משתנה לפני שכלי תמונה שנבנה למטרה מוחק את הילד שביקש את עצמו ואת חברו. ברירות מחדל ייצוגיות הן תכונה של הסביבה, הניתנות לבדיקה ב[[learning-design|עיצוב למידה]] ולא ב[[bias-mitigation|ביקורת הטיה]] בלבד ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer ואח', 2026]]).
+
 **קונקטיביזם.** קונקטיביזם הוא המסורת שמניעה בצורה הישירה ביותר להתייחס לסביבת למידה כאל רשת של צמתים וקישורים ולא כאל מכלול למוחות פרטניים.
 
 ## שימוש בעמדה במחקר
@@ -100,7 +102,7 @@ connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-cont
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner ו-Brezovec (2026)]] טוענים שבינה מלאכותית גנרטיבית משנה פחות דרך פלטים מבודדים ויותר כאשר היא **תשתית מתווכת משמעות**: דרך טרנסדוקציה סמנטית היא מפרמחת הנחיות, [[rubrics|רובריקות]], משוב וז'אנרים דיסציפלינריים לצורות תקשורתית-סבירות, ומשנה מי יכול להיתפס כמשתתף לגיטימי. זוהי טענה מערכתית על הסביבה ולא על הכלי, והיא מחברת את העמדה ל[[equity-in-ai-education|שוויון]] — הכלה והדרה הופכים תהליכים תקשורתיים סלקטיביים ולא תכונות של יכולת פרטנית.
 
-## קשרים למושגים קשורים
+## גבולות מול מושגים שכנים
 
 [[ai-education|בינה מלאכותית בחינוך]] הוא המושג המקיף, והעמדה הזו היא אחת מהעדשות האנליטיות שלו. העמדה הכי קרובה ל[[learning-design|עיצוב למידה]] ול[[curriculum-design|עיצוב תוכנית לימודים]] ברמת הקורס, ול[[research-methods-aied|שיטות מחקר]] ול[[ai-ed-evaluation|הערכה]], שקובעות באיזו רמה מחקר מודד. [[governance|ממשל]], [[educational-policy-ai|מדיניות]] ו[[institutional-ai-infrastructure|תשתית מוסדית]] מחזיקות את הרמה המוסדית; [[change-management|ניהול שינוי]] הוא הפרקטיקה של העברת מוסד ממצב יציב אחד לאחר.
 

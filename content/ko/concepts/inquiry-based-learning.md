@@ -1,7 +1,7 @@
 ---
 title: 탐구 기반 학습
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:55:36-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-probl
 
 **[[equity-in-ai-education|형평성]]과 맥락.** 한 개념적 프레임워크는 생성 AI 공동 설계와 [[open-education|열린 교육 실천]]을 연결하여, 자원이 부족한 맥락에서 탐구 주도 STEM 교수를 뒷받침합니다. AI가 생성하고, [[multilingual-learning|다국어]]이며, 맥락적으로 관련 있는 [[simulation|시뮬레이션]]을 사용합니다.
 
-**AI 비계에 의한 근거 비교.** [[ai-information-extraction-undergraduate-thesis-2026|An and colleagues (2026)]]는 AI 기반 정보 추출 시스템이 학부 문헌 검토를 요약에서 **근거 조직과 비교**로 이동시키는 방식을 보여 줍니다. 학생들이 고립된 읽기에서 연구 간 비교와 연구 기반 학습 및 논문 완수를 뒷받침하는 근거 기반 정당화로 이동합니다. 이것은 [[generative-ai|AI]]가 [[stem-education|STEM]] 학부 연구에서 탐구 과정에 어떻게 비계를 떠받칠 수 있는지를 구체화합니다.
+**AI 비계에 의한 근거 비교.** [[ai-information-extraction-undergraduate-thesis-2026|An and colleagues (2026)]]는 AI 기반 정보 추출 시스템이 [[undergraduate-education|학부]] 문헌 검토를 요약에서 **근거 조직과 비교**로 이동시키는 방식을 보여 줍니다. 학생들이 고립된 읽기에서 연구 간 비교와 연구 기반 학습 및 논문 완수를 뒷받침하는 근거 기반 정당화로 이동합니다. 이것은 [[generative-ai|AI]]가 [[stem-education|STEM]] 학부 연구에서 탐구 과정에 어떻게 비계를 떠받칠 수 있는지를 구체화합니다.
 
 ## AI 통합에 탐구 기반 학습이 중요한 이유
 
@@ -67,6 +67,8 @@ IBL의 질문 주도적이고 과정 중심적인 구조는 생산적인 AI 사�
 ### 생산적 실패와 탐구
 
 [[productive-failure|생산적 실패(PF)]]는 탐구 기반 학습의 가장 구조화된 사촌입니다. 학습자는 직접 교수에 *앞서* 문제를 탐구하고 해결책을 생성한 뒤 정착합니다. 둘은 학습자가 생성한 시도(실패한 것까지)가 [[prior-knowledge|선행 지식을 활성화하고]] 교수로부터 배울 준비를 시킨다는 전제를 공유합니다. AI 시대의 PF [[research-methods-aied|연구]]는 AI가 탐구를 단락시키지 않으면서 어떻게 비계를 떠받쳐야 하는지를 예리하게 합니다. [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]]는 문제 탐구와 해결책 생성을 통해 고군분투를 보존하는 AI 설계 원칙을 도출합니다. [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]]는 LLM 튜터가 답을 주지 않고 여러 번의 시도를 이끌어내도록 조종될 수 있음을 보여 줍니다. [[lukesova-clue-before-correction-2026|clue-before-correction]] 과업은 학습자가 추론을 계속하게 하는 단서 기반(대 직접적인) 비계를 예시합니다. 이것들은 탐구와 PF를 AI가 지속 가능한 학습이 형성되는 [[desirable-difficulties|생산적 고군분투]]를 제거해서는 안 된다는 더 넓은 명제와 연결합니다.
+
+그 에세이는 [[productive-failure|생산적 실패]] 순서가 열어 두는 구분, 즉 지도를 감추는 것과 교수를 감추는 것 사이의 구분을 그립니다. Bauschard는 초심자에 관해 Kirschner, Sweller, Clark의 주장을 인정합니다. 기계의 화학 답을 판단할 학생은 먼저 화학을 배워야 하므로, 확립된 지식은 탐구가 미루는 대상이 아닙니다. 성인이 감추는 것은 물려받은 가정의 틀이며, 그 작업이 어떤 가치가 있을지에 대한 예측까지 포함합니다. 반면 그 질문을 시도하는 데 필요한 지식은 분명히 가르칩니다. 그러면 지도를 감추는 일은 덜 가르치기로 하는 결정이 아니라 어느 틀을 제거할지에 관한 결정이 됩니다([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 야외 현장 환경에서 그 같은 명제는 공간적으로 변합니다. GenAI는 학습자가 근거를 만나기 전에 무엇을 알아차릴지를 미리 구조화할 수 있으므로, 관찰과 초기 해석이 기록될 때까지 생성된 설명을 주지 않는 현장 우선 서열이 탐구를 보호합니다([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

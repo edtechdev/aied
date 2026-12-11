@@ -1,7 +1,7 @@
 ---
 title: Eltern und Familien
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-19T03:30:00-05:00"
+updated: "2026-12-10T17:46:14-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ Was ein Kind mit einem Werkzeug in einem bestimmten Alter tun kann, ist eine Ent
 ## Eltern als Ko-Bildende zu Hause
 
 Die klarste Designevidenz zum Tutor zu Hause stammt von [[paratutor-parent-child-tutoring|Luo et al. (2026)]], die ParaTutor für den chinesischen Hausunterrichtskontext bauten, nach einer [[formative-assessment|formativen]] Studie dazu, wie Eltern bei Mathematik-Textaufgaben helfen. Diese formative Arbeit identifizierte wiederkehrende Fehlschläge: Eltern tun sich schwer, die Struktur der Aufgabe zu verstehen, fehlt oft das Inhaltswissen, sie zu unterstützen, und sie stoßen auf Kommunikationsschwierigkeiten, die geteiltes Verständnis brechen. Die Designantwort war Rollentrennung — Eltern erhielten Tutoringsanleitung durch [[agentic-ai|Multi-Agent]]-Chatbots, während Kinder visuelle Verankerung für die Aufgabe selbst erhielten, mit phasengegateter Unterstützung, um Dyaden davon abzuhalten, zu Antworten zu springen. In einer Evaluation mit 23 Eltern-Kind-Dyaden (Kinder im Alter von 10–12) über vier Bedingungen tendierte allgemeine [[llm|LLM]]-Unterstützung dazu, die Rolle des Elternteils zu verdrängen, während die rollengetrennte Schnittstelle Eltern dabei hielt, Unterstützung zu liefern und anzupassen, während Kinder im Schlussfolgern blieben. Die Implikation der Autoren ist kontextspezifisch: In [[math-education|Mathematik]], wo die Modellgenauigkeit begrenzt ist, sollten Kinder nicht unabhängig mit dem Modell interagieren.
+
+Eine familienorientierte Analytics-Studie ergänzt die Dimension der Datenrepräsentation. In Design-Workshops und Interviews mit 16 Schülerinnen und Schülern der Mittelstufe und 10 betreuenden Angehörigen wollten die Betreuungspersonen Fortschrittsinformationen, die an eine konkrete Unterstützungsentscheidung geknüpft sind, statt eines bloßen Fortschrittsbalkens. Die Lernenden wollten selbst bestimmen, wann die Beteiligung der Betreuungspersonen aktiviert wird, und neun der 16 hinterfragten, ob systemgenerierte Motivationsbotschaften KI-geschrieben waren, und empfanden die Formulierung als Stimme eines Elternteils unauthentisch ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). Die Designlehre ist, dass Daten mit einer Familie zu teilen nicht dasselbe ist wie zu intervenieren: Sichtbarkeit und Kontrolle müssen getrennt werden.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong und Low (2026)]] behandeln den Haushalt als prozeduralen Akteur, und ihre Ergebnisse betreffen so sehr Familienverhalten wie Tutoring. Ihr [[rct|randomisierter Versuch]] mit dem Toronto District School Board setzte menschliche virtuelle Tutoren über Khan-Academy-Übung für kämpfende Lernende der Klassenstufen 4–8. In Jahr 1 besuchten nur etwa 45% der von [[teacher-role|Lehrenden]] nominierten Lernenden auch nur eine Sitzung, wobei Familien an jedem Übergabepunkt verlorengingen: Einladung, Interesse, Kontenerstellung auf einer [[edtech-platform|Drittplattform]], Matching, Erscheinen. In Jahr 2, als Familien direkt durch ihre eigene Lehrkraft für eine feste wöchentliche Zeit eingeladen und Einschreibung und Terminplanung im Namen der Familie gehandhabt wurden, stieg die Aufnahme in die erste Sitzung auf 83%. Wöchentliche Anwesenheit schwebte weiterhin bei etwa zwei Fünfteln, meist intermittierende Abwesenheit statt Ausstieg; die Übung stieg um etwa 17 Minuten pro Woche, und der Effekt auf den Thementest unter Absicht-zu-Behandeln war 0,055 SD, mit Zeugnisnoten um etwa 0,08 SD höher. Reibung zu entfernen veränderte, wer erschien, nicht wie viel jemand aufrechterhielt.
 

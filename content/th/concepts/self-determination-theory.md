@@ -1,7 +1,7 @@
 ---
 title: ทฤษฎีการกำหนดตนเอง (Self-Determination Theory)
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-education, teacher-ai-competency]
@@ -18,7 +18,7 @@ connected_concepts: [motivation, student-experience, affective-computing, affect
 connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning-pathways-sdt-2026, reclaiming-epistemic-agency-co-agency-2026, claassen-learning-analytics-genai-learning-design-2026, teacher-education-ai-literacy-sdt-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, ai-availability-student-motivation, chatgpt-english-language-learning-malaysia, tts-dialogue-lessons-learner-characteristics-2026, liang-ai-learning-motivation-sdt-2026, student-motivation-need-satisfaction-genai-sdt-2026, genai-learning-engagement-medical-undergraduates-2026, teacher-ai-collaboration-work-engagement-2026, bassner-performance-learning-dissociation-ai-programming-2026, schweder-motivational-organization-ai-writing-sdt-2026, pan-generative-ai-student-motivation-sdt-review-2026, kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026]
 contributors: [editor]
 created: "2026-12-02T00:48:40-05:00"
-updated: "2026-12-02T00:48:40-05:00"
+updated: "2026-12-10T23:26:24-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -51,7 +51,7 @@ SDT ถูกใช้มากขึ้นใน[[research-methods-aied|งา�
 
 ความเป็นอิสระ ไม่ใช่ความง่าย คือสิ่งที่นำมาซึ่งผลตอบแทนด้านแรงจูงใจในที่นี้ [[rct|RCT]]แบบสามแขนพบว่าติวเตอร์ที่กักคำใบ้ไว้ ซึ่งปล่อยให้ผู้เรียนสร้างคำตอบของตนเอง เป็นแขนเดียวที่ทำให้แรงจูงใจภายในสูงขึ้น (2.82 เทียบกับ 2.42) ขณะที่ ChatGPT แบบไม่จำกัด ซึ่งให้คำตอบสำเร็จรูป ไม่ทำเช่นนั้น (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner และคณะ (2026)]])
 
-การทดสอบเชิงองค์ประกอบทำให้ประเด็นนี้คมขึ้น ในหมู่นักศึกษาแพทยศาสตร์ระดับปริญญาตรี 498 คน การใช้ GAI มีความสัมพันธ์กับความพึงพอใจด้านความต้องการเพียงอ่อน ๆ (β = 0.155) และพิสูจน์ว่าไม่จำเป็นสำหรับการมีส่วนร่วมสูง ขณะที่ความพึงพอใจด้านความสามารถเป็นเงื่อนไขแกนกลางในองค์ประกอบที่แข็งแรงที่สุด ([[genai-learning-engagement-medical-undergraduates-2026|He และคณะ (2026)]])
+การทดสอบเชิงองค์ประกอบทำให้ประเด็นนี้คมขึ้น ในหมู่นักศึกษาแพทยศาสตร์[[undergraduate-education|ระดับปริญญาตรี]] 498 คน การใช้ GAI มีความสัมพันธ์กับความพึงพอใจด้านความต้องการเพียงอ่อน ๆ (β = 0.155) และพิสูจน์ว่าไม่จำเป็นสำหรับการมีส่วนร่วมสูง ขณะที่ความพึงพอใจด้านความสามารถเป็นเงื่อนไขแกนกลางในองค์ประกอบที่แข็งแรงที่สุด ([[genai-learning-engagement-medical-undergraduates-2026|He และคณะ (2026)]])
 
 ในระดับกลุ่ม [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya และ Yildiz Durak (2026)]] จำแนกกิจกรรมการสร้างแบบจำลองทางคณิตศาสตร์ที่สื่อผ่าน ChatGPT-4o จำนวน 18 กิจกรรม เทียบกับความเป็นอิสระ ความสามารถ และความสัมพันธ์ในระดับกลุ่ม ควบคู่กับคุณลักษณะของ[[sociocultural-learning|การกำกับร่วมกันทางสังคม]] ChatGPT-4o ถูกตัดสินว่ามีประสิทธิผลด้านความสามารถและความเป็นอิสระ แต่จำกัดด้านความสัมพันธ์ และมีกิจกรรมไม่กี่กิจกรรมที่มุ่งเป้าไปที่มันโดยตรง
 

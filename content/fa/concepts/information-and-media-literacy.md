@@ -1,7 +1,7 @@
 ---
 title: "سواد اطلاعاتی و رسانه‌ای (Information and Media Literacy)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-10T18:01:19-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking, academic-integrity]
 pedagogy: [critical-pedagogy]
@@ -11,10 +11,10 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -99,7 +99,7 @@ ai_assist:
 
 ## جایی که شواهد نازک است
 
-بیشتر مطالعه‌های اینجا کوچک، [[self-report-measures|خودگزارشی]] یا هر دو هستند: 236 دانشجو در یک پیمایش، 36 کودک در یک مداخله، 412 کتابدار که خود را نمره داده‌اند. دیده‌شدن کتاب‌سنجی، عمل نیست، و نویسندگان کتاب‌سنجی خود صریحاً همین را می‌گویند. هیچ مطالعهٔ بازبینی‌شده‌ای در اینجا برنامهٔ درسی ترکیبی سواد اطلاعاتی و رسانه‌ای را ارزشیابی نمی‌کند، و ابزارهای آشکارساز و راستی‌آزمایی که ادبیات عمل توصیه می‌کند در این منابع عمدتاً اندازه‌گیری‌نشده‌اند. ادعای اینکه راستی‌آزمایی توانمندشده با هوش مصنوعی پیامدها را بهتر می‌کند باید فرضیهٔ طراحی تلقی شود تا کسی آن را در برابر گروه کنترل بیازماید.
+بیشتر مطالعه‌های اینجا کوچک، [[self-report-measures|خودگزارشی]] یا هر دو هستند: 236 دانشجو در یک پیمایش، 36 کودک در یک مداخله، 412 کتابدار که خود را نمره داده‌اند. دیده‌شدن کتاب‌سنجی، عمل نیست، و نویسندگان کتاب‌سنجی خود صریحاً همین را می‌گویند. هیچ مطالعهٔ بازبینی‌شده‌ای در اینجا برنامهٔ درسی ترکیبی سواد اطلاعاتی و رسانه‌ای را ارزشیابی نمی‌کند، و ابزارهای آشکارساز و راستی‌آزمایی که ادبیات عمل توصیه می‌کند در این منابع عمدتاً اندازه‌گیری‌نشده‌اند. ادعای اینکه راستی‌آزمایی توانمندشده با هوش مصنوعی پیامدها را بهتر می‌کند باید فرضیهٔ طراحی تلقی شود تا کسی آن را در برابر گروه کنترل بیازماید. رشتهٔ هم‌جوار قدرت و مقاومت در [[critical-ai-literacy|سواد هوش مصنوعی انتقادی]] گسترش می‌یابد.
 
 ## تصورات نادرست رایج
 

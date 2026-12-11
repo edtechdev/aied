@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: חינוך מיוחד
 created: "2026-10-12T21:55:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:01:00-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -67,6 +67,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] מתחילה מהחומרים ולא מהשיחה: מודל חזותי-לשוני קורא צילומים של משימות קופסת נעליים — שעוצבו כך שהמטרה נראית בחפצים עצמם — והופך אותם לתוכנית שרובוט הומנואידי Nao מבצע או מדגים, ומדווחת דיוק תוכנית על פני שישה משימות וללא נתוני לומדים.
 
+- **הוראת אסטרטגיות מועברת לקטעים שנכתבו בידי מודל.** ארבעה תלמידי תיכון עם מוגבלויות עברו מכ-28 אחוז ליותר מ-98 אחוז בזיהוי נושא וציטוט ראיות לאחר הוראת SRSD, והביצוע על קטעים שנוצרו בידי AI השתווה לזה שעל קטעים שפורסמו ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue and Beach (2026)]]).
 - **התנהגות מאתגרת היא המקום שבו [[benchmark|בנצ'מרקים]] לחונכות נעצרים.** מתוך 923 דיאלוגים מעוגני-מקרים שנלקחו מספרות החינוך המיוחד והפסיכולוגיה החינוכית, הטוב מבין 11 מודלים סיפק התערבות מתועדת ב-55.8% מהמקרים הפתוחים וב-43.3% מהתוכניות ארוכות-הטווח ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## השלכות למרצים בחינוך מיוחד
@@ -79,6 +80,10 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **הישמרו משולל אפיסטמי.** פרספקטיבות [[genai-minoritized-knowledges-disability|ביקורתיות]] מזהירות שנתוני אימון מערב-מרכזיים יכולים לשולל ידע ממורכז-מוגבלות — בחנו ביקורת תוכן וכלי בינה מלאכותית לצדק אפיסטמי לצד ה[[equity-in-ai-education|שוויון]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] חזרו על מחקר הבינה המלאכותית של יעדי IEP ומצאו שהיתרון הממוצע לא שרד מודל בתוך-משתתף, עם הסכמה חלשה בין דירוגי ChatGPT לדירוגי אדם, מה שמזהיר מפני התייחסות ליעדים שנכתבו ב-AI כשווי-ערך לאלה שנכתבו בידי אדם.
+
+**מעורבות היא הדבר הראשון שסוכן משנה, והיא יכולה להיות הדבר היחיד.** שמונה סטודנטים נוירו-מגוונים בכיתה לחינוך מיוחד בדנמרק השתמשו בסוכן יוצר במפגש מתמטיקה אחד, תיעדו אירועים בתוך האפליקציה והשיבו לשאלון בן שנים-עשר פריטים, בלי תנאי ביקורת ובלי מדד למידה ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca and Khalid, 2026]]). הסטודנטים נשארו במשימה זמן ארוך יותר וביקשו עזרה לעתים קרובות יותר. הערת העיצוב שכדאי לשמור היא שעבור קבוצה הטרוגנית, השבריריות של הסוכן תחת כשל רשת או פורמט היא תכונת נגישות ולא מטרד הנדסי.
+
+**למדו את ה-AI, ואל רק תקבלו ממנו עזרה.** במחקר קטן מחוץ לכיתה, עשרה צעירים עם IDD בתכנית פוסט-תיכונית מכילה התייחסו לרובוט מונע-LLM כשותף ניתן-ללימוד, כיוונו הוראות והשתמשו ברמזים סביבתיים כשנכשל ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). ההשלכה העיצובית לתכניות מעבר וחינוך מיוחד היא לבחון תפקידים ששומרים על סוכנות הלומד, תוך מדידת תוצאות שהמחקר לא אסף.
 
 ## תפיסות מוטעות נפוצות
 

@@ -1,14 +1,14 @@
 ---
 title: 문제 해결
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:07:26-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,10 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 
 문헌은 구별되지만 수렴하는 렌즈들을 통해 문제 해결에 접근합니다. [[llm-critical-thinking-teamwork-review|A PRISMA systematic review]]는 LLM이 종종 불완전하거나 틀린 응답을 만들어 학생들이 정보를 질문하고, 검증하고, 개선하도록 촉구함을 발견합니다 — 모델의 불완전함을 [[critical-thinking|critical thinking]]과 정신적 독립성을 강화하는 검증과 교정의 순환으로 전환합니다. 문제를 주어진 것으로 대신하지 않고, 다른 작업은 *문제 제기*를 전면에 내세웁니다. [[genai-assisted-problem-posing-physics-2026|학생들이 자신만의 물리 문제를 생성하도록 훈련시키는 것]]은 [[transfer-of-learning|transfer]]와 자기 학습을 떠받치며, [[dai-chatbots-problem-posing-primary-2026|GenAI chatbots]]는 [[inquiry-based-learning|inquiry-based learning]]에서 초등 학생들의 문제 제기 질을 개선하고 인지 부하를 줄였습니다.
 
+문제 *생성*은 문제 해결과는 별개의 설계 결정이며, 수행과 선호를 모두 바꿀 수 있습니다. 기계공학 학생 14명의 피험자 내 연구에서 Das와 동료들은 원래 교재 문제를 [[generative-ai|생성형 AI]]가 다시 쓴 판본 및 교재 내용에 AI 틀을 결합한 판본과 비교했습니다([[das-genai-mechanical-engineering-problem-generation-2026|Das et al., 2026]]). 학생들은 AI 생성 문제에서 더 높은 점수를 받았고(6.62), 교재+AI(4.44)와 교재 문제(3.31)가 뒤를 이었습니다. 그러나 선호는 교재 판본(0.92)이 결합 판본(0.13)과 AI 판본(−0.23)보다 높았습니다. 정신적 요구는 문제 출처에 따라 다르지 않았고 주제에 따라 달랐습니다. 단조(forging)가 20점 척도에서 15.13인 반면 굽힘(bending)은 7.11이었습니다.
+
+저자들은 수행 결과를 더 깊은 학습의 증거가 아니라 더 풍부한 문제 표상의 가능한 효과로 읽으며, 14명 표본, 고정된 순서, 단일 정답 문제, 단일 모형 버전 때문에 이 발견이 탐색적임을 경계합니다. 실천적 함의는 교재 문제를 통째로 대체하는 것이 아니라, 생성된 문제를 학생이 시나리오를 해석하도록 돕는 비계와 짝짓는 것입니다.
+
 스캐폴딩과 평가도 마찬가지로 핵심적입니다. [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Adaptive AI scaffolds]]는 개별 학생들의 과정 패턴을 시퀀스 마이닝하여 도출되며, 협력적 [[math-education|mathematics]] 문제 해결에서 과제 수행을 끌어올립니다 — 비록 최대의 스캐폴딩이 스크립팅 행동도 증가시켰습니다. 구조는 비계 안에 있어야 하며, 단지 존재하는 것만으로는 답 제공으로 무너집니다. 진단, 의도 선택, 제약된 응답 생성으로 구축된 규칙 기반 LLM 튜터는 40개의 실제 5학년 세션 가운데 36개(90%)에서 튜터와 학생을 의도된 발화 순서로 유지했고, 스포일러 방지 및 완성 전용 게이트가 조기 답 제공을 줄였습니다([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu and Sun, 2026]]). 저자들의 가장 강한 설계 주장은 감산적입니다: 산술은 튜터의 역할 밖에 남아 학생에게 돌아갔고, 그것은 튜터가 40개 세션 중 4개에서 잘못된 산술을 산출한 뒤였습니다.
 
 측정 측면에서, [[llm-computational-thinking-physics-2026|LLM은 인간 평정자를 닮을 수 있습니다]] — 대규모 [[physics-education|물리]] 강좌에서 [[computational-thinking|컴퓨터적 사고]]의 성장을 탐지하는 데서 — 한편 [[computational-thinking-educational-robotics-secondary-2026|컴퓨터적 사고]]는 [[educational-robotics|교육용 로봇공학]]이 고립된 기술 연습이 아니라 진정한 문제 해결을 기르게 하는 명시적 개념적 접착제로 제안됩니다.
@@ -54,6 +58,8 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-as
 ### AI가 돕기도 방해하기도 하는 방식
 
 문제 해결에 대한 AI의 이중적 성격은 연구들에 걸쳐 일관됩니다. 돕는 쪽에서는, [[conversational-ai|chatbots]]는 질문의 질을 개선하고 인지적 네트워크를 통합하여 문제 제기에 검색 엔진을 능가합니다. 적응형 스캐폴드는 수행을 개선하며, 협력적 AI 설계는 학생들이 주된 의사결정자로 남는 동안 [[critical-thinking|critical thinking]]과 문제 해결 점수를 함께 높입니다. 방해하는 쪽에서는, 과잉 위임은 규제적 참여를 줄이며, 성찰 없는 직접 피드백은 수동적 흡수를 부추기고, 합의를 형성하는 데 대한 AI에의 중증 의존은 대인 관계 기술 발달과 [[motivation|intrinsic motivation]]을 위협합니다. 특히, [[genai-feedback-design-multisite-experiment|a multisite randomized experiment]]는 성찰적이고 하이브리드인 피드백 설계가 지연되고 AI가 없는 전이에서 직접적 [[ai-feedback-quality|AI feedback]]을 능가함을 발견했습니다 — 이것은 AI의 교육적 가치가 접근보다 수정 중 [[agency|student agency]], [[evaluative-judgment|평가적 판단]], 그리고 소유를 보존하는 데 덜 달려 있지 않다는 증거입니다. 이 문헌에서 떠오르는 설계 원칙들은 매끄러운 효율보다 대화적 긴장을 우선시하고, 능동적 공동 조절을 가능하게 하며, 메타인지적 스캐폴딩과 "mind-in-the-loop" 감독을 유지하는 것을 포함합니다.
+
+돕느냐 방해하느냐는 하나의 질문이 아닙니다. LLM 기반 수업에 관한 94개 연구에 걸쳐, 래핑된 사용은 잘 구조화된 38개 연구의 71.05%와 잘 구조화되지 않은 56개 연구의 71.43%를 차지했으므로 래퍼가 둘을 구분하지 못합니다. 구분하는 것은 그 바깥에 있는 것입니다. 범용 챗봇은 잘 구조화된 연구의 26.32%와 잘 구조화되지 않은 연구의 3.57%에 나타난 반면, [[multimodal|멀티모달]] 제작과 다중 에이전트·시뮬레이션·역할극 접근은 반대 방향으로 0.00%와 2.63% 대 12.50%씩이었습니다. 실패 양상은 구조를 따릅니다. 생성된 답을 표준과 대조해 확인할 수 있는 곳에서는 대체가, 그럴 수 없는 곳에서는 축적이 일어납니다([[liu-instructional-problem-solving-llm-review-2027|Liu et al., 2027]]).
 
 ### 함의
 

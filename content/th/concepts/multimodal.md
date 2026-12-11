@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: เอไอพหุรูปแบบ (Multimodal AI)
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-education, ai-literacy]
@@ -17,10 +17,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 contributors: [editor]
 created: "2026-12-01T23:12:07-05:00"
-updated: "2026-12-01T23:12:07-05:00"
+updated: "2026-12-10T23:34:20-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -68,6 +68,8 @@ updated: "2026-12-01T23:12:07-05:00"
 เมื่อให้ภาพ แบบจำลองที่ใช้การให้เหตุผล o4-mini แก้ได้ร้อยละ 57.7 ของข้อ และ o3 แก้ได้ร้อยละ 52.4 เทียบกับร้อยละ 34.0 ถึง 42.6 สำหรับตระกูลที่ไม่ใช้การให้เหตุผลและเมื่อถอดรูปภาพออก แบบจำลองกลับปฏิเสธที่จะตอบแทนการเดาในร้อยละ 95.4 ถึง 98.9 ของการรัน — รูปแบบการงดตอบที่ติวเตอร์สามารถตีความเป็นสัญญาณว่าข้อมูลบริบทขาดหาย ไม่ใช่ความผิดพลาดของผู้เรียน
 
 นัยเชิงปฏิบัติต่อการออกแบบคือ **จุดตรวจสอบการยึดโยงกับภาพ** ในการสอนแบบพหุรูปแบบ: ขั้นตอนที่จงใจให้ระบบบรรยายสิ่งที่เห็นก่อนพยายามแก้โจทย์ เพื่อเปิดโอกาสให้นักเรียนหรือผู้กำกับดูแลที่เป็นมนุษย์แก้ไขความผิดพลาดในการรับรู้ ([[syal-multimodal-dialogue-stem-2026|Syal และคณะ, 2026]])
+
+- **ภาพถ่ายเป็นการทดสอบที่โหดกว่าภาพวาดที่เรนเดอร์แล้ว** บนโจทย์การบ้าน 100 ข้อที่นักเรียนถ่ายภาพเองและจับคู่กับสำเนาดิจิทัลที่สะอาด แบบจำลองแนวหน้า 15 ตัวสูญเสียความแม่นยำ 21.0 ถึง 60.0 จุดเปอร์เซ็นต์ (เฉลี่ย 33.9) และ 87.8 เปอร์เซ็นต์ของความล้มเหลวที่เป็นคู่และผ่านการตรวจเป็นเรื่องการรับรู้ — อ่านอักขระผิด กลับความสัมพันธ์เชิงพื้นที่ หรือเข้าใจรอยดินสอว่าเป็นตัวพิมพ์ ([[gao-homework-in-the-wild-mllm-perception-2026|Gao และคณะ (2026)]])
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu และคณะ (2026)]] เพิ่มเงื่อนไขก่อนหน้านั้นอีกชั้น: สมการ กราฟ หรือหน่วยอาจปรากฏอยู่ในรายงานแต่ไม่เคยถูกดึงออกมาจากเอกสารที่ประมวลผลแล้ว ความขัดแย้งกับอาจารย์ผู้สอนจึงอาจเป็นความล้มเหลวในการสกัดข้อมูล ไม่ใช่ความล้มเหลวในการให้เหตุผล — ซึ่งทำให้รูปแบบการส่งงานเป็นส่วนหนึ่งของการออกแบบการประเมิน
 

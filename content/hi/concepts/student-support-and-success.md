@@ -1,7 +1,7 @@
 ---
 title: "छात्र सहायता और सफलता"
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:50:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,7 +15,7 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
-connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
+connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026, beyond-helpline-number-students-safer-gpai-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -58,6 +58,7 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 शोध पाँच कार्यों में समूहित होता है, और समूह सीमाएँ मायने रखती हैं क्योंकि वे भिन्न प्रमाण रखती हैं।
 
 AI-सक्षम शिक्षार्थी सहायता के 61-अध्ययन समीक्षा ने पाया कि क्षेत्र [[adaptive-learning|अनुकूली प्रणालियों]] और [[personalized-learning|वैयक्तिकरण]] (41 उपयोग) तथा प्रोफ़ाइलिंग और पूर्वानुमान (30) में केंद्रित है, जिसमें चैटबॉट और अनुशंसक प्रवेश तथा नियमित प्रश्न संभालते हैं। इसने अंतराल भी पाए: किसी हस्तक्षेप ने शिक्षार्थी संक्रमण चरण को संबोधित नहीं किया, और केवल दो अध्ययनों ने किसी छात्र उपसमूह का नाम लिया, इसलिए अधिकांश प्रणालियों में सामान्य शिक्षार्थी एक सांख्यिकीय औसत था ([[cefa-ai-learner-support-review-2026|सेफ़ा एट अल., 2026]])।
+भावनात्मक सहायता के लिए सामान्य-उद्देश्य वाले चैटबॉट का उपयोग करने वाले छात्रों ने एस्केलेशन को रेफ़रल के बजाय जुड़ाव के रूप में डिज़ाइन किए जाने की माँग की: 23 कार्यशाला प्रतिभागियों ने सहभागिता बनाए रखना, कार्यान्वयनीय निर्देश, पहुँचने योग्य गंतव्य और अंशांकित तात्कालिकता निर्दिष्ट कीं ([[beyond-helpline-number-students-safer-gpai-2026|Dash et al., 2026]])।
 
 **संपर्क-कार्य और संचार।** संस्थाएँ छात्रों को बड़े पैमाने पर संदेश भेजती हैं, और सबसे मज़बूत मूल्यांकन यह जाँचते हैं कि इससे कुछ बदलता है या नहीं। कैलिफ़ोर्निया स्टेट यूनिवर्सिटी, नॉर्थरिज में CSUNny — एक अजनरेटिव टेक्स्ट-संदेश चैटबॉट — के एक चार वर्षीय यादृच्छिक अध्ययन ने दो स्नातक कोहर्ट (N = 8,708) को आठ सेमेस्टर ([[mata-sustaining-ai-enabled-student-support-2026|माता, रसेल और पेज, 2026]]) तक देखा। 31 जुलाई, 2018 को भेजा गया पंजीकरण अनुस्मारक ने उपचारित छात्रों को 16 अगस्त तक नामांकन की संभावना 34 प्रतिशत-अंक अधिक बना दी और 15 सितंबर तक केवल 2 अंक अधिक; अर्ली स्टार्ट अनुस्मारकों ने 7 जून तक पंजीकरण 11 अंक और 22 जून तक 20 अंक अधिक दिखाया। स्वीकृति बनी रही: वार्षिक ऑप्ट-आउट दर कभी 4% से अधिक नहीं हुई। जॉर्जिया स्टेट यूनिवर्सिटी में एक पूर्व-पंजीकृत बहु-सेमेस्टर परीक्षण ने दो बड़े असिंक्रोनस पाठ्यक्रमों (N = 1,568 और N = 915) के छात्रों को सप्ताह में दो से तीन अनुकूलित संदेश भेजकर A या B पाने के अनुपात को नियंत्रण समूह के 61% की तुलना में चार प्रतिशत-अंक बढ़ाया और प्रत्येक पाठ्यक्रम में DFW दरों को लगभग तीन अंक से बदला ([[chatbot-outreach-course-performance-2026|मेयर एट अल., 2026]])।
 

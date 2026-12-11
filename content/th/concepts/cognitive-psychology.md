@@ -4,10 +4,10 @@ type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T18:33:36-05:00"
-updated: "2026-12-01T18:33:36-05:00"
+updated: "2026-12-10T00:00:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -59,6 +59,16 @@ updated: "2026-12-01T18:33:36-05:00"
 ภาระที่ติดตามได้คือวิธีที่ความพยายามถูกจัดระเบียบ ไม่ใช่ปริมาณที่ใช้ไป: ในกลุ่มครูฝึกหัด 67 คนที่ออกแบบแผนการสอนด้วย GenAI กลุ่มที่มีคุณภาพสูงกว่าไม่แตกต่างกันในความพยายามที่รายงาน (2.85 เทียบกับ 3.26) แต่รายงานความต้องการทางจิตต่ำกว่า (3.09 เทียบกับ 4.03) และความหงุดหงิดต่ำกว่า (2.12 เทียบกับ 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang และคณะ (2026)]])
 
 ทฤษฎีการเรียนรู้พหุสื่อทางปัญญาของ Mayer (CTML) นำสมมติฐานเรื่องความจำใช้งานเดียวกันมาใช้กับสื่อเอง และข้อกำหนดของมันเป็นรูปธรรมอย่างผิดปกติ: ผู้เรียนเรียนรู้ได้ดีกว่าจากคำและภาพร่วมกันมากกว่าจากคำเพียงอย่างเดียว เมื่อตัดเนื้อหาภายนอกออก เมื่อบทเรียนถูกแบ่งส่วนและให้ผู้เรียนกำหนดจังหวะเองแทนการนำเสนอเป็นหน่วยต่อเนื่องเดียว เมื่อคำและภาพที่สอดคล้องกันปรากฏใกล้กันและในเวลาเดียวกัน และเมื่อการบรรยายเป็นกันเองและใช้เสียงมนุษย์ที่เป็นมิตรแทนเสียงทางการหรือเสียงสังเคราะห์จากเครื่อง
+
+### ความสนใจ: วัดตลอดเวลา แต่นิยามน้อยครั้ง
+
+ปัญญานิยมจัดความสนใจไว้ในหมู่กระบวนการหลักของตน แล้วปล่อยให้คำนี้หลวม และวรรณกรรมด้านการศึกษาเอไอก็ส่งต่อความหลวมนั้นมาถึงปัจจุบัน ในงานศึกษาเหล่านี้ คำนี้ชี้ถึงสามสิ่งที่แตกต่างกัน: สายตาเพ่งอยู่ที่ใด จิตยังอยู่กับงานหรือไม่ และภาระงานดึงความพยายามในการควบคุมมากเพียงใด แต่ละอย่างมีวิธีวัดของตัวเอง และการปนกันของสิ่งเหล่านี้คือเหตุที่ตัวเลขความแม่นยำเดินทางข้ามบทความได้ไม่ดี
+
+การตรวจจับการปล่อยใจให้วอกแวกแสดงต้นทุนของความหลวมนั้น Bodonhelyi และคณะทบทวน 60 งานศึกษา แล้วรันชุดข้อมูล 14 ชุดใหม่ภายใต้ระเบียบวิธีเดียวที่ไม่ขึ้นกับบุคคล: AUC เฉลี่ยลดลงจาก 87.6% ตามที่รายงานไว้ เหลือ 59.1% เมื่อทดสอบโมเดลกับผู้เรียนที่ไม่เคยเห็น ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi และคณะ, 2027]]) ทุกช่องทางการวัดยังสูงกว่าการเดาสุ่ม และไม่มีช่องทางใดเอาชนะได้ขาด ซึ่งคือสถานะที่ซื่อตรงของศิลปะวิทยาการด้าน[[sensor-and-gaze-analytics|การตรวจจับความสนใจ]]ในห้องเรียน
+
+ความสนใจยังเป็นผลลัพธ์ที่การใช้เอไอถูกกล่าวหาว่าทำให้เสื่อมลง และหลักฐานแยกตามกลไก ในนักศึกษา 530 คน กลยุทธ์ที่เกิดร่วมกับการวอกแวกดิจิทัลต่ำกว่าเป็นกลยุทธ์การกำกับตนเอง — การตั้งเป้าหมาย การจัดสภาพแวดล้อม การจัดการเวลา — ไม่ใช่พลังใจ ([[decreasing-digital-distraction-college-online-learning-2026|Shi และคณะ, 2026]]) เด็ก 13 คนอายุหกถึงเจ็ดขวบและผู้ใหญ่ 16 คนสนทนาห้านาทีเดียวกันกับ ChatGPT ในเครื่องสแกน ผู้ใหญ่แสดงการเชื่อมต่อภายในเครือข่ายที่แข็งแรงกว่าในเครือข่าย frontoparietal (F(1,27) = 8.77, P = 0.006) และ salience (F(1,27) = 5.65, P = 0.025) ส่วนเด็กไม่แสดง ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus และคณะ, 2026]]) นั่นคือความแตกต่างเชิงพัฒนาการเล็ก ๆ ในภาระงานหนึ่งงาน ไม่ใช่คำตัดสินเรื่องช่วงความสนใจ
+
+ในทางปฏิบัติ ความแตกต่างนี้สำคัญ: เครื่องมือที่รายงาน "ความสนใจ" มักรายงานสายตาหรือตัวจำแนกการหลุดจากงาน และทั้งสองอย่างไม่ได้ให้สิทธิ์อ้างว่าผู้เรียนมีส่วนร่วมหรือกำลังเรียนรู้ ดู[[student-engagement|ความมีส่วนร่วมของผู้เรียน]]สำหรับด้านผลลัพธ์
 
 ### ปัญญานิยมเทียบกับพฤติกรรมนิยมและคอนสตรัคติวิสต์
 

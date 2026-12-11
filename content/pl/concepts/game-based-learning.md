@@ -5,9 +5,9 @@ pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-01T20:27:25-05:00"
+updated: "2026-12-10T21:40:20-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -42,6 +42,8 @@ GBL opiera się na teoriach [[motivation|motywacji]], [[student-engagement|zaang
 
 - **Skuteczność AI-GBL:** [[meta-analysis-systematic-review|metaanaliza]] obejmująca 55 badań nad wspieranym przez SI uczeniem opartym na grach raportuje zyski w wiedzy, motywacji wewnętrznej i zaangażowaniu afektywnym, choć zaledwie 4 badania (7%) przekroczyły jej próg wysokiej jakości i tylko 4 (7%) były [[rct|RCT]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı i Yurt, 2026]]). Skuteczność zależała od dopasowania mechanizmu SI do wyartykułowanej [[learning-theories|teorii uczenia się]].
 
+- **Nauczone modele rzadko domykają pętlę, a czysty eksperyment dał wynik zerowy.** Przegląd PRISMA 49 badań nad ML w grach wykazał, że większość modeli tylko przewiduje grę — pięć z 31 zwalidowano na poziomie uczącego się, dwa użyły nauczonej polityki — a jego największy eksperyment randomizowany podniósł postęp w grze (5.60 vs 4.49 poziomu), nie podnosząc zysków w uczeniu się (6.60 vs 6.87 punktu, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda i in., 2026]]).
+
 - **[[generative-ai|GenAI]] jako autor gry, a nie jej gracz:** [[xie-genai-mystery-game-legal-education-2026|Xie i in. (2026)]] zlecili modelowi napisanie szkicu siedmiu postaci i materiału narracyjnego do offline'owej gry fabularnej typu mystery, a gra następnie pokonała wykład tego samego instruktora w randomizowanym badaniu po 42 osoby w grupie (częściowa *η*² = 0.566). Studenci nigdy nie używali SI, więc efekt należy do formatu.
 
 - **Studenci jako projektanci gier, a nie gracze:** [[karampa-students-game-designers-ai-literacy-2026|Karampa i in. (2026)]] poprosili 22 uczniów szkoły podstawowej w wieku 8-12 lat o zaprojektowanie rozszerzonej gry planszowej typu escape o dezinformacji, łącząc [[project-based-learning|uczenie oparte na projektach]] z [[design-thinking|myśleniem projektowym]] i frameworkiem escape roomów Room2Educ8. Złożona [[ai-literacy|alfabetyzacja SI]] w 20-elementowym kwestionariuszu DigComp 3.0 wzrosła z 3.684 do 4.309 w skali 5-punktowej, t(21) = −21.086, p < .001, przy poprawie we wszystkich pięciu obszarach kompetencji. Klasa wygenerowała 11 propozycji z promptami SI i połączyła je w jedną grę możliwą do zbudowania. [[self-report-measures|Samoocena]], jedna klasa i brak grupy kontrolnej.
@@ -49,6 +51,8 @@ GBL opiera się na teoriach [[motivation|motywacji]], [[student-engagement|zaang
 - **Rozdziel SI na coacha dialogu i silnik trudności.** Wspierane przez SI środowisko Roblox dla myślenia obliczeniowego w starszych klasach szkoły średniej połączyło postać niezależną GPT-4, ograniczoną do dwóch–trzech zdań i pozbawioną prawa udzielania odpowiedzi, z silnikiem opartym na regułach, który ustalał trudność na podstawie czasu do rozwiązania i wskaźnika błędów ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang i Kanjug, 2026]]).
 
 - **Escape roomy z chatbotem w grze.** Dwumiesięczne budowanie zaowocowało przeglądarkowym escape roomem 3D do cyberbezpieczeństwa dla K-12, z panelem GPT-4o osadzonym jako robot, którego uczniowie mogą pytać; nauczyciele dołączyli w drugiej iteracji i zamknęli skrót w łańcuchu zagadek ([[na-yang-escape-room-cybersecurity-2026|Na i Yang (2026)]]).
+
+- **Standard, a nie gra, może być jednostką generatywną.** Ashley (2026) proponuje framework Standards-to-Simulation: Perplexity AI wchłania państwowy podręcznik przygotowania do certyfikacji i emituje szkice pozycji otagowane kompetencjami i poziomami głębokości wiedzy, Gemini Notebook przebudowuje zwalidowany zestaw w notatki do nauki, podcasty dwugłosowe i skrypty wideo, a zasoby są eksportowane do Kahoot, Genially lub scenariusza mieszanej rzeczywistości ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). Teza dotyczy produkcji, a nie gry — czas kadry przesuwa się z tworzenia pozycji na ich walidację, a każda pozycja pozostaje identyfikowalna względem wzorca licencyjnego. To framework koncepcyjny bez kohorty i bez miary wyników, więc nie mówi nic o tym, czy powstałe gry uczą lepiej niż statyczny podręcznik do powtórek.
 
 Runda zgadywania może nauczyć czegoś, czego samo napisanie promptu nie uczy. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo i Driscoll (2026)]] zbudowali PicPrompt, w którym jeden gracz pisze prompt, który renderuje model tekst-na-obraz, a reszta stołu zgaduje oryginalny prompt, zanim zagłosuje na najbliższą próbę; przeprowadzili to z 22 uczniami z klas 2 do 9 w nieformalnym miejscu uczenia się. Napisanie promptu i zobaczenie obrazu uczy związku przyczynowo-skutkowego, ale zgadywanie cudzego promptu z obrazu to moment, w którym lektura odbiorcy okazuje się nie być intencją autora — i to właśnie sprawia, że dobór słów i precyzja zaczynają mieć znaczenie. Samoocena wiedzy o pisaniu promptów przesunęła się z 2.23 do 2.73 w czteropunktowej skali (p = .118, d = 0.35), a odsetek tych, którzy nigdy nie napisali promptu, spadł z 8 z 22 do 1.
 

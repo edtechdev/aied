@@ -1,7 +1,7 @@
 ---
 title: "Đo lường giáo dục (Educational Measurement)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-11T00:02:44-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: "concepts/educational-measurement"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -101,7 +101,7 @@ Bằng chứng lặp đi lặp lại cho thấy **cách** một cấu trúc đư
 
 Một đánh giá năm 2026 về 33 công cụ đo năng lực AI của giáo viên cho thấy việc phát triển công cụ đã chín ở đâu và chưa chín ở đâu. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore và Maat (2026)]] xếp hạng các công cụ theo một ma trận quyết định phỏng theo COSMIN và Terwee et al. (2007) và phát hiện nhất quán nội tại là miền mạnh nhất (28 trong 33 đạt Hạng A, 84.8%) và tính công bằng là yếu nhất, với chỉ năm công cụ (15.2%) báo cáo bằng chứng bất biến đo lường hoặc hoạt động câu hỏi khác biệt. Hiệu lực cấu trúc mạnh, với 24 công cụ (72.7%) đạt Hạng A qua CFA, PLS-SEM hoặc mô hình hóa IRT, nhưng hiệu lực nội dung chủ yếu dựa trên rà soát [[qualitative-research|định tính]], với 21 công cụ (63.6%) đạt Hạng B vì thiếu các thống kê đồng thuận chuyên gia định lượng.
 
-- **Một thang đo lo âu AI danh nghĩa năm chiều thực chất là đơn chiều.** Sau khi AIAS 23 câu, tám chiều không tái lập được cấu trúc của nó trên 877 sinh viên đại học, dạng 20 câu được giữ lại cho ωH hai nhân tố = .875 so với ωtotal = .954 (tỷ lệ .918), để lại ωHS của các nhân tố đặc thù từ .166 đến .407 ([[tassilova-ai-anxiety-scale-russian-2026|Tassilova và cộng sự, 2026]]). Một hệ số chặn được giải phóng đã đảo dấu của một so sánh giữa các quốc gia, khiến đối lập đó trở nên bất định chứ không chỉ thiên lệch.
+- **Một thang đo lo âu AI danh nghĩa năm chiều thực chất là đơn chiều.** Sau khi AIAS 23 câu, tám chiều không tái lập được cấu trúc của nó trên 877 [[undergraduate-education|sinh viên đại học]], dạng 20 câu được giữ lại cho ωH hai nhân tố = .875 so với ωtotal = .954 (tỷ lệ .918), để lại ωHS của các nhân tố đặc thù từ .166 đến .407 ([[tassilova-ai-anxiety-scale-russian-2026|Tassilova và cộng sự, 2026]]). Một hệ số chặn được giải phóng đã đảo dấu của một so sánh giữa các quốc gia, khiến đối lập đó trở nên bất định chứ không chỉ thiên lệch.
 
 Việc chọn câu hỏi tự động có thể rút ngắn một công cụ mà không định hình lại nó: tối ưu hóa đàn kiến trên một mẫu gộp hai đợt (N = 305, 342) tạo ra một dạng ngắn 12 câu tương quan r = 0.910–0.944 với thang đầy đủ trên mỗi chiều, dù hai câu mỗi chiều bao phủ một dải nội dung hẹp hơn ([[genai-srl-l2-writing-scale-2026|Wang, Zhang và Zhang (2026)]]).
 
@@ -154,6 +154,8 @@ Tóm lại, đo lường giáo dục có thể **bỏ sót** điều nó không 
 
 Đo lường giáo dục là nền tảng cho [[item-response-theory|lý thuyết ứng đáp câu hỏi]], [[assessment-validity|hiệu lực đánh giá]], [[knowledge-tracing|truy vết tri thức]] và [[student-modeling|mô hình hóa người học]]. Nó kết nối với [[learning-analytics|phân tích học tập]] (đo lường dữ liệu học tập), [[educational-nlp|NLP giáo dục]] (đo lường ngôn ngữ) và [[psychometrically-aware-ai|AI nhận thức tâm trắc]] (AI gắn với lý thuyết đo lường). Các mối quan tâm về hiệu lực và độ tin cậy của nó làm nền cho [[ai-ed-evaluation|đánh giá AI trong giáo dục]] và các [[limitations-in-aied-research|giới hạn đo lường]] của lĩnh vực. Về các cấu trúc mà nó đo, nó giao cắt với [[ai-literacy|năng lực AI]], [[technology-acceptance-model|mô hình chấp nhận công nghệ]], [[self-efficacy|tự hiệu quả]], [[motivation|động cơ]], và [[student-engagement|sự tham gia của học sinh]].
 - **Mô hình hóa nhân quả các can thiệp hỗ trợ (2026):** một quy trình mô hình hóa nhân quả có cấu trúc đưa đánh giá giáo dục vượt qua việc cập nhật niềm tin kiểu lý thuyết ứng đáp câu hỏi liên kết sang lập luận can thiệp và phản thực tế (ví dụ hiệu ứng của gợi ý), với các phương trình cấu trúc được gợi ra từ chuyên gia bằng thông tin thuần túy logic — được minh họa trên các nhiệm vụ kỹ năng thuật toán ở trường phổ cập ([[causal-modeling-competency-assessment-2026|Mangili và cộng sự, 2026]]).
+
+**Rubric là bản đặc tả đo lường, không phải giấy tờ bao quanh nó.** PReMISE lập luận rằng cùng một giám khảo LLM được điều kiện hóa trên hai rubric là hai người đánh giá khác nhau, và kiểm toán các bộ rubric về tính đầy đủ cấu trúc, độ tin cậy, mức phù hợp với sở thích và tính bền vững trước đối kháng trên bốn kho ngữ liệu sở thích của con người và sáu nguồn rubric ([[roy-premise-rubrics-llm-judges-2026|Roy và cộng sự, 2026]]). Không nguồn nào dẫn đầu trên mọi trục: mức đồng thuận giữa các giám khảo tốt nhất là alpha = .58, và các giá trị bền vững đều thấp trên toàn bộ. Vì thế độ chính xác được báo cáo của một giám khảo nói rất ít cho đến khi rubric mà nó được trao được coi là công cụ đang được kiểm chứng.
 
 ## Những hiểu lầm phổ biến
 

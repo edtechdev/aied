@@ -10,9 +10,9 @@ confidence: medium
 audience: [instructors, administrators, curriculum designers]
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/professions-education"
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Struktur itu menentukan bagaimana AI generatif tiba. Dalam disiplin yang dinilai
 Setiap profesi di sini mensertifikasi penilaian yang tidak dapat dialihdayakan, dan sekarang semuanya harus membuktikan bahwa penilaian itu dijalankan. Tiga respons berulang. Yang pertama mendekatkan bukti ke praktik: stasiun OSCE, pengesahan klinis, ulasan studio, ronde pengajaran. Yang kedua mengawasi kandidat, bukan artefaknya, dan di situlah pengawasan jarak jauh serta pengawasan ujian berperan, yang dihargai oleh literatur keperawatan dalam bentuk pengawasan dan ekuitas. Yang ketiga mengubah apa yang ditanyakan gerbang, mengikuti argumen [[assessment-validity|validitas]] bahwa tes atas konstruk yang salah lebih buruk daripada tes sulit atas konstruk yang tepat.
 
 Profesi memiliki keunggulan yang tidak dimiliki disiplin: badan eksternal yang dapat diminta meredefinisi gerbangnya. Mereka juga memiliki risiko yang sewarna, yaitu gerbang bergerak lebih lambat daripada alat. Studi ujian hukum Italia itu adalah kasus paling jelas dari sebuah profesi yang mengukur gerbangnya sendiri melawan model, bukan memperdebatkannya.
+
+**Dalam beberapa profesi, laporan itu sendiri adalah barang buktinya.** Pendidikan ilmu forensik membawa kendala pembuktian yang tidak dimiliki sebagian besar disiplin: uraian tertulis tentang sebuah rekonstruksi adalah produk kerja itu sendiri, sehingga dokumen yang lancar merupakan klaim tentang bukti, bukan draf ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall dan Preece, 2026]]). Para penulis berargumen bahwa ini membuat kelemahan AI generatif lebih tajam dan penggunaannya lebih sempit di program forensik daripada di pendidikan tinggi umum, dan bahwa pembenaran metode serta deteksi cacat adalah keterampilan yang bertahan pada sistem yang mampu menghasilkan prosa yang dapat diterima. Makalahnya adalah tinjauan, bukan uji coba.
 
 ## Implikasi bagi program profesional
 

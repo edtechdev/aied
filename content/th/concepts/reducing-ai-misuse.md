@@ -1,7 +1,7 @@
 ---
 title: "การลดการใช้เอไอในทางที่ผิด (Reducing AI Misuse)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 connected_podcasts: [design-dont-detect]
 connected_videos: [ai-misuse-to-collaboration]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [ai-misuse-learning-harm, cognitive-offloading, academic-integrity, assessment, ai-literacy, scaffolding, self-regulated-learning, metacognition, motivation, prompt-engineering, ai-sycophancy, trust-calibration, framing-ai-use-for-students, cognitive-surrender]
 connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-multi-agent-debate-overreliance-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-assessment-scale-reform, critical-thinking-genai-scaffolding, aaai2026-prompting-literacy-k12, genai-declaration-frameworks-higher-education, absent-cognitive-baseline-2026, ai-literacy-power-knowledge, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ssaho-ai-academic-integrity-review-2025, young-people-learning-generative-ai-rapid-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, ai-overreliance-complex-adaptive-system-2026, burneo-can-edtech-close-learning-gaps-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, mulisa-students-genai-integrity-perspectives-2026, harerimana-remote-proctoring-nursing-scoping-2026, leaton-gray-ai-digital-cheating-ethical-pedagogies-2025, ji-student-voices-academic-integrity-scoping-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, tie-responsible-genai-use-academic-writing-review-2026, guo-overreliance-genai-feedback-2026]
 translation_of: "concepts/reducing-ai-misuse"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ ai_assist:
 
 แนวคิดนี้อาศัยหลักฐานว่า การใช้เอไอในทางที่ผิดก่ออันตรายต่อการเรียนรู้ที่ยั่งยืนอย่างแท้จริง — ช่องว่างระหว่างผลการปฏิบัติงานกับการเรียนรู้ที่บันทึกไว้ใน[[ai-misuse-learning-harm|การใช้เอไอในทางที่ผิด]] — แม้ในขณะเดียวกันก็พองผลการปฏิบัติงานในทันที การแทรกแซงจึงมุ่งเป้าไปที่กลไกของอันตรายนั้น ได้แก่ การลอกคำตอบ [[cognitive-offloading|การถ่ายภาระทางปัญญา]] การกัดกร่อนแรงจูงใจ และการแทนที่การเรียนรู้ แนวทางเหล่านี้ไม่ได้แยกจากกันโดยสิ้นเชิง วิธีการที่แข็งแรงผสานพื้นเชิงโครงสร้างเข้ากับการสร้างขีดความสามารถเชิงให้การศึกษา
 
-กลไกที่การใช้ในทางที่ผิดก่อตัวขึ้นบัดนี้มีห่วงโซ่ที่วัดได้รองรับ [[guo-overreliance-genai-feedback-2026|Guo และ Dong (2026)]] สำรวจนักศึกษาปริญญาตรี 600 คน และพบว่าภาระทางปัญญาที่รับรู้ทำนายการถ่ายภาระทางปัญญาที่ β = 0.844 ในกลุ่มเฝ้าระวังต่ำ และ β = 0.840 ในกลุ่มเฝ้าระวังสูง การถ่ายภาระนั้นทำนายการพึ่งพาผลป้อนกลับของเอไอมากเกินไปที่ β = 0.396 และ β = 0.506 ตามลำดับ โดยมีผลทางอ้อม 0.335 [0.069, 0.611] และ 0.426 [0.149, 0.648] ภาระยังทำนายการพึ่งพามากเกินไปโดยตรง (β = 0.560 และ 0.419) ดังนั้นการถ่ายภาระจึงเป็นตัวกลางบางส่วน และปัจจัยก่อนหน้าที่คานงัดเชิงโครงสร้างโจมตีได้คือภาระนั้นเอง
+กลไกที่การใช้ในทางที่ผิดก่อตัวขึ้นบัดนี้มีห่วงโซ่ที่วัดได้รองรับ [[guo-overreliance-genai-feedback-2026|Guo และ Dong (2026)]] สำรวจ[[undergraduate-education|นักศึกษาปริญญาตรี]] 600 คน และพบว่าภาระทางปัญญาที่รับรู้ทำนายการถ่ายภาระทางปัญญาที่ β = 0.844 ในกลุ่มเฝ้าระวังต่ำ และ β = 0.840 ในกลุ่มเฝ้าระวังสูง การถ่ายภาระนั้นทำนายการพึ่งพาผลป้อนกลับของเอไอมากเกินไปที่ β = 0.396 และ β = 0.506 ตามลำดับ โดยมีผลทางอ้อม 0.335 [0.069, 0.611] และ 0.426 [0.149, 0.648] ภาระยังทำนายการพึ่งพามากเกินไปโดยตรง (β = 0.560 และ 0.419) ดังนั้นการถ่ายภาระจึงเป็นตัวกลางบางส่วน และปัจจัยก่อนหน้าที่คานงัดเชิงโครงสร้างโจมตีได้คือภาระนั้นเอง
 
 ## เหตุใดคานงัดเชิงโครงสร้างจึงสำคัญที่สุด
 

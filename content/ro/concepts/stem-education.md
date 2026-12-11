@@ -1,9 +1,9 @@
 ---
 title: "Educația STEM"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:02:56-05:00"
 translation_of: "concepts/stem-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 type: concept
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
-connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026]
+connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026]
 ---
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
@@ -50,6 +50,8 @@ Secțiunea de discipline împarte paginile de discipline în patru grupuri — [
 - **Rezultatele au favorizat grupul cu schele.** Grupul cu simulare a depășit grupul practic la cunoștințele STEM aliniate curriculumului (M = 3.00 față de 2.06; t(28) = 2.23, p = .034, d = 0.82) și la competențele secolului 21 (d = 1.52) ([[simulation-assisted-drone-learning-stem-2026|Yeung et al. (2026)]]).
 - **[[virtual-labs|Gemenii digitali]] în STEM: prototipurile depășesc învățarea măsurată.** O revizuire PRISMA a 11 studii din învățământul superior a constatat că fiecare studiu a demonstrat un prototip funcțional, sincronizat cu hardware, însă doar trei (27.3%) au raportat câștiguri de învățare semnificative statistic, complexitatea dezvoltării și interacțiunea socială redusă fiind barierele recurente ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al., 2026]]).
 - **Planificare asistată de IA în [[arts-and-media-education|educația artistică]] STEAM:** Un studiu experimental cu profesori de arte STEAM pentru copii ([[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo și Tahir 2025]]) a constatat că planurile de lecție asistate de ChatGPT au depășit planurile generate de profesori la calitatea evaluată de experți (mediană 20.5 față de 17.6, p = .002, efect mare, șase profesori evaluatori), profesorii raportând câștiguri de eficiență și de integrare interdisciplinară (61% au acordat 4+). Rezultatul a venit prin metoda de delegare a profesorului — cel mai util prin faptul că ChatGPT a completat lacunele de conținut într-o lecție schițată de profesor —, întărind observația recurentă că IA ridică nivelul muncii STEM/STEAM atunci când profesorul structurează sarcina și evaluează critic rezultatul, în loc să încredințeze întregul plan modelului.
+
+- **O revizuire a 122 de studii despre STEM în secundar arată unde privește domeniul.** Chatboții și agenții conversaționali au constituit 39.3 la sută din studii, lucrările pe o singură disciplină s-au grupat în matematică și fizică, cu 28 de studii fiecare, iar biologia și geologia împreună au însumat 7 ([[ai-secondary-stem-education-systematic-review-2026|Osorio-Alfaro et al. (2026)]]).
 
 ### Cât de eficientă este, în ansamblu, instruirea sprijinită de IA în STEM
 

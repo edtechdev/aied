@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-28T17:05:00-05:00"
-updated: "2026-11-29T02:00:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-10T18:04:43-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 connected_videos: [cognitive-offloading-vs-surrender]
 connected_podcasts: [cognitive-offloading-and-surrender]
 ---
@@ -101,6 +101,7 @@ Constatările de laborator se aliniază cu munca de teren și observațională c
 ## Proiectarea și predarea împotriva capitulării
 
 - **Fă din verificare sarcina, nu sfatul.** Cere un prim răspuns enunțat înainte de consultarea IA și cere elevilor să numească punctele în care au infirmat-o. Astfel un pas de judecată invizibil devine un artefact notabil.
+- **Modelul lui Cao așază granița acolo unde regula de oprire își schimbă proprietarul.** Modelul Graniței Delegării Epistemice ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) propune că învățăceii dețin praguri separate pentru formularea întrebării, selecția dovezilor, evaluarea temeiului și închidere, și localizează trecerea decisivă în transferul comun al ultimelor două: dacă oricare rămâne reținut, rămâne un control intern înainte ca răspunsul să devină motivul de a te opri. El enunță nouă propoziții și un program de patru studii fără date în spate, așa că granița este o specificație de testat, nu o linie observată. Asta îi dă sarcinii de verificare ținta ei — ceea ce trebuie să rămână la student nu este răspunsul, ci standardul care autorizează închiderea întrebării.
 - **Răsplătește infirmările, nu folosirea.** În experimente, stimulentele legate de acuratețe au ridicat descărcarea spre 37% fără a elimina capitularea; stimulentele funcționează când fac verificarea cu consecințe, ceea ce este și constatarea din spatele regulii de plasare a [[brcic-effortless-trap-productive-struggle-2026|Capcanei fără efort]] - un ajutor nepăzit a lăsat elevii cu circa 17% mai slabi la un examen neasistat, iar un model reconstruit care reținea răspunsurile a șters prejudiciul.
 - **Predă discriminarea, nu doar neîncrederea.** Deoarece nevoia de cogniție și inteligența fluidă au prezis rezistența, în timp ce încrederea auto-raportată a prezis vulnerabilitatea, ținta antrenabilă este capacitatea de a distinge rezultatul bun de cel rău într-o sarcină specifică. [[metacognitive-training-optimal-cognitive-offloading-2026|Antrenamentul de calibrare]] cu încercări de predicție plus feedback este prototipul lucrat: o intervenție scurtă a redus părtinirea memento-urilor într-un analog de laborator al supra-dependenței.
 - **Scoate la suprafață dezacordul, nu încrederea.** Deoarece accesul a umflat încrederea chiar și la răspunsuri greșite, mișcarea utilă de proiectare este fricțiunea care prezintă dovezi contradictorii, incertitudini sau contraargumente, astfel încât învățăcelul să aibă ce să evalueze în loc de ce să accepte. Proiectele [[human-in-the-loop-ai|cu omul în buclă]], cu prompturi de verificare și [[ai-use-disclosure|cerințe de dezvăluire]], sunt omologii instituționali.

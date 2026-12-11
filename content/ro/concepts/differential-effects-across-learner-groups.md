@@ -1,9 +1,9 @@
 ---
 title: Efecte diferențiale între grupurile de învățăcei
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:25-05:00"
 translation_of: "concepts/differential-effects-across-learner-groups"
-source_updated: "2026-12-04T18:30:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
@@ -95,6 +95,8 @@ Cercetarea despre gen de aici se împarte în două: dacă instrumentele trateaz
 - **O remediere pe o singură axă poate lăsa un grup în situație mai rea:** studenții cu diversitate de gen colapsați într-o categorie „Gen necunoscut” au avut cele mai mici rate de pozitive reale sub fiecare metodă de echitate și nicio metodă pe o singură axă nu le-a îmbunătățit tratamentul — variația etichetelor de grup menționată mai sus, în interiorul unui model predictiv de alertă timpurie, nu al unui tutore ([[fairness-theatre-early-warning-systems-2026|McConvey și colaboratorii (2026)]]).
 
 Un semestru de activități cu miză mică de alfabetizare în IA poate mișca încrederea diferit pentru grupuri diferite. [[petricini-ai-literacy-communication-equity-2026|Petricini și Cruz (2026)]] au integrat zece activități între săptămânile 2 și 11 ale unui curs asincron de vorbire în public și au analizat 133 de răspunsuri utilizabile de la 200 de studenți înscriși; competența percepută a scăzut în ansamblu, de la 5.63 la 5.12 pe o scală de la 1 la 7, iar declinul a fost inegal. Studentele s-au înregistrat cu scăderi semnificative de la pre- la post-test la doi itemi de competență, în timp ce studenții au scăzut la unul și au câștigat la valoarea cursului, iar studenții s-au autoevaluat mai sus la post-test privind folosirea oricărui instrument nou în curs (p = .02). Aceeași intervenție le-a adus studenților albi o scădere semnificativă la toți cei trei itemi de presiune și tensiune, inclusiv îngrijorarea privind performanța, de la 2.67 la 1.90, în timp ce studenții de alte identități rasiale, etnice sau de origine nu au arătat nicio schimbare semnificativă la niciunul dintre ei.
+
+- **Feedbackul poziționează autorul, nu doar textul.** Un audit la nivel de fragment asupra a 250.368 de perechi de fragmente de feedback ([[gender-agentic-writer-llm-feedback-2026|Du și Cukurova, 2026]]) a constatat că profilul feminin a atras mai multă judecată la nivel de sarcină și mai puțină îndrumare la nivel de proces din partea GPT-4o-mini, o deplasare invizibilă în scorurile pe răspuns întreg, care s-a inversat când modulul de feedback a fost ținut constant.
 
 ## Rasă, etnie și studenți minoritarizați
 

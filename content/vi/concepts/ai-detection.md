@@ -2,7 +2,7 @@
 connected_resources: [process-feedback]
 title: "Phát hiện AI (AI Detection)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-10T22:57:49-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 technology: [generative-ai, llm]
@@ -14,7 +14,7 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reduce-ai-cheating, ai-guidance-children-under-13]
 institutions: [educational-policy-ai]
 translation_of: "concepts/ai-detection"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -131,6 +131,12 @@ Câu hỏi mang tính kiến tạo chuyển từ "làm sao ngăn sinh viên dùn
 - **Vượt ra ngoài phát hiện: đối thoại thay vì giám sát.** Một tường thuật thực tiễn về khung xác minh học tập của Đại học Grand Canyon ([[best-response-student-ai-dialog-2026|Mandernach 2026]]) lập luận rằng phản ứng tốt nhất trước [[student-ai-interaction|việc sinh viên dùng AI]] là đối thoại, không phải phát hiện. Bởi các công cụ phát hiện không đáng tin (và thiên lệch chống lại người viết không phải bản ngữ), GCU ngừng hỏi "sinh viên có dùng AI không?" và thay vào đó yêu cầu sinh viên thể hiện sự hiểu biết trong một cuộc trò chuyện ngắn — một phần mở rộng của [[authentic-assessment|thiết kế lại đánh giá]], coi phát hiện là ngõ cụt và xác minh là cách dạy tốt.
 
 - **Sự phụ thuộc vượt quá niềm tin, với cái giá cho việc dạy học.** Trong một khảo sát 20 chuyên gia giáo dục đại học, 15 người báo cáo mức phụ thuộc nặng của cơ sở vào phần mềm phát hiện AI trong khi chỉ 4 người bày tỏ niềm tin vào nó, và người trả lời mô tả "sự kiệt sức [[pedagogy|sư phạm]]" do việc kiểm soát đã lấn át [[learning-design|thiết kế giảng dạy]] và việc cố vấn sinh viên ([[evaluation-age-ai-output-evidence-2026|Chowdhury & Khan (2026)]]).
+
+**Lập luận kỹ thuật mạnh nhất cho phát hiện vẫn đo sai thứ.** AIDetx2 xử lý ba nhiệm vụ trong một đường ống trên 923,162 mẫu: phân loại người–AI, quy kết mô hình tạo ra, và định vị các đoạn lai. BERT tinh chỉnh đạt AUPRC 0.948 so với 0.931 của các mô hình nhẹ ([[silva-aidetx2-explainable-ai-text-detection-2026|Silva và cộng sự, 2026]]). Mọi văn bản AI đến từ năm mô hình trọng số mở, nên chân lý nền của bộ đánh giá là tổng hợp về nguồn gốc, và thời kỳ đóng vai trò biến gây nhiễu. Đó là những điều kiện kiểm soát mà phản đối ở trên nói không chuyển sang bài nộp thật: một bộ phát hiện được kiểm định trên nguồn gốc đã biết chưa được kiểm định trên trường hợp quan trọng.
+
+## Bằng chứng gần đây
+
+Phán đoán của giảng viên về tác giả AI hành xử như một bộ sàng lọc độ nhạy cao, độ đặc hiệu thấp trong một nghiên cứu người chấm năm 2026: ở ngưỡng nhạy nhất, 41 trong 66 cờ dương tính liên quan đến văn bản do người viết, cho tỷ lệ phát hiện sai 62.1%. Các tác giả kết luận rằng một nghi ngờ hình thành trong lúc chấm không phải cơ sở bằng chứng được chấp nhận cho một kết luận sai phạm và không nên thay thế phát hiện AI trong các quyết định có hệ quả. Xem [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]].
 
 ## Những hiểu lầm phổ biến
 

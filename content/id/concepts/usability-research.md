@@ -7,9 +7,9 @@ research_method: [system development, user study, interviews]
 page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
-updated: "2026-11-08T14:14:01-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/usability-research"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -50,6 +50,7 @@ Riset kegunaan dan UX menjawab pertanyaan seperti: Dapatkah siswa mengetahui car
 - **Evaluasi alat belajar AI.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]], dan [[anvil-ai-educational-animations|animasi pendidikan]] dievaluasi dari segi kegunaan dan UX.
 - **Interaksi manusia–robot dan [[conversational-ai|AI konversasional]].** [[icub-humanoid-storytelling-llm-hri-2025|Studi pendongeng humanoid]] adalah studi kegunaan eksplisit atas interaksi bertenaga [[llm|model bahasa besar]]; [[conversational-ai-agents-umbrella-review-2026|sebuah tinjauan payung atas agen AI konversasional]] mengidentifikasi kegunaan dan kualitas interaksi sebagai tema yang berulang.
 - **Desain dan penyempurnaan.** Temuan kegunaan menyuplai desain iteratif (lihat [[design-thinking|berpikir desain]] dan [[learning-design|desain pembelajaran]]), memperbaiki alat sebelum atau bersamaan dengan pengujian khasiat.
+- **Atribut kegunaan sebagai diagnosis kegagalan desain.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] mengarahkan ulang lima atribut Nielsen — kemudahan dipelajari, efisiensi, kemudahan diingat, kesalahan, dan kepuasan — ke agen AI pendidikan. Argumennya, kesenjangan pada salah satu atribut itu adalah kegagalan pembelajaran yang tertanam dalam artefak, bukan penyalahgunaan oleh siswa. Tipologinya bersifat konseptual dan tidak menawarkan ukuran.
 - **Satu instrumen lintas konteks, dan plafon yang membatasinya.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] menahan domain, tugas, dan instrumen tetap konstan sementara tingkat pendidikan bervariasi, sehingga penilaian 144 siswa atas 893 jawaban umpan balik dan 237 laporan membandingkan konteks alih-alih disiplin — dan hanya akurasi yang dipersepsikan yang berbeda lintas tingkat. Studi ini juga menamai batas evaluasi pengguna semacam ini: 72.2 hingga 86.4 persen siswa rata-rata memberi setidaknya 4 dari 5, dan para penulis menyatakan bahwa perbedaan tidak signifikan mereka tidak menetapkan kesetaraan karena tidak ada margin yang ditetapkan lebih dulu.
 - **Desain penilai yang dilaporkan sebagai bagian dari temuan.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] meminta 25 pakar yang cocok secara domain menilai 92 kuliah yang dihasilkan ulang terhadap [[rubrics|rubrik]] yang berjangkar pada "kualitas kuliah [[online-teaching-and-learning|MOOC]] standar," dengan menugaskan setiap video ke satu peninjau (k = 1) agar panel tersebar pada lebih banyak bagian korpus alih-alih mengumpulkan penilaian berulang. Pertukarannya dimodelkan alih-alih disembunyikan: model intersep-acak mengatribusikan sekitar 35 persen varians sisa kepada peninjau (ICC = 0.35) dan intervalnya diklusterkan menurut peninjau, dan begitulah sebuah panel pakar dapat melaporkan "87 persen pada atau di atas ambang" dengan rentang yang jujur.
 

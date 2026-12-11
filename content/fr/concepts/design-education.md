@@ -1,7 +1,7 @@
 ---
 title: "Enseignement du design"
 created: "2026-09-17T14:04:29-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:51:33-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-12-04T09:55:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ Il se distingue aussi du [[design-thinking|conception par le design]], une méth
 - **Une grille de processus peut faire de la vérification par l'IA l'objet évalué.** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] proposent le Merit Report, une grille à quatre critères (volonté curatoriale documentée 20%, traduction tectonique 20%, validation technique fondée sur des règles 40%, audit par les pairs 20%) qui note le processus de vérification de l'IA documenté par l'étudiant plutôt que le poli de l'artefact, adossée à une extension du [[tpack|TPACK]] qu'ils nomment AI-Validation Knowledge.
 - **Une séquence en deux phases pèse ses phases contre sa propre justification.** Un module de communication en design de dix semaines au premier cycle a consacré six semaines à l'exploration individuelle comptant pour 70 % de la note du module, puis quatre semaines à l'intégration en équipe comptant pour 30 %, chaque phase se clôturant par une [[reflection|réflexion]] écrite ; 48 étudiants y ont participé. L'usage auto-déclaré de la génération d'images est passé de 74 % de nouveaux utilisateurs à la semaine 1 à 41 % d'utilisateurs réguliers à la semaine 10. Aucune compétence en design, note de projet ni groupe de comparaison n'a été mesuré, si bien que la question de la [[assessment-validity|validité de l'évaluation]] se situe là où tombent les notes : la phase collaborative et critique sur laquelle le cadre est bâti est la moitié mineure ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
 
-- **Lier l'analyse culturelle à l'invite a élevé la qualité jugée.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang et Leong (2026)]] ont comparé un flux de travail par cartes Matière–Comportement–Esprit à une formulation d'invites libre dans un même cours ; des juges en aveugle ont noté les soumissions étayées 0.73 point plus haut sur une échelle de sept points, bien que le dispositif n'ait pas été décomposé.
+- **Lier l'analyse culturelle à l'invite a élevé la qualité jugée, mais le dispositif et la provenance limitent la thèse.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang et Leong (2026)]] ont comparé un flux de travail par cartes Matière–Comportement–Esprit à une formulation d'invites libre dans un cours de design culturel et créatif ; huit juges en aveugle ont noté 199 soumissions de 170 étudiants sur onze critères, soit 1 082 notations au total, et les travaux étayés atteignaient en moyenne 4,37 contre 3,64 sur une échelle de sept points. L'écart de 0,73 point (IC à 95 % CR1 [0,34, 1,12]) traversait les dix critères secondaires, mais la grille fonctionnait comme une seule dimension : les critères corrélaient à r = .77 et une composante portait 79,0 % de la variance, si bien que les juges enregistraient une impression globale. L'attribution s'est faite par classe intacte, et 42,9 % seulement des soumissions étayées étaient rattachables à une session de génération documentée ; cela étaye donc le flux de travail comme dispositif sans localiser l'effet dans le couplage à l'invite.
 
 ## L'atelier et la critique à l'heure de l'IA générative
 

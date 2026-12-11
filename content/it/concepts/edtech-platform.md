@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Piattaforma edtech
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Un censimento raro della scelta di piattaforma riportata dagli educatori viene d
 - **Le piattaforme proprietarie** creano barriere alla ricerca: i ricercatori che vogliono replicare o estendere esperimenti di [[adaptive-learning|apprendimento adattivo]] sono spesso confinati a un piccolo numero di piattaforme chiuse.
 - **Le piattaforme aperte** abbassano questa barriera. **OATutor** è il primo sistema di tutoring adattivo open-source costruito su principi ITS — una base di codice con licenza MIT con una libreria di contenuti di algebra in Creative Commons, stima della mastery tramite [[knowledge-tracing|tracciamento delle conoscenze]], e test A/B integrati — che permette ai ricercatori di forkare, sperimentare e pubblicare l'intero sistema end-to-end.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **La trasparenza è caricata all'inizio.** Nello stesso audit di 48 politiche di piattaforma, la raccolta dati e la condivisione con terze parti erano divulgate in modo comparativamente buono mentre la divulgazione specifica sull'IA e la responsabilità restavano indietro, e 16 piattaforme su 48 (33%) non facevano alcuna divulgazione significativa sull'IA nonostante funzionalità di IA visibili ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+
+- **L'apertura si manifesta come adozione, non solo come comodità di ricerca.** Su 43 studi sull'IA dentro i sistemi di gestione dell'apprendimento, Moodle ospitava il 44,4% delle implementazioni, che gli autori attribuiscono alle sue API REST e al supporto LTI; Canvas e Blackboard entravano soprattutto tramite API di analisi aziendale ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
 
 - **L'API dell'LMS limita ciò che una piattaforma con gioco integrato può valutare.** Un pilota di ipergamificazione che generava un mondo giocabile dai contenuti di Blackboard non poteva rendere domande a scelta multipla o aperte, perché i token con scope studente non restituivano alcun contenuto delle domande e non esisteva un endpoint per inviare le risposte a runtime ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **Isolamento e costo sono variabili di design della piattaforma.** VISMATIC abbina container senza privilegi di root — che, a differenza di JupyterHub, impediscono il movimento laterale e la compromissione dell'host — con la telemetria dei processi a livello di API, facendo girare 19 studenti e 1.880 eventi registrati su un singolo nodo Raspberry Pi 5 valutato per 10–20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).

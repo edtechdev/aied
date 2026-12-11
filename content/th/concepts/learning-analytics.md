@@ -1,7 +1,7 @@
 ---
 title: การเรียนรู้เชิงวิเคราะห์ (Learning Analytics)
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 pedagogy: [student-engagement]
@@ -21,7 +21,7 @@ connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-01T21:47:15-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -72,7 +72,7 @@ updated: "2026-12-01T21:47:15-05:00"
 
 แดชบอร์ดที่หันหน้าเข้าหาผู้เรียนดีได้เพียงเท่าการเข้าถึง: ในการศึกษาการเขียนของนักเรียนเกรด 9 ในฮ่องกง ตัวจำแนกพรอมต์ทำได้ macro F1 ที่ 0.757 นักเรียนราวหนึ่งในสามจาก 46 คนเปิดแดชบอร์ดการใช้ GenAI ทั้งสาม และความแตกต่างระหว่างกลุ่มในด้านการลอกและ[[prompt-engineering|การเขียนพรอมต์]]เพื่อการเรียนรู้ไม่น่าเชื่อถือ ([[learning-analytics-genai-secondary-writing-2026|Fong และคณะ (2026)]])
 
-การวิเคราะห์สามารถตรวจงานมอบหมายก่อนที่นักเรียนจะได้พบมัน ในการสนทนากลุ่มสี่กลุ่มกับนักศึกษาระดับปริญญาตรีสาขา STEM 26 คน ประโยชน์ที่รับรู้ของกระดานสนทนาเป็นไปตามความต้องการทางปัญญาของพรอมต์มากกว่าตัวแพลตฟอร์ม ด้วยเหตุนี้การตอบสนองเชิงออกแบบจึงเป็นแดชบอร์ดสำหรับผู้สอนที่จำแนกพรอมต์ฉบับร่างและเสนอการแก้ไข ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner และ Nugent, 2026]]) การตรวจจับมีจุดบอดแบบกระจกเงา: การจับคู่พรอมต์มากกว่า 5,000 รายการกับคลังคำถาม 572 ข้อ ผ่านเกณฑ์ความคล้าย 75 ใน 121 รายการ และการตรวจด้วยมือยืนยันว่า 74 รายการเป็นการหาคำตอบ ดังนั้นการลอกคำต่อคำจึงมองเห็นได้ แต่การถอดความไม่ ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry และ Dosse, 2026]])
+การวิเคราะห์สามารถตรวจงานมอบหมายก่อนที่นักเรียนจะได้พบมัน ในการสนทนากลุ่มสี่กลุ่มกับนักศึกษา[[undergraduate-education|ระดับปริญญาตรี]]สาขา STEM 26 คน ประโยชน์ที่รับรู้ของกระดานสนทนาเป็นไปตามความต้องการทางปัญญาของพรอมต์มากกว่าตัวแพลตฟอร์ม ด้วยเหตุนี้การตอบสนองเชิงออกแบบจึงเป็นแดชบอร์ดสำหรับผู้สอนที่จำแนกพรอมต์ฉบับร่างและเสนอการแก้ไข ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner และ Nugent, 2026]]) การตรวจจับมีจุดบอดแบบกระจกเงา: การจับคู่พรอมต์มากกว่า 5,000 รายการกับคลังคำถาม 572 ข้อ ผ่านเกณฑ์ความคล้าย 75 ใน 121 รายการ และการตรวจด้วยมือยืนยันว่า 74 รายการเป็นการหาคำตอบ ดังนั้นการลอกคำต่อคำจึงมองเห็นได้ แต่การถอดความไม่ ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry และ Dosse, 2026]])
 
 การเข้ารหัสความถี่ของข้อมูล[[qualitative-research|เชิงคุณภาพ]]เป็นจุดเริ่มต้น ไม่ใช่คำตัดสิน: ในการศึกษากับผู้เข้าร่วมสิบคน ผู้สอนบางคนอ่านการเข้ารหัสความถี่ว่าเป็นทางเข้าที่เกิดประโยชน์ ขณะที่คนอื่นเตือนว่ามันบดบังคำตอบที่หายากแต่สำคัญ การออกแบบจึงเชื่อมมุมมองแบบรวมทุกมุมกลับไปยังข้อความของผู้เรียนคำต่อคำ ([[wordstream-glass-learning-analytics|Nguyen และคณะ (2026)]])
 
@@ -98,6 +98,8 @@ updated: "2026-12-01T21:47:15-05:00"
 - ร่องรอยที่เก็บเพื่อให้ข้อเสนอแนะกับร่องรอยที่เก็บเพื่อให้เกรดเป็นพฤติกรรมที่ต่างกัน: เมื่อผู้เรียนรู้ว่าบันทึกอาจถูกประเมิน พวกเขาก็จัดการสิ่งที่มันแสดง บันทึกจึงวัดการนำเสนอการเรียนรู้พอ ๆ กับการเรียนรู้ ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]])
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins และ Lindín Soriano (2026)]] พบว่านักเรียนคาดหวังให้บุคลากรและสถาบันลงมือกับการวิเคราะห์ผู้เรียนที่เสี่ยง มากกว่าที่จะคาดว่าจะใช้ข้อมูลเดียวกันนั้นเพื่อการตัดสินใจของตนเอง ชี้ให้เห็นช่องว่างของความคาดหวังในการวิเคราะห์ที่นำเสนอในฐานะการสนับสนุนการกำกับตนเอง
+
+- **การวิเคราะห์สำหรับครอบครัวเป็นปัญหาของผู้มีส่วนได้ส่วนเสียคนละแบบ** เวิร์กช็อปการออกแบบและการสัมภาษณ์กับนักเรียนมัธยมศึกษาตอนต้น 16 คนและผู้ดูแล 10 คนพบว่าแถบความเชี่ยวชาญให้คำแนะนำแก่ผู้ดูแลได้น้อย เว้นแต่จะผูกกับการตัดสินใจสนับสนุนที่เป็นรูปธรรม ขณะที่นักเรียนต้องการควบคุมว่าเมื่อใดจึงจะเปิดให้ผู้ดูแลเข้ามาเกี่ยวข้อง ([[borchers-family-learning-analytics-homework-2026|Borchers และคณะ, 2026]]) สัญญาณความก้าวหน้าเดียวกันจึงรองรับการเฝ้าติดตามสำหรับสมาชิกครอบครัวคนหนึ่งและการทบทวนเป้าหมายสำหรับอีกคนหนึ่ง ซึ่งเป็นปัญหาด้านความสามารถในการนำไปปฏิบัติ มากกว่าปัญหาการแสดงภาพ
 
 ## วิธีการและการวิเคราะห์เครือข่าย
 
@@ -141,6 +143,8 @@ updated: "2026-12-01T21:47:15-05:00"
 แดชบอร์ดและระบบแจ้งเตือนล่วงหน้ารวมความเสี่ยงของ[[automation-bias|อคติจากระบบอัตโนมัติ]]ไว้: การติดธงเป็นการยืนยันดุลพินิจที่บุคคลอาจยอมรับเพราะมันมีอยู่ ไม่ใช่เพราะมันถูกตรวจสอบแล้ว
 
 การตรึงตัวชี้วัดพหุรูปแบบให้คงที่แล้วเพิ่มเพียงคำอธิบายเชิงบรรยาย ยกระดับการตีความของนักศึกษาครู (η² = 0.166) และการสร้างความหมาย (η² = 0.220) ขณะที่การแปลงสู่การลงมือทำไม่ขยับ — ชั้นการตีความ ไม่ใช่ข้อมูล คือคอขวด ([[liu-teaching-analytics-dashboard-2026|Liu และคณะ, 2026]])
+
+**แดชบอร์ดเปลี่ยนการปฏิบัติเมื่อครูเปลี่ยนงานของผู้เรียนได้** ครูคณิตศาสตร์ระดับมัธยมศึกษาสามคนใช้แดชบอร์ดแบบโต้ตอบเดียวกันบนโจทย์เดียวกันและทำตามลำดับเดิมทุกครั้ง — เฝ้าดูงานที่ส่งเข้ามา แทรกแซง กระตุ้นการสะท้อนคิด — แต่ไปสู่จุดหมายต่างกัน: การตรวจสอบร่วมกัน การทดสอบที่ผู้เรียนกำกับ และการตรวจสอบยืนยันที่ครูกำกับ ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]) สิ่งที่แยกการปฏิบัติของพวกเขาออกจากงานวิเคราะห์ทั่วไปคือความสามารถในการแก้ไข ครูสามารถแก้ไขงานที่ส่งมาของผู้เรียน เพิ่มสี่เหลี่ยมผืนผ้าลงในภาพวาดที่ตั้งใจแสดงความเป็นสี่เหลี่ยมจัตุรัส ฉายกลับให้ชั้นเรียนดู และเปลี่ยนการแสดงการให้เหตุผลของผู้เรียนให้เป็นตัวอย่างค้านที่ชั้นเรียนต้องตอบ ชั้นการวิเคราะห์ที่เพียงแสดงภาพการให้เหตุผลย่อมฝากการแทรกแซงไว้กับสิ่งที่ครูจะคิดขึ้นเองได้
 
 ## ความเข้าใจผิดที่พบบ่อย
 

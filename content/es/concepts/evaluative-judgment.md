@@ -1,7 +1,7 @@
 ---
 title: Juicio evaluativo
 created: "2026-09-28T20:10:47-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T17:55:13-05:00"
 connected_podcasts: [photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai]
 type: concept
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, ai-education, assessment-validity, feedback, feedback-literacy, formative-assessment, self-assessment, authentic-assessment, academic-integrity, self-regulated-learning, metacognition, critical-thinking, assessment, ai-detection, agency, higher-ed]
 connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-internal-feedback-evaluative-judgments, ai-written-admissions-essays-penalized-2026, austin-ai-agents-assignment-redesign-2026, authentic-assessments-generative-ai-pilot-2026, beyond-detection-authentic-assessment-ai-2025, chatgpt-peer-feedback-evaluative-judgement-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, du-yuan-epistemic-dependence-2026, elkington-human-centred-assessment-value-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, genai-feedback-design-multisite-experiment, hadra-ai-detector-accuracy-efl-2026, judgment-centred-software-engineering-education-2026, learner-centered-feedback-ai, mohamed-temimi-assessment-imperfect-information-disclosure-2026, munoz-misconduct-allegation-evidence-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, pairr-ai-peer-review-2025, rethinking-ai-writing-feedback-literacy, sharma-judgment-visible-genai-assessment-2026, student-perspectives-ai-writing-grading-2026, teichmann-detecting-undetectable-misconduct-2026, valiassist-programming-feedback-validation-by-demonstration-2026, wright-transcription-not-generation-2026, wu-lam-genai-writing-assessment-professors-2026, yan-accountable-judgement-language-assessment-2026, yu-verification-without-criteria-2026, zhan-boud-dawson-genai-feedback-engagement, zhan-boud-du-authentic-assessment-scoping-review-2025, zhang-teachers-judge-creativity-genai-2026, wood-learning-orchestration-genai-2026]
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ La literatura sobre [[collaborative-learning|colaboración]] y sobre evaluación
 - **El juicio se registra cuando está cableado a la revisión, no cuando solo está presente.** En 67 docentes en formación que diseñaban planes de clase con IA generativa, la evaluación explícita estaba casi ausente en el grupo de menor calidad (0,67 frente a 0,00); lo que separó la calidad fue un ciclo bidireccional de evaluación y revisión (CE→RE Z = 2,80, RE→CE Z = 2,50) y un bucle autorreferente de revisión (RE→RE Z = 4,24) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 - **Los criterios de los docentes se pueden externalizar revisando el resultado de la IA.** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang et al. (2026)]] infirieron reglas de validación reutilizables a partir de las ediciones que 16 docentes hicieron de retroalimentación de programación generada por un LLM, y elevaron la alineación con su intención pedagógica del 57% al 91%, haciendo inspeccionables unos criterios tácitos que de otro modo quedaban sin declarar.
 - **El bucle, no la lista de verificación.** El juicio evaluativo con IA funciona de forma recursiva: evaluar frente a criterios ocupacionales, aceptar, revisar o rechazar y volver a preguntar, y después verificar y justificar, regresando a la evaluación mientras el artefacto no sea adecuado ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng y Tang (2026)]]).
+
+- **La coordinación documentada no es evidencia de juicio.** Wood (2026) pidió a 15 estudiantes de un máster en Educación que completaran un portafolio por etapas con apoyo humano y de IA, y después analizó 15 hojas de presentación finales junto a cinco entrevistas de recuerdo estimulado y dos portafolios contrastantes examinados en detalle ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). Catorce de las quince hojas informaban decisiones de aceptar, adaptar o rechazar y doce describían una confianza condicional en la IA, pero los dos portafolios contrastantes mostraron que un estudiante que razonaba una sugerencia y otro que la pegaba podían escribir relatos comparables. El constructo que produjo el análisis —Orquestación del Aprendizaje— es la coordinación intencionada por parte de quien aprende de qué trabajo intelectual encargar, a quién y con qué fundamento, y abarca el juicio cognitivo-metacognitivo, epistémico y ético.
 
 ## Cómo el mal uso desplaza el juicio
 

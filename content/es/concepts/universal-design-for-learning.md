@@ -1,7 +1,7 @@
 ---
 title: Diseño universal para el aprendizaje
 created: "2026-09-28T21:16:52-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T17:53:46-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,9 +10,9 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ El DUA se apoya en la idea de que la variabilidad del estudiantado es la norma y
 - **Múltiples medios de implicación** — el «por qué» del aprendizaje: formas variadas de motivar y sostener el interés, conectar con la relevancia y apoyar la [[self-regulated-learning|autorregulación]].
 - **Múltiples medios de representación** — el «qué» del aprendizaje: presentar la información en formatos variados (texto, audio, visual, interactivo) para que todo el estudiantado pueda percibirla y comprenderla.
 - **Múltiples medios de acción y expresión** — el «cómo» del aprendizaje: ofrecer formas variadas para que quienes aprenden demuestren lo que saben (escribir, hablar, construir, interpretar).
+
+- **Los tres medios no se realizan al mismo ritmo, y el menos realizado es el más difícil de juzgar.** Seis evaluadores puntuaron un programa postsecundario de dos años para estudiantes con discapacidad intelectual contra 26 indicadores adaptados de las Pautas del DUA. La representación promedió 4,50 de 5 indicadores plenamente cumplidos (90,0 por ciento), frente a 6,50 de 11 en acción y expresión (59,1 por ciento), donde el 19,7 por ciento de las valoraciones quedó marcado y la concordancia corregida por azar cayó a ,38 desde ,78 ([[marino-udl-alignment-intellectual-disability-2026|Marino et al., 2026]]). Los indicadores peor valorados fueron el establecimiento de metas por parte del estudiantado, el automonitoreo del progreso y el retiro gradual del apoyo. Esas valoraciones miden alineación y no efecto, y los seis evaluadores eran personas internas al programa, tres de ellas coautoras.
 
 ### El DUA en la era de la IA
 

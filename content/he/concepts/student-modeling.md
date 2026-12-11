@@ -6,8 +6,8 @@ connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-updated: "2026-11-23T04:42:57-05:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T18:09:44-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -102,7 +102,9 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 תפיסות שגויות נסתרות מראות את אותה הכשל מהצד השני: [[correct-answer-trap-misconceptions|Imran and Bulathwela (2026)]] מצאו שמסווג מכוונן-עדין תפס 57.4% מהתשובות הנכונות שהושגו דרך הגיון פגום, ובשכיחות של 1.6% אפילו מודל הגיון בעל 83.6% דיוק השאיר 8 התראות שווא לכל גילוי — ולכן אותות שליטה מבוססי-נכונות הם גם חלקיים גם יקרים לתיקון.
 
 **האופן שבו מודל מאומת הוא עצמו שאלת תוקף.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] מראים שמודלי לומד פופולריים (BKT, BKT-with-Forgetting, AFM) נראים כלוכדי למידה אנושית רק כשהם מותאמים רטרואקטיבית למערך נתונים רב-מושבי שלם; תחת אימות צולב מבוסס-זמן (walk-forward) — חיזוי מושב עתידי ממושבים קודמים, האופן שבו מודלים כאלה נפרסים בפועל — הם מעריכים יתר על המידה, מפספסים את אפקט ה[[retrieval-spacing-interleaving|פיזור]] ומסויגים לא נכון תנאי תרגול. מכיוון שמודלים מועצמי-שכחה ובלתי-מועצמי-שכחה ביצעו באופן שווה בערך על פני מושבים, הכותבים מסיקים שהשכחה נבלעת לעתים קרובץ בפרמטרי הלומד ולא מיוצגת באמת. הלקח למשפחה הוא שייצוג לומד נאמן חייב להיות מאומת באופן שבו הוא נמצא בשימוש — וששילוב בין ביצוע ברגע-הנתון לבין שימור ארוך-טווח מניב מודלים שנראים מדויקים אך מייצגים לומדים באופן שגוי.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi ו-Robb (2026)]] מראים את אותו כשל מן הצד של המסווג: הסקת ממדי סגנון למידה מדיאלוגי [[problem-solving|פתרון בעיות]] של 153 סטודנטים לתואר ראשון נראתה מתונה בדיוק עד שהחזר לפי מחלקה חשף חיזוי של תווית דומיננטית, כאשר לומדים אינטואיטיביים וגלובליים זוהו בחסר באופן שיטתי ודוגמאות מעטות (few-shot) הגבירו לעתים את הטיית מחלקת הרוב.
+
+**עדכון יכול לשנות לומד שלא נלמד עליו דבר חדש.** כשסטודנטים, תרגילים ומושגים חולקים גרף העברת-מסרים אחד, רישום של סטודנט אחד ברענון הבא מפריע להטמעות של שכנים במרחק כמה קפיצות, כך שהפרופיל של סטודנט חוזר זז בלי ראיה חדשה על אותו סטודנט. עטיפת למידה מתמשכת סביב שלושה עמודי גב של [[cognitive-diagnosis|אבחון קוגניטיבי]] גוברת על כיוונון עדין נאיבי ברוב התצורות, אך השכחה נשארת שלילית בכל זוג, ועל ASSIST-17 עם SeGCD העטיפה שכחה יותר מהכיוונון העדין (AF-ACC −0.2093 לעומת −0.1654), ולכן רק דיווח לפי קבוצה מראה אילו לומדים זזו ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi ו-Robb (2026)]] מראים את אותו כשל מן הצד של המסווג: הסקת ממדי סגנון למידה מדיאלוגי [[problem-solving|פתרון בעיות]] של 153 [[undergraduate-education|סטודנטים לתואר ראשון]] נראתה מתונה בדיוק עד שהחזר לפי מחלקה חשף חיזוי של תווית דומיננטית, כאשר לומדים אינטואיטיביים וגלובליים זוהו בחסר באופן שיטתי ודוגמאות מעטות (few-shot) הגבירו לעתים את הטיית מחלקת הרוב.
 
 ## מידול בעידן ה-LLM
 
@@ -121,6 +123,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 ## קשרים למושגים אחרים
 
 מידול הלומד והוראה אדפטיבית מזינים ל[[learning-analytics|אנליטיקת למידה]] (לוחות מחוונים ו[[visualization|התערבויות]]), ל[[formative-assessment|הערכה מעצבת]] (הערכה מונעת אנליטיקה) ול[[feedback|משוב]] (מה שהמערכת אומרת ללומד). הם מתחברים ל[[ai-education|בינה מלאכותית בחינוך]] כחוט ליבה של בינה מלאכותית לחינוך.
+
+## אוצר הדיבור של התאום הדיגיטלי
+
+לקרוא למודל לומד **תאום דיגיטלי** הפך נפוץ, והמטפורה נושאת רעיון שימושי אחד ורעיון מוטעה אחד. השימושי: מודל יכול להישמר עדכני מנתונים חיים ולרוץ קדימה, וזה מה שנדרש מ[[simulating-students|סטודנטים מדומים]] כדי שיתנהגו כמו לומד מסוים ולא כמו לומד ממוצע. המוטעה: תאום של מתקן מעבדה משקף את מצב המערכת הפיזית בדיוק, ואף מודל סטודנט אינו עושה זאת — הוא מסיק, עם שגיאה, מראיה דלה.
+
+לכן המונח שווה להישמר עבור ציוד ועבור [[virtual-labs|מעבדות וירטואליות ומרוחקות]], ושווה להחליף ב"מודל" כשהנושא הוא אדם. התאום של לומד אינו יכול להיות מכויל כנגד אמת-המידה כפי שהתאום של מכונה יכול.
 
 ## תפיסות מוטעות נפוצות
 

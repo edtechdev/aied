@@ -1,7 +1,7 @@
 ---
 title: Nöroçeşitlilik
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-11T00:02:46-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -42,7 +42,7 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 
 Nöroçeşitlilik paradigması, [[special-education|özel eğitim]] ve [[accessibility|erişilebilirlik]] çalışmalarının hedefini "öğrenciyi düzeltmek"ten "ortamı uyarlamaya" kaydırır. [[universal-design-for-learning|Evrensel tasarımla öğrenme]] ve [[inclusive-learning|kapsayıcı öğrenme]] ile örtüşür; ancak kimliği olumlamayı ve güce dayalı tasarımı, telafi biçiminde uyarlamanın önüne koyar.
 
-YZ çağında bu çerçeve bir slogan değil, bir tasarım sınavına dönüşür. [[generative-ai|Üretici YZ]], nörofarklı öğrenenler için gerçek bir vaat sunar — katılımın, temsilin ve ifadenin alternatif yolları, yürütücü işlevlere destek ve dışsal yükün azaltılması — ve gerçek bir risk de sunar; çünkü baskın bir iletişim tarzını varsayan, desteği resmi bir tanı arkasına kilitleyen ya da bağımlılığı teşvik eden araçlar, tam olarak hizmet ettiğini iddia ettikleri öğrenenleri dezavantajlı duruma düşürebilir. Bu sayfa, kanıtların gerçekte ne gösterdiğini kategori kategori haritalar ve nerede tükendiğini.
+YZ çağında bu çerçeve bir slogan değil, bir tasarım sınavına dönüşür. [[generative-ai|Üretici YZ]], nörofarklı öğrenenler için gerçek bir vaat sunar — katılımın, temsilin ve ifadenin alternatif yolları, yürütücü işlevlere destek ve dışsal yükün azaltılması — ve gerçek bir risk de sunar; çünkü baskın bir iletişim tarzını varsayan, desteği resmi bir tanı arkasına kilitleyen ya da bağımlılığı teşvik eden araçlar, tam olarak hizmet ettiğini iddia ettikleri öğrenenleri dezavantajlı duruma düşürebilir. Bu sayfa, kanıtların gerçekte ne gösterdiğini kategorilere göre haritalar ve nerede tükendiğini gösterir.
 
 ## Araştırmaların kapsadığı alan
 
@@ -52,6 +52,8 @@ Bu alanın biçimini iki derleme belirler ve ikisi de bütünleşmeden çok par�
 - **İlkokul sınıfları aynı yoğunlaşmayı gösteriyor.** Nöro-kapsayıcı ilkokul sınıfları için eğitim teknolojisi üzerine bir kapsam derlemesi (3.340 kayıt tarandı, 93 çalışma), kanıtın otizmli öğrenenler ile bireyselleştirilmiş akademik ve bilişsel desteğe yoğunlaştığını, sosyal, iletişimsel ve akran etkileşimi sonuçlarının ihmal edildiğini ve eğitim değerinin sınıf kullanıcılarından çok araştırmacılar tarafından doğrulandığını buldu ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola ve Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|Disleksi için YZ üzerine disiplinlerarası derleme (Dabaghi, D'Urso ve Sciarrone, 2026)]], 2018–2024 dönemini 72 çalışma üzerinden kapsar ve YZ’nin tespit, yardımcı destek ve [[personalized-learning|kişiselleştirme]] amacıyla kullanıldığını; bu akımların bütünleşme yerine paralel biçimde evrildiğini ve alanın bütünleşmiş bir eğitim kuramından çok teknolojik olanağın öncülüğünde ilerlediğini bulur. Onun tespit araştırması ([[sensor-and-gaze-analytics|EEG]], göz izleme, [[machine-learning|makine öğrenmesi]] modelleri) erken müdahale için tanısal vaat gösterse de sıklıkla özel ekipman ve kontrollü koşullar gerektirir; bu da sıradan sınıflardaki kullanımını sınırlar. Bu akımın sürekli düştüğü pratik sınav budur: destek, öğrencinin gerçekte aldığı kursun içine yerleştirilmiş olmalıdır.
+
+Bir birincil çalışma, kullanımı sonradan anketlemek yerine kullanımın kendisini izler. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett ve Compton (2027)]], 12’si nöroçeşitli ve 12’si nörotipik 24 öğrenciye Microsoft Copilot’ta kaynak özetlettirmiş ve kendi oturumlarının yeniden oynatımını anlattırmıştır. İki grup da özetledi, kaynak gösterdi, yeniden ifade etti ve kontrol etti; gerekçeler farklıydı. Nöroçeşitli katılımcılar işleme ihtiyaçlarını adlandırdı, aracı enerji korumak ve yürütücü talepleri yönetmek için kullandı, onu akademik iş için iskeleleme olarak tanımladı ve bazıları etkileşimi insanileştirdi; nörotipik anlatılar ise hız ve kolaylık üzerinden işledi.
 
 ## Sınıfta otizm ve DEHB
 
@@ -72,11 +74,10 @@ Risk tarafın da kendi literatürü vardır. [[seung-basham-cognitive-offloading
 ## Tasarım uyarıları
 
 - **Tanıya bağlı destek, adını anmadığı öğrenenleri dışlar.** [[meta-analysis-systematic-review|Kapsam derlemesinin]] eleştirisi, YZ özelliklerinin nasıl devreye alındığına doğrudan uygulanır: bir özellik bir uyarlama mektubuyla açılıyorsa, işlevsel farklılığı olan ancak tanısı olmayan öğrenenler onu hiç görmez.
+- **Dedektör güdümlü süreçler meşru uyarlama kullanımını caydırabilir.** Bir dil teknolojisi nöroçeşitli bir öğrenen için etkili bir uyarlama işlevi gördüğünde, toptan bir yasak ya da onun meşru kullanımını caydıran dedektör güdümlü bir süreç eşitlik kaygıları doğurur; [[ai-detection|tespit]] literatürünün belgelediği iptal edilen suiistimal vakası, otizm spektrum desteği programındaki bir öğrenciyi ilgilendirmektedir ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier (2026)]]).
 - **Araçlar yalnızca zayıf biçimde değil, epistemik olarak da dışlayabilir.** [[genai-minoritized-knowledges-disability|Tali-Otmani (2026)]], İngilizce ağırlıklı ve Batı merkezli eğitim verilerinin hegemonyatik olmayan bilme biçimlerini marjinalleştirdiğini savunur ve bu eleştirinin merkezine engelli öğrenenlerin durumunu koyar — "kapsayıcı" bir YZ’nin yine de hangi bilginin sayıldığını kodlayabileceğine ilişkin bir uyarı.
 - **Davranış sinyalleri, öğrenciyi tanımayan sistemler tarafından okunur.** [[learning-analytics|öğrenme analitiği]] ve [[student-modeling|öğrenen modellemesi]] içinde [[student-engagement|katılımın]], mücadele ya da dikkatin yorumlanması normatif bir yanıt örüntüsü varsayar; bu varsayıma ilişkin eşitlik kanıtları için [[differential-effects-across-learner-groups|Öğrenen Grupları Arasındaki Farklı Etkiler]] başlığına bakın.
 - **Bağımlılık bir tasarım sonucudur, öğrencinin başarısızlığı değil.** Yukarıdaki bağımlılık yolu göz önüne alındığında herhangi bir YZ özelliğine sorulması gereken soru, görevin var olma nedenini oluşturan yüksek düzeyli sürecin yerini alıp almadığıdır — Seung ve Basham’ın öğrenme güçlüğü için belirttiği nokta.
-
-- **Dedektör güdümlü süreçler meşru uyarlama kullanımını caydırabilir.** Bir dil teknolojisi nöroçeşitli bir öğrenen için etkili bir uyarlama işlevi gördüğünde, toptan bir yasak ya da onun meşru kullanımını caydıran dedektör güdümlü bir süreç eşitlik kaygıları doğurur; [[ai-detection|tespit]] literatürünün belgelediği iptal edilen suiistimal vakası, otizm spektrum desteği programındaki bir öğrenciyi ilgilendirmektedir ([[angelier-ai-detection-pitfalls-inclusive-assessment-2026|Angelier (2026)]]).
 
 ## Kanıtların zayıf olduğu yerler
 
@@ -86,6 +87,7 @@ Risk tarafın da kendi literatürü vardır. [[seung-basham-cognitive-offloading
 - **Alanın kendi değerlendiricileri onu teknoloji öncülüğünde tanımlar;** bu, müdahale kanıtlarının tam olarak tasarım yönergelerinin en güçlü olduğu yerde zayıf olduğu anlamına gelir.
 - **Üretici YZ kullanımına ilişkin bir karşılaştırma çalışması artık var.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji ve ark. (2026)]], nörogelişimsel bozukluğu olan ve olmayan 477 Japon üniversite ve lisansüstü öğrencisini anketlemiş ve haftalık kullanım, öz değerlendirmeli beceriler, algılanan yararlar ya da destek ihtiyaçları konusunda gruplar arasında anlamlı fark bulamamıştır. Yalnızca ses ve görüntü etkileşimleri NGB grubunda biraz daha yüksekti; dolayısıyla yukarıdaki tek gruplu boşluk artık bir doğrudan karşılaştırmaya sahiptir.
 
+**Bir öğretim duruşu tasarım hedefi olabilir.** 21 genç yetişkinle (10’u zihinsel ve gelişimsel engelli) yapılan küçük bir kullanıcı çalışması, nöroçeşitli katılımcıların LLM destekli bir robotu öğretilebilir bir ortak olarak ele aldığını, ona nörotipik katılımcılardan daha fazla geri bildirim ve daha fazla çevresel yönlendirme verdiğini bulmuştur ([[jin-neurodivergent-teachers-llm-robot-2026|Jin ve ark., 2026]]). Çalışma bir sınıfta değil, taklit bir evde yapılmıştır; ancak nöroçeşitli öğrenenler için tasarım brief’ine yalnızca görev desteğinin değil etkenliğin de girmesi gerektiğini ima eder.
 ## Bağlantılar
 
 Nöroçeşitlilik, [[special-education|özel eğitim]], [[inclusive-learning|kapsayıcı öğrenme]], [[universal-design-for-learning|evrensel tasarımla öğrenme]] ve [[equity-in-ai-education|eşitlik]] ile bağlantılıdır. Hem YZ’nin [[student-experience|öğrenci deneyimi]] için nasıl devreye alındığını hem de değerlendirmelerin ve okuryazarlık programlarının bilişsel değişkenlik boyunca adil olacak biçimde nasıl tasarlandığını bilgilendirir. Bu bulguların diğer öğrenen gruplarıyla — dil, cinsiyet, sosyoekonomik düzey, coğrafya — nasıl yan yana durduğu için [[differential-effects-across-learner-groups|Öğrenen Grupları Arasındaki Farklı Etkiler]] başlığına bakın.

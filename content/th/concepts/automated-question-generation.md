@@ -1,7 +1,7 @@
 ---
 title: การสร้างคำถามอัตโนมัติ (Automated Question Generation)
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-01T10:20:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: '*คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, 
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026]
 contributors: [editor]
 created: "2026-12-01T18:09:33-05:00"
-updated: "2026-12-01T18:09:33-05:00"
+updated: "2026-12-10T23:05:13-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -74,6 +74,9 @@ updated: "2026-12-01T18:09:33-05:00"
 การให้คะแนนเกิดขึ้นน้อย — 3.31 นิ้วโป้งขึ้นและ 2.00 นิ้วโป้งลงต่อ 1,000 เซสชัน — และนิ้วโป้งลงสอดคล้องกับคุณลักษณะที่ตัวสร้างควบคุมได้ รวมถึงความสำคัญของประโยค (odds ratio 2.38) ความสำคัญของคำตอบ (1.64) และชนิดของคำในคำตอบ ขณะที่ตัวแบบสำหรับนิ้วโป้งขึ้นแทบว่างเปล่า การตั้งเกณฑ์บนตัวแปรความสำคัญทั้งสองจะลดอัตรานิ้วโป้งลงเหลือประมาณ 1.62 ต่อ 1,000 เซสชัน ทำให้การให้คะแนนจากผู้เรียนผู้ใช้ปลายทางเป็นสัญญาณคุณภาพในทางปฏิบัติสำหรับการปรับแต่งการสร้าง
 
 - ความเท่าเทียมทางจิตมิติโดยเฉลี่ยอาจปิดบังข้อบกพร่องในระดับข้อสอบ: [[meta-analysis-systematic-review|การทบทวนขอบเขต]]ของรายงานการศึกษาทางการแพทย์ 153 ฉบับพบว่า การสร้างข้อสอบด้วยเอไอบางครั้งเทียบเท่าความยากและการจำแนกของมนุษย์ แต่ในการเปรียบเทียบทางสรีรวิทยาครั้งหนึ่ง มีเพียง 9 จาก 40 ข้อของ ChatGPT ที่ผ่านเกณฑ์อุดมคติทั้งหมด เทียบกับ 19 จาก 40 ข้อของคณาจารย์ ([[genai-medical-education-transformation-review-2026|Zhao et al. (2026)]])
+
+การทดสอบภาคสนามครั้งใหญ่ที่สุดของการปรับแต่งแบบวนซ้ำชี้ไปทางตรงกันข้าม: ในชั้นเรียนระดับวิทยาลัย 91 ชั้นเรียน ข้อคำถามที่สร้างด้วยวงจร สร้าง–ตัดสิน–แก้ไข จับคู่กับข้อคำถาม AP Statistics ของผู้เชี่ยวชาญได้ทั้งความยากและการจำแนก ภายใต้แบบจำลองข้อสอบแบบสองพารามิเตอร์ แม้ว่าข้อของเอไอจะค่อนข้างง่ายกว่า ([[assessing-quality-ai-generated-exams-field-2025|Isley และคณะ (2025)]]) ความเท่าเทียมระดับข้อสอบ เช่นเดียวกับการขาดความเท่าเทียมนั้นในรายวิชาหนึ่ง เป็นคุณสมบัติของไปป์ไลน์และวัสดุของอาจารย์ที่ป้อนเข้าไป
+
 - **ความสามารถในการจำได้ในการสอบจริง และสิ่งที่การตรวจทานลบออกไปจริง:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]] ใส่ข้อสอบปรนัยที่สร้างโดยเอไอ 30 ข้อและข้อสอบใบประกอบวิชาชีพแห่งชาติ 30 ข้อลงในการสอบบนแท็บเล็ตที่มีการให้เกรด ซึ่ง[[medical-education|นักศึกษาแพทย์]]ชั้นปีที่ห้า 119 คนเข้าสอบ โดยข้อของเอไอร่างจากสื่อของรายวิชาเองด้วย ChatGPT-4o และ Gemini 1.5 Pro ผ่านคณะผู้เชี่ยวชาญที่ยอมรับ 82% และคัดออก 18.2% ว่าใช้ไม่ได้ การระบุแหล่งที่มาของผู้เรียนไม่แตกต่างระหว่างข้อสอบสองชนิด และความยากของข้อสอบ การกระจายของตัวลวง และการรับรู้ความสอดคล้องกับหลักสูตรแยกกันไม่ออกทางสถิติ — เป็นผลเรื่อง*การจำได้* ไม่ใช่ผลเรื่องคุณภาพ และเป็นเหตุผลที่ผู้เขียนอธิบายประโยชน์ของกระบวนการทำงานว่าย้ายความพยายามของนักการศึกษาจากการร่างไปสู่การตรวจทาน มากกว่าขจัดมันออกไป ความแตกต่างเชิงสำรวจหนึ่งอย่างยังคงอยู่: ข้อของ Gemini ยากกว่าข้อสอบใบประกอบวิชาชีพ (p = 0.028) ขณะที่ข้อของ ChatGPT ไม่เป็นเช่นนั้น (p = 0.984)
 - **การขึ้นกับงาน:** ความน่าเชื่อถือของการสร้างแปรผันตามชนิดข้อสอบ [[cong-confidence-asag-2026|การให้คะแนนคำตอบสั้น]]และ[[self-referential-l2-writing-llm-assessment|การประเมินการเขียนเชิงวิเคราะห์]]แสดงว่าข้อสอบแบบตอบเปิดและข้อเขียนนั้นสร้างและให้คะแนนได้น่าเชื่อถือยากกว่าข้อสอบแบบมีโครงสร้าง
 - **คุณภาพทางปัญญา:** [[llm-educational-question-cognitive-depth|การประเมินความลึกทางปัญญา]]แสดงว่าข้อสอบที่สร้างขึ้นอาจเอนไปทางการคิดระดับล่าง เว้นแต่จะถูกออกแบบมาเพื่อผลลัพธ์ระดับสูงอย่างชัดเจน

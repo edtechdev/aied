@@ -1,7 +1,7 @@
 ---
 title: "Lạm dụng AI và tổn hại cho việc học"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-10T23:40:22-05:00"
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
 pedagogy: [metacognition, motivation, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: "concepts/ai-misuse-learning-harm"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -61,7 +61,7 @@ Khái niệm cốt lõi, được trình bày trong [[genai-performance-vs-learn
 
 ## Phụ thuộc như một con đường dẫn tới kiệt sức
 
-Lạm dụng gây tổn hại nhiều hơn thành tích. Một khảo sát trên 276 sinh viên đại học Trung Quốc ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang và cộng sự, 2026]]) mô hình hóa sự phụ thuộc AI như biến trung gian giữa các nguồn lực bảo vệ của người học và sự kiệt sức trong học tập, và phát hiện nó mang toàn bộ hiệu ứng: [[self-efficacy|tự hiệu quả học thuật]] và, yếu hơn, sự hỗ trợ của [[teacher-role|giáo viên]] đều làm giảm sự phụ thuộc AI, đến lượt nó dự báo sự kiệt sức. Cả hai đường gián tiếp đều có ý nghĩa thống kê và trung gian hoàn toàn — các hiệu ứng trực tiếp trở nên không có ý nghĩa thống kê khi sự phụ thuộc được đưa vào mô hình — với đường của tự hiệu quả mạnh hơn trong hai đường. Đọc cùng với khoảng cách hiệu năng–học tập ở trên, kết quả này mở rộng cái giá của lạm dụng từ kiến thức bền vững bị suy giảm sang sự kiệt sức và rời bỏ của người học, và nó định vị cơ chế trong chính sự phụ thuộc chứ không phải trong việc dùng AI như vậy: những nguồn lực bảo vệ chống lại lạm dụng dường như hoạt động bằng cách ngăn ngừa sự phụ thuộc, chứ không phải bằng cách đối kháng với các hiệu ứng của nó về sau. Các tác giả nêu một lưu ý về đo lường — Thang đo Phụ thuộc AI của họ được phóng tác từ Bài kiểm tra Nghiện Internet và giá trị nội dung của nó đối với AI chưa được xác lập — nên con đường này nên được coi là một giả thuyết được mô hình hóa tốt hơn là một độ lớn hiệu ứng đã ngã ngũ.
+Lạm dụng gây tổn hại nhiều hơn thành tích. Một khảo sát trên 276 [[undergraduate-education|sinh viên đại học]] Trung Quốc ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang và cộng sự, 2026]]) mô hình hóa sự phụ thuộc AI như biến trung gian giữa các nguồn lực bảo vệ của người học và sự kiệt sức trong học tập, và phát hiện nó mang toàn bộ hiệu ứng: [[self-efficacy|tự hiệu quả học thuật]] và, yếu hơn, sự hỗ trợ của [[teacher-role|giáo viên]] đều làm giảm sự phụ thuộc AI, đến lượt nó dự báo sự kiệt sức. Cả hai đường gián tiếp đều có ý nghĩa thống kê và trung gian hoàn toàn — các hiệu ứng trực tiếp trở nên không có ý nghĩa thống kê khi sự phụ thuộc được đưa vào mô hình — với đường của tự hiệu quả mạnh hơn trong hai đường. Đọc cùng với khoảng cách hiệu năng–học tập ở trên, kết quả này mở rộng cái giá của lạm dụng từ kiến thức bền vững bị suy giảm sang sự kiệt sức và rời bỏ của người học, và nó định vị cơ chế trong chính sự phụ thuộc chứ không phải trong việc dùng AI như vậy: những nguồn lực bảo vệ chống lại lạm dụng dường như hoạt động bằng cách ngăn ngừa sự phụ thuộc, chứ không phải bằng cách đối kháng với các hiệu ứng của nó về sau. Các tác giả nêu một lưu ý về đo lường — Thang đo Phụ thuộc AI của họ được phóng tác từ Bài kiểm tra Nghiện Internet và giá trị nội dung của nó đối với AI chưa được xác lập — nên con đường này nên được coi là một giả thuyết được mô hình hóa tốt hơn là một độ lớn hiệu ứng đã ngã ngũ.
 
 ## Tính chất phụ thuộc đánh giá của tổn hại
 

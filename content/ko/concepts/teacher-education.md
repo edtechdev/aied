@@ -1,7 +1,7 @@
 ---
 title: "교사 교육"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:26:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
-connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026]
+connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -78,6 +78,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **예비 교사 연구 중 학생의 학습을 측정한 것은 없었습니다.** 일곱 개의 출처만 포함할 수 있었던 한 검토는 윤리가 인정되지만 가르쳐지거나 평가되는 일은 드물며, 예비 교사들이 AI를 비판하는 데 과신하고 있음을 발견했습니다([[shukla-ai-teacher-education-frameworks-review-2026|Shukla (2026)]]).
 
 - **제도적 후원은 복합적으로 작용합니다.** 오만의 예비 교사 618명을 대상으로 한 설문에서, AI에 대한 지각된 제도적 지원은 직접적으로, 그리고 AI 자기효능감을 통해 간접적으로 디지털 시민의식 실천을 예측했습니다([[al-harthi-institutional-ai-support-teacher-education-2026|Al-Harthi 등(2026)]]). 후원과 자신감을 함께 제공하는 프로그램이 그 어느 하나만 제공하는 경우보다 실천을 더 움직입니다.
+
 ### 현직 전문성 개발
 
 현직 전문성 개발은 AI를 통합하는 현직 교사를 지원합니다. 이 영역의 AI 연구는 다음과 같습니다.
@@ -93,6 +94,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 
 이 영역에서 수학을 위한 프레임워크 기반 생성형 AI 전문성 개발의 가장 분명한 사례는, Rhodes의 4P 프레임워크를 기반으로 만든 10개의 상호작용 모듈을 이수한 농촌 및 자원 부족 지역의 현직 교사 8명에 대한 연구입니다([[bicer-genai-pd-math-creativity-2026|Bicer, 2026]]). 이 연구는 다른 곳에서는 부족한 현직 전문성 개발 설계를 위한 두 가지 설계 메커니즘을 제공합니다. 하나는 의도적으로 사라지는 비계(초기에는 명시적 안내, 이후에는 정당화·일반화·과제 설계 요청)이고, 다른 하나는 모듈 6~10에 걸친 모의 학생 추론입니다. 또한 MC, CK, PCK가 함께 움직였다는 발견도 함께 제공되지만, 이 연구는 참여도만 측정했을 뿐 교사 지식이나 학생 학습은 측정하지 않았습니다.
 - **자격 취득 이후 프로그램.** 현직 과학교육자의 AI 리터러시와 활용은 AI 관련 자격 취득 이후 프로그램 설계에 반영됩니다.([[science-educators-ai-literacy-postqualification-2026|Maurer, 2026]])
+- **감독은 규칙집이 아니라 역량 묶음입니다.** 라틴 아메리카 고등교육에 관한 49개 연구 고찰은 기술적, 교수법적, 학문 분야적, 윤리적, 평가적 역량에 걸친 훈련 필요를 발견했고, 거버넌스와 과정 모니터링을 그 둘레의 조건으로 제안했습니다. 포함된 연구 대부분은 무작위 배정이 아니었습니다([[elizalde-pedagogical-supervision-genai-review-2026|Elizalde Ordoñez 등, 2026]]).
 
 - **교사 설계 작업에서의 AI 지원과 안내.** [[pishtari-teacher-ai-training-learning-design-2026|Pishtari, Gnadlinger & Ley(2026)]]는 13명의 고등교육 교사로 하여금 반나절 프로그램에서 AI 미사용·AI 챗봇·AI+훈련 조건에 걸쳐 활동을 설계하게 했습니다. AI 접근은 고차원적(Bloom) 과제 달성을 높이고 인지된 인지적 노력을 줄였으며, 이후의 상호작용 훈련 세션은 질적 수준은 정체되었으나 노력을 약간 높였습니다(유의미 부하 대 부수 부하의 구분은 미해결). 이 연구는 AI 시대 교수를 위한 전문성 개발이 교수법에 기반한 설계 프레임워크(Bloom, [[icap-framework|ICAP]])와 구조화된 챗봇 상호작용 전략을 모두 필요로 한다고 규정하면서도, 질적 향상이 교수법적 판단이 AI로 [[cognitive-offloading|외주화]]되는 것을 가릴 수 있음을 경고합니다.
 
@@ -103,6 +105,8 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 ### 모의 수업 실천
 
 콘텐츠와 신념을 넘어, 교사 준비는 점점 더 확장 가능한 실습을 위해 **모의 교실**을 활용합니다. [[educasim-cs1-instructional-practice|EducaSim]]는 생성형 학생 에이전트(페르소나, 과정 기반 기억, [[llm|대규모 언어 모델]]-as-judge 발화 오라클을 갖춤)를 사용하여 약 20,000명의 학생이 수강하는 CS1 과정에서 훈련 중인 교사를 위해 소집단 토론 수업을 모의합니다. 254개 세션(평균 약 16분)에 걸쳐 선택적 준비 도구로 배치된 이 도구는 저비용(\$0.05–\$0.10/세션)의 역할극 실습과 함께 구조화된 세션 후 피드백(발화 시간 통계, LLM이 식별한 수업 행동) 및 자기 성찰 프리롬프트를 제공합니다. 이는 [[simulating-students|학생 시뮬레이션]] 패러다임을 보완합니다. 모의 학습자는 단순한 평가가 아니라, 특히 실시간 코칭을 확장할 수 없는 대규모 온라인 과정에서 경험적이고 고빈도의 교사 준비 수단이 됩니다. 교과 특화 사례로는 **Student GPT**([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]])가 있는데, 흔한 비율 추론 오개념을 가진 중학생 역할을 수행하는 커스텀 ChatGPT 챗봇으로, 예비 중등 수학 교사가 교수법 수업 내에서 위험 부담이 낮은 개인화된 상호작용으로 그러한 오개념을 진단하고 교정하는 연습을 할 수 있게 하여, 가벼운 [[generative-ai|생성형 AI]] 역할극이 실천 중심 교수를 어떻게 뒷받침할 수 있는지를 보여 줍니다.
+
+예비 중등 수학·과학 교사 37명이 두 차례 약 두 시간의 세션에 걸쳐 멀티플레이어 세계에서 학생 역할과 공동 분석가 역할 사이를 오갈 수 있는 [[simulating-students|가상 학생 에이전트]]와 함께 연습했습니다. 10문항 시나리오 기반 지식·기술 검사에서는 t(35) = 2.40, d = 0.40으로 소폭 향상되었고, 교수 [[self-efficacy|자기효능감]]에서는 d = 0.74로 향상되었습니다. 비교 조건은 없었습니다. 더 큰 수치는 자신감에 속하므로, 이를 준비도로 읽는 프로그램은 더 쉬운 결과를 세는 셈입니다([[ke-role-fluid-ai-partnership-skills-2026|Ke 등, 2026]]).
 
 ## 교사 교육자를 위한 시사점
 
@@ -116,7 +120,7 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 - **교실의 딜레마에서 역산하기.** [[preservice-teachers-responsible-genai-2026|Kohnke 등(2026)]]은 홍콩의 한 대학교에서 **예비 교사 17명**을 인터뷰하여, 예상되는 교실의 딜레마로부터 거슬러 올라가 교사 교육 설계의 요구를 도출했습니다. 예비 교사들은 생성형 AI 환경에서 **[[academic-integrity|학문적 진실성]], 프라이버시, 필수 인간 능력의 보존**에 대한 우려를 제기하며, 책임 있는 사용을 부차적 덧붙임으로 다루지 않고 **윤리, [[privacy|프라이버시]], AI 리터러시**(비판적 사고와 함께)를 교사 준비 전반에 엮는 [[curriculum-design|교육과정]] 함의를 지적했습니다.
 - **교사 성찰에서의 인지적 매개자로서의 AI(2026):** 실천 기반 성찰 삼각형 모형은 AI를 개별 교사의 성찰과 학습 공동체의 공유된 전문 지식 사이를 매개하는 역할로 사용하여, 성찰이 집단적 전문 학습으로 전환되지 못하는 흔한 실패를 다룹니다([[reflective-triangle-model-teacher-ai-2026|Nguyen, 2026]]).
 - **생성형 AI [[assessment|평가 설계]]를 전문 교육과정의 일부로 만드십시오.** [[zou-is-this-a-trap-student-teachers-genai-2026|Zou 등(2026)]]의 교사 후보생들은 생성형 AI에 대응하여 자신의 미래 학교 평가를 재설계할 의도가 거의 없었고, [[early-childhood-elementary-ai-education|유치원]] 및 중등 참가자들은 대체로 이 기술이 자신의 교수 맥락과 무관하다고 판단했습니다. 이는 지식 공백이라기보다 평가 리터러시의 미발달 차원입니다. 따라서 교사 교육 프로그램은 윤리적 생성형 AI 사용을 전문 [[curriculum-design|교육과정]]의 일부로 자리 잡게 해야 하며, [[educational-policy-ai|프로그램 차원의 정책]] 일관성과 수용 가능한 사용·수용 불가한 사용의 구체적 사례, 그리고 학생의 실제 AI 사용에 대한 적시의 [[feedback|피드백]]를 함께 제공해야 합니다.
-- **위임 가능한 일과 위임 불가능한 일을 구분하십시오.** [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne(2026)]]은 예비 교사가 다수 포함된 학부생 23명이 경계 작업을 지속하든 초기에 위임하든 비슷한 수준의 산출물을 만들었음을 발견했고, 저자 귀속에 관한 "부정 행위의 긴장"은 가장 많은 경계 작업을 한 이들 사이에서 가장 강했습니다. 따라서 교수 목표는 어떤 해석 작업을 넘기지 말아야 하는지를 판단하는 것입니다.
+- **위임 가능한 일과 위임 불가능한 일을 구분하십시오.** [[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne(2026)]]은 예비 교사가 다수 포함된 [[undergraduate-education|학부생]] 23명이 경계 작업을 지속하든 초기에 위임하든 비슷한 수준의 산출물을 만들었음을 발견했고, 저자 귀속에 관한 "부정 행위의 긴장"은 가장 많은 경계 작업을 한 이들 사이에서 가장 강했습니다. 따라서 교수 목표는 어떤 해석 작업을 넘기지 말아야 하는지를 판단하는 것입니다.
 - **교실 정책 작성 활동을 교사 교육의 핵심 활동으로 만들고, 모호함을 정책의 결함으로 다루십시오.** [[nash-preservice-teachers-classroom-ai-policies-2026|Nash & Burriss(2026)]]은 예비 교사에게 자신의 교실 AI 정책을 작성하게 하는 것이 글쓰기의 목적이 무엇인지에 관한 수사학적 세계 구축으로 기능하며, 추상적 토론이 열어 주지 않는 신념의 창이 됨을 발견했습니다. AI가 글쓰기-산출물과 글쓰기-과정을 분리하기 때문에, 프로그램은 교사들이 브레인스토밍, 초안 작성, 수정, 교열 전반에 걸쳐 사고와 학습과 가치가 실제로 어디에 있는지 — 최종 텍스트에만 사고를 두지 않고 — 파악하도록 돕고, 신념을 실행 가능하고 모호하지 않은 규칙으로 옮기도록 지원해야 합니다. 이때 [[ai-literacy|AI 리터러시]] 교육이 함께 제공되어야 합니다. AI가 생성한 텍스트를 금지하면서도 학생이 제출하는 AI 생성 콘텐츠에 책임을 묻는 것과 같은 모순은 학생이 준수할 수 없는 상태를 만듭니다.
 - **AI 정책 뒤의 1차 연구를 읽도록 교사를 가르치십시오.** 생산이 아니라 연구 소비를 겨냥한 6주 대학원 연구 방법 강좌에서 한 교사는 비판적 평가 틀을 학군이 요구한 교육과정에 적용해 그 분석을 교장에게 발표했고, 여러 교사는 자신의 학생들과 [[socratic-method|소크라테스식 질문법]]을 도입했습니다([[packard-thinking-partner-framework-adult-learners-2026|Packard et al. (2026)]]).
 

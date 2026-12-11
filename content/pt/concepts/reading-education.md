@@ -1,7 +1,7 @@
 ---
 title: "Educação em leitura"
 created: "2026-11-08T12:40:00-05:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T19:59:06-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -13,7 +13,7 @@ level: [primary education, k 12, higher ed]
 connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
 translation_of: concepts/reading-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ Esse é um resultado de medição, não um estudo de desfecho, e a página mant�
 
 ## Avaliar a leitura
 
-A avaliação da leitura é onde a IA aparece com mais frequência como um dispositivo que poupa trabalho. O estudo de caso prático de Almirabi construiu a Avaliação de Leitura Motivacional Mediada por IA em torno de seis questionários de múltipla escolha com 53 universitários falantes de árabe como L1 e aprendizes de inglês como língua estrangeira, passando de uma passagem de livro didático para passagens geradas por IA, da entrega on-line sem supervisão para o papel com vigilância ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). As pontuações subiram de 69.4% no questionário do livro didático para uma média de ciclo de 76.5%, com o agregado de IA 4.2 pontos acima do questionário do livro didático quando os questionários sem supervisão foram excluídos. O autor é explícito que a fonte da passagem, a entrega, a vigilância e a sequência não foram isoladas e que a [[motivation|motivação]] nunca foi medida, de modo que os dados são compatíveis com um benefício motivacional, e não evidência dele.
+A avaliação da leitura é onde a IA aparece com mais frequência como um dispositivo que poupa trabalho. O estudo de caso prático de Almirabi construiu a Avaliação de Leitura Motivacional Mediada por IA em torno de seis questionários de múltipla escolha com 53 [[undergraduate-education|universitários]] falantes de árabe como L1 e aprendizes de inglês como língua estrangeira, passando de uma passagem de livro didático para passagens geradas por IA, da entrega on-line sem supervisão para o papel com vigilância ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). As pontuações subiram de 69.4% no questionário do livro didático para uma média de ciclo de 76.5%, com o agregado de IA 4.2 pontos acima do questionário do livro didático quando os questionários sem supervisão foram excluídos. O autor é explícito que a fonte da passagem, a entrega, a vigilância e a sequência não foram isoladas e que a [[motivation|motivação]] nunca foi medida, de modo que os dados são compatíveis com um benefício motivacional, e não evidência dele.
 
 Um segundo estudo caminha na direção oposta, tratando o feedback de IA como um processo centrado no estudante, e não como uma conveniência de pontuação. Em um quase-experimento de dois meses com 200 alunos do sétimo ano em Shenzhen, o [[feedback|retroalimentação]] apoiado pelo ChatGPT sobre leitura em chinês produziu um ganho de 30.40 pontos em uma medida de feedback e de 17.95 em orientação ao feedback, contra declínios na turma com feedback convencional ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). O mecanismo alegado é a [[feedback-literacy|letramento em feedback]], não a compreensão, e a questão de [[assessment|avaliação]] — se as pontuações significam a mesma coisa entre condições — fica em aberto.
 
@@ -88,11 +88,15 @@ Para aprendizes com dislexia, uma revisão guiada por [[meta-analysis-systematic
 
 ## O que a evidência mostra e não mostra
 
-A vertente é rica em medição e pobre em desfechos. Há instrumentos validados (AIR), modelos de dificuldade validados (CLARA, Bird) e um conjunto crescente de ferramentas de geração e simplificação. Há muito poucos estudos controlados que liguem uma intervenção de leitura a ganhos de compreensão, e vários dos estudos de avaliação confundem a fonte da passagem com a entrega ou a vigilância. Os tamanhos de amostra são pequenos: 53 estudantes no caso de avaliação de leitura, 24 no estudo de leituras sob medida, 200 alunos do sétimo ano no maior quase-experimento. A base de conhecimento deve ser lida como documentando um espaço de design, não um efeito estabelecido.
+A vertente é rica em medição e pobre em desfechos. Há instrumentos validados (AIR), modelos de dificuldade validados (CLARA, Bird) e um conjunto crescente de ferramentas de geração e simplificação. Há muito poucos estudos controlados que liguem uma intervenção de leitura a ganhos de compreensão, e vários dos estudos de avaliação confundem a fonte da passagem com a entrega ou a vigilância. Os tamanhos de amostra são pequenos: 53 estudantes no caso de avaliação de leitura, 24 no estudo de leituras sob medida, 200 alunos do sétimo ano no maior quase-experimento fora da avaliação de 2026 na Irlanda do Norte. A base de conhecimento deve ser lida como documentando um espaço de design, não um efeito estabelecido.
 
 A fluência nos anos iniciais do fundamental é a exceção até agora: em uma escola, estudantes do 1º e do 2º ano que registraram pelo menos 10 minutos por semana durante 6 semanas superaram os colegas de baixa dosagem (g = 0.56), um contraste de dosagem, e não um ensaio ([[burns-ai-tutor-reading-growth-2026|Burns e Morton (2026)]]).
 
+O maior teste de um tutor de leitura com IA até agora é uma relação dose-resposta, não um ensaio. Na Irlanda do Norte, 5.004 alunos dos anos P3, P5, P7 e Year 8 usaram o Amira Learning em 114 escolas. A melhora na medida de leitura da própria plataforma subiu de um tamanho de efeito de 0.06 abaixo de 10 minutos por semana para 0.45 a partir de 30 minutos ou mais. Uma comparação emparelhada de 778 pares situou a diferença do estrato superior em 0.25. Apenas 7.03% dos alunos atingiram a dose pretendida, e todas as medidas vieram de dentro da plataforma, de modo que a curva descreve a prática nas tarefas do Amira tanto quanto o crescimento da leitura ([[afonso-reading-with-ai-northern-ireland-2026|Afonso e Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes e colegas (2026)]] testaram se um chatbot ajuda leitores em um experimento pré-registrado com 344 estudantes do Year 10 em sete escolas secundárias inglesas. Cada estudante leu duas passagens de história com um LLM, com anotações, ou com ambos; três dias depois, as anotações sozinhas superaram o LLM em retenção literal (d = 0.44), compreensão (d = 0.38) e recordação livre (d = 0.21). LLM + Anotações recuperou parte do terreno nas duas primeiras, mas não na recordação livre (beta = -0.08, p = .854). Os estudantes avaliaram o LLM como mais fácil, mais útil e mais agradável, enquanto pontuavam menos, e 25.63% dos que estavam na condição combinada copiaram mais de 70% de seu texto para as próprias anotações.
+
+**A alfabetização inicial é um problema de design diferente.** Um guia Fab AI de 2026 argumenta que um tutor de leitura com IA precisa conhecer o mapeamento som–símbolo da língua-alvo, introduzir os sons em uma sequência validada e fornecer texto decodificável — capacidades que as ferramentas gerais de leitura e os benchmarks existentes de tutoria com IA em grande parte não testam ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo e Davidson, 2026]]).
 
 ## Ideias equivocadas comuns
 

@@ -8,9 +8,9 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 audience: [learners]
 level: [special education]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 translation_of: "concepts/universal-design-for-learning"
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -48,10 +48,13 @@ UDL bertumpu pada wawasan bahwa keragaman pembelajar adalah norma, bukan pengecu
 - **Beragam sarana keterlibatan** — "mengapa" belajar: cara yang bervariasi untuk memotivasi dan mempertahankan minat, menghubungkan dengan relevansi, dan mendukung [[self-regulated-learning|regulasi diri]].
 - **Beragam sarana representasi** — "apa" belajar: menyajikan informasi dalam format yang bervariasi (teks, audio, visual, interaktif) agar semua pembelajar dapat mempersepsi dan memahaminya.
 - **Beragam sarana tindakan dan ekspresi** — "bagaimana" belajar: menawarkan cara yang bervariasi bagi pembelajar untuk menunjukkan apa yang mereka ketahui (menulis, berbicara, membangun, menampilkan).
+- **Ketiga sarana itu tidak terwujud pada laju yang sama, dan yang paling kurang terwujud adalah yang paling sulit dinilai.** Enam penilai menilai program pascasekolah dua tahun bagi siswa penyandang disabilitas intelektual terhadap 26 indikator yang diadaptasi dari Pedoman UDL. Representasi rata-rata 4.50 dari 5 indikator yang terpenuhi sepenuhnya (90.0 persen), berbanding 6.50 dari 11 untuk tindakan dan ekspresi (59.1 persen), dengan 19.7 persen penilaian ditandai dan kesepakatan terkoreksi kebetulan turun ke .38 dari .78 ([[marino-udl-alignment-intellectual-disability-2026|Marino dkk., 2026]]). Indikator dengan nilai terendah adalah penetapan tujuan oleh siswa, pemantauan kemajuan diri, dan pemudaran dukungan. Penilaian itu mengukur keselarasan alih-alih efek, dan keenam penilai adalah orang dalam program, tiga di antaranya rekan penulis.
 
 ### UDL di era AI
 
 [[generative-ai|AI generatif]] menciptakan peluang baru dan risiko baru bagi UDL. AI dapat mempersonalisasi representasi dan menyediakan jalur alternatif, mendukung [[personalized-learning|pembelajaran yang dipersonalisasi]] dan aksesibilitas. Tetapi AI juga dapat menyandikan bias, mengasumsikan gaya komunikasi dominan, dan — jika mengurangi agensi pembelajar — melemahkan prinsip keterlibatan. [[research-methods-aied|Penelitian]] tentang [[ai-misuse-learning-harm|penyalahgunaan AI]] dan keadilan menunjukkan bahwa alat AI harus dirancang dengan prinsip inklusif atau ia akan mengulang kembali celah [[equity-in-ai-education|keadilan]]. UDL karena itu membimbing bagaimana AI diterapkan sekaligus bagaimana literasi AI dan penilaian dirancang agar adil di seluruh keragaman pembelajar.
+
+**Waktu adalah sifat aksesibilitas, bukan detail penyampaian.** Empat calon guru menempatkan agen Gemini pada [[educational-robotics|robot Raspberry Pi 5]] untuk latihan bahasa Inggris dengan pembelajar lambat dan menemukan bahwa pelambatan menentukan partisipasi sebelum konten: respons yang terlalu cepat, atau pertanyaan lanjutan yang ditembakkan segera, mengakhiri percakapan. Mereka juga menjalankan UDL di dalam kerangka yang disediakan alih-alih menemukannya, bekerja dari referensi system prompt berorientasi UDL yang mencakup kosakata sederhana, respons pendek, pengulangan, umpan balik yang mendorong, dan opsi suara, yang mendukung klaim adaptasi kontekstual alih-alih desain mandiri ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee dan Kim, 2026]]).
 
 Keadilan sejak desain adalah satu cara konkret untuk mengoperasionalkan sikap ini. Wenzel, Geiger, dan Liening (2026) membumikan kerangka CAIS-GBL mereka untuk [[conversational-ai|agen percakapan]] AI dalam [[simulation|permainan simulasi]] bisnis pada pendekatan **keadilan sejak desain** yang eksplisit dan selaras dengan desain universal untuk pembelajaran, dengan menurunkan metakebutuhan yang mencakup keterlibatan kognitif, [[motivation|motivasional]], [[affective-computing|afektif]], dan [[sociocultural-learning|sosio-kultural]]. Prinsip dan fitur desain mereka bertujuan menangani perbedaan individual pembelajar dalam kekuatan, tantangan, dan minat — penerapan konkret prinsip UDL pada desain [[game-based-learning|pembelajaran berbasis permainan]] yang adaptif dan didukung AI.
 Sebuah alat dapat melayani ketiga prinsip UDL dan tetap menyempitkan apa yang diputuskan dosen. [[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi (2026)]] berargumen bahwa memetakan alat ke prinsip UDL perlu tetapi tidak cukup karena alasan itu, dan mengusulkan audit deprofesionalisasi tahunan serta register ketergantungan vendor di antara pemeriksaannya.
@@ -69,7 +72,7 @@ UDL mengubah "perbaiki pembelajar" menjadi "perbaiki desain". Bagi instruktur da
 **Keterlibatan — tawarkan berbagai cara untuk memicu dan mempertahankan motivasi.**
 - Biarkan pembelajar memilih cara mereka terlibat: berbasis masalah, berbasis permainan, diskusi, atau mandiri sesuai tempo.
 - Gunakan AI untuk memunculkan relevansi — contoh yang dipersonalisasi, koneksi dunia nyata, atau pilihan topik — alih-alih satu tugas generik.
-- *Contoh:* Sebuah mata kuliah memakai AI untuk menghasilkan beragam contoh terkerjakan yang terkait dengan minat pembelajar berbeda (bisnis, kesehatan, seni), sehingga siswa dapat memilih konteks yang memotivasi mereka.
+- *Contoh:* Sebuah mata kuliah memakai AI untuk menghasilkan beragam [[worked-examples|contoh terkerjakan]] yang terkait dengan minat pembelajar berbeda (bisnis, kesehatan, seni), sehingga siswa dapat memilih konteks yang memotivasi mereka.
 
 **Representasi — sajikan informasi dalam berbagai format.**
 - Tawarkan konten yang sama sebagai teks, audio, video, dan interaktif — AI dapat menghasilkan takarir, transkrip, ringkasan, dan penjelasan alternatif pada tingkat baca berbeda secara otomatis.

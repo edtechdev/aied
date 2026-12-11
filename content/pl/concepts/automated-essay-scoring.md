@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessment, language-learning, educational-measurement, k-12, prompt-engineering, writing-education, ai-literacy, assessment-validity]
 connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026]
 translation_of: concepts/automated-essay-scoring
-source_updated: '2026-11-22T11:45:00-05:00'
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:38:20-05:00'
-updated: '2026-12-01T17:38:20-05:00'
+updated: "2026-12-10T21:37:20-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -90,6 +90,10 @@ AES leży na przecięciu [[automated-assessment|automatycznego oceniania]], [[wr
 Systemy otwarte też są częścią tego obrazu: AiAWE ocenia eseje argumentacyjne za pomocą Gemma-3-27B-it z adaptacją LoRA, osiągając QWK 0.828 i zgodność w granicach ±0.5 od oceny ludzkiej na 90.56% z 360 esejów ewaluacyjnych — i raportuje, że skala modelu nie przewidywała rzetelnie wyników końcowych przy adaptacji LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **„Promptowany model, który zgadza się najlepiej, jest najsilniejszym oceniającym esejów."** Na ASAP 2.0 opublikowana zgodność między dwoma ekspertami wynosi **κ 0.745**, i żaden z promptowanych modeli nie osiągnął jej w punkcie szacunkowym: 22 modele wahały się od **0.155** do **0.727**, a dla **18** cały przedział leżał poniżej. Dostrojony oceniający DeBERTa osiągnął **0.809**, a reguła licząca tylko długość eseju **0.636**, powyżej **16 z 22** modeli, choć każdy model zachowywał zgodność ponad długością. [[porcaro-ai-grading-benchmark-2026|Baseline, który trzeba pobić, to wytrenowany oceniający, a nie model z drogi]].
+
+## Najnowsze dowody
+
+Badanie pomiarowe z 2026 roku wprowadziło Microsoft Copilot jako oceniającego obok dziesięciu ludzi w 100 esejach rozumowania etycznego. Surowość Copilota (+0.73 logitów) mieściła się w ludzkim zakresie, a jego skala ocen była uporządkowana, ale dokładna zgodność z parami ludzkich oceniających załamała się na kryteriach analitycznych (B = .15, C = .19, D = .28), nawet gdy na tych kryteriach rosła alfa Cronbacha (np. .85 do .90). Podział na poziomie kryteriów wspiera użycie uzupełniające dla ustrukturyzowanych wymiarów rubryki i ludzki osąd dla wymiarów interpretacyjnych. Zob. [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Częste błędne wyobrażenia
 

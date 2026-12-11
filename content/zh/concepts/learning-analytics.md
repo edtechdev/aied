@@ -1,7 +1,7 @@
 ---
 title: 学习分析
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-10T17:44:29-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -111,6 +111,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - 为反馈而收集的痕迹与为成绩而收集的痕迹是两种不同的行为：一旦学习者知道某条记录可能被评价，他们就会管理它所显示的内容，因此日志度量的既是学习的呈现，也是学习本身（[[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura，2026]]）。
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins 与 Lindín Soriano（2026）]]发现，相较于把同样的信息用于自己的决定，学生更期望教职人员与机构对有风险的分析采取行动——这指向一种期望落差：这类分析被呈现为自我调节的支持。
+
+- **面向家庭的分析是一个独立的利益相关方问题。** 与 16 名中学生和 10 位照护者的设计工作坊与访谈发现，掌握度进度条若不能与一个具体的支持决定挂钩，就几乎无法为照护者提供指引；而学生希望对何时启动照护者的参与拥有控制权（[[borchers-family-learning-analytics-homework-2026|Borchers 等，2026]]）。因此同一个进度信号对一位家庭成员支持的是监测，对另一位支持的是目标修订——这是一个可行动性问题，而不是可视化问题。
 
 ## 方法与网络分析
 

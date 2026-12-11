@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T23:18:00-05:00"
 connected_concepts: [remote-proctoring, assessment, formative-assessment, authentic-assessment, automated-assessment, assessment-validity, academic-integrity, ai-ed-evaluation, higher-ed, k-12]
 connected_articles: [llm-grading-assistants-public-health-2026, academic-dishonesty-automated-proctoring-ai-2026, automated-online-exam-proctoring-decade-review-2026, fenton-oral-exams-ai-authentic-assessment-2025, stromberg-generative-ai-learning-penalty-secondary-2026, chirikov-ai-grade-inflation-2026, generative-ai-reduced-study-time-math, generative-ai-guardrails-harm-learning, assessing-quality-ai-generated-exams-field-2025, llms-do-not-grade-essays-like-humans-2026, llm-automated-assessment-student-self-explanations, cong-confidence-asag-2026, psyscore-essay-scoring-zpd-feedback, socratic-tests-conversational-assessment, code-review-genai-cs1, responsible-assessment-ai-era-stanford-2026, test-driven-ai-assisted-learning, genai-oop-programming-assessments-2026, brcic-effortless-trap-productive-struggle-2026, ai-vs-human-assessment-efl-tpck-2026, roe-assessment-twins-2026, ai-grading-handwritten-physics-2026, mesny-innovative-assessment-grading-management-2026, cvengros-grading-handwritten-chemistry-ai-2026, vogt-ai-mcq-recognition-medical-assessment-2026]
 ---
@@ -63,10 +63,15 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 من الموضوعات المحورية في قاعدة المعارف أن **صيغة التقويم الختامي هي التي تحدّد مقاومته للذكاء الاصطناعي** — فكل ما تطلّبت المهمة أداءً حيًّا حضوريًا يُسبر على المستوى الفردي، صار على الطلاب أصعبَ أن يُحلّوا الذكاء الاصطناعي محلّ تعلّمهم.
 
+قولبة الانتقال سمةٌ في الإجابة لا في صعوبة المفردة. فالمفردة التي يجيب عنها النموذج وحده مشكلة للطالب الذي يستشيرها؛ أما المفردة التي يمكن نشر إجابتها على قناة الفصل فمشكلة لكل المسجّلين، لأن ما ينتشر هو الإجابة لا النموذج، وهذا يحوّل اختصار طالب واحد إلى مشكلة [[academic-integrity|نزاهة]] للفصل. ويرى Wood أن مشاركًا أو اثنين ينشران في [[social-norms-ai-use|خادم محادثة]] مقرر يكفيان لتحديد سقف الفصل، وأن النموذج المجاني كان قد تجاوز مفرداته في PHIL 007 بدرجة C- إلى C+ ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
+الامتحان مغلق الكتاب يزيل المساعد من الجلسة لا من الإعداد. ففي مقرر مناعة في السنة الثالثة، شُجّع فوج واحد على العمل على أسئلة مراجعة مهيكلة مع Copilot قبل امتحان مغلق الكتاب يمثّل 20% من العلامة النهائية؛ فكان متوسط الاختبار الثاني 14.31 من 20 دون التشجيع و14.60 معه، دون فرق دال. ولأنه لم يكن هناك مساعد على الطاولة، فالمقارنة تتعلق بالمراجعة لا بالاستبدال، والعلامة تصدّق على أداء غير مساند في تلك الجلسة دون أن تُظهر كيف أُنتج التعلّم وراءه ([[assessment-validity|صلاحية التقويم]]) ([[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]).
+
 إن الصيغ الختاميّة المقاومة للذكاء الاصطناعي تدافع عن الدرجة بدل أن تعيد التفكير فيها: فالامتحانات الخاضعة للمراقبة والامتحانات الشفهية تُثبّت القيم والممارسات القائمة، ومن ثمّ يقف الإصلاح عند كشف الدرجات بدل أن يبلغ ماذا تمثّل الدرجة ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
 - **[[oral-assessment|الامتحانات]] والتقاويم الشفهية.** يجادل [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]] بأن الامتحان الشفهي صيغة ختامية منخفضة التقنية ومقاومة للذكاء الاصطناعي بحكم طبيعتها: فحواره التفاعلي في الوقت الحقيقي يختبر الفهم و[[critical-thinking|التفكير النقدي]] والاستدلال لا الحفظ، ويمنع الطلاب من استخدام الذكاء الاصطناعي لتوليد الأجوبة وحفظها، ويعكس الممارسة المهنية. و[[socratic-tests-conversational-assessment|الاختبارات السقراطية]] و[[code-review-genai-cs1|مقابلات مراجعة الشيفرة]] تُوسّع هذا إلى تقويم ختامي ديناميكي ومحادثاتي وقائم على المقابلات.
 - **المقاييس مغلقة الكتاب والخاضعة للمراقبة وغير المساندة.** يُظهر [[generative-ai-reduced-study-time-math|الدليل]] و[[stromberg-generative-ai-learning-penalty-secondary-2026|بيانات ميدانية واسعة النطاق]] أن الامتحانات مغلقة الكتاب والخاضعة للمراقبة — لا الواجبات المنزلية المُتضخَّمة أو الأعمال المأخوذة إلى البيت — هي الإشارة الموثوقة إلى التعلّم الفعلي حين يستخدم الطلاب الذكاء الاصطناعي. وتُدمج أُطر [[responsible-assessment-ai-era-stanford-2026|التقويم المسؤول]] هذه المقاييس غير المساندة داخل إعادة تصميم يدفعها مفهوم الصلاحية. وحيث تبقى الامتحانات على الإنترنت، يتولّى [[remote-proctoring|المراقبة عن بعد]] هذا الدور، وتجد المراجعتان الخاصتان بالمراقبة الآلية في المجموعة النصية مخاوف تتعلّق بالخصوصية و[[bias-mitigation|الإنصاف]] إلى جانب مكاسب الكشف ([[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra, 2026]]، [[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]).
+- **جُرّب الممتحن الحواري أيضًا في الدور الختامي، وتشغيله ليس اختبارًا له.** فالبوت نفسه المرتكز على المقرر الذي أدار حوارات التدريب خاض اختبارًا تجريبيًا من خمسة عشر سؤالًا مستمدًا من سلّم التقدير بعد إزالة مفردات الامتحان، خاضه ستة طلاب فقط بعد الامتحان الرسمي، بلا نتيجة مترتبة وبمكافأة قسيمة بقيمة 50 يورو بصرف النظر عن الأداء. وارتبطت الدرجات المُصحَّحة بشريًا من تلك الجلسة بالامتحان عند ρ = −0.14 — وهو صفر لا تستطيع ست حالات تمييزه عن ارتباط معتدل في أي اتجاه. فذلك جدوى واتفاق ترتيب عند مخاطرة صفرية، لا درجة رسمية ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]).
 - **زاوج مهمةً هشّةً بتوأم مؤكِّد.** يُبقي [[roe-assessment-twins-2026|Roe وPerkins وGiray (2026)]] مهمةً هشّةً أمام الذكاء الاصطناعي التوليدي لقيمتها التعلّمية، لكنهم يزاوجونها بمهمة ثانية تقيس المنجَزات ذاتها، مما يجعل العلامة مترابطةً من خلال عتبة تأكيدية أو ترجيح بحيث يُقرّ التوأم النتيجة.
 
 ## التقويم الختامي عالي المخاطر والموحّد
@@ -84,7 +89,7 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 - **التصحيح الآلي يحتاج فحصًا قياسيًا نفسيًا:** فاستخدام نماذج اللغة الكبيرة لتصحيح امتحانات عالية المخاطر يقتضي تقييم الموثوقية والإنصاف والصلاحية، لا الدقّة وحدها.
 - وخطأ التصحيح معتمدٌ على الدرجة أيضًا: فعبر 32 تسليم امتحان في الصحة العامة، تجنّبت نماذج اللغة الكبيرة طرفَي السُلّم — فلم تظهر درجة E أو F في الوضع السريع — بينما طابق النموذج الأفضل درجة الإنسان طابقًا تامًا في 50.0% وفي نطاق ±1 درجة في 90.6% ([[llm-grading-assistants-public-health-2026|Brevik وآخرون (2026)]]).
 - **يستطيع الذكاء الاصطناعي توليد الامتحانات أيضًا:** فتوليد الامتحانات والمهام بمساعدة الذكاء الاصطناعي تطبيقٌ تصميمي ختامي ناشئ يحتاج هو نفسه إلى تقييم الجودة.
-- **أعِد النظر في غرض التصحيح، لا في الصيغة فحسب.** ينتقد [[mesny-innovative-assessment-grading-management-2026|Mesny وRoberge-Maltais وGaly (2026)]] التصحيح التقليدي الختامي المرجعي-المعياري لتشجيعه تعلّمًا سطحيًا ومجزّأ، ولمنحه الطلاب تحكّمًا أو شفافيةً ضئيلة، ولإضراره بـ[[motivation|الدافع]] الذاتي، ولتغذيته الإجهاد و[[well-being|القلق]]، ولإدامته اللامساواة بينما هو يُقيّم الحفظ في معظمه لا التطبيق في العالم الواقعي. ويضعون إعادة التقويم، و[[mastery-learning|التصحيح القائم على المعايير]]، و«إلغاء الدرجات» (ungrading) بوصفها ابتكارات مركّزة على التصحيح يمكنها تليين الممارسة المثقلة بالتقويم الختامي، مع الاعتراف بأنها تبقى هامشية في [[business-education|تعليم الإدارة]] بسبب حواجز معيارية — التصحيح على منحنى، والإشارة الخارجية (الترتيبات، والتدريب العملي، والاعتماد الأكاديمي)، والعقلية الأداتية للطلاب — ويوصون بتجريب تدريجي بدعم مؤسسي.
+- **أعِد النظر في غرض التصحيح، لا في الصيغة فحسب.** ينتقد [[mesny-innovative-assessment-grading-management-2026|Mesny وRoberge-Maltais وGaly (2026)]] التصحيح التقليدي الختامي المرجعي-المعياري لتشجيعه تعلّمًا سطحيًا ومجزّأ، ولمنحه الطلاب تحكّمًا أو شفافيةً ضئيلة، ولإضراره بـ[[motivation|الدافع]] الذاتي، ولتغذيته الإجهاد و[[well-being|القلق]]، ولإدامته اللامساواة بينما هو يُقيّم الحفظ في معظمه لا التطبيق في العالم الواقعي. ويضعون إعادة التقويم، و[[mastery-learning|التصحيح القائم على المعايير]]، و«إلغاء الدرجات» (ungrading) بوصفها ابتكارات مركّزة على التصحيح يمكنها تليين الممارسة المثقلة بالتقويم الختامي، مع الاعتراف بأنها تبقى هامشية في [[business-education|تعليم الإدارة]] بسبب حواجز معيارية — التصحيح على منحنى، والإشارة الخارجية (الترتيبات، والتدريب العملي، والاعتماد الأكاديمي)، و[[mindset|العقلية]] الأداتية للطلاب — ويوصون بتجريب تدريجي بدعم مؤسسي.
 
 ## المفاهيم الخاطئة الشائعة
 

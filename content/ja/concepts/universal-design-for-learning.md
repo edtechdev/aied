@@ -8,8 +8,8 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 audience: [learners]
 level: [special education]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
-source_updated: "2026-11-20T09:20:00-05:00"
+updated: "2026-12-10T20:51:44-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_of: concepts/universal-design-for-learning
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -49,10 +49,13 @@ UDLは、学習者の多様性が例外ではなく規範であるという洞�
 - **関与の複数の手段** — 学びの「なぜ」。興味を喚起し維持する多様な方法、関連性への接続、[[self-regulated-learning|自己調整学習]]の支援。
 - **表現の複数の手段** — 学びの「何を」。情報を多様な形式（テキスト、音声、視覚、インタラクティブ）で提示し、すべての学習者が知覚し理解できるようにします。
 - **行為・表出の複数の手段** — 学びの「どのように」。学習者が知っていることを示す多様な方法（書く、話す、作る、演じる）を提供します。
+- **三つの手段は同じ割合で実現されるわけではなく、最も実現されていない手段が最も判定しにくい。** 6名の評価者が、知的障害のある学生のための2年間の高等教育プログラムを、UDLガイドラインを改変した26の指標に照らして評定しました。表現は5指標のうち平均4.50が完全に満たされ（90.0%）、行為・表出は11指標のうち6.50（59.1%）で、評定の19.7%がフラグ付けされ、偶然を補正した一致度は.78から.38へ下がりました（[[marino-udl-alignment-intellectual-disability-2026|Marino 他（2026年）]]）。最も評定の低かった指標は、学生主導の目標設定、進捗の自己モニタリング、支援のフェードアウトでした。これらの評定は効果ではなく整合性を測るものであり、6名の評価者は全員プログラムの内部関係者で、うち3名は共著者でした。
 
 ### AI時代のUDL
 
 [[generative-ai|生成的AI]]はUDLに新しい機会と新しいリスクをもたらします。AIは表現をパーソナライズし代替経路を提供することで、[[personalized-learning|パーソナライズ学習]]とアクセシビリティを支援できます。しかし、偏見を符号化し、支配的なコミュニケーションスタイルを前提とし、学習者の主体性を損なえば関与の原則を損ないます。[[ai-misuse-learning-harm|AIの悪用と学習への害]]と公平性に関する[[research-methods-aied|研究]]は、AIツールはインクルーシブな原則で設計されなければ[[equity-in-ai-education|AI教育における公平性]]の格差を再生産すると示しています。したがってUDLは、AIの展開の仕方と、AIリテラシーと評価が学習者の多様性を横断して公正に設計される仕方の両方を導きます。
+
+**タイミングは配信の細部ではなく、アクセシビリティの特性です。** 4名の教職課程の学生が、学びの遅い学習者との英語練習のためにGeminiエージェントを[[educational-robotics|Raspberry Pi 5のロボット]]に載せ、ペース配分が内容よりも先に参加を決めることを見出しました。応答が速すぎたり、フォローアップを即座に発火させたりすると、やり取りは終わってしまいます。彼らはまた、UDLを自分で発明するのではなく与えられた枠組みの中で実践しており、簡単な語彙、短い応答、繰り返し、励ましのフィードバック、音声オプションを扱うUDL指向のシステムプロンプトの参照資料に基づいていました。これは独立した設計ではなく、文脈に応じた適応という主張を支えるものです（[[lee-kim-vibe-coding-agents-educational-robot-2026|LeeとKim（2026年）]]）。
 
 デザインによる公平性は、この姿勢を具体化する一つの方法です。Wenzel、Geiger、Liening（2026）は、ビジネス[[simulation|シミュレーション]]ゲームにおけるAI[[conversational-ai|会話エージェント]]のためのCAIS-GBLフレームワークを、学びのユニバーサルデザインと整合した明示的な**デザインによる公平性**アプローチに基づかせ、認知的・[[motivation|動機的]]・[[affective-computing|感情的]]・[[sociocultural-learning|社会文化的]]な関与にまたがるメタ要求を導き出しています。彼らのデザイン原則と機能は、強み・課題・関心における個人の学習者の差異に対処することを目指しており——適応的でAI支援された[[game-based-learning|ゲームベース学習]]のデザインへのUDL原則の具体的応用です。
 ツールがUDLの三原則すべてに仕えながら、教員が決めることを狭めることはあります。[[alenezi-ai-universal-design-learning-kuwait-2026|Alenezi（2026年）]]は、ツールをUDLの原則に対応づけることはその理由で必要だが十分ではないと論じ、その検査の一つとして年次の脱専門職化監査とベンダー依存の登録簿を提案しています。
@@ -70,7 +73,7 @@ UDLは「学習者を直す」を「デザインを直す」に変えます。AI
 **関与——動機づけを喚起し維持する複数の方法を提供する。**
 - 学習者がどう関わるかを選べるようにする：問題基盤型、ゲーム基盤型、議論、自己ペースの選択肢。
 - AIを使って関連性を顕在化させる——パーソナライズされた例、現実世界との接続、話題の選択——単一の汎用課題ではなく。
-- *例：* あるコースはAIを使って学習者の関心（ビジネス、健康、芸術）に結びついた多様な具体例を生成し、学生が自分を動機づける文脈を選べるようにしています。
+- *例：* あるコースはAIを使って学習者の関心（ビジネス、健康、芸術）に結びついた多様な[[worked-examples|例題]]を生成し、学生が自分を動機づける文脈を選べるようにしています。
 
 **表現——情報を複数の形式で提示する。**
 - 同じ内容をテキスト、音声、動画、インタラクティブとして提供する——AIはキャプション、文字起こし、要約、異なる読解レベルでの代替説明を自動生成できます。

@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:20:06-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -67,6 +67,8 @@ La terza è la capacità. In un'indagine su 412 bibliotecari accademici di 38 is
 
 Le domande fondative dell'alfabetizzazione mediatica presupponevano un creatore con uno scopo. I deepfake, il clonaggio vocale e i bot automatizzati infrangono quell'assunto in tre modi: l'artefatto può non avere un autore umano, il pubblico può essere sintetico, e l'intenzione può essere l'ottimizzazione per il coinvolgimento anziché la persuasione da parte di qualcuno.
 
+Una quarta rottura è più silenziosa: la persona nell'inquadratura può non essere scelta da nessuno. Prompt privati del genere restituivano comunque un professore maschio bianco in giacca e cravatta per una richiesta generica di lezione in un seminario mediatico post-laurea, e la richiesta di uno studioso che facesse ricerca sui media restituiva un uomo asiatico. Nominare l'argomento peggiorava le cose: aggiungendo «sul femminismo», lo studioso spariva e l'immagine diventava un poster di slogan. L'alfabetizzazione mediatica ha quindi un oggetto rappresentazionale accanto alla provenienza, perché un prompt non marcato viene riempito dalla distribuzione di addestramento e la cancellazione arriva come un'immagine plausibile anziché come un rifiuto, il che colloca la lettura di quei default dentro l'[[ai-literacy|alfabetizzazione sull'IA]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **L'argomentazione personalizzata è l'attuale modello di minaccia della persuasione.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] hanno randomizzato 900 adulti statunitensi in dibattiti online di dieci minuti contro un umano o GPT-4, con o senza sei campi demografici ordinari. Il GPT-4 non personalizzato era statisticamente indistinguibile da un avversario umano, mentre il GPT-4 personalizzato ha aumentato le probabilità di accordo dopo il dibattito dell'81,2% ed era più persuasivo nel 64,4% dei casi. I partecipanti hanno identificato un avversario IA in circa tre dibattiti su quattro eppure si sono spostati ulteriormente quando credevano che l'avversario fosse un'IA, quindi l'individuazione della fonte non ha funzionato come inoculazione. La manipolazione era invisibile nella prosa: le misure di stile differivano poco tra le condizioni, collocando il vantaggio in quali argomenti venissero scelti piuttosto che in come fossero scritti.
 
 Le prove curricolari suggeriscono che le scuole non hanno recuperato. Le interviste agli esperti descrivono la [[teacher-education|formazione degli insegnanti]] come il vincolo decisivo, non la resistenza degli studenti, e sostengono una cornice di [[critical-pedagogy|pedagogia critica]] che tratta la valutazione come pratica etica e partecipativa invece che come addestramento agli strumenti. Un rapporto commissionato per i media di servizio pubblico ha rilevato che l'offerta per i 14–19 anni pende verso competenze IA funzionali e si allontana dalla valutazione critica, pur avendo esaminato più di 40 quadri e intervistato 35 esperti ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
@@ -93,7 +95,7 @@ Gli insegnanti possono trattare l'output di un rilevatore come una prova anzich�
 
 I progettisti curricolari possono mantenere la produzione nel corso. Creare media è ciò che ha reso concreta la critica negli studi qui esaminati, e generare con l'IA la sostiene solo se gli studenti esaminano le scelte che lo strumento ha fatto per loro.
 
-Valutare il costrutto come prestazione anziché come atteggiamento mette in vista il punto debole. In una prova di otto settimane di Code Craft con 28 studenti universitari thailandesi, l'alfabetizzazione digitale è salita da 1,51 a 2,82 su una [[rubrics|rubrica]] a tre punti, ma gestire l'informazione era in media 1,92 e creare informazione 2,05 contro 2,36 per comunicare e lavorare con gli altri ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij e Khlaisang, 2026]]). I punteggi più bassi sedevano sul lato produttivo del costrutto, dove un corso che si ferma a ricerca e valutazione non arriva mai.
+Valutare il costrutto come prestazione anziché come atteggiamento mette in vista il punto debole. In una prova di otto settimane di Code Craft con 28 [[undergraduate-education|studenti universitari]] thailandesi, l'alfabetizzazione digitale è salita da 1,51 a 2,82 su una [[rubrics|rubrica]] a tre punti, ma gestire l'informazione era in media 1,92 e creare informazione 2,05 contro 2,36 per comunicare e lavorare con gli altri ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij e Khlaisang, 2026]]). I punteggi più bassi sedevano sul lato produttivo del costrutto, dove un corso che si ferma a ricerca e valutazione non arriva mai.
 
 I responsabili di programma possono mettere un bibliotecario o uno specialista dei media dentro il flusso di lavoro. Il risultato didattico più forte di questa letteratura viene da un progetto in cui la consulenza umana era incorporata, non offerta dopo.
 
@@ -101,7 +103,7 @@ Chi si occupa di sviluppo dei docenti può valutare la capacità del personale p
 
 ## Limiti delle prove
 
-La maggior parte degli studi qui è piccola, autodichiarata o entrambe: 236 studenti in un'indagine, 36 bambini in un intervento, 412 bibliotecari che si autovalutano. La visibilità bibliometrica non è pratica, e gli autori scientometrici lo dicono esplicitamente. Nessuno studio nel corpus valuta un curriculum combinato di alfabetizzazione informativa e mediatica, e gli strumenti di rilevamento e fact-checking raccomandati dalla letteratura pratica sono in gran parte non misurati in queste fonti. L'affermazione che la verifica potenziata dall'IA migliori gli esiti va trattata come ipotesi di progetto finché qualcuno non la verifica contro un controllo.
+La maggior parte degli studi qui è piccola, autodichiarata o entrambe: 236 studenti in un'indagine, 36 bambini in un intervento, 412 bibliotecari che si autovalutano. La visibilità bibliometrica non è pratica, e gli autori scientometrici lo dicono esplicitamente. Nessuno studio nel corpus valuta un curriculum combinato di alfabetizzazione informativa e mediatica, e gli strumenti di rilevamento e fact-checking raccomandati dalla letteratura pratica sono in gran parte non misurati in queste fonti. L'affermazione che la verifica potenziata dall'IA migliori gli esiti va trattata come ipotesi di progetto finché qualcuno non la verifica contro un controllo. Il filone adiacente del potere e della resistenza è sviluppato nell'[[critical-ai-literacy|alfabetizzazione critica all'IA]].
 
 ## Idee sbagliate comuni
 

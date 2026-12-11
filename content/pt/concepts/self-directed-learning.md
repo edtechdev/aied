@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: "Aprendizagem autodirigida"
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-10T21:08:53-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -55,7 +55,8 @@ A pesquisa desta base de conhecimento documenta os dois lados da relação IA ge
 - **Quem aprende quer uma parceira de pensamento, não um oráculo.** Adultos entrevistados queriam que a IA provocasse reflexão e verificasse, em vez de fornecer respostas, e que os deixasse no controle do [[recommender-systems-and-learning-paths|caminho de aprendizagem]], em vez de prescrevê-lo ([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 - **Delegar a escolha do objetivo não é o mesmo que apoiá-la.** A página trata o estabelecimento do objetivo como o ato central de quem aprende, e a evidência de benchmark diz que os modelos o fazem de outra forma. Contra 175 humanos, GPT-5, Claude Sonnet 4.5 e Qwen3 32B reescolheram o objetivo anterior em 0,93, 0,93 e 0,94 das tentativas, contra 0,54 ± 0,18 das pessoas. A entropia dos objetivos foi de 0,12 a 0,20 contra 1,67 ± 0,14, e prompts de cadeia de pensamento e de persona não fecharam a lacuna. Um sistema que propõe o que aprender a seguir reproduz uma busca mais estreita do que quem aprende a quem substitui ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
-- **O uso irrefletido mina a SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao e Gu (2026)]] mostram que o **uso irrefletido de IA generativa** — adotar saídas de IA sem avaliação crítica — prejudica significativamente a SDL de graduandos tanto diretamente quanto pela erosão da [[self-efficacy|autoeficácia]] e da [[motivation|motivação]] (o modelo explicou 75,3% da variância da SDL; TUGA β = −0,42). O efeito negativo sobre a motivação foi mais forte em estudantes homens, e sobre a autoeficácia, mais forte em estudantes mulheres. Isso se conecta ao risco mais amplo de [[cognitive-offloading|dependência excessiva]] documentado nesta base de conhecimento.
+- **O uso irrefletido mina a SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao e Gu (2026)]] mostram que o **uso irrefletido de IA generativa** — adotar saídas de IA sem avaliação crítica — prejudica significativamente a SDL de [[undergraduate-education|graduandos]] tanto diretamente quanto pela erosão da [[self-efficacy|autoeficácia]] e da [[motivation|motivação]] (o modelo explicou 75,3% da variância da SDL; TUGA β = −0,42). O efeito negativo sobre a motivação foi mais forte em estudantes homens, e sobre a autoeficácia, mais forte em estudantes mulheres. Isso se conecta ao risco mais amplo de [[cognitive-offloading|dependência excessiva]] documentado nesta base de conhecimento.
+- **A diferença de custo entre responder e verificar é proposta como o mecanismo por trás dessa deriva.** Wang (2026) argumenta que uma interface torna a aquisição de respostas quase gratuita enquanto a verificação permanece caro, e nomeia essa diferença de assimetria de custo de interação — tempo, operações e esforço subjetivo comparados dentro da mesma tarefa ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). O artigo é uma revisão narrativa de 31 fontes, sem dados próprios, e propõe três proposições falsificáveis: um custo esperado de verificação mais alto eleva a adoção não verificada, a busca de fontes embutida na interface melhora o desempenho posterior sem IA, e as regras de avaliação moderam a escolha. Sua consequência é que a erosão está na interface e nas regras de nota, e não apenas na disposição de quem aprende a verificar.
 
 - **Uso sem orientação em escala populacional.** Em 4.062 estudantes de 136 escolas secundárias alemãs, o uso de IA generativa orientado à conclusão de tarefas e o orientado à aprendizagem cresceram ao longo de um ano letivo (d = 0,35 e 0,33), com apenas 5% dos estudantes nunca usando as ferramentas; o desempenho prévio mais baixo predisse mais uso subsequente em todas as seis disciplinas, mas nenhuma das formas de uso predisse o desempenho posterior ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
 

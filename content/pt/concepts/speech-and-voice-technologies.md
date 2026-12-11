@@ -1,7 +1,7 @@
 ---
 title: "Tecnologias de fala e voz"
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## Questões para considerar
 
-- O feedback de ASR ajuda quem aprende mais forte mais que quem é mais fraco: em um levantamento com 325 graduandos chineses, o retorno do comportamento reflexivo e da motivação foi fraco e não significativo em proficiência baixa, e cresceu acentuadamente em níveis médio e alto. Se uma ferramenta eleva a média ao mesmo tempo em que amplia a lacuna, isso é sucesso?
+- O feedback de ASR ajuda quem aprende mais forte mais que quem é mais fraco: em um levantamento com 325 [[undergraduate-education|graduandos]] chineses, o retorno do comportamento reflexivo e da motivação foi fraco e não significativo em proficiência baixa, e cresceu acentuadamente em níveis médio e alto. Se uma ferramenta eleva a média ao mesmo tempo em que amplia a lacuna, isso é sucesso?
 - A narração por TTS igualou a voz do próprio instrutor em compreensão, concentração e avaliação geral — mas o TTS em formato de diálogo superou o TTS de falante único em compreensão e engajamento cognitivo, ao mesmo tempo em que soava *menos natural*. Qual você escolheria para uma primeira apresentação de um conceito, e qual para uma explicação densa de procedimento?
 - Dois achados contrariam a intuição: estudantes que liam mais intensamente a saída da IA durante tarefas de interpretação tinham a fluência de entrega mais fraca, e quem aprende que respondeu em duas palavras foi marcado como correto, enquanto uma resposta falada mais completa foi sinalizada. Quanto uma interface de voz mede fluência verbal em vez de compreensão?
 - Um agente de voz com sotaque britânico foi tratado como ferramenta, enquanto agentes com sotaques indiano e afro-americano foram antropomorfizados e tratados como pares em trabalho de [[group-work|grupo]] no [[k-12|K-12]]. Se o sotaque muda a forma como quem aprende se relaciona com um agente, quem deveria decidir com qual voz um produto educacional chega ao mercado?

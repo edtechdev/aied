@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
 connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:17:13-05:00"
-updated: "2026-12-01T21:17:13-05:00"
+updated: "2026-12-10T22:00:20-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -52,7 +52,7 @@ Uczenie się oparte na dociekaniu koncentruje się na pytaniach stawianych przez
 
 **[[equity-in-ai-education|Równość]] i kontekst.** Ramy koncepcyjne łączą współprojektowanie z generatywną SI z [[open-education|otwartymi praktykami edukacyjnymi]], aby wspierać nauczanie STEM prowadzone przez dociekanie w kontekstach ubogich w zasoby, wykorzystując generowane przez SI, [[multilingual-learning|wielojęzyczne]], kontekstowo trafne [[simulation|symulacje]].
 
-**Porównywanie dowodów wspierane przez SI.** [[ai-information-extraction-undergraduate-thesis-2026|An i współpracownicy (2026)]] pokazują, jak system ekstrakcji informacji oparty na SI przesuwa przegląd literatury na studiach licencjackich od streszczania ku **organizacji i porównywaniu dowodów** — uczniowie przechodzą od izolowanej lektury do porównywania badań i uzasadniania opartego na dowodach, wspierając uczenie się oparte na badaniach i ukończenie pracy dyplomowej. To konkretyzuje, jak [[generative-ai|SI]] może rusztować procesy dociekania w badaniach licencjackich na kierunkach [[stem-education|STEM]].
+**Porównywanie dowodów wspierane przez SI.** [[ai-information-extraction-undergraduate-thesis-2026|An i współpracownicy (2026)]] pokazują, jak system ekstrakcji informacji oparty na SI przesuwa przegląd literatury [[undergraduate-education|na studiach licencjackich]] od streszczania ku **organizacji i porównywaniu dowodów** — uczniowie przechodzą od izolowanej lektury do porównywania badań i uzasadniania opartego na dowodach, wspierając uczenie się oparte na badaniach i ukończenie pracy dyplomowej. To konkretyzuje, jak [[generative-ai|SI]] może rusztować procesy dociekania w badaniach licencjackich na kierunkach [[stem-education|STEM]].
 
 ## Dlaczego uczenie się oparte na dociekaniu ma znaczenie dla integracji SI
 

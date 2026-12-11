@@ -1,7 +1,7 @@
 ---
 title: Відео в освіті
 created: "2026-10-13T21:33:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-10T23:46:52-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, student-engagement, video-education]
 technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimodal, personalized-learning]
@@ -9,7 +9,7 @@ audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/video-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -45,7 +45,7 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 - **Згенеровані ШІ та персоналізовані інструкційні відео.** Центральний напрям запитує, чи приймають студенти відео, створене ШІ, і як воно порівнюється зі змістом, записаним людиною. [[ai-generated-instructional-videos-computing-ed|Опитування студентів в освіті з обчислювальної техніки]] досліджують сприйняття й уподобання щодо згенерованого ШІ інструкційного відео. У великому польовому розгортанні [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] виявили, що студенти віддавали перевагу згенерованим ШІ *персоналізованим* відео над неособистими записаними людиною лекціями — уподобання, у якому ефект персоналізації переважив цінність, надану людському ведучому. [[ai-video-dual-gatekeeping-2026|Дослідження подвійного контролю]] показує, як нагляд викладача («контроль») на двох етапах створення відео ШІ дає педагогічно більш обґрунтований результат, пов’язуючи це з проєктуванням [[human-in-the-loop-ai|людина в циклі]].
 - **Адаптивна та структурована генерація відео.** [[courseblueprint-adaptive-video-generation|CourseBlueprint]] пропонує структурований конвеєр, який генерує адаптивне педагогічне відео, обґрунтоване на корпусах курсів, показуючи, що ефективність відео ШІ визначає явна педагогічна структура — а не лише [[ai-literacy|вільно володіння ШІ]]. [[bespoke-industry-personalized-lecture-videos-2026|Bespoke]] застосовує ту саму логіку в масштабі цілих лекцій: з 31 аспірантської лекції він згенерував 209 відео для аудиторій охорони здоров’я, фінансів, енергетики та універсальної аудиторії, і 25 відповідних за доменом експертів, оцінивши 92 з них, поставили 87% на середину або вище, сформульовану як «якість стандартної лекції MOOC» (в середньому 3.42 з 5), за приблизно \$0.22 вартості API на хвилину — при тому що повторюваними дефектами були голос, таймінг слайдів і розкладка.
-- **Навчальний цикл перевершує кращий рендер.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] планують кожне відео як раскадровку цілей, активації передумов, розібраних прикладів і діагностичних проб, в парі з вікториною, що уникає прикладів із відео, та відпрацюванням для кожної неправильної відповіді; 96.9% із 32 викладачів визнали цикл ефективнішим за автономне відео.
+- **Навчальний цикл перевершує кращий рендер.** [[pivot-generative-video-tutors-stem-2026|Ma et al. (2026)]] планують кожне відео як раскадровку цілей, активації передумов, [[worked-examples|розібраних прикладів]] і діагностичних проб, в парі з вікториною, що уникає прикладів із відео, та відпрацюванням для кожної неправильної відповіді; 96.9% із 32 викладачів визнали цикл ефективнішим за автономне відео.
 - **Аналітика відеонавчання та уваги.** Інструментування відео розкриває, як здобувачі залучаються. [[engagement-assessment-video|Оцінка залученості у відеонавчанні]] і [[savvy-student-attention-video-learning|SAVVY]] візуалізують увагу студентів під час навчання на основі відео, підтримуючи [[learning-analytics|аналітику навчання]], [[self-regulated-learning|саморегуляцію]] та раннє попередження про відпадання. Роботи з сегментацією (наприклад, [[adhd-video-segmentation-computing-education|часова сегментація відео]]) адаптують відео до індивідуальних відмінностей.
 - [[zhou-gaiva-human-ai-video-analysis-2026|Zhou, Kang and Nguyen (2026)]] поєднують етап транскрипції MLLM з етапом кодування текстовою LLM у GAIVA, щоб наблизити аналіз відео з аудиторії до людської надійності. Підказки з розподілом ролей дали найзбалансованіші транскрипти (точність M = 3.24, повнота M = 3.86), подвійне кодування оцінювачів досягло ICC від 0.89 до 0.99, а кодування на основі транскриптів від GPT-4o дало κ = 0.91 для скоординованої співпраці — вище за людське κ = 0.83.
 - **Нейронне прочитання кодування відео.** Реконструкції переглянутих кадрів відео за [[sensor-and-gaze-analytics|ЕЕГ]] були семантично подібнішими для правильно відповілих запитань (M = 71,43), ніж для неправильних (M = 62,30, p < .001), а систематичне часове неузгодження — реконструкції, що нагадували попередні кадри, — квантифікувалося як міра дисперсії, пов’язана з результативністю ([[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]]).
@@ -63,6 +63,8 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 ## Проєктування, етика та вимірювання
 
 Створення ефективного відео ШІ вимагає педагогічної структури та людського нагляду, і породжує окремі занепокоєння: ведущі ШІ можуть викликати дискомфорт або недовіру («зловісна долина»); генеративне відео ризикує фактичною неточністю, якої здобувачі можуть не помітити; масштабування персоналізації вимагає збирання або виведення атрибутів здобувача з відповідними занепокоєннями щодо [[privacy|приватність]], упереджень і [[governance|урядування ШІ]]; а частина здобувачів заперечує проти навчання, згенерованого ШІ, з принципових міркувань (вплив на довкілля, праця, автоматизація, [[academic-integrity|академічна доброчесність]]). Вимірювання також перебуває в русі — багато доказів спирається на заявлені уподобання та сприйняту цінність, а не на об’єктивні результати навчання, тож дані про уподобання треба читати паралельно з (часто ще очікуваними) даними результатів.
+
+Інструмент для викладачів може початися як інструмент для здобувачів і змінитися через те, хто його тестував. [[christensen-reveal-ai-educational-video-2026|Крістенсен і колеги]] ставили за мету створити рекомендаційну систему, що показує учням вибрані відео, і шість фокус-груп з освітянами, консультативна рада та два раунди прототипування змістили її до пошуку, керованого викладачем, із обговоренням цілого класу. Ті самі освітяни оцінили згенеровані системою оцінки якості нижче за судження колеги, і це той обмежувач, який успадковує будь-який дизайн рекомендацій відео: викладачеві, який відбирає кліп, треба знати, чому він пасує до уроку, а оцінка моделі цієї причини не дає.
 
 ## Утілення в практиці
 

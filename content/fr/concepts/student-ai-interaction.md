@@ -1,7 +1,7 @@
 ---
 title: "L'interaction élève-IA"
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-10T17:52:27-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -90,6 +90,8 @@ Le contexte comportemental est un signal distinct de la question elle-même : da
 La densité n'est pas le mécanisme : alterner les étudiants entre la voix et le texte a presque doublé les tours de dialogue par minute (1.34 contre 0.75) sans changer la maîtrise hebdomadaire, et les auteurs lisent les 26 secondes médianes de délibération du canal tapé avant la première frappe comme l'acte d'encodage lui-même ([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne et Dellarocas (2026)]]).
 
 Une boucle de vérification peut malgré tout rester superficielle : une analyse séquentielle à décalage d'un déploiement d'agent LLM de quatre semaines dans un cours de bases de données de premier cycle a trouvé un cycle significatif Question–Évaluation–Question, mais de fortes boucles d'auto-transition au sein d'états d'ordre inférieur, et seulement 3.92% des interactions atteignant une cognition d'ordre supérieur ([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]]).
+
+- **Le comportement de vérification suit la visibilité de l'erreur, et non la productivité de l'échange.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang et coll. (2026)]] ont mené une expérience intra-sujet dans laquelle 240 étudiants de premier cycle ont chacun accompli trois tâches face à un tuteur DeepSeek, dans des conditions exacte, subtilement fausse et manifestement fausse, produisant 720 observations au niveau des tâches. La contestation explicite de l'affirmation ciblée est passée de 10,3 à 49,6 puis 83,2 % entre les trois conditions, mais l'erreur manifeste était la moins plaisante (4,24 contre 5,35 sur une échelle de sept points) et l'erreur subtile suscitait le plus d'élaboration (33,2 contre 18,0 %). L'étude n'a mesuré ni rétention ni transfert, si bien que contester signale une réponse visiblement fausse plutôt qu'un meilleur échange.
 
 Le désengagement conversationnel a sa propre taxonomie — moqueries, abandon silencieux, mimétisme, refus de répondre, fausse réponse — et sur 246 dialogues de mathématiques au collège, seul le refus de répondre persistait au lieu de se résoudre, de sorte que le schéma dommageable est l'échec à se rétablir ([[rho-disengaged-conversational-behaviors-2026|Rho et coll. (2026)]]).
 

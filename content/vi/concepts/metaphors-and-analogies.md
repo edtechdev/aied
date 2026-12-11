@@ -1,7 +1,7 @@
 ---
 title: "Ẩn dụ và tương tự (Metaphors and Analogies)"
 created: "2026-11-30T10:13:06-05:00"
-updated: "2026-11-30T10:13:06-05:00"
+updated: "2026-12-10T23:36:16-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/metaphors-and-analogies"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [ai-literacy, critical-thinking, misconceptions, student-ai-interaction, pedagogical-agent, learning-design, educational-development, engineering-education, cs-education, cognitive-offloading, trust-calibration, equity-in-ai-education, teacher-role, explainable-ai, student-engagement, higher-ed]
 connected_articles: [roe-perkins-furze-metaphors-critical-ai-literacy-2025, student-reception-genai-analogies-computing-2026, fear-awe-genai-metaphor-workshops-2025, engineering-faculty-metaphors-ai-understanding-2026, genai-professionalization-metaphors-2026, thermomix-genai-education-analogy-2026, anvil-ai-educational-animations, ai-engineering-education-balancing-act, code-anchor-multi-view-visualization, stillman-dear-gemini-pairr-critical-ai-literacies-2026, daoism-ai-education-philosophy-2026, rodak-hire-ai-future-focused-literacy-2026]
@@ -65,7 +65,7 @@ Sinh viên cho thấy một dải tương tự. [[genai-professionalization-meta
 
 Phát hiện xuyên suốt là ẩn dụ mang tính chẩn đoán về kỳ vọng. Một sinh viên gọi một LLM là nhà tiên tri không chỉ đang dùng một từ hoa mỹ. Nhãn đó dự báo điều sinh viên sẽ làm khi mô hình sai, và điều sinh viên sẽ tin về việc kiểm chứng. Một giảng viên gọi nó là công cụ tìm kiếm không chỉ đang thiếu chính xác. Nhãn đó dự báo điều họ sẽ yêu cầu sinh viên làm với nó. Đó là lý do các chương trình [[educational-development|phát triển giáo dục]] có thể dùng việc khơi gợi ẩn dụ trước khi tái thiết kế chính sách hay đánh giá, và lý do [[engineering-education|giáo dục kỹ thuật]] và [[cs-education|giáo dục khoa học máy tính]] cần những cuộc trò chuyện [[discipline-specific-aied|đặc thù theo ngành]] thay vì một định nghĩa chung cho toàn trường.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] đẩy ẩn dụ trợ lý vào đề cương môn học: 72 sinh viên đại học thuê một trợ lý có tên, viết bản mô tả công việc và phạm vi công việc cho nó. Cách định khung đã thay đổi câu hỏi mà sinh viên đặt ra, từ việc dùng AI có được phép hay không sang việc một nhiệm vụ có nằm trong công việc mà họ đã định nghĩa hay không. Danh sách phạm vi của mọi sinh viên đều loại trừ việc sao chép-dán không khai báo và việc làm hộ bài tập, trong khi 81% thuê trợ lý cho các câu hỏi luyện tập và việc đọc soát.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] đẩy ẩn dụ trợ lý vào đề cương môn học: 72 [[undergraduate-education|sinh viên đại học]] thuê một trợ lý có tên, viết bản mô tả công việc và phạm vi công việc cho nó. Cách định khung đã thay đổi câu hỏi mà sinh viên đặt ra, từ việc dùng AI có được phép hay không sang việc một nhiệm vụ có nằm trong công việc mà họ đã định nghĩa hay không. Danh sách phạm vi của mọi sinh viên đều loại trừ việc sao chép-dán không khai báo và việc làm hộ bài tập, trong khi 81% thuê trợ lý cho các câu hỏi luyện tập và việc đọc soát.
 
 Một nhánh [[philosophy-of-ai-in-education|triết học]] đẩy ẩn dụ theo một hướng khác: [[daoism-ai-education-philosophy-2026|Xie (2026)]] đề xuất "Chân nhân" như một phản lý tưởng đối với người học do thuật toán quản lý, coi hình ảnh đó như một cách để tranh luận về các mục đích giáo dục chứ không phải để giải thích một quá trình kỹ thuật.
 

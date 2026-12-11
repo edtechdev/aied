@@ -11,7 +11,7 @@ confidence: medium
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
 translation_of: concepts/environmental-education
-source_updated: "2026-11-30T06:42:37-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:02:22-05:00"
-updated: "2026-12-01T20:02:22-05:00"
+updated: "2026-12-10T21:59:14-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -59,7 +59,7 @@ Ustawienia plenerowe i terenowe to odrębny wątek, i najcieńszy. Wstępny prze
 
 Ta połowa to miejsce, gdzie dowody są najcieńsze. Przegląd wszystkich 396 artykułów z materiałów konferencji AIED 2025 wykazał „adopcję LLM-ów bez ujawniania": większość projektów używa [[llm|LLM-ów]], 85 artykułów raportowało jakikolwiek koszt obliczeniowy, a tylko 57 wspomniało o wpływie środowiskowym — używając niekompatybilnych metryk, więc dziedzina nie potrafi zagregować własnych dowodów. Autorzy argumentują, że samo niezaraportowanie kosztu środowiskowego jest kwestią [[ethics|etyczną]], i proponują metodę [[open-source|open source]] (CodeCarbon plus dwuparametrowe oszacowanie FLOPs dla modeli własnościowych).([[aied-carbon-footprint-reporting|Eimler i wsp., 2026]])
 
-Po stronie uczącego się zbadano interfejs eko-informacji zwrotnej ujawniający kompromis opóźnienie–węgiel podczas bieżącego użycia LLM z 89 studentami informatyki na kursie etyki obliczeniowej: studenci wybierali tryb o niższej emisji w około 45% interakcji o niskim opóźnieniu, ale poniżej 5% przy wysokim opóźnieniu, a świadomość zrównoważenia istotnie zwiększała ten wybór. Próba jest mała i nietypowo biegła technicznie, ale to jedyny bezpośredni dowód, że informacja o śladzie w ogóle porusza uczących się — i sugeruje, że wiążącym ograniczeniem jest cierpliwość, a nie wartości.([[llm-environmental-impact-student-usage-2026|Kim i wsp., 2026]])
+Po stronie uczącego się zbadano interfejs eko-informacji zwrotnej ujawniający kompromis opóźnienie–węgiel podczas bieżącego użycia LLM z 89 studentami informatyki [[undergraduate-education|na studiach licencjackich]] na kursie etyki obliczeniowej: studenci wybierali tryb o niższej emisji w około 45% interakcji o niskim opóźnieniu, ale poniżej 5% przy wysokim opóźnieniu, a świadomość zrównoważenia istotnie zwiększała ten wybór. Próba jest mała i nietypowo biegła technicznie, ale to jedyny bezpośredni dowód, że informacja o śladzie w ogóle porusza uczących się — i sugeruje, że wiążącym ograniczeniem jest cierpliwość, a nie wartości.([[llm-environmental-impact-student-usage-2026|Kim i wsp., 2026]])
 
 Dowody na ograniczanie szkód pochodzą z lokalnego asystenta bazy wiedzy dla [[cs-education|informatyki]] działającego na jednej konsumenckiej karcie graficznej (12 GB VRAM) z treściami na otwartych licencjach: 1.8 mWh na zapytanie w najlepszym razie — około 0.54 Wh dla klasy 30 studentów wysyłających po dziesięć zapytań — przy [[llm-training-and-fine-tuning|dostrajaniu]] świadomym kwantyzacji, które powstrzymywało zarówno utratę trafności, jak i wzrost [[hallucination-risk|halucynacji]] wywołany samą kompresją. To benchmark inżynierski, a nie badanie uczenia się, ale pokazuje, że pytanie o ślad ma dźwignie projektowe (ugruntowanie, kwantyzacja, miejsce wdrożenia), a nie tylko dźwignie dyscypliny użycia.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen i wsp. (2026)]])
 

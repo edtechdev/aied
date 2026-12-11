@@ -1,7 +1,7 @@
 ---
 title: "IA con intervento umano (HITL)"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T19:16:54-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: "concepts/human-in-the-loop-ai"
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -101,7 +101,7 @@ La progettazione human-in-the-loop è diventata centrale nelle discussioni della
 
 - **Agency di chi apprende.** Mantenere un essere umano nel ciclo preserva l'[[agency|agency]] e supporta l'[[self-regulated-learning|apprendimento autoregolato]], contrastando l'[[cognitive-offloading|eccesso di affidamento]] che l'assistenza completamente autonoma può indurre.
 
-- **Gli studenti collocano loro stessi l'umano all'estremità ad alto rischio.** Tra 93 studenti di laurea triennale, l'81,7% ha preferito la valutazione umana per un saggio finale del valore del 40% del voto, 75 su 93 hanno voluto che l'IA assistesse piuttosto che sostituisse i valutatori, e 69 hanno voluto che la valutazione dell'IA fosse sempre rivista da un umano ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
+- **Gli studenti collocano loro stessi l'umano all'estremità ad alto rischio.** Tra 93 [[undergraduate-education|studenti di laurea triennale]], l'81,7% ha preferito la valutazione umana per un saggio finale del valore del 40% del voto, 75 su 93 hanno voluto che l'IA assistesse piuttosto che sostituisse i valutatori, e 69 hanno voluto che la valutazione dell'IA fosse sempre rivista da un umano ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
 - **Fiducia e calibrazione.** Una supervisione umana trasparente supporta la [[trust-calibration|calibrazione della fiducia]] — chi apprende e chi insegna sanno che un essere umano qualificato sostiene il sistema.
 - **Criteri visibili prima della revisione aumentano l'accordo.** [[calibrating-trustworthiness-llm-education-2026|Coscia et al. (2026)]] hanno rilevato che mostrare le metriche di affidabilità ai revisori mentre confrontavano le risposte delle LLM ha elevato l'accordo tra valutatori da un alpha di Krippendorff di 0,3987 a 0,4931, mentre l'aggiunta di ulteriori misure ha aggiunto sovraccarico cognitivo senza ritorno.
 - **Agency limitata come architettura, non come disclaimer.** Il framework AGAI-HE di [[ilieva-agentic-genai-higher-education-2026|Ilieva et al. (2026)]] per il supporto all'apprendimento [[agentic-ai|agentico]] integra la supervisione nel modello stesso, come terzo livello accanto al livello del flusso di lavoro pedagogico e a quello del supporto agentico: definisce l'uso accettabile dell'IA, i confini pedagogici, le regole di [[privacy|privacy]], i requisiti di [[ai-use-disclosure|divulgazione]], la verifica delle fonti, i checkpoint per i docenti, i meccanismi di [[academic-integrity|integrità]], e la responsabilità umana finale, e richiede che ogni funzione agentica sia riconducibile a un requisito di apprendimento, uno scopo di valutazione o un controllo di governance. È un'istanza concreta del principio che l'HITL è una proprietà della progettazione di sistema piuttosto che una dichiarazione di policy — e lo studio di percezione degli autori su 130 studenti ricorda che aggiungere orchestrazione agentica sotto quella supervisione non ha, di per sé, registrato un supporto all'apprendimento migliore di quello di un chatbot.
@@ -115,6 +115,7 @@ La progettazione human-in-the-loop è diventata centrale nelle discussioni della
 - **Sistemi di feedback:** impongono una supervisione umana documentata.
 - **Punteggio HITL operativo in una valutazione nazionale (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] istanziano l'HITL su scala istituzionale nell'esame Acredita EB in Uruguay. Poiché gli errori dello scorer LLM sono sistematicamente conservativi (sotto-valutazione), il flusso di lavoro usa una logica a punti decisionali che instrada la revisione umana esattamente ai candidati il cui esito di superamento/non superamento dipende dalla sezione Writing — le risposte promosse dall'IA vengono accettate con confidenza, mentre i non superamenti marcati dall'IA (15,3–16,5% dei casi) sono verificati da valutatori esperti, riducendo il carico di lavoro di correzione completa di almeno il 50% con un rischio residuo di promozione dovuto a errore dell'IA di solo 0,2–0,6%. Questo è l'HITL come strategia di allocazione delle risorse: gli umani dirimono precisamente dove il bias conservativo dell'IA altererebbe altrimenti esiti ad alto rischio.
 
+- **Il revisore può essere l'unica evidenza di validità disponibile.** [[kondo-ai-workplace-based-assessment-scoping-review-2026|Kondo et al., 2026]] trovano che nella valutazione sul luogo di lavoro un supervisore che legge l'output assorbe l'instabilità che l'assenza di evidenza di validità altrimenti esporrebbe. Rimuovere quel revisore rimuove anche l'evidenza, ed è per questo che il guadagno di carico di lavoro nel campo resta modesto.
 - **Derivare la soglia di rinvio dalla risoluzione stessa della rubrica (2026).** [[ai-assisted-instructor-supervised-grading-feedback|Cruz et al. (2026)]] hanno fissato la tolleranza IA–docente a 0,5 punti — la discrepanza massima che non può spostare una consegna oltre una fascia di ancoraggio — e hanno escalato gli outlier a 0,8 punti, inviando 11 delle 362 consegne (3,0%) alla revisione umana prima che il feedback fosse rilasciato.
 
 - **L'accordo tra annotatori non è una verità di riferimento umana.** [[edubehaviors-auditable-coding-educational-dialogues-2026|Bernado et al. (2026)]] spingono l'annotazione del modello nel livello di audit senza mai validarla rispetto a etichette umane di riferimento, lasciando l'accordo tra modelli (mediana 0,401) come proxy della qualità delle asserzioni su cui errori condivisi possono sopravvivere. Il loro progetto mantiene la supervisione diagnostica piuttosto che decorativa: poiché i giudizi intermedi sono espliciti, un revisore può vedere quali comportamenti si sono attivati e separare un comportamento frainteso da una regola che codifica male il costrutto.
@@ -133,6 +134,8 @@ La progettazione human-in-the-loop è diventata centrale nelle discussioni della
 
 Un controllo collocato dopo la generazione non è un processo che un umano ha scritto: quando è chi apprende a progettare i prompt e a verificare l'output, il ciclo governa la sostituzione; quando lo fa il sistema, la stessa etichetta descrive la revisione del piano di una macchina ([[capodieci-humanities-hil-2026|Capodieci et al., 2026]]).
 
+Una domanda preliminare precede quella pipeline: se lo strumento possa entrare nell'attività. Un framework del 2026 per l'educazione all'aperto propone cinque test di ammissione per ciascun uso — necessità, proporzionalità, intelligibilità, reversibilità e verificabilità — risolti dal progetto della lezione anziché dal suo output. La reversibilità è il test che morde, perché un'attività che crolla quando la batteria si esaurisce non era progettata per essere verificata. Un'ammissibilità decisa prima lascia la versione non assistita della lezione già scritta, ed è ciò che un passaggio di revisione non può fornire una volta che lo strumento è dentro l'attività ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## Sintesi
 
 La progettazione human-in-the-loop non è semplicemente una misura di sicurezza — è una **strategia di allocazione delle risorse**. La domanda di frontiera non è *se* includere gli umani, ma *dove* nella pipeline il loro giudizio ha il valore marginale più alto. I sistemi HITL più efficaci concentrano la scarsa competenza umana dove i sistemi automatizzati sono più deboli (progettazione di distrattori, feedback esplicativo, dirimere i casi limite, giudizio etico) e automatizzano il resto — preservando qualità, sicurezza e fiducia mentre si scala la produzione.
@@ -145,6 +148,10 @@ La progettazione human-in-the-loop non è semplicemente una misura di sicurezza 
 Quanto sia solida quella salvaguardia dipende dall'[[automation-bias|bias di automazione]]. Un'occasione solo formale di accettare o rifiutare non colloca l'umano dentro la produzione del giudizio se questi deferisce all'output, e il corpus non ha ancora eseguito il confronto in cieco che mostrerebbe quanto spesso lo faccia.
 
 [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] hanno misurato quel controllo su 303 docenti di scuola primaria che revisionavano dodici risposte di IA con errori inseriti ad arte: il 49,2% non ha segnalato nulla, e la separazione operata dalla teoria della rilevazione del segnale (d′ = 0,287, c = 1,105) colloca il fallimento nella riluttanza a segnalare anziché in un'incapacità di discriminare.
+
+## Evidenza recente
+
+Un caso del 2026 nella pratica valutativa ha collocato un GPT personalizzato nel primo livello di revisione di 1.226 report istituzionali in un'università. Il ciclo di primo livello osservato si è accorciato da cinque mesi a due, e i revisori hanno stimato che il tempo per report scendesse da 30–60 minuti a circa 15, ma solo ogni elemento di evidenza, punteggio e commento selezionati dall'IA è stato verificato da un umano e la revisione di secondo livello è rimasta invariata. Il caso riformula l'IA human-in-the-loop come un moltiplicatore di capacità che cambia la composizione dei compiti — dal localizzare evidenze e redigere feedback al verificare e giudicare — anziché come un solo costo di sicurezza. Si veda [[perez-human-in-loop-ai-assessment-review-2026|Perez et al. (2026)]].
 
 ## Idee sbagliate comuni
 

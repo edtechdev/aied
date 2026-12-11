@@ -8,9 +8,9 @@ ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T19:56:01-05:00"
 translation_of: "concepts/special-education"
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -62,6 +62,7 @@ Pendidikan khusus adalah domain tempat kapasitas AI untuk personalisasi dan adap
 **Konten intervensi yang dihasilkan AI memerlukan kontrol sebelum generasi, bukan hanya tinjauan.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] menemukan praktisi menilai alat Social Story rancangan bersama sangat mudah digunakan (SUS 86.8) namun menyebut gambarnya generik dan berorientasi Barat serta pelacak perilakunya tidak selaras pertimbangan klinis terkait tujuan — batasan yang akan mereka tetapkan sebelum generasi.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] bertolak dari materi, bukan dari percakapan: model bahasa-visi membaca foto Shoebox Tasks — dirancang agar tujuan terlihat pada objek — dan mengubahnya menjadi rencana yang dieksekusi atau didemonstrasikan oleh humanoid Nao, melaporkan akurasi rencana pada enam tugas dan tanpa data siswa.
+- **Instruksi strategi bertransfer ke bacaan yang ditulis model.** Empat siswa sekolah menengah dengan disabilitas bergerak dari sekitar 28 persen menjadi di atas 98 persen pada identifikasi tema dan pengutipan bukti setelah instruksi SRSD, dan kinerja pada bacaan yang dihasilkan AI setara dengan bacaan terbitan ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue dan Beach (2026)]]).
 - **Perilaku menantang adalah titik henti [[benchmark|tolok ukur]] tutor.** Dari 923 dialog berlandaskan kasus dari literatur pendidikan khusus dan psikologi pendidikan, model terbaik dari 11 model memenuhi intervensi terdokumentasi pada 55.8% kasus terbuka dan 43.3% rencana jangka panjang ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Implikasi bagi instruktur pendidikan khusus
@@ -74,6 +75,10 @@ Pendidikan khusus adalah domain tempat kapasitas AI untuk personalisasi dan adap
 - **Cegah peminggiran epistemik.** [[genai-minoritized-knowledges-disability|Perspektif kritis]] memperingatkan bahwa data pelatihan yang berpusat pada Barat dapat meminggirkan pengetahuan yang berpusat pada disabilitas — audit konten dan alat AI untuk keadilan epistemik bersama [[equity-in-ai-education|keadilan]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] mengulang studi AI untuk tujuan IEP dan menemukan bahwa keunggulan rata-rata tidak bertahan dalam model dalam-partisipan, dengan kesepakatan yang buruk antara penilaian ChatGPT dan manusia, yang memperingatkan agar tujuan yang ditulis AI tidak diperlakukan setara dengan tujuan yang ditulis manusia.
+
+**Keterlibatan adalah hal pertama yang diubah agen, dan bisa menjadi satu-satunya.** Delapan siswa neurodivergen di kelas pendidikan khusus Denmark memakai agen generatif untuk satu sesi matematika, mencatat peristiwa dalam aplikasi, dan menjawab kuesioner dua belas butir, tanpa kondisi kontrol dan tanpa ukuran pembelajaran ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca dan Khalid, 2026]]). Siswa bertahan lebih lama pada tugas dan lebih sering meminta bantuan. Catatan desain yang layak disimpan adalah bahwa, bagi kelompok yang heterogen, kerapuhan agen saat jaringan atau format gagal adalah sifat aksesibilitas alih-alih gangguan rekayasa.
+
+**Ajari AI, jangan hanya menerima bantuan darinya.** Dalam studi kecil di luar kelas, sepuluh dewasa muda dengan IDD dalam program pascasekolah inklusif memperlakukan robot bertenaga LLM sebagai mitra yang dapat diajar, menyesuaikan instruksi dan memakai petunjuk lingkungan ketika robot itu gagal ([[jin-neurodivergent-teachers-llm-robot-2026|Jin dkk., 2026]]). Implikasi desain bagi program transisi dan pendidikan khusus adalah menguji peran yang mempertahankan agensi pembelajar, sambil mengukur hasil yang tidak dikumpulkan studi itu.
 
 ## Miskonsepsi umum
 

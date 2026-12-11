@@ -10,10 +10,10 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-04T10:35:49-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
@@ -48,7 +48,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## لماذا يهيمن علم النفس على الأدبيات
 
-ثلاثة شروط تفسّر الحجم. فأقسام علم النفس تدير مجموعات مشاركين، لذا فإن تجنيد بضع مئات من الطلاب الجامعيين لملء استطلاع لا يكلّف شيئًا يُذكر. والبحث في منحى التدريس والتعلّم موطّد في التخصّص، مما يمنح المعلّمين مسارًا لنشر أعمال على مستوى المقرر تذهب إليها الطب والقانون عبر الاعتماد بالأساس. والبُنى التي يدرسها المجال — الدافعية، والكفاءة الذاتية، والتغذية الراجعة، و[[critical-thinking|التفكير النقدي]] — هي البُنى نفسها التي تريد أدبيات الذكاء الاصطناعي قياسها، مما يجعل علم النفس المكان الطبيعي لتطوير الأدوات والتحقّق من صحّتها.
+ثلاثة شروط تفسّر الحجم. فأقسام علم النفس تدير مجموعات مشاركين، لذا فإن تجنيد بضع مئات من [[undergraduate-education|الطلاب الجامعيين]] لملء استطلاع لا يكلّف شيئًا يُذكر. والبحث في منحى التدريس والتعلّم موطّد في التخصّص، مما يمنح المعلّمين مسارًا لنشر أعمال على مستوى المقرر تذهب إليها الطب والقانون عبر الاعتماد بالأساس. والبُنى التي يدرسها المجال — الدافعية، والكفاءة الذاتية، والتغذية الراجعة، و[[critical-thinking|التفكير النقدي]] — هي البُنى نفسها التي تريد أدبيات الذكاء الاصطناعي قياسها، مما يجعل علم النفس المكان الطبيعي لتطوير الأدوات والتحقّق من صحّتها.
 
 والنتيجة أدبيات يكون فيها التخصّص سياقًا لا موضوعًا. فاستطلاع شمل 991 طالبًا جامعيًا في خمس جامعات، 300 منهم متخصّصون في علم النفس، يخبرك كيف يستخدم الطلاب عمومًا الذكاء الاصطناعي؛ ولا يخبرك ما إذا كان ينبغي على درجة علم النفس أن تشترط مقرر إحصاء يُحظر فيه استخدام الأداة. وكلا السؤالين يستحق أن يُطرح، والثاني هو ما يخدم هذا الفصل.
 
@@ -69,6 +69,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 استخدم [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya and Brown]] GPT-4o بوصفه عميلًا محاكًى لمتدرّبي الاستشارة. وتسعة نصوص ومجموعة بؤرية من أربعة أشخاص دليل رقيق، لكن النمط محدّد: فخفّض [[simulation|المحاكاة]] قلق الأداء وبنت الثقة، بينما وافق العميل بسرعة كبيرة، ولم يحمل أيّ تفاوت وجداني، وبقي محايدًا ثقافيًا — مُزيلًا بالضبط المقاومة وديناميكيات الهوية اللذين يوجد تدريب الاستشارة ليُتدرّب عليهما.
 
 ونمذ [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] 286 طالب علم نفس ومتدرّب علاج نفسي عبر ستة مجالات، فوجد ثلاث إلى أربع فئات كامنة في كل واحد منها. فلا يوجد متدرّب متوسّط: فالشك، والقلق من التعلّم، والقلق من العمل، والاهتمام بالمخاطرة تشكّل أنماطًا منفصلة، وتختلف الأنماط بحسب ما إذا كانت الأداة عون تغذية راجعة أم موصِيًا بعلاج.
+
+وتنتقل دراسة ثانية لعميل محاكى من القلق إلى التقويم. فقد أجرى [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|برنال-سواريز وغونزاليس-مارتين (2026)]] مقابلة مع 21 طالبًا في سنتهم الأخيرة لمريض من نموذج لغوي كبير، ونقّط الطلاب مقياس كولومبيا: فارتفعت الثقة، لكن 38.1% وضعوا المريض دون فئة الخطر العالي، وقسّم ترميز النصوص الأخطاء بين أسئلة لم تُطرح وإفصاحات سُحبت لاحقًا.
 
 ## ما يعرفه طلاب علم النفس ويعتقدونه ويفعلونه
 

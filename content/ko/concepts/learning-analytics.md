@@ -1,7 +1,7 @@
 ---
 title: 학습 분석
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:06:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,7 +76,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 학습자용 대시보드는 그 도달력만큼만 좋습니다. 홍콩 9학년 쓰기 연구에서 프롬프트 분류기는 macro F1 0.757에 도달했고, 46명의 학생 중 약 3분의 1이 생성 AI 활용 대시보드 세 개를 열었으며, 베끼기와 학습 지향적 [[prompt-engineering|프롬프팅]]에서 집단 차이는 신뢰할 만하지 않았습니다([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
-분석은 학생이 과제를 만나기 전에 과제를 감사할 수 있습니다. STEM 학부생 26명을 대상으로 한 네 차례의 포커스 그룹에서, 토론 게시판의 지각된 유용성은 플랫폼이 아니라 프롬프트의 인지적 요구를 따라갔습니다. 그래서 설계적 대응은 초안 프롬프트를 분류하고 수정을 제안하는 교수자용 대시보드입니다([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). 탐지에는 거울상의 사각지대가 있습니다. 5,000개가 넘는 프롬프트를 572문항 문항 은행과 대조한 결과 121건이 유사도 임계값 75를 넘었고, 수작업 검토에서 74건이 해답 추구로 확인되었습니다. 따라서 그대로 베끼기는 보였고 바꿔 쓰기는 보이지 않았습니다([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]).
+분석은 학생이 과제를 만나기 전에 과제를 감사할 수 있습니다. STEM [[undergraduate-education|학부생]] 26명을 대상으로 한 네 차례의 포커스 그룹에서, 토론 게시판의 지각된 유용성은 플랫폼이 아니라 프롬프트의 인지적 요구를 따라갔습니다. 그래서 설계적 대응은 초안 프롬프트를 분류하고 수정을 제안하는 교수자용 대시보드입니다([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). 탐지에는 거울상의 사각지대가 있습니다. 5,000개가 넘는 프롬프트를 572문항 문항 은행과 대조한 결과 121건이 유사도 임계값 75를 넘었고, 수작업 검토에서 74건이 해답 추구로 확인되었습니다. 따라서 그대로 베끼기는 보였고 바꿔 쓰기는 보이지 않았습니다([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]).
 
 [[qualitative-research|질적]] 데이터의 빈도 부호화는 진입점이지 판결이 아닙니다. 10명 참가자 연구에서 일부 교수는 빈도 부호화를 생산적인 진입 방법으로 읽은 반면, 다른 이들은 드물지만 결정적인 응답을 가린다고 경고했으므로, 설계는 모든 집계 보기를 학생의 원문 텍스트에 다시 연결해 둡니다([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
@@ -101,6 +101,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - 피드백을 위해 수집된 흔적과 성적을 위해 수집된 흔적은 서로 다른 행동입니다. 학습자는 기록이 평가될 수 있음을 알게 되면 그 기록이 보여 주는 것을 관리하므로, 로그는 학습만큼이나 학습이 제시되는 방식을 측정합니다([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins와 Lindín Soriano (2026)]]는 학생들이 위험군 분석을 자신의 결정에 활용하기보다 교직원과 기관이 그 정보에 따라 행동하기를 더 기대했음을 발견했으며, 이는 자기조절 지원으로 제시된 분석에 존재하는 기대 격차를 가리킵니다.
+
+- **가족 대상 분석은 별개의 이해관계자 문제입니다.** 중학생 16명과 보호자 10명을 대상으로 한 설계 워크숍과 면담은 숙달 막대가 구체적인 지원 결정과 연결되지 않으면 보호자에게 거의 지침을 주지 못한다는 것을 발견했고, 학생들은 보호자 개입이 활성화되는 시점을 스스로 통제하기를 원했습니다([[borchers-family-learning-analytics-homework-2026|Borchers 등, 2026]]). 따라서 같은 진척 신호가 한 가족 구성원에게는 모니터링을, 다른 구성원에게는 목표 수정을 지원합니다. 이것은 시각화 문제가 아니라 실행 가능성 문제입니다.
 
 ## 방법과 네트워크 분석
 
@@ -140,6 +142,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 대시보드와 조기 경보 시스템은 [[automation-bias|자동화 편향]]의 위험을 집중시킵니다. 플래그는 하나의 판단을 주장하며, 사람은 그것이 검토되었기 때문이 아니라 존재하기 때문에 그것을 받아들일 수 있습니다.
 
 다중 양상 지표를 일정하게 두고 서사적 설명만 더했을 때 예비 교사의 해석(η² = 0.166)과 의미 구성(η² = 0.220)이 올라갔지만 실행 가능한 전환은 움직이지 않았습니다. 병목은 자료가 아니라 해석의 층위였습니다([[liu-teaching-analytics-dashboard-2026|Liu 등, 2026]]).
+
+**대시보드는 교사가 학생의 작업을 바꿀 수 있을 때 실천을 바꿉니다.** 중등 수학 교사 세 명이 같은 과제에 같은 상호작용 대시보드를 사용하며 매번 같은 순서 — 제출물 모니터링, 개입, 성찰 촉구 — 를 따랐지만, 지향은 서로 달랐습니다. 집단적 검증, 학생 주도 검사, 교사 주도 입증입니다([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]). 그들의 실천을 평범한 분석과 구별한 것은 편집 가능성이었습니다. 교사는 학생의 제출물을 고쳐 정사각형임을 보여 주려는 그림에 직사각형을 더하고, 그것을 다시 띄워 학생의 추론을 보여 주는 화면을 학급이 답해야 할 반례로 바꿀 수 있었습니다. 추론을 시각화하기만 하는 분석 층위는 개입을 교사가 즉석에서 할 수 있는 것에 맡깁니다.
 
 ## 흔한 오해
 

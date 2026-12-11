@@ -13,9 +13,9 @@ level: [higher ed]
 audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/legal-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ Pendidikan hukum mempersiapkan siswa untuk profesi berlisensi dengan aturan peri
 
 Basis buktinya saat ini tipis dan sarat kebijakan. Satu artikel substansial menjadi jangkar halaman ini: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski dan Hurley (2025)]] menyurvei dan membandingkan kebijakan AI generatif institusional di sekolah hukum AS yang disetujui ABA serta mengusulkan kerangka tata kelola. Ketidakseimbangan itu sendiri adalah temuan, dan halaman ini menandainya alih-alih menutupinya.
 
-Bukti eksperimental mulai muncul: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] mengacak 84 mahasiswa hukum ke permainan peran misteri yang ditulis GenAI atau ke kuliah instruktur yang sama, dan kelompok permainan memperoleh nilai jauh lebih tinggi pada pascates pengetahuan-dan-penalaran (partial *η*² = 0.566).
+Bukti eksperimental mulai muncul: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] mengacak 84 mahasiswa [[undergraduate-education|sarjana]] hukum ke permainan peran misteri yang ditulis GenAI atau ke kuliah instruktur yang sama, dan kelompok permainan memperoleh nilai jauh lebih tinggi pada pascates pengetahuan-dan-penalaran (partial *η*² = 0.566).
 
 ## Bagaimana AI muncul dalam pendidikan hukum
 
@@ -54,6 +54,7 @@ Bukti eksperimental mulai muncul: [[xie-genai-mystery-game-legal-education-2026|
 - **Profil spesifik tugas, bukan papan peringkat.** Di bawah protokol buta, model siap pakai yang sama yang mencapai level ujian advokat manusia (skor kumulatif 26–79 dari 100) semuanya gagal dalam ujian notaris, yang menuntut perencanaan hukum berorientasi tujuan di bawah kendala formal yang ketat — dan terperdaya oleh jebakan yang sengaja disematkan di dalamnya ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Jurnal, peradilan semu, dan pembimbingan.** Menyaring naskah, menyiapkan argumen, dan program [[student-support-and-success|dukungan akademik]] menggunakan model khusus yang dilatih pada ujian lampau, jawaban model, dan materi kursus.
 - **Penilaian dan integritas.** Kasus masalah yang berulang: penyusunan yang tidak diungkapkan, sitasi pada otoritas yang tidak ada, dan ujian yang tidak lagi mengukur analisis tanpa bantuan.
+- **Klien simulasi yang dapat dibangun satu akademisi sendirian.** Sebuah tutorial hukum konstitusi tahun pertama mengganti wawancara klien berbasis aktor dengan agen suara yang dibangun seorang akademisi hukum tanpa pengalaman pemrograman menggunakan alat koding AI dengan biaya sekitar 500 USD; 18 dari 23 responden menyatakan agen itu membantu mereka menerapkan uji proporsionalitas, dan transkrip menunjukkan pembagian faktual–hukum bertahan secara tidak merata ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **Tinjauan pelingkupan 82 karya, sebagian besar non-empiris.** [[lorteau-sarro-ai-legal-education-2025|Lorteau dan Sarro (2025)]] memetakan 82 karya dari 26 negara; 74% muncul setelah 2023 dan hanya 22 yang empiris. Model tanpa bantuan lulus penilaian sekolah hukum tetapi berperingkat di bawah siswa, dan kinerja meningkat dengan instruksi terperinci dan otoritas yang disediakan tanpa menjadi andal. Kegunaan praktis tinjauan itu adalah materi yang dihasilkan, simulasi, pelatihan menulis, dan pengajaran keterampilan AI; risiko utamanya adalah ketergantungan pasif, dengan [[assessment-validity|penilaian]] sebagai titik tekanannya.
 

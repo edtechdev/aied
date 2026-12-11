@@ -1,14 +1,14 @@
 ---
 title: "मानविकी शिक्षा"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-20T04:25:00-05:00"
+updated: "2026-12-10T20:50:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -18,6 +18,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
+technology: [generative-ai]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -55,7 +56,7 @@ connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanit
 
 [[corbin-essay-time-genai-2026|Corbin एट अल. (2026)]] दावे को संकीर्ण करते हैं: आँका जाने वाला निबंध पहले ही थीसिस-और-साक्ष्य रिपोर्ट में सिकुड़ चुका था, इसलिए GenAI जो अनुकरण करता है वह निबंधात्मक चिंतन के बजाय एक रिपोर्ट विधा है। दोनों अध्ययनों को एक साथ पढ़ने पर वे कहते हैं कि असुरक्षित कृति वही है जिसका चिंतन पहले से ही सूत्रबद्ध है।
 
-संस्थागत रणनीति भी दस्तावेज़ीकृत है। [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] लिंगनान विश्वविद्यालय द्वारा डिजिटल युग में स्वयं को एक शोध-केंद्रित उदार कला संस्थान के रूप में पुनःस्थापित करने का वर्णन करता है, जिसमें स्नातक छात्रों के लिए अनिवार्य GenAI साक्षरता और एक अनिवार्य प्रथम-वर्ष पाठ्यक्रम है जो गुप्त-स्थान (latent spaces), विसरण मॉडल, प्रॉम्प्टिंग, सूक्ष्म-अनुकूलन, पूर्वाग्रह और भ्रामक सूचना को कवर करता है। तर्क यह है कि यह बदलाव तकनीक-केंद्रित नहीं बल्कि बौद्धिक है।
+संस्थागत रणनीति भी दस्तावेज़ीकृत है। [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] लिंगनान विश्वविद्यालय द्वारा डिजिटल युग में स्वयं को एक शोध-केंद्रित उदार कला संस्थान के रूप में पुनःस्थापित करने का वर्णन करता है, जिसमें [[undergraduate-education|स्नातक]] छात्रों के लिए अनिवार्य GenAI साक्षरता और एक अनिवार्य प्रथम-वर्ष पाठ्यक्रम है जो गुप्त-स्थान (latent spaces), विसरण मॉडल, प्रॉम्प्टिंग, सूक्ष्म-अनुकूलन, पूर्वाग्रह और भ्रामक सूचना को कवर करता है। तर्क यह है कि यह बदलाव तकनीक-केंद्रित नहीं बल्कि बौद्धिक है।
 
 ## मानविकी शिक्षकों के लिए निहितार्थ
 

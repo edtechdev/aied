@@ -1,6 +1,7 @@
 ---
 title: Elimu ya Mazingira
 created: "2026-10-13T14:33:00-04:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -10,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -56,11 +57,13 @@ Katika kiwango cha [[curriculum-design|mtaala]], mfumo wa AI-SEE unaunganisha AI
 
 Masomo mawili madogo yanashughulikia upande wa ubunifu. [[learning-design|Ubunifu wa kielimu]] unaosaidiwa na AI chini ya vikomo vya Padagogia ya Maendeleo Endelevu uliboresha mipango ya somo ya walimu wa huduma ya awali kwa athari kubwa isiyoweza kuelewewa (d = 2.80, timu 28, hakuna kundi la kudhibiti). Kando, utafiti wa equation-msimu wa walimu 122 wa huduma ulipata kwamba matumizi ya AI *ya vitendo* katika kazi za sayansi na nishati ya kijani pamoja na kushiriki katika kutengeneza nyenzo zinazolingana na ESD zilitabiri uwezo wa kuunganisha AI, wakati maarifa ya AI ya kina na mitazamo hawakufanya — ingawa [[self-report-measures|questionnaire]] ya binary na dhana dhaifu ya maarifa zinazuia jinsi inavyosafiri.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
 
+Mazingira ya nje na ya uwanja ni mkondo wake wenyewe, na ndio mwembamba zaidi. Mapitio ya awali yalitambua rekodi 60, likatathmini maandishi kamili 24 na likajumuisha masomo 12 ya AI katika elimu ya nje; matumizi yalikusanyika katika uainishaji unaosaidiwa, ubora wa data, uwekaji kumbukumbu na uzalishaji wa dhana, karibu yote katika miktadha ya sekondari au ya utafiti, na waandishi hawakupata ushahidi thabiti wa matokeo bora ya kujifunza. Mzunguko wao wa awamu sita unaweka [[inquiry-based-learning|uchunguzi]] kwanza: AI inaonekana tu katika awamu ya nne, baada ya wanafunzi kuweka dhana zao bila yake, na kila tokeo huhakikiwa dhidi ya uchunguzi, miongozo ya uwanja na mwalimu ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## Athari ya mazingira ya AI katika elimu
 
 Nusu hii ni ambapo maudhui ni nyembamba zaidi. Mapitio ya karatasi zote 396 za maandishi ya AIED 2025 yalipata "kukubalika kwa LLM bila ufichuzi": miradi mingi inatumia [[llm|LLM]], karatasi 85 ziliripoti gharama yoyote ya kompyuta, na 57 tu zilitaja athari ya mazingira — zikitumia vipimo visivyounganika, kwa hivyo uwanja hauwezi kukusanya ushahidi wake wenyewe. Waandishi wanahesabu kwamba kushindwa kuripoti gharama ya mazingira yenyewe ni wasiwasi wa [[ethics|maadili]], na wanapendekeza njia ya [[open-source|chanzo huria]] (CodeCarbon pamoja na kadirio la FLOPs la vigezo viwili kwa miundo ya umiliki).([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
-Upande wa mwanafunzi, interface ya maoni ya ikolojia inayoonyesha biashara ya ucheleweshaji–kaboni wakati wa matumizi ya moja kwa moja ya LLM ilichunguzwa na wanafunzi 89 wa sayansi ya kompyuta katika kozi ya maadili ya kompyuta: wanafunzi walichagua hali ya kaboni ya chini katika takribani 45% ya mwingiliano wa ucheleweshaji wa chini lakini chini ya 5% katika ucheleweshaji wa juu, na ufahamu wa uendelevu uliongeza chaguo hilo kwa kiasi kikubwa. Sampuli ni ndogo na yenye ufahamu wa kiufundi usio wa kawaida, lakini ni ushahidi wa moja kwa moja tu katika maudhui kwamba taarifa za athari zinasogeza wanafunzi kabisa — na inapendekeza kwamba kikomo kinachofunga ni uvumilivu, si thamani.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
+Upande wa mwanafunzi, interface ya maoni ya ikolojia inayoonyesha biashara ya ucheleweshaji–kaboni wakati wa matumizi ya moja kwa moja ya LLM ilichunguzwa na wanafunzi 89 wa sayansi ya kompyuta wa [[undergraduate-education|shahada ya kwanza]] katika kozi ya maadili ya kompyuta: wanafunzi walichagua hali ya kaboni ya chini katika takribani 45% ya mwingiliano wa ucheleweshaji wa chini lakini chini ya 5% katika ucheleweshaji wa juu, na ufahamu wa uendelevu uliongeza chaguo hilo kwa kiasi kikubwa. Sampuli ni ndogo na yenye ufahamu wa kiufundi usio wa kawaida, lakini ni ushahidi wa moja kwa moja tu katika maudhui kwamba taarifa za athari zinasogeza wanafunzi kabisa — na inapendekeza kwamba kikomo kinachofunga ni uvumilivu, si thamani.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
 
 Ushahidi wa kupunguza unakuja kutoka msaidizi wa hifadhi ya maarifa ya [[cs-education|CS]] ya on-premise kwenye GPU moja ya watumiaji (12 GB VRAM) yenye maudhui yaliyoidhinishwa wazi: 1.8 mWh kwa kila swali kwa bora — takribani 0.54 Wh kwa darasa la wanafunzi 30 wanaowasilisha maswali kumi kila mmoja — zikiwa na [[llm-training-and-fine-tuning|fine-tuning]] inayofahamu quantization ikizuia upotevu wa usahihi na ongezeko la [[hallucination-risk|hallucination]] ambayo compression pekee ilisababisha. Ni benchmark ya uhandisi, si somo la kujifunza, lakini inaonyesha kwamba swali la athari lina vigezo vya ubunifu (uwekezaji, quantization, eneo la utekelezaji), si vigezo vya nidhamu ya matumizi pekee.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen, 2026]])
 
@@ -78,7 +81,7 @@ Pamoja, masomo haya yanatazaja ratiba ya ujuzi wa kijani inayotolewa kwa usawa: 
 - **Hakuna ushahidi wa kiwango kikubwa au wa muktadha mbalimbali.** Kila matokeo ya kitaalamu hapa ni ya tovuti moja, na masomo ya walimu yanategemea sampuli ndogo za kusudi na vifaa dhaifu.
 - **Nusu mbili zinasomwa pamoja mara chache**, ingawa zote zinahusiana na darasa lilelile.
 
-## Mabadiliko kwa AI katika elimu
+## Athari kwa AI katika elimu
 
 1. **Taja swali unalojibu.** Mkakati unaotumia "uendelevu" kwa AI-kwa-kufundisha-hali-ya-hewa na athari ya AI yenyewe huficha pengo la uwajibikaji [[daniel-ai-sustainability-scoping-review-2026|Daniel na wenzake (2026)]] wanatazama; weka ratiba tofauti, zikiwa na wamiliki tofauti.
 2. **Chukulia ufichuzi wa athari kama miundombinu ya uwanza.** Kuripoti kompyuta na kaboni kando ya usahihi — zikiwa na taarifa ya uendelevu hata wakati upimaji ni mbaya — ni njia pekee ya kutoka kwenye tatizo la vipimo visivyounganika.

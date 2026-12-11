@@ -1,9 +1,9 @@
 ---
 title: Guvernanța IA
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:04:39-05:00"
 translation_of: "concepts/governance"
-source_updated: "2026-12-03T09:17:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education]
@@ -94,7 +94,7 @@ Dovezile pe care [[ai-refusal-higher-education-diagnostic-non-use-2026|Zagami (2
 
 IA agentică mută din nou întrebarea guvernării: [[wong-sun-agentic-ai-assessment-governance-2026|Wong & Sun (2026)]] compară îndrumarea din 12 universități și localizează munca nouă în ce responsabilități poate delega un student și dacă un agent poate acționa sub credențialele lui — o întrebare de acces pe care o regulă de utilizare-versus-neutilizare nu o poate exprima.
 
-**Politica de evaluare scrie constrângerile în text.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] citește politica publicată de [[assessment|evaluare]] a cinci universități britanice prin analiza critică a discursului a lui Fairclough și găsește patru teme recurente: eficiență, supraveghere, standardizare și putere pastorală. Eficiența apare ca termene fixe, reevaluare plafonată și prelungiri restricționate; supravegherea ca detectare a plagiatului, sisteme obligatorii de depunere și proprietatea instituției asupra lucrărilor; standardizarea ca praguri de notare uniforme și moderare centralizată. Acestea sunt alegeri de [[governance|guvernanță]] scrise în documente, nu proceduri neutre, așa încât reforma înseamnă descentralizarea autorității, încorporarea personalului academic în formarea politicii și scrierea flexibilității în textul politicii însuși.
+**Politica de evaluare scrie constrângerile în text.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] citește politica publicată de [[assessment|evaluare]] a cinci universități britanice prin analiza critică a discursului a lui Fairclough și găsește patru teme recurente: eficiență, supraveghere, standardizare și putere pastorală. Eficiența apare ca termene fixe, reevaluare plafonată și prelungiri restricționate; supravegherea ca detectare a plagiatului, sisteme obligatorii de depunere și proprietatea instituției asupra lucrărilor; standardizarea ca praguri de notare uniforme și moderare centralizată. Acestea sunt alegeri de guvernanță scrise în documente, nu proceduri neutre, așa încât reforma înseamnă descentralizarea autorității, încorporarea personalului academic în formarea politicii și scrierea flexibilității în textul politicii însuși.
 
 ### Guvernanța între niveluri
 
@@ -145,11 +145,21 @@ Acreditarea este cealaltă rută operațională: [[isaifan-ai-governance-quality
 
 [[wu-governance-course-policy-2026|Wu (2026)]] a urmărit îndrumarea instituțională în 35 de syllabi de curs și a constatat tăcerea și prohibiția categorică la fel de frecvente (11 fiecare), fără niciun syllabus care să contrazică o regulă specifică — decalajul era articulare inegală, nu conflict deschis.
 
+**Guvernanța la nivel de curs ciclizează, iar nu se așază.** Un studiu de interviuri pe patru ani cu 21 de cadre didactice universitare ([[student-judgment-instructor-student-governance-2026|Meng et al., 2026]]) a constatat că 12 dintre cei 18 care au parcurs toate cele patru valuri au trecut de la prohibiție la acomodare selectivă și apoi la o îngrijorare reînnoită, interdicțiile generale fiind înlocuite cu permisiuni diferențiate pe niveluri și jurnale de proces. Acomodarea se sprijinea pe un târg condiționat: studenții să păstreze pentru ei verificarea și revizuirea; când au delegat și acea supraveghere, lucrările fără erori au încetat să mai conteze drept dovadă.
+
 Cea mai completă hartă a unui tip de instituție vine din [[libraries|bibliotecile academice]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux și Encheva (2026)]] revizuiesc 43 de studii din Web of Science și Scopus și sortează literatura în șase clustere de guvernanță, la niveluri conceptuale, instituționale, operaționale și structurale. Ce poate numi domeniul, numește bine: confidențialitatea, biasul și transparența domină. Ce îi este greu să specifice este responsabilitatea operațională — cine răspunde când un sistem produce vătămare și prin ce procedură. Capacitatea instituțională apare în 33 din cele 43 de studii, față de dependența de furnizor în 8, ceea ce este diferența dintre a adopta un instrument și a-l guverna.
 
 Ancheta UNESCO IESALC pe 200 de instituții de învățământ superior din 19 țări din America Latină și Caraibe a găsit 87% raportând IA în uz, față de 26% cu o strategie formală de IA, 8% cu un buget dedicat și 9% cu vreun mecanism de evaluare ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
 
 **Opt-out este ce oferă o instituție când decizia este deja luată.** O anchetă din 2026 în rândul membrilor AAUP a constatat că cadrele didactice aflau despre implementări după semnarea contractelor: funcționalități împinse în platforme pe care le foloseau deja, analitici și scanări de syllabus introduse fără consultare și permisiunea de a refuza individual oferită în locul unei decizii privind dacă instrumentul își are locul acolo ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Relatarea raportului despre consimțământul fabricat este partea pe care cercetarea guvernanței o numește rareori: comitete convocate pentru a ratifica o alegere, nu pentru a o face, ceea ce transformă participarea într-o formalitate care protejează instituția. Remediul propus este contractul de negociere colectivă, unde achizițiile și fluxurile de date devin obligatorii, nu consultative.
+
+## Dovezi recente
+
+Un cadru conceptual din 2026 redefinește guvernanța datelor în evaluare ca infrastructură de decizie — structuri, politici, roluri, drepturi de decizie și responsabilitate —, iar nu ca funcțiune de conformitate IT. El distinge familiile de IA predictivă, de notare automatizată și generativă, apoi aplică cinci practici: claritatea scopului, participarea părților interesate, transparența și documentarea, proporționalitatea și evaluarea riscurilor, precum și revizuirea continuă. Cadrul este propus, nu pilotat, dar transformă principiile etice în întrebări pe care o instituție le poate pune unei utilizări propuse. Vezi [[thompson-ethics-ai-assessment-data-governance-2026]].
+
+- **Decalajul de transpunere, măsurat.** În Letonia, 97 din 116 respondenți la sondaj (83,6%) folosiseră GenAI pentru a pregăti materiale de studiu, în timp ce 44 (37,9%) nu știau dacă există o politică instituțională, 46 (39,7%) au raportat că nu li s-a oferit niciun instrument instituțional, iar doar cinci (4,3%) au raportat îndrumare detaliată despre ce instrumente sunt permise ([[cunska-regulatory-institutional-ai-integration-2026|Cunska, Java și Jurāne-Brēmane, 2026]]). Secvența lor în patru pași — revizuire instituțională, guvernanța instrumentelor sensibilă la risc, predare și mentorat, monitorizare și evaluare — tratează Actul european privind IA și legislația națională ca obligații de convertit în responsabilități numite, iar nu ca text de difuzat.
+
+- **Studiile de caz ale furnizorilor subdezvăluie stratul de implementare responsabilă.** Pe 78 de cazuri de implementare a GenAI educaționale publicate de OpenAI, Anthropic, Microsoft și Google Cloud, evaluarea impactului apărea în 56% dintre cazuri, iar designul centrat pe utilizator în 54%, dar atenuarea părtinirii apărea în doar două cazuri și niciodată cu dovezi puternice ([[gamachchi-genai-implementation-success-factors-2026|Gamachchi et al., 2026]]). Acestea sunt povești de succes scrise de furnizori, așa că asimetria descrie ce aleg ei să documenteze; pentru o analiză de achiziție, un caz care raportează un câștig de învățare poate rămâne tăcut despre evaluarea părtinirii, confidențialitate și capacitatea organizațională de care o implementare are nevoie ca să dureze.
 
 ## Idei greșite frecvente
 

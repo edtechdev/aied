@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: 语言学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-10T17:43:46-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-support-reading-comprehension]
 translation_of: concepts/language-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -75,9 +75,13 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 
 设计质量而非使用频率承载了动机效应：在一个由教师构建的辅导者中，74 名本科生使用课程限定的日语 GPT，课外使用频率与自主性、胜任感或归属感均无显著相关，而学习者给该辅导者的[[self-directed-learning|自主学习]]评价很高（M = 4.39），并提及情感安全（60.8%）（[[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee & Kwon, 2026]]）。
 
+**新颖性——不只是设计——决定了口语练习的寿命。** 在一门为期 15 周的课程中，25 名沙特英语专业学生使用一款商业口语机器人练习，口语评分在 20 分制上从 8.40 升至 11.00（无对照组），学生描述最初的乐趣随着同样的话反复出现而转为厌倦（[[ai-chatbots-efl-conversational-skills-saudi-2026|Hameed 与 Savaram（2026）]]）。
+
 **小学阶段的生成式 AI 支持写作。** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] 在中国东部用 301 名五、六年级学习者开展了为期九周的观点写作项目，八个完整班级被随机分入项目组或常规教学组。该项目提高了学习者理想的 L2 写作自我（调整后均值差 0.20）与学业韧性（0.17），并提升了行为与情感参与，但没有改变成长型思维、认知或元认知参与，以及按[[rubrics|评分标准]]衡量的组织——在写作维度中只有语言运用有改善。该设计有两个特点对语言教师重要：提示被显式教授，通过与具体写作目标挂钩的分类提示库；生成式 AI 反馈与教师反馈的比较以及反复修改并用。学习者报告的作者身份增益依赖于这一教学结构，而非工具本身，作者将 [[metacognition|自我监控]]的减弱与面向捷径的策略列为长期风险。
 
 **GenAI 语法教学经由修改而非评语起作用。** 在一项为期十周、88 名埃塞俄比亚 EFL 学生的准实验中，草稿—提示—反思—修改的循环提升了语法（η² = 0.499）与整体写作，内容分数也上升，尽管提示禁止了内容反馈（[[wordofa-genai-grammar-instruction-efl-2026|Wordofa 与 Abo，2026]]）。
+
+使用同一个聊天机器人的学习者并不会以同样的方式调节语法学习。在一个为期 10 周、55 名中国 EFL 本科生的 DeepSeek 模块中，三种认知—动机画像产生了不同的策略网络：高相关组运行一个封闭的"显性知识—监控—隐性练习—反馈"循环，高负荷组在隐性练习与纠正性反馈之间往返，而一个规模很小的低负荷组始终以计划为中心（[[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang 与 Hao，2026]]）。作者提议对感知难度与需求满足做简短的定期询问，以判断哪些学习者需要更有结构的提示例行流程。
 
 ## 对语言教师的启示
 

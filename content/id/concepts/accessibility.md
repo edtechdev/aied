@@ -8,9 +8,9 @@ foundations: [learning-design]
 ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-learning, universal-design-for-learning]
 level: [special education]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 translation_of: "concepts/accessibility"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -86,4 +86,4 @@ Video dengan takarir akurat dan transkrip yang ditandai dengan benar bersifat *a
 - **"Fitur aksesibilitas yang terlihat lebih buruk itu lebih buruk."** Overlay garis **paling menurunkan kualitas ekstraksi (+35.9% kesalahan karakter, +38.3% kesalahan kata)**, namun **empat ahli tipografi dan desain menilai garis vertikal dapat dibaca**, sementara pola diagonal gagal. Keterbacaan mesin dan manusia adalah pengukuran terpisah, dan mengoptimalkan salah satunya dapat merugikan yang lain. Klaim aksesibilitas perlu menyebut untuk pembaca mana.
 - **"Aksesibilitas berarti akomodasi."** Tinjauan cakupan terhadap **40 studi** teknologi bantu digital bagi siswa neurodivergen menemukan **28 menjadikan diagnosis formal sebagai syarat partisipasi**. Itu model yang dibatasi diagnosis, dan mengecualikan setiap siswa berkebutuhan tanpa label — kebalikan dari desain universal.
 - **"Efek sedang menyelesaikan pertanyaan."** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang et al.]] melakukan meta-analisis terhadap **29 studi** dan menemukan efek positif sedang, yang nyata tetapi tidak mengatakan apa pun tentang alat mana untuk kebutuhan mana. Rata-rata lintas intervensi heterogen bukan rekomendasi.
-- **"Kecepatan dan kesegeraan adalah kenyamanan."** Dalam studi kasus kualitatif terhadap **21 mahasiswa sarjana dengan gangguan penglihatan** di tiga universitas Palestina, siswa memandang kesegeraan sebagai **persyaratan aksesibilitas mendasar, bukan kenyamanan**. Yang tampak mewah dari luar adalah prasyarat partisipasi.
+- **"Kecepatan dan kesegeraan adalah kenyamanan."** Dalam studi kasus kualitatif terhadap **21 [[undergraduate-education|mahasiswa sarjana]] dengan gangguan penglihatan** di tiga universitas Palestina, siswa memandang kesegeraan sebagai **persyaratan aksesibilitas mendasar, bukan kenyamanan**. Yang tampak mewah dari luar adalah prasyarat partisipasi.

@@ -1,7 +1,7 @@
 ---
 title: Autovalutazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -54,7 +54,7 @@ Entrambe contano in una [[assessment|progettazione della valutazione]] dell'era 
 
 Le pratiche che rientrano in questa categoria sono familiari: l'autovalutazione rispetto a una rubrica, la revisione di una bozza prima della consegna, l'autoverifica delle soluzioni a un problema, le [[reflection|consegne riflessive]] che chiedono cosa uno studente farebbe diversamente, e i compiti di predizione in cui lo studente stima il proprio rendimento e poi lo confronta. Il loro scopo è formativo. Uno studente che rivede la propria bozza rispetto a criteri sta provando la valutazione che anche la revisione tra pari e il feedback del docente allenano, e sta costruendo lo standard interno che userà quando nessuno lo guarda.
 
-L'evidenza che la tecnica funzioni, e su quale versione funzioni, viene principalmente dalla scrittura e dalla ricerca sull'apprendimento autoregolato. In uno studio comparativo sull'alfabetizzazione al feedback, studenti del primo anno di laurea (N = 118 in Cina, 56 in un gruppo GenAI e 62 in un gruppo tra pari) hanno svolto tre cicli di autovalutazione nell'arco di un semestre. Il vantaggio del gruppo GenAI sul gruppo tra pari è stato modesto, solo 0,17 punti di scala (eta quadrato parziale = 0,03), e la conclusione pratica dello studio è quella che ricorre sempre: l'autovalutazione ha bisogno di supporto graduale. Rubriche predefinite, linee guida per le consegne e schede di lavoro sono ciò che separa un ciclo di autovalutazione che costruisce [[feedback-literacy|alfabetizzazione al feedback]] da uno che produce [[cognitive-offloading|scaricamento cognitivo]].
+L'evidenza che la tecnica funzioni, e su quale versione funzioni, viene principalmente dalla scrittura e dalla ricerca sull'apprendimento autoregolato. In uno studio comparativo sull'alfabetizzazione al feedback, [[undergraduate-education|studenti universitari]] del primo anno (N = 118 in Cina, 56 in un gruppo GenAI e 62 in un gruppo tra pari) hanno svolto tre cicli di autovalutazione nell'arco di un semestre. Il vantaggio del gruppo GenAI sul gruppo tra pari è stato modesto, solo 0,17 punti di scala (eta quadrato parziale = 0,03), e la conclusione pratica dello studio è quella che ricorre sempre: l'autovalutazione ha bisogno di supporto graduale. Rubriche predefinite, linee guida per le consegne e schede di lavoro sono ciò che separa un ciclo di autovalutazione che costruisce [[feedback-literacy|alfabetizzazione al feedback]] da uno che produce [[cognitive-offloading|scaricamento cognitivo]].
 
 L'autovalutazione è anche il luogo in cui il ciclo dell'[[self-regulated-learning|apprendimento autoregolato]] diventa visibile come abilità piuttosto che come disposizione. In uno studio di statistica sulla laurea triennale, gli studenti che avevano ricevuto una formazione esplicita su un supporto graduale centrato sul ragionamento (suggerimenti progressivi e richieste di verifica) hanno ottenuto risultati migliori in un compito successivo affrontato senza assistenza del modello e hanno mostrato una migliore calibrazione dell'autovalutazione rispetto agli studenti che si erano appoggiati al modello in modo acritico. La parte interessante è la seconda misura: le stime che il gruppo formato dava della propria comprensione si allineavano meglio con ciò che sapeva realmente fare. Una tecnica rivolta alla riflessione ha cambiato una proprietà di misurazione dello studente.
 

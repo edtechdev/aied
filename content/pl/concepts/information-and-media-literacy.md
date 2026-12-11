@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T21:47:59-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -95,7 +95,7 @@ Czytane razem, obie strony bilansu sugerują regułę: SI może nieść obciąż
 
 **Zachowaj produkcję w programie.** Tworzenie mediów było pedagogiką, która czyniła krytykę konkretną; generowanie z SI może je wspierać tylko wtedy, gdy studenci badają wybory, które narzędzie podjęło za nich.
 
-**Ocenianie konstruktu jako wykonania, a nie postawy, wysuwa najsłabszy punkt na plan pierwszy.** W ośmiotygodniowym badaniu Code Craft z 28 tajskimi studentami kompetencje cyfrowe wzrosły z 1,51 do 2,82 w trzypoziomowej [[rubrics|rubryce]], ale porządkowanie informacji wyniosło średnio 1,92, a tworzenie informacji 2,05, wobec 2,36 dla komunikowania się i pracy z innymi ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij i Khlaisang, 2026]]). Najniższe wyniki przypadały stronie wytwórczej konstruktu, do której kurs kończący się na wyszukiwaniu i ocenie nigdy nie dociera.
+**Ocenianie konstruktu jako wykonania, a nie postawy, wysuwa najsłabszy punkt na plan pierwszy.** W ośmiotygodniowym badaniu Code Craft z 28 tajskimi [[undergraduate-education|studentami]] kompetencje cyfrowe wzrosły z 1,51 do 2,82 w trzypoziomowej [[rubrics|rubryce]], ale porządkowanie informacji wyniosło średnio 1,92, a tworzenie informacji 2,05, wobec 2,36 dla komunikowania się i pracy z innymi ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij i Khlaisang, 2026]]). Najniższe wyniki przypadały stronie wytwórczej konstruktu, do której kurs kończący się na wyszukiwaniu i ocenie nigdy nie dociera.
 
 **Umieść bibliotekarza lub specjalistę od mediów w przepływie pracy.** Najmocniejszy wynik dydaktyczny w tej literaturze pochodzi z projektu, w którym ludzką konsultację wbudowano, a nie oferowano po fakcie.
 
@@ -103,7 +103,7 @@ Czytane razem, obie strony bilansu sugerują regułę: SI może nieść obciąż
 
 ## Ograniczenia dowodów
 
-Większość badań tutaj jest mała, oparta na [[self-report-measures|samoocenie]] albo jedno i drugie: 236 studentów w jednej ankiecie, 36 dzieci w jednej interwencji, 412 bibliotekarzy oceniających siebie. Widoczność bibliometryczna nie jest praktyką, a autorzy scientometryczni mówią to wprost. Żadne badanie w korpusie nie ocenia połączonego programu kompetencji informacyjnych i medialnych, a narzędzia detekcji i fact-checkingu, które zaleca literatura praktyczna, są w tych źródłach w dużej mierze niezmierzone. Twierdzenie, że weryfikacja oparta na SI poprawia wyniki, należy traktować jako hipotezę projektową, dopóki ktoś nie przetestuje jej wobec grupy kontrolnej.
+Większość badań tutaj jest mała, oparta na [[self-report-measures|samoocenie]] albo jedno i drugie: 236 studentów w jednej ankiecie, 36 dzieci w jednej interwencji, 412 bibliotekarzy oceniających siebie. Widoczność bibliometryczna nie jest praktyką, a autorzy scientometryczni mówią to wprost. Żadne badanie w korpusie nie ocenia połączonego programu kompetencji informacyjnych i medialnych, a narzędzia detekcji i fact-checkingu, które zaleca literatura praktyczna, są w tych źródłach w dużej mierze niezmierzone. Twierdzenie, że weryfikacja oparta na SI poprawia wyniki, należy traktować jako hipotezę projektową, dopóki ktoś nie przetestuje jej wobec grupy kontrolnej. Pokrewny wątek władzy i oporu rozwija [[critical-ai-literacy|krytyczna kompetencja w zakresie SI]].
 
 ## Częste błędne wyobrażenia
 

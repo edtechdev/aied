@@ -1,7 +1,7 @@
 ---
 title: "Học tập cảm xúc – xã hội (Social-Emotional Learning)"
 created: "2026-11-30T10:18:40-05:00"
-updated: "2026-11-30T10:18:40-05:00"
+updated: "2026-12-10T23:00:43-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/social-emotional-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,7 @@ Một năng lực SEL cốt lõi (tự nhận thức/tự quản lý) định h�
 ### Xấu hổ, tội lỗi và các phản ứng cảm xúc với việc dùng AI
 Cảm xúc điều tiết *cách* học sinh làm cho việc dùng AI của mình trở nên hữu hình. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (19 sinh viên ngành máy tính) phát hiện xấu hổ và tội lỗi hành động như những bộ điều tiết xã hội đối với việc dùng AI, thúc đẩy các hành vi giấu giếm và tiết lộ có chọn lọc, tạo ra những vòng xoáy làm giảm quyền chủ động. [[ai-anxiety-strategic-regulation-writing-2026|Lo âu về AI]] có thể được chuyển hóa thành việc điều tiết chiến lược AI như một nguồn lực học tập. Những điều này kết nối nhận thức xã hội và tự quản lý của SEL với [[academic-integrity|liêm chính học thuật]] và việc dùng AI có trách nhiệm.
 
-### Lòng tin và cảm giác thuộc về
+### Lòng tin và [[belonging|cảm giác thuộc về]]
 SEL hỗ trợ việc học mang tính quan hệ và sự gắn kết xã hội. [[finkelstein-principled-ai-education-2025|Giáo dục AI có nguyên tắc]] và [[ai-chatbot-collective-efficacy-collaborative-learning|chatbot AI cho học tập cộng tác]] kết nối với **cảm giác thuộc về** và tự hiệu quả tập thể — niềm tin chung vào khả năng của một nhóm trong việc hoàn thành nhiệm vụ. Bản premortem của Brookings nhấn mạnh rằng sự phụ thuộc quá mức vào AI đe dọa phúc lợi cảm xúc – xã hội, các quan hệ giữa giáo viên và đồng nghiệp, và [[privacy|quyền riêng tư]]/an toàn của học sinh — những chiều của cảm giác thuộc về và sự kết nối. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Lòng tin giữa giáo viên và học sinh]] là trung tâm của việc AI có được cảm nhận là hỗ trợ hay không.
 
 Có một cạnh sắc hơn ở cảm giác thuộc về: sự đồng cảm tìm đến từ AI có thể bị trừng phạt. [[shastry-gray-empathy-offloading-2026|Shastry và Gray (2026)]] cho người tham gia đọc về một học sinh đang khổ sở, người này tìm đến một [[conversational-ai|chatbot]], một người bạn, một nhà trị liệu, hoặc không ai cả. Ở điều kiện chatbot, người tham gia bí mật báo cáo mức sẵn lòng ủy thác thấp nhất, rồi dùng nhiều từ chỉ sự dửng dưng nhất về học sinh đó và đánh giá họ là xa lạ và tuyệt vọng hơn. Sự đánh giá của bạn bè về con đường tìm đến AI làm trầm trọng thêm việc giấu giếm đã ghi nhận ở trên, đó là lý do các chuẩn mực về tiết lộ thuộc về thiết kế SEL chứ không chỉ thuộc chính sách liêm chính.

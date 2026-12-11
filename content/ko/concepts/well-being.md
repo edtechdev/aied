@@ -1,7 +1,7 @@
 ---
 title: 웰빙
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T19:49:55-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-05T09:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -74,15 +74,23 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 고등 교육에서 대화형 AI에 관한 28개 연구를 대상으로 한 범위 검토는 디지털 웰빙이 명시적인 설계 목표로 고려되는 경우가 드물었고, 대부분의 연구가 학습 성과, 사용성, 만족도, 기술 수용성을 대신 평가했음을 발견했습니다. 이것이 증거가 남긴 평가 격차이며, 이 검토의 네 번째 원칙인 책임 있는 AI 사용과 디지털 웰빙은 검토 대상 설계들이 그것을 갖추지 못했기 때문에 존재합니다([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
+기반시설 붕괴 아래에서 웰빙 질문은 잠재력이 아예 활성화될 수 있는지가 됩니다. [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub과 Shuayb]]는 가자에서 교수진 아홉 명을 인터뷰하여, 그들이 고잠재력 학생의 성적 하락을 능력 상실이 아니라 막힌 경로로 읽고, AI 지원 학습을 전력, 기기, 연결성, 멘토링에 조건부인 안내된 증강으로만 받아들인다는 것을 발견했습니다. 웰빙 문헌은 작동하는 기관 안의 스트레스와 소속을 다룹니다. 이 설명은 기관 자체가 손상되어 전력과 대역폭이 필요한 도구가 개입이 될 수 없는 사례를 더합니다.
+
+AI 사용과 웰빙의 관계는 단조롭지 않을 수 있습니다. [[yang-ai-empowerment-paradox-inverted-u-2026|Yang]]은 새 데이터가 아니라 이론적 분석에서, 학생이 AI를 역량 강화로 평가하는 동안에는 임파워먼트가 상승하다가 위임이 자율성과 지각된 역량을 잠식하면 떨어지며, 디지털 번아웃이 매개 단계이고 학업적 자기효능감이 경계라고 주장합니다. 그 논증은 검증되지 않았고 저자 자신도 그렇게 말하지만, 현재 증거 기반이 확인하도록 설계되지 않은 예측을 합니다. 같은 양의 AI 사용이 학생이 자신이 여전히 무엇을 하고 있다고 믿는지에 따라 한 강좌에서는 도움이 되고 다른 강좌에서는 해로울 수 있다는 것입니다.
+
 **행정 직원의 직무 웰빙.** [[zeng-ai-adoption-wellbeing-higher-ed-management-2026|Zeng과 Kasim(2026)]]은 광저우 대학 관리 직원 320명을 설문하고 직무 요구–자원(Job Demands–Resources) 관점에서 AI 도입을 모형화했습니다. 도입은 직무 웰빙과 직접적인 연관을 보이지 않았으나 기술스트레스를 높였고, 그 기술스트레스가 웰빙을 낮췄으며, 지각된 조직 지원이 그 스트레스 경로를 완충했습니다. 도입 강도는 더 나은 직무 결과를 대신할 수 없으므로, 대학은 배포와 함께 기술스트레스와 지원을 추적해야 합니다.
 
 한 기관에서 나온 가장 분명한 유병률 수치는 영국의 한 대규모 대학 설문에서 나옵니다. 응답자 2,020명 가운데 4분의 1이 지난 6개월 동안 정신 건강 지원을 위해 생성 AI를 사용했다고 보고했습니다. [[lambert-genai-mental-health-support-students-2026|Lambert와 동료들(2026)]]은 검증된 긍정적 웰빙 척도에서 웰빙이 더 낮은 학생, 장애를 신고한 학생, 26~29세 학생, 아시아계라고 밝힌 학생에게 사용이 집중되었음을 발견했습니다. 그리고 2.7%는 자해 생각을 경험하는 중에 그 도구에 의지했다고 말했습니다. 이것은 상담 서비스 밖에서 작동하는 지원 경로이며, 저자들이 대학이 그것을 참신한 것으로 다루기보다 미리 예상해야 한다고 주장하는 이유입니다. 한계는 큽니다: 한 기관, 9.1%의 응답률, 자기보고된 사용입니다.
+
+청소년 정신 건강 검토는 같은 그림의 설계 쪽을 제공합니다. 말레이시아의 청소년과 청년을 위한 AI 기반 디지털 정신 건강 개입 57개 연구에 대한 PRISMA 검토는 한 연구에서 사용 후 수용도가 8.3%에서 36.8%로 올랐고 다른 연구에서는 53.19에서 44.62로 떨어졌다고 보고합니다. 그것은 그 발산을 노출이 아니라 상호작용 설계가 수용을 결정한 것으로 읽고, 나머지를 참여, 치료적 동맹, 효과성, 윤리를 중심으로 조직합니다(Mohd Shah & Mohd Zaharim, 2026, [*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)). 캠퍼스 서비스를 정당화하는 데 쓰기 전에 두 가지 주의가 적용됩니다. 이 검토는 어떤 교육 환경도 어떤 학습 성과도 살피지 않으므로 교수법이 아니라 학생들이 찾는 지원을 말하며, 6개 항목 평가는 포함된 57개 연구 모두를 100%로 점수화했으므로 더 강한 증거와 약한 증거를 구별할 수 없습니다.
 
 **[[longitudinal-research|종단]] 데이터도 같은 방향을 가리키되, 측정상의 단서가 붙습니다.** [[folk-dunn-chatbot-companionship-loneliness-2026|Folk and Dunn (2026)]]은 서구 4개국의 성인 2,149명을 12개월에 걸친 네 차례의 설문으로 추적했습니다. 단일 문항 정서적 고립 측정에서, 더 많은 챗봇 사용은 4개월 후 더 많은 외로움을 예측했고(β = 0.07~0.08) 외로움은 더 많은 사용을 예측했습니다(β = 0.06). 20문항 사회적 연결 척도에서는 두 번째 방향만 성립했습니다. 덜 연결되어 있다고 느끼는 것이 더 많은 사용을 예측했으나(β = −0.09~−0.07), 사용은 이후의 연결을 유의하게 예측하지 못했습니다(p = .369). 저자들은 이 분석을 탐색적이라고 부르며, 이 불일치는 외로움을 한 가지 이상의 방식으로 측정해야 할 이유입니다.
 
 ## 설계 고려사항으로서의 웰빙
 
 되풀이되는 주제는 웰빙이 AI 교육에서 의도적인 설계 고려사항이어야지 사후 고려가 아니라는 것입니다. 이것은 다음을 의미합니다: AI가 인간 관계를 대체하기보다 지원하도록 설계하는 것; 학생이 [[anxiety-and-stress|AI 유발 불안]]이나 과잉 의존을 경험하기보다 주체성과 자신감을 유지하게 하는 것; AI를 통합하는 교육자의 역량과 웰빙을 뒷받침하는 것; 그리고 [[learning-gains|학습 결과]]뿐 아니라 AI 시스템의 학생과 교사 웰빙에 대한 효과에 대해서도 [[ai-ed-evaluation|AI를 평가]]하는 것. [[research-methods-aied|연구]]는 웰빙을 [[motivation|동기]], [[self-regulated-learning|자기조절 학습]], [[student-experience|학생 경험]](소속과 참여)에 연결합니다. [[daoism-ai-education-philosophy-2026|Xie(2026)]]은 여기에 맞는 교육적 목적을 주장합니다: 도가의 "Zhenren"(真人) 반이상이 마찰 없는 최적화를 "기른 전체성"으로 대체하고, 학습을 자아, 사회, 우주의 조화로운 통합으로 재구상하며, "어떤 학생도 단지 관리될 데이터셋이 아니라 평정을 이룰 수 있는 전체 존재"임을 고집합니다.
+
+GenAI가 웰빙을 지원하는지 훼손하는지는 행위 수준에서 답할 수 없을 수 있습니다. 다섯 개의 친구 삼인조에서, 학생들은 이해관계와 과제에 따라 선을 그어 짧은 디코딩을 준비로, 에세이 초안 작성을 대체로 다루었고, 저자들은 같은 설명 요청도 학생이 다음 문제를 혼자 풀었을 때는 증강으로, 모형을 기다렸을 때는 대체로 읽었습니다. 기록은 점수 없이 여덟 가지 Flourishing Scale 요소에 비추어 코딩되었으므로, 이것은 [[self-efficacy|역량]]과 [[deskilling|위축]]에 관한 증언이지 웰빙 결과가 아닙니다. 그것이 더하는 것은 사용 빈도가 둘을 구별할 수 없다는 점입니다([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham 외, 2026]]).
 
 **사회정서적 증거 기반은 누가 행동해야 하는지를 말하지 않습니다.** AI와 [[social-emotional-learning|사회정서 학습]]이 교차하는 지점의 65개 연구에 대한 [[meta-analysis-systematic-review|체계적 검토]]는 거의 4분의 3이 정책적 함의를 언급하지 않았고, 언급한 소수도 프라이버시, [[teacher-education|교사 훈련]], 자원 배분에 대해 행위자별 지침을 거의 제공하지 않았음을 발견했습니다([[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]]). 따라서 설계 고려사항으로서의 웰빙은 효과에 관한 증거는 있으나 책임에 관해서는 거의 없으며, 누가 그것을 위해 설계할 것인가라는 질문을 문헌이 아니라 기관에 남깁니다.
 

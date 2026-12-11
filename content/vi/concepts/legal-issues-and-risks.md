@@ -1,7 +1,7 @@
 ---
 title: "Các vấn đề và rủi ro pháp lý"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-11-30T10:21:09-05:00"
+updated: "2026-12-10T23:51:42-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -14,7 +14,7 @@ audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: "concepts/legal-issues-and-risks"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,7 @@ Bản quyền là câu hỏi pháp lý khác trong lãnh địa này, và nó ch
 
 ### Vượt ra ngoài cổng trường
 
-Đối với các chương trình chuyên môn, rủi ro không kết thúc ở lễ tốt nghiệp. Gutowski và Hurley ghi nhận rằng các quy tắc ứng xử nghề nghiệp ràng buộc những luật sư đang hành nghề — nghĩa vụ năng lực công nghệ, bảo mật, giám sát người khác sử dụng công cụ, tính ngay thẳng với tòa — đã gắn với việc sử dụng AI, và rằng thẩm quyền [[hallucination-risk|bịa đặt]] đã dẫn đến các chế tài đối với những người hành nghề nộp các vụ án bịa đặt. Lô-gic chuyển giao tương tự áp dụng ở bất cứ đâu có một giấy phép, một đăng ký hoặc một nghĩa vụ luật định đi theo người tốt nghiệp, đó là lý do vì sao các trang ngành về [[legal-education|Giáo dục pháp luật]] và [[medical-education|các ngành y tế]] thuộc về bên cạnh trang này.
+Đối với các [[professions-education|chương trình chuyên môn]], rủi ro không kết thúc ở lễ tốt nghiệp. Gutowski và Hurley ghi nhận rằng các quy tắc ứng xử nghề nghiệp ràng buộc những luật sư đang hành nghề — nghĩa vụ năng lực công nghệ, bảo mật, giám sát người khác sử dụng công cụ, tính ngay thẳng với tòa — đã gắn với việc sử dụng AI, và rằng thẩm quyền [[hallucination-risk|bịa đặt]] đã dẫn đến các chế tài đối với những người hành nghề nộp các vụ án bịa đặt. Lô-gic chuyển giao tương tự áp dụng ở bất cứ đâu có một giấy phép, một đăng ký hoặc một nghĩa vụ luật định đi theo người tốt nghiệp, đó là lý do vì sao các trang ngành về [[legal-education|Giáo dục pháp luật]] và [[medical-education|các ngành y tế]] thuộc về bên cạnh trang này.
 
 ## Những câu hỏi còn mở
 

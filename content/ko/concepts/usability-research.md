@@ -1,7 +1,7 @@
 ---
 title: 사용성 연구
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:06:58-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -54,6 +54,7 @@ connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivem
 - **AI 학습 도구 평가.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]], [[anvil-ai-educational-animations|교육 애니메이션]]이 사용성과 UX를 위해 평가됩니다.
 - **인간–로봇 및 [[conversational-ai|대화형 AI]] 상호작용.** [[icub-humanoid-storytelling-llm-hri-2025|휴머노이드 이야기 연구]]는 [[llm|대규모 언어 모델]] 기반 상호작용에 대한 명시적인 사용성 연구입니다. [[conversational-ai-agents-umbrella-review-2026|대화형 AI 에이전트에 관한 엄브렐라 검토]]는 사용성과 상호작용의 질을 반복적으로 나타나는 주제로 지목합니다.
 - **설계와 개선.** 사용성 결과는 반복적 설계에 투입되어([[design-thinking|디자인 씽킹]]과 [[learning-design|학습 설계]] 참고) 효과성 시험 이전에 또는 그것과 나란히 도구를 개선합니다.
+- **설계 실패의 진단으로서의 사용성 속성.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]]는 닐슨의 다섯 속성 — 학습 가능성, 효율성, 기억 가능성, 오류, 만족 — 을 교육용 AI 에이전트에 겨냥합니다. 그녀의 논증은 이 가운데 어느 하나에서든 격차가 학생의 오용이 아니라 산출물 자체에 내장된 학습 실패라는 것입니다. 이 유형론은 개념적이며 측정 도구를 제시하지 않습니다.
 - **맥락을 아우르는 하나의 기기, 그리고 그것을 제한하는 상한.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]]는 영역, 과업, 기기를 고정한 채 교육 수준만을 달리하여, 144명의 학생이 893개의 피드백 답변과 237개의 보고서에 남긴 평정이 학문을 넘어 맥락을 비교할 수 있게 했으며, 수준 간에 차이를 보인 것은 지각된 정확성뿐이었습니다. 이 연구는 또한 이런 종류의 사용자 평가의 한계를 지목합니다. 학생들의 72.2%에서 86.4%가 5점 중 최소 4점을 평균으로 남겼고, 저자들은 자신들의 비유의미한 차이가 사전에 여유폭이 설정되지 않았기 때문에 동등성을 확립하지 못한다고 밝힙니다.
 - **결과의 일부로서 보고된 평가자 설계.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]]는 25명의 영역 일치 전문가가 "표준 [[online-teaching-and-learning|MOOC]] 강의의 질"에 닻을 둔 [[rubrics|rubric]]에 대해 92개의 재생성 강의를 판단하게 하며, 각 영상을 단 한 명의 검토자(k = 1)에게 배정하여 반복 평정을 모으는 대신 패널을 말뭉치의 더 많은 부분에 퍼뜨렸습니다. 그 절충점은 숨겨지지 않고 모델링됩니다. 무작위 절편 모형은 잔차 분산의 약 35%를 검토자에게 귀속시키며(ICC = 0.35), 구간은 검토자 기준으로 묶입니다. 그것이 전문가 패널이 "87%가 기준 이상"을 정직한 범위와 함께 보고할 수 있는 방식입니다.
 

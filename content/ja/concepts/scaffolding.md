@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: 足場かけ
 created: "2026-10-10T22:53:44-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:13:59-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
-connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026]
+connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -70,7 +70,7 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 
 - **ペース配分もまた足場かけである。** [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier（2025年）]]は、内容の足場かけを、週ごとの時間枠、進捗ダッシュボード、節末の確認という時間的な層と対にしています。ペース配分がなければ、600人を超える学習者のほぼ25%が最終週に始め、その95%が失敗しました。
 
-- **学習者の現在の境界における閉ループの足場かけ:** [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu、Luo、Li (2026)]]は、パフォーマンスの音声と楽譜にわたる[[multimodal|マルチモーダルAI]]な誤り検出が[[reinforcement-learning|強化学習]]で生成された練習曲の報酬となり、難易度が固定のシラバスではなく学習者の現在の境界に従う、[[music-education|音楽教育]]のループを構築しました。生成された練習の軌跡は、コサイン類似度のピーク0.962で学習者の技能プロファイルと一致し、学部生120人を対象とした12週間の準実験では、群×時間の交互作用が足場かけを受けた群を有利にしました(beta = 0.52, 95% CI [0.31, 0.73])。自動化された足場かけには2つの限界が伴います。誤り検出は判断ではなく選別であり、リズムの誤りに対する精度89.7%は、検出された誤りの約10件に1件は誤検出であることを意味します。そして専門家による盲目評価では、音楽的な表現の支援がこのシステムの最も弱い領域と評され、解釈は教師に委ねられています。
+- **学習者の現在の境界における閉ループの足場かけ:** [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu、Luo、Li (2026)]]は、パフォーマンスの音声と楽譜にわたる[[multimodal|マルチモーダルAI]]な誤り検出が[[reinforcement-learning|強化学習]]で生成された練習曲の報酬となり、難易度が固定のシラバスではなく学習者の現在の境界に従う、[[music-education|音楽教育]]のループを構築しました。生成された練習の軌跡は、コサイン類似度のピーク0.962で学習者の技能プロファイルと一致し、[[undergraduate-education|学部生]]120人を対象とした12週間の準実験では、群×時間の交互作用が足場かけを受けた群を有利にしました(beta = 0.52, 95% CI [0.31, 0.73])。自動化された足場かけには2つの限界が伴います。誤り検出は判断ではなく選別であり、リズムの誤りに対する精度89.7%は、検出された誤りの約10件に1件は誤検出であることを意味します。そして専門家による盲目評価では、音楽的な表現の支援がこのシステムの最も弱い領域と評され、解釈は教師に委ねられています。
 
 ## 発達の最近接領域とのつながり
 
@@ -90,6 +90,8 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 - **AIを構想の段階ではなくコースごとに配置する。** 6つの着手の配置の枠組みは、最初の難しい試みと最終的な支援なしの点検からAIを遠ざけ、その間でヒント、例、ドリルのためにそれを認めます。もしAIが課題を努力を要しないものに感じさせるなら、それは誤った場所にあります([[brcic-effortless-trap-productive-struggle-2026|Brcic & Frljic, 2026]])。
 
 足場かけは、最大限ではなく状況に応じたものでなければなりません。[[zhang-tutormoments-2026|Zhangら(2026)]]はTutorMomentsを導入し、LMチューターが支援が必要なときにのみ足場かけし、学生が準備できたときに厳格さを促し、過剰な足場かけ(状況が要求する以上に認知的負荷を下げること)を避けるかどうかを評価します。最小限のプロンプトを与えられた最先端モデルは、生産的な試行錯誤を犠牲にして既定で過剰な足場かけを行います。
+
+**アイデアを供給することは、計画を支えることと同じではない。** 8〜14歳の子ども19名を対象とした2回の4日間の[[writing-education|物語執筆]]ワークショップでは、アイデアボタンのある版が作文時間の49.9%を計画に費やしたのに対し、プロンプトのみの版では39.8%であり、文章化は47.5%対59.8%だった。改訂はいずれも3%未満にとどまった。彼らの物語は語彙の多様性で高く（69.40対59.22）、参照的結束性（24.50対51.67）と物語性（55.00対70.22）で低かった——これはコホート比較であり、効果の推定ではない。利得とコストは、同じテキストの異なる次元に現れた（[[han-ai-story-suggestions-childrens-writing-2026|Han ら（2026）]]）。
 
 - **生産的な試行錯誤を足場かけるAI。** [[kim-ai-productive-failure-adult-2026|Kimら(2026)]]は、足場かけを生産的な試行錯誤の領域に保ち、答えを与えることに崩壊させないAIの設計原理(非指示的な支援、省察的な設計、[[human-in-the-loop-ai|ヒューマン・イン・ザ・ループ]])を導き出しています。[[puech-pedagogical-steering-llm-productive-failure-2025|Puechら(2025)]]は、[[llm|大規模言語モデル（LLM）]]チューターが厳密に必要なときにのみ助けを与えるように操縦できることを示しています。学習者自身の努力を保つ足場かけです。
 
@@ -113,9 +115,15 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 
 足場はツール側ではなく課題側に置くこともできる。43名の力学クラスでは、GPT-5とのやり取りは討論セッション中は大半が手順（レシピ）の要求だったが、最低3回の反復的なやり取りを求め、問題文の貼り付けをしないよう注意を促す成績評価付きの学期末課題では様相が変わった。コード化された発話のうちレシピを求めるものは52%から22%へ減少し、物理的意味について思考発話（think-aloud）を求めるものは0%から25%へ増加した（[[stone-gpt5-kinematics-sensemaking-2026|Stone, Zhang & Utter, 2026]]）。この二つの状況の間でモデルは変わっていない。変わったのは、学生が従って取り組んだ仕様の方である。
 
+- **比較こそが足場である。** Saxena（2026）は、4名の現職数学教師に、代数の課題について高次の問いを独力で設計させ、その後ChatGPTとともに問いを生成・改訂させた（[[saxena-scaffolding-questioning-mathematics-2026|Saxena（2026）]]）。認知的徒弟制を通して読むと、AIは教師たちの問いの集合に欠けていた下位類型——転移を問う問いと構造の比較——を提示し、汎用のプロンプトから学年に固有のプロンプトへ、さらに方略に固有のプロンプトへと辿られた改訂のサイクルが、彼らの教授意図が鋭くなる場所だった。モデルは自分たちの特定の生徒について何も知らないという教師たちの異議は、この足場かけが供給できるものの境界を示している。
+
 - **順序は、足場を選ぶことだけでなく設計上の変数でもある。** [[kozachek-orchestrating-scaffolding-agents-2026|KozachekとJanson (2026)]]は、概念マッピングの課題で4つの専門エージェントにそれぞれ1種類の足場を割り当て、メタ認知エージェントが最初に走ったときに概念マップの伸びが最も大きくなった一方、概念的エージェントが最後に走ったときにはほとんど伸びなかったことを見出しました。
 
 臨床領域における段階的なGenAIの足場かけは、現時点では効果ではなく、設計と認識についての結果を持っています。4段階の局所解剖の枠組みは、事前学習から献体の解剖、外科医が主導する症例分析、シミュレーションまでGenAI支援を走らせ、124名の学生に対して各段階での監督の取り決めを指定し、単元の平均が70.37%から75.37%、認識が5段階尺度で3.43から3.99であったと報告しました([[ren-generative-ai-regional-anatomy-framework-2026|Renら(2026)]])。比較群も事前のベースラインもなく、著者らもそう述べています。この研究は設計と、学生がそれをどう読んだかを記録するものであり、認知的負荷による説明は著者らの解釈にとどまります。
+
+**提供の順序は細部ではなく設計上の変数である。** 2つのオーケストレーションされたAIシステムが、192名の学生に同一の概念的・手続き的・方略的・メタ認知的足場を提供した。唯一の違いはメタ認知を最初に置くか最後に置くかであり、汎用エージェントに対して利得を生んだのはメタ認知先行の群だけだった（[[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek ら（2027）]]）。足場の強度は一定に保たれていたため、効果は順序に属する。内容を受け取る前にアプローチを計画する学習者は、内容を受け取ってから振り返る学習者とは、その内容の扱い方が異なる。順序づけは、フェードや条件依存と同じ設計の語彙に属する。
+
+対話的な診断は、規則に導かれる形式を可視化できる。ETQ-AIは、教師の異議に対して、その項目が依拠するメタ分析のエビデンスを名づけることで答える。これは、弁護可能な足場かけと、自信に満ちた断言の違いである（[[etq-ai-conversational-teacher-training-2026|Miranda & Calvani（2026）]]）。
 
 - **量より配置。** 65件の研究の[[network-analysis|認識論的ネットワーク分析]]は、足場が課題のどの時点で入るかによって足場を分けています。最初の問いの前に確立された教師の媒介は、委任を計画志向のネットワークの内側に定位させ、生成中の省察的なプロンプトは委任を計画から切り離したままにし、両者を組み合わせた条件が生産的な関与を最も頻繁に報告しましたが、それは8件という小さな群の中でのことでした([[yu-verification-without-criteria-2026|Yuら(2026)]])。課題が枠づけられた後に置かれた摩擦は、基準を供給できません。基準を設定する瞬間はすでに過ぎているからです。
 - **構造化されたプロンプトは汎用のプロンプトに勝り、得点ではなく過程を改善する。** [[liu-xin-cai-genai-self-explanation-2026|Liu、Xin、Cai (2026)]]は113名の学生に誤りを自己説明させました。二段階のプロンプト(誤りを特定し、次に概念を訂正する)は、説明の質を1.87へと引き上げました。汎用のプロンプトでは1.40、プロンプトなしでは1.10であり、理解の向上は伴いませんでした。

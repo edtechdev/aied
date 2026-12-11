@@ -1,7 +1,7 @@
 ---
 title: Funkcje wykonawcze (Executive Function)
 translation_of: concepts/executive-function
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 research_method: [literature review]
@@ -20,7 +20,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T20:02:22-05:00"
-updated: "2026-12-01T20:02:22-05:00"
+updated: "2026-12-10T21:46:26-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -76,11 +76,15 @@ Ayasrah i współpracownicy dają temu konstruktowi instrument pomiarowy zbudowa
 
 Wynik ostrzega przed traktowaniem funkcji wykonawczych jako jednej rzeczy. Przełączanie zadań przewidywało wykonanie w wymagającej sytuacji społecznej. Hamowanie i samoopisowa regulacja — nie. Próba była mała, a analiza poziomów zlewała trzy poziomy w jeden, więc to sygnał, a nie ustalony efekt.
 
+Dzieci i dorośli wykonujący identyczne zadanie z ChatGPT różnili się w sposobie zaangażowania sieci kontrolnych — sprzężenie czołowo-ciemieniowe z siecią istotności było silniejsze u dorosłych i tylko tam wiązało się z kreatywnością, choć kreatywność mierzona poza skanerem była podobna w obu grupach ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus i in. (2026)]]). Wynik zadania może stać na tym samym poziomie w różnych grupach wiekowych, podczas gdy mechanizm wykonawczy za nim dopiero się składa.
+
 ## Wsparcie, dostosowanie i rama etyczna
 
 [[deep-adhd-ai-cognitive-emotional-ethical-2026|Przegląd Deep, Ghosh i Natoli]] z 28 badań nad SI dla studentów z ADHD traktuje technologię jako lukę we wsparciu, a nie diagnostyczną. Narzędzia obejmują od wyjaśnialnych klasyfikatorów po adaptacyjne planery i agentów konwersacyjnych. Przegląd donosi obietnicę i granicę: model pupilometryczny osiągnął AUROC 0.856, podczas gdy klasyfikator SVM osiągnął dokładność 66.1 do 68.8 procent, poniżej tego, czego wymagałoby użycie kliniczne.
 
 Ich dyskusja etyczna uogólnia się poza ADHD. Dostosowanie, prywatność, zgoda i nadmierne poleganie należą do tego samego pytania. Narzędzie, które dobrze kompensuje, może usunąć praktykę, która zbudowałaby zdolność, a uczący się najmniej zdolny do oceny tego kompromisu jest często tym, kto najbardziej potrzebuje kompensacji. To argument za łączeniem wsparcia z okresową pracą bez pomocy, nie za wstrzymywaniem wsparcia.
+
+Rama dostosowania rzadko dociera jednak do interfejsu, choć to interfejs wyznacza wymagania. Neuroróżnorodni studenci streszczający w Copilocie opisywali długie sesje jako „koszmar przewijania" i tracili orientację, co zawiera każdy wątek rozmowy — tarcie, które nazywali porażką projektową karzącą ich, a nie osobistym deficytem ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett i Compton (2027)]]). Utrzymanie miejsca między wątkami jest pracą pamięci roboczej, a interfejs, który zostawia ją uczącemu się, obciąża go kosztem architektury platformy.
 
 ## Dokąd zmierza konstrukt
 

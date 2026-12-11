@@ -1,7 +1,7 @@
 ---
 title: "IA com humano na alça (HITL)"
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T19:53:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ confidence: medium
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/human-in-the-loop-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -95,7 +95,7 @@ O desenho com humano na alça tornou-se central para as discussões desta base d
 - **Reenquadrado como parceiro analítico de apoio.** [[marrone-genai-qualitative-coding-metacognitive-reflections-2026|Marrone et al. (2026)]] reenquadram o humano-na-alça de um portão de aprovação para um parceiro analítico de apoio cujas classificações erradas e casos limítrofes se tornam insumos para a negociação de sentido humana, e não defeitos a filtrar. Em sua codificação em nível de frase de 18.883 amostras rotuladas, o modelo detectou presença de construto com 81,94% de acurácia geral, mas nunca julgou qualidade ou relevância, de modo que casos disputados voltaram ao refinamento humano do livro de códigos.
 - **Agência de quem aprende.** Manter um humano na alça preserva a [[agency|agência]] e apoia a [[self-regulated-learning|aprendizagem autorregulada]], contrapondo-se à [[cognitive-offloading|dependência excessiva]] que a assistência plenamente autônoma pode induzir.
 
-- **São os próprios estudantes que colocam o humano na ponta de alto impacto.** Entre 93 graduandos, 81,7% preferiram correção humana para um trabalho final que valia 40% da nota, 75 de 93 quiseram que a IA auxiliasse em vez de substituir os corretores, e 69 quiseram que a correção por IA fosse sempre revisada por humanos ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
+- **São os próprios estudantes que colocam o humano na ponta de alto impacto.** Entre 93 [[undergraduate-education|graduandos]], 81,7% preferiram correção humana para um trabalho final que valia 40% da nota, 75 de 93 quiseram que a IA auxiliasse em vez de substituir os corretores, e 69 quiseram que a correção por IA fosse sempre revisada por humanos ([[when-students-prefer-ai-scoring-feedback-2026|Yildirim-Erbasli et al. (2026)]]).
 - **Confiança e calibração.** A supervisão humana transparente apoia a [[trust-calibration|calibração da confiança]] — quem aprende e quem ensina sabem que um humano qualificado está por trás do sistema.
 - **Critérios visíveis antes da revisão elevam a concordância.** [[calibrating-trustworthiness-llm-education-2026|Coscia et al. (2026)]] concluíram que expor métricas de confiabilidade aos revisores enquanto eles comparavam respostas de LLM elevou a concordância interavaliadores do alfa de Krippendorff 0,3987 para 0,4931, enquanto acrescentar mais medidas adicionava sobrecarga cognitiva sem retorno.
 - **Agência delimitada como arquitetura, e não como ressalva.** O framework AGAI-HE de [[ilieva-agentic-genai-higher-education-2026|Ilieva et al. (2026)]] para apoio [[agentic-ai|agêntico]] à aprendizagem embute a supervisão no próprio modelo, como uma terceira camada ao lado das camadas de fluxo pedagógico e apoio agêntico: ele define uso aceitável de IA, fronteiras pedagógicas, regras de [[privacy|privacidade]], exigências de [[ai-use-disclosure|divulgação]], verificação de fontes, pontos de controle do instrutor, mecanismos de [[academic-integrity|integridade]] e responsabilização humana final, e exige que toda função agêntica remonte a uma exigência de aprendizagem, propósito de avaliação ou controle de governança. É uma instanciação concreta do princípio de que o HITL é uma propriedade de desenho de sistema, e não uma declaração de política — e o estudo de percepção dos autores com 130 estudantes é um lembrete de que acrescentar orquestração agêntica sob essa supervisão não se registrou, por si só, como apoio de aprendizagem melhor que um chatbot.
@@ -108,6 +108,8 @@ O desenho com humano na alça tornou-se central para as discussões desta base d
 - **Avaliação e correção automatizadas:** sistemas de HITL combinam geração/correção por IA com validação humana ao longo da correção de respostas curtas ([[cong-confidence-asag-2026|Cong, 2026]]), da avaliação de autoexplicações ([[llm-automated-assessment-student-self-explanations|Lekshmi-Narayanan, 2026]]) e da [[automated-essay-scoring|correção de redações]] ([[psyscore-essay-scoring-zpd-feedback|Xia, 2026]]). [[cvengros-grading-handwritten-chemistry-ai-2026|Cvengros & Kortemeyer]] instanciam isso na correção manuscrita de [[chemistry-education|química]] geral de alto impacto: como a confiabilidade de um [[multimodal|LLM]] multimodal varia por formato de resposta (respostas textuais e de reação química são confiáveis, enquanto desenho e gráficos pontuam pior que o aleatório) e falsos positivos passam não detectados pelos estudantes, eles convertem notas brutas de IA em uma política seletiva de aceitar/adiar usando filtros de confiança — limiares de crédito parcial, um limiar de risco baseado em [[item-response-theory|IRT]] e exclusão por tipo de problema —, adiando itens incertos e gráficos aos humanos, abordagem que os autores atrelam a frameworks [[regulation|regulatórios]] que designam a IA na [[assessment|avaliação educacional]] como de alto risco e exigem supervisão humana documentada.
 - **Sistemas de feedback:** exigem supervisão humana documentada.
 - **Correção HITL operacional em uma avaliação nacional (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] instanciam o HITL em escala institucional na prova Acredita EB do Uruguai. Como os erros do corretor por LLM são sistematicamente conservadores (subpontuação), o fluxo de trabalho usa uma lógica de ponto de decisão que roteia revisão humana exatamente aos candidatos cujo resultado de aprovação/reprovação depende da seção de Escrita — respostas aprovadas marcadas pela IA são aceitas com confiança, enquanto reprovações marcadas pela IA (15,3–16,5% dos casos) são verificadas por corretores especialistas, cortando a carga de correção integral em ≥50% com risco residual de aprovação por erro de IA de apenas 0,2–0,6%. Esse é o HITL como estratégia de alocação de recursos: humanos arbitram precisamente onde o viés conservador da IA alteraria de outra forma desfechos de alto impacto.
+
+- **O revisor pode ser a única evidência de validade que existe.** [[kondo-ai-workplace-based-assessment-scoping-review-2026|Kondo et al., 2026]] constatam que, na avaliação baseada no local de trabalho, um supervisor que lê a saída absorve a instabilidade que a ausência de evidência de validade exporia de outra forma. Remover esse revisor remove a evidência junto com ele, e é por isso que o ganho de carga de trabalho no campo permanece pequeno.
 
 - **Derivando o limiar de adiamento da própria resolução da rubrica (2026).** [[ai-assisted-instructor-supervised-grading-feedback|Cruz et al. (2026)]] fixaram a tolerância IA–instrutor em 0,5 pontos — a maior discrepância que não pode mover uma submissão através de uma faixa de âncora — e escalaram outliers a 0,8 pontos, enviando 11 de 362 submissões (3,0%) à revisão humana antes de o feedback ser liberado.
 
@@ -125,6 +127,8 @@ O desenho com humano na alça tornou-se central para as discussões desta base d
 
 Uma verificação colocada depois da geração não é um processo que um humano autoria: quando quem aprende desenha os prompts e verifica a saída, o laço determina a substituição; quando o sistema o faz, o mesmo rótulo descreve a revisão do plano de uma máquina ([[capodieci-humanities-hil-2026|Capodieci et al., 2026]]).
 
+Uma questão anterior se coloca antes desse pipeline: se a ferramenta pode entrar na atividade. Um framework de educação ao ar livre de 2026 propõe cinco testes de admissão para cada uso — necessidade, proporcionalidade, inteligibilidade, reversibilidade e verificabilidade — respondidos pelo desenho da aula, e não por sua saída. A reversibilidade é o teste que morde, já que uma atividade que entra em colapso quando a bateria acaba não foi desenhada para ser verificada. A admissibilidade decidida de antemão deixa a versão da aula sem apoio já escrita, que é o que um passo de revisão não consegue fornecer depois que a ferramenta está dentro da atividade ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese et al., 2026]]).
+
 ## Síntese
 
 O desenho com humano na alça não é meramente uma medida de segurança — é uma **estratégia de alocação de recursos**. A questão de fronteira não é *se* incluir humanos, mas *onde* no pipeline seu julgamento tem o maior valor marginal. Os sistemas de HITL mais eficazes concentram a escassa especialização humana onde os sistemas automatizados são mais fracos (desenho de distratores, feedback explicativo, arbitragem de casos de fronteira, julgamento ético) e automatizam o resto — preservando qualidade, segurança e confiança ao mesmo tempo em que escalam a produção.
@@ -137,6 +141,10 @@ O desenho com humano na alça não é meramente uma medida de segurança — é 
 O quão forte é essa salvaguarda depende do [[automation-bias|viés de automação]]. Uma oportunidade meramente formal de aceitar ou rejeitar não coloca o humano dentro da produção do julgamento se ele deferir à saída, e o corpus não executou a comparação cega que mostraria com que frequência ele defere.
 
 [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] mediram essa verificação em 303 professores do ensino fundamental que revisaram doze respostas de IA com erros plantados: 49,2% não sinalizaram nada, e a decomposição pela teoria de detecção de sinal (d′ = 0,287, c = 1,105) localiza a falha na relutância em sinalizar, e não na incapacidade de discriminar.
+
+## Evidência recente
+
+Um caso de prática avaliativa de 2026 colocou um GPT personalizado dentro da revisão de primeira instância de 1.226 relatórios institucionais em uma universidade. O ciclo observado de primeira instância encurtou de cinco meses para dois, e os revisores estimaram que o tempo por relatório caiu de 30–60 minutos para cerca de 15, mas somente cada item de evidência, pontuação e comentário selecionado pela IA foi verificado por humanos, e a revisão de segunda instância permaneceu inalterada. O caso reenquadra a IA com humano na alça como um multiplicador de capacidade que muda a composição da tarefa — de localizar evidências e redigir feedback para verificar e julgar —, e não apenas como um custo de segurança. Ver [[perez-human-in-loop-ai-assessment-review-2026]].
 
 ## Ideias equivocadas comuns
 

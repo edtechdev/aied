@@ -1,13 +1,13 @@
 ---
 title: "학문 분야별 AI 교육"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-11-08T00:06:30-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-11-17T07:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - 옳고 그름 피드백에 능한 수학 튜터는 해석과 저작이 정확성보다 더 중요한 인문학에서는 실패할 수 있습니다. 당신 자신의 학문 분야는 무엇이 '좋은 피드백'이 되는지를 어떻게 정의합니까?
 - 560명의 학생에 걸친 연구는 학문적 소속이 학생들이 [[generative-ai|생성형 AI]]를 얼마나 자주, 얼마나 공개적으로 사용하는지를 예측한다는 것을 발견했습니다. 왜 학문 분야가 전체로서 AI 사용을 형성하는 '활동 체계'로 작동할 수 있을까요 — AI가 어디서나 중립적 도구가 아니라?
 - AI에 오프로드되는 '인지 행위'는 분야별로 다릅니다: 수학에서는 계산, CS에서는 코드, 글쓰기에서는 작문. 만약 과잉 의존이 각 분야에서 다르게 보인다면, 당신의 분야에서 그것을 어떻게 탐지하겠습니까?
-- 손으로 하는 실험실 작업이나 해석적 의미 구성이 아니라 [[problem-solving|문제 해결]]이 특징 교수법인 분야에게 AI는 무엇을 의미합니까? AI가 거의 역할을 하지 않아야 하는 과목이 있습니까?
+- 손으로 하는 [[virtual-labs|실험실]] 작업이나 해석적 의미 구성, 즉 [[problem-solving|문제 해결]]이 아니라 그런 것이 특징 교수법인 분야에게 AI는 무엇을 의미합니까? AI가 거의 역할을 하지 않아야 하는 과목이 있습니까?
 - 여러 분야 — 법학, 역사학, 예술 — 은 AI 교육 연구에서 여전히 빈약합니다. 어떤 분야의 AI 사용이 가장 관심을 받을 자격이 있으며, 그 분야의 좋은 AI는 일반적 도구가 존중하지 않는 무엇을 존중해야 할까요?
 
 ## 들어가며
@@ -65,7 +65,7 @@ AI in education은 분야마다 다르게 나타나는데, 이는 각 분야가 
 
 여러 실타래가 모든 분야를 가로질러 뻗어 있지만, 각 분야에서 다르게 전개됩니다:
 
-- **활동 체계로서의 분야.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]]는 다섯 학문 영역의 학부생 560명에 걸쳐 학문적 소속이 학생들의 GenAI **사용 빈도와 공개 관행**과 유의미하게 연관되어 있음을 보여줍니다 — 분야는 규범, 정책, 역할 기대가 학생들이 GenAI에 참여하고 공개하는 방식을 형성하는 [[activity-theory-aied|활동 체계]]로 기능합니다. 이것은 AI in education이 분야 중립적이지 않다는 지식 베이스의 전제에 대한 직접적 증거입니다.
+- **활동 체계로서의 분야.** [[jiang-genai-activity-theory-disciplines-2026|Jiang et al. (2026)]]는 다섯 학문 영역의 [[undergraduate-education|학부생]] 560명에 걸쳐 학문적 소속이 학생들의 GenAI **사용 빈도와 공개 관행**과 유의미하게 연관되어 있음을 보여줍니다 — 분야는 규범, 정책, 역할 기대가 학생들이 GenAI에 참여하고 공개하는 방식을 형성하는 [[activity-theory-aied|활동 체계]]로 기능합니다. 이것은 교육에서의 AI가 분야 중립적이지 않다는 지식 베이스의 전제에 대한 직접적 증거입니다.
 - **"학제 간" 자체의 형태가 분야에 의해 결정된다.** [[xia-ai-interdisciplinary-higher-education-review-2026|Xia et al.의 (2026)]] 59개 연구 [[meta-analysis-systematic-review|PRISMA]] 검토는 AI가 특징인 학제 간 교육의 여섯 형태를 목록화합니다: STEM 통합(n = 26), 학제 간 학생 배경을 가진 코호트(n = 14), 비-STEM 분야(n = 10), 학제 간 학습 내용(n = 10), STEM 간 통합(n = 8), 그리고 STEAM(n = 2). 이 분포는 도구 수준이 아닌 분야 수준의 발견입니다: AI 지원 학제 간성은 압도적으로 STEM이 주최하며, 학제 간 배경을 가진 코호트는 그 코호트들이 이어지려는 비-STEM 분야들보다 더 자주 연구됩니다. 이 검토는 또한 동일한 AI 기능들이 이러한 환경 전반에 걸쳐 반복됨을 더 보여줍니다 — 보조자(n = 43), 평가자(n = 22), 에이전트(n = 14), 모니터(n = 9) — 한편 그것들의 인지적, 행동적, 정서적 효과는 분야와 이해관계자에 따라 다르며, 학생이 압도적으로 가장 많이 연구되었고(n = 57), 교사가 다음이며(n = 26) 행정 직원은 거의 검토되지 않았습니다(n = 4).
 - **튜터링과 피드백.** AI 튜터링 시스템([[intelligent-tutoring|AI 튜터링]], [[intelligent-tutoring|지능형 튜터링]], [[feedback|피드백]], [[ai-feedback-quality|AI 피드백 품질]])은 [[math-education|수학]]과 [[physics-education|물리학]] 튜터에서 [[writing-education|글쓰기]]와 [[language-learning|언어]] 피드백에 이르기까지 거의 모든 분야에 나타납니다. 분야는 무엇이 좋은 피드백이 되는지를 형성합니다 — 수학에서는 옳고 그름, 글쓰기에서는 논증의 질, 언어에서는 유창성.
 - **평가와 검정.** [[automated-assessment|자동화 평가]], [[automated-assessment|자동 채점]], [[automated-essay-scoring|자동화 에세이 채점]], 그리고 [[formative-assessment|형성평가]]는 AI에 의해 분야 전반에 걸쳐 재구상되지만, 채점 구성 개념은 다릅니다(절차적 정확성 대 해석적 깊이 대 의사소통 능력).

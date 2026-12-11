@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: "শিক্ষায় এআই: স্বনির্দেশিত শিখন"
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-25T08:18:59-05:00"
+updated: "2026-12-10T20:44:08-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,9 +10,9 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -45,7 +45,8 @@ ai_assist:
 - **শিক্ষার্থীরা একজন চিন্তা-সঙ্গী চায়, পূর্বজ্ঞানী নয়।** সাক্ষাৎকার নেওয়া প্রাপ্তবয়স্ক শিক্ষার্থীরা চেয়েছিলেন এআই উত্তর সরবরাহের বদলে প্রতিফলন ও যাচাইকে প্ররোচিত করুক এবং [[recommender-systems-and-learning-paths|শিখন পথ]] নির্ধারণ না করে সেটির নিয়ন্ত্রণ তাদের হাতেই রাখুক ([[kim-ai-andragogy-2026|Kim et al. (2026)]])।
 - **লক্ষ্য নির্বাচন অর্পণ করা আর লক্ষ্য নির্বাচনে সহায়তা করা এক নয়।** লক্ষ্য নির্ধারণ শিক্ষার্থীর মূল কাজ, এবং বেঞ্চমার্ক প্রমাণ বলে যে মডেলগুলো এটি ভিন্নভাবে করে। 175 জন মানুষের বিপরীতে GPT-5, Claude Sonnet 4.5 এবং Qwen3 32B পরীক্ষার 0.93, 0.93 ও 0.94 ভাগে পূর্ববর্তী লক্ষ্যটিই পুনরায় বেছে নিয়েছে, মানুষের ক্ষেত্রে যা 0.54 ± 0.18 ছিল। লক্ষ্য এন্ট্রপি ছিল 0.12 থেকে 0.20, মানুষের ক্ষেত্রে 1.67 ± 0.14; চেইন-অফ-থট ও ব্যক্তিত্ব প্রম্পট এই ব্যবধান কমাতে পারেনি। যে সিস্টেম পরবর্তীতে কী শিখতে হবে তা প্রস্তাব করে, সেটি তার প্রতিস্থাপিত শিক্ষার্থীর চেয়ে সংকীর্ণ অনুসন্ধান পুনরুৎপাদন করে ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]])।
 
-- **চিন্তাহীন ব্যবহার SDL-কে দুর্বল করে।** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] দেখিয়েছেন যে GenAI ফেরত দেওয়া বিষয় মূল্যায়ন না করেই ব্যবহার করলে দুই দিকে ক্ষতি হয়: এটি স্নাতক শিক্ষার্থীদের SDL সরাসরি কমিয়েছে এবং [[self-efficacy|আত্ম-কার্যকারিতা]] ও [[motivation|প্রেরণা]]-ও ক্ষয় করেছে (মডেলটি SDL-এর 75.3% ভ্যারিয়েন্স ব্যাখ্যা করেছে; TUGA β = −0.42)। প্রেরণার উপর নেতিবাচক প্রভাব পুরুষ শিক্ষার্থীদের ক্ষেত্রে এবং আত্ম-কার্যকারিতার উপর নারী শিক্ষার্থীদের ক্ষেত্রে শক্তিশালী ছিল। এটি [[cognitive-offloading|অতি-নির্ভরতা]]-এর বিস্তৃত ঝুঁকির সঙ্গে সংযুক্ত।
+- **চিন্তাহীন ব্যবহার SDL-কে দুর্বল করে।** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] দেখিয়েছেন যে GenAI ফেরত দেওয়া বিষয় মূল্যায়ন না করেই ব্যবহার করলে দুই দিকে ক্ষতি হয়: এটি [[undergraduate-education|স্নাতক]] শিক্ষার্থীদের SDL সরাসরি কমিয়েছে এবং [[self-efficacy|আত্ম-কার্যকারিতা]] ও [[motivation|প্রেরণা]]-ও ক্ষয় করেছে (মডেলটি SDL-এর 75.3% ভ্যারিয়েন্স ব্যাখ্যা করেছে; TUGA β = −0.42)। প্রেরণার উপর নেতিবাচক প্রভাব পুরুষ শিক্ষার্থীদের ক্ষেত্রে এবং আত্ম-কার্যকারিতার উপর নারী শিক্ষার্থীদের ক্ষেত্রে শক্তিশালী ছিল। এটি [[cognitive-offloading|অতি-নির্ভরতা]]-এর বিস্তৃত ঝুঁকির সঙ্গে সংযুক্ত।
+- **উত্তর দেওয়া ও যাচাই করার মধ্যেকার খরচ-ব্যবধানকে সেই প্রবণতার পেছনের প্রক্রিয়া হিসেবে প্রস্তাব করা হয়।** ওয়াং (2026) যুক্তি দেন যে একটি ইন্টারফেস উত্তর-অর্জনকে প্রায় বিনামূল্যে করে দেয়, অথচ যাচাই ব্যয়বহুলই থাকে, এবং সেই পার্থক্যটিকে মিথস্ক্রিয়া-খরচের অসাম্য বলে নাম দেন — একই কাজের ভেতরে তুলনা করা সময়, কার্যক্রম ও আত্মগত পরিশ্রম ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]])। গবেষণাপত্রটি 31টি উৎসের একটি বর্ণনামূলক পর্যালোচনা, নিজস্ব কোনো উপাত্ত নেই, এবং এটি তিনটি খণ্ডনযোগ্য প্রস্তাব দেয়: প্রত্যাশিত যাচাই-খরচ বেশি হলে অবৈধায়িত গ্রহণ বাড়ে, ইন্টারফেসে অন্তর্নির্মিত উৎস-সন্ধান পরবর্তী এআই-বিহীন কর্মক্ষমতা উন্নত করে, এবং মূল্যায়ন-নিয়ম পছন্দকে মধ্যস্থতা করে। এর পরিণতি হলো ক্ষয়টি কেবল শিক্ষার্থীর যাচাই করার ইচ্ছায় নয়, ইন্টারফেস ও গ্রেডিং-নিয়মেও অবস্থান করে।
 
 - **জনসংখ্যা পর্যায়ে অপথপ্রদর্শিত ব্যবহার।** 136টি জার্মান মাধ্যমিক বিদ্যালয়ের 4,062 জন শিক্ষার্থীর মধ্যে, একটি শিক্ষাবর্ষ জুড়ে কাজ-সমাপ্তিমূলক ও শিখন-কেন্দ্রিক GenAI ব্যবহার বৃদ্ধি পেয়েছে (d = 0.35 এবং 0.33), শুধুমাত্র 5% শিক্ষার্থী কখনো টুলগুলো ব্যবহার করেননি; নিম্নতর পূর্ববর্তী সাফল্য ছয়টি বিষয়ের সবগুলোতেই পরবর্তী ব্যবহারের পূর্বাভাস দিয়েছে, কিন্তু কোনো ধরনের ব্যবহারই পরবর্তী সাফল্যের পূর্বাভাস দেয়নি ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]])।
 

@@ -1,7 +1,7 @@
 ---
 title: "音楽教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-19T04:10:00-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,9 @@ AIによる評価を学生がどう受け取るかは、別の問いである。
 
 ## エンゲージメント、動機づけ、教室
 
-教室での研究は、達成度よりも動機づけに集中している。[[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang and Tang (2026)]] は、中国の4大学の音楽系学部生850名を対象に、1学期を通じて5回の調査を行い、教室でのエンゲージメント、フロー、自己知覚された音楽的情緒知能を並行する成長過程としてモデル化した。これはこの研究群で最も強力なデザインだが、それでも自己報告である。[[chatgpt-music-education-junior-high-2026|Weng and Chiang (2026)]] は、台湾の中学生508名に、歌詞学習のためのChatGPTに対する態度を何が形づくるかを尋ね、体験マーケティングのSense、Feel、Think、Act、Relateを[[technology-acceptance-model|技術受容モデル]]と結びつけた。[[middle-school-genai-steam-interactions-2026|Zhao and Li (2026)]] は、8年生12名を6つの協働グループとして、数学とエンジニアリングのモジュール、数学と音楽のモジュールという2つのSTEAMモジュールにわたって観察した。標本が最も小さく、利用の直接観察を行った唯一の研究である。
+教室での研究は、達成度よりも動機づけに集中している。[[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang and Tang (2026)]] は、中国の4大学の音楽系[[undergraduate-education|学部生]]850名を対象に、1学期を通じて5回の調査を行い、教室でのエンゲージメント、フロー、自己知覚された音楽的情緒知能を並行する成長過程としてモデル化した。これはこの研究群で最も強力なデザインだが、それでも自己報告である。[[chatgpt-music-education-junior-high-2026|Weng and Chiang (2026)]] は、台湾の中学生508名に、歌詞学習のためのChatGPTに対する態度を何が形づくるかを尋ね、体験マーケティングのSense、Feel、Think、Act、Relateを[[technology-acceptance-model|技術受容モデル]]と結びつけた。[[middle-school-genai-steam-interactions-2026|Zhao and Li (2026)]] は、8年生12名を6つの協働グループとして、数学とエンジニアリングのモジュール、数学と音楽のモジュールという2つのSTEAMモジュールにわたって観察した。標本が最も小さく、利用の直接観察を行った唯一の研究である。
+
+**エビデンスの基盤は、主張の量が示唆するよりも小さく狭い。** この分野の系統的レビューは、2020年から2025年の間に発表された実証研究10件を残し、そのうち9件はMMATで高い評価を受け、中国の大学に集中し、めったに一緒に問われない二つの問い——AIが学習を変えるか、そして学生がそれを受け入れるか——に分かれていました（[[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]）。ほぼすべての成果は自己報告であり、レビューの結論は条件付きです。利得は、ツールがそれを必要とする課題に合わせられたところで現れます。受容は、測定された便益ではなく、自己効力感と準備性にかかっていました。
 
 ## 音楽教育者への示唆
 

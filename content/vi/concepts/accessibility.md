@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: "Khả năng tiếp cận (Accessibility)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-10T22:56:01-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, special-education, universal-design-for-learning, equity-in-ai-education, educational-policy-ai, neurodiversity, assistive-technology, learning-design, generative-ai, educational-robotics, intelligent-tutoring, adaptive-learning, agency, virtual-and-augmented-reality, speech-and-voice-technologies, legal-issues-and-risks, arts-and-media-education]
 connected_articles: [chan-ai-institutionalization-index-global-universities-2026, shin-ai-policies-sld-2026, zhang-ai-students-disabilities-meta-analysis-2024, adhd-video-segmentation-computing-education, text-simplification-its, llm-question-generation-deaf-hard-of-hearing-2026, kutti-ai-voice-first-learning-companion, tactile-statistical-graphs-accessibility, pepper-robot-sign-language-lis-2025, genai-minoritized-knowledges-disability, gemini-lualatex-physics-video-transcription-2026, khlaif-assistive-genai-visually-impaired-2026, assistive-tech-neurodivergent-higher-ed-review-2026, wright-transcription-not-generation-2026, ad4edu-lecture-audio-description-2026, airri-machine-resistant-reading-interface-2026]
 translation_of: "concepts/accessibility"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -82,4 +82,4 @@ Một video có phụ đề chính xác và bản chép lời được gắn th�
 - **"Một tính năng tiếp cận trông tệ hơn thì tệ hơn."** Các lớp phủ sọc vằn **làm suy giảm việc trích xuất nhiều nhất (+35.9% lỗi ký tự, +38.3% lỗi từ)**, vậy mà **bốn chuyên gia về kiểu chữ và thiết kế đánh giá các sọc dọc là đọc được**, trong khi các mẫu sọc chéo thất bại. Khả năng đọc của máy và khả năng đọc của con người là hai phép đo tách biệt, và tối ưu hóa cái này có thể gây hại cho cái kia. Các tuyên bố về khả năng tiếp cận cần nêu rõ chúng dành cho người đọc nào.
 - **"Khả năng tiếp cận nghĩa là điều chỉnh."** Một tổng quan phạm vi trên **40 nghiên cứu** về công nghệ hỗ trợ số cho sinh viên thần kinh đa dạng phát hiện **28 nghiên cứu đặt một chẩn đoán chính thức làm điều kiện tham gia**. Đó là một mô hình bị chặn bởi chẩn đoán, và nó loại trừ mọi người học có nhu cầu nhưng không có nhãn chẩn đoán — điều ngược lại với thiết kế phổ quát.
 - **"Hiệu ứng trung bình giải quyết được câu hỏi."** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang và cộng sự]] phân tích tổng hợp **29 nghiên cứu** và tìm thấy một hiệu ứng tích cực ở mức trung bình, điều này là thật và cũng không nói gì về việc công cụ nào cho nhu cầu nào. Giá trị trung bình trên những can thiệp không đồng nhất không phải là một khuyến nghị.
-- **"Tốc độ và tính tức thời là những tiện ích."** Trong một nghiên cứu tình huống định tính trên **21 sinh viên đại học khiếm thị** ở ba trường đại học Palestine, người học coi tính tức thời là một **yêu cầu nền tảng của khả năng tiếp cận chứ không phải một tiện ích**. Điều trông như một sự chiều chuộng từ bên ngoài lại là điều kiện tiên quyết để tham gia.
+- **"Tốc độ và tính tức thời là những tiện ích."** Trong một nghiên cứu tình huống định tính trên **21 [[undergraduate-education|sinh viên đại học]] khiếm thị** ở ba trường đại học Palestine, người học coi tính tức thời là một **yêu cầu nền tảng của khả năng tiếp cận chứ không phải một tiện ích**. Điều trông như một sự chiều chuộng từ bên ngoài lại là điều kiện tiên quyết để tham gia.

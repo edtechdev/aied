@@ -1,7 +1,7 @@
 ---
 title: Aprendizagem baseada em investigação
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ A aprendizagem baseada em investigação se centra nas questões colocadas pelo 
 
 **[[equity-in-ai-education|Equidade]] e contexto.** Um framework conceitual faz a ponte entre a cocriação com IA generativa e as [[open-education|práticas educacionais abertas]] para apoiar o ensino STEM conduzido pela investigação em contextos com poucos recursos, usando [[simulation|simulações]] geradas por IA, [[multilingual-learning|multilíngues]] e contextualmente relevantes.
 
-**Comparação de evidências andaimentada por IA.** [[ai-information-extraction-undergraduate-thesis-2026|An e colegas (2026)]] mostram como um sistema de extração de informações movido por IA desloca a revisão de literatura de graduação da sumarização para a **organização e comparação de evidências** — estudantes passando da leitura isolada para a comparação entre estudos e a justificativa baseada em evidências, em apoio à aprendizagem baseada em pesquisa e à conclusão da tese. Isso concretiza como a [[generative-ai|IA]] pode andaimentar processos de investigação na pesquisa de graduação em [[stem-education|STEM]].
+**Comparação de evidências andaimentada por IA.** [[ai-information-extraction-undergraduate-thesis-2026|An e colegas (2026)]] mostram como um sistema de extração de informações movido por IA desloca a revisão de literatura de [[undergraduate-education|graduação]] da sumarização para a **organização e comparação de evidências** — estudantes passando da leitura isolada para a comparação entre estudos e a justificativa baseada em evidências, em apoio à aprendizagem baseada em pesquisa e à conclusão da tese. Isso concretiza como a [[generative-ai|IA]] pode andaimentar processos de investigação na pesquisa de graduação em [[stem-education|STEM]].
 
 ## Por que a aprendizagem baseada em investigação importa para a integração da IA
 
@@ -72,7 +72,9 @@ Um estudo substitui o facilitador, em vez de acrescentar uma ferramenta ao lado 
 
 A [[productive-failure|falha produtiva (PF)]] é a prima mais estruturada da aprendizagem baseada em investigação: os estudantes exploram problemas e geram soluções *antes* da instrução direta, depois consolidam. Ambas compartilham a premissa de que as tentativas geradas pelo estudante (mesmo as fracassadas) [[prior-knowledge|ativam o conhecimento prévio]] e preparam os estudantes para aprender com a instrução. A [[research-methods-aied|pesquisa]] sobre FP da era da IA afia como a IA deveria andaimentar a investigação sem atalhá-la: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] derivam princípios de desenho de IA para preservar a dificuldade por meio da exploração de problemas e da geração de soluções; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] mostram que tutores de LLM podem ser orientados a reter respostas e eliciar múltiplas tentativas; as tarefas de [[lukesova-clue-before-correction-2026|pista-antes-da-correção]] exemplificam o andaimento baseado em pistas (em vez do direto) que mantém os estudantes fazendo o raciocínio. Esses trabalhos conectam a investigação e a FP ao imperativo mais amplo de que a IA não deve remover as [[desirable-difficulties|dificuldades produtivas]] através das quais a aprendizagem durável se forma.
 
-Em contextos de campo ao ar livre, o mesmo imperativo se torna espacial: a GenAI pode pré-estruturar o que os estudantes notam antes de encontrarem a evidência, então uma sequência campo-primeiro que retém a explicação gerada até que observações e interpretações iniciais sejam registradas protege a investigação ([[geoscience-field-learning-genai-2026|Choi, 2026)]]).
+O ensaio traça uma distinção que a sequência de [[productive-failure|falha produtiva]] deixa em aberto: entre reter o mapa e reter a instrução. Bauschard concede a Kirschner, Sweller e Clark quanto aos novatos — um estudante que vai julgar a resposta de uma máquina em química precisa primeiro aprender química —, então o conhecimento estabelecido não é o que a investigação adia. O que o adulto retém é a moldura de pressupostos herdados, incluindo qualquer previsão sobre quanto o trabalho valerá, enquanto o conhecimento necessário para tentar a pergunta é ensinado abertamente. Reter o mapa torna-se então uma decisão sobre qual moldura remover, e não uma decisão de ensinar menos ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
+
+Em contextos de campo ao ar livre, o mesmo imperativo se torna espacial: a GenAI pode pré-estruturar o que os estudantes notam antes de encontrarem a evidência, então uma sequência campo-primeiro que retém a explicação gerada até que observações e interpretações iniciais sejam registradas protege a investigação ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 
 **Um mapa de 66 estudos coloca a IA generativa ao lado da investigação e menos frequentemente na orientação.** [[yahya-generative-ai-inquiry-based-learning-review-2026|Yahya et al. (2026)]] codificaram o uso de GenAI nas cinco fases de investigação e constataram apoio relatado com mais frequência na investigação (45 estudos, 68,2%), depois na conclusão (29, 43,9%), na discussão (28, 42,4%) e na conceituação (27, 40,9%), com a orientação por último (20, 30,3%). Onze estudos cobriram todas as cinco fases, 19 cobriram uma e nove não nomearam nenhuma. Apenas 8 estudos (12,1%) mediram habilidades de investigação, e 4 deles tinham uma condição de comparação, de modo que este é um mapa de onde as ferramentas foram colocadas, e não do que a investigação ganhou.
 

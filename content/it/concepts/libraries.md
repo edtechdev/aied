@@ -1,7 +1,7 @@
 ---
 title: "Biblioteche"
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
 translation_of: concepts/libraries
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Le biblioteche erogano istruzione sull'IA prima di avere un [[curriculum-design|
 La capacità del personale è il vincolo ricorrente nel lavoro di indagine: 412 bibliotecari accademici di 38 istituzioni nigeriane sono stati studiati per le loro strategie di [[student-engagement|coinvolgimento degli studenti]] nell'alfabetizzazione informativa e nell'istruzione sull'IA, e lo sviluppo del personale ricorre nelle revisioni come l'intervento che le biblioteche chiedono ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). La domanda operativa non è se formare il personale, ma se la formazione sia legata a un servizio che la biblioteca ha deciso di erogare.
 
 È sull'organico che le revisioni divergono dalla narrazione della sostituzione. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole e Osuagwu (2026)]] hanno condotto una ricerca PRISMA che ha vagliato 1.684 record fino a 42 studi e hanno rilevato una trasformazione dei ruoli anziché una sostituzione: posti dedicati di bibliotecario per l'IA, mansioni di IA assorbite nel reference, nell'istruzione, nei metadati e nel lavoro gestionale, e cinque cluster ricorrenti di competenze guidati dall'IA e dall'[[statistics-and-data-science-education|alfabetizzazione ai dati]] e dalla [[critical-thinking|valutazione critica]] dell'output delle macchine. Il loro risultato sulla formazione è quello pratico: la letteratura si aspetta una [[professional-training|riqualificazione professionale]] mentre riporta scarso supporto strutturato per essa.
+
+Quella letteratura conta la riqualificazione come disponibile o assente; un commento su una singola istituzione chiede chi ne è dentro. Murph sostiene che i programmi per il personale bibliotecario significano amministratori e [[librarians|bibliotecari]], mentre il personale di supporto e gli studenti lavoratori che gestiscono gran parte del lavoro che gli strumenti ora raggiungono restano fuori — studenti che sono dipendenti secondo il Fair Labor Standards Act del 1938 emendato e dalle cui ore a basso salario la biblioteca dipende. I supervisori che chiedono a chi è meno in grado di rifiutare di provare uno strumento di IA trasformano l'adozione in una prova generale sulle persone con meno potere, il che fa della lacuna formativa una questione di chi conta come personale prima che una questione di ore ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## L'accesso pubblico come questione di IA
 

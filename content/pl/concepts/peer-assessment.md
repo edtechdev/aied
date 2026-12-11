@@ -10,7 +10,7 @@ audience: [learners, instructors]
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:36:27-05:00"
-updated: "2026-12-01T23:36:27-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -74,7 +74,7 @@ Wiążącym ograniczeniem było przyjęcie, a nie jakość. Asystent działając
 
 ## GenAI jako wsparcie strukturalne wewnątrz informacji zwrotnej rówieśniczej i oceniania grupowego
 
-Najbardziej rygorystycznym testem tego, jak wiele zależy od projektu, jest wieloośrodkowy eksperyment klastrowy z randomizacją. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] randomizował 48 sekcji na 4 uniwersytetach — 1 176 studentów pierwszego roku na [[biology-education|biologii]], [[chemistry-education|chemii]] i [[physics-education|fizyce]] — do czterech warunków argumentacji naukowej: tylko informacja zwrotna rówieśnicza, bezpośrednia informacja zwrotna GenAI, refleksyjna informacja zwrotna GenAI (samoocena, potem krytyka SI) oraz hybryda samoocena → informacja zwrotna rówieśnicza → krytyka GenAI. Bezpośredni GenAI pobił informację zwrotną rówieśniczą pod względem natychmiastowej jakości argumentacji, ale wykazał słabszy [[transfer-of-learning|transfer]]; projekty refleksyjne i hybrydowe dały silniejsze wykorzystanie informacji zwrotnej i samoregulowane uczenie się; hybryda wykazała najwyraźniejszą przewagę w uczeniu się pojęciowym; oba przewyższały bezpośredni GenAI w odroczonym transferze bez SI. Wartość GenAI, konkludują autorzy, zależy mniej od dostępu niż od tego, czy środowisko zachowuje sprawczość i poczucie własności ucznia podczas rewizji.
+Najbardziej rygorystycznym testem tego, jak wiele zależy od projektu, jest wieloośrodkowy eksperyment klastrowy z randomizacją. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] randomizował 48 sekcji na 4 uniwersytetach — 1 176 [[undergraduate-education|studentów pierwszego roku]] na [[biology-education|biologii]], [[chemistry-education|chemii]] i [[physics-education|fizyce]] — do czterech warunków argumentacji naukowej: tylko informacja zwrotna rówieśnicza, bezpośrednia informacja zwrotna GenAI, refleksyjna informacja zwrotna GenAI (samoocena, potem krytyka SI) oraz hybryda samoocena → informacja zwrotna rówieśnicza → krytyka GenAI. Bezpośredni GenAI pobił informację zwrotną rówieśniczą pod względem natychmiastowej jakości argumentacji, ale wykazał słabszy [[transfer-of-learning|transfer]]; projekty refleksyjne i hybrydowe dały silniejsze wykorzystanie informacji zwrotnej i samoregulowane uczenie się; hybryda wykazała najwyraźniejszą przewagę w uczeniu się pojęciowym; oba przewyższały bezpośredni GenAI w odroczonym transferze bez SI. Wartość GenAI, konkludują autorzy, zależy mniej od dostępu niż od tego, czy środowisko zachowuje sprawczość i poczucie własności ucznia podczas rewizji.
 
 Sekwencjonowanie informacji zwrotnej SI przed dyskusją rówieśniczą, a nie po niej, również podniosło wyniki: w porównaniu z samą informacją zwrotną rówieśniczą 122 chińskich studentów EFL, którzy otrzymali zintegrowaną informację zwrotną SI plus rówieśniczą, zgłosiło wyższe zaangażowanie afektywne, behawioralne i poznawcze (częściowe η² = 0.29, 0.28, 0.32) i przewyższyło pozostałych we wszystkich czterech wymiarach pisania IELTS, najbardziej w realizacji zadania (d = 1.41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

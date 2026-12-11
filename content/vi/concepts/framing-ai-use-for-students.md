@@ -1,7 +1,7 @@
 ---
 title: "Định khung việc sử dụng AI cho học sinh"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T10:58:25-05:00"
+updated: "2026-12-10T23:51:42-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy]
 pedagogy: [collaborative-learning, motivation]
@@ -13,7 +13,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: "concepts/framing-ai-use-for-students"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Vì nhận thức về quy tắc tự nó không làm thay đổi hành vi, vi�
 
 Đòn bẩy định khung trực tiếp nhất là cung cấp *lý do* cho một ranh giới theo từng nhiệm vụ, được soạn như thể đang nói với học sinh ("bạn sẽ…", "chúng ta sẽ…"). [[mccorkle-aligned-genai-course-policy-2025|Nghiên cứu tình huống thiết kế của McCorkle (2025)]] ghi lại cơ chế này: sau khi các cuộc trò chuyện ngoài giờ cho thấy những sinh viên đã đọc điều cấm lại không tin nó áp dụng cho mình, bà xây dựng lại chính sách để mọi cách dùng GenAI được phép hay không được phép đều được biện minh bằng chính bài [[assessment|đánh giá]] mà nó bảo vệ. Một ví dụ: dùng GenAI hỗ trợ viết mục tiêu học tập là không được phép vì "tôi đang đánh giá khả năng của bạn trong việc soạn các mục tiêu học tập cụ thể, đo lường được và ở mức độ phù hợp." Bà truyền đạt lý do đó cả trong đề cương lẫn dưới dạng nhắc nhở đúng thời điểm trong hướng dẫn bài tập. Định khung bằng lý do là một động thái vì [[equity-in-ai-education|công bằng]] cũng như vì tính thuyết phục: nó giả định ít kiến thức nền được chia sẻ hơn về quyền tác giả, tính nguyên bản và việc ghi nguồn, và nó biến chính sách thành một cuộc đối thoại thay vì một phán quyết ([[academic-integrity|liêm chính học thuật]]).
 
-Sinh viên coi tiền lệ là quy tắc. Qua bảy cuộc phỏng vấn và 331 bình luận văn bản tự do tại một trường đại học, quy tắc ràng buộc được mô tả là của khoa và của từng giảng viên, với [[educational-policy-ai|hướng dẫn của trường đại học]] chỉ làm nền, và các tác giả mô tả sự nắm bắt nội dung của người tham gia là hời hợt: nhiều người đọc lướt hoặc phỏng đoán, và một số nhầm lẫn các quy tắc về AI sinh tạo với các quy tắc liêm chính chung. Câu hỏi thực thi trở thành "điều này có được phép ở đây không", được trả lời từ những gì người chấm đã từng chấp nhận, và sinh viên yêu cầu ví dụ thay vì văn bản diễn giải — "họ cần ví dụ để sinh viên biết. Được. Như thế nào là công bằng và như thế nào là không?" Vì vậy các ví dụ mẫu theo từng bài tập là thứ mang lấy khung ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands và cộng sự, 2026]]).
+Sinh viên coi tiền lệ là quy tắc. Qua bảy cuộc phỏng vấn và 331 bình luận văn bản tự do tại một trường đại học, quy tắc ràng buộc được mô tả là của khoa và của từng giảng viên, với [[educational-policy-ai|hướng dẫn của trường đại học]] chỉ làm nền, và các tác giả mô tả sự nắm bắt nội dung của người tham gia là hời hợt: nhiều người đọc lướt hoặc phỏng đoán, và một số nhầm lẫn các quy tắc về AI sinh tạo với các quy tắc liêm chính chung. Câu hỏi thực thi trở thành "điều này có được phép ở đây không", được trả lời từ những gì người chấm đã từng chấp nhận, và sinh viên yêu cầu ví dụ thay vì văn bản diễn giải — "họ cần ví dụ để sinh viên biết. Được. Như thế nào là công bằng và như thế nào là không?" Vì vậy các [[worked-examples|ví dụ mẫu]] theo từng bài tập là thứ mang lấy khung ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands và cộng sự, 2026]]).
 
 ### Định khung lại lo âu và bất định thành năng lực đánh giá
 
@@ -72,6 +72,10 @@ Một nghiên cứu [[mixed-methods-research|phương pháp hỗn hợp]] về [
 ### Dùng thông điệp có mục tiêu để định hình hành vi cụ thể
 
 Những thông điệp nhỏ, được thiết kế tốt có thể thay đổi hành vi. Một **thông điệp tiêm nhiễm** về tính khả sai của ChatGPT làm tăng ý định kiểm chứng thông tin do AI cung cấp và hành vi kiểm chứng thực tế của sinh viên.([[chatgpt-inoculation-training-verification-2026|Vu và cộng sự, 2026]]) Tương tự, chỉ việc cảnh báo sinh viên về tính khả sai của AI đã làm tăng [[help-seeking|hành vi tìm kiếm trợ giúp]] trong một hệ thống [[intelligent-tutoring|dạy kèm thông minh]] — một khung *thận trọng được hiệu chỉnh* thay vì ngờ vực toàn diện.([[ai-fallibility-warning-help-seeking|Nagashima và cộng sự, 2026]]) Những kết quả này chỉ ra một nguyên tắc chung: định khung giới hạn của công cụ một cách trung thực, và sinh viên sẽ hiệu chỉnh hành vi của mình cho tương ứng thay vì tin tưởng quá mức hoặc từ chối nó.
+
+Một lời nhắc hai câu là đủ để thay đổi điều sinh viên hỏi, và thay đổi đó kéo dài lâu hơn khóa học. Trong một thử nghiệm ngẫu nhiên kéo dài một học kỳ với 1.024 sinh viên lập trình năm thứ nhất, chỉ việc đọc rằng GenAI nên đóng vai trò gia sư chứ không phải nguồn đáp án — không có phần luyện tập, phản hồi hay buổi củng cố — đã nâng việc đặt prompt theo định hướng học tập thêm 8 điểm phần trăm ngay lập tức và 6 điểm ở bài thi cuối học kỳ sáu tuần sau đó. Mức tăng nằm đúng ở những thành phần mà thông điệp gọi tên: các rào chắn tăng 21.7 điểm và giao thức dạy kèm tăng 22.3, trong khi bốn thành phần còn lại hầu như không nhúc nhích ([[xiao-brief-instruction-prompting-skills-2026|Xiao và cộng sự, 2026]]).
+
+Nghiên cứu cũng giới hạn phạm vi khẳng định. Việc dạy rõ ràng sáu thành phần mang lại mức tăng từ 39 đến 51 điểm, và không điều kiện nào trong bốn điều kiện khác nhau về điểm bài thi cuối kỳ, nên một thông điệp định khung là mức sàn bền vững cho cách sinh viên truy vấn công cụ chứ không phải con đường dẫn đến thành tích. Điều nó thay đổi là cách hiểu mặc định — công cụ như nguồn đáp án hay như gia sư — đó là lý do phiên bản nhỏ nhất của thông điệp vẫn hiệu quả.
 
 ### Bảo đảm sự đồng thuận và mức sử dụng, không chỉ quyền tiếp cận
 

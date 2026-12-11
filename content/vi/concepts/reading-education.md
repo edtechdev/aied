@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục đọc hiểu (Reading Education)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T22:57:49-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/reading-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
 connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026]
@@ -56,7 +56,7 @@ Có bốn hướng nghiên cứu:
 
 ## Đánh giá việc đọc
 
-Đánh giá việc đọc là nơi AI xuất hiện thường xuyên nhất như một thiết bị tiết kiệm lao động. Nghiên cứu tình huống thực hành của Almirabi xây dựng Đánh giá Đọc tạo Động lực có AI Trung gian (AI-Mediated Motivational Reading Assessment) quanh sáu bài trắc nghiệm với 53 sinh viên đại học EFL có tiếng mẹ đẻ là tiếng Ả Rập, chuyển từ một đoạn văn trong sách giáo khoa sang các đoạn văn do AI sinh tạo, từ hình thức trực tuyến không giám sát sang bài thi giấy có giám thị ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Điểm số tăng từ 69.4% ở bài trắc nghiệm sách giáo khoa lên mức trung bình của chu kỳ là 76.5%, với tổng hợp AI cao hơn bài trắc nghiệm sách giáo khoa 4.2 điểm khi loại trừ các bài không giám sát. Tác giả nói rõ rằng nguồn đoạn văn, hình thức triển khai, giám thị và trình tự không được tách riêng, và [[motivation|động lực]] chưa bao giờ được đo, nên dữ liệu phù hợp với một lợi ích về động lực chứ không phải bằng chứng về nó.
+Đánh giá việc đọc là nơi AI xuất hiện thường xuyên nhất như một thiết bị tiết kiệm lao động. Nghiên cứu tình huống thực hành của Almirabi xây dựng Đánh giá Đọc tạo Động lực có AI Trung gian (AI-Mediated Motivational Reading Assessment) quanh sáu bài trắc nghiệm với 53 [[undergraduate-education|sinh viên đại học]] EFL có tiếng mẹ đẻ là tiếng Ả Rập, chuyển từ một đoạn văn trong sách giáo khoa sang các đoạn văn do AI sinh tạo, từ hình thức trực tuyến không giám sát sang bài thi giấy có giám thị ([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). Điểm số tăng từ 69.4% ở bài trắc nghiệm sách giáo khoa lên mức trung bình của chu kỳ là 76.5%, với tổng hợp AI cao hơn bài trắc nghiệm sách giáo khoa 4.2 điểm khi loại trừ các bài không giám sát. Tác giả nói rõ rằng nguồn đoạn văn, hình thức triển khai, giám thị và trình tự không được tách riêng, và [[motivation|động lực]] chưa bao giờ được đo, nên dữ liệu phù hợp với một lợi ích về động lực chứ không phải bằng chứng về nó.
 
 Một nghiên cứu thứ hai đi theo hướng ngược lại, coi phản hồi của AI là một quá trình lấy người học làm trung tâm thay vì một tiện ích chấm điểm. Trong một bán thực nghiệm kéo dài hai tháng với 200 học sinh lớp bảy ở Thâm Quyến, [[feedback|phản hồi]] được ChatGPT hỗ trợ cho việc đọc tiếng Trung tạo ra mức tăng 30.40 điểm trên một thang đo phản hồi và 17.95 trên định hướng phản hồi, so với sự suy giảm ở lớp nhận phản hồi thông thường ([[chatgpt-feedback-orientation-chinese-reading-2026|Chen và cộng sự, 2026]]). Cơ chế được cho là [[feedback-literacy|năng lực phản hồi]], không phải hiểu văn bản, và câu hỏi [[assessment|đánh giá]] — liệu điểm số có cùng ý nghĩa giữa các điều kiện hay không — vẫn để ngỏ.
 
@@ -92,7 +92,11 @@ Nhánh này giàu đo lường và nghèo kết quả. Có những công cụ đ
 
 Độ lưu loát ở đầu bậc tiểu học là ngoại lệ cho đến nay: tại một trường, học sinh lớp một và lớp hai ghi nhận ít nhất 10 phút mỗi tuần trong 6 tuần đạt mức tăng cao hơn các bạn cùng lứa có liều lượng thấp (g = 0.56), một so sánh về liều lượng chứ không phải một thử nghiệm ([[burns-ai-tutor-reading-growth-2026|Burns và Morton (2026)]]).
 
+Bài kiểm tra lớn nhất cho một gia sư đọc AI đến nay là một thử nghiệm liều–đáp ứng, không phải thử nghiệm đối chứng. Tại Bắc Ireland, 5,004 học sinh lớp P3, P5, P7 và Year 8 dùng Amira Learning tại 114 trường. Mức cải thiện trên thước đo đọc của chính nền tảng tăng từ độ lớn hiệu ứng 0.06 dưới 10 phút mỗi tuần lên 0.45 ở 30 phút hoặc hơn. Một so sánh ghép cặp 778 cặp đặt chênh lệch nhóm cao nhất ở 0.25. Chỉ 7.03% học sinh đạt liều dự định, và mọi thước đo đều từ bên trong nền tảng, nên đường cong mô tả việc luyện trên nhiệm vụ của Amira nhiều như mức tăng đọc ([[afonso-reading-with-ai-northern-ireland-2026|Afonso và Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes và các đồng nghiệp (2026)]] kiểm tra liệu một chatbot có giúp người đọc hay không trong một thử nghiệm đăng ký trước với 344 học sinh Year 10 tại bảy trường trung học ở Anh. Mỗi học sinh đọc hai đoạn văn lịch sử với một LLM, với việc ghi chú, hoặc với cả hai; ba ngày sau, chỉ ghi chú vượt qua LLM về ghi nhớ nguyên văn (d = 0.44), hiểu văn bản (d = 0.38) và nhớ lại tự do (d = 0.21). LLM + Ghi chú lấy lại được phần nào ở hai kết quả đầu nhưng không ở nhớ lại tự do (beta = -0.08, p = .854). Học sinh đánh giá LLM dễ hơn, hữu ích hơn và thú vị hơn trong khi đạt điểm thấp hơn, và 25.63% những người ở điều kiện kết hợp sao chép hơn 70% cách diễn đạt của nó vào ghi chú của mình.
+
+**Nền tảng đọc sớm là một bài toán thiết kế khác.** Một hướng dẫn Fab AI năm 2026 lập luận rằng gia sư đọc AI phải biết ánh xạ âm–ký tự của ngôn ngữ đích, giới thiệu âm theo trình tự đã được kiểm chứng và cung cấp văn bản giải mã được — những năng lực mà công cụ đọc thông thường và các bộ đánh giá gia sư AI hiện có phần lớn không kiểm tra ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo và Davidson, 2026]]).
 
 ## Những hiểu lầm phổ biến
 

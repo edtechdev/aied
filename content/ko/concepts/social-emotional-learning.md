@@ -1,7 +1,7 @@
 ---
 title: 사회정서학습
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-12-10T18:31:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ### AI 사용에 대한 수치심, 죄책감, 정서적 반응들
 감정은 학생들이 AI 사용을 *어떻게* 가시화하는지를 규제합니다. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]](컴퓨팅 학생 19명)은 수치심과 죄책감이 AI 사용의 사회적 규제자로 작용하여, 숨기기 행동과 선택적 공개를 추동하고 행위성이 축소되는 순환을 만들어냄을 발견했습니다. [[ai-anxiety-strategic-regulation-writing-2026|AI anxiety]]은 AI를 학습 자원으로 전략적으로 규제하는 것으로 전환될 수 있습니다. 이것들은 SEL의 사회적 인식과 자기 관리를 [[academic-integrity|학문적 진실성]]과 책임 있는 AI 사용에 연결합니다.
 
-### 신뢰와 소속감
+### 신뢰와 [[belonging|소속감]]
 SEL은 관계적 학습과 사회적 응집을 뒷받침합니다. [[finkelstein-principled-ai-education-2025|Principled AI education]]과 [[ai-chatbot-collective-efficacy-collaborative-learning|AI chatbots for collaborative learning]]은 **소속감**과 집단 효능감 — 팀이 과제를 수행할 수 있다는 공유된 믿음 — 에 연결됩니다. 브루킹스 사전 검토(premortem)는 AI에 대한 과잉 의존이 사회정서적 웰빙, 교사–동료 관계, 학생 [[privacy|프라이버시]]/안전을 위협한다고 강조합니다. 이는 소속감과 연결감의 차원들입니다. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Teacher-student trust]]는 AI가 지원적으로 지각되는지의 중심에 있습니다.
 
 여기 소속감에는 더 날카로운 모서리가 있습니다. AI에게 구하는 공감은 벌을 받을 수 있습니다. [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]]는 참가자들에게 고통받는 학생이 [[conversational-ai|챗봇]], 친구, 치료자, 혹은 아무에게도 가지 않은 이야기를 읽게 했습니다. 챗봇 조건에서 참가자들은 사적으로는 공감을 위임하겠다는 의지가 가장 낮다고 보고했지만, 그 학생에 대해 가장 많은 무관심 단어를 사용하고 그를 더 낯설고 더 절박한 사람으로 평가했습니다. AI를 찾는 경로에 대한 또래의 판단은 위에서 기록된 은폐를 더합니다. 그래서 공개 규범은 무결성 정책만이 아니라 SEL 설계에도 속합니다.

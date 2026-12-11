@@ -10,7 +10,7 @@ methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-ai
 connected_concepts: [interpreting-and-applying-aied-research, research-methods-aied, rct, ai-ed-evaluation, ai-assisted-educational-research, benchmark, educational-measurement, assessment-validity, learning-gains, summative-assessment, ai-education, higher-ed, simulation]
 connected_articles: [edurev-100741-tpack-genai-review, genai-meta-analysis-programming-learning, ai-vocational-education-training-review, ai-collaborative-learning-systematic-review, genai-higher-education-systematic-review-2026, zerkouk-comprehensive-review-its-2025, chatgpt-critical-creative-thinking-review, stanford-evidence-base-ai-k12-2026, liu-ai-literacy-interventions-meta-analysis-2026, genai-writing-performance-meta-analysis-2026, ai-literacy-heptagon-2026, genai-scenario-based-healthcare-education-2026, alsheikh-mapping-ai-integration-higher-education-2026, agarwal-ethical-values-norms-aied-2026, li-language-educators-genai-review-2026, dabaghi-ai-dyslexia-education-review-2026, riedmann-reinforcement-learning-education-review-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, teacher-intervention-k12-ai-based-instruction-2026, chen-digital-ai-foreign-language-skills-meta-analysis-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yalcin-genai-programming-education-systematic-review-2026, genai-cognitive-offloading-learner-agency-review-2026, khodjaev-genai-outcomes-meta-analysis-2026, tie-responsible-genai-use-academic-writing-review-2026, kim-ai-embodied-learning-review-2026, govea-sotomayor-personalized-learning-meta-analysis-2026]
 translation_of: concepts/meta-analysis-systematic-review
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-03T22:05:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:48:37-05:00"
-updated: "2026-12-01T22:48:37-05:00"
+updated: "2026-12-10T23:32:39-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -151,6 +151,8 @@ updated: "2026-12-01T22:48:37-05:00"
 ## GenAI ในการเรียนรู้จากสถานการณ์จำลองทางสุขภาพ
 
 - **การทบทวนตาม PRISMA 2020 ของ GenAI ในการเรียนรู้จากสถานการณ์จำลองทางสุขภาพ** Neto และคณะ (2026) ค้นหาฐานข้อมูลห้าแห่งอย่างเป็นระบบ (9 พ.ย. 2025) สำหรับงานศึกษา GenAI ที่ผ่านการทบทวนโดยผู้เชี่ยวชาญ ครอบคลุมการศึกษาทางสุขภาพแบบอิงสถานการณ์ อิงกรณีศึกษา อิงปัญหา และ[[simulation|อิงการจำลอง]] คัดกรองจาก 1,151 รายการเหลือ 23 งานศึกษา และประเมินคุณค่าด้วย[[mixed-methods-research|เครื่องมือประเมินวิธีผสม]] (MMAT) การสังเคราะห์เชิงธีมของพวกเขานำเสนอหกธีมที่พาดผ่านหลายด้าน โดยยึด[[prompt-engineering|การออกแบบพรอมป์ต]]เป็นการกำหนดข้อกำหนดเชิงการสอน และบันทึกช่องว่างด้านมาตรฐานการตรวจสอบความตรง การออกแบบระยะยาว/เปรียบเทียบ และการวัดปริมาณประสิทธิภาพ — แม่แบบสำหรับการทบทวนอย่างเป็นระบบของ GenAI ที่เข้มงวดเฉพาะ[[medical-education|สาขาวิชา]]
+
+**วรรณกรรมด้านข้อป้อนกลับของเอไอมีขนาดใหญ่ เป็นงานล่าสุด และกระจุกตัว** การทบทวนขอบเขตปี 2026 คัดกรองบันทึกมากกว่า 32,000 รายการเพื่อคัดเลือกการศึกษา 104 ชิ้นที่ตีพิมพ์ระหว่างปี 2008 ถึง 2024: การออกแบบเชิงทดลอง (49 ชิ้น) และวิธีผสม (44 ชิ้น) ครอบงำ โดย 55 ชิ้นมาจากประเทศในเอเชีย (30 ชิ้นจากจีน 15 ชิ้นจากสหรัฐอเมริกา) และ ChatGPT เป็นเครื่องมือที่ถูกศึกษาอยู่ใน 41 ชิ้น ([[lipnevich-ai-driven-feedback-scoping-review-2026|Lipnevich และคณะ, 2026]]) สิ่งที่ขาดหายสำคัญกว่าจำนวน: กลุ่มตัวอย่างระดับ K-12 ประเทศรายได้ต่ำ และผู้เรียนที่มีความหลากหลายทางระบบประสาทแทบไม่ปรากฏอยู่เลย ดังนั้นการประมาณการรวมที่ดึงจากวรรณกรรมชุดนี้จึงเป็นการประมาณเกี่ยวกับนักศึกษาในอุดมศึกษาในระบบเพียงไม่กี่ระบบที่ใช้แบบจำลองเชิงพาณิชย์เพียงตัวเดียว
 
 ## ความเข้าใจผิดที่พบบ่อย
 

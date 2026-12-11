@@ -1,13 +1,13 @@
 ---
 title: 인지 심리학
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-11-07T23:52:37-05:00"
+updated: "2026-12-10T18:42:50-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -15,8 +15,8 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
@@ -58,6 +58,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 부하는 얼마나 들였는지가 아니라 노력이 어떻게 조직되었는지를 추적했습니다. 생성형 AI로 수업 계획을 설계한 67명의 예비 교사 가운데 질이 높은 집단은 보고된 노력에서 차이가 없었지만(2.85 대 3.26) 정신적 요구(3.09 대 4.03)와 좌절(2.12 대 3.82)은 더 낮다고 보고했습니다([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 Mayer의 멀티미디어 학습 인지 이론(CTML)은 같은 작업 기억 가정을 재료 자체에 적용하며, 그 처방은 이례적으로 구체적입니다. 학습자는 말과 그림을 함께 볼 때 말만 볼 때보다 더 잘하고, 외재적 재료가 제외될 때, 수업이 하나의 연속된 단위로 제시되기보다 분절되고 학습자가 속도를 정할 때, 대응하는 말과 그림이 가까이 동시에 나타날 때, 해설이 형식적이거나 기계 생성된 것이 아니라 대화체의 친근한 인간 음성일 때 더 잘합니다.
+
+### 주의: 끊임없이 측정되지만 좀처럼 정의되지 않음
+
+인지주의는 주의를 핵심 과정 가운데 하나로 두었지만 그 용어를 느슨하게 남겨 두었고, AI 교육 문헌은 그 느슨함을 이어받았습니다. 이곳의 연구들에서 그것은 세 가지 다른 것을 지명합니다. 시선이 어디를 향하는지, 마음이 과제에 머무는지, 그리고 과제가 얼마나 많은 통제 노력을 동원하는지입니다. 각각은 고유의 측정을 지니며, 이것들을 뒤섞는 것이 정확도 수치가 논문 사이를 잘 건너가지 못하는 이유입니다.
+
+마음 방황 탐지는 그 느슨함의 비용을 보여 줍니다. Bodonhelyi와 동료들은 60편의 연구를 검토한 뒤 하나의 개인 독립 프로토콜 아래 14개 데이터셋을 다시 실행했습니다. 평균 AUC는 보고된 87.6%에서, 모형을 보지 못한 학습자에게 시험했을 때 59.1%로 떨어졌습니다([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi 등, 2027]]). 모든 양상이 우연 이상으로 남았고 어느 것도 크게 그것을 넘지 못했는데, 이것이 교실에서 [[sensor-and-gaze-analytics|주의를 감지하는]] 일의 정직한 최신 상태입니다.
+
+주의는 또한 AI 사용이 훼손한다고 비난받는 결과이며, 증거는 기제에 따라 갈라집니다. 대학생 530명 가운데 디지털 방해가 낮은 것과 함께 나타난 전략은 의지력이 아니라 자기조절 전략 — 목표 설정, 환경 구조화, 시간 관리 — 이었습니다([[decreasing-digital-distraction-college-online-learning-2026|Shi 등, 2026]]). 6~7세 아동 13명과 성인 16명이 스캐너 안에서 ChatGPT와 같은 5분짜리 대화를 나누었습니다. 성인은 전두-두정 네트워크(F(1,27) = 8.77, P = 0.006)와 현저성 네트워크(F(1,27) = 5.65, P = 0.025)에서 더 강한 네트워크 내 연결성을 보였고, 아동은 그렇지 않았습니다([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus 등, 2026]]). 그것은 한 과제에서의 작은 발달적 차이이지 주의 지속 시간에 대한 판결이 아닙니다.
+
+실천을 위해서는 이 구분이 중요합니다. "주의"를 보고하는 도구는 보통 시선이나 과제 이탈 분류기를 보고하는 것이며, 어느 것도 학습자가 참여하고 있거나 배우고 있다는 주장을 허가하지 않습니다. 결과 측면은 [[student-engagement|학생 참여]]를 참조하십시오.
 
 ### 인지주의 대 행동주의와 구성주의
 

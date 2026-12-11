@@ -1,7 +1,7 @@
 ---
 title: "Інституційна інфраструктура ШІ"
 created: "2026-11-28T11:00:00-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-11T00:02:36-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -14,7 +14,7 @@ contributors: [editor]
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -41,6 +41,8 @@ ai_assist:
 Установи перші роки [[generative-ai|генеративного ШІ]] витрачали на купівлю доступу: ліцензія на [[conversational-ai|чатбот]] тут, помічник із письма там, кожен зі своїми умовами й власним шляхом даних. Результат — портфель, який ніхто не може описати одним реченням, і набір питань (куди пішов той запит, хто схвалив цю модель, скільки ми витратили), на які жоден окремий офіс не може відповісти. Аргумент, що цей рівень опосередковує смисл, а не лише постачає інструменти, розгорнуто в [[critiques-of-ai-in-education|Критиці ШІ в освіті]].
 
 Ставлення до ШІ як до інфраструктури є відповіддю. Це означає спільний рівень обслуговування, шлюз, що застосовує правила установи до кожного запиту, і достатньо телеметрії, щоб бачити вартість, навантаження й збої. Твердження в літературі не в тому, що це дешевше. Воно в тому, що це робить установу стороною, яка вирішує, — це інший тип твердження, і його важче перевірити.
+
+З боку викладання інституційний рівень реєструється переважно як перешкода. У 31 дослідженні викладачів англійської мови в університетах інституційні недоліки дали 68 кодованих згадок про фрустрацію компетентності проти 51 у студентів. Інституційна підтримка дає 23 згадки про задоволення потреби в компетентності й 5 — про пов’язаність; [[educational-policy-ai|політика]], незрозуміла або відсутня, є одним із чотирьох обмежень, які називає огляд, поряд із тренінгом, що зупинився на функціях інструмента, і слабкою підтримкою колег. Установа, яка не вирішила, переживається як загроза компетентності, а не як відкладений дозвіл, — і це бік витрат твердження, що інфраструктура робить установу стороною, яка вирішує. Підрахунки зважують увагу в літературі, а не викладачів ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Зібрані тут праці також розширюють те, що вважається інфраструктурою. Дві стосуються виведення для чату й викладання, одна — офісу реєстратора, і одна — записів оцінювання. Щойно перезарахування курсів, [[learning-analytics|аналітика]] навантаження й накопичення доказів починають залежати від ембедингів і викликів моделей, бек-офіс стає такою самою частиною стеку, як і стійка з графічними процесорами. Аргумент у тому, що інфраструктура там, де установа тихо делегувала рішення моделі.
 

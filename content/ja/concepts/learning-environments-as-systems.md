@@ -1,7 +1,7 @@
 ---
 title: システムとしての学習環境
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ AI教育に関する研究の多くは、単一の水準で書かれている。
 
 **コネクティビズム。** コネクティビズムは、学習環境を個人の心の容器ではなく、ノードとリンクのネットワークとして扱うことを、最も直接的に正当化する伝統である。
 
+学習空間は与えられるものではなく生産されるものであり、その生産は水準を横断する。Lefebvre の三項を手に、Dyer らは22名の若者との16回のセッションを読み解き、モデルの訓練時の既定値と障害についての前提を構想された空間に、自分がその絵の中にいたいという学習者の願いを生きられた空間に、そして彼が「再生成」をクリックする行為を空間的実践に置いた。排除はこの三者の衝突に現れるため、目的に合わせて作られた画像ツールが、自分と友人の姿を求めた子どもを消してしまうまで、科目や機関の水準では何も変わらない。表現の既定値は環境の特性であり、[[bias-mitigation|バイアス監査]]だけではなく[[learning-design|学習設計]]において検証できる（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer ら（2026）]]）。
+
 ## 研究における立場の活用
 
 研究水準でのこの立場の使い方は、水準の選択を付随的なものではなく、明示的で擁護可能なものにすることである。
@@ -100,7 +102,7 @@ AI教育に関する研究の多くは、単一の水準で書かれている。
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson、Morgner、Brezovec（2026）]]は、生成的AIは孤立した出力というより**意味を媒介するインフラ**として重要であると論じる。すなわち、*意味転導（semantic transduction）*を通じて、プロンプト、[[rubrics|ルーブリック]]、フィードバック、教科のジャンルを、コミュニケーション的にもっともらしい形式へと再整形し、誰が正当な参加者として認められうるかを変える。これはツールではなく環境に関するシステム的主張であり、[[equity-in-ai-education|公平性]]と結びつく。包摂と排除は、個人の能力の属性ではなく、選択的なコミュニケーション過程となる。
 
-## 関連概念とのつながり
+## 隣接する概念との境界
 
 [[ai-education|AI教育]]は傘となる概念であり、この立場はその分析的レンズの一つである。この立場がいちばん近いのはコース水準では[[learning-design|学習デザイン]]と[[curriculum-design|カリキュラムデザイン]]、そして研究がどの水準を測定するかを決める[[research-methods-aied|研究方法]]と[[ai-ed-evaluation|評価]]である。[[governance|ガバナンス]]、[[educational-policy-ai|政策]]、[[institutional-ai-infrastructure|機関のインフラストラクチャ]]が機関の水準を担い、[[change-management|変革のマネジメント]]は機関を一つの安定状態から別の状態へ動かす実践である。
 

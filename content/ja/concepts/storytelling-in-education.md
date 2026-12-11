@@ -1,7 +1,7 @@
 ---
 title: 教育におけるストーリーテリング
 created: "2026-10-10T22:54:28-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T20:05:42-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,7 @@ connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobud
 - **物語と創造性：** ストーリーテリングは[[creativity|創造性]]と[[language-learning|言語]]の発達を支え、[[k-12]]の環境において動機づけとエンゲージメントを高めるために用いられている。
 - **AIへの対抗軸としてのデジタルストーリーテリング：** [[generative-ai|生成AI]]が台頭するなか、デジタルストーリーテリングは、AIが欠いている情動的・文化的・物語的能力を担う手段として捉え直されている。美術と[[design-education|デザイン教育]]のための[[project-based-learning|プロジェクト型学習]]モデルでは、学生が地域の文化遺産を92作品のデジタルストーリーテリングを通じて[[multimodal|マルチモーダル]]な物語へと翻訳し、AI時代においてストーリーテリングがいかに人間の創造性を支えるかを示した。
 - **生成された物語は作りやすく、一貫性を保ちにくい。** 22名のSTEM学生を対象とした研究では、AI生成のインタラクティブフィクションは物語の明瞭さ（M = 4.11）と長さ（M = 4.14）で高く評価されたが、エンゲージメントは中立の中間点にとどまり（M = 3.08）、物語内容の一貫性が最も弱かった（M = 2.92）（[[ai-generated-interactive-fiction-education-2026|Rogosch et al. (2026)]]）。共創は、物語が本来その役割を果たすべき層において、この弱さを引き継いでいる。
+- **共創のコストは、著者性ではなく構造に落ちる。** 2回の4日間ワークショップで、8〜14歳の子ども19人が、提案ボタン（10人）または固定プロンプト（9人）を使って書いた。提案群は受け入れたものの73%を修正し、設定の細部は78%の確率で受け入れたが、筋の展開は48%にとどまり、[[agency|所有感]]は72.00対75.56と報告した。それでも彼らの物語は、語りの質で55.00対70.22と評価された。これはコホート比較における記述的な差である。文レベルの著者性は生き残ったが、物語を支える構造は生き残らなかった（[[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]）。
 
 - **物語は評価の枠組みであり、単なる出力の行き先ではない。** トルコの就学前教育の現場では、22人の子どもたちが、教師がすべての画像プロンプトを書く形で絵本を制作した。生成された画像に対する彼らの判断は物語との適合性に関するもの——4つの候補のうちどれをクラスとして残すか、「パイロットのような」追加のオブジェクトが場にふさわしいか、頼んだ花が描かれていないせいでその画像が醜いのか——であり、それが「眼鏡をかけた蝶なんてありえない」といった妥当性の判断と並べて置かれていた([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]])。物語作りは、クラスが出力を特徴ごとに吟味する理由を与え、まさにそれによって、ツールについての彼らの推論がそもそも見えるものになったのである。
 

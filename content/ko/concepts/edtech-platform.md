@@ -2,7 +2,7 @@
 title: 교육공학 플랫폼
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,7 +76,9 @@ AI 교육에서 플랫폼은 여러 가지 뚜렷한 기능을 수행합니다:
 - **공개 플랫폼**은 이 장벽을 낮춥니다. **OATutor**는 ITS 원리에 기반하여 만들어진 최초의 오픈소스 적응형 튜터링 시스템입니다 — MIT 라이선스 코드베이스에 Creative Commons 대수 콘텐츠 라이브러리, [[knowledge-tracing|지식 추적]] 숙련도 추정, 내장 A/B 테스트를 갖추어 — 연구자들이 전체 엔드투엔드 시스템을 포크하고, 실험하고, 발표할 수 있게 합니다.([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
 - **투명성이 앞부분에 집중되어 있습니다.** 48개 플랫폼 정책에 대한 같은 감사에서 데이터 수집과 제3자 공유는 비교적 잘 공개된 반면, AI 특정 공개와 책임성은 뒤처졌고, 48개 중 16개 플랫폼(33%)은 가시적인 AI 기능이 있음에도 의미 있는 AI 공개를 전혀 하지 않았습니다 ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 
-- **LMS API가 게임 통합 플랫폼이 평가할 수 있는 범위를 한정합니다.** Blackboard 콘텐츠로부터 플레이 가능한 세계를 생성한 초게임화(hypergamification) 파일럿은 객관식이나 서술형 문항을 렌더링할 수 없었는데, 학생 범위의 토큰이 문항 콘텐츠를 반환하지 않았고 런타임 답변을 게시할 엔드포인트가 존재하지 않았기 때문입니다 ([[hypergamification-game-engine-lms|Yusubov et al., 2026)]]).
+- **개방성은 연구 편의로만이 아니라 채택으로 드러납니다.** 학습 관리 시스템 안의 AI에 관한 43개 연구에서 Moodle이 구현의 44.4%를 차지했는데, 저자들은 이를 REST API와 LTI 지원 덕분으로 봅니다. Canvas와 Blackboard는 주로 기업 분석 API를 통해 들어왔습니다([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
+
+- **LMS API가 게임 통합 플랫폼이 평가할 수 있는 범위를 한정합니다.** Blackboard 콘텐츠로부터 플레이 가능한 세계를 생성한 초게임화(hypergamification) 파일럿은 객관식이나 서술형 문항을 렌더링할 수 없었는데, 학생 범위의 토큰이 문항 콘텐츠를 반환하지 않았고 런타임 답변을 게시할 엔드포인트가 존재하지 않았기 때문입니다 ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 
 플랫폼은 무엇을 채점하는지만이 아니라 평가받는 작업이 언제, 어디에서 일어나는지를 규율할 수 있습니다: saval.app은 설계상 교실 전용이며, 교수자는 예정된 튜토리얼 동안 세션별 퀴즈 코드를 실행합니다. 복사-붙여넣기 방지와 세션 후 조회할 수 있는 감사 추적을 갖추면서, 진실성 문제는 탐지기로 답해지는 것이 아니라 전달 봉투가 정하는 범위 안에서 제거됩니다 ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
 

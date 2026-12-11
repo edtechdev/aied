@@ -1,9 +1,9 @@
 ---
 title: Predare și învățare online
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:40-05:00"
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
@@ -56,6 +56,8 @@ Predarea și învățarea online iau mai multe forme înrudite care împărtăș
 - **Educație la distanță.** Programe concepute pentru învățăcei care studiază de la distanță, adesea la scară și peste regiuni (de exemplu, cei peste 200K învățăcei ai Open University). Învățarea la distanță este locul unde sprijinul IA 24/7, încorporat în context, și imposibilitatea supravegherii în persoană sunt cel mai pregnante. Dovezile comparative din formarea profesorilor din Africa de Sud arată că mediul însuși este asociat cu pregătirea. [[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] au raportat un decalaj în TPACK [[self-report-measures|auto-raportat]] pentru [[science-education|predarea științelor]] integrate cu IA de 64.0% față de 47.4% între studenții din anul terminal de la programe de campus și, respectiv, de la distanță, cu cunoașterea pedagogică cea mai slabă la ambele instituții. Tiparul avertizează că programele la distanță nu pot presupune că aceeași formare în IA produce aceeași pregătire și că ceea ce diferă este proiectarea formării, nu prezența ei.
 
 Două campusuri co-înscrise într-un curs asincron nu au produs nicio interacțiune între campusuri pentru cel puțin unul dintre cei 19 studenți, așa că co-înregistrarea este un fapt de orar, nu un design care creează contextul de colegi pe care un curs online îl presupune ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**Efectul cumulat este mic și eterogen.** O meta-analiză a 17 studii (22 de mărimi ale efectului) în învățarea online a găsit un Hedges' g cumulat de 0,357 (interval de încredere 95% [0,148; 0,566], p = 0,006), cu I² = 74,945%. Estimările pe subgrupuri au fost descriptiv mai mari pentru formatele mixte (g = 0,480) decât pentru cursurile complet online (g = 0,242) și pentru intervențiile de 4–8 săptămâni (g = 0,548), dar autorii numesc aceste tipare exploratorii, pentru că unele subgrupuri se sprijină pe puține studii ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana & Susilana, 2026]]). Estimarea susține un beneficiu mediu modest, nu unul uniform; estimarea pentru cursurile complet online este cea care se aplică învățării fără componentă față în față.
 
 ## Oportunități și beneficii ale IA pentru predarea și învățarea online
 
@@ -111,6 +113,7 @@ Orice combinație ar alege instructorul, o constrângere ar trebui să o modelez
 
 - **Învățare activă și interactivă.** Preferați strategiile care îi țin pe studenți în acțiune și în gândire, în loc de receptare pasivă — [[active-learning|învățarea activă]], exerciții interactive și dialog [[socratic-method|socratic]]. IA care stimulează raționamentul (în loc să furnizeze răspunsuri) păstrează efortul productiv și [[desirable-difficulties|dificultățile dezirabile]] care construiesc învățarea durabilă.
 - **Sprijin structurat și ghidat.** Folosiți [[scaffolding|sprijin de tip schelă]] care se retrage pe măsură ce învățăceii progresează și proiectați sprijinuri pentru [[self-regulated-learning|învățarea autoreglată]] astfel încât învățăceii să-și dirijeze propria învățare, nu să depindă de instrument.
+- **Proiectați pentru întrerupere, nu doar pentru implicare.** Un învățăcel care revine după un apel de la muncă trebuie să reconstruiască unde era înainte de a putea continua. Un cadru conceptual cartografiază această nevoie și alte patru nevoi ale învățăcelului către proiectarea sprijinită de IA și propune o scurtă notă de reluare, întrebarea nerezolvată și un singur pas următor gestionabil ([[shen-psychological-barriers-ai-online-learning-2026|Shen et al., 2026]]). Același cadru avertizează că solicitările frecvente și recomandările opace pot deveni o nouă povară, așa că sprijinul pentru reluare ar trebui să fie opțional și discret în timpul lucrului susținut.
 - **Învățare colaborativă și bazată pe discuție.** Structurați deliberat discuțiile online și [[group-work|munca de grup]]; folosiți activități de [[collaborative-learning|învățare colaborativă]] și, când IA participă, calibrați-i facilitarea și rolul de coleg.
 - **Proiectarea rolurilor este intervenția, nu instrumentul.** Într-un curs universitar online de masterat, atribuirea de roluri rotative de moderator, analist și argumentator [[learners|învățăceilor]] și unui partener de IA generativă a ridicat scorurile de conținut ale hărților mintale de grup de la M = 3.65 la M = 4.59 pe o scară SOLO de 1-5 (z = 3.771, p < 0.001), în timp ce numărul de noduri și ramuri a rămas statistic constant ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]]).
 - **Evaluare autentică, care dezvăluie procesul.** Deplasați-vă spre [[authentic-assessment|evaluarea autentică]] și spre evaluări care surprind procesul — schițe, susțineri orale, auto-explicare, [[eportfolio|portofolii]] reflexive — care sunt mai rezistente la IA și dezvăluie înțelegerea autentică.

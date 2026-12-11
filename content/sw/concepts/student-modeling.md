@@ -1,13 +1,13 @@
 ---
 title: "Uundaji wa Mifano ya Wanafunzi na Mafunzo Yanayobadilika"
 created: "2026-10-13T08:05:00-04:00"
-updated: "2026-11-29T03:20:35-05:00"
+updated: "2026-12-10T21:57:20-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     role: revision
     date: "2026-11-29"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -98,7 +98,9 @@ Ishara za kisaikolojia na za mtazamo hupanua msingi wa uundaji wa mfano: ufuatil
 Dhana potofu zilizofichwa zinaonyesha kushindwa huo huo kutoka upande mwingine: [[correct-answer-trap-misconceptions|Imran na Bulathwela (2026)]] waligundua kuwa kigawanyaji kilichorekebishwa kwa ufafanuzi kilikamata 57.4% ya majibu sahihi yaliyofikiwa kupitia hoja zenye kasoro, na kwa kiwango cha kuenea cha 1.6% hata mfano wa hoja wenye usahihi wa 83.6% uliacha tahadhari 8 za uongo kwa kila kugunduliwa — hivyo ishara za umahiri zinazotegemea usahihi ni zisizo kamili na ghali kurekebisha.
 
 **Jinsi mfano unavyothibitishwa yenyewe ni swali la uhalali.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, na Carvalho (2025)]] wanaonyesha kuwa mifano maarufu ya wanafunzi (BKT, BKT-na-Kusahau, AFM) inaonekana kukamata kujifunza kwa binadamu tu inapolinganishwa nyuma na seti kamili ya data ya vipindi vingi; chini ya uthibitishaji wa msalaba unaotegemea wakati (kuelekea mbele) — kutabiri kipindi cha baadaye kutoka yale ya awali, jinsi mifano hii inavyotumika kwa kweli — inakadiri kupita utendaji, haikubali [[retrieval-spacing-interleaving|athari ya nafasi]], na hupanga vibaya mpangilio wa masharti ya mazoezi. Kwa sababu mifano yenye ongezeko la kusahau na yasiyo na kusahau yalifanya kazi kwa kiasi kile kile kati ya vipindi, waandishi wanahitimisha kuwa kusahau mara nyingi hunyunyuliwa ndani ya vigezo vya mwanafunzi badala ya kuwakilishwa kwa kweli. Somo kwa familia ni kwamba uwakilishi unaoaminika wa mwanafunzi lazima uthibitishwe jinsi unavyotumika — na kwamba kuchanganya utendaji wa muda huo na kuhifadhi kwa muda mrefu huzalisha mifano yanayoonekana sahihi lakini yanayowakilisha vibaya wanafunzi.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi na Robb (2026)]] wanaonyesha kushindwa huko huko kutoka upande wa kigawanyaji: kuamua vipimo vya mtindo wa kujifunza kutoka kwa mazungumzo ya [[problem-solving|utatuzi wa matatizo]] ya wanafunzi 153 wa shahada ya kwanza kulionekana kuwa wastani katika usahihi hadi ukumbukaji wa kila darasa ulipofichua utabiri wa lebo inayotawala, huku wanafunzi wa Intuitive na Global wakibainishwa vibaya kwa utaratibu na mifano ya few-shot wakati mwingine ikiongeza upendeleo wa darasa la wengi.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi na Robb (2026)]] wanaonyesha kushindwa huko huko kutoka upande wa kigawanyaji: kuamua vipimo vya mtindo wa kujifunza kutoka kwa mazungumzo ya [[problem-solving|utatuzi wa matatizo]] ya wanafunzi 153 [[undergraduate-education|wa shahada ya kwanza]] kulionekana kuwa wastani katika usahihi hadi ukumbukaji wa kila darasa ulipofichua utabiri wa lebo inayotawala, huku wanafunzi wa Intuitive na Global wakibainishwa vibaya kwa utaratibu na mifano ya few-shot wakati mwingine ikiongeza upendeleo wa darasa la wengi.
+
+**Sasisho linaweza kubadilisha mwanafunzi ambaye hakuna kipya kilichojifunza kumhusu.** Wakati wanafunzi, mazoezi na dhana zinashiriki grafu moja ya kupitisha ujumbe, kuandikisha mwanafunzi mmoja katika uboreshaji unaofuata kunasumbua embeddings za majirani walio hatua kadhaa mbali, hivyo wasifu wa mwanafunzi anayerudi husogea bila ushahidi mpya kuhusu mwanafunzi huyo. Kifuniko cha kujifunza endelevu kuzunguka migongo mitatu ya grafu ya [[cognitive-diagnosis|utambuzi wa kiakili]] kinashinda urekebishaji mdogo wa kawaida katika mipangilio mingi, lakini kusahau kunabaki hasi kwa kila jozi na kwenye ASSIST-17 na SeGCD kifuniko kilisahau zaidi kuliko urekebishaji mdogo (AF-ACC −0.2093 dhidi ya −0.1654), hivyo kuripoti kwa kila kikundi pekee kunaonyesha ni wanafunzi gani waliosogea ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Kuunda mifano katika zama za LLM
 
@@ -117,6 +119,12 @@ Kadirio la sanduku jeusi linaweza pia kufinyika kuwa mfano mdogo unaojieleza: ml
 ## Mahusiano na dhana zingine
 
 Uundaji wa mfano wa mwanafunzi na mafunzo yanayobadilika huchangia katika [[learning-analytics|takwimu za kujifunza]] ([[visualization|dashibodi]] na uingiliaji), [[formative-assessment|tathmini ya mchakato]] (tathmini inayoendeshwa na uchanganuzi), na [[feedback|maoni]] (kile ambacho mfumo humwambia mwanafunzi). Inaungana na [[ai-education|AI katika elimu]] kama mwelekeo msingi wa AI kwa elimu.
+
+## Dhana ya pacha wa kidijitali
+
+Kumuita mfano wa mwanafunzi **pacha wa kidijitali** imekuwa kawaida, na sitiari hiyo inabeba wazo moja lenye manufaa na moja la uongo. Lenye manufaa: mfano unaweza kuendelezwa kuwa wa sasa kutoka data hai na kuendeshwa mbele, ambayo ndiyo wanafunzi wa [[simulating-students|kuiga]] wanaihitaji ili kuishi kama mwanafunzi mahususi badala ya wa wastani. La uongo: pacha wa kifaa cha maabara huakisi hali ya mfumo wa kimwili hasa, na hakuna mfano wa mwanafunzi unaofanya hivyo — unakadiria, kwa makosa, kutoka ushahidi mwembamba.
+
+Kwa hivyo neno hilo linafaa kuhifadhiwa kwa vifaa na kwa [[virtual-labs|maabara pepe na za mbali]], na linafaa kubadilishwa na "mfano" pale somo ni mtu. Pacha wa mwanafunzi hauwezi kusawazishwa dhidi ya ukweli wa msingi kama pacha wa mashine unavyoweza.
 
 ## Dhana Potofu za Kawaida
 

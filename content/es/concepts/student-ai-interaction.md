@@ -1,7 +1,7 @@
 ---
 title: Interacción entre el estudiantado y la IA
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T17:49:46-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -27,9 +27,9 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -86,6 +86,8 @@ El contexto conductual es una señal distinta de la propia pregunta: en los cuat
 La densidad no es el mecanismo: alternar al estudiantado entre voz y texto casi duplicó los turnos de diálogo por minuto (1,34 frente a 0,75) sin cambiar el dominio semanal, y los autores leen la deliberación mediana de 26 segundos del canal escrito antes de la primera pulsación como el propio acto de codificación ([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne y Dellarocas (2026)]]).
 
 Un bucle de verificación puede seguir siendo superficial: el análisis secuencial de retardos de un despliegue de agente LLM de cuatro semanas en un curso universitario de bases de datos encontró un ciclo significativo de Consulta–Evaluación–Consulta, pero fuertes bucles de autotransición dentro de estados de orden inferior y solo el 3,92% de las interacciones alcanzando cognición de orden superior ([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]]).
+
+- **La conducta de verificación sigue a lo visible que es el error, no a lo productivo del intercambio.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang et al. (2026)]] realizaron un experimento intraparticipante en el que 240 estudiantes de grado completaron cada uno tres tareas con un tutor DeepSeek, en condiciones de respuesta correcta, sutilmente errónea y obviamente errónea, lo que produjo 720 observaciones a nivel de tarea. La impugnación explícita de la afirmación objetivo subió del 10,3 al 49,6 y al 83,2 por ciento entre las tres condiciones, pero el error obvio fue el menos disfrutable (4,24 frente a 5,35 en una escala de siete puntos) y el error sutil suscitó la mayor elaboración (33,2 frente a 18,0 por ciento). El estudio no midió retención ni transferencia, así que impugnar señala una respuesta visiblemente incorrecta más que un mejor intercambio.
 
 Bernstein y Sibia (2026) documentan un patrón de filtrado iterativo en cómo el estudiantado de CS2 maneja las explicaciones de IA generativa ([[student-reception-genai-analogies-computing-2026|Bernstein and Sibia, 2026]]): contrastan con los apuntes de clase, exigen procedencia («sería mucho más escéptico... sin una») e indagan con preguntas de seguimiento en busca de inconsistencias en lugar de emitir un único juicio de aceptar o rechazar. El estudiantado también lee las explicaciones por el conocimiento y el trasfondo que atribuyen a su destinatario: un [[prior-knowledge|conocimiento previo]] supuesto más allá del programa, referencias por defecto al deporte y a los videojuegos («el lado más masculinizado de la informática») y una repetición excesiva funcionaban como señales sobre el lector imaginado, y un andamiaje excesivo se leía como condescendiente y no solo como ineficiente.
 

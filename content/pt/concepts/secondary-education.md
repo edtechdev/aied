@@ -1,14 +1,14 @@
 ---
 title: Educação secundária
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-15T06:35:09-05:00"
+updated: "2026-12-10T18:45:34-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Esses mesmos estudantes adotam mais rápido. Na Suíça, 84% dos jovens de 14 a 
 O uso neste nível é quase universal; a evidência é majoritariamente uma descrição dele. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] sintetizaram 33 estudos: 26 descreveram como a tecnologia era usada contra 7 que examinaram mudança no estudante, e apenas 21 coletaram dados originais de sala de aula. Quase todos foram iniciados por professores e conduzidos em isolamento, que é o padrão que o número de 84% de adoção esconde — professores individuais experimentando, não departamentos redesenhando.
 
 O que a revisão de fato estabelece é condicional. O feedback foi a aplicação mais forte, com feedback de vocabulário sob medida quase dobrando as notas em um estudo incluído, enquanto a delegação total estreitou a aprendizagem e comparar ou rejeitar a saída a aprofundou. A acurácia acompanhou a dificuldade da tarefa, e não a disciplina: BingChat e Bard alcançaram 92,11% em perguntas básicas de biologia, toda ferramenta caiu abaixo de 20% em itens de ordem superior, e a correção automatizada alcançou 50,8% de concordância com avaliadores humanos. O trabalho com surveys aponta para profundidade, e não dosagem, já que [[wu-genai-secondary-innovation-digital-literacy-2026|Wu e Zhang (2025)]] encontraram a profundidade de uso acompanhando a capacidade de inovação autoavaliada enquanto a frequência não, em um design transversal em que os caminhos reafirmam as correlações.
+
+**O uso é estruturado pela delegação, não pela intenção de adoção.** Numa pesquisa com 3.415 estudantes do ensino médio, a descarga cognitiva teve as associações mais fortes com criação de conteúdo e resolução de problemas (β = 0,615), produção criativa (β = 0,412) e prompting (β = 0,407), enquanto o conhecimento operacional de GenAI se associou mais fortemente à avaliação crítica (β = 0,340). O modelo explicou 37,9% da variância na criação de conteúdo e 17,9% na avaliação crítica, e os autores tratam os caminhos como especificações direcionais, não como efeitos causais ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
 A adoção segue a intenção; a ansiedade age depois. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang e An (2026)]] encontraram a [[anxiety-and-stress|ansiedade em relação à IA]] não relacionada à intenção (β = 0,056, p = 0,123), mas negativa para todos os três comportamentos, mais fortemente aplicar a saída (β = −0,247), em um modelo em que a utilidade liderou e as expectativas dos adultos superaram a capacidade. A medição também é de nível piloto: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi e Taibi (2026)]] retiveram três fatores de uma escala de atitudes de 19 itens em 93 estudantes, sem modelo confirmatório.
 

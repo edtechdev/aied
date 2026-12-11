@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Berpikir desain berada di persimpangan kreativitas, keterampilan craft, dan krit
 
 - **AI dalam pedagogi desain dan kerangka pendidik.** Berpikir desain juga menata cara pendidik membangun pembelajaran berbantuan AI. [[gaide-vibe-coding-k12-teachers|GAIDE]] menawarkan kerangka berbasis Berpikir Desain bagi guru K-12 yang menciptakan alat bertenaga AI melalui [[vibe-coding|vibe coding]], meningkatkan literasi AI guru dan mendukung belajar-dengan-menciptakan sebagai [[educational-development|pengembangan pendidikan]] dan [[professional-training|pembelajaran di tempat kerja]]. [[dot-framework-survey-2026|Survei Kerangka DOT]] (n=72) mendasarkan berpikir desain pada teori sistem terbuka dan menemukan praktisi sering menggunakan pemberian prompt iteratif serta generasi konten tetapi kurang memanfaatkan asesmen kebutuhan dan loop umpan balik — kesenjangan praktik-versus-teori yang mengoperasionalkan AI sebagai kolaborator ko-intelektual yang bisa keliru di bawah pengawasan [[human-in-the-loop-ai|human-in-the-Loop]]. Bahkan [[social-robot-study-companions|penciptaan bersama robot sosial terbuka]] dengan siswa menerapkan Double Diamond (varian berpikir desain), merancang ulang pembuatannya di sekitar aksesibilitas sehingga prinsip keterperbaikan dan [[open-source|sumber terbuka]] menjadi lokasi pembelajaran berkelanjutan.
 
-**Pola pikirnya sendiri terukur, dan bergerak sepanjang program studi.** [[design-thinking-aigc-fashion-film-2026|Liu dkk. (2026)]] memvalidasi lima dimensi pola pikir berpikir desain pada 409 siswa desain film mode pengguna AIGC dan menemukan siswa tahun ketiga lebih tinggi pada kelima dimensi, dengan penalaran abduktif (0.865) dan kepercayaan diri kreatif (0.760) sebagai perbedaan terstandardisasi terbesar — hasil [[design-education|pendidikan desain]] yang tidak dibuktikan oleh generasi alternatif semata.
+**[[mindset|Pola pikir]] itu sendiri terukur, dan bergerak sepanjang program studi.** [[design-thinking-aigc-fashion-film-2026|Liu dkk. (2026)]] memvalidasi lima dimensi pola pikir berpikir desain pada 409 siswa desain film mode pengguna AIGC dan menemukan siswa tahun ketiga lebih tinggi pada kelima dimensi, dengan penalaran abduktif (0.865) dan kepercayaan diri kreatif (0.760) sebagai perbedaan terstandardisasi terbesar — hasil [[design-education|pendidikan desain]] yang tidak dibuktikan oleh generasi alternatif semata.
 
 ## Panduan praktis
 

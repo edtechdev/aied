@@ -1,7 +1,7 @@
 ---
 title: Didattica e apprendimento online
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ La didattica e l'apprendimento online assumono diverse forme correlate che condi
 - **Formazione a distanza.** Programmi progettati per discenti che studiano da remoto, spesso su larga scala e tra regioni (ad esempio gli oltre 200.000 studenti della Open University). L'apprendimento a distanza è dove il supporto dell'IA contestuale e attivo 24/7 e l'impossibilità della sorveglianza in presenza sono più salienti. Le evidenze comparative dalla preparazione degli insegnanti in Sudafrica mostrano che il mezzo stesso è associato alla preparazione. [[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] hanno riportato un divario nel TPACK [[self-report-measures|auto-riportato]] per l'insegnamento delle [[science-education|scienze]] integrato con l'IA del 64,0% contro il 47,4% tra i tirocinanti dell'ultimo anno in programmi con sede fisica e a distanza, con la Conoscenza Pedagogica più debole in entrambe le istituzioni. Lo schema avverte che i programmi a distanza non possono assumere che lo stesso addestramento sull'IA produca la stessa preparazione, e che è la progettazione dell'addestramento, non la sua presenza, a differire.
 
 In due campus coiscritti a un unico corso asincrono non si è prodotta alcuna interazione tra campus per almeno uno di 19 studenti, quindi la coiscrizione è un fatto di programmazione anziché una progettazione che crea il contesto tra pari che un corso online presuppone ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**L'effetto aggregato è piccolo ed eterogeneo.** Una meta-analisi di 17 studi (22 dimensioni dell'effetto) sull'apprendimento online ha trovato un g di Hedges aggregato = 0,357 (IC 95% [0,148, 0,566], p = 0,006) con I² = 74,945%. Le stime per sottogruppo erano descrittivamente più alte per i formati misti (g = 0,480) che per i corsi interamente online (g = 0,242), e per gli interventi di 4–8 settimane (g = 0,548), ma gli autori definiscono questi pattern esplorativi perché alcuni sottogruppi poggiano su pochi studi ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana e Susilana, 2026]]). La stima sostiene un beneficio medio modesto, non uniforme; la stima per l'interamente online è quella che si applica ai corsi senza componente in presenza.
 
 ## Opportunità e benefici dell'IA per la didattica e l'apprendimento online
 
@@ -118,6 +120,7 @@ Qualunque combinazione un docente scelga, un vincolo dovrebbe modellarla. Lo stu
 
 - **Apprendimento attivo e interattivo.** Privilegiare strategie che mantengono gli studenti nel fare e nel pensare anziché nel ricevere passivamente — [[active-learning|apprendimento attivo]], esercizi interattivi e dialogo [[socratic-method|socratico]]. L'IA che sollecita il ragionamento (anziché fornire risposte) preserva la lotta produttiva e le [[desirable-difficulties|difficoltà desiderabili]] che costruiscono un apprendimento durevole.
 - **Supporto guidato e a impalcatura.** Usare [[scaffolding|impalcature]] che si attenuano man mano che i discenti progrediscono, e progettare supporti all'[[self-regulated-learning|apprendimento autoregolato]] così che i discenti dirigano il proprio apprendimento anziché dipendere dallo strumento.
+- **Progettare per l'interruzione, non solo per il coinvolgimento.** Un discente che torna dopo una chiamata di lavoro deve ricostruire dov'era prima di poter continuare. Un framework concettuale mappa questo bisogno e altri quattro bisogni dei discenti sulla progettazione supportata dall'IA e propone una breve nota di ripresa, la domanda irrisolta e un passo successivo gestibile ([[shen-psychological-barriers-ai-online-learning-2026|Shen et al., 2026]]). Lo stesso framework avverte che prompt frequenti e raccomandazioni opache possono diventare un nuovo peso, quindi il supporto alla ripresa dovrebbe essere opzionale e silenzioso durante il lavoro prolungato.
 - **Apprendimento collaborativo e basato sulla discussione.** Strutturare deliberatamente discussioni online e [[group-work|lavoro di gruppo]]; usare attività di [[collaborative-learning|apprendimento collaborativo]] e, quando l'IA partecipa, calibrarne la facilitazione e il suo ruolo di pari.
 - **La progettazione dei ruoli è l'intervento, non lo strumento.** In un corso universitario online, assegnare ruoli rotanti di moderatore, analista e argomentatore a [[learners|chi apprende]] e a un partner di IA generativa ha alzato i punteggi di contenuto delle mappe mentali di gruppo da M = 3,65 a M = 4,59 su una scala SOLO da 1 a 5 (z = 3,771, p < 0,001), mentre i conteggi di nodi e rami restavano statisticamente invariati ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]]).
 - **Valutazione autentica e che rivela il processo.** Spostarsi verso la [[authentic-assessment|valutazione autentica]] e valutazioni che catturano il processo — bozze, difese orali, auto-spiegazioni, [[eportfolio|portfolio]] riflessivi — che sono più resistenti all'IA e rivelano una comprensione autentica.

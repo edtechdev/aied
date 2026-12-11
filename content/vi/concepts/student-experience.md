@@ -1,7 +1,7 @@
 ---
 title: "Trải nghiệm của sinh viên (Student Experience)"
 created: "2026-11-30T10:16:17-05:00"
-updated: "2026-11-30T10:16:17-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: "concepts/student-experience"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
-connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
+connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026, rojas-estrada-zmet-student-perceptions-genai-2026, cognitive-absorption-vision-ai-smart-glasses-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -56,7 +56,7 @@ Các câu trả lời mở từ 2,802 sinh viên sắp xếp lại cách định
 ### Tác động nhận thức
 
 - **Tích cực:** AI có thể [[scaffolding|làm giàn giáo]] cho việc học bằng [[feedback|phản hồi]], gợi ý và giải thích, hỗ trợ sự hiểu, luyện tập và [[help-seeking|việc tìm kiếm trợ giúp]]. Sinh viên có thể dùng AI để [[ai-literacy|học cách sử dụng AI tốt]], và những công cụ được thiết kế tốt giữ cho người học thực hiện phần lao động nhận thức (xem [[does-ai-help-students-learn|AI có giúp sinh viên học không?]]).
-- **Tiêu cực:** AI có thể dẫn tới [[cognitive-offloading|phụ thuộc quá mức và giảm tải nhận thức]], khi sinh viên ủy thác chính phần lập luận mà họ cần luyện tập. Đây là **khoảng cách hiệu năng–học tập**: sinh viên làm tốt hơn *khi có* AI nhưng kém hơn ở những nhiệm vụ không có hỗ trợ về sau (xem [[ai-misuse-learning-harm|Lạm dụng AI và tổn hại việc học]]). Việc dùng quá mức cũng có thể bào mòn [[metacognition|siêu nhận thức]] và [[self-regulated-learning|học tập tự điều chỉnh]].
+- **Tiêu cực:** AI có thể dẫn tới [[cognitive-offloading|phụ thuộc quá mức và giảm tải nhận thức]], khi sinh viên ủy thác chính phần lập luận mà họ cần luyện tập. Đây là **khoảng cách hiệu năng–học tập**: sinh viên làm tốt hơn *khi có* AI nhưng kém hơn ở những nhiệm vụ không có hỗ trợ về sau (xem [[ai-misuse-learning-harm|Lạm dụng AI và tổn hại việc học]]). Việc dùng quá mức cũng có thể bào mòn [[metacognition|siêu nhận thức]] và [[self-regulated-learning|học tập tự điều chỉnh]]. Trong một khảo sát một nhóm với 231 sinh viên dùng kính thông minh có camera, động lực nội tại gắn với việc học được cảm nhận một phần thông qua sự hấp thụ nhận thức, trong khi động lực ngoại tại thì không ([[cognitive-absorption-vision-ai-smart-glasses-2026|Zhao & Gui, 2026]]).
 
 ### Tác động về động lực
 
@@ -101,6 +101,8 @@ Những kết quả dài hạn nhất mà sinh viên trải nghiệm — liệu 
 Chín mươi sáu sinh viên đại học đánh giá một nền tảng thảo luận AI bắt buộc là tích cực ở các mục rõ ràng (1.52), độ tin cậy (1.22) và hiệu quả (1.06) nhưng trung tính ở mục hấp dẫn (0.54) và các thang khoái cảm về kích thích (0.31) và tính mới lạ (0.48), với độ lệch chuẩn gần hoặc trên một điểm thang ở mọi thang ([[colclasure-student-experience-ai-discussion-boards-2026|Colclasure và cộng sự, 2026]]). Sự tách đôi đó mang nhiều thông tin hơn các giá trị trung bình: một nền tảng có thể đáng dùng mà vẫn không được yêu thích, và một con số hài lòng duy nhất không thể phân biệt hai điều đó.
 
 Các giá trị trung bình bên trong một hồ sơ tích cực có thể che giấu điều sinh viên phàn nàn. Trong hồ sơ năm chiều của khuôn khổ giải phẫu học, tính tự chủ đạt điểm thấp nhất trong các chiều lợi ích với 3.57 trên 5, trong khi quá tải thông tin và áp lực nhận thức là hạn chế được sinh viên nêu thường xuyên nhất, nên nhóm đánh giá việc tích hợp lâm sàng cao nhất cũng mô tả định dạng này là nặng ([[ren-generative-ai-regional-anatomy-framework-2026|Ren và cộng sự, 2026]]). Một con số hài lòng duy nhất sẽ báo cáo điều đó như sự tán thành.
+
+Hai sinh viên có thể mô tả cùng một cách dùng AI mà mang ý nghĩa khác nhau. Trong [[rojas-estrada-zmet-student-perceptions-genai-2026|một nghiên cứu ZMET với 20 sinh viên đại học]] ở bốn trường đại học Mỹ Latinh, sinh viên gán cho công cụ một trong ba vai — công cụ, người đối thoại, hoặc thẩm quyền vốn đã biết — và những cảm xúc đi kèm vai đó khác nhau nhiều hơn hành vi. Cảm giác nhẹ nhõm vì có thể bắt đầu nằm cạnh sự bất an về việc vượt qua một ranh giới, và cả hai đều không làm thay đổi điều họ làm. Phương pháp cũng đáng lưu ý: việc khơi gợi ẩn dụ làm lộ ra sự gán vai mà một mục Likert về tần suất sẽ làm phẳng đi.
 
 ## Kết nối
 

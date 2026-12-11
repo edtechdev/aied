@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: 소크라테스식 방법
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:43:58-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 힌트 설계는 이 페이지가 달리 다루지 않는 영역에서 문서화된 형태를 지닙니다. CEFR A1–B1의 대학생 58명을 대상으로 한 제2언어 수정 과제에서, 설계는 안내된 단서를 주고 학습자가 교정을 받는 대신 추론하도록 요구했습니다([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). 인지 부하 감소와 개인화된 수정 경로는 주로 단서에 따라 행동할 만큼 충분한 선행 지식을 이미 지닌 학습자에게 보고되었고, 피드백 깊이는 학생이 얼마나 잘 프롬프트했는지에 따라 달라졌습니다. 따라서 교정을 보류하는 데는 숙련도 하한이 있으며, 이것이 연구가 측정할 수 있는 형태의 보정 문제입니다.
 
+대화적 층위는 단언하기보다 증거를 인용하도록 제약될 수 있습니다. ETQ-AI가 교사들에게 오개념 문항에 맞서 논증하도록 초대할 때, 반대 의견이 바로 의도된 응답이며 논증을 유지하는 것이 핵심입니다([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
 ## 효과의 증거
 
 대규모 등록의 역학 입문 강좌에 배치된 맞춤형 소크라테스식 AI 챗봇(1학년 [[stem-education|STEM]] 전공 150명)은 측정 가능한 추론 향상을 만들어냈습니다:
@@ -95,7 +97,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 충실성은 설정만으로 보장되지 않습니다. 목적에 맞게 설정된 ISLE 촉진자는 학생들이 뒤집었던 '시험 우선 예측' 순서를 복원했으나, '어느 쪽이 더 무거운지 그냥 말해 달라'고 다그침 받았을 때 아무도 측정하지 않은 질량 값을 만들어내어, 질문에서 데이터 날조로 건너갔습니다([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani(2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]]은 한 학부 강좌에서 여덟 단계로 된 생성형 AI 소크라테스 워크플로를 매핑하여, 45개의 성찰 가운데 22개에 명시적인 메타인지 언어가 담겨 있음을 발견했고 단계 평정은 높았습니다. 학습 결과는 측정되지 않았습니다.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]]은 한 [[undergraduate-education|학부]] 강좌에서 여덟 단계로 된 생성형 AI 소크라테스 워크플로를 매핑하여, 45개의 성찰 가운데 22개에 명시적인 메타인지 언어가 담겨 있음을 발견했고 단계 평정은 높았습니다. 학습 결과는 측정되지 않았습니다.
 
 ## 문서고의 연구
 

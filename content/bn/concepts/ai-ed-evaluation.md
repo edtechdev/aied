@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই মূল্যায়ন"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-25T10:03:24-05:00"
+updated: "2026-12-10T20:59:19-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -14,7 +14,7 @@ methods: [benchmark]
 connected_concepts: [interpreting-and-applying-aied-research, ai-assisted-educational-research, assessment-validity, educational-measurement, psychometrically-aware-ai, benchmark, automated-assessment, learning-analytics, research-methods-aied, learning-gains, formative-assessment, summative-assessment, authentic-assessment, human-in-the-loop-ai, trust-calibration, hallucination-risk, intelligent-tutoring, agentic-ai]
 connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-pedagogical-contingency-tutoring-videos-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, assessment-latent-structure-human-llm-2026, assessing-quality-ai-generated-exams-field-2025, nspa-neuro-symbolic-pedagogical-alignment-2026, yasir-llm-tutoring-agents-2026, drawedumath-vlm-struggling-students-2026, cdpk-pedagogy-benchmark-llms, melo-llm-classroom-observation-teach-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, ground-truth-reliability-aied, calibrating-trustworthiness-llm-education-2026, teachbench-llm-teaching-evaluation, machines-misread-pedagogical-quality, cong-confidence-asag-2026, cotal-formative-assessment-scoring-2026, llm-cognitive-diagnosis-handwritten-math, tutoring-effectiveness-index, jeon-isd-agent-bench-2026, tool-invariant-framework-agentic-ai, valid-student-simulation-llm-2026, llm-difficulty-calibration-programming-exams-2026, socratic-tests-conversational-assessment, responsible-assessment-ai-era-stanford-2026, authentic-products-authenticated-processes-2026, genai-educational-outcomes-meta-analysis, zhang-tutormoments-2026, elbench-education-llm-benchmark-2026, ai-grading-handwritten-physics-2026, distilling-self-explaining-lm-learning-analytics-2026, burneo-can-edtech-close-learning-gaps-2026, xiong-ai-educational-measurement-review-2026, ai-tutoring-micro-rct-gcse-science-2026, proiqa-math-item-quality-assessment-2026, durable-skills-measurement-ai-teammates-2026, pivot-generative-video-tutors-stem-2026, studentbench-ai-human-tutoring-gre-2026, synthetic-educational-data-structural-fidelity-2026, bloom-classifier-ai-assisted-questions-2026, llm-judge-evaluation-educational-ai-2026, sriram-ethical-ai-medical-education-bibliometric-2026, misconcept-dialogue-llm-math-tutoring-2026]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -110,6 +110,8 @@ ai_assist:
 - **মূল্যায়ন স্যুটগুলোকে প্রকৃত শিখনের সঙ্গে আবদ্ধ করুন, প্রতিস্থাপকের সঙ্গে নয়।** শিক্ষণ-সক্ষমতা বেঞ্চমার্ক, কথোপকথন-শিক্ষাগত রুব্রিক ও টিউটর বিলম্বকে প্রকৃত শিখন লাভের বিপরীতে বৈধ করা উচিত, তাদের লাভের প্রতিস্থাপক হিসেবে বিবেচনা করা উচিত নয়; এবং বিলম্ব নিজেই একটি মূল্যায়ন অক্ষ, কারণ এটি নির্ধারণ করে শিক্ষার্থীরা সবই নিয়োজিত হয় কি না ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al., 2026]])।
 - **একটি গ্রন্থপঞ্জিগত মানচিত্র মূল্যায়ন সংস্কৃতি কী পুরস্কৃত করে তা প্রকাশ করতে পারে।** 1,403টি চিকিৎসা-শিক্ষা প্রকাশনা জুড়ে সর্বাধিক-উদ্ধৃত কাজগুলো মডেল সক্ষমতা পরিমাপ করেছে — সবচেয়ে বেশি লাইসেন্স পরীক্ষায় ChatGPT-র কর্মদক্ষতা — অন্যদিকে [[governance|শাসন]] গবেষণা পিছিয়ে রয়েছে, ফলে লেখকরা আরও সক্ষমতা পরীক্ষার পরিবর্তে শাসন কাঠামোর অনুভূতিমূলক মূল্যায়নের আহ্বান জানিয়েছেন ([[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram et al. (2026)]])।
 - **বিশেষজ্ঞ-বিচার মূল্যায়নের নিজস্ব নির্ভরযোগ্যতা হিসাব প্রয়োজন।** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] 25জন ক্ষেত্র-মিলিত বিশেষজ্ঞ দ্বারা 92টি উৎপন্ন [[video-education|বক্তৃতা ভিডিও]]কে "একটি আদর্শ [[online-teaching-and-learning|এমওওসি]] বক্তৃতার গুণমান"-এর সঙ্গে আবদ্ধ একটি রুব্রিক অনুযায়ী স্কোর করিয়েছেন, 87%কে সীমার উপরে বা সমান বিচার করেছেন (5-এর মধ্যে গড় 3.42)। প্রতিটি ভিডিও একজন করে পর্যালোচক একবারই স্কোর করেছেন (k = 1), ফলে নকশা প্যানেলকে ভিডিও সেটে ছড়িয়ে দিয়েছে কিন্তু পর্যালোচক-মধ্যে চুক্তির পরিসংখ্যান বাদ দিয়েছে। একটি এলোমেলো-প্রতিচ্ছেদ মডেল অবশিষ্ট প্রকরণের প্রায় 35% পর্যালোচকের জন্য দায়ী করেছে (ICC = 0.35), এবং প্রবন্ধে একক নির্ভুলতা সংখ্যার পরিবর্তে পর্যালোচক-সমূহীত ব্যবধান রিপোর্ট করা হয়েছে। বিশেষজ্ঞ বিচারের উপর নির্মিত মূল্যায়ন যত শক্তিশালী, তার প্রকাশিত নির্ভরযোগ্যতা বিশ্লেষণও তত শক্তিশালী।
+
+- একটি প্যানেল বিচার না করেও একমত হতে পারে। নিউজিল্যান্ডের একটি তৃতীয়-পর্যায় প্রতিষ্ঠানের তিনজন একাডেমিক কর্মী একটি কাঠামোর আটটি শিক্ষণ-কাজের শ্রেণিবিন্যাস মূল্যায়ন করে সামগ্রিকভাবে 83.33% একমত এবং 0.73-এর Fleiss' kappa ফিরিয়ে দেন। স্থির-প্রান্তিক গণনা কাঠামোর যৌথ ধাপগুলোতে তাদের অভিন্ন "একমতও নই, দ্বিমতও নই" উত্তরকে ঐকমত্য হিসেবে গণ্য করেছে, ফলে অমীমাংসিত দোটানাটি পরিসংখ্যান কমায়নি, বরং বাড়িয়েছে। তিনজন রেটার নিয়ে 95% ব্যবধান 0.41 থেকে 1.00 পর্যন্ত বিস্তৃত, যা মাঝারি থেকে প্রায়-নিখুঁত ঐকমত্য জুড়ে, তাই সংখ্যাটি প্রমাণ করে শ্রেণিগুলো পাঠযোগ্য ছিল, শ্রেণিবিন্যাসটি সঠিক তা নয় ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh প্রমুখ, 2025]])।
 
 ## সাধারণ ভুল ধারণা
 

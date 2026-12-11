@@ -1,7 +1,7 @@
 ---
 title: تفاعل الطالب مع الذكاء الاصطناعي
 created: "2026-10-12T15:33:00-04:00"
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-10T21:21:03-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-27T09:45:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -75,6 +75,12 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 
 فالتفاعل، لا الأداة، هو ما يثبّت المسار: ففي تجربة ميدانية شملت ما يقارب 1,000 طالب رياضيات في المرحلة الثانوية، رفع GPT-4 غير المقيَّد درجات التدريب 48% لكنه خفض درجات الامتحان دون مساعدة 17%، بينما رفع النموذج نفسه المقيَّد بتلميحات صمّمها المعلّم التدريب 127% وألغى العجز إلى حدٍّ كبير ([[naim-bypass-offload-scaffold-llm-learning-2026|Lee, 2026]]).
 
+وتقييم ردّ الطالب لا سؤاله يضيف النصف الناقص من تلك الصورة. فإطار استيعاب مبني على أبحاث الخطاب المسؤول يرمّز كل استجابة طالب لدور الذكاء الاصطناعي من المستوى 0 (لا استيعاب، وتغيير الموضوع) عبر المستوى 1 (تكرار، وإعادة صياغة، وإقرار) والمستوى 2 (توضيح، وتوسيع، وبناء، وضغط على الاستدلال، وتحدٍّ) إلى المستوى 3 (الربط بمفهوم آخر، وافتراض، وتطبيق المبدأ).
+
+وبتطبيقه على 112 تبادلًا بدأه الطلاب مع 18 [[undergraduate-education|طالبًا جامعيًا]] في مدرّب ديناميكا حرارية، بلغ 71.4% من الاستجابات المستوى 2 و11.6% المستوى 3، وكان المستوى 1 نادرًا عند 3.6%، ولم يُظهر 13.4% أي استيعاب؛ والتوزيع يصف جودة الحوار المُبادَر لا المعدّل الأساسي عبر 648 تفاعلًا مسجلًا ([[kim-student-questioning-physics-tutoring-2026|Kim وJho، 2026]]). وتُظهر الدراسة نفسها لماذا تهمّ الوحدة: فتأكيد مجرّد من المدرّب كان كافيًا ليدفع طالبًا إلى توسيع المفهوم إلى جسم أينشتاين الصلب، وهو تحرّك من المستوى 3 لا يسجّله أي تصنيف أسئلة.
+
+وما يفهمه الطالب عن الأداة يرتّب الحوار ترتيبًا أحدّ من دافعيته. فعبر 120 سجلًا من 24 طالبًا جامعيًا صينيًا، لم تحتوِ سجلات «الأداة البديلة» أي تقييم أو توسيع (0.0% لكل منهما) وأعطت 46.9% من الرسائل للتخطيط، بينما وضعت سجلات «الشريك» 82.4% من الرسائل في المراقبة والتقييم والتوسيع وكانت المجموعة الوحيدة التي أظهرت سلسلة كاملة من ست خطوات. وارتبط الدور أيضًا بالدافعية ارتباطًا وثيقًا (V كرامر = 0.58)، فالملفّ ما-وراء-المعرفي للحوار يسم ما صنعه الطالب من الأداة في تلك المحادثة، لا سمة متعلّم ثابتة ([[cui-motivation-roles-metacognitive-genai-2026|Cui وآخرون، 2026]]).
+
 وما تتبّع النجاح هو مطالبةُ الطلاب بفعّالية، لا مقدارها: فقد كانت كفاءة استعلام الذكاء الاصطناعي وحل المشكلات المدفوع بالذكاء الاصطناعي أقوى متنبّئين بالأداء الأكاديمي عبر 128 طالبًا في الهندسة، وبقيت دالّة إحصائيًا بعد ضبط المعدل التراكمي ([[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]).
 
 ومهمة برمجة مضبوطة تضع أرقامَ النتائج على أنواع التفاعل تلك. فقد وزّع [[shen-ai-skill-formation-2026|Shen and Tamkin (2026)]] 52 مطوّرًا عاملين عشوائيًا لتعلّم مكتبة Python غير مألوفة بمساعدة مساعد GPT-4o أو دونه، ورمّزوا كل استعلام مقابل تسجيلات الشاشة. وظهرت ستة أنماط، وكان الأنماط الثلاثة التي أبقت المتعلّم يقوم بالعمل المعرفي أعلى بكثير من الأنماط الثلاثة التي نقلته: الاستفسار المفاهيمي فقط (65%)، وشرح الكود الهجين (68%)، ولتوليد ثم الفهم (86%)، مقابل التفويض للذكاء الاصطناعي (39%)، والاعتماد التصاعدي (35%)، وتصحيح الأخطاء عبر المساعد بشكل متكرر (24%). وكان التفويض أسرع نمط عند 19.5 دقيقة؛ أما التصحيح عبر المساعد فكان أبطأ (31 دقيقة) وأسوأ. ويقول الترتيب إن الحركة الحاسمة هي ما إذا كان التبادل يطوّر نموذج المتعلّم الذهني أم يحل محله.
@@ -86,6 +92,8 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 وقد تبقى حلقة التحقّق سطحية: فتحليل التسلسل المتأخّر لنشر فاعل نموذج لغوي كبير مدّته أربعة أسابيع في مقرر قواعد بيانات جامعي وجد دورة استعلام–تقييم–استعلام دالّة إحصائيًا، لكنه وجد حلقات انتقال ذاتي قوية داخل حالات من المستوى الأدنى و3.92% فقط من التفاعلات بلغت الإدراك من المستوى الأعلى ([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]]).
 
 ويوثّق Bernstein and Sibia (2026) نمط التنقيح المتكرّر في كيفية تعامل طلاب CS2 مع تفسيرات الذكاء الاصطناعي التوليدي ([[student-reception-genai-analogies-computing-2026|Bernstein and Sibia, 2026]]): فيتقاطعوا مراجعتها مع ملاحظات المحاضرة، ويطالبون بإثبات المصدر («سأكون متشككًا كثيرًا... بدونه»)، ويستقصون بأسئلة متابعة عن التناقض بدل إصدار حكم واحد بالقبول أو الرفض. ويقرأ الطلاب التفسيرات أيضًا بحسب معرفة وخلفية افترضوها — [[prior-knowledge|معرفة مسبقة]] مفترضة تتجاوز المنهج، ومراجع افتراضية للرياضة والألعاب («الجانب الأكثر هيمنةً للذكور في الحوسبة»)، وتكرارًا مفرطًا عملت جميعها كإشارات عن القارئ المتخيَّل، مع قراءة السقالة المفرطة كإشفاق لا كعدم كفاءة فحسب.
+
+- **سلوك التحقق يتتبع مدى ظهور الخطأ، لا مدى إنتاجية التبادل.** أجرى [[huang-ai-discrepancy-profiles-engagement-2026|Huang وآخرون (2026)]] تجربة داخل المشارك أكمل فيها 240 طالبًا جامعيًا ثلاث مهام مع مدرّب DeepSeek، في شروط صحيحة وخاطئة على نحو خفيّ وخاطئة بوضوح، فأنتجوا 720 ملاحظة على مستوى المهمة. وارتفع التحدّي الصريح للدعوى المستهدفة من 10.3 إلى 49.6 إلى 83.2 بالمئة عبر الشروط الثلاثة، ومع ذلك كان الخطأ الواضح الأقلّ متعة (4.24 مقابل 5.35 على سلّم من سبع نقاط) واستدعى الخطأ الخفيّ أكبر توسيع (33.2 مقابل 18.0 بالمئة). ولم تقس الدراسة أي احتفاظ أو نقل، فالمعارضة تسم خطأً ظاهرًا لا تبادلًا أفضل.
 
 للانفصال التحادثي تصنيفُه الخاص — السخرية، والتخفيف (ghosting)، والمضاهاة، والمنع، والإجابة الكاذبة — وعبر 246 حوارًا رياضيًا في المرحلة المتوسطة لم يصمد سوى المنع بدل أن يحلّ، فالنمط الضرير هو الإخفاق في التعافي ([[rho-disengaged-conversational-behaviors-2026|Rho et al. (2026)]]).
 

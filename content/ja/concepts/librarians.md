@@ -1,7 +1,7 @@
 ---
 title: "司書"
 created: "2026-10-10T22:38:07-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:13:59-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai]
 audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_of: concepts/librarians
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -27,6 +27,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
 > **司書** — 情報リテラシーを教え、研究相談を担当し、コレクションと発見システムを構築し、そしてますますAI検索・推薦ツールへの人間の対応者として位置づくようになっている、図書館および情報の専門家です。ナレッジベースの研究において彼らは、モデルでは解決できない信頼性の問い——特許、技術基準、あるいは業界報告書が依拠に値するかどうか——を担う人々として、そしてコースと方針の共同設計の協力者として現れます。したがって彼らの [[ai-education|教育におけるAI]] における位置は二重です。出典の評価と検索戦略を教える教育者として、そしてAI検索を中心に構築されたシステムにおける [[human-in-the-loop-ai|人間の層]] としてです。
+
+テキストの選択は、その仕事のうち、今では道具が存在する部分である。Birdのノーコードのインターフェースは、微調整したトランスフォーマーと計算言語学の特徴量を融合し、貼り付けたテキストに対してキー・ステージ、リーディング・エイジ、順位づけされた語彙を返す。F1は0.996に達し、どの単一のモデル系列もそれに近づかなかった（[[bird-multimodal-educational-literature-2026|Bird（2026）]]）。
 
 ## 検討すべき問い
 
@@ -55,10 +57,11 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## 共同設計、協力、そして検証の費用を誰が払うか
 
-司書はサービス提供者ではなく共同設計者としても現れます。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand、Fundator]] は、Purdue大学の Algorithmic Literacy のためのパートナーシップ——学術司書が促進する6週間の学生・教員の学習コミュニティ——を記録しています。そこで学部生と教員は、AIコースの [[educational-policy-ai|方針]] とAIを統合した [[group-work|グループプロジェクト]] を共同で生み出します。著者たちはこれを、学生の [[ai-misuse-learning-harm|AIの誤用]] についての欠陥に基づく語りへの代替として提示し、SPIRaLプログラムの学生の省察は情報リテラシーが学び直されていく様子を示しています。参加者たちは当初それを出典の評価と同一視し、次第に [[agency|エージェンシー]] に結びついた層状の学術的実践として読む方向へ移りました。この転換——出典を確認することから知識の生産を判断することへ——こそは、司書が生み出す位置に置かれたものです。
+司書はサービス提供者ではなく共同設計者としても現れます。[[maybee-disruptive-partnerships-sap-2025|Maybee、LeGrand、Fundator]] は、Purdue大学の Algorithmic Literacy のためのパートナーシップ——学術司書が促進する6週間の学生・教員の学習コミュニティ——を記録しています。そこで[[undergraduate-education|学部生]]と教員は、AIコースの [[educational-policy-ai|方針]] とAIを統合した [[group-work|グループプロジェクト]] を共同で生み出します。著者たちはこれを、学生の [[ai-misuse-learning-harm|AIの誤用]] についての欠陥に基づく語りへの代替として提示し、SPIRaLプログラムの学生の省察は情報リテラシーが学び直されていく様子を示しています。参加者たちは当初それを出典の評価と同一視し、次第に [[agency|エージェンシー]] に結びついた層状の学術的実践として読む方向へ移りました。この転換——出典を確認することから知識の生産を判断することへ——こそは、司書が生み出す位置に置かれたものです。
 
 さらに二つの流れが、この役割の限界を定めています。[[pearls-epistemic-verification-2026|PEARLS フレームワーク]] は、6つの検証の次元の中にアクセス、正当性、出典を据え、検証がデータベースへのアクセス、分野の言語、ときには有料の道具を消費することに注目します。つまり、資源の少ない学習者は責任ある利用を証明するための負担が大きく、司書は共同設計が求める当事者の一人として名指されています。[[aarc-ai-research-competency-2026|AARC フレームワーク]] は教育的な目標を明示します。検証し、引用し、省察することを、反復的な誓約として——成果物ではなく研究のプロセスを通じて評価される、反復的な誓約として——です。でっち上げや偏りの検出も含めて。[[hingle-collaborative-ai-literacy-2025|Hingle と Johri]] のレビューは、図書館がすでに用いている同じ設計が移転できることを示しています。グループワークが情報リテラシーに与える恩恵は [[ai-literacy|AIリテラシー]] の学習にも一般化し、[[agentic-ai|AIエージェント]] を協力者として用いる場合も含めてです。
 
+この役割には、上述の研究が測定していない労働力の側面もある。Murphは、この専門職の生成AIへの応答がほぼ全面的に学生の側へ向いていた——1回限りのプロンプトのセッション、1年生の書き手向けの倫理のスライド——一方で、道具が司書自身の仕事に対して何をするのかは問われなかったと論じる。その露出は専門職の線より下に集中する。Copilotを試すように言われた支援職員、そして図書館がその勤務時間に依存している学生アルバイトである。判断を育てる仕事の部分は、最も引き渡しやすい部分でもあり、それはあらゆる人員配置の決定に先立つ[[deskilling|脱技能化]]のリスクである。図書館員の82.5%は女性であり、この専門職が訓練しなかった層を、これはスケジュールの問題ではなく分配の問題にする（[[murph-ai-labor-academic-libraries-2025|Murph（2025）]]）。
 ## 教育におけるAIへの示唆
 
 - **信頼性の決定地点に人間を置き続けること。** 適合精度 0.68 は、表出された資料のおよそ3分の1を未対応のままにし、出典評価が最も多く求められた相談の種類でした。これはAI検索や推薦の層すべてに対する設計の手がかりです。

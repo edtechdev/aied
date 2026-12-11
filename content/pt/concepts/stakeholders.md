@@ -1,14 +1,14 @@
 ---
 title: Partes interessadas
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 - O mesmo sistema de IA parece diferente de cada ponto de vantagem: uma ferramenta que um estudante vivencia como apoio pode parecer, para um professor, um risco de integridade e, para um administrador, uma decisão de governança. Com qual papel você mais se identifica, e o que você acha que tende a perder de vista dos outros?
 - Antes de continuar a leitura, tente listar todos, na sua instituição, que são tocados por uma decisão sobre IA na educação — além de apenas estudantes e professores. Quem você esqueceu, e o que cada um deles mais se importaria?
 - Se quem aprende, professores, administradores, desenhistas instrucionais e formuladores de política têm necessidades e competências distintas, quem deveria ter a palavra final sobre como uma ferramenta de IA é implantada — e por quê?
-- O \"apoio personalizado\" de um estudante pode ser simultaneamente o \"risco de integridade\" de um professor. Como você desenharia uma conversa ou um processo que desse peso genuíno à preocupação de cada parte interessada, em vez de deixar a voz mais alta vencer?
+- O "apoio personalizado" de um estudante pode ser simultaneamente o "risco de integridade" de um professor. Como você desenharia uma conversa ou um processo que desse peso genuíno à preocupação de cada parte interessada, em vez de deixar a voz mais alta vencer?
 
 ## Introdução
 
@@ -63,7 +63,7 @@ A [[ai-education|IA na educação]] é fundamentalmente sobre pessoas — quem a
 
 ## Identidade entre públicos
 
-Um fio comum entre essas partes interessadas é a **identidade** — o senso de quem se é e de quem se está se tornando em relação à IA e ao domínio. A identidade é distribuída entre os públicos, em vez de pertencer a um único grupo.
+Um fio comum entre essas partes interessadas é a **identidade** — o senso de quem se é e de quem se está se tornando em relação à IA e ao domínio. A identidade é distribuída entre os públicos, em vez de [[belonging|pertencer]] a um único grupo.
 
 - **Identidade de quem aprende** — a identidade disciplinar, profissional, criativa e acadêmica em evolução dos estudantes ([[learner-identity|identidade de quem aprende]]). Ela é distinta, mas causalmente conectada, da [[agency|agência]]: a agência é a capacidade [[situated-learning|situada]] de agir, enquanto a identidade é o senso durável de si que se acumula a partir de atos agênticos e é ameaçado pela perda de autoria e pela dúvida sobre a competência sob a IA.
 - **Identidade do professor** — a autocompreensão profissional dos educadores ([[teacher-role|papel do professor]]), ressignificada pela IA como uma questão de propósito e de papel, e não apenas de habilidades (veja [[laidlaw-genai-identity-crisis-faculty-2026|a GenAI como crise de identidade]]).

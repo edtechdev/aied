@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: बहुमाध्यमी AI
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T15:50:40-05:00"
+updated: "2026-12-10T20:41:30-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -71,6 +71,8 @@ AI में बहुमाध्यमिता का अर्थ केव�
 चित्रों के साथ, तर्क-मॉडल o4-mini ने 57.7% मदें हल कीं और o3 ने 52.4%, जबकि गैर-तर्क परिवार के लिए 34.0%-42.6% रहा; जब आकृति वंचित की गई तो मॉडलों ने 95.4%-98.9% रनों में अनुमान लगाने के बजाय इनकार किया - यह ऐसा परहेज़-पैटर्न है जिसे ट्यूटर शिक्षार्थी-त्रुटि के बजाय अनुपलब्ध-संदर्भ संकेत मान सकता है।
 
 व्यावहारिक डिज़ाइन निहितार्थ बहुमाध्यमी ट्यूटरिंग में एक **दृश्य आधार-निर्धारण जाँच-बिंदु** है: एक जानबूझकर किया गया चरण जहाँ प्रणाली समाधान करने से पहले बताती है कि वह क्या देखती है, जिससे शिक्षार्थी या मानव पर्यवेक्षक को धारणात्मक त्रुटियाँ ठीक करने का अवसर मिलता है।([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **तस्वीरें रेंडर किए चित्रों की तुलना में कठोर परीक्षा हैं।** 100 गृहकार्य समस्याओं पर, जिन्हें छात्रों ने फ़ोटो में उतारा और स्वच्छ डिजिटल प्रतियों के साथ जोड़ा, 15 फ्रंटियर मॉडलों ने सटीकता के 21.0 से 60.0 प्रतिशत-बिंदु खोए (माध्य 33.9), और लेखा-परीक्षित युग्मित विफलताओं में से 87.8 प्रतिशत धारणात्मक थीं — ग़लत पढ़े गए ग्लिफ़, उलटे स्थानिक संबंध, या पेंसिल के निशान जिन्हें छपाई मान लिया गया ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]])।
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] एक पूर्व बाधा जोड़ते हैं: किसी रिपोर्ट में समीकरण, ग्राफ़ या इकाई मौजूद हो सकती है पर संसाधित दस्तावेज़ से कभी पुनः प्राप्त न हो — अतः प्रशिक्षक से असहमति पुनर्प्राप्ति विफलता हो सकती है, तर्क विफलता नहीं — जिससे प्रस्तुति प्रारूप मूल्यांकन डिज़ाइन का हिस्सा बन जाता है।
 

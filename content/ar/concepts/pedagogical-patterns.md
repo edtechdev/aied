@@ -1,7 +1,7 @@
 ---
 title: الأنماط التربوية
 created: "2026-10-12T15:14:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T22:19:22-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/pedagogical-patterns
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 connected_concepts: [pedagogy, learning-design, scaffolding, feedback, formative-assessment, peer-assessment, ai-feedback-quality, evaluative-judgment, feedback-literacy, human-in-the-loop-ai, oral-assessment, process-oriented-assessment, productive-failure, retrieval-spacing-interleaving, desirable-difficulties, misconceptions, refutation-text, learning-by-teaching, socratic-method, collaborative-learning, cognitive-offloading, metacognition, prompt-engineering, transfer-of-learning, assessment-validity, academic-integrity, ai-literacy, online-teaching-and-learning, higher-ed, k-12]
 connected_articles: [pairr-ai-peer-review-2025, gift-ai-pairr-business-writing-2025, stillman-dear-gemini-pairr-critical-ai-literacies-2026, ai-peer-feedback-l2-writing-engagement-2026, chang-genai-peer-feedback-collaborative-argumentation-2026, rethinking-ai-writing-feedback-literacy, farrokhnia-genai-feedback-student-revisions-2026, guardrails-ai-teaching-assistants-programming-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, agent-type-feedback-style-self-directed-learning-2026, adaptive-pretesting-retention, barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025, ai-tutor-modality-randomized-field-experiment-2026, rachatasumrit-example-problem-ratio-2026, adaptive-scaffolding-cognitive-engagement-its, structured-reflection-ai-explanatory-feedback-2026, generative-ai-guardrails-harm-learning, guided-llm-scaffolding-independent-learning, preferred-scaffolding-ai-mathematical-modeling, puech-pedagogical-steering-llm-productive-failure-2025, pedagogy-ai-mistakes, kumar-genai-computing-education-systematic-review-2026, lukesova-clue-before-correction-2026, wang-genai-novice-learner-learning-by-teaching-2026, chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, socrates-students-instructors-llms-lbt-2025, code-review-genai-cs1, asynchronous-oral-assessment-2026, aivaluate-anxiety-assessment-2026, ai-supported-oral-assessment-tvet-2026, quantum-education-its, agentic-education-coding, pbl-biomedical-engineering-genai-2026, walkington-teachers-multi-agent-personalized-problem-generation-2026, zhao-learnlens-feedback-educators-loop, humble-prompt-injection-ai-grading-red-team-2026, golrang-propact-pair-programming-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, paratutor-parent-child-tutoring, ai-tutors-vs-tenacious-myths-personalized-dialogue-2026, akdogan-heat-temperature-conceptual-change-thesis-2025, ai-supported-inquiry-photosynthesis-respiration-2026, ai-enhanced-flipped-classroom-three-year-2026, flipped-learning-genai-design-education-2026, jing-genai-learning-outcomes-higher-ed-meta-analysis-2026, ai-tutor-statistical-programming-adoption-2026, beck-genai-literacy-economics-hands-on, ccct-cooperative-learning-technique, ai-assisted-seminar-learning-information-literacy-2026, alam-process-oriented-collaborative-essays-2026]
@@ -89,7 +89,7 @@ connected_resources: [learning-design-wiki]
 
 وقد ارتفعت دراسة قبل-بعد شملت 13 طالبًا في مقرّر قواعد بيانات عبر الإنترنت من 4.25 إلى 6.83 من 7 (t(12) ≈ 5.10، p < .001، d = 1.49) باستخدام دورات نقد وتحسين أسبوعية مبنية على حالات فشل متعمَّد في الذكاء الاصطناعي، لكن غياب المجموعة الضابطة يمنع عزل المكسب عن [[curriculum-design|المنهج]] أو المعلّم ([[pedagogy-ai-mistakes|Hosseini, 2026]]). وتُبلّغ [[meta-analysis-systematic-review|مراجعة منهجية]] لـ72 دراسة في تعليم الحوسبة أن تحليل الخطأ *كفاءة متميّزة*: فأدى الطلاب أسوأ بشكل دالّ في تصحيح شيفرة مولَّدة بنماذج لغوية كبيرة منه في مهام امتحان برمجة تقليدية ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). ولا يُبلّغ أي مقال في قاعدة المعارف عن اختبار مضبوط لتعليم المثال الخاطئ في ذاته.
 
-### الأمثلة المُنجَزة مع الشرح الذاتي
+### [[worked-examples|الأمثلة المُنجَزة]] مع الشرح الذاتي
 
 **الدليل: مختلط — النصفان يتباعدان.** يُعرض مثال مُنجَز مع تبريرات ناقصة يُكملها الطالب، أو مع أخطاء يجدها؛ فيُكملها أو يصلحها، ويشرح استدلاله، ثم يحاول المسألة التالية.
 
@@ -129,7 +129,7 @@ connected_resources: [learning-design-wiki]
 
 لأن الذكاء الاصطناعي يستطيع أن يُنتج مُنتَجًا كفؤًا، تنقل هذه الأنماط التقييم إلى أدلّة لا يستطيع المُنتَج أن يوفّرها بنفسه.
 
-### التحقق الشفهي والمقابلة الشفهية (viva)
+### التحقق الشفهي والمقابلة الشفهية
 
 **الدليل: مُختبر كصيغة، لكن النتائج عن الدرجات والانفعال لا عن التعلّم.** يُقدَّم تكليف برمجة مع السماح بالذكاء الاصطناعي، ويتبع ذلك في خلال 48 ساعة مراجعة شفهية إلزامية للشيفرة مدّتها 15 دقيقة يشرح فيها الطالب البرنامج ويشغّل اختبارات التكامل مباشرةً، وتُصحَّح بنسبة 70% على المراجعة و30% على السُلَّم.
 
@@ -181,8 +181,7 @@ connected_resources: [learning-design-wiki]
 
 ## السياقات والمجالات الدراسية
 
-يحدّد النمط ما يقتضيه السياق، وعدة أنماط اختُبرت في إطار واحد فقط:
-يحدّد النمط ما يقتضيه السياق، وعدة أنماط اختُبرت في إطار واحد فقط. والتقديرات المجمَّعة تجعل ذلك الاعتماد [[quantitative-research|كميًا]]. فعبر 35 دراسة تجريبية وشبه تجريبية و175 حجم أثر، كان الأثر المجمَّع للذكاء الاصطناعي التوليدي على [[learning-gains|الأداء الأكاديمي]] الجامعي g = 0.46، وعدّله نموذج التدريس (Q = 14.63, p = 0.001). بلغت الفصول المقلوبة g = 1.96 من 7 أحجام أثر، والفصول التقليدية g = 0.46، و[[self-directed-learning|التعلّم الموجّه ذاتيًا]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). وعدّلت مدة التدخل الأثر أيضًا، إذ هبط أثر الأداء الأكاديمي من g = 5.07 عند 0 إلى 4 أسابيع إلى g = 0.01 بعد 12 أسبوعًا. ويعامل المؤلفون التقديرات الضخمة للمدد القصيرة وصفيةً لا قابلة للتعميم، فحجم أثر «الذكاء الاصطناعي في التدريس» ادعاء عن تصميم، والأنماط هنا هي تلك التصاميم.
+يحدّد النمط ما يقتضيه السياق، وعدة أنماط اختُبرت في إطار واحد فقط. والتقديرات المجمَّعة تجعل ذلك الاعتماد [[quantitative-research|كميًا]]. فعبر 35 دراسة تجريبية وشبه تجريبية و175 حجم أثر، كان الأثر المجمَّع للذكاء الاصطناعي التوليدي على [[learning-gains|الأداء الأكاديمي]] [[undergraduate-education|الجامعي]] g = 0.46، وعدّله نموذج التدريس (Q = 14.63, p = 0.001). بلغت الفصول المقلوبة g = 1.96 من 7 أحجام أثر، والفصول التقليدية g = 0.46، و[[self-directed-learning|التعلّم الموجّه ذاتيًا]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). وعدّلت مدة التدخل الأثر أيضًا، إذ هبط أثر الأداء الأكاديمي من g = 5.07 عند 0 إلى 4 أسابيع إلى g = 0.01 بعد 12 أسبوعًا. ويعامل المؤلفون التقديرات الضخمة للمدد القصيرة وصفيةً لا قابلة للتعميم، فحجم أثر «الذكاء الاصطناعي في التدريس» ادعاء عن تصميم، والأنماط هنا هي تلك التصاميم.
 
 - **عبر الإنترنت وبلا تزامن.** الاستدعاء والتباعد، والمتغيّرات السقراطية، والأمثلة المُنجَزة مع الشرح الذاتي، والاستخدام المُساقَد بالمطالبات، والتقييم الشفهي [[oral-assessment|غير المتزامن]]، ونشرات التعلّم بالتدريس. والبيئات غير المتزامنة تجعل *التسلسل* حاملًا للثقل، لأن النظام لا يستطيع أن يرى هل حاول الطالب أولًا.
 - **وجهاً لوجه ومختلط.** [[productive-failure|الفشل المنتج]]، وتحليل الخطأ، والمتغيّرات المقلوبة، ومراجعة الشيفرة الشفهية، والتعاون المكتوب بالنص، ودراسات التغيّر المفاهيمي. والزمن الصفّي يُعاد تخصيصه في الغالب لا استبداله — ففي نمط المراجعة الشفهية انتقلت المحاضرات إلى الفيديو ليتمكّن الزمن الصفّي من عقد المقابلات.

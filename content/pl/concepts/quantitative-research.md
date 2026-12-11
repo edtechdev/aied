@@ -1,7 +1,7 @@
 ---
 title: Badania ilościowe (Quantitative Research)
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 assessment: [educational-measurement]
@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*

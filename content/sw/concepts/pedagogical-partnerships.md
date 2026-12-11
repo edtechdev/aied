@@ -9,7 +9,8 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-11T00:03:07-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -72,6 +73,8 @@ Mwinuko wa ushirikiano wa mbinu za kufundisha na AI ni mmoja wa mikondo inayoong
 - **Vijana kama waundaji wakuu wa mifumo ya AI.** Mbinu za ubini za ushiriki zinawahusisha wanafunzi waliotengwa kihistoria kama washirika katika kubini mifumo ya AI ambayo itaathiri madarasa yao, zikionyesha thamani za wanafunzi na [[ethics|maadili]] yao ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **Ukamilifu wa wanafunzi kama pembejeo ya ubini.** Miundo kama entangled pedagogy inaonyesha ukamilifu ngumu, "wa kuchanganyikiwa" ambao wanafunzi huelekea na AI, ikidai kuwa sera na mwongozo zinapaswa kubiniwa pamoja na wanafunzi kwa kuzingatia uzoefu wao wa maisha badala ya kuwekwa kutoka juu ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
 
+- Kikomo cha ushirikiano kiko mahali ambapo mamlaka ya kufasiri inaketi, si kwa kiasi gani cha sauti kinachokubaliwa. Katika utafiti wa chuo kikuu kimoja cha Uingereza kuhusu AI ya kizalishaji, Mabalozi wawili wa Wanafunzi waliopata mafunzo walisaidia kuweka malengo na kutoa misimbo ya awali iliyo wazi, ndiyo sababu mpaka wa tathmini ulijitokeza kwa maneno ya wanafunzi wenyewe; wafanyakazi wakuu wa kitaaluma kisha walifanya mzunguko wa upunguzaji uliouanisha misimbo hiyo na [[self-determination-theory|nadharia ya kujiamulia]], na mzunguko huo ndio uliamua matokeo makuu. Ripoti haitoi takwimu ya makubaliano kati ya wasimbaji wawili wala kesi hasi. Ushirikiano ulipata makundi yenye msingi na kuacha mfumo kwa wafanyakazi, ambayo ni dai jembamba kuliko kuziba pengo la sauti ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 Mikondo hii inashiriki madai ya msingi: kwamba watu watakaokuwa na [[ai-education|AI katika elimu]] — wanafunzi — ni lazima wahusishwe kwa njia yenye maana katika kuunda, au zana, sera, na mazoezi yanayotokea yana hatari ya kutokuwa na uaminifu, usawa, au ufanisi.
 
 ## Mahusiano na dhana zinazohusiana
@@ -89,7 +92,7 @@ Ushirikiano wa mbinu za kufundisha unahusiana lakini ni tofauti na dhana kadhaa 
 
 ## Mandhari kuu ya utafiti
 
-- I ushirikiano unaboresha [[learning-gains|matokeo ya kujifunza]], [[student-engagement|mahusiano ya mwanafunzi]], [[motivation|motisha]], na hisia ya kuwa sehemu ya jamii.
+- I ushirikiano unaboresha [[learning-gains|matokeo ya kujifunza]], [[student-engagement|mahusiano ya mwanafunzi]], [[motivation|motisha]], na [[belonging|hisia ya kuwa sehemu]] ya jamii.
 - Masharti ya mahusiano — uaminifu, usalama wa kisaikolojia, mazungumzo, uwajibikisho wa pamoja — yanayohitajika kusababisha na kudumisha ushirikiano.
 - Jinsi AI inavyowezesha na kutatua ugumu wa ushirikiano: kadiri wanafunzi wanavyobini pamoja zana na sera za AI, na kadiri hadithi za upungufu kuhusu AI zinavyotia hatari uaminifu ambao ushirikiano hutegemea.
 - Usawa katika ushirikiano: wanafunzi wapi wanashiriki, sauti za nani zinawekwa katikati, na jinsi aina za darasa zote dhidi ya zile za kuchagua zinasambaza faida.

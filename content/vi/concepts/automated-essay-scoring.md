@@ -1,7 +1,7 @@
 ---
 title: "Chấm điểm bài luận tự động (Automated Essay Scoring)"
 created: "2026-11-30T10:13:06-05:00"
-updated: "2026-11-30T10:13:06-05:00"
+updated: "2026-12-10T23:51:43-05:00"
 connected_resources: [moodle-qtype-aitext]
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/automated-essay-scoring"
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,10 @@ AES nằm ở giao điểm của [[automated-assessment|đánh giá tự động
 Các hệ thống mở cũng là một phần của bức tranh này: AiAWE chấm bài luận nghị luận bằng Gemma-3-27B-it thích nghi LoRA, đạt QWK 0.828 và đồng thuận trong khoảng ±0.5 so với điểm của con người trên 90.56% của 360 bài đánh giá — và báo cáo rằng quy mô mô hình không dự báo một cách đáng tin hiệu năng hạ nguồn dưới thích nghi LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **"Mô hình được đặt prompt đồng thuận tốt nhất là bộ chấm bài luận mạnh nhất."** Trên ASAP 2.0, mức đồng thuận đã công bố giữa hai giám khảo chuyên gia là **κ 0.745**, và không ước lượng điểm nào của mô hình được đặt prompt chạm tới nó: 22 mô hình chạy từ **0.155** đến **0.727**, và với **18** mô hình toàn bộ khoảng tin cậy nằm dưới. Một bộ chấm DeBERTa được tinh chỉnh đạt **0.809** và một luật chỉ đếm độ dài bài luận đạt **0.636**, cao hơn **16 trong 22** mô hình, dù mọi mô hình vẫn giữ được đồng thuận vượt trên độ dài. [[porcaro-ai-grading-benchmark-2026|Đường nền cần vượt là bộ chấm đã được huấn luyện, không phải mô hình của tương lai]].
+
+## Bằng chứng gần đây
+
+Một nghiên cứu đo lường năm 2026 đưa Microsoft Copilot vào làm người chấm cùng với mười người thật trên 100 bài luận lập luận đạo đức. Độ nghiêm khắc của Copilot (+0.73 logits) nằm trong dải của con người và thang điểm của nó có thứ tự, nhưng mức đồng thuận chính xác với các cặp người chấm sụp đổ trên các tiêu chí phân tích (B = .15, C = .19, D = .28) ngay cả khi hệ số alpha tăng trên chính các tiêu chí đó (ví dụ, .85 lên .90). Sự phân tách ở cấp tiêu chí ủng hộ việc dùng bổ trợ cho các chiều rubric có cấu trúc và phán đoán của con người cho các chiều diễn giải. Xem [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Những hiểu lầm phổ biến
 

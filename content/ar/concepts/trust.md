@@ -7,7 +7,7 @@ technology: [educational-robotics, intelligent-tutoring]
 ethics: [trust]
 confidence: high
 translation_of: concepts/trust
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-10T21:27:56-05:00"
 connected_concepts: [explainable-ai, trust-calibration, ai-literacy, critical-thinking, cognitive-offloading, educational-robotics, ethics, intelligent-tutoring, ai-sycophancy, human-ai-collaboration, remote-proctoring, social-norms-ai-use]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-similar-trust-genai-2026, ilieva-agentic-genai-higher-education-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, qu-wang-disclose-or-not-genai-2026, genai-teacher-feedback-comparison, care-full-feedback-genai, ai-fallibility-warning-help-seeking, calibrating-trustworthiness-llm-education-2026, ai-overreliance-complex-adaptive-system-2026, fouad-bentley-trust-utility-gap-physics-2026, t2i-competence-paradox-2026, task-context-trust-educational-hri-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, ai-pedagogical-accompaniment-amico, best-response-student-ai-dialog-2026, ai-adaptation-gap-higher-education-2026, bassett-ai-detectors-education-2026, genai-use-usefulness-student-experience-australia-2026, mejia-domenzain-ml-findings-teachers-blended-2026, xai-teachers-trust-edtech-recommendations-2026, vahedian-children-attitudes-ai-chatbot-2026, student-perspectives-ai-writing-grading-2026, trust-in-ai-psychological-profiles-ml-2026, bounded-reliance-ai-writing-feedback-2026, ai-empowerment-threat-genai-dependence-2026, observer-perceptions-genai-interpersonal-trust-2026, tuo-armada-multi-agent-debate-overreliance-2026, trust-calibration-genai-collaborative-regulation-2026, zhu-creative-agency-trust-genai-art-2026, yan-genai-employability-career-self-efficacy-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, mcgehee-trail-educator-trust-readiness-ai-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
@@ -50,6 +50,8 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-sim
 تُشكَّل الثقة في الذكاء الاصطناعي بالكفاءة المُدركة والشفافية والاتساق، وما إذا كان النظام يبدو مواءِماً لأهداف المتعلّم؛ وترتبط ارتباطاً وثيقاً بـ[[ai-literacy|ثقافة الذكاء الاصطناعي]] (معرفة ما تثق به)، و[[critical-thinking|التفكير النقدي]] (تقييم المخرجات)، وتصميم الذكاء الاصطناعي المسؤول. تُبنى الثقة بين الأشخاص، في المقابل، عبر العلاقات والإفصاح والتغذية الراجعة والعناية [[pedagogy|التربوية]] — الصفات التي يعتمد عليها الطلاب عندما يقررون ما إذا كان المدرِّس أو الذكاء الاصطناعي مصدراً موثوقاً للإرشاد. يتفاعل المجالان بشكل متزايد: الذكاء الاصطناعي منسوج في علاقات المدرِّس والطالب، فكيف يثق الطلاب بمدرِّسهم يُشكّل كيف يثقون (أو يتساءلون) بأدوات الذكاء الاصطناعي التي يُقرّها ذلك المدرِّس.
 
 الثقة خسارة مقيسة لا مبدأً فقط. في [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]]، قال الطلاب إنهم صاروا يثقون بزملائهم أقل بعد اكتشاف استخدام غير مُفصح عنه للذكاء الاصطناعي التوليدي في [[group-work|العمل الجماعي]]، واصفين ذلك بأنه «مضرّ بثقة الأكاديميا وأخلاقياتها»، بينما شكّ قليلون في أن معلّمين استخدموا الذكاء الاصطناعي التوليدي وأخفوا ذلك عن الطلاب.
+
+ويرى Bryant (2026) أن تراجع الثقة وصل قبل الأدوات: فصراعات المنافسة والإنتاجية وقوى السوق صارت محركات أولى لقيم الجامعة، فصارت الشهادة معاملةً، ثم ضخّم [[generative-ai|الذكاء الاصطناعي التوليدي]] منذ 2023 أزمةً لم يبدأها. ويسمّي بناءه **انعدام الثقة التوليدي** الثمالة العلائقية — تآكل يستقر حين يعيد المحتوى الطلق الضعيف التحقق والتأليف الملتبس تعريفَ ما يُعدّ صحيحًا. وعلى هذا الحساب، تحدّ خصائص النظام كالشفافية والاتساق ما تستطيع [[trust-calibration|المعايرة]] إصلاحه، لأن الضرر يسكن العلاقات لا المخرجات. وتقدّم الورقة تشخيصًا ومعجمًا لا قياسًا ([[bryant-university-of-trust-generative-distrust-2026|Bryant، 2026]]).
 
 ## الثقة في أنظمة الذكاء الاصطناعي
 
@@ -85,15 +87,18 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, lucau-uneven-use-sim
 
 يدعم [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] تصويراً **خاصاً بالوظيفة لا عاماً** للثقة في الخوارزميات: لم يصف نفور الخوارزميات ولا تقديرها هؤلاء الطلاب الـ13، الذين وثقوا بـChatGPT للتغذية الراجعة السطحية وثقوا به كمُصحِّح في الوقت نفسه. كانت ثقتهم مشروطةً بإشراف المدرِّس، وجاء تشكيكهم من حدود الذكاء الاصطناعي السياقية — إساءة قراءة خط اليد الممسوح ضوئياً («كتب اسمي الأخير خطأً ويعتقد أنني أخطأت في هجائي ولم أخطئ»)، وعدم معرفة نظام تقييم المدرِّس، والإيجابية المزمنة — لا من رهاب التقنية، بما يقترح أن مقاييس الثقة ينبغي أن تُفكَّك بحسب الوظيفة التي يؤديها الذكاء الاصطناعي والمخاطر المرفقة بها.
 
-يمكن أن تنفصل أبعاد المصداقية الثلاثة: منح سبعة عشر طالباً في EFL مساعد كتابة ذكاء اصطناعي خبرةً واسعة، وشكّكوا في أمانته أساساً بشأن ما تحتفظ به المنصة، وقيّموا حُسن نيته بالأدنى - كان سقف اعتمادهم على العناية لا الكفاءة ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
+يمكن أن تنفصل أبعاد المصداقية الثلاثة: منح سبعة عشر [[undergraduate-education|طالباً في EFL]] مساعد كتابة ذكاء اصطناعي خبرةً واسعة، وشكّكوا في أمانته أساساً بشأن ما تحتفظ به المنصة، وقيّموا حُسن نيته بالأدنى - كان سقف اعتمادهم على العناية لا الكفاءة ([[bounded-reliance-ai-writing-feedback-2026|Serpil & Mor, 2026]]).
 
 يمكن لإشارات المصداقية أن ترفع الاعتماد على أجوبة خاطئة: فإضافة الاستشهادات وإشارات السلطة إلى واجهة نقاش رفعت التخلّي عن حكم صحيح لصالح موقف الذكاء الاصطناعي من 15.0% إلى 31.8%، بينما خفض حجب موقف مُوصى به ذلك التحوّل إلى 5.7–8.2% ([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 لا تتبّع الثقة في الذكاء الاصطناعي التبنّي الوطني أيضًا: فالرومانيون، باستخدام 17.8% للذكاء الاصطناعي التوليدي مقابل 48.4% في الدنمارك، قيّموا ثقتهم في الذكاء الاصطناعي أعلى قليلًا (4.1 مقابل 3.8 على سلّم من سبع درجات) بينما انقسمت الثقة المؤسسية 28 مقابل 45 نقطة في الاتجاه الآخر ([[lucau-uneven-use-similar-trust-genai-2026|Lucau, Voicu & Christensen (2026)]]).
 
+- **العدالة الإجرائية أساس مستقل للثقة.** قد يُوثق بخوارزمية لأنها تبدو أقلّ اعتباطية من الناس الذين تحلّ محلهم، بصرف النظر عن كونها مصيبة. وفي أدبيات القبول التي يرسمها Civan، عدّ 304 طلاب ألمان القبول القائم على الذكاء الاصطناعي أعدل من الحكم البشري، وارتفع الاطمئنان إلى مقابلة بالذكاء الاصطناعي حين أُطّر كاستشاري لا حاسم (t = −4.19، p < .001) — وهو أثر تأطير على القبول لا دليل على النظام. والثقة المكتسبة بهذه الطريقة نقطة عمياء في [[trust-calibration|المعايرة]]، ولهذا يجب قياس الاعتماد الملائم مقابل النواتج لا مقابل مدى عدالة العملية شعوريًا ([[civan-ai-higher-education-admissions-review-2026|Civan، 2026]]).
+
 ## الثقة في الذكاء الاصطناعي تتبع الحالة النفسية لا الفئة الديموغرافية
 
 [[trust-in-ai-psychological-profiles-ml-2026|Kumar et al. (2026)]] جمّعوا عناقيد لـ107 طلاب في HBCU عامة على المرونة والإجهاد المُدرك والثقة في الذكاء الاصطناعي، ووجدوا ثلاثة تشكيلات **انفصلت فيها الثقة في الذكاء الاصطناعي عن الثقة في النفس**: مجموعة عالية المرونة ومنخفضة الإجهاد بثقة ملائمة في الذكاء الاصطناعي، ومجموعة مُجهدَة باعتدال تحمل *أعلى* ثقة في الذكاء الاصطناعي من الثلاثة رغم الضغط، ومجموعة مرنة نفسياً كانت مرنةً تقريباً كالمتبنين لكن أدنى بكثير في الثقة في الذكاء الاصطناعي. فصل الإجهاد والثقة في الذكاء الاصطناعي العناقيد أقوى ما يمكن (إيتا التربيعية الجزئية 0.528 و0.521 مقابل 0.315 للمرونة)، وكان الجنس المتغير الديموغرافي الوحيد المرتبط دالاً بعضوية المجموعة، مع انتماء [[stem-education|STEM]] والمستوى الأكاديمي وحالة التوظيف والفئة العمرية جميعها غير دالة. أثران يهمان هذه الصفحة: أولاً، قلة الثقة في الذكاء الاصطناعي ليست بديلاً عن ضعف الثقة بالنفس أو الألفة التقنية، بما أن المشكّكين كانوا أكثر المجموعات مرونةً وأكثرها كثافةً في STEM، وهو ما يقرأه المؤلفون كتشكيك معايَر لا كمقاومة؛ ثانياً، ولأن العناقيد كانت مفصولة بشكل ضعيف فقط (silhouette 0.288، مع تفضيل مؤشر Calinski-Harabasz لعنقودين) ينبغي التعامل معها كتشكيلات متداخلة لا كأنواع طلاب متمايزة. النتائج من مؤسسة واحدة ومسح [[self-report-measures|تقرير ذاتي]] مقطعي، فهي تُثبت أن الثقة تتبدّد مع الحالة النفسية، لا لماذا.
+ويُظهر تشكيل ثانٍ انفصال نصفَي الثقة بعضهما عن بعض. وجد تحليل الملفات الكامنة لـ502 طالب صيني في السنة النهائية يكتبون أطروحاتهم مجموعةً كان فيها إيمانها بقدرة الذكاء الاصطناعي التوليدي عاليًا بينما بقي نيتها في الاعتماد عليه معتدلة، وحمل ذلك التشكيل أعلى قلق كتابة؛ بينما حملت مجموعة الثقة المنخفضة أدناه ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang وNi وShi (2026)]]).
 
 ## الثقة بين الأشخاص في التعليم
 

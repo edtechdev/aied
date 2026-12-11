@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: プライバシー
 created: "2026-10-10T21:52:28-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:23:42-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-11-24T10:35:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,8 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 
 - **能力と権限は別々に失敗する。** 学習者データ保護のためのHypothesis and Theoryフレームワークは、対照的な2つの失敗を挙げる。プライバシー問題を認識していながら対処する権限や承認された代替手段を欠く教師と、保護されたサービスを提供している一方で教師が不要な情報を開示したり裏づけのない推論を受け入れたりする機関である（[[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]）。これは学習者データを収集・送信・推論・開示する個々の決定を分析単位とし、実証された能力と機関による実行支援を別々に測定する。
 
+**教員は、学生を監視するのと同じシステムによって監視されている。** 2026年のAAUPの調査は、DEIやジェンダーといった用語についてコースのシラバスをAIが走査すること、外部企業が大学のメールアカウントを用いること、必須のプラットフォーム内にオフにできないチャットボット機能があることの証言を集めた（[[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]）。いずれも同意されたものとして語られておらず、回答者はどの保護が適用されるのかを知りえないと述べた。これは監視（プロクタリング）とは区別しておく価値がある。システムが見ているのは試験を受ける学生ではなく、教えるために雇われた人間であり、その経路は機関が統制しベンダーが読めるインフラなのである。
+
 ## 子どもの安全とK-12の保護
 
 [[k-12]]環境では、学習者が未成年であるため、より強力なプライバシー保護が求められる。これはプライバシーをデータ保護を超えて[[pedagogical-safety|教育上の安全]]へと拡張するものであり、子どもが使うツールは、単にデータを保護するだけでなく、子ども自身を危害から守らなければならない。[[child-safety-genai|子どもの安全に関する研究]]は、汎用の安全性分類器が子どもによる教育関連の不安全なプロンプトを検出できない場合が多いことを示し、学校は標準的なモデルの安全対策が年少の利用者を守ると想定してはならないと警告している。必要なのは、子どもに特化した評価、実際の事例に基づくテスト、そして[[human-in-the-loop-ai|人間による監督]]である。この枠組みはプライバシーを[[equity-in-ai-education|公平性]]と結びつける。既定の安全性およびプライバシーの実践によって誰が保護されるかは、システムが誰の安全と自律性を譲れないものとして扱っているかを反映している。
@@ -80,6 +82,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **プライバシーを後付けの方針ではなく設計要件として扱う。**[[teachlm-post-training-llms-education|TeachLM]]の事例は、同意取得、匿名化、安全なデータ取り扱いをデータパイプライン自体に組み込めることを示しており、[[intelligent-tutoring|AIチューター]]を効果的にする本物のデータを倫理的に調達するためのモデルとなっている。
 - **データ最小化を前提に設計する。**既定でインタラクションデータを蓄え込むのではなく、適応に必要なものだけを収集するアプローチ（エッジ/連合AI、オンデバイス処理）を優先する。[[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati et al. (2026)]]は、[[cognitive-diagnosis|認知診断]]についてこの考え方の具体的な連合型の実装を示している。複数の商用[[llm|LLM]] APIが診断で協調しつつ、集約前に各モデルの予測へローカルでε-局所差分プライバシーのノイズを加えるため、どの提供者も生の学生データを見ることはない。これは、機微な学習者の軌跡を中央に集約せずに[[intelligent-tutoring|AIチュータリング]]を機能させ続けるプライバシー保護アーキテクチャである。連合学習は**データ共有を伴わない機関横断的な分析**も可能にする。[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]]は、連合集約によって機関横断でマルチタスクの学業リスクモデルを訓練し、生の学習者データはローカルに留めたままモデルパラメータのみを共有する。これは、データ主権を保ちながら機関横断のパターンを捉える、中央集約型の[[learning-analytics|ラーニングアナリティクス]]に代わる協調的かつプライバシー保護的な選択肢である。
 - **識別情報を管理するのではなく取り除く。**[[intelligent-tutoring|AI Tutor Pro]]は、学生がアカウントを必要とせず、プロファイルも残さないように構築されている。このプライバシーモデルは、事後に統制するのではなく識別リスクそのものを排除する設計上の選択である（[[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston, 2026]]）。プライバシーに関する助言の多くは機関に監査・最小化・同意取得を求めるが、これはより低コストな構造的代替案であり、ツールが学習者が誰であるかを知る必要のないあらゆる場面に適用できる。
+- **記録だけでなく、映像からも識別情報を外す。** 敏感な話題を扱う議論の間、各学生の映像をリアルタイムでカートゥーン化することは、識別可能な顔を除きながら表出された情動の調子を高めた。これは同意書では得られない[[learning-analytics|ラーニングアナリティクス]]の信号を保つ、撮影側の設計である（[[eze-anderson-worsley-cartoonification-visual-privacy-2026|Eze、Anderson、Worsley, 2026]]）。
 - **教育法より先にテナンシーを選ぶ。**Wells (2026)は、社会学のリサーチアシスタントの試行を公開チャットボットではなく大学がライセンスしたCopilot上で実施し、学生の作業が機関のMicrosoft 365環境内に留まるようにしたうえで、5ユニットの研修モジュールと合格基準80%の5問のクイズをアクセスの前提条件とした（[[wells-genai-research-assistant-sociology-2026|Wells (2026)]]）。プライバシー管理と能力ゲートは、一つの導入判断として同時に実装された。
 - **明示的かつ十分な説明に基づく同意を確保する。**学習者のデータがAIの開発や改善の原資となる場合、機関は収集、保存、利用について透明であるべきであり、学生には強制されたプラットフォームではなく実質的な選択肢が与えられるべきである。
 - **誰が保護されているかを監査する。**プライバシー保護策は一部の学習者だけを守ることを既定としてはならず、[[equity-in-ai-education|公平性]]は、年齢、言語、障害、社会経済的地位の境界を越えて同じ配慮が行き渡ることを求める。
@@ -87,6 +90,8 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 ## つながり
 
 プライバシーは[[learning-analytics|ラーニングアナリティクス]](データを集めるもの)、[[personalized-learning|パーソナライズド・ラーニング（個別最適化学習）]](データを消費するもの)、[[k-12]](強まった保護)、[[ethics|教育における倫理]](規範的な枠組み)、[[regulation|教育における AI 規制]](法的な要件)、[[governance|aIガバナンス]](機関の責任)、[[equity-in-ai-education|公平性]](誰が守られるか)、[[pedagogical-safety|教授法的安全性と心理的安全性]](子どもの保護)、[[educational-policy-ai|教育におけるAI政策]](政策の対応)につながります。それは、教育における責任あるAIの展開が満たさなければならない基礎的な制約の1つです——ナレッジベースの枠組みづけでは、信頼できるAIが信頼できるデータから始まる理由です。
+
+**注意の監視は、ハイリスクなインフラとして到来するだろう。** それが必要とする信号は生体情報であり、その精度が薄いことを見いだしたベンチマーク（[[sensor-and-gaze-analytics|感覚・視線分析]]を参照）は、EUのAI法の下ではそうしたシステムがハイリスクに分類される可能性が高いと指摘している。著者らはさらに、継続的な監視はパノプティコン効果とホーソン効果を招くと述べる。学生は教材に関わるのではなく、アルゴリズムに向けて注意を演じるようになる（[[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]）。うまく働かず、導入にこれだけのコストがかかる能力は、二度説明責任を果たさなければならない。
 
 ## よくある誤解
 

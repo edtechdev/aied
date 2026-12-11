@@ -1,7 +1,7 @@
 ---
 title: نقل التعلّم
 created: "2026-10-12T18:36:00-04:00"
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-29T15:28:00-05:00"
+updated: "2026-12-10T23:30:00-05:00"
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
 ---
@@ -108,6 +108,10 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 4. **معالجة المهارة:** هل يمكن لجلسات تدريب صريحة "بلا ذكاء اصطناعي" أن تعكس اعتماد الطلاب على الأداة؟
 
 صار لسؤال المقياس الزمني الآن صياغةٌ صورية. يسمّي [[cognitive-washout-ai-skill-decay-2026|ياجي (2026)]] الفترة التي تلي سحب الدعم *الغسيل المعرفي*، ويعطيها أربع نتائج مرشّحة: الارتداد المرن، والهضبة الجزئية، والسقالة الكامنة، والتعافي المفرط. ويرى البحث أن القابلية للعكس هي ما يحدّد الشدّة، ويقترح بروتوكولاً قابلاً للتسجيل المسبق من ثلاثة أذرع على مدى اثنين وعشرين أسبوعاً لقياسها. وقد اختبرت الدراسات أعلاه النقل بعد ساعات من انتهاء المساعدة، فالأسابيع التالية هي الجزء من السؤال المفتوح الأول في هذه الصفحة الذي لا يزال غير مقيس حقاً.
+
+وليست الفجوة محصورة في الدراسات أعلاه. وجدت مراجعة لـ41 دراسة في اللغة الإنجليزية كلغة ثانية أو أجنبية (ESL/EFL) عن الكتابة الأكاديمية بمساعدة الذكاء الاصطناعي التوليدي دراسة واحدة، هي تِكير، استخدمت اختبارًا بعديًا مؤجلًا للتحقق من بقاء المكاسب التأملية، ولم تجد أي دراسة تُبرهن على بقاء المكاسب بعد سحب الأداة. ولا تعود أي دراسة أخرى مشمولة إلى الكتّاب أنفسهم بعد غياب النموذج، فالفاصل بعد السحب في هذا المجال ليس قليل القياس بل غير مقيس ([[indongo-ithindi-srl-genai-academic-writing-review-2026|إندونغو وإيثيندي، 2026]]).
+
+النقل عبر اللغات هو أرقّ صورة في السجل. في دراسة [[english-education|للإنجليزية لأغراض أكاديمية]] استمرت خمسة عشر أسبوعًا في السعودية، قام الادعاء بأن استراتيجيات الحجاج انتقلت إلى العربية على 18 مقطعًا مبلَّغًا عنه ذاتيًا من 330 تأملًا مُرمَّزًا، ولم تُنفَّذ أي مهمة حجاجية باللغة الأولى للتحقق منه؛ والسجلات نفسها التي قدّمت الدليل قدّمت أيضًا تعليمة التأمل. والنقل المبلَّغ عنه ذاتيًا قولٌ عمّا يعتقد المتعلّمون أنهم فعلوه، ولا يستطيع الفصل بين التعميم وبين أن يتعلّم الطالب ما ينبغي أن يحتويه التأمل ([[ahmed-ai-supported-argumentation-saudi-english-2026|أحمد وزملاؤه، 2026]]).
 
 ### الروابط بمفاهيم ذات صلة
 

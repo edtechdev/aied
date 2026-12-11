@@ -1,7 +1,7 @@
 ---
 title: الصور الرمزية بالذكاء الاصطناعي والمدرّسون الاصطناعيون
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T22:18:46-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avata
 
 ## ستة أدوار يستطيع الإنسان الاصطناعي أن يشغلها
 
-**مدرّس على الشاشة.** مقدّم مستنسخ يقدّم فيديو مسجَّلًا. وفي مقرّر جامعي كبير عبر الإنترنت، صيّر [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] ثلاثة متغيّرات لكل موضوع مخصّصة للمجال بصورة رمزية HeyGen مستنسخة من المدرّس، مراجَعة قبل النشر، ودُفعت إلى نظام إدارة التعلّم.
+**مدرّس على الشاشة.** مقدّم مستنسخ يقدّم فيديو مسجَّلًا. وفي مقرّر [[undergraduate-education|جامعي]] كبير عبر الإنترنت، صيّر [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] ثلاثة متغيّرات لكل موضوع مخصّصة للمجال بصورة رمزية HeyGen مستنسخة من المدرّس، مراجَعة قبل النشر، ودُفعت إلى نظام إدارة التعلّم.
 
 **مدرّس أو وكيل تربوي.** يبني [[elevate-genai-virtual-tutors|ELEVATE]] مدرّسًا بصورة رمزية ثلاثية الأبعاد يعمل كليًا على عتاد محلي، بطبقة موجّهة للمدرّس تتحكّم في الشخصية والصوت والموقف والإيقاع. و[[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] يصف الدور نفسه في وسائط غامرة: وكيل يوجّه ويسأل ويشرح.
 

@@ -1,7 +1,7 @@
 ---
 title: 사서
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:15:26-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -12,7 +12,7 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
 > **사서** — 정보 리터러시를 가르치고, 연구 상담을 담당하며, 장서와 검색·발견 시스템을 구축하고, 점점 더 AI 검색 및 추천 도구에 대응하는 인간의 짝으로 자리하는 도서관 및 정보 전문가들입니다. 지식 기반의 연구에서 그들은 모형이 해결할 수 없는 신빙성 문제 — 특허, 기술 표준, 또는 산업 보고서가 의존할 만한 가치가 있는지 — 를 다루는 사람들로, 그리고 강의와 정책 공동 설계의 동반자로 나타납니다. 따라서 그들의 [[ai-education|교육에서의 AI]] 속에서의 자리는 이중적입니다. 출처 평가와 검색 전략을 가르치는 교육자로서, 그리고 AI 검색을 중심으로 구축된 시스템 안의 [[human-in-the-loop-ai|인간의 층]]으로서입니다.
+
+텍스트 선별은 그 작업 가운데 이제 도구가 존재하는 한 부분입니다. Bird의 노코드 인터페이스는 미세 조정된 트랜스포머를 계산언어학 특징과 융합하여 붙여 넣은 텍스트의 키 스테이지와 읽기 연령, 순위화된 어휘를 반환하며, 어떤 단일 모형 계열도 근접하지 못한 F1 0.996에 도달했습니다([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## 생각해 볼 질문들
 
@@ -59,9 +61,11 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 
 ## 공동 설계, 파트너십, 그리고 검증 비용을 누가 부담하는가
 
-사서는 또한 서비스 제공자가 아니라 공동 설계자로 나타납니다. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand, Fundator]]는 퍼듀대학교(Purdue)의 알고리즘 리터러시를 위한 파트너십(Partners for Algorithmic Literacy)을 기록합니다. 이는 학술 사서들이 촉진한 6주 학생-교수진 학습 공동체로, 학부생과 교수진이 AI 강의 [[educational-policy-ai|정책]]과 AI 통합 [[group-work|그룹 프로젝트]]를 공동 생산합니다. 저자들은 이것을 학생의 [[ai-misuse-learning-harm|AI 오용]]에 관한 결핍 기반 서사에 대한 대안으로 규정하며, SPIRaL 프로그램의 학생 성찰은 정보 리터러시가 다시 배워지고 있음을 보여 줍니다. 참여자들은 처음에 그것을 출처 평가와 동일시하다가, [[agency|학습자 주체성]]과 연결된 층위를 이룬 학술 실천으로 읽는 쪽으로 이동했습니다. 즉 출처를 점검하는 것에서 지식 생산을 판단하는 것으로 가는 그 전환이 바로 사서가 자리하여 만들어 낼 수 있는 것입니다.
+사서는 또한 서비스 제공자가 아니라 공동 설계자로 나타납니다. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand, Fundator]]는 퍼듀대학교(Purdue)의 알고리즘 리터러시를 위한 파트너십(Partners for Algorithmic Literacy)을 기록합니다. 이는 학술 사서들이 촉진한 6주 학생-교수진 학습 공동체로, [[undergraduate-education|학부생]]과 교수진이 AI 강의 [[educational-policy-ai|정책]]과 AI 통합 [[group-work|그룹 프로젝트]]를 공동 생산합니다. 저자들은 이것을 학생의 [[ai-misuse-learning-harm|AI 오용]]에 관한 결핍 기반 서사에 대한 대안으로 규정하며, SPIRaL 프로그램의 학생 성찰은 정보 리터러시가 다시 배워지고 있음을 보여 줍니다. 참여자들은 처음에 그것을 출처 평가와 동일시하다가, [[agency|학습자 주체성]]과 연결된 층위를 이룬 학술 실천으로 읽는 쪽으로 이동했습니다. 즉 출처를 점검하는 것에서 지식 생산을 판단하는 것으로 가는 그 전환이 바로 사서가 자리하여 만들어 낼 수 있는 것입니다.
 
 두 개의 추가 노선이 그 역할의 한계를 설정합니다. [[pearls-epistemic-verification-2026|PEARLS 틀]]은 여섯 가지 검증 차원 가운데 접근(Access), 정당성(Legitimacy), 출처(Source)를 이름 짓고, 검증이 데이터베이스 접근, 학문 영역의 언어, 때로는 유료 도구를 소모한다고 지적합니다. 따라서 자원이 적은 학습자들은 책임 있는 사용을 증명하는 데 더 큰 부담을 지며, 사서들은 공동 설계가 요구하는 당사자들 가운데로 이름 불립니다. [[aarc-ai-research-competency-2026|AARC 틀]]은 교수 목표를 명시적으로 만듭니다. 검증하고, 인용하고, 성찰하는 것을 되풀이되는 헌신으로 삼으며, 이를 산출물이 아니라 연구 과정을 통해 평가한다. 날조와 편향의 탐지를 포함하여. [[hingle-collaborative-ai-literacy-2025|Hingle과 Johri]]의 검토는 도서관이 이미 쓰는 같은 설계들이 전이된다는 것을 보여 줍니다. 그룹 작업이 정보 리터러시에 주는 이득은 [[ai-literacy|AI 리터러시]] 학습으로 일반화되며, [[agentic-ai|AI 에이전트]]를 동반자로 삼은 경우도 포함됩니다.
+
+그 역할에는 위의 연구들이 측정하지 않는 노동 측면도 있습니다. Murph는 이 직업이 생성형 AI에 내놓은 답이 거의 전적으로 학생을 향했다고 주장합니다. 일회성 프롬프팅 세션, 1학년 글쓰기 학생을 위한 윤리 슬라이드 같은 것입니다. 반면 그 도구가 사서 자신의 업무에 무엇을 하는지는 묻지 않았습니다. 그 노출은 전문직 경계 아래에 집중됩니다. Copilot을 써 보라는 지원 직원과, 도서관이 근무 시간을 의존하는 학생 사원입니다. 판단력을 기르는 업무 부분이 또한 가장 넘겨주기 쉬운 부분이며, 이는 어떤 인력 결정보다도 앞서는 [[deskilling|기술 퇴화]] 위험입니다. 사서직의 82.5%가 여성이므로, 이 직업이 훈련하지 않은 채 남겨 둔 층은 일정 문제가 아니라 분포의 문제입니다([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## 교육에서의 AI에 대한 시사점
 

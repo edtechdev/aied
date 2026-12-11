@@ -10,9 +10,9 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [designing-ai-into-learning]
 connected_resources: [learning-design-wiki]
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/pedagogical-patterns"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Satu-satunya studi lapangan yang menguji urutan penuh dengan tutor terarah melib
 
 Studi pre-post terhadap 13 siswa dalam mata kuliah basis data daring naik dari 4.25 menjadi 6.83 dari 7 (t(12) ≈ 5.10, p < .001, d = 1.49) dengan menggunakan siklus kritik-dan-penyempurnaan mingguan yang dibangun di atas kasus kegagalan AI yang sengaja dirancang, tetapi tanpa kelompok kontrol keuntungan tersebut tidak dapat dipisahkan dari [[curriculum-design|kurikulum]] atau pengajarnya ([[pedagogy-ai-mistakes|Hosseini, 2026]]). Sebuah [[meta-analysis-systematic-review|tinjauan sistematis]] atas 72 studi pendidikan komputasi melaporkan bahwa analisis kesalahan adalah *kompetensi yang berbeda*: siswa berkinerja secara signifikan lebih buruk dalam mengoreksi kode buatan LLM daripada dalam tugas ujian pemrograman tradisional ([[kumar-genai-computing-education-systematic-review-2026|Kumar et al., 2026]]). Tidak ada artikel dalam basis pengetahuan ini yang melaporkan uji terkontrol atas instruksi contoh keliru sebagai demikian.
 
-### Contoh yang dikerjakan dengan penjelasan diri
+### [[worked-examples|Contoh yang dikerjakan]] dengan penjelasan diri
 
 **Bukti: campuran — kedua bagiannya menyimpang.** Sebuah contoh yang dikerjakan disajikan dengan pembenaran yang hilang untuk dilengkapi, atau dengan kesalahan untuk ditemukan; siswa melengkapi atau memperbaikinya, menjelaskan penalarannya, lalu mencoba masalah berikutnya.
 
@@ -165,7 +165,7 @@ Eksperimen terpreregistrasi dengan 375 orang dewasa menemukan dialog AI personal
 
 ## Konteks dan disiplin
 
-Pola menentukan apa yang dituntut konteks, dan beberapa pola hanya diuji dalam satu lingkungan. Estimasi gabungan membuat ketergantungan itu [[quantitative-research|terukur]]. Dalam 35 studi eksperimental dan kuasi-eksperimental serta 175 ukuran efek, efek gabungan AI generatif terhadap [[learning-gains|kinerja akademik]] sarjana adalah g = 0.46, dan model pengajarannya memoderasinya (Q = 14.63, p = 0.001). Flipped classroom mencapai g = 1.96 dari 7 ukuran efek, ruang kelas tradisional g = 0.46, dan [[self-directed-learning|belajar mandiri]] g = 0.26 g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Durasi intervensi juga memoderasinya, dengan efek kinerja akademik turun dari g = 5.07 pada 0 sampai 4 minggu menjadi g = 0.01 di luar 12 minggu. Para penulis memperlakukan estimasi durasi pendek yang sangat besar itu sebagai deskriptif dan bukan dapat digeneralisasi, sehingga ukuran efek untuk "AI dalam pengajaran" adalah klaim tentang suatu desain, dan pola-pola di sini adalah desain-desain itu.
+Pola menentukan apa yang dituntut konteks, dan beberapa pola hanya diuji dalam satu lingkungan. Estimasi gabungan membuat ketergantungan itu [[quantitative-research|terukur]]. Dalam 35 studi eksperimental dan kuasi-eksperimental serta 175 ukuran efek, efek gabungan AI generatif terhadap [[learning-gains|kinerja akademik]] [[undergraduate-education|sarjana]] adalah g = 0.46, dan model pengajarannya memoderasinya (Q = 14.63, p = 0.001). Flipped classroom mencapai g = 1.96 dari 7 ukuran efek, ruang kelas tradisional g = 0.46, dan [[self-directed-learning|belajar mandiri]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing et al., 2026]]). Durasi intervensi juga memoderasinya, dengan efek kinerja akademik turun dari g = 5.07 pada 0 sampai 4 minggu menjadi g = 0.01 di luar 12 minggu. Para penulis memperlakukan estimasi durasi pendek yang sangat besar itu sebagai deskriptif dan bukan dapat digeneralisasi, sehingga ukuran efek untuk "AI dalam pengajaran" adalah klaim tentang suatu desain, dan pola-pola di sini adalah desain-desain itu.
 
 - **Daring dan asinkron.** Pengambilan dan jeda, varian Sokratik, contoh yang dikerjakan dengan penjelasan diri, penggunaan terpandu prompt, [[oral-assessment|penilaian lisan]] asinkron, dan penerapan belajar dengan mengajar. Lingkungan asinkron menjadikan *pengurutan* menanggung beban, karena sistem tidak dapat melihat apakah siswa mencoba lebih dulu.
 - **Tatap muka dan campuran.** [[productive-failure|Kegagalan produktif]], analisis kesalahan, varian flipped, tinjauan kode lisan, kolaborasi terskenario, dan studi perubahan konseptual. Waktu kelas sering dialokasikan ulang alih-alih digantikan — dalam pola tinjauan lisan, ceramah dipindahkan ke video agar waktu kelas dapat memuat wawancara.

@@ -1,7 +1,7 @@
 ---
 title: יצירתיות
 created: "2026-10-12T19:19:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T18:17:59-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -53,6 +53,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 ## יצירתיות ובינה מלאכותית יוצרת
 
 - **הגברה:** בינה מלאכותית יכולה לפעול כשותפת לחשיבה מתפצלת — מוח אלטרנטיבות, מחוללת טענות נגדיות, ומציעה פרספקטיבות שהלומד עשוי שלא לשקול. תצורות של [[agentic-ai|ריבוי-סוכנים]] המתמחות בתפקיד יכולות לשחזר גיוון רעיוני.
+- **הצגת בעיות כמשימת היצירתיות.** בקרב 154 סטודנטים ומורים בצ'ילה, מקסיקו ופרו, רק 4.0% עד 10.1% מהבעיות שניסחו הגיעו למקסימום של שישה רמזים הכרחיים, ומדרגי LLM הסכימו עם האדם בקאפה משוקלל-ריבועי מעל 0.30 ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya et al. (2026)]]).
+- **זרימת העבודה קובעת בעלות.** בניסוי אקראי בכתיבת שירים עם 380 משתתפים, משתתפים ששמרו על ההחלטות הרגשיות והליריות דיווחו על בעלות פסיכולוגית חזקה יותר ועל אותנטיות אקספרסיבית גבוהה יותר, וההסברים שכתבו בעצמם על השירים היו מעמיקים יותר ([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]]).
 - **המודאליות תואמת את שלב היצירה.** בניסוי 2 × 2 עם 120 סטודנטים לאמנות ולעיצוב, בינה מלאכותית טקסטואלית במהלך הדיברגנציה עברה את בינה מלאכותית יוצרת-תמונות בביצוע יצירתי מתפצל (הפרש ממוצע 0.823, p מתוקן-Holm < 0.001) ([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]). יתרון ההתכנסות של יצירת תמונות לא שרד את תיקון Holm (p מתוקן = 0.052), ואף רצף — כולל Text-to-Image — לא ניצח את החלופות בביצוע היצירתי הסופי. הרווחים ברמת-השלב לא הצטברו למוצר עדיף.
 - **סיכון הומוגניזציה:** סיוע במודל בודד יכול להקטין את גיוון הרעיונות בין סטודנטים, כך שאותו מודל מפיק פלטים מתכנסים. זו איום ישיר על יצירתיות ב[[writing-education|חינוך לכתיבה]] וב[[design-education|חינוך לעיצוב]].
 - **הומוגניזציה היא תכונה של הפריסה, לא של סיוע AI כשלעצמו.** בניסוי כתיבה עם 247 משתתפים, סיוע במודל בודד ובשני מודלים העלו את איכות החיבורים (Δ = 0.332 ו-0.234 לעומת הבקרה), אך רק תנאי שני-המודלים החזיר את גיוון הרעיונות בין-משתתפים לרמת הבסיס ([[multi-agent-llm-social-learning|Kumar et al. (2026)]]). הפלטים המתכנסים שהעמוד הזה מזהיר מפניהם נוצרים מ*מודל אחד* שכולם משתמשים בו, ולכן מנוף התכנון הוא מספר העוזרים ושונותם, לא נוכחות ה-AI.
@@ -83,6 +85,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 **מורים עשויים לקרוא יצירתיות באופן שונה בהקשרים שונים.** במחקר בין-לאומי, [[zhang-teachers-judge-creativity-genai-2026|Zhang et al. (2026)]] ביקשו מ-654 מורים בהשכלה גבוהה בסין ובארה"ב לשפוט את היצירתיות של מוצרי תלמידים בסיוע GenAI. חידושיות, רזולוציה, אסתטיקה ואפקט יצרו ליבה הערכתית משותפת, אך המדגמים שיקלו את הסימנים באופן שונה — מורים סינים נתנו משקל רב יותר לגיוון ולהעברה, מורים אמריקאים להשראה ולאפקט — בדל שהמחברים קוראים לו כקשור-להקשר ולא כאפקט תרבותי נקי. הנקודה המעשית: שיפוט היצירתיות של המוצר אינו זהה לייחוס יצירתיות לתלמיד, והשניים מתכדרים כאשר המוצר נוצר בעזרת בינה מלאכותית.
 
+התנהגות יצירתית מדווחת יכולה לעלות בלי שאיש ידרג את התוצרים. ב[[ochoa-guevara-didactic-orchestration-creative-thinking-2026|מחקר בן שישה שבועות עם 551 סטודנטים]] שבו כלי AI הוטבעו ברצף תכנון מדורג, חשיבה יצירתית מדווחת-עצמית נעה מ-3.45 ל-3.69 בסולם של חמש נקודות בכל שלושת הממדים, הגדול ביותר ביצירת רעיונות, וראיונות ותצפיות שיעור נאספו לצידם. לא היה קבוצת השוואה ולא דירוג עצמאי של מה שהסטודנטים יצרו, ולכן העיצוב יכול להראות שהסטודנטים האמינו שהם יצירתיים יותר בלי להראות שהעבודה שלהם הייתה כזו.
+
 ## יצירתיות בין תחומים
 
 יצירתיות אינה יכולת מונוליתית אחת — היא מתממשת באופן שונה בכתיבה, באמנות חזותית, ב[[math-education|מתמטיקה]] ובמחשוב, ובינה מלאכותית יוצרת מתקשרת עם התהליך היצירתי של כל תחום בדרכים נבדלות. הבנת ההבדלים הללו חשובה לעיצוב למידה בסיוע בינה מלאכותית שמגינה על המעשה היצירתי הליבתי של כל תחום במקום לעקוף אותו.
@@ -92,6 +96,7 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 - **מתמטיקה — יצירתיות המורה נעה עם ידע תוכני ופדגוגי.** במחקר מקרה מוטבע של שמונה מורים בכירות מאזורים כפריים ובעלי-משאבים-מוגבלים, תוכנית מונחית-בינה מלאכותית יוצרת של עשרה מודולים אינטראקטיביים הבנויים על מסגרת 4P של Rhodes עיסקה מורים ביצירתיות מתמטית (MC), בידע תוכני (CK) ובידע תוכני-פדגוגי (PCK) כצורות קשורות-הדדיות של גיבוש ולא כתחומים נבדלים ([[bicer-genai-pd-math-creativity-2026|Bicer, 2026]]). התרומה שדיון המדידה של עמוד זה זקוק לה היא טענת המחברים ש-MC אינה מתפתחת באופן עצמאי מידע המתמטי של המורים ומידעם על האופן להפוך רעיונות לנגישים — ושזה היה הטון הבלתי-שיפוטי והבלתי-מעריך של הבינה המלאכותית שגרם למאבק פרודוקטיבי להיראות בטוח מספיק כדי שניתן לנסות אותו.
 - **מחשוב יצירתי — חיכוך שמגן על איטרציה.** מתכנתים יצירתיים מתחילים לומדים על ידי הבנה והרחבה של "דוגמאות בסיס", אותן בינה מלאכותית יכולה לבנות בפיגום או לפיתות לעקוף. Flowcode, סביבת מחשוב יצירתית מבוססת-בינה מלאכותית, מצמדת תרשים [[visualization|זרימה]] של מבנה הקוד לצ'אט מוכוון-למידה ולחיכוך בעל-עיצוב-מכוון — כפי שהוכח בשני מחקרים שמנווטים שימוש בבינה מלאכותית להבנה ולהרחבת הקוד במקום [[vibe-coding|לעקוף אותו]] ([[flowcode-ai-creative-coding|Tseng et al., 2026]]). קושי פרודוקטיבי כאן הוא מאפיין ששומר על המעגל היוצר של הלומד.
 - **יצירה ספרותית — היחידה בין עיקרון לטקסט.** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] טוען שיצירה מאורגנת על ידי *טענות יסוד* ולא על ידי נושאים, ובונה רמה ביניים — 1,455 רשומות אקסיומה הנפרשות על 149 יצירות, המקושרות ב-472 יחסים מטויפים — שבה סופר המחדש תצורה יכול לשנות התחייבות מארגנת, קורא יכול לנמק שחזור, ומבקר יכול להשוות בין שתי יצירות. הביקורת הפנימית שלו מחדדת את נקודת המדידה שלעיל: הארטיפקט מקליט קורציה בודדת, 1,448 מתוך 1,455 האקסיומות ממופות ליצירה אחת בדיוק, והאימות המוצע (חמישה דורגים על מדגם של 35 רשומות) לא בוצע, ולכן המסגרת היא תכנית מחקר ולא ראיה על למידה יצירתית.
+- **הצג את כשל המודל כחומר הגלם.** סדנה בשנת השלישית ל[[arts-and-media-education|אמנויות מדיה דיגיטליות]] יצרה תמונות מהצהרה שלילית אחת, "האבטיח אינו כאן", וביקשה מהסטודנטים לאתר את העניין היצירתי בתקלות שהאי-נוכחות והשלילה יצרו ולא בתרגום נקי מטקסט לתמונה. מילוליות הופכת למושא הביקורת במקום למכשול בדרך לארטיפקט מלוטש, מה שנותן ליצירת תמונות תרגיל סטודיו שהנושא שלו הוא פרשנות: מה המודל לא יכול היה לתאר, ומה הסטודנט בחר לשמור ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 - **זרימת עבודה בעיצוב עם בינה מלאכותית יוצרת יכולה להוריד ביטחון יצירתי בעוד הביצועים נשמרים.** בהשוואה בעיצוב אדריכלי עם 36 סטודנטים, הפקת תמונות של בינה מלאכותית יוצרת שוותה לחיפוש תקדימים בביצועי העיצוב, בעומס הקוגניטיבי וביעילות עצמית יצירתית ייחודית-למשימה, אך היעילות העצמית היצירתית *הכללית* ירדה (DiD = −0.543, 95% CI [−1.068, −0.017]) — תמיכת משימה וביטחון ביצירתיות העצמית יכולים לנוע בהבדל ([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al. (2026)]]).
 
 - **סיפור חזותי כגשר מחיקוי לעיצוב.** בקורס עיצוב בהשראת ביולוגיה, 20 סטודנטים השתמשו בכלי תמונה של בינה מלאכותית כדי להפוך חומר מקור ביולוגי לסיפורים חזותיים; ניתוח של חמש עבודות מצא שהנרטיב ולא ליטוש התמונה נשא את הרעיון הביולוגי, ושהסטודנטים בחרו סגנון חזותי למען משמעות ([[malkani-paul-ai-steam-visual-storytelling-2026|Malkani et al., 2026]]).

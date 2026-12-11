@@ -1,7 +1,7 @@
 ---
 title: Genitori e famiglie
 created: "2026-10-14T21:59:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T19:01:57-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Ciò che un bambino può fare con uno strumento a una certa età è una question
 ## I genitori come co-educatori a casa
 
 Le evidenze progettuali più chiare sul tutoring domestico provengono da [[paratutor-parent-child-tutoring|Luo et al. (2026)]], che hanno costruito ParaTutor per il contesto del tutoraggio domestico cinese dopo uno studio [[formative-assessment|formativo]] su come i genitori aiutino con i problemi di matematica a parole. Quel lavoro formativo ha identificato ricorrenti fallimenti: i genitori faticano a comprendere la struttura del problema, spesso mancano della conoscenza dei contenuti per sostenerlo, e incorrono in difficoltà di comunicazione che spezzano la comprensione condivisa. La risposta progettuale è stata la separazione dei ruoli — i genitori ricevevano indicazioni di tutoring attraverso chatbot [[agentic-ai|multi-agente]] mentre i bambini ricevevano un ancoraggio visivo per il problema stesso, con supporto vincolato alle fasi per impedire alle diadi di saltare alle risposte. In una valutazione con 23 diadi genitore–figlio (bambini di 10–12 anni) su quattro condizioni, l'assistenza generica di [[llm|grandi modelli di linguaggio]] tendeva a scavalcare il ruolo del genitore, mentre l'interfaccia a ruoli separati manteneva i genitori a erogare e adattare il supporto mentre i bambini restavano nel ragionamento. L'implicazione degli autori è specifica del contesto: in [[math-education|matematica]], dove l'accuratezza del modello è limitata, i bambini non dovrebbero interagire con il modello in modo indipendente.
+
+Uno studio sull'analytics rivolto alle famiglie aggiunge la dimensione della rappresentazione dei dati. In laboratori di progettazione e interviste con 16 studenti di scuola media e 10 caregiver, i caregiver volevano informazioni sui progressi legate a una decisione di supporto concreta anziché una barra di padronanza nuda e cruda. Gli studenti volevano il controllo su quando attivare il coinvolgimento dei caregiver, e nove dei 16 si chiedevano se i messaggi motivazionali generati dal sistema fossero scritti dall'IA e trovavano il fraseggio inautentico come voce di un genitore ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). La lezione progettuale è che condividere dati con una famiglia non equivale a intervenire: visibilità e controllo vanno tenuti separati.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong e Low (2026)]] trattano il nucleo familiare come un attore procedurale, e i loro risultati riguardano tanto il comportamento familiare quanto il tutoring. Il loro [[rct|trial randomizzato]] con il Toronto District School Board collocava tutor virtuali umani sopra la pratica su Khan Academy per studenti delle classi 4–8 in difficoltà. Nell'Anno 1, solo circa il 45% degli studenti nominati dai [[teacher-role|docenti]] ha partecipato anche a una sola sessione, con le famiglie perse a ogni passaggio di consegne: invito, interesse, creazione dell'account su una [[edtech-platform|piattaforma di terze parti]], abbinamento, presentazione. Nell'Anno 2, invitare le famiglie direttamente attraverso il proprio docente per un orario settimanale fisso e gestire iscrizione e pianificazione per conto della famiglia ha portato l'adesione alla prima sessione all'83%. La partecipazione settimanale continuava a oscillare intorno ai due quinti, per lo più assenze intermittenti anziché abbandono; la pratica è cresciuta di circa 17 minuti a settimana, e l'effetto intent-to-treat sul test dell'argomento è stato di 0,055 SD, con i voti sulle pagelle in aumento di circa 0,08 SD. Rimuovere l'attrito ha cambiato chi si presentava, non quanto ognuno si sostenesse.
 

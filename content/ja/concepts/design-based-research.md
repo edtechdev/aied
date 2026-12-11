@@ -1,13 +1,13 @@
 ---
 title: デザインベース研究
 created: "2026-10-10T22:26:10-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ DBR は単一のデザインではなく反復的なループであり、典型�
 4. **洗練**——データを分析し、デザインを改訂し、反復します（多くの場合、複数のサイクルにわたって）。
 5. **理論と成果物の産出**——使える介入と、一般化可能なデザイン原理または検証済みのモデルの両方を生み出します。
 
-AIEd の正典的な例は、[[ai-assisted-collaborative-learning-model-dbr|AI 支援型協調学習（AACL）モデル研究]]です。この研究は 4 段階の DBR サイクル——ニーズ分析、モデル設計、インドネシアの学部生を対象とした 8 週間の教室での実施、モデルの洗練——を実施し、4 段階の学習サイクル（問題の同定 → AI 支援による[[collaborative-learning|協調的]]な探究 → 協調的な[[problem-solving|問題解決]] → 振り返りと発表）を反復的に改善しました。
+AIEd の正典的な例は、[[ai-assisted-collaborative-learning-model-dbr|AI 支援型協調学習（AACL）モデル研究]]です。この研究は 4 段階の DBR サイクル——ニーズ分析、モデル設計、インドネシアの[[undergraduate-education|学部生]]を対象とした 8 週間の教室での実施、モデルの洗練——を実施し、4 段階の学習サイクル（問題の同定 → AI 支援による[[collaborative-learning|協調的]]な探究 → 協調的な[[problem-solving|問題解決]] → 振り返りと発表）を反復的に改善しました。
 
 ## 知識ベースにおける DBR の現れ方
 

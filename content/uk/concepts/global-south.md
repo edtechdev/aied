@@ -1,6 +1,6 @@
 ---
 title: Глобальний Південь
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-11T00:04:13-05:00"
 created: "2026-10-13T22:05:00-04:00"
 type: concept
 foundations: [ai-literacy]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
+connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
 connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
@@ -68,7 +68,7 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 
 - **Епістемічна маргіналізація:** [[genai-minoritized-knowledges-disability|Tali-Otmani]] стверджує, що західноцентричні навчальні дані маргіналізують незахідні та зосереджені на інвалідності знання — пов’язуючи занепокоєння Глобального Півдня з [[equity-in-ai-education|справедливість]] і [[culturally-relevant-pedagogy|культурно дорельна педагогіка]].
 
-- **Інвалідність і [[inclusive-learning|inclusion]] в Глобальному Півдні:** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]] — [[qualitative-research|qualitative]] кейс-дослідження 21 студента бакалаврату з вадами зору у трьох палестинських університетах — виявили, що генеративний ШІ зближує цифрові, географічні та соціально-економічі розділення для [[inclusive-learning|здобувачів з інвалідністю]], розширюючи дослідження [[technology-acceptance-model|technology-acceptance]] на контексти інвалідності, де [[usability-research|usability]], доступність за ціною та [[accessibility|доступність]] взаємно підсилюються.
+- **Інвалідність і [[inclusive-learning|інклюзивність]] в Глобальному Півдні:** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]] — [[qualitative-research|якісне]] кейс-дослідження 21 [[undergraduate-education|студента бакалаврату]] з вадами зору у трьох палестинських університетах — виявили, що генеративний ШІ зближує цифрові, географічні та соціально-економічні розділення для [[inclusive-learning|здобувачів з інвалідністю]], розширюючи дослідження [[technology-acceptance-model|прийняття технологій]] на контексти інвалідності, де [[usability-research|зручність використання]], доступність за ціною та [[accessibility|доступність]] взаємно підсилюються.
 
 - **Проєктування для місцевих стресорів за обмеженості ресурсів:** Bashir і Afzal (2026) будують [[culturally-aware-student-stress-chatbot-2026|Sukoon]] як дизайнерську відповідь Глобального Півдня на задокументоване невідповідність — [[conversational-ai|chatbots]] психічного здоров’я, навчені переважно на західних наборах даних і майже винятково англійською, тоді як пакистанські студенти стикаються водночас із навчальними, фінансовими, родинними та стосунковими стресорами і часто не можуть підняти емоційні труднощі з [[parents-and-families|parents]], [[teacher-role|teachers]] чи колегами через стигму. Практичні обмеження авторів також повчальні, як і їхня модель: безкоштовний доступ до [[open-source|відкритий код]] [[llm|великі мовні моделі]] з відкритим кодом через розміщений API для низьких вимог до ресурсів, легке розгортання на Flask для регіональних університетів, «інструменти доступні, але часто дорогі», зазначене як бар’єр, і нерівний доступ до платних моделей, позначений як загальний ризик залежності. Вони також зазначають, що класифікатор було навчено на публічно доступному наборі даних, нерепрезентативному для пакистанських студентів, і зобов’язуються зібрати локальні дані DASS-21, перш ніж робити висновки про популяцію.
 
@@ -77,6 +77,8 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **Справедливість — найменш досліджений вимір у всьому регіоні.** [[meta-analysis-systematic-review|Оглядове дослідження]] за PRISMA-ScR 75 досліджень Глобального Півдня (2022–2025) виявило, що справедливість є найменш розглянутою з його п’яти областей, попри її центральність для інклюзивної освіти, і повідомило про прогалину між заявленими етичними позиціями студентів і їхньою поведінкою ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
 
 - **Доказова база медичної освіти зосереджена в двох країнах.** Оглядове дослідження ШІ в медичній освіті в країнах із низьким і середнім доходом відсіяло 8 136 записів до 33 досліджень, з яких лише чотири з країн із низьким доходом, а Китай та Індія дали найбільшу кількість ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Автори вказують на свій [[research-methods-aied|пошуковий дизайн]], обмежений лише англійською, як імовірну причину дисбалансу, і відмовляються ранжувати країни за національним впровадженням ШІ, оскільки політичні умови та державні інвестиції не оцінювалися послідовно.
+
+- **Сільськість у різних регіонах:** [[rural-education|Сільська освіта]] охоплює обмеження доступу, кадрового забезпечення та багатокласного навчання, які повторюються в сільських школах Глобального Півдня й Глобального Півночі, замість того щоб трактувати сільськість як синонім того чи іншого.
 
 ## Наслідки
 

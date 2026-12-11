@@ -2,9 +2,9 @@
 connected_resources: [teacherserver]
 title: "آموزش ویژه (Special Education)"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:12:54-05:00"
 translation_of: "concepts/special-education"
-source_updated: "2026-12-03T06:45:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [ai-education]
@@ -13,7 +13,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -54,6 +54,7 @@ ai_assist:
 **محتوای مداخلهٔ تولیدشده با AI به کنترل‌های پیش از تولید نیاز دارد، نه فقط مرور.** [[adapted-stories-social-story-intervention-2026|Enkhjargal و همکاران (2026)]] یافتند متخصصان ابزار هم‌طراحی‌شدهٔ داستان اجتماعی را بسیار کاربردپذیر دانستند (SUS 86.8) اما تصاویر آن را غرب‌محورِ کلیشه‌ای و ردیاب رفتاری‌اش را ناهم‌خوان با داوری بالینیِ هدف‌پیوند خواندند — محدودیت‌هایی که خود پیش از تولید تعیین می‌کردند.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] از مواد آغاز می‌کند نه از گفت‌وگو: یک مدل بینایی-زبان عکس‌های Shoebox Tasks را می‌خواند — که طوری طراحی شده‌اند که هدف در خودِ اشیا دیده شود — و آن‌ها را به طرحی بدل می‌کند که یک انسان‌نمای Nao اجرا یا نمایش می‌دهد، با گزارش دقت طرح در شش تکلیف و بدون هیچ دادهٔ یادگیرنده.
+- **آموزش راهبرد به متن‌های نوشته‌شده با مدل منتقل می‌شود.** چهار دانش‌آموز دبیرستانی دارای ناتوانی پس از آموزش SRSD از حدود 28 درصد به بالای 98 درصد در شناسایی مضمون و استناد به شاهد رسیدند، و عملکردشان بر متن‌های تولیدشده با AI با متن‌های منتشرشده برابر بود ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue و Beach (2026)]]).
 - **رفتار چالش‌برانگیز همان جایی است که [[benchmark|بنچمارک‌های]] مربی می‌ایستند.** از 923 گفت‌وگوی موردپیوند برگرفته از ادبیات آموزش ویژه و روان‌شناسی تربیتی، بهترینِ 11 مدل در 55.8% موارد باز و 43.3% طرح‌های بلندمدت مداخلهٔ مستندی را برآورده کرد ([[tutor-case-bench-challenging-behaviors-2026|Park و همکاران (2026)]]).
 
 ## پیامدها برای مدرسان آموزش ویژه
@@ -68,6 +69,8 @@ ai_assist:
 [[randolph-ai-special-education-replication-2026|Randolph و همکاران (2026)]] پژوهش AI برای اهداف IEP را تکرار کردند و یافتند مزیت میانگین در مدلی درون‌آزمودنی دوام نیاورد، با توافق ضعیف میان نمره‌های ChatGPT و انسان، که هشداری است بر اینکه اهداف پیش‌نویس‌شده با AI را با اهداف نوشته‌شدهٔ انسان هم‌ارز نگیریم.
 
 **درگیری نخستین چیزی است که یک عامل تغییر می‌دهد، و می‌تواند تنها چیز باشد.** هشت دانش‌آموز عصب‌واگرا در یک کلاس آموزش ویژه در دانمارک از یک عامل مولد برای یک جلسهٔ ریاضی استفاده کردند، رخدادهای درون‌برنامه را ثبت کردند و به پرسش‌نامه‌ای دوازده‌گویه‌ای پاسخ دادند، بدون شرط کنترل و بدون سنجهٔ یادگیری ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca و Khalid، 2026]]). دانش‌آموزان مدت بیشتری بر تکلیف ماندند و بیشتر کمک خواستند. نکتهٔ طراحی که ارزش نگه‌داشتن دارد این است که برای گروهی ناهمگن، شکنندگی عامل در برابر خطای شبکه یا قالب، خاصیتی از جنس دسترس‌پذیری است نه آزردگی مهندسی.
+
+**به AI آموزش دهید، نه فقط از آن کمک بگیرید.** در یک مطالعهٔ کوچک بیرون از کلاس، ده بزرگسال جوان با ناتوانی رشدی و ذهنی (IDD) در یک برنامهٔ فراگیری پس از متوسطه، یک ربات نیروگرفته از LLM را شریکی آموزش‌پذیر تلقی کردند، دستورها را تنظیم کردند و هنگام شکست آن از نشانه‌های محیطی استفاده کردند ([[jin-neurodivergent-teachers-llm-robot-2026|Jin و همکاران، 2026]]). پیامد طراحی برای برنامه‌های گذار و آموزش ویژه این است که نقش‌هایی آزموده شوند که عاملیت یادگیرنده را حفظ می‌کنند، همراه با سنجش پیامدهایی که مطالعه گردآوری نکرد.
 
 ## تصورات نادرست رایج
 

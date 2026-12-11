@@ -1,7 +1,7 @@
 ---
 title: "Mất kỹ năng (Deskilling)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 translation_of: "concepts/deskilling"
-source_updated: "2026-11-30T08:32:35-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -47,7 +47,7 @@ Ba cấp độ mất mát riêng biệt tái diễn trong các nghiên cứu nà
 
 **Vai trò.** Một công việc được phân loại lại khiến những phần đòi hỏi phán đoán chuyển sang máy và con người giữ lại phần cặn. Trong [[professional-training|đào tạo chuyên nghiệp]] và [[vocational-education|giáo dục nghề nghiệp]], mất mát không phải là quên mà là sự thay đổi trong điều vai trò đó luyện tập hằng ngày.
 
-Các học giả mô tả cấp độ vai trò từ bên trong. Trong một khảo sát câu hỏi mở với toàn bộ 205 nhân sự tại một trường quản trị ở Anh, 43 người trả lời giữ lại việc diễn giải, đặt vào bối cảnh và quyền tác giả cuối cùng đối với các tình huống của chính họ, trong khi trao đi việc soạn thảo, tóm tắt và viết câu hỏi. Họ gọi mất mát đó là mất mát về nhận thức chứ không phải về biên tập: tóm tắt lấy đi chính việc đọc mà qua đó phán đoán học thuật được duy trì, và việc sử dụng theo thói quen sẽ cản trở sự phản tư mà công việc dựa vào ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang và Christopoulou, 2026]]). Đây là tự báo cáo về mất mát được lo sợ chứ không phải được quan sát, nên nó định vị thực hành mà những người trả lời kỳ vọng sẽ ngừng luyện tập.
+Các học giả mô tả cấp độ vai trò từ bên trong. Trong một khảo sát câu hỏi mở với toàn bộ 205 nhân sự tại một trường quản trị ở Anh, 43 người trả lời giữ lại việc diễn giải, đặt vào bối cảnh và quyền tác giả cuối cùng đối với các tình huống của chính họ, trong khi trao đi việc soạn thảo, tóm tắt và viết câu hỏi. Họ gọi mất mát đó là mất mát về nhận thức chứ không phải về biên tập: tóm tắt lấy đi chính việc đọc mà qua đó phán đoán học thuật được duy trì, và việc sử dụng theo thói quen sẽ cản trở sự phản tư mà công việc dựa vào ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang và Christopoulou, 2026]]). Đây là tự báo cáo về mất mát được lo sợ chứ không phải được quan sát, nên nó định vị thực hành mà những người trả lời kỳ vọng sẽ ngừng luyện tập. Ở cấp độ vai trò, mất mát cũng có thể xuất hiện như một sự làm phẳng: trong một khảo sát 904 giảng viên đại học Trung Quốc, việc dùng AI sinh tạo với tần suất cao làm yếu đi mối liên hệ giữa tự hiệu quả công nghệ và việc tạo tác nhận thức — yếu tố dự báo đổi mới sư phạm ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie và Zhao, 2026]]).
 
 **Nghề nghiệp.** Các thành viên trẻ bỏ qua chính sự vất vả vốn tạo ra chuyên môn cấp cao, nên kho người có khả năng kiểm tra máy móc của lĩnh vực mỏng đi. Đây là một vấn đề hành động tập thể, không phải một thất bại cá nhân.
 
@@ -95,7 +95,7 @@ Công cụ không quyết định hướng đi; chế độ tương tác mới q
 
 Hai cơ chế có thể kiểm tra được chứ không chỉ là khát vọng. Làm cho hệ quả hiển hiện trước mỗi lựa chọn đã cắt việc giảm tải và nâng thành công không có trợ giúp về sau, điều biến chính quyết định thành bài học. Đòi hỏi một câu hỏi cụ thể là cơ chế còn lại: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] chỉ can thiệp khi một câu hỏi quá mơ hồ, và định nghĩa [[help-seeking|việc tìm kiếm trợ giúp]] có mục tiêu bằng thành phần kiến thức mà sinh viên cần và loại giàn giáo họ muốn.
 
-Một lưu ý thuộc về đây. [[hahn-ai-worked-examples-physics-undergraduate-2026|Một ví dụ được giải thông minh do chatbot cung cấp]] trong một khóa điện động lực học đại học không tạo ra lợi thế học tập nào so với một ví dụ tĩnh; chỉ tính khả dụng tăng lên. "Có AI hỗ trợ" tự nó không phải là thành phần tác động.
+Một lưu ý thuộc về đây. [[hahn-ai-worked-examples-physics-undergraduate-2026|Một ví dụ được giải thông minh do chatbot cung cấp]] trong một khóa điện động lực học [[undergraduate-education|đại học]] không tạo ra lợi thế học tập nào so với một ví dụ tĩnh; chỉ tính khả dụng tăng lên. "Có AI hỗ trợ" tự nó không phải là thành phần tác động.
 
 ## Sử dụng AI giỏi là một kỹ năng phải được dạy
 

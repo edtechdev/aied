@@ -5,9 +5,9 @@ type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-10T23:26:00-05:00"
 translation_of: "concepts/cognitive-psychology"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -19,8 +19,8 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -63,6 +63,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 بوجھ نے یہ دکھایا کہ کوشش کیسے منظم ہوئی، یہ نہیں کہ کتنی خرچ ہوئی: GenAI کے ساتھ سبق کے منصوبے ڈیزائن کرنے والے 67 قبل از خدمت اساتذہ میں، زیادہ معیار والا گروہ رپورٹ شدہ کوشش میں مختلف نہ تھا (2.85 بمقابلہ 3.26) مگر اُس نے کم ذہنی طلب (3.09 بمقابلہ 4.03) اور کم مایوسی (2.12 بمقابلہ 3.82) رپورٹ کی ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang وغیرہ (2026)]])۔
 
 Mayer کا کثیرالوسائط سیکھنے کا علمی نظریہ (CTML) وہی کام کرنے والی یادداشت کے مفروضے خود مواد پر لاگو کرتا ہے، اور اُس کی ہدایات غیر معمولی طور پر ٹھوس ہیں: سیکھنے والے صرف الفاظ کے بجائے الفاظ اور تصاویر سے بہتر سیکھتے ہیں، جب غیر ضروری مواد خارج ہو، جب سبق حصوں میں تقسیم ہو اور صارف کی رفتار سے چلے نہ کہ ایک مسلسل اکائی کے طور پر پیش ہو، جب متعلق الفاظ اور تصاویر قریب اور ایک ہی وقت میں آئیں، اور جب راوی کی آواز مکالماتی اور دوستانہ انسانی ہو نہ کہ رسمی یا مشین سے پیدا کردہ۔
+
+### توجہ: مسلسل ناپی جاتی، شاذ و نادر واضح کی جاتی
+
+علمی نظریے نے توجہ کو اپنے بنیادی عملوں میں رکھا اور پھر اصطلاح کو ڈھیلا چھوڑ دیا، اور تعلیم میں AI کا ادب اسی ڈھیلے پن کو آگے لے آیا۔ یہاں کے مطالعات میں یہ تین مختلف چیزوں کا نام ہے: نگاہ کہاں ہے، ذہن کام پر ٹھہرتا ہے یا نہیں، اور کام کتنی ضابطگی کی محنت مانگتا ہے۔ ہر ایک کی اپنی پیمائش ہے، اور انھیں گڈمڈ کرنا ہی وجہ ہے کہ درستگی کے اعداد مضامین کے درمیان بری طرح سفر کرتے ہیں۔
+
+ذہن کے بھٹکنے کی شناخت اسی ڈھیلے پن کی قیمت دکھاتی ہے۔ Bodonhelyi اور ساتھیوں نے 60 مطالعات کا جائزہ لیا، پھر 14 ڈیٹا سیٹ ایک ہی شخص سے آزاد پروٹوکول کے تحت دوبارہ چلائے: اوسط AUC 87.6% سے 59.1% پر گر گیا جب ماڈل کو نہ دیکھے گئے سیکھنے والوں پر جانچا گیا ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]])۔ ہر موڈالٹی اتفاق سے اوپر رہی اور کوئی بھی اسے زیادہ سے زیادہ صاف نہ کر سکی، جو کلاس رومز میں توجہ کو [[sensor-and-gaze-analytics|محسوس کرنے]] کی ایماندار موجودہ حالت ہے۔
+
+توجہ وہ نتیجہ بھی ہے جسے AI استعمال بگاڑنے کا الزام ہے، اور شواہد میکانزم کے لحاظ سے بٹتے ہیں۔ 530 کالج طلبہ میں، کم ڈیجیٹل توجہ ہٹاؤ کے ساتھ آنے والی حکمتِ عملیاں خود ضابطگی والی تھیں — ہدف مقرر کرنا، ماحول کی ترتیب، وقت کا انتظام — نہ کہ قوتِ ارادی ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]])۔ چھ سے سات سال کے تیرہ بچوں اور سولہ بڑوں نے اسکینر میں ChatGPT کے ساتھ وہی پانچ منٹ کی گفتگو کی؛ بڑوں نے فرنٹوپیرئیٹل (F(1,27) = 8.77, P = 0.006) اور سالینس شبکهوں (F(1,27) = 5.65, P = 0.025) میں مضبوط اندرونی رابطہ پذیری دکھائی، اور بچوں نے نہیں ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]])۔ یہ ایک کام میں ایک چھوٹا نشوونما کا فرق ہے، توجہ کی مدت پر کوئی فیصلہ نہیں۔
+
+عمل کے لیے یہ فرق اہم ہے: جو اوزار ”توجہ“ کی اطلاع دیتا ہے وہ عموماً نگاہ یا کام سے ہٹے ہونے کی درجہ بندی بتا رہا ہوتا ہے، اور ان میں سے کوئی بھی یہ دعویٰ نہیں دیتا کہ سیکھنے والا مشغول ہے یا سیکھ رہا ہے۔ نتیجے کے پہلو کے لیے [[student-engagement|طلبہ کی شمولیت]] دیکھیں۔
 
 ### علمی نظریہ بمقابلہ رویہ پرستی اور تعمیریت
 

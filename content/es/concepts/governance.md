@@ -1,7 +1,7 @@
 ---
 title: Gobernanza de la IA
 created: "2026-09-25T04:32:03-04:00"
-updated: "2026-12-08T09:45:00-05:00"
+updated: "2026-12-10T17:52:14-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -54,7 +54,7 @@ ai_assist:
     date: "2026-12-07"
     agent: hermes-agent
 translation_of: concepts/governance
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -192,6 +192,10 @@ La encuesta del IESALC de la UNESCO a 200 instituciones de educación superior d
 ## Evidencia reciente
 
 Un marco conceptual de 2026 redefine la gobernanza de datos en la evaluación como infraestructura de decisión —estructuras, políticas, roles, derechos de decisión y rendición de cuentas— y no como una función de cumplimiento informático. Distingue las familias de IA predictiva, de calificación automatizada y generativa, y aplica después cinco prácticas: claridad de propósito, participación de los actores implicados, transparencia y documentación, proporcionalidad y evaluación de riesgos, y revisión continua. El marco se propone y no se pilota, pero convierte los principios éticos en preguntas que una institución puede plantear a un uso propuesto. Véase [[thompson-ethics-ai-assessment-data-governance-2026]].
+
+- **La brecha de traducción, medida.** En Letonia, 97 de 116 personas encuestadas (83,6%) habían usado IA generativa para preparar materiales de estudio, mientras que 44 (37,9%) no sabían si existía una política institucional, 46 (39,7%) declararon que no había una herramienta provista por la institución y solo cinco (4,3%) informaron de orientación detallada sobre qué herramientas estaban permitidas ([[cunska-regulatory-institutional-ai-integration-2026|Cunska, Java y Jurāne-Brēmane, 2026]]). La secuencia de cuatro pasos de los autores —revisión institucional, gobernanza de herramientas sensible al riesgo, enseñanza y mentoría, y monitoreo y evaluación— trata el Reglamento Europeo de IA y la legislación nacional como obligaciones que deben convertirse en responsabilidades nombradas y no como texto que se hace circular.
+
+- **Los estudios de caso de proveedores revelan poco de la capa de implementación responsable.** En 78 casos de implementación de IA generativa educativa publicados por OpenAI, Anthropic, Microsoft y Google Cloud, la evaluación de impacto apareció en el 56 por ciento y el diseño centrado en las personas usuarias en el 54 por ciento, pero la mitigación de sesgos apareció solo en dos casos y nunca con evidencia sólida ([[gamachchi-genai-implementation-success-factors-2026|Gamachchi et al., 2026]]). Son historias de éxito escritas por los proveedores, así que la asimetría describe lo que los proveedores eligen documentar; para una revisión de adquisiciones, un caso que informa una ganancia de aprendizaje puede seguir callado sobre la evaluación de sesgos, la privacidad y la capacidad organizativa que un despliegue necesita para durar.
 
 ## Concepciones erróneas
 

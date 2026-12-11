@@ -1,7 +1,7 @@
 ---
 title: "Insegnamento"
 created: "2026-10-14T22:34:00-04:00"
-updated: "2026-11-29T13:26:08-05:00"
+updated: "2026-12-10T19:24:23-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-11-30T16:45:42-05:00"
+source_updated: "2026-12-08T02:36:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ La metafora dominante nella base di conoscenza è l'*orchestrazione*: i docenti 
 
 Il direttore d'orchestra è la figura più accurata del solista. [[chen-future-faculty-development-ai-2027|Chen et al. (2026)]] descrivono un docente che coordina competenze anziché fornirle tutte, poiché in un grande corso multi-sezione uno o due colleghi possono riprogettare compiti e [[rubrics|rubriche]] mentre altri si occupano di architettura dell'apprendimento, valutazione degli strumenti o raccolta di evidenze. La loro distribuzione ha un pavimento: ogni membro del team conserva una competenza tecnica ed etica di base, quindi il ruolo è diretto, non esternalizzato.
 
+Il ruolo di procura è talvolta letterale. In 19 classi elementari brasiliane, gli studenti tenevano carta e penna mentre l'insegnante fotografava il loro lavoro per un sistema di IA, e il guadagno di apprendimento risaliva a una singola sessione di formazione anziché al sistema ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al., 2026]]).
+
 ### Ruoli docenti in evoluzione e critici
 
 Lavori recenti espandono la metafora dell'orchestrazione in concettualizzazioni di ruolo più ricche:
@@ -123,13 +125,19 @@ Lavori recenti espandono la metafora dell'orchestrazione in concettualizzazioni 
 - **Il ripristino dell'identità passa attraverso il lavoro relazionale — e il suo costo ricade sulle istituzioni.** Cheeseman, Ndorley e Cai propongono che gli educatori sotto pressione dell'IA rinegozino l'umano intensificando il tutoraggio e la modellizzazione della fatica intellettuale, e che questo sia sostenibile solo dove organico, carico di lavoro e criteri di promozione riconoscono il lavoro relazionale ([[cheeseman-human-in-the-loop-humanness-higher-ed-2026|Cheeseman et al. (2026)]]).
 - **Traduttore della governance in condizioni di classe.** [[socorro-philosophical-leadership-ai-2026|Socorro Márquez, Reyes Ortiz e Torrez Meruvia (2026)]] sintetizzano 137 fonti in un ruolo di *leadership filosofica* con tre fasi: giudizio etico prima dell'uso, guida pedagogica durante, e traduzione delle politiche. Qui il docente converte gli orientamenti sovranazionali — privacy, trasparenza, accountability — in condizioni di prompt, condizioni di valutazione e rifiuti che gli studenti possono vedere applicati. L'esempio pratico della revisione tiene le informazioni personali identificabili fuori dai prompt e rende la modellizzazione esplicita anziché annunciata. Il ruolo è argomentato, non misurato: la revisione non riporta alcun test se la leadership filosofica cambi la pratica.
 
+- **Leadership dei colleghi, non solo orchestrazione dell'attività di classe.** Uno studio di sviluppo di scala del 2026 definisce la leadership in IA dei docenti universitari come influenza professionale su come studenti, colleghi, team accademici e istituzioni comprendono, adottano e governano l'IA, e ne valida quattro domini: direzione strategica, guida della pratica accademica, sviluppo delle capacità e governance responsabile ([[xie-teacher-ai-leadership-scale-2026|Xie, Phumpatrakom e Lu, 2026]]). La scala di 30 item si adattava a un modello a quattro fattori correlati in un campione di conferma separato e mostrava invarianza stretta di genere, ma tutti gli item sono autodichiarazioni di pratica percepita e nessun criterio esterno è stato somministrato. La distinzione conta per il ruolo: un docente può orchestrare bene l'IA in una classe e avere comunque poca influenza sulla pratica valutativa dei colleghi o sulle regole istituzionali di divulgazione.
+
 La sostituzione è rifiutata da ogni gruppo interrogato, e ciò che viene considerato delegabile è ristretto. Su 20 partecipanti tratti da educatori, studenti e sviluppatori educativi, la tecnologia è stata inquadrata come assistenza anziché sostituzione: l'unica parte del ruolo che i partecipanti cederebbero è la trasmissione di informazioni, mentre il giudizio, la diagnosi e la responsabilità erano descritti come in espansione anziché in contrazione ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). La tensione in quel resoconto è interna ad esso: gli stessi partecipanti descrivevano il ruolo come in crescita e come più difficile da delimitare, il che non si addice né alla storia della sostituzione né a una semplice storia di potenziamento.
 
 Due anni di monitoraggio di 74 docenti di [[k-12|scuola media]] in una comunità di apprendimento professionale focalizzata sull'IA delimitano fin dove arriva lo spostamento del ruolo: 67 non avevano integrato l'IA alla prima intervista, e alla terza 39 la usavano ancora solo per automatizzare compiti routinari contro 35 che lavoravano ad alta qualità. Ciò che si è eroso è stato il giudizio e la relazione che lo circonda. L'82% ha dichiarato che l'output dell'IA ha sovrascritto o messo in discussione il proprio giudizio professionale, e l'82% ha descritto studenti che chiedono prima all'IA e il docente che diventa la riserva — una retrocessione riportata da volontari in una comunità focalizzata sull'IA, non da un campione che resiste ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
 
+- **I docenti non arrivano con una sola posizione:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook e Han (2027)]] hanno intervistato 30 docenti di un'università australiana e hanno trovato che i loro orientamenti si dividevano all'incirca due a uno verso usi della GenAI nella valutazione centrati sul docente: metterla al sicuro dall'abuso, risparmiare tempo di preparazione o evitarla. Un consiglio di adozione che presuppone un'unica posizione disponibile si rivolge a circa un terzo della platea.
+
 Questi ruoli collegano il lavoro docente alla [[distributed-cognition|cognizione distribuita]], all'[[situated-learning|apprendimento situato]], all'[[embodied-learning|apprendimento incarnato]] e alla [[critical-pedagogy|pedagogia critica]], e rifigurano il docente come progettista e guida etica dell'apprendimento [[sociocultural-learning|mediato dall'IA]] anziché come mero utilizzatore.
 
 - **Le decisioni supportate dall'IA si addensano dove sono disponibili dati comportamentali.** [[ai-supported-lecturer-decision-making-2026|Köroğlu et al. (2026)]] hanno esaminato 27 studi empirici (2016–2025) e hanno identificato otto tipi di decisione dei docenti, rilevando che il supporto dell'IA si concentrava sulle decisioni didattiche, di [[feedback]] e di [[assessment|valutazione]], mentre le decisioni curricolari, sull'ambiente di apprendimento, emotive, etiche e amministrative erano raramente supportate. Le dashboard di [[learning-analytics|learning analytics]] erano il sistema più comune, che trasformava dati testuali e di log in indicatori comportamentali di performance e coinvolgimento; i dati [[multimodal|multimodali]] e basati sull'interazione, i sistemi agentivi e gli esiti cognitivi, metacognitivi, [[motivation|motivazionali]] e affettivi erano tutti comparativamente rari nel corpus esaminato. La lettura pratica per i docenti è che lo spazio decisionale che uno strumento di IA apre è delimitato dai dati che visualizza, per cui la selezione dello strumento è anche una scelta su quali decisioni didattiche vengono sostenute.
+
+Una diagnostica può essere costruita prevedendo che il docente ribatta: ETQ-AI abbina ciascuno dei suoi 50 item sulle idee erronee a uno strato dialogico che porta evidenza meta-analitica, così è il giudizio del docente, non il verdetto dell'IA, a dirimere l'item ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
 
 ## Come i docenti dovrebbero adattare le proprie pratiche didattiche all'IA
 
@@ -147,7 +155,7 @@ L'evidenza della base di conoscenza converge su un insieme di adattamenti concre
 
 **Pianificare per il mezzo di erogazione.** L'adattamento non è neutro rispetto al mezzo: l'[[online-teaching-and-learning|insegnamento online]] con l'IA moltiplica sia le opportunità ([[personalized-learning|personalizzazione]] scalabile, supporto sempre attivo) sia i rischi (integrità, trasferimento all'esterno). Progettare l'involucro dell'IA in modo altrettanto deliberato online che in presenza.([[lopez-pernas-llm-appropriate-student-support-2026|López-Pernas, 2026]])
 
-**Rispondere al thread, non a ogni post.** La presenza visibile è stata il fattore esterno che gli studenti hanno accreditato di più in quattro focus group con 26 studenti universitari STEM, e il pattern che descrivevano era un docente che spinge la discussione, chiede agli studenti di rispondersi a vicenda, poi risponde più avanti nella settimana ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner e Nugent, 2026]]). Una presenza limitata a livello di thread bastava; rispondere a ogni post non era ciò che guadagnava il credito.
+**Rispondere al thread, non a ogni post.** La presenza visibile è stata il fattore esterno che gli studenti hanno accreditato di più in quattro focus group con 26 [[undergraduate-education|studenti universitari]] STEM, e il pattern che descrivevano era un docente che spinge la discussione, chiede agli studenti di rispondersi a vicenda, poi risponde più avanti nella settimana ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner e Nugent, 2026]]). Una presenza limitata a livello di thread bastava; rispondere a ogni post non era ciò che guadagnava il credito.
 
 **Decidere che cosa automatizzare e che cosa tenere umano.** Un framework per l'insegnamento online mediato dall'IA tratta la presenza sociale come un criterio di progettazione anziché un esito: tre rischi — l'automazione dei compiti che spiazza il coinvolgimento, la diminuzione dell'empatia e una deriva verso decisioni guidate dall'efficienza — si rafforzano a vicenda, e un ciclo di cinque passi valuta–identifica–adatta–sperimenta–raffina lo trasforma in una routine. La responsabilità aggiunta del docente è giudicare quale lavoro relazionale uno strumento può assumere e quale richiede una persona ([[dyer-social-presence-literacy-ai-2026|Dyer et al., 2026]]).
 

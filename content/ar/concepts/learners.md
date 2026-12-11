@@ -11,8 +11,8 @@ audience: [learners, instructors, researchers]
 connected_faqs: [how-ai-impacts-students, does-ai-help-students-learn, reducing-over-reliance, study-with-ai]
 confidence: high
 translation_of: concepts/learners
-source_updated: "2026-11-14T08:32:58-05:00"
-updated: "2026-11-22T16:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T21:23:23-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:

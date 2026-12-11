@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 멀티모달 AI
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -71,6 +71,8 @@ LLM 기반 튜터가 의미가 그래프, 힘의 도표, 개요도, 또는 표�
 - **교육과정에 충실한 도해 의존 수학에서 천장은 낮으며, 거부가 보정된 대안입니다.** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau & Heffernan (2025)]]은 도해가 과제 결정적 제약을 담은 이미지 필수 [[math-education|중학교]] 문항 376개로 여섯 멀티모달 모델을 평가했습니다. 이미지와 함께 추론 모델 o4-mini는 57.7%, o3는 52.4%를 풀었고 비추론 계열은 34.0%-42.6%였습니다. 도해를 제거하자 모델들은 95.4%-98.9%의 실행에서 추측하는 대신 거부했으며, 튜터는 이 거부 패턴을 학습자 오류가 아니라 맥락 누락 신호로 다룰 수 있습니다.
 
 실천적인 설계 함의는 멀티모달 튜터링에서의 **시각 접지 점검 지점**입니다. 시스템이 해답을 시도하기 전에 자신이 보는 것을 묘사하는 의도적인 단계로, 학생이나 인간 감독자가 지각 오류를 교정할 기회를 줍니다.([[syal-multimodal-dialogue-stem-2026|Syal et al., 2026]])
+
+- **사진은 렌더링된 도형보다 더 가혹한 시험입니다.** 학생들이 직접 촬영하고 깔끔한 디지털 사본과 함께 제출한 100개의 숙제 문제에서, 15개 프런티어 모델은 정확도에서 21.0에서 60.0퍼센타지 포인트(평균 33.9)를 잃었고, 감사된 짝 실패의 87.8퍼센트는 지각적이었습니다 — 글리프를 잘못 읽거나, 공간 관계를 뒤집거나, 연필 자국을 인쇄물로 받아들인 경우입니다([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]]는 하나의 사전 제약을 더합니다. 방정식, 그래프, 단위가 보고서에 나타났음에도 처리된 문서에서는 전혀 검색되지 않을 수 있기에, 교수와의 의견 불일치는 추론의 실패가 아니라 추출의 실패일 수 있습니다. 이것이 제출 형식을 평가 설계의 일부로 만듭니다.
 

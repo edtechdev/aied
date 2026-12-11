@@ -1,14 +1,14 @@
 ---
 title: ニューロダイバーシティ
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:04:24-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
 audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_of: concepts/neurodiversity
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -53,6 +53,8 @@ AI時代において、この捉え方はスローガンではなく設計上の
 - **初等教育の教室でも、同じ集中が見られる。** ニューロインクルーシブな初等教育の教室のための EdTech に関するスコーピングレビュー（3,340 件の記録をスクリーニングし、93 件の研究）は、証拠が自閉症の学習者と個別化された学業的・認知的支援に集中し、社会的・コミュニケーション的・仲間との相互作用の成果が軽視され、教育的価値が教室の利用者ではなく主に研究者によって検証されていることを見出しました（[[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre（2026）]]）。
 
 [[dabaghi-ai-dyslexia-education-review-2026|ディスレクシアのためのAIに関する学際的レビュー（Dabaghi, D'Urso and Sciarrone, 2026）]]は、2018–2024年にわたる72件の研究を扱い、AIが検出、支援、[[personalized-learning|パーソナライゼーション]]のために用いられていることを見出しており、それらの潮流は統合されるのではなく並行して進化し、この分野は統合された教育理論よりも技術的な機会によって推進されていると述べています。その検出に関する研究（[[sensor-and-gaze-analytics|EEG]]、視線追跡、[[machine-learning|機械学習]]モデル）は早期介入における診断的な可能性を示していますが、しばしば専門的な装置と統制された条件を必要とし、それが通常の教室での利用を制限しています。この潮流全体が繰り返し失敗している実践的なテストとは、支援は学生が実際に受講している科目に埋め込まれていなければならないということです。
+
+一次研究が、事後の調査ではなく利用そのものを観察している。[[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff、Dommett、Compton（2027）]]は、神経多様性のある学生12人と神経定型の学生12人の計24人に、Microsoft Copilotで資料を要約させ、自分のセッションのリプレイを語らせた。両群とも要約し、出典を示し、言い換え、確認したが、その理由は異なっていた。神経多様性のある参加者は自分の情報処理上のニーズを挙げ、エネルギーを節約し実行機能の要求を管理するために道具を用い、学業のための足場かけと描写し、なかには相互作用を人間化する者もいた。一方、神経定型の参加者の語りは速さと便利さに終始した。
 
 ## 教室における自閉症とADHD
 
@@ -86,6 +88,8 @@ AI時代において、この捉え方はスローガンではなく設計上の
 - **この分野自身のレビュアーがそれを技術駆動的であると記述している**ため、介入の証拠は、設計上の指針が最も強いところと正確に薄くなっています。
 
 - **生成的AIの利用について、比較研究が存在する。** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al.（2026）]]は、神経発達症のあるなしを問わず477人の日本の大学生・大学院生を調査し、週次の利用、自己評価のスキル、知覚された利益、支援の必要性のいずれにおいても両群間に有意な差がないことを見出しました。音声と画像の相互作用のみがDD群でやや高かったため、上記の単一集団のギャップに対し、今や直接的な比較研究が一つ存在します。
+
+**教育の構えそのものが設計の対象になりうる。** 21人の若年成人（知的・発達障害のある10人を含む）を対象とした小規模なユーザー研究では、NDの参加者がLLM搭載ロボットを教えられるパートナーとして扱い、NTの参加者よりも多くのフィードバックと環境に関する指示を与えた（[[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]）。研究は教室ではなく模擬的な家庭で行われたが、神経多様性のある学習者にとっては、課題の支援だけでなく主体性も設計要件に含めるべきであることを示唆する。
 
 ## つながり
 

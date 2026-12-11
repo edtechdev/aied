@@ -10,7 +10,7 @@ audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 contributors: [editor]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
 created: "2026-12-02T01:55:16-05:00"
-updated: "2026-12-02T01:55:16-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -59,7 +59,7 @@ updated: "2026-12-02T01:55:16-05:00"
 
 ## จุดที่กลุ่มนี้ยังบาง
 
-**จิตวิทยา: ถูกสุ่มตัวอย่างบ่อยกว่าถูกศึกษา** สาขานี้มีหน้าของตนเองแล้ว คือ [[psychology-education|การศึกษาจิตวิทยา]] เพราะมันมีหลักฐานระดับรายวิชามากกว่าส่วนที่เหลือของกลุ่มรวมกัน สิ่งที่ตามมาคือสรุปในระดับกลุ่มและเหตุผลที่มันมีอยู่ หลักฐานทางจิตวิทยาส่วนใหญ่มาจากงานศึกษาที่รับนักศึกษาจิตวิทยาเป็นผู้เข้าร่วมที่หาได้สะดวก มากกว่าที่จะตรวจสอบหลักสูตรจิตวิทยา ข้อยกเว้นสี่เรื่องมองที่ตัวรายวิชา [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond และ Nicholls]] แทนที่การประเมินโดยเพื่อนในรายวิชาจิตวิทยาปีสอง "Media Assignment" ด้วย ChatGPT ในงานที่เปลี่ยนบทความตีพิมพ์ให้เป็นข่าวประชาสัมพันธ์และวิดีโอ [[ai-tutor-statistical-programming-adoption-2026|Préau และคณะ]] ใช้งาน "R-Tutor" ตลอดรายวิชาการเขียนโปรแกรม R หนึ่งภาคการศึกษาสำหรับนักศึกษาปริญญาตรีจิตวิทยาที่ Tübingen โดยลงทะเบียนล่วงหน้าและเก็บข้อมูลระยะยาว
+**จิตวิทยา: ถูกสุ่มตัวอย่างบ่อยกว่าถูกศึกษา** สาขานี้มีหน้าของตนเองแล้ว คือ [[psychology-education|การศึกษาจิตวิทยา]] เพราะมันมีหลักฐานระดับรายวิชามากกว่าส่วนที่เหลือของกลุ่มรวมกัน สิ่งที่ตามมาคือสรุปในระดับกลุ่มและเหตุผลที่มันมีอยู่ หลักฐานทางจิตวิทยาส่วนใหญ่มาจากงานศึกษาที่รับนักศึกษาจิตวิทยาเป็นผู้เข้าร่วมที่หาได้สะดวก มากกว่าที่จะตรวจสอบหลักสูตรจิตวิทยา ข้อยกเว้นสี่เรื่องมองที่ตัวรายวิชา [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond และ Nicholls]] แทนที่การประเมินโดยเพื่อนในรายวิชาจิตวิทยาปีสอง "Media Assignment" ด้วย ChatGPT ในงานที่เปลี่ยนบทความตีพิมพ์ให้เป็นข่าวประชาสัมพันธ์และวิดีโอ [[ai-tutor-statistical-programming-adoption-2026|Préau และคณะ]] ใช้งาน "R-Tutor" ตลอดรายวิชาการเขียนโปรแกรม R หนึ่งภาคการศึกษาสำหรับ[[undergraduate-education|นักศึกษาปริญญาตรี]]จิตวิทยาที่ Tübingen โดยลงทะเบียนล่วงหน้าและเก็บข้อมูลระยะยาว
 
 อีกสองเรื่องทดสอบว่านักศึกษาจิตวิทยารู้อะไรและตัดสินอย่างไร [[mental-health-literacy-students-llms-2026|Richter และคณะ]] นำข้อความเกี่ยวกับสุขภาพจิต 30 ข้อไปให้นักศึกษาจิตวิทยา 150 คน และให้ LLM สี่ตัว โดยแต่ละตัวรัน 80 รอบ [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed และคณะ]] ทดสอบว่าการรู้เท่าทันเอไอทำนายการตัดสินเชิงจริยธรรมที่นำไปใช้ได้หรือไม่ในนักศึกษาปริญญาตรี 531 คน โดยใช้เรื่องสมมติหกเรื่อง
 

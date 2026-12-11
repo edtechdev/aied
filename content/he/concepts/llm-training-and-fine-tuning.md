@@ -1,7 +1,7 @@
 ---
 title: אימון וכיוונון עדין של מודלים לשוניים גדולים
 created: "2026-10-12T19:00:00-04:00"
-updated: "2026-11-23T10:00:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 connected_resources: [omniedu]
@@ -14,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [llm, ai-technologies, rag, prompt-engineering, reinforcement-learning, intelligent-tutoring, adaptive-learning, automated-assessment, automated-essay-scoring, ai-feedback-quality, educational-nlp, simulating-students, student-modeling, open-source, benchmark, assessment-validity, pedagogical-safety, ai-sycophancy, hallucination-risk, privacy, human-in-the-loop-ai, metacognition, scaffolding, ai-education]
-connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026]
+connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, tact-pedagogically-adaptive-esl-tutoring, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, jeon-isd-agent-bench-2026, wang-socratic-guides-heuristic-reinforcement-learning-2026, special-r1-rl-special-education, chung-personalized-ai-tutors-llm-reinforcement-learning-2026, lee-pedagogy-r1-pedagogical-large-reasoning-model-2025, omniedu-open-educational-foundation-models-2026, garrod-edu-qurating-educational-data-curation-2026, lora-finetuned-control-systems-course-qa-2026, aiawe-automated-writing-evaluation, llm-graders-computer-science-exams-2026, iks-instruct-dataset-indian-knowledge, llm-children-reading-story-generation, bert-discourse-english-teaching-2026, nuclear-diffusion-text-to-image-learning-2026, distilling-self-explaining-lm-learning-analytics-2026, llm-unlearning-math-privacy, reflection-level-classification-hungarian-essays-2026, multimodal-item-parameter-estimation-2026, know-when-to-trust-ai-scoring-reliability-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, customizing-ai-writing-pedagogy-systematic-review-2026, gpt-item-generation-l2-listening-2026, wraft-automated-writing-evaluation-argumentative-2026, educational-llm-alignment, yasar-llms-iterative-pedagogical-design-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, hazra-safetutors-pedagogical-safety-2026, reddig-maclellan-personalized-feedback-llm-2026, simulated-students-tutoring-dialogues-2026, inside-llm-student-simulator-reasoning-2026, history-aware-student-simulation, liang-k12-kgraph-curriculum-knowledge-graph-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -89,6 +89,7 @@ connected_articles: [singh-eduqwen-pedagogical-rl-2026, learnlm-improving-gemini
 - **אמינות הערכה, בזול.** מתאם LoRA יחיד, שאומן על כ- **3,900** דוגמות מוערכות משווקות, הביא חמישה מודלים פתוחים קטנים (4B–30B) לשוויון עם מלמד אנושי או לטובה ממנו בשני מבחני מדעי המחשב, וכמעט ביטל רגישות לפרסונה (סטייה ≤ 0.32 MAE) ([[llm-graders-computer-science-exams-2026|Habibullah, 2026]]). מתאם אחד, מערך נתונים אחד, כמה מודלי בסיס — זהו צורתה של פריסה מעשית.
 - **אוטומציה סלקטיבית.** סֵמך היה חיזוי אמין של שגיאת הניקוד (β = −0.602, p < .001). ניתוב 20% התשובות הפחות סומכות לבדיקה אנושית העלה מודל GPT-3.5 מכוון עדין מ-r = 0.781 ל**r = 0.822** (RMSE 0.5990 → 0.5544) תוך שקצץ את עבודת הניקוד הידני בכ- **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]). כיוונון עדין כאן אינו מחליף את האדם; הוא הופך את תשומת הלב של האדם לזמינה.
 - **מדידה של מבנים שהייתם מעבירים לניקוד ידני.** טרנספורמרים הונגרים מכוונים עדין (hubert-base-cc, PULI-BERT-Large) נמדדו כנגד תכונות TF-IDF והטמעות Qwen3 לניקוד [[reflection|כתיבה רפלקטיבית]] ב[[teacher-education|הכשרת מורים]] ([[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]), ומודל [[multimodal|רב-מודאלי]] מכוון עדין (המבוסס על Qwen3.5) הוצג כמשקם עקומות מאפייני פריט לפריטי אמרואה, כשהוא לומד את דפוסי התגובה המקודדים בעקומות 3PL ו-MCM במקום שיוגדרו לו ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]).
+- **אימון-חוסן מחזיר חלק מפער-הפריסה, ולא את כולו.** אימון-התיישרות-עצמית על תשובות-מאומתות של המודל עצמו ועל תצוגות-מושחתות-מלאכותית השיב 7.0 עד 9.0 נקודות מתוך פער-ממוצע של 33.9 נקודות בין תמונות-שיעורי-בית נקיות לצילומיהן, במחיר של 2 עד 3 נקודות דיוק בתמונות-נקיות ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al., 2026]]). אימון לעבר ההתפלגות שהמודל יפגוש בפועל שווה לעשות, אך התמורה מפורשת ולא חופשית.
 
 ## הסתגלות יעילה בפרמטרים בפועל
 

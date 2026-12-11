@@ -1,7 +1,7 @@
 ---
 title: Eğitimde Hikâye Anlatımı
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-11T00:05:11-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -44,13 +44,12 @@ Hikâye anlatımı, [[motivation|motivasyon]], [[student-engagement|öğrenci ka
 ## Hikâye anlatımı araştırmada nasıl görünür
 
 - **Robot aracılı hikâye anlatımı:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]], insana benzer etkileşimli bir dijital hikâye anlatım robotu kullanmakta olup kâğıt ve PowerPoint yöntemlerine kıyasla davranışsal ve bilişsel kavramada önemli kazanımlar sağladığını belirlemektedir; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]], öğretmenlerin [[curriculum-design|müfredat]] içeriğinden LLM destekli senaryo temelli hikâye anlatım etkinlikleri oluşturmasına olanak tanır.
-
 - **Kavrama kazanımlarının bir büyüklüğü var ve motivasyon bunu izlemedi.** MotiBo, davranışsal ve bilişsel kavramada kâğıt ve PowerPoint’in %27,06 ve %30,00 önünde bitirdi (her ikisi de p < 0,05), içsel motivasyon ise anlamlılığa ulaşmadan %20,21 arttı (p = 0,07). Kavrama hareket etti, motivasyon eşiğini aşamadı ve beş günlük yarı deneysel çalışma hiçbir öğrenme çıktısı ölçmedi ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
 - **Ortak yaratıcı anlatıda İnsan–Robot Etkileşimi:** [[icub-humanoid-storytelling-llm-hri-2025|iCub anlatı çalışması]], hikâyelerin insan–robot ortak yaratımını incelemekte olup bağlamsal olarak uygun etkileşim için üretici modelleri bütünleştirmektedir.
 - **Anlatı ve yaratıcılık:** Hikâye anlatımı, [[creativity|yaratıcılık]] ve [[language-learning|dil]] gelişimini destekler ve [[k-12]] ortamlarında motivasyon ile kavramayı güçlendirmek için kullanılır.
 - **YZ’ye karşı bir dengeleyici olarak dijital hikâye anlatımı:** [[generative-ai|Üretici YZ]] yükseldikçe dijital hikâye anlatımı, YZ’de bulunmayan duygusal, kültürel ve anlatısal kapasiteler için bir araç olarak yeniden çerçevelenmektedir. Sanat ve [[design-education|tasarım eğitimi]] için bir [[project-based-learning|proje temelli öğrenme]] modelinde öğrenciler, yerel kültürel mirası 92 dijital hikâye anlatım çalışması boyunca [[multimodal|çok kipli YZ]] anlatılara dönüştürmüş olup hikâye anlatımının YZ çağında insan yaratıcılığını nasıl sürdürdüğünü göstermiştir.
-
 - **Üretilen anlatıyı üretmek kolay, tutarlı tutmak zordur.** 22 STEM öğrencisiyle, YZ üretimi etkileşimli kurgu anlatı netliği (Ort. = 4,11) ve uzunluk (Ort. = 4,14) bakımından iyi puan aldı, ancak kavrama nötr orta noktada kaldı (Ort. = 3,08) ve hikâye içeriği tutarlılığı en zayıftı (Ort. = 2,92) ([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). Ortak yaratım, bu zayıflığı hikâyenin işini yapması gereken katmanda devralır.
+- **Birlikte yaratımın bedeli yazarlığa değil yapıya düşer.** İki dört günlük atölyede 8–14 yaş arası 19 çocuk bir öneri düğmesiyle (10) ya da sabit istemlerle (9) yazdı. Öneri grubu kabul ettiğinin %73’ünü değiştirdi, ortam ayrıntılarını %78 oranında kabul ederken olay örgüsü dönüşlerini yalnızca %48’inde kabul etti ve [[agency|sahiplik]] bildirimi 75,56’ya karşı 72,00 oldu. Yine de hikâyeleri anlatısallıkta 70,22’ye karşı 55,00 puan aldı; bu bir kohort karşılaştırmasında betimleyici bir farktır. Cümle düzeyinde yazarlık ayakta kaldı; hikâyeyi taşıyan yapı kalmadı ([[han-ai-story-suggestions-childrens-writing-2026|Han ve ark., 2026]]).
 
 - **Hikâye, yalnızca çıktının varış noktası değil, değerlendirme çerçevesidir.** Türkiye’de bir anaokulunda 22 çocuk, her görüntü istemini kendisi yazan bir öğretmenle birlikte resim kitapları hazırladı. Üretilen görüntülere ilişkin yargıları hikâyeyle uyumlulukla ilgiliydi — sınıfın dört adaydan hangisini saklayacağı, “bir pilot gibi” ekstra bir nesnenin yerinde olup olmadığı, istenen bir çiçeğin eksikliği yüzünden bir görüntünün çirkin olup olmadığı — ve bunlar “gözlüklü bir kelebek olamaz” gibi olasılık yargılarıyla yan yana konulmuştu ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca ve Yigit-Gencten, 2026]]). Hikâye anlatımı sınıfa, çıktıları özellik temelli olarak inceleme nedeni verdi ve öğrencilerin aracı hakkındaki akıl yürütmelerini görünür kılan şey buydu.
 

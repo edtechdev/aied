@@ -1,7 +1,7 @@
 ---
 title: 교육 AI 정책
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:40:55-05:00"
 type: concept
 foundations: [academic-integrity, educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [governance, regulation]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, regulation, governance, educational-development, equity-in-ai-education, higher-ed, k-12, academic-integrity, ethics, teacher-ai-competency, framing-ai-use-for-students, summative-assessment, chemistry-education, biology-education, stakeholders, student-support-and-success]
-connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026, yarwood-assessment-policy-power-cda-2026]
+connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, hashem-cheating-habitus-ai-governance-discourse-2026, gillette-partnership-ethics-genai-higher-education-2026, generative-ai-governance-education-scoping-review-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, gai-advocacy-practice-art-education-2026, nash-preservice-teachers-classroom-ai-policies-2026, human-in-the-loop-ai-scoring-national-assessment-2026, mccorkle-aligned-genai-course-policy-2025, chirikov-regulate-ai-syllabi-2026, chirikov-ai-grade-inflation-2026, crompton-governing-genai-higher-ed-delphi-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, wright-transcription-not-generation-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, institutional-ai-policy-health-informatics-2026, credential-cognitive-stewardship-ai-assessment, adarkwah-genai-unesco-policy-2026, genai-policies-higher-ed-computing, institutional-change-framework-ai, ai-assessment-scale-reform, stanford-evidence-base-ai-k12-2026, ai-uk-higher-education-policy-2026, policy-deficit-ai-sel-2026, agarwal-ethical-values-norms-aied-2026, perrotta-zero-shot-governance-2026, el-salvador-ai-tutoring-selection-claim-2026, watson-rainie-ai-challenge-faculty-survey-2026, li-genai-assessment-language-equity-2026, humble-prompt-injection-ai-grading-red-team-2026, coates-governing-academic-integrity-indicators-2025, genai-use-changing-institutional-policy-physics-2026, genai-pisa-decline-countries-2026, williamson-experimental-futuring-ai-prototyping-governance-2026, pandey-davies-he-governance-administrative-ai-2026, chan-ai-policy-gap-2026, jiang-faculty-development-japan-2027, making-ai-work-for-students-ofs-2026, yarwood-assessment-policy-power-cda-2026, psaroudaki-european-ai-policy-greek-higher-ed-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -60,10 +60,15 @@ Hashem의 실천적 결론은 정책 이행에서 정책 실행(policy enactment
 - **정부 정책:** [[ai-lifelong-learning-policy|평생학습 정책]]은 국가 및 지역 수준의 규제적 접근을 검토합니다. 정부 정책 결정에서 AI에 대한 비판적이고 인프라 수준의 관점은 [[perrotta-zero-shot-governance-2026|Perrotta(2026)]]이며, 그의 영국 Redbox 공무원 [[llm|대규모 언어 모델]] 프로토타입 분석은 일반 목적 AI가 어떻게 "제로샷 거버넌스" — 결정에 개입하는 영역 불문의 기반 모형, 얇은 [[discipline-specific-aied|영역 특정]] [[scaffolding|비계]]로 싸인 — 를 통해 정책의 전문가 도구 상자에 들어서는지를 보여 줍니다.
 - **[[k-12]] 정책:** [[stanford-evidence-base-ai-k12-2026|스탠퍼드의 증거 검토]]는 2026년 3월 저장소 논문 818편과 강한 인과 연구 20편에서 2026년 11월 갱신의 논문 1,686편과 인과 연구 52편으로 성장했으며, K-12 AI 정책에 정보를 제공합니다.
 - **평가 정책:** [[ai-assessment-scale-reform|평가 개혁 정책]]과 [[authentic-assessment|실제적 평가]] 체계는 [[academic-integrity|AI가 가능하게 한 부정행위]]에 대한 정책 수준의 대응을 나타냅니다. 총괄 평가 형식의 선택 — 구두, 감독, 폐쇄책 — 은 그 자체로 평가 정책의 결정입니다([[summative-assessment|총괄평가]] 참조).
+- 캐나다의 U15 연구 대학들은 일반 지침이 아니라 표준 도구를 통해 강좌 수준의 결정을 위임했습니다. 2025년 1월에 15개 기관 모두에서 수집한 정책 문서 60건에서, 퀸스, 달하우지, 오타와, 토론토, 맥길은 같은 세 가지 입장 — 인용과 함께 허용, 특정 과제에 인용과 함께 허용, 허용하지 않음 — 을 제시했으며, 퀸스는 교수자에게 강의계획서에 어느 것이 적용되는지 밝히라고 요청했습니다. 서스캐처원은 생성형 AI 사용이 학습 성과의 일부로 요구되는 네 번째 입장을 더했습니다. 기관 간에 달라지는 것은 누가 결정하는지가 아니라 공개 정책이 어떤 입장을 제공하는지입니다([[acharya-genai-policy-canadian-universities-professors-2025|Acharya 외, 2025]]).
 
 ### 정책 성숙도 격차
 
-지식베이스는 기관의 AI 정책이 [[genai-policies-higher-ed-computing|실제 AI 사용을 뒤따른다]]고 기록합니다. [[educational-development|교육 개발]] 프로그램, [[teacher-ai-competency|교수자의 AI 역량]] 체계, [[regulation|교육에서의 AI 규제]]은 모두 일관된 정책 기초를 요구합니다. 대규모 현장 증거 [[stromberg-generative-ai-learning-penalty-secondary-2026|(Strömberg, Lei, & Wu 2026)]]는 숙제 위탁으로부터의 학습 손실이 대체로 눈에 띄지 않는다는 것을 보여 줍니다. 개별 교과 교사와 학생이 드물게 그 하락을 AI 사용에 연결하기 때문이며 — 이는 증거에 기반한 정책(예: 폐쇄책 평가에 가중치를 두고, 학생에게 장기적 비용을 알리고, 출력이 아니라 입력을 모니터링하는 것)이 다룰 수 있는 격차입니다. 네 국가 36개 대학의 생성형 AI 정책 36건에 대한 측면 기반 [[affective-computing|감정 분석]]은 교수 진술이 긍정적으로, 생성형 AI와 윤리 진술이 부정적으로 프레이밍되었으며 국가 효과는 유의미하지 않음을 발견했습니다. 프레이밍은 국가 체계가 아니라 정책 차원을 따릅니다([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
+지식베이스는 기관의 AI 정책이 [[genai-policies-higher-ed-computing|실제 AI 사용을 뒤따른다]]고 기록합니다.
+
+교직원 수준의 증거는 같은 순서를 보여 줍니다. 그리스 대학 교직원 208명 가운데 대부분은 이미 교수나 평가를 바꾸었지만, 책임 있는 AI 사용에서 학생을 안내할 준비가 되었다고 느낀 이는 적었고 기관 정책에 대한 인식도 제한적이었습니다([[psaroudaki-european-ai-policy-greek-higher-ed-2026|Psaroudaki & Fragopoulou, 2026]]).
+
+[[educational-development|교육 개발]] 프로그램, [[teacher-ai-competency|교수자의 AI 역량]] 체계, [[regulation|교육에서의 AI 규제]]은 모두 일관된 정책 기초를 요구합니다. 대규모 현장 증거 [[stromberg-generative-ai-learning-penalty-secondary-2026|(Strömberg, Lei, & Wu 2026)]]는 숙제 위탁으로부터의 학습 손실이 대체로 눈에 띄지 않는다는 것을 보여 줍니다. 개별 교과 교사와 학생이 드물게 그 하락을 AI 사용에 연결하기 때문이며 — 이는 증거에 기반한 정책(예: 폐쇄책 평가에 가중치를 두고, 학생에게 장기적 비용을 알리고, 출력이 아니라 입력을 모니터링하는 것)이 다룰 수 있는 격차입니다. 네 국가 36개 대학의 생성형 AI 정책 36건에 대한 측면 기반 [[affective-computing|감정 분석]]은 교수 진술이 긍정적으로, 생성형 AI와 윤리 진술이 부정적으로 프레이밍되었으며 국가 효과는 유의미하지 않음을 발견했습니다. 프레이밍은 국가 체계가 아니라 정책 차원을 따릅니다([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 
 그 불일치는 그것을 집행하는 사람들에게 학술적 문제가 아닙니다. 시간제 학자 열다섯 명은 학생들이 단위마다 다른 규칙을 준수할 수 없으며, 더 명확한 지침 없이는 유행 정도조차 추정할 수 없다고 보고했습니다([[sessional-academics-contract-cheating-digital-misconduct-2026|Andriamora & Andriamora, 2026]]).
 
@@ -74,6 +79,8 @@ Hashem의 실천적 결론은 정책 이행에서 정책 실행(policy enactment
 **자문 문서가 구속력 있는 정책을 압도합니다.** 한 전문직 분야의 모든 공인 프로그램에 대한 인구 조사는 그 성숙도 격차가 시기의 문제일 뿐만 아니라 형태의 문제이기도 하다는 것을 보여 줍니다. [[institutional-ai-policy-health-informatics-2026|Eldredge 외(2026)]]는 미국의 CAHIIM 공인 건강정보학 및 건강정보관리 석사 프로그램 48곳 전체에서 AI 정책과 지침 문서를 수집하여, 40곳(83%)은 공개적으로 이용 가능한 AI 관련 문서가 하나 이상 있었지만 8곳은 없었으며, 그 문서들은 집행 가능한 규칙이 아니라 대체로 지침이었다는 것을 발견했습니다. 지침서 21건(53%) 대 형식적 정책 7건(18%). 그 내용은 학문적 정직성과 허용되는 사용을 중심으로 했으며, 프라이버시·지적 재산·규제적 개념(HIPAA, FERPA, 연구 준수)은 훨씬 드물게 나타났고, 주제 모형화도 같은 학생 행동 강조를 돌려주었습니다. 문서 유형도 의도된 독자도 전달 방식에 따라 달라지지 않았습니다(Fisher's exact P = .85와 P = .71). 저자들은 이것을 학술 프로그램 정책이 교육과정 설계와 인력 역량 개발과 구별되는 활동이라는 증거로 읽으며, 인증 기관이 학문적 정직성·데이터 윤리·공평한 접근을 통합하는 AI 정책 체계를 제공함으로써 그 결과 생기는 편차를 줄일 수 있다고 주장합니다.
 
 **법적 형식은 법적 언어보다 드뭅니다.** 160개 문서의 범위 검토에서 법적 효력을 지닌 도구는 2.5%였고 57.5%는 지침이나 툴킷이었으며, 법적 통제를 언급한 131개 문서 가운데 그 자체가 법적 도구인 것은 3개뿐이었습니다([[generative-ai-governance-education-scoping-review-2026|Elmahjub et al. (2026)]]).
+
+구속력 있는 형식과 구체적인 내용은 별개의 속성입니다. 독일, 오스트리아, 스위스의 주립 대학 95곳에서 나온 기관 전반의 AI 정책 73건을 코딩하면서, Egloffstein과 Heil은 규제적 성격과 구체성을 독립적인 축으로 점수화했습니다. 35건(47.9%)의 정책은 제재 같은 구속력 신호에서 규제적이었지만, 44건(60.3%)은 시험 특유의 운영화가 아니라 일반 원칙만 제공했습니다. 35건의 규제적 정책 가운데 57.1%가 추상적 수준에 머문 반면, 26건의 권고적 정책에서는 69.2%가 그랬습니다. 대학 이사회의 채택은 시험관에게 조항이 아니라 입장을 사 주었습니다 — 그것이 바로 [[governance|거버넌스]]가 공급해야 하는 것입니다([[egloffstein-assessment-ai-policies-2026|Egloffstein과 Heil, 2026]]).
 
 **법적 효력은 동료적 핵심이 아니라 적용 범위를 높입니다.** [[jiang-faculty-development-japan-2027|Jiang, Wang, Taguchi(2026)]]는 대학원 및 학부 강좌의 교수진 개발에 대한 일본의 2007년과 2008년 법정 의무를 추적합니다. 전담 센터는 2016년까지 대학의 87.5%에 도달했고, 완전 참여는 2015년 대학의 12.9%에서 2023년 32.7%로 올라간 반면, 능동학습 워크숍은 42%에서 33%로, 동료 관찰은 57%에서 53%로 떨어졌습니다. 그 법령은 개인이 아니라 기관을 구속했기 때문에, 준수는 발달적 실질을 나르는 동료적 형식을 구축하지 않고도 셀 수 있는 참여로 보여질 수 있었습니다.
 

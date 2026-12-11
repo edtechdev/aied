@@ -6,9 +6,9 @@ foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
-updated: "2026-11-22T04:30:00-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/humanities-education"
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Eksposur penilaian humaniora diukur, bukan diasumsikan. [[villanueva-ai-vulnerab
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] mempersempit klaim itu: esai yang dinilai telah menyempit menjadi laporan tesis dan bukti, sehingga apa yang disimulasikan GenAI adalah genre laporan, bukan pemikiran esais. Dibaca bersama, kedua studi itu mengatakan bahwa artefak yang rentan adalah yang pemikirannya sudah terlebih dahulu bersifat formulaik.
 
-Strategi institusional juga terdokumentasi. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] menggambarkan Universitas Lingnan memosisikan ulang dirinya sebagai institusi seni liberal yang berorientasi penelitian di era digital, dengan literasi GenAI wajib bagi mahasiswa sarjana dan mata kuliah tahun pertama wajib yang mencakup ruang laten, model difusi, penyusunan prompt, penyetelan halus, bias, dan misinformasi. Argumennya adalah bahwa pergeseran itu bersifat intelektual, bukan teknosentris.
+Strategi institusional juga terdokumentasi. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] menggambarkan Universitas Lingnan memosisikan ulang dirinya sebagai institusi seni liberal yang berorientasi penelitian di era digital, dengan literasi GenAI wajib bagi [[undergraduate-education|mahasiswa sarjana]] dan mata kuliah tahun pertama wajib yang mencakup ruang laten, model difusi, penyusunan prompt, penyetelan halus, bias, dan misinformasi. Argumennya adalah bahwa pergeseran itu bersifat intelektual, bukan teknosentris.
 
 ## Implikasi bagi Instruktur Humaniora
 

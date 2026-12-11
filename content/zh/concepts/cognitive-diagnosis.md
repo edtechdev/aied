@@ -1,13 +1,13 @@
 ---
 title: 认知诊断
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-10T17:45:23-05:00"
 type: concept
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics, student-modeling]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai]
 confidence: high
 translation_of: concepts/cognitive-diagnosis
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,7 @@ connected_articles: [llm-cognitive-diagnosis-handwritten-math, correct-answer-tr
 - **自动模型搜索：**由于没有单一诊断模型适合每一位学习者，由[[machine-learning|AutoML]]驱动的方法（例如个性化神经认知架构搜索）为异质的学习者画像生成诊断模型——整合[[multimodal|多模态]]教育数据，以支持对学习过程的动态分析和逐学习者的认知诊断，而不依赖静态的[[summative-assessment|考试]]结果和简单的统计指标（[[personalized-neural-cognitive-architecture-search-2026|Jia and Dong (2026)]]）。
 - **作答数据：**诊断所利用的是对评价的作答、提示、[[help-seeking|求助行为（Help-Seeking）]]以及在任务上花费的时间——比原始分数更丰富的信号。
 - **基于 LLM 的诊断：**较新的方法用[[llm|大语言模型]]从开放式或手写作业中进行诊断，并识别错误背后具体的[[misconceptions|关于 AI 的误解]]（例如正确答案掩盖缺陷推理的"正确答案陷阱"）。两项 2026 年的结果为这项诊断的边界划定了范围。[[omniedu-open-educational-foundation-models-2026|OmniEdu（Liang 等人，2026）]]把诊断性推理作为一项开放的 4B/9B/27B 模型家族四种能力之一进行监督，而知识状态诊断仍是其测得最弱的能力——27B 上为 54.04%、9B 上为 53.55%，相差如此之近，以至于三倍的参数量并未弥合差距——而[[colearn-agentic-tutor-co-learning-loop-2026|CoLearn（He 等人，2026）]]的 LLM 评分器在合并作答上与真实掌握度的相关为 r = 0.68，但在最弱能力层级内仅 r ≈ 0.15（r ≈ 0.48 为中等，0.41 为强），因此诊断可靠性与学习者能力水平的关联，不亚于与模型本身的关联。
+- **生成的掌握度画像并不自动就是稳定的。** 三个大语言模型为 69 名学生估计了跨 12 项编程技能的掌握度，其画像与 DINA 参照只呈弱一致，平均绝对误差为 13.18 至 14.58 个百分点——比一个对每名学生都预测 DINA 中位数的常数基线（9.01 个百分点）还要差（[[mrittika-llm-programming-skill-profiles-stability-2026|Mrittika 等，2026]]）。重复同一个提示使 10% 至 34% 的掌握度判定越过 50% 阈值，因此单一生成的画像应被当作一次有噪声的观察，而不是一个学习者状态。
 - **在群体规模上诊断常见错误，而不是一次一个作答。**[[llm-common-modeling-mistakes-formalisms-2026|Killich 等人（2026）]]反转了通常的方向：不是诊断一个学习者的错误，而是由一个[[llm|大语言模型（LLM）]]提出候选的纠错变换，把不正确的形式化映射到正确形式化，横跨整个教育数据集，且每个候选在保留之前都经过算法验证。在 6,106 对正确与不正确的命题逻辑形式化上，该工作流发现了 248 个变换簇，解释了 5,156 对（84.44%），而此前技术水平的手工挑选错误为 4,370 对（71.57%），并且它找回了文献中由领域专家手工识别的那些错误。聚类把候选排序为单一变换、等价变换和层级分组，由此得到的相关图可以为教师可视化；同一条流水线迁移到了模态逻辑和正则表达式上，其中仅"以析取代替合取"这一个变换就覆盖了其 334 对簇中的 98.80%。这是一条通往误解清单的路径，而诊断模型在拟合之前正需要这份清单。
 - **正确解的恢复，而不是错误模拟，才是瓶颈。** 模型在 95.2% 的干扰项轨迹中构造出了解法，并以 0.92 的准确率模拟了一个具体的 Eedi 误解，但即便提供正确答案，与人编干扰项的匹配率也只是从 0.52 升到 0.56——失效发生在上游，即解法恢复上（[[llm-distractor-generation-student-reasoning-2026|Zengaffinen 等人（2026）]]）。
 - **OBE 课程中的结果层面诊断：**[[pradeesh-outcome-knowledge-tracing-affinity-2026|Pradeesh 等人（2026）]]在成果导向教育中诊断学习者达成了哪些课程成果，办法是把成果当作知识概念、经由专家验证的课程成果与项目成果之间的 OBE 亲和映射提供概念关系（这是对隐式学得的注意力或图关系的显式替代），并使用一个记忆增强模块估计一个成果的达成如何影响其他成果——在真实工程项目数据上优于 DKT、DKVMN、EKT 和 SimpleKT 基线（89.81% AUC）。

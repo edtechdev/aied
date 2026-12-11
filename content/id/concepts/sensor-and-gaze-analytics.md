@@ -1,7 +1,7 @@
 ---
 title: "Analitik Sensor dan Tatapan"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-08T14:01:53-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/sensor-and-gaze-analytics"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -82,6 +82,8 @@ Setiap penggunaan di atas bergantung pada sebuah rantai: peristiwa fisiologis at
 Labelnya sering menjadi mata rantai terlemah. E3Sense memprediksi penilaian segmen oleh pembelajar sendiri, dan 63% penilaian itu berada pada dua tingkat yang terlibat. Sebuah model dapat memperoleh skor baik dengan mempelajari distribusinya alih-alih keadaannya. Ketika para peneliti menambahkan definisi keterlibatan versi pembelajar sendiri, akurasinya naik dari 64.6% menjadi 71.5%, yang menyarankan label dan sinyalnya mengukur hal yang sebagian berbeda ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan dkk., 2026]]).
 
 [[assessment-validity|Validasi]] dapat menggelembungkan model. Sebuah tolok ukur lima belas model untuk prediksi keakraban berbasis EEG mencapai F1 0.9853 di bawah validasi silang berstrata. Group K-Fold yang independen dari percobaan, yang menghormati struktur temporal, menurunkan puncaknya menjadi F1 0.6038 terhadap tingkat kebetulan 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara dan Halloluwa, 2026]]). Angka pertama mendeskripsikan kebocoran; angka kedua mendeskripsikan pembelajaran.
+
+**Penggelembungan itu sistematis, bukan kesalahan satu laboratorium.** Menjalankan ulang 14 kumpulan data di bawah satu protokol yang tidak bergantung pada orang memotong akurasi yang dilaporkan bidang ini ke arah kebetulan. Pada kumpulan data EEG Tiongkok, AUC 87,6% dari evaluasi asli yang bergantung pada pengguna menjadi 59,1% begitu pembelajar ujinya tidak terlihat sebelumnya, dan tidak ada modalitas — EEG, video wajah, pelacakan mata, atau sinyal fisiologis — yang melampaui kebetulan secara berarti ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Pengklasifikasi yang lebih sederhana menyamai atau mengalahkan model mendalam dan terfederasi, yang memang seperti itulah sinyal yang tipis. Melamun adalah kasus ujinya; protokolnya adalah argumennya, karena setiap klaim bahwa sebuah sensor membaca keadaan mental adalah klaim tentang generalisasi ke pembelajar yang belum pernah dilihat model.
 
 Korelat neural bukanlah skor. Gambar yang direkonstruksi dari EEG berkorelasi dengan kinerja tes pada R² = 0.79 pada 55 pengamatan peserta-video. Butir yang dijawab benar juga menunjukkan kemiripan semantik yang lebih tinggi daripada yang salah. Namun satu peserta menghasilkan rekonstruksi berkualitas tinggi dan menjawab salah, sehingga kualitas rekonstruksi tidak dapat dibaca sebagai kebenaran ([[seeing-cognitive-representations-eeg-reconstruction|Su dkk., 2026]]).
 

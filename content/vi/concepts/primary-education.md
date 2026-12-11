@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục tiểu học"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-11-30T10:21:09-05:00"
+updated: "2026-12-10T22:57:49-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -14,7 +14,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/primary-education"
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026]
@@ -65,7 +65,7 @@ Hệ thống không bao giờ là toàn bộ can thiệp. Một giáo viên quy�
 
 - **Phản hồi thích ứng vượt hướng dẫn chung được soạn tốt.** Trong một thực nghiệm trong-chủ-thể đăng ký trước, 155 học sinh lớp năm và lớp sáu người Đức sửa sáu kế hoạch ngắn, ba với phản hồi của LLM trên chính văn bản của mình và ba với hướng dẫn do chuyên gia viết, khớp nhau về cấu trúc, giọng điệu, và độ dài. Chất lượng kế hoạch trung vị tăng từ 2 lên 3 dưới hướng dẫn chung và từ 2 lên 5 dưới phản hồi thích ứng ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham và cộng sự, 2026]]).
 
-- **Một chương trình viết bằng [[generative-ai|AI sinh tạo]] kéo dài chín tuần làm thay đổi cảm xúc, không phải chiều sâu.** Với 301 học sinh lớp 5 và lớp 6 ở miền đông Trung Quốc được phân theo lớp, chương trình nâng cao hình ảnh bản thân lý tưởng với tư cách người viết bằng ngôn ngữ thứ hai và khả năng trụ vững trong học tập, đồng thời cải thiện việc sử dụng ngôn ngữ. Nó không làm thay đổi tư duy phát triển, sự tham gia nhận thức hay siêu nhận thức, hay việc tổ chức bài viết, và các hiệu ứng đều nhỏ: η² từng phần là .030 cho [[motivation|động lực]] và .014 cho việc sử dụng ngôn ngữ ([[genai-writing-program-primary-l2-motivation-engagement|Lu và cộng sự, 2026]]).
+- **Một chương trình viết bằng [[generative-ai|AI sinh tạo]] kéo dài chín tuần làm thay đổi cảm xúc, không phải chiều sâu.** Với 301 học sinh lớp 5 và lớp 6 ở miền đông Trung Quốc được phân theo lớp, chương trình nâng cao hình ảnh bản thân lý tưởng với tư cách người viết bằng ngôn ngữ thứ hai và khả năng trụ vững trong học tập, đồng thời cải thiện việc sử dụng ngôn ngữ. Nó không làm thay đổi [[mindset|tư duy phát triển]], sự tham gia nhận thức hay siêu nhận thức, hay việc tổ chức bài viết, và các hiệu ứng đều nhỏ: η² từng phần là .030 cho [[motivation|động lực]] và .014 cho việc sử dụng ngôn ngữ ([[genai-writing-program-primary-l2-motivation-engagement|Lu và cộng sự, 2026]]).
 
 - **Sàng lọc bài viết bằng so sánh mô hình vượt việc chấm theo rubric ở quy mô lớn.** Bảy LLM đánh giá bài viết thông tin lớp 3–6 theo cặp thay vì so với điểm rubric tuyệt đối; điểm số hội tụ với đánh giá của nhà nghiên cứu (r = .59–.73), điểm trung bình ba đợt phân loại năng lực ELA ở AUC = .82–.86, và các mô hình đắt hơn thêm rất ít giá trị hiệu lực ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
 
@@ -77,7 +77,7 @@ Phản hồi tùy ứng trên chính nỗ lực của trẻ làm được điề
 
 - **Hiểu biết về AI tăng theo tuổi; phán đoán an toàn thì không.** Trong 71 trẻ từ 10 đến 16 tuổi, kiến thức nền tảng về AI tăng theo tuổi, β = 0.17. Đánh giá về tầm quan trọng của an toàn AI (M = 2.51) và về mức độ an toàn của AI hiện nay (M = 2.77) tập trung gần điểm giữa của thang bốn điểm, không có hiệu ứng tuổi. Một trẻ 12 tuổi lập luận rằng "nếu họ là bạn tốt thì anh ấy không theo dõi nhiều như vậy" ([[children-ai-safety-misconceptions-2026|Leisten và cộng sự, 2026]]).
 
-- **Dạy về AI tạo ra mức tăng lớn trên các [[self-report-measures|thang tự báo cáo]].** Một phân tích tổng hợp 16 nghiên cứu dạy về chính AI gộp 57 cỡ hiệu ứng từ 3,837 học sinh K-12 ở g = 0.892, với độ không đồng nhất I² = 94.68%.
+- **Dạy về AI tạo ra mức tăng lớn được đo.** Một phân tích tổng hợp 16 nghiên cứu dạy về chính AI gộp 57 cỡ hiệu ứng từ 3,837 học sinh K-12 ở g = 0.892, với độ không đồng nhất I² = 94.68%. Mọi hiệu ứng của nó đều dương, và một điều chỉnh cho các kết quả rỗng bị thiếu vẫn để lại ước lượng gộp có ý nghĩa ([[yu-k12-ai-education-ai-literacy-meta-analysis-2026|Yu và cộng sự, 2026]]).
 
 - **Có một thang tự báo cáo đã được kiểm định cho các năm cuối tiểu học.** Bảng hỏi [[self-assessment|tự đánh giá]] Năng lực AI gồm 15 mục bao quát việc học về AI, cách AI hoạt động, và cuộc sống với AI cho lớp 4 đến lớp 6, với CFI = .994 và alpha = .934. Các tác giả nêu rõ rằng nó đo năng lực được cảm nhận, không phải năng lực được thể hiện ([[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan và Srikoon, 2025]]).
 
@@ -85,11 +85,15 @@ Năng lực AI ở đây không phải một [[curriculum-design|chương trình
 
 Các năm tiểu học mang ít bằng chứng nhất so với mọi nhóm: năm trong số 118 nghiên cứu được xem xét bao phủ từ mầm non đến đầu tiểu học, so với hai mươi bảy ở cuối tiểu học, và không công cụ nào trong chín công cụ đã kiểm định ghi lại quá trình làm việc với AI ([[guo-ai-literacy-developmental-paces-2026|Guo và cộng sự, 2026]]).
 
+Tuổi tác thay đổi điều một đứa trẻ nhận được từ cùng một cuộc trò chuyện: mười lăm trẻ sáu và bảy tuổi được giao cùng một nhiệm vụ ChatGPT năm phút tạo ra ít phân kỳ sáng tạo hơn mười sáu người lớn, và mạng kiểm soát cùng mạng nổi bật của chúng tham gia yếu hơn ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus và cộng sự, 2026]]).
+
 ## Năng lực AI gồm những gì, và các nghiên cứu đo cái gì
 
 Một tổng quan năm 2025 về 25 nghiên cứu thực nghiệm ở tiểu học lấp đầy nội dung của khẳng định đó: cấu trúc mà nó lập bản đồ có bốn nhánh, và chúng được dạy với tỉ lệ rất không đều. [[yim-ai-literacy-primary-schools-review-2025|Yim và Su (2025)]] tìm thấy năng lực số để tương tác với AI ở 19 trong 25 nghiên cứu, tư duy tính toán ở 10, đạo đức AI ở 10, và năng lực dữ liệu phản biện chỉ ở 5.
 
 Một đơn vị lập trình vì thế chỉ chạm tới một trong bốn nhánh. Nhánh có thể giúp một đứa trẻ chín tuổi thấy dữ liệu huấn luyện định hình điều mà một bộ phân loại nói ra như thế nào lại chính là nhánh mà tài liệu phần lớn bỏ qua. Yim và Su đọc mô thức này như một cách đóng khung kỹ thuật đẩy các hàm ý xã hội vào vai trò phụ trợ.
+
+Một thiết kế chạm nhiều nhánh cùng lúc là khả thi. Trẻ tám đến mười hai tuổi xây một trò chơi giải mã về thông tin sai lệch, dùng AI để soạn đề xuất và đặt một chatbot không đáng tin vào trong trò chơi, và năng lực AI trung bình tăng khoảng 0.6 điểm trên thang năm điểm với cả năm lĩnh vực DigComp đều cải thiện ([[karampa-students-game-designers-ai-literacy-2026|Karampa và cộng sự, 2026]]).
 
 Việc dạy đi theo logic kiến tạo, nhưng với tác tử thay vì giấy. Tác tử xuất hiện ở 15 trong 25 nghiên cứu, thiết bị thiên về phần mềm ở 8, và các hoạt động không dùng máy ở 3; Teachable Machine, Jibo, Cozmo, và Alexa cho phép trẻ huấn luyện một mô hình mà không cần viết mã. Trong 16 nghiên cứu nêu tên một khuôn khổ, 8 dùng thuyết kiến tạo hoặc kiến tạo xã hội và 6 dùng mô hình ARCS. Các nhà tổng quan đặt câu hỏi về trình tự phổ biến là dạy lập trình dựa trên quy tắc trước khi học dựa trên dữ liệu, vì học máy yêu cầu trẻ tuyển chọn ví dụ thay vì viết quy tắc.
 
@@ -98,6 +102,8 @@ Việc dạy đi theo logic kiến tạo, nhưng với tác tử thay vì giấy
 Một bản đồ hệ thống về nghiên cứu khoa học ở tiểu học đi đến cùng vấn đề từ một kho ngữ liệu khác. Trên 103 ấn phẩm được chỉ mục trong Scopus từ 2023 đến đầu năm 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita và Putra (2026)]] tìm thấy các kết quả đầu ra mở rộng sang lãnh địa cảm xúc và điều tiết trong khi các kết quả nhận thức luận vẫn mỏng. Ít nghiên cứu hỏi liệu trẻ có thể tách quan sát khỏi suy luận hay đánh giá giới hạn của một khẳng định do AI tạo ra. Cảnh báo về đánh giá của họ đặc thù cho nhóm tuổi này: các nhiệm vụ thực hành ở cuối tiểu học cho ra những giải thích một phần, tranh vẽ, và cử chỉ, và một người chấm đánh dấu một câu trả lời có tính phát triển tích cực là sai sẽ xóa bỏ giá trị định hình của nó. Những người đóng góp cho cả hai tài liệu đều tập trung ở Trung Quốc, Hoa Kỳ, và Hồng Kông, và tổng quan về tiểu học bổ sung một khoảng cách giới, với trẻ trai báo cáo sự tự tin và mức sẵn sàng cao hơn (Dai và cộng sự, 2020, như được báo cáo trong Yim và Su).
 
 ## Những quyết định thiết kế quan trọng ở cấp độ này
+
+Ý tưởng học sinh mô phỏng là một trợ giúp lập kế hoạch có thiên lệch đã biết: qua 49 bài khoa học, ý tưởng do LLM tạo vượt phạm vi kiến thức và trình độ đọc của lớp mục tiêu thường xuyên hơn ở bài tiểu học và trung học cơ sở, và một prompt nêu rõ lớp đã sửa được phần lớn mô hình ([[llm-simulating-student-scientific-thinking-2026|Nguyen và Cao, 2026]]).
 
 - **Triển khai ở cấp lớp, không phải cấp thiết bị.** Một màn hình chung với một giáo viên gõ prompt giữ đầu ra trong vòng xem xét của người lớn, và một quy trình do giáo viên trung gian hóa có thể tiếp cận cả những học sinh không bao giờ chạm vào công cụ. Thiết kế không dùng máy của Brazil là trường hợp rõ nhất: giấy và bút cho trẻ, một camera và một máy chủ cho giáo viên.
 
@@ -114,7 +120,9 @@ Một bản đồ hệ thống về nghiên cứu khoa học ở tiểu học đ
 - **Quyết định dữ liệu nằm ở đâu trước khi chọn mô hình.** Một [[llm|mô hình ngôn ngữ]] nhỏ từ 1B đến 13B tham số đặt tại trường, chỉ truy cập được trên mạng của trường với lưu lượng ra ngoài bị cấm, đánh đổi độ sâu lập luận lấy quyền riêng tư về kiến trúc. Phép thử là liệu lãnh đạo có thể giải thích và kiểm soát những gì xảy ra với dữ liệu của trẻ hay không ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar và Iqbal, 2026]]).
 
 - **Coi kỹ năng, chứ không phải khả năng tiếp cận, là đòn bẩy [[equity-in-ai-education|công bằng]].** Trong 4,497 học sinh lớp 6 ở Hà Lan, năng lực số chứ không phải cường độ sử dụng AI là yếu tố trung gian trong mối liên hệ giữa xuất thân và [[learning-gains|thành tích]] ([[ai-divide-ses-personality-primary-education-2026|Wang và cộng sự, 2026]]).
-- Tám giáo viên tiểu học ở Hàn Quốc có ít nền tảng khoa học máy tính gặp nhau hai tuần một lần trong sáu tháng và chuyển từ việc chọn công cụ sang tự xây dựng trình tạo câu đố, ứng dụng thu thập dữ liệu, và đối tác trò chuyện của riêng mình ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). Họ mô tả các khóa đào tạo công nghệ một lần là thứ mà họ không quay lại sau đó, và ghi công cho sự thay đổi này vào những trải nghiệm thành công nhỏ cùng một nơi thường trực để mang đến công việc còn dang dở.
+- Tám giáo viên tiểu học ở Hàn Quốc có ít nền tảng khoa học máy tính gặp nhau hai tuần một lần trong sáu tháng và chuyển từ việc chọn công cụ sang tự xây dựng trình tạo câu đố, ứng dụng thu thập dữ liệu, và đối tác trò chuyện của riêng mình ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]).
+
+**Nhắc lệnh là lỗ hổng năng lực xuất hiện trước tiên.** Trẻ bảy đến mười hai tuổi trong một hội thảo trực tuyến năm ngày huấn luyện mô hình trong Teachable Machine, tạo media bằng công cụ sinh tạo và thảo luận hệ quả xã hội của AI, và khó khăn lặp lại là đặc tả: chúng không nói được điều mình muốn đủ chính xác để công cụ hành động ([[famaye-children-ai-literacy-online-workshop-2026|Famaye, Abimbade và Adisa, 2026]]). Các tác giả đọc cuộc vật lộn đó là chất liệu của năng lực AI ở tuổi này chứ không phải vấn đề khả dụng. Các buổi về thiên lệch của họ không tạo ra phát hiện thiên lệch nào, điều đáng biết trước khi trích dẫn hội thảo vì nó. Họ mô tả các khóa đào tạo công nghệ một lần là thứ mà họ không quay lại sau đó, và ghi công cho sự thay đổi này vào những trải nghiệm thành công nhỏ cùng một nơi thường trực để mang đến công việc còn dang dở.
 
 ## Các mối liên hệ
 

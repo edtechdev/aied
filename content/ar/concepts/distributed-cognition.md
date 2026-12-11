@@ -6,7 +6,7 @@ foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T21:08:48-05:00"
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
 ---
@@ -73,7 +73,7 @@ connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari
 
 يوفّر الإدراك الموزّع عدسةَ تصميم وعدسةَ تقييم. فمن حيث التصميم، يسأل كيف يُقَسَّم العمل الإدراكي بين المتعلّمين والذكاء الاصطناعي للحفاظ على (لا لتحليل) مبادرة المتعلّم البشري و[[metacognition|ما وراء المعرفة]] وتنظيمه الذاتي. ومن حيث التقييم، يُعيد تأطير مقاييس النجاح: فبدلًا من السؤال فقط «هل تحسّن الأداء؟»، يسأل الإدراك الموزّع ما إذا كان توزيع الإدراك يساند تعلّمًا متينًا ومبادرةً معرفيةً وعدالةً تربويةً — منظورٌ يرتبط بهمَّي [[ai-ed-evaluation|تقييم الذكاء الاصطناعي في التعليم]] و[[learning-theories|نظريات التعلُّم]] في قاعدة المعارف.
 
-يُجرّد Fowlin et al. (2026) ذلك التقسيمَ كتتابع من طورين: ابنِ الكفاءات الأساسية دون ذكاء اصطناعي أوّلًا، ثم أدخِل الذكاء الاصطناعي كشريك إدراكي تُقيّم اقتراحاته الطلابُ نقديًّا، لمنع التقليل من المهارة المرتبط بالأتمتة ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+يُجرّد Fowlin et al. (2026) ذلك التقسيمَ كتتابع من طورين: ابنِ الكفاءات الأساسية دون ذكاء اصطناعي أوّلًا، ثم أدخِل الذكاء الاصطناعي كشريك إدراكي تُقيّم اقتراحاته الطلابُ نقديًّا، لمنع [[deskilling|التقليل من المهارة]] المرتبط بالأتمتة ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **الإتقان المُستدمَج مقابل الموزّع.** يميّز إطار الكومن المعرفي ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) بين الإتقان المُستدمَج (معرفة المجال العميقة في عقول الأفراد) والإتقان الموزّع (تنسيق أنظمة الإنسان-الذكاء الاصطناعي) ويُجادل أن الثاني يعتمد على الأوّل عبر «حبل التحقّق»: فالإشراف الفعّال على الأنظمة الموزّعة/الذكاء الاصطناعي يفترض الخبرة المُستدمَجة التي قد تُضعفها تلك الأنظمة. وهذا يُحذّي سؤالَ تصميم الإدراك الموزّع — ينبغي ألا يأتي توزيع الإدراك على حساب الخبرة التي تتحقّق منه.
 

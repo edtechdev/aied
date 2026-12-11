@@ -1,13 +1,13 @@
 ---
 title: Ricerca basata sul design
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:19:19-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: "concepts/design-based-research"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ La DBR non è un singolo design ma un ciclo iterativo, che tipicamente comprende
 4. **Perfezionamento** — analizzare i dati, rivedere il design e iterare (spesso su più cicli).
 5. **Output di teoria e di artefatto** — produrre sia un intervento utilizzabile sia principi di design generalizzabili o un modello validato.
 
-L'esempio canonico nell'ambito dell'educazione all'IA è lo [[ai-assisted-collaborative-learning-model-dbr|studio sul modello di apprendimento collaborativo assistito dall'IA (AACL)]], che ha condotto un ciclo DBR in quattro fasi — analisi dei bisogni, design del modello, un'implementazione in aula di otto settimane con studenti universitari indonesiani, e perfezionamento del modello — iterando su un ciclo di apprendimento in quattro stadi (individuazione del problema → indagine [[collaborative-learning|collaborativa]] assistita dall'IA → [[problem-solving|problem solving]] collaborativo → riflessione e presentazione).
+L'esempio canonico nell'ambito dell'educazione all'IA è lo [[ai-assisted-collaborative-learning-model-dbr|studio sul modello di apprendimento collaborativo assistito dall'IA (AACL)]], che ha condotto un ciclo DBR in quattro fasi — analisi dei bisogni, design del modello, un'implementazione in aula di otto settimane con [[undergraduate-education|studenti universitari]] indonesiani, e perfezionamento del modello — iterando su un ciclo di apprendimento in quattro stadi (individuazione del problema → indagine [[collaborative-learning|collaborativa]] assistita dall'IA → [[problem-solving|problem solving]] collaborativo → riflessione e presentazione).
 
 ## Come appare la DBR nella base di conoscenza
 

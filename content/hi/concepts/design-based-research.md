@@ -1,13 +1,13 @@
 ---
 title: "डिज़ाइन-आधारित शोध"
 created: "2026-08-24T02:30:00-04:00"
-updated: "2026-11-29T15:46:00-05:00"
+updated: "2026-12-10T20:41:30-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ DBR एक एकल डिज़ाइन नहीं, एक पुनरा�
 4. **परिष्कार** — डेटा का विश्लेषण, डिज़ाइन में संशोधन, और पुनरावृति करना (प्रायः अनेक चक्रों पर)।
 5. **सिद्धांत और कलात्मक उत्पाद निर्गम** — उपयोगी हस्तक्षेप और सामान्यीकरणीय डिज़ाइन सिद्धांत या एक मान्य मॉडल दोनों का उत्पादन करना।
 
-AIEd का उदाहरण [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) मॉडल अध्ययन]] है, जिसमें चार-चरणीय DBR चक्र चलाया गया — आवश्यकता विश्लेषण, मॉडल डिज़ाइन, इंडोनेशियाई स्नातक छात्रों के साथ आठ-सप्ताह की कक्षा क्रियान्वयन, और मॉडल परिष्कार — जिसमें एक चार-चरणीय अधिगम चक्र पर पुनरावृति की गई (समस्या पहचान → AI-सहायित [[collaborative-learning|सहयोगात्मक]] अन्वेषण → सहयोगात्मक [[problem-solving|समस्या समाधान]] → प्रतिबिंब और प्रस्तुतीकरण)।
+AIEd का उदाहरण [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) मॉडल अध्ययन]] है, जिसमें चार-चरणीय DBR चक्र चलाया गया — आवश्यकता विश्लेषण, मॉडल डिज़ाइन, इंडोनेशियाई [[undergraduate-education|स्नातक]] छात्रों के साथ आठ-सप्ताह की कक्षा क्रियान्वयन, और मॉडल परिष्कार — जिसमें एक चार-चरणीय अधिगम चक्र पर पुनरावृति की गई (समस्या पहचान → AI-सहायित [[collaborative-learning|सहयोगात्मक]] अन्वेषण → सहयोगात्मक [[problem-solving|समस्या समाधान]] → प्रतिबिंब और प्रस्तुतीकरण)।
 
 ## ज्ञानकोश में DBR का उपस्थित होना
 

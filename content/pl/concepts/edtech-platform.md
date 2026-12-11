@@ -1,7 +1,7 @@
 ---
 title: Platforma edtech (Edtech Platform)
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T22:16:37-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -71,6 +71,8 @@ Rzadki spis wyborów platform deklarowanych przez edukatorów pochodzi z typolog
 - **Platformy własnościowe** tworzą bariery dla badań: badacze, którzy chcą replikować lub rozszerzać eksperymenty z zakresu [[adaptive-learning|uczenia adaptacyjnego]], są często zamknięci w niewielkiej liczbie zamkniętych platform.
 - **Otwarte platformy** obniżają tę barierę. **OATutor** to pierwszy otwartoźródłowy adaptacyjny system korepetycyjny zbudowany na zasadach ITS — baza kodu na licencji MIT z biblioteką treści algebraicznych na licencji Creative Commons, estymacją mistrzostwa przez [[knowledge-tracing|śledzenie wiedzy]] i wbudowanym testowaniem A/B — pozwalając badaczom robić fork, eksperymentować i publikować pełny system end-to-end.([[oatutor-open-source-adaptive-tutor-2023|Pardos i wsp., 2023]])
 - **Przejrzystość jest ulokowana na początku.** W tym samym audycie 48 polityk platformowych zbieranie danych i udostępnianie ich stronom trzecim były ujawniane stosunkowo dobrze, podczas gdy ujawnianie i rozliczalność specyficzne dla SI pozostawały w tyle, a 16 z 48 platform (33%) nie podało żadnego istotnego ujawnienia o SI mimo widocznych funkcji SI ([[edtech-privacy-deferral-2026|Nair i Greenstadt, 2026]]).
+
+- **Otwartość objawia się jako adopcja, nie tylko jako wygoda badawcza.** W 43 badaniach nad SI w systemach zarządzania uczeniem się Moodle gościł 44,4% wdrożeń, co autorzy przypisują jego API REST i wsparciu LTI; Canvas i Blackboard wchodziły głównie przez korporacyjne API analityczne ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha i wsp., 2026]]).
 
 - **API LMS ogranicza to, co może ocenić platforma zintegrowana z grą.** Pilotaż hipergrywalizacji, który generował grywalny świat z treści Blackboard, nie mógł renderować pytań wielokrotnego wyboru ani otwartych, ponieważ tokeny w zakresie ucznia nie zwracały treści pytań, a żaden endpoint nie istniał do publikowania odpowiedzi w czasie działania ([[hypergamification-game-engine-lms|Yusubov i wsp., 2026]]).
 

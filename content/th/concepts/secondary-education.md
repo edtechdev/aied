@@ -14,10 +14,10 @@ ai_assist:
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027]
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 created: "2026-12-02T00:48:40-05:00"
-updated: "2026-12-02T00:48:40-05:00"
+updated: "2026-12-10T00:00:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -79,6 +79,8 @@ updated: "2026-12-02T00:48:40-05:00"
 การใช้ในระดับชั้นนี้เกือบทั่วถึง ส่วนหลักฐานส่วนใหญ่เป็นเพียงคำอธิบายของการใช้นั้น [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca และคณะ (2026)]] สังเคราะห์งานศึกษา 33 ชิ้น: 26 ชิ้นบรรยายว่ามีการใช้เทคโนโลยีอย่างไร เทียบกับ 7 ชิ้นที่ตรวจสอบการเปลี่ยนแปลงของนักเรียน และมีเพียง 21 ชิ้นที่เก็บข้อมูลในห้องเรียนจริง เกือบทั้งหมดเริ่มจากผู้สอนและดำเนินการอย่างโดดเดี่ยว ซึ่งเป็นรูปแบบที่ตัวเลขการนำไปใช้ 84% ปิดบังไว้ — ครูแต่ละคนทดลองใช้ ไม่ใช่ภาควิชาออกแบบใหม่
 
 สิ่งที่การทบทวนนี้ยืนยันได้นั้นมีเงื่อนไข ผลป้อนกลับเป็นการประยุกต์ใช้ที่แข็งแกร่งที่สุด โดยผลป้อนกลับคำศัพท์ที่ปรับให้เหมาะเพิ่มคะแนนเกือบสองเท่าในงานศึกษาหนึ่งที่รวมอยู่ ขณะที่การมอบหมายงานทั้งหมดทำให้นักเรียนเรียนได้แคบลง และการเปรียบเทียบหรือการปฏิเสธผลลัพธ์ทำให้เรียนได้ลึกขึ้น ความแม่นยำขึ้นอยู่กับความยากของงานมากกว่าสาขาวิชา: BingChat และ Bard ทำได้ 92.11% กับคำถามชีววิทยาพื้นฐาน ทุกเครื่องมือต่ำกว่า 20% ในข้อที่ต้องใช้การคิดขั้นสูง และการตรวจให้คะแนนอัตโนมัติมีความสอดคล้องกับผู้ประเมินมนุษย์ที่ 50.8% งานสำรวจชี้ไปที่ความลึกมากกว่าปริมาณ เพราะ[[wu-genai-secondary-innovation-digital-literacy-2026|Wu และ Zhang (2025)]] พบว่าความลึกของการใช้สัมพันธ์กับความสามารถเชิงนวัตกรรมที่ประเมินตนเอง ขณะที่ความถี่ไม่สัมพันธ์ ในงานศึกษาแบบตัดขวางที่เส้นทางความสัมพันธ์เพียงย้ำค่าสหสัมพันธ์เดิม
+
+**การใช้ถูกจัดโครงสร้างด้วยการถ่ายภาระทางปัญญา ไม่ใช่ด้วยเจตนาการนำไปใช้** ในการสำรวจนักเรียนมัธยมศึกษา 3,415 คน การถ่ายภาระทางปัญญามีความสัมพันธ์แรงที่สุดกับการสร้างเนื้อหาและการแก้ปัญหา (β = 0.615) การผลิตเชิงสร้างสรรค์ (β = 0.412) และการเขียนพรอมป์ (β = 0.407) ขณะที่ความรู้เชิงปฏิบัติการเรื่อง GenAI สัมพันธ์แรงที่สุดกับการประเมินอย่างมีวิจารณญาณ (β = 0.340) โมเดลอธิบายความแปรปรวนได้ 37.9% ในการสร้างเนื้อหาและ 17.9% ในการประเมินอย่างมีวิจารณญาณ และผู้เขียนถือว่าเส้นทางเหล่านี้เป็นข้อกำหนดเชิงทิศทางมากกว่าผลเชิงสาเหตุ ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby และคณะ, 2027]])
 
 การนำไปใช้เป็นไปตามเจตนา ความวิตกกังวลเกิดขึ้นภายหลัง [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang และ An (2026)]] พบว่า[[anxiety-and-stress|ความวิตกกังวลต่อเอไอ]]ไม่สัมพันธ์กับเจตนา (β = 0.056, p = 0.123) แต่เป็นลบต่อพฤติกรรมทั้งสามด้าน โดยแรงที่สุดกับการนำผลลัพธ์ไปใช้ (β = −0.247) ในโมเดลที่ความมีประโยชน์เป็นตัวนำและความคาดหวังของผู้ใหญ่มีน้ำหนักกว่าความสามารถ การวัดยังอยู่ในระดับนำร่อง: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi และ Taibi (2026)]] คงตัวประกอบไว้สามตัวจากมาตรวัดทัศนคติ 19 ข้อ ในนักเรียน 93 คน โดยไม่มีโมเดลยืนยัน
 

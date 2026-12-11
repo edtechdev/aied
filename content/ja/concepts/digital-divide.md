@@ -1,14 +1,14 @@
 ---
 title: デジタルデバイド
 created: "2026-10-10T22:26:43-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:52:46-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 connected_resources: [public-ai-libraries]
 ---
@@ -93,10 +93,11 @@ AIは、技術の公平性への含意に新しい層を加えます。アルゴ
 
 - **この隔たりは、インターネットの隔たりよりも浅いかもしれない。** 各国の2025年の生成的AI利用を、全体の利用が同程度のインターネットの年と照合すると、35か国のうち照合できた16か国のうち13か国で、教育の隔たりはより小さくなりました（[[watanabe-genai-education-gap-europe-2026|Watanabe（2026）]]）。
 - **アクセスの内側に、能力の階層があります。**月額20ドルのサブスクリプションを自費で支払う講師は、機関の有料アカウントを使う同僚よりも多くのエラーと制限された機能を報告しました。これは、ツールに到達できるかどうかではなく、ツールが何をできるかという隔たりです([[negash-genai-lecturers-somaliland-2026|Negash(2026)]])。
+- 有料の階層が買うのはより良い答えであり、別の判定ではありません。そしてコースのチャットサーバーはその差を共有できます。ある哲学コースの多肢選択式の問題集では、通年無料のChatGPT-3.5がC-からC+だったのに対し、ChatGPT-4は3四半期にわたってA-からAで、最も差の小さかった学期でも16.25ポイントの開きがありました。投稿された答えは1つのサブスクリプションから在籍者全員に役立つため、有料アクセスの隔たりが制約するのは、学生が単独で作れるものであって、コホートが提出できるものではありません（[[summative-assessment|総括的評価]]）（[[wood-genai-online-summative-assessment-discord-2025|Wood（2025年）]]）。
 
 ## 関連する概念とのつながり
 
-デジタルデバイドは[[equity-in-ai-education|公平性]]研究の中核的な関心事であり、[[ai-literacy|aIリテラシー]](構造的な障壁に対処する中心的な機構として位置づけられている)と、[[ethics|教育における倫理]]と[[bias-mitigation|バイアスの緩和]](アルゴリズムのバイアスが周縁化された集団に不釣り合いに影響するため)と密接に結びついています。それは、アクセスと能力の格差が現れる場として[[ai-education|教育におけるAI]]と[[higher-ed|高等教育]]につながり、誰がAIに形づくられた学習に意味を持って参加できるかを形づくるものとして[[student-experience|学生の経験]]に関係します。
+デジタルデバイドは[[equity-in-ai-education|公平性]]研究の中核的な関心事であり、[[ai-literacy|aIリテラシー]](構造的な障壁に対処する中心的な機構として位置づけられている)と、[[ethics|教育における倫理]]と[[bias-mitigation|バイアスの緩和]](アルゴリズムのバイアスが周縁化された集団に不釣り合いに影響するため)と密接に結びついています。それは、アクセスと能力の格差が現れる場として[[ai-education|教育におけるAI]]と[[higher-ed|高等教育]]につながり、誰がAIに形づくられた学習に意味を持って参加できるかを形づくるものとして[[student-experience|学生の経験]]に関係します。地方や遠隔地の学校教育は、そうした格差が重なり合う一つの場です。[[rural-education|地方の教育]]を参照してください。
 
 ## 実践への含意
 

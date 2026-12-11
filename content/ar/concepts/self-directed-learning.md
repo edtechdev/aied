@@ -9,8 +9,8 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
-updated: "2026-11-29T12:46:38-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-10T23:00:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -60,7 +60,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 - **تفويض اختيار الهدف ليس دعمًا له.** تتعامل الصفحة مع وضع الهدف كفعل المتعلّم المحوري، وأدلة المعيار تقول إن النماذج تفعله على نحو مختلف. أمام 175 إنسانًا، أعاد GPT-5 وClaude Sonnet 4.5 وQwen3 32B اختيار الهدف السابق في 0.93 و0.93 و0.94 من المحاولات، مقابل 0.54 ± 0.18 لدى البشر. وكانت إنتروبيا الأهداف 0.12 إلى 0.20 مقابل 1.67 ± 0.14، ولم يسدّ التلقين بسلسلة التفكير أو بالشخصية الفجوة. فالنظام الذي يقترح ما يُتعلَّم تاليًا يعيد إنتاج بحث أضيق من المتعلّم الذي ينوب عنه ([[llm-goal-selection-self-directed-learning-2026|Molinaro وآخرون، 2026]]).
 
-- **الاستخدام غير المتأمّل يُقوّض التعلّم الموجه ذاتيًا.** يُظهر [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] أن **الاستخدام غير المتأمّل للذكاء الاصطناعي التوليدي** — أي تبنّي مخرجات الذكاء الاصطناعي دون تقييم نقدي — يضرّ بشكل معنوي بالتعلّم الموجه ذاتيًا لدى طلاب البكالوريوس سواء بشكل مباشر أو عبر تآكل [[self-efficacy|الكفاءة الذاتية]] و[[motivation|التحفيز]] (شرح النموذج 75.3% من تباين التعلّم الموجه ذاتيًا؛ TUGA β = −0.42). وكان الأثر السلبي على الدافعية أقوى لدى الطلاب الذكور وعلى الفاعلية الذاتية أقوى لدى الطالبات. ويتصل هذا بمخاطر [[cognitive-offloading|الاعتماد المفرط]] الأوسع الموثّقة في قاعدة المعارف.
+- **الاستخدام غير المتأمّل يُقوّض التعلّم الموجه ذاتيًا.** يُظهر [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] أن **الاستخدام غير المتأمّل للذكاء الاصطناعي التوليدي** — أي تبنّي مخرجات الذكاء الاصطناعي دون تقييم نقدي — يضرّ بشكل معنوي بالتعلّم الموجه ذاتيًا لدى [[undergraduate-education|طلاب البكالوريوس]] سواء بشكل مباشر أو عبر تآكل [[self-efficacy|الكفاءة الذاتية]] و[[motivation|التحفيز]] (شرح النموذج 75.3% من تباين التعلّم الموجه ذاتيًا؛ TUGA β = −0.42). وكان الأثر السلبي على الدافعية أقوى لدى الطلاب الذكور وعلى الفاعلية الذاتية أقوى لدى الطالبات. ويتصل هذا بمخاطر [[cognitive-offloading|الاعتماد المفرط]] الأوسع الموثّقة في قاعدة المعارف.
+- **تُطرح فجوة الكلفة بين الإجابة والتحقق آليّةً تقف خلف ذلك الانحراف.** يحتجّ وانغ (2026) بأن الواجهة تجعل الحصول على الإجابة شبه مجاني بينما يبقى التحقق مكلفًا، ويسمّي ذلك الفرق عدم تماثل كلفة التفاعل — الوقت والعمليات والجهد الذاتي مقارنةً داخل المهمة نفسها ([[wang-genai-self-directed-learning-hci-2026|وانغ، 2026]]). والورقة مراجعة سردية لـ31 مصدرًا بلا بيانات خاصة بها، وتقترح ثلاث قضايا قابلة للتكذيب: أن ارتفاع كلفة التحقق المتوقعة يرفع التبنّي غير المتحقَّق، وأن بناء العثور على المصدر داخل الواجهة يُحسّن الأداء اللاحق دون الذكاء الاصطناعي، وأن قواعد التقويم تُعدّل الاختيار. ونتيجتها أن التآكل يقع في الواجهة وقواعد التصحيح، لا في استعداد المتعلّم للتحقق وحده.
 
 - **الأدوات العامة تؤدّي دور معينات دراسية موجّهة ذاتيًا.** في مراجعة نطاقية للذكاء الاصطناعي في [[medical-education|التعليم الطبي]] عبر البلدان منخفضة ومتوسطة الدخل، استخدم المتعلّمون في السياقات متوسطة الدخل الأدنى والأعلى ChatGPT وGoogle Bard وPerplexity للتعلّم الموجّه ذاتيًا، وتحليل سيناريوهات الحالات، وتوليد البنود، والمهام اللغوية، والتواصل التعليمي ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). ولجأ المتعلّمون في البلدان منخفضة الدخل إلى أدوات محادثة ميسورة مثل Snapchat AI في الواجبات والتحضير للامتحانات والكتابة الأكاديمية.
 

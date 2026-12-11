@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-11T00:00:37-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -74,23 +74,26 @@ Hesabu adimu ya chaguo la jukwaa lililoripotiwa na waelimishaji inatoka kwa taks
 
 - **Majukwaa ya wamiliki** huunda vizuizi kwa utafiti: watafiti wanaotaka kurudia au kupanua majaribio ya [[adaptive-learning|kujifunza kufaa]] mara nyingi wamezuiliwa kwa idadi ndogo ya majukwaa yaliyofungwa.
 - **Majukwaa wazi** hupunguza kizuizi hiki. **OATutor** ni mfumo wa kwanza wa chanzo wazi wa kufundisha kwa msaada unaobadilika uliojengwa kwenye kanuni za ITS — msimbo wa leseni ya MIT wenye maktaba ya maudhui ya aljebra ya Creative Commons, ukadiriaji wa ustadi wa [[knowledge-tracing|ufuatiliaji wa maarifa]], na upimaji wa A/B uliojengwa ndani — huku ukiwaruhusu watafiti kunakili, kufanya majaribio, na kuchapisha mfumo kamili wa mwisho-hadi-mwisho.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
-- **Uwazi umejengwa mapema.** Katika ukaguzi huo wa sera za jukwaa 48, ukusanyaji wa data na kushirikiana kwa wahusika wengine ulifichuliwa kwa uwazi kwa kiasi kikubwa wakati ufichuzi wa AI na uwajibikisho vilibaki nyuma, na majukwaa 16 kati ya 48 (33%) hayakutoa ufichuzi wowote muhimu wa AI licha ya vipengele vinavyoonekana vya AI ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026)]]).
-- **API ya LMS huzuia kile ambacho jukwaa lililoungwa na mchezo linaweza kutathmini.** Jaribio la hypergamification lililozalisha ulimwengu unaoweza kuchezwa kutoka maudhui ya Blackboard halikuweza kutoa maswali ya chaguo nyingi au wazi, kwa sababu tokeni za wanafunzi hazikurudisha maudhui ya maswali na hakuna mwisho uliopo wa kutuma majibu ya wakati wa utekelezaji ([[hypergamification-game-engine-lms|Yusubov et al., 2026)]]).
+- **Uwazi umejengwa mapema.** Katika ukaguzi huo wa sera za jukwaa 48, ukusanyaji wa data na kushirikiana kwa wahusika wengine ulifichuliwa kwa uwazi kwa kiasi kikubwa wakati ufichuzi wa AI na uwajibikisho vilibaki nyuma, na majukwaa 16 kati ya 48 (33%) hayakutoa ufichuzi wowote muhimu wa AI licha ya vipengele vinavyoonekana vya AI ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+- **Uwazi huonekana kama upokeaji, si kama urahisi wa utafiti pekee.** Katika tafiti 43 za AI ndani ya mifumo ya usimamizi wa kujifunza, Moodle ilipokea 44.4% ya utekelezaji, jambo ambalo waandishi wanahusisha na API zake za REST na msaada wa LTI; Canvas na Blackboard ziliingia zaidi kupitia API za uchanganuzi wa shirika ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
+
+- **API ya LMS huzuia kile ambacho jukwaa lililoungwa na mchezo linaweza kutathmini.** Jaribio la hypergamification lililozalisha ulimwengu unaoweza kuchezwa kutoka maudhui ya Blackboard halikuweza kutoa maswali ya chaguo nyingi au wazi, kwa sababu tokeni za wanafunzi hazikurudisha maudhui ya maswali na hakuna mwisho uliopo wa kutuma majibu ya wakati wa utekelezaji ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
+
+Jukwaa linaweza kutawala ni lini na wapi kazi inayotathminiwa inafanyika, si kile kinachopimwa tu: saval.app ni ya darasani pekee kwa muundo wake, na mwalimu huzindua msimbo wa jaribio maalum wa kikao wakati wa mafunzo yaliyopangwa. Pamoja na kuzuia kunakili na kubandika na kumbukumbu za ukaguzi zinazoweza kuulizwa baada ya kila kikao, swali la uadilifu linaondolewa na mfumo wa uwasilishaji badala ya kujibiwa na kigunduzi ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
+
 - **Kutengwa na gharama ni vigeugeu vya ubini wa jukwaa.** VISMATIC hupambanishha vyombo visivyo na mizizi — ambavyo, tofauti na JupyterHub, huzuia mwendoo wa kando na kuumizwa kwa mwenyeji — na telemetri ya mchakato wa kiwango cha API, ikitekeleza wanafunzi 19 na matukio 1,880 yaliyorekodiwa kwenye nodi moja ya Raspberry Pi 5 iliyokadiriwa kwa 10 hadi 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).
 
 ### Majukwaa ya asili ya AI yanaundaa upya elimu mtandaoni
 
-Jukwaa linaweza kutawala ni lini na wapi kazi inayotathminiwa inafanyika, si kile kinachopimwa tu: saval.app ni ya darasani pekee kwa muundo wake, na mwalimu huzindua msimbo wa jaribio maalum wa kikao wakati wa mafunzo yaliyopangwa. Pamoja na kuzuia kunakili na kubandika na kumbukumbu za ukaguzi zinazoweza kuulizwa baada ya kila kikao, swali la uadilifu linaondolewa na mfumo wa uwasilishaji badala ya kujibiwa na kigunduzi ([[durrani-gamified-pbl-unesco-assessment-2026|Durrani, 2026]]).
-
 Mfano wa jukwaa wenyewe unaendelea kubadilika. **MAIC** (Massive AI-empowered Course) hubadilisha mfano wa MOOC wa "video moja kwa wanafunzi N" na darasa la mawakala wengi linaloendeshwa na [[llm|LLM]] — "mawakala N kwa mwanafunzi 1" — ikitumia mawakala mahususi wa [[teacher-role|Mwalimu]], Msaidizi, Mwenzangu, na Mchanganuzi kufikisha kujifunza mahususi, kunabadilika kwa kiwango kikubwa, na kupunguza uzalishaji wa kozi kutoka takribani \$25K/masaa 60 hadi chini ya \$2/dakika 30.([[mooc-to-maic|Yu, 2024]]) Vilevile, miundo ya LMS iliyounganishwa na AI inapendekeza kuondoka zaidi ya majukwaa ya mtiririko wa kazi pekee kuelekea msaada wa mafunzo wa wakati halisi na AI yenye vikomo vya sera (vikomo), vidokezo vya kuunda, mapitio ya nafasi, na [[visualization|dashibodi]] za walimu.([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]) Katika upande mwingine wa wigo la utumaji, AI iliyowekwa darasani lazima ionyeshe uwezekano katika mazingira halisi ya ana kwa ana. Community Builder ([[breideband-community-builder-cobi-2026|CoBi]]) — jukwaa la darasa lote linalotumia [[speech-and-voice-technologies|utambuzi wa sauti]] na ufahamu wa lugha kuwazia majadiliano ya kikundi kidogo ya ushirikiano — lilitumwa kikamilifu katika madarasa ya shule ya kati yenye kelele kwa kutumia maikrofoni za kawaida na mtiririko wa wingu unaoweza kupanuliwa, yakionyesha kuwa miundombinu ya AI ya sauti ya wakati halisi inaweza kufanya kazi katika mipangilio halisi ya [[k-12|K-12]] hata kama kutokulingana kwa kiolesura (mionekano ya mwalimu dhidi ya mwanafunzi kama maoni yalikuwa ya kikundi au ya darasa) yalizaa msuguano wa utumaji.
-
-### Tabaka zilizoundwa kwa madhumuni juu ya mifano ya jumla
-
-Mchango wa jukwaa mara nyingi ni muundo ambao mfano wa jumla hauna. [[learnmate2-llm-adaptive-learning|LearnMate^2]] hufunika LLM katika upangaji wa masomo, msaada wa muktadha na shughuli zinazojibu utendaji, na katika ulinganisho wa washiriki 16 ilishinda Khan Academy iliyounganishwa na Gemini 2.5 Pro kwenye majaribio yote mawili (M = 13.375 dhidi ya 10.875, p = .0126; 7.875 dhidi ya 5.875, p = .0012). [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] hutafsiri maagizo ya lugha ya asili kuwa tabia ya roboti ya CoppeliaSim kwa wanaoanza, ikifanikiwa kwa 100% ya kazi rahisi lakini 88.9% ya kazi ngumu katika kesi 108.
 
 ### Vipengele vya jukwaa vilivyotegemea riba na muktadha
 
 Majukwaa yanaweza kubinafsisha zaidi ya data ya utendaji. **Taklif.AI** ni jukwaa linaloendeshwa na LLM linalozalisha kazi za chuo kikuu kulingana na **riba za nje ya mitaala na miktadha ya kitamaduni** ya wanafunzi, ikilingana na [[culturally-relevant-pedagogy|mbinu za kufundisha zinazohusiana]] na kuhama kutoka kazi za kawaida-kwa-wote kuelekea mahusiano yanayoendeshwa na riba.([[taklif-ai-interest-based-personalized-assignments|Kurdya, 2026]])
+
+### Tabaka zilizoundwa kwa madhumuni juu ya mifano ya jumla
+
+Mchango wa jukwaa mara nyingi ni muundo ambao mfano wa jumla hauna. [[learnmate2-llm-adaptive-learning|LearnMate^2]] hufunika LLM katika upangaji wa masomo, msaada wa muktadha na shughuli zinazojibu utendaji, na katika ulinganisho wa washiriki 16 ilishinda Khan Academy iliyounganishwa na Gemini 2.5 Pro kwenye majaribio yote mawili (M = 13.375 dhidi ya 10.875, p = .0126; 7.875 dhidi ya 5.875, p = .0012). [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] hutafsiri maagizo ya lugha ya asili kuwa tabia ya roboti ya CoppeliaSim kwa wanaoanza, ikifanikiwa kwa 100% ya kazi rahisi lakini 88.9% ya kazi ngumu katika kesi 108.
 
 ## Madhara kwa ubini na utafiti
 

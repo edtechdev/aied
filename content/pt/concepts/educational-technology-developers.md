@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Desenvolvedores de tecnologia educacional"
 created: "2026-09-17T15:20:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ O papel também é distinto de seus vizinhos. [[learning-design|Design de aprend
 **A base de evidências é mais fraca do que parece.** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] auditou 14 metanálises que afirmavam que a IA melhora a educação e concluiu que nenhuma justificava suas afirmações: todas, menos duas, definiram o tratamento como uma ferramenta em vez de uma intervenção pedagógica, 61% de 59 estudos primários avaliados tinham problemas de validade, a heterogeneidade era alta onde quer que relatada, as análises de moderadores eram subpotentes, e o viés de publicação nunca foi validamente avaliado. Uma [[meta-analysis-systematic-review|metanálise]] retratada ainda era citada como autoritativa por 60% dos artigos posteriores amostrados. Para um desenvolvedor, "a IA melhora a aprendizagem" é uma afirmação de categoria de produto, não um insumo de design.
 
 **Relate incerteza e custo total, não apenas acurácia.** Para o [[stanbkt-bayesian-knowledge-tracing|StanBKT]], a inferência bayesiana não compra nada em previsão e compra tudo na capacidade de dizer quais efeitos eram credíveis. O [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] relata ablações de recuperação, [[llm-training-and-fine-tuning|ajuste fino]] ciente de quantização, VRAM, energia por consulta e [[hallucination-risk|alucinação]] medidas contra recursos abertos recuperados — com a ressalva dos próprios autores de que o sistema não é um tutor validado. Essa é a disciplina de [[ai-ed-evaluation|avaliação]] que torna uma afirmação de implantação verificável.
+
+**Uma média de manchete pode esconder o estágio em que um modelo piorou.** O GRACE envolve uma espinha dorsal existente de [[cognitive-diagnosis|diagnóstico cognitivo]] baseada em grafo em uma atualização contínua: cada embedding de nó de 128 dimensões se divide em uma metade única do estágio e uma metade genérica do estágio, de modo que a contagem de parâmetros e o armazenamento de [[learning-analytics|análise de aprendizagem]] por entidade permanecem fixos à medida que novos estudantes e exercícios chegam. Ele superou o ajuste fino ingênuo na maioria dos pares conjunto de dados–espinha dorsal (AUC 0,7108 contra 0,7046 no ASSIST-17), mas o retreinamento completo ainda venceu em qualidade de ranking na maioria das configurações, e o esquecimento médio assinado foi negativo em todos os casos — o GRACE perdeu mais acurácia de estágios anteriores do que o ajuste fino no ASSIST-17 (AF-ACC −0,2093 contra −0,1654). Publique métricas por estágio ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Codesign com professores e quem aprende
 

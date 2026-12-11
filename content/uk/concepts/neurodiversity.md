@@ -1,6 +1,6 @@
 ---
 title: Нейрорізноманіття
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T23:49:37-05:00"
 created: "2026-10-13T21:30:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -57,6 +57,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **Початкові класи показують ту саму концентрацію.** Огляд-скоупінг освітніх технологій для нейроінклюзивних початкових класів (переглянуто 3 340 записів, 93 дослідження) виявив, що докази зосереджені на аутичних здобувачах та індивідуалізованій академічній і когнітивній підтримці, тоді як соціальні, комунікативні результати й результати взаємодії з однолітками залишилися поза увагою, а освітню цінність переважно валідували дослідники, а не користувачі класів ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|Міждисциплінарний огляд ШІ для дислексії (Dabaghi, D'Urso and Sciarrone, 2026)]] охоплює 2018–2024 роки на 72 дослідженнях і виявляє, що ШІ використовується для виявлення, допоміжної підтримки та [[personalized-learning|персоналізації]], причому ці напрями розвиваються паралельно, а не в інтеграції, і галузь спрямовується більше технологічною можливістю, ніж консолідованою освітньою теорією. Його дослідження виявлення ([[sensor-and-gaze-analytics|ЕЕГ]], айтрекінг, моделі [[machine-learning|машинне навчання]]) показують діагностичну надію для ранньої інтервенції, але часто потребують спеціалізованого обладнання та контрольованих умов, що обмежує використання в звичайних аудиторіях. Це практичний тест, який цілий напрям постійно не проходить: підтримка має бути вбудована в курс, який студент насправді проходить.
+
+Одне первинне дослідження спостерігає саме використання, а не опитує про нього згодом. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett and Compton (2027)]] дали 24 студентам — 12 нейровідмінним і 12 нейротиповим — підсумовувати джерела в Microsoft Copilot і проговорювати повтор свого сеансу. Обидві групи підсумовували, посилалися на джерела, перефразовували й перевіряли; причини різнилися. Нейровідмінні учасники називали свої потреби обробки, використовували інструмент, щоб зберегти енергію та впоратися з виконавчими вимогами, описували його як скаффолдинг для академічної роботи, а деякі гуманізували взаємодію, тоді як нейротипові розповіді трималися швидкості та зручності.
 
 ## Аутизм і РДУГ в аудиторії
 
@@ -90,6 +92,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **Власні рецензенти галузі описують її як технологічно спрямовану,** що означає, що свідчення інтервенцій слабкі саме там, де рекомендації щодо проєктування найсильніші.
 
 - **Тепер існує порівняльне дослідження використання генеративного ШІ.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] опитували 477 японських студентів університетів та аспірантів із та без розладів нейрозвитку і не виявили статистично значущої різниці між групами за щотижневим використанням, самооціненими навичками, сприйнятими вигодами чи потребами в підтримці. Лише голосові та образні взаємодії були дещо вищими в групі з розладами нейрозвитку, тож наведена вище прогалина «одногруповості» тепер має пряме порівняння.
+
+**Викладацька позиція може бути ціллю дизайну.** Невелике дослідження користувачів із 21 молодою дорослою особою, 10 з яких мали інтелектуальні та розвиткові порушення, виявило, що нейровідмінні учасники ставилися до робота на базі ВММ як до партнера, якого можна навчати, даючи йому більше зворотного зв’язку й більше вказівок щодо середовища, ніж нейротипові учасники ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Дослідження проводилося в імітованому домі, а не в аудиторії, але воно підказує, що суб’єктність, а не лише підтримка завдання, належить до дизайн-брифу для нейровідмінних здобувачів.
 
 ## Зв’язки
 

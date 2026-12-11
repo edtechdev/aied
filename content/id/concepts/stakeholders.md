@@ -6,9 +6,9 @@ foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 translation_of: "concepts/stakeholders"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## Identitas lintas audiens
 
-Benang merah yang sama di antara pemangku kepentingan ini adalah **identitas** — rasa tentang siapa diri seseorang dan sedang menjadi siapa dalam kaitannya dengan AI dan dengan bidangnya. Basis pengetahuan memperlakukan identitas sebagai terdistribusi di seluruh audiens alih-alih milik satu kelompok saja.
+Benang merah yang sama di antara pemangku kepentingan ini adalah **identitas** — rasa tentang siapa diri seseorang dan sedang menjadi siapa dalam kaitannya dengan AI dan dengan bidangnya. Basis pengetahuan memperlakukan identitas sebagai terdistribusi di seluruh audiens alih-alih [[belonging|menjadi milik]] satu kelompok saja.
 
 - **Identitas pembelajar** — identitas disipliner, profesional, kreatif, dan akademik siswa yang terus berkembang ([[learner-identity|identitas pembelajar]]). Ia berbeda dari, tetapi terhubung secara kausal dengan, [[agency|agensi pembelajar]]: agensi adalah kapasitas [[situated-learning|terletak dalam situasi]] untuk bertindak, sementara identitas adalah rasa diri yang tahan lama yang terakumulasi dari tindakan agentik dan terancam oleh hilangnya kepengarangan serta keraguan kompetensi di bawah AI.
 - **Identitas guru** — pemahaman diri profesional pendidik ([[teacher-role|pengajaran]]), yang dibentuk ulang oleh AI sebagai pertanyaan tentang tujuan dan peran alih-alih keterampilan semata (lihat [[laidlaw-genai-identity-crisis-faculty-2026|GenAI sebagai krisis identitas]]).

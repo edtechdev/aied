@@ -1,7 +1,7 @@
 ---
 title: การให้คะแนนเรียงความอัตโนมัติ (Automated Essay Scoring)
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: '*คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ connected_concepts: [bias-mitigation, equity-in-ai-education, automated-assessme
 connected_articles: [xu-explainable-ai-essay-scoring-cot-2026, xin-auditable-automated-essay-scoring-2026, reflection-level-classification-hungarian-essays-2026, wraft-automated-writing-evaluation-argumentative-2026, automated-essay-scoring-critical-thinking-physics-2026, opraise-automated-marking-ai-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, zhang-races-consistent-essay-scoring-llms-2026, ai-scoring-language-bias-physics, choi-anchor-aes-prompting-2025, icle-plus-plus-essay-scoring, llms-do-not-grade-essays-like-humans-2026, psyscore-essay-scoring-zpd-feedback, self-referential-l2-writing-llm-assessment, aiawe-automated-writing-evaluation, automated-scoring-learning-diagnosis-mechanism-2026, llm-essay-scoring-feature-weighting-2026, llm-essay-assessment-framework-reliability-2026, falahat-chatgpt-grading-pharmacy-exams-2026, know-when-to-trust-ai-scoring-reliability-2026, swim-student-writing-simulation-2026, porcaro-ai-grading-benchmark-2026, ribeiro-teachers-writing-analytics-adoption-2026, llm-automated-essay-scoring-prompt-engineering-2026, liu-copilot-essay-rater-ethical-reasoning-2026]
 contributors: [editor]
 created: "2026-12-01T18:09:33-05:00"
-updated: "2026-12-01T18:09:33-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -89,11 +89,16 @@ updated: "2026-12-01T18:09:33-05:00"
 ### ความเชื่อมโยงกับแนวคิดที่เกี่ยวข้อง
 
 AES ตั้งอยู่ตรงจุดตัดของ[[automated-assessment|การประเมินแบบอัตโนมัติ]] [[writing-education|การศึกษาด้านการเขียน]] และ[[generative-ai|เอไอเชิงสร้างสรรค์]] มันเชื่อมโยงกับ[[formative-assessment|การประเมินเพื่อพัฒนา]]เมื่อใช้เพื่อให้ข้อเสนอแนะแทนการให้เกรด เชื่อมโยงกับ[[feedback|วงจรข้อเสนอแนะ]]เมื่อบูรณาการเข้ากับกระบวนการเขียนแบบวนซ้ำ และเชื่อมโยงกับ[[ai-literacy|การรู้เท่าทันเอไอ]]เมื่อนักการศึกษาเข้าใจและปรับเทียบเครื่องมือ AES แนวคิดเรื่อง[[assessment-validity|ความเที่ยงตรงของการประเมิน]]และ[[educational-measurement|การวัดทางการศึกษา]]เป็นสิ่งจำเป็นเพื่อให้คะแนน AES มีความหมายและเป็นธรรม
+
 - **ความสอดคล้อง ความคลาดเคลื่อน และสิ่งที่ตัวให้คะแนนแบบลูกผสมเพิ่มเข้ามา.** ในคลังข้อมูลการเขียนเชิงการตลาดแบบเปิดขนาดเล็ก LLM ให้คะแนนสูงกว่าทั้งกฎที่กำหนดผลได้และระบบลูกผสมที่ถ่วงน้ำหนักเท่ากันในแง่ความสอดคล้องสัมบูรณ์กับผู้ประเมินมนุษย์ (ICC(2,1) .435 เทียบกับ .266 และ .091) โดยระบบลูกผสมแย่กว่า LLM เดี่ยวอย่างมีนัยสำคัญ ขณะที่การกระจายของคะแนนและคำตอบที่เกือบว่างเปล่าหนึ่งรายการแสดงให้เห็นว่าค่าประมาณเช่นนี้ขึ้นกับการประกอบกันของคลังข้อมูลแรงเพียงใด ([[automated-scoring-marketing-posts-agreement-2026|Li, 2026]])
 
 ระบบเปิดก็เป็นส่วนหนึ่งของภาพนี้เช่นกัน: AiAWE ให้คะแนนเรียงความเชิงโต้แย้งด้วย Gemma-3-27B-it ที่ปรับด้วย LoRA ทำ QWK ได้ 0.828 และความสอดคล้องภายใน ±0.5 ของคะแนนมนุษย์ใน 90.56% ของเรียงความประเมิน 360 ชิ้น — และรายงานว่าขนาดของตัวแบบไม่ได้ทำนายประสิทธิภาพปลายทางได้อย่างน่าเชื่อถือภายใต้การปรับ LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]])
 
 - **"ตัวแบบที่พรอมป์ต์แล้วเห็นตรงที่สุดคือตัวให้คะแนนเรียงความที่แข็งแกร่งที่สุด"** บน ASAP 2.0 ความสอดคล้องที่ตีพิมพ์ระหว่างผู้ประเมินผู้เชี่ยวชาญสองคนคือ **κ 0.745** และไม่มีค่าประมาณจุดของตัวแบบที่พรอมป์ต์แล้วตัวใดไปถึงค่านั้น: 22 ตัวอยู่ในช่วง **0.155** ถึง **0.727** และสำหรับ **18** ตัว ช่วงความเชื่อมั่นทั้งหมดอยู่ต่ำกว่า ตัวให้คะแนน DeBERTa ที่ปรับแต่งละเอียดทำได้ **0.809** และกฎที่นับเพียงความยาวเรียงความทำได้ **0.636** ซึ่งสูงกว่า **16 จาก 22** ตัวแบบ แม้ว่าทุกตัวแบบยังคงมีความสอดคล้องเกินกว่าที่ความยาวอธิบายได้ [[porcaro-ai-grading-benchmark-2026|เส้นฐานที่ต้องเอาชนะคือตัวให้คะแนนที่ฝึกแล้ว ไม่ใช่ตัวแบบที่ยังมาไม่ถึง]]
+
+## หลักฐานล่าสุด
+
+งานศึกษาการวัดในปี 2026 นำ Microsoft Copilot เข้ามาเป็นผู้ให้คะแนนร่วมกับมนุษย์สิบคนบนเรียงความด้านการให้เหตุผลเชิงจริยธรรม 100 ฉบับ ความเข้มงวดของ Copilot (+0.73 logits) อยู่ในช่วงของมนุษย์ และมาตรวัดการให้คะแนนของมันเรียงลำดับได้ แต่ความสอดคล้องแบบตรงกับคู่ของมนุษย์ทรุดลงในเกณฑ์เชิงวิเคราะห์ (B = .15, C = .19, D = .28) แม้ค่าสัมประสิทธิ์อัลฟาจะเพิ่มขึ้นในเกณฑ์เหล่านั้น (เช่น .85 เป็น .90) การแยกที่ระดับเกณฑ์นี้รองรับการใช้เป็นส่วนเสริมสำหรับมิติรูบริกที่มีโครงสร้าง และการใช้วิจารณญาณของมนุษย์สำหรับมิติที่ต้องตีความ ดู[[liu-copilot-essay-rater-ethical-reasoning-2026]]
 
 ## ข้อเข้าใจผิดที่พบบ่อย
 

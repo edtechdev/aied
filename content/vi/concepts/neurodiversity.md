@@ -1,7 +1,7 @@
 ---
 title: "Đa dạng thần kinh (Neurodiversity)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-10T23:51:42-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: "concepts/neurodiversity"
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -48,6 +48,8 @@ Hai tổng quan định hình diện mạo của lĩnh vực, và cả hai đề
 - **Các lớp học tiểu học cho thấy cùng một sự tập trung.** Một tổng quan phạm vi về EdTech cho các lớp học tiểu học hòa nhập thần kinh (3,340 bản ghi được sàng lọc, 93 nghiên cứu) phát hiện bằng chứng tập trung vào người học tự kỷ cùng sự hỗ trợ học thuật và nhận thức được cá nhân hóa, trong khi các kết quả về xã hội, giao tiếp và tương tác với bạn học bị bỏ ngỏ và giá trị giáo dục được xác thực chủ yếu bởi các nhà nghiên cứu chứ không phải người dùng lớp học ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|Tổng quan liên ngành về AI cho chứng khó đọc (Dabaghi, D'Urso và Sciarrone, 2026)]] bao quát 2018–2024 với 72 nghiên cứu và phát hiện AI được dùng để phát hiện, hỗ trợ và [[personalized-learning|cá nhân hóa]], với các mạch này phát triển song song thay vì tích hợp, và lĩnh vực được dẫn dắt nhiều hơn bởi cơ hội công nghệ so với một lý thuyết giáo dục đã cố kết. Nghiên cứu phát hiện của nó ([[sensor-and-gaze-analytics|EEG]], theo dõi mắt, các mô hình [[machine-learning|học máy]]) cho thấy lời hứa chẩn đoán cho can thiệp sớm nhưng thường cần thiết bị chuyên dụng và điều kiện được kiểm soát, điều này hạn chế việc sử dụng trong các lớp học thông thường. Đó là phép kiểm thực tiễn mà toàn bộ mạch nghiên cứu này liên tục không vượt qua: hỗ trợ phải được nhúng trong khóa học mà một sinh viên thực sự đang theo học.
+
+Một nghiên cứu sơ cấp quan sát chính việc sử dụng thay vì khảo sát nó sau đó. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett và Compton (2027)]] cho 24 sinh viên, 12 người đa dạng thần kinh và 12 người thần kinh điển hình, tóm tắt các nguồn trong Microsoft Copilot và tường thuật lại phiên làm việc của chính họ. Cả hai nhóm đều tóm tắt, ghi nguồn, diễn đạt lại và kiểm tra; lý do thì khác nhau. Những người tham gia đa dạng thần kinh gọi tên các nhu cầu xử lý của mình, dùng công cụ để tiết kiệm năng lượng và quản lý các đòi hỏi của chức năng điều hành, mô tả nó như giàn giáo cho công việc học thuật, và một số nhân cách hóa tương tác, trong khi các tường thuật của người thần kinh điển hình xoay quanh tốc độ và sự tiện lợi.
 
 ## Tự kỷ và ADHD trong lớp học
 
@@ -81,6 +83,8 @@ Phía rủi ro có tài liệu riêng của nó. [[seung-basham-cognitive-offloa
 - **Chính những người tổng quan của lĩnh vực mô tả nó là do công nghệ dẫn dắt,** nghĩa là bằng chứng về can thiệp mỏng đúng ở nơi hướng dẫn thiết kế mạnh nhất.
 
 - **Một nghiên cứu so sánh giờ đây đã tồn tại cho việc sử dụng AI sinh tạo.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji và cộng sự (2026)]] khảo sát 477 sinh viên đại học và sau đại học Nhật Bản có và không có rối loạn phát triển thần kinh và phát hiện không có khác biệt có ý nghĩa nào giữa các nhóm về mức sử dụng hàng tuần, kỹ năng tự đánh giá, lợi ích được cảm nhận hay nhu cầu hỗ trợ. Chỉ các tương tác bằng giọng nói và hình ảnh nhích cao hơn ở nhóm rối loạn phát triển, nên khoảng trống đơn nhóm ở trên giờ đây đã có một nhóm so sánh trực tiếp.
+
+**Một lập trường giảng dạy có thể là mục tiêu thiết kế.** Một nghiên cứu người dùng nhỏ với 21 người trẻ trưởng thành, 10 người có khuyết tật trí tuệ và phát triển, phát hiện những người tham gia đa dạng thần kinh coi một robot chạy bằng LLM như một đối tác có thể dạy được, đưa cho nó nhiều phản hồi hơn và nhiều hướng dẫn về môi trường hơn những người tham gia thần kinh điển hình ([[jin-neurodivergent-teachers-llm-robot-2026|Jin và cộng sự, 2026]]). Nghiên cứu diễn ra trong một ngôi nhà mô phỏng, không phải lớp học, nhưng nó gợi ý rằng quyền chủ động, chứ không chỉ hỗ trợ nhiệm vụ, thuộc về bản mô tả thiết kế cho người học đa dạng thần kinh.
 
 ## Kết nối
 

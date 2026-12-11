@@ -1,7 +1,7 @@
 ---
 title: オンライン教育と学習
 created: "2026-10-10T22:45:47-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:38:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **遠隔教育。** 遠隔で学ぶ学習者のためにデザインされたプログラムで、しばしば大規模に、地域を越えて行われます（例：Open University の 20 万人以上の学習者）。遠隔学習は、24 時間 365 日で文脈に埋め込まれた AI 支援と、対面の監視の不可能さが最も顕著な場です。南アフリカの教員養成からの比較的エビデンスは、媒体そのものが準備性と結びついていることを示しています。[[ai-training-science-teacher-tpack-distance-2026|Mnguni et al. (2026)]] は、AI を統合した[[science-education|理科教育]]に関する[[self-report-measures|自己申告]]の TPACK が、キャンパス型の大学の最終学年の学生教員（64.0%）の方が遠隔教育大学（47.4%）よりも高いことを見出し、両方の場で最も弱いと報告された領域は教授内容的知識でした。この傾向は警告しています。遠隔プログラムは、同じ AI トレーニングが同じ準備性を生むと仮定することはできず、異なるのはトレーニングの存在ではなくそのデザインなのです。
 
 一つの非同期コースに共同登録した二つのキャンパスでは、19 人の学生のうち少なくとも一人についてキャンパス間の相互作用が生じませんでした。したがって共同登録は、オンラインコースが前提とする仲間の文脈を生み出す設計ではなく、履修計画上の事実にすぎません（[[aggarwal-genai-cybersecurity-2026|Aggarwal（2026年）]]）。
+
+**統合された効果は小さく、異質である。** オンライン学習における17の研究（22の効果量）のメタ分析では、統合されたHedgesの g = 0.357（95% CI [0.148, 0.566]、p = 0.006）、I² = 74.945% が見出された。サブグループの推定値は、記述的にはブレンディッド形式（g = 0.480）が完全オンラインのコース（g = 0.242）よりも高く、4〜8週間続く介入（g = 0.548）でも高かったが、著者らは一部のサブグループが少数の研究に依拠しているため、これらのパターンを探索的と位置づけている（[[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana & Susilana, 2026]]）。この推定値が支えるのは控えめな平均的便益であり、一様な便益ではない。対面の要素を持たないコースに当てはまるのは、完全オンラインの推定値である。
 
 ## オンライン教育と学習のための AI の機会と便益
 
@@ -115,6 +117,8 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 
 - **能動的で対話的な学習。** 学生を受動的に受け取らせるのではなく、させ、考えさせ続けるストラテジーを好みます——[[active-learning|アクティブラーニング]]、対話的な演習、[[socratic-method|ソクラテス的]]対話。答えを与えるのではなく推論を促す AI は、永続的な学習を築く生産的な苦闘と[[desirable-difficulties|望ましい困難]]を保ちます。
 - **足場を張られた誘導的な支援。** 学習者の進歩とともにフェードする[[scaffolding|足場]]を用い、学習者がツールに依存するのではなく自分の学習を方向づけられるよう、[[self-regulated-learning|自己調整学習]]の支援をデザインします。
+- **関与だけでなく、中断のために設計する。** 仕事の電話の後に戻ってきた学習者は、続ける前に自分がどこにいたかを再構成しなければならない。ある概念的枠組みは、この必要と他の4つの学習者の必要を、AI支援の設計に対応づけ、短い再開のメモ、未解決の問い、そして取り組める次の一歩を一つ提案している（[[shen-psychological-barriers-ai-online-learning-2026|Shenら、2026]]）。同じ枠組みは、頻繁なプロンプトや不透明な推薦が新たな負担になりうると警告しており、再開の支援は任意であり、集中した作業の間は静かであるべきだとする。
+
 - **協同的で議論に基づく学習。** オンラインのディスカッションと[[group-work|グループワーク]]を意図的に構造化します。[[collaborative-learning|協同学習]]の活動を用い、AI が参加するときには、その進行支援と同輩としての役割を調整します。
 - **介入はツールではなく役割の設計である。** オンラインの大学院コースで、[[learners|学習者]]に司会、分析、論者の役割を交代で割り当て、生成的AIをパートナーとすることで、グループのマインドマップの内容得点が1〜5のSOLO尺度で M = 3.65 から M = 4.59 に上がり（z = 3.771、p < 0.001）、一方でノードと枝の数は統計的に平坦なままでした（[[cheng-symbiotic-role-design-human-genai-collaboration-2026|Chengら（2026年）]]）。
 - **真正で過程を明らかにする評価。** [[authentic-assessment|真正な評価]]と、過程——下書き、口頭での弁護、自己説明、省察的な[[eportfolio|ポートフォリオ]]——を捉える評価へ移行します。それらはより AI に耐性があり、本物の理解を明らかにします。

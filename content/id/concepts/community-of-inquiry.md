@@ -8,9 +8,9 @@ technology: [generative-ai]
 level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-12-10T19:18:56-05:00"
 translation_of: "concepts/community-of-inquiry"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ GenAI mengacaukan asumsi bahwa indikator kehadiran dapat diatribusikan terutama 
 
 Sebuah tinjauan cakupan atas 21 studi menemukan bukti yang tidak merata di ketiga kehadiran: kehadiran sosial diperiksa dalam 13 studi, kognitif dalam 10, dan pengajaran hanya dalam 5, dan setiap studi kehadiran pengajaran memeriksanya bersama kehadiran lain. Kehadiran kognitif mengelompok pada eksplorasi dan integrasi, resolusi paling tidak terlihat, dan desain diskusi atau berbasis tugas dikaitkan dengan kehadiran kognitif sementara agen pedagogis dan desain yang ekspresif secara sosial dikaitkan dengan kehadiran sosial ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
 
-Bukti jaringan empiris kini mendasari klaim-klaim tersebut: dalam sebuah kuasi-eksperimen di mana 63 mahasiswa sarjana Tiongkok (33 dengan chatbot GPT-4o mini, 30 tanpa) menganotasi bacaan bersama di CollaboRead selama lima tugas mingguan. [[network-analysis|Analisis jaringan epistemik]] menunjukkan kelas yang dibantu mengikat kehadiran sosial pada integrasi dan resolusi sementara kelas kontrol mengikat kehadiran sosial pada pemicuan dan eksplorasi (sumbu X U = 25.00, p = 0.01, r = 1.00; sumbu Y U = 13.00, p = 1.00, r = 0.04), dengan [[self-report-measures|Keterlibatan]] kognitif dan emosional yang dilaporkan sendiri lebih tinggi di kelas yang dibantu. Ketiga kehadiran kemudian terpisah *di dalam* kondisi alih-alih antarkondisi: kelompok berprestasi tinggi memulai 1407 permintaan umpan balik dari 2319 anotasi (60.7%) berbanding 737 dari 2167 (34.0%) pada kelompok berprestasi rendah, yang bertahan dalam lingkaran swa-rujuk dan lemah memanfaatkan perancah itu.([[genai-social-annotation-epistemic-network-analysis-2026|Pan dkk., 2026]])
+Bukti jaringan empiris kini mendasari klaim-klaim tersebut: dalam sebuah kuasi-eksperimen di mana 63 [[undergraduate-education|mahasiswa sarjana]] Tiongkok (33 dengan chatbot GPT-4o mini, 30 tanpa) menganotasi bacaan bersama di CollaboRead selama lima tugas mingguan. [[network-analysis|Analisis jaringan epistemik]] menunjukkan kelas yang dibantu mengikat kehadiran sosial pada integrasi dan resolusi sementara kelas kontrol mengikat kehadiran sosial pada pemicuan dan eksplorasi (sumbu X U = 25.00, p = 0.01, r = 1.00; sumbu Y U = 13.00, p = 1.00, r = 0.04), dengan [[self-report-measures|Keterlibatan]] kognitif dan emosional yang dilaporkan sendiri lebih tinggi di kelas yang dibantu. Ketiga kehadiran kemudian terpisah *di dalam* kondisi alih-alih antarkondisi: kelompok berprestasi tinggi memulai 1407 permintaan umpan balik dari 2319 anotasi (60.7%) berbanding 737 dari 2167 (34.0%) pada kelompok berprestasi rendah, yang bertahan dalam lingkaran swa-rujuk dan lemah memanfaatkan perancah itu.([[genai-social-annotation-epistemic-network-analysis-2026|Pan dkk., 2026]])
 
 Alih-alih sebagai alat, mitra dialogis, atau "kehadiran keempat" yang spekulatif, GenAI paling baik dipahami sebagai **kondisi epistemik** — pengaruh meresap yang menyusun ulang bagaimana kehadiran diberlakukan, ditafsirkan, dibuktikan, dan ditata kelola melalui keluaran yang terlihat maupun logika data pelatihan, algoritmik, dan platform yang tak terlihat.
 

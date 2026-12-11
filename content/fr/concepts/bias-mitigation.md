@@ -57,7 +57,7 @@ La réduction des biais importe parce que l'[[ai-education|IA en éducation]] n'
 
 L'équité est la dimension la moins examinée de la littérature comparant notation par IA et notation humaine : sur douze études recensées, dix étaient muettes sur le biais démographique, linguistique ou social, et le genre était la seule dimension testée ([[xu-recentering-humans-ai-assisted-writing-scoring-2026|Xu, Lu et Abdi, 2026]]).
 
-## Sources of bias
+## Sources de biais
 
 La recherche documente l'entrée du biais à de multiples points de la chaîne de traitement :
 
@@ -77,7 +77,7 @@ La recherche documente l'entrée du biais à de multiples points de la chaîne d
 
 **Une exactitude agrégée peut masquer un modèle incapable de repérer les étudiants en difficulté.** [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et coll. (2026)]] ont entraîné trois familles de modèles sur une même cohorte estonienne et l'ont scindée de deux façons. Sur l'ensemble équilibré, les familles étaient comparables. Sur la partition déséquilibrée, avec 125 étudiants sous le premier quartile contre 328 au-dessus, les arbres de décision, un réseau bayésien et des forêts aléatoires atteignaient 8 %, 12 % et 16 % de rappel pour les élèves faibles à 80 % de précision, et seul le modèle neuro-symbolique dépassait 50 %.
 
-## Mitigation approaches
+## Approches d'atténuation
 
 La recherche illustre plusieurs stratégies complémentaires :
 
@@ -94,7 +94,7 @@ La recherche illustre plusieurs stratégies complémentaires :
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et coll. (2026)]] ont comparé la repondération au débiaisement adverse sur deux jeux de données de prédiction et ont constaté qu'aucun des deux ne dominait : l'entraînement adverse augmentait l'exactitude dans ASSISTments tout en élargissant deux mesures de disparité, et le schéma s'inversait dans OULAD.
 
-## Mitigation across the AI pipeline
+## L'atténuation tout au long de la chaîne de traitement de l'IA
 
 La réduction des biais n'est pas un correctif unique mais un processus continu couvrant la chaîne de traitement :
 
@@ -105,11 +105,11 @@ La réduction des biais n'est pas un correctif unique mais un processus continu 
 5. **L'évaluation et l'audit** — auditer les modèles selon diverses conditions d'identité (langue, genre, culture) et exiger une explicabilité pour faire apparaître les biais.
 6. **La supervision humaine** — conserver une revue [[human-in-the-loop-ai|avec intervention humaine]], en particulier pour les cas peu confiants ou à enjeux élevés.
 
-## Relationship to related concepts
+## Relation avec les concepts apparentés
 
 La réduction des biais est le mécanisme technique par lequel l'[[equity-in-ai-education|équité]] est opérationnalisée, et une exigence centrale de l'[[ethics|éthique]] et d'une conception responsable de l'IA. Elle rejoint l'[[ai-ed-evaluation|évaluation d'une intervention d'IA en éducation]] (le biais comme critère d'évaluation), la [[educational-measurement|mesure en éducation]] et l'[[assessment-validity|validité de l'évaluation]] (l'équité dans la notation), et la [[privacy|vie privée]] (comme préoccupation voisine d'IA responsable). Elle rejoint aussi la [[cognitive-offloading|dépendance excessive]] (puisque les systèmes biaisés sont particulièrement nocifs lorsqu'on leur fait trop confiance) et l'[[ai-literacy|littératie en IA]] (aider les utilisateurs à reconnaître et à questionner une IA biaisée).
 
-## Implications for AI in education
+## Implications pour l'IA en éducation
 
 - **Auditer toute la chaîne de traitement :** le biais peut entrer aux étapes des données, du modèle, des invites, de la notation et du déploiement — agir sur toutes.
 - **Tester selon diverses conditions d'identité :** évaluer les tuteurs IA, les systèmes de notation et de recommandation pour détecter un comportement différencié selon la langue, le genre, la culture et le handicap.

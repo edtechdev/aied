@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
 connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-01T18:15:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-01T19:02:16-05:00"
+updated: "2026-12-10T23:34:20-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -65,7 +65,7 @@ updated: "2026-12-01T19:02:16-05:00"
 
 หลายเส้นด้ายตัดขวางทุกสาขาวิชา แม้จะคลี่ออกมาแตกต่างกันในแต่ละสาขา:
 
-- **สาขาวิชาในฐานะระบบกิจกรรม** [[jiang-genai-activity-theory-disciplines-2026|Jiang และคณะ (2026)]] แสดงให้เห็นในนักศึกษาปริญญาตรี 560 คนในห้าอาณาบริเวณวิชาการว่า สังกัดสาขาวิชามีความสัมพันธ์อย่างมีนัยสำคัญกับ**ความถี่ในการใช้และแนวปฏิบัติในการเปิดเผย** GenAI ของนักศึกษา — สาขาวิชาทำหน้าที่เป็น[[activity-theory-aied|ระบบกิจกรรม]]ที่บรรทัดฐาน นโยบาย และความคาดหวังเชิงบทบาทกำหนดว่าผู้เรียนมีส่วนร่วมและเปิดเผยการใช้ GenAI อย่างไร นี่คือหลักฐานตรงที่ว่าเอไอในการศึกษาไม่เป็นกลางต่อสาขาวิชา
+- **สาขาวิชาในฐานะระบบกิจกรรม** [[jiang-genai-activity-theory-disciplines-2026|Jiang และคณะ (2026)]] แสดงให้เห็นใน[[undergraduate-education|นักศึกษาปริญญาตรี]] 560 คนในห้าอาณาบริเวณวิชาการว่า สังกัดสาขาวิชามีความสัมพันธ์อย่างมีนัยสำคัญกับ**ความถี่ในการใช้และแนวปฏิบัติในการเปิดเผย** GenAI ของนักศึกษา — สาขาวิชาทำหน้าที่เป็น[[activity-theory-aied|ระบบกิจกรรม]]ที่บรรทัดฐาน นโยบาย และความคาดหวังเชิงบทบาทกำหนดว่าผู้เรียนมีส่วนร่วมและเปิดเผยการใช้ GenAI อย่างไร นี่คือหลักฐานตรงที่ว่าเอไอในการศึกษาไม่เป็นกลางต่อสาขาวิชา
 - **รูปร่างของ "สหวิทยาการ" เองถูกกำหนดโดยสาขาวิชา** [[xia-ai-interdisciplinary-higher-education-review-2026|Xia และคณะ (2026)]] ทบทวนแบบ [[meta-analysis-systematic-review|PRISMA]] จาก 59 การศึกษา จำแนกรูปแบบการศึกษาสหวิทยาการหกแบบที่มีเอไอปรากฏอยู่: การบูรณาการสะเต็ม (n = 26), กลุ่มผู้เรียนที่มีพื้นหลังข้ามสาขา (n = 14), สาขาที่ไม่ใช่สะเต็ม (n = 10), เนื้อหาการเรียนรู้ข้ามสาขา (n = 10), การบูรณาการระหว่างสายสะเต็ม (n = 8) และ STEAM (n = 2) การกระจายนี้เป็นข้อค้นพบระดับสาขาวิชา ไม่ใช่ระดับเครื่องมือ: สหวิทยาการที่เอไอสนับสนุนมีสะเต็มเป็นเจ้าบ้านอย่างท่วมท้น และกลุ่มผู้เรียนที่มีพื้นหลังข้ามสาขาถูกศึกษาบ่อยกว่าสาขาที่ไม่ใช่สะเต็มซึ่งกลุ่มเหล่านั้นมีไว้เพื่อเชื่อม การทบทวนยังแสดงว่าหน้าที่ของเอไอแบบเดียวกันเกิดซ้ำในบริบทเหล่านี้ — ผู้ช่วย (n = 43) ผู้ประเมิน (n = 22) ตัวแทน (n = 14) ผู้เฝ้าติดตาม (n = 9) — ขณะที่ผลเชิงการรู้คิด พฤติกรรม และอารมณ์ของมันแตกต่างตามสาขาวิชาและผู้มีส่วนได้ส่วนเสีย โดยนักศึกษาเป็นกลุ่มที่ถูกศึกษามากที่สุดอย่างท่วมท้น (n = 57) รองลงมาคือครู (n = 26) และบุคลากรฝ่ายบริหารแทบไม่ถูกตรวจสอบเลย (n = 4)
 - **การสอนแบบตัวต่อตัวและผลป้อนกลับ** ระบบติวเตอร์เอไอ ([[intelligent-tutoring|การสอนแบบตัวต่อตัวด้วยเอไอ]] [[intelligent-tutoring|การสอนแบบตัวต่อตัวอัจฉริยะ]] [[feedback|ผลป้อนกลับ]] [[ai-feedback-quality|คุณภาพผลป้อนกลับของเอไอ]]) ปรากฏในเกือบทุกสาขาวิชา ตั้งแต่ติวเตอร์[[math-education|คณิตศาสตร์]]และ[[physics-education|ฟิสิกส์]]ไปจนถึงผลป้อนกลับด้าน[[writing-education|การเขียน]]และ[[language-learning|ภาษา]] สาขาวิชากำหนดว่าอะไรนับเป็นผลป้อนกลับที่ดี — ถูก/ผิดในคณิตศาสตร์ คุณภาพของข้อโต้แย้งในการเขียน ความคล่องแคล่วในภาษา
 - **การประเมินและการวัดผล** [[automated-assessment|การประเมินอัตโนมัติ]] [[automated-assessment|การให้เกรดอัตโนมัติ]] [[automated-essay-scoring|การให้คะแนนเรียงความอัตโนมัติ]] และ[[formative-assessment|การประเมินเพื่อการเรียนรู้]]ถูกจินตนาการใหม่โดยเอไอในทุกสาขาวิชา แต่โครงสร้างการให้คะแนนต่างกัน (ความแม่นยำเชิงกระบวนการ เทียบกับความลึกเชิงตีความ เทียบกับสมรรถนะเชิงสื่อสาร)

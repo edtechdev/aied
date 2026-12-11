@@ -1,7 +1,7 @@
 ---
 title: งานกลุ่ม (Group Work)
 translation_of: concepts/group-work
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [academic-integrity, agency]
@@ -21,7 +21,7 @@ connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning,
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -45,7 +45,7 @@ updated: "2026-12-01T20:51:42-05:00"
 ## ทำไมงานกลุ่มจึงยากโดยการออกแบบ
 
 - **การเอาเปรียบเพื่อนและการหลบเลี่ยงงานทางสังคม** สมาชิกบางคนลดการมีส่วนร่วมของตนและภาระงานถูกกระจายไปยังเพื่อนที่กระตือรือร้นกว่า ขอบเขตภาระงาน ขนาดกลุ่ม และ[[writing-education|การเขียน]]เพิ่มโอกาสเกิดขึ้น ขณะที่กลไกความรับผิดชอบและความเชื่อในประสิทธิภาพของกลุ่มลดโอกาสนั้น
-- **ความรับผิดชอบเป็นเรื่องเชิงความสัมพันธ์ไม่แพ้เชิงโครงสร้าง** ในฮ่องกง ซึ่งหนึ่งในการศึกษาการประเมินกลุ่มถูกทำขึ้น นักศึกษาปริญญาตรีมักเลือก*ไม่*รายงานการเอาเปรียบเพื่อรักษาความสัมพันธ์ระหว่างบุคคล โดยทำงานนั้นเองแทนที่จะเผชิญหน้ากับปัญหา [[agency|ความเป็นตัวของตัวเอง]]ของนักศึกษาจึงอาจอยู่ในรูปของการไล่ล่าคะแนนขณะหลีกเลี่ยงความขัดแย้ง
+- **ความรับผิดชอบเป็นเรื่องเชิงความสัมพันธ์ไม่แพ้เชิงโครงสร้าง** ในฮ่องกง ซึ่งหนึ่งในการศึกษาการประเมินกลุ่มถูกทำขึ้น [[undergraduate-education|นักศึกษาปริญญาตรี]]มักเลือก*ไม่*รายงานการเอาเปรียบเพื่อรักษาความสัมพันธ์ระหว่างบุคคล โดยทำงานนั้นเองแทนที่จะเผชิญหน้ากับปัญหา [[agency|ความเป็นตัวของตัวเอง]]ของนักศึกษาจึงอาจอยู่ในรูปของการไล่ล่าคะแนนขณะหลีกเลี่ยงความขัดแย้ง
 - **การทำงานร่วมกันต้องถูกออกแบบ ไม่ใช่สันนิษฐานเอา** เมื่อภาระงานถูกแบ่งเป็นงานย่อยที่เป็นอิสระต่อกันได้ นักศึกษาจะเลือกทางนั้น และกลุ่มก็กลายเป็นรูปแบบการส่งงานมากกว่าความพยายามทางปัญญาร่วมกัน [[chen-zou-genai-group-assessment-agency-2026|Chen และ Zou (2026)]] พบว่าสามในสิบห้ากลุ่มของพวกเขาทำเช่นนี้ — แบ่งงาน ทำงานบน "แพลตฟอร์มส่วนตัว" และไม่เคยรวมความสามารถ GenAI ของแต่ละคนเข้าด้วยกัน แม้ความสอดคล้องจะเป็นเกณฑ์การประเมินที่ระบุไว้ชัดเจน
 - **กระบวนการกับผลผลิต** งานกลุ่มแข็งแรงที่สุดเมื่อกระบวนการถูกประเมินควบคู่กับผลลัพธ์ ซึ่งต้องอาศัย[[peer-assessment|การประเมินโดยเพื่อน]]หรือตัวกลางที่มองเห็นได้อื่น ๆ มากกว่าชิ้นงานสุดท้ายเพียงชิ้นเดียว
 - **[[equity-in-ai-education|ความเสมอภาค]]และ[[inclusive-learning|การเรียนแบบมีส่วนร่วม]]** บรรทัดฐานการมีส่วนร่วม ภาษา และความมั่นใจกระจายไม่เท่ากันภายในกลุ่ม [[neurodivergent-computing-students|นักศึกษาที่มีความหลากหลายทางระบบประสาท]]รายงานว่าต้องการงานที่มีโครงสร้างชัดเจน ทีมเล็กที่คงที่ และบทบาทที่นิยามไว้ชัดเจน — ข้อกำหนดที่เครื่องมือทำงานร่วมกันด้วยเอไอมักถูกสร้างสำหรับผู้เรียน "โดยเฉลี่ย" จึงมักไม่รองรับ

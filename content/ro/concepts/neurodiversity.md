@@ -1,7 +1,7 @@
 ---
 title: Neurodivergență
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learners]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: "concepts/neurodiversity"
-source_updated: "2026-12-04T18:30:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -83,6 +83,8 @@ Partea de risc are propria literatură. [[seung-basham-cognitive-offloading-swld
 - **Revizorii domeniului îl descriu ca fiind condus de tehnologie,** ceea ce înseamnă că dovezile despre intervenții sunt subțiri exact acolo unde îndrumarea de proiectare este cea mai puternică.
 
 - **Există acum un studiu comparativ pentru utilizarea IA generative.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] au chestionat 477 de studenți universitari și masteranzi japonezi cu și fără tulburări de dezvoltare neurologică și nu au găsit nicio diferență semnificativă între grupuri în privința utilizării săptămânale, a competențelor autoevaluate, a beneficiilor percepute sau a nevoilor de sprijin. Doar interacțiunile vocale și vizuale au fost ușor mai ridicate în grupul cu tulburări de dezvoltare, așa că decalajul cu un singur grup de mai sus are acum un comparator direct.
+
+**O atitudine didactică poate fi chiar ținta de design.** Un mic studiu cu utilizatori pe 21 de tineri adulți, 10 cu dizabilități intelectuale și de dezvoltare, a constatat că participanții neurodivergenți au tratat un robot alimentat de un LLM ca pe un partener predabil, oferindu-i mai mult feedback și mai multă îndrumare privind mediul decât participanții neurotipici ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Studiul s-a desfășurat într-o locuință simulată, nu într-o sală de clasă, dar sugerează că agentivitatea, nu doar sprijinul pentru sarcină, își are locul în tema de proiectare pentru cursanții neurodivergenți.
 
 ## Conexiuni
 

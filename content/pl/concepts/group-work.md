@@ -10,7 +10,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning,
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -45,7 +45,7 @@ Praca grupowa zajmuje szczególne miejsce w [[higher-ed|szkolnictwie wyższym]] 
 ## Dlaczego praca grupowa jest trudna z założenia
 
 - **Pasożytnictwo i próżniactwo społeczne.** Niektórzy członkowie ograniczają swój wkład, a obciążenie zostaje przeniesione na bardziej zaangażowanych kolegów. Zakres zadania, wielkość grupy i [[writing-education|skład]] zwiększają to prawdopodobieństwo; mechanizmy odpowiedzialności i poczucie skuteczności grupy je zmniejszają.
-- **Odpowiedzialność jest relacyjna, nie tylko strukturalna.** W Hongkongu, gdzie przeprowadzono jedno z badań nad ocenianiem grupowym, studenci często świadomie *nie* zgłaszali pasożytnictwa, by chronić relacje międzyludzkie, i wykonywali pracę sami zamiast stawiać czoła problemowi. [[agency|Sprawczość]] studentów może więc przybierać formę dążenia do oceny przy jednoczesnym unikaniu konfliktu.
+- **Odpowiedzialność jest relacyjna, nie tylko strukturalna.** W Hongkongu, gdzie przeprowadzono jedno z badań nad ocenianiem grupowym, [[undergraduate-education|studenci]] często świadomie *nie* zgłaszali pasożytnictwa, by chronić relacje międzyludzkie, i wykonywali pracę sami zamiast stawiać czoła problemowi. [[agency|Sprawczość]] studentów może więc przybierać formę dążenia do oceny przy jednoczesnym unikaniu konfliktu.
 - **Współpracę trzeba zaprojektować, a nie założyć.** Tam, gdzie zadanie można podzielić na niezależne podzadania, studenci wybierają tę drogę, a grupa staje się formatem składania pracy, a nie wspólnym przedsięwzięciem intelektualnym. [[chen-zou-genai-group-assessment-agency-2026|Chen i Zou (2026)]] zastali trzy z piętnastu grup robiących dokładnie to — dzielących pracę, pracujących na „indywidualnych platformach” i nigdy nieszczególnie łączących swoich indywidualnych możliwości generatywnej SI, nawet gdy spójność była wyraźnym kryterium oceny.
 - **Proces a produkt.** Praca grupowa jest najmocniejsza, gdy proces ocenia się obok wyniku, co wymaga [[peer-assessment|oceniania rówieśniczego]] lub innych widocznych produktów pośrednich, a nie jednego końcowego wytworu.
 - **[[equity-in-ai-education|Równość]] i [[inclusive-learning|włączanie]].** Normy dotyczące wkładu, język i pewność siebie rozkładają się w grupach nierówno. [[neurodivergent-computing-students|Studenci neuroróżnorodni]] zgłaszają potrzebę ustrukturyzowanych zadań, małych i stałych zespołów oraz jasno określonych ról — wymagań, których narzędzia współpracy z SI, często budowane dla „przeciętnego” uczącego się, rutynowo nie spełniają.

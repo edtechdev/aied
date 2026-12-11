@@ -1,7 +1,7 @@
 ---
 title: Wykrywanie SI
 translation_of: concepts/ai-detection
-source_updated: '2026-11-30T08:22:50-05:00'
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_resources: [process-feedback]
 type: concept
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:46-05:00'
-updated: '2026-12-01T17:08:46-05:00'
+updated: "2026-12-10T21:48:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -131,6 +131,12 @@ Pytanie konstruktywne przesuwa się z „jak powstrzymać studentów przed używ
 - **Poza wykrywaniem: dialog zamiast inwigilacji.** Praktyczny opis ramy weryfikacji uczenia się Grand Canyon University ([[best-response-student-ai-dialog-2026|Mandernach 2026]]) argumentuje, że najlepszą odpowiedzią na [[student-ai-interaction|użycie SI przez studentów]] jest dialog, a nie wykrywanie. Ponieważ detektory są niewiarygodne (i stronnicze wobec osób piszących nienatywnie), GCU przestało pytać „czy student użył SI?", a zamiast tego prosi studentów o wykazanie zrozumienia w krótkiej rozmowie — rozszerzenie [[authentic-assessment|przeprojektowania oceniania]], które traktuje wykrywanie jako ślepą uliczkę, a weryfikację jako dobre nauczanie.
 
 - **Poleganie wyprzedza pewność, kosztem nauczania.** W badaniu 20 profesjonalistów szkolnictwa wyższego 15 zgłosiło duże instytucjonalne poleganie na oprogramowaniu do wykrywania SI, podczas gdy tylko 4 wyraziło co do niego pewność, a respondenci opisywali „[[pedagogy|pedagogiczne]] wypalenie" z pilnowania, które wypierało [[learning-design|projektowanie uczenia się]] i mentoring studentów ([[evaluation-age-ai-output-evidence-2026|Chowdhury i Khan (2026)]]).
+
+**Najmocniejszy techniczny argument za wykrywaniem wciąż mierzy niewłaściwą rzecz.** AIDetx2 obsłużył trzy zadania w jednym potoku na 923 162 próbkach: klasyfikację człowiek–SI, przypisanie do modelu produkującego i lokalizację segmentów hybrydowych. Dostrojony BERT osiągnął AUPRC 0,948 wobec 0,931 dla modeli lekkich ([[silva-aidetx2-explainable-ai-text-detection-2026|Silva i in., 2026]]). Cały tekst SI pochodził z pięciu modeli o otwartych wagach, więc prawda odniesienia benchmarku jest syntetyczna z pochodzenia, a era działała jako zmienna zakłócająca. To są warunki kontrolowane, o których mówi powyższy zarzut, że nie przenoszą się na rzeczywiste zgłoszenia: detektor zwalidowany na znanym pochodzeniu nie został zwalidowany w przypadku, który ma znaczenie.
+
+## Najnowsze dowody
+
+Oceny autorstwa SI dokonywane przez wykładowców działały jak przesiew o wysokiej czułości i niskiej swoistości w badaniu oceniających z 2026 r.: przy najbardziej czułym progu 41 z 66 dodatnich oznaczeń dotyczyło prac napisanych przez człowieka, co daje wskaźnik fałszywych odkryć 62,1%. Autorzy konkludują, że podejrzenie powstałe podczas oceniania nie jest dopuszczalną podstawą dowodową ustalenia nieuczciwości akademickiej i nie powinno zastępować wykrywania SI w decyzjach o skutkach. Zob. [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]].
 
 ## Częste błędne przekonania
 

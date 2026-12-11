@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Mitigazione del bias
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T21:21:20-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-27T01:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ La ricerca della knowledge base illustra diverse strategie complementari:
 - **Audit dell'intera pipeline:** l'[[antiskillbench-persona-skills-privacy-2026|audit persona-skills]] e gli audit sistematici come quello del filtro paternalistico mostrano il valore di sottoporre i modelli ad audit attraverso condizioni identitarie prima della messa in esercizio.
 - **La misurazione dell'equità è ampiamente assente dove l'analisi si scala.** Una revisione di portata PRISMA-ScR di 421 studi che applicano l'NLP alla valutazione dell'insegnamento da parte degli studenti ha trovato una metrica formale di equità in soli 8 studi (1,9%) e rischio di uso istituzionale in 18, mentre i limiti dello studio comparivano nel 70,5% e le protezioni della privacy nel 42,3%; gli autori leggono questa coesistenza come l'[[llm|adozione degli LLM]] che allarga il repertorio tecnico senza guadagni proporzionali in validazione o rendicontazione sull'uso responsabile ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **La dimensione del gruppo non è un proxy dello svantaggio:** due dei sei metodi di equità a posteriori indirizzavano le correzioni verso gruppi già avvantaggiati perché usavano la dimensione del gruppo per definire lo svantaggio; riassegnare lo svantaggio in base alla disparità osservata ha reindirizzato un metodo ma ha lasciato l'altro a ribaltare zero predizioni — un limite su ciò che la mitigazione a posteriori può rivendicare ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+
+- La neutralità del prompt non elimina lo stereotipo nella generazione di immagini; lo sposta. In un seminario post-laurea sui media in cui gli studenti scrivevano prompt senza alcun genere, una richiesta generica di un professore che tiene una lezione ha restituito professori maschi bianchi in giacca e cravatta in tre esecuzioni, e le donne sono comparse solo alla quarta e alla quinta. La categoria vuota è stata riempita dalla distribuzione di addestramento anziché dalla formulazione. Nominare l'argomento ha invece cambiato l'immagine: aggiungendo "sul femminismo" lo studioso è stato sostituito da un poster di slogan. Il prompting neutro funziona come diagnosi del [[generative-ai|prior del modello]], non come rimedio ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] hanno confrontato la riponderazione con il debiasing avversariale su due dataset di previsione e hanno trovato che nessuno dei due dominava: l'addestramento avversariale alzava l'accuratezza su ASSISTments ampliando due misure di disparità, e il pattern si invertiva su OULAD.
 

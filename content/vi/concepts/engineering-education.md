@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục kỹ thuật (Engineering Education)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-11T00:03:29-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,7 +12,7 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/engineering-education"
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -32,7 +32,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 
 - Kỹ thuật là một nghề mà quyết định của người tốt nghiệp ảnh hưởng đến an toàn công cộng và hạ tầng. Nếu sinh viên dựa vào AI để làm công việc thiết kế và [[problem-solving|giải quyết vấn đề]], điều gì đang bị đặt cược mà sẽ không quan trọng trong một môn học thuần túy học thuật?
 - Giảng viên kỹ thuật trong cùng một khoa thường nắm giữ những mô hình tinh thần về AI khác nhau căn bản — một số coi nó là một "tác nhân" xã hội, số khác coi nó là một "công cụ" kỹ thuật. Những cách định khung khác biệt đó có thể thay đổi việc sinh viên học được gì với AI tùy thuộc vào việc họ gặp giảng viên nào như thế nào?
-- Học tập thực hành trong phòng thí nghiệm và [[embodied-learning|học tập mang tính thể hiện]] từ lâu đã định nghĩa giáo dục kỹ thuật. Nếu AI có thể mô phỏng hoặc thậm chí tự động hóa các nhiệm vụ thiết kế, liệu trải nghiệm thực hành vẫn còn quan trọng — hay thực sự có điều gì đó bị mất đi khi thực hành trở thành mô phỏng?
+- Học tập thực hành trong [[virtual-labs|phòng thí nghiệm]] và [[embodied-learning|học tập mang tính thể hiện]] từ lâu đã định nghĩa giáo dục kỹ thuật. Nếu AI có thể mô phỏng hoặc thậm chí tự động hóa các nhiệm vụ thiết kế, liệu trải nghiệm thực hành vẫn còn quan trọng — hay thực sự có điều gì đó bị mất đi khi thực hành trở thành mô phỏng?
 - Một hướng nghiên cứu đánh giá sự hiểu kỹ thuật bằng cách theo dõi cử chỉ của sinh viên song song với lời nói của họ, phát hiện rằng sự gắn kết chặt giữa cử chỉ và lời nói là dấu hiệu của sự hiểu khái niệm mạch lạc. Đôi tay của một sinh viên có thể tiết lộ điều gì về sự hiểu mà chỉ lời nói của họ có thể che giấu?
 - Nghiên cứu phát hiện hướng dẫn đạo đức về AI trong kỹ thuật chủ yếu hướng tới sinh viên và mang tính tuân thủ, với trách nhiệm giải trình tương hỗ yếu đối với giảng viên và tổ chức. Việc sử dụng AI an toàn trong kỹ thuật thực sự nên là trách nhiệm của ai?
 
@@ -52,8 +52,9 @@ Nghiên cứu giáo dục kỹ thuật mang tính đặc thù bởi nó nằm �
 
 - **Ẩn dụ của chính sinh viên vượt quá những gì công cụ mang lại:** [[ai-engineering-education-balancing-act|Kudina (2026)]] phát hiện 100 sinh viên kỹ thuật đánh giá LLM cao nhất cho hỗ trợ viết, làm rõ khái niệm và lập trình, song lại định khung chúng như "nhà tiên tri" và "gia sư" — quyền uy và [[personalized-learning|cá nhân hóa]] mà một bộ sinh văn bản xác suất không thể cung cấp, một "lạc quan tàn nhẫn" phụ thuộc vào các kỹ năng kiểm chứng mà sinh viên còn đang xây dựng.
 
-- **Nhúng AI vào bộ môn, không đặt bên cạnh:** một [[curriculum-design|chương trình]] kỹ thuật nhiệt dựa trên dự án đã gấp học máy vào các chủ đề nhiệt hiện hữu ở các cấp nhập môn, ứng dụng và nâng cao thay vì thêm các khóa khoa học máy tính, và những sinh viên đại học chỉ đáp ứng yêu cầu đầu vào tối thiểu tạo ra các dự án yếu hơn so với các bạn học sau đại học ([[mechanical-engineering-ai-curriculum-2026|Li và cộng sự (2026)]]).
+- **Nhúng AI vào bộ môn, không đặt bên cạnh:** một [[curriculum-design|chương trình]] kỹ thuật nhiệt dựa trên dự án đã gấp học máy vào các chủ đề nhiệt hiện hữu ở các cấp nhập môn, ứng dụng và nâng cao thay vì thêm các khóa khoa học máy tính, và những [[undergraduate-education|sinh viên đại học]] chỉ đáp ứng yêu cầu đầu vào tối thiểu tạo ra các dự án yếu hơn so với các bạn học sau đại học ([[mechanical-engineering-ai-curriculum-2026|Li và cộng sự (2026)]]).
 - **[[intelligent-tutoring|Dạy kèm bằng AI]] và phản hồi cho các khóa kỹ thuật [[quantitative-research|định lượng]]:** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin và cộng sự (2026)]] giới thiệu Arthur, một trợ giảng AI cung cấp phản hồi cá nhân hóa theo thời gian thực trên các Câu hỏi Công thức Tính toán trong một khóa Kinh tế Kỹ thuật bậc đại học — một lĩnh vực mà các lời giải viết tay, phi cấu trúc đã chặn các hỗ trợ AI trước đó. Đường ống toàn vòng đời của nó (tuyển chọn các bài nộp viết tay đã chấm trước đây, [[machine-learning|tăng cường dữ liệu]] bằng che giấu ngẫu nhiên, các mạng chẩn đoán XGBoost theo từng câu hỏi, và một giao diện web ngân hàng câu hỏi dựa trên hội thoại) đưa ra một con đường có thể mở rộng cho [[ai-feedback-quality|phản hồi AI]] trên các khóa kỹ thuật thiếu dữ liệu số có cấu trúc, và khung này được thiết kế để khái quát hóa cho các CFQ trong các bộ môn kỹ thuật khác.
+- **Dạy kèm bị ràng buộc bởi prompt có thể đưa sinh viên từ việc sửa lỗi sang cơ chế.** Trong một nghiên cứu dựa trên thiết kế một nhánh, 18 sinh viên kỹ thuật năm cuối làm việc với một trợ lý được đặt prompt theo kiểu Socratic đã chuyển dịch sang các giải thích về nguyên nhân gốc trong những kịch bản năng lượng tái tạo, không có điều kiện so sánh hay kiểm tra duy trì ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer và cộng sự, 2026]]).
 
 - **AI vì tính bền vững, được tích hợp chứ không theo mô-đun.** Khung AI-SEE bốn trụ cột (dẫn dắt bởi trí tuệ, trao quyền xanh, dẫn đầu trách nhiệm, tích hợp thực hành) phân bố AI khắp chương trình kỹ thuật; trong một nghiên cứu tình huống kỹ thuật giao thông với 144 sinh viên, sinh viên báo cáo sự tham gia ở các cấp độ cá nhân, học thuật, nghề nghiệp và xã hội, với lập luận về tính bền vững được mang vào gia đình và mạng lưới bạn học ([[liu-ai-sustainable-engineering-education-2026|Liu và cộng sự (2026)]]).
 - **Một studio giàu công cụ có thể làm giảm hiệu quả mà không cải thiện sản phẩm.** Trong một [[arts-and-media-education|studio thiết kế]] kiến trúc với 27 sinh viên, các nhóm dùng đường ống AI sinh tạo cộng [[virtual-and-augmented-reality|XR]] cho thấy mức giảm trước–sau lớn hơn ở [[self-efficacy|tự hiệu quả]] thiết kế (β = −1.675) và kỳ vọng kết quả (β = −2.088) so với nhóm đối chứng, trong khi một kính thực tế ảo cho mỗi sinh viên không tạo ra sự cộng tác được phối hợp ([[genai-xr-architectural-design-education-2026|Xiao và cộng sự, 2026]]).

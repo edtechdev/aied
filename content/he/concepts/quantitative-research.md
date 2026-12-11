@@ -1,14 +1,14 @@
 ---
 title: מחקר כמותי
 created: "2026-10-12T19:07:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -99,7 +99,7 @@ connected_articles: [access-not-enough-ai-tutoring-2026, genai-can-harm-teaching
 
 - **חוזקות:** דיוק וכוח סטטיסטי; כלילות לאוכלוסיות מוגדרות; היסק סיבתי (בעזרת עיצובים ניסוייים); כיסוי יעיל של דגימות גדולות; מצטבר ואפשר להשוואה בין מחקרים.
 - **מגבלות:** לוכד את הנמדד, ולעיתים מפספס תהליך, משמעות והקשר (ראו [[qualitative-research|מחקר איכותני]]); הטית דיווח-עצמי; מכשירים יכולים למדוד את המבנה הלא-נכון (ראו [[educational-measurement|בעיות מדידה]]); מתאם ללא סיבתיות; עשוי להיות מלאכותי ואיטי ביחס לשינוי ב-AI.
-- **איחוד התוצאות יכול להיכשל בקנה מידה של סקירה.** סקירת PRISMA של 103 מחקרים על GenAI בהשכלה גבוהה לא ביצעה מטא-אנליזה מכיוון שהעיצובים, המשווים והמדדים היו אינם הומוגניים מדי, ודיווחה על הסכמה בטיפולוגיית תוצאות ב-κ = 0.781 במקום ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
+- **איחוד התוצאות יכול להיכשל בקנה מידה של סקירה.** סקירת PRISMA של 103 מחקרים על GenAI בהשכלה גבוהה לא ביצעה מטא-אנליזה מכיוון שהעיצובים, המשווים והמדדים היו הטרוגניים מדי, ודיווחה על הסכמה בטיפולוגיית תוצאות ב-κ = 0.781 במקום ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi & Samaha (2026)]]).
 
 שיטות כמותיות ו[[qualitative-research|איכותניות]] הן משלימות — עבודה כמותית מספקת רוחב וכוח סיבתי, עבודה איכותנית מספקת עומק ומשמעות. [[mixed-methods-research|עיצובי שיטות-מעורבות]] משלבים ביניהן. ראו [[research-methods-aied|שיטות מחקר ב-AIED]] להשוואה המלאה בין שיטות ולניגודים בין עיצובים ניסוייים, סקרים, איכותניים ואחרים.
 

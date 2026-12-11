@@ -1,9 +1,9 @@
 ---
 title: AI 素養
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
@@ -176,6 +176,8 @@ AI 素養也需要為最年幼的學習者提供發展上適切的形式。[[ai-
 研究中有另一條支線，把 AI 素養當成一種政治與知識論實踐：誰建構了系統、它承載誰的知識、誰被監控，以及學習者可以拒絕什麼。這條支線現在有自己的頁面：[[critical-ai-literacy|批判性 AI 素養]]，涵蓋意識化、抵抗、隱喻、創作與政策批判。它的關切連到 [[critical-pedagogy|批判教育學]]、[[equity-in-ai-education|公平]] 與 [[information-and-media-literacy|資訊與媒體素養]]。
 
 社會物質的批判橫切過技能框架。[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]] 主張，LLM 讓素養的分散性格變得可見，而以個別學習者為中心的能力框架無處安放基礎設施。[[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang 與 Jin（2026）]] 主張，「學習 AI」的要求本身就可能規訓那些拒絕的人。[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]] 發現，只檢查準確性的學生仍然接受概念上被壓平的作品，而同時判斷細微差異與聲音的學生則會重新改寫它。
+
+介入證據比那些框架所暗示的更單薄。[[contextual-sycophancy-ai-literacy|一項關於情境性諂媚的多輪研究]] 給予參與者提示與 AI 素養介入，發現這並未阻止他們自身的錯誤被帶進模型的建議或最終答案，儘管它確實降低了立場模仿；決定人們最終表現的是基準正確率，而不是這項訓練。
 
 ## AI 素養在 STEM 教育中
 

@@ -1,9 +1,9 @@
 ---
 title: "Educația pentru lectură"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:01:32-05:00"
 translation_of: "concepts/reading-education"
-source_updated: "2026-12-05T09:40:00-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education]
@@ -95,6 +95,8 @@ Fluența în ciclul primar timpuriu este deocamdată excepția: într-o școală
 Cel mai amplu test al unui tutore de lectură bazat pe IA de până acum este un studiu doză-răspuns, nu un studiu experimental. În Irlanda de Nord, 5,004 elevi din P3, P5, P7 și Year 8 au folosit Amira Learning în 114 școli. Îmbunătățirea la propria măsură de lectură a platformei a crescut de la o mărime a efectului de 0.06 sub 10 minute pe săptămână la 0.45 la 30 de minute sau mai mult. O comparație pereche a 778 de perechi a plasat diferența dintre nivelurile superioare la 0.25. Doar 7.03% dintre elevi au atins dozajul prevăzut, iar fiecare măsură provenea din interiorul platformei, astfel încât curba descrie practica pe sarcinile Amira tot atât de mult cât descrie creșterea în lectură ([[afonso-reading-with-ai-northern-ireland-2026|Afonso and Alexander, 2026]]).
 
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes și colegii (2026)]] au testat dacă un chatbot îi ajută pe cititori într-un experiment preregistrat cu 344 de elevi din clasa a X-a din șapte școli secundare englezești. Fiecare elev a citit două pasaje de istorie cu un LLM, cu luare de notițe sau cu ambele; trei zile mai târziu, luarea de notițe singură a depășit LLM-ul la reținerea literală (d = 0.44), înțelegere (d = 0.38) și reamintirea liberă (d = 0.21). LLM + notițe au recuperat o parte din teren la primele două, dar nu la reamintirea liberă (beta = -0.08, p = .854). Studenții au evaluat LLM-ul ca mai ușor, mai util și mai plăcut, în timp ce au obținut scoruri mai mici, iar 25.63% dintre cei din condiția combinată au copiat peste 70% din formulările acestuia în notițele lor.
+
+**Alfabetizarea fundamentală timpurie este o problemă de design diferită.** Un ghid Fab AI din 2026 susține că un tutore de lectură bazat pe IA trebuie să cunoască corespondența sunet–simbol a limbii-țintă, să introducă sunetele într-o secvență validată și să furnizeze text decodabil — capacități pe care instrumentele generale de lectură și standardele de referință existente pentru tutoriatul cu IA nu le testează în mare parte ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo și Davidson, 2026]]).
 
 ## Idei greșite frecvente
 

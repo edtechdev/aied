@@ -1,16 +1,16 @@
 ---
 title: Învățarea situată
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/situated-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -48,6 +48,7 @@ Cercetarea tratează învățarea situată nu doar ca pe o teorie abstractă, ci
 - **Dispozitive [[curriculum-design|curriculare]] situate.** [[ai-literacy|Alfabetizarea în IA]] poate fi dezvoltată prin *Episoade de învățare situată* — instrumente active de [[teacher-role|predare]] (anticipare, producere, reflecție) care construiesc competențe de IA prin [[problem-solving|rezolvare de probleme]] din lumea reală, nu prin instruire abstractă.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli et al., 2023]])
 - **Evaluarea situată în învățarea [[design-based-research|bazată pe design]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] și-au fundamentat studiul în teoria învățării situate și în [[pedagogy|pedagogia]] designului iterativ, evaluând 80 de postere de design ale studenților în rolurile de instructor, recenzent-coleg și evaluator de granturi. [[prompt-engineering|Ingineria prompturilor]] conștientă de rol a produs un feedback evaluativ calitativ diferit — instructorii încurajatori și orientați spre proces, colegii susținători și conversaționali, evaluatorii de granturi formali și orientați spre rezultate — diferențe care erau epistemice, nu doar stilistice, aducând în prim-plan aspecte diferite ale practicii de design. Aceasta arată cum evaluarea situată, specifică rolului, poate fi emulată de un [[llm|LLM]] atunci când este sprijinită de o [[rubrics|rubrică]] semantic precisă și cum evaluarea în învățarea bazată pe design decurge din sarcina autentică și din rolurile ei, în loc să fie separată de acestea.
 - **Etica situată a IA.** Raționamentul etic despre IA este el însuși cel mai bine tratat ca *situat* — fundamentat în contextul cultural-istoric și ecologic, nu în principii abstracte.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al., 2026]])
+- **Judecata profesională se comportă ca un act situat, nu ca o trăsătură stabilă.** Sun (2026) le-a cerut la 487 de profesori K-12 să judece patru viniete didactice cu GenAI după potrivirea profesională, apoi după intenția de a acționa, rezultând 1.948 de observații în pereche. În acel eșantion 453 de profesori (93,0 la sută) și-au schimbat judecata cel puțin o dată, cu o varianță de 0,693 între profesori și de 0,628 în interiorul lor ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). O orientare generală spre responsabilizare nu a reușit să prezică judecata la nivel de caz (b = −0,033), în timp ce integritatea profesională a prezis-o (b = 0,289), ceea ce susține predarea judecății prin cazuri, nu prin dispoziții.
 
 Învățarea situată se leagă strâns de [[embodied-learning|învățarea întruchipată]] (ambele subliniază ancorarea cogniției în context și acțiune), de [[distributed-cognition|cogniția distribuită]] (învățarea distribuită între oameni, instrumente și contexte), de [[experiential-learning|învățarea experiențială]] și de teoria [[constructivist|constructivistă]]. În educația cu IA, ea fundamentează critica învățării decontextualizate și dezincarnate: un design de IA care îi menține pe învățăcei ancorați în practica autentică păstrează situarea de care are nevoie învățarea durabilă.
 

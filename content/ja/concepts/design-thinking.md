@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: デザイン思考
 created: "2026-10-10T22:12:24-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T20:52:46-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-
 - **発達させられる学生の技能としてのデザイン思考。**ポリテクニコ・ディ・ミラノにおける[[genai-usage-design-students-survey|デザイン学生によるGenAIの利用]]は、初期の発想に重い段階に集中した非常に頻繁な利用を報告しました——しかし高い採用は、知覚されたプロジェクトの所有感や創造性を減らしませんでした。これは、著作性と過程の透明性に関する[[ai-literacy|aIリテラシー]]と[[academic-integrity|学術的インテグリティ]]の議論に直接情報を与えます。
 - **デザインの教授法と教育者の枠組みにおけるAI。**デザイン思考はまた、教育者がAIを支援する学習をどう築くかを構造化します。[[gaide-vibe-coding-k12-teachers|GAIDE]]は、[[vibe-coding|バイブコーディング]]を通じてAIを活用した道具をつくるK-12の教師のための、デザイン思考に基づく枠組みを提供し、教師のAIリテラシーを高め、[[educational-development|教育開発]]と[[professional-training|職場学習]]として「つくることで学ぶ」ことを支えます。[[dot-framework-survey-2026|DOT枠組みの調査]](n=72)は、デザイン思考を開放系の理論に根づけ、実務家が反復的なプロンプトとコンテンツの生成を頻繁に使う一方、ニーズの把握とフィードバックのループは十分に使わないことを見出しました——AIを[[human-in-the-loop-ai|ヒューマン・イン・ザ・ループ]]の監視の下で誤りうる共知的な協働者として具体化する、実践対理論の隔たりです。[[social-robot-study-companions|学生と共に開かれた社会性ロボットを共創する]]ことさえ、ダブルダイヤモンド(デザイン思考の変種)を応用し、修復可能性と[[open-source|オープンソース]]の原理が学びが続く場になるように、建造物をアクセシビリティを軸に再設計しました。
 
-**マインドセット自体が測定可能であり、プログラムを通じて動きます。** [[design-thinking-aigc-fashion-film-2026|Liu ら（2026）]]は、AIGC を用いるファッション・フィルムの学生 409 人においてデザイン思考のマインドセットの 5 次元を検証し、3 年生が 5 次元すべてで高く、アブダクティブ推論（0.865）と創造的な自信（0.760）が最大の標準化差であったことを見出しました。これは、生成された代替案だけでは証拠立てられない、[[design-education|デザイン教育]]の成果です。
+**[[mindset|マインドセット]]自体が測定可能であり、プログラムを通じて動きます。** [[design-thinking-aigc-fashion-film-2026|Liu ら（2026）]]は、AIGC を用いるファッション・フィルムの学生 409 人においてデザイン思考のマインドセットの 5 次元を検証し、3 年生が 5 次元すべてで高く、アブダクティブ推論（0.865）と創造的な自信（0.760）が最大の標準化差であったことを見出しました。これは、生成された代替案だけでは証拠立てられない、[[design-education|デザイン教育]]の成果です。
 
 ## 実践的な指針
 

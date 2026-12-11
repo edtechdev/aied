@@ -1,7 +1,7 @@
 ---
 title: "Lingkungan Belajar sebagai Sistem"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Sikap ini adalah bricolage, dan penting untuk menyatakan secara eksplisit tradis
 
 **Teori jaringan-aktor.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] memperlakukan artefak non-manusia sebagai peserta jaringan yang konstitutif, bukan sebagai alat yang digunakan manusia, dan memodelkan kreativitas sebagai efek kemunculan dari jaringan sosioteknis — interaksi triadik stabilisasi, destabilisasi, dan restabilisasi yang ditelusuri melalui problematisasi, interessement, enrollment, dan mobilisasi. Kontribusi teori ini di sini adalah penegasan bahwa agen AI adalah aktor dalam jaringan, bukan instrumen seorang aktor, dan bahwa efeknya muncul melalui restabilisasi jaringan, bukan melalui fiturnya.
 
+Ruang belajar diproduksi, bukan diberikan, dan produksinya memotong lintas tingkat. Dengan membaca 16 sesi bersama 22 orang muda melalui triad Lefebvre, Dyer dan koleganya menempatkan default pelatihan sebuah model dan asumsinya tentang disabilitas dalam ruang terbayang, keinginan seorang pembelajar untuk melihat dirinya dalam gambar dalam ruang terhayati, dan klik "recreate"-nya dalam praktik spasial. Pengecualian muncul dalam tumbukan ketiganya, sehingga tidak ada yang berubah pada tingkat kursus atau institusi sebelum sebuah alat gambar yang dibuat khusus menghapus anak yang meminta gambar dirinya dan temannya. Default representasional adalah sifat lingkungan, yang dapat diuji dalam [[learning-design|desain pembelajaran]] alih-alih hanya melalui [[bias-mitigation|audit bias]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer dkk., 2026]]).
+
 **Konektivisme.** Konektivisme adalah tradisi yang paling langsung memberi izin memperlakukan lingkungan belajar sebagai jaringan simpul dan tautan, bukan sebagai wadah bagi pikiran individu.
 
 ## Menggunakan Sikap Ini dalam Penelitian
@@ -100,7 +102,7 @@ Penggunaan pada tingkat desain adalah merencanakan konsekuensi pada tingkat-ting
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, dan Brezovec (2026)]] berargumen bahwa AI generatif lebih berarti bukan melalui keluaran terisolasi, melainkan sebagai **infrastruktur perantara makna**: melalui transduksi semantik, ia memformat ulang prompt, [[rubrics|rubrik]], umpan balik, dan genre disiplin menjadi bentuk yang masuk akal secara komunikatif, mengubah siapa yang dapat diakui sebagai peserta yang sah. Itu adalah klaim sistem tentang lingkungan, bukan tentang alat, dan menghubungkan sikap ini dengan [[equity-in-ai-education|ekuitas]] — inklusi dan eksklusi menjadi proses komunikatif selektif, bukan sifat kemampuan individu.
 
-## Hubungan dengan Konsep Terkait
+## Batas dengan Konsep yang Berdekatan
 
 [[ai-education|AI dalam pendidikan]] adalah konsep payung, dan sikap ini adalah salah satu lensa analitisnya. Sikap ini paling dekat dengan [[learning-design|desain pembelajaran]] dan [[curriculum-design|desain kurikulum]] pada tingkat mata kuliah, serta dengan [[research-methods-aied|metode penelitian]] dan [[ai-ed-evaluation|evaluasi]], yang menentukan tingkat apa yang diukur suatu studi. [[governance|Tata kelola]], [[educational-policy-ai|kebijakan]], dan [[institutional-ai-infrastructure|infrastruktur institusional]] memiliki tingkat institusional; [[change-management|manajemen perubahan]] adalah praktik memindahkan institusi dari satu kondisi stabil ke kondisi stabil lainnya.
 

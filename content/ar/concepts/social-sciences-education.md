@@ -10,10 +10,10 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
-updated: "2026-11-22T17:00:00-05:00"
+updated: "2026-12-10T22:17:44-05:00"
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -60,7 +60,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## حيث تكون المجموعة رقيقة
 
-**علم النفس: يُؤخذ منه عيّنات أكثر مما يُدرَس.** صار للتخصص صفحته الخاصة الآن، [[psychology-education|تعليم علم النفس]]، لأنه يحمل من الأدلة على مستوى المقرر أكثر مما تحمله بقية المجموعة مجتمعة. وما يلي هو الملخص على مستوى المجموعة وسبب وجوده. فمعظم أدلة علم النفس تأتي من دراسات تجنّد طلاب علم النفس بوصفهم مشاركين ميسورين بدلًا من أن تفحص منهج علم النفس. وأربعة استثناءات تنظر في المقرر نفسه. استبدل [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]] التقويم بالأقران في «تكليف إعلامي» لعلم النفس في السنة الثانية بـChatGPT، في مهمة تحوّل مقالًا منشورًا إلى بيان إعلامي وفيديو. ونشر [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] «R-Tutor» عبر مقرر برمجة R مدته فصل دراسي لطلاب علم النفس الجامعيين في توبنغن، مسجّلًا مسبقًا وطوليًا.
+**علم النفس: يُؤخذ منه عيّنات أكثر مما يُدرَس.** صار للتخصص صفحته الخاصة الآن، [[psychology-education|تعليم علم النفس]]، لأنه يحمل من الأدلة على مستوى المقرر أكثر مما تحمله بقية المجموعة مجتمعة. وما يلي هو الملخص على مستوى المجموعة وسبب وجوده. فمعظم أدلة علم النفس تأتي من دراسات تجنّد طلاب علم النفس بوصفهم مشاركين ميسورين بدلًا من أن تفحص منهج علم النفس. وأربعة استثناءات تنظر في المقرر نفسه. استبدل [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]] التقويم بالأقران في «تكليف إعلامي» لعلم النفس في السنة الثانية بـChatGPT، في مهمة تحوّل مقالًا منشورًا إلى بيان إعلامي وفيديو. ونشر [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] «R-Tutor» عبر مقرر برمجة R مدته فصل دراسي لطلاب علم النفس [[undergraduate-education|الجامعيين]] في توبنغن، مسجّلًا مسبقًا وطوليًا.
 
 اختباران آخران يفحصان ما يعرفه طلاب علم النفس وكيف يحكمون. قدّمت [[mental-health-literacy-students-llms-2026|Richter and colleagues]] ثلاثين عبارة عن الصحة النفسية إلى 150 طالب علم نفس، وإلى أربعة نماذج لغوية كبيرة عبر 80 تشغيلة لكلٍّ منها. واختبر [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]] ما إذا كانت ثقافة الذكاء الاصطناعي تنبئ بالحكم الأخلاقي التطبيقي عبر 531 طالبًا جامعيًا، باستخدام ست حالات قصيرة.
 

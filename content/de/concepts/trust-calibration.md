@@ -1,7 +1,7 @@
 ---
 title: Vertrauenskalibrierung
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-10T17:44:35-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,7 @@ Agentenbezogene soziale Wahrnehmungen, nicht Genauigkeit, bildeten die Glaubwür
 
 - **Lernende können die absichtliche Fehlbarkeit eines Peer-Agenten als Fehlfunktion deuten.** In der Copa-Studie wurde den Lernenden mitgeteilt, dass der Agent falsch liegen könnte, und sie wurden gebeten, seine Vorschläge zu bewerten. Wenn ein Vorschlag ihr Modell verschlechterte, kamen mehrere zu dem Schluss, der Agent habe falsche Informationen gegeben, und wechselten zu Versuch und Irrtum, statt die Begründung erneut zu prüfen. Ein Design, das epistemische Handlungsfähigkeit schützt, indem es Antworten vorenthält, setzt daher eine Kalibrierungsfähigkeit voraus, über die die Lernenden in dieser Studie noch nicht verfügten, was Peer-Agenten-Designs stärkere Grenzen setzt als Tutoring-Agenten ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn et al., 2025]]).
 - **Kalibrierung braucht eine Überprüfung, keine bloße Exposition.** [[trust-ai-assistants-consistently-wrong-2026|Jones et al. (2026)]] fanden, dass ein Modell, das in jeder vorangegangenen Interaktion falsch gelegen hatte, dennoch 48 % der Teilnehmenden überzeugte, wenn diese kein Feedback erhielten, gegenüber 21 %, die sich auf ein durchgängig korrektes Modell verließen, sobald Feedback vorlag.
+- **Das Vorenthalten von Antworten kann Vertrauen und Verlassenheit in unterschiedliche Richtungen bewegen.** In einer Prä-Post-Studie mit 40 Postgraduierten erhöhte ein sokratischer Agent, der direkte Antworten verweigerte, das Vertrauen, während die selbstberichtete Verlassenheit unverändert blieb und die wahrgenommene Benutzerfreundlichkeit sank, was die Autoren als Verschiebung hin zu kritischem statt bequemlichkeitsbasiertem Vertrauen lesen ([[sun-socratic-questioning-trust-reliance-2026|Sun et al., 2026]]). Das Design ist eine Ein-Gruppen-Studie ohne Kontrolle, sodass die Entkopplung suggestiv und nicht kausal ist.
 
 ### Kalibrierung als Designproblem
 

@@ -10,8 +10,8 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-24T09:30:00-05:00"
-updated: "2026-11-29T12:46:38-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T22:19:22-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:

@@ -1,6 +1,7 @@
 ---
 title: Nadhari ya Kujitambua (SDT)
 created: "2026-10-13T06:15:00-04:00"
+updated: "2026-12-10T23:06:04-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -8,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-determination-theory
-source_updated: "2026-11-24T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -41,8 +42,6 @@ connected_articles: [family-school-autonomy-support-genai-2026, dual-ai-learning
 
 SDT inatumika zaidi katika utafiti wa Akili Bandia katika elimu [[research-methods-aied|(utafiti)]] kama lenzi ya nadharia kwa mifumo ya AI inayokabili wanafunzi na waelimishaji. Dai la kati la nadhari — kuwa motisha si kiasi tu wanafunzi walio nacho bali ubora unaoundwa na mazingira ya kijamii na kiteknolojia — unaifanya ihusiane moja kwa moja na maswali kuhusu jinsi zana za AI zinavyoathiri [[student-engagement|ushiriki]], kudumu, na [[learning-gains|matokeo ya kujifunza]]. Makala katika hifadhi hii ya maarifa yanatumia SDT katika miktadha mitatu kuu: maendeleo ya kitaalama ya walimu, ushiriki wa kujifunza unaopatanishwa na AI, na kompyuta ya kihisia.
 
-Uhuru, si urahisi, ndio uliobeba faida ya motisha hapa. [[rct|Jaribio la nasibu]] la mikono mitatu liligundua kuwa mwalimu anayezuia vidokezo, aliyewaacha wanafunzi wakijenga suluhisho lao wenyewe, alikuwa kikundi pekee kilichoinua motisha ya ndani (2.82 dhidi ya 2.42), wakati ChatGPT isiyo na vikomo, inayotoa jibu, haikuinua (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
-
 ### Mada kuu za utafiti
 
 **Maendeleo ya kitaalama ya walimu yanayotegemea SDT** yanatumia kanuni za nadhari za kuunga mkono mahitaji ili kuandaa waelimishaji kwa AI. **[[teacher-education-ai-literacy-sdt-2026|Chiu et al.]]** walisoma walimu 382 wa [[k-12|shule ya sekondari]], na waligundua kuwa maendeleo ya kitaalama yanayounga mkono mahitaji yaliyokuwa na msingi wa SDT yanaongeza [[ai-literacy|ujuzi wa AI]] ya walimu na hukuza ushiriki wa tabia unaodumu katika jamii za kujifunza za kitaalama mtandaoni. Uchanganuzi wa [[qualitative-research|kina]] ulitambua mikakati tisa ya ubini inayounga mkono uhuru, uwezo, na uhusiano — ikifungua pengo kati ya maendeleo ya kitaalama yaliyotengwa na jamii za kujifunza za kitaalama.
@@ -53,17 +52,25 @@ Matokeo ya darasa yanayopingana yanaonyesha kuwa mahitaji hayaenda pamoja: miong
 
 - **Upatikanaji si matumizi.** Kwa wanafunzi 406 wa Madarasa 5–8 wakiandika mara mbili, mara bila zana za kidijitali na mara na GenAI ya hiari, kuridhika kwa uhuru kulishuka (Δ = −0.28) huku udhibiti wa wastani ukibaki thabiti na kiwango cha matumizi ya AI hakikutabiri uanachama wa profaili ([[schweder-motivational-organization-ai-writing-sdt-2026|Schweder na Grahl (2026)]]).
 
-Jaribio la usanidi linafanya uwazi zaidi: miongoni mwa wanafunzi 498 wa uzazi wa kitabibu, matumizi ya GAI yalihusishwa kwa udhaifu tu na kuridhika kwa mahitaji (β = 0.155) na yalibainika kuwa hayana lazima kwa ushiriki wa juu, huku kuridhika kwa mahitaji ya uwezo ikiwa hali ya msingi katika usanidi wenye nguvu zaidi ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
+Uhuru, si urahisi, ndio uliobeba faida ya motisha hapa. [[rct|Jaribio la nasibu]] la mikono mitatu liligundua kuwa mwalimu anayezuia vidokezo, aliyewaacha wanafunzi wakijenga suluhisho lao wenyewe, alikuwa kikundi pekee kilichoinua motisha ya ndani (2.82 dhidi ya 2.42), wakati ChatGPT isiyo na vikomo, inayotoa jibu, haikuinua (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
+
+Utafiti wa mahojiano wa eneo moja wa watu kumi na watu watano katika chuo kikuu kimoja cha Uingereza, wafanyakazi wanane na wanafunzi saba, unategemea sharti ambalo masudio haya yanashikilia bila kubadilika: iwapo tathmini inategemea kazi hiyo. Washiriki walielezea zana zile zile kama zinazounga mkono mahitaji wakati wa mawazo ya hatari ndogo, msimbo mkubwa zaidi wa matumizi ukiwa na marejeleo 11, na kama zinazokatisha tamaa mahitaji mara alama zilipohusika, ambapo kuepuka [[ai-detection|alama ya kugunduliwa]] kulichukua nafasi ya kujihusisha na nyenzo kama motisha. Waandishi wanasoma uwezo kama ulioridhika na kuzuiwa katika tendo lile lile — umefikiwa wakati wa kukamilisha, ambayo ndiyo inayoruhusu ujumuishaji ambao uwezo unahitaji kurukwa — na wanaiita Kitendawili cha Mmomonyoko wa Ufanisi. Usomaji ni wa tafsiri, si uliopimwa ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
+Jaribio la usanidi linafanya uwazi zaidi: miongoni mwa wanafunzi 498 wa [[undergraduate-education|uzazi wa kitabibu]], matumizi ya GAI yalihusishwa kwa udhaifu tu na kuridhika kwa mahitaji (β = 0.155) na yalibainika kuwa hayana lazima kwa ushiriki wa juu, huku kuridhika kwa mahitaji ya uwezo ikiwa hali ya msingi katika usanidi wenye nguvu zaidi ([[genai-learning-engagement-medical-undergraduates-2026|He et al. (2026)]]).
 
 Katika ngazi ya pamoja, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] waliainisha shughuli 18 za uundaji wa mifano ya kihisabati zilizopatanishwa na ChatGPT-4o dhidi ya uhuru, uwezo na uhusiano wa pamoja, pamoja na vipengele vya [[sociocultural-learning|udhibiti unaoshirikiwa kijamii]]. ChatGPT-4o ilionekana kuwa na tija kwa uwezo na uhuru lakini yenye mipaka kwa uhusiano, na shughuli chache ziliulenga moja kwa moja.
 
 **Njia mbili kutoka hali ya kujifunza hadi matumizi ya AI.** [[dual-ai-learning-pathways-sdt-2026|Shen na Arunrugstichai (2026)]] wanaunganisha SDT na mfano wa Hook wa ushiriki wa tabia ili kueleza kwa nini matumizi ya GenAI yanatofautiana kutoka msaada wa ujenzi hadi utegemezi wa kudhibitiwa. Katika data ya utafiti wa sekta ya **wanafunzi 508 wa chuo kikuu** wenye historia tofauti za shule ya juu na miktadha ya sasa (Uchina na Uthai), ripoti za nyuma za **shinikizo la shule ya juu dhidi ya msaada wa uhuru** zilitabiri kwa njia tofauti ni njia ipi ya mbili wanafunzi walifuata hadi chuo kikuu — moja kuelekea matumizi ya GenAI ya ujenzi na huria na nyingine kuelekea utegemezi wa kudhibitiwa — na matokeo yalikuwa thabiti katika uchanganuzi wa vikundi vingi vya miktadha tofauti. Mfano unaunganisha michakato ya motisha ya SDT na ubora unaohisiwa wa kujifunza unaosaidiwa na AI, ukiweka msaada wa uhuru kama kigezi kinachoelekeza wanafunzi kuelekea matumizi ya AI ya tija badala ya utegemezi.
+
+Kigezi cha uhuru ni maana wanayoiambatanisha wanafunzi na zana, si nafasi ya kuchagua peke yake. Miongoni mwa wanafunzi 333 wa ubuni wa shahada ya kwanza, uhuru unaohisiwa ulitabiri maadili ya AI (beta = .584), AI kwa manufaa ya jamii (.558) na mtazamo chanya kwa AI (.533) kwa nguvu zaidi kuliko kitu kingine chochote katika mfano. Njia yake isiyo ya moja kwa moja hadi [[self-regulated-learning|kujifunza kwa kujidhibiti]] (.287) ilikuwa kubwa kuliko njia yake ya moja kwa moja (.203), wakati [[critical-thinking|ufikiri mahususi]] ulilisha mitazamo hiyo hiyo kwa udhaifu zaidi (.180 hadi .287). Msaada wa uhuru kwa hivyo hufikia masomo ya AI yanayodhibitiwa kupitia kile wanafunzi wanaamini kuwa zana ina thamani, njia ya uwakilishi ambayo maelezo ya kuridhika kwa mahitaji hayaibainishi ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
 
 - **ChatGPT na mahitaji ya SDT katika kujifunza lugha:** [[chatgpt-english-language-learning-malaysia|Annamalai et al. (2026)]] walitumia lenzi ya SDT na wanafunzi 25 wa vyuo vikuu ya Malaysia, wakigundua kuwa ChatGPT inasaidia uhuru, uhusiano, na uwezo katika [[language-learning|kujifunza Kiingereza]] — ikiongeza sarufi, uandishi, na kazi za mazungumzo huku ikiwaruhusu [[teacher-role|waelimishaji]] kuzingatia mafunzo ya kiwango cha juu.
 
 **SDT inayotumika kwa mazoezi ya waelimishaji wenyewe yanayopatanishwa na AI.** [[claassen-learning-analytics-genai-learning-design-2026|Claassen et al. (2026)]] walitumia SDT kama lenzi ya tafsiri juu ya jinsi waelimishaji wanaunganisha [[learning-analytics|uchanganuzi wa kujifunza]] na AI ya kizalishaji katika [[learning-design|ubini wa kujifunza]] — wakigundua kuwa kuunga mkono mahitaji ya msingi ya waelimishaji (uhuru, uwezo, uhusiano) hukuza [[problem-solving|utatuzi wa matatizo]] ya kibunifu ambayo kazi yao ya ubini inahitaji. Katika uchanganuzi wao wa ENA, matumizi ya GenAI yalihusishwa na kubini kwa kujitambua kwa mwanafunzi (mfano, kuunda pamoja [[rubrics|rubriki]] za tathmini na wanafunzi), ikipanua SDT kutoka wanafunzi hadi waelimishaji wanaojenga mazingira ya AI yanayounga mkono mahitaji.
 
 Kwa walimu wenyewe, ushirikiano wa AI unakata kwa njia mbili: utafiti wa mawimbi matatu ya walimu 468 wa chuo kikuu uligundua uliongeza ushiriki wa kazi kupitia upatikanaji wa kisaikolojia huku ukipunguza kupitia ugenini wa kazi, na [[teacher-ai-competency|ujuzi wa kidijitali]] uliimarisha njia ya kwanza na udhoofisha ya pili ([[teacher-ai-collaboration-work-engagement-2026|Sun et al. (2026)]]).
+
+Katika masudio 31 ya walimu wa Kiingereza wa chuo kikuu, vipengele vya muktadha vinavyomzunguka mwalimu vinagawanyika bila usawa kwa mahitaji badala ya kwa kiasi cha msaada. Msaada wa wanafunzi unachukua marejeleo 61 yaliyowekwa msimbo ya kuridhika kwa uwezo, dhidi ya 23 kwa msaada wa taasisi na 15 kwa marika. Mapungufu ya taasisi yanazalisha marejeleo 68 ya kukatishwa tamaa kwa uwezo, dhidi ya 51 kutoka kwa wanafunzi na hakuna kutoka kwa marika. Mapitio hayaripoti ushahidi wazi kwamba kipengele chochote kiliridhisha uhuru, ingawa sera za taasisi hutoa marejeleo matano ya kukatishwa tamaa kwa uhuru, hivyo seli tupu ya kuridhika inaishi pamoja na kuzuiwa kunakoripotiwa; kuridhika na kukatishwa tamaa huwekwa msimbo tofauti, na hesabu zinapima ni kiasi gani utafiti unajadili kipengele ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Mfumo wa wakala-wa-pamoja unaweka mipaka ya ufikivu wa SDT katika elimu inayopatanishwa na AI: inabadilisha mazingira ambayo uhuru, uwezo, na uhusiano hutokea lakini inaacha [[equity-in-ai-education|usawa]] wa nguvu, umiliki wa data, na uwajibikisho bila kushughulikiwa, na hii ni kwa nini waandishi wake wanaweka uwajibikisho wa maarifa wa binadamu kama hali isiyoweza kupingwa nje ya nadhari ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
 

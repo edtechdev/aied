@@ -2,9 +2,9 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: "Phản hồi (Feedback)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-10T23:51:43-05:00"
 translation_of: "concepts/feedback"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -83,7 +83,7 @@ AI thay đổi phản hồi theo ba hướng hệ trọng, mỗi hướng làm t
 - **[[personalized-learning|Cá nhân hóa]] là một vectơ thiên lệch.** Giữ nguyên các bài luận lớp tám, bốn LLM khen quá mức và giữ lại lời phê bình đối với những học sinh được đánh dấu bởi chủng tộc, ngôn ngữ hoặc khuyết tật — vì vậy việc đưa những thuộc tính nào của học sinh vào một hệ thống phản hồi là một quyết định về tính công bằng, không phải một quyết định trung tính ([[marked-pedagogies-linguistic-bias-writing-feedback|Tan, Phalen & Demszky (2026)]]).
 - **Lời giải thích phải được kiểm chứng, không được tin cậy.** Với việc chấm điểm chất lượng giảng dạy dựa trên rubric, các phân bổ SHAP không phụ thuộc mô hình tỏ ra trung thực hơn các lý lẽ do LLM tạo ra: việc xóa các câu xếp hạng cao nhất làm thay đổi dự đoán một cách mạch lạc hơn, và SHAP chuyển giao được giữa các kiến trúc trong khi tự giải thích của LLM thì không ([[shap-llm-rationales-teaching-quality-assessment|Bueno và cộng sự, 2026]]).
 - **Yêu cầu đánh giá đặt lên người học.** Vì phản hồi AI có thể không chính xác hoặc bị ảo giác, sinh viên phải phán đoán xem có nên [[trust|tin]] và hành động dựa trên nó hay không. Đây là nơi [[feedback-literacy|năng lực phản hồi]] và [[trust-calibration|hiệu chuẩn niềm tin]] trở nên quyết định: [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza và cộng sự (2026)]] cho thấy chỉ những sinh viên có năng lực phản hồi mới chuyển phản hồi AI thành lợi ích [[self-regulated-learning|học tập tự điều chỉnh]], trong khi [[llm-fallacy-misattribution|ngụy biện LLM]] nắm bắt việc sinh viên có thể ghi công quá mức phản hồi của AI cho năng lực của chính mình.
-- **Tính hữu ích và quyền uy là hai phán quyết riêng biệt.** Mười ba sinh viên đại học được cho biết ChatGPT đã chấm bài viết của họ thấy phản hồi rõ ràng và hữu ích, nhưng gần như tất cả tách phán đoán đó khỏi việc chấp nhận hệ thống như một người chấm, một sự tách đôi niềm tin thành hai phán quyết khiến tính minh bạch trở thành một can thiệp sư phạm ([[student-perspectives-ai-writing-grading-2026|AlGhamdi, 2026]]).
+- **Tính hữu ích và quyền uy là hai phán quyết riêng biệt.** Mười ba [[undergraduate-education|sinh viên đại học]] được cho biết ChatGPT đã chấm bài viết của họ thấy phản hồi rõ ràng và hữu ích, nhưng gần như tất cả tách phán đoán đó khỏi việc chấp nhận hệ thống như một người chấm, một sự tách đôi niềm tin thành hai phán quyết khiến tính minh bạch trở thành một can thiệp sư phạm ([[student-perspectives-ai-writing-grading-2026|AlGhamdi, 2026]]).
 - **Phê phán bằng rubric đối với bản nháp của máy giúp hình thành năng lực phán xét.** Trong một bài đánh giá môn tâm lý năm hai, sinh viên chấm một thông cáo truyền thông do ChatGPT soạn theo rubric chấm điểm trước khi sửa nó; 94% đánh giá mức bao phủ mục tiêu và phương pháp của nó ở mức tín chỉ hoặc thấp hơn trong khi 92% cho rằng nó đạt về văn phong, và việc tham gia rubric sớm dự báo các sửa đổi kịch bản tốt hơn (d = 0.36) ([[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond & Nicholls, 2025]]).
 
 - **Năng lực phản hồi được xây dựng qua sử dụng, không qua nhân khẩu học.** Ở 486 sinh viên đại học EFL, chỉ tần suất sử dụng công cụ AI dự báo năng lực phản hồi AI (β = 0.29) — không phải ngành học hay năm học — nên việc tạo giàn giáo tiếp cận phản hồi có AI trung gian là một câu hỏi về [[equity-in-ai-education|công bằng]] nhiều như một câu hỏi thiết kế ([[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]]).
@@ -168,6 +168,8 @@ Hai nghiên cứu mới thu hẹp những gì phản hồi AI có thể khẳng 
 **Khác biệt mang tính chiều chứ không phải tổng thể.** Trong một thí nghiệm bắt chéo với 36 giáo viên trước khi vào nghề, phản hồi của giáo viên tạo ra mức tăng lớn hơn ở việc viết mục tiêu giảng dạy trong khi phản hồi của AI tạo ra mức tăng lớn hơn ở việc thiết kế quá trình giảng dạy, và phản hồi của giáo viên dẫn trước ở mọi chiều của dòng chảy ([[wang-human-ai-vs-teacher-collaboration-instructional-design-2026|Wang và cộng sự, 2026]]).
 
 Tổng hợp về ngôn ngữ thứ hai (L2) cho thứ bậc đó một điểm neo thực nghiệm. Trên 48 nghiên cứu có đối chứng, GenAI được triển khai như một nhà cung cấp phản hồi và đánh giá tạo ra hiệu ứng lớn nhất (g = 1.15, giảm còn g = 0.83 sau khi loại bỏ các giá trị ngoại lai), vượt việc dùng nó như một đối tác tương tác (g = 0.81) hay một nhân tố tích hợp giảng dạy (g = 0.28) ([[zhang-genai-l2-learning-meta-analysis-2026|Zhang và cộng sự, 2026]]).
+
+**Tiếp nhận phản hồi là công việc cảm xúc, và công việc đó thay đổi theo nguồn.** Trong các cuộc phỏng vấn với 29 học sinh trung học Singapore xử lý các phản hồi giả định từ giáo viên, bạn học và AI, sáu chiến lược điều tiết xuất hiện giữa lúc nhận một bình luận và lúc sử dụng nó: sửa đổi tình huống, triển khai sự chú ý, thay đổi nhận thức, điều tiết phản ứng, sửa đổi năng lực, và tìm kiếm hỗ trợ xã hội ([[rasooli-emotional-regulation-feedback-teachers-peers-ai-2026|Rasooli và cộng sự, 2026]]). Chiến lược nào xuất hiện phụ thuộc vào người học, phản hồi, mối quan hệ, nhiệm vụ, giáo viên và bối cảnh văn hóa, và không đồng đều: giá trị nhiệm vụ quyết định liệu phản hồi AI có được đọc hay không, trong khi mối quan tâm đến sự hòa hợp hầu như chỉ xuất hiện ở cách học sinh kiểm soát phản ứng nhìn thấy được của mình. Một thiết kế phản hồi coi người nhận là người áp dụng thông tin một cách duy lý đã bỏ qua bước mà cảm xúc được xử lý trước.
 
 ## Những hiểu lầm phổ biến
 

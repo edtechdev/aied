@@ -10,9 +10,9 @@ audience: [learners, instructors]
 level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
-updated: "2026-11-08T14:01:53-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/self-assessment"
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ Keduanya penting dalam [[assessment|rancangan penilaian]] era AI, dan karena ala
 
 Praktik di bawah judul ini sudah akrab: pemberian nilai sendiri terhadap rubrik, tinjauan draf sebelum diserahkan, pemeriksaan solusi masalah, [[reflection|prompt reflektif]] yang menanyakan apa yang akan dilakukan berbeda, dan tugas prediksi di mana siswa mengestimasi kinerjanya lalu membandingkan. Tujuannya bersifat perkembangan. Siswa yang meninjau drafnya sendiri terhadap kriteria sedang melatih penaksiran yang juga dilatih oleh tinjauan sejawat dan umpan balik instruktur, dan sedang membangun standar internal yang akan ia pakai ketika tidak ada yang mengawasi.
 
-Bukti bahwa teknik ini bekerja, dan versi mana, terutama datang dari penelitian menulis dan pembelajaran yang diatur sendiri. Dalam studi komparatif literasi umpan balik, mahasiswa tahun pertama (N = 118 di Tiongkok, 56 kelompok GenAI dan 62 kelompok sejawat) menjalani tiga siklus penilaian diri sepanjang satu semester. Keunggulan kelompok GenAI atas kelompok sejawat kecil, hanya 0.17 poin skala (eta kuadrat parsial = 0.03), dan kesimpulan praktisnya berulang: penilaian diri membutuhkan perancah. Rubrik terlatih, pedoman prompt, dan lembar kerja adalah yang membedakan siklus penilaian diri yang membangun [[feedback-literacy|literasi umpan balik]] dari yang menghasilkan [[cognitive-offloading|offloading kognitif]].
+Bukti bahwa teknik ini bekerja, dan versi mana, terutama datang dari penelitian menulis dan pembelajaran yang diatur sendiri. Dalam studi komparatif literasi umpan balik, [[undergraduate-education|mahasiswa]] tahun pertama (N = 118 di Tiongkok, 56 kelompok GenAI dan 62 kelompok sejawat) menjalani tiga siklus penilaian diri sepanjang satu semester. Keunggulan kelompok GenAI atas kelompok sejawat kecil, hanya 0.17 poin skala (eta kuadrat parsial = 0.03), dan kesimpulan praktisnya berulang: penilaian diri membutuhkan perancah. Rubrik terlatih, pedoman prompt, dan lembar kerja adalah yang membedakan siklus penilaian diri yang membangun [[feedback-literacy|literasi umpan balik]] dari yang menghasilkan [[cognitive-offloading|offloading kognitif]].
 
 Penilaian diri juga tempat siklus [[self-regulated-learning|regulasi diri dalam belajar]] menjadi terlihat sebagai keterampilan alih-alih disposisi. Dalam studi statistika sarjana, siswa yang menerima pelatihan eksplisit dalam perancah berfokus penalaran (petunjuk bertahap dan prompt verifikasi) berkinerja lebih baik pada tugas berikutnya tanpa bantuan model dan menunjukkan kalibrasi penilaian diri yang lebih baik daripada siswa yang bersandar pada model secara tidak kritis. Bagian yang menarik adalah ukuran kedua: estimasi kelompok terlatih atas pemahamannya sendiri lebih selaras dengan apa yang benar-benar dapat mereka lakukan. Sebuah teknik yang diarahkan pada refleksi mengubah sifat pengukuran pada pembelajar.
 
@@ -70,7 +70,7 @@ Akurasi adalah masalah utama, dan arahnya konsisten. Bukti terbersih datang dari
 
 Gambaran tingkat bidang sesuai dengan studi tunggal itu. [[assessing-teachers-ai-literacy-measurement-tools-2026|Tinjauan Zainal, Mohd Matore dan Maat 2026 atas alat ukur literasi AI guru]] menilai 33 instrumen terbitan 2019–2025 dan menemukan 31 (93.9%) adalah skala laporan diri atas keyakinan yang dipersepsikan, hanya dua (6.1%) menguji pengetahuan secara objektif, dan tak ada yang memakai tugas berbasis kinerja. Bacaan penulisnya adalah poros wajah pengukuran halaman ini: skor laporan diri mencatat keyakinan yang dilaporkan, bukan kapabilitas, sehingga tak dapat menggantikan kompetensi, dan mereka berargumen untuk tugas kinerja serta analisis [[item-response-theory|teori respons butir]] di samping penilaian diri guna memisahkan kapabilitas tervalidasi dari keyakinan yang dilaporkan.
 
-Tinjauan sistematis 67 studi tentang ChatGPT dan kognisi membuat catatan pengukuran itu konkret: pemikiran kreatif biasanya diukur dengan tugas kinerja langsung sementara pemikiran kritis bersandar pada [[self-report-measures|laporan diri]], sehingga perbedaan yang tampak antara keduanya sebagian mencerminkan instrumentasi, bukan kognisi ([[chatgpt-critical-creative-thinking-review|Li, 2026]]).
+Tinjauan sistematis 67 studi tentang ChatGPT dan kognisi membuat catatan pengukuran itu konkret: pemikiran kreatif biasanya diukur dengan tugas kinerja langsung sementara pemikiran kritis bersandar pada [[self-report-measures|laporan diri]], sehingga perbedaan yang tampak antara keduanya sebagian mencerminkan instrumentasi, bukan kognisi ([[chatgpt-critical-creative-thinking-review|Li dkk. (2026)]]).
 
 Akurasi juga bergantung pada apa yang diestimasi. Analisis psikometrik atas penilaian diri literasi GenAI berbasis taksonomi dengan 158 staf dan mahasiswa universitas menemukan profil terbalik, dengan responden mengklaim penguasaan penciptaan sebelum fondasi konseptual di bawahnya, dan hanya korelasi lemah (r = 0.188) antara profil mahasiswa dan akademik. Survei atas mahasiswa [[teacher-education|pendidikan guru]] menemukan bentuk yang sama dari sisi lain: hampir semua (97.8%) menilai analisis media kritis penting sementara hanya 13.8% mengatakan mata kuliahnya membahasnya, dan kurang dari separuh (44.9%) yakin memiliki keterampilan menganalisis informasi media secara kritis. Kompetensi media yang dinilai sendiri tertinggal dari kepentingan yang dinilai sendiri.
 

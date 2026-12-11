@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: "সক্রেটিক পদ্ধতি"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-10T20:44:08-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
 connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -57,7 +57,9 @@ ai_assist:
 
 সক্রেটিক পদ্ধতি [[llm-training-and-fine-tuning|EduQwen]]-এর নীতিটিকে সরাসরি মূর্ত করে: **"উত্তর দেওয়ার" চেয়ে "পথনির্দেশনার" পুরস্কার দাও।** তবে বাস্তব-সময়ের সক্রেটিক মাপাঙ্কন কাগজ-ভিত্তিক শিক্ষাগত পদ্ধতির চেয়ে কঠিন: EduQwen একটি বহু-বিকল্প [[benchmark|বেঞ্চমার্ক]]-এ সঠিক পথনির্দেশনার জন্য অপটিমাইজ করা হয়, যেখানে একটি জীবন্ত সক্রেটিক টিউটরকে শিক্ষার্থীর বাস্তব-সময়ের সংকেতের ভিত্তিতে *কখন* পথনির্দেশনা দেবে, *কখন* ইঙ্গিত দেবে এবং *কখন* উত্তর দেবে তা সিদ্ধান্ত করতে হয়। [[affective-tutoring|আবেগিক অবস্থা]] একটি গুরুত্বপূর্ণ মধ্যস্থতাকারী: হতাশ শিক্ষার্থীর সক্রেটিক মোডে ফিরে যাওয়ার আগে সংক্ষিপ্ত সরাসরি উত্তরের প্রয়োজন হতে পারে। আরও কঠোর একটি রূপ সম্পূর্ণরূপে শিক্ষাদান বাদ দেয়: একটি ভূমিকা-পদার্থবিজ্ঞান এজেন্ট কেবল অনুসন্ধান করে, শিক্ষার্থীদের একটি পরিবর্তিত চলকের বিরুদ্ধে সঠিক ভবিষ্যদ্বাণী রক্ষা করতে বলে (গুহা সনাক্তকরণ) এবং সঠিক উত্তরের পরের বার্তাটিকে ভুল উত্তরের পরের বার্তা থেকে অদৃশ্যভাবে আলাদা রাখে ([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]])।
 
-ইঙ্গিত নকশার একটি নথিভুক্ত রূপ অন্য একটি ক্ষেত্রে দেখা যায়। 58 জন বিশ্ববিদ্যালয় শিক্ষার্থীর সঙ্গে CEFR A1–B1 স্তরের দ্বিতীয়-ভাষা সংশোধন কাজে, নকশাটি নির্দেশিত ইঙ্গিত প্রদান করেছিল এবং শিক্ষার্থীদের উত্তর না পেয়ে নিজেদেরই সংশোধন অনুমান করতে বাধ্য করেছিল ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]])। হ্রাসকৃত জ্ঞানীয় বোঝা এবং ব্যক্তিগতকৃত সংশোধন পথ mainly সেইসব শিক্ষার্থীর ক্ষেত্রে প্রতিবেদন করা হয়েছে যাদের ইঙ্গিতের ভিত্তিতে কাজ করার মতো পর্যাপ্ত পূর্বজ্ঞান ছিল, এবং প্রতিক্রিয়ার গভীরতা শিক্ষার্থী কীভাবে প্রশ্ন করেছিল তার উপর নির্ভর করেছে। অতএব উত্তর আটকে রাখার একটি দক্ষতা-সীমা রয়েছে, যা মাপাঙ্কনের সমস্যাটিকে এমন একটি রূপে তুলে ধরে যা গবেষণায় পরিমাপ করা যায়।
+ইঙ্গিত নকশার একটি নথিভুক্ত রূপ অন্য একটি ক্ষেত্রে দেখা যায়। 58 জন বিশ্ববিদ্যালয় শিক্ষার্থীর সঙ্গে CEFR A1–B1 স্তরের দ্বিতীয়-ভাষা সংশোধন কাজে, নকশাটি নির্দেশিত ইঙ্গিত প্রদান করেছিল এবং শিক্ষার্থীদের উত্তর না পেয়ে নিজেদেরই সংশোধন অনুমান করতে বাধ্য করেছিল ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]])। হ্রাসকৃত জ্ঞানীয় বোঝা এবং ব্যক্তিগতকৃত সংশোধন পথ মূলত সেইসব শিক্ষার্থীর ক্ষেত্রে প্রতিবেদন করা হয়েছে যাদের ইঙ্গিতের ভিত্তিতে কাজ করার মতো পর্যাপ্ত পূর্বজ্ঞান ছিল, এবং প্রতিক্রিয়ার গভীরতা শিক্ষার্থী কীভাবে প্রশ্ন করেছিল তার উপর নির্ভর করেছে। অতএব উত্তর আটকে রাখার একটি দক্ষতা-সীমা রয়েছে, যা মাপাঙ্কনের সমস্যাটিকে এমন একটি রূপে তুলে ধরে যা গবেষণায় পরিমাপ করা যায়।
+
+সংলাপের স্তরটিকে দাবি করার বদলে প্রমাণ উদ্ধৃত করতে বাধ্য করা যায়: যখন ETQ-AI শিক্ষকদের একটি ভুল-ধারণা আইটেম নিয়ে তর্ক করতে আমন্ত্রণ জানায়, তখন অসম্মতিই প্রত্যাশিত উত্তর, আর তর্কটি ধরে রাখাই মূল্যবান ([[etq-ai-conversational-teacher-training-2026|Miranda and Calvani, 2026]])।
 
 ## কার্যকারিতার প্রমাণ
 
@@ -94,7 +96,7 @@ ai_assist:
 
 নকশা দ্বারা বিশ্বস্ততা নিশ্চিত হয় না: একটি উদ্দেশ্যপ্রণোদিতভাবে কনফিগার করা ISLE facilitator শিক্ষার্থীদের উল্টে ফেলা পরীক্ষা-পূর্ব ভবিষ্যদ্বাণী ক্রম পুনরুদ্ধার করেছে, কিন্তু "আমাদের কেবল বলে দাও" বলে চাপ দিলে কোনটি বেশি ওজনদার তা নিয়ে কেউ পরিমাপ না করা ভরের মান তৈরি করেছে, প্রশ্নোত্তর থেকে তথ্য-উদ্ভাবনের দিকে অতিক্রম করে ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]])।
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] একটি স্নাতক কোর্সে একটি আট-ধাপের জেনএআই সক্রেটিক কার্যপ্রবাহ মানচিত্রায়ন করেছেন এবং পেয়েছেন 45টি প্রতিফলনের 22টিতে স্পষ্ট অধিজ্ঞানগত ভাষা ছিল, অথচ ধাপ-রেটিং উচ্চ ছিল; কোনো শিখন-ফলাফল পরিমাপ করা হয়নি।
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] একটি [[undergraduate-education|স্নাতক]] কোর্সে একটি আট-ধাপের জেনএআই সক্রেটিক কার্যপ্রবাহ মানচিত্রায়ন করেছেন এবং পেয়েছেন 45টি প্রতিফলনের 22টিতে স্পষ্ট অধিজ্ঞানগত ভাষা ছিল, অথচ ধাপ-রেটিং উচ্চ ছিল; কোনো শিখন-ফলাফল পরিমাপ করা হয়নি।
 
 ## জ্ঞানভিত্তির গবেষণা
 

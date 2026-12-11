@@ -1,13 +1,13 @@
 ---
 title: Oyun Temelli Öğrenme
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -45,6 +45,7 @@ GBL, [[motivation|motivasyon]], [[student-engagement|öğrenci kavraması]] ve [
 - **Simülasyon oyunlarında YZ [[conversational-ai|konuşma aracıları]]:** Wenzel, Geiger ve Liening (2026), dijital oyun temelli öğrenmede YZ konuşma aracıları için dört tasarım ilkesi ve on beş tasarım özelliğinden oluşan CAIS-GBL çerçevesini, bilişsel, güdüleyici, [[affective-computing|duygusal]] ve [[sociocultural-learning|sosyokültürel]] etkileşimi kapsayan kuram kaynaklı meta-gereksinimlerden türetir; bunu bir [[equity-in-ai-education|tasarımla eşitlik]] duruşuyla birlikte yaparlar. İş planı simülasyon oyununda somutlaştırılmış aracıları (Lara), bilişsel ve [[community-of-inquiry|sosyal varlık]] ile [[self-regulated-learning|öz düzenlemeli öğrenme]] desteği açısından olumlu karşılandı ve simülasyon oyunlarında sınırlı [[formative-assessment|biçimlendirici]] geri bildirim ile yapılandırılmış yansımanın yaygın boşluğunu giderdi.
 
 - **YZ-GBL etkililiği:** YZ destekli oyun temelli öğrenmeye ilişkin 55 çalışmalık [[meta-analysis-systematic-review|sistematik bir derleme]], bilgi, içsel güdülenme ve duygusal etkileşim üzerinde olumlu etkiler bulur; ama yalnızca 4 çalışma (%7) Yüksek nitelik eşiğini karşıladı ve yalnızca 4’ü (%7) [[rct|RCT]] idi ([[ai-game-based-learning-systematic-review-2026|Kaşarcı ve Yurt, 2026]]). Etkililik, YZ mekanizmasının belirtilmiş bir [[learning-theories|öğrenme kuramı]] ile uyumlanmasına bağlıydı.
+- **Öğrenilmiş modeller döngüyü nadiren kapatıyor ve temiz deneme boş çıktı.** Oyunlarda makine öğrenmesi üzerine 49 çalışmalık bir PRISMA derlemesi, modellerin çoğunun yalnızca oyunu yordadığını — 31'inin beşi öğrenen düzeyinde doğrulanmış, ikisi öğrenilmiş bir politika kullanmış — ve en büyük rastgele denemenin oyun ilerlemesini artırdığını (5,60'a karşı 4,49 düzey) ama öğrenme kazanımlarını artırmadığını buldu (6,60'a karşı 6,87 puan, p = 0,67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda ve ark., 2026]]).
 
 - **Oyunun oyuncusu değil, yazarı olarak [[generative-ai|GenAI]]:** [[xie-genai-mystery-game-legal-education-2026|Xie ve ark. (2026)]] bir modelin çevrimdışı bir gizemli rol yapma oyunu için yedi karakter ve anlatı malzemesi taslaklaştırmasını sağlamış; oyun ardından kol başına 42 kişilik randomize bir denemede aynı öğretim elemanının dersini geçmiştir (kısmi *η*² = 0.566). Öğrenciler YZ’yi hiç kullanmamıştır, dolayısıyla etki biçime aittir.
 
@@ -53,6 +54,7 @@ GBL, [[motivation|motivasyon]], [[student-engagement|öğrenci kavraması]] ve [
 - **YZ’yi bir diyalog koçu ve bir zorluk motoru olarak ikiye ayırın.** Üst-ortaöğretim hesaplamalı düşünme için YZ ile güçlendirilmiş bir Roblox ortamı, iki üç cümleyle sınırlandırılmış ve cevap vermekten men edilmiş bir GPT-4 oyuncu olmayan karakteri, çözüme ulaşma süresi ve hata oranından zorluk belirleyen kural tabanlı bir motorla eşleştirmiştir ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang ve Kanjug, 2026]]).
 
 - **Oyun içi bir sohbet robotuyla kaçış odaları.** İki aylık bir geliştirme, K-12 siber güvenlik için tarayıcı tabanlı 3 boyutlu bir kaçış odası üretti; öğrencilerin sorabileceği bir robot hâlinde gömülen bir GPT-4o paneliyle; öğretmenler ikinci uyarlamaya katıldı ve bulmaca zincirindeki bir kestirmeyi kapattı ([[na-yang-escape-room-cybersecurity-2026|Na ve Yang (2026)]]).
+- **Üretken birim oyun değil, standart olabilir.** Ashley (2026), Standartlardan Simülasyona çerçevesini önerir: Perplexity AI bir eyalet sertifikasyon hazırlık kılavuzunu alıp yetkinliklere ve bilgi derinliği düzeylerine etiketlenmiş taslak maddeler üretir, Gemini Notebook doğrulanmış seti çalışma notları, iki sesli podcast'ler ve video senaryoları olarak yeniden kurar ve varlıklar Kahoot, Genially ya da karma gerçeklik senaryosuna aktarılır ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). İddia oyunla değil üretimle ilgilidir — öğretim üyesinin zamanı madde yazmaktan onları doğrulamaya kayar ve her madde bir lisans şablonuna kadar izlenebilir kalır. Kohortu ve sonuç ölçüsü olmayan kavramsal bir çerçevedir, dolayısıyla ortaya çıkan oyunların statik bir derleme kılavuzundan daha iyi öğretip öğretmediğine dair bir şey söylemez.
 
 Tahmin turu, istem metni yazmanın tek başına öğreteceği şeyi öğretebilir. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo ve Driscoll (2026)]], bir oyuncunun bir metinden-görsele modelin işlediği bir istem metni yazıp masadaki diğerlerinin en yakın denemeye oy vermeden önce orijinal istem metnini tahmin ettiği PicPrompt’ı geliştirdi ve bunu gayriresmî bir öğrenme ortamında 2. sınıftan 9. sınıfa 22 öğrenciyle uyguladı. Bir istem metni yazmak ve görseli görmek nedensellik öğretir, ama bir başkasının istem metnini görselden tahmin etmek, izleyicinin okumasının yazarın niyeti olmadığının ortaya çıktığı yerdir; işte bu, sözcük seçimini ve belirginliği önemli kılan şeydir. Kendi kendini bildirimli istem yazma bilgisi dört puanlık ölçekte 2,23’ten 2,73’e hareket etti (p = 0,118, d = 0,35) ve hiç istem yazmamış olanların payı 22 kişiden 8’den 1’e düştü.
 

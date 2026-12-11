@@ -1,7 +1,7 @@
 ---
 title: 教えることで学ぶ
 created: "2026-10-10T22:38:09-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -73,6 +73,8 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 ## AI 教育においてなぜ重要か
 
 教えることで学ぶは、支配的な LLM をチュータとするパターンに対する、構成的な[[active-learning|能動的学習]]の対応物です。チュータが答えを与えるところ（そして[[cognitive-offloading|過度の依存]]を招く危険があるところ）では、LbT の構成は学生を教師とし、説明、穴の検出、知識の構築を強いられます。これは LbT を、[[generative-ai|生成 AI]]を支えからより深い学習の道具へと変える主要な方略として位置づけ、[[desirable-difficulties|望ましい困難]]、[[active-learning|能動的学習]]、[[constructivist|構成主義的]][[pedagogy|教授法]]と結びつきます。
+
+**被指導者は画面の上にいる必要はない。** 小規模なユーザー研究では、IDD を持つ神経多様性のある若年成人が、LLM を搭載したロボット犬の能力を試し、コマンドを段階に分け、環境の手がかりを指し示すことでそのロボット犬を教えた一方、神経定型の参加者は主に目標とするコマンドを発するだけでした（[[jin-neurodivergent-teachers-llm-robot-2026|Jin et al. (2026)]]）。設定は教室ではなく模擬的な家庭であったため、この結果は身体性を持つ教示可能なエージェントのための設計仮説であり、学習の伸びの証拠ではありません。
 
 ## 教えることで学ぶを実践に移す
 

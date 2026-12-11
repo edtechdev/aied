@@ -1,7 +1,7 @@
 ---
 title: 자기효능감
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-29T16:06:07-05:00"
+updated: "2026-12-10T21:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ connected_faqs: [ai-anxiety-wellbeing, study-with-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/self-efficacy
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [learners, self-directed-learning, motivation, self-regulated-learning, student-experience, ai-literacy, agency, educational-robotics, self-report-measures, social-emotional-learning]
-connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026]
+connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-proof-learning-cognitive-offloading-2026, confident-but-absent-ai-use-absenteeism-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, genai-performance-vs-learning, ai-supported-ementoring-efl-preservice-2026, aigc-affordance-student-self-regulation-2026, oby-chatgpt-use-learning-framework-2026, ai-literacy-career-adaptability-business-2026, remind-robot-mediated-roleplay-antibullying-2026, teacher-education-ai-literacy-sdt-2026, social-robot-study-companions, hcap-human-centric-ai-pedagogy-framework-2026, student-dependency-on-ai-literacy-self-efficacy-2026, stamatoulis-genai-use-patterns-2026, ai-literacy-course-satisfaction-pbl-scale-2026, predicting-attrition-competitive-programming, genai-xr-architectural-design-education-2026, hu-psychological-predictors-continued-chatgpt-use-2026, suria-martinez-academic-self-efficacy-motor-disabilities-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, ai-speaking-practice-communicative-readiness-2026, faculty-ai-well-being-social-supports-2026, cen-self-efficacy-favorability-2026, jelson-students-chatgpt-essay-writing-2026, kim-overtrust-ai-literacy-2026, somny-ml-self-efficacy-interaction-traces-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, petricini-ai-literacy-communication-equity-2026, jarvie-jiving-llms-programming-self-efficacy-2026, chen-teacher-self-efficacy-ai-collaboration-review-2026, wang-ai-painting-tools-adolescent-art-motivation-2026, paganelli-ai-chatbot-gamification-teachers-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -48,6 +48,8 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **GenAI와 XR이 더해진 스튜디오 작업에서의 하락:** 27명의 학생이 참여한 건축 [[arts-and-media-education|디자인 스튜디오]]에서, [[generative-ai|GenAI]]와 다중 사용자 XR 파이프라인을 쓴 팀은 기존 워크플로를 계속한 팀보다 설계 자기효능감 확신(β = −1.675, p = 0.021)과 결과 기대(β = −2.088, p = 0.002)에서 상대적으로 더 큰 사전–사후 하락을 보였고, 그들의 발표에 대한 맹검 패널 평정에서는 유의한 차이가 없었습니다([[genai-xr-architectural-design-education-2026|Xiao 외, 2026]]). 도구가 풍부한 환경은 작업 자체가 동등하게 평가될 때에도 효능 신념을 낮출 수 있습니다.
 - **역량 하락이 곧 학습일 수 있다.** 비동기 공개 말하기 강좌에서 지각된 역량은 5.63에서 5.12로(p < .01), 잘할 수 있다는 신념은 6.02에서 5.51로(p = .03) 떨어졌으며, [[petricini-ai-literacy-communication-equity-2026|Petricini and Cruz (2026)]]는 이를 재보정으로 읽습니다. 경계 사례를 마주친 것이 초기 과잉 확신을 누그러뜨린 것입니다.
 - **AI 자기효능감과 경력 준비:** [[ai-literacy-career-adaptability-business-2026|AI 준비도에 관한 연구]]는 AI 자기효능감이 AI 리터러시와 AI 준비도의 관계를 조절한다는 것을 보여 줍니다. 리터러시는 학습자가 AI를 쓰는 데 확신을 가질 때만 준비로 전환되며, 자기효능감은 [[career-development-and-readiness|경력 적응성]]을 직접 예측합니다.
+
+- 인도네시아 [[undergraduate-education|학부생]] 350명 가운데 [[ai-literacy|GenAI 리터러시]]는 두 경로로 책임 있는 GenAI 지원 학습에 도달했습니다. 직접 경로는 β = .388, AI 자기효능감을 통한 간접 경로는 .211(.552에서 .383으로)로 전체 .599의 약 35퍼센트입니다. 효능이 들어온 뒤에도 직접 경로가 양수로 남았으므로 — 저자들이 부분 매개로 읽는 양상 — 리터러시는 확신이 있든 없든 행동에 도달하며, 이는 그것이 오직 효능을 통해서만 전환된다는 독해에 경계를 설정합니다. 세 구성 개념 모두 하나의 26문항 도구에서 나온 자기보고이므로, 그 몫은 연관입니다([[rohmah-genai-literacy-self-efficacy-responsible-learning-2026|Rohmah 등, 2026]]).
 
 - **확신이 늘 지렛대가 되는 것은 아니다.** 대학교수 502명에 대한 횡단면 SEM은 기술적 자기효능감이 AI [[well-being|웰빙]]의 작은 예측 변수(β = 0.082)인 반면 AI 리터러시가 지배적(β = 0.713)이라는 것을 발견하여, 확신이 AI 결과를 조절한다는 주장에 경계를 설정합니다. 웰빙에 관해서는 지식이 확신을 능가했습니다([[faculty-ai-well-being-social-supports-2026|Liu 외(2026)]]).
 - **기능은 의존을 가능하게 하고 효능은 그것을 완충한다.** 이스라엘 학부생 478명 가운데, [[ai-literacy|AI 리터러시]]의 기능 차원은 AI 의존과 양의 연관이 있었고(AI 사용/이해 β = 0.404), AI 자기효능감은 음의 연관이 있었으므로(β = −0.132), 도구 기능만을 기르는 리터러시 훈련은 의존을 늘릴 수 있습니다([[student-dependency-on-ai-literacy-self-efficacy-2026|Maizel 외(2026)]]).
@@ -92,7 +94,11 @@ connected_articles: [wang-ai-assisted-blended-teaching-crop-breeding-2026, ai-pr
 - **행동 흔적은 신호를 담을 수 있지만, 상한은 레이블이 정합니다.** 두 대학에 걸친 파이프라인이 상호작용 흔적에서 낮은 자기효능감을 탐지했습니다. 설문 시점 레이블이 중간고사 분할을 앞섰고, MSLQ 하위척도만으로도 전체 도구만큼 잘 레이블링했습니다([[somny-ml-self-efficacy-interaction-traces-2026|Somny, Chouati & Lefevre, 2026]]).
 - **AI의 경력 함의는 두 경로로 갈라진다.** 중국 대학생 415명 가운데, [[zhang-ai-career-selfefficacy-2026|Zhang (2026)]]는 긍정적 인식은 경력 계획을 거쳐 진로 결정 자기효능감에 도달하는 반면, 부정적 인식은 오직 경력 불안을 통해서만 도달함을 발견했습니다(간접 β = −0.184).
 
+- **자격 준비 코치에서 AI 자기효능감을 위한 설계.** Paganelli와 Logsdon(2026)은 Praxis 5312를 준비하는 현직 교육자를 위해 16명 참가자와 네 차례의 설계 기반 연구 순환에 걸쳐 게임화된 챗봇을 만들었습니다([[paganelli-ai-chatbot-gamification-teachers-2026|Paganelli & Logsdon, 2026]]). 그들의 17문항 생성형 AI 자기효능감 설문은 사용 용이성과 확신이 남은 혼란, 수업 지원에 대한 의존, 원하는 산출물을 얻기 어려움과 나란히 보고되었음을 발견했고, 최종 설계는 그 비대칭에 낮은 부담의 연습, 처벌 없는 피드백, 선별 자료에 대한 AI 산출물의 상시 점검으로 응답했습니다. 사전–사후 측정은 없었으므로, 이 연구는 설계 서술을 제공할 뿐 확신이 움직였다는 증거는 아닙니다.
+
 - **지지는 낮추려는 불안을 오히려 높일 수 있습니다.** 중국 학생 1,012명 가운데, [[cao-writing-self-efficacy-ai-dependency-2026|Cao and Park (2026)]]는 교사의 정서적 지지가 쓰기 자기효능감이 낮은 학생에게는 학업 불안과 더 낮은 연관을 보였으나 자기효능감이 높은 학생에게는 오히려 더 높은 불안과 연관되었고, AI 의존으로 가는 보호적 간접 경로는 지지가 높은 곳에서 더 약했다는 것을 발견했습니다.
+
+창의적 자기효능감은 창의적 산출물이 측정되지 않은 채 올라갈 수 있습니다. 중국 청소년 342명에 대한 [[wang-ai-painting-tools-adolescent-art-motivation-2026|Wang의]] 회고적 비교는 주당 최소 두 시간 AI 회화 도구를 사용한 미술 학생들이 전통 매체로 작업한 또래보다 더 높은 창의적 자기효능감을 보고했으며, 내재적 동기도 더 높고 미술 학습 소진은 더 낮았다는 것을 발견했습니다. 그들이 만든 작품은 수집되거나 평정되지 않았습니다. 여기서 자기효능감은 만들 수 있는 능력에 대한 믿음이며, 기술적 장벽을 낮추는 도구는 다른 것이 만들어지든 말든 그것을 높일 것입니다. 문제가 되는 결과가 창의적 성취이지 창의적 자신감이 아닐 때는 이 구분을 유지할 가치가 있습니다.
 
 ## 흔한 오해
 

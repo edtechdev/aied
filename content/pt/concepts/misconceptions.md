@@ -1,7 +1,7 @@
 ---
 title: "Concepções errôneas sobre IA"
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:08:53-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ As concepções errôneas sobre IA importam porque são o precursor cognitivo do
 
 ## O que são concepções errôneas sobre IA
 
-Uma concepção errônea aqui não é mera ignorância sobre como um modelo funciona — é uma crença ativamente sustentada, frequentemente autorreforçadora, que produz erros sistemáticos em como os estudantes interagem com a IA. Elas são diretamente análogas às concepções errôneas de domínio estudadas nas [[learning-sciences|ciências da aprendizagem]]: estáveis, plausíveis e resistentes à correção até serem confrontadas. Corrigi-las é um objetivo central da educação em [[ai-literacy|letramento em IA]] e em [[trust-calibration|calibração da confiança]].
+Uma concepção errônea aqui não é mera ignorância sobre como um modelo funciona — é uma crença ativamente sustentada, frequentemente autorreforçadora, que produz erros sistemáticos em como os estudantes interagem com a IA. Elas são diretamente análogas às concepções errôneas de domínio estudadas nas [[learning-sciences|ciências da aprendizagem]]: estáveis, plausíveis e resistentes à correção até serem confrontadas. Corrigi-las é um objetivo central da educação em [[ai-literacy|letramento em IA]] e em [[trust-calibration|calibração da confiança]]. Em salas de aula de computação elas assumem formas concretas: de 145 estudantes de ciência da computação, 56.6% sustentavam uma crença errada sobre por que a autocompletar de código falha, e 29 acreditavam que a ferramenta recupera código armazenado de outros usuários ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Concepções errôneas comuns em contextos acadêmicos
 
@@ -68,6 +68,8 @@ Uma concepção errônea aqui não é mera ignorância sobre como um modelo func
 - **A ilusão amizade–segurança (crianças)** — acreditar que uma IA de aparência amigável é inerentemente segura e menos propensa a espionar. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] pesquisaram 71 crianças de 10 a 16 anos (*M*idade = 12.90) e conduziram seis grupos focais (n = 36) em torno do robô social de [[open-source|código aberto]] Blossom, encontrando que o conhecimento fundamental sobre IA subia de forma confiável com a idade (*M* = 4.41 de 6; β = 0.17) enquanto as atitudes de segurança permaneciam ambivalentes (importância *M* = 2.51, segurança atual *M* = 2.77 em uma escala de 1 a 4), capturadas na crença de uma criança de 12–13 anos de que "talvez, se forem bons amigos, ele não espione tanto" — ao lado da crença de que o conhecimento da IA pode ser apagado com um toque de botão, de que hackear leva a sequestro e de que "o wifi irradia para o cérebro".
 
 A zona cinzenta da integridade tem uma estrutura, e não apenas dois extremos. Entrevistas com 20 estudantes, junto com seus registros de chat e documentos de curso, encontraram cinco locais separados onde a política de IA vive, da intenção docente à política formal e à autopolítica do estudante até a prática efetiva, além de 23 racionalizações distintas em seis classes ([[student-rationalization-ai-writing|Kim et al., 2026]]). As racionalizações eram ad hoc e posteriores ao fato, montadas para explicar um uso que já havia acontecido, e não para orientá-lo. Uma proibição estrita não impediu o uso tanto quanto intensificou o conflito moral em estudantes que queriam cumprir, o que coloca o alvo da correção no local da política, e não no enunciado da regra.
+
+Um estudante pode superestimar e subestimar a mesma máquina ao mesmo tempo. Em grupos focais com dez estudantes australianos de 11 a 13 anos, [[mills-genai-misconceptions-middle-school-2026|Mills e Morrison]] registraram a IA generativa sendo descrita como um cofre que tudo sabe e como uma busca na web que devolve a fonte mais crédula. Os mesmos estudantes também sustentavam a crença oposta de que a ferramenta só pode ser tão inteligente quanto seu usuário, e quase nenhum mencionou a fabricação quando perguntado diretamente sobre os limites. Os relatos existentes de inventários de concepções errôneas vêm em grande parte do ensino superior. A versão do ensino fundamental acrescenta um modelo de recuperação da máquina, contra o qual um alerta sobre alucinação não tem onde se ancorar.
 
 ## Mitos institucionais e públicos sobre IA
 
@@ -94,6 +96,8 @@ As concepções pedagógicas dos professores são a imagem espelhada disso: não
 ## Corrigindo concepções errôneas
 
 A correção não é uma divulgação única, mas um processo contínuo de [[ai-literacy|letramento em IA]] que desenvolve a [[metacognition|metacognição]] e a [[self-regulated-learning|aprendizagem autorregulada]]: ajudar os estudantes (e os adultos em torno deles) a monitorar sua dependência, a calibrar quando confiar e quando questionar um modelo, e a ver o custo de contornar o próprio [[cognitive-offloading|trabalho cognitivo]]. Como as concepções errôneas são resistentes, elas são mais bem abordadas pelo confronto direto com a evidência — incluindo o achado de que os estudantes frequentemente *não percebem* o dano à aprendizagem do uso indevido de IA.
+
+O confronto não é deslocamento. Uma oficina de sessenta minutos, cujo segmento técnico percorreu pré-treinamento, ajuste fino e aprendizado por reforço, deixou a crença de recuperação onde a encontrou: 35% dos respondentes ainda diziam que o ChatGPT pesquisa na internet, contra 36% antes, e 53% de um grupo de 36 haviam concordado durante a sessão que o modelo é treinado em material da internet sem envolvimento humano. O distrator era justamente aquele que o segmento foi construído para remover, o que é o argumento para medir a crença específica nos dois lados da instrução, em vez de inferir que uma explicação correta foi assimilada ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **O texto de refutação é uma técnica central de correção.** Como as concepções errôneas são ativamente sustentadas e resistentes, a estratégia mais direta baseada em evidência é o [[refutation-text|texto de refutação]] — um texto instrucional que declara a concepção errônea, a refuta explicitamente e apresenta a concepção correta. Essa é a mesma família de técnica usada para corrigir as concepções errôneas de domínio estudadas nas [[learning-theories|ciências da aprendizagem]], aplicada aqui às crenças dos estudantes sobre a própria IA. A pesquisa sobre [[refutation-text|texto de refutação]] sintetiza como isso se desenrola na [[ai-education|IA na educação]] de três formas complementares:
 

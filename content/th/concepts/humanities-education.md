@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:17:12-05:00"
-updated: "2026-12-01T21:17:12-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -55,7 +55,7 @@ updated: "2026-12-01T21:17:12-05:00"
 
 [[corbin-essay-time-genai-2026|Corbin และคณะ (2026)]] ทำให้ข้อกล่าวอ้างแคบลง: เรียงความที่ถูกประเมินได้หดตัวเป็นรายงานแบบวิทยานิพนธ์กับหลักฐานไปแล้ว สิ่งที่ GenAI จำลองจึงเป็นประเภทรายงานมากกว่าการคิดเชิงเรียงความ เมื่ออ่านด้วยกัน การศึกษาทั้งสองกล่าวว่าชิ้นงานที่เปราะบางคือชิ้นที่การคิดของมันเป็นสูตรสำเร็จอยู่แล้ว
 
-กลยุทธ์ของสถาบันก็มีบันทึกไว้ [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] อธิบายมหาวิทยาลัย Lingnan ที่วางตำแหน่งใหม่เป็นสถาบันศิลปศาสตร์ที่เน้นการวิจัยในยุคดิจิทัล ด้วยการรู้เท่าทัน GenAI แบบบังคับสำหรับนักศึกษาระดับปริญญาตรีและรายวิชาปีหนึ่งที่กำหนดให้เรียน ครอบคลุมปริภูมิแฝง แบบจำลองการแพร่ การพรอมต์ การปรับละเอียด อคติ และข้อมูลผิด ข้อโต้แย้งคือการเปลี่ยนแปลงนี้เป็นเชิงปัญญามากกว่าเชิงเทคโนโลยีเป็นศูนย์กลาง
+กลยุทธ์ของสถาบันก็มีบันทึกไว้ [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] อธิบายมหาวิทยาลัย Lingnan ที่วางตำแหน่งใหม่เป็นสถาบันศิลปศาสตร์ที่เน้นการวิจัยในยุคดิจิทัล ด้วยการรู้เท่าทัน GenAI แบบบังคับสำหรับ[[undergraduate-education|นักศึกษาระดับปริญญาตรี]]และรายวิชาปีหนึ่งที่กำหนดให้เรียน ครอบคลุมปริภูมิแฝง แบบจำลองการแพร่ การพรอมต์ การปรับละเอียด อคติ และข้อมูลผิด ข้อโต้แย้งคือการเปลี่ยนแปลงนี้เป็นเชิงปัญญามากกว่าเชิงเทคโนโลยีเป็นศูนย์กลาง
 
 ## นัยสำหรับผู้สอนมนุษยศาสตร์
 

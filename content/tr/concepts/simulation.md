@@ -1,14 +1,14 @@
 ---
 title: Simülasyon
 created: "2026-10-14T23:00:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T21:58:12-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 connected_resources: [openmaic, primer]
 translation_of: concepts/simulation
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -43,6 +43,8 @@ Simülasyon, [[experiential-learning|deneyimsel]] ve [[active-learning|etkin ö�
 ### YZ ve simülasyon
 
 - **YZ destekli ortamlar:** uyarlamalı simülasyonlar, zorluğu ve senaryoları öğrenenin durumuna göre ayarlar; [[adaptive-learning|Uyarlanabilir öğrenme]] ve [[reinforcement-learning|pekiştirmeli öğrenme]] temelli koçlukla bağlantılıdır.
+
+- **Lisans hazırlığı olarak sanal hastalar:** 600 saatlik bir Almanca hemşirelik programına YZ sanal hasta platformu eklemek, ilk denemede B2 sınavından kalanları %66,7’den %25,0’a düşürmüştür (n = 25); kazanım etkin konuşmada yoğunlaşmıştır ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich ve ark. (2026)]]).
 
 - **İstek metniyle üretilen simülasyonlar özgün bir laboratuvarı erişilebilir kılar.** Öğretmenler, bir dersin ihtiyaç duyduğu konunun tarayıcıda çalışan modellerini yeniden kullanılabilir bir istek metni şablonundan üretebilir (kaydırıcılar, animasyon, zamana bağılı grafikler); her birini teknik olarak ve ardından bilinen analitik çözüme karşılık iki kez doğrular, yayımlanmış en yakın simülasyonu kabul etmek yerine ([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion ve ark., 2025]]).
 
@@ -74,7 +76,7 @@ Maliyet ile sunum biçimi, sadakatten ayrılabilir sorulardır. İki kohortlu bi
 - **Dijital ikiz, donanım faturası olan bir simülasyondur ve fatura kimin katılabileceğini şekillendirir.** [[engineering-education|Mühendislik]] ve STEM [[higher-ed|yükseköğretiminde]] dijital ikizlere ilişkin 11 çalışmanın bir [[meta-analysis-systematic-review|sistematik derlemesi]], her uygulamanın gerçek zamanlı eşzamanlamalı çalışan bir prototip sunduğunu, ancak yalnızca üçünün istatistiksel açıdan anlamlı [[learning-gains|öğrenme kazanımları]] bildirdiğini bulmuştur. Fiziksel düzenekler beş çalışmada eşzamanlı erişimi 1–3 öğrenciyle sınırlamış ve azalmış toplumsal etkileşim altı çalışmada en sık belirtilen pedagojik zorluk olmuştur ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González ve ark. (2026)]]).
 
 - **Ajan temelli simülasyon, bir [[metacognition|üstbiliş]] kuramını sınanabilir bir sistem olarak modelleyebilir.** Beş düzeyli AMERT modelini bir NetLogo benzetimiyle birleştiren ajan temelli, dijital ikiz esinli bir çerçeve, araştırmacıların öğrenen arketiplerini ve görev koşullarını değiştirip üstbilişsel yörüngeleri gözlemlemesini sağladı; ancak yazarlar çıktının gerçek öğrenenlere dair kanıt değil hipotez üretimi olduğunu vurgular ([[agent-based-digital-twin-metacognition-2026|Guo, 2026]]). Simülasyon, başka türlü gözlemlenmesi zor bir kuram için sanal bir laboratuvara dönüşür.
-- **Akıl yürütme kazanımları, betiklenmiş vakalar içinde ölçülmüştür.** Lisans [[medical-education|tıp eğitiminde]] YZ tabanlı klinik simülasyona ilişkin otuz çalışmanın kapsam derlemesi, bunların yirmi üçünün (%76,7) metin tabanlı sanal hastalara veya sohbet robotlarına dayandığını bulmuştur; vakalar çoğunlukla sınırlıydı, önceden seçilmiş veri öğeleri ve sınırlı değişkenlikle ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón ve ark., 2026]]). Dolayısıyla bildirilen klinik akıl yürütme kazanımları, tanımsız bir vakanın yönetimini değil, özenle hazırlanmış bir senaryo içindeki performansı betimler. Derlemenin daha kalıcı katkısı süreç kanıtıdır: zaman damgalı günlükler ve deşifre metinleri, zayıf teşhis performansının arkasındaki dar veri toplama, revize edilmemiş hipotezler ve aşırı güveni ortaya çıkarır; bunları yazılı sınav göremez.
+- **Akıl yürütme kazanımları, betiklenmiş vakalar içinde ölçülmüştür.** [[undergraduate-education|Lisans]] [[medical-education|tıp eğitiminde]] YZ tabanlı klinik simülasyona ilişkin otuz çalışmanın kapsam derlemesi, bunların yirmi üçünün (%76,7) metin tabanlı sanal hastalara veya sohbet robotlarına dayandığını bulmuştur; vakalar çoğunlukla sınırlıydı, önceden seçilmiş veri öğeleri ve sınırlı değişkenlikle ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón ve ark., 2026]]). Dolayısıyla bildirilen klinik akıl yürütme kazanımları, tanımsız bir vakanın yönetimini değil, özenle hazırlanmış bir senaryo içindeki performansı betimler. Derlemenin daha kalıcı katkısı süreç kanıtıdır: zaman damgalı günlükler ve deşifre metinleri, zayıf teşhis performansının arkasındaki dar veri toplama, revize edilmemiş hipotezler ve aşırı güveni ortaya çıkarır; bunları yazılı sınav göremez.
 
 - **Bir simülasyonun değerini belirleyen birim müfredattır.** Müfredat Köprüsü Modeli, simülasyondan getirinin platform sadakatine değil, deneyimlerin bir program boyunca nasıl sıralandığına — bağlamın yeniden kullanımı, akıl yürütme taleplerindeki çeşitlilik, ilerlemeyi besleyen kanıt — bağlı olduğunu savunur ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]]).
 - **Simüle danışanlar kanıtın önüne geçti.** Danışmanlık eğitiminde üretken YZ’ye ilişkin 14 kaynağın kapsam derlemesi, YZ simüle danışanları baskın uygulama olarak bulmuştur, ancak hiçbir çalışma aday yetkinliğini ölçmemiş, karşılaştırma koşulu kullanmamış ya da kriz ve risk değerlendirmesi senaryolarını sınamamıştır ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman ve ark., 2026]]).
@@ -84,6 +86,12 @@ Maliyet ile sunum biçimi, sadakatten ayrılabilir sorulardır. İki kohortlu bi
 Simülasyon [[active-learning|etkin öğrenme]], [[adaptive-learning|uyarlanabilir öğrenme]] ve [[pedagogical-agent|pedagojik ajan]] ile bağlantılıdır. Deneyimsel ve [[constructivist|yapılandırmacılık]] öğrenmenin bir mekanizmasıdır ve uyarlamalı, gerçekçi uygulama ortamları üretme yeteneğiyle YZ tarafından güçlendirilir.
 
 Simülasyon temelli öğrenme artık sentetik hastaları, öğrencileri ve rol yapma ortaklarını içerir ve [[ai-avatars-and-synthetic-instructors|YZ avatarları]] bunların rıza, ifşa ve kişi sadakati sorularının ekipman veya senaryo sadakatinden farklı olduğunu savunur.
+
+## Simülasyonun doğru sözcük olmaktan çıktığı yer
+
+Bu literatürde üç şeye simülasyon deniyor ve bunlar farklı beceriler öğretiyor. Bir **sanal laboratuvar** aygıtı simüle eder; dolayısıyla her okuma hesaplanır ve her arıza tasarlanmıştır: bir deney modelidir. Bir **uzaktan laboratuvar** hiçbir şeyi simüle etmez, çünkü ekipman ve ölçüm gerçektir, yalnızca oda eksiktir. Bir **dijital ikiz**, fiziksel bir sistemin canlı hesaplamalı karşılığını onun yanında tutar; böylece öğrenci modelin öngördüğü ile düzeneğin yaptığını karşılaştırabilir.
+
+Bu ayrım, bir çalışmanın neyi iddia edebileceği açısından önemlidir. Bir sanal laboratuvarı “simülasyon”, bir uzaktan laboratuvarı “uygulamalı” diye adlandıran bir karşılaştırma aynı anda iki farklı şeyi sınamaktadır ve yayımlanmış çalışmalar bunu rutin olarak yapmaktadır. [[virtual-labs|Sanal ve uzaktan laboratuvarlar]] düzenlemeleri ve bunlara ilişkin kanıtları kapsar; simülasyon ise dünyanın yerine geçen modeli kapsar.
 
 ## Devredilemeyen
 

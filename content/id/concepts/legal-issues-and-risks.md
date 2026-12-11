@@ -12,9 +12,9 @@ level: [higher ed]
 audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:37:32-05:00"
 translation_of: "concepts/legal-issues-and-risks"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ Hak cipta adalah pertanyaan hukum lain di wilayah ini, dan arahnya berlawanan de
 
 ### Melampaui gerbang kampus
 
-Bagi program profesional, paparan tidak berakhir saat kelulusan. Gutowski dan Hurley mencatat bahwa aturan perilaku profesional yang mengikat pengacara praktik — kewajiban kompetensi teknologis, kerahasiaan, supervisi orang lain yang menggunakan alat, keterusterangan kepada tribunal — sudah melekat pada penggunaan AI, dan bahwa otoritas yang [[hallucination-risk|dihalusinasi]] telah menghasilkan sanksi bagi praktisi yang mengajukan kasus yang difabrikasi. Logika pemindahan yang sama berlaku di mana pun lisensi, registrasi, atau kewajiban statutori mengikuti lulusan, itulah sebabnya halaman disiplin untuk [[legal-education|Pendidikan Hukum]] dan [[medical-education|profesi kesehatan]] berada di sebelah halaman ini.
+Bagi [[professions-education|program profesional]], paparan tidak berakhir saat kelulusan. Gutowski dan Hurley mencatat bahwa aturan perilaku profesional yang mengikat pengacara praktik — kewajiban kompetensi teknologis, kerahasiaan, supervisi orang lain yang menggunakan alat, keterusterangan kepada tribunal — sudah melekat pada penggunaan AI, dan bahwa otoritas yang [[hallucination-risk|dihalusinasi]] telah menghasilkan sanksi bagi praktisi yang mengajukan kasus yang difabrikasi. Logika pemindahan yang sama berlaku di mana pun lisensi, registrasi, atau kewajiban statutori mengikuti lulusan, itulah sebabnya halaman disiplin untuk [[legal-education|Pendidikan Hukum]] dan [[medical-education|profesi kesehatan]] berada di sebelah halaman ini.
 
 ## Pertanyaan Terbuka
 

@@ -1,7 +1,7 @@
 ---
 title: Gestione del cambiamento
 created: "2026-10-14T22:03:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,7 +10,7 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Una risposta pubblicata a uno studio infermieristico rende esplicita l'unità di
 La scholarship converge su diverse leve di gestione del cambiamento. I **framework di governance** forniscono modelli basati sul consenso: lo [[crompton-governing-genai-higher-ed-delphi-2026|studio Delphi globale]] propone un framework di governance della GenAI a otto aree (integrità accademica, uso etico, [[privacy|privacy]], accesso equo, alfabetizzazione, integrazione, [[human-in-the-loop-ai|supervisione umana]], supporto istituzionale) più un meccanismo di revisione in sei parti per mantenere la policy aggiornata, posizionando le policy come strutture abilitanti all'interno di un ecosistema istituzionale interconnesso. La **leadership anticipatoria** è il filo complementare: la [[baroudi-anticipatory-governance-ai-higher-ed-2026|scoping review]] rileva che le istituzioni devono passare da una governance reattiva a una basata sulla lungimiranza, con una leadership abilitante e distributiva che aumenta l'adozione — eppure solo il 7% delle istituzioni ha creato ruoli di leadership senior per l'AI nonostante il 49% consideri l'AI una priorità strategica.
 
 **I driver dell'adozione** rivelano perché il cambiamento si blocca o ha successo. Lo [[alrahmi-org-drivers-ai-adoption-he-2026|studio sui driver organizzativi]] mostra che la cultura organizzativa interna e gli attributi tecnologici (compatibilità, vantaggio relativo, bassa complessità) catalizzano l'adozione dell'AI, con la [[regulation|regolamentazione]] governativa come abilitatore esterno — dinamiche sensibili al contesto che i modelli di [[technology-acceptance-model|accettazione della tecnologia]] a livello individuale mancano. Al contrario, lo [[ai-pedagogical-orientation|studio sull'orientamento dei docenti]] rileva che l'interpretazione epistemica dell'AI da parte di un docente — il loro orientamento pedagogico verso ciò che l'AI significa per la conoscenza disciplinare — è il predittore più forte dell'adozione, mentre le iniziative istituzionali e i dati demografici sono predittori sorprendentemente deboli. Questo mette in guardia sul fatto che i piani strategici top-down hanno un impatto limitato a meno che non coinvolgano le credenze dei docenti, e che le reti tra pari bottom-up (i colleghi di dipartimento erano la principale fonte di informazione) contano più delle iniziative centrali.
+
+**La proprietà è il meccanismo che il paragrafo sopra nomina ma non misura.** Una comunità di pratica interistituzionale di oltre 150 membri, quindici dei quali costruttori, ha prodotto una risorsa di [[ai-literacy|alfabetizzazione sull'IA]] rivolta agli studenti e l'ha poi portata nei corsi, dove i primi adottanti l'hanno integrata e ne hanno riscritto l'inquadramento per la propria disciplina; nel primo trimestre ha raccolto 2.596 visualizzazioni da 582 utenti. Gli autori collocano il limite nello stesso meccanismo. La partecipazione volontaria rende gli adottanti autoselezionati, e un corso il cui coordinatore non era mai stato nella stanza eredita un'icona senza l'inquadramento, che può essere letta come adempimento. Il contributo nomina quel rischio e non può misurarlo ([[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay et al., 2025]]).
 
 **I case study di trasformazione istituzionale** mostrano come queste leve si esplichino nella pratica. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] analizza il cambiamento strategico della Lingnan University lungo quattro dimensioni — potenziamento didattico attraverso l'AI, priorità alle competenze umane insostituibili, rinnovo del curriculum e mantenimento dei valori etici/culturali — illustrando come un'istituzione di lunga data possa gestire il cambiamento guidato dalla [[generative-ai|GenAI]] senza rinunciare alla propria identità. Inquadra la trasformazione come intellettuale piuttosto che tecnocentrica, dando ai leader istituzionali un modello a fasi per imporre l'alfabetizzazione sull'AI preservando la missione umanistica.
 

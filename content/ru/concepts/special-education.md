@@ -1,6 +1,7 @@
 ---
 connected_resources: [teacherserver]
 title: Специальное образование
+updated: "2026-12-10T22:21:56-05:00"
 created: "2026-10-13T20:50:00-04:00"
 type: concept
 foundations: [ai-education]
@@ -9,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -22,7 +23,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -57,6 +58,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 **Сгенерированному ИИ содержанию вмешательств нужны средства контроля до генерации, а не только рецензирование.** [[adapted-stories-social-story-intervention-2026|Enkhjargal и др. (2026)]] обнаружили, что практики оценили совместно спроектированный инструмент Social Story как высоко пригодный (SUS 86,8), но назвали его изображения типово западными, а его трекер поведения — несоответствующим клиническому суждению, связанному с целями; это ограничения, которые они задали бы до генерации.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] исходит из материалов, а не из разговора: модель «видение — язык» читает фотографии Shoebox Tasks, устроенных так, что цель видна в объектах, и превращает их в план, который выполняет или демонстрирует гуманоид Nao, сообщая о точности плана на шести задачах и без данных об учащихся.
+- **Обучение стратегии переносится на написанные моделью тексты.** Четыре старшеклассника с инвалидностью продвинулись примерно с 28 процентов до более чем 98 процентов по определению темы и цитированию свидетельств после обучения SRSD, а результаты на сгенерированных ИИ текстах совпали с опубликованными ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue and Beach (2026)]]).
 - **Сложное поведение — это то место, где [[benchmark|бенчмарки]] репетиторов останавливаются.** Из 923 диалогов, привязанных к случаям из литературы по специальному образованию и педагогической психологии, лучшая из 11 моделей удовлетворила документированную интервенцию в 55.8% открытых случаев и в 43.3% долгосрочных планов ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Значение для преподавателей специального образования
@@ -69,6 +71,10 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **Ограждайтесь от эпистемической маргинализации.** [[genai-minoritized-knowledges-disability|Критические перспективы]] предостерегают, что вестерно-центричные обучающие данные могут маргинализовать центрированное на ограниченностях знание — аудируйте содержание и инструменты ИИ на эпистемическую справедливость наряду с [[equity-in-ai-education|справедливость]].
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] повторили исследование ИИ для целей IEP и обнаружили, что среднее преимущество не уцелело в модели внутри участника, при слабом согласии между оценками ChatGPT и людей, что предостерегает против трактовки составленных ИИ целей как эквивалентных написанным человеком.
+
+**Вовлечённость — первое, что меняет агент, и может быть единственным.** Восемь нейроотличных учащихся в датском классе специального образования использовали генеративного агента на одном занятии по математике, фиксировались события в приложении, и они ответили на опросник из двенадцати пунктов, без контрольного условия и без меры обучения ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca and Khalid, 2026]]). Учащиеся дольше оставались в задаче и чаще просили помощи. Проектное замечание, которое стоит сохранить: для неоднородной группы хрупкость агента при сетевом или форматном сбое является свойством доступности, а не инженерной досадой.
+
+**Учите ИИ, а не только получайте от него помощь.** В небольшом внеклассном исследовании десять молодых взрослых с IDD в инклюзивной послешкольной программе относились к роботу на базе LLM как к обучаемому партнёру, корректируя инструкции и используя средовые подсказки, когда он ошибался ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Проектное следствие для программ перехода и специального образования — проверять роли, сохраняющие агентность учащегося, измеряя при этом результаты, которых исследование не собирало.
 
 ## Распространённые заблуждения
 

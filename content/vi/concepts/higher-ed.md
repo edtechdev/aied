@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: "Giáo dục đại học (Higher Education)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-10T23:51:43-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, educational-development]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed]
 connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence]
 confidence: high
 translation_of: "concepts/higher-ed"
-source_updated: "2026-11-30T07:23:40-05:00"
+source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
 
-> **Giáo dục đại học** — việc tích hợp trí tuệ nhân tạo vào [[teacher-role|giảng dạy]], học tập, đánh giá và [[administrator|quản trị]] ở bậc đại học. Giáo dục đại học là bối cảnh được nghiên cứu nhiều nhất trong tài liệu này, với hơn 100 nghiên cứu xem xét cách AI biến đổi việc giảng dạy ở bậc đại học, [[educational-policy-ai|chính sách thể chế]] và [[student-experience|trải nghiệm sinh viên]]. AI trong giáo dục đại học vừa là bối cảnh chiếm ưu thế của [[research-methods-aied|nghiên cứu]] [[ai-education|AIED]], vừa là nơi các căng thẳng của nó hiện rõ nhất — giữa lời hứa về [[personalized-learning|cá nhân hóa]] có thể mở rộng quy mô của [[generative-ai|AI sinh tạo]] và những rủi ro của nó đối với [[academic-integrity|liêm chính]], [[cognitive-offloading|học tập]], [[privacy|quyền riêng tư]] và [[equity-in-ai-education|tính công bằng]]. Phạm vi của nó bao gồm cả học bậc đại học lẫn sau đại học, kể cả các chương trình chuyên nghiệp như [[medical-education|y khoa]] và [[business-education|kinh doanh]].
+> **Giáo dục đại học** — việc tích hợp trí tuệ nhân tạo vào [[teacher-role|giảng dạy]], học tập, đánh giá và [[administrator|quản trị]] ở bậc đại học. Giáo dục đại học là bối cảnh được nghiên cứu nhiều nhất trong tài liệu này, với hơn 100 nghiên cứu xem xét cách AI biến đổi việc giảng dạy ở bậc đại học, [[educational-policy-ai|chính sách thể chế]] và [[student-experience|trải nghiệm sinh viên]]. AI trong giáo dục đại học vừa là bối cảnh chiếm ưu thế của [[research-methods-aied|nghiên cứu]] [[ai-education|AIED]], vừa là nơi các căng thẳng của nó hiện rõ nhất — giữa lời hứa về [[personalized-learning|cá nhân hóa]] có thể mở rộng quy mô của [[generative-ai|AI sinh tạo]] và những rủi ro của nó đối với [[academic-integrity|liêm chính]], [[cognitive-offloading|học tập]], [[privacy|quyền riêng tư]] và [[equity-in-ai-education|tính công bằng]]. Phạm vi của nó bao gồm cả học bậc đại học lẫn sau đại học, kể cả các [[professions-education|chương trình chuyên môn]] như [[medical-education|y khoa]] và [[business-education|kinh doanh]].
 
 ## Những câu hỏi cần cân nhắc
 
@@ -49,6 +49,8 @@ Bryant (2026) lập luận rằng cuộc khủng hoảng [[trust|niềm tin]] c�
 Một chỉ số so sánh toàn cầu đo lường khoảng cách giữa diễn ngôn và cấu trúc. [[chan-ai-institutionalization-index-global-universities-2026|Chan (2026)]] mã hóa website chính thức của toàn bộ 100 trường đại học trong bảng xếp hạng Times Higher Education 2026 theo Chỉ số Thể chế hóa AI gồm 20 chỉ báo. Lớp biểu tượng đã bão hòa trong khi lớp cấu trúc còn mỏng: 100% có tổ công tác AI và bằng thạc sĩ AI, nhưng chỉ 12% có lãnh đạo điều hành phụ trách AI, 5% yêu cầu một khóa nhập môn về AI cho sinh viên đại học, và 0% công bố chính sách tiếp cận AI dù 93% triển khai dịch vụ AI trong khuôn viên.
 
 Việc thể chế hóa cũng chứng tỏ độc lập với uy tín (tương quan hạng r ≈ 0.04), với biến thiên vùng đáng kể (ANOVA F = 5.86, p < .001; Bắc Mỹ M = 0.63 so với châu Âu 0.51, châu Á 0.50) và một kiểu mẫu sáu mô hình, trong đó chỉ một nhóm nhỏ các trường công lập lớn của Hoa Kỳ đạt tới "thể chế hóa sâu". Tác giả gắn nhãn chỉ số này là một thước đo thế hệ đầu, chưa được kiểm định, chỉ dựa trên website và chỉ bao gồm 100 trường tinh hoa hàng đầu — một bản đồ so sánh, không phải một bảng điểm.
+
+Hướng dẫn chính sách mang tính phân tán chứ không mang tính chương trình. Tổng quan của Aslam (2026) trên 22 nguồn không tìm thấy lệnh cấm toàn diện nào ở 100 trường đại học hàng đầu Hoa Kỳ và 94% hướng dẫn từ nhóm 50 trường hàng đầu nhắm tới giảng viên, nên năng lực AI của sinh viên phụ thuộc vào việc họ chọn khóa học nào ([[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam, 2026]]).
 
 Những hình thức sử dụng GenAI nào mà một thể chế đã hợp thức hóa thì bản thân điều đó cũng đo lường được. [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn và Rehm (2026)]] phân loại 102 nghiên cứu thực nghiệm về giáo dục đại học theo cách lao động nhận thức luận được phân bổ giữa sinh viên và hệ thống: các ứng dụng Trợ lý (42.16%) và Tạo điều kiện (42.16%) chiếm ưu thế, trong khi Máy sinh tạo, Tái tưởng tượng và Tổng hợp chỉ chiếm dưới một phần năm. Khoảng cách đó không phải vì các mô hình không làm được phần còn lại: những hình thức biên phân bổ quyền tác giả theo cách mà logic năng lực cá nhân của trường đại học chưa nhận diện. Theo cách lý giải của họ, ràng buộc quyết định đối với GenAI trong giáo dục đại học là tính chính danh của thể chế chứ không phải năng lực kỹ thuật, điều này đặt vấn đề thẳng vào cùng địa hạt chính sách và thiết kế lại đánh giá như [[academic-integrity|liêm chính]] và cải cách [[assessment|đánh giá]].
 

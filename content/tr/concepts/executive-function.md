@@ -1,7 +1,7 @@
 ---
 title: Yürütücü İşlev
 created: "2026-11-12T18:35:44-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -11,7 +11,7 @@ connected_articles: [genai-reliance-executive-functioning-2026, vasileiou-ai-cog
 connected_videos: [why-students-use-ai]
 connected_notebooks:
 translation_of: concepts/executive-function
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -74,11 +74,15 @@ Ayasrah ve arkadaşları, yapıya 18 uzman, öğretmen ve öğrenciyle yapılan 
 
 Sonuç, yürütücü işlevi tek bir şey olarak ele almamaya karşı uyarır. Görev değiştirme zorlu bir sosyal durumda performansı yordadı. Baskılama ve öz bildirime dayalı düzenleme yordamadı. Örneklem küçüktü ve basamak analizi üç düzeyi bir araya topladı, dolayısıyla bu yerleşik bir etki olmaktan çok bir sinyaldir.
 
+Aynı ChatGPT görevi verilen çocuklar ve yetişkinler, kontrol ağlarının nasıl devreye girdiği bakımından farklılaştı — frontoparietal–belirginlik eşleşmesi yetişkinlerde daha güçlüydü ve yaratıcılığı yalnızca orada izledi, oysa tarayıcı dışında ölçülen yaratıcılık iki grupta da benzerdi ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus ve ark. (2026)]]). Bir görev puanı yaşlar arasında aynı düzeyde kalabilir, ama arkasındaki yürütücü düzenek hâlâ kuruluyor olabilir.
+
 ## Destek, uyarlama ve etik çerçeve
 
 [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh ve Natoli'nin]] DEHB'li üniversite öğrencileri için YZ üzerine 28 çalışmanın derlemesi, teknolojiyi bir tanı boşluğundan ziyade bir destek boşluğu olarak ele alır. Araçlar açıklanabilir sınıflandırıcılardan uyarlanabilir planlayıcılara ve konuşma temelli ajanlara uzanır. Derleme bir vaat ve bir sınır bildirir: bir pupilometrik model AUROC 0,856'ya ulaşırken bir SVM sınıflandırıcısı %66,1 ile %68,8 doğruluk arasında kaldı ve bu klinik kullanımın gerektireceğinin altındadır.
 
 Onların etik tartışması DEHB'nin ötesine genelleşir. Uyarlama, gizlilik, onam ve aşırı bağımlılık aynı soruna aittir. İyi telafi eden bir araç, kapasiteyi inşa edecek pratiği ortadan kaldırabilir ve bu ödünleşmeye karar verme konusunda en az yetkin olan öğrenci çoğu zaman telafiye en çok ihtiyaç duyan kişidir. Bu, desteği aralıklı yardımsız çalışmayla eşlemek için bir argümandır, desteği esirgemek için değil.
+
+Uyarlama çerçevesi arayüze nadiren ulaşır, oysa talebi arayüz belirler. Copilot'ta özet çıkaran nöroçeşitli öğrenciler uzun oturumları "kaydırma kâbusu" olarak tanımladı ve her konuşma dizisinin ne tuttuğunu kaybetti; bunu kişisel bir eksiklik değil, kendilerini cezalandıran bir tasarım hatası olarak adlandırdılar ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett ve Compton (2027)]]). Diziler arasında yerini korumak çalışma belleği işidir ve bunu öğrenene bırakan bir arayüz, platformun mimarisinin bedelini ona ödetir.
 
 ## Yapının gittiği yer
 

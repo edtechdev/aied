@@ -1,7 +1,7 @@
 ---
 title: Симуляція студентів
 created: "2026-10-13T22:35:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-11T00:06:20-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -9,7 +9,7 @@ technology: [cognitive-diagnosis, generative-ai, intelligent-tutoring, knowledge
 audience: [instructors]
 confidence: high
 translation_of: concepts/simulating-students
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [learners, simulation, student-modeling, ai-assisted-educational-research, knowledge-tracing, cognitive-diagnosis, agentic-ai, pedagogical-agent, intelligent-tutoring, adaptive-learning, personalized-learning, generative-ai, llm, learning-analytics, teacher-role, ai-avatars-and-synthetic-instructors]
+connected_concepts: [learners, simulation, virtual-labs, student-modeling, ai-assisted-educational-research, knowledge-tracing, cognitive-diagnosis, agentic-ai, pedagogical-agent, intelligent-tutoring, adaptive-learning, personalized-learning, generative-ai, llm, learning-analytics, teacher-role, ai-avatars-and-synthetic-instructors]
 connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, radmehr-alps-simulated-students-long-horizon-2026, rudolph-llm-simulated-counselling-clients-2026, hachimi-ii-learner-behavior-modeling-student-simulation-2026, tutorloop-sensor-cognitive-feedback-2026, llm-student-simulation-teacher-insights, llm-student-simulation-misconception-faithfulness, llm-educational-simulation-adhd, simulating-students-java-programming-errors-llms, adaptive-virtual-patient-psychotherapy-training, medeasy-ai-standardized-patients, simulating-students-diverse-cognitive-levels-2025, inside-llm-student-simulator-reasoning-2026, teachlm-post-training-llms-education, educasim-cs1-instructional-practice, bondurant-shaughnessy-ai-pedagogies-practice-2026, cogevolution-student-cognitive-evolution-agent-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, studentsim-llm-student-simulators, ai-web-agents-lesson-design-2025, simulating-learner-task-selection, durable-skills-measurement-ai-teammates-2026, agent-based-educational-science-2026, meds-math-education-digital-shadows-2026, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, llm-distractor-generation-student-reasoning-2026, llm-simulating-student-scientific-thinking-2026, simulated-students-tutoring-dialogues-2026, simulating-novice-students-machine-unlearning-2026, student-development-agent-risk-free-simulation-2025, preservice-teachers-noticing-ai-simulations-2026, beagle-grounded-learner-emulation-2026, llm-goal-selection-self-directed-learning-2026]
 ---
 
@@ -84,6 +84,8 @@ CogEvolution моделює когнітивну динаміку, а не ст�
 
 **Симульовані клієнти знімають фазу прояснення, і поведінка того, хто навчається, це віддзеркалює.** [[rudolph-llm-simulated-counselling-clients-2026|Rudolph et al. (2026)]] порівняли 64 рольові чат-сесії консультування «людина–людина» з 74 розмовами «людина–LLM» (Mixtral 8x7B, 4-бітна квантизація) за категоріальною системою GeCCo і виявили, що LLM-клієнти розкривали проблему, вбудовану в їхню підказку, а не обходили її. Консультанти відтак досягали Problem-Solving у 17,63% кодованої поведінки проти 10,67% із людськими клієнтами, більше покладалися на фактичне відображення, ніж на фасилітативне модерування, і частіше закривали сесії формальностями (11,95% проти 5,95%). Наслідок для дизайну: навчальний план, побудований переважно на симульованих клієнтах, тренує другу половину сесії — виманювання неохочої розповіді саме те, що симульований клієнт пропускає, тож підказка, яка змушує клієнта стримуватися, відновлює це.
 
+Симульований пацієнт може дати відчутний приріст без доказів зміненої поведінки. Одна розмова з GPT-4o у рольовій підказці підняла самооцінену комунікативну компетентність студентів-медиків на 0,94 пункту, тоді як те, наскільки корисною вони вважали її зворотний зв’язок, не було пов’язане з приростом, і жодна контрольна група не відокремила практику від новизни ([[muller-role-prompted-gpt-empathetic-communication-2026|Müller et al., 2026]]).
+
 ## Зв’язок із базою знань
 
 Симуляція студентів стоїть на перетині [[simulation|симуляція]], [[student-modeling|моделювання здобувача]] та [[knowledge-tracing|відстеження знань]]. Це відмінне застосування [[generative-ai|генеративний ШІ]] в освіті (моделювання здобувачів, а не репетиторство для них) та застосування мультиагентних систем [[agentic-ai|агентний ШІ]]. Вона підтримує [[intelligent-tutoring|інтелектуальний тьюторінг]], [[adaptive-learning|адаптивне навчання]], [[personalized-learning|персоналізоване навчання]] та розвиток [[teacher-role|викладання]], і перекривається з симуляцією пацієнтів для [[professional-training|професійної підготовки]] (наприклад, у контекстах [[special-education|спеціальна освіта]] та [[medical-education|медичної освіти]]). На рівні парадигми [[agent-based-educational-science-2026|Zhang, Jiang and Tang (2026)]] розширюють це за межі оцінювання: їхня позиційна стаття стверджує, що освітня наука страждає від структурної розбіжності між своєю теорією та своїм апаратом даних і методів, і пропонує агентно-базовану освітню науку, в якій агенти моделюють здобувачів, викладачів, [[parents-and-families|батьків]] та однокурсників, тоді як сам апарат симуляції — а не індивідуальний агент — слугує дослідницьким інструментом, генеруючи тимчасово розтягнуті траєкторії розвитку та контрольфактичні дизайни, які повільно, дорого або етично неможливо запустити в аудиторіях, із переосмисленням емпіричних даних як калібрування, валідації та граничних умов. Стаття не повідомляє жодної емпіричної валідації цього: агенти розвитку студентів специфіковані лише концептуально, і власний огляд авторів визнає, що [[llm|LLM]] усе ще не вловлюють міжіндивідуальну варіативність і що валідація генеративної соціальної симуляції залишається нерозв’язним викликом поля, тому твердження, що симуляція змінила б спосіб роботи доказів і реплікації, є пропозицією, а не продемонстрованим результатом.
@@ -95,6 +97,8 @@ CogEvolution моделює когнітивну динаміку, а не ст�
 Ключове розрізнення — між **репрезентацією реального здобувача** та **генерацією синтетичного здобувача**. [[student-modeling|Моделювання здобувача]] — це практика побудови обчислюваної репрезентації фактичного студента — що він знає, почуває і в чому потребує — щоб адаптивні системи могли персоналізувати викладання для *цього* здобувача. Симуляція студентів, навпаки, *створює* вигаданих здобувачів на вимогу, не для обслуговування реального індивіда, а щоб стояти замість когорти, щоб педагогіку та [[ai-technologies|системи ШІ]] можна було тестувати офлайн.
 
 Дві є взаємодоповнюючими, а не конкуруючими. Високовірний симульований студент зазвичай *містить* модель студента (епістемічний стан, набір хибних уявлень, профіль [[student-engagement|залученості]]) і спирається на ті ж конструкти, які формалізують [[student-modeling|моделювання здобувача]] та [[knowledge-tracing|відстеження знань]]. Спільний виклик валідності той самий в обох: репрезентація має вірно відбивати справжній стан здобувача, а не типову поведінку системи. Але *мета* відрізняється — моделювання студентів діагностує реального здобувача, щоб діяти на нього; симуляція фабрикує здобувачів, щоб тестувати або тренувати. Ось чому дослідження симульованих студентів дедалі частіше використовується для аудиту ШІ (див. нижче), тоді як дослідження моделювання студентів залишаються орієнтованими на живе [[adaptive-learning|адаптивне навчання]] та [[personalized-learning|персоналізоване навчання]].
+
+Слово **цифровий двійник** вживають для обох боків цього, і не слід. Двійник лабораторної установки віддзеркалює стани обладнання й належить до [[virtual-labs|віртуальних і віддалених лабораторій]]; двійник здобувача — це модель студента, яку підтримують достатньо актуальною, щоб її можна було прогнати вперед, — а це саме те, що потрібно симульованому студентові, і чому симульовані студенти позичають моделі даних, не позичаючи метафору.
 
 Дзеркальне питання працює в інший бік. [[ai-avatars-and-synthetic-instructors|ШІ-аватари]] симулює людину, яка викладає, а не яка навчається, тож симульовані студенти виставляють метод на перевірку, тоді як синтетичні викладачі стоять перед здобувачем, який є і бенефіціаром, і суддею.
 

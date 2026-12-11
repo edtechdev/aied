@@ -1,9 +1,9 @@
 ---
 title: 自動化評量
 created: "2026-12-09T03:26:58-05:00"
-updated: "2026-12-09T03:26:58-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/automated-assessment"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,7 @@ connected_articles: [stewart-tag-question-categorization-competency-2026, zhao-a
 - **逐面向一致性顯示評分者在哪裡無法偵測改變：** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0（Hasan et al., 2026）]]以三面向臨床溝通評分規準，對照所有人工評分來源（標準化病人與第三方評分者）的共識來驗證一個 LLM 評判者，僅憑逐字稿即達到 Pearson 0.759 與 ICC(A,1) 0.746，落在個別人工評分者的分布之內而非之外。其最弱的面向是「明確表達」（Be Explicit，各候選評判者的相關為 0.414–0.598），而那也是唯一在兩次會談之間分數沒有可測變化的面向（Δ = 0.014，p = 0.1204）——因此逐面向一致性可以事先指出，一個自動化評分者在哪些面向上無法顯示進步。
 
 - **僅憑逐字稿的評分也可能失敗。** 相對於上述報告的逐字稿一致性，[[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo et al. (2026)]]發現相反結果：一個 LLM 僅憑逐字稿評閱 28 位麻醉科住院醫師的術前訪視，與專家的組內相關係數為 PGY-1 的 0.36 與 PGY-3 的 −0.46，且一致性界限很寬。
+- **擷取錯誤與評分錯誤需要分開計算。** 三個多模態模型直接評閱 48 份手寫程式碼，與教師的一致性良好。而先將手寫內容擷取為文字的兩階段流程只達到中度一致：13% 的答案在擷取後為空白或被歸到錯誤的子題，排除這些失敗後，其絕對一致性從 0.56 提高到 0.92（[[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury 等人，2026]]）。實務教訓是，單一的評分準確率數字會掩蓋是哪個階段失敗，而獨立流程之間的不一致可以把受影響的作答轉給人工處理。
 ### 信心感知評量
 
 自動化評量中的一個核心設計目標是**信心感知**：在分數旁報告校準後不確定性的 AI 評量系統，而不是發出單一未加限定條件的預測。信心感知的評分者不僅產出分數或分類，也發出自己有多大把握的訊號，使低信心的個案能被標記供人工審查，使用者也能校準自己對系統的[[trust|信任]]。這是負責任自動化評量的核心，並與[[psychometrically-aware-ai|具心理計量意識的 AI]]及[[trust-calibration|信任校準]]密切相關。

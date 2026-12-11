@@ -1,7 +1,7 @@
 ---
 title: "Khuôn khổ ICAP (ICAP Framework)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:36:07-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -9,7 +9,7 @@ pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learni
 technology: [educational-nlp, learning-analytics]
 confidence: high
 translation_of: "concepts/icap-framework"
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,12 @@ Ngoài việc lựa chọn các chế độ nhiệm vụ, ICAP đã được nh�
 ### ICAP neo việc đánh giá tương tác GenAI phản tư
 
 Sự nhấn mạnh của ICAP vào sự tham gia sinh tạo ở cấp quá trình đã được các khuôn khổ đánh giá đón nhận, những khuôn khổ đánh giá *cách* sinh viên học với AI sinh tạo. [[assessing-student-drive-framework-2025|Khuôn khổ DRIVE]] căn chỉnh rõ ràng cấu trúc cốt lõi của nó — tương tác phản tư sâu với đầu ra của GenAI — với kiểu tham gia sinh tạo mà ICAP xác định là dẫn đến học sâu hơn, và dùng nó để phân biệt việc tiêu thụ hời hợt với việc làm lại nội dung do AI sinh ra một cách nỗ lực và phản tư. Điều này định vị ICAP như một neo lý thuyết cho việc thiết kế và đo lường các tương tác học tập [[generative-ai|GenAI]] có ý nghĩa thay vì chỉ theo dõi việc sử dụng.
+
+### ICAP như một thực đơn có thứ tự các lựa chọn giảng dạy
+
+ICAP cũng có thể sắp xếp *việc dạy* thay vì hoạt động học. Trong một thử nghiệm ngẫu nhiên kéo dài một học kỳ ở một khóa học lập trình năm thứ nhất, bốn cách dạy kỹ năng viết prompt GenAI định hướng học tập được xây dựng theo các mức ICAP tăng dần: một lời nhắc thụ động hai câu; các bài đọc tình huống thụ động kèm [[worked-examples|ví dụ mẫu]]; lựa chọn chủ động từng thành phần prompt từ ba phương án; và kiểu kiến tạo chọn-rồi-viết kèm phản hồi tự động. 1.024 sinh viên được phân bổ vào các điều kiện này cho thấy mức tăng tức thời về chất lượng prompt tăng đơn điệu theo mức được thiết kế, từ 8 điểm phần trăm sau lời nhắc lên 39, 45 và 51. Thứ tự đó vẫn giữ ở bài kiểm tra cuối học kỳ sáu tuần sau (6, 15, 17 và 24 điểm) ([[xiao-brief-instruction-prompting-skills-2026|Xiao và cộng sự, 2026]]). Điều kiện 3 và 4 không khác nhau, nên bước kiến tạo mang lại độ bền chứ không phải mức tăng tức thời lớn hơn.
+
+Các tác giả thận trọng với suy luận này, và chính sự thận trọng đó là phần hữu ích. Các điều kiện cũng khác nhau về thời lượng, từ trung vị 0,89 đến 36,92 phút, và về việc sinh viên được tiếp xúc bao nhiêu phần của khuôn khổ sáu thành phần; khi kiểm soát thời gian trên nhiệm vụ, các khác biệt về cơ bản không đổi và thời gian không dự báo được mức tăng trễ, nhưng không có kiểm tra thao tác trực tiếp nào được thu thập. Vì vậy, bốn điều kiện nên được đọc như những lựa chọn giảng dạy trọn vẹn với chi phí thực tế — đúng lựa chọn mà một giảng viên thực sự đối mặt — chứ không phải bốn mức tách rời của một biến tâm lý. Đó là một khẳng định hẹp hơn giả thuyết thứ tự của ICAP, và cũng dễ dùng hơn.
 
 ## Hàm ý cho thiết kế và nghiên cứu
 

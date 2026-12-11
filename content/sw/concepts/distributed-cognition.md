@@ -1,12 +1,13 @@
 ---
 title: Utambuzi Uliosambaa
 created: "2026-10-13T06:05:00-04:00"
+updated: "2026-12-10T22:25:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -73,7 +74,7 @@ Hifadhi ya maarifa inatendea utambuzi uliosambaa pamoja na mila zake za kinadhar
 
 Utambuzi uliosambaa hutoa chombo cha ubunifu na chombo cha tathmini. Kwa ubunifu, unauliza jinsi kazi ya kiutambuzi inavyogawanywa kati ya wanafunzi na AI ili kuhifadhi (si kupunguza) uwezo wa kazi wa mwanafunzi binadamu, [[metacognition|metaji]], na kujidhibiti. Kwa tathmini, unabadilisha vipimo vya mafanikio: badala ya kuuliza tu "je, utendaji uliboreka?", DCog unauliza kama usambazaji wa utambuzi unasaidia kujifunza kudumu, uwezo wa kazi wa maarifa, na haki ya elimu — mtazamo unaoungana na wasiwasi wa hifadhi ya maarifa kuhusu [[ai-ed-evaluation|tathmini ya aIEd]] na [[learning-theories|nadharia za kujifunza]].
 
-Fowlin na wenzake (2026) wanafanya uwekaji wa vitendo wa mgawanyo huo kama mlolongo wa awamu mbili: jenga uwezo wa msingi bila AI kwanza, kisha ingiza AI kama mshirika wa kiutambuzi ambaye mapenzi yake wanafunzi wanayathamini kwa njia mahususi, ili kuzuia upungufu wa ujuzi unaohusiana na ubunifu ([[fowlin-operationalizing-learning-principles-ai|Fowlin na wenzake (2026)]]).
+Fowlin na wenzake (2026) wanafanya uwekaji wa vitendo wa mgawanyo huo kama mlolongo wa awamu mbili: jenga uwezo wa msingi bila AI kwanza, kisha ingiza AI kama mshirika wa kiutambuzi ambaye mapenzi yake wanafunzi wanayathamini kwa njia mahususi, ili kuzuia [[deskilling|upungufu wa ujuzi]] unaohusiana na ubunifu ([[fowlin-operationalizing-learning-principles-ai|Fowlin na wenzake (2026)]]).
 
 **Ufasaha uliokwisha kuchukuliwa ndani dhidi ya uliosambaa.** Mfumo wa Mali ya Pamoja ya Kiutambuzi ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) unatofautisha Ufasaha Uliokwisha Kuchukuliwa Ndani (maarifa ya kina ya kikoa katika akili za watu binafsi) na Ufasaha Uliosambaa (kuandaa mifumo ya binadamu–AI), na unadai kuwa wa pili unategemea wa kwanza kupitia "Kifungo cha Uthibitishaji": usimamizi wa ufanisi wa mifumo iliyosambaa/ya AI unahitaji utaalamu uliokwisha kuchukuliwa ndani ambao mifumo hiyo inaweza kupunguza. Hii inakoleza swali la ubunifu la DCog — usambazaji wa utambuzi haupaswi kuja kwa gharama ya utaalamu unaouthibitisha.
 

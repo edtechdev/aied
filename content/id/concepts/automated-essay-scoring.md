@@ -8,9 +8,9 @@ assessment: [assessment, automated-assessment]
 discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-12-10T19:49:10-05:00"
 translation_of: "concepts/automated-essay-scoring"
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,10 @@ AES berada di persimpangan [[automated-assessment|penilaian otomatis]], [[writin
 Sistem terbuka juga bagian dari gambaran ini: AiAWE memberi skor esai argumentatif dengan Gemma-3-27B-it yang diadaptasi LoRA, mencapai QWK 0.828 dan kesepakatan dalam ±0.5 dari skor manusia pada 90.56% dari 360 esai evaluasi — dan melaporkan bahwa skala model tidak memprediksi kinerja hilir secara andal di bawah adaptasi LoRA ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **"Model yang diprompt yang paling sepakat adalah penskor esai terkuat."** Pada ASAP 2.0 kesepakatan terpublikasi antara dua penilai ahli adalah **κ 0.745**, dan tidak ada estimasi titik model yang diprompt mencapainya: ke-22 model berkisar dari **0.155** hingga **0.727**, dan untuk **18** model seluruh intervalnya berada di bawahnya. Penskor DeBERTa yang disetel halus mencapai **0.809** dan aturan yang hanya menghitung panjang esai mencapai **0.636**, di atas **16 dari 22** model, meskipun setiap model mempertahankan kesepakatan melampaui panjang. [[porcaro-ai-grading-benchmark-2026|Tolok ukur yang harus dikalahkan adalah penskor terlatih, bukan model di jalan nanti]].
+
+## Bukti terkini
+
+Sebuah studi pengukuran 2026 memasukkan Microsoft Copilot sebagai penilai bersama sepuluh manusia atas 100 esai penalaran etis. Severitas Copilot (+0.73 logit) berada di dalam rentang manusia dan skala penilaiannya terurut, tetapi kesepakatan eksak dengan pasangan manusia runtuh pada kriteria analitis (B = .15, C = .19, D = .28) bahkan ketika koefisien alfa naik pada kriteria tersebut (mis., .85 menjadi .90). Pemisahan pada tingkat kriteria mendukung penggunaan suplementer untuk dimensi rubrik yang terstruktur dan pertimbangan manusia untuk dimensi yang interpretatif. Lihat [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Miskonsepsi Umum
 

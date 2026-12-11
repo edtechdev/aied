@@ -1,7 +1,7 @@
 ---
 title: "탐구 공동체"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:52:44-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,7 @@ GenAI는 현존의 지표들이 주로 인간 학습자와 [[teacher-role|instru
 
 21개 연구에 대한 범위 고찰은 세 가지 현존에 걸쳐 증거가 고르지 않다는 것을 발견했습니다. 사회적 현존은 13개 연구에서, 인지적 현존은 10개에서 검토되었고, 교수적 현존은 단 5개에서만 검토되었으며, 모든 교수적 현존 연구는 그것을 다른 현존과 함께 검토했습니다. 인지적 현존은 탐색과 통합에 몰려 있었고 해결은 가장 덜 드러났으며, 토론이나 과제 기반 설계는 인지적 현존과, 교수학적 에이전트와 사회적으로 표현적인 설계는 사회적 현존과 연관되었습니다([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
 
-이제 이 주장들 아래에 경험적 네트워크 증거가 놓입니다. 63명의 중국 학부생(33명은 GPT-4o mini 챗봇 있음, 30명은 없음)이 다섯 개의 주간 과제에 걸쳐 CollaboRead에서 공유된 읽기를 주석 단 준실험에서, [[network-analysis|epistemic network analysis]]은 보조 집단이 사회적 현존을 통합과 해결에 결속한 반면 통제 집단은 사회적 현존을 유발과 탐색에 결속했음을 보여주었습니다(X축 U = 25.00, p = 0.01, r = 1.00; Y축 U = 13.00, p = 1.00, r = 0.04). 보조 집단에서 [[self-report-measures|자기 보고된]] 인지적·정서적 참여가 더 높았습니다. 현존들은 그런 다음 집단 사이가 아니라 조건 안에서 분리됩니다. 고성취 집단은 2,319건의 주석에 걸쳐 1,407건의 피드백 요청(60.7%)을 개시한 반면, 저성취 집단은 2,167건에 걸쳐 737건(34.0%)을 개시하여 자기 지시적 순환에 머물고 비계를 약하게 활용했습니다.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+이제 이 주장들 아래에 경험적 네트워크 증거가 놓입니다. 63명의 중국 [[undergraduate-education|학부생]](33명은 GPT-4o mini 챗봇 있음, 30명은 없음)이 다섯 개의 주간 과제에 걸쳐 CollaboRead에서 공유된 읽기를 주석 단 준실험에서, [[network-analysis|epistemic network analysis]]은 보조 집단이 사회적 현존을 통합과 해결에 결속한 반면 통제 집단은 사회적 현존을 유발과 탐색에 결속했음을 보여주었습니다(X축 U = 25.00, p = 0.01, r = 1.00; Y축 U = 13.00, p = 1.00, r = 0.04). 보조 집단에서 [[self-report-measures|자기 보고된]] 인지적·정서적 참여가 더 높았습니다. 현존들은 그런 다음 집단 사이가 아니라 조건 안에서 분리됩니다. 고성취 집단은 2,319건의 주석에 걸쳐 1,407건의 피드백 요청(60.7%)을 개시한 반면, 저성취 집단은 2,167건에 걸쳐 737건(34.0%)을 개시하여 자기 지시적 순환에 머물고 비계를 약하게 활용했습니다.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 도구나, 대화적 동반자나, 또는 추측적인 "네 번째 현존"이 아니라, GenAI는 **인식론적 조건**으로 가장 잘 이해됩니다. 보이는 산출물과 보이지 않는 훈련 자료, 알고리즘, 플랫폼 논리를 통해 현존들이 어떻게 enact되고 해석되고 증거화되고 거버넌스되는지를 재구성하는 만연한 영향입니다.
 

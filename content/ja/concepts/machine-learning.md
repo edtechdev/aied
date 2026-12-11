@@ -4,9 +4,9 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-10-10T22:42:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:00:55-05:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ connected_articles: [at-risk-students-ml-prediction, trace-course-grade-predicti
 ## 限界と倫理的懸念
 
 総合される文献は、機械学習の限界について率直です。利得はしばしば[[benchmark|ベンチマーク]]や単一機関のデータからもたらされ、再学習なしには一般化しないかもしれません。[[sc2r-counterfactual-recourse-educational-2026|SC2R]]と[[trace-course-grade-prediction-2026|TRACE]]はその両方がこれを認めています。過去の成績付けで学習した予測モデルはシステミックなバイアスを内包しうり、敏感な学生データに適用されたリスクスコアは、[[governance|aIガバナンス]]と[[human-in-the-loop-ai|人間の監視]]を要求する[[privacy|プライバシー]]と[[equity-in-ai-education|公平性]]の懸念を生みます。解釈可能性は繰り返し現れる緊張関係です——[[reinforcement-learning|RL]]方策は解釈可能なヒューリスティクスを上回りながら不透明なままでいられます。そして[[pedagogical-safety-rl|報酬のハック]]は、機械学習システムが計測可能に成功しながら教育学的に有害でありうることを示しており、それゆえアーキテクチャ上の安全制約と監査基盤が重要なのです。
+
+- **選抜においては、過去の決定がラベルである。** 過去の入学結果で訓練されたモデルは、能力ではなく委員会の選好を学びます。Li らの大学院入学モデルでは、累積 GPA が最も影響力のある予測変数であり、研究経験や TOEFL のスコアの寄与は比較的小さかったため、アルゴリズムは制度の重みづけを再現し、それを中立的なスコアとして返していました。したがって、そのラベルに対する正確さは、バイアスの問題である前に[[assessment-validity|妥当性]]の問題です。87〜89% の確率で正しい分類器は、誤りを不均等に配分しながら、与えられた唯一の目標に対しては正確であり続けられます（[[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]）。
 
 検証の慣行は過信の別の源です。[[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho（2025）]]は、ナレッジトレーシングモデル（BKT、忘却を伴うBKT、AFM）が、利用可能な全セッションに事後的に当てはめると学習の傾向を捉えているように見えるのに、**時間ベース（ウォークフォワード）交差検証**——実際の導入を反映し、過去のセッションで学習して後のセッションを予測する——の下では将来の性能を過大評価し、[[retrieval-spacing-interleaving|間隔効果]]を見落とし、練習条件の順序を誤ることを示しました。忘却のないモデルが忘却を強化したモデルと同等にさえなったことは、忘却が学習されたのではなく他のパラメータに吸収されたことを示唆します。学習と導入の分布が時間的に分離されているとき——縦断的な学生データではそれが常道です——、インサンプルや事後的な当てはめの良さは予測的な妥当性の保証にはなりません。
 

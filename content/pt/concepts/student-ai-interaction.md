@@ -1,7 +1,7 @@
 ---
 title: Interação Estudante-IA
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T20:12:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-27T09:45:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
@@ -67,6 +67,12 @@ Uma vertente complementar liga a *forma* da interação à aprendizagem. Prompts
 
 A interação, e não a ferramenta, fixa a via: em um experimento de campo com quase 1.000 estudantes de matemática do ensino médio, o GPT-4 irrestrito elevou as pontuações de prática em 48%, mas cortou as pontuações de exame sem assistência em 17%, enquanto o mesmo modelo restrito a dicas projetadas por professores elevou a prática em 127% e praticamente apagou o déficit ([[naim-bypass-offload-scaffold-llm-learning-2026|Lee, 2026]]).
 
+Avaliar a resposta do estudante, e não a pergunta, acrescenta a metade que falta desse quadro. Um framework de uptake construído a partir da pesquisa sobre fala responsiva codifica cada resposta do estudante a um turno da IA do Nível 0 (nenhum uptake, assunto trocado) ao Nível 1 (repetição, reformulação, reconhecimento) e ao Nível 2 (esclarecimento, elaboração, construção, pressão por raciocínio, contestação) até o Nível 3 (conectar a outro conceito, levantar hipóteses, aplicar o princípio).
+
+Aplicado a 112 trocas iniciadas por estudantes com 18 [[undergraduate-education|graduandos]] em um tutor de termodinâmica, 71,4% das respostas alcançaram o Nível 2 e 11,6% o Nível 3, o Nível 1 foi raro, com 3,6%, e 13,4% não mostraram uptake; a distribuição descreve a qualidade do diálogo iniciado, e não a taxa de base ao longo de todas as 648 interações registradas ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). O mesmo estudo mostra por que a unidade importa: uma confirmação simples do tutor bastou para levar um estudante a estender o conceito a um sólido de Einstein, um movimento de Nível 3 que nenhuma taxonomia de perguntas registraria.
+
+O que o estudante toma a ferramenta por ser ordena a troca com mais nitidez do que sua motivação. Ao longo de 120 registros de 24 graduandos chineses, os registros de ferramenta-substituta não continham nenhuma avaliação ou elaboração (0,0% de cada) e destinavam 46,9% das mensagens ao planejamento, enquanto os registros de colaborador colocavam 82,4% das mensagens em monitoramento, avaliação e elaboração e foram o único grupo a mostrar uma cadeia completa de seis passos. O papel também acompanhou de perto a motivação (V de Cramér = 0,58), de modo que o perfil metacognitivo de um diálogo marca o que o estudante fez da ferramenta naquela conversa, e não um traço estável do aprendiz ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
+
 Uma tarefa de programação controlada coloca números de resultado nesses tipos de interação. [[shen-ai-skill-formation-2026|Shen e Tamkin (2026)]] randomizaram 52 desenvolvedores em atividade para aprender uma biblioteca Python desconhecida com ou sem um assistente GPT-4o e codificaram cada consulta contra as gravações de tela. Seis padrões emergiram, e os três que mantinham quem aprende fazendo trabalho cognitivo pontuaram muito acima dos três que o transferiam: indagação conceitual apenas (65%), código-explicação híbrido (68%) e geração-depois-compreensão (86%), contra delegação à IA (39%), dependência progressiva (35%) e depuração iterativa com IA (24%). A delegação foi o padrão mais rápido, com 19,5 minutos; depurar por meio do assistente foi mais lento (31 minutos) e o pior. A ordenação diz que o movimento decisivo é se a troca desenvolve o modelo de quem aprende ou o substitui.
 
 Se os estudantes promptaram de forma eficaz, e não quanto, acompanhou o sucesso: a Eficiência de Consulta à IA e a Resolução de Problemas Impulsionada por IA foram os preditores mais fortes do desempenho acadêmico ao longo de 128 estudantes de engenharia, e permaneceram significativos após o controle por GPA ([[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]).
@@ -76,6 +82,8 @@ O contexto comportamental é um sinal separado da própria pergunta: nas quatro 
 A densidade não é o mecanismo: alternar os estudantes entre voz e texto quase dobrou os turnos de diálogo por minuto (1,34 versus 0,75) sem mudar o domínio semanal, e os autores leem a deliberação mediana de 26 segundos do canal digitado antes da primeira tecla como o próprio ato de codificação ([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne e Dellarocas (2026)]]).
 
 Um laço de verificação ainda pode permanecer raso: a análise sequencial de defasagem de uma implantação de agente-LLM de quatro semanas em um curso de graduação em bases de dados descobriu um ciclo significativo Consulta–Avaliação–Consulta, mas fortes laços de autotransição dentro de estados de ordem inferior e apenas 3,92% das interações alcançando a cognição de ordem superior ([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]]).
+
+- **O comportamento de verificação acompanha o quanto o erro é visível, e não quão produtiva é a troca.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang et al. (2026)]] conduziram um experimento intra-participante em que 240 graduandos completaram cada um três tarefas contra um tutor DeepSeek, em condições de resposta precisa, sutilmente errada e obviamente errada, produzindo 720 observações no nível da tarefa. A contestação explícita da afirmação-alvo subiu de 10,3 para 49,6 e para 83,2 por cento ao longo das três condições, mas o erro óbvio foi o menos agradável (4,24 contra 5,35 em uma escala de sete pontos) e o erro sutil atraiu a maior elaboração (33,2 contra 18,0 por cento). O estudo não mediu retenção nem transferência, de modo que contestar sinaliza uma resposta visivelmente errada, e não uma troca melhor.
 
 O desengajamento conversacional tem taxonomia própria — zombaria, ghosting, espelhamento, retenção, resposta falsa — e, ao longo de 246 diálogos de matemática do ensino fundamental II, apenas a retenção persistiu em vez de se resolver, de modo que o padrão danoso é a falha em se recuperar ([[rho-disengaged-conversational-behaviors-2026|Rho et al. (2026)]]).
 

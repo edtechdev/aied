@@ -7,9 +7,9 @@ technology: [generative-ai]
 discipline: [biology education, stem education]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-24T17:30:28-05:00"
+updated: "2026-12-10T19:49:57-05:00"
 translation_of: "concepts/biology-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:

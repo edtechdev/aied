@@ -9,7 +9,7 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-12-10T22:10:00-05:00"
 connected_concepts: [governance, educational-policy-ai, educational-development, administrator, ai-literacy, equity-in-ai-education, technology-acceptance-model, academic-integrity, student-support-and-success]
 connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustaining-ai-enabled-student-support-2026, institutional-change-framework-ai, leveraging-complex-systems-leading-for-transformative-change, crompton-governing-genai-higher-ed-delphi-2026, baroudi-anticipatory-governance-ai-higher-ed-2026, ai-adaptation-gap-higher-education-2026, ai-uk-higher-education-policy-2026, alrahmi-org-drivers-ai-adoption-he-2026, adarkwah-genai-unesco-policy-2026, ai-digital-transformation-liberal-arts-lingnan-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, computing-assessment-genai-workshop-report-2026, instruction-partners-ai-in-action-learning-tour-2026, dot-framework-survey-2026, flipped-classroom-ai-assessment-math-2026, packard-thinking-partner-framework-adult-learners-2026]
 ---
@@ -60,6 +60,8 @@ connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustainin
 تتقارب الدراسات على عدة روافع لإدارة التغيير. فـ**أُطر الحوكمة** تُقدّم قوالبًا مبنية على الإجماع: فتقترح [[crompton-governing-genai-higher-ed-delphi-2026|دراسة دلفي العالمية]] إطار حوكمة للذكاء الاصطناعي التوليدي من ثمانية مجالات (النزاهة الأكاديمية، والاستخدام الأخلاقي، و[[privacy|الخصوصية]]، والوصول المنصف، والثقافة، والإدماج، و[[human-in-the-loop-ai|الإشراف البشري]]، والدعم المؤسسي) زائد آلية مراجعة من ستة أجزاء لإبقاء السياسة حاليّة، بتموضع السياسات كبنى مُتيحة داخل نظام بيئي مؤسسي مترابط. و**القيادة الاستباقية** هي الخيط المكمّل: فتجد [[baroudi-anticipatory-governance-ai-higher-ed-2026|المراجعة الاستقصائية]] أن المؤسسات ينبغي أن تنتقل من الحوكمة التفاعلية إلى الحوكمة المدفوعة بالاستباق، مع زيادة القيادة المُمكِنة والموزّعة للتبنّي — مع أن 7% فقط من المؤسسات أنشأت أدوار قيادة عليا للذكاء الاصطناعي رغم أن 49% ترى الذكاء الاصطناعي أولوية استراتيجية.
 
 **محرّكات التبنّي** تُظهر لماذا يتعثّر التغيير أو ينجح. فيُظهر [[alrahmi-org-drivers-ai-adoption-he-2026|مُحرّكات التبنّي التنظيمية]] أن الثقافة التنظيمية الداخلية والخصائص التقنية (التوافق، والميزة النسبية، وانخفاض التعقيد) تُحفّز تبنّي الذكاء الاصطناعي، مع [[regulation|التنظيم]] الحكومي كمُمكِّن خارجي — وهي ديناميات حسّاسة للسياق تُغفلها نماذج [[technology-acceptance-model|قبول التقنية]] على المستوى الفردي. وعلى العكس، تجد [[ai-pedagogical-orientation|دراسة توجّه أعضاء هيئة التدريس]] أن التأويل المعرفي لأعضاء هيئة التدريس للذكاء الاصطناعي — أي توجّههم التربوي نحو معنى الذكاء الاصطناعي للمعرفة التأديلية — هو أقوى متنبّئ بالتبنّي، بينما مبادرات المؤسسة والعوامل الديموغرافية متنبّئات ضعيفة بشكل مُفاجئ. وهذا يحذّر من أن الخطط الاستراتيجية النازلة من الأعلى ذات أثر محدود ما لم تُنخرط اعتقادات أعضاء هيئة التدريس، وأن شبكات الأقران الصاعدة من الأسفل (فزملاء القسم كانوا أعلى مصدر للمعلومات) أهم من المبادرات المركزية.
+
+الملكية هي الآلية التي تسمّيها الفقرة أعلاه ولا تقيسها. أنتج مجتمع ممارسة عابر للمؤسسات يضم أكثر من 150 عضوًا، خمسة عشر منهم يبنون، موردًا موجّهًا للطلاب [[ai-literacy|لمحو أمية الذكاء الاصطناعي]]، ثم حمله إلى المقررات، حيث أدمجه أوائل المتبنّين وأعادوا صياغة تأطيره لتخصصهم؛ وجذب 2,596 مشاهدة من 582 مستخدمًا في فصله الدراسي الأول. ويضع المؤلفون الحدّ في الآلية نفسها: فالمشاركة الطوعية تجعل المتبنّين مختارين ذاتيًا، والمقرر الذي لم يكن منسّقه حاضرًا في الغرفة يرث أيقونةً بلا تأطير، وقد يُقرأ ذلك امتثالًا. تُسمّي الورقة هذا الخطر ولا تستطيع قياسه ([[lindsay-ai-power-up-ai-literacy-resource-2025|ليندسي وزملاؤه، 2025]]).
 
 **دراسات حالة التحوّل المؤسسي** تُظهر كيف تؤدّي هذه الروافع دورها في الممارسة. فيُحلّل [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] التغيير الاستراتيجي في جامعة لينغنان عبر أربعة أبعاد — الترقية التعليمية بالذكاء الاصطناعي، وإعطاء الأولوية للكفاءات البشرية غير القابلة للاستبدال، وتجديد المنهج، والاحتفاظ بالقيم الأخلاقية/الثقافية — مُبيّنًا كيف تستطيع مؤسسة عريقة إدارة التغيير المحرَّك بـ[[generative-ai|الذكاء الاصطناعي التوليدي]] دون التخلّي عن هويتها. وهو يؤطّر التحوّل كفكري لا مركزي تقنيًا، مُعطيًا قادة المؤسسة نموذجًا مرحليًا لإلزام الثقافة بالذكاء الاصطناعي مع الحفاظ على المهمة الإنسانية.
 

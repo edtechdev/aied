@@ -10,11 +10,11 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-11-28T19:35:00-05:00"
+updated: "2026-12-10T22:35:31-05:00"
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,7 @@ ai_assist:
 
 ## Почему психология доминирует в литературе
 
-Объём объясняют три условия. Кафедры психологии ведут пулы участников, поэтому набрать несколько сотен бакалавров для заполнения опроса почти ничего не стоит. Наука об обучении и преподавании хорошо укоренена в дисциплине, что даёт преподавателям путь публиковать работу на уровне курса, тогда как медицина и право ведут её в основном через аккредитацию. А конструкты, которые изучает поле — мотивация, самоэффективность, обратная связь, [[critical-thinking|критическое мышление]], — те же конструкты, которые хочет измерять литература об ИИ, что делает психологию естественным местом для разработки и валидации инструментов.
+Объём объясняют три условия. Кафедры психологии ведут пулы участников, поэтому набрать несколько сотен [[undergraduate-education|бакалавров]] для заполнения опроса почти ничего не стоит. Наука об обучении и преподавании хорошо укоренена в дисциплине, что даёт преподавателям путь публиковать работу на уровне курса, тогда как медицина и право ведут её в основном через аккредитацию. А конструкты, которые изучает поле — мотивация, самоэффективность, обратная связь, [[critical-thinking|критическое мышление]], — те же конструкты, которые хочет измерять литература об ИИ, что делает психологию естественным местом для разработки и валидации инструментов.
 
 В результате получается литература, где дисциплина является обстановкой, а не предметом. Опрос 991 бакалавра в пяти университетах, 300 из которых — будущие психологи, говорит вам, как студенты вообще используют ИИ; он не говорит, должна ли психологическая степень требовать курс статистики, на котором инструмент запрещён. Оба вопроса стоят того, чтобы их задавать, и второй — это то, для чего нужно различение.
 
@@ -65,6 +65,8 @@ ai_assist:
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya и Brown]] использовали GPT-4o как симулированного клиента для консультантов-стажёров. Девять транскриптов и фокус-группа из четырёх человек — тонкое доказательство, но картина специфична: [[simulation|симулятор]] снижал тревогу о результативности и укреплял уверенность, тогда как клиент соглашался слишком охотно, не нёс эмоциональных нюансов и оставался культурно нейтральным — устраняя ровно то сопротивление и динамику идентичности, ради практики которых существует консультативная подготовка.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] смоделировал 286 студентов-психологов и стажёров-психотерапевтов по шести доменам и нашёл три-четыре латентных класса в каждом. Среднего стажёра не существует: скептицизм, тревога обучения, тревога о работе и беспокойство о риске образуют отдельные профили, и профили различаются в зависимости от того, является ли инструмент помощником обратной связи или рекомендателем лечения.
+
+Второе исследование с симулированным клиентом переходит от тревожности к оцениванию. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez и González-Martín (2026)]] предложили 21 студенту выпускного курса проинтервьюировать LLM-пациента и оценить его по скринингу Колумбии: уверенность выросла, но 38,1% отнесли пациента ниже категории высокого риска, а кодирование транскриптов разделило ошибки между вопросами, которые так и не были заданы, и раскрытиями, позже отозванными.
 
 ## Что студенты-психологи знают, во что верят и что делают
 

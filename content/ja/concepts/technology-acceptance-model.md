@@ -1,7 +1,7 @@
 ---
 title: 技術受容モデル
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -9,7 +9,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_of: concepts/technology-acceptance-model
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -54,7 +54,7 @@ Davis（1989）によって提唱されたTAMは、二つの核となる信念�
 
 **すでに採用済みの標本では、習慣がモデルを担い、期待は静かになります。** [[pinedo-genai-adoption-marketing-students-2026|Pinedo ら (2026)]]は、ラテンアメリカの 2 つの大学の 310 名の[[business-education|マーケティング専攻学生]]を対象に UTAUT2 を検証しました。習慣は意図を β = 0.426、使用を β = 0.412 で予測し、意図は使用を 0.324 で予測しました。業績期待（0.037）、努力期待（0.054）、社会的影響（0.048）は有意ではなく、モデルは意図の R² = 0.665、使用の 0.707 を説明しました。著者らはこのヌル経路を、すでにそのツールを採用した集団における分散の制限として読み解いています。成果は記録された行動ではなく[[self-report-measures|自己報告]]の使用です。
 
-**低資源の環境では、社会的影響ではなく不安が感情的経路を担いました。** ガーナの人文系学部生 350 名を対象とした UTAUT の拡張では、業績期待が意図の最も強い予測変数（β = 0.377）、努力期待が 2 番目（β = 0.281）、社会的影響はヌル（β = −0.038）、デジタル学習不安は β = −0.281 でした（[[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor ら、2026]]）。努力期待は不安も低下させた（β = −0.126）ため、使いやすさは部分的にそれを下げることで働いていました。
+**低資源の環境では、社会的影響ではなく不安が感情的経路を担いました。** ガーナの人文系[[undergraduate-education|学部生]] 350 名を対象とした UTAUT の拡張では、業績期待が意図の最も強い予測変数（β = 0.377）、努力期待が 2 番目（β = 0.281）、社会的影響はヌル（β = −0.038）、デジタル学習不安は β = −0.281 でした（[[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor ら、2026]]）。努力期待は不安も低下させた（β = −0.126）ため、使いやすさは部分的にそれを下げることで働いていました。
 
 ### 計画的行為理論（TPB）
 TPBは、態度、主観的規範、知覚された行動制御を通じて行動意図を説明します。AI受容研究ではTAM/UTAUTとしばしば組み合わされます——例えば[[genai-chatgpt-adoption-ethics-students-2026|Rizunら]]は、TAM、TPB、UTAUT、FATE（[[bias-mitigation|公平性]]、説明責任、透明性、倫理）枠組みを統合して、学生のChatGPT受容の行動的および[[ethics|倫理的]]駆動要因をモデル化しています。
@@ -82,6 +82,7 @@ TOEは、受容を技術的・組織的・環境的文脈によって形成さ�
 
 - **心理学的相関：** [[acceptance-ai-english-tools-2026|Wuら]]はTAMを基盤に、動機づけ、[[self-efficacy|自己効力感]]、不安、リスク知覚をAI支援英語学習の受容と関係づけています。
 - **[[regulation|規制]]的コンピテンシー批判：** [[ai-anxiety-strategic-regulation-writing-2026|Kim]]は、受容中心のTAMモデルは使用を安定的な意思決定として扱っているが、効果的なAI使用は判断・修正・選択的採用の継続的な過程であると論じ、[[ai-literacy|aIリテラシー]]を受容ではなく規制的コンピテンシーと[[critical-thinking|批判的思考]]として再定義しています。
+- **採用後は受容の順序が逆回りしうるが、成果は知覚のままである。** 467 名の工学系学部生を対象とした横断調査を共分散に基づく構造方程式モデリングで分析した[[de-la-cruz-ai-adoption-supported-learning-2026|De La Cruz Mendoza ら、2026]]は、確立された AI 利用が知覚された有用性と 0.935、有用性が関与と 0.521、関与が知覚された学業成績と 0.257 で関連し、逐次的な間接関連が 0.093 であることを見出した。使用頻度が知覚された成績との総関連で最大（0.558）であり、説明された分散の 91.7% は、同じ場で収集された 3 項目の自己評定の分散である。0.935 という経路は論文自身の注意書きでもある。異質特性–単一特性比が 0.908 であることは、二つの構成概念がほとんど分離しないことを意味し、したがってこのモデルは、学生がすでに使っているツールの周りで評価がいかに整合するかとして読むべきであり、使用が達成に何をするかとして読むべきではない。
 
 計画的行為理論のような信念の枠組みと並列する予測変数として[[tpack|TPACK]]系の能力を加えることは、構成概念の重複を招き、能力・態度・統制の因果順序を未決のままにします。ケイパビリティ・意思決定モデルは代わりに、AI-TPACK能力を態度と知覚された行動制御の上流に位置づけます（[[capability-decision-model-teacher-readiness-2026|Mnguni（2026）]]）。
 
@@ -123,6 +124,14 @@ TAMの認知的焦点は、AI使用の感情的・関係的次元も捉えきれ
 **業績期待は、受容研究が使用意図として読む関係を担いうる。** [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]]では、業績期待が AI の過信を B = 0.6107 で予測し、自己効力感、内発的動機づけ、[[motivation|外発的動機づけ]]が過信に達する最初の媒介変数でした。期待のみの間接経路は 3 つの予測変数すべてで正であり、自己効力感では 0.1355（95% CI [0.0542, 0.2330]）でした。したがって期待は、学生がそのツールを使うかどうかを予測するだけではありませんでした。
 
 エジプトのビジネス専攻の学部生521名を対象とした調査では、[[emadeldeen-ai-intention-business-tam-2026|EmadEldeen 他 (2026)]]は、態度が意図への最も強い経路であり、不安が知覚された使いやすさと正に関連していたことを見出しました——著者らはこれを一般的な反転ではなく文脈的なものとして読み解いています。
+
+2026 年の一つの拡張は、このモデル群に枠のない予測変数を加える。すなわちホスト環境である。英国の中国人留学生 245 名の間では、継続意図はモデルが予期する通り満足と知覚された有用性によって予測されただけでなく、[[anxiety-and-stress|学業上のストレス]]、言語の不足、社会的孤立によっても直接に予測され、それらは確認を媒介しない独立した経路として投入された。負荷と満足は別々の加数であるため、ツールがより良いと評価されないままに意図が上がりうる（[[zou-continuance-intention-speaking-practice-ai-2026|Zou ら、2026]]）。
+
+採用の測定は、よく適合しながら、説明しているように見える成果を空にしうる。中国の大学生 1,828 名を対象とした調査では、[[liu-genai-learning-satisfaction-chain-mediation-2026|Liu ら]]は、GenAI の採用志向が学習満足への直接の経路を持たず、その経路は 0.039 と推定されて有意ではなく、総効果が 0.834 であることを見出した。関連は AI リスク回避と自己調整学習を通じて、そして両者の間の連鎖を通じて走っていた。受容研究への帰結は、検証された測定具が、ある技術の採用を予測しながら、その技術が学習に何をするかについては何も語りえないということである。媒介変数が効果の全体を担い、受容の構成概念はそのどれも担わないからである。
+
+**自己効力感と信頼は、古典的な UTAUT の予測変数を上回りうる。** マレーシアの Z 世代の大学生 349 名を対象とした 2 コホートの調査では、Rosli らは UTAUT に[[self-efficacy|自己効力感]]と知覚された[[trust|信頼]]を加えた。自己効力感が行動意図の最も強い予測変数（β = 0.362）で、業績期待（0.292）と信頼（0.141）を上回り、社会的影響（0.041）と努力期待（0.163）は有意ではなかった（[[rosli-genz-ai-adoption-self-efficacy-trust-2026|Rosli ら、2026]]）。意図は使用を 0.739 で予測し、モデルは意図の 75.1%、使用の 54.5% を説明した。性別は検討されたどの経路も調整せず、専攻は業績期待と信頼を調整し、どちらも非工学分野の学生でより強かった。
+
+論文の経験による調整の主張は、その語りよりも弱い——自身の表にあるいくつかの群間差の p 値は慣例的なしきい値を超えている——そして横断的な設計は、効力感と信頼が使用を生むのか、使用がそれらを生むのかを区別できない。このモデル群にとって有用な追加は、もう一つの経路係数ではなく、採用が知覚された有用性だけでなく、学習者の自信と機関のデータ慣行によっても駆動されうるという注意である。
 
 ## よくある誤解
 

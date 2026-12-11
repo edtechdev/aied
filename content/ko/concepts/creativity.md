@@ -1,7 +1,7 @@
 ---
 title: 창의성
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-11-29T15:58:31-05:00"
+updated: "2026-12-10T18:27:15-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -45,6 +45,9 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 ## 창의성과 생성형 AI
 
 - **증폭:** AI는 발산적 사고의 동반자로 작동할 수 있습니다. 대안을 브레인스토밍하고, 반론을 생성하며, 학습자가 생각하지 못했을 관점을 제시합니다. 역할을 특화한 [[agentic-ai|다중 에이전트]] 구성은 아이디어의 다양성을 되살릴 수 있습니다.
+
+- **문제 제기를 창의성 과제로 삼기.** 칠레·멕시코·페루의 학생과 교사 154명 가운데, 직접 만든 문제가 필요한 단서 여섯 개를 모두 갖춘 최대치에 이른 것은 4.0%에서 10.1%뿐이었고, LLM 평가자는 인간과 0.30 이상의 이차 가중 카파로 일치했습니다([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya 등(2026)]]).
+- **워크플로가 저자권을 결정합니다.** 참가자 380명의 무작위 작곡 실험에서, 정서적·서사적 결정을 직접 쥐고 있던 참가자들은 더 강한 심리적 소유감과 표현적 진정성을 보고했으며, 노래에 대해 직접 쓴 설명도 더 깊었습니다([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]]).
 
 - **모달리티는 창의적 단계와 맞물립니다.** 예술·디자인 학생 120명을 대상으로 한 2 × 2 실험에서, 발산 단계의 텍스트 기반 AI는 발산적 창의 수행에서 이미지 생성 AI를 앞섰습니다(평균 차이 0.823, Holm 조정 p < 0.001)([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]). 이미지 생성의 수렴 이점은 Holm 보정에서 살아남지 못했고(조정 p = 0.052), 텍스트-이미지를 포함한 어떤 순서도 최종 창의 수행에서 대안들을 앞서지 못했습니다. 단계 수준의 이득은 더 우수한 산출물로 합산되지 않았습니다.
 
@@ -80,6 +83,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 **교사들은 맥락에 따라 창의성을 다르게 읽을 수 있습니다.** 두 나라를 대상으로 한 연구에서 [[zhang-teachers-judge-creativity-genai-2026|Zhang 등(2026)]]은 중국과 미국의 고등교육 교사 654명에게 생성형 AI의 도움을 받은 학생 산출물의 창의성을 판단하도록 요청했습니다. 참신성, 해결성, 미학, 정서는 공유된 평가 핵심을 이루었지만, 두 표본은 단서에 서로 다른 무게를 두었습니다 — 중국 교사들은 다양성과 전이 가능성에, 미국 교사들은 영감과 정서에 더 무게를 두었으며, 저자들은 이 차이를 깔끔한 문화적 효과라기보다 맥락과 연관된 것으로 읽습니다. 실천적 요점은 이것입니다. 산출물의 창의성을 판단하는 것은 학생에게 창의성을 귀속시키는 것과 같지 않으며, 산출물이 AI로 만들어질 때 그 둘은 갈라집니다.
 
+보고된 창의적 행동은 산출물에 대한 누구의 판단도 없이 오를 수 있습니다. AI 도구를 단계적 계획 순서에 넣은 [[ochoa-guevara-didactic-orchestration-creative-thinking-2026|학생 551명의 6주 연구]]에서, 자기보고된 창의적 사고는 5점 척도에서 세 차원 모두 3.45에서 3.69로 올랐고 아이디어 생성에서 가장 컸으며, 면담과 수업 관찰도 함께 수집되었습니다. 비교 집단도, 학생들이 만든 것에 대한 독립적 평가도 없었으므로, 이 설계는 학생들이 자신이 더 창의적이라고 믿었다는 것을 보여 줄 수 있을 뿐 그들의 작업이 실제로 그랬다는 것을 보여 주지는 못합니다.
+
 ## 영역을 가로지르는 창의성
 
 창의성은 단일한 일체의 능력이 아닙니다. 그것은 글쓰기, 시각 예술, [[math-education|수학]], 컴퓨팅에서 서로 다르게 실현되며, 생성형 AI는 각 영역의 창의적 과정과 제각기 다른 방식으로 상호작용합니다. 이런 차이를 이해하는 것은, 각 영역의 핵심 창의적 행위를 우회하지 않고 보호하는 AI 지원 학습을 설계하는 데 중요합니다.
@@ -89,6 +94,7 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 - **수학 — 교사의 창의성은 내용 지식과 교수법 지식과 함께 움직인다.** 농촌 및 자원 부족 지역의 현직 교사 8명에 대한 내장 사례 연구에서, Rhodes의 4P 프레임워크를 기반으로 한 10개 상호작용 모듈의 생성형 AI 안내 프로그램은 교사로 하여금 수학적 창의성(MC), 내용 지식(CK), 교수법적 내용 지식(PCK)을 분리된 영역이 아니라 서로 얽힌 추론 방식으로 다루게 했습니다([[bicer-genai-pd-math-creativity-2026|Bicer, 2026]]). 이 페이지의 측정 논의가 필요로 하는 기여는, 저자들이 MC가 교사의 수학 지식과 아이디어를 접근 가능하게 만드는 방법에 대한 지식과 독립적으로 발달하지 않는다고 주장했다는 점이며, 생산적 곤란을 시도할 만큼 안전하게 느껴지게 한 것이 AI의 비심판적·비평가적 어조였다는 점입니다.
 - **창의적 컴퓨팅 — 반복을 보호하는 마찰.** 초심자 창의적 코더는 "발견된 예시"를 이해하고 확장하며 배우는데, AI는 이것을 유익하게 비계화할 수도, 유혹적으로 우회하게 할 수도 있습니다. 코드 구조 [[visualization|순서도]]와 학습 지향적 채팅을 짝지은 AI 기반 창의적 컴퓨팅 환경인 Flowcode는, 의도적으로 설계된 마찰을 더하여 — 두 연구에 걸쳐 — AI 사용을 코드를 이해하고 확장하는 쪽으로 향하게 하고, 그것을 [[vibe-coding|바이브 코딩]]로 돌려 세우는 것을 막았습니다([[flowcode-ai-creative-coding|Tseng et al., 2026]]). 여기서 생산적인 어려움은 학습자의 생성 고리를 보존하는 특징입니다.
 - **문학 창작 — 주제와 텍스트 사이의 단위.** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]]는 한 작품이 주제가 아니라 *명시된 전제들*에 의해 조직된다고 주장하고, 149개 작품에 걸친 1,455개의 공리 기록이 472개의 유형화된 관계로 연결되는 중간 층위를 구축합니다. 그 층위에서 작가가 구성을 수정할 때 하나의 조직적 약속을 바꿀 수 있고, 독자가 재구성을 정당화할 수 있으며, 비평가가 두 작품을 비교할 수 있습니다. 그것의 자체 감사는 위의 측정 논의를 날카롭게 만듭니다. 산출물은 단 하나의 편집을 기록하며, 1,455개 공리 가운데 1,448개가 정확히 하나의 작품에 대응하고, 제안된 타당화(35개 기록 표본에 대한 5명 평가자)는 아직 실행되지 않았으므로, 이 프레임워크는 창의적 학습에 관한 증거가 아니라 연구 프로그램입니다.
+- **모형의 실패를 재료로 연출하기.** 3학년 [[arts-and-media-education|디지털 미디어 예술]] 워크숍은 "수박은 여기 없다"라는 단일한 부정 명제로 이미지를 생성하게 하고, 학생들에게 텍스트를 이미지로 깔끔하게 옮긴 결과가 아니라 그 부재와 부정이 만들어 낸 결함에서 창의적 흥미를 찾도록 했습니다. 문자 그대로의 해석은 정제된 산출물로 가는 장애물이 아니라 비판의 대상이 되며, 이는 이미지 생성에 해석을 주제로 삼는 스튜디오 과제를 부여합니다. 모형이 그려 내지 못한 것, 그리고 학생이 남겨 두기로 선택한 것입니다([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 - **생성형 AI 설계 워크플로는 창의적 자신감은 낮추면서 수행은 유지할 수 있다.** 학생 36명의 건축 설계 비교에서, 생성형 AI 이미지 생성은 설계 수행, 인지 부하, 과제 특정 창의적 자기효능감에서 선례 검색과 동등한 결과를 보였으나, *일반적* 창의적 자기효능감은 하락했습니다(DiD = −0.543, 95% CI [−1.068, −0.017]). 과제에 대한 지원과 자신의 창의성에 대한 자신감은 서로 갈라질 수 있습니다([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao 등(2026)]]).
 

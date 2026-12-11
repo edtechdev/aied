@@ -52,7 +52,7 @@ La génération automatisée de questions importe parce que les items d'évaluat
 
 Une limite pratique : le gain est plus étroit que « l'IA écrit les questions ». Sur 150 paires appariées issues de huit corps professoraux en dentisterie, le temps de finalisation d'un item est tombé de 6.0 à 1.0 minute par item — 5.1 minutes économisées (IC 95 % de 4.6 à 5.7, d = 3.79) — chronométré à partir d'une ébauche utilisable et excluant le téléversement, la latence, les générations échouées et les brouillons écartés ([[islam-human-vs-ai-sba-dental-2026|Islam et al. (2026)]]). Le gain mesuré est celui de la passe de révision, si bien que les économies de bout en bout dépendent de ce qui se trouve hors du chronomètre.
 
-## Approaches to question generation
+## Approches de la génération de questions
 
 La recherche illustre plusieurs approches :
 
@@ -68,7 +68,7 @@ La recherche illustre plusieurs approches :
 - **Les [[benchmark|référentiels]] et l'évaluation :** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] fournit un référentiel d'énigmes scientifiques et mathématiques pour évaluer les systèmes de génération de questions et de raisonnement.
 - **Conditionnée par la copie individuelle :** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta et Chowdhury (2026)]] génèrent des items à partir du devoir d'un seul étudiant plutôt qu'à partir d'un thème, d'un manuel ou d'une banque d'items, avec le niveau de Bloom comme contrainte de séquencement et un contrôle par l'enseignant avant que les questions soient posées. L'ancrage propre à l'étudiant est ce qui distingue cette approche du [[knowledge-tracing|traçage des connaissances]] et des approches liées aux idées fausses : l'item est attaché au travail que l'étudiant a réellement produit. La qualité de l'item est une affirmation distincte, et cette étude ne la teste pas.
 
-## Validation and quality
+## Validation et qualité
 
 Le défi central de l'AQG est le **contrôle de la qualité** :
 
@@ -90,11 +90,11 @@ Le plus vaste test de terrain de l'affinage itératif pointe en sens inverse : s
 
 - Gemini-2.5-flash a généré 1 260 distracteurs sémantiques pour 315 problèmes de Parsons en science des données avec Python, et 750 (59.52%) ont passé tous les contrôles d'inclusion : un peu plus de la moitié compilaient, tandis que 90.78% de ceux qui compilaient modifiaient aussi la sortie du programme ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
-## Role in adaptive and personalized learning
+## Rôle dans l'apprentissage adaptatif et personnalisé
 
 L'AQG est un levier clé de l'[[adaptive-learning|apprentissage adaptatif]] et de l'[[personalized-learning|apprentissage personnalisé]] : elle produit les grandes banques d'items dont se nourrissent les tuteurs adaptatifs et — combinée au [[knowledge-tracing|traçage des connaissances]] ou à la [[student-modeling|modélisation de l'apprenant]] — peut générer des items adaptés aux états de connaissance des apprenants individuels ([[kt4eqg-personalized-question-generation|KT4EQG]]). [[taklif-ai-interest-based-personalized-assignments|La personnalisation fondée sur les intérêts]] montre que l'AQG peut aussi adapter les questions aux intérêts des étudiants, et pas seulement à la difficulté.
 
-## Implications for AI in education
+## Implications pour l'IA en éducation
 
 - **Générer puis valider :** associez toujours la génération à une étape de validation/affinage pour contrôler l'hallucination et garantir la pertinence.
 - **Assortir le type d'item à la fiabilité :** utilisez l'AQG pour les types d'items structurés (QCM, textes à trous, code) où elle est la plus fiable, et appliquez une validation rigoureuse aux items à réponse ouverte et d'écriture.

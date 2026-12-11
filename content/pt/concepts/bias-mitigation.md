@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Mitigação de viés
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:02:20-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,9 @@ A pesquisa da base de conhecimento ilustra várias estratégias complementares:
 - **Auditoria de todo o pipeline:** a [[antiskillbench-persona-skills-privacy-2026|auditoria de competências de personas]] e auditorias sistemáticas como o estudo do filtro paternalista mostram o valor de auditar modelos sob diferentes condições de identidade antes da implantação.
 - **A mensuração da equidade está amplamente ausente onde a análise ganha escala.** Uma revisão de escopo PRISMA-ScR de 421 estudos que aplicam PLN à avaliação da docência feita por estudantes encontrou uma métrica formal de equidade em apenas 8 estudos (1,9%) e risco de uso institucional em 18, enquanto as limitações dos estudos apareciam em 70,5% e as proteções de privacidade em 42,3%; os autores leem essa coexistência como a adoção de [[llm|LLM]] ampliando o repertório técnico sem ganhos proporcionais em validação ou em relato de uso responsável ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **O tamanho do grupo não é um proxy para a desvantagem:** dois dos seis métodos de equidade pós-hoc direcionaram correções a grupos já favorecidos porque usavam o tamanho do grupo para definir a desvantagem; reatribuir a desvantagem pela disparidade observada redirecionou um método, mas deixou o outro sem alterar nenhuma previsão — um limite ao que a mitigação pós-hoc pode alegar ([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+- A neutralidade do prompt não remove o estereótipo na geração de imagens; ela o desloca. Em um seminário de pós-graduação em mídia em que os estudantes escreviam prompts sem gênero, um pedido genérico por um professor dando uma aula retornou professores brancos de terno em três execuções, e mulheres apareceram apenas na quarta e na quinta. A categoria vazia foi preenchida a partir da distribuição de treinamento, e não a partir do texto. Nomear o tema mudou a imagem: acrescentar "sobre feminismo" substituiu o estudioso por um cartaz de palavras de ordem. O prompting neutro funciona como diagnóstico do [[generative-ai|prior de um modelo]], e não como correção dele ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
+[[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch et al. (2026)]] compararam a reponderação com a desenviesamento adversarial em dois conjuntos de dados de predição e constataram que nenhuma das duas dominou: o treinamento adversarial elevou a acurácia no ASSISTments ao mesmo tempo que ampliou duas medidas de disparidade, e o padrão se inverteu no OULAD.
 
 ## A mitigação ao longo do pipeline da IA
 

@@ -1,14 +1,14 @@
 ---
 title: "Resolução de problemas"
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-10T20:29:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,10 @@ No entanto, as mesmas ferramentas podem corroer a própria competência que aleg
 
 Os artigos desta base de conhecimento abordam a resolução de problemas por lentes distintas, mas convergentes. A [[llm-critical-thinking-teamwork-review|revisão sistemática PRISMA]] conclui que os LLMs frequentemente produzem respostas incompletas ou incorretas, levando os estudantes a questionar, verificar e melhorar a informação — transformando imperfeições do modelo em ciclos de validação e correção que fortalecem o [[critical-thinking|pensamento crítico]] e a independência mental. Em vez de tratar os problemas como dados, outros trabalhos colocam em primeiro plano a *formulação de problemas*: [[genai-assisted-problem-posing-physics-2026|treinar estudantes a gerar seus próprios problemas de física]] apoia a [[transfer-of-learning|transferência]] e o autoestudo, e [[dai-chatbots-problem-posing-primary-2026|chatbots de IA generativa]] melhoraram a qualidade de formulação de problemas de estudantes do primário e reduziram a carga cognitiva na [[inquiry-based-learning|aprendizagem baseada em investigação]].
 
+A *geração* de problemas é uma decisão de desenho separada da resolução de problemas, e pode mudar tanto o desempenho quanto a preferência. Num estudo intra-sujeitos com 14 estudantes de engenharia mecânica, Das e colegas compararam problemas originais de livro didático com versões reescritas por [[generative-ai|IA generativa]] e versões que combinavam o conteúdo do livro com enquadramento por IA ([[das-genai-mechanical-engineering-problem-generation-2026|Das et al., 2026]]). Os estudantes pontuaram mais alto nos problemas gerados por IA (6,62) do que nos de livro didático mais IA (4,44) ou nos de livro didático (3,31), mas preferiram as versões de livro didático (0,92) às combinadas (0,13) e às de IA (−0,23). A demanda mental não diferiu por fonte do problema; diferiu por tópico, com forjamento em 15,13 na escala de 20 pontos contra dobramento em 7,11.
+
+Os autores leem o resultado de desempenho como um possível efeito de uma representação mais rica do problema, não como evidência de aprendizagem mais profunda, e advertem que a amostra de 14 pessoas, a ordem fixa, os problemas de resposta única e uma única versão de modelo tornam o achado exploratório. A implicação prática é parear problemas gerados com andaimes que ajudem os estudantes a interpretar o cenário, e não substituir os problemas de livro didático por inteiro.
+
 Andaimes e avaliação também são centrais. Os [[adaptive-ai-scaffold-collaborative-problem-solving-2026|andaimes adaptativos de IA]] derivados da mineração de sequências dos padrões de processo de estudantes individuais impulsionam o desempenho na tarefa na resolução colaborativa de problemas de [[math-education|matemática]] — embora o andaime máximo também tenha aumentado o comportamento de roteirização. Estrutura dentro do andaime, e não apenas sua presença, é o que o impede de colapsar em fornecimento de respostas. Um tutor de LLM guiado por regras, construído como diagnóstico, seleção de intenção e geração de resposta restrita, manteve tutor e estudantes no roteiro de troca de turnos pretendido em 36 de 40 (90%) sessões reais do 5º ano, e suas barreiras antiespoiler e de conclusão apenas cortaram o fornecimento prematuro de respostas ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu e Sun, 2026]]). A afirmação de desenho mais forte dos autores é subtrativa: a aritmética permaneceu fora do papel do tutor e foi devolvida ao estudante, depois que o tutor produziu aritmética incorreta em 4 de 40 sessões.
 
 Do lado da medição, os [[llm-computational-thinking-physics-2026|LLMs podem espelhar corretores humanos]] na detecção de crescimento no [[computational-thinking|pensamento computacional]] ao longo de grandes cursos de [[physics-education|física]], enquanto o [[computational-thinking-educational-robotics-secondary-2026|pensamento computacional]] é proposto como a cola conceitual explícita que faz a [[educational-robotics|robótica educacional]] fomentar a resolução genuína de problemas em vez de exercícios técnicos isolados.
@@ -58,6 +62,8 @@ Do lado da medição, os [[llm-computational-thinking-physics-2026|LLMs podem es
 ### Como a IA tanto ajuda quanto atrapalha
 
 O caráter dual da IA para a resolução de problemas é consistente entre estudos. Do lado que ajuda, [[conversational-ai|chatbots]] superam motores de busca na formulação de problemas ao melhorar a qualidade das perguntas e integrar redes cognitivas; andaimes adaptativos melhoram o desempenho; e desenhos colaborativos com IA elevam tanto o [[critical-thinking|pensamento crítico]] quanto as notas de resolução de problemas enquanto os estudantes permanecem principais tomadores de decisões. Do lado que atrapalha, a delegação excessiva reduz o engajamento regulatório, o feedback direto sem reflexão encoraja a apropriação passiva, e a dependência pesada da IA para construir consenso ameaça o desenvolvimento de competências interpessoais e a [[motivation|motivação intrínseca]]. Notavelmente, [[genai-feedback-design-multisite-experiment|um experimento randomizado multissítio]] concluiu que desenhos de feedback reflexivo e híbrido superaram o [[ai-feedback-quality|feedback direto de IA]] na transferência medida mais tarde e sem IA — evidência de que o valor educacional da IA depende menos do acesso que de preservar a [[agency|agência dos estudantes]], o [[evaluative-judgment|julgamento avaliativo]] e a propriedade durante a revisão. Os princípios de desenho que emergem da literatura incluem priorizar a tensão dialógica em vez da eficiência sem costuras, habilitar a corregulação proativa e manter andaimes metacognitivos e supervisão de "mente-na-alça".
+
+A pergunta de ajudar ou atrapalhar não é uma pergunta só. Em 94 estudos de instrução baseada em LLM, o uso encapsulado respondeu por 71,05% dos 38 estudos bem estruturados e 71,43% dos 56 mal estruturados, de modo que o encapsulamento não separa os dois; o que fica fora dele, sim. Chatbots de uso geral apareceram em 26,32% dos estudos bem estruturados e 3,57% dos mal estruturados, enquanto a produção [[multimodal|multimodal]] e abordagens multiagente, de simulação ou de role-play correram no sentido oposto, com 0,00% e 2,63% contra 12,50% cada. O modo de falha segue a estrutura: substituição onde uma resposta gerada pode ser conferida contra um padrão, e acumulação onde não pode ([[liu-instructional-problem-solving-llm-review-2027|Liu et al., 2027]]).
 
 ### Implicações
 

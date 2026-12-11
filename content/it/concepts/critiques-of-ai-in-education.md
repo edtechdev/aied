@@ -1,7 +1,7 @@
 ---
 title: Critiche dell'IA nell'educazione
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T19:01:11-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ Un secondo gruppo attacca il vocabolario piuttosto che la macchinaria. Wang e Ji
 ## Infrastruttura, trasduzione e mancato riconoscimento
 
 Un terzo gruppo sposta l'attenzione dallo strumento all'infrastruttura che lo circonda. Watson, Morgner e Brezovec trattano l'IA generativa come un'infrastruttura mediatrice del significato e battezzano il suo meccanismo *trasduzione semantica*: la riformulazione di una richiesta educativa — un prompt, una consegna, una [[rubrics|rubrica]], una domanda d'esame, un genere o una politica — in una forma comunicativamente plausibile ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner e Brezovec (2026)]]). Poiché la trasduzione è selettiva, può includere o escludere. Tre luoghi ricorrono: le fratture di accesso e di capacità, il mancato riconoscimento attraverso modelli di come suona una buona risposta o un buon studente, e la deriva normativa in ciò che si intende per pedagogia. L'esclusione è spesso una tenaglia piuttosto che un divieto: le istituzioni innalzano le aspettative su ritmo, rifinitura e fluidità idiomatica restringendo al tempo stesso i regimi di autenticità.
+
+La critica ha un bersaglio materiale che l'elenco sopra omette. Chiesto loro che cosa fosse in gioco nei loro spazi di apprendimento, 22 giovani in tre sedi britanniche hanno nominato l'energia e i dati che i sistemi consumano, l'uso non autorizzato del lavoro creativo nell'addestramento e la perdita di posti di lavoro e di futuri creativi. Hanno trattato tutti e tre come costi educativi anziché come [[sustainability|esternalità]], chiedendo «trasparenza, piena comprensione di ciò che stanno usando». Hanno contato anche il lavoro che gli strumenti aggiungono: il tempo speso a stabilire da dove veniva un output e a capire come formulare il prompt per ottenere ciò che si voleva, messo a confronto con la promessa di efficienza. I bersagli sono gli input dei sistemi, non solo la loro pedagogia ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## Che cosa dice la logica progettuale, stando alle evidenze
 

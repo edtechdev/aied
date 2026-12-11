@@ -1,7 +1,7 @@
 ---
 title: IA sombra
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-17T11:05:00-05:00"
+updated: "2026-12-10T21:08:53-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ O quarto é tratar o [[ai-literacy|letramento em IA]] como um controle, e não u
 
 ## Implicações para a prática
 
-Formadores de docentes podem publicar o caminho sancionado com exemplos trabalhados, na linguagem do ensino, e não das compras. Os professores no estudo do distrito pediram regras, uma lista avaliada, exemplos e tempo; nada disso exige uma nova plataforma. Uma rota de aprovação que leva uma semana é longa o suficiente para um novo modelo ser lançado, de modo que o alvo útil são dias.
+Formadores de docentes podem publicar o caminho sancionado com [[worked-examples|exemplos trabalhados]], na linguagem do ensino, e não das compras. Os professores no estudo do distrito pediram regras, uma lista avaliada, exemplos e tempo; nada disso exige uma nova plataforma. Uma rota de aprovação que leva uma semana é longa o suficiente para um novo modelo ser lançado, de modo que o alvo útil são dias.
 
 Instrutores podem adotar os hábitos que os usuários cuidadosos daquele estudo já tinham. Remova nomes de estudantes antes de colar qualquer coisa, use uma conta institucional para que o registro possa ser auditado e trate o texto gerado como um rascunho a verificar, e não como uma autoridade a citar.
 
@@ -103,6 +103,8 @@ Chefes de departamento podem construir o apoio colegial que permitiu a alguns pr
 **"Uma proibição vai acabar com isso."** Na pesquisa da ASU, 30.3% dos educadores do K-12 conheciam uma política e 22 admitiram quebrar uma. A proibição sem uma alternativa sancionada muda onde o uso acontece, não se ele acontece.
 
 **"Este é um problema de estudantes."** Todos os estudos aqui são sobre educadores: preparação, correção, comunicação, tradução. A história dos estudantes é real, mas não é a que tem credenciais administrativas anexadas.
+
+**Os estudantes chegam a isso de outro modo.** O Grammarly foi nomeado por estudantes nas entrevistas de Liverpool como uma ferramenta de gramática e polimento, e não como uma [[generative-ai|ferramenta de IA]], e o relatório observa que muitos estudantes podem nem saber que esse tipo de software incorpora IA, de modo que um uso que aciona uma obrigação de [[ai-use-disclosure|divulgação]] pode acontecer sem que ninguém o reconheça como uso de IA. Sete entrevistas e 331 comentários livres não conseguem dimensionar o problema; eles localizam o mecanismo, que é uma lacuna de definição, e não ocultação. A ferramenta nunca foi sancionada, e ninguém decidiu escondê-la ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **"Treinamento de conscientização resolve."** 94% usavam as ferramentas e 54% conheciam a política, e a lacuna de 40 pontos não se fechou quando as pessoas foram informadas. O que a fecha é uma alternativa utilizável com um caminho curto até a aprovação.
 

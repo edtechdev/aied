@@ -1,7 +1,7 @@
 ---
 title: SI świadoma psychometrycznie (Psychometrically Aware AI)
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 technology: [llm]
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-01T23:59:58-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -49,7 +49,7 @@ Gdy systemy SI coraz częściej oceniają odpowiedzi, przewidują trudność i u
 - **Etykieta może mierzyć więcej albo mniej, niż nazywa.** Osadzenie 55 konstruktów i 272 pozycji z 12 narzędzi [[ai-literacy|kompetencji w zakresie SI]] ujawniło pary typu jangle (ta sama etykieta, inny pomiar) i pary typu jingle (różne etykiety, niemal identyczne sformułowania), odtwarzając rzetelność na poziomie r = 0.49 — kontrola przed zbieraniem danych, czy odróżnienia konstruktów przechodzą do sformułowań pozycji ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He i in. (2026)]]).
 - **Skala polegania, która odmawia zakotwiczenia w wynikach.** Cztery czynniki — korzystanie refleksyjne, ostrożne, bezrefleksyjne i kooperacyjne — wyłoniły się z 800 odpowiedzi i utrzymały na zadaniu o innym kształcie (CFI = .91), mierząc zachowanie w danym momencie zadania, zamiast etykietować je jako dobre lub złe ([[genai-reliance-scale-problem-solving-2026|Hou i in. (2025)]]).
 - **Potoki zdolności ukrytej i ustalanie standardów:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi i in. (2026)]] dają konkretny szablon świadomego psychometrycznie oceniania na egzaminie krajowym. Punktowe wyniki pozycji z [[rubrics|rubryk]] nigdy nie są sumowane bezpośrednio, lecz podawane do modelu [[item-response-theory|IRT]], którego szacunki zdolności ukrytej są cięte metodą ustalania standardów Bookmark na kategorie Proficient / Close to Proficiency / Insufficient, przy czym zaliczenie wymaga co najmniej dwóch sekcji na poziomie Proficient, a pozostałej co najmniej na poziomie Close to Proficiency. Autorzy odtworzyli ten potok w formie zautomatyzowanej (67% prawdopodobieństwa poprawnej odpowiedzi na co najmniej 7 pozycji rubryki dla dolnego cięcia i co najmniej 10 dla górnego), pozwalając porównywać punktowe wyniki pozycji uzyskane przez SI i przez ludzi wobec identycznych kryteriów decyzyjnych, a nie wyłącznie na podstawie surowej zgodności.
-- **Model może wyglądać na skalibrowany, a przewidywać głównie jedną etykietę.** Poproszenie GPT-4o i Gemini 2.0 Flash o wywnioskowanie wymiarów stylu uczenia się z dialogów 153 studentów dało umiarkowaną dokładność, która — jak pokazał recall dla poszczególnych klas — była przewidywaniem dominującej etykiety, przy czym uczący się o stylach Intuitive i Global byli niedoidentyfikowani, a [[prompt-engineering|promptowanie]] few-shot niekiedy wzmacniało to obciążenie, zamiast je usuwać ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi i Robb (2026)]]).
+- **Model może wyglądać na skalibrowany, a przewidywać głównie jedną etykietę.** Poproszenie GPT-4o i Gemini 2.0 Flash o wywnioskowanie wymiarów stylu uczenia się z dialogów 153 [[undergraduate-education|studentów]] dało umiarkowaną dokładność, która — jak pokazał recall dla poszczególnych klas — była przewidywaniem dominującej etykiety, przy czym uczący się o stylach Intuitive i Global byli niedoidentyfikowani, a [[prompt-engineering|promptowanie]] few-shot niekiedy wzmacniało to obciążenie, zamiast je usuwać ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi i Robb (2026)]]).
 
 ## Powiązania
 

@@ -1,7 +1,7 @@
 ---
 title: "Đánh giá tự động (Automated Assessment)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-02T19:25:00-05:00"
+updated: "2026-12-11T00:02:11-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation]
 audience: [instructors]
 confidence: high
 translation_of: "concepts/automated-assessment"
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ Chế độ suy luận của chính mô hình là một đòn cấu hình thứ 
 
 - **Chấm điểm có con người trong vòng lặp (HITL) cho một kỳ đánh giá viết quốc gia quy mô lớn (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi và cộng sự (2026)]] mở rộng chấm điểm bằng [[llm|LLM]] dựa trên prompt tới một kỳ thi viết tiếng Tây Ban Nha có hệ quả cao trong thực tế (khoảng 5,000–6,000 bài mỗi năm), đạt độ chính xác 60–80% ở cấp mục và độ nhất quán đầu ra trên 90% theo một rubric phân tích 15 mục, với một bộ kiểm tra NLP tất định thay thế LLM ở mục chính tả (nhất quán 100%). Đóng góp đặc trưng của nó là kiểm chứng định hướng quyết định thay vì các thước đo lấy mô hình làm trung tâm: thiên lệch chấm thấp có hệ thống của AI, được chuyển qua [[item-response-theory|IRT]] và Bookmark thành các mức năng lực, tạo ra khác biệt đạt/không đạt ở 15.3–16.5% trường hợp — tất cả đều được quy trình [[human-in-the-loop-ai|con người trong vòng lặp]] chuyển cho chuyên gia xem xét, cắt giảm ít nhất 50% số bài cần chấm hoàn toàn bởi con người trong khi vẫn giữ chất lượng quyết định. Điều này đặt việc chấm điểm lai ghép vào bối cảnh đánh giá vận hành thực tế thay vì các tập dữ liệu chứng minh khái niệm.
 - **Mức đồng thuận theo từng chiều cho thấy nơi một hệ thống đánh giá không thể phát hiện thay đổi:** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0 (Hasan và cộng sự, 2026)]] kiểm chứng một giám khảo LLM so với đồng thuận của mọi nguồn chấm là con người — bệnh nhân chuẩn hoá và người chấm bên thứ ba — trên một rubric giao tiếp lâm sàng ba chiều, đạt Pearson 0.759 và ICC(A,1) 0.746 chỉ từ bản ghi lời, nằm trong khoảng phân tán của từng người chấm con người chứ không nằm ngoài. Chiều yếu nhất của nó là Be Explicit (tương quan 0.414–0.598 giữa các giám khảo ứng viên), và đó cũng là chiều duy nhất có điểm số không thay đổi đo được qua hai lần gặp (Δ = 0.014, p = 0.1204) — nên mức đồng thuận theo từng chiều có thể chỉ ra trước những chiều mà một hệ thống đánh giá tự động không có khả năng cho thấy sự tiến bộ.
+- **Chấm điểm chỉ dựa trên bản ghi lời nói cũng có thể thất bại.** Đối chiếu với mức đồng thuận trên bản ghi được báo cáo ở trên, [[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo và cộng sự (2026)]] phát hiện điều ngược lại: một LLM chấm điểm 28 cư trú sinh gây mê trong các buổi thăm khám tiền phẫu chỉ từ bản ghi và đồng thuận với chuyên gia ở hệ số tương quan nội lớp 0.36 cho PGY-1 và −0.46 cho PGY-3, với các giới hạn đồng thuận rộng.
+- **Lỗi trích xuất và lỗi chấm điểm cần được hạch toán riêng.** Ba mô hình đa phương thức chấm trực tiếp 48 bài lập trình viết tay và đồng thuận tốt với giảng viên. Một pipeline hai giai đoạn trích xuất chữ viết tay thành văn bản trước chỉ đồng thuận ở mức vừa: 13 phần trăm câu trả lời bị trống hoặc gán sai tiểu câu hỏi sau bước trích xuất, và khi loại những thất bại đó, mức đồng thuận tuyệt đối của nó tăng từ 0.56 lên 0.92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury và cộng sự, 2026]]). Bài học thực tiễn là một con số độ chính xác chấm điểm duy nhất che giấu giai đoạn nào đã thất bại, và sự bất đồng giữa các pipeline độc lập có thể định tuyến các bài bị ảnh hưởng tới con người.
 
 ### Đánh giá nhận biết độ tin cậy
 
@@ -160,6 +162,7 @@ Một đánh giá red-team trên một quy trình chấm điểm thường ngày
 - **Mức đồng thuận khi gắn nhãn phụ thuộc vào khung phân loại.** So với nhãn do giảng viên gán cho 62 câu hỏi dược, một công cụ lập bản đồ chương trình bằng AI đạt kappa 0.69 cho các trạng thái bệnh và 0.57 cho thang Bloom, nhưng chỉ 0.24 cho các miền con COEPA, và phép so sánh cho phép giảng viên gắn nhiều nhãn trong khi công cụ chỉ chọn một ([[stewart-tag-question-categorization-competency-2026|Stewart và cộng sự, 2026]]).
 
 Cách viết rubric và prompt tác động đến người chấm AI nhiều hơn việc dùng mô hình nào. Giữ nguyên mô hình trên 40 báo cáo thí nghiệm, [[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha và Singh]] nâng mức đồng thuận chính xác với giảng viên từ 0.82 lên 0.93 và thu hẹp khoảng cách điểm trung bình từ 1.6 xuống 1.0 chỉ bằng việc viết lại rubric và chỉ dẫn. Tập bài chấm lại không còn bài nào lệch quá 10 điểm so với điểm của con người. Kết quả đó đi kèm hai giới hạn: rubric và prompt thay đổi cùng nhau, nên thiết kế không thể nói cái nào làm nên kết quả, và đồng thuận với một người chấm duy nhất là độ tin cậy so với chính người chấm đó, không phải độ hiệu lực.
+**Chiến lược đặt prompt tác động đến chất lượng mã hóa nhiều ngang với việc chọn mô hình.** GAIVA ghép các mô hình đa phương thức và chỉ văn bản để phiên chép, mã hóa và diễn giải video lớp học với các nhà nghiên cứu trong vòng lặp, và kiểm thử năm chiến lược đặt prompt trên 50 phân đoạn và 250 đầu ra ([[zhou-gaiva-human-ai-video-analysis-2026|Zhou và cộng sự, 2026]]). Các chiến lược khác biệt có ý nghĩa về độ chính xác, tính đầy đủ và tính đặc thù; việc gán vai trò là cân bằng nhất và đường cơ sở zero-shot đạt điểm thấp nhất ở cả ba. Trên bằng chứng này, chất lượng của pipeline là một thuộc tính của cách định khung nhiệm vụ, không phải chỉ của mô hình, điều quan trọng với bất kỳ ai báo cáo việc mã hóa tự động như một công cụ cố định.
 
 ## Những hiểu lầm phổ biến
 

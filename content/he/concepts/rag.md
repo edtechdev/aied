@@ -1,7 +1,7 @@
 ---
 title: RAG (יצירה מוגברת-אחזור)
 created: "2026-10-12T19:36:00-04:00"
-updated: "2026-11-29T14:50:00-05:00"
+updated: "2026-12-10T18:57:41-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -55,8 +55,9 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 - **עיגון טוב רק כמו בחינת המקור:** רק 1 מתוך 12 משתתפים שם לב לכרטיס מקור שאינו תואם במכוון, ולכן תווית מוצא יכולה לפעול כחותם סמכות ולא כהזמנה לאמת את החומר שנאחזר ([[veriforge-narrative-drafting-scaffolding-2026|Sun et al. (2026)]]).
 - **העיגון שיפר את איך שהמשוב הוערך, לא את מה שהסטודנטים עשו איתו.** הוספת אחזור לכלי סקירת AI העלתה את האיכות הנתפסת (d = 0.45) ואת השימושיות הנתפסת (d = 0.67) בשני מחזורים של כתיבה ל[[graduate-education|תארים מתקדמים]], בעוד שהיכולת לפעולה הנתפסת לא זזה (d = −0.06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes et al. (2026)]]).
 - **חונכות מעוגנת-תוכנית:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]] מאחזר חומרי תוכנית לימודים רלוונטיים כדי להנחות תגובות חונכות, ומבטיח יישור עם תוכן הקורס.
+- **תשובה נכונה יכולה להיות מחוץ לתחום.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]] מכנים *פיזור תגובה*: קונסטרוקטים שמעבר לתוכנית הלימודים שנכללה בזמן השאילתה, ללא קשר לנכונות העובדתית. בניסוי אקראי עם 106 סטודנטים לתכנות, תצורה מעוגנת-תוכנית קיצצה קונסטרוקטים מחוץ-לתחום מ-38% ל-7% מאלה שהיא הציגה, בעוד שדיוק שדורג על ידי מומחים זז הכי מעט והיישור לתוכנית הלימודים הכי הרבה.
 - **אחזור על גרף ידע של הקורס:** מעבר לאחזור על אינדקס מסמכים כמו אצל [[retrieval-augmented-tutoring-algorithm-kite|KITE]], אחזור יכול לרוץ גם על [[knowledge-graph|גרף ידע]] של הקורס: במודול מעבדה בוירולוגיה ענה העוזר רק מתוך אותו גרף, והכיתה שלמדה עם העוזר, ניתוב אדפטיבי וסימולציה הצליחה יותר מכיתה לא-משתנה ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
-- **פריסה בארגון לשליטה מוסדית:** CourseChat מפעיל חונך RAG מרובה-קורסים לחינוך [[business-education|עסקים]] לתואר א' על מארחי קצה מקומיים עם בסיס נתונים וקטורי מקומי ומודל 8B המוגש-Ollama, ושומר חומרי קורס ודיאלוג תלמידים על תשתית בקמפוס; בחירת המודל הפכה להחלטת חומרה-והגשה משותפת כאשר מועמדים גדולים יותר נכשלו בשער השיהוי ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **פריסה בארגון לשליטה מוסדית:** CourseChat מפעיל חונך RAG מרובה-קורסים לחינוך [[undergraduate-education|תואר ראשון]] ב[[business-education|עסקים]] על מארחי קצה מקומיים עם בסיס נתונים וקטורי מקומי ומודל 8B המוגש-Ollama, ושומר חומרי קורס ודיאלוג תלמידים על תשתית בקמפוס; בחירת המודל הפכה להחלטת חומרה-והגשה משותפת כאשר מועמדים גדולים יותר נכשלו בשער השיהוי ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **אחזור מעוגן-תוכנית לימודים לא בלט בזמן.** Aila מאחזר מתוכניות לימודים מובטחות-איכות של Oak National Academy, ומורים בניסוי שלה הקדישו 0.76 מזמן ההכנה לשיעור של קבוצת ההשוואה ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]). הדוח קורא בכך דמיון ל‑0.69 של ניסוי [[generative-ai|ChatGPT]] הכללי, ולכן עיגון בתוכן תוכנית לימודים מאומת לא היה מה שהבדיל ביניהם.
 - **אינדוקס ספר-לימוד וחומרים:** [[book-level-synthetic-textbook-organization|ארגון ספר-לימוד סינתטי]] מאנדקס תוכן חינוכי לאחזור. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]] מרחיב אחזור לדיאגרמות מובנות.
 - **שילוב בצינור אימון:** [[llm-training-and-fine-tuning|אימון LLM פדגוגי]] משתמש ב-RAG כדי לעגן אימון חונך בפרקטיקות חינוכיות מיטביות.
@@ -69,6 +70,8 @@ connected_articles: [beznosko-local-ai-rag-physics-oer-2026, hughes-rag-ai-feedb
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]] מתאר RAG קורס מקומי-תחילה שמקפיא מאגר ופרומפט שנבחרו על ידי ה[[teacher-role|מורה]] למופעים של סטודנטים, כך שהקשרים שפורסמו נשארים קבועים בעוד המורה ממשיך לעבוד על הקורס החי.
 
 אחזור משמש גם תחומים שבהם התשובה נבנית בטיעון שלבים ולא בציטוט: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]] מאחזר על שאלות נבחרות במדעי המחשב התאורטיים, ומוערך לפי האם שלבי ההיסק מופיעים, ולא לפי התאמת משפט מפתח.
+
+**אף מערכת נסקרת אינה מחברת אחזור, אוטונומיה וזיכרון.** סינתזה של חמישה-עשר מחקרים שפורסמו בין 2024 ל-2026 מצאה שישה ללא אחזור כלל, רק שלושה שמצרפים רכיב סוכני לאחזור, ואף אחד שמוסיף פרופיל לומד שמתעדכן מתוצאת הפעולות שלו עצמו ([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). המאמר מציע את הארכיטקטורה בת ארבעת החלקים ופרוטוקול הערכה במקום לדווח על הרצה. בקריאה כסקר ולא כתוצאה, הוא מסמן היכן מערכות התאמה אישית בדרך כלל נעצרות: עיגון התשובה, ואז לזכור מה הלומד עשה איתה.
 
 ## RAG לעומת כוונון-מחדש
 

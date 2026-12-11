@@ -1,7 +1,7 @@
 ---
 title: "Kujifunza kwa Msingi wa Kesi"
 created: "2026-11-08T12:50:00-05:00"
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -53,7 +53,7 @@ Tofauti ya tatu ni ile kati ya miundo ya kesi. Kesi kamili ya masimulizi inaweza
 
 ## Kwa nini kesi zinafanya kazi
 
-Kesi ni daraja kutoka maarifa dhahania hadi hukumu iliyowekwa katika muktadha. Zinawapa wanafunzi muktadha ambao dhana zina matokeo, na hufanya [[prior-knowledge|maarifa ya awali]] yaonekane: wanafunzi wanapaswa kutambua kile kesi inachotoa, kile inachoacha kiwe na utata, na kanuni zipi zinatumika. Katika elimu ya kitaalamu, hilo ni lengo. [[legal-education|Elimu ya sheria]] hutumia kesi na mazungumzo ya Kisokrasia kufundisha wanafunzi kusoma mamlaka, kutofautisha maamuzi, na kufikiri kutoka kwa mapokeo. Elimu ya biashara hutumia kesi kufanya mazoezi ya uchanganuzi chini ya kutokuwa na uhakika, mara nyingi kwa uamuzi usio na jibu moja sahihi. Elimu ya taaluma za afya hutumia kesi za kimatibabu kufanya mazoezi ya utambuzi, usimamizi, na mawasiliano kabla wagonjwa halisi hawajahatarishwa.
+Kesi ni daraja kutoka maarifa dhahania hadi hukumu iliyowekwa katika muktadha. Zinawapa wanafunzi muktadha ambao dhana zina matokeo, na hufanya [[prior-knowledge|maarifa ya awali]] yaonekane: wanafunzi wanapaswa kutambua kile kesi inachotoa, kile inachoacha kiwe na utata, na kanuni zipi zinatumika. Katika elimu ya kitaalamu, hilo ni lengo. [[legal-education|Elimu ya sheria]] hutumia kesi na mazungumzo ya Kisokrasia kufundisha wanafunzi kusoma mamlaka, kutofautisha maamuzi, na kufikiri kutoka kwa mapokeo. Elimu ya biashara hutumia kesi kufanya mazoezi ya uchanganuzi chini ya kutokuwa na uhakika, mara nyingi kwa uamuzi usio na jibu moja sahihi. Elimu ya [[professions-education|taaluma za afya]] hutumia kesi za kimatibabu kufanya mazoezi ya utambuzi, usimamizi, na mawasiliano kabla wagonjwa halisi hawajahatarishwa.
 
 Utaratibu hauko katika "mifano ya ulimwengu halisi" peke yake. Kesi inaweza kuwa ya kweli na bado ifundishe kidogo sana ikiwa majadiliano hayawaombi wanafunzi kubagua, kuhalalisha, au kulinganisha. Miundo imara zaidi hutumia kesi kuunda nafasi ya tatizo kabla ya maelezo, na hilo ni kiungo na [[productive-failure|kushindwa kwa zao]]: wanafunzi hujaribu kesi, wanakutana na vikomo vya mfano wao wa sasa, kisha wanapokea mafundisho yanayoshughulikia pengo. Kesi zinazopingana huchongoa hilo zaidi. Wakati kesi mbili zinatofautiana katika kipengele chenye maana, wanafunzi wanaweza kuona kipengele chenyewe badala ya hadithi ya juu juu. Utafiti uliopo wa kozi ya GenAI ya wiki tatu kwa wanafunzi 78 wa maandalizi ya walio wachache kikabila ulitumia [[teacher-role|uigaji wa mwalimu]] kwa kesi zinazopingana kuwahamisha wanafunzi kutoka kunakili kwa ufanisi kuelekea uundaji wa pamoja wenye ukosoaji ([[scaffolding-critical-engagement-genai-minority-students|Wang and Bian, 2026]]). Huo ni ubuni wa ulinganisho wa kesi, si jaribio la kujifunza kwa msingi wa kesi katika sheria au biashara, lakini unaonyesha utaratibu katika darasa halisi.
 

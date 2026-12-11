@@ -1,7 +1,7 @@
 ---
 title: Etyka
 translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:02:22-05:00"
-updated: "2026-12-01T20:02:22-05:00"
+updated: "2026-12-10T22:16:52-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -63,7 +63,7 @@ Etyczne korzystanie z SI to nie tylko kwestia zasad, ale i tego, jak zaangażowa
 
 **Etyka jest centralna dla dziedziny, ale rzadko jest wynikiem.** Wśród 394 badań nad generatywną SI w szkolnictwie wyższym etyka i uczciwość akademicka należały do najrzadziej badanych wyników, a praktyki zarządzania były niedostatecznie raportowane ([[mapping-genai-higher-ed-scoping-review|Lin i wsp. (2026)]]).
 
-- **Ramy normatywne nie są wymienne.** Wśród 151 hiszpańskich studentów sprawiedliwość moralna była warunkiem koniecznym zamiaru korzystania z LLM-ów przy przygotowaniu do egzaminu (d = 0.338), ale nie wystarczającym predyktorem, podczas gdy sądy konsekwencjalistyczne (β = 0.350) i deontologiczne (β = 0.329) były — studenci stosują kilka ram normatywnych ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella i wsp. (2026)]]).
+- **Ramy normatywne nie są wymienne.** Wśród 151 hiszpańskich [[undergraduate-education|studentów studiów licencjackich]] sprawiedliwość moralna była warunkiem koniecznym zamiaru korzystania z LLM-ów przy przygotowaniu do egzaminu (d = 0.338), ale nie wystarczającym predyktorem, podczas gdy sądy konsekwencjalistyczne (β = 0.350) i deontologiczne (β = 0.329) były — studenci stosują kilka ram normatywnych ([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella i wsp. (2026)]]).
 - **Wspólna wielowymiarowa struktura.** Sześć tematów u [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç i Sever]] — obejmujących etykę danych, etykę algorytmów i etykę pedagogiczną — tworzy połączony łańcuch przyczynowy od zasad fundamentalnych (przejrzystość, odpowiedzialność, sprawiedliwość, autonomia) do wyników behawioralnych, podkreślając, że odpowiedzialne korzystanie z SI zależy w równym stopniu od jasnych map drogowych instytucji, co od indywidualnej świadomości.
 
 - **Etyczna istotność rośnie wraz z poziomem kształcenia.** [[licardo-students-ethical-challenges-genai-2026|Licardo i Šindić (2026)]] przebadali 1299 słoweńskich uczniów na poziomie podstawowym, średnim i wyższym i stwierdzili, że postrzegane znaczenie etycznych wyzwań generatywnej SI rosło monotonicznie wraz z poziomem. Samoocena wiedzy o SI i znajomości tematu nie wnosiła nic wykrywalnego, więc to oś poziomu, a nie wcześniejsza wiedza, organizowała troskę etyczną.
@@ -90,7 +90,7 @@ Ujęcie obywatelskie stawia inne pytanie niż uczciwość. [[civic-and-political
 
 Znacząca zmiana teoretyczna to krytyka uniwersalistycznej etyki „listy kontrolnej" opartej na zasadach na rzecz ujęć usytuowanych, ekologicznych i transformacyjnych:
 
-- **Usytuowana etyka SI.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli i wsp. (2026)]] łączą teorię systemów ekologicznych Bronfenbrennera z kulturowo-historyczną [[activity-theory-aied|teorią aktywności]], by ująć SI jako nieneutralny zestaw społeczno-techniczny, którego implikacje etyczne są historycznie wytwarzane i lokalnie negocjowane. W siedmiu przypadkach krajowych nauczyciele są pozycjonowani jako moralni strażnicy korzystania z SI, choć brakuje im wsparcia strukturalnego, instytucjonalnego i epistemicznego — a ramy rozciągają [[ai-literacy|kompetencję w zakresie SI]] poza umiejętności techniczne ku sprawczości krytycznej, politycznej i ekologicznej, w tym oporowi wobec kapitalizmu nadzoru i szkód środowiskowych.
+- **Usytuowana etyka SI.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli i wsp. (2026)]] łączą ekologiczną [[learning-environments-as-systems|teorię systemów]] Bronfenbrennera z kulturowo-historyczną [[activity-theory-aied|teorią aktywności]], by ująć SI jako nieneutralny zestaw społeczno-techniczny, którego implikacje etyczne są historycznie wytwarzane i lokalnie negocjowane. W siedmiu przypadkach krajowych nauczyciele są pozycjonowani jako moralni strażnicy korzystania z SI, choć brakuje im wsparcia strukturalnego, instytucjonalnego i epistemicznego — a ramy rozciągają [[ai-literacy|kompetencję w zakresie SI]] poza umiejętności techniczne ku sprawczości krytycznej, politycznej i ekologicznej, w tym oporowi wobec kapitalizmu nadzoru i szkód środowiskowych.
 - **Zwrot ku praktyce usytuowanej.** [[ai-ethics-bibliometric-2026|Analiza bibliometryczna 282 artykułów]] pokazuje, że dyskurs etyki SI po 2021 r. coraz częściej ujmuje etykę wokół osądu zawodowego, zaufania, [[human-ai-collaboration|współpracy człowieka z SI]] i praktyki interpretacyjnej, a nie tylko zgodności technicznej — przy czym edukacja jest kontekstem konceptualnie ważnym.
 - **Etyka partnerstwa.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette i wsp. (2026)]] czerpią z etyczki środowiskowej Carolyn Merchant, by zaproponować etykę partnerstwa — wzajemną współzależność, szacunek dla różnorodności, inkluzywność, odpowiedzialność i długoterminową zrównoważoność — jako opartą na dialogu alternatywę, i relacjonują szwedzkie dane ankietowe i zogniskowanych wywiadów grupowych, w których 31% uczestników poruszyło kwestie etyczne bez zachęty.
 - **Kulturowo-historyczne ujęcie odpowiedzialności.** To przeformułowanie łączy etykę z [[learning-theories|teoriami uczenia się]] i [[teacher-ai-competency|kompetencją nauczyciela w zakresie SI]]: odpowiedzialne korzystanie z SI jest traktowane jako sprawczość wrażliwa na kontekst, zbiorowa i transformacyjna, a nie indywidualna zgodność z listami kontrolnymi. Badanie 454 nauczycieli akademickich wspiera to ujęcie: wiedza etyczna o SI pośredniczyła w ścieżce od technicznej wiedzy o SI do zintegrowanej kompetencji dydaktycznej (β = 0.186) i kierowała ją dalej przez wiedzę pedagogiczną i przedmiotową ([[ethically-mediated-ai-tpack-china-2026|Chen i wsp. (2026)]]).

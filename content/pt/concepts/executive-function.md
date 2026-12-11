@@ -1,13 +1,13 @@
 ---
 title: Função executiva
 created: "2026-11-12T18:35:44-05:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/executive-function
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -74,11 +74,15 @@ O estudo de [[wilder-adhd-ai-interview-eye-tracking-2025|Wilder e Stratchan]] co
 
 O resultado alerta contra tratar a função executiva como uma coisa só. A alternância de tarefas predisse o desempenho em uma situação social exigente. A inibição e a regulação autorrelatada, não. A amostra era pequena e a análise de níveis colapsou três níveis, de modo que isso é um sinal, e não um efeito assentado.
 
+Crianças e adultos submetidos a uma tarefa idêntica com o ChatGPT diferiram em como suas redes de controle foram engajadas — o acoplamento frontoparietal–salience foi mais forte nos adultos e acompanhou a criatividade apenas neles, embora a criatividade medida fora do scanner fosse semelhante nos dois grupos ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]). Uma pontuação de tarefa pode ficar no mesmo nível entre idades enquanto a maquinaria executiva por trás dela ainda está se montando.
+
 ## Apoio, acomodação e o enquadramento ético
 
 A revisão de [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep, Ghosh e Natoli]] de 28 estudos sobre IA para universitários com TDAH trata a tecnologia como uma lacuna de apoio, e não de diagnóstico. As ferramentas vão de classificadores explicáveis a planejadores adaptativos e agentes conversacionais. A revisão relata promessa e um limite: um modelo pupilométrico alcançou AUROC de 0,856, enquanto um classificador SVM alcançou acurácia de 66,1 a 68,8 por cento, abaixo do que o uso clínico exigiria.
 
 A discussão ética deles se generaliza para além do TDAH. Acomodação, privacidade, consentimento e dependência excessiva pertencem à mesma questão. Uma ferramenta que compensa bem pode remover a prática que teria construído a capacidade, e o aprendiz menos capaz de julgar essa troca é frequentemente o que mais precisa da compensação. Isso é um argumento para parear o apoio com trabalho periódico sem auxílio, não para reter o apoio.
+
+O enquadramento da acomodação raramente chega à interface, embora a interface defina a demanda. Estudantes neurodivergentes que resumiam no Copilot descreveram sessões longas como "um pesadelo de rolagem" e perderam o fio do que cada conversa continha, um atrito que nomearam como falha de desenho que os penalizava, e não como déficit pessoal ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett e Compton (2027)]]). Manter o próprio lugar entre conversas é trabalho de memória de trabalho, e uma interface que deixa isso para quem aprende cobra dele pela arquitetura da plataforma.
 
 ## Para onde o construto está indo
 

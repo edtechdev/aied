@@ -1,13 +1,13 @@
 ---
 title: نمذجة المتعلّم والتعليم التكيّفي
 created: "2026-10-12T15:40:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T21:20:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -103,7 +103,9 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 وتُظهر المفاهيم الخاطئة الخفية الفشل نفسه من الجانب الآخر: فوجد [[correct-answer-trap-misconceptions|Imran and Bulathwela (2026)]] أن مصنِّفًا مُضبَّطًا بدقّة أمسك 57.4% من الأجوبة الصحيحة التي وصلت إليها باستدلال معيب، وبنسبة انتشار 1.6% حتى نموذج استدلال دقته 83.6% ترك 8 إنذارات خاطئة لكل كشف — فإشارات التمكّن القائمة على الصحة ناقصة ومكلفة الإصلاح معًا.
 
 **كيفية التحقق من نموذج هي ذاتها مسألة صدق.** يُظهر [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] أن نماذج المتعلّم الشائعة (BKT، وBKT-with-Forgetting، وAFM) تبدو أنها تستوعب التعلّم البشري فقط عندما تُلاءَم بأثر رجعي على مجموعة بيانات كاملة متعددة الجلسات؛ أما تحت التحقق المتقاطع الزمني (المتقدّم سيرًا) — أي التنبؤ بجلسة مستقبلية من جلسات سابقة، وهو كيفية نشر هذه النماذج فعلًا — فإنها تبالغ في تقدير الأداء، وتُغفل [[retrieval-spacing-interleaving|أثر التباعد]]، وتُخطئ في ترتيب شروط الممارسة. ولأن النماذج المعزَّزة بالنسيان وغير المعزَّزة أَدّت تقريبًا على المستوى نفسه عبر الجلسات، يستنتج المؤلفون أن النسيان كثيرًا ما يُستوعب في معاملات المتعلّم لا أنه يُُمثَّل بصدق. والدرس للأسرة أن التمثيل الأمين للمتعلّم ينبغي أن يُتحقَّق منه بالطريقة التي يُستخدم بها — وأن الخلط بين الأداء الآني والاحتفاظ طويل الأمد يُنتج نماذج تبدو دقيقة مع تحريفها للمتعلّمين.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard وGoudarzi وRobb (2026)]] يُظهران الإخفاق نفسه من جهة المصنِّف: فاستنتاج أبعاد أسلوب التعلّم من حوارات [[problem-solving|حلّ المشكلات]] لدى 153 طالبًا جامعيًا بدا متوسطًا في الدقة حتى كشف الاستدعاء لكل صنف تنبؤًا بالصنف السائد، مع تعرّف منهجي ناقص على المتعلّمين الحدسيين والشاملين، ومضاعفة أمثلة قليلة لتحيّز الصنف الأغلبي أحيانًا.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard وGoudarzi وRobb (2026)]] يُظهران الإخفاق نفسه من جهة المصنِّف: فاستنتاج أبعاد أسلوب التعلّم من حوارات [[problem-solving|حلّ المشكلات]] لدى 153 [[undergraduate-education|طالبًا جامعيًا]] بدا متوسطًا في الدقة حتى كشف الاستدعاء لكل صنف تنبؤًا بالصنف السائد، مع تعرّف منهجي ناقص على المتعلّمين الحدسيين والشاملين، ومضاعفة أمثلة قليلة لتحيّز الصنف الأغلبي أحيانًا.
+
+**قد يُحدِّث التحديث متعلّمًا لم يُتعلَّم عنه شيء جديد.** حين يتشارك الطلاب والتمارين والمفاهيم رسمَ رسائل واحدًا، فإن تسجيل طالب عند التحديث التالي يُشوّش تضمينات جيرانه على بعد عدة قفزات، فيتحرّك ملف الطالب العائد دون دليل جديد عنه. ويفوق غلاف تعلّم مستمر حول ثلاثة أعمدة [[cognitive-diagnosis|تشخيص معرفي]] بيانية الضبط الدقيق الساذج في معظم الإعدادات، ومع ذلك يبقى النسيان سالبًا لكل زوج، وفي ASSIST-17 مع SeGCD نسي الغلاف أكثر من الضبط الدقيق (AF-ACC −0.2093 مقابل −0.1654)، فلا يُظهر إلا الإبلاغ بحسب المجموعة أي المتعلّمين تحرّك ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## النمذجة في عصر النماذج اللغوية الكبيرة
 
@@ -122,6 +124,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 ## الروابط بمفاهيم أخرى
 
 تُغذّي نمذجة المتعلّم والتعليم التكيّفي [[learning-analytics|تحليلات التعلّم]] ([[visualization|لوحات المعلومات]] والتدخّلات)، و[[formative-assessment|التقييم التكويني]] (التقويم المدفوع بالتحليلات)، و[[feedback|التغذية الراجعة]] (ما يقوله النظام للمتعلّم). وهي تتصل بـ[[ai-education|الذكاء الاصطناعي في التعليم]] كخيط جوهري في الذكاء الاصطناعي لأجل التعليم.
+
+## مفردات التوأم الرقمي
+
+صار تسمية نموذج الطالب **توأمًا رقميًا** شائعة، وتحمل الاستعارة فكرة نافعة وأخرى زائفة. النافعة: أن النموذج يمكن إبقاؤه محدَّثًا من بيانات حيّة وتشغيله إلى الأمام، وهو ما يحتاجه [[simulating-students|الطلاب المحاكَون]] لكي يتصرّفوا كمتعلّم بعينه لا كمتوسط. والزائفة: أن توأم منصّة مختبرية يحاكي حالة نظام فيزيائي بدقة، ولا يفعل ذلك أي نموذج طالب — فهو يستنتج من دليل متفرّق مع خطأ.
+
+فالمصطلح جدير بالاحتفاظ به للمعدّات ولـ[[virtual-labs|المختبرات الافتراضية والبعيدة]]، وجدير بالاستبدال بـ«نموذج» حين يكون الموضوع شخصًا. فتوأم المتعلّم لا يمكن معايرته على أرضية حقيقة كما يمكن معايرة توأم آلة.
 
 ## المفاهيم الخاطئة الشائعة
 

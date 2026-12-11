@@ -1,7 +1,7 @@
 ---
 title: AI 素养
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-10T17:45:06-05:00"
 type: concept
 foundations: [academic-integrity, ai-education, ai-literacy, educational-development]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ connected_faqs: [incorporating-ai-literacy, ai-literacy-evidence, faculty-ai-com
 confidence: high
 connected_resources: [education-agent-skills, eduprompts, mglearn, onmicro-ai, playlab, pressing-prompts, student-guide-to-ai, vibes-diy, fpds-apps-and-resources, okstate-ai-oer-case-studies-doers-2026, luddy-ai-teaching-gallery]
 translation_of: concepts/ai-literacy
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -192,6 +192,8 @@ AI 素养还需要面向最小学习者的发展适切形态。[[ai-play-framewo
 一个独立的 strand 把 AI 素养当作一种政治性与认识论实践：谁建造了系统、它承载谁的知识、谁被监视，以及学习者可以拒绝什么。该 strand 如今有了自己的页面 [[critical-ai-literacy|批判性 AI 素养]]，涵盖意识化、抵抗、隐喻、作文与政策批评。它的关切连接到 [[critical-pedagogy|批判教育学]]、[[equity-in-ai-education|AI 教育中的公平]] 与 [[information-and-media-literacy|信息与媒介素养]]。
 
 社会物质性批评横切技能框架。[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch（2026）]] 论证，大语言模型让素养的分布式特征变得可见，而以个体为中心的能力框架无处安放基础设施。[[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang 与 Jin（2026）]] 论证，学习关于 AI 的要求本身就能规训那些拒绝它的人。[[obyrne-co-constructing-ai-boundaries-agency-judgment-2026|O'Byrne（2026）]] 发现，只核查准确性的学生仍然接受概念上被压平的作品，而同时判断细微差别与声音的学生则重新创作了它。
+
+干预证据比这些框架所暗示的更薄弱。[[contextual-sycophancy-ai-literacy|一项关于语境性谄媚的多轮研究]]让参与者接受了一次提示与 AI 素养干预，发现它并未阻止参与者自身的错误被带进模型的建议或他们的最终答案，尽管它确实减少了位置性模仿；预测人们最终完成得好不好的是基线准确率，而不是这次培训。
 
 ## STEM 教育中的 AI 素养
 

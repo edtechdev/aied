@@ -1,13 +1,13 @@
 ---
 title: "स्थिति-आधारित शिक्षण (Situated Learning)"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -48,10 +48,11 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 
 - **अवसर और बाधाएँ।** 60 लेखों (तीन दशकों) के एक PRISMA [[meta-analysis-systematic-review|systematic review]] से पता चलता है कि एआई स्थिति-आधारित शिक्षण को बढ़ा सकता है — छात्रों की बदलती आवश्यकतानुसार तैयार की गई अनुकूली प्रणालियों, प्रामाणिक परिदृश्यों में स्थित बुद्धिमान ट्यूटरिंग, प्रशासनिक कार्यों के स्वचालन, और डेटा-संचालित शिक्षक सहायता के माध्यम से — जबकि मुख्य बाधाएँ पारंपरिक विद्यालय की एकतरफा निष्क्रिय शिक्षण, पूर्व-निर्धारित परिणामों पर अत्यधिक ज़ोर, और शिक्षकों की सीमित संदर्भीय जानकारी हैं। नैतिक आधार के लिए मानव मार्गदर्शन अनिवार्य बना रहता है।([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **वास्तविकता से शिक्षा को जोड़ने वाला उत्प्रेरक के रूप में एआई।** एआई शिक्षा को वास्तविकता और प्रामाणिक संदर्भों से जोड़कर, वास्तविक-विश्व परिदृश्यों पर आधारित शिक्षण को सक्षम बनाकर स्थिति-आधारित शिक्षण के लिए एक *उत्प्रेरक* के रूप में कार्य कर सकता है।([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **प्रामाणिक अन्वेषण में मध्यस्थ कलाकृतियाँ।** [[science-education|विज्ञान शिक्षा]] में, एआई उपकरण (आभासी प्रयोगशालाएँ, सिमुलेशन, बुद्धिमान ट्यूटरिंग) "मध्यस्थ कलाकृतियाँ (mediational artifacts)" के रूप में कार्य करते हैं जो डिजिटल अभ्यास समुदायों तथा विद्यालय, वास्तविक-विश्व और अंतरविषयक संदर्भों के बीच सीमा-पार को सक्षम बनाकर स्थिति-आधारित शिक्षण का विस्तार करते हैं — छात्रों को "ज्ञान-अधिगमी" से "वैज्ञानिक अभ्यासी" में बदलते हैं।([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **प्रामाणिक अन्वेषण में मध्यस्थ कलाकृतियाँ।** [[science-education|विज्ञान शिक्षा]] में, एआई उपकरण ([[virtual-labs|आभासी प्रयोगशालाएँ]], सिमुलेशन, बुद्धिमान ट्यूटरिंग) "मध्यस्थ कलाकृतियाँ (mediational artifacts)" के रूप में कार्य करते हैं जो डिजिटल अभ्यास समुदायों तथा विद्यालय, वास्तविक-विश्व और अंतरविषयक संदर्भों के बीच सीमा-पार को सक्षम बनाकर स्थिति-आधारित शिक्षण का विस्तार करते हैं — छात्रों को "ज्ञान-अधिगमी" से "वैज्ञानिक अभ्यासी" में बदलते हैं।([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **स्थित [[curriculum-design|पाठ्यचर्या]] उपकरण।** [[ai-literacy|एआई साक्षरता]] का विकास *स्थिति-आधारित शिक्षण के एपिसोड (Episodes of Situated Learning)* के माध्यम से किया जा सकता है — सक्रिय [[teacher-role|शिक्षण]] उपकरण (पूर्वानुमान लगाना, उत्पन्न करना, प्रतिबिंबित करना) जो अमूर्त निर्देशों के बजाय वास्तविक-विश्व [[problem-solving|समस्या समाधान]] के माध्यम से एआई क्षमताएँ निर्माण करते हैं।([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **[[design-based-research|डिज़ाइन-आधारित]] शिक्षण में स्थित मूल्यांकन।** [[yasar-llms-iterative-pedagogical-design-2026|यशर एवं अन्य (2026)]] ने अपने अध्ययन को स्थिति-आधारित शिक्षण सिद्धांत और पुनरावृत्त डिज़ाइन [[pedagogy|शिक्षाशास्त्र और शिक्षण रणनीतियाँ]] में स्थापित किया, और प्रशिक्षक, सहकर्मी-समीक्षक और अनुदान-समीक्षक भूमिकाओं में 80 छात्र डिज़ाइन पोस्टरों का मूल्यांकन किया। भूमिका-जागरूक [[prompt-engineering|प्रॉम्प्टिंग]] ने गुणात्मक रूप से भिन्न मूल्यांकनात्मक प्रतिपुष्टि उत्पन्न की — प्रशिक्षक उत्साहवर्धक और प्रक्रिया-केंद्रित, सहकर्मी सहायक और संवादात्मक, अनुदान समीक्षक औपचारिक और परिणाम-केंद्रित — ये अंतर ज्ञानात्मक थे, केवल शैलीगत नहीं, जो डिज़ाइन अभ्यास के भिन्न पहलुओं को सबसे आगे रखते हैं। यह दिखाता है कि स्थित, भूमिका-विशिष्ट मूल्यांकन को एक [[llm|LLM]] द्वारा कैसे अनुकरण किया जा सकता है जब इसे अर्थगत रूप से स्पष्ट [[rubrics|रूब्रिक]] के साथ स्कैफोल्ड किया जाए, और यह कि डिज़ाइन-आधारित शिक्षण में मूल्यांकन प्रामाणिक कार्य और उसकी भूमिकाओं से उत्पन्न होता है, न कि उनसे अलग किया जाता है।
 - **स्थित एआई नैतिकता।** एआई के बारे में नैतिक तर्क को स्वयं सर्वोत्तम रूप से *स्थित* माना जाना चाहिए — सांस्कृतिक-ऐतिहासिक और पारिस्थितिक संदर्भ में आधारित, अमूर्त सिद्धांतों में नहीं।([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+- **व्यावसायिक निर्णय स्थिर गुण नहीं, एक स्थित कार्य की तरह व्यवहार करता है।** सुन (2026) ने 487 K-12 शिक्षकों से चार GenAI शिक्षण विनीतियों को व्यावसायिक उपयुक्तता के लिए, और फिर कार्य करने के इरादे के लिए आँकने को कहा, जिससे 1,948 युग्मित प्रेक्षण बने। उस नमूने में 453 शिक्षकों (93.0 प्रतिशत) ने कम से कम एक बार अपना निर्णय बदला, शिक्षकों के बीच 0.693 और उनके भीतर 0.628 के विचरण के साथ ([[sun-responsibility-orientations-professional-judgment-2026|सुन, 2026]])। एक सामान्य जवाबदेही अभिवृत्ति मामला-स्तरीय निर्णय का पूर्वानुमान नहीं लगा सकी (b = −0.033) जबकि व्यावसायिक सत्यनिष्ठा ने पूर्वानुमान लगाया (b = 0.289), जो प्रवृत्तियों के बजाय मामलों के माध्यम से शिक्षण-निर्णय सिखाने का समर्थन करता है।
 
 स्थिति-आधारित शिक्षण [[embodied-learning|अधिष्ठित शिक्षा]] से घनिष्ठ रूप से जुड़ा है (दोनों संज्ञान को संदर्भ और क्रिया में आधारित मानते हैं), [[distributed-cognition|वितरित संज्ञान]] से (लोगों, उपकरणों और संदर्भों में वितरित शिक्षण), [[experiential-learning|अनुभवजन्य शिक्षा]] से, और [[constructivist|कंस्ट्रक्टिविज़्म]] सिद्धांत से। एआई शिक्षा में यह संदर्भ-रहित, शरीर-रहित शिक्षण की आलोचना को आधार देता है: ऐसा एआई डिज़ाइन जो शिक्षार्थियों को प्रामाणिक अभ्यास में संलग्न रखता है, वह स्थितता को संरक्षित रखता है जिसकी स्थायी अधिगम को आवश्यकता होती है।
 

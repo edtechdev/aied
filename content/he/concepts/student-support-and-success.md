@@ -1,7 +1,7 @@
 ---
 title: תמיכה והצלחת סטודנטים
 created: "2026-10-12T20:10:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,7 +15,7 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
-connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026]
+connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026, beyond-helpline-number-students-safer-gpai-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -62,6 +62,7 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 המחקר מתקבץ לחמש פונקציות, וגבולות האשכול חשובים מכיוון שהם נושאים ראיות שונות.
 
 סקירה של 61 מחקרים על תמיכת לומדים מבוססת-AI מצאה שהתחום מתרכז ב[[adaptive-learning|מערכות אדפטיביות]] וב[[personalized-learning|התאמה אישית]] (41 שימושים) ובפרופיול וחיזוי (30), כשצ'אטבוטים וממליצים מטפלים בקבלה ובשאלות שגרה. היא גם מצאה את הפערים: שום התערבות לא התייחסה לשלב המעבר של הלומד, ורק שני מחקרים נקבו בתת-קבוצת סטודנטים, ולכן הלומד הגנרי ברוב המערכות היה ממוצע סטטיסטי ([[cefa-ai-learner-support-review-2026|Cefa et al., 2026]]).
+סטודנטים שהשתמשו בצ'אטבוטים כלליים לתמיכה רגשית ביקשו הסלמה המעוצבת כחיבור ולא כהפניה: 23 משתתפי סדנה פירטו שימור מעורבות, הוראות מעשיות, יעדים נגישים ודחיפות מכוילת ([[beyond-helpline-number-students-safer-gpai-2026|Dash et al., 2026]]).
 
 **פנייה ותקשורת.** מוסדות שולחים הודעות לסטודנטים בקנה מידה גדול, וההערכות החזקות ביותר בודקות האם הדבר משנה משהו. מחקר רנדומלי בן ארבע שנים של CSUNny, צ'אטבוט הודעות-טקסט לא-יוצר באוניברסיטת מדינת קליפורניה בצפון רידג', עקב אחרי שני קבוצות סטודנטים לתואר ראשון (N = 8,708) לאורך שמונה סמסטרים ([[mata-sustaining-ai-enabled-student-support-2026|Mata, Russell & Page, 2026]]). תזכורת רישום שנשלחה ב-31 ביולי 2018 היגיעה לכך שסטודנטים מטופלים היו בעלי סיכוי גבוה יותר ב-34 נקודות אחוז להירשם עד 16 באוגוסט ורק 2 נקודות יותר עד 15 בספטמבר; תזכורות Early Start הניבו 11 נקודות רישום נוספות עד 7 ביוני ו-20 נקודות עד 22 ביוני. הקבלה נמשכה: שיעורי הסרה שנתיים מעולם לא עלו על 4%. ניסוי רב-סמסטרר שהוקדם מראש באוניברסיטת מדינת ג'ורג'יה דחף סטודנטים בשני קורסים אסינכרוניים גדולים (N = 1,568 ו-N = 915) בשתיים עד שלוש הודעות מותאמות לשבוע, מעלה את הסיכוי לקבלת A או B בארבע נקודות אחוז מול 61% מבקרתים, ומזיז שיעורי DFW בכ-שלוש נקודות בכל קורס ([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 

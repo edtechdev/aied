@@ -1,15 +1,15 @@
 ---
 title: "জ্ঞানবাদ ও শিক্ষায় এআই"
 created: "2026-08-27T10:52:12-04:00"
-updated: "2026-11-25T08:20:12-05:00"
+updated: "2026-12-10T18:19:02-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -57,6 +57,16 @@ ai_assist:
 বোঝা কতটা প্রচেষ্টা ব্যয় হয়েছে তা নয়, প্রচেষ্টা কীভাবে সংগঠিত হয়েছে তা ট্র্যাক করেছে: জেনারেটিভ এআই দিয়ে পাঠ পরিকল্পনা নকশা করা 67 জন প্রাক-পরিষেবা শিক্ষকের মধ্যে, উচ্চমানের গোষ্ঠীটি reported effort-এ আলাদা ছিল না (2.85 বনাম 3.26), কিন্তু কম মানসিক চাহিদা (3.09 বনাম 4.03) এবং হতাশা (2.12 বনাম 3.82) নিবেদন করেছে ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]])।
 
 মেয়ারের বহুমাধ্যম শিক্ষার জ্ঞানীয় তত্ত্ব (CTML) একই কার্যকারী স্মৃতি-ধারণা উপাদানের ক্ষেত্রে প্রয়োগ করে, এবং এর নির্দেশাবলী অস্বাভাবিকভাবে নির্দিষ্ট: শব্দ ও ছবি একসঙ্গে ব্যবহার করলে শিক্ষার্থীরা কেবল শব্দের চেয়ে ভালো করেন, অপ্রয়োজনীয় উপাদান বাদ দেওয়া হলে, পাঠটি একটানা উপস্থাপনের বদলে খণ্ডে খণ্ডে ও ব্যবহারকারীর নিজস্ব গতিতে দেওয়া হলে, সংশ্লিষ্ট শব্দ ও ছবি কাছাকাছি ও একই সময়ে উপস্থিত হলে, এবং বর্ণনা কৃত্রিম বা আনুষ্ঠানিকের বদলে কথোপকথনমূলক ও বন্ধুত্বপূর্ণ মানব কণ্ঠে হলে।
+
+### মনোযোগ: ক্রমাগত পরিমাপিত, বিরলভাবে সংজ্ঞায়িত
+
+জ্ঞানবাদ মনোযোগকে তার মূল প্রক্রিয়াগুলোর একটি হিসেবে স্থান দিয়েছে, তারপর শব্দটিকে ঢিলেঢালা রেখেছে, আর এআই শিক্ষা-সাহিত্য সেই ঢিলেঢালাভাব বহন করে এনেছে। এখানকার গবেষণায় এটি তিনটি ভিন্ন জিনিস বোঝায়: দৃষ্টি কোথায় পড়ে, মন কাজে থাকে কি না, এবং কাজটি কতটা নিয়ন্ত্রণ-প্রচেষ্টা নিয়োগ করে। প্রত্যেকের নিজস্ব পরিমাপ আছে, এবং এগুলো গুলিয়ে ফেলাই পত্রিকার মধ্যে নির্ভুলতার সংখ্যাগুলো খারাপভাবে ভ্রমণ করে।
+
+মন-বিচরণ শনাক্তকরণ সেই ঢিলেঢালাভাবের খরচ দেখায়। বোধনহেলি ও সহকর্মীরা 60টি গবেষণা পর্যালোচনা করেন, তারপর একটি ব্যক্তি-স্বাধীন প্রোটোকলের অধীনে 14টি ডেটাসেট পুনরায় চালান: গড় AUC প্রতিবেদিত 87.6% থেকে 59.1%-এ নেমে আসে যখন মডেল অদেখা শিক্ষার্থীদের উপর পরীক্ষা করা হয় ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]])। প্রতিটি মোডালিটি সুযোগের উপরে থেকেছে এবং কোনোটিই সেটিকে বেশি ছাড়িয়ে যায়নি, যা শ্রেণীকক্ষে [[sensor-and-gaze-analytics|মনোযোগ সংবেদন]]-এর সৎ সর্বশেষ অবস্থা।
+
+মনোযোগ এমন একটি ফলাফলও যাকে এআই-ব্যবহার ক্ষয় করছে বলে অভিযুক্ত করা হয়, এবং প্রমাণ যান্ত্রিকতাভেদে বিভক্ত। 530 কলেজ শিক্ষার্থীর মধ্যে, কম ডিজিটাল বিভ্রান্তির সঙ্গে সহাবস্থানকারী কৌশলগুলো ছিল স্ব-নিয়ন্ত্রণের — লক্ষ্য নির্ধারণ, পরিবেশ গঠন, সময় ব্যবস্থাপনা — ইচ্ছাশক্তি নয় ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]])। ছয় থেকে সাত বছর বয়সী তেরো শিশু ও ষোলোজন প্রাপ্তবয়স্ক একটি স্ক্যানারে ChatGPT-র সঙ্গে একই পাঁচ মিনিটের কথোপকথন করেছে; প্রাপ্তবয়স্করা frontoparietal (F(1,27) = 8.77, P = 0.006) ও salience নেটওয়ার্কে (F(1,27) = 5.65, P = 0.025) শক্তিশালী আন্তঃ-নেটওয়ার্ক সংযোগ দেখিয়েছে, শিশুরা দেখেনি ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]])। এটি একটি কাজে ছোট একটি বিকাশগত পার্থক্য, মনোযোগ-ব্যাপ্তি সম্পর্কে কোনো রায় নয়।
+
+অনুশীলনের জন্য পার্থক্যটি গুরুত্বপূর্ণ: যে সরঞ্জাম "মনোযোগ" রিপোর্ট করে সেটি সাধারণত দৃষ্টি বা কাজ-বহির্ভূত শ্রেণীকরণকারী রিপোর্ট করে, এবং কোনোটিই শিক্ষার্থী নিয়োজিত বা শিখছে এমন দাবির অনুমতি দেয় না। ফলাফল-পক্ষের জন্য [[student-engagement|শিক্ষার্থী নিয়োজিততা]] দেখুন।
 
 ### জ্ঞানবাদ বনাম আচরণবাদ ও গঠনবাদ
 

@@ -1,7 +1,7 @@
 ---
 title: 유아 교육
 created: "2026-08-25T13:30:00-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, computational-thinking]
 pedagogy: [well-being]
@@ -9,7 +9,7 @@ connected_faqs: [ai-guidance-children-under-13]
 level: [k 12, preschool]
 confidence: high
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ connected_resources: [ai-guidance-by-age]
 4개국 비교가 교육과정 격차를 날카롭게 합니다. 일본, 한국, 중국의 국가 단위 유아 교육 지침에는 명시적인 AI 리터러시 참조가 전혀 없고(상하이의 시 단위 실행 계획만이 유일한 예외이며, 그조차 학습 진행 단계를 특정하지 않습니다), 호주는 상호작용하는 AI 에이전트 쪽에서는 가장 강하고 인간-AI 관계의 이해 쪽에서는 부재하는, 제한적이고 고르지 않은 정렬만을 보이며, AI 리터러시를 가정에 맡겨 둡니다([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen et al. (2026)]]).
 
 이 질문에 대한 최초의 신경영상 창이 하나의 주의와 함께 도착합니다. MRI 스캐너 안에서 ChatGPT와 5분간의 구두 대화를 나눈 6~7세 아동은 창의성 점수가 동일한 수준이었음에도 성인에 비해 전두-두정 제어, 현저성, 배측 주의 네트워크에서 네트워크 내 연결성이 더 약했고, 성인이 보인 창의성–연결성 결합을 보이지 않았습니다. 이 실행 기능들이 1학년에서 여전히 미숙하므로, 저자들은 이 결과를 최소 연령 논쟁과 관련된 것으로 읽습니다 — 동시에 그것이 해결하는 바의 한계로 프레이밍 혼재와 ChatGPT 비사용 대조군의 부재를 지적합니다([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al. (2026)]]).
+
+**유아 교육 현장에서 생성형 AI는 사무용 소프트웨어로 도착했습니다.** 호주 교육자 75명은 [[generative-ai|생성형 AI]]를 행정, 계획과 평가, 가족 소통, 전문성 개발에 사용한다고 기술했고, 아이들과의 대면 시간에는 아무도 사용하지 않았다고 했습니다([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani et al., 2027]]). 이득은 시간과 문서화를 위한 분석적 비계이고, 비용은 폭이 넓어질수록 누적됩니다. 한 가지 용도에서는 아동 프라이버시와 부자연스러운 어조에서, 네 가지 용도에서는 전문적 소외와 데이터 거버넌스 우려에 이릅니다. 교실 사용을 전제하는 부문 정책은 잘못된 문을 두드리는 셈입니다.
 
 ## 흔한 오해
 

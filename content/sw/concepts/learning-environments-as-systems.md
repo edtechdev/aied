@@ -1,7 +1,7 @@
 ---
 title: Mazingira ya Kujifunza kama Mifumo
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T22:25:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ Msimamo huu ni mkusanyiko wa vipande (bricolage), na ni muhimu kuwa wazi kuhusu 
 **Nadharia ya mtandao wa wahusika.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] huchukulia vitu visivyo vya binadamu kama washirika wa kimsingi wa mtandao badala ya zana zinazotumiwa na binadamu, na huunda ubunifu kama athari inayojitokeza ya mitandao ya kijamii-tekinolojia — mwingilano wa tatu wa usawazaji, uvunjikaji na usawazaji upya unaofuatiliwa kupitia kutatiza swali, kuvutiwa, kuandikishwa na uhamasishaji. Mchango wake hapa ni kusisitiza kwamba wakala wa AI ni mhusika katika mtandao, si kifaa cha mmoja, na kwamba athari zake zinaonekana kupitia usawazaji upya wa mtandao badala ya sifa zake.
 
 **Kujifunza kwa kuunganisha (Connectivism).** Connectivism ni mapokeo ambayo moja kwa moja inaruhusu kuchukua mazingira ya kujifunza kama mtandao wa nodi na viungo badala ya kichupo cha akili za watu binafsi.
+
+Nafasi ya kujifunza inazalishwa, haitolewi tu, na uzalishaji wake unapita katika viwango vyote. Kwa kusoma vipindi 16 na vijana 22 kupitia utatu wa Lefebvre, Dyer na wenzake waliweka mipangilio ya mafunzo ya mfano na dhana zake kuhusu ulemavu katika nafasi iliyofikiriwa, hamu ya mwanafunzi ya kujiona kwenye picha katika nafasi iliyoishi, na kubonyeza kwake "tengeneza upya" katika mazoezi ya nafasi. Kutengwa hujitokeza katika mgongano wa hizo tatu, hivyo hakuna kinachobadilika katika kiwango cha kozi au taasisi kabla zana ya picha iliyoundwa mahususi haijamfuta mtoto aliyetaka ajionee yeye na rafiki yake. Mipangilio ya uwakilishi ni sifa ya mazingira, inayoweza kupimwa katika [[learning-design|ubuni wa kujifunza]] badala ya [[bias-mitigation|ukaguzi wa upendeleo]] peke yake ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer na wenzake, 2026]]).
 
 ## Kutumia msimamo katika utafiti
 

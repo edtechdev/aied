@@ -1,14 +1,14 @@
 ---
 title: 知識追跡
 created: "2026-10-10T22:38:04-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:13:59-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, huang-
 
 - **知識構成要素の粒度それ自体がモデリング上の決定である。** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny と Meurers（2026年）]]は、言語チュータリングの階層の 11 レベルにわたる 19 の知識構成要素モデルを、1,059 人の 7 年生による 153,819 件の初回試行の回答で比較しました。勝者は予測の対象に依存します。細粒度の Actionable Element ID は学生ブロックの予測で最良（RMSE 0.4083）であり、意味的に根拠づけられた Property ID + Exercise Type は項目ブロックの予測で最良（RMSE 0.4243）でした。細粒度の識別子はまた、平均学習率がほぼゼロでした（Actionable Element ID 0.000）。
 
+- **プログラミングの行動は、適切な時点でのみ信号を加える。** 912名のCS1学生のJavaの課題では、コンパイルエラー、コード編集、提出のタイミングといった試行レベルの特徴量が、学期を通じてAUCを82.14から83.51へ上げた一方、抽出された提出パターンは、最初にコンパイル可能な提出を予測するときにのみ役立ち、それ以降の提出では精度を損なった（[[pitts-behavior-informed-student-modeling-programming-2026|Pitts ら（2027）]]）。
+- **自由記述の対話が新たな検証事例である。** [[zhou-knowledge-tracing-conversational-assessment-2026|Zhou ら]]（2026）は、大学院のデータサイエンス科目の398組の発話ペア（2学期にわたり43名と22名の学生）に注釈を付け、4段階の部分点でBKT、PFA、DKT、DKT-Sem、LLMベースのモデルを比較した（[[zhou-knowledge-tracing-conversational-assessment-2026|Zhou ら（2026）]]）。部分点のLLM-KTモデルはほとんどの指標で首位だった——RMSE 0.296、AUC 0.656、QWK 0.217——一方、二値のLLM-KTはAUC 0.603であり、RMSEは0.296〜0.313にとどまり、定数予測のベースライン0.305と変わらなかった。援助要請の事象は何も加えなかった。効いたのは学生の発話の意味内容であり、助けを求めたという事実ではない。
 ## 他の概念との関係
 
 知識追跡は[[student-modeling|学習者モデル化]]と密接に関連しています——知識追跡が特に認知的知識を時間の経過とともにモデル化するのに対し、学習者モデル化は学習者のすべての側面（[[affective-computing|情動的]]な状態、[[student-engagement|関与]]、選好）を表現するより広い実践です。知識追跡は、次に何を教える必要があるかを知る必要のある[[adaptive-learning|適応学習]]と[[personalized-learning|パーソナライズ学習]]のシステムに供給され、習熟度の推定を用いて適切な問題を選ぶ[[intelligent-tutoring|知的個別指導]]のプラットフォームに供給されます。それはダッシュボードと介入の設計のための[[learning-analytics|学習分析]]に、そして精細な技能の[[assessment|評価]]のための[[cognitive-diagnosis|認知的診断]]に結びついています。知識追跡の構成要素は[[simulating-students|シミュレートされた学生]]にも示唆を与えます——シミュレートされた学習者の認知的状態は、知識追跡がモデル化するのと同じ習熟／減衰の力学でしばしば定式化されるため、[[simulation|シミュレーション]]は、追跡の手法が通常は実際の反応データから*推定する*知識状態を*生成する*一つの方法なのです。

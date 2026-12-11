@@ -1,7 +1,7 @@
 ---
 title: "AI के बारे में गलतफहमियाँ"
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-29T15:52:38-05:00"
+updated: "2026-12-10T20:00:58-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ AI के बारे में गलतफहमियाँ मायने 
 
 ## AI गलतफहमियाँ क्या हैं
 
-यहाँ एक गलतफहमी केवल मॉडल के काम करने के तरीके की अज्ञानता नहीं है — यह एक सक्रिय रूप से धारण किया गया, अक्सर आत्म-सुदृढ़ होने वाला विश्वास है जो छात्रों के AI के साथ संपर्क में व्यवस्थित त्रुटियाँ उत्पन्न करता है। ये सीधे उन क्षेत्रीय गलतफहमियों के समान हैं जिनका अध्ययन [[learning-sciences|अध्ययन विज्ञान]] में किया गया है: सचमुच का सामना न होने तक स्थिर, संभावनाप्रिय और संशोधन-प्रतिरोधी। इन्हें संशोधित करना [[ai-literacy|AI साक्षरता]] और [[trust-calibration|विश्वास कैलिब्रेशन]] शिक्षा का एक मुख्य उद्देश्य है।
+यहाँ एक गलतफहमी केवल मॉडल के काम करने के तरीके की अज्ञानता नहीं है — यह एक सक्रिय रूप से धारण किया गया, अक्सर आत्म-सुदृढ़ होने वाला विश्वास है जो छात्रों के AI के साथ संपर्क में व्यवस्थित त्रुटियाँ उत्पन्न करता है। ये सीधे उन क्षेत्रीय गलतफहमियों के समान हैं जिनका अध्ययन [[learning-sciences|अध्ययन विज्ञान]] में किया गया है: सचमुच का सामना न होने तक स्थिर, संभावनाप्रिय और संशोधन-प्रतिरोधी। इन्हें संशोधित करना [[ai-literacy|AI साक्षरता]] और [[trust-calibration|विश्वास कैलिब्रेशन]] शिक्षा का एक मुख्य उद्देश्य है। कंप्यूटिंग कक्षाओं में ये ठोस रूप लेती हैं: 145 CS छात्रों में, 56.6% का गलत विश्वास था कि कोड पूर्णता क्यों विफल होती है, और 29 मानते थे कि उपकरण अन्य उपयोगकर्ताओं का संचित कोड पुनःप्राप्त करता है ([[misconceptions-cs-mental-models-code-completion-2026|नबीद एट अल., 2026]])।
 
 ## शैक्षणिक संदर्भों में आम गलतफहमियाँ
 
@@ -68,6 +68,8 @@ AI के बारे में गलतफहमियाँ मायने 
 - **मित्रता-सुरक्षा भ्रम (बच्चे)** — यह मानना कि मित्रवत लगने वाला AI स्वाभाविक रूप से सुरक्षित है और जासूसी करने की संभावना कम है। [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] ने 10–16 आयु के 71 बच्चों (*M*age = 12.90) का सर्वेक्षण किया और [[open-source|ओपन सोर्स]] सोशल रोबोट Blossom के इर्द-गिर्द छह फोकस समूह (n = 36) चलाए, यह पाते हुए कि बुनियादी AI ज्ञान आयु के साथ विश्वसनीय रूप से बढ़ा (*M* = 6 में से 4.41; β = 0.17) जबकि सुरक्षा दृष्टिकोण उभयभावी रहे (महत्व *M* = 2.51, वर्तमान सुरक्षा *M* = 2.77, 1–4 के पैमाने पर), जो एक 12–13 वर्षीय के विश्वास में कैद था कि "maybe if they are good friends he doesn't spy so much" — इसके साथ ही यह विश्वास कि AI का ज्ञान एक बटन दबाने से मिटाया जा सकता है, हैकिंग अपहरण का कारण बनती है, और "the wifi radiates into the brain."।
 
 अखंडता का धूसर क्षेत्र केवल दो चरमों के बीच नहीं, बल्कि एक संरचना रखता है। 20 छात्रों के साक्षात्कार, उनके चैट लॉग और पाठ्यक्रम दस्तावेज़ों के साथ, पाँच अलग स्थल मिले जहाँ AI नीति जीवित रहती है — संकाय की मंशा से औपचारिक नीति और छात्र की स्व-नीति होते हुए वास्तविक अभ्यास तक — साथ ही छह श्रेणियों में 23 भिन्न तर्कसंगतीकरण ([[student-rationalization-ai-writing|Kim एवं सहयोगी, 2026]])। तर्कसंगतीकरण अनौपचारिक और पश्चात-कथित थे, जो पहले से घट चुके उपयोग को समझाने के लिए जोड़े गए, उसे मार्गदर्शित करने के लिए नहीं। कठोर निषेध ने उपयोग को रोका नहीं बल्कि उन छात्रों में नैतिक द्वंद्व तीव्र किया जो पालन करना चाहते थे, जो सुधार का लक्ष्य नियम के कथन के बजाय नीति-स्थल में रखता है।
+
+एक छात्र एक ही मशीन को एक साथ कम और अधिक आँक सकता है। 11 से 13 वर्ष के दस ऑस्ट्रेलियाई छात्रों के साथ फोकस समूहों में, [[mills-genai-misconceptions-middle-school-2026|मिल्स और मॉरिसन]] ने जनरेटिव AI को एक सर्वज्ञ तहखाना और सबसे भरोसेमंद स्रोत लौटाने वाली वेब खोज — दोनों रूपों में वर्णित सुना। उन्हीं छात्रों में विपरीत विश्वास भी था कि उपकरण अपने उपयोगकर्ता से अधिक स्मार्ट नहीं हो सकता, और सीमाओं के बारे में सीधे पूछे जाने पर लगभग किसी ने मनगढ़ंत जानकारी का नाम नहीं लिया। गलतफहमी-सूचियों के मौजूदा विवरण बड़े भाग में उच्च शिक्षा से लिए गए हैं। माध्यमिक-विद्यालय संस्करण मशीन का एक पुनर्प्राप्ति-मॉडल जोड़ता है, जिससे भ्रम-संबंधी चेतावनी को कोई आधार नहीं मिलता।
 
 ## संस्थागत और सार्वजनिक AI मिथक
 
@@ -94,6 +96,8 @@ AI गलतफहमियाँ केवल शिक्षार्थिय
 ## गलतफहमियों का संशोधन
 
 संशोधन एक बार का खुलासा नहीं, बल्कि एक निरंतर [[ai-literacy|AI साक्षरता]] प्रक्रिया है जो [[metacognition|मेटाकॉग्निशन]] और [[self-regulated-learning|स्व-नियंत्रित अधिगम]] विकसित करती है: छात्रों (और उनके आस-पास के वयस्कों) की मदद करना कि वे अपनी निर्भरता पर नज़र रखें, कब भरोसा करना और कब मॉडल से प्रश्न करना है यह अनुमानित करें, और अपने [[cognitive-offloading|संज्ञानात्मक काम]] को दरकिनार करने की लागत देखें। क्योंकि गलतफहमियाँ प्रतिरोधी हैं, इन्हें सबसे अच्छी तरह प्रमाण से सीधे सामना कराकर संबोधित किया जाता है — जिसमें वह निष्कर्ष भी शामिल है कि छात्र अक्सर AI दुरुपयोग की सीखने की हानि को *बोध नहीं करते*।
+
+आमना-सामना हटाव नहीं है। साठ मिनट की एक कार्यशाला, जिसके तकनीकी भाग ने प्री-ट्रेनिंग, फ़ाइन-ट्यूनिंग और रीइन्फ़ोर्समेंट लर्निंग को समझाया, पुनर्प्राप्ति-विश्वास को वहीं छोड़ गई जहाँ उसे पाया था: 35% उत्तरदाताओं ने फिर भी कहा कि ChatGPT इंटरनेट खोजता है, पहले के 36% के मुकाबले, और सत्र के दौरान 36 में से 53% ने मान लिया था कि मॉडल बिना मानव भागीदारी के इंटरनेट सामग्री पर प्रशिक्षित है। वही भ्रांति बची रही जिसे हटाने के लिए यह खंड बना था, और यही तर्क है कि निर्देश के दोनों ओर विशिष्ट विश्वास को मापा जाए, बजाय यह अनुमान लगाने कि सही व्याख्या पहुँच गई ([[archambault-chatgpt-workshop-ai-literacy-2025|आर्कमबॉल्ट एट अल., 2025]])।
 
 **खंडन-पाठ एक मुख्य संशोधन तकनीक है।** क्योंकि गलतफहमियाँ सक्रिय रूप से धारण और प्रतिरोधी होती हैं, सबसे सीधा प्रमाण-आधारित रणनीति [[refutation-text|खंडन-पाठ]] है — एक शिक्षण-पाठ जो गलतफहमी का उल्लेख करता है, उसे स्पष्ट रूप से खंडित करता है, और सही धारणा प्रस्तुत करता है। यह वही तकनीक-परिवार है जिसका उपयोग [[learning-theories|अध्ययन विज्ञान]] में अध्ययन क्षेत्रीय गलतफहमियों को संशोधित करने के लिए किया जाता है, जो यहाँ छात्रों के AI के बारे में विश्वासों पर लागू होती है। ज्ञान आधार का [[refutation-text|खंडन पाठ]] अवधारणा पृष्ठ संक्षेप में बताता है कि यह [[ai-education|शिक्षा में AI]] में तीन पूरक तरीकों से कैसे खेलता है:
 

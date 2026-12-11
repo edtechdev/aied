@@ -8,7 +8,8 @@ pedagogy: [active-learning, collaborative-learning, experiential-learning, learn
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-11T00:06:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -120,4 +121,4 @@ Ujenzi wa maarifa pia unaunda jinsi ujuzi wa AI unavyofundishwa. Ikiwa maarifa h
 
 - **"Unaweza kubaini ufundishaji wa kiujenzi kutokana na maswali yanayoulizwa."** Kigawanya cha DeBERTa **kiliainisha maswali ya uhamishaji wa maarifa ya ukweli kwa usahihi wa 96.67% lakini maswali ya mwezeshaji kwa 78.79% tu**, na **kila mfano ulichanganya majukumu mawili ya ngazi ya juu**. Dhana inayojalisha zaidi ni ile ambayo utambuzi wa kiotomatiki unashughulikia vibaya zaidi.
 - **"Sifa za uso za somo hufichua mbinu zake za kufundisha."** Kushindwa kwa kigawanya si maelezo ya kiufundi ya utekelezaji. Majukumu ya mwezeshaji na ya kiujenzi ni kesi ngumu hasa kwa sababu hufafanuliwa na kile mwalimu anachofanya na ufikiri wa mwanafunzi, na uhusiano huo hauwezi kupatikana tena kutoka kwa maandishi ya swali peke yake.
-- **"Ujenzi unamaanisha mwalimu haelezi."** Nadharia inaweka kujifunza katika ujenzi wa mwanafunzi kutoka kwa uzoefu, ambao unapatana na mafundisho ya moja kwa moja. Kuichukulia kama katazo la kueleza kunasoma vibaya nadharia na ushahidi kuhusu mifano iliyofanyiwa kazi.
+- **"Ujenzi unamaanisha mwalimu haelezi."** Nadharia inaweka kujifunza katika ujenzi wa mwanafunzi kutoka kwa uzoefu, ambao unapatana na mafundisho ya moja kwa moja. Kuichukulia kama katazo la kueleza kunasoma vibaya nadharia na ushahidi kuhusu [[worked-examples|mifano iliyofanyiwa kazi]].

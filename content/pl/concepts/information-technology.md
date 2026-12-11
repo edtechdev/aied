@@ -12,7 +12,7 @@ institutions: [governance]
 connected_concepts: [cs-education, stem-education, business-education, vocational-education, higher-ed, professional-training, ai-literacy, academic-integrity, governance, cognitive-offloading, equity-in-ai-education]
 connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, genai-expertise-pathways-sysadmin, institutional-ai-policy-health-informatics-2026, lee-learner-question-types-ai-education-2026, student-mental-models-genai, student-regulatory-awareness-genai]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:17:13-05:00"
-updated: "2026-12-01T21:17:13-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -53,7 +53,7 @@ To, co w tej dziedzinie jest specyficzne dla SI, to fakt, że ta sama technologi
 ## Ocena i strona uczącego się w korzystaniu z SI w IT
 
 - **Pytania uczących się jako sygnały diagnostyczne.** Lee, Atif i Kang sklasyfikowali 434 autentyczne zapytania studentów z 12 kursów IT na trzy role dydaktyczne w duchu [[constructivist|konstruktywizmu]] — przekazującego wiedzę, facylitatora i współuczącego się — osiągając konsensus w etykietowaniu z [[human-in-the-loop-ai|człowiekiem w pętli]] (kappa Fleissa 0.60 rosnąca do 0.83) i rozszerzając zbiór do 582 zbalansowanych pytań ([[lee-learner-question-types-ai-education-2026|Lee i wsp., 2026]]). Wyniki dla poszczególnych klas były nierówne: DeBERTa osiągnęła 86.36% dokładności i 96.67% precyzji na pytaniach faktograficznych, precyzja facylitatora spadła do 78.79%, a dostrojony BERT wykazał 92.00% czułości, ale tylko 74.19% precyzji na pozycjach współuczącego się. Błędy wynikały z podobieństwa pojęciowego między rolami, niejednoznacznej intencji uczącego się i fraz dziedzinowych odczytanych jako głębia poznawcza; autorzy ostrzegają, że augmentacja mogła wprowadzić skróty leksykalne, a próba 11 studentów z jednej dziedziny IT nie może jeszcze uogólniać na inne dziedziny.
-- **Szerokie, ale płytkie modele mentalne.** Z 64 użytecznych map pojęć narysowanych przez 86 studentów studiów pierwszego stopnia na obowiązkowym kursie etyki technologii wyłoniło się pięć kategorii modeli mentalnych: oparte na procesie technicznym, oparte na narzędziu edukacyjnym, przejściowe, świadome konsekwencji i zintegrowane ([[student-mental-models-genai|Ganguly i wsp., 2026]]). Każda mapa pokazywała wiedzę deklaratywną, 25 pokazało proceduralną, 17 warunkową, a tylko 9 zintegrowało wszystkie trzy. Klastry techniczne i społeczno-regulacyjne leżały daleko od siebie, co autorzy odczytują jako osobne rozwijanie się [[ai-literacy|kompetencji w zakresie SI]] i świadomości [[ethics|etycznej]]; wytyczne skoncentrowane na uczciwości akademickiej, argumentują, dotyczą tylko jednego wymiaru tego, jak studenci pojmują to narzędzie.
+- **Szerokie, ale płytkie modele mentalne.** Z 64 użytecznych map pojęć narysowanych przez 86 [[undergraduate-education|studentów studiów pierwszego stopnia]] na obowiązkowym kursie etyki technologii wyłoniło się pięć kategorii modeli mentalnych: oparte na procesie technicznym, oparte na narzędziu edukacyjnym, przejściowe, świadome konsekwencji i zintegrowane ([[student-mental-models-genai|Ganguly i wsp., 2026]]). Każda mapa pokazywała wiedzę deklaratywną, 25 pokazało proceduralną, 17 warunkową, a tylko 9 zintegrowało wszystkie trzy. Klastry techniczne i społeczno-regulacyjne leżały daleko od siebie, co autorzy odczytują jako osobne rozwijanie się [[ai-literacy|kompetencji w zakresie SI]] i świadomości [[ethics|etycznej]]; wytyczne skoncentrowane na uczciwości akademickiej, argumentują, dotyczą tylko jednego wymiaru tego, jak studenci pojmują to narzędzie.
 - **Zasady znane, zgodność niepewna.** Badanie ankietowe 151 studentów studiów pierwszego stopnia na kierunkach Systemy Informacyjne w Biznesie i E-administracja wykazało, że większość studentów aktywnie korzysta z generatywnej SI, ale ponad połowa nie jest pewna, czy ich użycie jest zgodne z regulacjami instytucji, przy jedynie słabych do umiarkowanych związkach między świadomością [[regulation|regulacyjną]] a faktycznym zachowaniem oraz przy poleganiu głównie na narzędziach dostępnych prywatnie, a nie instytucjonalnie ([[student-regulatory-awareness-genai|Bischof i wsp., 2026]]). Znajomość zasad nie przewidywała silnie tego, co studenci robili.
 
 ## Polityka instytucjonalna i luka w zarządzaniu

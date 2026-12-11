@@ -10,7 +10,7 @@ audience: [learners, instructors]
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:36:23-05:00"
-updated: "2026-12-01T23:36:23-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -74,7 +74,7 @@ updated: "2026-12-01T23:36:23-05:00"
 
 ## GenAI ในฐานะการเสริมต่อภายในผลป้อนกลับจากเพื่อนและการประเมินแบบกลุ่ม
 
-การทดสอบที่เข้มงวดที่สุดว่าการออกแบบสำคัญเพียงใดคือการทดลองแบบสุ่มระดับกลุ่มหลายพื้นที่ [[genai-feedback-design-multisite-experiment|Ateş (2026)]] สุ่ม 48 กลุ่มเรียนใน 4 มหาวิทยาลัย — นักศึกษาปริญญาตรีปีหนึ่ง 1,176 คนใน[[biology-education|ชีววิทยา]] [[chemistry-education|เคมี]] และ[[physics-education|ฟิสิกส์]] — เข้าสู่สี่เงื่อนไขสำหรับการโต้แย้งเชิงวิทยาศาสตร์: ผลป้อนกลับจากเพื่อนเท่านั้น ผลป้อนกลับจาก GenAI โดยตรง ผลป้อนกลับจาก GenAI เชิงไตร่ตรอง (ประเมินตนเองแล้วจึงให้เอไอวิจารณ์) และแบบผสมของการประเมินตนเอง → ผลป้อนกลับจากเพื่อน → การวิจารณ์จาก GenAI GenAI โดยตรงชนะผลป้อนกลับจากเพื่อนในคุณภาพการโต้แย้งทันที แต่แสดง[[transfer-of-learning|การถ่ายโอน]]ที่อ่อนกว่า การออกแบบเชิงไตร่ตรองและแบบผสมสร้างการนำผลป้อนกลับไปใช้และการเรียนรู้แบบกำกับตนเองที่แข็งแรงกว่า แบบผสมแสดงข้อได้เปรียบชัดเจนที่สุดในการเรียนรู้เชิงแนวคิด และทั้งสองแบบทำได้ดีกว่า GenAI โดยตรงในการถ่ายโอนแบบไม่มีเอไอเมื่อเวลาผ่านไป ผู้เขียนสรุปว่าคุณค่าของ GenAI ขึ้นอยู่กับการเข้าถึงน้อยกว่าว่าสภาพแวดล้อมรักษาความเป็นผู้กระทำและความเป็นเจ้าของของผู้เรียนไว้ระหว่างการแก้ไขหรือไม่
+การทดสอบที่เข้มงวดที่สุดว่าการออกแบบสำคัญเพียงใดคือการทดลองแบบสุ่มระดับกลุ่มหลายพื้นที่ [[genai-feedback-design-multisite-experiment|Ateş (2026)]] สุ่ม 48 กลุ่มเรียนใน 4 มหาวิทยาลัย — [[undergraduate-education|นักศึกษาปริญญาตรีปีหนึ่ง]] 1,176 คนใน[[biology-education|ชีววิทยา]] [[chemistry-education|เคมี]] และ[[physics-education|ฟิสิกส์]] — เข้าสู่สี่เงื่อนไขสำหรับการโต้แย้งเชิงวิทยาศาสตร์: ผลป้อนกลับจากเพื่อนเท่านั้น ผลป้อนกลับจาก GenAI โดยตรง ผลป้อนกลับจาก GenAI เชิงไตร่ตรอง (ประเมินตนเองแล้วจึงให้เอไอวิจารณ์) และแบบผสมของการประเมินตนเอง → ผลป้อนกลับจากเพื่อน → การวิจารณ์จาก GenAI GenAI โดยตรงชนะผลป้อนกลับจากเพื่อนในคุณภาพการโต้แย้งทันที แต่แสดง[[transfer-of-learning|การถ่ายโอน]]ที่อ่อนกว่า การออกแบบเชิงไตร่ตรองและแบบผสมสร้างการนำผลป้อนกลับไปใช้และการเรียนรู้แบบกำกับตนเองที่แข็งแรงกว่า แบบผสมแสดงข้อได้เปรียบชัดเจนที่สุดในการเรียนรู้เชิงแนวคิด และทั้งสองแบบทำได้ดีกว่า GenAI โดยตรงในการถ่ายโอนแบบไม่มีเอไอเมื่อเวลาผ่านไป ผู้เขียนสรุปว่าคุณค่าของ GenAI ขึ้นอยู่กับการเข้าถึงน้อยกว่าว่าสภาพแวดล้อมรักษาความเป็นผู้กระทำและความเป็นเจ้าของของผู้เรียนไว้ระหว่างการแก้ไขหรือไม่
 
 การลำดับผลป้อนกลับจากเอไอก่อนการอภิปรายกับเพื่อน แทนที่จะทำหลังจากนั้น ยังยกระดับผลลัพธ์ด้วย: เมื่อเทียบกับผลป้อนกลับจากเพื่อนเท่านั้น นักศึกษา EFL ชาวจีน 122 คนที่ได้รับผลป้อนกลับแบบบูรณาการเอไอร่วมกับเพื่อนรายงานความมีส่วนร่วมทางอารมณ์ พฤติกรรม และความคิดที่สูงกว่า (partial η² = 0.29, 0.28, 0.32) และทำได้ดีกว่าในทั้งสี่มิติของการเขียน IELTS โดยมากที่สุดในด้านการทำภารกิจให้สำเร็จ (d = 1.41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]])
 

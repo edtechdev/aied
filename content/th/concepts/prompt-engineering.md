@@ -1,7 +1,7 @@
 ---
 title: การออกแบบพรอมป์ต์ (Prompt Engineering)
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
-connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-01T23:59:55-05:00"
+updated: "2026-12-10T22:43:17-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -47,7 +47,7 @@ updated: "2026-12-01T23:59:55-05:00"
 
 - **ความลึกช่วยผลิตภัณฑ์ ไม่ใช่การคงอยู่ในความจำ** ในนักศึกษาระดับบัณฑิตศึกษา 22 คน สัดส่วนของพรอมป์ต์ที่แสวงหาคำอธิบาย ("ทำไม/อย่างไร/อธิบาย") ทำนายคุณภาพภาระงานที่ให้คะแนนอย่างอิสระ (β = 6.27) เหนือกว่าความรู้พื้นฐานและปริมาณพรอมป์ต์ แต่กลับไม่มีความสัมพันธ์กับการระลึกได้ทันที ([[llm-interaction-depth-task-quality-recall-2026|Tsiligkiris (2026)]])
 
-- **สมรรถนะคือตัวแปรที่แบ่งชั้น และมันฝึกได้** ในการสำรวจนักศึกษาระดับปริญญาตรีชาวจีน 380 คน สมรรถนะการออกแบบพรอมป์ต์สัมพันธ์อย่างแรงกับผลสัมฤทธิ์ทางการเรียนที่รับรู้ (r = .793) แต่สัมพันธ์อย่างอ่อนกับความไม่เป็นธรรมทางการศึกษาที่รับรู้ (r = −.131) และทุนดิจิทัลของครอบครัวส่งผ่านสมรรถนะเป็นหลักมากกว่าทำงานเคียงข้างมัน การทดลองแบบภายในบุคคลต่อมาแสดงให้เห็นว่าโครงห้าองค์ประกอบ — บทบาท เป้าหมาย อินพุต กระบวนการ ผลลัพธ์ — ยกคุณภาพผลลัพธ์ที่ได้คะแนนจาก 3.318 เป็น 4.603 ครอบคลุมสี่ตระกูลแบบจำลอง การอ่านเชิงความเท่าเทียมสำคัญกว่าขนาดอิทธิพล: หากผลประโยชน์วิ่งผ่านทักษะ ใครได้รับ instruction เรื่องการพรอมป์ต์จึงเป็นการตัดสินใจเชิงการกระจาย ([[li-who-benefits-llms-prompt-engineering-equity-2026|Li และคณะ, 2026]])
+- **สมรรถนะคือตัวแปรที่แบ่งชั้น และมันฝึกได้** ในการสำรวจ[[undergraduate-education|นักศึกษาระดับปริญญาตรี]]ชาวจีน 380 คน สมรรถนะการออกแบบพรอมป์ต์สัมพันธ์อย่างแรงกับผลสัมฤทธิ์ทางการเรียนที่รับรู้ (r = .793) แต่สัมพันธ์อย่างอ่อนกับความไม่เป็นธรรมทางการศึกษาที่รับรู้ (r = −.131) และทุนดิจิทัลของครอบครัวส่งผ่านสมรรถนะเป็นหลักมากกว่าทำงานเคียงข้างมัน การทดลองแบบภายในบุคคลต่อมาแสดงให้เห็นว่าโครงห้าองค์ประกอบ — บทบาท เป้าหมาย อินพุต กระบวนการ ผลลัพธ์ — ยกคุณภาพผลลัพธ์ที่ได้คะแนนจาก 3.318 เป็น 4.603 ครอบคลุมสี่ตระกูลแบบจำลอง การอ่านเชิงความเท่าเทียมสำคัญกว่าขนาดอิทธิพล: หากผลประโยชน์วิ่งผ่านทักษะ ใครได้รับ instruction เรื่องการพรอมป์ต์จึงเป็นการตัดสินใจเชิงการกระจาย ([[li-who-benefits-llms-prompt-engineering-equity-2026|Li และคณะ, 2026]])
 
 - **การรู้คิดในการพรอมป์ต์ตามสาขาวิชา ไม่ใช่ตามตัวผู้เรียน** [[student-ai-conversations-cognitive-engagement-2026|Chang และ Li (2026)]] จำแนกพรอมป์ต์ 60,087 รายการจาก 116 รายวิชา และพบว่าโปรไฟล์ระดับบลูมแตกต่างกันตามสาขา — สาย STEM เน้นระดับ Apply (20.8%) สังคมศาสตร์เน้นระดับ Create (33.8%) — โดยความแปรปรวนระดับรายวิชามากกว่าความแปรปรวนระดับผู้เรียน
 - **การพรอมป์ต์ในฐานะความรอบรู้:** งานวิจัย[[tracing-genai-literacy-interaction-patterns|การติดตามความรอบรู้ GenAI]]และ[[aaai2026-prompting-literacy-k12|ความรอบรู้ในการพรอมป์ต์ระดับ K-12]]วางกรอบการพรอมป์ต์เป็นองค์ประกอบแกนของ[[ai-literacy|การรู้เท่าทันเอไอ]]
@@ -91,6 +91,8 @@ updated: "2026-12-01T23:59:55-05:00"
 - **อัตลักษณ์ของแบบจำลอง ไม่ใช่ถ้อยคำในพรอมป์ต์ เป็นตัวขับความสอดคล้องระหว่าง LLM กับการเข้ารหัสของมนุษย์** ใน[[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith และคณะ (2026)]]ซึ่งควบคุมการแยกส่วน ประเภทพรอมป์ต์ไม่มีนัยสำคัญ (F = 1.77, p = 0.136, partial η² = .03) ขณะที่ปัจจัยแบบจำลองมี partial η² = .19 การเพิ่มคำนิยามหรือคำสั่งละเอียดบั่นทอนการตรวจจับรายการด้วยซ้ำ ขณะที่ลดข้อผิดพลาดในการตัดสินคำนิยามที่ถูกต้อง และราคาไม่ตามคุณภาพ: Gemini 2.5 Pro ราคา \$178.13 แต่ได้ผลด้อยกว่า GPT-4.1 Full ที่ราคา \$56.77
 - **ฉีดชื่อทฤษฎี ไม่ใช่ตัวบทเต็ม** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano และคณะ (2026)]]แสดงว่าการพรอมป์ต์ด้วยชื่อทฤษฎีชนะการป้อนบทความทั้งฉบับในด้านประโยชน์ใช้สอย (4.40 เทียบกับ 3.20) และความเป็นรูปธรรม (3.80 เทียบกับ 2.40) ขณะที่ตัวบทเต็มชนะเพียงด้านความสอดคล้องเชิงทฤษฎี (4.60 เทียบกับ 3.60)
 - ตัวอย่างที่ผ่านการตรวจสอบสี่ชิ้นยกความสามารถในการคอมไพล์ของตัวลวง Parsons ที่สร้างขึ้นจาก 0.5787 เป็น 0.6417 เพิ่มขึ้นสัมพัทธ์ 10.91% ขณะที่ความแตกต่างเพิ่มขึ้นสำหรับตัวลวงเชิงตรรกะ (30.4% เป็น 34.2%) แต่ไม่ใช่ตัวลวงเชิงวิธีการ (22.1% เป็น 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]])
+
+การพรอมป์ต์ดูแตกต่างออกไปเมื่อภารกิจคือการแก้จุดบกพร่อง ในกลุ่มครูวิทยาการคอมพิวเตอร์ในอนาคตที่ทำงานกับโจทย์การเขียนโปรแกรมด้วย ChatGPT [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov และคณะ]] พบแนวปฏิบัติการพรอมป์ต์ที่แตกต่างกันตั้งแต่การวางข้อความข้อผิดพลาดลงไป ไปจนถึงการระบุเคสที่ล้มเหลว พฤติกรรมที่คาดหวัง และสิ่งที่ได้ลองทำไปแล้ว และนักศึกษาที่อธิบายกลยุทธ์การแก้จุดบกพร่องได้ก็รายงานรูปแบบผลการปฏิบัติที่แข็งแรงกว่าด้วย คำอธิบายของพวกเขาเกี่ยวกับความหมายของการพรอมป์ต์ที่ดีพัฒนากว่าการปฏิบัติจริง ซึ่งเป็นช่องว่างที่รายวิชาระเบียบวิธีควรเล็ง: พรอมป์ต์ที่มีประโยชน์คือสมมติฐานเกี่ยวกับข้อบกพร่อง ไม่ใช่คำขอคำตอบ
 
 ## ความเชื่อมโยงกับแนวคิดที่กว้างขึ้น
 

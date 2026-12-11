@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই: গ্রন্থাগার"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-10T20:57:40-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -17,7 +17,7 @@ contributors: [editor]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
 translation_of: concepts/libraries
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -66,6 +66,8 @@ ai_assist:
 জরিপ-কাজে কর্মী সামর্থ্যই বারবার সীমাবদ্ধতা হিসেবে আবির্ভূত হয়: 38টি নাইজেরীয় প্রতিষ্ঠানের 412 জন শিক্ষায়তনিক গ্রন্থাগারিককে তথ্য সাক্ষরতা ও এআই নির্দেশনায় তাদের [[student-engagement|শিক্ষার্থী-সংযোগ]] কৌশলের জন্য অধ্যয়ন করা হয়েছে, এবং পর্যালোচনাগুলিতে কর্মী উন্নয়ন বারবার সেই হস্তক্ষেপ হিসেবে ফিরে আসে যা গ্রন্থাগাররা চায় ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]])। কারিগরি প্রশ্ন হলো কর্মীদের প্রশিক্ষণ দেওয়া কি না, তা নয়; প্রশ্ন হলো প্রশিক্ষণটি কোনো এমন পরিষেবার সঙ্গে যুক্ত কি না যেটি গ্রন্থাগার পরিচালনা করার সিদ্ধান্ত নিয়েছে।
 
 কর্মীবলই সেই জায়গা যেখানে পর্যালোচনাগুলো স্থানচ্যুতি-বিবরণের সঙ্গে একমত নয়। [[kolawole-ai-library-employment-competencies-review-2026|Kolawole and Osuagwu (2026)]] একটি PRISMA অনুসন্ধান চালিয়ে 1,684টি রেকর্ডকে 42টি গবেষণায় সংকুচিত করেন এবং প্রতিস্থাপনের বদলে ভূমিকার রূপান্তর পান: নিবেদিত এআই গ্রন্থাগারিক পদ, রেফারেন্স, নির্দেশনা, মেটাডেটা ও ব্যবস্থাপনা কাজে শোষিত এআই দায়িত্ব, এবং এআই ও [[statistics-and-data-science-education|ডেটা সাক্ষরতা]] এবং যন্ত্রের আউটপুটের [[critical-thinking|সমালোচনামূলক মূল্যায়ন]]-নেতৃত্বাধীন পাঁচটি পুনরাবৃত্ত দক্ষতা-গুচ্ছ। তাদের প্রশিক্ষণ-সংক্রান্ত ফলাফলটিই ব্যবহারিক — সাহিত্য [[professional-training|পুনর্দক্ষতা]] প্রত্যাশা করে, অথচ তার জন্য সামান্য সুসংগঠিত সমর্থনের কথা প্রতিবেদন করে।
+
+সেই সাহিত্য পুনর্দক্ষতাকে উপলব্ধ বা অনুপস্থিত হিসেবে গণনা করে; একটি একক-প্রতিষ্ঠানের ভাষ্য জিজ্ঞাসা করে তার ভেতরে কে আছে। Murph যুক্তি দেন যে গ্রন্থাগার কর্মীদের জন্য কর্মসূচি মানে প্রশাসক ও [[librarians|গ্রন্থাগারিকেরা]], অথচ সহায়ক কর্মী ও ওয়ার্ক-স্টাডি শিক্ষার্থী-কর্মচারীরা, যারা এখন সরঞ্জামগুলি যে কাজে পৌঁছায় তার অনেকটাই সামলায়, বাইরে পড়ে থাকে — এমন শিক্ষার্থী যারা সংশোধিত 1938 ফেয়ার লেবার স্ট্যান্ডার্ডস অ্যাক্টের অধীনে কর্মচারী এবং যাদের নিম্ন-মজুরির ঘণ্টার উপর গ্রন্থাগার নির্ভর করে। যে তত্ত্বাবধায়করা সবচেয়ে কম অস্বীকার করতে পারা মানুষদের একটি এআই সরঞ্জাম চেষ্টা করতে বলেন, তাঁরা গ্রহণকে সবচেয়ে কম মর্যাদার মানুষের উপর একটি পরীক্ষামূলক চালায় পরিণত করেন, যা প্রশিক্ষণ-ফাঁককে ঘণ্টার প্রশ্ন হওয়ার আগেই কে কর্মী হিসেবে গণ্য হয় তার প্রশ্ন করে তোলে ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]])।
 
 ## সার্বজনীন প্রবেশাধিকার একটি এআই প্রশ্ন হিসেবে
 

@@ -9,9 +9,9 @@ assessment: [automated-assessment]
 ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/explainable-ai"
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -101,6 +101,8 @@ Kainth (2026) berargumen bahwa apakah sebuah keputusan dapat dipersoalkan sudah 
 **Apa yang dikatakan model tentang yang digunakannya bergantung pada keluarga model sama besarnya dengan pada data.** Pada tujuh model dalam satu kohort, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]] menemukan pendekatan simbolik bersandar pada faktor kognitif dan [[motivation|motivasional]], model sub-simbolik pada aspek kognitif, pengetahuan yang dipelajari dan gender, dan keduanya sebagian besar mengabaikan faktor metakognitif, sementara model neural-simbolik menggunakan perangkat yang lebih terintegrasi. Siswa yang sama dan indikator yang sama menghasilkan paparan berbeda tentang apa yang penting, sehingga keselarasan dengan [[learning-theories|teori pembelajaran]] menjadi klaim tentang atribusi alih-alih tentang akurasi.
 
 Metrik yang dipakai untuk mensertifikasi kualitas penjelasan tidak mengukur kesesuaiannya. Dalam sebuah studi prateregistrasi atas 166 peserta yang membandingkan tiga metode saliensi (LIME, Grad-CAM, Guided Backpropagation), peringkat kepuasan dan kepercayaan rata di seluruh kondisi, satu ukuran tugas memihak Grad-CAM, dan metrik kejujuran matematis memihak Guided Backpropagation — tiga keluarga bukti yang menunjuk pada tiga metode berbeda ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Sebagian hubungan metrik–kinerja berjalan dalam arah yang berlawanan dengan apa yang seharusnya disertifikasi metrik itu. Skor kejujuran adalah bukti tentang model, bukan tentang apakah pengguna dapat bertindak berdasarkan penjelasan.
+
+Sebuah sistem rekomendasi dapat membawa penjelasan dan tetap gagal memenuhi klaim yang hendak didukungnya: pada log Moodle satu mata kuliah, penjelasan berbasis jalur dan kontrafaktual menjaga kualitas peringkat tetap tinggi sementara bias popularitas tingkat katalog tetap bertahan setelah pelatihan keadilan dan pemeringkatan ulang keberagaman, dan stabilitas kontrafaktualnya hanya bertahan sedang ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Menyebut fitur di balik sebuah rekomendasi tidak mengatakan apa pun tentang apakah kumpulan yang menjadi asalnya adil.
 
 ## Mengajarkan keterjelasan sebagai praktik akuntabilitas
 

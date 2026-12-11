@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:21:06-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -67,6 +67,8 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 メディア・リテラシーの創設期の問いは、目的を持った作り手の存在を前提としていた。ディープフェイク、音声クローン、自動化されたボットは、その前提を三つの点で崩す。すなわち、制作物に人間の作者が存在しないかもしれず、受け手が合成された存在かもしれず、そして意図が誰かによる説得ではなくエンゲージメントの最適化であるかもしれない、ということである。
 
+第四の断絶はもっと静かである。すなわち、枠の中にいる人物が誰の選択でもないかもしれない、ということだ。ある大学院のメディア・ゼミで、一般的な講義の依頼に対して性別を除いたプロンプトが、スーツを着た白人男性教授を返し、メディア研究を行う学者を求めるプロンプトはアジア系の男性を返した。トピックを名指しすると悪化した。「フェミニズムについて」を加えると、学者は消え、画像はスローガンのポスターになった。したがってメディア・リテラシーには、来歴と並んで表象の対象がある。なぜなら、印のないプロンプトは訓練分布から埋められ、消去は拒否ではなくもっともらしい画像として届くからであり、そうした既定値を読むことは[[ai-literacy|AIリテラシー]]の内側に置かれる（[[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]）。
+
 **パーソナライズされた論証こそが、現在の説得に関する脅威モデルである。** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]]は、米国の成人900人を、人間またはGPT-4との10分間のオンライン討論に無作為に割り当て、ありふれた6項目の人口統計情報を与える条件と与えない条件を設けた。パーソナライズされていないGPT-4は人間の討論相手と統計的に区別がつかなかったが、パーソナライズされたGPT-4は討論後に同意するオッズを81.2%高め、64.4%の割合でより説得的であった。参加者は約4回の討論のうち3回で相手がAIであることを見抜いたが、相手がAIだと信じたときほど意見が大きく動いたため、情報源の検出は免疫化としては機能しなかった。この操作は文章の上では見えなかった。文体の指標は条件間でほとんど差がなく、優位性はどのように書かれたかではなく、どの論拠が選ばれたかにあった。
 
 カリキュラムに関する証拠は、学校が追いついていないことを示唆している。専門家へのインタビューは、決定的な制約となっているのは生徒の抵抗ではなく[[teacher-education|教員研修]]であると述べ、評価をツールの訓練ではなく倫理的かつ参与的な実践として扱う[[critical-pedagogy|批判的教育学]]の枠組みを主張している。公共サービス・メディアのために委託作成された報告書は、40を超える枠組みを検討し35人の専門家にインタビューしたにもかかわらず、14–19歳向けの提供内容が機能的なAIスキルに偏り、批判的評価から遠ざかっていることを見いだした([[ai-literacies-young-adults-2025|AIリテラシー報告書、2025]])。
@@ -93,7 +95,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 カリキュラム設計者は、制作をコース内に置いておくことができる。ここで検討した研究において批判を具体的なものにしたのはメディアを作ることであって、AIによる生成がそれを支えるのは、ツールが自分たちの代わりに下した選択を学生が検討する場合に限られる。
 
-構成概念を態度ではなく遂行として採点すると、弱点が見えるようになる。タイの学部生28名を対象とした8週間のCode Craftの試行では、3段階[[rubrics|ルーブリック]]上のデジタルリテラシーは1.51から2.82へ上昇したが、情報の管理は平均1.92、情報の創造は2.05であり、他者とのコミュニケーションおよび協働の2.36を下回った（[[koraneekij-codecraft-computational-thinking-2026|Koraneekij and Khlaisang, 2026]]）。最も低い得点は構成概念のうち生産する側に位置しており、検索と評価で止まってしまうコースはそこに到達しない。
+構成概念を態度ではなく遂行として採点すると、弱点が見えるようになる。タイの[[undergraduate-education|学部生]]28名を対象とした8週間のCode Craftの試行では、3段階[[rubrics|ルーブリック]]上のデジタルリテラシーは1.51から2.82へ上昇したが、情報の管理は平均1.92、情報の創造は2.05であり、他者とのコミュニケーションおよび協働の2.36を下回った（[[koraneekij-codecraft-computational-thinking-2026|Koraneekij and Khlaisang, 2026]]）。最も低い得点は構成概念のうち生産する側に位置しており、検索と評価で止まってしまうコースはそこに到達しない。
 
 プログラム責任者は、図書館員やメディア専門家をワークフローの内部に配置することができる。この文献群で最も強い教育上の成果は、人による相談が事後に提供されるのではなく、あらかじめ組み込まれた設計から得られている。
 
@@ -101,7 +103,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 ## エビデンスの限界
 
-ここでの研究のほとんどは小規模か[[self-report-measures|自己報告]]、あるいはその両方です。一つの調査の学生236人、一つの介入の子ども36人、自己評定した図書館員412人。計量書誌学的な可視性は実践ではなく、計量書誌学の著者たち自身がそう明言しています。コーパスの中で、統合された情報・メディアリテラシーのカリキュラムを評価した研究はなく、実践の文献が勧める検出器やファクトチェックの道具は、これらの資料ではほとんど測定されていません。AIによる検証が成果を改善するという主張は、誰かが対照群と比較して検証するまでは、設計上の仮説として扱うべきです。
+ここでの研究のほとんどは小規模か[[self-report-measures|自己報告]]、あるいはその両方です。一つの調査の学生236人、一つの介入の子ども36人、自己評定した図書館員412人。計量書誌学的な可視性は実践ではなく、計量書誌学の著者たち自身がそう明言しています。コーパスの中で、統合された情報・メディアリテラシーのカリキュラムを評価した研究はなく、実践の文献が勧める検出器やファクトチェックの道具は、これらの資料ではほとんど測定されていません。AIによる検証が成果を改善するという主張は、誰かが対照群と比較して検証するまでは、設計上の仮説として扱うべきです。 隣接する権力と抵抗の系統は、[[critical-ai-literacy|批判的AIリテラシー]]で展開されています。
 
 ## よくある誤解
 

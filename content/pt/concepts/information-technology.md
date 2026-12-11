@@ -1,7 +1,7 @@
 ---
 title: "Educação em Tecnologia da Informação"
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ O que é distintivo sobre a IA neste campo é que a mesma tecnologia é tanto o 
 ## Avaliação e o lado do aprendiz no uso de IA em TI
 
 - **Questões dos aprendizes como sinais diagnósticos.** Lee, Atif e Kang classificaram 434 consultas autênticas de estudantes de 12 cursos de TI em três papéis instrucionais [[constructivist|construtivistas]] — transmissor de conhecimento, facilitador e co-aprendiz —, alcançando rotulagem por consenso com revisão [[human-in-the-loop-ai|humano no laço]] (kappa de Fleiss 0,60 subindo para 0,83) e ampliando o corpus para 582 questões balanceadas ([[lee-learner-question-types-ai-education-2026|Lee, 2026]]). Os resultados por classe foram desiguais: o DeBERTa marcou 86,36% de acurácia e 96,67% de precisão em questões factuais, a precisão do facilitador escorregou para 78,79%, e um BERT ajustado mostrou 92,00% de recall, mas apenas 74,19% de precisão em itens de co-aprendiz. Os erros vieram da similaridade conceitual entre papéis, da intenção ambígua do aprendiz e de formulações de domínio lidas equivocadamente como profundidade cognitiva; os autores advertem que a ampliação pode ter introduzido atalhos lexicais, e o corpus de 11 estudantes, apenas de TI, ainda não pode generalizar para outros campos.
-- **Modelos mentais amplos, mas rasos.** De 64 mapas conceituais utilizáveis desenhados por 86 graduandos em um curso obrigatório de ética em tecnologia, cinco categorias de modelo mental emergiram: baseada em processo técnico, baseada em ferramenta educacional, transicional, ciente de consequências e integrada ([[student-mental-models-genai|Ganguly, 2026]]). Todo mapa mostrou conhecimento declarativo, 25 mostraram procedimental, 17 condicional, e apenas 9 integraram todos os três. Os clusters técnico e sociorregulatório ficaram muito distantes, o que os autores leem como [[ai-literacy|letramento em IA]] e consciência [[ethics|ética]] se desenvolvendo separadamente; diretrizes centradas em integridade, eles argumentam, abordam apenas uma dimensão de como os estudantes conceitualizam a ferramenta.
+- **Modelos mentais amplos, mas rasos.** De 64 mapas conceituais utilizáveis desenhados por 86 [[undergraduate-education|graduandos]] em um curso obrigatório de ética em tecnologia, cinco categorias de modelo mental emergiram: baseada em processo técnico, baseada em ferramenta educacional, transicional, ciente de consequências e integrada ([[student-mental-models-genai|Ganguly, 2026]]). Todo mapa mostrou conhecimento declarativo, 25 mostraram procedimental, 17 condicional, e apenas 9 integraram todos os três. Os clusters técnico e sociorregulatório ficaram muito distantes, o que os autores leem como [[ai-literacy|letramento em IA]] e consciência [[ethics|ética]] se desenvolvendo separadamente; diretrizes centradas em integridade, eles argumentam, abordam apenas uma dimensão de como os estudantes conceitualizam a ferramenta.
 - **Regras conhecidas, conformidade incerta.** Uma survey com 151 graduandos dos programas de Sistemas de Informação Empresarial e Governo Eletrônico descobriu que a maioria dos estudantes usa ativamente a GenAI, mas mais da metade não tem certeza se seu uso estava em conformidade com a regulação institucional, com apenas associações fracas a moderadas entre consciência [[regulation|regulatória]] e comportamento real, e dependência majoritariamente de ferramentas acessadas privadamente em vez das institucionais ([[student-regulatory-awareness-genai|Bischof, 2026]]). Conhecer as regras não previu fortemente o que os estudantes fizeram.
 
 ## Política institucional e a lacuna de governança

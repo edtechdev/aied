@@ -1,7 +1,7 @@
 ---
 title: 真正な評価
 created: "2026-10-10T22:04:01-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:28:30-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -11,7 +11,7 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,10 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 
 真正な評価は、AI時代に[[assessment|評価]]がどう捉え直されているかという中心に位置します。それは[[assessment-validity|評価の妥当性]](評価は主張するものを測っているか)、[[formative-assessment|形成的評価]](学習に資する真正な課題)、[[academic-integrity|学術的インテグリティ]](検出から、AIの利用が期待され宣言される課題の設計へ)と結びついています。これはナレッジベースの評価再設計文献における中心的な対応です。
 
+Bauschard は、課題に賭け金を与えるのは、専門的実践との類似ではなく、その仕事を受け入れるか拒むかの権威を持つ聴衆と、学習者に及ぶ帰結だ、と論じます。実際のコミュニティが使うプロジェクト、チームを拘束する決定、年少の学生の進歩への責任は、それぞれ何かを危険に晒し、設計の条件は、その危険が回復可能なままであることです。学生は、自分を受け止めるために作られた構造の中で失敗できるのです。したがって、教室の外の誰も拒むことのできない現実的なシミュレーションは、なお演習にとどまります。だからこそ彼は、開かれた AI 利用可の仕事と[[oral-assessment|安全が確保された口頭弁論]]を対にします（[[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]）。
+
+Washbourn は、これらの形式を[[generative-ai|生成AI]]に抵抗させる性質が、それらを露出させる性質と同じであり、設計の文献はそのコストをほとんど値付けていないと論じます。学生はモデルを使ってプレゼンテーションやポートフォリオを準備してよいとしても、不慣れな問いに答えているところを見られることや、自分の過程について書いて自己批判することはできません。彼女の説明では、圧力は不安障害、自閉症、その他の追加的な学習ニーズを持つ学生に最も強くかかり、負荷や経済状況と重なります。したがって、より真正な形式が、それだけでより[[inclusive-learning|包摂的]]なわけではありません。この転換が成果を改善するのか不安を加えるのかは、分野がエビデンスではなく断言によって答えてきた問いだと彼女は論じます（[[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]）。
+
 ## 真正性の進化
 
 - **1990年代の起源 — 価値ある知的課題:** Wiggins(1990)は真正な評価を「価値ある知的課題における学生の遂行」の直接的な検証として提案し、標準化テストへの対抗としました。
@@ -74,6 +78,7 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 - [[fenton-oral-exams-ai-authentic-assessment-2025|口頭試験の再検討]]は、口頭試験・評価を、低技術でAIに抵抗する真正な代替案として位置づけます。そのリアルタイムで対話的なやり取りは、理解、[[critical-thinking|批判的思考]]、推論(暗記ではない)を試し、専門的実践を映し、学生がAIを使って答えを生成し暗記することを妨げます。この論文は、高校と高等教育にわたって[[oral-assessment|口頭評価]]を再導入するための具体的な実践的な提言(明確なルーブリック、標準化された内容、評価者の訓練、[[prompt-engineering|プロンプト]]の指針、[[bias-mitigation|バイアスの軽減]])を提供しています。
 - [[eportfolio|eポートフォリオ評価]]は、AIの捏造に抵抗するもう一つの真正なプロセス重視の形式です。[[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan、Boud、Du(2025)]]は、社会貢献ポートフォリオを生成AIに対して最も頑健な真正な形式の一つとして挙げ、[[beyond-detection-authentic-assessment-ai-2025|Beyond Detection]]は、推論をリアルタイムで探る注釈付きポートフォリオと録画されたウォークスルーを推奨しています。[[ni-lam-multiliteracies-ai-portfolio-2026|NiとLam(2026)]]、[[sutama-chatgpt-eportfolio-speaking-2026|Laksanaら(2026)]]は、生成AIがポートフォリオの過程(フィードバック、下書き、振り返り)を助けることができる一方で、ポートフォリオの推論の痕跡と下書きが真正性を保つことを示しています。
 - **真正性の基準そのものがAIの利用を抑制しうる。** [[chen-zou-genai-group-assessment-agency-2026|ChenとZou(2026)]]は、学生がグループ発表を自身の一次的な教育経験に基づかせ、共有された授業観察を振り返ることを求めるルーブリックによって、十五人の学生グループのうち七グループが生成AIの利用を*意図的に減らした*ことを見いだしました。学生たちは、このツールは認識論的な要求を満たせないと論じました。「AIはあなたが入力したその瞬間のことしか知らない」からであり、クラスメートや[[teacher-role|教師]]が持つような縦断的で状況づけられた知識を欠いているからです。どちらの層も重要でした。課題の真正性と、自分の考えをグループに貢献することの関係的な真正性です。後者は、AIの多用を仲間へのただ乗りとして捉え直しました。設計上の含意は、真正で経験に根ざした基準は、取り締まりがなくても評価的な仕事をなす、すなわち政策の文言では与えられない抑制の理由を供給するということです。
+- 抵抗は、自制の理由ではなく、置き換えのコストを通じても設計できます。High の映画研究の再設計は、発明されたジャンルの映画に、名指しされたジャンル理論を演じさせ、過去 15 年のハリウッドのジャンル映画 2 本の上に築かせることを要求し、それらの関係は書かれた[[reflection|振り返り]]の中で 25% と 15% としてのみ示されます。彼の根拠は、モデルはあらすじを容易に発明するが、ジャンル理論に従わなければならないときは性能が落ち、特定の最近の映画 2 本のジャンル要素を使わなければならないときはさらに落ちるので、各制約が流暢で汎用的な出力が高得点を得る空間を狭める、というものです。これはなお設計上の賭けです。AI が書いた提出物は、どちらのルーブリックでも採点されていません（[[david-high-film-studies-assessment-genai-2026|High, 2026]]）。
 
 - **脆弱な課題を、より脆弱でない課題と対にする。** [[roe-assessment-twins-2026|Roe、Perkins、Giray(2026)]]は、生成AIに脆弱な課題と、同じ学習成果を評価する第二の課題を対にし、互いに交差検証できるように近接して日程を組み、確認的な閾値や重みづけによって成績を相互依存にします。
 

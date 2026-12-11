@@ -7,9 +7,9 @@ foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/constructivist"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -116,4 +116,4 @@ Konstruktivisme juga membentuk bagaimana literasi AI itu sendiri diajarkan. Jika
 
 - **"Anda dapat mendeteksi pengajaran konstruktivis dari pertanyaan yang diajukan."** Sebuah pengklasifikasi DeBERTa **mengklasifikasikan pertanyaan faktual penyampai pengetahuan dengan presisi 96.67% tetapi pertanyaan fasilitator hanya 78.79%**, dan **setiap model mengacaukan dua peran tingkat lebih tinggi itu**. Konstruk yang paling penting justru yang paling buruk ditangani deteksi otomatis.
 - **"Ciri permukaan sebuah pelajaran mengungkap pedagoginya."** Kegagalan pengklasifikasi itu bukan detail implementasi. Peran fasilitator dan konstruktivis adalah kasus sulit justru karena keduanya didefinisikan oleh apa yang dilakukan guru dengan pemikiran pembelajar, dan relasi itu tidak dapat dipulihkan dari teks pertanyaan semata.
-- **"Konstruktivisme berarti guru tidak menjelaskan."** Teori ini menempatkan pembelajaran pada konstruksi pembelajar dari pengalaman, yang kompatibel dengan pengajaran langsung. Memperlakukannya sebagai larangan untuk memberi tahu salah membaca teori itu maupun bukti tentang contoh yang dikerjakan.
+- **"Konstruktivisme berarti guru tidak menjelaskan."** Teori ini menempatkan pembelajaran pada konstruksi pembelajar dari pengalaman, yang kompatibel dengan pengajaran langsung. Memperlakukannya sebagai larangan untuk memberi tahu salah membaca teori itu maupun bukti tentang [[worked-examples|contoh yang dikerjakan]].

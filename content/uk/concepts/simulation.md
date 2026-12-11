@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: Симуляція
 created: "2026-10-13T22:45:00-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-10T23:34:44-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -48,6 +48,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ### ШІ та симуляція
 
 - **Живлені ШІ середовища:** адаптивні симуляції коригують складність і сценарії до стану здобувача, пов’язуючись із [[adaptive-learning|адаптивне навчання]] та коучингом на основі [[reinforcement-learning|підсилене навчання]].
+- **Віртуальні пацієнти як підготовка до ліцензійного іспиту:** додавання платформи віртуальних пацієнтів на базі ШІ до 600-годинного курсу німецької мови для медсестер скоротило невдачі на першій спробі іспиту B2 з 66.7% до 25.0% (n = 25), причому приріст зосередився в активному говорінні ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich та співавт. (2026)]]).
 - **[[virtual-and-augmented-reality|Віртуальне середовище]] й шар ШІ — це віддільні здобутки.** У тритижневому блоці закону Ома для 9 класу скоригована успішність становила 23,45 з 30 із віртуальною лабораторією з підтримкою ШІ, 20,51 із тією самою лабораторією без ШІ та 16,57 у фізичній лабораторії ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li і Ahmad (2026)]]). Цілі класи розподіляли кожен зі своїм учителем, тож це описує три аудиторні устрої, а не самого агента. Модуль лабораторії вірусології показує протилежну проблему атрибуції: його клас набагато частіше проходив віртуальну практику, але симуляція прийшла разом із графом курсу, заземленим асистентом і адаптивною маршрутизацією, тож її власний внесок неможливо виділити ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 
 - **Згенеровані підказками симуляції ставлять лаболаторію на замовлення в межах досяжності.** Викладачі можуть генерувати моделі, що запускаються у браузері, для теми, якої потребує курс, із багаторазового шаблону підказок (повзунки, анімація, часово-залежні графи, валідуючи кожну двічі — технічно, потім проти відомого аналітичного розв’язку — замість того щоб приймати найближчу опубліковану симуляцію ([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025)]]).
@@ -74,7 +75,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **Аґенційність — це спроєктований шар, а не властивість технології.** [[theelen-classroom-simulations-four-layer-framework-2026|Theelen et al. (2026)]] впорядковують симуляції за практикою, яку репрезентують, симульованою ситуацією, тим, як розподілені аґенційність і адаптація, та тим, як оркестровано навчання, а не за рівнем занурення.
 - **Цифровий близнюк — це симуляція з рахунком за апаратуру, і рахунок формує, хто може взяти участь.** [[meta-analysis-systematic-review|Систематичний огляд]] 11 досліджень цифрових близнюків у [[engineering-education|інженерній]] і STEM-освіті [[higher-ed|вищого рівня]] виявив, що кожна реалізація давала робочий прототип із синхронізацією в реальному часі, проте лише три повідомляли статистично значущі [[learning-gains|навчальні здобутки]]. Фізичні стенди обмежували доступ 1–3 одночасними студентами в п’яти дослідженнях, і зменшена соціальна взаємодія була найчастіше згадуваним педагогічним викликом, у шести ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al. (2026)]]).
 - **Агентне моделювання може подати теорію [[metacognition|метакогніції]] як тестовану систему.** Агентна рамка, натхненна цифровим близнюком, що поєднує п’ятирівневу модель AMERT із симуляцією NetLogo, дала дослідникам змогу варіювати архетипи здобувачів і умови завдань та спостерігати метакогнітивні траєкторії, хоча автори наголошують, що вивід є генерацією гіпотез, а не доказом про реальних здобувачів ([[agent-based-digital-twin-metacognition-2026|Guo, 2026]]). Симуляція стає віртуальною лабораторією для теорії, яку інакше важко спостерігати.
-- **Здобутки в міркуванні вимірювалися всередині сценарних випадків.** Оглядовий огляд тридцяти досліджень клінічної симуляції на базі ШІ в бакалаврській [[medical-education|медичній освіті]] виявив, що двадцять три з них (76,7%) будувалися на текстових віртуальних пацієнтах або чат-ботах, а випадки були переважно обмеженими, з наперед обраними елементами даних і обмеженою варіативністю ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Тож повідомлені здобутки в клінічному міркуванні описують продуктивність усередині куратованого сценарію, а не керування погано визначеним. Довговічніший внесок огляду — процесні докази: позначені часом журнали та стенограми викрили вузьке збирання даних, невиправлені гіпотези та надмірну впевненість за слабкої діагностичної продуктивності, чого письмовий іспит побачити не може.
+- **Здобутки в міркуванні вимірювалися всередині сценарних випадків.** Оглядовий огляд тридцяти досліджень клінічної симуляції на базі ШІ в [[undergraduate-education|бакалаврській]] [[medical-education|медичній освіті]] виявив, що двадцять три з них (76,7%) будувалися на текстових віртуальних пацієнтах або чат-ботах, а випадки були переважно обмеженими, з наперед обраними елементами даних і обмеженою варіативністю ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Тож повідомлені здобутки в клінічному міркуванні описують продуктивність усередині куратованого сценарію, а не керування погано визначеним. Довговічніший внесок огляду — процесні докази: позначені часом журнали та стенограми викрили вузьке збирання даних, невиправлені гіпотези та надмірну впевненість за слабкої діагностичної продуктивності, чого письмовий іспит побачити не може.
 - **Навчальна програма — це одиниця, що визначає цінність симуляції.** Модель навчального мосту (Curricular Bridge Model) стверджує, що віддача від симуляції залежить від того, як досвід вибудовано послідовно в межах програми — повторне використання контексту, варіювання вимог до міркування, докази, що живлять прогрес, — а не від вірності платформи ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]]).
 - **Симульовані клієнти випередили докази.** Оглядовий огляд 14 джерел про генеративний ШІ в освіті консультантів виявив, що симульовані ШІ клієнти є домінантним застосуванням, але жодне дослідження не вимірювало компетентність стажерів, не використовувало умову порівняння й не перевіряло сценарії кризи та оцінювання ризиків ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman et al., 2026]]).
 
@@ -83,6 +84,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 Симуляція пов’язується з [[active-learning|активне навчання]], [[adaptive-learning|адаптивне навчання]] та [[pedagogical-agent|педагогічний агент]]. Вона є механізмом для досвідного та [[constructivist|конструктивізм]] навчання і посилюється здатністю ШІ генерувати адаптивні, реалістичні середовища практики.
 
 Навчання на основі симуляцій тепер охоплює синтетичних пацієнтів, студентів і партнерів для рольової гри, і [[ai-avatars-and-synthetic-instructors|шІ-аватари]] стверджує, що питання їхньої згоди, розкриття та персональної вірності не тотожні вірності обладнання чи сценарію.
+
+## Де симуляція перестає бути правильним словом
+
+У цій літературі симуляцією називають три речі, і вони вчать різних навичок. **Віртуальна лабораторія** симулює апаратуру, тож кожен показник обчислюється, а кожен збій спроєктований; це модель експерименту. **Віддалена лабораторія** нічого не симулює, бо обладнання й вимірювання справжні, а бракує лише приміщення. **Цифровий близнюк** тримає поруч живий обчислювальний відповідник фізичної системи, тож студент може порівняти, що передбачила модель, із тим, що зробив стенд.
+
+Це розрізнення важливе для того, що може заявити дослідження. Порівняння, яке називає віртуальну лабораторію «симуляцією», а віддалену — «практичною роботою», перевіряє дві різні речі водночас, і опубліковані дослідження роблять це регулярно. [[virtual-labs|Віртуальні та віддалені лабораторії]] охоплюють ці устрої та докази про них; симуляція охоплює модель, яка заміщає світ.
 
 ## Що не можна делегувати
 

@@ -1,7 +1,7 @@
 ---
 title: "التعلّم بالتعليم"
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T22:20:11-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -83,6 +83,8 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 ## لماذا يهمّ في تعليم الذكاء الاصطناعي
 
 التعلّم بالتعليم هو الطرف [[active-learning|النشط]] البنائي للنمط السائد للنموذج اللغوي كمعلّم. وحيث يُعطي المعلّم الإجابات (ويُخاطر بـ[[cognitive-offloading|الاعتماد المفرط]])، يجعل تركيب LbT الطالب هو المعلّم، مُجبرًا على الشرح وكشف الفجوات وبناء المعرفة. وهذا يُموضع LbT كاستراتيجية مفتاحية لتحويل [[generative-ai|الذكاء الاصطناعي التوليدي]] من عكّاز إلى أداة لتعلّم أعمق، ويربط بـ[[desirable-difficulties|الصعوبات المرغوبة]] و[[active-learning|التعلّم النشط]] والأسلوب [[constructivist|البنائي]] [[pedagogy|التربوي]].
+
+**لا يلزم أن يكون المتعلّم المُعلَّم على شاشة.** وجدت دراسة صغيرة على المستخدمين أن شبابًا بالغين ذوي تنوّع عصبي ومصابين بإعاقات ذهنية ونمائية علّموا كلبًا آليًا مدعومًا بنموذج لغوي كبير عبر اختبار قدراته وتقسيم الأوامر إلى خطوات والإشارة إلى أدلّة بيئية؛ بينما كان المشاركون من غير ذوي التنوّع العصبي يصدرون في الأغلب أوامر مباشرة ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). وكان السياق منزلًا مُحاكًى لا صفًا دراسيًا، فالنتيجة فرضية تصميمية للوكلاء القابلين للتعليم المُجسَّدين، لا دليل على مكاسب تعلّم.
 
 ## وضع التعلّم بالتعليم موضع التنفيذ
 

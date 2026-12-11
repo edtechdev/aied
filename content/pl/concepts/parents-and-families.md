@@ -12,7 +12,7 @@ level: [preschool, primary education, secondary, k 12]
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
 connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026]
 translation_of: concepts/parents-and-families
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-01T23:12:11-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -48,6 +48,8 @@ To, co dziecko potrafi zrobić z narzędziem w danym wieku, jest kwestią rozwoj
 ## Rodzice jako współedukatorzy w domu
 
 Najczystsze dowody projektowe dotyczące korepetycji domowych pochodzą od [[paratutor-parent-child-tutoring|Luo i in. (2026)]], którzy zbudowali ParaTutor dla chińskiego kontekstu korepetycji domowych po [[formative-assessment|kształtującym]] badaniu tego, jak rodzice pomagają w matematycznych zadaniach tekstowych. Ta praca kształtująca zidentyfikowała powtarzające się niepowodzenia: rodzice mają trudność ze zrozumieniem struktury zadania, często brakuje im wiedzy przedmiotowej, by je wesprzeć, i napotykają trudności komunikacyjne, które łamią wspólne rozumienie. Odpowiedzią projektową było rozdzielenie ról — rodzice otrzymywali wskazówki korepetycyjne przez [[agentic-ai|wieloagentowe]] chatboty, a dzieci otrzymywały wizualne zakotwiczenie samego zadania, ze wsparciem bramkowanym fazami, by pary nie przeskakiwały do odpowiedzi. W ewaluacji z 23 diadami rodzic–dziecko (dzieci w wieku 10–12 lat) w czterech warunkach ogólna pomoc [[llm|LLM]] wypierała rolę rodzica, podczas gdy interfejs rozdzielający role utrzymywał rodziców w dostarczaniu i dostosowywaniu wsparcia, a dzieci w rozumowaniu. Wniosek autorów jest kontekstowy: w [[math-education|edukacji matematycznej]], gdzie dokładność modelu jest ograniczona, dzieci nie powinny wchodzić w interakcję z modelem samodzielnie.
+
+Badanie analityki skierowanej do rodzin dodaje wymiar reprezentacji danych. W warsztatach projektowych i wywiadach z 16 uczniami szkoły średniej I stopnia i 10 opiekunami opiekunowie chcieli informacji o postępach powiązanych z konkretną decyzją o wsparciu, a nie samego paska opanowania. Uczniowie chcieli kontroli nad tym, kiedy aktywowane jest zaangażowanie opiekuna, a dziewięciu z 16 kwestionowało, czy generowane przez system komunikaty motywacyjne są napisane przez SI, i uznawało ich brzmienie za nieautentyczne jako głos rodzica ([[borchers-family-learning-analytics-homework-2026|Borchers i in., 2026]]). Lekcja projektowa jest taka, że dzielenie się danymi z rodziną to nie to samo co interwencja: widoczność i kontrola muszą być rozdzielone.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong i Low (2026)]] traktują gospodarstwo domowe jako aktora proceduralnego, a ich wyniki dotyczą w równym stopniu zachowania rodzin, co korepetycji. Ich [[rct|randomizowane badanie]] z Toronto District School Board umieściło ludzkich wirtualnych korepetytorów obok ćwiczeń na Khan Academy dla uczniów klas 4–8 mających trudności. W roku 1 tylko około 45% uczniów nominowanych przez [[teacher-role|nauczyciela]] uczestniczyło choćby w jednej sesji, a rodziny gubiły się na każdym przekazaniu: zaproszenie, zainteresowanie, utworzenie konta na [[edtech-platform|platformie zewnętrznej]], dopasowanie, stawienie się. W roku 2 zaproszenie rodzin bezpośrednio przez ich własnego nauczyciela na stałą godzinę tygodniową oraz obsługa zapisów i harmonogramu w imieniu rodziny podniosły frekwencję na pierwszej sesji do 83%. Tygodniowa obecność nadal oscylowała wokół dwóch piątych, głównie z powodu sporadycznych nieobecności, a nie porzucenia; praktyka wzrosła o około 17 minut tygodniowo, a efekt intent-to-treat na teście tematycznym wyniósł 0.055 SD, z ocenami na świadectwie wyższymi o około 0.08 SD. Usunięcie tarcia zmieniło to, kto się pojawił, a nie to, jak długo ktokolwiek wytrwał.
 

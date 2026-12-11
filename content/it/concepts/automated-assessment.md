@@ -1,7 +1,7 @@
 ---
 title: Valutazione automatizzata
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-02T19:25:00-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
 foundations: [teacher-role]
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/automated-assessment
-source_updated: "2026-12-02T15:00:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 connected_concepts: [explainable-ai, remote-proctoring, assessment-validity, formative-assessment, automated-essay-scoring, bias-mitigation, equity-in-ai-education, teacher-role, llm, higher-ed, ai-ed-evaluation, feedback, ai-feedback-quality, psychometrically-aware-ai, trust-calibration, trust, educational-measurement, item-response-theory, human-in-the-loop-ai, adaptive-learning, personalized-learning, summative-assessment]
@@ -86,6 +86,9 @@ Una modalità di ragionamento propria di un modello è una seconda leva di confi
 
 - **Correzione HITL per una valutazione nazionale di scrittura su larga scala (2026):** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] portano la correzione [[llm|LLM]] basata su prompt a un esame reale di scrittura spagnola ad alto impatto (~5.000–6.000 risposte/anno), raggiungendo un'accuratezza per item del 60–80% e una consistenza dell'output del 90%+ su una rubrica analitica di 15 item, con un verificatore NLP deterministico che sostituisce l'LLM sull'item di ortografia (100% di consistenza). Il suo contributo distintivo è la validazione orientata alla decisione rispetto alle metriche modello-centriche: il bias sistematico di sotto-valutazione dell'IA, convertito tramite [[item-response-theory|IRT]]-e-Bookmark in livelli di competenza, produce discrepanze pass/fail nel 15,3–16,5% dei casi — tutte instradate dal workflow [[human-in-the-loop-ai|human-in-the-loop]] a revisione esperta, riducendo le risposte che richiedono correzione pienamente umana di almeno il 50% preservando al contempo la qualità della decisione. Questo fonda la correzione ibrida nella valutazione operativa anziché in dataset proof-of-concept.
 - **La concordanza per dimensione mostra dove un valutatore non può rilevare il cambiamento:** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0 (Hasan et al., 2026)]] ha validato un giudice LLM rispetto al consenso di tutte le fonti di valutazione umane — pazienti standardizzati e valutatori terzi — su una rubrica di comunicazione clinica a tre dimensioni, raggiungendo Pearson 0,759 e ICC(A,1) 0,746 dalle sole trascrizioni, dentro la dispersione dei singoli valutatori umani anziché fuori. La sua dimensione più debole era Be Explicit (correlazioni di 0,414–0,598 tra i giudici candidati), ed era anche l'unica dimensione i cui punteggi non si muovevano misurabilmente tra i due incontri (Δ = 0,014, p = 0,1204) — quindi la concordanza per dimensione può indicare in anticipo su quali dimensioni un valutatore automatizzato è incapace di mostrare miglioramento.
+
+- **Anche il punteggio dalle sole trascrizioni può fallire.** Contro la concordanza sulle trascrizioni riportata sopra, [[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo et al. (2026)]] hanno trovato l'opposto: un LLM ha valutato le visite preoperatorie di 28 specializzandi in anestesiologia dalle sole trascrizioni e concordava con gli esperti con una correlazione intraclasse di 0,36 per PGY-1 e −0,46 per PGY-3, con ampi limiti di concordanza.
+- **Gli errori di estrazione e quelli di correzione richiedono una contabilità separata.** Tre modelli multimodali hanno corretto direttamente 48 script di programmazione scritti a mano, concordando bene con il docente. Una pipeline in due fasi che prima estraeva la grafia come testo concordava solo moderatamente: il 13 per cento delle risposte era vuoto o assegnato alla sotto-domanda sbagliata dopo l'estrazione, ed escludendo questi fallimenti la concordanza assoluta saliva da 0,56 a 0,92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury et al., 2026]]). La lezione pratica è che una singola cifra di accuratezza della correzione nasconde quale fase abbia fallito, e che il disaccordo tra pipeline indipendenti può instradare gli script interessati a un umano.
 
 ### Valutazione consapevole della confidenza
 
@@ -171,6 +174,7 @@ La valutazione automatizzata si collega alla [[assessment-validity|validità del
 - **Il sistema di correzione è migliorato, non solo il modello.** Ricorreggere gli stessi 252 esami scritti a mano di termodinamica con il miglior workflow di ogni anno ha alzato la concordanza soprattutto sul compito grafico (R² da 0.0029 a 0.8027) e meno sulla parte numerica (pendenza da 0.7601 a 0.7734), lasciando il credito parziale un giudizio del docente ([[kortemeyer-ai-scoring-handwritten-physics-exam-2026|Kortemeyer (2026)]]).
 
 Il modo in cui sono scritte la rubrica e l'istruzione influenza un correttore di IA più di quale modello si usi. Tenendo fisso il modello su 40 relazioni di laboratorio, [[deepshikha-ai-grading-rubric-prompt-engineering-2026|Deepshikha e Singh]] hanno portato la concordanza esatta con il docente da 0,82 a 0,93 e ridotto lo scarto medio dei voti da 1,6 a 1,0 riscrivendo solo la rubrica e l'istruzione. L'insieme ricorretto non conteneva più alcun compito distante più di dieci punti dal voto umano. Due limiti accompagnano quel risultato: la rubrica e l'istruzione sono cambiate insieme, quindi il disegno non può dire quale abbia fatto il lavoro, e la concordanza con un solo correttore è affidabilità rispetto a quel correttore, non validità.
+**La strategia di prompting muove la qualità della codifica quanto la scelta del modello.** GAIVA ha abbinato modelli multimodali e solo-testo per trascrivere, codificare e interpretare video di classe con i ricercatori nel ciclo, e ha testato cinque strategie di prompting su 50 segmenti e 250 output ([[zhou-gaiva-human-ai-video-analysis-2026|Zhou et al., 2026]]). Le strategie differivano significativamente per accuratezza, completezza e specificità; l'assegnazione dei ruoli era la più equilibrata e la baseline zero-shot otteneva il punteggio più basso su tutte e tre. Su questa evidenza la qualità della pipeline è una proprietà dell'inquadramento del compito, non del solo modello, il che conta per chiunque riporti la codifica automatizzata come uno strumento fisso.
 
 ## Idee sbagliate comuni
 

@@ -5,9 +5,9 @@ type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-10T23:46:00-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -98,7 +98,9 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 پوشیدہ غلط فہمیاں وہی ناکامی دوسری طرف سے دکھاتی ہیں: [[correct-answer-trap-misconceptions|Imran اور Bulathwela (2026)]] نے پایا کہ فائن ٹیونڈ کلاسیفائر نے ناقص استدلال سے پہنچے گئے درست جوابات کے 57.4% پکڑے، اور 1.6% پھیلاؤ پر 83.6% درست استدلال ماڈل بھی فی گرفت 8 جھوٹے الارم چھوڑتا ہے — یعنی درستگی-مبنی مہارت کے اشارے نہ صرف نامکمل ہیں بلکہ اُن کی مرمت مہنگی ہے۔
 
 **ماڈل کی تصدیق کیسے ہوتی ہے، یہ خود جواز کا سوال ہے۔** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan اور Carvalho (2025)]] دکھاتے ہیں کہ مقبول طالب علم ماڈل (BKT، BKT-with-Forgetting، AFM) انسانی سیکھنے کو اُس وقت پکڑتے دکھتے ہیں جب اُنھیں مکمل کثیر-نشست ڈیٹا سیٹ پر ماضی سے فٹ کیا جائے؛ وقت-مبنی (walk-forward) کراس-ویلیڈیشن میں — یعنی پہلے کی نشستوں سے آئندہ نشست کی پیش گوئی، جیسے ایسے ماڈل واقعی تعینات ہوتے ہیں — وہ کارکردگی کو بڑھا چڑھا کر پیش کرتے ہیں، [[retrieval-spacing-interleaving|وقفہ اثر]] سے محروم رہ جاتے ہیں، اور مشق کی شرائط کا غلط ترتیب دیتے ہیں۔ چونکہ بھول-افزوں اور بھول سے پاک ماڈل نشستوں میں تقریباً برابر کارکردگی دکھاتے رہے، مصنفین نتیجہ نکالتے ہیں کہ بھول اکثر طالب علم پیرامیٹرز میں جذب ہو جاتی ہے، واقعی پیش نہیں ہوتی۔ اِس خاندان کے لیے سبق یہ ہے کہ وفادار طالب علم نمائندگی کی تصدیق اُسی طرح ہونی چاہیے جیسے وہ استعمال ہوتی ہے — اور یہ کہ لمحے کی کارکردگی کو طویل مدتی برقراری سے خلط ملط کرنا ایسے ماڈل پیدا کرتا ہے جو درست دکھتے ہیں مگر طلبہ کی غلط نمائندگی کرتے ہیں۔
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi اور Robb (2026)]] وہی ناکامی کلاسیفائر کی طرف سے دکھاتے ہیں: 153 انڈر گریجویٹس کی [[problem-solving|مسئلہ حل کرنے]] والی گفتگو سے سیکھنے کے انداز کی جہتیں نکالنا درستگی پر معتدل لگتا تھا جب تک فی-کلاس recall نے غالب-لیبل پیش گوئی کو بے نقاب نہ کیا، جہاں Intuitive اور Global طلبہ منظم طور پر کم شناخت ہوئے اور چند-نمونہ مثالیں کبھی کبھی اکثریتی-کلاس تعصب کو بڑھا دیتی ہیں۔
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi اور Robb (2026)]] وہی ناکامی کلاسیفائر کی طرف سے دکھاتے ہیں: 153 [[undergraduate-education|انڈرگریجویٹس]] کی [[problem-solving|مسئلہ حل کرنے]] والی گفتگو سے سیکھنے کے انداز کی جہتیں نکالنا درستگی پر معتدل لگتا تھا جب تک فی-کلاس recall نے غالب-لیبل پیش گوئی کو بے نقاب نہ کیا، جہاں Intuitive اور Global طلبہ منظم طور پر کم شناخت ہوئے اور چند-نمونہ مثالیں کبھی کبھی اکثریتی-کلاس تعصب کو بڑھا دیتی ہیں۔
+
+**ایک اپ ڈیٹ ایسے سیکھنے والے کا پروفائل بدل سکتا ہے جس کے بارے میں کچھ نیا نہیں سیکھا گیا۔** جب طلبہ، مشقیں اور تصورات ایک ہی پیغام رسانی والا گراف بانٹتے ہیں، تو اگلی تازہ کاری پر ایک طالب علم داخل کرنا کئی ہاپ دور کے ہمسایوں کی ایمبیڈنگز ہلا دیتا ہے، سو واپس آنے والے طالب علم کا پروفائل اُس کے بارے میں نئے ثبوت کے بغیر ہل جاتا ہے۔ تین گراف [[cognitive-diagnosis|علمی تشخیصی]] بنیادوں کے گرد مسلسل سیکھنے کا ریپر زیادہ تر حالتوں میں سادہ فائن ٹیوننگ کو پیچھے چھوڑتا ہے، پھر بھی بھولنا ہر جوڑے کے لیے منفی رہتا ہے اور ASSIST-17 پر SeGCD کے ساتھ ریپر نے فائن ٹیوننگ سے زیادہ بھلایا (AF-ACC −0.2093 بمقابلہ −0.1654)، سو صرف کوہورٹ کے حساب سے رپورٹنگ دکھاتی ہے کہ کون سے سیکھنے والے ہلے ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]])۔
 
 ## LLM دور کی ماڈلنگ
 
@@ -117,6 +119,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 ## دیگر تصورات سے ربط
 
 طالب علم کی ماڈلنگ اور انطباقی تدریس [[learning-analytics|لرننگ اینالیٹکس]] ([[visualization|ڈیش بورڈز]] اور مداخلتیں)، [[formative-assessment|تشکیلی جانچ]] (اینالیٹکس سے چلنے والی جانچ) اور [[feedback|فیڈبیک]] (نظام طالب علم کو کیا بتاتا ہے) میں جاتی ہیں۔ یہ [[ai-education|تعلیم میں مصنوعی ذہانت]] سے جڑتی ہیں بطور تعلیم کے لیے AI کی ایک مرکزی دھاری۔
+
+## ڈیجیٹل ٹوئن کی اصطلاح
+
+طالب علم کے ماڈل کو **ڈیجیٹل ٹوئن** کہنا عام ہو گیا ہے، اور یہ استعارہ ایک کارآمد خیال اور ایک غلط خیال دونوں رکھتا ہے۔ کارآمد: ایک ماڈل کو زندہ ڈیٹا سے تازہ رکھا جا سکتا ہے اور آگے چلایا جا سکتا ہے، جس کی [[simulating-students|نقلی طلبہ]] کو ضرورت ہوتی ہے تاکہ وہ اوسط سیکھنے والے کے بجائے کسی مخصوص سیکھنے والے کی طرح برتاؤ کریں۔ غلط: کسی لیبارٹری کے آلات کا ٹوئن کسی طبیعی نظام کی حالت بالکل اُتارتا ہے، اور کوئی طالب علم ماڈل ایسا نہیں کرتا — وہ کمزور ثبوت سے غلطی کے ساتھ اندازہ لگاتا ہے۔
+
+سو یہ اصطلاح آلات اور [[virtual-labs|مجازی و بعید لیبز]] کے لیے رکھنے کے قابل ہے، اور جب موضوع ایک انسان ہو تو ”ماڈل“ سے بدلنے کے قابل ہے۔ سیکھنے والے کے ٹوئن کو مشین کی طرح حقیقی حوالے سے کیلیبریٹ نہیں کیا جا سکتا۔
 
 ## عام غلط فہمیاں
 

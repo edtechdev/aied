@@ -14,7 +14,7 @@ institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, llm, generative-ai, assessment, assessment-validity, authentic-assessment, ai-literacy, cognitive-offloading, equity-in-ai-education, bias-mitigation, higher-ed, ai-education, legal-issues-and-risks]
 connected_articles: [roe-ai-humanizers-legitimacy-assessment-2026, hashem-cheating-habitus-ai-governance-discourse-2026, lieske-ai-proposals-counter-ai-cheating-2026, sessional-academics-contract-cheating-digital-misconduct-2026, tench-ai-policy-isnt-a-playbook-2026, evaluation-age-ai-output-evidence-2026, best-response-student-ai-dialog-2026, detecting-llm-generated-text-latent-prompt, ivory-psychology-assessment-integrity-2026, llm-detecting-llm-generated-content-education, beyond-detection-authentic-assessment-ai-2025, responsible-assessment-ai-era-stanford-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, student-rationalization-ai-writing, socially-fluent-ai-identity-detection, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, hadra-ai-detector-accuracy-efl-2026, van-vlasselaer-ai-detector-reliability-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, weidlich-inference-at-risk-assessment-validity-2026, ai-written-admissions-essays-penalized-2026, detecting-gpt-assisted-writing-stylometric-2026, angelier-ai-detection-pitfalls-inclusive-assessment-2026, argus-academic-integrity-genai-2026, student-llm-code-detection-cs1-2026, kazakh-ai-text-detectors-2026, making-ai-work-for-students-ofs-2026, qureshi-better-writing-greater-suspicion-ai-authorship-2026]
 translation_of: concepts/ai-detection
-source_updated: '2026-11-30T08:22:50-05:00'
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:43-05:00'
-updated: '2026-12-01T17:08:43-05:00'
+updated: "2026-12-10T21:35:25-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -131,6 +131,12 @@ Bassett และคณะ สรุปว่าการตรวจจับ�
 - **ก้าวข้ามการตรวจจับ: บทสนทนาแทนการเฝ้าระวัง** บันทึกจากผู้ปฏิบัติเกี่ยวกับกรอบการยืนยันการเรียนรู้ของมหาวิทยาลัย Grand Canyon ([[best-response-student-ai-dialog-2026|Mandernach 2026]]) โต้แย้งว่าการตอบสนองที่ดีที่สุดต่อ[[student-ai-interaction|การใช้เอไอของนักศึกษา]]คือบทสนทนา ไม่ใช่การตรวจจับ เพราะเครื่องตรวจจับไม่น่าเชื่อถือ (และมีอคติต่อผู้เขียนที่ไม่ใช่เจ้าของภาษา) GCU จึงเลิกถามว่า "นักศึกษาใช้เอไอหรือไม่?" และหันไปให้นักศึกษาแสดงความเข้าใจในการสนทนาสั้น ๆ แทน — ซึ่งเป็นการขยาย[[authentic-assessment|การออกแบบการประเมินใหม่]]ที่ถือว่าการตรวจจับเป็นทางตันและการยืนยันคือการสอนที่ดี
 
 - **การพึ่งพาเกินกว่าความมั่นใจ โดยมีต้นทุนต่อการสอน** ในการสำรวจผู้เชี่ยวชาญด้านอุดมศึกษา 20 คน มี 15 คนรายงานว่าสถาบันพึ่งพาซอฟต์แวร์ตรวจจับเอไออย่างหนัก ขณะที่มีเพียง 4 คนแสดงความมั่นใจในมัน และผู้ตอบบรรยายถึง "[[pedagogy|ความเหนื่อยล้าทางการสอน]]" จากการเฝ้าจับผิดที่เบียด[[learning-design|การออกแบบการเรียนรู้]]และการเป็นพี่เลี้ยงนักศึกษา ([[evaluation-age-ai-output-evidence-2026|Chowdhury และ Khan (2026)]])
+
+**ข้อโต้แย้งทางเทคนิคที่แข็งแรงที่สุดเพื่อการตรวจจับยังคงวัดสิ่งผิด** AIDetx2 จัดการสามงานในกระบวนการเดียวจากตัวอย่าง 923,162 ชิ้น: การจำแนกมนุษย์กับเอไอ การระบุแบบจำลองผู้ผลิต และการระบุตำแหน่งของส่วนผสม BERT ที่ปรับละเอียดได้ AUPRC 0.948 เทียบกับ 0.931 ของแบบจำลองขนาดเบา ([[silva-aidetx2-explainable-ai-text-detection-2026|Silva และคณะ, 2026]]) ข้อความเอไอทั้งหมดมาจากแบบจำลองเปิดน้ำหนักห้าตัว ความจริงภาคพื้นของเกณฑ์มาตรฐานจึงเป็นสังเคราะห์โดยกำเนิด และยุคสมัยทำหน้าที่เป็นตัวกวน สิ่งเหล่านี้คือเงื่อนไขควบคุมที่ข้อคัดค้านข้างต้นบอกว่าไม่ถ่ายโอนไปยังงานที่ส่งจริง: เครื่องตรวจจับที่ตรวจสอบบนที่มาที่รู้แล้วยังไม่ได้รับการตรวจสอบในกรณีที่สำคัญจริง
+
+## หลักฐานล่าสุด
+
+วิจารณญาณของคณาจารย์เรื่องความเป็นผู้เขียนของเอไอทำตัวเป็นตัวกรองที่มีความไวสูงและความจำเพาะต่ำในการศึกษาผู้ให้คะแนนปี 2026: ที่จุดตัดที่ไวที่สุด 41 จาก 66 ธงบวกเกี่ยวข้องกับงานเขียนที่มนุษย์เขียน ให้อัตราการค้นพบผิด 62.1% ผู้เขียนสรุปว่าความสงสัยที่ก่อตัวขึ้นระหว่างการให้คะแนนไม่ใช่ฐานหลักฐานที่รับได้สำหรับการตัดสินการประพฤติผิด และไม่ควรแทนที่การตรวจจับเอไอในการตัดสินที่มีผลสืบเนื่อง ดู [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]]
 
 ## ความเข้าใจผิดที่พบบ่อย
 

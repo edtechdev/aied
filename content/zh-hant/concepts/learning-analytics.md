@@ -1,9 +1,9 @@
 ---
 title: 學習分析
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - 為回饋而蒐集的軌跡，與為成績而蒐集的軌跡，是不同行為：學習者一旦知道紀錄可能被評分，就會管理它顯示出什麼，因此日誌所測量的，既是學習，也同樣是學習的呈現（[[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura，2026]]）。
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins 與 Lindín Soriano（2026）]]發現，學生期待教職員與機構對高風險分析採取行動的程度，高於他們期待自己用同一批資訊做決定，這指向一種期待落差，出現在分析被呈現為自我調節支持的時候。
+
+- **面向家庭的分析是一個不同的利害關係人問題。** 與 16 位國中學生及 10 位照顧者的設計工作坊與訪談發現，精熟度長條圖若未連結到具體的支持決定，能給照顧者的指引很有限，而學生希望能控制照顧者參與何時被啟動（[[borchers-family-learning-analytics-homework-2026|Borchers 等人，2026]]）。因此同一個進度訊號，對一位家庭成員支持的是監控，對另一位則是目標修訂，這是可行動性問題，而不是視覺化問題。
 
 ## 方法與網路分析
 

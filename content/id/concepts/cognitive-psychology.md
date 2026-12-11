@@ -5,9 +5,9 @@ type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T18:33:00-05:00"
 translation_of: "concepts/cognitive-psychology"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -15,8 +15,8 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -59,6 +59,16 @@ Cognitive Load Theory (CLT) adalah kerangka kognitivis yang paling luas diterapk
 Beban melacak bagaimana upaya diorganisasikan, bukan berapa banyak yang dikeluarkan: di antara 67 guru prajabatan yang merancang rencana pelajaran dengan GenAI, kelompok bermutu lebih tinggi tidak berbeda pada upaya yang dilaporkan (2.85 vs 3.26) namun melaporkan permintaan mental yang lebih rendah (3.09 vs 4.03) dan frustrasi (2.12 vs 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 Cognitive Theory of Multimedia Learning (CTML) Mayer menerapkan asumsi memori kerja yang sama pada materinya sendiri, dan resepnya luar biasa konkret: pembelajar lebih baik dengan kata dan gambar bersama daripada kata saja, ketika materi ekstraneus dikecualikan, ketika pelajaran disegmentasi dan diatur oleh pengguna alih-alih disajikan sebagai satu unit berkelanjutan, ketika kata dan gambar yang bersesuaian muncul berdekatan dan pada waktu yang sama, dan ketika narasi bersifat percakapan dan dalam suara manusia yang ramah alih-alih formal atau dihasilkan mesin.
+
+### Atensi: terus diukur, jarang didefinisikan
+
+Kognitivisme menempatkan atensi di antara proses intinya lalu membiarkan istilahnya longgar, dan literatur pendidikan AI meneruskan kelonggaran itu. Dalam studi-studi di sini istilah itu menamai tiga hal berbeda: ke mana pandangan tertuju, apakah pikiran tetap pada tugas, dan seberapa besar upaya kendali yang direkrut tugas. Masing-masing punya ukurannya sendiri, dan mencampuradukkannya adalah sebab angka akurasi berpindah dengan buruk antarmakalah.
+
+Deteksi pikiran melayang menunjukkan biaya kelonggaran itu. Bodonhelyi dan rekan-rekan meninjau 60 studi, lalu menjalankan ulang 14 dataset di bawah satu protokol yang independen terhadap orang: AUC rata-rata turun dari 87,6% seperti dilaporkan menjadi 59,1% setelah model diuji pada pembelajar yang belum pernah dilihat ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Setiap modalitas tetap di atas tingkat kebetulan dan tidak satu pun melampauinya dengan jauh, dan itulah keadaan seni yang jujur untuk [[sensor-and-gaze-analytics|mengindera atensi]] di ruang kelas.
+
+Atensi juga merupakan hasil yang dituduh dirusak oleh penggunaan AI, dan buktinya terbelah menurut mekanismenya. Di antara 530 mahasiswa, strategi yang berjalan bersama distraksi digital yang lebih rendah adalah strategi regulasi diri — penetapan tujuan, penataan lingkungan, manajemen waktu — bukan kemauan keras ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Tiga belas anak berusia enam sampai tujuh tahun dan enam belas orang dewasa menjalani percakapan lima menit yang sama dengan ChatGPT di dalam pemindai; orang dewasa menunjukkan konektivitas dalam-jaringan yang lebih kuat di jaringan frontoparietal (F(1,27) = 8,77, P = 0,006) dan salience (F(1,27) = 5,65, P = 0,025), sedangkan anak-anak tidak ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Itu perbedaan perkembangan yang kecil dalam satu tugas, bukan vonis tentang rentang atensi.
+
+Bagi praktik, pembedaan itu penting: alat yang melaporkan "atensi" biasanya melaporkan pandangan mata atau pengklasifikasi di luar tugas, dan tidak satu pun membenarkan klaim bahwa pembelajar terlibat atau belajar. Lihat [[student-engagement|keterlibatan siswa]] untuk sisi hasilnya.
 
 ### Kognitivisme vs. behaviorisme dan konstruktivisme
 

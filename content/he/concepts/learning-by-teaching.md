@@ -1,7 +1,7 @@
 ---
 title: לימוד דרך הוראה
 created: "2026-10-12T19:45:00-04:00"
-updated: "2026-11-23T13:30:00-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -84,6 +84,8 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 ## מדוע זה חשוב בחינוך עם בינה מלאכותית
 
 לימוד דרך הוראה הוא הנקודה הנגדית הקונסטרוקטיבית וה[[active-learning|פעילה]] לדפוס הדומיננטי של מודל לשוני גדול כחונך. היכן שחונך נותן תשובות (ומסתכן ב[[cognitive-offloading|הסתמלות מוגברת]]), הגדרת LbT הופכת את התלמיד למורה, ומאלצת הסבר, זיהוי-פערים ובניית-ידע. זה ממקם את LbT כאסטרטגיית מפתח להפיכת [[generative-ai|בינה מלאכותית יוצרת]] מקב אל כלי ללמידה עמוקה, ומתחבר ל[[desirable-difficulties|קשיים רצויים]], ל[[active-learning|למידה פעילה]], ול[[constructivist|קונסטרוקטיביזם]] [[pedagogy|פדגוגיות ואסטרטגיות הוראה]].
+
+**המתלמד אינו חייב להיות על מסך.** מחקר משתמשים קטן מצא שמבוגרים צעירים נוירו-מגוונים עם מוגבלות אינטלקטואלית והתפתחותית לימדו כלב רובוט מונע-LLM בכך שבדקו את יכולותיו, פירקו פקודות לשלבים והצביעו על רמזים סביבתיים; משתתפים נוירוטיפיים בעיקר הנפיקו פקודות מטרה ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). ההגדרה הייתה בית מדומה ולא כיתה, ולכן התוצאה היא השערת עיצוב לסוכנים נלמדים מגולמים, ולא ראיה לרווחי למידה.
 
 ## יישום לימוד דרך הוראה בפרקטיקה
 

@@ -1,13 +1,13 @@
 ---
 title: 상황 학습
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-29T16:06:07-05:00"
+updated: "2026-12-10T20:43:29-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -48,10 +48,11 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 
 - **기회와 장애물.** 60편의 논문(30년간)에 대한 PRISMA [[meta-analysis-systematic-review|체계적 검토]]는 AI가 상황 학습을 증강할 수 있다는 것을 발견합니다 — 학생의 변화하는 필요에 맞춘 적응형 시스템, 실제적 시나리오에 놓인 지능형 교수, 행정적 과업의 자동화, 그리고 자료 기반 교수자 지원을 통해. 한편 주요 장애물은 전통적 학교의 일방향 수동적 학습, 사전에 정의된 성과에 대한 지나친 강조, 그리고 교수자들의 제한된 맥락적 지식입니다. 윤리적 토대를 위해 인간의 안내가 필수적입니다.([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **교육과 현실을 연결하는 촉매로서의 AI.** AI는 교육을 현실과 실제적 맥락에 연결함으로써, 실제 세계 시나리오에 기반한 학습을 가능하게 함으로써 상황 학습의 *촉매*로 작동할 수 있습니다.([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **실제적 탐구 속에서의 매개 인공물.** [[science-education|과학 학습]]에서 AI 도구(가상 실험실, 시뮬레이션, 지능형 교수)는 디지털 실천 공동체와 학교, 실제 세계, 학제 간 맥락 사이의 경계 넘기를 가능하게 함으로써 상황 학습을 확장하는 "매개 인공물"로 기능합니다 — 학생을 "지식 학습자"에서 "과학 실천자"로 변화시키는 것입니다.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **실제적 탐구 속에서의 매개 인공물.** [[science-education|과학 학습]]에서 AI 도구([[virtual-labs|가상 실험실]], 시뮬레이션, 지능형 교수)는 디지털 실천 공동체와 학교, 실제 세계, 학제 간 맥락 사이의 경계 넘기를 가능하게 함으로써 상황 학습을 확장하는 "매개 인공물"로 기능합니다 — 학생을 "지식 학습자"에서 "과학 실천자"로 변화시키는 것입니다.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **상황화된 [[curriculum-design|교육과정]] 장치.** [[ai-literacy|AI 리터러시]]는 *상황 학습의 일화* — (예상하고, 산출하고, 성찰하는) 능동적인 [[teacher-role|교수]] 도구 — 를 통해 개발될 수 있으며, 추상적 지시가 아니라 실제 세계 [[problem-solving|문제 해결]]을 통해 AI 역량을 기릅니다.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **[[design-based-research|설계 기반]] 학습 속에서의 상황화된 평가.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]]는 자신들의 연구를 상황 학습 이론과 반복적 설계 [[pedagogy|교수법과 교수 전략]]에 기반하여, 교수자, 동료 검토자, 연구비 검토자의 역할을 아울러 80개의 학생 설계 포스터를 평가했습니다. 역할을 인식하는 [[prompt-engineering|프롬프팅]]은 질적으로 다른 평가 피드백을 산출했습니다 — 교수자는 격려하고 과정 지향적이며, 동료는 지지적이고 대화적이며, 연구비 검토자는 형식적이고 결과 지향적입니다 — 이 차이들은 단순히 문체적인 것이 아니라 인식론적이며, 설계 실천의 서로 다른 측면을 부각했습니다. 이것은 의미론적으로 정밀한 [[rubrics|루브릭]]으로 비계가 제공될 때 상황화되고 역할 특유적인 평가를 [[llm|LLM]]이 어떻게 모방할 수 있는지, 그리고 설계 기반 학습에서의 평가가 평가로부터 분리되기보다 실제적 과업과 그 역할들에서 어떻게 드러나는지를 보여 줍니다.
 - **상황화된 AI 윤리.** AI에 관한 윤리적 추론 자체가 *상황화된* 것으로 다루어지는 것이 가장 좋습니다. 추상적 원리보다 문화사적·생태학적 맥락에 기반한 것입니다.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+- **전문적 판단은 안정된 성향이 아니라 상황화된 행위로 작동합니다.** Sun(2026)은 K-12 교사 487명에게 GenAI 수업 비네트 네 개를 전문적 적절성과 실행 의도에 대해 각각 판정하게 하여 1,948쌍의 관측을 얻었습니다. 그 표본에서 교사 453명(93.0퍼센트)이 적어도 한 번은 판단을 바꾸었고, 교사 간 분산은 0.693, 교사 내 분산은 0.628이었습니다([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). 일반적 책무성 지향은 사례 수준 판단을 예측하지 못했지만(b = −0.033) 전문적 정직성은 예측했으며(b = 0.289), 이는 교수 판단을 성향이 아니라 사례로 가르치도록 뒷받침합니다.
 
 상황 학습은 [[embodied-learning|구현된 학습]](둘 다 인지가 맥락과 행동에 기반함을 강조합니다), [[distributed-cognition|분산 인지]](사람, 도구, 맥락에 분산된 학습), [[experiential-learning|경험 학습]], 그리고 [[constructivist|구성주의]] 이론과 긴밀하게 연결됩니다. AI 교육에서 그것은 맥락이 분리되고 구체화되지 않은 학습에 대한 비판의 토대가 됩니다. 학습자를 실제적 실천에 닻을 붙잡아 두는 AI 설계는 지속 가능한 학습이 요구하는 상황성을 보존합니다.
 

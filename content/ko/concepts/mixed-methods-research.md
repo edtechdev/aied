@@ -1,13 +1,13 @@
 ---
 title: 혼합 방법 연구
 created: "2026-08-24T02:10:00-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-12-10T20:05:43-05:00"
 type: concept
 research_method: [survey]
 confidence: high
 methods: [mixed-methods-research, qualitative-research, quantitative-research, research-methods-aied]
 translation_of: concepts/mixed-methods-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T08:22:50-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,7 @@ connected_articles: [genai-over-reliance-learning-2026, t2i-competence-paradox-2
 - **풀링 없는 통합.** [[wang-reflective-ai-use-engagement-programming-2026|Wang과 Zhao (2026)]]는 설문지(N = 131), 66개의 Critical Engagement 텍스트에 대한 인간 코딩, 그리고 서로 다른 표본에서 나와 결코 병합되지 않는 프로그래밍 로그(N = 1,423)를 조율하며, AI 없는 추적 분기에 확인적이 아닌 경계 검증 역할을 부여합니다 — 각 연구선에 나란히 보고되는 것이 아니라 구별된 추론적 임무가 주어집니다.
 - **설계와 평가.** [[genai-feedback-design-multisite-experiment|GenAI 피드백 설계에 관한 다기관 실험]]은 실험적 결과 측정을 학습자로부터의 질적 피드백과 결합하여, 양적 효과 추정을 설계 안내와 통합합니다.
 - **대규모 시험 내부의 과정 증거.** [[mata-sustaining-ai-enabled-student-support-2026|Mata et al. (2026)]]는 8개 학기에 걸친 8,708명 학생의 4년 무작위 평가에 대한 시스템 관찰과 행정진과의 논의를 짝지어, 0.05 표준편차의 효과를 탐지할 수 있도록 설계되어, 동일한 연구가 [[conversational-ai|챗봇]] 프로그램을 지속시킨 조직적 조건을 설명하면서 GPA와 지속성에 대해 단단히 경계 지어진 귀무 결과를 보고합니다.
+- 한 갈래는 그것이 수집된 비교 자체를 잃을 수도 있습니다. 세 캠퍼스의 짝지은 설문에서 교직원 34명과 학생 234~235명이 평행한 문항 10개에 답했고, 교직원 33명과 학생 121명의 자유 응답은 이어서 하나의 주제 분석으로 합쳐졌습니다. 평정은 역할별로 비교할 수 있었지만 서술은 그럴 수 없었습니다. 두 서술 사이의 괴리 — 교직원이 학생보다 탐지기를 더 높게 평정했으나 어느 역할의 자유 응답도 그것을 지지하지 않았습니다 — 는 해석 불가능한 채로 남았습니다. 통합은 [[qualitative-research|질적 갈래]]가 양적 갈래가 비교하는 집단 변수를 지니기를 요구합니다([[roe-genai-future-feedback-student-staff-perspectives-2024|Roe et al., 2024]]).
 
 - **정책 현상의 삼각검증.** EdTech의 학생 프라이버시 이연에 관한 연구는 12개의 반구조화된 인터뷰를 두 명의 코더가 평가자 간 신뢰도(평균 Cohen's κ = 0.781)를 위해 점수를 매긴 48개 플랫폼 문서 감사와 짝짓고, 프라이버시가 왜 연기되는지를 설명하는 데 인터뷰를, 이연이 만들어내는 공개 패턴을 보여주는 데 감사를 사용합니다 — 어느 연구선만으로는 주장을 뒷받침할 수 없는 수렴 설계입니다([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026)]]).
 

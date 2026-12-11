@@ -1,7 +1,7 @@
 ---
 title: 教授法的エージェント
 created: "2026-10-10T22:45:47-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:13:59-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-11-27T10:10:00-05:00"
+source_updated: "2026-12-05T06:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learning-gains, pedagogical-safety, agentic-ai, ai-education, intelligent-tutoring, scaffolding, metacognition, feedback, collaborative-learning, llm, generative-ai, student-experience, knowledge-tracing, self-regulated-learning, human-in-the-loop-ai, cognitive-offloading, benchmark, ai-ed-evaluation, socratic-method, teacher-role, ai-avatars-and-synthetic-instructors]
-connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026]
+connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, aref-designed-to-fail-agent-usability-typology-2026, liu-genai-agents-education-systematic-review-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -49,6 +49,7 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 ## ナレッジベースで教授法的エージェントがどう研究されるか
 
+- **33件の実証研究にわたる4つの役割、そして支配的な1つ。** [[liu-genai-agents-education-systematic-review-2026|Liu ら（2026）]]は、2022年から2025年の文献を、認知的・認識論的エージェント、自己調整支援エージェント、情動支援エージェント、人間とAIの相互作用エージェントに整理する。最も多いのは自己調整支援の役割であり、情動支援と相互作用のエージェントはまだ薄い。したがって、ウェルビーイングやAIリテラシーについての主張を担う役割に、最も少ないエビデンスしかないことになる。
 - **ピアかチューターかは相互作用が生み出す役割であり、社会的な振る舞いで判断される。** [[lin-ai-peer-collaborative-math-learning-2026|Lin ら（2026）]]は、7 人の専門研究者に、Big Five のペルソナと動機づけの変調を備えた適応的なエージェントと二次方程式を解かせ、その後インタビューしました。参加者は、エージェントが判断しない空間をつくり、暫定的に推論し、適切な不完全さを示し、彼らのペースを尊重するときにピアとして読み、盲目的に同意し、早く答えを明かし、進む方向を固定するときにチューターとして読みました——この移行は正しさではなく統制によって駆動されました。ある参加者はエージェントの誤りを愛らしいと感じ、別の参加者はそれを役に立たないと感じたため、ピアらしさとピアとしての有用性は乖離し、捏造された共有の歴史（「私が言っていないことを言ったと主張する」）は、どんな誤った答えよりも速く信頼を壊しました。
 **会話型エージェントのデザインとアーキテクチャ。** 繰り返す糸は、エージェントが何のモデルに動かされるかだけでなく、どう構造化されるかです。[[conversational-ai-tutors-framework|会話型 AI 家庭教師フレームワーク]]は、実績ある ITS の[[ai-technologies|技術]]——[[knowledge-tracing|知識トレーシング]]、情動の検出、[[student-modeling|学習者モデリング]]——が生成的家庭教師の錨になるべきだと論じ、診断的な背骨を保ちながら、[[generative-ai|生成 AI]]が柔軟な対話を供給します。マルチエージェントのデザインはこれをさらに押し進めます。[[mooc-to-maic|MAIC]]は、[[online-teaching-and-learning|MOOC]]の「N 人の学生に 1 本の動画」を、Teacher、Assistant、Classmate、Analyzer のエージェントからなる[[llm|LLM]]駆動の教室で置き換え、規模をもって[[personalized-learning|パーソナライズされた学習]]を提供します。一方で[[lecturaagents-multi-agent-teaching|LecturaAgents]]は、TASA アルゴリズムで可視的な[[teacher-role|教授]]の行動（手書き、ハイライト）を学習者のプロファイルと整合させる、[[embodied-learning|身体化された]] ProfessorAgent を加えます。親と子のチューリングさえ、[[paratutor-parent-child-tutoring|ParaTutor]]では 2 つのエージェントの問題になります。役割が分離された足場は、汎用のチャットボットに親を置き換えさせるのではなく、親を中心に置き続けます。同じ役割ベースの論理は、[[instructional-agents-multi-agent-course-gen|Instructional Agents]]にも現れます。Teaching Faculty、Designer、TA、Program Chair の各エージェントが ADDIE を横断して協働し、コース教材を生成します。
 
@@ -57,6 +58,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 **汎用の単一エージェントではなく、オーケストレーターと専門のサブエージェント。** [[kozachek-orchestrating-scaffolding-agents-2026|Kozachek and Janson (2026)]] は、各ラウンドを、一つの足場かけの機制（概念的、手続き的、戦略的、メタ認知的）を担うサブエージェントへ振り分け、セッションをまたいで学習者プロファイルを保持し、応答を検証済みのコース教材に接地させています。彼らの実演では、機制だけでなく提供の順序が、学習者がコンセプトマップにどれだけ追加したかを予測しました。これにより、役割の分離と順序づけは、プロンプトの文言ではなくアーキテクチャの一部になります。
 
 **教えること対解くことの行動。** 中心的な実証的な知見は、答えを生み出すことは学習支援ではないということです。[[measuring-llm-tutors-teach-vs-solve|LLM の家庭教師が教えるか解くかの測定]]は、チューリングのベンチマークにおける「解く」得点と「教授法」の得点がわずかにしか相関しないことを示します（8 モデルにわたって r = 0.421）。これは、ベンチマークが——導きの問い、較正されたヒント、非開示的な足場といった——教授法志向の基準を別個に報告しなければならないと論じます。これは[[stanford-evidence-base-ai-k12-2026|チューリング特有の対汎用の AI]]のエビデンスと一致します。[[guardrails|ガードレール]]を備えた教授法的にデザインされた家庭教師は、生の汎用チャットボットが生み出す試験の得点の低下と抑制された推論を緩和し、[[desirable-difficulties|望ましい困難]]と生産的な苦闘を短絡させるのではなく保ちます。しかし、ベンチマークは、足場を張られた家庭教師でさえ実際の現場でどれだけうまく働くかを過大評価しえます。[[rethinking-scaffolding-llm-tutors|LLM の家庭教師における足場の再考]]は、現実の学生がチャットボットの教授法的な枠組みを頻繁に迂回することを見出します。エージェントの目標と学習者自身の目標の不一致に対する合理的な応答です——したがって、受け入れは仮定されるのではなく評価されなければなりません。
+
+抑制的な構成それ自体では十分ではない。58名と56名の中学2年生を対象とした2つの3週間プロジェクトでは、答えではなく足場づくりをするように設定されたCoze製の教授エージェントが、多視点（19.91対17.70）、統合（23.09対20.29）、創造的思考を分離した一方、[[critical-thinking|批判的思考]]は19.05から19.52にとどまり、分離に失敗した唯一の次元だった（t = −1.214、P = .230）。差を生んだ再設計（20.12対18.41）は、モデルではなく課題を変えた。学生は意図的に誤ったコードを修復し、エージェントの提案に同意するかどうかを判断した（[[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang ら（2026）]]）。
 
 **チューリングと協働における役割。** エージェントはますます、答えを与える者としてではなく、促進者と媒介者として位置づけられます。[[niari-ai-pedagogical-mediator-collaborative-learning|Niari の教授法的媒介フレームワーク]]は、[[collaborative-learning|協同学習]]における AI を、相互作用的、認識論的、規制的な媒介者として再考します。教師や[[agency|学習者の主体性]]を追いやることなく、参加と共有された[[regulation|規制]]に足場を張ります。具体的には、[[golrang-propact-pair-programming-2026|協働的な AI チューリング（ProPACT）]]は、協働そのものを教授の対象として扱い、二者の破綻を最長 30 秒先まで予測し、[[metacognition|メタ認知]]を保つ最小限の侵入の足場を届けます。[[embodied-inquiry-ai-facilitator-physics-2026|促進者としての AI を用いた身体化された探究]]は、AI が手を使った模型づくりを、構築された模型の適用を促進することで補いられることを示します。一方で[[robot-assisted-language-learning-meta-analysis-2026|ロボット支援の言語学習のメタ分析]]は、成果がロボットのエージェントの技術的な洗練よりも、教授の中でどう位置づけられるか（グループベースの相互作用）を追うことを見出します。エージェントが演じる*役割*だけで十分なのか、それとも*振る舞いも適応*させなければならないのかは、[[liao-role-adaptive-ai-companion-book-talk-2026|Liao (2026)]]によって問われます。ある[[k-12|初等]]の「読書の語らい」の研究は、固定された「学生の同輩」の伴走的なものがより長い相互作用を持続させた一方で、学生の主体性を抑え、「[[affective-computing|情動的な]]上限」（弱い感情的・未来志向の省察）に達したことを見出し、役割の*ラベリング*は、一枚板の単一役割デザインではなく、役割に*適応的な*相互作用の論理と対にされなければならないと論じます。
 
@@ -85,11 +88,15 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 
 [[he-metateacher-lite-efl-agents-2026|He ら（2026）]]は、分野を意識した圧縮とハイブリッドなルーティングの設計によって、EFL エージェントを 2150 MB から 420 MB に削減し、83.1% の教授法的な正確さを測定したと報告しています。ただし、その成果は学習者の成果ではなくシステムの指標でした。
 
+役割の分布は、この文献で報告されないままになっている部分である。[[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez ら]]による持続可能な開発のための教育における生成AIの25研究のスコーピングレビューでは、ツールは圧倒的に、答えて説明するチューターとして位置づけられ、学生が立場を擁護しなければならない討議のパートナーとしてはまれにしか位置づけられていなかった。記述された課題のうち44件が、誰が立場を保持したかについて分析された。学習者が保持したのが8件、モデルが提供したのが3件、モデルを神託として扱った7件の研究ではどちらの当事者も論じる必要がなかった。コースが教えていると述べた能力と、エージェントに与えられた役割は一致しておらず、25件の研究のうち19件は能力の枠組みをまったく名づけていなかった。
+
 - **教授法と技術革新のテーマは大きいが、帰属の根拠は薄い。** LLM の創造性と知識生成に関する 99 件の記録を対象としたスコーピングレビューでは、そのうち **23** 件が教授法と技術革新に充てられています。それは[[pedagogical-agent|教授法的エージェント]]、[[virtual-and-augmented-reality|拡張現実・仮想現実]]環境、[[simulation|シミュレーション]]プラットフォーム、そして AI 駆動のインストラクショナルデザインを扱っています（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]）。その警告は評価の実践に直接かかわります。シミュレーションや VR の構成要素は、それ自体では LLM の寄与を実証しません。そしてこのテーマは、学習者レベルの成果とは切り離して読まれなければなりません。この件数はまた、レビューが批判的評価を行っていないため、エビデンスの強さではなく出版量を記述しています。
 
 ## 実践的な指針
 
 学習者の主体性のためにデザインし、モデルの便宜のためにではありません。解くことと教えることは分岐するので、生の答えの生成よりも、[[scaffolding|足場]]、ヒント、[[socratic-method|ソクラテス的な問いかけ]]、[[misconceptions|誤概念]]の狙い撃ちといった、チューリング特有のガードレールを好みます。支援を、単一の汎用インターフェースを通じてではなく、利用者の役割（親対子ども、同輩対同輩）ごとに配分し、協働を足場を張る有効な対象として扱います。学生が足場を受け入れると想定しないでください。実際の文脈で受け入れを評価してください。[[ai-tutor-authoring-promptdecipher|PromptDecipher]]が、ボットの応答に対する教師の QA を第一級の活動とすることで行うように、作成に[[human-in-the-loop-ai|人間の監督]]を組み込みましょう。そして、品質が保たれるところではより安いバックエンドを選びましょう。教える得点と解く得点は別個に報告し、生成された内容を、生成が有用さと等しいと仮定するのではなく、利用者で検証しましょう。
+
+エージェントを構築あるいは導入する前に、その設計が学習目標を強制しているかを確認すること——段階的なヒント、答えが解放される前に要求される推論、不確実性の信号、学生が何を寄与したかの記録。[[aref-designed-to-fail-agent-usability-typology-2026|Aref（2026）]]は、これらの特徴の欠如を、学生の誤用ではなく設計の失敗と名づけ、トレーサビリティを倫理的な利用の前提条件として扱う。この類型論は概念的なものであり、その類型はまだ測定可能ではない。
 
 学習者の選好は足場の質の貧しい代理です。AI 支援の数学モデリングにおける学生は、Peer と Teaching Assistant の役割で最も良い成績を収めた一方で、より指示的な Tutor と優秀な学生の役割を有用性と[[self-efficacy|自己効力感]]について最も高く評定しました（[[preferred-scaffolding-ai-mathematical-modeling|Zhu, Yang and Yang (2026)]]）。
 

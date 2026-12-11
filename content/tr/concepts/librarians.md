@@ -1,7 +1,7 @@
 ---
 title: "Kütüphaneciler"
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:41:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, academic-integrity, human-ai-collaboration]
 pedagogy: [scaffolding, inquiry-based-learning, collaborative-learning, metacognition]
@@ -12,7 +12,7 @@ audience: [librarians, learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/librarians
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,8 @@ connected_articles: [ai-assisted-seminar-learning-information-literacy-2026, gen
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
 > **Kütüphaneciler** — bilgi okuryazarlığı öğreten, araştırma danışmalarını yürüten, koleksiyonlar ve erişim sistemleri kuran ve giderek YZ arama ve öneri araçlarına insan karşılığı olarak konumlanan kütüphane ve bilgi uzmanlarıdır. Araştırmalarda, bir modelin çözemeyeceği güvenilirlik sorununu — bir patentin, teknik bir standardın veya bir sektör raporunun güvenilmeye değer olup olmadığını — ele alan kişiler olarak ve ders ile politika ortak tasarımında eş olarak görünürler. [[ai-education|Eğitimde Yapay Zeka]] içindeki yerleri bu nedenle iki katlıdır: kaynak değerlendirme ve arama stratejisi öğreten eğiticiler olarak ve YZ erişimi çevresinde kurulmuş sistemlerin içindeki [[human-in-the-loop-ai|insan katmanı]] olarak.
+
+Metin seçimi, artık bir aracın bulunduğu çalışma parçalarından biridir. Bird'ün kod yazmadan kullanılan arayüzü, ince ayarlı bir transformerı hesaplamalı dilbilim öznitelikleriyle birleştirerek yapıştırılan bir metin için Anahtar Evre, okuma yaşı ve sıralanmış sözcük dağarcığı döndürür ve hiçbir tek model ailesinin yaklaşamadığı 0,996 F1 değerine ulaşır ([[bird-multimodal-educational-literature-2026|Bird, 2026]]).
 
 ## Dikkate Alınması Gereken Sorular
 
@@ -59,9 +61,11 @@ Gerginlik iki yönde de keser. YZ’nin en kötü başa çıktığı vakalar gü
 
 ## Ortak tasarım, işbirliği ve doğrulamanın maliyetini kimin üstlendiği
 
-Kütüphaneciler hizmet sağlayıcı olarak değil ortak tasarımcı olarak da görünür. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand ve Fundator]], Purdue Üniversitesi’nde Algorithmic Literacy için Partners programını belgeler — akademik kütüphanecilerin kolaylaştırdığı, lisans öğrencileri ile öğretim üyelerinin YZ kurs [[educational-policy-ai|politikaları]] ve YZ bütünleşikli [[group-work|grup projeleri]] ortaklaşa ürettiği altı haftalık bir öğrenci–öğretim üyesi öğrenme topluluğu. Yazarlar bunu, öğrencilerin [[ai-misuse-learning-harm|YZ’yi kötüye kullanması]]na ilişkin eksiklik temelli anlatılara bir alternatif olarak çerçeveler ve SPIRaL programının öğrenci yansımaları bilgi okuryazarlığının yeniden öğrenildiğini gösterir: katılımcılar başlangıçta onu kaynak değerlendirmeyle özdeşleştirmiş, ardından onu [[agency|öğrenen etkenliği]] temsil yetkisi ile bağlantılı katmanlı bir bilimsel uygulama olarak okumaya yönelmiştir. Kaynakları denetlemekten bilgi üretimini yargılamaya uzanan bu dönüşüm, kütüphanecinin üretmek için konumlandırıldığı dönüşümdür.
+Kütüphaneciler hizmet sağlayıcı olarak değil ortak tasarımcı olarak da görünür. [[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand ve Fundator]], Purdue Üniversitesi’nde Algorithmic Literacy için Partners programını belgeler — akademik kütüphanecilerin kolaylaştırdığı, [[undergraduate-education|lisans öğrencileri]] ile öğretim üyelerinin YZ kurs [[educational-policy-ai|politikaları]] ve YZ bütünleşikli [[group-work|grup projeleri]] ortaklaşa ürettiği altı haftalık bir öğrenci–öğretim üyesi öğrenme topluluğu. Yazarlar bunu, öğrencilerin [[ai-misuse-learning-harm|YZ’yi kötüye kullanması]]na ilişkin eksiklik temelli anlatılara bir alternatif olarak çerçeveler ve SPIRaL programının öğrenci yansımaları bilgi okuryazarlığının yeniden öğrenildiğini gösterir: katılımcılar başlangıçta onu kaynak değerlendirmeyle özdeşleştirmiş, ardından onu [[agency|öğrenen etkenliği]] temsil yetkisi ile bağlantılı katmanlı bir bilimsel uygulama olarak okumaya yönelmiştir. Kaynakları denetlemekten bilgi üretimini yargılamaya uzanan bu dönüşüm, kütüphanecinin üretmek için konumlandırıldığı dönüşümdür.
 
 Rolün sınırlarını belirleyen iki dal daha vardır. [[pearls-epistemic-verification-2026|PEARLS çerçevesi]], altı doğrulama boyutundan üçüne Access (Erişim), Legitimacy (Meşruiyet) ve Source (Kaynak) adını verir ve doğrulamanın veri tabanı erişimi, disiplin dilini ve bazen ücretli araçları tükettiğini not eder — dolayısıyla daha az kaynağa sahip olan öğrenenler, sorumlu kullanımı kanıtlama yükünü daha ağır taşır ve kütüphaneciler, ortak tasarımın gerektirdiği taraflar arasında adlandırılır. [[aarc-ai-research-competency-2026|AARC çerçevesi]] öğretim hedefini açık kılar: doğrula, atıf yap ve yansıt — araştırma süreci üzerinden, ürüne değil değerlendirilen yinelenen taahhütler olarak; uydurma ve önyargıyı tespit etmek dahil. [[hingle-collaborative-ai-literacy-2025|Hingle ve Johri]]’nin derlemesi, kütüphanelerin halihazırda kullandığı tasarımların aktığını gösterir: grup çalışmasının bilgi okuryazarlığına yararları [[ai-literacy|YZ okuryazarlığı]] öğrenimine genelleşir; [[agentic-ai|YZ ajanları]] eş olarak dahil olduğunda bile.
+
+Rolün yukarıdaki çalışmaların ölçmediği bir işgücü tarafı da vardır. Murph, mesleğin üretken YZ'ye yanıtının neredeyse tamamen öğrencilere yöneldiğini savunur — tek seferlik istek metni oturumları, birinci sınıf yazarları için etik slaytları — oysa araçların kütüphanecinin kendi görevlerine ne yaptığı sorulmamıştır. Bu maruz kalma meslek çizgisinin altında yoğunlaşır: Copilot'u denemesi söylenen destek personeli ve kütüphanenin saatlerini bağlı olduğu öğrenci çalışanları. İşin yargı oluşturan parçaları aynı zamanda devredilmesi en kolay olanlardır; herhangi bir kadro kararından önce gelen bir [[deskilling|beceri kaybı]] riski. Kütüphanecilik %82,5 kadındır; bu da mesleğin eğitimsiz bıraktığı katmanı planlama değil bölüşüm sorunu yapar ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Eğitimde Yapay Zeka için çıkarımlar
 

@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: פלטפורמת EdTech
 created: "2026-10-12T19:20:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -81,8 +81,10 @@ connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tuto
 ### מודל הפלטפורמה חשוב: פתוח לעומת קנייני
 
 - **פלטפורמות קנייניות** יוצרות חסמי מחקר: חוקרים שרוצים לשחזר או להרחיב ניסויי [[adaptive-learning|למידה מסתגלת]] מוגבלים לעתים קרובות למספר מצומצם של פלטפורמות סגורות.
-- **פלטפורמות פתוחות** מורידות את החסם הזה. **OATutor** היא מערכת החונכות האדפטיבית הראשונה בקוד פתוח שנבנתה על עקרונות ITS — מאגר קוד ברישיון MIT עם ספריית תוכן אלגברה ב-Creative Commons, הערכת שליטה [[knowledge-tracing|עקיבה אחר ידע]], ובדיקת A/B מוטבעת — ומאפשרת לחוקרים לשנן, לנסות ולפרסם את המערכת המלאה מקצה-לקצה. ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
-- **השקיפות היא טעונה-מראש.** באותה ביקורת של 48 מדיניות פלטפורמה, איסוף נתונים ושיתוף צד-שלישי נחשפו באופן טול comparatively-well בעוד גילוי ואחריותיות ספציפיים-AI איחרו, ו-16 מתוך 48 פלטפורמות (33%) לא עשו גילוי AI משמעותי למרות מאפייני AI גלויים ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+- **פלטפורמות פתוחות** מורידות את החסם הזה. **OATutor** היא מערכת החונכות האדפטיבית הראשונה בקוד פתוח שנבנתה על עקרונות ITS — מאגר קוד ברישיון MIT עם ספריית תוכן אלגברה ב-Creative Commons, הערכת שליטה [[knowledge-tracing|עקיבה אחר ידע]], ובדיקת A/B מוטבעת — ומאפשרת לחוקרים לפצל, לנסות ולפרסם את המערכת המלאה מקצה-לקצה. ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
+- **השקיפות היא טעונה-מראש.** באותה ביקורת של 48 מדיניות פלטפורמה, איסוף נתונים ושיתוף צד-שלישי נחשפו באופן סביר יחסית בעוד גילוי ואחריותיות ספציפיים-AI איחרו, ו-16 מתוך 48 פלטפורמות (33%) לא עשו גילוי AI משמעותי למרות מאפייני AI גלויים ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+
+- **פתיחות באה לידי ביטוי באימוץ, לא רק בנוחות מחקרית.** לאורך 43 מחקרים של AI בתוך מערכות ניהול למידה, Moodle אירחה 44.4% מהיישומים, שהמחברים מייחסים ל-REST APIs ולתמיכת LTI שלה; Canvas ו-Blackboard נכנסו בעיקר דרך ממשקי אנליטיקה ארגוניים ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
 
 - **ממשק ה-API של ה-LMS מגביל את מה שפלטפורמה משולבת-משחק יכולה להעריך.** פיילוט היפרגמיפיקציה שייצר עולם ניתן-משחק מתוכן Blackboard לא יכול היה לרנדר שאלות אמריקאיות או פתוחות, מכיוון שאסימונים בטווח-תלמיד לא החזירו תוכן שאלה ולא היה נקודת קצה לפרסום תשובות זמן-הרצה ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **בידוד ועלות הם משתני עיצוב פלטפורמה.** VISMATIC משייכת קונטיינרים ללא-שורש — שבניגוד ל-JupyterHub, מונעים תנועה לצד ופגיעה במחשבים — עם טלמטריית תהליכים ברמת-API, ומריצה 19 סטודנטים ו-1,880 אירועים בלוג על צומת Raspberry Pi 5 יחידה מדורגת ל-10 עד 20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).

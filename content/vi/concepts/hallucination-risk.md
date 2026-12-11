@@ -1,7 +1,7 @@
 ---
 title: "Rủi ro ảo giác (Hallucination Risk)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-11T00:04:20-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,9 +11,9 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 translation_of: "concepts/hallucination-risk"
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -80,3 +80,5 @@ Phát hiện là một chuyện; khuynh hướng chịu nhìn là chuyện khác
 - **"Sai sót lộ ra ngay khi xuất hiện."** Một AI chẩn đoán bài toán viết tay có thể **bịa ra những trích dẫn bằng chứng không hề tồn tại trong khi tuyên bố chắc chắn**. Thất bại ở đây không phải một câu trả lời nghe hợp lý nhưng sai; đó là bằng chứng bị bịa ra được trình bày với vẻ chắc chắn, kiểu khó bắt nhất vì nó đọc lên đúng như loại bằng chứng mà một người đọc cẩn thận muốn có.
 - **"Đầu ra không có trích dẫn chỉ là vấn đề hình thức."** Trong một khóa học sau đại học đã thay sách giáo trình thương mại bằng các bài đọc do AI tạo ra, chỉ **khoảng 0.80% trong 4,487 trang được ghi nhận có trích dẫn trong văn bản theo kiểu APA**. Đó là sự vắng mặt của nguồn gốc trên toàn bộ tập hợp, không phải một thiếu sót thỉnh thoảng, và nó có nghĩa là việc kiểm chứng không có điểm khởi đầu.
 - **"Ảo giác là vấn đề sinh nội dung của mô hình mà các mô hình mới hơn sẽ giải quyết."** Khoảng tỷ lệ trải từ 10-40% trên 125 nghiên cứu, đó là thuộc tính của nhiệm vụ và của cách triển khai cũng nhiều như của mô hình. Giảm tỷ lệ là tiến bộ thật và không thay đổi việc người đọc phải có khả năng kiểm tra.
+
+Tỷ lệ lỗi không phải một con số duy nhất. Một tổng quan hệ thống 53 nghiên cứu thực nghiệm về AI sinh tạo trong giáo dục đại học của [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva và các cộng sự]] báo cáo tỷ lệ bịa đặt theo từng lĩnh vực từ 12 đến 28 phần trăm, chỉ 16 phần trăm nội dung khóa học được tạo đáp ứng các tiêu chí chất lượng của tổng quan, và độ chính xác gần tuyệt đối trên các nhiệm vụ tập đóng nhưng sụp đổ khi các mục rơi ra ngoài phân phối huấn luyện. Mô thức này quan trọng với bất kỳ ai đặt ra một quy tắc kiểm chứng: một mô hình đáng tin trên những câu hỏi bạn đã từng hỏi không vì thế mà đáng tin trên những câu bạn chưa hỏi.

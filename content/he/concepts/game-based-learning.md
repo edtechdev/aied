@@ -1,13 +1,13 @@
 ---
 title: למידה מבוססת משחק
 created: "2026-10-12T19:40:00-04:00"
-updated: "2026-11-23T14:00:00-05:00"
+updated: "2026-12-10T20:01:00-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -49,6 +49,7 @@ GBL מעוגנת בתיאוריות [[motivation|מוטיבציה]], [[student-e
 - **סוכנים [[conversational-ai|שיחתיים]] של AI במשחקי סימולציה:** Wenzel, Geiger, ו-Liening (2026) מפיקים את מסגרת CAIS-GBL — ארבעה עקרונות עיצוב וחמש-עשרה תכונות עיצוב לסוכנים שיחתיים של AI בלמידה מבוססת-משחק דיגיטלית — ממטא-דרישות מונעות-תיאוריה החולמות על מעורבות קוגניטיבית, מוטיבציונית, [[affective-computing|אפקטיבית]], ו[[sociocultural-learning|סוציו-תרבותית]], עם עמדת שוויון ([[equity-in-ai-education|שוויון]]) בעיצוב. הסוכן המומשטח שלהם (Lara) במשחק סימולציה עסקית קובל בחיוב למעורבות קוגניטיבית ול[[community-of-inquiry|נוכחות חברתית]] ולתמיכת [[self-regulated-learning|למידה עצמית-מוסדרת]], ומתייחס לפער הנפוץ של משוב [[formative-assessment|מעצב]] מוגבל ורפלקציה מובנית במשחקי סימולציה.
 
 - **יעילות AI-GBL:** [[meta-analysis-systematic-review|סקירה שיטתית]] של 55 מחקרי למידה מבוססת-משחק נתמכת-AI מוצאת השפעות חיוביות על ידע, מוטיבציה פנימית ומעורבות אפקטיבית, אך רק 4 מחקרים (7%) עמדו בסף האיכות-הגבוהה שלה ורק 4 (7%) היו [[rct|ניסויים מבוקרים אקראיים]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]). היעילות תלתה ביישור מנגנון ה-AI עם [[learning-theories|תיאוריית למידה]] מצוינת.
+- **מודלים נלמדים לעתים נדירות סוגרים את הלולאה, והניסוי הנקי היה אפסי.** סקירת PRISMA של 49 מחקרי למידת מכונה במשחקים מצאה שרוב המודלים רק חוזים משחק — חמישה מתוך 31 אומתו ברמת הלומד, שניים השתמשו במדיניות נלמדת — והניסוי האקראי הגדול ביותר שלה העלה את ההתקדמות במשחק (5.60 לעומת 4.49 שלבים) בלי להעלות תשואות למידה (6.60 לעומת 6.87 נקודות, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
 - **סטודנטים כמעצבי-משחק ולא כשחקנים:** [[karampa-students-game-designers-ai-literacy-2026|Karampa et al. (2026)]] הובילו 22 תלמידי יסודי בני 8–12 בעיצוב משחק-לוח בריחה מוגבר על מידע-כזב, בערימה של [[project-based-learning|למידה מבוססת-פרויקטים]] עם [[design-thinking|חשיבת עיצוב]] ומסגרת חדר-הבריחה Room2Educ8. אוריינות [[ai-literacy|בינה מלאכותית]] מרוכבת בשאלון DigComp 3.0 בן 20 פריטים עלתה מ-3.684 ל-4.309 בסולם בן 5 נקודות, t(21) = −21.086, p < .001, וכל חמשת תחומי-הכשירות השתפרו. הכיתה הפיקה 11 הצעות עם פרומפטים של AI ומיזגה אותן למשחק אחד שניתן לבנות. [[self-report-measures|דיווח-עצמי]], כיתה אחת, וללא קבוצת ביקורת.
 
 - **[[generative-ai|GenAI]] כמחבר המשחק, לא כשחקן בו:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] נתנו למודל לנסח שבע דמויות וחומר נרטיבי למשחק תפקידים מסתורי לא-מקוון, והמשחק לאחר מכן גבר על הרצאתו של אותו מרצה בניסוי אקראי של 42 בכל זרוע (η² חלקי = 0.566). הסטודנטים מעולם לא השתמשו בבינה מלאכותית, ולכן האפקט שייך לפורמט.
@@ -56,6 +57,8 @@ GBL מעוגנת בתיאוריות [[motivation|מוטיבציה]], [[student-e
 - **פצלו את הבינה המלאכותית למאמן דיאלוג ולמנוע קושי.** סביבת Roblox מוגברת-AI לחשיבה חישובית בחטיבה העליונה ציוותה דמות לא-שחקנית מבוססת GPT-4, מוגבלת לשתיים-שלוש משפטים ואסורה במתן תשובות, עם מנוע מבוסס-כללים שקבע קושי לפי זמן-לפתרון ושיעור שגיאות ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]]).
 
 - **חדרי בריחה עם צ'אטבוט בתוך המשחק.** תהליך בנייה של חודשיים הפיק חדר-בריחה תלת-ממדי מבוסס-דפדפן לאבטחת-סייבר בגן-עד-תיכון, עם לוח GPT-4o מוטמע כרובוט שהתלמידים יכולים לחקור אותו; מורים הצטרפו לסבב השני וסגרו קיצור-דרך בשרשרת החידות ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]]).
+
+- **התקן, ולא המשחק, יכול להיות יחידת היצירה.** Ashley (2026) מציע את מסגרת Standards-to-Simulation: Perplexity AI קורא מדריך הכנה ממלכתי להסמכה ומפיק פריטי טיוטה מתויגים לכשירויות ולרמות עומק-ידע, Gemini Notebook בונה מחדש את הסט המאומת כהערות לימוד, פודקאסטים בשני קולות ותסריטי וידאו, והנכסים מיוצאים ל-Kahoot, ל-Genially או לתרחיש מציאות מעורבת ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). הטענה היא על ההפקה ולא על המשחק — זמן הסגל עובר מניסוח פריטים לאימותם, כשכל פריט נשאר ניתן-לייחוס לתוכנית ההסמכה. זו מסגרת מושגית בלי קוהורטה ובלי מדד תוצאה, ולכן היא אינה אומרת דבר על האם המשחקים שמתקבלים מלמדים טוב יותר ממדריך חזרה סטטי.
 
 סיבוב ניחוש יכול ללמד משהו שכתיבת פרומפט לבדה אינה מלמדת. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo and Driscoll (2026)]] בנו את PicPrompt, שבו שחקן אחד כותב פרומפט שמודל טקסט-לתמונה מפיק ושאר השולחן מנחשים את הפרומפט המקורי לפני הצבעה על הניסיון הקרוב ביותר, והריצו אותו עם 22 תלמידים מכיתה ב' עד ט' באתר למידה לא-פורמלי. כתיבת פרומפט וצפייה בתמונה מלמדים קשר סיבתי, אך ניחוש הפרומפט של אדם אחר מתוך התמונה הוא המקום שבו קריאתו של הצופה מתגלה כלא-הכוונה של הכותב, וזה מה שהופך בחירת מילים ודיוק למשמעותיים. הידע המדווח-עצמית של כתיבת פרומפט עלה מ-2.23 ל-2.73 בסולם ארבע נקודות (p = .118, d = 0.35), והחלק שמעולם לא כתב פרומפט ירד מ-8 מתוך 22 ל-1.
 

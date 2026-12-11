@@ -1,7 +1,7 @@
 ---
 title: "পেশাভিত্তিক শিক্ষায় এআই"
 created: "2026-11-16T22:40:00-05:00"
-updated: "2026-11-29T15:27:48-05:00"
+updated: "2026-12-10T21:13:34-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -13,7 +13,7 @@ contributors: [editor]
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -52,6 +52,8 @@ ai_assist:
 এখানে প্রতিটি পেশা এমন একটি বিচক্ষণতার সনদ দেয় যা বাইরে দেওয়া যায় না এবং এখন প্রতিটিকেই প্রমাণ করতে হয় যে ওই বিচক্ষণতা প্রয়োগ করা হয়েছিল। তিনটি প্রতিক্রিয়া বারবার দেখা যায়। প্রথমটি হলো প্রমাণকে অনুশীলনের কাছে আনা: OSCE কেন্দ্র, ক্লিনিক্যাল অনুমোদন, স্টুডিও পর্যালোচনা, শিক্ষক পরিদর্শন। দ্বিতীয়টি হলো নিদর্শনের বদলে প্রার্থীকে পর্যবেক্ষণ করা — এখান থেকেই দূরবর্তী প্রক্টরিং ও তত্ত্বাবধান আসে এবং নার্সিং সাহিত্যে এর মূল্য নজরদারি ও ন্যায়বিচার হিসেবে ধরা হয়। তৃতীয়টি হলো প্রবেশদ্বার যা চায় তা বদলানো, [[assessment-validity|বৈধতা]]-সংক্রান্ত সেই যুক্তি অনুসরণ করে যে ভুল ধারণার পরীক্ষা, সঠিক ধারণার কঠিন পরীক্ষার চেয়ে খারাপ।
 
 পেশাগুলোর এমন একটি সুবিধা আছে যা শিক্ষাক্ষেত্রের নেই: একটি বাহ্যিক সংস্থা আছে যাকে প্রবেশদ্বার পুনর্নির্ধারণের অনুরোধ করা যায়। তাদের আছে সংশ্লিষ্ট ঝুঁকিও, যা হলো প্রবেশদ্বার সরঞ্জামের চেয়ে ধীর গতিতে নড়ে। ইতালীয় আইন-পরীক্ষা গবেষণাটি হলো একটি পেশার নিজস্ব প্রবেশদ্বারকে মডেলের বিপরীতে মাপার সবচেয়ে স্পষ্ট উদাহরণ, বিতর্ক করার বদলে।
+
+**কিছু পেশায় প্রতিবেদনটাই প্রদর্শনী।** ফরেনসিক বিজ্ঞান শিক্ষায় এমন একটি সাক্ষ্য-সংক্রান্ত বাধা আছে যা বেশিরভাগ শাখায় নেই: একটি পুনর্গঠনের লিখিত বিবরণই স্বয়ং কাজ-পণ্য, তাই একটি সাবলীল নথি খসড়া নয়, প্রমাণ সম্পর্কে একটি দাবি ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall and Preece, 2026]])। লেখকরা যুক্তি দেন যে এটি ফরেনসিক কর্মসূচিতে উৎপাদক এআই-এর দুর্বলতাগুলো আরও তীক্ষ্ণ এবং এর ব্যবহার সাধারণ উচ্চশিক্ষার চেয়ে আরও সংকীর্ণ করে তোলে, এবং পদ্ধতির যৌক্তিকতা ও ত্রুটি শনাক্তকরণই সেই দক্ষতা যা গ্রহণযোগ্য লেখা উৎপাদন করতে সক্ষম একটি ব্যবস্থার পরেও টিকে থাকে। প্রতিবেদনটি একটি পর্যালোচনা, পরীক্ষা নয়।
 
 ## পেশাদার কর্মসূচির জন্য প্রভাব
 

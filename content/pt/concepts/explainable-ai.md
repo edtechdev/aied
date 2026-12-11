@@ -1,7 +1,7 @@
 ---
 title: IA explicável
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T21:35:57-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,8 @@ Kainth (2026) argumenta que a possibilidade de contestar uma decisão se decide 
 **O que um modelo diz que usou depende da família tanto quanto dos dados.** Em sete modelos sobre uma mesma coorte, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]] constataram que abordagens simbólicas se apoiavam em fatores cognitivos e [[motivation|motivacionais]], modelos subsimbólicos em aspectos cognitivos, conhecimento aprendido e gênero, e ambos em grande medida ignoravam fatores metacognitivos, enquanto o modelo neuro-simbólico usava um conjunto mais integrado. Os mesmos estudantes e os mesmos indicadores produziram relatos diferentes do que importava, de modo que o alinhamento com a [[learning-theories|teoria da aprendizagem]] se torna uma afirmação sobre atribuições, e não sobre acurácia.
 
 As métricas usadas para certificar a qualidade da explicação não medem o ajuste. Em um estudo pré-registrado com 166 participantes comparando três métodos de saliência (LIME, Grad-CAM, Guided Backpropagation), as avaliações de satisfação e de confiança foram constantes entre as condições, uma medida de tarefa favoreceu o Grad-CAM, e as métricas matemáticas de fidelidade favoreceram o Guided Backpropagation — três famílias de evidência apontando para três métodos diferentes ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Algumas relações métrica–desempenho correram na direção oposta àquela que as métricas deveriam certificar. Uma pontuação de fidelidade é evidência sobre o modelo, não sobre se um usuário consegue agir a partir da explicação.
+
+Um recomendador pode carregar explicações e ainda assim falhar na alegação que elas deveriam sustentar: em registros de Moodle de curso único, explicações baseadas em caminho e contrafactuais mantiveram a qualidade de ranqueamento alta enquanto o viés de popularidade no nível do catálogo persistia após o treinamento de justiça e o rerranqueamento por diversidade, e a estabilidade contrafactual se manteve apenas moderada ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Nomear as características por trás de uma recomendação não diz nada sobre se o conjunto de onde ela partiu era justo.
 
 ## Ensinar explicabilidade como prática de responsabilização
 

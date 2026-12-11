@@ -7,7 +7,7 @@ pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: concepts/problem-solving
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [critical-thinking, computational-thinking, collaborative-learning, problem-based-learning, inquiry-based-learning, creativity, scaffolding, self-regulated-learning, cognitive-psychology]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, ai-assisted-collaborative-learning-model-dbr, llm-critical-thinking-teamwork-review, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-assisted-problem-posing-physics-2026, genai-feedback-design-multisite-experiment, dai-chatbots-problem-posing-primary-2026, llm-computational-thinking-physics-2026, rule-integrated-llm-tutoring-primary-math-2026, rachatasumrit-example-problem-ratio-2026, das-genai-mechanical-engineering-problem-generation-2026]
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-11T00:04:24-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -51,6 +51,10 @@ Aynı araçlar, desteklediklerini iddia ettiği beceriyi de aşındırabilir. [[
 
 Bilgi tabanının makaleleri problem çözümü farklı ama yakınsayan merceklerle ele alıyor. [[llm-critical-thinking-teamwork-review|PRISMA sistematik derlemesi]], LLM’lerin sıklıkla eksik veya hatalı yanıtlar ürettiğini; bunun da öğrencileri bilgiyi sorgulamaya, doğrulamaya ve iyileştirmeye yönelttiğini; model kusurlarının doğrulama ve düzeltme döngülerine dönüşerek [[critical-thinking|eleştirel düşünme]] ve zihinsel bağımsızlığı güçlendirdiğini buluyor. Problemleri verilmiş olarak görmek yerine, diğer çalışmalar *problem ortaya koyma* üzerinde duruyor: [[genai-assisted-problem-posing-physics-2026|öğrencileri kendi fizik problemlerini üretmeye eğitmek]] [[transfer-of-learning|transferi]] ve öz çalışmayı destekliyor; [[dai-chatbots-problem-posing-primary-2026|GenAI sohbet robotları]] ise ilkokul öğrencilerinin problem ortaya koyma kalitesini artırdı ve [[inquiry-based-learning|sorgulamaya dayalı öğrenmede]] bilişsel yükü azalttı.
 
+Problem *üretimi*, problem çözmeden ayrı bir tasarım kararıdır ve hem performansı hem tercihi değiştirebilir. 14 makine mühendisliği öğrencisiyle yapılan bir özne içi çalışmada Das ve arkadaşları, orijinal ders kitabı problemlerini [[generative-ai|üretken YZ]] tarafından yeniden yazılmış sürümlerle ve ders kitabı içeriğini YZ çerçevelemesiyle birleştiren sürümlerle karşılaştırmıştır ([[das-genai-mechanical-engineering-problem-generation-2026|Das ve ark., 2026]]). Öğrenciler YZ tarafından üretilen problemlerde (6,62) ders kitabı artı YZ (4,44) veya ders kitabı problemlerinden (3,31) daha yüksek puan aldı, ancak ders kitabı sürümlerini (0,92) birleşik (0,13) ve YZ sürümlerine (−0,23) tercih etti. Zihinsel talep problem kaynağına göre farklılaşmadı; konuya göre farklılaştı: 20 puanlık ölçekte dövme 15,13 iken eğme 7,11 idi.
+
+Yazarlar performans sonucunu, daha derin öğrenmenin kanıtı olarak değil, daha zengin bir problem temsilinin olası etkisi olarak okur ve 14 kişilik örneklemin, sabit sıranın, tek yanıtlı problemlerin ve tek model sürümünün bulguyu keşfedici kıldığı konusunda uyarır. Pratik çıkarım, üretilen problemleri ders kitabı problemlerinin tamamen yerine koymak değil, öğrencilerin senaryoyu çözümlemesine yardımcı olan iskelelerle eşlemektir.
+
 İskeleleme ve değerlendirme de merkezi rol oynuyor. Bireysel öğrencilerin süreç örüntülerinden dizi madenciliğiyle elde edilen [[adaptive-ai-scaffold-collaborative-problem-solving-2026|uyarlanabilir YZ iskeleleri]], işbirlikçi [[math-education|matematik]] problem çözmede görev üzerindeki performansı artırıyor — ancak azami iskeleleme betiklenmiş davranışı da artırdı. İskelenin yalnızca varlığı değil, içindeki yapı da onu yanıt vermeye çökmekten alıkoyan şeydir. Teşhis, niyet seçimi ve kısıtlı yanıt üretimi olarak kurulmuş kural güdümlü bir LLM öğretmeni, 40 gerçek 5. sınıf oturumunun 36’sında (\%90) öğretmeni ve öğrencileri amaçlanan sıra alma betiğine bağlı tutmuş; spoiler engelleyici ve yalnızca tamamlama kapıları erken yanıt vermeyi kesmiştir ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu ve Sun, 2026]]). Yazarların en güçlü tasarım iddiası çıkarmaya dayalıdır: öğretmen 40 oturumun 4’ünde hatalı aritmetik ürettikten sonra aritmetik öğretmenin rolünün dışında tutulmuş ve öğrenciye geri verilmiştir.
 
 Ölçüm tarafında, [[llm-computational-thinking-physics-2026|LLM’ler insan puanlayıcıları taklit edebilir]] ve büyük [[physics-education|fizik]] kurslarında [[computational-thinking|hesapsal düşünmede]] büyümeyi tespit edebilir; [[computational-thinking-educational-robotics-secondary-2026|hesapsal düşünme]] ise [[educational-robotics|eğitim robotlarının]] yalıtılmış teknik alıştırmalar yerine gerçek problem çözmeyi geliştiren açık kavramsal tutkal olarak öne sürülüyor.
@@ -58,6 +62,8 @@ Bilgi tabanının makaleleri problem çözümü farklı ama yakınsayan mercekle
 ### YZ nasıl hem yardımcı olur hem engeller
 
 YZ’nin problem çözme için ikili karakteri çalışmalar boyunca tutarlıdır. Yardımcı yanında; [[conversational-ai|sohbet robotları]] soru kalitesini artırarak ve bilişsel ağları bütünleştirerek problem ortaya koymada arama motorlarını geride bırakıyor; uyarlanabilir iskeleler performansı artırıyor; işbirlikçi YZ tasarımları öğrenciler birincil karar vericiler olarak kaldıkça hem [[critical-thinking|eleştirel düşünmeyi]] hem problem çözme puanlarını yükseltiyor. Engelleyen yanında; aşırı devretme düzenleyici bağlılığı azaltıyor, yansıtma içermeyen doğrudan geri bildirim pasif benimsemeyi teşvik ediyor ve uzlaşı oluşturmak için YZ’ye ağır bağımlılık kişiler arası beceri gelişimini ve [[motivation|içsel motivasyonu]] tehdit ediyor. Dikkat çekici biçimde, [[genai-feedback-design-multisite-experiment|çok merkezli bir rastgele deney]], yansıtıcı ve karma geri bildirim tasarımlarının gecikmeli, YZ’siz transferde doğrudan [[ai-feedback-quality|YZ geri bildiriminden]] daha iyi performans gösterdiğini buldu — bu da YZ’nin eğitimsel değerinin erişimden çok, değiştirme sırasında [[agency|öğrenci etkinliğini]], [[evaluative-judgment|değerlendirme yargısı]]nı ve sahipliği korumaya bağlı olduğunun kanıtıdır. Literatürden çıkan tasarım ilkeleri arasında sorunsuz verimlilik yerine diyalojik gerginliğe öncelik vermek, proaktif ortak düzenlemeyi etkinleştirmek ve üstbilişsel iskeleleme ile "döngüde insan zihni" denetimini sürdürmek sayılabilir.
+
+Yardım mı engel mi sorusu tek bir soru değildir. LLM tabanlı öğretim üzerine 94 çalışma genelinde, sarmalanmış kullanım iyi yapılandırılmış 38 çalışmanın %71,05’ini ve kötü yapılandırılmış 56 çalışmanın %71,43’ünü oluşturdu; yani sarmalayıcı ikisini ayırmıyor, dışında kalan ayırıyor. Genel amaçlı sohbet robotları iyi yapılandırılmış çalışmaların %26,32’sinde, kötü yapılandırılmışların %3,57’sinde görünürken [[multimodal|çok kipli]] üretim ile çok ajanlı, simülasyon veya rol yapma yaklaşımları ters yönde ilerledi: %0,00 ve %2,63’e karşılık %12,50. Başarısızlık kipi yapıyı izler: üretilen bir yanıtın bir standarda karşı denetlenebildiği yerde ikame, denetlenemediği yerde birikme ([[liu-instructional-problem-solving-llm-review-2027|Liu ve ark., 2027]]).
 
 ### Çıkarımlar
 

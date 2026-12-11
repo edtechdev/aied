@@ -13,7 +13,7 @@ methods: [research-methods-aied]
 connected_concepts: [learning-theories, cognitive-psychology, pedagogy, learning-design, research-methods-aied, theory-development-aied, design-based-research, teacher-education, educational-development, discipline-specific-aied, intelligent-tutoring, learning-analytics, assessment-validity, educational-measurement, cognitive-offloading, learning-gains, transfer-of-learning, teacher-role, equity-in-ai-education, educational-policy-ai]
 connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive-overgeneralization-adaptive-learning-2026, demographic-signals-llm-student-assessment-2026, learning-paths-patterns-learning-design-2026, pause-ai-cognitive-offloading-self-reflection-2026, perrotta-zero-shot-governance-2026, rachatasumrit-example-problem-ratio-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, sutedjo-faculty-genai-tpack-21-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, genai-support-threaten-learning-k20-expert-consensus-2026, three-pathways-student-ai-interaction-2026, agent-type-feedback-style-self-directed-learning-2026, metacognitive-processes-genai-interaction-logs-2026, sun-student-genai-entanglement-literacy-demands-2026, genai-reliance-human-agency-collaborative-learning-2026, wang-genai-metacognitive-prompting-preconceptions-2026]
 translation_of: concepts/learning-sciences
-source_updated: "2026-11-30T06:42:37-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-01T21:47:15-05:00"
+updated: "2026-12-10T22:01:59-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -66,7 +66,7 @@ Wiedza merytoryczna, którą takie metody wytworzyły, obejmuje to, co uczący s
 
 - **Luka integracyjna, zmapowana:** [[malik-bashir-reconceptualizing-learning-sciences-hybrid-intelligence-2026|Malik i Bashir (2026)]] zsyntetyzowali 32 badania ([[meta-analysis-systematic-review|PRISMA]] 2020, analiza tematyczna) w cztery tematy: fragmentacja epistemologiczna wewnątrz dziedziny, sprzeczności teoria–technologia (systemy obliczeniowe działają na przewidywaniu i mierzalnym zachowaniu, podczas gdy teorie edukacyjne podkreślają kontekst i interakcję społeczną), datafikacja uczenia się przez analitykę oraz [[human-ai-collaboration|inteligencja hybrydowa]] jako wyłaniający się paradygmat. Ich rama inteligencji hybrydowej jest syntezą koncepcyjną, a nie zwalidowanym modelem — autorzy stwierdzają, że czeka na testy empiryczne — ale mapa czterech tematów jest użyteczną soczewką audytu dla problemu przekładu teorii na obliczenia, na który ta dziedzina nieustannie trafia.
 - **To, jak uczniowie korzystają z modelu generatywnego, ma większe znaczenie niż to, czy w ogóle to robią.** Kodowanie 50 wymian studentów licencjackich wykazało, że 64% stanowiły bierne przeglądy lub pytania transakcyjne, a tylko 36% — dialog strategiczny, a zadanie o strukturze refleksyjnej przesunęło równowagę w stronę dialogu ([[three-pathways-student-ai-interaction-2026|Zahra, 2026]]).
-- **Poleganie wewnątrz osoby poprzedza spadek postrzeganej [[agency|sprawczości]].** W trzech falach danych od 342 studentów licencjackich w 85 stałych grupach na kursie [[collaborative-learning|współpracy]] w [[writing-education|edukacji pisania]] wspieranej SI wyższe niż zwykle poleganie na GenAI przewidywało niższą późniejszą postrzeganą ludzką sprawczość, podczas gdy ścieżka odwrotna była słabsza i nieuzasadniona statystycznie ([[genai-reliance-human-agency-collaborative-learning-2026|Wu i Lu (2026)]]).
+- **Poleganie wewnątrz osoby poprzedza spadek postrzeganej [[agency|sprawczości]].** W trzech falach danych od 342 [[undergraduate-education|studentów licencjackich]] w 85 stałych grupach na kursie [[collaborative-learning|współpracy]] w [[writing-education|edukacji pisania]] wspieranej SI wyższe niż zwykle poleganie na GenAI przewidywało niższą późniejszą postrzeganą ludzką sprawczość, podczas gdy ścieżka odwrotna była słabsza i nieuzasadniona statystycznie ([[genai-reliance-human-agency-collaborative-learning-2026|Wu i Lu (2026)]]).
 
 - **Rozkład korzystania z GenAI jest wyborem instytucjonalnym.** [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn i Rehm (2026)]] sklasyfikowali 102 badania szkolnictwa wyższego według tego, jak praca epistemiczna była rozdzielona między studenta a system, i stwierdzili dominację uwikłań Asystent i Umożliwiacz po 42,16% każde, czytając tę asymetrię jako legitymizację instytucjonalną, a nie zdolność technologiczną.
 

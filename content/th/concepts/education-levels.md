@@ -15,7 +15,7 @@ confidence: medium
 connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, k-12, early-childhood-elementary-ai-education, higher-ed, adult-learning, special-education, teacher-education, vocational-education, learners, parents-and-families, differential-effects-across-learner-groups]
 connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai-chatbots-problem-posing-primary-2026, chatgpt-music-education-junior-high-2026, ai-lms-middle-school-longitudinal, stromberg-generative-ai-learning-penalty-secondary-2026, llm-reliance-types-undergrad, ai-assisted-seminar-learning-information-literacy-2026, ai-mediated-research-agency-formation-2026, data-privacy-ai-african-higher-education-2026, ai-adoption-readiness-ukraine-education-managers-2026, ai-ive-pbl-vocational-design-creativity-2026, preschool-teachers-ai-behavioral-intention-2026, vahedian-children-attitudes-ai-chatbot-2026, yim-ai-literacy-primary-schools-review-2025, perez-montesdeoca-genai-secondary-systematic-review-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026, zhi-modeling-measuring-graduate-genai-literacy-2026]
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:35:16-05:00"
-updated: "2026-12-01T19:35:16-05:00"
+updated: "2026-12-10T00:00:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -42,7 +42,7 @@ updated: "2026-12-01T19:35:16-05:00"
 
 ฟิลด์เมทาดาทา `level` ระบุช่วงชั้นของการศึกษาที่แหล่งข้อมูลหนึ่งกล่าวถึง — เป็นช่วงชั้น ไม่ใช่อายุ: **ก่อนวัยเรียน**, **ประถมศึกษา**, **มัธยมศึกษาตอนต้น**, **มัธยมศึกษาตอนปลาย**, **K-12**, **อุดมศึกษา**, **ระดับปริญญาตรี**, **ระดับบัณฑิตศึกษา**, **การเรียนรู้ของผู้ใหญ่**, **การศึกษาพิเศษ** บางค่าเป็นชื่อขั้นของการเรียนในระบบ สองค่าเป็นชื่อสองครึ่งที่ต่างกันมากของการเรียนในมหาวิทยาลัย และอีกสองค่าเป็นชื่อ[[learners|กลุ่มผู้เรียน]]มากกว่าขั้นของการศึกษา แหล่งข้อมูลหนึ่งสามารถพกหลายช่วงชั้นพร้อมกันได้ การศึกษาของครูไม่ใช่ช่วงชั้น: มันคือสาขาวิชาชีพที่ติดแท็กไว้ใต้ [[discipline-specific-aied|สาขาวิชา]] เพราะมันพาดผ่านการเรียนระดับปริญญาตรีและบัณฑิตศึกษา (ก่อนประจำการ) และผ่าน k 12 กับการเรียนรู้ของผู้ใหญ่ (ระหว่างประจำการ)
 
-หน้าของแต่ละช่วงชั้นรับงานส่วนที่ลึกที่สุดไว้ และควรอยู่คู่กับการอ่านสาขานี้ทุกครั้ง ภายในวัยเรียน: [[early-childhood-elementary-ai-education|การศึกษาปฐมวัย]] (ก่อนวัยเรียนและปีแรก ๆ), [[primary-education|ประถมศึกษา]] (ราวอายุ 5 ถึง 11) และ [[secondary-education|มัธยมศึกษา]] (มัธยมต้นและมัธยมปลายรวมกัน) โดยมี [[k-12]] เก็บข้อค้นพบที่ตัดขวางทุกช่วงชั้น ภายในมหาวิทยาลัย: [[higher-ed|อุดมศึกษา]]เป็นร่มใหญ่, [[undergraduate-education|การศึกษาระดับปริญญาตรี]]สำหรับรายวิชาที่อยู่ใต้การตัดสินจากภายนอก และ [[graduate-education|การศึกษาระดับบัณฑิตศึกษา]]สำหรับการกำกับดูแล การฝึกวิจัย และหลักสูตรวิชาชีพ นอกบันไดทั้งสองขั้น: [[adult-learning|การเรียนรู้ของผู้ใหญ่]], [[vocational-education|อาชีวศึกษา]], [[special-education|การศึกษาพิเศษ]] และ [[teacher-education|การศึกษาของครู]]
+หน้าของแต่ละช่วงชั้นรับงานส่วนที่ลึกที่สุดไว้ และควรอยู่คู่กับการอ่านสาขานี้ทุกครั้ง ภายในวัยเรียน: [[early-childhood-elementary-ai-education|การศึกษาปฐมวัย]] (ก่อนวัยเรียนและปีแรก ๆ), [[primary-education|ประถมศึกษา]] (ราวอายุ 5 ถึง 11) และ [[secondary-education|มัธยมศึกษา]] (มัธยมต้นและมัธยมปลายรวมกัน) โดยมี [[k-12]] เก็บข้อค้นพบที่ตัดขวางทุกช่วงชั้น ภายในมหาวิทยาลัย: [[higher-ed|อุดมศึกษา]]เป็นร่มใหญ่, [[undergraduate-education|การศึกษาระดับปริญญาตรี]]สำหรับรายวิชาที่อยู่ใต้การตัดสินจากภายนอก และ [[graduate-education|การศึกษาระดับบัณฑิตศึกษา]]สำหรับการกำกับดูแล การฝึกวิจัย และ[[professions-education|หลักสูตรวิชาชีพ]] นอกบันไดทั้งสองขั้น: [[adult-learning|การเรียนรู้ของผู้ใหญ่]], [[vocational-education|อาชีวศึกษา]], [[special-education|การศึกษาพิเศษ]] และ [[teacher-education|การศึกษาของครู]]
 
 ## อะไรทำให้ช่วงชั้นหนึ่งแตกต่างจากอีกช่วงชั้นหนึ่ง
 

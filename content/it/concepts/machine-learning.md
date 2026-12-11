@@ -5,8 +5,8 @@ technology: [ai-technologies, generative-ai, learning-analytics, machine-learnin
 confidence: medium
 created: "2026-10-14T22:05:00-04:00"
 translation_of: concepts/machine-learning
-updated: "2026-11-22T12:30:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ Un'applicazione distinta è il proctoring automatizzato degli esami. I sistemi d
 ## Limiti e preoccupazioni etiche
 
 La letteratura sintetizzata è schietta sui limiti dell'apprendimento automatico. I guadagni derivano spesso da dati di [[benchmark]] o di una singola istituzione e potrebbero non generalizzare senza un nuovo addestramento; [[sc2r-counterfactual-recourse-educational-2026|SC2R]] e [[trace-course-grade-prediction-2026|TRACE]] lo riconoscono entrambi. I modelli predittivi addestrati sulla valutazione storica possono codificare pregiudizi sistemici, e i punteggi di rischio applicati a dati sensibili degli studenti sollevano preoccupazioni di [[privacy]] e [[equity-in-ai-education|equità]] che richiedono [[governance|governance dell'IA]] e [[human-in-the-loop-ai|supervisione umana]]. L'interpretabilità è una tensione ricorrente — le politiche [[reinforcement-learning|RL]] possono superare le euristiche interpretabili restando opache. E il [[pedagogical-safety-rl|reward hacking]] mostra che un sistema di ML può essere misurabilmente efficace pur essendo pedagogicamente dannoso, ed è per questo che contano i vincoli architetturali di sicurezza e le infrastrutture di audit.
+
+- **Nella selezione, la decisione storica è l'etichetta.** Un modello addestrato sugli esiti passati delle ammissioni impara le preferenze della commissione anziché il merito: nel modello di ammissione alla graduate school di Li et al., la media cumulativa dei voti era il predittore più influente mentre l'esperienza di ricerca e i punteggi TOEFL contribuivano relativamente poco, quindi l'algoritmo riproduceva una ponderazione istituzionale e la restituiva come punteggio neutro. L'accuratezza rispetto a quell'etichetta è perciò una questione di [[assessment-validity|validità]] prima che di bias: un classificatore corretto l'87–89% delle volte può distribuire i suoi errori in modo diseguale e restare accurato rispetto all'unico obiettivo che gli è stato dato ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 La pratica di validazione è un'altra fonte di sovrastima della confidenza. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] mostrano che i modelli di knowledge tracing (BKT, BKT-with-Forgetting, AFM) sembrano catturare le tendenze di apprendimento quando adattati retrospettivamente a tutte le sessioni disponibili, eppure sotto la **validazione incrociata temporale (walk-forward)** — addestrandosi sulle sessioni precedenti per prevedere quelle successive, a specchio dell'impiego reale — sovrastimano la performance futura, perdono l'[[retrieval-spacing-interleaving|effetto di spaziatura]] e ordinano male le condizioni di pratica; i modelli senza dimenticanza eguagliavano persino quelli aumentati con dimenticanza, a indicare che la dimenticanza era stata assorbita in altri parametri anziché appresa. Quando le distribuzioni di addestramento e di impiego sono separate temporalmente — la norma per i dati studenteschi longitudinali — un forte adattamento in-sample o retrospettivo non è garanzia di validità predittiva.
 

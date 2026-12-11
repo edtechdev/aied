@@ -1,7 +1,7 @@
 ---
 title: Tassonomia di Bloom
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T19:01:01-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/bloom-taxonomy
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-26T03:25:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 connected_concepts: [learning-theories, critical-thinking, metacognition, icap-framework, tpack, mastery-learning, scaffolding, inquiry-based-learning, automated-question-generation, automated-assessment, educational-measurement, assessment-validity, formative-assessment, generative-ai, llm, machine-learning, cognitive-offloading, higher-ed, k-12, curriculum-design]
 connected_articles: [austin-bloom-taxonomy-generative-ai-2026, bloom-classifier-ai-assisted-questions-2026, bloom-taxonomy-llm-item-classification-2026, cross-dataset-bloom-question-classification, bloom-aligned-educational-control-llms, llm-educational-question-cognitive-depth, stewart-tag-question-categorization-competency-2026, luo-ibl-patterns-llm-bloom-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-cognitive-offloading-ai-higher-ed-2026]
@@ -76,6 +76,13 @@ Una linea parallela misura direttamente la domanda di progettazione. Un framewor
 - **Valutare il processo, non solo l'artefatto.** Se il prodotto può essere fabbricato dalla macchina, l'evidenza valutabile si sposta sull'interrogazione, l'adattamento e la direzione che l'apprendente applica.
 - **Conservare il vocabolario, abbandonare la scala.** I sei livelli restano un linguaggio condiviso utile per la domanda prevista; la sequenza rigida dal basso verso l'alto è la parte che l'IA ha reso insostenibile.
 - **Usarlo come lente analitica dove calza.** Codificare il lavoro delegato per livello può descrivere ciò che gli apprendenti consegnano a un sistema, come quando gli undergraduates scaricarono sul sistema la maggior parte del lavoro al livello Creare, ma i codici descrivono un comportamento, non un apprendimento ([[student-cognitive-offloading-ai-higher-ed-2026|Piatnitckaia et al., 2026]]).
+
+## Dove le evidenze sono scarse
+
+- **Gli studi sui classificatori usano singole banche di item.** I risultati sul degrado sono solidi all'interno dei rispettivi studi e non sono stati replicati in molti domini disciplinari.
+- **Il risultato sulla difficoltà viene dalla matematica.** Meno del 5% di varianza spiegata su 265 item a quattro opzioni è un risultato netto di un solo sistema d'esame, non una legge generale valida per ogni disciplina.
+- **Nessuna sperimentazione di progettazione, finora.** Ordini invertiti, ricorsione artefatto-prima e controllo allineato a Bloom sono argomentati o dimostrati in casi singoli; nessuno è stato confrontato con un corso sequenziato in modo convenzionale.
+- **Gli studi sull'accordo misurano i giudici, non chi apprende.** Un accordo inter-valutatore moderato dice che le etichette sono contestabili tra esperti; non dice nulla su ciò che gli studenti fanno con il compito.
 
 ## Idee sbagliate comuni
 

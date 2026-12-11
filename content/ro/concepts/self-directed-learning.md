@@ -2,9 +2,9 @@
 connected_resources: [matt-pocock-skills]
 title: Învățarea autodirijată
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/self-directed-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [agency]
@@ -13,7 +13,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -48,6 +48,7 @@ Cercetarea documentează ambele laturi ale relației GenAI–IAD.
 - **Delegarea alegerii obiectivului nu este același lucru cu sprijinirea ei.** Stabilirea obiectivului este actul central al învățăcelului, iar dovezile din benchmarkuri arată că modelele o fac diferit. Față de 175 de oameni, GPT-5, Claude Sonnet 4.5 și Qwen3 32B au reselectat obiectivul anterior în 0.93, 0.93 și 0.94 din încercări, față de 0.54 ± 0.18 la oameni. Entropia obiectivelor a fost de la 0.12 la 0.20, față de 1.67 ± 0.14, iar prompturile de tip chain-of-thought și de personă nu au închis diferența. Un sistem care propune ce să înveți în continuare reproduce o căutare mai îngustă decât învățăcelul pe care îl înlocuiește ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
 - **Folosirea fără gândire subminează IAD.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] arată că folosirea GenAI fără evaluarea a ceea ce returnează a produs daune în două direcții: a scăzut direct IAD a [[undergraduate-education|studenților de licență]] și a erodat de asemenea [[self-efficacy|autoeficacitatea]] și [[motivation|motivația]] (modelul a explicat 75.3% din varianța IAD; TUGA β = −0.42). Efectul negativ asupra motivației a fost mai puternic la studenții bărbați, iar cel asupra autoeficacității mai puternic la studentele femei. Aceasta se leagă de riscul mai larg de [[cognitive-offloading|supra-dependență]].
+- **Decalajul de cost dintre răspuns și verificare este propus ca mecanismul din spatele acestei derive.** Wang (2026) susține că o interfață face obținerea răspunsului aproape gratuită, în timp ce verificarea rămâne costisitoare, și numește această diferență asimetrie a costului interacțiunii — timp, operații și efort subiectiv comparate în interiorul aceleiași sarcini ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). Lucrarea este o revizuire narativă a 31 de surse, fără date proprii, și propune trei propoziții falsificabile: un cost așteptat mai mare al verificării ridică adoptarea neverificată, regăsirea surselor construită în interfață îmbunătățește performanța ulterioară fără IA, iar regulile de evaluare moderează alegerea. Consecința ei este că erodarea stă în interfață și în regulile de notare, nu doar în disponibilitatea cursantului de a verifica.
 
 - **Folosire fără îndrumare la scară populațională.** La 4,062 de elevi din 136 de licee germane, folosirea GenAI orientată spre finalizarea sarcinilor și cea orientată spre învățare au crescut amândouă de-a lungul unui an școlar (d = 0.35 și 0.33), doar 5% dintre elevi nefolosind niciodată instrumentele; un randament școlar anterior mai scăzut a prezis o folosire ulterioară mai mare la toate cele șase materii, însă niciuna dintre cele două forme de folosire nu a prezis rezultate ulterioare ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
 

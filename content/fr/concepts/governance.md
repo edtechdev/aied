@@ -1,7 +1,7 @@
 ---
 title: La gouvernance de l'IA
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-10T17:47:52-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
 connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, campus-ai-development]
 translation_of: concepts/governance
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -159,6 +159,9 @@ La carte la plus complète d'un type d'établissement vient des [[libraries|bibl
 ## Preuves récentes
 
 Un cadre conceptuel de 2026 redéfinit la gouvernance des données en évaluation comme une infrastructure de décision — structures, politiques, rôles, droits de décision et responsabilité — plutôt que comme une fonction de conformité informatique. Il distingue les familles de l'IA prédictive, de la notation automatisée et de l'IA générative, puis applique cinq pratiques : clarté de la finalité, participation des parties prenantes, transparence et documentation, proportionnalité et évaluation des risques, et révision continue. Le cadre est proposé plutôt que piloté, mais il transforme des principes éthiques en questions qu'une institution peut poser à un usage envisagé. Voir [[thompson-ethics-ai-assessment-data-governance-2026]].
+
+- **L'écart de traduction, mesuré.** En Lettonie, 97 des 116 répondants à l'enquête (83,6 %) avaient utilisé l'IA générative pour préparer des supports d'étude, tandis que 44 (37,9 %) ignoraient s'il existait une politique institutionnelle, 46 (39,7 %) déclaraient qu'aucun outil n'était fourni par l'établissement et cinq seulement (4,3 %) déclaraient disposer d'une orientation détaillée sur les outils autorisés ([[cunska-regulatory-institutional-ai-integration-2026|Cunska, Java et Jurāne-Brēmane, 2026]]). Leur séquence en quatre étapes — revue institutionnelle, gouvernance des outils proportionnée au risque, enseignement et mentorat, suivi et évaluation — traite le règlement européen sur l'IA et le droit national comme des obligations à convertir en responsabilités nommées plutôt que comme un texte à diffuser.
+- **Les études de cas des fournisseurs divulguent peu la couche de mise en œuvre responsable.** Sur 78 cas de mise en œuvre de l'IA générative en éducation publiés par OpenAI, Anthropic, Microsoft et Google Cloud, l'évaluation d'impact apparaissait dans 56 % des cas et la conception centrée sur l'utilisateur dans 54 %, mais l'atténuation des biais n'apparaissait que dans deux cas et jamais avec des preuves solides ([[gamachchi-genai-implementation-success-factors-2026|Gamachchi et coll., 2026]]). Ce sont des récits de réussite écrits par les fournisseurs, si bien que l'asymétrie décrit ce que les fournisseurs choisissent de documenter ; pour une revue d'achat, un cas qui rapporte un gain d'apprentissage peut rester muet sur l'évaluation des biais, la vie privée et la capacité organisationnelle dont un déploiement a besoin pour durer.
 
 ## Idées fausses courantes
 

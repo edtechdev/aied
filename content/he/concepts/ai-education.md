@@ -1,7 +1,7 @@
 ---
 title: בינה מלאכותית בחינוך
 created: "2026-09-22T14:34:58-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:01:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -74,7 +74,7 @@ connected_notebooks:
 כיסוי המושגים של מאגר הידע מעוגן בכמה **עמודי מטרייה** שמקבצים מושגים קרובים לאשכולות שאפשר לנווט בהם. אלה נקודות פתיחה טובות לחקירת התחום:
 
 - **בינה מלאכותית בחינוך**: העמוד הזה, סקירת התחום והמפה לכל מה שנכלל בכיסוי.
-- **[[ai-literacy|אוריינות AI]]**: המטרייה להבנה, לשימוש ולהערכה ביקורתית של בינה מלאכותית, הכוללת [[prompt-engineering|הנדסת הנחיות]], [[critical-thinking|חשיבה ביקורתית]], [[ethics|אתיקת בינה מלאכותית]] ו[[reducing-ai-misuse|שימוש אחראי]]. לצידה, [[human-ai-collaboration|שיתוף פעולה בין אדם לבינה מלאכותית]] ו[[agentic-ai|בינה מלאכותית סוכנית]] ממסגרים כיצד אנשים ובינה מלאכותית עובדים יחד.
+- **[[ai-literacy|אוריינות AI]]**: המטרייה להבנה, לשימוש ולהערכה ביקורתית של בינה מלאכותית, הכוללת [[prompt-engineering|הנדסת הנחיות]], [[critical-thinking|חשיבה ביקורתית]], [[ethics|אתיקת בינה מלאכותית]] ו[[reducing-ai-misuse|שימוש אחראי]]. לצידה, [[human-ai-collaboration|שיתוף פעולה בין אדם לבינה מלאכותית]] ו[[agentic-ai|בינה מלאכותית סוכנית]] ממסגרים כיצד אנשים ובינה מלאכותית עובדים יחד. ציר הכוח וההתנגדות שלה הוא [[critical-ai-literacy|אוריינות AI ביקורתית]].
 - **[[pedagogy|פדגוגיות ואסטרטגיות הוראה]]**: המטרייה לאופן שבו מתרחשת ההוראה, כלומר שיטות ההוראה והאסטרטגיות שבינה מלאכותית פועלת בתוכן ([[active-learning|למידה פעילה]], [[collaborative-learning|למידה שיתופית]], [[project-based-learning|למידה מבוססת פרויקטים]], [[problem-based-learning|למידה מבוססת בעיות]], [[experiential-learning|למידה חווייתית]], [[game-based-learning|למידה מבוססת משחק]], [[worked-examples|דוגמאות פתורות]], [[socratic-method|השיטה הסוקרטית]], [[scaffolding|פיגום]] ועוד), כולל ההקשר הנפרד של [[online-teaching-and-learning|הוראה ולמידה מקוונות]].
 - **[[learning-theories|תיאוריות למידה]]**: המטרייה לאופן שבו מתרחשת הלמידה, כלומר המסגרות התיאורטיות ([[behaviorism|ביהביוריזם]], [[cognitive-psychology|קוגניטיביזם]], [[constructivist|קונסטרוקטיביזם]], [[sociocultural-learning|סוציו-תרבותיות]], קוגניטיביות, [[motivation|מוטיבציוניות]]) שמעצבות את העיצוב ואת ההערכה של בינה מלאכותית.
 - **[[ai-technologies|טכנולוגיות]]**: המטרייה לשכבה הטכנית, כלומר מערכות הבינה המלאכותית ([[llm|מודלים לשוניים גדולים]], [[generative-ai|בינה מלאכותית יוצרת]], [[multimodal|רב-מודאליות]], [[educational-robotics|רובוטיקה]]) והטכניקות ([[rag|הפקה מוגברת באחזור]], [[prompt-engineering|הנדסת הנחיות]], [[reinforcement-learning|למידת חיזוק]], [[llm-training-and-fine-tuning|אימון מודלים]], [[agentic-ai|תזמור סוכני]]) שמפעילות את התחום. משפחת מידול הלומד ([[knowledge-tracing|מעקב אחר ידע]], [[cognitive-diagnosis|אבחון קוגניטיבי]], [[simulating-students|סימולציית סטודנטים]], והמערכות שנעזרות בהן: [[intelligent-tutoring|הוראה חכמה]], [[adaptive-learning|למידה אדפטיבית]], [[personalized-learning|למידה מותאמת אישית]]) מקובצת תחת מטריית [[student-modeling|מידול הלומד והוראה אדפטיבית]] בתוך האשכול הטכני הזה.
@@ -130,7 +130,9 @@ connected_notebooks:
 
 ## רמות והקשרים
 
-אותו כלי בינה מלאכותית פוגש מסגרות שונות מאוד, ומאגר הידע מפריד בין הרמה החינוכית לבין הפדגוגיה כדי שממצאים לא יועברו בשקט ביניהן: [[k-12|בתי ספר K-12]], המתחלקים כעת ל[[early-childhood-elementary-ai-education|גיל הרך ויסודי]], [[primary-education|חינוך יסודי]] ו[[secondary-education|חינוך תיכוני]]; [[higher-ed|השכלה גבוהה]], המתחלקת ל[[undergraduate-education|תואר ראשון]] ול[[graduate-education|תואר שני ושלישי]]; והמסגרות שמחוץ לרצפים האלה, [[adult-learning|למידת מבוגרים]], [[vocational-education|חינוך והכשרה מקצועיים]], [[special-education|חינוך מיוחד]] ו[[teacher-education|הכשרת מורים]]. [[education-levels|רמות החינוך]] משווה ביניהן. מושגים סמוכים לתחום שחוצים רמות כוללים [[universal-design-for-learning|עיצוב אוניברסלי ללמידה]], [[neurodiversity|נוירו-מגוון]], [[multilingual-learning|למידה רב-לשונית]] ו[[social-emotional-learning|למידה חברתית-רגשית]].
+אותו כלי בינה מלאכותית פוגש מסגרות שונות מאוד, ומאגר הידע מפריד בין הרמה החינוכית לבין הפדגוגיה כדי שממצאים לא יועברו בשקט ביניהן: [[k-12|בתי ספר K-12]], המתחלקים כעת ל[[early-childhood-elementary-ai-education|גיל הרך ויסודי]], [[primary-education|חינוך יסודי]] ו[[secondary-education|חינוך תיכוני]]; [[higher-ed|השכלה גבוהה]], המתחלקת ל[[undergraduate-education|תואר ראשון]] ול[[graduate-education|תואר שני ושלישי]]; והמסגרות שמחוץ לרצפים האלה, [[adult-learning|למידת מבוגרים]], [[vocational-education|חינוך והכשרה מקצועיים]], [[special-education|חינוך מיוחד]] ו[[teacher-education|הכשרת מורים]]. [[education-levels|רמות החינוך]] משווה ביניהן.
+
+[[rural-education|חינוך כפרי]] הוא הקשר החוצה את הרמות האלה, עם אילוצי נגישות, כוח אדם וקהילה משלו. מושגים סמוכים לתחום שחוצים רמות כוללים [[universal-design-for-learning|עיצוב אוניברסלי ללמידה]], [[neurodiversity|נוירו-מגוון]], [[multilingual-learning|למידה רב-לשונית]] ו[[social-emotional-learning|למידה חברתית-רגשית]].
 
 ## אותו כלי, בחירות עיצוב הפוכות
 
@@ -174,7 +176,7 @@ connected_notebooks:
 
 הוגנות, נגישות ואחריות הן מרכזיות בבינה מלאכותית בחינוך:
 
-- **שוויון ונגישות:** [[equity-in-ai-education|שוויון]], [[differential-effects-across-learner-groups|השפעות שונות בין קבוצות לומדים]] (השאלה למי בכלל מתקיים הממצא), [[digital-divide|הפער הדיגיטלי]], [[bias-mitigation|צמצום הטיה]], [[culturally-relevant-pedagogy|פדגוגיה רלוונטית תרבותית]], [[multilingual-learning|למידה רב-לשונית]], [[inclusive-learning|למידה מכילה]], [[accessibility|נגישות]], [[assistive-technology|טכנולוגיה מסייעת]], [[neurodiversity|נוירו-מגוון]], [[universal-design-for-learning|עיצוב אוניברסלי ללמידה]] ומחקרי [[global-south|העולם הגלובלי הדרומי]].
+- **שוויון ונגישות:** [[equity-in-ai-education|שוויון]], [[differential-effects-across-learner-groups|השפעות שונות בין קבוצות לומדים]] (השאלה למי בכלל מתקיים הממצא), [[digital-divide|הפער הדיגיטלי]], [[bias-mitigation|צמצום הטיה]], [[culturally-relevant-pedagogy|פדגוגיה רלוונטית תרבותית]], [[multilingual-learning|למידה רב-לשונית]], [[inclusive-learning|למידה מכילה]], [[accessibility|נגישות]], [[assistive-technology|טכנולוגיה מסייעת]], [[neurodiversity|נוירו-מגוון]], [[universal-design-for-learning|עיצוב אוניברסלי ללמידה]] ומחקרי [[global-south|העולם הגלובלי הדרומי]]. [[rural-education|חינוך כפרי]] הוא הקשר קרוב.
 - **אתיקה ואחריות:** [[ethics|אתיקת בינה מלאכותית]], [[ai-misuse-learning-harm|שימוש לרעה בבינה מלאכותית ונזק ללמידה]], [[legal-issues-and-risks|סוגיות משפטיות וסיכונים]], [[ai-use-disclosure|גילוי שימוש בבינה מלאכותית]], [[guardrails|מעקות בטיחות]], [[privacy|פרטיות]], [[hallucination-risk|סיכון להזיה]], [[ai-sycophancy|חנופה של בינה מלאכותית]], [[trust|אמון]], [[trust-calibration|כיול אמון]], [[automation-bias|הטיית אוטומציה]], [[reducing-ai-misuse|צמצום שימוש לרעה בבינה מלאכותית]], [[framing-ai-use-for-students|הצגת השימוש בבינה מלאכותית לסטודנטים]], [[pedagogical-safety|בטיחות פדגוגית]], [[sustainability|קיימות]] ו[[cognitive-offloading|פריקת עומס קוגניטיבי]].
 
 [[meta-analysis-systematic-review|סקירה שיטתית]] של ספרות האתיקה של התחום ([[agarwal-ethical-values-norms-aied-2026|Agarwal et al. 2026]], 25 מאמרים) מכנסת את אתיקת הבינה המלאכותית בחינוך לשישה ערכי יסוד אתיים, כלומר אי-אפליה, ניהול נאמן של נתונים, פיקוח אנושי, רצון טוב, יכולת הסבר והתאמה חינוכית, וממפה את הנורמות האתיות למטריצה של בעלי עניין מול ערכים. היא מוצאת שהמשתמשים הסופיים נשארים ברובם פסיביים בספרות האתיקה (קולם של סטודנטים כמעט חסר), וקוראת לשילוב האתיקה בעיצוב הבינה המלאכותית בחינוך ולמיקוד גדול יותר בממד החינוכי (הפדגוגי) של האתיקה של התחום.

@@ -9,7 +9,7 @@ contributors: [editor]
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027]
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T00:48:42-05:00"
-updated: "2026-12-02T00:48:42-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -79,6 +79,8 @@ Ci sami uczniowie adoptują najszybciej. W Szwajcarii 84% osób w wieku 14–19 
 Użycie na tym poziomie jest niemal powszechne; dowody są w większości jego opisem. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca i in. (2026)]] zsyntetyzowali 33 badania: 26 opisywało, jak używano technologii, wobec 7, które badały zmianę u uczniów, a tylko 21 zebrało oryginalne dane z klas. Niemal wszystkie były inicjowane przez nauczycieli i prowadzone w izolacji — to wzorzec, który ukrywa liczba 84% adopcji: pojedynczy nauczyciele eksperymentujący, a nie zespoły przeprojektowujące.
 
 To, co przegląd ustala, jest warunkowe. Informacja zwrotna była najsilniejszym zastosowaniem, przy czym dopasowana informacja zwrotna dotycząca słownictwa niemal podwoiła wyniki w jednym z uwzględnionych badań, podczas gdy pełna delegacja zawężała uczenie się, a porównywanie lub odrzucanie wyników je pogłębiało. Dokładność zależała od trudności zadania, a nie od przedmiotu: BingChat i Bard osiągnęły 92.11% na podstawowych pytaniach biologicznych, każde narzędzie spadło poniżej 20% na pozycjach wyższego rzędu, a automatyczne ocenianie osiągnęło 50.8% zgodności z ludzkimi oceniającymi. Badania ankietowe wskazują na głębokość, a nie dawkę, bo [[wu-genai-secondary-innovation-digital-literacy-2026|Wu i Zhang (2025)]] stwierdzili, że głębokość użycia wiązała się z samooceną zdolności do innowacji, a częstotliwość nie, w projekcie przekrojowym, w którym ścieżki powtarzają korelacje.
+
+**Użycie strukturyzuje odciążanie poznawcze, a nie intencja adopcji.** W ankiecie 3,415 uczniów szkół średnich odciążanie poznawcze miało najsilniejsze związki z tworzeniem treści i rozwiązywaniem problemów (β = 0.615), produkcją twórczą (β = 0.412) i promptowaniem (β = 0.407), podczas gdy operacyjna wiedza o generatywnej SI była najsilniej związana z krytyczną oceną (β = 0.340). Model wyjaśnił 37.9% wariancji w tworzeniu treści i 17.9% w krytycznej ocenie, a autorzy traktują ścieżki jako kierunkowe specyfikacje, a nie efekty przyczynowe ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby i in., 2027]]).
 
 Adopcja idzie za intencją; lęk działa później. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang i An (2026)]] stwierdzili, że [[anxiety-and-stress|lęk wobec SI]] nie był związany z intencją (β = 0.056, p = 0.123), ale był negatywny dla wszystkich trzech zachowań, najsilniej dla stosowania wyników (β = −0.247), w modelu, w którym użyteczność prowadziła, a oczekiwania dorosłych przewyższały zdolności. Pomiar jest też na poziomie pilotażu: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi i Taibi (2026)]] zachowali trzy czynniki z 19-pozycyjnej skali postaw na 93 uczniach, bez modelu konfirmacyjnego.
 

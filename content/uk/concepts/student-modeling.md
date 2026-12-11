@@ -1,13 +1,13 @@
 ---
 title: Моделювання здобувача та адаптивне навчання
 created: "2026-10-13T22:45:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-10T22:35:39-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
 ---
 
@@ -97,7 +97,9 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 Приховані хибні уявлення показують ту саму відмову з іншого боку: [[correct-answer-trap-misconceptions|Імран і Булатвела (2026)]] виявили, що донастроєний класифікатор ловив 57,4% правильних відповідей, досягнутих через хибне міркування, і на 1,6% поширеності навіть модель міркування з 83,6% точністі залишала 8 хибних тривог на виявлення, — тож сигнали майстерства на основі правильності є і неповними, і дорогими в ремонті.
 
-**Те, як модель валідується, саме по собі є запитанням валідності.** [[schuetze-knowledge-tracing-forgetting-2026|Шетце, Ян і Карвалью (2025)]] показують, що популярні моделі здобувача (BKT, BKT-with-Forgetting, AFM) здаються фіксуючими людське навчання лише тоді, коли їх підганяють ретроспективно до повного багатосеансового набору даних; за часовою (що йде вперед) перехресною валідацією — прогнозуючи майбутній сеанс із попередніх, так, як такі моделі насправді розгортаються, — вони переоцінюють продуктивність, пропускають [[retrieval-spacing-interleaving|ефект інтервалу]] і неправильно впорядковують умови практики. Оскільки моделі з розширенням забування і без нього поводилися приблизно однаково між сеансами, автори діходять висновку, що забування часто поглинається в параметри здобувача, а не справді представляється. Урок для родини полягає в тому, що вірне подання здобувача повинно валідуватися так, як воно використовується — і що злиття миттєвої продуктивності з довгостроковим утриманням дає моделі, які здаються точними, проте перекручують здобувачів. [[learning-style-inference-bias-student-ai-dialogues-2026|Заманіфард, Ґударзі та Робб (2026)]] показують ту саму відмову з боку класифікатора: виведення вимірів стилю навчання з діалогів [[problem-solving|розв’язання задач]] 153 студентів бакалаврату здавалося помірним за точністю, доки повнота за класами не викрила передбачення домінантної мітки, причому інтуїтивні та глобальні здобувачі систематично недоідентифікувалися, а приклади few-shot іноді підсилювали зсув класу більшості.
+**Те, як модель валідується, саме по собі є запитанням валідності.** [[schuetze-knowledge-tracing-forgetting-2026|Шетце, Ян і Карвалью (2025)]] показують, що популярні моделі здобувача (BKT, BKT-with-Forgetting, AFM) здаються фіксуючими людське навчання лише тоді, коли їх підганяють ретроспективно до повного багатосеансового набору даних; за часовою (що йде вперед) перехресною валідацією — прогнозуючи майбутній сеанс із попередніх, так, як такі моделі насправді розгортаються, — вони переоцінюють продуктивність, пропускають [[retrieval-spacing-interleaving|ефект інтервалу]] і неправильно впорядковують умови практики. Оскільки моделі з розширенням забування і без нього поводилися приблизно однаково між сеансами, автори діходять висновку, що забування часто поглинається в параметри здобувача, а не справді представляється. Урок для родини полягає в тому, що вірне подання здобувача повинно валідуватися так, як воно використовується — і що злиття миттєвої продуктивності з довгостроковим утриманням дає моделі, які здаються точними, проте перекручують здобувачів. [[learning-style-inference-bias-student-ai-dialogues-2026|Заманіфард, Ґударзі та Робб (2026)]] показують ту саму відмову з боку класифікатора: виведення вимірів стилю навчання з діалогів [[problem-solving|розв’язання задач]] 153 [[undergraduate-education|студентів бакалаврату]] здавалося помірним за точністю, доки повнота за класами не викрила передбачення домінантної мітки, причому інтуїтивні та глобальні здобувачі систематично недоідентифікувалися, а приклади few-shot іноді підсилювали зсув класу більшості.
+
+**Оновлення може переглянути здобувача, про якого не дізналися нічого нового.** Коли студенти, завдання й концепти поділяють один граф передавання повідомлень, зарахування одного студента під час наступного оновлення збурює ембединги сусідів за кілька кроків, тож профіль студента, що повертається, зміщується без нових доказів про нього. Обгортка неперервного навчання навколо трьох графових основ [[cognitive-diagnosis|когнітивної діагностики]] перемагає наївне донавчання в більшості налаштувань, проте забування лишається від’ємним для кожної пари, а на ASSIST-17 із SeGCD обгортка забула більше, ніж донавчання (AF-ACC −0,2093 проти −0,1654), тож лише звітування за когортами показує, які здобувачі змістилися ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Моделювання в епоху LLM
 
@@ -116,6 +118,12 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 ## Зв’язки з іншими поняттями
 
 Моделювання здобувача та адаптивне навчання живлять [[learning-analytics|аналітика навчання]] ([[visualization|панелі]] та втручання), [[formative-assessment|формативне оцінювання]] (кероване аналітикою оцінювання) та [[feedback|зворотний зв’язок]] (що система каже здобувачеві). Воно пов’язане з [[ai-education|ШІ в освіті]] як ключовий напрям ШІ для освіти.
+
+## Словник цифрового двійника
+
+Називати модель студента **цифровим двійником** стало поширеним, і метафора несе одну корисну ідею та одну хибну. Корисна: модель можна підтримувати актуальною з живих даних і запускати вперед, що потрібно [[simulating-students|симульованим студентам]], аби поводитися як конкретний здобувач, а не як середній. Хибна: двійник лабораторної установки віддзеркалює стан фізичної системи точно, і жодна модель студента цього не робить — вона виводить із помилкою з розріджених доказів.
+
+Тож термін варто зберегти для обладнання та для [[virtual-labs|віртуальних і віддалених лабораторій]], і замінити на «модель», коли йдеться про людину. Двійника здобувача не можна відкалібрувати за істиною так, як машину.
 
 ## Поширені хибні уявлення
 

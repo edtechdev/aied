@@ -1,13 +1,13 @@
 ---
 title: Gelişim Psikolojisi
 created: "2026-11-12T14:20:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:50:56-05:00"
 type: concept
 research_method: [literature review]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 Gelişim psikolojisi, birkaç komşu kavramın altında yer alır ama hiçbirinin kendisi değildir. [[cognitive-psychology|Bilişsel psikoloji]] mekanizmaları açıklar (çalışma belleği, yük, önyargı, geri getirme) ancak bu mekanizmaların yaşla nasıl değiştiği hakkında hiçbir şey söylemez. [[early-childhood-elementary-ai-education|Okul öncesi ve ilkokul eğitimi]] bir düzey sayfasıdır; anaokulunu ve ilkokulu ortam olarak kapsar ve kapsam notu, kaygılarının gelişime özgü olduğunu açıkça belirtir ancak gelişim hesabını sunmaz. [[parents-and-families|Ebeveynler ve aileler]] evi bir bağlam olarak kapsar. Bunların hiçbiri gelişimi açıklayıcı çerçeve olarak ele almaz: bir tasarımın neden bir yaş bandına uygun gelip diğerinde terslediğinin nedeni ve gelişmekte olan bir zihin üzerindeki uzun vadeli etkilerle ilgili iddiaların neden bu kadar zor ortaya koyulduğunun nedeni budur.
 
-Bu çerçeve, YZ eğitiminde çoğu alandan daha önemlidir çünkü YZ araçları tipik olarak yetişkinler üzerinde değerlendirilir ve sonra aşağı doğru uygulanır. Lisans öğrencileriyle sınanan bir sohbet robotu bir okul lisansı aracılığıyla on iki yaşındaki bir öğrenciye ulaşır; okuma yeni başlayanlar için tasarlanmış bir hikâye üretme uygulaması sınıflara girer; YZ oyuncakları, onların oyuna ne yaptığı kimse tarafından sorulmadan önce oyuna girer. Derlemeler farklı yönlerden aynı sonuca ulaşmaya devam ediyor: gelişimsel kanıt ince, mekanizmalar olası ve rehberlik araştırmadan önce yazılıyor.
+Bu çerçeve, YZ eğitiminde çoğu alandan daha önemlidir çünkü YZ araçları tipik olarak yetişkinler üzerinde değerlendirilir ve sonra aşağı doğru uygulanır. [[undergraduate-education|lisans öğrencileri]]yle sınanan bir sohbet robotu bir okul lisansı aracılığıyla on iki yaşındaki bir öğrenciye ulaşır; okuma yeni başlayanlar için tasarlanmış bir hikâye üretme uygulaması sınıflara girer; YZ oyuncakları, onların oyuna ne yaptığı kimse tarafından sorulmadan önce oyuna girer. Derlemeler farklı yönlerden aynı sonuca ulaşmaya devam ediyor: gelişimsel kanıt ince, mekanizmalar olası ve rehberlik araştırmadan önce yazılıyor.
 
 ## Aşamalar ve kapasiteler olarak tasarım kısıtları
 
@@ -49,6 +49,8 @@ Bu tür düzenlerdeki risk, bantların kaba birer vekil haline gelmesidir. Beş 
 ## Yürütücü işlev, çalışan kavram olarak
 
 Kanıtlar mekanizma konusunda belirginleştiğinde genellikle yürütücü işleve yön verir: planlama, engelleme, geçiş ve bilgiyi kullanılabilecek kadar tutma süreçleri. Gelişimsel soru, bu süreçlerden hangisinin belirli bir araç tarafından desteklendiği ve desteğin araçtan sonra sürdüğüdür. Vasileiou ve arkadaşlarının telafi, iskeleleme ve gelişim ayrımı, bu farkın en keskin ifadesidir ve Klarin'in ergen güvenme hesabı başarısızlık biçimini adlandırır: yer değiştirilen kapasiteler hâlâ şekillenmektedir. Kavramın, ölçümünün ve bağımlılık kanıtlarının artık kendi sayfası vardır: [[executive-function|yürütücü işlev]].
+
+Bir sohbet robotunun bir kapasiteyi geliştirdiği mi yoksa yalnızca iskelelediği mi büyük ölçüde çözülmemiştir: bir derlemenin sohbet robotlarıyla yürütücü işlev eğitimi üzerine tuttuğu çalışmaların neredeyse tamamı kazanımları hemen ya da eğitilen görevde ölçmüştür ve hiçbirinin yürüttüğü en uzun izlem bir aydır ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis ve ark. (2025)]]). Eğitimin sonunda ölçülen bir kazanım, geliştirilmiş bir kapasiteyi iyi iskelelenmiş bir performanstan ayıramaz.
 
 ## Ergenlik, ayrı bir durum olarak
 

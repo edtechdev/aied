@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: Aprendizaje autodirigido
 created: "2026-09-28T20:10:03-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T17:53:10-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,9 +10,9 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 translation_of: concepts/self-directed-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ La investigación documenta ambos lados de la relación entre IA generativa y SD
 - **Delegar la elección del objetivo no es lo mismo que apoyarla.** Fijar el objetivo es el acto central de quien aprende, y la evidencia de referencia dice que los modelos lo hacen de otro modo. Frente a 175 personas, GPT-5, Claude Sonnet 4.5 y Qwen3 32B volvieron a seleccionar el objetivo anterior en 0,93, 0,93 y 0,94 de los ensayos, frente a 0,54 ± 0,18 en las personas. La entropía de objetivos fue de 0,12 a 0,20 frente a 1,67 ± 0,14, y las instrucciones de cadena de pensamiento y de persona no cerraron la brecha. Un sistema que propone qué aprender a continuación reproduce una búsqueda más estrecha que la de quien aprende al que sustituye ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
 
 - **El uso irreflexivo socava el SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao y Gu (2026)]] muestran que usar la IA generativa sin evaluar lo que devuelve causó daño en dos direcciones: redujo directamente el SDL del [[undergraduate-education|estudiantado de grado]] y también erosionó la [[self-efficacy|autoeficacia]] y la [[motivation|motivación]] (el modelo explicó el 75,3% de la varianza del SDL; TUGA β = −0,42). El efecto negativo sobre la motivación fue mayor en los estudiantes varones y sobre la autoeficacia en las estudiantes mujeres. Esto conecta con el riesgo más amplio de [[cognitive-offloading|dependencia excesiva]].
+
+- **La brecha de coste entre responder y comprobar se propone como el mecanismo de esa deriva.** Wang (2026) sostiene que una interfaz hace que obtener la respuesta sea casi gratis mientras la verificación sigue siendo cara, y nombra esa diferencia asimetría de coste de interacción: tiempo, operaciones y esfuerzo subjetivo comparados dentro de la misma tarea ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). El artículo es una revisión narrativa de 31 fuentes sin datos propios, y propone tres proposiciones falsables: un mayor coste esperado de verificación eleva la adopción no verificada, la búsqueda de fuentes integrada en la interfaz mejora el rendimiento posterior sin IA, y las reglas de evaluación moderan la elección. Su consecuencia es que la erosión está en la interfaz y en las reglas de calificación, y no solo en la disposición de quien aprende a comprobar.
 
 - **Uso no guiado a escala poblacional.** En 4.062 estudiantes de 136 escuelas secundarias alemanas, el uso de IA generativa orientado a completar tareas y el orientado al aprendizaje aumentaron ambos a lo largo de un curso escolar (d = 0,35 y 0,33), y solo el 5% del estudiantado no usó nunca las herramientas; un rendimiento previo más bajo predijo más uso posterior en las seis materias, pero ninguna de las dos formas de uso predijo el rendimiento posterior ([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]]).
 

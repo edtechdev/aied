@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: 디자인 씽킹
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T20:51:03-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-
 
 - **설계 스튜디오와 건축에서의 GenAI.** 두 건축 중심 연구가 이 개념을 [[arts-and-media-education|스튜디오 교수법]]에 기반을 둡니다. [[genai-architecture-education|Gen-AI-tecture]]는 지역에서 실행되는 [[discipline-specific-aied|영역 특수적]] 도구가 창의적 유창성을 향상하고 다양한 학습자 프로파일에 걸쳐 참여를 넓히며 AI 지원 작업 흐름에 대한 자신감을 강화했음을 발견했습니다. 이는 시공간적 설계가 더 접근 가능해짐에 따라 [[equity-in-ai-education|형평성]]에 대한 중요한 신호입니다. [[genai-architectural-design-studios|GenAI in architectural design studios]] 역시 학생들이 초기 관념화에서 GenAI를 시각적 자극과 영감 자원으로, 그리고 개발 중 해법 공간을 확장하는 조합적 방법으로 사용했음을 발견했습니다. 결정적으로, 둘 모두 비판적 분별 없이는 학생들이 **설계 고착**이나 미적 고정의 위험을 무릅쓴다고 경고하며, [[higher-ed|고등 교육]]에서 [[teacher-role|교수]]을 기예의 전달에서 생성 모형으로 창의적 탐색을 언제, 어떻게, 왜 위임할지 코칭하는 것으로 재규정합니다. 그렇게 [[creativity|Creativity]]은 보존되고 심지어 증폭됩니다 — 그러나 세심한 교수법적 조율 아래에서만 그렇습니다.
 
-**마인드셋 자체는 측정 가능하며, 프로그램을 가로질러 움직입니다.** [[design-thinking-aigc-fashion-film-2026|Liu 등(2026)]]은 AIGC를 사용하는 패션 영상 디자인 학생 409명에서 디자인 씽킹 마인드셋의 다섯 차원을 타당화했고, 3학년 학생이 다섯 차원 모두에서 더 높았으며, 귀추적 추론(0.865)과 창의적 자신감(0.760)이 표준화 차이가 가장 컸습니다. 생성된 대안만으로는 입증되지 않는 [[design-education|디자인 교육]]의 성과입니다.
+**[[mindset|마인드셋]] 자체는 측정 가능하며, 프로그램을 가로질러 움직입니다.** [[design-thinking-aigc-fashion-film-2026|Liu 등(2026)]]은 AIGC를 사용하는 패션 영상 디자인 학생 409명에서 디자인 씽킹 마인드셋의 다섯 차원을 타당화했고, 3학년 학생이 다섯 차원 모두에서 더 높았으며, 귀추적 추론(0.865)과 창의적 자신감(0.760)이 표준화 차이가 가장 컸습니다. 생성된 대안만으로는 입증되지 않는 [[design-education|디자인 교육]]의 성과입니다.
 
 - **재고를 촉구하는 적대적 AI 에이전트.** [[ai-agents-constructive-conflict-design-education-2026|Constructive conflicts with AI agents]]은 디자인 씽킹을 [[agentic-ai|에이전틱 AI]] 쪽으로 이끌며, 초심 상호작용 설계자(N=48)를 대상으로 적대적 대 협력적 AI 역할을 시험합니다. 적대적 조건은 유의하게 더 많은 설계 반복, 대안의 더 넓은 탐색, 더 높게 평정된 최종 설계를 산출했습니다. 참가자들은 갈등 에이전트가 좌절스럽지만 궁극적으로 도움이 된다고 찾았습니다. [[socratic-method|소크라테스식 방법]]과 [[scaffolding|스캐폴딩]]를 메아리하는 이 생산적 마찰 역학은 디자인 씽킹이 단순한 지원보다 도전으로부터 혜택을 받음을 보여주며, AI가 증강된 스튜디오 환경에서 [[student-experience|학생 경험]]이 어떻게 설계되는지에 함의를 지닌 발견입니다.
 - **발달하는 학생 기술로서의 디자인 씽킹.** 폴리테크니코 디 밀라노의 [[genai-usage-design-students-survey|GenAI usage by design students]]은 초기의 관념화가 많은 단계에 집중된 매우 빈번한 사용을 보고했으나 — 높은 채택이 지각된 프로젝트 소유권이나 창의성을 줄이지 않아, 저작과 과정 투명성에 관한 [[ai-literacy|AI 리터러시]] 및 [[academic-integrity|학문적 진실성]] 논쟁에 직접적으로 정보를 제공합니다.

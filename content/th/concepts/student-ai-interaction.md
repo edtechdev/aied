@@ -8,7 +8,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,10 +16,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 contributors: [editor]
 created: "2026-12-02T01:55:16-05:00"
-updated: "2026-12-02T01:55:16-05:00"
+updated: "2026-12-10T21:55:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -59,6 +59,10 @@ updated: "2026-12-02T01:55:16-05:00"
 
 ปฏิสัมพันธ์ ไม่ใช่เครื่องมือ เป็นตัวกำหนดเส้นทาง: ในการทดลองภาคสนามกับนักเรียนคณิตศาสตร์มัธยมปลายเกือบ 1,000 คน GPT-4 แบบไม่จำกัดยกระดับคะแนนแบบฝึกหัด 48% แต่ตัดคะแนนสอบที่ทำโดยไม่มีผู้ช่วยลง 17% ขณะที่แบบจำลองเดียวกันเมื่อจำกัดให้ใช้คำใบ้ที่ครูออกแบบยกระดับแบบฝึกหัด 127% และลบส่วนขาดนั้นได้เกือบหมด ([[naim-bypass-offload-scaffold-llm-learning-2026|Lee, 2026]])
 
+การให้คะแนนคำตอบของนักเรียนแทนที่จะให้คะแนนคำถามเพิ่มอีกครึ่งหนึ่งของภาพที่ขาดไป กรอบการรับช่วงต่อ (uptake) ที่สร้างจากงานวิจัยเรื่องวาทกรรมการรับผิดชอบให้รหัสแก่การตอบสนองของนักเรียนแต่ละครั้งต่อเทิร์นของเอไอ ตั้งแต่ระดับ 0 (ไม่รับช่วงต่อ เปลี่ยนหัวข้อ) ผ่านระดับ 1 (การพูดซ้ำ การกล่าวซ้ำ การรับรู้) และระดับ 2 (การทำให้ชัดเจน การขยายความ การต่อยอด การกดดันให้ใช้เหตุผล การท้าทาย) ไปจนถึงระดับ 3 (การเชื่อมโยงกับแนวคิดอื่น การตั้งสมมติฐาน การประยุกต์ใช้หลักการ)
+
+เมื่อนำไปใช้กับ 112 การแลกเปลี่ยนที่นักเรียนเริ่มเองกับ[[undergraduate-education|นักศึกษาระดับปริญญาตรี]] 18 คนในติวเตอร์เทอร์โมไดนามิกส์ 71.4% ของการตอบสนองไปถึงระดับ 2 และ 11.6% ถึงระดับ 3 ระดับ 1 พบได้ยากที่ 3.6% และ 13.4% ไม่แสดงการรับช่วงต่อเลย การกระจายนี้อธิบายคุณภาพของบทสนทนาที่นักเรียนเริ่ม ไม่ใช่อัตราฐานของปฏิสัมพันธ์ทั้ง 648 ครั้งที่บันทึกไว้ ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]) งานศึกษาเดียวกันแสดงว่าเหตุใดหน่วยการนับจึงสำคัญ: การยืนยันเพียงเปล่า ๆ จากติวเตอร์ก็เพียงพอที่จะกระตุ้นให้นักศึกษาขยายแนวคิดไปสู่ของแข็ง Einstein ซึ่งเป็นการเคลื่อนไหวระดับ 3 ที่อนุกรมวิธานคำถามใดก็ไม่บันทึก
+
 สิ่งที่นักเรียนคิดว่าเครื่องมือคืออะไรจัดเรียงการแลกเปลี่ยนได้คมกว่าแรงจูงใจของพวกเขา ในบันทึก 120 ฉบับจากนักศึกษาจีนระดับปริญญาตรี 24 คน บันทึกที่มองเครื่องมือเป็นตัวแทนไม่มีข้อมูลการประเมินหรือการขยายความเลย (0.0% ของแต่ละอย่าง) และให้ 46.9% ของข้อความแก่การวางแผน ขณะที่บันทึกแบบผู้ร่วมงานวาง 82.4% ของข้อความไว้ในการติดตาม ประเมิน และขยายความ และเป็นกลุ่มเดียวที่แสดงห่วงโซ่ครบหกขั้น บทบาทยังติดตามแรงจูงใจอย่างใกล้ชิด (Cramér's V = 0.58) ดังนั้นโครงอภิปริชานของบทสนทนาจึงบ่งชี้ว่านักเรียนทำอะไรกับเครื่องมือในการสนทนานั้น ไม่ใช่ลักษณะผู้เรียนที่คงที่ ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]])
 
 งานเขียนโค้ดแบบควบคุมให้ตัวเลขผลลัพธ์กับประเภทปฏิสัมพันธ์เหล่านั้น [[shen-ai-skill-formation-2026|Shen และ Tamkin (2026)]] สุ่มนักพัฒนาที่ทำงานจริง 52 คนให้เรียนไลบรารี Python ที่ไม่คุ้นเคยโดยมีหรือไม่มีผู้ช่วย GPT-4o และเข้ารหัสทุกคำถามเทียบกับบันทึกหน้าจอ เกิดรูปแบบหกแบบ และสามแบบที่ทำให้ผู้เรียนยังทำงานเชิงปริชานได้คะแนนสูงกว่าสามแบบที่ถ่ายโอนงานออกไปมาก: การสืบถามเชิงแนวคิดเท่านั้น (65%) การผสมระหว่างโค้ดกับการอธิบาย (68%) และการสร้างแล้วจึงทำความเข้าใจ (86%) เทียบกับการมอบหมายให้เอไอ (39%) การพึ่งพาแบบค่อยเป็นค่อยไป (35%) และการดีบักด้วยเอไอแบบวนซ้ำ (24%) การมอบหมายเป็นรูปแบบที่เร็วที่สุดที่ 19.5 นาที การดีบักผ่านผู้ช่วยทั้งช้ากว่า (31 นาที) และแย่ที่สุด ลำดับนี้บอกว่าการเคลื่อนไหวชี้ขาดคือการแลกเปลี่ยนนั้นพัฒนาหรือแทนที่แบบจำลองภายในของผู้เรียน
@@ -70,6 +74,8 @@ updated: "2026-12-02T01:55:16-05:00"
 ความหนาแน่นไม่ใช่กลไก: การสลับนักเรียนระหว่างเสียงกับข้อความเกือบเพิ่มเทิร์นบทสนทนาต่อนาทีเป็นสองเท่า (1.34 เทียบกับ 0.75) โดยไม่เปลี่ยนความเชี่ยวชาญรายสัปดาห์ และผู้เขียนตีความการไตร่ตรองมัธยฐาน 26 วินาทีก่อนกดคีย์แรกในช่องทางพิมพ์ว่าเป็นการกระทำเชิงรหัส (encoding) เอง ([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne และ Dellarocas (2026)]])
 
 ลูปการตรวจสอบยังคงตื้นได้: การวิเคราะห์ลำดับช่วงเวลาของการติดตั้งเอเจนต์ LLM สี่สัปดาห์ในวิชาฐานข้อมูลระดับปริญญาตรีพบวัฏจักร ถาม–ประเมิน–ถาม ที่มีนัยสำคัญ แต่ก็พบลูปการเปลี่ยนสถานะตนเองที่แข็งภายในสถานะระดับล่าง และมีเพียง 3.92% ของปฏิสัมพันธ์ที่ไปถึงปริชานระดับสูง ([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]])
+
+- **พฤติกรรมการตรวจสอบติดตามว่าข้อผิดพลาดมองเห็นได้ชัดเพียงใด ไม่ใช่ว่าการแลกเปลี่ยนเกิดผลเพียงใด** [[huang-ai-discrepancy-profiles-engagement-2026|Huang และคณะ (2026)]] ทดลองแบบภายในผู้เข้าร่วมคนเดียวกัน ซึ่งนักศึกษาระดับปริญญาตรี 240 คนแต่ละคนทำภารกิจสามอย่างกับติวเตอร์ DeepSeek ในเงื่อนไขที่ถูกต้อง ผิดอย่างละเอียดอ่อน และผิดอย่างชัดเจน เกิดการสังเกตระดับภารกิจ 720 ครั้ง การท้าทายข้อกล่าวอ้างเป้าหมายอย่างชัดแจ้งเพิ่มจาก 10.3 เป็น 49.6 เป็น 83.2 เปอร์เซ็นต์ตามสามเงื่อนไข แต่ข้อผิดพลาดที่ชัดเจนกลับสนุกน้อยที่สุด (4.24 เทียบกับ 5.35 บนมาตราเจ็ดจุด) และข้อผิดพลาดที่ละเอียดอ่อนดึงการขยายความได้มากที่สุด (33.2 เทียบกับ 18.0 เปอร์เซ็นต์) งานศึกษาไม่ได้วัดการคงอยู่หรือการถ่ายโอน ดังนั้นการโต้กลับจึงเป็นเครื่องหมายของคำตอบที่ผิดอย่างเห็นได้ชัด มากกว่าการแลกเปลี่ยนที่ดีขึ้น
 
 การถอนตัวจากบทสนทนามีการจำแนกประเภทของมันเอง — การเยาะเย้ย การหายเงียบ การเลียนแบบ การปิดกั้นข้อมูล และการตอบเท็จ — และในบทสนทนาคณิตศาสตร์มัธยมต้น 246 ครั้ง มีเพียงการปิดกั้นข้อมูลที่คงอยู่แทนที่จะคลี่คลาย ดังนั้นรูปแบบที่ทำลายคือการไม่ฟื้นตัว ([[rho-disengaged-conversational-behaviors-2026|Rho et al. (2026)]])
 

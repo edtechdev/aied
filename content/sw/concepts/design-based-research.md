@@ -1,12 +1,13 @@
 ---
 title: Utafiti Unaotegemea Ubuni
 created: "2026-10-13T06:40:00-04:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -48,7 +49,7 @@ DBR si ubini mmoja bali kitanzi cha kurudia, kwa kawaida kinajumuisha:
 4. **Kuboresha** — kuchanganua data, kuboresha ubini, na kurudia (mara nyingi katika mizunguko mingi).
 5. **Matokeo ya nadharia na kitu cha ubini** — kuzalisha uingiliaji unaoweza kutumika na kanuni za ubini za uenezi au mfano uliothibitishwa.
 
-Mfano halisi wa AIEd ni [[ai-assisted-collaborative-learning-model-dbr|utafiti wa Mfano wa Kujifunza kwa Ushirikiano Unaosaidiwa na AI (AACL)]], ambao ulitekeleza mzunguko wa DBR wa awamu nne — uchanganuzi wa mahitaji, ubuni wa mfano, utekelezaji wa darasa la wiki nane na wanafunzi wa chuo kikuu wa Indonesia, na kuboresha mfano — ukiendelea kwenye mzunguko wa kujifunza wa awamu nne (utambuzi wa tatizo → uchunguzi wa [[collaborative-learning|ushirikiano]] unaosaidiwa na AI → [[problem-solving|utatuzi wa matatizo]] wa ushirikiano → tafakari na uwasilishaji).
+Mfano halisi wa AIEd ni [[ai-assisted-collaborative-learning-model-dbr|utafiti wa Mfano wa Kujifunza kwa Ushirikiano Unaosaidiwa na AI (AACL)]], ambao ulitekeleza mzunguko wa DBR wa awamu nne — uchanganuzi wa mahitaji, ubuni wa mfano, utekelezaji wa darasa la wiki nane na [[undergraduate-education|wanafunzi wa shahada ya kwanza]] wa Indonesia, na kuboresha mfano — ukiendelea kwenye mzunguko wa kujifunza wa awamu nne (utambuzi wa tatizo → uchunguzi wa [[collaborative-learning|ushirikiano]] unaosaidiwa na AI → [[problem-solving|utatuzi wa matatizo]] wa ushirikiano → tafakari na uwasilishaji).
 
 ## Jinsi DBR inavyoonekana katika hifadhi ya maarifa
 

@@ -11,8 +11,8 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-30T08:20:44-05:00"
-updated: "2026-11-29T13:51:48-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
+updated: "2026-12-10T21:48:21-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ Projektowanie uczenia się jest dyscypliną mostową [[ai-education|edukacji z S
 Współprojektowanie to ta część praktyki projektowej, w której praca relacyjna jest najmniej zastępowalna. [[zeivots-postdigital-co-design-genai-2025|Zeivots i wsp. (2025)]] traktują [[generative-ai|GenAI]] jako zawodnego współpracownika, a nie narzędzie do tworzenia szkiców, i budują wokół tej zawodności trójfazową sekwencję: model prowokuje, pluralizuje i facylituje, a grupa przesłuchuje jego ramy, generuje kontrnarracje i utrzymuje samą deliberację. Ludzkie pozostaje negocjowanie - które głosy są nieobecne, którą ramę grupa przyjmuje i jakie będzie wspólne rozumienie. Artykuł jest zbiorowym forum dziewiętnastu autorów bez eksperymentu, więc sekwencja jest propozycją praktyki, a nie przetestowaną metodą.
 
 Trzykursowa seria MOOC czyni sam przepływ pracy projektanta przedmiotem nauczania, rozdzielając pokazy specyficzne dla narzędzi od ponadczasowych zasad projektowania, tak aby materiał przetrwał kolejne wydania modeli ([[quintana-generative-ai-learning-design-partner-2025|Quintana i wsp. (2025)]]).
+
+**Troska i sprawiedliwość to zobowiązania na etapie projektowania, a nie moduł na koniec.** Troje deweloperów edukacyjnych pracujących w Egipcie i Republice Południowej Afryki opisuje model współczującego projektowania uczenia się oparty na partycypacji, sprawiedliwości, trosce i praxis, i używa go, by argumentować, że kursy kompetencji w zakresie SI powinny ustanowić krytyczną świadomość, zanim wprowadzą narzędzia ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt i Gachago, 2026]]). W ich ujęciu tydzień etyki na końcu kursu przychodzi po tym, jak studenci uformowali już nawyki z narzędziami. Konsekwencja projektowa jest taka, że kto mówi, czyja wiedza jest reprezentowana i kto ponosi koszt, trzeba rozstrzygnąć przy wyborze działań, a nie przy audycie sylabusa.
 
 ## Jak projektowanie uczenia się określa przyrosty uczenia się
 

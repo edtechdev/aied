@@ -1,7 +1,7 @@
 ---
 title: Formazione giuridica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
 pedagogy: [career-development-and-readiness, experiential-learning, professional-training, socratic-method]
@@ -15,7 +15,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,7 @@ La formazione giuridica prepara gli studenti a una professione regolamentata, co
 
 L'attuale base di evidenze è sottile e dominata dalle policy. Un articolo sostanzioso costituisce l'ancora della pagina: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski e Hurley (2025)]] hanno rilevato e confrontato le policy istituzionali sull'IA generativa nelle facoltà di giurisprudenza statunitensi approvate dall'ABA e hanno proposto un quadro di governance. Questo squilibrio è esso stesso un risultato, e la pagina lo segnala anziché mascherarlo.
 
-L'evidenza sperimentale comincia ad arrivare: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] hanno randomizzato 84 studenti universitari di giurisprudenza a un gioco di ruolo investigativo scritto dalla GenAI o alla lezione dello stesso docente, e il gruppo del gioco ha segnato molto più alto in un post-test di conoscenza e ragionamento (η² parziale = 0,566).
+L'evidenza sperimentale comincia ad arrivare: [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] hanno randomizzato 84 [[undergraduate-education|studenti universitari]] di giurisprudenza a un gioco di ruolo investigativo scritto dalla GenAI o alla lezione dello stesso docente, e il gruppo del gioco ha segnato molto più alto in un post-test di conoscenza e ragionamento (η² parziale = 0,566).
 
 ## Come l'IA compare nella formazione giuridica
 
@@ -61,6 +61,8 @@ L'evidenza sperimentale comincia ad arrivare: [[xie-genai-mystery-game-legal-edu
 - **Profili specifici per compito, non una classifica.** In un protocollo in cieco, gli stessi modelli disponibili di serie che avevano raggiunto livelli da esame di abilitazione umano (punteggi cumulativi 26–79 su 100) hanno tutti fallito l'esame da notaio, che richiede pianificazione giuridica orientata all'obiettivo entro rigorosi vincoli formali — e sono stati tratti in inganno dalle trappole deliberate in esso inserite ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Riviste, moot court e orientamento.** Selezione dei contributi, preparazione dell'argomentazione e programmi di [[student-support-and-success|supporto accademico]] che utilizzano modelli personalizzati addestrati su esami passati, risposte modello e materiali dei corsi.
 - **Valutazione e integrità.** I casi problematici ricorrenti: redazione non dichiarata, citazione di autorità inesistenti ed esami che non misurano più l'analisi senza aiuti.
+
+- **Clienti simulati che un singolo accademico può costruire.** Un tutorial di diritto costituzionale del primo anno ha sostituito le interviste con clienti attoriali con un agente vocale che un docente di giurisprudenza senza esperienza di programmazione ha costruito con strumenti di codifica assistita dall'IA per circa 500 USD; 18 rispondenti su 23 hanno detto che li ha aiutati ad applicare il test di proporzionalità, e le trascrizioni mostravano che la divisione tra fatto e diritto reggeva in modo diseguale ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **Una revisione esplorativa di 82 lavori, per lo più non empirici.** [[lorteau-sarro-ai-legal-education-2025|Lorteau e Sarro (2025)]] mappano 82 lavori da 26 paesi; il 74% è apparso dopo il 2023 e solo 22 erano empirici. I modelli senza aiuti superano le valutazioni delle facoltà di giurisprudenza ma si collocano sotto gli studenti, e la prestazione migliora con istruzioni dettagliate e autorità fornite senza diventare affidabile. Gli usi pratici della rassegna sono materiali generati, simulazioni, coaching di scrittura e istruzione sulle competenze di IA; il suo rischio centrale è l'affidamento passivo, con la [[assessment-validity|valutazione]] come punto di pressione.
 

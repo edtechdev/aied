@@ -1,7 +1,7 @@
 ---
 title: Ridurre l'uso improprio dell'IA
 created: "2026-10-14T22:25:00-04:00"
-updated: "2026-11-17T20:00:00-05:00"
+updated: "2026-12-10T21:21:20-05:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Il concetto poggia sull'evidenza che l'uso improprio dell'IA danneggia attivamente l'apprendimento durevole — il divario prestazione-apprendimento documentato in [[ai-misuse-learning-harm|danno all'apprendimento da uso improprio dell'IA]] — pur gonfiando la prestazione immediata. Gli interventi prendono quindi di mira i meccanismi di quel danno: la copiatura delle risposte, il [[cognitive-offloading|cognitive offloading]], l'erosione della motivazione e lo spiazzamento dell'apprendimento. Non si escludono a vicenda; un approccio robusto combina una base strutturale con la costruzione educativa della capacità.
 
-Il meccanismo con cui si forma l'uso improprio ha ora una catena misurata alle spalle. [[guo-overreliance-genai-feedback-2026|Guo e Dong (2026)]] hanno sondato 600 studenti universitari e trovato che il carico cognitivo percepito prediceva l'offloading cognitivo con β = 0.844 nel gruppo a basso monitoraggio e β = 0.840 in quello ad alto monitoraggio. L'offloading prediceva poi l'eccessiva dipendenza dal feedback dell'IA con β = 0.396 e β = 0.506 rispettivamente, con effetti indiretti di 0.335 [0.069, 0.611] e 0.426 [0.149, 0.648]. Il carico prediceva anche direttamente l'eccessiva dipendenza (β = 0.560 e 0.419), quindi l'offloading è un mediatore parziale, e l'antecedente che una leva strutturale può attaccare è il carico stesso.
+Il meccanismo con cui si forma l'uso improprio ha ora una catena misurata alle spalle. [[guo-overreliance-genai-feedback-2026|Guo e Dong (2026)]] hanno sondato 600 [[undergraduate-education|studenti universitari]] e trovato che il carico cognitivo percepito prediceva l'offloading cognitivo con β = 0.844 nel gruppo a basso monitoraggio e β = 0.840 in quello ad alto monitoraggio. L'offloading prediceva poi l'eccessiva dipendenza dal feedback dell'IA con β = 0.396 e β = 0.506 rispettivamente, con effetti indiretti di 0.335 [0.069, 0.611] e 0.426 [0.149, 0.648]. Il carico prediceva anche direttamente l'eccessiva dipendenza (β = 0.560 e 0.419), quindi l'offloading è un mediatore parziale, e l'antecedente che una leva strutturale può attaccare è il carico stesso.
 
 ## Perché le leve strutturali contano di più
 

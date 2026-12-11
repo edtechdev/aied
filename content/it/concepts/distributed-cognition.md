@@ -1,13 +1,13 @@
 ---
 title: Cognizione distribuita
 created: "2026-10-14T22:02:00-04:00"
-updated: "2026-11-08T11:33:13-05:00"
+updated: "2026-12-10T19:14:30-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ La base di conoscenza tratta la cognizione distribuita insieme alle tradizioni t
 
 La cognizione distribuita fornisce sia una lente di design sia una lente di valutazione. Per il design, chiede come ripartire il lavoro cognitivo tra discenti e IA per preservare (non erodere) l'agenzia, la [[metacognition|metacognizione]] e l'auto-regolazione del discente umano. Per la valutazione, riformula le metriche di successo: anziché chiedere solo "la performance è migliorata?", la DCog chiede se la distribuzione della cognizione supporti apprendimento duraturo, agenzia epistemica e giustizia educativa — una prospettiva che si collega alle preoccupazioni della base di conoscenza su [[ai-ed-evaluation|valutazione dell'IA in educazione]] e [[learning-theories|teorie dell'apprendimento]].
 
-Fowlin et al. (2026) operazionalizzano quella ripartizione come una sequenza a due fasi: costruire prima le competenze fondamentali senza IA, poi introdurre l'IA come partner cognitivo i cui suggerimenti gli studenti valutano criticamente, per prevenire la dequalificazione legata all'automazione ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+Fowlin et al. (2026) operazionalizzano quella ripartizione come una sequenza a due fasi: costruire prima le competenze fondamentali senza IA, poi introdurre l'IA come partner cognitivo i cui suggerimenti gli studenti valutano criticamente, per prevenire la [[deskilling|dequalificazione]] legata all'automazione ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Padronanza interiorizzata contro padronanza distribuita.** Il framework Cognitive Commons ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) distingue la Padronanza Interiorizzata (conoscenza profonda del dominio nelle menti individuali) dalla Padronanza Distribuita (orchestrare sistemi umano–IA) e sostiene che la seconda dipende dalla prima attraverso un "Validation Tether": la supervisione efficace di sistemi distribuiti/di IA presuppone l'esperienza interiorizzata che quegli stessi sistemi possono minare. Questo acuisce la domanda di design della DCog — la distribuzione della cognizione non deve avvenire al costo dell'esperienza che la valida.
 

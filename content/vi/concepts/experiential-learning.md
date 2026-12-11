@@ -1,13 +1,13 @@
 ---
 title: "Học tập dựa trên trải nghiệm (Experiential Learning)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-11T00:11:56-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/experiential-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-coun
 
 - Chu trình của Kolb mô tả việc học qua làm: trải nghiệm cụ thể, phản tư, quan sát, khái niệm hóa, rồi thử nghiệm chủ động. Hãy nghĩ về một kỹ năng bạn thực sự đã học được. Nó có đi theo vòng đó không — và chỉ một bài giảng có thể tạo ra cùng độ sâu đó không?
 - Học tập trải nghiệm thường là mặc định trong giáo dục AI, an ninh mạng và robot học, nơi sinh viên học bằng cách làm việc với công cụ thật. Lập luận cho việc thực hành, ứng dụng thu hẹp khoảng cách lý thuyết–thực hành mà bài giảng để ngỏ là gì?
-- Một số cách tiếp cận trải nghiệm nay dùng trợ lý AI bên trong phòng thí nghiệm ảo và robot mô phỏng. Khi chính 'trải nghiệm' được mô phỏng hoặc có AI hỗ trợ, nó còn thực sự mang tính trải nghiệm không — hay việc thiếu những hệ quả thật làm thay đổi điều được học?
+- Một số cách tiếp cận trải nghiệm nay dùng trợ lý AI bên trong [[virtual-labs|phòng thí nghiệm ảo]] và robot mô phỏng. Khi chính 'trải nghiệm' được mô phỏng hoặc có AI hỗ trợ, nó còn thực sự mang tính trải nghiệm không — hay việc thiếu những hệ quả thật làm thay đổi điều được học?
 - Khi nào bạn đã thấy 'học qua làm' thất bại trong việc tạo ra học tập? Những điều kiện nào — phản tư, phản hồi, một vấn đề thật — dường như là cần thiết để trải nghiệm thực sự dạy được điều gì đó?
 
 ## Giới thiệu
@@ -61,6 +61,8 @@ vòng lặp hơn nhờ AI không nhất thiết có nghĩa là độ sâu lặp 
 và các ràng buộc vật liệu — những thứ khiến công việc thực hành có tính giáo dục. Phù hợp với điều này, chỉ [[prompt-engineering|đặt prompt]]
 không làm tăng [[creativity|tính sáng tạo]] trong các công trình được xem xét, trong khi các thao tác nhiều bước
 (sinh tạo, sửa, chọn) thì có — một lần nữa đặt việc học vào phán đoán của người học chứ không phải vào việc sinh tạo.
+
+Thứ tự đó giữ nguyên ở nơi cấu trúc cần dạy là sự đồng cảm: qua ba cách dạy nó cho sinh viên thạc sĩ, nhập vai thật với xe lăn và bộ đồ mô phỏng tuổi tác tạo ra mức tăng trước–sau lớn nhất, thực tế ảo đứng tiếp theo, và một bài tập nhập vai ChatGPT thuần đối thoại đứng cuối ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński và cộng sự (2026)]]). Thời gian tiếp xúc giảm theo đúng thứ tự đó, điều mà chính các tác giả thừa nhận khiến so sánh bị nhiễu.
 
 Học tập trải nghiệm kết nối với [[active-learning|học tập chủ động]], [[project-based-learning|học tập dựa trên dự án]], [[embodied-learning|học tập nhập thể]], [[simulation|mô phỏng]], [[educational-robotics|robot học giáo dục]], và việc chuẩn bị nghề nghiệp ở [[higher-ed|giáo dục đại học]].
 

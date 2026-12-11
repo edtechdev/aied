@@ -1,16 +1,16 @@
 ---
 title: "یادگیری مبتنی بر بازی (Game-Based Learning)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T17:59:42-05:00"
 translation_of: "concepts/game-based-learning"
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -41,6 +41,7 @@ GBL در نظریه‌های [[motivation|انگیزه]]، [[student-engagement|
 - **[[conversational-ai|عامل‌های گفت‌وگویی]] AI در بازی‌های شبیه‌سازی:** Wenzel، Geiger و Liening (2026) چارچوب CAIS-GBL را استخراج می‌کنند — چهار اصل طراحی و پانزده ویژگی طراحی برای عامل‌های گفت‌وگویی AI در یادگیری دیجیتال مبتنی بر بازی — از پیش‌نیازهای فرانظری که درگیری شناختی، انگیزشی، [[affective-computing|عاطفی]] و [[sociocultural-learning|اجتماعی-فرهنگی]] را در بر می‌گیرد، با موضعی از جنس [[equity-in-ai-education|برابری]] در طراحی. عامل نمونه‌سازی‌شدهٔ آنان (Lara) در یک بازی شبیه‌سازی کسب‌وکار برای شناخت و [[community-of-inquiry|حضور اجتماعی]] و پشتیبانی [[self-regulated-learning|یادگیری خودتنظیم]] پذیرش مثبت یافت و شکاف رایج بازخورد [[formative-assessment|تکوینی]] محدود و تأمل ساختاریافته در بازی‌های شبیه‌سازی را می‌پوشاند.
 
 - **اثربخشی AI-GBL:** یک [[meta-analysis-systematic-review|فراتحلیل]] بر 55 مطالعهٔ یادگیری مبتنی بر بازی با پشتیبانی AI، افزایش در دانش، انگیزهٔ درونی و درگیری عاطفی را گزارش می‌کند، هرچند تنها 4 مطالعه (7%) از سد کیفیت بالای آن گذشتند و فقط 4 مورد (7%) [[rct|RCT]] بودند ([[ai-game-based-learning-systematic-review-2026|Kaşarcı و Yurt, 2026]]). اثربخشی به هم‌راستا کردن سازوکار AI با یک [[learning-theories|نظریهٔ یادگیری]] اعلام‌شده بستگی داشت.
+- **مدل‌های آموخته‌شده به‌ندرت حلقه را می‌بندند، و کارآزمایی پاک نتیجه‌ای نداشت.** یک مرور PRISMA بر 49 پژوهش ML در بازی‌ها یافت بیشتر مدل‌ها فقط بازی را پیش‌بینی می‌کنند — پنج مورد از 31 در سطح یادگیرنده اعتبارسنجی شد و دو مورد از سیاست آموخته‌شده استفاده کرد — و بزرگ‌ترین کارآزمایی تصادفی‌اش پیشرفت در بازی را بالا برد (5.60 در برابر 4.49 سطح) بی‌آنکه دستاورد یادگیری را بالا ببرد (6.60 در برابر 6.87 امتیاز، p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda و همکاران، 2026]]).
 
 - **[[generative-ai|GenAI]] به‌عنوان نویسندهٔ بازی، نه بازیکن آن:** [[xie-genai-mystery-game-legal-education-2026|Xie و همکاران (2026)]] از یک مدل خواستند هفت شخصیت و مواد روایی برای یک بازی ایفای نقش معمایی آفلاین بنویسد، و بازی سپس در یک آزمایش تصادفی 42 نفره در هر بازو از سخنرانی همان مدرس پیشی گرفت (η² جزئی = 0.566). دانشجویان هرگز از AI استفاده نکردند، پس اثر به قالب تعلق دارد.
 
@@ -49,6 +50,8 @@ GBL در نظریه‌های [[motivation|انگیزه]]، [[student-engagement|
 - **AI را به مربی گفت‌وگو و موتور دشواری تقسیم کنید.** یک محیط Roblox تقویت‌شده با AI برای تفکر محاسباتی دورهٔ متوسطهٔ بالا، یک شخصیت غیربازیکن GPT-4 را که به دو یا سه جمله محدود بود و اجازهٔ دادن پاسخ نداشت با موتوری قاعده‌محور جفت کرد که دشواری را از زمان تا حل و نرخ خطا تعیین می‌کرد ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat، Junruang و Kanjug, 2026]]).
 
 - **اتاق‌های فرار با چت‌بات درون‌بازی.** یک ساخت دوماهه اتاق فرار سه‌بعدی مرورگری برای امنیت سایبری K-12 تولید کرد، با پنل GPT-4o تعبیه‌شده به‌عنوان روباتی که دانشجویان می‌توانند از آن بپرسند؛ معلمان در تکرار دوم پیوستند و میان‌بری در زنجیرهٔ معما را بستند ([[na-yang-escape-room-cybersecurity-2026|Na و Yang (2026)]]).
+
+- **معیار، نه بازی، می‌تواند واحد تولید باشد.** Ashley (2026) چارچوب Standards-to-Simulation را پیشنهاد می‌کند: Perplexity AI یک دفتر راهنمای آماده‌سازی گواهی‌نامهٔ ایالتی را می‌خواند و گویه‌های پیش‌نویس برچسب‌خورده به شایستگی‌ها و سطوح عمق دانش تولید می‌کند، Gemini Notebook مجموعهٔ اعتبارسنجی‌شده را به یادداشت‌های مطالعه، پادکست‌های دو صدایی و فیلم‌نامه‌های ویدیویی بازمی‌سازد، و دارایی‌ها به Kahoot، Genially یا یک سناریوی واقعیت ترکیبی صادر می‌شوند ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). ادعا دربارهٔ تولید است نه بازی — زمان هیئت علمی از نوشتن گویه به اعتبارسنجی آن‌ها جابه‌جا می‌شود، و هر گویه قابل ردگیری تا یک نقشهٔ صدور مجوز می‌ماند. این یک چارچوب مفهومی بدون گروه و بدون سنجهٔ پیامد است، پس چیزی دربارهٔ اینکه بازی‌های حاصل بهتر از یک دفتر مرور ایستا آموزش می‌دهند نمی‌گوید.
 
 یک دور حدس زدن می‌تواند چیزی را بیاموزد که نوشتن prompt به‌تنهایی نمی‌آموزد. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar، Lim، Sotelo و Driscoll (2026)]] PicPrompt را ساختند که در آن یک بازیکن promptی می‌نویسد که مدل متن‌به‌تصویر آن را می‌سازد و بقیهٔ سر میز پیش از رأی دادن به نزدیک‌ترین تلاش، prompt اصلی را حدس می‌زنند، و آن را با 22 دانش‌آموز از پایهٔ 2 تا 9 در یک سایت یادگیری غیررسمی اجرا کردند. نوشتن prompt و دیدن تصویر، علت و معلول را می‌آموزد، اما حدس زدن prompt دیگری از روی تصویر همان جایی است که خوانش بیننده با قصد نویسنده یکی از آب درنمی‌آید، و همین است که انتخاب واژه و مشخص بودن را مهم می‌کند. دانش خودسنجیدهٔ prompt‌نویسی از 2.23 به 2.73 در مقیاس چهارنمره‌ای رسید (p = .118، d = 0.35)، و سهم کسانی که هرگز prompt ننوشته بودند از 8 نفر از 22 به 1 نفر افت کرد.
 

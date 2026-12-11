@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/rubrics
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
 connected_concepts: [assessment, assessment-validity, authentic-assessment, automated-assessment, automated-essay-scoring, ai-feedback-quality, formative-assessment, summative-assessment, peer-assessment, self-assessment, evaluative-judgment, feedback, feedback-literacy, process-oriented-assessment, educational-measurement, human-in-the-loop-ai, prompt-engineering, scaffolding, academic-integrity, equity-in-ai-education, cognitive-offloading, curriculum-design, metacognition, teacher-ai-competency, ai-literacy]
 connected_articles: [rubrics-genai-process-based-assessment-2026, zhao-ai-supported-grading-rubric-refinement-2026, deepshikha-ai-grading-rubric-prompt-engineering-2026, harmogen-ai-assessment-rubric-generation, human-ai-collaboration-design-education-rubric-2026, rubric-aware-grading-rec-cbm, cotal-formative-assessment-scoring-2026, olvet-genai-scoring-open-ended-medical-2026, pecuchova-automated-grading-open-ended-genai-2026, corbin-essay-time-genai-2026, ai-generated-feedback-higher-ed, yasar-llms-iterative-pedagogical-design-2026, zhang-teachers-judge-creativity-genai-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, walton-bearman-assessment-judgment-2025, auto-marking-short-answer-science-2026, lasekan-making-learning-visible-genai-assessment-2026, sharma-judgment-visible-genai-assessment-2026, usher-faraon-who-grades-best-2026, nerantzi-traffic-light-assessment-genai-2026, mccorkle-aligned-genai-course-policy-2025, estaphan-ai-aware-rubric-transition-2026]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T00:23:42-05:00"
+updated: "2026-12-10T21:35:50-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -75,7 +75,7 @@ Granularność samej rubryki wyznacza pułap: w 39 500 esejów i 144 rubrykach d
 
 Zgodność między oceniającymi poświadcza użyteczność rubryki, a nie jej równoważność z instrumentem, który zastąpiła. Pięciu wykładowców na spotkaniu standaryzacyjnym EAP oceniło te same pięć prac według rubryki napisanej przez ChatGPT i [[human-in-the-loop-ai|przepisanej przez zespół]], raportując wewnątrzklasową korelację 0.935; prace dobrano tak, by obejmowały cały zakres ocen, a żaden wykładowca nie użył rubryki, którą moduł ustawiłby w przeciwnym razie. Własną porażką szkicu była skala przedziałów rozdzielona ilością, a nie jakością, więc praca rozwijająca dwie idee dobrze oceniała się jak praca rozwijająca sześć po wierzchu — to rewizja, a nie model, jest tym, co zgodność mierzy ([[wang-wang-ai-generated-rubrics-eap-assessments-2026|Wang i Wang, 2026]]).
 
-Struktura analityczna nie jest gwarancją rzetelności. W porównaniu pięciu wymiarów dwudziestu esejów inżynierskich studentów licencjatu dwóch przeszkolonych oceniających pracujących z tej samej rubryki i kalibracji zgodziło się na 0.471 w myśleniu krytycznym i 0.706 w kompetencji informacyjnej, podczas gdy zbiorcza korelacja wewnątrzklasowa wskazała 0.784 — dobra ogólna zgodność oparta na wymiarze, który spadł poniżej progu przyjętego przez autorów. Wymiar, którego oceniający nie potrafili podzielić, niósł różnicę kohortową, którą praca traktuje jako ustalenie. Rozbicie rubryki na wymiary kupuje diagnozę i kosztuje porównywalność, więc współczynnik na poziomie komórki należy umieścić obok oceny na poziomie komórki jako [[assessment-validity|dowód trafności]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang i wsp., 2025]]).
+Struktura analityczna nie jest gwarancją rzetelności. W porównaniu pięciu wymiarów dwudziestu esejów inżynierskich [[undergraduate-education|studentów licencjatu]] dwóch przeszkolonych oceniających pracujących z tej samej rubryki i kalibracji zgodziło się na 0.471 w myśleniu krytycznym i 0.706 w kompetencji informacyjnej, podczas gdy zbiorcza korelacja wewnątrzklasowa wskazała 0.784 — dobra ogólna zgodność oparta na wymiarze, który spadł poniżej progu przyjętego przez autorów. Wymiar, którego oceniający nie potrafili podzielić, niósł różnicę kohortową, którą praca traktuje jako ustalenie. Rozbicie rubryki na wymiary kupuje diagnozę i kosztuje porównywalność, więc współczynnik na poziomie komórki należy umieścić obok oceny na poziomie komórki jako [[assessment-validity|dowód trafności]] ([[pang-transferable-skills-academic-integrity-genai-2025|Pang i wsp., 2025]]).
 
 ## Wzorce, prace kotwiczące i normowanie
 

@@ -1,7 +1,7 @@
 ---
 title: 工学教育
 created: "2026-10-10T22:58:15-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:35:40-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,7 +12,7 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -36,7 +36,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 
 - 工学は、卒業生の決定が公共の安全とインフラに影響する専門職です。学生が AI に依存して設計と[[problem-solving|問題解決]]の仕事をさせるならば、純粋に学問的な科目では問題にならない何が懸かっているでしょうか。
 - 同じ学部の工学の教員は、しばしば AI について根本的に異なる心的モデルを持っています——ある人はそれを社会的な「エージェント」と見、別の人は技術的な「道具」と見ます。そうした分岐する捉え方は、どの教員に当たるかによって、学生が AI と何をするかを学ぶことをどう変えうるでしょうか。
-- 実践的な実験室学習と[[embodied-learning|身体化された学習]]は、長らく工学教育を定義してきました。AI が設計の課題をシミュレートでき、あるいは自動化できるならば、実践的な経験はなお重要でしょうか——それとも、実践がシミュレーション化されるときに何かが本当に失われるのでしょうか。
+- 実践的な[[virtual-labs|実験室]]学習と[[embodied-learning|身体化された学習]]は、長らく工学教育を定義してきました。AI が設計の課題をシミュレートでき、あるいは自動化できるならば、実践的な経験はなお重要でしょうか——それとも、実践がシミュレーション化されるときに何かが本当に失われるのでしょうか。
 - ある研究の系譜は、学生のジェスチャーを発話と並べて追跡することで工学の理解を評価し、ジェスチャーと発話の緊密な結合が整合した概念的な理解を示すことを見出しています。学生の手は、言葉だけでは隠しうる理解の何を明らかにできるでしょうか。
 - 研究は、工学における AI についての倫理的指針が主に学生向けで順守志向であり、教員と教育機関の相互的な説明責任は弱いことを見出しています。工学における AI の安全な利用の責任は、実際には誰のものであるべきでしょうか。
 
@@ -55,8 +55,9 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 - **[[prompt-engineering|プロンプトの方略]]が予測するのは、利用量ではなく成績である。** 128 人の 4 年次工学部学生のうち、AI クエリ効率と AI 駆動の問題解決が学業の成功の最強の予測変数であり、累積 GPA を統制した後も有意なままでした（[[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]）。
 
 - **学生自身の比喩は道具が届くものを超える：** [[ai-engineering-education-balancing-act|Kudina (2026)]]は、100 人の工学部学生がライティングの支援、概念の明確化、コーディングで LLM を最も重視しながら、それを「神託」と「家庭教師」として捉えたことを見出しました——権威と[[personalized-learning|パーソナライズ]]は、確率的なテキスト生成器が供給できないものです。それは、学生がまだ構築途中である検証スキルに依存する「残酷な楽天主義」です。
-- **AI を専門分野の中に、その傍らではなく埋め込め：** プロジェクトベースの熱工学の[[curriculum-design|カリキュラム]]は、計算機科学のコースを加えるのではなく、入門・応用・上級の水準にわたって既存の熱工学の主題に機械学習を組み入れ、最小限の入学要件しか満たさなかった学部生は大学院の仲間よりも弱いプロジェクトを生み出しました（[[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]）。
+- **AI を専門分野の中に、その傍らではなく埋め込め：** プロジェクトベースの熱工学の[[curriculum-design|カリキュラム]]は、計算機科学のコースを加えるのではなく、入門・応用・上級の水準にわたって既存の熱工学の主題に機械学習を組み入れ、最小限の入学要件しか満たさなかった[[undergraduate-education|学部生]]は大学院の仲間よりも弱いプロジェクトを生み出しました（[[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]）。
 - **[[intelligent-tutoring|AI 個別指導]]と[[quantitative-research|量的]]な工学講義のためのフィードバック：** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]]は、Arthur を紹介します。それは学部の工学経済学の講義で計算式問題についてリアルタイムでパーソナライズされたフィードバックを届ける AI の教育助手です——そこは、手書きで構造化されていない解答が従来の AI 支援を阻んできた領域です。その完全なライフサイクルのパイプライン（以前に採点された手書きの提出物の選定、ランダム・マスキングによる[[machine-learning|データ拡張]]、課題ごとの XGBoost 診断バックボーン、対話に基づく問題バンクのウェブインターフェース）は、構造化されたデジタルデータを欠く工学講義にわたる[[ai-feedback-quality|AI フィードバック]]のための拡張可能な道筋を提供し、枠組みは他の工学の専門分野の計算式問題に一般化するよう設計されています。
+- **プロンプトで制約された個別指導は、学生を修正から仕組みの理解へ動かしうる。** 単群のデザイン研究で、ソクラテス式のプロンプトを与えたアシスタントとともに作業した18名の最終学年の工学部学生は、再生可能エネルギーのシナリオにおいて根本原因の説明へと移行したが、比較条件も保持テストもなかった（[[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguerら、2026]]）。
 - **統合的でモジュール的でない持続可能性のための AI。** 4 本柱の AI-SEE 枠組み（知性駆動、緑による強化、責任牽引、実践統合）は、AI を工学のコースワーク全体に分散させます。144 人の学生による輸送工学の事例では、学生は個人的、学問的、専門職的、社会的な水準にわたる関与を報告し、持続可能性の推論が家庭と仲間のネットワークに持ち込まれました（[[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]）。
 - **道具に富んだアトリエは、製品を改善せずに効力感を低下させることがある。** 27 人の学生による[[arts-and-media-education|建築デザインのアトリエ]]では、生成 AI と[[virtual-and-augmented-reality|XR]]のパイプラインを使ったチームは、統制群よりも設計の[[self-efficacy|自己効力感]]（β = −1.675）と成果期待（β = −2.088）の事前–事後の低下が大きかった一方、学生 1 人あたり 1 台のヘッドセットは調整された協働を生みませんでした（[[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]]）。
 

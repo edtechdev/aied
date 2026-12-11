@@ -1,7 +1,7 @@
 ---
 title: Calibrazione della fiducia
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,7 @@ L'ordine del giudizio conta quanto l'abitudine. In un esperimento di sorveglianz
 - **Consapevolezza del contesto:** riconoscere che l'[[trust|affidabilità]] varia in base al compito — un argomento molto battuto che il modello ha visto estensamente è più sicuro di uno oscuro, ad alto rischio o in rapida evoluzione.
 - **Adattamento alla posta in gioco:** applicare maggiore scrutinio dove gli errori sono costosi (lavori consegnati, affermazioni mediche o legali) e minore dove sono innocui.
 - **Monitoraggio metacognitivo:** registrare quando e perché ci si sovraffida, il che collega la calibrazione alla [[metacognition|metacognizione]] e all'[[self-regulated-learning|apprendimento autoregolato]].
+- Anche la calibrazione ha un budget. In sette interviste e 331 commenti a testo libero, gli studenti hanno messo nel conto il costo della verifica dentro il compito anziché giudicare la posta in gioco dell'errore dopo l'arrivo dell'output. L'IA guadagnava il suo posto dove il risultato era controllabile in fretta: un formato di citazione, una correzione grammaticale, un errore di compilazione. Una studentessa ha abbandonato del tutto lo strumento, dicendo di non riuscire a capire se le sue informazioni fossero vere. Dove la verifica costava quanto il compito, il tempo risparmiato si annullava e lo strumento restava inutilizzato. Ciò che gli studenti mettevano nel conto era il costo del controllo, non il costo di sbagliare, quindi rifiutare lo strumento è un verdetto di calibrazione, non una mancanza di coraggio ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 ### Dove si colloca effettivamente il limite della dipendenza
 
@@ -75,8 +76,12 @@ La ricerca sulla calibrazione tratta solitamente la fiducia come un giudizio uni
 Le percezioni sociali legate all'agente, non l'accuratezza, hanno costruito la credibilità del feedback per [[chatgpt-feedback-credibility-perceived-learning|Pérez-López et al. (2026)]]: la competenza percepita raggiungeva direttamente la credibilità, mentre il calore percepito agiva solo attraverso l'empatia simile a quella umana (SEM, 230 studenti).
 
 [[du-yuan-epistemic-dependence-2026|Du e Yuan (2026)]] separano la *dipendenza produttiva* dalla *dipendenza dannosa* usando sei criteri diagnostici — contestabilità, recuperabilità, trasferibilità, tracciabilità, responsabilità distribuita e pluralismo epistemico — e distinguono l'assistenza strumentale (aiutare a produrre un output) dall'assistenza portatrice di giudizio (fornire gli standard in base ai quali l'output è giudicato), essendo quest'ultima il punto in cui la dipendenza diventa rilevante dal punto di vista educativo.
+
+- **Credenza nella fiducia e disponibilità a fare affidamento si separano in profili, e il disallineamento porta il costo.** Un'analisi dei profili latenti su 502 studenti dell'ultimo anno impegnati nelle tesi ha individuato tre gruppi: il 53,0 per cento disposto a fare affidamento sull'IA generativa pur avendo credenze solo moderate sulla sua qualità, e il 28,1 per cento con credenze forti ma un'intenzione solo moderata ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang et al., 2026]]). L'ansia da scrittura cresceva lungo i profili da 2,636 a 2,931 a 3,237, massima nel gruppo con credenze alte, e il coinvolgimento cognitivo portava il 35,49 per cento del contrasto a bassa fiducia mentre il coinvolgimento comportamentale non ne portava alcuno. Il disegno è trasversale, ma i profili escludono di leggere la calibrazione da un singolo punteggio di fiducia: quale credenza sia alta conta quanto quanto sia alta.
 - **Gli studenti possono leggere la fallibilità deliberata di un agente pari come un malfunzionamento.** Nello studio Copa, agli studenti veniva detto che l'agente poteva sbagliare e chiesto di valutare i suoi suggerimenti. Quando un suggerimento degradava il loro modello, diversi hanno concluso che l'agente aveva dato informazioni errate e sono passati al tentativo ed errore anziché riesaminare il ragionamento. Un progetto che protegge l'agentività epistemica trattenendo le risposte presuppone quindi una competenza di calibrazione che gli studenti di questo studio non avevano ancora, il che è un vincolo più forte per i progetti con agenti pari che per quelli con agenti di tutoring ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn et al., 2025]]).
 - **La calibrazione richiede un controllo, non l'esposizione.** [[trust-ai-assistants-consistently-wrong-2026|Jones et al. (2026)]] hanno trovato che un modello sbagliato in ogni scambio precedente convinceva ancora il 48% dei partecipanti quando non ricevevano feedback, contro il 21% di affidamento su uno coerentemente accurato una volta arrivato il feedback.
+
+- **Trattenere le risposte può muovere fiducia e affidamento in direzioni diverse.** In uno studio pre-post su 40 studenti di specializzazione, un agente socratico che rifiutava le risposte dirette ha alzato la fiducia mentre l'affidamento auto-dichiarato restava piatto e la facilità d'uso percepita calava, cosa che gli autori leggono come uno spostamento verso una fiducia critica anziché basata sulla comodità ([[sun-socratic-questioning-trust-reliance-2026|Sun et al., 2026]]). Il disegno è uno studio a gruppo singolo senza controllo, quindi il disaccoppiamento è suggestivo anziché causale.
 
 ### La calibrazione come problema di progettazione
 
@@ -86,6 +91,8 @@ Anche l'output di probabilità dell'IA può insegnare l'abilità. Con 300 novizi
 
 L'implicazione per la progettazione è una tipologia di utenti bidimensionale — l'*abilità* di verificare gli output di un [[conversational-ai|chatbot]] incrociata con la *motivazione* a farlo — che prevede quali utenti si calibreranno male e in quale direzione. Gli autori la abbinano a due famiglie di interventi che devono operare insieme: affordance di [[explainable-ai|interpretabilità]] (razionali, citazioni, segnali di incertezza) che rendono possibile la valutazione, e meccanismi di coinvolgimento che la fanno effettivamente avvenire, stratificati attraverso il modello del formaggio svizzero di Reason in otto proposizioni verificabili. L'[[ai-literacy|alfabetizzazione all'IA]] è posizionata come lo strato duraturo al di sotto di entrambi, spostando gli utenti tra le celle della tipologia. Il cambio di prospettiva è importante per l'educazione perché sposta la responsabilità: se le citazioni trasparenti non vengono cliccate nella popolazione generale, allora semplicemente esporre gli studenti alle spiegazioni dell'IA non li calibra — l'affordance deve essere progettata per obbligare al controllo.
 - **Una motivazione può assorbire la punta della contraddizione senza rendere la fiducia meglio calibrata.** In quattro esperimenti basati su scenari (N = 859), una raccomandazione dell'IA in conflitto con il giudizio di un educatore fisico abbassava la fiducia nella macchina da 5,42 a 4,31 (d = 1,061); fornire una motivazione riduceva quella penalità da -0,811 a -0,182, sebbene l'accuratezza del consiglio non sia mai stata stabilita ([[yang-ai-advice-agreement-trust-self-efficacy-pe-2026|Yang (2026)]]).
+
+- **Un'etichetta di capacità muove le valutazioni senza muovere la risposta.** In uno studio su scenari tra soggetti ([[dai-perceived-ai-intelligence-wellbeing-2026|Dai, 2026]]), 884 studenti universitari hanno visto una risposta identica dell'IA sotto un'etichetta di profilo ad alta o bassa intelligenza: il gruppo ad alta intelligenza ha valutato la personalizzazione percepita 3,46 contro 2,65, l'autoefficacia accademica 3,35 contro 2,86 e il benessere accademico 3,33 contro 2,89, con un'associazione seriale attraverso personalizzazione e autoefficacia di 0,089. Poiché la risposta non cambiava mai, il risultato è un effetto di etichettatura anziché un'evidenza su sistemi più capaci, e colloca il testo del profilo accanto alla fluenza e alle etichette di fonte tra le cose attorno a cui gli studenti calibrano.
 
 Una terza leva agisce sulla struttura stessa dell'interazione: sostituire una singola raccomandazione con un [[tuo-armada-multi-agent-debate-overreliance-2026|dibattito multi-agente la cui posizione aggregata viene trattenuta (Tuo et al., 2026)]] ha ridotto il passaggio dannoso a una posizione errata dell'IA dal 42-60,5% al 5,7-8,2% tra 186 partecipanti. La leva è protettiva anziché correttiva — i partecipanti che partivano da un giudizio sbagliato recuperavano la decisione corretta solo nel 30,6% e nel 24,7% delle prove, sotto la casualità per una scelta binaria.
 

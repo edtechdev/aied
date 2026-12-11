@@ -1,7 +1,7 @@
 ---
 title: 전문직 교육
 created: "2026-11-16T22:40:00-05:00"
-updated: "2026-11-16T22:40:00-05:00"
+updated: "2026-12-10T21:07:43-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-g
 여기 있는 모든 전문직은 외주화할 수 없는 판단을 인증하며, 이제 모두 그 판단이 행사되었음을 증명해야 합니다. 세 가지 대응이 반복됩니다. 첫째는 증거를 실무 더 가까이로 옮기는 것입니다. OSCE 스테이션, 임상 승인, 스튜디오 리뷰, 수업 라운드입니다. 둘째는 산출물이 아니라 지원자를 지켜보는 것이며, 여기서 원격 감독과 입회가 들어오고, 간호 문헌은 그것에 감시와 형평성의 비용을 매깁니다. 셋째는 관문이 묻는 것을 바꾸는 것으로, 잘못된 구성개념을 시험하는 것이 올바른 구성개념을 어렵게 시험하는 것보다 나쁘다는 [[assessment-validity|타당도]] 논거를 따릅니다.
 
 전문직에는 학문에 없는 이점이 있습니다. 관문을 재정의해 달라고 요청할 수 있는 외부 기관이 있다는 것입니다. 상응하는 위험도 있습니다. 관문이 도구보다 느리게 움직인다는 것입니다. 이탈리아 법학 시험 연구는 전문직이 관문에 대해 논쟁하기보다 모델에 견주어 자체 관문을 측정한 가장 분명한 사례입니다.
+
+**일부 전문직에서는 보고서가 증거 전시물입니다.** 법과학 교육에는 대부분의 학문이 지니지 않은 증거적 제약이 따릅니다. 재구성에 관한 서면 기술 자체가 작업 산출물이므로, 유창한 문서는 초안이 아니라 증거에 관한 주장입니다([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall and Preece, 2026]]). 저자들은 이 때문에 법과학 프로그램에서 생성형 AI의 약점은 더 날카롭고 용도는 더 좁아진다고 주장하며, 방법의 정당화와 결함 탐지가 그럴듯한 산문을 만들어 낼 수 있는 시스템 아래에서도 살아남는 기술이라고 말합니다. 이 논문은 시험이 아니라 고찰입니다.
 
 ## 전문직 교육 프로그램에 대한 함의
 

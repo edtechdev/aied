@@ -1,7 +1,7 @@
 ---
 title: การเรียนรู้เชิงรุก (Active Learning)
 translation_of: concepts/active-learning
-source_updated: '2026-11-14T08:32:58-05:00'
+source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning]
 type: concept
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T16:57:50-05:00'
-updated: '2026-12-01T16:57:50-05:00'
+updated: "2026-12-10T21:35:25-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*

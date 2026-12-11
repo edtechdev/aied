@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Ini menjelaskan mekanisme: mereka menamai bagian yang melakukan kerja dan mempre
 - **[[tpack|TPACK]]** — pengetahuan guru yang memadukan teknologi, pedagogi, dan konten; kerangka kerja default bagi studi AI yang berorientasi guru.
 - **[[bloom-taxonomy|Taksonomi Bloom]]** — kosakata bersama untuk tuntutan kognitif tugas, dipakai baik untuk mengodekan butir maupun mengurutkannya; dalam AI di pendidikan ia telah menjadi masalah pengukuran sebanyak menjadi masalah desain.
 - **[[technology-acceptance-model|Model adopsi]]** — niat sebagai fungsi dari kegunaan yang dipersepsikan dan kemudahan penggunaan. Dipakai cukup luas sehingga ketergantungan bidang ini pada niat alih-alih perilaku menjadi kritik yang tetap. [[theory-of-planned-behavior|Teori Perilaku Terencana]] adalah separuh lain dari keluarga itu: ia mempertahankan harapan sosial yang dilepaskan model adopsi, dan menjelaskan celah niat–perilaku yang tidak dapat dijelaskan oleh kegunaan yang dipersepsikan saja.
-- **Model konfirmasi-harapan (ECM)** — kepuasan sebagai konfirmasi harapan sebelumnya, dengan kesinambungan penggunaan alih-alih adopsi awal sebagai luarannya. Dalam uji coba metode sosiologi satu semester dengan 24 mahasiswa sarjana, 87% menilai Copilot baik atau sangat baik dan 91% akan merekomendasikannya, tetapi hanya 57% berniat terus menggunakannya ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Celah itu adalah inti modelnya: pengguna yang puas dapat tetap menolak kembali, sehingga kepuasan dan kesinambungan memerlukan ukuran terpisah.
+- **Model konfirmasi-harapan (ECM)** — kepuasan sebagai konfirmasi harapan sebelumnya, dengan kesinambungan penggunaan alih-alih adopsi awal sebagai luarannya. Dalam uji coba metode sosiologi satu semester dengan 24 [[undergraduate-education|mahasiswa sarjana]], 87% menilai Copilot baik atau sangat baik dan 91% akan merekomendasikannya, tetapi hanya 57% berniat terus menggunakannya ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Celah itu adalah inti modelnya: pengguna yang puas dapat tetap menolak kembali, sehingga kepuasan dan kesinambungan memerlukan ukuran terpisah.
 - **[[icap-framework|ICAP]]** — memeringkat keterlibatan sebagai pasif, aktif, konstruktif, interaktif; berguna untuk menanyakan mode apa yang sebenarnya diafordanskan oleh [[student-ai-interaction|interaksi AI]].
 - **[[samr-model|SAMR]]** — substitusi hingga redefinisi. Populer sebagai kisah kematangan, lemah sebagai instrumen pengukuran.
 - **[[universal-design-for-learning|Desain universal untuk pembelajaran]]**, **[[inclusive-learning|pembelajaran inklusif]]**, dan **[[accessibility|aksesibilitas]]** — bingkai desain tentang siapa yang dilayani, dan yang paling sering diacu dalam kerja disabilitas dan [[equity-in-ai-education|keadilan]].

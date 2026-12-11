@@ -1,7 +1,7 @@
 ---
 title: Nauczanie i uczenie się online (Online Teaching and Learning)
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, learning-design]
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-01T23:12:11-05:00"
+updated: "2026-12-10T21:48:54-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -56,6 +56,8 @@ Nauczanie i uczenie się online przybiera kilka pokrewnych form, które dzielą 
 - **Edukacja na odległość.** Programy przeznaczone dla uczących się zdalnie, często na dużą skalę i ponad regionami (np. ponad 200 tys. uczących się w Open University). To tam wsparcie SI dostępne 24/7 i osadzone w kontekście oraz niemożność nadzoru stacjonarnego są najbardziej widoczne. Porównawcze dowody z kształcenia nauczycieli w Republice Południowej Afryki pokazują, że samo medium wiąże się z gotowością. [[ai-training-science-teacher-tpack-distance-2026|Mnguni i in. (2026)]] odnotowali różnicę w [[self-report-measures|samoopisowym]] TPACK dla [[science-education|nauczania przedmiotów przyrodniczych]] zintegrowanego z SI wynoszącą 64,0% wobec 47,4% między studentami ostatniego roku na programach stacjonarnych i zdalnych, przy czym wiedza pedagogiczna była najsłabsza w obu instytucjach. Wzorzec ostrzega, że programy zdalne nie mogą zakładać, iż takie samo szkolenie z SI daje taką samą gotowość, a różni się projekt szkolenia, nie jego obecność.
 
 Dwa kampusy zapisane wspólnie na jeden kurs asynchroniczny nie wytworzyły żadnej interakcji między kampusami u co najmniej jednego z 19 studentów, więc wspólna rejestracja jest faktem organizacyjnym, a nie projektem, który tworzy kontekst rówieśniczy zakładany przez kurs online ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**Zbiorczy efekt jest mały i niejednorodny.** Metaanaliza 17 badań (22 wielkości efektu) w uczeniu się online wykazała zbiorczy Hedges' g = 0.357 (95% CI [0.148, 0.566], p = 0.006) przy I² = 74.945%. Oszacowania podgrup były opisowo wyższe dla formatów mieszanych (g = 0.480) niż kursów w pełni online (g = 0.242) oraz dla interwencji trwających 4–8 tygodni (g = 0.548), ale autorzy nazywają te wzorce eksploracyjnymi, ponieważ niektóre podgrupy opierają się na nielicznych badaniach ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana i Susilana, 2026]]). Oszacowanie wspiera umiarkowaną przeciętną korzyść, a nie jednolitą; oszacowanie dla kursów w pełni online jest tym, które stosuje się do kursów bez komponentu stacjonarnego.
 
 ## Szanse i korzyści z SI dla nauczania i uczenia się online
 
@@ -111,6 +113,7 @@ Niezależnie od wybranej kombinacji jedna reguła powinna ją kształtować. Stu
 
 - **Aktywne i interaktywne uczenie się.** Preferuj strategie, które utrzymują studentów w działaniu i myśleniu, zamiast biernego odbioru — [[active-learning|aktywne uczenie się]], ćwiczenia interaktywne i dialog [[socratic-method|sokratejski]]. SI, która skłania do rozumowania (a nie dostarcza odpowiedzi), zachowuje produktywny trud i [[desirable-difficulties|pożądane trudności]], które budują trwałe uczenie się.
 - **Rusztowane, prowadzone wsparcie.** Stosuj [[scaffolding|rusztowania]], które zanikają w miarę postępów uczących się, i projektuj wsparcie [[self-regulated-learning|samoregulacji]], aby uczący się kierowali własnym uczeniem się, a nie zależeli od narzędzia.
+- **Projektuj pod przerwanie, nie tylko pod zaangażowanie.** Uczący się wracający po rozmowie służbowej musi odtworzyć, gdzie był, zanim będzie kontynuować. Rama konceptualna mapuje tę i cztery inne potrzeby uczących się na projektowanie wspierane przez SI i proponuje krótką notatkę o wznowieniu, nierozstrzygnięte pytanie i jeden wykonalny następny krok ([[shen-psychological-barriers-ai-online-learning-2026|Shen i in., 2026]]). Ta sama rama ostrzega, że częste prompty i nieprzejrzyste rekomendacje mogą stać się nowym obciążeniem, więc wsparcie wznawiania powinno być opcjonalne i ciche podczas długotrwałej pracy.
 - **Uczenie się we współpracy i oparte na dyskusji.** Strukturyzuj dyskusje online i [[group-work|pracę grupową]] celowo; stosuj aktywności [[collaborative-learning|uczenia się we współpracy]], a gdy SI uczestniczy, kalibruj jej facylitację i rolę rówieśnika.
 - **Projektowanie ról jest interwencją, a nie narzędziem.** W kursie magisterskim online przydzielanie rotacyjnych ról moderatora, analityka i argumentującego [[learners|uczącym się]] oraz partnerowi generatywnej SI podniosło wyniki grupowej mapy myśli z M = 3,65 do M = 4,59 w skali SOLO 1–5 (z = 3.771, p < 0.001), podczas gdy liczba węzłów i gałęzi pozostała statystycznie niezmieniona ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng i in. (2026)]]).
 - **Autentyczne ocenianie ujawniające proces.** Przechodź ku [[authentic-assessment|ocenianiu autentycznemu]] i ocenom wychwytującym proces — szkice, obrony ustne, samoobjaśnienia, refleksyjne [[eportfolio|portfolia]] — które są bardziej odporne na SI i ujawniają rzeczywiste zrozumienie.

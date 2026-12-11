@@ -8,7 +8,7 @@ confidence: high
 connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
 connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-02T01:55:20-05:00"
+updated: "2026-12-10T21:12:23-05:00"
 ---
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
 
@@ -54,7 +54,7 @@ updated: "2026-12-02T01:55:20-05:00"
 
 ## Tożsamość w różnych grupach
 
-Wspólnym wątkiem łączącym tych interesariuszy jest **tożsamość** — poczucie, kim się jest i kim się staje w relacji do SI i do dziedziny. Tożsamość jest rozproszona między grupy, a nie przypisana do jednej z nich.
+Wspólnym wątkiem łączącym tych interesariuszy jest **tożsamość** — poczucie, kim się jest i kim się staje w relacji do SI i do dziedziny. Tożsamość jest rozproszona między grupy, a nie [[belonging|przynależna]] do jednej z nich.
 
 - **Tożsamość uczącego się** — ewoluująca tożsamość dyscyplinarna, zawodowa, twórcza i akademicka uczniów ([[learner-identity|tożsamość uczącego się]]). Jest odrębna od [[agency|sprawczości]], ale przyczynowo z nią powiązana: sprawczość to [[situated-learning|sytuowana]] zdolność do działania, a tożsamość to trwałe poczucie siebie, które kumuluje się z aktów sprawczych i które podważa utrata autorstwa oraz zwątpienie we własne kompetencje w obecności SI.
 - **Tożsamość nauczyciela** — zawodowe rozumienie siebie przez edukatorów ([[teacher-role|rola nauczyciela]]), przekształcane przez SI jako kwestia celu i roli, a nie tylko umiejętności (zob. [[laidlaw-genai-identity-crisis-faculty-2026|Generatywna SI jako kryzys tożsamości]]).

@@ -1,7 +1,7 @@
 ---
 title: "Apprendimento basato sui casi"
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -10,7 +10,7 @@ audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ La terza distinzione è tra i formati del caso. Un caso narrativo completo può 
 
 ## Perché i casi funzionano
 
-I casi sono un ponte dalla conoscenza astratta al giudizio situato. Offrono agli studenti un contesto in cui i concetti hanno conseguenze e rendono visibile la [[prior-knowledge|conoscenza pregressa]]: gli studenti devono notare che cosa il caso consente, che cosa lascia ambiguo e quali principi si applicano. Nell'educazione professionale è proprio questo il punto. L'[[legal-education|educazione giuridica]] usa casi e dialogo socratico per insegnare agli studenti a leggere l'autorità, distinguere le massime e ragionare per precedente. L'educazione aziendale usa i casi per esercitare l'analisi in condizioni di incertezza, spesso con una decisione che non ha un'unica risposta giusta. L'educazione alle professioni sanitarie usa i casi clinici per provare diagnosi, gestione e comunicazione prima che i pazienti reali siano a rischio.
+I casi sono un ponte dalla conoscenza astratta al giudizio situato. Offrono agli studenti un contesto in cui i concetti hanno conseguenze e rendono visibile la [[prior-knowledge|conoscenza pregressa]]: gli studenti devono notare che cosa il caso consente, che cosa lascia ambiguo e quali principi si applicano. Nell'educazione professionale è proprio questo il punto. L'[[legal-education|educazione giuridica]] usa casi e dialogo socratico per insegnare agli studenti a leggere l'autorità, distinguere le massime e ragionare per precedente. L'educazione aziendale usa i casi per esercitare l'analisi in condizioni di incertezza, spesso con una decisione che non ha un'unica risposta giusta. L'educazione alle [[professions-education|professioni sanitarie]] usa i casi clinici per provare diagnosi, gestione e comunicazione prima che i pazienti reali siano a rischio.
 
 Il meccanismo non è semplicemente "esempi del mondo reale". Un caso può essere realistico e insegnare molto poco se la discussione non chiede mai agli studenti di discriminare, giustificare o confrontare. I progetti più solidi usano i casi per creare uno spazio-problema prima della spiegazione, che è il legame con [[productive-failure|fallimento produttivo]]: gli studenti affrontano un caso, incontrano i limiti del loro modello attuale e poi ricevono un'istruzione che affronta quel divario. I casi contrastanti affinano ulteriormente questo effetto. Quando due casi differiscono su una caratteristica che conta, gli studenti vedono la caratteristica invece della storia superficiale. Lo studio esistente su un corso GenAI di tre settimane per 78 studenti di un programma preparatorio per minoranze etniche ha usato la modellazione del [[teacher-role|docente]] con casi contrastanti per spostare gli studenti dalla copia efficiente alla co-creazione critica ([[scaffolding-critical-engagement-genai-minority-students|Wang and Bian, 2026]]). È un progetto di confronto tra casi, non un test dell'apprendimento basato sui casi in ambito giuridico o aziendale, ma mostra il meccanismo in un'aula reale.
 

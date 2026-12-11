@@ -10,9 +10,9 @@ discipline: [information technology]
 confidence: high
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 translation_of: "concepts/shadow-ai"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Langkah keempat adalah memperlakukan [[ai-literacy|literasi AI]] sebagai kendali
 
 ## Implikasi bagi Praktik
 
-Pengembang fakultas dapat menerbitkan jalur yang disahkan dengan contoh kerja, dalam bahasa pengajaran, bukan pengadaan. Guru-guru dalam studi distrik meminta aturan, daftar yang ditelaah, contoh, dan waktu; tidak satu pun menuntut platform baru. Jalur persetujuan yang memakan waktu sepekan cukup panjang untuk sebuah model baru dirilis, jadi sasaran yang berguna adalah hitungan hari.
+Pengembang fakultas dapat menerbitkan jalur yang disahkan dengan [[worked-examples|contoh kerja]], dalam bahasa pengajaran, bukan pengadaan. Guru-guru dalam studi distrik meminta aturan, daftar yang ditelaah, contoh, dan waktu; tidak satu pun menuntut platform baru. Jalur persetujuan yang memakan waktu sepekan cukup panjang untuk sebuah model baru dirilis, jadi sasaran yang berguna adalah hitungan hari.
 
 Instruktur dapat mengadopsi kebiasaan yang sudah dimiliki pengguna cermat dalam studi itu. Redaksi nama siswa sebelum menempel apa pun, pakai akun institusi agar catatannya dapat diaudit, dan perlakukan teks hasil generasi sebagai draf yang diperiksa, bukan otoritas yang dikutip.
 
@@ -103,6 +103,8 @@ Ketua departemen dapat membangun dukungan kolegial yang memungkinkan sebagian gu
 **"Larangan akan mengakhirinya."** Dalam survei ASU, 30,3% pendidik K-12 mengetahui sebuah kebijakan dan 22 mengakui melanggarnya. Larangan tanpa alternatif yang disahkan mengubah tempat penggunaan itu terjadi, bukan apakah ia terjadi.
 
 **"Ini masalah siswa."** Semua studi di sini tentang pendidik: persiapan, penilaian, komunikasi, terjemahan. Kisah siswa itu nyata, tetapi bukan kisah yang dilengkapi kredensial administratif.
+
+**Siswa tiba di sana dengan cara berbeda.** Grammarly disebut oleh siswa dalam wawancara Liverpool sebagai alat tata bahasa dan pemolesan alih-alih sebagai [[generative-ai|alat AI]], dan laporan itu mencatat bahwa banyak siswa mungkin tidak tahu perangkat lunak semacam itu mengandung AI sama sekali, sehingga penggunaan yang memicu kewajiban [[ai-use-disclosure|pengungkapan]] dapat terjadi tanpa siapa pun mengenalinya sebagai penggunaan AI. Tujuh wawancara dan 331 komentar teks bebas tidak dapat mengukur besar masalahnya; keduanya menemukan mekanismenya, yaitu celah definisi alih-alih penyembunyian. Alat itu tidak pernah disahkan, dan tidak ada yang memutuskan untuk menyembunyikannya ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands dkk., 2026]]).
 
 **"Pelatihan kesadaran menyelesaikannya."** 94% memakai alatnya dan 54% mengetahui kebijakannya, dan kesenjangan 40 poin itu tidak tertutup ketika orang diberi tahu. Yang menutupnya adalah alternatif yang dapat dipakai dengan jalur persetujuan pendek.
 

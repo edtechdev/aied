@@ -1,7 +1,7 @@
 ---
 title: תפיסות מוטעות על בינה מלאכותית
 created: "2026-10-12T21:50:00-04:00"
-updated: "2026-11-23T14:45:00-05:00"
+updated: "2026-12-10T20:01:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-17"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -56,7 +56,7 @@ connected_podcasts: [confident-and-wrong-misconceptions]
 
 ## מהם תפיסות מוטעות על בינה מלאכותית
 
-תפיסה מוטערת כאן אינה בורות גרידא בנוגע לכיצד מודל עובד — היא אמונה שנחזקת באופן פעיל, ומעצימה-עצמה לרוב, המייצרת שגיאות שיטתיות באופן שבו סטודנטים מתקשרים עם בינה מלאכותית. הן ממש מתאימות לתפיסות המוטעות בתחום שנחקרו ב[[learning-sciences|מדעי הלמידה]]: יציבות, סבירות ועמידות לתיקון עד שמתמודדים עמן. תיקונן הוא יעד מרכזי של חינוך ל[[ai-literacy|אוריינות AI]] ול[[trust-calibration|כיול אמון]].
+תפיסה מוטערת כאן אינה בורות גרידא בנוגע לכיצד מודל עובד — היא אמונה שנחזקת באופן פעיל, ומעצימה-עצמה לרוב, המייצרת שגיאות שיטתיות באופן שבו סטודנטים מתקשרים עם בינה מלאכותית. הן ממש מתאימות לתפיסות המוטעות בתחום שנחקרו ב[[learning-sciences|מדעי הלמידה]]: יציבות, סבירות ועמידות לתיקון עד שמתמודדים עמן. תיקונן הוא יעד מרכזי של חינוך ל[[ai-literacy|אוריינות AI]] ול[[trust-calibration|כיול אמון]]. בכיתות מחשוב הן מקבלות צורות קונקרטיות: מתוך 145 סטודנטים למדעי המחשב, 56.6% החזיקו אמונה שגויה לגבי הסיבה לכשל בהשלמת קוד, ו-29 האמינו שהכלי שולף קוד שמור של משתמשים אחרים ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## תפיסות מוטעות נפוצות בהקשרים אקדמיים
 
@@ -72,6 +72,8 @@ connected_podcasts: [confident-and-wrong-misconceptions]
 - **אשליית הידידות-הבטיחות (ילדים)** — האמונה שבינה מלאכותית הנראית ידידותית היא בטוחה באופן טבוע ופחות סבירה לרגל. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] סקרו 71 ילדים בגילאי 10–16 (*M*גיל = 12.90) והפעילו שישה קבוצות מיקוד (n = 36) סביב הרובוט החברתי [[open-source|קוד-פתוח]] Blossom, ומצאו שידע יסוד על בינה מלאכותית עלה באופן אמין עם הגיל (*M* = 4.41 מתוך 6; β = 0.17) בעוד שעמדות הבטיחות נשארו דו-ערכיות (חשיבות *M* = 2.51, בטיחות נוכחית *M* = 2.77 בסולם 1–4), ונתפסו באמונתו של בן 12–13 ש"אולי אם הם חברים טובים הוא לא מרגל כל כך" — לצד האמונה שידיעותיה של בינה מלאכותית ניתנות למחיקה בכפתור, שהפריצה מובילה לחטיפה, וש"הוויפי מקרין למוח."
 
 לאזור האפור של היושרה יש מבנה, לא רק שני קיצונים. ראיונות עם 20 סטודנטים, יחד עם יומני הצ'אט ומסמכי הקורס שלהם, מצאו חמישה אתרים נפרדים שבהם חיה מדיניות ה-AI, מכוונת הסגל דרך מדיניות פורמלית ומדיניות עצמית של הסטודנט ועד לפרקטיקה בפועל, וכן 23 רציונליזציות נבדלות בשש קטגוריות ([[student-rationalization-ai-writing|Kim et al., 2026]]). הרציונליזציות היו אד-הוק ובדיעבד, מורכבות כדי להסביר שימוש שכבר קרה ולא כדי להנחות אותו. איסור קפדני לא מנע שימוש אלא העצים קונפליקט מוסרי אצל סטודנטים שרצו לציית, מה שמציב את יעד התיקון באתר המדיניות ולא בהצהרת הכלל.
+
+סטודנט יכול להעריך יתר על המידה ולהעריך בחסר את אותה מכונה בו-זמנית. בקבוצות מיקוד עם עשרה תלמידים אוסטרליים בני 11 עד 13, [[mills-genai-misconceptions-middle-school-2026|Mills and Morrison]] תיעדו בינה מלאכותית יוצרת שמתוארת גם ככספת יודעת-כל וגם כחיפוש אינטרנטי שמחזיר את המקור האמין ביותר. אותם תלמידים החזיקו גם באמונה ההפוכה שהכלי יכול להיות חכם רק כמו המשתמש שלו, וכמעט אף אחד מהם לא ציין בדיה כשנשאל ישירות על מגבלות. התיאורים הקיימים של מלאי תפיסות מוטעות נשאבים ברובם מהשכלה גבוהה. הגרסה של חטיבת הביניים מוסיפה מודל אחזור של המכונה, שכנגדו לאזהרה מפני הזיה אין על מה להיתפס.
 
 ## מיתוסים מוסדיים וציבוריים על בינה מלאכותית
 
@@ -110,6 +112,8 @@ connected_podcasts: [confident-and-wrong-misconceptions]
 Bernstein and Sibia (2026) מראים שאנלוגיות שנוצרו על-ידי [[generative-ai|GenAI]] מכניסות תפיסות מוטעות מבניות שרק ידע בתחום-המקור יכול לתפוס ([[student-reception-genai-analogies-computing-2026|Bernstein and Sibia, 2026]]): אנלוגיית מסלול-מעגלי לרשימה מקושרת מרמזת על לולאה חזרה לתחילתה, ואנלוגיית מירוץ בדמינטון לרקורסיה אינה נושאת קלט מתכווץ מובטח. סטודנטים שהכירו את תחום-המקור זיהו את הפגמים האלה והציעו תיקונים, בעוד שמשתתפים ציינו שאנלוגיה פגומה עשויה להיות עדיין בלתי-נשכחת — מה שמצביע על כך שמקור אנלוגיה מוכר יכול לסייע ללומדים לזהות, ולא לספוג, תפיסה מוטערת שייצרה בינת מלאכותית, ושמסגרת פגמים כייצורים מכוונים לביקורת הופכת את הסיכון להזדמנות הערכה.
 
 **תפיסות מוטעות שייצר המודל הן יכולת ניתנת-מדידה, לא תאונה.** [[milicevic-socratic-trap-strategic-misconceptions-2026|Miličević et al. (2026)]] בנו SocraticTrap-CS, שהנחה שבעה מודלים פתוחי-משקל לכתוב "מלכודת [[socratic-method|סוקרטית]]" עבור 35 מושגי ליבה במדעי המחשב — הסבר ששוטף וסמכותי תוך שהוא נשען על שגיאה עדינה וספציפית-תחום. מתוך 241 קטעים מונחים, 221 (91.7%) אושרו כתפיסות מוטעות אסטרטגיות ברוב קולות מומחים (Fleiss' κ = 0.9487), ללא הבדלים משמעותיים בין תחומי מדעי המחשב; 66.5% מהשגיאות המאושרות היו מושגיות ולא עובדתיות ואף אחת לא הייתה לוגית בלבד. השוטפות היא המנגנון ולא ההגנה: השכנוע ממוצע 3.71 בסולם חמש-נקודות והיה תלוי-מודל במידה רבה, והתדירות והחומרה הופרדו, כאשר שני המודלים שייצרו מלכודות בתדירות הגבוהה ביותר נשפטו גם כמשכנעים ביותר. מכיוון ששאלתו הגרועה של סטודנט עשויה לשמש כהנחיה אדוורסרית בעצמה, המחברים מתייחסים לשיע כאל יכולת תחת הנחיה אדוורסרית ולא כשיעור בסיס לפגישות לימוד רגילות — וטוענים שמשימת ה[[ai-literacy|אוריינות AI]] עוברת מבדיקת-עובדות של הצהרות בודדות לאימות מושגי ואימות מודל-מנטלי. זוהי הפאה האפילה של השימוש היוצר שלעיל: אותה יכולת שיכולה לזרוע דיון עמיתים פרודוקטיבי יכולה גם לחזק שגיאה שהלומד כבר היה יוצר.
+
+עימות אינו הסטה. סדנה בת שישים דקות שהחלק הטכני שלה עבר על אימון מוקדם, כוונון עדין ולמידת חיזוק השאיר את אמונת האחזור במקומה: 35% מהמשיבים עדיין אמרו ש-ChatGPT מחפש באינטרנט, לעומת 36% לפני, ו-53% מתוך 36 הסכימו במהלך המפגש שהמודל מאומן על חומר אינטרנטי ללא מעורבות אנושית. המסיח היה זה שהקטע נבנה כדי להסיר, וזו הטענה למדוד את האמונה הספציפית משני צדי ההוראה במקום להסיק שהסבר נכון נקלט ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 ## תיקונים בסגנון התייחסות לתפיסות מוטעות נפוצות על בינה מלאכותית
 

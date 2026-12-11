@@ -8,7 +8,7 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ connected_concepts: [discipline-specific-aied, medical-education, nursing-educat
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
 contributors: [editor]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-01T23:59:58-05:00"
+updated: "2026-12-10T22:31:30-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -53,6 +53,8 @@ Ta struktura określa, jak wkracza generatywna SI. W dyscyplinie ocenianej eseja
 Każdy zawód tutaj certyfikuje osąd, którego nie można zlecić na zewnątrz, a każdy musi teraz udowodnić, że osąd został sprawowany. Powtarzają się trzy odpowiedzi. Pierwsza to przybliżenie dowodów do praktyki: stacje OSCE, kliniczne podpisy, przegląd w pracowni, obchody dydaktyczne. Druga to obserwowanie kandydata, a nie artefaktu, i tu wchodzą zdalny nadzór i inwigilacja, których koszt literatura pielęgniarska wycenia w nadzorze i równości. Trzecia to zmiana tego, o co pyta brama, zgodnie z argumentem o [[assessment-validity|trafności]], że test niewłaściwego konstruktu jest gorszy niż trudny test właściwego.
 
 Zawody mają przewagę, której dyscypliny nie mają: zewnętrzne ciało, które można poprosić o przedefiniowanie bramy. Mają też odpowiadające temu ryzyko: brama porusza się wolniej niż narzędzie. Włoskie badanie egzaminów prawniczych jest najjaśniejszym przypadkiem zawodu mierzącego własną bramę wobec modelu, zamiast spierać się o nią.
+
+**W niektórych zawodach raport jest eksponatem.** Kształcenie w naukach sądowych niesie ograniczenie dowodowe, którego większość dyscyplin nie ma: pisemny opis rekonstrukcji jest samym produktem pracy, więc płynny dokument jest twierdzeniem o dowodach, a nie szkicem ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall i Preece, 2026]]). Autorki i autorzy argumentują, że czyni to słabości generatywnej SI ostrzejszymi, a jej zastosowania węższymi w programach sądowych niż w ogólnym szkolnictwie wyższym, oraz że uzasadnienie metody i wykrywanie wad to umiejętności, które przetrwają system potrafiący wytworzyć akceptowalną prozę. Praca jest przeglądem, a nie badaniem eksperymentalnym.
 
 ## Konsekwencje dla programów zawodowych
 

@@ -1,7 +1,7 @@
 ---
 title: Infrastruttura istituzionale per l'IA
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
@@ -44,9 +44,11 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 
 Le istituzioni hanno passato i primi anni della [[generative-ai|IA generativa]] comprando accesso: una licenza per un [[conversational-ai|chatbot]] qui, un assistente alla scrittura lì, ciascuno con i propri termini e il proprio percorso dei dati. Il risultato è un portafoglio che nessuno sa descrivere in una frase, e una serie di domande (dov'è finito quel prompt, chi ha approvato questo modello, quanto abbiamo speso) a cui nessun singolo ufficio può rispondere. L'argomento che questo livello media il significato prima che limitarsi a consegnare strumenti è sviluppato sotto [[critiques-of-ai-in-education|Critiche dell'IA nell'educazione]].
 
-Trattare l'IA come infrastruttura è la risposta. Significa un livello condiviso di erogazione, un gateway che applica le regole dell'istituzione a ogni richiesta e abbastanza telemetria per vedere costo, carico e guasti. La tesi della letteratura non è che sia più economica. È che rende l'istituzionel la parte che decide, che è un tipo di affermazione diverso e più difficile da testare.
+Trattare l'IA come infrastruttura è la risposta. Significa un livello condiviso di erogazione, un gateway che applica le regole dell'istituzione a ogni richiesta e abbastanza telemetria per vedere costo, carico e guasti. La tesi della letteratura non è che sia più economica. È che rende l'istituzione la parte che decide, che è un tipo di affermazione diverso e più difficile da testare.
 
-I lavori raccolti qui allargano anche ciò che conta come infrastruttura. Due riguardano l'inferenza per chat e insegnamento, uno riguarda l'ufficio del registratore e uno riguarda i registri di valutazione. Una volta che l'articolazione dei corsi, gli [[learning-analytics|analytics]] di carico di lavoro e l'accumulo di evidenze dipendono da embedding e chiamate di modello, la back office è tanto parte dello stack quanto lo rack di GPU. L'argomento è che l'infrastruttura è ovunque un'istituzione abbia silenziosamente delegato una decisione a un modello.
+Sul versante didattico il livello istituzionale si registra soprattutto come ostacolo. Su 31 studi su insegnanti di inglese universitari, le carenze istituzionali producevano 68 riferimenti codificati di frustrazione della competenza contro 51 per gli studenti. Il supporto istituzionale conta 23 riferimenti di soddisfazione della competenza e 5 per la relazionalità; una [[educational-policy-ai|politica]] poco chiara o assente è uno dei quattro vincoli che la revisione nomina, accanto a una formazione ferma alle funzioni degli strumenti e a un supporto tra pari esile. Un'istituzione che non ha deciso viene vissuta come minaccia alla competenza anziché come permesso trattenuto, che è il lato del costo dell'affermazione che l'infrastruttura rende l'istituzione la parte che decide. I conteggi pesano l'attenzione nella letteratura, non gli insegnanti ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
+
+I lavori raccolti qui allargano anche ciò che conta come infrastruttura. Due riguardano l'inferenza per chat e insegnamento, uno riguarda l'ufficio del registratore e uno riguarda i registri di valutazione. Una volta che l'articolazione dei corsi, gli [[learning-analytics|analytics]] di carico di lavoro e l'accumulo di evidenze dipendono da embedding e chiamate di modello, la back office è tanto parte dello stack quanto il rack di GPU. L'argomento è che l'infrastruttura è ovunque un'istituzione abbia silenziosamente delegato una decisione a un modello.
 
 ## Quello che stai davvero scegliendo
 

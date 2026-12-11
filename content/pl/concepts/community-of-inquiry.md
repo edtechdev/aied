@@ -15,11 +15,11 @@ ai_assist:
 connected_concepts: [online-teaching-and-learning, generative-ai, constructivist, pedagogy, critical-thinking, assessment, human-ai-collaboration, student-engagement, llm, ai-literacy, authentic-assessment, trust-calibration]
 connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-social-annotation-epistemic-network-analysis-2026, reconceptualizing-community-inquiry-generative-ai, ai-communities-of-inquiry-2026, ai-online-education-engagement-satisfaction-2026, reflective-triangle-model-teacher-ai-2026, llm-facilitation-timing-online-discussions]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 contributors: [editor]
 created: "2026-12-01T18:33:38-05:00"
-updated: "2026-12-01T18:33:38-05:00"
+updated: "2026-12-10T21:22:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -61,7 +61,7 @@ GenAI destabilizuje założenie, że wskaźniki obecności można przypisać prz
 
 Przegląd zakresowy 21 badań wykazał, że dowody są nierówne w obrębie trzech obecności: obecność społeczną badano w 13 badaniach, poznawczą w 10, a nauczania tylko w 5, i każde badanie obecności nauczania analizowało ją obok innej obecności. Obecność poznawcza skupiała się w eksploracji i integracji, rozwiązanie było najmniej widoczne, a projekty oparte na dyskusji lub zadaniach wiązały się z obecnością poznawczą, podczas gdy agenci pedagogiczni i projekty ekspresyjne społecznie wiązały się z obecnością społeczną ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo i Park, 2026]]).
 
-Empiryczne dowody sieciowe wspierają dziś te twierdzenia. W quasi-eksperymencie 63 chińskich studentów studiów licencjackich (33 z chatbotem GPT-4o mini, 30 bez) anotowało wspólne lektury na CollaboRead w pięciu cotygodniowych zadaniach. [[network-analysis|Epistemiczna analiza sieciowa]] wykazała, że klasa wspomagana wiązała obecność społeczną z integracją i rozwiązaniem, podczas gdy klasa kontrolna wiązała obecność społeczną ze zdarzeniem wyzwalającym i eksploracją (oś X U = 25.00, p = 0.01, r = 1.00; oś Y U = 13.00, p = 1.00, r = 0.04). [[self-report-measures|Samoocena]] zaangażowania poznawczego i emocjonalnego była wyższa w klasie wspomaganej. Obecności rozdzielają się więc wewnątrz warunku, a nie między warunkami: grupy o wysokich osiągnięciach zainicjowały 1407 próśb o informację zwrotną w 2319 anotacjach (60.7%) wobec 737 w 2167 (34.0%) w grupie o niskich osiągnięciach, która pozostawała w pętli autoreferencyjnej i słabo wykorzystywała skafold.([[genai-social-annotation-epistemic-network-analysis-2026|Pan i in., 2026]])
+Empiryczne dowody sieciowe wspierają dziś te twierdzenia. W quasi-eksperymencie 63 chińskich [[undergraduate-education|studentów studiów licencjackich]] (33 z chatbotem GPT-4o mini, 30 bez) anotowało wspólne lektury na CollaboRead w pięciu cotygodniowych zadaniach. [[network-analysis|Epistemiczna analiza sieciowa]] wykazała, że klasa wspomagana wiązała obecność społeczną z integracją i rozwiązaniem, podczas gdy klasa kontrolna wiązała obecność społeczną ze zdarzeniem wyzwalającym i eksploracją (oś X U = 25.00, p = 0.01, r = 1.00; oś Y U = 13.00, p = 1.00, r = 0.04). [[self-report-measures|Samoocena]] zaangażowania poznawczego i emocjonalnego była wyższa w klasie wspomaganej. Obecności rozdzielają się więc wewnątrz warunku, a nie między warunkami: grupy o wysokich osiągnięciach zainicjowały 1407 próśb o informację zwrotną w 2319 anotacjach (60.7%) wobec 737 w 2167 (34.0%) w grupie o niskich osiągnięciach, która pozostawała w pętli autoreferencyjnej i słabo wykorzystywała skafold.([[genai-social-annotation-epistemic-network-analysis-2026|Pan i in., 2026]])
 
 GenAI najlepiej rozumieć nie jako narzędzie, dialogicznego partnera czy spekulatywną „czwartą obecność”, lecz jako **warunek epistemiczny** — wszechobecny wpływ, który rekonfiguruje sposób, w jaki obecności są odgrywane, interpretowane, poświadczane i regulowane, zarówno poprzez widoczne wyniki, jak i niewidoczne logiki danych treningowych, algorytmów i platform.
 

@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-10T21:55:00-05:00"
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026]
 ---
@@ -93,7 +93,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 لوحة المعلومات الموجهة للمتعلم لا تبلغ أكثر من مدى وصولها: في دراسة كتابة للصف التاسع في هونغ كونغ بلغ مصنّف المحفزات macro F1 قيمته 0.757، وفتح نحو ثلث طلاب الـ46 لوحات المعلومات الثلاث لاستخدام الذكاء الاصطناعي التوليدي، ولم تكن فروق المجموعة في النسخ و[[prompt-engineering|المحفزات]] الموجّهة للتعلّم موثوقة ([[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]).
 
-تستطيع التحليلات تدقيق الواجب قبل أن يلتقي به الطالب. في أربع مجموعات تركيز مع 26 طالبًا جامعيًا في العلوم والتقنية والهندسة والرياضيات، تتبّعت المنفعة المُدرَكة لمنتدى المناقشة الطلب المعرفي للمحفّز لا المنصة، ولهذا تكون الاستجابة التصميمية لوحة معلومات معلّم تصنّف مسودة محفّز وتقترح مراجعات لها ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). وللكشف العائق الثاني المقابل: مطابقة أكثر من 5,000 محفّز مع بنك من 572 سؤالًا تجاوزت عند 121 منها عتبة التشابه 75، وأكد الفحص اليدوي 74 منها باحثةً عن حل، فكان النسخ الحرفي ظاهرًا وإعادة الصياغة غير ظاهرة ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]).
+تستطيع التحليلات تدقيق الواجب قبل أن يلتقي به الطالب. في أربع مجموعات تركيز مع 26 [[undergraduate-education|طالبًا جامعيًا]] في العلوم والتقنية والهندسة والرياضيات، تتبّعت المنفعة المُدرَكة لمنتدى المناقشة الطلب المعرفي للمحفّز لا المنصة، ولهذا تكون الاستجابة التصميمية لوحة معلومات معلّم تصنّف مسودة محفّز وتقترح مراجعات لها ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). وللكشف العائق الثاني المقابل: مطابقة أكثر من 5,000 محفّز مع بنك من 572 سؤالًا تجاوزت عند 121 منها عتبة التشابه 75، وأكد الفحص اليدوي 74 منها باحثةً عن حل، فكان النسخ الحرفي ظاهرًا وإعادة الصياغة غير ظاهرة ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]).
 
 الترميز التكراري لبيانات [[qualitative-research|البحث النوعي]] هو نقطة دخول لا حكم: في دراسة من عشرة مشاركين، قرأ بعض المعلمين الترميزات التكرارية كطريقة دخول منتجة، بينما حذر آخرون من أنها تُخفي ردودًا نادرة لكنها حرجة، فيُبقي التصميم كل عرض مجمّع مرتبطًا بالنص الحرفي للطلاب ([[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]).
 
@@ -117,6 +117,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - الأثر المجموع لأجل تغذية راجعة والأثر المجموع لأجل درجة سلوكان مختلفان: حين يعلم المتعلّمون أن سجلًا قد يُقيَّم فهم يديرون ما يُظهره، فيقيس السجل عرض التعلّم بقدر ما يقيس التعلّم ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 ووجد [[lluch-learning-analytics-self-regulation-2026|Lluch Molins and Lindín Soriano (2026)]] أن الطلاب توقّعوا من الموظفين والمؤسسات أن تتصرف بناءً على تحليلات الطلاب المعرّضين للخطر أكثر مما توقّعوا استخدام المعلومة نفسها في قراراتهم، وهو ما يشير إلى فجوة توقعات في التحليلات المقدَّمة بوصفها دعمًا للتنظيم الذاتي.
+
+- **تحليلات موجّهة للأسر مشكلة أصحاب مصلحة قائمة بذاتها.** وجدت ورش تصميم ومقابلات مع 16 طالبًا في المرحلة الإعدادية و10 من مقدّمي الرعاية أن أشرطة الإتقان لم تُقدّم لمقدّمي الرعاية إلا توجيهًا ضئيلًا ما لم تُربط بقرار دعم ملموس، بينما أراد الطلاب التحكم في توقيت تفعيل مشاركة مقدّمي الرعاية ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). فإشارة التقدم نفسها تدعم المراقبة لأحد أفراد الأسرة ومراجعة الهدف للآخر، وهي مشكلة قابلية تنفيذ لا مشكلة تصوير بصري.
 
 ## المناهج وتحليل الشبكات
 
@@ -163,6 +165,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 تُركّز لوحات المعلومات وأنظمة الإنذار المبكر خطر [[automation-bias|تحيّز الأتمتة]]: فالراية تؤكّد حكمًا قد يقبله شخص لأنه موجود لا لأنه دُقّق.
 
 أدّى تثبيت المؤشرات متعددة الوسائط وإضافة تفسير سردي وحده إلى رفع تفسير المعلّمين قبل الخدمة (η² = 0.166) وبناء المعنى (η² = 0.220)، بينما لم يتحرّك التحويل القابل للتنفيذ — فطبقة التفسير، لا البيانات، كانت عنق الزجاجة ([[liu-teaching-analytics-dashboard-2026|Liu وآخرون، 2026]]).
+
+**تتغيّر الممارسة مع لوحة المعلومات حين يستطيع المعلم تغيير عمل الطالب.** استخدم ثلاثة معلمي رياضيات في المرحلة الثانوية اللوحة التفاعلية نفسها على المهمة نفسها واتّبعوا التسلسل نفسه في كل مرة — راقب تسليمًا، وتدخّل، وحفّز التأمل — لكن نحو غايات مختلفة: تحقّق جماعي، واختبار موجّه من الطالب، وتصديق موجّه من المعلم ([[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma وOlsher، 2027]]). وما فصل ممارستهم عن التحليلات العادية هو قابلية التحرير. فقد كان المعلم يستطيع تعديل تسليم طالب، بإضافة مستطيل إلى رسم يقصد إظهار التربيع، ثم عرضه من جديد، وتحويل عرض لاستدلال الطالب إلى مثال مضاد على الصف الإجابة عنه. فطبقة تحليلات تُصوّر الاستدلال فقط تترك التدخّل لما يستطيع المعلم ارتجاله.
 
 ## المفاهيم الخاطئة الشائعة
 

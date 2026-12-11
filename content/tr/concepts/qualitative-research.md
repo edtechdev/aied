@@ -6,7 +6,7 @@ research_method: [interviews, case study]
 confidence: high
 methods: [qualitative-research, research-methods-aied]
 translation_of: concepts/qualitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [research-methods-aied, mixed-methods-research, quantitative-research, theory-development-aied, ai-assisted-educational-research, educational-measurement, educational-nlp, ai-ed-evaluation, equity-in-ai-education, trust, agency, cognitive-offloading, self-report-measures]
 connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T21:58:12-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -58,13 +58,17 @@ Fenomenolojik yaklaşımlar bir olgunun *yaşanılan deneyimini* — YZ ile öğ
 ### Söylem analizi
 Söylem analizi, kullanım içindeki dilin anlamı, kimlikleri ve iktidarı nasıl inşa ettiğini — sınıf içi konuşmayı, yazılı metni ya da etkileşim dizilerini analiz ederek — inceler. [[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]], sınıf içi etkileşimin anlaşılmasındaki lehçe yanlılığını azaltmak için uzun ufuklu sınıf içi *söylem analizi* yapar (burada hesaplamalı olarak desteklenir); [[scaffolding-critical-engagement-genai-minority-students|azınlık etnik kökenli hazırlık sınıfı öğrencilerine ilişkin bir çalışma]], [[prompt-engineering|i̇stek metni mühendisliği]] görevlerinde işbirlikçi *söylemi* analiz eder. Söylem analizi, [[educational-nlp|eğitimde NLP]] ile birleştirildiğinde nitel yorumlamayı hesaplamalı yöntemlerle köprüler.
 
+Bu literatürde söylem analizi iki farklı malzeme üzerinde işler. Birincisi kurumsal metindir. [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]], beş Birleşik Krallık üniversitesinin değerlendirme politikasını Fairclough’un üç boyutuyla okur ve çerçevelemeyi verimlilik, gözetim, standartlaştırma ve pastoral iktidarın yaptığını bulur; [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes ve ark. (2026)]] yapıcı hizalanma rehberliğine ait 14 belgeyi aynı biçimde okur.
+
+İkincisi konuşmadır. [[dewitt-conflicted-student-generative-ai-2026|Dewitt ve ark. (2026)]], öğrencilerin araçları kullanırken bir yazarlık duygusunu retorik olarak korumak için çalıştıklarını belgeler; [[mills-genai-misconceptions-middle-school-2026|Mills ve Morrison (2026)]], öğrencilerin üretken YZ’nin neler yapabileceği hakkında nasıl konuştuklarına dair Faircloughçu bir okumayla refleksif tematik analizi eşleştirir.
+
 [[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal (2026)]], söylem kodlamasının sayılabilir kurallara dönüştürüldüğünde nasıl denetlenebilir hale geldiğini gösterir: 366 özet ve 91.405 belirteç (token) üzerinde, bir eylemin ancak bir özne bir yüklemi altı aradaki sözcükle izlediğinde sayıldığı bir çağrışım kuralı uygulanır ve adsal yakınlık hariç tutulur, böylece "[[governance|YZ yönetişimi]] (AI governance)" ifadesi asla YZ’nin yönettiğinin kanıtı olarak sayılmaz — bağımlılık ayrıştırması değil, kural tabanlı bir yaklaşımdır; tasarım sınırlarını açıkça belirtir.
 
 ### Gözlemler ve etnografi
 Gözlem çalışmaları bağlam içindeki davranışı izler; etnografi bunu, araştırmacının sıklıkla katılımcı-gözlemci olarak yer aldığı bir ortamın süregelen, derinlemesine çalışmasına geniletir. [[trio-ethnography-llm-programming-education|YZ destekli programlama eğitimine ilişkin bir trio-etnografi]], öğrencilerin yorumlarının nasıl evrimleştiğini izler; [[zha-ai-literacy-biology-case-study|bir sınıf içi örnek olay çalışması]], [[biology-education|biyolojide]] [[ai-literacy|YZ okuryazarlığı]] bütünleşimini gözler. Gözlemsel yöntemler rapor edilen davranış yerine *gerçek* davranışı (öğrenenlerin YZ ile ne yaptığını) yakalar — tutumların [[educational-measurement|niceliksel ölçümüne]] hâkim olan kendi bildirim anketlerini tamamlar.
 
 ### Örnek olay çalışmaları
-Örnek olay çalışması, birden çok veri kaynağı kullanarak sınırlandırılmış bir olguyu (bir kurs, bir kurum, tek bir öğrenen) derinlemesine inceler. [[drummond-genai-business-schools-framework-2026|Bir işletme okulu örnek olay çalışması]], üretici YZ için öğrenci katkılı bir öğretme ve öğrenme çerçevesi üretir; [[zha-ai-literacy-biology-case-study|bir biyoloji örnek olay çalışması]], YZ okuryazarlığı bütünleşimini belgelemektedir. Örnek olay çalışmaları kapsam genişliğini derinlikle değiştirir ve genellemeden ziyade teori oluşumu ve aktarılabilir içgörü için güçlüdür. [[khlaif-assistive-genai-visually-impaired-2026|Khlaif ve ark. (2026)]], üç Filistin üniversitesindeki 21 görme engelli lisans öğrencisine ilişkin nitel bir örnek olay çalışması sunar; yarı yapılandırılmış görüşmelerin tematik analizini kullanarak üretici YZ’nin nasıl [[inclusive-learning|kapsayıcı öğrenme]] için bir [[assistive-technology|yardımcı teknoloji]] işlevi gördüğünü — niceliksel ölçümlerin kaçırdığı mekanizmaları (kişiye özgü uyarlama, öğretmen desteği, eğitimde eşitlik) ortaya çıkaran örnek olay araştırması örneğini — gösterir.
+Örnek olay çalışması, birden çok veri kaynağı kullanarak sınırlandırılmış bir olguyu (bir kurs, bir kurum, tek bir öğrenen) derinlemesine inceler. [[drummond-genai-business-schools-framework-2026|Bir işletme okulu örnek olay çalışması]], üretici YZ için öğrenci katkılı bir öğretme ve öğrenme çerçevesi üretir; [[zha-ai-literacy-biology-case-study|bir biyoloji örnek olay çalışması]], YZ okuryazarlığı bütünleşimini belgelemektedir. Örnek olay çalışmaları kapsam genişliğini derinlikle değiştirir ve genellemeden ziyade teori oluşumu ve aktarılabilir içgörü için güçlüdür. [[khlaif-assistive-genai-visually-impaired-2026|Khlaif ve ark. (2026)]], üç Filistin üniversitesindeki 21 görme engelli [[undergraduate-education|lisans]] öğrencisine ilişkin nitel bir örnek olay çalışması sunar; yarı yapılandırılmış görüşmelerin tematik analizini kullanarak üretici YZ’nin nasıl [[inclusive-learning|kapsayıcı öğrenme]] için bir [[assistive-technology|yardımcı teknoloji]] işlevi gördüğünü — niceliksel ölçümlerin kaçırdığı mekanizmaları (kişiye özgü uyarlama, öğretmen desteği, eğitimde eşitlik) ortaya çıkaran örnek olay araştırması örneğini — gösterir.
 
 - Seçilmiş varyasyon, bulunmuş varyasyon değildir: 241 anket öğrencisi arasından farklı yeterlik, cinsiyet ve GenAI geçmişine göre seçilen üç İngilizceyi yabancı dil olarak öğrenen öğrenci, üç görev boyunca keskin biçimde ayrışan duygusal yörüngeler izledi, ancak azami varyasyon vakaları herhangi bir yörüngenin ne kadar yaygın olduğunu kestiremez ([[wu-efl-emotional-dynamics-genai-writing-2026|Wu, Yang ve Lin (2026)]]).
 
@@ -72,6 +76,8 @@ Gözlem çalışmaları bağlam içindeki davranışı izler; etnografi bunu, ar
 
 ### Görüşmeler ve odak grupları
 Yarı yapılandırılmış **görüşmeler** ve **odak grupları**, yukarıdaki tüm yaklaşımlarda birincil veri toplama araçlarıdır. Zengin, bağlamsal anlatımlar elde ederler. Bilgi tabanının nitel derlemi önemli ölçüde görüşmelere (örn. [[genai-expertise-pathways-sysadmin|uzmanlık yolları]]) ve odak gruplarına (örn. [[t2i-competence-paradox-2026|metinden görüntüye yetkinlik paradoksu]], [[ai-adult-learning-guidelines-dis2026|Reddig (2026)]]) dayanır. Kalite, özenli soru tasarımına, çeşitlilik için örneklem seçimine ve titiz analize bağlıdır.
+
+Dyer ve meslektaşları 22 gençle, araçları önlerine koyup test etmeleri, kırmaları ve yeniden hayal etmeleri için 12 spekülatif katılımcı atölyesi ve dört bire bir oturum yürütmüştür; onlara bir [[conversational-ai|sohbet robotuyla]] daha önce ne yaptıklarını sormakla yetinmemiştir. Kolaj, pankart ve zine’ler çağrışımın çoğunu taşımış ve ek destek ihtiyaçları okulundaki oturumlar asgari sözel katılımcılar için kurulmuş bir birlikte tasarım protokolünü izlemiştir. Analiz, kapsamlı kodlama yerine anlaşmazlık, aykırı anlar ve veri “parıltılarını” arayan post-nitel bir analizdi ve yazarlar ne bir güvenilirlik istatistiği ne de doyum iddia eder. Bu, yukarıdaki ölçütlerden farklı bir gerekçedir: amaç aktarılabilir bir mekanizma değil, daha keskin bir anlaşmazlıktır ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer ve ark., 2026]]).
 
 ## Nitel araştırma bilgi tabanında nasıl görünür
 

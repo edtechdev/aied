@@ -1,7 +1,7 @@
 ---
 title: ความคิดสร้างสรรค์ (Creativity)
 translation_of: concepts/creativity
-source_updated: "2026-11-30T10:53:28-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [critical-thinking, design-thinking]
@@ -11,7 +11,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T18:33:36-05:00"
-updated: "2026-12-01T18:33:36-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -43,6 +43,7 @@ updated: "2026-12-01T18:33:36-05:00"
 - **การขยายผล:** เอไอทำหน้าที่เป็นคู่คิดแบบการคิดอเนกนัยได้ — ระดมทางเลือก สร้างข้อโต้แย้งตรงข้าม และเสนอแง่มุมที่ผู้เรียนอาจไม่คิดถึง การจัดวาง[[agentic-ai|หลายตัวแทน]]ที่เชี่ยวชาญเฉพาะบทบาทสามารถฟื้นคืนความหลากหลายของแนวคิดได้
 
 - **การตั้งปัญหาในฐานะงานสร้างสรรค์** ในหมู่นักเรียนและครู 154 คนในชิลี เม็กซิโก และเปรู มีเพียงร้อยละ 4.0 ถึง 10.1 ของปัญหาที่เขียนขึ้นเท่านั้นที่ไปถึงระดับสูงสุดคือมีเบาะแสจำเป็นครบหกข้อ และผู้ให้คะแนนที่เป็น LLM เห็นพ้องกับมนุษย์ด้วยค่า kappa แบบถ่วงน้ำหนักกำลังสองสูงกว่า 0.30 ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya et al. (2026)]])
+- **กระบวนการทำงานเป็นตัวกำหนดความเป็นเจ้าของ** ในการทดลองเขียนเพลงแบบสุ่มกับผู้เข้าร่วม 380 คน ผู้ที่คงการตัดสินใจด้านอารมณ์และเนื้อเพลงไว้กับตนเองรายงานความเป็นเจ้าของเชิงจิตวิทยาและความจริงแท้ในการแสดงออกที่แข็งแรงกว่า และคำอธิบายเพลงที่พวกเขาเขียนเองก็ลึกกว่า ([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]])
 - **รูปแบบสื่อสอดคล้องกับระยะของการสร้างสรรค์** ในการทดลองแบบ 2 × 2 กับนักศึกษาศิลปะและการออกแบบ 120 คน เอไอแบบข้อความในช่วงการคิดอเนกนัยทำได้ดีกว่าเอไอสร้างภาพในผลการปฏิบัติงานสร้างสรรค์แบบอเนกนัย (ผลต่างค่าเฉลี่ย 0.823, p ที่ปรับด้วยวิธี Holm < 0.001) ([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]) ข้อได้เปรียบด้านการลู่เข้าของการสร้างภาพไม่คงอยู่หลังการปรับแก้แบบ Holm (p ที่ปรับแล้ว = 0.052) และไม่มีลำดับใด — รวมถึง Text-to-Image — ที่เอาชนะทางเลือกอื่นในผลการปฏิบัติงานสร้างสรรค์ขั้นสุดท้าย ผลได้ระดับระยะไม่ได้รวมกันเป็นผลิตภัณฑ์ที่ดีกว่า
 - **ความเสี่ยงจากการเป็นเนื้อเดียวกัน:** การช่วยเหลือด้วยแบบจำลองเดียวอาจลดความหลากหลายของแนวคิดในหมู่นักเรียน จนแบบจำลองเดียวกันผลิตผลลัพธ์ที่ลู่เข้าเหมือนกัน นี่คือภัยคุกคามโดยตรงต่อความคิดสร้างสรรค์ใน[[writing-education|การศึกษาด้านการเขียน]]และ[[design-education|การศึกษาด้านการออกแบบ]]
 - **การเป็นเนื้อเดียวกันเป็นคุณสมบัติของการนำไปใช้ ไม่ใช่ของคุณสมบัติของความช่วยเหลือด้วยเอไอโดยตัวมันเอง** ในการทดลองการเขียนกับผู้เข้าร่วม 247 คน การช่วยเหลือด้วยแบบจำลองเดียวและด้วยสองแบบจำลองต่างยกระดับคุณภาพเรียงความ (Δ = 0.332 และ 0.234 เทียบกับกลุ่มควบคุม) แต่มีเพียงเงื่อนไขสองแบบจำลองที่ฟื้นความหลากหลายของแนวคิดระหว่างผู้เข้าร่วมกลับสู่ระดับฐาน ([[multi-agent-llm-social-learning|Kumar et al. (2026)]]) ผลลัพธ์ที่ลู่เข้าเหมือนกันซึ่งเป็นปัญหานั้นเกิดจากแบบจำลอง *เดียว* ที่ทุกคนใช้ ดังนั้นคันโยกเชิงออกแบบคือจำนวนและความแตกต่างของตัวช่วย ไม่ใช่การมีอยู่ของเอไอ
@@ -74,6 +75,8 @@ updated: "2026-12-01T18:33:36-05:00"
 - **การยืนยันความคิดสร้างสรรค์ของมนุษย์ในยุคเอไอ** การรุ่งเรืองขึ้นของเอไอเชิงสร้างสรรค์ท้าทายสาขาการศึกษาให้ยืนยันคุณค่าของความคิดสร้างสรรค์ของมนุษย์อีกครั้ง กรอบ[[storytelling-in-education|การเล่าเรื่อง]]ดิจิทัลแบบ[[project-based-learning|การเรียนรู้ผ่านโครงงาน]]สำหรับการศึกษาศิลปะและการออกแบบถูกออกแบบขึ้นอย่างชัดเจนเพื่อบ่มเพาะความสามารถด้านอารมณ์ วัฒนธรรม และการเล่าเรื่องที่เอไอไม่มี โดยนักเรียนผลิตเรื่องเล่าแบบ[[multimodal|พหุรูปแบบ]]จากมรดกทางวัฒนธรรมท้องถิ่น — วางตำแหน่งความคิดสร้างสรรค์เป็นผลงานที่เป็นของมนุษย์อย่างชัดเจนในการเรียนรู้ที่บูรณาการเอไอ
 
 **ครูอาจอ่านความคิดสร้างสรรค์ต่างกันไปตามบริบท** ในการศึกษาสองประเทศ [[zhang-teachers-judge-creativity-genai-2026|Zhang et al. (2026)]] ขอให้ครูระดับอุดมศึกษา 654 คนในจีนและสหรัฐฯ ตัดสินความคิดสร้างสรรค์ของชิ้นงานนักเรียนที่สร้างด้วย GenAI ความแปลกใหม่ การแก้ปัญหา สุนทรียศาสตร์ และอารมณ์ความรู้สึกก่อเป็นแกนประเมินร่วม แต่กลุ่มตัวอย่างให้น้ำหนักกับสัญญาณต่างกัน — ครูจีนให้น้ำหนักกับความหลากหลายและการถ่ายโอนมากกว่า ครูสหรัฐฯ ให้น้ำหนักกับแรงบันดาลใจและอารมณ์ความรู้สึก — ความแตกต่างที่ผู้เขียนตีความว่าเกี่ยวข้องกับบริบทมากกว่าจะเป็นผลทางวัฒนธรรมที่บริสุทธิ์ ประเด็นเชิงปฏิบัติ: การตัดสินความคิดสร้างสรรค์ของชิ้นงานไม่เหมือนกับการให้เครดิตความคิดสร้างสรรค์แก่ผู้เรียน และทั้งสองแยกจากกันเมื่อชิ้นงานทำขึ้นด้วยเอไอ
+
+พฤติกรรมสร้างสรรค์ที่รายงานได้อาจเพิ่มขึ้นโดยที่ไม่มีใครตัดสินผลิตภัณฑ์ ใน[[ochoa-guevara-didactic-orchestration-creative-thinking-2026|การศึกษาระยะหกสัปดาห์กับนักเรียน 551 คน]]ซึ่งเครื่องมือเอไอถูกฝังอยู่ในลำดับการวางแผนแบบเป็นขั้น การคิดสร้างสรรค์ที่รายงานตนเองขยับจาก 3.45 เป็น 3.69 บนมาตรวัดห้าจุดในทั้งสามมิติ มากที่สุดในการสร้างแนวคิด และมีการเก็บการสัมภาษณ์และการสังเกตบทเรียนควบคู่ไปด้วย ไม่มีกลุ่มเปรียบเทียบและไม่มีการให้คะแนนชิ้นงานของนักเรียนอย่างเป็นอิสระ ดังนั้นการออกแบบนี้แสดงได้ว่านักเรียนรู้สึกว่าตนสร้างสรรค์ขึ้น โดยไม่แสดงว่างานของพวกเขาสร้างสรรค์ขึ้นจริง
 
 ## ความคิดสร้างสรรค์ในแต่ละสาขา
 

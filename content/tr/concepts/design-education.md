@@ -1,7 +1,7 @@
 ---
 title: Tasarım Eğitimi
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -70,6 +70,9 @@ Aynı zamanda işletme, eğitim ve hukukta aktarılabilir bir beceri olarak öğ
 - **YZ eleştirisi, istek metnine değil yapıta bağlanabilir.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]], atölye geri bildirimini tasarımlar, notlar ve iğnelerden oluşan paylaşılan bir pano üzerinden ve beş sınırlandırılmış etkinlikle yönlendirir; çalışma, [[learning-gains|öğrenme kazanımlarını]] değil, taklit edilmiş hazır bulunuşluğu (109 etiketin Analiz veya üzeri düzeyde %78’i) bildirir.
 
 - **Bir süreç rubriği, YZ doğrulamasını notlandırılan nesne yapabilir.** [[human-ai-collaboration-design-education-rubric-2026|Orhon ve ark. (2026)]], dört ölçütlü bir [[rubrics|rubrik]] olan Merit Report'u önermektedir (belgelenmiş küratöryel irade %20, tektonik çeviri %20, kural temelli teknik doğrulama %40, akran denetimi %20); rubrik, yapıtın cilasını değil öğrencinin belgelediği YZ doğrulama sürecini notlandırmakta ve AI-Validation Knowledge adını verdikleri bir [[tpack|TPACK]] uzantısına dayanmaktadır.
+- **İki aşamalı bir dizi, aşamalarını kendi gerekçesine göre ağırlıklandırır.** On haftalık bir lisans tasarım iletişimi modülü, altı haftayı modül notunun %70'ini oluşturan bireysel keşfe, ardından dört haftayı %30'luk ekip bütünleşmesine ayırdı ve her aşamayı yazılı bir [[reflection|yansıtmayla]] kapattı; 48 öğrenci katıldı. Kendi bildirdikleri görsel üretim kullanımı, 1. haftada %74 yeni kullanıcıdan 10. haftada %41 düzenli kullanıcıya indi. Hiçbir tasarım becerisi, proje notu veya karşılaştırma grubu ölçülmedi, dolayısıyla [[assessment-validity|değerlendirme geçerliliği]] sorusu notların nereye oturduğudur: çerçevenin üzerine kurulduğu işbirlikçi, eleştirel yansıtıcı aşama, küçük yarıdır ([[huang-dual-phase-design-learning-generative-ai-2026|Huang ve ark., 2026]]).
+
+- **Kültürel analizi isteme bağlamak, yargılanan kaliteyi yükseltti; ancak paket ve kaynak izi iddiayı sınırlıyor.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang ve Leong (2026)]], bir kültürel-yaratıcı tasarım kursunda Materyal–Davranış–Ruh kartı iş akışını serbest istem yazımıyla karşılaştırdı; sekiz körlemesine değerlendirici, 170 öğrenciden gelen 199 gönderimi on bir ölçütte derecelendirdi, toplam 1.082 değerlendirme; desteklenen çalışmalar yedi puanlık ölçekte ortalama 4,37 alırken diğerleri 3,64 aldı. 0,73 puanlık fark (CR1 %95 GA [0,34, 1,12]) on ikincil ölçütün tümünde görüldü, ama rubrik tek bir boyut gibi davrandı: ölçütler r = .77 düzeyinde ilişkiliydi ve tek bir bileşen varyansın yüzde 79,0'ını taşıdı, yani değerlendiriciler genel bir izlenim kaydetmişti. Atama bütün sınıflar üzerinden yapıldı ve desteklenen gönderimlerin yalnızca %42,9'u belgelenmiş bir üretim oturumuna kadar izlenebildi; bu da iş akışını bir paket olarak destekler, ama etkiyi istem bağlamaya yerleştirmez.
 
 ## Üretken YZ’de atölye ve eleştiri
 
@@ -78,6 +81,8 @@ Aynı zamanda işletme, eğitim ve hukukta aktarılabilir bir beceri olarak öğ
 Araçlar sürecin her iki ucunda da garipdi. Başlangıçta ekiplerin istem metnine kodlayacak henüz fikri yoktu; sonra, daha zengin kavramlar [[prompt-engineering|istem yazmayı]] kolaylaştırdı ama kısıta uyma beklentisini yükseltti ve kesinliğin önem kazandığı anda öğrenciler SketchUp ve Revit’e geri döndü. Boyutsal doğruluk hatası — "10 feetlik bir 3D model duvarı yapmasını istedim, 10 feet değildi" — saniyelerden dakikalara varan varlık gecikmesi ve ekip üyeleri modelin farklı bölümlerine bakarken yayılan ortak dikkat bildirdiler. Her katılımcıya bir gözlük vermek tek başına [[collaborative-learning|koordineli işbirliği]] üretmedi.
 
 Atölyenin sorumlulukları kaydı. Tasarım atölyelerinde üretken modellerin boylamsal bir çalışmasında [[genai-architectural-design-studios|Gül ve ark. (2026)]], üretken YZ’yi erken fikir aşamasında görsel uyaran olarak kullanmayı, geliştirme sırasında çözüm uzayını genişleten kombinatoryal bir kullanımdan ayırır ve [[pedagogy|pedagojik]] sorunu erişimde değil, yetkinlikte bulur: modelleri birbirinden ayırt etme ve onları kasıtlı kullanma becerisi olmadan bol çıktı, [[design-thinking|tasarım fiksasyonu]] ve estetik kilitlenme üretir. Sonuçları, [[teacher-role|eğitmen rolünü]] zanaatı aktarmaktan yaratıcı keşfi ne zaman, nasıl ve neden devretmeye kaydırır.
+
+Bir yarışma, atölyeden farklı bir araçtır ve fark, neyi kanıtlayabildiğindedir. Ocak 2025'te Liverpool Mimarlık Okulu'ndaki 20 öğrenci, ilk istemden sıralanmış ve sergilenmiş işe kadar üç gün içinde 45, 75 ve 90 dakikalık üç brief aldı; yazarlar zorluğu modelden çok saate ve briefe bağlıyor. Bir ödül, yeni bir araç, üç yoğun gün ve kendi kendini seçen bir kohort, coşkunun her birini tek başına açıklar; dolayısıyla format, öğretim sorusu kadar bir [[assessment-validity|değerlendirme geçerliliği]] sorusunu da gündeme getirir: kısıt altında iş üretir, ama kısıtın bir şey öğrettiğini göstermez ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera ve Britton, 2026]]).
 
 ## Profesyonel yetiştirme ve düzenleme
 

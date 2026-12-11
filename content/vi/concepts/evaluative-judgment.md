@@ -1,7 +1,7 @@
 ---
 title: "Phán đoán đánh giá (Evaluative Judgment)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-11T00:11:42-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/evaluative-judgment"
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -71,7 +71,7 @@ Một tầng nữa liên quan đến *nguồn* của một phán đoán, không 
 Tài liệu về [[collaborative-learning|học tập cộng tác]] và đánh giá cung cấp bằng chứng hội tụ rằng phán đoán đánh giá là *có thể học được*, *có thể bị thay thế* và *có thể được thiết kế* — và rằng AI cắt theo cả hai hướng.
 
 - **Huấn luyện dựa trên so sánh xây dựng nó một cách đo lường được.** Trong một nghiên cứu 14 tuần với 28 [[teacher-role|giáo viên]] trước khi vào nghề, [[ai-internal-feedback-evaluative-judgments|các mẫu mực mạnh, trung bình và yếu do AI tạo ra]] neo việc so sánh lặp lại các bản nháp của sinh viên với những điểm tham chiếu; trọng tâm đánh giá mở rộng từ các đặc điểm ngôn ngữ bề mặt sang nội dung, tổ chức và mạch lạc — nhưng lập luận vẫn mỏng, với việc biện minh dựa trên ví dụ tăng gấp đôi trong khi lập luận so sánh tinh vi nhất vẫn hiếm. Phán đoán có thể được giàn giáo để hình thành; nó không xuất hiện theo yêu cầu, và chất lượng của các điểm tham chiếu có ý nghĩa.
-- **Thiết kế phản hồi quyết định liệu quyền chủ động có sống sót.** Một thí nghiệm thực địa đa điểm, ngẫu nhiên theo cụm với 1,176 sinh viên đại học năm thứ nhất trên 48 lớp [[genai-feedback-design-multisite-experiment|so sánh bốn điều kiện phản hồi]] cho lập luận khoa học: chỉ đồng đẳng, GenAI trực tiếp, GenAI phản tư (tự đánh giá rồi phê phán), và kết hợp (tự đánh giá + đồng đẳng + GenAI). **Điều kiện kết hợp tạo ra mức tăng chất lượng lập luận lớn nhất**; phản hồi GenAI trực tiếp có nguy cơ bị tiếp nhận thụ động — sinh viên ủy thác phán đoán đánh giá cho hệ thống — trong khi các thiết kế phản tư và kết hợp bảo tồn [[agency|quyền chủ động tri thức luận]] bằng cách buộc sinh viên đánh giá bài làm của chính mình trước. Phát hiện cốt lõi của các tác giả là giá trị giáo dục của GenAI phụ thuộc ít hơn vào việc có quyền truy cập AI mà nhiều hơn vào việc môi trường phản hồi có bảo tồn quyền chủ động, phán đoán và quyền sở hữu trong quá trình sửa đổi hay không.
+- **Thiết kế phản hồi quyết định liệu quyền chủ động có sống sót.** Một thí nghiệm thực địa đa điểm, ngẫu nhiên theo cụm với 1,176 [[undergraduate-education|sinh viên đại học]] năm thứ nhất trên 48 lớp [[genai-feedback-design-multisite-experiment|so sánh bốn điều kiện phản hồi]] cho lập luận khoa học: chỉ đồng đẳng, GenAI trực tiếp, GenAI phản tư (tự đánh giá rồi phê phán), và kết hợp (tự đánh giá + đồng đẳng + GenAI). **Điều kiện kết hợp tạo ra mức tăng chất lượng lập luận lớn nhất**; phản hồi GenAI trực tiếp có nguy cơ bị tiếp nhận thụ động — sinh viên ủy thác phán đoán đánh giá cho hệ thống — trong khi các thiết kế phản tư và kết hợp bảo tồn [[agency|quyền chủ động tri thức luận]] bằng cách buộc sinh viên đánh giá bài làm của chính mình trước. Phát hiện cốt lõi của các tác giả là giá trị giáo dục của GenAI phụ thuộc ít hơn vào việc có quyền truy cập AI mà nhiều hơn vào việc môi trường phản hồi có bảo tồn quyền chủ động, phán đoán và quyền sở hữu trong quá trình sửa đổi hay không.
 
 - **Một công cụ phản hồi có thể làm giàn giáo cho phán đoán trong khi giáo viên giữ phần quan hệ.** Với 21 giáo viên đại học dùng PolyFeed, mô hình làm nổi lên những thành phần bị bỏ sót (20 trong 21 đã bỏ qua "Meeting Learning Objective") và 12 người viết lại văn bản của ChatGPT, tập trung ở chiều quan hệ sinh viên–giáo viên ([[learner-centered-feedback-ai|Aldino và cộng sự (2026)]]).
 
@@ -89,6 +89,7 @@ Tài liệu về [[collaborative-learning|học tập cộng tác]] và đánh g
 - **Phán đoán được ghi nhận khi được nối với sửa đổi, không chỉ hiện diện.** Ở 67 giáo viên trước khi vào nghề thiết kế kế hoạch bài học với GenAI, đánh giá tường minh gần như vắng mặt ở nhóm chất lượng thấp hơn (0.67 so với 0.00); điều phân tách chất lượng là một chu trình đánh giá–sửa đổi hai chiều (CE→RE Z = 2.80, RE→CE Z = 2.50) và một vòng tự sửa đổi (RE→RE Z = 4.24) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang và cộng sự (2026)]]).
 - **Tiêu chí của giảng viên có thể được ngoại hóa bằng việc sửa đầu ra AI.** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang và cộng sự (2026)]] suy ra các quy tắc kiểm chứng có thể tái sử dụng từ việc 16 giảng viên chỉnh sửa phản hồi lập trình do LLM tạo ra và nâng mức khớp với ý định sư phạm của họ từ 57% lên 91%, khiến những tiêu chí ngầm có thể được soi xét thay vì bị để không nói ra.
 - **Vòng lặp, không phải danh sách kiểm.** Phán đoán đánh giá của AI vận hành đệ quy: đánh giá so với tiêu chí nghề nghiệp, chấp nhận, sửa đổi hoặc bác bỏ rồi đặt lại prompt, sau đó kiểm chứng và biện minh, quay lại đánh giá chừng nào hiện vật còn chưa đạt ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng và Tang (2026)]]).
+- **Sự phối hợp được ghi chép không phải bằng chứng của phán đoán.** Wood (2026) cho 15 sinh viên thạc sĩ Giáo dục hoàn thành một hồ sơ danh mục theo từng giai đoạn với sự hỗ trợ của con người và AI, rồi phân tích 15 tờ bìa cuối cùng cùng năm cuộc phỏng vấn gợi nhớ kích thích và hai hồ sơ tương phản được xem xét kỹ ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). Mười bốn trong mười lăm tờ bìa báo cáo các quyết định chấp nhận, điều chỉnh hoặc bác bỏ và mười hai mô tả sự tin tưởng có điều kiện vào AI, nhưng hai hồ sơ tương phản cho thấy một sinh viên suy nghĩ thấu đáo về một gợi ý và một sinh viên dán nó vào có thể viết ra những lời giải trình tương đương. Cấu trúc mà phân tích tạo ra — Điều phối Học tập (Learning Orchestration) — là việc người học chủ đích phối hợp xem nên đặt những công việc trí tuệ nào, từ ai, và dựa trên căn cứ nào, bao trùm phán đoán nhận thức-siêu nhận thức, nhận thức luận và đạo đức.
 
 ## Việc lạm dụng thay thế phán đoán như thế nào
 

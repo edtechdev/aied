@@ -8,9 +8,9 @@ level: [special education, k 12, higher ed]
 confidence: high
 connected_resources: [teacherserver]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-02T01:55:20-05:00"
+updated: "2026-12-10T21:44:27-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -54,6 +54,7 @@ Edukacja specjalna to dziedzina, w której zdolność SI do personalizacji i ada
 **Treści interwencyjne generowane przez SI wymagają kontroli przed generowaniem, a nie tylko przeglądu.** [[adapted-stories-social-story-intervention-2026|Enkhjargal i in. (2026)]] stwierdzili, że praktycy ocenili współprojektowane narzędzie Social Story jako bardzo użyteczne (SUS 86,8), ale uznali jego obrazy za generyczne i zachodnie, a moduł śledzenia zachowań za niedopasowany do klinicznej oceny powiązanej z celami — ograniczenia, które ustaliliby przed generowaniem.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] wychodzi od materiałów, a nie od rozmowy: model wizyjno-językowy odczytuje zdjęcia zadań Shoebox Tasks — zaprojektowanych tak, by cel był widoczny w samych przedmiotach — i zamienia je w plan, który humanoid Nao wykonuje lub demonstruje, raportując dokładność planu w sześciu zadaniach i brak danych o uczniach.
+- **Nauczanie strategii przenosi się na teksty pisane przez model.** Czterech uczniów szkół średnich z niepełnosprawnościami przesunęło się z około 28 procent do powyżej 98 procent w identyfikacji tematu i cytowaniu dowodów po nauczaniu metodą SRSD, a wyniki na tekstach generowanych przez SI dorównały tym na tekstach publikowanych ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue i Beach (2026)]]).
 - **Trudne zachowania to miejsce, w którym [[benchmark|benchmarki]] korepetytorów się kończą.** Spośród 923 dialogów opartych na przypadkach, zaczerpniętych z literatury edukacji specjalnej i psychologii edukacji, najlepszy z 11 modeli spełnił udokumentowaną interwencję w 55,8% przypadków otwartych i w 43,3% planów długoterminowych ([[tutor-case-bench-challenging-behaviors-2026|Park i in. (2026)]]).
 
 ## Wnioski dla nauczycieli edukacji specjalnej
@@ -66,6 +67,10 @@ Edukacja specjalna to dziedzina, w której zdolność SI do personalizacji i ada
 - **Chroń przed marginalizacją epistemiczną.** [[genai-minoritized-knowledges-disability|Perspektywy krytyczne]] ostrzegają, że dane treningowe zdominowane przez Zachód mogą marginalizować wiedzę skupioną na niepełnosprawności — audytuj treści i narzędzia SI pod kątem sprawiedliwości epistemicznej obok [[equity-in-ai-education|równości]].
 
 [[randolph-ai-special-education-replication-2026|Randolph i in. (2026)]] powtórzyli badanie nad SI do celów IEP i stwierdzili, że średnia przewaga nie utrzymała się w modelu wewnątrzuczestniczym, a zgodność między ChatGPT a ocenami ludzi była słaba, co przestrzega przed traktowaniem celów tworzonych przez SI jako równoważnych celom pisanym przez ludzi.
+
+**Zaangażowanie jest pierwszą rzeczą, którą zmienia agent, i może być jedyną.** Ośmioro neuroróżnorodnych uczniów w duńskiej klasie edukacji specjalnej używało generatywnego agenta przez jedną sesję matematyki, rejestrowało zdarzenia w aplikacji i odpowiedziało na dwunastopozycyjny kwestionariusz, bez warunku kontrolnego i bez pomiaru uczenia się ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca i Khalid, 2026]]). Uczniowie pozostawali dłużej w zadaniu i częściej prosili o pomoc. Uwaga projektowa warta zachowania jest taka, że dla niejednorodnej grupy kruchość agenta przy awarii sieci lub formatu jest właściwością dostępności, a nie uciążliwością inżynierską.
+
+**Ucz SI, a nie tylko przyjmuj od niej pomoc.** W małym badaniu poza klasą dziesięcioro młodych dorosłych z niepełnosprawnością intelektualną i rozwojową (IDD) w inkluzyjnym programie studiów pomaturalnych traktowało napędzanego przez LLM robota jako nauczalnego partnera, korygując instrukcje i korzystając ze wskazówek otoczenia, gdy zawodził ([[jin-neurodivergent-teachers-llm-robot-2026|Jin i in., 2026]]). Implikacja projektowa dla programów tranzycji i edukacji specjalnej jest taka, by testować role zachowujące sprawczość uczącego się, mierząc jednocześnie wyniki, których badanie nie zebrało.
 
 ## Typowe nieporozumienia
 

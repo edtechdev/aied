@@ -1,7 +1,7 @@
 ---
 title: 사회과학 교육
 created: "2026-11-16T22:30:00-05:00"
-updated: "2026-11-17T12:15:00-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## 클러스터가 얇은 곳
 
-**심리학: 연구되기보다 표본으로 더 자주 추출됩니다.** 이 학문은 이제 자체 페이지 [[psychology-education|심리학 교육]]을 갖습니다. 클러스터의 나머지를 모두 합친 것보다 더 많은 강좌 수준 증거를 담고 있기 때문입니다. 아래는 클러스터 수준의 요약과 그 페이지가 존재하는 이유입니다. 심리학 증거의 대부분은 심리학 교과과정 자체를 검토하기보다 심리학 학생을 편리한 참가자로 모집하는 연구에서 나옵니다. 네 가지 예외가 강좌 자체를 살펴봅니다. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond와 Nicholls]]는 2학년 심리학 "미디어 과제"에서 동료 평가를 ChatGPT로 대체했습니다. 출판된 논문을 보도자료와 영상으로 바꾸는 과제입니다. [[ai-tutor-statistical-programming-adoption-2026|Préau와 동료들]]은 튀빙겐의 심리학 학부생을 위한 한 학기 길이의 R 프로그래밍 강좌 전반에 "R-Tutor"를 배치했으며, 사전등록되고 종단적으로 수행되었습니다.
+**심리학: 연구되기보다 표본으로 더 자주 추출됩니다.** 이 학문은 이제 자체 페이지 [[psychology-education|심리학 교육]]을 갖습니다. 클러스터의 나머지를 모두 합친 것보다 더 많은 강좌 수준 증거를 담고 있기 때문입니다. 아래는 클러스터 수준의 요약과 그 페이지가 존재하는 이유입니다. 심리학 증거의 대부분은 심리학 교과과정 자체를 검토하기보다 심리학 학생을 편리한 참가자로 모집하는 연구에서 나옵니다. 네 가지 예외가 강좌 자체를 살펴봅니다. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond와 Nicholls]]는 2학년 심리학 "미디어 과제"에서 동료 평가를 ChatGPT로 대체했습니다. 출판된 논문을 보도자료와 영상으로 바꾸는 과제입니다. [[ai-tutor-statistical-programming-adoption-2026|Préau와 동료들]]은 튀빙겐의 심리학 [[undergraduate-education|학부생]]을 위한 한 학기 길이의 R 프로그래밍 강좌 전반에 "R-Tutor"를 배치했으며, 사전등록되고 종단적으로 수행되었습니다.
 
 두 연구는 심리학 학생이 무엇을 아는지, 어떻게 판단하는지를 더 검증합니다. [[mental-health-literacy-students-llms-2026|Richter와 동료들]]은 30개 정신건강 진술을 150명의 심리학 학생과, 각각 80회 실행된 네 개 LLM에 제시했습니다. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed와 동료들]]은 여섯 개 비네트를 사용해 531명의 학부생에서 AI 리터러시가 응용 윤리 판단을 예측하는지 검증했습니다.
 

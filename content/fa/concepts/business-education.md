@@ -1,9 +1,9 @@
 ---
 title: "آموزش کسب‌وکار (Business Education)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:03:53-05:00"
 translation_of: "concepts/business-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T17:35:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [ai-education, discipline-specific-aied, generative-ai, ai-literacy, case-based-learning, curriculum-design, assessment, ethics, academic-integrity, technology-acceptance-model, teacher-role, higher-ed, stem-education]
-connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026]
+connected_articles: [heron-meekins-phronesis-hermeneutic-business-ai-2026, ai-decision-checkpoints-bpm-education-2026, csaszar-ai-management-education-2026, ilieva-agentic-genai-higher-education-2026, drummond-genai-business-schools-framework-2026, espino-ai-business-education-review-2026, zhou-constructive-alignment-genai-business-2026, rook-plumb-genai-curricula-student-insights-2026, alrahmi-org-drivers-ai-adoption-he-2026, conversational-agents-business-simulation-gaming-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, shi-genai-experiential-learning-management-education-2026, alam-process-oriented-collaborative-essays-2026, thoeni-ai-chatbots-higher-education-expectations-evidence-2026, rodriguez-longarela-genai-unsupervised-assessment-finance-2026, alrashed-socio-technical-educational-excellence-validation-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -59,6 +59,8 @@ AI در آموزش کسب‌وکار شاخه‌ای رو‌به‌رشد و [[d
 - **[[automated-assessment|نمره‌دهی خودکار]] تکالیف کسب‌وکار به اعتبارسنجی روی متن‌های هدف نیاز دارد.** بر 60 پست بازاریابی دانشجویی از یک شبیه‌سازی BrandSim، [[automated-scoring-marketing-posts-agreement-2026|Li (2026)]] یافت یک [[llm|LLM]] تنها به ICC(2,1) = .435 با میانگین انسانی رسید — قواعد جبرگرا .091، یک ترکیب هم‌وزن .266 — در حالی که افزودن لنگرهای نوشتهٔ پژوهشگر LLM را به .846 رساند بدون آنکه هیچ نمرهٔ دانشجویی تغییر کند.
 - **یک جایگزین در آموزش کسب‌وکار فرایند را نمره می‌دهد، نه موضوع را.** در یک دورهٔ کارآموزی مدرک کارشناسی تحلیل‌گر کسب‌وکار در سال اول، نمره‌دهی مستلزم تکرار مستندشده و [[collaborative-learning|همکاری]] همتا بود، و دانشجویانی که از GenAI استفاده کردند به‌جای تسلیم کردن ضداستدلال‌های آن، با آن‌ها منازعه کردند ([[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]).
 - **آموزش AI به‌عنوان یک عنصر درجه‌یک طراحی فرایند.** [[ai-decision-checkpoints-bpm-education-2026|Jalali (2026)]] یک ایست‌بازرسی تصمیم AI را در هر فاز چرخهٔ عمر BPM در شش ماژول یک درس 152 نفره جای می‌دهد، تا دانشجویان یک عامل پذیرش LLM کارآمد بسازند و سپس در یک ایست‌بازرسی دریابند که تنگنای واقعی یک صف دو نفرهٔ بررسی تقلب است.
+
+- **آموزش حسابداری منحنی پذیرش خود را دارد که در برابر عمل سنجیده می‌شود.** در میان 345 ذی‌نفع کویتی، شاغلان حسابرسی شایستگی فنی دانش‌آموختگان را بسیار پایین‌تر از آنچه مربیان حسابداری ارزیابی می‌کردند نمره دادند (d = 0.91). دانشجویان نیز اعتماد بسیار کمتری به آمادگی AI خود نسبت به مدرسانشان گزارش کردند (2.78 در برابر 3.42). یک مدل ساختاری بر همان پیمایش 2021 یافت پیوند AI با کیفیت آموزشی ادراک‌شده از راه آمادگی فناورانهٔ نهادی می‌گذرد نه مستقیماً ([[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed و Alrashed، 2026]]). رقم 31.4 درصدی دقت ارزیابی که برای دروازه‌های کیفیت به سبک Jidoka گزارش می‌کند از خود مدل می‌آید، نه از یک مقایسهٔ کنترل‌شده.
 
 ## آموزش اقتصاد و مدیریت
 

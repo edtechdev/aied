@@ -1,7 +1,7 @@
 ---
 connected_resources: [splatworks]
 title: Faragha
-updated: "2026-11-29T04:05:00-05:00"
+updated: "2026-12-10T23:29:08-05:00"
 created: "2026-10-13T06:08:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-11-24T10:35:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -65,17 +65,20 @@ Kithibitishaji cha hatua mbili kilipandisha usahihi hadi 0.8893 pale majibu ya u
 
 - **Uwezo na mamlaka huanguka kando kando.** Mfumo wa Hypothesis and Theory wa ulinzi wa data ya mwanafunzi unatambua mawishano mawili yanayokanana: walimu ambao wanatambua tatizo la faragha lakini hawana mamlaka au njia iliyoidhinishwa ya kulitenda, na taasisi ambazo zinatoa huduma zilizolindwa huku walimu wakifichua habari zisizohitajika au kukubali hoja zisizo na ushahidi ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Unachukua kila uamuzi wa kukusanya, kuwasilisha, kuchambua au kufichua data ya mwanafunzi kama kitengo cha uchanganuzi, huku uwezo uliothibitishwa na uwezeshaji wa taasisi vikipimwa kando kando.
 
+**Waalimu wanafuatiliwa na mifumo ile ile inayowatazama wanafunzi.** Utafiti wa AAUP wa 2026 ulikusanya masimulizi ya skana za AI zinazochunguza mitaala ya kozi kwa maneno kama DEI au jinsia, akaunti za barua pepe za chuo kikuu zinazotumiwa na makampuni ya nje, na vipengele vya chatbot ndani ya majukwaa yanayohitajika bila swichi ya kuzima ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Hakuna kati ya haya yaliyoelezewa kama yaliyoidhinishwa, na waliojibu walisema hawakuweza kujua ni ulinzi upi ulitumika. Inafaa kutenganishwa na ufuatiliaji wa mtihani: mfumo hautazami mwanafunzi akiwa mtihani, unamtazama mtu aliyeajiriwa kufundisha, kupitia miundombinu ambayo taasisi inadhibiti na muuzaji anaweza kuisoma.
+
 ## Usalama wa watoto na ulinzi wa K-12
 
 Miktadha ya [[k-12]] inahitaji ulinzi thabiti zaidi wa faragha kwa sababu wanafunzi ni watoto wadogo. Hii inaeneza faragha zaidi ya ulinzi wa data hadi [[pedagogical-safety|usalama wa kipatolojia]]: zana ambazo watoto zinazitumia lazima zisilinze data yao tu bali pia ziwalinde na madhara. [[child-safety-genai|Utafiti wa usalama wa watoto]] unaonyesha kuwa vifaa vya jumla vya kutambua usalama mara nyingi hushindwa kugundua ilani zisizo salama zinazohusiana na elimu kutoka kwa watoto, na kuonya kuwa shule haziwezi kudhani kuwa ulinzi wa kawaida wa mfano unawalinda watumiaji wadogo — wanahitaji tathmini maalum ya watoto, majaribio yaliyoingizwa na matukio, na [[human-in-the-loop-ai|usimamizi wa binadamu]]. Mfumo huu unaunganisha faragha na [[equity-in-ai-education|usawa]]: nani anayelindwa na usalama na faragha ya chaguo-msingi unaakisi usalama na uhuru wa nani ambao mfumo unachukulia kuwa hauwezi kupinganishwa.
 
-- **Kiwango cha umri ni kisheria, si cha mkataba.** Bidhaa yenye sheria zake zikisema \"miaka 13 au zaidi\" haikwepii COPPA: kanuni hiyo inateka wakati huduma inakusudia watoto au mtoa huduma anapokuwa na ufahamu halisi kwamba mtumiaji ana chini ya miaka 13, kwa hivyo uchunguzi wa umri na kupunguza data zinapaswa kuwa katika masharti ya utekelezaji, si katika maneno ya muuzaji. Chini ya Vifungu 8 na 12 vya GDPR, kiwango cha kulinganisha ni kwa kawaida miaka 16 kwa ridhaa ya wazazi inayoweza kuthibitishwa, pamoja na taarifa yanayofaa umri ([[stefanile-middle-secondary-ai-guidance-2026|Stefanile, 2026]]).
+- **Kiwango cha umri ni kisheria, si cha mkataba.** Bidhaa yenye sheria zake zikisema "miaka 13 au zaidi" haikwepii COPPA: kanuni hiyo inateka wakati huduma inakusudia watoto au mtoa huduma anapokuwa na ufahamu halisi kwamba mtumiaji ana chini ya miaka 13, kwa hivyo uchunguzi wa umri na kupunguza data zinapaswa kuwa katika masharti ya utekelezaji, si katika maneno ya muuzaji. Chini ya Vifungu 8 na 12 vya GDPR, kiwango cha kulinganisha ni kwa kawaida miaka 16 kwa ridhaa ya wazazi inayoweza kuthibitishwa, pamoja na taarifa yanayofaa umri ([[stefanile-middle-secondary-ai-guidance-2026|Stefanile, 2026]]).
 
 ## Faragha katika mazoezi
 
 - **Chukua faragha kama mahitaji ya ubuni, si mawazo ya baadaye ya sera.** Mfano wa [[teachlm-post-training-llms-education|TeachLM]] unaonyesha kuwa ridhaa, kuficha utambulisho, na usimamizi salama wa data vinaweza kujengwa katika mstari wenyewe wa data — mfano kwa upatikanaji kwa maadili wa data halisi inayofanya [[intelligent-tutoring|walimu wa AI]] kuwa na ufanisi.
 - **Buni kwa kupunguza data.** Pendelea mbinu zinazokusanya kile ambacho kubadilika kinahitaji tu (AI ya ukingoni/kufadhiliwa, uchakataji kwenye kifaa) badala ya kuhifadhi data ya mwingiliano kwa chaguo-msingi. [[privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026|Boyapati et al. (2026)]] wanaonyesha umbo halisi la kufadhiliwa la hili kwa [[cognitive-diagnosis|utambuzi wa kiakili]]: API nyingi za [[llm|mifano mikubwa ya lugha]] za kibiashara zinashirikiana katika utambuzi huku zikiongeza kelele za faragha ya tofauti ya ε-ya-mahali kwa utabiri wa kila mfano kabla ya kukusanyika, na hivyo hakuna mtoa huduma anayeona data ghafi ya mwanafunzi — usanifu unaohifadhi faragha ambao huweka [[intelligent-tutoring|ufundishaji wa AI]] ukitumika bila kuweka katikati njia nyeti za mwanafunzi. Kujifunza kwa kufadhiliwa pia huwezesha **uchanganuzi kati ya taasisi bila kushirikiana data**: [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]] wanafundisha mfano wa hatari ya kitaaluma ya kazi nyingi kati ya taasisi kupitia kukusanya kwa kufadhiliwa ili data ghafi ya mwanafunzi ibaki mahali pa kuzaliwa na vigezo tu vya mfano vimegawanywa — mbadala wa kushirikiana, unaohifadhi faragha kwa [[learning-analytics|takwimu za kujifunza]] ya kati ambao huweka uhuru wa data huku ukikamata mtindo kati ya taasisi.
 - **Ondoa utambulisho badala ya kuutawala.** [[intelligent-tutoring|AI Tutor Pro]] imejengwa ili wanafunzi wasihitaji akaunti na wasiachi wasifu: mfumo wa faragha ni chaguo la ubuni ambalo laondoa hatari ya utambulisho badala ya kulitawala baada ya tukio ([[owston-ai-tutor-pro-pedagogy-privacy-trust-2026|Owston, 2026]]). Msaada mengi wa faragha huwaomba taasisi zichunge, zipunguze na zipeane ridhaa; hii ni mbadala wa kimuundo wenye gharama nafuu zaidi, na unatumika popote ambapo zana haihitaji kujua mwanafunzi ni nani.
+- **Ficha utambulisho kwenye video, si kwenye kumbukumbu tu.** Ubadilishaji wa wakati halisi wa kila mtiririko wa mwanafunzi kuwa katuni wakati wa majadiliano ya mada nyeti ulipandisha sauti ya kihisia iliyoelezwa huku ukiondoa uso unaotambulika, ubuni wa upande wa kunasa unaohifadhi ishara ya [[learning-analytics|takwimu za kujifunza]] ambayo fomu ya ridhaa haitoi ([[eze-anderson-worsley-cartoonification-visual-privacy-2026|Eze, Anderson na Worsley, 2026]]).
 - **Chagua utunzaji kabla ya mbinu za kufundisha.** Wells (2026) alitekeleza majaribio ya msaidizi wa utafiti wa sosholojia kwenye Copilot iliyopatikana kwa chuo kikuu badala ya chatbot ya umma, ili kazi za wanafunzi ibaki ndani ya mazingira ya Microsoft 365 ya taasisi, na kuweka upatikanaji nyuma ya moduli ya mafunzo yenye vitengo vitano na jaribio la maswali matano lenye alama 80% kupita ([[wells-genai-research-assistant-sociology-2026|Wells (2026)]]). Udhibiti wa faragha na kizingiti cha uwezo vilitolewa kama uamuzi mmoja wa utekelezaji.
 
 - **Pata ridhaa ya wazi, yenye habari.** Mahali data ya mwanafunzi inapofadhili maendeleo au kuboresha kwa AI, taasisi zinapaswa kuwa na uwazi kuhusu ukusanyaji, uhifadhi, na matumizi — na wanafunzi wanapaswa kuwa na chaguo halisi, si mifumo iliyoamriwa.
@@ -84,6 +87,8 @@ Miktadha ya [[k-12]] inahitaji ulinzi thabiti zaidi wa faragha kwa sababu wanafu
 ## Mahusiano
 
 Faragha inaunganishwa na [[learning-analytics|takwimu za kujifunza]] (mkusanyaji wa data), [[personalized-learning|kujifunza kwa ubinifu binafsi]] (mtumiaji wa data), [[k-12]] (ulinzi ulioimarishwa), [[ethics|maadili]] (mfumo wa kimaadili), [[regulation|udhibiti wa AI katika elimu]] (mahitaji ya kisheria), [[governance|utawala wa AI]] (wajibu wa taasisi), [[equity-in-ai-education|usawa]] (nani analindwa), [[pedagogical-safety|usalama wa kipatolojia]] (ulinzi wa watoto), na [[educational-policy-ai|sera ya AI katika elimu]] (majibu ya sera). Ni moja ya vikomo vya msingi ambavyo utekelezaji wowote wa AI unaowajibika katika elimu lazima ukidhi : sababu, AI inayoaminika inaanza na data inayoaminika.
+
+**Ufuatiliaji wa umakini ungekuja kama miundombinu ya hatari kubwa.** Ishara zinazohitaji ni za kibayometriki, na kipimo kilichogundua usahihi wake kuwa mwembamba (tazama [[sensor-and-gaze-analytics|uchanganuzi wa vihisi na mtazamo]]) kinabainisha kuwa chini ya Sheria ya AI ya EU mifumo hiyo inaweza kuainishwa kama ya hatari kubwa. Ufuatiliaji wa mara kwa mara, waandishi wanaongeza, unakaribisha athari za panoptikoni na Hawthorne: wanafunzi wanaonyesha umakini kwa algoriti badala ya kujihusisha na nyenzo ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Uwezo unaofanya kazi vibaya na unaogharimu kiasi hiki kupelekwa unapaswa kujihalalisha mara mbili.
 
 ## Dhana Potofu za Kawaida
 

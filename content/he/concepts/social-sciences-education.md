@@ -1,7 +1,7 @@
 ---
 title: חינוך למדעי החברה
 created: "2026-11-16T22:30:00-05:00"
-updated: "2026-11-23T15:00:00-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -60,19 +60,19 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## היכן האשכול דל
 
-**פסיכולוגיה: נדגמת יותר משהיא נחקרת.** לתחום יש כעת עמוד משלו, [[psychology-education|חינוך פסיכולוגיה]], כי הוא נושא יותר ראיה ברמת הקורס מכל שאר האשכול יחד. מה שנותר הוא הסיכום ברמת האשכול והסיבה שהוא קיים. רוב ראיות הפסיכולוגיה מגיעות ממחקרים שמגייסים סטודנטי פסיכולוגיה כמשתתפים נוחים ולא בוחנים את תכנית הפסיכולוגיה. ארבעה חריגים מסתכלים על הקורס עצמו. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]] החליפו את הערכת עמיתים במטלת "מדיה" בשנה שנייה לפסיכולוגיה ב-ChatGPT, במשימה שהופכת מאמר שפורסם להודעת תקשורת וסרטון. [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] הציבו את "R-Tutor" לאורך קורס תכנות R לסטודנטים לפסיכולוגיה לתואר ראשון בטיבינגן, רשום מראש ואורכי.
+**פסיכולוגיה: נדגמת יותר משהיא נחקרת.** לתחום יש כעת עמוד משלו, [[psychology-education|חינוך פסיכולוגיה]], כי הוא נושא יותר ראיה ברמת הקורס מכל שאר האשכול יחד. מה שנותר הוא הסיכום ברמת האשכול והסיבה שהוא קיים. רוב ראיות הפסיכולוגיה מגיעות ממחקרים שמגייסים סטודנטים לפסיכולוגיה כמשתתפים נוחים ולא בוחנים את תכנית הפסיכולוגיה. ארבעה חריגים מסתכלים על הקורס עצמו. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond and Nicholls]] החליפו את הערכת עמיתים במטלת "מדיה" בשנה שנייה לפסיכולוגיה ב-ChatGPT, במשימה שהופכת מאמר שפורסם להודעת תקשורת וסרטון. [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] הציבו את "R-Tutor" לאורך קורס תכנות R ל[[undergraduate-education|סטודנטים]] לפסיכולוגיה לתואר ראשון בטיבינגן, רשום מראש ואורכי.
 
-שניים נוספים בודקים מה סטודנטי פסיכולוגיה יודעים ואיך הם שופטים. [[mental-health-literacy-students-llms-2026|Richter and colleagues]] הציבו 30 צהרי בריאות-נפש מול 150 סטודנטי פסיכולוגיה, ומול ארבעה LLMs ב-80 הרצות לכל אחד. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]] בדקו אם אוריינות בינה מלאכותית חזתה שיפוט אתי יישומי על פני 531 סטודנטים לתואר ראשון, באמצעות שישה תחושות מקרה.
+שניים נוספים בודקים מה סטודנטים פסיכולוגיה יודעים ואיך הם שופטים. [[mental-health-literacy-students-llms-2026|Richter and colleagues]] הציבו 30 צהרי בריאות-נפש מול 150 סטודנטים פסיכולוגיה, ומול ארבעה LLMs ב-80 הרצות לכל אחד. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]] בדקו אם אוריינות בינה מלאכותית חזתה שיפוט אתי יישומי על פני 531 סטודנטים לתואר ראשון, באמצעות שישה תרחישי מקרה.
 
 השאר עוסק בסטודנטים באופן כללי. [[cognitive-psychology|פסיכולוגיה קוגניטיבית]], [[developmental-psychology|פסיכולוגיה התפתחותית]], [[motivation|מוטיבציה]] ו[[self-efficacy|יעילות עצמית]] הם עמודים על איך למידה עובדת, לא על איך קורס פסיכולוגיה מורה. במשימת חיבור מדומה בסיוע בינה מלאכותית, אוריינות משוב הייתה המנבא המובהק היחיד של ציון חיבור (β = 0.46, p = 0.017; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins (2026)]]).
 
 [[critical-genai-use-predictors|שימוש ביקורתי ב-GenAI]] נחזה על ידי ידע שנמדד הן בדיווח עצמי והן במבחן אובייקטיבי, לצד כיוון אפיסטמי וערכים אינטלקטואליים. גם מכאן מגיעים המשיבים. הצם הגדול ביותר היחיד בשיכפול שנתיים אחרון הוא פסיכולוגיה, 300 מתוך 991 סטודנטים, כך שהתחום מספק את המדגם לסקרים כמו זה מבלי להיות הנושא שלהם.
 
-שלושה קורסי פסיכולוגיה נוספים נכנסים כעת לתקדים. [[baudin-ai-generated-mcq-psychology-exams-2025|Baudin]] ביקש מ-ChatGPT-4 לכתוב 80 פריטים לקורס פסיכולוגיה ניסויית והעביר אותם בביקורת מומחים וניתוח פריטים עם 120 סטודנטים: האמינות נשמרה, אך 73.75% מהפריטים בדקו זיכרון ורק 8.75% הגיעו לניתוח או הערכה. [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt and colleagues]] השתמשו ב-GPT-4o כפונה עבור מתאמני ייעוץ, מה שהוריד חרדת ביצוע אך הפיק פונה שהסכים בקלות מדי, לא היו לו ניואנסים רגשיים ונותר נייטרלי תרבותית. [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] מידל 286 סטודנטי פסיכולוגיה ומתאמני פסיכותרפיה ומצא שלוש עד ארבע כיתות בכל אחד משישה תחומים, וזו הראיה החזקה ביותר עד כה שאין מתאמן ממוצע שאפשר לאמן.
+שלושה קורסי פסיכולוגיה נוספים נכנסים כעת לתקדים. [[baudin-ai-generated-mcq-psychology-exams-2025|Baudin]] ביקש מ-ChatGPT-4 לכתוב 80 פריטים לקורס פסיכולוגיה ניסויית והעביר אותם בביקורת מומחים וניתוח פריטים עם 120 סטודנטים: האמינות נשמרה, אך 73.75% מהפריטים בדקו זיכרון ורק 8.75% הגיעו לניתוח או הערכה. [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt and colleagues]] השתמשו ב-GPT-4o כפונה עבור מתאמני ייעוץ, מה שהוריד חרדת ביצוע אך הפיק פונה שהסכים בקלות מדי, לא היו לו ניואנסים רגשיים ונותר נייטרלי תרבותית. [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] מידל 286 סטודנטים פסיכולוגיה ומתאמני פסיכותרפיה ומצא שלוש עד ארבע כיתות בכל אחד משישה תחומים, וזו הראיה החזקה ביותר עד כה שאין מתאמן ממוצע שאפשר לאמן.
 
-סוציולוגיה כבר גדלה משלושה מחקרים לחמישה. [[dixon-buchmann-llm-reliability-sociology-quiz-2026|Dixon and Buchmann]] הציבו חידון סוציולוגיה עם 20 פריטים מול ChatGPT, DeepSeek ו-Gemini כל יום במשך שבועיים ומצאו קפא משולב של 0.91 עד 1.00, כשאי-הסכמה התרכזה בשני הפריטים שדרשו יישום. [[malik-chatgpt-cognitive-tool-sociology-writing-2025|Malik]] ראיין 18 סטודנטי סוציולוגיה, שתיארו את ChatGPT כשותף חשיבה לשרטוט ולהבהרת תאוריות תוך כדי דאגה לאבד את קולם. [[garcia-alonso-chatgpt-acceptance-social-science-students-2024|García-Alonso and colleagues]] סקרו 216 סטודנטים למדעי חברה בספרד ומצאו שסטודנטים שקיבלו הכשרה מהסגל דיווחו על ביטחון *נמוך יותר* בכלי.
+סוציולוגיה כבר גדלה משלושה מחקרים לחמישה. [[dixon-buchmann-llm-reliability-sociology-quiz-2026|Dixon and Buchmann]] הציבו חידון סוציולוגיה עם 20 פריטים מול ChatGPT, DeepSeek ו-Gemini כל יום במשך שבועיים ומצאו קפא משולב של 0.91 עד 1.00, כשאי-הסכמה התרכזה בשני הפריטים שדרשו יישום. [[malik-chatgpt-cognitive-tool-sociology-writing-2025|Malik]] ראיין 18 סטודנטים סוציולוגיה, שתיארו את ChatGPT כשותף חשיבה לשרטוט ולהבהרת תאוריות תוך כדי דאגה לאבד את קולם. [[garcia-alonso-chatgpt-acceptance-social-science-students-2024|García-Alonso and colleagues]] סקרו 216 סטודנטים למדעי חברה בספרד ומצאו שסטודנטים שקיבלו הכשרה מהסגל דיווחו על ביטחון *נמוך יותר* בכלי.
 
-**סוציולוגיה: שלושה מחקרים.** [[student-genai-use-views-writing|Kuznetsov, Sheely and Baker]] סקרו 504 סטודנטי סוציולוגיה וראיינו 12 נוספים. שני שלישים משתמשים בבינה מלאכותית באופן סלקטיבי, בעיקר לשאלות המשך, לסיכום קריאות ולשאלות תרגול. 81% קיבלו תמיכה כלשהי, ורק 46% מצאו אותה ברורה מאוד.
+**סוציולוגיה: שלושה מחקרים.** [[student-genai-use-views-writing|Kuznetsov, Sheely and Baker]] סקרו 504 סטודנטים סוציולוגיה וראיינו 12 נוספים. שני שלישים משתמשים בבינה מלאכותית באופן סלקטיבי, בעיקר לשאלות המשך, לסיכום קריאות ולשאלות תרגול. 81% קיבלו תמיכה כלשהי, ורק 46% מצאו אותה ברורה מאוד.
 
 [[wells-genai-research-assistant-sociology-2026|Wells]] מדווח על מקרה הקורס: 24 סטודנטים בקורס שיטות מחקר ברמת 3000 השתמשו ב-Copilot בשישה מתוך שמונה-עשרה סדנאות מפוגמות, ונאסר עליהם להשתמש בו לכתיבת ההצעה. [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli and colleagues]] ניגשים לזה מצד ההוראה, עם 24 מורים שוודים מסוציולוגיה, פילוסופיה, משפט וחינוך שחשבו על עבודה שנוצרה על ידי בינה מלאכותית בסדנאות הערכה.
 

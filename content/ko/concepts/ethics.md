@@ -1,7 +1,7 @@
 ---
 title: 윤리
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [academic-integrity, ai-literacy]
@@ -9,7 +9,7 @@ ethics: [bias-mitigation, equity-in-ai-education, privacy, pedagogical-safety]
 confidence: high
 institutions: [governance, regulation]
 translation_of: concepts/ethics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -70,7 +70,7 @@ connected_notebooks:
 
 **윤리는 이 분야의 중심이지만 좀처럼 결과로 다뤄지지 않습니다.** 생성형 AI 고등교육 연구 394편에 걸쳐 윤리와 학문적 정직성은 가장 적게 겨냥된 결과에 속했고, 거버넌스 실천은 과소 보고되었습니다([[mapping-genai-higher-ed-scoping-review|Lin 외(2026)]]).
 
-- **규범적 틀은 서로 대체되지 않는다.** 스페인 학부생 151명 가운데, 도덕적 형평성은 시험 준비에서 LLM을 사용하려는 의도의 필요조건이었으나(d = 0.338) 충분한 예측 변수는 아니었고, 결과주의적(β = 0.350)과 의무론적(β = 0.329) 판단이 그렇지 않았습니다. 즉 학생들은 여러 규범적 틀을 적용합니다([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella 외(2026)]]).
+- **규범적 틀은 서로 대체되지 않는다.** 스페인 [[undergraduate-education|학부생]] 151명 가운데, 도덕적 형평성은 시험 준비에서 LLM을 사용하려는 의도의 필요조건이었으나(d = 0.338) 충분한 예측 변수는 아니었고, 결과주의적(β = 0.350)과 의무론적(β = 0.329) 판단은 충분했습니다. 즉 학생들은 여러 규범적 틀을 적용합니다([[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella 외(2026)]]).
 - **공유된 다차원 구조.** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç & Sever]]의 여섯 주제 — 자료 윤리, 알고리즘 윤리, 교수법적 윤리에 걸침 — 는 기본 원리(투명성, 책임성, 공정성, 자율성)에서 행동 결과에 이르는 상호 연결된 인과 사슬을 이루며, 책임 있는 AI 사용이 개인의 인식만큼이나 명확한 기관적 로드맵에 의존한다는 것을 강조합니다.
 
 - **윤리적 현저성은 교육 수준과 함께 올라간다.** [[licardo-students-ethical-challenges-genai-2026|Licardo & Šindić(2026)]]는 초등, 중등, 고등 교육에 걸쳐 슬로베니아 학생 1,299명을 설문하고, 생성형 AI 윤리적 난제에 대한 지각된 중요성이 수준에 따라 단조롭게 올라갔다는 것을 발견했습니다. 자기 평정 AI 지식과 친숙도는 탐지 가능한 것을 더하지 않았으므로, 사전 지식이 아니라 수준 축이 윤리적 우려를 조직했습니다.
@@ -96,7 +96,7 @@ connected_notebooks:
 
 지식베이스의 주요 이론적 전환은 보편주의적이고 원리 기반인 "점검표" 윤리에 대한 비판이며, 상황적·생태학적·변혁적 설명으로 옮겨 가는 것입니다.
 
-- **상황적 AI 윤리.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli 외(2026)]]는 Bronfenbrenner의 생태체계 이론을 문화-역사적 [[activity-theory-aied|활동 이론]]과 융합하여, AI를 중립적이지 않은 사회기술적 집합체로 틀짓습니다. 그 윤리적 함의는 역사적으로 생산되고 지역적으로 협상된다는 것입니다. 일곱 국가 사례에 걸쳐 교수자는 AI 사용의 도덕적 관리자로 자리매김되면서 구조적, 기관적, 인식론적 지원을 결하고 있으며, 이 틀은 [[ai-literacy|AI 리터러시]]를 기술적 기술을 넘어 감시 자본주의와 환경 피해에 대한 저항을 포함한 비판적, 정치적, 생태학적 주체성으로 확장합니다.
+- **상황적 AI 윤리.** [[raffaghelli-situated-ai-ethics-2026|Raffaghelli 외(2026)]]는 Bronfenbrenner의 생태학적 [[learning-environments-as-systems|체계 이론]]을 문화-역사적 [[activity-theory-aied|활동 이론]]과 융합하여, AI를 중립적이지 않은 사회기술적 집합체로 틀짓습니다. 그 윤리적 함의는 역사적으로 생산되고 지역적으로 협상된다는 것입니다. 일곱 국가 사례에 걸쳐 교수자는 AI 사용의 도덕적 관리자로 자리매김되면서 구조적, 기관적, 인식론적 지원을 결하고 있으며, 이 틀은 [[ai-literacy|AI 리터러시]]를 기술적 기술을 넘어 감시 자본주의와 환경 피해에 대한 저항을 포함한 비판적, 정치적, 생태학적 주체성으로 확장합니다.
 - **상황적 실천으로의 전환.** [[ai-ethics-bibliometric-2026|282편의 논문에 대한 서지측정 분석]]은 2021년 이후 AI 윤리 담화가 점점 윤리를 전문적 판단, 신뢰, [[human-ai-collaboration|인간-AI 협업]], 해석적 실천을 중심에 두고 틀짓하며, 기술적 준수만이 아니라 교육을 개념적으로 중요한 맥락으로 다룬다는 것을 보여 줍니다.
 - **파트너십 윤리.** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette 외(2026)]]는 환경 윤리학자 Carolyn Merchant에 기대어 상호 의존, 다양성 존중, 포용성, 책임성, 장기적 지속가능성이라는 파트너십 윤리를 대화 기반 대안으로 제안하고, 참가자의 31%가 윤리를 스스로 제기한 스웨덴 설문 및 포커스 그룹 자료를 보고합니다.
 - **책임에 관한 문화-역사적 설명.** 이 재규정은 윤리를 [[learning-theories|학습 이론]]과 [[teacher-ai-competency|교수자의 AI 역량]]에 연결합니다. 책임 있는 AI 사용은 점검표에 대한 개인의 준수가 아니라 맥락에 민감하고 집단적이며 변혁적인 주체성으로 다루어집니다. 대학 교사 454명에 대한 조사가 그 틀짓기를 뒷받침합니다. AI-윤리 지식이 기술적 AI 지식에서 통합적 교수 역량으로 가는 경로를 매개했으며(β = 0.186), 그것을 교수법적·내용 지식을 통해 계속 전달했습니다([[ethically-mediated-ai-tpack-china-2026|Chen 외(2026)]]).

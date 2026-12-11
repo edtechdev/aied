@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "教育技術の開発者"
 created: "2026-10-10T22:46:30-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 **証拠の基盤は、見た目よりも弱い。** [[oneill-presumed-effective-meta-analysis-2026|O'Neill の監査]]は、AI が教育を改善すると主張する 14 のメタ分析を監査し、どれもその主張を正当化していないことを見出しました。2 つを除くすべてが処置を道具として定義し、精査された 59 の一次研究の 61% に妥当性の問題があり、報告されたどこでも異質性は高く、モデレータ分析は検出力が不足し、出版バイアスは決して妥当には評価されませんでした。取り下げられた[[meta-analysis-systematic-review|メタ分析]]が、標本化された後続論文の 60% によってなお権威あるものとして引用されていました。開発者にとって、「AI は学習を改善する」は製品カテゴリの主張であり、設計への入力ではありません。
 
 **正確さだけでなく、不確実性と完全なコストを報告せよ。** [[stanbkt-bayesian-knowledge-tracing|StanBKT]]にとって、ベイズ的推論は予測では何も買いませんが、どの効果が信用に値するかと言えるようになることではすべてを買います。[[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen et al. (2026)]]は、検索のアブレーション、量子化を意識した[[llm-training-and-fine-tuning|微調整]]、VRAM、クエリごとのエネルギー、そして検索されたオープンな資源に対して測定された[[hallucination-risk|幻覚]]を報告します——そのシステムは検証済みの個別指導ではないという著者自身の注意書きと共に。それがデプロイメントの主張を検証可能にする[[ai-ed-evaluation|評価]]の規律です。
+
+**見出しの平均は、モデルが悪化した段階を隠しうる。** GRACE は既存のグラフ型[[cognitive-diagnosis|認知診断]]のバックボーンを継続更新で包みます。各 128 次元のノード埋め込みを、段階固有の半分と段階汎用の半分に分割するため、新しい学生や演習が加わってもパラメータ数とエンティティごとの[[learning-analytics|ラーニングアナリティクス]]の保存量は一定に保たれます。多くのデータセットとバックボーンの組で素朴な微調整を上回りました（ASSIST-17 では AUC 0.7108 対 0.7046）。しかし、ほとんどの設定で完全な再学習がランキング品質では依然として勝り、符号付きの平均忘却はどこでも負でした——ASSIST-17 では GRACE は微調整よりも過去段階の正確さを多く失っています（AF-ACC −0.2093 対 −0.1654）。段階ごとの指標を出荷してください（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu ら（2026）]]）。
 
 ## 教師と学習者との共同設計
 

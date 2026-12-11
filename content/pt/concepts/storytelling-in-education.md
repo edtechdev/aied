@@ -1,7 +1,7 @@
 ---
 title: "Narrativa na educação"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T20:31:00-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -9,7 +9,7 @@ discipline: [language learning]
 level: [k 12]
 confidence: high
 translation_of: concepts/storytelling-in-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T07:23:40-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,7 @@ A narrativa se fundamenta nas [[learning-theories|teorias da aprendizagem]] de [
 - **Narrativa digital como contrapeso à IA:** à medida que a [[generative-ai|IA generativa]] avança, a narrativa digital é ressignificada como veículo das capacidades emocionais, culturais e narrativas que faltam à IA. Em um modelo de [[project-based-learning|aprendizagem baseada em projetos]] para educação em arte e [[design-education|design]], estudantes traduziram patrimônio cultural local em narrativas [[multimodal|multimodais]] ao longo de 92 obras de narrativa digital, demonstrando como a narrativa sustenta a criatividade humana na era da IA.
 
 - **A narrativa gerada é fácil de produzir e difícil de manter coerente.** Com 22 estudantes de STEM, a ficção interativa gerada por IA foi bem avaliada em clareza narrativa (M = 4,11) e extensão (M = 4,14), mas o engajamento ficou no ponto neutro (M = 3,08) e a coerência do conteúdo da história foi a mais fraca (M = 2,92) ([[ai-generated-interactive-fiction-education-2026|Rogosch and Schrader, 2026]]). A cocriação herda essa fraqueza na camada em que a história deveria fazer seu trabalho.
+- **O custo da cocriação recai sobre a estrutura, não sobre a autoria.** Ao longo de duas oficinas de quatro dias, 19 crianças de 8 a 14 anos escreveram com um botão de sugestão (10) ou com prompts fixos (9). O grupo da sugestão modificou 73% do que aceitou, aceitou detalhes de cenário em 78% das vezes e reviravoltas de enredo em apenas 48%, e relatou [[agency|autoria]] de 72,00 contra 75,56. Suas histórias, ainda assim, pontuaram 55,00 em narratividade contra 70,22, uma diferença descritiva numa comparação de coortes. A autoria no nível da frase sobreviveu; a estrutura que carrega uma história, não ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).
 
 - **A história é o quadro avaliativo, e não apenas o destino da saída.** Em uma pré-escola turca, 22 crianças construíram livros ilustrados com um professor que escreveu todos os prompts de imagem. Seus julgamentos sobre as imagens geradas diziam respeito ao encaixe na história — qual de quatro candidatas a turma manteria, se um objeto extra "como um piloto" pertencia à cena, se uma imagem era feia porque faltava uma flor pedida —, ao lado de julgamentos de plausibilidade como "uma borboleta de óculos não pode existir" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). A narrativa deu à turma uma razão para inspecionar as saídas característica por característica, e foi isso que tornou visível o raciocínio delas sobre a ferramenta.
 

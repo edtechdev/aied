@@ -1,7 +1,7 @@
 ---
 title: "Metáforas e analogias"
 created: "2026-11-08T16:31:00-05:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T20:07:28-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/metaphors-and-analogies
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ Os estudantes mostram uma variedade semelhante. [[genai-professionalization-meta
 
 O achado transversal é que a metáfora é diagnóstica da expectativa. Um estudante que chama um LLM de oráculo não está simplesmente usando uma palavra colorida. O rótulo prediz o que o estudante fará quando o modelo estiver errado, e o que o estudante acreditará sobre verificação. Um docente que o chama de mecanismo de busca não está simplesmente sendo impreciso. O rótulo prediz o que ele pedirá aos estudantes que façam com ele. É por isso que programas de [[educational-development|desenvolvimento educacional]] podem usar a eliciação de metáforas antes de uma reforma de política ou de avaliação, e por que a [[engineering-education|educação em engenharia]] e a [[cs-education|educação em computação]] precisam de conversas [[discipline-specific-aied|específicas por disciplina]], em vez de uma definição única para toda a instituição.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] levou a metáfora do assistente para o plano de ensino: 72 graduandos contrataram um assistente nomeado, escreveram sua descrição de cargo e seu escopo de trabalho. O enquadramento mudou a pergunta que os estudantes faziam, de se o uso de IA era permitido para se uma tarefa caía dentro do trabalho que eles tinham definido. A lista de escopo de todos os estudantes excluiu copiar-e-colar não declarado e trabalhos completos, enquanto 81% contrataram o assistente para questões de prática e revisão de texto.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] levou a metáfora do assistente para o plano de ensino: 72 [[undergraduate-education|graduandos]] contrataram um assistente nomeado, escreveram sua descrição de cargo e seu escopo de trabalho. O enquadramento mudou a pergunta que os estudantes faziam, de se o uso de IA era permitido para se uma tarefa caía dentro do trabalho que eles tinham definido. A lista de escopo de todos os estudantes excluiu copiar-e-colar não declarado e trabalhos completos, enquanto 81% contrataram o assistente para questões de prática e revisão de texto.
 
 Uma vertente [[philosophy-of-ai-in-education|filosófica]] empurra a metáfora em outra direção: [[daoism-ai-education-philosophy-2026|Xie (2026)]] propõe "Zhenren" como contraideal ao aprendiz administrado por algoritmos, tratando a imagem como um modo de argumentar sobre fins educacionais, e não de explicar um processo técnico.
 

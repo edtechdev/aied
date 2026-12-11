@@ -1,7 +1,7 @@
 ---
 title: AIEd 연구의 해석과 적용
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:05:53-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ connected_podcasts: [performance-illusion]
 - **자동화된 채점이 해결된 것으로 대해진다.** 인간 평가자와의 높은 합의는 신뢰성이지 질이 아닙니다. 한 채점 연구에서 인간 평가자들은 다중 평가자 합의와 약 r = 0.88로 합의했으므로, r = 0.85에 가까운 자동화 점수는 이미 그 과제 자신의 측정 상한에 있었습니다([[know-when-to-trust-ai-scoring-reliability-2026|Know When to Trust AI Scoring]]).
 - **참고문헌 목록이 무거운 짐을 진다.** 검증 가능하게 날조된 서지 정보를 담은 참고문헌 항목 30개가 [[cs-education|컴퓨팅 교육]] 논문 14편에 걸쳐 확인되었는데, 모두 2025년과 2026년의 것입니다([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). 한 주장이 인용에 기대고 있다면, 그 인용을 점검하십시오.
 - **여러분의 정책이 의존하는 행동을 아무도 측정하지 않는다.** 중복 제거된 기록 493개와 우선 연구 14편에 걸쳐, 어떤 연구도 검증이 성공했는지 *그리고* 학습자가 그것으로 무엇을 했는지를 산출물 질의 독립적 기준에 비추어 측정하지 않았습니다([[verification-quality-reliance-calibration-genai-2026|검증과 의존 보정]]). 강의 정책은 정확히 그 행동에 의존합니다.
+- **그 주장은 무엇이 효과가 있는지가 아니라 주의가 어디에 쏠리는지에 관한 것입니다.** [[language-learning|언어 학습]]이 교육에서 AI의 가장 빠르게 성장하는 영역이라는 발견은 한 색인의 초록 5,821편(영어만, 2016–2025)을 열 개 주제로 분류한 주제 모형에서 나옵니다. 각 항목과 라벨이 어떻게 부여되었는지를 물으십시오. 주제의 크기는 그 주제의 어휘를 쓰는 초록을 세기 때문입니다. 각 초록이 최고 확률 주제로 배정되는 구조에서는 비중의 하락이 작업량의 감소가 아니라 재분류를 뜻할 수 있으므로, 그 추세선은 학습이 아니라 글쓰기를 서술합니다([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## 도구를 만들거나 살 때
 

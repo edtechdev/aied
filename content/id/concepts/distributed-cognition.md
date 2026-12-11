@@ -7,9 +7,9 @@ pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacogn
 confidence: high
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 translation_of: "concepts/distributed-cognition"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -68,7 +68,7 @@ Kognisi terdistribusi berdampingan dengan tradisi teoretis tetangganya, yang sal
 
 Kognisi terdistribusi menyediakan lensa desain sekaligus lensa evaluasi. Untuk desain, ia menanyakan bagaimana membagi kerja kognitif antara pembelajar dan AI untuk mempertahankan (bukan mengikis) agensi pembelajar manusia, [[metacognition|metakognisi]], dan regulasi diri. Untuk evaluasi, ia membingkai ulang metrik keberhasilan: alih-alih hanya bertanya "apakah kinerja meningkat?", DCog menanyakan apakah distribusi kognisi mendukung pembelajaran yang tahan lama, agensi epistemik, dan keadilan pendidikan. Perspektif itu terhubung dengan [[ai-ed-evaluation|evaluasi AI dalam pendidikan]] dan [[learning-theories|teori pembelajaran]].
 
-Fowlin et al. (2026) mengoperasionalkan pembagian itu sebagai urutan dua fase: bangun kompetensi inti tanpa AI terlebih dahulu, lalu perkenalkan AI sebagai mitra kognitif yang sarannya dievaluasi secara kritis oleh siswa, untuk mencegah penurunan keterampilan yang terkait otomasi ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
+Fowlin et al. (2026) mengoperasionalkan pembagian itu sebagai urutan dua fase: bangun kompetensi inti tanpa AI terlebih dahulu, lalu perkenalkan AI sebagai mitra kognitif yang sarannya dievaluasi secara kritis oleh siswa, untuk mencegah [[deskilling|penurunan keterampilan]] yang terkait otomasi ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Penguasaan terinternalisasi vs. terdistribusi.** Kerangka Cognitive Commons ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) membedakan Penguasaan Terinternalisasi (pengetahuan domain yang mendalam dalam pikiran individu) dari Penguasaan Terdistribusi (mengorkestrasi sistem manusia-AI) dan berargumen bahwa yang terakhir bergantung pada yang pertama melalui "Validation Tether": pengawasan efektif atas sistem terdistribusi/AI mengandaikan keahlian terinternalisasi yang mungkin justru dirusak sistem-sistem itu. Ini mempertajam pertanyaan desain DCog, yaitu distribusi kognisi tidak boleh mengorbankan keahlian yang memvalidasinya.
 

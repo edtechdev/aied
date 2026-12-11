@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: סימולציה
 created: "2026-10-12T19:50:00-04:00"
-updated: "2026-11-29T15:45:03-05:00"
+updated: "2026-12-10T19:26:30-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -53,6 +53,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ### בינה מלאכותית וסימולציה
 
 - **סביבות מונעות-בינה מלאכותית:** סימולציות מסתגלות מתאימות קושי ותרחישים למצב הלומד, ומקושרות ל[[adaptive-learning|למידה מסתגלת]] ולאימון מבוסס-[[reinforcement-learning|למידת חיזוק]].
+- **מטופלים וירטואליים כהכנה לרישוי:** הוספת פלטפורמת מטופלים וירטואליים מבוססת בינה מלאכותית לקורס גרמנית של 600 שעות בסיעוד צמצמה את כישלונות הניסיון הראשון בבחינת B2 מ-66.7% ל-25.0% (n = 25), כאשר הרווח התרכז בדיבור פעיל ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich et al. (2026)]]).
 
 - **ה[[virtual-and-augmented-reality|סביבה הווירטואלית]] ושכבת הבינה המלאכותית הן תוספות נפרדות.** ביחידת חוק אוהם בת שלושה שבועות בכיתה ט׳, ההישג המתוקנן היה 23.45 מתוך 30 עם מעבדה וירטואלית נתמכת-בינה מלאכותית, 20.51 עם אותה מעבדה ללא בינה מלאכותית ו-16.57 במעבדה פיזית ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li and Ahmad (2026)]]). כיתות שלמות שובצו עם מורה שונה בכל אחת, ולכן זה מתאר שלושה הסדרי כיתה, ולא את הסוכן לבדו. מודול מעבדה לוירולוגיה מציג את בעיית הייחוס ההפוכה: כיתתו עברה תרגול וירטואלי בתדירות רבה יותר, אך הסימולציה הגיעה עם גרף קורס, עוזר מעוגן וניתוב מסתגל, ולכן לא ניתן לבדל את תרומתה ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 
@@ -87,7 +88,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **דיגיט-טווין הוא סימולציה עם חשבון חומרה, והחשבון קובע מי יכול להשתתף.** סקירה [[meta-analysis-systematic-review|שיטתית]] של 11 מחקרים על דיגיט-טווינים ב[[engineering-education|הנדסה]] וב[[higher-ed|השכלה גבוהה]] STEM מצאה שכל יישום סיפק אב-טיפוס עובד עם סנכרון בזמן אמיתי, אך רק שלושה דיווחו על [[learning-gains|תשואות למידה]] מובהקות סטטיסטית. מתקנים פיזיים הגבילו את הגישה ל-1–3 סטודנטים במקביל בחמישה מחקרים, וחוסר אינטראקציה חברתית היה האתגר הפדגוגי המצוטט ביותר, בשישה ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al. (2026)]]).
 - **סימולציה מבוססת-סוכנים יכולה למדל תיאוריית [[metacognition|מטאקוגניציה]] כמערכת ניתנת-לבדיקה.** מסגרת מבוססת-סוכנים בהשראת דיגיט-טווין, המשלבת את מודל AMERT בן חמש הרמות עם סימולציית NetLogo, אפשרה לחוקרים לגוון ארכיטיפים של לומדים ותנאי משימה ולהתבונן במסלולי מטאקוגניציה, אם כי המחברים מדגישים שהפלט הוא יצירת השערות ולא ראיה על לומדים אמיתיים ([[agent-based-digital-twin-metacognition-2026|Guo, 2026]]). הסימולציה הופכת למעבדה וירטואלית לתיאוריה שאחרת קשה להתבונן בה.
 
-- **רווחי החשיבה נמדדו בתוך מקרים כתובי-תסריט.** סקירת היקף של שלושים מחקרים על סימולציה קלינית מבוססת בינה מלאכותית ב[[medical-education|השכלה רפואית]] לתואר ראשון מצאה שעשרים-ושלושה מהם (76.7%) נבנו על מטופלים וירטואליים מבוססי-טקסט או צ'אטבוטים, והמקרים היו בעיקרם מוגבלים, עם מרכיבי נתונים נבחרים-מראש ושונות מוגבלת ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). ולכן רווחי החשיבה הקלינית המדווחים מתארים ביצוע בתוך תרחיש קורטי, לא ניהול של מקרה בלתי-מוגדר. התרומה העמידה יותר של הסקירה היא ראיית תהליך: יומנים ותמלילים מתויכי-זמן חשפו איסוף נתונים צר, השערות שלא תוקנו ותחושת יתר ביטחון מאחורי ביצוע אבחנתי חלש, שבחינה בכתב אינה יכולה לראות.
+- **רווחי החשיבה נמדדו בתוך מקרים כתובי-תסריט.** סקירת היקף של שלושים מחקרים על סימולציה קלינית מבוססת בינה מלאכותית ב[[medical-education|השכלה רפואית]] [[undergraduate-education|לתואר ראשון]] מצאה שעשרים-ושלושה מהם (76.7%) נבנו על מטופלים וירטואליים מבוססי-טקסט או צ'אטבוטים, והמקרים היו בעיקרם מוגבלים, עם מרכיבי נתונים נבחרים-מראש ושונות מוגבלת ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). ולכן רווחי החשיבה הקלינית המדווחים מתארים ביצוע בתוך תרחיש קורטי, לא ניהול של מקרה בלתי-מוגדר. התרומה העמידה יותר של הסקירה היא ראיית תהליך: יומנים ותמלילים מתויכי-זמן חשפו איסוף נתונים צר, השערות שלא תוקנו ותחושת יתר ביטחון מאחורי ביצוע אבחנתי חלש, שבחינה בכתב אינה יכולה לראות.
 
 - **תכנית הלימודים היא היחידה שקובעת את ערכה של סימולציה.** מודל הגשר הקוריקולרי טוען שהתשואה על סימולציה תלויה באופן שבו חוויות מסודרות לאורך תכנית — שימוש חוזר בהקשר, שונות בדרישות החשיבה, וראיה שמזינה התקדמות — ולא בנאמנות הפלטפורמה ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]]).
 
@@ -98,6 +99,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 סימולציה מתחברת ל[[active-learning|למידה פעילה]], ל[[adaptive-learning|למידה מסתגלת]] ול[[pedagogical-agent|סוכן פדגוגי]]. היא מנגנון ללמידה חווייתית ו[[constructivist|קונסטרוקטיביסטית]] ומקודדת על ידי היכולת של בינה מלאכותית לייצר סביבות תרגול מסתגלות ומציאותיות.
 
 סימולציית למידה כוללת כעת מטופלים, סטודנטים ושותפי משחק-תפקידים סינתטיים, ו[[ai-avatars-and-synthetic-instructors|אווטארים של בינה מלאכותית ומדריכים סינתטיים]] טוען ששאלות ההסכמה, הגילוי והנאמנות-לאדם שלהם אינן זהות לנאמנות של ציוד או תרחיש.
+
+## היכן סימולציה מפסיקה להיות המילה הנכונה
+
+שלושה דברים נקראים סימולציה בספרות הזו, והם מלמדים כישורים שונים. **מעבדה וירטואלית** מדמה את המכשור, כך שכל קריאה מחושבת וכל כשל מתוכנן; היא מודל של ניסוי. **מעבדה מרחוק** אינה מדמה דבר, משום שהציוד והמדידה אמיתיים ורק החדר חסר. **דיגיט-טווין** מחזיק עותק חישובי חי של מערכת פיזית לצדה, כך שסטודנט יכול להשוות מה המודל חזה עם מה שהמתקן עשה.
+
+ההבחנה חשובה למה שמחקר יכול לטעון. השוואה שקוראת למעבדה וירטואלית סימולציה ולמעבדה מרחוק עבודה-מעשית בוחנת שני דברים בבת אחת, ומחקרים מפורסמים עושים זאת באופן שגרתי. [[virtual-labs|מעבדות וירטואליות ומרחוק]] מכסה את ההסדרים ואת הראיות עליהם; סימולציה מכסה את המודל שמחליף את העולם.
 
 ## מה שלא ניתן להאציל
 

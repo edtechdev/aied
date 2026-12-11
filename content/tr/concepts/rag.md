@@ -1,7 +1,7 @@
 ---
 title: RAG (Alım Artırımlı Üretim)
 created: "2026-10-14T21:38:00-04:00"
-updated: "2026-11-29T14:49:21-05:00"
+updated: "2026-12-10T23:44:36-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 technology: [generative-ai, intelligent-tutoring, knowledge-graph, llm, llm-training-and-fine-tuning, edtech-platform]
@@ -9,7 +9,7 @@ ethics: [hallucination-risk, pedagogical-safety]
 confidence: high
 connected_resources: [gemini-notebook]
 translation_of: concepts/rag
-source_updated: "2026-11-29T14:21:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -55,8 +55,10 @@ Bu örüntünün yerel bir çeşidi [[physics-education|fizik öğretimi]] için
 - **Dayanak, kaynak incelemesi kadar iyidir:** 12 katılımcıdan yalnızca 1'i kasten uyuşmayan bir kaynak kartını fark etti; dolayısıyla bir köken (provenance) etiketi, alınan materyali doğrulamaya bir davet yerine bir otorite mührü gibi davranabilir ([[veriforge-narrative-drafting-scaffolding-2026|Sun ve ark. (2026)]]).
 - **Dayanak, geri bildirimin nasıl yargılandığını iyileştirmiştir; öğrencilerin onunla ne yaptığını değil.** Bir YZ inceleme aracına alım eklenmesi, iki [[graduate-education|lisansüstü]] yazma kohortunda algılanan kaliteyi (d = 0,45) ve faydalılığı (d = 0,67) artırmış; algılanan uygulanabilirlik ise kıpırdamamıştır (d = −0,06) ([[hughes-rag-ai-feedback-implementation-2026|Hughes ve ark. (2026)]]).
 - **Müfredat temelli özel ders desteği:** [[retrieval-augmented-tutoring-algorithm-kite|KITE]], yanıtları bilgilendirmek için ilgili müfredat materyallerini alarak kurs içeriğiyle uyumu sağlar.
+
+- **Doğru bir yanıt kapsam dışı olabilir.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu ve Lee, 2026]], *yanıt dağılımı* adını verir: sorgu anında kapsanan müfredatın ötesindeki yapılar, olgusal doğruluk ne olursa olsun. 106 programlama öğrencisiyle randomize bir denemede, müfredata dayalı bir yapılandırma sunduğu kapsam dışı yapıları %38’den %7’ye indirdi; uzman değerlendirmeli doğruluk en az, müfredat uyumu ise en çok hareket etti.
 - **Kurs bilgi grafiği üzerinde alım:** belge indeksi alımının, örneğin [[retrieval-augmented-tutoring-algorithm-kite|KITE]]’ın, ötesinde alım bir kurs [[knowledge-graph|bilgi grafiği]] üzerinde de çalışabilir: bir virologi laboratuvar modülünde asistan yalnızca o grafikten yanıt vermiş ve asistan, uyarlamalı yönlendirme ile simülasyonla öğretilen sınıf, değişmeden kalan bir sınıftan daha iyi sonuç almıştır ([[ai-multifactorial-virology-lab-teaching-2026|Liu ve ark., 2026]]).
-- **Kurumsal kontrol için yerinde (on-premises) kurulum:** CourseChat, lisans düzeyi [[business-education|işletme eğitimi]] için çok kurslu bir RAG özel ders asistanını yerel bir vektör veri tabanı ve Ollama ile sunulan 8B bir modelle yerel uç sunucularda çalıştırır; kurs materyallerini ve öğrenci diyaloğunu yerleşke altyapısında tutar; daha büyük adaylar bir gecikme eşiğini geçemediğinde model seçimi, donanım ile sunumun ortak bir kararı haline geldi ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
+- **Kurumsal kontrol için yerinde (on-premises) kurulum:** CourseChat, [[undergraduate-education|lisans]] düzeyi [[business-education|işletme eğitimi]] için çok kurslu bir RAG özel ders asistanını yerel bir vektör veri tabanı ve Ollama ile sunulan 8B bir modelle yerel uç sunucularda çalıştırır; kurs materyallerini ve öğrenci diyaloğunu yerleşke altyapısında tutar; daha büyük adaylar bir gecikme eşiğini geçemediğinde model seçimi, donanım ile sunumun ortak bir kararı haline geldi ([[on-premises-rag-tutoring-business-education-2026|CourseChat]]).
 - **Ders kitabı ve materyal indeksleme:** [[book-level-synthetic-textbook-organization|Sentetik ders kitabı örgütlenmesi]], eğitim içeriğini alım için indeksler. [[structrag-diagram-reasoning-ai-tutoring|StructRAG]], alımı yapılandırılmış diyagramlara genişletir.
 - **Eğitim hattı bütünleşimi:** [[llm-training-and-fine-tuning|Pedagojik LLM eğitimi]], özel ders asistanı eğitimini eğitimdeki en iyi uygulamalara dayandırmak için RAG kullanır.
 - **Kursa özgü [[student-support-and-success|akademik destek]]:** [[course-specific-rag-help-seeking-higher-ed-2026|Beacon]], öğretim üyesine yaklaşmaktan çekinen öğrencilere hizmet etmek için tek bir programlama modülünün onaylanmış öğretim materyallerinden alım yapar; değerlendiren 15 öğrenciden %89'u yanıtlarını kurs materyalleriyle yüksek düzeyde uyumlu buldu; tasarım noktası, dayanmanın genel amaçlı [[llm|YZ’ler (LLM)]] ile modül düzeyi beklentiler arasındaki uyuşmazlığa kurumsal bir yanıt olmasıdır.
@@ -69,6 +71,8 @@ Bu örüntünün yerel bir çeşidi [[physics-education|fizik öğretimi]] için
 [[henriksen-rucai-local-first-teaching-assistant-2026|Henriksen (2026)]], [[teacher-role|öğretmenin]] seçtiği bir külliyatı ve istek metnini öğrenci örneklerine donduran yerel öncelikli (local-first) bir ders RAG'i tanımlar; böylece yayımlanmış bağlamlar sabit kalırken öğretmen canlı ders üzerinde çalışmayı sürdürür.
 
 Alım, yanıtın alıntılandığı değil adım adım gerekçelendirildiği alanlara da hizmet eder: [[algorag-rag-theoretical-cs-education-2026|AlgoRAG]], küratörlü kuramsal bilgisayar bilimi soruları üzerinden alım yapar ve kilit bir cümlenin eşleşip eşleşmediğine değil, akıl yürütme adımlarının görünüp görünmediğine göre puanlanır.
+
+**İncelenen hiçbir sistem alımı, özerkliği ve belleği birleştirmiyor.** 2024 ile 2026 arasında yayımlanan on beş çalışmanın bir sentezi, altısında hiç alım olmadığını, yalnızca üçünün ajanik bir öğeyi alımla eşleştirdiğini ve hiçbirinin kendi eylemlerinin sonucundan güncellenen bir öğrenen profili eklemediğini buldu ([[sahithi-agentic-rag-personalized-learning-2026|Sahithi, 2026]]). Makale bir koşu bildirmek yerine dört parçalı mimariyi ve bir değerlendirme protokolünü önerir. Bir sonuç değil tarama olarak okunduğunda, kişiselleştirme sistemlerinin genellikle nerede durduğunu işaretler: yanıtı dayanaklandırmak ve sonra öğrenenin onunla ne yaptığını hatırlamak.
 
 ## RAG’ın ince ayardan farkı
 

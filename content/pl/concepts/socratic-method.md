@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, scaffolding, intelligent-tutoring, learning-analytics, stem-education, student-modeling, student-experience, agentic-ai, metacognition, knowledge-tracing, adaptive-learning, generative-ai, cognitive-offloading, self-regulated-learning, formative-assessment, ai-literacy, agency, critical-thinking, pedagogy, productive-failure]
 connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-standardized-patient-scaffolding-medical-2026, hashmi-socratic-physics-chatbot-2025, ai-agents-constructive-conflict-design-education-2026, syal-multimodal-dialogue-stem-2026, retrieval-augmented-tutoring-algorithm-kite, genai-performance-vs-learning, embodied-inquiry-ai-facilitator-physics-2026, prober-ai-inquiry-writing, generative-ai-guardrails-harm-learning, stanford-evidence-base-ai-k12-2026, puech-pedagogical-steering-llm-productive-failure-2025, wang-safety-gap-productive-struggle-2026, rhaimi-productivemath-2025, lukesova-clue-before-correction-2026, socratic-nuclear-ai-learning, lftutor-logical-fallacy-education-2026, guardrails-ai-teaching-assistants-programming-2026, genai-socratic-tutor-biology-argumentation-2026, etq-ai-conversational-teacher-training-2026, socratic-probing-agent-physics-cave-detection-2026, jackson-ai-chatbots-learning-assistants-cs-2026, mikaelyan-socratic-challenger-2026]
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-02T01:55:20-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -55,6 +55,8 @@ W przeciwieństwie do korepetytorów SI opartych na nauczaniu bezpośrednim, kt�
 Podejście sokratejskie wprost ucieleśnia zasadę z [[llm-training-and-fine-tuning|EduQwen]]: **nagradzaj „prowadzenie" ponad „odpowiadanie".** Jednak kalibracja sokratejska w czasie rzeczywistym jest trudniejsza niż pedagogika z papieru: EduQwen optymalizuje poprawne prowadzenie na [[benchmark|teście porównawczym]] z wyborem wielokrotnym, podczas gdy działający korepetytor sokratejski musi zdecydować, *kiedy* prowadzić, *kiedy* podpowiadać i *kiedy* odpowiedzieć — na podstawie sygnałów od studenta w czasie rzeczywistym. [[affective-tutoring|Stan afektywny]] jest krytycznym moderatorem: sfrustrowany student może potrzebować krótkiej bezpośredniej odpowiedzi, zanim wróci do trybu sokratejskiego. Surowszy wariant całkowicie usuwa nauczanie: agent do fizyki wprowadzającej, który tylko sonduje, prosi studentów o obronę poprawnej prognozy wobec jednej zmienionej zmiennej (detekcja jaskini) i utrzymuje komunikat po poprawnej odpowiedzi nieodróżnialny od komunikatu po błędnej ([[socratic-probing-agent-physics-cave-detection-2026|Cho (2026)]]).
 
 Projekt podpowiedzi ma udokumentowaną postać w innej dziedzinie. W zadaniu rewizji tekstu w języku obcym z 58 studentami na poziomach CEFR A1–B1 projekt dawał naprowadzające wskazówki i wymagał od uczących się wywnioskowania poprawki, zamiast jej otrzymania ([[lukesova-clue-before-correction-2026|Lukešová i Jennings, 2026]]). Zmniejszone obciążenie poznawcze i spersonalizowane ścieżki rewizji zgłaszano głównie u uczących się, którzy mieli już dość wiedzy uprzedniej, by działać na wskazówkę, a głębokość informacji zwrotnej zmieniała się wraz z tym, jak dobrze student podpowiadał. Wstrzymanie poprawki ma więc próg biegłości — i to jest problem kalibracji w postaci, którą badanie może zmierzyć.
+
+Warstwę dialogową można ograniczyć tak, by odwoływała się do dowodów, zamiast twierdzić: gdy ETQ-AI zaprasza nauczycieli do spierania się z pozycją zawierającą błędne przekonanie, sprzeciw jest zamierzoną reakcją i to utrzymanie sporu się liczy ([[etq-ai-conversational-teacher-training-2026|Miranda i Calvani, 2026]]).
 
 ## Dowody skuteczności
 
@@ -91,7 +93,7 @@ W treningu rozmowy [[medical-education|klinicznej]] [[ai-standardized-patient-sc
 
 Wierność nie jest gwarantowana przez konfigurację: celowo skonfigurowany facylitator ISLE przywrócił odwróconą przez studentów kolejność „najpierw test, potem prognoza", ale przyciśnięty, by „po prostu powiedzieć", który odważnik waży więcej, podał wartości mas, których nikt nie zmierzył — przekraczając granicę między pytaniem a fabrykowaniem danych ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino i Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan i in. (2026)]] zmapowali ośmioetapowy sokratejski przebieg pracy z generatywną SI na jednym kursie licencjackim i stwierdzili, że 22 z 45 refleksji zawierały wyraźny język metapoznawczy, a oceny etapów były wysokie; nie zmierzono żadnego efektu uczenia się.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan i in. (2026)]] zmapowali ośmioetapowy sokratejski przebieg pracy z generatywną SI na jednym kursie [[undergraduate-education|licencjackim]] i stwierdzili, że 22 z 45 refleksji zawierały wyraźny język metapoznawczy, a oceny etapów były wysokie; nie zmierzono żadnego efektu uczenia się.
 
 ## Dowody z badań
 

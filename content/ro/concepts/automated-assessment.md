@@ -1,9 +1,9 @@
 ---
 title: Evaluare automatizată
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/automated-assessment"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
@@ -78,6 +78,7 @@ Modul propriu de raționament al unui model este o a doua pârghie de configurar
 - **Concordanța pe dimensiuni arată unde un evaluator nu poate detecta schimbarea:** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0 (Hasan et al., 2026)]] a validat un judecător LLM față de consensul tuturor surselor umane de evaluare — pacienți standardizați și evaluatori terți — pe o rubrică de comunicare clinică cu trei dimensiuni, atingând Pearson 0.759 și ICC(A,1) 0.746 doar din transcrieri, în interiorul intervalului evaluatorilor umani individuali, nu în afara lui. Cea mai slabă dimensiune a fost „Fii explicit” (corelații de 0.414–0.598 între judecătorii candidați), și a fost totodată singura dimensiune ale cărei scoruri nu s-au mișcat măsurabil între cele două întâlniri (Δ = 0.014, p = 0.1204) — astfel încât concordanța pe dimensiuni poate indica dinainte pe ce dimensiuni un evaluator automatizat nu poate arăta îmbunătățiri.
 
 - **Notarea doar din transcriere poate și ea eșua.** Față de concordanța pe transcrieri raportată mai sus, [[mo-ai-standardized-patient-agreement-anesthesiology-2026|Mo et al. (2026)]] au găsit opusul: un LLM a notat vizitele preoperatorii ale 28 de rezidenți la anestezie doar din transcrieri și a fost de acord cu experții la o corelație intraclasă de 0.36 pentru PGY-1 și −0.46 pentru PGY-3, cu limite largi de concordanță.
+- **Erorile de extragere și cele de notare trebuie contabilizate separat.** Trei modele multimodale au notat direct 48 de scripturi de programare scrise de mână și au fost de acord bine cu instructorul. Un pipeline în două etape care a extras mai întâi scrisul de mână ca text a fost de acord doar moderat: 13 la sută dintre răspunsuri erau goale sau atribuite sub-întrebării greșite după extragere, iar excluderea acestor eșecuri a ridicat acordul său absolut de la 0,56 la 0,92 ([[chowdhury-rubric-grading-handwritten-programming-2026|Chowdhury et al., 2026]]). Lecția practică este că o singură cifră de acuratețe a notării ascunde care etapă a eșuat, iar dezacordul dintre pipeline-uri independente poate direcționa scripturile afectate către un om.
 ### Evaluarea conștientă de încredere
 
 Un obiectiv central de proiectare în evaluarea automatizată este **conștientizarea încrederii**: sisteme de evaluare cu IA care raportează incertitudinea calibrată alături de scoruri, în loc să emită o singură predicție necalificată. Un evaluator conștient de încredere nu produce doar o notă sau o clasificare, ci semnalează și cât de sigur este, astfel încât cazurile cu încredere scăzută să poată fi semnalate pentru revizuire umană, iar utilizatorii să își poată calibra [[trust|încrederea]] în sistem. Acest lucru este central pentru evaluarea automatizată responsabilă și se leagă strâns de [[psychometrically-aware-ai|IA conștientă psihometric]] și de [[trust-calibration|calibrarea încrederii]].

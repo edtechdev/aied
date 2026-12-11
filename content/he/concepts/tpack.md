@@ -1,7 +1,7 @@
 ---
 title: ידע טכנולוגי-פדגוגי-תוכני (TPACK)
 created: "2026-10-12T19:10:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:01:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
 translation_of: concepts/tpack
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
-connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026]
+connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -107,9 +107,13 @@ TPACK היא המסגרת המארגנת את צדו של המורה בבסיס 
 **התיווך עובר בעיקר דרך קלות השימוש.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] בחן שישה מסלולים עקיפים מ[[ai-literacy|אוריינות AI]] ומ-TPACK ללמידה עמוקה בקרב 423 מורים טרום-שירותיים: TPACK דרך [[technology-acceptance-model|קלות שימוש נתפסת]] היה הגדול ביותר (0.212) ואוריינות AI דרך תועלתניות הקטן ביותר (0.033), כך שידע היִשום פעל דרך [[usability-research|שמישות]] ולא דרך תועלת.
 **המרכיבים אינם שוקלים באותה מידה במקרה של AI.** בקרב 988 מורים טרום-שירותיים, TCK (β = 0.67) ו-TPK (β = 0.41) חזו AI-TPACK משולב בעוד TK לבדו לא (β = −0.10, p = 0.066), ו-TPACK משולב חזה עמדה כלפי GenAI (β = 0.75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil et al., 2026]]).
 
+**דיכוי, לא תיווך פשוט.** בקרב 469 מורים טרום-שירותיים בסין, TPACK העלה את קלות השימוש הנתפסת (β = 0.44) בעוד שהמסלול המותנה שלו לתועלת נתפסת היה שלילי (β = −0.26) מול מתאם דו-משתני חיובי (r = 0.34) ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo et al. (2026)]]).
+
 **הוצאה לפועל, לא תיקון, תחת מגבלת משאבים.** מרצים באוניברסיטה בסומלילנד תיארו שימוש שעוצב על ידי תמיכה מוסדית, מדיניות חסרה ומנוי חודשי של 20 דולר שהם שילמו בעצמם — הקשר ש-TPACK מכיל מבלי לשנות את רכיביה ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **מסוגלות עצמית אינה כשירות.** מחקר מבוסס-עיצוב של אימון אוריינות GenAI ל-29 סטודנטים להוראה מצא שסדנה אחת העלתה מסוגלות עצמית בכשירות בינה מלאכותית אך לא כשירות פדגוגית או הערכה, כשתוכניות שיעור על פי רובריקת TPACK קיבלו את הציון הנמוך ביותר באפליקציה יצירתית של GenAI (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **TPACK מגדירה מה משתנה כשהתכנון נעשה בעזרת בינה מלאכותית.** שלושים וארבעה מורים טרום-שירותיים בבית ספר יסודי תכננו את אותו שיעור 5E באופן מסורתי ואחר כך עם בינה מלאכותית יוצרת בקורס משולב של מתודיקה במתמטיקה ובמדעים, ו-Cho (2026) קרא את ההרהורים שלהם דרך TPACK, מודל קבלת הטכנולוגיה ותורת הפעילות ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). המשתתפים תיארו מעבר ממוסר תוכן למנחה למידה, ובמקביל התעקשו שהשיפוט אם קשר בין-תחומי הוא אותנטי, או אם גרסה מובדלת מתאימה, נשאר שלהם — כשהמרכיבים הפדגוגי והתוכני קובעים מה שווה הפלט הטכנולוגי. המחקר מדווח חוויה, לא איכות תכנון.
 
 ## השלכות עיצוביות
 

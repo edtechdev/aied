@@ -9,9 +9,9 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-10T22:43:17-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -80,3 +80,5 @@ updated: "2026-12-01T20:51:42-05:00"
 - **"ข้อผิดพลาดเห็นได้ชัดเมื่อมันปรากฏ"** เอไอที่วินิจฉัยคณิตศาสตร์ที่เขียนด้วยมือสามารถ**กุคำพูดเชิงหลักฐานที่ไม่มีอยู่จริงพร้อมทั้งอ้างความมั่นใจ** ความล้มเหลวไม่ใช่คำตอบที่ดูน่าเชื่อถือแต่ผิด; มันคือการสนับสนุนที่ถูกประดิษฐ์ขึ้นและนำเสนอด้วยความแน่ใจ ซึ่งเป็นชนิดที่จับได้ยากที่สุดเพราะมันอ่านดูเหมือนหลักฐานที่ผู้อ่านรอบคอบต้องการพอดี
 - **"ผลลัพธ์ที่ไม่มีการอ้างอิงเป็นปัญหาการจัดรูปแบบ"** ในรายวิชาระดับบัณฑิตศึกษาที่แทนที่ตำราฉบับพาณิชย์ด้วยเอกสารอ่านที่เอไอสร้างขึ้น มีเพียง**ราว 0.80% ของหน้า 4,487 หน้าที่มีการบันทึกไว้ที่มีการอ้างอิงในเนื้อความตามแบบ APA** นั่นคือการขาดที่มาทั่วทั้งชุด ไม่ใช่การละเว้นเป็นครั้งคราว และมันหมายความว่าการตรวจสอบไม่มีจุดเริ่มต้น
 - **"การสร้างข้อมูลเท็จเป็นปัญหาเชิงการสร้างของแบบจำลองที่แบบจำลองใหม่แก้ได้"** ช่วงอัตราครอบคลุม 10-40% ข้าม 125 การศึกษา ซึ่งเป็นคุณสมบัติของภารกิจและการนำไปใช้พอ ๆ กับของแบบจำลอง การลดอัตราลงเป็นความก้าวหน้าจริงและไม่ได้เปลี่ยนความจริงที่ว่าผู้อ่านต้องสามารถตรวจสอบได้
+
+อัตราความผิดพลาดไม่ใช่ตัวเลขเดียว การทบทวนอย่างเป็นระบบของการศึกษาเชิงประจักษ์ 53 ชิ้นว่าด้วยเอไอเชิงสร้างสรรค์ในอุดมศึกษาโดย[[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva และคณะ]]รายงานอัตราการกุข้อมูลเฉพาะโดเมนระหว่าง 12 ถึง 28 เปอร์เซ็นต์ มีเพียง 16 เปอร์เซ็นต์ของเนื้อหาวิชาที่สร้างขึ้นที่ผ่านเกณฑ์คุณภาพของการทบทวน และความแม่นยำเกือบสมบูรณ์บนภารกิจแบบชุดปิดซึ่งพังทลายลงเมื่อข้อคำถามอยู่นอกการกระจายของการฝึก รูปแบบนี้สำคัญสำหรับผู้ที่ตั้งกฎการตรวจสอบ: แบบจำลองที่เชื่อถือได้กับคำถามที่คุณถามไปแล้วไม่ได้แปลว่าเชื่อถือได้กับคำถามที่คุณยังไม่ได้ถาม

@@ -8,9 +8,9 @@ assessment: [assessment]
 audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/pedagogical-partnerships"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Persinggungan kemitraan pedagogis dan AI adalah salah satu alur yang paling cepa
 - **Kaum muda sebagai perancang bersama sistem AI.** Pendekatan desain partisipatif melibatkan siswa yang secara historis termarjinalkan sebagai mitra dalam merancang sistem AI yang akan memengaruhi ruang kelas mereka, memunculkan nilai dan komitmen [[ethics|etis]] siswa ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **Realitas hidup siswa sebagai masukan desain.** Kerangka seperti pedagogi terjerat menerangi realitas kompleks dan "berantakan" yang dinavigasi siswa dengan AI, berargumen bahwa kebijakan dan panduan harus dirancang bersama siswa dengan mempertimbangkan pengalaman hidup mereka alih-alih diberlakukan dari atas ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
 
+- Batas sebuah kemitraan terletak pada di mana otoritas interpretatif berada, bukan pada seberapa banyak suara yang diakuinya. Dalam studi tentang AI generatif di satu universitas Inggris, dua duta mahasiswa terlatih membantu menetapkan tujuan dan menghasilkan kode terbuka pertama, itulah sebabnya batas penilaian muncul dalam istilah siswa sendiri; staf akademik senior kemudian menjalankan lintasan deduktif yang memetakan kode-kode itu ke [[self-determination-theory|teori penentuan diri]], dan lintasan itulah yang memutuskan temuan utamanya. Laporan itu tidak memberi angka kesepakatan antar-pengkode dan tidak memberi kasus negatif. Kemitraan menghasilkan kategori yang berakar pada pengalaman siswa sementara kerangka tetap di tangan staf, klaim yang lebih sempit daripada menutup celah suara ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 Alur-alur ini berbagi klaim inti: bahwa orang-orang yang akan hidup dengan [[ai-education|AI dalam pendidikan]] — para siswa — harus terlibat secara bermakna dalam membentuknya, atau alat, kebijakan, dan praktik yang dihasilkan berisiko tidak dapat dipercaya, tidak adil, atau tidak efektif.
 
 ## Hubungan dengan konsep terkait
@@ -85,7 +87,7 @@ Kemitraan pedagogis terkait dengan tetapi berbeda dari beberapa konsep tetangga:
 
 ## Tema penelitian utama
 
-- Apakah dan bagaimana kemitraan memperbaiki [[learning-gains|hasil belajar]], [[student-engagement|keterlibatan siswa]], [[motivation|motivasi]], dan rasa memiliki.
+- Apakah dan bagaimana kemitraan memperbaiki [[learning-gains|hasil belajar]], [[student-engagement|keterlibatan siswa]], [[motivation|motivasi]], dan [[belonging|rasa memiliki]].
 - Kondisi relasional — kepercayaan, keamanan psikologis, dialog, tanggung jawab bersama — yang diperlukan untuk mewujudkan dan mempertahankan kemitraan.
 - Bagaimana AI memungkinkan sekaligus menyulitkan kemitraan: ketika siswa merancang bersama alat dan kebijakan AI, dan ketika narasi defisit seputar AI mengancam kepercayaan yang menjadi landasan kemitraan.
 - Keadilan dalam kemitraan: siswa mana yang bisa berpartisipasi, suara siapa yang dipusatkan, dan bagaimana bentuk seluruh kelas versus selektif mendistribusikan manfaat.

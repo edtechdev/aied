@@ -10,9 +10,9 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-01T23:59:55-05:00"
+updated: "2026-12-10T23:32:39-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -44,7 +44,7 @@ updated: "2026-12-01T23:59:55-05:00"
 
 ## เพราะเหตุใดจิตวิทยาจึงครองวรรณกรรม
 
-มีเงื่อนไขสามประการที่อธิบายปริมาณดังกล่าว ภาควิชาจิตวิทยาดำเนินกลุ่มผู้เข้าร่วมวิจัย (participant pools) การรับนักศึกษาปริญญาตรีสองสามร้อยคนมาทำแบบสำรวจจึงแทบไม่มีต้นทุน วิทยาการด้านการเรียนรู้และการสอน (scholarship of teaching and learning) มีฐานมั่นคงในสาขานี้ ซึ่งเปิดทางให้อาจารย์ตีพิมพ์งานระดับรายวิชา ขณะที่แพทยศาสตร์และนิติศาสตร์ต้องผ่านช่องทางการรับรองหลักสูตรเป็นหลัก และโครงสร้างมโนทัศน์ที่สาขานี้ศึกษา — แรงจูงใจ ความเชื่อในความสามารถของตนเอง ข้อเสนอแนะ และ[[critical-thinking|การคิดอย่างมีวิจารณญาณ]] — คือโครงสร้างชุดเดียวกับที่วรรณกรรมเอไอต้องการวัด ซึ่งทำให้จิตวิทยาเป็นที่ธรรมชาติสำหรับการพัฒนาและตรวจสอบเครื่องมือวัด
+มีเงื่อนไขสามประการที่อธิบายปริมาณดังกล่าว ภาควิชาจิตวิทยาดำเนินกลุ่มผู้เข้าร่วมวิจัย (participant pools) การรับ[[undergraduate-education|นักศึกษาปริญญาตรี]]สองสามร้อยคนมาทำแบบสำรวจจึงแทบไม่มีต้นทุน วิทยาการด้านการเรียนรู้และการสอน (scholarship of teaching and learning) มีฐานมั่นคงในสาขานี้ ซึ่งเปิดทางให้อาจารย์ตีพิมพ์งานระดับรายวิชา ขณะที่แพทยศาสตร์และนิติศาสตร์ต้องผ่านช่องทางการรับรองหลักสูตรเป็นหลัก และโครงสร้างมโนทัศน์ที่สาขานี้ศึกษา — แรงจูงใจ ความเชื่อในความสามารถของตนเอง ข้อเสนอแนะ และ[[critical-thinking|การคิดอย่างมีวิจารณญาณ]] — คือโครงสร้างชุดเดียวกับที่วรรณกรรมเอไอต้องการวัด ซึ่งทำให้จิตวิทยาเป็นที่ธรรมชาติสำหรับการพัฒนาและตรวจสอบเครื่องมือวัด
 
 ผลลัพธ์คือวรรณกรรมที่สาขาวิชาเป็นฉากหลังมากกว่าจะเป็นหัวเรื่อง การสำรวจนักศึกษาปริญญาตรี 991 คนจากห้ามหาวิทยาลัย ซึ่ง 300 คนเป็นนักศึกษาเอกจิตวิทยา บอกคุณได้ว่านักศึกษาโดยทั่วไปใช้เอไออย่างไร แต่ไม่ได้บอกว่าปริญญาจิตวิทยาควรกำหนดให้มีรายวิชาสถิติที่ห้ามใช้เครื่องมือนี้หรือไม่ ทั้งสองคำถามล้วนน่าถาม และคำถามข้อหลังคือเหตุผลที่ความแตกต่างข้อนี้มีอยู่
 
@@ -65,6 +65,8 @@ updated: "2026-12-01T23:59:55-05:00"
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya และ Brown]] ใช้ GPT-4o เป็นลูกค้าจำลองสำหรับผู้ฝึกหัดงานให้คำปรึกษา บทสนทนาที่ถอดความเก้าฉบับกับการสนทนากลุ่มสี่คนเป็นหลักฐานที่บาง แต่รูปแบบที่พบก็เฉพาะเจาะจง: [[simulation|ตัวจำลอง]]ลดความวิตกกังวลเรื่องผลงานและสร้างความมั่นใจ ขณะที่ลูกค้ายอมตามง่ายเกินไป ไม่มีความละเอียดอ่อนทางอารมณ์ และคงความเป็นกลางทางวัฒนธรรม — ซึ่งตัดสิ่งที่การฝึกให้คำปรึกษามีอยู่เพื่อฝึกฝนออกไปพอดี นั่นคือพลวัตของแรงต้านและอัตลักษณ์
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] สร้างแบบจำลองจากนักศึกษาจิตวิทยาและผู้ฝึกหัดจิตบำบัด 286 คนข้ามหกโดเมน และพบชั้นแฝงสามถึงสี่ชั้นในทุกโดเมน ไม่มีผู้ฝึกหัดคนใดเป็น "ค่าเฉลี่ย": ความสงสัย ความวิตกกังวลเรื่องการเรียนรู้ ความวิตกกังวลเรื่องงาน และความกังวลเรื่องความเสี่ยงก่อตัวเป็นโปรไฟล์แยกจากกัน และโปรไฟล์เหล่านี้ต่างกันตามว่าเครื่องมือนั้นเป็นตัวช่วยให้ข้อเสนอแนะหรือเป็นตัวแนะนำการรักษา
+
+การศึกษาผู้ป่วยจำลองชิ้นที่สองย้ายจากความวิตกกังวลไปสู่การประเมิน [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez และ González-Martín (2026)]] ให้นักศึกษาชั้นปีสุดท้าย 21 คนสัมภาษณ์ผู้ป่วยที่จำลองด้วย LLM และให้คะแนนแบบคัดกรอง Columbia: ความมั่นใจเพิ่มขึ้น แต่ 38.1% จัดผู้ป่วยไว้ต่ำกว่าหมวดความเสี่ยงสูง และการเข้ารหัสบทสนทนาแบ่งข้อผิดพลาดระหว่างคำถามที่ไม่ได้ถามกับข้อมูลที่ผู้ป่วยเปิดเผยแล้วภายหลังถอนคำพูด
 
 ## สิ่งที่นักศึกษาจิตวิทยารู้ เชื่อ และทำ
 

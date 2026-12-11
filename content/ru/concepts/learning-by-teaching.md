@@ -1,6 +1,7 @@
 ---
 title: "Обучение через преподавание"
 created: "2026-10-13T20:45:00-04:00"
+updated: "2026-12-10T22:32:36-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -8,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -21,7 +22,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -80,6 +81,8 @@ connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teac
 ## Почему это важно в образовании с ИИ
 
 Обучение через преподавание — это конструктивная противоположность доминирующей модели «LLM как репетитор», опирающаяся на [[active-learning|активное обучение]]. Там, где репетитор даёт ответы (и рискует вызвать [[cognitive-offloading|чрезмерную опору]]), конструкция LbT делает студента преподавателем, вынуждая к объяснению, обнаружению пробелов и построению знаний. Это ставит LbT как ключевую стратегию превращения [[generative-ai|генеративного ИИ]] из костыля в инструмент более глубокого обучения и связывает его с [[desirable-difficulties|полезными трудностями]], [[active-learning|активным обучением]] и [[constructivist|конструктивистской]] [[pedagogy|педагогикой]].
+
+**Подопечному не обязательно быть на экране.** Небольшое пользовательское исследование обнаружило, что нейроотличные молодые взрослые с IDD обучали робота-собаку на базе LLM, проверяя его возможности, разбивая команды на шаги и указывая на средовые подсказки; нейротипичные участники в основном отдавали целевые команды ([[jin-neurodivergent-teachers-llm-robot-2026|Jin и др., 2026]]). Обстановкой был макет дома, а не учебная аудитория, поэтому результат — это гипотеза дизайна для воплощённых обучаемых агентов, а не свидетельство прироста в обучении.
 
 ## Практическая реализация обучения через преподавание
 

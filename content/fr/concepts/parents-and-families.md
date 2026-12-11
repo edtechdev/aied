@@ -1,7 +1,7 @@
 ---
 title: "Parents et familles"
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-15T11:59:25-05:00"
+updated: "2026-12-10T17:46:25-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -12,7 +12,7 @@ audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 translation_of: concepts/parents-and-families
 connected_resources: [ai-guidance-by-age]
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ Ce qu'un enfant peut faire avec un outil à un âge donné est une question de d
 Les preuves de conception les plus claires sur le tutorat à la maison proviennent de [[paratutor-parent-child-tutoring|Luo et al. (2026)]], qui ont construit ParaTutor pour le contexte du tutorat à domicile chinois après une étude [[formative-assessment|formatif]] de la manière dont les parents aident sur les problèmes de mathématiques à énoncés textuels. Ce travail formatif a identifié des défaillances récurrentes : les parents ont du mal à comprendre la structure du problème, manquent souvent des connaissances de contenu pour l'étayer, et se heurtent à des difficultés de communication qui brisent la compréhension partagée. La réponse de conception a été la séparation des rôles — les parents recevaient des conseils de tutorat par des agents conversationnels [[agentic-ai|multi-agents]] tandis que les enfants recevaient un ancrage visuel du problème lui-même, avec un soutien cloisonné par phases pour empêcher les dyades de sauter aux réponses. Dans une évaluation menée auprès de 23 dyades parent–enfant (enfants âgés de 10 à 12 ans) selon quatre conditions, l'assistance générique des [[llm|grands modèles de langue]] tendait à déplacer le rôle du parent, tandis que l'interface à rôles séparés maintenait les parents dans la délivrance et l'adaptation du soutien, les enfants restant dans le raisonnement. L'implication des auteurs est propre au contexte : en [[math-education|mathématiques]], où l'exactitude du modèle est limitée, les enfants ne devraient pas interagir avec le modèle de manière indépendante.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong et Low (2026)]] traitent le foyer comme un acteur procédural, et leurs résultats portent autant sur le comportement familial que sur le tutorat. Leur [[rct|essai randomisé]] mené avec le Toronto District School Board plaçait des tuteurs virtuels humains par-dessus la pratique sur Khan Academy pour des élèves de niveau 4 à 8 en difficulté. En Année 1, seulement environ 45 % des étudiants désignés par les [[teacher-role|enseignants]] ont assisté même à une seule séance, les familles se perdant à chaque passation de relais : invitation, intérêt, création de compte sur une [[edtech-platform|plateforme tierce]], appariement, venue. En Année 2, inviter les familles directement par leur propre enseignant pour un horaire hebdomadaire fixe et prendre en charge l'inscription et la planification au nom de la famille a fait monter l'adoption de la première séance à 83 %. La présence hebdomadaire tournait encore autour des deux cinquièmes, surtout par absence intermittente plutôt que par abandon ; la pratique a augmenté d'environ 17 minutes par semaine, et l'effet en intention de traiter sur le test thématique était de 0,055 écart-type, avec des notes de bulletin en hausse d'environ 0,08 écart-type. Supprimer la friction a changé qui venait, et non combien chacun soutenait l'effort.
+
+Une étude d'analytique tournée vers les familles ajoute la dimension de la représentation des données. Lors d'ateliers de conception et d'entretiens avec 16 collégiens et 10 proches aidants, les proches voulaient des informations de progression rattachées à une décision de soutien concrète plutôt qu'une simple barre de maîtrise. Les élèves voulaient contrôler le moment où l'implication des proches était activée, et neuf des 16 doutaient que les messages motivationnels générés par le système soient écrits par une IA et jugeaient la formulation inauthentique dans la bouche d'un parent ([[borchers-family-learning-analytics-homework-2026|Borchers et coll., 2026]]). La leçon de conception est que partager des données avec une famille n'équivaut pas à intervenir : visibilité et contrôle doivent être séparés.
 
 ## Compagnons et outils de lecture à la maison
 

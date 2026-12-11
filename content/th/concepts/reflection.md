@@ -1,7 +1,7 @@
 ---
 title: การใคร่ครวญ (Reflection)
 translation_of: concepts/reflection
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-literacy, academic-integrity]
@@ -21,9 +21,9 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 created: "2026-12-02T00:23:40-05:00"
-updated: "2026-12-02T00:23:40-05:00"
+updated: "2026-12-10T22:43:17-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -79,6 +79,8 @@ updated: "2026-12-02T00:23:40-05:00"
 คนอื่น ๆ วางการใคร่ครวญไว้ภายในกลไกการประเมิน [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha และ Hidayat (2026)]] ทำให้การใคร่ครวญอย่างมีโครงสร้างเป็นข้อมูลป้อนเข้าที่มีชีวิตซึ่งปรับเทียบวัฏจักรผลป้อนกลับถัดไป แทนที่จะเป็นส่วนเสริมที่เติมทีหลัง [[pedlow-genai-selfassessment-2026|Pedlow และ Maldon (2026)]] ฝังการใคร่ครวญแบบมีผู้นำทางไว้ใน[[self-assessment|การประเมินตนเอง]]ก่อนและหลังภาคการศึกษา เพื่อเป็นเส้นทางสู่[[academic-integrity|ความซื่อสัตย์ทางวิชาการ]]และความมั่นใจเชิงจริยธรรมในการใช้ GenAI
 
 ข้อเตือนที่ใช้ประโยชน์ได้มากที่สุดมาจาก [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard และ Prilop (2026)]] ซึ่งการศึกษาตลอดหนึ่งปีในโรงเรียนมัธยมปลายแปดแห่งของเดนมาร์ก (ครู 59 คน นักเรียน 48 คน) พบแนวปฏิบัติแบบ GenAI สี่แบบ — การอธิบาย การสร้าง การสร้างแรงบันดาลใจ และการปรับปรุง — ที่ขยายออกเป็นสิบเอ็ดกระบวนการ ซึ่งแต่ละกระบวนการสามารถสนับสนุนการคิดเชิงสะท้อนหรือเข้าแทนที่มันได้
+
+ภาพที่เอไอสร้างขึ้นสามารถทำให้ช่องว่างมองเห็นได้ แทนที่จะเติมเต็มมัน ในการศึกษาเชิงสำรวจของ[[al-muhtadi-ai-reflective-visuals-assessments-2026|นักศึกษาชั้นปีที่หนึ่งสิบคน]]ที่ใช้ภาพที่เอไอสร้างขึ้นประกอบงานมอบหมายเชิงสะท้อน นักเรียนรายงานว่าคุณค่าอยู่ที่วัฏจักรของการพรอมป์ต์ การตัดสินว่าภาพหนึ่งอ่อนหรือไม่ถูกต้อง และการแก้ไข มากกว่าที่ตัวภาพเอง และการลองที่ล้มเหลวมักเป็นสิ่งที่ทำให้ความเข้าใจผิดปรากฏขึ้น การศึกษามีขนาดเล็ก จำกัดอยู่ในรายวิชาเดียว และอิงจากสิ่งที่นักเรียนพูด ดังนั้นมันสนับสนุนสมมติฐานเชิงการออกแบบมากกว่าข้อกล่าวอ้างเกี่ยวกับการเรียนรู้: ชิ้นงานมีประโยชน์เมื่อการแก้ไขคือตัวงานมอบหมาย
 
 ## คู่หูการใคร่ครวญแบบเอไออาจล้มเหลวโดยมองไม่เห็น
 

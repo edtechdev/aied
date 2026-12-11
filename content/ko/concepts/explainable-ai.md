@@ -1,7 +1,7 @@
 ---
 title: 설명 가능한 AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T20:57:11-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -102,15 +102,13 @@ Kainth(2026)는 결정이 이의 제기 가능한지가 어떤 설명이 쓰이�
 
 인용은 정확성의 증거가 아니라 신뢰성 단서로 작동합니다. 토론 인터페이스에 인용과 권위 신호를 붙이자 올바른 판단을 버리고 AI 입장을 채택하는 비율이 15.0%에서 31.8%로 올랐고, 인용된 사례는 때때로 잘못 귀인되거나 허구였습니다([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
+추천기는 설명을 갖추고도 그 설명이 뒷받침하려던 주장에서 실패할 수 있습니다. 단일 강좌의 Moodle 로그에서 경로 기반 및 반사실적 설명은 순위 품질을 높게 유지했지만, 카탈로그 수준의 인기 편향은 공정성 훈련과 다양성 재순위화 이후에도 남아 있었고, 반사실적 안정성은 중간 정도에 그쳤습니다([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). 추천 이면의 특징을 명명하는 것은 그 추천이 끌어온 풀이 공정했는지에 관해서는 아무것도 말해 주지 않습니다.
+
 ## 설명 가능성을 책임의 실천으로 가르치기
 
 설명의 품질이 XAI가 유용한지를 결정한다면, 설명을 만들어내는 것은 능력을 시연하는 것이 아니라 전문적 습관으로 가르쳐져야 합니다. [[lund-socially-accountable-data-science-xai-2026|Lund and colleagues (2026)]]는 네 기둥에 걸쳐 이것을 제안합니다. **답변 책임**(영향받는 이들에게 이유를 줄 의무), **책임**(사후 방어가 아니라 생애주기 전반에 걸쳐 예상되는 해악), **집행**(강좌 내부의 결과), **반성**(자기 가정에 대한 기록된 검토)입니다. 각각 고유한 과제와 고유한 교실 비용을 가집니다.
 
 설명 가능성을 위해 특별히 중요한 과제는 설명을 노트북 밖으로 끌어내는 것들입니다. 정확도 지표와 나란히 가중치를 부여받는 채점된 모델 카드, 그리고 학생들이 자신의 모델에 해석 가능성 도구를 적용한 뒤 공유된 기술적 배경이 없는 청중에게 결과를 발표하는 구조화된 설명 감사가 그것입니다. 집행은 윤리 인접 강좌에서 가장 흔히 빠지는 기둥이자, 나머지를 상징적인 것을 넘어서게 만드는 기둥입니다. 책임 있는 문서화에 보상을 주는 루브릭, [[ethics|윤리적]] 근거로 반려되어 수정될 수 있는 프로젝트, 그리고 기술적 기준만이 아니라 책임 기준에 맞춰 진행되는 [[peer-assessment|동료 검토]]가 그것입니다. 이 논문은 도구들이 비용에서 뚜렷이 다르다고 솔직히 인정합니다. 모델 카드와 입장 진술서는 새로운 소프트웨어가 필요 없고 피상적 준수의 위험만 있는 반면, 동료 패널과 이해관계자 참여는 조율과 기관의 지지를 요구합니다. 이것이 전부 아니면 전무의 약속이 아니라 단계적 도입을 권하는 이유입니다. 이것들이 프로그램 안에서 어디에 자리하는지는 [[curriculum-design|교육과정 설계]]을 보십시오.
-
-## 인용
-
-Khosravi, H., Buckingham Shum, S., Chen, G., Conati, C., Tsai, Y.-S., Kay, J., Knight, S., Martinez-Maldonado, R., Sadiq, S., & Gašević, D. (2022). [*Explainable Artificial Intelligence in education*](https://doi.org/10.1016/j.caeai.2022.100074). *Computers and Education: Artificial Intelligence*, 100074.
 
 ## 흔한 오해
 
@@ -118,3 +116,7 @@ Khosravi, H., Buckingham Shum, S., Chen, G., Conati, C., Tsai, Y.-S., Kay, J., K
 - **"사용자를 만족시키는 설명은 시스템을 설명한 것이다."** 같은 가독성 실패가 [[automated-assessment|자동화 평가]]의 보안 측면에도 나타납니다. [[humble-prompt-injection-ai-grading-red-team-2026|Humble (2026)]]의 레드팀 연구는 일상적인 채점 워크플로가 주입된 지시로 조작될 수 있음을 발견했습니다. 그럴듯한 서사와 감사 가능한 서사는 다른 산출물입니다.
 - **"일반 XAI 실천은 교육으로 전이된다."** [[xai-education-framework|XAI-ED 프레임워크]](Khosravi et al., 2022)는 교육이 범용 XAI를 넘어서는 **특유의 설명 가능성 수요**를 가진다고 주장합니다. 청중에 설명을 인증해야 하는 감사자가 아니라 설명에 따라 행동해야 하는 학습자가 포함되기 때문입니다.
 - **"충실성은 탐침 없이 주장할 수 있는 속성이다."** 측정된 충실성은 인간 평정과 함께 **루브릭 결정적 구간의 반사실적 삭제**를 요구합니다. 루브릭 정렬에 대한 주의가 **78.0%에 도달한 것은 GPT-4 제로샷의 41.7%, BERT의 32.1%와 비교한 결과**이며, 이는 해석 가능성에 관한 주장이 아니라 그런 탐침에서 나온 비교 결과입니다.
+
+## 인용
+
+Khosravi, H., Buckingham Shum, S., Chen, G., Conati, C., Tsai, Y.-S., Kay, J., Knight, S., Martinez-Maldonado, R., Sadiq, S., & Gašević, D. (2022). [*Explainable Artificial Intelligence in education*](https://doi.org/10.1016/j.caeai.2022.100074). *Computers and Education: Artificial Intelligence*, 100074.

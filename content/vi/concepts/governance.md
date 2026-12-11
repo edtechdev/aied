@@ -1,9 +1,9 @@
 ---
 title: "Quản trị AI (AI Governance)"
 created: "2026-11-30T10:00:27-05:00"
-updated: "2026-11-30T10:00:27-05:00"
+updated: "2026-12-10T23:04:25-05:00"
 translation_of: "concepts/governance"
-source_updated: "2026-11-30T10:00:33-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 type: concept
@@ -55,6 +55,7 @@ Quản trị AI trong giáo dục ngày càng cấp thiết vì [[generative-ai|
 
 - **Tiếp nhận ở cấp cơ sở với quy mô lớn:** [[new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of|Nghiên cứu AIDA tại Đại học Mở]] cho thấy một cơ sở đã thiết kế, triển khai và đánh giá một trợ lý GenAI như thế nào, xác định rằng việc triển khai có trách nhiệm ở cấp hệ thống đòi hỏi các cấu trúc quản trị (Nhóm Chỉ đạo AI), sự bảo trợ của lãnh đạo cấp cao, và sự phù hợp với chiến lược của cơ sở — không chỉ năng lực kỹ thuật.
 - **Quản trị là một câu hỏi về cấp độ, không chỉ về quy tắc.** [[learning-environments-as-systems|Môi trường học tập như các hệ thống]] định khung vấn đề như việc căn chỉnh kiểm soát xuyên các cấp: một quy tắc đúng ở cấp khóa học có thể lệch với những động lực của cơ sở hoặc với điều mà môi trường chính sách cho phép, đó là lý do vì sao cùng một hướng dẫn lại tạo ra hành vi khác nhau ở các khoa khác nhau.
+- **Cấp trung gian là nơi chính sách thành thực tiễn.** Một nghiên cứu tình huống tư liệu dọc tại một trường đại học UAE phát hiện các nhà lãnh đạo học thuật cấp khoa chuyển chính sách GenAI toàn trường thành hướng dẫn về giảng dạy, đánh giá và nghiên cứu, đồng thời mang kiến thức địa phương ngược lên trên, khi quản trị chuyển từ tuân thủ sang xây dựng năng lực ([[tarabasz-missing-middle-ai-governance-2026|Tarabasz, 2026]]).
 
 - **Lãnh đạo và thay đổi hệ thống:** [[leveraging-complex-systems-leading-for-transformative-change|SPARK]] định khung quản trị trong Lý thuyết Lãnh đạo Phức hợp, lập luận rằng người lãnh đạo phải cân bằng giữa ổn định hành chính và đổi mới nổi sinh, nhúng các cơ chế quản trị (chính sách, chế độ đánh giá, khuôn khổ trách nhiệm giải trình) để các đổi mới trong không gian thích ứng có thể được duy trì và mở rộng.
 
@@ -93,7 +94,7 @@ Bằng chứng mà [[ai-refusal-higher-education-diagnostic-non-use-2026|Zagami 
 
 AI tác tử lại dịch chuyển câu hỏi quản trị: [[wong-sun-agentic-ai-assessment-governance-2026|Wong & Sun (2026)]] so sánh hướng dẫn của 12 trường đại học và xác định công việc mới nằm ở việc sinh viên có thể ủy thác những trách nhiệm nào và liệu một tác tử có thể hành động dưới thông tin xác thực của họ hay không — một câu hỏi về quyền truy cập mà quy tắc sử dụng/không sử dụng không thể diễn đạt.
 
-**Chính sách đánh giá ghi các ràng buộc vào văn bản.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] đọc chính sách [[assessment|đánh giá]] đã công bố của năm trường đại học Anh qua phân tích diễn ngôn phê phán của Fairclough và tìm thấy bốn chủ đề lặp lại: hiệu quả, giám sát, chuẩn hóa và quyền lực mục vụ. Hiệu quả xuất hiện dưới dạng hạn chót cố định, giới hạn thi lại và hạn chế gia hạn; giám sát dưới dạng phát hiện đạo văn, hệ thống nộp bài bắt buộc và quyền sở hữu bài thi của cơ sở; chuẩn hóa dưới dạng ngưỡng điểm đồng nhất và chấm điểm tập trung. Đây là những lựa chọn [[governance|quản trị]] được ghi vào tài liệu chứ không phải những thủ tục trung lập, nên cải cách có nghĩa là phân quyền, đưa giảng viên vào việc hình thành chính sách và viết sự linh hoạt vào chính văn bản chính sách.
+**Chính sách đánh giá ghi các ràng buộc vào văn bản.** [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] đọc chính sách [[assessment|đánh giá]] đã công bố của năm trường đại học Anh qua phân tích diễn ngôn phê phán của Fairclough và tìm thấy bốn chủ đề lặp lại: hiệu quả, giám sát, chuẩn hóa và quyền lực mục vụ. Hiệu quả xuất hiện dưới dạng hạn chót cố định, giới hạn thi lại và hạn chế gia hạn; giám sát dưới dạng phát hiện đạo văn, hệ thống nộp bài bắt buộc và quyền sở hữu bài thi của cơ sở; chuẩn hóa dưới dạng ngưỡng điểm đồng nhất và chấm điểm tập trung. Đây là những lựa chọn quản trị được ghi vào tài liệu chứ không phải những thủ tục trung lập, nên cải cách có nghĩa là phân quyền, đưa giảng viên vào việc hình thành chính sách và viết sự linh hoạt vào chính văn bản chính sách.
 
 ### Quản trị xuyên các cấp độ
 
@@ -144,9 +145,21 @@ Công nhận là con đường vận hành khác: [[isaifan-ai-governance-qualit
 
 [[wu-governance-course-policy-2026|Wu (2026)]] lần theo hướng dẫn của cơ sở vào 35 đề cương khóa học và phát hiện sự im lặng và lệnh cấm tuyệt đối phổ biến như nhau (mỗi loại 11), không đề cương nào mâu thuẫn với một quy tắc cụ thể — khoảng trống là sự diễn đạt không đồng đều, không phải xung đột công khai.
 
+**Quản trị ở cấp khóa học quay vòng chứ không ổn định.** Một nghiên cứu phỏng vấn bốn năm với 21 giảng viên đại học ([[student-judgment-instructor-student-governance-2026|Meng và cộng sự, 2026]]) phát hiện 12 trong 18 người hoàn thành cả bốn đợt đi từ cấm đoán sang chấp nhận có chọn lọc rồi tới lo ngại mới, với các lệnh cấm toàn phần được thay bằng quyền hạn theo bậc và nhật ký quy trình. Việc chấp nhận dựa trên một thỏa thuận có điều kiện rằng sinh viên sẽ tự giữ việc kiểm chứng và sửa chữa; khi họ ủy thác cả khâu giám sát đó, các bài nộp không lỗi không còn được tính là bằng chứng.
+
 Bản đồ đầy đủ nhất về một loại hình cơ sở đến từ [[libraries|thư viện học thuật]]. [[jabeen-trust-but-verify-ai-governance-libraries-2026|Jabeen, Lux và Encheva (2026)]] xem xét 43 nghiên cứu từ Web of Science và Scopus và phân loại tài liệu thành sáu cụm quản trị trên các cấp khái niệm, thể chế, vận hành và cấu trúc. Điều lĩnh vực có thể nêu tên thì nó nêu tên tốt: quyền riêng tư, thiên lệch và tính minh bạch chiếm ưu thế. Điều nó khó chỉ rõ là trách nhiệm giải trình vận hành — ai phản hồi khi một hệ thống gây hại, và bằng thủ tục nào. Năng lực thể chế xuất hiện trong 33 của 43 nghiên cứu so với sự phụ thuộc nhà cung cấp trong 8, đó là khác biệt giữa việc tiếp nhận một công cụ và quản trị nó.
 
 Khảo sát của UNESCO IESALC trên 200 cơ sở giáo dục đại học tại 19 quốc gia ở Mỹ Latinh và Caribe phát hiện 87% báo cáo AI đang được sử dụng so với 26% có chiến lược AI chính thức, 8% có ngân sách riêng và 9% có bất kỳ cơ chế đánh giá nào ([[unesco-ai-higher-education-latin-america-caribbean-2026|Unesco, 2026]]).
+
+**Tùy chọn từ chối là thứ một cơ sở đưa ra khi quyết định đã được làm.** Một khảo sát năm 2026 với các thành viên AAUP phát hiện giảng viên biết về việc triển khai sau khi hợp đồng đã ký: các tính năng bị đẩy vào nền tảng họ vốn dùng, phân tích và quét đề cương được đưa vào mà không tham vấn, và quyền từ chối riêng lẻ được đưa ra thay cho một quyết định về việc công cụ đó có thuộc về đó không ([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). Cách báo cáo mô tả sự đồng thuận được dàn dựng là phần nghiên cứu quản trị hiếm khi gọi tên: các ủy ban được triệu tập để phê chuẩn một lựa chọn thay vì đưa ra lựa chọn, biến sự tham gia thành thủ tục bảo vệ cơ sở. Giải pháp của báo cáo là hợp đồng thương lượng, nơi việc mua sắm và luồng dữ liệu trở nên có thể cưỡng chế thay vì chỉ mang tính tư vấn.
+
+## Bằng chứng gần đây
+
+Một khuôn khổ khái niệm năm 2026 định nghĩa lại quản trị dữ liệu trong đánh giá như hạ tầng quyết định — cấu trúc, chính sách, vai trò, quyền quyết định và trách nhiệm giải trình — thay vì một chức năng tuân thủ CNTT. Khuôn khổ phân biệt các họ AI dự báo, chấm điểm tự động và AI sinh tạo, rồi áp dụng năm thực hành: rõ ràng về mục đích, sự tham gia của các bên liên quan, minh bạch và tài liệu hóa, tương xứng và đánh giá rủi ro, và rà soát liên tục. Khuôn khổ được đề xuất chứ chưa được thí điểm, nhưng nó biến các nguyên tắc đạo đức thành những câu hỏi một cơ sở có thể đặt ra cho một mục đích sử dụng được đề xuất. Xem [[thompson-ethics-ai-assessment-data-governance-2026]].
+
+- **Khoảng cách chuyển dịch, được đo lường.** Ở Latvia, 97 trong 116 người trả lời khảo sát (83.6%) đã dùng GenAI để chuẩn bị học liệu, trong khi 44 người (37.9%) không biết liệu có chính sách thể chế hay không, 46 người (39.7%) báo cáo không có công cụ nào do cơ sở cung cấp và chỉ năm người (4.3%) báo cáo có hướng dẫn chi tiết về công cụ nào được phép ([[cunska-regulatory-institutional-ai-integration-2026|Cunska, Java và Jurāne-Brēmane, 2026]]). Trình tự bốn bước của các tác giả — rà soát thể chế, quản trị công cụ theo rủi ro, giảng dạy và cố vấn, giám sát và đánh giá — coi Đạo luật AI của EU và pháp luật quốc gia là nghĩa vụ cần chuyển thành trách nhiệm được nêu tên thay vì văn bản để luân chuyển.
+
+- **Các nghiên cứu tình huống của nhà cung cấp công bố thiếu lớp triển khai có trách nhiệm.** Trong 78 trường hợp triển khai GenAI giáo dục do OpenAI, Anthropic, Microsoft và Google Cloud công bố, đánh giá tác động xuất hiện ở 56 phần trăm và thiết kế lấy người dùng làm trung tâm ở 54 phần trăm, nhưng giảm thiểu thiên lệch chỉ xuất hiện ở hai trường hợp và không bao giờ có bằng chứng mạnh ([[gamachchi-genai-implementation-success-factors-2026|Gamachchi và cộng sự, 2026]]). Đây là những câu chuyện thành công do nhà cung cấp viết, nên sự bất đối xứng mô tả điều nhà cung cấp chọn để ghi lại; với một lần rà soát mua sắm, một trường hợp báo cáo thu hoạch học tập vẫn có thể im lặng về đánh giá thiên lệch, quyền riêng tư và năng lực tổ chức mà một lần triển khai cần để tồn tại.
 
 ## Những hiểu lầm phổ biến
 

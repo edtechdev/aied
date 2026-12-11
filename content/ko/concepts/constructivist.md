@@ -2,14 +2,14 @@
 connected_resources: [vibes-diy]
 title: 구성주의
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -122,4 +122,4 @@ connected_articles: [lee-learner-question-types-ai-education-2026, mishra-contro
 
 - **"구성주의 수업은 던지는 질문으로 탐지할 수 있다."** DeBERTa 분류기는 **사실적 지식 전달자 질문을 96.67%의 정밀도로 분류했지만 촉진자 질문은 78.79%에 그쳤고**, **모든 모형이 두 고차원 역할을 혼동했습니다**. 가장 중요한 구성개념이 자동 탐지가 가장 잘 다루지 못하는 것입니다.
 - **"수업의 표면적 특징이 그 교수법을 드러낸다."** 분류기의 실패는 구현상의 세부 사항이 아닙니다. 촉진자 역할과 구성주의 역할이 어려운 사례인 이유는 그것이 교사가 학습자의 사고로 무엇을 하는지로 정의되며, 그 관계는 질문 텍스트만으로는 복원되지 않기 때문입니다.
-- **"구성주의란 교사가 설명하지 않는 것이다."** 이 이론은 학습을 학습자가 경험으로부터 구성하는 데 위치시키며, 이는 직접 교수와 양립합니다. 그것을 설명 금지로 다루는 것은 이론과 worked examples에 관한 증거를 모두 잘못 읽는 것입니다.
+- **"구성주의란 교사가 설명하지 않는 것이다."** 이 이론은 학습을 학습자가 경험으로부터 구성하는 데 위치시키며, 이는 직접 교수와 양립합니다. 그것을 설명 금지로 다루는 것은 이론과 [[worked-examples|풀이 예시]]에 관한 증거를 모두 잘못 읽는 것입니다.

@@ -1,9 +1,9 @@
 ---
 title: Educația juridică
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/legal-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [academic-integrity, critical-thinking, reducing-ai-misuse]
@@ -54,6 +54,7 @@ Dovezile experimentale încep să apară: [[xie-genai-mystery-game-legal-educati
 - **Profiluri specifice sarcinilor, nu un clasament.** Sub un protocol orb, aceleași modele standard care au atins niveluri umane la examenul de barou (scoruri cumulate 26–79 din 100) au eșuat toate la examenul de notar, care cere planificare juridică orientată spre obiective sub constrângeri formale stricte — și au fost induse în eroare de capcane deliberate incluse în el ([[llm-turing-test-italian-legal-exams-2026|Bertoli et al. (2026)]]).
 - **Reviste, procese simulate și consiliere.** Screeningul submisiilor, pregătirea pledoariei și programele de [[student-support-and-success|sprijin academic]] care folosesc modele personalizate antrenate pe examene trecute, răspunsuri-model și materiale de curs.
 - **Evaluare și integritate.** Cazurile problemă recurente: redactarea nedeclarată, citarea unei autorități inexistente și examenele care nu mai măsoară analiza fără ajutor.
+- **Clienți simulați pe care un singur cadru didactic îi poate construi.** Un tutorial de drept constituțional din anul întâi a înlocuit interviurile cu clienți interpretați de actori cu un agent vocal construit de un cadru didactic în drept fără experiență de programare, cu instrumente de codare asistată de IA, pentru circa 500 USD; 18 din 23 de respondenți au spus că i-a ajutat să aplice testul proporționalității, iar transcrierile au arătat că separarea dintre fapte și drept se menținea inegal ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **O revizuire de tip scoping cu 82 de lucrări, în mare parte neempirică.** [[lorteau-sarro-ai-legal-education-2025|Lorteau și Sarro (2025)]] cartografiază 82 de lucrări din 26 de țări; 74% au apărut după 2023 și doar 22 au fost empirice. Modelele fără ajutor trec evaluările din facultatea de drept, dar se clasează sub studenți, iar performanța se îmbunătățește cu instrucțiuni detaliate și autoritate furnizată, fără a deveni fiabilă. Utilizările practice ale revizuirii sunt materialele generate, simulările, coachingul de scriere și instruirea în competențe de IA; riscul ei central este dependența pasivă, cu [[assessment-validity|evaluarea]] ca punct de presiune.
 

@@ -1,7 +1,7 @@
 ---
 title: "Refleksi"
 created: "2026-11-08T00:00:00-05:00"
-updated: "2026-11-08T00:00:00-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -15,7 +15,7 @@ connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reduci
 confidence: high
 contributors: [editor]
 translation_of: concepts/reflection
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -80,6 +80,8 @@ Yang lain menempatkan refleksi di dalam mesin penilaian. [[aaiwa-ai-authentic-as
 
 Peringatan yang paling berguna datang dari [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard dan Prilop (2026)]], yang studinya selama setahun di delapan sekolah menengah atas Denmark (59 guru, 48 siswa) menemukan empat praktik GenAI — explanation, creation, inspiration, improvement — yang meluas menjadi sebelas proses, masing-masing dapat mendukung pemikiran reflektif atau menggantikannya.
 
+Gambar yang dihasilkan dapat membuat celah terlihat alih-alih mengisinya. Dalam [[al-muhtadi-ai-reflective-visuals-assessments-2026|studi eksploratif atas sepuluh mahasiswa tahun pertama]] yang mengilustrasikan tugas refleksi dengan visual yang dihasilkan AI, siswa melaporkan bahwa nilainya terletak pada siklus meminta, menilai gambar yang buruk atau tidak akurat, dan merevisi alih-alih pada gambarnya sendiri, dan upaya yang gagal itulah yang sering memunculkan kesalahpahaman. Studi itu kecil, satu mata kuliah, dan berdasarkan apa yang dikatakan siswa, sehingga mendukung hipotesis desain alih-alih klaim tentang pembelajaran: artefaknya berguna ketika koreksinya adalah tugasnya.
+
 ## Mitra refleksi AI dapat gagal secara tak terlihat
 
 Sebuah [[rct|uji acak]] telah menemukan bahwa orang dewasa muda yang berefleksi tentang karier mereka dengan [[conversational-ai|agen percakapan]] GPT-4o berakhir *kurang* berkomitmen pada rencana mereka dibandingkan mereka yang menggunakan survei jurnal statis. [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] mengodekan seluruh 17,930 giliran untuk menemukan penyebabnya.
@@ -116,7 +118,7 @@ Bagi guru, konstruk ini berfungsi ganda sebagai [[educational-development|pengem
 
 Persiapan juga penting secara independen dari alatnya. [[metacognitive-training-ai-socratic-scaffolding-preservice-2026|Zhang et al. (2026)]] menyilangkan pelatihan strategi metakognitif dengan modul plasebo dan LLM yang dikonfigurasi sebagai mitra refleksi [[socratic-method|Sokratik]] versus alat digital tradisional, dalam desain 2 × 2 dengan 60 guru prajabatan. Kedua efek utama signifikan untuk kualitas tulisan reflektif pada pascates.
 
-Refleksi juga dapat dipicu oleh batas alatnya itu sendiri. Dalam studi kasus tunggal tiga pekan, [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo dan De Marco (2026)]] mengikuti seorang guru humaniora sekolah menengah yang merancang pelajaran tentang *Laborintus* karya Sanguineti: pembacaan GenAI itu fasih tetapi meratapkan puisi ke dalam kategori generik, dan kesenjangan antara kelancaran retoris dan ketepatan hermeneutis menghasilkan apa yang para penulis sebut disonansi pedagogis dan pembingkaian ulang reflektif. Alih-alih menerima atau membuang keluarannya, ia membangun kembali lembar kerja di sekitar "Apa yang terlewatkan AI?", mengubah interpretasi yang dihasilkan menjadi objek pengamatan siswa. Koagensi manusia-AI tetap asimetris sepanjang proses: sistem menawarkan alternatif, sementara tanggung jawab epistemik dan pedagogis tetap berada pada guru.
+Refleksi juga dapat dipicu oleh batas alatnya itu sendiri. Dalam studi kasus tunggal tiga pekan, [[nuzzo-ai-reflective-partner-tpack-2026|Nuzzo dan De Marco (2026)]] mengikuti seorang guru humaniora sekolah menengah yang merancang pelajaran tentang *Laborintus* karya Sanguineti: pembacaan GenAI itu fasih tetapi mereduksi puisi ke dalam kategori generik, dan kesenjangan antara kelancaran retoris dan ketepatan hermeneutis menghasilkan apa yang para penulis sebut disonansi pedagogis dan pembingkaian ulang reflektif. Alih-alih menerima atau membuang keluarannya, ia membangun kembali lembar kerja di sekitar "Apa yang terlewatkan AI?", mengubah interpretasi yang dihasilkan menjadi objek pengamatan siswa. Koagensi manusia-AI tetap asimetris sepanjang proses: sistem menawarkan alternatif, sementara tanggung jawab epistemik dan pedagogis tetap berada pada guru.
 
 Dalam pemetaan 26 studi AI dalam pembelajaran layanan, refleksi adalah fase yang paling sedikit terlayani — tiga studi mencapainya dan satu mencakup keempatnya — sehingga fase yang mengubah layanan menjadi pembelajaran adalah tempat dukungan AI paling tipis ([[yusuf-service-learning-mapping-2026|Yusuf et al., 2026]]).
 

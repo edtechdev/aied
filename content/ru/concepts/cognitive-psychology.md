@@ -1,12 +1,13 @@
 ---
 title: Когнитивная психология
 created: "2026-10-13T21:55:00-04:00"
+updated: "2026-12-10T21:16:56-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -18,8 +19,8 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -62,6 +63,16 @@ connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-e
 Нагрузка отслеживала, как организовано усилие, а не сколько его потрачено: среди 67 будущих преподавателей, проектировавших планы уроков с GenAI, группа более высокого качества не различалась по сообщённому усилию (2.85 против 3.26), но сообщала о более низкой умственной нагрузке (3.09 против 4.03) и фрустрации (2.12 против 3.82) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang et al. (2026)]]).
 
 Когнитивная теория мультимедийного обучения Мэйера (CTML) применяет те же допущения о рабочей памяти к самим материалам, и её предписания необычайно конкретны: учащиеся добиваются большего от слов и картинок вместе, чем от одних слов, когда исключён посторонний материал, когда урок сегментирован и задаётся в темпе пользователя, а не подаётся как одна непрерывная единица, когда соответствующие слова и картинки появляются рядом и одновременно, и когда повествование разговорно и в дружелюбном человеческом голосе, а не формально или машинно-сгенерированно.
+
+### Внимание: измеряется постоянно, определяется редко
+
+Когнитивизм поставил внимание в число своих ключевых процессов, а затем оставил термин расплывчатым, и литература по ИИ в образовании перенесла эту расплывчатость дальше. В исследованиях здесь он называет три разные вещи: куда направлен взгляд, остаётся ли ум на задаче и сколько усилия контроля требует задание. У каждой своя мера, и именно их смешение объясняет, почему показатели точности плохо переносятся между статьями.
+
+Детекция блуждания ума показывает цену этой расплывчатости. Bodonhelyi и коллеги рассмотрели 60 исследований, а затем повторно прогнали 14 наборов данных по одному независимому от человека протоколу: средняя AUC упала с 87,6 % в том виде, как они сообщались, до 59,1 %, как только модель тестировалась на невиданных учащихся ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). Каждая модальность оставалась выше случайного уровня, и ни одна не превосходила его намного, — что и есть честное состояние искусства для [[sensor-and-gaze-analytics|сенсинга внимания]] в классах.
+
+Внимание — также результат, в ухудшении которого обвиняют использование ИИ, и доказательства расходятся по механизму. Среди 530 студентов колледжа стратегиями, сопутствовавшими меньшей цифровой отвлекаемости, были стратегии саморегуляции — постановка целей, структурирование среды, управление временем, — а не сила воли ([[decreasing-digital-distraction-college-online-learning-2026|Shi et al., 2026]]). Тринадцать детей шести-семи лет и шестнадцать взрослых вели один и тот же пятиминутный разговор с ChatGPT в сканере; у взрослых наблюдалась более сильная связность внутри сетей в лобно-теменной (F(1,27) = 8,77, P = 0,006) и салиентной сетях (F(1,27) = 5,65, P = 0,025), а у детей — нет ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]). Это небольшое возрастное различие в одной задаче, а не приговор продолжительности внимания.
+
+Для практики различение важно: инструмент, сообщающий о «внимании», обычно сообщает о взгляде или классификаторе отвлечения, и ни то, ни другое не даёт права утверждать, что учащийся вовлечён или учится. Сторону результата см. в [[student-engagement|вовлечённости учащихся]].
 
 ### Когнитивизм против бихевиоризма и конструктивизма
 

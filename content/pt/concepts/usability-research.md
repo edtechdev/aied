@@ -1,7 +1,7 @@
 ---
 title: Pesquisa em Usabilidade
 created: "2026-08-24T02:15:00-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:45:00-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -58,6 +58,7 @@ A pesquisa em usabilidade e UX responde a perguntas como: Os estudantes consegue
 - **Avaliação de ferramentas de aprendizagem com IA.** O [[rhaimi-productivemath-2025|ProductiveMath]], o [[supplynet-visual-exploratory-learning|SupplyNet]] e as [[anvil-ai-educational-animations|animações educacionais]] são avaliados quanto à usabilidade e à UX.
 - **Interação humano–robô e com [[conversational-ai|IA conversacional]].** O [[icub-humanoid-storytelling-llm-hri-2025|estudo do humanoide contador de histórias]] é um estudo explícito de usabilidade da interação movida por [[llm|LLM]]; [[conversational-ai-agents-umbrella-review-2026|uma revisão guarda-chuva de agentes de IA conversacional]] identifica a usabilidade e a qualidade da interação como um tema recorrente.
 - **Design e refinamento.** Os achados de usabilidade alimentam o design iterativo (veja [[design-thinking|design thinking]] e [[learning-design|design de aprendizagem]]), melhorando as ferramentas antes ou junto com os testes de eficácia.
+- **Atributos de usabilidade como diagnóstico de falha de desenho.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] redireciona os cinco atributos de Nielsen — aprendibilidade, eficiência, memorabilidade, erros e satisfação — para agentes de IA educacionais. Seu argumento é que uma lacuna em qualquer um deles é uma falha de aprendizagem embutida no artefato, e não um uso indevido que o estudante faz dele. A tipologia é conceitual e não oferece medidas.
 - **Um instrumento entre contextos, e o teto que o limita.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] mantiveram domínio, tarefa e instrumento constantes enquanto o nível educacional variava, de modo que as avaliações de 144 estudantes sobre 893 respostas de feedback e 237 relatórios comparam contextos, e não disciplinas — e apenas a acurácia percebida diferiu entre níveis. O estudo também nomeia o limite desse tipo de avaliação de usuário: 72,2 a 86,4 por cento dos estudantes tiveram média de pelo menos 4 de 5, e os autores declaram que suas diferenças não significativas não estabelecem equivalência porque nenhuma margem foi definida de antemão.
 - **O design de avaliadores relatado como parte do achado.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] fizeram 25 especialistas pareados ao domínio julgarem 92 aulas regeneradas contra uma [[rubrics|rubrica]] ancorada em "a qualidade de uma [[online-teaching-and-learning|aula MOOC]] padrão", atribuindo cada vídeo a um único revisor (k = 1) para espalhar o painel por mais do conjunto de aulas em vez de coletar avaliações repetidas. O trade-off é modelado, e não escondido: um modelo de intercepto aleatório atribui cerca de 35 por cento da variância residual ao revisor (ICC = 0,35), e os intervalos são agrupados por revisor, que é como um painel de especialistas pode relatar "87 por cento em ou acima da barra" com uma faixa honesta.
 

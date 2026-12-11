@@ -1,7 +1,7 @@
 ---
 title: 정보 기술 교육
 created: "2026-09-17T14:06:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -12,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ connected_articles: [ai-gamification-security-education-2026, atif-dickson-deane
 ## 평가와 정보 기술 AI 사용의 학습자 측면
 
 - **학습자 질문을 진단 신호로.** Lee, Atif, Kang은 12개 정보 기술 강의의 진정성 있는 학생 질문 434개를 세 가지 [[constructivist|구성주의적]] 교수 역할 — 지식 전달자, 촉진자(facilitator), 공동 학습자(co-learner) — 로 분류하고, [[human-in-the-loop-ai|인간의 감독]] 검토(Fleiss' kappa 0.60에서 0.83으로 상승)를 거쳐 합의된 라벨링에 이르렀으며, 말뭉치를 균형 잡힌 질문 582개로 확장했습니다([[lee-learner-question-types-ai-education-2026|Lee, 2026]]). DeBERTa는 사실적 질문에서 86.36%의 정확도와 96.67%의 정밀도로 앞섰으나, 촉진자 항목의 정밀도는 78.79%로 떨어졌고, 미세 조정된 BERT는 공동 학습자 항목에서 92.00%의 재현율(recall)을 달성했으나 정밀도는 74.19%에 불과했습니다. 오류는 역할 간 개념적 유사성, 모호한 학습자 의도, 인지적 깊이로 오해된 영역별 표현에서 비롯되었으며, 저자들은 말뭉치 확장이 어휘적 지름길을 도입했을 수 있다고 경고하고, 11개 대학생·정보 기술 전용 말뭉치는 다른 분야로 일반화할 수 없다고 말합니다.
-- **넓지만 얕은 정신 모델.** 필수 기술 윤리 강의의 학부생 86명이 그린 개념 지도 64장 중 사용 가능한 것들에서 다섯 가지 정신 모델 범주가 나타났습니다. 기술-과정 기반, 교육 도구 기반, 전이적(transitional), 결과 인식적(consequence-aware), 그리고 통합적(integrated)입니다([[student-mental-models-genai|Ganguly, 2026]]). 모든 지도는 서술적 지식을 보였고, 25장은 절차적 지식을, 17장은 조건부 지식을, 단 9장만이 세 가지를 모두 통합하여 보였습니다. 기술적·사회-규제적 군집이 멀리 떨어져 있었고, 저자들은 이것을 [[ai-literacy|AI 리터러시]]와 [[ethics|윤리적]] 인식이 별도로 발전하는 것으로 읽으며, 진실성 중심의 지침은 학생들이 이 도구를 개념화하는 방식의 한 차원만을 다룬다고 주장합니다.
+- **넓지만 얕은 정신 모델.** 필수 기술 윤리 강의의 [[undergraduate-education|학부생]] 86명이 그린 개념 지도 64장 중 사용 가능한 것들에서 다섯 가지 정신 모델 범주가 나타났습니다. 기술-과정 기반, 교육 도구 기반, 전이적(transitional), 결과 인식적(consequence-aware), 그리고 통합적(integrated)입니다([[student-mental-models-genai|Ganguly, 2026]]). 모든 지도는 서술적 지식을 보였고, 25장은 절차적 지식을, 17장은 조건부 지식을, 단 9장만이 세 가지를 모두 통합하여 보였습니다. 기술적·사회-규제적 군집이 멀리 떨어져 있었고, 저자들은 이것을 [[ai-literacy|AI 리터러시]]와 [[ethics|윤리적]] 인식이 별도로 발전하는 것으로 읽으며, 진실성 중심의 지침은 학생들이 이 도구를 개념화하는 방식의 한 차원만을 다룬다고 주장합니다.
 - **규칙은 알지만 준수는 불확실.** 경영 정보 시스템과 전자정부 프로그램 학부생 151명을 대상으로 한 설문조사는 대부분의 학생이 GenAI를 활발히 사용하면서도 자신의 사용이 기관 규정에 부합하는지 확신하지 못하며(절반 이상), [[regulation|규제]] 인식과 실제 행동 사이의 연관은 약하거나 중간 정도에 불과하고, 기관 제공 도구보다는 개인적으로 접근한 도구에 주로 의존한다는 것을 발견했습니다([[student-regulatory-awareness-genai|Bischof, 2026]]). 규칙을 아는 것은 학생들이 한 일을 강하게 예측하지 못했습니다.
 
 ## 기관 정책과 거버넌스 공백

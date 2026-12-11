@@ -1,14 +1,14 @@
 ---
 title: בעלי עניין
 created: "2026-10-12T19:07:00-04:00"
-updated: "2026-11-23T04:42:57-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -62,7 +62,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## זהות בין קהלים
 
-חוט משותף בין בעלי עניין אלה הוא **זהות** — תחושת מי אדם ומה הוא הופך להיות ביחס לבינה מלאכותית ולתחום. מאגר הידע מתייחס לזהות כמחולקת בין קהלים ולא כשייכת לקבוצה בודדת.
+חוט משותף בין בעלי עניין אלה הוא **זהות** — תחושת מי אדם ומה הוא הופך להיות ביחס לבינה מלאכותית ולתחום. מאגר הידע מתייחס לזהות כמחולקת בין קהלים ולא כ[[belonging|שייכות]] לקבוצה בודדת.
 
 - **זהות לומד** — הזהות הדיסיפלינרית, המקצועית, היצירתית והאקדמית המתפתחת של סטודנטים ([[learner-identity|זהות הלומד]]). היא נבדלת מ[[agency|סוכנות]] אך קשורה אליה סיבתית: סוכנות היא היכולת [[situated-learning|המושתתת]] לפעול, בעוד שזהות היא תחושת-העצמי המתמשכת שמצטברת ממעשים סוכניים מואוגמת על ידי אובדן קוריינות וספק מיומנות תחת בינה מלאכותית.
 - **זהות מורה** — ההבנה-העצמית המקצועית של מחנכים ([[teacher-role|תפקיד המורה]]), שעוצבה מחדש על ידי בינה מלאכותית כשאלה של מטרה ותפקיד ולא של מיומנויות בלבד (ראו [[laidlaw-genai-identity-crisis-faculty-2026|GenAI as identity crisis]]).

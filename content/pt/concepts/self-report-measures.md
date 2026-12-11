@@ -1,7 +1,7 @@
 ---
 title: "Medidas de autorrelato"
 created: "2026-09-12T11:05:00-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T19:22:51-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,7 +14,7 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-16T09:58:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -79,7 +79,9 @@ Perfis derivados do autorrelato se comportam da mesma forma. [[najem-behavioral-
 
 Rastros comportamentais conseguem separar aprendizes que uma escala de autorrelato não consegue: [[cognitive-offloading-llm-synthesis-writing|Poquet et al. (2026)]] constataram que a carga cognitiva autorrelatada não diferiu significativamente entre perfis de descarga que iam de 80% a 2% na autoria de ensaios, enquanto os que mais descarregavam ainda assim relataram a maior demanda mental.
 
-[[ai-literacy-assessment-misalignment|Um estudo que construiu medidas paralelas autorrelatadas e objetivas de letramento em IA de professores]] concluiu **concordância fraca entre os fatores de autorrelato e objetivos (r = 0,07 a r = 0,24)** em uma amostra de 288 professores. A análise fatorial confirmatória apoiou a validade de construto de ambas as medidas, ao mesmo tempo que mostrava uma **correlação baixa entre os fatores de autorrelato e objetivos**. Os dois instrumentos eram críveis; eles simplesmente mediam coisas diferentes. Na amostra completa de 288 professores, as correlações entre os fatores objetivos e autorrelatados iam de r = 0,07 a r = 0,24, e a [[latent-profile-analysis|análise de perfis latentes]] encontrou 43 professores que se classificaram alto enquanto pontuavam mais baixo na medida objetiva, contra 59 que mostravam o padrão inverso.
+[[ai-literacy-assessment-misalignment|Um estudo que construiu medidas paralelas autorrelatadas e objetivas de letramento em IA de professores]] concluiu **concordância fraca entre os fatores de autorrelato e objetivos (r = 0,07 a r = 0,24)** em uma amostra de 288 professores. A análise fatorial confirmatória apoiou a validade de construto de ambas as medidas, ao mesmo tempo que mostrava uma **correlação baixa entre os fatores de autorrelato e objetivos**. Os dois instrumentos eram críveis; eles simplesmente mediam coisas diferentes.
+
+Dois itens podem fabricar a lacuna. Em [[martinez-genai-accessibility-minnesota-educators-2026|um levantamento com educadores de Minnesota]], 83,1% endossaram a afirmação de que a IA generativa beneficia a acessibilidade, enquanto 31,9% relataram usá-la com esse propósito. O segundo item era de seleção múltipla, de modo que uma não seleção confunde "não usa" com "não viu a opção" — um artefato da redação do item, e não um achado sobre os educadores. Na amostra completa de 288 professores, as correlações entre os fatores objetivo e autorrelatado variaram de r = 0,07 a r = 0,24, e a [[latent-profile-analysis|análise de perfis latentes]] encontrou 43 professores que se avaliaram alto enquanto pontuavam mais baixo na medida objetiva, contra 59 que mostraram o padrão inverso.
 
 O [[jin-glat-genai-literacy-assessment|GLAT]] chega à mesma conclusão pela outra direção: seu teste de desempenho de 20 itens previu o desempenho em tarefas de aprendizagem com apoio de [[generative-ai|IA generativa]] em um estudo *within-subject* com 83 estudantes, **enquanto o letramento autorrelatado em ChatGPT não o fez**. O enquadramento dos autores é direto — os instrumentos dessa área dependem esmagadoramente de pesquisas autorrelatadas, "que capturam competência percebida em vez de real e são propensas a viés e superestimação".
 
@@ -129,11 +131,15 @@ Quatro propriedades separam uma pesquisa que consegue sustentar uma afirmação 
 - **Invariância, quando grupos são comparados.** Uma escala que se comporta de forma diferente entre populações não consegue sustentar uma comparação. O trabalho de [[same-ai-different-pathways|SEM multigrupo]] relata testes de invariância de medição (configuracional, métrica, escalar) junto com seus efeitos indiretos, e a [[genai-thoughtless-use-self-directed-learning-2026|comparação Suíça–China]] concluiu que apenas o valor intrínseco alcançou invariância métrica, e não escalar — uma limitação declarada em vez de escondida, e que restringe o que suas diferenças entre países podem significar.
 - **Uma alternativa de desempenho onde competência é o construto.** Os 20 itens de múltipla escolha do GLAT existem precisamente porque o autorrelato não consegue carregar uma afirmação de competência.
 
+- **Uma escala validada ainda precisa de respondentes que não conseguem ver o tratamento.** Uma escala de pensamento profundo de 26 itens construída para o fim (α = 0,899, KMO = 0,848, quatro dimensões, pilotada com 166 estudantes) foi o único desfecho de um ensaio entre turmas em que os estudantes sabiam qual turma tinha o agente, de modo que sua comparação de 86,50 para 77,80 é uma diferença de autorrelato entre grupos conscientes ([[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang et al., 2026]]).
+
 **A maioria dos instrumentos nesse espaço relata confiabilidade e quase nenhum relata validade.** [[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach et al. (2026)]] citam a revisão de Su et al. de 36 estudos de letramento em IA, que constatou que 63,8% das ferramentas relatavam evidência de confiabilidade e menos de 20% relatavam evidência de validade. A mesma revisão encontrou apenas um instrumento específico de IA generativa, o GAIAS de 27 itens, entre 50 frameworks de [[k-12|K-12]]. Uma escala ser internamente consistente não diz nada sobre se ela mede o construto nomeado em seu título.
 
 Uma pesquisa recente com docentes mostra a falha em sua forma extrema. [[moreira-choez-explainable-ml-faculty-digital-competence-2026|Moreira-Choez et al. (2026)]] administraram 300 itens a 315 docentes universitários, relataram α = 0,997 para a escala total e não conduziram análise fatorial alguma, ainda assim um modelo Naive Bayes classificou corretamente 314 de 315 respondentes (acurácia 0,9968) em faixas de competência baixa, média e alta. Um instrumento cujos itens se comportam como quase duplicatas pode ser previsto quase perfeitamente a partir de um punhado de variáveis demográficas e institucionais porque carrega pouca informação independente: os autores constataram que a afiliação foi o maior contribuinte global em sua análise SHAP, e os pontos de corte que definiam as três faixas não foram retidos.
 
 A redação pré-pós pode fabricar a mudança que relata. Em um piloto de duas coortes de um paciente simulado por IA, [[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]] redigiram os itens pré-encontro como expectativas e os pós-encontro como experiência, de modo que as pontuações de diferença compararam uma expectativa com uma memória. Seu BSLS-P provisório retornou alfas de subescala de −0,39 a 0,87 ao longo das administrações, e conjuntos de itens que não se moveram juntos ainda assim carregaram uma afirmação de segurança psicológica.
+
+A redação consistente não remove a inflação. Quando uma oficina de biblioteca de sessenta minutos pesquisou 43 estudantes do primeiro ano antes e depois com os mesmos itens de cinco pontos, a concordância de que entendiam como o ChatGPT funciona subiu de 38% para 85%, e a confiança em prompts de 51% para 79%. O único item de múltipla escolha sobre como o modelo gera saída passou de 33% para 44%. Um ganho de confiança desse tamanho ao lado de um ganho de conhecimento tão pequeno, numa única sessão, marca o item de confiança como uma resposta à sessão, e não como um [[learning-gains|ganho de aprendizagem]] ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 ## Amostragem, resposta e não resposta
 
@@ -144,6 +150,8 @@ Como as pesquisas são baratas de administrar, os problemas de amostragem costum
 - O [[ai-pedagogical-orientation|estudo de corpo docente]] parte de 90 docentes de [[stem-education|STEM]] de 572 premiados convidados — 16%.
 - A [[student-genai-use-views-writing|pesquisa de sociologia]] obteve 504 respondentes de 844 convidados, e os autores observam que as taxas de resposta variaram por pergunta.
 - O [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|estudo Delphi]] concluiu sua primeira rodada com 17 respondentes, uma limitação que declara abertamente.
+
+- Ondas não pareadas são um defeito separado de uma taxa de resposta baixa. Em um módulo de desenho de graduação de dez semanas, 47 estudantes responderam ao questionário de atitudes na semana 1 e 37 na semana 10, e o relatório nunca declara quantos responderam nas duas vezes, de modo que uma mudança no nível da coorte é descrita sem uma amostra pareada. Nenhum teste, tamanho de efeito ou intervalo de confiança aparece, e ainda assim o movimento no uso autorrelatado de geração de imagens, de 74% de novos usuários para 41% de usuários regulares, é atribuído ao desenho do curso. Isso é um problema de [[assessment-validity|validade de avaliação]] antes de ser estatístico: o atrito e a mudança estão confundidos, e a diferença pareada não pode ser calculada a partir do que foi impresso ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
 
 A autosseleção agrava isso. O [[chatgpt-inoculation-training-verification-2026|estudo de inoculação]] recrutou 782 participantes e reteve 100 casos válidos de uma amostra de conveniência de usuários autorrelatados de ChatGPT; o [[genai-assisted-problem-posing-physics-2026|estudo de física]] teve estudantes se autosselecionando para uma tarefa de crédito extra, pendendo plausivelmente as visões para os complacentes e excluindo céticos.
 
@@ -161,6 +169,8 @@ As respostas construtivas da base de conhecimento são consistentes, e nenhuma d
 - **Triangule.** Os [[genai-over-reliance-learning-2026|designs de métodos mistos]] e a [[mixed-methods-research|pesquisa de métodos mistos]] em geral trocam tamanho de amostra pela capacidade de conferir uma fonte de dados contra outra; a [[ai-vocational-education-training-review|revisão sistemática de educação vocacional]] é instrutiva pelo desequilíbrio, observando que, entre os estudos quantitativos que examinou, 2 dependiam exclusivamente de autorrelato, enquanto 5 usavam apenas medidas objetivas.
 - **Meça o desfecho de que você cuida.** Se a afirmação é sobre aprendizagem, os [[learning-gains|ganhos de aprendizagem]] precisam ser medidos, não inferidos da satisfação.
 
+- **Confira os autorrelatos contra o registro.** [[pinto-student-ownership-ai-agents-code-2026|Pinto et al. (2026)]] perguntaram a 33 estudantes de engenharia de software o que tinham escrito e compararam as respostas com o histórico de commits deles: a autoria relatada não tinha relação com o que os commits declaram, de modo que o relato dos próprios estudantes sobre sua contribuição não podia substituí-lo.
+
 ## Como ler uma afirmação de autorrelato
 
 - Pergunte que tipo de afirmação é. Percepções são território legítimo; comportamento é aproximado; aprendizagem e competência não são alcançáveis por essa via.
@@ -170,6 +180,8 @@ As respostas construtivas da base de conhecimento são consistentes, e nenhuma d
 - Fique atento a designs de fonte única. Se preditores e desfechos vêm ambos do mesmo questionário em um único ponto no tempo, as associações são consistentes com variância de método comum, assim como com a teoria proposta.
 - Trate a satisfação como sinal de design, não como desfecho de aprendizagem. Satisfação alta somada a aprendizagem não testada é a configuração padrão na avaliação de ferramentas de IA, e este corpus mostra as duas divergindo.
 - Prefira estudos que mostram seu trabalho: taxas de resposta declaradas, limitações declaradas, e pelo menos uma fonte de evidência que não venha de perguntar.
+
+- **Verifique qual direção conta como melhoria.** Uma unidade de dez semanas sobre questões sociocientíficas de IA caiu nas quatro dimensões de uma escala de orientação de 1–7 (visão de mundo ecológica de 5,53 para 4,94), e os autores leram a queda como crescimento a partir de evidência de entrevistas; onde a humildade é o alvo, uma pontuação mais baixa é o resultado previsto da aprendizagem ([[chen-leung-ai-ssi-intellectual-humility-2026|Chen e Leung, 2026]]).
 
 ## Ideias equivocadas comuns
 

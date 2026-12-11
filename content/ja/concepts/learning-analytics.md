@@ -1,7 +1,7 @@
 ---
 title: ラーニングアナリティクス
 created: "2026-10-10T22:38:09-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:21:23-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -76,7 +76,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 学習者向けダッシュボードは、その到達範囲と同じ程度にしか優れていません。香港の第 9 学年の執筆研究では、プロンプト分類器はマクロ F1 0.757 に達し、46 人の学生の約 3 分の 1 が 3 つの生成 AI 使用ダッシュボードを開き、写し取りと学習志向の[[prompt-engineering|プロンプティング]]におけるグループ差は信頼できるものではありませんでした（[[learning-analytics-genai-secondary-writing-2026|Fong et al. (2026)]]）。
 
-アナリティクスは、学生が課題に取り組む前にその課題を監査できる。STEM分野の学部生26名を対象とした4回のフォーカスグループでは、ディスカッションボードの知覚有用性はプラットフォームではなくプロンプトの認知的要求水準に沿って変化しており、それゆえ設計上の対応は、作成途中のプロンプトを分類して修正案を提案する教員向けダッシュボードとなっている（[[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]）。検出にはこれと鏡像関係にある盲点がある。5,000件を超えるプロンプトを572問の問題バンクと照合したところ、121件が類似度75の閾値を超え、手作業によるレビューで74件が解答を求めるものと確認されたため、逐語的なコピーは可視化されたが言い換えは可視化されなかった（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]）。
+アナリティクスは、学生が課題に取り組む前にその課題を監査できる。STEM分野の[[undergraduate-education|学部生]]26名を対象とした4回のフォーカスグループでは、ディスカッションボードの知覚有用性はプラットフォームではなくプロンプトの認知的要求水準に沿って変化しており、それゆえ設計上の対応は、作成途中のプロンプトを分類して修正案を提案する教員向けダッシュボードとなっている（[[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]）。検出にはこれと鏡像関係にある盲点がある。5,000件を超えるプロンプトを572問の問題バンクと照合したところ、121件が類似度75の閾値を超え、手作業によるレビューで74件が解答を求めるものと確認されたため、逐語的なコピーは可視化されたが言い換えは可視化されなかった（[[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski, Barry and Dosse, 2026]]）。
 
 [[qualitative-research|質的]]データの頻度符号化は入口であり、判定ではありません。10 人の参加者の研究では、ある教師は頻度符号化を生産的な入り方として読み、他の教師はそれが希だが決定的な回答を覆い隠すと警告しました。そのため設計は、すべての集約ビューを学生の原文のテキストに結び戻しています（[[wordstream-glass-learning-analytics|Nguyen et al. (2026)]]）。
 
@@ -103,6 +103,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - フィードバックのために集められた痕跡と、評点のために集められた痕跡は、別の行動です。学習者が、ある記録が評価されるかもしれないと知ると、その記録が見せるものを管理するようになるため、ログは学習そのものと同じ程度に、学習の提示を測っていることになります（[[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]）。
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins and Lindín Soriano (2026)]]は、学生が、リスクのある学生についてのアナリティクスに職員や機関が行動を起こすことを、同じ情報を自分自身の意思決定に用いることよりも強く期待していることを見いだしました。これは、自己調整の支援として提示されるアナリティクスにおける期待のずれを示しています。
+
+- **家族に向けたアナリティクスは、独立したステークホルダーの問題である。** 16人の中学生と10人の養育者へのデザインワークショップとインタビューは、習熟度バーが具体的な支援の決定に結びつかない限り養育者にほとんど指針を与えないことを見いだした。一方、学生は養育者の関与が有効になる時を自分で制御したいと考えていた（[[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]）。したがって同じ進捗の信号が、一方の家族にとっては監視を、他方にとっては目標の見直しを支える。これは可視化の問題ではなく、実行可能性の問題である。
 
 ## 方法とネットワーク分析
 
@@ -145,6 +147,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 ダッシュボードと早期警報のシステムは[[automation-bias|自動化バイアス]]のリスクを集中させます。旗は判断を主張し、人はそれが検査されたからではなく存在するから受け入れうるのです。
 
 マルチモーダルな指標を一定に保ち、ナラティブな説明だけを加えると、教員養成課程の学生の解釈（η² = 0.166）と意味構築（η² = 0.220）が高まりましたが、実行可能な変容は動きませんでした。ボトルネックはデータではなく、解釈の層でした（[[liu-teaching-analytics-dashboard-2026|Liu ら（2026年）]]）。
+
+**教師が学生の作業を変えられるとき、ダッシュボードは実践を変える。** 3人の中等数学の教師が、同じ課題に対して同じ対話型ダッシュボードを使い、毎回同じ順序をたどった——提出物を監視し、介入し、省察を促す——が、その目的は異なっていた。集合的な検証、学生主導の試行、教師主導の検証である（[[rohana-touma-dashboard-formative-assessment-mathematics-2027|Rohana-Touma & Olsher, 2027]]）。彼らの実践を通常のアナリティクスから分けたのは編集可能性だった。教師は学生の提出物を変更し、正方形らしさを示すはずの図に長方形を加え、それを投影して戻し、学生の推論の表示を、クラスが答えなければならない反例に変えることができた。推論を可視化するだけのアナリティクス層は、介入を教師が即興でできること次第にしてしまう。
 
 ## よくある誤解
 

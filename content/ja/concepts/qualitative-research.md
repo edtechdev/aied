@@ -1,13 +1,13 @@
 ---
 title: 質的研究
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 type: concept
 research_method: [interviews, case study]
 confidence: high
 methods: [qualitative-research, research-methods-aied]
 translation_of: concepts/qualitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -52,21 +52,28 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 現象学的アプローチは、ある現象の*生きられた経験* — AIと学ぶとはどのようなことか — を研究します。一方フェノメノグラフィーは、人々がある現象を経験し理解する*質的に異なる仕方*を研究し（「記述のカテゴリー」を生み出します）。[[absent-cognitive-baseline-2026|The Absent Cognitive Baseline]]は、AIの下での[[self-assessment|自己評価]]に関する生徒の生きられた経験に依拠して、構造的な隔たりを理論化しています。[[metacognitively-discordant-completion-genai-2026|ある現象学的研究]]は、理解していないことを自覚しながらAIを使って課題を仕上げる経験を捉えています。[[genai-runaway-object-math-higher-ed|社会文化的・解釈学的研究]]は、GenAIが[[math-education|数学]]の学問的実践の中でどう「暴走する対象」になるかを分析しています。
 
 ### 談話分析
-談話分析は、使用されている言語がどう意味、アイデンティティ、権力を構築するかを検討し、教室での会話、書かれたテキスト、相互行為の連続を分析します。[[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]]は、教室の相互行為の理解における方言バイアスを軽減するため、長期的な教室の*談話分析*（ここでは計算機に支援されたもの）を行っています。[[scaffolding-critical-engagement-genai-minority-students|少数民族の予備学生に関する研究]]は、[[prompt-engineering|プロンプトエンジニアリング]]の課題における協同的な*談話*を分析しています。談話分析は、[[educational-nlp|教育NLP]]と組み合わせられることで、質的解釈と計算論的手法とを橋渡しします。
 
-[[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal（2026年）]]は、談話のコード化が数えられる規則として表されることで、どう監査可能になるかを示しています。366件の要旨と91,405トークンにわたり、行為者が述語の前に現れ、その間に介在する語が6語以内であるときにのみ連関が数えられ、名詞的な近接は除外されます。そのため「[[governance|AIガバナンス]]」がAIが統治している証拠として数えられることは決してありません。これは依存構造の解析ではなく、規則に基づく近似であり、その限界は設計において明示されています。
+談話分析は、使用されている言語がどう意味、アイデンティティ、権力を構築するかを検討します。この文献では、それは二つの異なる素材の上で走ります。第一は制度的なテキストです。[[yarwood-assessment-policy-power-cda-2026|Yarwood（2026）]]は英国の五つの大学の評価ポリシーをフェアクラフの三つの次元で読み、効率、監視、標準化、司牧的権力が枠づけを行っていることを見いだします。[[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes 他（2026）]]は構成的整合の指針の 14 文書を同じように読みます。
+
+第二の素材は発話です。[[dewitt-conflicted-student-generative-ai-2026|Dewitt 他（2026）]]は、ツールを使いながらも著者性の感覚を保とうと修辞的に働く学生を記述し、[[mills-genai-misconceptions-middle-school-2026|Mills と Morrison（2026）]]は、学生が生成 AI に何ができるかについてどう語るかのフェアクラフ的な読みと、再帰的なテーマ分析を対にしています。
+
+第三の素材はこの分野にとって新しいものです。機械が生成したコーパスです。[[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]]はモデルに長い教室の談話を判定させ、[[scaffolding-critical-engagement-genai-minority-students|少数民族の予備コースの学生の研究]]は[[prompt-engineering|プロンプトエンジニアリング]]課題における協働的な談話を分析します。得られるのは規模で、代償は根拠です。
+
+[[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal（2026年）]]は、談話のコード化が数えられる規則として表されることで、どう監査可能になるかを示しています。366件の要旨と91,405トークンにわたり、行為者が述語の前に現れ、その間に介在する語が6語以内であるときにのみ連関が数えられ、名詞的な近接は除外されます。そのため「[[governance|AIガバナンス]]」がAIが統治している証拠として数えられることは決してありません。これは依存構造の解析ではなく、規則に基づく近似であり、その限界は設計において明示されています。その取引こそが[[educational-nlp|教育 NLP]]が談話の仕事に提供するものであり、研究者がデータへの没入によって獲得する読みの代わりに、規模と検査可能性を与えます。
 
 ### 観察とエスノグラフィー
 観察研究は文脈の中の行動を見守ります。エスノグラフィーはこれを、しばしば研究者が参与観察者となる、ある場の持続的で没入的な研究に拡張します。[[trio-ethnography-llm-programming-education|トリオ・エスノグラフィー]]は、LLMに支援されたプログラミング教育において、生徒の解釈がどう進化するかを跡づけています。[[zha-ai-literacy-biology-case-study|教室のケーススタディ]]は、[[biology-education|生物学]]における[[ai-literacy|AIリテラシー]]の統合を観察しています。観察的な方法は、報告された行動ではなく、*実際の*行動（学習者がAIで何をするか）を捉えます。これは、態度の[[educational-measurement|量的測定]]を支配している自己報告式の調査を補完するものです。
 
 ### ケーススタディ
-ケーススタディは、境界づけられた事例（一つのコース、一つの機関、一人の学習者）を複数のデータ源を用いて深く調査するものです。[[drummond-genai-business-schools-framework-2026|ビジネススクールのケーススタディ]]は、GenAIについて生徒の視点から得られた教授・学習の枠組みを生成しています。[[zha-ai-literacy-biology-case-study|生物学のケーススタディ]]は、AIリテラシーの統合を記録しています。ケーススタディは幅と深みを交換するもので、一般化よりも理論生成と移転可能な洞察において強みを持ちます。[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026年）]]は、パレスチナの3つの大学にわたる視覚に障害のある学部生21名について、半構造化インタビューのテーマ分析を用いて、GenAIが[[inclusive-learning|インクルーシブな学び]]のための[[assistive-technology|支援技術]]としてどう機能するかを示す、質的なケーススタディを提供しています。これは、量的測定が見落とすメカニズム（個別化された適応、教師の増強、教育の機会均等）を浮き彫りにする、ケーススタディ研究の一例です。
+ケーススタディは、境界づけられた事例（一つのコース、一つの機関、一人の学習者）を複数のデータ源を用いて深く調査するものです。[[drummond-genai-business-schools-framework-2026|ビジネススクールのケーススタディ]]は、GenAIについて生徒の視点から得られた教授・学習の枠組みを生成しています。[[zha-ai-literacy-biology-case-study|生物学のケーススタディ]]は、AIリテラシーの統合を記録しています。ケーススタディは幅と深みを交換するもので、一般化よりも理論生成と移転可能な洞察において強みを持ちます。[[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al.（2026年）]]は、パレスチナの3つの大学にわたる視覚に障害のある[[undergraduate-education|学部生]]21名について、半構造化インタビューのテーマ分析を用いて、GenAIが[[inclusive-learning|インクルーシブな学び]]のための[[assistive-technology|支援技術]]としてどう機能するかを示す、質的なケーススタディを提供しています。これは、量的測定が見落とすメカニズム（個別化された適応、教師の増強、教育の機会均等）を浮き彫りにする、ケーススタディ研究の一例です。
 - 選択された変動は、見出された変動ではありません。241名の調査対象学生から、熟達度、性別、GenAI利用歴が異なるよう選ばれたEFL学習者3名は、3つの課題にわたって著しく分岐する感情的軌跡をたどりましたが、最大変動の事例は、その軌跡がどれほど一般的かを推定することはできません([[wu-efl-emotional-dynamics-genai-writing-2026|Wu、Yang、Lin (2026)]])。
 
 [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan（2026年）]]は、ある教師と生徒8名について、ビデオ、警報システム自身のログ、刺激想起インタビューを三角測定しています。感情的な信号は、教師の応答を通じてのみ意味を獲得したことを示しており、独立したコード化も感情検出の検証もない、単一の筆者による二段階のエピソードコード化は、一人のコード化者によるケース分析が保証できるものの限界を示しています。
 
 ### インタビューとフォーカスグループ
 半構造化**インタビュー**と**フォーカスグループ**は、上記のすべてのアプローチにわたって主要なデータ収集の手段です。それらは豊かで文脈に即した語りを引き出します。この知識ベースの質的コーパスは、実質的にインタビュー（例えば[[genai-expertise-pathways-sysadmin|専門性への経路]]）とフォーカスグループ（例えば[[t2i-competence-paradox-2026|テキスト-to-画像における能力のパラドックス]]、[[ai-adult-learning-guidelines-dis2026|Reddig (2026)]]）の上に成り立っています。質は、入念な質問の設計、変動を見込んだ標本抽出、厳密な分析に依存します。
+
+Dyer らは、22 人の若者と 12 回の投機的な参加型ワークショップと 4 回の一対一のセッションを行い、[[conversational-ai|チャットボット]]で何をしてきたかを尋ねるのではなく、ツールを彼らの前に置いて試し、壊し、想像し直させました。コラージュ、プラカード、ジンが引き出しの多くを担い、追加の支援ニーズのある学校でのセッションは、ほとんど言葉を発しない参加者のために作られた協働設計のプロトコルに従いました。分析はポスト質的で、網羅的なコーディングではなく、不一致、外れ値の瞬間、データの「輝き」を求め、著者らは信頼性の統計も飽和も主張しません。それは上記の基準とは異なる根拠です。狙いは移転可能なメカニズムではなく、より鋭い不一致なのです（[[dyer-young-people-generative-ai-learning-spaces-2026|Dyer 他（2026）]]）。
 
 ## 質的研究が知識ベースに現れる仕方
 

@@ -1,7 +1,7 @@
 ---
 title: Educazione alla psicologia
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,7 +11,7 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
@@ -48,7 +48,7 @@ Separare le due è l'intero problema dell'IA della disciplina. Ciò che si sa su
 
 ## Perché la psicologia domina la letteratura
 
-Tre condizioni spiegano il volume. I dipartimenti di psicologia gestiscono gruppi di partecipanti, quindi reclutare qualche centinaio di laureandi per compilare un questionario costa quasi nulla. La scholarship of teaching and learning è ben affermata nella disciplina, il che dà ai docenti una via per pubblicare lavori a livello di corso che medicina e giurisprudenza instradano principalmente attraverso l'accreditamento. E i costrutti che il campo studia — motivazione, autoefficacia, feedback, [[critical-thinking|pensiero critico]] — sono gli stessi costrutti che la letteratura sull'IA vuole misurare, il che fa della psicologia il luogo naturale per sviluppare e validare strumenti.
+Tre condizioni spiegano il volume. I dipartimenti di psicologia gestiscono gruppi di partecipanti, quindi reclutare qualche centinaio di [[undergraduate-education|studenti universitari]] per compilare un questionario costa quasi nulla. La scholarship of teaching and learning è ben affermata nella disciplina, il che dà ai docenti una via per pubblicare lavori a livello di corso che medicina e giurisprudenza instradano principalmente attraverso l'accreditamento. E i costrutti che il campo studia — motivazione, autoefficacia, feedback, [[critical-thinking|pensiero critico]] — sono gli stessi costrutti che la letteratura sull'IA vuole misurare, il che fa della psicologia il luogo naturale per sviluppare e validare strumenti.
 
 Il risultato è una letteratura in cui la disciplina è lo scenario piuttosto che il soggetto. Un questionario a 991 laureandi di cinque università, 300 dei quali studenti di psicologia, ti dice come usano l'IA gli studenti in generale; non ti dice se una laurea in psicologia dovrebbe richiedere un corso di statistica in cui lo strumento è vietato. Entrambe le domande valgono la pena di essere poste, ed è per la seconda che esiste la distinzione.
 
@@ -69,6 +69,8 @@ La psicologia clinica è dove l'IA entra come questione professionale piuttosto 
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya e Brown]] hanno usato GPT-4o come cliente simulato per tirocinanti di counseling. Nove trascrizioni e un focus group di quattro persone sono un'evidenza sottile, ma il pattern è specifico: il [[simulation|simulatore]] ha abbassato l'ansia da performance e costruito fiducia, mentre il cliente era troppo accondiscendente, non portava alcuna sfumatura emotiva e restava culturalmente neutro — rimuovendo esattamente la resistenza e le dinamiche identitarie che la formazione al counseling esiste per esercitare.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] hanno modellizzato 286 studenti di psicologia e tirocinanti di psicoterapia su sei domini e hanno trovato da tre a quattro classi latenti in ciascuno. Non esiste un tirocinante medio: scetticismo, ansia di apprendimento, ansia sul lavoro e preoccupazione per il rischio formano profili separati, e i profili differiscono a seconda che lo strumento sia un aiuto al feedback o un raccomandatore di trattamento.
+
+Un secondo studio su clienti simulati passa dall'ansia alla valutazione. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez e González-Martín (2026)]] hanno fatto intervistare a 21 studenti dell'ultimo anno un paziente LLM e somministrare lo screening Columbia: la fiducia è salita, ma il 38,1% collocava il paziente sotto la categoria ad alto rischio, e la codifica delle trascrizioni divideva gli errori tra domande mai poste e rivelazioni poi ritirate.
 
 ## Cosa sanno, credono e fanno gli studenti di psicologia
 

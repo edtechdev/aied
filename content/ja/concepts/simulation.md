@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: シミュレーション
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:13:40-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -44,6 +44,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ### AI とシミュレーション
 
 - **AI搭載環境:** 適応型シミュレーションは学習者の状態に応じて難易度やシナリオを調整し、[[adaptive-learning|適応学習]]および[[reinforcement-learning|強化学習]]に基づくコーチングと結び付く。
+- **資格取得の準備としての仮想患者：** 600 時間のドイツ語看護コースに AI 仮想患者プラットフォームを追加すると、B2 試験の初回不合格が 66.7% から 25.0% に減り（n = 25）、その伸びは能動的な話すことに集中していた（[[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich et al. (2026)]]）。
 - **[[virtual-and-augmented-reality|仮想環境]]とAI層は分離可能な効果をもたらす。** 9年生のオームの法則を扱う3週間の単元では、調整後の到達度がAI支援付き仮想実験室で30点中23.45、AIなしの同一実験室で20.51、物理実験室で16.57であった([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li and Ahmad (2026)]])。既存のクラスをそのまま割り当て、それぞれ異なる教師が担当したため、これはエージェント単独の効果ではなく、3つの授業形態を記述したものである。ウイルス学の実験室モジュールは逆の帰属の問題を示す。そのクラスは仮想実習をはるかに高い頻度で通過したが、シミュレーションにはコースのグラフ、根拠づけられたアシスタント、適応的なルーティングが伴っていたため、それ自体の寄与は分離できない（[[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]）。
 
 - **プロンプト生成シミュレーションによって、オーダーメイドの実験室が手の届くものになる。** 教員は、再利用可能なプロンプトテンプレートから、授業が必要とするトピックのブラウザ実行モデル(スライダー、アニメーション、時間依存グラフ)を生成でき、既存の公開シミュレーションのうち最も近いものをそのまま受け入れる代わりに、各モデルを二度——まず技術的に、次に既知の解析解と照合して——検証できる([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025]])。
@@ -74,7 +75,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **エージェンシーは設計される層であり、技術の性質ではない。** [[theelen-classroom-simulations-four-layer-framework-2026|Theelen et al. (2026)]]は、シミュレーションを没入水準ではなく、表象される実践、シミュレートされる状況、エージェンシーと適応がどのように分散されるか、そして学習がどのように編成されるかによって分類する。
 - **デジタルツインはハードウェアの請求書を伴うシミュレーションであり、その請求書が誰が参加できるかを形づくる。** [[engineering-education|工学]]および STEM の[[higher-ed|高等教育]]におけるデジタルツインの 11 件の研究を対象とした[[meta-analysis-systematic-review|システマティックレビュー]]では、すべての実装がリアルタイム同期を備えた動作するプロトタイプを提供していたが、統計的に有意な[[learning-gains|学習の伸び]]を報告したのは 3 件のみであった。5 件の研究では物理的な実機装置が同時利用を 1–3 名の学生に制限しており、社会的相互作用の減少が、6 件で最も多く挙げられた教育上の課題であった([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al. (2026)]])。
 - **エージェントベースのシミュレーションは、[[metacognition|メタ認知]]理論を検証可能なシステムとしてモデル化できる。** 5 水準の AMERT モデルと NetLogo シミュレーションを組み合わせた、デジタルツインに着想を得たエージェントベースのフレームワークにより、研究者は学習者のアーキタイプと課題条件を変化させ、メタ認知の軌跡を観察できるようになった。ただし著者らは、その出力は仮説の生成であり、実際の学習者についての証拠ではないと強調している([[agent-based-digital-twin-metacognition-2026|Guo, 2026]])。シミュレーションは、そうでなければ観察が難しい理論のための仮想実験室となる。
-- **推論の伸びは、あらかじめ脚本化されたケースの内部で測定されたものである。** 学部[[medical-education|医学教育]]における AI ベースの臨床シミュレーションに関する 30 件の研究のスコーピングレビューでは、そのうち 23 件(76.7%)がテキストベースの仮想患者またはチャットボットに基づいており、ケースの大半は、あらかじめ選択されたデータ要素と限られた変動性を持つ、範囲の限定されたものであった([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]])。したがって、報告された臨床推論の伸びは、厳選されたシナリオ内での遂行を記述しているのであり、よく定義されていない状況を扱う力を示すものではない。このレビューのより持続的な貢献はプロセスの証拠である。タイムスタンプ付きのログと対話記録は、診断遂行が弱い背後にある狭いデータ収集、修正されない仮説、過信を明らかにしたが、筆記試験ではこれらは見えない。
+- **推論の伸びは、あらかじめ脚本化されたケースの内部で測定されたものである。** [[undergraduate-education|学部]]の[[medical-education|医学教育]]における AI ベースの臨床シミュレーションに関する 30 件の研究のスコーピングレビューでは、そのうち 23 件(76.7%)がテキストベースの仮想患者またはチャットボットに基づいており、ケースの大半は、あらかじめ選択されたデータ要素と限られた変動性を持つ、範囲の限定されたものであった([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]])。したがって、報告された臨床推論の伸びは、厳選されたシナリオ内での遂行を記述しているのであり、よく定義されていない状況を扱う力を示すものではない。このレビューのより持続的な貢献はプロセスの証拠である。タイムスタンプ付きのログと対話記録は、診断遂行が弱い背後にある狭いデータ収集、修正されない仮説、過信を明らかにしたが、筆記試験ではこれらは見えない。
 
 - **シミュレーションの価値を決定する単位はカリキュラムである。** Curricular Bridge Modelは、シミュレーションの費用対効果がプラットフォームの忠実度ではなく、プログラム全体で経験をどのように順序づけるか——文脈の再利用、推論要求の変動、進捗に資するエビデンス——に依存すると論じている([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]])。
 - **シミュレートされたクライエントはエビデンスを追い越した。** カウンセラー教育における生成AIに関する14件の情報源を対象としたスコーピングレビューでは、AIによるシミュレート・クライエントが最も支配的な応用であることが示されたが、訓練者のコンピテンシーを測定した研究、比較条件を設けた研究、危機対応やリスクアセスメントのシナリオを検証した研究は一つもなかった([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman et al., 2026]])。
@@ -84,6 +85,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 シミュレーションは[[active-learning|アクティブラーニング]]、[[adaptive-learning|適応学習]]、[[pedagogical-agent|教育的エージェント]]と結びつきます。それは経験的・[[constructivist|構成主義]]的な学習のためのメカニズムであり、適応的で現実的な練習環境を生み出す AI の能力によって増幅されます。
 
 シミュレーションベースの学習は今や、合成の患者、学生、ロールプレイの相手を含み、[[ai-avatars-and-synthetic-instructors|AIアバターと合成講師]]は、それらの同意、開示、人物としての忠実性の問題が、機器やシナリオの忠実性とは同じではないと論じています。
+
+## シミュレーションという語が適切でなくなる場所
+
+この文献では三つのものがシミュレーションと呼ばれており、それらは異なる技能を教える。**仮想実験室**は装置をシミュレートするので、すべての測定値は計算され、すべての失敗は設計されている。それは実験のモデルである。**遠隔実験室**は何もシミュレートしない。装置と測定は本物で、欠けているのは部屋だけである。**デジタルツイン**は物理系の生きた計算上の対応物をその隣に保つので、学生はモデルが予測したことと装置が実際に行ったことを比較できる。
+
+この区別は、ある研究が何を主張できるかに影響する。仮想実験室を「シミュレーション」、遠隔実験室を「ハンズオン」と呼ぶ比較は、二つの異なるものを同時に検証しており、公表された研究はこれを日常的に行っている。[[virtual-labs|仮想実験室と遠隔実験室]]は、それらの配置とそれらについての証拠を扱う。シミュレーションは世界を置き換えるモデルを扱うのだ。
 
 ## 委譲できないもの
 

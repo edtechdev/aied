@@ -9,9 +9,9 @@ discipline: [teacher education]
 level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/sustainability"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ Sejumlah karya yang terus bertambah memperlakukan AI sebagai alat *untuk* [[envi
 - **Kurikulum terintegrasi AI yang membangun kesadaran keberlanjutan.** [[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]] mengusulkan kerangka AI-SEE (digerakkan oleh kecerdasan, diberdayakan oleh teknologi hijau, dipimpin oleh tanggung jawab, terintegrasi dengan praktik), yang mengintegrasikan AI di seluruh [[curriculum-design|kurikulum]] sebagai [[scaffolding|perancah]] kognitif dan sumber daya untuk analisis keberlanjutan tingkat sistem. Dalam studi kasus teknik dengan 144 siswa, kerangka ini meningkatkan kesadaran keberlanjutan dan menghasilkan [[student-engagement|keterlibatan]] perilaku pada tingkat personal, akademik, profesional, dan sosial, dengan difusi sosial melampaui ruang kelas.
 - **AI dalam pendidikan hijau dan berkelanjutan.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] menemukan bahwa [[learning-design|desain pembelajaran]] berbantuan AI di bawah kendala Pedagogi Pembangunan Berkelanjutan memperbaiki alur kerja guru dan desain [[pedagogy|pedagogis]]. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] menemukan bahwa penggunaan praktis AI oleh guru dalam bidang sains/energi hijau dan keterlibatan mereka dalam mengembangkan materi yang selaras ESD — lebih daripada pengetahuan atau sikap abstrak tentang AI — memprediksi kapasitas mereka untuk mengintegrasikan AI ke dalam [[k-12|pendidikan energi hijau]].
 - **Keberlanjutan sebagai proyek berbasis nilai.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]] berargumen bahwa kontribusi AI terhadap pendidikan berkelanjutan bersifat bersyarat dan dimediasi tata kelola: AI mendukung keberlanjutan hanya ketika adopsinya disubordinasikan pada nilai pendidikan yang eksplisit dan tujuan yang berpusat pada manusia, bukan pada teknologisasi dan komodifikasi. Ini mengaitkan keberlanjutan dengan [[ethics|etika]] dan [[critical-pedagogy|pedagogi kritis]].
+
+Bukti bagi jalur afektif lebih tipis daripada pembingkaiannya. Dalam sebuah demonstrasi kecil, gambar lanskap tercemar yang diisi secara generatif menghasilkan sekitar dua kali gairah elektrodermal dibandingkan foto asli, sementara empati dan rasa tanggung jawab tidak diukur ([[lim-ai-wearables-environmental-empathy-2024|Lim dkk., 2024]]).
 
 ## Membuat AI itu sendiri berkelanjutan
 

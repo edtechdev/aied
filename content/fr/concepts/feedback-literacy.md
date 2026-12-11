@@ -1,7 +1,7 @@
 ---
 title: "Littératie en rétroaction"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-08T16:40:12-05:00"
+updated: "2026-12-10T17:50:11-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,7 +10,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,7 @@ La littératie en rétroaction est largement pensée comme un ensemble de capaci
 
 - **La littératie en rétroaction peut s'enseigner, et l'IA peut fournir le matériau d'exercice.** Un guide conceptuel propose aux enseignants de générer un spectre gradué d'échantillons de travaux produits par l'IA, répondant à tous, à certains ou à aucun des critères, puis de conduire les étudiants à travers une critique modélisée, une analyse guidée en classe et une évaluation autonome ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington et Hock (2026)]]).
 - **La littératie en rétroaction est la voie allant de la rétroaction par IA à l'autorégulation.** Dans une étude à deux vagues menée auprès de 520 étudiants de premier cycle chinois, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] a constaté que la littératie en rétroaction expliquait 32.4 % de l'association entre l'usage de la rétroaction de l'IA générative et l'autorégulation ultérieure de l'écriture, contre 9.1 % par le biais d'une anxiété rédactionnelle plus faible.
+- **Sonder est une capacité à part entière, pas seulement plus de recherche d'information.** Une échelle de comportements de littératie en rétroaction par IA à 26 items, validée auprès de 489 étudiants chinois de premier cycle, sépare la recherche d'information du *sondage et de l'interaction* : demander des raisons, contester une recommandation et présenter des preuves contre elle ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma et Tu (2026)]]). Son réseau d'items plaçait le jugement de crédibilité et l'interaction critique dans un même groupe dense, le fait de juger si un conseil correspond à son besoin et de l'appliquer à la tâche en cours constituant les ponts les plus forts vers les autres dimensions.
 
 ## Pourquoi la littératie en rétroaction importe pour l'IA en éducation
 

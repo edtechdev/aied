@@ -5,9 +5,9 @@ type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-11T00:12:03-05:00"
 translation_of: "concepts/game-based-learning"
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -32,7 +32,7 @@ connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-b
 - کھیل پر مبنی سیکھنا خود کھیل کو سیکھنے کا ذریعہ بناتا ہے — آپ کھیلتے ہوئے سیکھتے ہیں۔ گیمیفیکیشن محض کسی غیر کھیل سرگرمی پر پوائنٹس، بیجز اور لیولز کی تہہ چڑھا دیتی ہے۔ آپ کے خیال میں اصل سیکھنے پر اِن دونوں کا اثر کتنا مختلف ہے، اور قلیل مدتی شمولیت پر کتنا؟
 - ایک تقابلی جائزے نے پایا کہ کھیل پر مبنی سیکھنا غیر رسمی ماحول میں زیادہ عام تھا جبکہ گیمیفیکیشن رسمی کلاسروں پر حاوی رہی اور پروجیکٹ پر مبنی سیکھنے کو ترجیح دیتی رہی۔ آپ کے خیال میں ہر طریقے کو الگ ٹھکانہ کیوں ملا — اور یہ ہمیں اِس بارے میں کیا بتاتا ہے کہ ہر ایک کہاں بہتر کام کرتا ہے؟
 - گیمیفیکیشن خود تعین نظریے میں جڑی ہے — [[agency|خودمختاری]]، اہلیت، تعلق۔ اگر محرکیت اِن ضرورتوں کی تکمیل کے بارے میں ہے، تو پوائنٹس اور بیجز کا نظام اِس بات پر کامیاب یا ناکام کیوں ہو سکتا ہے کہ وہ سمجھی جانے والی کوشش اور توجہ کو کس طرح تشکیل دیتا ہے؟
-- [[research-methods-aied|تحقیق]] بتاتی ہے کہ کھیل نما اور AI سے معاون ڈیزائنوں کا محرکاتی فائدہ اِس بات پر منحصر ہے کہ وہ سمجھے جانے والے کام کے بوجھ اور توجہ کو کس طرح تشکیل دیتے ہیں، نہ کہ صرف گیمیفیکیشن پر۔ آپ نے کب دیکھا ہے کہ کسی کھیل یا بیجز نے شمولیت بڑھائی مگر سیکھنا واقعی بہتر نہیں ہوا — یا اِس کے برعکس؟
+- گیمیفیکیشن کو اکثر بذاتِ خود محرکیت بڑھانے والا سمجھ لیا جاتا ہے۔ کسی کھیل کو سیکھنے میں بہتری کا سہرا دینے سے پہلے [[research-methods-aied|تحقیق]] کو سمجھی جانے والی کوشش اور توجہ کے بارے میں کیا دکھانا ہوگا؟ آپ نے کب دیکھا ہے کہ کسی کھیل یا بیجز نے شمولیت بڑھائی مگر سیکھنا واقعی بہتر نہیں ہوا — یا اِس کے برعکس؟
 
 ## تعارف
 
@@ -46,12 +46,16 @@ GBL [[motivation|تحریک]]، [[student-engagement|طلبہ کی شمولیت]
 
 - **AI-GBL کی افادیت:** AI سے معاون کھیل پر مبنی سیکھنے کے 55 مطالعات پر محیط [[meta-analysis-systematic-review|میٹا تجزیہ]] علم، داخلی محرکیت اور جذباتی شمولیت میں فوائد کی اطلاع دیتا ہے، مگر صرف 4 مطالعات (7%) اُس کی اعلیٰ معیار کی حد پر پورا اترے اور صرف 4 (7%) [[rct|RCTs]] تھے ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]])۔ افادیت کا انحصار AI میکانزم کو کسی بیان کردہ [[learning-theories|سیکھنے کے نظریے]] کے ساتھ ہم آہنگ کرنے پر تھا۔
 
+- **سیکھے گئے ماڈل شاذ و نادر ہی لوپ بند کرتے ہیں، اور صاف آزمائش بے نتیجہ رہی۔** کھیلوں میں ML کے 49 مطالعات کے PRISMA جائزے نے پایا کہ زیادہ تر ماڈل صرف کھیل کی پیش گوئی کرتے ہیں — 31 میں سے پانچ سیکھنے والے کی سطح پر تصدیق شدہ، دو نے سیکھی ہوئی پالیسی استعمال کی — اور اُس کی سب سے بڑی بے ترتیب آزمائش نے کھیل کی پیش رفت بڑھائی (5.60 بمقابلہ 4.49 لیول) مگر سیکھنے کے فوائد نہیں بڑھائے (6.60 بمقابلہ 6.87 پوائنٹس، p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]])۔
+
 - **[[generative-ai|GenAI]] بطور کھیل کا مصنف، نہ کہ کھلاڑی:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] نے ایک ماڈل سے آف لائن اسرار رول پلے کھیل کے لیے سات کردار اور بیانیہ مواد تیار کرایا، اور پھر یہ کھیل 42 فی بازو بے ترتیب آزمائش میں اُسی مدرس کے لیکچر کو پیچھے چھوڑ گیا (جزوی *η*² = 0.566)۔ طلبہ نے کبھی AI استعمال نہیں کیا، اِس لیے اثر فارمیٹ کا ہے۔
 
 - **طلبہ بطور کھلاڑی نہیں بلکہ کھیل کے ڈیزائنر:** [[karampa-students-game-designers-ai-literacy-2026|Karampa et al. (2026)]] نے 8-12 سال کے 22 پرائمری طلبہ سے غلط معلومات کے بارے میں ایک ایگمینٹڈ اسکیپ بورڈ کھیل ڈیزائن کرایا، جس میں [[project-based-learning|پروجیکٹ پر مبنی سیکھنے]] کو [[design-thinking|ڈیزائن سوچ]] اور Room2Educ8 ایسکیپ روم فریم ورک کے ساتھ جوڑا گیا۔ 20 آئٹم DigComp 3.0 سوالنامے پر مجموعی [[ai-literacy|AI خواندگی]] 5 نکاتی پیمانے پر 3.684 سے 4.309 تک بڑھی، t(21) = −21.086، p < .001، اور پانچوں قابلیتی شعبے بہتر ہوئے۔ کلاس نے AI پرامپٹس کے ساتھ 11 تجاویز بنائیں اور اُنہیں ایک قابلِ تعمیر کھیل میں یکجا کیا۔ [[self-report-measures|خود رپورٹ]]، ایک کلاس، اور کوئی کنٹرول گروپ نہیں۔
 
 - **AI کو مکالمہ کوچ اور مشکل انجن میں تقسیم کریں۔** اعلیٰ ثانوی سطح کی کمپیوٹیشنل سوچ کے لیے AI سے بہتر بنائے گئے Roblox ماحول نے GPT-4 غیر کھلاڑی کردار (جو دو سے تین جملوں تک محدود اور جوابات دینے سے روکا گیا تھا) کو ایک قاعدہ پر مبنی انجن کے ساتھ جوڑا جو حل تک لگنے والے وقت اور غلطی کی شرح سے مشکل مقرر کرتا تھا ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]])۔
 - **اندر کھیل چیٹ بوٹ والے ایسکیپ روم۔** دو ماہ کی تعمیر نے K-12 سائبر تحفظ کے لیے براؤزر پر مبنی 3D ایسکیپ روم تیار کیا، جس میں GPT-4o پینل ایک روبوٹ کے طور پر شامل تھا جس سے طلبہ سوال کر سکتے تھے؛ اساتذہ نے دوسرے دور میں حصہ لیا اور پزل کی زنجیر میں ایک شارٹ کٹ بند کر دیا ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]])۔
+
+- **معیار، نہ کہ کھیل، تخلیقی اکائی ہو سکتا ہے۔** Ashley (2026) Standards-to-Simulation فریم ورک تجویز کرتی ہیں: Perplexity AI ریاستی سرٹیفیکیشن کی تیاری کا دستی منگواتا ہے اور قابلیتوں اور علم کی گہرائی کی سطحوں سے منسلک مسودہ آئٹمز خارج کرتا ہے، Gemini Notebook تصدیق شدہ مجموعے کو مطالعے کے نوٹس، دو آوازوں والے پوڈکاسٹ اور ویڈیو اسکرپٹس کے طور پر دوبارہ تعمیر کرتا ہے، اور اثاثے Kahoot، Genially یا مخلوط حقیقت کے منظرنامے میں برآمد کیے جاتے ہیں ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]])۔ دعویٰ کھیل کے بجائے پیداوار کے بارے میں ہے — فیکلٹی کا وقت آئٹمز لکھنے سے اُن کی تصدیق کرنے کی طرف منتقل ہوتا ہے، اور ہر آئٹم لائسنس کے بلیو پرنٹ تک قابلِ سراغ رہتا ہے۔ یہ ایک تصوراتی فریم ورک ہے جس میں کوئی ہم آہنگ گروپ اور کوئی نتیجہ پیمانہ نہیں، چنانچہ یہ اِس بارے میں کچھ نہیں کہتا کہ نتیجے میں بننے والے کھیل جامد جائزہ دستی سے بہتر سکھاتے ہیں یا نہیں۔
 
 ایک اندازہ لگانے والا دور وہ سکھا سکتا ہے جو صرف پرامپٹ لکھنے سے نہیں سکھتا۔ [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo اور Driscoll (2026)]] نے PicPrompt تیار کیا، جس میں ایک کھلاڑی پرامپٹ لکھتا ہے جسے ٹیکسٹ سے تصویر کا ماڈل پیدا کرتا ہے اور میز کے باقی لوگ اصل پرامپٹ کا اندازہ لگاتے ہیں، پھر سب سے قریبی کوشش پر ووٹ ڈالتے ہیں، اور یہ 22 طلبہ کے ساتھ پہلے سے نویں جماعت تک غیر رسمی سیکھنے کی جگہ پر چلایا گیا۔ پرامپٹ لکھنا اور تصویر دیکھنا سبب و متسبب سکھاتا ہے، مگر کسی اور کا پرامپٹ تصویر سے اندازہ لگانا وہ جگہ ہے جہاں دیکھنے والے کی پڑھائی لکھنے والے کے ارادے سے الگ نکلتی ہے، اور یہی الفاظ کے انتخاب اور خصوصیت کو اہم بناتا ہے۔ خود درجہ بند کی گئی پرامپٹ لکھنے کی معلومات چار پوائنٹ کے پیمانے پر 2.23 سے 2.73 تک بڑھی (p = .118, d = 0.35)، اور اُن میں سے جو نے کبھی پرامپٹ نہیں لکھا تھا اُن کا حصہ 22 میں سے 8 سے 1 ہو گیا۔
 

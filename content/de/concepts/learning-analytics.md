@@ -1,7 +1,7 @@
 ---
 title: Lernanalyse
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-10T17:46:14-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,8 @@ Eine ergänzende Forschungsrichtung zielt auf die *Interpretation* der Analytics
 - Eine Datenspur, die für Feedback erhoben wird, und eine, die für eine Note erhoben wird, sind unterschiedliche Verhaltensweisen: Sobald Lernende wissen, dass eine Aufzeichnung bewertet werden könnte, steuern sie, was sie zeigt, sodass das Log die Darstellung des Lernens ebenso misst wie das Lernen selbst ([[nakamura-observability-authenticity-paradox-stem-assessment-2026|Nakamura, 2026]]).
 
 [[lluch-learning-analytics-self-regulation-2026|Lluch Molins und Lindín Soriano (2026)]] fanden, dass Studierende stärker erwarteten, dass Lehrende und Institutionen auf Risikoanalysen reagieren, als dass sie dieselben Informationen für eigene Entscheidungen nutzen, was auf eine Erwartungslücke bei Analytics hindeutet, die als Unterstützung der Selbstregulation präsentiert werden.
+
+- **Familienorientierte Analytics sind ein eigenes Stakeholder-Problem.** Design-Workshops und Interviews mit 16 Schülerinnen und Schülern der Mittelstufe und 10 betreuenden Angehörigen ergaben, dass Fortschrittsbalken den Betreuungspersonen wenig Orientierung boten, solange sie nicht an eine konkrete Unterstützungsentscheidung geknüpft waren, während die Lernenden selbst bestimmen wollten, wann die Beteiligung der Betreuungspersonen aktiviert wird ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]). Dasselbe Fortschrittssignal stützt damit für das eine Familienmitglied das Beobachten und für das andere die Zielrevision, was ein Problem der Umsetzbarkeit und nicht der Visualisierung ist.
 
 ## Methoden und Netzwerkanalyse
 

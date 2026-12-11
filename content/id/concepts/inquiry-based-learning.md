@@ -7,9 +7,9 @@ pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based
 technology: [generative-ai]
 discipline: [stem education]
 confidence: high
-updated: "2026-11-08T11:16:43-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/inquiry-based-learning"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ Pembelajaran berbasis inkuiri berpusat pada pertanyaan yang digerakkan siswa dan
 
 **[[equity-in-ai-education|Keadilan]] dan konteks.** Sebuah kerangka konseptual menjembatani ko-desain AI generatif dengan [[open-education|praktik pendidikan terbuka]] untuk mendukung pengajaran STEM yang dipimpin inkuiri dalam konteks berkekurangan sumber daya, menggunakan [[multilingual-learning|bahan multibahasa]] dan [[simulation|simulasi]] yang dihasilkan AI serta relevan secara kontekstual.
 
-**Perbandingan bukti yang terancah AI.** [[ai-information-extraction-undergraduate-thesis-2026|An dan rekan-rekannya (2026)]] menunjukkan bagaimana sistem ekstraksi informasi bertenaga AI menggeser tinjauan pustaka sarjana dari peringkasan menuju **pengorganisasian dan perbandingan bukti** — siswa bergerak dari membaca terisolasi ke perbandingan lintas studi dan pembenaran berbasis bukti untuk mendukung pembelajaran berbasis riset dan penyelesaian skripsi. Hal ini mengonkretkan bagaimana [[generative-ai|AI]] dapat merancah proses inkuiri dalam riset sarjana [[stem-education|STEM]].
+**Perbandingan bukti yang terancah AI.** [[ai-information-extraction-undergraduate-thesis-2026|An dan rekan-rekannya (2026)]] menunjukkan bagaimana sistem ekstraksi informasi bertenaga AI menggeser tinjauan pustaka [[undergraduate-education|sarjana]] dari peringkasan menuju **pengorganisasian dan perbandingan bukti** — siswa bergerak dari membaca terisolasi ke perbandingan lintas studi dan pembenaran berbasis bukti untuk mendukung pembelajaran berbasis riset dan penyelesaian skripsi. Hal ini mengonkretkan bagaimana [[generative-ai|AI]] dapat merancah proses inkuiri dalam riset sarjana [[stem-education|STEM]].
 
 ## Mengapa pembelajaran berbasis inkuiri penting bagi integrasi AI
 
@@ -63,6 +63,8 @@ Satu studi menggantikan fasilitator alih-alih menambahkan alat di sampingnya. Da
 ### Kegagalan produktif dan inkuiri
 
 [[productive-failure|Kegagalan produktif (PF)]] adalah sepupu paling terstruktur dari pembelajaran berbasis inkuiri: pembelajar menjelajahi masalah dan menghasilkan solusi *sebelum* pengajaran langsung, lalu mengonsolidasi. Keduanya berbagi premis bahwa percobaan yang dihasilkan pembelajar (bahkan yang gagal) [[prior-knowledge|mengaktifkan pengetahuan awal]] dan menyiapkan pembelajar untuk belajar dari pengajaran. [[research-methods-aied|Riset]] PF di era AI mempertajam bagaimana AI semestinya merancah inkuiri tanpa memotongnya: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] menurunkan prinsip desain AI untuk mempertahankan perjuangan melalui eksplorasi masalah dan generasi solusi; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] menunjukkan tutor LLM dapat diarahkan untuk menahan jawaban dan memancing beberapa percobaan; tugas [[lukesova-clue-before-correction-2026|petunjuk-sebelum-koreksi]] mencontohkan perancah berbasis petunjuk (vs. langsung) yang menjaga pembelajar tetap melakukan penalaran. Semua ini menghubungkan inkuiri dan PF pada imperatif yang lebih luas bahwa AI tidak boleh menghapus [[desirable-difficulties|perjuangan produktif]] yang melaluinya pembelajaran yang tahan lama terbentuk.
+
+Esai itu menarik pembedaan yang dibiarkan terbuka oleh urutan [[productive-failure|kegagalan produktif]]: antara menahan peta dan menahan pengajaran. Bauschard mengakui Kirschner, Sweller, dan Clark soal pemula — siswa yang akan menilai jawaban kimia sebuah mesin harus diajari kimia lebih dulu — sehingga pengetahuan mapan bukanlah hal yang ditunda oleh inkuiri. Yang ditahan orang dewasa adalah kerangka asumsi warisan, termasuk prediksi apa pun tentang nilai kerja itu nanti, sementara pengetahuan yang diperlukan untuk mencoba pertanyaan diajarkan secara langsung. Menahan peta lalu menjadi keputusan tentang kerangka mana yang dihapus alih-alih keputusan untuk mengajar lebih sedikit ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 Dalam latar lapangan di luar ruang, imperatif yang sama menjadi spasial: GenAI dapat menstrukturkan lebih dulu apa yang diperhatikan pembelajar sebelum mereka menjumpai buktinya, sehingga urutan lapangan-dulu yang menahan penjelasan yang dihasilkan sampai observasi dan interpretasi awal dicatat akan melindungi inkuiri ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

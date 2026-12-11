@@ -1,7 +1,7 @@
 ---
 title: 교육 분야 AI 개입 평가
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T16:06:07-05:00"
+updated: "2026-12-10T20:57:45-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -113,6 +113,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-ped
 - **평가 스위트를 측정된 학습에 닻을 내려라, 대용물이 아니라.** 교수 역량 벤치마크, 대화 교수법 루브릭, 튜터 지연 시간은 그것들의 대용물로 다루기보다 실제 학습 성과에 맞춰 검증되어야 하며, 지연 시간은 학생이 아예 참여하는지를 형성하므로 그 자체로 하나의 평가 축입니다([[studentbench-ai-human-tutoring-gre-2026|Northcutt 외, 2026)]].
 - **서지 지도는 평가 문화가 무엇을 보상하는지를 드러낼 수 있습니다.** 1,403편의 의학 교육 출판물에 걸쳐 가장 많이 인용된 저작들은 모형의 역량을 측정했습니다 — 무엇보다 의학 면허 시험에서의 ChatGPT 성과를 — 반면 [[governance|AI 거버넌스]] 학술 연구는 뒤처졌습니다. 그래서 저자들은 더 많은 역량 시험이 아니라 거버넌스 프레임워크의 경험적 평가를 요구합니다([[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram 외(2026)]]).
 - **전문가 판단에 기댄 평가는 자신의 신뢰성 회계가 필요하다.** [[bespoke-industry-personalized-lecture-videos-2026|Puech 외(2026)]]는 영역이 맞는 전문가 25명이 "표준 [[online-teaching-and-learning|MOOC]] 강의의 품질"에 닻을 둔 루브릭으로 생성된 [[video-education|강의 영상]] 92편을 평정하게 하여, 87%를 기준 이상으로 판단했습니다(5점 만점에 평균 3.42). 모든 영상은 한 명의 검토자가 한 번 평정했으므로(k = 1), 이 설계는 평가자 간 합의 통계를 대가로 패널을 말뭉치에 퍼뜨립니다. 무작위 절편 모형은 잔차 분산의 약 35%를 검토자에 돌렸고(ICC = 0.35), 이 논문은 단일 정밀도 수치 대신 검토자로 묶인 구간을 보고합니다. 전문가 판단 위에 세워진 평가는 자신이 공개하는 신뢰성 분석만큼만 강합니다.
+- 패널은 판단하기를 거부함으로써도 합의에 이를 수 있습니다. 뉴질랜드의 한 고등 교육 기관 교직원 세 명이 한 틀의 교수 과제 분류 여덟 가지를 평정하여 전체 일치율 83.33%와 Fleiss' kappa 0.73을 냈습니다. 고정 주변 계산은 틀의 공유 단계에 대한 이들의 공통된 "동의도 반대도 하지 않음"을 합의로 셈했으므로, 해결되지 않은 쟁점이 통계치를 낮추기는커녕 높였습니다. 평가자가 세 명이면 95% 구간은 0.41에서 1.00까지로, 보통 수준에서 거의 완전한 일치에 이릅니다. 따라서 이 수치는 범주가 읽혔다는 점을 확립할 뿐 분류가 옳다는 점을 확립하지 않습니다([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## 흔한 오해
 

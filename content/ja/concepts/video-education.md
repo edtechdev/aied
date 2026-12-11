@@ -7,8 +7,8 @@ technology: [adaptive-learning, generative-ai, learning-analytics, llm, multimod
 audience: [instructors, instructional designers]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-11-19T06:40:00-05:00"
-source_updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T20:01:38-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_of: concepts/video-education
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
@@ -19,7 +19,7 @@ ai_assist:
   date: '2026-10-11'
   agent: hermes-agent
 connected_concepts: [online-teaching-and-learning, generative-ai, personalized-learning, adaptive-learning, multimodal, learning-analytics, student-engagement, pedagogical-agent, llm, trust]
-connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026]
+connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, personalized-ai-generated-videos-preference-2026, ai-generated-instructional-videos-computing-ed, ai-video-dual-gatekeeping-2026, courseblueprint-adaptive-video-generation, engagement-assessment-video, savvy-student-attention-video-learning, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, bilingual-llm-lecture-companion-srl-2026, adhd-video-segmentation-computing-education, ai-psychotherapy-training-avatars, gemini-lualatex-physics-video-transcription-2026, pivot-generative-video-tutors-stem-2026, lian-guideslide-narrated-slides-visual-guidance-2026, christensen-reveal-ai-educational-video-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -42,7 +42,7 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 - **AI生成・パーソナライズされた教授動画。** 中心的な糸は、学生がAI制作動画を受け入れるかどうか、人間収録コンテンツとどう比較されるかを問います。[[ai-generated-instructional-videos-computing-ed|計算機教育における学生調査]]は、AI生成教授動画に対する認識と選好を調べます。大規模な現場展開では、[[personalized-ai-generated-videos-preference-2026|Tomlinsonら（2026）]]は、学生がパーソナライズされていない人間収録講義よりもAI生成の*パーソナライズされた*動画を好むことを見出しました——人間のプレゼンターに置かれる価値よりもパーソナライズ効果が勝る選好でした。[[ai-video-dual-gatekeeping-2026|二段階の門番研究]]は、AI動画制作の2段階にわたる教員の監視（「門番」）がどうより教育学的に裏付けられた出力をもたらすかを示し、[[human-in-the-loop-ai|human-in-the-loop]]デザインに接続します。
 - **適応的・構造化された動画生成。** [[courseblueprint-adaptive-video-generation|CourseBlueprint]]は、コースのコーパスに裏付けられた適応的な教育学的動画を生成する構造化されたパイプラインを提供し、明示的な教育学的構造——[[ai-literacy|AIの流暢さ]]だけでなく——が効果的なAI動画を駆動することを示します。[[bespoke-industry-personalized-lecture-videos-2026|Bespoke]]は同じ論理を講義全体の規模で応用します。31の大学院講義から、医療・金融・エネルギー・汎用の聴衆向けに209本の動画を生成し、そのうち92本を25名の領域適合の専門家が評価して、87%が「標準的なMOOC講義の質」と書かれた中点以上に位置づけられました（5点中平均3.42）、API費用は1分あたり約\$0.22——音声、スライドのタイミング、レイアウトが繰り返し現れる欠除でした。
-- **学習ループがより良い描画に勝る。** [[pivot-generative-video-tutors-stem-2026|Maら（2026）]]は、各動画を目標、前提知識の活性化、作例、診断プローブの絵コンテとして計画し、動画の例を避けたクイズと各誤答に対する修復教材を対にしました。32人の教員の96.9%が、そのループが単独の動画よりも効果的だと判断しました。
+- **学習ループがより良い描画に勝る。** [[pivot-generative-video-tutors-stem-2026|Maら（2026）]]は、各動画を目標、前提知識の活性化、[[worked-examples|作例]]、診断プローブの絵コンテとして計画し、動画の例を避けたクイズと各誤答に対する修復教材を対にしました。32人の教員の96.9%が、そのループが単独の動画よりも効果的だと判断しました。
 - **動画エンコードの神経的な読み出し。** 視聴した動画フレームの[[sensor-and-gaze-analytics|EEG]]再構成は、正答した問題（M = 71.43）のほうが誤答（M = 62.30、p < .001）よりも意味的に類似しており、体系的な時間的ずれ（再構成がより早いフレームに似ること）は、成績と関連する分散の測度として定量化できました（[[seeing-cognitive-representations-eeg-reconstruction|Suら（2026）]]）。
 - **動画学習分析と注意。** 動画に計測を施すことで、学習者がどう関与するかが明らかになります。[[engagement-assessment-video|動画学習における関与の評価]]と[[savvy-student-attention-video-learning|SAVVY]]は、動画ベースの学習中の学生の注意を可視化し、[[learning-analytics|学習分析]]、[[self-regulated-learning|自己調整学習]]、関与低下の早期警戒を支援します。分割の研究（例：[[adhd-video-segmentation-computing-education|時間的な動画分割]]）は、動画を個人差に合わせて調整します。
 
@@ -62,7 +62,9 @@ connected_articles: [bespoke-industry-personalized-lecture-videos-2026, wang-cha
 
 ## デザイン、倫理、測定
 
-効果的なAI動画を制作するには教育学的構造と人間の監視が必要であり、独自の懸念も提起します。AIプレゼンターは不快感や不信を呼び起こしうます（「不気味の谷」）。生成的動画は学習者が見つけられないかもしれない事実の不正確さを冒しがちです。パーソナライズを拡大するには学習者の属性を収集・推論する必要があり、それに伴う[[privacy|プライバシー]]、偏見、[[governance|ガバナンス]]の懸念があります。そして一部の学習者は、原則的な理由（環境影響、労働、自動化、[[academic-integrity|学術的誠実性]]）からAI生成の教授を拒否します。測定もまた流動的です——多くの証拠は客観的な学習成果よりも表明された選好と知覚された価値に依っており、選好データは（しばしば今後得られる）成果データと並べて読まれなければなりません。
+効果的なAI動画を制作するには教育学的構造と人間の監視が必要であり、独自の懸念も提起します。AIプレゼンターは不快感や不信を呼び起こしうる（「不気味の谷」）。生成的動画は学習者が見つけられないかもしれない事実の不正確さを冒しがちです。パーソナライズを拡大するには学習者の属性を収集・推論する必要があり、それに伴う[[privacy|プライバシー]]、偏見、[[governance|ガバナンス]]の懸念があります。そして一部の学習者は、原則的な理由（環境影響、労働、自動化、[[academic-integrity|学術的誠実性]]）からAI生成の教授を拒否します。測定もまた流動的です——多くの証拠は客観的な学習成果よりも表明された選好と知覚された価値に依っており、選好データは（しばしば今後得られる）成果データと並べて読まれなければなりません。
+
+教師向けのツールは、学生向けのツールとして始まり、誰が試したかによって変わりうる。[[christensen-reveal-ai-educational-video-2026|Christensenら]]は、選ばれた動画を児童・生徒の前に置く推薦システムを作ろうとし、6つの教育者フォーカスグループ、諮問委員会、2回の試作を経て、教師主導の検索と学級全体での議論へと移行した。同じ教育者たちは、システムが生成した品質スコアを同僚の判断より低く評価した。これは動画推薦の設計が引き継ぐ制約である。クリップを選別する教師は、それがなぜ授業に合うのかを知る必要があり、モデルの評価はその理由を提供しない。
 
 ## よくある誤解
 

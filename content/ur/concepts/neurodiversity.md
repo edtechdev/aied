@@ -7,9 +7,9 @@ connected_faqs: [ai-guidance-children-under-13, ai-disabled-neurodivergent-learn
 audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-11T00:07:52-05:00"
 translation_of: "concepts/neurodiversity"
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -52,6 +52,8 @@ AI کے دور میں یہ نظریہ نعرے کے بجائے ڈیزائن کا
 - **ابتدائی کلاس رومز میں بھی وہی ارتکاز نظر آتا ہے۔** عصبی شمولیت والے ابتدائی کلاس رومز کے EdTech کا اسکوپنگ جائزہ (3,340 ریکارڈ چھانے گئے، 93 مطالعات) پایا کہ شواہد آٹسٹک سیکھنے والوں اور انفرادی تعلیمی و علمی معاونت پر مرکوز ہیں، جبکہ سماجی، مواصلاتی اور ہم مرتبہ تعامل کے نتائج نظرانداز ہیں اور تعلیمی قدر زیادہ تر محققین نے جانچی ہے، کلاس روم کے صارفین نے نہیں ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola & Goodacre (2026)]])۔
 
 [[dabaghi-ai-dyslexia-education-review-2026|ڈسلیکسیا کے لیے AI کا بین المضمون جائزہ (Dabaghi, D'Urso اور Sciarrone, 2026)]] 2018–2024 کا احاطہ کرتا ہے، 72 مطالعات میں، اور پاتا ہے کہ AI تشخیص، معاون سہارے اور [[personalized-learning|ذاتی نوعیت]] کے لیے استعمال ہوتا ہے، مگر یہ ریشے یکجائی کے بجائے متوازی طور پر ترقی کر رہے ہیں، اور میدان کو مضبوط تعلیمی نظریے کے بجائے تکنیکی موقع زیادہ چلا رہا ہے۔ اُس کی تشخیصی تحقیق ([[sensor-and-gaze-analytics|EEG]]، آنکھ کی پیروی، [[machine-learning|مشین لرننگ]] ماڈل) ابتدائی مداخلت کے لیے تشخیصی نوید دکھاتی ہے مگر اکثر خصوصی آلات اور کنٹرول شدہ حالات مانگتی ہے، جو عام کلاس روم میں استعمال کو محدود کرتا ہے۔ یہی عملی امتحان ہے جس میں یہ پورا ریشہ بار بار ناکام ہوتا ہے: سہارا اُس کورس میں پیوست ہونا چاہیے جو طالب علم واقعی پڑھ رہا ہے۔
+
+ایک بنیادی مطالعہ سروے کرنے کے بجائے خود استعمال کو دیکھتا ہے۔ [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff، Dommett اور Compton (2027)]] نے 24 طلبہ — 12 عصبی متنوع اور 12 عصبی معمول — کو Microsoft Copilot میں ماخذوں کا خلاصہ کرنے اور اپنے ہی سیشن کی دوبارہ پیش کش سنانے کو کہا۔ دونوں گروہوں نے خلاصہ کیا، ماخذ دیے، الفاظ بدلے اور جانچا؛ وجوہات مختلف تھیں۔ عصبی متنوع شرکاء نے اپنی پروسیسنگ کی ضروریات کو نام دیا، توانائی بچانے اور ایگزیکٹو مطالبات سنبھالنے کے لیے ٹول استعمال کیا، اسے تعلیمی کام کے لیے سہارا بتایا، اور کچھ نے تعامل کو انسانی رنگ دیا، جبکہ عصبی معمول کے بیانات رفتار اور سہولت پر چلے۔
 
 ## کلاس روم میں آٹزم اور ADHD
 
@@ -85,6 +87,8 @@ AI کے دور میں یہ نظریہ نعرے کے بجائے ڈیزائن کا
 - **میدان کے اپنے جائزہ لینے والے اُسے ٹیکنالوجی سے چلنے والا بتاتے ہیں،** جس کا مطلب یہ ہے کہ مداخلت کا ثبوت ٹھیک وہاں پتلا ہے جہاں ڈیزائن کی رہنمائی سب سے مضبوط ہے۔
 
 - **اب جنریٹو AI کے استعمال کے لیے ایک موازنہ کرنے والا مطالعہ موجود ہے۔** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji وغیرہ (2026)]] نے 477 جاپانی یونیورسٹی اور گریجویٹ طلبہ کا سروے کیا — بعض عصبی نشوونما کے امراض (DD) والے اور بعض بغیر — اور پایا کہ ہفتہ وار استعمال، خود جانے جانے والی مہارتوں، سمجھے گئے فوائد یا معاونت کی ضروریات میں دونوں گروہوں کے درمیان کوئی معنی خیز فرق نہیں۔ صرف صوتی اور تصویری تعاملات DD گروہ میں کمی جیسے ہلکے زیادہ رہے، چنانچہ اوپر والا یک گروہی خلا اب ایک براہِ راست موازنہ رکھتا ہے۔
+
+**تدریسی رویہ ہی ڈیزائن کا ہدف ہو سکتا ہے۔** 21 نوجوان بالغوں — جن میں 10 ذہنی و نشوونما کی معذوری والے — کے ایک چھوٹے صارف مطالعے نے پایا کہ عصبی متنوع شرکاء نے LLM سے چلنے والے روبوٹ کو سکھانے کے قابل ساتھی سمجھا، اور عصبی معمول کے شرکاء سے زیادہ فیڈبیک اور زیادہ ماحولی رہنمائی دی ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]])۔ یہ مطالعہ نقلی گھر میں تھا، کلاس روم میں نہیں، مگر یہ بتاتا ہے کہ عصبی متنوع سیکھنے والوں کے ڈیزائن بریف میں ایجنسی بھی شامل ہونی چاہیے، صرف کام کی معاونت نہیں۔
 
 ## روابط
 

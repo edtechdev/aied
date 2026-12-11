@@ -1,7 +1,7 @@
 ---
 title: การประเมินตามสภาพจริง (Authentic Assessment)
 translation_of: concepts/authentic-assessment
-source_updated: '2026-11-30T08:26:04-05:00'
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:38:16-05:00'
-updated: '2026-12-01T17:38:16-05:00'
+updated: "2026-12-10T23:05:13-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 

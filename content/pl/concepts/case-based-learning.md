@@ -11,7 +11,7 @@ contributors: [editor]
 connected_concepts: [problem-based-learning, productive-failure, inquiry-based-learning, pedagogical-patterns, simulation, professional-training, legal-education, business-education, medical-education, nursing-education, critical-thinking, ai-literacy, hallucination-risk, human-in-the-loop-ai, assessment, higher-ed]
 connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashitsuji-chatgpt-case-creation-nursing-2025, wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, scaffolding-critical-engagement-genai-minority-students, ai-standardized-patient-scaffolding-medical-2026, genai-medical-education-transformation-review-2026, hardie-genai-nursing-scoping-review-2026, lorteau-sarro-ai-legal-education-2025, csaszar-ai-management-education-2026, ethics-education-meta-analysis-moral-outcomes-2026]
 translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T18:09:33-05:00"
-updated: "2026-12-01T18:09:33-05:00"
+updated: "2026-12-10T22:15:25-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -53,7 +53,7 @@ Trzecie rozróżnienie dotyczy formatów przypadków. Pełny przypadek narracyjn
 
 ## Dlaczego przypadki działają
 
-Przypadki są pomostem od wiedzy abstrakcyjnej do osądu w konkretnej sytuacji. Dają uczącym się kontekst, w którym koncepcje mają konsekwencje, i czynią [[prior-knowledge|wiedzę uprzednią]] widoczną: studenci muszą zauważyć, co przypadek oferuje, co pozostawia niejednoznacznym i które zasady mają zastosowanie. W edukacji zawodowej o to właśnie chodzi. [[legal-education|Edukacja prawnicza]] używa przypadków i dialogu sokratejskiego, by uczyć studentów czytania źródeł prawa, rozróżniania sentencji i rozumowania z precedensu. Edukacja menedżerska używa przypadków do ćwiczenia analizy w warunkach niepewności, często z decyzją, która nie ma jednej poprawnej odpowiedzi. Edukacja zawodów medycznych używa przypadków klinicznych do ćwiczenia diagnozy, postępowania i komunikacji, zanim realni pacjenci są narażeni.
+Przypadki są pomostem od wiedzy abstrakcyjnej do osądu w konkretnej sytuacji. Dają uczącym się kontekst, w którym koncepcje mają konsekwencje, i czynią [[prior-knowledge|wiedzę uprzednią]] widoczną: studenci muszą zauważyć, co przypadek oferuje, co pozostawia niejednoznacznym i które zasady mają zastosowanie. W edukacji zawodowej o to właśnie chodzi. [[legal-education|Edukacja prawnicza]] używa przypadków i dialogu sokratejskiego, by uczyć studentów czytania źródeł prawa, rozróżniania sentencji i rozumowania z precedensu. Edukacja menedżerska używa przypadków do ćwiczenia analizy w warunkach niepewności, często z decyzją, która nie ma jednej poprawnej odpowiedzi. [[professions-education|Edukacja zawodów medycznych]] używa przypadków klinicznych do ćwiczenia diagnozy, postępowania i komunikacji, zanim realni pacjenci są narażeni.
 
 Mechanizm to nie po prostu „przykłady z życia”. Przypadek może być realistyczny i nadal uczyć bardzo niewiele, jeśli dyskusja nigdy nie prosi studentów o rozróżnianie, uzasadnianie lub porównywanie. Silniejsze projekty używają przypadków do stworzenia przestrzeni problemowej przed wyjaśnieniem, co jest łączem z [[productive-failure|produktywną porażką]]: studenci podejmują próbę rozwiązania przypadku, napotykają granice swojego obecnego modelu, a następnie otrzymują nauczanie adresujące lukę. Przypadki kontrastujące wyostrzają to dalej. Gdy dwa przypadki różnią się cechą, która ma znaczenie, uczący się widzą tę cechę, a nie powierzchniową historię. Istniejące badanie trzytygodniowego kursu GenAI dla 78 studentów przygotowawczych z mniejszości etnicznych wykorzystało modelowanie przez [[teacher-role|nauczyciela]] z przypadkami kontrastującymi, by przesunąć studentów od efektywnego kopiowania w stronę krytycznego współtworzenia ([[scaffolding-critical-engagement-genai-minority-students|Wang i in., 2026]]). To projekt porównania przypadków, a nie test uczenia opartego na przypadkach w prawie lub biznesie, ale pokazuje ten mechanizm w realnej klasie.
 

@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: חשיבה ביקורתית
 created: "2026-10-12T19:45:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T18:19:11-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection]
+connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection, critical-ai-literacy]
 connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, ma-ai-literacy-critical-thinking-design-education-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, dillig-bohmer-isse-critical-thinking-genai-classroom-2026, li-academic-stress-ai-dependence-2026]
 ---
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -52,13 +52,19 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 המאמרים של מאגר הידע חוקרים חשיבה ביקורתית דרך עדשות [[design-based-research|מבוססות-תכנון]] ואמפיריות. [[ai-agents-constructive-conflict-design-education-2026|סוכני AI יריביים]] מפעילים סכס בונה לעורר התחשבות מחדש במתכננים מתחילים — וריאנט סוקרטי שמכיר חשיבה ביקורתית מחדש. [[genai-can-harm-teaching-rct-2026|מחקר RCT על GenAI בהוראה]] מעלה את השאלה האם כלי AI שממטבים לתוצאות ברמת-פנים עלולים להדכא ללא-מתכוון את החשיבה הביקורתית המובילה ללמידה מעמיקה יותר. עדות נמדדת מחדדת את הנקודה: האם חשיבה ביקורתית נעה תלוי באופן תכנון המשוב והמשימות המתווכות-AI, ובוויסות [[metacognition|המטאקוגניטיבי]] של הלומדים, לא בגישה למודל.
 
+נטייה גם פועלת במעלה הזרם של השימוש ב-AI, ולא רק במורד. בסקר של 333 [[undergraduate-education|סטודנטים לתואר ראשון]] לעיצוב, חשיבה ביקורתית מדווחת-עצמית — תכנון לקראת בעיות מורכבות, סקרנות לרעיונות מאתגרים — ניבאה [[self-regulated-learning|ויסות עצמי בלמידה]] עם AI בבטא = .324, המקדם הגדול ביותר במודל, ורק .131 מסך האפקט עבר דרך תפיסות הסטודנטים את הכלי. סטודנטים שמתארים את עצמם כחושבים ביקורתית ויסתו אפוא למידה נתמכת-AI בלי להחזיק עמדה מסוימת כלפי AI, ההיפך מהכיוון שרוב הספרות הזו בוחנת, שבו שואלים מה השימוש ב-AI עשה לחשיבה שלהם ([[xia-autonomy-critical-thinking-srl-ai-2026|Xia et al., 2026]]).
+
 הקשר בין שימוש ב-GenAI לחשיבה ביקורתית המיושמת-עצמית עבר כמעט כולו דרך [[feedback-literacy|אוריינות משוב]] GenAI: ב-421 סטודנטים סיניים לתואר ראשון, אוריינות המשוב תיווכה 71.98% מהקשר הכולל (β=0.185), והנתיב הישיר המשוב היה חיובי רק לסטודנטים פחות מהגהים (β=0.177) ולא-מובהק לאלה יותר מהגהים ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan ואח' (2026)]]).
 
 [[abao-genai-critical-thinking-stem-review-2026|הסקירה של Abao ואח' משנת 2026]], הסוקרת 17 מחקרי STEM, ממסגרת את השאלה מחדש כשאלת אחריות קוגניטיבית: מה שחשוב הוא איזה היגיון בעל-השלכות הלומד שומר, משתף או מאציל, ולא כמה או עד כמה מתוחכם הוא מנסח פרומפטים. פרומפט חזק מבחינה טכנית יכול בכל זאת למסור את ההיגיון, ואילו פרומפט רגיל יכול לפתוח בחילופי הערכה.
 
+סוג המשימה, ולא הגישה למודל, קבע את הרגיסטר בקורס אחד למורים טרום-שירות: על פני 82 רפלקציות מ-33 סטודנטים, משימות אימון והנחיית פרומפטים הפיקו שיפוט וגמישות, בעוד שבעלות על הלמידה הופיעה רק היכן שהמשימה שאלה על השלכות מקצועיות ואפיסטמיות ([[dillig-bohmer-isse-critical-thinking-genai-classroom-2026|Dillig, Böhmer and Isso, 2026]]). תוצאה של מערך מיומנויות בלבד עשויה אפוא לתאר את המטלה ולא את הסטודנט.
+
 **עוגן [[meta-analysis-systematic-review|מטא-אנליטי]] לטענת התיווך.** על פני 29 ניסויים GenAI העלה חשיבה מסדר-גבוה במידה בינונית (g = 0.609), עם חשיבה ביקורתית ב-ES = 0.691 — מתחת ל[[problem-solving|פתרון-בעיות]] (0.745) ומעל [[creativity|יצירתיות]] (0.444) — החזק ביותר להתערבויות בת 8–16 שבועות (0.759) וללומדי-SRL גבוהים (0.863 לעומת 0.284) ([[zhao-genai-higher-order-thinking-meta-2026|Zhao ואח' (2025)]]).
 
 [[chatgpt-critical-creative-thinking-review|סקירות על השפעת ChatGPT על החשיבה]] מתעדות ממצאים מעורבים: AI יכול ל[[scaffolding|פיגום]] ניתוח ביקורתי כאשר משתמשים בו במודע (למשל, בקשת תלמידים לבקר טיעונים מיוצרים AI), אבל הוא יכול גם לקצר חשיבה כאשר משמש כמנוע תשובות. המתח הזה מתחבר למחקר [[ai-literacy-assessment-misalignment|Zhang (2026)]] שמראה שכשירות AI המיושמת-עצמית עולה בהרבה על יכולת ההערכה הביקורתית בפועל. סקירה ביקורתית של 80 מחקרי HCI על חשיבה ביקורתית עם AI מצאה את השדה מודד את מה שהוא בהנחה מגדיר: רק 23 מתוך 80 ציינו כיצד הם הבינו חשיבה ביקורתית כלל, 49 (61%) העריכו אותה דרך דיווח-עצמי ולא דרך ביצועים, ו-42 (52%) לא השתמשו בקבוצת בקרה ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]).
+
+חלק מהפער הזה מבני. במשימות [[stem-education|STEM]] ותכנות בעלות מבנה טוב, המחקרים הנסקרים התייחסו לחשיבה ביקורתית כאל איתור שגיאות לוגיות, בדיקת פתרונות מול כללים נתונים והצדקת צעדי ביניים, וייצור מבוסס-תבנית ישב לצד מקוריות מופחתת. במשימות בעלות מבנה לקוי הם התייחסו אליה כאל השוואת פתרונות חלופיים, טיעון לעמדה והגנה על נתיב נבחר, עם רווחים שדווחו בשטף רעיונות, בגיוון ובחדשנות. איתור שגיאות מול קריטריון מוצהר וחקר מרחב פתרונות הם הישגים שונים, ורווח באחד אינו ראיה לשני ([[liu-instructional-problem-solving-llm-review-2027|Liu et al., 2027]]).
 
 [[critical-thinking-paradox-genai-learning-2026|Lin and Al-Hada (2026)]] קוראים את התמונה המעורבת כפירוק מוצר-תהליך: GenAI יכול להעלות את איכות משימה תוך הורדת ההעברה הבלתי-מסוייעת, המתעכבת מאחוריה, כך שלמידה צריכה להשפט על ביצועים בלתי-מסוייעים ומתעכבים ולא על המוצר בסיוע-AI.
 
@@ -94,7 +100,7 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 ## קשרים למושגים אחרים
 
-חשיבה ביקורתית מצטלבת עם [[scaffolding|פיגום]] (תכנון תמיכת AI שמקיימת דרישה קוגניטיבית), [[prompt-engineering|הנדסת הנחיות]] (ניסוח שאלות המעוררות ניתוח ביקורתי), ו[[cognitive-offloading|הסתמכות-יתרה]] (ידוע מתי לסמוך ומתי לערער על AI). היא בסיסית ל[[academic-integrity|יושרה אקדמית]] ומשמשת כממד מפתח של מסגרות [[ai-literacy|אוריינות AI]] בהקשרי [[k-12|חינוך גן ותיכון]] ו[[higher-ed|השכלה גבוהה]] כאחד.
+חשיבה ביקורתית מצטלבת עם [[scaffolding|פיגום]] (תכנון תמיכת AI שמקיימת דרישה קוגניטיבית), [[prompt-engineering|הנדסת הנחיות]] (ניסוח שאלות המעוררות ניתוח ביקורתי), ו[[cognitive-offloading|הסתמכות-יתרה]] (ידוע מתי לסמוך ומתי לערער על AI). היא בסיסית ל[[academic-integrity|יושרה אקדמית]] ומשמשת כממד מפתח של מסגרות [[ai-literacy|אוריינות AI]] בהקשרי [[k-12|חינוך גן ותיכון]] ו[[higher-ed|השכלה גבוהה]] כאחד. הגרסה של כוח ואפיסטמית של הביקורת הזו מפותחת ב[[critical-ai-literacy|אוריינות AI ביקורתית]].
 
 - **שגיאות AI כפרובוקציות לחשיבה מסדר-גבוה:** [[pedagogy-ai-mistakes|Hosseini (2026)]] מפעיל את רמות המסדר-הגבוה של Bloom (נתח, הערך, צור) באמצעות הנחלת תלמידים לחקור טעויות מיוצרות AI בקורס בסיסי-נתונים, עם רווחי טרום/אחרי מובהקים (Cohen's *d*=1.49) בכשירות נושא-עניין.
 - **ביקורת על פלט AI היא מיומנות ניתנת-לפיגום, לא תוצר-לוואי של פתרון-בעיות.** קבוצות שפתרו רק בעיית פיזיקה קשורה קיבלו פתרון AI מלוטש או ביקרו אותו מ[[misconceptions|השגותיהן]] שלהן, בעוד שהגה מונחית לפי [[rubrics|רובריקה]] MAPS הניבה ביקורתיות מיושרות-מומחה על אינטגרציה חסרה וסימון לא-מוגדר ([[probing-ai-generated-physics-solutions-2026|Borse ואח' (2026)]]).
@@ -121,6 +127,10 @@ connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overrelia
 
 ## שני נתיבים, אפקט נטו אחד
 
-האם שימוש ב-AI מועיל או פוגע ב[[critical-thinking|חשיבה ביקורתית]] תלוי במנגנון שנמדד. מודל משוואות מבניות מטא-אנליטי מ-2026 שאגר 31 מחקרים ו-16,357 לומדים מצא **שני נתיבים עקיפים שכמעט שווים בגודלם והפוכים בכיוונם**: שימוש ב-AI העלה תלות, שהורידה חשיבה ביקורתית (β = −0.212), והעלה [[motivation|מוטיבציה ללמידה]], שהעלתה אותה (β = +0.217). הנתיבים ביטלו זה את זה כמעט במדויק — סך העקיף β = 0.004 — והשאירו אפקט ישיר חיובי קטן (β = 0.149) ו-40% מהשונות מוסברת.([[motivational-gain-trumping-cognitive-offloading-2026|Wang ואח', 2026]])
+האם שימוש ב-AI מועיל או פוגע בחשיבה ביקורתית תלוי במנגנון שנמדד. מודל משוואות מבניות מטא-אנליטי מ-2026 שאגר 31 מחקרים ו-16,357 לומדים מצא **שני נתיבים עקיפים שכמעט שווים בגודלם והפוכים בכיוונם**: שימוש ב-AI העלה תלות, שהורידה חשיבה ביקורתית (β = −0.212), והעלה [[motivation|מוטיבציה ללמידה]], שהעלתה אותה (β = +0.217). הנתיבים ביטלו זה את זה כמעט במדויק — סך העקיף β = 0.004 — והשאירו אפקט ישיר חיובי קטן (β = 0.149) ו-40% מהשונות מוסברת.([[motivational-gain-trumping-cognitive-offloading-2026|Wang ואח', 2026]])
 
 הקורלציה בסדר-אפס בספרות הזו אינה מובהקת (r = 0.156, 95% CI [−0.040, 0.353]), וזה מה שביטול נראה כשמחקר מודד רק את התוצאה. ההשלכה לתכנון היא ש[[cognitive-offloading|פריקת-עומס]] אינה תכונה של הכלי אלא של אופן הגדרת המשימה: כלים שמנעים תשובות קצה-אל-קצה ונקודות-ביקורת מטאקוגניטיביות שמאלצות להערכה דוחפים את האיזון לכיוון הנתיב המוטיבציונלי.
+
+**נתיב שלישי עובר דרך מעורבות, ורק עבור צורות מסוימות של אוריינות.** תיאור שני-הנתיבים שלמעלה מניח שהשימוש ב-AI פועל על החשיבה הביקורתית דרך תלות ומוטיבציה. Ma (2026) מוסיף נתיב דרך [[student-engagement|מעורבות]] ומראה שהוא סלקטיבי. בסקר של 72 סטודנטים לעיצוב אחרי קורס בן שמונה שבועות, ציון ה[[ai-literacy|אוריינות AI]] המשולב הגיע לחשיבה ביקורתית בחלקו דרך מעורבות, עם נתיב עקיף של 0.113 לעומת נתיב ישיר של 0.285. ברמת הממדים רק *מודעות* עברה כולה דרך מעורבות; *הערכה* החזיקה נתיב ישיר בלי נתיב עקיף מובהק, ו*שימוש* לא הזיז אף תוצאה. הנתונים מדווחים-עצמית מקורס קטן אחד, מה שמונע התייחסות לנתיב כמבוסס, אך התבנית כן מראה שהנתיב תלוי באיזו צורת אוריינות הקורס מלמד ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
+
+חשיבה ביקורתית יכולה גם לפעול מוקדם יותר, על הנתיב לתלות ולא על השלכותיה. בסקר של 1,178 סטודנטים סיניים באוניברסיטה, חשיבה ביקורתית מדווחת-עצמית בהקשר AI החלישה את הקשר בין עומס אקדמי למוטיבציה להאציל עבודה קוגניטיבית ([[li-academic-stress-ai-dependence-2026|Li and Xu, 2026]]). הקשר העקיף המותנה עם תלות ב-AI ירד מ-0.138 בציוני חשיבה ביקורתית נמוכים ל-0.046 בגבוהים. המדד לכד נטיות מדווחות לשאול על מידע AI ולחשוב על ההיסק, לא אימות נצפה, והעיצוב החתכי משאיר את הרצף לא-נבחן.

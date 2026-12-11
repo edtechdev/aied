@@ -1,9 +1,9 @@
 ---
 title: "آزمایشگاه‌های مجازی و از راه دور (Virtual and Remote Labs)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:07:31-05:00"
 translation_of: "concepts/virtual-labs"
-source_updated: "2026-12-05T05:55:00-05:00"
+source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 pedagogy: [experiential-learning, active-learning]

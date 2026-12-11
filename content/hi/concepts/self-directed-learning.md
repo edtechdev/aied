@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: स्व-निर्देशित अधिगम
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -52,7 +52,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 
 - **लक्ष्य-चयन का प्रत्यायोजन उसका समर्थन करने से भिन्न है।** लक्ष्य निर्धारित करना शिक्षार्थी का मूल कार्य है, और बेंचमार्क साक्ष्य कहता है कि मॉडल इसे अलग तरह से करते हैं। 175 मनुष्यों के सामने, GPT-5, Claude Sonnet 4.5 और Qwen3 32B ने पिछले लक्ष्य को क्रमशः 0.93, 0.93 और 0.94 मामलों में फिर चुना, जबकि लोगों के लिए यह 0.54 ± 0.18 था। लक्ष्य-एंट्रॉपी 0.12 से 0.20 थी जबकि लोगों में 1.67 ± 0.14, और चेन-ऑफ़-थॉट तथा पर्सोना प्रॉम्प्ट्स यह अंतर बंद नहीं कर सके। जो प्रणाली सुझाव देती है कि आगे क्या सीखना है, वह उस शिक्षार्थी की तुलना में संकरा खोज पुनरुत्पादित करती है जिसका वह प्रतिनिधित्व करती है ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]])।
 
-- **विचारहीन उपयोग SDL को कमज़ोर करता है।** [[genai-thoughtless-use-self-directed-learning-2026|झाओ और गु (2026)]] दिखाते हैं कि **GenAI का विचारहीन उपयोग** — आलोचनात्मक मूल्यांकन के बिना AI उत्पादों को अपनाना — स्नातक शिक्षार्थियों की SDL को महत्वपूर्ण रूप से नुकसान पहुँचाता है, सीधे और [[self-efficacy|स्व-प्रभावशीलता]] तथा [[motivation|प्रेरणा]] के क्षरण के माध्यम से (मॉडल ने SDL विचरण का 75.3% समझाया; TUGA β = −0.42)। अभिप्रेरणा पर नकारात्मक प्रभाव पुरुष शिक्षार्थियों के लिए और आत्म-प्रभावकारिता पर महिला शिक्षार्थियों के लिए अधिक मज़बूत था। यह [[cognitive-offloading|अति-निर्भरता]] के व्यापक जोखिम से जुड़ता है।
+- **विचारहीन उपयोग SDL को कमज़ोर करता है।** [[genai-thoughtless-use-self-directed-learning-2026|झाओ और गु (2026)]] दिखाते हैं कि **GenAI का विचारहीन उपयोग** — आलोचनात्मक मूल्यांकन के बिना AI उत्पादों को अपनाना — [[undergraduate-education|स्नातक शिक्षार्थियों]] की SDL को महत्वपूर्ण रूप से नुकसान पहुँचाता है, सीधे और [[self-efficacy|स्व-प्रभावशीलता]] तथा [[motivation|प्रेरणा]] के क्षरण के माध्यम से (मॉडल ने SDL विचरण का 75.3% समझाया; TUGA β = −0.42)। अभिप्रेरणा पर नकारात्मक प्रभाव पुरुष शिक्षार्थियों के लिए और आत्म-प्रभावकारिता पर महिला शिक्षार्थियों के लिए अधिक मज़बूत था। यह [[cognitive-offloading|अति-निर्भरता]] के व्यापक जोखिम से जुड़ता है।
+- **उत्तर देने और जाँचने के बीच लागत-अंतर को उस बहाव के पीछे का तंत्र प्रस्तावित किया गया है।** वांग (2026) तर्क देते हैं कि एक इंटरफ़ेस उत्तर-प्राप्ति को लगभग निःशुल्क बना देता है जबकि सत्यापन महँगा रहता है, और इस अंतर को अंतःक्रिया-लागत असममिति कहते हैं — एक ही कार्य में तुलना किए गए समय, संक्रियाओं और व्यक्तिपरक प्रयास के रूप में ([[wang-genai-self-directed-learning-hci-2026|वांग, 2026]])। यह पत्र 31 स्रोतों की एक कथात्मक समीक्षा है जिसके पास अपना कोई डेटा नहीं है, और यह तीन मिथ्यापनीय प्रस्ताव रखता है: सत्यापन की अधिक प्रत्याशित लागत असत्यापित अपनान को बढ़ाती है, इंटरफ़ेस में निर्मित स्रोत-खोज बाद के AI-रहित प्रदर्शन को सुधारती है, और मूल्यांकन नियम चयन को नियंत्रित करते हैं। इसका परिणाम यह है कि क्षरण इंटरफ़ेस और ग्रेडिंग नियमों में बैठता है, केवल शिक्षार्थी की जाँच करने की इच्छा में नहीं।
 
 - **सामान्य-प्रयोजन उपकरण स्व-निर्देशित अध्ययन के सहायक बनते हैं।** निम्न और मध्यम आय वाले देशों की [[medical-education|चिकित्सा शिक्षा]] में AI की एक स्कोपिंग समीक्षा में, निम्न-मध्यम और ऊपरी-मध्यम आय वाली सेटिंग्स के शिक्षार्थियों ने ChatGPT, Google Bard और Perplexity का उपयोग स्व-निर्देशित अधिगम, केस-परिदृश्य विश्लेषण, प्रश्न-निर्माण, भाषा कार्यों और शैक्षिक संचार के लिए किया ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]])। निम्न-आय वाले शिक्षार्थियों ने असाइनमेंट, परीक्षा की तैयारी और शैक्षणिक लेखन के लिए Snapchat AI जैसे सुलभ संवादी उपकरणों की ओर रुख किया।
 

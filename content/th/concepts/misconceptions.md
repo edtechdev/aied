@@ -1,7 +1,7 @@
 ---
 title: "ความเข้าใจผิดเกี่ยวกับเอไอ (Misconceptions about AI)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-10T22:43:17-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -13,9 +13,9 @@ connected_faqs: [addressing-common-misconceptions-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 translation_of: "concepts/misconceptions"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,7 @@ ai_assist:
 
 ## ความเข้าใจผิดเกี่ยวกับ AI คืออะไร
 
-ความเข้าใจผิดในที่นี้ไม่ใช่เพียงความไม่รู้ว่าตัวแบบทำงานอย่างไร แต่เป็นความเชื่อที่ถืออยู่อย่างแข็งขันและมักเสริมตัวเอง ซึ่งผลิตข้อผิดพลาดเชิงระบบในการที่นักศึกษามีปฏิสัมพันธ์กับ AI ความเข้าใจผิดเหล่านี้เทียบได้โดยตรงกับความเข้าใจผิดเฉพาะสาขาที่ศึกษาใน[[learning-sciences|วิทยาศาสตร์การเรียนรู้]] กล่าวคือ คงทน ฟังดูสมเหตุสมผล และต้านทานการแก้ไขจนกว่าจะถูกเผชิญหน้าอย่างตรงไปตรงมา การแก้ไขความเข้าใจผิดเหล่านี้เป็นเป้าหมายหลักประการหนึ่งของการศึกษา[[ai-literacy|การรู้เท่าทันเอไอ]]และ[[trust-calibration|การปรับเทียบความไว้วางใจ]]
+ความเข้าใจผิดในที่นี้ไม่ใช่เพียงความไม่รู้ว่าตัวแบบทำงานอย่างไร แต่เป็นความเชื่อที่ถืออยู่อย่างแข็งขันและมักเสริมตัวเอง ซึ่งผลิตข้อผิดพลาดเชิงระบบในการที่นักศึกษามีปฏิสัมพันธ์กับ AI ความเข้าใจผิดเหล่านี้เทียบได้โดยตรงกับความเข้าใจผิดเฉพาะสาขาที่ศึกษาใน[[learning-sciences|วิทยาศาสตร์การเรียนรู้]] กล่าวคือ คงทน ฟังดูสมเหตุสมผล และต้านทานการแก้ไขจนกว่าจะถูกเผชิญหน้าอย่างตรงไปตรงมา การแก้ไขความเข้าใจผิดเหล่านี้เป็นเป้าหมายหลักประการหนึ่งของการศึกษา[[ai-literacy|การรู้เท่าทันเอไอ]]และ[[trust-calibration|การปรับเทียบความไว้วางใจ]] ในห้องเรียนวิทยาการคอมพิวเตอร์นั้นความเข้าใจผิดเหล่านี้มีรูปแบบเป็นรูปธรรม: ในนักศึกษาวิทยาการคอมพิวเตอร์ 145 คน 56.6% ถือความเชื่อที่ผิดว่าเหตุใดการเติมโค้ดอัตโนมัติจึงล้มเหลว และ 29 คนเชื่อว่าเครื่องมือดึงโค้ดที่ผู้ใช้อื่นเก็บไว้ ([[misconceptions-cs-mental-models-code-completion-2026|Nabid และคณะ, 2026]])
 
 ## ความเข้าใจผิดที่พบบ่อยในบริบทวิชาการ
 
@@ -60,6 +60,8 @@ ai_assist:
 - **ภาพลวงของความเป็นมิตรและความปลอดภัย (เด็ก)** — ความเชื่อว่า AI ที่ดูเป็นมิตรย่อมปลอดภัยโดยธรรมชาติและมีแนวโน้มน้อยกว่าที่จะสอดแนม [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] สำรวจเด็ก 71 คนอายุ 10–16 ปี (*M*age = 12.90) และจัดกลุ่มสนทนา หกกลุ่ม (n = 36) รอบหุ่นยนต์สังคม[[open-source|โอเพนซอร์ส]]ชื่อ Blossom พบว่าความรู้พื้นฐานเกี่ยวกับ AI เพิ่มขึ้นอย่างสม่ำเสมอตามอายุ (*M* = 4.41 จาก 6; β = 0.17) ขณะที่ทัศนคติด้านความปลอดภัยยังคลุมเครือ (ความสำคัญ *M* = 2.51 ความปลอดภัยในปัจจุบัน *M* = 2.77 บนมาตรา 1–4) ซึ่งสะท้อนในความเชื่อของเด็กอายุ 12–13 ปีคนหนึ่งว่า "บางทีถ้าเขาเป็นเพื่อนที่ดี เขาก็ไม่สอดแนมมากนัก" ควบคู่กับความเชื่อว่าความรู้ของ AI ลบได้ด้วยการกดปุ่ม ความเชื่อว่าการแฮกนำไปสู่การลักพาตัว และความเชื่อว่า "ไวไฟฟ์แผ่รังสีเข้าไปในสมอง"
 
 เขตสีเทาของความซื่อสัตย์ทางวิชาการมีโครงสร้าง ไม่ใช่เพียงสองขั้ว การสัมภาษณ์นักศึกษา 20 คน ควบคู่กับบันทึกการสนทนาและเอกสารรายวิชาของพวกเขา พบจุดที่วาทกรรมเรื่อง AI ดำรงอยู่ห้าแห่งแยกจากกัน ตั้งแต่ความตั้งใจของคณาจารย์ ผ่านนโยบายทางการและนโยบายที่นักศึกษาตั้งให้ตนเอง ไปจนถึงการปฏิบัติจริง บวกกับการให้เหตุผลเข้าข้างตนเองที่แตกต่างกัน 23 แบบในหกชั้นเรียน ([[student-rationalization-ai-writing|Kim et al., 2026]]) การให้เหตุผลเข้าข้างตนเองเหล่านั้นทำขึ้นเฉพาะหน้าและย้อนหลัง ประกอบขึ้นเพื่ออธิบายการใช้ที่เกิดขึ้นแล้วมากกว่าจะชี้นำการใช้ การห้ามอย่างเข้มงวดไม่ได้ป้องกันการใช้มากนัก แต่กลับเพิ่มความขัดแย้งทางศีลธรรมในนักศึกษาที่ต้องการปฏิบัติตาม ซึ่งวางเป้าหมายของการแก้ไขไว้ที่จุดของนโยบาย มิใช่ที่ถ้อยแถลงของกฎ
+
+นักศึกษาคนเดียวสามารถประเมินเครื่องจักรเครื่องเดียวกันสูงเกินและต่ำเกินได้ในเวลาเดียวกัน ในกลุ่มสนทนากลุ่มกับนักศึกษาออสเตรเลีย 10 คนอายุ 11 ถึง 13 ปี [[mills-genai-misconceptions-middle-school-2026|Mills และ Morrison]] บันทึกว่าเอไอแบบกำเนิดข้อความถูกบรรยายว่าเป็นทั้งห้องนิรภัยที่รู้ทุกอย่างและเป็นเครื่องมือค้นเว็บที่คืนแหล่งข้อมูลที่น่าเชื่อถือที่สุด นักศึกษาเดียวกันยังถือความเชื่อตรงกันข้ามว่าเครื่องมือจะฉลาดได้เพียงเท่าผู้ใช้ของมัน และแทบไม่มีใครเอ่ยถึงการกุข้อมูลเมื่อถูกถามตรง ๆ เรื่องข้อจำกัด บัญชีรายการความเข้าใจผิดที่มีอยู่เดิมส่วนใหญ่มาจากอุดมศึกษา ฉบับระดับมัธยมจึงเพิ่มแบบจำลองการค้นคืนของเครื่องจักรเข้าไป ซึ่งคำเตือนเรื่องการสร้างข้อมูลเท็จไม่มีอะไรให้ยึดเกาะ
 
 ## ตำนาน AI ในระดับสถาบันและสาธารณะ
 

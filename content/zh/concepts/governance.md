@@ -1,7 +1,7 @@
 ---
 title: AI 治理
 created: "2026-08-13T18:17:22-04:00"
-updated: "2026-12-09T15:10:00-05:00"
+updated: "2026-12-10T17:45:38-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [ethics, privacy]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [change-management, educational-policy-ai, regulation]
 connected_resources: [institutional-ai-readiness-pack, campus-ai-framework, campus-ai-development]
 translation_of: concepts/governance
-source_updated: "2026-12-09T15:10:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -161,6 +161,8 @@ UNESCO IESALC 对拉丁美洲与加勒比地区 19 个国家 200 所高等教育
 一个 2026 年的概念框架把评估中的数据治理重新界定为决策基础设施——结构、政策、角色、决策权与可问责性——而非一项 IT 合规职能。它区分预测型、自动评分型与生成型三类 AI，随后应用五项实践：目的清晰、利益相关者参与、透明与记录、相称性与风险评估，以及持续复审。该框架是提出而非经过试点，但它把伦理原则转变成机构可以向一项拟议用途提出的问题。参见 [[thompson-ethics-ai-assessment-data-governance-2026]]。
 
 - **把法规落差量化。** 在拉脱维亚，116 名受访者中有 97 人（83.6%）曾用生成式 AI 准备学习材料，44 人（37.9%）不知道本校是否存在相关制度，46 人（39.7%）表示机构没有提供任何工具，只有 5 人（4.3%）报告学校给出了关于哪些工具可用的详细指引（[[cunska-regulatory-institutional-ai-integration-2026|Cunska、Java 与 Jurāne-Brēmane（2026）]]）。作者提出的四步序列——机构审查、风险敏感的工具治理、教学与指导、监测与评估——把《欧盟人工智能法案》与国内法当作需要转化为具名职责的义务，而不是需要转发的文本。
+
+- **供应商案例研究对负责任实施这一层面的披露不足。** 在 OpenAI、Anthropic、Microsoft 与 Google Cloud 发布的 78 个教育 GenAI 实施案例中，影响评估出现在 56% 的案例中、以人为本的设计出现在 54% 中，但偏见缓解只出现在两个案例中，且从未有强证据（[[gamachchi-genai-implementation-success-factors-2026|Gamachchi 等，2026]]）。这些是供应商撰写的成功故事，因此这种不对称描述的是供应商选择记录什么；对一项采购审查而言，一个报告了学习增益的案例，可能仍对偏见评估、隐私以及一次部署要持续所需的组织能力保持沉默。
 
 ## 常见误解
 

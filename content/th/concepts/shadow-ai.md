@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:37-05:00"
-updated: "2026-12-02T01:26:37-05:00"
+updated: "2026-12-10T23:26:51-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -85,7 +85,7 @@ updated: "2026-12-02T01:26:37-05:00"
 
 ## นัยสำหรับการปฏิบัติ
 
-นักพัฒนาคณาจารย์สามารถเผยแพร่เส้นทางที่ได้รับอนุมัติพร้อมตัวอย่างการทำงาน ในภาษาของการสอนมากกว่าภาษาของการจัดซื้อ ครูในการศึกษาในเขตการศึกษาขอกฎ รายการที่ตรวจสอบแล้ว ตัวอย่าง และเวลา และไม่มีสิ่งใดในนั้นต้องใช้แพลตฟอร์มใหม่ เส้นทางอนุมัติที่ใช้เวลาหนึ่งสัปดาห์นั้นนานพอที่โมเดลใหม่จะเปิดตัว เป้าหมายที่มีประโยชน์จึงเป็นระดับวัน
+นักพัฒนาคณาจารย์สามารถเผยแพร่เส้นทางที่ได้รับอนุมัติพร้อม[[worked-examples|ตัวอย่างการทำงาน]] ในภาษาของการสอนมากกว่าภาษาของการจัดซื้อ ครูในการศึกษาในเขตการศึกษาขอกฎ รายการที่ตรวจสอบแล้ว ตัวอย่าง และเวลา และไม่มีสิ่งใดในนั้นต้องใช้แพลตฟอร์มใหม่ เส้นทางอนุมัติที่ใช้เวลาหนึ่งสัปดาห์นั้นนานพอที่โมเดลใหม่จะเปิดตัว เป้าหมายที่มีประโยชน์จึงเป็นระดับวัน
 
 ผู้สอนสามารถนำนิสัยที่ผู้ใช้ที่ระมัดระวังในการศึกษานั้นมีอยู่แล้วมาใช้ ปิดชื่อนักเรียนก่อนวางข้อความใด ๆ ใช้บัญชีของสถาบันเพื่อให้บันทึกตรวจสอบได้ และถือว่าข้อความที่สร้างขึ้นเป็นฉบับร่างที่ต้องตรวจ ไม่ใช่อำนาจชี้นำที่ต้องอ้างอิง
 

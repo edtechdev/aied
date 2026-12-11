@@ -1,7 +1,7 @@
 ---
 title: 총괄평가
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:22:00-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -60,10 +60,15 @@ connected_articles: [llm-grading-assistants-public-health-2026, academic-dishone
 
 이 문서고의 핵심 주제는 **총괄평가 형식이 AI 저항성을 결정한다**는 것입니다 — 과제가 살아 있고, 대면이며, 개별적으로 추궁되는 수행을 요구할수록, 학생들이 자신의 학습을 AI로 대체하기가 더 어려워집니다.
 
+전이 가능성은 문항의 난이도가 아니라 답의 속성입니다. 모델이 혼자 답하는 문항은 그것을 참조하는 학생에게 문제이지만, 답이 학급 채널에 게시될 수 있는 문항은 등록된 모든 학생에게 문제입니다. 유통되는 것은 모델이 아니라 답이므로, 한 학생의 지름길이 학급 전체의 [[academic-integrity|진실성]] 문제로 바뀝니다. Wood는 한두 명의 참가자가 강좌 [[social-norms-ai-use|채팅 서버]]에 글을 올리는 것만으로 학급의 상한이 정해지며, 무료 모델이 이미 자신의 PHIL 007 문항들을 C-에서 C+까지 통과시켰다고 주장합니다([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
+폐쇄북 시험은 응시 자리에서 조수를 치우는 것이지 준비 과정에서 치우는 것이 아닙니다. 3학년 면역학 강좌에서 한 집단은 최종 성적의 20퍼센트를 차지하는 폐쇄북 시험 전에 Copilot으로 구조화된 복습 문항을 풀도록 권장받았습니다. 시험 2의 평균은 권장이 없을 때 20점 만점에 14.31, 있을 때 14.60으로 유의하게 다르지 않았습니다. 응시 자리에는 조수가 없었으므로 이 비교는 대체가 아니라 복습에 관한 것이며, 그 성적은 해당 응시에서의 무보조 수행을 인증할 뿐 그 뒤의 학습이 어떻게 만들어졌는지는 보여주지 않습니다([[assessment-validity|평가 타당도]])([[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]).
+
 AI에 저항하는 형식은 성적을 재고하기보다 방어합니다. 감독 하의 시험과 구술 시험은 기존의 가치와 관행을 안정화하므로, 개혁은 성적이 무엇을 나타내는지가 아니라 성적 증명서에서 멈춥니다([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
 - **[[oral-assessment|구술 시험]]과 평가.** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton(2025)]]는 구술 시험이 저기술적이고 본질적으로 AI에 저항하는 총괄 형식이라고 주장합니다. 실시간의 상호작용적 대화는 암기가 아니라 이해, [[critical-thinking|비판적 사고]], 추론을 시험하고, 학생이 AI로 답을 생성하여 외우는 것을 막으며, 전문가의 실제 수행을 반영합니다. [[socratic-tests-conversational-assessment|소크라테스식 시험]]과 [[code-review-genai-cs1|코드 리뷰 면접]]은 이를 동적이고 대화적이며 면접 기반의 총괄평가로 확장합니다.
 - **폐쇄북, 감독 하의, 무보조 측정.** [[generative-ai-reduced-study-time-math|증거]]와 [[stromberg-generative-ai-learning-penalty-secondary-2026|대규모 현장 데이터]]는 학생들이 AI를 사용할 때 부풀려진 과제나 재택 과제가 아니라 감독 하의 폐쇄북 시험이 실제 학습의 신뢰할 만한 신호임을 보여줍니다. [[responsible-assessment-ai-era-stanford-2026|책임 있는 평가]] 틀은 이러한 무보조 측정을 타당도 기반 재설계 안에 내장합니다. 시험이 온라인으로 남는 곳에서는 [[remote-proctoring|원격 감독]]이 그 역할을 떠맡으며, 이 문서고의 자동 감독에 관한 두 편의 고찰은 탐지 성과와 더불어 프라이버시와 [[bias-mitigation|공정성]] 우려를 발견합니다([[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra, 2026]], [[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]).
+- **대화형 시험관은 총괄 역할에서도 시도되었으며, 그것을 운영하는 것과 시험하는 것은 다릅니다.** 연습 대화를 운영했던 같은 강좌 기반 봇이 루브릭에서 뽑아 시험 문항을 제거한 15문항 모의시험을 치렀는데, 여섯 명의 학생이 공식 시험 이후에만 응시했고 아무런 결과도 수반하지 않았으며 성과와 무관하게 50유로 상품권을 받았습니다. 그 세션의 인간 채점 점수는 시험과 ρ = −0.14로 상관되었습니다 — 여섯 사례로는 어느 방향으로든 중간 정도의 연관과 구별할 수 없는 영(0)의 결과입니다. 그것은 결과가 걸리지 않은 상태에서의 실행 가능성과 순위 일치이지, 기록에 남는 성적이 아닙니다([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]).
 
 - **취약한 과제를 확인하는 쌍둥이와 짝짓기.** [[roe-assessment-twins-2026|Roe, Perkins & Giray(2026)]]는 학습적 가치를 위해 GenAI에 취약한 과제를 유지하되, 같은 성취를 평가하는 두 번째 과제와 짝지어 확인 임계값이나 가중치를 통해 성적을 상호의존적으로 만들어 쌍둥이가 결과를 인증하게 합니다.
 
@@ -82,7 +87,7 @@ AI에 저항하는 형식은 성적을 재고하기보다 방어합니다. 감�
 - **자동 채점은 심리측정학적 검토가 필요하다:** 고부담 시험에 LLM을 채점에 쓰는 것은 정확도뿐 아니라 신뢰성, 공정성, 타당도의 평가를 요구합니다.
 - 채점 오류는 또한 학점에 따라 다릅니다. 32건의 공중보건 시험 응답에서 LLM은 척도의 양 끝을 피했습니다(빠른 모드에서는 E나 F가 나타나지 않음), 최고 모델은 인간 학점과 50.0%에서 정확히 일치하고 90.6%에서 ±1 학점 이내였습니다([[llm-grading-assistants-public-health-2026|Brevik et al. (2026)]]).
 - **AI는 시험을 생성할 수도 있다:** AI 지원 시험 및 과제 생성은 그 자체로 품질 평가가 필요한 새로운 총괄 설계 응용입니다.
-- **형식뿐 아니라 채점의 목적을 재고하라.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy(2026)]]는 피상적이고 파편화된 학습을 부추기고, 학생에게 통제나 투명성을 거의 주지 않으며, 내재적 [[motivation|동기]]을 해치고, 스트레스와 [[well-being|불안]]을 부추르며, 실제 응용보다 회상을 주로 평가하면서 불평등을 영속화하는 전통적 총괄·규준참조 채점을 비판합니다. 이들은 재평가, [[mastery-learning|기준 기반 채점]], ungrading을 총괄 중심 관행을 누그러뜨릴 수 있는 채점 중심 혁신으로 자리매김하되, 이것들이 규범적 장벽 — 성적 곡선 그레이딩, 외적 신호(순위, 인턴십, 인증), 학생들의 도구적 태도 — 때문에 [[business-education|경영 교육]]에서는 여전히 주변에 머물러 있음을 인정하며, 제도적 지원 아래 점진적 실험을 권고합니다.
+- **형식뿐 아니라 채점의 목적을 재고하라.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais & Galy(2026)]]는 피상적이고 파편화된 학습을 부추기고, 학생에게 통제나 투명성을 거의 주지 않으며, 내재적 [[motivation|동기]]을 해치고, 스트레스와 [[well-being|불안]]을 부추르며, 실제 응용보다 회상을 주로 평가하면서 불평등을 영속화하는 전통적 총괄·규준참조 채점을 비판합니다. 이들은 재평가, [[mastery-learning|기준 기반 채점]], ungrading을 총괄 중심 관행을 누그러뜨릴 수 있는 채점 중심 혁신으로 자리매김하되, 이것들이 규범적 장벽 — 성적 곡선 그레이딩, 외적 신호(순위, 인턴십, 인증), 학생들의 도구적 [[mindset|마인드셋]] — 때문에 [[business-education|경영 교육]]에서는 여전히 주변에 머물러 있음을 인정하며, 제도적 지원 아래 점진적 실험을 권고합니다.
 
 ## 흔한 오해
 

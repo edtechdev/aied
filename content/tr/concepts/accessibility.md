@@ -2,7 +2,7 @@
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 title: Erişilebilirlik
 created: "2026-10-14T22:20:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
 foundations: [learning-design]
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -86,4 +86,4 @@ Doğru altyazılı ve uygun biçimde etiketlenmiş yazıya çevrilmiş kaydı ol
 - **"Daha kötü görünen bir erişilebilirlik özelliği daha kötüdür."** Şerit kaplamalar **çıkarımı en çok bozdu (+%35,9 karakter hatası, +%38,3 sözcük hatası)**, ancak **dört tipografi ve tasarım uzmanı dikey şeritleri okunabilir buldu**, çapraz desenler ise başarısız oldu. Makine okunabilirliği ile insan okunabilirliği ayrı ölçümlerdir ve birini iyileştirmek diğerine zarar verebilir. Erişilebilirlik iddiaları hangi okuyucu için olduğunu belirtmelidir.
 - **"Erişilebilirlik, uyarlama demektir."** Nöroçeşitli öğrenciler için dijital yardımcı teknolojiler üzerine **40 çalışmalık** bir kapsam derlemesi, **28'inin katılımı resmi bir tanıya bağladığını** buldu. Bu tanı kapılı bir modeldir ve ihtiyacı olup etiketi olmayan her öğrenciyi dışlar; evrensel tasarımın tam tersi.
 - **"Orta düzey etkiler soruyu kapatır."** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhang ve ark.]] **29 çalışmayı** meta-analiz eder ve orta düzeyde olumlu bir etki bulur; bu gerçektir ve hangi ihtiyaç için hangi araç sorusuna hiçbir şey söylemez. Heterojen müdahaleler arasındaki ortalama bir öneri değildir.
-- **"Hız ve anındalık kolaylıklardır."** Üç Filistin üniversitesinde **21 görme engelli lisans öğrencisiyle** yapılan nitel bir vaka çalışmasında öğrenenler, anındalığı bir kolaylık değil **temel bir erişilebilirlik gereği** olarak çerçeveledi. Dışarıdan bir incelik gibi görünen şey, katılımın bir ön koşuludur.
+- **"Hız ve anındalık kolaylıklardır."** Üç Filistin üniversitesinde **21 görme engelli [[undergraduate-education|lisans öğrencisiyle]]** yapılan nitel bir vaka çalışmasında öğrenenler, anındalığı bir kolaylık değil **temel bir erişilebilirlik gereği** olarak çerçeveledi. Dışarıdan bir incelik gibi görünen şey, katılımın bir ön koşuludur.

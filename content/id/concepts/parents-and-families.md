@@ -9,9 +9,9 @@ connected_faqs: [ai-guidance-children-under-13]
 confidence: medium
 audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
-updated: "2026-11-08T13:51:25-05:00"
+updated: "2026-12-10T18:28:09-05:00"
 translation_of: "concepts/parents-and-families"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ Apa yang dapat dilakukan seorang anak dengan suatu alat pada usia tertentu adala
 ## Orang tua sebagai rekan pendidik di rumah
 
 Bukti desain paling jelas tentang tutoring di rumah berasal dari [[paratutor-parent-child-tutoring|Luo dkk. (2026)]], yang membangun ParaTutor untuk konteks tutoring rumahan di Tiongkok setelah studi [[formative-assessment|formatif]] tentang bagaimana orang tua membantu soal cerita matematika. Karya formatif itu mengidentifikasi kegagalan yang berulang: orang tua kesulitan memahami struktur soal, sering tidak memiliki pengetahuan konten untuk mendukungnya, dan mengalami kesulitan komunikasi yang memutus pemahaman bersama. Respons desainnya adalah pemisahan peran — orang tua menerima panduan tutoring melalui chatbot [[agentic-ai|multi-agen]] sementara anak menerima landasan visual untuk soalnya sendiri, dengan dukungan yang dibuka per tahap untuk mencegah pasangan ibu-anak melompat ke jawaban. Dalam evaluasi dengan 23 pasangan orang tua–anak (anak berusia 10–12) di empat kondisi, bantuan [[llm|model bahasa besar]] generik cenderung menggeser peran orang tua, sedangkan antarmuka yang memisahkan peran menjaga orang tua tetap menyampaikan dan menyesuaikan dukungan sementara anak tetap berada dalam penalaran. Implikasi penulisnya bersifat spesifik konteks: dalam [[math-education|pendidikan matematika]], di mana akurasi model terbatas, anak seharusnya tidak berinteraksi dengan model itu secara mandiri.
+
+Sebuah studi analitik yang berorientasi keluarga menambahkan dimensi representasi data. Dalam lokakarya desain dan wawancara dengan 16 siswa sekolah menengah pertama dan 10 pengasuh, para pengasuh menginginkan informasi kemajuan yang terikat pada keputusan dukungan yang konkret alih-alih bilah penguasaan yang telanjang. Siswa menginginkan kontrol atas kapan keterlibatan pengasuh diaktifkan, dan sembilan dari 16 mempertanyakan apakah pesan motivasi yang dihasilkan sistem ditulis AI dan menilai kata-katanya tidak autentik sebagai suara orang tua ([[borchers-family-learning-analytics-homework-2026|Borchers dkk., 2026]]). Pelajaran desainnya adalah bahwa berbagi data dengan keluarga tidak sama dengan melakukan intervensi: visibilitas dan kontrol harus dipisahkan.
 
 [[virtual-tutoring-computer-assisted-learning-takeup-2026|Oreopoulos, Dong dan Low (2026)]] memperlakukan rumah tangga sebagai aktor prosedural, dan hasil mereka sama-sama tentang perilaku keluarga seperti tentang tutoring. [[rct|Uji acak]] mereka dengan Toronto District School Board menempatkan tutor virtual manusia di atas latihan Khan Academy untuk siswa kelas 4–8 yang kesulitan. Pada Tahun 1, hanya sekitar 45% siswa yang dinominasikan [[teacher-role|guru]] yang menghadiri bahkan satu sesi, dengan keluarga hilang pada setiap serah terima: undangan, minat, pembuatan akun di [[edtech-platform|platform pihak ketiga]], pencocokan, kehadiran. Pada Tahun 2, mengundang keluarga secara langsung melalui guru mereka sendiri untuk waktu mingguan yang tetap dan menangani pendaftaran serta penjadwalan atas nama keluarga menaikkan penerimaan sesi pertama menjadi 83%. Kehadiran mingguan masih berkisar sekitar dua perlima, sebagian besar ketidakhadiran berselang alih-alih putus sekolah; latihan naik sekitar 17 menit seminggu, dan efek niat-untuk-mengobati pada tes topik adalah 0.055 SD, dengan nilai rapor naik sekitar 0.08 SD. Menghapus hambatan mengubah siapa yang hadir, bukan seberapa banyak yang dipertahankan siapa pun.
 

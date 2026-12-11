@@ -6,7 +6,7 @@ research_method: [interviews, case study]
 confidence: high
 methods: [qualitative-research, research-methods-aied]
 translation_of: concepts/qualitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -18,7 +18,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-22T16:05:00-05:00"
+updated: "2026-12-10T21:30:00-05:00"
 connected_concepts: [research-methods-aied, mixed-methods-research, quantitative-research, theory-development-aied, ai-assisted-educational-research, educational-measurement, educational-nlp, ai-ed-evaluation, equity-in-ai-education, trust, agency, cognitive-offloading, self-report-measures]
 connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crutch-programming-2026, trio-ethnography-llm-programming-education, absent-cognitive-baseline-2026, t2i-competence-paradox-2026, fouad-bentley-trust-utility-gap-physics-2026, genai-teacher-feedback-comparison, hazra-safetutors-pedagogical-safety-2026, zha-ai-literacy-biology-case-study, becker-chatgpt-typology-physics-2026, scaffolding-critical-engagement-genai-minority-students, human-vs-llm-ordered-coding, agreement-not-quality-llm-coding-verification, same-ai-different-pathways, drummond-genai-business-schools-framework-2026, favero-critical-ai-tutors-empower-enslave-2025, genai-runaway-object-math-higher-ed, khlaif-assistive-genai-visually-impaired-2026, wu-efl-emotional-dynamics-genai-writing-2026]
 ---
@@ -56,7 +56,11 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 تدرس المقاربات الظاهراتية *الخبرة المُعاشة* لظاهرة — كيف يكون الأمر كتعلّمٍ مع الذكاء الاصطناعي — في حين تدرس الظاهراتية الوصفية *الطرق المختلفة نوعياً* التي يختبر الناس بها ظاهرة ويفهونها (مُنتجةً «فئات وصف»). وتستند [[absent-cognitive-baseline-2026|خط الأساس المعرفي الغائب]] إلى خبرات الطلاب المُعاشة في [[self-assessment|التقييم الذاتي]] تحت الذكاء الاصطناعي لتُنظّر فجوة بنيوية؛ ويلتقط [[metacognitively-discordant-completion-genai-2026|دراسةً ظاهراتية]] خبرة إتمام العمل مع الذكاء الاصطناعي مع العلم بعدم فهمه؛ وتحلّل [[genai-runaway-object-math-higher-ed|دراسةً اجتماعية-ثقافية تفسيرية]] كيف يصبح الذكاء الاصطناعي التوليدي «جسماً شارِداً» في الممارسة الأكاديمية في [[math-education|الرياضيات]].
 
 ### تحليل الخطاب
-يفحص تحليل الخطاب كيف تبني اللغة في الاستخدام المعنى والهويات والسلطة — محلِّلاً حديث الفصل الدراسي أو النص المكتوب أو التسلسلات التفاعلية. يُجري [[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]] *تحليل خطاب* لفصول دراسية طويلة الأفق (مدعوماً حسابياً هنا) للتخفيف من التحيز اللهجي في فهم تفاعل الفصل الدراسي؛ وتحلّل [[scaffolding-critical-engagement-genai-minority-students|دراسة لطلاب إعداديين من أقليات إثنية]] *الخطاب* التعاوني في مهام [[prompt-engineering|هندسة المطالبات]]. يجسر تحليل الخطاب بين التفسير النوعي والمناهج الحسابية عند دمجه مع [[educational-nlp|معالجة اللغة الطبيعية التعليمية]].
+يفحص تحليل الخطاب كيف تبني اللغةُ في الاستخدام المعنى والهويات والسلطة. وفي هذه الأدبيات يجري على مادتين مختلفتين. الأولى نصّ مؤسسي: يقرأ [[yarwood-assessment-policy-power-cda-2026|Yarwood (2026)]] سياسة التقييم في خمس جامعات بريطانية عبر أبعاد Fairclough الثلاثة، فيجد الكفاءة والمراقبة والتوحيد القياسي والسلطة الرعوية هي التي تؤطّر؛ ويقرأ [[mcinnes-salvaging-constructive-alignment-genai-2026|McInnes et al. (2026)]] 14 وثيقة إرشاد بشأن المواءمة البنّاءة بالطريقة نفسها.
+
+والثانية هي الكلام. يوثّق [[dewitt-conflicted-student-generative-ai-2026|Dewitt et al. (2026)]] طلابًا يعملون بلاغيًا للحفاظ على إحساسهم بالتأليف أثناء استخدام الأدوات، ويقرن [[mills-genai-misconceptions-middle-school-2026|Mills وMorrison (2026)]] التحليل الموضوعي التأمّلي بقراءة Fairclough لطريقة حديث الطلاب عمّا يستطيع الذكاء الاصطناعي التوليدي فعله.
+
+يُجري [[nspa-neuro-symbolic-pedagogical-alignment-2026|NSPA]] *تحليل خطاب* لفصول دراسية طويلة الأفق (مدعوماً حسابياً هنا) للتخفيف من التحيز اللهجي في فهم تفاعل الفصل الدراسي؛ وتحلّل [[scaffolding-critical-engagement-genai-minority-students|دراسة لطلاب إعداديين من أقليات إثنية]] *الخطاب* التعاوني في مهام [[prompt-engineering|هندسة المطالبات]]. يجسر تحليل الخطاب بين التفسير النوعي والمناهج الحسابية عند دمجه مع [[educational-nlp|معالجة اللغة الطبيعية التعليمية]].
 
 يُظهر [[genai-higher-ed-agency-responsibility-discourse-2026|بوديال (2026)]] كيف يصبح ترميز الخطاب قابلاً للتدقيق عندما يُصيَّر كقواعد قابلة للعدّ: فعبر 366 ملخّصاً و91,405 رمز، لا تُحسب ارتباطاً إلا عندما يتقدّم فاعل على محمول في ست كلمات متداخلة، وتُستثنى المجاورة الاسمية حتى لا تُحسب «[[governance|حوكمة الذكاء الاصطناعي]]» دليلاً على أن الذكاء الاصطناعي يحكم — وهو تقريب قائم على القواعد لا تحليل تبعية، تُصرّح حدوده في التصميم.
 
@@ -64,13 +68,15 @@ connected_articles: [chain-behind-claim-warrantability-2026, liu-tool-tutor-crut
 تدرس الملاحظة السلوك في السياق؛ وتمدّ الإثنوغرافيا ذلك إلى دراسة مستمرة غامرة لبيئة، غالباً مع الباحث كمراقب مشارك. يتتبّع [[trio-ethnography-llm-programming-education|إثنوغرافيا ثلاثية]] لتعليم البرمجة المدعوم بالنماذج اللغوية الكبيرة كيف تتطوّر تفسيرات الطلاب؛ ويلاحظ [[zha-ai-literacy-biology-case-study|دراسة حالة صفية]] تكامل [[ai-literacy|ثقافة الذكاء الاصطناعي]] في [[biology-education|الأحياء]]. تلتقط المناهج الملاحظية السلوك *الفعلي* (ما يفعله المتعلّمون بالذكاء الاصطناعي) لا السلوك المُبلَّغ عنه — مُكمّلةً مسوح التقرير الذاتي التي تهيمن على [[educational-measurement|القياس الكمي]] للاتجاهات.
 
 ### دراسات الحالة
-دراسة الحالة تحقيق متعمّق لحالة مقيَّدة (مقرر أو مؤسسة أو متعلّم واحد) باستخدام مصادر بيانات متعددة. وتُولّد [[drummond-genai-business-schools-framework-2026|دراسة حالة مدرسة أعمال]] إطاراً للتعليم والتعلّم مُستنبطاً من الطلاب للذكاء الاصطناعي التوليدي؛ وتوثّق [[zha-ai-literacy-biology-case-study|دراسة حالة في الأحياء]] تكامل ثقافة الذكاء الاصطناعي. وتقايض دراسات الحالة الاتساع بالعمق وهي قوية لتوليد النظرية والبصيرة القابلة للانتقال لا للتعميم. ويُقدّم [[khlaif-assistive-genai-visually-impaired-2026|خليف وآخرون (2026)]] دراسة حالة نوعية لـ21 طالباً جامعياً من ذوي الإعاقة البصرية عبر ثلاث جامعات فلسطينية، باستخدام التحليل الموضوعي لمقابلات نصف مُنظَّمة لإظهار كيف يعمل الذكاء الاصطناعي التوليدي كـ[[assistive-technology|تقنية مساعدة]] لـ[[inclusive-learning|التعلّم الشامل]] — وهو مثال لبحث دراسات الحالة الذي يُظهر آليات (التكيّف المخصّص وتعزيز المعلّم والتكافؤ التعليمي) تُغفلها المقاييس الكمية.
+دراسة الحالة تحقيق متعمّق لحالة مقيَّدة (مقرر أو مؤسسة أو متعلّم واحد) باستخدام مصادر بيانات متعددة. وتُولّد [[drummond-genai-business-schools-framework-2026|دراسة حالة مدرسة أعمال]] إطاراً للتعليم والتعلّم مُستنبطاً من الطلاب للذكاء الاصطناعي التوليدي؛ وتوثّق [[zha-ai-literacy-biology-case-study|دراسة حالة في الأحياء]] تكامل ثقافة الذكاء الاصطناعي. وتقايض دراسات الحالة الاتساع بالعمق وهي قوية لتوليد النظرية والبصيرة القابلة للانتقال لا للتعميم. ويُقدّم [[khlaif-assistive-genai-visually-impaired-2026|خليف وآخرون (2026)]] دراسة حالة نوعية لـ21 [[undergraduate-education|طالباً جامعياً]] من ذوي الإعاقة البصرية عبر ثلاث جامعات فلسطينية، باستخدام التحليل الموضوعي لمقابلات نصف مُنظَّمة لإظهار كيف يعمل الذكاء الاصطناعي التوليدي كـ[[assistive-technology|تقنية مساعدة]] لـ[[inclusive-learning|التعلّم الشامل]] — وهو مثال لبحث دراسات الحالة الذي يُظهر آليات (التكيّف المخصّص وتعزيز المعلّم والتكافؤ التعليمي) تُغفلها المقاييس الكمية.
 - التنوّع الذي اختير ليس التنوّع الذي وُجد: ثلاثة متعلّمي لغة إنجليزية كلغة أجنبية، اختيروا من 241 طالبًا مشمولًا بالمسح لتباين الكفاءة والجنس وتاريخ استخدام الذكاء الاصطناعي التوليدي، تبعوا مسارات انفعالية متباعدة حدّةً عبر ثلاث مهام، ومع ذلك لا تستطيع حالات أقصى التنوّع تقدير مدى شيوع أي مسار ([[wu-efl-emotional-dynamics-genai-writing-2026|Wu وYang وLin (2026)]]).
 
 تُثُلّث [[ai-emotional-alerts-teachers-mathematics-classroom-2026|سويدان (2026)]] مقطع فيديو وسجلات نظام التنبيهات نفسه ومقابلات استرجاع منبّه لمعلّم واحد وثمانية طلاب، مُظهراً أن الإشارة العاطفية لم تكتسب معنى إلا من خلال استجابة المعلّم؛ وترميز الحلقات على مرحلتين من مؤلف واحد، دون ترميز مستقل أو كشف مُصادَق عليه للتأثير، يُعلّم حدّ ما يستطيع تحليل حالة بمُرمِّز واحد ضمانه.
 
 ### المقابلات ومجموعات النقاش
 **المقابلات** و**مجموعات النقاش** نصف المُنظَّمة هي أدوات جمع البيانات الرئيسية في كل المقاربات أعلاه. وهي تستدعي روايات غنية سياقية. ومجموعة نصوص قاعدة المعارف النوعية مبنية جوهرياً على المقابلات (مثلاً [[genai-expertise-pathways-sysadmin|مسارات الخبرة]]) ومجموعات النقاش (مثلاً [[t2i-competence-paradox-2026|مفارقة الكفاءة في النص-إلى-صورة]] و[[ai-adult-learning-guidelines-dis2026|Reddig (2026)]]). وتعتمد الجودة على تصميم أسئلة دقيق ومعاينة للتنوّع وتحليل صارم.
+
+وأجرى Dyer وزملاؤه 12 ورشة تشاركية تأمّلية، وأربع جلسات فردية، مع 22 شابًا، واضعين الأدوات أمامهم لتجربتها وكسرها وإعادة تصوّرها بدل السؤال عمّا فعلوه سابقًا بـ[[conversational-ai|روبوت محادثة]]. وحمل الكولاج واللافتات والمجلات المصغّرة معظم الاستدعاء، واتّبعت الجلسات في مدرسة الدعم الإضافي للحاجات بروتوكول تصميم تشاركي بُني للمشاركين ذوي اللفظ المحدود. وكان التحليل بعد-كيفيًا، يطلب الاختلاف ولحظات الشذوذ و«توهّجات» البيانات بدل الترميز الشامل، ولا يدّعي المؤلفون إحصاءة ثبات ولا تشبّعًا. وذلك سند مختلف عن المعايير أعلاه: فالهدف اختلافٌ أحدّ لا آلية قابلة للانتقال ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## كيف يظهر البحث النوعي في قاعدة المعارف
 

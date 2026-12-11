@@ -69,11 +69,11 @@ Les affirmations de préparation qui ignorent la [[deskilling|déqualification]]
 
 - **La répétition avec un agent d'entretien IA était valorisée comme préparation, non comme remplacement.** Sur 952 journaux réflexifs tenus par 136 étudiants en gestion au Vietnam et en Turquie, [[meletiadou-ai-interview-agents-employability-2026|Meletiadou (2026)]] constate que la pratique répétée et la rétroaction occupent une place importante, tandis que 72,1% des journaux nomment les limites de la simulation et la valeur persistante d'un entretien humain.
 
-## Career readiness as a protective and developmental goal
+## La préparation professionnelle comme objectif de protection et de développement
 
 Un thème récurrent est que le développement de carrière à l'ère de l'IA devrait constituer un **objectif éducatif délibéré**, et non une réflexion après coup : bâtir les capacités d'adaptation de carrière, les évaluations fondamentales de soi, le [[self-efficacy|sentiment d'efficacité personnelle]] et les compétences en IA valorisées par les employeurs, tout en traitant directement l'anxiété que les étudiants éprouvent face au risque de remplacement par l'IA. Cela rattache le développement de carrière à la [[professional-training|formation professionnelle]], au [[self-efficacy|sentiment d'efficacité personnelle]], à la [[motivation|motivation]] et à l'[[anxiety-and-stress|anxiété et au stress]], et positionne l'éducation à la fois comme un pipeline de compétences et comme une source de préparation psychologique.
 
-## Connections to related concepts
+## Connexions aux concepts apparentés
 
 Le développement de carrière et la préparation professionnelle rejoignent la [[professional-training|formation professionnelle]] (la dimension des compétences professionnelles), la [[ai-literacy|littératie en IA]] (la dimension de compétence en IA), le [[self-efficacy|sentiment d'efficacité personnelle]] et la [[motivation|motivation]] (les ressources psychologiques qui soutiennent l'adaptation), l'[[anxiety-and-stress|anxiété et le stress]] (l'anxiété de carrière comme composante clé), l'[[higher-ed|enseignement supérieur]] et le [[k-12|primaire et secondaire]] (les contextes où la préparation se construit), et l'[[student-experience|expérience étudiante]] (les préoccupations de carrière comme partie de l'expérience de l'apprenant).
 

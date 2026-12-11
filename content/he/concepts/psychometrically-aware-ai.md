@@ -1,13 +1,13 @@
 ---
 title: בינה מלאכותית מודעת לפסיכומטריה
 created: "2026-10-12T22:35:00-04:00"
-updated: "2026-11-23T14:00:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loo
 - **תווית יכולה למדוד יותר, או פחות, ממה שהיא מכנה.** הטמעת 55 מבנים ו-272 פריטים של 12 מכשירי [[ai-literacy|אוריינות AI]] חשפה זוגות jangle (אותה תווית, מדידה שונה) וזוגות jingle (תוויות שונות, ניסוח כמעט זהה), ושיחזרה מהימנות ב-r = 0.49, בדיקת קדם-איסוף שהבחנות מבנה שורדות לניסוח פריט ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al. (2026)]]).
 - **סולם הסתמכות שמסרב לעיגון-תוצאה.** ארבעה גורמים — שימוש רפלקטיבי, זהיר, חסר-מחשבה ושיתופי — עלו מ-800 תגובות והחזיקו מעמד במשימה בעלת צורה שונה (CFI = .91), ומודדים התנהגות לפי רגע-המשימה במקום לתייג אותה כטובה או רעה ([[genai-reliance-scale-problem-solving-2026|Hou et al. (2025)]]).
 - **צנרות יכולת-לגנטית וקביעת סטנדרט:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] מספקים תבנית קונקרטית לציון מודע-פסיכומטרי במבחן לאומי: ציוני פריט [[rubrics|מחוון]] אינם מסוכמים ישירות אלא מוזנים לתוך מודל [[item-response-theory|IRT]] שאומדי היכולת-הלגנטית שלו נחתכים בשיטת קביעת-הסטנדרט של Bookmark ל-Proficient / Close to Proficiency / Insufficient, כאשר המעבר דורש לפחות שני חלקים ב-Proficient והנותר לפחות ב-Close to Proficiency. המחברים שיחזרו את הצנרת הזו בצורה אוטומטית (67% סבירות של מענה נכון על לפחות 7 פריטי מחוון לקיפול הנמוך ולפחות 10 לגבוה), ומאפשרים לציוני פריט של AI ואנושיים להיות מושווים נגד קריטריוני החלטה זהים ולא על הסכמה גלמית בלבד.
-- **מודל יכול להיראות מכויל בעודו חוזה בעיקר תווית אחת.** בקשה מ-GPT-4o ומ-Gemini 2.0 Flash להסיק ממדים של סגנון למידה מדיאלוגים של 153 סטודנטים לתואר ראשון הניבה דיוק בינוני שהרקול לכל-קטגוריה הראה שהוא חיזוי של תווית דומיננטית, כאשר לומדים אינטואיטיביים וגלובליים זוהו בחסר, ו[[prompt-engineering|פרומפטים]] בסגנון few-shot לעתים הגבירו את ההטיה במקום להסירה ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]]).
+- **מודל יכול להיראות מכויל בעודו חוזה בעיקר תווית אחת.** בקשה מ-GPT-4o ומ-Gemini 2.0 Flash להסיק ממדים של סגנון למידה מדיאלוגים של 153 [[undergraduate-education|סטודנטים לתואר ראשון]] הניבה דיוק בינוני שהרקול לכל-קטגוריה הראה שהוא חיזוי של תווית דומיננטית, כאשר לומדים אינטואיטיביים וגלובליים זוהו בחסר, ו[[prompt-engineering|פרומפטים]] בסגנון few-shot לעתים הגבירו את ההטיה במקום להסירה ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]]).
 
 ## קשרים
 

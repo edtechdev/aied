@@ -2,9 +2,9 @@
 connected_resources: [teacherserver]
 title: Educația specială
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:17:05-05:00"
 translation_of: "concepts/special-education"
-source_updated: "2026-12-03T06:45:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education]
@@ -13,7 +13,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -54,6 +54,7 @@ Educația specială este un domeniu în care capacitatea IA de personalizare și
 **Conținutul de intervenție generat de IA are nevoie de controale înainte de generare, nu doar de revizuire.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] au constatat că practicienii au evaluat instrumentul de Povești Sociale co-proiectat ca foarte utilizabil (SUS 86.8), dar au numit imaginile sale generic occidentale și instrumentul de urmărire a comportamentului nepotrivit cu judecata clinică legată de obiective — constrângeri pe care le-ar fi stabilit înainte de generare.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] pornește de la materiale, nu de la conversație: un model vizual-lingvistic citește fotografii ale sarcinilor Shoebox Tasks — proiectate astfel încât scopul să fie vizibil în obiecte — și le transformă într-un plan pe care un robot umanoid Nao îl execută sau îl demonstrează, raportând acuratețea planului pe șase sarcini și niciun fel de date despre cursanți.
+- **Instruirea strategiilor se transferă la pasajele scrise de model.** Patru elevi de liceu cu dizabilități au trecut de la aproximativ 28 la sută la peste 98 la sută la identificarea temei și citarea dovezilor după instruirea SRSD, iar performanța pe pasajele generate de IA a fost egală cu cea de pe pasajele publicate ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue și Beach (2026)]]).
 - **Comportamentul dificil este locul unde se opresc [[benchmark|benchmarkurile]] tutorilor.** Din 923 de dialoguri fundamentate pe cazuri, extrase din literatura de educație specială și de psihologie educațională, cel mai bun dintre 11 modele a satisfăcut o intervenție documentată în 55.8% din cazurile deschise și în 43.3% din planurile pe termen lung ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Implicații pentru instructorii din educația specială
@@ -68,6 +69,8 @@ Educația specială este un domeniu în care capacitatea IA de personalizare și
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]] au repetat studiul despre IA și obiectivele IEP și au constatat că avantajul mediu nu a supraviețuit unui model în interiorul participanților, cu un acord slab între ChatGPT și evaluările umane, ceea ce avertizează împotriva tratării obiectivelor redactate de IA ca echivalente celor scrise de oameni.
 
 **Implicarea este primul lucru pe care îl schimbă un agent și poate fi singurul.** Opt studenți neurodivergenți dintr-o clasă de educație specială din Danemarca au folosit un agent generativ pentru o singură sesiune de matematică, au înregistrat evenimente din aplicație și au răspuns la un chestionar de douăsprezece itemi, fără condiție de control și fără măsură a învățării ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca și Khalid, 2026]]). Studenții au rămas mai mult timp pe sarcină și au cerut ajutor mai des. Nota de design care merită păstrată este că, pentru un grup eterogen, fragilitatea agentului în fața unei defecțiuni de rețea sau de format este o proprietate de accesibilitate, nu o neplăcere de inginerie.
+
+**Învățați IA, nu doar primiți ajutor de la ea.** Într-un studiu mic, desfășurat în afara sălii de clasă, zece tineri adulți cu dizabilități intelectuale și de dezvoltare dintr-un program postliceal incluziv au tratat un robot alimentat de un LLM ca pe un partener care poate fi învățat, ajustându-și instrucțiunile și folosind indicii din mediu atunci când acesta eșua ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Implicația de proiectare pentru programele de tranziție și de educație specială este să testeze roluri care păstrează agentivitatea cursantului, măsurând totodată rezultate pe care studiul nu le-a colectat.
 
 ## Idei greșite frecvente
 

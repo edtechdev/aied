@@ -1,7 +1,7 @@
 ---
 title: 信任校准
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-10T17:46:52-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,7 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 - **学生可能把同伴智能体刻意的可错性读成故障。** 在 Copa 研究中，学生被告知该智能体可能出错，并被要求评估它的建议。当某条建议使他们的模型变差时，有几位学生断定智能体给出了错误信息，转而采用试错法，而不是重新审视推理。因此，一种通过扣住答案来保护认识能动性的设计，假定了这些学生在研究中尚不具备的校准技能，这对同伴智能体设计的约束强于对辅导智能体的约束（[[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn 等，2025]]）。
 
 - **校准需要的是核查，而非接触。** [[trust-ai-assistants-consistently-wrong-2026|Jones 等（2026）]]发现，一个在先前的每一次对话中都答错的模型，在没有反馈时仍说服了 48% 的参与者，而一旦反馈出现，对始终准确的模型的依赖为 21%。
+- **扣留答案可以让信任与依赖朝不同方向移动。** 在一项针对 40 名研究生的前后测研究中，一个拒绝给出直接答案的苏格拉底式智能体提高了信任，而自报的依赖保持不变、感知易用性下降，作者把这解读为从基于便利的信任转向批判性的信任（[[sun-socratic-questioning-trust-reliance-2026|Sun 等，2026]]）。该设计是单组研究、没有对照，因此这种解耦是提示性的，而非因果性的。
 
 ### 校准作为一个设计问题
 

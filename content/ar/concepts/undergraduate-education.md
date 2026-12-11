@@ -2,14 +2,14 @@
 title: تعليم المرحلة الجامعية الأولى
 type: concept
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-22T17:00:00-05:00"
+updated: "2026-12-10T22:53:00-05:00"
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
 technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -111,7 +111,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 ## الروابط
 
-تجلس المرحلة الجامعية الأولى بين نطاقين يُدرَسان بمناهج مختلفة. يفترض [[secondary-education|التعليم الثانوي]] حضورًا إلزاميًا، وبالغًا يتوسّط الأداة، والصف كوحدة نشر. بينما يفترض التعليم في المرحلة الجامعية الأولى متعلّمين يحددون ساعات دراستهم بأنفسهم ويعامل المقرر كوحدة. و[[higher-ed|التعليم العالي]] هو الإطار الأوسع — [[governance|الحوكمة]]، و[[educational-development|تطوير هيئة التدريس]]، والمشتريات، والبرامج المهنية — وتقع معظم الأدلة على دقة التصحيح و[[educational-policy-ai|السياسة المؤسسية]] هناك. وينقل [[graduate-education|التعليم في الدراسات العليا]] وحدة العمل من العمل المقرري إلى البحث تحت الإشراف، حيث يصير السؤال سؤال حكم. ويعرض [[education-levels|مراحل التعليم]] المجموعة الكاملة من النطاقات.
+تجلس المرحلة الجامعية الأولى بين نطاقين يُدرَسان بمناهج مختلفة. يفترض [[secondary-education|التعليم الثانوي]] حضورًا إلزاميًا، وبالغًا يتوسّط الأداة، والصف كوحدة نشر. بينما يفترض التعليم في المرحلة الجامعية الأولى متعلّمين يحددون ساعات دراستهم بأنفسهم ويعامل المقرر كوحدة. و[[higher-ed|التعليم العالي]] هو الإطار الأوسع — [[governance|الحوكمة]]، و[[educational-development|تطوير هيئة التدريس]]، والمشتريات، و[[professions-education|البرامج المهنية]] — وتقع معظم الأدلة على دقة التصحيح و[[educational-policy-ai|السياسة المؤسسية]] هناك. وينقل [[graduate-education|التعليم في الدراسات العليا]] وحدة العمل من العمل المقرري إلى البحث تحت الإشراف، حيث يصير السؤال سؤال حكم. ويعرض [[education-levels|مراحل التعليم]] المجموعة الكاملة من النطاقات.
 
 ## آثار على الممارسة
 

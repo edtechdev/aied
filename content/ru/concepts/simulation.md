@@ -2,12 +2,13 @@
 connected_resources: [openmaic, primer]
 title: Моделирование
 created: "2026-10-13T21:00:00-04:00"
+updated: "2026-12-10T21:59:36-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -19,7 +20,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -43,6 +44,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 ### ИИ и моделирование
 
 - **Среды на основе ИИ:** адаптивные моделирования настраивают сложность и сценарии под состояние учащегося, связываясь с [[adaptive-learning|адаптивное обучение]] и коучингом на основе [[reinforcement-learning|обучение с подкреплением]].
+- **Виртуальные пациенты как подготовка к лицензированию:** добавление платформы ИИ-виртуального пациента в 600-часовой немецкий курс для медсестёр сократило долю несданных с первой попытки экзаменов B2 с 66,7% до 25,0% (n = 25), причём прирост сосредоточился в активной речи ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich et al. (2026)]]).
 - **[[virtual-and-augmented-reality|Виртуальная среда]] и слой ИИ дают разделимые приросты.** В трёхнедельном блоке по закону Ома для 9 класса скорректированная успеваемость составила 23,45 из 30 при виртуальной лаборатории с поддержкой ИИ, 20,51 — при той же лаборатории без ИИ и 16,57 — в физической лаборатории ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|Li and Ahmad (2026)]]). Целые классы распределялись с разными преподавателями, поэтому это описывает три классных устройства, а не только агента. Модуль по вирусологии показывает обратную проблему атрибуции: его группа гораздо чаще проходила виртуальную практику, но моделирование пришло вместе с графом курса, привязанным ассистентом и адаптивной маршрутизацией, поэтому его собственный вклад выделить нельзя ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]]).
 
 - **Моделирования, генерируемые промптами, ставят лабораторию по заказу в пределах досягаемости.** Преподаватели могут генерировать работающие в браузере модели нужной курсу темы из переиспользуемого шаблона промптов (ползунки, анимация, зависящие от времени графики), проверяя каждую дважды — сначала технически, затем против известного аналитического решения, — вместо того чтобы принимать ближайшее опубликованное моделирование ([[benzion-ai-physics-simulations-virtual-lab|Ben-Zion et al., 2025]]).
@@ -77,7 +79,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **Цифровой двойник — это моделирование со счётом за оборудование, и счёт определяет, кто может принимать участие.** [[meta-analysis-systematic-review|Систематический обзор]] 11 исследований цифровых двойников в [[higher-ed|высшем образовании]] по [[engineering-education|инженерному делу]] и STEM обнаружил, что каждая реализация выдала работающий прототип с синхронизацией в реальном времени, однако лишь три сообщили о статистически значимом [[learning-gains|приросте в обучении]]. Физические установки ограничивали доступ 1–3 одновременно учащимися в пяти исследованиях, а сниженное социальное взаимодействие было наиболее часто упоминаемым педагогическим вызовом, в шести ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González et al. (2026)]]).
 - **Агентное моделирование может представить теорию [[metacognition|метапознания]] как проверяемую систему.** Агентная рамка, вдохновлённая цифровым двойником и сочетающая пятиуровневую модель AMERT с симуляцией в NetLogo, позволила исследователям варьировать архетипы учащихся и условия задач и наблюдать метакогнитивные траектории, хотя авторы подчёркивают, что вывод — порождение гипотез, а не доказательство о реальных учащихся ([[agent-based-digital-twin-metacognition-2026|Guo, 2026]]). Моделирование становится виртуальной лабораторией для теории, которую иначе трудно наблюдать.
 
-- **Прирост в рассуждении измерялся внутри сценарных случаев.** Обзор тридцати исследований клинического моделирования на основе ИИ в [[medical-education|медицинском]] образовании бакалавриата обнаружил, что двадцать три из них (76,7%) опирались на текстовых виртуальных пациентов или чат-ботов, а случаи были в основном ограниченными, с предварительно отобранными элементами данных и малой вариативностью ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Поэтому сообщённый прирост в клиническом рассуждении описывает выполнение внутри курируемого сценария, а не работу с плохо определённым. Более долговечный вклад обзора — процессные данные: отметки времени и расшифровки выявили узкий сбор данных, непересматриваемые гипотезы и сверхуверенность за слабой диагностической работой, чего письменный экзамен увидеть не может.
+- **Прирост в рассуждении измерялся внутри сценарных случаев.** Обзор тридцати исследований клинического моделирования на основе ИИ в [[undergraduate-education|бакалаврском]] [[medical-education|медицинском]] образовании обнаружил, что двадцать три из них (76,7%) опирались на текстовых виртуальных пациентов или чат-ботов, а случаи были в основном ограниченными, с предварительно отобранными элементами данных и малой вариативностью ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]]). Поэтому сообщённый прирост в клиническом рассуждении описывает выполнение внутри курируемого сценария, а не работу с плохо определённым. Более долговечный вклад обзора — процессные данные: отметки времени и расшифровки выявили узкий сбор данных, непересматриваемые гипотезы и сверхуверенность за слабой диагностической работой, чего письменный экзамен увидеть не может.
 
 - **Учебная программа — единица, определяющая ценность моделирования.** Модель «учебного моста» (Curricular Bridge Model) утверждает, что отдача от моделирования зависит от того, как опыт выстроен последовательно по всей программе — повторное использование контекста, изменение требований к рассуждению, данные, питающие продвижение, — а не от достоверности платформы ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]]).
 - **Моделируемые клиенты обогнали доказательства.** Обзор 14 источников о генеративном ИИ в подготовке консультантов обнаружил, что ИИ-моделируемые клиенты — доминирующее применение, но ни одно исследование не измеряло компетентность обучаемого, не использовало условие сравнения и не проверяло сценарии кризиса и оценки риска ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman et al., 2026]]).
@@ -87,6 +89,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 Моделирование связано с [[active-learning|активное обучение]], [[adaptive-learning|адаптивное обучение]] и [[pedagogical-agent|педагогический агент]]. Это механизм опытного и [[constructivist|конструктивизм]] обучения, усиливаемый способностью ИИ генерировать адаптивные, реалистичные среды практики.
 
 Обучение на основе моделирования теперь включает синтетических пациентов, учащихся и партнёров по ролевой игре, и [[ai-avatars-and-synthetic-instructors|иИ-аватары]] утверждает, что вопросы их согласия, раскрытия и достоверности личности — не то же самое, что вопросы достоверности оборудования или сценария.
+
+## Где моделирование перестаёт быть верным словом
+
+В этой литературе моделированием называют три вещи, и они обучают разным навыкам. **Виртуальная лаборатория** моделирует аппарат, поэтому каждое показание вычисляется, а каждый отказ спроектирован; это модель эксперимента. **Удалённая лаборатория** ничего не моделирует, поскольку оборудование и измерение реальны, а отсутствует только помещение. **Цифровой двойник** держит рядом живую вычислительную копию физической системы, так что студент может сравнить предсказанное моделью с тем, что сделал стенд.
+
+Различение важно для того, что может утверждать исследование. Сравнение, которое называет виртуальную лабораторию «моделированием», а удалённую — «практической работой», проверяет две разные вещи сразу, и опубликованные исследования делают это постоянно. [[virtual-labs|Виртуальные и удалённые лаборатории]] охватывают эти устройства и доказательства о них; моделирование охватывает модель, заменяющую мир.
 
 ## Что нельзя делегировать
 

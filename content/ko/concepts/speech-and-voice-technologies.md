@@ -1,7 +1,7 @@
 ---
 title: 음성 및 음향 기술
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## 생각해 볼 질문들
 
-- ASR 피드백은 약한 학습자보다 강한 학습자에게 더 도움이 됩니다: 중국 학부생 325명을 대상으로 한 한 조사에서 반성 행동과 동기의 효과는 낮은 숙련도에서 약하고 비유의적이었고, 평균과 높은 수준에서 뚜렷이 강해졌습니다. 도구가 평균을 높이면서 격차를 넓힌다면, 그것이 성공인가요?
+- ASR 피드백은 약한 학습자보다 강한 학습자에게 더 도움이 됩니다: 중국 [[undergraduate-education|학부생]] 325명을 대상으로 한 한 조사에서 반성 행동과 동기의 효과는 낮은 숙련도에서 약하고 비유의적이었고, 평균과 높은 수준에서 뚜렷이 강해졌습니다. 도구가 평균을 높이면서 격차를 넓힌다면, 그것이 성공인가요?
 - TTS 내레이션은 이해도, 집중도, 전반적 평가에서 교강사의 목소리와 같았습니다 — 그러나 대화 형식 TTS는 단일 화자 TTS보다 이해도와 인지적 참여에서 앞서면서도 덜 자연스럽게 들렸습니다. 개념의 첫 소개에는 어느 쪽을, 촘촘한 절차적 안내에는 어느 쪽을 선택하시겠습니까?
 - 두 발견은 직관에 반합니다: 통역 과제 중 AI의 출력을 가장 많이 읽은 학생들이 전달 유창성이 가장 약했고, 두 단어로 답한 학습자는 정답 처리된 반면 더 충분한 구두 답은 오답 표시되었습니다. 음성 인터페이스가 이해가 아닌 언어적 유창성을 얼마나 측정하나요?
 - 영국 억양의 음성 에이전트는 도구로 대우받은 반면, 인도 억양과 아프리카계 미국인 억양의 에이전트는 [[k-12]] [[group-work|모둠 활동]]에서 의인화되어 또래로 대우받았습니다. 억양이 학습자가 에이전트를 대하는 방식을 바꾼다면, 교육 제품이 어떤 음성을 배포할지는 누가 결정해야 하나요?

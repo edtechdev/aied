@@ -1,9 +1,9 @@
 ---
 title: 特殊教育
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/special-education"
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
@@ -55,6 +55,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková（2026）]]從材料而非對話出發：一個視覺語言模型讀取鞋盒任務（Shoebox Tasks）的照片——這些任務的設計讓目標在物件本身就可見——並將其轉換為計畫，由 Nao 人形機器人執行或示範，報告了六項任務的計畫準確率，且未使用任何學習者資料。
 
+- **策略教學可遷移到模型撰寫的文章。** 四名身心障礙高中生在接受 SRSD 教學後，主題辨識與證據引用從約 28% 提升到 98% 以上，而在 AI 生成文章上的表現與已發表文章相當（[[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue 與 Beach（2026）]]）。
 - **挑戰性行為正是家教[[benchmark|基準]]的止步之處。** 在取自特殊教育與教育心理學文獻的 923 段個案對話中，11 個模型中表現最佳者在 55.8% 的開放式個案與 43.3% 的長期計畫上滿足了有文獻記載的介入（[[tutor-case-bench-challenging-behaviors-2026|Park 等人（2026）]]）。
 
 ## 對特殊教育教師的意涵

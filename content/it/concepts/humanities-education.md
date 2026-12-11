@@ -1,14 +1,14 @@
 ---
 title: Istruzione umanistica
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T04:30:00-05:00"
+updated: "2026-12-10T21:21:20-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: "concepts/humanities-education"
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
+technology: [generative-ai]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -63,7 +64,7 @@ L'esposizione della valutazione umanistica è misurata, non presupposta. [[villa
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] restringono la pretesa: il saggio valutato si era già contratto in un rapporto tesi-evidenze, quindi ciò che la GenAI simula è un genere da rapporto piuttosto che il pensiero saggistico. Letti insieme, i due studi dicono che l'artefatto vulnerabile è quello il cui pensiero è già prevedibile e ripetitivo.
 
-Anche la strategia istituzionale è documentata. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] descrive l'Università di Lingnan che si riposiziona come istituzione di arti libere intensiva di ricerca nell'era digitale, con alfabetizzazione GenAI obbligatoria per gli studenti di laurea e un corso obbligatorio del primo anno che copre spazi latenti, modelli di diffusione, prompting, fine-tuning, bias e disinformazione. L'argomentazione è che il cambiamento è intellettuale piuttosto che tecnocentrico.
+Anche la strategia istituzionale è documentata. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] descrive l'Università di Lingnan che si riposiziona come istituzione di arti libere intensiva di ricerca nell'era digitale, con alfabetizzazione GenAI obbligatoria per gli [[undergraduate-education|studenti di laurea]] e un corso obbligatorio del primo anno che copre spazi latenti, modelli di diffusione, prompting, fine-tuning, bias e disinformazione. L'argomentazione è che il cambiamento è intellettuale piuttosto che tecnocentrico.
 
 ## Implicazioni per i docenti di discipline umanistiche
 

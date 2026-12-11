@@ -1,14 +1,14 @@
 ---
 title: Historia ya AI katika Elimu
 created: "2026-10-13T06:30:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T22:36:09-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: concepts/history-of-aied
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Kufika kwa [[generative-ai|AI ya kizalishaji]] — familia pana inayojumuisha [[
 
 **Aina mpya ya uwezo.** Mifumo ya AIED ya mapema ilijenga mifano ya ufahamu na kutoa mafunzo yenye muundo (milki ya Anderson). LLM hufanya uzalishaji wa wazi — kuzalisha insha, maelezo, kodi, na mazungumzo — ambayo yanaweka mbele wakala na ubunifu wa mwanafunzi (milki ya Papert) kwa njia ambazo ITS ya mapema hazikuweza. Hii ni sababu wakati huu unawasha upya msongo wa mawazo wa udhibiti-dhidi-ya-wakala kwa ukali: zana ile ile inaweza kutumika kama mwalimu wa kielektroniki wa kizazi kijacho (kudhibiti matokeo) au kama mwandishi-mwenzake wa kubuni na mwenye kufikiri (kuongeza wakala).
 
-**Kugeuzwa kwa mlinganyo wa ufikiaji.** Kihistoria, ualimu wa kibinafsi ulikuwa haba na wa gharama kubwa; GenAI ilifanya msaada wa moja kwa moja unaobadilika kuwa wa karibu bila malipo na wa ulimwengu wote — ikipunguza kwa kiasi kikubwa vikwazo vya upatikanaji na gharama ambavyo viliumba AIED ya mapema. Lakini ilileta pia hatari mpya: [[bias-mitigation|upendeleo wa algoriti]], [[hallucination-risk|kutunga vitu visivyokuwepo]], ufuatiliaji, ukusanyaji wa data, na kupungua kwa ujuzi wa waelimishaji.
+**Kugeuzwa kwa mlinganyo wa ufikiaji.** Kihistoria, ualimu wa kibinafsi ulikuwa haba na wa gharama kubwa; GenAI ilifanya msaada wa moja kwa moja unaobadilika kuwa wa karibu bila malipo na wa ulimwengu wote — ikipunguza kwa kiasi kikubwa vikwazo vya upatikanaji na gharama ambavyo viliumba AIED ya mapema. Lakini ilileta pia hatari mpya: [[bias-mitigation|upendeleo wa algoriti]], [[hallucination-risk|kutunga vitu visivyokuwepo]], ufuatiliaji, ukusanyaji wa data, na [[deskilling|kupungua kwa ujuzi wa waelimishaji]].
 
 **Wasiwasi uliozuka upya kuhusu ujuzi wa AI na matumizi mabaya.** Enzi ya AI ya kizalishaji ilifanya [[ai-literacy|ujuzi wa AI]] kuwa ya dharura na iliweka upya mijadala ya [[academic-integrity|uadilifu wa kitaaluma]] (kugundua dhidi ya mazungumzo), huku ikizisha wasiwasi wa muda mrefu kuhusu uendeshaji otomatiki, usanifu, na utegemezi wa maarifa. Hizi ni misemo ya kisasa ya misongo ya awali ya uwanja huu.
 

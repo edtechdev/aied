@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -67,6 +67,8 @@ Uluslararası değerlendirme iki yapıyı birleştirmek üzere. PISA 2029, 15 ya
 
 Medya okuryazarlığının kurucu soruları amacı olan bir üretici varsayıyordu. Deepfake, ses klonlama ve otomatik botlar bu varsayımı üç şekilde kırar: eserin insan yazarı olmayabilir, izlerkitle sentetik olabilir ve niyet, birinin ikna etmesi değil, etkileşim için optimizasyon olabilir.
 
+Dördüncü kırılma daha sessizdir: çerçevedeki kişi kimsenin seçimi olmayabilir. Cinsiyetten arındırılmış istemler, bir lisansüstü medya seminerinde genel bir ders talebi için hâlâ takım elbiseli beyaz bir erkek profesör döndürdü ve medya araştırması yapan bir akademisyen talebi Asyalı bir erkek döndürdü. Konuyu adlandırmak durumu kötüleştirdi: "feminizm üzerine" eklendiğinde akademisyen kayboldu ve görsel bir slogan afişine dönüştü. Dolayısıyla medya okuryazarlığının kaynak izinin yanında bir temsil nesnesi de vardır, çünkü işaretsiz bir istem eğitim dağılımından doldurulur ve silinme bir reddetme olarak değil makul bir resim olarak gelir; bu da bu varsayılanları okumayı [[ai-literacy|YZ okuryazarlığının]] içine yerleştirir ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **Kişiselleştirilmiş argüman, güncel ikna tehdit modelidir.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi ve ark. (2025)]], 900 ABD yetişkinini insanla ya da GPT-4 ile, altı sıradan demografik alanın olmamasıyla ya da olmasıyla on dakikalık çevrimiçi tartışmalara rastgele atadı. Kişiselleştirilmemiş GPT-4, insan rakiple istatistiksel olarak ayırt edilemezken; kişiselleştirilmiş GPT-4, tartışma sonrası hemfikiriğin olasılığını %81,2 artırdı ve zamanların %64,4’ünde daha ikna ediciydi. Katılımcılar dört tartışmadan yaklaşık üçünde YZ rakibini tespit etti, ancak rakibin YZ olduğuna inandıklarında daha da kaydılar; bu yüzden kaynak tespiti aşı gibi işlemedi. Manipülasyon metinde görünmezdi: üslup ölçümleri koşullar arasında pek az fark gösterdi ve avantaj, nasıl yazıldıklarından çok hangi argümanların seçildiğinde yatıyordu.
 
 Müfredat kanıtları okulların yetişemediğini gösteriyor. Uzman görüşmeleri, bağlayıcı kısıt olarak öğrenci direncini değil [[teacher-education|öğretmen eğitimini]] tanımlıyor ve değerlendirmeyi araç eğitimi yerine etik ve katılımcı bir pratik olarak ele alan bir [[critical-pedagogy|eleştirel pedagoji]] çerçevesini savunuyor. Kamu hizmeti medyası için sipariş edilen bir rapor, 40’tan fazla çerçeveyi inceleyip 35 uzmanla görüşmesine rağmen, 14–19 yaş grubuna sunulanın işlevsel YZ becerilerine kaydığını ve eleştirel değerlendirmeden uzaklaştığını buldu ([[ai-literacies-young-adults-2025|the AI literacies report, 2025]]).
@@ -93,7 +95,7 @@ Birlikte okunduğunda, bakiyenin iki tarafı bir kural önerir: YZ *pratik* yük
 
 Müfredat tasarımcıları üretimi dersin içinde tutabilir. Bu çalışmalarda eleştiriyi somutlaştıran şey medya üretmektir ve YZ ile üretim yalnızca öğrenciler aracın onlar adına yaptığı seçimleri incelediğinde bunu destekler.
 
-Yapıyı tutumdan çok performans olarak puanlamak zayıf noktayı görünür kılar. 28 Tayland lisans öğrencisiyle yapılan sekiz haftalık Code Craft denemesinde dijital okuryazarlık üç puanlık bir [[rubrics|rubrik]]te 1,51’den 2,82’ye yükseldi, ancak bilgiyi yönetme ortalama 1,92 ve bilgi oluşturma 2,05’tir; iletişim ve başkalarıyla çalışma ise 2,36’dır ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij ve Khlaisang, 2026]]). En düşük puanlar, arama ve değerlendirmede duran bir dersin hiç varamadığı yapının üreten tarafındaydı.
+Yapıyı tutumdan çok performans olarak puanlamak zayıf noktayı görünür kılar. 28 Taylandlı [[undergraduate-education|lisans öğrencisiyle]] yapılan sekiz haftalık Code Craft denemesinde dijital okuryazarlık üç puanlık bir [[rubrics|rubrik]]te 1,51’den 2,82’ye yükseldi, ancak bilgiyi yönetme ortalama 1,92 ve bilgi oluşturma 2,05’tir; iletişim ve başkalarıyla çalışma ise 2,36’dır ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij ve Khlaisang, 2026]]). En düşük puanlar, arama ve değerlendirmede duran bir dersin hiç varamadığı yapının üreten tarafındaydı.
 
 Program liderleri iş akışının içine bir kütüphaneci veya medya uzmanı yerleştirebilir. Bu literatürdeki en güçlü öğretim sonucu, insan danışmanlığının sonradan sunulduğu değil işin içine gömüldüğü bir tasarımdan gelir.
 
@@ -101,7 +103,7 @@ Bir bölüm müfredatını yazmadan önce öğretim geliştirme birimleri person
 
 ## Kanıtların zayıf olduğu yerler
 
-Buradaki çalışmaların çoğu küçük, [[self-report-measures|öz bildirimli]] ya da her ikisidir: tek ankette 236 öğrenci, tek müdahalede 36 çocuk, kendini değerlendiren 412 kütüphaneci. Bibliyometrik görünürlük pratik değildir ve scientometrik yazarlar bunu açıkça söyler. Burada incelenen hiçbir çalışma birleşik bir bilgi ve medya okuryazarlığı müfredatını değerlendirmiyor ve uygulama literatürünün önerdiği dedektör ile doğruluk denetimi araçları bu kaynaklarda büyük ölçüde ölçülmemiştir. YZ destekli doğrulamanın sonuçları iyileştirdiği iddiası, biri kontrol grubuna karşı test edene kadar tasarım hipotezi olarak ele alınmalıdır.
+Buradaki çalışmaların çoğu küçük, [[self-report-measures|öz bildirimli]] ya da her ikisidir: tek ankette 236 öğrenci, tek müdahalede 36 çocuk, kendini değerlendiren 412 kütüphaneci. Bibliyometrik görünürlük pratik değildir ve scientometrik yazarlar bunu açıkça söyler. Burada incelenen hiçbir çalışma birleşik bir bilgi ve medya okuryazarlığı müfredatını değerlendirmiyor ve uygulama literatürünün önerdiği dedektör ile doğruluk denetimi araçları bu kaynaklarda büyük ölçüde ölçülmemiştir. YZ destekli doğrulamanın sonuçları iyileştirdiği iddiası, biri kontrol grubuna karşı test edene kadar tasarım hipotezi olarak ele alınmalıdır. Bitişik güç ve direnç dalı, [[critical-ai-literacy|eleştirel YZ okuryazarlığı]] sayfasında geliştirilmiştir.
 
 ## Yaygın yanlış anlamalar
 

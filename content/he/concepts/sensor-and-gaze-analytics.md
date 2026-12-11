@@ -1,7 +1,7 @@
 ---
 title: אנליטיקת חיישנים ומבט
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-23T13:30:00-05:00"
+updated: "2026-12-10T20:41:58-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
-connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -86,6 +86,8 @@ connected_articles: [nissan-nursing-empathy-computer-vision-2026, gaze-informed-
 התווית היא לעתים החוליה החלשה ביותר. E3Sense חזה את דירוגי הקטעים של הלומדים עצמם, ו-63% מהדירוגים האלה ישבו בשתי רמות המעורבות. מודל יכול לקבל ציון טוב בכך שהוא לומד את ההתפלגות ולא את המצב. כאשר החוקרים הוסיפו את ההגדרות של הלומדים עצמם למעורבות, הדיוק עלה מ-64.6% ל-71.5%, מה שמרמז שהתוויות והאותות מדדו דברים שונים בחלקם ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan et al., 2026]]).
 
 [[assessment-validity|תוקף]] יכול לנפח את המודל. השוואת חמישה-עשר מודלים לחיזוי מוכרות מבוסס-EEG הגיעה ל-0.9853 F1 תחת אימות צולב מרובד. Group K-Fold בלתי-תלוי בניסוי, שמכבד את המבנה הזמני, הוריד את השיא ל-0.6038 F1 לעומת רמת מקריות של 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). המספר הראשון מתאר דליפה; השני מתאר למידה.
+
+**הניפוח הוא שיטתי, לא טעות של מעבדה אחת.** הרצה חוזרת של 14 מערכי נתונים תחת פרוטוקול יחיד בלתי-תלוי-אדם קיצצה את הדיוק המדווח של התחום לעבר המקריות. במערך הנתונים China EEG, AUC של 87.6% מההערכה המקורית תלוית-המשתמש הפך ל-59.1% ברגע שהלומדים במבחן היו כאלה שהמודל לא ראה, ואף מודאליות — EEG, וידאו פנים, מעקב עין או אותות פיזיולוגיים — לא עברה את המקריות בהרבה ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi et al., 2027]]). מסווגים פשוטים יותר השוו למודלים עמוקים ופדרטיביים או הרבו להכות אותם, וזה מה שנראה כמו אות דק. נדידה מחשבתית היא מקרה המבחן; הפרוטוקול הוא הטיעון, מפני שכל טענה שחיישן קורא מצב מנטלי היא טענה על הכללה ללומד שהמודל מעולם לא ראה.
 
 מתאם עצבי אינו ציון. תמונות משוחזרות מ-EEG התכתבו עם ביצועים במבחן ברמה של R² = 0.79 על פני 55 תצפיות של משתתף-סרטון. פריטים שנענו נכון הראו גם דמיון סמנטי גבוה יותר מאלה שנענו בטעות. ובכל זאת משתתף אחד הפיק שחזורים באיכות גבוהה וענה בטעות, ולכן איכות השחזור אינה ניתנת לקריאה כנכונות ([[seeing-cognitive-representations-eeg-reconstruction|Su et al., 2026]]).
 

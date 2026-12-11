@@ -1,7 +1,7 @@
 ---
 title: IA spiegabile
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,8 @@ Kainth (2026) sostiene che se una decisione possa essere contestata si decide pr
 **Ciò che un modello dice di aver usato dipende dalla famiglia tanto quanto dai dati.** Su sette modelli su una stessa coorte, [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar et al. (2026)]] hanno trovato che gli approcci simbolici si appoggiavano a fattori cognitivi e [[motivation|motivazionali]], i modelli sub-simbolici ad aspetti cognitivi, conoscenza appresa e genere, ed entrambi trascuravano in larga misura i fattori metacognitivi, mentre il modello neuro-simbolico ne usava un insieme più integrato. Gli stessi studenti e gli stessi indicatori hanno prodotto resoconti diversi di ciò che contava, quindi l'allineamento con la [[learning-theories|teoria dell'apprendimento]] diventa un'affermazione sulle attribuzioni anziché sull'accuratezza.
 
 Le metriche usate per certificare la qualità della spiegazione non misurano l'adeguatezza. In uno studio preregistrato con 166 partecipanti che confrontava tre metodi di salienza (LIME, Grad-CAM, Guided Backpropagation), i giudizi di soddisfazione e fiducia sono rimasti piatti tra le condizioni, una misura di compito favoriva Grad-CAM e le metriche matematiche di fedeltà favorivano Guided Backpropagation — tre famiglie di evidenze puntate verso tre metodi diversi ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Alcune relazioni metrica–prestazione correvano nella direzione opposta a quella che le metriche sono destinate a certificare. Un punteggio di fedeltà è un'evidenza sul modello, non sul fatto che un utente possa agire sulla spiegazione.
+
+Un sistema di raccomandazione può portare spiegazioni e fallire comunque la tesi che dovevano sostenere: su log Moodle di singoli corsi, le spiegazioni basate su percorso e controfattuali mantenevano alta la qualità del ranking mentre il bias di popolarità a livello di catalogo persisteva dopo l'addestramento all'equità e la riclassifica per diversità, e la stabilità controfattuale reggeva solo moderatamente ([[fair-explainable-edu-recommendations|Evangelista e Bukhari (2026)]]). Nominare le caratteristiche dietro una raccomandazione non dice nulla sull'equità del bacino da cui è stata tratta.
 
 ## Insegnare la spiegabilità come pratica di responsabilità
 

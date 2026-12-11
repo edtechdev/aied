@@ -1,9 +1,9 @@
 ---
 title: 機構 AI 基礎設施
 created: "2026-12-09T03:18:34-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/institutional-ai-infrastructure"
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:

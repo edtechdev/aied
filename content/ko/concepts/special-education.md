@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 특수 교육
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:34:04-05:00"
 type: concept
 foundations: [ai-education]
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -10,7 +10,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -58,6 +58,8 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 **AI 생성 개입 내용물은 검토뿐 아니라 생성 이전의 통제를 필요로 합니다.** [[adapted-stories-social-story-intervention-2026|Enkhjargal 등(2026)]]은 실천가들이 공동 설계한 Social Story 도구를 높은 사용성(SUS 86.8)으로 평가하면서도, 생성된 이미지가 일반적으로 서구적이며 행동 추적기가 목표 연계 임상 판단과 어긋난다고 지적했음을 발견했습니다 — 그들이 생성 이전에 설정했을 제약들입니다.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]]는 대화가 아니라 자료에서 출발합니다. 시각-언어 모형이 Shoebox Tasks 사진을 읽고(목표가 사물에 드러나도록 설계된 과제), 그것을 Nao 휴머노이드가 수행하거나 시연할 계획으로 바꾸며, 여섯 과제에 걸친 계획 정확도를 보고하고 학습자 데이터는 쓰지 않습니다.
+
+- **전략 교수는 모형이 쓴 지문으로도 전이됩니다.** 장애가 있는 고등학생 네 명은 SRSD 교수를 받은 뒤 주제 파악과 근거 인용에서 약 28퍼센트에서 98퍼센트 이상으로 올라섰고, AI 생성 지문에서의 수행은 출판된 지문과 같았습니다([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue and Beach (2026)]]).
 - **도전적 행동은 튜터 [[benchmark|벤치마크]]가 멈추는 지점입니다.** 특수교육 및 교육심리 문헌에서 뽑은 923개 사례 근거 대화에서 11개 모형 중 최선의 모형이 개방형 사례의 55.8%, 장기 계획의 43.3%에서 문서화된 개입을 충족했습니다([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## 특수교육 교수자를 위한 함의
@@ -70,6 +72,10 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-c
 - **인식론적 소외를 경계하십시오.** [[genai-minoritized-knowledges-disability|비판적 관점]]은 서구 중심 훈련 데이터가 장애 중심 지식을 소외시킬 수 있음을 경고합니다 — [[equity-in-ai-education|형평성]]와 나란히 AI 내용물과 도구를 인식론적 정의를 위해 감사하십시오.
 
 [[randolph-ai-special-education-replication-2026|Randolph et al. (2026)]]는 IEP 목표 AI 연구를 반복 수행하여, 평균 우위가 참가자 내 모형에서는 유지되지 않았고 ChatGPT와 인간 평정 사이의 일치도가 낮다는 것을 발견했습니다. 이는 AI가 초안을 작성한 목표를 인간이 작성한 목표와 동등하게 취급해서는 안 된다는 주의입니다.
+
+**참여는 에이전트가 바꾸는 첫 번째 것이며, 유일한 것일 수도 있습니다.** 덴마크의 한 특수교육 교실에서 신경다양 학생 여덟 명이 수학 수업 한 차시 동안 생성형 에이전트를 사용했고, 앱 내 이벤트가 기록되었으며, 12개 문항 설문에 응답했습니다. 통제 조건도 학습 측정도 없었습니다([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca and Khalid, 2026]]). 학생들은 과제에 더 오래 머물렀고 도움을 더 자주 요청했습니다. 여기서 기억할 설계상의 요점은, 이질적인 집단의 경우 네트워크나 형식 오류 상황에서 에이전트가 취약하다는 점이 공학적 성가심이 아니라 접근성 속성이라는 것입니다.
+
+**AI를 가르치게 하십시오, 도움만 받지 마십시오.** 교실 밖에서 진행된 소규모 연구에서, 포용적 고등교육 프로그램에 다니는 지적·발달장애(IDD) 청년 열 명이 LLM 기반 로봇을 가르칠 수 있는 파트너로 대했습니다. 로봇이 실패했을 때 이들은 지시를 조정하고 환경 단서를 활용했습니다([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). 전환 및 특수교육 프로그램을 위한 설계상의 함의는 학습자의 주도성을 보존하는 역할을 시험하되, 그 연구가 수집하지 않은 결과를 측정하라는 것입니다.
 
 ## 흔한 오해
 

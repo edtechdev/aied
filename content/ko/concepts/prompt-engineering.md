@@ -1,7 +1,7 @@
 ---
 title: 프롬프트 엔지니어링
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:40:36-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
-connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026]
+connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -50,7 +50,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **인지적 흔적으로서의 프롬프트 작성:** [[misiejuk-cognitive-offloading-prompting-2026|Misiejuk et al.]]는 프롬프트 패턴이 [[cognitive-offloading|인지적 부담 전가]]를 드러낸다는 것을 보여 줍니다 — 양질의 작업은 맥락이 풍부하고 정중하며 지도적인 프롬프트를 쓰고, 저품질의 작업은 영역에 근거하지 않은 반응적 불일치를 보입니다.
 - **깊이는 산출물은 높이지만 기억은 높이지 않는다.** 대학원생 22명에서 설명을 구하는("why/how/explain") 프롬프트의 비중이 기초 지식과 프롬프트 양을 넘어 독립적으로 채점된 과제의 질을 예측했지만(β = 6.27), 즉시 회상과는 유의미한 연관이 없었습니다([[llm-interaction-depth-task-quality-recall-2026|Tsiligkiris (2026)]]).
 
-- **역량이 계층화 변수이며, 훈련 가능합니다.** 중국 학부생 380명 설문에서 프롬프트 엔지니어링 역량은 지각된 학업 향상과 강하게 상관되었지만(r = .793) 지각된 교육 불평등과는 약하게만 상관되었고(r = −.131), 가정의 디지털 자본은 역량과 나란히 작동하기보다 대체로 역량을 통해 작동했습니다. 이어진 피험자 내 실험에서는 다섯 구성 요소 비계 — Role, Goal, Input, Process, Output — 가 네 모델 계열에 걸쳐 평가된 산출 품질을 3.318에서 4.603으로 끌어올렸습니다. 효과 크기보다 형평성 해석이 더 중요합니다. 이득이 기술을 통해 흘러간다면, 누가 프롬프트 교육을 받느냐는 분배의 결정입니다([[li-who-benefits-llms-prompt-engineering-equity-2026|Li 외, 2026]]).
+- **역량이 계층화 변수이며, 훈련 가능합니다.** 중국 [[undergraduate-education|학부생]] 380명 설문에서 프롬프트 엔지니어링 역량은 지각된 학업 향상과 강하게 상관되었지만(r = .793) 지각된 교육 불평등과는 약하게만 상관되었고(r = −.131), 가정의 디지털 자본은 역량과 나란히 작동하기보다 대체로 역량을 통해 작동했습니다. 이어진 피험자 내 실험에서는 다섯 구성 요소 비계 — Role, Goal, Input, Process, Output — 가 네 모델 계열에 걸쳐 평가된 산출 품질을 3.318에서 4.603으로 끌어올렸습니다. 효과 크기보다 형평성 해석이 더 중요합니다. 이득이 기술을 통해 흘러간다면, 누가 프롬프트 교육을 받느냐는 분배의 결정입니다([[li-who-benefits-llms-prompt-engineering-equity-2026|Li 외, 2026]]).
 
 - **프롬프트 인지는 학생이 아니라 학문을 따른다.** [[student-ai-conversations-cognitive-engagement-2026|Chang and Li (2026)]]는 116개 강의에서 나온 60,087개의 프롬프트를 분류하여 Bloom 수준 프로파일이 학문에 따라 달랐음을 발견했습니다 — STEM은 Apply 우세(20.8%), 사회과학은 Create 우세(33.8%) — 강의 수준의 분산이 학생 수준의 분산을 넘었습니다.
 - **리터러시로서의 프롬프트 작성:** [[tracing-genai-literacy-interaction-patterns|GenAI 리터러시 추적]]과 [[aaai2026-prompting-literacy-k12|K-12 프롬프트 리터러시]] 연구는 프롬프트 작성이 핵심 [[ai-literacy|AI 리터러시]] 구성요소라고 봅니다.
@@ -66,6 +66,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **프롬프트 작성은 진입 기술이지 학문이 아니다.** Gorsky(2026)는 소프트웨어 전문가를 위한 [[ai-literacy|AI 리터러시]]를 [[agentic-ai|에이전트]]에게 프롬프트를 작성하는 것이 아니라 에이전트를 관리하는 능력으로 규정하고, 프레이밍, 명세, 맥락 엔지니어링, 검증, 다중 에이전트 오케스트레이션, 감사 가능성을 교과과정이 평가해야 할 기술로 지목합니다([[ase-26-agentic-software-engineering-curriculum|Gorsky (2026)]]).
 - **적응적 프롬프트 라우팅:** [[learning-to-prompt-adaptive-tutoring|Learning to Prompt]]는 프롬프트 선택을 튜터링 시스템 자체의 일부로 다룹니다 — 14개의 교육적 특성에 대한 주제 인식 프롬프트 라우팅으로, 확률적 라우터가 대화마다 최적의 프롬프트를 선택합니다. 이것은 프롬프트 작성이 학습자의 기술에서 적응적 시스템 설계 수단으로 옮겨가게 하여 [[student-engagement|참여]]와 효율을 높입니다(실제 A/B 테스트에서 연습 전환율 28.1% 대 19.6%).
 - **프롬프트 양식:** [[voice-text-prompt-problems-computing-education|음성 대 텍스트 입력 연구]]는 프롬프트 양식이 [[learning-gains|학습 결과]]에 영향을 주는지 검토합니다.
+- 이미지 생성에서 문장은 입력의 절반에 불과합니다. 기본 이미지와 그것이 출력을 얼마나 강하게 제약할지에 대한 설정은 프롬프트가 담을 수 없는 의도를 나릅니다. 학생 20명을 대상으로 한 사흘간의 [[design-education|건축 공모전]]에서 Midjourney 매개변수와 기본 이미지가 둘째 날에 교육되었고, 학생들은 자신의 스케치를 시드로 넣었습니다. 문구만으로는 공간적·프로그램적 관계가 선택 사항으로 남지만, 그림은 그것을 요건으로 만듭니다. 따라서 텍스트-투-이미지 모형에 프롬프트를 주는 일은 두 채널의 명세 — 의도를 위한 단어, 제약을 위한 참조 이미지 — 이며, 참조의 영향력을 통제하는 것이 방치할 기본값이 아니라 가르칠 기술입니다([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera and Britton, 2026]]).
 - **텍스트를 넘어서는 프롬프트 작성 — 과학 일러스트레이션.** 프롬프트는 분자 및 물리화학 도형을 빠르게 생성할 수 있지만, 국지적으로 설득력 있는 표현이 여전히 틀릴 수도 있고 표상적 편향을 담을 수도 있으므로, 학생들은 AI가 생성한 [[visualization|시각화]]를 [[chemistry-education|화학]] 원리에 비추어 검증해야 하며 믿어서는 안 됩니다([[unesco-ai-guidelines-chemical-education-2026|Li et al. (2026)]]).
 - **비계화된 프롬프트 작성:** [[guided-llm-scaffolding-independent-learning|안내된 LLM 비계 제공]]과 [[scaffolding-critical-engagement-genai-minority-students|비판적 참여 비계 제공]]은 구조화된 프롬프트 작성을 학습 중재로 가르칩니다.
 - **지원이 서서히 줄어드는 코치 프롬프트:** ARPG+에서 실시간 코치는 여섯 차원에 걸쳐 프롬프트의 질을 진단하고 능력이 자라남에 따라 지원을 점차 줄여, 최종 프롬프트 질을 고정 템플릿의 5.95와 지원 없는 상태의 4.52에 견줘 7.82로 끌어올렸습니다([[ye-arpg-real-time-coaching-llm-prompting-2026|Ye et al. (2026)]]).
@@ -89,6 +90,8 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **LLM–인간 코딩 일치를 이끄는 것은 프롬프트 문구가 아니라 모형 정체성입니다.** [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith 외(2026)]]가 분해를 통제했을 때, 프롬프트 유형은 유의하지 않았고(F = 1.77, p = 0.136, partial η² = .03) 모형 요인은 partial η² = .19를 지녔습니다. 정의나 상세 지시를 더하면 정확한 정의 판단의 오류는 줄었지만 목록 탐지는 오히려 나빠졌고, 가격은 품질을 따르지 않았습니다. Gemini 2.5 Pro는 178.13달러였지만 56.77달러의 GPT-4.1 Full보다 성과가 낮았습니다.
 - **이론의 전문이 아니라 이름을 넣으십시오.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano 외(2026)]]는 이름 붙인 이론 프롬프트가 제공된 논문보다 유용성(4.40 대 3.20)과 구체성(3.80 대 2.40)에서 앞섰고, 전문은 이론적 정합성에서만 이겼다고(4.60 대 3.60) 보여줍니다.
 - 검증된 예시 네 개는 생성된 Parsons 오답의 컴파일 가능성을 0.5787에서 0.6417로 끌어올려 상대적으로 10.91% 증가했습니다. 한편 논리 기반 오답에서는 괴리가 커졌지만(30.4%에서 34.2%) 방법 기반 오답에서는 그렇지 않았습니다(22.1%에서 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+디버깅 과제에서는 프롬프팅이 다르게 보입니다. ChatGPT로 프로그래밍 문제를 다루는 예비 컴퓨터 과학 교사들 사이에서, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov와 동료들]]은 오류 메시지를 붙여 넣는 것에서부터 실패 사례, 기대 동작, 이미 시도한 것을 명시하는 것에 이르는 프롬프트 실천을 발견했고, 디버깅 전략을 서술한 학생들은 더 강한 수행 패턴도 보고했습니다. 좋은 프롬프팅이 무엇인지에 대한 그들의 설명은 실천보다 더 발달해 있었으며, 이것이 방법론 강좌가 겨냥해야 할 격차입니다. 유용한 프롬프트는 정답 요청이 아니라 버그에 대한 가설입니다.
 
 ## 더 넓은 개념들과의 연결
 

@@ -1,7 +1,7 @@
 ---
 title: "Les modèles d'adoption des technologies"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-10T17:55:06-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-08T04:55:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -98,6 +98,8 @@ Ajouter une capacité de la famille du [[tpack|TPACK]] aux côtés de cadres de 
 Dans une étude par entretiens en deux vagues auprès de 22 enseignants, en apprendre davantage sur l'IA en a rendu certains plus prudents plutôt que plus acceptants, inversant la direction que le modèle suppose entre expérience et facilité d'usage ([[stalboerger-faculty-perceptions-2026|Stalboerger et al., 2026]]).
 
 Même une victoire nette sur l'interface ne déplace pas l'intention : lorsque des adultes de 18 à 25 ans cherchaient des informations sur un programme universitaire via un [[conversational-ai|chatbot]] ancré ou le site web du programme, toutes les mesures perceptuelles favorisaient le chatbot tandis que l'intention comportementale de l'utiliser à nouveau ne différait pas, et la maturité technologique modérait l'ampleur de l'avantage, les utilisateurs les moins à l'aise en tirant le moins ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
+
+- **La séquence d'acceptation peut s'inverser après l'adoption, mais le résultat reste perceptuel.** Dans une enquête transversale auprès de 467 étudiants de premier cycle en ingénierie analysée par modélisation en équations structurelles fondée sur les covariances, [[de-la-cruz-ai-adoption-supported-learning-2026|De La Cruz Mendoza et coll., 2026]] trouvent l'usage établi de l'IA associé à l'utilité perçue à 0,935, l'utilité à l'engagement à 0,521 et l'engagement à la performance académique perçue à 0,257, avec une association indirecte séquentielle de 0,093. La fréquence d'usage portait l'association totale la plus forte avec la performance perçue (0,558), et les 91,7 % de variance expliquée sont la variance d'une auto-évaluation à trois items recueillie dans la même passation. Le chemin de 0,935 est aussi la mise en garde de l'article : un ratio hétérotrait–monotrait de 0,908 signifie que les deux construits se distinguent à peine, si bien que le modèle se lit comme la cohérence des appréciations autour d'un outil que les étudiants utilisent déjà, et non comme ce que l'usage fait pour la réussite.
 
 ## Limites et extensions
 

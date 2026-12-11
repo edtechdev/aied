@@ -11,9 +11,9 @@ audience: [instructors, curriculum designers, researchers]
 level: [primary education, k 12, higher ed]
 connected_faqs: [ai-support-reading-comprehension]
 confidence: medium
-updated: "2026-11-11T07:40:00-05:00"
+updated: "2026-12-10T19:15:26-05:00"
 translation_of: "concepts/reading-education"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-06T01:53:31-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-
 
 ## 읽기 평가하기
 
-읽기 평가는 AI가 가장 자주 노동 절약 장치로 등장하는 지점입니다. Almirabi의 실무자 사례 연구는 아랍어를 모국어로 하는 EFL 학부생 53명을 대상으로 6개의 다지선다 퀴즈로 AI-Mediated Motivational Reading Assessment를 구축했으며, 교과서 지문에서 AI 생성 지문으로, 비감독 온라인 전달에서 감독 하의 종이 시험으로 이동했습니다([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). 점수는 교과서 퀴즈의 69.4%에서 주기 평균 76.5%로 올랐고, 비감독 퀴즈를 제외하면 AI 통합 점수가 교과서 퀴즈보다 4.2점 높았습니다. 저자는 지문 출처, 전달 방식, 감독, 순서가 분리되지 않았고 [[motivation|동기]]은 측정된 적이 없다고 명시하므로, 그 자료는 동기적 이득과 일관되지만 그것의 증거는 아닙니다.
+읽기 평가는 AI가 가장 자주 노동 절약 장치로 등장하는 지점입니다. Almirabi의 실무자 사례 연구는 아랍어를 모국어로 하는 EFL [[undergraduate-education|학부생]] 53명을 대상으로 6개의 다지선다 퀴즈로 AI-Mediated Motivational Reading Assessment를 구축했으며, 교과서 지문에서 AI 생성 지문으로, 비감독 온라인 전달에서 감독 하의 종이 시험으로 이동했습니다([[almirabi-ai-reading-assessment-motivation-2026|Almirabi, 2026]]). 점수는 교과서 퀴즈의 69.4%에서 주기 평균 76.5%로 올랐고, 비감독 퀴즈를 제외하면 AI 통합 점수가 교과서 퀴즈보다 4.2점 높았습니다. 저자는 지문 출처, 전달 방식, 감독, 순서가 분리되지 않았고 [[motivation|동기]]은 측정된 적이 없다고 명시하므로, 그 자료는 동기적 이득과 일관되지만 그것의 증거는 아닙니다.
 
 두 번째 연구는 다른 방향으로 나아가, AI 피드백을 채점 편의가 아니라 학생 중심 과정으로 다룹니다. 선전의 7학년 학생 200명을 대상으로 한 두 달간의 준실험에서, 중국어 읽기에 대한 ChatGPT 지원 [[feedback|피드백]]은 피드백 측정에서 30.40점, 피드백 지향에서 17.95점의 향상을 낳았고, 전통적 피드백 학급에서는 하락이 나타났습니다([[chatgpt-feedback-orientation-chinese-reading-2026|Chen et al., 2026]]). 주장된 기제는 이해가 아니라 [[feedback-literacy|피드백 리터러시]]이며, 점수가 조건 간에 같은 것을 의미하는지라는 [[assessment|평가]] 질문은 열린 채로 남습니다.
 
@@ -92,7 +92,11 @@ connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-
 
 초등 저학년 유창성은 지금까지의 예외입니다. 한 학교에서 6주 동안 주당 최소 10분을 기록한 1·2학년 학생들은 저용량 또래보다 더 큰 향상을 보였습니다(g = 0.56). 이는 시험이 아니라 용량 대비입니다([[burns-ai-tutor-reading-growth-2026|Burns and Morton (2026)]]).
 
+지금까지 AI 읽기 튜터의 가장 큰 시험은 시험이 아니라 용량-반응입니다. 북아일랜드에서 P3, P5, P7, Year 8 학생 5,004명이 114개 학교에서 Amira Learning을 사용했습니다. 플랫폼 자체 읽기 측정에서 향상은 주당 10분 미만에서 효과 크기 0.06이었고 30분 이상에서 0.45로 올랐습니다. 778쌍의 짝지은 비교에서 최상위 구간의 차이는 0.25였습니다. 의도된 용량에 도달한 학생은 7.03%뿐이었고, 모든 측정이 플랫폼 내부에서 나왔으므로 그 곡선은 읽기 성장만큼이나 Amira 과제에서의 연습을 서술합니다([[afonso-reading-with-ai-northern-ireland-2026|Afonso and Alexander, 2026]]).
+
 [[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes와 동료들(2026)]]은 잉글랜드의 7개 중등학교에 걸친 10학년 학생 344명을 대상으로 한 사전 등록 실험에서 챗봇이 독자를 돕는지 검사했습니다. 각 학생은 두 개의 역사 지문을 LLM과 함께, 노트 필기와 함께, 또는 둘 다와 함께 읽었습니다. 3일 후, 노트 필기 단독은 문자적 유지(d = 0.44), 이해(d = 0.38), 자유 회상(d = 0.21)에서 LLM을 앞섰습니다. LLM + 노트는 앞의 둘에서는 일부 격차를 회복했으나 자유 회상에서는 그렇지 못했습니다(beta = -0.08, p = .854). 학생들은 LLM이 더 쉽고, 더 도움이 되며, 더 즐겁다고 평정하면서도 점수는 더 낮았고, 결합 조건의 학생 중 25.63%는 그 표현의 70% 이상을 자신의 노트에 베꼈습니다.
+
+**초기 기초 리터러시는 다른 설계 문제입니다.** 2026년 Fab AI 안내서는 AI 읽기 튜터가 목표 언어의 소리-기호 대응을 알아야 하고, 검증된 순서로 소리를 도입해야 하며, 해독 가능한 텍스트를 공급해야 한다고 주장합니다. 일반 읽기 도구와 기존 AI 튜터링 벤치마크가 대체로 시험하지 않는 능력들입니다([[robledo-ai-tutoring-foundational-literacy-2026|Robledo and Davidson, 2026]]).
 
 ## 흔한 오해
 

@@ -1,7 +1,7 @@
 ---
 title: 社会情緒的学習
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 ### AI の利用に対する恥、罪悪感、そして情動的な応答
 情動は、学生が AI の利用を*どう*可視化するかを調整します。[[shame-guilt-ai-regulation-computing-education|「スパイラルに陥って」]]（コンピューティングの学生 19 人）は、恥と罪悪感が AI 利用の社会的な調節者として働き、隠蔽行動と選択的な開示を駆り立て、行為主体性が低下する循環を生み出すことを見出しました。[[ai-anxiety-strategic-regulation-writing-2026|AI 不安]]は、AI を学習資源として戦略的に調整することに変容させることができます。これらは、SEL の社会認識と自己管理を[[academic-integrity|学術的インテグリティ]]と責任ある AI 利用につないでいます。
 
-### 信頼と帰属
+### 信頼と[[belonging|帰属]]
 SEL は、関係的な学習と社会的な結束を支えます。[[finkelstein-principled-ai-education-2025|原則に基づく AI 教育]]と[[ai-chatbot-collective-efficacy-collaborative-learning|協働学習のための AI チャットボット]]は、**帰属**と集団的効力感——チームが課題を達成できる能力についての共有された信念——につながります。ブルッキングスの事前検死（premortem）は、AI への過度の依存が、社会情緒的なウェルビーイング、教員—仲間関係、そして学生の[[privacy|プライバシー]]／安全——帰属とつながりの次元——を脅かすことを強調しています。[[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|教員—学生間の信頼]]は、AI が支持的であると知覚されるかどうかの中心にあります。
 
 ここでの帰属には、より鋭い側面があります。AI に求めた共感は罰せられうるのです。[[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]]は、参加者に、苦しむ学生が[[conversational-ai|チャットボット]]、友人、セラピスト、あるいは誰にも行かなかったという記述を読ませました。チャットボット条件では、参加者は私的な場で最も低いオフロードの意欲を報告し、そのうえでその学生について最も多くの無関心を示す語を用い、より疎遠でより追い詰められた存在として評定しました。AI を求める経路への同輩の判断は、上述の隠蔽をさらに強めます。だからこそ開示の規範は、インテグリティの方針だけでなく SEL の設計に属するのです。

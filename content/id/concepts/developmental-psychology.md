@@ -7,9 +7,9 @@ confidence: high
 methods: [research-methods-aied]
 connected_concepts: [cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, executive-function, self-regulated-learning, scaffolding, cognitive-offloading, well-being, creativity, ai-literacy, longitudinal-research, research-methods-aied]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-development-2026, clara-developmental-appropriateness-children-stories-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, vasileiou-ai-cognitive-scaffolding-executive-functioning-sen-2026, genai-reliance-executive-functioning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, adolescent-chatbot-self-disclosure-help-seeking-2026, ai-connectedness-adolescent-mental-health-2026, ai-play-framework-early-childhood-2026, age-tiered-ai-literacy-guidebooks-2026, preservice-early-childhood-genai-magnetism-2026, pergantis-chatbots-executive-functions-systematic-review-2025, sharma-chatgpt-dependency-executive-dysfunction-stress-2026]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-10T19:32:21-05:00"
 translation_of: "concepts/developmental-psychology"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ ai_assist:
 
 Psikologi perkembangan berada di bawah beberapa konsep tetangga tanpa menjadi salah satunya. [[cognitive-psychology|Psikologi kognitif]] menjelaskan mekanismenya (memori kerja, beban, bias, pengambilan kembali) tetapi tidak mengatakan apa pun tentang bagaimana mekanisme itu berubah seiring usia. [[early-childhood-elementary-ai-education|Pendidikan anak usia dini]] adalah halaman jenjang: ia mencakup prasekolah dan sekolah dasar sebagai latar, dan catatan cakupannya menyatakan secara eksplisit bahwa kepeduliannya bersifat khas perkembangan tanpa menyediakan akun perkembangan itu. [[parents-and-families|Orang tua dan keluarga]] mencakup rumah sebagai konteks. Yang tidak dilakukan oleh satupun dari mereka adalah menjadikan perkembangan itu sendiri sebagai bingkai penjelas: alasan sebuah desain yang cocok untuk satu kelompok usia meleset di kelompok lain, dan alasan klaim tentang efek jangka panjang pada pikiran yang sedang berkembang begitu sulit dibuat.
 
-Bingkai itu lebih penting dalam pendidikan AI daripada di kebanyakan bidang, karena alat AI biasanya dievaluasi pada orang dewasa lalu diterapkan ke bawah. Chatbot yang diuji dengan mahasiswa sarjana mencapai anak berusia 12 tahun lewat lisensi sekolah; aplikasi pembuat cerita yang dirancang untuk pembaca awal mencapai ruang kelas; mainan AI masuk ke dalam permainan sebelum ada yang bertanya apa yang dilakukannya pada permainan. Tinjauan terus sampai pada kesimpulan yang sama dari arah berbeda: bukti perkembangannya tipis, mekanismenya masuk akal, dan panduan ditulis mendahului penelitian.
+Bingkai itu lebih penting dalam pendidikan AI daripada di kebanyakan bidang, karena alat AI biasanya dievaluasi pada orang dewasa lalu diterapkan ke bawah. Chatbot yang diuji dengan [[undergraduate-education|mahasiswa sarjana]] mencapai anak berusia 12 tahun lewat lisensi sekolah; aplikasi pembuat cerita yang dirancang untuk pembaca awal mencapai ruang kelas; mainan AI masuk ke dalam permainan sebelum ada yang bertanya apa yang dilakukannya pada permainan. Tinjauan terus sampai pada kesimpulan yang sama dari arah berbeda: bukti perkembangannya tipis, mekanismenya masuk akal, dan panduan ditulis mendahului penelitian.
 
 ## Tahap dan kapasitas sebagai batasan desain
 
@@ -49,6 +49,8 @@ Risiko dalam semua skema semacam itu adalah kelompok-kelompok usia menjadi proks
 ## Fungsi eksekutif sebagai konstruk operatif
 
 Di mana bukti menjadi spesifik tentang mekanisme, ia biasanya mendarat pada fungsi eksekutif: proses yang merencanakan, menghambat, berpindah, dan menahan informasi cukup lama untuk digunakan. Pertanyaan perkembangan adalah mana dari proses itu yang didukung alat tertentu, dan apakah dukungan itu bertahan lebih lama daripada alatnya. Pemisahan kompensasi, perancah, dan pengembangan oleh Vasileiou dan rekan adalah pernyataan paling tajam tentang perbedaan itu, dan akun Klarin tentang ketergantungan remaja menamai mode kegagalannya: kapasitas yang tergeser itu masih terbentuk. Konstruk, pengukurannya, dan bukti ketergantungan kini memiliki halamannya sendiri, [[executive-function|fungsi eksekutif]].
+
+Apakah sebuah chatbot mengembangkan suatu kapasitas atau hanya memberi perancah padanya sebagian besar belum terselesaikan: dari studi yang dipertahankan satu tinjauan tentang pelatihan fungsi eksekutif berbasis chatbot, hampir semuanya mengukur keuntungan segera atau pada tugas yang dilatih, dan tindak lanjut terlama yang dijalankan salah satunya adalah sebulan ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis dkk. (2025)]]). Keuntungan yang diukur pada akhir pelatihan tidak dapat memisahkan kapasitas yang berkembang dari kinerja yang terperancah dengan baik.
 
 ## Masa remaja sebagai kasus khusus
 

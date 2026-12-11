@@ -1,6 +1,7 @@
 ---
 title: Прирост в обучении
 created: "2026-10-13T15:00:30-04:00"
+updated: "2026-12-10T22:32:37-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -10,7 +11,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:

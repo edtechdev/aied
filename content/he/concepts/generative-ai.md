@@ -7,8 +7,8 @@ technology: [intelligent-tutoring, llm, prompt-engineering, rag]
 ethics: [hallucination-risk]
 confidence: high
 translation_of: concepts/generative-ai
-updated: "2026-11-23T13:15:00-05:00"
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-10T20:48:19-05:00"
+source_updated: "2026-12-04T10:43:28-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [llm, prompt-engineering, rag, ai-literacy, ai-education, intelligent-tutoring, cognitive-offloading, hallucination-risk, academic-integrity, automated-assessment, ai-technologies, higher-ed, k-12, reflection]
 connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-generative-ai-tools-education-2026, generative-ui-education-learning-interactives-2026, ai-standardized-patient-scaffolding-medical-2026, ssail-safe-sound-ai-learning-2026, genai-educational-outcomes-meta-analysis, genai-meta-analysis-programming-learning, genai-performance-vs-learning, hazra-safetutors-pedagogical-safety-2026, eduguard-safe-rag-llm-tutor, cogevol-learning-environment-generation-2026, khlaif-assistive-genai-visually-impaired-2026, li-language-educators-genai-review-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, pecuchova-automated-grading-open-ended-genai-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, bloom-classifier-ai-assisted-questions-2026, bicer-genai-pd-math-creativity-2026, chen-pbl-pjbl-genai-meta-analysis-2026, idea-model-doctoral-education-genai-2026]
+connected_resources: [skillnet]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -35,7 +36,7 @@ connected_articles: [genai-learning-motivation-meta-analysis-2026, typology-gene
 ## שאלות למחשבה
 
 - בינה מלאכותית יוצרת מייצרת תוכן זורם ונשמע-בטוח על דרישה. האם זרימה שווה נכונות, והיכן ראיתם פלט שנשמע בטוח אך שגוי — מה הקשה לתפוס אותו?
-- שלא כמו מערכות מוקדמות מבוססות-כללים או מבוססות-אחזור, מודלים יוצרים יוצרים תוכן חדש במקום לאחזר תשובות מאוחסנות. כיצד השינוי הזה משנה את הסיכונים — הזיות, הסתמכות-יתר, יושרה אקדמית — בהשוואה למנוע חיפוש?
+- שלא כמו מערכות מוקדמות מבוססות-כללים או מבוססות-אחזור, מודלים גנרטיביים יוצרים תוכן חדש במקום לאחזר תשובות מאוחסנות. כיצד השינוי הזה משנה את הסיכונים — הזיות, הסתמכות-יתר, יושרה אקדמית — בהשוואה למנוע חיפוש?
 - עם יותר מ-80 מאמרים, בינה מלאכותית יוצרת היא החוט הגדול ביותר במאגר הידע הזה, ונמתחת על חונכות, הערכה, יצירת תוכן ובטיחות. איזו יישום לדעתכם המבטיח ביותר ללמידה, ואיזה המסוכן ביותר — ומדוע?
 - אותה טכנולוגיה שיכולה לייצר מדריך סוקרטי יכולה גם לייצר "מלכודת התשובה הנכונה" שמעודדת העתקה. אילו בחירות עיצוב עלולות להפריד בין בינה מלאכותית יוצרת שמפיגמה למידה לבין בינה מלאכותית יוצרת שמקצרת אותה? לאורך 394 המחקרים שלה, ChatGPT בגרסה לא-מוגדרת הופיע ב-94, משפחת ChatGPT-3/3.5 ב-66, ומשפחת ChatGPT-4 ב-52 — ולכן רבות מהיכולות המדווחות מתארות דורות מודל שכבר הוחלפו ([[mapping-genai-higher-ed-scoping-review|Lin et al. (2026)]]).
 

@@ -1,14 +1,14 @@
 ---
 title: ステークホルダー
 created: "2026-10-10T22:54:28-04:00"
-updated: "2026-11-19T06:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 
 ## 主体にわたるアイデンティティ
 
-これらのステークホルダーに共通する一本の糸は**アイデンティティ**です——AI との関係において、そして専門領域との関係において、自分が何者であり何者になりつつあるかという感覚です。知識ベースはアイデンティティを、特定の一群に属するものではなく、主体にわたって分布するものとして扱います。
+これらのステークホルダーに共通する一本の糸は**アイデンティティ**です——AI との関係において、そして専門領域との関係において、自分が何者であり何者になりつつあるかという感覚です。知識ベースはアイデンティティを、特定の一群に[[belonging|帰属する]]ものではなく、主体にわたって分布するものとして扱います。
 
 - **学習者のアイデンティティ**——学生の、学問的・職業的・創造的・学業的に発展しつつあるアイデンティティ（[[learner-identity|学習者アイデンティティ]]）。それは[[agency|学習者の主体性]]とは異なりますが、因果的に結びついています。agency は行為する[[situated-learning|状況づけられた]]能力であり、アイデンティティは行為の営みから蓄積される持続的な自己感であり、AI の下では著作性の喪失と能力への疑いによって脅かされます。
 - **教員のアイデンティティ**——教育者の職業的な自己理解（[[teacher-role|教授と教師の役割]]）。AI によって、技能だけではなく目的と役割の問題として組み替えられています（[[laidlaw-genai-identity-crisis-faculty-2026|生成 AI をアイデンティティの危機として]]を参照）。

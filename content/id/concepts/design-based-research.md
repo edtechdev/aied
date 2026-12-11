@@ -5,9 +5,9 @@ type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
-updated: "2026-11-08T11:03:58-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/design-based-research"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ DBR bukan desain tunggal melainkan loop iteratif, yang biasanya mencakup:
 4. **Penyempurnaan** — menganalisis data, merevisi desain, dan mengiterasi (sering melalui beberapa siklus).
 5. **Luaran teori dan artefak** — menghasilkan intervensi yang dapat digunakan sekaligus prinsip desain yang dapat digeneralisasi atau model yang tervalidasi.
 
-Contoh AIEd kanonisnya adalah [[ai-assisted-collaborative-learning-model-dbr|studi Model Pembelajaran Kolaboratif Berbantuan AI (AACL)]], yang menjalankan siklus DBR empat fase — analisis kebutuhan, desain model, implementasi kelas selama delapan minggu bersama mahasiswa sarjana Indonesia, dan penyempurnaan model — dengan iterasi pada siklus belajar empat tahap (identifikasi masalah → inkuiri [[collaborative-learning|kolaboratif]] berbantuan AI → [[problem-solving|pemecahan masalah]] kolaboratif → refleksi dan presentasi).
+Contoh AIEd kanonisnya adalah [[ai-assisted-collaborative-learning-model-dbr|studi Model Pembelajaran Kolaboratif Berbantuan AI (AACL)]], yang menjalankan siklus DBR empat fase — analisis kebutuhan, desain model, implementasi kelas selama delapan minggu bersama [[undergraduate-education|mahasiswa sarjana]] Indonesia, dan penyempurnaan model — dengan iterasi pada siklus belajar empat tahap (identifikasi masalah → inkuiri [[collaborative-learning|kolaboratif]] berbantuan AI → [[problem-solving|pemecahan masalah]] kolaboratif → refleksi dan presentasi).
 
 ## Bagaimana DBR muncul dalam basis pengetahuan
 

@@ -1,14 +1,14 @@
 ---
 title: "Giải quyết vấn đề (Problem Solving)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:51:42-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [cognitive-psychology, problem-solving]
 technology: [generative-ai]
 confidence: medium
 translation_of: "concepts/problem-solving"
-source_updated: "2026-11-30T07:07:31-05:00"
+source_updated: "2026-12-08T04:55:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -42,6 +42,10 @@ Tuy vậy, chính những công cụ đó có thể bào mòn đúng kỹ năng 
 ### Giải quyết vấn đề trong nghiên cứu giáo dục AI
 
 Tài liệu tiếp cận giải quyết vấn đề qua những lăng kính khác nhau nhưng hội tụ. [[llm-critical-thinking-teamwork-review|Một tổng quan hệ thống theo PRISMA]] nhận thấy LLM thường tạo ra các phản hồi không đầy đủ hoặc không chính xác, khiến sinh viên phải chất vấn, kiểm chứng và cải thiện thông tin — biến những khiếm khuyết của mô hình thành các chu trình xác nhận và sửa chữa, qua đó củng cố [[critical-thinking|tư duy phản biện]] và tính độc lập của trí tuệ. Thay vì coi vấn đề là đã cho sẵn, các công trình khác đặt *việc đặt vấn đề* lên hàng đầu: [[genai-assisted-problem-posing-physics-2026|việc huấn luyện sinh viên tự tạo ra các bài toán vật lý của mình]] hỗ trợ [[transfer-of-learning|chuyển giao]] và tự học, và [[dai-chatbots-problem-posing-primary-2026|chatbot GenAI]] đã cải thiện chất lượng đặt vấn đề của học sinh tiểu học và giảm tải nhận thức trong [[inquiry-based-learning|học tập dựa trên khảo sát]].
+
+Việc *tạo ra* vấn đề là một quyết định thiết kế tách biệt với việc giải quyết vấn đề, và nó có thể thay đổi cả hiệu năng lẫn sở thích. Trong một nghiên cứu trong nhóm với 14 sinh viên kỹ thuật cơ khí, Das và cộng sự so sánh các bài toán gốc từ sách giáo khoa với các phiên bản được [[generative-ai|AI sinh tạo]] viết lại và các phiên bản kết hợp nội dung sách giáo khoa với cách định khung của AI ([[das-genai-mechanical-engineering-problem-generation-2026|Das và cộng sự, 2026]]). Sinh viên đạt điểm cao hơn trên các bài toán do AI tạo (6.62) so với bài toán sách giáo khoa kết hợp AI (4.44) hay bài toán sách giáo khoa (3.31), nhưng họ ưa thích các phiên bản sách giáo khoa (0.92) hơn phiên bản kết hợp (0.13) và phiên bản AI (−0.23). Nhu cầu nhận thức không khác nhau theo nguồn bài toán; nó khác theo chủ đề, với phần rèn ở mức 15.13 trên thang 20 điểm so với phần uốn ở mức 7.11.
+
+Các tác giả đọc kết quả hiệu năng như một tác động có thể có của việc biểu diễn bài toán phong phú hơn, chứ không phải bằng chứng của việc học sâu hơn, và họ cảnh báo rằng mẫu 14 người, thứ tự cố định, các bài toán một đáp án và một phiên bản mô hình duy nhất khiến phát hiện này mang tính thăm dò. Hàm ý thực tiễn là ghép các bài toán được tạo ra với giàn giáo giúp sinh viên phân tích tình huống thay vì thay thế toàn bộ bài toán sách giáo khoa.
 
 Giàn giáo và đánh giá cũng là trọng tâm. [[adaptive-ai-scaffold-collaborative-problem-solving-2026|Các giàn giáo AI thích ứng]] được xây dựng từ việc khai phá chuỗi mô thức quá trình của từng sinh viên giúp nâng cao hiệu năng trong nhiệm vụ [[math-education|toán học]] cộng tác — dù mức giàn giáo tối đa cũng làm tăng hành vi kịch bản hóa. Chính cấu trúc bên trong giàn giáo, chứ không chỉ sự hiện diện của nó, là điều giữ nó khỏi sụp thành việc cho đáp án. Một gia sư LLM được dẫn dắt bằng quy tắc, xây dựng theo ba bước chẩn đoán, lựa chọn ý định và sinh phản hồi có ràng buộc, đã giữ gia sư và học sinh đúng kịch bản luân phiên lượt như dự kiến trong 36 trên 40 (90%) phiên lớp 5 thực tế, và các cổng chống tiết lộ đáp án cùng cổng chỉ cho phép khi hoàn thành đã cắt giảm việc cho đáp án quá sớm ([[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu và Sun, 2026]]). Khẳng định thiết kế mạnh nhất của các tác giả mang tính trừ bớt: số học nằm ngoài vai trò của gia sư và được trả lại cho học sinh, sau khi gia sư đã tính toán sai trong 4 trên 40 phiên.
 

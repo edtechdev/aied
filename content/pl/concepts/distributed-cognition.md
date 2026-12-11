@@ -4,7 +4,7 @@ type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ connected_concepts: [learning-theories, cognitive-offloading, embodied-learning,
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
 contributors: [editor]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T21:22:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -68,7 +68,7 @@ Poznanie rozproszone sąsiaduje z pokrewnymi tradycjami teoretycznymi, które si
 
 Poznanie rozproszone dostarcza zarówno soczewki projektowej, jak i ewaluacyjnej. W projektowaniu pyta, jak rozdzielić pracę poznawczą między uczących się i SI, aby zachować (a nie zniszczyć) sprawczość, [[metacognition|metapoznanie]] i samoregulację ludzkiego uczącego się. W ewaluacji przeformułowuje metryki sukcesu: zamiast pytać wyłącznie „czy skuteczność się poprawiła?”, DCog pyta, czy rozkład poznania wspiera trwałe uczenie się, sprawczość epistemiczną i sprawiedliwość edukacyjną. Ta perspektywa łączy się z kwestiami [[ai-ed-evaluation|ewaluacji edukacji ze SI]] i [[learning-theories|teorii uczenia się]].
 
-Fowlin i wsp. (2026) operacjonalizują ten podział jako dwufazową sekwencję: najpierw zbudować kompetencje bazowe bez SI, a potem wprowadzić SI jako partnera poznawczego, którego sugestie studenci krytycznie oceniają, by zapobiec odskillsowaniu związanemu z automatyzacją ([[fowlin-operationalizing-learning-principles-ai|Fowlin i wsp. (2026)]]).
+Fowlin i wsp. (2026) operacjonalizują ten podział jako dwufazową sekwencję: najpierw zbudować kompetencje bazowe bez SI, a potem wprowadzić SI jako partnera poznawczego, którego sugestie studenci krytycznie oceniają, by zapobiec związanemu z automatyzacją [[deskilling|odskillsowaniu]] ([[fowlin-operationalizing-learning-principles-ai|Fowlin i wsp. (2026)]]).
 
 **Biegłość zinternalizowana a rozproszona.** Rama Wspólnoty Poznawczej ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) odróżnia Biegłość Zinternalizowaną (głęboka wiedza dziedzinowa w indywidualnych umysłach) od Biegłości Rozproszonej (orkiestrowanie systemów człowiek–SI) i argumentuje, że ta druga zależy od pierwszej przez „więź walidacyjną” (Validation Tether): skuteczny nadzór nad systemami rozproszonymi i SI zakłada zinternalizowaną ekspertyzę, którą te systemy mogą podkopywać. To zaostrza pytanie projektowe DCog — rozkład poznania nie może odbywać się kosztem ekspertyzy, która go waliduje.
 

@@ -1,7 +1,7 @@
 ---
 title: רפלקציה
 created: "2026-11-08T11:00:00-04:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: concepts/reflection
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -83,6 +83,8 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 אחרים ממקמים את הרפלקציה בתוך מכונת ההערכה. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha and Hidayat (2026)]] הופכים רפלקציה מובנית לקלט חי שמכייל מחדש את מחזור המשוב הבא במקום תוספת בדיעבד. [[pedlow-genai-selfassessment-2026|Pedlow and Maldon (2026)]] משבצים רפלקציה מודרכת בתוך [[self-assessment|הערכה עצמית]] לפני ואחרי הסמסטר כדרך ל[[academic-integrity|יושרה]] ולביטחון אתי עם GenAI.
 
 האזהרה השימושית ביותר מגיעה מ[[ai-cognitive-partner-reflective-thought-2026|Dalsgaard and Prilop (2026)]], שמחקרם בן השנה בשמונה בתי ספר תיכוניים בדנמרק (59 מורים, 48 תלמידים) מצא ארבע פרקטיקות GenAI — הסבר, יצירה, השראה, שיפור — שמתרחבות לאחד עשר תהליכים, שכל אחד מהם יכול לתמוך בחשיבה רפלקטיבית או להחליף אותה.
+
+תמונה מיוצרת יכולה לחשוף פער במקום למלא אותו. ב[[al-muhtadi-ai-reflective-visuals-assessments-2026|מחקר חקרני על עשרה סטודנטים בשנה הראשונה]] שאיירו מטלות רפלקטיביות בתמונות שנוצרו ב-AI, הסטודנטים דיווחו שהערך היה במחזור של הנחיה, שיפוט תמונה גרועה או לא מדויקת ותיקון, ולא בתמונה עצמה, וברבים מהמקרים הניסיון הכושל הוא זה שחשף אי-הבנה. המחקר קטן, מסתמך על קורס אחד ועל מה שהסטודנטים אמרו, ולכן הוא תומך בהשערת עיצוב ולא בטענה על למידה: התוצר שימושי כשהתיקון הוא המטלה.
 
 ## שותף רפלקציה מבוסס בינה מלאכותית יכול להיכשל באופן בלתי נראה
 

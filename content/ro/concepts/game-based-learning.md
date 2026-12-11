@@ -1,9 +1,9 @@
 ---
 title: Învățarea bazată pe joc
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:01:00-05:00"
 translation_of: "concepts/game-based-learning"
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -16,7 +16,7 @@ pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -42,6 +42,8 @@ GBL se întemeiază pe teoriile [[motivation|motivației]], ale [[student-engage
 
 - **Eficacitatea AI-GBL:** O [[meta-analysis-systematic-review|meta-analiză]] care acoperă 55 de studii despre învățarea bazată pe joc sprijinită de IA raportează câștiguri în cunoaștere, motivație intrinsecă și angajament afectiv, deși doar 4 studii (7%) au trecut de pragul său de calitate înaltă și doar 4 (7%) au fost [[rct|RCT-uri]] ([[ai-game-based-learning-systematic-review-2026|Kaşarcı & Yurt, 2026]]). Eficacitatea a depins de alinierea mecanismului de IA la o [[learning-theories|teorie a învățării]] declarată.
 
+- **Modelele învățate rar închid bucla, iar studiul curat a fost nul.** O revizuire PRISMA a 49 de studii despre învățarea automată în jocuri a constatat că majoritatea modelelor doar prezic jocul — cinci din 31 validate la nivel de învățăcel, două au folosit o politică învățată — iar cel mai mare studiu randomizat al ei a crescut progresul în joc (5.60 față de 4.49 niveluri) fără a crește câștigurile de învățare (6.60 față de 6.87 puncte, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|Flor-Unda et al., 2026]]).
+
 - **[[generative-ai|GenAI]] ca autor al jocului, nu ca jucător:** [[xie-genai-mystery-game-legal-education-2026|Xie et al. (2026)]] au pus un model să redacteze șapte personaje și material narativ pentru un joc offline de rol polițist, iar jocul a depășit apoi prelegerea aceluiași instructor într-un studiu randomizat cu 42 de participanți pe braț (parțial *η*² = 0.566). Studenții nu au folosit niciodată IA, așa că efectul aparține formatului.
 
 - **Studenții ca designeri de jocuri, nu ca jucători:** [[karampa-students-game-designers-ai-literacy-2026|Karampa et al. (2026)]] au pus 22 de elevi din învățământul primar, cu vârste între 8 și 12 ani, să proiecteze un joc de tip escape board augmentat despre dezinformare, suprapunând [[project-based-learning|învățarea bazată pe proiecte]] cu [[design-thinking|gândirea de design]] și cu cadrul de cameră de evadare Room2Educ8. [[ai-literacy|Alfabetizarea în IA]] compozită, măsurată cu un chestionar DigComp 3.0 de 20 de itemi, a crescut de la 3.684 la 4.309 pe o scală de 5 puncte, t(21) = −21.086, p < .001, toate cele cinci domenii de competență înregistrând îmbunătățiri. Clasa a generat 11 propuneri cu prompturi de IA și le-a fuzionat într-un singur joc construibil. [[self-report-measures|Autoevaluare]], o singură clasă și niciun grup de control.
@@ -49,6 +51,8 @@ GBL se întemeiază pe teoriile [[motivation|motivației]], ale [[student-engage
 - **Împărțirea IA într-un antrenor de dialog și un motor de dificultate.** Un mediu Roblox îmbunătățit cu IA pentru gândirea computațională în învățământul secundar superior a împerecheat un personaj non-jucător bazat pe GPT-4, limitat la două-trei propoziții și împiedicat să dea răspunsuri, cu un motor bazat pe reguli care stabilea dificultatea în funcție de timpul până la soluție și de rata erorilor ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang & Kanjug, 2026]]).
 
 - **Camere de evadare cu un chatbot în joc.** O construcție de două luni a produs o cameră de evadare 3D în browser pentru securitatea cibernetică K-12, cu un panou GPT-4o încorporat ca robot pe care studenții îl pot interoga; profesorii s-au alăturat celei de-a doua iterații și au închis o scurtătură din lanțul de puzzle-uri ([[na-yang-escape-room-cybersecurity-2026|Na & Yang (2026)]]).
+
+- **Standardul, nu jocul, poate fi unitatea generativă.** Ashley (2026) propune cadrul Standards-to-Simulation: Perplexity AI ingerează un manual de pregătire pentru certificarea de stat și emite itemi-schiță etichetați pe competențe și niveluri de profunzime a cunoașterii, Gemini Notebook reconstruiește setul validat ca note de studiu, podcasturi cu două voci și scenarii video, iar activele sunt exportate în Kahoot, Genially sau într-un scenariu de realitate mixtă ([[ashley-standards-to-simulation-genai-game-design-2026|Ashley, 2026]]). Afirmația privește producția, nu jocul — timpul cadrelor didactice se mută de la autorarea itemilor la validarea lor, fiecare item rămânând trasabil la un proiect de licențiere. Este un cadru conceptual fără cohortă și fără măsură de rezultat, așa că nu spune nimic despre dacă jocurile rezultate predau mai bine decât un manual static de recapitulare.
 
 O rundă de ghicit poate preda ceea ce scrierea unui prompt singură nu reușește. [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo și Driscoll (2026)]] au construit PicPrompt, în care un jucător scrie un prompt pe care un model text-to-image îl redă, iar restul mesei ghicește promptul original înainte de a vota cea mai apropiată încercare, și l-au desfășurat cu 22 de studenți din clasele a 2-a până la a 9-a, într-un loc de învățare informal. Scrierea unui prompt și vederea imaginii predau cauza și efectul, dar ghicirea promptului altcuiva pornind de la imagine este locul unde lectura unui privitor se dovedește a nu fi intenția autorului, ceea ce face ca alegerea cuvintelor și specificitatea să conteze. Cunoștințele autoevaluate de scriere a prompturilor au crescut de la 2.23 la 2.73 pe o scală de patru puncte (p = .118, d = 0.35), iar proporția celor care nu scriseseră niciodată un prompt a scăzut de la 8 din 22 la 1.
 

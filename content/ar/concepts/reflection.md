@@ -1,7 +1,7 @@
 ---
 title: التأمل
 created: "2026-11-08T11:40:00-05:00"
-updated: "2026-11-23T13:15:00-05:00"
+updated: "2026-12-10T22:55:00-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: concepts/reflection
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -87,6 +87,8 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 وآخرون يضعون التأمل داخل آلة التقويم. فـ[[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha & Hidayat (2026)]] يجعلون التأمل المنظم مدخلًا حيًّا يعاير دورة التغذية الراجعة التالية بدل أن يكون إضافة لاحقة. و[[pedlow-genai-selfassessment-2026|Pedlow & Maldon (2026)]] يدمجان التأمل الموجَّه داخل [[self-assessment|التقويم الذاتي]] قبل الفصل وبعده طريقًا إلى [[academic-integrity|النزاهة]] والثقة الأخلاقية مع الذكاء الاصطناعي التوليدي.
 
 وأكثر تحذير نافع يأتي من [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard & Prilop (2026)]]، ودراستهما الممتدة سنة كاملة عبر ثماني مدارس ثانوية دنماركية (59 معلمًا، 48 طالبًا) وجدت أربع ممارسات للذكاء الاصطناعي التوليدي — الشرح، والإنشاء، والإلهام، والتحسين — تتوسّع إلى إحدى عشرة عملية، كل منها يمكن أن يدعم التفكير التأملي أو يحلّ محله.
+
+يمكن لصورة مولَّدة أن تُظهر فجوة لا أن تملأها. في [[al-muhtadi-ai-reflective-visuals-assessments-2026|دراسة استكشافية لعشرة طلاب في سنتهم الأولى]] أضاءوا مهام تأملية بصور مولَّدة بالذكاء الاصطناعي، أبلغ الطلاب أن القيمة كانت في دورة الصياغة والحكم على صورة رديئة أو غير دقيقة ثم المراجعة، لا في الصورة نفسها، وأن المحاولة الفاشلة كانت غالبًا ما يكشف سوء فهم. والدراسة صغيرة ومقرر واحد وتقوم على ما قاله الطلاب، لذا تدعم فرضية تصميم لا ادعاءً عن التعلّم: المخرج مفيد حين يكون التصحيح هو المهمة.
 
 ## شريك التأمل بالذكاء الاصطناعي قد يفشل بلا أثر مرئي
 

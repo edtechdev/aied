@@ -1,7 +1,7 @@
 ---
 title: "تسلیم شناختی (Cognitive Surrender)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-10T18:04:16-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -15,9 +15,9 @@ connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 translation_of: "concepts/cognitive-surrender"
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,7 @@ ai_assist:
 ## طراحی و آموزش در برابر تسلیم
 
 - **راستی‌آزمایی را تکلیف کن، نه توصیه.** پیش از مشورت با هوش مصنوعی یک پاسخ نخستِ اعلام‌شده بخواه، و از دانشجویان بخواه نقاطی را که آن را رد کرده‌اند نام ببرند. این گام داوریِ نامرئی را به فرآورده‌ای قابل‌نمره‌گذاری تبدیل می‌کند.
+- **مدل Cao مرز را همان‌جا می‌گذارد که قاعدهٔ توقف دست به دست می‌شود.** مدل مرز تفویض معرفتی ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) پیشنهاد می‌کند یادگیرندگان آستانه‌های جداگانه‌ای برای چارچوب‌بندی پرسش، انتخاب شواهد، ارزشیابی دلیل و بستن پرونده نگه می‌دارند، و عبور تعیین‌کننده را در انتقال مشترک دو مورد آخر جای می‌دهد: نگه داشتن هر یک از آن دو، یک بررسی درونی پیش از آنکه پاسخ به دلیل توقف بدل شود باقی می‌گذارد. این مدل نُه گزاره و یک برنامهٔ چهارمطالعه‌ای را پیش می‌نهد که هیچ داده‌ای پشتشان نیست، پس مرز مشخصاتی برای آزمودن است نه خطی مشاهده‌شده. این به تکلیف راستی‌آزمایی هدفش را می‌دهد — آنچه باید نزد دانشجو بماند پاسخ نیست، بلکه معیاری است که بستن پرسش را مجاز می‌کند.
 - **رد کردن را پاداش بده، نه استفاده را.** در آزمایش‌ها، مشوق‌های وابسته به دقت تخلیه را به سوی 37% بالا بردند بی‌آنکه تسلیم را از میان بردارند؛ مشوق‌ها وقتی کار می‌کنند که بررسی را پرپیامد کنند، که همان یافته‌ای است که پشت قاعدهٔ جای‌گذاری [[brcic-effortless-trap-productive-struggle-2026|تلهٔ بی‌زحمت]] هم هست — یک کمک‌کنندهٔ بی‌حفاظ دانشجویان را در آزمون بی‌یاری حدود 17% بدتر گذاشت، و مدلی بازساخته که پاسخ‌ها را دریغ می‌کرد زیان را از میان برد.
 - **تمایزگذاری را آموزش بده، نه فقط بی‌اعتمادی را.** چون نیاز به شناخت و هوش سیال مقاومت را پیش‌بینی کردند در حالی که اعتماد خودگزارشی آسیب‌پذیری را، هدف آموزش‌پذیر توانایی تشخیص خروجی خوب از بد در یک تکلیف مشخص است. [[metacognitive-training-optimal-cognitive-offloading-2026|آموزش کالیبراسیون]] با کوشش‌های پیش‌بینی-به‌همراه-بازخورد نمونهٔ کارشده است: مداخله‌ای کوتاه سوگیری یادآور را در یک آنالوگ آزمایشگاهی اتکای بیش‌ازحد کاهش داد.
 - **ناهمخوانی را آشکار کن، نه اعتماد را.** چون دسترسی اعتماد را حتی در پاسخ‌های نادرست بالا برد، حرکت سودمند طراحی اصطکاکی است که شواهد متضاد، بی‌قطعیتی‌ها یا برهان‌های مقابل را پیش بگذارد تا یادگیرنده چیزی برای ارزیابی داشته باشد نه چیزی برای پذیرفتن. طراحی‌های [[human-in-the-loop-ai|انسان-در-حلقه]] با promptهای راستی‌آزمایی و [[ai-use-disclosure|الزامات افشا]] همتای نهادی آن هستند.

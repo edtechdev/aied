@@ -41,7 +41,7 @@ connected_articles: [ai-vocational-education-training-review, generativism-learn
 
 Le behaviorisme soutient que l'apprentissage est le renforcement ou l'affaiblissement des connexions stimulus–réponse par le renforcement, et que les construits mentaux inobservables sont de mauvaises explications de l'apprentissage. Son héritage appliqué en éducation est l'**enseignement programmé et les exercices répétitifs** : présenter le contenu par petites étapes, susciter une réponse et renforcer immédiatement les réponses correctes. Ces principes se transposent proprement à la mécanique des systèmes d'[[adaptive-learning|apprentissage adaptatif]] et de [[intelligent-tutoring|tutorat intelligent]], qui adaptent le rythme et la difficulté aux réponses des étudiants et fournissent une rétroaction immédiate.
 
-## Core ideas
+## Idées centrales
 
 - **L'apprentissage est un changement comportemental.** La cible est un changement mesurable de la performance, et non une compréhension intériorisée. Cela rend les dispositifs behavioristes naturellement adaptés aux résultats observables comme la fluidité, la vitesse et l'exactitude.
 - **Le renforcement pilote l'apprentissage.** Les réponses correctes sont renforcées et les erreurs corrigées, généralement par une rétroaction immédiate — un patron de conception omniprésent dans le tutorat par IA et les systèmes d'exercices. ([[ai-vocational-education-training-review|Deutscher, 2026]])
@@ -49,23 +49,23 @@ Le behaviorisme soutient que l'apprentissage est le renforcement ou l'affaibliss
 - **Les petites étapes sont un postulat de conception, et un test aléatoire du rythme s'est inscrit en faux.** Avec 199 étudiants américains du supérieur, une rétroaction séquencée en encouragement, puis indices, puis réponse a produit un apprentissage moins bon qu'une rétroaction par solution complète délivrée immédiatement, bien que les étudiants aient trouvé la version séquencée plus encourageante. Le gain affectif était annulé par une voie comportementale — davantage de resoumissions par tâche — et l'effet net était un apprentissage plus faible ([[sequenced-ai-feedback-learning|Cao, 2026]]).
 - **L'apprenant est largement passif dans la construction des connaissances.** L'environnement (ou le système) structure et récompense les réponses ; l'apprenant répond plutôt qu'il ne construit du sens — l'exact opposé des postulats [[constructivist|constructivistes]].
 
-## Behaviorism and AI in education
+## Le behaviorisme et l'IA en éducation
 
-### Behaviorist designs dominate practice
+### Les dispositifs behavioristes dominent la pratique
 
 Les travaux empiriques constatent régulièrement que les implémentations réelles de l'IA sont majoritairement **behavioristes ou cognitives** — mettant l'accent sur les exercices répétitifs, la [[feedback|rétroaction]] immédiate et le rythme adaptatif — même lorsque le discours épouse des théories plus riches. Une [[meta-analysis-systematic-review|revue systématique]] de l'IA dans l'[[vocational-education|enseignement et la formation professionnels]] (EFP) a conclu que les théories constructivistes sont préconisées dans le discours sur l'EFP alors que **les implémentations behavioristes de l'IA dominent en pratique**, et a mis en garde contre un « piège de Turing » éducatif dans lequel l'IA réplique l'enseignement humain au lieu de l'augmenter. ([[ai-vocational-education-training-review|Deutscher, 2026]])
 
-### Output equivalence: when behavior no longer certifies learning
+### Équivalence des sorties : quand le comportement ne certifie plus l'apprentissage
 
 Le behaviorisme définit l'apprentissage comme un changement du comportement observable, ce qui en fait la théorie la plus directement embarrassée par l'IA générative : un apprenant peut désormais produire une dissertation, une analyse ou un code fonctionnel indiscernable du travail de quelqu'un qui possède la compétence que l'artefact est censé certifier. Le comportement observable est identique alors que l'apprentissage n'a peut-être pas eu lieu, un mode de défaillance que le [[generativism-learning-theory|générativisme]] appelle le problème d'équivalence comportementale.
 
 L'écart entre performance et apprentissage n'est pas nouveau, mais l'IA l'élargit. Dans une expérience de terrain menée auprès de près d'un millier d'étudiants de mathématiques au lycée, un accès illimité à un assistant standard a fait grimper la performance en exercice de 48% alors que ces mêmes étudiants ont obtenu plus tard 17% de moins que leurs pairs ayant pratiqué sans IA lors d'un examen sans assistance ; une version tuteur [[guardrails|garde-fou]] a largement supprimé ce déficit ([[genai-performance-vs-learning|Yan, 2025]]). Lu de façon behavioriste, l'enseignement porte sur la mesure davantage que sur la [[pedagogy|pédagogie]] : un système qui optimise la production peut satisfaire au critère propre à la théorie de l'apprentissage tout en manquant son objectif.
 
-### The tension with constructivism and agency
+### La tension avec le constructivisme et l'autonomie
 
 L'accent behavioriste mis sur la réponse et le renforcement entre en tension directe avec les objectifs [[constructivist|constructivistes]], d'[[self-regulated-learning|apprentissage autorégulé]] et d'[[agency|autonomie]]. Lorsque les systèmes d'IA optimisent les réponses correctes et l'efficacité, ils peuvent mal servir la construction active des connaissances, la réflexion critique et la prise de décision autonome de l'apprenant. C'est le même écart que signale le patron [[constructivist|constructiviste]] du « constructivisme de nom, behaviorisme de fait » — et cela rattache le behaviorisme aux débats sur le [[cognitive-offloading|délestage cognitif]] et la [[cognitive-offloading|dépendance excessive]] lorsque l'IA fait le travail cognitif à la place des étudiants.
 
-### Where behaviorist designs still fit
+### Où les dispositifs behavioristes restent pertinents
 
 Les principes behavioristes demeurent bien adaptés à :
 
@@ -75,11 +75,11 @@ Les principes behavioristes demeurent bien adaptés à :
 
 La question de conception n'est pas de savoir si le behaviorisme est « juste » mais si la mécanique behavioriste d'un système d'IA donné sert l'*objectif d'apprentissage* — pour la fluidité procédurale, elle peut être puissante ; pour un apprentissage de haut niveau, conceptuel ou agentique, elle est insuffisante à elle seule.
 
-## Behaviorism and "education about AI"
+## Le behaviorisme et l'« éducation à l'IA »
 
 Le behaviorisme apparaît aussi dans la manière dont les apprenants rencontrent l'IA comme sujet. La théorie est l'une des quatre [[learning-theories|théories de l'apprentissage]] dominantes — behaviorisme, cognitivisme, constructivisme et connexionnisme — que l'[[generative-ai|IA générative]] [[prompt-engineering|incite]] les éducateurs à revisiter. ([[generativism-learning-theory|Li and Zheng, 2026]]) Elle est également évoquée dans des contextes d'apprentissage coopératif et de conception comme faisant partie du socle théorique enseigné aux apprenants. ([[ccct-cooperative-learning-technique|Tutal, 2026]]) Comprendre le behaviorisme aide les apprenants à voir pourquoi de nombreux outils d'IA (et les produits construits sur eux) sont conçus pour la réponse et le renforcement plutôt que pour une construction plus profonde.
 
-## Implications for design and research
+## Implications pour la conception et la recherche
 
 1. **Assortir la mécanique aux objectifs.** Les dispositifs d'exercices et de rétroaction behavioristes conviennent à la fluidité procédurale et aux résultats observables ; ils constituent un mauvais choix à eux seuls pour des objectifs d'apprentissage conceptuels, transférables ou agentiques.
 2. **Surveiller l'écart entre théorie et pratique.** Les chercheurs devraient vérifier si la mécanique behavioriste d'une implémentation d'IA sert l'objectif d'apprentissage préconisé ou réplique silencieusement le « piège de Turing » de l'IA comme machine à réponses. ([[ai-vocational-education-training-review|Deutscher, 2026]])

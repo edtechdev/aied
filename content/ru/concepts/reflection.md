@@ -1,7 +1,7 @@
 ---
 title: Рефлексия
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-28T20:05:00-05:00"
+updated: "2026-12-10T22:17:53-05:00"
 type: concept
 foundations: [ai-literacy, academic-integrity]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: concepts/reflection
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-08"
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -79,6 +79,8 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 Другие помещают рефлексию внутрь механизма оценивания. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha and Hidayat (2026)]] делают структурированную рефлексию живым входом, который перекалибровывает следующий цикл обратной связи, а не постфактумной надстройкой. [[pedlow-genai-selfassessment-2026|Pedlow and Maldon (2026)]] встраивают управляемую рефлексию в [[self-assessment|самооценивание]] до и после семестра как путь к [[academic-integrity|академической честности]] и этической уверенности с GenAI.
 
 Самое полезное предостережение исходит от [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard and Prilop (2026)]], чьё годичное исследование в восьми датских старших школах второй ступени (59 преподавателей, 48 студентов) обнаружило четыре практики GenAI — объяснение, создание, вдохновение, улучшение, — разворачивающиеся в одиннадцать процессов, каждый из которых может либо поддерживать рефлексивную мысль, либо заменять её.
+
+Сгенерированное изображение может сделать пробел видимым, а не заполнить его. В [[al-muhtadi-ai-reflective-visuals-assessments-2026|исследовательском исследовании десяти студентов первого курса]], иллюстрировавших рефлексивные задания сгенерированными ИИ визуалами, студенты сообщали, что ценность заключалась в цикле промптинга, оценки плохого или неточного изображения и пересмотра, а не в самой картинке, и именно неудачная попытка часто обнажала непонимание. Исследование небольшое, ограничено одним курсом и основано на том, что говорили студенты, поэтому оно поддерживает дизайнерскую гипотезу, а не утверждение об обучении: артефакт полезен, когда исправление и есть задание.
 
 ## Партнёр по рефлексии на базе ИИ может незаметно давать сбой
 

@@ -6,7 +6,7 @@ connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -22,9 +22,9 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-connected_concepts: [learners, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
+connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026]
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T21:16:37-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -102,7 +102,9 @@ updated: "2026-11-29T13:55:17-05:00"
 Скрытые заблуждения показывают ту же неудачу с другой стороны: [[correct-answer-trap-misconceptions|Imran and Bulathwela (2026)]] обнаружили, что дообученный классификатор улавливал 57,4% правильных ответов, полученных через порочные рассуждения, и при распространённости 1,6% даже модель рассуждений с точностью 83,6% оставляла 8 ложных тревог на каждое обнаружение, — так что сигналы освоения, основанные на правильности, являются и неполными, и дорогостоящими в исправлении.
 
 **То, как валидируется модель, само по себе является вопросом валидности.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, and Carvalho (2025)]] показывают, что популярные модели учащегося (BKT, BKT-with-Forgetting, AFM), по-видимому, фиксируют человеческое обучение только когда они ретроспективно подогнаны к полному набору данных из нескольких сессий; при временно́й (walk-forward) перекрёстной валидации — предсказании будущей сессии на основе предыдущих, как такие модели фактически развёртываются, — они переоценивают результативность, упускают [[retrieval-spacing-interleaving|spacing effect]] и неверно упорядочивают условия практики. Поскольку модели с учётом забывания и без него действовали примерно одинаково между сессиями, авторы заключают, что забывание часто поглощается в параметры учащегося, а не подлинно представляется. Урок для семейства состоит в том, что верное представление учащегося должно валидироваться так, как оно используется, — и что смешение сиюминутной результативности с долгосрочным удержанием создаёт модели, которые выглядят точными, но искажают учащихся.
-[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi и Robb (2026)]] показывают тот же провал со стороны классификатора: вывод измерений стиля обучения из диалогов [[problem-solving|решения задач]] 153 студентов бакалавриата выглядел умеренно точным, пока полнота по каждому классу (recall) не обнажила предсказание доминирующей метки, причём учащиеся интуитивного и глобального типов систематически недоидентифицировались, а примеры в режиме few-shot иногда усиливали смещение класса большинства.
+[[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi и Robb (2026)]] показывают тот же провал со стороны классификатора: вывод измерений стиля обучения из диалогов [[problem-solving|решения задач]] 153 [[undergraduate-education|студентов бакалавриата]] выглядел умеренно точным, пока полнота по каждому классу (recall) не обнажила предсказание доминирующей метки, причём учащиеся интуитивного и глобального типов систематически недоидентифицировались, а примеры в режиме few-shot иногда усиливали смещение класса большинства.
+
+**Обновление может пересмотреть учащегося, о котором не узнали ничего нового.** Когда студенты, задания и понятия делят один граф передачи сообщений, зачисление одного студента при следующем обновлении возмущает вложения соседей на несколько шагов в стороне, поэтому профиль вернувшегося студента сдвигается без новых свидетельств об этом студенте. Обёртка непрерывного обучения вокруг трёх графовых магистралей [[cognitive-diagnosis|когнитивной диагностики]] превосходит наивное дообучение в большинстве настроек, однако забывание остаётся отрицательным для каждой пары, а на ASSIST-17 с SeGCD обёртка забыла больше, чем дообучение (AF-ACC −0,2093 против −0,1654), так что только отчётность по когортам показывает, какие учащиеся сдвинулись ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Моделирование в эпоху LLM
 
@@ -121,6 +123,12 @@ updated: "2026-11-29T13:55:17-05:00"
 ## Связи с другими концепциями
 
 Моделирование учащегося и адаптивное обучение питают [[learning-analytics|аналитика обучения]] ([[visualization|dashboards]] и вмешательства), [[formative-assessment|формативное оценивание]] (основанное на аналитике оценивание) и [[feedback|обратная связь]] (то, что система сообщает учащемуся). Оно связано с [[ai-education|ИИ в образовании]] как ключевое направление ИИ для образования.
+
+## Лексика цифрового двойника
+
+Вызывать модель учащегося **цифровым двойником** стало обычным делом, и метафора несёт одну полезную идею и одну ложную. Полезная: модель можно поддерживать актуальной по живым данным и прогонять вперёд, а именно это нужно [[simulating-students|симулированным учащимся]], чтобы вести себя как конкретный учащийся, а не как средний. Ложная: двойник лабораторной установки точно отражает состояние физической системы, и ни одна модель учащегося этого не делает — она выводит с ошибкой по разреженным свидетельствам.
+
+Поэтому термин стоит сохранить для оборудования и для [[virtual-labs|виртуальных и удалённых лабораторий]], а применительно к человеку его стоит заменить словом «модель». Двойника учащегося нельзя откалибровать по эталону так, как калибруют машину.
 
 ## Распространённые заблуждения
 

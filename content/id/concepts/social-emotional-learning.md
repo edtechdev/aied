@@ -10,9 +10,9 @@ connected_faqs: [ai-guidance-children-under-13, ai-anxiety-wellbeing]
 audience: [learners]
 level: [higher ed]
 confidence: high
-updated: "2026-11-08T14:09:36-05:00"
+updated: "2026-12-10T18:28:00-05:00"
 translation_of: "concepts/social-emotional-learning"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -73,8 +73,9 @@ Regulasi emosional adalah kompetensi SEL kunci dengan konsekuensi belajar langsu
 ### Rasa malu, rasa bersalah, dan respons emosional terhadap penggunaan AI
 Emosi meregulasi *bagaimana* siswa membuat penggunaan AI terlihat. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (19 mahasiswa komputasi) menemukan bahwa rasa malu dan rasa bersalah bertindak sebagai regulator sosial penggunaan AI, mendorong perilaku menyembunyikan dan pengungkapan selektif serta menciptakan siklus agensi yang menyusut. [[ai-anxiety-strategic-regulation-writing-2026|Kecemasan AI]] dapat diubah menjadi regulasi strategis atas AI sebagai sumber belajar. Ini menghubungkan kesadaran sosial dan manajemen diri dalam SEL dengan [[academic-integrity|integritas akademik]] dan penggunaan AI yang bertanggung jawab.
 
-### Kepercayaan dan rasa memiliki
-SEL mendukung pembelajaran relasional dan kohesi sosial. [[finkelstein-principled-ai-education-2025|Pendidikan AI berprinsip]] dan [[ai-chatbot-collective-efficacy-collaborative-learning|chatbot AI untuk pembelajaran kolaboratif]] terhubung ke **rasa memiliki** dan efikasi kolektif — keyakinan bersama akan kemampuan sebuah tim menyelesaikan tugas. Premortem Brookings menekankan bahwa ketergantungan berlebih pada AI mengancam kesejahteraan sosial-emosional, hubungan guru-sejawat, serta [[privacy|privasi]]/keselamatan siswa — dimensi rasa memiliki dan keterhubungan. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Kepercayaan guru-siswa]] menjadi pusat apakah AI dipersepsikan sebagai pendukung.
+### Kepercayaan dan [[belonging|rasa memiliki]]
+
+SEL mendukung pembelajaran relasional dan kohesi sosial. [[finkelstein-principled-ai-education-2025|Pendidikan AI yang berprinsip]] dan [[ai-chatbot-collective-efficacy-collaborative-learning|chatbot AI untuk pembelajaran kolaboratif]] terhubung dengan **rasa memiliki** dan efikasi kolektif — keyakinan bersama tentang kemampuan sebuah tim untuk menyelesaikan tugas. Premortem Brookings menekankan bahwa ketergantungan berlebih pada AI mengancam kesejahteraan sosial-emosional, hubungan guru–rekan, dan [[privacy|privasi]]/keamanan siswa — dimensi rasa memiliki dan keterhubungan. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Kepercayaan guru–siswa]] menjadi pusat apakah AI dipersepsikan sebagai mendukung.
 
 Ada sisi yang lebih tajam pada rasa memiliki di sini: empati yang dicari dari AI dapat dihukum. [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]] meminta peserta membaca tentang seorang siswa yang sedang tertekan dan pergi ke [[conversational-ai|chatbot]], teman, terapis, atau tidak ke siapa pun. Dalam kondisi chatbot, peserta secara pribadi melaporkan kemauan paling rendah untuk mengalihkan empati, lalu menggunakan kata-kata ketidakpedulian paling banyak tentang siswa itu dan menilai mereka lebih asing dan lebih nekat. Penilaian sejawat atas jalur pencarian AI memperkuat penyembunyian yang terdokumentasi di atas, itulah sebabnya norma pengungkapan termasuk dalam desain SEL, bukan hanya dalam kebijakan integritas.
 

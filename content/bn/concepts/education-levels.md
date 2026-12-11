@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষার স্তর"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-29T15:35:39-05:00"
+updated: "2026-12-10T18:59:16-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -17,7 +17,7 @@ confidence: medium
 connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, k-12, early-childhood-elementary-ai-education, higher-ed, adult-learning, special-education, teacher-education, vocational-education, learners, parents-and-families, differential-effects-across-learner-groups]
 connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai-chatbots-problem-posing-primary-2026, chatgpt-music-education-junior-high-2026, ai-lms-middle-school-longitudinal, stromberg-generative-ai-learning-penalty-secondary-2026, llm-reliance-types-undergrad, ai-assisted-seminar-learning-information-literacy-2026, ai-mediated-research-agency-formation-2026, data-privacy-ai-african-higher-education-2026, ai-adoption-readiness-ukraine-education-managers-2026, ai-ive-pbl-vocational-design-creativity-2026, preschool-teachers-ai-behavioral-intention-2026, vahedian-children-attitudes-ai-chatbot-2026, yim-ai-literacy-primary-schools-review-2025, perez-montesdeoca-genai-secondary-systematic-review-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026, zhi-modeling-measuring-graduate-genai-literacy-2026]
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -40,7 +40,7 @@ ai_assist:
 
 `level` মেটাডেটা ক্ষেত্রটি কোনো উৎস কোন শিক্ষা-স্তর সম্পর্কে তা নির্দেশ করে — স্তর, বয়স নয়: **প্রাক-বিদ্যালয়**, **প্রাথমিক শিক্ষা**, **মাধ্যমিক বিদ্যালয়**, **মাধ্যমিক শিক্ষা**, **K-12**, **উচ্চ শিক্ষা**, **স্নাতক**, **স্নাতকোত্তর**, **প্রাপ্তবয়স্ক শিক্ষা**, **বিশেষ শিক্ষা**। কয়েকটি বিদ্যালয়ের একটি পর্যায় নির্দেশ করে, দুটি বিশ্ববিদ্যালয় পড়াশোনার খুব ভিন্ন দুই ভাগ নির্দেশ করে, এবং দুটি একটি [[learners|শিক্ষার্থী জনগোষ্ঠী]] নির্দেশ করে, পর্যায় নয়। কোনো উৎস একসঙ্গে একাধিক স্তর বহন করতে পারে। শিক্ষক শিক্ষা কোনো স্তর নয়: এটি একটি পেশাগত ক্ষেত্র, [[discipline-specific-aied|শিক্ষাক্ষেত্র]] হিসেবে ট্যাগ করা হয়, কারণ এটি স্নাতক ও স্নাতকোত্তর পড়াশোনায় (প্রাক-পরিষেবা) এবং k 12 ও প্রাপ্তবয়স্ক শিক্ষায় (কর্মরত পরিষেবা) বিস্তৃত।
 
-স্তর-পাতাগুলো গভীর কাজ করে এবং ক্ষেত্রটির যেকোনো পাঠের সঙ্গে থাকা উচিত। বিদ্যালয়ের বছরগুলোর মধ্যে: [[early-childhood-elementary-ai-education|প্রাক-শৈশব শিক্ষা]] (প্রাক-বিদ্যালয় ও প্রথম কয়েক বছর), [[primary-education|প্রাথমিক শিক্ষা]] (প্রায় 5 থেকে 11 বছর বয়স), এবং [[secondary-education|মাধ্যমিক শিক্ষা]] (মাধ্যমিক ও উচ্চ বিদ্যালয় একসঙ্গে), সঙ্গে [[k-12|কে-১২ শিক্ষায় এআই]] যা ছেদ-বিস্তৃত ফলাফল ধরে রাখে। বিশ্ববিদ্যালয় পড়াশোনার মধ্যে: [[higher-ed|উচ্চ শিক্ষা]] ছাতা হিসেবে, বাহ্যিক মূল্যায়নের অধীন পাঠক্রমের জন্য [[undergraduate-education|স্নাতক শিক্ষা]], এবং তত্ত্বাবধান, গবেষণা প্রশিক্ষণ ও পেশাগত কর্মসূচির জন্য [[graduate-education|স্নাতকোত্তর শিক্ষা]]। দুই সোপানের বাইরে: [[adult-learning|প্রাপ্তবয়স্ক শিক্ষা]], [[vocational-education|কারিগরি শিক্ষা]], [[special-education|বিশেষ শিক্ষা]] এবং [[teacher-education|শিক্ষক শিক্ষা]]।
+স্তর-পাতাগুলো গভীর কাজ করে এবং ক্ষেত্রটির যেকোনো পাঠের সঙ্গে থাকা উচিত। বিদ্যালয়ের বছরগুলোর মধ্যে: [[early-childhood-elementary-ai-education|প্রাক-শৈশব শিক্ষা]] (প্রাক-বিদ্যালয় ও প্রথম কয়েক বছর), [[primary-education|প্রাথমিক শিক্ষা]] (প্রায় 5 থেকে 11 বছর বয়স), এবং [[secondary-education|মাধ্যমিক শিক্ষা]] (মাধ্যমিক ও উচ্চ বিদ্যালয় একসঙ্গে), সঙ্গে [[k-12|কে-১২ শিক্ষায় এআই]] যা ছেদ-বিস্তৃত ফলাফল ধরে রাখে। বিশ্ববিদ্যালয় পড়াশোনার মধ্যে: [[higher-ed|উচ্চ শিক্ষা]] ছাতা হিসেবে, বাহ্যিক মূল্যায়নের অধীন পাঠক্রমের জন্য [[undergraduate-education|স্নাতক শিক্ষা]], এবং তত্ত্বাবধান, গবেষণা প্রশিক্ষণ ও [[professions-education|পেশাগত কর্মসূচির]] জন্য [[graduate-education|স্নাতকোত্তর শিক্ষা]]। দুই সোপানের বাইরে: [[adult-learning|প্রাপ্তবয়স্ক শিক্ষা]], [[vocational-education|কারিগরি শিক্ষা]], [[special-education|বিশেষ শিক্ষা]] এবং [[teacher-education|শিক্ষক শিক্ষা]]।
 
 ## একটি স্তর অন্যটি থেকে কীভাবে পৃথক
 

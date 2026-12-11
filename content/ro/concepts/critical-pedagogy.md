@@ -1,9 +1,9 @@
 ---
 title: "Pedagogia critică"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:14-05:00"
 translation_of: "concepts/critical-pedagogy"
-source_updated: "2026-12-02T10:20:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 connected_podcasts: [learnification-trap]
@@ -19,7 +19,7 @@ ai_assist:
     role: translation
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -89,6 +89,8 @@ Pedagogia critică intră în evaluare prin întrebarea cui îi servesc interese
 **Pentru cercetători**
 
 - Raportează distribuția modurilor de angajare în clase, nu doar utilizarea medie, întrucât media ascunde dacă există vreo practică critică.
+
+Alfabetizarea critică în IA aplică această poziție pedagogică în mod specific sistemelor de IA; vezi [[critical-ai-literacy|alfabetizarea critică în IA]] pentru practicile de clasă și dovezile.
 
 ## Idei greșite frecvente
 

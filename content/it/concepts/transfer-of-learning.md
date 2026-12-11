@@ -1,7 +1,7 @@
 ---
 title: Transfer dell'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T15:57:30-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -40,7 +40,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 - Un'intuizione comune è che "la pratica è pratica" — che svolgere un compito con aiuto sviluppi la stessa abilità che svolgerlo da soli. Dove quell'intuizione potrebbe fuorviare, specialmente quando l'aiuto è un'IA che completa il ragionamento al posto tuo anziché guidarti attraverso di esso?
 - La pagina traccia una distinzione tra "effetti con" una tecnologia e "effetti di" essa — ottenere performance migliori mentre si usa lo strumento rispetto al diventare più capaci senza di esso. Se sei insegnante, progettista o studente, quale di questi è il tuo vero obiettivo, e come sapresti di averlo raggiunto?
 - L'evidenza suggerisce che quanto lavoro cognitivo deleghi conta: l'esternalizzazione di compiti superficiali come la grammatica danneggia il transfer meno dell'esternalizzazione del ragionamento profondo e della struttura. Pensa all'ultima volta che hai usato l'IA per un compito. Quale "livello" hai delegato, e cosa predice la tua scelta su cosa tratterresti?
-- La pagina propone condizioni che potrebbero sostenere un transfer positivo — [[pedagogy|ripari]] pedagogici, supporto in dissolvenza, calibrazione alla prontezza dello studente. Se tu stessi progettando (o fossi l'utente di) uno strumento di apprendimento con IA, cosa esigeresti affinché i guadagni ottenuti usandolo diventino capacità duratura senza di esso?
+- La pagina propone condizioni che potrebbero sostenere un transfer positivo — [[pedagogy|ripari]] [[guardrails|pedagogici]], supporto in dissolvenza, calibrazione alla prontezza dello studente. Se tu stessi progettando (o fossi l'utente di) uno strumento di apprendimento con IA, cosa esigeresti affinché i guadagni ottenuti usandolo diventino capacità duratura senza di esso?
 
 ## Introduzione
 
@@ -89,7 +89,7 @@ Il suo riflesso speculare è la [[deskilling|dequalificazione]], in cui una capa
 
 L'evidenza limitata suggerisce che il transfer è possibile quando:
 
-- **Sono presenti ripari [[guardrails|pedagogici]]** — suggerimenti passo dopo passo, targeting delle [[misconceptions|idee erronee]], [[socratic-method|interrogazione socratica]] (variante tutoring di Bastani et al., 2025)
+- **Sono presenti ripari pedagogici** — suggerimenti passo dopo passo, targeting delle [[misconceptions|idee erronee]], [[socratic-method|interrogazione socratica]] (variante tutoring di Bastani et al., 2025)
 - **Le strategie tradizionali sono preservate** — la presa di appunti abbinata all'uso dell'IA ha migliorato la ritenzione (Kreijkes et al., 2026)
 - **L'IA è usata per pratica [[formative-assessment|formativa]], non [[summative-assessment|sommativa]]** — scaffolding durante l'apprendimento, non durante la valutazione
 - **Il formato della pratica è adeguato alla conoscenza da trasferire.** [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] rilevano che i guadagni della pratica di recupero spesso non si trasferiscono a problemi non familiari — rafforzano la memoria di una procedura senza abilitarne l'uso in nuovi contesti — e che la generalizzazione duratura ad applicazioni nuove richiede di abbinare la pratica a esempi risolti che supportino l'induzione dell'abilità; il rapporto ottimale esempio–problema dipende quindi dal fatto che il contenuto sia un fatto verbatim o un'abilità generalizzabile.
@@ -109,6 +109,10 @@ Questo si allinea con la ricerca sul [[intelligent-tutoring|tutoring con IA]] ch
 4. **Rimediazione delle abilità:** sessioni esplicite di pratica "senza IA" possono invertire la dipendenza dallo strumento?
 
 Il problema della scala temporale ha ora una formalizzazione. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] chiama *washout cognitivo* l'intervallo successivo al ritiro del supporto e gli attribuisce quattro esiti candidati: rimbalzo elastico, plateau parziale, impalcatura latente e iper-recupero. La reversibilità, sostiene l'articolo, è ciò che determina la gravità, e propone un protocollo preregistrabile a tre bracci e ventidue settimane per misurarla. Gli studi sopra hanno testato il transfer a poche ore dalla fine dell'assistenza, quindi le settimane successive sono la parte della prima domanda aperta di questa pagina che resta genuinamente non misurata.
+
+Né il divario è confinato agli studi sopra. Una revisione di 41 studi ESL/EFL sulla scrittura accademica assistita dalla GenAI ne ha trovato uno, Tekir, che usava post-test differiti per verificare se i guadagni riflessivi persistessero, e nessuno che dimostri guadagni sopravvissuti alla rimozione dello strumento. Nessun altro studio incluso torna dagli stessi scrittori una volta che il modello è sparito, quindi in questo dominio l'intervallo post-rimozione non è misurato in modo esile ma non misurato affatto ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo e Ithindi, 2026]]).
+
+Il transfer tra lingue è la forma più esile nel registro. In uno studio di quindici settimane sull'[[english-education|EAP]] in Arabia Saudita, l'affermazione che le strategie argomentative passassero all'arabo poggiava su 18 segmenti auto-riportati su 330 riflessioni codificate, e nessun compito di argomentazione è stato svolto in prima lingua per verificarla; gli stessi log che fornivano l'evidenza fornivano anche l'istruzione a riflettere. Il transfer auto-riportato è un'affermazione su ciò che i discenti credono di aver fatto, e non può separare la generalizzazione dall'apprendimento da parte di uno studente di cosa dovrebbe contenere una riflessione ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ### Collegamenti ai concetti correlati
 

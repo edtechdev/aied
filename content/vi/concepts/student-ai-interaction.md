@@ -1,7 +1,7 @@
 ---
 title: "Tương tác giữa người học và AI (Student-AI Interaction)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-11-30T10:10:11-05:00"
+updated: "2026-12-10T23:38:20-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/student-ai-interaction"
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -59,6 +59,10 @@ Một nhánh bổ sung liên kết *hình thức* tương tác với việc họ
 
 Chính tương tác, không phải công cụ, quy định lộ trình: trong một thí nghiệm thực địa với gần 1,000 học sinh trung học toán, GPT-4 không hạn chế làm điểm luyện tập tăng 48% nhưng cắt điểm thi không trợ giúp 17%, trong khi cùng mô hình đó bị hạn chế ở các gợi ý do giáo viên thiết kế làm điểm luyện tập tăng 127% và phần lớn xóa bỏ khoảng thiếu hụt ([[naim-bypass-offload-scaffold-llm-learning-2026|Lee, 2026]]).
 
+Chấm điểm phản hồi của sinh viên thay vì câu hỏi sẽ bổ sung nửa còn thiếu của bức tranh đó. Một khuôn khổ tiếp nhận xây dựng từ nghiên cứu về diễn ngôn có trách nhiệm giải trình mã hóa từng phản hồi của sinh viên trước một lượt nói của AI, từ Cấp 0 (không tiếp nhận, đổi chủ đề), qua Cấp 1 (lặp lại, phát biểu lại, ghi nhận) và Cấp 2 (làm rõ, triển khai chi tiết, xây dựng, thúc đẩy lý giải, thách thức), đến Cấp 3 (nối với một khái niệm khác, đặt giả thuyết, áp dụng nguyên lý).
+
+Áp dụng cho 112 trao đổi do sinh viên khởi xướng với 18 [[undergraduate-education|sinh viên đại học]] trong một gia sư nhiệt động học, 71.4% phản hồi đạt Cấp 2 và 11.6% đạt Cấp 3, Cấp 1 hiếm gặp ở mức 3.6%, và 13.4% không cho thấy sự tiếp nhận; phân bố này mô tả chất lượng của cuộc đối thoại được khởi xướng, không phải tỷ lệ nền trên toàn bộ 648 tương tác được ghi log ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). Cùng nghiên cứu đó cho thấy vì sao đơn vị phân tích lại quan trọng: chỉ một lời xác nhận đơn thuần từ gia sư cũng đủ để kích thích một sinh viên mở rộng khái niệm sang một chất rắn Einstein, một động thái Cấp 3 mà không bảng phân loại câu hỏi nào ghi nhận.
+
 Điều học sinh coi công cụ là gì phân loại trao đổi sắc nét hơn động lực của họ. Trên 120 nhật ký từ 24 sinh viên đại học Trung Quốc, nhật ký của nhóm "công cụ thay thế" không chứa đánh giá hay triển khai nào (0.0% mỗi loại) và dành 46.9% số tin nhắn cho việc lập kế hoạch, trong khi nhật ký của nhóm "cộng tác viên" đặt 82.4% số tin nhắn vào giám sát, đánh giá và triển khai và là nhóm duy nhất cho thấy một chuỗi sáu bước hoàn chỉnh. Vai trò cũng gắn chặt với động lực (Cramér's V = 0.58), nên hồ sơ siêu nhận thức của một cuộc hội thoại đánh dấu điều học sinh đã tạo ra từ công cụ trong cuộc trò chuyện đó, không phải một đặc điểm ổn định của người học ([[cui-motivation-roles-metacognitive-genai-2026|Cui và cộng sự, 2026]]).
 
 Một nhiệm vụ mã hóa có kiểm soát đặt những con số kết quả lên các kiểu tương tác đó. [[shen-ai-skill-formation-2026|Shen và Tamkin (2026)]] phân ngẫu nhiên 52 lập trình viên đang làm việc để học một thư viện Python lạ với hoặc không với trợ lý GPT-4o và mã hóa mọi truy vấn đối chiếu với bản ghi màn hình. Sáu mô thức xuất hiện, và ba mô thức giữ người học làm công việc nhận thức đạt điểm cao hơn xa ba mô thức chuyển giao công việc đó: chỉ truy vấn khái niệm (65%), giải thích mã lai (68%), và tạo rồi hiểu (86%), so với ủy thác cho AI (39%), phụ thuộc tiệm tiến (35%), và gỡ lỗi lặp với AI (24%). Ủy thác là mô thức nhanh nhất với 19.5 phút; gỡ lỗi qua trợ lý vừa chậm hơn (31 phút) vừa tệ nhất. Thứ tự này cho thấy động tác quyết định là liệu trao đổi có phát triển mô hình của người học hay thay thế nó.
@@ -70,6 +74,8 @@ Bối cảnh hành vi là một tín hiệu riêng biệt so với bản thân c
 Mật độ không phải cơ chế: việc luân phiên học sinh giữa giọng nói và văn bản gần như tăng gấp đôi số lượt hội thoại mỗi phút (1.34 so với 0.75) mà không thay đổi mức tinh thông hằng tuần, và các tác giả đọc khoảng cân nhắc trung vị 26 giây của kênh gõ phím trước lần gõ phím đầu tiên như chính hành vi mã hóa ([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne và Dellarocas (2026)]]).
 
 Một vòng kiểm chứng vẫn có thể nông: phân tích tuần tự độ trễ của một lần triển khai tác tử LLM kéo dài bốn tuần trong một khóa học cơ sở dữ liệu đại học phát hiện một chu trình Truy vấn–Đánh giá–Truy vấn có ý nghĩa, nhưng vẫn có những vòng tự chuyển tiếp mạnh trong các trạng thái bậc thấp và chỉ 3.92% tương tác đạt tới nhận thức bậc cao ([[li-dbagent-llm-educational-agent-cs-2026|Li và cộng sự (2026)]]).
+
+- **Hành vi kiểm chứng phản ánh mức độ hiển hiện của lỗi, không phải mức độ hiệu quả của trao đổi.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang và cộng sự (2026)]] chạy một thí nghiệm trong-chủ thể, trong đó 240 sinh viên đại học mỗi người hoàn thành ba nhiệm vụ với một gia sư DeepSeek, ở các điều kiện chính xác, sai một cách tinh vi và sai một cách hiển nhiên, tạo ra 720 quan sát ở cấp nhiệm vụ. Việc thách thức rõ ràng luận điểm mục tiêu tăng từ 10.3 lên 49.6 rồi 83.2 phần trăm qua ba điều kiện, nhưng lỗi hiển nhiên lại là điều kiện ít thú vị nhất (4.24 so với 5.35 trên thang bảy điểm) và lỗi tinh vi thu hút nhiều triển khai chi tiết nhất (33.2 so với 18.0 phần trăm). Nghiên cứu không đo khả năng ghi nhớ hay chuyển giao, nên việc phản biện đánh dấu một câu trả lời sai rõ ràng chứ không phải một trao đổi tốt hơn.
 
 Sự rút lui khỏi hội thoại có bảng phân loại riêng — chế giễu, biến mất, phản chiếu, giữ lại, trả lời sai — và trên 246 hội thoại toán trung học cơ sở chỉ có "giữ lại" là kéo dài thay vì được giải quyết, nên mô thức gây hại là sự thất bại trong việc phục hồi ([[rho-disengaged-conversational-behaviors-2026|Rho và cộng sự (2026)]]).
 

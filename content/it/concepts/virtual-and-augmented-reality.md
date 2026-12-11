@@ -1,7 +1,7 @@
 ---
 title: Realtà virtuale e aumentata
 created: "2026-10-14T22:25:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,7 +9,7 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ La controevidenza è altrettanto informativa. Nella prima meta-analisi degli int
 Il risultato negativo più netto nella base di conoscenza proviene da un impiego in studio anziché da un confronto di modalità: in uno studio di progettazione architettonica con 27 studenti, i team che usavano una pipeline GenAI più XR multiutente sono diminuiti più degli altri nella fiducia nella [[self-efficacy|self-efficacy]] di design (β = −1,675) e nell'aspettativa di esito (β = −2,088) rispetto ai team che seguivano il flusso di lavoro normale del corso, senza differenza significativa nelle valutazioni di un panel di esperti delle loro presentazioni ([[genai-xr-architectural-design-education-2026|Xiao et al., 2026]]). Gli autori lo spiegano come complementarità dipendente dalla fase con attrito reale — GenAI per esternalizzare idee tentative, XR per la valutazione spaziale e di scala — accanto a problemi di controllo, fedeltà dimensionale, attenzione condivisa e comfort di movimento, monito che la strumentazione immersiva aggiunge costi di interazione oltre che capacità.
 
 **La letteratura è giovane e dispersa.** Una mappatura bibliometrica dell'educazione STEM in VR potenziata dall'IA ha trovato 241 pubblicazioni in Dimensions tra il 2005 e il 2025, ma l'84,6% di esse è apparso tra il 2023 e il 2025, con l'inflessione di crescita nel 2023 anziché durante la pandemia ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan et al., 2026]]). Le prestazioni di citazione erano forti: 92 delle 127 pubblicazioni con punteggi normalizzati per campo si collocavano alla media globale o al di sopra. La struttura sociale del campo era però sottile: 774 dei 789 autori risultavano accreditati su un solo articolo e 185 delle 209 venue comparivano una sola volta. Per chi valuta gli studi degli effetti riportati sopra, quella struttura è il caveat: gran parte dell'evidenza è recente e pochi gruppi di ricerca hanno accumulato un programma sostenuto.
+
+**L'attivazione in aula, non la modalità, è la variabile organizzatrice.** Una revisione sistematica di 72 studi su AR/VR potenziate dall'IA nell'istruzione superiore ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil e Santiago, 2026]]) ha trovato effetti concentrati su esiti a breve termine e autodichiarati, con esperienze favorevoli ma nessuna differenza misurabile tra condizioni in diversi studi; la prontezza si è realizzata nella progettazione dei compiti e nella facilitazione, non prevista dagli atteggiamenti.
 
 ## Fedeltà, presenza e il divario di autenticità
 

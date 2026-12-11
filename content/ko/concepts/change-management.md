@@ -1,7 +1,7 @@
 ---
 title: 변화 관리
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:35:55-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [institutional-ai-policy, faculty-development-ai]
@@ -10,7 +10,7 @@ confidence: medium
 institutions: [change-management]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack]
 translation_of: concepts/change-management
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ connected_articles: [ding-genai-colleague-teacher-depletion-2026, mata-sustainin
 학술적 성과는 여러 변화 관리 지렛대로 수렴합니다. **거버넌스 체계**는 합의에 기반한 템플릿을 제공합니다. [[crompton-governing-genai-higher-ed-delphi-2026|글로벌 델파이 연구]]는 학문적 정직성, 윤리적 사용, [[privacy|프라이버시]], 공평한 접근, 리터러시, 통합, [[human-in-the-loop-ai|인간 감독]], 기관 지원을 아우르는 여덟 영역의 생성형 AI 거버넌스 체계와 정책을 최신 상태로 유지하기 위한 여섯 부분으로 된 검토 메커니즘을 제안하며, 정책을 상호 연결된 기관 생태계 속의 가능하게 하는 구조로 자리매김합니다. **선제적 리더십**은 상호 보완적인 논의입니다. [[baroudi-anticipatory-governance-ai-higher-ed-2026|범위 검토]]는 기관이 사후 대응적 거버넌스에서 선견 기반의 거버넌스로 전환해야 하며, 권한을 부여하고 분배하는 리더십이 도입을 높인다는 것을 발견합니다 — 그러나 고위 AI 리더십 직책을 만든 기관은 49%가 AI를 전략적 우선순위로 보는데도 7%에 불과합니다.
 
 **도입의 동인**은 왜 변화가 멈추거나 성공하는지를 보여 줍니다. [[alrahmi-org-drivers-ai-adoption-he-2026|조직적 동인 연구]]는 내부 조직 문화와 기술적 속성(호환성, 상대적 이점, 낮은 복잡성)이 AI 도입을 촉진하며, 정부 [[regulation|교육에서의 AI 규제]]은 외부적 가능 요인으로 작동한다는 것을 보여 줍니다. 이는 개인 수준의 [[technology-acceptance-model|기술 수용]] 모형이 놓치는 맥락 의존적인 역학입니다. 반대로 [[ai-pedagogical-orientation|교수진 지향 연구]]는 교수진의 AI에 대한 인식론적 해석 — AI가 학문적 지식에 대해 무엇을 의미하는지에 대한 교수법적 지향 — 이 도입의 가장 강력한 예측 변수이며, 기관의 이니셔티브와 인구통계학적 특성은 놀랍도록 약한 예측 변수임을 발견합니다. 이는 하향식 전략 계획이 교수진의 신념을 끌어들이지 않으면 영향력이 제한적이며, (학과 동료가 가장 중요한 정보 출처였으므로) 상향식 동료 네트워크가 중앙 이니셔티브보다 더 중요하다는 점을 일러 줍니다.
+
+소유권은 위 단락이 이름 붙이지만 측정하지는 않는 기제입니다. 회원이 150명이 넘고 그중 열다섯 명이 만드는 데 참여한 기관 간 실천 공동체는 학생 대상 [[ai-literacy|AI 리터러시]] 자료를 만들어 냈고, 그것을 수업으로 가져가 첫 도입자들이 자료를 내장하고 학문 분야에 맞게 프레이밍을 다시 썼습니다. 도입 첫 학기에 582명의 사용자가 2,596회 조회했습니다. 저자들은 한계를 같은 기제에서 찾습니다. 자발적 참여는 도입자를 자기선택 집단으로 만들고, 조정자가 그 자리에 없었던 수업은 프레이밍 없이 아이콘만 물려받아 준수로 읽힐 수 있습니다. 논문은 그 위험을 명명하지만 측정하지는 못합니다([[lindsay-ai-power-up-ai-literacy-resource-2025|Lindsay 외, 2025]]).
 
 **기관 변혁 사례 연구**는 이 지렛들이 실천에서 어떻게 전개되는지를 보여 줍니다. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin(2026)]]은 AI를 통한 교수 수준 향상, 대체 불가능한 인간 역량의 우선순위화, 교육과정 갱신, 윤리적·문화적 가치의 유지를 아우르는 네 차원에 걸친 링난 대학의 전략적 변화를 분석하며, 오랜 전통의 기관이 정체성을 포기하지 않으면서 [[generative-ai|생성형 AI]]가 이끄는 변화를 관리하는 방식을 보여 줍니다. 이는 그 변혁을 기술중심적이 아니라 지적으로 틀짓며, 인문주의적 사명을 보존하면서 AI 리터러시를 의무화하는 단계적 모형을 기관 지도자에게 제공합니다.
 

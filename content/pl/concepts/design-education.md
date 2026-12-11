@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,10 +18,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 contributors: [editor]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T21:38:50-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -72,6 +72,8 @@ Jest też odrębna od [[design-thinking|myślenia projektowego]], zorientowanej 
 - **Krytyka SI może być przypisana do artefaktu, a nie do promptu.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] kieruje informację zwrotną z pracowni przez wspólną tablicę projektów, notatek i pinezek oraz pięć ograniczonych aktywności; badanie raportuje symulowaną gotowość (78% ze 109 etykiet na poziomie Analizowania lub wyżej), a nie [[learning-gains|przyrosty uczenia się]].
 - **Rubryka procesowa może uczynić weryfikację SI ocenianym obiektem.** [[human-ai-collaboration-design-education-rubric-2026|Orhon i wsp. (2026)]] proponują Merit Report, rubrykę o czterech kryteriach (udokumentowana wola kuratorska 20%, przekład tektoniczny 20%, oparta na regułach walidacja techniczna 40%, audyt rówieśniczy 20%), która ocenia udokumentowany proces weryfikacji SI przez studenta, a nie wypolerowanie artefaktu, podbudowaną rozszerzeniem [[tpack|TPACK]], które nazywają Wiedzą o walidacji SI (AI-Validation Knowledge).
 - **Sekwencja dwufazowa waży swoje fazy wbrew własnemu uzasadnieniu.** Jeden dziesięciotygodniowy moduł komunikacji projektowej na studiach licencjackich poświęcił sześć tygodni na indywidualną eksplorację wartą 70% oceny modułu, a potem cztery tygodnie na integrację zespołową wartą 30%, zamykając każdą fazę pisemną [[reflection|refleksją]]; wzięło w nim udział 48 studentów. Deklarowane korzystanie z generowania obrazów przesunęło się z 74% nowych użytkowników w tygodniu 1 do 41% użytkowników regularnych w tygodniu 10. Nie mierzono żadnej umiejętności projektowej, oceny projektu ani grupy porównawczej, więc pytanie o [[assessment-validity|wiarygodność oceny]] dotyczy tego, gdzie lokują się punkty: faza współpracy i krytycznej refleksji, wokół której zbudowana jest rama, jest mniejszą połową ([[huang-dual-phase-design-learning-generative-ai-2026|Huang i wsp., 2026]]).
+
+- **Sprzężenie analizy kulturowej z promptem podniosło ocenianą jakość, ale pakiet i pochodzenie ograniczają tezę.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang i Leong (2026)]] porównali przepływ pracy z kartami Materiał–Zachowanie–Duch ze swobodnym promptowaniem na jednym kursie projektowania kulturowo-twórczego; ośmiu zaślepionych sędziów oceniło 199 zgłoszeń od 170 studentów na jedenastu kryteriach, w sumie 1 082 oceny, a prace wspierane uzyskały średnio 4.37 wobec 3.64 w siedmiopunktowej skali. Różnica 0.73 punktu (CR1 95% CI [0.34, 1.12]) utrzymała się na wszystkich dziesięciu kryteriach drugorzędnych, ale rubryka zachowywała się jak jeden wymiar: kryteria korelowały na poziomie r = .77, a jeden składnik niósł 79.0 procent wariancji, więc sędziowie rejestrowali ogólne wrażenie. Przydział odbywał się całymi klasami, a tylko 42.9 procent wspieranych zgłoszeń można było powiązać z udokumentowaną sesją generowania, więc wspiera to przepływ pracy jako pakiet, nie lokując efektu w sprzężeniu promptu.
 
 ## Pracownia i krytyka wobec generatywnej SI
 

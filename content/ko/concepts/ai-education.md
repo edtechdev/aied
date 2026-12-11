@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 인공지능
 created: "2026-09-22T14:35:21-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:16:30-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,7 @@ connected_notebooks:
 이 지식베이스의 개념 커버리지는 관련 개념들을 탐색 가능한 갈래로 묶는 여러 **상위 페이지**를 축으로 삼습니다. 이 분야를 살펴보는 좋은 출발점이 됩니다.
 
 - **교육에서의 인공지능**: 이 페이지로, 분야의 개요이자 모든 내용으로 가는 지도입니다.
-- **[[ai-literacy|AI 리터러시]]**: AI를 이해하고 사용하고 비판적으로 평가하기 위한 상위 개념으로, [[prompt-engineering|프롬프트 엔지니어링]], [[critical-thinking|비판적 사고]], [[ethics|AI 윤리]], [[reducing-ai-misuse|책임 있는 사용]]을 아우릅니다. 그와 나란히 [[human-ai-collaboration|인간-AI 협업]]과 [[agentic-ai|에이전트형 AI]]가 사람과 AI가 함께 일하는 방식을 규정합니다.
+- **[[ai-literacy|AI 리터러시]]**: AI를 이해하고 사용하고 비판적으로 평가하기 위한 상위 개념으로, [[prompt-engineering|프롬프트 엔지니어링]], [[critical-thinking|비판적 사고]], [[ethics|AI 윤리]], [[reducing-ai-misuse|책임 있는 사용]]을 아우릅니다. 그와 나란히 [[human-ai-collaboration|인간-AI 협업]]과 [[agentic-ai|에이전트형 AI]]가 사람과 AI가 함께 일하는 방식을 규정합니다. 권력과 저항의 갈래는 [[critical-ai-literacy|비판적 AI 리터러시]]입니다.
 - **[[pedagogy|교수법과 교수 전략]]**: 교수가 이루어지는 방식에 대한 상위 개념으로, AI가 그 안에서 작동하는 교수 방법과 전략([[active-learning|능동적 학습]], [[collaborative-learning|협력 학습]], [[project-based-learning|프로젝트 기반 학습]], [[problem-based-learning|문제 기반 학습]], [[experiential-learning|경험 학습]], [[game-based-learning|게임 기반 학습]], [[socratic-method|소크라테스식 문답법]], [[scaffolding|스캐폴딩]] 등)을 다루며, [[online-teaching-and-learning|온라인 교수와 학습]]이라는 별도의 맥락도 포함합니다.
 - **[[learning-theories|학습 이론]]**: 학습이 이루어지는 방식에 대한 상위 개념으로, AI의 설계와 평가를 형성하는 이론적 틀([[behaviorism|행동주의]], [[cognitive-psychology|인지주의]], [[constructivist|구성주의]], [[sociocultural-learning|사회문화적 접근]], 인지적 접근, [[motivation|동기적 접근]])을 다룹니다.
 - **[[ai-technologies|기술]]**: 기술적 층위에 대한 상위 개념으로, AIED를 가능하게 하는 AI 시스템([[llm|LLM]], [[generative-ai|생성형 AI]], [[multimodal|멀티모달]], [[educational-robotics|로보틱스]])과 기법([[rag|RAG]], [[prompt-engineering|프롬프트 엔지니어링]], [[reinforcement-learning|강화 학습]], [[llm-training-and-fine-tuning|모델 훈련]], [[agentic-ai|에이전트형 오케스트레이션]])을 다룹니다. 학습자 모델링 계열, 즉 [[knowledge-tracing|지식 추적]], [[cognitive-diagnosis|인지적 진단]], [[simulating-students|학생 시뮬레이션]]과 이를 활용하는 시스템([[intelligent-tutoring|지능형 튜터링]], [[adaptive-learning|적응형 학습]], [[personalized-learning|개인화 학습]])은 이 기술 갈래 안의 [[student-modeling|학습자 모델링과 적응형 교수]] 상위 개념 아래에 묶입니다.
@@ -121,7 +121,9 @@ AI가 교수와 학습을 어떻게 지원하는가는 이 분야의 핵심입�
 
 ## 수준과 맥락
 
-같은 AI 도구가 아주 다른 환경을 만납니다. 그래서 교육 수준은 교수법과 분리해 두어, 연구 결과가 어느 한쪽에서 다른 쪽으로 조용히 전이되지 않도록 합니다. [[k-12|K-12 학교]]는 이제 [[early-childhood-elementary-ai-education|유아기]], [[primary-education|초등 교육]], [[secondary-education|중등 교육]]으로 나뉘고, [[higher-ed|고등 교육]]은 [[undergraduate-education|학부]]와 [[graduate-education|대학원]] 과정으로 나뉩니다. 그 사다리 밖의 환경으로는 [[adult-learning|성인 학습]], [[vocational-education|직업 교육과 훈련]], [[special-education|특수 교육]], [[teacher-education|교사 교육]]이 있습니다. [[education-levels|교육 수준]]은 그것들을 비교합니다. 수준을 가로지르는 영역 인접 개념으로는 [[universal-design-for-learning|보편적 학습 설계]], [[neurodiversity|신경다양성]], [[multilingual-learning|다언어 학습]], [[social-emotional-learning|사회정서 학습]]이 있습니다.
+같은 AI 도구가 아주 다른 환경을 만납니다. 연구 결과가 어느 한쪽에서 다른 쪽으로 조용히 전이되지 않도록 교육 수준은 교수법과 분리해 둡니다. [[k-12|K-12 학교]]는 이제 [[early-childhood-elementary-ai-education|유아기]], [[primary-education|초등 교육]], [[secondary-education|중등 교육]]으로 나뉘고, [[higher-ed|고등 교육]]은 [[undergraduate-education|학부]]와 [[graduate-education|대학원]] 과정으로 나뉩니다. 그 사다리 밖의 환경으로는 [[adult-learning|성인 학습]], [[vocational-education|직업 교육과 훈련]], [[special-education|특수 교육]], [[teacher-education|교사 교육]]이 있습니다. [[education-levels|교육 수준]]은 그것들을 비교합니다.
+
+[[rural-education|농촌 교육]]은 이런 수준들을 가로지르는 환경으로, 접근성, 인력, 지역사회라는 고유한 제약을 지닙니다. 수준을 가로지르는 영역 인접 개념으로는 [[universal-design-for-learning|보편적 학습 설계]], [[neurodiversity|신경다양성]], [[multilingual-learning|다언어 학습]], [[social-emotional-learning|사회정서 학습]]이 있습니다.
 
 ## 같은 도구, 반대의 설계 선택
 
@@ -165,7 +167,7 @@ AI가 효과가 있는지 우리가 어떻게 아는가는 그 자체로 하나�
 
 공정성, 접근성, 책임은 교육에서의 인공지능의 핵심입니다.
 
-- **형평성과 접근:** [[equity-in-ai-education|형평성]], [[differential-effects-across-learner-groups|학습자 집단 간 차별적 효과]](연구 결과가 누구에게 성립하는가라는 질문), [[digital-divide|디지털 격차]], [[bias-mitigation|편향 완화]], [[culturally-relevant-pedagogy|문화적으로 적합한 교수법]], [[multilingual-learning|다언어 학습]], [[inclusive-learning|포용적 학습]], [[accessibility|접근성]], [[assistive-technology|보조 기술]], [[neurodiversity|신경다양성]], [[universal-design-for-learning|보편적 학습 설계]], [[global-south|글로벌 사우스]] 연구입니다.
+- **형평성과 접근:** [[equity-in-ai-education|형평성]], [[differential-effects-across-learner-groups|학습자 집단 간 차별적 효과]](연구 결과가 누구에게 성립하는가라는 질문), [[digital-divide|디지털 격차]], [[bias-mitigation|편향 완화]], [[culturally-relevant-pedagogy|문화적으로 적합한 교수법]], [[multilingual-learning|다언어 학습]], [[inclusive-learning|포용적 학습]], [[accessibility|접근성]], [[assistive-technology|보조 기술]], [[neurodiversity|신경다양성]], [[universal-design-for-learning|보편적 학습 설계]], [[global-south|글로벌 사우스]] 연구입니다. [[rural-education|농촌 교육]]은 관련된 환경입니다.
 - **윤리와 책임:** [[ethics|AI 윤리]], [[ai-misuse-learning-harm|AI 오용과 학습 피해]], [[legal-issues-and-risks|법적 문제와 위험]], [[ai-use-disclosure|AI 사용 공개]], [[guardrails|가드레일]], [[privacy|프라이버시]], [[hallucination-risk|환각 위험]], [[ai-sycophancy|AI 아부]], [[trust|신뢰]], [[trust-calibration|신뢰 보정]], [[automation-bias|자동화 편향]], [[reducing-ai-misuse|오용 줄이기]], [[framing-ai-use-for-students|학생에게 AI 사용의 기준을 제시하기]], [[pedagogical-safety|교수법적 안전]], [[sustainability|지속가능성]], [[cognitive-offloading|인지적 오프로딩]]입니다.
 
 이 분야의 윤리 문헌을 다룬 [[meta-analysis-systematic-review|체계적 고찰]]([[agarwal-ethical-values-norms-aied-2026|Agarwal 외 2026]], 논문 25편)은 AIED 윤리를 여섯 가지 주요 윤리적 가치로 정리합니다. 차별 금지, 데이터 관리, 인간 감독, 선의, 설명 가능성, 교육적 적합성입니다. 그리고 윤리적 규범을 이해관계자별·가치별 행렬로 대응시킵니다. 이 고찰은 윤리 문헌에서 최종 사용자가 대체로 수동적이며 학생의 목소리는 사실상 부재하다고 지적하고, 윤리를 AIED 설계에 통합할 것과 AIED 윤리의 교육적(교수법적) 차원에 더 집중할 것을 촉구합니다.

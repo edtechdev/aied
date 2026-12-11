@@ -1,7 +1,7 @@
 ---
 title: Fraintendimenti sull'IA
 created: "2026-10-14T22:25:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T20:20:40-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: "concepts/misconceptions"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -56,7 +56,7 @@ I fraintendimenti sull'IA contano perché sono il precursore cognitivo dei compo
 
 ## Cosa sono i fraintendimenti sull'IA
 
-Un fraintendimento, qui, non è mera ignoranza di come funzioni un modello — è una credenza attivamente nutrita, spesso auto-rinforzante, che produce errori sistematici nel modo in cui gli studenti interagiscono con l'IA. Sono direttamente analoghi ai fraintendimenti di dominio studiati nelle [[learning-sciences|scienze dell'apprendimento]]: stabili, plausibili e resistenti alla correzione finché non vengono affrontati. Correggerli è un obiettivo centrale dell'educazione all'[[ai-literacy|alfabetizzazione sull'IA]] e alla [[trust-calibration|calibrazione della fiducia]].
+Un fraintendimento, qui, non è mera ignoranza di come funzioni un modello — è una credenza attivamente nutrita, spesso auto-rinforzante, che produce errori sistematici nel modo in cui gli studenti interagiscono con l'IA. Sono direttamente analoghi ai fraintendimenti di dominio studiati nelle [[learning-sciences|scienze dell'apprendimento]]: stabili, plausibili e resistenti alla correzione finché non vengono affrontati. Correggerli è un obiettivo centrale dell'educazione all'[[ai-literacy|alfabetizzazione sull'IA]] e alla [[trust-calibration|calibrazione della fiducia]]. Nelle aule di informatica assumono forme concrete: su 145 studenti di informatica, il 56,6% nutriva una credenza errata sul perché il completamento automatico del codice fallisca, e 29 credevano che lo strumento recuperi il codice memorizzato di altri utenti ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Fraintendimenti comuni nei contesti accademici
 
@@ -74,6 +74,8 @@ La zona grigia dell'integrità ha una struttura, non solo due estremi. Intervist
 - **La mal-calibrazione del [[ai-detection|rilevamento]]** — sottostimare sia il rilevamento istituzionale sia, cosa più importante, l'auto-danno nel consegnare un lavoro che non si è poi in grado di spiegare o difendere.
 - **L'illusione dell'efficienza** — trattare il tempo risparmiato come puro guadagno, mancando che le abilità fondamentali non esercitate decadono e che i novizi non possono ancora distinguere un buon output da uno cattivo.
 - **L'illusione dell'amicizia-sicurezza (bambini)** — credere che un'IA dall'apparenza amichevole sia intrinsecamente sicura e meno propensa a spiare. [[children-ai-safety-misconceptions-2026|Leisten e colleghi (2026)]] hanno intervistato 71 bambini di età compresa tra 10 e 16 anni (*M*_età = 12,90) e condotto sei focus group (n = 36) attorno al robot sociale [[open-source|open source]] Blossom, rilevando che la conoscenza di base sull'IA cresceva affidabilmente con l'età (*M* = 4,41 su 6; β = 0,17) mentre gli atteggiamenti verso la sicurezza restavano ambivalenti (importanza *M* = 2,51, sicurezza attuale *M* = 2,77 su una scala 1–4), catturati nella credenza di un dodicenne-tredicenne secondo cui "forse se sono buoni amici lui non spia così tanto" — insieme alla credenza che la conoscenza dell'IA possa essere cancellata con la pressione di un pulsante, che l'hacking porti al rapimento, e che "il wifi irradia nel cervello".
+
+Uno studente può sovrastimare e sottostimare la stessa macchina nello stesso momento. In focus group con dieci studenti australiani di 11–13 anni, [[mills-genai-misconceptions-middle-school-2026|Mills e Morrison]] hanno registrato l'IA generativa descritta come un caveau onnisciente e come una ricerca web che restituisce la fonte più credibile. Gli stessi studenti nutrivano anche la credenza opposta, che lo strumento possa essere intelligente solo quanto il suo utente, e quasi nessuno ha nominato la fabbricazione quando è stato interrogato direttamente sui limiti. I resoconti esistenti sugli inventari di fraintendimenti provengono in gran parte dall'istruzione superiore. La versione della scuola media aggiunge un modello di recupero della macchina, contro cui un avvertimento sulle allucinazioni non ha nulla a cui agganciarsi.
 
 ## Miti istituzionali e pubblici sull'IA
 
@@ -100,6 +102,8 @@ I fraintendimenti pedagogici degli insegnanti ne sono l'immagine speculare: non 
 ## Correggere i fraintendimenti
 
 La correzione non è una rivelazione una tantum ma un processo continuo di [[ai-literacy|alfabetizzazione sull'IA]] che sviluppa [[metacognition|metacognizione]] e [[self-regulated-learning|apprendimento autoregolato]]: aiutare gli studenti (e gli adulti attorno a loro) a monitorare la propria fiducia, a calibrare quando fidarsi e quando mettere in questione un modello, e a vedere il costo dell'aggirare il proprio [[cognitive-offloading|lavoro cognitivo]]. Poiché i fraintendimenti sono resistenti, vengono affrontati meglio attraverso il confronto diretto con l'evidenza — incluso il dato che gli studenti spesso *non percepiscono* il danno all'apprendimento dell'uso improprio dell'IA.
+
+Il confronto non è la sostituzione. Un laboratorio di sessanta minuti, la cui parte tecnica ripercorreva pre-addestramento, messa a punto e apprendimento per rinforzo, ha lasciato la credenza del recupero dove l'aveva trovata: il 35% dei rispondenti diceva ancora che ChatGPT cerca su internet, contro il 36% di prima, e il 53% di 36 aveva convenuto durante la sessione che il modello è addestrato su materiale di internet senza intervento umano. Il distrattore era quello che la parte tecnica era costruita per rimuovere, il che è l'argomento per misurare la credenza specifica da entrambi i lati dell'istruzione anziché inferire che una spiegazione corretta sia arrivata ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **Il testo di confutazione è una tecnica di correzione centrale.** Poiché i fraintendimenti sono attivamente nutriti e resistenti, la strategia più diretta basata sull'evidenza è il [[refutation-text|testo di confutazione]] — un testo didattico che enuncia il fraintendimento, lo confuta esplicitamente e presenta la concezione corretta. Questa è la stessa famiglia di tecniche usata per correggere i fraintendimenti di dominio studiati nelle [[learning-theories|scienze dell'apprendimento]], applicata qui alle credenze degli studenti sull'IA stessa. La pagina di concetto [[refutation-text|testo di confutazione]] della knowledge base sintetizza come questo si dispieghi nell'[[ai-education|IA nell'educazione]] in tre modi complementari:
 

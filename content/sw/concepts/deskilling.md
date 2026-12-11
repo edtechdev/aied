@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-11T00:00:55-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Viwango vitatu tofauti vya hasara vinajirudia katika tafiti hizi, na mara nyingi
 **Mtu binafsi.** Mtu hawezi tena kufanya bila msaada kile alichokuwa akifanya awali, au hakuwahi kukijifunza. Ushahidi wa moja kwa moja hapa ni wa kijaribio na wa hivi karibuni.
 
 **Jukumu.** Kazi huainishwa upya hivi kwamba sehemu zinazohitaji hukumu huhamia kwa mashine na mtu hubaki na masalio. Katika [[professional-training|mafunzo ya kitaaluma]] na [[vocational-education|elimu ya ufundi]] hasara si kusahau bali ni mabadiliko katika kile ambacho jukumu hilo hufanya mazoezi kila siku.
+
+Wataalamu wa kitaaluma wanaelezea kiwango cha jukumu kutoka ndani. Katika utafiti wa maswali wazi wa wafanyakazi wote 205 wa shule moja ya usimamizi ya Uingereza, wahojiwa 43 waliendelea kuhifadhi tafsiri, uwekaji katika muktadha na uandishi wa mwisho wa kesi zao wakati wakikabidhi uandishi wa rasimu, ufupishaji na uandishi wa maswali. Walitaja hasara hiyo kama ya kiakili badala ya ya uhariri: ufupishaji huondoa usomaji ambao kwa njia hiyo hukumu ya kitaaluma hudumishwa, na matumizi ya kawaida yangevunja moyo kutafakari ambao kazi hiyo inautegemea ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). Ni kujiripoti kwa hasara inayotarajiwa badala ya inayoonekana, kwa hivyo inabainisha mazoezi ambayo wahojiwa wanatarajia kuacha kuyafanya. Katika kiwango cha jukumu hasara inaweza pia kuonekana kama kupungua kwa tabaka: katika utafiti wa walimu 904 wa vyuo vikuu wa China, matumizi ya mara kwa mara ya AI ya kizalishaji yalidhoofisha uhusiano kati ya uwezo wa kiteknolojia na uundaji wa kiakili ambao ulitabiri ubunifu wa kielimu ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie and Zhao, 2026]]).
 
 **Taaluma.** Wanachama wapya huruka mapambano ambayo yalikuwa yakizalisha utaalamu wa ngazi ya juu, hivyo akiba ya fani ya watu wenye uwezo wa kukagua mashine hupungua. Hili ni tatizo la hatua ya pamoja, si kushindwa kwa mtu binafsi.
 
@@ -93,7 +95,7 @@ Zana haiweki mwelekeo; hali ya mwingiliano ndio inayoamua. Katika utafiti wa wan
 
 Mbinu mbili zinaweza kujaribiwa badala ya kuwa matumaini. Kufanya tokeo lionekane kabla ya kila chaguo kulipunguza kupakua na kuinua mafanikio ya baadaye bila msaada, jambo ambalo hugeuza uamuzi wenyewe kuwa somo. Kutaka ombi mahususi ni mbinu nyingine: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] huingilia tu pale swali linapokuwa lisilo wazi vya kutosha, na hufafanua [[help-seeking|kutafuta msaada]] kulikolengwa kwa kipengele cha maarifa ambacho mwanafunzi anahitaji na aina ya ngazi za msaada anazotaka.
 
-Tahadhari moja inafaa hapa. [[hahn-ai-worked-examples-physics-undergraduate-2026|Mfano uliofanyiwa kazi wa kiakili uliotolewa kwa chatbot]] katika kozi ya shahada ya kwanza ya elektrodinamiki haukuzalisha faida ya kujifunza juu ya ule tuli; urahisi wa matumizi pekee ulipanda. "Inayosaidiwa na AI" si kiungo tendaji chenyewe.
+Tahadhari moja inafaa hapa. [[hahn-ai-worked-examples-physics-undergraduate-2026|Mfano uliofanyiwa kazi wa kiakili uliotolewa kwa chatbot]] katika kozi ya [[undergraduate-education|shahada ya kwanza]] ya elektrodinamiki haukuzalisha faida ya kujifunza juu ya ule tuli; urahisi wa matumizi pekee ulipanda. "Inayosaidiwa na AI" si kiungo tendaji chenyewe.
 
 ## Kutumia AI vizuri ni ujuzi unaopaswa kufundishwa
 

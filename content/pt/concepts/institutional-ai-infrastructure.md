@@ -1,7 +1,7 @@
 ---
 title: Infraestrutura institucional de IA
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-10T21:08:53-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 As instituições passaram os primeiros anos da [[generative-ai|IA generativa]] comprando acesso: uma licença de [[conversational-ai|chatbot]] aqui, um assistente de escrita ali, cada um com seus próprios termos e seu próprio caminho de dados. O resultado é um portfólio que ninguém consegue descrever em uma frase e um conjunto de perguntas (para onde foi aquele prompt, quem aprovou este modelo, quanto gastamos) que nenhum setor isolado consegue responder. O argumento de que essa camada medeia o significado, e não apenas entrega ferramentas, é desenvolvido em [[critiques-of-ai-in-education|Críticas à IA na educação]].
 
 Tratar a IA como infraestrutura é a resposta. Isso significa uma camada de serving compartilhada, um gateway que aplica as regras da instituição a cada requisição e telemetria suficiente para enxergar custo, carga e falhas. A afirmação na literatura não é a de que isso seja mais barato. É a de que isso torna a instituição a parte que decide, o que é um tipo diferente de afirmação, e mais difícil de testar.
+
+Do lado do ensino, a camada institucional registra-se sobretudo como obstrução. Em 31 estudos com professores universitários de inglês, deficiências institucionais produziram 68 referências codificadas de frustração de competência contra 51 para os estudantes. O apoio institucional responde por 23 referências de satisfação de competência e 5 de vínculo; [[educational-policy-ai|política]] pouco clara ou ausente é uma das quatro restrições que a revisão nomeia, ao lado de treinamento que parava nas funções da ferramenta e apoio de pares escasso. Uma instituição que não decidiu é vivida como ameaça à competência, e não como permissão retida, o que é o lado do custo da afirmação de que a infraestrutura torna a instituição a parte que decide. As contagens ponderam a atenção na literatura, não os professores ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 Os artigos reunidos aqui também ampliam o que conta como infraestrutura. Dois tratam de inferência para chat e ensino, um trata da secretaria de registro acadêmico e um trata de registros de avaliação. Quando a articulação de cursos, a [[learning-analytics|análise]] de carga de trabalho e o acúmulo de evidências dependem de embeddings e chamadas de modelos, o back office passa a fazer parte da stack tanto quanto o rack de GPUs. O argumento é que infraestrutura é todo lugar onde uma instituição delegou silenciosamente uma decisão a um modelo.
 

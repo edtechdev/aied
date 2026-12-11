@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
 connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-02T02:25:08-05:00"
+updated: "2026-12-10T23:39:22-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -54,6 +54,8 @@ updated: "2026-12-02T02:25:08-05:00"
 - **หลักสูตรที่บูรณาการเอไอซึ่งสร้างจิตสำนึกด้านความยั่งยืน** [[liu-ai-sustainable-engineering-education-2026|Liu และคณะ (2026)]] เสนอกรอบ AI-SEE (ขับเคลื่อนด้วยปัญญาประดิษฐ์ เสริมพลังสีเขียว นำด้วยความรับผิดชอบ บูรณาการกับการปฏิบัติ) ซึ่งบูรณาการเอไอทั่วทั้ง[[curriculum-design|หลักสูตร]]ในฐานะ[[scaffolding|นั่งร้าน]]ทางปัญญาและแหล่งทรัพยากรสำหรับการวิเคราะห์ความยั่งยืนระดับระบบ ในกรณีศึกษาทางวิศวกรรมที่มีนักศึกษา 144 คน กรอบนี้เสริมสร้างจิตสำนึกด้านความยั่งยืนและก่อให้เกิด[[student-engagement|การมีส่วนร่วม]]เชิงพฤติกรรมในระดับส่วนบุคคล วิชาการ วิชาชีพ และสังคม พร้อมการแพร่กระจายทางสังคมที่เลยออกไปนอกห้องเรียน
 - **เอไอในการศึกษาสีเขียวและความยั่งยืน** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] พบว่า[[learning-design|การออกแบบการสอน]]ด้วยความช่วยเหลือของเอไอภายใต้ข้อจำกัดของ Sustainable Development Pedagogyปรับปรุงกระบวนการทำงานของครูและการออกแบบ[[pedagogy|เชิงการสอน]] [[riandi-teacher-ai-green-energy-education-2026|Riandi และคณะ (2026)]] พบว่าการใช้เอไอในทางปฏิบัติของครูในบริบทวิทยาศาสตร์และพลังงานสีเขียว และการมีส่วนร่วมของครูในการพัฒนาสื่อที่สอดคล้องกับ ESD — มากกว่าความรู้เชิงนามธรรมเกี่ยวกับเอไอหรือทัศนคติ — เป็นตัวทำนายความสามารถของครูในการบูรณาการเอไอเข้ากับ[[k-12|การศึกษาพลังงานสีเขียว]]
 - **ความยั่งยืนในฐานะโครงการที่อิงคุณค่า** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami และ Atallah (2026)]] โต้แย้งว่าการมีส่วนร่วมของเอไอต่อการศึกษาที่ยั่งยืนนั้นมีเงื่อนไขและถูกไกล่เกลี่ยโดยธรรมาภิบาล: เอไอสนับสนุนความยั่งยืนก็ต่อเมื่อการนำมาใช้ถูกทำให้อยู่ใต้คุณค่าทางการศึกษาและจุดประสงค์ที่มีมนุษย์เป็นศูนย์กลางอย่างชัดเจน มากกว่าอยู่ใต้การทำให้เป็นการทำให้เป็นเทคโนโลยีและสินค้าโภคภัณฑ์ สิ่งนี้ผูกความยั่งยืนเข้ากับ[[ethics|จริยธรรม]]และ[[critical-pedagogy|pedagogy เชิงวิพากษ์]]
+
+หลักฐานสำหรับเส้นทางเชิงอารมณ์นั้นบางกว่ากรอบที่วางไว้ ในการสาธิตขนาดเล็ก ภาพทิวทัศน์ที่ปนเปื้อนซึ่งเติมด้วยเอไอเชิงสร้างสรรค์กระตุ้นการตอบสนองทางไฟฟ้าของผิวหนังได้ราวสองเท่าของภาพถ่ายจริง ขณะที่ความเห็นอกเห็นใจและความรู้สึกรับผิดชอบดูแลไม่ได้ถูกวัด ([[lim-ai-wearables-environmental-empathy-2024|Lim และคณะ, 2024]])
 
 ## การทำให้เอไอเองยั่งยืน
 

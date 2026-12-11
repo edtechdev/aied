@@ -1,7 +1,7 @@
 ---
 title: "কেস-ভিত্তিক শিখন"
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-11-25T12:23:26-05:00"
+updated: "2026-12-10T20:59:19-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -13,7 +13,7 @@ contributors: [editor]
 connected_concepts: [problem-based-learning, productive-failure, inquiry-based-learning, pedagogical-patterns, simulation, professional-training, legal-education, business-education, medical-education, nursing-education, critical-thinking, ai-literacy, hallucination-risk, human-in-the-loop-ai, assessment, higher-ed]
 connected_articles: [trewren-ai-perioperative-case-based-learning-2026, higashitsuji-chatgpt-case-creation-nursing-2025, wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, scaffolding-critical-engagement-genai-minority-students, ai-standardized-patient-scaffolding-medical-2026, genai-medical-education-transformation-review-2026, hardie-genai-nursing-scoping-review-2026, lorteau-sarro-ai-legal-education-2025, csaszar-ai-management-education-2026, ethics-education-meta-analysis-moral-outcomes-2026]
 translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -54,7 +54,7 @@ ai_assist:
 
 ## কেস কেন কাজ করে
 
-কেস হলো বিমূর্ত জ্ঞান থেকে পরিস্থিতিগত বিচারে একটি সেতু। তারা শিক্ষার্থীদের একটি প্রসঙ্গ দেয় যেখানে ধারণাগুলির পরিণতি রয়েছে, এবং তারা [[prior-knowledge|পূর্ব জ্ঞান]] দৃশ্যমান করে: শিক্ষার্থীদের লক্ষ্য করতে হয় কেসটি কী প্রদান করে, কী অস্পষ্ট রাখে, এবং কোন নীতিগুলি প্রযোজ্য। পেশাদার শিক্ষায়, এটাই মূল বিষয়। [[legal-education|আইন শিক্ষা]] কেস এবং সক্রেটিক সংলাপ ব্যবহার করে শিক্ষার্থীদের কর্তৃত্ব পড়তে, রায়ের পার্থক্য করতে এবং নজির থেকে যুক্তি করতে শেখায়। ব্যবসা শিক্ষা অনিশ্চয়তার অধীনে বিশ্লেষণ অনুশীলন করতে কেস ব্যবহার করে, প্রায়শই এমন একটি সিদ্ধান্ত সহ যার একক সঠিক উত্তর নেই। চিকিৎসা পেশা শিক্ষা ক্লিনিকাল কেস ব্যবহার করে রোগনির্ণয়, ব্যবস্থাপনা এবং যোগাযোগ অনুশীলন করতে বাস্তব রোগীরা ঝুঁকিতে পড়ার আগে।
+কেস হলো বিমূর্ত জ্ঞান থেকে পরিস্থিতিগত বিচারে একটি সেতু। তারা শিক্ষার্থীদের একটি প্রসঙ্গ দেয় যেখানে ধারণাগুলির পরিণতি রয়েছে, এবং তারা [[prior-knowledge|পূর্ব জ্ঞান]] দৃশ্যমান করে: শিক্ষার্থীদের লক্ষ্য করতে হয় কেসটি কী প্রদান করে, কী অস্পষ্ট রাখে, এবং কোন নীতিগুলি প্রযোজ্য। পেশাদার শিক্ষায়, এটাই মূল বিষয়। [[legal-education|আইন শিক্ষা]] কেস এবং সক্রেটিক সংলাপ ব্যবহার করে শিক্ষার্থীদের কর্তৃত্ব পড়তে, রায়ের পার্থক্য করতে এবং নজির থেকে যুক্তি করতে শেখায়। ব্যবসা শিক্ষা অনিশ্চয়তার অধীনে বিশ্লেষণ অনুশীলন করতে কেস ব্যবহার করে, প্রায়শই এমন একটি সিদ্ধান্ত সহ যার একক সঠিক উত্তর নেই। চিকিৎসা [[professions-education|পেশা শিক্ষা]] ক্লিনিকাল কেস ব্যবহার করে রোগনির্ণয়, ব্যবস্থাপনা এবং যোগাযোগ অনুশীলন করতে বাস্তব রোগীরা ঝুঁকিতে পড়ার আগে।
 
 প্রক্রিয়াটি কেবল "বাস্তব-জগতের উদাহরণ" নয়। একটি কেস বাস্তবসম্মত হতে পারে এবং তবুও খুব কম শেখাতে পারে যদি আলোচনা কখনো শিক্ষার্থীদের বৈষম্য করতে, ন্যায্যতা প্রমাণ করতে বা তুলনা করতে না বলে। শক্তিশালী নকশাগুলি ব্যাখ্যার আগে একটি সমস্যা-ক্ষেত্র তৈরি করতে কেস ব্যবহার করে, যা [[productive-failure|উৎপাদনশীল ব্যর্থতার]] সাথে সংযোগ: শিক্ষার্থীরা একটি কেস চেষ্টা করে, তাদের বর্তমান মডেলের সীমার সম্মুখীন হয়, এবং তারপর এমন নির্দেশনা পায় যা সেই ফাঁকটি সম্বোধন করে। বিপরীত কেস এটি আরও তীক্ষ্ণ করে। যখন দুটি কেস এমন একটি বৈশিষ্ট্যে ভিন্ন যা গুরুত্বপূর্ণ, শিক্ষার্থীরা পৃষ্ঠের গল্পের বদলে বৈশিষ্ট্যটি দেখতে পারে। 78 জাতিগত সংখ্যালঘু প্রস্তুতি শিক্ষার্থীর জন্য একটি তিন-সপ্তাহের জেনএআই কোর্সের বিদ্যমান সমীক্ষা বিপরীত কেস সহ [[teacher-role|শিক্ষক]] মডেলিং ব্যবহার করেছে শিক্ষার্থীদের দক্ষ অনুলিপি থেকে সমালোচনামূলক সম্পৃক্ততার দিকে নিয়ে যেতে ([[scaffolding-critical-engagement-genai-minority-students|Wang et al., 2026]])। এটি একটি কেস-তুলনা নকশা, আইন বা ব্যবসায় কেস-ভিত্তিক শিখনের একটি পরীক্ষা নয়, কিন্তু এটি একটি বাস্তব শ্রেণিকক্ষে প্রক্রিয়াটি দেখায়।
 

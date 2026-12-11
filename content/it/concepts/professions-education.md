@@ -1,7 +1,7 @@
 ---
 title: Educazione alle professioni
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T21:21:20-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: medium
 audience: [instructors, administrators, curriculum designers]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Quella struttura determina come arriva l'IA generativa. In una disciplina valuta
 Ogni professione qui certifica un giudizio che non può essere esternalizzato, e ognuna deve ormai dimostrare che quel giudizio è stato esercitato. Tre risposte ricorrono. La prima è avvicinare l'evidenza alla pratica: stazioni OSCE, approvazioni cliniche, revisioni di studio, cure didattiche. La seconda è osservare il candidato piuttosto che l'artefatto, ed è qui che entrano la sorveglianza remota e la vigilanza, che la letteratura infermieristica prezza in termini di sorveglianza e equità. La terza è cambiare ciò che la soglia chiede, seguendo l'argomento sulla [[assessment-validity|validità]] per cui un test del costrutto sbagliato è peggio di un test difficile del costrutto giusto.
 
 Le professioni hanno un vantaggio che le discipline non hanno: un ente esterno che può essere invitato a ridefinire la soglia. Hanno anche il rischio corrispondente, che la soglia si muova più lentamente dello strumento. Lo studio sugli esami legali italiani è il caso più chiaro di una professione che misura la propria soglia contro un modello piuttosto che discuterne.
+
+**In alcune professioni il rapporto è il reperto.** L'educazione alle scienze forensi porta con sé un vincolo probatorio che la maggior parte delle discipline non ha: il resoconto scritto di una ricostruzione è esso stesso il prodotto del lavoro, quindi un documento fluente è un'affermazione sulle prove anziché una bozza ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall e Preece, 2026]]). Gli autori sostengono che questo rende le debolezze dell'IA generativa più acute e i suoi usi più ristretti nei programmi forensi rispetto all'istruzione superiore generale, e che la giustificazione del metodo e il rilevamento dei difetti siano le competenze che sopravvivono a un sistema capace di produrre prosa accettabile. Il lavoro è una rassegna, non una sperimentazione.
 
 ## Implicazioni per i programmi professionali
 

@@ -10,11 +10,11 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/psychology-education"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ Memisahkan keduanya adalah seluruh masalah AI disiplin itu. Apa yang diketahui t
 
 ## Mengapa psikologi mendominasi literatur
 
-Tiga kondisi menjelaskan volumenya. Departemen psikologi mengelola kumpulan partisipan, sehingga merekrut beberapa ratus sarjana untuk mengisi survei nyaris tidak berbiaya. Tradisi scholarship of teaching and learning sudah mapan dalam disiplin ini, yang memberi instruktur jalur menerbitkan karya tingkat mata kuliah, sementara kedokteran dan hukum terutama menerbitkan karya semacam itu lewat akreditasi. Dan konstruk yang dipelajari bidang itu (motivasi, efikasi diri, umpan balik, [[critical-thinking|berpikir kritis]]) adalah konstruk yang sama yang ingin diukur literatur AI, yang menjadikan psikologi tempat alami untuk mengembangkan dan memvalidasi instrumen.
+Tiga kondisi menjelaskan volumenya. Departemen psikologi mengelola kumpulan partisipan, sehingga merekrut beberapa ratus [[undergraduate-education|sarjana]] untuk mengisi survei nyaris tidak berbiaya. Tradisi scholarship of teaching and learning sudah mapan dalam disiplin ini, yang memberi instruktur jalur menerbitkan karya tingkat mata kuliah, sementara kedokteran dan hukum terutama menerbitkan karya semacam itu lewat akreditasi. Dan konstruk yang dipelajari bidang itu (motivasi, efikasi diri, umpan balik, [[critical-thinking|berpikir kritis]]) adalah konstruk yang sama yang ingin diukur literatur AI, yang menjadikan psikologi tempat alami untuk mengembangkan dan memvalidasi instrumen.
 
 Hasilnya adalah literatur di mana disiplin menjadi latar, bukan subjek. Survei atas 991 sarjana di lima universitas, 300 di antaranya jurusan psikologi, memberi tahu Anda bagaimana siswa pada umumnya memakai AI; ia tidak memberi tahu apakah gelar psikologi seharusnya mewajibkan mata kuliah statistika yang melarang alat itu. Kedua pertanyaan layak diajukan, dan yang kedua adalah guna perbedaan itu.
 
@@ -69,6 +69,8 @@ Psikologi klinis adalah tempat AI masuk sebagai pertanyaan profesional, bukan al
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya, dan Brown]] memakai GPT-4o sebagai klien simulasi untuk peserta pelatihan konselor. Sembilan transkrip dan satu fokus grup empat orang adalah bukti tipis, tetapi polanya spesifik: [[simulation|simulator]] menurunkan kecemasan kinerja dan membangun keyakinan, sementara klien terlalu mudah setuju, tidak membawa nuansa emosional, dan tetap netral secara kultural, yang justru menghilangkan resistensi dan dinamika identitas yang memang dilatih dalam pelatihan konseling.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] memodelkan 286 mahasiswa psikologi dan peserta psikoterapi lintas enam domain dan menemukan tiga hingga empat kelas laten di setiap domain. Tidak ada peserta rata-rata: skeptisisme, kecemasan belajar, kecemasan kerja, dan kekhawatiran risiko membentuk profil terpisah, dan profil-profil itu berbeda menurut apakah alatnya adalah pembantu umpan balik atau pemberi rekomendasi perawatan.
+
+Studi klien tersimulasi kedua bergerak dari kecemasan ke asesmen. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez dan González-Martín (2026)]] meminta 21 mahasiswa tahun akhir mewawancarai pasien LLM dan menilai skrining Columbia: kepercayaan diri naik, tetapi 38,1% menempatkan pasien di bawah kategori berisiko tinggi, dan pengodean transkrip memisahkan galat antara pertanyaan yang tidak pernah diajukan dan pengungkapan yang kemudian ditarik kembali.
 
 ## Apa yang diketahui, diyakini, dan dilakukan mahasiswa psikologi
 

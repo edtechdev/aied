@@ -1,7 +1,7 @@
 ---
 title: חינוך לפסיכולוגיה
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:28:34-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,7 +11,7 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
@@ -48,7 +48,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## מדוע הפסיכולוגיה שולטת בספרות
 
-שלושה תנאים מסבירים את הנפח. מחלקות פסיכולוגיה מפעילות מאגרי משתתפים, ולכן גיוס כמה מאות סטודנטי תואר ראשון למילוי סקר עולה כמעט כלום. מדע ההוראה והלמידה מבוסס היטב בדיסציפלינה, מה שמקנה למרצים דרך לפרסם עבודה ברמת קורס שברפואה ובמשפטים עוברת בעיקר דרך תהליכי האשרה. והקונסטרוקטים שהתחום חוקר — מוטיבציה, יעילות עצמית, משוב, [[critical-thinking|חשיבה ביקורתית]] — הם אותם קונסטרוקטים שספרת הבינה המלאכותית רוצה למדוד, מה שהופך את הפסיכולוגיה למקום הטבעי לפתח ולאמת מכשירים.
+שלושה תנאים מסבירים את הנפח. מחלקות פסיכולוגיה מפעילות מאגרי משתתפים, ולכן גיוס כמה מאות [[undergraduate-education|סטודנטי תואר ראשון]] למילוי סקר עולה כמעט כלום. מדע ההוראה והלמידה מבוסס היטב בדיסציפלינה, מה שמקנה למרצים דרך לפרסם עבודה ברמת קורס שברפואה ובמשפטים עוברת בעיקר דרך תהליכי האשרה. והקונסטרוקטים שהתחום חוקר — מוטיבציה, יעילות עצמית, משוב, [[critical-thinking|חשיבה ביקורתית]] — הם אותם קונסטרוקטים שספרת הבינה המלאכותית רוצה למדוד, מה שהופך את הפסיכולוגיה למקום הטבעי לפתח ולאמת מכשירים.
 
 התוצאה היא ספרות שבה הדיסציפלינה היא ההקשר ולא הנושא. סקר של 991 סטודנטי תואר ראשון בחמש אוניברסיטאות, 300 מהם בוגרי פסיכולוגיה, אומר לכם כיצד סטודנטים בכלל משתמשים בבינה המלאכותית; הוא אינו אומר אם תואר בפסיכולוגיה צריך לדרוש קורס סטטיסטיקה שבו הכלי אסור. שתי השאלות שוות לשאול, והשאלה השנייה היא בשבילה ההבדל.
 
@@ -69,6 +69,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya ו-Brown]] השתמשו ב-GPT-4o כמטופל מדומה למתאמני ייעוץ. תשעה תמלילים וקבוצת מיקוד בת ארבעה אנשים הם ראיה דלילה, אך הדפוס ספציפי: ה[[simulation|סימולטור]] הפחית חרדת ביצוע ובנה ביטחון, בעוד המטופל הסכים בקלות רבה מדי, לא נשא עומק רגשי ונשאר ניטרלי תרבותית — והסיר בדיוק את ההתנגדות ודינמיקות הזהות שהכשרת ייעוץ קיימת כדי לתרגל.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] מידלה 286 סטודנטי פסיכולוגיה ומתאמני פסיכותרפיה בשישה תחומים ומצאה שלוש עד ארבע קבוצות לטנטיות בכל אחד מהם. אין מתאמן ממוצע: ספקנות, חרדת למידה, חרדת עבודה ודאגת סיכון יוצרים פרופילים נפרדים, והפרופילים שונים לפי האם הכלי הוא עזר משוב או ממליץ טיפול.
+
+מחקר שני של מטופל מדומה עובר מחרדה להערכה. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez וגונסאלס-מרטין (2026)]] הנחו 21 סטודנטים בשנתם האחרונה לראיין מטופל LLM ולדרג את מסנן קולומביה: הביטחון עלה, אך 38.1% מיקמו את המטופל מתחת לקטגוריית הסיכון הגבוה, וקידוד התמלולים חילק את השגיאות בין שאלות שלא נשאלו לבין גילויים שנמשכו לאחר מכן.
 
 ## מה סטודנטי פסיכולוגיה יודעים, מאמינים ועושים
 

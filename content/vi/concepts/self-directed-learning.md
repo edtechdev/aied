@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: "Học tập tự định hướng (Self-Directed Learning)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: "concepts/self-directed-learning"
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -47,7 +47,8 @@ Nghiên cứu ghi nhận cả hai mặt của quan hệ GenAI–SDL.
 - **Người học muốn một người bạn cùng suy nghĩ, không phải một nhà tiên tri.** Những người học trưởng thành được phỏng vấn muốn AI khơi gợi phản tư và kiểm chứng thay vì cung cấp câu trả lời, và muốn được giữ quyền kiểm soát [[recommender-systems-and-learning-paths|lộ trình học]] thay vì bị áp đặt nó ([[kim-ai-andragogy-2026|Kim và cộng sự (2026)]]).
 - **Ủy thác việc chọn mục tiêu không giống với hỗ trợ việc đó.** Đặt ra mục tiêu là hành vi cốt lõi của người học, và bằng chứng từ các bộ đánh giá cho thấy các mô hình làm việc này theo cách khác. So với 175 người thật, GPT-5, Claude Sonnet 4.5 và Qwen3 32B chọn lại mục tiêu trước đó trong 0.93, 0.93 và 0.94 số lần thử, so với 0.54 ± 0.18 ở người. Độ entropy của mục tiêu là 0.12 đến 0.20 so với 1.67 ± 0.14, và các prompt chuỗi tư duy cùng prompt nhân vật không thu hẹp được khoảng cách. Một hệ thống đề xuất điều nên học tiếp theo tái tạo một cuộc tìm kiếm hẹp hơn so với người học mà nó thay thế ([[llm-goal-selection-self-directed-learning-2026|Molinaro và cộng sự, 2026]]).
 
-- **Việc dùng thiếu suy nghĩ làm xói mòn SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao và Gu (2026)]] cho thấy việc dùng GenAI mà không đánh giá những gì nó trả về gây tổn hại theo hai hướng: nó làm giảm SDL của sinh viên đại học một cách trực tiếp và còn bào mòn [[self-efficacy|tự hiệu quả]] cùng [[motivation|động lực]] (mô hình giải thích 75.3% phương sai của SDL; TUGA β = −0.42). Hiệu ứng tiêu cực lên động lực mạnh hơn ở nam sinh còn lên tự hiệu quả mạnh hơn ở nữ sinh. Điều này nối với rủi ro [[cognitive-offloading|phụ thuộc quá mức]] rộng hơn.
+- **Việc dùng thiếu suy nghĩ làm xói mòn SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao và Gu (2026)]] cho thấy việc dùng GenAI mà không đánh giá những gì nó trả về gây tổn hại theo hai hướng: nó làm giảm SDL của [[undergraduate-education|sinh viên đại học]] một cách trực tiếp và còn bào mòn [[self-efficacy|tự hiệu quả]] cùng [[motivation|động lực]] (mô hình giải thích 75.3% phương sai của SDL; TUGA β = −0.42). Hiệu ứng tiêu cực lên động lực mạnh hơn ở nam sinh còn lên tự hiệu quả mạnh hơn ở nữ sinh. Điều này nối với rủi ro [[cognitive-offloading|phụ thuộc quá mức]] rộng hơn.
+- **Khoảng cách chi phí giữa việc trả lời và việc kiểm chứng được đề xuất là cơ chế đứng sau sự trôi lệch đó.** Wang (2026) lập luận rằng một giao diện làm cho việc thu nhận câu trả lời gần như miễn phí trong khi việc kiểm chứng vẫn đắt đỏ, và gọi sự khác biệt đó là bất đối xứng chi phí tương tác — thời gian, thao tác và nỗ lực chủ quan được so sánh trong cùng một nhiệm vụ ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). Bài báo là một tổng quan tường thuật 31 nguồn không có dữ liệu riêng, và đề xuất ba mệnh đề có thể bác bỏ: chi phí kiểm chứng kỳ vọng cao hơn làm tăng việc tiếp nhận không kiểm chứng, việc tìm nguồn tích hợp trong giao diện cải thiện hiệu suất không có AI về sau, và các quy tắc đánh giá điều tiết lựa chọn đó. Hệ quả là sự xói mòn nằm ở giao diện và các quy tắc chấm điểm, chứ không chỉ ở thiện chí kiểm chứng của người học.
 
 - **Việc dùng không có hướng dẫn ở quy mô dân số.** Trên 4,062 học sinh tại 136 trường trung học Đức, cả việc dùng GenAI để hoàn thành nhiệm vụ lẫn để học tập đều tăng trong một năm học (d = 0.35 và 0.33), chỉ 5% học sinh không bao giờ dùng các công cụ này; thành tích trước đó thấp hơn dự báo mức dùng sau đó nhiều hơn ở cả sáu môn, song không hình thức dùng nào dự báo thành tích về sau ([[scherer-self-directed-genai-use-secondary-2026|Scherer và cộng sự (2026)]]).
 

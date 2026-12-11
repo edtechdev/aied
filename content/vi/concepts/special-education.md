@@ -7,9 +7,9 @@ ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
 connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-11T00:01:07-05:00"
 translation_of: "concepts/special-education"
-source_updated: "2026-11-27T09:55:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 connected_resources: [teacherserver]
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -54,6 +54,7 @@ Giáo dục đặc biệt là một lĩnh vực mà năng lực cá nhân hóa v
 **Nội dung can thiệp do AI tạo ra cần các kiểm soát trước khi tạo, không chỉ việc rà soát.** [[adapted-stories-social-story-intervention-2026|Enkhjargal và cộng sự (2026)]] phát hiện những người thực hành đánh giá công cụ Social Story đồng thiết kế là rất dễ dùng (SUS 86.8) nhưng lại cho rằng hình ảnh của nó mang tính phương Tây chung chung và công cụ theo dõi hành vi của nó không khớp với phán đoán lâm sàng gắn với mục tiêu — những ràng buộc mà họ cho biết sẽ đặt ra trước khi tạo nội dung.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] bắt đầu từ vật liệu thay vì từ hội thoại: một mô hình ngôn ngữ-thị giác đọc ảnh chụp các Shoebox Task — được thiết kế sao cho mục tiêu hiện ra ngay trong các vật thể — và biến chúng thành một kế hoạch mà một robot hình người Nao thực thi hoặc trình diễn, báo cáo độ chính xác của kế hoạch trên sáu nhiệm vụ và không có dữ liệu người học.
+- **Việc giảng dạy chiến lược chuyển giao được sang các đoạn văn do mô hình viết.** Bốn học sinh trung học có khuyết tật chuyển từ khoảng 28 phần trăm lên trên 98 phần trăm ở việc nhận diện chủ đề và trích dẫn bằng chứng sau khi được giảng dạy theo SRSD, và hiệu năng trên các đoạn văn do AI tạo ra ngang với các đoạn văn đã xuất bản ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue và Beach (2026)]]).
 - **Hành vi thách thức là chỗ các [[benchmark|bộ đo chuẩn]] về gia sư dừng lại.** Trong 923 cuộc hội thoại dựa trên ca bệnh rút ra từ tài liệu giáo dục đặc biệt và tâm lý giáo dục, mô hình tốt nhất trong 11 mô hình đáp ứng được một can thiệp đã được ghi nhận trong 55.8% các ca mở và 43.3% các kế hoạch dài hạn ([[tutor-case-bench-challenging-behaviors-2026|Park và cộng sự (2026)]]).
 
 ## Hàm ý cho giảng viên giáo dục đặc biệt
@@ -66,6 +67,10 @@ Giáo dục đặc biệt là một lĩnh vực mà năng lực cá nhân hóa v
 - **Đề phòng sự gạt ra ngoài lề về tri thức luận.** [[genai-minoritized-knowledges-disability|Các góc nhìn phê phán]] cảnh báo rằng dữ liệu huấn luyện lấy phương Tây làm trung tâm có thể gạt ra ngoài lề những tri thức lấy khuyết tật làm trung tâm — hãy kiểm toán nội dung và công cụ AI về công lý tri thức luận song song với [[equity-in-ai-education|công bằng]].
 
 [[randolph-ai-special-education-replication-2026|Randolph và cộng sự (2026)]] lặp lại nghiên cứu về AI với mục tiêu IEP và phát hiện lợi thế trung bình không tồn tại khi dùng mô hình trong-chủ-thể, với mức đồng thuận kém giữa ChatGPT và đánh giá của con người, điều này cảnh báo không nên coi các mục tiêu do AI soạn là tương đương với mục tiêu do con người viết.
+
+**Sự tham gia là điều đầu tiên một tác tử thay đổi, và có thể là điều duy nhất.** Tám học sinh thần kinh đa dạng trong một lớp giáo dục đặc biệt ở Đan Mạch đã dùng một tác tử sinh tạo cho một buổi toán, được ghi lại các sự kiện trong ứng dụng và trả lời một bảng hỏi mười hai mục, không có điều kiện đối chứng và không có đo lường học tập nào ([[gorczyca-khalid-generative-ai-agent-special-needs-2026|Gorczyca và Khalid, 2026]]). Học sinh duy trì được nhiệm vụ lâu hơn và xin giúp đỡ thường xuyên hơn. Ghi chú thiết kế đáng giữ là: với một nhóm không đồng nhất, sự mong manh của tác tử khi mạng hoặc định dạng gặp sự cố là một thuộc tính về khả năng tiếp cận chứ không phải một phiền toái kỹ thuật.
+
+**Dạy AI, đừng chỉ nhận trợ giúp từ nó.** Trong một nghiên cứu nhỏ ngoài lớp học, mười người trẻ trưởng thành có IDD trong một chương trình sau trung học hòa nhập đối xử với một robot chạy bằng LLM như một đối tác có thể dạy được, điều chỉnh chỉ dẫn và dùng các gợi ý từ môi trường khi nó thất bại ([[jin-neurodivergent-teachers-llm-robot-2026|Jin và cộng sự, 2026]]). Hàm ý thiết kế cho các chương trình chuyển tiếp và giáo dục đặc biệt là kiểm thử những vai trò bảo tồn quyền chủ động của người học, đồng thời đo những kết quả mà nghiên cứu chưa thu thập.
 
 ## Những hiểu lầm phổ biến
 

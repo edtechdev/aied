@@ -1,7 +1,7 @@
 ---
 title: "Avaliação somativa"
 created: "2026-08-19T17:30:00-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-10T20:33:00-05:00"
 type: concept
 foundations: [academic-integrity]
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/summative-assessment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -61,10 +61,15 @@ A pesquisa da base de conhecimento documenta como a IA generativa remodelou fund
 
 Um tema-chave na base de conhecimento é que o **formato somativo determina a resistência à IA** — quanto mais uma tarefa exige desempenho ao vivo, presencial e sondado individualmente, mais difícil é para estudantes substituírem a IA por sua própria aprendizagem.
 
+A transmissibilidade é uma propriedade da resposta, não da dificuldade do item. Um item que um modelo responde sozinho é um problema para o estudante que o consulta; um item cuja resposta pode ser postada num canal da turma é um problema para todos os matriculados, porque o que circula é a resposta, e não o modelo, o que transforma o atalho de um estudante num problema de [[academic-integrity|integridade]] para a turma. Wood argumenta que um ou dois participantes postando num [[social-norms-ai-use|servidor de chat]] do curso bastam para definir o teto de uma turma, e que o modelo gratuito já superou seus próprios itens de PHIL 007 com C- a C+ ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
+Uma prova sem consulta remove o assistente da prova, não da preparação. Num curso de imunologia do terceiro ano, uma coorte foi incentivada a trabalhar questões de revisão estruturadas com o Copilot antes de uma prova sem consulta valendo 20% da nota final; as médias da Prova 2 foram 14,31 de 20 sem o incentivo e 14,60 com ele, sem diferença significativa. Como nenhum assistente estava disponível na carteira, a comparação diz respeito à revisão, e não à substituição, e a nota certifica o desempenho sem auxílio naquela prova sem mostrar como a aprendizagem por trás dele foi produzida ([[assessment-validity|validade da avaliação]]) ([[zhang-closed-book-test-preparation-genai-2026|Zhang et al., 2026]]).
+
 Formatos resistentes à IA defendem a nota em vez de repensá-la: provas supervisionadas e orais estabilizam valores e práticas existentes, de modo que a reforma para no histórico escolar, e não no que uma nota representa ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
 - **[[oral-assessment|Provas orais]] e avaliações.** [[fenton-oral-exams-ai-authentic-assessment-2025|Fenton (2025)]] argumenta que a prova oral é um formato somativo de baixa tecnologia e inerentemente resistente à IA: seu diálogo interativo em tempo real testa compreensão, [[critical-thinking|pensamento crítico]] e raciocínio em vez de memorização, impede estudantes de usar IA para gerar e memorizar respostas, e espelha a prática profissional. Os [[socratic-tests-conversational-assessment|testes socráticos]] e as [[code-review-genai-cs1|entrevistas de revisão de código]] estendem isso à avaliação somativa dinâmica, conversacional e baseada em entrevista.
 - **Medidas sem consulta, supervisionadas e sem auxílio.** A [[generative-ai-reduced-study-time-math|evidência]] e os [[stromberg-generative-ai-learning-penalty-secondary-2026|dados de campo em larga escala]] mostram que provas supervisionadas e sem consulta — não lições de casa infladas ou trabalhos para fazer em casa — são o sinal confiável da aprendizagem real quando estudantes usam IA. Frameworks de [[responsible-assessment-ai-era-stanford-2026|avaliação responsável]] incorporam essas medidas sem auxílio dentro de um redesenho movido pela validade. Onde as provas permanecem on-line, a [[remote-proctoring|supervisão remota]] assume esse papel, e as duas revisões do corpus sobre supervisão automatizada de provas encontram preocupações de privacidade e de [[bias-mitigation|justiça]] ao lado de ganhos de detecção ([[automated-online-exam-proctoring-decade-review-2026|Malhotra and Chhabra, 2026]], [[academic-dishonesty-automated-proctoring-ai-2026|Malhotra and Chhabra (2026)]]).
+- O examinador conversacional também já foi testado no papel somativo, e executá-lo não é o mesmo que testá-lo. O mesmo bot fundamentado no curso que conduziu os diálogos de prática realizou um simulado de quinze questões extraído da rubrica com os itens de exame removidos, respondido por apenas seis estudantes depois da prova oficial, sem consequência e remunerado com um vale de 50 euros independentemente do desempenho. As notas atribuídas por humanos nessa sessão se correlacionaram com a prova em ρ = −0,14 — um nulo que seis casos não conseguem distinguir de uma associação moderada em qualquer direção. Isso é viabilidade e concordância de ordenação sem nenhuma consequência, e não uma nota de registro ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al., 2026]]).
 
 - **Pareie uma tarefa vulnerável com um gêmeo confirmador.** [[roe-assessment-twins-2026|Roe, Perkins e Giray (2026)]] mantêm uma tarefa vulnerável à IA generativa por seu valor de aprendizagem, mas a pareiam com uma segunda tarefa que avalia os mesmos desfechos, tornando a nota interdependente por meio de um limiar confirmatório ou de uma ponderação, de modo que o gêmeo certifica o resultado.
 
@@ -83,7 +88,7 @@ A literatura de avaliação da base de conhecimento enfatiza consistentemente qu
 - **A pontuação automatizada precisa de escrutínio psicométrico:** usar LLMs para corrigir provas de alto impacto exige avaliação de confiabilidade, justiça e validade, e não apenas de acurácia.
 - O erro de correção também depende da nota: ao longo de 32 submissões de prova de saúde pública, os LLMs evitaram as extremidades da escala — nenhum E ou F apareceu no modo rápido —, enquanto o melhor modelo acertou exatamente a nota humana em 50,0% e dentro de ±1 nota em 90,6% ([[llm-grading-assistants-public-health-2026|Brevik et al. (2026)]]).
 - **A IA também pode gerar provas:** a geração assistida por IA de provas e tarefas é uma aplicação emergente de design somativo que ela mesma precisa de avaliação de qualidade.
-- **Reconsidere o propósito da nota, não apenas o formato.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais e Galy (2026)]] criticam a nota tradicional, somativa e referenciada a norma por encorajar aprendizagem superficial e fragmentada, dar pouco controle ou transparência aos estudantes, prejudicar a [[motivation|motivação]] intrínseca, alimentar estresse e [[well-being|ansiedade]], e perpetuar iniquidades, ao mesmo tempo que avalia em grande parte memorização em vez de aplicação no mundo real. Eles posicionam a reavaliação, a [[mastery-learning|nota baseada em padrões]] e o *ungrading* como inovações focadas na nota que podem amenizar a prática pesada em avaliação somativa, ao mesmo tempo que reconhecem que elas permanecem marginais na [[business-education|educação em gestão]] por causa de barreiras normativas — nota na curva, sinalização externa (rankings, estágios, acreditação) e mentalidade instrumental dos estudantes — e recomendam experimentação incremental com apoio institucional.
+- **Reconsidere o propósito da nota, não apenas o formato.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais e Galy (2026)]] criticam a nota tradicional, somativa e referenciada a norma por encorajar aprendizagem superficial e fragmentada, dar pouco controle ou transparência aos estudantes, prejudicar a [[motivation|motivação]] intrínseca, alimentar estresse e [[well-being|ansiedade]], e perpetuar iniquidades, ao mesmo tempo que avalia em grande parte memorização em vez de aplicação no mundo real. Eles posicionam a reavaliação, a [[mastery-learning|nota baseada em padrões]] e o *ungrading* como inovações focadas na nota que podem amenizar a prática pesada em avaliação somativa, ao mesmo tempo que reconhecem que elas permanecem marginais na [[business-education|educação em gestão]] por causa de barreiras normativas — nota na curva, sinalização externa (rankings, estágios, acreditação) e mentalidade [[mindset|instrumental]] dos estudantes — e recomendam experimentação incremental com apoio institucional.
 
 ## Ideias equivocadas comuns
 

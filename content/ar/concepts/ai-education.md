@@ -1,7 +1,7 @@
 ---
 title: الذكاء الاصطناعي في التعليم
 created: "2026-09-22T14:35:26-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T21:55:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,7 @@ connected_notebooks:
 تستند تغطية قاعدة المعارف للمفاهيم إلى عدة **صفحات جامعة** تجمع المفاهيم المتصلة في محاور قابلة للتنقّل. وهي نقاط بداية جيدة لاستكشاف المجال:
 
 - **الذكاء الاصطناعي في التعليم**: هذه الصفحة، وهي نظرة عامة على المجال وخريطة لكل ما تغطيه قاعدة المعارف.
-- **[[ai-literacy|الثقافة بالذكاء الاصطناعي]]**: المحور الجامع لفهم الذكاء الاصطناعي واستخدامه وتقويمه تقويمًا نقديًا، ويشمل [[prompt-engineering|هندسة المطالبات]] و[[critical-thinking|التفكير النقدي]] و[[ethics|أخلاقيات الذكاء الاصطناعي]] و[[reducing-ai-misuse|الاستخدام المسؤول]]. وإلى جانبها، تُحدّد [[human-ai-collaboration|التعاون بين الإنسان والذكاء الاصطناعي]] و[[agentic-ai|الذكاء الاصطناعي الوكيلي]] كيف يعمل الناس والذكاء الاصطناعي معًا.
+- **[[ai-literacy|الثقافة بالذكاء الاصطناعي]]**: المحور الجامع لفهم الذكاء الاصطناعي واستخدامه وتقويمه تقويمًا نقديًا، ويشمل [[prompt-engineering|هندسة المطالبات]] و[[critical-thinking|التفكير النقدي]] و[[ethics|أخلاقيات الذكاء الاصطناعي]] و[[reducing-ai-misuse|الاستخدام المسؤول]]. وإلى جانبها، تُحدّد [[human-ai-collaboration|التعاون بين الإنسان والذكاء الاصطناعي]] و[[agentic-ai|الذكاء الاصطناعي الوكيلي]] كيف يعمل الناس والذكاء الاصطناعي معًا. وخيط القوة والمقاومة فيها هو [[critical-ai-literacy|ثقافة الذكاء الاصطناعي النقدية]].
 - **[[pedagogy|أصول التدريس واستراتيجيات التعليم]]**: المحور الجامع لكيفية حدوث التدريس، أي طرائق التدريس والاستراتيجيات التي يعمل الذكاء الاصطناعي داخلها ([[active-learning|التعلّم النشط]]، و[[collaborative-learning|التعلّم التعاوني]]، و[[project-based-learning|التعلّم القائم على المشاريع]]، و[[problem-based-learning|التعلّم القائم على المشكلات]]، و[[experiential-learning|التعلّم بالتجربة]]، و[[game-based-learning|التعلّم القائم على الألعاب]]، و[[worked-examples|أمثلة محلولة]], [[socratic-method|الطريقة السقراطية]]، و[[scaffolding|السقالات التعليمية]]، وغيرها)، بما في ذلك سياق [[online-teaching-and-learning|التعليم والتعلّم عبر الإنترنت]] المتميّز.
 - **[[learning-theories|نظريات التعلّم]]**: المحور الجامع لكيفية حدوث التعلّم، أي الأطر النظرية ([[behaviorism|السلوكية]]، و[[cognitive-psychology|المعرفية]]، و[[constructivist|البنائية]]، و[[sociocultural-learning|الاجتماعية الثقافية]]، والمعرفية، و[[motivation|الدافعية]]) التي تُشكّل تصميم الذكاء الاصطناعي وتقويمه.
 - **[[ai-technologies|التقنيات]]**: المحور الجامع للطبقة التقنية، أي أنظمة الذكاء الاصطناعي ([[llm|النماذج اللغوية الكبيرة]]، و[[generative-ai|الذكاء الاصطناعي التوليدي]]، و[[multimodal|النماذج متعددة الوسائط]]، و[[educational-robotics|الروبوتات]]) والتقنيات ([[rag|التوليد المعزَّز بالاستدعاء]]، و[[prompt-engineering|هندسة المطالبات]]، و[[reinforcement-learning|التعلّم المعزَّز]]، و[[llm-training-and-fine-tuning|تدريب النماذج]]، و[[agentic-ai|التنسيق الوكيلي]]) التي تُشغّل الذكاء الاصطناعي في التعليم. أما أسرة نمذجة المتعلّم، وهي [[knowledge-tracing|تتبّع المعرفة]] و[[cognitive-diagnosis|التشخيص المعرفي]] و[[simulating-students|محاكاة الطلاب]] والأنظمة التي تستهلكها ([[intelligent-tutoring|التدريس الخصوصي الذكي]] و[[adaptive-learning|التعلّم التكيّفي]] و[[personalized-learning|التعلّم المخصّص]])، فهي مجموعة تحت محور [[student-modeling|نمذجة المتعلّم والتعليم التكيّفي]] داخل هذا المحور التقني.
@@ -134,7 +134,9 @@ connected_notebooks:
 
 ## المستويات والسياقات
 
-تلقى الأداة نفسها من الذكاء الاصطناعي أوضاعًا مختلفة جدًا، ويفصل هذا في قاعدة المعارف بين المستوى التعليمي وأصول التدريس حتى لا تنتقل النتائج بينهما انتقالًا خفيًا: [[k-12|المدارس ما قبل الجامعية]]، التي تنقسم الآن إلى [[early-childhood-elementary-ai-education|الطفولة المبكرة]]، و[[primary-education|التعليم الابتدائي]]، و[[secondary-education|التعليم الثانوي]]؛ و[[higher-ed|التعليم العالي]]، الذي ينقسم إلى الدراسة [[undergraduate-education|الجامعية]] و[[graduate-education|الدراسات العليا]]؛ والأوضاع خارج هذه السلالم، وهي [[adult-learning|تعلّم الكبار]]، و[[vocational-education|التعليم والتدريب المهني]]، و[[special-education|التعليم الخاص]]، و[[teacher-education|إعداد المعلّمين]]. ويقارن بينها [[education-levels|مستويات التعليم]]. ومن المفاهيم القريبة من الميادين والتي تقطع المستويات: [[universal-design-for-learning|التصميم الشامل للتعلّم]]، و[[neurodiversity|التنوّع العصبي]]، و[[multilingual-learning|التعلّم متعدد اللغات]]، و[[social-emotional-learning|التعلّم الاجتماعي العاطفي]].
+تلقى الأداة نفسها من الذكاء الاصطناعي أوضاعًا مختلفة جدًا، ويفصل هذا في قاعدة المعارف بين المستوى التعليمي وأصول التدريس حتى لا تنتقل النتائج بينهما انتقالًا خفيًا: [[k-12|المدارس ما قبل الجامعية]]، التي تنقسم الآن إلى [[early-childhood-elementary-ai-education|الطفولة المبكرة]]، و[[primary-education|التعليم الابتدائي]]، و[[secondary-education|التعليم الثانوي]]؛ و[[higher-ed|التعليم العالي]]، الذي ينقسم إلى الدراسة [[undergraduate-education|الجامعية]] و[[graduate-education|الدراسات العليا]]؛ والأوضاع خارج هذه السلالم، وهي [[adult-learning|تعلّم الكبار]]، و[[vocational-education|التعليم والتدريب المهني]]، و[[special-education|التعليم الخاص]]، و[[teacher-education|إعداد المعلّمين]]. ويقارن بينها [[education-levels|مستويات التعليم]].
+
+[[rural-education|التعليم الريفي]] وضعٌ يقطع هذه المستويات عرضًا، بقيود الوصول والتوظيف والمجتمع الخاصة به. ومن المفاهيم القريبة من الميادين والتي تقطع المستويات: [[universal-design-for-learning|التصميم الشامل للتعلّم]]، و[[neurodiversity|التنوّع العصبي]]، و[[multilingual-learning|التعلّم متعدد اللغات]]، و[[social-emotional-learning|التعلّم الاجتماعي العاطفي]].
 
 ## الأداة نفسها، خيارات تصميم متعاكسة
 
@@ -177,7 +179,7 @@ connected_notebooks:
 
 العدالة والوصول والمسؤولية أمور مركزية في الذكاء الاصطناعي في التعليم:
 
-- **الإنصاف والوصول:** [[equity-in-ai-education|الإنصاف]]، و[[differential-effects-across-learner-groups|الآثار التفاضلية بين مجموعات المتعلّمين]] (وهي مسألة من تصدق عليهم نتيجةٌ ما)، و[[digital-divide|الفجوة الرقمية]]، و[[bias-mitigation|تخفيف التحيّز]]، و[[culturally-relevant-pedagogy|أصول التدريس الملائمة ثقافيًا]]، و[[multilingual-learning|التعلّم متعدد اللغات]]، و[[inclusive-learning|التعلّم الشامل]]، و[[accessibility|إمكانية الوصول]]، و[[assistive-technology|التقنيات المساعدة]]، و[[neurodiversity|التنوّع العصبي]]، و[[universal-design-for-learning|التصميم الشامل للتعلّم]]، ودراسات [[global-south|الجنوب العالمي]].
+- **الإنصاف والوصول:** [[equity-in-ai-education|الإنصاف]]، و[[differential-effects-across-learner-groups|الآثار التفاضلية بين مجموعات المتعلّمين]] (وهي مسألة من تصدق عليهم نتيجةٌ ما)، و[[digital-divide|الفجوة الرقمية]]، و[[bias-mitigation|تخفيف التحيّز]]، و[[culturally-relevant-pedagogy|أصول التدريس الملائمة ثقافيًا]]، و[[multilingual-learning|التعلّم متعدد اللغات]]، و[[inclusive-learning|التعلّم الشامل]]، و[[accessibility|إمكانية الوصول]]، و[[assistive-technology|التقنيات المساعدة]]، و[[neurodiversity|التنوّع العصبي]]، و[[universal-design-for-learning|التصميم الشامل للتعلّم]]، ودراسات [[global-south|الجنوب العالمي]]. و[[rural-education|التعليم الريفي]] وضعٌ ذو صلة.
 - **الأخلاقيات والمسؤولية:** [[ethics|أخلاقيات الذكاء الاصطناعي]]، و[[ai-misuse-learning-harm|سوء استخدام الذكاء الاصطناعي والضرر التعليمي]]، و[[legal-issues-and-risks|المسائل والمخاطر القانونية]]، و[[ai-use-disclosure|الإفصاح عن استخدام الذكاء الاصطناعي]]، و[[guardrails|الضوابط]]، و[[privacy|الخصوصية]]، و[[hallucination-risk|خطر الهلوسة]]، و[[ai-sycophancy|التزلّف في الذكاء الاصطناعي]]، و[[trust|الثقة]]، و[[trust-calibration|معايرة الثقة]]، و[[automation-bias|التحيّز الآلي]]، و[[reducing-ai-misuse|تقليل سوء استخدام الذكاء الاصطناعي]]، و[[framing-ai-use-for-students|كيف يُؤطَّر استخدام الذكاء الاصطناعي للطلاب]]، و[[pedagogical-safety|السلامة التربوية]]، و[[sustainability|الاستدامة]]، و[[cognitive-offloading|التفريغ المعرفي]].
 
 وتجمع [[meta-analysis-systematic-review|مراجعة منهجية]] لأدبيات المجال في الأخلاقيات ([[agarwal-ethical-values-norms-aied-2026|Agarwal et al. 2026]]، 25 مقالة) أخلاقيات الذكاء الاصطناعي في التعليم في ستّ قيم أخلاقية رئيسية: عدم التمييز، ورعاية البيانات، والإشراف البشري، والإحسان، وقابلية التفسير، والملاءمة التعليمية؛ وترسم خريطة للمعايير الأخلاقية في مصفوفة تربط صاحب المصلحة بالقيمة. وتجد أن المستخدمين النهائيين سلبيون إلى حدّ كبير في الأدبيات الأخلاقية (فأصوات الطلاب غائبة عمليًا)، وتدعو إلى إدماج الأخلاقيات في تصميم الذكاء الاصطناعي في التعليم وإلى مزيد من التركيز على البُعد التعليمي (التربوي) لأخلاقياته.

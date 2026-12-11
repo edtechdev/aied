@@ -1,9 +1,9 @@
 ---
 title: "طراحی جهانی برای یادگیری (Universal Design for Learning)"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 translation_of: "concepts/universal-design-for-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [learning-design]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 connected_concepts: [inclusive-learning, accessibility, assistive-technology, equity-in-ai-education, special-education, neurodiversity, learning-design, personalized-learning, culturally-relevant-pedagogy, authentic-assessment, student-experience, generative-ai, pedagogy, bias-mitigation, reducing-ai-misuse, k-12]
-connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [seung-basham-cognitive-offloading-swld-2026, authentic-products-authenticated-processes-2026, tactile-statistical-graphs-accessibility, neurodivergent-computing-students, ai-learning-tools-engineering-education-needs, assistive-tech-neurodivergent-higher-ed-review-2026, faculty-accessible-course-design-ai-2026, alenezi-ai-universal-design-learning-kuwait-2026, mcdonald-inclusive-assessment-genai-2026, bubnys-sustainable-ai-reflective-learning-2026, marino-udl-alignment-intellectual-disability-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -44,6 +44,7 @@ UDL بر این بینش استوار است که تنوع یادگیرنده ه
 - **سازوکارهای متعدد درگیری** — «چرایی» یادگیری: راه‌های متنوع برای برانگیختن و پایدار نگه‌داشتن علاقه، پیوند دادن به مرتبط‌بودن، و پشتیبانی از [[self-regulated-learning|خودتنظیمی]].
 - **سازوکارهای متعدد بازنمایی** — «چیستی» یادگیری: ارائهٔ اطلاعات در قالب‌های متنوع (متن، صدا، تصویر، تعاملی) تا همهٔ یادگیرندگان بتوانند آن را ادراک و درک کنند.
 - **سازوکارهای متعدد کنش و بیان** — «چگونگی» یادگیری: عرضهٔ راه‌های متنوع برای آنکه یادگیرندگان آنچه می‌دانند را نشان دهند (نوشتن، گفتن، ساختن، اجرا کردن).
+- **سه سازوکار با یک نرخ محقق نمی‌شوند، و کم‌ترین سازوکار سخت‌ترین برای داوری است.** شش ارزیاب یک برنامهٔ دو‌سالهٔ آموزش عالی برای دانشجویان دارای ناتوانی فکری را در برابر 26 شاخص برگرفته از رهنمودهای UDL نمره دادند. بازنمایی به‌طور میانگین 4.50 از 5 شاخص را کاملاً محقق کرده بود (90.0 درصد)، در برابر 6.50 از 11 برای کنش و بیان (59.1 درصد)، جایی که 19.7 درصد نمره‌ها علامت‌گذاری شد و توافق تصحیح‌شده برای شانس از .78 به .38 افت کرد ([[marino-udl-alignment-intellectual-disability-2026|Marino و همکاران، 2026]]). کم‌ترین شاخص‌ها هدف‌گذاری دانشجومحور، خودپایشی پیشرفت و محو شدن پشتیبانی بودند. این نمره‌ها هم‌ترازی را می‌سنجند نه اثر را، و هر شش ارزیاب از درون برنامه بودند، سه نفرشان هم‌نویسنده.
 
 ### UDL در عصر AI
 

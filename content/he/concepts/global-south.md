@@ -1,7 +1,7 @@
 ---
 title: דרום גלובלי
 created: "2026-10-12T19:35:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T20:01:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, equity-in-ai-education, global-south]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/global-south
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark]
+connected_concepts: [differential-effects-across-learner-groups, equity-in-ai-education, generative-ai, culturally-relevant-pedagogy, ai-literacy, higher-ed, k-12, inclusive-learning, technology-acceptance-model, benchmark, rural-education]
 connected_articles: [genai-assessment-african-higher-education-review-2026, adeniranye-ai-integration-nigerian-higher-education-2026, nguyen-genai-global-south-review-2026, socio-cognitive-genai-adoption-engineering-2026, connected-ai-lesson-planning-vietnam, iks-instruct-dataset-indian-knowledge, nsmq-riddles-science-math-benchmark, genai-minoritized-knowledges-disability, llm-cultural-relevance-k12, genai-integration-constructivist-higher-ed-bangladesh-2026, khlaif-assistive-genai-visually-impaired-2026, culturally-aware-student-stress-chatbot-2026, el-salvador-ai-tutoring-selection-claim-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ai-ethical-awareness-ghana-students-2026, teachers-contextual-ethical-reasoning-ai-2026, gouroubera-genai-benin-2026, ma-ai-medical-education-lmic-2026]
 ---
 
@@ -63,12 +63,14 @@ connected_articles: [genai-assessment-african-higher-education-review-2026, aden
 - **שילוב מוסדי ואי-שוויון מבני:** הניתוח התוכן המשווה של [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] של 45 אוניברסיטאות ניגריות (פדרליות/מדינתיות/פרטיות) מצא ששילוב AI נחזה על ידי גיל המוסד והמיקום הגיאוגרפי — לא סוג הממשל — ושקשרי רשת בינלאומיים ותעשייתיים מחזקים זה את זה (r = 0.74), כך שמוסדות מחוברים היטב מרכיבים יתרון בעוד אחרים נופלים עוד יותר. הוא ממוקם [[digital-divide|אי-שוויון דיגיטלי]] לא רק ברמת הלומד אלא ביכולת המבנית של מוסדות [[higher-ed|ההשכלה הגבוהה]] עצמם.
 - **[[educational-development|פיתוח אקדמי]] כמתווך דיגיטלי תחת אילוץ מבני:** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole (2026)]] ריאיין שנים-עשר מפתחים אקדמיים ומעצבי למידה בשתי מוסדות דרום-אפריקאיות בעיות היסטורית, ומושך קו אנליטי שספרות דרום גלובלי מערבבת לעתים קרובות: **אי-שוויון דיגיטלי** הוא דיסטריבוטיבי וניתן למענה בתורה באמצעות חלוקה מחדש וגישה, בעוד **קולוניאליות אלגוריתמית** היא אפיסטמית ונמשכת גם תחת גישה מלאה מכיוון שהיא נמצאת במה שהמערכות מקודדות ובשל מי הידע שהן ממקמות. השניים משולבים אך דורשים תגובות שונות, והמוסד ממוקם פעמיים — נכלל מחוץ על ידי מחסור תשתיתי, וכאשר נכלל, כפוף על ידי מערכות מיובאות שמקודדות ידעים ונורמות אחרים. רטוריקה מוסדית של AI ("ביצוע יותר מתרגול") הגיעה מקושרת בחולשה למציאות החומרית של ההוראה, כך שמפתחים תרגמו דיוור גלובלי של טרנספורמציה דיגיטלית לפרקטיקה בת-קיימות מוקרשת: בדיקת כלים ו"שבירתם" בכוונה במרחבי עמיתים, עמידה בשיפוט על מיומנות, וספיגת העלות האפקטיבית של תחזוקת מומחיות שהם עוד רכשו.
 - **שוליים אפיסטמיים:** [[genai-minoritized-knowledges-disability|Tali-Otmani]] טוען שנתוני אימון מערביים-מרכזיים שוללים ידעים לא-מערביים וממוקדי מוגבלות — ומחברים חששות דרום גלובלי ל[[equity-in-ai-education|שוויון]] ול[[culturally-relevant-pedagogy|רלוונטיות תרבותית]].
-- **מוגבלות ו[[inclusive-learning|הכלה]] בדרום גלובלי:** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]] — מחקר מקרה [[qualitative-research|איכותני]] של 21 סטודנטים לתואר ראשון עם ליקוי ראייה בשלוש אוניברסיטאות פלסטיניות — מצאו ש-GenAI מגשר על פערים דיגיטליים, גיאוגרפיים וחברתיים-כלכליים עבור [[inclusive-learning|לומדים עם מוגבלות]], ומרחיבים מחקר של [[technology-acceptance-model|קבלת טכנולוגיה]] להקשרי מוגבלות שבהם [[usability-research|שימושיות]], [[accessibility|נגישות]] ושילוביות למחיר מחזקים זה את זה.
+- **מוגבלות ו[[inclusive-learning|הכלה]] בדרום גלובלי:** [[khlaif-assistive-genai-visually-impaired-2026|Khlaif et al. (2026)]] — מחקר מקרה [[qualitative-research|איכותני]] של 21 סטודנטים ל[[undergraduate-education|תואר ראשון]] עם ליקוי ראייה בשלוש אוניברסיטאות פלסטיניות — מצאו ש-GenAI מגשר על פערים דיגיטליים, גיאוגרפיים וחברתיים-כלכליים עבור [[inclusive-learning|לומדים עם מוגבלות]], ומרחיבים מחקר של [[technology-acceptance-model|קבלת טכנולוגיה]] להקשרי מוגבלות שבהם [[usability-research|שימושיות]], [[accessibility|נגישות]] ושילוביות למחיר מחזקים זה את זה.
 - **תכנון לגורמי לחץ מקומיים תחת אילוצי משאבים:** Bashir and Afzal (2026) בונים את [[culturally-aware-student-stress-chatbot-2026|Sukoon]] כתגובה עיצובית של דרום גלובלי לחוסר-התאמה מתועד — [[conversational-ai|צ'אטבוטים]] של בריאות נפש שאומנו ברובם על מערכי נתונים מערביים ואנגלופוניים ברובם, בעוד סטודנטים פקיסטנים עומדים בפני גורמי לחץ אקדמיים, כלכליים, משפחתיים ויחסיים בו-זמנית ולעתים קרובות אינם יכולים להעלות קשיים רגשיים עם [[parents-and-families|הורים]], [[teacher-role|מורים]] או עמיתים בגלל סטיגמה. האילוצים המעשיים של המחברים הם מלמדים כמו המודל שלהם: [[llm|מודלי שפה גדולים]] עם גישה חופשית ו[[open-source|קוד פתוח]] דרך API מתארח לדרישות משאב נמוכות, פריסת Flask קלת-משקל לאוניברסיטאות אזוריות, "כלים זמינים אך לעתים קרובות יקרים" רשום כמחסום, וגישה לא שווה למודלים בתשלום מסומנת כסיכון תלות כללי. הם גם מציינים שהמסוון אומן על מערך נתונים זמין לציבור שלא ייצג סטודנטים פקיסטנים, ומתחייבים לנתוני DASS-21 שנאספו מקומית לפני שילוף מסקנות אוכלוסייה.
 - **ראיות הערכה דקות וספציפיות-כלי מהשכלה גבוהה אפריקאית:** [[genai-assessment-african-higher-education-review-2026|סקירה שיטתית PRISMA 2020]] של מחקר אמפירי שפורסם בין 2023 ל-2025 איתרה רק עשרה מחקרים, מרוכזים בניגריה ובדרום אפריקה והובלו כמעט בלעדית על ChatGPT, כך שהנודע על תכנון מחדש של הערכה לבינה מלאכותית יוצרת בהשכלה גבוהה אפריקאית נשען על מחקרים מדגם-קטן, מוסד-יחיד ו[[self-report-measures|מדווח-עצמית]] במקום על [[learning-gains|רווחי למידה]] שנמדדו — מחברי הסקירה ממסגרים את ההמלצות שלהם ככיוונים ולא כאפקטים יושבים.
 - **שוויון הוא הממד הפחות נחקר באזור.** [[meta-analysis-systematic-review|סקירת היקף]] PRISMA-ScR של 75 מחקרי דרום גלובלי (2022–2025) מצאה שהשוויון הוא הפחות נחקר מחמשת התחומים שלה למרות מרכזיותו לחינוך כוללני, ודיווחה על פער בין העמדות האתיות המוצהרות של הסטודנטים להתנהגותם ([[nguyen-genai-global-south-review-2026|Nguyen & Perkins, 2026]]).
 
 - **בסיס הראיות של החינוך הרפואי מרוכז בשתי מדינות.** סקירת היקף של בינה מלאכותית בחינוך רפואי במדינות הכנסה נמוכה ובינונית סיננה 8,136 רשומות ל-33 מחקרים, שרק ארבעה מהם ממדינות הכנסה נמוכה, כאשר סין והודו תרמו את המספר הגדול ביותר ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). המחברים מסמנים את [[research-methods-aied|עיצוב החיפוש]] האנגלי-בלבד שלהם כגורם סביר לחוסר האיזון, ונמנעים מלדרג מדינות לפי אימוץ בינה מלאכותית לאומי משום שסביבות מדיניות והשקעה ציבורית לא הוערכו באופן עקבי.
+
+- **כפריות בין אזורים:** [[rural-education|חינוך כפרי]] מכסה את אילוצי הגישה, כוח האדם והכיתה הרב-שכבתית החוזרים בבתי ספר כפריים בדרום הגלובלי ובצפון הגלובלי, במקום להתייחס לכפריות כמילה נרדפת לאף אחד מהם.
 
 ## השלכות
 

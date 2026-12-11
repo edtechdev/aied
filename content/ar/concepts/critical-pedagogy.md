@@ -8,8 +8,8 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
-updated: "2026-11-29T12:46:38-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
+updated: "2026-12-08T05:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
@@ -58,8 +58,8 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 - **من الامتثال إلى ازدهار الإنسان.** تعيد مراجعة اشتراكية-إنسانية تأطير ثقافة الذكاء الاصطناعي بوصفها تحوّلًا لا امتثالًا، مسمّيةً "AIgemony" — الذكاء الاصطناعي وهو يعزّز اختلالات سلطة الشركات — و"العمل الشبحي" لعمل الوسم البشري غير المرئي، وداعيةً "نمط الكينونة" للاندماج النشط على "نمط الحيازة" للتملّك ([[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose (2026)]]).
 - **الذكاء الاصطناعي النسوي والمتمركز حول العدالة.** يعطي نهج نسوي للذكاء الاصطناعي العدالة الأولوية على الربح، ويسأل أسئلة نقدية عن طبيعة المعرفة وملكيتها، و[[differential-effects-across-learner-groups|عمّن ينتفع بالذكاء الاصطناعي]]، وعمّن يُساءل حين تفشل الأنظمة. ويدعو إلى ثقافة ذكاء اصطناعي نقدية مؤطَّرة في [[pedagogy|بيداغوجيا]] نسوية.([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]])
-- **مقاومة الذكاء الاصطناعي بوصفها ممارسة ثقافة نقدية.** قد تشمل ثقافة الذكاء الاصطناعي النقدية (CAIL) "مقاومة الذكاء الاصطناعي" — موقفًا يرفض الحتمية والتقنوية (techsolutionism) للخطاب المهيمن، وينمّي بدلها [[agency|فاعلية المتعلّم]] جماعيةً عبر بيداغوجيا حوارية و[[collaborative-learning|تعاونية]] تتصوّر مستقبلات بديلة.([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
-- **التأليف [[multimodal|الذكاء الاصطناعي متعدد الوسائط]] المتعدد الوسائط ([[writing-education|composition]]) بوصفه بيداغوجيا لثقافة ذكاء اصطناعي نقدية.** يوثّق [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] وحدةً صفّية ألّف فيها 22 طالبًا في الصف الحادي عشر إعلانات خدمة عامة مرئية عن مسائل [[ethics|الأخلاقيات]] في الذكاء الاصطناعي من اختيارهم، مترجمين المراقبة و[[privacy|الموافقة على البيانات]] والاتهام الخوارزمي إلى أفلام من 90 ثانية إلى 3 دقائق مبنية من الصوت والصورة والنص وأجسادهم ذاتها. ومؤطَّرًا بثقافة ما بعد الإنسان النقدية، يُظهر العمل الموقف السياسي في الممارسة: فعبر الأفلام السبعة جميعها نشأ الضرر من مسؤولية إنسانية-آلية متشابكة لا من أداة شريرة، وأغلق الطلاب مع ذلك على [[agency|فاعلية المتعلّم]] — "الحل في متناولنا" — حتى خالف مشاركٌ واحد بأن الشباب "يفتقدون تمامًا إلى أي نوع من المصداقية." ويحجّ المؤلفون بأن التأليف الإبداعي [[collaborative-learning|التعاوني]] هو نفسه شكل من ثقافة الذكاء الاصطناعي النقدية، وأن سلالم ثقافة الذكاء الاصطناعي وأطر الكفاءات القائمة، التي تفترض أداءً قابلًا للقياس فرديًا، تستبعده منهجيًا.
+- **مقاومة الذكاء الاصطناعي بوصفها ممارسة ثقافة نقدية.** قد تشمل ثقافة الذكاء الاصطناعي النقدية (CAIL) "مقاومة الذكاء الاصطناعي" — موقفًا يرفض الحتمية والتقنوية للخطاب المهيمن، وينمّي بدلها [[agency|فاعلية المتعلّم]] جماعيةً عبر بيداغوجيا حوارية و[[collaborative-learning|تعاونية]] تتصوّر مستقبلات بديلة.([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
+- **التأليف [[multimodal|متعدد الوسائط]] في [[writing-education|تعليم الكتابة]] بوصفه بيداغوجيا لثقافة ذكاء اصطناعي نقدية.** يوثّق [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] وحدةً صفّية ألّف فيها 22 طالبًا في الصف الحادي عشر إعلانات خدمة عامة مرئية عن مسائل [[ethics|الأخلاقيات]] في الذكاء الاصطناعي من اختيارهم، مترجمين المراقبة و[[privacy|الموافقة على البيانات]] والاتهام الخوارزمي إلى أفلام من 90 ثانية إلى 3 دقائق مبنية من الصوت والصورة والنص وأجسادهم ذاتها. ومؤطَّرًا بثقافة ما بعد الإنسان النقدية، يُظهر العمل الموقف السياسي في الممارسة: فعبر الأفلام السبعة جميعها نشأ الضرر من مسؤولية إنسانية-آلية متشابكة لا من أداة شريرة، وأغلق الطلاب مع ذلك على [[agency|فاعلية المتعلّم]] — "الحل في متناولنا" — حتى خالف مشاركٌ واحد بأن الشباب "يفتقدون تمامًا إلى أي نوع من المصداقية." ويحجّ المؤلفون بأن التأليف الإبداعي [[collaborative-learning|التعاوني]] هو نفسه شكل من ثقافة الذكاء الاصطناعي النقدية، وأن سلالم ثقافة الذكاء الاصطناعي وأطر الكفاءات القائمة، التي تفترض أداءً قابلًا للقياس فرديًا، تستبعده منهجيًا.
 - **إعادة توزيع السلطة المعرفية.** يؤسّس تعلُّم الذكاء الاصطناعي المجتمعي [[student-engagement|اندماج]] المتعلّمين بأنطولوجياتهم الحيّة والمجتمعية، متحديًا وضع أنظمة الذكاء الاصطناعي مصادرَ معرفة موثوقة.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) وهذا ينطوي على [[llm-training-and-fine-tuning|ضبطًا دقيقًا]] معرفيًا، وإعادة توزيع للسلطة، وتمييزًا [[situated-learning|موضوعًا]].
 
 - **الاندماج النقدي هو الاستثناء لا القاعدة.** فعبر 42 حلقة صفّية في دراسة رومانية للمرحلة الإعدادية الدنيا، كانت 15 منها (35.71%) معتمدة على الذكاء الاصطناعي و16 منها (38.10%) معزَّزة به، ولم تبقَ سوى 11 (26.19%) نقدية إزاءه — وهو ما يحفّز نموذج [[voicu-ai-interpretive-cognition-ssh-2026|Voicu's (2026)]] النمائي-النقدي من ست نقاط تحقق للاستقلال التأويلي.
@@ -100,6 +100,8 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 **للمحقّقين**
 
 - أبلغ عن توزيع أنماط الانخراط في الصفوف لا عن متوسط الاستخدام فحسب، لأن المتوسط يخفي ما إذا كانت أي ممارسة نقدية موجودة.
+
+تُطبّق الثقافة النقدية بالذكاء الاصطناعي هذا الموقف البيداغوجي على أنظمة الذكاء الاصطناعي تحديدًا؛ انظر [[critical-ai-literacy|الثقافة النقدية بالذكاء الاصطناعي]] لممارسات الصف والأدلة عليها.
 
 ## المفاهيم الخاطئة الشائعة
 

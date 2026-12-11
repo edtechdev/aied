@@ -8,7 +8,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -25,8 +25,8 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
-updated: "2026-11-29T13:55:17-05:00"
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
+updated: "2026-12-10T22:55:14-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -56,8 +56,9 @@ updated: "2026-11-29T13:55:17-05:00"
 ## Как исследование юзабилити представлено в литературе
 
 - **Оценка инструментов обучения на основе ИИ.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] и [[anvil-ai-educational-animations|образовательные анимации]] оцениваются на юзабилити и UX.
-- **Взаимодействие человека с роботом и [[conversational-ai|разговорным ИИ]].** [[icub-humanoid-storytelling-llm-hri-2025|Исследование гуманоида-рассказчика]] — явное исследование юзабилити взаимодействия на базе [[llm|большие языковые модели]]; [[conversational-ai-agents-umbrella-review-2026|зонтичный обзор разговорных ИИ-агентов]] выявляет юзабилити и качество взаимодействия как сквозную тему.
+- **Взаимодействие человека с роботом и [[conversational-ai|разговорным ИИ]].** [[icub-humanoid-storytelling-llm-hri-2025|Исследование гуманоида-рассказчика]] — явное исследование юзабилити взаимодействия на базе [[llm|LLM]]; [[conversational-ai-agents-umbrella-review-2026|зонтичный обзор разговорных ИИ-агентов]] выявляет юзабилити и качество взаимодействия как сквозную тему.
 - **Проектирование и доработка.** Выводы о юзабилити питают итеративное проектирование (см. [[design-thinking|Дизайн-мышление]] и [[learning-design|дизайн обучения]]), улучшая инструменты до или наряду с тестированием эффективности.
+- **Атрибуты юзабилити как диагноз проектной неудачи.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] перенаправляет пять атрибутов Нильсена — обучаемость, эффективность, запоминаемость, ошибки и удовлетворённость — на образовательных ИИ-агентов. Её аргумент в том, что провал по любому из них — это провал обучения, встроенный в артефакт, а не неправильное использование его студентом. Типология концептуальна и не предлагает измерителей.
 - **Один инструмент в разных контекстах и потолок, который его ограничивает.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] удерживали предметную область, задание и инструмент постоянными, варьируя образовательный уровень, так что оценки 893 ответов обратной связи и 237 отчётов, данные 144 студентами, сравнивают контексты, а не дисциплины, — и лишь воспринимаемая точность различалась по уровням. Исследование также называет предел этого вида пользовательской оценки: от 72,2 до 86,4 процентов студентов в среднем давали не менее 4 из 5, и авторы утверждают, что их незначимые различия не устанавливают эквивалентности, потому что заранее не был задан допустимый интервал.
 - **Дизайн оценщиков, представленный как часть вывода.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] предложили 25 экспертам, согласованным по предметной области, оценивать 92 регенерированные лекции по [[rubrics|рубрике]], закреплённой на «качестве стандартной лекции [[online-teaching-and-learning|MOOC]]», назначая каждое видео одному рецензенту (k = 1), чтобы распределить группу по большей части корпуса вместо сбора повторных оценок. Компромисс моделируется, а не скрывается: модель со случайным перехватом приписывает около 35 процентов остаточной дисперсии рецензенту (ICC = 0,35), а интервалы кластеризуются по рецензентам — именно так группа экспертов может сообщать «87 процентов на уровне планки или выше» с честным диапазоном.
 

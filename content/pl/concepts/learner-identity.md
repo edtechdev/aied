@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T22:01:34-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,7 @@ To odrębny warunek autorstwa, a nie tylko zagrożenie dla autorstwa: gdy samoks
 ## Tożsamość w badaniach zgromadzonych w bazie wiedzy
 
 - **Tożsamość twórcza:** **[[t2i-competence-paradox-2026|paradoks kompetencji T2I]]** ujmuje, jak łatwość użycia może podkopywać tożsamość opartą na rzemiośle u studentów sztuki i designu.
+- **Tożsamość naukowa jest dziedzinowa — a samo narzędzie może być rozpoznającym.** Przegląd systematyczny 19 badań empirycznych nad chatbotami SI w [[science-education|edukacji przyrodniczej]] wykazał, że większość projektów celowała w zainteresowanie uczniów nauką, podczas gdy udoskonalony model tożsamości naukowej w tej dziedzinie dodaje epistemiczny afekt dyscyplinowy, kompetencję w praktykach naukowych oraz rozpoznanie jako „osoba od nauki" przez rówieśników i chatboty. Żadne z omówionych badań nie trenowało chatbota, by rozpoznawał uczniów w ten sposób, choć to rozpoznanie jest składnikiem, który czyni narzędzie uczestnikiem formowania tożsamości, a nie tylko źródłem treści ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Odczuwane autorstwo może się rozjeżdżać z faktyczną oryginalnością.** Studenci designu budujący strony internetowe z SI wysoko ocenili swoje autorstwo (67/100, satysfakcja 6.4/7, postrzegana jakość 6.1/7), ale te oceny nie śledziły niczego mierzalnego: ich projekty były bardziej jednorodne niż bez SI, a odczuwane autorstwo korelowało z mierzoną oryginalnością na poziomie r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux i wsp., 2026]]).
 - **Tożsamość zawodowa:** wiele badań traktuje wpływ SI na **tożsamość zawodową** — na przykład **[[lodge-adaptive-capabilities-genai-future-2026|Lodge i wsp. (2026)]]** argumentują, że absolwenci potrzebują *zdolności adaptacyjnych* ([[ai-literacy|kompetencje w zakresie SI]], [[distributed-cognition|poznanie rozproszone]], [[metacognition|metapoznanie]]) właśnie po to, by utrzymać żywotną tożsamość zawodową w przyszłości zintegrowanej z SI, zamiast być definiowanym przez swoje narzędzia lub przez nie wykluczanym. Osądy dotyczące generatywnej SI mogą dzielić się według kontekstu czasowego, nie tylko autorstwa: rozmówcy uznawali korzystanie z SI za niewłaściwe w uczeniu się, lecz za prawomocne lub oczekiwane w przyszłej pracy zawodowej — „Jako student muszę się uczyć, jako profesjonalista muszę produkować" ([[sun-governing-genai-policy-cross-national-2026|Sun i wsp. (2026)]]).
 - **Tożsamość postludzka i hybrydowa:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teoretyzują **postludzkiego uczącego się**, którego poznanie jest naprawdę hybrydowe i rozproszone między systemami [[biology-education|biologicznymi]] i sztucznymi — co przeformułowuje samo formowanie tożsamości w erze poznawczej SI.

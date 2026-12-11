@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya Saikolojia"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -12,9 +12,9 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,7 @@ Kutenganisha hizi mbili ni tatizo lote la AI la taaluma hii. Kinachojulikana kuh
 
 ## Kwa nini saikolojia inatawala fasihi
 
-Masharti matatu yanaeleza kiasi hicho. Idara za saikolojia zinaendesha hifadhi za washiriki, kwa hivyo kuajiri mamia ya wanafunzi wa shahada ya kwanza kujaza hojaji hakugharimu karibu chochote. Taaluma ya kufundisha na kujifunza imeimarika katika taaluma, jambo linalowapa wakufunzi njia ya kuchapisha kazi ya ngazi ya kozi ambayo tiba na sheria hupitisha hasa kupitia uidhinishaji. Na dhana ambazo taaluma inasoma — motisha, kujiamini kwa uwezo, maoni, [[critical-thinking|ufikiri makini]] — ni dhana zilezile ambazo fasihi ya AI inataka kupima, jambo linalofanya saikolojia kuwa mahali pa asili pa kukuza na kuthibitisha vipimo.
+Masharti matatu yanaeleza kiasi hicho. Idara za saikolojia zinaendesha hifadhi za washiriki, kwa hivyo kuajiri mamia ya [[undergraduate-education|wanafunzi wa shahada ya kwanza]] kujaza hojaji hakugharimu karibu chochote. Taaluma ya kufundisha na kujifunza imeimarika katika taaluma, jambo linalowapa wakufunzi njia ya kuchapisha kazi ya ngazi ya kozi ambayo tiba na sheria hupitisha hasa kupitia uidhinishaji. Na dhana ambazo taaluma inasoma — motisha, kujiamini kwa uwezo, maoni, [[critical-thinking|ufikiri makini]] — ni dhana zilezile ambazo fasihi ya AI inataka kupima, jambo linalofanya saikolojia kuwa mahali pa asili pa kukuza na kuthibitisha vipimo.
 
 Matokeo ni fasihi ambapo taaluma ni mazingira badala ya somo. Hojaji ya wanafunzi 991 wa shahada ya kwanza katika vyuo vikuu vitano, 300 kati yao wakiwa wanafunzi wa saikolojia, inakuambia jinsi wanafunzi kwa ujumla wanavyotumia AI; haikuambii kama shahada ya saikolojia inapaswa kuhitaji kozi ya takwimu ambayo zana imepigwa marufuku. Maswali yote mawili yanafaa kuulizwa, na la pili ndilo tofauti hiyo inalenga.
 
@@ -65,6 +65,8 @@ Saikolojia ya kliniki ni pale AI inapoingia kama swali la kitaalamu badala ya ms
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya na Brown]] walitumia GPT-4o kama mteja aliyeigwa kwa wafunzwa wa ushauri nasaha. Nakala tisa na kikundi cha majadiliano cha watu wanne ni ushahidi hafifu, lakini muundo ni mahususi: [[simulation|kiigaji]] kilipunguza wasiwasi wa utendaji na kujenga kujiamini, wakati mteja alikubali kwa urahisi mno, hakuwa na tofauti za kihisia na alibaki bila utamaduni — akiondoa hasa upinzani na mienendo ya utambulisho ambayo mafunzo ya ushauri nasaha yapo kuyafanyia mazoezi.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] alichanganua kwa modeli wanafunzi 286 wa saikolojia na wafunzwa wa saikoterapia katika nyanja sita na akagundua tabaka fiche tatu hadi nne katika kila moja. Hakuna mfunzwa wa wastani: shaka, wasiwasi wa kujifunza, wasiwasi wa ajira na wasiwasi wa hatari huunda wasifu tofauti, na wasifu hutofautiana kwa kama zana ni msaada wa maoni au mpendekeza matibabu.
+
+Utafiti wa pili wa mteja aliyeigwa unahama kutoka wasiwasi hadi tathmini. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez na González-Martín (2026)]] waliwafanya wanafunzi 21 wa mwaka wa mwisho kumhoji mgonjwa wa LLM na kupima kipimo cha Columbia: kujiamini kulipanda, lakini 38.1% walimweka mgonjwa chini ya kundi la hatari kubwa, na uandishi wa nakala uligawanya makosa kati ya maswali ambayo hayakuulizwa kamwe na ufichuzi uliofutwa baadaye.
 
 ## Wanafunzi wa saikolojia wanajua, wanaamini na wanafanya nini
 

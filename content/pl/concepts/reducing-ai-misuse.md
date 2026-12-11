@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T22:32:17-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Koncepcja opiera się na dowodach, że niewłaściwe korzystanie z SI aktywnie szkodzi trwałemu uczeniu się - luka między wynikami a uczeniem się udokumentowana w [[ai-misuse-learning-harm|niewłaściwym korzystaniu z SI i szkodzie w uczeniu się]] - nawet gdy jednocześnie zawyża doraźne wyniki. Interwencje celują więc w mechanizmy tej szkody: kopiowanie odpowiedzi, [[cognitive-offloading|odciążanie poznawcze]], erozję motywacji i wypieranie uczenia się. Nie wykluczają się wzajemnie; solidne podejście łączy strukturalną podłogę z edukacyjnym budowaniem zdolności.
 
-Mechanizm, przez który powstaje nadużycie, ma teraz zmierzony łańcuch. [[guo-overreliance-genai-feedback-2026|Guo i Dong (2026)]] przebadali 600 studentów i stwierdzili, że postrzegane obciążenie poznawcze przewidywało odciążanie poznawcze z β = 0,844 w grupie o niskim monitorowaniu i β = 0,840 w grupie o wysokim. Odciążanie przewidywało następnie nadmierne poleganie na informacji zwrotnej SI z β = 0,396 i 0,506, przy efektach pośrednich 0,335 [0,069, 0,611] i 0,426 [0,149, 0,648]. Obciążenie przewidywało też nadmierne poleganie bezpośrednio (β = 0,560 i 0,419), więc odciążanie jest częściowym mediatorem, a antecedentem, w który może uderzyć dźwignia strukturalna, jest samo obciążenie.
+Mechanizm, przez który powstaje nadużycie, ma teraz zmierzony łańcuch. [[guo-overreliance-genai-feedback-2026|Guo i Dong (2026)]] przebadali 600 [[undergraduate-education|studentów]] i stwierdzili, że postrzegane obciążenie poznawcze przewidywało odciążanie poznawcze z β = 0,844 w grupie o niskim monitorowaniu i β = 0,840 w grupie o wysokim. Odciążanie przewidywało następnie nadmierne poleganie na informacji zwrotnej SI z β = 0,396 i 0,506, przy efektach pośrednich 0,335 [0,069, 0,611] i 0,426 [0,149, 0,648]. Obciążenie przewidywało też nadmierne poleganie bezpośrednio (β = 0,560 i 0,419), więc odciążanie jest częściowym mediatorem, a antecedentem, w który może uderzyć dźwignia strukturalna, jest samo obciążenie.
 
 ## Dlaczego dźwignie strukturalne znaczą najwięcej
 

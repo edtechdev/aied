@@ -1,12 +1,13 @@
 ---
 title: Ситуативное обучение
 created: "2026-10-13T21:10:00-04:00"
+updated: "2026-12-10T22:17:53-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -19,7 +20,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 
 ---
 
@@ -48,10 +49,11 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 
 - **Возможности и препятствия.** PRISMA-[[meta-analysis-systematic-review|systematic review]] 60 статей (три десятилетия) обнаруживает, что ИИ может усилить ситуативное обучение — через адаптивные системы, подобранные под развивающиеся потребности учащихся, интеллектуальный тьюторинг, помещённый в аутентичные сценарии, автоматизацию административных задач и управляемое данными поддержку преподавателей, — тогда как основными препятствиями являются одностороннее пассивное обучение традиционной школы, чрезмерный акцент на заранее заданных исходах и ограниченные контекстуальные знания преподавателей. Человеческое руководство остаётся существенным для этического заземления.([[vargas-situated-learning-ai-review-2024|Vargas et al., 2024]])
 - **ИИ как катализатор, связывающий образование с реальностью.** ИИ может действовать как *катализатор* ситуативного обучения, связывая образование с реальностью и аутентичными контекстами и делая возможным обучение, заземлённое в реальных сценариях.([[vargas-ai-catalyst-situated-learning-2026|Vargas et al., 2026]])
-- **Медиационные артефакты в аутентичном исследовании.** В [[science-education|изучении науки]] инструменты ИИ (виртуальные лаборатории, моделирования, интеллектуальный тьюторинг) функционируют как «медиационные артефакты», которые расширяют ситуативное обучение, делая возможными цифровые сообщества практики и переход границ между школьным, реальным и междисциплинарным контекстами — превращая учащихся из «учащихся знанию» в «научных практиков».([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **Медиационные артефакты в аутентичном исследовании.** В [[science-education|изучении науки]] инструменты ИИ ([[virtual-labs|виртуальные лаборатории]], моделирования, интеллектуальный тьюторинг) функционируют как «медиационные артефакты», которые расширяют ситуативное обучение, делая возможными цифровые сообщества практики и переход границ между школьным, реальным и междисциплинарным контекстами — превращая учащихся из «учащихся знанию» в «научных практиков».([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **Устройства ситуативного [[curriculum-design|curriculum]].** [[ai-literacy|AI literacy]] может развиваться через *Эпизоды ситуативного обучения* — активные инструменты [[teacher-role|teaching]] (предвосхищай, производи, рефлексируй), которые строят компетентности в области ИИ через реальное [[problem-solving|решение задач]], а не через абстрактную инструкцию.([[panciroli-ai-literacy-episodes-situated-learning|Panciroli et al., 2023]])
 - **Ситуативное оценивание в [[design-based-research|design-based]] обучении.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] обосновали своё исследование в теории ситуативного обучения и итеративной [[pedagogy|педагогике]], оценивая 80 студенческих плакатов дизайна в ролях преподавателя, рецензента-сокурсника и гранторецензента. [[prompt-engineering|промптинг]] с учётом роли производил качественно различную оценочную обратную связь — преподаватели — поощряющую и ориентированную на процесс, сокурсники — поддерживающую и разговорную, гранторецензенты — формальную и ориентированную на исходы, — различия, которые были эпистемическими, а не просто стилистическими, выдвигая на первый план различные аспекты практики дизайна. Это показывает, как ситуативное, специфичное для роли оценивание может эмулироваться [[llm|LLM]], когда он оснащён семантически точной [[rubrics|рубрикой]], и как оценивание в основанном на дизайне обучении возникает из аутентичной задачи и её ролей, а не отделяется от них.
 - **Ситуативная этика ИИ.** Этическое рассуждение об ИИ само по себе лучше всего трактовать как *ситуативное* — заземлённое в культурно-историческом и экологическом контексте, а не в абстрактных принципах.([[raffaghelli-situated-ai-ethics-2026|Raffaghelli et al., 2026]])
+- **Профессиональное суждение ведёт себя как ситуативный акт, а не устойчивая черта.** Sun (2026) предложил 487 учителям K-12 оценить четыре виньетки преподавания с GenAI на профессиональную уместность, а затем на намерение действовать, получив 1 948 парных наблюдений. В этой выборке 453 учителя (93,0 процента) изменили своё суждение хотя бы один раз, при дисперсии 0,693 между учителями и 0,628 внутри них ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). Общая ориентация на подотчётность не предсказала суждение на уровне случая (b = −0,033), тогда как профессиональная добросовестность предсказала (b = 0,289), что поддерживает обучение преподавательскому суждению через случаи, а не через диспозиции.
 
 Ситуативное обучение тесно связано с [[embodied-learning|воплощённым обучением]] (оба подчёркивают заземление познания в контексте и действии), [[distributed-cognition|распределённым познанием]] (обучение, распределённое между людьми, инструментами и контекстами), [[experiential-learning|экспериенциальным обучением]] и теорией [[constructivist|конструктивизма]]. В образовании с ИИ оно заземляет критику деконтекстуализированного, развоплощённого обучения: дизайн ИИ, который удерживает учащихся заякоренными в аутентичной практике, сохраняет ситуативность, которую требует долговременное обучение.
 

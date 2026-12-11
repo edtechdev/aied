@@ -1,7 +1,7 @@
 ---
 title: AIED’de Araştırma Yöntemleri
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-10T23:55:09-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-11-30T13:51:58-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -71,7 +71,7 @@ Bir **etkililik çalışması**, bir müdahalenin amaçlanan öğrenme etkisini 
 - **Güçlü yanları:** en güçlü nedensel çıkarım; net sonuç ölçümü; etki büyüklüğü tahmini ve etkililik iddialarını destekler.
 - **Sınırlılıkları:** pahalı ve yavaş; yapay koşullar ekolojik geçerliliği azaltabilir; hızla değişen YZ araçları uzun deneyleri çabuk eskitir; küçük örneklemler çoğu zaman anlamlı etkilerin tespitini güçsüz bırakır; potansiyel olarak yararlı araçların esirgenmesine ilişkin [[ethics|etik]] kısıtlar.
 - **Örnekler:** [[access-not-enough-ai-tutoring-2026|Robinson (2026)]], [[genai-can-harm-teaching-rct-2026|Sungu et al. (2026)]], [[adaptive-pretesting-retention|Akgun and Toker (2026)]], [[agent-voice-accents-k12-group-learning|Ravi (2026)]], [[ai-use-critical-thinking-medical-students-2026|Arshad (2026)]].
-- **Önkayıt yalnızca deneylere değil, ikincil analizlere de uygulanır.** [[crediting-assisted-work-inflates-mastery-2026|Srivastava (2026)]], ipuçlu satırları nasıl puanladıkları bakımından yalnızca farklılaşan dört [[knowledge-tracing|bilgi i̇zleme]] güncelleme kuralını özdeş ASSISTments kayıtları (12.716 öğrenci, 985.813 puanlanmış olay) üzerinde çalıştırdı; doğrulayıcı yarıyı, kaydın URL’sini içeren bir dosya oluşana kadar mühürlü tuttu ve dört önkayıtlı tahminin tamamının tuttuğunu bildirdi. Herhangi bir tamamlamayı ödüllendirmek, sonraki yardımsız performansı bir beceri-zorluk sabitinin hemen üzerinde tahmin etti (birleşik AUC 0,604 karşısında 0,595), buna karşılık katı bir kurala göre %72,8 olana karşılık öğrenci–beceri çiftlerinin %93,9’unu öğrenildi olarak bildirdi. Bir kayıt birkaç sonucu desteklediğinde, analizi önceden sabitlemek karşılaştırmayı güvenilir kılan şeydir.
+- **Önkayıt yalnızca deneylere değil, ikincil analizlere de uygulanır.** [[crediting-assisted-work-inflates-mastery-2026|Srivastava (2026)]], ipuçlu satırları nasıl puanladıkları bakımından yalnızca farklılaşan dört [[knowledge-tracing|bilgi izleme]] güncelleme kuralını özdeş ASSISTments kayıtları (12.716 öğrenci, 985.813 puanlanmış olay) üzerinde çalıştırdı; doğrulayıcı yarıyı, kaydın URL’sini içeren bir dosya oluşana kadar mühürlü tuttu ve dört önkayıtlı tahminin tamamının tuttuğunu bildirdi. Herhangi bir tamamlamayı ödüllendirmek, sonraki yardımsız performansı bir beceri-zorluk sabitinin hemen üzerinde tahmin etti (birleşik AUC 0,604 karşısında 0,595), buna karşılık katı bir kurala göre %72,8 olana karşılık öğrenci–beceri çiftlerinin %93,9’unu öğrenildi olarak bildirdi. Bir kayıt birkaç sonucu desteklediğinde, analizi önceden sabitlemek karşılaştırmayı güvenilir kılan şeydir.
 - **YZ dışlamasını açıkça tanımlayın.** YZ’sız bir son test, yalnızca kısıtlama belgelendiğinde ve uyum denetlendiğinde doğrulanmış bir dışlama olarak sayılır; gözetimli veya kâğıt temelli bir test tek başına bu nitelikte değildir ([[wei-assisted-performance-unaided-retention-2026|Wei (2026)]]).
 
 ### Anket ve yapısal eşitlik modelleme çalışmaları
@@ -105,7 +105,7 @@ Karma yöntemli çalışmalar nicel ve nitel akımları birleştirir — çoğu 
 
 ### Tasarıma dayalı araştırma (DBR)
 
-DBR, bir eğitim müdahalesini özgün bağlamlarda yinelemeli olarak tasarlar, uygular ve inceltir; kuram, tasarım ve gerçek dünya uygulaması arasında döner. Bilgi tabanında YZ öğrenme ortamlarının ve [[pedagogy|pedagojik]] modellerin geliştirilmesinde öne çıkar. Tam DBR döngüsü, örnekler ve güçlü/sınırlı yanları için ayrı [[design-based-research|tasarım temelli araştırma]] kavram sayfasına bakınız. Kanonik bir AIEd örneği, YZ Destekli [[collaborative-learning|İşbirlikçi Öğrenme]] modeli çalışmasıdır ([[ai-assisted-collaborative-learning-model-dbr|Putra ve ark.]]); dört aşamalı bir DBR döngüsü — ihtiyaç analizi, model tasarımı, sekiz haftalık sınıf uygulaması ve model inceliği — yürütmüş ve dört aşamalı bir öğrenme döngüsü üzerinde yinelemiştir (problemin belirlenmesi → YZ destekli işbirlikçi soruşturma → işbirlikçi [[problem-solving|problem çözme]] → yansıtma ve sunum). Diğer örnekler, [[ai-literacy|YZ okuryazarlığı]] [[teacher-education|öğretmen eğitimi]] ([[genai-literacy-training-teacher-education-dbr-2026|Le, 2026]]) ve [[critical-thinking|eleştirel düşünce]] için [[generative-ai|GenAI]] [[scaffolding|i̇skeleleme]] ([[critical-thinking-genai-scaffolding|Vendrell and Johnston, 2026]]) geliştirir.
+DBR, bir eğitim müdahalesini özgün bağlamlarda yinelemeli olarak tasarlar, uygular ve inceltir; kuram, tasarım ve gerçek dünya uygulaması arasında döner. Bilgi tabanında YZ öğrenme ortamlarının ve [[pedagogy|pedagojik]] modellerin geliştirilmesinde öne çıkar. Tam DBR döngüsü, örnekler ve güçlü/sınırlı yanları için ayrı [[design-based-research|tasarım temelli araştırma]] kavram sayfasına bakınız. Kanonik bir AIEd örneği, YZ Destekli [[collaborative-learning|İşbirlikçi Öğrenme]] modeli çalışmasıdır ([[ai-assisted-collaborative-learning-model-dbr|Putra ve ark.]]); dört aşamalı bir DBR döngüsü — ihtiyaç analizi, model tasarımı, sekiz haftalık sınıf uygulaması ve model inceliği — yürütmüş ve dört aşamalı bir öğrenme döngüsü üzerinde yinelemiştir (problemin belirlenmesi → YZ destekli işbirlikçi soruşturma → işbirlikçi [[problem-solving|problem çözme]] → yansıtma ve sunum). Diğer örnekler, [[ai-literacy|YZ okuryazarlığı]] [[teacher-education|öğretmen eğitimi]] ([[genai-literacy-training-teacher-education-dbr-2026|Le, 2026]]) ve [[critical-thinking|eleştirel düşünce]] için [[generative-ai|GenAI]] [[scaffolding|iskeleleme]] ([[critical-thinking-genai-scaffolding|Vendrell and Johnston, 2026]]) geliştirir.
 
 - **Güçlü yanları:** yüksek ekolojik geçerlilik ve pratik alaka; hem kullanılabilir ürünler hem kuram üretir; gerçek sınıfların ve evrimleşen YZ araçlarının karmaşıklığına duyarlıdır; bir model geliştirmek ve özgün uygulama kanıtına dayanarak inceltmek için uygundur.
 - **Sınırlılıkları:** zayıf iç geçerlilik (az/hiç denetim grubu yok); bulgular bağlama bağlı ve genelleştirilmesi zordur; uzun zaman çizelgeleri; tasarımın hangi unsurunun bir sonuca yol açtığını yalıtmak zordur — DBR uygulanabilirlik ve iyileşme gösterir, ancak öğrenme kazanımlarını belirli bir mekanizmaya atfedemez.
@@ -119,9 +119,7 @@ DBR, [[rct|deneylerin]] nedensel denetimini ekolojik özgünlük ve yinelemeli i
 
 - **Güçlü yanları:** büyük, parçalanmış bir literatürün verimli sentezi; meta-analiz birleşik etki tahminleri üretir ve moderatörleri tespit eder; kanıta dayalı uygulama ve boşlukların belirlenmesi için zorunludur.
 - **Sınırlılıkları:** dâhil edilen çalışmaların niteliğine bağlıdır (çöp girerse çöp çıkar); yayın yanlılığı; heterojen yöntemler ve sonuç ölçüleri sentezi zorlaştırır; YZ değişim hızı göz önüne alındığında hızla yaşlanır.
-
 - Google Scholar’ın alaka sıralamaları dinamiktir, bu nedenle onu içeren bir PRISMA araması yalnızca sorgudan tam olarak tekrarlanamaz ([[ai-mathematics-education-prisma-review-2026|Omirzakova ve Tileubay (2026)]]).
-
 - **Meta-araştırma uyarısı (2026):** AIED sentez tabanının eleştirileri, erken dönem meta-analizlerinin çoğunun kavram tutarsızlığı, çözümlenmemiş heterojenlik, etki büyüklükleri arasındaki ele alınmamış bağımlılık ve geçersiz yayın yanlılığı değerlendirmesiyle baltalandığını göstermektedir — manşet YZ etki büyüklüklerini şişirir (bkz. [[bartos-ai-learning-meta-meta-analysis-2026|Bartoš (2026)]], [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] ve [[weidlich-chatgpt-effect-search-cause-2025|Weidlich (2025)]]). Birleşik AIED etki büyüklüklerini üst sınır olarak ele alın.
 - **Örnekler:** [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[genai-higher-education-systematic-review-2026|Rathnayake (2026)]], [[chatgpt-critical-creative-thinking-review|Li (2026)]], [[zerkouk-comprehensive-review-its-2025|Zerkouk (2025)]], [[agentic-ai-education-scoping-review|Wang (2026)]].
 
@@ -129,7 +127,7 @@ Eğitimde YZ’de sistematik inceleme ve meta-analizin daha eksiksiz ele alımı
 
 ### Hesaplamalı ve kıyaslama değerlendirmesi
 
-Hesaplamalı değerlendirme, insan öğrenenleri incelemek yerine [[ai-technologies|YZ sistemlerini]] doğrudan değerlendirir — kıyaslamalara, zemin gerçeği etiketlerine veya insan yargılarına karşı. Bu, [[benchmark|kıyaslamaları]], [[llm|büyük dil modelleri]]-hakem yaklaşımlarını içerir. Bu, [[ai-ed-evaluation|aIEd değerlendirmesi]]’e (aşağıdaki ayrıma bakınız) en yakın yöntemdir.
+Hesaplamalı değerlendirme, insan öğrenenleri incelemek yerine [[ai-technologies|YZ sistemlerini]] doğrudan değerlendirir — kıyaslamalara, zemin gerçeği etiketlerine veya insan yargılarına karşı. Bu, [[benchmark|kıyaslamaları]], [[llm|büyük dil modelleri]]-hakem yaklaşımlarını içerir. Bu, [[ai-ed-evaluation|AIEd değerlendirmesi]]’e (aşağıdaki ayrıma bakınız) en yakın yöntemdir.
 
 - **Güçlü yanları:** hızlı, ölçeklenebilir, tekrarlanabilir; modellerin ve sistem sürümlerinin birebir karşılaştırmasını olanaklı kılar; sistem geliştirme ve kalite güvencesi için zorunludur.
 - **Sınırlılıkları:** öğrenmeyi değil, sistem çıktısını ölçer — yüksek kıyaslama doğruluğu eğitim etkililiğini gerektirmez; zemin gerçeği ve rubrik niteliğinin kendisi çelişkilidir; insanların algıladığı pedagojik niteliği gözden kaçırabilir. [[rismanchian-ai-education-four-decades-aixed-2026|Rismanchian ve Doroudi]], LLM’lerin doğal dil esnekliğinin salt teknik ölçütleri yetersiz kıldığını, öğrenmeyle ilgili niteliği yargılamak için daha önce yalnızca insan özneleri için ayrılmış [[simulating-students|simüle edilmiş öğrenciler]], YZ-[[teacher-role|öğretmen]] testleri ve davranış bilimi analizleri gibi insana ilham alan değerlendirme yaklaşımlarını gerektirdiğini savunur ve LLM’leri temkinli biçimde incelemenin insan öğrenmesine ilişkin içgörü üretebileceğini belirtir.
@@ -183,8 +181,6 @@ Aynı ölçüde önemli olan, herhangi bir tek çalışmayı, AIED araştırmas�
 - **[[qualitative-research|Nitel araştırma]]** anlamı ve deneyimi yorumlar — görüşmeler, odak grupları, tematik analiz, temel kuram, fenomenografi, söylem analizi, gözlem/etnografi, vaka çalışmaları. Derinlik, mekanizma ve kuram inşası sağlar (bkz. [[theory-development-aied|Eğitimde yapay zekada teori geliştirme]]), ancak sınırlı genellenebilirlik ve zayıf nedensel destek sunar.
 - **Deneysel ve yarı-deneysel tasarımlar** (bkz. [[rct]]), rastgele atama veya eşleştirilmiş karşılaştırma yoluyla nedensel etkileri tahmin eder — maliyet, hız ve ekolojik geçerlilik pahasına, iç geçerlilik için altın standart.
 
-[[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]], bu dördünden ayrı duran bir bibliyometrik damar ekler: bir alanın kavramsal gelişimini izlemek için 407 kaydı eş-sözcük ve eş-yazarlık ağı üzerinden haritalar. Yazar, bunun üzerine kurduğu SWOT okumasının bağımsız bir analitik teknik değil yorumlayıcı bir araç olduğunu açıkça belirtir; bu, bu gelenekte sentez ile analiz arasındaki sınırı işaret eder.
-
 ### Ölçüm ve karma yöntem bağlantıları
 
 Nicel çalışma, incelenen kavramlar için güvenilir, geçerli enstrümanlara bağlıdır: [[educational-measurement|Eğitimde ölçme]]. Nitel çalışma, bu enstrümanların gözden kaçırabileceği mekanizmaları ve anlamları ortaya çıkarır. **Deneysel** çalışma, bir müdahalenin enstrümanların ölçtüğü sonuçlara *neden olup olmadığını* tahmin eder. Üçü tamamlayıcı katmanlardır: enstrümanlar kavramları nicelleştirir, deneyler nedenselliği ortaya koyar ve nitel çalışma sayıların ardındaki *nasıl ve neden*i açıklar.
@@ -204,6 +200,10 @@ Ayrı bir yöntemsel akım olan [[usability-research|kullanılabilirlik ve HCI a
 - **Kullanılabilirlik/HCI:** faydalar — benimseme engellerini belirler, uygulanabilir tasarım kılavuzu sunar, hızlı ve ucuz. Sınırlılıklar — öğrenme etkilerini ortaya koymaz, küçük örneklemler, özbildirim memnuniyeti yanıltıcı olabilir.
 
 Pratikte, eğitimde YZ araştırması nadiren tek bir geleneğe temiz biçimde düşer. En güçlü kanıt üçgenleştirir: bir hesaplamalı veya kullanılabilirlik değerlendirmesi sistemin işlediğini, bir deney öğrenmeye neden olduğunu, nicel enstrümanlar kavramları ölçtüğünü ve nitel çalışma mekanizmaları ve anlamları ortaya çıkardığını gösterir — birlikte bir aracın öğrenmeye yardım edip etmediğini ve *nasıl ve neden* yardım ettiğini yanıtlar.
+
+[[bulut-technology-supported-formative-assessment-2026|Bulut (2026)]], bu dördünden ayrı duran bir bibliyometrik damar ekler: bir alanın kavramsal gelişimini izlemek için 407 kaydı eş-sözcük ve eş-yazarlık ağı üzerinden haritalar. Yazar, bunun üzerine kurduğu SWOT okumasının bağımsız bir analitik teknik değil yorumlayıcı bir araç olduğunu açıkça belirtir; bu, bu gelenekte sentez ile analiz arasındaki sınırı işaret eder.
+
+Konu modellemesi, bu bibliyometrik akımı bütün korpusa genişletir ve bir zaman ekseni ekler. 2016–2025 arasında yayımlanan 5.821 özet üzerine uydurulan on konulu bir LDA, her özeti en yüksek olasılıklı konusuna atar ve değişimi bu tek statik uyumun yıl yıl paylarından okur. Tasarım, verinin taşımadığı sınırları taşır. Bir konunun payının düşmesi, azalan etkinlik kadar yeniden sınıflandırmayı da kaydeder; çünkü bir özet küçük sözcük dağarcığı farklarıyla komşu etiketler arasında yer değiştirir ve on etiket yazar tarafından modelden okunmuştur; ikinci bir kodlayıcı ve bildirilmiş bir tutarlılık değeri yoktur. Bir [[meta-analysis-systematic-review|sistematik derlemenin]] aksine, hiçbir şey özetleri taramaz veya değerlendirmez ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 - **“Bir istatistik hesaplandığında güvenilir olur.”** Kıyaslama önce kontrolü sınar. Altı adlandırılmış istatistik kümesi dışındaki her sonda ve her karar, etki yerleştirilmiş ve yerleştirilmemiş benzetilmiş notlandırıcılarla çalıştırıldı ve kontrolü yerleştirilmiş etkiyi bulmayan bir ölçü, sonuç olarak değil ölçülmemiş olarak raporlandı. Raporları kendi markdown ve kodlarından üretilir, böylece basılan her sayı geldiği dosyaya ve alana bağlanır ve derlemede yeniden hesaplanır. [[porcaro-ai-grading-benchmark-2026|Bir karar, herhangi bir gerçek sonuç okunmadan önce sınanabilecek bir tasarım kararıdır]].
 

@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills, context-aideatext]
 title: Método Socrático
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [ai-education, critical-thinking]
 pedagogy: [metacognition, scaffolding]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,8 @@ A abordagem socrática encarna diretamente o princípio do [[llm-training-and-fi
 
 O desenho de dicas tem uma forma documentada em um domínio que esta página, de resto, não cobre. Em uma tarefa de revisão em segunda língua com 58 estudantes universitários nos níveis A1–B1 do CEFR, o desenho dava pistas guiadas e exigia que quem aprende inferisse a correção em vez de recebê-la ([[lukesova-clue-before-correction-2026|Lukešová e Jennings, 2026]]). Carga cognitiva reduzida e percursos de revisão personalizados foram relatados principalmente para quem já possuía conhecimento prévio suficiente para agir sobre uma pista, e a profundidade do feedback variou com quão bem o estudante formulava o pedido. Reter a correção, portanto, tem um piso de proficiência, que é o problema de calibragem em uma forma que um estudo consegue medir.
 
+A camada dialógica pode ser restringida a citar evidências em vez de afirmar: quando o ETQ-AI convida professores a argumentar com um item de concepção equivocada, a discordância é a resposta pretendida, e sustentar o argumento é o que conta ([[etq-ai-conversational-teacher-training-2026|Miranda e Calvani, 2026]]).
+
 ## Evidência de eficácia
 
 Um chatbot socrático personalizado implantado em um curso introdutório de mecânica com grandes matrículas (150 calouros de [[stem-education|STEM]]) produziu ganhos de raciocínio mensuráveis:
@@ -99,7 +101,7 @@ No treinamento de entrevista [[medical-education|clínica]], o [[ai-standardized
 
 A fidelidade não é garantida pela configuração: um facilitador ISLE configurado para o propósito restaurou a ordem testar-antes-de-prever que os estudantes haviam invertido, mas quando pressionado a "apenas nos dizer" qual lata pesava mais, produziu valores de massa que ninguém havia medido, atravessando do questionamento para a fabricação de dados ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] mapearam um fluxo de trabalho socrático com IA generativa em oito etapas em um curso de graduação e constataram que 22 de 45 reflexões continham linguagem metacognitiva explícita, enquanto as avaliações das etapas foram altas; nenhum resultado de aprendizagem foi medido.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] mapearam um fluxo de trabalho socrático com IA generativa em oito etapas em um curso de [[undergraduate-education|graduação]] e constataram que 22 de 45 reflexões continham linguagem metacognitiva explícita, enquanto as avaliações das etapas foram altas; nenhum resultado de aprendizagem foi medido.
 
 ## Pesquisa na base de conhecimento
 

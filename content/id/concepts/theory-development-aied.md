@@ -8,9 +8,9 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,7 @@ Sekelompok artikel yang terus tumbuh secara eksplisit menciptakan teori baru unt
 Posisi sintetis menambahkan tawaran saingan yang memang menyatakan proposisi: ia menamai *promosi sintetis* dan *penangguhan kepengarangan* — diri yang berbicara padat namun tanpa pengarang — dan memprediksi interaksi crossover di mana kepengarangan dan koherensi yang dinilai dari sebuah narasi keputusan hidup bergerak ke arah berlawanan ([[synthetic-position-self-authorship-2026|Du et al. (2026)]]).
 - **Agentivisme.** [[yan-agentivism-learning-theory-ai-2026|Yan dan Gašević (2026)]] mengusulkan Agentivisme sebagai teori belajar rentang menengah untuk [[human-ai-collaboration|interaksi manusia-AI]], mendefinisikan belajar sebagai pertumbuhan kapasitas manusia yang bertahan alih-alih penyelesaian tugas yang berhasil dengan AI, dan menetapkan empat mekanisme: agensi yang didelegasikan, pemantauan dan verifikasi epistemik, internalisasi rekonstruktif, dan transfer di bawah dukungan yang berkurang. Yang membedakannya dari tawaran lain di halaman ini adalah dapat-difalsifikasi: ia menyatakan enam proposisi, termasuk bahwa belajar lebih kuat ketika AI mempertahankan tanggung jawab siswa untuk membingkai masalah, menetapkan kriteria, dan memberi justifikasi daripada ketika AI memasok jawaban, dan bahwa mewajibkan verifikasi seharusnya memperbaiki performa tertunda sementara delegasi berulang dengan gesekan rendah tanpa rekonstruksi seharusnya melemahkan kalibrasi siswa atas kompetensinya sendiri.
 
-Berteori di sisi guru kini membuat komitmen keterujian yang sama: Model Kapabilitas–Keputusan menempatkan kapabilitas [[tpack|AI-TPACK]] di hulu sikap dan kendali perilaku yang dipersepsikan serta menamai empat kondisi penyangkalan — kegagalan mediasi, keruntuhan diskriminan, kenihilan moderasi, dan redundansi konteks — meskipun model itu belum teruji ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+Berteori di sisi guru kini membuat komitmen keterujian yang sama: Model Kapabilitas–Keputusan menempatkan kapabilitas [[tpack|AI-TPACK]] di hulu sikap dan [[theory-of-planned-behavior|kendali perilaku yang dipersepsikan]] serta menamai empat kondisi penyangkalan — kegagalan mediasi, keruntuhan diskriminan, kenihilan moderasi, dan redundansi konteks — meskipun model itu belum teruji ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Ko-agensi epistemik.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Belajar dengan Mesin]] membangun "menuju teori ko-agensi epistemik," model berlandaskan teori tentang bagaimana siswa dan sistem GenAI bersama-sama menghasilkan pengetahuan dan pemahaman.
 - **Siklus kemitraan kognitif.** [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] mengusulkan Siklus Kemitraan Kognitif, model rekursif enam fase — Pertanyaan Manusia, Ekspansi AI, Refleksi Manusia, Integrasi, Revisi, dan Pertanyaan Baru — yang menempatkan pembelajaran pada perubahan posisi kognitif siswa alih-alih pada kecanggihan prompt, dan menamai empat mode kegagalan ketika rekursi yang sama menggantikan atau mendistorsikan pemikiran.
@@ -96,6 +96,8 @@ Kontribusi kerangka lebih lanjut adalah [[rismanchian-ai-education-four-decades-
 ## Masalah penggunaan teori dalam AIEd
 
 Berteori di bidang ini tidak merata. [[limitations-in-aied-research|Keterbatasan dalam penelitian AIEd]] mendokumentasikan bahwa studi AIEd sering menggunakan teori secara lemah atau tidak kritis — kelemahan metodologis yang berulang bersama celah reproduktibilitas dan pengukuran. Tinjauan menemukan banyak makalah AIEd menerapkan teori secara dangkal atau tidak sama sekali (misalnya, [[llm-critical-thinking-teamwork-review|tinjauan literatur]] yang mencatat sedikit studi yang mendasarkan intervensinya pada teori belajar). Ini menjadikan *pengembangan* teori — dan *penggunaan* teori — sebagai persoalan kualitas sekaligus keluaran ilmiah, yang terkait dengan [[research-methods-aied|metode penelitian]] dan [[ai-ed-evaluation|evaluasi AI dalam pendidikan]].
+
+Pengembangan kerangka memiliki tahap sebelum falsifikasi: apakah orang-orang yang akan menerapkan sebuah taksonomi membaca kategorinya dengan cara yang sama. Tiga staf akademik di satu institusi kejuruan dan tersier Selandia Baru menilai delapan klasifikasi AI-Teacher Teaching Tasks Spectrum dan menghasilkan Fleiss' kappa 0.73, dibaca sebagai substansial dan ditawarkan sebagai langkah pertama dalam agenda [[ai-ed-evaluation|evaluasi kerangka]] yang iteratif. Pemeriksaan itu memiliki batas atas — panel menyetujui tangga prosedural, menolak menilai tangga aplikasi bersama dan evaluatif, dan terbelah soal kerja kreatif dan inspirasional — sehingga keterbacaan bagi tiga pembaca terbentuk sementara alokasi sentral kerangka itu tetap belum teruji ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh dkk., 2025]]).
 
 ## Hubungan dengan filsafat AI dalam pendidikan
 

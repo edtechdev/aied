@@ -8,7 +8,7 @@ connected_faqs: [ai-guidance-children-under-13]
 level: [k 12, preschool]
 confidence: high
 translation_of: concepts/early-childhood-elementary-ai-education
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T09:40:58-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ connected_concepts: [developmental-psychology, k-12, ai-literacy, computational-
 connected_articles: [early-childhood-ai-holistic-competencies-review-2026, preservice-early-childhood-genai-magnetism-2026, clara-developmental-appropriateness-children-stories-2026, preschool-teachers-ai-behavioral-intention-2026, ai-play-framework-early-childhood-2026, ai-toys-child-development-2026, tsingidou-ct-robotics-kindergarten-2026, ai-powered-personalized-learning-elementary-fractions-2026, elementary-writing-genai-systematic-review-2026, awareness-technological-isomorphism, icub-humanoid-storytelling-llm-hri-2025, human-ai-complementarity-social-emotional-learning-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, demir-akar-ai-media-literacy-children-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, vahedian-children-attitudes-ai-chatbot-2026, creative-project-approach-ai-early-childhood-2025, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-rated-classroom-observation-scores-2026, ai-literacy-ecec-curricula-four-country-2026, li-zhou-ai-tools-primary-english-scoping-review-2026, early-childhood-teacher-digital-media-literacy-bibliometric-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026]
 contributors: [editor]
 created: "2026-12-01T19:35:16-05:00"
-updated: "2026-12-01T19:35:16-05:00"
+updated: "2026-12-10T00:00:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -87,6 +87,8 @@ updated: "2026-12-01T19:35:16-05:00"
 การเปรียบเทียบสี่ประเทศทำให้ช่องว่างของหลักสูตรชัดขึ้น: แนวปฏิบัติระดับชาติด้านการศึกษาปฐมวัยของญี่ปุ่น เกาหลีใต้ และจีนไม่มีข้ออ้างอิงถึงการรู้เท่าทันเอไออย่างชัดเจน (แผนปฏิบัติการระดับเมืองของเซี่ยงไฮ้เป็นข้อยกเว้นเดียว โดยไม่ระบุลำดับความก้าวหน้าการเรียนรู้) ขณะที่ออสเตรเลียแสดงความสอดคล้องเพียงบางส่วนและไม่สม่ำเสมอ — แข็งแรงที่สุดในการมีปฏิสัมพันธ์กับตัวแทนเอไอ ขาดหายในการเข้าใจความสัมพันธ์มนุษย์–เอไอ — ทำให้การรู้เท่าทันเอไอตกเป็นหน้าที่ของบ้าน ([[ai-literacy-ecec-curricula-four-country-2026|Cohrssen และคณะ (2026)]])
 
 หน้าต่างภาพถ่ายสมองหน้าต่างแรกในคำถามนี้มาพร้อมข้อควรระวัง: เด็กอายุ 6–7 ขวบที่สนทนาพูดกับ ChatGPT ห้านาทีในเครื่อง MRI แสดงการเชื่อมต่อภายในเครือข่ายที่อ่อนกว่าผู้ใหญ่ในเครือข่าย frontoparietal control, salience และ dorsal attention ที่คะแนนความคิดสร้างสรรค์เท่ากัน และขาดการเชื่อมโยงระหว่างความคิดสร้างสรรค์กับการเชื่อมต่อที่ผู้ใหญ่แสดงออก เพราะหน้าที่บริหารจัดการเหล่านั้นยังไม่เจริญเต็มที่ในชั้นประถมปีที่หนึ่ง ผู้เขียนจึงอ่านผลลัพธ์นี้ว่าเกี่ยวข้องกับการถกเถียงเรื่องอายุขั้นต่ำ — พร้อมชี้จุดบกพร่องเชิงกรอบความคิดและการไม่มีกลุ่มควบคุมที่ไม่ใช้ ChatGPT เป็นขีดจำกัดของสิ่งที่ผลนี้สรุปได้ ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus และคณะ (2026)]])
+
+**ในบริบทการศึกษาปฐมวัย เอไอเชิงสร้างสรรค์มาถึงในรูปของซอฟต์แวร์สำนักงาน** นักการศึกษาชาวออสเตรเลีย 75 คนบรรยายว่าตนใช้[[generative-ai|เอไอเชิงสร้างสรรค์]]สำหรับงานธุรการ การวางแผนและการประเมิน การสื่อสารกับครอบครัว และการพัฒนาวิชาชีพ และไม่มีใครใช้ระหว่างเวลาที่อยู่กับเด็ก ([[tehrani-genai-australian-early-childhood-critical-realism-2027|Tehrani และคณะ, 2027]]) ประโยชน์คือเวลาและโครงเสริมเชิงวิเคราะห์สำหรับการจัดทำเอกสาร ส่วนต้นทุนสะสมตามความกว้างของการใช้ ตั้งแต่ความเป็นส่วนตัวของเด็กและน้ำเสียงที่ไม่เป็นธรรมชาติเมื่อใช้เพื่อจุดประสงค์เดียว ไปจนถึงความรู้สึกแปลกแยกในวิชาชีพและความกังวลเรื่องธรรมาภิบาลข้อมูลเมื่อใช้ถึงสี่จุดประสงค์ นโยบายภาคส่วนที่ตั้งสมมติฐานว่าเป็นการใช้ในห้องเรียนจึงเล็งไปที่ประตูผิดบาน
 
 ## ความเข้าใจผิดที่พบบ่อย
 

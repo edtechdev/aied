@@ -1,7 +1,7 @@
 ---
 title: Progettazione dell'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -41,7 +41,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
@@ -104,6 +104,8 @@ La co-progettazione è la parte della pratica progettuale in cui il lavoro relaz
 
 Una serie MOOC di tre corsi fa del flusso di lavoro del progettista stesso l'oggetto dell'insegnamento, separando le dimostrazioni specifiche per strumento dai principi di progettazione durevoli, così che il materiale sopravviva ai rilasci dei modelli ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
 
+**Cura e giustizia sono impegni di fase di progettazione, non un modulo finale.** Tre sviluppatori educativi che lavorano in Egitto e in Sudafrica descrivono un modello di progettazione compassionevole dell'apprendimento costruito su partecipazione, giustizia, cura e prassi, e lo usano per sostenere che i corsi di alfabetizzazione sull'IA dovrebbero stabilire una coscienza critica prima di introdurre gli strumenti ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt e Gachago, 2026]]). Nel loro resoconto una settimana sull'etica alla fine di un corso arriva dopo che gli studenti hanno già formato abitudini con gli strumenti. La conseguenza progettuale è che chi parla, quale conoscenza è rappresentata e chi sopporta il costo devono essere decisi quando si scelgono le attività, non quando si verifica il programma.
+
 ## Come la progettazione dell'apprendimento determina i guadagni di apprendimento
 
 La progettazione dell'apprendimento è la leva che decide se l'IA produce [[learning-gains|guadagni di apprendimento]] o semplicemente prestazioni gonfiate dall'IA. L'evidenza della knowledge base è coerente su questo punto: **lo stesso strumento IA produce grandi guadagni o danno netto a seconda di come è progettata l'esperienza di apprendimento attorno ad esso.** [[instructional-guidance-genai-learning|Hou et al.]] hanno mostrato che un framework di prompting in cinque passi fondato sulla teoria dell'apprendimento migliorava significativamente gli esiti cognitivi di ordine superiore, mentre il solo accesso all'IA non lo faceva; i framework [[genai-mindtool-generative-learning|mindtool]] e [[airis-cognitively-activated-ai-physics-2026|AIRIS]] preservano il lavoro cognitivo di chi apprende così che risultino guadagni durevoli (anziché efficienza sul compito). Le scelte di progettazione che proteggono i [[learning-gains|guadagni di apprendimento]] — scaffolding che richiede un tentativo dello studente, [[formative-assessment|valutazione formativa]] con misure di esito non assistite, e struttura pedagogica che mantiene chi apprende come agente — rispecchiano il risultato del campo (si veda [[learning-gains|incrementi di apprendimento]]) che l'IA è un forte guadagno quando fa da coach e un danno quando risponde. Viceversa, le lezioni integrate con l'IA mal progettate cadono preda del [[cognitive-offloading|divario prestazioni-apprendimento]], dove il successo apparente maschera l'assenza di apprendimento.
@@ -122,6 +124,8 @@ Il modello è anche un elenco di ciò che lascia fuori. Rivedendo le cinque fasi
 
 **Adottare anche un framework a livello di principio, oltre a un modello didattico.** Un modello a livello di corso struttura una singola progettazione; un framework pubblicato fissa i criteri che molte progettazioni dovrebbero soddisfare. Un esempio che vale la pena di leggere per intero è *Powerful Learning with Emerging Technology* di Digital Promise, che organizza la sua guida sotto tre principi — Evidence-Based, Learner-Centered, Skill-Building — ciascuno espanso in pratiche e strategie, e attribuisce [[privacy|privacy]], [[explainable-ai|spiegabilità]] ed equità a pratiche specifiche come obbligazioni di sicurezza anziché extra opzionali.([[powerful-learning-with-emerging-technology-2025|Mills, 2025]])
 **Adeguare la configurazione dell'IA al compito, non alla sofisticatezza.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] distingue quattro livelli — prompt, contesto, harness e ciclo verificato — e applica un principio di livello minimamente sufficiente: usare la configurazione meno complessa capace di un risultato verificabile, poiché l'orchestrazione aggiunta porta costi di coordinamento, verifica, privacy e comprensione.
+
+**Il posizionamento è una seconda decisione: in quale ambiente vive il modello.** Un modulo di arte computazionale del terzo anno eseguiva una componente [[generative-ai|Stable Diffusion]] predefinita dentro TouchDesigner, l'ambiente di programmazione visuale a nodi in cui gli studenti già costruivano, così che l'incorporamento locale e la mescolanza di dati testuali e visivi erano gestiti prima che gli studenti toccassero il modello. Il loro sforzo andava a ciò che il modello faceva al loro materiale anziché ad assemblare uno stack di inferenza, e il 13% si dichiarava fortemente d'accordo con il 45% d'accordo sul fatto che la versione incorporata fosse più intuitiva dei sistemi generativi che già conoscevano, mentre il 38% era neutrale ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **Usare flussi di lavoro multi-agente basati sul ruolo per la produzione di contenuti.** Anziché un unico prompt generico, orchestrare agenti/ruoli distinti (facoltà didattica, progettista didattico, coordinatore del corso) che collaborano attraverso una pipeline definita — questo rispecchia come lavorano i veri team di corso e produce materiali più completi di un singolo prompt.([[instructional-agents-multi-agent-course-gen|Yao, 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang, 2025]])
 

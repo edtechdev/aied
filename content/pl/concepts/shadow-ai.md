@@ -16,10 +16,10 @@ ai_assist:
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-02T01:26:41-05:00"
+updated: "2026-12-10T22:04:27-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -86,7 +86,7 @@ Czwartym jest traktowanie [[ai-literacy|kompetencji w zakresie SI]] jako mechani
 
 ## Konsekwencje dla praktyki
 
-Osoby rozwijające kadrę akademicką mogą opublikować zatwierdzoną ścieżkę z opracowanymi przykładami, językiem nauczania, a nie zamówień. Nauczyciele w badaniu okręgu prosili o reguły, sprawdzoną listę, przykłady i czas; nic z tego nie wymaga nowej platformy. Ścieżka zatwierdzania, która zajmuje tydzień, jest wystarczająco długa, by pojawił się nowy model, więc użytecznym celem są dni.
+Osoby rozwijające kadrę akademicką mogą opublikować zatwierdzoną ścieżkę z [[worked-examples|opracowanymi przykładami]], językiem nauczania, a nie zamówień. Nauczyciele w badaniu okręgu prosili o reguły, sprawdzoną listę, przykłady i czas; nic z tego nie wymaga nowej platformy. Ścieżka zatwierdzania, która zajmuje tydzień, jest wystarczająco długa, by pojawił się nowy model, więc użytecznym celem są dni.
 
 Nauczyciele mogą przyjąć nawyki, które ostrożni użytkownicy w tym badaniu już mieli. Redaguj imiona uczniów, zanim cokolwiek wkleisz, używaj konta instytucjonalnego, aby zapis można było zaudytować, i traktuj wygenerowany tekst jako szkic do sprawdzenia, a nie autorytet do cytowania.
 

@@ -8,9 +8,9 @@ assessment: [ai-feedback-quality, formative-assessment, group-work]
 confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/peer-assessment"
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,7 @@ Adopsi, bukan kualitas, adalah kendala yang mengikat. Sebuah asisten inline dala
 
 ## GenAI sebagai perancah di dalam umpan balik sejawat dan penilaian kelompok
 
-Uji paling ketat tentang seberapa besar desain menentukan adalah eksperimen acak klaster multisitus. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] mengacak 48 kelas di 4 universitas — 1,176 mahasiswa sarjana tahun pertama dalam [[biology-education|biologi]], [[chemistry-education|kimia]], dan [[physics-education|fisika]] — ke empat kondisi untuk argumentasi ilmiah: umpan balik sejawat saja, umpan balik GenAI langsung, umpan balik GenAI reflektif (evaluasi diri lalu kritik AI), dan hibrida evaluasi diri → umpan balik sejawat → kritik GenAI. GenAI langsung mengalahkan umpan balik sejawat pada kualitas argumentasi segera tetapi menunjukkan [[transfer-of-learning|transfer]] yang lebih lemah; desain reflektif dan hibrida menghasilkan serapan umpan balik dan pembelajaran mandiri yang lebih kuat; hibrida menunjukkan keunggulan paling jelas pada pembelajaran konseptual; keduanya mengungguli GenAI langsung pada transfer tertunda tanpa AI. Nilai GenAI, simpul para penulis, kurang bergantung pada akses daripada pada apakah lingkungannya mempertahankan agensi dan kepemilikan siswa selama revisi.
+Uji paling ketat tentang seberapa besar desain menentukan adalah eksperimen acak klaster multisitus. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] mengacak 48 kelas di 4 universitas — 1,176 [[undergraduate-education|mahasiswa sarjana]] tahun pertama dalam [[biology-education|biologi]], [[chemistry-education|kimia]], dan [[physics-education|fisika]] — ke empat kondisi untuk argumentasi ilmiah: umpan balik sejawat saja, umpan balik GenAI langsung, umpan balik GenAI reflektif (evaluasi diri lalu kritik AI), dan hibrida evaluasi diri → umpan balik sejawat → kritik GenAI. GenAI langsung mengalahkan umpan balik sejawat pada kualitas argumentasi segera tetapi menunjukkan [[transfer-of-learning|transfer]] yang lebih lemah; desain reflektif dan hibrida menghasilkan serapan umpan balik dan pembelajaran mandiri yang lebih kuat; hibrida menunjukkan keunggulan paling jelas pada pembelajaran konseptual; keduanya mengungguli GenAI langsung pada transfer tertunda tanpa AI. Nilai GenAI, simpul para penulis, kurang bergantung pada akses daripada pada apakah lingkungannya mempertahankan agensi dan kepemilikan siswa selama revisi.
 
 Mengurutkan umpan balik AI sebelum diskusi sejawat, bukan sesudahnya, juga meningkatkan hasil: dibandingkan umpan balik sejawat saja, 122 siswa EFL Tiongkok yang diberi umpan balik terintegrasi AI-plus-sejawat melaporkan keterlibatan afektif, perilaku, dan kognitif yang lebih tinggi (η² parsial = 0.29, 0.28, 0.32) dan mengungguli pada keempat dimensi menulis IELTS, terbesar pada pencapaian tugas (d = 1.41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

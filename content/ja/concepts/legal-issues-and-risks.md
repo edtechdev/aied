@@ -1,7 +1,7 @@
 ---
 title: "法的問題とリスク"
 created: "2026-10-10T22:38:07-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T20:02:28-05:00"
 type: concept
 foundations: [academic-integrity, reducing-ai-misuse]
 assessment: [ai-detection, assessment-validity, remote-proctoring]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [administrators, policymakers, institutions, researchers]
 page_kind: [synthesis]
 confidence: medium
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_of: concepts/legal-issues-and-risks
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -82,7 +82,7 @@ connected_articles: [munoz-misconduct-allegation-evidence-2026, hadra-ai-detecto
 
 ### 大学の門を越えて
 
-専門職養成のプログラムにとって、リスクは卒業で終わりません。Gutowski と Hurley は、実務家の弁護士を拘束する専門職の行動規則——技術的能力の義務、道具を用いる他者の監督、法廷に対する誠実さ——がすでにAI利用に付随しており、でっち上げられた事件を提出した実務家に対して [[hallucination-risk|幻覚]] した権威が制裁を生んだと記録します。同じ移転の論理は、免許、登録、あるいは法的義務が卒業生に従うところならどこにでも当てはまります。それが、[[legal-education|法学教育]] と [[medical-education|医療専門職]] の学問ページがこのページの隣に置かれるべき理由です。
+[[professions-education|専門職養成]]のプログラムにとって、リスクは卒業で終わりません。Gutowski と Hurley は、実務家の弁護士を拘束する専門職の行動規則——技術的能力の義務、道具を用いる他者の監督、法廷に対する誠実さ——がすでにAI利用に付随しており、でっち上げられた事件を提出した実務家に対して [[hallucination-risk|幻覚]] した権威が制裁を生んだと記録します。同じ移転の論理は、免許、登録、あるいは法的義務が卒業生に従うところならどこにでも当てはまります。それが、[[legal-education|法学教育]] と [[medical-education|医療専門職]] の学問ページがこのページの隣に置かれるべき理由です。
 
 ## 未解決の問い
 

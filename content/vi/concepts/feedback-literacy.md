@@ -1,7 +1,7 @@
 ---
 title: "Năng lực phản hồi (Feedback Literacy)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-11T00:04:10-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 foundations: [ai-literacy]
@@ -10,7 +10,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -54,7 +54,7 @@ Năng lực phản hồi thường được định khung như một tập hợp
 
 - **Năng lực phản hồi như biến điều tiết giá trị của phản hồi AI:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza và cộng sự (2026)]] cho thấy năng lực phản hồi điều tiết mối liên hệ giữa việc chấp nhận ChatGPT và [[self-regulated-learning|học tập tự điều chỉnh]]: người học có năng lực mạnh hơn cảm nhận được lợi ích tự điều chỉnh lớn hơn từ phản hồi AI, trong khi người học có năng lực yếu hơn cho thấy hiệu ứng tối thiểu hoặc thậm chí tiêu cực ([[cognitive-offloading|Phụ thuộc quá mức]]). Năng lực phản hồi là một điều kiện biên quyết định liệu người học có thể "tạo nghĩa" từ phản hồi AI hay không.
 
-- **Năng lực phản hồi như con đường từ việc dùng GenAI đến tư duy phản biện:** ở 421 sinh viên đại học Trung Quốc, liên hệ giữa việc dùng GenAI và tư duy phản biện [[self-report-measures|tự báo cáo]] gần như chạy hoàn toàn qua năng lực phản hồi GenAI (β=0.185, 71.98% tổng hiệu ứng), và con đường đó mạnh lên khi tư duy phản tư tăng (chỉ số điều tiết qua trung gian = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan và cộng sự (2026)]]).
+- **Năng lực phản hồi như con đường từ việc dùng GenAI đến tư duy phản biện:** ở 421 [[undergraduate-education|sinh viên đại học]] Trung Quốc, liên hệ giữa việc dùng GenAI và tư duy phản biện [[self-report-measures|tự báo cáo]] gần như chạy hoàn toàn qua năng lực phản hồi GenAI (β=0.185, 71.98% tổng hiệu ứng), và con đường đó mạnh lên khi tư duy phản tư tăng (chỉ số điều tiết qua trung gian = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan và cộng sự (2026)]]).
 
 - **Năng lực phản hồi dự báo việc học từ viết có AI hỗ trợ:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins và cộng sự (2026)]] phát hiện năng lực phản hồi là yếu tố dự báo tích cực có ý nghĩa duy nhất của điểm bài luận trong một nhiệm vụ viết luận có AI hỗ trợ, trong khi [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] phát triển và kiểm định thang đo Năng lực Phản hồi AI (AIFL) và cho thấy nó dự báo việc tiếp thu phản hồi.
 - **Vòng lặp năng lực–tham gia chạy theo cả hai chiều.** Một nghiên cứu bảng ba đợt với hệ số chặn ngẫu nhiên trên 399 sinh viên đại học Trung Quốc phát hiện năng lực phản hồi AI dự báo sự tham gia chủ động về sau (β = 0.222) và đường ngược lại mạnh tương đương (β = 0.263), với kiểm định Wald không thể phân biệt độ lớn của hai đường ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]).
@@ -81,6 +81,8 @@ Năng lực phản hồi thường được định khung như một tập hợp
 
 - **Năng lực phản hồi là con đường từ phản hồi AI đến tự điều chỉnh.** Trong một nghiên cứu hai đợt trên 520 sinh viên đại học Trung Quốc, [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]] phát hiện năng lực phản hồi mang 32.4% mối liên hệ giữa việc dùng phản hồi AI sinh tạo và khả năng tự điều chỉnh viết về sau, so với 9.1% qua việc giảm lo âu khi viết.
 
+- **Thăm dò là một năng lực theo đúng nghĩa của nó, không chỉ là hỏi nhiều hơn.** Một thang đo hành vi năng lực phản hồi AI 26 mục được kiểm chứng với 489 sinh viên đại học Trung Quốc tách việc tìm kiếm thông tin khỏi *thăm dò và tương tác*: hỏi lý do, thách thức một khuyến nghị, và trình bày bằng chứng chống lại nó ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma & Tu (2026)]]). Mạng lưới mục của nó đặt phán đoán độ tin cậy và tương tác phê phán vào cùng một cụm dày, với việc đánh giá xem lời khuyên có hợp với nhu cầu của mình không và áp dụng nó vào nhiệm vụ hiện tại là những cầu nối mạnh nhất sang các chiều khác.
+
 ## Vì sao năng lực phản hồi quan trọng với AI trong giáo dục
 
 AI thay đổi phản hồi theo hai hướng, và cả hai đều làm tăng mức cược của năng lực phản hồi. Thứ nhất, AI làm tăng mạnh *khối lượng và tính tức thời* của phản hồi ([[ai-feedback-quality|chất lượng phản hồi AI]], [[feedback|Vòng lặp phản hồi]]), nên sinh viên đối mặt với lượng phản hồi nhiều hơn hẳn mà họ phải phân loại và đánh giá. Thứ hai, phản hồi do AI tạo ra mang những rủi ro riêng — sự thiếu chính xác, [[hallucination-risk|ảo giác]], và "ảo tưởng về sự thông thạo" — đòi hỏi kỹ năng [[critical-thinking|đánh giá phê phán]] và sự cảnh giác với việc Phụ thuộc quá mức và [[llm-fallacy-misattribution|quy sai nguồn]]. Năng lực phản hồi vì thế trở thành một thành phần cốt lõi của [[ai-literacy|năng lực AI]]: không chỉ biết cách đặt prompt để AI đưa phản hồi, mà còn biết phán đoán liệu phản hồi đó có đáng để hành động theo hay không và cách chuyển nó thành việc học thực sự thay vì chỉ hoàn thành nhiệm vụ.
@@ -99,6 +101,6 @@ Hành động dựa trên phản hồi không giống với việc cải thiện
 
 ## Những hiểu lầm phổ biến
 
-- **"Phản hồi AI cải thiện tư duy phản biện một cách trực tiếp."** Ở **421 sinh viên đại học Trung Quốc**, liên hệ giữa việc dùng GenAI và tư duy phản biện [[self-report-measures|tự báo cáo]] **chạy qua năng lực phản hồi**. Năng lực chính là biến trung gian, nên một can thiệp chỉ thêm phản hồi AI mà không xây dựng khả năng đọc phản hồi là tác động vào sai số hạng.
+- **"Phản hồi AI cải thiện tư duy phản biện một cách trực tiếp."** Số lượng không phải là cơ chế: thêm phản hồi AI mà không xây dựng khả năng đọc nó là tác động vào sai số hạng, và những mức tăng [[self-report-measures|tự báo cáo]] không phải là những mức tăng đã được chứng minh.
 - **"Năng lực là điều kiện tiên quyết, không phải kết quả."** Một **nghiên cứu bảng ba đợt với hệ số chặn ngẫu nhiên trên 399 sinh viên đại học Trung Quốc** phát hiện năng lực phản hồi AI dự báo sự tham gia chủ động **về sau** (**β = 0.222**), nên vòng lặp chạy theo cả hai chiều. Nó mang tính động chứ không phải một cổng chỉ cần vượt qua một lần.
 - **"Khả năng hành động là thứ khiến phản hồi thay đổi bài viết."** Qua ba chu kỳ phản hồi–sửa bài viết ở **hai lớp nguyên vẹn mỗi lớp 48 sinh viên**, **sự hiểu là chiều** mang lại lợi ích sửa bài. Phản hồi mà sinh viên không thể giải mã sẽ không được cải thiện bằng cách làm cho nó dễ hành động hơn.

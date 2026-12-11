@@ -2,7 +2,7 @@
 connected_resources: [playlab]
 title: "Sviluppatori di Tecnologia Educativa"
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T19:01:20-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [design-based-research]
 translation_of: "concepts/educational-technology-developers"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Il ruolo è anche distinto dai suoi vicini. [[learning-design|Progettazione dell
 **La base di evidenza è più debole di quanto sembri.** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] ha verificato 14 meta-analisi che affermano che l'IA migliora l'educazione e ha trovato che nessuna giustificava le proprie affermazioni: tutte tranne due definivano il trattamento come uno strumento anziché come un intervento pedagogico, il 61% di 59 studi primari vagliati aveva problemi di validità, l'eterogeneità era alta ovunque fosse riportata, le analisi dei moderatori erano sotto-alimentate, e il bias di pubblicazione non è mai stato validamente valutato. Una [[meta-analysis-systematic-review|meta-analisi]] ritrattata era ancora citata come autorevole dal 60% degli articoli successivi campionati. Per uno sviluppatore, "l'IA migliora l'apprendimento" è un'affermazione di categoria di prodotto, non un input di design.
 
 **Riportare incertezza e costo pieno, non solo accuratezza.** Per [[stanbkt-bayesian-knowledge-tracing|StanBKT]], l'inferenza bayesiana non compra nulla in predizione e tutto nella capacità di dire quali effetti erano credibili. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] riporta ablazioni di retrieval, [[llm-training-and-fine-tuning|fine-tuning]] quantization-aware, VRAM, energia per query e [[hallucination-risk|allucinazione]] misurate rispetto alle risorse aperte recuperate — con l'avvertenza degli stessi autori che il sistema non è un tutor validato. Questa è la disciplina di [[ai-ed-evaluation|valutazione]] che rende controllabile un'affermazione di dispiegamento.
+
+**Una media di testa può nascondere la fase in cui un modello è peggiorato.** GRACE avvolge una backbone esistente di [[cognitive-diagnosis|diagnosi cognitiva]] a grafo in un aggiornamento continuo: ogni embedding di nodo a 128 dimensioni si divide in una metà specifica della fase e una metà generica della fase, così il numero di parametri e lo storage di [[learning-analytics|learning analytics]] per entità restano fissi man mano che arrivano nuovi studenti ed esercizi. Ha battuto il fine-tuning ingenuo sulla maggior parte delle coppie dataset–backbone (AUC 0,7108 contro 0,7046 su ASSIST-17), eppure il riaddestramento completo vinceva ancora sulla qualità del ranking nella maggior parte delle configurazioni, e il dimenticato medio con segno era negativo ovunque — GRACE ha perso più accuratezza sulle fasi precedenti del fine-tuning su ASSIST-17 (AF-ACC −0,2093 contro −0,1654). Conviene pubblicare metriche per fase ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 
 ## Co-design con insegnanti e studenti
 

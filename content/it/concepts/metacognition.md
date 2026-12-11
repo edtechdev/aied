@@ -1,7 +1,7 @@
 ---
 title: Metacognizione
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-29T13:26:08-05:00"
+updated: "2026-12-10T19:47:01-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [student-guide-to-ai]
 translation_of: "concepts/metacognition"
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -55,6 +55,8 @@ La metacognizione in educazione si riferisce alla consapevolezza, al monitoraggi
 All'interno dei quadri dell'[[self-regulated-learning|apprendimento autoregolato]], la metacognizione è il meccanismo centrale che consente a chi apprende di adattare le strategie, riconoscere la confusione e cercare aiuto in modo appropriato.([[scheu-mobile-chatbot-journaling-motivation-2026|Scheu e colleghi, 2026]])
 
 Il modo in cui chi apprende effettivamente impiega la metacognizione attorno all'IA è plasmato da più del solo strumento: [[cui-motivation-roles-metacognitive-genai-2026|Cui e colleghi]] rilevano che la motivazione degli studenti e il ruolo di interazione che adottano plasmano il loro [[student-engagement|coinvolgimento]] metacognitivo con l'[[generative-ai|IA generativa]] — il che significa che il fatto che l'uso dell'IA sia ricco dal punto di vista metacognitivo dipende dalla postura di chi apprende tanto quanto dalla tecnologia. [[miles-prompt-literacy-human-centered-genai-framework-2026|Miles, Haber-Curran e Arar (2026)]] aggiungono l'[[student-ai-interaction|interazione con l'IA]] stessa come oggetto di tale riflessione: il passaggio conclusivo del loro ciclo di [[prompt-engineering|Prompt Literacy]] chiede a chi apprende di esaminare che cosa il processo ha rivelato sul funzionamento dei prompt e quali assunzioni hanno plasmato la risposta, ed essi rendono la riflessione e la revisione la fase in cui si sviluppano la paternità dell'opera e il giudizio critico.
+
+La motivazione separava con quale frequenza comparivano i codici di ordine superiore, non come si collegavano: su 120 log di GenAI di 24 [[undergraduate-education|studenti universitari]], valutazione ed elaborazione erano il 25,2% dei messaggi motivati intrinsecamente contro il 9,4% di quelli motivati estrinsecamente, mentre le reti di co-occorrenza non si separavano per motivazione (ENA1 U = 1740,00, p = 0,26). Il ruolo invece separava, e in modo categorico — i log con lo strumento-sostituto non contenevano alcuna valutazione o elaborazione, i log con il collaboratore collocavano l'82,4% dei messaggi in monitoraggio, valutazione ed elaborazione. Contare i messaggi valutativi e concatenare monitoraggio e valutazione sono risultati diversi ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
 
 La metacognizione non è lo stesso costrutto della [[reflection|riflessione]], e i due vengono spesso confusi. Il monitoraggio è un giudizio che chi apprende formula sul proprio stato, e può avvenire senza alcuna traccia. La riflessione è l'esame deliberato e documentato di un tentativo completato, e ciò che produce è un testo che può essere rivisto o valutato. Tenerli distinti conta soprattutto quando l'IA è coinvolta: un giudizio di monitoraggio è difficile da delegare, mentre un artefatto riflessivo può essere prodotto da un modello.
 
@@ -120,6 +122,10 @@ La difficoltà fissa il tetto di quella domanda. Su 109 tentativi di [[help-seek
 
 [[braun-cognitive-dormancy-ai-affordances-2026|Braun (2026)]] dà al resoconto della soppressione una prova causale preregistrata (N = 317) contro fogli di lavoro. La disorganizzazione è salita di 0,84 (intervallo credibile al 95% da 0,47 a 1,21) ed è stato l'effetto più chiaro nel modello, mentre l'elaborazione profonda è calata attraverso una catena che va dallo scaricamento al pensiero critico anziché direttamente. L'autore nomina lo stato *dormienza cognitiva*, in cui monitoraggio e selezione delle strategie tacciono mentre l'elaborazione continua, e ne colloca la causa nelle affordance dell'ambiente anziché in chi apprende.
 
+Il monitoraggio è anche la funzione che si trasporta nel dialogo con un tutor. In 112 domande spontanee che 18 studenti universitari hanno posto a un tutor GPT-4o di termodinamica, il monitoraggio è comparso in 87 domande, la pianificazione in 37 e la valutazione in 7. Il monitoraggio era la funzione associata alle risposte più profonde: spiegava 11 delle 13 risposte al livello di recezione più alto ed era significativamente associato alla recezione di alto livello (OR = 5,78, p = .001). Le sette domande di valutazione non ne producevano nessuna (OR = 0,00, p = 1,00), e la pianificazione non mostrava associazione (OR = 0,89, p = 1,00) ([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]).
+
+La valutazione retrospettiva — la mossa riflessiva che un design di solito premia — era la cosa più rara che gli studenti facessero, il che gli autori leggono come un divario di progettazione anziché un deficit degli studenti. Con 13 risposte di livello più alto e nessuna condizione di confronto, l'associazione è un'ipotesi sul meccanismo anziché un effetto confermato.
+
 ## Quando il monitoraggio viene saltato
 
 [[xiao-metacognitive-disengagement-knowledge-innovation-2026|Xiao et al. (2026)]] hanno trasformato il rischio di soppressione in una quantità misurata attraverso quattro esperimenti con 728 adulti. Una maggiore assistenza dell'IA innalzava il disimpegno a livello di compito a 4,82 da 3,96 (*d* = 0,67), e lo [[cognitive-offloading|scaricamento]] trasportava il 58,0% dell'effetto (indiretto 0,51, IC al 95% [0,32, 0,72]). I valutatori esperti hanno poi assegnato punteggi più bassi alle proposte delegate: la qualità scendeva da 4,78 a 3,95 (*d* = 0,75), con il 57,8% di quel calo che passava attraverso il disimpegno (indiretto -0,48, IC al 95% [-0,68, -0,30]).
@@ -131,6 +137,8 @@ Il costo è condizionale. La complessità del compito rafforzava quel percorso (
 Un'indagine con questionario dà un numero a quel salto. [[najib-scaffolding-metacognition-offloading-writing-2026|Najib (2026)]] ha modellato le risposte di 248 studenti universitari indonesiani che usano l'IA generativa per la scrittura accademica e ha rilevato nella consapevolezza metacognitiva il percorso negativo più forte verso lo scaricamento cognitivo indotto dall'IA, prima dell'impalcatura didattica. Lo scaricamento a sua volta prediceva una minore competenza di scrittura indipendente autovalutata, ed entrambi i percorsi indiretti erano significativi. Ogni costrutto veniva dallo stesso strumento auto-riportato, quindi l'ordinamento va letto come il resoconto che gli studenti danno di dove il monitoraggio fallisce, non come un esito di scrittura misurato.
 
 Su 65 studi, monitoraggio e valutazione erano riportati ciascuno nel 93,85% dei casi e la pianificazione nel 78,46%, eppure là dove veniva riportata la pigrizia [[metacognition|metacognitiva]], la pianificazione restava separata da quel cluster — una configurazione che gli autori chiamano *verifica senza criteri*: una fase di prefigurazione mai completata anziché un calo della prestazione ([[yu-verification-without-criteria-2026|Yu e colleghi (2026)]]).
+
+**Tre esiti vengono di solito collassati in uno.** Una revisione critica sostiene che l'apprendimento percepito, la prestazione con assistenza e la conoscenza trattenuta in seguito vengono trattati come un'unica misura, e che l'IA generativa li separa ([[boateng-illusion-of-learning-metacognitive-blindness-2026|Boateng, 2026]]). Il suo quadro li tiene distinti: la pratica assistita può salire mentre la ritenzione differita cala, e il divario di calibrazione tra le due è ciò che il monitoraggio dovrebbe rilevare. La revisione ammette che nessuno dei cinque studi della sua base di evidenza misura direttamente quel divario, quindi il quadro organizza ciò che andrebbe misurato anziché riportare ciò che è stato trovato.
 
 ## La distinzione coinvolgimento–motivazione
 

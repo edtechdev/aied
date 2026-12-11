@@ -1,7 +1,7 @@
 ---
 title: การเรียนรู้โดยการสอน (Learning by Teaching)
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
@@ -10,7 +10,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
-connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026]
+connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-01T21:47:15-05:00"
+updated: "2026-12-10T23:34:20-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -77,6 +77,8 @@ updated: "2026-12-01T21:47:15-05:00"
 ## เหตุใดจึงสำคัญในการศึกษาเอไอ
 
 การเรียนรู้โดยการสอนเป็นจุดตรงข้ามที่สร้างสรรค์และเป็น[[active-learning|การเรียนรู้เชิงรุก]]กับรูปแบบ LLM-เป็น-ผู้สอนที่ครองพื้นที่ เมื่อผู้สอนให้คำตอบ (และเสี่ยงต่อ[[cognitive-offloading|การพึ่งพามากเกินไป]]) การจัดวางแบบ LbT ทำให้ผู้เรียนเป็นผู้สอน บังคับให้อธิบาย ตรวจจับช่องว่าง และสร้างความรู้ สิ่งนี้วางตำแหน่ง LbT เป็นกลยุทธ์สำคัญในการเปลี่ยน[[generative-ai|เอไอเชิงสร้างสรรค์]]จากไม้ค้ำยันให้เป็นเครื่องมือเพื่อการเรียนรู้ที่ลึกขึ้น และเชื่อมโยงกับ[[desirable-difficulties|ความยากที่พึงปรารถนา]] [[active-learning|การเรียนรู้เชิงรุก]] และ[[constructivist|คอนสตรัคติวิสต์]]ในแง่[[pedagogy|การสอน]]
+
+**ผู้เรียนไม่จำเป็นต้องอยู่บนหน้าจอ** การศึกษาผู้ใช้ขนาดเล็กพบว่าผู้ใหญ่รุ่นใหม่ที่เป็นนิวโรไดเวอร์เจนต์และมีความบกพร่องทางสติปัญญาและการพัฒนา (IDD) สอนสุนัขหุ่นยนต์ที่ขับเคลื่อนด้วย LLM โดยการทดสอบความสามารถของมัน แยกคำสั่งออกเป็นขั้นตอน และชี้ไปที่สัญญาณในสิ่งแวดล้อม ส่วนผู้ร่วมวิจัยที่ไม่ใช่นิวโรไดเวอร์เจนต์ส่วนใหญ่ออกคำสั่งเป้าหมายโดยตรง ([[jin-neurodivergent-teachers-llm-robot-2026|Jin และคณะ, 2026]]) สถานที่ศึกษาเป็นบ้านจำลองมากกว่าห้องเรียน ผลลัพธ์จึงเป็นสมมติฐานการออกแบบสำหรับตัวแทนที่สอนได้ซึ่งมีกาย ไม่ใช่หลักฐานของผลการเรียนรู้
 
 ## การนำการเรียนรู้โดยการสอนไปปฏิบัติ
 

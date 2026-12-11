@@ -1,14 +1,14 @@
 ---
 title: "Tâm lý học phát triển (Developmental Psychology)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:42:42-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 contributors: [editor]
 translation_of: "concepts/developmental-psychology"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -36,7 +36,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 Tâm lý học phát triển nằm bên dưới một số khái niệm lân cận mà không đồng nhất với bất kỳ khái niệm nào trong số đó. [[cognitive-psychology|Tâm lý học nhận thức]] giải thích các cơ chế (trí nhớ làm việc, tải nhận thức, thiên kiến, truy hồi) nhưng không nói gì về việc các cơ chế ấy thay đổi theo tuổi như thế nào. [[early-childhood-elementary-ai-education|Giáo dục mầm non và tiểu học]] là một trang về cấp học: nó bao quát trường mầm non và tiểu học như những bối cảnh, và ghi chú phạm vi của nó nói rõ rằng các mối quan tâm của nó mang tính đặc thù phát triển mà không cung cấp lời giải thích phát triển. [[parents-and-families|Cha mẹ và gia đình]] bao quát gia đình như một bối cảnh. Điều mà không khái niệm nào trong số đó làm là coi chính sự phát triển như khung giải thích: lý do một thiết kế phù hợp với một nhóm tuổi lại thất bại ở nhóm khác, và lý do những khẳng định về các tác động dài hạn lên một trí tuệ đang phát triển lại khó đưa ra đến vậy.
 
-Khung này quan trọng trong giáo dục AI hơn ở phần lớn các lĩnh vực khác, bởi các công cụ AI thường được đánh giá trên người lớn rồi sau đó được triển khai xuống những lứa nhỏ hơn. Một chatbot được thử nghiệm với sinh viên đại học lại đến tay một đứa trẻ 12 tuổi qua một giấy phép của nhà trường; một ứng dụng tạo truyện được thiết kế cho người mới biết đọc lại đến với các lớp học; đồ chơi AI bước vào vui chơi trước khi bất kỳ ai hỏi chúng làm gì với vui chơi. Các tổng quan cứ đi đến cùng một kết luận từ những hướng khác nhau: bằng chứng phát triển còn mỏng, các cơ chế thì hợp lý, và hướng dẫn đang được viết trước nghiên cứu.
+Khung này quan trọng trong giáo dục AI hơn ở phần lớn các lĩnh vực khác, bởi các công cụ AI thường được đánh giá trên người lớn rồi sau đó được triển khai xuống những lứa nhỏ hơn. Một chatbot được thử nghiệm với [[undergraduate-education|sinh viên đại học]] lại đến tay một đứa trẻ 12 tuổi qua một giấy phép của nhà trường; một ứng dụng tạo truyện được thiết kế cho người mới biết đọc lại đến với các lớp học; đồ chơi AI bước vào vui chơi trước khi bất kỳ ai hỏi chúng làm gì với vui chơi. Các tổng quan cứ đi đến cùng một kết luận từ những hướng khác nhau: bằng chứng phát triển còn mỏng, các cơ chế thì hợp lý, và hướng dẫn đang được viết trước nghiên cứu.
 
 ## Các giai đoạn và năng lực như những ràng buộc thiết kế
 
@@ -49,6 +49,8 @@ Rủi ro trong mọi sơ đồ như vậy là các dải tuổi trở thành nh�
 ## Chức năng điều hành như cấu trúc tác nghiệp
 
 Ở nơi bằng chứng trở nên cụ thể về cơ chế, nó thường dừng lại ở chức năng điều hành: các quá trình lập kế hoạch, ức chế, chuyển đổi và giữ thông tin đủ lâu để sử dụng nó. Câu hỏi phát triển là công cụ đang xét hỗ trợ quá trình nào trong số đó, và liệu sự hỗ trợ có tồn tại lâu hơn công cụ hay không. Việc Vasileiou và cộng sự tách bạch bù đắp, giàn giáo và phát triển là phát biểu sắc nét nhất về sự phân biệt này, và tường thuật của Klarin về sự phụ thuộc ở tuổi vị thành niên gọi tên mô thức thất bại: những năng lực đang bị chiếm chỗ vẫn đang trong quá trình hình thành. Cấu trúc này, cách đo lường nó và bằng chứng về sự phụ thuộc giờ đã có trang riêng, [[executive-function|chức năng điều hành]].
+
+Liệu một chatbot phát triển một năng lực hay chỉ giàn giáo cho nó phần lớn vẫn chưa được giải quyết: trong số các nghiên cứu mà một tổng quan giữ lại về huấn luyện chức năng điều hành bằng chatbot, gần như tất cả đều đo mức tăng ngay sau huấn luyện hoặc trên chính nhiệm vụ được huấn luyện, và thời gian theo dõi dài nhất mà bất kỳ nghiên cứu nào thực hiện là một tháng ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis và cộng sự (2025)]]). Một mức tăng đo ở cuối huấn luyện không thể tách một năng lực đã được phát triển khỏi một hiệu năng được giàn giáo tốt.
 
 ## Tuổi vị thành niên như một trường hợp riêng
 

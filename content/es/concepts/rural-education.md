@@ -1,7 +1,7 @@
 ---
 title: Educación rural
 created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-08T05:33:11-05:00"
+updated: "2026-12-10T17:58:21-05:00"
 type: concept
 pedagogy: [online-teaching-and-learning, self-directed-learning]
 technology: [generative-ai, adaptive-learning, intelligent-tutoring]
@@ -10,7 +10,7 @@ level: [k 12, higher ed, adult learning]
 audience: [instructors, administrators, policymakers, researchers]
 confidence: medium
 translation_of: concepts/rural-education
-source_updated: "2026-12-08T05:33:11-05:00"
+source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:

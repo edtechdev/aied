@@ -1,14 +1,14 @@
 ---
 title: 学習の転移
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:41:37-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_of: concepts/transfer-of-learning
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -105,6 +105,9 @@ AIを使う学生は通常、AIが利用可能な課題で**即座の測定可�
 
 時間の規模という問いは、いまや形式化を得ています。[[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]は、支援が取り除かれた後の期間を認知のウォッシュアウトと名づけ、4つの候補となる帰結——弾力的な回復、部分的なプラトー、潜在的な足場、過剰回復——を与えています。この論文は、重症度を決めるのは可逆性であると論じ、それを測定するための事前登録可能な3群・22週間のプロトコルを提案しています。上述の研究は支援が終わってから数時間後の転移を検定しており、その後の数週間は、このページの最初の未解決の問いのうち、真に未測定のままの部分なのです。
 
+このギャップは上の研究に限られるものでもない。GenAI支援の学術的ライティングに関する41件のESL/EFL研究のレビューでは、遅延した事後テストを用いて省察的な伸びが持続したかを確かめた研究はTekirの1件だけで、道具の撤去後も伸びが残ることを示した研究は皆無だった。モデルがなくなった後で同じ書き手に戻る研究は他に一つもないため、この領域では撤去後の期間は薄く測られているのではなく、測られていない（[[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]）。
+
+言語をまたぐ転移は、記録の中でもっとも薄い形である。サウジアラビアの15週間の[[english-education|EAP]]研究では、議論のストラテジーがアラビア語に持ち越されたという主張は、コード化された330件の省察のうち18件の自己報告の断片に依拠しており、それを確かめる第一言語での議論課題は行われていなかった。証拠を提供した同じログが、省察するよう促す指示も提供していた。自己報告の転移は、学習者が自分でしたと信じていることについての陳述であり、般化と、学生が省察に何を含めるべきかを学んだこととを切り分けられない（[[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmedら、2026]]）。
 ### 関連概念とのつながり
 
 学習の転移は、[[metacognition|メタ認知]]（理解の自己監視）、認知負荷理論（生産的負荷対外在的負荷）、[[desirable-difficulties|望ましい困難]]（生産的な苦闘）、[[scaffolding|足場かけ]]（漸減する支援）、[[cognitive-offloading|過度の依存]]（道具への依存）、そして[[sociocultural-learning|社会文化的学習]]（学生のために仕事を完成させることで汎用AIはZPDの外で作動する）につながります。それは支援された遂行と真正の学習の間の橋です——[[stanford-evidence-base-ai-k12-2026|Walker (2026)]]と[[intelligent-tutoring|AIチューリング]]の効果にとっての中心的な問いの間の区別です。

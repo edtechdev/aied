@@ -9,9 +9,9 @@ ethics: [trust-calibration]
 audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T19:53:33-05:00"
 translation_of: "concepts/misconceptions"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ Miskonsepsi tentang AI penting karena ia adalah prekursor kognitif bagi perilaku
 
 ## Apa itu miskonsepsi tentang AI
 
-Miskonsepsi di sini bukan sekadar ketidaktahuan tentang cara kerja sebuah model — ia adalah keyakinan yang dipegang secara aktif dan sering menguatkan diri sendiri yang menghasilkan kesalahan sistematis dalam cara siswa berinteraksi dengan AI. Ia secara langsung analog dengan miskonsepsi domain yang diteliti dalam [[learning-sciences|ilmu pembelajaran]]: stabil, masuk akal, dan tahan terhadap koreksi sampai dihadapkan. Mengoreksinya adalah tujuan inti pendidikan [[ai-literacy|literasi AI]] dan [[trust-calibration|kalibrasi kepercayaan]].
+Miskonsepsi di sini bukan sekadar ketidaktahuan tentang cara kerja sebuah model — ia adalah keyakinan yang dipegang secara aktif dan sering menguatkan diri sendiri yang menghasilkan kesalahan sistematis dalam cara siswa berinteraksi dengan AI. Ia secara langsung analog dengan miskonsepsi domain yang diteliti dalam [[learning-sciences|ilmu pembelajaran]]: stabil, masuk akal, dan tahan terhadap koreksi sampai dihadapkan. Mengoreksinya adalah tujuan inti pendidikan [[ai-literacy|literasi AI]] dan [[trust-calibration|kalibrasi kepercayaan]]. Di ruang kelas komputasi, bentuknya konkret: dari 145 mahasiswa ilmu komputer, 56,6% meyakini alasan yang salah mengapa penyelesaian kode gagal, dan 29 meyakini alat itu mengambil kode tersimpan pengguna lain ([[misconceptions-cs-mental-models-code-completion-2026|Nabid dkk., 2026]]).
 
 ## Miskonsepsi umum dalam konteks akademik
 
@@ -68,6 +68,8 @@ Miskonsepsi di sini bukan sekadar ketidaktahuan tentang cara kerja sebuah model 
 - **Ilusi keramahan-keselamatan (anak-anak)** — percaya bahwa AI yang tampak ramah secara inheren aman dan lebih kecil kemungkinannya memata-matai. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] menyurvei 71 anak berusia 10–16 tahun (*M*usia = 12.90) dan menjalankan enam kelompok fokus (n = 36) seputar robot sosial [[open-source|sumber terbuka]] Blossom, menemukan pengetahuan AI dasar naik secara andal seiring usia (*M* = 4.41 dari 6; β = 0.17) sementara sikap keselamatan tetap ambivalen (kepentingan *M* = 2.51, keselamatan saat ini *M* = 2.77 pada skala 1–4), tertangkap dalam keyakinan seorang anak 12–13 tahun bahwa "mungkin kalau mereka teman baik dia tidak banyak memata-matai" — di samping keyakinan bahwa pengetahuan AI dapat dihapus dengan menekan tombol, bahwa peretasan berujung pada penculikan, dan bahwa "wifi memancar ke otak."
 
 Zona kelabu integritas memiliki struktur, bukan hanya dua ekstrem. Wawancara dengan 20 siswa, bersama log obrolan dan dokumen mata kuliah mereka, menemukan lima lokasi terpisah tempat kebijakan AI hidup, dari niat fakultas melalui kebijakan formal dan kebijakan-diri siswa hingga praktik aktual, plus 23 rasionalisasi berbeda dalam enam kelas ([[student-rationalization-ai-writing|Kim et al., 2026]]). Rasionalisasi itu bersifat ad hoc dan post hoc, dirangkai untuk menjelaskan penggunaan yang sudah terjadi alih-alih untuk memandunya. Larangan ketat tidak mencegah penggunaan melainkan memperkuat konflik moral pada siswa yang ingin mematuhi, yang menempatkan sasaran koreksi pada lokasi kebijakan alih-alih pada pernyataan aturannya.
+
+Seorang siswa dapat melebih-lebihkan dan meremehkan mesin yang sama sekaligus. Dalam kelompok fokus dengan sepuluh siswa Australia berusia 11 sampai 13 tahun, [[mills-genai-misconceptions-middle-school-2026|Mills dan Morrison]] mencatat AI generatif digambarkan sebagai brankas serbatahu sekaligus sebagai pencarian web yang mengembalikan sumber paling tepercaya. Siswa yang sama juga memegang keyakinan berlawanan bahwa alat itu hanya bisa sepintar penggunanya, dan hampir tidak ada yang menyebut fabrikasi ketika ditanya langsung tentang batasannya. Uraian yang ada tentang inventaris miskonsepsi sebagian besar ditarik dari pendidikan tinggi. Versi sekolah menengah menambahkan model pengambilan pada mesin itu, yang tidak dapat dilekati peringatan tentang halusinasi.
 
 ## Mitos AI institusional dan publik
 
@@ -94,6 +96,8 @@ Miskonsepsi pedagogis guru adalah cermin dari hal ini: bukan kesalahpahaman tent
 ## Mengoreksi miskonsepsi
 
 Koreksi bukan pengungkapan sekali-jalan melainkan proses [[ai-literacy|literasi AI]] berkelanjutan yang mengembangkan [[metacognition|metakognisi]] dan [[self-regulated-learning|regulasi diri dalam belajar]]: membantu siswa (dan orang dewasa di sekitar mereka) memantau kebergantungan mereka, mengalibrasi kapan harus memercayai dan kapan harus mempertanyakan model, dan melihat biaya melewati [[cognitive-offloading|kerja kognitif]] mereka sendiri. Karena miskonsepsi bersifat resistan, ia paling baik diatasi melalui konfrontasi langsung dengan bukti — termasuk temuan bahwa siswa sering *tidak memersepsikan* kerugian belajar dari penyalahgunaan AI.
+
+Konfrontasi bukan penggantian. Lokakarya enam puluh menit yang segmen teknisnya menelusuri pra-pelatihan, penyetelan halus, dan pembelajaran penguatan meninggalkan keyakinan pengambilan di tempatnya semula: 35% responden tetap mengatakan ChatGPT menelusuri internet, berbanding 36% sebelumnya, dan 53% dari 36 telah setuju selama sesi bahwa model dilatih pada materi internet tanpa keterlibatan manusia. Distraktor itu justru yang hendak dihapus segmen tersebut, yang menjadi argumen untuk mengukur keyakinan spesifik pada kedua sisi pengajaran alih-alih menyimpulkan bahwa penjelasan yang benar telah diterima ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault dkk., 2025]]).
 
 **Teks sanggahan adalah teknik koreksi inti.** Karena miskonsepsi dipegang secara aktif dan resistan, strategi berbasis bukti yang paling langsung adalah [[refutation-text|teks sanggahan]] — teks instruksional yang menyatakan miskonsepsi, menyanggahnya secara eksplisit, dan menyajikan konsepsi yang benar. Ini keluarga teknik yang sama dengan yang dipakai untuk mengoreksi miskonsepsi domain dalam [[learning-theories|ilmu pembelajaran]], diterapkan di sini pada keyakinan siswa tentang AI itu sendiri. Halaman konsep [[refutation-text|teks refutasi]] dalam basis pengetahuan ini mensintesis bagaimana hal itu berlangsung dalam [[ai-education|AI dalam pendidikan]] melalui tiga cara yang saling melengkapi:
 

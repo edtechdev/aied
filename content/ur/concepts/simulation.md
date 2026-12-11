@@ -6,9 +6,9 @@ type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-11T00:09:00-05:00"
 translation_of: "concepts/simulation"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, ai-avatars-and-synthetic-instructors]
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026]
 ---
 
@@ -47,7 +47,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 
 ### AI اور سمولیشن
 
-- **AI سے چلنے والے ماحول:** انطباقی سمولیشن مشکل اور منظرنامے سیکھنے والے کی حالت کے مطابق ڈھالتے ہیں، اور [[adaptive-learning|انطباقی سیکھنا]] اور [[reinforcement-learning|ری انفورسمنٹ لرننگ]] پر مبنی کوچنگ سے جڑتے ہیں۔
+- **AI سے چلنے والے ماحول:** انطباقی سمولیشن مشکل اور منظرنامے سیکھنے والے کی حالت کے مطابق ڈھالتے ہیں، اور [[adaptive-learning|انطباقی سیکھنا]] اور [[reinforcement-learning|ری انفورسمنٹ لرننگ]] پر مبنی کوچنگ سے جڑے ہیں۔
+- **لائسنس کی تیاری کے طور پر مجازی مریض:** 600 گھنٹے کے نرسنگ جرمن کورس میں AI مجازی مریض پلیٹ فارم شامل کرنے سے پہلی کوشش میں B2 امتحان کی ناکامیاں 66.7% سے 25.0% رہ گئیں (n = 25)، اور فائدہ زیادہ تر فعال بولنے میں مرکوز رہا ([[ullrich-ai-virtual-patient-nurses-language-2026|Ullrich et al. (2026)]])۔
 - **[[virtual-and-augmented-reality|مجازی ماحول]] اور AI کی تہہ الگ الگ فوائد ہیں۔** نویں جماعت کے تین ہفتے کے اوم کے قانون کے یونٹ میں، ایڈجسٹ شدہ حصول 30 میں سے 23.45 رہا AI کی معاونت والی مجازی لیبارٹری کے ساتھ، 20.51 اُسی لیبارٹری کے ساتھ بغیر AI، اور 16.57 حقیقی لیبارٹری میں ([[li-ahmad-ai-virtual-lab-flipped-physics-2026|لی اور احمد (2026)]])۔ مکمل کلاسوں کو ہر ایک مختلف استاد کے ساتھ تفویض کیا گیا، چنانچہ یہ تین کلاس روم ترتیبوں کی وضاحت کرتا ہے، صرف ایجنٹ کی نہیں۔ ایک وائیرولوجی لیبارٹری ماڈیول اس کے برعکس انتساب کا مسئلہ دکھاتا ہے: اس کی کلاس نقلی مشق میں کہیں زیادہ کامیاب رہی، مگر سمولیشن کورس گراف، بنیادی معاون اور انطباقی راستہ کے ساتھ آیا، اس لیے اس کا اپنا حصہ الگ نہیں کیا جا سکتا ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])۔
 
 - **پرامپٹ سے پیدا شدہ سمولیشن ایک حسبِ ضرورت لیب کو پہنچ میں لاتے ہیں۔** مدرس کسی قابلِ استعمال پرامپٹ سانچے سے کورس کو درکار موضوع کے براؤزر میں چلنے والے ماڈل بنا سکتے ہیں (سلائیڈر، اینیمیشن، وقت پر منحصر گراف)، اور ہر ایک کی دو بار تصدیق کرتے ہیں — پہلے تکنیکی، پھر معلوم تجزیاتی حل کے خلاف — بجائے اِس کے کہ قریب ترین شائع شدہ سمولیشن قبول کر لیں ([[benzion-ai-physics-simulations-virtual-lab|بن زیون وغیرہ، 2025]])۔
@@ -78,7 +79,7 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 - **ایجنسی ایک ڈیزائن شدہ تہہ ہے، ٹیکنالوجی کی خصوصیت نہیں۔** [[theelen-classroom-simulations-four-layer-framework-2026|تھیلن وغیرہ (2026)]] سمولیشن کو غوطے کی سطح کے بجائے اِن باتوں سے ترتیب دیتے ہیں: کون سی مشق پیش کی گئی ہے، نقلی صورتحال، ایجنسی اور انطباق کیسے تقسیم ہیں، اور سیکھنا کیسے منظم ہے۔
 - **ڈیجیٹل ٹوئن ہارڈ ویئر کا بل رکھنے والا سمولیشن ہے، اور یہ بل طے کرتا ہے کہ کون شریک ہو سکتا ہے۔** [[meta-analysis-systematic-review|منظم جائزے]] میں [[engineering-education|انجینئرنگ]] اور STEM [[higher-ed|اعلیٰ تعلیم]] میں ڈیجیٹل ٹوئن کے 11 مطالعات پایا کہ ہر تعیناتی نے حقیقی وقت کی ہم آہنگی کے ساتھ کام کرنے والا نمونہ پیش کیا، تاہم صرف تین نے شماریاتی طور پر نمایاں [[learning-gains|سیکھنے کے فوائد]] بتائے۔ جسمانی رِگ نے پانچ مطالعات میں بیک وقت 1–3 طلبہ تک رسائی محدود کی، اور کم سماجی تعامل سب سے زیادہ بیان کردہ تدریسی چیلنج تھا، چھ میں ([[caee-digital-twins-stem-education-systematic-review-2026|پیلایو-گونزالیز وغیرہ (2026)]])۔
 - **ایجنٹ پر مبنی سمولیشن [[metacognition|میٹا کوگنیشن]] کے نظریے کو قابلِ آزمائش نظام کے طور پر ماڈل کر سکتا ہے۔** ایجنٹ پر مبنی، ڈیجیٹل ٹوئن سے متاثر فریم ورک جو پانچ سطحی AMERT ماڈل کو NetLogo سمولیشن کے ساتھ جوڑتا ہے، محققین کو سیکھنے والوں کے نمونے اور کام کی شرائط بدلنے اور میٹا علمی راستوں کا مشاہدہ کرنے دیتا ہے، تاہم مصنفین زور دیتے ہیں کہ پیداوار مفروضوں کی تشکیل ہے، حقیقی سیکھنے والوں کے بارے میں شہادت نہیں ([[agent-based-digital-twin-metacognition-2026|گو، 2026]])۔ سمولیشن ایسے نظریے کے لیے مجازی لیبارٹری بن جاتا ہے جس کا مشاہدہ بصورتِ دیگر مشکل ہے۔
-- **استدلالی فوائد تحریر شدہ کیسز کے اندر ناپے گئے۔** انڈرگریجویٹ [[medical-education|طبی تعلیم]] میں AI پر مبنی کلینیکل سمولیشن کے 30 مطالعات کا اسکوپنگ جائزہ 23 (76.7%) ایسے متن پر مبنی نقلی مریضوں یا چیٹ بوٹس پر کھڑے پایا، اور کیسز زیادہ تر محدود تھے، پیشگی منتخب دادہ عناصر اور محدود تغیر کے ساتھ ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]])۔ اس لیے رپورٹ شدہ کلینیکل استدلال کے فوائد کیسیٹ منظر نامے کے اندر کارکردگی بیان کرتے ہیں، غیر واضح منظر نامے کے انتظام کی نہیں۔ جائزے کا زیادہ پائیدار حصہ عملی شواہد ہیں: ٹائم اسٹیمپ شدہ لاگز اور نقلوں نے کمزور تشخیصی کارکردگی کے پیچھے تنگ ڈیٹا اکٹھا کرنا، غیر نظرثانی شدہ مفروضات اور حد سے زیادہ اعتماد ظاہر کیا، جنہیں تحریری امتحان نہیں دیکھ سکتا۔
+- **استدلالی فوائد تحریر شدہ کیسز کے اندر ناپے گئے۔** [[undergraduate-education|انڈرگریجویٹ]] [[medical-education|طبی تعلیم]] میں AI پر مبنی کلینیکل سمولیشن کے 30 مطالعات کا اسکوپنگ جائزہ 23 (76.7%) ایسے متن پر مبنی نقلی مریضوں یا چیٹ بوٹس پر کھڑے پایا، اور کیسز زیادہ تر محدود تھے، پیشگی منتخب دادہ عناصر اور محدود تغیر کے ساتھ ([[hernandez-ai-clinical-simulation-scoping-2026|Hernández Rincón et al., 2026]])۔ اس لیے رپورٹ شدہ کلینیکل استدلال کے فوائد کیسیٹ منظر نامے کے اندر کارکردگی بیان کرتے ہیں، غیر واضح منظر نامے کے انتظام کی نہیں۔ جائزے کا زیادہ پائیدار حصہ عملی شواہد ہیں: ٹائم اسٹیمپ شدہ لاگز اور نقلوں نے کمزور تشخیصی کارکردگی کے پیچھے تنگ ڈیٹا اکٹھا کرنا، غیر نظرثانی شدہ مفروضات اور حد سے زیادہ اعتماد ظاہر کیا، جنہیں تحریری امتحان نہیں دیکھ سکتا۔
 - **نصاب وہ اکائی ہے جو سمولیشن کی قدر طے کرتی ہے۔** Curricular Bridge Model دلیل دیتا ہے کہ سمولیشن پر منافع اس بات پر منحصر ہے کہ تجربات پروگرام بھر میں کیسے ترتیب دیے جاتے ہیں — سیاق کا دوبارہ استعمال، استدلالی تقاضوں میں تغیر، ترقی کو خوراک دینے والا ثبوت — نہ کہ پلیٹ فارم کی وفاداری پر ([[herrera-alcaino-simulation-curricular-coherence-2026|Herrera Alcaíno, 2026]])۔
 
 ### روابط
@@ -88,6 +89,12 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 سمولیشن پر مبنی سیکھائی اب مصنوعی مریضوں، طلبہ اور رول پلے ساتھیوں کو شامل کرتی ہے، اور [[ai-avatars-and-synthetic-instructors|AI اوتار اور مصنوعی اساتذہ]] دلیل دیتا ہے کہ اُن کی رضامندی، افشا اور شخصی وفاداری کے سوالات سازوسامان یا منظرنامے کی وفاداری سے الگ ہیں۔
 
 - **نقلی مریض ثبوت سے آگے نکل گئے۔** کاؤنسلر تعلیم میں GenAI پر 14 ذرائع کا اسکوپنگ جائزہ پایا کہ AI نقلی مریض غالب اطلاق ہیں، مگر کوئی مطالعہ تربیتی قابلیت نہیں ناپا، کوئی موازنہ حالت استعمال نہیں کی یا بحران اور خطرہ کی مناظر آزماتا نہیں ([[van-patten-freeman-rath-ai-counselor-education-scoping-2026|Van Patten-Freeman et al., 2026]])۔
+
+## جہاں سمولیشن درست لفظ رہنا چھوڑ دیتا ہے
+
+اِس ادب میں تین چیزوں کو سمولیشن کہا جاتا ہے، اور وہ مختلف مہارتیں سکھاتی ہیں۔ **مجازی لیبارٹری** آلے کی نقل کرتی ہے، چنانچہ ہر ریڈنگ حساب سے نکلتی ہے اور ہر ناکامی طراحی شدہ ہوتی ہے؛ یہ تجربے کا ماڈل ہے۔ **دور دراز لیبارٹری** کسی چیز کی نقل نہیں کرتی، کیونکہ سازوسامان اور پیمائش حقیقی ہیں اور صرف کمرہ غائب ہے۔ **ڈیجیٹل ٹوئن** کسی طبعی نظام کا زندہ کمپیوٹیشنل ہم منصب اُس کے ساتھ رکھتا ہے، چنانچہ طالب علم موازنہ کر سکتا ہے کہ ماڈل نے کیا پیش گوئی کی اور رگ نے کیا کیا۔
+
+یہ امتیاز اِس بات کے لیے اہم ہے کہ کوئی مطالعہ کیا دعویٰ کر سکتا ہے۔ جو موازنہ مجازی لیبارٹری کو ”سمولیشن“ اور دور دراز لیبارٹری کو ”ہاتھ سے“ کہے، وہ بیک وقت دو مختلف چیزیں آزماتا ہے، اور شائع شدہ مطالعات یہ معمول کے طور پر کرتے ہیں۔ [[virtual-labs|مجازی اور دور دراز لیبارٹریاں]] ترتیبوں اور اُن پر موجود ثبوت کا احاطہ کرتا ہے؛ سمولیشن اُس ماڈل کا احاطہ کرتا ہے جو دنیا کی جگہ لیتا ہے۔
 
 ## کیا تفویض نہیں کیا جا سکتا
 

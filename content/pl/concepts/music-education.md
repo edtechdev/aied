@@ -1,7 +1,7 @@
 ---
 title: Edukacja muzyczna (Music Education)
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-01T23:12:11-05:00"
+updated: "2026-12-10T22:31:30-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -59,7 +59,9 @@ Systemy adaptacyjne obiecują pętlę, której indywidualna praktyka nie dostarc
 
 ## Zaangażowanie, motywacja i klasa
 
-Badania klasowe skupiają się wokół motywacji, a nie osiągnięć. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang i Tang (2026)]] ankietowali 850 studentów muzyki na czterech chińskich uniwersytetach pięć razy w ciągu semestru i modelowali zaangażowanie w klasie, flow oraz postrzeganą inteligencję emocjonalną muzyczną jako równoległe procesy wzrostu — to najsilniejszy projekt w klastrze, wciąż oparty na samoopisie. [[chatgpt-music-education-junior-high-2026|Weng i Chiang (2026)]] pytali 508 uczniów tajwańskiego gimnazjum, co kształtowało ich stosunek do ChatGPT w uczeniu się tekstów piosenek, łącząc marketing doświadczeń (Sense, Feel, Think, Act i Relate) z [[technology-acceptance-model|modelem akceptacji technologii]]. [[middle-school-genai-steam-interactions-2026|Zhao i Li (2026)]] obserwowali dwunastu uczniów ósmej klasy w sześciu grupach współpracujących podczas dwóch modułów STEAM, jednego matematyczno-inżynierskiego i jednego matematyczno-muzycznego, mając najmniejszą próbę i jedyną bezpośrednią obserwację użycia.
+Badania klasowe skupiają się wokół motywacji, a nie osiągnięć. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang i Tang (2026)]] ankietowali 850 studentów muzyki [[undergraduate-education|studiów licencjackich]] na czterech chińskich uniwersytetach pięć razy w ciągu semestru i modelowali zaangażowanie w klasie, flow oraz postrzeganą inteligencję emocjonalną muzyczną jako równoległe procesy wzrostu — to najsilniejszy projekt w klastrze, wciąż oparty na samoopisie. [[chatgpt-music-education-junior-high-2026|Weng i Chiang (2026)]] pytali 508 uczniów tajwańskiego gimnazjum, co kształtowało ich stosunek do ChatGPT w uczeniu się tekstów piosenek, łącząc marketing doświadczeń (Sense, Feel, Think, Act i Relate) z [[technology-acceptance-model|modelem akceptacji technologii]]. [[middle-school-genai-steam-interactions-2026|Zhao i Li (2026)]] obserwowali dwunastu uczniów ósmej klasy w sześciu grupach współpracujących podczas dwóch modułów STEAM, jednego matematyczno-inżynierskiego i jednego matematyczno-muzycznego, mając najmniejszą próbę i jedyną bezpośrednią obserwację użycia.
+
+**Baza dowodowa jest mniejsza i węższa, niż sugeruje wolumen twierdzeń.** Przegląd systematyczny dziedziny utrzymał dziesięć badań empirycznych opublikowanych w latach 2020–2025, z których dziewięć oceniono wysoko w skali MMAT; były one skoncentrowane na chińskich uniwersytetach i podzielone między dwa pytania rzadko zadawane razem: czy SI zmienia uczenie się oraz czy studenci ją akceptują ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Niemal każdy wynik jest samoopisowy, a wniosek przeglądu jest warunkowy: korzyści pojawiają się tam, gdzie narzędzie jest dopasowane do zadania, które go potrzebuje. Akceptacja zależała od poczucia własnej skuteczności i gotowości, a nie od zmierzonej korzyści.
 
 ## Implikacje dla edukatorów muzyki
 

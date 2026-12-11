@@ -1,13 +1,13 @@
 ---
 title: 측정심리를 고려한 AI
 created: "2026-07-28T16:52:03-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ AI 시스템이 점점 더 많이 반응에 점수를 매기고, 난이도를 �
 - **라벨은 그 이름이 뜻하는 것보다 더 많거나 적게 측정할 수 있다.** [[ai-literacy|AI 리터러시]] 도구 12개의 구성개념 55개와 문항 272개를 임베딩한 결과, jangle 쌍(같은 라벨, 다른 측정)과 jingle 쌍(다른 라벨, 거의 동일한 문장)이 드러났고, 구성개념 구분이 문항 문장까지 살아남는지 확인하는 사전 수집 점검으로서 r = 0.49의 신뢰도를 복원했습니다([[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al. (2026)]]).
 - **결과물에 닻을 내리기를 거부하는 의존 척도.** 반성적, 신중한, 사려 없는, 협력적 사용이라는 네 요인이 800개 응답에서 나왔고 형태가 다른 과제에서도 유지되었으며(CFI = .91), 사용을 좋다 나쁘다로 라벨링하는 대신 과제 국면별 행동을 측정합니다([[genai-reliance-scale-problem-solving-2026|Hou et al. (2025)]]).
 - **잠재 능력 파이프라인과 표준 설정:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]]는 국가 시험에서 측정심리를 고려한 채점의 구체적인 템플릿을 제공합니다: [[rubrics|루브릭]] 문항 점수는 결코 직접 합산되지 않고, [[item-response-theory|IRT]] 모델에 입력되어 잠재 능력 추정치를 산출한 뒤 Bookmark 표준 설정 방법으로 숙달 / 숙달에 근접 / 미흡으로 절단하며, 합격은 최소 두 개 문항에서 숙달이고 나머지 하나는 최소한 숙달에 근접해야 합니다. 저자들은 이 파이프라인을 자동 형태로 재현하여(하위 절단점은 7개 이상 루브릭 문항을 맞힐 확률 67%, 상위 절단점은 10개 이상), AI와 인간의 문항 점수를 원시 일치율이 아니라 동일한 의사결정 기준에 대해 비교할 수 있게 했습니다.
-- **균형 지표는 보정된 것처럼 보이기만 하는 모형을 잡아냅니다.** GPT-4o와 Gemini 2.0 Flash에게 학부생 153명의 대화에서 학습 양식 차원을 추론하게 했을 때 중간 정도의 정확도가 나왔으나, 범주별 재현율은 그것이 다수 라벨 예측임을 보여 주었고, 직관형과 총체형 학습자는 과소 식별되었으며, 소수 예시 [[prompt-engineering|프롬프팅]]은 편향을 제거하기보다 때로 증폭했습니다([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi와 Robb (2026)]]).
+- **균형 지표는 보정된 것처럼 보이기만 하는 모형을 잡아냅니다.** GPT-4o와 Gemini 2.0 Flash에게 [[undergraduate-education|학부생]] 153명의 대화에서 학습 양식 차원을 추론하게 했을 때 중간 정도의 정확도가 나왔으나, 범주별 재현율은 그것이 다수 라벨 예측임을 보여 주었고, 직관형과 총체형 학습자는 과소 식별되었으며, 소수 예시 [[prompt-engineering|프롬프팅]]은 편향을 제거하기보다 때로 증폭했습니다([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi와 Robb (2026)]]).
 
 ## 연결
 

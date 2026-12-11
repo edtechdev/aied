@@ -1,7 +1,7 @@
 ---
 title: 학생 경험
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:18:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
-connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
+connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026, rojas-estrada-zmet-student-perceptions-genai-2026, cognitive-absorption-vision-ai-smart-glasses-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -49,6 +49,7 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **동기와 주체성:** [[ai-availability-student-motivation|AI 가용성과 동기]]는 AI를 사용할 수 있다는 것을 아는 것이 학생의 노력을 바꾸는지를 살핍니다. [[aied-unfinished-mission-bypass|AIED의 미완성 사명]]은 [[agency|학습자 주체성]]와 [[motivation|동기]]을 핵심 과제로 틀 짓습니다.
 - **인식과 태도:** [[genai-usage-design-students-survey|생성형 AI 사용 설문조사]]와 [[student-mental-models-genai|정신 모형 연구]]는 학생들이 AI를 어떻게 이해하고 신뢰하는지를 조사합니다.
 - **형평성 차원:** 학생 경험은 [[equity-in-ai-education|형평성]]과 교차합니다 — AI 접근과 효과는 학생 집단에 따라 다릅니다.
+- **분량과 범위는 다른 문제입니다.** 2026년에 다섯 친구 세쌍을 다룬 연구 뒤에 있는 고찰은 [[academic-integrity|학문적 진실성]]과 성과가 생성형 AI에 쏟아진 관심의 대부분을 흡수한 반면, 목적, 소속감, 참여, 관계, 자기 존중 — [[well-being|웰빙]] 프레임워크가 대학 생활의 실질로 다루는 조건들 — 은 거의 검토되지 않았음을 발견했습니다. 이 불균형은 실천적으로 중요합니다. 한 강좌가 설계하려는 측면들이 가장 연구가 적고, 근거가 가장 많은 측면들은 평가 정책이 이미 손대고 있는 것들이기 때문입니다([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 ## AI가 학생에게 미치는 영향의 방식들
 
@@ -59,7 +60,7 @@ AI는 인지적, 동기적, [[affective-computing|정서적]], 정체성, 사회
 ### 인지적 영향
 
 - **긍정적:** AI는 [[scaffolding|비계]]를 대어 [[feedback|피드백]], 힌트, 설명으로 학습을 지원하고, 이해와 연습, [[help-seeking|도움 요청]]을 뒷받침할 수 있습니다. 학생들은 AI로 [[ai-literacy|AI를 잘 쓰는 법을 배울 수 있고]], 잘 설계된 도구는 인지적 작업을 학습자가 계속하도록 합니다([[does-ai-help-students-learn|AI가 학생의 학습을 돕는가?]] 참조).
-- **부정적:** AI는 [[cognitive-offloading|과도한 의존과 인지 부하 전가]]를 유도할 수 있습니다. 학생들이 연습해야 하는 추론을 위임하는 것입니다. 이것이 바로 **수행–학습 격차**입니다. 학생들은 AI와 *함께할 때*는 더 잘하지만 이후 보조 없는 과제에서는 더 나빠집니다([[ai-misuse-learning-harm|AI 오용과 학습 피해]] 참조). 과도한 사용은 [[metacognition|메타인지]]과 [[self-regulated-learning|자기조절 학습]]도 침식할 수 있습니다.
+- **부정적:** AI는 [[cognitive-offloading|과도한 의존과 인지 부하 전가]]를 유도할 수 있습니다. 학생들이 연습해야 하는 추론을 위임하는 것입니다. 이것이 바로 **수행–학습 격차**입니다. 학생들은 AI와 *함께할 때*는 더 잘하지만 이후 보조 없는 과제에서는 더 나빠집니다([[ai-misuse-learning-harm|AI 오용과 학습 피해]] 참조). 과도한 사용은 [[metacognition|메타인지]]과 [[self-regulated-learning|자기조절 학습]]도 침식할 수 있습니다. 카메라가 장착된 스마트 안경을 사용한 학생 231명의 단일 집단 설문에서는 내재적 동기가 인지적 몰입을 부분적으로 매개로 지각된 학습과 연관된 반면, 외재적 동기는 그렇지 않았습니다([[cognitive-absorption-vision-ai-smart-glasses-2026|Zhao & Gui, 2026]]).
 
 ### 동기적 영향
 
@@ -104,6 +105,8 @@ AI는 인지적, 동기적, [[affective-computing|정서적]], 정체성, 사회
 - **부정적:** 과도하게 의존하거나 성찰하지 않는 AI 경험은 학생을 AI 없이 수행하는 데 더 서툴게, 독립적 추론을 덜 연습하게, 자신의 역량을 불확실하게 만들 수 있습니다([[ai-misuse-learning-harm|AI 오용과 학습 피해]] 참조).
 
 긍정적 프로필 안의 평균은 학생들이 불평하는 것을 가릴 수 있습니다. 해부학 프레임워크의 5차원 프로필에서 자율성은 5점 만점에 3.57로 이점 차원 가운데 가장 낮았고, 정보 과부하와 인지적 압박은 학생들이 가장 자주 꼽은 한계였습니다. 따라서 임상 통합을 가장 높게 평가한 집단이 같은 형식을 무겁다고도 묘사했습니다([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). 만족도 수치 하나라면 그것을 승인으로 보고할 것입니다.
+
+두 학생이 동일한 AI 사용을 서술하면서도 서로 다른 의미를 부여할 수 있습니다. 라틴 아메리카 네 대학의 학부생 20명을 대상으로 한 [[rojas-estrada-zmet-student-perceptions-genai-2026|ZMET 연구]]에서, 학생들은 도구에 세 가지 역할 가운데 하나 — 도구, 대화 상대, 이미 알고 있는 권위 — 를 부여했고, 그 역할에 따라오는 느낌은 행동보다 더 크게 달랐습니다. 시작할 수 있다는 안도감은 선을 넘는다는 불편함과 나란히 있었고, 둘 다 그들이 하는 일을 바꾸지 않았습니다. 방법도 주목할 만합니다. 은유 유도는 빈도에 관한 리커트 문항이라면 평평하게 만들었을 역할 부여를 드러냈습니다.
 
 **종합:** 같은 AI 도구도 설계와 사용에 따라 학생을 뒷받침하거나 잠식할 수 있습니다. 이를 관통하는 안전장치는 AI를 지원에 쓰는 동안([[scaffolding|비계를 대되 대신하지 말 것]]) 인지적으로 중요한 작업을 학습자가 계속하게 하는 것이며, 수행만이 아니라 영향의 전 범위에 주의를 기울이는 것입니다. 하나의 구성은 경험이 시작되는 지점을 옮깁니다. AI가 숙제를 돕는 것이 아니라 교육과정 독서 자체를 생성할 때, 학생들은 자신의 [[curriculum-design|교육과정]]의 감사자가 됩니다. [[sidorkin-ai-generated-course-readings-2026|Sidorkin (2026)]]의 대학원 수업에서 학생들은 생성된 텍스트의 맥락 특수성과 조정 가능성을 가치 있게 여겼고, 75퍼센트가 AI 동반 없이 비교되는 수업보다 더 많이 배웠다고 동의했지만, Wikipedia 링크와 동료 검토 인용이 라벨 없이 같은 목록에 나타났기에 맥락으로부터 출처의 질을 추론해야 했고, 24명의 설문 응답자 중 4명이 의존의 언어를 사용했으며, 그중 한 명은 자신을 "안심과 구조를 위해 AI에 다소 공동의존적"이라고 묘사했습니다.
 

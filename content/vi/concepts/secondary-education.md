@@ -1,14 +1,14 @@
 ---
 title: "Giáo dục trung học (Secondary Education)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-10T22:54:30-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: "concepts/secondary-education"
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -76,9 +76,11 @@ Cũng chính những học sinh này tiếp nhận nhanh nhất. Ở Thụy Sĩ,
 
 ## Sự lệch pha giữa mức độ tiếp nhận và bằng chứng, và việc thiết kế lại đánh giá
 
-Mức dùng ở bậc này gần như phổ cập; bằng chứng thì phần lớn chỉ là sự mô tả mức dùng đó. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca và cộng sự (2026)]] tổng hợp 33 nghiên cứu: 26 nghiên cứu mô tả công nghệ được dùng như thế nào, so với 7 nghiên cứu xem xét sự thay đổi ở học sinh, và chỉ 21 nghiên cứu thu thập dữ liệu lớp học gốc. Gần như tất cả đều do giáo viên khởi xướng và tiến hành đơn lẻ, và đó chính là mô thức mà con số tiếp nhận 84% che khuất — những giáo viên cá nhân thử nghiệm, chứ không phải các tổ bộ môn thiết kế lại.
+Mức dùng ở bậc này gần như phổ cập; bằng chứng phần lớn chỉ mô tả chính mức dùng đó. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca và cộng sự (2026)]] tổng hợp 33 nghiên cứu: 26 mô tả công nghệ được dùng thế nào, so với 7 xem xét sự thay đổi ở học sinh, và chỉ 21 thu thập dữ liệu lớp học gốc. Gần như tất cả đều do giáo viên khởi xướng và tiến hành đơn lẻ, đó là mô thức mà con số tiếp nhận 84% che khuất: giáo viên cá nhân thử nghiệm, không phải tổ bộ môn thiết kế lại.
 
-Những gì tổng quan này thực sự xác lập được thì đều có tính điều kiện. Phản hồi là ứng dụng mạnh nhất, với phản hồi từ vựng được cá nhân hóa gần như nhân đôi điểm số trong một nghiên cứu được đưa vào, trong khi việc ủy thác toàn phần làm thu hẹp việc học và việc so sánh hay bác bỏ đầu ra làm nó sâu hơn. Độ chính xác đi theo độ khó của nhiệm vụ chứ không theo môn học: BingChat và Bard đạt 92.11% trên các câu hỏi sinh học cơ bản, mọi công cụ đều xuống dưới 20% trên các mục bậc cao, và chấm điểm tự động đạt 50.8% đồng thuận với người đánh giá. Các khảo sát chỉ về độ sâu chứ không về liều lượng, bởi [[wu-genai-secondary-innovation-digital-literacy-2026|Wu và Zhang (2025)]] phát hiện độ sâu sử dụng đi cùng năng lực đổi mới tự đánh giá trong khi tần suất thì không, trong một thiết kế cắt ngang mà ở đó các đường dẫn chỉ nhắc lại các tương quan.
+Những gì tổng quan này thực sự xác lập được thì đều có tính điều kiện. Phản hồi là ứng dụng mạnh nhất, với phản hồi từ vựng được cá nhân hóa gần như nhân đôi điểm số trong một nghiên cứu được đưa vào, trong khi ủy thác toàn phần làm thu hẹp việc học và so sánh hay bác bỏ đầu ra làm nó sâu hơn. Độ chính xác đi theo độ khó của nhiệm vụ chứ không theo môn học: BingChat và Bard đạt 92.11% trên các câu hỏi sinh học cơ bản, mọi công cụ đều xuống dưới 20% trên các mục bậc cao, và chấm điểm tự động đạt 50.8% đồng thuận với người đánh giá. Các khảo sát chỉ về độ sâu chứ không về liều lượng, bởi [[wu-genai-secondary-innovation-digital-literacy-2026|Wu và Zhang (2025)]] phát hiện độ sâu sử dụng đi cùng năng lực đổi mới tự đánh giá trong khi tần suất thì không, trong thiết kế cắt ngang mà các đường dẫn chỉ nhắc lại tương quan.
+
+**Việc dùng được cấu trúc bởi sự giảm tải, không phải bởi ý định tiếp nhận.** Trong một khảo sát 3.415 học sinh trung học, giảm tải nhận thức có liên kết mạnh nhất với sáng tạo nội dung và giải quyết vấn đề (β = 0.615), sản xuất sáng tạo (β = 0.412) và viết lệnh (β = 0.407), trong khi kiến thức vận hành về GenAI liên kết mạnh nhất với đánh giá phê phán (β = 0.340). Mô hình giải thích 37.9% phương sai ở sáng tạo nội dung và 17.9% ở đánh giá phê phán, và các tác giả coi các đường dẫn là đặc tả định hướng, không phải hiệu ứng nhân quả ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby và cộng sự, 2027]]).
 
 Việc tiếp nhận đi theo ý định; nỗi lo tác động về sau. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang và An (2026)]] phát hiện [[anxiety-and-stress|nỗi lo về AI]] không liên quan tới ý định (β = 0.056, p = 0.123) nhưng lại tiêu cực với cả ba hành vi, mạnh nhất là với việc áp dụng đầu ra (β = −0.247), trong một mô hình mà tính hữu ích dẫn dắt và kỳ vọng của người lớn vượt trên năng lực. Việc đo lường cũng chỉ ở mức thử nghiệm: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi và Taibi (2026)]] giữ lại ba nhân tố từ một thang thái độ 19 mục trên 93 học sinh, không có mô hình khẳng định nào.
 

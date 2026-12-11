@@ -1,7 +1,7 @@
 ---
 title: 批判的教育学
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:51:44-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -21,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
@@ -82,7 +82,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 批判的教育学の下では、教育者はAI技能の中立な伝達者ではなく、学習者がAIの政治性を問うのを助ける批判的な対話者および促進者です。これはナレッジベースの[[teacher-role|教師の役割]]と[[ai-literacy|AIリテラシー]]の構成概念、そして[[equity-in-ai-education|エクイティ]]と[[reducing-ai-misuse|AIの誤用の削減]]に関するより広い懸念に接続します。教育者の仕事は、共同体が集団としてAIに問い、それを Appropriationし、あるいは拒むことのできる空間を涵養することです。教育を想像力と社会変革の場であり続けましょう。[[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.（2026年）]]はその役割に実践的な条件を加えます。開かれた批判的なAIリテラシーの仕事は、教育者がAIの専門家として到着することを必要としません。生徒と並んで探究することを厭わないことだけを必要とします — 一つの特定のシステムについての共同の生徒–教師による調査、電子式の「ハル・パス」（すべてがAIというわけではない）が[[misconceptions|誤概念]]を表面化させ乗り越えながら、技術的な知識を深めたのです。[[miles-prompt-literacy-human-centered-genai-framework-2026|Miles、Haber-Curran and Arar（2026年）]]はその役割に構成主義的でケアの倫理の形を与えます。彼らは[[prompt-engineering|プロンプト・リテラシー]]を技術的な最適化の技能ではなく、修辞的で倫理的で内省的な過程として扱い、枠組みの最終段階で生徒が教官とともにパーソナルAI利用ポリシーを共同設計し、教室のAI利用を統べる規範が彼らに発布されるのではなく、それらが統べる人々によって書かれるようにするのです。
 
-## よくある誤解
+## 実践への示唆
 
 **教員向け**
 
@@ -100,7 +100,9 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 - 平均的な利用だけでなく、教室における関与の様式の分布を報告してください。平均値は、批判的な実践が存在するかどうかを覆い隠してしまうからです。
 
-## 実践への示唆
+批判的AIリテラシーは、この教育学的な構えをAIシステムに固有に適用したものです。教室での実践とエビデンスについては[[critical-ai-literacy|批判的AIリテラシー]]を参照してください。
+
+## よくある誤解
 
 **「AIを批判的に使うとは、利用を減らすことである。」** 批判的な関与は利用の様式であり、利用の量ではありません。ルーマニアの前期中等教育を対象とした研究の**42の教室エピソード**のうち、**15（35.71%）がAI依存**、**16（38.10%）がAI強化**であり、**AI批判はわずか11（26.19%）**にとどまりました。つまり、強化されたエピソードも批判的なエピソードもいずれも道具を利用しており、違いは学生がそれを問い直したかどうかにあります。批判的な様式の乏しさは、利用の問題ではなく教育の問題なのです。
 

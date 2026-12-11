@@ -1,7 +1,7 @@
 ---
 title: "学部教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-19T04:10:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-15T06:35:59-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *これは英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **統合:** 学部教育は、AIが最大規模の授業と最も標準化された[[assessment|評価]]に出会う場である。共通のルーブリックに対して1人の教員が数百人の学生を教える、1年次・2年次のゲートウェイ科目がその舞台となる。この水準での試行は、モデルではなく設計によって結果が分かれる。ある科目独自の教授法から構築されたチューターは授業内の[[active-learning|能動的学習]]を上回った一方、授業への統合なしに導入された、科目内容に十分基づくコースアシスタントは成績と参加を低下させた。最も強い証拠は大規模な[[feedback|フィードバック]]、[[help-seeking|援助要請]]の[[scaffolding|足場かけ]]、検証済みの学習教材、そして事務上の締切を動かすアウトリーチに関するものであり、最も弱いのは、汎用アシスタントが学生が自力でできることを高めるという主張に関するものである。
+> **統合:** 学部教育は、AIが最大規模の授業と最も標準化された[[assessment|評価]]に出会う場である。共通の[[rubrics|ルーブリック]]に対して1人の教員が数百人の学生を教える、1年次・2年次のゲートウェイ科目がその舞台となる。この水準での試行は、モデルではなく設計によって結果が分かれる。ある科目独自の教授法から構築されたチューターは授業内の[[active-learning|能動的学習]]を上回った一方、授業への統合なしに導入された、科目内容に十分基づくコースアシスタントは成績と参加を低下させた。最も強い証拠は大規模な[[feedback|フィードバック]]、[[help-seeking|援助要請]]の[[scaffolding|足場かけ]]、検証済みの学習教材、そして事務上の締切を動かすアウトリーチに関するものであり、最も弱いのは、汎用アシスタントが学生が自力でできることを高めるという主張に関するものである。
 
 ## 検討すべき問い
 
@@ -111,7 +111,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 ## 関連
 
-学部は、異なる方法で研究されてきた2つの段階のあいだに位置する。[[secondary-education|中等教育]]は、義務的な出席、ツールを媒介する成人、そして導入の単位としての教室を前提とする。学部教育は、自分で時間を決める学習者を前提とし、科目を単位として扱う。[[higher-ed|高等教育]]はより広い枠組み — [[governance|aIガバナンス]]、[[educational-development|教員開発]]、調達、専門職プログラム — であり、採点の正確さと[[educational-policy-ai|機関ポリシー]]に関する証拠の大半はそこにある。[[graduate-education|大学院教育]]は作業の単位を履修から指導付き研究へ移し、そこでは問いが判断力になる。[[education-levels|教育の水準]]は段階の全体を示している。
+学部は、異なる方法で研究されてきた2つの段階のあいだに位置する。[[secondary-education|中等教育]]は、義務的な出席、ツールを媒介する成人、そして導入の単位としての教室を前提とする。学部教育は、自分で時間を決める学習者を前提とし、科目を単位として扱う。[[higher-ed|高等教育]]はより広い枠組み — [[governance|aIガバナンス]]、[[educational-development|教員開発]]、調達、[[professions-education|専門職プログラム]] — であり、採点の正確さと[[educational-policy-ai|機関ポリシー]]に関する証拠の大半はそこにある。[[graduate-education|大学院教育]]は作業の単位を履修から指導付き研究へ移し、そこでは問いが判断力になる。[[education-levels|教育の水準]]は段階の全体を示している。
 
 ## 実践への示唆
 

@@ -1,7 +1,7 @@
 ---
 title: "এআই অ্যাভাটার ও কৃত্রিম প্রশিক্ষক"
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-11-25T12:21:29-05:00"
+updated: "2026-12-10T21:08:54-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -16,7 +16,7 @@ contributors: [editor]
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -44,7 +44,7 @@ ai_assist:
 
 ## একটি কৃত্রিম মানুষ যে ছয়টি ভূমিকা নিতে পারে
 
-**পর্দায় প্রশিক্ষক।** একটি ক্লোন করা উপস্থাপক রেকর্ড করা ভিডিও পরিবেশন করেন। একটি বড় অনলাইন স্নাতক কোর্সে, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] প্রশিক্ষকের ক্লোন করা HeyGen অ্যাভাটার দিয়ে প্রতিটি বিষয়ের তিনটি ডোমেইন-উপযোগী রূপ তৈরি করেন, প্রকাশের আগে পর্যালোচনা করেন এবং LMS-এ পাঠান।
+**পর্দায় প্রশিক্ষক।** একটি ক্লোন করা উপস্থাপক রেকর্ড করা ভিডিও পরিবেশন করেন। একটি বড় অনলাইন [[undergraduate-education|স্নাতক]] কোর্সে, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] প্রশিক্ষকের ক্লোন করা HeyGen অ্যাভাটার দিয়ে প্রতিটি বিষয়ের তিনটি ডোমেইন-উপযোগী রূপ তৈরি করেন, প্রকাশের আগে পর্যালোচনা করেন এবং LMS-এ পাঠান।
 
 **টিউটর বা শিক্ষাগত এজেন্ট।** [[elevate-genai-virtual-tutors|ELEVATE]] একটি 3D অ্যাভাটার টিউটর তৈরি করে যা সম্পূর্ণভাবে স্থানীয় হার্ডওয়্যারে চলে, যেখানে একটি শিক্ষক-মুখী স্তর ব্যক্তিত্ব, কণ্ঠস্বর, অবস্থান ও গতি নিয়ন্ত্রণ করে। [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] নিমজ্জনমূলক মিডিয়ায় একই ভূমিকা বর্ণনা করে: একটি এজেন্ট যা পথ দেখায়, প্রশ্ন করে এবং ব্যাখ্যা করে।
 
@@ -52,7 +52,7 @@ ai_assist:
 
 **সিমুলেটেড শিক্ষার্থী।** [[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et al. (2026)]] 21 জন [[teacher-education|প্রাক-সেবা শিক্ষককে]] "Marco" নামের একজন নিম্ন-মাধ্যমিক শিক্ষার্থীর সঙ্গে দশ মিনিটের ভয়েস কথোপকথন দেন, যে অভিবাসীদের সম্পর্কে অবমাননাকর মন্তব্য করে।
 
-**ভূমিকা-অভিনয় সঙ্গী।** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] শিশুদের একটি রোবোটিক অ্যাভাটার পুতুলের মতো নিয়ন্ত্রণ করতে দেয় যাতে তারা bystander হস্তক্ষেপের মহড়া দিতে পারে। ACLIME এটিকে দ্বিতীয় মিথস্ক্রিয়া মোড বলে: একটি এজেন্ট যা [[situated-learning|পরিস্থিতিভিত্তিক]] সংলাপের জন্য নির্দিষ্ট ভূমিকা ধারণ করে।
+**ভূমিকা-অভিনয় সঙ্গী।** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] শিশুদের একটি রোবোটিক অ্যাভাটার পুতুলের মতো নিয়ন্ত্রণ করতে দেয় যাতে তারা পাশে-দর্শকের হস্তক্ষেপের মহড়া দিতে পারে। ACLIME এটিকে দ্বিতীয় মিথস্ক্রিয়া মোড বলে: একটি এজেন্ট যা [[situated-learning|পরিস্থিতিভিত্তিক]] সংলাপের জন্য নির্দিষ্ট ভূমিকা ধারণ করে।
 
 **মূল্যায়ন সহযোগী।** SOPHIE বিচারক ট্রান্সক্রিপ্টগুলো একটি যোগাযোগ [[rubrics|রুব্রিকের]] বিপরীতে স্কোর করেন। [[voice-based-ai-feedback-interviews-higher-ed-2026|Tamme et al. (2026)]] একটি ভয়েস এজেন্ট প্রস্তাব করেন যা একটি [[self-report-measures|লিখিত সমীক্ষা]] পরিচালনার বদলে শিক্ষার্থীদের একটি কোর্স সম্পর্কে সাক্ষাৎকার নেয়।
 

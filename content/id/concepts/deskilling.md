@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Tiga tingkat kehilangan yang terpisah berulang dalam studi-studi ini, dan sering
 **Individu.** Orang itu tidak lagi dapat melakukan tanpa bantuan apa yang sebelumnya dapat dilakukannya, atau tidak pernah mempelajarinya. Bukti langsung di sini bersifat eksperimental dan baru.
 
 **Peran.** Suatu pekerjaan diklasifikasi ulang sehingga bagian yang menuntut pertimbangan berpindah ke mesin dan orangnya menyimpan sisanya. Dalam [[professional-training|pelatihan profesional]] dan [[vocational-education|pendidikan vokasi]], kehilangannya bukan lupa melainkan perubahan pada apa yang dilatih peran itu sehari-hari.
+
+Akademisi menggambarkan tingkat peran itu dari dalam. Dalam survei pertanyaan terbuka terhadap seluruh 205 staf di satu sekolah manajemen Inggris, 43 responden mempertahankan interpretasi, kontekstualisasi, dan kepengarangan akhir atas kasus mereka sendiri sambil menyerahkan pendrafan, peringkasan, dan penulisan pertanyaan. Mereka menamai kehilangannya sebagai kognitif alih-alih editorial: meringkas menghapus pembacaan yang dengannya pertimbangan disipliner dipertahankan, dan penggunaan yang terbiasa akan menghambat refleksi yang menjadi sandaran pekerjaan itu ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang dan Christopoulou, 2026]]). Ini adalah laporan diri tentang kehilangan yang ditakuti alih-alih yang teramati, sehingga ia menempatkan praktik yang diperkirakan responden akan berhenti mereka lakukan. Pada tingkat peran, kehilangan itu juga dapat muncul sebagai perataan: dalam survei terhadap 904 guru universitas Tiongkok, penggunaan AI generatif berfrekuensi tinggi melemahkan kaitan antara tekno-efikasi dan cognitive crafting yang memprediksi inovasi pedagogis ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie dan Zhao, 2026]]).
 
 **Profesi.** Anggota junior melewati pergulatan yang dahulu menghasilkan keahlian senior, sehingga stok orang dalam bidang itu yang mampu memeriksa mesin menipis. Ini masalah aksi kolektif, bukan kegagalan pribadi.
 
@@ -93,7 +95,7 @@ Alatnya tidak menentukan arah; mode interaksinya yang menentukan. Dalam survei a
 
 Dua mekanisme dapat diuji alih-alih bersifat aspirasional. Membuat konsekuensinya terlihat sebelum setiap pilihan memangkas offloading dan menaikkan keberhasilan tanpa bantuan di kemudian hari, yang mengubah keputusan itu sendiri menjadi pelajaran. Menuntut permintaan yang spesifik adalah yang lain: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] hanya campur tangan ketika sebuah pertanyaan terlalu kabur, dan mendefinisikan [[help-seeking|mencari bantuan]] yang tertarget berdasarkan komponen pengetahuan yang dibutuhkan seorang siswa dan jenis perancah yang diinginkannya.
 
-Satu peringatan layak diletakkan di sini. [[hahn-ai-worked-examples-physics-undergraduate-2026|Sebuah contoh yang dikerjakan cerdas yang disampaikan chatbot]] dalam mata kuliah elektrodinamika sarjana tidak menghasilkan keunggulan belajar atas contoh statis; hanya kegunaannya yang naik. "Didukung AI" bukan dengan sendirinya bahan aktifnya.
+Satu peringatan layak diletakkan di sini. [[hahn-ai-worked-examples-physics-undergraduate-2026|Sebuah contoh yang dikerjakan cerdas yang disampaikan chatbot]] dalam mata kuliah elektrodinamika [[undergraduate-education|sarjana]] tidak menghasilkan keunggulan belajar atas contoh statis; hanya kegunaannya yang naik. "Didukung AI" bukan dengan sendirinya bahan aktifnya.
 
 ## Menggunakan AI dengan baik adalah keterampilan yang harus diajarkan
 

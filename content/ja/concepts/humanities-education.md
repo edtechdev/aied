@@ -1,14 +1,14 @@
 ---
 title: 人文科学教育
 created: "2026-10-10T22:38:05-04:00"
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -18,6 +18,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
+technology: [generative-ai]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -55,7 +56,7 @@ connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanit
 
 [[corbin-essay-time-genai-2026|Corbin ら（2026年）]]はこの主張を絞り込みます。評価対象のエッセイはすでに論旨と根拠を並べるレポートへと縮約していたため、GenAIが模擬するのはエッセイ的な思考ではなくレポートというジャンルだ、というのです。二つの研究を併せて読むと、脆弱な成果物とは、その思考がすでに定式化してしまっているものだということになります。
 
-機関としての戦略も記録されています。[[ai-digital-transformation-liberal-arts-lingnan-2026|Qin（2026年）]]は、Lingnan Universityがデジタル時代において研究集約型のリベラルアーツ機関へと自らを再定位させ、学部生にGenAIリテラシーを必修とし、潜在空間、拡散モデル、プロンプティング、ファインチューニング、バイアス、誤情報を扱う1年次の必修科目を設けていることを描いています。そこで示される論点は、この転換が技術中心ではなく知的なものであるということです。
+機関としての戦略も記録されています。[[ai-digital-transformation-liberal-arts-lingnan-2026|Qin（2026年）]]は、Lingnan Universityがデジタル時代において研究集約型のリベラルアーツ機関へと自らを再定位させ、[[undergraduate-education|学部生]]にGenAIリテラシーを必修とし、潜在空間、拡散モデル、プロンプティング、ファインチューニング、バイアス、誤情報を扱う1年次の必修科目を設けていることを描いています。そこで示される論点は、この転換が技術中心ではなく知的なものであるということです。
 
 ## 人文科学の教育者にとっての含意
 

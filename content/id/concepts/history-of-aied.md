@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T19:13:55-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Kedatangan [[generative-ai|AI generatif]] — keluarga luas yang mencakup [[llm|
 
 **Jenis kapabilitas baru.** Sistem AIED sebelumnya memodelkan kognisi dan menyampaikan pengajaran terstruktur (tradisi Anderson). LLM melakukan generasi terbuka — menghasilkan esai, penjelasan, kode, dan dialog — yang mengedepankan agensi dan kreativitas pembelajar (tradisi Papert) dengan cara yang tidak dapat dilakukan ITS sebelumnya. Inilah sebabnya momen sekarang menyalakan kembali ketegangan kendali-vs-agensi begitu tajam: alat yang sama dapat diterapkan sebagai tutor cerdas generasi berikutnya (mengendalikan hasil) atau sebagai rekan penulis kreatif dan mitra berpikir (memperkuat agensi).
 
-**Pembalikan persamaan akses.** Secara historis, tutoring terpersonalisasi langka dan mahal; GenAI membuat dukungan adaptif satu-satu nyaris gratis dan universal — sangat menurunkan hambatan aksesibilitas dan biaya yang membentuk AIED sebelumnya. Namun ia juga menghadirkan risiko baru: [[bias-mitigation|bias algoritmik]], [[hallucination-risk|halusinasi]], pengawasan, pengumpulan data, dan penurunan keterampilan pendidik.
+**Pembalikan persamaan akses.** Secara historis, tutoring terpersonalisasi langka dan mahal; GenAI membuat dukungan adaptif satu-satu nyaris gratis dan universal — sangat menurunkan hambatan aksesibilitas dan biaya yang membentuk AIED sebelumnya. Namun ia juga menghadirkan risiko baru: [[bias-mitigation|bias algoritmik]], [[hallucination-risk|halusinasi]], pengawasan, pengumpulan data, dan [[deskilling|penurunan keterampilan]] pendidik.
 
 **Kekhawatiran yang diperbarui tentang literasi AI dan penyalahgunaan.** Era AI generatif membuat [[ai-literacy|literasi AI]] mendesak dan membingkai ulang debat [[academic-integrity|integritas akademik]] (deteksi vs. dialog), sekaligus menghidupkan kembali kekhawatiran lama tentang otomasi, standardisasi, dan ketergantungan epistemik. Ini adalah ungkapan modern dari ketegangan asli bidang ini.
 
@@ -76,7 +76,7 @@ Kedatangan [[generative-ai|AI generatif]] — keluarga luas yang mencakup [[llm|
 - **Timbang kendali terhadap agensi secara sengaja.** Apakah AI seharusnya mengoptimalkan ke arah hasil standar atau memungkinkan hasil beragam yang diarahkan pembelajar adalah pilihan sungguhan dengan konsekuensi institusional dan politis, bukan keniscayaan teknis.
 - **Peliharalah agensi pembelajar.** Perlawanan berulang terhadap standardisasi dan kendali demi pendekatan terbuka yang berpusat pada pembelajar adalah benang yang tahan lama dan layak dipertahankan.
 
-## Menerapkannya dalam Praktik
+## Implikasi untuk Praktik
 
 **Bagi instruktur dan perancang instruksional**
 

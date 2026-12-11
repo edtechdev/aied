@@ -1,7 +1,7 @@
 ---
 title: การศึกษาวิศวกรรมศาสตร์ (Engineering Education)
 translation_of: concepts/engineering-education
-source_updated: "2026-12-01T18:15:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-literacy, educational-development]
@@ -19,9 +19,9 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [problem-based-learning, stem-education, cs-education, design-education, math-education, physics-education, professional-training, educational-development, assessment, ethics, higher-ed, ai-education, generative-ai]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engineering-ai-curriculum-2026, pbl-biomedical-engineering-genai-2026, engineering-faculty-metaphors-ai-understanding-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ethical-use-ai-engineering-education-review-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-engineering-computing-workforce-grey-literature-2026, ai-engineering-education-balancing-act, structured-ai-demonstrations-engineering-mechanics, isaza-chatgpt-engineering-prompting-2026, liu-ai-sustainable-engineering-education-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, genai-xr-architectural-design-education-2026, habit-over-intention-genai-help-seeking-engineering-2026, chiguer-re-tutor-engineering-diagnostic-reasoning-2026]
 created: "2026-12-01T20:02:20-05:00"
-updated: "2026-12-01T20:02:20-05:00"
+updated: "2026-12-10T23:05:13-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -52,8 +52,9 @@ updated: "2026-12-01T20:02:20-05:00"
 
 - **อุปมาของนักศึกษาเองเกินกว่าสิ่งที่เครื่องมือมอบให้:** [[ai-engineering-education-balancing-act|Kudina (2026)]] พบว่านักศึกษาวิศวกรรม 100 คนให้ความสำคัญกับ LLM มากที่สุดเพื่อการสนับสนุนการเขียน การทำให้แนวคิดชัดเจน และการเขียนโค้ด แต่กลับจัดวางมันเป็น "ผู้หยั่งรู้" (oracle) และ "ผู้สอน" — อำนาจและ[[personalized-learning|การปรับให้เฉพาะบุคคล]]ที่เครื่องสร้างข้อความเชิงความน่าจะเป็นให้ไม่ได้ "การมองโลกในแง่ดีอย่างโหดร้าย" ที่ขึ้นกับทักษะการตรวจสอบยืนยันซึ่งนักศึกษายังสร้างอยู่
 
-- **ฝังเอไอไว้ในสาขาวิชา ไม่ใช่วางไว้ข้าง ๆ:** [[curriculum-design|หลักสูตร]]วิศวกรรมความร้อนแบบโครงงานได้พับการเรียนรู้ของเครื่องเข้าไปในหัวข้อความร้อนที่มีอยู่แล้วในระดับเบื้องต้น การประยุกต์ และขั้นสูง แทนการเพิ่มรายวิชาวิทยาการคอมพิวเตอร์ และนักศึกษาระดับปริญญาตรีที่ผ่านเกณฑ์เข้าขั้นต่ำเท่านั้นสร้างโครงงานได้อ่อนกว่ารุ่นบัณฑิตศึกษา ([[mechanical-engineering-ai-curriculum-2026|Li และคณะ (2026)]])
+- **ฝังเอไอไว้ในสาขาวิชา ไม่ใช่วางไว้ข้าง ๆ:** [[curriculum-design|หลักสูตร]]วิศวกรรมความร้อนแบบโครงงานได้พับการเรียนรู้ของเครื่องเข้าไปในหัวข้อความร้อนที่มีอยู่แล้วในระดับเบื้องต้น การประยุกต์ และขั้นสูง แทนการเพิ่มรายวิชาวิทยาการคอมพิวเตอร์ และนักศึกษา[[undergraduate-education|ระดับปริญญาตรี]]ที่ผ่านเกณฑ์เข้าขั้นต่ำเท่านั้นสร้างโครงงานได้อ่อนกว่ารุ่นบัณฑิตศึกษา ([[mechanical-engineering-ai-curriculum-2026|Li และคณะ (2026)]])
 - **[[intelligent-tutoring|การสอนด้วยเอไอ]]และข้อมูลป้อนกลับสำหรับรายวิชาวิศวกรรมเชิง[[quantitative-research|ปริมาณ]]:** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin และคณะ (2026)]] นำเสนอ Arthur ผู้ช่วยสอนด้วยเอไอที่ให้ข้อมูลป้อนกลับเฉพาะบุคคลแบบทันทีต่อ Calculated Formula Questions ในรายวิชาเศรษฐศาสตร์วิศวกรรมระดับปริญญาตรี — โดเมนที่การแก้ปัญหาด้วยกระดาษและดินสอแบบไม่มีโครงสร้างเคยขัดขวางการสนับสนุนด้วยเอไอมาก่อน กระบวนการครบวงจรของระบบ (การคัดเลือกงานเขียนด้วยมือที่เคยให้คะแนนแล้ว การเพิ่มข้อมูลด้วย[[machine-learning|การเรียนรู้ของเครื่อง]]แบบสุ่มปิดบัง โครงสร้างวินิจฉัย XGBoost รายข้อ และส่วนติดต่อเว็บคลังข้อสอบแบบบทสนทนา) เสนอเส้นทางที่ขยายได้สำหรับ[[ai-feedback-quality|ข้อมูลป้อนกลับจากเอไอ]]ในรายวิชาวิศวกรรมที่ขาดข้อมูลดิจิทัลเชิงโครงสร้าง และกรอบนี้ถูกออกแบบให้ขยายไปยัง CFQ ในสาขาวิศวกรรมอื่นได้
+- **การสอนที่จำกัดด้วยพรอมต์สามารถขยับนักศึกษาจากการแก้จุดบกพร่องไปสู่กลไกได้** ในการศึกษาเชิงออกแบบแบบแขนเดียว นักศึกษาวิศวกรรมชั้นปีสุดท้าย 18 คนที่ทำงานกับผู้ช่วยที่ถูกพรอมต์แบบโสกราตีส เปลี่ยนไปสู่คำอธิบายเชิงสาเหตุรากในสถานการณ์พลังงานหมุนเวียน โดยไม่มีเงื่อนไขเปรียบเทียบหรือการทดสอบความคงทน ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer และคณะ, 2026]])
 
 - **เอไอเพื่อความยั่งยืน แบบบูรณาการไม่ใช่แบบแยกโมดูล** กรอบ AI-SEE สี่เสาหลัก (ขับเคลื่อนด้วยปัญญา เสริมพลังด้วยความเขียวขจี นำด้วยความรับผิดชอบ บูรณาการกับการปฏิบัติ) กระจายเอไอทั่วหลักสูตรวิศวกรรม ในกรณีศึกษาวิศวกรรมคมนาคมที่มีนักศึกษา 144 คน นักศึกษารายงานการมีส่วนร่วมทั้งในระดับส่วนบุคคล วิชาการ วิชาชีพ และสังคม โดยการให้เหตุผลเรื่องความยั่งยืนถูกนำไปสู่ครอบครัวและเครือข่ายเพื่อน ([[liu-ai-sustainable-engineering-education-2026|Liu และคณะ (2026)]])
 - **สตูดิโอที่เต็มไปด้วยเครื่องมืออาจลดความเชื่อในสมรรถนะโดยไม่ทำให้ชิ้นงานดีขึ้น** ใน[[arts-and-media-education|สตูดิโอการออกแบบ]]สถาปัตยกรรมที่มีนักศึกษา 27 คน ทีมที่ใช้กระบวนการ generative-AI ร่วมกับ[[virtual-and-augmented-reality|XR]] แสดงการลดลงก่อน–หลังที่มากกว่าใน[[self-efficacy|ความเชื่อในสมรรถนะของตนเอง]]ด้านการออกแบบ (β = −1.675) และความคาดหวังต่อผลลัพธ์ (β = −2.088) เมื่อเทียบกับกลุ่มควบคุม ขณะที่ชุดหูฟังหนึ่งชุดต่อนักศึกษาหนึ่งคนไม่ได้สร้างการทำงานร่วมกันแบบประสาน ([[genai-xr-architectural-design-education-2026|Xiao และคณะ, 2026]])

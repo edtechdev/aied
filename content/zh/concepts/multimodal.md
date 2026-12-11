@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 多模态人工智能
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-10T17:45:49-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -77,6 +77,8 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 在有图像时，推理模型 o4-mini 解出 57.7% 的题目，o3 解出 52.4%，而非推理家族为 34.0%–42.6%；当图形被隐去时，模型在 95.4%–98.9% 的运行中拒绝作答而非猜测——这种弃答模式可被导师读作缺失情境的信号，而不是学习者的错误。
 
 实际的设计含义是在多模态辅导中设置一个**视觉 grounding 检查点**：一个刻意步骤，系统在尝试求解之前先描述它看到什么，使学生或人类监督者有机会纠正感知错误。（[[syal-multimodal-dialogue-stem-2026|Syal (2026)]]）
+
+- **照片是比渲染图形更严苛的考验。** 在 100 道由学生拍照并与干净数字副本配对的作业题上，15 个前沿模型损失了 21.0 至 60.0 个百分点的准确率（平均 33.9），而在经审计的配对失败中，87.8% 是感知性的 — 字形误读、空间关系颠倒，或把铅笔痕迹当作印刷内容（[[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]）。
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu 等人（2026）]]补充了一个先决约束：一个公式、图形或单位可能出现在报告中却从未从处理过的文档中被检索出来，因此与教师的分歧可能是提取失败而非推理失败 — 这使提交格式成为评估设计的一部分。
 

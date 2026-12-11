@@ -1,7 +1,7 @@
 ---
 title: Kimya Eğitimi
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:39:33-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -10,7 +10,7 @@ discipline: [chemistry education, stem education, teacher education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Kimya eğitimi, **soyut kavramsal içerik**, **özelleşmiş sembolik temsil** v
 ### Temel araştırma temaları
 
 **YZ destekli laboratuvar ve deneysel tasarım**, kimya eğitimi araştırmalarının kendine özgü bir gücüdür. **[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]**, YZ [[conversational-ai|sohbet botlarını]] üst düzey bir analitik kimya laboratuvarına entegre etmiştir: öğrenciler YZ’yi **laboratuvar el kitapları tasarlamak** için kullanmış, bunları uygulamalı olarak hayata geçirmiş ve belgelendirme profesyonellerince doğrulanmalarını sağlamıştır; bu durum deneysel özgüveni ve [[critical-thinking|eleştirel düşünme]]/[[problem-solving|problem çözme]] becerilerini önemli ölçüde artırırken, personelin rollerini “tarif” gösteriminden rehberliğe doğru kaydırmıştır. [[philosophy-experimentation-ai-chemistry-2026|Deney felsefesi]] ekseni, YZ’nin kimya deneylerinin epistemolojisini, ontolojisini (YZ tahminlerinin “liminal” bir uzayda olması) ve yöntembilimini nasıl yeniden şekillendirdiğini inceler ve **[[agency|etkenlik kayması]]** ile aşırı güven konusunda uyarır.
+
+**Pratik sınavın belgelendirdiği şey.** Analitik kimyanın imza değerlendirmesi laboratuvar pratiğidir ve Luzyanin bunun yanlış yapıyı puanladığını savunur: basılı bir yöntemi hedef verim ve saflığa kadar tekrarlayan öğrenci bir tarife uyduğunu göstermiştir, oysa cihaz kullanımı, arıza bulma ve güvenlik yargısı — analitik bir laboratuvarın işe aldığı şeyler — kayda geçmez. Önerilen çözüm, pratiği açık kitap yapmak, öğrencilerin bir yöntemi uyarlayıp savunduğu [[inquiry-based-learning|sorgulamaya dayalı laboratuvar çalışmasına]] yerleştirmek ve bir [[oral-assessment|sözlü savunma]] eklemektir. Sav, atıf yapılan çalışmalardan ve yazarın öğretiminden derlenmiştir; yeniden tasarım değerlendirilmemiştir ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]]).
 
 **Bağlam temelli ve sorgulama temelli öğretim**, YZ’yi yapılandırılmış [[pedagogy|pedagojiler]] içinde kullanır. **[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]**, 10. sınıf kimya dersi için **7E öğretim modelini** PhET simülasyonları ve ChatGPT ile birleştirerek, yalnızca sorgulama temelli veya geleneksel öğretime kıyasla önemli ölçüde daha yüksek başarı ve katılım bulmuştur — bu da bağlamlandırmanın, yapılandırılmış sorgulamanın ve uyarlanabilir YZ’nin sinerjisini göstermektedir. Bu bulgu [[constructivist|yapılandırmacılık]] ve [[personalized-learning|kişiselleştirilmiş öğrenme]] çerçevelerine bağlanır.
 

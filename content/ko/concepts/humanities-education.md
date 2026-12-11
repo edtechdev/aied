@@ -1,14 +1,14 @@
 ---
 title: 인문학교육
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-08T10:12:52-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -18,6 +18,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
+technology: [generative-ai]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -55,7 +56,7 @@ connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanit
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]]는 주장을 좁힙니다. 평가되는 에세이는 이미 논지-증거 보고서로 수축해 있었으므로, GenAI가 모의하는 것은 에세이적 사유가 아니라 보고서 장르입니다. 두 연구를 함께 읽으면, 취약한 산출물은 그 사유가 이미 정형화된 산출물이라고 말합니다.
 
-기관 전략도 기록되어 있습니다. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]]은 링난 대학이 디지털 시대에 연구 중심 교양 대학으로 자신을 재배치하는 것을 서술합니다. 학부생에게 GenAI 리터러시를 의무화하고, 잠재 공간, 확산 모형, 프롬프트 작성, 미세 조정, 편향, 오정보를 다루는 필수 1학년 교과목을 둡니다. 논증은 그 전환이 기술 중심적이 아니라 지적이라는 것입니다.
+기관 전략도 기록되어 있습니다. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]]은 링난 대학이 디지털 시대에 연구 중심 교양 대학으로 자신을 재배치하는 것을 서술합니다. [[undergraduate-education|학부생]]에게 GenAI 리터러시를 의무화하고, 잠재 공간, 확산 모형, 프롬프트 작성, 미세 조정, 편향, 오정보를 다루는 필수 1학년 교과목을 둡니다. 논증은 그 전환이 기술 중심적이 아니라 지적이라는 것입니다.
 
 ## 인문학 강사를 위한 함의
 

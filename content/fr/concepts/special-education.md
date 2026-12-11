@@ -2,7 +2,7 @@
 
 title: "Éducation spécialisée"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-10T17:51:56-05:00"
 type: concept
 connected_resources: [teacherserver]
 foundations: [ai-education]
@@ -11,7 +11,7 @@ connected_faqs: [ai-disabled-neurodivergent-learners]
 level: [special education, k 12, higher ed]
 confidence: high
 translation_of: concepts/special-education
-source_updated: "2026-12-08T14:58:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [differential-effects-across-learner-groups, inclusive-learning, equity-in-ai-education, neurodiversity, universal-design-for-learning, learning-design, student-experience, ai-literacy, k-12, higher-ed, cs-education, generative-ai, discipline-specific-aied]
-connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026]
+connected_articles: [tutor-case-bench-challenging-behaviors-2026, seung-basham-cognitive-offloading-swld-2026, special-r1-rl-special-education, dyslexlens-dyslexic-learners-ai, llm-question-generation-deaf-hard-of-hearing-2026, neurodivergent-computing-students, adhd-video-segmentation-computing-education, genai-minoritized-knowledges-disability, embodied-string-learning-blindness-low-vision-musicians, assistive-tech-neurodivergent-higher-ed-review-2026, adapted-stories-social-story-intervention-2026, vlm-task-planning-humanoid-robot-autism-education-2026, randolph-ai-special-education-replication-2026, nzeyimana-ai-special-education-bibliometric-2026, jin-neurodivergent-teachers-llm-robot-2026, disciplinary-literacy-srsd-ai-generated-texts-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -63,6 +63,7 @@ L'éducation spécialisée est un domaine où la capacité de l'IA à personnali
 **Le contenu d'intervention généré par l'IA a besoin de contrôles en amont de la génération, et pas seulement d'une relecture.** [[adapted-stories-social-story-intervention-2026|Enkhjargal et al. (2026)]] ont constaté que les praticiens jugeaient l'outil Social Story co-conçu très utilisable (SUS 86,8) tout en qualifiant ses images de génériquement occidentales et son suivi comportemental de déconnecté du jugement clinique rattaché aux objectifs — des contraintes qu'ils auraient posées avant la génération.
 
 [[vlm-task-planning-humanoid-robot-autism-education-2026|Kudláčková (2026)]] part du matériel plutôt que de la conversation : un modèle vision-langage lit des photographies de Shoebox Tasks, conçues pour que l'objectif soit visible dans les objets, et les transforme en un plan qu'un humanoïde Nao exécute ou démontre, en rapportant l'exactitude du plan sur six tâches et aucune donnée d'apprenant.
+- **L'enseignement de stratégies se transfère à des passages écrits par un modèle.** Quatre lycéens en situation de handicap sont passés d'environ 28 % à plus de 98 % sur l'identification du thème et la citation de preuves après un enseignement SRSD, et leurs performances sur des passages générés par l'IA égalait celles obtenues sur des passages publiés ([[disciplinary-literacy-srsd-ai-generated-texts-2026|Pardue et Beach (2026)]]).
 - **Les comportements difficiles sont là où les [[benchmark|bancs d'essai]] de tuteurs s'arrêtent.** Sur 923 dialogues ancrés dans des cas issus de la littérature en éducation spécialisée et en psychologie de l'éducation, le meilleur de 11 modèles satisfaisait une intervention documentée dans 55.8% des cas ouverts et 43.3% des plans à long terme ([[tutor-case-bench-challenging-behaviors-2026|Park et al. (2026)]]).
 
 ## Implications pour les enseignants du spécialisé

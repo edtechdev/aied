@@ -9,7 +9,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/metaphors-and-analogies
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
 connected_concepts: [ai-literacy, critical-thinking, misconceptions, student-ai-interaction, pedagogical-agent, learning-design, educational-development, engineering-education, cs-education, cognitive-offloading, trust-calibration, equity-in-ai-education, teacher-role, explainable-ai, student-engagement, higher-ed]
 connected_articles: [roe-perkins-furze-metaphors-critical-ai-literacy-2025, student-reception-genai-analogies-computing-2026, fear-awe-genai-metaphor-workshops-2025, engineering-faculty-metaphors-ai-understanding-2026, genai-professionalization-metaphors-2026, thermomix-genai-education-analogy-2026, anvil-ai-educational-animations, ai-engineering-education-balancing-act, code-anchor-multi-view-visualization, stillman-dear-gemini-pairr-critical-ai-literacies-2026, daoism-ai-education-philosophy-2026, rodak-hire-ai-future-focused-literacy-2026]
 created: "2026-12-01T22:48:37-05:00"
-updated: "2026-12-01T22:48:37-05:00"
+updated: "2026-12-10T21:35:25-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -65,7 +65,7 @@ updated: "2026-12-01T22:48:37-05:00"
 
 ข้อค้นพบที่พาดผ่านคืออุปมาเป็นเครื่องชี้บอกความคาดหวัง ผู้เรียนที่เรียก LLM ว่านักพยากรณ์ไม่ได้แค่ใช้คำที่มีสีสัน ป้ายนั้นทำนายว่าผู้เรียนจะทำอะไรเมื่อโมเดลผิด และผู้เรียนจะเชื่ออะไรเกี่ยวกับการตรวจสอบยืนยัน อาจารย์ที่เรียกมันว่าเสิร์ชเอนจินไม่ได้แค่พูดไม่แม่นยำ ป้ายนั้นทำนายว่าพวกเขาจะขอให้ผู้เรียนทำอะไรกับมัน นั่นคือเหตุผลที่โครงการ[[educational-development|การพัฒนาการศึกษา]]ใช้การดึงอุปมาออกมาได้ก่อนการออกแบบนโยบายหรือการประเมินใหม่ และเหตุผลที่[[engineering-education|การศึกษาวิศวกรรม]]และ[[cs-education|การศึกษาวิทยาการคอมพิวเตอร์]]ต้องการการสนทนา[[discipline-specific-aied|เฉพาะสาขา]]มากกว่าคำนิยามเดียวทั้งสถาบัน
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] ดันอุปมาเรื่องผู้ช่วยเข้าไปในหลักสูตร: นักศึกษาปริญญาตรี 72 คน "ว่าจ้าง" ผู้ช่วยที่มีชื่อ เขียนคำบรรยายงานและขอบเขตงานของมัน การวางกรอบเปลี่ยนคำถามที่ผู้เรียนถาม จากที่ว่าใช้เอไอได้รับอนุญาตหรือไม่ เป็นที่ว่างานหนึ่งอยู่ในขอบเขตงานที่พวกเขากำหนดไว้หรือไม่ รายการขอบเขตของผู้เรียนทุกคนยกเว้นการคัดลอกวางโดยไม่เปิดเผยและการทำงานที่ได้รับมอบหมายให้เสร็จแทน ขณะที่ 81% ว่าจ้างผู้ช่วยเพื่อทำคำถามฝึกหัดและตรวจแก้ต้นฉบับ
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] ดันอุปมาเรื่องผู้ช่วยเข้าไปในหลักสูตร: [[undergraduate-education|นักศึกษาปริญญาตรี]] 72 คน "ว่าจ้าง" ผู้ช่วยที่มีชื่อ เขียนคำบรรยายงานและขอบเขตงานของมัน การวางกรอบเปลี่ยนคำถามที่ผู้เรียนถาม จากที่ว่าใช้เอไอได้รับอนุญาตหรือไม่ เป็นที่ว่างานหนึ่งอยู่ในขอบเขตงานที่พวกเขากำหนดไว้หรือไม่ รายการขอบเขตของผู้เรียนทุกคนยกเว้นการคัดลอกวางโดยไม่เปิดเผยและการทำงานที่ได้รับมอบหมายให้เสร็จแทน ขณะที่ 81% ว่าจ้างผู้ช่วยเพื่อทำคำถามฝึกหัดและตรวจแก้ต้นฉบับ
 
 กระแส[[philosophy-of-ai-in-education|เชิงปรัชญา]]ผลักดันอุปมาไปอีกทิศทาง: [[daoism-ai-education-philosophy-2026|Xie (2026)]] เสนอ "Zhenren" เป็นอุดมคติตรงข้ามกับผู้เรียนที่ถูกจัดการด้วยอัลกอริทึม โดยถือว่าภาพนั้นเป็นวิธีโต้เถียงเรื่องเป้าหมายทางการศึกษา ไม่ใช่วิธีอธิบายกระบวนการทางเทคนิค
 

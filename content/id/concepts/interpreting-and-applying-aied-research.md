@@ -11,9 +11,9 @@ audience: [instructors, administrators, instructional designers, software develo
 page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -114,6 +114,7 @@ Terjemahan sederhana, agar Anda dapat memindai sebuah studi atau halaman vendor 
 - **Penilaian otomatis dianggap sudah selesai.** Kesepakatan tinggi dengan penilai manusia adalah reliabilitas, bukan kualitas. Dalam satu studi penilaian, penilai manusia bersepakat dengan konsensus multi-penilai pada sekitar r = 0.88, sehingga skor otomatis di dekat r = 0.85 sudah berada pada plafon pengukuran tugas itu sendiri ([[know-when-to-trust-ai-scoring-reliability-2026|Kapan Harus Mempercayai Penilaian AI]]).
 - **Daftar referensinya memikul beban berat.** Tiga puluh entri referensi yang memuat informasi bibliografis yang terbukti difabrikasi dikonfirmasi di 14 makalah [[cs-education|pendidikan komputasi]], semuanya dari 2025 dan 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Jika sebuah klaim bersandar pada sitasi, periksa sitasinya.
 - **Tidak ada yang mengukur perilaku yang menjadi landasan kebijakan Anda.** Di seluruh 493 catatan yang dideduplikasi dan 14 studi prioritas, tidak ada studi yang mengukur apakah verifikasi berhasil *dan* apa yang kemudian dilakukan pembelajar dengannya, dinilai terhadap standar independen tentang kualitas keluaran ([[verification-quality-reliance-calibration-genai-2026|kalibrasi verifikasi dan ketergantungan]]). Kebijakan mata kuliah bergantung persis pada perilaku itu.
+- **Klaimnya tentang ke mana perhatian diarahkan, bukan tentang apa yang berhasil.** Temuan bahwa [[language-learning|pembelajaran bahasa]] adalah area AI dalam pendidikan yang paling cepat tumbuh berasal dari model topik atas 5.821 abstrak dalam satu indeks, hanya berbahasa Inggris, 2016–2025, yang diurutkan ke dalam sepuluh tema. Tanyakan untuk masing-masing tema itu dan untuk bagaimana labelnya ditetapkan, karena ukuran sebuah tema menghitung abstrak yang memakai kosakatanya. Ketika setiap abstrak ditempatkan pada topik dengan probabilitas tertinggi, penurunan proporsi bisa berarti reklasifikasi alih-alih lebih sedikit pekerjaan, sehingga garis trennya menggambarkan penulisan, bukan pembelajaran ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Jika Anda membangun atau membeli alat
 

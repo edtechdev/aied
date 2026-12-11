@@ -1,7 +1,7 @@
 ---
 title: "রসায়ন শিক্ষা"
 created: "2026-08-19T12:55:00-04:00"
-updated: "2026-11-29T15:36:42-05:00"
+updated: "2026-12-10T19:13:58-05:00"
 type: concept
 foundations: [ai-literacy, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -13,7 +13,7 @@ connected_resources: [teacher-dev]
 connected_concepts: [stem-education, physics-education, discipline-specific-aied, generative-ai, ai-literacy, assessment, formative-assessment, feedback, human-ai-collaboration, self-regulated-learning, constructivist, personalized-learning, simulation, critical-thinking, reducing-ai-misuse, cognitive-offloading, ethics, educational-policy-ai, teacher-education, philosophy-of-ai-in-education, higher-ed, k-12, agency, biology-education]
 connected_articles: [ai-science-chemistry-education-systematic-review-2025, unesco-ai-guidelines-chemical-education-2026, context-based-ai-secondary-chemistry-2026, ai-supported-experimental-design-chemistry-2026, instructor-ai-roles-chatgpt-formative-assessment-2026, philosophy-experimentation-ai-chemistry-2026, cvengros-grading-handwritten-chemistry-ai-2026]
 translation_of: concepts/chemistry-education
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -40,6 +40,8 @@ ai_assist:
 ### মূল গবেষণা বিষয়বস্তু
 
 **এআই-সমর্থিত পরীক্ষাগার ও পরীক্ষামূলক নকশা** রসায়ন-শিক্ষা গবেষণার একটি স্বতন্ত্র শক্তি। **[[ai-supported-experimental-design-chemistry-2026|Yim & Lui]]** একটি উচ্চ-বিভাগের স্নাতক বিশ্লেষণমূলক রসায়ন ল্যাবে এআই [[conversational-ai|চ্যাটবট]] সংহত করেছেন: শিক্ষার্থীরা এআই ব্যবহার করে **ল্যাব ম্যানুয়াল ডিজাইন** করেছে, হাতে-কলমে তা বাস্তবায়ন করেছে, এবং সার্টিফিকেশন পেশাদারদের দ্বারা তা যাচাই করিয়েছে — যা পরীক্ষামূলক আত্মবিশ্বাস এবং [[critical-thinking|সমালোচনামূলক চিন্তা]]/[[problem-solving|সমস্যা-সমাধান]] দক্ষতাকে উল্লেখযোগ্যভাবে বাড়িয়েছে, একইসঙ্গে কর্মীদের ভূমিকা "কুকবুক" প্রদর্শন থেকে নির্দেশনায় সরিয়ে এনেছে। [[philosophy-experimentation-ai-chemistry-2026|পরীক্ষণের দর্শন]] ধারা পরীক্ষা করে যে এআই কীভাবে রসায়ন পরীক্ষার জ্ঞানতত্ত্ব, অস্তিত্বতত্ত্ব (একটি "সীমান্তবর্তী" স্থানে এআই পূর্বাভাস), এবং পদ্ধতিতত্ত্বকে পুনর্গঠন করে, এবং **[[agency|এজেন্সি পরিবর্তন]]** ও অতিরিক্ত নির্ভরতা সম্পর্কে সতর্ক করে।
+
+**ব্যবহারিক পরীক্ষা কী প্রত্যয়ন করে।** বিশ্লেষণী রসায়নের স্বাক্ষরমূলক মূল্যায়ন হলো পরীক্ষাগার ব্যবহারিক, এবং Luzyanin যুক্তি দেন যে এটি ভুল গঠন গ্রেড করে: যে শিক্ষার্থী লক্ষ্য ফলন ও বিশুদ্ধতায় পৌঁছাতে একটি মুদ্রিত পদ্ধতি পুনরুৎপাদন করে সে একটি রেসিপির সাথে সম্মতি দেখিয়েছে, অথচ যন্ত্র-পরিচালনা, ত্রুটি-সনাক্তকরণ ও নিরাপত্তা-বিচার — যা একটি বিশ্লেষণী পরীক্ষাগার নিয়োগে চায় — অলিখিত থাকে। প্রস্তাবিত প্রতিকার হলো ব্যবহারিকটিকে মুক্ত-বই করা, এটিকে [[inquiry-based-learning|অনুসন্ধান-ভিত্তিক পরীক্ষাগার কাজে]] বসানো যেখানে শিক্ষার্থীরা একটি পদ্ধতি অভিযোজিত করে ও সমর্থন করে, এবং একটি [[oral-assessment|মৌখিক প্রতিরক্ষা]] যোগ করা। কেসটি উদ্ধৃত গবেষণা ও লেখকের শিক্ষাদান থেকে গড়া; পুনর্নকশাটি মূল্যায়িত নয় ([[luzyanin-beyond-burette-practical-assessment-analytical-chemistry-2026|Luzyanin, 2026]])।
 
 **প্রসঙ্গ-ভিত্তিক ও অনুসন্ধান-ভিত্তিক শিক্ষাদান** কাঠামোবদ্ধ [[pedagogy|শিক্ষাগত]] পদ্ধতির মধ্যে এআই ব্যবহার করে। **[[context-based-ai-secondary-chemistry-2026|Abdikayumova & Madybekova]]** 10ম শ্রেণির রসায়নের জন্য **7E শিক্ষাদান মডেল**-এর সঙ্গে PhET সিমুলেশন এবং ChatGPT টিউটরিং একত্রিত করেছেন, এবং শুধু-অনুসন্ধান বা প্রচলিত শিক্ষাদানের চেয়ে উল্লেখযোগ্যভাবে উচ্চতর অর্জন ও সম্পৃক্ততা পেয়েছেন — যা প্রসঙ্গায়ন, কাঠামোবদ্ধ অনুসন্ধান এবং অভিযোজিত এআই-এর সমন্বয় প্রদর্শন করে। এটি [[constructivist|গঠনবাদ]] এবং [[personalized-learning|ব্যক্তিগতকরণ]] কাঠামোর সঙ্গে সংযুক্ত।
 

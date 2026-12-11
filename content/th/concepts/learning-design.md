@@ -1,7 +1,7 @@
 ---
 title: "การออกแบบการเรียนรู้ (Learning Design)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-10T22:43:17-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -14,7 +14,7 @@ connected_videos: [ai-adapted-learning-designer]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: "concepts/learning-design"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-lea
 การร่วมออกแบบเป็นส่วนหนึ่งของการปฏิบัติการออกแบบที่งานเชิงความสัมพันธ์ทดแทนได้ยากที่สุด [[zeivots-postdigital-co-design-genai-2025|Zeivots และคณะ (2025)]] มอง[[generative-ai|GenAI]] เป็นผู้ร่วมงานที่ไม่น่าเชื่อถือ มากกว่าเป็นเครื่องมือร่าง และสร้างลำดับสามระยะรอบความไม่น่าเชื่อถือนั้น: แบบจำลองกระตุ้น ทำให้หลากหลาย และอำนวยความสะดวก ขณะที่กลุ่มตั้งคำถามกับกรอบของมัน สร้างเรื่องเล่าต้าน และถือการใคร่ครวญไว้เอง สิ่งที่ยังคงเป็นของมนุษย์คือการเจรจา — เสียงใดที่ขาดหาย กลุ่มเลือกกรอบใด และความเข้าใจร่วมกันจะเป็นอย่างไร บทความนี้เป็นเวทีรวมของนักเขียนสิบเก้าคนที่ไม่มีการทดลอง จึงลำดับดังกล่าวเป็นข้อเสนอเกี่ยวกับการปฏิบัติ มิใช่ระเบียบวิธีที่ผ่านการทดสอบ
 
 ชุด MOOC สามรายวิชาทำให้กระบวนการทำงานของนักออกแบบเองเป็นวัตถุของการสอน โดยแยกการสาธิตที่จำเพาะเครื่องมือออกจากหลักการออกแบบที่ยั่งยืน เพื่อให้สื่อยังคงใช้ได้หลังแบบจำลองออกเวอร์ชันใหม่ ([[quintana-generative-ai-learning-design-partner-2025|Quintana และคณะ (2025)]])
+
+**ความเอาใจใส่และความยุติธรรมเป็นพันธะตั้งแต่ขั้นการออกแบบ ไม่ใช่โมดูลปิดท้าย** นักพัฒนาการศึกษาสามคนที่ทำงานในอียิปต์และแอฟริกาใต้อธิบายแบบจำลองการออกแบบการเรียนรู้ด้วยความเมตตาที่สร้างบนการมีส่วนร่วม ความยุติธรรม ความเอาใจใส่ และปฏิบัติการ (praxis) และใช้มันเพื่อโต้แย้งว่าหลักสูตรการรู้เท่าทันเอไอควรสร้างจิตสำนึกเชิงวิพากษ์ก่อนจะแนะนำเครื่องมือ ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt และ Gachago, 2026]]) ในคำอธิบายของพวกเขา สัปดาห์จริยธรรมที่อยู่ท้ายรายวิชามาถึงหลังจากที่นักศึกษาได้สร้างนิสัยกับเครื่องมือไปแล้ว ผลเชิงการออกแบบคือ ใครเป็นผู้พูด ความรู้ของใครถูกนำเสนอ และใครแบกรับต้นทุน ต้องถูกกำหนดตั้งแต่ตอนเลือกกิจกรรม ไม่ใช่ตอนตรวจหลักสูตร
 
 ## การออกแบบการเรียนรู้กำหนดผลการเรียนรู้อย่างไร
 

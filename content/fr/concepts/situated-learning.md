@@ -1,13 +1,13 @@
 ---
 title: Apprentissage situé
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-08T16:40:12-05:00"
+updated: "2026-12-10T17:54:26-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-01"
     agent: hermes-agent
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -62,6 +62,7 @@ La recherche traite l'apprentissage situé non pas comme une simple théorie abs
 - **Évaluation située dans l'apprentissage [[design-based-research|fondé sur la conception]] par la [[pedagogy|pédagogie]].** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et coll. (2026)]] ont ancré leur étude dans la théorie de l'apprentissage situé et la pédagogie de conception itérative, en évaluant 80 affiches de conception d'étudiants selon les rôles d'enseignant, d'évaluateur par les pairs et d'évaluateur de subventions. Un [[prompt-engineering|incitation]] sensible aux rôles a produit des retours d'information évaluatifs qualitativement différents — encourageants et orientés processus de la part des enseignants, bienveillants et conversationnels de la part des pairs, formels et orientés résultats de la part des évaluateurs de subventions — des différences qui étaient épistémiques, et pas seulement stylistiques, mettant au premier plan différents aspects de la pratique de la conception. Cela montre comment une évaluation située et propre à un rôle peut être imitée par un [[llm|LLM]] lorsqu'il est étayé par une [[rubrics|grille]] sémantiquement précise, et comment l'évaluation dans l'apprentissage fondé sur la conception émerge de la tâche authentique et de ses rôles, plutôt que d'en être séparée.
 - **Éthique située de l'IA.** Le raisonnement éthique sur l'IA se traite lui aussi au mieux comme *situé* — ancré dans un contexte culturel-historique et écologique plutôt que dans des principes abstraits. ([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
 - **Scénarios et actifs réutilisables comme infrastructure.** [[ai-cosmos-agentic-infrastructure-situated-learning-2026|AI Cosmos (2026)]] opérationnalise l'apprentissage situé sous forme de scénario — objectif, agents spécialisés par rôle, connaissances interrogeables et un banc de travail à état — plus une mémoire d'actifs qui conserve les enregistrements de processus et les traces d'expérience avec leur provenance, afin que les scénarios ultérieurs puissent retrouver une pratique antérieure. Deux essais randomisés préenregistrés à trois bras ont trouvé un avantage de 7,0 points de gain d'apprentissage sur un assistant standard en raisonnement juridique (d = 0,56) et une part plus grande atteignant la maîtrise critériée en programmation compétitive (68 % contre 45 %), tandis qu'inviter le même modèle à jouer le rôle d'un enseignant ne produisait aucun bénéfice détectable. C'est un test rare de l'affirmation selon laquelle la situation et l'espace de travail portent davantage de l'apprentissage que l'explication conversationnelle.
+- **Le jugement professionnel se comporte comme un acte situé plutôt que comme un trait stable.** Sun (2026) a demandé à 487 enseignants du primaire et du secondaire de juger quatre vignettes d'enseignement avec l'IA générative pour leur pertinence professionnelle, puis pour leur intention d'agir, produisant 1 948 observations appariées. Dans cet échantillon, 453 enseignants (93,0 %) ont changé de jugement au moins une fois, avec une variance de 0,693 entre enseignants et de 0,628 en leur sein ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). Une orientation générale à la responsabilité ne prédisait pas le jugement au niveau du cas (b = −0,033), tandis que l'intégrité professionnelle le prédisait (b = 0,289), ce qui soutient un enseignement du jugement par les cas plutôt que par les dispositions.
 
 L'apprentissage situé se relie étroitement à l'[[embodied-learning|apprentissage incarné]] (tous deux soulignent l'ancrage de la cognition dans le contexte et l'action), à la [[distributed-cognition|cognition distribuée]] (apprentissage réparti entre les personnes, les outils et les contextes), à l'[[experiential-learning|apprentissage expérientiel]] et à la théorie [[constructivist|constructiviste]]. Dans l'éducation à l'IA, il fonde la critique de l'apprentissage décontextualisé et désincarné : une conception de l'IA qui garde les apprenants ancrés dans la pratique authentique préserve la dimension située qu'exige un apprentissage durable.
 

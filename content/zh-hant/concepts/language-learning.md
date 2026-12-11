@@ -2,9 +2,9 @@
 connected_resources: [mglearn]
 title: 語言學習
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-09T04:44:03-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/language-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -66,9 +66,13 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 
 在一套教師自建的家教系統中，承載動機效果的是設計品質而非使用頻率：74 位大學部學生使用一套課程專屬的日語 GPT，課外使用頻率與自主性、能力感或關聯感均無顯著相關，而學習者對該家教在[[self-directed-learning|自主學習]]上的評價很高（M = 4.39），並提及情感安全感（60.8%）（[[instructor-designed-ai-tutors-foreign-language-sdt-2026|Lee 與 Kwon，2026]]）。
 
+**決定口說練習壽命的不只是設計，還有新奇感。** 在一門為期 15 週、25 位沙烏地阿拉伯英語主修學生使用商用口說機器人練習的課程中，口說評分在 20 分制上從 8.40 上升到 11.00，且沒有對照組；學生描述最初的樂趣隨著同樣的語句反覆出現而轉為無聊（[[ai-chatbots-efl-conversational-skills-saudi-2026|Hameed 與 Savaram（2026）]]）。
+
 **小學階段的 GenAI 輔助寫作。** [[genai-writing-program-primary-l2-motivation-engagement|Lu 等人（2026）]] 在中國東部對 301 位 5、6 年級學習者實施為期九週的意見寫作課程，將八個原班級隨機分派到該課程或慣行教學。該課程提升了學習者的理想 L2 寫作自我（調整後平均差 0.20）與學業韌性（0.17），也提升了行為與情緒投入，但未改變成長型思維、認知或後設認知投入，或[[rubrics|評分規準]]評分的組織表現——寫作品質的各向度中只有語言使用改善。這項設計有兩個特徵對語言教師重要：提示是透過與特定寫作目標連結的分類提示庫明確教導的，且 GenAI 回饋是搭配與教師回饋的比較及反覆修改來使用。學習者報告的作者身分增益建立在這套教學結構上，而非工具本身，作者也指出[[metacognition|自我監控]]減弱與走捷徑策略是持續存在的風險。
 
 **GenAI 文法教學是透過修改而非講評發揮作用。** 在一項為期十週、88 位衣索比亞 EFL 學生的準實驗中，草稿—提示—反思—修改的循環提升了文法（η² = 0.499）與整體寫作，且儘管提示明令不給內容回饋，內容分數仍上升（[[wordofa-genai-grammar-instruction-efl-2026|Wordofa 與 Abo，2026]]）。
+
+使用同一個聊天機器人的學習者，並不會以相同方式調節文法學習。在一門為期 10 週、55 位中國 EFL 大學部學生使用的 DeepSeek 單元中，三種認知—動機輪廓產生不同的策略網絡：高關聯組運行一個從外顯知識、監控、隱性練習到矯正性回饋的封閉循環，高負荷組在隱性練習與矯正性回饋之間往返，而一個小的低負荷組則停留在以規劃為中心（[[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang 與 Hao（2026）]]）。作者建議以簡短的檢核了解知覺難度與需求滿足，來判斷哪些學習者需要更有結構的提示例行程序。
 
 ## 對語言教師的意涵
 

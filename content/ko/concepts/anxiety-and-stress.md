@@ -1,7 +1,7 @@
 ---
 title: 불안과 스트레스
 created: "2026-08-25T09:40:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T19:38:54-05:00"
 type: concept
 foundations: [academic-integrity]
 pedagogy: [social-emotional-learning, well-being]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 level: [adult learning]
 translation_of: concepts/anxiety-and-stress
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [career-development-and-readiness, well-being, remote-proctoring, social-emotional-learning, affective-computing, affective-tutoring, academic-integrity, privacy, student-experience, motivation, self-regulated-learning, ai-literacy, equity-in-ai-education, ethics, teacher-role, assessment, social-norms-ai-use]
-connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026]
+connected_articles: [academic-dishonesty-automated-proctoring-ai-2026, acceptance-ai-english-tools-2026, affective-text-wearable-student-health, ai-anxiety-strategic-regulation-writing-2026, ai-attitude-latent-profiles-career-development-2026, ai-campus-wellbeing-tools, ai-employment-threat-career-anxiety-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-speaking-practice-communicative-readiness-2026, aivaluate-anxiety-assessment-2026, automated-online-exam-proctoring-decade-review-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, chatbots-oral-proficiency-efl-systematic-review, chick-faculty-development-ethical-ai-2026, culturally-aware-student-stress-chatbot-2026, dag-ai-perceptions-career-anxiety-health-2026, duan-ai-anxiety-career-decisions-college-2026, farazouli-navigating-uncertainty-teachers-genai-2026, kim-ai-anxiety-comprehensive-analysis, moral-panic-genai-classroom, mu-ai-competence-ethical-awareness-anxiety-2026, parlant-emotional-micro-interventions-2026, perceived-ai-intelligence-medical-students-mental-health-2026, petricini-ai-literacy-communication-equity-2026, qu-wang-disclose-or-not-genai-2026, school-support-ai-learning-anxiety-control-value-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, tischkau-ai-simulated-patient-formats-2026, ustun-ai-anxiety-job-finding-anxiety-2026, vassallo-ai-guilt-complex-faculty-2026, wang-career-adapt-abilities-ai-anxiety-english-2026, watson-rainie-ai-challenge-faculty-survey-2026, zhao-genai-stress-scale-k12-teachers-2026, liu-ai-anxiety-burnout-music-students-2026, liu-ai-delegation-skill-erosion-anxiety-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -52,7 +52,9 @@ AI 유발 스트레스의 가장 분명하고 가장 많이 연구된 원천은 
 - [[remote-proctoring|원격 감독 시험]] 개념 페이지는 **지속적 감시와 거짓 표식에 대한 두려움**이 어떻게 시험 불안을 높이고, 스트레스 받은 학생이 어떻게 더 나쁘게 수행하는지를, 그리고 그것이 단순한 편의 문제가 아니라 형평성과 [[ethics|공정성]] 문제임을 상세히 다룹니다.
 - 원격 프로크터링을 도입하는 기관은 AI 모니터링을 **접근 가능한 대안, 명확한 의사소통, 응시자 불안에 대한 지원**과 짝지어야 하며, 그것을 감시를 줄이는 [[authentic-assessment|진정 평가]] 대안과 비교하여 저울질해야 합니다.
 
-이 군집은 AI 불안을 [[privacy|프라이버시]], [[academic-integrity|학문적 진실성]], [[equity-in-ai-education|형평성]]와 연결합니다. 그 스트레스는 도구 초심자와 이미 취약한 학생들에게 가장 harsh하게 떨어집니다.
+이 군집은 AI 불안을 [[privacy|프라이버시]], [[academic-integrity|학문적 진실성]], [[equity-in-ai-education|형평성]]와 연결합니다. 그 스트레스는 도구 초심자와 이미 취약한 학생들에게 가장 혹독하게 떨어집니다.
+
+감시를 없앤다고 스트레스가 사라지는 것은 아닙니다. Washbourn의 논증에 따르면 그것은 종류를 바꿉니다. 발표, 구술시험, 성찰 포트폴리오는 모형이 앉아 있기 어렵습니다. 청중 앞에서, 예행연습할 수 없는 질문에, 또는 자신의 추론에 관해 쓰는 학생을 드러내기 때문입니다. 그녀는 시험의 인출 불안을 라이브 방어의 사회적·평가적 불안, 그리고 자기 노출의 불안과 구별합니다. 따라서 [[oral-assessment|구두 평가]]는 점수 비중이 아니라 지각된 결과에 따라 움직이는 압력을 지니며, [[authentic-assessment|진정한 평가]]는 불안을 해소하기보다 학생들 사이에서 재분배합니다. 그것을 가장 감당하기 어려운 학생은 불안 장애, 자폐, 또는 다른 추가 학습 요구를 지닌 학생들입니다([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
 
 **지속적 감시가 아니라 지속적 평가에서 오는 압력.** Mulvenon의 다중 이해관계자 시험 불안 프레임워크를 재방문한 2026년의 한 개념적 원고([[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon 2026]])는 스트레스 요인 자체가 형태를 바꾸었다고 주장합니다. 평가가 에피소드적 [[summative-assessment|고위험 시험]]에서 [[adaptive-learning|적응형]]이고 [[learning-analytics|분석]]이 매개하는 환경에서의 지속적이고 데이터가 풍부한 상호작용으로 옮아감에 따라, 급성 시험 불안은 낮아질 수 있는 반면, 그 자리에 이 논문이 "보이지 않는 불안"이라 부르는 확산되고 지속적인 수행 경계가 상승합니다. 이 논문은 즉각성, 가시성, 데이터 영속성이 떠받치는 "알고리즘 책임"을, 압력을 제거하기보다 재분배하는 메커니즘으로 지명하고, 자신의 어떤 구성개념도 측정하지 않는 AI 매개 다중 이해관계자 불안 모델을 제안합니다. 따라서 재분배 주장은 문헌으로부터 논증될 뿐 입증되지는 않았습니다.
 
@@ -60,11 +62,12 @@ AI 유발 스트레스의 가장 분명하고 가장 많이 연구된 원천은 
 
 프로크터링을 넘어, AI 사용 그 자체가 불안을 만들어냅니다. 대체될지 모른다는 것에 대한, 자신의 작업이 "정말로 자신의 것"인지에 대한, 역량에 대한 불안입니다. 결정적으로, 이 불안은 **순수하게 부정적이지 않습니다.**
 - [[ai-anxiety-strategic-regulation-writing-2026|Kim (2026)]]은 **AI 불안이 생산적일 수 있다**고 발견합니다. 더 높은 AI 불안은 검증과 수정 행동과 정적으로 연관되었으며(β=.24, p<.01), 평가적 역량은 능동적 [[student-engagement|참여]]를 예측했습니다(β=.46, p<.001). Kim의 네 가지 조절 유형(비판적 무의존 18.7%, 선택적 통합 34.6%, 평가적 변혁 31.8%, 전략적 거부 14.9%)은 불안이 이끄는 세밀한 검토가 학생들을 [[generative-ai|생성 AI]]의 수동적 수용자가 아니라 더 신중하고 자기조절적인 사용자로 변형시킬 수 있음을 보여줍니다. 이것은 AI 불안을 더 가까운 검토를 권하는 잠재적으로 유용한 신호로, 장벽에서 재규정합니다.
+- **숙련 상실에 대한 두려움은 광범위하며, 인지된 능력에 달려 있습니다.** Liu 외(2026)는 중국의 직업 외국어 전공자 266명을 설문하여 75.2퍼센트가 숙련 침식 불안 척도의 중간점을 넘었고, 86.1퍼센트가 번역을, 74.1퍼센트가 다듬기와 교정을 위임했다는 것을 발견했습니다([[liu-ai-delegation-skill-erosion-anxiety-2026|Liu 외, 2026]]). 위임은 그 두려움과 전반적인 연관성을 보이지 않았지만(β = 0.074), 도움 없는 자신의 능력을 의심하는 학습자들 사이에서 연관성이 나타나 평균보다 1표준편차 아래에서 기울기 0.314였고 평균 근처에서는 평평해졌습니다. 이 조사는 횡단면이므로 연관성일 뿐이며, 불안한 학습자들이 위임하는 대상을 바꾸었을 수도 있습니다.
 
 그 재규정은 말하기에는 경계가 있습니다. 708명의 [[multilingual-learning|영어 학습자]] 사이에서 말하기 불안과 의사소통 의지의 연결은 말하기 자기효능감이 낮을 때 −0.371이었으나 높을 때 +0.137이었으며, 상위 Johnson–Neyman 임계값을 넘은 참가자는 55명(7.8%)뿐이었습니다([[ai-speaking-practice-communicative-readiness-2026|Wang & Li (2026)]]).
 - **반대 방향의 두 번째 상호작용.** 중국과 말레이시아 대학생 898명 사이에서 자기효능감-의지 기울기는 말하기 불안이 낮을 때 0.24, 높을 때 0.52였으므로, 불안이 상승할수록 효능감이 더 쉽게 의지로 전환되었습니다([[chen-human-ai-conversation-l2-willingness-to-communicate-2026|Chen & Wang, 2026]]).
 - [[acceptance-ai-english-tools-2026|수용 연구]]는 불안이 학습자들이 AI 도구를 도입하는지를 형성한다고 보여주며, [[teacher-education-ai-literacy-sdt-2026|교사 교육 연구]]는 AI 불안을 동기와 [[self-regulated-learning|자기조절]]에 연결합니다.
-- **공개 딜레마.** 409명의 학부생을 대상으로 한 설문에서, 교수자에 대한 편안함과 지각된 또래 공개 — 도덕적 괴리(moral disengagement)가 아니라 — 가 GenAI 사용 공개의 가장 강한 예측 변수였으며, 비공개는 부주의가 아니라 또래 규범과 낮은 해석 신뢰에 대한 전략적 적응으로 읽혔습니다([[qu-wang-disclose-or-not-genai-2026|Qu & Wang (2026)]]).
+- **공개 딜레마.** 409명의 [[undergraduate-education|학부생]]을 대상으로 한 설문에서, 교수자에 대한 편안함과 지각된 또래 공개 — 도덕적 괴리(moral disengagement)가 아니라 — 가 GenAI 사용 공개의 가장 강한 예측 변수였으며, 비공개는 부주의가 아니라 또래 규범과 낮은 해석 신뢰에 대한 전략적 적응으로 읽혔습니다([[qu-wang-disclose-or-not-genai-2026|Qu & Wang (2026)]]).
 - [[aivaluate-anxiety-assessment-2026|AIvaluate]]는 AI 매개 [[assessment|성과 기반 평가]] 중의 학생 불안을 연구하며, 평가 불안이 지속되며 그것에 맞춰 설계되어야 함을 보여줍니다.
 - **도덕적 공황과 교육자 불안:** [[moral-panic-genai-classroom|도덕적 공황 틀 짓기]]는 교수진의 GenAI에 대한 불안이 이전의 공황(계산기, 검색 엔진)을 반영한다고 보여줍니다. 교실 정책을 형성하는 [[teacher-role|교사]] 쪽 스트레스 반응입니다.
 - **교사들의 "취약성의 상태"와 "갇힌" 느낌.** [[farazouli-navigating-uncertainty-teachers-genai-2026|Farazouli et al. (2026)]]는 AI 불안의 *교육자* 쪽을 직접 포착합니다. 24명의 스웨덴 대학 교사들은 GAI의 등장을 놀랍고 압도적이라고 묘사하며, **취약성의 상태** — GAI의 능력에 대한 제한된 지식, 제한된 노출, "학생들보다 앞서지 못할지도" 모른다는 두려움이 이끄는 낮은 자신감, 불안정감, 불편함 — 을 보고했습니다. 교사들은 유토피아적 담론과 디스토피아적 담론 사이에서 "갇혔다"고 느꼈고, [[bias-mitigation|공정성]]과 품질에 대한 증폭된 책임에 짓눌렸으며, AI와 (공동) 생산되었을 수 있는 학생 작업을 평가할 때 무능하다고 느낄까 걱정했습니다. 이것은 교사의 AI 불안을 단순한 저항이 아니라 역할 재구성에 대한 진정한 정서적·전문적 반응으로 틀 짓습니다. 그리고 도구 훈련뿐 아니라 교사의 자신감과 웰니스를 지원해야 한다고 주장합니다.
@@ -94,6 +97,8 @@ AI는 안심이 아니라 학습 목표를 진전시킴으로써 학업 불안�
 
 그 압력은 누가 지켜보느냐에 달려 있습니다. 두 코호트 파일럿에서, 학급 동료 앞에서 AI 환자를 면담한 학생 일곱 명 중 다섯 명이 그렇게 하는 것이 불편하다고 사적으로 보고한 반면, 집단의 구두 디브리핑 논평은 대체로 긍정적이었습니다([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). 사적 불편함과 나란한 공개적 칭찬은 촉진자가 교실을 읽은 것이 학생들이 느낀 노출감을 과소평가할 수 있음을 뜻합니다.
 
+AI 불안은 걱정이 아니라 번아웃으로 나타나는 학문적 형태를 지닙니다. 중국 음악 학생 1,168명을 대상으로 한 설문에서 [[liu-ai-anxiety-burnout-music-students-2026|Liu]]는 AI 불안이 낮은 참여와 높은 번아웃과 연관된다는 것을 발견했으며, 학부생이 가장 불안하고 가장 덜 참여했으며 박사과정 학생이 가장 침착했습니다. 다만 수준 차이는 작았고 학업 단계는 어느 연관성도 바꾸지 않았습니다. 음악은 도구가 그 학위의 목적인 실기를 직접 겨루기 때문에 유용한 사례입니다. 불안은 AI로 배우는 것만이 아니라 그 훈련이 여전히 어딘가로 이어지는지에 관한 것입니다.
+
 ## 경력 관련 AI 불안
 
 점점 더 많이 연구되는 구별되는 차원은 **경력 불안**입니다. AI가 일자리를 대체하고, 고용 가능성을 잠식하며, 자신의 전문적 미래의 가치를 떨어뜨릴 것이라는 두려움입니다. 프로크터링 불안이 상황적이고 학습자 정서 불안이 과제 내 역량에 관한 것이라면, 경력 불안은 미래를 향하고 정체성 수준에 놓이며, [[career-development-and-readiness|진로 개발과 준비도]]와 밀접히 연결됩니다. [[kim-ai-anxiety-comprehensive-analysis|AI 불안 종합 분석]]은 **AI에 의한 대체에 대한 두려움**을 통제 불가능한 AI 성장, 프라이버시, 허위 정보, 편향과 나란히 AI 불안의 주요 기여자로 식별합니다. 이제 이 두려움이 학생들에게 어떻게 영향을 미치는지를 정량화하는 성장하는 경험적 문헌이 있습니다.
@@ -101,7 +106,7 @@ AI는 안심이 아니라 학습 목표를 진전시킴으로써 학업 불안�
 - **경력 적응성은 보호 요인이다.** [[wang-career-adapt-abilities-ai-anxiety-english-2026|Wang (2026)]]는 경력 적응 능력이 영어 전공 학생들 사이에서 AI 불안을 유의미하고 부정적으로 예측하며, 핵심 자기 평가가 그 관계를 부분적으로 매개한다고 보여줍니다. 낮은 적응성 집단이 가장 높은 AI 불안을 가졌습니다.
 - **위협과 호의적 평가가 하나의 프로필에 공동 활성화된다.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]]는 여섯 지표 모두에서 표본 평균을 동시에 넘는 한 집단을 발견했습니다. AI 사용 불안 1.521, STARA 인식 0.951, 지각된 품질 1.753이 나란히 선 것이므로, 높은 불안은 기술에 대한 부정적 평가를 신호하지 않았습니다.
 - **AI 불안은 경력 결정을 손상시킨다.** [[duan-ai-anxiety-career-decisions-college-2026|Duan et al.]]는 구조방정식 모델링을 사용해 AI 불안이 경력 결정을 직접 그리고 부정적으로 예측하며, 주로 **경력 적응성**을 약화시킴으로써 그렇게 한다고 보여줍니다(전체 효과의 63.35%를 차지). [[self-efficacy|자기효능감]]는 제한적인 완충만 제공했습니다.
-- **성장 마인드셋이 위협-고용 가능성 경로를 제한한다.** 526명의 중국 학부생들 사이에서, AI 고용 위협 지각은 지각된 고용 가능성을 낮춤으로써 더 높은 경력 의사결정 불안을 예측했으며, 위협-고용 가능성 연결은 낮은 성장 마인드셋에서만 성립하고(b = −0.229) 높은 곳에서는 성립하지 않았습니다(b = −0.013)([[ai-employment-threat-career-anxiety-2026|Chen (2026)]]).
+- **[[mindset|성장 마인드셋]]이 위협-고용 가능성 경로를 제한한다.** 526명의 중국 학부생들 사이에서, AI 고용 위협 지각은 지각된 고용 가능성을 낮춤으로써 더 높은 경력 의사결정 불안을 예측했으며, 위협-고용 가능성 연결은 낮은 성장 마인드셋에서만 성립하고(b = −0.229) 높은 곳에서는 성립하지 않았습니다(b = −0.013)([[ai-employment-threat-career-anxiety-2026|Chen (2026)]]).
 - **AI 불안은 대규모로 구직 불안을 예측한다.** [[ustun-ai-anxiety-job-finding-anxiety-2026|Üstün & Danacıoğlu]](학생 1,057명)와 [[dag-ai-perceptions-career-anxiety-health-2026|Dağ et al.]](보건 과학 학생 821명)는 AI 불안과 부정적 AI 태도가 구직/취업 불안을 예측하며, 여성, 사회과학 전공자, 저소득 학생들이 가장 큰 영향을 받는다고 발견합니다.
 
 **실용적 시사점:** [[career-development-and-readiness|경력 준비도]]를 세우는 것 — 적응성, 핵심 자기 평가, 고용주가 가치를 두는 AI 기술 — 은 경력 관련 AI 불안을 줄이는 검증된 개입이며, 일반적 자기효능감 단독보다 효과적입니다. 기관은 [[ai-literacy|AI 리터러시]]와 경력 계획 지원을 보편화하고, 경력 불안의 [[equity-in-ai-education|형평성]] 패턴을 다루어야 합니다.
@@ -117,6 +122,7 @@ AI는 안심이 아니라 학습 목표를 진전시킴으로써 학업 불안�
 - **불안을 덜도록 만들어진 시스템이 불안을 더할 수 있습니다.** 9학년 화학 실험실에서 한 학기의 AI 정서 피드백은 실험실 불안의 상승과 동시에 일어난 반면(F = 4.60, p = 0.035), 교사 주도 학급은 안정적으로 유지되었습니다([[liu-chemistry-lab-emotional-feedback-2026|Liu et al. (2026)]]).
 - **세 가지 지원 경로, 세 가지 스트레스 비율.** 식스폼 학생 149명을 대상으로 한 세 팔 무작위 시험에서, 스트레스는 인간 튜터 조건의 5.8%, Khanmigo Lite 조건의 19.2%, 안내 없는 인터넷 검색 조건의 32.0%가 보고했습니다. 따라서 AI 노출 자체가 아니라 학생들이 막혔을 때 무엇을 집어드는지가 그들의 불안을 서열화했습니다([[ennion-human-tutoring-genai-tutoring-search-2026|Ennion & McLellan, 2026]]).
 - **챗봇은 다섯 불안 차원 중 둘을 덜었습니다.** AI 챗봇과의 8주 혼합형 영어 글쓰기는 직업 대학 학생들의 신체적 불안과 회피 행동을 낮추었지만 시험 불안, 자기 의심, 시간 불안은 바꾸지 않았습니다([[bao-ai-chatbot-writing-anxiety-vocational-2026|Bao and Zhang, 2026]]).
+- 스트레스는 도구가 덜어 주는 상태가 아니라 학습자가 도구를 계속 쓰는 이유일 수 있습니다. 영국 대학의 중국 유학생 245명이 AI 시스템으로 영어 말하기를 연습한 사례에서, 학업 스트레스는 지속 사용 의도로 가는 직접 경로를 지녔고(β = 0.26), [[technology-acceptance-model|인지된 유용성]]의 β = 0.32에 뒤졌으며, 언어 부족이 0.21, 사회적 고립이 0.17이었습니다. 만족도를 완전히 우회하는 세 경로입니다. 의지는 면담에서의 어려움을 따랐고 교실과 친구 접촉이 돌아오면서 줄었습니다. 이렇게 쓰이면 유지 계수는 안도가 아니라 충족되지 않은 필요를 나타내므로, 계속된 연습은 스트레스가 줄었다는 증거가 아닙니다([[zou-continuance-intention-speaking-practice-ai-2026|Zou 외, 2026]]).
 
 ## 이것이 웰니스와 구별되는 이유
 

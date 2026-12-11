@@ -27,7 +27,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-> **Nadharia za Kujifunza** — familia ya miundo inayoeleza jinsi kujifunza kunavyotokea, na dhana ya jumla kwa mawazo ya hifadhi ya maarifa yanayohusiana na nadharia. Katika [[ai-education|Akili Bandia katika elimu]], nadharia za kujifunza zinaunda jinsi mifumo ya AI inavyoundwa (mbinu za kufundisha zinazowakilishwa) na jinsi uwanja unavyotafsiri kama AI \"inafanya kazi\": zana ile ile inaweza kuwa ngazi za msaada chini ya dhana za [[constructivist|ujenzi wa maarifa]], injini ya kuimarisha chini ya [[behaviorism]], au hatari ya mzigo wa kiakili chini ya Nadharia ya Mzigo wa Kiakili.
+> **Nadharia za Kujifunza** — familia ya miundo inayoeleza jinsi kujifunza kunavyotokea, na dhana ya jumla kwa mawazo ya hifadhi ya maarifa yanayohusiana na nadharia. Katika [[ai-education|Akili Bandia katika elimu]], nadharia za kujifunza zinaunda jinsi mifumo ya AI inavyoundwa (mbinu za kufundisha zinazowakilishwa) na jinsi uwanja unavyotafsiri kama AI "inafanya kazi": zana ile ile inaweza kuwa ngazi za msaada chini ya dhana za [[constructivist|ujenzi wa maarifa]], injini ya kuimarisha chini ya [[behaviorism]], au hatari ya mzigo wa kiakili chini ya Nadharia ya Mzigo wa Kiakili.
 
 ## Maswali ya Kutafakari
 

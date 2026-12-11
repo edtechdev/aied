@@ -2,9 +2,9 @@
 connected_resources: [splatworks]
 title: IA multimodală
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/multimodal"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education, ai-literacy]
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
@@ -68,6 +68,8 @@ Când tutorii bazați pe LLM trebuie să rezolve probleme care încorporează se
 Cu imagini, modelele de raționament o4-mini au rezolvat 57.7% dintre itemi și o3 52.4%, față de 34.0%-42.6% pentru familia fără raționament; când figura a fost reținută, modelele au refuzat în loc să ghicească în 95.4%-98.9% din rulări — un tipar de abținere pe care un tutor îl poate trata ca semnal de context lipsă, nu ca eroare a învățăcelului.
 
 Implicația practică de proiectare este un **punct de control al fundamentării vizuale** în tutoratul multimodal: un pas deliberat în care sistemul descrie ce vede înainte de a încerca o soluție, dând studentului sau unui supraveghetor uman șansa de a corecta erorile perceptuale.([[syal-multimodal-dialogue-stem-2026|Syal et al., 2026]])
+
+- **Fotografiile sunt un test mai dur decât figurile randate.** Pe 100 de probleme pentru teme fotografiate de studenți și pereche cu copii digitale curate, 15 modele de frontieră au pierdut între 21,0 și 60,0 puncte procentuale de acuratețe (media 33,9), iar 87,8% dintre eșecurile în pereche auditate erau perceptuale — glife citite greșit, relații spațiale inversate sau urme de creion luate drept tipar ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] adaugă o constrângere prealabilă: o ecuație, un grafic sau o unitate poate apărea într-un raport și totuși să nu fie niciodată recuperată din documentul procesat, deci un dezacord cu instructorul poate fi un eșec de extragere, nu unul de raționament — ceea ce face din formatul de predare parte a designului evaluării.
 

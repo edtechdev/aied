@@ -11,9 +11,9 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T21:22:25-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ Ujmując zmianę jako systemową, a nie addytywną, [[rewriting-curriculum-genai
 
 **Mapowanie i analiza programu** wykorzystuje SI do rozumienia istniejących programów. **[[ai-assisted-se-curriculum-syllabus-analysis-2026|Geng i wsp.]]** przeanalizowali 23 sylabusy kursów inżynierii oprogramowania wspieranej SI, identyfikując wspólne motywy — [[prompt-engineering|inżynierię promptów]], przegląd kodu z SI, [[ethics|względy etyczne]] — i wyprowadzając wskazówki projektowe, które kładą nacisk na równowagę między biegłością w narzędziach a wiedzą fundamentalną. **[[coursegraph-cs-course-comparison-2026|CourseGraph]]** stosuje metody obliczeniowe do porównywania struktur kursów informatycznych między instytucjami.
 
+**Zakres może być właściwością wyniku narzędzia, a nie samego sylabusa.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu i Lee (2026)]] mierzą rozproszenie odpowiedzi — udział konstruktów w odpowiedzi SI, których kurs jeszcze nie nauczał — i obniżają je z 38% do 7% prezentowanych konstruktów, ograniczając wyszukiwanie i promptowanie do materiałów kursu. Projektowanie programu obejmuje zatem ustalenie granicy, której trzyma się asystent, a nie tylko sekwencji, którą podążają studenci.
+
 Ważenie zmienia to, co raportuje analiza programu: [[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath i wsp. (2026)]] zleciło GPT-o3-mini rozdzielenie 100% na siedem kompetencji oczekiwanych w przedsiębiorstwach dla każdego z 48 zadań oceniających, uzyskując alfę Krippendorffa 0,81 wobec wag ekspertów, ale zgodność stawała się ujemna dla umiejętności, których opisy nigdy nie wyrażają wprost (-0,19).
 
 Audyt może być etapem samym w sobie, a nie przedpołowiem przeprojektowania. [[rodafinos-llm-curriculum-audit-2026|Rodafinos (2026)]] sekwencjonuje przegląd programu jako cztery prompty audytowe, które mieszczą się w jednym spotkaniu — sprawdzenie stanu programu, test zgodności z misją, mapę kursów względem kompetencji i przejście tagujące wyniki — a następnie mapowanie kompetencji na podstawie ogłoszeń o pracę i standardów dyscyplinarnych, z rewizją jako opcjonalnym trzecim etapem. Żadna kompetencja nie staje się kluczowym priorytetem bez co najmniej dwóch popierających sygnałów, co uniemożliwia zadawanie programu przez skan rynku pracy. Warstwa zarządzania czyni to rozdzielenie możliwym: pakiet dowodów programowych (Curriculum Evidence Pack) utrzymywany stały między przebiegami, dziennik promptów rejestrujący wersję, operatora i model, kontrole powtarzanych przebiegów oraz dziennik decyzji powiązany z organem zatwierdzającym, dzięki czemu wynik [[llm|LLM]] wchodzi do obrad komisji jako artefakt ze znacznikiem czasu, a nie jako ustalenie.
@@ -66,7 +68,7 @@ Audyt może być etapem samym w sobie, a nie przedpołowiem przeprojektowania. [
 
 **Struktura modułowa przeżywa aktualne treści.** Powtarza się wzorzec, w którym dziedzina porusza się szybciej niż cykl przeglądu: stabilny rdzeń [[ai-literacy|kompetencji w zakresie SI]], krytycznej oceny, wykrywania stronniczości i [[ethics|etyki]], z treściami specjalistycznymi i lokalnie dostępnymi narzędziami dołączanymi jako moduły i rewidowanymi co sześć do dwunastu miesięcy ([[bursic-ai-residency-education-curriculum-2026|Bursic i wsp. (2026)]]). Podany przypadek to [[medical-education|edukacja medyczna]] na poziomie podyplomowym, ale zasada się uogólnia: program zobowiązuje się do kompetencji, które przetrwają rotację narzędzi, i planuje wymianę warstwy narzędziowej.
 
-**Treści o etyce potrzebują ram radzenia sobie, a nie tylko świadomości.** Wśród 584 studentów bez programu o SI kompetencje podniosły świadomość etyczną (β = 0,644), co z kolei podniosło lęk (β = 0,439); nazywanie problemów bez uczenia ich zarządzania czyni ze świadomości czynnik stresu ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu i wsp. (2026)]]).
+**Treści o etyce potrzebują ram radzenia sobie, a nie tylko świadomości.** Wśród 584 [[undergraduate-education|studentów]] bez programu o SI kompetencje podniosły świadomość etyczną (β = 0,644), co z kolei podniosło lęk (β = 0,439); nazywanie problemów bez uczenia ich zarządzania czyni ze świadomości czynnik stresu ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu i wsp. (2026)]]).
 
 **Integracja kompetencji w zakresie SI** osadza kompetencje SI w dyscyplinach. **[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** dostarcza rusztowane ramy kompetencji w zakresie SI stosowalne na wszystkich poziomach wieku i etapach edukacji, adresujące drugi i trzeci poziom [[digital-divide|podziałów cyfrowych]]. **[[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]]** bada, jak kompetencje w zakresie SI rozwijają się przez wzorce interakcji. **[[hingle-collaborative-ai-literacy-2025|Hingle and Johri (2025)]]** eksploruje współpracujące podejścia do tworzenia programu kompetencji w zakresie SI, łącząc się z [[collaborative-learning|uczeniem współpracującym]].
 

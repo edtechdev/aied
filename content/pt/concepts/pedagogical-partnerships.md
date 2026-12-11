@@ -1,7 +1,7 @@
 ---
 title: "Parcerias pedagógicas"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-11-29T16:10:00-05:00"
+updated: "2026-12-10T21:36:01-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 
 - Quando você desenha um curso, uma tarefa ou uma política, quem tipicamente toma as decisões — e de quem a perspectiva fica de fora? O que mudaria se as pessoas mais afetadas por essas decisões fossem colaboradores genuínos, e não recipientes?
 - Uma suposição comum é que os estudantes não têm a especialização para contribuir com o desenho do ensino. No entanto, a [[research-methods-aied|pesquisa]] em parceria argumenta que os estudantes são especialistas na própria experiência como aprendentes. Onde fica a linha entre a especialização experiencial legítima do estudante e a especialização disciplinar do corpo docente?
-- A palavra \"parceria\" pode encobrir diferenças reais de poder — um estudante convidado a \"codesenhar\" um curso ainda depende do instrutor para notas e referências. Que condições tornam uma parceria genuína, e não performática?
+- A palavra "parceria" pode encobrir diferenças reais de poder — um estudante convidado a "codesenhar" um curso ainda depende do instrutor para notas e referências. Que condições tornam uma parceria genuína, e não performática?
 - Na era da IA generativa, os estudantes são frequentemente enquadrados como trapaceiros ou como vítimas. Como reenquadrá-los como parceiros no desenho do uso e da política da IA poderia mudar tanto as ferramentas construídas quanto as conversas que os educadores têm com os estudantes?
 - A parceria pode se estender a turmas inteiras, a pequenos grupos ou a indivíduos. Qual forma é mais equitativa, e que restrições práticas e de recursos limitam a participação mais ampla?
 - O que a confiança tem a ver com a parceria pedagógica — e como respostas à IA orientadas à vigilância ou ao déficit poderiam fraturar as relações de que a parceria depende?
@@ -55,7 +55,7 @@ Na era da [[generative-ai|IA generativa]], a parceria pedagógica ganhou nova ur
 
 A parceria pode assumir muitas formas e operar em múltiplas escalas, cada uma com affordances e restrições distintas:
 
-- **Parceria de turma inteira (cocriação em sala de aula):** Todos os estudantes de um curso colaboram com o corpo docente na estrutura, no conteúdo, nas metas e nas políticas do curso. Abordagens de turma inteira podem ser a forma mais equitativa de parceria, porque permitem participação e benefício amplos, embora exijam recursos substanciais de pessoal \"de alto contato\" para apoiar o aumento da tomada de decisão pelos estudantes (Bovill, 2020).
+- **Parceria de turma inteira (cocriação em sala de aula):** Todos os estudantes de um curso colaboram com o corpo docente na estrutura, no conteúdo, nas metas e nas políticas do curso. Abordagens de turma inteira podem ser a forma mais equitativa de parceria, porque permitem participação e benefício amplos, embora exijam recursos substanciais de pessoal "de alto contato" para apoiar o aumento da tomada de decisão pelos estudantes (Bovill, 2020).
 - **Parceria individual ou de pequeno grupo:** Um pequeno número de parceiros estudantes trabalha com a equipe em um projeto específico — por exemplo, codesenhar critérios de [[assessment|avaliação]], avaliar ferramentas de IA ou desenvolver currículo. Essas são adequadas à colaboração dialógica e aprofundada.
 - **Parceria baseada em projeto ou programa:** Os estudantes fazem parceria em uma iniciativa delimitada, como codesenhar uma política de IA de curso, construir uma ferramenta de IA sob medida ou desenvolver um programa de letramento algorítmico.
 - **Parceria no [[curriculum-design|desenho curricular]] e no [[learning-design|desenho da aprendizagem]]:** Os estudantes contribuem para moldar o que e como se aprende, de atividades individuais a programas inteiros.
@@ -72,9 +72,10 @@ A interseção da parceria pedagógica com a IA é uma das vertentes da área qu
 
 - **Codesenho de turma inteira, avaliado por [[self-assessment|autoavaliação]].** Um programa de primeiro ano de estudos da informação teve estudantes e corpo docente codesenhando metas e políticas de curso na primeira semana e revisitando-as ao longo do período, com estudantes atribuindo notas a si mesmos e a seus grupos em relação a metas pessoais, metas de equipe e uma [[rubrics|rubrica]] compartilhada, em vez de produtos finais ([[maybee-disruptive-partnerships-sap-2025|Maybee, LeGrand & Fundator (2025)]]).
 - **Cocriação em avaliação e IA.** Parcerias entre estudantes e equipe coavaliaram saídas geradas por IA em avaliações de curso e codesenharam critérios de avaliação, melhorando a compreensão dos benefícios e limites da IA e apoiando a [[self-regulated-learning|aprendizagem autorregulada]] ([[williams-ingle-assessment-co-creation-ai-2025|Williams et al., 2025]]).
-- **Parceria para preservar a confiança pedagógica.** Diante da incerteza movida pela IA e da \"vergonha da IA\", práticas de parceria que nutrem a *confiança pedagógica* — uma relação de aprendizagem confiante e recíproca, aberta à incerteza e conavegada pelo diálogo — oferecem uma forma de sustentar o núcleo relacional da educação ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
+- **Parceria para preservar a confiança pedagógica.** Diante da incerteza movida pela IA e da "vergonha da IA", práticas de parceria que nutrem a *confiança pedagógica* — uma relação de aprendizagem confiante e recíproca, aberta à incerteza e conavegada pelo diálogo — oferecem uma forma de sustentar o núcleo relacional da educação ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **Jovens como codesenhistas de sistemas de IA.** Abordagens de desenho participativo engajam estudantes historicamente minorizados como parceiros no desenho dos sistemas de IA que afetarão suas salas de aula, revelando os valores e os compromissos [[ethics|éticos]] dos estudantes ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang et al., 2025]]).
-- **As realidades vividas dos estudantes como insumo de desenho.** Frameworks como a pedagogia emaranhada iluminam as realidades complexas e \"bagunçadas\" que os estudantes navegam com a IA, argumentando que a política e a orientação deveriam ser codesenhadas com os estudantes à luz de suas experiências vividas, em vez de impostas de cima ([[fawns-entangled-pedagogy-genai-students-2026|Fawns et al., 2026]]).
+- **As realidades vividas dos estudantes como insumo de desenho.** Frameworks como a pedagogia emaranhada iluminam as realidades complexas e "bagunçadas" que os estudantes navegam com a IA, argumentando que a política e a orientação deveriam ser codesenhadas com os estudantes à luz de suas experiências vividas, em vez de impostas de cima ([[fawns-entangled-pedagogy-genai-students-2026|Fawns et al., 2026]]).
+- O limite de uma parceria está em onde reside a autoridade interpretativa, não em quanta voz ela admite. No estudo de IA generativa de uma universidade britânica, dois Student Ambassadors treinados ajudaram a definir os objetivos e produziram os primeiros códigos abertos, e é por isso que a fronteira da avaliação emergiu nos termos dos próprios estudantes; membros seniores do corpo acadêmico conduziram então a passagem dedutiva que mapeou esses códigos na [[self-determination-theory|teoria da autodeterminação]], e essa passagem decidiu o achado principal. O relatório não traz figura de concordância entre codificadores nem caso negativo. A parceria comprou categorias fundamentadas e deixou o quadro com a equipe, o que é uma alegação mais estreita do que fechar uma lacuna de voz ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
 
 Essas vertentes compartilham uma afirmação central: a de que as pessoas que viverão com a [[ai-education|IA na educação]] — os estudantes — precisam ser engajadas de forma significativa em moldá-la, ou as ferramentas, políticas e práticas resultantes correm o risco de não ser confiáveis, de ser iníquas ou de ser ineficazes.
 
@@ -82,7 +83,7 @@ Essas vertentes compartilham uma afirmação central: a de que as pessoas que vi
 
 A parceria pedagógica é relacionada, mas distinta, de vários conceitos vizinhos:
 
-- **[[agency|Agência de quem aprende]] e [[self-directed-learning|aprendizagem autodirigida]]:** A parceria apoia a agência de quem aprende ao dar aos estudantes voz sobre o que e como aprendem, e ela se sobrepõe à aprendizagem autodirigida. No entanto, a parceria é fundamentalmente *relacional* — a agência e a direção emergem da relação instrutor–estudante, e não isoladamente. Alguns frameworks conceitualizam isso como \"agência compartilhada\", que existe na relação entre estudante e instrutor, e não dentro de uma das partes isoladamente.
+- **[[agency|Agência de quem aprende]] e [[self-directed-learning|aprendizagem autodirigida]]:** A parceria apoia a agência de quem aprende ao dar aos estudantes voz sobre o que e como aprendem, e ela se sobrepõe à aprendizagem autodirigida. No entanto, a parceria é fundamentalmente *relacional* — a agência e a direção emergem da relação instrutor–estudante, e não isoladamente. Alguns frameworks conceitualizam isso como "agência compartilhada", que existe na relação entre estudante e instrutor, e não dentro de uma das partes isoladamente.
 - Anastasia (2026) nomeia as oito condições que tal parceria exige — presença do instrutor, confiança, segurança psicológica, diálogo, voz e escolha, feedback significativo, reflexão e responsabilidade compartilhada — e argumenta que a escolha por si só não cria autonomia: os estudantes podem receber opções enquanto lhes faltam a informação, a confiança ou a segurança psicológica para exercê-las ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
 - **[[collaborative-learning|Aprendizagem colaborativa]]:** Ambas envolvem trabalhar junto, mas a aprendizagem colaborativa tipicamente se refere a estudantes aprendendo *uns com os outros* dentro de uma atividade desenhada, enquanto a parceria pedagógica centra estudantes e equipe colaborando no *desenho* da própria educação.
 - **[[student-engagement|Engajamento do estudante]]:** A parceria é uma forma profunda de engajamento, mas o engajamento descreve o envolvimento de um estudante na aprendizagem, enquanto a parceria descreve uma relação de poder mudada, em que os estudantes compartilham a responsabilidade por moldar essa aprendizagem.
@@ -93,7 +94,7 @@ A parceria pedagógica é relacionada, mas distinta, de vários conceitos vizinh
 
 ## Temas-chave de pesquisa
 
-- Se e como a parceria melhora [[learning-gains|resultados de aprendizagem]], [[student-engagement|engajamento do estudante]], [[motivation|motivação]] e um senso de pertencimento.
+- Se e como a parceria melhora [[learning-gains|resultados de aprendizagem]], [[student-engagement|engajamento do estudante]], [[motivation|motivação]] e um [[belonging|senso de pertencimento]].
 - As condições relacionais — confiança, segurança psicológica, diálogo, responsabilidade compartilhada — exigidas para fazer surgir parcerias e sustentá-las.
 - Como a IA tanto viabiliza quanto complica a parceria: à medida que os estudantes codesenham ferramentas e políticas de IA, e à medida que narrativas deficitárias em torno da IA ameaçam a confiança de que a parceria depende.
 - Equidade na parceria: quais estudantes conseguem participar, cujas vozes são centradas, e como as formas de turma inteira versus seletivas distribuem o benefício.

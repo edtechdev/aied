@@ -1,7 +1,7 @@
 ---
 title: IA ombra
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ La quarta è trattare l'[[ai-literacy|alfabetizzazione sull'IA]] come un control
 
 ## Implicazioni per la pratica
 
-I facilitatori docenti possono pubblicare il percorso autorizzato con esempi svolti, nel linguaggio dell'insegnamento piuttosto che degli acquisti. Gli insegnanti dello studio del distretto chiedevano regole, una lista verificata, esempi e tempo; nessuna di queste richieste richiede una nuova piattaforma. Un percorso di approvazione che dura una settimana è abbastanza lungo perché un nuovo modello esca, quindi l'obiettivo utile sono i giorni.
+I facilitatori docenti possono pubblicare il percorso autorizzato con [[worked-examples|esempi svolti]], nel linguaggio dell'insegnamento piuttosto che degli acquisti. Gli insegnanti dello studio del distretto chiedevano regole, una lista verificata, esempi e tempo; nessuna di queste richieste richiede una nuova piattaforma. Un percorso di approvazione che dura una settimana è abbastanza lungo perché un nuovo modello esca, quindi l'obiettivo utile sono i giorni.
 
 I docenti possono adottare le abitudini che gli utenti cauti di quello studio avevano già. Rimuovere i nomi degli studenti prima di incollare qualsiasi cosa, usare un account istituzionale perché il registro possa essere verificato, e trattare il testo generato come una bozza da controllare piuttosto che un'autorità da citare.
 
@@ -103,6 +103,8 @@ I coordinatori di dipartimento possono costruire il sostegno collegiale che ha p
 **"Un divieto la finirà."** Nella rassegna ASU, il 30,3% degli educatori K-12 conosceva una policy e 22 hanno ammesso di averne violata una. Il divieto senza un'alternativa autorizzata cambia dove avviene l'uso, non se avvenga.
 
 **"Questo è un problema degli studenti."** Ogni studio qui riguarda gli educatori: preparazione, correzione, comunicazione, traduzione. La storia degli studenti è reale, ma non è quella con le credenziali amministrative.
+
+**Gli studenti ci arrivano diversamente.** Grammarly è stato indicato dagli studenti nelle interviste di Liverpool come uno strumento di grammatica e rifinitura anziché come uno [[generative-ai|strumento di IA]], e il rapporto nota che molti studenti potrebbero non sapere affatto che software del genere incorpora l'IA, quindi un uso che fa scattare un obbligo di [[ai-use-disclosure|divulgazione dell'uso dell'IA]] può accadere senza che nessuno lo riconosca come uso dell'IA. Sette interviste e 331 commenti a testo libero non possono dimensionare il problema; localizzano il meccanismo, che è un divario di definizione anziché un occultamento. Lo strumento non è mai stato autorizzato, e nessuno ha deciso di nasconderlo ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **"La formazione sulla consapevolezza lo risolve."** Il 94% usava gli strumenti e il 54% conosceva la policy, e il divario di 40 punti non si è chiuso quando le persone sono state informate. Ciò che lo chiude è un'alternativa utilizzabile con un percorso breve verso l'approvazione.
 

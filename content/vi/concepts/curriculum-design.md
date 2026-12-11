@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế chương trình (Curriculum Design)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T10:58:25-05:00"
+updated: "2026-12-10T23:42:20-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ Xem xét sự thay đổi như mang tính hệ thống chứ không phải cộn
 
 **Lập bản đồ và phân tích chương trình** dùng AI để hiểu chương trình hiện có. **[[ai-assisted-se-curriculum-syllabus-analysis-2026|Geng và cộng sự]]** phân tích 23 đề cương từ các khóa kỹ thuật phần mềm có AI hỗ trợ, xác định các chủ đề chung — [[prompt-engineering|kỹ thuật prompt]], duyệt mã với AI, [[ethics|cân nhắc đạo đức]] — và rút ra hướng dẫn thiết kế nhấn mạnh việc cân bằng độ thành thạo công cụ với kiến thức nền tảng. **[[coursegraph-cs-course-comparison-2026|CourseGraph]]** áp dụng các phương pháp tính toán để so sánh cấu trúc khóa học khoa học máy tính giữa các cơ sở.
 
+**Phạm vi có thể là một thuộc tính của đầu ra công cụ chứ không chỉ của đề cương.** [[wu-curriculum-grounded-rag-programming-rct-2026|Wu & Lee, 2026]] đo độ phân tán của phản hồi — tỷ lệ các cấu trúc trong một phản hồi AI mà khóa học chưa dạy — và giảm nó từ 38% xuống 7% số cấu trúc được trình bày bằng cách giới hạn truy xuất và đặt prompt trong tài liệu của khóa học. Vì vậy thiết kế chương trình bao gồm việc đặt ra ranh giới mà một trợ lý phải tuân theo, không chỉ trình tự mà sinh viên đi qua.
+
 Việc gán trọng số thay đổi điều một phân tích chương trình báo cáo: [[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath và cộng sự (2026)]] cho GPT-o3-mini phân bổ 100% qua bảy kỹ năng doanh nghiệp cho từng bài trong số 48 bài đánh giá, đạt alpha Krippendorff 0.81 so với trọng số của chuyên gia, nhưng mức đồng thuận chuyển sang âm đối với những kỹ năng mà phần mô tả không bao giờ nêu rõ (-0.19).
 
 Một cuộc kiểm toán có thể là một giai đoạn riêng chứ không phải nửa đầu của một lần thiết kế lại. [[rodafinos-llm-curriculum-audit-2026|Rodafinos (2026)]] sắp xếp việc duyệt chương trình thành bốn prompt kiểm toán vừa trong một cuộc họp — một kiểm tra sức khỏe chương trình, một phép thử độ khớp với sứ mệnh, một bản đồ khóa học theo năng lực và một lượt gắn thẻ kết quả — rồi đến việc lập bản đồ năng lực từ tin tuyển dụng và chuẩn ngành học, với việc sửa đổi được giữ như một giai đoạn thứ ba tùy chọn. Không năng lực nào trở thành ưu tiên cốt lõi mà không có ít nhất hai tín hiệu hỗ trợ, điều giữ cho một lần quét thị trường lao động không tự đặt ra chương trình. Lớp quản trị là điều làm cho sự tách biệt đó vận hành: một Gói Bằng chứng Chương trình được giữ cố định qua các lần chạy, một nhật ký prompt ghi phiên bản, người vận hành và mô hình, các lần kiểm tra chạy lặp, và một nhật ký quyết định liên kết với cơ quan phê duyệt, để đầu ra của một [[llm|LLM]] bước vào thảo luận của hội đồng như một hiện vật có dấu thời gian chứ không phải một phát hiện.
@@ -59,7 +61,7 @@ Một cuộc kiểm toán có thể là một giai đoạn riêng chứ không p
 
 **Cấu trúc mô-đun tồn tại lâu hơn nội dung hiện hành.** Một mô thức lặp lại ở nơi lĩnh vực tiến nhanh hơn chu kỳ duyệt: một lõi ổn định gồm [[ai-literacy|năng lực AI]], thẩm định phê phán, phát hiện thiên lệch và [[ethics|đạo đức]], với nội dung chuyên ngành và công cụ sẵn có tại địa phương được gắn như các mô-đun và được xem lại sáu đến mười hai tháng một lần ([[bursic-ai-residency-education-curriculum-2026|Bursic và cộng sự (2026)]]). [[medical-education|Giáo dục y khoa]] sau đại học là trường hợp được nêu, nhưng nguyên tắc này khái quát hóa: chương trình cam kết với những năng lực sống sót qua sự thay thế công cụ và lên lịch thay thế cho lớp đặc thù công cụ.
 
-**Nội dung đạo đức cần một khuôn khổ ứng phó, không chỉ nhận thức.** Trong 584 sinh viên đại học không có chương trình AI, năng lực làm tăng nhận thức đạo đức (β = 0.644), điều này làm tăng lo âu (β = 0.439); việc nêu tên các vấn đề mà không dạy cách chúng được quản trị khiến nhận thức trở thành tác nhân gây căng thẳng ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu và cộng sự (2026)]]).
+**Nội dung đạo đức cần một khuôn khổ ứng phó, không chỉ nhận thức.** Trong 584 [[undergraduate-education|sinh viên đại học]] không có chương trình AI, năng lực làm tăng nhận thức đạo đức (β = 0.644), điều này làm tăng lo âu (β = 0.439); việc nêu tên các vấn đề mà không dạy cách chúng được quản trị khiến nhận thức trở thành tác nhân gây căng thẳng ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu và cộng sự (2026)]]).
 
 **Tích hợp năng lực AI** nhúng các năng lực AI qua các ngành học. **[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** cung cấp một khuôn khổ năng lực AI có giàn giáo, áp dụng được qua mọi độ tuổi và giai đoạn giáo dục, giải quyết [[digital-divide|khoảng cách số]] cấp hai và cấp ba. **[[tracing-genai-literacy-interaction-patterns|Chen và cộng sự (2026)]]** xem xét năng lực AI phát triển qua các mô thức tương tác như thế nào. **[[hingle-collaborative-ai-literacy-2025|Hingle và cộng sự, 2025]]** khám phá các cách tiếp cận cộng tác trong việc phát triển chương trình năng lực AI, kết nối với [[collaborative-learning|học tập cộng tác]].
 

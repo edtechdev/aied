@@ -1,7 +1,7 @@
 ---
 title: Соціальні норми використання ШІ
 created: "2026-10-13T21:30:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-10T23:45:49-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [academic-integrity, framing-ai-use-for-students, learner-identity]
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 translation_of: concepts/social-norms-ai-use
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
@@ -65,11 +65,13 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 Ця картина переносить норму з «використовуй чи не використовуй» на «визнавай чи не визнавай». В аудиторії може існувати сильна анти-ШІ норма на папері, широке використання на практиці та тиша-рівновага між ними, при цьому ніхто не буде заплутаний щодо того, що саме говорить правило. Це також передбачає, куди лягають витрати: на здобувачів, які найменше здатні керувати соціальним ризиком, і на [[equity-in-ai-education|learners whose visible use carries different consequences]].
 
+Відповідь не потребує розкриття, і норма, що формується навколо публікації відповіді, не про визнання використання. Там, де клас збирається анонімно в чат-сервері й публікує відповіді в міру роботи, Wood доводить, що одного-двох учасників достатньо, щоб задати стелю для всього класу, бо передається артефакт, а не звичка. Обмін відповідями з однокурсниками, зарахованими на той самий курс, був «найпоширенішим способом» шахрайства для респондентів у Costley (2019), зробленим «без особливих роздумів», а Malik et al. (2023) повідомляють, що 63,1% опитаних студентів ділилися іспитовими відповідями з друзями «здебільшого» ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
+
 Викладацький бік тієї ж емоції є вимірним. [[vassallo-ai-guilt-complex-faculty-2026|A survey of faculty]] з використанням чотирипунктового індексу провини щодо ШІ (альфа Кронбаха = 0.88) виявило, що антиципаційна провина перевищує пережите каяття: середній показник індексу становив 2.39 (SD = 1.01), а 22.9% учасників були вище середини шкали. Ті, хто не користується ШІ, повідомляли *вищу* провину (M = 3.25, SD = 1.04, n = 8), ніж користувачі (n = 101, M = 2.32, SD = 0.97), t(8.39) = 2.00, p = .078, а пункт про каяття розрізняв групи ще різкіше, t(7.79) = 2.44, p = .041. Кластерний аналіз виявив чотири профілі: Comfortable Adopters (26.6%), Guilty Non-Users (29.4%), Cautious Users (28.4%) і Morally Distressed Avoiders (15.6%), причому відмінності підтвердилися за провиною, F(3, 105) = 22.13, p < .001, ета-квадрат = 0.39.
 
 Норма, через яку люди, що не діяли, почуваються винними, працює через антиципацію. Це реальний регуляторний механізм, і він невидимий для будь-якого аудиту політики, який дивиться лише на те, що роблять викладачі та студенти.
 
-Опитування 409 студентів уводить той самий механізм у регресію: сприйняте розкриття однолітків і комфорт із викладачами були найсильнішими предикторами власного розкриття студента, випереджаючи моральне відключення ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]]). Те, що студент вважає нормою, — це те, що, на його думку, роблять однолітки, а це враження, як показує дослідження сприйняття вище, систематично грубе. Розкриття, за цими доказами, є відповіддю на уявлювану норму, а не на письмове правило чи особистий етичний стандарт.
+Опитування 409 [[undergraduate-education|студентів бакалаврату]] уводить той самий механізм у регресію: сприйняте розкриття однолітків і комфорт із викладачами були найсильнішими предикторами власного розкриття студента, випереджаючи моральне відключення ([[qu-wang-disclose-or-not-genai-2026|Qu and Wang (2026)]]). Те, що студент вважає нормою, — це те, що, на його думку, роблять однолітки, а це враження, як показує дослідження сприйняття вище, систематично грубе. Розкриття, за цими доказами, є відповіддю на уявлювану норму, а не на письмове правило чи особистий етичний стандарт.
 
 ## Місцевий правильник: дисципліни й аудиторії
 

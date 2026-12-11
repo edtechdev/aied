@@ -1,7 +1,7 @@
 ---
 title: חוויית הסטודנט
 created: "2026-10-12T19:45:00-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T19:43:07-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [well-being]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, ai-anxiety-wellbeing]
 confidence: high
 translation_of: concepts/student-experience
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, agency, well-being, anxiety-and-stress, social-emotional-learning, remote-proctoring, generative-ai, llm, higher-ed, ai-literacy, cognitive-offloading, equity-in-ai-education, k-12, scaffolding, metacognition, self-regulated-learning, framing-ai-use-for-students, academic-integrity, stakeholders, self-report-measures, student-engagement, social-norms-ai-use, student-support-and-success]
-connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026]
+connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competence-paradox-2026, best-response-student-ai-dialog-2026, chatgpt-perception-online-learning-engagement-2026, ai-tools-academic-work-cheating-2026, genai-student-experiences-uk-he-survey-2026, metacognitively-discordant-completion-genai-2026, ai-generated-interactive-fiction-education-2026, ai-in-the-wild-college, genai-availability-grades-satisfaction, student-rationalization-ai-writing, tracing-genai-literacy-interaction-patterns, misiejuk-cognitive-offloading-prompting-2026, ai-availability-student-motivation, aied-unfinished-mission-bypass, student-mental-models-genai, genai-usage-design-students-survey, spritz-ai-disciplinary-mediation-student-teams-2026, ithaka-sr-ai-skills-college-graduates-2026, student-ai-inquiry-types-cs2-2026, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, bassett-ai-detectors-education-2026, wang-safety-gap-productive-struggle-2026, aivaluate-anxiety-assessment-2026, kim-ai-anxiety-comprehensive-analysis, student-perceptions-ai-study-productivity-2026, teo-ai-adoption-tertiary-meta-analysis-2026, pedlow-genai-selfassessment-2026, dollinger-equitable-assessment-ai-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, genai-use-usefulness-student-experience-australia-2026, genai-motivation-engagement-2026, genai-decision-capability-cognitive-load-2026, genai-professionalization-metaphors-2026, sidorkin-ai-generated-course-readings-2026, mulisa-students-genai-integrity-perspectives-2026, munoz-misconduct-allegation-evidence-2026, wright-transcription-not-generation-2026, sharma-judgment-visible-genai-assessment-2026, harerimana-remote-proctoring-nursing-scoping-2026, rojas-estrada-zmet-student-perceptions-genai-2026, cognitive-absorption-vision-ai-smart-glasses-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -56,7 +56,8 @@ connected_articles: [shame-guilt-ai-regulation-computing-education, t2i-competen
 - **תבניות אינטראקציה:** [[tracing-genai-literacy-interaction-patterns|Tracing GenAI literacy]] ממפה כיצד סטודנטים מתערבים עם AI על פני מטלות. [[misiejuk-cognitive-offloading-prompting-2026|ניתוח הנחיה]] חושף רמות מעורבות קוגניטיבית דרך מבנה ההנחיה.
 - **מוטיבציה וסוכנות:** [[ai-availability-student-motivation|זמינות AI ומוטיבציה]] בודקת האם ידע ש-AI זמין משנה את מאמץ הסטודנטים. [[aied-unfinished-mission-bypass|המשימה הבלתי-גמורה של AIED]] ממסגרת [[agency|סוכנות הלומד]] ו[[motivation|מוטיבציה]] כאתגרים מרכזיים.
 - **תפיסות ועמדות:** [[genai-usage-design-students-survey|סקרי שימוש ב-GenAI]] ו[[student-mental-models-genai|מחקרי מודל-נפשי]] חוקרים כיצד סטודנטים מבינים ומסמכים על AI.
-- **ממדי שוויון:** חוויית-סטודנט נחתכת עם [[equity-in-ai-education|שוויון]] — גישת AI ויעילותו משתנות בין אוכלוסיות סטודנטים.
+- **ממדי שוויון:** חוויית-סטודנט נחתכת עם [[equity-in-ai-education|שוויון]] — גישת AI ויעילות משתנות בין אוכלוסיות סטודנטים.
+- נפח וכיסוי הם שני דברים שונים. הסקירה שמאחורי מחקר מ-2026 על חמישה שלישיות חברות מצאה ש[[academic-integrity|יושרה אקדמית]] וביצועים ספגו את רוב תשומת הלב של GenAI, בעוד שמטרה, שייכות, מעורבות, יחסים וכבוד עצמי — התנאים שמסגרת [[well-being|רווחה]] מתייחסת אליהם כאל מהות החיים באוניברסיטה — נותרו כמעט בלתי-נחקרים. חוסר האיזון חשוב מעשית: הממדים שקורס היה מתכנן למענם הם הפחות נחקרים, בעוד שאלה שיש להם הכי הרבה ראיות הם אלה שמדיניות ההערכה כבר פועלת עליהם ([[beckingham-techno-wellbeing-student-experiences-generative-ai-2026|Beckingham et al., 2026]]).
 
 ## דרכים שבהן AI משפיע על סטודנטים
 
@@ -67,7 +68,7 @@ AI משפיע על סטודנטים על פני ממדים קוגניטיביי�
 ### השפעות קוגניטיביות
 
 - **חיובי:** AI יכול ל[[scaffolding|לפגום]] למידה עם [[feedback|משוב]], רמזים, והסברים, תומך בהבנה, תרגול, ו[[help-seeking|חיפוש עזרה]]. סטודנטים יכולים להשתמש ב-AI כדי [[ai-literacy|ללמוד להשתמש ב-AI היטב]], וכלים מעוצבים היטב שומרים את הלומד עושה את העבודה הקוגניטיבית (ראו [[does-ai-help-students-learn|האם AI עוזר לסטודנטים ללמוד?]]).
-- **שלילי:** AI יכול להוביל ל[[cognitive-offloading|הסתמכות מופרזת והטענת עומס קוגניטיבי]], שבה סטודנטים מאצילים את ההיגיון שהם צריכים לתרגל. זהו **פער הביצוע–למידה**: סטודנטים מבצעים טוב יותר *עם* AI אך גרוע יותר במשימות מאוחרות ללא סיוע (ראו [[ai-misuse-learning-harm|שימוש-לרעה ב-AI ונזק למידה]]). שימוש מופרז עלול גם לשחוק [[metacognition|מטאקוגניציה]] ו[[self-regulated-learning|למידה מוסדרת-עצמית]].
+- **שלילי:** AI יכול להוביל ל[[cognitive-offloading|הסתמכות מופרזת והטענת עומס קוגניטיבי]], שבה סטודנטים מאצילים את ההיגיון שהם צריכים לתרגל. זהו **פער הביצוע–למידה**: סטודנטים מבצעים טוב יותר *עם* AI אך גרוע יותר במשימות מאוחרות ללא סיוע (ראו [[ai-misuse-learning-harm|שימוש-לרעה ב-AI ונזק למידה]]). שימוש מופרז עלול גם לשחוק [[metacognition|מטאקוגניציה]] ו[[self-regulated-learning|למידה מוסדרת-עצמית]]. בסקר של קבוצה אחת עם 231 סטודנטים המשתמשים במשקפי חכמה עם מצלמה, מוטיבציה פנימית הייתה קשורה ללמידה נתפסת בחלקה דרך ספיגה קוגניטיבית, בעוד מוטיבציה חיצונית לא הייתה ([[cognitive-absorption-vision-ai-smart-glasses-2026|Zhao & Gui, 2026]]).
 
 ### השפעות מוטיבציוניות
 
@@ -114,6 +115,8 @@ AI משפיע על סטודנטים על פני ממדים קוגניטיביי�
 התוצאות ארוכות-הטווח שהסטודנט חווה — האם הוא חוזר בסמסטר הבא, מצטבר קרדיטים, ומסיים — מוסדיות ולא הוראיות, ו[[student-support-and-success|תמיכה והצלחת סטודנטים]] עוקב כיצד תמיכת AI משפיעה עליהן: השלמת משימות נעה בקלות, התמדה וגמר בא פחות הרבה.
 
 הממוצעים בתוך פרופיל חיובי יכולים להסתיר את מה שהסטודנטים מתלוננים עליו. בפרופיל חמשת-הממדים של מסגרת האנטומיה, אוטונומיה קיבלה את הציון הנמוך ביותר מבין ממדי התועלת — 3.57 מתוך 5 — בעוד עומס מידע ולחץ קוגניטיבי היו המגבלה השכיחה ביותר שהסטודנטים ציינו, כך שהקבוצה שדירגה את השילוב הקליני גבוה ביותר תיארה את הפורמט גם כמכביד ([[ren-generative-ai-regional-anatomy-framework-2026|Ren et al., 2026]]). מספר שביעות רצון בודד היה מדווח על כך כאישור.
+
+שני סטודנטים יכולים לתאר שימוש זהה בבינה מלאכותית ולהתכוון לדברים שונים. ב[[rojas-estrada-zmet-student-perceptions-genai-2026|מחקר ZMET של 20 סטודנטים לתואר ראשון]] בארבע אוניברסיטאות באמריקה הלטינית, הסטודנטים ייחסו לכלי אחד משלושה תפקידים — מכשיר, בן-שיח, או סמכות שכבר יודעת — והרגשות שליוו את התפקיד נבדלו יותר מאשר ההתנהגות. הקלה מהיכולת להתחיל ישבה לצד אי-נוחות מלחצות קו, ואף אחד מהם לא שינה את מה שהם עשו. גם השיטה ראויה לציון: חילוץ מטפורות חשף את הקצאת התפקיד שפריט לייקרט על תדירות היה משטח.
 
 ## חיבורים
 

@@ -10,9 +10,9 @@ connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/group-work"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Kerja kelompok menempati posisi yang khas dalam [[higher-ed|pendidikan tinggi]] 
 ## Mengapa kerja kelompok sulit secara desain
 
 - **Penumpang gratis dan kemalasan sosial.** Sebagian anggota mengurangi kontribusinya dan beban kerja dialihkan kepada rekan yang lebih terlibat. Cakupan tugas, ukuran kelompok, dan [[writing-education|komposisi]] menaikkan kemungkinannya; mekanisme akuntabilitas dan efikasi kelompok menurunkannya.
-- **Akuntabilitas bersifat relasional sekaligus struktural.** Di Hong Kong — tempat salah satu studi penilaian kelompok dalam basis pengetahuan ini dilakukan — mahasiswa sering memilih untuk *tidak* melaporkan penumpang gratis demi menjaga hubungan interpersonal, dan menyelesaikan pekerjaan itu sendiri alih-alih menghadapi masalahnya. Kapasitas [[agency|agensi pembelajar]] siswa karena itu dapat berbentuk mengejar nilai sambil menghindari konflik.
+- **Akuntabilitas bersifat relasional sekaligus struktural.** Di Hong Kong — tempat salah satu studi penilaian kelompok dalam basis pengetahuan ini dilakukan — mahasiswa [[undergraduate-education|sarjana]] sering memilih untuk *tidak* melaporkan penumpang gratis demi menjaga hubungan interpersonal, dan menyelesaikan pekerjaan itu sendiri alih-alih menghadapi masalahnya. Kapasitas [[agency|agensi pembelajar]] siswa karena itu dapat berbentuk mengejar nilai sambil menghindari konflik.
 - **Kolaborasi harus dirancang, bukan diasumsikan.** Ketika sebuah tugas dapat dipartisi menjadi subtugas yang independen, siswa mengambil jalur itu dan kelompok menjadi sekadar format pengumpulan alih-alih usaha intelektual bersama. [[chen-zou-genai-group-assessment-agency-2026|Chen dan Zou (2026)]] menemukan tiga dari lima belas kelompok mereka melakukan tepat hal ini — membagi pekerjaan, bekerja di "platform individual," dan tidak pernah menyatukan kapabilitas GenAI individual mereka bahkan ketika koherensi merupakan kriteria penilaian yang eksplisit.
 - **Proses versus produk.** Kerja kelompok paling kuat ketika prosesnya dinilai bersama luarannya, yang menuntut [[peer-assessment|penilaian sejawat]] atau perantara lain yang terlihat alih-alih satu artefak akhir.
 - **[[equity-in-ai-education|Keadilan]] dan [[inclusive-learning|inklusi]].** Norma kontribusi, bahasa, dan kepercayaan diri terdistribusi secara tidak setara di dalam kelompok. [[neurodivergent-computing-students|Siswa neurodivergen]] melaporkan kebutuhan akan tugas yang terstruktur, tim kecil yang konsisten, dan peran yang didefinisikan secara eksplisit — persyaratan yang rutin gagal dipenuhi alat kolaborasi AI, yang sering dibangun untuk pembelajar "rata-rata".
@@ -106,7 +106,7 @@ Lini penelitian kedua memperlakukan AI sebagai peserta alih-alih alat, dan temua
 - **Nilai prosesnya, bukan hanya produknya.** [[peer-assessment|Penilaian sejawat]], kiriman antara, dan kontribusi reflektif menciptakan interaksi yang melaluinya norma dan pemahaman bersama benar-benar dibangun.
 - **Nilai jaringannya, bukan pelaku tunggal.** Sebuah penilaian ulang konseptual tentang keadilan era GenAI berargumen bahwa kerja kelompok seharusnya dinilai sebagai sintesis terdokumentasi lintas perspektif, sebuah "jaringan pengetahuan terpadu", alih-alih kinerja terisolasi di bawah kendala artifisial ([[dollinger-equitable-assessment-ai-2026|Dollinger & Nieminen, 2026]]).
 - **Jangan mengandalkan kriteria koherensi saja.** Satu baris [[rubrics|rubrik]] yang menuntut integrasi tidak menghasilkan kolaborasi jika struktur tugas masih memungkinkan strategi pecah-dan-taklukkan; alur kerjanya harus menuntut kerja bersama.
-- **Rancang aksesnya secara sengaja.** Apakah kelompok berbagi satu antarmuka AI atau setiap anggota memberi prompt secara privat mengubah transparansi kolaborasi dan biaya mempertahankan model kognitif bersama.
+- **Rancang aksesnya secara sengaja.** Jangan jadikan siswa pendiam sebagai yang mengetik. Apakah kelompok berbagi satu antarmuka AI atau setiap anggota memberi prompt secara privat mengubah transparansi kolaborasi dan biaya mempertahankan model kognitif bersama.
 - **Perlakukan rasa memiliki sebagai luaran kelompok.** [[nixon-social-cost-ai-teammate-2026|Rekan tim AI yang paling banyak menyita waktu bicara]] membiarkan produknya utuh sementara siswa lebih jarang saling membangun dan melaporkan [[belonging|rasa memiliki]] yang lebih rendah, sehingga kelompok yang tampak produktif bisa kehilangan justru hal yang menjadi tujuan kerja kelompok itu.
 - **Putuskan, secara terlihat, apa peran AI.** Mediator netral dipercaya; penasihat atau penantang tidak, kecuali peran itu eksplisit dan dimaksudkan. Persona kontrarian dapat melawan groupthink, tetapi hanya sebagai fitur yang dirancang dengan biaya rasa aman psikologisnya diakui.
 - **Seimbangkan efisiensi dengan pengaturan diri.** AI kolaboratif yang memaksimalkan efisiensi tugas dapat melemahkan keterlibatan regulatif pembelajar; desain harus sengaja melindungi ruang bagi interpretasi bersama.

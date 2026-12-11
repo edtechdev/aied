@@ -1,13 +1,13 @@
 ---
 title: "खेल-आधारित अधिगम (Game-Based Learning)"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-20T18:49:23-05:00"
+updated: "2026-12-10T20:00:58-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-11-16T05:36:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [educational-robotics, student-engagement, motivation, self-determination-theory, active-learning, simulation, project-based-learning, computational-thinking, cs-education, pedagogy, virtual-and-augmented-reality]
-connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026]
+connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-based-learning-systematic-review-2026, game-based-gamified-robotics-education-review-2026, remind-robot-mediated-roleplay-antibullying-2026, motibo-digital-storytelling-robots-motivation-2026, bots-blocks-project-based-robotics-education-2026, white-wu-robotics-ai-education-2026, genai-motivation-engagement-2026, nasa-tlx-workload-gamified-ai-2026, arcs-motivational-ergonomics-gamified-ai-2026, xie-genai-mystery-game-legal-education-2026, hengsawat-ai-game-based-learning-computational-thinking-2026, kumar-picprompt-game-prompt-engineering-k12-2026, flor-unda-machine-learning-serious-games-review-2026, ashley-standards-to-simulation-genai-game-design-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -45,6 +45,7 @@ connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-b
 - **सिमुलेशन खेलों में AI [[conversational-ai|संवादी एजेंट]]:** वेंज़ेल, गाइगर और लीनिंग (2026) CAIS-GBL ढांचा — डिजिटल खेल-आधारित अधिगम में AI संवादी एजेंटों के लिए चार डिज़ाइन सिद्धांत और पंद्रह डिज़ाइन विशेषताएँ — संज्ञानात्मक, प्रेरणात्मक, [[affective-computing|भावनात्मक]] और [[sociocultural-learning|सामाजिक-सांस्कृतिक]] संलग्नता को कवर करने वाले सिद्धांत-आधारित मेटा-आवश्यकताओं से व्युत्पन्न करते हैं, जिसमें एक [[equity-in-ai-education|समानता]]-द्वारा-डिज़ाइन दृष्टिकोण होता है। उनके तत्कालित एजेंट (लारा) को एक व्यावसायिक सिमुलेशन खेल में संज्ञानात्मक और [[community-of-inquiry|सामाजिक उपस्थिति]] तथा [[self-regulated-learning|स्व-नियंत्रित अधिगम]] समर्थन के लिए सकारात्मक रूप से स्वीकार किया गया, जो सिमुलेशन खेलों में सीमित [[formative-assessment|रूपनिर्धारी]] प्रतिपुष्टि और संरचित चिंतन के सामान्य अंतराल को संबोधित करता है।
 
 - **AI-खेल-आधारित अधिगम की प्रभावशीलता:** AI-समर्थित खेल-आधारित अधिगम की 55-अध्ययन [[meta-analysis-systematic-review|व्यवस्थित समीक्षा]] ने ज्ञान, आंतरिक प्रेरणा और भावनात्मक संलग्नता पर सकारात्मक प्रभाव पाए, लेकिन केवल 4 अध्ययन (7%) उसकी उच्च-गुणवत्ता सीमा को पूरा करते थे और केवल 4 (7%) [[rct|RCTs]] थे ([[ai-game-based-learning-systematic-review-2026|काशार्ची और युर्ट, 2026]])। प्रभावशीलता इस बात पर निर्भर करती थी कि AI तंत्र को किसी निर्धारित [[learning-theories|सीखने के सिद्धांत]] के साथ संरेखित किया गया या नहीं।
+- **सीखे गए मॉडल शायद ही चक्र पूरा करते हैं, और स्वच्छ परीक्षण शून्य रहा।** खेलों में ML पर 49 अध्ययनों की एक PRISMA समीक्षा ने पाया कि अधिकांश मॉडल केवल खेल की भविष्यवाणी करते हैं — 31 में से पाँच सीखने-वाले स्तर पर मान्य ठहरे, दो ने सीखी हुई नीति का उपयोग किया — और इसके सबसे बड़े यादृच्छिक परीक्षण ने खेल-प्रगति बढ़ाई (5.60 बनाम 4.49 स्तर) बिना सीखने के लाभ बढ़ाए (6.60 बनाम 6.87 अंक, p = 0.67) ([[flor-unda-machine-learning-serious-games-review-2026|फ़्लोर-उंडा एट अल., 2026]])।
 
 - **[[generative-ai|GenAI]] खेल का लेखक, खिलाड़ी नहीं:** [[xie-genai-mystery-game-legal-education-2026|Xie एवं सहलेखक (2026)]] ने एक मॉडल से ऑफ़लाइन रहस्य-भूमिका-नाटक खेल के लिए सात पात्र और कथा-सामग्री लिखवाई, और फिर वह खेल 42-प्रति-शाखा यादृच्छिक परीक्षण में उसी प्रशिक्षक के व्याख्यान से आगे निकला (आंशिक *η*² = 0.566)। विद्यार्थियों ने AI का उपयोग कभी नहीं किया, इसलिए प्रभाव प्रारूप का है।
 
@@ -53,6 +54,7 @@ connected_articles: [karampa-students-game-designers-ai-literacy-2026, ai-game-b
 - **AI को संवाद-कोच और कठिनाई-इंजन में बाँटें।** उच्च-माध्यमिक कम्प्यूटेशनल थिंकिंग के लिए एक AI-संवर्धित Roblox वातावरण ने GPT-4 गैर-खिलाड़ी पात्र — जो दो-तीन वाक्यों तक सीमित था और उत्तर देने से रोका गया था — को एक नियम-आधारित इंजन के साथ जोड़ा जो समाधान-समय और त्रुटि-दर से कठिनाई तय करता था ([[hengsawat-ai-game-based-learning-computational-thinking-2026|Hengsawat, Junruang और Kanjug, 2026]])।
 
 - **इन-गेम चैटबॉट वाले एस्केप रूम।** दो महीने के निर्माण से K-12 साइबर सुरक्षा के लिए एक ब्राउज़र-आधारित 3D एस्केप रूम तैयार हुआ, जिसमें छात्रों के प्रश्न करने योग्य रोबोट के रूप में एक GPT-4o पैनल बना था; दूसरे पायदान में शिक्षक जुड़े और पहेली-श्रृंखला में एक शॉर्टकट बंद कर दिया गया ([[na-yang-escape-room-cybersecurity-2026|Na और Yang (2026)]])।
+- **मानक, खेल नहीं, जनरेटिव इकाई हो सकता है।** एश्ले (2026) Standards-to-Simulation ढाँचा प्रस्तावित करते हैं: Perplexity AI एक राज्य प्रमाणन तैयारी मैनुअल ग्रहण करता है और सक्षमताओं तथा ज्ञान-गहराई स्तरों से टैग किए गए मसौदा आइटम उत्पन्न करता है, Gemini Notebook सत्यापित समुच्चय को अध्ययन-नोट्स, दो-स्वर वाले पॉडकास्ट और वीडियो स्क्रिप्ट के रूप में फिर से बनाता है, और एसेट्स को Kahoot, Genially या किसी मिश्रित-वास्तविकता परिदृश्य में निर्यात किया जाता है ([[ashley-standards-to-simulation-genai-game-design-2026|एश्ले, 2026]])। दावा खेल के बजाय उत्पादन के बारे में है — संकाय का समय आइटम लिखने से उन्हें सत्यापित करने की ओर जाता है, और हर आइटम लाइसेंचर ब्लूप्रिंट तक अनुरेखणीय रहता है। यह एक अवधारणात्मक ढाँचा है जिसमें कोई समूह और कोई परिणाम-माप नहीं है, इसलिए यह इस पर कुछ नहीं कहता कि परिणामी खेल किसी स्थिर समीक्षा मैनुअल से बेहतर सिखाते हैं या नहीं।
 
 अनुमान लगाने का एक दौर वह सिखा सकता है जो केवल प्रॉम्प्ट लिखने से नहीं होता। [[kumar-picprompt-game-prompt-engineering-k12-2026|Kumar, Lim, Sotelo और Driscoll (2026)]] ने PicPrompt बनाया, जिसमें एक खिलाड़ी एक प्रॉम्प्ट लिखता है जिसे एक टेक्स्ट-टू-इमेज मॉडल रेंडर करता है और मेज़ के बाकी लोग सबसे निकट प्रयास पर मतदान करने से पहले मूल प्रॉम्प्ट का अनुमान लगाते हैं, और इसे एक अनौपचारिक सीखने की जगह पर कक्षा 2 से 9 तक के 22 विद्यार्थियों के साथ चलाया। प्रॉम्प्ट लिखना और छवि देखना कारण और प्रभाव सिखाता है, पर छवि से किसी और के प्रॉम्प्ट का अनुमान लगाने में यह पता चलता है कि दर्शक की व्याख्या लेखक के इरादे से भिन्न निकलती है, जो यह बताता है कि शब्द-चयन और विशिष्टता मायने क्यों रखती है। स्व-रेट की गई प्रॉम्प्ट-लेखन जानकारी चार-बिंदु पैमाने पर 2.23 से 2.73 हो गई (p = .118, d = 0.35), और जिन्होंने कभी प्रॉम्प्ट नहीं लिखा था उनकी संख्या 22 में से 8 से घटकर 1 हो गई।
 

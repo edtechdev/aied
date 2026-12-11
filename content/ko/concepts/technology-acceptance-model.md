@@ -1,7 +1,7 @@
 ---
 title: 기술 수용 모형
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-11-29T16:06:07-05:00"
+updated: "2026-12-10T19:04:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -54,7 +54,7 @@ Davis (1989)가 제안한 TAM은 두 핵심 신념 — **인지된 유용성(PU)
 
 **이미 도입한 표본에서는 습관이 모형을 떠받치고 기대 요인들은 조용해집니다.** [[pinedo-genai-adoption-marketing-students-2026|Pinedo et al. (2026)]]는 라틴 아메리카 두 대학의 [[business-education|마케팅 학생]] 310명을 대상으로 UTAUT2를 검증했습니다. 습관은 의도를 β = 0.426, 사용을 β = 0.412로 예측했고, 의도는 사용을 0.324로 예측했습니다. 성과 기대(0.037), 노력 기대(0.054), 사회적 영향(0.048)은 유의하지 않았으며, 모형은 의도의 R² = 0.665와 사용의 0.707을 설명했습니다. 저자들은 이 무효 경로를 이미 도구를 도입한 집단에서의 변량 제한으로 읽습니다. 결과 변수는 기록된 행동이 아니라 [[self-report-measures|자기보고]] 사용입니다.
 
-**저자원 환경에서는 사회적 영향이 아니라 불안이 정서 경로를 떠받쳤습니다.** 가나의 인문학 학부생 350명을 대상으로 한 UTAUT 확장 연구는 성과 기대가 의도의 가장 강한 예측변수(β = 0.377), 노력 기대가 두 번째(β = 0.281)임을 발견했고, 사회적 영향은 무효(β = −0.038)였으며, 디지털 학습 불안은 β = −0.281이었습니다([[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor et al., 2026]]). 노력 기대는 불안도 낮췄으므로(β = −0.126), 사용 용이성은 부분적으로 불안을 낮춤으로써 작동했습니다.
+**저자원 환경에서는 사회적 영향이 아니라 불안이 정서 경로를 떠받쳤습니다.** 가나의 인문학 [[undergraduate-education|학부생]] 350명을 대상으로 한 UTAUT 확장 연구는 성과 기대가 의도의 가장 강한 예측변수(β = 0.377), 노력 기대가 두 번째(β = 0.281)임을 발견했고, 사회적 영향은 무효(β = −0.038)였으며, 디지털 학습 불안은 β = −0.281이었습니다([[davor-digital-learning-anxiety-utaut-genai-ghana-2026|Davor et al., 2026]]). 노력 기대는 불안도 낮췄으므로(β = −0.126), 사용 용이성은 부분적으로 불안을 낮춤으로써 작동했습니다.
 
 ### 계획된 행위 이론 (TPB)
 TPB는 태도, 주관적 규범, 인지된 행동 통제를 통해 의도를 설명합니다. AI 도입 연구에서 TAM/UTAUT와 자주 짝을 이룹니다. 예를 들어 [[genai-chatgpt-adoption-ethics-students-2026|Rizun et al.]]는 TAM, TPB, UTAUT, FATE([[bias-mitigation|공정성]], 책임성, 투명성, 윤리) 틀을 통합하여 학생의 ChatGPT 도입 행동 및 [[ethics|윤리]] 동인을 모형화합니다.
@@ -83,6 +83,7 @@ TOE는 도입이 기술적, 조직적, 환경적 맥락에 의해 형성된다�
 
 - **심리적 연관 변수:** [[acceptance-ai-english-tools-2026|Wu et al.]]는 TAM에 기반하여 동기, [[self-efficacy|자기효능감]], 불안, 위험 인식을 AI 지원 영어 학습의 수용에 연결합니다.
 - **[[regulation|규제]] 역량 비판:** [[ai-anxiety-strategic-regulation-writing-2026|Kim]]은 도입 중심 TAM 모형이 사용을 안정적 결정으로 다루지만, 효과적 AI 사용은 판단, 수정, 선택적 수용의 지속적 과정이라고 주장하며, [[ai-literacy|AI 리터러시]]를 수용이 아니라 규제 역량과 [[critical-thinking|비판적 사고]]으로 재규정합니다.
+- **수용의 순서는 도입 이후 역행할 수 있지만, 결과는 지각적인 것으로 남습니다.** 467명의 공학 학부생을 대상으로 한 횡단면 설문을 공분산 기반 구조방정식 모형으로 분석한 [[de-la-cruz-ai-adoption-supported-learning-2026|De La Cruz Mendoza et al., 2026]]에서, 이미 자리 잡은 AI 사용은 인지된 유용성과 0.935, 유용성은 참여와 0.521, 참여는 인지된 학업 성과와 0.257로 연관되었고, 순차적 간접 연관은 0.093이었습니다. 사용 빈도는 인지된 성과와의 총 연관이 가장 컸으며(0.558), 설명된 분산 91.7%는 같은 자리에서 수집한 세 문항 자기평가의 분산입니다. 0.935 경로는 논문 자신의 주의이기도 합니다. 이질 특성–동질 특성 비율이 0.908이라는 것은 두 구성개념이 거의 분리되지 않는다는 뜻이므로, 이 모형은 이미 도구를 쓰는 학생들 사이에서 평가가 어떻게 서로 정합하는가로 읽히지, 사용이 성취에 무엇을 하는가로 읽히지 않습니다.
 
 계획된 행위 이론 같은 신념 틀에 [[tpack|TPACK]] 계열 역량을 병렬 예측변수로 덧붙이는 것은 구성개념 중첩을 초래하고 역량, 태도, 통제의 인과적 순서를 미결로 남깁니다. 역량-결정 모형은 대신 AI-TPACK 역량을 태도와 인지된 행동 통제의 상류에 놓습니다([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
@@ -123,6 +124,14 @@ TAM의 인지적 초점은 또한 AI 사용의 정서적·관계적 차원을 �
 **성과 기대는 수용 연구가 사용 의도로 읽는 관계를 대신 실어 나를 수 있습니다.** [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]]에서 성과 기대는 AI 과신을 B = 0.6107로 예측했으며, 자기효능감, 내적 동기, [[motivation|외적 동기]]가 과신에 이르는 첫 번째 매개변수였습니다. 기대만을 통한 간접 경로는 세 예측변수 모두에서 양이었고, 자기효능감의 경우 0.1355(95% CI [0.0542, 0.2330])였으므로, 기대는 학생들이 도구를 쓸지 여부만을 예측한 것이 아닙니다.
 
 이집트의 경영학 학부생 521명을 대상으로 한 설문에서 [[emadeldeen-ai-intention-business-tam-2026|EmadEldeen 등(2026)]]은 태도가 의도로 이어지는 가장 강한 경로였고 불안이 인지된 사용 용이성과 양으로 연관되었음을 발견했습니다. 저자들은 이를 일반적인 방향 전환이 아니라 맥락적인 것으로 읽습니다.
+
+하나의 2026년 확장은 모형 계열에 자리가 없는 예측변수를 더합니다. 바로 호스트 환경입니다. 영국에 있는 중국인 유학생 245명 사이에서 지속 의도는 모형이 예상하는 대로 만족과 인지된 유용성에 의해, 그리고 또한 [[anxiety-and-stress|학업 스트레스]], 언어 부족, 사회적 고립에 의해 직접 예측되었으며, 이들은 확인(confirmation)을 통한 매개 없이 독립 경로로 투입되었습니다. 긴장과 만족은 별개의 가산항이므로, 도구가 더 낫다고 평가되지 않아도 의도는 오를 수 있습니다([[zou-continuance-intention-speaking-practice-ai-2026|Zou et al., 2026]]).
+
+도입 측정치는 잘 적합되면서도 설명하는 것처럼 보이는 결과에 대해 비어 있을 수 있습니다. 중국 대학생 1,828명을 대상으로 한 설문에서 [[liu-genai-learning-satisfaction-chain-mediation-2026|Liu와 동료들]]은 생성형 AI 도입 성향이 학습 만족도로 가는 직접 경로를 갖지 않는다는 것, 즉 추정치 0.039로 유의하지 않은 경로를 발견했으며, 총효과는 0.834였습니다. 연관은 AI 위험 회피와 자기조절학습을 통해, 그리고 그 둘 사이의 직렬 사슬을 통해 흘렀습니다. 수용 연구에 대한 함의는 검증된 도구가 한 기술의 채택을 예측하면서도 그 기술이 학습에 무엇을 하는지에는 아무 말도 하지 않을 수 있다는 것입니다. 매개변수들이 효과 전체를 실어 나르고 수용 구성개념은 그중 아무것도 실어 나르지 않기 때문입니다.
+
+**자기효능감과 신뢰는 고전적 UTAUT 예측변수를 앞지를 수 있습니다.** 말레이시아의 Z세대 대학생 349명을 대상으로 한 두 코호트 설문에서 Rosli와 동료들은 [[self-efficacy|자기효능감]]과 인지된 [[trust|신뢰]]를 UTAUT에 더했습니다. 자기효능감이 행동 의도의 가장 강한 예측변수였고(β = 0.362), 성과 기대(0.292)와 신뢰(0.141)를 앞섰으며, 사회적 영향(0.041)과 노력 기대(0.163)는 유의하지 않았습니다([[rosli-genz-ai-adoption-self-efficacy-trust-2026|Rosli et al., 2026]]). 의도는 사용을 0.739로 예측했고, 모형은 의도의 75.1%와 사용의 54.5%를 설명했습니다. 성별은 검증된 어떤 경로도 조절하지 않았고, 전공은 성과 기대와 신뢰를 조절했으며 둘 다 비공학 학생에서 더 강했습니다.
+
+논문의 경험 조절 주장은 그 서사보다 약합니다. 논문 자체 표에 있는 여러 집단 차이 p-값이 통상적 기준을 넘고, 횡단면 설계로는 효능감과 신뢰가 사용을 낳는지 사용이 그것들을 낳는지 알 수 없습니다. 모형 계열에 유용한 추가는 또 하나의 경로 계수가 아니라, 도입이 인지된 유용성만이 아니라 학습자의 확신과 기관의 데이터 관행에 의해서도 추동될 수 있다는 상기입니다.
 
 ## 흔한 오해
 

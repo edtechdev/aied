@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T22:31:30-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Te wyjaśniają mechanizmy: nazywają części, które wykonują pracę, i przew
 - **[[tpack|TPACK]]** — wiedza nauczyciela łącząca technologię, pedagogikę i treść; domyślna rama badań nad SI skierowanych do nauczycieli.
 - **[[bloom-taxonomy|Taksonomia Blooma]]** — wspólny słownik zapotrzebowania poznawczego zadań, używany zarówno do kodowania pozycji, jak i do ich sekwencjonowania; w edukacji z SI stała się w równym stopniu problemem pomiaru, co projektowania.
 - **[[technology-acceptance-model|Modele adopcji]]** — intencja jako funkcja postrzeganej użyteczności i łatwości użycia. Używane tak szeroko, że poleganie dziedziny na intencji, a nie zachowaniu, jest stałą krytyką. [[theory-of-planned-behavior|Teoria planowanego zachowania]] to druga połowa tej rodziny: zachowuje oczekiwanie społeczne, które modele adopcji porzucają, i wyjaśnia luki między intencją a zachowaniem, których sama postrzegana użyteczność wyjaśnić nie potrafi.
-- **Model potwierdzenia oczekiwań (ECM)** — satysfakcja jako potwierdzenie wcześniejszych oczekiwań, z kontynuacją, a nie pierwotną adopcją jako wynikiem. W jednosemestralnym pilocie z metodologii socjologii na 24 studentach 87% oceniło Copilota jako dobrego lub doskonałego, a 91% poleciłoby go, ale tylko 57% zamierzało nadal z niego korzystać ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Lupa jest tu sednem modelu: zadowolony użytkownik może mimo to zrezygnować z powrotu, więc satysfakcję i kontynuację trzeba mierzyć osobno.
+- **Model potwierdzenia oczekiwań (ECM)** — satysfakcja jako potwierdzenie wcześniejszych oczekiwań, z kontynuacją, a nie pierwotną adopcją jako wynikiem. W jednosemestralnym pilocie z metodologii socjologii na 24 [[undergraduate-education|studentach studiów licencjackich]] 87% oceniło Copilota jako dobrego lub doskonałego, a 91% poleciłoby go, ale tylko 57% zamierzało nadal z niego korzystać ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Lupa jest tu sednem modelu: zadowolony użytkownik może mimo to zrezygnować z powrotu, więc satysfakcję i kontynuację trzeba mierzyć osobno.
 - **[[icap-framework|ICAP]]** — szereguje zaangażowanie jako pasywne, aktywne, konstruktywne, interaktywne; przydatny do pytania, jaki tryb faktycznie umożliwia [[student-ai-interaction|interakcja z SI]].
 - **[[samr-model|SAMR]]** — od podstawienia do redefinicji. Popularny jako opowieść o dojrzałości, słaby jako instrument pomiarowy.
 - **[[universal-design-for-learning|Uniwersalne projektowanie uczenia się]]**, **[[inclusive-learning|uczenie się inkluzywne]]** i **[[accessibility|dostępność]]** — ramy projektowe mówiące, kto jest obsługiwany, i te najczęściej przywoływane w pracy nad niepełnosprawnością i [[equity-in-ai-education|równością]].

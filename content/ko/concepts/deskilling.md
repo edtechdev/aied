@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-10T20:53:57-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **개인.** 사람은 이전에 할 수 있었던 것을 도움 없이 더는 하지 못하거나, 그것을 배운 적이 없습니다. 여기서의 직접적 증거는 실험적이고 최근의 것입니다.
 
 **역할.** 직무가 재분류되어 판단을 요구하는 부분은 기계로 옮겨가고 사람은 잔여물을 맡습니다. [[professional-training|전문 훈련]]과 [[vocational-education|직업 교육]]에서 상실은 망각이 아니라 그 역할이 매일 연습하는 내용의 변화입니다.
+
+학자들은 역할 수준의 상실을 안쪽에서 서술합니다. 영국 경영대학원 한 곳의 전체 교직원 205명을 대상으로 한 개방형 질문 설문에서, 응답자 43명은 초안 작성, 요약, 질문 작성은 넘겨주면서도 해석, 맥락화, 그리고 자기 사례의 최종 저자성은 유지했습니다. 이들은 그 상실을 편집상의 것이 아니라 인지적인 것으로 명명했습니다. 요약은 학문적 판단이 유지되는 통로인 읽기를 제거하며, 습관적 사용은 그 작업이 의존하는 성찰을 억제할 것입니다([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). 이것은 관찰된 상실이 아니라 두려워하는 상실에 대한 자기보고이므로, 응답자들이 연습을 그만둘 것으로 예상하는 실천을 짚어 줍니다. 역할 수준의 상실은 평탄화로도 나타날 수 있습니다. 중국 대학 교원 904명을 대상으로 한 설문에서, 고빈도 생성형 AI 사용은 테크노 효능감과, 교수법 혁신을 예측하던 인지적 재구성 사이의 연결을 약화시켰습니다([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie and Zhao, 2026]]).
 
 **직업.** 초임 구성원이 선임의 전문성을 만들어 내던 투쟁을 건너뛰기 때문에, 기계를 점검할 수 있는 사람의 분야 내 저량이 얇아집니다. 이것은 개인의 실패가 아니라 집단 행동의 문제입니다.
 
@@ -93,7 +95,7 @@ ai_assist:
 
 두 가지 메커니즘은 열망이 아니라 검증 가능합니다. 각 선택 전에 결과를 가시화하는 것은 외주화를 줄이고 이후 무보조 성공을 높였으며, 이는 결정 자체를 수업으로 바꿉니다. 특정한 요청을 요구하는 것이 다른 하나입니다. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]는 질문이 너무 모호할 때만 개입하며, 표적화된 [[help-seeking|도움 요청]]을 학생이 필요로 하는 지식 요소와 원하는 비계 유형으로 정의합니다.
 
-여기에는 경고 하나가 해당합니다. 학부 전기역학 강좌에서 [[hahn-ai-worked-examples-physics-undergraduate-2026|챗봇이 전달한 지능형 풀이 예시]]는 정적 예시에 비해 학습 이점을 내지 못했고 사용성만 올랐습니다. "AI 지원"은 그 자체로 유효 성분이 아닙니다.
+여기에는 경고 하나가 해당합니다. [[undergraduate-education|학부]] 전기역학 강좌에서 [[hahn-ai-worked-examples-physics-undergraduate-2026|챗봇이 전달한 지능형 풀이 예시]]는 정적 예시에 비해 학습 이점을 내지 못했고 사용성만 올랐습니다. "AI 지원"은 그 자체로 유효 성분이 아닙니다.
 
 ## AI를 잘 쓰는 것은 가르쳐야 하는 기술
 

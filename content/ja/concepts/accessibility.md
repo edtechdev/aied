@@ -1,7 +1,7 @@
 ---
 title: アクセシビリティ
 created: "2026-10-10T21:52:23-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 connected_resources: [splatworks, fpds-apps-and-resources, id-toolbox, idstack, teacher-dev]
 connected_faqs: [designing-educational-ai-software, equity-ethics-pedagogical-safety-research, ai-disabled-neurodivergent-learners]
 type: concept
@@ -10,7 +10,7 @@ ethics: [accessibility, assistive-technology, equity-in-ai-education, inclusive-
 level: [special education]
 confidence: high
 translation_of: concepts/accessibility
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -86,4 +86,4 @@ connected_articles: [chan-ai-institutionalization-index-global-universities-2026
 - **「見た目が悪くなるアクセシビリティ機能は、より悪い。」** 縞のオーバーレイは**抽出を最も劣化させ（文字誤差 +35.9%、語誤差 +38.3%）**ましたが、**四人のタイポグラフィとデザインの専門家は縦向きの縞を可読と判定**し、斜め向きのパターンは失敗しました。機械による可読性と人間による可読性は別々の測定であり、一方を最適化することが他方を損ないえます。アクセシビリティの主張は、どの読み手に向けたものかを述べる必要があります。
 - **「アクセシビリティとは配慮のことである。」** 神経発達の多様な学生のためのデジタル支援技術に関する**40研究**のスコーピングレビューでは、**28研究が参加の条件として正式な診断を求めて**いました。それは診断を条件とするモデルであり、ニーズはあるがラベルを持たないすべての学習者を排除します。普遍的な設計の正反対です。
 - **「中程度の効果で問いは決着する。」** [[zhang-ai-students-disabilities-meta-analysis-2024|Zhangら]]は**29研究**をメタ分析し、中程度の正の効果を見出しました。それは実在しますが、どのニーズにどのツールかを何も語りません。異質な介入にわたる平均は推奨ではありません。
-- **「速度と即時性は利便性である。」** パレスチナの三つの大学にわたる**21人の視覚に障害のある学部生**の質的事例研究では、学習者は即時性を**利便性ではなく基盤的なアクセシビリティ要件**として枠づけました。外からは贅沢に見えるものが、参加の前提条件なのです。
+- **「速度と即時性は利便性である。」** パレスチナの三つの大学にわたる**21人の視覚に障害のある[[undergraduate-education|学部生]]**の質的事例研究では、学習者は即時性を**利便性ではなく基盤的なアクセシビリティ要件**として枠づけました。外からは贅沢に見えるものが、参加の前提条件なのです。

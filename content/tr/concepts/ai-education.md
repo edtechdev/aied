@@ -1,7 +1,7 @@
 ---
 title: "Eğitimde Yapay Zeka"
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,7 +14,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -64,7 +64,7 @@ Dönüm noktası olan bir [[history-of-aied|historical]] bakış açısında, **
 Bilgi tabanının kavram kapsamı, ilgili kavramları gezilebilir dallara gruplayan çeşitli **şemsiye sayfa** tarafından çapalanır. Bunlar alanı keşfetmek için iyi giriş noktalarıdır:
 
 - **Eğitimde YZ** — bu sayfa, alanın genel görünümü ve tüm kapsama haritası.
-- **[[ai-literacy|AI literacy]]** — [[prompt-engineering|prompt engineering]], [[critical-thinking|critical thinking]], [[ethics|AI ethics]] ve [[reducing-ai-misuse|responsible use]] kapsayan, YZ’yi anlama, kullanma ve eleştirel değerlendirme şemsiyesi. Yanında, [[human-ai-collaboration|human–AI collaboration]] ve [[agentic-ai|agentic AI]] insanların ve YZ’nin birlikte nasıl çalıştığını çerçeveler.
+- **[[ai-literacy|YZ okuryazarlığı]]** — YZ’yi anlama, kullanma ve eleştirel olarak değerlendirme şemsiyesi; [[prompt-engineering|istem mühendisliği]], [[critical-thinking|eleştirel düşünme]], [[ethics|YZ etiği]] ve [[reducing-ai-misuse|sorumlu kullanım]] alanlarını kapsar. Yanında, [[human-ai-collaboration|insan–YZ işbirliği]] ve [[agentic-ai|ajan YZ]] insanların ve YZ’nin birlikte nasıl çalıştığını çerçeveler. Güç ve direnç dalı [[critical-ai-literacy|eleştirel YZ okuryazarlığı]]dır.
 - **[[pedagogy|Pedagogies and teaching strategies]]** — öğretmenliğin nasıl gerçekleştiğine ilişkin şemsiye: YZ’nin içinde işlediği öğretim yöntemleri ve stratejileri ([[active-learning|active]], [[collaborative-learning|collaborative]], [[project-based-learning|project-based]], [[problem-based-learning|problem-based]], [[experiential-learning|experiential]], [[game-based-learning|game-based]], [[socratic-method|Socratic]], [[scaffolding|i̇skeleleme]] ve daha fazlası), [[online-teaching-and-learning|online teaching and learning]] ayrı bağlamı dahil.
 - **[[learning-theories|Learning theories]]** — öğrenmenin nasıl gerçekleştiğine ilişkin şemsiye: YZ tasarımını ve değerlendirmesini şekillendiren teorik çerçeveler ([[behaviorism|davranışçılık]], [[cognitive-psychology|cognitivism]], [[constructivist|constructivism]], [[sociocultural-learning|sociocultural]], bilişsel, [[motivation|motivational]]).
 - **[[ai-technologies|Technologies]]** — teknik katman için şemsiye: AIED’i güçlendiren YZ sistemleri ([[llm|LLMs]], [[generative-ai|generative AI]], [[multimodal|çok kipli YZ]], [[educational-robotics|robotics]]) ve teknikler ([[rag]], [[prompt-engineering|prompt engineering]], [[reinforcement-learning|reinforcement learning]], [[llm-training-and-fine-tuning|model training]], [[agentic-ai|agentic orchestration]]). Öğrenen modelleme ailesi — [[knowledge-tracing|knowledge tracing]], [[cognitive-diagnosis|cognitive diagnosis]], [[simulating-students|simulating students]] ve bunları tüketen sistemler ([[intelligent-tutoring|intelligent tutoring]], [[adaptive-learning|adaptive learning]], [[personalized-learning|personalized learning]]) — bu teknik dal içindeki [[student-modeling|Learner Modeling and Adaptive Instruction]] şemsiyesi altında gruplanır.
@@ -120,7 +120,10 @@ Bir konunun hangi kümeye düştüğü, kanıtına hangi sayfanın sahip olacağ
 
 ## Düzeyler ve bağlamlar
 
-Aynı YZ aracı çok farklı ortamlarla karşılaşır ve eğitim düzeyi pedagojiden ayrı tutulur, böylece bulgular aralarında sessizce aktarılmaz: artık [[early-childhood-elementary-ai-education|erken çocukluk]], [[primary-education|ilköğretim]] ve [[secondary-education|ortaöğretim]] olarak ayrılan [[k-12|K-12 okulları]]; [[undergraduate-education|lisans]] ve [[graduate-education|lisansüstü]] öğrenime ayrılan [[higher-ed|yükseköğretim]]; ve bu basamakların dışındaki ortamlar: [[adult-learning|yetişkin öğrenimi]], [[vocational-education|mesleki eğitim ve öğretim]], [[special-education|özel eğitim]] ve [[teacher-education|öğretmen eğitimi]]. [[education-levels|Eğitim düzeyleri]] bunları karşılaştırır. Düzeyleri kesen alan komşuluğu kavramlar arasında [[universal-design-for-learning|evrensel öğrenme tasarımı]], [[neurodiversity|nöroçeşitlilik]], [[multilingual-learning|çok dilli öğrenme]] ve [[social-emotional-learning|sosyal-duygusal öğrenme]] yer alır.
+Aynı YZ aracı çok farklı ortamlarla karşılaşır ve eğitim düzeyi pedagojiden ayrı tutulur, böylece bulgular aralarında sessizce aktarılmaz: artık [[early-childhood-elementary-ai-education|erken çocukluk]], [[primary-education|ilköğretim]] ve [[secondary-education|ortaöğretim]] olarak ayrılan [[k-12|K-12 okulları]]; [[undergraduate-education|lisans]] ve [[graduate-education|lisansüstü]] öğrenime ayrılan [[higher-ed|yükseköğretim]]; ve bu basamakların dışındaki ortamlar: [[adult-learning|yetişkin öğrenimi]], [[vocational-education|mesleki eğitim ve öğretim]], [[special-education|özel eğitim]] ve [[teacher-education|öğretmen eğitimi]]. [[education-levels|Eğitim düzeyleri]] bunları karşılaştırır.
+
+[[rural-education|Kırsal eğitim]], bu düzeyleri kesen, kendi erişim, personel ve topluluk kısıtlarına sahip bir ortamdır. Düzeyleri kesen alan komşuluğu kavramlar arasında [[universal-design-for-learning|evrensel öğrenme tasarımı]], [[neurodiversity|nöroçeşitlilik]], [[multilingual-learning|çok dilli öğrenme]] ve [[social-emotional-learning|sosyal-duygusal öğrenme]] yer alır.
+
 ## Aynı araç, zıt tasarım kararları
 
 Düzey, bir tasarım önerisini en temiz biçimde tersine çeviren değişkendir. Ortaöğretim kanıtı öğretmeni öğrenci ile araç arasına koyar: 33 çalışma genelinde kazanımlar öğrencilerin çıktıyı karşılaştırdığı yerde ortaya çıkmış, aracın işi ürettiği yerde sönmüştür ([[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca ve ark. (2026)]]).
@@ -163,7 +166,7 @@ Kurumsal katman, YZ kararlarının gerçekte alındığı ve savunulduğu yerdir
 
 Adalet, erişim ve sorumluluk eğitimde YZ için merkezidir:
 
-- **Eşitlik ve erişim:** [[equity-in-ai-education|Equity]], [[differential-effects-across-learner-groups|differential effects across learner groups]] (bir bulgunun kime ilişkin olduğu sorusu), [[digital-divide|digital divide]], [[bias-mitigation|bias mitigation]], [[culturally-relevant-pedagogy|culturally relevant pedagogy]], [[multilingual-learning|multilingual learning]], [[inclusive-learning|inclusive learning]], [[accessibility|erişilebilirlik]], [[assistive-technology|assistive technology]], [[neurodiversity|nöroçeşitlilik]], [[universal-design-for-learning|universal design for learning]] ve [[global-south|Global South]] çalışmaları.
+- **Eşitlik ve erişim:** [[equity-in-ai-education|Eşitlik]], [[differential-effects-across-learner-groups|öğrenen grupları arasındaki farklı etkiler]] (bir bulgunun kime ilişkin olduğu sorusu), [[digital-divide|dijital uçurum]], [[bias-mitigation|önyargı azaltma]], [[culturally-relevant-pedagogy|kültürel olarak ilgili pedagoji]], [[multilingual-learning|çok dilli öğrenme]], [[inclusive-learning|kapsayıcı öğrenme]], [[accessibility|erişilebilirlik]], [[assistive-technology|yardımcı teknoloji]], [[neurodiversity|nöroçeşitlilik]], [[universal-design-for-learning|evrensel öğrenme tasarımı]] ve [[global-south|Küresel Güney]] çalışmaları. [[rural-education|Kırsal eğitim]] ilgili bir ortamdır.
 - **Etik ve sorumluluk:** [[ethics|AI ethics]], [[ai-misuse-learning-harm|AI misuse and learning harm]], [[legal-issues-and-risks|legal issues and risks]], [[ai-use-disclosure|AI use disclosure]], [[guardrails|güvenlik rayları]], [[privacy|gizlilik]], [[hallucination-risk|hallucination risk]], [[ai-sycophancy|AI sycophancy]], [[trust|güven]], [[trust-calibration|trust calibration]], [[automation-bias|automation bias]], [[reducing-ai-misuse|reducing AI misuse]], [[framing-ai-use-for-students|how AI use is framed for students]], [[pedagogical-safety|pedagogical safety]], [[sustainability|sürdürülebilirlik]] ve [[cognitive-offloading|cognitive offloading]].
 
 Alanın etik literatürüne ilişkin bir [[meta-analysis-systematic-review|systematic review]] ([[agarwal-ethical-values-norms-aied-2026|Agarwal et al. 2026]], 25 makale), AIED etiğini altı ana etik değerde — ayrımcılık yapmama, veri yönetimi, insan gözetimi, iyi niyet, açıklanabilirlik ve eğitime uygunluk — birleştirir ve etik normları paydaş-değer matrisine eşler. Son kullanıcıların etik literatüründe büyük ölçüde pasif olduğunu (öğrenci seslerinin neredeyse hiç olmadığını) bulur ve etiğin AIED tasarımına bütünleştirilmesi ile AIED etiğinin eğitsel (pedagojik) boyutuna daha fazla odaklanma çağrısında bulunur.

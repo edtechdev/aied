@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment]
 confidence: high
 translation_of: "concepts/reducing-ai-misuse"
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ connected_podcasts: [design-dont-detect]
 
 Konsep ini bersandar pada bukti bahwa penyalahgunaan AI secara aktif merugikan pembelajaran yang bertahan lama - kesenjangan kinerja-pembelajaran yang didokumentasikan dalam [[ai-misuse-learning-harm|penyalahgunaan AI]] - bahkan sambil mengembungkan kinerja langsung. Karena itu intervensi menyasar mekanisme kerugian tersebut: penyalinan jawaban, [[cognitive-offloading|pengalihan kognitif]], erosi motivasi, dan penggeseran pembelajaran. Intervensi-intervensi itu tidak saling eksklusif; pendekatan yang kokoh menggabungkan lantai struktural dengan pembangunan kapasitas yang edukatif.
 
-**Mekanisme terbentuknya penyalahgunaan kini punya rantai terukur di belakangnya.** [[guo-overreliance-genai-feedback-2026|Guo dan Dong (2026)]] mensurvei 600 mahasiswa dan menemukan beban kognitif yang dipersepsikan memprediksi pengalihan kognitif pada β = 0.844 di kelompok pemantauan rendah dan β = 0.840 di kelompok pemantauan tinggi. Pengalihan itu kemudian memprediksi ketergantungan berlebih pada umpan balik AI masing-masing pada β = 0.396 dan β = 0.506, dengan efek tidak langsung 0.335 [0.069, 0.611] dan 0.426 [0.149, 0.648]. Beban juga memprediksi ketergantungan berlebih secara langsung (β = 0.560 dan 0.419), sehingga pengalihan merupakan mediator parsial, dan anteseden yang dapat diserang tuas struktural adalah beban itu sendiri.
+**Mekanisme terbentuknya penyalahgunaan kini punya rantai terukur di belakangnya.** [[guo-overreliance-genai-feedback-2026|Guo dan Dong (2026)]] mensurvei 600 [[undergraduate-education|mahasiswa]] dan menemukan beban kognitif yang dipersepsikan memprediksi pengalihan kognitif pada β = 0.844 di kelompok pemantauan rendah dan β = 0.840 di kelompok pemantauan tinggi. Pengalihan itu kemudian memprediksi ketergantungan berlebih pada umpan balik AI masing-masing pada β = 0.396 dan β = 0.506, dengan efek tidak langsung 0.335 [0.069, 0.611] dan 0.426 [0.149, 0.648]. Beban juga memprediksi ketergantungan berlebih secara langsung (β = 0.560 dan 0.419), sehingga pengalihan merupakan mediator parsial, dan anteseden yang dapat diserang tuas struktural adalah beban itu sendiri.
 
 ## Mengapa tuas struktural paling penting
 

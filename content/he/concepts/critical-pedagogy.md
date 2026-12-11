@@ -8,8 +8,8 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
+updated: "2026-12-10T20:23:10-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
@@ -88,7 +88,6 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 - הפכו את הרכש לאובייקט למידה: שאלו עם התלמידים למי הכלי הנבחר משרת, ומי נושא בעלות שגיאותיו.
 - התייחסו לאוריינות AI כחקירה של המערכת, ולא רק ככשירות בה.
 - הציגו את הנזק כמבנה, לא ככשל של המשתמש. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] מפרש טיפול מדומה כבעיית עיצוב ותמרוץ, ולכן לומדים מנתחים שימור, מונטיזציה ומיתוג נלווה במקום להאשים את עצמם בכך שהם מתקשרים עם מכונה מגיבה.
-
 - הפכו את ההצדקה לארטיפקט שניתן להעריך. ביחידת קורס שהשתמשה בתהליך הניסוח, העריכה והרפלקציה של [[benali-genai-academic-writing-2026|Benali and Díaz García (2026)]] עם 96 סטודנטים בשנה האחרונה ב-24 קבוצות, בינה מלאכותית הוגבלה לשני סעיפים של הצעת מחקר, וכל הצעה של בינה מלאכותית שהתקבלה או נדחתה הייתה חייבת להיות מוצדקת בכתב. דוחות הרפלקציה של הסטודנטים מתארים את עבודת האימות, ולא את הניסוח, כמי שיצרה את העמדה הביקורתית, ולכן רשומת השיפוט היא הדבר שיש להעריך.
 
 **למפתחים ולמנהלים**
@@ -98,6 +97,8 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 **לחוקרים**
 
 - דווחו את התפלגות אופני המעורבות בכיתות, ולא רק שימוש ממוצע, מפני שהממוצע מסתיר אם קיימת פרקטיקה ביקורתית כלל.
+
+אוריינות AI ביקורתית מיישמת את העמדה הפדגוגית הזו על מערכות AI באופן ספציפי; ראו [[critical-ai-literacy|אוריינות AI ביקורתית]] לפרקטיקות הכיתתיות ולראיות.
 
 ## תפיסות מוטעות נפוצות
 

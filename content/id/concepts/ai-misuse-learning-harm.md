@@ -8,9 +8,9 @@ pedagogy: [metacognition, motivation, self-regulated-learning]
 technology: [generative-ai]
 assessment: [assessment]
 confidence: high
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:17:59-05:00"
 translation_of: "concepts/ai-misuse-learning-harm"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ Konsep intinya, diuraikan dalam [[genai-performance-vs-learning|Yan (2025)]], ad
 
 ## Dependensi sebagai jalur menuju kelelahan
 
-Penyalahgunaan merugikan lebih dari capaian. Survei terhadap 276 mahasiswa sarjana Tiongkok
+Penyalahgunaan merugikan lebih dari capaian. Survei terhadap 276 [[undergraduate-education|mahasiswa sarjana]] Tiongkok
 ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) memodelkan dependensi AI sebagai mediator antara
 sumber daya pembelajar yang protektif dan kelelahan belajar, dan menemukan bahwa dependensi itu membawa seluruh efeknya: [[self-efficacy|efikasi diri akademik]]
 dan, lebih lemah, dukungan [[teacher-role|guru]] keduanya menurunkan dependensi AI, yang pada gilirannya memprediksi kelelahan. Kedua jalur tidak langsung

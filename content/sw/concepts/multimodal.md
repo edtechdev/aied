@@ -10,7 +10,8 @@ level: [higher ed]
 confidence: high
 connected_resources: [splatworks]
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-11T00:02:48-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -19,7 +20,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -66,6 +67,8 @@ Wakati watahiniwa wenye msingi wa LLM wanapaswa kutatua matatizo yanayoweka maan
 - **Kikomo ni cha chini kwenye hisabati inayotegemea picha na inayolingana na mtaala — na kukataa ni njia ya akiba iliyosawazishwa.** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau & Heffernan (2025)]] walitathmini mifano sita ya modaliti nyingi kwenye vipengele 376 vinavyohitaji picha vya [[math-education|shule ya kati]] ambavyo michoro yake hubeba vikwazo muhimu vya kazi. Kwa picha, mifano ya kufikiri o4-mini ilitatua 57.7% ya vipengele na o3 52.4%, dhidi ya 34.0%–42.6% kwa familia isiyo ya kufikiri; picha ilipozuiwa mifano ilikataa badala ya kukisia katika 95.4%–98.9% ya marudio — mtindo wa kujiepusha ambao mkufunzi anaweza kuuchukulia kama ishara ya muktadha unaokosekana badala ya kosa la mwanafunzi.
 
 Athari ya kubuni ya kivitendo ni **kipima chini cha kuweka picha msingi** katika ufafanuzi wa modaliti nyingi: hatua ya makusudi ambapo mfumo unaeleza kile anaona kabla ya kujaribu ufumbuzi, na kumpa mwanafunzi au msimamizi wa binadamu nafasi ya kurekebisha makosa ya utambuzi.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **Picha ni jaribio kali zaidi kuliko michoro iliyotengenezwa.** Kwenye matatizo 100 ya kazi za nyumbani ambayo wanafunzi walipiga picha na kuoanisha na nakala safi za kidijitali, mifano 15 ya mstari wa mbele ilipoteza pointi 21.0 hadi 60.0 za asilimia ya usahihi (wastani 33.9), na 87.8 asilimia ya kushindwa kwa jozi zilizokaguliwa zilikuwa za utambuzi — herufi zilizosomwa vibaya, uhusiano wa nafasi uliopinduliwa, au alama za penseli zilizochukuliwa kama chapa ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] wanaongeza kizuizi cha awali: mlinganyo, grafu au kitengo kinaweza kuonekana katika ripoti lakini hawezi kamwe kupatikana kutoka hati iliyochakatwa, hivyo kutokubaliana na mkufunzi kunaweza kuwa kushindwa kutoa badala ya hoja — na hufanya muundo wa kuwasilisha kuwa sehemu ya ubunifu wa tathmini.
 

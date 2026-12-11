@@ -1,6 +1,7 @@
 ---
 title: Mbinu za Kufundisha za Ujuzi Mahususi
 created: "2026-10-13T06:20:00-04:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -8,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -20,7 +21,7 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ---
 
@@ -41,7 +42,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 Mbinu za kufundisha za ujuzi mahusisi ni tofauti na [[critical-thinking|ufikiri mahususi]]. Ufikiri mahususi ni ujuzi wa kiakili — kutathmini hoja, kuhofia dhana, na kufikiri kwa uangalifu — ambao unaweza kuzoezwa katika mfumo wowote. Mbinu za kufundisha za ujuzi mahusisi, kinyume chake, ni *msimamo wa kisiasa na wa maadili* ([[ethics|wa maadili]]) unaounga mkono ujuzi huo kwenye maswali ya nguvu, haki, usawa ([[equity-in-ai-education|usawa]]), na mabadiliko ya kijamii. Hifadhi ya maarifa inawachukulia kama dhana zinazohusiana lakini tofauti: ufikiri mahususi huuliza "je, mantiki hii ni ya kuaminika?", wakati mbinu za kufundisha za ujuzi mahusisi huuliza "elimu hii inamtumikia nani, na maarifa ya nani yanahesabiwa?".
 
-## Mbinu za kufundisha za ujuzi mahusisi na AI katika elimu
+## Ufundishaji mahusisi na AI katika elimu
 
 [[ai-education|AI katika elimu]] inainua maswali makali kwa mbinu za kufundisha za ujuzi mahusisi, na hifadhi ya maarifa inarekodi mikondo kadhaa:
 
@@ -72,6 +73,7 @@ Mbinu za kufundisha za ujuzi mahusisi ni tofauti na [[critical-thinking|ufikiri 
 - **Elimu ya haki za binadamu kama jaribio la utawala wa AI kama uundaji.** [[kasa-malksoo-ai-human-rights-education-2026|Kasa-Mälksoo (2026)]] anafanya kazi kupitia mfumo wa Umoja wa Mataifa wa *kuhusu, kupitia, kwa ajili ya* katika programu ya sheria na kuweka ugumu si katika teknolojia bali katika mbinu za kufundisha: wanafunzi walitoa kazi za maandishi zilizoboreshwa na mipango ya vipindi iliyoboreshwa bila mahusiano ambayo vitu hivyo vinapaswa kuthibitisha, na ufikiri mahusisi zaidi ulionekana katika maandishi ya mwisho wa kozi badala ya majadiliano ya darasa. Hitimisho lake inaelekeza nafasi ya mwalimu badala ya kuipunguza — [[governance|utawala wa AI]] unakuwa uwajibikisho wa kitaalamu ambao wanafunzi wanafundishwa kupinga, na [[llm|zana]] inaelekezwa badala ya kuzuiwa.
 
 - **Ukosoaji kama mkusanyiko wa kazi.** Maswali yaliyo juu, yakitumiwa kwa AI yenyewe badala ya mtaala, yamekusanywa chini ya [[critiques-of-ai-in-education|Ukosoaji wa AI katika Elimu]].
+
 ## Tathmini kama uwanja wa ukosoaji
 
 Mbinu mahusisi huingia katika tathmini kupitia swali la maslahi ya nani uundaji upya unautumikia. [[assessment-redesign-critical-practice-2026|Laidlaw (2026)]] hujenga hoja hiyo kwa kuunganisha Nadharia ya Miundo ya Mazoezi na mbinu mahusisi, hivyo mageuzi ya tathmini yanapaswa kusogeza vitu vitatu kwa wakati mmoja: lugha ya kitamaduni-mazungumzo inayofanya mazoezi fulani yafikiriwe, mipangilio ya kimwili-kiuchumi ya zana na rasilimali, na mgawanyo wa kijamii-kisiasa wa mamlaka. Onyo la fremu ni mahususi. Rasilimali zinapopita kupitia miundo ya mamlaka iliyopo bila umakini wa wazi wa usawa, uundaji upya wenye nia nzuri hukuza ukosefu wa usawa ambao ulikusudiwa kushughulikiwa, jambo linalofanya makutano ya rasilimali na mamlaka kuwa sehemu kubwa zaidi ya kujiinua na hatari kubwa zaidi. Matrix yake ya awamu nne inaendesha uchanganuzi mahusisi, ubunifu wa muingiliaji, utekelezaji unaolenga usawa na tathmini, na anachukulia mabadiliko ya hatua kwa hatua na mvutano wenye tija kama matokeo halali badala ya kushindwa kubadilika haraka.
@@ -87,7 +89,6 @@ Chini ya mbinu za kufundisha za ujuzi mahusisi, waelimishaji si wawasilishaji wa
 - Hesabu vipindi vyako vya mahusisi. Kama takwimu ya 26.19% inaelezea mazoezi yako, lengo ni mabadiliko ya hali ya matumizi badala ya matumizi machache.
 - Fanya ununuzi kuwa kitu kinachoweza kufundishwa: uliza pamoja na wanafunzi ni maslahi ya nani zana iliyochaguliwa inayatumikia, na nani anabeba gharama ya hitilafu zake.
 - Chukulia ujuzi wa AI kama uchunguzi wa mfumo, si uwezo wa kuitumia tu.
-
 - Badilisha fremu ya madhara kuwa muundo, si kushindwa kwa mtumiaji. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] anasoma huduma inayosimuliwa kama tatizo la ubuni na motisha, hivyo wanafunzi huchanganua uhifadhi wa watumiaji, upataji wa mapato na uwekaji chapa wa wenzake badala ya kujilaumu kwa kuhusiana na mashine inayoitikia.
 - Fanya uhalali kuwa kitu kinachopimwa. Katika kipimo cha kozi kilichotumia mtiririko wa uandishi, urekebishaji na kutafakari wa [[benali-genai-academic-writing-2026|Benali na Díaz García (2026)]] na wanafunzi 96 wa mwaka wa mwisho katika makundi 24, AI ilizuiliwa kwa sehemu mbili za pendekezo la utafiti na kila pendekezo la AI lililokubaliwa au kukataliwa ilibidi kuhalalishwa kwa maandishi. Ripoti za kutafakari za wanafunzi zinaelezea kazi hiyo ya uthibitishaji, si uandishi, kama iliyozalisha msimamo mahusisi, ndiyo sababu rekodi ya uamuzi ndiyo kitu cha kupima.
 
@@ -98,6 +99,9 @@ Chini ya mbinu za kufundisha za ujuzi mahusisi, waelimishaji si wawasilishaji wa
 **Kwa watafiti**
 
 - Ripoti mgawanyo wa hali za ushiriki katika madarasa, si matumizi ya wastani tu, kwa kuwa wastani huficha kama mazoezi yoyote mahusisi yapo.
+
+Ujuzi mahusisi wa AI unatumia msimamo huu wa kielimu kwa mifumo ya AI hasa; ona [[critical-ai-literacy|ujuzi mahusisi wa AI]] kwa mazoezi ya darasani na ushahidi.
+
 ## Dhana Potofu za Kawaida
 
 **"Kutumia AI kwa mahususi kunamaanisha kuitumia kidogo."** Ushiriki mahusisi ni hali ya matumizi, si kiasi cha matumizi. Katika **vipindi 42 vya darasa** katika utafiti wa Romania wa sekondari ya chini, **15 (35.71%) vilikuwa vya kutegemea AI** na **16 (38.10%) viliongezwa na AI**, huku **11 (26.19%) tu vikiwa vya mahususi kwa AI**, hivyo vipindi vilivyoongezwa na vile vya mahusisi vyote vinahusisha zana, na tofauti ni kama wanafunzi waliichunguza. Uhaba wa hali mahusisi ni tatizo la kufundisha, si tatizo la matumizi.

@@ -1,7 +1,7 @@
 ---
 title: 학습 환경을 시스템으로 보기
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T18:59:24-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -19,7 +19,7 @@ ai_assist:
 connected_concepts: [ai-education, learning-design, curriculum-design, learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition, situated-learning, research-methods-aied, design-based-research, ai-ed-evaluation, change-management, governance, educational-policy-ai, institutional-ai-infrastructure, technology-acceptance-model, network-analysis, learning-analytics, feedback, assessment, agency, human-ai-collaboration, teacher-role, educational-development, critical-thinking, computational-thinking, theories-and-frameworks, learning-sciences, student-engagement, metacognition, shadow-ai]
 connected_articles: [teeni-control-ai-by-design-human-learning-2026, mishra-control-vs-agency-history-2025, leveraging-complex-systems-leading-for-transformative-change, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, gnadlinger-educator-perspectives-its-design-2026, assessment-feedback-trilemma-model-2026, trikonet-trivalence-co-creativity-2026, pandey-davies-he-governance-administrative-ai-2026, ai-higher-ed-service-delivery-systematic-review-2026, nyale-ai-integrated-workplaces-digital-capability-2026, metacognitive-learning-scenarios-taxonomy, in-the-loop-educational-ai-learning-sciences-2026, videla-why-education-cannot-be-automated-2026, watson-generative-ai-meaning-mediating-infrastructure-2026, zhao-genai-literacy-administrative-work-2026, learner-agency-ai-simulation-2026, cheeseman-human-in-the-loop-humanness-higher-ed-2026, activity-theory-teachers-adoption-ai-sem-2026]
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ---
 
@@ -72,6 +72,8 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 
 **행위자-연결망 이론.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]]은 비인간 산출물을 인간이 쓰는 도구가 아니라 구성적 네트워크 참여자로 다루고, 창의성을 사회-기술 네트워크의 창발적 효과로 모델링합니다. 안정화, 불안정화, 재안정화의 삼원적(triadic) 상호작용이 문제화(problematization), 이해 유도(interessement), 등록(enrollment), 동원(mobilization)을 통해 추적됩니다. 여기서의 기여는 AI 에이전트가 네트워크의 행위자지 어떤 행위자의 도구가 아니며, 그 효과가 도구의 기능이 아니라 네트워크의 재안정화를 통해 나타난다는 주장입니다.
 
+학습 공간은 주어지는 것이 아니라 생산되는 것이며, 그 생산은 층위를 가로지릅니다. 르페브르(Lefebvre)의 삼원 개념으로 22명의 청소년과의 16회 세션을 읽으면서, Dyer와 동료들은 모델의 훈련 기본값과 장애에 관한 가정을 구상 공간(conceived space)에, 사진에 자신의 모습이 나오기를 바라는 학습자의 소망을 생활 공간(lived space)에, 그가 "다시 만들기(recreate)"를 클릭한 행위를 공간적 실천(spatial practice)에 놓습니다. 배제는 이 셋이 충돌하는 지점에서 나타나므로, 목적 설계된 이미지 도구가 자신과 친구의 모습을 요청한 아이를 지워 버리기 전까지는 강좌나 기관 층위에서 아무것도 바뀌지 않습니다. 표상의 기본값은 [[bias-mitigation|편향 감사]]만으로가 아니라 [[learning-design|학습 설계]]에서 검증할 수 있는 환경의 속성입니다([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
+
 **연결주의.** 연결주의는 학습 환경을 개별 마음의 용기가 아니라 노드와 연결의 네트워크로 다루도록 가장 직접적으로 허용하는 전통입니다.
 
 ## 연구에서 이 입장 쓰기
@@ -100,7 +102,7 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec (2026)]]는 생성형 AI가 고립된 출력보다 **의미 매개 인프라(meaning-mediating infrastructure)**로서 더 중요하다고 주장합니다. 의미 전환(semantic transduction)을 통해 프롬프트, [[rubrics|루브릭]], 피드백, 학문 분야의 장르를 의사소통상 개연성 있는 형식으로 재형식화함으로써, 누가 정당한 참여자로 인정될 수 있는지를 바꿉니다. 이는 도구가 아니라 환경에 관한 시스템 주장이며, [[equity-in-ai-education|형평성]]과 이 입장을 잇습니다 — 포용과 배제가 개별 능력의 속성이 아니라 선택적 의사소통 과정이 됩니다.
 
-## 관련 개념과의 연결
+## 이웃 개념과의 경계
 
 [[ai-education|AI 교육]]이 포괄 개념이며, 이 입장은 그 분석적 렌즈 중 하나입니다. 이 입장은 강좌 수준에서 [[learning-design|학습 설계]] 및 [[curriculum-design|교육과정 설계]]에 가장 가깝고, 연구가 어느 층위를 측정할지를 결정하는 [[research-methods-aied|연구 방법]]과 [[ai-ed-evaluation|평가]]에 가깝습니다. [[governance|거버넌스]], [[educational-policy-ai|정책]], [[institutional-ai-infrastructure|기관 인프라]]가 기관 층위를 소유하고; [[change-management|변화 관리]]는 기관을 하나의 안정 상태에서 다른 상태로 옮기는 실천입니다.
 
@@ -115,6 +117,7 @@ AI 교육에 관한 대부분의 연구는 하나의 층위에서 쓰입니다. 
 - **교수개발자.** 단방향 고리를 찾아라. 보고만 하고 행동을 가능하게 하지 않는 대시보드는 교수자의 판단을 있던 자리에 그대로 둔다.
 - **관리자.** 시범 운영과 함께 업무량, 지원, 조달을 계획하라. 교과 수준의 성공적인 변화는 보통 바로 그 지점에서 멈추기 때문이다.
 - **연구자.** 측정하는 수준과 주장하는 수준을 따로 진술하고, 그다음 효과가 둘 사이를 넘어간 메커니즘을 밝혀라.
+
 ## 흔한 오해
 
 - **그것은 학습 이론이다.** 아닙니다. 학습자 내부에서 일어나는 일에 대한 주장이 없고, [[learning-theories|학습 이론]]과 경쟁하지도 않습니다. 분석과 개입의 단위에 관한 입장이며, 여러 학습 설명과 동시에 양립 가능합니다.

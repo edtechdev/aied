@@ -1,7 +1,7 @@
 ---
 title: Trabalho em grupo
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-10T21:25:54-05:00"
 type: concept
 foundations: [academic-integrity, agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ O trabalho em grupo ocupa um lugar distintivo no [[higher-ed|ensino superior]] e
 ## Por que o trabalho em grupo é difícil por desenho
 
 - **Carona e negligência social.** Alguns membros reduzem sua contribuição e a carga de trabalho é redistribuída para os pares mais engajados. O escopo da tarefa, o tamanho do grupo e a [[writing-education|composição]] elevam a probabilidade; mecanismos de responsabilização e eficácia do grupo a reduzem.
-- **A responsabilização é relacional tanto quanto estrutural.** Em Hong Kong — onde um dos estudos de avaliação em grupo da base de conhecimento foi conduzido —, estudantes de graduação frequentemente escolhiam *não* reportar quem pega carona para proteger as relações interpessoais, completando o trabalho eles mesmos em vez de confrontar o problema. A [[agency|autonomia]] dos estudantes pode, portanto, assumir a forma de perseguir a nota evitando o conflito.
+- **A responsabilização é relacional tanto quanto estrutural.** Em Hong Kong — onde um dos estudos de avaliação em grupo da base de conhecimento foi conduzido —, [[undergraduate-education|estudantes de graduação]] frequentemente escolhiam *não* reportar quem pega carona para proteger as relações interpessoais, completando o trabalho eles mesmos em vez de confrontar o problema. A [[agency|autonomia]] dos estudantes pode, portanto, assumir a forma de perseguir a nota evitando o conflito.
 - **A colaboração tem de ser desenhada, não pressuposta.** Quando uma tarefa pode ser particionada em subtarefas independentes, os estudantes tomam esse caminho e o grupo se torna um formato de submissão em vez de um esforço intelectual conjunto. [[chen-zou-genai-group-assessment-agency-2026|Chen e Zou (2026)]] constataram que três de seus quinze grupos faziam exatamente isso — dividindo o trabalho, trabalhando em "plataformas individuais" e nunca juntando suas capacidades individuais de IA generativa, mesmo quando a coerência era um critério explícito de avaliação.
 - **Processo versus produto.** O trabalho em grupo é mais forte quando o processo é avaliado junto com o resultado, o que exige [[peer-assessment|avaliação entre pares]] ou outros intermediários visíveis, em vez de um único artefato final.
 - **[[equity-in-ai-education|Equidade]] e [[inclusive-learning|inclusão]].** Normas de contribuição, linguagem e confiança se distribuem desigualmente dentro dos grupos. [[neurodivergent-computing-students|Estudantes neurodivergentes]] relatam precisar de tarefas estruturadas, equipes pequenas e consistentes, e papéis explicitamente definidos — exigências que as ferramentas de colaboração com IA, frequentemente construídas para o estudante "médio", rotineiramente não conseguem acomodar.

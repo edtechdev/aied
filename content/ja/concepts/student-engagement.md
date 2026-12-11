@@ -1,7 +1,7 @@
 ---
 title: 学生の関与
 created: "2026-10-10T22:54:27-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:01:05-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/student-engagement
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, community-of-inquiry, eportfolio, online-teaching-and-learning, motivation, self-determination-theory, student-experience, learning-analytics, educational-measurement, self-regulated-learning, cognitive-offloading, metacognition, student-modeling, adaptive-learning, research-methods-aied, higher-ed, framing-ai-use-for-students, stakeholders, self-report-measures, productive-failure, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-disengaged-conversational-behaviors-2026, assigned-ai-preclass-student-engagement-2026, confident-but-absent-ai-use-absenteeism-2026, gai-advocacy-practice-art-education-2026, e3sense-multimodal-learner-engagement-sensing-2026, student-attention-estimation-fairness-2026, ai-student-engagement-online-learning-review-2025, long-ai-higher-ed-engagement-teaching-methods-2026, genai-motivation-engagement-2026, critical-engagement-code-completion, icap-cognitive-engagement-llm-agents, genai-tutor-engagement-patterns, polished-artifacts-fragile-engagement-2026, ai-availability-student-motivation, genai-performance-vs-learning, scaffolding-critical-engagement-genai-minority-students, engagement-intensity-learner-modeling, learning-engagement-assistant-lea, engagement-assessment-video, engagement-forecasting-its, interactive-learning-dashboards-engagement, tts-dialogue-lessons-learner-characteristics-2026, wang-goal-setting-ai-engagement-2026, chatbot-engagement-genai-competency-emotion-2026, student-ai-conversations-cognitive-engagement-2026, gpt4-feedback-student-activation-2026, genai-writing-program-primary-l2-motivation-engagement, ai-ive-pbl-vocational-design-creativity-2026, domain-specific-chatbot-stem-enthusiasm-2025, ai-literacy-learning-engagement-psych-capital-2026, studentbench-ai-human-tutoring-gre-2026, liu-course-integrated-ai-tutoring-rct-2026, eight-mode-ai-engagement-typology-2026, al-nafjan-genai-eap-writing-engagement-2026, reding-discussion-boards-tam-ai-analytics-2026, polanco-dewitte-curriculum-tailoring-premium-2025, gao-classroom-climate-ai-literacy-engagement-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -48,9 +48,11 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 - **AI の設計の成果としての関与：** [[genai-motivation-engagement-2026|GenAI の動機づけ研究]]は、[[generative-ai|生成AI]]を支えとする学習における関与が、基礎的な心理的ニーズ（[[self-determination-theory|自律性、有能感、関係性]]）の充足に従うことを示します——関与は技術の利用可能性だけではなく、動機づけの支えの下流の結果です。関与はしばしば[[self-report-measures|自己報告]]で測定され、一方で行動的関与は相互作用のログから来て、両者は互換可能ではありません。
 - **クラスター無作為化された教室試験における、学習の伸びを伴わない関与の伸び：** [[domain-specific-chatbot-stem-enthusiasm-2025|Rücker and Becker-Genschow (2025)]]は、195 の中学 3 年生クラス（実験群 102 人の学生）を、分野特化型の数学チャットボットか、従来の分化教材かに無作為割り当てしました——平方根を推定するヘロン法に関する一回の授業のためです。状況的な興味はチャットボット条件で実質的に上がり（M = 2.63 対 2.43、p = 0.00005、Cohen's d = 0.63）、[[technology-acceptance-model|技術受容モデル]]の四つの次元すべてで受容は高かったものの、事前—事後の成績の比較では有意な群×時間の交互作用は見つかりませんでした（F(1194) = 2.84、p = 0.094）、また外来的な認知的負荷はわずかに高くなっていました。この研究は、[[k-12|中等教育]]の[[math-education|数学]]におけるカスタマイズされたチャットボットの数少ないクラスター無作為化検証の一つであり、その分裂した結果こそが要点です——興味と[[learning-gains|達成]]は異なる予定で動いたのであり、したがって関与の知見は学習の証拠ではありません。
 - **量より質：** [[critical-engagement-code-completion|AI のコード補完における批判的関与]]、[[icap-cognitive-engagement-llm-agents|認知的関与の言説分析]]、そして[[scaffolding-critical-engagement-genai-minority-students|批判的関与の足場かけ]]は、AI との*深い*（認知的）関与は学習を予測し、一方で*浅い*（行動的）関与は、このナレッジベースのリスク文献を支配する[[cognitive-offloading|過度の依存]]と学習の置き換えを予測することを示します。
-- **エージェント的な関与と AI [[feedback-literacy|フィードバック・リテラシー]]はともに発達する。** 399 人の学部生を対象とした六週間隔の三つの波は、両方向の個人内の経路を示し（β = 0.222 および β = 0.263）、したがって関与は設計の成果であるだけでなく、フィードバックを使う能力を築くものの一部でもあります（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]）。
+- **エージェント的な関与と AI [[feedback-literacy|フィードバック・リテラシー]]はともに発達する。** 399 人の[[undergraduate-education|学部生]]を対象とした六週間隔の三つの波は、両方向の個人内の経路を示し（β = 0.222 および β = 0.263）、したがって関与は設計の成果であるだけでなく、フィードバックを使う能力を築くものの一部でもあります（[[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]）。
 - **脆く文脈依存的：** [[polished-artifacts-fragile-engagement-2026|磨かれた成果物、脆い関与]]と[[genai-tutor-engagement-patterns|複数機関の関与のパターン]]は、関与が課題、文脈、学習者によって異なることを見出します——ある学生を深く関与させる AI の道具が、別の学生には浅い出力追い求めの行動を生み出すかもしれません。
 - **動機づけの先行要因：** [[ai-availability-student-motivation|AI の利用可能性と動機づけ]]は、AI が利用できると知ることが、努力を要する関与の知覚された価値を下げうること——とりわけ初心の学習者にとって——を示します——関与は道具の特性と同じくらい、期待、価値、知覚された有能感によって形作られます。**[[wang-goal-setting-ai-engagement-2026|Wang & Wang (2026)]]**はこれを、AI を支えとする学習における 758 人の大学の[[multilingual-learning|英語学習者]]に関する目標設定理論の説明で拡張し、**教師の支え**が関与を直接高め、かつ学生の**熟達接近目標と成績接近目標**（回避目標ではなく）を通じて働くことを示します——AI の文脈における関与は、それゆえ個人の結果や設計の結果であるだけでなく、教師と学習者に奨励される目標志向によっても**社会的に足場かけされる**のです。
+
+- **教室の気風とAIリテラシーは、関与への別個で代替可能な経路である。** [[gao-classroom-climate-ai-literacy-engagement-2026|Gao and Quan（2026）]]は、中国の一大学の英語を外国語として学ぶ学生570人を調査し、知覚された教室の社会的気風、[[ai-literacy|AIリテラシー]]、レジリエンス、自己効力感を関与に対してモデル化した。標準化係数は気風が0.284、リテラシーが0.158で、モデルは関与の分散の44.6パーセントを説明した。ファジー集合分析は、高い関与に十分な4つの組み合わせを見出し、0.90の閾値で必要なものはなかった。したがって学習者は異なる経路で高い関与に到達できる。デザインは横断的で単一時点のものであったため、これらは関連であり、間接経路は共通方法因子の下でブートストラップ区間を失った。
 
 その[[scaffolding|足場かけ]]には、二重の経路を持つ制度的な対応物があります。[[gai-advocacy-practice-art-education-2026|Chen's (2026)]]の二研究デザイン（シナリオ実験における 160 人の美術専攻学生、425 人への調査）は、大学の GAI の推進とその実際の教育・評価の実践との間で知覚される不一致が、二つの相反する評価づけを通じて創造的な過程への関与を予測することを見出しました——否定的には障害を通じて（β = −0.060、p = 0.004）、肯定的には挑戦を通じて（β = 0.217、p < 0.001）——そして経路思考は肯定的な経路だけを強め、それゆえ同じ制度的条件が学生の一部を関与させ、別の一部を離反させました。
 
@@ -100,6 +102,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, rho-dis
 指示の側から同じ点を述べる二次元の説明もあります。Al Nafjan の厳格さ–コミットメント整合の枠組みは、GenAI の下での関与を、課題がどれほど要求するかと、教師が学生の学習にどれほどコミットしているかによって共同で決まると扱い、4 つの配置を予測します（[[al-nafjan-genai-eap-writing-engagement-2026|Nafjan (2026)]]）。弱い厳格さと弱いコミットメント（怠慢）および弱い厳格さと強いコミットメント（寛容）は、どちらも表層的な利用に落ち着きます。道具が生み出したものを評価し正当化するよう学生に義務づけるものが何もないからです。高い厳格さと薄い支援（懲罰的）は、責任ある利用ではなく隠蔽へと学生を押しやると予測され、深くエージェント的な関与を生むと予測されるのは、高い厳格さと高い支援の組み合わせだけです。
 
 この枠組みの荷重を支える主張は、因果ではなく増幅です。4 つの配置の間の差は、GenAI が容易に利用可能になり、評価が最終的な成果物に報い、執筆の過程が見えなくなるにつれて広がるはずであり、したがって道具は、関与のパターンを自ら生み出すのではなく、課題と教師がすでに設定した条件を拡大します。Al Nafjan はこの枠組みが命題的で未検証であると述べており、それは 4 つのプロファイルを、観察された効果ではなく、経験的な検証を待つ期待にするものです。
+
+**学生がチューターに尋ねる問いは、情報の要求ではなく調整である。** 18人の学部生からGPT-4oの物理チューターへの112件の自発的な質問をコード化すると、131件のメタ認知的機能コードが得られた。モニタリングが87件の質問、計画が37件、評価はわずか7件であった（[[kim-student-questioning-physics-tutoring-2026|Kim and Jho, 2026]]）。モニタリングは最も深い対話的な取り込みを伴い、評価の質問は最高水準の応答をまったく生まなかった。問題の枠づけが32.1%の質問で最も一般的な意図であり、解答の要求の23.2%を上回った。チューターへの関与は、学生が答えを求める前に何を尋ねるかに現れる。
 
 ## 関連概念との結びつき
 

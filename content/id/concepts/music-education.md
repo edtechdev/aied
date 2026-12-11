@@ -11,9 +11,9 @@ level: [k 12, higher ed]
 confidence: medium
 connected_concepts: [arts-and-media-education, creativity, embodied-learning, assessment-validity, ai-feedback-quality, inclusive-learning, self-regulated-learning]
 connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedback-violin-intonation-2026, ai-vocal-pedagogy-2026, embodied-string-learning-blindness-low-vision-musicians, gpt4o-mini-music-analysis-scoring, lee-ai-music-quiz-disciplinary-thinking-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, chatgpt-music-education-junior-high-2026, middle-school-genai-steam-interactions-2026]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-10T20:47:20-05:00"
 translation_of: "concepts/music-education"
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,9 @@ Sistem adaptif menjanjikan lingkar yang tidak dapat disuplai latihan individual.
 
 ## Keterlibatan, motivasi, dan kelas
 
-Studi kelas terkumpul di seputar motivasi, bukan prestasi. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang dan Tang (2026)]] mensurvei 850 mahasiswa musik sarjana di empat universitas Tiongkok lima kali sepanjang satu semester dan memodelkan keterlibatan kelas, flow, dan kecerdasan emosional musikal yang dipersepsikan sendiri sebagai proses pertumbuhan paralel, yang merupakan desain terkuat dalam klaster dan tetap laporan diri. [[chatgpt-music-education-junior-high-2026|Weng dan Chiang (2026)]] bertanya kepada 508 siswa SMP Taiwan apa yang membentuk sikap mereka terhadap ChatGPT untuk pembelajaran lirik, menggabungkan Sense, Feel, Think, Act, dan Relate dari pemasaran eksperiensial dengan [[technology-acceptance-model|model penerimaan teknologi]]. [[middle-school-genai-steam-interactions-2026|Zhao dan Li (2026)]] mengamati dua belas siswa kelas delapan dalam enam kelompok kolaboratif melintasi dua modul STEAM, satu matematika-dan-teknik dan satu matematika-dan-musik, dengan sampel terkecil dan satu-satunya observasi langsung atas penggunaan.
+Studi kelas terkumpul di seputar motivasi, bukan prestasi. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang dan Tang (2026)]] mensurvei 850 [[undergraduate-education|mahasiswa]] musik sarjana di empat universitas Tiongkok lima kali sepanjang satu semester dan memodelkan keterlibatan kelas, flow, dan kecerdasan emosional musikal yang dipersepsikan sendiri sebagai proses pertumbuhan paralel, yang merupakan desain terkuat dalam klaster dan tetap laporan diri. [[chatgpt-music-education-junior-high-2026|Weng dan Chiang (2026)]] bertanya kepada 508 siswa SMP Taiwan apa yang membentuk sikap mereka terhadap ChatGPT untuk pembelajaran lirik, menggabungkan Sense, Feel, Think, Act, dan Relate dari pemasaran eksperiensial dengan [[technology-acceptance-model|model penerimaan teknologi]]. [[middle-school-genai-steam-interactions-2026|Zhao dan Li (2026)]] mengamati dua belas siswa kelas delapan dalam enam kelompok kolaboratif melintasi dua modul STEAM, satu matematika-dan-teknik dan satu matematika-dan-musik, dengan sampel terkecil dan satu-satunya observasi langsung atas penggunaan.
+
+**Basis buktinya lebih kecil dan lebih sempit daripada volume klaim yang disarankan.** Sebuah tinjauan sistematis atas bidang ini mempertahankan sepuluh studi empiris yang terbit antara 2020 dan 2025, sembilan dinilai tinggi pada MMAT, terkonsentrasi di universitas-universitas Tiongkok dan terbagi antara dua pertanyaan yang jarang diajukan bersama: apakah AI mengubah pembelajaran, dan apakah siswa menerimanya ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Hampir semua luaran adalah laporan diri, dan kesimpulan tinjauan itu bersyarat: keuntungan muncul ketika alat dipasangkan dengan tugas yang membutuhkannya. Penerimaan bergantung pada efikasi diri dan kesiapan, bukan pada manfaat yang terukur.
 
 ## Implikasi bagi pendidik musik
 

@@ -1,9 +1,9 @@
 ---
 title: Laboratoare virtuale și la distanță
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:02:47-05:00"
 translation_of: "concepts/virtual-labs"
-source_updated: "2026-12-05T05:55:00-05:00"
+source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 pedagogy: [experiential-learning, active-learning]

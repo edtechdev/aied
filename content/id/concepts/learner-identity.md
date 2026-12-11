@@ -8,9 +8,9 @@ audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ Identitas pembelajar menyangkut siapa yang dipahami pembelajar tentang dirinya, 
 
 Nilai adalah relasi sekaligus simbol: siswa sampai melihat diri mereka melalui nilai itu, sehingga reformasi yang membiarkan transkrip utuh membiarkan relasi itu utuh pula ([[nieminen-grading-assessment-reform-2026|Nieminen dkk. (2026)]]).
 
+Identitas dapat terancam dari sisi institusi tanpa pertanyaan apa pun tentang siapa yang menulis karya itu. Dalam studi lima belas wawancara di satu universitas Inggris, para peserta menggambarkan [[educational-policy-ai|aturan AI yang kabur]] sebagai menurunkan nilai gelar itu sendiri: selembar kertas yang mensertifikasi nilai tinggi tidak mengatakan apa-apa tentang apakah pemegangnya yang mengerjakan pekerjaan itu. Para penulis membaca kehilangan itu sebagai identitas yang seharusnya dianugerahkan kredensial alih-alih sebagai keluhan prosedural. Devaluasi gelar dikodekan 7 kali. Ancaman ini berjalan melalui pengakuan alih-alih kepengarangan: usaha pembelajar tetap utuh sementara jaminan institusional untuk mengklaimnya menipis, yang merupakan kegagalan berbeda dari paradoks kompetensi di atas ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde dkk., 2026]]).
+
 ## Mengapa identitas penting bagi AI dalam pendidikan
 
 Identitas adalah konstruk motivasional dan perkembangan yang berbeda dari (tetapi terkait dengan) kemampuan dan keyakinan yang berhubungan. Ketika [[self-efficacy|efikasi diri]] menyangkut *dapatkah saya melakukan ini?*, identitas menyangkut *siapa saya — dan siapa yang sedang saya menjadi?* Ia dibangun melalui partisipasi, pengakuan, dan kepengarangan — melalui melihat diri tercermin dalam suatu domain dan memiliki pandangan diri itu disahkan. AI membentuk ulang kondisi tempat identitas terbentuk karena ia mengubah *siapa yang mengerjakan pekerjaan*, *apa yang dihitung sebagai kontribusi sendiri*, dan *apakah pembelajar merasa diakui sebagai penulis pembelajarannya*. Ini menjadikan identitas sebagai urusan desain tingkat pertama alih-alih faktor "lunak" yang pinggiran.
@@ -57,6 +59,7 @@ Kondisi kepengarangan yang berbeda, bukan hanya ancaman terhadap kepengarangan: 
 ## Identitas dalam penelitian basis pengetahuan
 
 - **Identitas kreatif:** **[[t2i-competence-paradox-2026|paradoks kompetensi T2I]]** menangkap bagaimana kemudahan penggunaan dapat melemahkan identitas berbasis keterampilan siswa seni dan desain.
+- **Identitas sains bersifat spesifik domain — dan alatnya sendiri dapat menjadi pengaku.** Sebuah tinjauan sistematis atas 19 studi empiris tentang chatbot AI dalam [[science-education|pendidikan sains]] menemukan bahwa sebagian besar desain menyasar minat siswa pada sains, sementara model identitas sains yang telah disempurnakan bidang itu menambahkan afek epistemik disipliner, kompetensi dalam praktik ilmiah, dan pengakuan sebagai "orang sains" oleh sejawat dan chatbot. Tidak ada studi yang ditinjau melatih chatbot untuk mengakui siswa dengan cara itu, meskipun pengakuan adalah komponen yang menjadikan alat itu peserta dalam pembentukan identitas alih-alih hanya sumber konten ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Kepengarangan yang dirasakan dapat terlepas dari orisinalitas aktual.** Siswa desain yang membangun situs web dengan AI menilai kepengarangan mereka tinggi (67/100, kepuasan 6.4/7, kualitas yang dirasakan 6.1/7), namun penilaian itu tidak mengikuti apa pun yang terukur: desain mereka lebih homogen daripada tanpa AI, dan kepengarangan yang dirasakan berkorelasi dengan orisinalitas terukur pada r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Identitas profesional:** beberapa studi memperlakukan dampak AI terhadap **identitas profesional** — misalnya, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** berargumen bahwa lulusan membutuhkan *kapabilitas adaptif* ([[ai-literacy|literasi AI]], [[distributed-cognition|kognisi terdistribusi]], [[metacognition|metakognisi]]) justru agar dapat mempertahankan identitas profesional yang layak di masa depan terintegrasi AI, alih-alih didefinisikan oleh — atau disingkirkan oleh — alat mereka. Penilaian GenAI dapat terbelah menurut konteks temporal sekaligus kepengarangan: narasumber menilai penggunaan AI tidak pantas untuk belajar namun sah atau diharapkan dalam kerja profesional mendatang — "Sebagai mahasiswa saya harus belajar, sebagai profesional saya harus memproduksi" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Identitas post-human dan hibrida:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** menorehkan teori **pembelajar post-human**, yang kognisinya benar-benar hibrida dan terdistribusi di antara sistem [[biology-education|biologis]] dan artifisial — pembingkaian ulang pembentukan identitas itu sendiri di era AI kognitif.

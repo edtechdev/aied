@@ -1,13 +1,13 @@
 ---
 title: Psicologia do desenvolvimento
 created: "2026-11-12T14:20:00-05:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/developmental-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, ai-toys-child-dev
 
 A psicologia do desenvolvimento está por baixo de vários conceitos vizinhos sem ser nenhum deles. A [[cognitive-psychology|psicologia cognitiva]] explica os mecanismos (memória de trabalho, carga, viés, recuperação), mas nada diz sobre como esses mecanismos mudam com a idade. [[early-childhood-elementary-ai-education|Educação infantil e anos iniciais]] é uma página de nível: cobre a pré-escola e os anos iniciais do ensino fundamental como contextos, e sua nota de escopo diz explicitamente que suas preocupações são específicas do desenvolvimento, sem oferecer a explicação sobre ele. [[parents-and-families|Pais e famílias]] cobre o lar como contexto. O que nenhuma delas faz é tratar o próprio desenvolvimento como o quadro explicativo: a razão pela qual um design que serve a uma faixa etária falha em outra, e a razão pela qual afirmações sobre efeitos de longo prazo em uma mente em desenvolvimento são tão difíceis de fazer.
 
-Esse quadro importa mais na educação com IA do que na maioria dos campos, porque as ferramentas de IA são tipicamente avaliadas com adultos e depois levadas a faixas etárias mais jovens. Um chatbot testado com universitários chega a uma criança de 12 anos por meio de uma licença escolar; um aplicativo de geração de histórias projetado para leitores iniciantes chega às salas de aula; brinquedos de IA entram no brincar antes que alguém pergunte o que eles fazem com o brincar. As revisões seguem chegando à mesma conclusão por caminhos diferentes: a evidência sobre o desenvolvimento é escassa, os mecanismos são plausíveis, e as orientações estão sendo escritas antes da pesquisa.
+Esse quadro importa mais na educação com IA do que na maioria dos campos, porque as ferramentas de IA são tipicamente avaliadas com adultos e depois levadas a faixas etárias mais jovens. Um chatbot testado com [[undergraduate-education|universitários]] chega a uma criança de 12 anos por meio de uma licença escolar; um aplicativo de geração de histórias projetado para leitores iniciantes chega às salas de aula; brinquedos de IA entram no brincar antes que alguém pergunte o que eles fazem com o brincar. As revisões seguem chegando à mesma conclusão por caminhos diferentes: a evidência sobre o desenvolvimento é escassa, os mecanismos são plausíveis, e as orientações estão sendo escritas antes da pesquisa.
 
 ## Estágios e capacidades como restrições de design
 
@@ -49,6 +49,8 @@ O risco em todos esses esquemas é que as faixas se tornem aproximações grosse
 ## A função executiva como construto operante
 
 Onde a evidência se torna específica sobre mecanismo, ela costuma recair sobre a função executiva: os processos que planejam, inibem, alternam e retêm informações por tempo suficiente para usá-las. A pergunta sobre o desenvolvimento é quais desses processos uma dada ferramenta apoia, e se o apoio sobrevive à ferramenta. A separação entre compensação, andaime e desenvolvimento feita por Vasileiou e colegas é a formulação mais precisa dessa distinção, e o relato de Klarin sobre a dependência adolescente nomeia o modo de falha: as capacidades sendo deslocadas ainda estão em formação. O construto, sua medição e a evidência sobre dependência agora têm página própria, [[executive-function|função executiva]].
+
+Se um chatbot desenvolve uma capacidade ou apenas a andaime é, em grande parte, algo não resolvido: dos estudos que uma revisão reteve sobre treinamento de funções executivas por chatbot, quase todos mediram ganhos imediatamente ou na tarefa treinada, e o acompanhamento mais longo de qualquer um deles foi de um mês ([[pergantis-chatbots-executive-functions-systematic-review-2025|Pergantis et al. (2025)]]). Um ganho medido ao final do treinamento não consegue separar uma capacidade desenvolvida de um desempenho bem andaimentado.
 
 ## A adolescência como caso distinto
 

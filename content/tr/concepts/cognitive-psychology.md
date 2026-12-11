@@ -1,13 +1,13 @@
 ---
 title: Bilişsel Psikoloji
 created: "2026-10-14T21:34:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T21:58:12-05:00"
 type: concept
 pedagogy: [cognitive-psychology, learning-theories, metacognition]
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing]
 confidence: high
 translation_of: concepts/cognitive-psychology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -19,8 +19,8 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
-connected_concepts: [behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
-connected_articles: [sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
+connected_concepts: [sensor-and-gaze-analytics, student-engagement, behaviorism, constructivist, learning-theories, metacognition, cognitive-offloading, knowledge-tracing, cognitive-diagnosis, student-modeling, intelligent-tutoring, adaptive-learning, personalized-learning, item-response-theory, developmental-psychology, longitudinal-research, distributed-cognition, icap-framework, transfer-of-learning, self-regulated-learning, ai-education, learning-sciences, retrieval-spacing-interleaving]
+connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, decreasing-digital-distraction-college-online-learning-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, savvy-student-attention-video-learning, sim-ai-summary-memory-distortion-2026, cognitive-shift-ai-education, cogtax-cognitive-taxonomy, educlaw-bench-pedagogical-llm-agents-2026, nie-personavlm-long-term-personalization-2026, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, fang-human-ai-collaboration-patterns-instructional-design-2026, crediting-assisted-work-inflates-mastery-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -63,6 +63,16 @@ Bilişsel Yük Kuramı (BYK), [[learning-design|öğretim tasarımında]] en yay
 Yük, harcanan miktarı değil çabanın nasıl örgütlendiğini izledi: Üretken YZ ile ders planı tasarlayan 67 öğretmen adayı arasında daha yüksek kaliteli grup, bildirilen çabada farklılaşmadı (2,85’e karşı 3,26) ama daha düşük zihinsel talep (3,09’a karşı 4,03) ve hayal kırıklığı (2,12’ye karşı 3,82) bildirdi ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang ve ark. (2026)]]).
 
 Mayer’ın Multimedya Öğrenmesinin Bilişsel Kuramı (CTML), aynı çalışma belleği varsayımlarını materyallerin kendisine uygular ve önermeleri olağanüstü biçimde somuttur: öğrenciler, yalnızca sözcüklerden ziyade sözcükler ve görüntüler birlikte sunulduğunda; ilgisiz materyal çıkarıldığında; ders, tek bir kesintisiz bütün olarak değil bölümlere ayrılıp kullanıcı hızında ilerlediğinde; karşılıklı sözcükler ve görüntüler birbirine yakın ve aynı anda göründüğünde; ve anlatım, resmi veya makine tarafından üretilmiş bir dilden ziyade konuşma dilinde ve samimi bir insan sesiyle yapıldığında daha iyi sonuç alır.
+
+### Dikkat: sürekli ölçülür, nadiren tanımlanır
+
+Bilişselcilik dikkati temel süreçlerinden biri saymış, sonra terimi gevşek bırakmıştır; eğitimde YZ literatürü de bu gevşekliği sürdürmüştür. Buradaki çalışmalarda terim üç farklı şeyi adlandırır: bakışın nereye gittiğini, zihnin görevde kalıp kalmadığını ve görevin ne kadar denetim çabası çektiğini. Her birinin kendi ölçüsü vardır ve bunları birbirine karıştırmak, doğruluk rakamlarının makaleler arasında kötü dolaşmasının nedenidir.
+
+Zihin gezinmesi tespiti bu gevşekliğin maliyetini gösterir. Bodonhelyi ve arkadaşları 60 çalışmayı gözden geçirmiş, ardından 14 veri kümesini kişiden bağımsız tek bir protokolle yeniden çalıştırmıştır: ortalama AUC, bildirilen %87,6’dan model görülmemiş öğrenenler üzerinde sınandığında %59,1’e düşmüştür ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi ve ark., 2027]]). Her modalite şansın üzerinde kalmış ve hiçbiri şansı fazla aşmamıştır; sınıflarda [[sensor-and-gaze-analytics|dikkati algılamanın]] dürüst son teknoloji durumu budur.
+
+Dikkat aynı zamanda YZ kullanımının bozduğu iddia edilen bir sonuçtur ve kanıt mekanizmaya göre ayrılır. 530 üniversite öğrencisi arasında dijital dikkat dağınıklığının daha düşük olduğu stratejiler öz düzenleme stratejileriydi — hedef belirleme, ortamı yapılandırma, zaman yönetimi — irade gücü değil ([[decreasing-digital-distraction-college-online-learning-2026|Shi ve ark., 2026]]). Altı-yedi yaşlarında on üç çocuk ve on altı yetişkin, bir tarayıcıda ChatGPT ile aynı beş dakikalık konuşmayı yürütmüştür; yetişkinler frontal-parietal (F(1,27) = 8,77, P = 0,006) ve belirginlik ağlarında (F(1,27) = 5,65, P = 0,025) daha güçlü ağ içi bağlantı göstermiş, çocuklar göstermemiştir ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus ve ark., 2026]]). Bu, tek bir görevdeki küçük bir gelişimsel farktır, dikkat süreleri hakkında bir hüküm değildir.
+
+Uygulama açısından ayrım önemlidir: “dikkat” bildiren bir araç genellikle bakışı ya da görev dışı bir sınıflandırıcıyı bildirmektedir ve hiçbiri öğrenenin katıldığı ya da öğrendiği iddiasını meşrulaştırmaz. Sonuç tarafı için [[student-engagement|öğrenci katılımı]] sayfasına bakın.
 
 ### Bilişselcilik ve davranışçılık ile yapılandırmacılık karşısında
 

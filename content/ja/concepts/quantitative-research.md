@@ -1,14 +1,14 @@
 ---
 title: 量的研究
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-10T19:07:59-05:00"
 type: concept
 assessment: [educational-measurement]
 research_method: [survey, experiment]
 confidence: high
 methods: [quantitative-research, research-methods-aied]
 translation_of: concepts/quantitative-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-02T19:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

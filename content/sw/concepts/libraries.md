@@ -1,7 +1,7 @@
 ---
 title: "Maktaba"
 created: "2026-11-08T12:50:00-05:00"
-updated: "2026-11-29T03:40:00-05:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -15,7 +15,7 @@ confidence: medium
 connected_resources: [public-ai-libraries]
 contributors: [editor]
 translation_of: concepts/libraries
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -63,11 +63,13 @@ Uwezo wa wafanyakazi ni kikwazo kinachojirudia katika kazi ya uchunguzi: wakubwa
 
 Upangaji wa wafanyakazi ndipo mapitio hayakubaliani na simulizi la kuondolewa. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole na Osuagwu (2026)]] waliendesha utafutaji wa PRISMA uliopunguza rekodi 1,684 hadi tafiti 42 na kugundua mabadiliko ya jukumu badala ya mbadala: nyadhifa maalum za msimamizi wa AI, majukumu ya AI yaliyojumuishwa katika kazi za marejeleo, mafundisho, metadata na usimamizi, na vikundi vitano vya uwezo vinavyojirudia vinavyoongozwa na AI na [[statistics-and-data-science-education|ujuzi wa data]] na [[critical-thinking|tathmini mahususi]] ya matokeo ya mashine. Ugunduzi wao wa mafunzo ndio wa kiutendaji — fasihi inatarajia [[professional-training|mafunzo mapya ya ujuzi]] wakati ikiripoti msaada mdogo uliopangwa kwa ajili yake.
 
+Fasihi hiyo inahesabu ufundishaji upya kama upo au haupo; maoni ya taasisi moja yanauliza ni nani aliye ndani yake. Murph anadai kuwa programu za wafanyakazi wa maktaba zinamaanisha wasimamizi na [[librarians|wakusanyaji wa maktaba]], wakati wafanyakazi wa usaidizi na wanafunzi wafanyakazi wa kazi-na-somo ambao hushughulikia sehemu kubwa ya kazi ambayo zana sasa zinaifikia wanaachwa nje — wanafunzi ambao ni wafanyakazi chini ya Sheria ya Viwango vya Haki vya Kazi iliyorekebishwa ya 1938 na ambao saa zao za malipo ya chini maktaba inazitegemea. Wasimamizi wanaoomba wale wasioweza kukataa kujaribu zana ya AI wanaifanya upokeaji kuwa jaribio kwa watu wenye hadhi ndogo zaidi, jambo linalofanya pengo la mafunzo kuwa swali la nani anahesabiwa kama wafanyakazi kabla ya kuwa swali la saa ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
+
 ## Upatikanaji wa umma kama swali la AI
 
 Kazi ya zamani zaidi ya maktaba — kutoa upatikanaji ambao watu binafsi hawawezi kuununua — imepata kitu kipya. Jaribio la [[public-ai-libraries|Maktaba za AI za Umma]] linaweka kituo cha kazi cha AI kinachoshirikiwa katika maktaba za umma, linampa kila mteja akaunti tofauti, na linatoza maktaba zinazoshiriki \$1,000 kwa kioski kwa mwaka. Iwe mfano unaenea au la, unataja hoja ya [[equity-in-ai-education|usawa]] kwa usahihi: katika [[digital-divide|mgawanyiko wa kidijitali]] ambao sasa unapita katika uwezo wa AI, maktaba ni taasisi inayoweza kutoa upatikanaji wa pamoja wenye wafanyakazi badala ya usajili kwa kila mtu.
 
-## Hii inamaanisha nini kwa mazoezi
+## Athari kwa mazoezi
 
 - **Amua ni huduma zipi maktaba inaendesha kabla ya kununua zana.** Fasihi ya upokeaji imejaa majaribio yasiyo na mmiliki; kikwazo kinachotajwa zaidi cha mapitio ni ufadhili, lakini cha pili ni kukosekana kwa uwezo wa wafanyakazi unaolingana na huduma.
 - **Weka njia ya binadamu ya kupandisha ngazi katika huduma yoyote ya AI.** Ushahidi unaunga mkono AI kwa utafutaji na uandishi wa rasimu, na wafanyakazi binadamu kwa hukumu kuhusu vyanzo; miundo inayofuta ya pili ili kupanua ya kwanza huondoa sehemu ambayo wateja hawawezi kuipata mahali pengine.

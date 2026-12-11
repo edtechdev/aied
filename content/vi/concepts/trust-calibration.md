@@ -1,7 +1,7 @@
 ---
 title: "Hiệu chuẩn niềm tin (Trust Calibration)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-10T23:59:07-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-10T09:15:41-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -66,8 +66,11 @@ Những cảm nhận xã hội gắn với tác tử, chứ không phải độ 
 
 [[du-yuan-epistemic-dependence-2026|Du và Yuan (2026)]] tách *sự phụ thuộc có ích* khỏi *sự phụ thuộc có hại* bằng sáu tiêu chí chẩn đoán — khả năng chất vấn, khả năng khôi phục, chuyển giao, khả năng truy vết, trách nhiệm phân tán và đa nguyên tri thức luận — và phân biệt sự hỗ trợ công cụ (giúp tạo ra đầu ra) với sự hỗ trợ mang phán đoán (cung cấp những tiêu chuẩn để đánh giá đầu ra), trong đó loại sau là nơi sự phụ thuộc trở nên có hệ quả về mặt giáo dục.
 
+- **Niềm tin và ý định phụ thuộc tách thành các hồ sơ, và sự lệch nhau mang theo chi phí.** Một phân tích hồ sơ tiềm ẩn trên 502 sinh viên năm cuối đang viết luận văn phân giải thành ba nhóm: 53.0 phần trăm sẵn lòng phụ thuộc vào GenAI trong khi chỉ giữ niềm tin ở mức vừa phải về chất lượng của nó, và 28.1 phần trăm giữ niềm tin mạnh nhưng ý định chỉ ở mức vừa phải ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang và cộng sự, 2026]]). Lo âu khi viết tăng dần qua các hồ sơ từ 2.636 lên 2.931 rồi 3.237, cao nhất ở nhóm niềm tin cao, và sự tham gia nhận thức mang 35.49 phần trăm của tương phản niềm tin thấp trong khi sự tham gia hành vi không mang phần nào. Thiết kế là cắt ngang, nhưng các hồ sơ loại trừ việc đọc hiệu chuẩn từ một điểm niềm tin duy nhất: niềm tin nào cao quan trọng ngang với việc nó cao đến đâu.
+
 - **Sinh viên có thể đọc khả năng sai lầm có chủ đích của một tác tử đồng đẳng như sự cố hỏng.** Trong nghiên cứu Copa, sinh viên được cho biết tác tử có thể sai và được yêu cầu đánh giá các gợi ý của nó. Khi một gợi ý làm hỏng mô hình của họ, một số kết luận rằng tác tử đã đưa thông tin sai và chuyển sang thử-sai thay vì xem xét lại lập luận. Một thiết kế bảo vệ quyền chủ động tri thức luận bằng cách giữ lại câu trả lời vì thế giả định một kỹ năng hiệu chuẩn mà sinh viên trong nghiên cứu này chưa có, điều là một ràng buộc mạnh hơn với các thiết kế tác tử đồng đẳng so với các tác tử dạy kèm ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn và cộng sự, 2025]]).
 - **Hiệu chuẩn cần một phép kiểm tra, không phải sự phơi bày.** [[trust-ai-assistants-consistently-wrong-2026|Jones và cộng sự (2026)]] phát hiện một mô hình sai trong mọi lượt trao đổi trước đó vẫn thuyết phục được 48% người tham gia khi họ không nhận phản hồi, so với 21% phụ thuộc vào một mô hình luôn chính xác khi phản hồi xuất hiện.
+- **Việc giữ lại câu trả lời có thể đẩy niềm tin và sự phụ thuộc theo hai hướng khác nhau.** Trong một nghiên cứu trước-sau với 40 sinh viên sau đại học, một tác tử Socratic từ chối trả lời trực tiếp đã nâng niềm tin trong khi sự phụ thuộc tự báo cáo giữ nguyên và cảm nhận về tính dễ dùng giảm, điều mà các tác giả đọc là sự chuyển dịch sang một niềm tin phê phán thay vì dựa trên sự tiện lợi ([[sun-socratic-questioning-trust-reliance-2026|Sun và cộng sự, 2026]]). Thiết kế là một nghiên cứu một nhóm không có đối chứng, nên sự tách rời này chỉ mang tính gợi ý chứ không phải nhân quả.
 
 ### Hiệu chuẩn như một vấn đề thiết kế
 
@@ -77,6 +80,7 @@ Coi sự lệch chuẩn thuần túy như một khiếm khuyết của người 
 
 Hàm ý thiết kế là một kiểu phân loại người dùng hai chiều — *năng lực* kiểm chứng đầu ra của [[conversational-ai|chatbot]] nhân với *động lực* làm việc đó — dự đoán người dùng nào sẽ lệch chuẩn theo hướng nào. Các tác giả ghép nó với hai họ can thiệp phải vận hành cùng nhau: những phương tiện [[explainable-ai|khả diễn giải]] (lý lẽ, trích dẫn, tín hiệu bất định) làm cho việc đánh giá trở nên khả thi, và những cơ chế gắn kết làm cho nó thực sự xảy ra, được xếp lớp qua mô hình pho mát Thụy Sĩ của Reason thành tám mệnh đề có thể kiểm định. [[ai-literacy|Năng lực AI]] được định vị là tầng bền vững bên dưới cả hai, di chuyển người dùng qua các ô của kiểu phân loại này. Việc định khung lại này quan trọng với giáo dục vì nó chuyển dịch trách nhiệm: nếu các trích dẫn minh bạch không được nhấp trong dân số nói chung, thì chỉ đơn thuần cho sinh viên tiếp xúc với các giải thích của AI sẽ không hiệu chuẩn được họ — phương tiện đó phải được thiết kế để buộc việc kiểm tra xảy ra.
 - **Một lý lẽ có thể hấp thụ vết đau của sự mâu thuẫn mà không làm niềm tin được hiệu chuẩn tốt hơn.** Trong bốn thí nghiệm tình huống (N = 859), một khuyến nghị AI xung đột với phán đoán của một nhà giáo dục thể chất đã làm giảm niềm tin vào máy từ 5.42 xuống 4.31 (d = 1.061); việc cung cấp một lý lẽ thu hẹp mức phạt đó từ -0.811 xuống -0.182, dù độ chính xác của lời khuyên chưa bao giờ được xác lập ([[yang-ai-advice-agreement-trust-self-efficacy-pe-2026|Yang (2026)]]).
+- **Nhãn năng lực làm dịch chuyển các đánh giá mà không làm dịch chuyển phản hồi.** Trong một nghiên cứu tình huống giữa các nhóm ([[dai-perceived-ai-intelligence-wellbeing-2026|Dai, 2026]]), 884 sinh viên đại học thấy cùng một câu trả lời AI dưới một nhãn hồ sơ trí tuệ cao hoặc thấp: nhóm trí tuệ cao đánh giá tính cá nhân hóa được cảm nhận là 3.46 so với 2.65, tự hiệu quả học tập 3.35 so với 2.86, và phúc lợi học tập 3.33 so với 2.89, với một liên kết nối tiếp qua cá nhân hóa và tự hiệu quả là 0.089. Bởi câu trả lời không hề thay đổi, kết quả là một hiệu ứng dán nhãn chứ không phải bằng chứng về các hệ thống có năng lực hơn, và nó đặt văn bản hồ sơ bên cạnh độ trôi chảy và các nhãn nguồn như một thứ mà người học hiệu chuẩn quanh đó.
 
 Một đòn bẩy thứ ba vận hành trên chính cấu trúc tương tác: thay một khuyến nghị duy nhất bằng [[tuo-armada-multi-agent-debate-overreliance-2026|một cuộc tranh luận đa tác tử mà vị trí tổng hợp bị giữ lại (Tuo và cộng sự, 2026)]] đã cắt việc chuyển dịch có hại sang một vị trí AI không đúng từ 42–60.5% xuống 5.7–8.2% trong 186 người tham gia. Đòn bẩy này mang tính bảo vệ chứ không phải sửa chữa — những người tham gia bắt đầu với một phán đoán sai chỉ khôi phục được quyết định đúng trong 30.6% và 24.7% số lượt, dưới mức ngẫu nhiên cho một lựa chọn nhị phân.
 

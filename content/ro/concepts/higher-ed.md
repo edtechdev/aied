@@ -2,9 +2,9 @@
 connected_resources: [pressing-prompts, teacherserver]
 title: Învățământul superior
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:14:28-05:00"
 translation_of: "concepts/higher-ed"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 type: concept
@@ -49,6 +49,8 @@ Bryant (2026) susține că criza de [[trust|încredere]] a universității prece
 Un indice comparativ global măsoară decalajul dintre discurs și structură. [[chan-ai-institutionalization-index-global-universities-2026|Chan (2026)]] a codat site-urile oficiale ale tuturor celor 100 de universități clasate în Times Higher Education 2026 după un indice de instituționalizare a IA cu 20 de indicatori. Stratul simbolic este saturat, în timp ce stratul structural este subțire: 100% au o celulă de lucru pentru IA și un program de master în IA, dar doar 12% au o conducere executivă dedicată IA, 5% cer un curs introductiv de IA pentru studenții de licență și 0% publică o politică de accesibilitate a IA, deși 93% implementează servicii de IA pe campus.
 
 Instituționalizarea s-a dovedit, de asemenea, independentă de prestigiu (corelație de rang r ≈ 0.04), cu o variație regională semnificativă (ANOVA F = 5.86, p < .001; America de Nord M = 0.63 față de Europa 0.51, Asia 0.50) și cu o tipologie în șase modele în care doar un subgrup restrâns, format în mare parte din universități publice mari din SUA, ajunge la „instituționalizare profundă”. Autoarea semnalează că indicele este o măsură de primă generație, nevalidată, bazată exclusiv pe site-uri, aplicată elitei primelor 100 — o hartă comparativă, nu un tabel de scor.
+
+Îndrumarea de politică este descentralizată, nu curriculară. Revizuirea lui Aslam (2026) asupra a 22 de surse nu a găsit nicio interdicție cuprinzătoare în primele 100 de universități americane, iar 94% din îndrumările din primele 50 se adresau cadrelor didactice, astfel încât alfabetizarea în IA a studenților depinde de cursurile pe care le urmează ([[aslam-ai-literacy-frameworks-university-curricula-2026|Aslam, 2026]]).
 
 Care forme de utilizare a GenAI au fost legitimate de o instituție este, în sine, măsurabil. [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn și Rehm (2026)]] au sortat 102 studii empirice despre învățământul superior după modul în care munca epistemică este distribuită între student și sistem: aplicațiile de tip Assistant (42.16%) și Enabler (42.16%) au dominat, în timp ce Generator, Reimaginator și Synthesizer au însumat sub o cincime. Acest decalaj nu se datorează faptului că modelele nu pot face restul: formele marginale distribuie autoria în moduri pe care logica competenței individuale a universității nu le recunoaște încă. În viziunea lor, constrângerea determinantă pentru GenAI în învățământul superior este legitimitatea instituțională, nu capacitatea tehnică, ceea ce așază întrebarea exact în același teritoriu al politicilor și al reproiectării evaluării ca [[academic-integrity|integritatea]] și reforma [[assessment|evaluării]].
 

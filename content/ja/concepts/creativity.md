@@ -1,7 +1,7 @@
 ---
 title: 創造性
 created: "2026-10-10T22:25:50-04:00"
-updated: "2026-11-29T15:58:54-05:00"
+updated: "2026-12-10T19:05:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
-source_updated: "2026-11-24T13:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_of: concepts/creativity
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -45,6 +45,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 ## 創造性と生成AI
 
 - **増幅：** AIは発散的思考のパートナーとして振る舞えます — 代替案をブレインストーミングし、反論を生成し、学習者が見落としがちな視点を提供します。役割特化型の[[agentic-ai|マルチエージェント]]構成は、観念的な多様性を回復させることができます。
+- **課題設定そのものを創造性の課題として。** チリ、メキシコ、ペルーの学生と教員 154 人のうち、作成された問題が必要な六つの手がかりの最大数に達したのは 4.0% から 10.1% にすぎず、LLM の評価者は二次の重み付きカッパ 0.30 超で人間と一致しました（[[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya et al.(2026)]]）。
+- **ワークフローが所有権を決めます。** 380 人の参加者による無作為化された作詞実験では、感情面と歌詞の決定を自分で保持した参加者が、より強い心理的所有感と表現上の真正性を報告し、歌について自分で書いた説明もより深いものでした（[[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]]）。
 - **モダリティは創造の段階に合致する。** 120人の美術・デザイン学生を対象とした2 × 2実験では、発散段階におけるテキストベースのAIが、発散的創造パフォーマンスにおいて画像生成AIを上回りました（平均差0.823、Holm調整済みp < 0.001）（[[wei-genai-configurations-creative-phases-2026|Wei & Li（2026）]]）。画像生成の収束における優位はHolm補正後には残らず（調整済みp = 0.052）、テキストから画像を含むどの順序も、最終的な創造パフォーマンスで代替案を上回りませんでした。段階レベルの利得は、優れた成果物には合算されませんでした。
 - **均質化のリスク：** 単一モデルの支援は学生間のアイデアの多様性を縮小させることがあり、同じモデルが収束的な出力を生み出します。これは[[writing-education|ライティング教育]]および[[design-education|デザイン教育]]における創造性への直接的な脅威です。
 - **均質化はAI支援そのものの性質ではなく、展開の性質である。** 247人の参加者による執筆実験では、単一モデル支援と2モデル支援のいずれもエッセイの質を高めました（対照群に対してΔ = 0.332 と 0.234）が、参加者間のアイデアの多様性をベースラインに回復させたのは2モデル条件だけでした（[[multi-agent-llm-social-learning|Kumar et al.（2026）]]）。問題となっている収束的な出力は、全員が使う*1つ*のモデルによって生み出されるものであり、設計上の梃子はAIの有無ではなく、アシスタントの数と互いの差異なのです。
@@ -77,6 +79,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 **教員は文脈によって創造性を異なる形で読むかもしれません。** 二か国の研究で、[[zhang-teachers-judge-creativity-genai-2026|Zhangら(2026)]]は中国と米国の高等教育の教員654名に、生成AIが支援した学生の成果物の創造性を判断するよう求めました。新規性、解決、美学、感情は共有された評価の中核を形成しましたが、サンプル間で手がかりの重み付けは異なりました。中国の教員は多様性と転移可能性に、米国の教員はインスピレーションと感情により重い重みを与えたのです。著者らはこの違いを、明確な文化的効果というより文脈に結びついたものとして読みます。実践上の要点は、成果物の創造性を判断することは、学生に創造性を帰属させることと同じではないということであり、成果物がAIとともに作られたとき、この二つは乖離します。
 
+報告される創造的行動は、誰も成果物を評価しないまま上昇しえます。AI ツールを段階的な計画の手順に組み込んだ[[ochoa-guevara-didactic-orchestration-creative-thinking-2026|551 人の学生を対象とする 6 週間の研究]]では、自己報告の創造的思考が 5 点尺度で 3.45 から 3.69 へと三つの次元すべてで動き、アイデアの生成で最も大きく変化しました。インタビューと授業観察も併せて収集されています。比較群も、学生が作ったものの独立した評定もないため、この設計が示せるのは、学生が自分はより創造的になったと信じたことであって、その仕事がより創造的だったことではありません。
+
 ## 領域を横断する創造性
 
 創造性は単一の一枚岩の能力ではありません — それは作文、視覚芸術、[[math-education|数学]]、コンピューティングにおいて異なる形で実現され、生成AIは各領域の創造的プロセスとそれぞれ異なる形で相互作用します。その差異を理解することは、各領域の核心的な創造的行為を保護し迂回しないAI支援学習を設計する上で重要です。
@@ -86,6 +90,7 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 - **数学 — 教員の創造性は内容と教育学的知識と共に動く。** 農村・資源の乏しい地区の現職教員8名を対象とした組み込み型事例研究では、Rhodesの4Pフレームワークに基づく10の対話的モジュールからなる生成AI誘導プログラムが、教員を数学的創造性（MC）、内容知識（CK）、教育学的内容知識（PCK）と、別個の領域ではなく相互に接続された推論の様態として関わらせました（[[bicer-genai-pd-math-creativity-2026|Bicer et al., 2026]]）。測定に関する議論が必要とする貢献は、MCは教員の数学的知識やアイデアを分かりやすくする方法についての知識から独立には発達しないという著者らの主張です — そして、生産的な苦闘を試みるに足るほど安全に感じさせたのは、AIの判断せず評価しない調子でした。
 - **創造的コンピューティング — 反復を守る摩擦。** 初心者の創造的コーダーは「見本の例」を理解し拡張することで学び、AIはそれを助ける足場とも、誘惑的な迂回路ともなりえます。FlowcodeはAIを搭載した創造的コンピューティング環境であり、コード構造の[[visualization|フローチャート]]を学習指向のチャットと意図的に設計された摩擦と組み合わせ、2件の研究を通じてAI利用をコードを理解し拡張する方向へ導き、それを[[vibe-coding|バイブコーディング]]で回避するのではなく向かわせることを示しました（[[flowcode-ai-creative-coding|Tseng et al., 2026]]）。ここでの生産的な困難は、学習者の生成ループを守る機能です。
 - **文学的創造 — 主題とテキストの間の単位。** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]]は、作品が主題ではなく*明示的な前提*によって組織されると論じ、149作品にまたがる1,455件の公理記録(472個の型付き関係で結ばれる)からなる中間レベルを構築します。その水準では、ある構成を改訂する書き手が組織化する約束を変えられ、読み手が再構成を正当化でき、批評家が2つの作品を比較できます。その自身の監査は、上記の測定に関する点を鋭くします。成果物が記録するのは単一の整理であり、1,455件の公理のうち1,448件は正確に一つの作品に写像され、そして提案された検証(35件の標本に関する5人の評定者)はまだ実行されていないため、この枠組みは創造的な学習についての証拠ではなく、研究のプログラムなのです。
+- **モデルの失敗を素材として仕組む。** 3 年次の[[arts-and-media-education|デジタルメディア芸術]]のワークショップは、「スイカはここにない」という一つの否定命題から画像を生成させ、テキストから画像へのきれいな翻訳ではなく、その不在と否定が生み出したグリッチのうちに創造的な関心を見いだすよう学生に求めました。文字通りの解釈が、洗練された成果物への障害ではなく批判の対象になるのです。これにより画像生成は、解釈を主題とするスタジオ演習になります。モデルが描けなかったもの、そして学生が残すことを選んだものは何か、という問いです（[[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]）。
 
 - **GenAIの設計ワークフローは、パフォーマンスが保たれる一方で創造性への自信を下げることがあります。** 36名の学生を対象とした建築設計の比較では、GenAIによる画像生成は、設計パフォーマンス、認知負荷、課題固有の創造的自己効力感において先行事例の検索と同等でしたが、*一般的な*創造的自己効力感は低下しました（DiD = −0.543, 95% CI [−1.068, −0.017]） — 課題の支援と自分自身の創造性への自信は、別々に動きうるのです（[[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al. (2026)]]）。
 

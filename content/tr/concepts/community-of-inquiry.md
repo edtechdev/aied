@@ -1,7 +1,7 @@
 ---
 title: "Sorgulama Topluluğu (CoI)"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:50:04-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,7 @@ CoI, [[online-teaching-and-learning|çevrim i̇çi öğretim]] alanında ortaya 
 
 21 çalışmalık bir kapsam derlemesi, kanıtı üç varlık boyunca eşit olmayan biçimde buldu: sosyal varlık 13 çalışmada, bilişsel varlık 10 çalışmada ve öğretimsel varlık yalnızca 5 çalışmada incelendi; her öğretimsel varlık çalışması onu başka bir varlıkla birlikte ele aldı. Bilişsel varlık keşif ve bütünleştirmede kümelendi, çözüm en az belirgindi; tartışma veya görev temelli tasarımlar bilişsel varlıkla, pedagojik ajanlar ve sosyal açıdan dışavurumcu tasarımlar sosyal varlıkla ilişkilendirildi ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo ve Park, 2026]]).
 
-Bu iddiaların altında artık ampirik ağ kanıtları yer almaktadır: 63 Çinli üniversite öğrencisinin (33’ü GPT-4o mini sohbet botuyla, 30’u botsuz) beş haftalık görev boyunca CollaboRead üzerinde ortak okumaları işaretlediği yarı-deneysel bir çalışmada. [[network-analysis|Epistemic network analysis]], desteklenen sınıfın sosyal varlığı bütünleştirme ve çözüme bağladığını, kontrol sınıfının ise sosyal varlığı tetikleyici olaya ve keşfe bağladığını gösterdi (X ekseni U = 25,00, p = 0,01, r = 1,00; Y ekseni U = 13,00, p = 1,00, r = 0,04); [[self-report-measures|Kendinden bildirilen]] bilişsel ve duygusal katılım desteklenen sınıfta daha yüksekti. Varlıklar daha sonra koşullar arasında değil, koşulun içinde ayrışır: yüksek başarılı gruplar 2319 işaretleme içinde 1407 geri bildirim isteğinde bulunurken (%60,7), düşük başarılı grup 2167 işaretleme içinde 737 istekte bulundu (%34,0) ve öz atıflı bir döngüde kalarak iskeleyi zayıf biçimde kullandı.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+Bu iddiaların altında artık ampirik ağ kanıtları yer almaktadır: 63 Çinli [[undergraduate-education|üniversite öğrencisinin]] (33’ü GPT-4o mini sohbet botuyla, 30’u botsuz) beş haftalık görev boyunca CollaboRead üzerinde ortak okumaları işaretlediği yarı-deneysel bir çalışmada. [[network-analysis|Epistemic network analysis]], desteklenen sınıfın sosyal varlığı bütünleştirme ve çözüme bağladığını, kontrol sınıfının ise sosyal varlığı tetikleyici olaya ve keşfe bağladığını gösterdi (X ekseni U = 25,00, p = 0,01, r = 1,00; Y ekseni U = 13,00, p = 1,00, r = 0,04); [[self-report-measures|Kendinden bildirilen]] bilişsel ve duygusal katılım desteklenen sınıfta daha yüksekti. Varlıklar daha sonra koşullar arasında değil, koşulun içinde ayrışır: yüksek başarılı gruplar 2319 işaretleme içinde 1407 geri bildirim isteğinde bulunurken (%60,7), düşük başarılı grup 2167 işaretleme içinde 737 istekte bulundu (%34,0) ve öz atıflı bir döngüde kalarak iskeleyi zayıf biçimde kullandı.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Bir araç, diyalojik bir ortak ya da spekülatif bir "dördüncü varlık" olmaktan ziyade, üretken YZ en iyi bir **epistemik koşul** olarak anlaşılır: görünür çıktıların ve görünmez eğitim verisi, algoritmik ve platform mantıklarının ikisini aracılığıyla varlıkların nasıl yerine getirildiğini, yorumlandığını, kanıtlandığını ve yönetildiğini yeniden yapılandıran yaygın bir etki.
 

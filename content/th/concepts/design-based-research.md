@@ -7,7 +7,7 @@ methods: [design-based-research, research-methods-aied]
 connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
 connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-01T19:02:16-05:00"
+updated: "2026-12-10T23:34:20-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -44,7 +44,7 @@ DBR ไม่ใช่การออกแบบครั้งเดียว 
 4. **การปรับปรุง** — วิเคราะห์ข้อมูล ทบทวนการออกแบบ และวนซ้ำ (มักหลายรอบ)
 5. **ผลผลิตเชิงทฤษฎีและชิ้นงาน** — ผลิตทั้งสิ่งแทรกแซงที่ใช้งานได้และหลักการออกแบบที่ทั่วไปได้ หรือแบบจำลองที่ผ่านการยืนยัน
 
-ตัวอย่างมาตรฐานใน AIEd คือ[[ai-assisted-collaborative-learning-model-dbr|การศึกษารูปแบบการเรียนรู้แบบร่วมมือที่หนุนด้วยเอไอ (AACL)]] ซึ่งดำเนินวงจร DBR สี่ระยะ — การวิเคราะห์ความต้องการ การออกแบบรูปแบบ การนำไปใช้ในห้องเรียนแปดสัปดาห์กับนักศึกษาระดับปริญญาตรีชาวอินโดนีเซีย และการปรับปรุงรูปแบบ — โดยวนซ้ำบนวงจรการเรียนรู้สี่ขั้น (การระบุปัญหา → การสืบสอบแบบ[[collaborative-learning|ร่วมมือ]]ที่หนุนด้วยเอไอ → [[problem-solving|การแก้ปัญหา]]แบบร่วมมือ → การสะท้อนคิดและการนำเสนอ)
+ตัวอย่างมาตรฐานใน AIEd คือ[[ai-assisted-collaborative-learning-model-dbr|การศึกษารูปแบบการเรียนรู้แบบร่วมมือที่หนุนด้วยเอไอ (AACL)]] ซึ่งดำเนินวงจร DBR สี่ระยะ — การวิเคราะห์ความต้องการ การออกแบบรูปแบบ การนำไปใช้ในห้องเรียนแปดสัปดาห์กับนักศึกษา[[undergraduate-education|ระดับปริญญาตรี]]ชาวอินโดนีเซีย และการปรับปรุงรูปแบบ — โดยวนซ้ำบนวงจรการเรียนรู้สี่ขั้น (การระบุปัญหา → การสืบสอบแบบ[[collaborative-learning|ร่วมมือ]]ที่หนุนด้วยเอไอ → [[problem-solving|การแก้ปัญหา]]แบบร่วมมือ → การสะท้อนคิดและการนำเสนอ)
 
 ## DBR ปรากฏในงานวิจัยอย่างไร
 

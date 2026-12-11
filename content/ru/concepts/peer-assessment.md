@@ -9,7 +9,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 
-updated: "2026-11-29T14:00:44-05:00"
+updated: "2026-12-10T22:55:14-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -83,7 +83,7 @@ updated: "2026-11-29T14:00:44-05:00"
 
 ## GenAI как скаффолдинг внутри взаимной обратной связи и группового оценивания
 
-Наиболее строгий тест того, насколько важен дизайн, — многосайтовый кластерно-рандомизированный эксперимент. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] рандомизировал 48 секций в 4 университетах — 1 176 студентов первого года бакалавриата по [[biology-education|биологии]], [[chemistry-education|химии]] и [[physics-education|физике]] — на четыре условия для научной аргументации: только взаимная обратная связь, прямая обратная связь GenAI, рефлексивная обратная связь GenAI (самооценка, затем критика ИИ) и гибрид «самооценка → взаимная обратная связь → критика GenAI». Прямая GenAI превзошла взаимную обратную связь по непосредственному качеству аргументации, но показала более слабый [[transfer-of-learning|перенос]]; рефлексивный и гибридный проекты дали более сильное восприятие обратной связи и саморегулируемое обучение; гибрид показал наиболее ясное преимущество в концептуальном обучении; оба превзошли прямую GenAI по отложенному переносу без ИИ. Ценность GenAI, заключают авторы, зависит меньше от доступа, чем от того, сохраняет ли среда автономию и владение студента во время доработки.
+Наиболее строгий тест того, насколько важен дизайн, — многосайтовый кластерно-рандомизированный эксперимент. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] рандомизировал 48 секций в 4 университетах — 1 176 студентов первого года [[undergraduate-education|бакалавриата]] по [[biology-education|биологии]], [[chemistry-education|химии]] и [[physics-education|физике]] — на четыре условия для научной аргументации: только взаимная обратная связь, прямая обратная связь GenAI, рефлексивная обратная связь GenAI (самооценка, затем критика ИИ) и гибрид «самооценка → взаимная обратная связь → критика GenAI». Прямая GenAI превзошла взаимную обратную связь по непосредственному качеству аргументации, но показала более слабый [[transfer-of-learning|перенос]]; рефлексивный и гибридный проекты дали более сильное восприятие обратной связи и саморегулируемое обучение; гибрид показал наиболее ясное преимущество в концептуальном обучении; оба превзошли прямую GenAI по отложенному переносу без ИИ. Ценность GenAI, заключают авторы, зависит меньше от доступа, чем от того, сохраняет ли среда автономию и владение студента во время доработки.
 
 Упорядочивание обратной связи ИИ до обсуждения однокурсниками, а не после него, также повысило результаты: по сравнению с одной взаимной обратной связью 122 китайских студента EFL, получившие интегрированную обратную связь ИИ плюс взаимную, сообщали о более высокой аффективной, поведенческой и когнитивной вовлечённости (частная η² = 0,29, 0,28, 0,32) и превзошли по всем четырём измерениям письма IELTS, наиболее сильно по достижению задачи (d = 1,41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

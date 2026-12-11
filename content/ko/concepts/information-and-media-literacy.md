@@ -10,9 +10,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T21:00:00-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed]
+connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 ---
 
@@ -67,6 +67,8 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 미디어 리터러시의 창립 질문은 목적을 가진 제작자를 가정했습니다. 딥페이크, 목소리 복제, 자동화 봇은 그 가정을 세 가지로 깨뜨립니다. 산물에 인간 저자가 없을 수 있고, 청중이 합성일 수 있으며, 의도가 누군가의 설득이 아니라 참여 최적화일 수 있습니다.
 
+네 번째 단절은 더 조용합니다. 프레임 안의 사람은 아무도 선택한 사람이 아닐 수 있습니다. 한 대학원 미디어 세미나에서 성별을 제거한 프롬프트가 일반적인 강의 요청에는 여전히 정장을 입은 백인 남성 교수를 돌려주었고, 미디어 연구를 하는 학자를 요청하자 아시아 남성이 나왔습니다. 주제를 명시하면 더 나빠졌습니다. "페미니즘에 관하여"를 더하자 학자는 사라지고 이미지는 구호 포스터가 되었습니다. 따라서 미디어 리터러시에는 출처만큼이나 재현의 대상이 있습니다. 표시 없는 프롬프트는 훈련 분포에서 채워지고, 말소는 거부가 아니라 그럴듯한 그림으로 도착하기 때문입니다. 이는 그러한 기본값을 읽는 일을 [[ai-literacy|AI 리터러시]] 안에 놓습니다([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **개인화된 논증이 현재의 설득 위협 모형입니다.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]]는 미국 성인 900명을 인간 또는 GPT-4와의 10분 온라인 토론에 무작위 배정했고, 여섯 개의 평범한 인구통계 항목을 제공하거나 제공하지 않았습니다. 개인화되지 않은 GPT-4는 인간 상대와 통계적으로 구별되지 않았지만, 개인화된 GPT-4는 토론 후 동의 오즈를 81.2% 높였고 64.4%의 경우 더 설득력이 있었습니다. 참가자들은 토론 네 번 중 약 세 번에서 AI 상대를 식별했지만, 상대가 AI라고 믿을 때 오히려 더 많이 이동했습니다. 따라서 출처 탐지는 면역으로 작동하지 않았습니다. 조작은 문장에서 보이지 않았습니다. 문체 측정은 조건 간 차이가 작아, 우위가 어떻게 쓰였는지가 아니라 어떤 논증이 선택되었는지에 있음을 위치시킵니다.
 
 교육과정 증거는 학교가 따라잡지 못했음을 시사합니다. 전문가 면담은 [[teacher-education|교사 훈련]]을 학생 저항이 아니라 결정적 제약으로 기술하고, 평가를 도구 훈련이 아니라 윤리적이고 참여적인 실천으로 다루는 [[critical-pedagogy|비판적 교수법]] 틀을 주장합니다. 공영 미디어를 위한 위탁 보고서는 40개 이상의 프레임워크를 검토하고 전문가 35명을 면담했음에도, 14–19세 대상 제공이 비판적 평가에서 기능적 AI 기술로 기울어져 있음을 발견했습니다([[ai-literacies-young-adults-2025|AI 리터러시 보고서, 2025]]).
@@ -93,7 +95,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 교육과정 설계자는 제작을 강좌 안에 남길 수 있습니다. 여기서 검토된 연구들에서 비판을 구체적으로 만든 것은 미디어 제작이었고, AI로 생성하는 것은 학생이 도구가 대신 내린 선택을 검토할 때만 그것을 뒷받침합니다.
 
-구성개념을 태도가 아니라 수행으로 채점하면 취약점이 시야에 들어옵니다. 태국 학부생 28명을 대상으로 한 8주 Code Craft 시범에서, 디지털 리터러시는 3점 [[rubrics|루브릭]]에서 1.51에서 2.82로 올랐지만, 정보 관리 평균은 1.92, 정보 생성은 2.05로, 의사소통 및 타인과의 협업 2.36에 못 미쳤습니다([[koraneekij-codecraft-computational-thinking-2026|Koraneekij and Khlaisang, 2026]]). 가장 낮은 점수는 구성개념의 생산 쪽에 놓였습니다. 검색과 평가에서 멈추는 강좌는 결코 도달하지 못하는 곳입니다.
+구성개념을 태도가 아니라 수행으로 채점하면 취약점이 시야에 들어옵니다. 태국 [[undergraduate-education|학부생]] 28명을 대상으로 한 8주 Code Craft 시범에서, 디지털 리터러시는 3점 [[rubrics|루브릭]]에서 1.51에서 2.82로 올랐지만, 정보 관리 평균은 1.92, 정보 생성은 2.05로, 의사소통 및 타인과의 협업 2.36에 못 미쳤습니다([[koraneekij-codecraft-computational-thinking-2026|Koraneekij and Khlaisang, 2026]]). 가장 낮은 점수는 구성개념의 생산 쪽에 놓였습니다. 검색과 평가에서 멈추는 강좌는 결코 도달하지 못하는 곳입니다.
 
 프로그램 책임자는 사서나 미디어 전문가를 워크플로 안에 둘 수 있습니다. 이 문헌에서 가장 강한 교수 결과는 인간 상담이 나중에 제공되는 것이 아니라 설계에 내장된 데서 나옵니다.
 
@@ -101,7 +103,7 @@ connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif
 
 ## 증거의 한계
 
-이곳의 대부분 연구는 소규모이거나 [[self-report-measures|자기보고]]이거나 둘 다입니다. 한 설문의 학생 236명, 한 개입의 아동 36명, 스스로를 평정한 사서 412명입니다. 계량서지적 가시성은 실천이 아니며, 계량서지 저자들도 그렇게 명시합니다. 말뭉치의 어떤 연구도 정보·미디어 리터러시 결합 교육과정을 평가하지 않았고, 실천 문헌이 권고하는 탐지기와 팩트체킹 도구는 이 출처들에서 대체로 측정되지 않았습니다. AI 기반 검증이 성과를 향상시킨다는 주장은 누군가 통제 집단과 비교해 시험할 때까지 설계 가설로 다루어야 합니다.
+이곳의 대부분 연구는 소규모이거나 [[self-report-measures|자기보고]]이거나 둘 다입니다. 한 설문의 학생 236명, 한 개입의 아동 36명, 스스로를 평정한 사서 412명입니다. 계량서지적 가시성은 실천이 아니며, 계량서지 저자들도 그렇게 명시합니다. 말뭉치의 어떤 연구도 정보·미디어 리터러시 결합 교육과정을 평가하지 않았고, 실천 문헌이 권고하는 탐지기와 팩트체킹 도구는 이 출처들에서 대체로 측정되지 않았습니다. AI 기반 검증이 성과를 향상시킨다는 주장은 누군가 통제 집단과 비교해 시험할 때까지 설계 가설로 다루어야 합니다. 인접한 권력과 저항의 갈래는 [[critical-ai-literacy|비판적 AI 리터러시]]에서 전개됩니다.
 
 ## 흔한 오해
 

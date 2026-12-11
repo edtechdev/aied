@@ -1,7 +1,7 @@
 ---
 title: "心理学教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:54:58-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -11,7 +11,7 @@ level: [higher ed, graduate]
 confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
@@ -48,7 +48,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## なぜ心理学が文献を支配するのか
 
-この量を説明する条件は3つある。心理学科は参加者プールを運営しているため、数百人の学部生を募集して調査に回答させるコストはほぼゼロである。教育・学習の学術研究がこの分野で確立しており、医学や法学が主にアクレディテーション(認定)経由で扱う科目レベルの仕事を、教員が発表する経路がある。そしてこの分野が研究する構成概念——動機づけ、自己効力感、フィードバック、[[critical-thinking|批判的思考]]——は、AI文献が測定したい構成概念と同じであり、心理学は測定尺度を開発し妥当性を検証する自然な場となっている。
+この量を説明する条件は3つある。心理学科は参加者プールを運営しているため、数百人の[[undergraduate-education|学部生]]を募集して調査に回答させるコストはほぼゼロである。教育・学習の学術研究がこの分野で確立しており、医学や法学が主にアクレディテーション(認定)経由で扱う科目レベルの仕事を、教員が発表する経路がある。そしてこの分野が研究する構成概念——動機づけ、自己効力感、フィードバック、[[critical-thinking|批判的思考]]——は、AI文献が測定したい構成概念と同じであり、心理学は測定尺度を開発し妥当性を検証する自然な場となっている。
 
 その結果生まれるのは、この分野が主題ではなく舞台設定となっている文献である。5大学の学部生991人(うち300人が心理学専攻)を対象とした調査は、学生一般がAIをどう使うかを教えてくれるが、心理学の学位が、ツールの使用を禁止する統計科目を必修とすべきかどうかは教えてくれない。どちらの問いも問う価値があるが、2つ目の問いこそがこの区別の意味するところである。
 
@@ -69,6 +69,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt、Maurya、Brown]]はGPT-4oをカウンセラー訓練生の模擬クライアントとして用いた。9件の面接記録と4人のフォーカスグループは薄い証拠だが、パターンは具体的である:[[simulation|シミュレーター]]は遂行不安を下げ、自信を育てた一方で、クライアントはあまりに容易に同意し、情動的な機微を欠き、文化的に中立なままだった——カウンセリング訓練が練習するために存在する抵抗やアイデンティティの力学を、まさに取り除いてしまったのである。
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]]は286人の心理学学生と心理療法訓練生を6つの領域にわたってモデル化し、すべての領域で3〜4の潜在クラスを見出した。平均的な訓練生は存在しない:懐疑、学習不安、雇用不安、リスク懸念が別々のプロファイルを形成し、そのプロファイルはツールがフィードバック補助か治療推奨かによって異なる。
+
+二つ目の模擬患者研究は、不安から評価へと移る。[[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-SuárezとGonzález-Martín（2026年）]]は、21名の最終学年の学生にLLMの患者と面接させ、コロンビア尺度を評定させた。自信は上昇したが、38.1%が患者を高リスクのカテゴリより下に置き、文字起こしの符号化は誤りを、決して尋ねられなかった質問と、後に撤回された開示とに分けた。
 
 ## 心理学の学生が知り、信じ、行っていること
 

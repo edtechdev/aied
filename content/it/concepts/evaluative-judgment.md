@@ -1,7 +1,7 @@
 ---
 title: Giudizio valutativo
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [academic-integrity, critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -80,7 +80,7 @@ Un ulteriore livello riguarda la *fonte* di un giudizio, non solo il suo contenu
 La letteratura [[collaborative-learning|collaborativa]] e valutativa della knowledge base fornisce evidenza convergente che il giudizio valutativo sia *apprendibile*, *surrogabile* e *progettabile* — e che l'IA tagli in entrambi i versi.
 
 - **L'addestramento basato sul confronto lo costruisce in modo misurabile.** In uno studio di 14 settimane con 28 [[teacher-role|docenti]] in formazione, gli [[ai-internal-feedback-evaluative-judgments|esempi modello forti, medi e deboli generati dall'IA]] hanno ancorato il confronto iterativo delle bozze degli studenti con punti di riferimento; il focus della valutazione si è espanso dalle caratteristiche linguistiche superficiali al contenuto, all'organizzazione e alla coerenza — ma il ragionamento è rimasto sottile, con la giustificazione basata sugli esempi raddoppiata mentre il ragionamento comparativo più sofisticato restava raro. Il giudizio può essere impalcato fino all'esistenza; non compare su richiesta, e la qualità dei punti di riferimento conta.
-- **La progettazione del feedback decide se l'agentività sopravvive.** Un esperimento sul campo multisito, randomizzato a grappolo, con 1.176 studenti del primo anno su 48 sezioni [[genai-feedback-design-multisite-experiment|ha confrontato quattro condizioni di feedback]] per l'argomentazione scientifica: soli pari, IA generativa diretta, IA generativa riflessiva (autovalutarsi poi criticare), e ibrida (autovalutazione + pari + IA generativa). La **condizione ibrida ha prodotto il maggior guadagno di qualità argomentativa**; il feedback diretto dell'IA generativa rischiava l'assunzione passiva — gli studenti esternalizzando il giudizio valutativo al sistema — mentre le progettazioni riflessiva e ibrida preservavano l'[[agency|agentività epistemica]] costringendo lo studente a valutare prima il proprio lavoro. Il ritrovamento centrale degli autori è che il valore educativo dell'IA generativa dipende meno dall'accesso all'IA che dal fatto che l'ambiente di feedback preservi agentività, giudizio e titolarità durante la revisione.
+- **La progettazione del feedback decide se l'agentività sopravvive.** Un esperimento sul campo multisito, randomizzato a grappolo, con 1.176 [[undergraduate-education|studenti universitari]] del primo anno su 48 sezioni [[genai-feedback-design-multisite-experiment|ha confrontato quattro condizioni di feedback]] per l'argomentazione scientifica: soli pari, IA generativa diretta, IA generativa riflessiva (autovalutarsi poi criticare), e ibrida (autovalutazione + pari + IA generativa). La **condizione ibrida ha prodotto il maggior guadagno di qualità argomentativa**; il feedback diretto dell'IA generativa rischiava l'assunzione passiva — gli studenti esternalizzando il giudizio valutativo al sistema — mentre le progettazioni riflessiva e ibrida preservavano l'[[agency|agentività epistemica]] costringendo lo studente a valutare prima il proprio lavoro. Il ritrovamento centrale degli autori è che il valore educativo dell'IA generativa dipende meno dall'accesso all'IA che dal fatto che l'ambiente di feedback preservi agentività, giudizio e titolarità durante la revisione.
 
 - **Uno strumento di feedback può impalcare il giudizio mentre i docenti ne conservano la parte relazionale.** Con 21 docenti dell'istruzione superiore che usavano PolyFeed, il modello ha fatto emergere le componenti omesse (20 su 21 avevano saltato "Meeting Learning Objective") e 12 hanno riscritto il testo di ChatGPT, concentrandosi nella dimensione della relazione studente–docente ([[learner-centered-feedback-ai|Aldino et al. (2026)]]).
 
@@ -99,6 +99,8 @@ La letteratura [[collaborative-learning|collaborativa]] e valutativa della knowl
 - **I criteri dei docenti possono essere esternalizzati revisionando l'output dell'IA.** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang et al. (2026)]] hanno inferito regole di validazione riutilizzabili dalle modifiche di 16 docenti al feedback di programmazione generato da LLM e hanno alzato l'allineamento con il loro intento pedagogico dal 57% al 91%, rendendo i criteri taciti ispezionabili anziché lasciandoli non dichiarati.
 
 - **Il ciclo, non la lista di controllo.** Il giudizio valutativo dell'IA opera in modo ricorsivo: valutare rispetto a criteri professionali, accettare, rivedere o rifiutare e rilanciare il prompt, poi verificare e giustificare, tornando alla valutazione finché l'artefatto non è idoneo ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng e Tang (2026)]]).
+
+- **Il coordinamento documentato non è evidenza di giudizio.** Wood (2026) ha fatto completare a 15 studenti di master in Education un portfolio a tappe con supporto umano e dell'IA, poi ha analizzato 15 copertine finali insieme a cinque interviste di richiamo stimolato e due portfolio contrastanti esaminati da vicino ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). Quattordici copertine su quindici riportavano decisioni di accettare, adattare o rifiutare e dodici descrivevano una fiducia condizionale nell'IA, eppure i due portfolio contrastanti mostravano che uno studente che aveva ragionato su un suggerimento e uno che l'aveva incollato potevano scrivere resoconti comparabili. Il costrutto prodotto dall'analisi — Learning Orchestration — è il coordinamento intenzionale, da parte di chi apprende, di quale lavoro intellettuale commissionare, a chi e su quali basi, attraverso giudizio cognitivo-metacognitivo, epistemico ed etico.
 
 ## Come l'uso improprio surroga il giudizio
 

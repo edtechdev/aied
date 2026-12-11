@@ -1,13 +1,14 @@
 ---
 title: Wahusika
 created: "2026-10-13T06:03:00-04:00"
+updated: "2026-12-10T22:25:00-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -50,11 +51,11 @@ connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-e
 - **Utawala wa wahusika wengi.** Utafiti wa [[governance|utawala wa AI]] na [[educational-policy-ai|sera ya AI katika elimu]] unasisitiza kulinganisha wahusika wa kitaifa, wa taasisi, na wa darasa — watunga sera huweka matarajio, wasimamizi hutekeleza, walimu hubadilisha, na wanafunzi hupata matokeo.
 - **Usawa katika hadhira.** [[equity-in-ai-education|usawa]] inachunguza jinsi faida na madhara ya AI vinavyosambaa katika wanafunzi na taasisi, ikiunganisha wahusika na [[bias-mitigation|usawa]] na upatikanaji.
 
-- **Tofauti za jukumu zinaweza kudaiwa kwa urahisi zaidi kuliko kuchunguzwa.** SWOT ya michango 167 kutoka kwa watu 152 wa elimu ya juu ilipata walimu, watafiti na wasimamizi wakikubaliana juu ya nguvu na vitisho vile vile, wakati ukusanyaji wa kutambuliwa kamwe uliacha majukumu hayakutambuliwi, hivyo somo halikuweza kupima mpango wake wa kulinganisha ([[beyond-hype-stakeholder-perceptions-genai-2026|Humble & Mozelius, 2026)]]).
+- **Tofauti za jukumu zinaweza kudaiwa kwa urahisi zaidi kuliko kuchunguzwa.** SWOT ya michango 167 kutoka kwa watu 152 wa elimu ya juu ilipata walimu, watafiti na wasimamizi wakikubaliana juu ya nguvu na vitisho vile vile, wakati ukusanyaji wa kutambuliwa kamwe uliacha majukumu hayakutambuliwi, hivyo somo halikuweza kupima mpango wake wa kulinganisha ([[beyond-hype-stakeholder-perceptions-genai-2026|Humble & Mozelius, 2026]]).
 
 ## Utambulisho katika hadhira
 
-Mnyororo wa kawaida katika wahusika hawa ni **utambulisho** — hisia ya ni nani na anakuwa nani kuhusiana na AI na kuhusiana na taaluma. Utambulisho umesambaa katika hadhira badala ya kuwa wa kikundi kimoja tu.
+Mnyororo wa kawaida katika wahusika hawa ni **utambulisho** — hisia ya ni nani na anakuwa nani kuhusiana na AI na kuhusiana na taaluma. Utambulisho umesambaa katika hadhira badala ya [[belonging|kumilikiwa]] na kikundi kimoja tu.
 
 - **Utambulisho wa mwanafunzi** — utambulisho wa taaluma, wa kitaaluma, wa ubunifu, na wa kitaaluma unaoendelea ya wanafunzi ([[learner-identity|utambulisho wa mwanafunzi]]). Ni tofauti na, lakini unaoungana na sababu, [[agency|wakala wa mwanafunzi]]: agency ni uwezo wa [[situated-learning|hali]] wa kutenda, wakati utambulisho ni hisia ya kudumu ya nafsi inayokusanywa kutoka matendo ya wakala na inayotishiwa na kupoteza umiliki wa kazi na shaka ya uwezo chini ya AI.
 - **Utambulisho wa mwalimu** — uelewa wa kitaaluma wa waelimishaji ([[teacher-role|kufundisha]]), ulioundwa upya na AI kama swali la kusudi na jukumu badala ya ujuzi peke yake (ona [[laidlaw-genai-identity-crisis-faculty-2026|GenAI kama mgogoro wa utambulisho]]).

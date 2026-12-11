@@ -14,7 +14,8 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-11T00:02:09-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -46,7 +47,7 @@ Elimu ya sheria inaandaa wanafunzi kwa taaluma yenye leseni yenye kanuni zake za
 
 Msingi wa ushahidi kwa sasa ni mwembamba na mzito wa sera. Nakala moja kubwa inaweka msingi wa ukurasa: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski na Hurley (2025)]] walipitia na kulinganisha sera za AI za taasisi katika shule za sheria za Marekani zilizothibitishwa na ABA na walipendekeza mfumo wa utawala. Mgawanyo huo wenyewe ni matokeo, na ukurasa unabainisha badala ya kusitiri.
 
-Ushahidi wa majaribio unaanza kufika: [[xie-genai-mystery-game-legal-education-2026|Xie na wenzake (2026)]] waligawa kwa nasibu wanafunzi 84 wa sheria wa shahada ya kwanza kwenye mchezo wa kuigiza wa siri ulioandaliwa na GenAI au kwenye hotuba ya mwalimu yule yule, na kikundi cha mchezo kilipata alama za juu sana kwenye jaribio la baada la maarifa na hoja (partial *η*² = 0.566).
+Ushahidi wa majaribio unaanza kufika: [[xie-genai-mystery-game-legal-education-2026|Xie na wenzake (2026)]] waligawa kwa nasibu wanafunzi 84 wa sheria wa [[undergraduate-education|shahada ya kwanza]] kwenye mchezo wa kuigiza wa siri ulioandaliwa na GenAI au kwenye hotuba ya mwalimu yule yule, na kikundi cha mchezo kilipata alama za juu sana kwenye jaribio la baada la maarifa na hoja (partial *η*² = 0.566).
 
 ## Jinsi AI inavyoonekana katika elimu ya sheria
 
@@ -56,6 +57,8 @@ Ushahidi wa majaribio unaanza kufika: [[xie-genai-mystery-game-legal-education-2
 - **Profaili mahususi za kazi, si ubao wa wanaoongoza.** Chini ya itifaki ya upofu, mifano iyo hiyo iliyokuwa imefikia viwango vya baa vya binadamu (alama za mkusanyiko 26–79 kati ya 100) ilishindwa mtihani wa noti, ambao unahitaji upangaji wa kisheria unaoelekezwa na lengo chini ya vikwazo rasmi vikali — na ilidanganywa na mitego ya kukusudiwa iliyojumuishwa ndani yake ([[llm-turing-test-italian-legal-exams-2026|Bertoli na wenzake (2026)]]).
 - **Magazeti, mahakama ya mazoezi na ushauri.** Kuchuja mawasilisho, kuandaa utetezi, na miundo ya [[student-support-and-success|msaada wa kitaaluma]] kwa kutumia mifano maalum iliyofunzwa kwenye mitihani ya zamani, majibu ya kielelezo na nyenzo za kozi.
 - **Tathmini na uadilifu.** Visa vya matatizo yanayojirudia: uandaji usio na ufichuzi, chanzo cha mamlaka isiyokuwepo, na mitihani ambayo haipimi uchanganuzi bila msaada.
+
+- **Wateja wa kuigwa ambao mwalimu mmoja anaweza kuwajenga.** Mafunzo ya mwaka wa kwanza ya sheria ya katiba yalibadilisha mahojiano ya wateja yaliyoendeshwa na waigizaji na wakala wa sauti ambao mwalimu wa sheria asiye na uzoefu wa programu alijenga kwa zana za uandishi wa AI kwa takriban dola 500; 18 kati ya 23 waliojibu walisema ilisaidia kutumia jaribio la uwiano, na nakala zilionyesha mgawanyo wa ukweli na sheria ukishikilia kwa kiasi tu ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 - **Mapitio ya wigo wa kazi 82, nyingi zisizo za majaribio.** [[lorteau-sarro-ai-legal-education-2025|Lorteau na Sarro (2025)]] wanapanga kazi 82 kutoka nchi 26; 74% zilionekana baada ya 2023 na 22 pekee zilikuwa za majaribio. Mifano isiyosaidiwa hupita tathmini za shule ya sheria lakini hupangwa chini ya wanafunzi, na utendaji huboreka kwa maelekezo ya kina na mamlaka iliyotolewa bila kuwa wa kuaminika. Matumizi ya vitendo ya mapitio ni nyenzo zilizozalishwa, uigaji, kufundisha uandishi na mafundisho ya ujuzi wa AI; hatari yake kuu ni utegemezi tulivu, huku [[assessment-validity|tathmini]] ikiwa mahali pa shinikizo.
 

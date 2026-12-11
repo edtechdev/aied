@@ -1,8 +1,8 @@
 ---
 title: AI の利用と開示の表明
 created: "2026-10-10T22:26:30-04:00"
-updated: "2026-11-24T02:05:00-05:00"
-source_updated: "2026-11-16T05:33:47-05:00"
+updated: "2026-12-10T19:35:34-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 type: concept
 foundations: [academic-integrity]
 technology: [generative-ai]
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -53,8 +53,11 @@ AI の利用表明は、学生に課題での生成AIの利用の有無と方法
 
 開示は、AI を支援した作業を*可視的*にし、したがって統治可能にする仕組みです——[[academic-integrity|学術的インテグリティ]]の対応物であり、学生と教員の間の[[trust|信頼]]の前提条件です。AI の利用について透明性がなければ、教育者は正当な支援と不正行為を区別し、[[feedback|フィードバック]]を調整し、格差を検出することができません。しかし研究は、開示が方針の問題だけでなく、**[[affective-computing|感情]]的・社会的なプロセス**でもあることを明らかにしています。
 
+言語教師教育からは別の軸が持ち込まれます。そこでの問いは、利用が申告されたかどうかではなく、生成された形が検討に付されたかどうかです。Tafazoli と Stockwell（2026）は、貢献が可視のままで改訂に開かれている公的な生成性（public generativity）と、生成された形が説明責任ある開示なしに、学習者の重みのある推論を静かに置き換えてしまう隠れた生成性（hidden generativity）とを区別しています（[[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli & Stockwell, 2026]]）。彼らがこれをプライバシーや許可から意図的に切り離しているのは、私的な下書きは発達的でありうるし、教室は出力が吟味されずに受け入れられるとき隠れた生成性を宿しうるからです。このように読むなら、申告とは説明責任そのものではなく、説明責任の証拠です。
+
 ## 研究が示すこと
 
+- **価値と過少申告は共存する。** La Trobe 大学の調査では、回答者 50 人のうち 64% が AI 利用の申告に価値を見いだし、55 人中 60% が申告が振り返りを促したと述べた一方で、50 人中 38% が過少申告を認めました（[[ai-declarations-education-scoping-2026|Bellamy, Ross & Harris, 2026]]）。
 - **開示はまれであり、不安に駆られている。** 複数の研究を通じて、ほとんどの学生は AI の利用を教員に開示しません。[[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al.（2026）]]は、経済学の学生のわずか約 34% だけが AI の利用を認め、開示はさらにまれで、「罰への不安」に駆られていることを発見しました。[[vetter-hidden-cost-disclosure-genai-2026|Vetter et al.（2026）]]は、学生の 66% が「決して」または「めったに」開示しないことを発見し、学問上の罰への恐怖が最大の理由でした。[[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves（2025）]]は、King's [[business-education|Business School]]における義務的な表明への **74% の非順守** を記録しました。
 - **曖昧で懲罰的な方針が隠蔽を招く。** AI 利用の方針が不明確だったり、運用されていなかったり、禁止だったりする場合、学生は関与するのではなく利用を隠します。「特定の状況での限定的利用」を認める方針が開示を最もよく予測します。「認められない」または「知らない」方針は隠蔽を予測します。明確で一貫した協働的な方針が繰り返し求められています。
 - **罰則だけでなく、義務そのもの。** 同じ意図を持つ 2 つの規則が、開示と隠蔽を分けます。[[mehreen-genai-policy-wording-2026|Mehreen et al.（2026）]]は、不誠実さを前面に出す枠組みが学生による利用の隠蔽と関連する一方、不正確な出力について学生に責任を負わせることが当事者意識と透明性に結びつくことを発見しました。
@@ -71,6 +74,8 @@ AI の利用表明は、学生に課題での生成AIの利用の有無と方法
 規模は記録されています：ある米国の公共政策修士プログラムへの 7,462 件の出願を通じて、署名入りの AI 不使用証明書は、2025 年の出願者の 56.1% が商用の検出器で主に AI が書いたと分類されたエッセイを 1 つ提出することを妨げませんでした。そしてフラグが立てられた各エッセイは、1.5 から 2.6 パーセントポイント低い合格確率と関連していました（[[ai-written-admissions-essays-penalized-2026|Isley, Gaebler and Goel（2026）]]）。
 
 [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed and Temimi（2026）]]のモデル化の仕事は、開示が機能する条件を、希望ではなく設計上の閾値として提示しています——開示された利用は、[[academic-integrity|正直さのコスト]]が、それが買う抑止力を下回る間だけ、隠された利用に勝ちます。その境界は検出の信頼性とともに上がるため、検出と開示の安全性は互いを強め合います——ただし、フラグを立てられる誤検知のリスクが、正直な回答と不正直な回答の両方に等しく降りかかる場合に限り、その場合正直さは比較的な保護を保ちます。彼らの設計上の含意は直接的です——申告された AI の利用を自白ではなく文脈として扱い、監視が最も強い現場でこそ正直さのコストを低く保ち、開示を自白ではなく[[evaluative-judgment|評価的判断]]の実演として読み取ることです。許可と開示は別々のレバーです——許可は許容される利用の形式的な境界を変え、開示は可視性を変えます——そして一方での成功は他方について何も語りません。
+
+順序は、二つのレバーという説明が落としている第三のレバーです。Khan らが複数の学期にわたって洗練させた学生向けガイドは、許可を最初に置きます。ステップ 1 は「教員に相談する」であり、生成AIは教員が明示的に承認した場合にのみ認められるため、後から行われる申告は、未承認の利用を告白するのではなく、承認された計画を記録するものになります。利用の前に尋ねることは、学生がまだ選択できるうちに正直さのコストを下げることであり、開示を隠蔽より価値あるものにする閾値の事前（ex ante）の形です。そしてそれは、学生が AI で作業し、次に方針を読み、それから開示するかどうかを決めるという順序を閉ざします（[[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]）。
 
 [[student-perspectives-ai-writing-grading-2026|AlGhamdi（2026）]]は、開示効果そのものへの示唆的な検証を提供しています。同じ科目が盲検の研究（AlGhamdi 2024）と透明な研究を実施し、透明なコホートだけが AI の役割を明示的に制限し、評価の権威を問いました。コホートと年が異なるため、著者はこの対比を因果的ではなく示唆的だと呼びますが、開示が免責事項ではなく教育的な問いかけとして機能した——フィードバックを当然のこととされる行為から振り返りの対象へと変えた——と論じ、その間、無関心や抵抗の兆候はありませんでした。
 
@@ -89,6 +94,7 @@ AI の利用表明は、学生に課題での生成AIの利用の有無と方法
 - **教員に、検出に頼らず信頼を築くことを訓練する。** 開示の後に告発があってはなりません。教員は信頼性の低い AI 検出器に依存する代わりに、信頼を築く対話を学ぶべきです。
 - **公平性のために設計する。** 専門分野、言語状況、学生の背景による開示の違いに注意を払い、すでに周縁化された学習者に不均衡な負担を課す仕組みは避けてください。
 - **開示は逆方向にも走ります。** このページのすべては開示を学生の義務として扱いますが、[[wu-lam-genai-writing-assessment-professors-2026|Wu and Lam (2026)]]が面接した執筆の教員たちはその鏡像を求めました。すなわち、ツールがいつどう使われて自分の仕事が評価されるのかを学生に伝え、その仕事をアップロードする前に同意を求めるべきだというのです。学生の利用を可読にするのと同じ透明性が、機関の評価実践を学生にとって可読にするものです。
+- 第二の鏡は原稿の水準にあり、そこでは開示する側が著者であり、規則を守らせる側が掲載誌です。2026 年の微生物学教育の論説の著者 3 人は、ChatGPT（GPT-5.5）を段階的な手順で促し、プラットフォームとバージョン、それが担った 3 つの役割——文献統合、草稿作成、言語の推敲——を明記し、すべての内容は著者らによって確認・検証・承認され、著者らが全責任を負うと述べる宣言を公表しました。役割の水準の細かさによって、読者は支援の範囲を判断できます。そして上限は掲載先に属します。著者がどこまで進めるかは掲載誌や出版社の方針次第であり、同じ原稿が一方の媒体では受け入れられ、他方ではそうでないことがあります（[[academic-integrity|学術的インテグリティ]]）（[[ling-human-authors-reflections-scholarly-writing-ai-2026|Ling et al., 2026]]）。
 
 ## つながり
 

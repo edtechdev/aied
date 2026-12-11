@@ -10,9 +10,9 @@ technology: [adaptive-learning, generative-ai, llm, personalized-learning, edtec
 ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:40:00-05:00"
 translation_of: "concepts/edtech-platform"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Sensus langka atas pilihan platform yang dilaporkan pendidik berasal dari tipolo
 - **Platform berpemilik** menciptakan hambatan bagi penelitian: peneliti yang ingin mereplikasi atau memperluas eksperimen [[adaptive-learning|pembelajaran adaptif]] sering kali terkurung pada sejumlah kecil platform tertutup.
 - **Platform terbuka** menurunkan hambatan ini. **OATutor** adalah sistem tutor adaptif sumber terbuka pertama yang dibangun di atas prinsip ITS — basis kode berlisensi MIT dengan pustaka konten aljabar Creative Commons, estimasi penguasaan [[knowledge-tracing|pelacakan pengetahuan]], dan pengujian A/B bawaan — yang memungkinkan peneliti melakukan fork, bereksperimen, dan menerbitkan sistem ujung-ke-ujung secara penuh.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **Transparansi terkonsentrasi di depan.** Dalam audit yang sama atas 48 kebijakan platform, pengumpulan data dan pembagian kepada pihak ketiga diungkapkan relatif baik sementara pengungkapan khusus AI dan akuntabilitasnya tertinggal, dan 16 dari 48 platform (33%) tidak membuat pengungkapan AI yang bermakna meskipun fitur AI-nya terlihat ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+
+- **Keterbukaan tampak sebagai adopsi, bukan hanya sebagai kemudahan penelitian.** Di antara 43 studi tentang AI di dalam sistem manajemen pembelajaran, Moodle menampung 44,4% implementasi, yang oleh para penulis diatribusikan pada REST API dan dukungan LTI-nya; Canvas dan Blackboard masuk terutama melalui API analitik perusahaan ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
 
 - **API LMS membatasi apa yang dapat dinilai platform terintegrasi game.** Sebuah pilot hipergamifikasi yang menghasilkan dunia yang dapat dimainkan dari konten Blackboard tidak dapat merender pertanyaan pilihan ganda atau pertanyaan terbuka, karena token berlingkup siswa tidak mengembalikan konten pertanyaan dan tidak ada endpoint untuk memposting jawaban saat runtime ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 

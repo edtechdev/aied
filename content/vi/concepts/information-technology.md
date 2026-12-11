@@ -9,9 +9,9 @@ discipline: [information technology, cs education]
 audience: [administrators, curriculum designers, instructional designers, instructors, learners, policymakers]
 level: [higher ed, adult learning]
 confidence: high
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-10T23:00:43-05:00"
 translation_of: "concepts/information-technology"
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Các ngành lân cận chồng lấn theo những cách khác nhau. [[stem-educa
 ## Đánh giá và phía người học trong việc dùng AI ở CNTT
 
 - **Câu hỏi của người học như tín hiệu chẩn đoán.** Lee, Atif và Kang phân loại 434 truy vấn thực tế của sinh viên từ 12 học phần CNTT vào ba vai trò giảng dạy theo [[constructivist|thuyết kiến tạo]] — người truyền đạt tri thức, người điều phối và người cùng học — đạt được gán nhãn đồng thuận với sự duyệt của [[human-in-the-loop-ai|con người trong vòng lặp]] (kappa của Fleiss 0.60 tăng lên 0.83) và mở rộng tập dữ liệu lên 582 câu hỏi cân bằng ([[lee-learner-question-types-ai-education-2026|Lee và cộng sự, 2026]]). Kết quả theo từng lớp không đồng đều: DeBERTa đạt độ chính xác 86.36% và độ xác thực 96.67% trên các câu hỏi sự kiện, độ xác thực của lớp người điều phối giảm xuống 78.79%, và một mô hình BERT được tinh chỉnh cho thấy độ phủ 92.00% nhưng chỉ đạt độ xác thực 74.19% trên các mục người cùng học. Lỗi đến từ sự tương đồng khái niệm giữa các vai trò, ý định mơ hồ của người học, và cách diễn đạt chuyên ngành bị đọc nhầm thành độ sâu nhận thức; các tác giả cảnh báo rằng việc mở rộng dữ liệu có thể đã đưa vào những lối tắt từ vựng, và mẫu 11 sinh viên chỉ thuộc ngành CNTT thì chưa thể khái quát cho các lĩnh vực khác.
-- **Mô hình tâm trí rộng nhưng nông.** Từ 64 bản đồ khái niệm dùng được rút ra từ 86 sinh viên đại học trong một học phần bắt buộc về đạo đức công nghệ, năm phạm trù mô hình tâm trí đã xuất hiện: dựa trên quy trình kỹ thuật, dựa trên công cụ giáo dục, chuyển tiếp, nhận biết hệ quả, và tích hợp ([[student-mental-models-genai|Ganguly và cộng sự, 2026]]). Mọi bản đồ đều thể hiện tri thức khai báo, 25 bản đồ thể hiện tri thức thủ tục, 17 thể hiện tri thức điều kiện, và chỉ 9 bản đồ tích hợp cả ba. Các cụm kỹ thuật và cụm quy định-xã hội nằm cách xa nhau, điều mà các tác giả đọc là [[ai-literacy|năng lực AI]] và nhận thức [[ethics|đạo đức]] đang phát triển tách rời; họ lập luận rằng các hướng dẫn lấy liêm chính làm trung tâm chỉ giải quyết một chiều của cách sinh viên khái niệm hóa công cụ.
+- **Mô hình tâm trí rộng nhưng nông.** Từ 64 bản đồ khái niệm dùng được rút ra từ 86 [[undergraduate-education|sinh viên đại học]] trong một học phần bắt buộc về đạo đức công nghệ, năm phạm trù mô hình tâm trí đã xuất hiện: dựa trên quy trình kỹ thuật, dựa trên công cụ giáo dục, chuyển tiếp, nhận biết hệ quả, và tích hợp ([[student-mental-models-genai|Ganguly và cộng sự, 2026]]). Mọi bản đồ đều thể hiện tri thức khai báo, 25 bản đồ thể hiện tri thức thủ tục, 17 thể hiện tri thức điều kiện, và chỉ 9 bản đồ tích hợp cả ba. Các cụm kỹ thuật và cụm quy định-xã hội nằm cách xa nhau, điều mà các tác giả đọc là [[ai-literacy|năng lực AI]] và nhận thức [[ethics|đạo đức]] đang phát triển tách rời; họ lập luận rằng các hướng dẫn lấy liêm chính làm trung tâm chỉ giải quyết một chiều của cách sinh viên khái niệm hóa công cụ.
 - **Biết quy tắc, nhưng không chắc về sự tuân thủ.** Một khảo sát trên 151 sinh viên đại học trong các chương trình Hệ thống Thông tin Kinh doanh và Chính phủ Điện tử cho thấy phần lớn sinh viên đang tích cực dùng GenAI nhưng hơn một nửa không chắc liệu cách dùng của mình có tuân thủ quy định của cơ sở hay không, với mối liên hệ chỉ từ yếu đến trung bình giữa nhận thức về [[regulation|quy định]] và hành vi thực tế, và phần lớn dựa vào các công cụ truy cập riêng chứ không phải của cơ sở ([[student-regulatory-awareness-genai|Bischof và cộng sự, 2026]]). Biết quy tắc không dự báo mạnh được điều sinh viên làm.
 
 ## Chính sách thể chế và khoảng trống quản trị

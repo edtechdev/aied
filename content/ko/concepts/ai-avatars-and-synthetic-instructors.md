@@ -1,7 +1,7 @@
 ---
 title: AI 아바타와 합성 교수자
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:05:15-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role, academic-integrity]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ AI 아바타는 모형이 구동하는 렌더링 또는 애니메이션된 인�
 
 ## 합성 인간이 맡을 수 있는 여섯 역할
 
-**화면 속 교수자.** 복제된 진행자가 녹화 영상을 전달합니다. 대규모 온라인 학부 강좌에서 [[personalized-ai-generated-videos-preference-2026|Tomlinson 외(2026)]]는 교수자로부터 복제한 HeyGen 아바타로 각 주제의 도메인 맞춤 변형 세 가지를 렌더링하고, 게시 전에 검토하고, LMS에 배포했습니다.
+**화면 속 교수자.** 복제된 진행자가 녹화 영상을 전달합니다. 대규모 온라인 [[undergraduate-education|학부]] 강좌에서 [[personalized-ai-generated-videos-preference-2026|Tomlinson 외(2026)]]는 교수자로부터 복제한 HeyGen 아바타로 각 주제의 도메인 맞춤 변형 세 가지를 렌더링하고, 게시 전에 검토하고, LMS에 배포했습니다.
 
 **튜터 또는 교수 에이전트.** [[elevate-genai-virtual-tutors|ELEVATE]]는 전적으로 로컬 하드웨어에서 도는 3D 아바타 튜터를 만들며, 페르소나, 목소리, 태도, 속도를 통제하는 교사 대면 층을 갖춥니다. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]]은 몰입형 매체에서 같은 역할을 서술합니다: 안내하고, 질문하고, 설명하는 에이전트.
 

@@ -1,7 +1,7 @@
 ---
 title: Metaforlar ve Analojiler
 created: "2026-11-08T12:44:33-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:50:04-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/metaphors-and-analogies
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -69,7 +69,7 @@ Bilgi tabanında artık insanların gerçekte kullandığı metaforlara açılan
 
 Kesişen bulgu, metaforun beklentinin tanılayıcısı olduğudur. Bir LLM’e kâhin diyen öğrenci yalnızca renkli bir sözcük kullanmıyor. Etiket, öğrencinin model yanlış olduğunda ne yapacağını ve doğrulama hakkında neye inanacağını öngörür. Ona arama motoru diyen bir öğretim üyesi yalnızca titizlikten yoksun değildir. Etiket, öğretim üyesinin öğrencilerden onunla ne yapmalarını isteyeceğini öngörür. Bu yüzden [[educational-development|eğitsel gelişim]] programları metafor açığa çıkarmayı politika veya değerlendirme yeniden tasarımından önce kullanabilir ve bu yüzden [[engineering-education|mühendislik eğitimi]] ile [[cs-education|BS eğitimi]] kurum çapında tek bir tanım yerine [[discipline-specific-aied|disipline özgü]] konuşmalara ihtiyaç duyar.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]], yardımcı metaforunu müfredata taşımıştır: 72 lisans öğrencisi ismi verilmiş bir asistan tutmuş, onun iş tanımını ve çalışma kapsamını yazmıştır. Bu çerçeveleme, öğrencilerin sorduğu soruyu değiştirmiştir; YZ kullanımına izin verilip verilmediğinden, bir görevin tanımladıkları işin sınırları içinde olup olmadığına. Her öğrencinin kapsam listesi açıklanmamış kopyala-yapıştır ve tamamlanmış ödevleri dışlamıştır; %81’i asistanı alıştırma soruları ve öz-düzeltme için tutmuştur.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]], yardımcı metaforunu müfredata taşımıştır: 72 [[undergraduate-education|lisans öğrencisi]] ismi verilmiş bir asistan tutmuş, onun iş tanımını ve çalışma kapsamını yazmıştır. Bu çerçeveleme, öğrencilerin sorduğu soruyu değiştirmiştir; YZ kullanımına izin verilip verilmediğinden, bir görevin tanımladıkları işin sınırları içinde olup olmadığına. Her öğrencinin kapsam listesi açıklanmamış kopyala-yapıştır ve tamamlanmış ödevleri dışlamıştır; %81’i asistanı alıştırma soruları ve öz-düzeltme için tutmuştur.
 
 [[philosophy-of-ai-in-education|Felsefi]] bir damar metaforu başka bir yöne iter: [[daoism-ai-education-philosophy-2026|Xie (2026)]] algoritma tarafından yönetilen öğrenene karşı bir ideal olarak “Zhenren”i önerir ve imgeyi teknik bir süreci açıklamak için değil, eğitimsel amaçlar hakkında tartışmak için bir yol olarak ele alır.
 

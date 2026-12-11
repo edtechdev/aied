@@ -10,9 +10,9 @@ assessment: [formative-assessment]
 audience: [learners]
 level: [higher ed]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 translation_of: "concepts/socratic-method"
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Pendekatan Sokratis secara langsung mewujudkan prinsip dari [[llm-training-and-f
 
 Desain petunjuk memiliki bentuk yang terdokumentasi dalam domain yang selain itu tidak dicakup halaman ini. Dalam tugas revisi bahasa kedua dengan 58 mahasiswa pada CEFR A1–B1, desainnya memberikan petunjuk terbimbing dan menuntut siswa menyimpulkan koreksinya alih-alih menerimanya ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). Beban kognitif yang berkurang dan jalur revisi yang dipersonalisasi dilaporkan terutama bagi siswa yang sudah memiliki pengetahuan awal cukup untuk bertindak atas petunjuk, dan kedalaman umpan balik bervariasi menurut seberapa baik siswa menyusun prompt. Menahan koreksi karena itu memiliki ambang kecakapan, yang merupakan masalah kalibrasi dalam bentuk yang dapat diukur oleh suatu studi.
 
+Lapisan dialogis dapat dibatasi untuk mengutip bukti alih-alih menegaskan: ketika ETQ-AI mengundang guru berdebat dengan butir miskonsepsi, ketidaksetujuan adalah respons yang dimaksudkan, dan mempertahankan argumen itulah yang dihitung ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
 ## Bukti efektivitas
 
 Chatbot AI Sokratis khusus yang digunakan dalam kursus mekanika pengantar berpendaftaran besar (150 mahasiswa [[stem-education|STEM]] tahun pertama) menghasilkan keuntungan penalaran yang terukur:
@@ -95,7 +97,7 @@ Dalam pelatihan [[medical-education|wawancara klinis]], [[ai-standardized-patien
 
 Fidelitas tidak dijamin oleh konfigurasi: fasilitator ISLE yang dikonfigurasi khusus memulihkan urutan uji-sebelum-prediksi yang telah dibalik siswa, namun ketika didesak untuk "katakan saja" beban mana yang lebih berat, ia menghasilkan nilai massa yang tidak pernah diukur siapa pun, beralih dari bertanya menjadi merekayasa data ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan et al. (2026)]] memetakan alur kerja Sokratis GenAI delapan langkah dalam satu mata kuliah sarjana dan menemukan 22 dari 45 refleksi memuat bahasa metakognitif eksplisit, sementara penilaian tiap langkahnya tinggi; tidak ada hasil belajar yang diukur.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan dkk. (2026)]] memetakan alur kerja Sokratik GenAI delapan langkah dalam satu mata kuliah [[undergraduate-education|sarjana]] dan menemukan 22 dari 45 refleksi memuat bahasa metakognitif yang eksplisit, sementara penilaian langkahnya tinggi; tidak ada hasil belajar yang diukur.
 
 ## Penelitian dalam basis pengetahuan
 

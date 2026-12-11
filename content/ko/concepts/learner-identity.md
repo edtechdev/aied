@@ -1,7 +1,7 @@
 ---
 title: 학습자 정체성
 created: "2026-08-27T08:10:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T20:56:26-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -40,6 +40,8 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 성적은 상징인 동시에 관계입니다. 학생들은 성적을 통해 자신을 보게 되므로, 성적표를 그대로 두는 개혁은 그 관계도 그대로 둡니다([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
+정체성은 누가 그 작업을 썼는지에 대한 어떤 질문도 없이 기관 쪽에서 위협받을 수 있습니다. 영국 대학 한 곳에서 진행된 인터뷰 15건 연구에서, 참가자들은 [[educational-policy-ai|모호한 AI 규정]]이 학위 자체를 평가절하한다고 서술했습니다. 높은 성적을 인증하는 종잇장은 그 소지자가 과연 그 작업을 했는지를 말해 주지 않습니다. 저자들은 이 상실을 절차상의 불만이 아니라 그 자격이 부여하려 했던 정체성의 상실로 읽습니다. 학위의 평가절하는 7번 코딩되었습니다. 이 위협은 저자성이 아니라 인정을 통과합니다. 학습자의 노력은 그대로인데 그것을 주장할 기관의 보증이 얇아지는 것으로, 위의 유능감 역설과는 다른 실패입니다([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 ## AI 교육에서 정체성이 중요한 이유
 
 정체성은 동기 부여적이고 발달적인 구성 개념으로, 관련된 능력과 믿음들과 구분되지만(연결되면서) 존재합니다. [[self-efficacy|자기효능감]], 즉 자기효능감이 *내가 이것을 할 수 있는가*를 다룬다면, 정체성은 *나는 누구이며, 누구로 되어 가는가*를 다룹니다. 그것은 참여, 인정, 저자성을 통해 — 한 분야 안에서 자신이 비치는 것을 보고 그 자기 시선이 검증되는 것을 통해 — 구축됩니다. AI는 정체성이 형성되는 조건을 재형성합니다. 그것이 *누가 작업을 하는지*, *자신의 기여로 무엇이 인정되는지*, 그리고 *학습자가 자신의 학습의 저자로 느껴지는지*를 바꾸기 때문입니다. 이것은 정체성을 주변의 "부드러운" 요인이 아니라 일차적 설계 관심사로 만듭니다.
@@ -53,6 +55,7 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 ## 지식 기반 연구 속의 정체성
 
 - **창조적 정체성:** **[[t2i-competence-paradox-2026|T2I 유능감 역설]]**은 사용의 용이성이 어떻게 미술·디자인 학생들의 기량 기반 정체성을 훼손할 수 있는지를 포착합니다.
+- **과학 정체성은 영역 특수적이며, 도구 자체가 인정자가 될 수 있습니다.** [[science-education|과학 교육]]에서 AI 챗봇에 관한 실증 연구 19편의 체계적 문헌고찰은 대부분의 설계가 학생들의 과학에 대한 흥미를 겨냥했음을 발견했습니다. 반면 이 분야의 정교화된 과학 정체성 모형은 학문적 인식적 정서, 과학적 실천에서의 유능감, 그리고 동료와 챗봇에 의해 "과학하는 사람"으로 인정받는 것을 추가합니다. 검토된 연구 가운데 챗봇이 학생들을 그런 방식으로 인정하도록 훈련된 사례는 없었지만, 인정은 도구를 내용의 원천에 그치지 않고 정체성 형성의 참여자로 만드는 구성 요소입니다([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **지각된 저자성은 실제 독창성과 분리될 수 있습니다.** AI로 웹사이트를 만드는 디자인 학생들은 자신의 저자성을 높게 평가했습니다(67/100, 만족도 6.4/7, 지각된 품질 6.1/7). 그러나 그 평가들은 측정 가능한 어떤 것도 추적하지 않았습니다. 그들의 디자인은 AI 없이보다 더 균질했고, 지각된 저자성은 측정된 독창성과 r ≤ +0.13에서만 상관했습니다([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **직업적 정체성:** 여러 연구가 AI의 **직업적 정체성** 영향을 다룹니다. 예를 들어 **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]**는 졸업생들이 AI가 통합된 미래에서 생존 가능한 직업적 정체성을 유지하기 위해 *적응 역량*([[ai-literacy|AI 리터러시]], [[distributed-cognition|분산 인지]], [[metacognition|메타인지]])이 필요하다고 주장합니다. 자신의 도구에 의해 정의되거나 — 혹은 그것들에 의해 배제되지 — 않기 위해서입니다. 생성형 AI에 대한 판단은 저자성뿐 아니라 시간적 맥락에 따라 갈릴 수 있습니다. 면담 참가자들은 AI 사용이 학습에는 부적절하지만 미래의 전문직 작업에서는 정당하거나 기대된다고 판단했습니다. "학생으로서 나는 배워야 하고, 전문가로서 나는 산출해야 한다"는 것입니다([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **포스트휴먼 및 하이브리드 정체성:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]**는 **포스트휴먼 학습자**를 이론화합니다. 이 학습자의 인지는 [[biology-education|생물학적]] 체계와 인공 체계에 걸쳐 진정으로 하이브리드하고 분산되어 있으며, 이는 인지적 AI 시대에 정체성 형성 자체의 재규정입니다.

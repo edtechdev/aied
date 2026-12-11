@@ -1,7 +1,7 @@
 ---
 title: Öz Bildirim Ölçütleri
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-10T23:51:22-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-engagement]
@@ -14,7 +14,7 @@ connected_faqs: [evaluating-ai-interventions-methods, does-ai-help-students-lear
 confidence: high
 methods: [quantitative-research, research-methods-aied, qualitative-research]
 translation_of: concepts/self-report-measures
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -97,6 +97,8 @@ Yetkin [[generative-ai|üretici YZ]] kullanımına ilişkin ölçütlerin 2026 y
 
 İki aşamalı bir sistematik derleme, bu ayrışmaya sonuçlar düzeyinde bir oran koyar: 47 rapordan çıkan 51 aynı yapı çiftinin 30’u uyuşmuş, 11’i uyuşmamış ve 10’u karışıktır. Uyuşmazlık iki yönde de görülmüştür: beş karşılaştırma boş bir öz bildirim sonucunu olumlu bir performans sonucuyla eşleştirirken, iki karşılaştırma bunun tersini yapmıştır ([[same-construct-same-conclusion-self-report-vs-performance-2026|Fan ve ark. (2026)]]).
 
+İki madde tek başına boşluğu imal edebilir. Minnesota'daki eğitimciler üzerine bir ankette, %83,1'i üretken yapay zekanın erişilebilirliğe yarar sağladığı ifadesini onaylarken %31,9'u onu bu amaçla kullandığını bildirmiştir. İkinci madde tümünü seç biçimindeydi, dolayısıyla seçmeme "kullanmıyor" ile "seçeneği görmedi"yi birbirine karıştırır — eğitimcilere dair bir bulgu değil, madde ifadesinin bir yapıntısıdır. 288 öğretmenlik tam örneklemde nesnel ve öz bildirimli faktörler arasındaki korelasyonlar r = 0,07 ile 0,24 arasında değişmiş ve gizil profil analizi, kendini yüksek değerlendirip nesnel ölçekte daha düşük puan alan 43 öğretmene karşılık ters örüntü gösteren 59 öğretmen bulmuştur.
+
 Araç edebiyatının kendisi boşluğun ölçeğine dair kanıt olarak okunabilir. [[assessing-teachers-ai-literacy-measurement-tools-2026|Zainal, Mohd Matore ve Maat (2026)]], öğretmen YZ okuryazarlığına ilişkin 33 aracı değerlendirmiş ve 31’inin (%93,9) algılanan güvene ilişkin öz bildirim ölçekleri, yalnızca ikisinin (%6,1) bilgiyi nesnel olarak test ettiğini ve 2019–2025 arasında hiçbirinin performans temelli görev kullanmadığını bulmuştur. Onların sonucu, çevredeki kanıtların diğer yönlerden sürekli ulaştığı sonuçtur: öz bildirim puanları kapasiteden çok güveni gösterir, dolayısıyla gruplar veya programlar karşılaştırıldığında yetkinliğin yerini tutamazlar.
 
 Bir üniversite kütüphanesi iki akışı aynı önermelere karşı koydu ve onları ayrı yönlere işaret ederken buldu. Yıllık basılı ödünç verme 2017’de 406.120’den 2025’te 46.339’a, benzersiz ödünç alanlar 30.033’ten 7.278’e düştü, ancak düşüş üretken YZ döneminden önce başladı ve Ocak 2023 kırılma noktası ne düzey ne eğim değişimi gösterdi. Anket açıklayıcı ağırlığı yapılara verdi: derin okuma talebi basılı sürdürme niyetini H1 β = 0,908 ile yordadı, öngörülen ikame yolu ise sıfıra yakındı (H4 β = 0,038, *p* = 0,631) ve platform YZ özellikleri 2026’nın ilk yarısında işlemlerin %0,53’üydü. Yanıtlayanlar veri yönetişimi kuralları altında ödünç kayıtlarıyla ilişkilendirilemedi, bu yüzden ayrışma yalnızca nüfus düzeyinde okunabilir, kişi kişi değil ([[huang-genai-academic-information-resources-2026|Huang ve ark. (2026)]]).
@@ -135,11 +137,15 @@ Dört nitelik, bir iddiyi destekleyebilen bir anketi destekleyemeyenden ayırır
 - **Gruplar karşılaştırıldığında değişmezlik.** Popülasyonlar arasında farklı davranan bir ölçek karşılaştırmayı destekleyemez. [[same-ai-different-pathways|Çok gruplu SEM çalışması]], dolaylı etkileriyle birlikte ölçüm değişmezliği testini (yapısal, ölçetsel, skaler) bildirir ve [[genai-thoughtless-use-self-directed-learning-2026|İsviçre–Çin karşılaştırması]] yalnızca içsel değerin ölçetsel değişmezliğe, skaler değişmezliğe ulaştığını bulmuştur — gizlenmek yerine belirtilen bir sınırlılık ve ülke çapındaki farklılıkların ne anlama gelebileceğini kısıtlayan bir sınırlılık.
 - **Yetkinliğin yapı olduğu yerlerde bir performans alternatifi.** GLAT’ın 20 çoktan seçmeli maddesi tam olarak, öz bildirimin bir yetkinlik iddiasını taşıyamayacağı için vardır.
 
+- **Doğrulanmış bir ölçek yine de müdahaleyi göremeyen yanıtlayanlara ihtiyaç duyar.** Amaç için geliştirilmiş 26 maddelik bir derin düşünme ölçeği (α = ,899, KMO = ,848, dört boyut, 166 öğrenciyle pilotlanmış) öğrencilerin hangi sınıfta ajan olduğunu bildiği sınıflar arası bir denemenin tek sonucuydu; dolayısıyla 86,50'den 77,80'e karşılaştırması, farkında olan gruplar arasındaki bir öz bildirim farkıdır ([[wang-teaching-agents-deep-thinking-junior-secondary-2026|Wang ve ark., 2026]]).
+
 **Bu alandaki araçların çoğu güvenirlik bildirir ve neredeyse hiçbiri geçerlilik bildirmez.** [[kharbach-k12-ai-literacy-frameworks-scoping-review-2026|Kharbach ve ark. (2026)]], Su ve arkadaşlarının 36 YZ okuryazarlığı çalışmasına ilişkin derlemesini aktarır; bu derleme araçların %63,8’inin güvenirlik kanıtı, %20’sinden azının geçerlilik kanıtı bildirdiğini bulmuştur. Aynı derleme, 50 [[k-12]] çerçevesi arasında üretken YZ’ye özgü yalnızca bir aracın, 27 maddelik GAIAS’ın bulunduğunu da bulmuştur. Bir ölçeğin iç tutarlı olması, başlığında adlandırılan yapıyı ölçüp ölçmediği hakkında hiçbir şey söylemez.
 
 [[moreira-choez-explainable-ml-faculty-digital-competence-2026|Moreira-Choez ve ark. (2026)]], 315 üniversite öğretim üyesine 300 madde uygulamış, toplam ölçek için α = 0,997 bildirmiş ve hiç faktör analizi yürütmemiş; oysa Naive Bayes modeli 315 yanıtlayandan 314’nü (doğruluk 0,9968) düşük, orta ve yüksek yetkinlik bantlarına doğru sınıflandırmıştır. Maddeleri neredeyse aynı şekilde davranan bir araç, az miktarda bağımsız bilgi taşıdığı için avuç içi sayıda demografik ve kurumsal değişkenle neredeyse kusursuz biçimde öngörülebilir: yazarlar SHAP analizlerinde en büyük küresel katkıyı kurum bağlantısının sağladığını bulmuş ve üç bandı tanımlayan kesim noktaları korunmamıştır.
 
 YZ ile simüle edilmiş bir hasta üzerine iki kohortlu bir pilot çalışmada [[tischkau-ai-simulated-patient-formats-2026|Tischkau ve ark. (2026)]], karşılaşma öncesi maddeleri beklenti olarak, karşılaşma sonrası maddeleri deneyim olarak yönelmiştir; dolayısıyla fark puanları bir beklentiyi bir anıyla karşılaştırmıştır. Geçici BSLS-P'si uygulamalar arasında alt ölçek alfalarını −0,39 ile 0,87 arasında vermiş ve birlikte hareket etmeyen madde kümeleri yine de psikolojik güvenlik iddiası taşımıştır.
+
+Tutarlı ifade, şişmeyi ortadan kaldırmaz. Altmış dakikalık bir kütüphane atölyesi 43 birinci sınıf öğrencisini aynı beş puanlı maddelerle önce ve sonra anketlediğinde, ChatGPT'nin nasıl çalıştığını anladıklarına dair onay %38'den %85'e, istem güveni %51'den %79'a yükselmiştir. Modelin çıktıyı nasıl ürettiğine dair tek çoktan seçmeli madde ise %33'ten %44'e çıkmıştır. Bu kadar büyük bir güven kazancının bu kadar küçük bir bilgi kazancının yanında, tek bir oturumda ortaya çıkması, güven maddesini bir [[learning-gains|öğrenme kazancı]] değil oturuma verilen bir tepki olarak işaretler ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault ve ark., 2025]]).
 
 ## Örnekleme, yanıt ve yanıtlamama
 
@@ -152,6 +158,7 @@ Uygulama biçimi, araştırmanın henüz saymadığı ikinci bir tehdittir. [[vo
 - [[ai-pedagogical-orientation|Bir akademik personel çalışması]] davet edilen 572 kişiden 90 [[stem-education|STEM]] öğretim üyesi çeker — %16.
 - [[student-genai-use-views-writing|Bir sosyoloji anketi]] 844 davetli arasından 504 yanıtlayan elde etmiş ve yazarlar yanıt oranlarının soruya göre değiştiğini not eder.
 - [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|Bir Delphi çalışması]] ilk turunu 17 yanıtlayanla tamamlamıştır; bunu apaçık bir sınırlılık olarak belirtir.
+- Eşleşmemiş dalgalar, düşük yanıt oranından ayrı bir kusurdur. On haftalık bir lisans tasarım modülünde 47 öğrenci tutum anketini 1. haftada, 37 öğrenci 10. haftada yanıtlamış ve rapor ikisinde de kaç kişinin yanıtladığını hiç belirtmemiştir; dolayısıyla kohort düzeyinde bir değişim eşleştirilmiş bir örneklem olmadan betimlenmiştir. Hiçbir test, etki büyüklüğü ya da güven aralığı görünmez, yine de öz bildirimli görsel üretim kullanımındaki hareket — yeni kullanıcıların %74'ünden düzenli kullanıcıların %41'ine — ders tasarımına atfedilir (Huang ve ark., 2026). Bu, istatistiksel olmadan önce bir [[assessment-validity|değerlendirme geçerliliği]] sorunudur: kayıp ile değişim birbirine karışır ve eşleştirilmiş fark basılandan hesaplanamaz ([[huang-dual-phase-design-learning-generative-ai-2026|Huang ve ark., 2026]]).
 
 Öz seçim bunu derinleştirir. [[chatgpt-inoculation-training-verification-2026|Bir aşılama çalışması]] 782 katılımcı çekmiş ve öz bildirimli ChatGPT kullanıcılarından oluşan bir kolaylık örnekleminden 100 geçerli vaka tutmuştur; [[genai-assisted-problem-posing-physics-2026|bir fizik çalışması]] öğrencilerin ek kredi dersi görevine öz seçimle katılmasını sağlamıştır; bu, görüşleri makul bulunanlara doğru eğilebilir ve şüphecileri dışlamakla sonuçlanabilir.
 
@@ -178,6 +185,7 @@ Yapıcı yanıtlar tutarlıdır ve hiçbiri anketleri bırakmayı gerektirmez.
 - Tek kaynaklı tasarımlara dikkat edin. Öngördürücüler ve sonuçlar aynı anda aynı ankete dayanıyorsa, ilişkiler önerilen kuramla olduğu kadar ortak yöntem varyansıyla da tutarlıdır.
 - Doyumu bir tasarım sinyali olarak ele alın, bir öğrenme sonucu olarak değil. Yüksek doyum artı test edilmemiş öğrenme, YZ aracı değerlendirmesinde standart konfigürasyondur ve kanıtlar ikisinin ayrıştığını gösterir.
 - Çalışmalarını gösteren çalışmaları yeğleyin: belirtilen yanıt oranları, belirtilen sınırlılıklar ve sormaktan gelmeyen en az bir kanıt kaynağı.
+- **Hangi yönün gelişme sayıldığını denetleyin.** On haftalık bir YZ sosyo-bilimsel konular ünitesi, 1–7 yönelim ölçeğinin dört boyutunun tamamında düşmüştür (ekolojik dünya görüşü 5,53'ten 4,94'e) ve yazarlar düşüşü görüşme kanıtından bir gelişme olarak okumuştur; hedef alçakgönüllülük olduğunda daha düşük puan, öğrenmenin öngörülen sonucudur ([[chen-leung-ai-ssi-intellectual-humility-2026|Chen ve Leung, 2026]]).
 
 ## Yaygın yanlış anlamalar
 

@@ -1,7 +1,7 @@
 ---
 title: "ประวัติศาสตร์เอไอในการศึกษา (History of AI in Education)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-10T21:35:25-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
@@ -14,7 +14,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 connected_concepts: [ai-education, intelligent-tutoring, constructivist, agency, personalized-learning, generative-ai, learning-theories, adaptive-learning, ai-literacy, creativity, teacher-role, ethics]
 connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-centered-ai-aided-learning, cognitive-commons-ai-expertise-regeneration, programming-its, lak2026-hint-button-unproductive-use, socrates-students-instructors-llms-lbt-2025, rismanchian-ai-education-four-decades-aixed-2026, wu-fifty-years-ai-reach-computers-education-2026]
@@ -59,7 +59,7 @@ connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-cent
 
 **ความสามารถชนิดใหม่** ระบบ AIED ก่อนหน้าจำลองปริชานและส่งมอบการสอนที่มีโครงสร้าง (ประเพณีของ Anderson) LLM ดำเนินการสร้างแบบเปิด — ผลิตเรียงความ คำอธิบาย โค้ด และบทสนทนา — ซึ่งนำอำนาจกระทำและความคิดสร้างสรรค์ของผู้เรียนขึ้นมาเบื้องหน้า (ประเพณีของ Papert) ในแบบที่ ITS ก่อนหน้าทำไม่ได้ นี่คือเหตุที่ช่วงเวลาปัจจุบันจุดความตึงเครียดระหว่างการควบคุมกับอำนาจกระทำขึ้นอย่างคมชัด: เครื่องมือเดียวกันสามารถนำไปใช้เป็นติวเตอร์อัจฉริยะรุ่นถัดไป (ควบคุมผลลัพธ์) หรือเป็นผู้เขียนร่วมเชิงสร้างสรรค์และหุ้นส่วนการคิด (ขยายอำนาจกระทำ)
 
-**การกลับด้านของสมการการเข้าถึง** ในอดีต การติวเฉพาะบุคคลหายากและมีต้นทุนสูง GenAI ทำให้การสนับสนุนแบบหนึ่งต่อหนึ่งที่ปรับเหมาะแทบไม่มีค่าใช้จ่ายและเป็นสากล — ลดอุปสรรคด้านการเข้าถึงและต้นทุนที่กำหนด AIED ก่อนหน้าลงอย่างมาก แต่ก็แนะนำความเสี่ยงใหม่: [[bias-mitigation|อคติเชิงอัลกอริทึม]] [[hallucination-risk|ภาพลวง]] การเฝ้าระวัง การเก็บข้อมูล และการลดทักษะของนักการศึกษา
+**การกลับด้านของสมการการเข้าถึง** ในอดีต การติวเฉพาะบุคคลหายากและมีต้นทุนสูง GenAI ทำให้การสนับสนุนแบบหนึ่งต่อหนึ่งที่ปรับเหมาะแทบไม่มีค่าใช้จ่ายและเป็นสากล — ลดอุปสรรคด้านการเข้าถึงและต้นทุนที่กำหนด AIED ก่อนหน้าลงอย่างมาก แต่ก็แนะนำความเสี่ยงใหม่: [[bias-mitigation|อคติเชิงอัลกอริทึม]] [[hallucination-risk|ภาพลวง]] การเฝ้าระวัง การเก็บข้อมูล และ[[deskilling|การลดทักษะ]]ของนักการศึกษา
 
 **ความกังวลที่ฟื้นขึ้นเรื่องการรู้เท่าทันเอไอและการใช้ในทางที่ผิด** ยุคเอไอเชิงสร้างสรรค์ทำให้[[ai-literacy|การรู้เท่าทันเอไอ]]เร่งด่วนและวางกรอบการถกเถียงเรื่อง[[academic-integrity|ความซื่อตรงทางวิชาการ]]ใหม่ (การตรวจจับเทียบกับบทสนทนา) ขณะเดียวกันก็ฟื้นความกังวลที่มีมาช้านานเรื่องการทำให้เป็นอัตโนมัติ การทำให้เป็นมาตรฐาน และการพึ่งพาเชิงญาณวิทยา สิ่งเหล่านี้คือการแสดงออกสมัยใหม่ของความตึงเครียดดั้งเดิมของสาขา
 

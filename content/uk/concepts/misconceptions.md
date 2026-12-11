@@ -1,7 +1,7 @@
 ---
 title: Хибні уявлення про ШІ
 created: "2026-10-13T23:05:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-11T00:04:13-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -13,7 +13,7 @@ connected_faqs: [addressing-common-misconceptions-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -56,7 +56,7 @@ connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalizatio
 
 ## Що таке хибні уявлення про ШІ
 
-Хибне уявлення тут — не просте незнання того, як працює модель, а активна, часто самопідкріплювана віра, що продукує систематичні помилки в тому, як студенти взаємодіють зі ШІ. Вони прямо аналогічні предметним хибним уявленням, які вивчають у [[learning-sciences|науках про навчання]]: стійкі, правдоподібні та опірні виправленню, доки з ними не зіткнутися. Їх виправлення є основною метою освіти з [[ai-literacy|ШІ-грамотності]] та [[trust-calibration|калібрування довіри]].
+Хибне уявлення тут — не просте незнання того, як працює модель, а активна, часто самопідкріплювана віра, що продукує систематичні помилки в тому, як студенти взаємодіють зі ШІ. Вони прямо аналогічні предметним хибним уявленням, які вивчають у [[learning-sciences|науках про навчання]]: стійкі, правдоподібні та опірні виправленню, доки з ними не зіткнутися. Їх виправлення є основною метою освіти з [[ai-literacy|ШІ-грамотності]] та [[trust-calibration|калібрування довіри]]. У класах обчислювальних наук вони набувають конкретних форм: із 145 студентів CS 56,6% мали хибне переконання про те, чому завершення коду не спрацьовує, а 29 вважали, що інструмент витягує збережений код інших користувачів ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Поширені хибні уявлення в академічних контекстах
 
@@ -72,6 +72,8 @@ connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalizatio
 - **Ілюзія дружності й безпеки (діти)** — віра, що дружній на вигляд ШІ є внутрішньо безпечним і менш схильним шпигувати. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] опитали 71 дитину віком 10–16 років (*M*вік = 12.90) і провели шість фокус-груп (n = 36) навколо соціального робота [[open-source|з відкритим кодом]] Blossom, виявивши, що базові знання про ШІ надійно зростали з віком (*M* = 4.41 із 6; β = 0.17), тоді як ставлення до безпеки залишалися амбівалентними (важливість *M* = 2.51, поточна безпека *M* = 2.77 за шкалою 1–4), що відбилося у вірі 12–13-річної дитини, що «може, якщо вони добрі друзі, він не шпигує так сильно», — поряд із вірою, що знання ШІ можна стерти натисканням кнопки, що злом приводить до викрадення і що «вайфай випромінюється в мозок».
 
 Сіра зона доброчесності має структуру, а не лише два полюси. Інтерв’ю з 20 студентами разом з їхніми журналами чатів і документами курсів виявили п’ять окремих місць, де живе політика щодо ШІ, — від наміру викладача через формальну політику й власну політику студента до фактичної практики, — плюс 23 різні раціоналізації у шести класах ([[student-rationalization-ai-writing|Kim et al., 2026]]). Раціоналізації були ad hoc і post hoc, зібрані, щоб пояснити використання, яке вже сталося, а не щоб ним керувати. Сувора заборона не так запобігла використанню, як загострила моральний конфлікт у студентів, які хотіли дотримуватися правил, що переносить ціль корекції в місце політики, а не в формулювання правила.
+
+Студент може водночас і переоцінювати, і недооцінювати ту саму машину. У фокус-групах із десятьма австралійськими учнями віком 11–13 років [[mills-genai-misconceptions-middle-school-2026|Mills і Morrison]] зафіксували, що генеративний ШІ описували і як усезнавче сховище, і як вебпошук, що повертає найдовірливіше джерело. Ті самі учні також тримали протилежне переконання, що інструмент може бути лише настільки розумним, наскільки його користувач, і майже ніхто не назвав вигадування, коли питали прямо про межі. Наявні описи інвентарів хибних уявлень походять переважно з вищої освіти. Версія для середньої школи додає модель машини як пошуку, до якої попередження про галюцинації не має за що прикріпитися.
 
 ## Інституційні та публічні міфи про ШІ
 
@@ -98,6 +100,8 @@ connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalizatio
 ## Виправлення хибних уявлень
 
 Корекція — не разове розкриття, а безперервний процес [[ai-literacy|ШІ-грамотності]], що розвиває [[metacognition|метакогніцію]] і [[self-regulated-learning|саморегульоване навчання]]: допомагає студентам (і дорослим навколо них) моніторити свою опору, калібрувати, коли довіряти, а коли ставити під сумнів модель, і бачити ціну обходу власної [[cognitive-offloading|когнітивної роботи]]. Оскільки хибні уявлення опірні, їх найкраще адресувати прямим зіткненням з доказами — включно зі знахідкою, що студенти часто *не сприймають* шкоди для навчання від неправильного використання ШІ.
+
+Протиставлення — це не витіснення. Шістдесятихвилинний семінар, технічна частина якого пройшлася попереднім навчанням, дообученням і навчанням із підкріпленням, залишив переконання про пошук там, де його знайшов: 35% респондентів усе ще казали, що ChatGPT шукає в інтернеті, проти 36% до того, а 53% із 36 учасників під час сесії погодилися, що модель навчена на інтернет-матеріалі без людської участі. Дистрактором був саме той, який сегмент мав усунути, і це аргумент вимірювати конкретне переконання з обох боків навчання, а не виводити, що правильне пояснення дійшло ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **Текст спростування — основна техніка корекції.** Оскільки хибні уявлення активно тримаються й опірні, найпряміша заснована на доказах стратегія — це [[refutation-text|текст спростування]]: навчальний текст, що називає хибне уявлення, явно його спростовує й подає правильне уявлення. Це та сама родина технік, яку використовують для виправлення предметних хибних уявлень, досліджуваних у [[learning-theories|науках про навчання]], застосована тут до вірувань студентів про сам ШІ. Дослідження [[refutation-text|тексту спростування]] синтезує, як це розгортається в [[ai-education|освіті зі ШІ]], у три взаємодоповнювальні способи:
 

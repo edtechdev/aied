@@ -1,6 +1,7 @@
 ---
 title: Mfumo wa ICAP
 created: "2026-10-13T05:41:00-04:00"
+updated: "2026-12-10T21:54:03-05:00"
 type: concept
 connected_faqs: [designing-ai-into-learning]
 foundations: [learning-design]
@@ -8,7 +9,7 @@ pedagogy: [active-learning, cognitive-psychology, collaborative-learning, learni
 technology: [educational-nlp, learning-analytics]
 confidence: high
 translation_of: concepts/icap-framework
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -74,6 +75,8 @@ Ingawa ICAP inaelezea mpangilio, mabadiliko yenye athari kubwa zaidi kwa kujifun
 
 Sehemu ya "mapato makubwa zaidi" katika dai hilo ni hitimisho kutoka kwa mfumo badala ya ulinganisho ambao mapitio yalifanya. Mapitio ya masomo tisa nyuma yake (2015–2023) yanahesabu ni uingiliaji upi *ulijumuisha* kila hali (9 kupitisha, 5 kuendeshwa, 7 kuunda, 8 kuingiliana), hayaripoti ukubwa wa athari kwa hali, na yanabainisha kuwa hakuna somo lililojumuishwa lililotegemea hali moja, hivyo hakuna kitu ndani yake kinachotenga kuruka la Kuendeshwa→Ujenzi ([[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]). Mpangilio ni wa Chi; kile mapitio yanaongeza ni kwamba wataalamu huchanganya hali badala ya kuchagua moja.
 
+Utafiti wa wiki 24 wa watahiniwa 347 wa IELTS kwenye jukwaa la uandishi la GenAI uliweka kodi vipindi 2,077 vya maoni na marekebisho na kugundua kizingiti ambapo mpangilio unatabiri mteremko. Kupitisha kulikuwa hali ya kawaida kwa 48.68% na Kuingiliana nadra zaidi kwa 4.62%, lakini wasifu ulio na ujenzi uliozalishwa na mwanafunzi ulikua kwa pointi 0.107 za bendi kwa wiki dhidi ya 0.02 kwa rejeleo linalotawaliwa na kupitisha, wakati Kuingiliana Kwa Juu (0.152) na Kuendeshwa–Kuunda (0.131) hazikutofautishwa kitakwimu (Δ = 0.021, Holm-adjusted p = .85). Juu ya Kuunda hali iliacha kutabiri ukuaji: kilichotenganisha wasifu ni nani aliyetoa hoja mpya ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
+
 ### ICAP kama ishara ya ngazi za msaada zinazobadilika katika ITS
 
 Hali za ICAP zinaweza kutekelezwa kama *hali za lengo* ambazo [[intelligent-tutoring|mwalimu anayebadilika]] huchagua kati yao ili kutoa ngazi za msaada kwa mwingiliko wa kiakili kulingana na [[student-modeling|mfano wa mwanafunzi]] unaoendelea. Katika ITS ya mantiki, [[adaptive-scaffolding-cognitive-engagement-its|Dey Tithi et al.]] walichagua kwa njia ya kubadilika kati ya hali ya *Kuendeshwa* "Iliyoongozwa" ya mifano ya kazi iliyofanywa na hali ya *Kuunda* ya mfano wa "Makosa". Kulinganisha Bayesian Knowledge Tracing (BKT) dhidi ya Deep [[reinforcement-learning|Reinforcement Learning]] (DRL) na msingi usiobadilika juu ya wanafunzi 113, sera zote mbili zinazobadilika ziliboresha utendaji wa mtihani wa baadae — lakini kwa njia tofauti: BKT ilitoa mapato makubwa zaidi kwa wanafunzi wenye maarifa ya awali ya chini (wakisaidia kufikia kiwango sawa), wakati DRL ilizalisha alama za juu zaidi za mtihani wa baadae miongoni mwa wanafunzi wenye maarifa ya awali ya juu. Hii ni onyesho halisi kuwa *kubinafsisha* kwa ufanisi hali ya ICAP ya mwalimu mwenye akili kunategemea kuunda mfano wa maarifa ya sasa ya mwanafunzi — na kuwa hakuna hali moja wala mbinu moja ya kubadilika inayofaa kila mwanafunzi. Inaunganisha mpangilio wa ICAP moja kwa moja na ubuni wa [[adaptive-learning|kujifunza kufaa]] na [[knowledge-tracing|ufuatiliaji wa maarifa]].
@@ -85,6 +88,12 @@ Zaidi ya kuchagua hali za kazi, ICAP imejumuishwa moja kwa moja katika *mfano wa
 ### ICAP inaweka msingi wa tathmini ya mwingiliko wa tafakuri wa GenAI
 
 Msititi wa ICAP juu ya mwingiliko wa uzalishaji na wa kiwango cha mchakato umechukuliwa na miundo ya tathmini inayotathmini *jinsi* wanafunzi wanavyojifunza na AI ya kizalishaji. [[assessing-student-drive-framework-2025|Mfumo wa DRIVE]] unalinganisha wazi kanuni yake kuu — mwingiliko wa kina wa tafakuri na pato la GenAI — na aina ya mwingiliko wa uzalishaji ambayo ICAP inatambua kuwa unaelekea kujifunza kwa kina, na unaitumia kutofautisha matumizi ya uso na kazi upya ya bidii na ya tafakuri ya maudhui yaliyozalishwa na AI. Hii inaweka ICAP kama msingi wa kinadharia kwa kubuni na kupima mwingiliko yenye maana ya kujifunza ya [[generative-ai|GenAI]] badala ya kufuatilia matumizi tu.
+
+### ICAP kama menyu iliyopangwa ya chaguzi za ufundishaji
+
+ICAP pia inaweza kupanga *ufundishaji* badala ya shughuli ya kujifunza. Katika jaribio la nasibu la muhula mzima katika kozi ya uandishi wa programu ya mwaka wa kwanza, njia nne za kufundisha uandishi wa ilani wa GenAI unaolenga kujifunza zilijengwa katika viwango vinavyopanda vya ICAP: ukumbusho wa sentensi mbili wa kupitisha, usomaji wa hali za kupitisha wenye [[worked-examples|mifano iliyofanywa]], uteuzi wa kuendeshwa wa kila sehemu ya ilani kutoka chaguzi tatu, na ujenzi wa kuchagua-kisha-kuandika wenye maoni ya kiotomatiki. Wanafunzi 1,024 waliogawiwa kati yao walionyesha faida za papo za ubora wa ilani zilizopanda kwa upanamo na kiwango kilichobuniwa, kutoka pointi 8 baada ya ukumbusho hadi 39, 45, na 51. Mpangilio ule ule ulidumu katika mtihani wa mwisho wa muhula wiki sita baadaye (pointi 6, 15, 17, na 24) ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]). Masharti 3 na 4 hayakutofautiana, hivyo hatua ya ujenzi ilinunua uimara badala ya faida kubwa zaidi ya papo.
+
+Waandishi ni waangalifu kuhusu hitimisho, na uangalifu ndiyo sehemu yenye manufaa. Masharti pia yalitofautiana kwa muda, kutoka wastani wa dakika 0.89 hadi 36.92, na kwa kiasi gani cha mfumo wa vipengele sita wanafunzi waliona; kudhibiti muda wa kazi kuliacha tofauti bila kubadilika kwa kiasi kikubwa na muda haukutabiri faida zilizochelewa, lakini hakuna ukaguzi wa moja kwa moja wa udanganyifu uliokusanywa. Masharti manne kwa hivyo yanapaswa kusomwa kama chaguzi kamili za ufundishaji kwa gharama za kweli — chaguo ambalo mwalimu anakabiliana nalo kweli — badala ya kama viwango vinne vilivyotengwa vya kigezo kimoja cha kisaikolojia. Hilo ni dai jembamba zaidi kuliko dhana ya mpangilio ya ICAP na lenye matumizi zaidi.
 
 ## Athari kwa ubuni na utafiti
 

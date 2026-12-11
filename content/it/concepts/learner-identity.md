@@ -1,7 +1,7 @@
 ---
 title: "Identità dello studente"
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ L'identità dello studente riguarda chi uno studente comprende di essere, e chi 
 
 I voti sono una relazione oltre che un simbolo: gli studenti finiscono per vedersi attraverso di essi, quindi una riforma che lascia intatto il libretto lascia intatta anche quella relazione ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
+L'identità può essere minacciata dal lato dell'istituzione senza alcuna domanda su chi abbia scritto il lavoro. In uno studio con quindici interviste in un'università britannica, i partecipanti hanno descritto [[educational-policy-ai|regole sull'IA vaghe]] come una svalutazione del titolo stesso: un foglio di carta che certifica un voto alto non dice nulla sul fatto che il titolare abbia svolto il lavoro. Gli autori leggono la perdita come l'identità che il titolo doveva conferire anziché come un reclamo procedurale. La svalutazione del titolo è stata codificata 7 volte. Questa minaccia passa attraverso il riconoscimento anziché la paternità: lo sforzo di chi apprende resta intatto mentre la garanzia istituzionale di rivendicarlo si assottiglia, il che è un fallimento diverso dal paradosso della competenza qui sopra ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 ## Perché l'identità conta per l'IA nell'educazione
 
 L'identità è un costrutto motivazionale e sviluppoale distinto da (ma collegato a) abilità e credenze correlate. Laddove l'[[self-efficacy|autoefficacia]] riguarda *so farlo?*, l'identità riguarda *chi sono — e chi sto diventando?* Si costruisce attraverso partecipazione, riconoscimento e paternità — vedendosi riflessi in un dominio e vedendo confermata quella visione di sé. L'IA rimodella le condizioni in cui l'identità si forma perché cambia *chi compie il lavoro*, *che cosa conta come contributo proprio* e *se uno studente si sente riconosciuto come autore del proprio apprendimento*. Questo rende l'identità una preoccupazione di progetto di primo ordine anziché un fattore "morbido" periferico.
@@ -61,6 +63,7 @@ Una condizione di paternità distinta, non solo una minaccia alla paternità: qu
 ## L'identità nella ricerca della knowledge base
 
 - **Identità creativa:** **[[t2i-competence-paradox-2026|il paradosso della competenza T2I]]** coglie come la facilità d'uso possa minare l'identità basata sul saper fare degli studenti di arte e design.
+- **L'identità scientifica è specifica per dominio — e lo strumento stesso può essere un riconoscitore.** Una rassegna sistematica di 19 studi empirici sui chatbot IA nell'[[science-education|educazione scientifica]] ha rilevato che la maggior parte dei progetti puntava all'interesse degli studenti per la scienza, mentre il modello raffinato di identità scientifica del campo aggiunge l'affetto epistemico disciplinare, la competenza nelle pratiche scientifiche e il riconoscimento come «persona di scienza» da parte di pari e chatbot. Nessuno studio esaminato addestrava un chatbot a riconoscere gli studenti in quel modo, sebbene il riconoscimento sia la componente che rende lo strumento un partecipante alla formazione dell'identità anziché solo una fonte di contenuti ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **La paternità percepita può dissociarsi dall'originalità effettiva.** Studenti di design che costruivano siti web con l'IA hanno valutato la propria paternità come alta (67/100, soddisfazione 6,4/7, qualità percepita 6,1/7), eppure quelle valutazioni non corrispondevano a nulla di misurabile: i loro progetti erano più omogenei che senza l'IA, e la paternità percepita correlava con l'originalità misurata a r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Identità professionale:** molteplici studi trattano l'impatto dell'IA sull'**identità professionale** — per esempio, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** sostengono che i laureati hanno bisogno di *capacità adattive* ([[ai-literacy|alfabetizzazione in IA]], [[distributed-cognition|cognizione distribuita]], [[metacognition|metacognizione]]) proprio per poter sostenere un'identità professionale vitale in un futuro integrato con l'IA, anziché essere definiti — o esclusi — dai propri strumenti. I giudizi sulla GenAI possono dividersi anche per contesto temporale oltre che per paternità: gli intervistati giudicavano l'uso dell'IA inappropriato per l'apprendimento ma legittimo o atteso nel futuro lavoro professionale — "Come studente devo imparare, come professionista devo produrre" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Identità post-umana e ibrida:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teorizza lo **studente post-umano**, la cui cognizione è genuinamente ibrida e distribuita tra sistemi [[biology-education|biologici]] e artificiali — una riconcettualizzazione della stessa formazione dell'identità nell'era dell'IA cognitiva.

@@ -13,7 +13,7 @@ connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reduci
 confidence: high
 contributors: [editor]
 translation_of: concepts/reflection
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,9 +21,9 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [metacognition, self-regulated-learning, self-assessment, eportfolio, feedback, feedback-literacy, critical-thinking, experiential-learning, authentic-assessment, formative-assessment, cognitive-offloading, academic-integrity, student-engagement, motivation, teacher-role, writing-education, generative-ai]
-connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026]
+connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-reflection-model-genai-2026, reflection-level-classification-hungarian-essays-2026, reflection-agent-fidelity-career-2026, reflective-triangle-model-teacher-ai-2026, falhs-teacher-expertise-reflection-2025, ai-cognitive-partner-reflective-thought-2026, scheu-mobile-chatbot-journaling-motivation-2026, metacognitive-training-ai-socratic-scaffolding-preservice-2026, pause-ai-cognitive-offloading-self-reflection-2026, wang-reflective-ai-use-engagement-programming-2026, aaiwa-ai-authentic-assessment-metacognition-2026, pedlow-genai-selfassessment-2026, teachers-reflective-regulators-cognition-offloading, skill-sustaining-reliance-reflective-ai-engagement-2026, ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, liu-teaching-analytics-dashboard-2026, yusuf-service-learning-mapping-2026, nuzzo-ai-reflective-partner-tpack-2026, al-muhtadi-ai-reflective-visuals-assessments-2026]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T00:23:42-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -79,6 +79,8 @@ Autentyczność jest żywym problemem. [[5p-reflection-model-genai-2026|Kadel i 
 Inni lokują refleksję wewnątrz machinerii oceniania. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha i Hidayat (2026)]] czynią ustrukturyzowaną refleksję żywym wejściem, które rekalibruje następny cykl informacji zwrotnej, zamiast być dodanym po fakcie dodatkiem. [[pedlow-genai-selfassessment-2026|Pedlow i Maldon (2026)]] osadzają kierowaną refleksję w [[self-assessment|samoocenie]] przed semestrem i po nim jako drogę do [[academic-integrity|uczciwości akademickiej]] i etycznej pewności w korzystaniu z GenAI.
 
 Najbardziej użyteczna ostrożność pochodzi od [[ai-cognitive-partner-reflective-thought-2026|Dalsgaarda i Prilop (2026)]], których całoroczne badanie w ośmiu duńskich szkołach ponadpodstawowych (59 nauczycieli, 48 uczniów) wykazało cztery praktyki GenAI — wyjaśnianie, tworzenie, inspirację, ulepszanie — rozrastające się do jedenastu procesów, z których każdy może albo wspierać myślenie refleksyjne, albo je zastępować.
+
+Wygenerowany obraz może uczynić lukę widoczną, zamiast ją wypełniać. W [[al-muhtadi-ai-reflective-visuals-assessments-2026|badaniu eksploracyjnym dziesięciu studentów pierwszego roku]], którzy ilustrowali zadania refleksyjne wizualizacjami generowanymi przez SI, studenci wskazywali, że wartość leżała w cyklu promptowania, oceniania słabego lub niedokładnego obrazu i poprawiania, a nie w samym obrazku, a nieudana próba często wydobywała na jaw nieporozumienie. Badanie jest małe, obejmuje jeden kurs i opiera się na tym, co powiedzieli studenci, więc wspiera hipotezę projektową, a nie twierdzenie o uczeniu się: artefakt jest użyteczny, gdy poprawka jest zadaniem.
 
 ## Partner refleksyjny SI może zawodzić niewidocznie
 

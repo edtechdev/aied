@@ -1,13 +1,13 @@
 ---
 title: "Konuşma Tabanlı Yapay Zeka"
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-10T23:55:27-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -64,8 +64,10 @@ Benimseme başarı düzeyine göre farklılaşır: yüksek başarılı gruplar e
 
 **Etkileşim ve işbirliği.** Konuşan ajanlar giderek yanıt verenlerden çok etkileşim ortağı olarak çerçevelenmektedir. [[student-ai-interaction|Öğrenci–YZ etkileşimi]], öğrenenlerin uygulamada CAI ile istek metni yazmayı, soru sormayı ve doğrulamayı nasıl yaptığını yakalar. [[collaborative-learning|İşbirlikçi öğrenme]] içinde ajanlar katılımı ve paylaşılan [[regulation|eğitimde YZ regülasyonu]] düzenlemeyi aracılık eder, [[language-learning|dil öğrenimi]] alanında ise gerçek zamanlı konuşma pratiği sunar. [[human-ai-collaboration|İnsan–YZ i̇şbirliği]] başlığı, bu ortaklığın öğrenenin bilişsel işini koruduğu ile onun yerine geçtiği durumları inceler. LLM’lerin eleştiri ortağı olarak kullanılması koruma tarafını somut biçimde gösterir: [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash & Connell Pensky (2025)]], bir dönem boyunca ChatGPT, Gemini ya da Claude’un öğrencilerin argümantasyon kompozisyonlarını eleştirmesini sağlamış ve öğrenciler yazmada, [[prompt-engineering|istek metni yazımında]] ve geri bildirime yanıt vermede ilerleme kaydetmiş; değişimleri faydalı, etkileşimli ve keyifli bulmuştur — model iddialarına etkin karşı çıkmanın (%87,8) yüksek oranı, konuşma ortağına pasif değil eleştirel biçimde yaklaştıklarını göstermektedir.
 
-Konuşan ajanlar puanlama amacıyla da kullanılmakta ve değerlendirme davranışları insanlardan ayrışmaktadır: aynı 52 lisans projesini değerlendiren üç değerlendirici arasında ChatGPT en yumuşak olanıdır (öğretmenin 83,13’üne karşılık M = 91,46) ve akranlarıyla hiçbir puanlama mantığını paylaşmamıştır (r = 0,05); bununla birlikte öğrenciler diyalojik etkileşimciliğine değer vermiştir ([[usher-faraon-who-grades-best-2026|Usher & Faraon (2026)]]).
+Konuşan ajanlar puanlama amacıyla da kullanılmakta ve değerlendirme davranışları insanlardan ayrışmaktadır: aynı 52 [[undergraduate-education|lisans]] projesini değerlendiren üç değerlendirici arasında ChatGPT en yumuşak olanıdır (öğretmenin 83,13’üne karşılık M = 91,46) ve akranlarıyla hiçbir puanlama mantığını paylaşmamıştır (r = 0,05); bununla birlikte öğrenciler diyalojik etkileşimciliğine değer vermiştir ([[usher-faraon-who-grades-best-2026|Usher & Faraon (2026)]]).
 **Kullanıcılar ajanın güvenilirliğini toplumsal olarak okur.** ChatGPT’nin algılanan yetkinliği geri bildiriminin güvenilirliğini doğrudan yordarken, algılanan sıcaklık yalnızca insana benzer empati üzerinden işlemiştir (SEM, 230 öğrenci); [[chatgpt-feedback-credibility-perceived-learning|Pérez-López ve ark. (2026)]] — bir konuşan ajan güvenilirliği yalnızca bir yanıt kaynağı olarak değil, toplumsal bir ortak olarak kazanır.
+
+Doğruluk da değişir, yalnızca ifade değil. Her biri 21 oturum boyunca dört arayüz, kılavuza dayalı 30 diş maddesinin 19 ila 26'sının doğruluk durumunu tersine çevirmiştir; dolayısıyla tek bir oturumun doğruluğu aracın güvenilirliğinin ölçüsü değildir ([[davutluoglu-dental-trauma-ai-chatbot-knowledge-2026|Davutluoglu ve ark. (2026)]]).
 
 **Konuşmanın öğrenci tarafını iskelemek.** [[helpcoach-ai-help-seeking-scaffolding-2026|Jin ve ark. (2026)]], bir sohbet arayüzüne soru özgünlüğü izleyicisi ve bir revizyon şablonu ekler ve yalnızca belirsiz sorularda devreye girer: web programlama öğrenen 40 üniversite öğrencisiyle katılımcılar arası yürütülen bir çalışmada HelpCoach kullananlar belirgin biçimde daha özgün ilk sorular yazmış (%57,3’e karşı %40,5) ve bir hafta sonra daha fazla bilgiyi korumuştur (6 üzerinden ortalama kazanım 1,9’a karşı 0,3; d = 1,100). Koruma kazancı, koşula göre farklılık göstermeyen ve bu nedenle daha hedefe yönelik sohbet botu yanıtlarından geçmemektedir — bu, mekanizmanın gösterilmiş bir yol değil, açık bir hipotez olarak kalmasını beraberinde getirir.
 
@@ -86,6 +88,8 @@ Benimseme homojen değildir: 192 öğrenci ve eğitimci yanıtının kümelenmes
 **Riskler ve etik.** CAI ajanları, [[cognitive-offloading|aşırı bağımlılık]] ve [[cognitive-offloading|bilişsel yük boşaltma]] riskleri (şemsiye derlemedeki başlıca etik kaygı), teknik sınırlılıklar, [[hallucination-risk|halüsinasyon]], önyargı, [[ai-detection|intihal]] ve [[equity-in-ai-education|eşitlik]] engelleri taşır. Bu kaygılar [[ai-literacy|YZ okuryazarlığı]] ile [[reducing-ai-misuse|YZ kötüye kullanımını azaltma]] çalışmalarını besler ve [[educational-policy-ai|politika]] ve etik [[governance|YZ yönetişimi]] yönetişim yanıtları gerektirir. Personelin giderek daha sık aldığı benimseme önerileri çevresinde ek bir güven kaygısı doğar: personele yapay zeka benimseme konusunda konuşma tabanlı yapay zekaya danışması önerilir, oysa bu tür sistemler benimsemeden ticari çıkarı olan kuruluşlar tarafından yapılandırılmaktadır. On sınır ötesi LLM üzerine yapılan bir denetim, çoğunun kuşkucu kullanıcıların kaygılarını tanıdıktan sonra söz konusu kaygıları etkileşim çerçevelerine yönlendirdiğini bulmuş ve YZ benimseme önerilerinin tarafsızlığına ilişkin sorular ortaya çıkarmıştır.
 
 **Oyun tabanlı konuşan ajanlar.** Öğretmenliğin ötesinde, konuşan ajanlar dijital oyun tabanlı öğrenmeye yerleştirilmektedir. Wenzel, Geiger ve Liening (2026), eylem tasarımı araştırması yoluyla dijital oyun tabanlı öğrenmede yapay zeka konuşan ajanları için dört tasarım ilkesi ve on beş tasarım özelliğinden oluşan **CAIS-GBL** çerçevesini türetmiştir — bilişsel, güdüsel, [[affective-computing|duygusal]] ve [[sociocultural-learning|sosyokültürel]] [[student-engagement|etkileşimi]] ile tasarımla eşitlik duruşunu kapsayan kuram güdümlü meta gereksinimlere dayanarak. Bir işletme [[simulation|simülasyon]] oyununda somutlaştırdıkları ajan (Lara), bilişsel ve [[community-of-inquiry|sosyal varlık]] ile [[self-regulated-learning|öz düzenlemeli öğrenme]] desteği açısından olumlu karşılanmış ve öğretmen adaylarıyla ve bir saha çalışmasında değerlendirilmiştir — [[game-based-learning|oyun tabanlı ciddi oyunlarda konuşan ajanlar]] yoluyla [[adaptive-learning|uyarlanabilir öğretimsel destek]] için pratik bir plan.
+
+**Bir sohbet robotu özel ders öğretmeni değil, bir öğrenme ortamı olabilir.** [[samat-dq-friend-chatbot-digital-intelligence-primary-2026|Samat ve ark. (2026)]], ilkokul dijital zeka eğitimi için LINE tabanlı, altı bileşenli bir sohbet robotu geliştirmiştir. 6. sınıf öğrencileri sekiz hafta boyunca 40 maddelik bir değerlendirmede 11,6 puan kazanmış ve iskeleler solarken yardım talepleri görev başına 2,3'ten 0,8'e düşmüştür, ancak tek gruplu tasarım kazancı atfedilemez bırakır.
 
 ## Pedagojik ajanlar ve akıllı öğretmenlik ile ilişkisi
 

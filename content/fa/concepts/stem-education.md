@@ -1,9 +1,9 @@
 ---
 title: "آموزش STEM (STEM Education)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:02:19-05:00"
 translation_of: "concepts/stem-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 type: concept
@@ -15,7 +15,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [teacher-dev]
 connected_concepts: [learner-identity, business-education, cs-education, math-education, physics-education, computational-thinking, k-12, higher-ed, intelligent-tutoring, automated-assessment, formative-assessment, personalized-learning, llm, discipline-specific-aied, teacher-education, chemistry-education, biology-education]
-connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026]
+connected_articles: [ai-pedagogical-accompaniment-amico, lnenicka-secondary-students-genai-stem-2026, dai-chatbots-problem-posing-primary-2026, jiang-chatgpt-inquiry-steam-review-2026, niri-steam-ai-literacy-review-2026, bin-bakheet-adaptive-ai-stem-deep-learning-2026, chen-preservice-teachers-chatgpt-lpa-2026, zhang-ct-ai-training-test-2026, liu-tool-tutor-crutch-programming-2026, becker-chatgpt-typology-physics-2026, ai-powered-personalized-learning-elementary-fractions-2026, concept-catalyst-engineering-scaffolds, generative-ai-reduced-study-time-math, avraamidou-ai-colonization-science-education, ai-science-chemistry-education-systematic-review-2025, ai-information-extraction-undergraduate-thesis-2026, simulation-assisted-drone-learning-stem-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, ai-supported-instruction-stem-meta-analysis-2026, caee-digital-twins-stem-education-systematic-review-2026, structured-genai-training-physics-problem-solving-rct-2026, intelligent-tutoring-mathematics-education-review-2026, bewersdorff-ai-interest-cs-stem-2026, ai-secondary-stem-education-systematic-review-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -51,6 +51,8 @@ ai_assist:
 - **برآیندها به سود گروه داربست‌بندی‌شده بود.** گروه شبیه‌سازی در دانش STEM هم‌سو با برنامهٔ درسی (M = 3.00 در برابر 2.06؛ t(28) = 2.23، p = .034، d = 0.82) و در شایستگی‌های قرن بیست‌ویکم (d = 1.52) بیش از گروه دستی پیشرفت کرد ([[simulation-assisted-drone-learning-stem-2026|Yeung و همکاران (2026)]]).
 - **[[virtual-labs|دوقلوهای دیجیتال]] در STEM: نمونه‌های اولیه از یادگیری اندازه‌گیری‌شده جلو می‌زنند.** یک مرور PRISMA بر ۱۱ مطالعهٔ آموزش عالی یافت هر یک نمونهٔ اولیهٔ کارآمد و همگام‌شده با سخت‌افزار را نشان داده بود، اما تنها سه مورد (27.3%) افزایش معنادار آماری در یادگیری را گزارش کرده بودند، و پیچیدگی توسعه و کاهش تعامل اجتماعی موانع تکرارشونده بودند ([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-González و همکاران، 2026]]).
 - **برنامه‌ریزی با کمک AI در [[arts-and-media-education|آموزش هنر]] STEAM:** یک مطالعهٔ آزمایشی بر معلمان هنر STEAM کودکان ([[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo و Tahir 2025]]) یافت طرح‌درس‌های با کمک ChatGPT در کیفیت ارزشیابی‌شدهٔ متخصصان از طرح‌های تولیدشدهٔ معلمان پیشی گرفتند (میانهٔ 20.5 در برابر 17.6، p = .002، اثر بزرگ، شش داور استاد)، و معلمان از افزایش کارایی و تلفیق میان‌رشته‌ای گزارش دادند (61% نمرهٔ 4+). این نتیجه از راه روش تفویض معلم به‌دست آمد — سودمندترین شکلش آن بود که ChatGPT شکاف‌های محتوا را در درسی پر کند که خود معلم طرح کلی آن را کشیده بود — و همان نکتهٔ تکرارشونده را تقویت می‌کند که AI کار STEM/STEAM را وقتی بالا می‌برد که معلم تکلیف را ساختار دهد و خروجی را به‌طور انتقادی ارزشیابی کند، نه اینکه کل طرح را به مدل بسپارد.
+
+- **یک مرور 122مطالعه‌ای بر STEM متوسطه نشان می‌دهد حوزه کجا را می‌نگرد.** چت‌بات‌ها و عامل‌های گفت‌وگویی 39.3 درصد مطالعات را ساختند، کار تک‌رشته‌ای در ریاضیات و فیزیک با 28 مطالعه در هر یک خوشه بست، و زیست‌شناسی و زمین‌شناسی روی هم 7 مورد را تشکیل دادند ([[ai-secondary-stem-education-systematic-review-2026|Osorio-Alfaro و همکاران (2026)]]).
 
 ### اثربخشی آموزش با پشتیبانی AI در STEM، در حالت تجمیعی
 

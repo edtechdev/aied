@@ -1,14 +1,14 @@
 ---
 title: 디지털 격차
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:54:25-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 connected_resources: [public-ai-libraries]
 ---
@@ -86,12 +86,13 @@ AI는 기술이 지니는 형평성 함의에 새로운 층위를 더합니다. 
 - **가상 제공은 장비비를 자동으로 벗어나지 못합니다.** STEM 고등교육의 디지털 트윈 연구 11편에 대한 [[meta-analysis-systematic-review|체계적 문헌고찰]]은 네 연구에서 기능성 워크스테이션 노드 하나당 하드웨어 비용이 \$2000-\$15,000에 이르고, 다섯 연구에서 물리적 실체가 동시 사용 인원을 1~3명으로 제한했으며, 포함된 연구 중 투자 대비 수익 분석을 제시한 곳은 없었다고 밝혔습니다([[caee-digital-twins-stem-education-systematic-review-2026|Pelayo-Gonzalez et al. (2026)]]). 이 고찰은 그 진입 비용을 3만 달러에서 15만 달러가 넘는 물리적 특성 분석 장비와 [[benchmark|벤치마크로 견줍니다]].
 - **이 격차는 인터넷의 격차보다 얕을 수 있습니다.** 각국의 2025년 생성형 AI 사용을 전체 사용 수준이 비슷한 인터넷 연도와 맞춘 결과, 대응이 가능했던 16개국 중 13개국에서 교육 격차가 더 작았습니다(35개국 중)([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **접근 안에도 역량 계층이 있습니다.** 월 20달러의 구독료를 스스로 지불하는 강사들은 유료 기관 계정을 쓰는 동료들보다 더 많은 오류와 제한된 기능을 보고했습니다. 도구에 도달할 수 있는지가 아니라 도구가 무엇을 할 수 있는지에 있는 격차입니다([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+- 유료 등급은 더 나은 답을 사지만 다른 판정을 사지는 않으며, 강좌 채팅 서버는 그 차이를 공유할 수 있습니다. 한 철학 강좌의 객관식 문제 집합에서, 기간 내내 무료였던 ChatGPT-3.5는 C-에서 C+를 받은 반면 ChatGPT-4는 세 학기에 걸쳐 A-에서 A를 받았고, 가장 차이가 작은 학기에서도 16.25점 격차였습니다. 게시된 답안은 하나의 구독으로 등록자 모두에게 제공되므로, 유료 접근 격차는 한 집단이 제출할 수 있는 것보다 학생 개인이 혼자 만들어 낼 수 있는 것의 한계를 정합니다([[summative-assessment|총괄 평가]])([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]]는 제3수준을 미디어 레퍼토리 구조의 속성으로 재구성합니다: AI 격차는 생성형 AI가 교과서, 전문 출처, 검증을 위한 사회적 지원과 결합되는 학습 관련 미디어 레퍼토리를 구축할 기회의 불평등이며, 접근이나 역량만의 문제가 아닙니다.
 
 ## 관련 개념들과의 연결
 
-디지털 격차는 [[equity-in-ai-education|형평성]] 연구의 핵심 관심사로, 구조적 장벽에 대응하는 중심 메커니즘으로 자리한 [[ai-literacy|AI 리터러시]]와, 또 알고리즘 편향이 소수 집단에 불균형적으로 영향을 미치는 까닭에 [[ethics|윤리]] 및 [[bias-mitigation|편향 완화]]과 밀접하게 연결됩니다. 이는 접근과 역량 격차가 드러나는 장소인 [[ai-education|교육에서의 인공지능]] 및 [[higher-ed|고등 교육]]와 이어지고, AI로 형성된 학습에 누가 의미 있게 참여할 수 있는지를 규정하는 [[student-experience|학생 경험]]와도 관련됩니다.
+디지털 격차는 [[equity-in-ai-education|형평성]] 연구의 핵심 관심사로, 구조적 장벽에 대응하는 중심 메커니즘으로 자리한 [[ai-literacy|AI 리터러시]]와, 또 알고리즘 편향이 소수 집단에 불균형적으로 영향을 미치는 까닭에 [[ethics|윤리]] 및 [[bias-mitigation|편향 완화]]과 밀접하게 연결됩니다. 이는 접근과 역량 격차가 드러나는 장소인 [[ai-education|교육에서의 인공지능]] 및 [[higher-ed|고등 교육]]와 이어지고, AI로 형성된 학습에 누가 의미 있게 참여할 수 있는지를 규정하는 [[student-experience|학생 경험]]와도 관련됩니다. 농촌과 원격 지역의 학교 교육은 그러한 격차가 겹쳐지는 장면 가운데 하나입니다. [[rural-education|농촌 교육]]을 참고하십시오.
 
 ## 실천을 위한 함의
 

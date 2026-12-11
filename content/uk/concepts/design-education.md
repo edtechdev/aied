@@ -1,7 +1,7 @@
 ---
 title: "Дизайн-освіта"
 created: "2026-10-13T22:00:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-11T00:04:13-05:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
 pedagogy: [creativity, professional-training]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -66,6 +66,8 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 - **GenAI може допомагати робочому процесу, послаблюючи творчу віру в себе.** В експерименті з 36 студентами архітектурного дизайну робочий процес на основі DALL-E 3 зрівнявся з пошуком прецедентів за оціненою результативністю та когнітивним навантаженням, проте загальна творча [[self-efficacy|самоефективність]] впала (DiD = −0.543), тоді як специфічна для завдання впевненість утрималася ([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al., 2026]]).
 - **Критика ШІ може бути прив’язана до артефакту, а не до підказки.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] пропускає студійний зворотний зв’язок через спільну дошку з дизайнів, нотаток і пінів та п’ять обмежених діяльностей; дослідження повідомляє про симульовану готовність (78% зі 109 міток на рівні «аналізування» або вище), а не про [[learning-gains|навчальні здобутки]].
 - **Рубрика процесу може зробити перевірку ШІ оцінюваним об’єктом.** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] пропонують Merit Report — рубрику з чотирьох критеріїв (задокументована кураторська воля 20%, тектонічний переклад 20%, перевірка технічних правил 40%, аудит однолітків 20%), — яка оцінює задокументований процес перевірки ШІ студентом, а не полірування артефакту, підкріплену розширенням [[tpack|TPACK]], яке вони називають AI-Validation Knowledge.
+- **Двофазний цикл зважує свої фази проти власного обґрунтування.** Один десятитижневий модуль дизайнерської комунікації для бакалаврів приділив шість тижнів індивідуальній експлорації вартістю 70% оцінки модуля, а потім чотири тижні командній інтеграції вартістю 30%, закриваючи кожну фазу письмовою [[reflection|рефлексією]]; участь узяли 48 студентів. Самооцінене використання генерації зображень змістилося з 74% нових користувачів на 1-му тижні до 41% регулярних на 10-му. Жодна дизайнерська навичка, оцінка проєкту чи група порівняння не вимірювалися, тож питання [[assessment-validity|валідності оцінювання]] полягає в тому, де сидять бали: спільна, критично рефлексивна фаза, навколо якої побудована рамка, — це менша половина ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
+- **Прив’язка культурного аналізу до підказки підняла оцінену якість, але пакет і походження обмежують це твердження.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang і Leong (2026)]] порівняли робочий процес карток «матеріал–поведінка–дух» із вільним підказуванням в одному курсі культурно-творчого дизайну; вісім засліплених суддів оцінили 199 подань від 170 студентів за одинадцятьма критеріями, 1 082 оцінки загалом, і підтримані роботи в середньому дали 4.37 проти 3.64 за семибальною шкалою. Розрив у 0.73 бала (CR1 95% ДІ [0.34, 1.12]) проходив через усі десять другорядних критеріїв, проте рубрика поводилася як один вимір: критерії корелювали на r = .77, і один компонент ніс 79.0 відсотка дисперсії, тож судді фіксували загальне враження. Розподіл був за цілими класами, і лише 42.9 відсотка підтриманих подань можна було простежити до задокументованої сесії генерації, тож це підтримує робочий процес як пакет, не локалізуючи ефект у прив’язці підказки.
 
 ## Студія та критика під генеративним ШІ
 
@@ -74,6 +76,8 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 Інструментарій був незручним на обох кінцях процесу. На старті команди ще не мали ідей, які можна закодувати в підказку; пізніше багатші концепції робили [[prompt-engineering|підказування]] легшим, але підвищували очікування щодо дотримання обмежень, і коли точність мала значення, студенти поверталися до SketchUp і Revit. Вони повідомляли про збій розмірної точності — «я попросив зробити стіну 10 футів у 3D-моделі, а вона не була 10 футів», — затримку ассетів від секунд до хвилин і розсіяну спільну увагу, коли члени команди дивилися на різні частини моделі. Видача кожному учаснику гарнітури сама по собі не давала [[collaborative-learning|скоординованої співпраці]].
 
 Підзвітності студії справді змістилися. У поздовжньому дослідженні генеративних моделей у дизайн-студіях [[genai-architectural-design-studios|Gül et al. (2026)]] розрізняють використання GenAI як візуального стимулу в ранній генерації ідей від комбінаторного використання, що розширює простір рішень під час розробки, і локалізують [[pedagogy|педагогічну]] проблему в компетентності, а не в доступі: без розрізнення, щоб диференціювати моделі й користуватися ними свідомо, рясний результат породжує [[design-thinking|дизайнову фіксацію]] та естетичне замикання. Їхній висновок переводить [[teacher-role|роль викладача]] від передавання ремесла до коучингу того, коли, як і чому делегувати творчу експлорацію.
+
+Конкурс — це інший інструмент, ніж студія, і різниця в тому, що він може засвідчити. У січні 2025 року 20 студентів Ліверпульської школи архітектури взяли три брифти на 45, 75 і 90 хвилин від першої підказки до оціненої та виставленої роботи за три дні, і автори приписують труднощі годиннику та брифу, а не моделі. Премія, новий інструмент, три інтенсивні дні та самовідібрана когорта — кожен із цих чинників сам по собі пояснює ентузіазм, тож формат порушує питання [[assessment-validity|валідності оцінювання]] не менше, ніж питання викладання: він продукує роботу під обмеженням, не показуючи, що це обмеження чомусь навчило ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera and Britton, 2026]]).
 
 ## Професійне формування та регулювання
 

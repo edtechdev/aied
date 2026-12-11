@@ -1,14 +1,14 @@
 ---
 title: 教育における AI の哲学
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

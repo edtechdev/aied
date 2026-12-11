@@ -8,7 +8,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 translation_of: concepts/deskilling
-source_updated: "2026-11-30T08:32:35-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,10 +16,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-01T19:02:16-05:00"
+updated: "2026-12-10T23:05:13-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -46,7 +46,7 @@ updated: "2026-12-01T19:02:16-05:00"
 
 **บทบาท** งานหนึ่งถูกจัดประเภทใหม่จนส่วนที่ต้องใช้วิจารณญาณย้ายไปยังเครื่อง และคนเหลือเพียงส่วนที่ตกค้าง ใน[[professional-training|การฝึกวิชาชีพ]]และ[[vocational-education|การศึกษาอาชีวศึกษา]] การสูญเสียไม่ใช่การลืม แต่คือการเปลี่ยนในสิ่งที่บทบาทนั้นฝึกฝนเป็นประจำวัน
 
-นักวิชาการถ่ายทอดระดับบทบาทจากข้างใน ในการสำรวจคำถามเปิดกับบุคลากรทั้ง 205 คนของโรงเรียนบริหารธุรกิจแห่งหนึ่งในสหราชอาณาจักร ผู้ตอบ 43 คนยังคงเก็บการตีความ การทำบริบท และความเป็นผู้ประพันธ์คนสุดท้ายของกรณีศึกษาของตนเองไว้ ขณะที่มอบการร่าง การสรุปย่อ และการเขียนคำถามให้ AI พวกเขาระบุว่าการสูญเสียนี้เป็นเรื่องทางปริชานมิใช่ทางบรรณาธิการ: การสรุปย่อขจัดการอ่านซึ้งเป็นช่องทางที่วิจารณญาณเชิงสาขาถูกดำรงรักษา และการใช้เป็นนิสัยจะสกัดกั้นการไตร่ตรองที่งานนั้นพึ่งพิง ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang และ Christopoulou, 2026]]) มันเป็นการรายงานตนเองเกี่ยวกับการสูญเสียที่หวาดกลัว มิใช่ที่สังเกตเห็น จึงบอกตำแหน่งการฝึกที่ผู้ตอบคาดว่าจะหยุดฝึก
+นักวิชาการถ่ายทอดระดับบทบาทจากข้างใน ในการสำรวจคำถามเปิดกับบุคลากรทั้ง 205 คนของโรงเรียนบริหารธุรกิจแห่งหนึ่งในสหราชอาณาจักร ผู้ตอบ 43 คนยังคงเก็บการตีความ การทำบริบท และความเป็นผู้ประพันธ์คนสุดท้ายของกรณีศึกษาของตนเองไว้ ขณะที่มอบการร่าง การสรุปย่อ และการเขียนคำถามให้ AI พวกเขาระบุว่าการสูญเสียนี้เป็นเรื่องทางปริชานมิใช่ทางบรรณาธิการ: การสรุปย่อขจัดการอ่านซึ้งเป็นช่องทางที่วิจารณญาณเชิงสาขาถูกดำรงรักษา และการใช้เป็นนิสัยจะสกัดกั้นการไตร่ตรองที่งานนั้นพึ่งพิง ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang และ Christopoulou, 2026]]) มันเป็นการรายงานตนเองเกี่ยวกับการสูญเสียที่หวาดกลัว มิใช่ที่สังเกตเห็น จึงบอกตำแหน่งการฝึกที่ผู้ตอบคาดว่าจะหยุดฝึก ในระดับบทบาท การสูญเสียยังอาจปรากฏในรูปของการทำให้แบนราบ: ในการสำรวจครูมหาวิทยาลัยจีน 904 คน การใช้เอไอเชิงสร้างสรรค์ความถี่สูงทำให้ความเชื่อมโยงระหว่างสมรรถนะเชิงเทคโนโลยี (techno-efficacy) กับการสร้างสรรค์ทางปัญญาที่ทำนายนวัตกรรมการสอนอ่อนลง ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie และ Zhao, 2026]])
 
 **วิชาชีพ** สมาชิกรุ่นใหม่ข้ามการดิ้นรนที่เคยสร้างความเชี่ยวชาญระดับอาวุโส ดังนั้นคลังคนของสาขาที่สามารถตรวจสอบเครื่องได้จึงบางลง นี่เป็นปัญหาการร่วมมือเชิงรวมหมู่ (collective-action problem) มิใช่ความล้มเหลวส่วนบุคคล
 
@@ -94,7 +94,7 @@ updated: "2026-12-01T19:02:16-05:00"
 
 มีกลไกสองอย่างที่ทดสอบได้ มิใช่เพียงความมุ่งหวัง การทำให้ผลที่ตามมองเห็นได้ก่อนแต่ละการเลือกตัดการถ่ายภาระและเพิ่มความสำเร็จแบบไม่มีตัวช่วยในภายหลัง ซึ่งเปลี่ยนการตัดสินใจเองให้เป็นบทเรียน การกำหนดให้ต้องถามอย่างเฉพาะเจาะจงเป็นอีกกลไกหนึ่ง: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] เข้าแทรกเฉพาะเมื่อคำถามคลุมเครือเกินไป และนิยาม[[help-seeking|การขอความช่วยเหลือ]]แบบตรงเป้าว่าด้วยองค์ประกอบความรู้ที่นักเรียนต้องการและประเภทนั่งร้านที่พวกเขาต้องการ
 
-ข้อควรระวังข้อหนึ่งอยู่ตรงนี้ [[hahn-ai-worked-examples-physics-undergraduate-2026|ตัวอย่างที่เฉลยแล้วแบบอัจฉริยะที่ส่งผ่านแชตบอต]]ในรายวิชาไฟฟ้าพลศาสตร์ระดับปริญญาตรีไม่ได้สร้างข้อได้เปรียบทางการเรียนรู้เหนือตัวอย่างแบบคงที่ มีเพียงความง่ายในการใช้ที่เพิ่มขึ้น "AI สนับสนุน" ไม่ใช่ส่วนผสมที่ออกฤทธิ์ด้วยตัวมันเอง
+ข้อควรระวังข้อหนึ่งอยู่ตรงนี้ [[hahn-ai-worked-examples-physics-undergraduate-2026|ตัวอย่างที่เฉลยแล้วแบบอัจฉริยะที่ส่งผ่านแชตบอต]]ในรายวิชาไฟฟ้าพลศาสตร์[[undergraduate-education|ระดับปริญญาตรี]]ไม่ได้สร้างข้อได้เปรียบทางการเรียนรู้เหนือตัวอย่างแบบคงที่ มีเพียงความง่ายในการใช้ที่เพิ่มขึ้น "AI สนับสนุน" ไม่ใช่ส่วนผสมที่ออกฤทธิ์ด้วยตัวมันเอง
 
 ## การใช้ AI ให้ดีเป็นทักษะที่ต้องสอน
 

@@ -1,9 +1,9 @@
 ---
 title: "Limitările cercetării AIEd"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:19:49-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-12-05T09:41:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education]
@@ -88,6 +88,7 @@ Câteva limitări privesc desfășurarea și infrastructura cercetării înseși
 - **Lipsa reproductibilității.** Studiile adesea nu raportează suficiente detalii (prompturi, versiuni de model, hiperparametri, date, cod de analiză) pentru ca alții să reproducă sau să verifice rezultatele — o problemă deosebită dat fiind cât de sensibilă este ieșirea LLM la prompturi și setări.
 - **Practici de cercetare FAIR.** Practica deschisă și reproductibilă — date și cod **F**indabile, **A**ccesibile, **I**nteroperabile, **R**eutilizabile, preregistrare și etaloane partajate — este adoptată inegal în AIED. Aderarea slabă la principiile FAIR face mai dificilă reutilizarea, compararea și construirea pe studii.
 - **Instrumente și modele proprietare.** Multă cercetare depinde de [[ai-technologies|sisteme de IA]] închise, proprietare, al căror comportament intern, date de antrenament și actualizări de model sunt opace și se pot schimba fără notificare. Aceasta limitează reproductibilitatea, face imposibilă replicarea exactă și poate lega constatările de foaia de parcurs a unui furnizor. Ridică și întrebări despre independența evaluării (vezi [[ai-ed-evaluation|evaluarea IA în educație]]).
+- **Acuratețea nu este aplicabilitate.** O hartă sistematică a dovezilor pe 71 de studii predictive și adaptive ([[pedagogical-actionability-ai-education-evidence-map-2026|Harshvardhan et al., 2026]]) a constatat că 60,6% se opreau la predicție și doar 19,7% ajungeau la utilizare operațională, așa că o cifră de acuratețe raportată specifică rareori care actor acționează pe baza ei sau ce răspuns sprijină sistemul.
 
 ## Utilizarea slabă sau limitată a teoriei
 

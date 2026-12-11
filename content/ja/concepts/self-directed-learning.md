@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: 自己主導学習
 created: "2026-10-10T22:53:44-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:39:31-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -51,7 +51,8 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 - **学習者が求めるのは思考のパートナーであり、神託ではない。** インタビューを受けた成人学習者は、AIに答えを与えるのではなく内省を促し検証してほしいと望み、[[recommender-systems-and-learning-paths|学習経路]]を規定するのではなくその主導権を自分たちに残してほしいと望んだ([[kim-ai-andragogy-2026|Kim et al. (2026)]])。
 - **目標選択の委任は、その支援と同じではない。** 目標を設定することは学習者の中核的な行為であり、ベンチマークのエビデンスはモデルがそれを異なる形で行うことを示している。175名の人間に対して、GPT-5、Claude Sonnet 4.5、Qwen3 32Bは試行の0.93、0.93、0.94の割合で直前の目標を再選択したが、人間は0.54 ± 0.18であった。目標のエントロピーは0.12～0.20で、人間は1.67 ± 0.14であり、chain-of-thoughtプロンプトやペルソナプロンプトでもこの差は埋まらなかった。次に何を学ぶかを提案するシステムは、その代理を務める学習者よりも狭い探索を再現してしまう([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]])。
 
-- **無思考な利用はSDLを損なう。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] は、GenAIが返す内容を評価せずに利用することが二つの方向で害を及ぼしたことを示している。すなわち、学部生のSDLを直接低下させ、さらに[[self-efficacy|自己効力感]]と[[motivation|動機づけ]]も侵食した(モデルはSDLの分散の75.3%を説明した。TUGA β = −0.42)。動機づけへの負の影響は男子学生でより強く、自己効力感への負の影響は女子学生でより強かった。これは、より広範な[[cognitive-offloading|過度な依存]]のリスクにつながる。
+- **無思考な利用はSDLを損なう。** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] は、GenAIが返す内容を評価せずに利用することが二つの方向で害を及ぼしたことを示している。すなわち、[[undergraduate-education|学部生]]のSDLを直接低下させ、さらに[[self-efficacy|自己効力感]]と[[motivation|動機づけ]]も侵食した(モデルはSDLの分散の75.3%を説明した。TUGA β = −0.42)。動機づけへの負の影響は男子学生でより強く、自己効力感への負の影響は女子学生でより強かった。これは、より広範な[[cognitive-offloading|過度な依存]]のリスクにつながる。
+- **答えることと確かめることの間のコスト差が、その漂流の背後にある仕組みとして提案されている。** Wang (2026)は、インターフェースが答えの獲得をほぼ無料にする一方で検証は高くつくままにし、その差を相互作用コストの非対称性と呼ぶ——同じ課題の中で比較される時間、操作、主観的な努力である（[[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]）。この論文は独自のデータを持たない31資料の叙述的レビューであり、反証可能な三つの命題を提案する。すなわち、期待される検証コストが高いほど未検証の採用が増えること、インターフェースに組み込まれた情報源の探索が後のAIなしのパフォーマンスを改善すること、評価の規則がその選択を調整することである。その帰結は、侵食が学習者の確認する意欲だけにあるのではなく、インターフェースと成績評価の規則にもあるということである。
 
 - **人口規模での指導なしの利用。** ドイツの中等学校136校の生徒4,062人を対象にすると、1学年度の間に課題遂行のためのGenAI利用と学習志向のGenAI利用の双方が増加し(d = 0.35および0.33)、ツールを一度も使わない生徒は5%にとどまった。6科目すべてにおいて、事前の成績が低いほどその後の利用が多いことが予測されたが、いずれの利用形態も後の成績を予測しなかった([[scherer-self-directed-genai-use-secondary-2026|Scherer et al. (2026)]])。
 

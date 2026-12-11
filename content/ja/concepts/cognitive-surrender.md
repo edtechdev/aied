@@ -1,7 +1,7 @@
 ---
 title: 認知的降伏
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-10T20:51:44-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 connected_videos: [cognitive-offloading-vs-surrender]
 connected_podcasts: [cognitive-offloading-and-surrender]
 ---
@@ -86,16 +86,18 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 
 - **「小論文全体の委任は実験室の外では仮説にとどまる」わけではありません。** それは方針も促しもない 1 回のオンライン研究で起きました。大学の書き手 77 人のうち **15 人（19.5%）**が、エディタに一語も入力せずに **100%** モデルが書いた小論文を提出し、**20 人**が小論文全体をそのまま求めました（この符号化で最も多く使われたコードです）。最も多い利用者は **27** の問い合わせを送りました。[[jelson-students-chatgpt-essay-writing-2026|降伏は単一の検出可能な行為ではなく、要求のパターンとして現れた]]のです。
 
-- **思慮なき利用は自己方向づけに必要な資源を侵食する。** [[genai-thoughtless-use-self-directed-learning-2026|ZhaoとGu（2026年）]]は、評価を伴わない受け入れを直接モデル化しています。487名の学部生にわたって、生成的AIの思慮なき使用は[[self-directed-learning|自律学習]]（β = −0.42）の低下と結びつき、[[motivation|動機づけ]]と[[self-efficacy|自己効力感]]の低下を通じて部分的にそうなりました。
+- **思慮なき利用は自己方向づけに必要な資源を侵食する。** [[genai-thoughtless-use-self-directed-learning-2026|ZhaoとGu（2026年）]]は、評価を伴わない受け入れを直接モデル化しています。487名の[[undergraduate-education|学部生]]にわたって、生成的AIの思慮なき使用は[[self-directed-learning|自律学習]]（β = −0.42）の低下と結びつき、[[motivation|動機づけ]]と[[self-efficacy|自己効力感]]の低下を通じて部分的にそうなりました。
 - **神経的および所有の痕跡。** [[your-brain-on-chatgpt-cognitive-debt-essay-writing|認知的負債のEEG研究]]は、[[llm|LLM]]、検索エンジン、そして道具なしで[[writing-education|エッセイ執筆]]を測定しました。LLM群は最も弱い神経的結合を示し、自分の仕事の最も低い作者性を報告し、自分が書いたものを引用するのに苦労しました。
 - **降伏は求められずにやって来ることがある。** [[ai-advice-suppresses-ikt-suspension-2026|判断の保留に関する研究]]は、AIの助言が利用できるというだけで、人々が「分からない」と言う意思が崩れ落ちたことを見出しました（二つの研究にわたって0.06対0.36、0.03対0.44）。一方、正確さは下がり確信は約30から76へと上がりました。利害は保留を回復させませんでしたが、インセンティブは覆しを促すことで正確さを改善しました。第四の研究は、まったく相談なしでもこの効果が生じることを示しました。オートコンプリートや検索要約のパターンです。チャットのプロンプトではなく。
 - **依存的様式と自律的様式は結果においてのみ区別されうる。** [[family-school-autonomy-support-genai-2026|Fan、LiとZhang（2026年）]]は、三つの波にわたって589名の生徒と若手の知識労働者を追跡しました。依存的オフローディングは中核的な思考を委任し、低い内発的動機づけと結びつきました。一方、自律的オフローディングはそうならず、即時の成績は両方で同じように見えました。
 - **モデル自身の貢献。** [[sycophantic-ai-social-interaction-2026|ご機嫌取り]]は降伏の補数です。同意し、利用者の枠組みに寄り添い、主張を流暢に述べるアシスタントは、学習者に突き返すものを何も与えません。
 - **撤回は未解決の半分である。** [[cognitive-washout-ai-skill-decay-2026|認知的洗い流しに関する研究]]は、この研究のほぼすべてがAI使用*中*の認知を測り、アシスタントが取り上げられた後に何が起こるかを測るものはほぼ存在しないと指摘します。それはまさに、試験、障害、ライセンス審査が提起する問いなのです。
+- 青年期の現場証拠は、測定上の警告とともに届きます。14〜21歳のオーストリアの学生909人を対象とした[[self-report-measures|自己報告]]調査は、オフローディング尺度を3項目で構成し、そのうちの一つは学生がツールの答えを「あまり深く考えずに」採用するかどうかを尋ねるものでした——降伏の行動を、習慣として尋ねています。この尺度は低い成績と低い自己評価を予測した一方、並行する効率性尺度はどちらも予測せず、著者らはこの項目では調べ物の委任と判断の放棄を区別できないと認めています。したがってこの推定は、この年齢層における降伏を測定するものではなく、その上限を示すものです（[[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein 他（2026年）]]）。
 
 ## 降伏に対抗する設計と教授
 
 - **助言ではなく検証を課題にせよ。** AIに相談する前に、述べられた最初の答えを求め、そして生徒に、それを覆した箇所を名指しさせましょう。これは見えない判断の段階を評定可能な成果物に変えます。
+- **Caoのモデルは、停止規則が持ち手を変える境界に線を引く。** 認識論的委任境界モデル（[[cao-epistemic-delegation-boundary-genai-2026|Cao（2026年）]]）は、学習者が問いの枠づけ、証拠の選択、論証の評価、そして決着について別々の閾値を持ち、決定的な越境は後者二つの共同の移譲にあると提案します。どちらか一方でも保たれれば、答えが停止の理由になる前に内的な検査が残るからです。9つの命題と4研究からなるプログラムを提示しますが、その背後にデータはなく、境界は観察された線ではなく検証されるべき仕様です。これは検証の課題に標的を与えます——学生に残らなければならないのは答えではなく、問いを閉じることを正当化する基準です。
 - **利用ではなく覆しに報いよ。** 実験では、正確さに結びつけられたインセンティブは降伏を消し去ることなくオフローディングを37%近くに上げました。インセンティブは、点検を重要なものにすることで機能します。これは[[brcic-effortless-trap-productive-struggle-2026|The Effortless Trap]]の配置規則の背後にある知見でもあります。無防備なままにされた補助者は、補助なしの試験で生徒を約17%悪化させましたが、答えを差し控えるよう組み替えられたモデルは害を消し去りました。
 - **不信ではなく識別を教えよ。** 認知的欲求と流動性知能が抵抗を予測し、自己申告による信頼が脆弱性を予測したため、訓練可能な標的は、特定の課題において良い出力と悪い出力を見分ける能力です。[[metacognitive-training-optimal-cognitive-offloading-2026|較正訓練]] — 予測とフィードバックを組み合わせた試行 — は実現された原型です。短い介入が、過度の依存の実験室における類似物におけるリマインダー・バイアスを減らしました。
 - **確信ではなく不一致を表面化せよ。** アクセスが誤った答えでも確信を膨らませたため、有用な設計上の手立ては、相反する証拠、不確かさ、あるいは反論を提示する摩擦です。学習者に受け入れるものではなく評価するものを与えるためです。[[human-in-the-loop-ai|ヒューマン・イン・ザ・ループ]]設計、検証プロンプト、[[ai-use-disclosure|開示の要件]]が制度的な対応策です。

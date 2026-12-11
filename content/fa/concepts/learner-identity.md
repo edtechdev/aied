@@ -1,7 +1,7 @@
 ---
 title: "هویت یادگیرنده (Learner Identity)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-10T18:12:54-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -12,7 +12,7 @@ level: [adult learning]
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
 connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026]
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -55,6 +55,7 @@ ai_assist:
 ## هویت در پژوهش
 
 - **هویت خلاقانه:** **[[t2i-competence-paradox-2026|پارادوکس شایستگی T2I]]** نشان می‌دهد آسانی استفاده چگونه می‌تواند هویت صناعتی دانشجویان هنر و طراحی را تضعیف کند.
+- **هویت علمی حوزه‌ویژه است — و خود ابزار می‌تواند به‌رسمیت‌شناس باشد.** یک مرور نظام‌مند بر 19 پژوهش تجربی دربارهٔ چت‌بات‌های AI در [[science-education|آموزش علوم]] یافت بیشتر طرح‌ها بر علاقهٔ دانشجویان به علم متمرکز بودند، در حالی که مدل پالایش‌شدهٔ هویت علمی حوزه‌ای عاطفهٔ معرفتی رشته‌ای، شایستگی در عمل‌های علمی و به‌رسمیت‌شناسی به‌عنوان «فرد علم» از سوی همتایان و چت‌بات‌ها را می‌افزاید. هیچ پژوهش مرورشده‌ای چت‌باتی را آموزش نداده بود که دانشجویان را به این طریق به رسمیت بشناسد، هرچند به‌رسمیت‌شناسی همان مؤلفه‌ای است که ابزار را به مشارکت‌کننده در شکل‌گیری هویت بدل می‌کند نه فقط منبع محتوا ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung، 2026]]).
 - **نویسندگی احساس‌شده می‌تواند از اصالت واقعی جدا شود.** دانشجویان طراحی که با AI وب‌سایت می‌ساختند نویسندگی خود را بالا ارزیابی کردند (67 از 100، رضایت 6.4 از 7، کیفیت ادراک‌شده 6.1 از 7)، اما این ارزیابی‌ها هیچ چیز سنجش‌پذیری را دنبال نمی‌کرد: طراحی‌هایشان از حالت بدون AI همگن‌تر بود، و نویسندگی احساس‌شده با اصالت سنجیده‌شده در سطح r ≤ +0.13 همبسته بود ([[vibe-coding-design-diversity-2026|Boussioux و همکاران، 2026]]).
 - **هویت حرفه‌ای:** چندین پژوهش به اثر AI بر **هویت حرفه‌ای** می‌پردازند — برای نمونه، **[[lodge-adaptive-capabilities-genai-future-2026|Lodge و همکاران (2026)]]** استدلال می‌کنند که دانش‌آموختگان به *توانایی‌های انطباقی* ([[ai-literacy|سواد هوش مصنوعی]]، [[distributed-cognition|شناخت توزیع‌شده]]، [[metacognition|فراشناخت]]) نیاز دارند دقیقاً برای آنکه بتوانند هویتی حرفه‌ای و پایا در آینده‌ای درهم‌آمیخته با AI حفظ کنند، نه اینکه به‌دست ابزارهایشان تعریف شوند — یا از تعریف بیرون رانده شوند. داوری‌های GenAI می‌توانند هم بر پایهٔ نویسندگی و هم بر پایهٔ بافت زمانی تقسیم شوند: مصاحبه‌شوندگان کاربرد AI را برای یادگیری نامناسب اما در کار حرفه‌ای آینده مشروع یا مورد انتظار دانستند — «من به‌عنوان دانشجو باید یاد بگیرم، به‌عنوان حرفه‌ای باید تولید کنم» ([[sun-governing-genai-policy-cross-national-2026|Sun و همکاران (2026)]]).
 - **هویت پساانسانی و هیبرید:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** **یادگیرندهٔ پساانسانی** را نظریه‌پردازی می‌کند، که شناختش واقعاً هیبرید و توزیع‌شده در سامانه‌های [[biology-education|زیستی]] و مصنوعی است — بازقالب‌بندی خودِ شکل‌گیری هویت در عصر AI شناختی.

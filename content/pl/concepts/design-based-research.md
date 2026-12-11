@@ -5,7 +5,7 @@ research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ connected_concepts: [research-methods-aied, rct, quantitative-research, qualitat
 connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
 contributors: [editor]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-01T19:02:18-05:00"
+updated: "2026-12-10T22:16:12-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -45,7 +45,7 @@ DBR nie jest pojedynczym projektem, lecz iteracyjną pętlą, obejmującą zwykl
 4. **Dopracowanie** — analizę danych, rewizję projektu i iterację (często w wielu cyklach).
 5. **Wynik teorii i artefaktu** — wytworzenie zarówno użytecznej interwencji, jak i uogólnialnych zasad projektowych lub zwalidowanego modelu.
 
-Kanonicznym przykładem w AIEd jest [[ai-assisted-collaborative-learning-model-dbr|badanie modelu wspomaganego przez SI uczenia się we współpracy (AACL)]], w którym przeprowadzono czterofazowy cykl DBR — analizę potrzeb, projektowanie modelu, ośmiotygodniowe wdrożenie w klasie z indonezyjskimi studentami oraz dopracowanie modelu — iterując po czteroetapowym cyklu uczenia się (identyfikacja problemu → wspomagane przez SI dociekanie [[collaborative-learning|we współpracy]] → wspólne [[problem-solving|rozwiązywanie problemów]] → refleksja i prezentacja).
+Kanonicznym przykładem w AIEd jest [[ai-assisted-collaborative-learning-model-dbr|badanie modelu wspomaganego przez SI uczenia się we współpracy (AACL)]], w którym przeprowadzono czterofazowy cykl DBR — analizę potrzeb, projektowanie modelu, ośmiotygodniowe wdrożenie w klasie z indonezyjskimi [[undergraduate-education|studentami studiów pierwszego stopnia]] oraz dopracowanie modelu — iterując po czteroetapowym cyklu uczenia się (identyfikacja problemu → wspomagane przez SI dociekanie [[collaborative-learning|we współpracy]] → wspólne [[problem-solving|rozwiązywanie problemów]] → refleksja i prezentacja).
 
 ## Jak DBR pojawia się w badaniach
 

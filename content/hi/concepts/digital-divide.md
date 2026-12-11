@@ -1,14 +1,14 @@
 ---
 title: "डिजिटल विभाजन"
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-10T20:25:34-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-11-20"
     agent: hermes-agent
-connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families]
+connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 connected_resources: [public-ai-libraries]
 ---
@@ -92,12 +92,13 @@ connected_resources: [public-ai-libraries]
 - **यह विभाजन इंटरनेट के विभाजन से उथला हो सकता है।** प्रत्येक देश के 2025 जनरेटिव-AI उपयोग को समग्र उपयोग में तुलनीय इंटरनेट वर्ष से मिलाकर, 35 में से जिन 16 देशों का मिलान हो सका, उनमें 13 में शिक्षा अंतराल छोटा था ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]])।
 
 - **पहुँच के भीतर एक क्षमता-स्तर बैठता है।** जो प्रोध्यापक स्वयं \$20 की मासिक सदस्यता चुकाते हैं, उन्होंने संस्थागत भुगतान वाले खातों वाले सहकर्मियों की तुलना में अधिक त्रुटियाँ और प्रतिबंधित कार्यक्षमता रिपोर्ट की — यह वह विभाजन है कि उपकरण क्या कर सकता है, न कि यह कि वह पहुँच योग्य है ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]])।
+- **सशुल्क स्तर बेहतर उत्तर खरीदता है, अलग फ़ैसला नहीं, और एक पाठ्यक्रम चैट सर्वर अंतर साझा कर सकता है।** एक दर्शनशास्त्र पाठ्यक्रम के बहुविकल्पीय समस्या-सेटों पर, पूरे समय निःशुल्क रहा ChatGPT-3.5, C- से C+ तक अंक पाया, जबकि ChatGPT-4 ने तीन तिमाहियों में A- से A तक, सबसे संकीर्ण सत्र में 16.25 अंकों का अंतर। चूँकि पोस्ट किया गया उत्तर एक ही सदस्यता से नामांकित सभी की सेवा करता है, सशुल्क-पहुँच विभाजन यह सीमित करता है कि छात्र अकेले क्या उत्पन्न कर सकता है, न कि यह कि एक समूह क्या जमा कर सकता है ([[summative-assessment|योगात्मक मूल्यांकन]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]])।
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] तीसरे स्तर को समुच्चय-संरचना की विशेषता के रूप में पुनः परिभाषित करते हैं: AI अंतर वह असमान अवसर है कि कोई अधिगम-संबंधी मीडिया समुच्चय बना सके जिसमें जनरेटिव AI को पाठ्यपुस्तकों, विशेषज्ञ स्रोतों और सत्यापन के लिए सामाजिक सहायता के साथ जोड़ा जाए — केवल पहुँच या क्षमता नहीं।
 
 ## अन्य अवधारणाओं से संबंध
 
-डिजिटल विभाजन [[equity-in-ai-education|समानता]] अनुसंधान की एक मुख्य चिंता है, जो [[ai-literacy|AI साक्षरता]] (जिसे संरचनात्मक बाधाओं को संबोधित करने के लिए एक केंद्रीय तंत्र के रूप में रखा गया है) से घनिष्ठ रूप से जुड़ा है, और [[ethics|नैतिकता]] और [[bias-mitigation|पूर्वाग्रह शमन]] से (क्योंकि एल्गोरिदमिक पक्षपात का प्रभाव हाशिए पर रहे समूहों पर असमानुपाती पड़ता है)। यह [[ai-education|शिक्षा में AI]] और [[higher-ed|उच्च शिक्षा]] से जुड़ता है, जिन परिस्थितियों में पहुँच और क्षमता की खाइयाँ प्रकट होती हैं, और [[student-experience|छात्र अनुभव]] से संबंधित है क्योंकि यह आकार देता है कि एआई-आकारित सीखने में कौन सार्थक रूप से भाग ले सकता है।
+डिजिटल विभाजन [[equity-in-ai-education|समानता]] अनुसंधान की एक मुख्य चिंता है, जो [[ai-literacy|AI साक्षरता]] (जिसे संरचनात्मक बाधाओं को संबोधित करने के लिए एक केंद्रीय तंत्र के रूप में रखा गया है) से घनिष्ठ रूप से जुड़ा है, और [[ethics|नैतिकता]] और [[bias-mitigation|पूर्वाग्रह शमन]] से (क्योंकि एल्गोरिदमिक पक्षपात का प्रभाव हाशिए पर रहे समूहों पर असमानुपाती पड़ता है)। यह [[ai-education|शिक्षा में AI]] और [[higher-ed|उच्च शिक्षा]] से जुड़ता है, जिन परिस्थितियों में पहुँच और क्षमता की खाइयाँ प्रकट होती हैं, और [[student-experience|छात्र अनुभव]] से संबंधित है क्योंकि यह आकार देता है कि एआई-आकारित सीखने में कौन सार्थक रूप से भाग ले सकता है। ग्रामीण और दूरस्थ स्कूली शिक्षा एक ऐसा परिदृश्य है जहाँ ये अंतराल और गहरे हो जाते हैं; [[rural-education|ग्रामीण शिक्षा]] देखें।
 
 ## अभ्यास के लिए इसका क्या अर्थ है
 

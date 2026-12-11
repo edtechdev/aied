@@ -10,9 +10,9 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 translation_of: concepts/design-education
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-01T19:02:16-05:00"
+updated: "2026-12-10T22:17:08-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -71,6 +71,8 @@ updated: "2026-12-01T19:02:16-05:00"
 - **การวิพากษ์ด้วยเอไอผูกกับชิ้นงานได้แทนที่จะผูกกับพรอมต์** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] ส่งผลป้อนกลับของสตูดิโอผ่านบอร์ดรวมของงานออกแบบ บันทึกย่อ และหมุดปัก กับกิจกรรมจำกัดขอบเขตห้าอย่าง การศึกษารายงานความพร้อมจำลอง (78% ของฉลาก 109 รายการอยู่ที่ระดับ Analyzing ขึ้นไป) ไม่ใช่[[learning-gains|ผลการเรียนรู้]]
 - **เกณฑ์การให้คะแนนแบบกระบวนการทำให้การตรวจสอบด้วยเอไอเป็นวัตถุที่ถูกให้คะแนนได้** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] เสนอกฎบัตร Merit Report ซึ่งเป็นเกณฑ์สี่ข้อ (เจตจำนงในการคัดสรรที่บันทึกไว้ 20% การแปลงเชิงเทคโทนิก 20% การตรวจสอบทางเทคนิคตามกฎ 40% การตรวจสอบโดยเพื่อน 20%) ที่ให้คะแนนกระบวนการตรวจสอบเอไอที่นักศึกษาบันทึกไว้ แทนความขัดเกลาของชิ้นงาน โดยมีส่วนขยาย[[tpack|TPACK]]ที่พวกเขาเรียกว่า AI-Validation Knowledge เป็นรากฐาน
 - **ลำดับสองระยะให้น้ำหนักระยะต่าง ๆ ขัดกับเหตุผลของตัวเอง** โมดูลการสื่อสารการออกแบบระดับปริญญาตรีสิบสัปดาห์หนึ่งใช้เวลาหกสัปดาห์กับการสำรวจรายบุคคลซึ่งคิดเป็น 70% ของคะแนนโมดูล แล้วสี่สัปดาห์กับการบูรณาการเป็นทีมซึ่งคิดเป็น 30% ปิดแต่ละระยะด้วย[[reflection|การสะท้อนคิด]]เป็นลายลักษณ์อักษร มีนักศึกษาเข้าร่วม 48 คน การใช้การสร้างภาพที่รายงานตนเองเคลื่อนจาก 74% ผู้ใช้ใหม่ในสัปดาห์ที่ 1 เป็น 41% ผู้ใช้ประจำในสัปดาห์ที่ 10 ไม่มีการวัดทักษะการออกแบบ เกรดโครงงาน หรือกลุ่มเปรียบเทียบ ดังนั้นคำถามเรื่อง[[assessment-validity|ความตรงของการประเมิน]]จึงอยู่ที่ว่าคะแนนอยู่ตรงไหน: ระยะร่วมมือและสะท้อนคิดเชิงวิพากษ์ที่กรอบนี้สร้างขึ้นรอบ ๆ เป็นครึ่งส่วนน้อย ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]])
+
+- **การเชื่อมการวิเคราะห์วัฒนธรรมเข้ากับพรอมต์ยกระดับคุณภาพที่ถูกตัดสิน แต่ชุดการทดลองและที่มาของข้อมูลจำกัดข้อกล่าวอ้าง** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang และ Leong (2026)]] เปรียบเทียบกระบวนการใช้การ์ด Material–Behavior–Spirit กับการพรอมต์แบบอิสระในรายวิชาการออกแบบเชิงวัฒนธรรมและสร้างสรรค์หนึ่งรายวิชา ผู้ตัดสินแบบไม่ทราบข้อมูลแปดคนให้คะแนนงานที่ส่ง 199 ชิ้นจากนักศึกษา 170 คนบนเกณฑ์สิบเอ็ดข้อ รวม 1,082 การให้คะแนน และงานที่ได้รับการสนับสนุนได้เฉลี่ย 4.37 เทียบกับ 3.64 บนมาตราเจ็ดจุด ช่องว่าง 0.73 จุด (CR1 95% CI [0.34, 1.12]) ปรากฏในเกณฑ์รองทั้งสิบข้อ แต่รูบริกทำตัวเป็นมิติเดียว: เกณฑ์ต่าง ๆ สหสัมพันธ์กันที่ r = .77 และองค์ประกอบหนึ่งแบกความแปรปรวนไว้ 79.0 เปอร์เซ็นต์ ผู้ตัดสินจึงบันทึกความประทับใจโดยรวม การจัดสรรทำตามชั้นเรียนที่มีอยู่ และมีเพียง 42.9 เปอร์เซ็นต์ของงานที่ได้รับการสนับสนุนที่ตามรอยได้ถึงเซสชันการสร้างที่มีบันทึกไว้ ดังนั้นสิ่งนี้สนับสนุนกระบวนการนี้ในฐานะชุดการทดลอง โดยไม่ระบุว่าผลอยู่ที่การเชื่อมเข้ากับพรอมต์
 
 ## สตูดิโอและการวิพากษ์วิจารณ์ภายใต้เอไอเชิงสร้างสรรค์
 

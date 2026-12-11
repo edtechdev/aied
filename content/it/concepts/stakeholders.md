@@ -1,14 +1,14 @@
 ---
 title: Portatori di interesse
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-08T14:18:00-05:00"
+updated: "2026-12-10T19:00:36-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ L'[[ai-education|IA nell'educazione]] riguarda fondamentalmente le persone — c
 
 ## Identità tra i pubblici
 
-Un filo comune tra questi portatori di interesse è l'**identità** — il senso di chi si è e di chi si sta diventando in relazione all'IA e al dominio. La knowledge base tratta l'identità come distribuita tra i pubblici anziché come appartenente a un singolo gruppo.
+Un filo comune tra questi portatori di interesse è l'**identità** — il senso di chi si è e di chi si sta diventando in relazione all'IA e al dominio. La knowledge base tratta l'identità come distribuita tra i pubblici anziché come [[belonging|appartenenza]] a un singolo gruppo.
 
 - **Identità di chi apprende** — l'identità disciplinare, professionale, creativa e accademica in evoluzione degli studenti ([[learner-identity|identità dello studente]]). È distinta da, ma causalmente connessa a, [[agency|agentività di chi apprende]]: l'agenzia è la capacità [[situated-learning|situata]] di agire, mentre l'identità è il senso durevole di sé che si accumula dagli atti agentivi ed è minacciato dalla perdita di paternità e dal dubbio sulla competenza sotto l'IA.
 - **Identità dell'insegnante** — l'autocomprensione professionale degli educatori ([[teacher-role|insegnamento]]), rimodellata dall'IA come questione di scopo e ruolo anziché solo di competenze (si veda [[laidlaw-genai-identity-crisis-faculty-2026|GenAI come crisi di identità]]).

@@ -1,7 +1,7 @@
 ---
 title: "Utafiti wa Muda Mrefu"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-10T23:05:23-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -9,7 +9,7 @@ methods: [longitudinal-research, research-methods-aied, quantitative-research]
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Masudio yenye nguvu zaidi yanathibitisha kidogo kuliko lebo zake zinavyodokeza, 
 
 ## Mabadiliko ndani ya mtu dhidi ya tofauti kati ya watu
 
-Tofauti inayofanya kazi zaidi ni ile kati ya sifa thabiti na hali ya kipekee kwa tukio. Xu (2026) alipima [[feedback-literacy|ujuzi wa maoni ya AI]] na [[student-engagement|kuhusika kwa wakala]] kwa wanafunzi 480 wa shahada ya kwanza wa China mara tatu kwa vipindi vya wiki sita, na akatumia mfano wa paneli wenye kikatiza cha nasibu na ucheleweshaji wa msalaba ili kutenganisha ngazi hizo mbili. Uhusiano wa sifa thabiti ulikuwa r = 0.315 (p < 0.001); njia za msalaba zenye kipimo cha kuchelewa ndani ya mtu zilisimulia hadithi tofauti kuhusu ni dhana ipi iliyosonga kwanza. Bila kutenganisha huko, uhusiano wa kipimo cha wakati mmoja kati ya hizo mbili ungeripotiwa kama ushahidi wa uhusiano, na ungekuwa wenye utata: watu ambao kwa ujumla wana ujuzi zaidi wa maoni wanaweza pia kuwa na kuhusika zaidi kwa ujumla, bila yoyote kati yao kubadilisha mwingine.
+Tofauti inayofanya kazi zaidi ni ile kati ya sifa thabiti na hali ya kipekee kwa tukio. Xu (2026) alipima [[feedback-literacy|ujuzi wa maoni ya AI]] na [[student-engagement|kuhusika kwa wakala]] kwa wanafunzi 480 wa [[undergraduate-education|shahada ya kwanza]] wa China mara tatu kwa vipindi vya wiki sita, na akatumia mfano wa paneli wenye kikatiza cha nasibu na ucheleweshaji wa msalaba ili kutenganisha ngazi hizo mbili. Uhusiano wa sifa thabiti ulikuwa r = 0.315 (p < 0.001); njia za msalaba zenye kipimo cha kuchelewa ndani ya mtu zilisimulia hadithi tofauti kuhusu ni dhana ipi iliyosonga kwanza. Bila kutenganisha huko, uhusiano wa kipimo cha wakati mmoja kati ya hizo mbili ungeripotiwa kama ushahidi wa uhusiano, na ungekuwa wenye utata: watu ambao kwa ujumla wana ujuzi zaidi wa maoni wanaweza pia kuwa na kuhusika zaidi kwa ujumla, bila yoyote kati yao kubadilisha mwingine.
 
 Hii ni mchango wa msingi wa muundo. Maswali mengi katika fasihi hii (je, maoni ya AI hujenga kuhusika, je, utegemezi huharibu kujidhibiti, je, matumizi hutabiri ustawi) ni maswali kuhusu mabadiliko, na kipimo kimoja hakiwezi kujibu swali kuhusu mabadiliko bila kujali ukubwa wa sampuli.
 
@@ -72,6 +72,8 @@ Usomaji wa kivitendo ni kwamba sifa iliyopimwa mara moja ingeficha kupungua huko
 - **Mfano wa mkondo wa ukuaji.** Mawimbi matatu au zaidi yanayounda mfano wa kikatiza na mteremko. Huthibitisha umbo na kasi ya mabadiliko, na uhusiano wa pamoja kati ya michakato.
 - **Jaribio la nusu la muda mrefu.** Hali zinalinganishwa katika vipimo vinavyorudiwa, kama katika utafiti wa wiki tisa wa Melanou na wenzake kwa wanafunzi 87 katika hali tatu za AI, ambapo maarifa yalipanda katika vikundi vyote (F(1, 50) = 29.8) na mafanikio ya awali yalirekebisha faida. Huthibitisha iwapo hali inabadilisha mwelekeo; bado si ugawaji wa bahati nasibu.
 - **Upimaji wa uzoefu na paneli za logi.** Vipimo vya mara kwa mara vya mahali na wakati au data ya athari. Huthibitisha mienendo ya kina; dhaifu kwa dhana zinazohitaji tafakari.
+- **Paneli ya mahojiano yanayorudiwa, iliyogawanywa kwa mabadiliko yaliyopimwa.** Mahojiano matatu ya nusu-muundo na walimu 74 wale wale wa [[k-12|K-12]] kwa miaka miwili, kwa uhifadhi wa 93%, huku ubora wa ujumuishaji ukigawiwa katika kila duru, ulituma mahojiano 104 kutoka kwa walimu ambao kiwango chao cha mazoezi kilibadilika kwenye uchanganuzi wa mahitaji ya kuridhika na 44 kutoka kwa walimu ambao kiwango chao hakikubadilika kwenye mahitaji yasiyoridhika. Mazungumzo ya mahitaji yanaelekezwa kwa mabadiliko ya mazoezi yaliyopimwa badala ya kuchukuliwa kama mtazamo thabiti, ingawa ulinganisho ni kati ya seti mbili za mahojiano, si jaribio la kile kilichosababisha nini. Kujitangaza kunagawia sampuli badala ya kutumika kama tokeo, ndicho kinachofanya paneli ya miaka miwili ya kiwango cha shule iwezekane kwa ukubwa huu ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- Nafasi lazima iwe na usawa pamoja na kutosha. Utafiti wa mawimbi matatu wa wanafunzi 54 wa Mwaka wa Msingi ulipima hoja za mdomo katika wiki 1, wiki 4 na mwisho wa uingiliaji wa wiki kumi na tano, hivyo dirisha la kwanza ni wiki tatu na la pili sehemu kubwa ya muhula. Eneo linalosonga tu kati ya alama za kati na za mwisho — ubora wa kukanusha ulifanya hivyo, 2.25 hadi 2.58 — hauwezi kuhesabiwa kwa dirisha refu zaidi linalochukua; ubunifu hauwezi kutenganisha ujuzi unaojitokeza marehemu na kipimo kilichochukuliwa marehemu. Nukta ya kati ya jina katika robo ya kwanza ya muhula hujenga utata huo ndani ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 
 ## Vitisho vinavyoshika katika masudio ya AI
 

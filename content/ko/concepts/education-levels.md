@@ -1,7 +1,7 @@
 ---
 title: 교육의 수준
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-11-08T00:14:58-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-11-15T06:45:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 `level` 메타데이터 항목은 어떤 자료가 어떤 교육의 구간에 관한 것인지를 이름짓습니다 — 구간이지 나이가 아닙니다. **preschool**, **primary education**, **middle school**, **secondary**, **K-12**, **higher ed**, **undergraduate**, **graduate**, **adult learning**, **special education**. 그중 일부는 학교 교육의 한 단계를, 둘은 대학 교육의 매우 다른 두 절반을, 둘은 단계가 아니라 [[learners|학습자 집단]]을 이름짓습니다. 하나의 자료는 여러 구간을 동시에 가질 수 있습니다. 교사 교육은 구간이 아닙니다. 그것은 전문 직업 분야이며, 학부와 대학원 과정(예비 교사) 그리고 k 12와 성인 학습(현직 교사)을 관통하기 때문에 [[discipline-specific-aied|학문 분야]] 아래에 태그됩니다.
 
-구간 페이지들이 심층 작업을 담당하며, 이 영역에 관한 어떤 읽기에도 함께해야 합니다. 학교 시절 안에서는 [[early-childhood-elementary-ai-education|유아 교육]](취학 전과 첫 학년들), [[primary-education|초등 교육]](대략 5~11세), [[secondary-education|중등 교육]](중학교와 고등학교를 함께)이 있으며, [[k-12]]가 구간을 가로지르는 발견들을 담습니다. 대학 교육 안에서는 [[higher-ed|고등교육]]이 우산이고, [[undergraduate-education|학부 교육]]은 외부 판단 아래의 강의 이수를, [[graduate-education|대학원 교육]]은 지도, 연구 훈련, 전문 프로그램을 다룹니다. 두 사다리 밖에는 [[adult-learning|성인 학습]], [[vocational-education|직업 교육]], [[special-education|특수 교육]], [[teacher-education|교사 교육]]이 있습니다.
+구간 페이지들이 심층 작업을 담당하며, 이 영역에 관한 어떤 읽기에도 함께해야 합니다. 학교 시절 안에서는 [[early-childhood-elementary-ai-education|유아 교육]](취학 전과 첫 학년들), [[primary-education|초등 교육]](대략 5~11세), [[secondary-education|중등 교육]](중학교와 고등학교를 함께)이 있으며, [[k-12]]가 구간을 가로지르는 발견들을 담습니다. 대학 교육 안에서는 [[higher-ed|고등교육]]이 우산이고, [[undergraduate-education|학부 교육]]은 외부 판단 아래의 강의 이수를, [[graduate-education|대학원 교육]]은 지도, 연구 훈련, [[professions-education|전문 프로그램]]을 다룹니다. 두 사다리 밖에는 [[adult-learning|성인 학습]], [[vocational-education|직업 교육]], [[special-education|특수 교육]], [[teacher-education|교사 교육]]이 있습니다.
 
 ## 어떤 구간을 다른 구간과 구별하는 것
 

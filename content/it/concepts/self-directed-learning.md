@@ -1,7 +1,7 @@
 ---
 title: Apprendimento autodiretto
 created: "2026-10-14T22:02:00-04:00"
-updated: "2026-11-29T15:57:30-05:00"
+updated: "2026-12-10T20:39:56-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [matt-pocock-skills]
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -55,8 +55,9 @@ La ricerca documenta entrambi i lati della relazione tra IA generativa e SDL.
 - **Gli studenti vogliono un compagno di pensiero, non un oracolo.** Gli studenti adulti intervistati volevano che l'IA sollecitasse la riflessione e verificasse, anziché fornire risposte, e che li lasciasse al controllo del [[recommender-systems-and-learning-paths|percorso di apprendimento]] anziché prescriverlo ([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 
 - **Delegare la scelta dell'obiettivo non è lo stesso che sostenerla.** Fissare l'obiettivo è l'atto centrale dello studente, e le evidenze del benchmark dicono che i modelli lo fanno diversamente. Contro 175 esseri umani, GPT-5, Claude Sonnet 4.5 e Qwen3 32B hanno riselezionato l'obiettivo precedente in 0,93, 0,93 e 0,94 delle prove, contro 0,54 ± 0,18 per le persone. L'entropia degli obiettivi era da 0,12 a 0,20 contro 1,67 ± 0,14, e i prompt di catena di pensiero e di persona non hanno colmato il divario. Un sistema che propone cosa imparare dopo riproduce una ricerca più ristretta di quella dello studente che sostituisce ([[llm-goal-selection-self-directed-learning-2026|Molinaro et al., 2026]]).
+- **Il divario di costo tra rispondere e verificare è proposto come il meccanismo dietro quella deriva.** Wang (2026) sostiene che un'interfaccia rende l'acquisizione della risposta quasi gratuita mentre la verifica resta costosa, e chiama quella differenza asimmetria del costo di interazione — tempo, operazioni e sforzo soggettivo confrontati dentro lo stesso compito ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). Il contributo è una revisione narrativa di 31 fonti senza dati propri, e propone tre proposizioni falsificabili: un costo di verifica atteso più alto aumenta l'adozione non verificata, la ricerca delle fonti integrata nell'interfaccia migliora la prestazione successiva senza IA, e le regole di valutazione moderano la scelta. La conseguenza è che l'erosione sta nell'interfaccia e nelle regole di voto, non solo nella disponibilità del discente a verificare.
 
-- **L'uso acritico mina l'SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] mostrano che l'**uso acritico dell'IA generativa** — adottare gli output dell'IA senza valutazione critica — danneggia significativamente l'SDL degli studenti della laurea triennale sia direttamente sia attraverso l'erosione dell'[[self-efficacy|autoefficacia]] e della [[motivation|motivazione]] (il modello spiegava il 75,3% della varianza dell'SDL; TUGA β = −0,42). L'effetto negativo sulla motivazione era più forte per gli studenti di sesso maschile e sull'autoefficacia più forte per quelli di sesso femminile. Questo si collega al rischio più ampio di [[cognitive-offloading|eccessiva dipendenza]] documentato in questa base di conoscenza.
+- **L'uso acritico mina l'SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]] mostrano che l'**uso acritico dell'IA generativa** — adottare gli output dell'IA senza valutazione critica — danneggia significativamente l'SDL degli [[undergraduate-education|studenti della laurea triennale]] sia direttamente sia attraverso l'erosione dell'[[self-efficacy|autoefficacia]] e della [[motivation|motivazione]] (il modello spiegava il 75,3% della varianza dell'SDL; TUGA β = −0,42). L'effetto negativo sulla motivazione era più forte per gli studenti di sesso maschile e sull'autoefficacia più forte per quelli di sesso femminile. Questo si collega al rischio più ampio di [[cognitive-offloading|eccessiva dipendenza]] documentato in questa base di conoscenza.
 
 - **Gli strumenti generalisti servono come ausili per lo studio autodiretto.** In una revisione di scoping sull'IA nell'[[medical-education|educazione medica e delle professioni sanitarie]] nei paesi a basso e medio reddito, gli studenti dei contesti a reddito medio-basso e medio-alto hanno usato ChatGPT, Google Bard e Perplexity per l'apprendimento autodiretto, l'analisi di scenari di caso, la generazione di item, i compiti linguistici e la comunicazione educativa ([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). Gli studenti dei paesi a basso reddito si rivolgevano a strumenti conversazionali accessibili come Snapchat AI per i compiti, la preparazione agli esami e la scrittura accademica.
 

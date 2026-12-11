@@ -1,6 +1,7 @@
 ---
 title: Tathmini Binafsi
 created: "2026-10-13T06:20:00-04:00"
+updated: "2026-12-11T00:00:55-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -11,7 +12,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -49,7 +50,7 @@ Zote mbili ni muhimu katika [[assessment|ubunifu wa tathmini]] wa zama ya AI, na
 
 Mazoezi yanayoangukia chini ya kichwa hiki ni ya kawaida: kujipima alama kulingana na rubriki, mapitio ya raswi yako mwenyewe kabla ya kuwasilisha, kujikagua kwa ufumbuzi wa matatizo, [[reflection|ilani za tafakari]] zinazoonyesha kile mwanafunzi angeyafanya tofauti, na kazi za utabiri ambapo mwanafunzi anakadiria utendaji wake kisha akalinganisha. Kusudi lao ni la kimaendeleo. Mwanafunzi anayepitia raswi yake mwenyewe kulingana na vigezo anazoeza tathmini ambayo mapitio ya marika na maoni ya mkufunzi pia hufunza, na anajenga kiwango cha ndani atakachotumia wakati hakuna anayemtazama.
 
-Ushahidi kwamba mbinu inafanya kazi, na kuhusu ni toleo lipi linalofanya kazi, unatokana hasa na uandishi na utafiti wa kujifunza kwa kujidhibiti. Katika utafiti wa kulinganisha wa ujuzi wa maoni, wanafunzi wa mwaka wa kwanza wa chuo kikuu (N = 118 nchini Uchina, 56 katika kikundi cha GenAI na 62 katika kikundi cha marika) walipitia mizunguko mitatu ya tathmini binafsi katika semesteri moja. Faida ya kikundi cha GenAI juu ya kikundi cha marika ilikuwa ndogo, pointi 0.17 za skela tu (partial eta squared = 0.03), na hitimisho la kivitendo la utafiti ni lile linalojirudia: tathmini binafsi inahitaji ngazi za msaada. Rubriki zilizofunzwa mapema, miongozo ya ilani, na karatasi za kazi ndizo zinazotenganisha mzunguko wa tathmini binafsi unaojenga [[feedback-literacy|ujuzi wa maoni]] na ule unaozalisha [[cognitive-offloading|kupunguza mzigo wa kiakili]].
+Ushahidi kwamba mbinu inafanya kazi, na kuhusu ni toleo lipi linalofanya kazi, unatokana hasa na uandishi na utafiti wa kujifunza kwa kujidhibiti. Katika utafiti wa kulinganisha wa ujuzi wa maoni, wanafunzi wa mwaka wa kwanza wa [[undergraduate-education|shahada ya kwanza]] (N = 118 nchini Uchina, 56 katika kikundi cha GenAI na 62 katika kikundi cha marika) walipitia mizunguko mitatu ya tathmini binafsi katika semesteri moja. Faida ya kikundi cha GenAI juu ya kikundi cha marika ilikuwa ndogo, pointi 0.17 za skela tu (partial eta squared = 0.03), na hitimisho la kivitendo la utafiti ni lile linalojirudia: tathmini binafsi inahitaji ngazi za msaada. Rubriki zilizofunzwa mapema, miongozo ya ilani, na karatasi za kazi ndizo zinazotenganisha mzunguko wa tathmini binafsi unaojenga [[feedback-literacy|ujuzi wa maoni]] na ule unaozalisha [[cognitive-offloading|kupunguza mzigo wa kiakili]].
 
 Tathmini binafsi pia ni mahali ambapo mzunguko wa [[self-regulated-learning|kujifunza kwa kujidhibiti]] unakuwa dhidi kama ujuzi badala ya mwelekeo. Katika utafiti wa takwimu wa chuo kikuu, wanafunzi waliopokea mafunzo wazi ya ngazi za msaada zinazozingatia hoja (vidokezo vya hatua kwa hatua na ilani za uthibitishaji) walifanya vizuri zaidi kwenye kazi ya baadaye waliyoijaribu bila msaada wa mfano, na wakaonyesha usawazishaji bora wa tathmini binafsi kuliko wanafunzi waliotegemea mfano bila ukosaji. Sehemu ya kuvutia ni kipimo cha pili: kadirio la kikundi kilichofunzwa kuhusu ufahamu wao wenyewe kulingana vizuri zaidi na kile walichoweza kufanya kweli. Mbinu inayolenga tafakari ilibadilisha sifa ya upimaji ya mwanafunzi.
 

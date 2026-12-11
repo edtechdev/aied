@@ -12,7 +12,7 @@ connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-
 connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026]
 contributors: [editor]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-02T02:25:08-05:00"
+updated: "2026-12-10T22:32:16-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -54,7 +54,9 @@ Rosnąca literatura traktuje SI jako narzędzie *dla* [[environmental-education|
 
 - **Programy nauczania zintegrowane z SI, które budują świadomość zrównoważoności.** [[liu-ai-sustainable-engineering-education-2026|Liu i wsp. (2026)]] proponują ramy AI-SEE (sterowane inteligencją, wzmocnione ekologicznie, wiodące w odpowiedzialności, zintegrowane z praktyką), które włączają SI w [[curriculum-design|program nauczania]] jako poznawcze [[scaffolding|rusztowanie]] i zasób do systemowej analizy zrównoważoności. W studium przypadku inżynierii z 144 studentami ramy te wzmocniły świadomość zrównoważoności i wytworzyły behawioralne [[student-engagement|zaangażowanie]] na poziomie osobistym, akademickim, zawodowym i społecznym, z dyfuzją społeczną poza salą.
 - **SI w edukacji ekologicznej i zrównoważonej.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] stwierdził, że [[learning-design|projektowanie dydaktyczne]] wspomagane SI w ramach ograniczeń pedagogiki zrównoważonego rozwoju poprawiło przepływy pracy nauczycieli i projektowanie [[pedagogy|pedagogiczne]]. [[riandi-teacher-ai-green-energy-education-2026|Riandi i wsp. (2026)]] stwierdzili, że praktyczne korzystanie przez nauczycieli z SI w naukach przyrodniczych i zielonej energii oraz ich udział w opracowywaniu materiałów zgodnych z ESD — bardziej niż abstrakcyjna wiedza o SI lub postawy — przewidywały ich zdolność do integracji SI z [[k-12|edukacją o zielonej energii]].
-- **Zrównoważoność jako projekt oparty na wartościach.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami i Atallah (2026)]] argumentują, że wkład SI w edukację zrównoważoną jest warunkowy i zapośredniczony przez ład: wspiera zrównoważoność tylko wtedy, gdy adopcja jest podporządkowana wyraźnym wartościom edukacyjnym i celom zorientowanym na człowieka, a nie technologizacji i utowarowienia. To wiąże zrównoważoność z [[ethics|etyką]] i [[critical-pedagogy|pedagogiką krytyczną]].
+- **Zrównoważoność jako projekt oparty na wartościach.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami i Atallah (2026)]] argumentują, że wkład SI w edukację zrównoważoną jest warunkowy i zapośredniczony przez ład: wspiera zrównoważoność tylko wtedy, gdy adopcja jest podporządkowana wyraźnym wartościom edukacyjnym i celom zorientowanym na człowieka, a nie technologizacji i utowarowienia. To wiąże zrównoważność z [[ethics|etyką]] i [[critical-pedagogy|pedagogiką krytyczną]].
+
+Dowody na ścieżkę afektywną są cieńsze niż samo ujęcie. W małej demonstracji generatywnie wypełnione obrazy zanieczyszczonego krajobrazu wywołały około dwukrotnie większe pobudzenie elektrodermalne niż prawdziwa fotografia, podczas gdy empatia i poczucie opieki pozostały niezmierzone ([[lim-ai-wearables-environmental-empathy-2024|Lim i wsp., 2024]]).
 
 ## Uczynienie samej SI zrównoważoną
 

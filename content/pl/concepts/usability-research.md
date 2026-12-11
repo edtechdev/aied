@@ -7,9 +7,9 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
-connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026]
+connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-02T02:54:11-05:00"
+updated: "2026-12-10T22:31:30-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -50,6 +50,7 @@ Badania użyteczności i UX odpowiadają na pytania typu: czy studenci potrafią
 - **Ocena narzędzi AI do uczenia się.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] i [[anvil-ai-educational-animations|animacje edukacyjne]] są oceniane pod kątem użyteczności i UX.
 - **Interakcja człowiek–robot i [[conversational-ai|AI konwersacyjnej]].** [[icub-humanoid-storytelling-llm-hri-2025|Badanie humanoida opowiadającego historie]] jest wyraźnym badaniem użyteczności interakcji napędzanej przez [[llm|LLM]]; [[conversational-ai-agents-umbrella-review-2026|przegląd parasolowy agentów AI konwersacyjnej]] wskazuje użyteczność i jakość interakcji jako powracający temat.
 - **Projektowanie i doskonalenie.** Ustalenia o użyteczności zasilają iteracyjne projektowanie (zob. [[design-thinking|myślenie projektowe]] i [[learning-design|projektowanie uczenia się]]), ulepszając narzędzia przed testami skuteczności lub równolegle z nimi.
+- **Atrybuty użyteczności jako diagnoza porażki projektowej.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] przekierowuje pięć atrybutów Nielsena — łatwość nauczenia się, wydajność, zapamiętywalność, błędy i satysfakcję — na edukacyjne agenty SI. Jej argument jest taki, że luka w którymkolwiek z nich to porażka uczenia się wpisana w artefakt, a nie niewłaściwe użycie go przez studenta. Typologia jest pojęciowa i nie proponuje żadnych miar.
 - **Jedno narzędzie w różnych kontekstach i sufit, który je ogranicza.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça et al. (2026)]] utrzymali stały obszar, zadanie i narzędzie, zmieniając poziom edukacyjny, więc oceny 144 studentów dotyczące 893 odpowiedzi zwrotnych i 237 raportów porównują konteksty, a nie dyscypliny — i tylko postrzegana trafność różniła się między poziomami. Badanie nazywa też granicę tego typu oceny użytkowników: 72.2 do 86.4 procent studentów miało średnią co najmniej 4 z 5, a autorzy stwierdzają, że ich nieistotne różnice nie ustanawiają równoważności, ponieważ z góry nie ustalono marginesu.
 - **Projekt oceniających raportowany jako część wyniku.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] zlecili 25 ekspertom dopasowanym dziedzinowo ocenę 92 zregenerowanych wykładów według [[rubrics|rubryki]] zakotwiczonej na „jakości standardowego wykładu [[online-teaching-and-learning|MOOC]]", przypisując każde wideo jednemu recenzentowi (k = 1), aby rozłożyć panel na większą część zbioru wykładów, zamiast zbierać powtórne oceny. Kompromis jest modelowany, a nie ukrywany: model z losowym wyrazem wolnym przypisuje około 35 procent wariancji resztowej recenzentowi (ICC = 0.35), a przedziały są klastrowane po recenzencie, co pozwala panelowi ekspertów zaraportować „87 procent na poziomie progu lub powyżej" z uczciwym zakresem.
 

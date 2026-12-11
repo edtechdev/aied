@@ -2,9 +2,9 @@
 connected_resources: [matt-pocock-skills]
 title: "یادگیری خودگردان (Self-Directed Learning)"
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T18:15:32-05:00"
 translation_of: "concepts/self-directed-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [agency]
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -48,6 +48,7 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 - **واگذاری انتخاب هدف با پشتیبانی از آن یکی نیست.** تعیین هدف کنش هسته‌ای یادگیرنده است، و شواهد محک نشان می‌دهد مدل‌ها آن را به‌گونهٔ دیگری انجام می‌دهند. در برابر 175 انسان، GPT-5، Claude Sonnet 4.5 و Qwen3 32B هدف پیشین را در 0.93، 0.93 و 0.94 کوشش‌ها دوباره برمی‌گزیدند، در برابر 0.54 ± 0.18 برای افراد. آنتروپی هدف 0.12 تا 0.20 در برابر 1.67 ± 0.14 بود، و promptهای زنجیرهٔ تفکر و پرسونا این شکاف را نبستند. سامانه‌ای که پیشنهاد می‌دهد چه چیزی را بعد بیاموز، جست‌وجویی تنگ‌تر از یادگیرنده‌ای که به‌جای او می‌ایستد بازتولید می‌کند ([[llm-goal-selection-self-directed-learning-2026|Molinaro و همکاران، 2026]]).
 
 - **استفادهٔ بی‌اندیشه SDL را تضعیف می‌کند.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao و Gu (2026)]] نشان می‌دهند به‌کارگیری GenAI بدون ارزیابی آنچه بازمی‌گرداند در دو جهت آسیب زد: SDL [[undergraduate-education|دانشجویان کارشناسی]] را مستقیماً پایین آورد و [[self-efficacy|خودکارآمدی]] و [[motivation|انگیزه]] را نیز فرسود (مدل 75.3% از واریانس SDL را توضیح داد؛ TUGA β = −0.42). اثر منفی بر انگیزه در دانشجویان مرد قوی‌تر بود و اثر بر خودکارآمدی در دانشجویان زن. این به خطر گسترده‌تر [[cognitive-offloading|اتکای بیش‌ازحد]] می‌پیوندد.
+- **شکاف هزینهٔ میان پاسخ‌دادن و بررسی‌کردن به‌عنوان سازوکار پشت این رانش پیشنهاد می‌شود.** Wang (2026) استدلال می‌کند که یک رابط، دستیابی به پاسخ را تقریباً رایگان می‌کند در حالی که راستی‌آزمایی گران می‌ماند، و این تفاوت را عدم‌تقارن هزینهٔ تعامل می‌نامد — زمان، عملیات و تلاش ذهنی که درون یک تکلیف واحد مقایسه می‌شوند ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). مقاله مروری روایی بر 31 منبع است و دادهٔ خودش را ندارد، و سه گزارهٔ ابطال‌پذیر پیشنهاد می‌کند: هزینهٔ انتظاری بالاترِ راستی‌آزمایی پذیرشِ راستی‌آزمایی‌نشده را بالا می‌برد، یافتن منبعِ تعبیه‌شده در رابط عملکرد بعدی بدون AI را بهبود می‌دهد، و قواعد ارزیابی این انتخاب را تعدیل می‌کنند. پیامد آن این است که فرسایش در رابط و در قواعد نمره‌دهی می‌نشیند، نه فقط در آمادگی یادگیرنده برای بررسی کردن.
 
 - **استفادهٔ بی‌هدایت در مقیاس جمعیت.** در میان 4,062 دانش‌آموز در 136 دبیرستان آلمانی، استفادهٔ GenAI برای تمام کردن تکلیف و برای یادگیری هر دو در یک سال تحصیلی افزایش یافتند (d = 0.35 و 0.33)، و تنها 5% دانش‌آموزان هرگز از ابزارها بهره نبردند؛ پیشرفت پیشین پایین‌تر استفادهٔ بیشتر بعدی را در همهٔ شش درس پیش‌بینی کرد، با این حال هیچ‌یک از دو شکل استفاده پیشرفت بعدی را پیش‌بینی نکرد ([[scherer-self-directed-genai-use-secondary-2026|Scherer و همکاران (2026)]]).
 

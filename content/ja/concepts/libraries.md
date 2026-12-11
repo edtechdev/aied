@@ -12,9 +12,9 @@ level: [higher ed, adult learning]
 page_kind: [synthesis]
 confidence: medium
 connected_resources: [public-ai-libraries]
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:53:51-05:00"
 translation_of: "concepts/libraries"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 調査研究において繰り返し現れる制約は職員の能力である。ナイジェリアの38機関にわたる412名の大学図書館員を対象に、情報リテラシーおよびAI指導における[[student-engagement|学生エンゲージメント]]戦略が調査されており、図書館が求める介入として職員育成が複数のレビューで繰り返し挙げられている([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]])。実務上の問いは、職員を研修するかどうかではなく、その研修が図書館の実施を決めたサービスに結び付いているかどうかである。
 
 職員配置こそ、レビューが置換の語りと食い違う点である。[[kolawole-ai-library-employment-competencies-review-2026|Kolawole and Osuagwu (2026)]]は、1,684 件の記録を 42 件の研究に絞り込む PRISMA 検索を行い、置換ではなく役割の変容を見いだした。AI 司書という専任の職、レファレンス、指導、メタデータ、管理の業務に吸収された AI の職務、そして AI と[[statistics-and-data-science-education|データリテラシー]]、機械の出力に対する[[critical-thinking|批判的評価]]が中心となる五つの反復的な能力のクラスタである。研修についての知見こそ実践的である。文献は[[professional-training|再技能化]]を期待する一方で、それに対する組織的な支援をほとんど報告していない。
+
+その文献は再技能化を、利用可能か不在かとして数えていますが、単一機関の論考は、誰がその内側にいるのかを問います。Murphは、図書館職員向けのプログラムが意味するのは管理者と[[librarians|図書館員]]であり、道具がいま届く仕事の多くを担う支援職員やワークスタディの学生職員は外に置かれていると論じます——改訂された1938年公正労働基準法の下で雇用者であり、図書館がその低賃金の時間に依存している学生たちです。断る力が最も弱い人々にAIツールを試すよう求める上司は、採用を、最も立場の弱い人々の上での試験運用に変えてしまいます。だからこそ研修の空白は、まず時間の問題ではなく、誰が職員として数えられるのかという問題なのです（[[murph-ai-labor-academic-libraries-2025|Murph（2025年）]]）。
 
 ## AI の問いとしての公共アクセス
 

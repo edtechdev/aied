@@ -1,7 +1,7 @@
 ---
 title: 개인화 학습
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:56:59-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ connected_articles: [aybar-bellido-genai-individualization-sustainable-higher-ed
 
 ### 종단적 메모리(PersonaVLM → 교육)
 
-Nie 외(2026)는 상호작용에 걸쳐 페르소나 일관성을 유지하는 [[multimodal|멀티모달 AI]] 장기 메모리 구조(PersonaVLM)를 개발했습니다. 교육에 대응되면, 이것은 학습자의 [[misconceptions|aI에 대한 오개념]], 선호하는 설명, 진도 이력을 세션을 걸쳐 기억하는 교습 시스템을 가능하게 하여, 상태를 갖지 않는 [[conversational-ai|챗봇]] 튜터의 중대한 결핍을 다룹니다.
+Nie 외(2026)는 상호작용에 걸쳐 페르소나 일관성을 유지하는 [[multimodal|멀티모달 AI]] 장기 메모리 구조(PersonaVLM)를 개발했습니다. 교육에 대응되면, 이것은 학습자의 [[misconceptions|AI에 대한 오개념]], 선호하는 설명, 진도 이력을 세션을 걸쳐 기억하는 교습 시스템을 가능하게 하여, 상태를 갖지 않는 [[conversational-ai|챗봇]] 튜터의 중대한 결핍을 다룹니다.
 
 ### 에이전트 네이티브 개인화 기반(DeepTutor)
 
@@ -109,6 +109,8 @@ Bernstein와 Sibia(2026)는 흥미 개인화와 전문성 개인화를 구분합
 개인화가 인간 발표자를 능가할 수 있습니다: 큰 온라인 강의(493명 응답)에서 학생들은 AI 생성 개인화 영상을 비개인화 인간 녹음 영상보다 높게 순위 매겼고(평균 순위 2.26 대 2.69), 88.4%가 어떤 개인화 영상을 1위로, 인간 녹음은 73.8%가 그랬습니다([[personalized-ai-generated-videos-preference-2026|Tomlinson 외(2026)]]).
 
 개인화는 세 학습자 변수를 실제 제2언어 플랫폼에서 하나의 파이프라인으로 조립할 수도 있습니다. [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi 외(2026)]]는 NedBox 로그 7,346명 학습자의 선호, 숙달도, 참여 모형을 결합합니다. 가벼운 EASE 추천기로 자료 순위를 매기고(AUROC 0.955), 상위 10개를 DeepIRT 숙달도 추정으로 다시 순위 매기며(최고 MCC 0.34), 생존 포레스트가 높은 중도 이탈 위험으로 표시한 항목을 걸러냅니다(C-index 0.662). 각 학습자의 진입 난이도는 정답 확률 예측치가 0.75에 가장 가까운 수준으로 설정됩니다.
+
+개인화 시스템이 읽는 선호는 그 시스템이 만들어 낸 선호일 수 있습니다. 공학 학생 61명을 대상으로 한 두 번의 실험실 실험에서, 유사한 추천에 대한 선호는 참가자들이 이미 받은 것과 함께 움직였습니다. 정확도가 없는 집단에서는 중앙값 4.5였고 정확하게 순위가 매겨진 두 집단에서는 모두 6.0이었습니다. 선호를 묻는 질문을 과업 뒤가 아니라 앞에 두는 것도 그것을 움직여, 15명과 16명 집단에서 3.0 대 6.0이었습니다. 진술된 선호에 적응하는 [[recommender-systems-and-learning-paths|추천 시스템]]은 부분적으로 자신이 만들어 낸 노출에 맞추고 있는 것입니다([[songer-choice-diversity-educational-recommender-systems-2024|Songer and Yamamoto, 2024]]).
 
 **생성형 AI는 학습 양식 문제를 결론 없이 다시 엽니다.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela and Kodagoda (2026)]]는 생성형 AI를 VARK, Kolb, Felder-Silverman, Honey & Mumford에 대응시킨 41개 연구를 검토하여, 그 가치가 고정된 양식 선호를 일치시키는 데 있는 것이 아니라 같은 내용을 여러 형식으로 동시에 제공하는 멀티모달 유연성에 있음을 발견했습니다. 이 검토는 학습 양식 이론이 견고한 실증 근거를 갖추지 못했다는 오래된 비판도 함께 기록합니다.
 

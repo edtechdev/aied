@@ -1,9 +1,9 @@
 ---
 title: "Cu omul în buclă"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T17:59:33-05:00"
 translation_of: "concepts/human-in-the-loop-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
 connected_podcasts: [compressed-to-the-middle]
@@ -135,6 +135,10 @@ Cât de puternică este acea protecție depinde de [[automation-bias|părtinirea
 
 [[liu-teachers-detect-ai-factual-errors-2026|Liu et al. (2026)]] au măsurat acea verificare la 303 profesori din ciclul primar care revizuiau douăsprezece răspunsuri IA cu erori plantate: 49,2% nu au semnalat nimic, iar separarea prin detectarea semnalului (d′ = 0.287, c = 1.105) localizează eșecul în reținerea de a semnala, iar nu în incapacitatea de a discrimina.
 
+
+## Dovezi recente
+
+Un caz de practică evaluativă din 2026 a introdus un GPT personalizat în revizuirea de prim nivel a 1.226 de rapoarte instituționale la o singură universitate. Ciclul de prim nivel observat s-a scurtat de la cinci luni la două, iar evaluatorii au estimat că timpul pe raport a scăzut de la 30–60 de minute la aproximativ 15, dar fiecare element de dovadă, scor și comentariu selectat de IA a fost verificat de un om, iar revizuirea de al doilea nivel a rămas neschimbată. Cazul reformulează IA cu omul în buclă ca un multiplicator de capacitate care schimbă compoziția sarcinii — de la localizarea dovezilor și redactarea feedbackului la verificare și judecată —, iar nu doar ca un cost de siguranță. Vezi [[perez-human-in-loop-ai-assessment-review-2026]].
 
 ## Idei greșite frecvente
 

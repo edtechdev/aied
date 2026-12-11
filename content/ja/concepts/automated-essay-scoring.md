@@ -1,7 +1,7 @@
 ---
 title: 自動小論文採点
 created: "2026-10-10T21:52:56-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-10T20:17:53-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, llm, prompt-engineering]
@@ -10,7 +10,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,10 @@ AESは、[[automated-assessment|自動化された評価]]、[[writing-education
 開かれたシステムもまた、この絵の一部です。AiAWEは、LoRAで適応させたGemma-3-27B-itで論証的な小論文を採点し、QWK 0.828、360編の評価用小論文の90.56%で人間の得点の±0.5以内の一致に達しています——そして、LoRAによる適応のもとではモデルの規模が下流の性能を確実には予測しなかったと報告しています([[aiawe-automated-writing-evaluation|Gayed, 2026]])。
 
 - **「最もよく一致するプロンプト済みモデルが、最強の小論文採点者である。」** ASAP 2.0 では、2 人の専門評価者間の公表された一致は **κ 0.745** であり、どのプロンプト済みモデルの点推定もそこに達しませんでした。22 のモデルは **0.155** から **0.727** にわたり、**18** では区間全体が下に位置しました。微調整された DeBERTa の採点器は **0.809** に達し、小論文の長さだけを数える規則は **0.636** で、**22 のうち 16** のモデルを上回りましたが、どのモデルも長さを超える一致を保ちました。[[porcaro-ai-grading-benchmark-2026|打ち破るべきベースラインは、将来のモデルではなく訓練された採点器です]]。
+
+## 最近のエビデンス
+
+2026年のある測定研究は、100本の倫理的推論のエッセイに対して、Microsoft Copilotを10人の人間と並ぶ評価者として加えた。Copilotの厳しさ(+0.73ロジット)は人間の範囲に収まり、その評価尺度も順序づけられていたが、分析的な基準では人間のペアとの完全一致が崩れた(B = .15、C = .19、D = .28)。一方でそれらの基準では係数アルファが上昇した(例えば .85 から .90)。この基準レベルでの分裂は、構造化されたルーブリックの次元には補助的な利用を、解釈を要する次元には人間の判断を支持する。[[liu-copilot-essay-rater-ethical-reasoning-2026]]を参照。
 
 ## よくある誤解
 

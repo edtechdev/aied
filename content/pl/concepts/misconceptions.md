@@ -1,7 +1,7 @@
 ---
 title: "Błędne przekonania na temat SI"
 created: "2026-11-12T04:00:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:42:44-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
-connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026]
+connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 connected_videos: [ai-myths-in-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 ---
@@ -52,7 +52,7 @@ Błędne przekonania na temat SI mają znaczenie, ponieważ są poznawczym preku
 
 ## Czym są błędne przekonania na temat SI
 
-Błędne przekonanie to tu nie sama niewiedza o tym, jak działa model — to aktywnie żywione, często samo-wzmacniające się przekonanie, które wywołuje systematyczne błędy w interakcji uczniów z SI. Są one bezpośrednio analogiczne do błędnych przekonań dziedzinowych badanych w [[learning-sciences|nauce o uczeniu się]]: trwałe, plauzabilne i oporne na korektę, dopóki się ich nie skonfrontuje. Ich korygowanie jest głównym celem edukacji w zakresie [[ai-literacy|kompetencji SI]] i [[trust-calibration|kalibracji zaufania]].
+Błędne przekonanie to tu nie sama niewiedza o tym, jak działa model — to aktywnie żywione, często samo-wzmacniające się przekonanie, które wywołuje systematyczne błędy w interakcji uczniów z SI. Są one bezpośrednio analogiczne do błędnych przekonań dziedzinowych badanych w [[learning-sciences|nauce o uczeniu się]]: trwałe, plauzabilne i oporne na korektę, dopóki się ich nie skonfrontuje. Ich korygowanie jest głównym celem edukacji w zakresie [[ai-literacy|kompetencji SI]] i [[trust-calibration|kalibracji zaufania]]. W klasach informatycznych przybierają konkretne formy: spośród 145 studentów informatyki 56.6% żywiło błędne przekonanie o tym, dlaczego uzupełnianie kodu zawodzi, a 29 sądziło, że narzędzie pobiera zapisany kod innych użytkowników ([[misconceptions-cs-mental-models-code-completion-2026|Nabid i in., 2026]]).
 
 ## Typowe błędne przekonania w kontekstach akademickich
 
@@ -68,6 +68,8 @@ Błędne przekonanie to tu nie sama niewiedza o tym, jak działa model — to ak
 - **Iluzja życzliwości i bezpieczeństwa (dzieci)** — przekonanie, że przyjaźnie wyglądająca SI jest z natury bezpieczna i mniej skłonna do szpiegowania. [[children-ai-safety-misconceptions-2026|Leisten i in. (2026)]] przebadali 71 dzieci w wieku 10–16 lat (*M*wiek = 12,90) i przeprowadzili sześć grup fokusowych (n = 36) wokół [[open-source|open-source'owego]] robota społecznego Blossom, stwierdzając, że podstawowa wiedza o SI rosła systematycznie z wiekiem (*M* = 4,41 z 6; β = 0,17), podczas gdy postawy wobec bezpieczeństwa pozostawały ambiwalentne (ważność *M* = 2,51, obecne bezpieczeństwo *M* = 2,77 w skali 1–4); ujęto to w przekonaniu 12–13-latka, że „może jeśli są dobrymi przyjaciółmi, to nie szpieguje tak bardzo" — obok przekonania, że wiedzę SI można usunąć naciśnięciem przycisku, że hakowanie prowadzi do porwania i że „wifi promieniuje do mózgu".
 
 Szara strefa rzetelności ma strukturę, nie tylko dwie skrajności. Wywiady z 20 studentami, wraz z ich logami czatu i dokumentami kursu, ujawniły pięć odrębnych miejsc, w których żyje polityka dotycząca SI: od intencji kadry, przez formalną politykę i własną politykę studenta, po faktyczną praktykę, a także 23 odrębne racjonalizacje w sześciu klasach ([[student-rationalization-ai-writing|Kim i in., 2026]]). Racjonalizacje były doraźne i retrospektywne, składane, by wyjaśnić użycie, które już się zdarzyło, a nie by nim kierować. Surowy zakaz nie tyle uniemożliwiał użycie, ile intensyfikował konflikt moralny u studentów, którzy chcieli się podporządkować, co przenosi cel korekty z samego brzmienia reguły na miejsce, w którym polityka jest stanowiona.
+
+Uczeń może jednocześnie przeceniać i nie doceniać tej samej maszyny. W grupach fokusowych z dziesięciorgiem australijskich uczniów w wieku od 11 do 13 lat [[mills-genai-misconceptions-middle-school-2026|Mills i Morrison]] odnotowali generatywną SI opisywaną jako wszechwiedzący skarbiec i jako wyszukiwarka internetowa zwracająca najbardziej ufne źródło. Ci sami uczniowie żywili też przeciwne przekonanie, że narzędzie może być tylko tak mądre jak jego użytkownik, a niemal żaden nie wymienił fabrykacji, gdy pytano wprost o ograniczenia. Dotychczasowe ujęcia inwentarzy błędnych przekonań pochodzą w większości ze szkolnictwa wyższego. Wersja ze szkoły średniej I stopnia dodaje model maszyny oparty na wyszukiwaniu, wobec którego ostrzeżenie o halucynacji nie ma do czego się przyczepić.
 
 ## Instytucjonalne i publiczne mity o SI
 

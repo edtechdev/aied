@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -26,9 +26,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-10T22:30:00-05:00"
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
@@ -48,6 +48,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 تأخذ الهلوسة في الذكاء الاصطناعي التعليمي عدة صور موثَّقة في مقالات قاعدة المعارف هذه: دليل موضوعة في [[assessment|تقييم الطالب]]، وتشخيص خاطئ ثقيٍ لمعرفة المتعلّم، وشروحٌ معقولة الصوت وغير صحيحة يقبلها الطلاب حقًّا. ويتضخّم الخطر في التعليم لأن لاتناظر المعرفة بين الذكاء الاصطناعي والمتعلّم يجعل المتعلّم في موضع سيّئ للتحقّق من مخرجات الذكاء الاصطناعي. ووسطٌ آخر هو قراءات المقرّرات المولَّدة بالذكاء الاصطناعي التي تقوم مقام كتاب دراسي: ففي مقرّر للدراسات العليا استبدل نصّه التجاري بهذه الطريقة، حمل نحو 0.80% فقط من 4,487 صفحة مُسجَّلة استشهادًا نصيًا على نمط APA وكانت نصوص DOI غائبةً فعليًا، وبذلك لم يكن يمكن تدقيق معظم الدعاوى من داخل الأثر نفسه ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]). وفجوة قابلية التتبّع هذه متمايزة عن الجواب الخطأ، لأن النصّ يُقرأ وهو ذو سلطة مع أنه يُقدّم وسائل داخلية محدودة للتأكيد.
 
 وتضع مراجعة لـ125 دراسة نطاقًا لشيوع الخطر وفجوة كشفه: فمعدّلات الهلوسة تتراوح بين 10% و40%، مع كشف طلاب الطب أخطاء الذكاء الاصطناعي في 44–55% من المرات فقط ([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]).
+
+**بعض التلفيقات تفشل بصوت عالٍ، وهذا الانقسام يهم.** حيث يكون المخرج قابلًا للتنفيذ، تلتقط سلسلة الأدوات صنفًا من الأخطاء بدل أن يلتقطه القارئ: في مقرر لتطوير البرمجيات مدته 96 ساعة، أشارت المساعدات إلى مكتبات غائبة وابتكرت دوالًا ونقاط نهاية مهجورة في شيفرة صحيحة نحويًا، فظهرت الأخطاء عند الترجمة أو التشغيل. واحتوتها الفرق بالتكامل المستمر والفحص مقابل الوثائق الرسمية والاختبار المستقل لكل نقطة نهاية مقترحة. أما ما أفلت من تلك الفحوص فكان أدقّ — أخطاء منطقية وحالات حدّية مُساء التعامل داخل مخرج يبدو مقنعًا — وهو نمط الفشل الذي يبقى على [[human-in-the-loop-ai|المراجعة البشرية]] أن تلتقطه ([[fontela-schenone-ai-tools-software-development-management-2026|فونتيلا وشينوني، 2026]]).
 
 والخطر يعتمد على اللغة أيضًا: فـ[[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]] وجدا كشفَ الأخطاء قويًّا في الإنجليزية وأضعفَ منه في اليونانية والصينية، مع هلوسة وسوءِ قراءة لنية المؤلف في تغذية التغذية الراجعة المكتوبة بلغة ثانية.
 
@@ -85,3 +87,5 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 - **«الأخطاء بيّنة حين تظهر.»** استطاع ذكاء اصطناعي يشخّص رياضيات مكتوبة بخط اليد **أن يلفّق اقتباسات دليلية لم تكن موجودة وهو يدّعي الثقة**. فالفشل لم يكن جوابًا معقولًا لكنه خاطئ؛ بل كان سندًا مختلقًا يُقدَّم بيقين، وهو أصعب الأنواع كشفًا لأنه يُقرأ كأنه بالضبط الدليل الذي يريده قارئ حصيف.
 - **«المخرَج بلا استشهادات مشكلة تنسيق.»** في مقرّر للدراسات العليا استبدل كتابه التجاري بقراءات مولَّدة بالذكاء الاصطناعي، حمل **نحو 0.80% فقط من 4,487 صفحة مُسجَّلة استشهادًا نصيًا على نمط APA**. فذلك غياب للمصدر على مستوى المجموعة لا سهوٌ عارض، ويعني أن التحقّق لا يجد نقطة بداية.
 - **«الهلوسة مشكلة توليد في النموذج تحلّها النماذج الأحدث.»** يمتدّ نطاق المعدّل بين 10-40% عبر 125 دراسة، وهي خاصية للمهمة والنشر بقدر ما هي خاصية للنموذج. فخفض المعدّل تقدّم حقيقي ولا يغيّر أن القارئ يجب أن يستطيع التحقّق.
+
+معدّلات الخطأ ليست رقمًا واحدًا. تشير مراجعة منهجية لـ53 دراسة تجريبية عن الذكاء الاصطناعي التوليدي في التعليم العالي أجراها [[gaftandzhieva-genai-higher-ed-systematic-review-2026|غافتاندجيفا وزملاؤها]] إلى معدّلات تلفيق خاصة بكل مجال تتراوح بين 12 و28 بالمئة، وإلى أن 16 بالمئة فقط من محتوى المقررات المولَّد استوفى معايير الجودة في المراجعة، وإلى دقة شبه تامة في المهام مغلقة المجموعة انهارت حين خرجت البنود عن توزيع التدريب. يهمّ هذا النمط كل من يضع قاعدة تحقّق: فالنموذج الموثوق في الأسئلة التي طرحتها سلفًا ليس موثوقًا بذلك في التي لم تطرحها.

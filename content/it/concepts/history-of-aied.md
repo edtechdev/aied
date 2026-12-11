@@ -1,14 +1,14 @@
 ---
 title: Storia dell'IA nell'educazione
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T19:46:12-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,7 @@ L'arrivo dell'[[generative-ai|IA generativa]] — un'ampia famiglia che include 
 
 **Un nuovo tipo di capacità.** I sistemi AIED precedenti modellavano la cognizione e fornivano istruzione strutturata (la tradizione di Anderson). Gli LLM eseguono generazione aperta — producendo saggi, spiegazioni, codice e dialogo — il che mette in primo piano l'agentività e la creatività dello studente (la tradizione di Papert) in modi in cui gli ITS precedenti non potevano. È per questo che il momento attuale riaccende la tensione controllo-vs-agentività così nettamente: lo stesso strumento può essere impiegato come tutor intelligente di prossima generazione (controllando gli esiti) o come co-scrittore creativo e compagno di pensiero (amplificando l'agentività).
 
-**Un'inversione dell'equazione dell'accesso.** Storicamente il tutoraggio personalizzato era scarso e costoso; la GenAI ha reso il supporto individuale adattivo quasi gratuito e universale — abbassando drasticamente le barriere di accessibilità e costo che avevano modellato l'AIED precedente. Ma ha anche introdotto nuovi rischi: [[bias-mitigation|bias algoritmico]], [[hallucination-risk|allucinazioni]], sorveglianza, raccolta dati e dequalificazione degli educatori.
+**Un'inversione dell'equazione dell'accesso.** Storicamente il tutoraggio personalizzato era scarso e costoso; la GenAI ha reso il supporto individuale adattivo quasi gratuito e universale — abbassando drasticamente le barriere di accessibilità e costo che avevano modellato l'AIED precedente. Ma ha anche introdotto nuovi rischi: [[bias-mitigation|bias algoritmico]], [[hallucination-risk|allucinazioni]], sorveglianza, raccolta dati e [[deskilling|dequalificazione]] degli educatori.
 
 **Rinnovata attenzione all'alfabetizzazione sull'IA e all'uso improprio.** L'era dell'IA generativa ha reso urgente l'[[ai-literacy|alfabetizzazione sull'IA]] e ha riformulato i dibattiti sull'[[academic-integrity|integrità accademica]] (rilevamento vs. dialogo), rianimando al contempo preoccupazioni di lunga data su automazione, standardizzazione e dipendenza epistemica. Queste sono le espressioni moderne delle tensioni originarie del campo.
 

@@ -2,7 +2,7 @@
 connected_resources: [idstack, lesson-md, master-instructional-design, designing-university-assessment-ai-2027]
 title: הערכה
 created: "2026-10-12T21:26:00-04:00"
-updated: "2026-11-23T12:15:00-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -14,7 +14,7 @@ confidence: high
 methods: [ai-ed-evaluation]
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 translation_of: concepts/assessment
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learners, pedagogical-partnerships, formative-assessment, automated-assessment, authentic-assessment, assessment-validity, educational-measurement, automated-essay-scoring, automated-question-generation, oral-assessment, summative-assessment, item-response-theory, psychometrically-aware-ai, learning-analytics, feedback, feedback-literacy, academic-integrity, ai-detection, ai-ed-evaluation, eportfolio, speech-and-voice-technologies, peer-assessment]
-connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026]
+connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026, mejia-faculty-ai-use-assessment-tasks-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -103,6 +103,7 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
   לכיתות ה'-ה' אינה ברורה.
 - **לולאות משוב:** הערכת בינה מלאכותית מזינה יותר ויותר
   אל [[feedback|לולאות משוב]] הסוגרות את המחזור מההערכה ללמידה.
+- **השימוש המדווח מתרכז בעיצוב ומצטמצם בקצה הניתוח.** בסקר חקרני של 25 חברי סגל בחמש אוניברסיטאות במקסיקו ובצ'ילה, 18 דיווחו על שימוש בבינה מלאכותית בהערכה: 15 לתכנון או לעיצוב פעילויות ו-15 לפיתוח כלים, לעומת חמישה לניתוח תגובות תלמידים ([[mejia-faculty-ai-use-assessment-tasks-2026|Mejía González ואח', 2026]]). פיתוח משאבים (12) היה הסיבה הנפוצה ביותר וביקורת או משוב (5) הרחק מאחור; מבין 14 המשתמשים שהחריגו בינה מלאכותית מלפחות תחום אחד, שבעה ציינו שיקול דעת מקצועי או הקשר. המספרים מתארים מדגם לא-הסתברותי ואינם יכולים לשמש כשכיחות, אך הם מסייגים את הטענה שהשימוש משתרע על פני כל מחזור ההערכה, שכן פרשנות תגובות תלמידים היא המקום שבו השימוש של קבוצה זו צנח.
 - **הרובריקות הופכות קריטריונים שחזורים:** [[rubrics|הרובריקות]] מצהירות על הממדים
   ועל תיאורי הרמות שהופכים קריאה של יצירה לקריאה ניתנת להגנה, והן המפרט שהמודל קורא
   כשהוא מנקד. רובריקות אנליטיות מפרידות ממדים כך שאי-הסכמה ניתנת לאבחון; רובריקות
@@ -154,6 +155,8 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
   90 ימים, והשאירה שיפוטי-הציון עם המעריכים — מופע
   של [[human-in-the-loop-ai|עיצוב הערכה אדם-בתוך-הלולאה]] להסמכות פניות-מקום-עבודה.
   ([[ai-supported-oral-assessment-tvet-2026|Adams, 2026]])
+
+**מורים חלוקים אם בינה מלאכותית יוצרת היא משהו שיש להעריך איתו או מפניו.** ראיונות פנומנוגרפיים עם 30 מורי אוניברסיטה באוסטרליה הפיקו חמש קטגוריות בתחום ההערכה: ביקורת על פלט בינה מלאכותית יוצרת כמניע (7 מורים), ביקורת על דיוקו (3), אבטחת ההערכה מפני שימוש לרעה (8), יעילות בהכנה (8) והימנעות (4) — 33% ממוקדי-סטודנט מול 67% ממוקדי-מורה ([[ellis-university-teacher-orientations-genai-2027|Ellis ואח', 2027]]). אותה חלוקה חזרה על עצמה בתכנון התכנית ובתכונות הבוגר, מה שהמחברים קוראים כנטייה אחת ולא כשלוש החלטות נפרדות.
 
 ## אתגרי תקפות ומדידה
 
@@ -240,6 +243,8 @@ connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-a
 השאלה הבונה בספרות ההערכה של מאגר הידע אינה "כיצד נמנע מתלמידים להשתמש בבינה
 מלאכותית?" אלא "כיצד נאפשר להם להשתמש בה בחשבונה בהקשרים המשקפים את העבודה
 העתידית שלהם?" הדבר מעצב מחדש את ההערכה סביב:
+
+Griffin ו-James מציעים גרסה זמנית של אותו כלל: במקום להחליט אם כלי מותר במשימה, מטלה מסדרת תחילה את הטיוטה הלא-מסויעת של הסטודנט — סדר ה[[productive-failure|ניסיון-לפני-הוראה]] מיושם על שימוש בכלי ולא על הוראה — ואז בחירת כלי, ואז שיפוט אילו המלצות ליישם, ואז אישור בעלות. יחידת הניתוח שלהם היא שימוש ולא כלי, מה שמכניס דוגמאות ומחווני-תשובה לאותה קטגוריה כמו צ'טבוטים, שכן דוגמה שפורסמה מספקת את התשובה שהסטודנט היה אמור לבנות; הם היו מעבירים דוגמאות אחרי הטיוטה הראשונה. המסגרת מוצעת, לא נבדקה בניסוי ([[griffin-silver-platter-productive-struggle-2025|Griffin ו-James, 2025]]).
 
 - **משימות אותנטיות ומבוססות-תהליך** שהופכות את שימוש הבינה המלאכותית לגלוי
   ונמדד. [[authentic-assessment|הערכה אותנטית]] — בחינת ביצוע התלמיד במשימות ראויות
@@ -337,6 +342,10 @@ Copilot Studio) כמרחב חזרה בסיכון-נמוך שבו תלמידים 
   אסינכרוניות הציעו מעורבות גבוהה יותר ונתפסו כרלוונטיות מבחינה מקצועית;
   ו[[graph-its-adaptive-algorithms-2026|מערכות ITS מבוססות-גרף]] משתמשות במעקב
   מצב-ידע מסתגל לספק מידע להערכה.
+
+## עדויות אחרונות
+
+תיאור פרקטי מ-2026 של קהילת פרקטיקה בת חמישה חברים ושנתיים בתחום הבינה המלאכותית וההערכה טוען שבינה מלאכותית אינה יוצרת תפקיד הערכה שישי. במקום זאת היא מכווצת את חמשת התפקידים הקיימים ללולאה הדוקה יותר: פרויקט כתיבה של 25 חברי סגל פספס את הרובריקה שתוכננה אך הפיק משאבי סגל, צ'טבוט צומצם לעוזר לדוח שנתי, ומינוי אוריינות דיגיטלית בוועדת הסגל איבד 53–33 לפני שנוסח מחדש כמסגרת התנדבותית. המקרה תומך בבניית יכולת בתיווך-עמיתים במקום בהמתנה למדיניות מוסדית. ראו [[foster-ai-assessment-leadership-community-practice-2026]].
 
 ## תפיסות מוטעות נפוצות
 

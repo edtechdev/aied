@@ -1,7 +1,7 @@
 ---
 title: Matumizi Mabaya ya AI na Madhara ya Kujifunza
 created: "2026-10-13T06:32:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T22:36:10-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -64,7 +64,7 @@ Dhana ya msingi, iliyoelezewa katika [[genai-performance-vs-learning|Yan (2025)]
 
 ## Utegemezi kama njia ya kuchoka
 
-Matumizi mabaya yanadhuru zaidi ya mafanikio. Dodoso la wanafunzi 276 wa chuo kikuu wa Kichina ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) liliiga utegemezi wa AI kama mpatanishi kati ya rasilimali za ulinzi za mwanafunzi na kuchoka kwa kujifunza, na lilipata lilibeba athari yote: [[self-efficacy|uwezo binafsi wa kitaaluma]] na, kwa udhaifu zaidi, msaada wa [[teacher-role|mwalimu]] zote zilipunguza utegemezi wa AI, ambao kwa upande wake ulitabiri kuchoka. Njia zote mbili zisizo za moja kwa moja zilikuwa na umuhimu na zilikuwa za kupatanisha kikamilifu — athari za moja kwa moja zilikuwa hazina umuhimu mara utegemezi ulipoingia katika mfano — na njia ya uwezo binafsi ilikuwa yenye nguvu zaidi ya zile mbili. Kusomwa pamoja na pengo la utendaji–kujifunza lililo juu, tokeo linaongeza gharama ya matumizi mabaya kutoka maarifa yaliyoharibiwa ya kudumu hadi kuchoka na kutokuwa na mahusiano ya mwanafunzi, na linaweka mkakati katika utegemezi wenyewe badala ya katika matumizi ya AI kama yenyewe: rasilimali zinazotoa ulinzi dhidi ya matumizi mabaya zinaonekana kufanya kazi kwa kuzuia utegemezi, si kwa kupinga athari zake baadaye. Waandishi wanabainisha tahadhari ya upimaji — Kipimo chao cha Utegemezi wa AI kimetoka kwa Mtihani wa Utegemezi wa Intaneti na uhalali wake wa maudhui kwa AI haujathibitishwa — kwa hivyo njia inafaa kutendewa kama nadharia iliyopangwa vizuri badala ya ukubwa wa athari uliokwisha.
+Matumizi mabaya yanadhuru zaidi ya mafanikio. Dodoso la [[undergraduate-education|wanafunzi 276 wa shahada ya kwanza]] wa Kichina ([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]]) liliiga utegemezi wa AI kama mpatanishi kati ya rasilimali za ulinzi za mwanafunzi na kuchoka kwa kujifunza, na lilipata lilibeba athari yote: [[self-efficacy|uwezo binafsi wa kitaaluma]] na, kwa udhaifu zaidi, msaada wa [[teacher-role|mwalimu]] zote zilipunguza utegemezi wa AI, ambao kwa upande wake ulitabiri kuchoka. Njia zote mbili zisizo za moja kwa moja zilikuwa na umuhimu na zilikuwa za kupatanisha kikamilifu — athari za moja kwa moja zilikuwa hazina umuhimu mara utegemezi ulipoingia katika mfano — na njia ya uwezo binafsi ilikuwa yenye nguvu zaidi ya zile mbili. Kusomwa pamoja na pengo la utendaji–kujifunza lililo juu, tokeo linaongeza gharama ya matumizi mabaya kutoka maarifa yaliyoharibiwa ya kudumu hadi kuchoka na kutokuwa na mahusiano ya mwanafunzi, na linaweka mkakati katika utegemezi wenyewe badala ya katika matumizi ya AI kama yenyewe: rasilimali zinazotoa ulinzi dhidi ya matumizi mabaya zinaonekana kufanya kazi kwa kuzuia utegemezi, si kwa kupinga athari zake baadaye. Waandishi wanabainisha tahadhari ya upimaji — Kipimo chao cha Utegemezi wa AI kimetoka kwa Mtihani wa Utegemezi wa Intaneti na uhalali wake wa maudhui kwa AI haujathibitishwa — kwa hivyo njia inafaa kutendewa kama nadharia iliyopangwa vizuri badala ya ukubwa wa athari uliokwisha.
 
 ## Asili ya madhara inayotegemea tathmini
 

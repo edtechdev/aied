@@ -1,14 +1,14 @@
 ---
 title: Wissensstandsverfolgung
 created: "2026-06-23T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-10T17:46:14-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, student-modeling]
 audience: [learners]
 confidence: medium
 translation_of: concepts/knowledge-tracing
-source_updated: "2026-12-09T15:10:00-05:00"
+source_updated: "2026-12-10T08:28:06-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -62,7 +62,7 @@ Knowledge Tracing verwandelt rohe Übungsantworten in Schätzungen dessen, was e
 - **Tracing nur aus Momentaufnahmen.** [[skill-acquisition-without-temporal-info|Nagai et al. (2026)]] leiten eine pseudo-zeitliche Ordnung aus Inklusionsrelationen zwischen den Fähigkeitsmengen der Lernenden ab und behandeln wachsende Fähigkeitsmengen als Lernfortschritt, sodass Momentaufnahmen zu einem einzigen Zeitpunkt weiter verfolgbar bleiben — die Formulierung nimmt aber an, dass Fähigkeiten nie verloren gehen, sodass Einsätze für Lernende, die zurückfallen, zuerst einen expliziten Vergessensmechanismus brauchen.
 - **Die Granularität von Wissenskomponenten ist selbst eine Modellierungsentscheidung.** [[elhefny-knowledge-component-granularity-language-tutoring-2026|El Hefny und Meurers (2026)]] verglichen 19 Wissenskomponentenmodelle über 11 Ebenen einer Sprachtutoring-Hierarchie an 153.819 Erstversuchsantworten von 1.059 Siebtklässlerinnen und Siebtklässlern. Der Gewinner hängt vom Vorhersageziel ab: feinkörnige Actionable Element ID führte die schülerblockierte Vorhersage (RMSE 0,4083), während die semantisch begründete Property ID + Exercise Type die itemblockierte Vorhersage führte (RMSE 0,4243). Feinkörnige Identifikatoren zeigten zudem nahezu null mittlere Lernraten (Actionable Element ID 0,000).
 
-- **Offener Dialog ist der neue Testfall.** Zhou und Kollegen (2026) annotierten 398 Zugpaare aus einem Postgraduiertenkurs in Data Science (43 und 22 Studierende über zwei Semester) und verglichen BKT, PFA, DKT, DKT-Sem und LLM-basierte Modelle auf vierstufigem Teilkredit ([[zhou-knowledge-tracing-conversational-assessment-2026|Zhou et al., 2026]]). Das Teilkredit-LLM-KT-Modell führte die meisten Metriken — RMSE 0,296, AUC 0,656, QWK 0,217 — gegenüber einer AUC von 0,603 beim binären LLM-KT, doch der RMSE blieb zwischen 0,296 und 0,313 gegenüber einer konstanten Baseline von 0,305, und Ereignisse der Hilfesuche trugen nichts bei. Das Signal trug der semantische Gehalt der Beiträge von Studierenden, nicht die Tatsache, dass um Hilfe gebeten wurde.
+- **Offener Dialog ist der neue Testfall.** [[zhou-knowledge-tracing-conversational-assessment-2026|Zhou und Kollegen]] (2026) annotierten 398 Zugpaare aus einem Postgraduiertenkurs in Data Science (43 und 22 Studierende über zwei Semester) und verglichen BKT, PFA, DKT, DKT-Sem und LLM-basierte Modelle auf vierstufigem Teilkredit ([[zhou-knowledge-tracing-conversational-assessment-2026|Zhou et al., 2026]]). Das Teilkredit-LLM-KT-Modell führte die meisten Metriken — RMSE 0,296, AUC 0,656, QWK 0,217 — gegenüber einer AUC von 0,603 beim binären LLM-KT, doch der RMSE blieb zwischen 0,296 und 0,313 gegenüber einer konstanten Baseline von 0,305, und Ereignisse der Hilfesuche trugen nichts bei. Das Signal trug der semantische Gehalt der Beiträge von Studierenden, nicht die Tatsache, dass um Hilfe gebeten wurde.
 
 ## Verhältnis zu anderen Konzepten
 

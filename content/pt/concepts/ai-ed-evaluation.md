@@ -1,7 +1,7 @@
 ---
 title: Avaliação de IA na educação
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-11-29T16:05:24-05:00"
+updated: "2026-12-10T21:35:57-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -121,6 +121,7 @@ Benchmarks condicionados ao contexto são necessários: [[zhang-tutormoments-202
 - **Um mapa bibliométrico pode expor o que uma cultura de avaliação recompensa.** Ao longo de 1.403 publicações de educação médica, os trabalhos mais citados mediam a capacidade do modelo — sobretudo o desempenho do ChatGPT em exames de licenciamento —, enquanto a pesquisa em [[governance|governança]] ficava atrás, de modo que os autores pedem avaliação empírica de frameworks de governança em vez de mais testes de capacidade ([[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram et al. (2026)]]).
 - **Ancore as suítes de avaliação à aprendizagem medida, não a proxies.** Benchmarks de capacidade de ensino, rubricas de pedagogia conversacional e latência do tutor devem ser validados contra ganhos de aprendizagem reais em vez de tratados como substitutos deles, e a latência é ela mesma um eixo de avaliação porque molda se os estudantes se engajam de algum modo ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al., 2026]]).
 - **Avaliações baseadas em julgamento de especialistas precisam de sua própria contabilidade de confiabilidade.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]] pediram a 25 especialistas do domínio que avaliassem 92 [[video-education|vídeos de aula]] gerados contra uma rubrica ancorada na "qualidade de uma aula padrão de [[online-teaching-and-learning|MOOC]]", julgando 87% no nível ou acima da barra (média 3,42 de 5). Cada vídeo foi avaliado uma vez por um único avaliador (k = 1), portanto o desenho distribui o painel pelo corpus ao custo de uma estatística de concordância interavaliadores; um modelo de interceptores aleatórios atribuiu cerca de 35% da variância residual ao avaliador (ICC = 0,35), e o artigo relata intervalos agrupados por avaliador em vez de um único valor de precisão. Uma avaliação construída sobre julgamento de especialistas é tão forte quanto a análise de confiabilidade que publica.
+- Um painel também pode concordar recusando-se a julgar. Três membros do corpo acadêmico de uma instituição terciária neozelandesa avaliaram oito classificações de tarefas de ensino para um framework, devolvendo 83,33% de concordância geral e um kappa de Fleiss de 0,73. O cálculo de marginais fixas contou o "nem concordo nem discordo" compartilhado nos degraus compartilhados do framework como consenso, de modo que a dobradiça não resolvida elevou a estatística em vez de reduzi-la. Com três avaliadores, o intervalo de 95% vai de 0,41 a 1,00, cobrindo de concordância moderada a quase perfeita, de modo que o número estabelece que as categorias eram legíveis, não que a classificação está correta ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh et al., 2025]]).
 
 ## Ideias equivocadas comuns
 

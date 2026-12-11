@@ -1,7 +1,7 @@
 ---
 title: Lisans Eğitimi
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-15T06:35:59-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
-> **Sentez:** Lisans eğitimi, yapay zekânın en büyük sınıflarla ve en standartlaşmış [[assessment|değerlendirme]] ile buluştuğu yerdir: tek bir öğretim elemanının ortak bir rubrik karşısında birkaç yüz öğrenciye ders verdiği, birinci ve ikinci sınıfın geçiş dersleri. Bu düzeydeki denemeler, modelden çok tasarım boyunca ayrışır. Bir dersin kendi pedagojisinden üretilmiş bir eğitim-öğretim aracı, ders içi [[active-learning|etkin öğrenmeyi]] geride bırakırken; iyi temellendirilmiş bir ders asistanı, öğretimsel bütünleştirme olmadan kullanıma sokulduğunda notları ve katılımı düşürdü. En güçlü kanıt, ölçekte [[feedback|geri bildirim]], [[help-seeking|yardım arama]] [[scaffolding|iskeleleri]], doğrulanmış çalışma materyali ve idari son teslim tarihlerini hareketlendiren ulaşımdan oluşur; en zayıf kanıt ise genel bir asistanın öğrencilerin tek başına yapabildiklerini yükselttiği iddialarını ilgilendirir.
+> **Sentez:** Lisans eğitimi, yapay zekânın en büyük sınıflarla ve en standartlaşmış [[assessment|değerlendirme]] ile buluştuğu yerdir: tek bir öğretim elemanının ortak bir [[rubrics|rubrik]] karşısında birkaç yüz öğrenciye ders verdiği, birinci ve ikinci sınıfın geçiş dersleri. Bu düzeydeki denemeler, modelden çok tasarım boyunca ayrışır. Bir dersin kendi pedagojisinden üretilmiş bir eğitim-öğretim aracı, ders içi [[active-learning|etkin öğrenmeyi]] geride bırakırken; iyi temellendirilmiş bir ders asistanı, öğretimsel bütünleştirme olmadan kullanıma sokulduğunda notları ve katılımı düşürdü. En güçlü kanıt, ölçekte [[feedback|geri bildirim]], [[help-seeking|yardım arama]] [[scaffolding|iskeleleri]], doğrulanmış çalışma materyali ve idari son teslim tarihlerini hareketlendiren ulaşımdan oluşur; en zayıf kanıt ise genel bir asistanın öğrencilerin tek başına yapabildiklerini yükselttiği iddialarını ilgilendirir.
 
 ## Düşünülmesi Gereken Sorular
 
@@ -111,7 +111,7 @@ Birinci sınıf öğrencileri, okulda edinilmiş alışkanlıklarla gelir ve ak�
 
 ## Bağlantılar
 
-Lisans, farklı yöntemlerle çalışılan iki band arasında yer alır. [[secondary-education|Ortaöğretim]], zorunlu devamı, aracılık eden bir yetişkini ve sınıfı konuşlandırma birimi olarak varsayar. Lisans öğretimi, kendi saatlerini belirleyen öğrencileri varsayar ve dersi birim olarak ele alır. [[higher-ed|Yükseköğretim]] daha geniş çerçevedir — [[governance|YZ yönetişimi]], [[educational-development|öğretim elemanı gelişimi]], tedarik ve mesleki programlar — ve notlandırma doğruluğu ile [[educational-policy-ai|kurumsal politika]] hakkındaki kanıtların çoğu orada yer alır. [[graduate-education|Lisansüstü eğitim]], çalışma birimini derslerden gözetimli araştırmaya kaydırır; orada soru, yargıya dönüşür. [[education-levels|Eğitim kademeleri]], bantların tam setini ortaya koyar.
+Lisans, farklı yöntemlerle çalışılan iki band arasında yer alır. [[secondary-education|Ortaöğretim]], zorunlu devamı, aracılık eden bir yetişkini ve sınıfı konuşlandırma birimi olarak varsayar. Lisans öğretimi, kendi saatlerini belirleyen öğrencileri varsayar ve dersi birim olarak ele alır. [[higher-ed|Yükseköğretim]] daha geniş çerçevedir — [[governance|YZ yönetişimi]], [[educational-development|öğretim elemanı gelişimi]], tedarik ve [[professions-education|mesleki programlar]] — ve notlandırma doğruluğu ile [[educational-policy-ai|kurumsal politika]] hakkındaki kanıtların çoğu orada yer alır. [[graduate-education|Lisansüstü eğitim]], çalışma birimini derslerden gözetimli araştırmaya kaydırır; orada soru, yargıya dönüşür. [[education-levels|Eğitim kademeleri]], bantların tam setini ortaya koyar.
 
 ## Uygulama için çıkarımlar
 

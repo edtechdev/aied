@@ -1,7 +1,7 @@
 ---
 title: Apprendimento basato sull'indagine
 created: "2026-10-14T22:04:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:06:14-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ L'apprendimento basato sull'indagine si centra sulle domande generate dagli stud
 
 **[[equity-in-ai-education|Equità]] e contesto.** Un framework concettuale collega la co-progettazione con IA generativa alle [[open-education|pratiche educative aperte]] per supportare l'insegnamento STEM guidato dall'indagine in contesti sotto-dotati di risorse, usando [[multilingual-learning|simulazioni]] generate dall'IA, [[simulation|multilingue]], contestualmente rilevanti.
 
-**Confronto di evidenze supportato dall'IA.** [[ai-information-extraction-undergraduate-thesis-2026|An e colleghi (2026)]] mostrano come un sistema di estrazione delle informazioni basato sull'IA sposti la revisione della letteratura degli studenti universitari dalla sintesi verso l'**organizzazione e il confronto delle evidenze** — gli studenti che passano dalla lettura isolata al confronto tra studi e alla giustificazione basata sulle evidenze a supporto dell'apprendimento basato sulla ricerca e del completamento della tesi. Questo concretizza come l'[[generative-ai|IA]] possa fornire impalcatura ai processi di indagine nella ricerca universitaria [[stem-education|STEM]].
+**Confronto di evidenze supportato dall'IA.** [[ai-information-extraction-undergraduate-thesis-2026|An e colleghi (2026)]] mostrano come un sistema di estrazione delle informazioni basato sull'IA sposti la revisione della letteratura degli [[undergraduate-education|studenti universitari]] dalla sintesi verso l'**organizzazione e il confronto delle evidenze** — gli studenti che passano dalla lettura isolata al confronto tra studi e alla giustificazione basata sulle evidenze a supporto dell'apprendimento basato sulla ricerca e del completamento della tesi. Questo concretizza come l'[[generative-ai|IA]] possa fornire impalcatura ai processi di indagine nella ricerca universitaria [[stem-education|STEM]].
 
 ## Perché l'apprendimento basato sull'indagine conta per l'integrazione dell'IA
 
@@ -71,6 +71,8 @@ Uno studio sostituisce il facilitatore anziché aggiungere uno strumento accanto
 ### Fallimento produttivo e indagine
 
 Il [[productive-failure|fallimento produttivo (PF)]] è il cugino più strutturato dell'apprendimento basato sull'indagine: gli studenti esplorano problemi e generano soluzioni *prima* dell'istruzione diretta, poi consolidano. Entrambi condividono la premessa che i tentativi generati dallo studente (anche quelli falliti) [[prior-knowledge|attivino le conoscenze pregresse]] e preparino gli studenti a imparare dall'istruzione. La [[research-methods-aied|ricerca]] sull'PF nell'era dell'IA affina come l'IA debba fornire impalcatura all'indagine senza cortocircuitarla: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] derivano principi progettuali dell'IA per preservare la lotta attraverso l'esplorazione dei problemi e la generazione di soluzioni; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] mostrano che i tutor LLM possono essere orientati a trattenere le risposte e a elicitare tentativi multipli; i compiti [[lukesova-clue-before-correction-2026|clue-before-correction]] esemplificano l'impalcatura basata su indizi (vs. diretta) che mantiene gli studenti nel ragionamento. Questi collegano indagine e PF all'imperativo più ampio che l'IA non deve rimuovere le [[desirable-difficulties|difficoltà desiderabili]] attraverso cui si forma l'apprendimento durevole.
+
+Il saggio traccia una distinzione che la sequenza del [[productive-failure|fallimento produttivo]] lascia aperta: tra trattenere la mappa e trattenere l'istruzione. Bauschard concede a Kirschner, Sweller e Clark il punto sui novizi — uno studente che dovrà giudicare la risposta chimica di una macchina deve prima imparare la chimica — quindi la conoscenza consolidata non è ciò che l'indagine rinvia. Ciò che l'adulto trattiene è la cornice degli assunti ereditati, inclusa qualsiasi previsione su quanto varrà il lavoro, mentre la conoscenza necessaria per tentare la domanda viene insegnata apertamente. Trattenere la mappa diventa allora una decisione su quale cornice rimuovere anziché una decisione di insegnare meno ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 In contesti di campo all'aperto lo stesso imperativo diventa spaziale: la GenAI può pre-strutturare ciò che gli studenti notano prima che incontrino l'evidenza, così una sequenza campo-per-prima che trattiene la spiegazione generata fino a quando osservazioni e interpretazioni iniziali sono registrate protegge l'indagine ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

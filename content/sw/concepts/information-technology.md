@@ -1,6 +1,7 @@
 ---
 title: Elimu ya Teknolojia ya Habari
 created: "2026-10-13T05:34:00-04:00"
+updated: "2026-12-10T22:25:00-05:00"
 type: concept
 foundations: [academic-integrity, ai-literacy, cognitive-offloading]
 ethics: [equity-in-ai-education]
@@ -11,7 +12,7 @@ level: [higher ed, adult learning]
 confidence: high
 institutions: [governance]
 translation_of: concepts/information-technology
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -55,8 +56,8 @@ Kilicho mahususi kuhusu AI katika uwanja huu ni kuwa teknolojia ile ile ni maudh
 
 ## Tathmini na upande wa mwanafunzi wa matumizi ya AI ya IT
 
-- **Maswali ya mwanafunzi kama ishara za uchunguzi.** Lee, Atif, na Kang walibainisha maswali 334 halisi ya wanafunzi kutoka kozi 12 za IT katika majukumu matatu ya mafunzo ya [[constructivist|ujenzi wa maarifa]] — mtoaji wa maarifa, mwezeshaji, na mwanafunzi-wenzake — wakifikia lebo ya makubaliano na ukaguzi wa [[human-in-the-loop-ai|binadamu-ndani-ya-mzunguko]] (Fleiss' kappa 0.60 ikipanda hadi 0.83) na kuongeza korpusi hadi maswali 582 yaliyosawazishwa ([[lee-learner-question-types-ai-education-2026|Lee, 2026]]). DeBERTa iliongoza kwa usahihi wa 86.36% na usahihi wa 96.67% kwenye maswali ya ukweli, lakini usahihi wa mwezeshaji ulishuka hadi 78.79%, na BERT iliyorekebishwa kwa ujumla ilifika kurudia kwa 92.00% kwenye vipengele vya mwanafunzi-wenzake kwa usahihi wa 74.19% tu. Makosa yalitokana na ufanano wa dhana kati ya majukumu, nia ya mwanafunzi isiyo wazi, na mifumo ya maneno ya taaluma inayosomwa vibaya kama kina cha kiakili; waandishi wanaonya kuwa ongezeko laweza kuingiza njia fupi za maneno, na korpusi ya wanafunzi 11, ya IT tu haiwezi bado kusambaa kwa sehemu zingine.
-- **Mifano ya akili mikubwa lakini ya kina kidogo.** Kutoka ramani 64 za dhana zilizotumika kutoka wanafunzi 186 wa kwanza katika kozi ya lazima ya maadili ya teknolojia, kategoria tano za mfano wa akili zilitokea: za msingi wa mchakato wa kiufundi, za msingi wa zana ya kielimu, za mpito, zinazojua matokeo, na zilizounganishwa ([[student-mental-models-genai|Ganguly, 2026]]). Kila ramani ilionesha maarifa ya kielelezo, 25 zilionesha ya utaratibu, 17 ya masharti, na 9 tu zilizounganisha zote tatu. Makundi ya kiufundi na ya kisheria-kijamii yalikaa mbali sana, ambao waandishi wanasoma kama [[ai-literacy|ujuzi wa AI]] na ufahamu wa [[ethics|maadili]] unaojitengeneza kando; miongozo inayozingatia uadilifu, wanadai, inashughulikia kipengele kimoja tu cha jinsi wanafunzi wanavyofikiria zana.
+- **Maswali ya mwanafunzi kama ishara za uchunguzi.** Lee, Atif, na Kang walibainisha maswali 434 halisi ya wanafunzi kutoka kozi 12 za IT katika majukumu matatu ya mafunzo ya [[constructivist|ujenzi wa maarifa]] — mtoaji wa maarifa, mwezeshaji, na mwanafunzi-wenzake — wakifikia lebo ya makubaliano na ukaguzi wa [[human-in-the-loop-ai|binadamu-ndani-ya-mzunguko]] (Fleiss' kappa 0.60 ikipanda hadi 0.83) na kuongeza korpusi hadi maswali 582 yaliyosawazishwa ([[lee-learner-question-types-ai-education-2026|Lee, 2026]]). DeBERTa iliongoza kwa usahihi wa 86.36% na usahihi wa 96.67% kwenye maswali ya ukweli, lakini usahihi wa mwezeshaji ulishuka hadi 78.79%, na BERT iliyorekebishwa kwa ujumla ilifika kurudia kwa 92.00% kwenye vipengele vya mwanafunzi-wenzake kwa usahihi wa 74.19% tu. Makosa yalitokana na ufanano wa dhana kati ya majukumu, nia ya mwanafunzi isiyo wazi, na mifumo ya maneno ya taaluma inayosomwa vibaya kama kina cha kiakili; waandishi wanaonya kuwa ongezeko laweza kuingiza njia fupi za maneno, na korpusi ya wanafunzi 11, ya IT tu haiwezi bado kusambaa kwa sehemu zingine.
+- **Mifano ya akili mikubwa lakini ya kina kidogo.** Kutoka ramani 64 za dhana zilizotumika kutoka kwa wanafunzi 86 wa [[undergraduate-education|shahada ya kwanza]] katika kozi ya lazima ya maadili ya teknolojia, kategoria tano za mfano wa akili zilitokea: za msingi wa mchakato wa kiufundi, za msingi wa zana ya kielimu, za mpito, zinazojua matokeo, na zilizounganishwa ([[student-mental-models-genai|Ganguly, 2026]]). Kila ramani ilionesha maarifa ya kielelezo, 25 zilionesha ya utaratibu, 17 ya masharti, na 9 tu zilizounganisha zote tatu. Makundi ya kiufundi na ya kisheria-kijamii yalikaa mbali sana, ambao waandishi wanasoma kama [[ai-literacy|ujuzi wa AI]] na ufahamu wa [[ethics|maadili]] unaojitengeneza kando; miongozo inayozingatia uadilifu, wanadai, inashughulikia kipengele kimoja tu cha jinsi wanafunzi wanavyofikiria zana.
 - **Kanuni zinazojulikana, utiifu usio na uhakika.** Utafiti wa wanafunzi 151 wa kwanza katika programu za Business Information Systems na E-Government uligundua wanafunzi wengi wakitumia GenAI kwa makusudi lakini zaidi ya nusu hawakuwa na uhakika kama matumizi yao yalitiiza kanuni za taasisi, na uhusiano dhaifu hadi wa kati tu kati ya ufahamu wa [[regulation|kanuni]] na tabia halisi, na utegemezi hasa kwa zana zinazopatikana kibinafsi badala ya za taasisi ([[student-regulatory-awareness-genai|Bischof, 2026]]). Kujua kanuni hakukutabiri kwa nguvu kile wanafunzi walifanya.
 
 ## Sera ya taasisi na pengo la utawala

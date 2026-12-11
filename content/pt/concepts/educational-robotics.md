@@ -35,7 +35,7 @@ connected_articles: [pepper-social-robot-formal-education-scoping-review-2026, r
 
 - Um robô na sala de aula acrescenta uma [[community-of-inquiry|presença social]] incorporada que um chatbot numa tela não tem. O que você acha que o corpo físico e as pistas sociais de um robô mudam sobre como os estudantes aprendem, confiam e se engajam — e do que eles poderiam distrair?
 - Robôs sociais usam fala, gestos e personalidade humanizados para ensinar, contar histórias ou ensaiar habilidades sociais. Um robô que parece e age como humano é inerentemente melhor para a aprendizagem, ou essa presença social poderia trazer riscos (desinformação, dependência excessiva, privacidade) que ferramentas apenas de software não trazem?
-- LLMs agora permitem que robôs sociais conversem fluentemente. Se um robô consegue falar como um tutor, o que ainda depende de sua incorporação física — e onde acrescentar um \"corpo\" realmente importa para a aprendizagem versus ser apenas uma novidade?
+- LLMs agora permitem que robôs sociais conversem fluentemente. Se um robô consegue falar como um tutor, o que ainda depende de sua incorporação física — e onde acrescentar um "corpo" realmente importa para a aprendizagem versus ser apenas uma novidade?
 - Pense numa vez em que você aprendeu algo manipulando fisicamente um objeto ou vendo suas ações produzirem um resultado visível. Como programar um robô físico poderia ancorar ideias abstratas (como a lógica de programação) de forma mais eficaz do que escrever código numa tela?
 
 ## Introdução

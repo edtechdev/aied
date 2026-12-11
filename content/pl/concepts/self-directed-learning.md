@@ -8,9 +8,9 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:48:42-05:00"
-updated: "2026-12-02T00:48:42-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -47,7 +47,9 @@ Badania dokumentują obie strony relacji GenAI–SDL.
 - **Uczący się chcą partnera do myślenia, nie wyroczni.** Przepytywani dorośli uczący się chcieli, by AI skłaniała do refleksji i weryfikowała, a nie dostarczała odpowiedzi, i by pozostawiała im kontrolę nad [[recommender-systems-and-learning-paths|ścieżką uczenia się]], zamiast ją narzucać ([[kim-ai-andragogy-2026|Kim i in. (2026)]]).
 - **Delegowanie wyboru celu to nie to samo co jego wspieranie.** Wyznaczenie celu jest rdzeniowym aktem uczącego się, a dowody z benchmarków mówią, że modele robią to inaczej. Wobec 175 ludzi GPT-5, Claude Sonnet 4.5 i Qwen3 32B ponownie wybierały poprzedni cel w 0.93, 0.93 i 0.94 prób, wobec 0.54 ± 0.18 u ludzi. Entropia celu wynosiła 0.12 do 0.20 wobec 1.67 ± 0.14, a prompty łańcucha myśli i persony nie zamknęły luki. System, który proponuje, czego się uczyć dalej, odtwarza węższe poszukiwanie niż uczący się, którego zastępuje ([[llm-goal-selection-self-directed-learning-2026|Molinaro i in., 2026]]).
 
-- **Bezwiedne korzystanie podkopuje SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao i Gu (2026)]] pokazują, że korzystanie z GenAI bez oceniania tego, co zwraca, szkodziło w dwóch kierunkach: obniżało SDL studentów bezpośrednio, a także erodowało [[self-efficacy|poczucie własnej skuteczności]] i [[motivation|motywację]] (model wyjaśniał 75.3% wariancji SDL; TUGA β = −0.42). Negatywny efekt na motywację był silniejszy u studentów płci męskiej, a na poczucie własnej skuteczności u studentek. Łączy się to z szerszym ryzykiem [[cognitive-offloading|nadmiernego polegania]].
+- **Bezwiedne korzystanie podkopuje SDL.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao i Gu (2026)]] pokazują, że korzystanie z GenAI bez oceniania tego, co zwraca, szkodziło w dwóch kierunkach: obniżało SDL [[undergraduate-education|studentów licencjackich]] bezpośrednio, a także erodowało [[self-efficacy|poczucie własnej skuteczności]] i [[motivation|motywację]] (model wyjaśniał 75.3% wariancji SDL; TUGA β = −0.42). Negatywny efekt na motywację był silniejszy u studentów płci męskiej, a na poczucie własnej skuteczności u studentek. Łączy się to z szerszym ryzykiem [[cognitive-offloading|nadmiernego polegania]].
+
+- **Luka kosztowa między udzieleniem odpowiedzi a jej sprawdzeniem jest proponowana jako mechanizm tego dryfu.** Wang (2026) argumentuje, że interfejs czyni zdobycie odpowiedzi niemal darmowym, podczas gdy weryfikacja pozostaje kosztowna, i nazywa tę różnicę asymetrią kosztu interakcji — czas, operacje i subiektywny wysiłek porównywane w obrębie tego samego zadania ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). Artykuł jest przeglądem narracyjnym 31 źródeł, bez własnych danych, i proponuje trzy falsyfikowalne twierdzenia: wyższy oczekiwany koszt weryfikacji podnosi niezweryfikowane przyjmowanie wyników, wbudowane w interfejs wyszukiwanie źródeł poprawia późniejsze wyniki bez SI, a reguły oceniania moderują ten wybór. Jego konsekwencją jest to, że erozja siedzi w interfejsie i w regułach oceniania, a nie tylko w gotowości uczącego się do sprawdzania.
 
 - **Niekierowane użycie w skali populacji.** Wśród 4,062 uczniów w 136 niemieckich szkołach średnich zarówno korzystanie z GenAI zorientowane na wykonanie zadania, jak i na uczenie się wzrosły w ciągu jednego roku szkolnego (d = 0.35 i 0.33), przy czym tylko 5% uczniów nigdy nie używało tych narzędzi; niższe wcześniejsze osiągnięcia przewidywały późniejsze większe użycie we wszystkich sześciu przedmiotach, ale żadna z form użycia nie przewidywała późniejszych osiągnięć ([[scherer-self-directed-genai-use-secondary-2026|Scherer i in. (2026)]]).
 

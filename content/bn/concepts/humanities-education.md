@@ -6,9 +6,9 @@ foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
-updated: "2026-11-29T15:27:55-05:00"
+updated: "2026-12-10T21:13:34-05:00"
 translation_of: "concepts/humanities-education"
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
+technology: [generative-ai]
 ---
 
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
@@ -59,7 +60,7 @@ connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanit
 
 [[corbin-essay-time-genai-2026|Corbin ও অন্যান্য (2026)]] দাবিটি সংকীর্ণ করেন: মূল্যায়িত প্রবন্ধ ইতিমধ্যে সংকীর্ণ হয়ে একটি প্রতিপাদ ও প্রমাণের প্রতিবেদন হয়ে গেছে, তাই জেনারেটিভ এআই যা অনুকরণ করে তা প্রবন্ধ-চিন্তন নয়, একটি প্রতিবেদন-ধরণ। একসঙ্গে পড়লে দুটি অধ্যয়ন বলে দেয় দুর্বল জিনিসটি সেটিই যার চিন্তন ইতিমধ্যে সূত্রায়িত।
 
-প্রাতিষ্ঠানিক কৌশলও নথিভুক্ত। [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] লিংনান বিশ্ববিদ্যালয়কে ডিজিটাল যুগে গবেষণা-নিবিড় উদার-শিল্পকলা প্রতিষ্ঠান হিসেবে পুনঃস্থাপন করতে বর্ণনা করেন, স্নাতক শিক্ষার্থীদের জন্য বাধ্যতামূলক GenAI সাক্ষরতা এবং প্রথম বর্ষের একটি আবশ্যিক কোর্স, যাতে লেটেন্ট স্পেস, ডিফিউশন মডেল, প্রম্পটিং, ফাইন-টিউনিং, পক্ষপাত ও ভুল তথ্য রয়েছে। যুক্তি হলো পরিবর্তনটি বৌদ্ধিক, প্রযুক্তিকেন্দ্রিক নয়।
+প্রাতিষ্ঠানিক কৌশলও নথিভুক্ত। [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] লিংনান বিশ্ববিদ্যালয়কে ডিজিটাল যুগে গবেষণা-নিবিড় উদার-শিল্পকলা প্রতিষ্ঠান হিসেবে পুনঃস্থাপন করতে বর্ণনা করেন, [[undergraduate-education|স্নাতক শিক্ষার্থীদের]] জন্য বাধ্যতামূলক GenAI সাক্ষরতা এবং প্রথম বর্ষের একটি আবশ্যিক কোর্স, যাতে লেটেন্ট স্পেস, ডিফিউশন মডেল, প্রম্পটিং, ফাইন-টিউনিং, পক্ষপাত ও ভুল তথ্য রয়েছে। যুক্তি হলো পরিবর্তনটি বৌদ্ধিক, প্রযুক্তিকেন্দ্রিক নয়।
 
 ## মানবিক শিক্ষাদানকারীদের জন্য প্রভাব
 

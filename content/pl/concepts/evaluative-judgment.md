@@ -1,7 +1,7 @@
 ---
 title: Osąd wartościujący (Evaluative Judgment)
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [academic-integrity, critical-thinking]
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:02:22-05:00"
-updated: "2026-12-01T20:02:22-05:00"
+updated: "2026-12-10T21:59:44-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -71,7 +71,7 @@ Kolejna warstwa dotyczy *źródła* osądu, a nie tylko jego treści. [[student-
 Literatura o [[collaborative-learning|współpracy]] i o ocenianiu dostarcza zbieżnych dowodów, że osąd wartościujący jest *uczalny*, *przemieszczalny* i *projektowalny* — oraz że SI działa w obie strony.
 
 - **Trening oparty na porównaniu mierzalnie go buduje.** W 14-tygodniowym badaniu z 28 przyszłymi [[teacher-role|nauczycielami]] [[ai-internal-feedback-evaluative-judgments|wygenerowane przez SI wzorce mocne, przeciętne i słabe]] zakotwiczyły iteracyjne porównywanie szkiców studentów z punktami odniesienia; przedmiot oceny rozszerzył się z powierzchniowych cech językowych na treść, organizację i spójność — ale rozumowanie pozostało cienkie: uzasadnienie oparte na przykładzie podwoiło się, podczas gdy najbardziej wyrafinowane rozumowanie porównawcze pozostało rzadkie. Osąd można zrusztować w istnienie; nie pojawia się na żądanie, a jakość punktów odniesienia ma znaczenie.
-- **Projekt informacji zwrotnej decyduje, czy przetrwa sprawczość.** Wieloośrodkowy, klastrowy randomizowany eksperyment terenowy z 1 176 studentami pierwszego roku w 48 sekcjach [[genai-feedback-design-multisite-experiment|porównał cztery warunki informacji zwrotnej]] dla argumentacji naukowej: tylko rówieśnicza, bezpośrednia genSI, refleksyjna genSI (najpierw samoocena, potem krytyka) i hybrydowa (samoocena + rówieśnik + genSI). **Warunek hybrydowy dał największy zysk w jakości argumentacji**; bezpośrednia informacja zwrotna od genSI groziła biernym przyswajaniem — studentami outsourcingującymi osąd wartościujący do systemu — podczas gdy projekty refleksyjne i hybrydowe zachowały [[agency|sprawczość epistemiczną]], zmuszając studenta do pierwszej oceny własnej pracy. Głównym ustaleniem autorów jest to, że wartość edukacyjna genSI zależy mniej od dostępu do SI niż od tego, czy środowisko informacji zwrotnej zachowuje sprawczość, osąd i własność w trakcie rewizji.
+- **Projekt informacji zwrotnej decyduje, czy przetrwa sprawczość.** Wieloośrodkowy, klastrowy randomizowany eksperyment terenowy z 1 176 [[undergraduate-education|studentami pierwszego roku]] w 48 sekcjach [[genai-feedback-design-multisite-experiment|porównał cztery warunki informacji zwrotnej]] dla argumentacji naukowej: tylko rówieśnicza, bezpośrednia genSI, refleksyjna genSI (najpierw samoocena, potem krytyka) i hybrydowa (samoocena + rówieśnik + genSI). **Warunek hybrydowy dał największy zysk w jakości argumentacji**; bezpośrednia informacja zwrotna od genSI groziła biernym przyswajaniem — studentami outsourcingującymi osąd wartościujący do systemu — podczas gdy projekty refleksyjne i hybrydowe zachowały [[agency|sprawczość epistemiczną]], zmuszając studenta do pierwszej oceny własnej pracy. Głównym ustaleniem autorów jest to, że wartość edukacyjna genSI zależy mniej od dostępu do SI niż od tego, czy środowisko informacji zwrotnej zachowuje sprawczość, osąd i własność w trakcie rewizji.
 
 - **Narzędzie informacji zwrotnej może zrusztować osąd, podczas gdy nauczyciele zachowują część relacyjną.** W pracy z 21 nauczycielami szkolnictwa wyższego korzystającymi z PolyFeed model wydobył pominięte komponenty (20 z 21 pominęło „Osiągnięcie celu uczenia się"), a 12 przepisało tekst ChatGPT, skupiając się na wymiarze relacji student–nauczyciel ([[learner-centered-feedback-ai|Aldino i in. (2026)]]).
 
@@ -89,6 +89,8 @@ Literatura o [[collaborative-learning|współpracy]] i o ocenianiu dostarcza zbi
 - **Osąd rejestruje się, gdy jest sprzężony z rewizją, a nie tylko obecny.** W grupie 67 przyszłych nauczycieli projektujących plany lekcji z genSI jawna ocena była niemal nieobecna w grupie niższej jakości (0.67 vs 0.00); jakość różnicował dwukierunkowy cykl ocena–rewizja (CE→RE Z = 2.80, RE→CE Z = 2.50) i pętla własna rewizji (RE→RE Z = 4.24) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang i in. (2026)]]).
 - **Kryteria prowadzących można wyeksponować, rewidując wynik SI.** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang i in. (2026)]] wywnioskowali wielokrotnego użytku reguły walidacji z edycji informacji zwrotnej generowanej przez LLM dokonanych przez 16 prowadzących i podnieśli zgodność z ich intencją pedagogiczną z 57% do 91%, dzięki czemu milczące kryteria stały się sprawdzalne, zamiast pozostawać niewypowiedziane.
 - **Pętla, nie lista kontrolna.** Osąd wartościujący SI działa rekurencyjnie: oceń względem kryteriów zawodowych, przyjmij, zrewiduj lub odrzuć i ponów prompt, potem zweryfikuj i uzasadnij, wracając do oceny, dopóki artefakt jest nieodpowiedni ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng i Tang (2026)]]).
+
+- **Udokumentowana koordynacja nie jest dowodem osądu.** Wood (2026) poprosił 15 studentów studiów magisterskich z edukacji o ukończenie etapowego portfolio ze wsparciem człowieka i SI, a następnie przeanalizował 15 końcowych arkuszy okładek wraz z pięcioma wywiadami opartymi na przypomnieniu i dwoma dokładnie zbadanymi kontrastującymi portfolio ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). Czternaście z piętnastu arkuszy okładek raportowało decyzje o przyjęciu, adaptacji lub odrzuceniu, a dwanaście opisało warunkowe zaufanie do SI, jednak dwa kontrastujące portfolio pokazały, że student, który przemyślał sugestię, i ten, który ją wkleił, mogli napisać porównywalne relacje. Konstrukt wytworzony przez analizę — Orkiestracja Uczenia się — to celowa koordynacja przez uczących się, jaką pracę intelektualną zlecić, komu i na jakich podstawach, obejmująca osąd poznawczo-metapoznawczy, epistemiczny i etyczny.
 
 ## Jak niewłaściwe użycie wypiera osąd
 

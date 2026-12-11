@@ -1,7 +1,7 @@
 ---
 title: 학습 과학
 created: "2026-09-17T14:12:00-04:00"
-updated: "2026-11-29T16:08:00-05:00"
+updated: "2026-12-10T18:32:40-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [cognitive-psychology, learning-theories, pedagogy]
@@ -13,7 +13,7 @@ page_kind: [framework, synthesis]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/learning-sciences
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -63,8 +63,10 @@ connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive
 - **역량을 측정하는 일과 그 한계.** [[competent-generative-ai-use-measures-review-2026|Verí(2026)]]는 유능한 [[generative-ai|생성형 AI]] 사용을 위한 도구들을 네 영역 — 지식과 사용, 인식적 감독, 의존 보정, 도구 사용 에이전트의 통제 — 으로 조직하며, 그것들을 하나의 숙련 연속선으로 붕괴시키기를 거부합니다. 자기평정과 실연된 [[ai-literacy|AI 리터러시]] 사이의 동일표본 상관 세 개를 통합하면 r = .055(95% CI [-.047, .156], 보고된 N = 2,765)이며, 저자는 이를 [[self-report-measures|자기평정]]을 수행 점수와 상호교환 가능하게 다루는 것을 거부하기에는 충분하지만 컷오프를 정하기에는 부족하다고 읽습니다. 도구 사용 에이전트가 만들어 내는 결정의 전체 집합을 다루는 검증된 도구는 없었으며, 제안된 계층적 배터리는 설계 가설입니다.
 
 - **학습자 자신의 오프로딩에 관한 자기보고.** [[pause-ai-cognitive-offloading-self-reflection-2026|Alam(2026)]]는 [[cognitive-offloading|인지 오프로딩]] 문헌을 PAUSE로 번역합니다. 네 영역을 가진 브라우저 전용 자기 점검으로, LLM 시대의 모든 문항이 출처에 고정되어 있고, 합산 점수도, 저장도, 운영 환경의 모델도 없습니다; 그 구간은 규준화된 것이 아니라 서술적이며, 그 판독은 평가나 입학, 채용 결정을 정당화해서는 안 됩니다. 명시된 한계가 중요합니다: 오프로딩의 자기보고는 그것이 다루는 능력의 영향을 받기 쉬우며, 의도적으로 AI를 [[scaffolding|비계]]로 사용하는 응답자는 여러 문항에서 오프로딩으로 읽히고, AI와 연관된 오프로딩이 일반적인 기술 의존과 구별되는지는 여전히 열린 문제입니다.
+- 오스트리아 학생 909명을 대상으로 한 [[self-report-measures|자기보고]] 설문은 챗봇 세션에 관한 한 가지 해석만 유용함을 보여 줍니다. 지각된 효율성은 성적을 b = 0.09로 예측한 반면, 처리를 [[cognitive-offloading|위임하는 것]]은 점당 −0.25만큼 성적을 옮겼고, 두 척도는 .51로 상관했습니다([[liebenwein-chatbot-cognitive-offloading-school-performance-2026|Liebenwein 등, 2026]]).
 
 - **인간의 전문성이 놓이는 곳.** [[wang-tutor-copilot-human-ai-live-tutoring-rct-2024|Wang 등(2024)]]은 가장 명확한 분업을 보고합니다: 약 900명의 초보 K-12 튜터와 약 1,800명의 학생을 대상으로 한 두 달간의 [[rct|무작위 대조 시험]]에서, 경험 많은 튜터의 추론에서 끌어낸 실시간 제안은 주제 숙달을 4퍼센트포인트(62%에서 66%, p < 0.01) 높였고, 평가가 낮은 튜터에서는 9포인트 높였으며, 비용은 튜터 1인당 연간 약 20달러였습니다. 제안은 튜터링을 안내 질문 쪽으로 옮겼습니다. 성과는 근접했으며 — 학년 말 시험은 움직이지 않았습니다. [[reichert-human-centered-llm-chatbot-design-teachers-2026|Reichert 등(2026)]]은 교사들이 설계를 통해 같은 입장에 도달함을 발견합니다: [[conversational-ai|챗봇]]을 프로토타이핑한 중등 교사 여섯 명은 경계 지어진 전문가를 명세하여, 권한 경계(학습과 안전에 대한 책임은 위임할 수 없음)와 전문성 경계(모델은 개별 학생에 대한 자신들의 지식을 갖지 못함)를 지니고, 콘텐츠 제시·연습·교정적 [[feedback|피드백]]은 위임하면서 목표 설정과 [[summative-assessment|총괄 평가]]는 유보했습니다.
+- **기술을 겨냥한 [[human-ai-collaboration|협업]]에서 설계 변수는 과제의 분업이 아니라 동반자의 태도입니다.** 한 모형은 LLM이 한 세션 안에서 초심자가 응답하는 가상 학생과, 추론을 설명하라고 요구하는 공동 분석자 사이를 오가게 합니다. 코딩 사례에서 에이전트는 세그먼트 길이를 표준화했고 세 명의 인간 연구자보다 자기 코드를 덜 수정했습니다([[ke-role-fluid-ai-partnership-skills-2026|Ke 등, 2026]]).
 
 - **분야 차원의 역량.** [[sutedjo-faculty-genai-tpack-21-2026|Sutedjo, Chowdhury와 Liu(2026)]]는 생성형 AI에 맞게 적응시킨 [[tpack|TPACK]] 도구로 교수진 127명을 조사했습니다: 내용 지식과 교수 내용 지식은 강한 반면(M = 4.70–5.15) 기술 통합 지식은 현저히 낮았고, 총체적 TPACK은 2.55로 가장 낮았으며, 내용 지식은 어떤 기술 통합 영역과도 상관이 없었고, 세 통합 영역은 서로 너무 높게 상관되어(r = .81–.91) 하나의 요인으로 기능할 수 있었습니다. [[perrotta-zero-shot-governance-2026|Perrotta(2026)]]는 중단된 영국 공무원 프로토타입을 통해 거버넌스 층을 읽는데, 그 코드베이스는 시스템 프롬프트와 상용 모델 위의 검색 파이프라인이었습니다. 그는 기반 모델의 일반성이 [[educational-policy-ai|정책]] 도구로의 신속한 재활용을 가능하게 하는 동시에 이상 출력을 영구적으로 완화만 가능한 위험으로 만든다고 주장합니다 — 루프 안에 앉는 것이 아니라 루프를 들여다보는 감독입니다.
 
@@ -72,7 +74,7 @@ connected_articles: [competent-generative-ai-use-measures-review-2026, deceptive
 
 - **학생이 생성형 모델을 어떻게 사용하는지가 사용 여부보다 중요합니다.** 학부생 교류 50건을 코딩한 결과 64%가 수동적 검토나 거래적 질문이었고 전략적 대화는 36%에 그쳤으며, 성찰 구조화 과제가 그 균형을 대화 쪽으로 옮겼습니다([[three-pathways-student-ai-interaction-2026|Zahra, 2026]]).
 
-- **개인 내 의존은 지각된 [[agency|주도성]]의 하락에 선행합니다.** AI 지원 [[collaborative-learning|협력]] [[writing-education|쓰기]] 강좌에서 85개 고정 집단에 속한 학부생 342명의 세 차례 데이터에서, 평소보다 높은 생성 AI 의존은 이후의 낮은 지각된 인간 주도성을 예측했고, 반대 경로는 더 약했으며 통계적으로 지지되지 않았습니다([[genai-reliance-human-agency-collaborative-learning-2026|Wu와 Lu(2026)]]).
+- **개인 내 의존은 지각된 [[agency|주도성]]의 하락에 선행합니다.** AI 지원 [[collaborative-learning|협력]] [[writing-education|쓰기]] 강좌에서 85개 고정 집단에 속한 [[undergraduate-education|학부생]] 342명의 세 차례 데이터에서, 평소보다 높은 생성 AI 의존은 이후의 낮은 지각된 인간 주도성을 예측했고, 반대 경로는 더 약했으며 통계적으로 지지되지 않았습니다([[genai-reliance-human-agency-collaborative-learning-2026|Wu와 Lu(2026)]]).
 
 - **생성 AI 사용의 분포는 기관의 선택입니다.** [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn과 Rehm(2026)]]은 고등교육 연구 102편을 학생과 시스템 사이에 인식적 작업이 어떻게 분배되었는지로 분류하고, 조력자(Assistant)와 가능하게 하는 자(Enabler) 얽힘이 각각 42.16%로 지배적임을 발견하며, 그 치우침을 기술적 역량이 아니라 기관의 정당성으로 읽습니다.
 

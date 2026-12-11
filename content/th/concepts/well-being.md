@@ -1,7 +1,7 @@
 ---
 title: ความเป็นอยู่ที่ดี (Well-Being)
 translation_of: concepts/well-being
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-05T09:55:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-02T02:54:08-05:00"
+updated: "2026-12-10T21:52:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -79,7 +79,13 @@ updated: "2026-12-02T02:54:08-05:00"
 
 ตัวเลขความชุกที่ชัดเจนที่สุดในสถาบันเดียวมาจากการสำรวจที่มหาวิทยาลัยขนาดใหญ่แห่งหนึ่งในสหราชอาณาจักร ซึ่งหนึ่งในสี่ของผู้ตอบ 2,020 คนรายงานว่าใช้เอไอเชิงสร้างเนื้อหาเพื่อสนับสนุนสุขภาพจิตในหกเดือนที่ผ่านมา [[lambert-genai-mental-health-support-students-2026|Lambert และคณะ (2026)]] พบว่าการใช้กระจุกตัวในกลุ่มนักศึกษาที่มีความเป็นอยู่ที่ดีต่ำกว่า บนมาตรวัดความเป็นอยู่ที่ดีเชิงบวกที่ผ่านการทดสอบความเที่ยง กลุ่มนักศึกษาที่ประกาศว่ามีความพิการ กลุ่มนักศึกษาอายุ 26 ถึง 29 ปี และกลุ่มนักศึกษาที่ระบุว่าตนเป็นชาวเอเชีย — และ 2.7% บอกว่าพวกเขาเคยหันไปพึ่งเครื่องมือนี้ขณะมีความคิดทำร้ายตนเอง นั่นคือเส้นทางการสนับสนุนที่ดำเนินอยู่ภายนอกบริการให้คำปรึกษา ซึ่งเป็นเหตุผลที่ผู้เขียนโต้แย้งว่ามหาวิทยาลัยควรคาดการณ์ล่วงหน้า แทนที่จะมองมันเป็นเรื่องแปลกใหม่ ข้อจำกัดนั้นสูงชัน: สถาบันเดียว อัตราการตอบกลับ 9.1% และการใช้ที่รายงานตนเอง
 
+การทบทวนด้านสุขภาพจิตของเยาวชนให้ภาพด้านการออกแบบของภาพเดียวกัน การทบทวนแบบ PRISMA ของ 57 งานศึกษาว่าด้วยการแทรกแซงสุขภาพจิตดิจิทัลที่ขับเคลื่อนด้วยเอไอสำหรับวัยรุ่นและผู้ใหญ่ตอนต้นในมาเลเซียรายงานว่า การยอมรับเพิ่มขึ้นจาก 8.3% เป็น 36.8% หลังใช้งานในงานศึกษาหนึ่ง และลดลงจาก 53.19 เป็น 44.62 ในอีกงานหนึ่ง บททบทวนอ่านความแตกต่างนั้นว่าเป็นการออกแบบปฏิสัมพันธ์มากกว่าการเปิดรับที่เป็นตัวกำหนดการยอมรับ และจัดระเบียบส่วนที่เหลือรอบการมีส่วนร่วม พันธมิตรทางการรักษา ประสิทธิผล และจริยธรรม (Mohd Shah & Mohd Zaharim, 2026, [*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)) มีข้อควรระวังสองข้อก่อนนำไปใช้สนับสนุนบริการในมหาวิทยาลัย บททบทวนนี้ไม่ตรวจสอบบริบททางการศึกษาและผลการเรียนรู้ใด ๆ จึงพูดถึงการสนับสนุนที่นักศึกษาเอื้อมไปหา มากกว่าการสอน และการประเมินหกข้อของมันให้คะแนนงานศึกษาทั้ง 57 ชิ้นที่รวมอยู่ที่ 100% จึงแยกหลักฐานที่แข็งแรงกว่าออกจากที่อ่อนกว่าไม่ได้
+
 การทบทวนแบบกว้าง (scoping review) ของ 28 งานศึกษาว่าด้วยเอไอสนทนาในอุดมศึกษาพบว่า ความเป็นอยู่ที่ดีในโลกดิจิทัลแทบไม่ถูกพิจารณาเป็นวัตถุประสงค์การออกแบบที่ชัดเจน โดยงานศึกษาส่วนใหญ่ประเมินผลการเรียน ความใช้งานได้ ความพึงพอใจ หรือการยอมรับเทคโนโลยีแทน นั่นคือช่องว่างการประเมินที่หลักฐานทิ้งไว้เปิดอยู่ และหลักการข้อที่สี่ของบททบทวน คือการใช้เอไออย่างรับผิดชอบและความเป็นอยู่ที่ดีในโลกดิจิทัล มีอยู่เพียงเพราะการออกแบบที่ถูกทบทวนไม่ได้ให้สิ่งนี้มา ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]])
+
+ภายใต้การล่มสลายของโครงสร้างพื้นฐาน คำถามเรื่องความเป็นอยู่ที่ดีกลายเป็นว่าศักยภาพจะถูกปลุกให้ทำงานได้หรือไม่ [[al-hroub-gaza-faculty-ai-trauma-underachievement-2026|Al-Hroub และ Shuayb]] สัมภาษณ์คณาจารย์เก้าคนในกาซา และพบว่าพวกเขาอ่านเกรดที่ตกลงของนักศึกษาที่มีศักยภาพสูงว่าเป็นเส้นทางที่ถูกปิดกั้น มากกว่าความสามารถที่สูญหาย และยอมรับการเรียนรู้ที่สนับสนุนด้วยเอไอเพียงในฐานะการเสริมที่มีคำแนะนำ ซึ่งขึ้นอยู่กับไฟฟ้า อุปกรณ์ การเชื่อมต่อ และการให้คำปรึกษา วรรณกรรมด้านความเป็นอยู่ที่ดีว่าด้วยความเครียดและความรู้สึกเป็นส่วนหนึ่งภายในสถาบันที่ยังดำเนินงานอยู่ บันทึกนี้เพิ่มกรณีที่สถาบันเองได้รับความเสียหาย และเครื่องมือที่ต้องใช้ไฟฟ้าและแบนด์วิดท์ไม่สามารถเป็นตัวแทรกแซงได้
+
+ความสัมพันธ์ระหว่างการใช้เอไอกับความเป็นอยู่ที่ดีอาจไม่เป็นแบบทางเดียว [[yang-ai-empowerment-paradox-inverted-u-2026|Yang]] โต้แย้งจากการวิเคราะห์เชิงทฤษฎีมากกว่าข้อมูลใหม่ว่า การเสริมพลังเพิ่มขึ้นขณะที่นักศึกษาประเมินเอไอว่าเสริมสมรรถนะ แล้วจะลดลงเมื่อการมอบหมายงานกัดกร่อนความเป็นตัวของตัวเองและสมรรถนะที่รับรู้ โดยมีภาวะหมดไฟดิจิทัลเป็นขั้นตอนที่เป็นสื่อกลาง และความเชื่อมั่นในตนเองทางวิชาการเป็นขอบเขต ข้อโต้แย้งนี้ยังไม่ผ่านการทดสอบ และผู้เขียนเองก็กล่าวเช่นนั้น แต่มีข้อทำนายที่ฐานหลักฐานปัจจุบันไม่ได้ออกแบบมาเพื่อตรวจสอบ: ว่าการใช้เอไอในปริมาณเท่ากันอาจเป็นประโยชน์ในวิชาหนึ่งและเป็นอันตรายในอีกวิชาหนึ่ง ขึ้นอยู่กับว่านักศึกษาเชื่อว่าตนเองยังทำอะไรอยู่
 
 ## ความเป็นอยู่ที่ดีในฐานะข้อพิจารณาในการออกแบบ
 

@@ -1,7 +1,7 @@
 ---
 title: Ocenianie autentyczne (Authentic Assessment)
 translation_of: concepts/authentic-assessment
-source_updated: '2026-11-30T08:26:04-05:00'
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:38:20-05:00'
-updated: '2026-12-01T17:38:20-05:00'
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*

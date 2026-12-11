@@ -1,7 +1,7 @@
 ---
 title: AI multimodale
 created: "2026-10-14T23:10:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 connected_resources: [splatworks]
 type: concept
 foundations: [ai-education, ai-literacy]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -78,6 +78,8 @@ Quando i tutor basati su LLM devono risolvere problemi che incorporano il signif
 Con le immagini, i modelli di ragionamento o4-mini risolvevano il 57,7% degli item e o3 il 52,4%, contro il 34,0%-42,6% della famiglia non di ragionamento; quando la figura veniva sottratta i modelli rifiutavano anziché indovinare nel 95,4%-98,9% delle esecuzioni — un pattern di astensione che un tutor può trattare come segnale di contesto mancante anziché come errore del discente.
 
 L'implicazione pratica di design è un **checkpoint di ancoraggio visivo** nel tutoring multimodale: un passaggio deliberato in cui il sistema descrive ciò che vede prima di tentare una soluzione, dando allo studente o a un supervisore umano la possibilità di correggere gli errori percettivi.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **Le fotografie sono una prova più dura delle figure renderizzate.** Su 100 problemi di compito fotografati dagli studenti e abbinati a copie digitali pulite, 15 modelli di frontiera hanno perso da 21,0 a 60,0 punti percentuali di accuratezza (media 33,9), e l'87,8 per cento dei fallimenti abbinati sottoposti ad audit era percettivo — glifi mal letti, relazioni spaziali invertite o segni a matita presi per stampa ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu et al. (2026)]] aggiungono un vincolo preliminare: un'equazione, un grafico o un'unità possono comparire in un report senza essere mai stati recuperati dal documento elaborato, quindi un disaccordo con il docente può essere un fallimento di estrazione anziché di ragionamento — il che rende il formato di consegna parte del design della valutazione.
 

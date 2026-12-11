@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: 자기주도 학습
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-11-29T16:05:32-05:00"
+updated: "2026-12-10T20:41:48-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [self-regulated-learning, agency, self-efficacy, motivation, metacognition, cognitive-offloading, ai-misuse-learning-harm, ai-literacy, adult-learning, lifelong-learning, higher-ed]
-connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026]
+connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoughtless-use-self-directed-learning-2026, ai-lifelong-learning-policy, self-directed-growth-generative-ai-learning-analytics, genai-educational-outcomes-meta-analysis, andragogy-cognitive-delegation-genai-2026, kim-ai-andragogy-2026, an-goel-self-directed-modeling-2026, llm-goal-selection-self-directed-learning-2026, ma-ai-medical-education-lmic-2026, wang-genai-self-directed-learning-hci-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -51,7 +51,9 @@ connected_articles: [scherer-self-directed-genai-use-secondary-2026, genai-thoug
 - **학습자는 신탁이 아니라 생각하는 동료를 원합니다.** 면접한 성인 학습자들은 AI가 답을 공급하기보다 성찰을 촉진하고 검증하기를, 그리고 [[recommender-systems-and-learning-paths|학습 경로]]를 규정하기보다 스스로 통제할 수 있게 두기를 원했습니다([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 - **목표 선택을 위임하는 것은 그것을 지원하는 것과 다릅니다.** 이 페이지는 목표를 세우는 일을 학습자의 핵심 행위로 다루며, 벤치마크 근거는 모형이 그것을 다르게 한다고 말합니다. 인간 175명과 비교해 GPT-5, Claude Sonnet 4.5, Qwen3 32B는 이전 목표를 시행의 0.93, 0.93, 0.94에서 다시 선택했으며, 사람은 0.54 ± 0.18이었습니다. 목표 엔트로피는 0.12에서 0.20인 반면 사람은 1.67 ± 0.14였고, 사고 연쇄와 페르소나 프롬프트는 격차를 좁히지 못했습니다. 다음에 무엇을 배울지 제안하는 시스템은 그것이 대신하는 학습자보다 더 좁은 탐색을 재현합니다([[llm-goal-selection-self-directed-learning-2026|Molinaro 등, 2026]]).
 
-- **무분별한 사용은 SDL을 약화시킵니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]]는 **GenAI의 무분별한 사용** — AI 산출물을 비판적 평가 없이 받아들이는 것 — 이 학부생의 SDL에 직접적으로, 그리고 [[self-efficacy|자기효능감]]과 [[motivation|동기]]의 잠식을 통해서도 유의미한 해를 끼친다는 것을 보여 줍니다(모형이 SDL 분산의 75.3%를 설명했습니다. TUGA β = −0.42). 동기에 대한 부정적 효과는 남학생에게서, 자기효능감에 대한 부정적 효과는 여학생에게서 더 강했습니다. 이것은 지식베이스에 기록된 더 넓은 [[cognitive-offloading|과의존]] 위험과 연결됩니다.
+- **무분별한 사용은 SDL을 약화시킵니다.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]]는 **GenAI의 무분별한 사용** — AI 산출물을 비판적 평가 없이 받아들이는 것 — 이 [[undergraduate-education|학부생]]의 SDL에 직접적으로, 그리고 [[self-efficacy|자기효능감]]과 [[motivation|동기]]의 잠식을 통해서도 유의미한 해를 끼친다는 것을 보여 줍니다(모형이 SDL 분산의 75.3%를 설명했습니다. TUGA β = −0.42). 동기에 대한 부정적 효과는 남학생에게서, 자기효능감에 대한 부정적 효과는 여학생에게서 더 강했습니다. 이것은 지식베이스에 기록된 더 넓은 [[cognitive-offloading|과의존]] 위험과 연결됩니다.
+
+- **답하는 것과 확인하는 것 사이의 비용 격차가 그 흐름의 기제로 제안됩니다.** Wang(2026)은 한 인터페이스가 답 획득을 거의 무료로 만드는 반면 검증은 비싸게 남는다고 주장하며, 그 차이를 상호작용 비용 비대칭이라 부릅니다 — 같은 과제 안에서 비교된 시간, 조작, 주관적 노력입니다([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). 이 논문은 자체 데이터 없이 31개 출처를 다룬 서사적 검토이며, 세 가지 반증 가능한 명제를 제안합니다. 검증에 대한 기대 비용이 높을수록 검증 없는 채택이 늘고, 인터페이스에 내장된 출처 찾기가 이후 AI 없이 하는 수행을 개선하며, 평가 규칙이 그 선택을 조절한다는 것입니다. 그 귀결은 침식이 학습자의 확인 의향에만 있는 것이 아니라 인터페이스와 채점 규칙에 있다는 것입니다.
 
 - **범용 도구는 자기주도적 학습 보조 수단으로 쓰입니다.** 저소득 및 중간소득 국가 전반의 [[medical-education|의학 및 보건 전문직 교육]]에서 AI를 다룬 범위 검토에서, 중하위 및 중상위 소득 국가의 학습자들은 자기주도 학습, 사례 시나리오 분석, 문항 생성, 언어 과제, 교육적 의사소통에 ChatGPT, Google Bard, Perplexity를 사용했습니다([[ma-ai-medical-education-lmic-2026|Ma et al. (2026)]]). 저소득 국가의 학습자들은 과제, 시험 준비, 학술 글쓰기를 위해 Snapchat AI 같은 접근 가능한 대화형 도구를 찾았습니다.
 

@@ -6,7 +6,7 @@ foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -26,9 +26,9 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-10T23:15:00-05:00"
 connected_concepts: [learner-identity, learning-theories, constructivist, experiential-learning, embodied-learning, distributed-cognition, collaborative-learning, adaptive-learning, personalized-learning, teacher-role, learning-design, ai-education, virtual-and-augmented-reality]
-connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026]
+connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, vargas-situated-learning-ai-review-2024, genai-educational-outcomes-meta-analysis, li-ai-science-situated-learning-teachers-2025, raffaghelli-situated-ai-ethics-2026, vargas-ai-catalyst-situated-learning-2026, panciroli-ai-literacy-episodes-situated-learning, yasar-llms-iterative-pedagogical-design-2026, yan-domain-grounded-heritage-chatbot-2026, sun-responsibility-orientations-professional-judgment-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -57,10 +57,11 @@ connected_articles: [ai-cosmos-agentic-infrastructure-situated-learning-2026, va
 
 - **الفرص والعوائق.** تجد مراجعة منهجية [[meta-analysis-systematic-review|PRISMA]] لـ60 مقالًا (ثلاثة عقود) أن الذكاء الاصطناعي يستطيع تعزيز التعلّم الموقَّع — عبر أنظمة تكيّفية مكيَّفة على احتياجات الطلاب المتطورة، وتعليم ذكي موقَّع في سيناريوهات أصيلة، وأتمتة المهام الإدارية، ودعم المعلم المدفوع بالبيانات — بينما العوائق الرئيسة هي التعلّم السلبي الأحادي الاتجاه في المدرسة التقليدية، والتركيز المفرط على النتائج المحددة سلفًا، والمعرفة السياقية المحدودة للمعلمين. ويبقى الإرشاد البشري أساسيًا للتأسيس الأخلاقي. ([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **الذكاء الاصطناعي كمُحفِّز يربط التعليم بالواقع.** يستطيع الذكاء الاصطناعي أن يعمل كـ*محفّز* للتعلّم الموقَّع بربط التعليم بالواقع والسياقات الأصيلة، مما يُتيح تعلّمًا مؤسَّسًا على سيناريوهات العالم الحقيقي. ([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **الوسائط المُشتركة في الاستقصاء الأصيل.** في [[science-education|تعلّم العلوم]]، تعمل أدوات الذكاء الاصطناعي (المختبرات الافتراضية، والمحاكاة، والتعليم الذكي) كـ"وسائط مشتركة" تُوسّع التعلّم الموقَّع بإتاحة مجتمعات ممارسة رقمية وعبور للحدود بين المدرسة والعالم الحقيقي والسياقات متعددة المجالات — محوّلةً الطلاب من "متعلّمي معرفة" إلى "ممارسين علميين". ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **الوسائط المُشتركة في الاستقصاء الأصيل.** في [[science-education|تعلّم العلوم]]، تعمل أدوات الذكاء الاصطناعي ([[virtual-labs|المختبرات الافتراضية]]، والمحاكاة، والتعليم الذكي) كـ"وسائط مشتركة" تُوسّع التعلّم الموقَّع بإتاحة مجتمعات ممارسة رقمية وعبور للحدود بين المدرسة والعالم الحقيقي والسياقات متعددة المجالات — محوّلةً الطلاب من "متعلّمي معرفة" إلى "ممارسين علميين". ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **أدوات المنهج [[curriculum-design|الموقَّعة]].** يمكن تطوير [[ai-literacy|ثقافة الذكاء الاصطناعي]] عبر *حلقات التعلّم الموقَّع* — أدوات [[teacher-role|تعليم]] فعالة (توقّع، وأنتج، وتأمّل) تبني كفاءات الذكاء الاصطناعي عبر [[problem-solving|حل المشكلات]] في العالم الحقيقي لا التعليم المجرّد. ([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **التقويم الموقَّع في التعلّم [[design-based-research|القائم على التصميم]].** أسّس [[yasar-llms-iterative-pedagogical-design-2026|Yaşar et al. (2026)]] دراستهما على نظرية التعلّم الموقَّع وبيداغوجيا التصميم التكراري [[pedagogy|البيداغوجية]]، مُقيّمين 80 ملصق تصميم طلابي عبر أدوار المُعلم ومراجع الأقران ومراجع المنح. وأنتج [[prompt-engineering|الاستدعاء]] الواعي بالأدوار تغذية راجعة تقويمية مختلفة كيفيًا — المُعلمون مشجّعون وموجّهون نحو العملية، والأقران داعمون ومحادثيون، ومراجعو المنح رسميون وموجّهون نحو النتائج — وهي فروق كانت معرفية لا أسلوبية فحسب، مبرزةً جوانب مختلفة من ممارسة التصميم. ويُظهر هذا كيف يمكن محاكاة التقويم الموقَّع الخاص بالأدوار بـ[[llm|نموذج لغوي كبير]] عندما يُسند بـ[[rubrics|سلّم تقدير]] دقيق دلاليًا، وكيف ينشأ التقويم في التعلّم القائم على التصميم من المهمة الأصيلة وأدوارها لا منفصلًا عنها.
 - **أخلاقيات الذكاء الاصطناعي الموقَّعة.** الاستدلال الأخلاقي حول الذكاء الاصطناعي هو نفسه يُعامل أفضل معاملةً كـ*موقَّع* — مؤسَّسًا في السياق التاريخي الثقافي والإيكولوجي لا في مبادئ مجرّدة. ([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+- **يتصرّف الحكم المهني فعلًا موقَّعًا لا سمةً مستقرة.** طلب صن (2026) من 487 مدرّسًا في K-12 الحكم على أربعة سيناريوهات تعليمية بالذكاء الاصطناعي التوليدي من حيث الملاءمة المهنية، ثم من حيث نية العمل، فأنتجوا 1,948 ملاحظة مزدوجة. وفي تلك العيّنة غيّر 453 مدرّسًا (93.0 بالمئة) حكمهم مرة على الأقل، مع تباين 0.693 بين المدرّسين و0.628 داخلها ([[sun-responsibility-orientations-professional-judgment-2026|صن، 2026]]). وأخفق التوجّه العام إلى المساءلة في التنبؤ بالحكم على مستوى الحالة (b = −0.033) بينما تنبّأ به النزاهة المهنية (b = 0.289)، وهو ما يدعم تعليم الحكم عبر الحالات لا عبر الاستعدادات.
 
 ويرتبط التعلّم الموقَّع ارتباطًا وثيقًا بـ[[embodied-learning|التعلّم المتجسّد]] (كلاهما يشدد على تأصيل الإدراك في السياق والفعل)، و[[distributed-cognition|الإدراك الموزّع]] (التعلّم الموزّع على الناس والأدوات والسياقات)، و[[experiential-learning|التعلّم التجريبي]]، ونظرية [[constructivist|البنائية]]. وفي تعليم الذكاء الاصطناعي يؤسّس نقد التعلّم المفصول عن السياق والمنزوع التجسيد: فتصميم ذكاء اصطناعي يُبقي المتعلّمين مرتكزين في ممارسة أصيلة يحفظ الموقَّعية التي يقتضيها التعلّم الدائم.
 

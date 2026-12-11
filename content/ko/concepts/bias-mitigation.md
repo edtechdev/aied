@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: 편향 완화
 created: "2026-07-14T10:44:35-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T21:05:35-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-27T01:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -89,6 +89,7 @@ connected_faqs: [ai-bias-fairness-education]
 - **파이프라인 전반의 검증:** [[antiskillbench-persona-skills-privacy-2026|페르소나-역량 검증]]과 가부장적 필터 연구 같은 체계적 검증은, 배포 전에 모델을 여러 정체성 조건에 걸쳐 검증하는 것의 가치를 보여 줍니다.
 - **분석이 확장되는 곳에 공정성 측정은 대체로 없습니다.** 교수 평가에 NLP를 적용한 연구 421편에 대한 PRISMA-ScR 범위 고찰은, 공식적인 공정성 지표가 고작 8편(1.9%)에만 있고 기관 활용 위험은 18편에 나타난 반면, 연구 한계는 70.5%, 프라이버시 보호 조치는 42.3%에 서술되어 있다는 것을 발견했습니다. 저자들은 이 공존을 [[llm|LLM]] 도입이 기술적 도구 범위는 넓히면서도 검증이나 책임 있는 활용 보고에서는 비례하는 성과를 내지 못하는 것으로 읽습니다([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **집단 규모는 불리함의 대리 지표가 아닙니다:** 사후적 공정성 기법 여섯 중 둘은 불리함을 집단 규모로 정의한 탓에 이미 유리한 집단에게 교정을 가했습니다. 관측된 격차에 따라 불리함을 재배정하자 한 기법은 방향을 바로잡았지만, 다른 한 기법은 예측을 뒤집는 사례가 전혀 없었습니다. 이는 사후적 완화가 내세울 수 있는 것의 한계입니다([[fairness-theatre-early-warning-systems-2026|McConvey et al. (2026)]]).
+- 프롬프트 중립성은 이미지 생성에서 고정관념을 없애지 못하고, 그 자리를 옮길 뿐입니다. 학생들이 성별을 전혀 쓰지 않고 프롬프트를 작성한 대학원 미디어 세미나에서, 강의를 하는 교수를 요청하는 일반적인 프롬프트는 세 번의 실행에서 정장을 입은 백인 남성 교수를 돌려주었고, 여성은 네 번째와 다섯 번째 실행에서야 나타났습니다. 비어 있던 범주는 문구가 아니라 훈련 분포에서 채워진 것입니다. 대신 주제를 명시하자 그림이 바뀌었습니다. "페미니즘에 관하여"를 더하자 학자는 슬로건 포스터로 대체되었습니다. 중립적 프롬프팅은 [[generative-ai|모델의 사전 분포]]를 진단하는 도구로 작동할 뿐, 그것을 고치는 해법은 아닙니다([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch 외(2026)]]는 두 예측 데이터셋에서 재가중과 적대적 편향 제거를 비교하여 어느 쪽도 우위를 점하지 못했음을 발견했습니다. 적대적 훈련은 ASSISTments에서 정확도를 높이면서 두 가지 격차 척도를 넓혔고, OULAD에서는 그 양상이 뒤집혔습니다.
 
@@ -115,7 +116,7 @@ connected_faqs: [ai-bias-fairness-education]
 - **시스템을 설명 가능하게 하라:** AI 결정에 대한 투명성은 편향을 발견하고 교정하는 데 필수적입니다.
 - **기술적 완화와 인간의 완화를 결합하라:** 편향 제거 알고리즘과 인간 참여형 감독을 함께 쓰고, 특히 고위험 또는 저신뢰 사안에서는 더욱 그렇게 하라.
 
-이 페이지의 모든 것은 시스템 내부의 편향에 관한 것입니다. [[automation-bias|자동화 편향]]는 그 출력을 읽는 사람의 편향 — 혼자 도달했다면 의심했을 권고를 그대로 받아들이는 것 — 에 관한 것이며, 모델이 정확하더라도 살아남습니다.
+편향 완화는 시스템 내부의 편향에 관한 것입니다. [[automation-bias|자동화 편향]]는 그 출력을 읽는 사람의 편향 — 혼자 도달했다면 의심했을 권고를 그대로 받아들이는 것 — 에 관한 것이며, 모델이 정확하더라도 살아남습니다.
 
 ## 흔한 오해
 

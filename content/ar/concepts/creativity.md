@@ -8,8 +8,8 @@ technology: [generative-ai]
 audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
-source_updated: "2026-11-24T13:05:00-05:00"
-updated: "2026-11-29T12:46:38-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
+updated: "2026-12-10T20:52:23-05:00"
 translation_of: concepts/creativity
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
@@ -31,7 +31,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -87,6 +87,11 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 **قد يقرأ المعلّمون الإبداع باختلاف بحسب السياق.** في دراسة على بلدَين، طلب [[zhang-teachers-judge-creativity-genai-2026|تشانغ وآخرون (2026)]] من 654 معلّمًا في التعليم العالي في الصين والولايات المتحدة الحكمَ على إبداع مُنتَجات الطلاب المدعومة بالذكاء الاصطناعي التوليدي. وشكلت الحداثة والاكتمال والجمالية والأثر نواةً تقويميةً مشتركة، غير أن العينتين وزّعتا الإشارات على نحو مختلف — فخصّ المعلّمون الصينيون التنوّع وقابلية النقل بوزن أكبر، وخصّ المعلّمون الأميركيون الإلهام والأثر — وهو فرق يقرؤه المؤلفون بوصفه مرتبطًا بالسياق لا أثرًا ثقافيًا صافيًا. وأما النقطة العملية فهما: الحكم على إبداع المُنتَج ليس كإسناد الإبداع إلى الطالب، وينفرقان حين يكون المُنتَج مصنوعًا بالذكاء الاصطناعي.
 
+- **طرح المشكلات كمهمة إبداعية.** بين 154 طالبًا ومعلّمًا في تشيلي والمكسيك وبيرو، بلغت نسبة المشكلات المؤلَّفة التي وصلت إلى الحدّ الأقصى من ستة أدلة ضرورية بين 4.0% و10.1%، واتفق مقيّمو النماذج اللغوية الكبيرة مع البشر بكابا موزون تربيعي يفوق 0.30 ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya et al. (2026)]]).
+- **مسار العمل يحدّد الملكية.** في تجربة عشوائية لكتابة الأغاني شارك فيها 380 شخصًا، أبلغ من احتفظوا بالقرارات العاطفية والكلماتية عن ملكية نفسية أقوى وأصالة تعبيرية أعلى، وكانت تفسيراتهم المكتوبة للأغاني أعمق ([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]]).
+
+قد يرتفع السلوك الإبداعي المُبلَّغ عنه دون أن يحكم أحد على المنتجات. ففي [[ochoa-guevara-didactic-orchestration-creative-thinking-2026|دراسة استمرت ستة أسابيع شملت 551 طالبًا]] أُدمجت فيها أدوات الذكاء الاصطناعي في تسلسل تخطيط مرحلي، تحرّك التفكير الإبداعي المُبلَّغ عنه ذاتيًا من 3.45 إلى 3.69 على مقياس من خمس نقاط عبر أبعاده الثلاثة جميعها، وأكبرها في توليد الأفكار، مع جمع المقابلات وملاحظات الدروس. ولم تكن هناك مجموعة مقارنة ولا تقييم مستقل لما صنعه الطلاب، فالتصميم يستطيع أن يُظهر أن الطلاب اعتقدوا أنهم أكثر إبداعًا دون أن يُظهر أن أعمالهم كانت كذلك.
+
 ## الإبداع عبر المجالات
 
 الإبداع ليس قدرة واحدة متجانسة — بل يُتحقق تحققًا مختلفًا في الكتابة والفنون البصرية و[[math-education|الرياضيات]] والحوسبة، ويتفاعل الذكاء الاصطناعي التوليدي مع العملية الإبداعية لكل مجال بطرائق متميزة. وفهم تلك الفروق مهم لتصميم تعلّم مدعوم بالذكاء الاصطناعي يحمي الفعل الإبداعي الأساسي لكل مجال بدلًا من تجاوزه.
@@ -99,6 +104,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 
 - **قد يُنزل مسار تصميم بالـ GenAI الثقة الإبداعية بينما يثبت الأداء.** في مقارنة تصميم معماري بـ 36 طالبًا، طابق توليد الصور بـ GenAI البحث عن سابقة في الأداء التصميمي والحمل المعرفي والكفاءة الذاتية الإبداعية الخاصة بالمهمة، لكن *الكفاءة الذاتية الإبداعية العامة* انخفضت (DiD = −0.543، 95% CI [−1.068, −0.017]) — فيمكن أن يتباعد دعم المهمة والثقة في إبداع المرء ([[caeai-genai-architectural-design-creative-self-efficacy-2026|Xiao et al. (2026)]]).
 - **السرد البصري جسرٌ من المحاكاة إلى التصميم.** في مقرر تصميم مستوحى من الأحياء، استخدم 20 طالبًا أدوات الذكاء الاصطناعي لتوليد الصور لتحويل مادة مصدرية بيولوجية إلى قصص بصرية؛ ووجد تحليل خمس أعمال أن السرد لا صقل الصورة هو ما حمل الفكرة البيولوجية، وأن الطلاب اختاروا النمط البصري للمعنى ([[malkani-paul-ai-steam-visual-storytelling-2026|مالكاني وآخرون، 2026]]).
+
+- **اجعلوا فشل النموذج هو المادة.** ولّدت ورشة في السنة الثالثة ل[[arts-and-media-education|الفنون الإعلامية الرقمية]] صورًا من قضية سلبية واحدة، «البطيخة ليست هنا»، وطلبت من الطلاب أن يجدوا الاهتمام الإبداعي في الأخطاء التي أنتجها الغياب والنفي لا في ترجمة نظيفة للنص إلى صورة. فيصير الحرفي موضعَ النقد بدل أن يكون عقبة أمام أثر مصقول، وهو ما يمنح توليد الصور تمرينَ مرسم موضوعُه التفسير: ما لم يستطع النموذج تصويره، وما اختار الطالب الاحتفاظ به ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 ## وضع الإبداع موضع الممارسة
 

@@ -1,9 +1,9 @@
 ---
 title: Detectarea IA
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-10T18:00:51-05:00"
 translation_of: "concepts/ai-detection"
-source_updated: "2026-12-04T08:28:38-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_resources: [process-feedback]
 type: concept
@@ -133,6 +133,10 @@ Detecția își are locul în trusa de instrumente ca opțiune limitată, situa�
 - **Dependența depășește încrederea, cu un cost pentru predare.** Într-un sondaj pe 20 de profesioniști din învățământul superior, 15 au raportat o dependență instituțională puternică de software-ul de detecție IA, în timp ce doar 4 și-au exprimat încrederea în el, iar respondenții au descris „[[pedagogy|burnout pedagogic]]” din supravegherea care a dislocat [[learning-design|proiectarea instrucțională]] și mentoratul studenților ([[evaluation-age-ai-output-evidence-2026|Chowdhury & Khan (2026)]]).
 
 **Cel mai puternic caz tehnic pentru detecție măsoară totuși lucrul greșit.** AIDetx2 a tratat trei sarcini într-o singură conductă pe 923.162 de eșantioane: clasificarea uman-versus-IA, atribuirea la modelul producător și localizarea segmentelor hibride. BERT ajustat fin a atins AUPRC 0.948, față de 0.931 pentru modelele ușoare ([[silva-aidetx2-explainable-ai-text-detection-2026|Silva et al., 2026]]). Tot textul IA provenea din cinci modele cu greutăți deschise, așa că adevărul de referință al benchmark-ului este sintetic prin origine, iar epoca a acționat ca factor de confuzie. Acestea sunt condițiile controlate despre care obiecția de mai sus spune că nu se transferă la lucrări reale: un detector validat pe proveniență cunoscută nu a fost validat pe cazul care contează.
+
+## Dovezi recente
+
+Judecățile corpului didactic cu privire la autoratul IA s-au comportat ca un filtru cu sensibilitate înaltă și specificitate scăzută într-un studiu de evaluatori din 2026: la pragul cel mai sensibil, 41 din 66 de semnalări pozitive priveau texte scrise de oameni, ceea ce dă o rată de descoperiri false de 62,1%. Autorii concluzionează că o suspiciune formată în timpul notării nu este o bază probatorie admisibilă pentru o constatare de abatere și nu ar trebui să înlocuiască detecția IA în deciziile cu consecințe. Vezi [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]].
 
 ## Idei greșite frecvente
 

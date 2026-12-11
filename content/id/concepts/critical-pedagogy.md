@@ -7,11 +7,11 @@ pedagogy: [critical-pedagogy]
 ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
-updated: "2026-11-24T15:51:30-05:00"
+updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/critical-pedagogy"
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,7 @@ Dalam pedagogi kritis, pendidik bukanlah penyampai keterampilan AI yang netral m
 - Hitung episode kritis Anda. Jika angka 26,19% menggambarkan praktik Anda, sasarannya adalah pergeseran mode penggunaan alih-alih penggunaan yang lebih sedikit.
 - Jadikan pengadaan sebagai objek yang dapat diajarkan: tanyakan bersama siswa kepentingan siapa yang dilayani alat yang dipilih, dan siapa yang menanggung biaya kesalahannya.
 - Perlakukan literasi AI sebagai interogasi terhadap sistem, bukan hanya kompetensi menggunakannya.
-- Bingkai ulang bahaya sebagai struktur, bukan kegagalan pengguna. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] membaca simulasi kepedulian sebagai masalah desain dan insentif, sehingga siswa menganalisis retensi, monetisasi, dan pemberian marca pendamping alih-alih menyalahkan diri sendiri karena berhubungan dengan mesin yang responsif.
+- Bingkai ulang bahaya sebagai struktur, bukan kegagalan pengguna. [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] membaca simulasi kepedulian sebagai masalah desain dan insentif, sehingga siswa menganalisis retensi, monetisasi, dan merek pendamping alih-alih menyalahkan diri sendiri karena berhubungan dengan mesin yang responsif.
 - Jadikan justifikasi sebagai artefak yang dinilai. Dalam satu unit kursus yang menggunakan alur kerja draf, revisi, dan refleksi [[benali-genai-academic-writing-2026|Benali dan Díaz García (2026)]] dengan 96 mahasiswa tahun akhir dalam 24 kelompok, AI dibatasi pada dua bagian proposal penelitian dan setiap saran AI yang diterima atau ditolak harus dijustifikasi secara tertulis. Laporan reflektif mahasiswa menggambarkan kerja verifikasi itu, bukan pendrafan, sebagai yang menghasilkan sikap kritis, sehingga catatan pertimbanganlah yang perlu dinilai.
 
 **Bagi pengembang dan administrator**
@@ -88,6 +88,8 @@ Dalam pedagogi kritis, pendidik bukanlah penyampai keterampilan AI yang netral m
 **Bagi peneliti**
 
 - Laporkan distribusi mode keterlibatan di kelas, bukan hanya rata-rata penggunaan, karena nilai rata-rata menyembunyikan apakah ada praktik kritis sama sekali.
+
+Literasi AI kritis menerapkan sikap pedagogis ini secara khusus pada sistem AI; lihat [[critical-ai-literacy|literasi AI kritis]] untuk praktik kelas dan buktinya.
 
 ## Miskonsepsi Umum
 

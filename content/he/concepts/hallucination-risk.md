@@ -1,7 +1,7 @@
 ---
 title: סיכון להזיה
 created: "2026-10-12T20:30:00-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
-connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026]
+connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
 ---
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
@@ -48,6 +48,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 הזיה בבינה מלאכותית חינוכית נוטלת כמה צורות המתועדות במאמרי מאגר הידע הזה: ראיות מומצאות ב[[assessment|הערכת סטודנטים]], אבחון מוטעה ביטחון-יתר של ידע הלומד, והסברים סבירי-נשמע אך שגויים שהסטודנטים מקבלים כאמת. הסיכון מוגבר בחינוך מכיוון שאי-הסימטריה של ידע בין בינה מלאכותית ללומד הופכת את הלומד לממוקם גרוע כדי לאמת פלטי בינה מלאכותית. הגדרה נוספת היא קריאות קורס שנוצרו על ידי בינה מלאכותית ועומדות במקום ספר-לימוד: בקורס בוגרי לימודים שהחליף את הטקסט המסחרי שלו כך, רק כ-0.80% מתוך 4,487 עמודים שנרשמו נשאו ציטטון-בתוך-טקסט בסגנון APA ומחרוזות DOI היו נעדרות בעיקרו, כך שרוב הטענות לא ניתנו לביקורת מתוך הארטיפקט ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]). פער היכולות-הבקורתי הזה נבדל מתשובה שגואה, מכיוון שהטקסט נקרא כסמכותי בעוד שהוא מצעד אמצעי אישור פנימי מוגבלים.
 
 סקירה של 125 מחקרים ממקמת טווח על שכיחות ועל פער הגילוי: שיעורי הזיה של 10–40%, עם סטודנטים לרפואה המזהים טעויות בינה מלאכותית רק ב-44–55% מהמקרים ([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]).
+
+**חלק מההמצאות נכשלות בקול רם, והפיצול הזה חשוב.** במקום שהפלט ניתן להרצה, סוג אחד של שגיאה נתפס על ידי שרשרת הכלים ולא על ידי הקורא: בקורס פיתוח תוכנה בן 96 שעות, עוזרי-קוד הפנו לספריות חסרות, המציאו מתודות ונקודות קצה שיצאו משימוש בקוד שהיה תקין תחבירית, והשגיאות צפו בזמן הידור או ריצה. צוותים ריסנו אותן באמצעות אינטגרציה מתמשכת, בדיקות מול תיעוד רשמי ובדיקה עצמאית של כל נקודת קצה שהוצעה. מה שחמק מהבדיקות האלה היה עדין יותר — שגיאות לוגיות ומקרי קצה שטופלו שלא כהלכה בתוך פלט שנראה משכנע — וזה מצב הכשל ש[[human-in-the-loop-ai|סקירה אנושית]] עדיין צריכה לתפוס ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela and Schenone, 2026]]).
 
 הסיכון תלוי גם בשפה: [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite and Sun (2026)]] מצאו שזיהוי שגיאות חזק באנגלית אך חלש יותר ביוונית ובסינית, עם הזיות ופרשנויות-שגויות של כוונת המחבר במשוב כתיבה בשפה שנייה.
 
@@ -85,3 +87,5 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 - **"שגיאות בולטות כשהן מופיעות."** AI המאבחן מתמטיקה בכתב-יד יכול **להמציא ציטוטי ראיות שלא היו שם תוך הצהרת ביטחון**. הכשל לא היה תשובה סבירה-אך-שגויה; הוא היה תמיכה מומצאת שהוצגה בוודאות, וזה הסוג הקשה ביותר לתפיסה משום שהוא נקרא בדיוק כראיה שקורא זהיר היה מבקש.
 - **"פלט בלי ציטטונים הוא בעיית עיצוב."** בקורס בוגרים שהחליף את ספר-הלימוד המסחרי שלו בקריאות שנוצרו ב-AI, רק **כ-0.80% מתוך 4,487 עמודים שנרשמו נשאו ציטטון-בתוך-טקסט בסגנון APA**. זהו היעדר אסמכתא ברמת-המאגר ולא השמטה מזדמנת, והוא פירושו שלאימות אין נקודת התחלה.
 - **"הזיה היא בעיית ייצור של המודל שמודלים חדשים פותרים."** טווח השכיחות משתרע על 10–40% לאורך 125 מחקרים, וזהו מאפיין של המשימה ושל הפריסה לא פחות מאשר של המודל. הפחתת השיעור היא התקדמות אמיתית ואינה משנה שקורא חייב להיות מסוגל לבדוק.
+
+שיעורי שגיאה אינם מספר אחד. סקירה שיטתית של 53 מחקרים אמפיריים על בינה מלאכותית גנרטיבית בהשכלה גבוהה מאת [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva ושות']] מדווחת על שיעורי המצאה תלויי-תחום בין 12 ל-28 אחוזים, שרק 16 אחוזים מתכני הקורס המיוצרים עומדים בקריטריוני האיכות של הסקירה, ודיוק כמעט מושלם במשימות של קבוצה סגורה שקרס ברגע שהפריטים יצאו מהתפלגות האימון. הדפוס חשוב לכל מי שקובע כלל אימות: מודל שאמין בשאלות שכבר נשאלו אינו בכך אמין בשאלות שטרם נשאלו.

@@ -1,7 +1,7 @@
 ---
 title: "Học tập dựa trên tìm tòi (Inquiry-Based Learning)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-11T00:12:05-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, inquiry-based-learning, metacognition, problem-based-learning, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
 connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
 translation_of: "concepts/inquiry-based-learning"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ Học tập dựa trên tìm tòi đặt câu hỏi do học sinh dẫn dắt v�
 
 **[[equity-in-ai-education|Công bằng]] và bối cảnh.** Một khuôn khổ khái niệm nối thiết kế đồng thời với AI sinh tạo với [[open-education|thực hành giáo dục mở]] để hỗ trợ việc dạy STEM dẫn dắt bởi tìm tòi trong những bối cảnh thiếu nguồn lực, dùng các [[simulation|mô phỏng]] do AI sinh ra, [[multilingual-learning|đa ngôn ngữ]] và phù hợp với bối cảnh.
 
-**So sánh bằng chứng có giàn giáo AI.** [[ai-information-extraction-undergraduate-thesis-2026|An và các cộng sự (2026)]] cho thấy một hệ thống trích xuất thông tin có AI hỗ trợ dịch chuyển việc tổng quan tài liệu của sinh viên đại học từ tóm tắt sang **tổ chức và so sánh bằng chứng** — sinh viên chuyển từ đọc cô lập sang so sánh giữa các nghiên cứu và biện minh dựa trên bằng chứng để hỗ trợ việc học dựa trên nghiên cứu và hoàn thành luận văn. Điều này cụ thể hóa cách [[generative-ai|AI]] có thể làm giàn giáo cho các quá trình tìm tòi trong nghiên cứu đại học [[stem-education|STEM]].
+**So sánh bằng chứng có giàn giáo AI.** [[ai-information-extraction-undergraduate-thesis-2026|An và các cộng sự (2026)]] cho thấy một hệ thống trích xuất thông tin có AI hỗ trợ dịch chuyển việc tổng quan tài liệu của [[undergraduate-education|sinh viên đại học]] từ tóm tắt sang **tổ chức và so sánh bằng chứng** — sinh viên chuyển từ đọc cô lập sang so sánh giữa các nghiên cứu và biện minh dựa trên bằng chứng để hỗ trợ việc học dựa trên nghiên cứu và hoàn thành luận văn. Điều này cụ thể hóa cách [[generative-ai|AI]] có thể làm giàn giáo cho các quá trình tìm tòi trong nghiên cứu đại học [[stem-education|STEM]].
 
 ## Vì sao học tập dựa trên tìm tòi quan trọng với việc tích hợp AI
 

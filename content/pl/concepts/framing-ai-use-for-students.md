@@ -10,8 +10,8 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-30T08:22:14-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-10T21:33:10-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -67,7 +67,7 @@ Ponieważ sama świadomość reguł nie przesuwa zachowania, skuteczne ramowanie
 
 Najbardziej bezpośrednią dźwignią ramowania w bazie wiedzy jest dostarczanie *powodu* granicy zadanie po zadaniu, sformułowanego tak, jakby mówiło się do studentów („będziesz...", „będziemy..."). Studium przypadku projektu [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] dokumentuje mechanizm: gdy rozmowy w godzinach konsultacji ujawniły, że studenci, którzy przeczytali zakaz, nie wierzyli, że ich dotyczy, przebudowała politykę tak, aby każde dozwolone lub niedozwolone użycie generatywnej SI było uzasadnione konkretnym [[assessment|ocenianiem]], które chroni - na przykład pomoc generatywnej SI przy celach uczenia się jest niedozwolona, ponieważ „oceniam Twoją umiejętność formułowania celów uczenia się, które są konkretne, mierzalne i na odpowiednim poziomie" - i przekazała to uzasadnienie zarówno w sylabusie, jak i jako przypomnienia w właściwym momencie w instrukcjach zadań. Ramowanie uzasadnieniem jest ruchem [[equity-in-ai-education|równościowym]] w równym stopniu co perswazyjnym: zakłada mniej wspólnej wiedzy tła o autorstwie, oryginalności i przypisaniu oraz zamienia politykę w dialog, a nie w wyrok ([[academic-integrity|uczciwość akademicka]]).
 
-Studenci traktują precedens jak regułę. W siedmiu wywiadach i 331 komentarzach otwartych na jednym uniwersytecie wiążącą regułę opisywano jako regułę wydziału i konkretnego nauczyciela, a [[educational-policy-ai|wskazówki uniwersyteckie]] jako tło; autorzy opisują rozumienie ich treści przez uczestników jako powierzchowne: wielu tylko je przejrzało lub założyło, co tam jest, a kilkoro utożsamiło reguły dotyczące generatywnej SI z ogólnymi regułami uczciwości. Operacyjne pytanie brzmiało „czy to jest tu dozwolone”, a odpowiedź pochodziła z tego, co oceniający już zaakceptował; studenci prosili o przypadki zamiast prozy — „potrzebują przykładów, żeby studenci wiedzieli. No wiecie, co jest w porządku, a co nie?”. Ramę niosą zatem opracowane przykłady dla poszczególnych zadań ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands i in., 2026]]).
+Studenci traktują precedens jak regułę. W siedmiu wywiadach i 331 komentarzach otwartych na jednym uniwersytecie wiążącą regułę opisywano jako regułę wydziału i konkretnego nauczyciela, a [[educational-policy-ai|wskazówki uniwersyteckie]] jako tło; autorzy opisują rozumienie ich treści przez uczestników jako powierzchowne: wielu tylko je przejrzało lub założyło, co tam jest, a kilkoro utożsamiło reguły dotyczące generatywnej SI z ogólnymi regułami uczciwości. Operacyjne pytanie brzmiało „czy to jest tu dozwolone”, a odpowiedź pochodziła z tego, co oceniający już zaakceptował; studenci prosili o przypadki zamiast prozy — „potrzebują przykładów, żeby studenci wiedzieli. No wiecie, co jest w porządku, a co nie?”. Ramę niosą zatem [[worked-examples|opracowane przykłady]] dla poszczególnych zadań ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands i in., 2026]]).
 
 ### Przeformułuj lęk i niepewność w kompetencję oceniającą
 
@@ -76,6 +76,10 @@ Studenci traktują precedens jak regułę. W siedmiu wywiadach i 331 komentarzac
 ### Używaj ukierunkowanych komunikatów do kształtowania konkretnych zachowań
 
 Małe, dobrze zaprojektowane komunikaty mogą przesuwać zachowanie. **Komunikat uodparniający** o omylności ChatGPT zwiększył intencje studentów weryfikowania informacji podanych przez SI oraz ich faktyczne zachowania weryfikacyjne.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Podobnie samo ostrzeżenie studentów o omylności SI zwiększyło [[help-seeking|poszukiwanie pomocy]] w systemie [[intelligent-tutoring|inteligentnego korepetytorowania]] - rama *skalibrowanej ostrożności*, a nie powszechnej nieufności.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Wskazują one na ogólną zasadę: ramuj ograniczenia narzędzia uczciwie, a studenci skalibrują swoje zachowanie odpowiednio, zamiast nadmiernie ufać lub odrzucać.
+
+Wystarczy dwuzdaniowe przypomnienie, by zmienić to, o co pytają studenci, a zmiana trwa dłużej niż kurs. W semestralnym eksperymencie z randomizacją na 1 024 studentach pierwszego roku programowania samo przeczytanie, że generatywna SI powinna działać jak korepetytor, a nie źródło odpowiedzi — bez ćwiczeń, informacji zwrotnej ani sesji przypominającej — podniosło promptowanie zorientowane na uczenie się o 8 punktów procentowych natychmiast i o 6 na egzaminie końcowym sześć tygodni później. Zysk mieścił się dokładnie w tych komponentach, które komunikat nazywa: bariery ochronne wzrosły o 21.7 punktu, a protokół korepetytorski o 22.3, podczas gdy pozostałe cztery komponenty ledwie się ruszyły ([[xiao-brief-instruction-prompting-skills-2026|Xiao i in., 2026]]).
+
+Badanie ogranicza też tę tezę. Jawne nauczanie sześciu komponentów dało zysk od 39 do 51 punktów, a żaden z czterech warunków nie różnił się wynikami egzaminu końcowego, więc komunikat ramujący jest trwałym minimum tego, jak studenci pytają narzędzie, a nie drogą do osiągnięć. Zmienia on domyślną interpretację — narzędzie jako źródło odpowiedzi albo jako korepetytor — i dlatego działa nawet jego najmniejsza wersja.
 
 ### Zapewnij przekonanie i podjęcie użytkowania, nie tylko dostęp
 

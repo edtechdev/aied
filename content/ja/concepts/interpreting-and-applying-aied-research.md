@@ -1,7 +1,7 @@
 ---
 title: AIEd研究の解釈と応用
 created: "2026-10-10T22:38:10-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T21:10:51-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -112,8 +112,9 @@ connected_podcasts: [performance-illusion]
 
 - **その主張はベンダーから、ベンダーの指標に関して来ている。** それでも有益になりえます——ある[[intelligent-tutoring|AI個別指導]]の提供者は、人間の専門家に対して較正された関与の指標をF1 0.83で、5か月で40件を超える実験からの改善とともに報告しています([[ai-tutoring-quality-k12-methodologies-2026|Udeshi et al., 2026]])——しかし構成概念、評価者、指標はベンダーの選択です。対照群と支援なしの成果を求めましょう。
 - **自動採点が解決済みとして扱われている。** 人間の評価者との高い一致は信頼性であり、質ではありません。ある採点の研究では、人間の評価者は多評価者の合意とおよそ r = 0.88 で一致していたので、r = 0.85 前後の自動採点はすでにその課題固有の測定の上限に達していました([[know-when-to-trust-ai-scoring-reliability-2026|Know When to Trust AI Scoring]])。
-- **参考文献リストが大きな仕事をしている。** 検証可能に捏造された書誌情報を含む30件の参考文献が、2025年と2026年の[[cs-education|計算機教育]]の論文14件にわたって確認されました([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]))。主張が引用に依っているなら、その引用を確認しましょう。
+- **参考文献リストが大きな仕事をしている。** 検証可能に捏造された書誌情報を含む30件の参考文献が、2025年と2026年の[[cs-education|計算機教育]]の論文14件にわたって確認されました([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]])。主張が引用に依っているなら、その引用を確認しましょう。
 - **あなたの方針が依存する行動を誰も測定していない。** 重複を除いた493件の記録と14件の優先的研究にわたって、検証が成功したかどうか*と*学習者がそれを使って何をしたかを、出力の質の独立した基準に照らして判定した研究はありませんでした([[verification-quality-reliance-calibration-genai-2026|検証と依存の較正]])。講座の方針はまさにその行動に依存しています。
+- **その主張が問うのは、何が効くかではなく注意がどこに向かうかです。** [[language-learning|言語学習]]が教育におけるAIで最も急成長している領域だという知見は、一つの索引にある5,821件の抄録を、英語のみ、2016〜2025年で、10のテーマに分類したトピックモデルから来ています。それぞれを、そしてラベルがどう割り当てられたかを問うてください。テーマの大きさは、その語彙を使う抄録を数えているからです。各抄録が最も確率の高いトピックに割り当てられる場合、シェアの低下は仕事が減ったのではなく再分類を意味しうるので、その傾向線が描写するのは学習ではなく書き方なのです（[[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]）。
 
 ## ツールを作るか買うかする人のために
 

@@ -1,7 +1,7 @@
 ---
 title: Boylamsal Araştırma
 created: "2026-11-12T14:28:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:54:11-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -9,7 +9,7 @@ methods: [longitudinal-research, research-methods-aied, quantitative-research]
 connected_concepts: [research-methods-aied, quantitative-research, qualitative-research, mixed-methods-research, rct, design-based-research, learning-analytics, self-report-measures, limitations-in-aied-research, interpreting-and-applying-aied-research, developmental-psychology, self-regulated-learning, student-engagement]
 connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-tang-ai-music-classroom-engagement-longitudinal-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, song-genai-learning-partner-srl-over-time-2026, melanou-genai-learning-dynamics-longitudinal-2026, ai-lms-middle-school-longitudinal]
 translation_of: concepts/longitudinal-research
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,7 @@ Daha güçlü çalışmalar etiketlerinin ima ettiğinden daha azını ortaya ko
 
 ## Kişi içi değişim karşısında kişiler arası fark
 
-En çok iş yapan ayrım, istikrarlı bir özellik ile duruma özgü bir durum arasındaki ayrımdır. Xu (2026), 480 Çinli lisans öğrencisinde [[feedback-literacy|YZ geri bildirimi okuryazarlığını]] ve [[student-engagement|etken katılımı]] altı hafta arayla üç kez ölçmüş ve iki düzeyi ayırmak için rastgele kesitli çapraz gecikmeli panel modeli kullanmıştır. İstikrarlı özellik korelasyonu r = 0.315 (p < 0.001) idi; kişi içi çapraz gecikmeli yollar, hangi yapının önce hareket ettiğine dair farklı bir hikâye anlatıyordu. Bu ayrım olmadan, ikisi arasındaki kesitsel korelasyon bir ilişkinin kanıtı olarak raporlanacak ve belirsiz kalacaktı: genel olarak daha geri bildirim okuryazarı olan insanlar genel olarak daha katılımcı da olabilir, ikisinin de diğerini değiştirmeden.
+En çok iş yapan ayrım, istikrarlı bir özellik ile duruma özgü bir durum arasındaki ayrımdır. Xu (2026), 480 Çinli [[undergraduate-education|lisans öğrencisinde]] [[feedback-literacy|YZ geri bildirimi okuryazarlığını]] ve [[student-engagement|etken katılımı]] altı hafta arayla üç kez ölçmüş ve iki düzeyi ayırmak için rastgele kesitli çapraz gecikmeli panel modeli kullanmıştır. İstikrarlı özellik korelasyonu r = 0.315 (p < 0.001) idi; kişi içi çapraz gecikmeli yollar, hangi yapının önce hareket ettiğine dair farklı bir hikâye anlatıyordu. Bu ayrım olmadan, ikisi arasındaki kesitsel korelasyon bir ilişkinin kanıtı olarak raporlanacak ve belirsiz kalacaktı: genel olarak daha geri bildirim okuryazarı olan insanlar genel olarak daha katılımcı da olabilir, ikisinin de diğerini değiştirmeden.
 
 Bu tasarımın temel katkısıdır. Bu literatürdeki soruların çoğu (YZ geri bildirimi katılımı mı inşa eder, güvenme öz düzenlemeyi mi aşındırır, kullanım refahı mı öngörür) değişimle ilgili sorulardır ve tek bir ölçüm, ne kadar büyük olursa olsun örneklem, değişimle ilgili bir soruyu yanıtlayamaz.
 
@@ -72,6 +72,8 @@ Pratik okuma, bir kez ölçülen bir özelliğin düşüşü gizleyeceği yönü
 - **Büyüme eğrili model.** Kesi ve eğimi modelleyen üç veya daha fazla dalga. Değişimin biçimini ve hızını ile süreçler arası eş değişimi ortaya koyar.
 - **Boylamsal yarı deneysel tasarım.** Koşullar tekrarlanan ölçümler üzerinden karşılaştırılır; Melanou ve meslektaşlarının üç YZ koşulunda 87 öğrenciyle yürüttüğü dokuz haftalık çalışmada olduğu gibi, burada bilgi tüm gruplarda artmıştır (F(1, 50) = 29.8) ve önceki başarı yararı düzenlemiştir. Bir koşulun bir yörüngenin değiştirip değiştirmediğini ortaya koyar; yine de rastgele atama değildir.
 - **Deneyim örneklemesi ve günlük panelleri.** Sık yerinde ölçümler veya iz verisi. İnce taneli dinamikleri ortaya koyar; yansıma gerektiren yapılar konusunda zayıftır.
+- **Ölçülen değişime göre katmanlanmış tekrarlanan görüşme paneli.** İki yıl boyunca aynı 74 [[k-12|K-12]] öğretmeniyle %93 elde tutma oranıyla üç yarı yapılandırılmış görüşme yapılmış ve bütünleştirme kalitesi her turda sınıflandırılmıştır; uygulama düzeyi değişen öğretmenlerin 104 görüşmesi ihtiyaç doyumu analizine, düzeyi değişmeyenlerin 44 görüşmesi ise ihtiyaç engellenmesine gönderilmiştir. İhtiyaç konuşması istikrarlı bir tutum olarak değil, ölçülen uygulamadaki bir değişime endekslenir; ancak karşılaştırma iki görüşme kümesi arasındadır, neyin neye yol açtığının testi değildir. Öz bildirim sonucu değil örneklemi sınıflandırır; iki yıllık, okul düzeyinde bir paneli bu büyüklükte olanaklı kılan da budur ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+- Aralık yeterli olduğu kadar simetrik de olmalıdır. 54 Hazırlık Yılı öğrencisiyle yapılan üç dalgalı bir çalışma sözlü argümanı 1. haftada, 4. haftada ve on beş haftalık müdahalenin sonunda değerlendirmiştir; böylece ilk pencere üç hafta, ikincisi ise dönemin büyük bölümüdür. Yalnızca orta ve son derecelendirmeler arasında hareket eden bir alan — itiraz kalitesi 2,25’ten 2,58’e çıkmıştır — kapsadığı daha uzun pencereye yazılamaz; tasarım geç ortaya çıkan bir beceriyi geç alınmış bir ölçümden ayıramaz. Dönemin ilk çeyreğine yerleştirilmiş sözde bir orta nokta bu belirsizliği tasarıma katar ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed ve ark., 2026]]).
 
 ## YZ çalışmalarında ısıran tehditler
 

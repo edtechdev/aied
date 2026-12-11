@@ -1,6 +1,6 @@
 ---
 title: Uendelevu
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-11T00:05:01-05:00"
 created: "2026-10-13T06:45:00-04:00"
 type: concept
 foundations: [ai-education]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,7 @@ Mwili unaokua wa kazi unachukua AI kama zana *kwa* [[environmental-education|eli
 - **AI katika elimu ya kijani na endelevu.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] aligundua kwamba ubuni wa [[learning-design|mafunzo]] unaosaidiwa na AI chini ya vizingiti vya Pedagogia ya Maendeleo Endelevu uliboresha mtiririko wa kazi wa mwalimu na ubuni wa [[pedagogy|kieledu]]. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] waligundua kwamba matumizi ya vitendo ya walimu ya AI katika sayansi/nishati ya kijani na ushiriki wao katika kuendeleza nyenzo zilizolingana na ESD — zaidi ya maarifa ya AI ya dhuluma au mitazamo — yalitabiri uwezo wao wa kujumuisha AI katika [[k-12|elimu ya nishati ya kijani]].
 - **Uendelevu kama mradi unaozingatia thamani.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]] wanadai mchango wa AI kwa elimu endelevu ni wa masharti na unaoongozwa na utawala: unaunga mkono uendelevu tu wakati upitishaji unatii thamani za kieledu zilizo wazi na malengo yanayozingatia binadamu, badala ya teknolojia na biashara. Hii inaunganisha uendelevu na [[ethics|maadili]] na [[critical-pedagogy|mbinu za kufundisha za ujuzi mahususi]].
 
+Ushahidi kwa njia ya hisia ni mwembamba kuliko jinsi suala linavyowasilishwa. Katika onyesho dogo, picha zilizojazwa kwa kizazi za mandhari iliyochafuliwa zilizalisha takriban mara mbili msisimko wa kielektroderma wa picha halisi, wakati huruma na uwajibikaji havikuwa vimepimwa ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 ## Kufanya AI yenyewe iwe endelevu
 
 Njia ya pili inashughulikia alama ya AI yenyewe katika mipangilio ya kieledu:

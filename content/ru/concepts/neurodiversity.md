@@ -1,6 +1,6 @@
 ---
 title: Нейроразнообразие
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T22:09:14-05:00"
 created: "2026-10-13T20:38:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, neurodiversity]
@@ -9,7 +9,7 @@ audience: [learners, instructors, instructional designers]
 level: [special education, higher ed, k 12]
 confidence: high
 translation_of: concepts/neurodiversity
-source_updated: "2026-11-21T09:01:46-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [special-education, inclusive-learning, universal-design-for-learning, equity-in-ai-education, differential-effects-across-learner-groups, student-experience, personalized-learning, learning-analytics, generative-ai, cognitive-offloading, student-modeling, executive-function]
-connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027]
+connected_articles: [adhd-video-segmentation-computing-education, ai-learning-tools-engineering-education-needs, angelier-ai-detection-pitfalls-inclusive-assessment-2026, assistive-tech-neurodivergent-higher-ed-review-2026, dabaghi-ai-dyslexia-education-review-2026, deep-adhd-ai-cognitive-emotional-ethical-2026, genai-minoritized-knowledges-disability, genai-reliance-executive-functioning-2026, gibson-neuro-inclusive-edtech-scoping-2026, neurodivergent-computing-students, seung-basham-cognitive-offloading-swld-2026, tactile-statistical-graphs-accessibility, tanji-genai-japanese-students-neurodevelopmental-2026, zhang-ai-students-disabilities-meta-analysis-2024, le-cunff-neurodivergent-students-genai-higher-ed-2027, jin-neurodivergent-teachers-llm-robot-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -57,6 +57,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **Начальные классы показывают ту же концентрацию.** Обзор охвата EdTech для нейроинклюзивных начальных классов (отобрано 3 340 записей, 93 исследования) обнаружил, что доказательства сосредоточены на аутичных учащихся и индивидуализированной академической и когнитивной поддержке, тогда как социальные, коммуникативные результаты и взаимодействие со сверстниками оставались без внимания, а образовательная ценность валидировалась в основном исследователями, а не пользователями класса ([[gibson-neuro-inclusive-edtech-scoping-2026|Gibson, Tervola и Goodacre (2026)]]).
 
 [[dabaghi-ai-dyslexia-education-review-2026|Междисциплинарный обзор ИИ при дислексии (Dabaghi, D'Urso и Sciarrone, 2026)]] охватывает 2018–2024 по 72 исследованиям и обнаруживает, что ИИ используется для выявления, ассистивной поддержки и [[personalized-learning|персонализации]], причём эти направления развиваются параллельно, а не интегрированно, и область движется скорее технологической возможностью, чем консолидированной образовательной теорией. Его исследования выявления ([[sensor-and-gaze-analytics|ЭЭГ]], отслеживание взгляда, модели [[machine-learning|машинное обучение]]) показывают диагностический потенциал для раннего вмешательства, но часто нуждаются в специализированном оборудовании и контролируемых условиях, что ограничивает применение в обычных аудиториях. Это и есть та практическая проверка, которую всё это направление продолжает не проходить: поддержка должна быть встроена в курс, который студент фактически проходит.
+
+Одно первичное исследование наблюдает само использование, а не опрашивает о нём задним числом. [[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett и Compton (2027)]] попросили 24 студента — 12 нейродивергентных и 12 нейротипичных — резюмировать источники в Microsoft Copilot и прокомментировать воспроизведение собственной сессии. Обе группы резюмировали, ссылались на источники, переформулировали и проверяли; причины различались. Нейродивергентные участники называли свои особенности обработки информации, использовали инструмент, чтобы сберечь энергию и справиться с исполнительными требованиями, описывали его как опору для учебной работы, а некоторые гуманизировали взаимодействие, тогда как нейротипичные описания строились на скорости и удобстве.
 
 ## Аутизм и СДВГ в аудитории
 
@@ -90,6 +92,8 @@ connected_articles: [adhd-video-segmentation-computing-education, ai-learning-to
 - **Собственные рецензенты области описывают её как движимую технологиями,** что означает, что доказательства интервенций тонки именно там, где руководство по дизайну сильнее всего.
 
 - **Теперь для использования генеративного ИИ есть исследование с компаратором.** [[tanji-genai-japanese-students-neurodevelopmental-2026|Tanji et al. (2026)]] опросили 477 японских студентов университетов и магистрантов с нейронарушениями развития и без них и не обнаружили значимой разницы между группами по еженедельному использованию, самооценке навыков, воспринимаемой пользе или потребностям в поддержке. Лишь голосовые и образные взаимодействия были чуть выше в группе с нейронарушениями, так что разрыв «одна группа» выше теперь имеет прямой компаратор.
+
+**Преподавательская позиция может быть целью дизайна.** Небольшое пользовательское исследование 21 молодого взрослого, 10 из которых с интеллектуальными нарушениями и нарушениями развития, обнаружило, что нейродивергентные участники относились к роботу с LLM как к обучаемому партнёру, давая ему больше обратной связи и больше указаний об окружении, чем нейротипичные участники ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Исследование проводилось в макетированном доме, а не в классе, но оно предполагает, что агентность, а не только поддержка задачи, принадлежит проектному заданию для нейродивергентных учащихся.
 
 ## Связи
 

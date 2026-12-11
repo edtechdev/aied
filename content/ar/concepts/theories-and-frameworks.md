@@ -8,7 +8,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,14 +28,14 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-10T22:52:00-05:00"
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
-> **النظريات والأطر** — الجرد العملي للبنى التفسيرية والتنظيمية التي تستخدمها قاعدة المعارف هذه فعلًا. تشرح النظريات لماذا يحدث التعلّم ([[learning-theories|نظريات التعلُّم]]، و[[self-determination-theory|نظرية تحديد الذات]]، و[[sociocultural-learning|التعلُّم الاجتماعي-الثقافي]]، و[[activity-theory-aied|نظرية النشاط]])؛ وتُنظّم الأطر قرارات التصميم والتعليم والتبنّي ([[tpack|المعرفة التربوية التكنولوجية بالمحتوى]]، و[[samr-model|SAMR]]، و[[technology-acceptance-model|نماذج تبني التقنية]]، و[[icap-framework|ICAP]]، و[[universal-design-for-learning|التصميم الشامل للتعلّم]])؛ وتجعل النماذج دعاوى التعلّم قابلة للاختبار والحساب ([[item-response-theory|نظرية الاستجابة للمفردة]]، و[[assessment-validity|صدق التقييم]]، و[[knowledge-tracing|تتبّع المعرفة]]). استخدم هذه الصفحة للعثور على العدسة التي يستند إليها بحث ما، أو لاختيار واحدة لعملك.
+> **النظريات والأطر** — الجرد العملي للبنى التفسيرية والتنظيمية التي تستخدمها قاعدة المعارف هذه فعلًا. تشرح النظريات لماذا يحدث التعلّم ([[learning-theories|نظريات التعلُّم]]، و[[self-determination-theory|نظرية تحديد الذات]]، و[[sociocultural-learning|التعلُّم الاجتماعي-الثقافي]]، و[[activity-theory-aied|نظرية النشاط]])؛ وتُنظّم الأطر قرارات التصميم والتعليم والتبنّي ([[tpack|المعرفة التربوية التكنولوجية بالمحتوى]]، و[[samr-model|SAMR]]، و[[technology-acceptance-model|نماذج تبني التقنية]]، و[[icap-framework|ICAP]]، و[[universal-design-for-learning|التصميم الشامل للتعلّم]])؛ وتجعل النماذج دعاوى التعلّم قابلة للاختبار والحساب ([[item-response-theory|نظرية الاستجابة للمفردة]]، و[[assessment-validity|صدق التقييم]]، و[[knowledge-tracing|تتبّع المعرفة]]). استخدم الجرد للعثور على العدسة التي يستند إليها بحث ما، أو لاختيار واحدة لعملك.
 
 ## أسئلة للتفكير
 
@@ -47,7 +47,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 
 ## مقدمة
 
-كل معلّم آلي ونظام تغذية راجعة ولوحة معلومات يُضمر افتراضات حول كيفية تعلّم الناس، سواء صرّح بها المصممون أم لا. تجمع هذه الصفحة النظريات والأطر والنماذج التي تأتي منها تلك الافتراضات، مرتَّبة ترتيبًا فضفاضًا بحسب مقدار ما يستند إليها أدبيات البحث الحالية، وتقول باختصار ما يجعل كل واحدة نافعة. والفواصل بين التسميات الثلاث حقيقية لكنها ثانوية، وتُلخَّص قرب النهاية بدلًا من أن تُعامل كموضوع. وما يهم عمليًا هو أي عدسة يستند إليها ادعاء، وما إذا كانت تلك العدسة قادرة على دعمه.
+كل معلّم آلي ونظام تغذية راجعة ولوحة معلومات يُضمر افتراضات حول كيفية تعلّم الناس، سواء صرّح بها المصممون أم لا. يجمع هذا الجرد النظريات والأطر والنماذج التي تأتي منها تلك الافتراضات، مرتَّبة ترتيبًا فضفاضًا بحسب مقدار ما يستند إليها أدبيات البحث الحالية، وتقول باختصار ما يجعل كل واحدة نافعة. والفواصل بين التسميات الثلاث حقيقية لكنها ثانوية، وتُلخَّص قرب النهاية بدلًا من أن تُعامل كموضوع. وما يهم عمليًا هو أي عدسة يستند إليها ادعاء، وما إذا كانت تلك العدسة قادرة على دعمه.
 
 ## نظريات التعلّم التي تطبّقها الأدبيات
 
@@ -81,7 +81,7 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 - **[[tpack|TPACK]]** — معرفة المعلم التي تمزج التقنية والبيداغوجيا والمحتوى؛ وهي الإطار الافتراضي لدراسات الذكاء الاصطناعي الموجهة للمعلمين.
 - **[[bloom-taxonomy|تصنيف بلوم]]** — المفردات المشتركة للطلب المعرفي للمهام، تُستخدم لترميز المفردات ولترتيبها على حد سواء؛ وقد صار في تعليم الذكاء الاصطناعي مشكلة قياس بقدر ما هو مشكلة تصميم.
 - **[[technology-acceptance-model|نماذج التبنّي]]** — النية كدالة للفائدة المُدركة وسهولة الاستخدام. مستخدمة استخدامًا واسعًا إلى حد أن اعتماد المجال على النية بدلًا من السلوك نقد قائم. [[theory-of-planned-behavior|نظرية السلوك المخطَّط]] هي النصف الآخر من تلك العائلة: فهي تحتفظ بالتوقع الاجتماعي الذي تُسقطه نماذج التبني، وتفسّر فجوات النية والسلوك التي لا تكفي الفائدة المُدركة وحدها لتفسيرها.
-- **نموذج تأكيد التوقّع (ECM)** — الرضا بوصفه تحقق التوقعات السابقة، مع المواصلة لا التبنّي الأول نتيجةً. في تجربة فصل دراسي واحد لمنهج طرق علم الاجتماع مع 24 طالبًا جامعيًا، صنّف 87% Copilot بأنه جيد أو ممتاز وأوصى به 91%، لكن 57% فقط نووا مواصلته ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). والفجوة هي محور النموذج: فالمستخدم الراضي قد يختار مع ذلك عدم العودة، لذا يحتاج الرضا والمواصلة قياسين منفصلين.
+- **نموذج تأكيد التوقّع (ECM)** — الرضا بوصفه تحقق التوقعات السابقة، مع المواصلة لا التبنّي الأول نتيجةً. في تجربة فصل دراسي واحد لمنهج طرق علم الاجتماع مع 24 [[undergraduate-education|طالبًا جامعيًا]]، صنّف 87% Copilot بأنه جيد أو ممتاز وأوصى به 91%، لكن 57% فقط نووا مواصلته ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). والفجوة هي محور النموذج: فالمستخدم الراضي قد يختار مع ذلك عدم العودة، لذا يحتاج الرضا والمواصلة قياسين منفصلين.
 - **[[icap-framework|ICAP]]** — يُرتّب الانخراط على أنه سلبي ونشط وبنّاء وتفاعلي؛ نافع للسؤال عما يتيحه فعلًا [[student-ai-interaction|تفاعل مع الذكاء الاصطناعي]].
 - **[[samr-model|SAMR]]** — من الاستبدال إلى إعادة التعريف. شائع كحكاية نضج، وضعيف كأداة قياس.
 - **[[universal-design-for-learning|التصميم الشامل للتعلّم]]**، و**[[inclusive-learning|التعلّم الشامل]]**، و**[[accessibility|إمكانية الوصول]]** — أطر تصميم لمن يُخدَم، وهي الأكثر استدعاءً في أعمال الإعاقة و[[equity-in-ai-education|الإنصاف]].

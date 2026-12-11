@@ -1,7 +1,7 @@
 ---
 title: מפתחי טכנולוגיה חינוכית
 created: "2026-10-12T20:00:00-04:00"
-updated: "2026-11-23T13:45:00-05:00"
+updated: "2026-12-10T18:28:27-05:00"
 type: concept
 foundations: [educational-development, learning-design]
 technology: [learning-analytics, edtech-platform, open-source]
@@ -11,7 +11,7 @@ confidence: high
 methods: [design-based-research]
 connected_resources: [playlab]
 translation_of: concepts/educational-technology-developers
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-11-30T06:42:37-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ connected_articles: [oatutor-open-source-adaptive-tutor-2023, moodle-ai-tutoring
 **בסיס הראיות חלש ממה שנדמה.** [[oneill-presumed-effective-meta-analysis-2026|O'Neill (2026)]] ביקרה 14 מטא-אנליזות הטוענות ש-AI משפר חינוך ומצא שאף אחת מהן לא הצדיקה את הטענות שלה: כולן למעט שתיים הגדירו את הטיפול ככלי ולא כהתערבות פדגוגית, ל-61% מתוך 59 מחקרים ראשוניים שנבדקו היו בעיות תקפות, הטרוגניות הייתה גבוהה בכל מקום שדווח עליה, אנליזות מתווכות היו תת-מועצמות, והטיית פרסום לא נאמודה תקף אי-פעם. [[meta-analysis-systematic-review|מטא-אנליזה]] שנמתחה (retracted) עודנה מצוטטת כסמכותית בידי 60% מהמאמרים המאוחרים שנדגמו. עבור מפתח, "AI משפר למידה" היא טענת קטגוריית-מוצר, לא קלט עיצובי.
 
 **דווחו אי-ודאות ועלות מלאה, לא רק דיוק.** עבור [[stanbkt-bayesian-knowledge-tracing|StanBKT]], הסקה בייסיאנית לא קונה דבר בחיזוי וקונה הכל ביכולת לומר אילו אפקטים היו אמינים. [[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen (2026)]] מדווח הקלות שליפה, [[llm-training-and-fine-tuning|כיוון-עדין]] מודע-כימות, VRAM, אנרגיה לשאילתה וה[[hallucination-risk|הזיה]] שנמדדה נגד משאבים פתוחים שנשלפו — עם אזהרת המחברים עצמם שהמערכת אינה מורה מאומתת. זו משמעת ה[[ai-ed-evaluation|ההערכה]] שהופכת טענת פריסה לניתנת-לבדיקה.
+
+**ממוצע כותרת עלול להסתיר את השלב שבו המודל הורע.** GRACE עוטף שלד קיים של [[cognitive-diagnosis|אבחון קוגניטיבי]] מבוסס גרף בעדכון מתמשך: כל הטבעת צומת בת 128 ממדים מתפצלת לחצי ייחודי-לשלב וחצי כללי-לשלב, כך שמספר הפרמטרים ואחסון ה[[learning-analytics|ניתוח למידה]] לכל ישות נשארים קבועים כשתלמידים ותרגילים חדשים מגיעים. הוא גבר על כיוונון עדין נאיבי ברוב זוגות הנתונים-שלד (AUC 0.7108 מול 0.7046 ב-ASSIST-17), אך אימון מחדש מלא עדיין ניצח באיכות דירוג ברוב ההגדרות, והשכחה ממוצעת בסימן שלילי הייתה שלילית בכל מקום — GRACE איבד יותר דיוק בשלבים מוקדמים מאשר כיוונון עדין ב-ASSIST-17 (AF-ACC −0.2093 מול −0.1654). יש לפרסם מדדים לכל שלב ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu ואח', 2026]]).
 
 ## תכנון-יחד עם מורים ולומדים
 

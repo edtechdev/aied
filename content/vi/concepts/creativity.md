@@ -1,7 +1,7 @@
 ---
 title: "Sáng tạo (Creativity)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-11-30T10:10:11-05:00"
+updated: "2026-12-10T23:51:43-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,9 +10,9 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
 translation_of: "concepts/creativity"
-source_updated: "2026-11-30T10:53:28-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ Sáng tạo trải dài ở phía phân kỳ của phổ nhận thức — tạo
 - **Khuếch đại:** AI có thể đóng vai một đối tác tư duy phân kỳ — động não các phương án, tạo ra các phản luận, và đưa ra những góc nhìn mà người học có thể không nghĩ tới. Các cấu hình [[agentic-ai|đa tác tử]] chuyên biệt hóa theo vai trò có thể khôi phục sự đa dạng ý tưởng.
 
 - **Đặt vấn đề như nhiệm vụ sáng tạo.** Trong số 154 sinh viên và giáo viên ở Chile, Mexico và Peru, chỉ 4.0% đến 10.1% các bài toán do chính người tham gia biên soạn đạt mức tối đa sáu manh mối cần thiết, và các mô hình đánh giá LLM đồng thuận với con người ở mức kappa bậc hai có trọng số trên 0.30 ([[araya-chain-of-thought-critical-thinking-problem-posing-2026|Araya và cộng sự (2026)]]).
-
+- **Quy trình làm việc quyết định quyền sở hữu.** Trong một thử nghiệm ngẫu nhiên về sáng tác bài hát với 380 người tham gia, những người giữ các quyết định cảm xúc và lời bài hát báo cáo quyền sở hữu tâm lý mạnh hơn và tính chân thực biểu đạt cao hơn, và những lời giải thích do chính họ viết về bài hát cũng sâu hơn ([[genai-songwriting-ownership-emotional-disclosure-2026|Zhang, 2026]]).
 - **Phương thức phù hợp với giai đoạn sáng tạo.** Trong một thí nghiệm 2 × 2 với 120 sinh viên nghệ thuật và thiết kế, AI dựa trên văn bản trong giai đoạn phân kỳ vượt trội so với AI sinh ảnh về hiệu năng sáng tạo phân kỳ (chênh lệch trung bình 0.823, p < 0.001 sau hiệu chỉnh Holm) ([[wei-genai-configurations-creative-phases-2026|Wei & Li (2026)]]). Ưu thế hội tụ của việc sinh ảnh không sống sót qua hiệu chỉnh Holm (p hiệu chỉnh = 0.052), và không trình tự nào — kể cả Văn bản sang Ảnh — vượt qua các phương án khác về hiệu năng sáng tạo cuối cùng. Những lợi ích ở cấp giai đoạn không cộng lại thành một sản phẩm vượt trội.
 
 - **Nguy cơ đồng nhất hóa:** hỗ trợ từ một mô hình duy nhất có thể làm giảm sự đa dạng ý tưởng giữa các sinh viên, khi cùng một mô hình tạo ra những đầu ra hội tụ. Đây là mối đe dọa trực tiếp với sáng tạo trong [[writing-education|giáo dục viết]] và [[design-education|giáo dục thiết kế]].
@@ -83,6 +83,8 @@ Một khảo sát quốc gia làm phức tạp hóa mô thức đó: trên 5,764
 - **Khẳng định lại sáng tạo của con người trong kỷ nguyên AI.** Sự trỗi dậy của AI sinh tạo thách thức các lĩnh vực giáo dục phải khẳng định lại giá trị của sáng tạo con người. Một khuôn khổ [[storytelling-in-education|kể chuyện]] số [[project-based-learning|dựa trên dự án]] cho giáo dục nghệ thuật và thiết kế được thiết kế tường minh để nuôi dưỡng những năng lực cảm xúc, văn hóa và tường thuật mà AI thiếu, với sinh viên tạo ra các tường thuật [[multimodal|đa phương thức]] từ di sản văn hóa địa phương — định vị sáng tạo như đóng góp đặc trưng của con người trong học tập tích hợp AI.
 
 **Giáo viên có thể đọc sáng tạo theo những cách khác nhau giữa các bối cảnh.** Trong một nghiên cứu hai quốc gia, [[zhang-teachers-judge-creativity-genai-2026|Zhang và cộng sự (2026)]] yêu cầu 654 giảng viên đại học ở Trung Quốc và Hoa Kỳ đánh giá tính sáng tạo của các sản phẩm sinh viên có GenAI hỗ trợ. Tính mới, tính giải quyết vấn đề, tính thẩm mỹ và cảm xúc tạo thành một lõi đánh giá chung, nhưng các mẫu cho trọng số khác nhau với các dấu hiệu — giáo viên Trung Quốc cho trọng số cao hơn cho sự đa dạng và khả năng chuyển giao, giáo viên Hoa Kỳ cho cảm hứng và cảm xúc — một khác biệt mà các tác giả đọc là gắn với bối cảnh chứ không phải một hiệu ứng văn hóa thuần túy. Điểm thực tiễn: đánh giá tính sáng tạo của sản phẩm không giống với việc quy tính sáng tạo cho sinh viên, và hai điều đó phân kỳ khi sản phẩm được tạo ra với AI.
+
+Hành vi sáng tạo được báo cáo có thể tăng mà không cần ai đánh giá sản phẩm. Trong [[ochoa-guevara-didactic-orchestration-creative-thinking-2026|một nghiên cứu sáu tuần với 551 sinh viên]] trong đó các công cụ AI được nhúng vào một trình tự lập kế hoạch theo giai đoạn, tư duy sáng tạo tự báo cáo tăng từ 3.45 lên 3.69 trên thang năm điểm ở cả ba chiều, mạnh nhất ở việc tạo ý tưởng, và các cuộc phỏng vấn cùng quan sát bài học được thu thập song song. Không có nhóm so sánh và không có đánh giá độc lập về những gì sinh viên tạo ra, nên thiết kế này có thể cho thấy sinh viên tin rằng họ sáng tạo hơn mà không cho thấy tác phẩm của họ sáng tạo hơn.
 
 ## Sáng tạo qua các lĩnh vực
 

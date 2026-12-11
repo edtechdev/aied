@@ -1,7 +1,7 @@
 ---
 title: Otomatik Kompozisyon Puanlama
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-10T23:59:56-05:00"
 connected_resources: [moodle-qtype-aitext]
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ discipline: [writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/automated-essay-scoring
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-07T03:33:51-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -80,7 +80,7 @@ Otomatik Kompozisyon Puanlama, eğitim teknolojisinde ilk istatistiksel modeller
 **Teşhis uyumunda sorun türü sınırları.** [[automated-scoring-learning-diagnosis-mechanism-2026|Yao ve Fan (2026)]], revizyondan önce özgün yazma sorunlarını etiketlemek için DeepSeek-R1 kullandı ve etiketlerini üç döngü boyunca öğretmen teşhisiyle karşılaştırdı (ortalama F1 = 0,768, SD = 0,037). Uyum, sözcük seçimi (F1 = 0,824) gibi yerel olarak ipuçlanan sorunlarda en yüksek, sorunun bir iddia–kanıt ilişkisine dayandığı noktalarda en düşüktü (kaynak kullanımı ve kanıt, 0,579); böylece teşhis rolünde uyum, yalnızca modele veya istek metnine değil, sorun türüne bağlıdır.
 **Çarpık bir rubrik dağılımı, toplu puanlama ölçütlerini yanıltıcı kılabilir.** Bir rubrik boyutunun otomatik değerlendirmesi, sürekli bir puan yerine tek taraflı bir etiket dağılımına sahip bir sınıflandırma görevi olabilir: 1.954 Macar öğrenci kompozisyonunda yansıma düzeyinin 0-3 olarak işaretlenmesiyle kompozisyonların %68’i düzey 3’te, %1,8’i düzey 0’da yer aldı; en iyi yüzeysel yapılandırma (Qwen3 gömülü temsilleriyle SMOTEBoost), doğruluk, F1 ve ROC-AUC üzerinden ortalanarak en iyi ince ayarlı transformere karşı 0,6872’ye karşılık 0,7176 genel puanına ulaştı — ancak bir RidgeClassifier yapılandırması, yalnızca 0,5162 doğrulukla 0,7131 ROC-AUC puanı aldı ve sınıf dengeleme her ölçütü düşürdü (doğruluk, uygulanmadığındaki 0,6672’den uygulandığındaki 0,6408’e düştü); bu nedenle yazarlar model seçimini hangi ölçütün önemli olduğu sorusu olarak okurlar; transformatörlerin yerini kazanmalarını sağlayan, toplu uyumdan ziyade azınlık sınıfına duyarlılıktır ([[reflection-level-classification-hungarian-essays-2026|Csibi vd., 2026]]).
 
-**Yüksek riskli dağıtım kanıtları.** Gerçek bir yüksek riskli dağıtımdan alan kanıtı ([[human-in-the-loop-ai-scoring-national-assessment-2026|Uruguay’nin *Acredita EB*’si, 2024–2025; Curi vd.]]) 15 maddelik analitik bir İspanyolca rubriği boyunca istek metni ile tasarlanmış GPT-5’in eğitimli insan değerlendiricileriyle %60–80 uyuma ulaştığını göstermektedir; çoğu madde için insanlar arası değerlendirici uyumunun yaklaşık beş puan altında ve hiçbir zaman 15 puanın altında değil, neredeyse tüm maddelerde çalıştırma çalıştırma tutarlılığı %90’ın üzerinde. Sözcük dağarcığı, sözdizimi ve yazım en zayıf boyutlardı; yazım maddesi, jeton düzeyinde yazımın modelin en az istikrarlı olduğu nokta olması nedeniyle belirleyici bir dilbilgisi denetleyicisine (LanguageTool, %68 doğruluk, %100 tutarlılık) devredilmek zorunda kaldı. Bir sınav baskısı için oluşturulan istek metinleri, yalnızca konuya özgü düzenlemelerle bir sonraki baskıya aktarıldı ve YZ, insanlardan sistematik biçimde daha katıydı — aşırı puanlamak yerine düşük puanlama. AES tasarımı için ders şudur: istek metni tabanlı puanlama, ulusal bir sınavda bile insan uyumuna yaklaşabilir; kalan zayıflığı ise bütüncül [[writing-education|yazma]] kalitesi düzeyinden ziyade düşük düzeyli dil kuralları düzeyinde yer alır.
+**Yüksek riskli dağıtım kanıtları.** Gerçek bir yüksek riskli dağıtımdan alan kanıtı ([[human-in-the-loop-ai-scoring-national-assessment-2026|Uruguay’nin *Acredita EB*’si, 2024–2025; Curi vd.]]) 15 maddelik analitik bir İspanyolca rubriği boyunca istek metni ile tasarlanmış GPT-5’in eğitimli insan değerlendiricileriyle %60–80 uyuma ulaştığını göstermektedir; çoğu madde için insanlar arası değerlendirici uyumunun yaklaşık beş puan altında ve hiçbir zaman 15 puanın altında değil, neredeyse tüm maddelerde çalıştırmalar arası tutarlılık %90’ın üzerinde. Sözcük dağarcığı, sözdizimi ve yazım en zayıf boyutlardı; yazım maddesi, jeton düzeyinde yazımın modelin en az istikrarlı olduğu nokta olması nedeniyle belirleyici bir dilbilgisi denetleyicisine (LanguageTool, %68 doğruluk, %100 tutarlılık) devredilmek zorunda kaldı. Bir sınav baskısı için oluşturulan istek metinleri, yalnızca konuya özgü düzenlemelerle bir sonraki baskıya aktarıldı ve YZ, insanlardan sistematik biçimde daha katıydı — aşırı puanlamak yerine düşük puanlama. AES tasarımı için ders şudur: istek metni tabanlı puanlama, ulusal bir sınavda bile insan uyumuna yaklaşabilir; kalan zayıflığı ise bütüncül [[writing-education|yazma]] kalitesi düzeyinden ziyade düşük düzeyli dil kuralları düzeyinde yer alır.
 
 Jeton düzeyinde güven, olasılık ağırlıklı puanlama ve toplulaştırmanın (ensembling) her biri, ıraksak düşünme puanlamasında uyumu iyileştirdi — yığılan teknikler r = 0,846’ya ulaştı (RMSE = 0,4848) ve yalnızca yanıtların en az güvenilen %20’sinin insan incelemesine yönlendirilmesi, elle yapılan çabayı yaklaşık %80 azalttı ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak & Acar (2026)]]).
 
@@ -98,6 +98,10 @@ AES, [[automated-assessment|otomatik değerlendirme]], [[writing-education|yazma
 Açık sistemler de bu resmin parçasıdır: AiAWE, LoRA ile uyarlanmış Gemma-3-27B-it ile argümantif kompozisyonları puanlar; 360 değerlendirme kompozisyonunun %90,56’sında insan puanının ±0,5 bandında QWK 0,828 ve uyuma ulaşır — ve LoRA uyarlaması altında model ölçeğinin aşağı akış performansını güvenilir biçimde öngörmediğini bildirir ([[aiawe-automated-writing-evaluation|Gayed, 2026]]).
 
 - **“En iyi anlaşan istek metniyle yönlendirilmiş model, en güçlü kompozisyon puanlayıcısıdır.”** ASAP 2.0’da iki uzman değerlendirici arasında yayımlanmış uyum **κ 0,745**’tir ve hiçbir yönlendirilmiş modelin nokta tahmini buna ulaşmadı: 22 model **0,155** ile **0,727** arasında koştu ve **18’i** için tüm aralık altında kaldı. İnce ayarlı bir DeBERTa puanlayıcısı **0,809**’a, yalnızca kompozisyon uzunluğunu sayan bir kural ise **0,636**’ya ulaşarak **22 modelin 16’sını** geride bıraktı; ancak her model uzunluğun ötesinde uyumunu korudu. [[porcaro-ai-grading-benchmark-2026|Aşılması gereken taban çizgisi, yoldaki model değil eğitilmiş puanlayıcıdır]].
+
+## Son kanıtlar
+
+2026 tarihli bir ölçme çalışması, 100 etik akıl yürütme kompozisyonunda Microsoft Copilot'u on insanla birlikte puanlayıcı olarak değerlendirmeye aldı. Copilot'un katılığı (+0,73 logit) insan aralığının içinde kaldı ve derecelendirme ölçeği sıralıydı, ama insan çiftleriyle tam uyum analitik ölçütlerde çöktü (B = .15, C = .19, D = .28), üstelik o ölçütlerde alfa katsayısı yükselirken (örneğin .85'ten .90'a). Ölçüt düzeyindeki bu ayrışma, yapılandırılmış rubrik boyutları için tamamlayıcı kullanımı, yorum gerektiren boyutlar için insan yargısını destekler. Bkz. [[liu-copilot-essay-rater-ethical-reasoning-2026]].
 
 ## Yaygın yanlış anlamalar
 

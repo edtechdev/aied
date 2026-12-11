@@ -1,7 +1,7 @@
 ---
 title: עיצוב למידה
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-10T20:17:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -100,6 +100,8 @@ connected_podcasts: [friction-is-your-friend]
 
 סדרת MOOC בת שלושה קורסים הופכת את זרימת העבודה של המעצב עצמו למושא ההוראה, ומפרידה הדגמות ספציפיות-לכלי מעקרונות עיצוב בני-קיימא כך שהחומר שורד שחרורי מודלים ([[quintana-generative-ai-learning-design-partner-2025|Quintana et al. (2025)]]).
 
+**אכפתיות וצדק הן התחייבויות בזמן-עיצוב, לא מודול סוגר.** שלושה מפתחים חינוכיים הפועלים במצרים ובדרום אפריקה מתארים מודל של עיצוב למידה חומל הבנוי על השתתפות, צדק, אכפתיות ופרקסיס, ומשתמשים בו כדי לטעון שקורסי אוריינות בינה מלאכותית צריכים לבסס תודעה ביקורתית לפני הצגת הכלים ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt and Gachago, 2026]]). בתיאור שלהם, שבוע אתיקה בסוף הקורס מגיע אחרי שהסטודנטים כבר עיצבו הרגלים עם הכלים. התוצאה העיצובית היא שמי מדבר, הידע של מי מיוצג, ומי נושא בעלות צריכים להיות מוכרעים כשהפעילויות נבחרות, ולא כשעוברים על הסילבוס בביקורת.
+
 ## כיצד עיצוב למידה קובע רווחי למידה
 
 עיצוב הלמידה הוא המנוף שקובע אם בינה מלאכותית מפיקה [[learning-gains|רווחי למידה]] או רק ביצועים מנופחים-AI. הראיות במאגר הידע עקביות על כך: **אותו כלי AI מניב רווחים גדולים או נזק נטו בהתאם לאופן שבו חוויית הלמידה מעוצבת סביבו.** [[instructional-guidance-genai-learning|Hou et al.]] הראו שמסגרת הנחיה בחמישה שלבים המבוססת על תיאוריית למידה שיפרה באופן מובהק תוצאות קוגניטיביות מסדר גבוה, בעוד גישה לבינה מלאכותית לבדה לא; מסגרות [[genai-mindtool-generative-learning|כלי-שכל]] ו[[airis-cognitively-activated-ai-physics-2026|AIRIS]] שומרות על העבודה הקוגניטיבית של הלומד כך שרווחים עמידים (ולא יעילות-משימה) נוצרים. בחירות עיצוב שמגנות על [[learning-gains|רווחי למידה]] — פיגום שמחייב ניסיון תלמיד, [[formative-assessment|הערכה עיצובית]] עם מדדי תוצאה לא-מסוימים, ומבנה פדגוגי ששומר על הלומד כסוכן — משקפות את ממצא התחום (ראו [[learning-gains|רווחי למידה]]) שבינה מלאכותית היא רווח חזק כאשר היא מאומנת ונזק כאשר היא עונה.
@@ -119,6 +121,8 @@ connected_podcasts: [friction-is-your-friend]
 
 **אימוץ מסגרת ברמת-עקרון בנוסף למודל הוראה.** מודל ברמת-קורס ממסדר עיצוב אחד; מסגרת מפורסמת קובעת את הקריטריונים שעיצובים רבים צריכים לספק. דוגמה ראויה לקריאה במלואה היא *Powerful Learning with Emerging Technology* של Digital Promise, שמארגנת את ההדרכה שלה תחת שלושה עקרונות — מבוסס-ראיות, ממוקד-לומד, בונה-מיומנויות — כל אחד מורחב לפרקטיקות ואסטרטגיות, ומצרפת [[privacy|פרטיות]], [[explainable-ai|יכולת הסבר]] והוגנות לפרקטיקות מסוימות כחובות בטיחות ולא כתוספות אופציונליות.([[powerful-learning-with-emerging-technology-2025|Mills, 2025]])
 **התאמת תצורת ה-AI למשימה, לא למורכבות.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]] מבחין בין ארבע שכבות — הנחיה, הקשר, מותקן, ולולאת אימות — ומחיל עקרון השכבה המינימלית-המספקת: השתמשו בתצורה הפחות מורכבת שמסוגלת לתוצאה ניתנת-לאימות, מכיוון שתזמור מוסף מביא עלויות תיאום, אימות, פרטיות והבנה.
+
+**מיקום הוא החלטה שנייה: באיזו סביבה המודל יושב.** מודול אמנות חישובית בשנה השלישית הפעיל רכיב [[generative-ai|Stable Diffusion]] מוכן-מראש בתוך TouchDesigner, סביבת תכנות חזותית מבוססת-צמתים שהסטודנטים כבר בנו בה, כך שהטבעה מקומית והעירוב של נתונים טקסטואליים וחזותיים טופלו לפני שהסטודנטים נגעו במודל. המאמץ שלהם הלך למה שהמודל עשה לחומר שלהם ולא להרכבת מחסנית הסקה, ו-13% הסכימו מאוד ו-45% הסכימו שהגרסה המוטמעת הייתה אינטואיטיבית יותר מהמערכות הגנרטיביות שהכירו, בעוד 38% היו ניטרליים ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **שימוש בזרימות עבודה מרובת-סוכנים מבוססות-תפקיד להפקת תוכן.** במקום הנחיה גנרית אחת, תזמרו סוכנים/תפקידים נפרדים (סגל הוראה, מעצב הוראה, רכז קורס) המשתפי פעולה באמצעות צינור מוגדר — זה משקף כיצד קבוצות קורס אמיתיות עובדות ומניב חומרים שלמים יותר מהנחיה בודדת.([[instructional-agents-multi-agent-course-gen|Yao, 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang, 2025]])
 

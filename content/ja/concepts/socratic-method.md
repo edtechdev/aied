@@ -1,7 +1,7 @@
 ---
 title: ソクラテス式問答法
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-10T20:40:48-05:00"
 connected_resources: [matt-pocock-skills, context-aideatext]
 type: concept
 foundations: [ai-education, critical-thinking]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 ヒントの設計には、このページが他では扱わない領域に、記録された形があります。CEFR A1〜B1 の大学生 58 名による第二言語の推敲課題では、その設計が導かれた手がかりを与え、学習者に訂正を受け取るのではなく推論することを求めました（[[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]）。認知的負荷の低減と個別化された推敲の経路は、主に、手がかりに働きかけるのに十分な既有知識をすでに持っていた学習者について報告され、フィードバックの深さは学生がどれだけうまくプロンプトしたかに応じて変わりました。したがって訂正を差し控えることには習熟度の下限があり、それは、研究が測定できる形をとった較正の問題です。
 
+対話の層は、主張するのではなく証拠を引くように制約できる。ETQ-AIが教師に誤概念の項目と論じ合うよう促すとき、不一致が意図された応答であり、論を保ち続けることが重要なのだ（[[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]）。
 ## 効果のエビデンス
 
 大規模履修の入門向け力学のコース（第一学年の[[stem-education|STEM]]専攻生 150 人）に配備されたカスタムのソクラテス的な AI チャットボットは、測定可能な推論の伸びを生み出しました。
@@ -95,7 +96,7 @@ connected_articles: [agent-type-feedback-style-self-directed-learning-2026, ai-s
 
 忠実性は構成によって保証されるわけではありません。目的に合わせて構成された ISLE の促し役は、学生が逆転させた予測の前のテストの順序を回復させましたが、「どちらの罐がより重いか教えてくれ」と迫られたとき、誰も測定していない質量の値を生み出し、問いかけることからデータの捏造へと踏み越えました（[[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani（2026年）]]）。
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan ら（2026年）]]は、ある学部の講義で 8 段階の GenAI ソクラテス的ワークフローを描き出し、45 件の振り返りのうち 22 件が明示的なメタ認知の言葉を含み、各段階の評定は高かったものの、学習成果は測定されていないことを見出しました。
+[[mikaelyan-socratic-challenger-2026|Mikaelyan ら（2026年）]]は、ある[[undergraduate-education|学部]]の講義で 8 段階の GenAI ソクラテス的ワークフローを描き出し、45 件の振り返りのうち 22 件が明示的なメタ認知の言葉を含み、各段階の評定は高かったものの、学習成果は測定されていないことを見出しました。
 
 ## ナレッジベースにおける研究
 

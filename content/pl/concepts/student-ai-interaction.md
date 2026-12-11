@@ -1,7 +1,7 @@
 ---
 title: Interakcja uczeń–SI
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-30T02:58:58-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [cognitive-offloading]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-02T01:55:20-05:00"
+updated: "2026-12-10T21:19:17-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -59,6 +59,10 @@ Uzupełniający nurt łączy *formę* interakcji z uczeniem się. Płytkie lub r
 
 To interakcja, a nie narzędzie, wyznacza ścieżkę: w eksperymencie terenowym z niemal 1000 uczniów szkół średnich uczących się matematyki nieograniczony GPT-4 podniósł wyniki ćwiczeń o 48%, ale obniżył wyniki egzaminu bez pomocy o 17%, podczas gdy ten sam model ograniczony do wskazówek zaprojektowanych przez nauczyciela podniósł wyniki ćwiczeń o 127% i w dużej mierze zniwelował deficyt ([[naim-bypass-offload-scaffold-llm-learning-2026|Lee, 2026]]).
 
+Ocenianie odpowiedzi ucznia, a nie pytania, dodaje brakującą połowę tego obrazu. Rama podjęcia zbudowana na badaniach nad accountable talk koduje każdą odpowiedź ucznia na turę SI od poziomu 0 (brak podjęcia, zmiana tematu), przez poziom 1 (powtórzenie, przeformułowanie, potwierdzenie) i poziom 2 (doprecyzowanie, rozwinięcie, budowanie, nacisk na rozumowanie, zakwestionowanie), po poziom 3 (łączenie z innym pojęciem, stawianie hipotez, stosowanie zasady).
+
+Zastosowana do 112 wymian zainicjowanych przez studentów z udziałem 18 [[undergraduate-education|studentów studiów licencjackich]] w tutorze termodynamiki, rama ta wykazała, że 71,4% odpowiedzi osiągnęło poziom 2, a 11,6% poziom 3; poziom 1 był rzadki (3,6%), a 13,4% nie wykazało żadnego podjęcia. Rozkład opisuje jakość zainicjowanego dialogu, a nie częstość bazową wśród wszystkich 648 zalogowanych interakcji ([[kim-student-questioning-physics-tutoring-2026|Kim i Jho, 2026]]). To samo badanie pokazuje, dlaczego jednostka ma znaczenie: samo potwierdzenie ze strony tutora wystarczyło, by student rozszerzył pojęcie na ciało stałe Einsteina — ruch poziomu 3, którego żadna taksonomia pytań by nie odnotowała.
+
 To, za co student uważa narzędzie, porządkuje wymianę ostrzej niż jego motywacja. W 120 logach od 24 chińskich studentów studiów licencjackich logi „narzędzia zastępczego” nie zawierały żadnej oceny ani rozwijania (0,0% każdego z nich) i przeznaczały 46,9% wiadomości na planowanie, podczas gdy logi „współpracownika” umieszczały 82,4% wiadomości w monitorowaniu, ocenie i rozwijaniu i jako jedyne pokazywały pełny sześcioetapowy łańcuch. Rola ściśle wiązała się też z motywacją (V Craméra = 0,58), więc profil metapoznawczy dialogu oznacza to, co student uczynił z narzędzia w tej rozmowie, a nie stałą cechę uczącego się ([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
 
 Kontrolowane zadanie kodowania przypisuje tym typom interakcji konkretne liczby wyników. [[shen-ai-skill-formation-2026|Shen and Tamkin (2026)]] losowo przydzielili 52 pracujących programistów do nauki nieznanej biblioteki Pythona z asystentem GPT-4o lub bez niego i zakodowali każde zapytanie na podstawie nagrań ekranu. Pojawiło się sześć wzorców, a trzy, które utrzymywały uczącego się przy pracy poznawczej, uzyskały znacznie wyższe wyniki niż trzy, które ją przenosiły: wyłącznie dociekanie pojęciowe (65%), hybrydowe wyjaśnianie kodu (68%) i generowanie, a potem rozumienie (86%), wobec delegowania SI (39%), postępującego polegania (35%) i iteracyjnego debugowania z SI (24%). Delegowanie było najszybszym wzorcem — 19,5 minuty; debugowanie przez asystenta było jednocześnie wolniejsze (31 minut) i najgorsze. Ten porządek mówi, że decydujący ruch polega na tym, czy wymiana rozwija model uczącego się, czy go zastępuje.
@@ -70,6 +74,8 @@ Kontekst behawioralny jest osobnym sygnałem od samego pytania: w czterech wdro�
 Gęstość nie jest mechanizmem: przełączanie uczniów między głosem a tekstem niemal podwoiło liczbę tur dialogu na minutę (1,34 wobec 0,75) bez zmiany tygodniowego opanowania, a autorzy odczytują medianę 26 sekund namysłu przed pierwszym naciśnięciem klawisza w kanale tekstowym jako sam akt kodowania ([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne and Dellarocas (2026)]]).
 
 Pętla weryfikacyjna wciąż może pozostać płytka: analiza opóźnionej sekwencji czterotygodniowego wdrożenia agenta LLM na kursie baz danych na studiach licencjackich wykazała istotny cykl Zapytanie–Ocena–Zapytanie, ale silne pętle samoprzejścia w stanach niższego rzędu i tylko 3,92% interakcji sięgających poznania wyższego rzędu ([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]]).
+
+- **Zachowania weryfikacyjne zależą od widoczności błędu, a nie od produktywności wymiany.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang et al. (2026)]] przeprowadzili eksperyment w obrębie uczestników, w którym 240 studentów studiów licencjackich wykonało po trzy zadania z tutorem DeepSeek w warunkach poprawnego, subtelnie błędnego i oczywiście błędnego wyniku, co dało 720 obserwacji na poziomie zadania. Jawne zakwestionowanie twierdzenia docelowego wzrosło z 10,3 do 49,6 i 83,2 procent w tych trzech warunkach, a jednak oczywisty błąd był najmniej przyjemny (4,24 wobec 5,35 w siedmiopunktowej skali), a subtelny błąd wywołał najwięcej rozwinięć (33,2 wobec 18,0 procent). Badanie nie mierzyło zapamiętania ani transferu, więc sprzeciw oznacza dostrzeżenie widocznie błędnej odpowiedzi, a nie lepszą wymianę.
 
 Wycofywanie się z rozmowy ma własną taksonomię — kpina, ucinanie kontaktu, lustrzenie, wstrzymywanie, fałszywe odpowiadanie — a w 246 dialogach z matematyki w szkole średniej I stopnia tylko wstrzymywanie utrzymywało się zamiast się rozwiązywać, więc szkodliwym wzorcem jest brak powrotu do równowagi ([[rho-disengaged-conversational-behaviors-2026|Rho et al. (2026)]]).
 

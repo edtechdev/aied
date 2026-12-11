@@ -6,7 +6,7 @@ foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 translation_of: concepts/distributed-cognition
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 
 ---
 
@@ -38,7 +38,7 @@ updated: "2026-11-21T17:00:00-05:00"
 
 ## Giriş
 
-Bu, [[learning-theories|öğrenme kuramları]] başlığı içinde yer alan bir öğrenme kuramı kavramıdır ve [[embodied-learning|vüut bulmuş öğrenme]], [[situated-learning|bağlamsal öğrenme]] ile [[cognitive-offloading|bilişsel yükü dışarı aktarma]] ile yakından ilişkilidir. Dağıtık biliş (DCog), Edwin Hutchins ve çalışma arkadaşlarının çalışmalarından doğmuş olup bellek, akıl yürütme ve [[problem-solving|problem çözme]] gibi bilişsel süreçlerin tek bir kafada durmak yerine birden çok etken ve maddi sistem arasında nasıl yayıldığını tanımlar. [[ai-education|YZ eğitiminde]] bu, YZ sistemlerinin düşünme yükünün bir kısmını gerçekten taşıyan bilişsel ortaklar hâline giderek artması nedeniyle önemlidir; çünkü öğrenmenin *nerede* gerçekleştiği ve *kimin* sorumlu olduğu sorusunu gündeme getirir.
+Bu, [[learning-theories|öğrenme kuramları]] başlığı içinde yer alan bir öğrenme kuramı kavramıdır ve [[embodied-learning|vücut bulmuş öğrenme]], [[situated-learning|bağlamsal öğrenme]] ile [[cognitive-offloading|bilişsel yükü dışarı aktarma]] ile yakından ilişkilidir. Dağıtık biliş (DCog), Edwin Hutchins ve çalışma arkadaşlarının çalışmalarından doğmuş olup bellek, akıl yürütme ve [[problem-solving|problem çözme]] gibi bilişsel süreçlerin tek bir kafada durmak yerine birden çok etken ve maddi sistem arasında nasıl yayıldığını tanımlar. [[ai-education|YZ eğitiminde]] bu, YZ sistemlerinin düşünme yükünün bir kısmını gerçekten taşıyan bilişsel ortaklar hâline giderek artması nedeniyle önemlidir; çünkü öğrenmenin *nerede* gerçekleştiği ve *kimin* sorumlu olduğu sorusunu gündeme getirir.
 
 ## YZ bilişin dağılımını nasıl değiştirir
 
@@ -73,7 +73,7 @@ Dağıtık biliş, örtüşen ama özdeş olmayan komşu kuramsal geleneklerin y
 
 Dağıtık biliş hem bir tasarım merceği hem bir değerlendirme merceği sunar. Tasarım açısından, bilişsel işi yok etmeyip (aşındırmayıp) koruyacak biçimde öğrenenler ile YZ arasında nasıl paylaştırılması gerektiğini — insan öğrenenin etkenliğini, [[metacognition|üstbilişi]] ve öz-düzenlemesini — sorar. Değerlendirme açısından başarı ölçütlerini yeniden çerçeveler: yalnızca “performans arttı mı?” diye sormak yerine, DCog bilişin dağılımının sürdürülebilir öğrenmeyi, epistemik etkenliği ve eğitim adaletini destekleyip desteklemediğini sorar — [[ai-ed-evaluation|YZ eğitiminde değerlendirme]] ile [[learning-theories|öğrenme kuramları]] kaygılarına bağlanan bir perspektif.
 
-Fowlin ve ark. (2026) bu paylaşımı iki aşamalı bir dizi olarak işlevsel kılar: önce YZ olmadan temel yetkinlikleri oluşturun, ardından YZ’yi, öğrencilerin eleştirel biçimde değerlendirdiği öneriler sunan bir bilişsel ortak olarak tanıtın; böylece otomasyonla ilişkili yetkinlik kaybını önleyin ([[fowlin-operationalizing-learning-principles-ai|Fowlin ve ark. (2026)]]).
+Fowlin ve ark. (2026) bu paylaşımı iki aşamalı bir dizi olarak işlevsel kılar: önce YZ olmadan temel yetkinlikleri oluşturun, ardından YZ’yi, öğrencilerin eleştirel biçimde değerlendirdiği öneriler sunan bir bilişsel ortak olarak tanıtın; böylece otomasyonla ilişkili [[deskilling|yetkinlik kaybını]] önleyin ([[fowlin-operationalizing-learning-principles-ai|Fowlin ve ark. (2026)]]).
 
 **İçselleştirilmiş ve dağıtık ustalık.** Biliş Ortak Alanı çerçevesi ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]), İçselleştirilmiş Ustalık’ı (bireysel zihinlerde derin alan bilgisi) Dağıtık Ustalık’tan (insan–YZ sistemlerini orkestre etmek) ayırır ve ikincisinin birinciye “Doğrulama Bağı” aracılığıyla bağlı olduğunu savunur: dağıtılmış/YZ sistemlerinin etkin denetimi, bu sistemlerin baltalayabileceği içselleştirilmiş uzmanlığı önceden gerektirir. Bu, DCog tasarım sorusunu keskinleştirir — bilişin dağılımı, onu doğrulayan uzmanlığın bedeli olarak gerçekleşmemelidir.
 

@@ -16,10 +16,10 @@ ai_assist:
 connected_concepts: [ai-literacy, critical-thinking, misconceptions, student-ai-interaction, pedagogical-agent, learning-design, educational-development, engineering-education, cs-education, cognitive-offloading, trust-calibration, equity-in-ai-education, teacher-role, explainable-ai, student-engagement, higher-ed]
 connected_articles: [roe-perkins-furze-metaphors-critical-ai-literacy-2025, student-reception-genai-analogies-computing-2026, fear-awe-genai-metaphor-workshops-2025, engineering-faculty-metaphors-ai-understanding-2026, genai-professionalization-metaphors-2026, thermomix-genai-education-analogy-2026, anvil-ai-educational-animations, ai-engineering-education-balancing-act, code-anchor-multi-view-visualization, stillman-dear-gemini-pairr-critical-ai-literacies-2026, daoism-ai-education-philosophy-2026, rodak-hire-ai-future-focused-literacy-2026]
 translation_of: concepts/metaphors-and-analogies
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 created: "2026-12-01T22:48:40-05:00"
-updated: "2026-12-01T22:48:40-05:00"
+updated: "2026-12-10T21:18:34-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -65,7 +65,7 @@ Studenci pokazują podobny zakres. [[genai-professionalization-metaphors-2026|Bo
 
 Wniosek przekrojowy jest taki, że metafora jest diagnostyką oczekiwań. Student, który nazywa LLM wyrocznią, nie używa po prostu barwnego słowa. Etykieta przewiduje, co student zrobi, gdy model się myli, i w co będzie wierzył na temat weryfikacji. Członek kadry, który nazywa go wyszukiwarką, nie jest po prostu nieprecyzyjny. Etykieta przewiduje, co zlecą studentom do zrobienia z modelem. Dlatego programy [[educational-development|rozwoju edukacyjnego]] mogą używać wydobywania metafor przed przeprojektowaniem polityki lub oceniania, i dlatego [[engineering-education|edukacja inżynierska]] oraz [[cs-education|edukacja informatyczna]] potrzebują rozmów [[discipline-specific-aied|specyficznych dla dyscypliny]], a nie jednej definicji obowiązującej w całej instytucji.
 
-[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] przeniósł metaforę asystenta do sylabusa: 72 studentów licencjatu zatrudniło nazwanego asystenta, napisało jego opis stanowiska i zakres pracy. Ujęcie to zmieniło pytanie, które studenci zadawali, z pytania, czy korzystanie z SI jest dozwolone, na pytanie, czy zadanie mieści się w pracy, którą zdefiniowali. Lista zakresu każdego studenta wykluczała nieujawnione kopiuj-wklej i odrobione zadania, podczas gdy 81% zatrudniło asystenta do pytań ćwiczeniowych i korekty.
+[[rodak-hire-ai-future-focused-literacy-2026|Rodak (2026)]] przeniósł metaforę asystenta do sylabusa: 72 [[undergraduate-education|studentów licencjatu]] zatrudniło nazwanego asystenta, napisało jego opis stanowiska i zakres pracy. Ujęcie to zmieniło pytanie, które studenci zadawali, z pytania, czy korzystanie z SI jest dozwolone, na pytanie, czy zadanie mieści się w pracy, którą zdefiniowali. Lista zakresu każdego studenta wykluczała nieujawnione kopiuj-wklej i odrobione zadania, podczas gdy 81% zatrudniło asystenta do pytań ćwiczeniowych i korekty.
 
 Wątek [[philosophy-of-ai-in-education|filozoficzny]] popycha metaforę w innym kierunku: [[daoism-ai-education-philosophy-2026|Xie (2026)]] proponuje „Zhenren” jako kontr-ideał wobec uczącego się zarządzanego przez algorytm, traktując ten obraz jako sposób argumentowania o celach edukacyjnych, a nie wyjaśniania procesu technicznego.
 

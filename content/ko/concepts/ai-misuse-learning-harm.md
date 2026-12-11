@@ -1,7 +1,7 @@
 ---
 title: AI의 오용과 학습에 대한 해
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-10T19:51:43-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity, cognitive-offloading]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 assessment: [assessment]
 confidence: high
 translation_of: concepts/ai-misuse-learning-harm
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ AI의 오용은 AI의 사용과 다릅니다. 사용은 AI를 학습의 보완�
 
 ## 소진으로 향하는 경로로서의 의존
 
-오용은 성취보다 더 많은 것을 해칩니다. 중국 학부생 276명을 대상으로 한 설문([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]])은 AI 의존을 보호적 학습자 자원과 학습 소진 사이의 매개 변수로 모델링하여, 그것이 전체 효과를 매개한다는 것을 발견했습니다. [[self-efficacy|학업적 자기효능감]]과, 더 약하게나마 [[teacher-role|교수자]] 지원이 모두 AI 의존을 줄였고, 그것이 차례로 소진을 예측했습니다. 두 간접 경로는 모두 유의미했고 완전 매개적이었습니다. 의존이 모형에 들어오자 직접 효과는 유의미하지 않게 되었으며, 자기효능감의 경로가 둘 중 더 강했습니다. 위의 성과-학습 격차와 나란히 읽으면, 이 결과는 오용의 비용을 저하된 지속적 지식에서 학습자의 피로와 이탈로 확장하며, 메커니즘을 AI 사용 자체가 아니라 의존 자체에 둡니다. 오용에 맞서는 보호적 역할을 하는 자원은 그 효과를 사후에 상쇄함으로써가 아니라 의존을 막음으로써 작동하는 것으로 보입니다. 저자들은 한 가지 측정상 주의를 제기합니다. 그들의 AI 의존 척도는 인터넷 중독 검사에서 개조된 것이며 AI에 대한 내용 타당성이 확립되지 않았습니다. 따라서 그 경로는 확정된 효과 크기보다 잘 모델링된 가설로 다루는 것이 낫습니다.
+오용은 성취보다 더 많은 것을 해칩니다. 중국 [[undergraduate-education|학부생]] 276명을 대상으로 한 설문([[ai-dependency-self-efficacy-teacher-support-burnout-2026|Huang et al., 2026]])은 AI 의존을 보호적 학습자 자원과 학습 소진 사이의 매개 변수로 모델링하여, 그것이 전체 효과를 매개한다는 것을 발견했습니다. [[self-efficacy|학업적 자기효능감]]과, 더 약하게나마 [[teacher-role|교수자]] 지원이 모두 AI 의존을 줄였고, 그것이 차례로 소진을 예측했습니다. 두 간접 경로는 모두 유의미했고 완전 매개적이었습니다. 의존이 모형에 들어오자 직접 효과는 유의미하지 않게 되었으며, 자기효능감의 경로가 둘 중 더 강했습니다. 위의 성과-학습 격차와 나란히 읽으면, 이 결과는 오용의 비용을 저하된 지속적 지식에서 학습자의 피로와 이탈로 확장하며, 메커니즘을 AI 사용 자체가 아니라 의존 자체에 둡니다. 오용에 맞서는 보호적 역할을 하는 자원은 그 효과를 사후에 상쇄함으로써가 아니라 의존을 막음으로써 작동하는 것으로 보입니다. 저자들은 한 가지 측정상 주의를 제기합니다. 그들의 AI 의존 척도는 인터넷 중독 검사에서 개조된 것이며 AI에 대한 내용 타당성이 확립되지 않았습니다. 따라서 그 경로는 확정된 효과 크기보다 잘 모델링된 가설로 다루는 것이 낫습니다.
 
 ## 해의 평가 의존적 성격
 

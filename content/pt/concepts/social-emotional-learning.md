@@ -1,7 +1,7 @@
 ---
 title: Aprendizagem socioemocional
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-11-19T20:05:00-05:00"
+updated: "2026-12-10T18:45:34-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/social-emotional-learning
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -36,9 +36,9 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 - O framework CASEL lista cinco competências — autoconsciência, autogestão, consciência social, habilidades de relacionamento e tomada de decisão responsável. Quais delas você acha que um [[intelligent-tutoring|tutor de IA]] poderia apoiar, e quais você suspeita que ele não pode?
 - A página distingue a aprendizagem socioemocional da inteligência emocional. Antes de continuar a leitura, como você descreveria a diferença, e por que a distinção poderia importar para como as escolas as abordam?
-- Se o letramento técnico em IA isoladamente é \"insuficiente\" para navegar a aprendizagem mediada pela IA, o que você acha que falta — e o que isso implica para como você prepara os estudantes (ou a si mesmo)?
+- Se o letramento técnico em IA isoladamente é "insuficiente" para navegar a aprendizagem mediada pela IA, o que você acha que falta — e o que isso implica para como você prepara os estudantes (ou a si mesmo)?
 - Como uma dependência pesada da IA poderia ressignificar a sociabilidade, a empatia ou o senso de confiança de um estudante — e essas mudanças são algo que a educação deveria desenhar ativamente?
-- A [[research-methods-aied|pesquisa]] sugere que a ASE apoia as dimensões relacionais da aprendizagem, que a IA deve \"complementar, e não substituir\". Onde você já viu a tecnologia fortalecer uma relação humana, e onde ela silenciosamente substituiu uma?
+- A [[research-methods-aied|pesquisa]] sugere que a ASE apoia as dimensões relacionais da aprendizagem, que a IA deve "complementar, e não substituir". Onde você já viu a tecnologia fortalecer uma relação humana, e onde ela silenciosamente substituiu uma?
 
 ## Introdução
 
@@ -57,7 +57,7 @@ A aprendizagem socioemocional está intimamente relacionada, mas é distinta, da
 
 - **Dimensões afetivas da IA:** A ASE se conecta à [[affective-computing|computação afetiva]] e à pesquisa sobre [[well-being|bem-estar]], examinando como os sistemas de IA podem apoiar ou minar a aprendizagem emocional e relacional.
 
-- **Déficit de política em IA × ASE:** Uma [[meta-analysis-systematic-review|revisão sistemática]] de 65 artigos na interseção IA–ASE ([[policy-deficit-ai-sel-2026|Tran, Liu & Nguyen 2026]]) conclui que há um \"déficit de política\" substancial: quase três quartos dos estudos não declaram implicações de política, e os poucos que o fazem frequentemente carecem de orientação específica por ator. A revisão vincula o engajamento com política ao veículo de publicação e alerta para uma armadilha \"tecno-solucionista\", em que o potencial técnico é colocado em primeiro plano, enquanto as condições institucionais para a implementação responsável permanecem subespecificadas. Ela propõe um framework de \"perguntas WH\" (Who, What, Why, When/Where, How — Quem, O quê, Por quê, Quando/Onde, Como) para passar da \"implicação como reflexão tardia\" à \"implicação como metodologia\", conectando a inovação em [[ai-education|IA para a ASE]] à [[educational-policy-ai|política educacional]] e à [[governance|governança]].
+- **Déficit de política em IA × ASE:** Uma [[meta-analysis-systematic-review|revisão sistemática]] de 65 artigos na interseção IA–ASE ([[policy-deficit-ai-sel-2026|Tran, Liu & Nguyen 2026]]) conclui que há um "déficit de política" substancial: quase três quartos dos estudos não declaram implicações de política, e os poucos que o fazem frequentemente carecem de orientação específica por ator. A revisão vincula o engajamento com política ao veículo de publicação e alerta para uma armadilha "tecno-solucionista", em que o potencial técnico é colocado em primeiro plano, enquanto as condições institucionais para a implementação responsável permanecem subespecificadas. Ela propõe um framework de "perguntas WH" (Who, What, Why, When/Where, How — Quem, O quê, Por quê, Quando/Onde, Como) para passar da "implicação como reflexão tardia" à "implicação como metodologia", conectando a inovação em [[ai-education|IA para a ASE]] à [[educational-policy-ai|política educacional]] e à [[governance|governança]].
 
 - **Uma revisão de mapeamento de 43 estudos sobre IA generativa e ASE.** [[liu-genai-sel-mapping-review-2026|Liu et al. (2026)]] codificaram 43 estudos em seis domínios de ASE e encontraram competências cognitivas em 24, identidade em 15, social em 14 e emoção em 7, enquanto valores (4) e perspectivas (3) eram marginais. Dezenove affordances se agruparam em sete gêneros; 38 dos 43 estudos atenderam apenas ao nível mais baixo de transparência. O inventário mostra onde a evidência de ASE é espessa e onde o relato ético é escasso.
 
@@ -68,16 +68,16 @@ A pesquisa da base de conhecimento agrupa a ASE em vários subtópicos distintos
 ### Autoeficácia e confiança
 Uma competência central de ASE (autoconsciência/autogestão) que condiciona fortemente como os estudantes interagem com a IA. [[student-dependency-on-ai-literacy-self-efficacy-2026|A dependência dos estudantes da IA]] (478 estudantes de ensino superior israelenses) concluiu que, enquanto as dimensões de letramento em IA baseadas em habilidade eram *positivamente* associadas à dependência da IA, tanto a **autoeficácia** acadêmica e específica de IA quanto a [[regulation|regulação]] do esforço eram *negativamente* associadas — o que significa que o letramento em IA isoladamente não protege contra a dependência; a [[self-efficacy|autoeficácia]] protege. [[self-efficacy-tutoring-learning|Cen et al. (EC-TEL 2026)]] concluíram que estudantes com autoeficácia basal mais baixa alcançaram maiores ganhos de aprendizagem independentemente do formato de prática, e que a favorabilidade em relação ao tutor importou mais para a prática baseada em tutor — ressaltando o valor de adequar a prática aos perfis motivacionais. Conceitos conectados: [[self-efficacy|Autoeficácia]], [[motivation|motivação]], [[agency|agência]].
 
-### Motivação e o efeito \"disponibilidade da IA\"
+### Motivação e o efeito "disponibilidade da IA"
 A motivação cruza com a tomada de decisão responsável e a autogestão da ASE. A pesquisa sobre [[ai-availability-student-motivation|disponibilidade da IA e motivação dos estudantes]] e [[ai-perceptions-students-teachers-motivation-2026|motivação e autoeficácia de estudantes e professores]] mostra que a mera disponibilidade da IA pode ressignificar a orientação motivacional dos estudantes e o esforço percebido — relevante para como a IA pode minar ou apoiar a motivação intrínseca. A [[student-dependency-on-ai-literacy-self-efficacy-2026|pesquisa sobre autoeficácia]] enquadra a regulação do esforço como o contrapeso à dependência da IA.
 
 ### Regulação emocional e apoio afetivo
 A regulação emocional é uma competência-chave de ASE com consequências diretas para a aprendizagem, formando uma ligação direta ASE→[[learning-gains|desempenho]]. Ferramentas de [[affective-computing|computação afetiva]] como o [[kar-mathbuddy-affective-math-tutoring-2025|MathBuddy]] modelam as emoções dos estudantes para moldar respostas [[pedagogy|pedagógicas]], e as [[ai-campus-wellbeing-tools|ferramentas de bem-estar no campus movidas por IA]] (por exemplo, PsychoGPT, AURA) abrangem prevenção e intervenção.
 
 ### Vergonha, culpa e respostas emocionais ao uso da IA
-As emoções regulam *como* os estudantes tornam visível o uso da IA. [[shame-guilt-ai-regulation-computing-education|\"Preso em uma Espiral\"]] (19 estudantes de computação) concluiu que a vergonha e a culpa agem como reguladores sociais do uso da IA, dirigindo comportamentos de ocultação e divulgação seletiva e criando ciclos de redução da agência. A [[ai-anxiety-strategic-regulation-writing-2026|ansiedade com a IA]] pode ser transformada em regulação estratégica da IA como recurso de aprendizagem. Isso conecta a consciência social e a autogestão da ASE à [[academic-integrity|integridade acadêmica]] e ao uso responsável da IA.
+As emoções regulam *como* os estudantes tornam visível o uso da IA. [[shame-guilt-ai-regulation-computing-education|"Preso em uma Espiral"]] (19 estudantes de computação) concluiu que a vergonha e a culpa agem como reguladores sociais do uso da IA, dirigindo comportamentos de ocultação e divulgação seletiva e criando ciclos de redução da agência. A [[ai-anxiety-strategic-regulation-writing-2026|ansiedade com a IA]] pode ser transformada em regulação estratégica da IA como recurso de aprendizagem. Isso conecta a consciência social e a autogestão da ASE à [[academic-integrity|integridade acadêmica]] e ao uso responsável da IA.
 
-### Confiança e pertencimento
+### Confiança e [[belonging|pertencimento]]
 A ASE apoia a aprendizagem relacional e a coesão social. [[finkelstein-principled-ai-education-2025|A educação em IA com princípios]] e [[ai-chatbot-collective-efficacy-collaborative-learning|os chatbots de IA para a aprendizagem colaborativa]] se conectam ao **pertencimento** e à eficácia coletiva — a crença compartilhada na capacidade de uma equipe de realizar tarefas. A premortem da Brookings enfatiza que a dependência excessiva da IA ameaça o bem-estar socioemocional, as relações entre professores e pares, e a [[privacy|privacidade]] e a segurança dos estudantes — dimensões de pertencimento e conexão. A [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|confiança professor–estudante]] é central para saber se a IA é percebida como apoio.
 
 Há um fio mais afiado no pertencimento aqui: a empatia buscada na IA pode ser penalizada. [[shastry-gray-empathy-offloading-2026|Shastry e Gray (2026)]] fizeram participantes ler sobre um estudante angustiado que procurou um [[conversational-ai|chatbot]], um amigo, um terapeuta ou ninguém. Na condição do chatbot, os participantes relataram em particular a menor disposição de transferir a empatia, mas depois usaram o maior número de palavras de indiferença sobre aquele estudante e o avaliaram como mais estranho e mais desesperado. O julgamento dos pares sobre a rota de busca por IA agrava o esconder-se documentado acima, e é por isso que normas de divulgação pertencem ao desenho da ASE, e não apenas à política de integridade.

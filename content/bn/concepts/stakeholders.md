@@ -1,7 +1,7 @@
 ---
 title: "অংশীজন"
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-11-25T08:35:06-05:00"
+updated: "2026-12-10T18:59:16-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
 connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
 translation_of: concepts/stakeholders
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -53,7 +53,7 @@ ai_assist:
 
 ## দর্শক-গোষ্ঠী জুড়ে পরিচয়
 
-এই অংশীজনদের মধ্যে একটি সাধারণ সূত্র হলো **পরিচয়** — এআই এবং সংশ্লিষ্ট ক্ষেত্রের সঙ্গে সম্পর্কে নিজে কে এবং কে হচ্ছি, সেই বোধ। পরিচয় কোনো একক গোষ্ঠীর অন্তর্গত নয়, বরং দর্শক-গোষ্ঠী জুড়ে বণ্টিত।
+এই অংশীজনদের মধ্যে একটি সাধারণ সূত্র হলো **পরিচয়** — এআই এবং সংশ্লিষ্ট ক্ষেত্রের সঙ্গে সম্পর্কে নিজে কে এবং কে হচ্ছি, সেই বোধ। পরিচয় কোনো একক গোষ্ঠীর [[belonging|অন্তর্গত]] নয়, বরং দর্শক-গোষ্ঠী জুড়ে বণ্টিত।
 
 - **শিক্ষার্থী পরিচয়** — ছাত্র-ছাত্রীদের ক্রমবিকাশমান শাস্ত্রীয়, পেশাগত, সৃজনশীল ও শিক্ষাগত পরিচয় ([[learner-identity|শিক্ষার্থী পরিচয়]])। এটি [[agency|সংস্থা]] থেকে পৃথক, কিন্তু কারণগতভাবে সংযুক্ত: সংস্থা হলো [[situated-learning|পরিস্থিতিগত]] কাজ করার সামর্থ্য, আর পরিচয় হলো স্থায়ী আত্ম-বোধ, যা স্বাধীন কাজ থেকে জমা হয় এবং এআই-এর অধীনে রচনাত্ব হারানো ও দক্ষতা-সন্দেহ দ্বারা হুমকির সম্মুখীন হয়।
 - **শিক্ষক পরিচয়** — শিক্ষাবিদদের পেশাগত আত্ম-বোঝাপড়া ([[teacher-role|শিক্ষক ভূমিকা]]), যা এআই দ্বারা কেবল দক্ষতার বিষয় নয়, বরং উদ্দেশ্য ও ভূমিকার প্রশ্ন হিসেবে পুনর্গঠিত হয় ([[laidlaw-genai-identity-crisis-faculty-2026|পরিচয়-সংকট হিসেবে জেনারেটিভ এআই]] দেখুন)।

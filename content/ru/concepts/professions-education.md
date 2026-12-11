@@ -10,9 +10,9 @@ audience: [instructors, administrators, curriculum designers]
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-11-28T19:35:00-05:00"
+updated: "2026-12-10T22:55:14-05:00"
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ ai_assist:
 Каждая профессия здесь сертифицирует суждение, которое нельзя передать на сторону, и каждой теперь приходится доказывать, что суждение было осуществлено. Повторяются три ответа. Первый — приблизить доказательства к практике: станции OSCE, клиническое подтверждение, студийный просмотр, преподавательские обходы. Второй — наблюдать за кандидатом, а не за артефактом; здесь появляются удалённый прокторинг и экзаменационный контроль, и сестринская литература оценивает их в надзоре и справедливости. Третий — изменить то, о чём спрашивает барьер, следуя аргументу о [[assessment-validity|валидности]], что тест не того конструкта хуже, чем трудный тест правильного.
 
 У профессий есть преимущество, которого нет у дисциплин: внешний орган, который можно попросить переопределить барьер. У них есть и соответствующий риск: барьер движется медленнее инструмента. Итальянское исследование юридических экзаменов — самый ясный случай, когда профессия измеряет собственный барьер против модели, а не спорит о нём.
+
+**В некоторых профессиях сам отчёт является доказательством.** Образование в области судебной экспертизы несёт ограничение доказывания, которого нет у большинства дисциплин: письменное изложение реконструкции само по себе является результатом работы, поэтому беглый документ — это утверждение о доказательствах, а не черновик ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall и Preece, 2026]]). Авторы утверждают, что из-за этого слабости генеративного ИИ острее, а его применение уже в программах судебной экспертизы, чем в общем высшем образовании, и что обоснование метода и выявление ошибок — это навыки, которые выживают в системе, способной производить приемлемую прозу. Статья — обзор, а не экспериментальное исследование.
 
 ## Следствия для профессиональных программ
 

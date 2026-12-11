@@ -2,9 +2,9 @@
 connected_resources: [splatworks]
 title: 多模態 AI
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T04:35:19-05:00"
+updated: "2026-12-10T17:46:28-05:00"
 translation_of: "concepts/multimodal"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T09:07:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
-connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026]
+connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -65,6 +65,8 @@ AI 中的多模態，指的是跨越不同表徵形式、而非僅限文字來�
 - **在符合課綱、依賴圖形的數學題上，天花板很低——而拒答是校準後的退路。** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau 與 Heffernan（2025）]]以 376 道圖形承載任務關鍵限制、非看圖不可的[[math-education|國中]]試題，評估六個多模態模型。有圖像時，推理模型 o4-mini 解出 57.7% 的題目、o3 解出 52.4%，而非推理家族為 34.0%–42.6%；當圖被抽掉時，模型在 95.4%–98.9% 的執行中選擇拒答而不是猜測——這種棄答模式，家教可以當成脈絡缺漏的訊號，而不是學習者的錯誤。
 
 實務上的設計意涵，是在多模態家教中設置**視覺基礎檢核點**：一個刻意的步驟，讓系統在嘗試解題之前先描述它所看到的內容，給學生或人類監督者一個修正知覺錯誤的機會。（[[syal-multimodal-dialogue-stem-2026|Syal et al., 2026]]）
+
+- **照片是比渲染圖更嚴苛的檢驗。** 在 100 道由學生拍攝、並附上乾淨數位副本的作業題中，15 個前沿模型的準確率下降了 21.0 至 60.0 個百分點（平均 33.9），而經稽核的配對失敗中有 87.8% 是知覺性的——誤讀字形、顛倒的空間關係，或把鉛筆痕跡當成印刷內容（[[gao-homework-in-the-wild-mllm-perception-2026|Gao 等人（2026）]]）。
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu 等人（2026）]]補上一項更前端的限制：一個方程式、圖形或單位可能出現在報告裡，卻從未從處理過的文件中被取回，因此與教師判讀不一致，可能是一項擷取失敗，而非推理失敗——這使得繳交格式成為評量設計的一部分。
 

@@ -1,7 +1,7 @@
 ---
 title: Edukacja psychologiczna (Psychology Education)
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [ai-literacy, critical-thinking]
@@ -19,9 +19,9 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-01T23:59:58-05:00"
+updated: "2026-12-10T22:02:50-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -44,7 +44,7 @@ Rozdzielenie tych dwóch rzeczy to cały problem dyscypliny z SI. To, co wiadomo
 
 ## Dlaczego psychologia dominuje w literaturze
 
-Trzy warunki wyjaśniają ten wolumen. Wydziały psychologii prowadzą pule uczestników, więc rekrutacja kilkuset studentów do wypełnienia ankiety kosztuje niemal nic. Kultura badań nad nauczaniem i uczeniem się jest w tej dyscyplinie dobrze ugruntowana, co daje nauczycielom akademickim drogę do publikowania prac na poziomie kursu — drogi, którą medycyna i prawo prowadzą głównie przez akredytację. A konstrukty, które ta dziedzina bada — motywacja, poczucie własnej skuteczności, informacja zwrotna, [[critical-thinking|myślenie krytyczne]] — to te same konstrukty, które literatura o SI chce mierzyć, co czyni psychologię naturalnym miejscem rozwijania i walidacji narzędzi pomiarowych.
+Trzy warunki wyjaśniają ten wolumen. Wydziały psychologii prowadzą pule uczestników, więc rekrutacja kilkuset [[undergraduate-education|studentów]] do wypełnienia ankiety kosztuje niemal nic. Kultura badań nad nauczaniem i uczeniem się jest w tej dyscyplinie dobrze ugruntowana, co daje nauczycielom akademickim drogę do publikowania prac na poziomie kursu — drogi, którą medycyna i prawo prowadzą głównie przez akredytację. A konstrukty, które ta dziedzina bada — motywacja, poczucie własnej skuteczności, informacja zwrotna, [[critical-thinking|myślenie krytyczne]] — to te same konstrukty, które literatura o SI chce mierzyć, co czyni psychologię naturalnym miejscem rozwijania i walidacji narzędzi pomiarowych.
 
 Rezultatem jest literatura, w której dyscyplina jest scenerią, a nie przedmiotem. Sondaż wśród 991 studentów na pięciu uniwersytetach, z których 300 to studenci psychologii, mówi, jak studenci w ogóle korzystają z SI; nie mówi, czy dyplom z psychologii powinien wymagać kursu statystyki, na którym narzędzie jest zakazane. Oba pytania warto zadawać, a to drugie jest celem tego rozróżnienia.
 
@@ -65,6 +65,8 @@ Psychologia kliniczna to miejsce, w którym SI wchodzi jako pytanie zawodowe, a 
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya i Brown]] użyli GPT-4o jako symulowanego klienta dla stażystów doradztwa. Dziewięć transkrypcji i czteroosobowa grupa fokusowa to cienki dowód, ale wzorzec jest konkretny: [[simulation|symulator]] obniżał lęk przed występem i budował pewność siebie, podczas gdy klient zgadzał się zbyt łatwo, nie niósł żadnego niuansu emocjonalnego i pozostawał kulturowo neutralny — usuwając dokładnie tę dynamikę oporu i tożsamości, której kształcenie doradcze istnieje po to, by ją ćwiczyć.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modelował 286 studentów psychologii i stażystów psychoterapii w sześciu domenach i znalazł w każdej z nich trzy lub cztery klasy ukryte. Nie ma przeciętnego stażysty: sceptycyzm, lęk przed uczeniem się, lęk o pracę i troska o ryzyko tworzą odrębne profile, a profile różnią się w zależności od tego, czy narzędzie jest pomocą w informacji zwrotnej, czy narzędziem rekomendującym leczenie.
+
+Drugie badanie z symulowanym klientem przesuwa się od lęku ku ocenianiu. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez i González-Martín (2026)]] poprosili 21 studentów ostatniego roku o przeprowadzenie wywiadu z pacjentem-LLM i ocenę skali Columbia: pewność siebie wzrosła, ale 38.1% zakwalifikowało pacjenta poniżej kategorii wysokiego ryzyka, a kodowanie transkrypcji rozdzieliło błędy między pytania, których nigdy nie zadano, i ujawnienia później wycofane.
 
 ## Co studenci psychologii wiedzą, w co wierzą i co robią
 

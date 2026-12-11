@@ -1,7 +1,7 @@
 ---
 title: "Comunidade de investigação"
 created: "2026-08-23T15:30:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-10T20:14:28-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/community-of-inquiry
-source_updated: "2026-11-14T08:32:58-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -69,7 +69,7 @@ A IA generativa desestabiliza a premissa de que os indicadores de presença poss
 
 Uma revisão de escopo de 21 estudos constatou que a evidência é desigual entre as três presenças: a presença social foi examinada em 13 estudos, a cognitiva em 10, e a docente em apenas 5, e todo estudo de presença docente a examinou ao lado de outra presença. A presença cognitiva se concentrou em exploração e integração, a resolução foi a menos evidente, e desenhos de discussão ou baseados em tarefas se associaram à presença cognitiva, enquanto agentes pedagógicos e desenhos socialmente expressivos se associaram à presença social ([[doo-genai-community-of-inquiry-scoping-review-2026|Doo & Park, 2026]]).
 
-A evidência empírica de redes agora sustenta essas afirmações: em um quase-experimento em que 63 graduandos chineses (33 com, 30 sem um chatbot GPT-4o mini) anotaram leituras compartilhadas no CollaboRead ao longo de cinco tarefas semanais. A [[network-analysis|análise de redes epistêmicas]] mostrou a turma assistida ligando a presença social à integração e à resolução, enquanto a turma de controle ligava a presença social ao disparo e à exploração (eixo X U = 25,00, p = 0,01, r = 1,00; eixo Y U = 13,00, p = 1,00, r = 0,04). O engajamento cognitivo e emocional [[self-report-measures|autorrelatado]] foi maior na turma assistida. As presenças então se separam dentro da condição, e não entre elas: os grupos de alto desempenho iniciaram 1407 solicitações de feedback em 2319 anotações (60,7%), contra 737 em 2167 (34,0%) no grupo de baixo desempenho, que permaneceu em um ciclo autorreferente e aproveitou fracamente o andaimento.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
+A evidência empírica de redes agora sustenta essas afirmações: em um quase-experimento em que 63 [[undergraduate-education|graduandos]] chineses (33 com, 30 sem um chatbot GPT-4o mini) anotaram leituras compartilhadas no CollaboRead ao longo de cinco tarefas semanais. A [[network-analysis|análise de redes epistêmicas]] mostrou a turma assistida ligando a presença social à integração e à resolução, enquanto a turma de controle ligava a presença social ao disparo e à exploração (eixo X U = 25,00, p = 0,01, r = 1,00; eixo Y U = 13,00, p = 1,00, r = 0,04). O engajamento cognitivo e emocional [[self-report-measures|autorrelatado]] foi maior na turma assistida. As presenças então se separam dentro da condição, e não entre elas: os grupos de alto desempenho iniciaram 1407 solicitações de feedback em 2319 anotações (60,7%), contra 737 em 2167 (34,0%) no grupo de baixo desempenho, que permaneceu em um ciclo autorreferente e aproveitou fracamente o andaimento.([[genai-social-annotation-epistemic-network-analysis-2026|Pan et al., 2026]])
 
 Em vez de uma ferramenta, um parceiro dialógico ou uma especulativa "quarta presença", a IA generativa é melhor compreendida como uma **condição epistêmica** — uma influência difusa que reconfigura como as presenças são encenadas, interpretadas, evidenciadas e governadas, tanto por resultados visíveis quanto por lógicas invisíveis de dados de treinamento, algorítmicas e de plataforma.
 

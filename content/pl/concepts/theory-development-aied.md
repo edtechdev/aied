@@ -8,9 +8,9 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-10T22:05:44-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ Stanowisko syntetyczne dodaje rywalizującą propozycję, która faktycznie form
 
 - **Agentivizm.** [[yan-agentivism-learning-theory-ai-2026|Yan i Gašević (2026)]] proponują Agentivizm jako teorię uczenia się średniego zasięgu dla [[human-ai-collaboration|interakcji człowiek–SI]], definiując uczenie się jako trwały wzrost zdolności człowieka, a nie skuteczne wykonanie zadania z SI, i określając cztery mechanizmy: delegowaną sprawczość, monitorowanie i weryfikację epistemiczną, rekonstrukcyjną internalizację oraz transfer przy ograniczonym wsparciu. To, co odróżnia ją od innych propozycji na tej stronie, to falsyfikowalność: formułuje sześć propozycji, w tym tę, że uczenie się jest silniejsze, gdy SI zachowuje odpowiedzialność uczącego się za ramowanie problemu, ustalanie kryteriów i uzasadnianie, niż gdy dostarcza odpowiedzi. Utrzymuje też, że wymaganie weryfikacji powinno poprawiać odroczone wykonanie, podczas gdy powtarzane delegowanie o niskim tarciu bez rekonstrukcji powinno osłabiać kalibrację własnej kompetencji przez uczących się.
 
-Teoretyzowanie po stronie nauczyciela podejmuje teraz to samo zobowiązanie do testowalności: model Capability–Decision sytuuje zdolność [[tpack|AI-TPACK]] przed postawą i postrzeganą kontrolą behawioralną i nazywa cztery warunki obalenia — niepowodzenie mediacji, zapaść dyskryminacyjną, zerowość moderacji i redundancję kontekstu — choć model pozostaje nieprzetestowany ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+Teoretyzowanie po stronie nauczyciela podejmuje teraz to samo zobowiązanie do testowalności: model Capability–Decision sytuuje zdolność [[tpack|AI-TPACK]] przed postawą i [[theory-of-planned-behavior|postrzeganą kontrolą behawioralną]] i nazywa cztery warunki obalenia — niepowodzenie mediacji, zapaść dyskryminacyjną, zerowość moderacji i redundancję kontekstu — choć model pozostaje nieprzetestowany ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Epistemiczna współsprawczość.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Uczenie się z maszynami]] buduje „ku teorii epistemicznej współsprawczości", model oparty na teorii opisujący, jak uczący się i systemy GenAI wspólnie wytwarzają wiedzę i rozumienie.
 - **Cykl partnerstwa poznawczego.** [[page-cognitive-partnership-cycle-human-ai-2026|Page (2026)]] proponuje Cykl Partnerstwa Poznawczego, sześciofazowy model rekurencyjny — Pytanie człowieka, Ekspansja SI, Refleksja człowieka, Integracja, Rewizja i Nowe pytanie — który lokuje uczenie się w zmianie pozycji poznawczej uczącego się, a nie w wyrafinowaniu promptu, i nazywa cztery tryby porażki, w których ta sama rekurencja zastępuje myślenie lub je zniekształca.

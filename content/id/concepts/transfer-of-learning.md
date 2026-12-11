@@ -7,9 +7,9 @@ pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learn
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-10T20:05:02-05:00"
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,10 @@ Ini selaras dengan riset [[intelligent-tutoring|Tutoring AI]] yang menunjukkan b
 4. **Remediasi keterampilan:** Dapatkah sesi latihan eksplisit "AI-off" membalik ketergantungan pada alat?
 
 Pertanyaan skala waktu kini memiliki formalisasi. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] menamai interval pasca-penarikan itu cognitive washout dan memberinya empat luaran kandidat: pantulan elastis, dataran parsial, perancah laten, dan pemulihan berlebih. Keterbalikan, argumen makalah itu, adalah yang menentukan keparahan, dan ia mengusulkan protokol tiga lengan dua puluh dua pekan yang dapat dipraregistrasi untuk mengukurnya. Studi di atas menguji transfer beberapa jam setelah bantuan berakhir, sehingga pekan-pekan sesudahnya adalah bagian dari pertanyaan terbuka pertama halaman ini yang benar-benar masih belum terukur.
+
+Celah itu juga tidak terbatas pada studi-studi di atas. Tinjauan atas 41 studi ESL/EFL tentang penulisan akademik berbantuan GenAI menemukan satu, Tekir, yang memakai pos-tes tertunda untuk memeriksa apakah keuntungan reflektif bertahan, dan tidak ada yang menunjukkan keuntungan yang bertahan setelah alatnya ditarik. Tidak ada studi lain yang disertakan yang kembali kepada penulis yang sama setelah modelnya hilang, sehingga dalam domain ini interval pasca-penarikan bukan diukur secara tipis melainkan tidak diukur ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo dan Ithindi, 2026]]).
+
+Transfer lintas bahasa adalah bentuk paling tipis dalam catatan. Dalam studi [[english-education|EAP]] lima belas pekan di Arab Saudi, klaim bahwa strategi argumentasi terbawa ke bahasa Arab bertumpu pada 18 segmen yang dilaporkan sendiri dari 330 refleksi terkode, dan tidak ada tugas argumentasi yang dijalankan dalam bahasa pertama untuk memeriksanya; log yang sama yang memasok buktinya juga memasok instruksi untuk merefleksikan. Transfer yang dilaporkan sendiri adalah pernyataan tentang apa yang diyakini pembelajar telah mereka lakukan, dan ia tidak dapat memisahkan generalisasi dari seorang siswa yang mempelajari apa yang seharusnya dimuat sebuah refleksi ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed dkk., 2026]]).
 
 ### Koneksi ke konsep terkait
 

@@ -1,7 +1,7 @@
 ---
 title: 학생-AI 상호작용
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T19:15:26-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-11-27T09:45:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-11"
     agent: hermes-agent
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -63,6 +63,12 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 
 상호작용이지 도구가 아닌 것이 경로를 고정합니다: 거의 1,000명의 고등학교 수학 학생을 대상으로 한 현장 실험에서, 무제한 GPT-4는 연습 점수를 48% 높였지만 비지원 시험 점수를 17% 낮췄으며, 교사 설계 힌트로 제한된 동일 모델은 연습을 127% 높이고 결손을 대부분 지웠습니다([[naim-bypass-offload-scaffold-llm-learning-2026|Lee (2026)]]).
 
+질문이 아니라 학생의 응답을 채점하는 것이 그 그림의 빠진 절반을 더합니다. accountable-talk 연구에서 구축한 수용(uptake) 틀은 AI 발화에 대한 각 학생 응답을 수준 0(수용 없음, 주제 변경)에서 수준 1(반복, 재진술, 인정), 수준 2(명료화, 정교화, 구축, 추론 요구, 도전)를 거쳐 수준 3(다른 개념과 연결, 가설 설정, 원리 적용)까지 코딩합니다.
+
+열역학 튜터에서 18명의 [[undergraduate-education|학부생]]과 나눈 학생 주도 교환 112건에 적용했을 때, 응답의 71.4%가 수준 2에, 11.6%가 수준 3에 도달했고, 수준 1은 3.6%로 드물었으며, 13.4%는 수용을 전혀 보이지 않았습니다. 이 분포는 주도된 대화의 질을 서술하며, 기록된 648건 전체 상호작용의 기저율이 아닙니다([[kim-student-questioning-physics-tutoring-2026|Kim & Jho, 2026]]). 같은 연구는 왜 단위가 중요한지를 보여 줍니다. 튜터의 짧은 확인만으로도 학생이 개념을 아인슈타인 고체로 확장했으며, 그것은 어떤 질문 분류법도 기록하지 못할 수준 3의 움직임이었습니다.
+
+학생이 도구를 무엇으로 여기는가가 그들의 동기에 견줄 때 교환을 더 날카롭게 분류합니다. 중국 학부생 24명의 로그 120건에서, 대체 도구 로그에는 평가나 정교화가 전혀 없었고(각 0.0%) 메시지의 46.9%가 계획에 갔으며, 협력자 로그는 메시지의 82.4%를 모니터링과 평가, 정교화에 두었고 완전한 여섯 단계 사슬을 보인 유일한 집단이었습니다. 역할은 동기와도 밀접하게 연동되었으므로(Cramér's V = 0.58), 대화의 메타인지 프로필은 안정된 학습자 특성이 아니라 그 대화에서 학생이 도구를 무엇으로 만들었는지를 표시합니다([[cui-motivation-roles-metacognitive-genai-2026|Cui et al., 2026]]).
+
 통제된 코딩 과제가 그 상호작용 유형들에 결과 숫자를 붙입니다. [[shen-ai-skill-formation-2026|Shen과 Tamkin (2026)]]은 현직 개발자 52명을 무작위 배정하여 낯선 Python 라이브러리를 GPT-4o 조력자와 함께 또는 없이 학습하게 하고, 화면 녹화에 대조하여 모든 질의를 코딩했습니다. 여섯 패턴이 나타났고, 학습자가 인지 작업을 계속하게 한 셋은 그것을 이전한 셋보다 훨씬 높은 점수를 받았습니다: 개념적 탐구만(65%), 혼합 코드-설명(68%), 생성 후 이해(86%) 대 AI 위임(39%), 점진적 의존(35%), 반복적 AI 디버깅(24%). 위임은 19.5분으로 가장 빠른 패턴이었고, 조력자를 통한 디버깅은 더 느리면서(31분) 최악이었습니다. 이 순서는 결정적 움직임이 교환이 학습자의 모형을 발달시키는지 대체하는지에 있음을 말합니다.
 
 학생들이 얼마나 효과적으로 프롬프팅했는지가 아니라, 효과적으로 프롬프팅했는지가 성공을 추적했습니다: AI 질의 효율성과 AI 구동 문제 해결이 128명의 공학 학생 전반에 걸쳐 학업 수행의 가장 강한 예측 변수였으며, GPA를 통제한 뒤에도 유의미하게 남았습니다([[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]).
@@ -72,6 +78,8 @@ connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-co
 밀도가 메커니즘은 아닙니다: 학생들을 음성과 텍스트 사이에서 교번하면 분당 대화 턴이 거의 두 배가 되었으나(1.34 대 0.75) 주간 숙달은 변하지 않았으며, 저자들은 타이핑 채널의 첫 키 입력 전 26초 중위 숙고를 부호화 행동 자체로 읽습니다([[ai-tutor-modality-randomized-field-experiment-2026|Yang, Van Alstyne와 Dellarocas (2026)]]).
 
 검증 루프 역시 얕게 남을 수 있습니다: 학부생 데이터베이스 과정에서의 4주 LLM 에이전트 배포에 대한 지연 순차 분석에서 유의미한 질의-평가-질의 주기가 발견되었으나, 하위 단계 상태 내부의 강한 자기 전이 루프와 고차 인지에 도달하는 상호작용의 3.92%만이 있었습니다([[li-dbagent-llm-educational-agent-cs-2026|Li et al. (2026)]]).
+
+- **검증 행동은 교환이 얼마나 생산적인지가 아니라 오류가 얼마나 가시적인지를 따릅니다.** [[huang-ai-discrepancy-profiles-engagement-2026|Huang et al. (2026)]]는 240명의 학부생이 각각 DeepSeek 튜터를 상대로 정확 조건, 미묘하게 틀린 조건, 명백하게 틀린 조건에서 세 과제를 수행하는 피험자 내 실험을 진행해 720건의 과제 수준 관찰을 얻었습니다. 대상 주장에 대한 명시적 도전은 세 조건에 걸쳐 10.3%에서 49.6%, 83.2%로 올랐으나, 명백한 오류가 가장 즐겁지 않았고(7점 척도에서 5.35 대 4.24) 미묘한 오류가 가장 많은 정교화를 끌어냈습니다(33.2% 대 18.0%). 이 연구는 유지나 전이를 측정하지 않았으므로, 반박은 더 나은 교환이 아니라 가시적으로 틀린 답을 표시하는 일입니다.
 
 대화적 이탈에는 고유한 분류학이 있습니다 — 조롱, 고스팅, 미러링, 보류, 거짓 답변 — 그리고 중학교 수학 대화 246건에 걸쳐 해소되지 않고 지속된 것은 보류뿐이었으므로, 해로운 패턴은 회복 실패입니다([[rho-disengaged-conversational-behaviors-2026|Rho et al. (2026)]]).
 

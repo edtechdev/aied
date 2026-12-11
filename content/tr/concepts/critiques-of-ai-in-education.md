@@ -1,7 +1,7 @@
 ---
 title: Eğitimde YZ Eleştirileri
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-10T23:09:02-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ Bu, “öğretmenlerin yerleri alınıyor” iddiasından daha güçlü bir iddi
 ## Altyapı, semantik dönüştürme ve yanlış tanınma
 
 Üçüncü bir küme, dikkati aracın kendisinden onun çevresindeki altyapıya kaydırır. Watson, Morgner ve Brezovec, üretken YZ'yi anlamı aracılık eden altyapı olarak ele alır ve mekanizmasını *semantik dönüştürme* olarak adlandırır: bir eğitim talebinin — bir istem, brifing, [[rubrics|rubrik]], sınav sorusu, bir tür ya da politika — iletişimsel olarak akla yatkın bir biçime yeniden biçimlendirilmesi ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner ve Brezovec (2026)]]). Dönüştürme seçici olduğu için dâhil edebilir ya da dışlayabilir. Üç yer tekrarlanır: erişim ve yetkinlik uçurumları, iyi bir yanıtın ya da iyi bir öğrencinin nasıl olması gerektiğine dair kalıplar yoluyla yanlış tanınma ve pedagojinin ne anlama geldiğine dair normatif kayma. Dışlama çoğu zaman bir yasaktan çok bir kıskaçtır — kurumlar tempoyla, cilayla ve idiomatik akıcılıkla ilgili beklentileri yükseltirken aynı anda otantisite rejimlerini de sıkılaştırır.
+
+Eleştirinin, yukarıdaki listenin atladığı maddi bir hedefi vardır. Öğrenme ortamlarında nelerin tehlikede olduğu sorulduğunda, üç Birleşik Krallık sahasındaki 22 genç, sistemlerin tükettiği enerjiyi ve veriyi, yaratıcı çalışmaların eğitimde izinsiz kullanımını ve işler ile yaratıcı geleceklerin kaybını saydı. Üçünü de [[sustainability|dışsallıklar]] değil eğitim maliyetleri olarak ele aldılar ve “şeffaflık, ne kullandıklarının tam olarak anlaşılması” istedi. Araçların eklediği emeği de hesaba kattılar: bir çıktının nereden geldiğini saptamaya ve istenen şey için nasıl istem yazılacağına harcanan zamanı verimlilik vaadinin karşısına koydular. Hedefler yalnızca sistemlerin pedagojisi değil, girdileridir ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer ve ark., 2026]]).
 
 ## Tasarım gerekçesi, kanıtlar ışığında nedir
 

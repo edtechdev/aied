@@ -42,7 +42,7 @@ connected_articles: [doo-genai-community-of-inquiry-scoping-review-2026, genai-s
 
 Le cadre de la communauté d'enquête décrit une expérience d'apprentissage en ligne digne d'intérêt comme le produit de trois présences en interaction : la présence cognitive (les apprenants construisant et confirmant du sens par la réflexion et le discours soutenus), la présence sociale (les participants se projetant socialement et émotionnellement), et la présence enseignante (la conception, la facilitation et l'orientation du processus). Ancré dans les traditions [[constructivist|constructivistes]] et deweyennes, il traite l'enquête comme sociale et itérative, et il sert désormais de lentille de conception et d'évaluation pour les cours médiatisés par l'IA — où un [[pedagogical-agent|agent pédagogique]] peut soutenir une présence tout en érodant silencieusement une autre.
 
-## The three presences
+## Les trois présences
 
 - **La présence cognitive** — la mesure dans laquelle les apprenants construisent et confirment du sens par la réflexion et le discours soutenus, opérationnalisée par le modèle de l'*enquête pratique* (événement déclencheur → exploration → intégration → résolution).
 - **La présence sociale** — la capacité des participants à se projeter socialement et émotionnellement, exprimée par la communication [[affective-computing|affective]], la communication ouverte et la cohésion de groupe.
@@ -50,11 +50,11 @@ Le cadre de la communauté d'enquête décrit une expérience d'apprentissage en
 
 La CoI est ancrée dans les traditions pragmatiques [[constructivist|constructivistes]] et deweyennes : l'enquête est sociale, itérative, et mue par une difficulté ressentie qui motive la recherche d'une résolution.
 
-## CoI as a framework for online teaching
+## La CoI comme cadre pour l'enseignement en ligne
 
 La CoI est née dans l'[[online-teaching-and-learning|enseignement et l'apprentissage en ligne]], avec lesquels elle reste le plus fortement associée. Elle fournit un vocabulaire pour diagnostiquer *pourquoi* un cours en ligne fonctionne ou échoue : un faible [[student-engagement|engagement]] et l'isolement dans les cours asynchrones sont habituellement des échecs des présences sociale et enseignante, alors qu'une discussion de surface reflète souvent une faible présence cognitive. Cela fait de la CoI une lentille de conception pratique pour les conditions mêmes que le médium en ligne crée — la disparition de la coprésence physique, le besoin d'une construction délibérée de communauté, et la structuration de la discussion qui se substitue au contact en face à face. À l'ère de l'[[generative-ai|IA générative]], la CoI est aussi l'endroit où les enseignants en ligne affrontent les questions nouvelles les plus difficiles : qui est « présent » lorsque des agents [[llm|LLM]] publient, modèrent ou répondent, et comment garder les trois présences signifiantes lorsque le discours généré par la machine peut les imiter. La communauté d'enquête constitue donc le cadre central du volet de présence sociale et de construction de communauté de sa pratique recommandée.
 
-## CoI under generative-AI pressure
+## La CoI sous la pression de l'IA générative
 
 L'IA générative déstabilise le postulat que les indicateurs de présence peuvent être attribués principalement aux apprenants et aux [[teacher-role|enseignants]] humains (voir [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim et Anderson]]). Elle peut :
 
@@ -71,7 +71,7 @@ Plutôt qu'un outil, un partenaire dialogique, ou une « quatrième présence »
 
 Les auteurs mêmes du cadre fournissent une taxonomie des rôles pour cette condition : [[ai-communities-of-inquiry-2026|Stenbom et Garrison (2026)]] placent l'IA comme soutien à la [[learning-design|conception pédagogique]], ressource d'apprentissage indépendante, fonction de soutien à l'enseignant par l'[[learning-analytics|analytique]], membre de la communauté, et partenaire dialogique durable, et proposent la [[metacognition|métacognition]] partagée — l'auto- et la co-[[self-regulated-learning|régulation]] — comme ce qui maintient les apprenants en train d'auditer les productions de l'IA.
 
-## Practical implications
+## Implications pratiques
 
 - La relation entre l'implication de l'IA générative et la qualité de l'enquête est **conditionnée par la responsabilité humaine**, et non linéaire : une forte présence peut survenir avec une implication élevée ou faible de l'IA générative lorsque la responsabilité est forte, et une faible présence dans les deux cas lorsque la responsabilité est faible.
 - L'[[assessment|évaluation]] de l'enquête devrait passer des productions finales polies à des **preuves sensibles au processus** — les traces d'[[prompt-engineering|formulation des invites]] et de révision, les pratiques de divulgation et d'attribution, les gestes de vérification, et les journaux d'interaction. Cela s'aligne sur le mouvement plus large vers une évaluation [[authentic-assessment|authentique]] et [[process-oriented-assessment|révélant le processus]], et à l'écart des réponses fondées sur la détection.

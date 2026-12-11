@@ -7,7 +7,7 @@ technology: [cognitive-diagnosis, generative-ai, intelligent-tutoring, knowledge
 audience: [instructors]
 confidence: high
 translation_of: concepts/simulating-students
-source_updated: "2026-12-01T18:06:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_concepts: [learners, simulation, virtual-labs, student-modeling, ai-assisted-educational-research, knowledge-tracing, cognitive-diagnosis, agentic-ai, pedagogical-agent, intelligent-tutoring, adaptive-learning, personalized-learning, generative-ai, llm, learning-analytics, teacher-role, ai-avatars-and-synthetic-instructors]
 connected_articles: [muller-role-prompted-gpt-empathetic-communication-2026, radmehr-alps-simulated-students-long-horizon-2026, rudolph-llm-simulated-counselling-clients-2026, hachimi-ii-learner-behavior-modeling-student-simulation-2026, tutorloop-sensor-cognitive-feedback-2026, llm-student-simulation-teacher-insights, llm-student-simulation-misconception-faithfulness, llm-educational-simulation-adhd, simulating-students-java-programming-errors-llms, adaptive-virtual-patient-psychotherapy-training, medeasy-ai-standardized-patients, simulating-students-diverse-cognitive-levels-2025, inside-llm-student-simulator-reasoning-2026, teachlm-post-training-llms-education, educasim-cs1-instructional-practice, bondurant-shaughnessy-ai-pedagogies-practice-2026, cogevolution-student-cognitive-evolution-agent-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, studentsim-llm-student-simulators, ai-web-agents-lesson-design-2025, simulating-learner-task-selection, durable-skills-measurement-ai-teammates-2026, agent-based-educational-science-2026, meds-math-education-digital-shadows-2026, swim-student-writing-simulation-2026, misconception-acquisition-dynamics-llms-2026, llm-distractor-generation-student-reasoning-2026, llm-simulating-student-scientific-thinking-2026, simulated-students-tutoring-dialogues-2026, simulating-novice-students-machine-unlearning-2026, student-development-agent-risk-free-simulation-2025, preservice-teachers-noticing-ai-simulations-2026, beagle-grounded-learner-emulation-2026, llm-goal-selection-self-directed-learning-2026]
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-02T01:26:41-05:00"
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -78,6 +78,8 @@ Trafność jest głównym zmartwieniem: symulowany uczeń jest użyteczny tylko 
 Porażkę tę skwantyfikowano: w siedmiu modelach od 4B do 120B parametrów symulatory przełączały się na poprawną odpowiedź w niemal jednolitych odsetkach niezależnie od informacji zwrotnej, więc podobieństwo wyjścia nic nie mówi o stanie przekonań, który za nim stoi, natomiast trening względem Selective Flip Score podniósł wierność o nawet +0.56 ([[llm-student-simulation-misconception-faithfulness|Do, Sonkar i Sachan (2026)]]).
 
 **Symulowani klienci usuwają fazę doprecyzowania, a zachowanie szkolonego idzie za tym.** [[rudolph-llm-simulated-counselling-clients-2026|Rudolph et al. (2026)]] porównali 64 odgrywane przez ludzi rozmowy doradcze człowiek–człowiek z 74 rozmowami człowiek–LLM (Mixtral 8x7B, 4-bit) w systemie kategorii GeCCo i stwierdzili, że klienci-LLM ujawniali problem wpisany w ich prompt, zamiast krążyć wokół niego. Doradcy osiągali zatem rozwiązywanie problemu w 17.63% kodowanych zachowań wobec 10.67% przy klientach ludzkich, częściej opierali się na odzwierciedlaniu faktów niż na moderowaniu wspierającym i częściej kończyli sesje formalnościami (11.95% vs 5.95%). Konsekwencją projektową jest to, że program nauczania zbudowany głównie na symulowanych klientach ćwiczy drugą połowę sesji: wydobycie niechętnej relacji to dokładnie to, co symulowany klient pomija, więc prompt, który każe klientowi wstrzymywać informacje, przywraca tę część.
+
+Symulowany pacjent może dać odczuwalny przyrost bez dowodu na zmianę zachowania. Jedna rozmowa z GPT-4o proszonym o odgrywanie roli podniosła samoocenianą kompetencję komunikacyjną studentów medycyny o 0.94 punktu, przy czym ocena użyteczności jego informacji zwrotnej była niezwiązana z tym przyrostem, a żadna grupa kontrolna nie oddzielała praktyki od efektu nowości ([[muller-role-prompted-gpt-empathetic-communication-2026|Müller i in., 2026]]).
 
 ## Związki z innymi koncepcjami
 

@@ -1,7 +1,7 @@
 ---
 title: Educazione alle scienze sociali
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T21:32:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -64,7 +64,7 @@ La lettura onesta è che il cluster sa più di come l'IA viene usata nelle sue c
 
 ## Dove il cluster è sottile
 
-**Psicologia: campionata più spesso che studiata.** La disciplina ha ormai la sua pagina, [[psychology-education|l'educazione alla psicologia]], perché porta più evidenze a livello di corso di tutto il resto del cluster insieme. Ciò che segue è il riepilogo a livello di cluster e il motivo per cui esiste. La maggior parte dell'evidenza sulla psicologia proviene da studi che reclutano studenti di psicologia come partecipanti di comodo piuttosto che esaminare il curriculum di psicologia. Quattro eccezioni guardano il corso stesso. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond e Nicholls]] hanno sostituito la valutazione tra pari con ChatGPT in un "Media Assignment" del secondo anno di psicologia, in un compito che trasforma un articolo pubblicato in un comunicato stampa e un video. [[ai-tutor-statistical-programming-adoption-2026|Préau e colleghi]] hanno introdotto "R-Tutor" in un corso semestrale di programmazione R per laureandi in psicologia a Tubinga, preregistrato e longitudinale.
+**Psicologia: campionata più spesso che studiata.** La disciplina ha ormai la sua pagina, [[psychology-education|l'educazione alla psicologia]], perché porta più evidenze a livello di corso di tutto il resto del cluster insieme. Ciò che segue è il riepilogo a livello di cluster e il motivo per cui esiste. La maggior parte dell'evidenza sulla psicologia proviene da studi che reclutano studenti di psicologia come partecipanti di comodo piuttosto che esaminare il curriculum di psicologia. Quattro eccezioni guardano il corso stesso. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond e Nicholls]] hanno sostituito la valutazione tra pari con ChatGPT in un "Media Assignment" del secondo anno di psicologia, in un compito che trasforma un articolo pubblicato in un comunicato stampa e un video. [[ai-tutor-statistical-programming-adoption-2026|Préau e colleghi]] hanno introdotto "R-Tutor" in un corso semestrale di programmazione R per [[undergraduate-education|laureandi]] in psicologia a Tubinga, preregistrato e longitudinale.
 
 Due altri testano cosa sanno gli studenti di psicologia e come giudicano. [[mental-health-literacy-students-llms-2026|Richter e colleghi]] hanno sottoposto 30 affermazioni sulla salute mentale a 150 studenti di psicologia e a quattro LLM su 80 esecuzioni ciascuno. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed e colleghi]] hanno verificato se l'alfabetizzazione sull'IA predice il giudizio etico applicato in 531 laureandi, usando sei vignette.
 

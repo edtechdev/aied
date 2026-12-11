@@ -1,5 +1,6 @@
 ---
 title: Дизайн-образование
+updated: "2026-12-10T22:15:10-05:00"
 created: "2026-10-13T20:15:00-04:00"
 type: concept
 foundations: [ai-literacy, design-thinking]
@@ -11,7 +12,7 @@ audience: [instructors, instructional designers, curriculum designers, faculty d
 level: [higher ed]
 confidence: high
 translation_of: concepts/design-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -24,7 +25,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [design-thinking, creativity, generative-ai, ai-literacy, higher-ed, arts-and-media-education, engineering-education, professional-training, assessment-validity, assessment, cognitive-offloading, critical-thinking, scaffolding, desirable-difficulties, human-in-the-loop-ai, curriculum-design, teacher-role, equity-in-ai-education, discipline-specific-aied, regulation]
-connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026]
+connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-mediated-cognitive-divergence-2026, ai-interior-design-malaysia-2026, genai-architecture-education, genai-architectural-design-studios, genai-usage-design-students-survey, project-based-digital-storytelling-art-design-2026, t2i-competence-paradox-2026, same-ai-different-pathways, yasar-llms-iterative-pedagogical-design-2026, rana-genai-design-thinking-2025, critsly-design-education-ai-critique-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, human-ai-collaboration-design-education-rubric-2026, wang-ai-disruption-design-innovation-competence-2026, chu-design-students-ai-agent-tam-ttf-2026, han-prompt-literacy-ai-dependence-design-2026, mokryn-ai-anchor-synthetic-stakeholders-2026, tang-leong-cultural-analysis-workflow-design-quality-2026]
 
 ---
 
@@ -75,6 +76,9 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 
 - **ИИ-критику можно привязать к артефакту, а не к промпту.** [[critsly-design-education-ai-critique-2026|Kadir (2026)]] направляют студийную обратную связь через общую доску дизайнов, заметок и пинов и пять ограниченных активностей; исследование сообщает о симулированной готовности (78% из 109 меток на уровне «Анализирование» или выше), а не о [[learning-gains|приростах в обучении]].
 - **Рубрика процесса может сделать верификацию ИИ оцениваемым объектом.** [[human-ai-collaboration-design-education-rubric-2026|Orhon et al. (2026)]] предлагают Merit Report — рубрику из четырёх критериев (документированная кураторская воля 20%, тектонический перевод 20%, техническая валидация по правилам 40%, взаимный аудит 20%), которая оценивает документированный процесс верификации ИИ студентом, а не отполированность артефакта, и подкреплена расширением [[tpack|TPACK]], которое они называют AI-Validation Knowledge.
+- **Двухфазная последовательность взвешивает свои фазы против собственного обоснования.** Один десятинедельный бакалаврский модуль по дизайн-коммуникации отвёл шесть недель на индивидуальное исследование, стоящее 70% оценки модуля, а затем четыре недели на командную интеграцию, стоящую 30%, завершая каждую фазу письменной [[reflection|рефлексией]]; участвовали 48 студентов. Самоотчётное использование генерации изображений сместилось с 74% новых пользователей на неделе 1 до 41% регулярных пользователей на неделе 10. Ни дизайнерский навык, ни оценка проекта, ни группа сравнения не измерялись, поэтому вопрос [[assessment-validity|валидности оценивания]] в том, где стоят оценки: совместная, критически рефлексивная фаза, вокруг которой построена рамка, — меньшая половина ([[huang-dual-phase-design-learning-generative-ai-2026|Huang et al., 2026]]).
+
+- **Привязка культурного анализа к промпту повысила оценённое качество, но пакет и происхождение ограничивают утверждение.** [[tang-leong-cultural-analysis-workflow-design-quality-2026|Tang and Leong (2026)]] сравнили рабочий процесс с картами «Материал — Поведение — Дух» со свободным промптингом в одном курсе культурно-творческого дизайна; восемь ослеплённых судей оценили 199 работ от 170 студентов по одиннадцати критериям, всего 1 082 оценки, и поддержанные работы набрали в среднем 4,37 против 3,64 по семибалльной шкале. Разрыв в 0,73 балла (95% ДИ CR1 [0,34; 1,12]) прошёл по всем десяти вторичным критериям, но рубрика вела себя как одно измерение: критерии коррелировали на r = .77, и одна компонента несла 79,0 процента дисперсии, так что судьи регистрировали общее впечатление. Распределение шло по целым классам, и лишь 42,9 процента поддержанных работ можно было проследить до документированной сессии генерации, поэтому это поддерживает рабочий процесс как пакет, не локализуя эффект в привязке промпта.
 
 ## Студия и критика в условиях генеративного ИИ
 
@@ -83,6 +87,8 @@ connected_articles: [ai-agents-constructive-conflict-design-education-2026, ai-m
 Инструментарий был неудобен на обоих концах процесса. В начале у команд ещё не было идей, чтобы закодировать их в промпт; позже более богатые концепции делали [[prompt-engineering|работу с промптами]] легче, но повышали ожидания следования ограничениям, и когда точность имела значение, студенты возвращались к SketchUp и Revit. Они сообщали о сбое размерной точности — «я попросил сделать 3D-модель стены высотой 10 футов, она не была 10 футов» — о задержке ассетов от секунд до минут и о рассеивании общего внимания, когда члены команды смотрели на разные части модели. Выдача гарнитуры каждому участнику сама по себе не производила [[collaborative-learning|скоординированной коллаборации]].
 
 Отчётности студии действительно сместились. В лонгитюдном исследовании генеративных моделей в дизайн-студиях [[genai-architectural-design-studios|Gül et al. (2026)]] различают использование GenAI как визуального стимула на ранней генерации идей и комбинаторное использование, расширяющее пространство решений в ходе разработки, и локализуют [[pedagogy|педагогическую]] проблему в компетентности, а не в доступе: без распознавания, позволяющего различать модели и использовать их осознанно, обильная выдача порождает [[design-thinking|фиксацию на дизайне]] и эстетический застой. Их вывод смещает [[teacher-role|роль преподавателя]] от передачи ремесла к коучингу о том, когда, как и зачем делегировать творческое исследование.
+
+Соревнование — иной инструмент, чем студия, и различие в том, что оно может обосновать. В январе 2025 года 20 студентов Ливерпульской школы архитектуры прошли три брифинга по 45, 75 и 90 минут от первого промпта до ранжированной и выставленной работы внутри трёх дней, и авторы относят трудность к часам и брифингу, а не к модели. Приз, новый инструмент, три интенсивных дня и самоотобранная когорта каждый сам по себе объясняют энтузиазм, поэтому формат ставит вопрос [[assessment-validity|валидности оценивания]] не меньше, чем педагогический: он производит работу под ограничением, не показывая, что ограничение чему-то научило ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera and Britton, 2026]]).
 
 ## Профессиональное становление и регулирование
 

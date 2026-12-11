@@ -1,14 +1,14 @@
 ---
 title: Istruzione secondaria
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T11:00:00-05:00"
+updated: "2026-12-10T19:01:32-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-11-15T06:35:09-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Gli stessi studenti adottano più in fretta. In Svizzera, l'84% dei 14–19enni 
 L'uso a questo livello è quasi universale; l'evidenza è per lo più una descrizione di esso. [[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]] hanno sintetizzato 33 studi: 26 descrivevano come veniva usata la tecnologia contro 7 che esaminavano il cambiamento degli studenti, e solo 21 raccolgevano dati originali dalla classe. Quasi tutti erano avviati dai docenti e svolti isolatamente, che è il pattern che nasconde la cifra dell'84% di adozione — singoli insegnanti che sperimentano, non dipartimenti che riprogettano.
 
 Ciò che la rassegna stabilisce è condizionale. Il feedback era l'applicazione più forte, con un feedback di vocabolario su misura che quasi raddoppiava i punteggi in uno studio incluso, mentre la delega completa restringeva l'apprendimento e confrontare o rifiutare l'output lo approfondiva. L'accuratezza seguiva la difficoltà del compito piuttosto che la materia: BingChat e Bard raggiungevano il 92,11% su quesiti di biologia di base, ogni strumento scendeva sotto il 20% sugli item di ordine superiore, e la correzione automatizzata raggiungeva il 50,8% di concordanza con i valutatori umani. Il lavoro sui questionari punta sulla profondità piuttosto che sulla dose, poiché [[wu-genai-secondary-innovation-digital-literacy-2026|Wu e Zhang (2025)]] hanno trovato la profondità d'uso associata alla capacità di innovazione autovalutata mentre la frequenza no, in un disegno trasversale in cui i percorsi ripetono le correlazioni.
+
+**L'uso è strutturato dall'offloading, non dall'intenzione di adozione.** In un'indagine su 3.415 studenti della secondaria, l'offloading cognitivo aveva le associazioni più forti con la creazione di contenuti e la risoluzione di problemi (β = 0,615), la produzione creativa (β = 0,412) e la formulazione di prompt (β = 0,407), mentre la conoscenza operativa della GenAI era associata più fortemente alla valutazione critica (β = 0,340). Il modello spiegava il 37,9% della varianza nella creazione di contenuti e il 17,9% nella valutazione critica, e gli autori trattano i percorsi come specificazioni direzionali anziché come effetti causali ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
 L'adozione segue l'intenzione; l'ansia agisce dopo. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang e An (2026)]] hanno trovato l'[[anxiety-and-stress|ansia verso l'IA]] non correlata all'intenzione (β = 0,056, p = 0,123) ma negativa per tutti e tre i comportamenti, più fortemente per l'applicazione dell'output (β = −0,247), in un modello in cui l'utilità guidava e le aspettative degli adulti superavano la capacità. La misurazione è anche di livello pilota: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi e Taibi (2026)]] hanno trattenuto tre fattori di una scala di atteggiamenti di 19 item su 93 studenti, senza modello confermativo.
 

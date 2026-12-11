@@ -10,7 +10,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026]
 translation_of: concepts/automated-question-generation
-source_updated: '2026-12-01T10:20:00-05:00'
+source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:38:20-05:00'
-updated: '2026-12-01T17:38:20-05:00'
+updated: "2026-12-10T21:58:03-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -70,6 +70,9 @@ Centralnym wyzwaniem w AQG jest **kontrola jakości**:
 Oceny były rzadkie — 3.31 kciuka w górę i 2.00 kciuka w dół na 1000 sesji — a kciuki w dół śledziły cechy kontrolowane przez generator, w tym istotność zdania (iloraz szans 2.38), istotność odpowiedzi (1.64) i część mowy odpowiedzi, podczas gdy modele kciuków w górę były niemal puste. Zastosowanie progów do dwóch zmiennych istotności obniżyłoby odsetek kciuków w dół do około 1.62 na 1000 sesji, czyniąc oceny końcowych użytkowników praktycznym sygnałem jakości do strojenia generowania.
 
 - Średni parytet psychometryczny może maskować niedobory na poziomie zadań: [[meta-analysis-systematic-review|przegląd zakresu]] 153 raportów z edukacji medycznej wykazał, że generowanie zadań przez AI czasem dorównywało ludzkiej trudności i dyskryminacji, jednak w jednym porównaniu z fizjologii tylko 9 z 40 zadań ChatGPT spełniło wszystkie idealne kryteria wobec 19 z 40 zadań kadry ([[genai-medical-education-transformation-review-2026|Zhao i in. (2026)]]).
+
+Największy test terenowy iteracyjnego dopracowywania wskazuje przeciwny kierunek: w 91 klasach college'u zadania zbudowane w pętli generuj–oceniaj–poprawiaj dorównały trudnością i dyskryminacją pytaniom eksperckim z AP Statistics w dwuparametrowym modelu teorii odpowiedzi na pozycję, choć zadania SI wypadły nieco łatwiej ([[assessing-quality-ai-generated-exams-field-2025|Isley i in. (2025)]]). Parytet na poziomie egzaminu, podobnie jak jego brak na jednym kursie, jest właściwością potoku i materiałów wykładowcy, którymi go zasilono.
+
 - **Rozpoznawalność na żywym egzaminie i to, co przegląd faktycznie usuwa:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt i in. (2026)]] umieścili 30 wygenerowanych przez AI i 30 pytań MCQ z egzaminu licencyjnego w ocenianym egzaminie tabletowym, do którego przystąpiło 119 studentów piątego roku [[medical-education|edukacji medycznej]], przy czym zadania AI powstały z materiałów własnych kursu przez ChatGPT-4o i Gemini 1.5 Pro w ramach panelu ekspertów, który przyjął 82% z nich i odrzucił 18.2% jako nieużyteczne. Przypisywanie źródła przez studentów nie różniło się między dwoma rodzajami zadań, a trudność zadania, rozkład dystraktorów i postrzegane dopasowanie do programu były statystycznie nieodróżnialne — to wynik *rozpoznawalności*, a nie jakości, i powód, dla którego autorzy opisują korzyść z workflow jako przesunięcie wysiłku nauczyciela z pisania na przegląd, a nie jako jego usunięcie. Jedna różnica eksploracyjna przetrwała: zadania Gemini były trudniejsze od zadań z egzaminu licencyjnego (p = 0.028), a zadania ChatGPT nie (p = 0.984).
 - **Zależność od zadania:** rzetelność generowania różni się w zależności od typu zadania. [[cong-confidence-asag-2026|Ocenianie krótkich odpowiedzi]] i [[self-referential-l2-writing-llm-assessment|analityczna ocena pisania]] pokazują, że zadania otwarte i pisemne są trudniejsze do rzetelnego wygenerowania i ocenienia niż zadania ustrukturyzowane.
 - **Jakość poznawcza:** [[llm-educational-question-cognitive-depth|ewaluacja głębi poznawczej]] pokazuje, że generowane zadania mogą przechylać się ku myśleniu niższego rzędu, jeśli nie są wyraźnie projektowane na wyniki wyższego rzędu.

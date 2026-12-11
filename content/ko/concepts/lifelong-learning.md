@@ -1,14 +1,14 @@
 ---
 title: 평생학습
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-07T23:52:36-05:00"
+updated: "2026-12-10T19:06:17-05:00"
 type: concept
 pedagogy: [lifelong-learning, professional-training, scaffolding]
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, llm, personalized-learning]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/lifelong-learning
-source_updated: "2026-11-04T12:05:00-05:00"
+source_updated: "2026-11-28T17:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -35,6 +35,8 @@ connected_articles: [ai-adult-learning-guidelines-dis2026, ai-guided-learning-au
 ## 들어가며
 
 평생학습은 삶 전반에 걸친 지속적인 교육 — 업스킬링, 리스킬링, [[educational-development|전문성 개발]], 그리고 정규 학위를 넘어선 비형식 학습 — 을 의미합니다. AI는 성인 학습자를 뒷받침하는 도구로서, 그리고 성인이 끊임없이 갱신해야 하는 기술을 변화시키는 힘으로서, 여기에서 점점 더 중심이 되고 있습니다.
+
+성인이 배운 것을 유지하는가 하는 문제는 경력 전반에 걸쳐 던지는 [[deskilling|탈숙련]] 질문입니다.
 
 ## 평생학습이 연구에 나타나는 양상
 

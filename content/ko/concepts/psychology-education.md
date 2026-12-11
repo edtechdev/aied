@@ -1,7 +1,7 @@
 ---
 title: 심리학 교육
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-10T20:57:13-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -12,7 +12,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 contributors: [editor]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-19"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 ---
 
@@ -48,7 +48,7 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 
 ## 심리학이 문헌을 지배하는 이유
 
-세 가지 조건이 그 양을 설명합니다. 심리학과는 참여자 풀을 운영하므로, 설문 작성을 위해 학부생 수백 명을 모집하는 데 비용이 거의 들지 않습니다. 교수학습 연구가 이 학문에 잘 정착해 있어서, 교수자들은 의학이나 법학이 주로 인증 제도를 통해 처리하는 강좌 수준의 작업을 출판할 경로를 갖습니다. 그리고 이 분야가 연구하는 구성개념 — 동기, 자기효능감, 피드백, [[critical-thinking|비판적 사고]] — 은 AI 문헌이 측정하고자 하는 구성개념과 동일하므로, 심리학은 측정 도구를 개발하고 타당화하기에 자연스러운 장소가 됩니다.
+세 가지 조건이 그 양을 설명합니다. 심리학과는 참여자 풀을 운영하므로, 설문 작성을 위해 [[undergraduate-education|학부생]] 수백 명을 모집하는 데 비용이 거의 들지 않습니다. 교수학습 연구가 이 학문에 잘 정착해 있어서, 교수자들은 의학이나 법학이 주로 인증 제도를 통해 처리하는 강좌 수준의 작업을 출판할 경로를 갖습니다. 그리고 이 분야가 연구하는 구성개념 — 동기, 자기효능감, 피드백, [[critical-thinking|비판적 사고]] — 은 AI 문헌이 측정하고자 하는 구성개념과 동일하므로, 심리학은 측정 도구를 개발하고 타당화하기에 자연스러운 장소가 됩니다.
 
 그 결과 이 문헌에서 심리학은 연구 대상이 아니라 배경이 됩니다. 다섯 개 대학의 학부생 991명(그중 300명은 심리학 전공)을 대상으로 한 설문은 학생들이 일반적으로 AI를 어떻게 사용하는지 알려 줄 뿐, 심리학 학위가 그 도구를 금지하는 통계 강좌를 필수로 요구해야 하는지는 알려 주지 않습니다. 두 질문 모두 물을 가치가 있으며, 두 번째 질문이야말로 이 구분이 존재하는 이유입니다.
 
@@ -69,6 +69,8 @@ connected_resources: [integrating-generative-ai-in-psychology-courses]
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya, Brown]]은 상담 수련생을 위해 GPT-4o를 모의 내담자로 사용했습니다. 전사본 9개와 4인 포커스 그룹은 빈약한 증거이지만, 패턴은 구체적입니다. [[simulation|시뮬레이터]]는 수행 불안을 낮추고 자신감을 길러 주었지만, 내담자는 너무 쉽게 동의했고, 감정적 뉘앙스가 없었으며, 문화적으로 중립을 유지했습니다 — 상담 훈련이 연습하고자 존재하는 바로 그 저항과 정체성 역동을 제거해 버린 것입니다.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]]은 심리학 전공 학생과 심리치료 수련생 286명을 여섯 개 영역에 걸쳐 모델링했고, 모든 영역에서 3~4개의 잠재 클래스를 발견했습니다. 평균적인 수련생은 없습니다. 회의주의, 학습 불안, 직업 불안, 위험 우려가 서로 다른 프로필을 형성하며, 그 프로필은 도구가 피드백 보조인지 치료 권고 도구인지에 따라 달라집니다.
+
+두 번째 모의 내담자 연구는 불안에서 평가로 옮아갑니다. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez와 González-Martín(2026)]]은 최종 학년 학생 21명이 LLM 내담자를 면담하고 컬럼비아 선별 검사를 채점하게 했습니다. 확신은 올랐지만 38.1%가 내담자를 고위험 범주 아래로 배치했고, 전사록 코딩은 오류를 묻지 않은 질문과 나중에 철회된 공개 사이로 나누었습니다.
 
 ## 심리학 전공 학생들이 알고, 믿고, 행동하는 것
 

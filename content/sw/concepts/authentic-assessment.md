@@ -1,6 +1,7 @@
 ---
 title: Tathmini Halisi
 created: "2026-10-13T06:20:00-04:00"
+updated: "2026-12-10T22:42:59-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
 type: concept
 foundations: [academic-integrity]
@@ -10,7 +11,7 @@ assessment: [assessment, assessment-validity, authentic-assessment, formative-as
 level: [higher ed]
 confidence: high
 translation_of: concepts/authentic-assessment
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -43,6 +44,10 @@ connected_articles: [ai-ethics-tensions-online-pedagogy-2026, assessing-student-
 
 Tathmini halisi ipo katika kiini cha jinsi [[assessment|tathmini]] inavyofikiria upya katika zama za AI. Inaungana na [[assessment-validity|uhalali wa tathmini]] (je, tathmini inapima kile inachodai?), [[formative-assessment|tathmini ya mchakato]] (kazi halisi zinazotoa habari kwa kujifunza), na [[academic-integrity|uadilifu wa kitaaluma]] (kusogea kutoka kugundua hadi kubuni kazi ambapo matumizi ya AI yanategemea na yanatangazwa). Ni jibu kuu katika fasihi ya hifadhi ya maarifa ya kubuni upya tathmini.
 
+Bauschard anadai kwamba kile kinachopa kazi uzito si kufanana kwake na mazoezi ya kitaaluma bali hadhira yenye mamlaka ya kukubali au kukataa kazi hiyo, na matokeo yanayomfikia mwanafunzi. Mradi ambao jamii halisi itautumia, uamuzi unaofunga timu, au jukumu la maendeleo ya mwanafunzi mdogo zaidi — kila kimoja kinaweka kitu hatarini, na sharti la ubuni ni kwamba hatari hiyo ibaki ikirejeshwa, ili mwanafunzi aweze kushindwa ndani ya muundo uliojengwa kumnasa. Uigaji halisi ambao hakuna mtu nje ya darasa anayeweza kuukataa kwa hivyo unabaki zoezi, ndiyo sababu anaoanisha kazi iliyo wazi, inayoruhusu AI, na [[oral-assessment|utetezi wa mdomo uliolindwa]] ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
+
+Washbourn anadai kwamba sifa zinazofanya miundo hii istahimili [[generative-ai|AI ya kizalishaji]] ndizo zinazoifanya iwe ya kufichua, na fasihi ya ubuni mara chache hupima gharama hiyo. Mwanafunzi anaweza kutumia modeli kutayarisha uwasilishaji au jalada, lakini si kutazamwa akijibu swali asilolijua, au kujikosoa kwa maandishi kuhusu mchakato wake mwenyewe. Kwa maelezo yake shinikizo huangukia kwa ukali zaidi kwa wanafunzi wenye matatizo ya wasiwasi, autism au mahitaji mengine ya kujifunza ya ziada, yakiongezwa na mzigo wa kazi na fedha, kwa hivyo muundo halisi zaidi si kwa hivyo ule wenye [[inclusive-learning|ujumuishaji]] zaidi. Kama mabadiliko yanaboresha matokeo au yanaongeza wasiwasi, anadai, ni swali ambalo sekta imejibu kwa madai badala ya ushahidi ([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
+
 ## Mabadiliko ya uhalisi
 
 - **Asili ya miaka ya 1990 — kazi zenye thamani za kiakili:** Wiggins (1990) alipendekeza tathmini halisi kama uchunguzi wa moja kwa moja wa "utendaji wa mwanafunzi katika kazi zenye thamani za kiakili," tuzo kwa majaribio yaliyosanifiwa.
@@ -72,6 +77,7 @@ Fasihi ya hifadhi ya maarifa ya kubuni upya tathmini inadai kuwa uhalisi unapasw
 - [[fenton-oral-exams-ai-authentic-assessment-2025|Reconsidering oral exams]] inaweka mtihani wa mdomo/tathmini kama mbadala halisi wa teknolojia ya chini ambao ni wa kustahimili AI kwa asili — mazungumzo yake ya wakati halisi, ya mwingiliano yanapima ufahamu, [[critical-thinking|ufikiri mahususi]], na hoja (si kukariri), yanaakisi mazoezi ya kitaaluma, na yanazuia wanafunzi kutumia AI kuzalisha na kukariri majibu. Inatoa seti halisi ya mapendekezo ya vitendo (rubriki zilizo wazi, maudhui yaliyosawazishwa, mafunzo ya watathmini, miongozo ya [[prompt-engineering|kutoa ilani]], [[bias-mitigation|kupunguza upendeleo]]) kwa kuleta upya [[oral-assessment|tathmini ya mdomo]] katika shule ya juu na elimu ya juu.
 - [[eportfolio|Tathmini ya e-portfolio]] ni aina nyingine halisi, inayotegemea mchakato, inayostahimili uundaji wa AI: [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]] wanatambua jalada za mchango wa kijamii kati ya aina halisi zenye nguvu zaidi dhidi ya AI inayozalisha, na [[beyond-detection-authentic-assessment-ai-2025|Beyond Detection]] inapendekeza jalada zilizo na maelezo na mwendelezo uliorekodiwa unaochunguza hoja kwa wakati halisi. [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] na [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] wanaonyesha AI inayozalisha inaweza kusaidia mchakato wa jalada — maoni, kuandika rasimu, tafakari — wakati alama za hoja na rasimu za jalada zinahifadhi uhalisi.
 - **Vigezo vya uhalisi vinaweza wenyewe kuzuia matumizi ya AI.** [[chen-zou-genai-group-assessment-agency-2026|Chen na Zou (2026)]] waligundua kuwa rubriki inayohitaji wanafunzi kuweka uwasilishaji wa kikundi katika uzoefi wao wa kwanza wa ufundishaji, na kutafakari juu ya uchunguzi wa darasa ulioshirikiwa, ilisababisha vikundi saba kati ya kumi na tano vya wanafunzi *kupunguza kwa makusudi* matumizi yao ya GenAI. Wanafunzi walidai zana haikuweza kukidhi mahitaji ya kielimu — "AI inajua tu wakati huo unapoandika" — kwa sababu ilikosa maarifa ya muda mrefu, ya hali ambayo marika wao na [[teacher-role|mwalimu]] walikuwa nayo. Tabaka zote mbili zilikuwa muhimu: uhalisi wa kazi na uhalisi wa mahusiano wa kuchangia mawazo yako mwenyewe kwa kikundi, ambao ulibadilisha matumizi makubwa ya AI kuwa kuepukana na marika. Athari ya ubunifu ni kuwa vigezo halisi, vinavyotokana na uzoefu hufanya kazi ya kutathmini hata bila udhibiti — vinatoa sababu ya kujizuia ambayo kauli za sera haziwezi.
+- Upinzani unaweza pia kubuniwa kupitia gharama ya kubadilisha badala ya sababu ya kujizuia. Ubunifu upya wa High wa masomo ya filamu unahitaji filamu ya aina iliyobuniwa kuigiza nadharia ya aina iliyotajwa na kujengwa juu ya filamu mbili za Hollywood za aina hiyo kutoka miaka kumi na mitano iliyopita, huku mahusiano hayo yakionyeshwa tu katika [[reflection|tafakari]] iliyoandikwa, kwa 25% na 15%. Sababu yake ni kwamba modeli huweza kubuni muhtasari kwa urahisi, hufanya vibaya zaidi inapolazimika kufuata nadharia za aina, na vibaya zaidi tena inapolazimika kutumia vipengele vya aina vya filamu mbili mahususi za hivi karibuni, kwa hivyo kila kikwazo kinapunguza nafasi ambayo matokeo ya jumla yenye ufasaha hupata alama nzuri. Ni dau la ubuni bado: hakuna wasilisho lolote lililoandikwa na AI lililopimwa dhidi ya rubriki yoyote ([[david-high-film-studies-assessment-genai-2026|High, 2026]]).
 
 - **Unda kazi hatarini pamoja na nyingine yenye hatari ndogo.** [[roe-assessment-twins-2026|Roe, Perkins & Giray (2026)]] wanaunganisha kazi yenye hatari ya GenAI na nyingine inayotathmini matokeo yale yale, wakipanga karibu ili kila moja iweze kukagua nyingine, na kufanya alama kuwa tegemezi kupitia kizingiti cha kuthibitisha au uzito.
 

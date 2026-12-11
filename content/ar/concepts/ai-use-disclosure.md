@@ -11,8 +11,8 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-11-16T05:33:47-05:00"
-updated: "2026-11-24T02:05:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
+updated: "2026-12-10T21:42:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -57,8 +57,11 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 
 الإفصاح هو الآلية التي تجعل العمل المُساعَد بالذكاء الاصطناعي *مرئياً* ولذا قابلاً للحكم عليه — وهو الطرف المقابل لـ[[academic-integrity|النزاهة الأكاديمية]] والشرط المسبق لـ[[trust|الثقة]] بين الطلاب والمدرّسين. فدون شفافية حول استخدام الذكاء الاصطناعي، لا يستطيع المربّون التمييز بين الدعم المشروع والمخالفة السلوكية، ولا معايرة [[feedback|التغذية الراجعة]]، ولا كشف فجوات الإنصاف. لكن البحث يكشف أن الإفصاح سيرورة **[[affective-computing|انفعالية]] واجتماعية** أيضاً، لا سياسية فحسب.
 
+ويأتي محور مختلف من تعليم مدرّسي اللغات، حيث السؤال ليس هل أُعلن الاستخدام بل هل أُتيح الشكل المُولَّد للفحص. ويميّز Tafazoli وStockwell (2026) التوليد العلني، الذي يبقى فيه الإسهام مرئياً ومفتوحاً للمراجعة، من التوليد الخفي، الذي يحلّ فيه الشكل المُولَّد صامتاً محلّ استدلال المتعلّم ذي العواقب دون إفصاح مسؤول ([[tafazoli-humanising-genai-language-teacher-education-2026|Tafazoli وStockwell، 2026]]). وهما يفصلان هذا عن الخصوصية والإذن عن قصد: فالصياغة الخاصة قد تكون تنموية، وقد يستضيف الصفّ توليداً خفياً حين تُقبل المخرجات دون استجواب. وبهذه القراءة يكون الإقرار دليلاً على المساءلة لا المساءلة نفسها.
+
 ## ما يُظهره البحث
 
+- **القيمة والإبلاغ الناقص يتعايشان.** في مسح لجامعة La Trobe، رأى 64% من 50 مستجيباً قيمةً في الإعلان عن استخدام الذكاء الاصطناعي، وقال 60% من 55 إنه حفّز التأمل، ومع ذلك أقرّ 38% من 50 بأنهم يقلّلون من الإبلاغ عنه ([[ai-declarations-education-scoping-2026|Bellamy وRoss وHarris، 2026]]).
 - **الإفصاح نادر ومدفوع بالقلق.** عبر الدراسات، لا يُفصِح معظم الطلاب لمدرّسيهم عن استخدامهم للذكاء الاصطناعي. فوجد [[kirsanov-beyond-detection-ai-online-assessments-2026|Kirsanov et al. (2026)]] أن نحو 34% فقط من طلاب الاقتصاد اعترفوا باستخدام الذكاء الاصطناعي وكان الإفصاح أندر، مدفوعاً بـ"قلق العقوبة". ووجد [[vetter-hidden-cost-disclosure-genai-2026|Vetter et al. (2026)]] أن 66% من الطلاب لم يُفصِحوا قط أو نادراً، وكان الخوف من العقوبة الأكاديمية السبب الأول. ووثّق [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves (2025)]] **74% عدم امتثال** لإفصاح إلزامي في كلية [[business-education|الأعمال]] بكينغز.
 - **السياسات الغامضة والعقابية تدفع إلى الإخفاء.** حين تكون سياسات استخدام الذكاء الاصطناعي غير واضحة أو غير مفروضة أو منعات، يخفي الطلاب استخدامهم بدلاً من الانخراط. وسياسات "الاستخدام المحدود في حالات معينة" هي أفضل ما يتنبأ بالإفصاح؛ وسياسات "غير مسموح" أو "غير واعٍ" تتنبأ بالإخفاء. وتُطالَب مراراً بسياسات واضحة ومتسقة وتعاونية.
 - **الالتزام، لا العقوبة وحدها.** قاعدتان تحملان القصد نفسه تفصلان بين الإفصاح والإخفاء: وجد [[mehreen-genai-policy-wording-2026|Mehreen et al. (2026)]] أن تأطير عدم الأمانة ارتبط بإخفاء الطلاب لاستخدامهم، بينما جعل الطلاب مسؤولين عن المخرجات غير الدقيقة ارتبط بالملكية والشفافية.
@@ -75,6 +78,8 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 والنطاق موثّق: فعبر 7,462 طلباً لبرنامج ماجستير للسياسة العامة في الولايات المتحدة، لم يمنع إقرار موقَّع بعدم استخدام الذكاء الاصطناعي 56.1% من متقدمي 2025 من تقديم مقال واحد صنّفه كاشف تجاري على أنه مكتوب بالذكاء الاصطناعي في الأساس، وارتبط كل مقال مُشار إليه باحتمال قبول أدنى بمقدار 1.5 إلى 2.6 نقطة مئوية ([[ai-written-admissions-essays-penalized-2026|Isley وGaebler وGoel (2026)]]).
 
 ويُقدّم عمل النمذجة الذي أجراه [[mohamed-temimi-assessment-imperfect-information-disclosure-2026|Mohamed وTemimi (2026)]] الشرط الذي يعمل في ظله الإفصاح، معبَّراً عنه كعتبة تصميم لا كأمل: فالاستخدام المُفصَح عنه يتفوّق على الاستخدام المخفي فقط حين يبقى [[academic-integrity|ثمن الأمانة]] دون الرادع الذي يشتريه. ولأن ذلك الحد يرتفع مع مصداقية الكشف، يعزّز أمان الكشف والإفصاح بعضهما — لكن فقط إذا وقع خطر الإيجابية الكاذبة للتصنيف على الردود الأمينة وغير الأمينة على حد سواء، وفي تلك الحالة تحفظ الأمانة حمايتها المقارنة. وأثر التصميم لديهما مباشر: عامل الاستخدام المُفصَح عنه بوصفه سياقاً لا اعترافاً، وهو ما يُبقي ثمن الأمانة منخفضاً بالضبط في الأوساط التي تكون فيها المراقبة أقوى، واقرأ الإفصاح بوصفه إظهاراً لـ[[evaluative-judgment|الحكم التقويمي]] لا اعترافاً. والإذن والإفصاح رافعتان منفصلتان — الإذن يغيّر الحد الشكلي للاستخدام المقبول، والإفصاح يغيّر الرؤية — والنجاح في أحدهما لا يقول شيئاً عن الآخر.
+
+والترتيب رافعة ثالثة يُسقطها حساب الرافعتين. فدليل الطالب الذي صقله Khan وزملاؤه عبر عدة فصول دراسية يضع الإذن أولاً: فالخطوة الأولى هي «التشاور مع المدرّسين»، ولا يُسمح بالذكاء الاصطناعي التوليدي إلا حيث وافق عليه مدرّس صراحةً، فيُسجّل الإقرار اللاحق خطةً معتمدة بدل الاعتراف بخطة غير معتمدة. وطلب الإذن قبل الاستخدام يخفض كلفة الصدق بينما لا يزال الطالب قادراً على الاختيار، وهو الصورة المُسبقة للعتبة التي تجعل الإفصاح أنفع من الإخفاء، ويقطع التسلسل الذي يعمل فيه الطالب بالذكاء الاصطناعي ثم يقرأ السياسة ثم يقرر هل يُفصح ([[khan-student-guide-responsible-genai-2026|Khan وزملاؤه، 2026]]).
 
 ويُقدّم [[student-perspectives-ai-writing-grading-2026|AlGhamdi (2026)]] اختباراً إيحائياً لأثر الإفصاح ذاته. فأدار المساق ذاته دراسةً معمية (AlGhamdi 2024) وأخرى شفافة، والفوج الشفاف وحده حدّد صراحةً دور الذكاء الاصطناعي وساءل السلطة التقويمية. ولأن الفوجين والسنتين يختلفان، يُسمّي المؤلف التباين إيحائياً لا سببياً، لكنه يرى أن الإفصاح عمل بمثابة مطالبة تعليمية لا إخلاءً للمسؤولية — محولاً التغذية الراجعة من فعل مفروض إلى موضوع تأمل، بلا علامة على الانفصال أو المقاومة.
 
@@ -95,6 +100,7 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 - **صمّم للإنصاف.** انتبه إلى الإفصاح المتباين عبر المجالات الدراسية والوضع اللغوي وخلفيات الطلاب، وتجنّب الآليات التي تُلقي أعباءً غير متكافئة على متعلمين مهمّشين أصلاً.
 
 - **الإفصاح يعمل في الاتجاه الآخر أيضًا.** تتعامل كل صفحة هنا مع الإفصاح كالتزام على الطالب، وطلب أساتذة الكتابة الذين قابلهم [[wu-lam-genai-writing-assessment-professors-2026|Wu and Lam (2026)]] مرآته: ينبغي أن يُبلَّغ الطلاب متى وكيف تُستخدم أداة لتقييم عملهم، وأن تُطلب موافقتهم قبل رفع العمل. فالشفافية ذاتها التي تجعل استخدام الطالب مقروءًا هي ما يجعل ممارسة المؤسسة في التقييم مقروءة للطالب.
+- ومرآة ثانية تقف على مستوى المخطوطة، حيث المُفصِح هو المؤلف وحافظ القاعدة هو الجهة الناشرة. فقد وجّه ثلاثة مؤلفين لتعليق تعليمي في علم الأحياء الدقيقة سنة 2026 أوامر إلى ChatGPT (GPT-5.5) عبر تسلسل مرتّب، ونشروا إقراراً يسمّي المنصة وإصدارها، والأدوار الثلاثة التي أداها — تركيب الأدبيات، والصياغة، وتنقيح اللغة — وينصّ على أن كل المحتوى راجعه المؤلفون وتحقّقوا منه وأقرّوه، ويتحمّلون مسؤوليته الكاملة. فالتفصيل على مستوى الدور يتيح للقارئ تقدير مدى المساعدة، أما السقف فيملكه المنفذ: فمدى ما يجوز للمؤلف بلوغه يعتمد على سياسة الدورية أو الناشر، فقد تكون المخطوطة ذاتها مقبولة في منفذ وغير مقبولة في آخر ([[academic-integrity|النزاهة الأكاديمية]]) ([[ling-human-authors-reflections-scholarly-writing-ai-2026|Ling وزملاؤه، 2026]]).
 
 ## الصلات
 

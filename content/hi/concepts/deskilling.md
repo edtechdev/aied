@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-10T20:24:49-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ ai_assist:
 **व्यक्ति।** व्यक्ति अब वह बिना सहायता नहीं कर सकता जो वह पहले कर सकता था, या उसने वह कभी सीखा ही नहीं। यहाँ प्रत्यक्ष साक्ष्य प्रयोगात्मक और हाल का है।
 
 **भूमिका।** किसी काम को पुनर्वर्गीकृत किया जाता है, जिससे निर्णय माँगने वाले हिस्से मशीन के पास चले जाते हैं और व्यक्ति के पास अवशेष रह जाता है। [[professional-training|पेशेवर प्रशिक्षण]] और [[vocational-education|व्यावसायिक शिक्षा]] में हानि विस्मरण नहीं, बल्कि इस बात का बदलाव है कि भूमिका प्रतिदिन क्या अभ्यास करती है।
+
+शिक्षाविद भूमिका-स्तर का वर्णन भीतर से करते हैं। एक ब्रिटिश प्रबंधन स्कूल के सभी 205 कर्मचारियों के एक खुले-प्रश्न सर्वेक्षण में, 43 उत्तरदाताओं ने अपने ही केसों की व्याख्या, प्रासंगिकरण और अंतिम लेखकत्व बनाए रखा जबकि मसौदा लेखन, सारांश और प्रश्न-लेखन सौंप दिया। उन्होंने हानि को संपादकीय नहीं, संज्ञानात्मक बताया: सारांश बनाना उस पठन को हटा देता है जिसके माध्यम से अनुशासनिक निर्णय बना रहता है, और आदतन उपयोग उस चिंतन को हतोत्साहित करेगा जिस पर कार्य टिका है ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang और Christopoulou, 2026]])। यह डरे हुए, न कि देखे गए, नुकसान की स्व-रिपोर्ट है, इसलिए यह उस अभ्यास का पता देती है जिसे उत्तरदाता बंद करने की उम्मीद करते हैं। भूमिका-स्तर पर हानि एक समतलीकरण के रूप में भी दिख सकती है: 904 चीनी विश्वविद्यालय शिक्षकों के एक सर्वेक्षण में, उच्च-आवृत्ति जनरेटिव-AI उपयोग ने टेक्नो-प्रभावकारिता और उस संज्ञानात्मक क्राफ्टिंग के बीच के संबंध को कमज़ोर किया जो शैक्षणिक नवाचार की भविष्यवाणी करता था ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie और Zhao, 2026]])।
 
 **पेशा।** कनिष्ठ सदस्य उस संघर्ष से बच जाते हैं जो पहले वरिष्ठ विशेषज्ञता पैदा करता था, इसलिए उन लोगों का भंडार पतला हो जाता है जो मशीन की जाँच कर सकें। यह सामूहिक-कार्रवाई की समस्या है, व्यक्तिगत चूक नहीं।
 
@@ -93,7 +95,7 @@ ai_assist:
 
 दो तंत्र आकांक्षी नहीं, परखने योग्य हैं। प्रत्येक चुनाव से पहले परिणाम को दृश्यमान बनाने ने ऑफलोडिंग काटी और बाद की बिना-सहायता सफलता बढ़ाई, जो निर्णय को ही पाठ बना देता है। विशिष्ट माँग अनिवार्य करना दूसरा है: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] केवल तब हस्तक्षेप करता है जब प्रश्न बहुत अस्पष्ट हो, और लक्षित [[help-seeking|सहायता माँगने]] को उस ज्ञान-घटक से परिभाषित करता है जिसकी छात्र को आवश्यकता है और उस स्कैफोल्ड प्रकार से जो वह चाहता है।
 
-यहाँ एक चेतावनी आती है। [[hahn-ai-worked-examples-physics-undergraduate-2026|स्नातक इलेक्ट्रोडायनामिक्स पाठ्यक्रम में चैटबॉट-वितरित बुद्धिमान हल किया गया उदाहरण]] ने स्थिर उदाहरण पर कोई अधिगम-लाभ नहीं दिया; केवल उपयोगिता बढ़ी। "AI-समर्थित" अपने आप में सक्रिय घटक नहीं है।
+यहाँ एक चेतावनी आती है। [[hahn-ai-worked-examples-physics-undergraduate-2026|चैटबॉट-वितरित बुद्धिमान हल किया गया उदाहरण]] ने एक [[undergraduate-education|स्नातक]] इलेक्ट्रोडायनामिक्स पाठ्यक्रम में स्थिर उदाहरण पर कोई अधिगम-लाभ नहीं दिया; केवल उपयोगिता बढ़ी। "AI-समर्थित" अपने आप में सक्रिय घटक नहीं है।
 
 ## AI का अच्छा उपयोग एक कौशल है जिसे सिखाना पड़ता है
 
