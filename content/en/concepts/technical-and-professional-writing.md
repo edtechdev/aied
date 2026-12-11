@@ -1,7 +1,7 @@
 ---
 title: "Technical and Professional Writing"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-11T16:35:00-05:00"
+updated: "2026-12-11T17:20:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ discipline: [engineering education, writing education]
 level: [higher ed]
 audience: [instructors, curriculum designers]
 connected_concepts: [writing-education, engineering-education, assessment, feedback, academic-integrity, ai-literacy, scaffolding, prompt-engineering, generative-ai]
-connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-writing-engineering-reports-2024, chatgpt-technical-writing-chemeng-lab-2025, student-adoption-genai-technical-communication-2025, adoption-genai-engineering-education-2025, ai-resilient-communication-udl-2026, genai-writing-framework-technical-comm-2025, dialogic-science-communication-llm-2026]
+connected_articles: [student-chatgpt-engineering-report-2024, uses-misuses-ai-writing-engineering-reports-2024, chatgpt-technical-writing-chemeng-lab-2025, student-adoption-genai-technical-communication-2025, adoption-genai-engineering-education-2025, ai-resilient-communication-udl-2026, genai-writing-framework-technical-comm-2025, dialogic-science-communication-llm-2026, chatgpt-software-documentation-audience-2025]
 confidence: high
 contributors: [editor]
 reviewed_by: [editor]
@@ -55,6 +55,8 @@ The engineering and professional-communication evidence is here; the general cas
 
 **Training the dialogue, not the monologue, is where the measurable gain sits.** [[dialogic-science-communication-llm-2026|Yacobson, Baram-Tsabari and Amir (2026)]] built a science-communication course around a model that plays an interlocutor, with 37 participants practicing question-and-answer exchanges. Expert-rated performance rose from 0.20 to 0.30 on a three-point scale; interpersonal rapport rose from 0.18 to 0.33, perspective-taking and listening from 0.09 to 0.25, and content from 0.42 to 0.49. Integrity and humility did not move, from 0.11 to 0.13. That is the pattern a cooperative partner predicts: the dimensions a willing interlocutor can reward improve, and the one that requires being challenged does not.
 
+**Adapting a document for a named reader is the thing the model does well, and simplification is the price.** [[chatgpt-software-documentation-audience-2025|Bala, Sahling, Haase and Mendling (2025)]] rewrote three open-source documentation sets with ChatGPT-4, once for managers and once for developers, then had 25 practitioners rate all three versions. Manager-adapted text was rated far better for managers — 4.75 against 2.75 for the Amazon original on a five-point item — and clearly worse for technical readers, which is what the prompt asked for. The developer-adapted versions were rated at or above the original for technical readers on two of three documents, so the paper's own claim that developer adaptation partly failed is not what its table shows. The readability indices do not distinguish the two adaptations at all, and the survey's questions about factual errors were never reported.
+
 ## Why the genre decides what the tool can carry
 
 Read together, these studies locate the model's competence precisely. It holds the conventions of a genre and the connective tissue between claims. It does not hold the object the document is about. That is why a thermodynamics report gets cleaner in the sections that describe method and worse in the section that cites sources, and why the effect appears in the prose a rubric weights most.
@@ -63,7 +65,7 @@ The rubric is the mechanism. Technical report rubrics reward organization, clari
 
 Cavanaugh's result adds the second half: delegability is a property of the success criterion, not of the tool. A press release is judged against conventions a model has seen thousands of times, so an AI draft is competitive. A memo to your own team is judged on a relationship and a situated judgment, so the same draft is not. The instructional move that follows is to write criteria that are relational or evidential, not merely formal, and then to test whether students can tell which of their criteria survived delegation.
 
-The uncertainty is in the design of the evidence. Six of these eight studies are single-course or single-organization cases with no control group, one is a repeated cross-section at one institution, and one is a framework with no evaluation at all. None reports a blind score of report quality across conditions. The strongest claim the literature supports is about where the gains and losses land, not how large they are.
+The uncertainty is in the design of the evidence. Six of these nine studies are single-course or single-organization cases with no control group, one is a repeated cross-section at one institution, one is a framework with no evaluation at all, and one is a document experiment rated by 25 practitioners. None reports a blind score of report quality across conditions. The strongest claim the literature supports is about where the gains and losses land, not how large they are.
 
 ## Implications for Practice
 
