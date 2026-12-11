@@ -1,7 +1,9 @@
 ---
 title: Learning Gains
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-11T18:35:00-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 type: concept
 assessment: [assessment]
 audience: [learners]

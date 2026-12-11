@@ -1,7 +1,9 @@
 ---
 title: "Does Using AI Actually Help My Students Learn?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-01T04:44:19-05:00"
+updated: "2026-12-11T18:35:00-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90

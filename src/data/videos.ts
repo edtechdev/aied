@@ -346,6 +346,30 @@ export const VIDEOS: Video[] = [
     resources: [],
     articles: [],
   },
+  {
+    slug: 'ai-performance-gap',
+    youtubeId: 'WXisGgW9pmk',
+    title: "AI Performance Gap",
+    summary:
+      'Why a 48 percent practice gain can sit on top of a 17 percent exam drop: the trials behind the performance gap, and what an assignment has to ask for so the struggle, not the output, is what counts.',
+    seconds: 563,
+    concepts: ['learning-gains'],
+    faqs: ['does-ai-help-students-learn', 'study-with-ai'],
+    resources: [],
+    articles: [],
+  },
+  {
+    slug: 'ai-in-ed-panic-to-policy',
+    youtubeId: 'eHzM5HlgwQU',
+    title: "AI in Ed Panic to Policy",
+    summary:
+      'How AI policy descends from institution to instructor to student, why detectors cannot carry it, and why the assignment decides whether a policy was needed.',
+    seconds: 532,
+    concepts: ['educational-policy-ai'],
+    faqs: ['institutional-ai-policy'],
+    resources: [],
+    articles: [],
+  },
 ];
 
 export const VIDEO_BY_SLUG = new Map(VIDEOS.map(v => [v.slug, v]));

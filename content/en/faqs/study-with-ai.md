@@ -1,7 +1,9 @@
 ---
 title: "How Should I Use AI to Study and Learn Effectively?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-11T18:35:00-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 weight: 60
 type: faq

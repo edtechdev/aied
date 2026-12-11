@@ -1,7 +1,9 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-11T18:35:00-05:00"
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
