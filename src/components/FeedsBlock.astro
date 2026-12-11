@@ -42,7 +42,7 @@ const feeds = [
           <a href={feed.href} class="feed-name">
             <Fragment set:html={rssIcon(14)} />
             <span>{feed.label}</span>
-          </a>
+          </a>{' '}
           <code>{origin}{feed.href}</code>
         </li>
       ))

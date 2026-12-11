@@ -61,8 +61,16 @@ const offlineCount = entries.filter((e) => e.pdf || e.epub || e.llm).length;
         </a>
         {(e.pdf || e.epub || e.llm) && (
           <span class="locale-editions">
+            {/* The space before each chip is literal, not the CSS gap: the offline
+                editions are built by converting this HTML to markdown, where an
+                adjacent pair of links becomes "[PDF](…)[EPUB](…)" and the PDF prints
+                "PDFEPUBLLM". A flex container ignores whitespace-only text, so the
+                browser keeps the 0.22rem gap and the book gets a real space. */}
+            {' '}
             {e.pdf && <a class="edition" href={e.pdf} rel="noopener">PDF</a>}
+            {' '}
             {e.epub && <a class="edition" href={e.epub} rel="noopener">EPUB</a>}
+            {' '}
             {e.llm && <a class="edition edition-llm" href={e.llm} rel="noopener" title="llms-concepts.txt">LLM</a>}
           </span>
         )}
