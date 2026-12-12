@@ -1,7 +1,7 @@
 ---
 title: Technology Adoption Models
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-12T18:25:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ confidence: high
 methods: [research-methods-aied]
 reviewed_by: [editor]
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -22,6 +22,11 @@ ai_assist:
     role: revision
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-12"
+    agent: hermes-agent
+
 ---
 
 > **Technology Adoption Models** — the family of theories that explain and predict why individuals and institutions accept, adopt and keep using new [[ai-technologies|technologies]], of which the **Technology Acceptance Model (TAM)** is the most widely applied. In [[ai-education|AI in education]] they are the standard lens for asking why learners, teachers and organizations adopt [[generative-ai|generative AI]] tools, and they are best treated together because GenAI-adoption studies draw on several members of the family rather than one.
@@ -127,6 +132,8 @@ An adoption measure can be well fitting and empty of the outcome it appears to e
 **Self-efficacy and trust can outrank the classic UTAUT predictors.** In a two-cohort survey of 349 Gen Z university students in Malaysia, Rosli and colleagues added [[self-efficacy|self-efficacy]] and perceived [[trust|trust]] to UTAUT. Self-efficacy was the strongest predictor of behavioral intention (β = 0.362), ahead of performance expectancy (0.292) and trust (0.141), while social influence (0.041) and effort expectancy (0.163) were not significant ([[rosli-genz-ai-adoption-self-efficacy-trust-2026|Rosli et al., 2026]]). Intention predicted use at 0.739, and the model explained 75.1% of intention and 54.5% of use. Gender did not moderate any tested path; course major moderated performance expectancy and trust, both stronger among non-engineering students.
 
 The paper's experience moderation claim is weaker than its narrative — several group-difference p-values in its own table exceed conventional thresholds — and the cross-sectional design cannot tell whether efficacy and trust produce use or use produces them. For the model family, the useful addition is not another path coefficient but a reminder that adoption can be driven by the learner's confidence and the institution's data practices, not only by perceived usefulness.
+
+**A pooled coefficient may describe no group at all.** Surveying 605 students and staff at six Vietnamese universities, grouped into communication, engineering and economics, a study that estimated this model first pooled and then separately found that the pooled version hid the structure ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]). Perceived usefulness was non-significant pooled and ran from -0.012 in communication to 0.344 in economics. Perceived risk was also non-significant pooled and ran from -0.037 in economics to 0.214 in engineering. Social influence dominated in communication at 0.491, was smaller in economics at 0.276 and not significant in engineering at 0.170. The authors read the pooled estimate as a weighted average of unlike mechanisms. They also apply invariance testing as a gate rather than a formality: one construct proved incomparable across two of three field pairs, so its apparently large differences were set aside. Their sharpest methodological point is that adequate prediction does not license a substantive claim, since the pooled model predicted acceptably while fitting none of the three fields.
 
 ## Common Misconceptions
 
