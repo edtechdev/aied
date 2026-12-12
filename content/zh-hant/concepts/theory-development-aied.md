@@ -1,9 +1,9 @@
 ---
 title: 教育中 AI 的理論發展
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:25:32-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
@@ -71,7 +71,7 @@ AIEd 中的理論發展位於兩個地帶的交界：一是這個領域所援用
 
 ## 推進既有理論
 
-其他工作則是把既有理論延伸進 AI 情境，而非創立新典範：[[critical-thinking-paradox-genai-learning-2026|批判性思考悖論]]的研究把[[cognitive-offloading|認知負荷理論]]與減負教學整合為一個三層架構；[[dollinger-equitable-assessment-ai-2026|公平評量]]在生成式 AI 的衝擊下重新理論化[[assessment|評量]]。[[reconceptualizing-community-inquiry-generative-ai|Ba、Gašević、Lim 與 Anderson（2026）]]重新概念化[[community-of-inquiry|探究社群]]架構本身：他們不把生成式 AI 框定為工具、對話夥伴或思辨性的「第四種臨在」，而是把它重新定位為一種*知識論條件*，重新配置認知、社會與[[teacher-role|教學]]臨在如何被施展、被證明與被治理——把 CoI 的各種臨在重述為人—生成式 AI 組裝體的社會技術成就，並提出一個以配置為基礎的啟發式，其中生成式 AI 的涉入與探究品質透過人類問責而有條件地相關。其中許多是概念架構工作（[[drummond-genai-business-schools-framework-2026|商學院架構]]、[[valid-student-simulation-llm-2026|有效模擬]]），把理論操作化以至於實務可用。
+其他工作則是把既有理論延伸進 AI 情境，而非創立新典範：[[critical-thinking-paradox-genai-learning-2026|批判性思考悖論]]的研究把[[cognitive-load-theory|認知負荷理論]]與減負教學整合為一個三層架構；[[dollinger-equitable-assessment-ai-2026|公平評量]]在生成式 AI 的衝擊下重新理論化[[assessment|評量]]。[[reconceptualizing-community-inquiry-generative-ai|Ba、Gašević、Lim 與 Anderson（2026）]]重新概念化[[community-of-inquiry|探究社群]]架構本身：他們不把生成式 AI 框定為工具、對話夥伴或思辨性的「第四種臨在」，而是把它重新定位為一種*知識論條件*，重新配置認知、社會與[[teacher-role|教學]]臨在如何被施展、被證明與被治理。他們把 CoI 的各種臨在重述為人—生成式 AI 組裝體的社會技術成就，並提出一個以配置為基礎的啟發式，其中生成式 AI 的涉入與探究品質透過人類問責而有條件地相關。其中許多是概念架構工作（[[drummond-genai-business-schools-framework-2026|商學院架構]]、[[valid-student-simulation-llm-2026|有效模擬]]），把理論操作化以至於實務可用。
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin 與 Chang（2026）]]延伸[[self-regulated-learning|自我調節學習]]與人—AI 調節，指出學習者所治理的是什麼——標準、[[evaluative-judgment|評判]]與控制授權——而不只是 AI 做了什麼。
 

@@ -1,9 +1,9 @@
 ---
 title: 課程設計
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:22:42-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
@@ -40,6 +40,8 @@ ai_assist:
 ## 導論
 
 課程設計在學程層次處理教育的 *教什麼*，補足在課程層次處理 *如何教* 的 [[learning-design|學習設計]]。相關研究探討 AI 如何重塑各學科的課程——從軟體工程、建築到綠色教育——以及教育者如何設計既能嵌入 AI 素養、又不犧牲學科根本的課程。
+
+一套 AI 輔助課程開發的架構，記錄了哪些決定來自講師、哪些來自模型，以及各自依據什麼證據（[[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]）。它的前提是：當一個模型依序觸及成果、教材與評量時，被侵蝕的是決定的出處，而不是產出品質。該論文報告的是設計，並明確表示未檢驗它是否能改善一門課程。
 
 ## 關鍵研究主題
 

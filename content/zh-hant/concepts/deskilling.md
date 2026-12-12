@@ -1,9 +1,9 @@
 ---
 title: 技能退化
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-09T04:13:18-05:00"
+updated: "2026-12-12T12:20:46-05:00"
 translation_of: "concepts/deskilling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-f
 
 這一組研究是現有最強的證據，也值得說明其限制。兩者都是短時距、任務特定的研究，關注的都是練習而非專業工作，且都沒有追蹤任何人超過一次測驗時段。
 
+[[ai-induced-deskilling-medicine-review-2025|Natali 等人（2025）]]把這份流失對應到一個專業自身的勝任力架構。他們以皇家醫學院的 PACES 勝任力為準回顧醫學文獻，發現 17 項被報告的疑慮中有 12 項落在具名的臨床技能上——身體檢查、鑑別診斷、臨床判斷、溝通——其餘則落在任何勝任力類別之外，屬於操作與 AI 特有的工作。他們提出的機制是機會流失，而非怠惰：受訓者失去了過去用來建立技能的病案組合，因此缺口位於訓練系統，而不在個人身上。
+
 ## 階梯：哪些步驟可以交出去
 
 [[prior-knowledge|先備知識]]決定一項任務對執行者而言是屬於高層次還是例行性。[[akcaoglu-offloading-ladder-experience-2026|Akcaoglu（2026）]]依此建立了*卸載階梯*：隨著經驗累積，越多步驟成為例行性而可以委派，騰出時間給教育所重視的工作。階梯止於一個核心——人必須持續親自做，才能對工具產出形成[[evaluative-judgment|評價判斷]]。
@@ -82,6 +84,8 @@ connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-f
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim 等人（2026）]]在[[medical-education|醫學教育]]中把這個問題重新命名為「分類錯誤」而非「誤用」，並把失敗拆成技能退化、未曾習得技能與技能錯置。他們的 SCAN 框架追問：某項任務能承受哪一種互動模式，而這把決策放在個人與任務的層次，而不是整個世代的層次。
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila 等人（2023）]]追蹤了一間會計事務所裡的這個迴圈。軟體默默處理折舊差額，會計師便失去了計算它們的能力，而驅動流失的是可靠性、不是故障：系統是對的，所以沒有人查核，而查核能力就此萎縮。他們關於補救措施的說明才是對設計要緊的部分，因為用心操作要在延遲之後才有回報，而依賴當下就有回報，因此只要沒有任何力量與之抗衡，快的迴圈就會勝出。
+
 ## 測量缺口
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]指出了幾乎沒有人測量過的事：助手被撤走數日或數週之後會發生什麼。該論文提出一條參數可估計的「沖刷曲線」、四種質性結果（彈性回彈、部分高原、潛伏鷹架、過度回復）與六項可證偽的預測。它本身未報告任何資料。[[favero-critical-ai-tutors-empower-enslave-2025|Favero（2025）的立場論文]]則鋪設了後續研究檢驗的詞彙，警告將出現一個認知萎縮的世代，卻未提供任何證據。
@@ -101,6 +105,8 @@ connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-f
 操作人機系統本身就是一項能力，認知共有財框架稱之為分散式精通。它不是免費的，也不是通用性的。在同一項 533 人的研究中，驗證素養可預測後設認知自我調節（.167），卻無法直接預測批判性思考或問題解決。
 
 誠實的立場是：[[ai-literacy|AI 素養]]降低風險，但不消除風險。真正重要的部分是狹窄且可教的：知道什麼可以委派、如何查核結果，以及何時該停止提問。[[trust-calibration|信任校準]]與[[evaluative-judgment|評價判斷]]從其他方向指稱同一項能力，而後設認知回饋的結果顯示，在選擇的那一刻給一句簡短的提示，就能推動它。
+
+[[surgical-trainees-ai-override-2026|Ngwu（2026）]]把外科的教學目標說得明確。會被侵蝕的那一層是認知監督——察覺某個疊加圖層、提示或警示是錯的——而不是手動控制，因此他把「覆寫」（override）寫成一項分級的勝任力，附有可觀察的行為，並雙向評分：接受好的建議，也拒絕壞的建議。該文是觀點論文，沒有受訓者，也沒有結果測量，因此這套課程是一項提案，而不是經過檢驗的介入。
 
 ## 反技能退化的設計
 

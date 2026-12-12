@@ -1,9 +1,9 @@
 ---
 title: 可解釋 AI
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T04:35:19-05:00"
+updated: "2026-12-12T12:20:50-05:00"
 translation_of: "concepts/explainable-ai"
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ Kainth（2026）主張，一項決定能否被質疑，在任何解釋寫下之�
 用來認證解釋品質的指標，並沒有測到契合度。在一項 166 位參與者、比較三種顯著性方法（LIME、Grad-CAM、Guided Backpropagation）的預註冊研究中，滿意度與信任評分在各條件間持平，一項任務測量偏好 Grad-CAM，而數學忠實性指標偏好 Guided Backpropagation——三類證據指向三種不同的方法（[[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]）。有些指標與表現的關係，方向與這些指標原本要認證的方向相反。忠實性分數是關於模型的證據，而不是關於使用者能否據以行動的證據。
 
 一個推薦系統可以帶著解釋，卻仍然沒能達成這些解釋原本要支持的主張：在單一課程的 Moodle 日誌上，路徑式與反事實解釋讓排序品質維持高檔，但目錄層級的熱門度偏誤在公平性訓練與多樣性重排之後依然存在，而反事實穩定性只維持在中等程度（[[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]）。點名一項推薦背後的特徵，對它取材的池子是否公平，什麼也沒說。
+
+檢驗的重點不是一則解釋是否被信任，而是它能否促成修正。[[explanations-reduce-overreliance-decision-2023|Vasconcelos 等人（2023）]]比較了標示區域與書面理據，發現標示在中等難度任務上把過度依賴減少了 1.63 分，在困難任務上減少 1.632 分，而在困難條件下，顯著的錯誤把過度依賴降到平均值 0%；參與者更偏好的書面路徑解釋，移動的幅度反而較小。此處的解釋品質是對個案的可查核性，而不是理據的流暢度。
 
 ## 把可解釋性當成問責實務來教
 

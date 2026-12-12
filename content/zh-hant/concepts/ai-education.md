@@ -1,9 +1,9 @@
 ---
 title: 教育中的 AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:37-05:00"
 translation_of: "concepts/ai-education"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
@@ -32,7 +32,7 @@ ai_assist:
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **教育中的 AI（AIED）** —— 將人工智慧應用於教學與學習，並研究其設計、使用、評估與後果的廣泛跨學科領域。作為這個領域的傘狀概念，教育中的 AI 涵蓋**為教育而 AI**（用 AI 改善教學與評量）與**關於 AI 的教育**（培養 AI 素養與批判性理解）。它位於教學科技、[[learning-sciences|學習科學]]——那個追問學習者是否改變、而不只是工具是否表現的實證研究領域——電腦科學、[[educational-policy-ai|教育政策]]、[[ethics|倫理]]與[[equity-in-ai-education|公平]]的交會處。它既是這個領域的導論，也是通往其中每一個概念的地圖。
+> **教育中的 AI（AIED）** —— 將人工智慧應用於教學與學習，並研究其設計、使用、評估與後果的廣泛跨學科領域。作為這個領域的傘狀概念，教育中的 AI 涵蓋**為教育而 AI**（用 AI 改善教學與評量）與**關於 AI 的教育**（[[ai-literacy-development|培養 AI 素養]]與批判性理解）。它位於教學科技、[[learning-sciences|學習科學]]——那個追問學習者是否改變、而不只是工具是否表現的實證研究領域——電腦科學、[[educational-policy-ai|教育政策]]、[[ethics|倫理]]與[[equity-in-ai-education|公平]]的交會處。它既是這個領域的導論，也是通往其中每一個概念的地圖。
 
 ## 值得思考的問題
 
@@ -58,7 +58,7 @@ ai_assist:
 - **[[pedagogy|教學法與教學策略]]** —— 教學如何發生的傘狀概念：AI 所運作於其中的教學方法與策略（[[active-learning|主動學習]]、[[collaborative-learning|協作學習]]、[[project-based-learning|專案式學習]]、[[problem-based-learning|問題導向學習]]、[[experiential-learning|體驗式學習]]、[[game-based-learning|遊戲式學習]]、[[socratic-method|蘇格拉底法]]、[[scaffolding|鷹架]]等），包括[[online-teaching-and-learning|線上教學與學習]]這個獨特情境。
 - **[[learning-theories|學習理論]]** —— 學習如何發生的傘狀概念：形塑 AI 設計與評估的理論架構（[[behaviorism|行為主義]]、[[cognitive-psychology|認知主義]]、[[constructivist|建構主義]]、[[sociocultural-learning|社會文化]]、認知、[[motivation|動機]]）。
 - **[[ai-technologies|技術]]** —— 技術層的傘狀概念：驅動 AIED 的 AI 系統（[[llm|LLM]]、[[generative-ai|生成式 AI]]、[[multimodal|多模態]]、[[educational-robotics|機器人]]）與技術（[[rag|RAG]]、[[prompt-engineering|提示工程]]、[[reinforcement-learning|強化學習]]、[[llm-training-and-fine-tuning|模型訓練]]、[[agentic-ai|代理式編排]]）。學習者建模這個家族——[[knowledge-tracing|知識追蹤]]、[[cognitive-diagnosis|認知診斷]]、[[simulating-students|模擬學生]]，以及消費它們的系統（[[intelligent-tutoring|智慧家教]]、[[adaptive-learning|適性學習]]、[[personalized-learning|個人化學習]]）——歸在技術支線下[[student-modeling|學習者建模與適性教學]]的傘狀頁面。
-- **[[discipline-specific-aied|各學科中的 AI]]** —— AI 如何應用於各學科領域的傘狀概念，分為四個群組。[[humanities-education|人文與藝術]]涵蓋歷史、哲學、文學與語言，[[arts-and-media-education|藝術與媒體]]與[[music-education|音樂]]並列其旁。[[social-sciences-education|社會科學]]涵蓋公民、商業與經濟，以及環境研究。[[stem-education|STEM]]涵蓋數學、物理、化學、生物、運算與工程。[[professions-education|專業]]涵蓋經認證的學程——[[medical-education|醫學與健康專業]]、[[nursing-education|護理]]、[[legal-education|法律教育]]、[[teacher-education|教師教育]]、[[design-education|設計教育]]與[[libraries|圖書資訊學]]——在這些領域，評量必須顯示被認證的判斷是考生自己的。這些群組既跨學科，也跨學校層級。
+- **[[discipline-specific-aied|各學科中的 AI]]** —— AI 如何應用於各學科領域的傘狀概念，分為四個群組。[[humanities-education|人文與藝術]]涵蓋歷史、哲學、文學與語言，[[arts-and-media-education|藝術與媒體]]與[[music-education|音樂]]並列其旁。[[social-sciences-education|社會科學]]涵蓋公民、商業與經濟，以及環境研究。[[stem-education|STEM]]涵蓋數學、物理、化學、生物、運算與工程。[[professions-education|專業]]涵蓋經認證的學程——[[medical-education|醫學與健康專業]]、[[nursing-education|護理]]、[[legal-education|法律教育]]、[[teacher-education|教師教育]]、[[design-education|設計教育]]與[[libraries|圖書資訊學]]——在這些領域，評量必須顯示被認證的判斷是考生自己的。這些群組既跨學科，也跨學校層級。它們旁邊另有一個[[writing-education|寫作與溝通]]群組——[[composition|作文]]、[[creative-writing|創意寫作]]、[[technical-and-professional-writing|技術與專業寫作]]與[[speaking-and-presentation|口說與簡報]]——因為這些文類在每個學程中都會被評量，而不是只屬於某一個群組。
 - **[[assessment|評量]]**（含[[formative-assessment|形成性]]、[[summative-assessment|總結性]]、[[authentic-assessment|真實性]]、[[oral-assessment|口試]]與[[automated-assessment|自動化]]支線）—— AI 如何既評量學習者，又重塑評量的效度與誠信的傘狀概念。
 - **[[feedback|回饋]]** —— 回饋如何產生、傳遞與使用的傘狀概念：回饋循環、[[ai-feedback-quality|回饋品質]]、[[feedback-literacy|回饋素養]]，及其評量情境（[[formative-assessment|形成性]]、[[peer-assessment|同儕]]、[[automated-assessment|自動化]]）。
 - **[[stakeholders|AI 教育中的利害關係人]]** —— 行動者有哪些的傘狀概念：學習者、[[teacher-role|教師]]、[[learning-design|學習設計者]]、[[administrator|行政人員]]與[[educational-policy-ai|政策制定者]]。

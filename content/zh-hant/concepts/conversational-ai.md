@@ -1,9 +1,9 @@
 ---
 title: 對話式 AI
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-12T12:22:20-05:00"
 translation_of: "concepts/conversational-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 在問題導向與專題導向學習的研究中，通用聊天機器人產生的合併效果量大於被客製進課程平台或虛擬病人的系統（g = 0.970 對 0.455），因此交付方式可能比客製設計更重要（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen 等人（2026）]]）。
 
 當客製系統是針對[[curriculum-design|課程]]量身打造、而非架在平台上時，順序就反了過來。在一項預先註冊、包含 2,440 名中學生的法蘭德斯[[rct|隨機試驗]]中，通用聊天機器人產生的學習成果與傳統教學無法區辨（−0.004 SD）。為特定金融素養模組打造的聊天機器人則將成果提高 0.126 SD，而差異是透過完成率作用的：量身打造的工具把模組完成率提高 13.2 個百分點（基準為 23.8%），而通用工具沒有（[[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez 與 De Witte，2025]]）。隨機樣本中僅 25.3% 提供了完整的後測資料，因此估計值取決於如何處理這些缺失分數。兩項結果彼此相容：合併[[meta-analysis-systematic-review|後設分析]]估計的是工具類型的平均效果，而這項試驗測量的是針對某一特定課程設計的報酬——且只有量身打造的版本，才招回了原本會中途放棄的學生。
+
+在地的來源蒐集，可以改變學生認為什麼可信。在[[yan-domain-grounded-heritage-chatbot-2026|Yan 的研究]]中，186 位台灣大學生對一個圍繞文化遺產場域打造的聊天機器人，在文化扎根與知覺學習上的評分高於 ChatGPT。可用性評分則相近。所有學生都先試過 ChatGPT，兩者的介面不同，且未施測知識測驗。一次課程層級的試辦，可以在學生評分之外，檢核他們如何詮釋一個新的例子。
 
 [[benchmark|基準]]可能高估鷹架被實際採用的程度：在橫跨九個資料集的 9,490 段對話中，真實部署情境下的學生以極低的人際代價繞過聊天機器人的教學定框，把互動引導到自己設定的目標——這是一種工具性的[[help-seeking|求助]]舉動，而非不投入（[[rethinking-scaffolding-llm-tutors|Neagu 等人（2026）]]）。
 

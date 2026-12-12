@@ -1,9 +1,9 @@
 ---
 title: 技術
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-12T12:24:07-05:00"
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -42,9 +42,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **大型語言模型（LLMs）。** 現代 [[ai-education|AIED]] 多數系統的運算骨幹——[[llm|LLM]] 為個別指導、評量與內容生成產出類人文字，是這個領域最常被引用的技術。[[llm-training-and-fine-tuning|訓練與微調]] 則把通用 LLM 調適為教育用途。
 - **生成式 AI。** 涵蓋範圍更大的系統類別，產出文字、程式碼、圖像與其他內容——[[generative-ai|生成式 AI]]（主要由 LLM 驅動）是當前這波 [[ai-education|AIED]] 研究背後的技術。另見 [[multimodal|多模態模型]]（文字、圖像、音訊）與 [[simulation|模擬]]。
 - **機器人與[[embodied-learning|具身]]系統。** [[educational-robotics|教育中的機器人]] 增添了具身性，且往往帶來[[community-of-inquiry|社會臨場感]]——用於[[computational-thinking|運算思維]]的可程式化套件，以及用於個別指導、[[storytelling-in-education|說故事]]與角色扮演的人形／社交機器人。機器人學是獨立的技術支線，與 [[agentic-ai|代理式 AI]] 及 [[human-in-the-loop-ai|人在迴路中]] 設計重疊。
+- **模擬環境與遠端實驗室。** [[simulation|模擬]]與[[virtual-and-augmented-reality|沉浸式環境]]提供原本昂貴、危險或不可得的練習；[[virtual-labs|虛擬與遠端實驗室]]是實驗室的情形，軟體必須同時重現儀器本身，以及儀器原本要教的推理。
 - **知識本位系統。** [[knowledge-graph|知識圖譜]] 與 [[educational-nlp|教育自然語言處理]] 表徵並處理領域知識，日益與 LLM 結合，以實現有依據、可解釋的個別指導。
 
-以功能為本的分類法，比一列模型架構更能走進教師專業發展。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 與 Massey（2025）]] 為九位高中教師規劃了一日工作坊，圍繞六類 AI 應用——分類、辨識、記憶、決策、最佳化與預測——每一類都搭配教師早已在用的應用，從垃圾郵件過濾到信用評分。教師一開始對 AI 是否構成威脅意見分歧：40% 認為是，40% 尚未決定，而每位參與者都回報學到了新東西。分類的組織單位是系統「做什麼」——這是教師即使不知道工具如何被訓練，也能在課堂工具中辨認出來的。
+以功能為本的分類法，比一列模型架構更能走進教師[[educational-development|專業發展]]。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 與 Massey（2025）]] 為九位高中教師規劃了一日工作坊，圍繞六類 AI 應用——分類、辨識、記憶、決策、最佳化與預測——每一類都搭配教師早已在用的應用，從垃圾郵件過濾到信用評分。教師一開始對 AI 是否構成威脅意見分歧：40% 認為是，40% 尚未決定，而每位參與者都回報學到了新東西。分類的組織單位是系統「做什麼」——這是教師即使不知道工具如何被訓練，也能在課堂工具中辨認出來的。
 
 ## 技術與方法
 

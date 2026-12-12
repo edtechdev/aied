@@ -1,9 +1,9 @@
 ---
 title: 學科中的 AIEd
 created: "2026-12-09T04:58:19-05:00"
-updated: "2026-12-09T04:58:19-05:00"
+updated: "2026-12-12T12:24:01-05:00"
 translation_of: "concepts/discipline-specific-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -20,19 +20,19 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
-> **學科中的 AIEd** —— 把人工智慧應用於特定學科領域的教與學，而每個學科的標誌性教學法、方法、理論與關切，形塑了 AI 如何被設計、使用與評價。這篇總覽不把[[ai-education|教育中的 AI]]當成單一而通用的現象，而是把學科特定的涵蓋範圍組織起來，並浮現貫穿各科目 AIEd 研究的橫切主題。
+> **學科中的 AIEd** —— 把[[ai-technologies|人工智慧]]應用於特定學科領域的教與學，而每個學科的標誌性教學法、方法、理論與關切，形塑了 AI 如何被設計、使用與評價。這篇總覽不把[[ai-education|教育中的 AI]]當成單一而通用的現象，而是把學科特定的涵蓋範圍組織起來，並浮現貫穿各科目 AIEd 研究的橫切主題。
 
 ## 值得思考的問題
 
 - 一個擅長對錯回饋的數學家教，到了人文學科可能失效——那裡詮釋與作者身分比正確性更重要。你自己的學科如何界定什麼才算「好的回饋」？
 - 一項涵蓋 560 位學生的研究發現，學科歸屬能預測學生使用[[generative-ai|生成式 AI]]的頻率與公開程度。為什麼學科可能像一個完整的「活動系統」那樣形塑 AI 使用，而不是讓 AI 在各處都是一件中性的工具？
-- 被卸載給 AI 的「認知行為」是學科特定的：數學裡是計算，CS 裡是程式碼，寫作裡是作文。如果過度依賴在每個領域看起來都不一樣，你要如何在你的領域裡偵測它？
+- 被卸載給 AI 的「認知行為」是學科特定的：數學裡是計算，CS 裡是程式碼，寫作裡是[[composition|作文]]。如果過度依賴在每個領域看起來都不一樣，你要如何在你的領域裡偵測它？
 - 對於一個標誌性教學法是動手做[[virtual-labs|實驗室]]工作、或詮釋性意義建構（而非[[problem-solving|問題解決]]）的學科，AI 意味著什麼？有沒有哪個科目是 AI 應該幾乎不扮演角色的？
 - 有幾個學科——法律、歷史、藝術——在 AI 教育研究中仍然薄弱。哪一個學科的 AI 使用最值得關注，而那個領域裡好的 AI 必須尊重哪些通用工具不尊重的東西？
 
 ## 引言
 
-教育中的 AI 在不同學科裡的表現各不相同，因為每個領域都有自己的標誌性教學法——知識被建構、實踐與教導的獨特方式。在[[math-education|數學]]裡表現出色的 AI 家教，到了[[humanities-education|人文學科]]可能失效，因為那裡詮釋與作者身分比正確答案更重要。各學科頁面分成四個群集：[[humanities-education|人文與藝術]]、[[social-sciences-education|社會科學]]、[[stem-education|STEM]]，以及[[professions-education|專業]]——最後一類涵蓋的是課程依證照、認證與督導實習來排序的學程。學科特定的支線從學校科目一路延伸到專業訓練與工作室實作。這條支線裡有一個成員根本不是被教的科目：[[learning-sciences|學習科學]]是環繞教育中 AI 的研究領域，提供 AI 系統所操作化的機制，以及判斷它們的標準。它採取橫切視角，恰好與「學科內容決定了支援該做什麼」這個前提相悖。
+教育中的 AI 在不同學科裡的表現各不相同，因為每個領域都有自己的標誌性教學法——知識被建構、實踐與教導的獨特方式。在[[math-education|數學]]裡表現出色的 AI 家教，到了[[humanities-education|人文學科]]可能失效，因為那裡詮釋與作者身分比正確答案更重要。各學科頁面分成四個群集：[[humanities-education|人文與藝術]]、[[social-sciences-education|社會科學]]、[[stem-education|STEM]]，以及[[professions-education|專業]]。它們旁邊另有一個[[writing-education|寫作與溝通]]群組，因為作文、創意寫作、技術寫作與口說在幾乎每個學程中都會被教，而不是只屬於某一個群集——最後一類涵蓋的是課程依證照、認證與督導實習來排序的學程。學科特定的支線從學校科目一路延伸到專業訓練與工作室實作。這條支線裡有一個成員根本不是被教的科目：[[learning-sciences|學習科學]]是環繞教育中 AI 的研究領域，提供 AI 系統所操作化的機制，以及判斷它們的標準。它採取橫切視角，恰好與「學科內容決定了支援該做什麼」這個前提相悖。
 
 ## 學科特定的概念
 
@@ -44,7 +44,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - **[[biology-education|生物教育]]** —— 實驗教學中的 AI、嵌入生物課程的 AI 素養、AI 時代的批判性思考，以及專門工具（物種辨識、生物影像、預測建模）。
 - **[[cs-education|CS 教育]]** —— 用於程式碼生成、除錯與新手程式設計支援的 AI。
 - **[[information-technology|資訊科技]]** —— 運算的應用分支，培養實務工作者去選擇、保護、管理與治理組織實際運行的部署系統：它的分析單位是已部署的系統與實務工作者對它的判斷，而電腦[[science-education|科學教育]]則以程式與演算法為對象。
-- **[[writing-education|寫作教育]]** —— AI 輔助作文、自動作文評分與寫作回饋。
+- **[[writing-education|寫作教育]]** —— AI 輔助作文、自動作文評分與寫作回饋。寫作與溝通群組與四個學科群集並列，其頁面依文類分工：[[composition|作文]]用於大一與通識寫作課程，[[creative-writing|創意寫作]]用於工作坊與技藝，[[technical-and-professional-writing|技術與專業寫作]]用於實驗報告、文件與職場文類，而[[speaking-and-presentation|口說與簡報]]用於口頭與多模態作品。
 - **[[language-learning|語言學習]]** —— 第二語言／外語中的 AI 對話者、[[speech-and-voice-technologies|發音回饋]]與會話練習。
 - **[[english-education|英語教育]]** —— 學術英語（EAP）與英語教學（EFL/ESL/L2）：學術英語語域、文類導向寫作，以及英語特定的回饋與評量——有別於一般語言學習與一般寫作。
 - **[[stem-education|STEM 教育]]** —— 科學、科技、工程與數學的跨學科傘形概念。
@@ -113,7 +113,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - **法律與[[legal-education|法律教育]]** —— 涵蓋極少：[[llm-turing-test-italian-legal-exams-2026|LLM 與義大利法律考試]]。
 - **心理學與諮商** —— AI 教育文章很少：[[hawkins-feedback-literacy-ai-essay-writing|AI 回饋素養]]、[[critical-genai-use-predictors|批判性 GenAI 使用]]、[[adaptive-virtual-patient-psychotherapy-training|虛擬病人心理治療訓練]]。
 - **歷史** —— 只有零星文章：[[paternalistic-filter-llm-history-education|LLM 與歷史推理]]。
-- **體育** —— 目前只有一項質性研究：16 位大學教師描述了一種*具身學科性的排拒效應*，主張 AI 無法提供身體上的矯正或默會知識，並回報系上的 AI 設備流向菁英隊伍，而不是一般班級（[[yang-pe-teachers-ai-perceptions-2026|Yang、Chen 與 Rao，2026]]）。
+- **體育** —— 目前只有一項[[qualitative-research|質性]]研究：16 位大學教師描述了一種*具身學科性的排拒效應*，主張 AI 無法提供身體上的矯正或默會知識，並回報系上的 AI 設備流向菁英隊伍，而不是一般班級（[[yang-pe-teachers-ai-perceptions-2026|Yang、Chen 與 Rao，2026]]）。
 - **藝術（視覺藝術、設計、音樂、表演）** —— 涵蓋正在形成，現在按歸屬分流：[[design-education|設計教育]]承接建築、室內設計與文字生圖的工作室研究；[[music-education|音樂教育]]承接表演、聽覺技能與錄製音樂的經濟；[[arts-and-media-education|藝術與媒體教育]]保留視覺藝術、數位媒體與舞台技術，那裡的證據最薄。
 
 隨著這個領域成長，每一個都值得持續的研究關注。

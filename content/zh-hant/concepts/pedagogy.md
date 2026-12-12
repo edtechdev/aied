@@ -1,9 +1,9 @@
 ---
 title: 教學法與教學策略
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-09T04:28:17-05:00"
+updated: "2026-12-12T12:21:14-05:00"
 translation_of: "concepts/pedagogy"
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,8 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 
 **取徑不是序列，而這個差別決定結果。** 以上所述的都是*哪一種*教學在發生。[[pedagogical-patterns|教學模式]]描述的是課堂內動作的*順序*——學生先做什麼、AI 在哪裡進場、人的判斷留在哪裡——而那些經過檢驗的序列另有文獻記載，因為同一個工具會因它在順序中的位置而助人或傷人。在 AI 提供協助之前先嘗試問題、並得到提示而非答案，是證據基礎中最一致受到支持的安排；把助理放在最前面，則是壓低後續無協助表現最有文獻記載的方式之一。採用一套教學法卻沒有決定那個順序，等於讓最關鍵的變項懸而未決。
 
+在[[medical-education|醫學教育]]中，[[fowlin-operationalizing-learning-principles-ai|Fowlin 及其同僚（2025）]]主張先獨立建立一項核心技能，再引入 AI 作為夥伴，由學習者批判它的建議。在一場[[case-based-learning|案例式學習]]討論中，學生可以先說明自己的詮釋，再與 AI 的替代版本比較，並為哪些細節應該改變他們的推理提出辯護。作者提出的是設計架構。他們並未檢驗這個順序是否能防止[[deskilling|技能退化]]。
+
 ## 教學法如何出現在教育中的 AI
 
 [[research-methods-aied|研究]] 從幾個方向檢視 AI 與教學交會處的教學法：
@@ -60,7 +62,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - **教學法決定 AI 的效果。** 一個反覆出現的發現是，AI *如何*被使用，和它*是否*被使用一樣要緊。[[instructional-guidance-genai-learning|教學引導研究]] 與[[generative-ai-guardrails-harm-learning|有護欄家教的隨機對照試驗]] 顯示，同一個 AI 會因教學包裝而傷人或助人（提示對比答案、結構化對比開放使用）。
 - **教學知識重於技術知識。** 在 46 位教師與 2,832 位學生中，教師的教學性 AI 知識預測了學生對 AI 促進社會公益的知覺，以及他們學習 AI 的意圖，而單靠技術知識並不足夠——且兩者都無法預測學生的 AI 知識（[[pedagogy-first-technology-second-teacher-knowledge-2026|Shen 等人（2026）]]）。
 - **卸載行政工作，是 AI 貢獻最清楚之處。** 一項涵蓋 28 項研究的 PRISMA 回顧發現，AI 最常強化教學規劃與[[assessment|評量設計]]，其中最常被報告的效益是評分、回饋與進度監控的自動化（18 項研究，64.2%）——而教學對齊則是最常被提及的挑戰（14 項）（[[kibar-ilgaz-ai-instructional-design-review-2026|Kibar 與 Ilgaz（2026）]]）。
-- 一項 108 校群組隨機對照試驗為那個主張設下界線：Aila 在 7% 的課程覆蓋率下每週減少 0.81 小時的備課時間，使用率在十週內下降，且未測量學生成效（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等人（2026）]]）。
+- 一項 108 校群組[[rct|隨機對照試驗]]為那個主張設下界線：Aila 在 7% 的課程覆蓋率下每週減少 0.81 小時的備課時間，使用率在十週內下降，且未測量學生成效（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等人（2026）]]）。
 **自動化與學習直接取捨。** [[agentic-ai-pedagogical-best-practice-2026|Woollaston 等人（2026）]] 讓六項教學原則——[[prior-knowledge|先備知識]]啟動、[[collaborative-learning|協作學習]]、[[problem-based-learning|問題導向學習]]、[[formative-assessment|形成性評量]]、[[scaffolding|鷹架]]、[[metacognition|後設認知]]——逐一檢視主動式代理的作為對每一項原則造成什麼影響，主張代理自動化得越多，學習者做的認知工作就越少，除非把摩擦、動態撤除與[[human-in-the-loop-ai|人類監督]]設計進去。
 - **反思是一種 AI 既促成又威脅的教學法。** 結構化提示、日誌與[[eportfolio|作品集]]評註，是把經驗變成學習的機制，而[[reflection|反思]]頁面承載了證據。一項預註冊實驗發現，提示使花在回饋上的時間加倍、練習量減少 40%，卻沒有提升每題增益。對一個 AI 反思夥伴的編碼稽核發現，它違反了每一條行為指令，卻不留下可見痕跡。把提示設計在一個已完成的嘗試之上，並要求留下軌跡，而不是交出打磨過的成品。
 - **教 AI 素養的教學策略。** 教學生*好好使用 AI* 本身就是一項教學任務——[[ai-literacy|AI 素養]]與[[reducing-ai-misuse|減少 AI 誤用]]研究發展出策略（先思考、再用 AI、後反思，AI 使用聲明，校準訓練），都屬於這個傘形概念。

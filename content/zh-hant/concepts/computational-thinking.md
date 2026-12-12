@@ -1,9 +1,9 @@
 ---
 title: 運算思維
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-12T14:35:00-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-12-02"
     agent: hermes-agent
 connected_concepts: [cs-education, stem-education, ai-literacy, k-12, prompt-engineering, adaptive-learning, llm, generative-ai, higher-ed, educational-robotics, game-based-learning, project-based-learning, physics-education, scaffolding, critical-thinking, teacher-education, simulation, socratic-method, misconceptions, agentic-ai]
-connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-ai-agent-creation, reshaping-cs-education-genai, prompt-problems-nl-programming-mistakes, llm-computational-thinking-physics-2026, hashmi-socratic-physics-chatbot-2025, visual-query-tracer-declarative-logic-learning, llm-intervention-design-cs-review, academic-league-of-ai-2026, ai-play-framework-early-childhood-2026, edusim-llm-robotic-simulation-education-2026, computational-thinking-educational-robotics-secondary-2026, microbit-robotics-machine-learning-teacher-training-2026, chat-debugging-human-ai-collaboration-circuits, student-misconceptions-conditionals-loops-taxonomy, genai-oop-programming-assessments-2026, game-based-gamified-robotics-education-review-2026, solving-vs-evaluating-genai-solutions, zhang-ct-ai-training-test-2026, computational-thinking-aica-2026, ai-writes-code-student-writes-model-2026, code-to-learn-genai-artifact-construction-2026, astor-computational-thinking-meta-review-2026, tsingidou-ct-robotics-kindergarten-2026, praise-non-programmer-ai-model-implementation-2026, koraneekij-codecraft-computational-thinking-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, huang-ai-literacy-vocational-problem-solving-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026]
+connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-ai-agent-creation, reshaping-cs-education-genai, prompt-problems-nl-programming-mistakes, llm-computational-thinking-physics-2026, hashmi-socratic-physics-chatbot-2025, visual-query-tracer-declarative-logic-learning, llm-intervention-design-cs-review, academic-league-of-ai-2026, ai-play-framework-early-childhood-2026, edusim-llm-robotic-simulation-education-2026, computational-thinking-educational-robotics-secondary-2026, microbit-robotics-machine-learning-teacher-training-2026, chat-debugging-human-ai-collaboration-circuits, student-misconceptions-conditionals-loops-taxonomy, genai-oop-programming-assessments-2026, game-based-gamified-robotics-education-review-2026, solving-vs-evaluating-genai-solutions, zhang-ct-ai-training-test-2026, computational-thinking-aica-2026, ai-writes-code-student-writes-model-2026, code-to-learn-genai-artifact-construction-2026, astor-computational-thinking-meta-review-2026, tsingidou-ct-robotics-kindergarten-2026, praise-non-programmer-ai-model-implementation-2026, koraneekij-codecraft-computational-thinking-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, huang-ai-literacy-vocational-problem-solving-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026]
 ---
 
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
@@ -74,6 +74,8 @@ AI 時代 CT 的一個核心目標，是讓學生與教師超越對 AI 輸出的
 新的統合分析證據使這幅圖像更為清晰。[[astor-computational-thinking-meta-review-2026|一份涵蓋 128 篇 CT 系統性回顧的統合回顧]] 發現，該領域正匯聚於一個統一的 CT 定義：以抽象模型進行推理，並運用計算步驟與演算法解決問題——這正是以生產為導向的學習所要求的那種模型建構（而非答案消費）思考。[[tsingidou-ct-robotics-kindergarten-2026|CT 幼兒園機器人研究]] 顯示，即使是幼兒學習者也能透過與機器人的遊戲式建構成為生產者，運用問題導向學習、[[storytelling-in-education|說故事]] 與鷹架——這是把科技視為可建構之物、而非僅可操作之物的發展上第一步。而 [[solving-vs-evaluating-genai-solutions|評估與批判研究]] 證明，CT 可透過評判與除錯有缺陷的 AI 解法來演練——這是一種面對 AI 輸出、足以抵抗被動消費陷阱的生產者立場。
 
 實務上的結論是，CT 教學應被設計成讓學習者*用 AI 做出東西*——撰寫模型、建置代理、建構成件，並批判 AI 輸出——而不是接收現成的解法。這既深化 CT，也把 [[ai-literacy|AI 素養]] 建構為參與式與創造性的，而不只是概念性的。教師則需要支持，才能從使用 AI 工具轉向設計 AI 增強的學習活動（見 [[teacher-role|教師角色]] 與 [[professional-training|專業訓練]]）。
+
+CT 1.0 與 CT 2.0 的區分可以作為這類課程的設計檢查。Tedre 等人（2021）的框架保留了規則性的核心——抽象、分解、演算法——並加入資料驅動的實踐：清洗和標註資料，然後按特定目的訓練模型。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya 等人（2026）]]建構了一個涵蓋這兩部分、包含十項活動（Scratch 與 Zoombinis、Finch 機器人、Code.org 的 AI for Oceans、Teachable Machine、倫理討論）的為期五週教師教育模組，結果顯著提高了 39 名職前小學教師教授 AI 的信心，卻沒有改變他們「教學會影響學生學習結果」的信念。訓練出一個模型，與教別人訓練模型，是兩種不同的能力；一個模組可以只提供前者。
 
 重複使用他人的模型也屬於生產者立場：實作一個已發表的 AI 模型——選擇、安裝、執行與驗證——可以被教成一項可學習、有結構的技能，並為每個預期中的失敗預備替代路徑；三名沒有程式設計背景的 [[chemistry-education|化學]] 系學士生，在四個月內重現並擴充了一個酶—受質預測模型（[[praise-non-programmer-ai-model-implementation-2026|Achterweust 等人（2026）]]）。
 

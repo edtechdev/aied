@@ -2,9 +2,9 @@
 connected_resources: [vibes-diy, vibe-coding-center, agentic-builds, vibe-coded-classroom-examples]
 title: 氛圍編程
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-12T12:25:49-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-
 ## 學習、能動性與過度依賴的風險
 
 氛圍編程重新開啟了核心問題：當 AI 把實作自動化時，究竟學到了什麼。由於使用者不讀程式碼，就必須信任模型的行為——這使氛圍編程成為[[agency|能動性]]與[[cognitive-offloading|過度依賴]]之間張力的高風險案例，而這道張力貫穿整個 AI 輔助程式設計。課程的回應是從教實作，轉向教導如何指揮、驗證與稽核 AI 生成的產出（見[[reshaping-cs-education-genai|重塑大學部 CS]]與[[agentic-ai|代理式軟體工程]]）。氛圍編程也改變了學習者的知識論位置：成功與其說取決於寫程式碼，不如說取決於精確表達意圖、並依目標評估行為，這些能力更接近[[computational-thinking|運算思維]]與結構化寫作，而非傳統的語法掌握。
+
+當學習目標是[[physics-education|物理]]時，什麼才該算作學生作業？在一篇概念性預印本中，[[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] 主張，高中階段的學生應指明模型中的各種關係、把程式碼生成委派出去，並以領域知識檢驗結果。教師可以評量一項預測、學生所選擇的檢驗，以及他們對某項不一致的解釋。這是否能培養可遷移的理解，仍未經檢驗。
 
 第二個限制出現在打造過程本身：移除寫程式的障礙，可能完全沒有觸及診斷的負擔。兩個工程案例研究讓一位講師在幾小時內，以平實語言提示 Gemini，打造出電池熱管理系統與三種 ARQ 協定的可運作網頁[[simulation|模擬]]（[[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak 等人（2026）]]）。一個重複封包的錯誤在反覆提示後依然存在，包括一次明確說出所需行為的提示。它只有在講師從協定行為推論到逾時間隔不足時才被修好——那是介面從未揭露的參數。兩套模擬對學習的效果都沒有被測量，因此這份記述確立的是可行性，而非有效性。
 

@@ -1,10 +1,12 @@
 ---
 title: "我們該如何撰寫並落實機構的 AI 政策？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-12T12:20:20-05:00"
 translation_of: "faqs/institutional-ai-policy"
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq

@@ -1,9 +1,9 @@
 ---
 title: 理論與架構
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:09-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
@@ -123,6 +123,8 @@ ai_assist:
 架構不是證據。它們通常借用自 LLM 之前的情境，並由套用者各自本地化；它們可以發揮品牌功能；階段模型則招來勾選式的採納，報告的是層級之間的移動，而不是學習。立基於架構的主張，應與 [[limitations-in-aied-research|這個領域跨領域的限制]]、測量該結果之工具的 [[assessment-validity|效度]]，以及 [[self-report-measures|自陳]] 的已知限制並讀。
 
 機制與理論的對齊仍可能具有決定性：一項涵蓋 55 篇 AI 支持 [[game-based-learning|遊戲式學習]] 研究的主題綜整發現，成效取決於 AI 機制是否落實了它本該服務的教學法，而不是取決於演算法的精巧程度（[[ai-game-based-learning-systematic-review-2026|Kaşarcı 與 Yurt（2026）]]）。
+
+一篇批判性的整合性回顧，把教育架構吸收 AI 的方式整理成五種模式：應用、情境特定化、構念延伸、關係重構，以及 AI 專屬的綜合（[[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas 與 Kotsis]]）。支持隨著主張擴張而變薄。前兩種建立在示範與重新定義之上，構念延伸建立在量表發展與專家共識之上，而後兩種僅建立在論證之上。
 
 ## 常見誤解
 

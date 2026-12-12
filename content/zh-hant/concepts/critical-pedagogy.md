@@ -1,9 +1,9 @@
 ---
 title: 批判教育學
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-12T12:22:42-05:00"
 translation_of: "concepts/critical-pedagogy"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -47,7 +47,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 - **從順服到人類蓬勃發展。** 一篇社會主義—人文主義取向的回顧把 AI 素養重新界定為轉化而非順服，指出「AIgemony」——AI 強化企業權力不對稱——以及隱形人類標註勞動的「幽靈工作」，並主張以主動參與的「存有」模式，取代佔有的「擁有」模式（[[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose (2026)]]）。
 - **女性主義與以正義為核心的 AI。** 女性主義取徑的 AI 把正義置於利潤之前，追問關於知識之性質與所有權的批判性問題、[[differential-effects-across-learner-groups|誰從 AI 中受益]]，以及系統失靈時誰該負責。它呼籲把批判性 AI 素養建立在女性主義[[pedagogy|教學法]]之內。（[[avraamidou-ai-colonization-science-education|Avraamidou, 2024]]）
 - **把「抵抗 AI」當成一種批判素養實踐。** 批判性 AI 素養（CAIL）可以涵蓋「抵抗 AI」——一種拒絕主流論述中那種必然性與科技解方的立場，轉而透過對話式教學法培養集體[[agency|能動性]]，並以[[collaborative-learning|協作]]的方式想像另類的未來。（[[li-mroziak-reorienting-critical-ai-literacy|Li et al., 2026]]）
-- **以[[multimodal|多模態]][[writing-education|寫作]]作為批判性 AI 素養的教學法。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] 記錄了一個課堂單元：22 位十一年級學生製作關於自選 AI [[ethics|倫理]]議題的影片公益廣告，把監控、[[privacy|資料同意]]與演算法指控，轉譯成以聲音、影像、文字與自身身體構成的 90 秒到 3 分鐘短片。研究以批判後人文素養為框架，顯示了這個政治立場的實踐：在全部七部影片中，傷害都源自人與機器交纏的責任，而不是來自某個邪惡的工具；而學生最後仍以[[agency|能動性]]作結——「解方在我們伸手可及之處」——即使其中一位參與者持異議，認為年輕人「完全缺乏任何可信度」。作者主張，創造性的[[collaborative-learning|協作]]創作本身就是一種批判性 AI 素養，而既有的 AI 素養量表與能力架構假定表現可以被個別測量，因此系統性地把它排除在外。
+- **以[[multimodal|多模態]][[composition|寫作]]作為批判性 AI 素養的教學法。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] 記錄了一個課堂單元：22 位十一年級學生製作關於自選 AI [[ethics|倫理]]議題的影片公益廣告，把監控、[[privacy|資料同意]]與演算法指控，轉譯成以聲音、影像、文字與自身身體構成的 90 秒到 3 分鐘短片。研究以批判後人文素養為框架，顯示了這個政治立場的實踐：在全部七部影片中，傷害都源自人與機器交纏的責任，而不是來自某個邪惡的工具。學生最後仍以[[agency|能動性]]作結，其中一位說解方伸手可及。一位參與者持異議，主張年輕人「完全缺乏任何可信度」。作者主張，創造性的[[collaborative-learning|協作]]創作本身就是一種批判性 AI 素養，而既有的 AI 素養量表與能力架構假定表現可以被個別測量，因此系統性地把它排除在外。
 - **重新分配知識權威。** 以社群為本的 AI 學習，把 AI 的[[student-engagement|投入]]奠基於學習者的生活知識與社群知識論，挑戰把 AI 系統定位為權威知識來源的做法。（[[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez et al., 2026]]）這涉及知識論層次的[[llm-training-and-fine-tuning|微調]]、權威的重新分配，以及[[situated-learning|情境化]]的辨識力。
 - **批判性參與是例外，不是常態。** 在一項羅馬尼亞初中研究中，42 個課堂片段裡有 15 個（35.71%）屬 AI 依賴、16 個（38.10%）屬 AI 強化，只剩 11 個（26.19%）屬 AI 批判——這正是 [[voicu-ai-interpretive-cognition-ssh-2026|Voicu（2026）]] 提出六個檢查點之發展性批判模型、以培養詮釋自主性的動機。
 - **在資源限制下，數位中介作為批判實踐。** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole（2026）]] 把批判數位教育學，連同南方去殖民知識論，應用於南非歷史弱勢機構的[[educational-development|教學專業發展]]；在當地，發展工作者以「對我們那些來自貧困學校的學生意味著什麼」這個問題，過濾機構的 AI 修辭。他們的中介是介入而非促成——審問工具而不是採用工具，追問獲得了什麼、誰的勞動消失了，並把脈絡當成知識論原則，而不是設計偏好。作者的分析貢獻在於把[[digital-divide|數位不平等]]與**演算法殖民性**分開，並依循 Adams 的主張，堅持去殖民 AI 的呼籲必須停留在物質層次，而非隱喻層次。

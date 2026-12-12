@@ -1,9 +1,9 @@
 ---
 title: 身心福祉
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-12T12:23:40-05:00"
 translation_of: "concepts/well-being"
-source_updated: "2026-12-05T09:55:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -62,7 +62,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 **行政人員的職業身心福祉。** [[zeng-ai-adoption-wellbeing-higher-ed-management-2026|Zeng and Kasim (2026)]] 調查 320 位廣州大學管理人員，並以工作需求—資源（JD-R）視角建模 AI 採用：採用與職業身心福祉沒有直接關聯，卻提高了技術壓力，而技術壓力降低了身心福祉，知覺到的組織支持則緩衝了這條壓力路徑。採用強度不能代替更好的職業結果，因此大學應在部署之外同步追蹤技術壓力與支持。
 
-- **關係稠密化作為 AI 支持教師發展的評價判準：** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] 主張，只有當 AI 扮演關係性基礎設施、而非人類陪伴的象徵性替代品時，它才支持教師的社會情緒發展。他們提出**關係稠密化**作為評判 AI 支持之專業發展方案的判準——即這些方案是否強化信任、導師制、同儕支持、協作、[[pedagogical-safety|心理安全感]]並減少孤立——並指出這些關係會透過課堂氛圍、[[pedagogy|教學]]回應性與社會情緒支持，對學生產生下游影響。這份綜合也提醒，情感資料的[[governance|治理]]與教育 AI 的政治經濟學帶有不同的倫理風險，並把[[ai-literacy|批判性 AI 素養]]界定為一種社會情緒能力。
+- **關係稠密化作為 AI 支持教師發展的評價判準：** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] 主張，只有當 AI 扮演關係性基礎設施、而非人類陪伴的象徵性替代品時，它才支持教師的社會情緒發展。他們提出**關係稠密化**作為評判 AI 支持之專業發展方案的判準——即這些方案是否強化信任、導師制、同儕支持、協作、[[pedagogical-safety|心理安全感]]並減少孤立——並指出這些關係會透過課堂氛圍、[[pedagogy|教學]]回應性與社會情緒支持，對學生產生下游影響。這份綜合也提醒，情感資料的[[governance|治理]]與教育 AI 的政治經濟學帶有不同的倫理風險，並把[[critical-ai-literacy|批判性 AI 素養]]界定為一種社會情緒能力。
 - **倫理與負責任的 AI：** 身心福祉是[[ai-education|教育中的 AI]] 的核心倫理考量，連結到[[ethics|倫理]]，以及設計 AI 時應支持而非傷害學習者心理健康與歸屬的義務。
 - **偵測器焦慮作為一項身心福祉風險。** [[sovereign-hive-titl-further-education-2026|Herron (2026)]] 命名了「flagxiety」——因害怕不可靠的[[ai-detection|AI 偵測器]]指控而引發的焦慮——並主張，邊緣化的繼續教育學習者其認知獨特性可能被讀成不當行為，他們需要的是關係性的調節，而不是一個可能觸發認知關機的無調節介面。
 

@@ -2,9 +2,9 @@
 connected_resources: [mglearn]
 title: 語言學習
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-10T17:46:28-05:00"
+updated: "2026-12-12T12:20:54-05:00"
 translation_of: "concepts/language-learning"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 type: concept
@@ -73,6 +73,8 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 **GenAI 文法教學是透過修改而非講評發揮作用。** 在一項為期十週、88 位衣索比亞 EFL 學生的準實驗中，草稿—提示—反思—修改的循環提升了文法（η² = 0.499）與整體寫作，且儘管提示明令不給內容回饋，內容分數仍上升（[[wordofa-genai-grammar-instruction-efl-2026|Wordofa 與 Abo，2026]]）。
 
 使用同一個聊天機器人的學習者，並不會以相同方式調節文法學習。在一門為期 10 週、55 位中國 EFL 大學部學生使用的 DeepSeek 單元中，三種認知—動機輪廓產生不同的策略網絡：高關聯組運行一個從外顯知識、監控、隱性練習到矯正性回饋的封閉循環，高負荷組在隱性練習與矯正性回饋之間往返，而一個小的低負荷組則停留在以規劃為中心（[[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang 與 Hao（2026）]]）。作者建議以簡短的檢核了解知覺難度與需求滿足，來判斷哪些學習者需要更有結構的提示例行程序。
+
+一項範圍回顧檢視 263 項收錄於 SSCI、關於語言學習 AI 代理的研究，發現產出在 2023 年之後急遽上升，並從對話系統與智慧家教轉向生成式、以回饋為導向的代理（[[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra 與 Jaliliy]]）。設計與開發研究以 172 項多於實驗研究的 99 項，而所研究的語言以英語為主，達 219 筆紀錄。這個領域對其工具的記錄，比對其學習的記錄更為徹底。
 
 ## 對語言教師的意涵
 

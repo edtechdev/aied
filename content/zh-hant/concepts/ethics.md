@@ -1,9 +1,9 @@
 ---
 title: 倫理
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-09T04:44:03-05:00"
+updated: "2026-12-12T12:23:23-05:00"
 translation_of: "concepts/ethics"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
@@ -66,7 +66,7 @@ ai_assist:
 - **規範框架不能互換。** 在 151 位西班牙[[undergraduate-education|大學部學生]]中，道德公平是意圖在考試準備中使用 LLM 的必要條件（d = 0.338），但不是充分預測因子，而後果論（β = 0.350）與義務論（β = 0.329）判斷則是——學生會套用多種規範框架（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella 等人（2026）]]）。
 - **一個共享的多向度結構。** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 與 Sever]] 的六個主題——橫跨資料倫理、演算法倫理與教學倫理——形成一條從基本原則（透明、問責、公平、自主）到行為結果的相互連結因果鏈，突顯負責任的 AI 使用既取決於清楚的機構路線圖，也同樣取決於個人意識。
 
-- **倫理顯著性隨教育階段上升。** [[licardo-students-ethical-challenges-genai-2026|Licardo 與 Šindić（2026）]] 調查 1,299 位橫跨小學、中學與高等教育的斯洛維尼亞學生，發現 GenAI 倫理挑戰的感知重要性隨階段單調上升。自評的 AI 知識與熟悉度未帶來可偵測的額外解釋力，因此組織倫理關切的是階段軸線，而非先備知識。
+- **倫理顯著性隨教育階段上升。** [[licardo-students-ethical-challenges-genai-2026|Licardo 與 Šindić（2026）]] 調查 1,299 位橫跨小學、中學與高等教育的斯洛維尼亞學生，發現 GenAI 倫理挑戰的感知重要性隨階段單調上升。自評的 AI 知識與熟悉度未帶來可偵測的額外解釋力，因此組織倫理關切的是階段軸線，而非[[prior-knowledge|先備知識]]。
 - 倫理問題隨信任增長，而非阻礙信任：對已開始依賴模型的職前教師而言，作者身分與問責變得更迫切。該研究把這種不安解讀為倫理判斷的發展，因此對「誰設計了什麼」的不確定性上升，標記的是夥伴關係中的一個階段，而非對採用的抗拒（[[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange，2026]]）。
 
 ## 從原則到機構治理
@@ -79,7 +79,7 @@ ai_assist:
 - **倫理與資料治理作為促成條件。** [[learning-analytics-to-educational-interventions-2026|Svetec、Divjak 與 Kadoić（2026）]] 把倫理與資料治理列為可信賴[[learning-analytics|學習分析]]介入的七項促成條件之一——把[[trust|可信度]]（倫理遵循、資料安全、透明演算法、教學效度）定位為先決條件，缺少它，資料驅動的教育變革便不具意義。
 - **一項[[meta-analysis-systematic-review|系統性回顧]]探討[[engineering-education|工程教育]]**發現，AI 倫理指引以學生為對象、以合規為取向者居多（集中於[[academic-integrity|學術誠信]]與揭露），而對教師 AI 使用的相互問責與機構責任仍不發達——這種模式因工程專業對公共安全與[[well-being|身心福祉]]的責任而更形凸顯。（[[ethical-use-ai-engineering-education-review-2026|Osunbunmi 等人，2026]]）
 
-- **教師作為 AI 使用者，本身即帶來倫理問題。** 八個倫理考量領域——專業性、問責、透明、效能、包容性、安全、脈絡適配，以及政策與資源——構成教師使用 AI 提供回饋的框架，而 50 所排名頂尖的大學中只有 14 所對此有具體指引（[[luo-eaton-ai-student-feedback-ethics-2026|Luo 與 Eaton（2026）]]）。
+- **[[teacher-role|教師]]作為 AI 使用者，本身即帶來倫理問題。** 八個倫理考量領域——專業性、問責、透明、效能、包容性、安全、脈絡適配，以及政策與資源——構成教師使用 AI 提供回饋的框架，而 50 所排名頂尖的大學中只有 14 所對此有具體指引（[[luo-eaton-ai-student-feedback-ethics-2026|Luo 與 Eaton（2026）]]）。
 - **AIED 倫理的整合價值架構。** [[agarwal-ethical-values-norms-aied-2026|Agarwal 等人（2026）]] 是一項涵蓋 25 篇文章的[[meta-analysis-systematic-review|系統性回顧]]，把零散的倫理文獻整合為[[ai-education|教育中的 AI]] 的六項主要倫理價值——非歧視、資料治理責任、[[human-in-the-loop-ai|人類監督]]、善意、可解釋性與教育適切性——並把從文獻萃取的倫理規範對映到「利害關係人 × 價值」矩陣（開發者、教育機構、終端使用者、監管者）。該回顧發現規範分布不均：開發者獲得最多規範，終端使用者獲得的規範最少且最不具可操作性，且沒有任何關於非歧視、資料治理責任或教育適切性的規範直接指向終端使用者——學生的聲音基本上缺席，「終端使用者」規範多半是其他利害關係人為促成教師而採取的行動。作者主張終端使用者應具有能動性與主動角色，而非被當作被動受益者，並指出這些價值緊密耦合且可能衝突（例如可解釋性與準確性／[[privacy|隱私]]、非歧視與資料治理責任），在利害關係人群組之間的權力不對等之外，也產生倫理兩難。
 
 - **責任被命名，卻沒有關係。** 一項對 366 篇 GenAI 高等教育摘要的分析顯示，這個領域的責任詞彙多半是形容詞性的：「responsible AI/GenAI」在 59 份文件中出現 83 次，「responsible use」在 44 份中出現 66 次，而「AI responsibility」與「student responsibility」從未以確切片語出現。文法上的施事移除是常態：800 個被動構句，其中 780 個完全沒有施事指涉，另有 1,152 個與責任相關的名詞化。[[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal（2026）]] 找不到任何把後果連結到系統的子句，因此責任只被承認為一個詞，卻缺少能把它轉化為行動的關係性能動性。
@@ -100,7 +100,7 @@ ai_assist:
 
 倫理文獻的範圍從[[theories-and-frameworks|理論架構]]（[[ethical-ai-higher-ed-game-theory|賽局理論取向]]）到實務指引（[[cost-of-ethics-crisis-cs-ethics-education|資訊科學倫理教育]]），從[[ai-ethics-education-public-discourse|公共話語分析]]到[[adarkwah-genai-unesco-policy-2026|UNESCO 政策架構]]。在這個範圍中，一個一致的實務訊息浮現：倫理必須從管制誤用，轉向建構[[ai-literacy|AI 素養]]與合乎倫理使用的能力，並以機構指引、教師專業發展，以及能保住而非取代學習者判斷的設計來支持。
 
-這個實務論證，因一項關於倫理如何在 AI 素養內部運作的實證研究而更加穩固：Zhu 與 Kong（2026）顯示，AI 倫理意識——連同 AI [[problem-solving|問題解決]]上的賦能——中介了知覺[[project-based-learning|專題導向學習]]與 AI 素養課程滿意度之間的關係。他們經驗證的 AI-PBLS 量表與 SEM 結果（1,027 位學生）顯示，PBL 創造了讓學生建立個人倫理推理架構的條件，強化了「倫理並非附加物，而是有意義的 AI 素養發展的核心機制」這一主張。
+這個實務論證，因一項關於倫理如何在 AI 素養內部運作的實證研究而更加穩固：Zhu 與 Kong（2026）顯示，AI 倫理意識——連同 AI [[problem-solving|問題解決]]上的賦能——中介了知覺[[project-based-learning|專題導向學習]]與 AI 素養課程滿意度之間的關係。他們經驗證的 AI-PBLS 量表與 SEM 結果（1,027 位學生）顯示，PBL 創造了讓學生建立個人倫理推理架構的條件，強化了「倫理並非附加物，而是有意義的 [[ai-literacy-development|AI 素養發展]]的核心機制」這一主張。
 **教導之後，它移動的是[[evaluative-judgment|判斷]]，而不只是意識。** 在一項十六個原班級（n = 240）的叢集[[rct|隨機對照試驗]]中，為期四週的資訊倫理模組使評分的倫理判斷提升 0.35 個量表分，d = 0.75，其中 59.9% 的增益在四週後仍留存，且以最重度使用 GenAI 者為最大（[[qi-information-ethics-ai-judgment-2026|Qi，2026]]）。
 
 **這個機制的正負號，取決於其後接續什麼。** 在 584 位透過自學獲得 AI 能力的大學部學生中，能力提升了 AI 倫理意識（β = 0.644，p < .001）。倫理意識接著提升了[[anxiety-and-stress|AI 焦慮]]（β = 0.439，p < .001），而非降低它——這是僅有間接效果的中介，作者解讀為意識被喚醒卻沒有因應架構（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等人（2026）]]）。他們對倫理教學的結論是：不能停在認知層次。一項透明性或隱私顧慮，必須連同回應它的治理途徑一起到來，這也是他們提出的模組置於[[legal-education|法學教育]]之內的原因。
@@ -113,14 +113,14 @@ ai_assist:
 
 倫理連結到[[equity-in-ai-education|公平]]、[[privacy|隱私]]、[[bias-mitigation|偏誤緩解]]、[[regulation|法規]]、[[pedagogical-safety|教學安全]]、[[academic-integrity|學術誠信]]與[[governance|治理]]。它是所有其他 AI 教育概念的規範性基礎——公平、透明、自主與安全等問題在此框架中被提出與解決。
 
-## 常見誤解
-
-- **「作弊框架是思考 GenAI 倫理的充分方式。」** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette 等人，2026]] 主張，機構應透過**夥伴倫理而非作弊框架**來決定生成式 AI 的問題。框架決定會問哪些問題，而不端行為框架問不出教育目的。
-- **「教師與學生對什麼合乎倫理有共識。」** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 與 Sever（2026）]] 是一項涵蓋 **971 位學生與 135 位教師**的[[mixed-methods-research|混合方法]]研究，發現倫理向度在群體之間分歧。從單一視角寫成的政策，會錯述另一個視角。
-- **「倫理共識先於使用。」** **採用快於倫理共識**：在美國一個師資培育學程的四個學期中，學生為評量準備而使用 GenAI 的比例**從 57% 攀升到 83%**。規範正由實踐形塑，而非相反。
-
 ## 倫理教學究竟有沒有用
 
 AI 倫理教學常以一個無人檢驗的假定來證成：[[ethics|倫理教育]]能改變任何事。一項 2024 年涵蓋 66 項研究、9,978 位學生的系統性回顧與後設分析，是一般教育中對此假定最佳的可用檢驗。倫理介入相對控制組提升了倫理與道德成果，g = 0.55，且 73% 的真實效果超過預先登錄的有益門檻——但**傳遞形式承載了調節效果**：討論式與討論加講授式有效（g = 0.56 與 g = 0.68），而純講授教學與零無顯著差異（g = 0.10）。線上傳遞與實體傳遞無法區分。（[[ethics-education-meta-analysis-moral-outcomes-2026|Basarkod 等人，2024]]）
 
 把這個結果推論到 AI 倫理，是推論而非該研究的發現，但這是一個強推論：以一場關於偏誤與誠信的講授來傳遞 AI 倫理模組，依此證據，是可用形式中最弱的一種。
+
+## 常見誤解
+
+- **「作弊框架是思考 GenAI 倫理的充分方式。」** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette 等人，2026]] 主張，機構應透過**夥伴倫理而非作弊框架**來決定生成式 AI 的問題。框架決定會問哪些問題，而不端行為框架問不出教育目的。
+- **「教師與學生對什麼合乎倫理有共識。」** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 與 Sever（2026）]] 是一項涵蓋 **971 位學生與 135 位教師**的[[mixed-methods-research|混合方法]]研究，發現倫理向度在群體之間分歧。從單一視角寫成的政策，會錯述另一個視角。
+- **「倫理共識先於使用。」** **採用快於倫理共識**：在美國一個師資培育學程的四個學期中，學生為評量準備而使用 GenAI 的比例**從 57% 攀升到 83%**。規範正由實踐形塑，而非相反。

@@ -4,9 +4,9 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: 代理式 AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:55-05:00"
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
@@ -76,6 +76,8 @@ Muhammad 與 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 **一份責任階梯比一份能力清單更有用。** 一篇設計科學論文提出遠距高等教育中 AI 能動性的五個層級，從學生查詢的工具，到能跨數個步驟行動的系統，並依風險輕重、工作的可驗證性，以及錯誤能否復原，為九項教學任務各自設定上限（[[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev，2026]]）。評分、監考、入學與升留在每一個層級都保留給人，委派以未受協助的檢查點為條件，而沒有任何任務落在最高層級。這套方案回答的是代理可以在哪裡行動，而不是代理能做什麼。
 
 **同樣的代理式行為，不會因為角色或文化不同而被同樣看待。** 一套概念框架主張，互動性、有界自主性與可調適性會被教師與學習者讀成不同的東西：教師把主動性放在專業權威與關係核心性的天秤上衡量，學習者則把它放在自主與依賴之間衡量（[[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta、Raj 與 Gupta，2026]]）。該框架主張權力距離與知識論權威的常規會擴大這道落差，並提出八項命題而未加以檢驗。就部署而言，對學習者讀起來像夥伴關係的行為，對教師可能讀起來像取代；而政策上的背書，兩種知覺都定不下來。
+
+一項遵循 PRISMA、涵蓋 22 項研究的回顧發現，沉浸式學習環境中的 AI 代理扮演四種角色——鷹架、編排、評量與陪伴——通常同時扮演一種以上（[[ding-song-ai-agents-immersive-learning-review-2026|Ding 與 Song]]）。所報告的挑戰集中在代理角色與學習任務之間的對齊，以及延遲、身體負荷與平台整合。這篇回顧描繪的是一個設計空間，而不是估計效果。
 
 ## 代理式系統的設計與評鑑
 

@@ -1,9 +1,9 @@
 ---
 title: 教育 AI 政策
 created: "2026-12-09T03:26:58-05:00"
-updated: "2026-12-09T03:26:58-05:00"
+updated: "2026-12-12T12:26:18-05:00"
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:

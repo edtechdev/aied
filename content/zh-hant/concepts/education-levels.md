@@ -1,9 +1,9 @@
 ---
 title: "教育階段"
 created: "2026-12-09T03:18:34-05:00"
-updated: "2026-12-09T03:18:34-05:00"
+updated: "2026-12-12T12:20:01-05:00"
 translation_of: "concepts/education-levels"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -62,11 +62,11 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 ## AI 素養作為一種發展序列
 
-小學 AI 素養的四個成分，已包含研究所架構視為進階的內容。在 25 項實證研究中，[[yim-ai-literacy-primary-schools-review-2025|Yim 與 Su（2025）]] 發現與 AI 互動的數位素養出現在 19 項、運算思維 10 項、AI 倫理 10 項、批判性資料素養 5 項。智慧代理出現在 15 項研究、不插電活動在 3 項，因此最早的階段是透過製作與檢視一個模型來教 AI，而不是透過使用它。
+小學 AI 素養的四個成分，已包含研究所架構視為進階的內容。在 25 項實證研究中，[[yim-ai-literacy-primary-schools-review-2025|Yim 與 Su（2025）]] 發現與 AI 互動的數位素養出現在 19 項、[[computational-thinking|運算思維]] 10 項、[[ethics|AI 倫理]] 10 項、批判性[[statistics-and-data-science-education|資料素養]] 5 項。智慧代理出現在 15 項研究、不插電活動在 3 項，因此最早的階段是透過製作與檢視一個模型來教 AI，而不是透過使用它。
 
-到了中等教育，這個構念轉變為時間壓力下的判斷。在 33 項研究中，每一個受測工具在高階生物題目上都低於 20%，而 BingChat 與 Bard 在基本題目上達到 92.11%（[[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca 等人（2026）]]）。增益出現在學生比較並拒絕輸出的地方，並在工具代勞的地方消退。學生說自己學到什麼，幾乎追不上他們實際對輸出做了什麼：在一項 1477 名受訪者的研究中，知覺學習與投入指數的相關為 0.052（[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 等人（2026）]]）。
+到了中等教育，這個構念轉變為時間壓力下的判斷。在 33 項研究中，每一個受測工具在高階[[biology-education|生物]]題目上都低於 20%，而 BingChat 與 Bard 在基本題目上達到 92.11%（[[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca 等人（2026）]]）。增益出現在學生比較並拒絕輸出的地方，並在工具代勞的地方消退。學生說自己學到什麼，幾乎追不上他們實際對輸出做了什麼：在一項 1477 名受訪者的研究中，知覺學習與投入指數的相關為 0.052（[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 等人（2026）]]）。
 
-在大學部層次，樞紐是素養而非倫理。在 304 名大學部與研究生之間，數位素養預測自陳的作業表現（β = 0.393），而倫理意識則沒有（β = −0.006）（[[kumar-chatgpt-academic-assignments-2025|Kumar 等人（2025）]]）。到了研究所，落差在於判斷：研究生在倫理與學術自主上比大學部學生高出 d = 1.47，而一旦倫理與自我調節進入模型，使用頻率對能力的預測為 β = 0.030（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等人（2026）]]）。研究所架構增添了後設認知反思，那是小學四成分所缺的向度（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi 等人（2026）]]）。
+在大學部層次，樞紐是素養而非倫理。在 304 名大學部與研究生之間，數位素養預測自陳的作業表現（β = 0.393），而倫理意識則沒有（β = −0.006）（[[kumar-chatgpt-academic-assignments-2025|Kumar 等人（2025）]]）。到了研究所，落差在於判斷：研究生在倫理與學術自主上比大學部學生高出 d = 1.47，而一旦倫理與自我調節進入模型，使用頻率對能力的預測為 β = 0.030（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等人（2026）]]）。研究所架構增添了[[metacognition|後設認知]]反思，那是小學四成分所缺的向度（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi 等人（2026）]]）。
 
 讀成一個序列，這個連續體改變的是每個階段該評量什麼，而不是該教什麼。小學的作品要求一個孩子能解釋的成品，中等教育的作品要求一個學生能辯護的比較，研究所的作品要求一份說明哪些主張屬於候選人自己的陳述（[[academic-integrity|學術誠信]]）。在一端足夠的工具，在另一端不是證據。
 
@@ -76,7 +76,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 **密集。** 高等教育是覆蓋最完整的階段：此處參考的頁面包括一項 60 名工程學生的八週平台試驗（[[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]）、一項 395 位教育管理者的調查（[[ai-adoption-readiness-ukraine-education-managers-2026|Kremen 等人，2026]]）、一項 18 篇非洲高等教育研究的後設綜合（[[data-privacy-ai-african-higher-education-2026|Duncan, 2026]]），以及一項 420 名研究者的博士訓練研究（[[ai-mediated-research-agency-formation-2026|Han 等人，2026]]）。小學與中等教育也帶有成果證據。
 
-**薄弱，有些地方甚至付之闕如。** 此處參考的頁面完全沒有報告學前階段的兒童成果研究；最接近的證據是一項排除兒童導向工具的教師意圖調查（[[preschool-teachers-ai-behavioral-intention-2026|Duan 等人，2026]]）。國中主要出現在一個*提案中*的設計與縱貫研究裡，而非已報告的成果（[[ai-lms-middle-school-longitudinal|Etchie 等人，2026]]）。技職階段最強的證據，是來自單一課程的 63 份 [[self-report-measures|自陳]] 回應，其作者表示需要複製驗證（[[ai-ive-pbl-vocational-design-creativity-2026|Jin 等人，2027]]）。研究所證據是橫斷性的，反向路徑模型的適配略優於發展性模型，因此從依賴到自主性降低的方向是推論而來，而非獲得確認（[[ai-mediated-research-agency-formation-2026|Han 等人，2026]]）。此處所參考的文獻，沒有報告**成人學習**或**特殊教育**作為階段的 AI 成果證據；它們在 [[adult-learning|成人學習]] 與 [[special-education|特殊教育]] 有各自的覆蓋，而學齡階段的發現並未被類推到填補這個缺口。
+**薄弱，有些地方甚至付之闕如。** 此處參考的頁面完全沒有報告學前階段的兒童成果研究；最接近的證據是一項排除兒童導向工具的教師意圖調查（[[preschool-teachers-ai-behavioral-intention-2026|Duan 等人，2026]]）。國中主要出現在一個*提案中*的設計與[[longitudinal-research|縱貫研究]]裡，而非已報告的成果（[[ai-lms-middle-school-longitudinal|Etchie 等人，2026]]）。技職階段最強的證據，是來自單一課程的 63 份 [[self-report-measures|自陳]] 回應，其作者表示需要複製驗證（[[ai-ive-pbl-vocational-design-creativity-2026|Jin 等人，2027]]）。研究所證據是橫斷性的，反向路徑模型的適配略優於發展性模型，因此從依賴到自主性降低的方向是推論而來，而非獲得確認（[[ai-mediated-research-agency-formation-2026|Han 等人，2026]]）。此處所參考的文獻，沒有報告**成人學習**或**特殊教育**作為階段的 AI 成果證據；它們在 [[adult-learning|成人學習]] 與 [[special-education|特殊教育]] 有各自的覆蓋，而學齡階段的發現並未被類推到填補這個缺口。
 
 國中階段的成果如今已存在：在 178 名印尼國中生之間，文化嵌合的診斷任務預測符號表現（β = 0.42）與投入（β = 0.37），而 AI 診斷側寫與專家判斷相符（ICC = 0.81）（[[culturally-embedded-ai-diagnostic-assessment-2026|Anggara 等人（2026）]]）。
 

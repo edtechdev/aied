@@ -1,9 +1,9 @@
 ---
 title: 學習者建模與適性教學
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-12T12:22:40-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 [[zhang-ml-student-progress-programming-2026|Zhang、Jeffries 與 Koprinska（2025）]] 的研究說明，忠實的表徵並不需要最複雜的模型家族：一個輕量、本質上可解釋的決策樹學生模型——以課程內容互動特徵建立，而非仰賴豐富的遙測資料——能預測大型線上[[cs-education|程式設計]]課程中的模組層級進度（85–91% 準確率），並區辨「未投入的高風險」、「未投入但成功」與「投入的高成就者」三種[[student-engagement|學生投入]]剖面，支持大規模的[[learning-analytics|學習分析]]早期預警。
 
 預測式學習者模型可以建立在選課結構上，而不必依賴軌跡資料：TRACE 把每個學期編碼為一個無序的課程組合，並同時預測課程組合與成績，在 5,326 名學生、十年的資料上把成績預測誤差降至 0.1339 MAE——比僅用成績的模型低 46.4%（[[trace-course-grade-prediction-2026|Savala（2026）]]）。
+
+特徵的選取本身就是一項建模決定，而不是前處理步驟。在 Open University 的課程互動紀錄（28,785 名學生、22 門課程）上，把一門課程的資源在最後階段從平均 286.91 項削減到 20 項，只有在由遺傳搜尋挑選時才有幫助。一個由五個選擇器組成的投票集成，在早期與最後階段至少比全資源基線低 2%，而遺傳選擇器則比該基線高出 5% 到 10%。遺傳路線在課程後期也達到約 70% 的四類別準確率，早期則約 50%（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu 與 Remolar（2026）]]）。兩種在同一批紀錄上執行的選擇方法，對哪些資源類型重要給出了不同的看法，因此學習者模型的特徵同時承載了選擇器的假設與課程的結構。
 
 學生模型也可以純粹由行為軌跡建立，並且仍能支持適性調整。[[an-goel-self-directed-modeling-2026|An、Hammock 與 Goel（2025）]] 從 315 名線上學習者在 VERA 中建構 822 個生態模型的點擊流，在沒有任何人口統計或情境資料的情況下，推導出三種投入剖面——觀察（Observation）、建構（Construction）與探索（Exploration），並顯示這些剖面能預測模型品質（探索產生最複雜也多樣的模型，觀察則以複製而非原創模型為主）。這類投入層級的刻畫，就是[[adaptive-learning|適性教學]]層可以消費、用來鎖定回饋的粗粒度學生模型。
 

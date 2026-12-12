@@ -2,9 +2,9 @@
 connected_resources: [openmaic, primer]
 title: 模擬
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-12T12:22:14-05:00"
 translation_of: "concepts/simulation"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 這套框架是以檢驗而非型錄的形式流通。三個問題決定任何功能：什麼會轉移到代理身上、教師能否修正失敗，以及誰能被要求為代理的話語背書。第三個問題沒有答案的功能，就不是候選項。套用到準備工作上，這項檢驗得出六項判定——診斷與後勤可委派，明列的目標部分可委派，而虛構契約、[[pedagogical-safety|心理安全]]與評量條款則被拒絕。在回饋環節，論文提出代理可能採取的三種立場：專家、角色與產婆式（Maieutic），並報告產婆式的失敗模式：一個被設計成從不回答、以教學為目的的代理，讓學生感到挫折。這是設計框架，不是成果研究。作者聲明並未為研究蒐集任何資料，所報告的部署是一項前導，經由教師自身的觀察來解讀。
 
 模擬病人是否達成它們原本被打造來達成的情意成果，是另一個問題。[[ismail-affective-domain-ai-healthcare-review-2026|一篇關於 AI 支持醫療教育中情意領域的回顧]]發現文獻量少，成果多為[[self-report-measures|自陳]]的信心，少有研究測量被觀察的溝通。
+
+一篇關於模擬式藥學教育的敘事性回顧，把生成式 AI 定位為既有模擬之上的放大層，而非一種新的模態（[[john-currie-pharmacy-simulation-ai-2027|John 與 Currie]]）。預測式、生成式與代理式工具在這一層之內承載不同的風險。這篇回顧的證據，恰在其架構最繁複之處最為單薄：從模擬轉移到職場表現，是設計的前提，而非已證成的成果。
 
 ## 常見誤解
 

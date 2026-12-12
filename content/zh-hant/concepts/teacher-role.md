@@ -1,9 +1,9 @@
 ---
 title: 教師角色
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:22:20-05:00"
 translation_of: "concepts/teacher-role"
-source_updated: "2026-12-08T02:36:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
@@ -51,6 +51,10 @@ ai_assist:
 
 - **撰寫一個機器人，不等於控制它教什麼。** 二十七位[[k-12|國中]]教師配置了一個「目的與規則」聊天機器人撰寫工具，卻只在生成行為中看到部分忠實度——對齊率從回應性的 88.9% 與人設的 81.5%，降到規則的 70.4% 與目的的 59.3%，而規則遵循程度還隨所選模型而異。這正是執行與評估之間的落差，使「教師即設計者」的角色成為意圖的排練，而非意圖的保證（[[teachers-configure-educational-chatbots-2026|Riahi 等人（2026）]]）。
 - **在課堂進行中控制，而不只在撰寫時控制。** 在一堂 75 分鐘的程式設計課中，講師即時調整[[pedagogical-agent|教學助理代理]]的支持層級——在沉默、提示式、技術性與自動之間切換——全班層級切換八次，並為 22 位個別學生調整，同時有 15 則警示標記出尋求答案與淺層完成（[[zhang-classaid-instructor-orchestration-2026|Zhang 等人（2026）]]）。教師的權威是透過設定代理可以提供哪一種協助來行使，而不是逐一核可每個答案。
+
+- **解讀一則警示。** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan]] 觀察了一位教師與八位高中幾何學生。一連串情緒警示促使教師在班上重新框定這道問題。另一次，教師則讓學生繼續下去。對講師而言，要決定的是學生的工作中是否有任何地方需要協助。該研究並未確立系統推斷情緒的準確程度。
+
+- **決定由誰解讀一個顯示介面。** 在[[breideband-community-builder-cobi-2026|Breideband 及其同僚的 CoBi 試點]]中，有些教師邀請學生質疑系統如何分類小組對話。另一些教師則用這個顯示介面來監控表現。一場教師工作坊可以用一則被錯誤分類的評論，來排練第一種討論。這些試點檢視的是課堂使用與可行性，並未測量協作是否改善。
 - **撰寫是 ITS 文獻大多略過的那一部分教育者角色。** 在 21 項課堂研究中，只有 2 項描述了要求教育者自行撰寫內容的領域無關系統，而 160 則「教育者視角」陳述中有 66 則關注學習分析與監控（[[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger 與 Kriglstein，2026]]）。當教材與評量以預製形式送達，共同設計者的立場早已由供應商決定。
 - **[[teacher-education|職前]]培育：** [[ai-tpack-preservice-math-teachers|以 TPACK 為本的訓練]]與[[educational-development|專業發展]]方案，在未來教師進入 AI 強化的教室之前就先做好準備。[[zhuang-zhang-chatgpt-math-teacher-education-2026|模擬學生角色扮演]]把這件事延伸為實作練習：一個自訂的 ChatGPT 機器人（Student GPT）扮演在數學上充滿[[misconceptions|迷思概念]]的國中生，讓職前教師在低風險情境中演練診斷與引導學生推理，為一項核心教學任務做好準備——讀懂並補救學生的思考。
 - **設計的單位是教學參數，而不是一行程式碼。** 四位職前小學教師在八週內建構 Gemini 代理，並把其中一些移到 Raspberry Pi 5 機器人上，調的是參數而不是程式碼：把回饋改寫成邀請再試一次、把提示反轉、把問題削減為一個、把回應縮短、把輪替放慢。他們修改的判準來自一位在職教師的提示範例，因此[[agency|能動性]]分布在一位導師與一組教材之間，而不是落在單一設計者身上（[[lee-kim-vibe-coding-agents-educational-robot-2026|Lee 與 Kim，2026]]）。

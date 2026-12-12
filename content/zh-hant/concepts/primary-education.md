@@ -1,9 +1,9 @@
 ---
 title: 小學教育
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T04:35:19-05:00"
+updated: "2026-12-12T12:21:52-05:00"
 translation_of: "concepts/primary-education"
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -38,7 +38,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-educati
 
 ## 證據基礎能支持什麼
 
-- **文獻廣泛但淺薄。** 一項回顧 2013 到 2025 年間 31 項小學[[language-learning|語言教育]]中 AI 研究的文獻，發現工作集中在口說、讀寫與詞彙，而文法、聽力理解與手語幾乎沒有被研究。多數是[[qualitative-research|質性]]或[[mixed-methods-research|混合方法]]研究，樣本量中等，且未標明年級帶。
+- [[ai-elementary-language-education-review-2026|Hamasha、Boulhrir 與 Tiernan]]回顧了 31 項小學[[language-learning|語言教育]]研究。口說、讀寫與詞彙獲得最多關注。少數研究處理文法、聽力理解或手語，而多數採用[[qualitative-research|質性]]或[[mixed-methods-research|混合方法]]，且未指明年級。一所為一年級選擇聽力活動的學校，應該尋找針對該項技能與該年齡層的證據。
 
 - **最強的小學語言試驗也很有限。** 一項涵蓋 119 份關於 AI 中介工具在小學英語中應用報告的[[meta-analysis-systematic-review|範疇回顧]]，只包含一項叢集[[rct|隨機試驗]]，對象是 217 名二年級[[multilingual-learning|英語學習者]]。它在被教導的詞彙上發現 .38 的效果量，對標準化詞彙與[[reading-education|閱讀理解]]則無顯著效果（[[li-zhou-ai-tools-primary-english-scoping-review-2026|Li 與 Zhou，2026]]）。
 
@@ -97,6 +97,8 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-educati
 教學遵循建構主義邏輯，但用的是代理而非紙張。代理出現在 25 項研究中的 15 項，軟體導向的裝置 8 項，不插電活動 3 項；Teachable Machine、Jibo、Cozmo 與 Alexa 讓兒童不必寫程式就能訓練模型。在 16 項指明架構的研究中，8 項使用建構主義或建構論，6 項使用 ARCS 模型。回顧者質疑「先教規則導向程式設計、再教資料驅動學習」這個常見順序，因為機器學習要求兒童策展範例，而不是撰寫規則。
 
 什麼算證據，比教了什麼更薄。調查出現在 25 項研究中的 19 項，往往只是關於準備度或意圖的單一題項，而只有 15 項回報任何學習成果。訪談（11 項）與成品[[rubrics|評分規準]]（8 項）才是概念理解顯現的地方。這就是上述經驗證[[self-assessment|自我評估]]量表所立足的基礎：一個測量知覺能力的健全工具，座落在一份很少檢驗展現能力的文獻裡。
+
+接受度與學習也需要不同的問題。在台灣，[[age-tiered-ai-literacy-guidebooks-2026|Wang、Chuang 與 Wu]]發現，9 至 12 歲的學生在使用約 30 分鐘後，對小學 AI 指南的評價高於較年長學生對另一個版本的評價。年齡、版本與教師引導會一起變動。學校可以用這些評價來選擇要試辦的活動，再檢核兒童能獨立完成什麼。
 
 一份小學科學研究的系統性圖譜，從另一個語料抵達同一個問題。在 2023 到 2026 年初 103 篇 Scopus 收錄的出版品中，[[barokah-ai-elementary-science-review-2026|Barokah、Hermita 與 Putra（2026）]]發現，成果往情意與調節領域擴展，知識論成果卻依然單薄。少數研究追問兒童是否能區分觀察與推論，或判斷 AI 生成主張的限度。他們的評量警告對這個年齡帶特別具體：小學高年級的實作任務產出的是局部解釋、圖畫與手勢，而一個把發展上具生產力的答案判為錯誤的評分者，會移除形成性價值。兩個文獻的研究者都集中在中國、美國與香港，而小學回顧還補充了一個性別落差，男生回報較高的自信與準備度（Dai 等人，2020，轉引自 Yim 與 Su）。
 

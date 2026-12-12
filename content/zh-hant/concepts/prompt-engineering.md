@@ -1,9 +1,9 @@
 ---
 title: 提示工程
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-09T04:51:19-05:00"
+updated: "2026-12-12T12:21:22-05:00"
 translation_of: "concepts/prompt-engineering"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,8 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 
 
 當任務是除錯時，下提示看起來不一樣。在與 ChatGPT 一起解程式設計問題的未來電腦科學教師之間，[[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov 與同事]]發現提示實作從直接貼上錯誤訊息，到指明失敗案例、預期行為與已經試過什麼，範圍很廣；而描述出除錯策略的學生，也回報了更強的表現型態。他們對「好的提示意味著什麼」的說明，比他們的實作更成熟，而這正是方法課程該瞄準的落差：有用的提示是關於這個 bug 的假設，而不是索求答案。
+
+氛圍編碼——以自然語言描述軟體，並在有限檢視下接受生成的程式碼——把開發者的工作從寫程式移到陳述意圖與判斷輸出（[[aribe-vibe-coding-computing-education-2026|Aribe]]）。一篇關於這種實作的敘事回顧主張，它所節省的技能，正是新手最欠缺的那一項：知道該指明什麼，以及如何驗證它。其評量提案是整個論證中證據最薄弱的部分。
 ## 與相關概念的連結
 
 提示工程與[[scaffolding|鷹架]]相連——設計良好的提示能為學生的思考提供鷹架，而不是繞過它。它與[[metacognition|後設認知]]及[[ai-literacy|AI 素養]]交會，因為有效的下提示既需要理解 AI 的能力，也需要理解自己的學習目標。[[cognitive-offloading|認知卸載]]研究直接把提示品質連結到 AI 使用是支持還是侵蝕學習。

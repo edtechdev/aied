@@ -1,9 +1,9 @@
 ---
 title: 學習分析
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-10T17:46:28-05:00"
+updated: "2026-12-12T12:23:39-05:00"
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **跨機構的聯邦式可解釋風險建模（2026）。** [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等人（2026）]]把風險建模從單一機構預測推進到跨機構：透過聯邦學習在模擬機構上訓練多任務（表現 + 輟學）模型，使原始學生資料不必離開各機構。在受控的異質性下（標籤偏斜、類別不平衡、時間漂移、結構性缺失），模型維持排序準確度（OULAD AUC 0.918）與結構穩定的特徵重要性排序，但機率校準會漂移——使排序表現與機率可靠性脫鉤。對預警系統而言，這是個告誡：以閾值為基礎的介入可能需要逐機構校準；也支持同時從區辨力、校準、穩健性與可解釋性四個面向評估分析。
 
 - **合成資料驗證是隱私保護分析的前提。** 對四個年度的讀書習慣世代（117-120 位學習者，為期十八週）的合成版本進行結構檢查，發現四個世代中有兩個的分割描述高度一致，而逐週變異則無一例外地低了 2.6 至 4.9 倍（變異係數 0.086-0.152，相對於真實世代的 0.399-0.539）；在二十五次驗證請求中，僅 36% 於合成試驗資料得到的發現能在真實資料上獲得確認（[[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake（2026）]]）。
+- **訊號只落在目錄中的一小部分，而由選擇器決定是哪一部分。** 在一門課程的最終階段保留 286.91 項平均資源中的 20 項，把四類成果的準確率從早期約 50% 提升到後期約 70%——但只有在由遺傳搜尋挑選時才如此。一個由五個選擇器組成的投票集成，在早期與最後階段至少比全資源基線低 2%。遺傳選擇器則比該基線高出 5% 到 10%，並比投票選擇器高出多達 8%（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu 與 Remolar（2026）]]）。核心的 `oucontent` 教材在兩種選擇中都居主導地位，然而投票選擇器約有一半的選擇來自這些教材，且只用到 20 種資源類型中的 10 種——因此哪些資源「重要」，是選擇方法的產出，而不是課程本身的屬性。
 - **投入分析：** [[student-engagement|投入測量]]與[[engagement-intensity-learner-modeling|強度建模]]量化學生如何與 AI 系統互動。
 - **完成率可能掩蓋投入的崩跌。** 在一項群體隨機分派的[[higher-ed|大學]]試驗中，課程整合式[[intelligent-tutoring|AI 家教]]並未改變作業繳交情況，平台參與卻大幅下滑——頁面瀏覽量下降 0.37 個標準差，活躍天數下降 0.51——因此真正有意義的分析訊號，是工具所排擠掉的活動，而不是維持平盤的完成率指標（[[liu-course-integrated-ai-tutoring-rct-2026|Liu 等人（2026）]]）。
 - **回饋分析：** [[teaching-feedback-classification-benchmark|回饋分類]]與[[ai-feedback-quality|品質評估]]分析學生所收到的回饋。

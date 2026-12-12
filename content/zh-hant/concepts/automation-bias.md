@@ -1,9 +1,9 @@
 ---
 title: 自動化偏誤
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-09T04:28:17-05:00"
+updated: "2026-12-12T12:24:23-05:00"
 translation_of: "concepts/automation-bias"
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -101,6 +101,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 另一種偏誤不在使用者身上，而在輸出之中。在厄瓜多的艾斯梅拉達斯，90 位教育與社群行動者描述影像工具改變了非裔厄瓜多參與者的膚色、髮質與面部特徵，其中一位稱之為「一種種族歧視，即使它是數位的」——這是沒有任何準確度指標會記錄下來的再現性傷害（[[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales 與 García Iturralde，2026]]）。
 
 一項牙醫教育實驗只操弄相同建議上的來源標籤，結果在 AI 與教師兩種歸屬下，順從率與修正率相當接近，但估計值太不精確，無法確立兩者等同（[[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic 等人（2026）]]）。
+
+[[automation-bias-human-ai-review-2025|Romeo 與 Conti（2025）]]主張，這個構念一直被當成一種錯誤，實際上卻是兩種。執行錯誤（commission error）是接受錯誤的建議；遺漏錯誤（omission error）則是在系統保持沉默時未能行動。在 35 項研究中，專業程度降低了執行錯誤，卻讓遺漏錯誤維持不變——在一項針對 27 位放射科醫師的研究中，假警報的接受率從 79.7% 降到 19.8%——而使用者察覺 AI 遺漏的難度，高於察覺假警報，這也是為什麼解釋能修補前者，卻觸及不到後者。
 
 ## 證據薄弱、混雜或方向相反之處
 
