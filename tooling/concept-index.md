@@ -260,9 +260,6 @@ Canonical reference for inline `[[slug]]` linking. Generated from
 - **`undergraduate-education`** — Undergraduate Education — phrases: bachelor; bachelors; undergraduate; undergraduate education; undergraduates
 - **`vocational-education`** — Vocational Education and Training — phrases: VET; TVET; technical and vocational education and training; vocational colleges
 
-### Bands and comparisons
-
-
 ## Assessment and measurement
 
 ### Assessment and feedback

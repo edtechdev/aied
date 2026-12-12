@@ -1,7 +1,7 @@
 ---
 title: "What Are the Main Takeaways From AI in Education Research, and What Should We Be Doing Differently?"
 created: "2026-12-11T20:33:00-05:00"
-updated: "2026-12-11T20:33:00-05:00"
+updated: "2026-12-11T21:48:23-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -27,7 +27,7 @@ Probably the most important takeaway from [[ai-education|AI in education researc
 
 It can also help you learn to do things you previously couldn't do.
 
-For example, suppose you gave nearly 1,000 high school students some math problems to practice. Some students could use their textbooks and notes, others could also use a general-purpose AI chatbot, and a third group had access to an AI tutor designed with the help of their teachers.
+For example, suppose you gave nearly 1,000 [[secondary-education|high school]] students some math problems to practice. Some students could use their textbooks and notes, others could also use a general-purpose AI [[conversational-ai|chatbot]], and a third group had access to an [[intelligent-tutoring|AI tutor]] designed with the help of their teachers.
 
 **Which group would you expect to perform best on a subsequent exam when none of the students could use AI?**
 
@@ -54,7 +54,7 @@ Probably depends quite a bit on what you and that other person are doing.
 If I had to boil down the implications of thousands of research articles to a few recommendations, they would be the following.
 
 - **Pay attention to what the person using AI is learning to do.** Successfully completing an educational activity and learning from that activity are two different things.
-- **Use AI to create additional opportunities to practice, get feedback, explore ideas, and apply what you're learning.** Be especially careful about using it to eliminate those opportunities.
+- **Use AI to create additional opportunities to practice, get [[feedback|feedback]], explore ideas, and apply what you're learning.** Be especially careful about using it to eliminate those opportunities.
 - **Don't assume you'll recognize when AI is wrong, or when you're becoming overly dependent on it.** We aren't particularly good at either of these things (see [[automation-bias|automation bias]] and [[metacognition|metacognition]]).
 - **Reconsider some of our existing educational practices.** AI is exposing problems with how we've traditionally taught, assessed, motivated, and supported students.
 - **Learn more about how people learn.** Understanding learning, motivation, human behavior, and effective teaching will probably serve you longer than knowing how to use any particular AI tool.
@@ -103,7 +103,7 @@ In one [[kreijkes-llm-note-taking-reading-comprehension-2026|study involving stu
 
 Students found using the chatbot easier, more enjoyable, and more helpful than taking notes.
 
-Three days later, students scored higher after taking notes than after using the chatbot alone on **all three measures of learning**, including reading comprehension.
+Three days later, students scored higher after taking notes than after using the chatbot alone on **all three measures of learning**, including [[reading-education|reading comprehension]].
 
 Unfortunately, how much you *feel* like you're learning isn't necessarily a good indication of how much you're actually learning.
 
@@ -189,7 +189,7 @@ You may learn something considerably more useful about how to prepare for your e
 
 Imagine a student who does the following.
 
-- Doesn't attend your lectures or watch your instructional videos.
+- Doesn't attend your lectures or watch your [[video-education|instructional videos]].
 - Doesn't read the assigned readings.
 - Uses AI to complete most of the homework assignments, papers, and discussion posts.
 - Memorizes enough information to pass any remaining quizzes or exams.
@@ -254,7 +254,7 @@ You might consider incorporating some of the following activities into the assig
 | Instead of relying entirely on… | You might also have students… |
 | --- | --- |
 | A bibliography | Explain why they included one source and rejected another. |
-| A literature review | Reconcile two apparently contradictory research findings. |
+| A [[meta-analysis-systematic-review|literature review]] | Reconcile two apparently contradictory research findings. |
 | A completed math problem | Diagnose an error in someone else's solution. |
 | A lab report | Explain an unexpected result and propose a follow-up experiment. |
 | A computer program | Modify the program in response to a new requirement. |
@@ -298,7 +298,7 @@ Several well-established psychological theories can help us think through these 
 | [[self-regulated-learning|Self-Regulated Learning]] | Have students learned how to plan, monitor their understanding, get help, and adjust their learning strategies? |
 | [[belonging|Social Belonging]] | Do students feel comfortable admitting that they're having difficulties? |
 
-These suggest considerably more possibilities for addressing AI misuse than simply adding another paragraph to your syllabus.
+These suggest considerably more possibilities for addressing [[ai-misuse-learning-harm|AI misuse]] than simply adding another paragraph to your syllabus.
 
 For example, if procrastination is contributing to AI misuse, you might have students complete the first five minutes of a major assignment during class or as part of an earlier online activity.
 
@@ -428,7 +428,7 @@ Ask what evidence is available, what the assignment instructions said, and wheth
 
 An [[should-we-use-ai-detectors|AI detector's score]] alone cannot establish that a student cheated.
 
-And if your child is becoming overly dependent on AI, try to find out why. Anxiety, difficulties with the material, lack of confidence, time pressures, and uncertainty about expectations may require different kinds of support.
+And if your child is becoming overly dependent on AI, try to find out why. [[anxiety-and-stress|Anxiety]], difficulties with the material, lack of confidence, time pressures, and uncertainty about expectations may require different kinds of support.
 
 **See also**
 
@@ -460,7 +460,7 @@ You may have just successfully automated most of the learning activity.
 
 ### "But we're reducing cognitive load."
 
-Reducing cognitive load can certainly be helpful, particularly for students who are unfamiliar with a subject.
+Reducing [[cognitive-load-theory|cognitive load]] can certainly be helpful, particularly for students who are unfamiliar with a subject.
 
 However, the instructional implications depend quite a bit on *which* cognitive activities you're eliminating.
 
@@ -513,7 +513,7 @@ AI can provide some very useful assistance with transcription, translation, alte
 
 Be careful about assuming that an accommodation interferes with learning simply because it makes something easier.
 
-For example, if a student uses text-to-speech to access a biology textbook, and your objective is understanding cellular respiration, what educational purpose would be served by making it more difficult for that student to access the text?
+For example, if a student uses [[speech-and-voice-technologies|text-to-speech]] to access a [[biology-education|biology]] textbook, and your objective is understanding cellular respiration, what educational purpose would be served by making it more difficult for that student to access the text?
 
 The answer might be different in an activity specifically designed to assess independent reading fluency.
 
@@ -569,7 +569,7 @@ Others may need to become a little less comfortable with some of the ways they'r
 
 In a [[ai-literacy-assessment-misalignment|study involving 288 teachers]], researchers compared teachers' self-reported AI literacy with their performance on an assessment of AI literacy.
 
-Among the participants, 43 consistently rated themselves relatively highly while performing less well on the assessment. Another 59 showed the opposite pattern. Overall, the relationships between perceived and demonstrated competence were weak. This study was available as a preprint and involved K–12 teachers, so I'd be cautious about generalizing the precise numbers to college faculty.
+Among the participants, 43 consistently rated themselves relatively highly while performing less well on the assessment. Another 59 showed the opposite pattern. Overall, the relationships between perceived and demonstrated competence were weak. This study was available as a preprint and involved K–12 teachers, so I'd be cautious about generalizing the precise numbers to [[higher-ed|college]] faculty.
 
 Increasing confidence in using AI and increasing competence in using AI are different professional development objectives.
 
@@ -625,7 +625,7 @@ Suppose every AI tool you demonstrated in your workshops last year disappeared t
 
 How much of what participants learned would still be useful to them?
 
-Knowledge of assessment design, student motivation, feedback, learning science, accessibility, verification, and ethical decision-making would probably survive quite a few changes in technology.
+Knowledge of [[assessment|assessment design]], [[motivation|student motivation]], feedback, [[learning-theories|learning science]], [[accessibility|accessibility]], verification, and [[ethics|ethical decision-making]] would probably survive quite a few changes in technology.
 
 I'd make those recurring themes throughout an AI professional development program.
 
@@ -717,14 +717,14 @@ A genuinely useful [[adaptive-learning|adaptive system]] should help identify th
 
 ### What should you be measuring?
 
-In addition to usability, engagement, completion, and satisfaction, consider measuring the following.
+In addition to [[usability-research|usability]], engagement, completion, and satisfaction, consider measuring the following.
 
 - Performance on independently developed assessments.
 - Retention several weeks or months later.
 - [[transfer-of-learning|Transfer to unfamiliar problems and situations]].
 - Changes in the amount of assistance students require.
 - Students' ability to recognize their own mistakes.
-- Differences in outcomes among students with different levels of prior knowledge, language proficiency, and accessibility needs.
+- Differences in outcomes among students with different levels of prior knowledge, language proficiency, and [[accessibility|accessibility]] needs.
 - Additional work the system creates for instructors.
 - What happens when the system provides incorrect or inappropriate guidance.
 
@@ -789,7 +789,7 @@ For example, imagine that a student does each of the following.
 - Uses AI to rewrite several paragraphs.
 - Uses AI to explain why their computer program isn't working.
 - Uses AI to generate practice questions from their notes.
-- Uses an accessibility tool that incorporates generative AI.
+- Uses an accessibility tool that incorporates [[generative-ai|generative AI]].
 
 Ask participants to indicate whether each activity is permitted, prohibited, requires disclosure, or depends on the particular assignment.
 
@@ -803,7 +803,7 @@ AI tools can potentially assist with grading, advising, identifying struggling s
 
 They can also systematically disadvantage particular groups of students.
 
-For example, in a [[ai-scoring-language-bias-physics|study of 116 written explanations of physics concepts]], researchers evaluated 11 different automated scoring approaches. All tended to underestimate conceptual understanding in explanations of lower linguistic quality.
+For example, in a [[ai-scoring-language-bias-physics|study of 116 written explanations of physics concepts]], researchers evaluated 11 different [[automated-assessment|automated scoring]] approaches. All tended to underestimate conceptual understanding in explanations of lower linguistic quality.
 
 Interestingly, similar problems have been identified with human graders as well.
 
@@ -874,13 +874,13 @@ Consider the following distinctions.
 | If you're interested in… | Be careful about relying exclusively on… | Consider also measuring… |
 | --- | --- | --- |
 | Learning | Quality of AI-assisted work | Independent performance and delayed retention |
-| Critical thinking | A self-report critical thinking scale | Evaluation of unfamiliar claims and evidence |
+| [[critical-thinking|Critical thinking]] | A self-report critical thinking scale | Evaluation of unfamiliar claims and evidence |
 | AI literacy | Confidence using AI | Detection and correction of plausible AI errors |
 | Metacognition | Perceived improvement | Accuracy of predictions about one's own performance |
 | Engagement | Clicks, messages, and time on task | Explanations, revisions, questions, and reasoning |
 | Feedback effectiveness | Quality of feedback generated | How learners use feedback and perform subsequently |
-| Creativity | Quality of a generated product | Independent idea generation and diversity of subsequent solutions |
-| Faculty development | Attendance and satisfaction | Changes in teaching practices and student experiences |
+| [[creativity]] | Quality of a generated product | Independent idea generation and diversity of subsequent solutions |
+| Faculty development | Attendance and satisfaction | Changes in [[pedagogy|teaching practices]] and [[student-experience|student experiences]] |
 | Equity | Average performance | Differences in benefits, errors, and access across groups |
 
 See [[self-report-measures|Self-Report Measures]] and [[assessment-validity|Assessment Validity]].
@@ -930,7 +930,7 @@ Several other perspectives suggest different research questions.
 | [[distributed-cognition|Distributed Cognition]] | What capabilities emerge from the combined activity of people, AI systems, and other resources? |
 | [[embodied-learning|Embodied Learning]] | What happens when physical manipulation, perception, experimentation, and action are replaced by language-based explanations? |
 | [[situated-learning|Situated Learning]] | Can learners apply what they learned through AI-supported activities in the situations in which the knowledge is actually needed? |
-| [[self-determination-theory|Self-Determination Theory]] | Under what conditions does AI support or undermine autonomy, competence, and relationships? |
+| [[self-determination-theory|Self-Determination Theory]] | Under what conditions does AI support or undermine [[self-determination-theory|autonomy, competence, and relationships]]? |
 | [[activity-theory-aied|Activity Theory]] | How does introducing AI change the goals, roles, rules, and division of labor within an educational activity? |
 
 For example, imagine trying to teach someone to ride a bicycle entirely through a conversation with an extremely knowledgeable AI tutor.

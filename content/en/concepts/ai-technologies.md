@@ -1,7 +1,7 @@
 ---
 title: Technologies
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-11T21:48:23-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
@@ -32,9 +32,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Large language models (LLMs).** The computational backbone of most modern [[ai-education|AIED]] — [[llm|LLMs]] generate human-like text for tutoring, assessment, and content generation, and are the most-referenced technology in the field. [[llm-training-and-fine-tuning|Training and fine-tuning]] adapts general LLMs for educational use.
 - **Generative AI.** The broader category of systems that produce text, code, images, and other content — [[generative-ai|generative AI]] (driven chiefly by LLMs) is the technology behind the current wave of [[ai-education|AIED]] research. See also [[multimodal|multimodal models]] (text, image, audio) and [[simulation|simulation]].
 - **Robots and [[embodied-learning|embodied]] systems.** [[educational-robotics|Robots in education]] add an embodied and often [[community-of-inquiry|social presence]] — programmable kits for [[computational-thinking|computational thinking]] and humanoid/social robots for tutoring, [[storytelling-in-education|storytelling]], and role-play. Robotics is a distinct technical strand that overlaps [[agentic-ai|agentic AI]] and [[human-in-the-loop-ai|human-in-the-loop]] design.
+- **Simulated environments and remote labs.** [[simulation|Simulations]] and [[virtual-and-augmented-reality|immersive environments]] supply practice that is otherwise expensive, unsafe or unavailable; [[virtual-labs|virtual and remote labs]] are the laboratory case, where the software has to reproduce both the apparatus and the reasoning the apparatus is meant to teach.
 - **Knowledge-based systems.** [[knowledge-graph|Knowledge graphs]] and [[educational-nlp|educational NLP]] represent and process domain knowledge, increasingly combined with LLMs for grounded, explainable tutoring.
 
-A function-based taxonomy travels further into teacher professional development than a list of model architectures. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf and Massey (2025)]] organized a one-day workshop for nine high school teachers around six families of AI application — classification, recognition, memory, decision-making, optimization and prediction — each paired with an application the teachers already used, from spam filtering to credit scoring. Teachers arrived split on whether AI was a threat, with 40% saying so and 40% undecided, and every participant reported learning something new. The organizing unit is what the system does, which a teacher can recognize in a classroom tool without knowing how it was trained.
+A function-based taxonomy travels further into teacher [[educational-development|professional development]] than a list of model architectures. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf and Massey (2025)]] organized a one-day workshop for nine high school teachers around six families of AI application — classification, recognition, memory, decision-making, optimization and prediction — each paired with an application the teachers already used, from spam filtering to credit scoring. Teachers arrived split on whether AI was a threat, with 40% saying so and 40% undecided, and every participant reported learning something new. The organizing unit is what the system does, which a teacher can recognize in a classroom tool without knowing how it was trained.
 
 ## Techniques and methods
 

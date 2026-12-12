@@ -2773,8 +2773,6 @@ sections:
     - undergraduate-education
     - graduate-education
     - rural-education
-  - label: Bands and comparisons
-    items: []
 
 - heading: Assessment and measurement
   blurb: How AI both assesses learners and reshapes how we evaluate AI systems and their impact.
