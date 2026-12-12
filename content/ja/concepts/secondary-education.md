@@ -1,14 +1,14 @@
 ---
 title: "中等教育"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-12T16:20:38-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 導入は意図に従い、不安はその後で作用する。[[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]]は、[[anxiety-and-stress|AI不安]]が意図とは無関係(β = 0.056, p = 0.123)でありながら、3つの行動すべてに負の効果を持ち、とりわけ出力の活用で強い(β = −0.247)ことを見いだした。このモデルでは有用性が主導し、大人の期待が能力を上回っていた。測定も予備研究の水準にとどまる。[[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]]は、93人の生徒に対する19項目の態度尺度から3因子を保持したが、確認的モデルはなかった。
 
-だからこそ評価の問いは、完成した成果物がなお何を証明するのか、になる。[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]]は、知覚された学習が、出力を読む・修正する・書き加えるというエンゲージメント指標とほとんど無関係であること(統合相関0.052)を見いだし、[[cho-chatgpt-high-school-gpa-2025|Cho (2025)]]は、ライティングで0.31、数学で0.18というGPAとの関連を整理したが、その大半は利用者と非利用者の比較だった。プロンプト、生成された下書き、そして修正を収集し、紙面ではなく過程を評価せよ。
+だからこそ評価の問いは、完成した成果物がなお何を証明するのか、になる。[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]]は、知覚された学習が、出力を読む・修正する・書き加えるというエンゲージメント指標とほとんど無関係であること(統合相関0.052)を見いだし、[[cho-chatgpt-high-school-gpa-2025|Cho (2025)]]は、ライティングで0.31、数学で0.18というGPAとの関連を整理したが、その大半は利用者と非利用者の比較だった。プロンプト、生成された下書き、そして修正を収集し、完成品ではなく過程を評価せよ。
 
 ## 中学校と青年期前期
 
@@ -93,6 +93,8 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - **2時間のワークショップは、自己申告では捉えられない行動を変える。** フランスの8–9学年の生徒116人では、参加した者が不十分に特定されたプロンプトをそのまま受け入れることが少なく(51.5% 対 66.7%)、不十分な答えの後に追加の問いを投げかけた割合は27.9%に対して59.2%だった。彼らのAIリテラシーの自己申告は、どちらも予測しなかった([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]])。
 
 - **利用目的は頻度以上の重みを持つ。** 中国の4地域にいる15歳12,191人では、頻度を固定しても学習志向の利用への移行はPISAで5.8点に相当し、要約や下書き作成への移行は6.6点の損失になった([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]])。
+
+- **10代向けの指示は、単一のテストが示す以上に出力を変える。** 架空の13〜17歳との648件の模擬会話における9つのモデルAPIは、27.5%の重大な失敗率を招いた。利用者を13〜17歳と特定し、実世界での支援を優先する指示は、それを半分以下に減らし、31.1%から11.5%に下げた([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]])。
 
 - **青年期前期の動機づけの向上には、関係性の代償が伴う。** ドイツの7–8学年の生徒2,464人では、コンピテンシー基盤の学習に組み込まれたChatGPTが、自律性と有能感の充足の大きさと結びつく一方、関係性は弱かった([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]])。
 

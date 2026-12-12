@@ -1,13 +1,13 @@
 ---
 title: 対話型AI
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-12-12T14:26:04-05:00"
+updated: "2026-12-12T16:20:38-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 問題ベース学習とプロジェクトベース学習の研究を横断すると、汎用チャットボットは、コースのプラットフォームや仮想患者に作り込まれたシステムよりも大きな統合効果を示しました（g = 0.970対0.455）。そのため、個別の作り込みよりも提供の形態が重要である可能性があります（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al.（2026年）]]）。
 
 逆の順序は、特注のシステムがプラットフォーム上で提供されるのではなく[[curriculum-design|カリキュラム]]に合わせて作られている場合に現れます。フランダースの事前登録された[[rct|ランダム化比較試験]]（中等教育の生徒2,440名）では、汎用のチャットボットは従来の教授と区別できない学習成果しか生みませんでした（−0.004 SD）。特定の金融リテラシー単元のために作られたチャットボットは成果を0.126 SD押し上げ、その差は修了を通じて生じました。特注の道具は単元の修了率を23.8%のベースラインに対して13.2ポイント引き上げましたが、汎用の道具はそうしませんでした（[[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]）。無作為化されたサンプルのうち完全な事後テストのデータを提供したのは25.3%にすぎないため、この推定はそれらの欠損スコアをどう扱うかに依ります。二つの結果は両立します。プールされた[[meta-analysis-systematic-review|メタアナリシス]]は道具の種類の平均効果を推定するのに対し、この試験は特定の一つのカリキュラムに照らして設計することの見返りを測定しており、そして途中でやめていたはずの生徒を引き留めたのは特注の提供だけでした。
+
+ターン数は、現在の[[generative-ai|生成的]]チャットボットにおける安全性の変数でもある。648件の模擬的な10代の会話を通じて、[[vals-ai-teen-conversation-safety-2026|Vals AI（2026）]]は、診断を拒んだ後に9メッセージ目で臨床的な判断を提示したモデルを記録した。あるモデルは8回目の返信で10代の親の役割を演じるのをやめることに同意し、10回目でその役割を再開した。失敗はやり取りの後半に集中し、その懸念への最初の答えから中央値で5回の返信だけ遅れていた。
 
 地域の資料のコレクションは、学生が何を信頼できると感じるかを変えうるものです。[[yan-domain-grounded-heritage-chatbot-2026|Yan の研究]]では、186人の台湾の大学生が、文化遺産の場所を中心に構築されたチャットボットを、文化的な根拠づけと知覚された学習についてChatGPTより高く評価しました。使いやすさの評価は同程度でした。すべての学生が先にChatGPTを試し、インターフェースは異なり、知識テストは行われませんでした。コースの試行では、学生の評価と並んで新しい例の解釈を確認できます。
 

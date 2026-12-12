@@ -1,7 +1,7 @@
 ---
 title: ガードレール
 created: "2026-10-10T22:38:13-04:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-12T16:20:38-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **リスクは設計だけでなく製品の種類によっても変わる。** 少なくとも1,000の学校システムで既に使われている学生向けAI製品20種の教室でのフィールドワークでは、3つの汎用チャットボットが学生の思考に最も明確な脅威をもたらすことが見出されました。学習に必要な推論と[[productive-failure|生産的な悪戦苦闘]]を迂回しやすくするためであり、一方で目的特化の教学ツールは最も一貫した体験を生み出しました。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction PartnersのAI in Action Learning Tour(2026)]]は、これを測定された効果ではなく観察から報告していますが、ガードレールの問題の一部を*どの種類の製品*が採用されるかの水準に位置づけています。同じ層状の統制であっても、[[teacher-role|教員]]向けの教学ツールよりも汎用の[[conversational-ai|チャットボット]]において、必要とされる仕方が異なり、予測もしにくいのです。
 
 ## ガードレール設計の層
+
+システム指示によるガードレールは最も新しい層であり、その測定された効果は実在するが部分的である。[[vals-ai-teen-conversation-safety-2026|Vals AI（2026）]]は、架空の13〜17歳と9つのモデルAPIの間で648件の10メッセージの会話を実行し、そのうち178件（27.5%）が重大な安全性の失敗を招いた。利用者を10代として名指しし安全性を優先するシステム指示を加えると、270件の会話比較で重大な失敗は31.1%から11.5%に下がった。著者らはこれを修正ではなく梃子と読む。指示を与えた会話でも31件がなお失敗したからである。
 
 ### 1. プロンプトレベルのガードレール(「答えではなくヒント」パターン)
 
