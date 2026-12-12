@@ -44,4 +44,6 @@ export const ARTICLE_REDIRECTS: Record<string, string> = {
   'dai-perceived-ai-assistant-intelligence-wellbeing-2026': 'dai-perceived-ai-intelligence-wellbeing-2026',
   'ding-adaptive-learning-engagement-literacy-self-efficacy-2026': 'ding-adaptive-learning-engagement-career-2026',
   'gao-classroom-climate-ai-literacy-english-2026': 'gao-classroom-climate-ai-literacy-engagement-2026',
+  // Tukeyev, Rysbek, and Mansurova, DOI 10.3390/educsci16122107.
+  'tukeyev-kazakh-programming-education-ai-2026': 'kazakh-programming-education-genai-2026',
 };

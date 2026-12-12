@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-11T17:25:00-05:00"
+updated: "2026-12-12T04:12:46-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -21,6 +21,8 @@ ai_assist:
 ---
 
 > **Cognitive load theory** — an account of instruction built on one constraint: working memory holds only a few novel elements at a time, while long-term memory holds schemas that let an expert treat many elements as one. Instruction that overloads working memory prevents the schema construction it is trying to cause. The theory matters in AI education because it separates two things a tool can do at once: remove work that was in the way, and remove the work that was the point.
+
+> **A caution about the evidence base.** Cognitive load theory has been criticized on conceptual and methodological grounds. Its three load types cannot be told apart before instruction, which lets any result be explained after the fact, and its additivity and measurement assumptions are unsupported. Most studies measure load with a single self-rating. The laboratory tasks behind the theory are brief, and several of their findings shrink or reverse in classrooms ([Holton, 2009](https://edtechdev.wordpress.com/2009/11/16/cognitive-load-theory-failure/)).
 
 ## Questions to Consider
 
@@ -64,13 +66,13 @@ The pattern inside that study is the theoretically interesting one. Intrinsic lo
 
 ## When help becomes the load
 
-[[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf and colleagues (2026)]] ran four eight-week experiments with Year 3 computer science students in Saudi Arabia (88, 158, 172 and 165 students), measuring load weekly and testing performance after the support was withdrawn. The second experiment produced the crossover the theory predicts: detailed guidance cut extraneous load and raised unsupported scores for lower-expertise learners, but raised extraneous load and lowered scores for higher-expertise learners.
+[[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf and colleagues (2026)]] ran four eight-week experiments with Year 3 [[cs-education|computer science]] students in Saudi Arabia (88, 158, 172 and 165 students), measuring load weekly and testing performance after the support was withdrawn. The second experiment produced the crossover the theory predicts: detailed guidance cut extraneous load and raised unsupported scores for lower-expertise learners, but raised extraneous load and lowered scores for higher-expertise learners.
 
 The other experiments bound the effect. Harder tasks raised intrinsic load and hurt novices roughly twice as much, without by itself reversing the value of support. Personalized account access helped weaker learners and did not harm stronger ones. Diminishing benefit as expertise grows is not the same as reversal, and only the guidance condition reached the second case.
 
 [[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn and colleagues (2026)]] tested the delivery question directly. Eighty-six undergraduates in nine recitation groups worked a Gauss's law problem with a chatbot-delivered intelligent worked example, a matched static worked example, or a lecture script. All three improved and the conditions did not separate. Four weeks later, in a reduced and selectively self-selected sample, the static example outperformed the script and the two worked-example conditions still did not differ. In free-choice homework, 62–71% of students used only the static example and at most 8% used only the chatbot.
 
-A quasi-experiment with 86 senior high school students in Ghana fits the same pattern: a generative scaffold built to prompt and question rather than solve raised geometry proof scores against a control, and the gain held after adjusting for baseline ([[genai-cognitive-scaffold-geometric-reasoning-2026|Boateng et al., 2026]]). Visualization alone did not build proof skill, so the scaffold supplied guidance rather than display.
+A quasi-experiment with 86 senior [[secondary-education|high school]] students in Ghana fits the same pattern: a generative scaffold built to prompt and question rather than solve raised geometry proof scores against a control, and the gain held after adjusting for baseline ([[genai-cognitive-scaffold-geometric-reasoning-2026|Boateng et al., 2026]]). [[visualization|Visualization]] alone did not build proof skill, so the scaffold supplied guidance rather than display.
 
 Designing for load, in other words, does not require the newest delivery mechanism. The static worked example already implements the theory's prescription, and the conversational version did not add measurable learning.
 

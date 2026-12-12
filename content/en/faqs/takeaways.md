@@ -1,7 +1,7 @@
 ---
 title: "What Are the Main Takeaways From AI in Education Research, and What Should We Be Doing Differently?"
 created: "2026-12-11T20:33:00-05:00"
-updated: "2026-12-11T21:48:23-05:00"
+updated: "2026-12-12T04:07:28-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -163,7 +163,7 @@ Check important information against your textbook, course materials, original so
 
 Something that is encouraged in one course may be considered cheating in another. Even within the same course, the appropriate use of AI may vary from assignment to assignment.
 
-And if you're using AI because you're overwhelmed, confused, behind on your work, or worried about failing, consider letting your instructor know you're having difficulties. You may have considerably more options for getting help than you realize.
+And if you're using AI because you're overwhelmed, confused, behind on your work, or worried about failing, consider letting your instructor know you're having difficulties. You may have considerably more options for [[help-seeking|getting help]] than you realize.
 
 ### Something to try this week
 
@@ -603,7 +603,7 @@ People may be more inclined to reconsider a belief when they've first had an opp
 
 See [[refutation-text|Refutation Text]] and [[misconceptions|Misconceptions]].
 
-**4. Develop discipline-specific learning communities.**
+**4. Develop [[discipline-specific-aied|discipline-specific]] learning communities.**
 
 An English instructor, a welding instructor, a nursing instructor, and a calculus instructor may have considerably different concerns about AI.
 
@@ -1000,7 +1000,7 @@ AI gives us some interesting new ways to apply, investigate, and occasionally re
 
 Imagine that you could acquire all the products of someone else's education.
 
-You could have all their completed assignments, their notes, their research papers, their computer programs, their lab reports, their correct answers to exam questions, etc.
+You could have all their completed assignments, their notes, their research papers, their computer programs, their [[technical-and-professional-writing|lab reports]], their correct answers to exam questions, etc.
 
 Would you then have their education?
 

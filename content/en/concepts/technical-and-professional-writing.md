@@ -1,7 +1,7 @@
 ---
 title: "Technical and Professional Writing"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-11T18:44:48-05:00"
+updated: "2026-12-12T04:07:28-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Technical and professional writing** — the writing a practitioner does at work: laboratory reports, memos, proposals, instructions, and specifications, judged on accuracy about a system and usability by a named audience. [[generative-ai|Generative AI]] covers the part of that work that needs no external object, such as connective prose, structure, and register, and none of the part that requires verifying a measured value or reading an instrument.
+> **Technical and professional writing** — the writing a practitioner does at work: laboratory reports, memos, proposals, instructions, and specifications, judged on accuracy about a system and [[usability-research|usability]] by a named audience. [[generative-ai|Generative AI]] covers the part of that work that needs no external object, such as connective prose, structure, and register, and none of the part that requires verifying a measured value or reading an instrument.
 
 ## Questions to Consider
 
@@ -49,7 +49,7 @@ The engineering and professional-communication evidence is here; the general cas
 
 **Adoption outran trust.** [[adoption-genai-engineering-education-2025|Ovi, Fierro and Smith (2025)]] surveyed the whole student body at the Colorado School of Mines twice, 601 students in May 2023 and 862 in September 2024. Never-use fell from 30.8% to 17.9%, and 45.1% were weekly or daily users by the second wave. The dominant uses were interpretive rather than generative: explaining a topic at 62.3%, replacing a search at 55.7%, debugging at 48.4%, against drafting code at 26.5% and producing a first draft at 20%. Support for integrating AI into the curriculum reached 91.9% while 73% named misinformation as a concern.
 
-**A lecture changed how students used the tool, not whether they used it.** [[student-adoption-genai-technical-communication-2025|Lai and Karrobi (2025)]] followed 88 students in a lab-based measurements course at Boston University, with a mirrored pre- and post-course survey around one lecture and workshop on prompting. A fifth had never tried the tool beforehand. By the end, nearly 40% reported no writing use at all while frequent use also rose, so the distribution polarized. The uses that survived were surface ones — editing, 28 mentions, and brainstorming, 27 — while search-engine use collapsed from 15 to 3.
+**A lecture changed how students used the tool, not whether they used it.** [[student-adoption-genai-technical-communication-2025|Lai and Karrobi (2025)]] followed 88 students in a lab-based measurements course at Boston University, with a mirrored pre- and post-course survey around one lecture and workshop on [[prompt-engineering|prompting]]. A fifth had never tried the tool beforehand. By the end, nearly 40% reported no writing use at all while frequent use also rose, so the distribution polarized. The uses that survived were surface ones — editing, 28 mentions, and brainstorming, 27 — while search-engine use collapsed from 15 to 3.
 
 **The assignment, not the policy, decided what could be delegated.** [[ai-resilient-communication-udl-2026|Cavanaugh (2026)]] built a technical and professional communication course around three steps: a human draft before any AI exposure, an unedited AI draft of the same task, then a structured comparison. For an external press release, 20% preferred the AI version, 48% their own and 32% a hybrid. For an internal memo to the student's own team, nobody preferred the AI version, 68% preferred their own and 32% the hybrid. The same tool, the same course, and a different verdict once the audience became relational.
 
@@ -57,13 +57,13 @@ The engineering and professional-communication evidence is here; the general cas
 
 **Training the dialogue, not the monologue, is where the measurable gain sits.** [[dialogic-science-communication-llm-2026|Yacobson, Baram-Tsabari and Amir (2026)]] built a science-communication course around a model that plays an interlocutor, with 37 participants practicing question-and-answer exchanges. Expert-rated performance rose from 0.20 to 0.30 on a three-point scale; interpersonal rapport rose from 0.18 to 0.33, perspective-taking and listening from 0.09 to 0.25, and content from 0.42 to 0.49. Integrity and humility did not move, from 0.11 to 0.13. That is the pattern a cooperative partner predicts: the dimensions a willing interlocutor can reward improve, and the one that requires being challenged does not.
 
-**Adapting a document for a named reader is the thing the model does well, and simplification is the price.** [[chatgpt-software-documentation-audience-2025|Bala, Sahling, Haase and Mendling (2025)]] rewrote three open-source documentation sets with ChatGPT-4, once for managers and once for developers, then had 25 practitioners rate all three versions. Manager-adapted text was rated far better for managers — 4.75 against 2.75 for the Amazon original on a five-point item — and clearly worse for technical readers, which is what the prompt asked for. The developer-adapted versions were rated at or above the original for technical readers on two of three documents, so the paper's own claim that developer adaptation partly failed is not what its table shows. The readability indices do not distinguish the two adaptations at all, and the survey's questions about factual errors were never reported.
+**Adapting a document for a named reader is the thing the model does well, and simplification is the price.** [[chatgpt-software-documentation-audience-2025|Bala, Sahling, Haase and Mendling (2025)]] rewrote three [[open-source|open-source]] documentation sets with ChatGPT-4, once for managers and once for developers, then had 25 practitioners rate all three versions. Manager-adapted text was rated far better for managers — 4.75 against 2.75 for the Amazon original on a five-point item — and clearly worse for technical readers, which is what the prompt asked for. The developer-adapted versions were rated at or above the original for technical readers on two of three documents, so the paper's own claim that developer adaptation partly failed is not what its table shows. The readability indices do not distinguish the two adaptations at all, and the survey's questions about factual errors were never reported.
 
 ## Why the genre decides what the tool can carry
 
 Read together, these studies locate the model's competence precisely. It holds the conventions of a genre and the connective tissue between claims. It does not hold the object the document is about. That is why a thermodynamics report gets cleaner in the sections that describe method and worse in the section that cites sources, and why the effect appears in the prose a rubric weights most.
 
-The rubric is the mechanism. Technical report rubrics reward organization, clarity, completeness and format — the four things a model supplies most cheaply. They reward accuracy and evidential support, which the model cannot supply and which are harder to score at scale. When instructors grade the visible layer, better visible prose reads as better work, and the grade stops evidencing the engineering behind it. Manteufel's reference score of 2.65 is what happens when a rubric does reach the layer the model cannot touch.
+The rubric is the mechanism. Technical report [[rubrics]] reward organization, clarity, completeness and format — the four things a model supplies most cheaply. They reward accuracy and evidential support, which the model cannot supply and which are harder to score at scale. When instructors grade the visible layer, better visible prose reads as better work, and the grade stops evidencing the engineering behind it. Manteufel's reference score of 2.65 is what happens when a rubric does reach the layer the model cannot touch.
 
 Cavanaugh's result adds the second half: delegability is a property of the success criterion, not of the tool. A press release is judged against conventions a model has seen thousands of times, so an AI draft is competitive. A memo to your own team is judged on a relationship and a situated judgment, so the same draft is not. The instructional move that follows is to write criteria that are relational or evidential, not merely formal, and then to test whether students can tell which of their criteria survived delegation.
 
@@ -88,4 +88,4 @@ No study here blind-scored report quality, and none followed students into profe
 
 **"Banning the tool restores the old evidence."** Students arrive having used it elsewhere. The workable move is designing criteria the tool cannot satisfy and testing for them.
 
-**"Detection will settle it."** None of these studies found a reliable signal beyond vocabulary, and one of them found even that signal needs a baseline of the student's own speech.
+**"[[ai-detection|Detection]] will settle it."** None of these studies found a reliable signal beyond vocabulary, and one of them found even that signal needs a baseline of the student's own speech.
