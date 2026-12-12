@@ -1,7 +1,7 @@
 ---
 title: "¿Cuáles son las principales conclusiones de la investigación sobre IA en educación y qué deberíamos hacer de otra manera?"
 created: "2026-12-11T20:33:00-05:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-12T08:44:00-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -12,7 +12,7 @@ assessment: [assessment-validity, academic-integrity, self-report-measures]
 methods: [ai-ed-evaluation]
 ethics: [trust-calibration, privacy]
 audience: [learners, instructors, parents and families, instructional designers, faculty developers, educational technology developers, administrators, policymakers, researchers]
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-12T08:44:00-05:00"
 translation_of: faqs/takeaways
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -634,7 +634,7 @@ Suponga que mañana desaparecieran todas las herramientas de IA que mostró en s
 
 ¿Cuánto de lo que aprendieron los participantes seguiría siendo útil para ellos?
 
-El conocimiento sobre [[assessment|diseño de evaluación]], [[motivation|motivación del estudiantado]], retroalimentación, [[learning-theories|ciencia del aprendizaje]], [[accessibility|accesibilidad]], verificación y [[ethics|toma de decisiones éticas]] probablemente sobreviviría a bastantes cambios tecnológicos.
+El conocimiento sobre [[assessment|diseño de evaluación]], [[motivation|motivación del estudiantado]], [[feedback|retroalimentación]], [[learning-theories|ciencia del aprendizaje]], [[accessibility|accesibilidad]], [[verify-ai-output|verificación]] y [[ethics|toma de decisiones éticas]] probablemente sobreviviría a bastantes cambios tecnológicos.
 
 Yo convertiría esos temas en ejes recurrentes de todo un programa de desarrollo profesional sobre IA.
 
@@ -887,7 +887,7 @@ Considere las siguientes distinciones.
 | La alfabetización en IA | La confianza al usar IA | La detección y corrección de errores plausibles de la IA |
 | La metacognición | La mejora percibida | La exactitud de las predicciones sobre el propio desempeño |
 | La implicación | Clics, mensajes y tiempo en la tarea | Explicaciones, revisiones, preguntas y razonamiento |
-| La eficacia de la retroalimentación | La calidad de la retroalimentación generada | Cómo usa el estudiantado la retroalimentación y cómo se desempeña después |
+| [[ai-feedback-quality|La eficacia de la retroalimentación]] | La calidad de la retroalimentación generada | Cómo usa el estudiantado la retroalimentación y cómo se desempeña después |
 | La [[creativity|creatividad]] | La calidad de un producto generado | La generación independiente de ideas y la diversidad de soluciones posteriores |
 | El desarrollo del profesorado | La asistencia y la satisfacción | Los cambios en las [[pedagogy|prácticas de enseñanza]] y en la [[student-experience|experiencia del estudiantado]] |
 | La equidad | El desempeño promedio | Las diferencias en beneficios, errores y acceso entre grupos |

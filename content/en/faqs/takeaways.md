@@ -1,7 +1,7 @@
 ---
 title: "What Are the Main Takeaways From AI in Education Research, and What Should We Be Doing Differently?"
 created: "2026-12-11T20:33:00-05:00"
-updated: "2026-12-12T04:07:28-05:00"
+updated: "2026-12-12T08:44:00-05:00"
 type: faq
 weight: 110
 connected_faqs: [top-10-findings-ai-education-instructors, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, study-with-ai, redesign-assessment-ai-era, what-not-to-do-ai-education]
@@ -625,7 +625,7 @@ Suppose every AI tool you demonstrated in your workshops last year disappeared t
 
 How much of what participants learned would still be useful to them?
 
-Knowledge of [[assessment|assessment design]], [[motivation|student motivation]], feedback, [[learning-theories|learning science]], [[accessibility|accessibility]], verification, and [[ethics|ethical decision-making]] would probably survive quite a few changes in technology.
+Knowledge of [[assessment|assessment design]], [[motivation|student motivation]], [[feedback|feedback]], [[learning-theories|learning science]], [[accessibility|accessibility]], [[verify-ai-output|verification]], and [[ethics|ethical decision-making]] would probably survive quite a few changes in technology.
 
 I'd make those recurring themes throughout an AI professional development program.
 
@@ -878,7 +878,7 @@ Consider the following distinctions.
 | AI literacy | Confidence using AI | Detection and correction of plausible AI errors |
 | Metacognition | Perceived improvement | Accuracy of predictions about one's own performance |
 | Engagement | Clicks, messages, and time on task | Explanations, revisions, questions, and reasoning |
-| Feedback effectiveness | Quality of feedback generated | How learners use feedback and perform subsequently |
+| [[ai-feedback-quality|Feedback effectiveness]] | Quality of feedback generated | How learners use feedback and perform subsequently |
 | [[creativity]] | Quality of a generated product | Independent idea generation and diversity of subsequent solutions |
 | Faculty development | Attendance and satisfaction | Changes in [[pedagogy|teaching practices]] and [[student-experience|student experiences]] |
 | Equity | Average performance | Differences in benefits, errors, and access across groups |
