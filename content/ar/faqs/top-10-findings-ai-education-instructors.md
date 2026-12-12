@@ -1,7 +1,7 @@
 ---
 title: "ما أهم 10 نتائج من أبحاث الذكاء الاصطناعي في التعليم ينبغي أن يعرفها المدرّسون؟"
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-11-14T18:10:00-05:00"
+updated: "2026-12-12T16:54:27-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -10,7 +10,7 @@ assessment: [assessment]
 research_method: [literature review]
 audience: [instructors, faculty developers, educational technology developers, administrators, researchers]
 translation_of: faqs/top-10-findings-ai-education-instructors
-source_updated: "2026-11-14T18:10:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:

@@ -1,7 +1,7 @@
 ---
 title: "هل يساعد استخدام الذكاء الاصطناعي طلابي على التعلّم فعلًا؟"
 created: "2026-10-12T18:28:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-12T16:54:27-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 connected_podcasts: [the-performance-gap]
@@ -14,7 +14,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:

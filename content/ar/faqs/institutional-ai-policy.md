@@ -1,7 +1,7 @@
 ---
 title: "كيف نكتب سياسة مؤسسية للذكاء الاصطناعي وننفّذها؟"
 created: "2026-10-12T16:37:00-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-12T16:54:27-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
@@ -13,7 +13,7 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:

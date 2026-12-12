@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T16:55:00-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ ai_assist:
 
 والدراستان معًا أقوى دليل متاح، ويجدر ذكر حدودهما. فكلتاهما قصيرة الأفق وخاصة بالمهمة، وكلتاهما تتعلق بالتدريب لا بالعمل المهني، ولا تتبع أيٌّ منهما أحدًا بعد جلسة اختبار.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali وآخرون (2025)]] يرسمون الخسارة على إطار الكفايات الخاص بالمهنة نفسها. فراجعوا الأدبيات الطبية في مقابل كفايات PACES لدى الكليات الملكية، فوجدوا أن 12 من 17 هاجسًا مُبلَّغًا عنه تقع على مهارات سريرية مُسمّاة — الفحص السريري، والتشخيص التفريقي، والحكم السريري، والتواصل — بينما تقع البقية خارج أي فئة كفاية، في أعمال تشغيلية وخاصة بالذكاء الاصطناعي. وآليتهم خسارة الفرصة لا الكسل: فالمتدرّبون يفقدون مزيج الحالات الذي كان يبني المهارة، فالعجز في نظام التدريب لا في الفرد.
+
 ## السلّم: أيّ الخطوات يجوز للشخص أن يسلّمها
 
 [[prior-knowledge|المعرفة المسبقة]] هي ما يحدّد هل المهمة من الرتبة العليا أم روتينية لمن يؤديها. و[[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] يبني *سلّم التفريغ* على تلك الملاحظة: فمع تراكم الخبرة تصير خطوات أكثر روتينية ويمكن تفويضها، محرِّرةً وقتًا للعمل الذي يُقدّره التعليم. ويتوقف السلّم عند القلب الذي يجب أن يظلّ الشخص يؤديه للوصول إلى [[evaluative-judgment|حكم تقويمي]] على مخرَج الأداة.
@@ -83,6 +85,8 @@ ai_assist:
 
 و[[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] يعيد تسمية المشكلة في [[medical-education|التعليم الطبي]] سوءَ تصنيف لا سوءَ استخدام، ويقسّم الإخفاق إلى فقدان المهارة، وعدم اكتسابها قطّ، واكتسابها خاطئة. وإطار SCAN الخاص به يسأل أيّ نمط تفاعل تستطيع مهمة معيّنة أن تحمله، وهو ما يضع القرار عند مستوى الشخص والمهمة لا المجموعة.
 
+و[[vicious-circles-skill-erosion-2023|Rinta-Kahila وآخرون (2023)]] يتتبّعون الحلقة داخل مكتب محاسبة واحد. فقد تعامل البرنامج مع فروق الإهلاك بصمت، وفقد المحاسبون القدرة على حسابها، وكان الثبات لا الإخفاق هو ما قاد الخسارة: فالنظام كان صحيحًا، فلم يفحصه أحد، فضمر الفحص. وحسابهم للعلاجات هو المهم للتصميم، لأن التوصيل الواعي يدفع بعد أجل بينما الاعتماد يدفع الآن، فحيث لا يقاوم شيء شيءٌ آخر تأخذ الحلقةُ السريعة العبء.
+
 ## فجوة القياس
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] يسمّي ما لم يقسه أحد تقريبًا: ما يحدث بعد سحب المساعد أيامًا أو أسابيع. وتقترح الورقة منحنى غسل بمعاملات قابلة للتقدير، وأربع نتائج نوعية (ارتداد مرن، وهضبة جزئية، وسقالة كامنة، واستعادة زائدة)، وستة تنبؤات قابلة للتكذيب. وهي لا تبلّغ بيانات خاصة بها. و[[favero-critical-ai-tutors-empower-enslave-2025|ورقة موقف Favero (2025)]] وضعت المفردات التي تختبرها الدراسات اللاحقة، محذّرةً من جيل من المتعلّمين الضامرين معرفيًا دون تقديم دليل على وجوده.
@@ -95,6 +99,8 @@ ai_assist:
 
 وآليتان قابلتان للاختبار لا للتمنّي. فجعل النتيجة مرئية قبل كل اختيار خفّض التفريغ ورفع النجاح اللاحق دون مساعدة، وهو ما يحوّل القرار نفسه إلى الدرس. واشتراط طلب محدّد هو الثانية: فـ[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] لا يتدخّل إلا حين يكون السؤال غامضًا جدًا، ويُعرّف [[help-seeking|طلب المساعدة]] الموجّه بمكوّن المعرفة الذي يحتاجه الطالب ونوع السقالة التي يريدها.
 
+ومراجعة وطنية تبلغ الاستنتاج نفسه من الاتجاه الآخر. فعبر ثمانية أسئلة عن أثر الذكاء الاصطناعي في الناس، يجد معهد أمن الذكاء الاصطناعي في المملكة المتحدة أن صافي أثر التعلّم يعتمد على كيفية استخدام الأداة ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield وآخرون، 2026]]). ويتوقّع نتيجتين: اتّساع التفاوت بين الطلاب الذين يحوّلون الأداة إلى تسريع والذين يستسلمون لها، وتحوّلًا في الكفايات التي تشير إليها الشهادة. ويعدّ أثر الانسحاب ثابتًا، وفقدان المهارة الدائم غير مُثبت.
+
 وتحذير واحد ينتمي إلى هنا. فـ[[hahn-ai-worked-examples-physics-undergraduate-2026|مثال محلول ذكي يُقدَّم عبر روبوت محادثة]] في مقرر [[undergraduate-education|جامعي]] في الكهروديناميكا لم يُنتج ميزة تعلّمية على مثال ساكن؛ بل ارتفعت قابلية الاستخدام وحدها. و«مدعوم بالذكاء الاصطناعي» ليس بذاته هو المكوّن الفعّال.
 
 ## الاستخدام الجيد للذكاء الاصطناعي مهارة يجب تعليمها
@@ -102,6 +108,8 @@ ai_assist:
 إدارة نظام الإنسان والذكاء الاصطناعي قدرة قائمة بذاتها، يسميها إطار المشاعات المعرفية الإتقان الموزّع. وهي ليست مجانية وليست عامة. فثقافة التحقق تنبّأت بالتنظيم الذاتي ما وراء المعرفي في دراسة الطلاب الـ533 نفسها (.167) لا بالتفكير النقدي أو حلّ المشكلات مباشرة.
 
 والموقف الصادق أن [[ai-literacy|الثقافة بالذكاء الاصطناعي]] تخفض الخطر دون أن تزيله. والأجزاء المهمة ضيّقة وقابلة للتعليم: معرفة ما يُفوَّض، وكيف يُفحص الناتج، ومتى يتوقف السؤال. و[[trust-calibration|معايرة الثقة]] و[[evaluative-judgment|الحكم التقويمي]] يسمّيان القدرة نفسها من اتجاهين آخرين، ونتيجة التغذية الراجعة ما وراء المعرفية تُظهر أن مطالبة قصيرة في لحظة الاختيار تستطيع تحريكها.
+
+و[[surgical-trainees-ai-override-2026|Ngwu (2026)]] يجعل هدف التعليم صريحًا في الجراحة. فالطبقة القابلة للتآكل هي الإشراف المعرفي — ملاحظة أن تراكبًا أو تلميحًا أو تنبيهًا خاطئ — لا التحكّم اليدوي، فيُكتب التجاوز كفاية متدرّجة بسلوكيات قابلة للملاحظة، تُقيَّم في الاتجاهين: قبول النصيحة الجيدة ورفض السيئة. والورقة وجهة نظر بلا متدرّبين ولا مقاييس نتائج، فالمنهج اقتراح لا تدخّل مُختبَر.
 
 ## التصميم ضد فقدان المهارة
 
