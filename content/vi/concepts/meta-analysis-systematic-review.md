@@ -1,7 +1,7 @@
 ---
 title: "Phân tích tổng hợp (meta-analysis) và tổng quan hệ thống (systematic review)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-12T17:55:43-05:00"
 type: concept
 foundations: [ai-education]
 connected_faqs: [reporting-interpreting-aied-research]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-aied]
 translation_of: "concepts/meta-analysis-systematic-review"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-03T22:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -151,6 +151,8 @@ Trong bối cảnh phương pháp luận, phân tích tổng hợp và tổng qu
 ## GenAI trong học tập theo tình huống y tế
 
 - **Tổng quan PRISMA 2020 về GenAI trong học tập theo tình huống y tế.** Neto và cộng sự (2026) tìm kiếm hệ thống trên năm cơ sở dữ liệu (9 tháng 11 năm 2025) các nghiên cứu GenAI đã bình duyệt trong giáo dục y tế dựa trên tình huống, ca bệnh, vấn đề và [[simulation|mô phỏng]], sàng lọc 1,151 bản ghi xuống còn 23 nghiên cứu được đưa vào và thẩm định bằng [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). Bản tổng hợp chủ đề của họ làm nổi lên sáu chủ đề xuyên suốt neo vào [[prompt-engineering|thiết kế prompt]] như một cách đặc tả dạy học, và ghi chép các khoảng trống về chuẩn hóa kiểm định, thiết kế dọc/so sánh và định lượng hiệu quả — một khuôn mẫu cho tổng quan hệ thống GenAI chặt chẽ ở [[medical-education|cấp lĩnh vực]].
+
+**Tài liệu về phản hồi AI thì lớn, gần đây và tập trung.** Một tổng quan phạm vi năm 2026 đã sàng lọc hơn 32,000 bản ghi để đưa vào 104 nghiên cứu công bố từ 2008 đến 2024: thiết kế thực nghiệm (49) và phương pháp hỗn hợp (44) chiếm ưu thế, 55 nghiên cứu đến từ các nước châu Á (30 từ Trung Quốc, 15 từ Hoa Kỳ), và ChatGPT là công cụ được nghiên cứu trong 41 nghiên cứu ([[lipnevich-ai-driven-feedback-scoping-review-2026|Lipnevich và cộng sự, 2026]]). Những khoảng vắng mặt quan trọng hơn các con số. Mẫu K-12, các nước thu nhập thấp và người học có khác biệt thần kinh gần như không được đại diện, nên một ước lượng gộp rút ra từ tài liệu này là ước lượng về sinh viên đại học trong một số ít hệ thống dùng một mô hình thương mại.
 
 ## Những hiểu lầm phổ biến
 

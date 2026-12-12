@@ -1,7 +1,7 @@
 ---
 title: "Tìm kiếm sự giúp đỡ (Help-Seeking)"
 created: "2026-11-30T10:00:27-05:00"
-updated: "2026-12-11T00:04:40-05:00"
+updated: "2026-12-12T18:05:02-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/help-seeking"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -113,7 +113,7 @@ Nhật ký đặt nhu cầu vào một khung giờ và vào từng hạng mục.
 
 [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg và cộng sự (2026)]] cho thấy trong việc học STEM hằng ngày, tìm kiếm sự giúp đỡ qua LLM không phải một hành vi đơn lẻ mà là một quá trình nhiều tầng, phụ thuộc bối cảnh với bốn giai đoạn: (1) *quyết định xem có cần giúp đỡ hay không* — sinh viên thử nhiệm vụ độc lập trước để bảo tồn giá trị học tập; (2) *chọn hỏi ai* — ChatGPT như bước đầu tiên có rào cản thấp, rồi đến bạn học để thương lượng khái niệm, rồi đến giảng viên cho những vấn đề phức tạp hoặc có hệ quả cao; (3) *xác định kiểu giúp đỡ* — từ gợi ý và giải thích đến làm giàn giáo cho [[problem-solving|việc giải quyết vấn đề]], tinh gọn công việc thường nhật, và mở rộng việc học; và (4) *đánh giá sự giúp đỡ nhận được* — thực thi niềm tin có chọn lọc và kiểm chứng đầu ra của AI đối chiếu với bài học hoặc với con người. Điều then chốt là sinh viên ưa **tìm kiếm sự giúp đỡ mang tính công cụ** (nâng cao hiểu biết) hơn **tìm kiếm sự giúp đỡ mang tính điều hành** (lấy lời giải), một sự phân biệt mà các tác giả đề xuất chuyển thể thành các mục đo lường SRL dành cho LLM.
 
-Trong môn [[english-education|viết]] hoàn toàn trực tuyến, việc có sẵn công cụ không phải là nút thắt. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] quan sát rằng những sinh viên gặp khó không phải là những người thiếu hỗ trợ mà là những người không nhận ra khi nào cần giúp, nguồn nào phù hợp với nhiệm vụ, hay cách phán đoán phản hồi một khi nó đến — và đầu ra [[generative-ai|AI sinh tạo]] trôi chảy thì dễ bị nhầm với sự hỗ trợ có thẩm quyền. Cách phản ứng của cô là làm cho việc tìm kiếm sự giúp đỡ *có cấu trúc* thay vì chỉ có sẵn: những điểm chạm bắt buộc để giải mã yêu cầu của nhiệm vụ, lập bản đồ các nguồn kèm lý do, so sánh các nguồn phản hồi, và khép vòng bằng phản tư.
+Trong môn [[composition|viết]] hoàn toàn trực tuyến, việc có sẵn công cụ không phải là nút thắt. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] quan sát rằng những sinh viên gặp khó không phải là những người thiếu hỗ trợ mà là những người không nhận ra khi nào cần giúp, nguồn nào phù hợp với nhiệm vụ, hay cách phán đoán phản hồi một khi nó đến — và đầu ra [[generative-ai|AI sinh tạo]] trôi chảy thì dễ bị nhầm với sự hỗ trợ có thẩm quyền. Cách phản ứng của cô là làm cho việc tìm kiếm sự giúp đỡ *có cấu trúc* thay vì chỉ có sẵn: những điểm chạm bắt buộc để giải mã yêu cầu của nhiệm vụ, lập bản đồ các nguồn kèm lý do, so sánh các nguồn phản hồi, và khép vòng bằng phản tư.
 
 ### Làm cho bối cảnh hành vi trở nên hữu hình: TutorTrace
 
@@ -134,12 +134,6 @@ Trong môn [[english-education|viết]] hoàn toàn trực tuyến, việc có s
 5. **Hỗ trợ việc giám sát và quyền chủ động.** Các giàn giáo tìm kiếm sự giúp đỡ nên củng cố [[metacognition|siêu nhận thức]] và [[self-regulated-learning|học tập tự điều chỉnh]], đồng thời đề phòng [[cognitive-offloading|Phụ thuộc quá mức]].
 6. **Tiếp cận những sinh viên không hỏi.** Việc chủ động liên hệ có thể nâng cao việc tìm kiếm sự giúp đỡ mà không cần chạm vào tài liệu học tập: một thực nghiệm đăng ký trước trong các khóa đại học sĩ số lớn đã nhắn tin cho sinh viên qua một chatbot học vụ, làm tăng mức tiếp nhận việc dạy kèm và hướng dẫn bổ trợ, và phân tích trung gian quy 17.8% hiệu ứng lên điểm số cho sự gia tăng việc tìm kiếm sự giúp đỡ (p = .041) ([[chatbot-outreach-course-performance-2026|Meyer và cộng sự, 2026]]).
 
-## Những hiểu lầm phổ biến
-
-- **"Học sinh cần giúp đỡ thì không xin giúp đỡ."** Một **thực nghiệm đăng ký trước** trong các khóa đại học sĩ số lớn đã nhắn tin cho sinh viên qua một chatbot học vụ và thấy **mức tiếp nhận việc dạy kèm và hỗ trợ bổ trợ cao hơn**. Việc nhắc nhở đã làm thay đổi hành vi, nên rào cản nằm ở [[prompt-engineering|việc nhắc nhở]] chứ không phải ở thiện chí.
-- **"Các yêu cầu tìm kiếm sự giúp đỡ là về việc học."** **Nhu cầu hỗ trợ mang tính vận hành** làm phức tạp giả định đó: trên **4,093 truy vấn**, ít nhất **20.4% hỏi về trạng thái của một bài nộp đang chờ chứ không phải để có kiến thức**. Một phần năm nhu cầu được giúp đỡ là hành chính.
-- **"Dùng một gia sư AI nghĩa là đang giám sát việc học của chính mình."** Trong một nghiên cứu trên **98 học sinh lớp 9** dùng một gia sư GenAI, các tương tác **bị chi phối bởi những yêu cầu mang tính công cụ với hầu như không có việc giám sát hay đánh giá việc học của chính mình**. Hỏi đáp án không phải là tìm kiếm sự giúp đỡ theo nghĩa mà cấu trúc này muốn nói.
-
 ## Khi thói quen thay thế việc hỏi
 
 Tìm kiếm sự giúp đỡ thường được nghiên cứu như một quyết định — một phán đoán về việc liệu hỏi có đáng cái giá hay không. Một nghiên cứu PLS-SEM năm 2026 trên 392 sinh viên và giảng viên kỹ thuật ở Philippines cho thấy một khi [[generative-ai|AI sinh tạo]] đã được nhúng vào, quyết định phần lớn đã được đưa ra từ trước: **thói quen dự báo việc dịch chuyển khỏi tìm kiếm sự giúp đỡ của con người ở β = 0.711**, trong khi [[technology-acceptance-model|ý định hành vi]] dự báo nó ở β = 0.039, một đường dẫn không thể phân biệt về mặt thống kê với số không. Một nửa số người dùng GenAI trong mẫu đó (49.6%) báo cáo hỏi người khác ít hơn, và chỉ 15.8% kể một con người là nguồn lực đầu tiên của họ khi bị kẹt, so với 30.4% kể một công cụ.
@@ -149,3 +143,8 @@ Hai hàm ý theo sau cho cách làm giàn giáo việc tìm kiếm sự giúp đ
 Khảo sát đó đo thói quen; phỏng vấn có thể nói nó hình thành ra sao. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg và cộng sự (2026)]] mô tả một vòng lặp trên 15 sinh viên Na Uy: ma sát học thuật khiến công cụ trở nên hấp dẫn, sự trợ giúp hữu ích lặp lại làm giảm sự cân nhắc trước lần dùng kế tiếp, và việc luyện tập có AI hỗ trợ thường xuyên làm thay đổi cảm giác khi làm việc một mình. Những chủ đề của họ về việc vạch ranh giới và bảo vệ cái tôi tư duy cho thấy sinh viên tự mình kháng cự vòng lặp đó, điều đặt đòn bẩy thực tiễn ở tính sẵn có trong những công việc khó chứ không phải ở ý định.
 
 Tính ẩn danh quyết định liệu một chatbot có trở thành thứ thay thế cho một con người hay không. [[zhao-help-seeking-avoidance-gai-anonymity-2026|Zhao và các cộng sự]] khảo sát sinh viên đại học Trung Quốc hai lần và phát hiện việc né tránh tìm kiếm sự giúp đỡ giữa người với người dự báo khuynh hướng mang các vấn đề học tập đến AI sinh tạo, với liên hệ mạnh chỉ ở nơi sinh viên tin rằng việc hỏi của họ không thể bị nhận diện: độ dốc đơn giản chạy từ 0.779 ở một độ lệch chuẩn trên trung bình của tính ẩn danh được cảm nhận xuống 0.089 ở dưới mức đó. Bản thân tính ẩn danh không liên quan tới khuynh hướng này. Sự thay thế mang tính quan hệ chứ không mang tính kỹ thuật, bởi điều đẩy một sinh viên về phía công cụ là cái giá của việc bị thấy là cần giúp đỡ, thứ mà thiết kế khóa học có thể hạ thấp còn một chatbot thì không.
+## Những hiểu lầm phổ biến
+
+- **"Học sinh cần giúp đỡ thì không xin giúp đỡ."** Một **thực nghiệm đăng ký trước** trong các khóa đại học sĩ số lớn đã nhắn tin cho sinh viên qua một chatbot học vụ và thấy **mức tiếp nhận việc dạy kèm và hỗ trợ bổ trợ cao hơn**. Việc nhắc nhở đã làm thay đổi hành vi, nên rào cản nằm ở [[prompt-engineering|việc nhắc nhở]] chứ không phải ở thiện chí.
+- **"Các yêu cầu tìm kiếm sự giúp đỡ là về việc học."** **Nhu cầu hỗ trợ mang tính vận hành** làm phức tạp giả định đó: trên **4,093 truy vấn**, ít nhất **20.4% hỏi về trạng thái của một bài nộp đang chờ chứ không phải để có kiến thức**. Một phần năm nhu cầu được giúp đỡ là hành chính.
+- **"Dùng một gia sư AI nghĩa là đang giám sát việc học của chính mình."** Trong một nghiên cứu trên **98 học sinh lớp 9** dùng một gia sư GenAI, các tương tác **bị chi phối bởi những yêu cầu mang tính công cụ với hầu như không có việc giám sát hay đánh giá việc học của chính mình**. Hỏi đáp án không phải là tìm kiếm sự giúp đỡ theo nghĩa mà cấu trúc này muốn nói.

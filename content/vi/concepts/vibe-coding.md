@@ -2,9 +2,9 @@
 connected_resources: [vibes-diy, vibe-coding-center, agentic-builds, vibe-coded-classroom-examples]
 title: "Lập trình theo cảm hứng (Vibe Coding)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-11-30T10:24:19-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 type: concept
@@ -74,6 +74,8 @@ Lời hứa về phát triển cho người dùng cuối của vibe coding nói 
 ## Học tập, quyền chủ động và rủi ro phụ thuộc quá mức
 
 Vibe coding mở lại những câu hỏi cốt lõi về việc người học học được gì khi AI tự động hóa phần hiện thực hóa. Bởi người dùng không đọc mã, họ phải tin vào hành vi của mô hình — điều khiến vibe coding trở thành một trường hợp có hệ quả lớn của căng thẳng giữa [[agency|quyền chủ động]] và [[cognitive-offloading|sự phụ thuộc quá mức]] vốn chạy xuyên suốt lập trình có AI hỗ trợ. Các chương trình học đang phản ứng bằng cách chuyển từ dạy phần hiện thực hóa sang dạy cách chỉ đạo, kiểm chứng và kiểm toán các sản phẩm do AI sinh ra (xem [[reshaping-cs-education-genai|tái định hình chương trình khoa học máy tính bậc đại học]] và [[agentic-ai|kỹ thuật phần mềm tác tử]]). Vibe coding cũng thay đổi vị thế tri thức luận của người học: thành công phụ thuộc ít hơn vào việc viết mã mà nhiều hơn vào việc diễn đạt ý định một cách chính xác và đánh giá hành vi so với mục tiêu — những năng lực gần với [[computational-thinking|tư duy tính toán]] và viết có cấu trúc hơn là với việc thông thạo cú pháp truyền thống.
+
+Điều gì nên được tính là bài làm của sinh viên khi mục tiêu học tập là [[physics-education|vật lý]]? Trong một bản tiền ấn phẩm mang tính khái niệm, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] đề xuất rằng học sinh trung học phổ thông nêu rõ các mối quan hệ trong một mô hình, giao việc sinh mã cho AI, rồi kiểm tra kết quả dựa trên kiến thức lĩnh vực. Giảng viên có thể đánh giá một dự đoán, bài kiểm tra mà sinh viên đã chọn, và lời giải thích của họ về một chỗ lệch. Liệu cách này có xây dựng được sự hiểu biết chuyển giao được hay không thì vẫn chưa được kiểm chứng.
 
 Một giới hạn thứ hai xuất hiện ngay trong quá trình xây dựng: gỡ bỏ rào cản lập trình có thể để nguyên gánh nặng chẩn đoán. Hai nghiên cứu tình huống kỹ thuật cho thấy một giảng viên đã xây dựng các [[simulation|mô phỏng]] web đang chạy được về hệ thống quản nhiệt pin và ba giao thức ARQ bằng cách đặt prompt cho Gemini bằng ngôn ngữ thông thường trong vài giờ ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak và cộng sự (2026)]]). Một lỗi trùng lặp gói tin sau đó vẫn tồn tại qua nhiều lần đặt prompt liên tiếp, kể cả một prompt nêu rõ hành vi cần có. Lỗi chỉ được sửa khi giảng viên suy luận từ hành vi giao thức ra một khoảng thời gian chờ chưa đủ — một tham số mà giao diện không bao giờ phơi ra. Tác động của cả hai mô phỏng lên việc học đều không được đo, nên bản mô tả chỉ xác lập tính khả thi chứ không phải tính hiệu quả.
 

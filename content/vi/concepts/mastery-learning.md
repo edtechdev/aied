@@ -1,7 +1,7 @@
 ---
 title: "Học tập theo chuẩn thành thạo (Mastery Learning)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 pedagogy: [mastery-learning]
 technology: [adaptive-learning, personalized-learning]
@@ -10,7 +10,7 @@ confidence: medium
 connected_concepts: [adaptive-learning, personalized-learning, intelligent-tutoring, knowledge-tracing, student-modeling, self-regulated-learning, formative-assessment, desirable-difficulties, retrieval-spacing-interleaving]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, neural-symbolic-knowledge-tracing, mesny-innovative-assessment-grading-management-2026, crediting-assisted-work-inflates-mastery-2026, simulating-learner-task-selection, schuetze-knowledge-tracing-forgetting-2026]
 translation_of: "concepts/mastery-learning"
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Cuối cùng, bằng chứng cảnh báo không nên giả định rằng hỗ t
 
 - **Học tập theo chuẩn thành thạo với kiểm soát chia sẻ chỉ hiệu quả ngang chiến lược chọn nhiệm vụ của người học.** Một nghiên cứu mô phỏng (1,000 [[simulating-students|người học mô phỏng]] mỗi lần chạy, tham số AFM và BKT được khớp với nhật ký thực của MathTutor và DataShop) so sánh chín chiến lược chọn nhiệm vụ. Hiệu quả biến thiên tới một bậc độ lớn: chiến lược né rủi ro "Giảm thiểu Tổn thất Trường hợp Xấu nhất" — chọn kỹ năng có tổn thất thành thạo trong trường hợp xấu nhất là nhỏ nhất — tạo ra 30.28 lần luyện tập thừa trong giải phương trình (28.93 lần trong diễn giải đồ thị), so với trung bình 1.73 +/- 0.38 của các chiến lược khác. Những ràng buộc có chủ đích từ hệ thống cứu vãn nó một cách chính xác: các ràng buộc chọn nhiệm vụ cắt luyện tập thừa xuống 12.88/14.46 lần, và một thiên lệch "Ưu tiên Khó hơn" trong chọn bài cắt nó xuống 1.98 lần (Cohen's d = 1.86) — trong khi các chiến lược vốn đã hiệu quả không bị ảnh hưởng. Hàm ý thiết kế: các ràng buộc nên nhận biết chiến lược, bảo vệ những người tự điều tiết bệnh lý mà không đánh thuế những người giỏi, và việc thiết kế lại theo hướng mô phỏng trước giúp tránh để sinh viên phải chịu 30 lần luyện tập thừa chỉ để khám phá ra cách sửa. ([[simulating-learner-task-selection|Noh và cộng sự, 2026]])
 
-Chấm điểm dựa trên chuẩn là đối tác đánh giá của học tập theo chuẩn thành thạo, và [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais và Galy (2026)]] xác định nó trong số năm thực hành đổi mới phù hợp với "đánh giá vì học tập" mà các nhà giáo dục đại học có thể áp dụng — nhưng họ thấy nó gần như vắng mặt trong diễn ngôn giáo dục quản trị. Họ quy điều này cho các rào cản quy phạm: việc "chấm theo đường cong" dựa trên chuẩn tham chiếu, các tín hiệu bên ngoài (bảng xếp hạng, thực tập, kiểm định), và tâm thế công cụ của sinh viên đều kháng cự những tiếp cận hướng tới thành thạo và không dùng điểm số. Khuyến nghị của họ là thử nghiệm tăng dần — chẳng hạn đưa [[rubrics|rubric]] dựa trên chuẩn vào một nhiệm vụ duy nhất trước khi mở rộng — với sự hỗ trợ của phối hợp ở cấp chương trình và bằng chứng Học bổng về [[teacher-role|Giảng dạy]] và Học tập được ghi chép lại.
+Chấm điểm dựa trên chuẩn là đối tác đánh giá của học tập theo chuẩn thành thạo, và [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais và Galy (2026)]] xác định nó trong số năm thực hành đổi mới phù hợp với "đánh giá vì học tập" mà các nhà giáo dục đại học có thể áp dụng — nhưng họ thấy nó gần như vắng mặt trong diễn ngôn giáo dục quản trị. Họ quy điều này cho các rào cản quy phạm: việc "chấm theo đường cong" dựa trên chuẩn tham chiếu, các tín hiệu bên ngoài (bảng xếp hạng, thực tập, kiểm định), và [[mindset|tâm thế]] công cụ của sinh viên đều kháng cự những tiếp cận hướng tới thành thạo và không dùng điểm số. Khuyến nghị của họ là thử nghiệm tăng dần — chẳng hạn đưa [[rubrics|rubric]] dựa trên chuẩn vào một nhiệm vụ duy nhất trước khi mở rộng — với sự hỗ trợ của phối hợp ở cấp chương trình và bằng chứng Học bổng về [[teacher-role|Giảng dạy]] và Học tập được ghi chép lại.
 
 ## Những hiểu lầm phổ biến
 

@@ -1,7 +1,7 @@
 ---
 title: "Mô thức sư phạm (Pedagogical Patterns)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy, scaffolding]
@@ -13,7 +13,7 @@ connected_faqs: [designing-ai-into-learning]
 connected_resources: [learning-design-wiki]
 contributors: [editor]
 translation_of: "concepts/pedagogical-patterns"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -73,7 +73,7 @@ Nghiên cứu thực địa duy nhất kiểm chứng toàn bộ chuỗi với m
 
 Một nghiên cứu tiền-hậu với 13 sinh viên trong một khóa cơ sở dữ liệu trực tuyến tăng từ 4.25 lên 6.83 trên thang 7 (t(12) ≈ 5.10, p < .001, d = 1.49) khi dùng các chu kỳ phê bình và tinh chỉnh hàng tuần dựa trên những ca thất bại AI có chủ đích, nhưng không có nhóm đối chứng nên không thể tách mức tăng khỏi [[curriculum-design|chương trình học]] hay giảng viên ([[pedagogy-ai-mistakes|Hosseini, 2026]]). Một [[meta-analysis-systematic-review|đánh giá hệ thống]] 72 nghiên cứu giáo dục máy tính báo cáo rằng phân tích lỗi là một *năng lực riêng biệt*: sinh viên làm kém hơn đáng kể khi sửa mã do LLM tạo so với các bài thi lập trình truyền thống ([[kumar-genai-computing-education-systematic-review-2026|Kumar và cộng sự, 2026]]). Không có nghiên cứu nào báo cáo một thử nghiệm có đối chứng về việc dạy bằng ví dụ sai như một phương pháp riêng.
 
-### Ví dụ đã giải kèm tự giải thích
+### [[worked-examples|Ví dụ đã giải]] kèm tự giải thích
 
 **Bằng chứng: hỗn hợp — hai nửa tách hướng.** Một ví dụ đã giải được trình bày với các lý lẽ còn thiếu cần điền, hoặc với các lỗi cần tìm; sinh viên hoàn thành hoặc sửa nó, giải thích lập luận của mình, rồi thử bài tiếp theo.
 
@@ -165,7 +165,7 @@ Một thử nghiệm đăng ký trước với 375 người lớn phát hiện �
 
 ## Bối cảnh và lĩnh vực
 
-Mô thức quyết định những gì bối cảnh đòi hỏi, và một số mô thức chỉ được thử trong một bối cảnh duy nhất. Các ước lượng gộp làm cho sự phụ thuộc đó trở thành [[quantitative-research|định lượng]]. Trên 35 nghiên cứu thực nghiệm và bán thực nghiệm với 175 cỡ hiệu ứng, hiệu ứng gộp của AI tạo sinh lên [[learning-gains|thành tích học tập]] ở bậc đại học là g = 0.46, và mô hình giảng dạy đã điều tiết nó (Q = 14.63, p = 0.001). Lớp học đảo ngược đạt g = 1.96 từ 7 cỡ hiệu ứng, lớp học truyền thống g = 0.46, và [[self-directed-learning|học tự điều hướng]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing và cộng sự, 2026]]). Thời lượng can thiệp cũng điều tiết nó, với hiệu ứng lên thành tích học tập giảm từ g = 5.07 ở 0 đến 4 tuần xuống g = 0.01 khi quá 12 tuần. Các tác giả coi những ước lượng rất lớn ở thời lượng ngắn là mô tả chứ không khái quát hóa được, vì vậy một cỡ hiệu ứng cho "AI trong giảng dạy" là một tuyên bố về một thiết kế, và các mô thức ở đây chính là những thiết kế đó.
+Mô thức quyết định những gì bối cảnh đòi hỏi, và một số mô thức chỉ được thử trong một bối cảnh duy nhất. Các ước lượng gộp làm cho sự phụ thuộc đó trở thành [[quantitative-research|định lượng]]. Trên 35 nghiên cứu thực nghiệm và bán thực nghiệm với 175 cỡ hiệu ứng, hiệu ứng gộp của AI tạo sinh lên [[learning-gains|thành tích học tập]] của [[undergraduate-education|sinh viên đại học]] là g = 0.46, và mô hình giảng dạy đã điều tiết nó (Q = 14.63, p = 0.001). Lớp học đảo ngược đạt g = 1.96 từ 7 cỡ hiệu ứng, lớp học truyền thống g = 0.46, và [[self-directed-learning|học tự điều hướng]] g = 0.26 ([[jing-genai-learning-outcomes-higher-ed-meta-analysis-2026|Jing và cộng sự, 2026]]). Thời lượng can thiệp cũng điều tiết nó, với hiệu ứng lên thành tích học tập giảm từ g = 5.07 ở 0 đến 4 tuần xuống g = 0.01 khi quá 12 tuần. Các tác giả coi những ước lượng rất lớn ở thời lượng ngắn là mô tả chứ không khái quát hóa được, vì vậy một cỡ hiệu ứng cho "AI trong giảng dạy" là một tuyên bố về một thiết kế, và các mô thức ở đây chính là những thiết kế đó.
 
 - **Trực tuyến và bất đồng bộ.** Truy xuất và cách quãng, các biến thể Socrates, ví dụ đã giải kèm tự giải thích, sử dụng có giàn giáo từ prompt, [[oral-assessment|đánh giá vấn đáp]] bất đồng bộ, và các triển khai dạy học bằng cách dạy. Bối cảnh bất đồng bộ làm cho *việc sắp xếp trình tự* trở thành yếu tố chịu lực, bởi hệ thống không thể thấy liệu người học đã thử trước hay chưa.
 - **Trực tiếp và kết hợp.** [[productive-failure|Thất bại có ích]], phân tích lỗi, các biến thể đảo ngược, phỏng vấn mã trực tiếp, hợp tác có kịch bản, và các nghiên cứu thay đổi khái niệm. Thời gian trên lớp thường được tái phân bổ chứ không bị thay thế — trong mô thức phỏng vấn mã, bài giảng được chuyển sang video để thời gian trên lớp có thể dành cho các buổi phỏng vấn.

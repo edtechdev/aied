@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: "AI tác tử (Agentic AI)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-12-10T22:57:49-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -17,7 +17,7 @@ confidence: high
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
 connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ Các khẳng định về tự chủ trong tài liệu này vượt qua cả lý
 **Một nấc thang trách nhiệm hữu ích hơn danh sách năng lực.** Một bài báo khoa học thiết kế đưa ra năm mức tác tử AI trong giáo dục đại học từ xa, từ công cụ sinh viên tra cứu đến hệ thống hành động qua nhiều bước, và giới hạn chín nhiệm vụ giảng dạy theo mức rủi ro, khả năng kiểm chứng của công việc và việc sai sót có thể hoàn tác hay không ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Chấm điểm, giám sát thi, tuyển sinh và tiến trình học vẫn thuộc về con người ở mọi mức, việc ủy thác có điều kiện là một điểm kiểm tra không có AI, và không nhiệm vụ nào ở mức cao nhất. Sơ đồ trả lời tác tử được hành động ở đâu, không phải nó có thể làm gì.
 
 **Cùng một hành vi tác tử không được nhìn nhận giống nhau theo vai trò hay văn hóa.** Một khuôn khổ khái niệm lập luận rằng tính tương tác, tự chủ có giới hạn và khả năng thích ứng được giáo viên và người học đọc khác nhau: giáo viên cân nhắc tính chủ động với quyền uy nghề nghiệp và vị trí quan hệ, người học cân nhắc nó với tự chủ và phụ thuộc ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj và Gupta, 2026]]). Bài đề xuất rằng khoảng cách quyền lực và chuẩn mực quyền uy tri thức mở rộng khoảng cách đó, và tạo ra tám mệnh đề mà không kiểm định. Khi triển khai, hành vi được người học đọc là hợp tác có thể được giáo viên đọc là thay thế, và một chính sách tán thành không giải quyết cả hai cách nhìn.
+
+Một tổng quan PRISMA trên 22 nghiên cứu cho thấy các tác tử AI trong môi trường học tập nhập vai đảm nhận bốn vai trò — dựng giàn giáo, điều phối, đánh giá và đồng hành — thường là hơn một vai trò cùng lúc ([[ding-song-ai-agents-immersive-learning-review-2026|Ding và Song]]). Những thách thức được báo cáo tập trung vào độ ăn khớp giữa vai trò của tác tử và nhiệm vụ học tập, cùng độ trễ, gánh nặng vật lý và tích hợp nền tảng. Tổng quan vạch ra một không gian thiết kế thay vì ước lượng hiệu ứng.
 
 ## Thiết kế và đánh giá các hệ thống tác tử
 

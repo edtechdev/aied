@@ -1,7 +1,7 @@
 ---
 title: "Mất kỹ năng (Deskilling)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-12-10T23:59:07-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 translation_of: "concepts/deskilling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -61,6 +61,8 @@ Nghiên cứu thứ hai lớn hơn và có tính chẩn đoán cao hơn. Một t
 
 Cặp nghiên cứu đó là bằng chứng mạnh nhất hiện có, và đáng để nêu rõ các giới hạn của nó. Cả hai đều trong tầm ngắn và đặc thù theo nhiệm vụ, cả hai đều liên quan đến luyện tập chứ không phải công việc chuyên môn, và không nghiên cứu nào theo dõi ai đó vượt ra ngoài một phiên kiểm tra.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali và cộng sự (2025)]] ánh xạ mất mát lên chính khuôn khổ năng lực của một nghề. Rà soát tài liệu y khoa đối chiếu với các năng lực PACES của các Royal Colleges, họ thấy 12 trong 17 mối quan ngại được báo cáo rơi vào những kỹ năng lâm sàng có tên — khám thực thể, chẩn đoán phân biệt, phán đoán lâm sàng, giao tiếp — và phần còn lại nằm ngoài mọi hạng mục năng lực, ở công việc vận hành và công việc đặc thù AI. Cơ chế của họ là mất cơ hội chứ không phải lười biếng: học viên mất đi hỗn hợp ca bệnh vốn xây dựng kỹ năng đó, nên thiếu hụt nằm ở hệ thống đào tạo chứ không ở cá nhân.
+
 ## Chiếc thang: những bước nào một người có thể chuyển giao
 
 [[prior-knowledge|Kiến thức trước đó]] quyết định một nhiệm vụ là bậc cao hay thường quy đối với người thực hiện nó. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] xây dựng *chiếc thang giảm tải* trên quan sát đó: khi kinh nghiệm tích lũy, nhiều bước trở nên thường quy và có thể được ủy thác, giải phóng thời gian cho công việc mà giáo dục coi trọng. Chiếc thang dừng ở phần lõi mà một người phải tiếp tục làm để đạt tới [[evaluative-judgment|phán đoán đánh giá]] đối với đầu ra của công cụ.
@@ -83,6 +85,8 @@ Nghiên cứu thứ tư của họ làm phức tạp thêm sự trấn an. Khi �
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim và cộng sự (2026)]] đổi tên vấn đề trong [[medical-education|giáo dục y khoa]] thành phân loại sai thay vì lạm dụng, và tách thất bại thành mất kỹ năng, không bao giờ có kỹ năng và có kỹ năng sai. Khuôn khổ SCAN của họ hỏi một nhiệm vụ nhất định có thể chịu được chế độ tương tác nào, điều đặt quyết định ở cấp độ con người và nhiệm vụ thay vì cấp độ nhóm thuần tập.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila và cộng sự (2023)]] lần theo vòng lặp bên trong một hãng kế toán. Phần mềm xử lý các chênh lệch khấu hao một cách âm thầm, các kế toán viên mất khả năng tự tính chúng, và chính độ tin cậy chứ không phải sự cố hỏng đã dẫn đến mất mát: hệ thống đúng, nên không ai kiểm tra, và việc kiểm tra teo dần. Cách họ lý giải các biện pháp khắc phục là phần quan trọng cho thiết kế, vì việc dẫn dắt có ý thức chỉ trả công sau một độ trễ trong khi sự phụ thuộc trả công ngay, nên ở đâu không có gì đối trọng thì vòng lặp nhanh sẽ thắng.
+
 ## Khoảng trống đo lường
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] gọi tên điều gần như chưa ai đo: điều xảy ra sau khi trợ lý bị rút đi trong nhiều ngày hoặc nhiều tuần. Bài báo đề xuất một đường cong rửa trôi với các tham số ước lượng được, bốn kết cục định tính (phục hồi đàn hồi, cao nguyên một phần, giàn giáo tiềm ẩn, phục hồi quá mức) và sáu dự đoán có thể bị bác bỏ. Nó không báo cáo dữ liệu của riêng mình. [[favero-critical-ai-tutors-empower-enslave-2025|Bài quan điểm của Favero (2025)]] đặt ra từ vựng mà các nghiên cứu sau này kiểm tra, cảnh báo về một thế hệ người học bị teo nhận thức mà không đưa ra bằng chứng về một thế hệ như vậy.
@@ -95,6 +99,8 @@ Công cụ không quyết định hướng đi; chế độ tương tác mới q
 
 Hai cơ chế có thể kiểm tra được chứ không chỉ là khát vọng. Làm cho hệ quả hiển hiện trước mỗi lựa chọn đã cắt việc giảm tải và nâng thành công không có trợ giúp về sau, điều biến chính quyết định thành bài học. Đòi hỏi một câu hỏi cụ thể là cơ chế còn lại: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] chỉ can thiệp khi một câu hỏi quá mơ hồ, và định nghĩa [[help-seeking|việc tìm kiếm trợ giúp]] có mục tiêu bằng thành phần kiến thức mà sinh viên cần và loại giàn giáo họ muốn.
 
+Một rà soát cấp quốc gia đi đến cùng kết luận từ hướng ngược lại. Qua tám câu hỏi về tác động của AI lên con người, Viện An ninh AI của Anh thấy hiệu ứng học tập ròng phụ thuộc vào cách dùng công cụ ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield và cộng sự, 2026]]). Rà soát dự kiến hai hệ quả: bất bình đẳng mở rộng giữa những sinh viên biến công cụ thành sự tăng tốc và những người đầu hàng trước nó, và sự dịch chuyển về những năng lực mà một văn bằng báo hiệu. Rà soát coi hiệu ứng rút trợ giúp là đã được xác lập và mất kỹ năng vĩnh viễn là chưa được chứng minh.
+
 Một lưu ý thuộc về đây. [[hahn-ai-worked-examples-physics-undergraduate-2026|Một ví dụ được giải thông minh do chatbot cung cấp]] trong một khóa điện động lực học [[undergraduate-education|đại học]] không tạo ra lợi thế học tập nào so với một ví dụ tĩnh; chỉ tính khả dụng tăng lên. "Có AI hỗ trợ" tự nó không phải là thành phần tác động.
 
 ## Sử dụng AI giỏi là một kỹ năng phải được dạy
@@ -102,6 +108,8 @@ Một lưu ý thuộc về đây. [[hahn-ai-worked-examples-physics-undergraduat
 Điều phối một hệ thống người–AI là một năng lực tự thân, mà khuôn khổ Tài sản Nhận thức Chung gọi là Thành thạo Phân tán. Nó không miễn phí, và nó không phổ quát. Năng lực kiểm chứng dự báo khả năng tự điều chỉnh siêu nhận thức trong cùng nghiên cứu 533 sinh viên đó (.167) nhưng không dự báo trực tiếp tư duy phản biện hay giải quyết vấn đề.
 
 Vị thế trung thực là [[ai-literacy|năng lực AI]] làm giảm rủi ro mà không xóa bỏ nó. Những phần quan trọng thì hẹp và có thể dạy được: biết điều gì nên ủy thác, cách kiểm tra kết quả, và khi nào nên ngừng hỏi. [[trust-calibration|Hiệu chỉnh niềm tin]] và [[evaluative-judgment|phán đoán đánh giá]] gọi tên cùng năng lực đó từ những hướng khác, và kết quả về phản hồi siêu nhận thức cho thấy một lời nhắc ngắn ở đúng thời điểm lựa chọn có thể làm nó dịch chuyển.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] làm rõ mục tiêu giảng dạy cho phẫu thuật. Tầng dễ bị bào mòn là sự giám sát nhận thức — nhận ra rằng một lớp phủ, một lời nhắc hay một cảnh báo là sai — chứ không phải điều khiển thủ công, nên việc ghi đè được viết thành một năng lực được chấm bậc với các hành vi quan sát được, chấm theo cả hai chiều: chấp nhận lời khuyên tốt và bác bỏ lời khuyên tồi. Bài báo là một quan điểm, không có học viên hay thước đo kết cục, nên chương trình này là một đề xuất chứ không phải một can thiệp đã được kiểm định.
 
 ## Thiết kế để chống lại việc mất kỹ năng
 

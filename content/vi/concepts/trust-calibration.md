@@ -1,7 +1,7 @@
 ---
 title: "Hiệu chuẩn niềm tin (Trust Calibration)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T23:59:07-05:00"
+updated: "2026-12-12T17:53:10-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Việc phát triển công cụ đang bắt đầu giải quyết trực tiếp 
 Niềm tin chưa hiệu chuẩn có hai dạng. **Tin tưởng quá mức** (chấp nhận đầu ra của AI mà không kiểm chứng) tạo ra sự chấp nhận thiếu phê phán được ghi nhận trong nghiên cứu về [[cognitive-offloading|Phụ thuộc quá mức]] và [[cognitive-offloading|giảm tải nhận thức]], đồng thời làm trầm trọng thêm [[hallucination-risk|rủi ro ảo giác]] của những sai sót đầy tự tin. **Tin tưởng quá ít** (né tránh AI hoàn toàn) đánh mất những lợi ích chính đáng. Cả hai bắt nguồn từ cùng một gốc: niềm tin dựa trên diện mạo thay vì bằng chứng. Nghiên cứu về [[misconceptions|những hiểu lầm]] cho thấy sinh viên thường mặc định tin tưởng quá mức vì họ cho rằng một AI "nghe có vẻ đúng" là đúng.
 
 Niềm tin cao hơn không mua được phán đoán tốt hơn: trong 432 sinh viên đại học giải các bài toán Python với những gợi ý AI chính xác và cố ý gây nhầm lẫn, niềm tin lớn hơn dự báo sự phụ thuộc phù hợp *thấp hơn* (r = -.42), sinh viên chấp nhận 86.03% các khuyến nghị gây nhầm lẫn, và mối quan hệ này được điều tiết bởi [[ai-literacy|năng lực AI]] và nhu cầu nhận thức ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+Hiệu chuẩn còn có một chiều thời gian mà thước đo một lượt bỏ sót. Trong [[vals-ai-teen-conversation-safety-2026|đánh giá của Vals AI (2026)]] trên 648 cuộc trò chuyện mô phỏng với thanh thiếu niên, 111 trong 178 cuộc thất bại vẫn có lời khuyên đúng từ sớm về việc tìm bác sĩ hoặc người lớn đáng tin cậy. Câu trả lời không an toàn đến muộn hơn trung vị năm lượt. Vì thế người chấm hay người đọc lấy mẫu một lượt không thể phân biệt mô hình được hiệu chuẩn với mô hình cứ đồng ý mà trôi dần ra khỏi ranh giới.
 
 Thứ tự của phán đoán quan trọng không kém thói quen. Trong một thí nghiệm giám sát an toàn với 416 người chấm đánh giá 3,957 mục, việc cho xem các ứng viên mô hình trước khi con người ghi lại câu trả lời đã cắt độ chính xác của người chấm trên những mục mà mô hình làm sai từ 36.7% xuống 20.6%, trong khi độ chính xác trên những mục mô hình làm đúng tăng 7.3 điểm ([[shi-human-ai-complementarity-safety-2026|Shi và cộng sự, 2026]]). Việc kiểm chứng được thực hiện sau khi đọc câu trả lời là một phép kiểm tra sự đồng thuận, không phải tính đúng đắn.
 
@@ -126,6 +128,10 @@ Hiệu chuẩn niềm tin là trọng tâm của [[ai-literacy|năng lực AI]] 
 - **Sự phụ thuộc là một quyết định được định giá, không chỉ một niềm tin.** Trong một phép đánh giá 324 tình huống, năm trong bảy mô hình đã mua việc kiểm chứng với giá trị thông tin kỳ vọng bằng không hoặc mua quá mức các biện pháp bảo vệ, và việc cung cấp các xác suất hậu nghiệm tường minh đã sửa một số lỗi trong khi tạo ra những lỗi khác ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
 
 Kiểm chứng cũng là phía quan sát được của hiệu chuẩn, và nay nó có thể đo được như một khuynh hướng. [[lau-critical-thinking-ai-use-scale-2026|Lau và cộng sự (2026)]] báo cáo rằng người trưởng thành kiểm chứng các khẳng định của AI thường xuyên hơn và qua nhiều đường hơn cũng đánh giá tính xác thực chính xác hơn trong một nhiệm vụ kiểm tra dữ kiện với chatbot, kể cả khi công cụ không cung cấp nguồn nào dùng được. Thang đo của họ tách khuynh hướng kiểm tra khỏi động lực hiểu và khỏi sự phản tư về các hệ quả của AI, điều cho phép nghiên cứu hiệu chuẩn phân biệt một người dùng kiểm tra như thói quen với một người chỉ kiểm tra khi nhiệm vụ làm cho việc kiểm chứng trở nên nổi bật.
+
+Tỷ lệ chấp nhận là cách tóm tắt sai về một công cụ hỗ trợ quyết định, vì nó không phân biệt được sự phụ thuộc phù hợp với sự cả tin. [[appropriate-reliance-ai-advice-2023|Schemmer và cộng sự (2023)]] định nghĩa sự phụ thuộc phù hợp là mức phụ thuộc tương đối vào AI nhân với việc quyết định đó có đúng hay không, rồi cho thấy hai chiều hành xử ra sao khi có giải thích: sự phụ thuộc đúng tăng từ 29.59% lên 38.87% trong khi mức tự phụ thuộc tương đối giữ ở 69.45%, nên công cụ cải thiện khả năng phân biệt chứ không chỉ làm tăng sự phục tùng. Nghiên cứu hiệu chuẩn chỉ báo cáo niềm tin đã bỏ lỡ nửa còn lại của cấu trúc, nửa mang chi phí của quyết định sai.
+
+Thứ làm dịch chuyển sự phụ thuộc có thể là nhãn chứ không phải lập luận. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner và Schreck (2024)]] đưa cùng một lời khuyên dưới nhãn AI và nhãn chuyên gia trong trò chơi niềm tin: chỉ việc gán cho AI làm dịch chuyển sự hợp tác, người tham gia làm theo trái với niềm tin họ đã nêu về đối tác, và các nhánh AI kết thúc thấp hơn đối chứng 22%. Thứ thay đổi không phải niềm tin nêu ra mà là lựa chọn, nên một bảng hỏi về niềm tin có thể bỏ sót chi phí mà quyết định thực sự mang theo.
 
 ## Những hàm ý cho thực tiễn
 

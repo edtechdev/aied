@@ -1,7 +1,7 @@
 ---
 title: "Đánh giá tổng kết (Summative Assessment)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-12T17:59:13-05:00"
 type: concept
 assessment: [assessment, authentic-assessment, summative-assessment, educational-measurement, academic-integrity]
 level: [higher ed, k 12]
@@ -9,7 +9,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: "concepts/summative-assessment"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -79,7 +79,7 @@ Tài liệu về đánh giá nhất quán nhấn mạnh rằng [[assessment|đá
 - **Chấm điểm tự động cần được soi xét về đo lường tâm lý:** dùng LLM để chấm các kỳ thi có hệ quả cao đòi hỏi đánh giá độ tin cậy, tính công bằng và độ hiệu lực, không chỉ độ chính xác.
 - Sai sót trong chấm điểm cũng phụ thuộc vào mức điểm: trên 32 bài thi y tế công cộng, các LLM tránh hai đầu của thang điểm — không có điểm E hay F nào xuất hiện ở chế độ nhanh — trong khi mô hình tốt nhất khớp chính xác với điểm của con người ở 50.0% và trong khoảng ±1 mức điểm ở 90.6% ([[llm-grading-assistants-public-health-2026|Brevik và cộng sự (2026)]]).
 - **AI cũng có thể tạo ra bài thi:** việc tạo bài thi và nhiệm vụ có AI hỗ trợ là một ứng dụng thiết kế đánh giá tổng kết đang mới hình thành, và bản thân nó cần được đánh giá chất lượng.
-- **Hãy xem lại mục đích của việc cho điểm, không chỉ hình thức.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais và Galy (2026)]] phê phán cách cho điểm tổng kết, chuẩn hóa theo phân phối truyền thống vì nó khuyến khích việc học hời hợt, phân mảnh, cho sinh viên ít quyền kiểm soát và minh bạch, gây hại cho [[motivation|động lực]] nội tại, nuôi dưỡng căng thẳng và [[well-being|lo âu]], và duy trì các bất bình đẳng trong khi phần lớn chỉ đánh giá khả năng ghi nhớ thay vì ứng dụng thực tế. Họ định vị việc đánh giá lại, [[mastery-learning|chấm điểm theo chuẩn]] và việc bỏ cho điểm (ungrading) như những đổi mới tập trung vào cho điểm có thể làm dịu thực hành nặng tính tổng kết, đồng thời thừa nhận chúng vẫn còn ở rìa trong [[business-education|giáo dục quản trị]] vì những rào cản quy phạm — chấm theo đường cong, tín hiệu bên ngoài (bảng xếp hạng, thực tập, kiểm định) và tư duy công cụ của sinh viên — và khuyến nghị thử nghiệm từng bước với sự hỗ trợ của thể chế.
+- **Hãy xem lại mục đích của việc cho điểm, không chỉ hình thức.** [[mesny-innovative-assessment-grading-management-2026|Mesny, Roberge-Maltais và Galy (2026)]] phê phán cách cho điểm tổng kết, chuẩn hóa theo phân phối truyền thống vì nó khuyến khích việc học hời hợt, phân mảnh, cho sinh viên ít quyền kiểm soát và minh bạch, gây hại cho [[motivation|động lực]] nội tại, nuôi dưỡng căng thẳng và [[well-being|lo âu]], và duy trì các bất bình đẳng trong khi phần lớn chỉ đánh giá khả năng ghi nhớ thay vì ứng dụng thực tế. Họ định vị việc đánh giá lại, [[mastery-learning|chấm điểm theo chuẩn]] và việc bỏ cho điểm (ungrading) như những đổi mới tập trung vào cho điểm có thể làm dịu thực hành nặng tính tổng kết, đồng thời thừa nhận chúng vẫn còn ở rìa trong [[business-education|giáo dục quản trị]] vì những rào cản quy phạm — chấm theo đường cong, tín hiệu bên ngoài (bảng xếp hạng, thực tập, kiểm định) và [[mindset|tư duy]] công cụ của sinh viên — và khuyến nghị thử nghiệm từng bước với sự hỗ trợ của thể chế.
 
 ## Những hiểu lầm phổ biến
 

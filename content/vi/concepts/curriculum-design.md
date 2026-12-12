@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế chương trình (Curriculum Design)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-12-10T23:42:20-05:00"
+updated: "2026-12-12T17:53:59-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -42,6 +42,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Giới thiệu
 
 Thiết kế chương trình giải quyết câu hỏi *cái gì* của giáo dục ở cấp chương trình, bổ trợ cho [[learning-design|thiết kế học tập]] vốn giải quyết câu hỏi *như thế nào* ở cấp khóa học. Nghiên cứu khám phá cách AI đang định hình lại chương trình qua các ngành học — từ kỹ thuật phần mềm đến kiến trúc đến giáo dục xanh — và cách các nhà giáo dục đang thiết kế chương trình nhúng năng lực AI mà không đánh đổi nền tảng ngành học.
+
+Một kiến trúc cho việc phát triển khóa học có AI hỗ trợ ghi lại quyết định nào đến từ giảng viên, quyết định nào từ mô hình, và mỗi quyết định dựa trên bằng chứng nào ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Tiền đề của nó là khi một mô hình lần lượt tác động vào chuẩn đầu ra, học liệu và đánh giá, thứ bị bào mòn là nguồn gốc của quyết định chứ không phải chất lượng đầu ra. Bài báo trình bày thiết kế và nói rõ rằng nó không kiểm nghiệm liệu thiết kế đó có cải thiện khóa học hay không.
 
 ## Các chủ đề nghiên cứu chính
 

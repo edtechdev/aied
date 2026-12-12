@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục tâm lý học (Psychology Education)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-12T17:56:31-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -12,7 +12,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: "concepts/psychology-education"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,7 @@ Tách bạch hai điều đó chính là toàn bộ vấn đề AI của ngành.
 
 ## Vì sao tâm lý học chiếm ưu thế trong tài liệu
 
-Ba điều kiện giải thích khối lượng ấy. Các khoa tâm lý học vận hành những nhóm người tham gia, nên việc tuyển vài trăm sinh viên đại học để hoàn thành một khảo sát gần như không tốn gì. Học thuật về dạy và học đã được thiết lập vững chắc trong ngành, điều cho giảng viên một con đường công bố công trình ở cấp khóa học mà y học và luật chủ yếu phải đi qua con đường kiểm định. Và những cấu trúc lý thuyết mà ngành nghiên cứu — động lực, tự hiệu quả, phản hồi, [[critical-thinking|tư duy phản biện]] — cũng chính là những cấu trúc mà tài liệu về AI muốn đo lường, khiến tâm lý học trở thành nơi tự nhiên để phát triển và kiểm định các công cụ đo.
+Ba điều kiện giải thích khối lượng ấy. Các khoa tâm lý học vận hành những nhóm người tham gia, nên việc tuyển vài trăm [[undergraduate-education|sinh viên đại học]] để hoàn thành một khảo sát gần như không tốn gì. Học thuật về dạy và học đã được thiết lập vững chắc trong ngành, điều cho giảng viên một con đường công bố công trình ở cấp khóa học mà y học và luật chủ yếu phải đi qua con đường kiểm định. Và những cấu trúc lý thuyết mà ngành nghiên cứu — động lực, tự hiệu quả, phản hồi, [[critical-thinking|tư duy phản biện]] — cũng chính là những cấu trúc mà tài liệu về AI muốn đo lường, khiến tâm lý học trở thành nơi tự nhiên để phát triển và kiểm định các công cụ đo.
 
 Kết quả là một khối tài liệu trong đó ngành học là bối cảnh chứ không phải đối tượng. Một khảo sát trên 991 sinh viên đại học ở năm trường đại học, trong đó 300 người là sinh viên chuyên ngành tâm lý học, cho bạn biết sinh viên nói chung dùng AI như thế nào; nó không cho bạn biết liệu một tấm bằng tâm lý học có nên yêu cầu một khóa thống kê trong đó công cụ bị cấm hay không. Cả hai câu hỏi đều đáng đặt ra, và câu thứ hai chính là mục đích của sự phân biệt này.
 
@@ -65,6 +65,8 @@ Tâm lý học lâm sàng là nơi AI bước vào như một câu hỏi nghề 
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya và Brown]] dùng GPT-4o như một khách hàng mô phỏng cho học viên tham vấn. Chín bản ghi hội thoại và một nhóm thảo luận bốn người là bằng chứng mỏng, nhưng mô thức thì cụ thể: [[simulation|trình mô phỏng]] làm giảm lo âu về hiệu năng và xây dựng sự tự tin, trong khi khách hàng đồng ý quá dễ dàng, không mang sắc thái cảm xúc nào và giữ trung tính về văn hóa — loại bỏ đúng những động lực kháng cự và bản sắc mà việc đào tạo tham vấn tồn tại để luyện tập.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] mô hình hóa 286 sinh viên tâm lý học và học viên tâm lý trị liệu trên sáu lĩnh vực và tìm thấy ba đến bốn lớp tiềm ẩn ở mỗi lĩnh vực. Không có một học viên trung bình: hoài nghi, lo âu học tập, lo âu nghề nghiệp và lo ngại rủi ro tạo thành những cấu hình riêng biệt, và các cấu hình khác nhau tùy theo công cụ là đồ hỗ trợ phản hồi hay hệ thống khuyến nghị điều trị.
+
+Một nghiên cứu khách hàng mô phỏng thứ hai chuyển từ lo âu sang đánh giá. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez và González-Martín (2026)]] cho 21 sinh viên năm cuối phỏng vấn một bệnh nhân do LLM thủ vai và chấm thang sàng lọc Columbia: sự tự tin tăng lên, nhưng 38.1% xếp bệnh nhân xuống dưới mức nguy cơ cao, và việc mã hóa bản ghi tách các lỗi thành hai loại — những câu hỏi không bao giờ được hỏi và những tiết lộ về sau bị rút lại.
 
 ## Điều sinh viên tâm lý học biết, tin và làm
 

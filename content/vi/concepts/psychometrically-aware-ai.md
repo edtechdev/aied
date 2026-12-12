@@ -1,13 +1,13 @@
 ---
 title: "AI nhận thức tâm trắc học (Psychometrically Aware AI)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: "concepts/psychometrically-aware-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ Khi các hệ thống AI ngày càng chấm điểm phản hồi, dự báo đ�
 - **Một nhãn có thể đo nhiều hơn, hoặc ít hơn, điều nó gọi tên.** Việc nhúng 55 cấu trúc và 272 mục của 12 công cụ [[ai-literacy|năng lực AI]] làm nổi lên các cặp "jangle" (cùng nhãn, đo lường khác nhau) và các cặp "jingle" (nhãn khác nhau, cách diễn đạt gần như trùng khớp), khôi phục độ tin cậy ở r = 0.49, một kiểm tra trước khi thu thập để xem các phân biệt cấu trúc có sống sót vào cách diễn đạt mục hỏi hay không ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He và cộng sự (2026)]]).
 - **Một thang đo sự phụ thuộc từ chối neo vào kết quả.** Bốn nhân tố — sử dụng phản tư, thận trọng, thiếu suy nghĩ và cộng tác — xuất hiện từ 800 phản hồi và giữ vững trên một nhiệm vụ có hình dạng khác (CFI = .91), đo hành vi theo từng khoảnh khắc nhiệm vụ thay vì dán nhãn nó tốt hay xấu ([[genai-reliance-scale-problem-solving-2026|Hou và cộng sự (2025)]]).
 - **Các quy trình năng lực tiềm ẩn và việc đặt chuẩn:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi và cộng sự (2026)]] cung cấp một mẫu cụ thể cho việc chấm điểm nhận thức tâm trắc học trong một kỳ thi quốc gia. Điểm các mục [[rubrics|rubric]] không bao giờ được cộng trực tiếp mà được đưa vào một mô hình [[item-response-theory|IRT]] có các ước lượng năng lực tiềm ẩn được cắt bằng phương pháp đặt chuẩn Bookmark thành Đạt / Gần đạt / Chưa đạt, với việc đỗ đòi hỏi ít nhất hai phần Đạt và phần còn lại ít nhất Gần đạt. Các tác giả đã tái tạo quy trình đó ở dạng tự động (xác suất 67% trả lời đúng ít nhất 7 mục rubric cho ngưỡng dưới và ít nhất 10 cho ngưỡng trên), cho phép so sánh điểm mục của AI và con người theo cùng các tiêu chí quyết định thay vì chỉ dựa vào mức đồng thuận thô.
-- **Một mô hình có thể trông như đã hiệu chuẩn trong khi chủ yếu dự báo một nhãn.** Việc yêu cầu GPT-4o và Gemini 2.0 Flash suy ra các chiều phong cách học tập từ hội thoại của 153 sinh viên đại học tạo ra độ chính xác trung bình mà độ thu hồi theo từng lớp cho thấy thực chất là dự báo theo nhãn chiếm ưu thế, với người học Intuitive và Global bị nhận diện thiếu và [[prompt-engineering|đặt prompt]] few-shot đôi khi khuếch đại thiên kiến thay vì loại bỏ nó ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi và Robb (2026)]]).
+- **Một mô hình có thể trông như đã hiệu chuẩn trong khi chủ yếu dự báo một nhãn.** Việc yêu cầu GPT-4o và Gemini 2.0 Flash suy ra các chiều phong cách học tập từ hội thoại của 153 [[undergraduate-education|sinh viên đại học]] tạo ra độ chính xác trung bình mà độ thu hồi theo từng lớp cho thấy thực chất là dự báo theo nhãn chiếm ưu thế, với người học Intuitive và Global bị nhận diện thiếu và [[prompt-engineering|đặt prompt]] few-shot đôi khi khuếch đại thiên kiến thay vì loại bỏ nó ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi và Robb (2026)]]).
 
 ## Các liên hệ
 

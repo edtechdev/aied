@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết Tự quyết (Self-Determination Theory)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-12T17:57:04-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -9,7 +9,7 @@ technology: [affective-computing]
 audience: [learners]
 confidence: high
 translation_of: "concepts/self-determination-theory"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,7 @@ Một nghiên cứu phỏng vấn tại một địa điểm duy nhất với m�
 
 Tự chủ, chứ không phải sự dễ dàng, mới là thứ mang lại lợi ích động lực ở đây. Một [[rct|RCT]] ba nhánh phát hiện một gia sư giữ lại gợi ý, tức giữ cho người học tự xây dựng lời giải, là nhánh duy nhất làm tăng động lực nội tại (2.82 so với 2.42), trong khi ChatGPT không hạn chế, vốn cung cấp luôn đáp án, thì không (2.64, p = .076) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner và cộng sự (2026)]]).
 
-Một phép kiểm cấu hình làm sắc nét thêm điểm này: ở 498 sinh viên y khoa, việc dùng GAI chỉ liên hệ yếu với sự thỏa mãn nhu cầu (β = 0.155) và tỏ ra không cần thiết cho mức tham gia cao, trong khi sự thỏa mãn nhu cầu năng lực là điều kiện cốt lõi trong cấu hình mạnh nhất ([[genai-learning-engagement-medical-undergraduates-2026|He và cộng sự (2026)]]).
+Một phép kiểm cấu hình làm sắc nét thêm điểm này: ở 498 [[undergraduate-education|sinh viên]] y khoa, việc dùng GAI chỉ liên hệ yếu với sự thỏa mãn nhu cầu (β = 0.155) và tỏ ra không cần thiết cho mức tham gia cao, trong khi sự thỏa mãn nhu cầu năng lực là điều kiện cốt lõi trong cấu hình mạnh nhất ([[genai-learning-engagement-medical-undergraduates-2026|He và cộng sự (2026)]]).
 
 Ở cấp độ tập thể, [[kaya-ssrl-sdt-chatgpt-mathematical-modeling-2026|Kaya & Yildiz Durak (2026)]] phân loại 18 hoạt động mô hình hóa toán học có ChatGPT-4o trung gian theo tự chủ, năng lực và kết nối mang tính tập thể, song song với các đặc điểm [[sociocultural-learning|điều tiết được chia sẻ về mặt xã hội]]. ChatGPT-4o được đánh giá là hiệu quả với năng lực và tự chủ nhưng hạn chế ở kết nối, và ít hoạt động trực tiếp nhắm tới chiều này.
 

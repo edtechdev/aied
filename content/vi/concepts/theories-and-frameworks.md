@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-12T17:59:02-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Những lý thuyết này giải thích cơ chế: chúng gọi tên các bộ p
 - **[[tpack|TPACK]]** — kiến thức giáo viên hòa trộn công nghệ, sư phạm và nội dung; khuôn khổ mặc định cho các nghiên cứu AI hướng đến giáo viên.
 - **[[bloom-taxonomy|Phân loại của Bloom]]** — từ vựng dùng chung cho yêu cầu nhận thức của nhiệm vụ, dùng để mã hóa mục và sắp xếp chúng; trong AI trong giáo dục nó đã trở thành vấn đề đo lường không kém gì vấn đề thiết kế.
 - **[[technology-acceptance-model|Các mô hình chấp nhận]]** — ý định như một hàm của nhận thức hữu ích và tính dễ dùng. Được dùng rộng đến mức việc lĩnh vực dựa vào ý định thay vì hành vi đã trở thành một phê phán thường trực. [[theory-of-planned-behavior|Lý thuyết hành vi có kế hoạch]] là nửa còn lại của gia đình lý thuyết đó: nó giữ lại kỳ vọng xã hội mà các mô hình chấp nhận bỏ qua, và giải thích những khoảng cách giữa ý định và hành vi mà chỉ nhận thức hữu ích không thể giải thích.
-- **Mô hình xác nhận kỳ vọng (ECM)** — sự hài lòng là xác nhận của các kỳ vọng trước đó, với việc tiếp tục sử dụng thay vì việc chấp nhận ban đầu là kết quả. Trong một đợt thí điểm phương pháp luận xã hội học một học kỳ với 24 sinh viên đại học, 87% đánh giá Copilot tốt hoặc rất tốt và 91% sẽ giới thiệu nó, nhưng chỉ 57% dự định tiếp tục dùng ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Khoảng cách đó chính là điểm của mô hình: một người dùng hài lòng vẫn có thể từ chối quay lại, nên sự hài lòng và việc tiếp tục cần được đo riêng.
+- **Mô hình xác nhận kỳ vọng (ECM)** — sự hài lòng là xác nhận của các kỳ vọng trước đó, với việc tiếp tục sử dụng thay vì việc chấp nhận ban đầu là kết quả. Trong một đợt thí điểm phương pháp luận xã hội học một học kỳ với 24 [[undergraduate-education|sinh viên đại học]], 87% đánh giá Copilot tốt hoặc rất tốt và 91% sẽ giới thiệu nó, nhưng chỉ 57% dự định tiếp tục dùng ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Khoảng cách đó chính là điểm của mô hình: một người dùng hài lòng vẫn có thể từ chối quay lại, nên sự hài lòng và việc tiếp tục cần được đo riêng.
 - **[[icap-framework|ICAP]]** — xếp hạng sự tham gia thành thụ động, chủ động, kiến tạo, tương tác; hữu ích để hỏi một [[student-ai-interaction|tương tác với AI]] thực sự cho phép chế độ nào.
 - **[[samr-model|SAMR]]** — từ thay thế đến tái định nghĩa. Phổ biến như một câu chuyện về độ chín, yếu như một công cụ đo lường.
 - **[[universal-design-for-learning|Thiết kế phổ quát cho học tập]]**, **[[inclusive-learning|học tập bao trùm]]** và **[[accessibility|khả năng tiếp cận]]** — các khung thiết kế về việc ai được phục vụ, và là những khung thường được viện dẫn nhất trong công việc về khuyết tật và [[equity-in-ai-education|công bằng]].
@@ -125,6 +125,8 @@ Hai trang lân cận được cố ý dành cho một vấn đề khác. [[philo
 Khuôn khổ không phải bằng chứng. Chúng thường được vay mượn từ các bối cảnh trước LLM và được bản địa hóa bởi người áp dụng, chúng có thể hoạt động như thương hiệu, và các mô hình theo giai đoạn mời gọi việc chấp nhận theo kiểu đánh dấu ô, báo cáo sự dịch chuyển qua các cấp độ thay vì báo cáo việc học. Những khẳng định dựa trên một khuôn khổ nên được đọc cùng [[limitations-in-aied-research|các hạn chế xuyên suốt của lĩnh vực]], [[assessment-validity|tính hợp lệ]] của bất cứ thứ gì đo kết quả, và những giới hạn đã biết của [[self-report-measures|tự báo cáo]].
 
 Sự ăn khớp giữa cơ chế và lý thuyết vẫn có thể mang tính quyết định: một tổng hợp chủ đề trên 55 nghiên cứu [[game-based-learning|học tập dựa trên trò chơi]] có AI hỗ trợ phát hiện hiệu quả phụ thuộc vào việc cơ chế AI có thực thi đúng sư phạm mà nó được tạo ra để phục vụ hay không, chứ không phụ thuộc vào độ tinh vi thuật toán ([[ai-game-based-learning-systematic-review-2026|Kaşarcı và Yurt (2026)]]).
+
+Một tổng quan tích hợp phê phán sắp xếp cách các khuôn khổ giáo dục tiếp nhận AI thành năm chế độ: ứng dụng, đặc tả theo bối cảnh, mở rộng cấu trúc, tái cấu hình quan hệ và tổng hợp dành riêng cho AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas và Kotsis]]). Sự hỗ trợ mỏng dần khi khẳng định lớn lên. Hai chế độ đầu dựa trên các minh chứng và định nghĩa lại; chế độ mở rộng dựa trên phát triển thang đo và đồng thuận chuyên gia; còn hai chế độ cuối chỉ dựa trên lập luận.
 
 ## Những hiểu lầm phổ biến
 

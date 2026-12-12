@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục tiểu học"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-12-10T22:57:49-05:00"
+updated: "2026-12-12T18:00:12-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -14,7 +14,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/primary-education"
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
@@ -39,7 +39,7 @@ Trẻ em có kỹ năng bàn phím hạn chế, [[metacognition|siêu nhận th�
 
 ## Những gì cơ sở bằng chứng có thể hỗ trợ
 
-- **Tài liệu rộng nhưng nông.** Một tổng quan 31 nghiên cứu về AI trong [[language-learning|giáo dục ngôn ngữ]] tiểu học từ 2013 đến 2025 cho thấy công trình tập trung vào nói, đọc viết, và từ vựng, trong khi ngữ pháp, nghe hiểu, và ngôn ngữ ký hiệu hầu như chưa được nghiên cứu. Phần lớn là [[qualitative-research|định tính]] hoặc [[mixed-methods-research|hỗn hợp]], với cỡ mẫu trung bình và không phân theo khối lớp.
+- **Tài liệu rộng nhưng nông.** [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir và Tiernan]] rà soát 31 nghiên cứu về [[language-learning|giáo dục ngôn ngữ]] tiểu học. Nói, đọc viết và từ vựng được chú ý nhiều nhất. Ít nghiên cứu đề cập ngữ pháp, nghe hiểu hay ngôn ngữ ký hiệu, và phần lớn dùng phương pháp [[qualitative-research|định tính]] hoặc [[mixed-methods-research|hỗn hợp]] mà không nêu khối lớp. Một trường chọn hoạt động nghe cho học sinh lớp một nên tìm bằng chứng về đúng kỹ năng và độ tuổi đó.
 
 - **Thử nghiệm ngôn ngữ tiểu học mạnh nhất vẫn chỉ khiêm tốn.** Một [[meta-analysis-systematic-review|tổng quan phạm vi]] 119 báo cáo về công cụ do AI trung gian trong tiếng Anh tiểu học bao gồm một [[rct|thử nghiệm ngẫu nhiên]] theo cụm với 217 [[multilingual-learning|học sinh học tiếng Anh]] lớp hai. Nó tìm thấy cỡ hiệu ứng .38 trên các từ được dạy và hiệu ứng không có ý nghĩa thống kê trên vốn từ chuẩn hóa và [[reading-education|đọc hiểu]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li và Zhou, 2026]]).
 
@@ -98,6 +98,8 @@ Một thiết kế chạm nhiều nhánh cùng lúc là khả thi. Trẻ tám đ
 Việc dạy đi theo logic kiến tạo, nhưng với tác tử thay vì giấy. Tác tử xuất hiện ở 15 trong 25 nghiên cứu, thiết bị thiên về phần mềm ở 8, và các hoạt động không dùng máy ở 3; Teachable Machine, Jibo, Cozmo, và Alexa cho phép trẻ huấn luyện một mô hình mà không cần viết mã. Trong 16 nghiên cứu nêu tên một khuôn khổ, 8 dùng thuyết kiến tạo hoặc kiến tạo xã hội và 6 dùng mô hình ARCS. Các nhà tổng quan đặt câu hỏi về trình tự phổ biến là dạy lập trình dựa trên quy tắc trước khi học dựa trên dữ liệu, vì học máy yêu cầu trẻ tuyển chọn ví dụ thay vì viết quy tắc.
 
 Điều được tính là bằng chứng thì mỏng hơn điều được dạy. Khảo sát xuất hiện ở 19 trong 25 nghiên cứu, thường là các mục hỏi một lần về mức sẵn sàng hoặc ý định, và chỉ 15 trong 25 báo cáo bất kỳ kết quả học tập nào. Phỏng vấn (11) và [[rubrics|rubric]] cho sản phẩm (8) là nơi sự hiểu khái niệm xuất hiện. Đây là nền móng bên dưới thang [[self-assessment|tự đánh giá]] đã kiểm định ở trên: một công cụ vững chắc cho năng lực được cảm nhận, trong một tài liệu hiếm khi kiểm nghiệm năng lực được thể hiện.
+
+Sự tiếp nhận và việc học cũng đòi những câu hỏi khác nhau. Ở Đài Loan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang và Wu]] thấy học sinh 9–12 tuổi đánh giá một sách hướng dẫn AI tiểu học thuận lợi hơn so với học sinh lớn hơn đánh giá một ấn bản khác sau khoảng 30 phút sử dụng. Độ tuổi, ấn bản và hướng dẫn của giáo viên biến thiên cùng nhau. Một trường có thể dùng những đánh giá đó để chọn hoạt động đưa vào thử nghiệm, rồi kiểm tra xem trẻ làm được gì một cách độc lập.
 
 Một bản đồ hệ thống về nghiên cứu khoa học ở tiểu học đi đến cùng vấn đề từ một kho ngữ liệu khác. Trên 103 ấn phẩm được chỉ mục trong Scopus từ 2023 đến đầu năm 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita và Putra (2026)]] tìm thấy các kết quả đầu ra mở rộng sang lãnh địa cảm xúc và điều tiết trong khi các kết quả nhận thức luận vẫn mỏng. Ít nghiên cứu hỏi liệu trẻ có thể tách quan sát khỏi suy luận hay đánh giá giới hạn của một khẳng định do AI tạo ra. Cảnh báo về đánh giá của họ đặc thù cho nhóm tuổi này: các nhiệm vụ thực hành ở cuối tiểu học cho ra những giải thích một phần, tranh vẽ, và cử chỉ, và một người chấm đánh dấu một câu trả lời có tính phát triển tích cực là sai sẽ xóa bỏ giá trị định hình của nó. Những người đóng góp cho cả hai tài liệu đều tập trung ở Trung Quốc, Hoa Kỳ, và Hồng Kông, và tổng quan về tiểu học bổ sung một khoảng cách giới, với trẻ trai báo cáo sự tự tin và mức sẵn sàng cao hơn (Dai và cộng sự, 2020, như được báo cáo trong Yim và Su).
 

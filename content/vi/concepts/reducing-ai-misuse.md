@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 translation_note: "*Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*"
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ connected_podcasts: [design-dont-detect]
 
 Khái niệm này dựa trên bằng chứng rằng lạm dụng AI gây tổn hại thực sự cho việc học bền vững - khoảng cách giữa hiệu năng và việc học được ghi lại trong [[ai-misuse-learning-harm]] - ngay cả khi nó làm phồng hiệu năng tức thời. Do đó các can thiệp nhắm vào những cơ chế của tổn hại đó: sao chép đáp án, [[cognitive-offloading|giảm tải nhận thức]], sự xói mòn động lực, và việc dịch chuyển việc học. Chúng không loại trừ lẫn nhau; một cách tiếp cận vững chắc kết hợp một nền tảng cấu trúc với việc xây dựng năng lực mang tính giáo dục.
 
-Cơ chế mà việc lạm dụng hình thành nay đã có một chuỗi được đo lường đứng sau. [[guo-overreliance-genai-feedback-2026|Guo và Dong (2026)]] khảo sát 600 sinh viên đại học và phát hiện tải nhận thức được cảm nhận dự đoán việc giảm tải nhận thức ở β = 0.844 trong nhóm giám sát thấp và β = 0.840 trong nhóm giám sát cao. Việc giảm tải sau đó dự đoán sự phụ thuộc quá mức vào phản hồi AI ở β = 0.396 và β = 0.506 tương ứng, với các tác động gián tiếp là 0.335 [0.069, 0.611] và 0.426 [0.149, 0.648]. Tải cũng dự đoán trực tiếp sự phụ thuộc quá mức (β = 0.560 và 0.419), nên việc giảm tải là một trung gian từng phần, và tiền đề mà một đòn bẩy cấu trúc có thể tấn công chính là bản thân tải.
+Cơ chế mà việc lạm dụng hình thành nay đã có một chuỗi được đo lường đứng sau. [[guo-overreliance-genai-feedback-2026|Guo và Dong (2026)]] khảo sát 600 [[undergraduate-education|sinh viên đại học]] và phát hiện tải nhận thức được cảm nhận dự đoán việc giảm tải nhận thức ở β = 0.844 trong nhóm giám sát thấp và β = 0.840 trong nhóm giám sát cao. Việc giảm tải sau đó dự đoán sự phụ thuộc quá mức vào phản hồi AI ở β = 0.396 và β = 0.506 tương ứng, với các tác động gián tiếp là 0.335 [0.069, 0.611] và 0.426 [0.149, 0.648]. Tải cũng dự đoán trực tiếp sự phụ thuộc quá mức (β = 0.560 và 0.419), nên việc giảm tải là một trung gian từng phần, và tiền đề mà một đòn bẩy cấu trúc có thể tấn công chính là bản thân tải.
 
 ## Vì sao các đòn bẩy cấu trúc quan trọng nhất
 

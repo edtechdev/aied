@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục Y khoa và các Ngành Khoa học Sức khỏe (Medical and Health Professions Education)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T23:58:08-05:00"
+updated: "2026-12-12T18:00:38-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/medical-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ HPE là một lĩnh vực có hệ quả cao, dựa trên năng lực, nơi các
 
 Bằng chứng từ châu Phi hạ Sahara khiến khoảng trống đó trở nên cụ thể dưới ràng buộc vật chất. Khảo sát 417 [[undergraduate-education|sinh viên đại học]] trong sáu chương trình khoa học sức khỏe đồng minh tại một trường đại học công Ghana, [[ago-prompt-literacy-allied-health-2026|Ago và cộng sự (2026)]] phát hiện 76.3% (n = 318) chưa từng được dạy về sử dụng AI có trách nhiệm, và sinh viên nêu các thuê bao trả phí cùng kết nối internet trong số các ràng buộc đối với việc sử dụng của họ. Điều họ yêu cầu là chương trình học chứ không phải sự cấm đoán: năng lực AI và xây dựng năng lực thu được 185 mã, hơn ba phần tư các chiến lược hỗ trợ được đề xuất.
 
+Một khảo sát tại một cơ sở với 475 sinh viên y khoa Kuwait cho thấy việc dùng AI trong học tập gần như phổ biến (418 sinh viên, 88%), tập trung vào chuẩn bị thi hơn là lập luận lâm sàng [[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]. Phần lớn người dùng dựa vào nó hằng tuần hoặc hằng ngày, và một phần ba cho biết không biết quy định của cơ sở. Lợi ích tự báo cáo trong một mẫu thuận tiện không thể tách công cụ học tập khỏi việc học.
+
 ## Hàm ý cho các nhà giáo dục trong ngành khoa học sức khỏe
 
 - **Dùng AI để cụ thể hóa các nguyên lý học tập, không thay thế nhà giáo dục.** [[fowlin-operationalizing-learning-principles-ai|Fowlin và cộng sự]] lập luận AI nên cụ thể hóa việc học trải nghiệm, định cảnh và nhận thức phân tán trong khi giáo viên vẫn giữ vị trí trung tâm với sự tham gia và các kết quả học tập.
@@ -103,15 +105,15 @@ Bằng chứng từ châu Phi hạ Sahara khiến khoảng trống đó trở n�
 - **Thích ứng AI trò chơi hóa và liên ngành một cách có cân nhắc.** [[medgame-llm-medical-education-gamification|Học tập LLM trò chơi hóa]] và [[alrazeeni-transforming-nursing-education-ai-2026|sự chuyển đổi của giáo dục điều dưỡng]] cho thấy triển vọng nhưng cần đánh giá về an toàn và kết quả kỹ năng; riêng với điều dưỡng, bằng chứng về an toàn và kỹ năng đó — kể cả RCT trong đó mô phỏng có AI hỗ trợ kém hơn bệnh nhân chuẩn hóa — được tập hợp ở [[nursing-education|giáo dục điều dưỡng]].
 - **Sắp xếp chương trình theo bằng chứng, không theo công cụ đang có.** Cùng bản đồ KAS cho thấy nơi bằng chứng dày và mỏng: kiến thức đạo đức (14 nghiên cứu), trách nhiệm (14), kỹ năng ứng dụng (16) và kỹ năng đánh giá (18) mang sự đồng thuận, trong khi kiến thức kỹ thuật, kiến thức ứng dụng và kỹ năng vận hành đều ở mức 9 và cộng tác ở mức 7. Ở nơi hạ tầng không đáng tin cậy, hãy tiếp cận tầng kỹ thuật qua các ca bệnh trên màn hình và trình diễn mô hình truy cập mở thay vì chờ mô phỏng có độ trung thực cao.
 
+## Giảng dạy dựa trên đồ thị trong các khóa thí nghiệm
+
+Một bán thực nghiệm năm 2026 trong một khóa [[virtual-labs|thí nghiệm]] virus học ở Trung Quốc đã xây lại mô-đun quanh một đồ thị tri thức khóa học, một trợ lý truy xuất dựa trên đồ thị, định tuyến thích ứng với các ngưỡng đã công bố, và mô phỏng ảo, rồi so sánh 30 sinh viên với 30 sinh viên ở khóa không đổi. Lớp thực nghiệm đạt cao hơn 11.4 điểm ở bài thi lý thuyết cuối kỳ (d = 1.39) và cao hơn 13.3 điểm ở bảng kiểm thao tác thí nghiệm (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu và cộng sự, 2026]])
+
+Hai lưu ý đi kèm các con số: việc phân bổ theo lớp nguyên vẹn, nên sự chùm không được mô hình hóa và các khoảng tin cậy có khả năng quá hẹp, và bốn thành phần được đưa vào cùng nhau, nên hiệu ứng thuộc về gói chứ không phải đồ thị tri thức hay trợ lý.
+
 ## Những hiểu lầm phổ biến
 
 - **"Lợi ích của mô phỏng đã được xác lập trong giáo dục y khoa, nên mô phỏng AI cũng sẽ vậy."** Một tổng quan hệ thống phương pháp hỗn hợp trên **19 nghiên cứu (N = 1,253)** phát hiện các mô phỏng do AI dẫn dắt tạo ra hiệu ứng trong tài liệu đó — một cơ sở khiêm tốn, và 1,253 người tham gia trên 19 nghiên cứu là một nền tảng hẹp cho một công nghệ đang được triển khai ở quy mô lớn.
 - **"Câu hỏi là LLM có thể làm gì trong huấn luyện lâm sàng."** Một tổng quan tích hợp phê phán trên **489 nghiên cứu tại 47 quốc gia** chuyển câu hỏi **từ việc LLM có thể làm gì sang** việc nên tin cậy chúng với điều gì. Câu hỏi về năng lực phần lớn đã được trả lời; câu hỏi về quản trị thì chưa.
 - **"Bệnh nhân chuẩn hóa quá tốn kém để mở rộng."** Một **thử nghiệm ngẫu nhiên có đối chứng với 95 sinh viên y khoa được phân tích** đã dùng **bệnh nhân chuẩn hóa AI đa tác tử** trong huấn luyện phỏng vấn lâm sàng. Ràng buộc được giải quyết là tính sẵn có của diễn viên được huấn luyện, một vấn đề nhân sự chứ không phải vấn đề độ trung thực.
 - **"Áp dụng một khung năng lực AI đã công bố là giải quyết xong câu hỏi chương trình."** [[xiang-ai-nursing-education-kas-framework-2026|Xiang và cộng sự (2026)]] sàng lọc 1,750 bản ghi xuống 23 nghiên cứu — 15 tổng quan, 4 [[qualitative-research|định tính]] và 4 [[quantitative-research|định lượng]], trên 15 quốc gia và từ 2022 đến 2026 — và ánh xạ chúng lên mô hình Kiến thức, Thái độ và Kỹ năng. Các lĩnh vực ứng dụng tập trung ở giáo dục y khoa (n = 11, 47.8%), giáo dục phổ thông (n = 9, 39.1%) và giáo dục khác (n = 3, 13.0%), và các khung điều dưỡng được nêu mà họ so sánh — N.U.R.S.E.S., AI-ABCs và CARE — hoặc thiếu lộ trình rõ ràng cho triển khai sư phạm, hoặc chỉ bao phủ các kỹ năng riêng lẻ mà không có phương pháp đánh giá. Bản đồ 12 tiểu chiều họ xây dựng là một đề xuất đang chờ kiểm chứng, điều khiến nó là thứ để dạy dựa vào chứ không phải một chương trình đã định hình.
-
-## Giảng dạy dựa trên đồ thị trong các khóa thí nghiệm
-
-Một bán thực nghiệm năm 2026 trong một khóa [[virtual-labs|thí nghiệm]] virus học ở Trung Quốc đã xây lại mô-đun quanh một đồ thị tri thức khóa học, một trợ lý truy xuất dựa trên đồ thị, định tuyến thích ứng với các ngưỡng đã công bố, và mô phỏng ảo, rồi so sánh 30 sinh viên với 30 sinh viên ở khóa không đổi. Lớp thực nghiệm đạt cao hơn 11.4 điểm ở bài thi lý thuyết cuối kỳ (d = 1.39) và cao hơn 13.3 điểm ở bảng kiểm thao tác thí nghiệm (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu và cộng sự, 2026]])
-
-Hai lưu ý đi kèm các con số: việc phân bổ theo lớp nguyên vẹn, nên sự chùm không được mô hình hóa và các khoảng tin cậy có khả năng quá hẹp, và bốn thành phần được đưa vào cùng nhau, nên hiệu ứng thuộc về gói chứ không phải đồ thị tri thức hay trợ lý.

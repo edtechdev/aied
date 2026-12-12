@@ -11,9 +11,9 @@ level: [k 12, higher ed, adult learning]
 page_kind: [framework, synthesis]
 confidence: high
 methods: [research-methods-aied]
-updated: "2026-11-30T10:10:11-05:00"
+updated: "2026-12-12T17:55:06-05:00"
 translation_of: "concepts/learning-sciences"
-source_updated: "2026-11-30T06:42:37-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,7 @@ Kiến thức thực chất mà các phương pháp đó tạo ra bao trùm nh�
 
 - **Khoảng trống tích hợp, được lập bản đồ:** [[malik-bashir-reconceptualizing-learning-sciences-hybrid-intelligence-2026|Malik và Bashir (2026)]] tổng hợp 32 nghiên cứu ([[meta-analysis-systematic-review|PRISMA]] 2020, phân tích chủ đề) thành bốn chủ đề: sự phân mảnh tri thức luận trong lĩnh vực, những mâu thuẫn lý thuyết–công nghệ (các hệ thống tính toán vận hành trên dự đoán và hành vi đo được trong khi các lý thuyết giáo dục nhấn mạnh bối cảnh và tương tác xã hội), sự dữ liệu hóa việc học qua phân tích, và [[human-ai-collaboration|trí tuệ lai]] như một mô thức đang nổi lên. Khuôn khổ Trí tuệ Lai của họ là một tổng hợp khái niệm, không phải một mô hình đã được hiệu lực hóa — các tác giả nêu rõ nó còn chờ kiểm nghiệm thực nghiệm — nhưng tấm bản đồ bốn chủ đề là một lăng kính kiểm toán hữu ích cho vấn đề chuyển dịch lý thuyết sang tính toán mà lĩnh vực này liên tục gặp phải.
 - **Cách sinh viên dùng một mô hình sinh tạo quan trọng hơn việc họ có dùng hay không.** Mã hóa 50 lượt trao đổi của sinh viên đại học cho thấy 64% là ôn tập thụ động hoặc câu hỏi giao dịch và chỉ 36% là đối thoại chiến lược, và một bài tập có cấu trúc phản tư đã dịch chuyển cán cân về phía đối thoại ([[three-pathways-student-ai-interaction-2026|Zahra, 2026]]).
-- **Sự phụ thuộc trong từng cá nhân đi trước sự sụt giảm [[agency|quyền chủ động]] được cảm nhận.** Trên ba đợt dữ liệu từ 342 sinh viên đại học trong 85 nhóm cố định của một khóa học [[writing-education|viết]] [[collaborative-learning|cộng tác]] có AI hỗ trợ, mức phụ thuộc GenAI cao hơn mức thường lệ dự báo quyền chủ động được cảm nhận thấp hơn ở lần đo sau, trong khi đường ngược lại yếu hơn và không được hỗ trợ về mặt thống kê ([[genai-reliance-human-agency-collaborative-learning-2026|Wu và Lu (2026)]]).
+- **Sự phụ thuộc trong từng cá nhân đi trước sự sụt giảm [[agency|quyền chủ động]] được cảm nhận.** Trên ba đợt dữ liệu từ 342 [[undergraduate-education|sinh viên đại học]] trong 85 nhóm cố định của một khóa học [[writing-education|viết]] [[collaborative-learning|cộng tác]] có AI hỗ trợ, mức phụ thuộc GenAI cao hơn mức thường lệ dự báo quyền chủ động được cảm nhận thấp hơn ở lần đo sau, trong khi đường ngược lại yếu hơn và không được hỗ trợ về mặt thống kê ([[genai-reliance-human-agency-collaborative-learning-2026|Wu và Lu (2026)]]).
 
 - **Sự phân bố việc dùng GenAI là một lựa chọn của thể chế.** [[sun-student-genai-entanglement-literacy-demands-2026|Sun, Dohn và Rehm (2026)]] phân loại 102 nghiên cứu giáo dục đại học theo cách lao động tri thức luận được phân bố giữa sinh viên và hệ thống và thấy các kiểu đan xen Trợ lý và Người hỗ trợ chiếm ưu thế với 42.16% mỗi loại, đọc sự lệch đó như tính chính danh của thể chế chứ không phải năng lực công nghệ.
 

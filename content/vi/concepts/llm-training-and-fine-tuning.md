@@ -1,7 +1,7 @@
 ---
 title: "Huấn luyện và tinh chỉnh mô hình ngôn ngữ lớn (LLM Training and Fine-Tuning)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 connected_resources: [omniedu]
@@ -14,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: "concepts/llm-training-and-fine-tuning"
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -81,6 +81,7 @@ Mô thức này lặp lại trên những nhiệm vụ rất khác nhau:
 - **Độ tin cậy của đánh giá, với chi phí thấp.** Một bộ chuyển đổi LoRA duy nhất được huấn luyện trên khoảng **3,900** ví dụ đã chấm gộp lại đã đưa năm mô hình mở nhỏ (4B–30B) đạt ngang hoặc tốt hơn một người chấm, trên hai kỳ thi khoa học máy tính, và gần như xóa bỏ độ nhạy với nhân vật (độ trôi ≤ 0.32 MAE) ([[llm-graders-computer-science-exams-2026|Habibullah và cộng sự, 2026]]). Một bộ chuyển đổi, một tập dữ liệu, nhiều mô hình nền — đây là hình dạng của một lần triển khai thực dụng.
 - **Tự động hóa có chọn lọc.** Độ tin cậy là một yếu tố dự báo đáng tin cậy cho sai số chấm điểm (β = −0.602, p < .001). Việc chuyển **20%** số phản hồi kém tự tin nhất sang người rà soát đã đưa một mô hình GPT-3.5 đã tinh chỉnh từ r = 0.781 lên **r = 0.822** (RMSE 0.5990 → 0.5544) trong khi cắt giảm công việc chấm thủ công khoảng **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak và cộng sự, 2026]]). Tinh chỉnh ở đây không thay thế con người; nó làm cho sự chú ý của con người trở nên khả thi về chi phí.
 - **Đo những cấu trúc mà nếu không bạn sẽ phải chấm tay.** Các mô hình transformer Hungary đã tinh chỉnh (hubert-base-cc, PULI-BERT-Large) được đánh giá so với các đặc trưng TF-IDF và embedding Qwen3 để chấm điểm [[reflection|văn bản phản tư]] trong [[teacher-education|đào tạo giáo viên]] ([[reflection-level-classification-hungarian-essays-2026|Csibi và cộng sự, 2026]]), và một mô hình [[multimodal|đa phương thức]] đã tinh chỉnh (dựa trên Qwen3.5) được chứng minh là tái dựng được các đường đặc trưng mục (item characteristic curves) cho các mục trắc nghiệm, học được các mẫu phản hồi được mã hóa trong các đường 3PL và MCM thay vì được cho biết chúng ([[multimodal-item-parameter-estimation-2026|Ormerod và cộng sự, 2026]]).
+- **Huấn luyện độ bền vững mua lại một phần khoảng cách triển khai, không phải toàn bộ.** Huấn luyện tự căn chỉnh trên chính các câu trả lời đã được kiểm chứng của một mô hình, cộng với các phiên bản bị làm suy giảm tổng hợp, đã thu hồi được 7.0 đến 9.0 điểm trong khoảng cách trung bình 33.9 điểm giữa ảnh bài tập sạch và ảnh chụp bằng điện thoại, với cái giá là 2 đến 3 điểm độ chính xác trên ảnh sạch ([[gao-homework-in-the-wild-mllm-perception-2026|Gao và cộng sự, 2026]]). Huấn luyện hướng tới phân phối mà mô hình thực sự sẽ gặp là việc đáng làm, nhưng sự đánh đổi là hiện rõ chứ không miễn phí.
 
 ## Thích ứng tiết kiệm tham số trong thực tế
 

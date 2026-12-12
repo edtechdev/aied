@@ -1,7 +1,7 @@
 ---
 title: "Học tập dựa trên tình huống (Case-Based Learning)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -10,7 +10,7 @@ audience: [instructors, learners, researchers]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/case-based-learning"
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Sự phân biệt thứ ba là giữa các định dạng tình huống. Một t
 
 ## Vì sao tình huống phát huy tác dụng
 
-Tình huống là cây cầu từ kiến thức trừu tượng tới phán đoán được định cảnh. Chúng cho người học một bối cảnh trong đó các khái niệm có hệ quả, và chúng làm hiện ra [[prior-knowledge|kiến thức trước đó]]: học sinh phải nhận ra tình huống cho phép điều gì, để mơ hồ điều gì, và những nguyên lý nào được áp dụng. Trong giáo dục nghề nghiệp, đó chính là mục đích. [[legal-education|Giáo dục luật]] dùng tình huống và đối thoại Socratic để dạy sinh viên đọc nguồn quyền uy, phân biệt các phán quyết, và lập luận từ tiền lệ. Giáo dục kinh doanh dùng tình huống để luyện phân tích dưới bất định, thường với một quyết định không có đáp án đúng duy nhất. Giáo dục các ngành nghề sức khỏe dùng ca lâm sàng để tập dượt chẩn đoán, xử lý và giao tiếp trước khi bệnh nhân thật gặp rủi ro.
+Tình huống là cây cầu từ kiến thức trừu tượng tới phán đoán được định cảnh. Chúng cho người học một bối cảnh trong đó các khái niệm có hệ quả, và chúng làm hiện ra [[prior-knowledge|kiến thức trước đó]]: học sinh phải nhận ra tình huống cho phép điều gì, để mơ hồ điều gì, và những nguyên lý nào được áp dụng. Trong giáo dục nghề nghiệp, đó chính là mục đích. [[legal-education|Giáo dục luật]] dùng tình huống và đối thoại Socratic để dạy sinh viên đọc nguồn quyền uy, phân biệt các phán quyết, và lập luận từ tiền lệ. Giáo dục kinh doanh dùng tình huống để luyện phân tích dưới bất định, thường với một quyết định không có đáp án đúng duy nhất. Giáo dục [[professions-education|các ngành nghề sức khỏe]] dùng ca lâm sàng để tập dượt chẩn đoán, xử lý và giao tiếp trước khi bệnh nhân thật gặp rủi ro.
 
 Cơ chế không đơn giản là "ví dụ thực tế". Một tình huống có thể chân thực mà vẫn dạy được rất ít nếu cuộc thảo luận không bao giờ yêu cầu học sinh phân biệt, biện minh hay so sánh. Những thiết kế mạnh hơn dùng tình huống để tạo một không gian vấn đề trước khi giải thích, và đó là điểm nối với [[productive-failure|thất bại có ích]]: học sinh thử một tình huống, chạm tới giới hạn của mô hình hiện có, rồi nhận được phần giảng giải nhắm vào khoảng trống đó. Tình huống tương phản làm điều này sắc nét hơn nữa. Khi hai tình huống khác nhau ở một đặc điểm có ý nghĩa, người học có thể nhìn thấy đặc điểm đó thay vì câu chuyện bề mặt. Nghiên cứu hiện có về một khóa học GenAI kéo dài ba tuần cho 78 học sinh dự bị thuộc nhóm dân tộc thiểu số đã dùng việc làm mẫu của [[teacher-role|giáo viên]] với các tình huống tương phản để đưa học sinh từ chỗ sao chép hiệu quả sang đồng sáng tạo có phê phán ([[scaffolding-critical-engagement-genai-minority-students|Wang và cộng sự, 2026]]). Đó là một thiết kế so sánh tình huống, không phải một phép thử học tập dựa trên tình huống trong luật hay kinh doanh, nhưng nó cho thấy cơ chế trong một lớp học thật.
 

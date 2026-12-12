@@ -1,7 +1,7 @@
 ---
 title: "Thiên lệch tự động hóa (Automation Bias)"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-11-30T10:21:09-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: "concepts/automation-bias"
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -76,7 +76,6 @@ Một thí nghiệm giám sát an toàn giờ đây cung cấp phép đo trong m
 
 Một phiên bản hướng tới giáo viên nay đã được chạy trên nội dung thay vì điểm số. [[liu-teachers-detect-ai-factual-errors-2026|Liu và cộng sự (2026)]] cho 303 giáo viên tiểu học xem xét mười hai câu trả lời AI có chứa lỗi được cài sẵn; 49.2% không nêu cờ báo nào, và d′ = 0.287 so với c = 1.105 mô tả lỗi bỏ sót nhiều hơn là sự mù lòa.
 
-
 ### Bảng điều khiển phân tích và tuyên bố con người trong vòng lặp
 
 [[in-the-loop-educational-ai-learning-sciences-2026|Tổng quan khoa học học tập về AI giáo dục trong vòng lặp (2026)]] đưa ra dạng tổng quát của mô thức này: bảng điều khiển suy ra mức tham gia từ các cú nhấp chuột, [[writing-education|phản hồi viết]] tự động ưu tiên các đặc điểm bề mặt hơn lập luận, và đèn báo cảnh báo sớm định hình trước các quỹ đạo. Thiên lệch tự động hóa làm trầm trọng thêm từng điểm đó, và tổng quan coi [[trust|sự tin cậy]] là một kết quả xã hội-kỹ thuật được định hình bởi tính minh bạch, năng lực được cảm nhận và một quyền ghi đè có ý nghĩa, chứ không phải một thái độ ổn định.
@@ -102,6 +101,8 @@ Một phần lớn tài liệu liệt kê thiên lệch tự động hóa trong 
 Một thiên lệch khác nằm ở đầu ra chứ không ở người dùng. Tại Esmeraldas, Ecuador, 90 tác nhân giáo dục và cộng đồng mô tả các công cụ hình ảnh làm thay đổi tông da, kết cấu tóc và đường nét khuôn mặt của người tham gia gốc Phi-Ecuador, một người gọi đó là "một hình thức phân biệt chủng tộc, kể cả khi nó là kỹ thuật số" — tổn hại về mặt biểu đạt mà không chỉ số chính xác nào ghi nhận ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Một thí nghiệm giáo dục nha khoa chỉ thay đổi nhãn nguồn trên những khuyến nghị giống hệt nhau và phát hiện tỉ lệ nhượng bộ và sửa chữa gần như nhau dưới sự gán cho AI và cho giảng viên, với các ước lượng quá thiếu chính xác để xác lập sự tương đương [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic và cộng sự (2026)]].
+
+[[automation-bias-human-ai-review-2025|Romeo và Conti (2025)]] lập luận rằng cấu trúc này đã bị coi là một lỗi duy nhất trong khi thực chất là hai. Lỗi chấp nhận sai là nhận lời khuyên sai; lỗi bỏ sót là không hành động khi hệ thống im lặng. Trên 35 nghiên cứu, chuyên môn làm giảm lỗi chấp nhận sai trong khi lỗi bỏ sót không đổi — trong một nghiên cứu với 27 bác sĩ X quang, tỉ lệ chấp nhận báo động giả giảm từ 79.7% xuống 19.8% — và người dùng phát hiện các lần AI bỏ sót khó hơn báo động giả, nên một lời giải thích có thể sửa lỗi thứ nhất mà không chạm tới lỗi thứ hai.
 
 ## Nơi bằng chứng còn mỏng, hỗn hợp hoặc đảo chiều
 

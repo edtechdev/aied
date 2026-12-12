@@ -1,7 +1,7 @@
 ---
 title: "Tính bền vững (Sustainability)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: "concepts/sustainability"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ Một khối công trình đang lớn dần coi AI như một công cụ *vì* [
 - **Các chương trình tích hợp AI xây dựng ý thức bền vững.** [[liu-ai-sustainable-engineering-education-2026|Liu và cộng sự (2026)]] đề xuất khuôn khổ AI-SEE (được dẫn dắt bởi trí tuệ, được trao quyền xanh, dẫn đầu trách nhiệm, tích hợp thực hành), khuôn khổ này tích hợp AI xuyên [[curriculum-design|chương trình]] như một [[scaffolding|giàn giáo]] nhận thức và một nguồn lực cho phân tích bền vững ở cấp hệ thống. Trong một ca kỹ thuật với 144 sinh viên, nó nâng cao ý thức bền vững và tạo ra [[student-engagement|sự tham gia]] hành vi ở các cấp cá nhân, học thuật, nghề nghiệp và xã hội, với sự lan tỏa xã hội vượt ra ngoài lớp học.
 - **AI trong giáo dục xanh và bền vững.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] phát hiện [[learning-design|thiết kế giảng dạy]] có AI hỗ trợ dưới các ràng buộc của Sư phạm Phát triển Bền vững đã cải thiện quy trình làm việc của giáo viên và [[pedagogy|thiết kế sư phạm]]. [[riandi-teacher-ai-green-energy-education-2026|Riandi và cộng sự (2026)]] phát hiện rằng việc giáo viên sử dụng thực tiễn AI trong khoa học/năng lượng xanh và việc họ tham gia phát triển các tài liệu ăn khớp với ESD — hơn là kiến thức AI trừu tượng hay thái độ — dự báo năng lực của họ trong việc tích hợp AI vào [[k-12|giáo dục năng lượng xanh]].
 - **Tính bền vững như một dự án dựa trên giá trị.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]] lập luận rằng đóng góp của AI cho giáo dục bền vững là có điều kiện và được trung gian hóa bởi quản trị: nó chỉ hỗ trợ tính bền vững khi việc tiếp nhận được đặt dưới các giá trị giáo dục tường minh và các mục đích lấy con người làm trung tâm, thay vì dưới công nghệ hóa và thương mại hóa. Điều này gắn tính bền vững với [[ethics|đạo đức]] và [[critical-pedagogy|sư phạm phê phán]].
+
+Bằng chứng cho con đường cảm xúc mỏng hơn cách định khung. Trong một minh họa nhỏ, những bức ảnh về một phong cảnh ô nhiễm được AI tạo sinh lấp đầy tạo ra mức kích hoạt điện da gấp khoảng hai lần một bức ảnh thật, trong khi sự đồng cảm và tinh thần trách nhiệm chăm sóc không được đo ([[lim-ai-wearables-environmental-empathy-2024|Lim và cộng sự, 2024]]).
 
 ## Làm cho chính AI trở nên bền vững
 

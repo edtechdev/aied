@@ -1,7 +1,7 @@
 ---
 title: "Chuẩn mực xã hội trong sử dụng AI (Social Norms of AI Use)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-11-30T10:24:19-05:00"
+updated: "2026-12-12T17:58:22-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -21,7 +21,7 @@ ai_assist:
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 translation_of: "concepts/social-norms-ai-use"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ---
 
@@ -63,7 +63,7 @@ Phía giảng viên của cùng cảm xúc đó có thể đo lường được.
 
 Một chuẩn mực khiến những người chưa hành động cảm thấy tội lỗi đang làm việc của nó thông qua sự dự báo trước. Đó là một cơ chế điều tiết thật, và nó vô hình với bất kỳ cuộc kiểm toán chính sách nào chỉ nhìn vào điều giảng viên và sinh viên làm.
 
-Một khảo sát trên 409 sinh viên đại học đưa cùng cơ chế đó vào một mô hình hồi quy: nhận thức rằng bạn học có tiết lộ và mức độ thoải mái với giảng viên là những yếu tố dự báo mạnh nhất cho việc tiết lộ của chính sinh viên, vượt trên sự tách rời đạo đức ([[qu-wang-disclose-or-not-genai-2026|Qu và Wang (2026)]]). Điều sinh viên coi là chuẩn mực chính là điều họ tin rằng bạn học mình làm, tức ấn tượng mà nghiên cứu về nhận thức ở trên cho thấy là thô một cách hệ thống. Theo bằng chứng này, tiết lộ là phản ứng với một chuẩn mực được tin là có, chứ không phải với một quy tắc thành văn hay một chuẩn mực đạo đức cá nhân.
+Một khảo sát trên 409 [[undergraduate-education|sinh viên đại học]] đưa cùng cơ chế đó vào một mô hình hồi quy: nhận thức rằng bạn học có tiết lộ và mức độ thoải mái với giảng viên là những yếu tố dự báo mạnh nhất cho việc tiết lộ của chính sinh viên, vượt trên sự tách rời đạo đức ([[qu-wang-disclose-or-not-genai-2026|Qu và Wang (2026)]]). Điều sinh viên coi là chuẩn mực chính là điều họ tin rằng bạn học mình làm, tức ấn tượng mà nghiên cứu về nhận thức ở trên cho thấy là thô một cách hệ thống. Theo bằng chứng này, tiết lộ là phản ứng với một chuẩn mực được tin là có, chứ không phải với một quy tắc thành văn hay một chuẩn mực đạo đức cá nhân.
 
 ## Sổ tay quy tắc địa phương: các ngành và lớp học
 

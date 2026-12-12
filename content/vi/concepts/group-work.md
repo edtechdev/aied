@@ -1,7 +1,7 @@
 ---
 title: "Làm việc nhóm (Group Work)"
 created: "2026-11-30T10:16:17-05:00"
-updated: "2026-11-30T10:16:17-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/group-work"
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -44,8 +44,8 @@ Làm việc nhóm giữ một vị trí đặc thù trong [[higher-ed|giáo dụ
 
 ## Vì sao làm việc nhóm khó ngay từ trong thiết kế
 
-- **Trốn việc và lười biếng tập thể.** Một số thành viên giảm đóng góp và khối lượng công việc được phân bổ lại cho những bạn học tích cực hơn. Phạm vi nhiệm vụ, quy mô nhóm và [[writing-education|việc viết]] làm tăng khả năng này; các cơ chế trách nhiệm giải trình và hiệu quả nhóm làm giảm nó.
-- **Trách nhiệm giải trình mang tính quan hệ cũng như cấu trúc.** Ở Hồng Kông, nơi một trong các nghiên cứu về đánh giá theo nhóm được thực hiện, sinh viên đại học thường chọn *không* báo cáo hành vi trốn việc để bảo vệ các mối quan hệ giữa người với người, và tự hoàn thành phần việc thay vì đối diện với vấn đề. Vì thế, [[agency|quyền chủ động]] của sinh viên có thể mang hình thức theo đuổi điểm số trong khi né tránh xung đột.
+- **Trốn việc và lười biếng tập thể.** Một số thành viên giảm đóng góp và khối lượng công việc được phân bổ lại cho những bạn học tích cực hơn. Phạm vi nhiệm vụ, quy mô nhóm và việc viết làm tăng khả năng này; các cơ chế trách nhiệm giải trình và hiệu quả nhóm làm giảm nó.
+- **Trách nhiệm giải trình mang tính quan hệ cũng như cấu trúc.** Ở Hồng Kông, nơi một trong các nghiên cứu về đánh giá theo nhóm được thực hiện, [[undergraduate-education|sinh viên đại học]] thường chọn *không* báo cáo hành vi trốn việc để bảo vệ các mối quan hệ giữa người với người, và tự hoàn thành phần việc thay vì đối diện với vấn đề. Vì thế, [[agency|quyền chủ động]] của sinh viên có thể mang hình thức theo đuổi điểm số trong khi né tránh xung đột.
 - **Sự cộng tác phải được thiết kế, không thể mặc định.** Ở nơi một nhiệm vụ có thể được chia thành các nhiệm vụ con độc lập, sinh viên sẽ chọn con đường đó và nhóm trở thành một hình thức nộp bài chứ không phải một nỗ lực trí tuệ chung. [[chen-zou-genai-group-assessment-agency-2026|Chen và Zou (2026)]] phát hiện ba trong số mười lăm nhóm của họ làm đúng như vậy — chia việc, làm trên "các nền tảng riêng," và không bao giờ gộp các năng lực GenAI riêng của mình lại, ngay cả khi tính mạch lạc là một tiêu chí đánh giá được nêu rõ.
 - **Quá trình so với sản phẩm.** Làm việc nhóm mạnh nhất khi quá trình được đánh giá song song với đầu ra, điều này đòi hỏi [[peer-assessment|đánh giá đồng đẳng]] hoặc các sản phẩm trung gian quan sát được khác thay vì một hiện vật cuối cùng duy nhất.
 - **[[equity-in-ai-education|Công bằng]] và [[inclusive-learning|hòa nhập]].** Các chuẩn mực đóng góp, ngôn ngữ và sự tự tin phân bổ không ngang bằng trong nhóm. [[neurodivergent-computing-students|Sinh viên thần kinh đa dạng]] báo cáo rằng họ cần các bài tập có cấu trúc, các nhóm nhỏ ổn định, và các vai trò được định nghĩa rõ ràng — những yêu cầu mà các công cụ cộng tác AI, thường được xây dựng cho người học "trung bình", thường xuyên không đáp ứng được.
@@ -65,9 +65,9 @@ Phát hiện trực tiếp nhất về GenAI và đánh giá theo nhóm là nghi
 | Quyền chủ động quy phạm | 7 | Chủ động tiết chế việc sử dụng | Tính thực chất, [[bias-mitigation|tính công bằng]], tính nguyên bản, sự đa dạng quan điểm |
 | Quyền chủ động không được thực thi | 3 | Không thay đổi so với làm việc cá nhân | Nhiệm vụ bị chia tách; tương tác tập thể bị coi là tốn kém |
 
-- **GenAI như hạ tầng phối hợp.** Sinh viên tăng cường sử dụng để giải quyết một vấn đề quen thuộc của [[collaborative-learning|sự cộng tác]] — không biết phần của bạn học chứa gì. Đưa các phần đó vào một [[conversational-ai|chatbot]] để giải mã và căn chỉnh khiến tri thức phân tán trở nên hiểu được lẫn nhau, và một nhóm đã xây dựng lại quy trình làm việc của mình thành "thảo luận → ngoại hóa sang GenAI → duyệt tập thể → thảo luận lại." Các tác giả đọc điều này như vượt ra ngoài [[cognitive-offloading|giảm tải nhận thức]], bởi phán đoán vẫn nằm ở sinh viên trong khi công cụ hấp thụ công việc phối hợp, đồng thời cảnh báo rằng quy trình trơn tru hơn có thể bỏ qua chính sự bất đồng mà qua đó sự gắn kết được xây dựng.
-- **Chuẩn mực nhóm có thể đảo ngược trách nhiệm giải trình.** Một khí hậu tập thể dễ dãi làm giảm [[ai-misuse-learning-harm|rủi ro lạm dụng]] được cảm nhận ("thoải mái hơn vì ngoài tôi ra, mọi người trong nhóm tôi đều dùng GenAI"), biến các chuẩn mực chung thành việc quản lý rủi ro chung thay vì cam kết học tập — đối lập với điều mà trách nhiệm giải trình nhóm lẽ ra phải đạt được.
-- **Tiết chế cũng là hành động có quyền chủ động.** Bảy nhóm cắt giảm việc dùng GenAI để bảo vệ tri thức [[situated-learning|định cảnh]] của nhiệm vụ ("AI chỉ biết khoảnh khắc khi bạn gõ"), để tránh trốn việc một cách thực chất dựa vào bạn cùng nhóm, để giữ tính nguyên bản phân biệt nhóm này với nhóm khác, và để giữ sự đa dạng quan điểm mà nhóm vốn đã có — [[self-regulated-learning|tự điều chỉnh]] quy phạm chứ không phải chỉ là tuân thủ, và rất khó phân biệt với sự rời bỏ khi nhìn từ bên ngoài.
+- **GenAI như hạ tầng phối hợp.** Sinh viên tăng cường sử dụng để giải quyết một vấn đề quen thuộc của [[collaborative-learning|sự cộng tác]] — không biết phần của bạn học chứa gì. Đưa các phần đó vào một [[conversational-ai|chatbot]] để giải mã và căn chỉnh khiến tri thức phân tán trở nên hiểu được lẫn nhau, và một nhóm đã xây dựng lại quy trình làm việc thành "thảo luận → ngoại hóa sang GenAI → duyệt tập thể → thảo luận lại." Các tác giả đọc điều này như vượt ra ngoài [[cognitive-offloading|giảm tải nhận thức]], bởi phán đoán vẫn nằm ở sinh viên trong khi công cụ hấp thụ công việc phối hợp, đồng thời cảnh báo rằng quy trình trơn tru hơn có thể bỏ qua chính sự bất đồng mà qua đó sự gắn kết được xây dựng.
+- **Chuẩn mực nhóm có thể đảo ngược trách nhiệm giải trình.** Một khí hậu tập thể dễ dãi làm giảm [[ai-misuse-learning-harm|rủi ro lạm dụng]] được cảm nhận ("thoải mái hơn vì ngoài tôi ra, mọi người trong nhóm tôi đều dùng GenAI"), biến chuẩn mực chung thành quản lý rủi ro chung thay vì cam kết học tập — đối lập với điều mà trách nhiệm giải trình nhóm lẽ ra phải đạt được.
+- **Tiết chế cũng là hành động có quyền chủ động.** Bảy nhóm cắt giảm việc dùng GenAI để bảo vệ tri thức [[situated-learning|định cảnh]] của nhiệm vụ ("AI chỉ biết khoảnh khắc khi bạn gõ"), để tránh trốn việc thực chất dựa vào bạn cùng nhóm, để giữ tính nguyên bản phân biệt nhóm này với nhóm khác, và để giữ sự đa dạng quan điểm mà nhóm vốn có — [[self-regulated-learning|tự điều chỉnh]] quy phạm chứ không chỉ tuân thủ, và rất khó phân biệt với sự rời bỏ khi nhìn từ bên ngoài.
 
 ### Cách nhóm tiếp cận AI định hình sự cộng tác
 

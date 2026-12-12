@@ -1,7 +1,7 @@
 ---
 title: "Phân tích học tập (Learning Analytics)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T23:51:43-05:00"
+updated: "2026-12-12T17:54:36-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -51,6 +51,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 - **Kiểm chứng dữ liệu tổng hợp là điều kiện tiên quyết cho phân tích bảo toàn quyền riêng tư.** Một kiểm tra cấu trúc trên các phiên bản tổng hợp của bốn nhóm khảo sát thói quen học tập hằng năm (117-120 người học trong mười tám tuần) phát hiện các mô tả phân hoạch khớp chặt ở hai trong bốn nhóm, trong khi biến thiên tuần-tuần thấp hơn 2.6 đến 4.9 lần không có ngoại lệ (hệ số biến thiên 0.086-0.152 so với 0.399-0.539 ở các nhóm thực), và chỉ 36% phát hiện thu được trên dữ liệu thí điểm tổng hợp được xác nhận trên dữ liệu thực trong hai mươi lăm yêu cầu kiểm chứng ([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
 - **Phân tích gắn kết:** [[student-engagement|Đo lường gắn kết]] và [[engagement-intensity-learner-modeling|mô hình hóa cường độ]] định lượng cách sinh viên tương tác với các hệ thống AI.
+- **Tín hiệu nằm trong một lát nhỏ của danh mục, và chính bộ chọn quyết định lát nào.** Giữ lại 20 trong số 286.91 tài nguyên trung bình ở giai đoạn cuối của một khóa học đã nâng độ chính xác phân loại bốn lớp từ khoảng 50% ở giai đoạn đầu lên khoảng 70% ở giai đoạn cuối — nhưng chỉ khi một tìm kiếm di truyền chọn chúng. Một tập hợp bỏ phiếu gồm năm bộ chọn rơi xuống dưới đường cơ sở dùng toàn bộ tài nguyên ít nhất 2% ở giai đoạn đầu và giai đoạn cuối. Bộ chọn di truyền vượt đường cơ sở đó 5% đến 10%, và vượt bộ chọn bỏ phiếu tới 8% ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu và Remolar (2026)]]). Các học liệu `oucontent` cốt lõi chiếm ưu thế trong cả hai lần chọn, nhưng bộ chọn bỏ phiếu lấy khoảng một nửa số lựa chọn từ chúng và chỉ dùng 10 trong 20 loại tài nguyên — vì thế tài nguyên nào "quan trọng" là đầu ra của phương pháp chọn, chứ không phải một thuộc tính của khóa học.
 - **Tỷ lệ hoàn thành có thể che giấu một sự sụp đổ gắn kết.** Trong một thử nghiệm ngẫu nhiên theo nhóm ở [[higher-ed|đại học]], một [[intelligent-tutoring|gia sư AI]] tích hợp vào khóa học không làm thay đổi việc nộp bài tập nhưng mức tham gia nền tảng giảm mạnh — lượt xem trang giảm 0.37 độ lệch chuẩn, số ngày hoạt động giảm 0.51 — nên tín hiệu phân tích quan trọng là hoạt động bị công cụ thay thế, không phải chỉ số hoàn thành vốn không đổi ([[liu-course-integrated-ai-tutoring-rct-2026|Liu và cộng sự (2026)]]).
 - **Phân tích phản hồi:** [[teaching-feedback-classification-benchmark|Phân loại phản hồi]] và [[ai-feedback-quality|đánh giá chất lượng]] phân tích phản hồi mà sinh viên nhận được.
 - **Phản hồi như bằng chứng về việc dạy.** Một pipeline tăng cường truy xuất đã biến 6,072 mẩu phản hồi chấm bài từ bốn nhóm thành các mẫu lỗi căn chỉnh với chương trình, đồng ý với một người đánh giá ở 89.1% số bản ghi so với 74.7% của một taxonomy do chuyên gia thiết kế, và nhóm giảng dạy đã dùng các mẫu này để đề xuất sửa đổi khóa học ([[hua-curriculum-aligned-feedback-rag-2026|Hua và cộng sự, 2026]]).

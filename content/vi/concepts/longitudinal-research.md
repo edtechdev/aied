@@ -1,13 +1,13 @@
 ---
 title: "Nghiên cứu theo chiều dọc (Longitudinal Research)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
 methods: [longitudinal-research, research-methods-aied, quantitative-research]
 translation_of: "concepts/longitudinal-research"
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -36,19 +36,19 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, zhang-t
 
 Nghiên cứu theo chiều dọc là một họ thiết kế chứ không phải một phương pháp duy nhất: các khảo sát lặp lại trên cùng một nhóm thuần tập, các nghiên cứu bảng, các mô hình đường cong tăng trưởng, các so sánh nhóm thuần tập, lấy mẫu trải nghiệm, và các phân tích dữ liệu nhật ký tích lũy trong một học kỳ. Điều gắn kết chúng là đơn vị phân tích (cùng một người học, lớp học hay cơ sở giáo dục được quan sát nhiều lần) và lợi ích suy luận đi kèm.
 
-Lợi ích đó thường bị phóng đại. Khoảng hơn một trăm bài báo tự mô tả là theo chiều dọc, và chúng trải từ các phân tích xu hướng bốn học kỳ đến một so sánh trước/sau duy nhất. Nhãn này đã trở thành một tín hiệu chất lượng, khiến việc nói chính xác mỗi thiết kế chống đỡ được điều gì trở nên đáng làm. Một khảo sát lặp lại có thể cho thấy một phân bố đã dịch chuyển. Một mô hình bảng có thể cho thấy một người đã dịch chuyển so với đường cơ sở của chính họ. Một mô hình tăng trưởng có thể cho thấy tốc độ dịch chuyển khác nhau giữa các cá nhân và rằng hai quá trình dịch chuyển cùng nhau. Chỉ một số thiết kế có đo kết quả ở cả hai đầu mới có thể bắt đầu giải quyết liệu công cụ có gây ra thay đổi hay không.
+Lợi ích đó thường bị phóng đại. Khoảng hơn một trăm bài báo tự mô tả là theo chiều dọc, trải từ các phân tích xu hướng bốn học kỳ đến một so sánh trước/sau duy nhất. Nhãn này đã thành một tín hiệu chất lượng, nên nói chính xác mỗi thiết kế chống đỡ được gì là việc đáng làm. Một khảo sát lặp lại có thể cho thấy một phân bố đã dịch chuyển. Một mô hình bảng có thể cho thấy một người đã dịch chuyển so với đường cơ sở của chính họ. Một mô hình tăng trưởng có thể cho thấy tốc độ dịch chuyển khác nhau giữa các cá nhân và rằng hai quá trình dịch chuyển cùng nhau. Chỉ những thiết kế đo kết quả ở cả hai đầu mới có thể bắt đầu giải quyết liệu công cụ có gây ra thay đổi hay không.
 
 Những nghiên cứu mạnh hơn xác lập được ít hơn điều nhãn của chúng gợi ý, và các họ thiết kế khác nhau ở chỗ mỗi loại chống đỡ được điều gì.
 
 ## Thay đổi bên trong cá nhân so với khác biệt giữa các cá nhân
 
-Sự phân biệt mang lại nhiều giá trị nhất là phân biệt giữa một đặc điểm ổn định và một trạng thái đặc thù theo từng lần đo. Xu (2026) đo [[feedback-literacy|năng lực phản hồi AI]] và [[student-engagement|sự tham gia tác nhân]] ở 480 sinh viên đại học Trung Quốc ba lần, cách nhau sáu tuần, và dùng một mô hình bảng chéo trễ với hệ số chặn ngẫu nhiên để tách hai tầng. Tương quan của đặc điểm ổn định là r = 0.315 (p < 0.001); các đường chéo trễ bên trong cá nhân kể một câu chuyện khác về việc cấu trúc nào dịch chuyển trước. Không có sự tách bạch đó, một tương quan cắt ngang giữa hai cấu trúc sẽ được báo cáo như bằng chứng về một mối quan hệ, và nó sẽ mơ hồ: những người nói chung có năng lực phản hồi tốt hơn có thể cũng nói chung tham gia nhiều hơn, mà không cái nào làm cái kia thay đổi.
+Sự phân biệt mang lại nhiều giá trị nhất là phân biệt giữa một đặc điểm ổn định và một trạng thái đặc thù theo từng lần đo. Xu (2026) đo [[feedback-literacy|năng lực phản hồi AI]] và [[student-engagement|sự tham gia tác nhân]] ở 480 [[undergraduate-education|sinh viên đại học]] Trung Quốc ba lần, cách nhau sáu tuần, và dùng một mô hình bảng chéo trễ với hệ số chặn ngẫu nhiên để tách hai tầng. Tương quan của đặc điểm ổn định là r = 0.315 (p < 0.001); các đường chéo trễ bên trong cá nhân kể một câu chuyện khác về việc cấu trúc nào dịch chuyển trước. Không có sự tách bạch đó, một tương quan cắt ngang giữa hai cấu trúc sẽ được báo cáo như bằng chứng về một mối quan hệ, và nó sẽ mơ hồ: những người nói chung có năng lực phản hồi tốt hơn có thể cũng nói chung tham gia nhiều hơn, mà không cái nào làm cái kia thay đổi.
 
-Đây là đóng góp cốt lõi của thiết kế. Hầu hết các câu hỏi trong tài liệu này (phản hồi AI có xây dựng sự tham gia không, sự phụ thuộc có bào mòn tự điều chỉnh không, việc sử dụng có dự báo sức khỏe tinh thần không) là những câu hỏi về thay đổi, và một lần đo duy nhất không thể trả lời một câu hỏi về thay đổi dù mẫu có lớn đến đâu.
+Đây là đóng góp cốt lõi của thiết kế. Hầu hết câu hỏi trong tài liệu này (phản hồi AI có xây dựng sự tham gia không, phụ thuộc có bào mòn tự điều chỉnh không, sử dụng có dự báo sức khỏe tinh thần không) đều hỏi về thay đổi, và một lần đo không trả lời được câu hỏi về thay đổi dù mẫu lớn đến đâu.
 
 ## Quỹ đạo và những gì đồng biến với chúng
 
-Mô hình hóa tăng trưởng đặt một câu hỏi khác: không phải liệu một người có khác với mức thường lệ của họ hay không, mà hình dạng của thay đổi là gì và liệu hai quá trình thay đổi có gắn với nhau hay không. Zhang và Tang khảo sát 850 sinh viên đại học ngành âm nhạc tại bốn trường đại học Trung Quốc năm lần trong một học kỳ, đo sự tham gia trên lớp, trạng thái dòng chảy và trí tuệ cảm xúc âm nhạc tự nhận trong các lớp học có AI hỗ trợ. Cả ba đều tăng qua năm đợt, và các độ dốc dịch chuyển cùng nhau: độ dốc của sự tham gia tương quan 0.39 với độ dốc của dòng chảy và 0.22 với độ dốc của trí tuệ cảm xúc.
+Mô hình hóa tăng trưởng đặt câu hỏi khác: không phải một người có khác mức thường lệ của họ không, mà hình dạng thay đổi là gì và hai quá trình thay đổi có gắn với nhau không. Zhang và Tang khảo sát 850 sinh viên đại học ngành âm nhạc tại bốn trường đại học Trung Quốc năm lần trong một học kỳ, đo sự tham gia trên lớp, trạng thái dòng chảy và trí tuệ cảm xúc âm nhạc tự nhận trong các lớp học có AI hỗ trợ. Cả ba đều tăng qua năm đợt, và các độ dốc dịch chuyển cùng nhau: độ dốc của sự tham gia tương quan 0.39 với độ dốc của dòng chảy và 0.22 với độ dốc của trí tuệ cảm xúc.
 
 Phát hiện này là tương quan về các độ dốc, không phải nhân quả về các công cụ, và các tác giả trình bày nó đúng như vậy. Giá trị của nó nằm ở chỗ định vị thay đổi trong một tốc độ thay vì một mức, tức một kiểu khẳng định mà nhà thiết kế chương trình có thể hành động dựa trên: nếu sự tham gia tăng nhanh hơn ở nơi dòng chảy tăng nhanh hơn, câu hỏi thiết kế trở thành điều gì tạo ra dòng chảy ngay từ đầu.
 
@@ -56,13 +56,13 @@ Phát hiện này là tương quan về các độ dốc, không phải nhân qu
 
 Một họ thứ ba theo dõi một quần thể thay vì một quá trình tăng trưởng. Parker, Loper, Carter, Hayes và Karakas phân tích bốn học kỳ dữ liệu khảo sát từ hơn 300 sinh viên trong một chương trình [[teacher-education|đào tạo giáo viên]] ở vùng Trung Tây Hoa Kỳ, lần theo việc dùng GenAI và nhận thức đạo đức sau khi ChatGPT ra mắt. Việc sử dụng tăng đáng kể: chuẩn bị cho đánh giá từ 57% lên 83%, học tập từ 44% lên 76%, trong khi các lập trường đạo đức trở nên bất định hơn thay vì ổn định, và nhận thức khác nhau theo từng nhóm con.
 
-Đây là một thiết kế cắt ngang lặp lại: cùng chương trình, không nhất thiết cùng sinh viên. Nó xác lập một xu hướng trong một quần thể, đúng điều một câu hỏi chính sách cần, và nó không thể xác lập thay đổi ở cấp cá nhân. Sự phân biệt này quan trọng khi xu hướng bị đọc như sự phát triển: mức sử dụng được báo cáo tăng qua các học kỳ có thể phản ánh các nhóm sinh viên mới bước vào với những chuẩn mực khác, cũng nhiều như việc chính những sinh viên đó thay đổi.
+Đây là thiết kế cắt ngang lặp lại: cùng chương trình, không nhất thiết cùng sinh viên. Nó xác lập một xu hướng trong quần thể, đúng điều một câu hỏi chính sách cần, nhưng không xác lập thay đổi ở cấp cá nhân. Điều đó quan trọng khi xu hướng bị đọc như sự phát triển: mức sử dụng tăng qua các học kỳ có thể phản ánh các nhóm sinh viên mới bước vào với chuẩn mực khác nhiều như chính những sinh viên đó thay đổi.
 
 ## Trạng thái, đặc điểm và hình dạng của một học kỳ
 
 Nghiên cứu kéo dài một học kỳ của Song và cộng sự trên 75 sinh viên đại học năm thứ nhất cho thấy vì sao câu hỏi bên trong cá nhân đáng được đặt ra với những cấu trúc thường được coi là năng khiếu. Đường cơ sở riêng của sinh viên về [[self-regulated-learning|học tập tự điều chỉnh]] là ổn định, nhưng kiến thức siêu nhận thức và [[well-being|sức khỏe tinh thần]] của họ giảm một cách hệ thống trong học kỳ, bám theo các đòi hỏi của chương trình như những hạn chót đánh giá lớn. Một chứng minh khái niệm cho thấy có thể cấp cho một [[llm|LLM]] ngữ cảnh riêng của từng sinh viên để hỗ trợ điều tiết vào đúng thời điểm cần.
 
-Cách đọc thực tiễn là một đặc điểm được đo một lần sẽ che mất sự suy giảm. Cách đọc phương pháp luận là "ổn định" và "không thay đổi" là hai khẳng định khác nhau, và chỉ đo lặp lại mới phân biệt được chúng.
+Cách đọc thực tiễn: một đặc điểm đo một lần sẽ che mất sự suy giảm. Cách đọc phương pháp luận: "ổn định" và "không thay đổi" là hai khẳng định khác nhau, và chỉ đo lặp lại mới phân biệt được chúng.
 
 ## Các họ thiết kế và cái giá của từng loại
 
@@ -77,13 +77,13 @@ Cách đọc thực tiễn là một đặc điểm được đo một lần s�
 
 ## Những mối đe dọa đặc biệt nghiêm trọng trong các nghiên cứu AI
 
-Bốn vấn đề tái diễn, và hai vấn đề cuối là đặc thù của lĩnh vực này.
+Bốn vấn đề tái diễn, hai vấn đề cuối đặc thù của lĩnh vực này.
 
 **Mất mẫu.** Sinh viên rời bỏ việc học cũng rời khỏi nghiên cứu, nên các đợt sau đại diện quá mức cho những người còn gắn kết. Một quỹ đạo ước lượng từ những người ở lại có thể dốc lên trong khi cả nhóm thuần tập thì không.
 
 **Hiệu ứng kiểm tra và công cụ đo.** Việc tiếp xúc lặp lại với cùng một công cụ đo làm thay đổi câu trả lời, đặc biệt với các đo lường tự báo cáo về thái độ và việc sử dụng.
 
-**Công cụ trôi dạt.** Một công cụ AI không phải một can thiệp cố định. Các mô hình được cập nhật, giao diện thay đổi, giấy phép của cơ sở giáo dục bị thu hồi giữa học kỳ. Một nghiên cứu trải qua một học kỳ là đang đo một đối tượng đang dịch chuyển, và rất ít bài báo báo cáo các thay đổi phiên bản.
+**Công cụ trôi dạt.** Một công cụ AI không phải một can thiệp cố định. Các mô hình được cập nhật, giao diện thay đổi, giấy phép của cơ sở giáo dục bị thu hồi giữa học kỳ. Một nghiên cứu kéo dài một học kỳ đang đo một đối tượng dịch chuyển, và rất ít bài báo báo cáo các thay đổi phiên bản.
 
 **Hiệu năng có hỗ trợ bị nhầm với học tập.** Một mức tăng được đo khi công cụ có sẵn có thể cho thấy người học làm được gì với hỗ trợ, không phải điều họ đã nội hóa. Sự phân biệt này cũng là sự phân biệt tách [[scaffolding|giàn giáo]] khỏi phát triển, và các thiết kế theo chiều dọc không giải quyết được nó trừ khi các đợt sau bao gồm một đo lường không có hỗ trợ.
 
@@ -95,7 +95,7 @@ Ban giám đốc chương trình có thể hoạch định việc đánh giá th
 
 Chuyên viên phát triển đội ngũ giảng viên có thể đánh giá việc phát triển chuyên môn theo cùng cách, với các đo lường lặp lại và ít nhất một nhiệm vụ được hoàn thành mà không có công cụ. Một chuỗi hội thảo làm tăng sự tự tin và mức sử dụng trong khi để hiệu năng không có hỗ trợ đứng yên đã cho thấy điều gì đó về thái độ, và sự phân biệt đó đáng được báo cáo cho những người tài trợ cho chuỗi tiếp theo.
 
-Nhà quản lý có thể ghi lại điều gì đã thay đổi trong suốt một nghiên cứu hay một thí điểm: phiên bản mô hình, thay đổi giấy phép, cập nhật giao diện. Một học kỳ đủ dài để công cụ trở thành một can thiệp khác, và việc ghi chép thì rẻ hơn nhiều so với việc giải thích một bước nhảy không giải thích được.
+Nhà quản lý có thể ghi lại điều gì đã thay đổi trong suốt một nghiên cứu hay một thí điểm: phiên bản mô hình, thay đổi giấy phép, cập nhật giao diện. Một học kỳ đủ dài để công cụ trở thành một can thiệp khác, và ghi chép thì rẻ hơn nhiều so với giải thích một bước nhảy không giải thích được.
 
 Nhà nghiên cứu có thể giữ hai khẳng định tách biệt trong chính bài viết của mình. Thứ tự thời gian chống đỡ cho quan hệ đi trước, không phải quan hệ nhân quả, và một cặp trước/sau là một thiết kế đo lặp lại chứ không phải một quỹ đạo.
 

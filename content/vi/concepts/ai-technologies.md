@@ -1,13 +1,13 @@
 ---
 title: "Công nghệ (Technologies)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -43,9 +43,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Mô hình ngôn ngữ lớn (LLM).** Xương sống tính toán của phần lớn [[ai-education|AIED]] hiện đại — [[llm|LLM]] tạo văn bản giống con người cho việc dạy kèm, đánh giá và sinh tạo nội dung, và là công nghệ được tham chiếu nhiều nhất trong lĩnh vực. [[llm-training-and-fine-tuning|Huấn luyện và tinh chỉnh]] thích ứng các LLM tổng quát cho mục đích giáo dục.
 - **AI sinh tạo.** Phạm trù rộng hơn gồm các hệ thống tạo ra văn bản, mã, hình ảnh và nội dung khác — [[generative-ai|AI sinh tạo]] (chủ yếu được dẫn dắt bởi LLM) là công nghệ đằng sau làn sóng nghiên cứu [[ai-education|AIED]] hiện nay. Xem thêm [[multimodal|mô hình đa phương thức]] (văn bản, hình ảnh, âm thanh) và [[simulation|mô phỏng]].
 - **Robot và các hệ thống [[embodied-learning|nhập thể]].** [[educational-robotics|Robot trong giáo dục]] thêm một hiện diện nhập thể và thường là [[community-of-inquiry|hiện diện xã hội]] — các bộ dụng cụ lập trình được cho [[computational-thinking|tư duy tính toán]] và robot hình người/xã hội cho việc dạy kèm, [[storytelling-in-education|kể chuyện]] và nhập vai. Robot học là một nhánh kỹ thuật riêng biệt chồng lấn với [[agentic-ai|AI tác tử]] và thiết kế [[human-in-the-loop-ai|con người trong vòng lặp]].
+- **Môi trường mô phỏng và phòng thí nghiệm từ xa.** [[simulation|Mô phỏng]] và [[virtual-and-augmented-reality|môi trường nhập vai]] cung cấp phần thực hành mà nếu không sẽ đắt đỏ, nguy hiểm hoặc không sẵn có; [[virtual-labs|phòng thí nghiệm ảo và từ xa]] là trường hợp phòng thí nghiệm, nơi phần mềm phải tái tạo cả thiết bị lẫn lập luận mà thiết bị đó được dùng để dạy.
 - **Các hệ thống dựa trên tri thức.** [[knowledge-graph|Đồ thị tri thức]] và [[educational-nlp|Xử lý ngôn ngữ tự nhiên trong giáo dục]] biểu diễn và xử lý tri thức miền, ngày càng được kết hợp với LLM để dạy kèm có neo nguồn và có thể giải thích.
 
-Một phân loại dựa trên chức năng đi xa hơn vào phát triển nghề nghiệp giáo viên so với một danh sách các kiến trúc mô hình. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf và Massey (2025)]] tổ chức một hội thảo một ngày cho chín giáo viên trung học quanh sáu họ ứng dụng AI — phân loại, nhận dạng, ghi nhớ, ra quyết định, tối ưu hóa và dự báo — mỗi họ gắn với một ứng dụng mà giáo viên đã dùng, từ lọc thư rác đến chấm điểm tín dụng. Giáo viên đến với quan điểm chia rẽ về việc AI có phải mối đe dọa không, với 40% nói là có và 40% chưa quyết, và mọi người tham gia đều báo cáo đã học được điều mới. Đơn vị tổ chức là điều hệ thống làm, thứ mà một giáo viên có thể nhận ra trong một công cụ lớp học mà không cần biết nó được huấn luyện thế nào.
+Một phân loại dựa trên chức năng đi xa hơn vào [[educational-development|phát triển nghề nghiệp]] giáo viên so với một danh sách các kiến trúc mô hình. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf và Massey (2025)]] tổ chức một hội thảo một ngày cho chín giáo viên trung học quanh sáu họ ứng dụng AI — phân loại, nhận dạng, ghi nhớ, ra quyết định, tối ưu hóa và dự báo — mỗi họ gắn với một ứng dụng mà giáo viên đã dùng, từ lọc thư rác đến chấm điểm tín dụng. Giáo viên đến với quan điểm chia rẽ về việc AI có phải mối đe dọa không, với 40% nói là có và 40% chưa quyết, và mọi người tham gia đều báo cáo đã học được điều mới. Đơn vị tổ chức là điều hệ thống làm, thứ mà một giáo viên có thể nhận ra trong một công cụ lớp học mà không cần biết nó được huấn luyện thế nào.
 
 ## Các kỹ thuật và phương pháp
 

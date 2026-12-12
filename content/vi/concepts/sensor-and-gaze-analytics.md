@@ -1,7 +1,7 @@
 ---
 title: "Phân tích cảm biến và ánh mắt (Sensor and Gaze Analytics)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-11-30T10:24:19-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/sensor-and-gaze-analytics"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [student-modeling, learning-analytics, multimodal, affective-computing, student-engagement, self-regulated-learning, embodied-learning, educational-measurement, automated-assessment, assessment-validity, remote-proctoring, academic-integrity, privacy, bias-mitigation, neurodiversity, equity-in-ai-education, accessibility, machine-learning, cognitive-psychology, intelligent-tutoring]
 connected_articles: [bodonhelyi-automatic-mind-wandering-detection-benchmark-2027, nissan-nursing-empathy-computer-vision-2026, gaze-informed-ai-children, e3sense-multimodal-learner-engagement-sensing-2026, engagement-assessment-video, student-attention-estimation-fairness-2026, corbin-ai-glasses-wearable-ai-assessment-2026, eeg-familiarity-automated-assessment-2026, seeing-cognitive-representations-eeg-reconstruction, physiological-signals-exam-outcomes-ml, affective-text-wearable-student-health, tutorloop-sensor-cognitive-feedback-2026, arif-automated-online-proctoring-yolov11-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, kim-ai-embodied-learning-review-2026]
@@ -82,6 +82,8 @@ Mọi cách dùng ở trên đều phụ thuộc vào một chuỗi: một sự 
 Nhãn thường là mắt xích yếu nhất. E3Sense dự báo chính các đánh giá theo đoạn của người học, và 63% số đánh giá đó nằm ở hai mức có tham gia. Một mô hình có thể đạt điểm cao nhờ học phân phối thay vì học trạng thái. Khi các nhà nghiên cứu thêm vào định nghĩa riêng của người học về sự tham gia, độ chính xác tăng từ 64.6% lên 71.5%, điều gợi ý rằng nhãn và tín hiệu phần nào đang đo những thứ khác nhau ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan và cộng sự, 2026]]).
 
 [[assessment-validity|Kiểm định giá trị]] có thể thổi phồng mô hình. Một phép đối sánh mười lăm mô hình cho dự báo sự quen thuộc dựa trên EEG đạt F1 0.9853 dưới kiểm định chéo phân tầng. Group K-Fold độc lập với phiên thử, vốn tôn trọng cấu trúc thời gian, hạ đỉnh xuống F1 0.6038 so với mức ngẫu nhiên 25% ([[eeg-familiarity-automated-assessment-2026|Nanayakkara và Halloluwa, 2026]]). Con số thứ nhất mô tả sự rò rỉ; con số thứ hai mô tả việc học.
+
+**Sự thổi phồng mang tính hệ thống, không phải sai sót của một phòng thí nghiệm.** Chạy lại 14 bộ dữ liệu dưới một giao thức độc lập với người duy nhất đã hạ độ chính xác được báo cáo của cả lĩnh vực xuống gần mức ngẫu nhiên. Trên bộ dữ liệu EEG Trung Quốc, AUC 87.6% từ đánh giá phụ thuộc người dùng ban đầu trở thành 59.1% khi người học trong tập kiểm tra là người chưa từng xuất hiện, và không phương thức nào — EEG, video khuôn mặt, theo dõi mắt hay các tín hiệu sinh lý — vượt xa mức ngẫu nhiên ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi và cộng sự, 2027]]). Các bộ phân loại đơn giản hơn ngang bằng hoặc vượt các mô hình sâu và liên hợp, đó là dáng vẻ của một tín hiệu mỏng. Lang thang tâm trí là ca kiểm thử; giao thức mới là lập luận, bởi mọi khẳng định rằng một cảm biến đọc được một trạng thái tinh thần đều là khẳng định về việc khái quát hóa cho một người học mà mô hình chưa từng thấy.
 
 Một tương quan thần kinh không phải một điểm số. Các hình ảnh tái dựng từ EEG tương quan với hiệu năng bài kiểm tra ở R² = 0.79 trên 55 quan sát người tham gia–video. Các mục được trả lời đúng cũng cho thấy độ tương đồng ngữ nghĩa cao hơn các mục sai. Tuy vậy, một người tham gia tạo ra bản tái dựng chất lượng cao mà vẫn trả lời sai, nên chất lượng tái dựng không thể được đọc như tính đúng đắn ([[seeing-cognitive-representations-eeg-reconstruction|Su và cộng sự, 2026]]).
 

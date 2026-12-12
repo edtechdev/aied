@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục khoa học xã hội (Social Science Education)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/social-sciences-education"
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
@@ -59,7 +59,7 @@ Cách đọc trung thực là cụm này biết nhiều hơn về cách AI đang
 
 ## Nơi cụm này còn mỏng
 
-**Tâm lý học: được lấy mẫu nhiều hơn được nghiên cứu.** Ngành này giờ có trang riêng, [[psychology-education|giáo dục tâm lý học]], vì nó mang nhiều bằng chứng cấp khóa học hơn phần còn lại của cụm cộng lại. Phần dưới đây là tóm tắt cấp cụm và lý do nó tồn tại. Phần lớn bằng chứng tâm lý học đến từ các nghiên cứu tuyển sinh viên tâm lý học làm người tham gia thuận tiện thay vì xem xét chương trình tâm lý học. Bốn ngoại lệ nhìn vào chính khóa học. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond và Nicholls]] thay thế đánh giá đồng đẳng trong một "Bài tập truyền thông" tâm lý học năm thứ hai bằng ChatGPT, trong một nhiệm vụ biến một bài báo đã công bố thành một thông cáo truyền thông và một video. [[ai-tutor-statistical-programming-adoption-2026|Préau và cộng sự]] triển khai "R-Tutor" xuyên suốt một khóa học lập trình R kéo dài một học kỳ cho sinh viên đại học tâm lý học tại Tübingen, được đăng ký trước và theo chiều dọc.
+**Tâm lý học: được lấy mẫu nhiều hơn được nghiên cứu.** Ngành này giờ có trang riêng, [[psychology-education|giáo dục tâm lý học]], vì nó mang nhiều bằng chứng cấp khóa học hơn phần còn lại của cụm cộng lại. Phần dưới đây là tóm tắt cấp cụm và lý do nó tồn tại. Phần lớn bằng chứng tâm lý học đến từ các nghiên cứu tuyển sinh viên tâm lý học làm người tham gia thuận tiện thay vì xem xét chương trình tâm lý học. Bốn ngoại lệ nhìn vào chính khóa học. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond và Nicholls]] thay thế đánh giá đồng đẳng trong một "Bài tập truyền thông" tâm lý học năm thứ hai bằng ChatGPT, trong một nhiệm vụ biến một bài báo đã công bố thành một thông cáo truyền thông và một video. [[ai-tutor-statistical-programming-adoption-2026|Préau và cộng sự]] triển khai "R-Tutor" xuyên suốt một khóa học lập trình R kéo dài một học kỳ cho sinh viên [[undergraduate-education|đại học]] tâm lý học tại Tübingen, được đăng ký trước và theo chiều dọc.
 
 Hai nghiên cứu nữa kiểm tra điều sinh viên tâm lý học biết và cách họ phán đoán. [[mental-health-literacy-students-llms-2026|Richter và cộng sự]] đưa 30 phát biểu về sức khỏe tâm thần cho 150 sinh viên tâm lý học, và cho bốn LLM với 80 lượt chạy mỗi mô hình. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed và cộng sự]] kiểm tra liệu năng lực AI có dự báo phán đoán đạo đức ứng dụng trên 531 sinh viên đại học hay không, dùng sáu tình huống ngắn.
 

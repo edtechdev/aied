@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục nhân văn (Humanities Education)"
 created: "2026-11-30T10:40:04-05:00"
-updated: "2026-11-30T10:40:04-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [discipline-specific-aied, social-sciences-education, arts-and-media-education, music-education, higher-ed, critical-thinking, ai-literacy, agency, philosophy-of-ai-in-education]
 connected_articles: [voicu-ai-interpretive-cognition-ssh-2026, capodieci-humanities-hil-2026, paternalistic-filter-llm-history-education, dumancic-tool-to-method-ai-literacy-history-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, villanueva-ai-vulnerability-assessment-audit-2026, corbin-essay-time-genai-2026, ai-digital-transformation-liberal-arts-lingnan-2026, genai-values-education-affordances-risks-2026, liu-argumentative-work-visible-genai-assessment-2026, stornaiuolo-humanities-genai-integrity-framework-2026]
 translation_of: "concepts/humanities-education"
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ Mức phơi nhiễm của đánh giá trong nhân văn được đo chứ không
 
 [[corbin-essay-time-genai-2026|Corbin và cộng sự (2026)]] thu hẹp khẳng định: bài luận được đánh giá vốn đã co lại thành một báo cáo luận điểm-và-bằng chứng, nên cái mà GenAI mô phỏng là một thể loại báo cáo chứ không phải tư duy kiểu tiểu luận. Đọc cùng nhau, hai nghiên cứu nói rằng hiện vật dễ bị tổn thương là hiện vật mà tư duy của nó vốn đã mang tính công thức.
 
-Chiến lược của thể chế cũng được ghi nhận. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] mô tả việc Đại học Lingnan tự định vị lại thành một cơ sở khai phóng giáo dục định hướng nghiên cứu trong kỷ nguyên số, với yêu cầu bắt buộc về năng lực GenAI cho sinh viên đại học và một khóa học bắt buộc năm thứ nhất bao gồm không gian tiềm ẩn, mô hình khuếch tán, đặt prompt, tinh chỉnh, thiên kiến và thông tin sai lệch. Lập luận là sự chuyển dịch mang tính trí tuệ chứ không phải lấy công nghệ làm trung tâm.
+Chiến lược của thể chế cũng được ghi nhận. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] mô tả việc Đại học Lingnan tự định vị lại thành một cơ sở khai phóng giáo dục định hướng nghiên cứu trong kỷ nguyên số, với yêu cầu bắt buộc về năng lực GenAI cho [[undergraduate-education|sinh viên đại học]] và một khóa học bắt buộc năm thứ nhất bao gồm không gian tiềm ẩn, mô hình khuếch tán, đặt prompt, tinh chỉnh, thiên kiến và thông tin sai lệch. Lập luận là sự chuyển dịch mang tính trí tuệ chứ không phải lấy công nghệ làm trung tâm.
 
 ## Hàm ý cho giảng viên nhân văn
 

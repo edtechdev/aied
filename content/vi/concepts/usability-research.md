@@ -1,7 +1,7 @@
 ---
 title: "Nghiên cứu khả dụng (Usability Research)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-12T17:54:36-05:00"
 type: concept
 connected_faqs: [designing-educational-ai-software]
 research_method: [system development, user study, interviews]
@@ -11,7 +11,7 @@ methods: [usability-research]
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
 connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
 translation_of: "concepts/usability-research"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,7 @@ Nghiên cứu khả dụng và UX trả lời những câu hỏi như: Học sin
 - **Đánh giá công cụ học tập AI.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] và [[anvil-ai-educational-animations|hoạt hình giáo dục]] được đánh giá về tính khả dụng và UX.
 - **Tương tác người–robot và [[conversational-ai|AI hội thoại]].** [[icub-humanoid-storytelling-llm-hri-2025|Nghiên cứu về robot hình người kể chuyện]] là một nghiên cứu khả dụng tường minh về tương tác được [[llm|LLM]] vận hành; [[conversational-ai-agents-umbrella-review-2026|một tổng quan ô về các tác tử AI hội thoại]] xác định tính khả dụng và chất lượng tương tác là một chủ đề lặp lại.
 - **Thiết kế và tinh chỉnh.** Các phát hiện về khả dụng nuôi dưỡng thiết kế lặp (xem [[design-thinking|tư duy thiết kế]] và [[learning-design|thiết kế học tập]]), cải thiện công cụ trước hoặc song song với việc kiểm định hiệu quả.
+- **Các thuộc tính khả dụng như một chẩn đoán thất bại thiết kế.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] hướng năm thuộc tính của Nielsen — khả năng học được, hiệu quả, khả năng ghi nhớ, lỗi và sự hài lòng — vào các tác tử AI trong giáo dục. Lập luận của bà là một khoảng trống ở bất kỳ thuộc tính nào trong số đó là một thất bại học tập được xây sẵn vào chính hiện vật, chứ không phải việc người học dùng sai nó. Kiểu phân loại này mang tính khái niệm và không đưa ra thước đo nào.
 - **Một công cụ đo xuyên các bối cảnh, và trần giới hạn nó.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça và cộng sự (2026)]] giữ nguyên lĩnh vực, nhiệm vụ và công cụ đo trong khi trình độ học vấn thay đổi, vì thế đánh giá của 144 sinh viên về 893 câu trả lời phản hồi và 237 báo cáo so sánh các bối cảnh chứ không phải các lĩnh vực — và chỉ có độ chính xác được cảm nhận là khác nhau giữa các trình độ. Nghiên cứu cũng gọi tên giới hạn của kiểu đánh giá người dùng này: 72.2 đến 86.4 phần trăm sinh viên đạt trung bình ít nhất 4 trên 5, và các tác giả nêu rõ rằng những khác biệt không có ý nghĩa thống kê của họ không thiết lập được sự tương đương vì không có biên độ nào được đặt trước.
 - **Thiết kế người đánh giá được báo cáo như một phần của phát hiện.** [[bespoke-industry-personalized-lecture-videos-2026|Puech và cộng sự (2026)]] cho 25 chuyên gia phù hợp lĩnh vực đánh giá 92 bài giảng được tạo lại dựa trên một [[rubrics|thang tiêu chí]] neo vào "chất lượng của một bài giảng [[online-teaching-and-learning|MOOC]] tiêu chuẩn", phân mỗi video cho một người đánh giá duy nhất (k = 1) để trải hội đồng ra nhiều bài giảng hơn thay vì thu thập các đánh giá lặp lại. Sự đánh đổi được mô hình hóa chứ không bị che giấu: một mô hình hệ số chặn ngẫu nhiên quy khoảng 35 phần trăm phương sai dư cho người đánh giá (ICC = 0.35) và các khoảng được nhóm theo người đánh giá, đó là cách một hội đồng chuyên gia có thể báo cáo "87 phần trăm đạt hoặc vượt mức chuẩn" kèm một khoảng ước lượng trung thực.
 

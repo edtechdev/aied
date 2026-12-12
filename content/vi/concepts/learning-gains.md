@@ -1,9 +1,9 @@
 ---
 title: "Thu hoạch học tập (Learning Gains)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 translation_of: "concepts/learning-gains"
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 type: concept

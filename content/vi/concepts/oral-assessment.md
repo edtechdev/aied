@@ -1,7 +1,7 @@
 ---
 title: "Đánh giá bằng lời nói (Oral Assessment)"
 created: "2026-11-30T10:16:17-05:00"
-updated: "2026-11-30T10:16:17-05:00"
+updated: "2026-12-12T18:04:22-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -15,7 +15,7 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: "concepts/oral-assessment"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -42,6 +42,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 Đánh giá bằng lời nói là một trong những hình thức đánh giá lâu đời nhất và, trong phần lớn thế kỷ trước, là một trong những hình thức kém thời thượng nhất: khó mở rộng quy mô, khó chuẩn hóa, khó bảo vệ trong một quy trình khiếu nại. [[generative-ai|AI sinh tạo]] đã đảo ngược vận mệnh của nó. Khi một bài nộp viết có thể được mô hình tạo ra theo yêu cầu, giá trị đánh giá của hiện vật sụp đổ, và sự chú ý chuyển sang việc đánh giá con người. Một người học phải trả lời một câu hỏi chưa quen bằng lời, trong thời gian thực, thì ít nhất có thể chứng minh được là đang hiện diện và đang suy nghĩ.
 
 Sự đảo chiều đó nay hiện rõ trong toàn bộ nghiên cứu, nhưng không đồng đều. Một số công trình coi kỳ thi vấn đáp là câu trả lời chính sách cho [[academic-integrity|liêm chính học thuật]], một số thiết kế hệ thống tự động để tổ chức hoặc chấm điểm phần thể hiện bằng lời nói ở quy mô lớn, và một số hỏi chính lời nói có thể cho thấy và không thể cho thấy gì về sự hiểu biết. Các trang được liên kết dưới đây bất đồng về mức độ vấn đáp thực sự chứng minh được điều gì. Đọc cùng nhau, chúng ủng hộ một khẳng định hẹp hơn và dễ bảo vệ hơn so với khẳng định thường được đưa ra cho chúng.
+
+Định dạng đánh giá là chủ đề ở đây. Dạy người ta nói tốt — luyện tập, huấn luyện, thiết kế bài thuyết trình, tranh biện — là một câu hỏi khác với bằng chứng riêng của nó, và nó nằm ở [[speaking-and-presentation|nói và thuyết trình]]. Nơi hai bên gặp nhau là buổi viva: một bài đánh giá nói cũng là một màn trình diễn, và nỗi lo âu sinh viên mang vào đó chính là nỗi lo âu mà các nghiên cứu về luyện tập đo lường.
 
 ## Điều mà một phần thể hiện trực tiếp có thể chứng nhận
 
@@ -100,6 +102,18 @@ Lý do liêm chính của vấn đáp cũng có giới hạn thời gian: [[corb
 - **Trần quy mô chính là ràng buộc thiết kế.** Trong một hội thảo với 73 nhà giáo dục [[cs-education|máy tính]], đánh giá bằng lời nói và tương tác được báo cáo là bằng chứng mạnh nhất hiện có về sự hiểu biết cá nhân và cũng là biện pháp khó mở rộng quy mô nhất. Các biện pháp giảm nhẹ mà người tham gia mô tả là phân bổ và lấy mẫu: các nhóm trợ giảng dùng chung, [[peer-assessment|đánh giá đồng đẳng]] có trọng số thấp hơn [[summative-assessment|bài thi cuối kỳ]], và gọi tên một tập con sinh viên luân phiên ([[computing-assessment-genai-workshop-report-2026|Akbar và cộng sự, 2026]]).
 - **Hội thoại chấm bằng máy trở nên dễ dãi ở nơi người phỏng vấn giàn giáo.** [[challen-conversational-assessment-chat-exams-2026|Challen và Zilles (2026)]] tách một người phỏng vấn mù với [[rubrics|rubric]] khỏi một người đánh giá ẩn; một lần chấm lại mù trên 40 lần thử đồng thuận ở 35% và trao điểm cao nhất hai lần trong khi người đánh giá được triển khai trao nó 20 lần.
 - Thời điểm thuộc về thiết kế, không chỉ hình thức. Trong một nghiên cứu một nhóm kéo dài mười lăm tuần ở chương trình Năm Dự bị, 54 sinh viên trình độ CEFR A2 đến B1 tranh luận hằng tuần và được chấm trên một [[rubrics|rubric]] lập luận nói bốn điểm ở tuần 1, tuần 4 và cuối khóa. Hai người chấm với Cohen's kappa 0.82 chấm bốn miền riêng biệt, mỗi người 162 quan sát, và các miền phân kỳ: độ rõ ràng của luận điểm tăng từ 2.10 lên 2.78, việc dùng bằng chứng không bao giờ rời khỏi dải 2.14 đến 2.20, và tổ chức logic giảm từ 2.32 xuống 2.05. Một buổi vấn đáp tổ chức một lần lấy mẫu bất kể miền nào đang thay đổi tại thời điểm đó trong học kỳ ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed và cộng sự, 2026]]).
+
+## Hàm ý cho thực tiễn
+
+- **Giảng viên.** Hãy quyết định bài nói chứng nhận điều gì trước khi chọn định dạng. Một nhiệm vụ yêu cầu sinh viên chọn một câu trả lời đo lường sự nhận diện, không phải lời nói phản ứng, và định dạng nên theo cấu trúc đánh giá chứ không phải ngược lại.
+- **Điều phối viên khóa học.** Hãy tính chi phí nhân sự trước khi hứa hẹn định dạng. Hai mươi tám giờ tiếp xúc mỗi học kỳ cho mười lăm sinh viên là phép tính khiến viva hiếm, và những ứng dụng AI giúp giảm chi phí đó — tạo câu hỏi từ bài nộp của từng sinh viên để giảng viên xem lại — chứ không phải những ứng dụng phán xét.
+- **Người chấm thi.** Hãy theo bốn điều kiện đáng tin khi lấy mẫu: nhiều hơn một người chất vấn, các phiên được ghi và có thể kiểm toán, một lộ trình khiếu nại, và một người chứng nhận không tham gia tư vấn. Lấy mẫu từ chính công việc của sinh viên là có thể bảo vệ; bao phủ mọi thứ thì không kham nổi.
+- **Giám đốc chương trình.** Hãy coi điểm nói là một bài toán điều tiết. Sự đồng thuận giữa giảng viên và mô hình ở ICC 0.73 giữa kỳ và 0.60 cuối kỳ không phải một thang có thể so sánh giữa các lớp mà không kiểm tra.
+- **Nhà phát triển đội ngũ.** Hãy luyện tập định dạng thay vì trấn an về nó. Lo âu mà một buổi bảo vệ tạo ra là xã hội và mang tính đánh giá, nên các điều kiện có thể dự đoán và những lần thử có luyện tập làm được nhiều hơn một lời nhắc chung rằng kỳ thi không hệ trọng.
+
+## Nơi bằng chứng còn mỏng
+
+Gần như mọi thiết kế ở đây là một thử nghiệm đơn khóa với mẫu tự chọn, và các định dạng khác nhau cả về mức hệ trọng lẫn công nghệ, điều gây nhiễu giữa định dạng và hệ quả. Không nghiên cứu nào theo sinh viên vượt ra khỏi khóa học để xem bài nói có thay đổi điều họ làm được về sau hay không, và không nghiên cứu nào kiểm tra hai định dạng trên cùng một cấu trúc với cùng một nhóm. Thiên kiến được liệt kê chứ không được đo: những thách thức theo giới, dân tộc, nền ngôn ngữ và khuyết tật được nêu từ thực tiễn, và không nghiên cứu nào trong tập này báo cáo cỡ hiệu ứng cho bất kỳ thách thức nào. Các con số độ tin cậy hiện có đến từ một thử nghiệm bất đồng bộ và một thử nghiệm nghề nghiệp, và không bên nào báo cáo một nghiên cứu khái quát hóa qua nhiệm vụ, người chấm và lần đo — thiết kế mà một điểm dùng để cấp chứng chỉ sẽ cần.
 
 ## Những hiểu lầm phổ biến
 

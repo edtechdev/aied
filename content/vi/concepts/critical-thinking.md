@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: "Tư duy phản biện (Critical Thinking)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-12-10T23:04:25-05:00"
+updated: "2026-12-12T18:04:42-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -122,12 +122,6 @@ Tư duy phản biện giao thoa với [[scaffolding|giàn giáo]] (thiết kế 
 
 - **Cấu trúc của quan hệ đối tác, không phải sự phơi nhiễm, mang liên hệ.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun và Toker (2026)]] mô hình hóa 891 sinh viên đại học Hoa Kỳ và Thổ Nhĩ Kỳ bằng lý thuyết hệ thống bộ nhớ giao dịch và phát hiện cả khả năng tư duy tự đánh giá lẫn sự tự tin vào quan hệ đối tác AI đều không dự báo trực tiếp việc thực thi tư duy phản biện. Cả hai đều nuôi dưỡng sự quen thuộc với GenAI, và đến lượt nó chỉ dự báo hai hành vi: chuyên môn hóa và phối hợp lao động (b = 0.636) và chuyển hóa phản tư đầu ra (b = 0.367). Những hành vi đó dự báo tư duy phản biện (b = 0.230 và b = 0.175) mà không còn đường trực tiếp nào (CFI = 0.974, RMSEA = 0.048). Đây là phiên bản cấp cơ chế của kết quả vô hiệu lặp lại trong lĩnh vực: số giờ sử dụng và năng lực tự đánh giá không phải đại diện cho tư duy phản biện, và điều một nghiên cứu đo khi nó hỏi về sự phơi nhiễm là đầu vào của chuỗi chứ không phải kết quả của nó.
 
-## Những hiểu lầm phổ biến
-
-- **"Một prompt tốt hơn tạo ra tư duy phản biện tốt hơn."** **Kiểm soát đối thoại có cấu trúc, chứ không phải một prompt tốt hơn**, phân tách một gia sư ngụy biện khỏi một chatbot tranh luận: việc định tuyến từng lượt qua **phát hiện ý định dựa trên Toulmin** đã làm nên công việc. Cơ chế là cấu trúc tương tác chứ không phải cách diễn đạt.
-- **"Dùng GenAI nâng tư duy phản biện một cách trực tiếp."** Khi kiểm định với một biến trung gian, con đường trực tiếp không tồn tại: năng lực sinh viên mang tới cho [[feedback-literacy|năng lực phản hồi]] mới là con đường, và công cụ nằm ở thượng nguồn của nó.
-- **"Hiệu ứng tổng hợp phân tích là đồng nhất."** Qua **29 thí nghiệm**, GenAI nâng tư duy bậc cao ở mức vừa phải (**g = 0.609**) với tư duy phản biện ở **ES = 0.691**. Các hiệu ứng gộp vừa phải trên những can thiệp không đồng nhất ủng hộ phạm trù chứ không ủng hộ một thiết kế cụ thể.
-
 ## Hai con đường, một hiệu ứng ròng
 
 Liệu việc dùng AI giúp hay hại tư duy phản biện phụ thuộc vào việc đo cơ chế nào. Một mô hình phương trình cấu trúc tổng hợp phân tích năm 2026 gộp 31 nghiên cứu và 16,357 người học phát hiện **hai con đường gián tiếp có độ lớn gần bằng nhau chạy theo hai hướng ngược nhau**: dùng AI làm tăng sự phụ thuộc, điều này hạ tư duy phản biện (β = −0.212), và làm tăng [[motivation|động lực học tập]], điều này nâng nó (β = +0.217). Các con đường gần như triệt tiêu chính xác — tổng gián tiếp β = 0.004 — để lại một hiệu ứng trực tiếp dương nhỏ (β = 0.149) và 40% phương sai được giải thích.([[motivational-gain-trumping-cognitive-offloading-2026|Wang và cộng sự, 2026]])
@@ -137,3 +131,10 @@ Tương quan bậc không trong tài liệu đó không có ý nghĩa (r = 0.156
 **Con đường thứ ba đi qua sự tham gia, và chỉ với một số hình thức năng lực.** Cách giải thích hai con đường ở trên giả định việc dùng AI tác động lên tư duy phản biện qua sự phụ thuộc và động lực. Ma (2026) thêm một con đường qua [[student-engagement|sự tham gia]] và cho thấy nó có tính chọn lọc. Trong một khảo sát 72 sinh viên thiết kế sau khóa học tám tuần, điểm [[ai-literacy|năng lực AI]] tổng hợp tới tư duy phản biện một phần qua sự tham gia, với đường dẫn gián tiếp 0.113 so với đường dẫn trực tiếp 0.285. Ở cấp chiều, chỉ *nhận thức* đi hoàn toàn qua sự tham gia; *đánh giá* giữ một đường dẫn trực tiếp không có đường dẫn gián tiếp đáng kể, còn *sử dụng* không dịch chuyển kết cục nào. Dữ liệu là tự báo cáo từ một khóa học nhỏ, điều loại trừ việc coi con đường này là đã được xác lập, nhưng mô thức cho thấy con đường phụ thuộc vào hình thức năng lực mà khóa học dạy ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 Tư duy phản biện cũng có thể tác động sớm hơn, lên con đường dẫn tới sự phụ thuộc thay vì lên hệ quả của nó. Trong một khảo sát 1,178 sinh viên đại học Trung Quốc, tư duy phản biện tự báo cáo trong bối cảnh AI làm yếu mối liên hệ giữa căng thẳng học tập và động lực ủy thác công việc nhận thức ([[li-academic-stress-ai-dependence-2026|Li và Xu, 2026]]). Mối liên hệ gián tiếp có điều kiện với sự phụ thuộc vào AI giảm từ 0.138 ở điểm tư duy phản biện thấp xuống 0.046 ở điểm cao. Phép đo ghi lại khuynh hướng được báo cáo là chất vấn thông tin AI và phản tư về lập luận, không phải hành vi kiểm chứng được quan sát, và thiết kế cắt ngang khiến trình tự chưa được kiểm định.
+
+## Những hiểu lầm phổ biến
+
+- **"Một prompt tốt hơn tạo ra tư duy phản biện tốt hơn."** **Kiểm soát đối thoại có cấu trúc, chứ không phải một prompt tốt hơn**, phân tách một gia sư ngụy biện khỏi một chatbot tranh luận: việc định tuyến từng lượt qua **phát hiện ý định dựa trên Toulmin** đã làm nên công việc. Cơ chế là cấu trúc tương tác chứ không phải cách diễn đạt.
+- **"Dùng GenAI nâng tư duy phản biện một cách trực tiếp."** Khi kiểm định với một biến trung gian, con đường trực tiếp không tồn tại: năng lực sinh viên mang tới cho [[feedback-literacy|năng lực phản hồi]] mới là con đường, và công cụ nằm ở thượng nguồn của nó.
+- **"Hiệu ứng tổng hợp phân tích là đồng nhất."** Qua **29 thí nghiệm**, GenAI nâng tư duy bậc cao ở mức vừa phải (**g = 0.609**) với tư duy phản biện ở **ES = 0.691**. Các hiệu ứng gộp vừa phải trên những can thiệp không đồng nhất ủng hộ phạm trù chứ không ủng hộ một thiết kế cụ thể.
+

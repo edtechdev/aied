@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục bậc đại học (Undergraduate Education)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-11-30T10:24:19-05:00"
+updated: "2026-12-12T17:54:36-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -17,7 +17,7 @@ ai_assist:
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
 translation_of: "concepts/undergraduate-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ---
 
@@ -111,7 +111,7 @@ Sinh viên năm thứ nhất đến với những thói quen đã hình thành �
 
 ## Liên hệ
 
-Bậc đại học nằm giữa hai bậc được nghiên cứu bằng những phương pháp khác nhau. [[secondary-education]] giả định việc đi học bắt buộc, một người lớn trung gian hóa công cụ, và lớp học là đơn vị triển khai. Việc giảng dạy bậc đại học giả định những người học tự đặt giờ cho mình và coi khóa học là đơn vị. [[higher-ed]] là khung rộng hơn — [[governance|quản trị]], [[educational-development|phát triển đội ngũ giảng viên]], mua sắm và các chương trình chuyên môn — và phần lớn bằng chứng về độ chính xác của việc chấm điểm cùng [[educational-policy-ai|chính sách thể chế]] nằm ở đó. [[graduate-education]] chuyển đơn vị công việc từ học phần sang nghiên cứu có hướng dẫn, nơi câu hỏi trở thành phán đoán. [[education-levels]] trình bày toàn bộ tập hợp các bậc.
+Bậc đại học nằm giữa hai bậc được nghiên cứu bằng những phương pháp khác nhau. [[secondary-education]] giả định việc đi học bắt buộc, một người lớn trung gian hóa công cụ, và lớp học là đơn vị triển khai. Việc giảng dạy bậc đại học giả định những người học tự đặt giờ cho mình và coi khóa học là đơn vị. [[higher-ed]] là khung rộng hơn — [[governance|quản trị]], [[educational-development|phát triển đội ngũ giảng viên]], mua sắm và [[professions-education|các chương trình chuyên môn]] — và phần lớn bằng chứng về độ chính xác của việc chấm điểm cùng [[educational-policy-ai|chính sách thể chế]] nằm ở đó. [[graduate-education]] chuyển đơn vị công việc từ học phần sang nghiên cứu có hướng dẫn, nơi câu hỏi trở thành phán đoán. [[education-levels]] trình bày toàn bộ tập hợp các bậc.
 
 ## Hàm ý cho thực tiễn
 

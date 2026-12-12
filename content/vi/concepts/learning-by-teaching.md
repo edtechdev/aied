@@ -1,7 +1,7 @@
 ---
 title: "Học bằng cách dạy (Learning by Teaching)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
 connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
 translation_of: "concepts/learning-by-teaching"
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,8 @@ Hai khả năng cung ứng nữa xuất hiện lặp lại trong bằng chứng:
 ## Vì sao điều này quan trọng trong giáo dục AI
 
 Học bằng cách dạy là đối trọng mang tính kiến tạo, [[active-learning|học tập chủ động]] với mô thức LLM-làm-gia-sư đang chiếm ưu thế. Ở nơi một gia sư đưa ra đáp án (và có nguy cơ [[cognitive-offloading|Phụ thuộc quá mức]]), một thiết lập LbT biến học sinh thành người dạy, buộc phải giải thích, phát hiện lỗ hổng và kiến tạo tri thức. Điều này định vị LbT như một chiến lược then chốt để biến [[generative-ai|AI sinh tạo]] từ một cây nạng thành một công cụ cho việc học sâu hơn, và nối với [[desirable-difficulties|những khó khăn có ích]], [[active-learning|học tập chủ động]] và [[pedagogy|sư phạm]] [[constructivist|kiến tạo]].
+
+**Học trò không nhất thiết phải ở trên màn hình.** Một nghiên cứu người dùng nhỏ phát hiện những người trẻ trưởng thành thần kinh đa dạng mắc khuyết tật trí tuệ và phát triển đã dạy một chú chó robot chạy bằng LLM bằng cách thử các khả năng của nó, chia lệnh thành từng bước, và chỉ vào các tín hiệu trong môi trường; những người tham gia thuộc nhóm thần kinh điển hình chủ yếu ra các lệnh đích ([[jin-neurodivergent-teachers-llm-robot-2026|Jin và cộng sự, 2026]]). Bối cảnh là một ngôi nhà mô phỏng chứ không phải lớp học, nên kết quả là một giả thuyết thiết kế cho các tác tử có thể dạy được mang tính nhập thể, không phải bằng chứng về thu hoạch học tập.
 
 ## Đưa học bằng cách dạy vào thực tiễn
 

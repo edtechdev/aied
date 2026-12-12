@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục chuyên môn nghề nghiệp (Professions Education)"
 created: "2026-11-30T10:40:04-05:00"
-updated: "2026-11-30T10:40:04-05:00"
+updated: "2026-12-12T17:54:36-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/professions-education"
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
@@ -53,6 +53,8 @@ Cấu trúc đó quyết định cách AI sinh tạo xuất hiện. Trong một 
 Mỗi ngành nghề ở đây chứng nhận một phán đoán không thể thuê ngoài, và mỗi ngành giờ đều phải chứng minh rằng phán đoán đó đã được thực thi. Ba cách phản ứng lặp lại. Cách thứ nhất là đưa bằng chứng lại gần thực hành hơn: trạm OSCE, ký duyệt lâm sàng, phê bình studio, buổi dạy lâm sàng. Cách thứ hai là quan sát ứng viên thay vì hiện vật, đó là nơi giám sát từ xa và giám thị đi vào, và là thứ mà tài liệu điều dưỡng định giá bằng giám sát và công bằng. Cách thứ ba là thay đổi điều mà cổng hỏi, theo lập luận về [[assessment-validity|giá trị]] rằng một bài kiểm tra sai cấu trúc còn tệ hơn một bài kiểm tra khó đúng cấu trúc.
 
 Các ngành nghề có một lợi thế mà các ngành khoa học không có: một cơ quan bên ngoài có thể được yêu cầu định nghĩa lại cổng. Họ cũng có rủi ro tương ứng, đó là cổng dịch chuyển chậm hơn công cụ. Nghiên cứu về kỳ thi luật Ý là trường hợp rõ nhất của một ngành nghề đo cổng của chính mình đối chiếu với một mô hình thay vì tranh luận về nó.
+
+**Ở một số ngành nghề, chính bản báo cáo là tang chứng.** Giáo dục khoa học pháp y mang một ràng buộc về chứng cứ mà phần lớn các ngành không có: bản tường trình bằng văn bản về một lần tái dựng tình huống tự nó là sản phẩm công việc, nên một tài liệu trôi chảy là một khẳng định về bằng chứng chứ không phải một bản nháp ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall và Preece, 2026]]). Các tác giả lập luận rằng điều này khiến những điểm yếu của AI sinh tạo trở nên sắc nét hơn và các công dụng của nó hẹp hơn trong các chương trình pháp y so với giáo dục đại học nói chung, và rằng biện minh phương pháp cùng việc phát hiện sai sót là những kỹ năng còn sống sót trước một hệ thống có thể tạo ra văn xuôi chấp nhận được. Bài báo là một tổng quan, không phải một thử nghiệm.
 
 ## Hàm ý cho các chương trình chuyên môn
 

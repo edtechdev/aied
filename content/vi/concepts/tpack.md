@@ -1,9 +1,9 @@
 ---
 title: "Kiến thức Nội dung Sư phạm Công nghệ (TPACK)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-11-30T10:58:25-05:00"
+updated: "2026-12-12T17:59:46-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-30T14:12:33-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 type: concept
@@ -101,6 +101,7 @@ TPACK là khuôn khổ tổ chức cho phía giáo viên của nền tảng bằ
 **Thực thi, chứ không phải sửa đổi, dưới ràng buộc nguồn lực.** Các giảng viên tại một đại học ở Somaliland mô tả việc sử dụng được định hình bởi hỗ trợ thể chế, sự vắng mặt chính sách và một khoản đăng ký hàng tháng 20 đô la họ tự trả — một bối cảnh mà TPACK dung chứa được mà không thay đổi các thành phần của nó ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Tự hiệu quả không phải năng lực.** Một nghiên cứu thiết kế về huấn luyện năng lực GenAI cho 29 sinh viên sư phạm phát hiện một hội thảo duy nhất làm tăng tự hiệu quả về năng lực AI nhưng không làm tăng năng lực sư phạm hay đánh giá, với các kế hoạch bài học theo rubric TPACK đạt điểm thấp nhất ở việc ứng dụng GenAI sáng tạo (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le và cộng sự, 2026]]).
+- **TPACK gọi tên điều thay đổi khi việc lập kế hoạch trở nên có AI hỗ trợ.** Ba mươi bốn giáo sinh tiểu học lập kế hoạch cho cùng một bài học 5E theo cách truyền thống rồi sau đó với AI sinh tạo trong một khóa phương pháp tích hợp toán và khoa học, và Cho (2026) đọc các bài phản tư của họ qua TPACK, Mô hình Chấp nhận Công nghệ và Lý thuyết Hoạt động ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Người tham gia mô tả việc chuyển từ người truyền đạt nội dung sang người điều phối việc học, đồng thời khẳng định rằng việc phán đoán liệu một liên kết liên môn có chân thực hay một biến thể phân hóa có phù hợp vẫn thuộc về họ — các thành phần sư phạm và nội dung quyết định đầu ra công nghệ đáng giá bao nhiêu. Nghiên cứu báo cáo trải nghiệm, chứ không phải chất lượng kế hoạch.
 
 ## Hàm ý thiết kế
 

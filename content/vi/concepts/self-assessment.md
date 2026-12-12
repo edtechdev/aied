@@ -1,7 +1,7 @@
 ---
 title: "Tự đánh giá"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-11-30T10:21:09-05:00"
+updated: "2026-12-12T17:56:49-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition, self-regulated-learning, scaffolding]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: "concepts/self-assessment"
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -46,7 +46,7 @@ Cả hai đều quan trọng trong một [[assessment|thiết kế đánh giá]]
 
 Những thực hành nằm dưới tiêu đề này đều quen thuộc: tự chấm điểm theo rubric, tự duyệt một bản nháp trước khi nộp, tự kiểm tra lời giải bài toán, các [[reflection|prompt phản tư]] hỏi người học sẽ làm gì khác đi, và các nhiệm vụ dự đoán trong đó học sinh ước lượng kết quả của mình rồi so sánh. Mục đích của chúng mang tính phát triển. Một học sinh duyệt lại bản nháp của mình theo các tiêu chí là đang tập dượt sự thẩm định mà đánh giá đồng đẳng và phản hồi của giảng viên cũng rèn luyện, và đang xây dựng tiêu chuẩn nội tại mà họ sẽ dùng khi không có ai theo dõi.
 
-Bằng chứng rằng kỹ thuật này có hiệu quả, và phiên bản nào có hiệu quả, chủ yếu đến từ nghiên cứu về viết và về học tập tự điều chỉnh. Trong một nghiên cứu so sánh về năng lực phản hồi, sinh viên năm thứ nhất (N = 118 tại Trung Quốc, 56 người ở nhóm GenAI và 62 người ở nhóm đồng đẳng) trải qua ba chu kỳ tự đánh giá trong một học kỳ. Lợi thế của nhóm GenAI so với nhóm đồng đẳng là nhỏ, chỉ 0.17 điểm thang đo (partial eta squared = 0.03), và kết luận thực tiễn của nghiên cứu là kết luận lặp đi lặp lại: tự đánh giá cần giàn giáo. Rubric được huấn luyện trước, hướng dẫn đặt prompt và phiếu bài tập là những gì phân biệt một chu kỳ tự đánh giá xây dựng [[feedback-literacy|năng lực phản hồi]] với một chu kỳ tạo ra [[cognitive-offloading|sự giảm tải nhận thức]].
+Bằng chứng rằng kỹ thuật này có hiệu quả, và phiên bản nào có hiệu quả, chủ yếu đến từ nghiên cứu về viết và về học tập tự điều chỉnh. Trong một nghiên cứu so sánh về năng lực phản hồi, sinh viên [[undergraduate-education|đại học]] năm thứ nhất (N = 118 tại Trung Quốc, 56 người ở nhóm GenAI và 62 người ở nhóm đồng đẳng) trải qua ba chu kỳ tự đánh giá trong một học kỳ. Lợi thế của nhóm GenAI so với nhóm đồng đẳng là nhỏ, chỉ 0.17 điểm thang đo (partial eta squared = 0.03), và kết luận thực tiễn của nghiên cứu là kết luận lặp đi lặp lại: tự đánh giá cần giàn giáo. Rubric được huấn luyện trước, hướng dẫn đặt prompt và phiếu bài tập là những gì phân biệt một chu kỳ tự đánh giá xây dựng [[feedback-literacy|năng lực phản hồi]] với một chu kỳ tạo ra [[cognitive-offloading|sự giảm tải nhận thức]].
 
 Tự đánh giá cũng là nơi chu trình [[self-regulated-learning|học tập tự điều chỉnh]] trở nên hiển hiện như một kỹ năng thay vì một khuynh hướng. Trong một nghiên cứu thống kê ở bậc đại học, những sinh viên được huấn luyện tường minh về giàn giáo hướng tới lập luận (gợi ý từng bước và prompt kiểm chứng) thực hiện tốt hơn ở một nhiệm vụ sau đó được làm mà không có hỗ trợ của mô hình, và cho thấy độ hiệu chuẩn tự đánh giá tốt hơn so với những sinh viên dựa vào mô hình một cách thiếu phê phán. Phần thú vị là thước đo thứ hai: ước lượng của nhóm được huấn luyện về mức hiểu của chính họ khớp tốt hơn với điều họ thực sự làm được. Một kỹ thuật nhằm vào phản tư đã thay đổi một thuộc tính đo lường của người học.
 

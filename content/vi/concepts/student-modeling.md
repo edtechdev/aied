@@ -1,13 +1,13 @@
 ---
 title: "Mô hình hóa người học và giảng dạy thích ứng (Learner Modeling and Adaptive Instruction)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-12-10T22:57:49-05:00"
+updated: "2026-12-12T17:58:43-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ Những khái niệm này trả lời câu hỏi "người học này biết gì
 Nghiên cứu của [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] cho thấy biểu diễn trung thực không đòi hỏi nhóm mô hình phức tạp nhất: một mô hình người học dạng cây quyết định nhẹ, tự thân có thể diễn giải — được xây từ các đặc trưng tương tác với nội dung học phần thay vì dữ liệu đo từ xa phong phú — dự đoán tiến độ ở cấp mô-đun trong các khóa học [[cs-education|lập trình]] trực tuyến quy mô lớn (độ chính xác 85–91%) và phân tách các hồ sơ [[student-engagement|mức độ tham gia]]: người ít tham gia có nguy cơ, người ít tham gia nhưng vẫn thành công, và người tham gia tích cực đạt thành tích cao; qua đó hỗ trợ cảnh báo sớm bằng [[learning-analytics|phân tích học tập]] ở quy mô lớn.
 
 Một mô hình người học dự báo có thể dựa trên cấu trúc đăng ký học phần thay vì dữ liệu vết: TRACE mã hóa mỗi học kỳ thành một giỏ học phần không có thứ tự và dự đoán đồng thời tập học phần cùng điểm số, đưa sai số dự đoán điểm xuống 0.1339 MAE — thấp hơn 46.4% so với mô hình chỉ dùng điểm — trên 5,326 sinh viên trong mười năm ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+Bản thân tập đặc trưng là một quyết định mô hình hóa, không phải một bước tiền xử lý. Trên nhật ký tương tác khóa học của Đại học Mở (28,785 sinh viên, 22 khóa học), việc cắt tài nguyên của một khóa xuống còn 20 trong mức trung bình 286.91 ở giai đoạn cuối chỉ giúp ích khi một tìm kiếm di truyền chọn chúng. Một tập hợp bỏ phiếu gồm năm bộ chọn rơi xuống dưới đường cơ sở dùng toàn bộ tài nguyên ít nhất 2% ở giai đoạn đầu và giai đoạn cuối, trong khi bộ chọn di truyền vượt đường cơ sở đó 5% đến 10%. Hướng di truyền cũng đạt độ chính xác bốn lớp khoảng 70% vào cuối khóa, so với khoảng 50% ở giai đoạn đầu ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu và Remolar (2026)]]). Hai phương pháp chọn chạy trên cùng một nhật ký tạo ra những góc nhìn khác nhau về việc loại tài nguyên nào quan trọng, nên các đặc trưng của một mô hình người học mang theo cả những giả định của bộ chọn lẫn cấu trúc của khóa học.
 
 Mô hình người học cũng có thể được xây hoàn toàn từ các vết hành vi mà vẫn hỗ trợ thích ứng. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] rút ra ba hồ sơ tham gia — Quan sát (Observation), Xây dựng (Construction) và Khám phá (Exploration) — từ dữ liệu nhấp chuột của 315 người học trực tuyến đang xây 822 mô hình sinh thái trong VERA, không dùng bất kỳ dữ liệu nhân khẩu học hay bối cảnh nào, và cho thấy các hồ sơ này dự đoán chất lượng mô hình (Khám phá tạo ra những mô hình phức tạp và đa dạng nhất, trong khi Quan sát bị chi phối bởi các mô hình sao chép thay vì nguyên bản). Những mô tả ở mức độ tham gia như vậy chính là các mô hình người học thô mà lớp [[adaptive-learning|giảng dạy thích ứng]] có thể tiêu thụ để nhắm phản hồi.
 

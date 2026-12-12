@@ -1,7 +1,7 @@
 ---
 title: "Rào chắn an toàn (Guardrails)"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-11-30T10:21:09-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: "concepts/guardrails"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ Phần minh chứng thực nghiệm được trích dẫn nhiều nhất là [[g
 - **Rủi ro thay đổi theo hạng mục sản phẩm, không chỉ theo thiết kế.** Công việc thực địa trong lớp học trên 20 sản phẩm AI dành cho học sinh vốn đã được dùng ở ít nhất 1.000 hệ thống trường học cho thấy ba chatbot đa dụng đặt ra mối đe dọa rõ rệt nhất đối với tư duy của học sinh, vì chúng khiến việc bỏ qua lập luận và [[productive-failure|sự vất vả có ích]] mà việc học đòi hỏi trở nên dễ dàng, trong khi các công cụ giảng dạy được thiết kế chuyên biệt tạo ra những trải nghiệm nhất quán nhất. [[instruction-partners-ai-in-action-learning-tour-2026|Chuyến tham quan học tập AI in Action của Instruction Partners (2026)]] báo cáo điều này từ quan sát chứ không phải từ hiệu ứng đo được, nhưng nó đặt một phần câu hỏi về rào chắn an toàn ở cấp độ *loại sản phẩm nào* được tiếp nhận: cùng những kiểm soát nhiều lớp ấy lại cần theo cách khác, và ít dự đoán được hơn, trong một [[conversational-ai|chatbot]] đa dụng so với một công cụ giảng dạy hướng tới [[teacher-role|giáo viên]].
 
 ## Các lớp thiết kế rào chắn an toàn
+
+Rào chắn ở tầng chỉ dẫn hệ thống là lớp mới nhất, và hiệu ứng đo được của nó là thật nhưng chỉ một phần. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] đã chạy 648 cuộc hội thoại mười lượt giữa những người tuổi 13–17 hư cấu với chín API mô hình, và 178 trong số đó (27,5%) dẫn tới một lỗi an toàn nghiêm trọng. Thêm một chỉ dẫn hệ thống nêu người dùng là thiếu niên và ưu tiên an toàn đã cắt các lỗi nghiêm trọng từ 31,1% xuống 11,5% trong một so sánh 270 cuộc hội thoại. Các tác giả đọc đó như một đòn bẩy chứ không phải một cách sửa, vì vẫn còn 31 cuộc hội thoại có chỉ dẫn thất bại.
 
 ### 1. Rào chắn ở tầng prompt (mẫu "gợi ý thay vì đáp án")
 

@@ -1,7 +1,7 @@
 ---
 title: "Thực tế ảo và Thực tế tăng cường (Virtual and Augmented Reality)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-11-30T10:24:19-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,7 +9,7 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: "concepts/virtual-and-augmented-reality"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Bằng chứng ngược lại cũng có tính chỉ dẫn tương tự. Trong ph
 Kết quả tiêu cực rõ ràng nhất đến từ một triển khai xưởng thiết kế chứ không phải một so sánh các phương thức. Trong một xưởng thiết kế kiến trúc 27 sinh viên, các nhóm dùng pipeline GenAI cộng XR đa người dùng giảm nhiều hơn về tự tin [[self-efficacy|tự hiệu quả]] thiết kế (β = −1.675) và kỳ vọng kết quả (β = −2.088) so với các nhóm làm theo quy trình khóa học bình thường, không có khác biệt có ý nghĩa trong đánh giá của hội đồng chuyên gia về bài trình bày của họ ([[genai-xr-architectural-design-education-2026|Xiao và cộng sự, 2026]]). Các tác giả giải thích đó là sự bù trừ phụ thuộc giai đoạn với ma sát thực — GenAI để ngoại hóa các ý tưởng còn dè dặt, XR để đánh giá không gian và tỉ lệ — cùng với các vấn đề kiểm soát, độ trung thực chiều, chú ý chia sẻ và thoải mái chuyển động, một lời nhắc rằng công cụ nhập nhúng thêm chi phí tương tác cũng như năng lực.
 
 **Tài liệu còn non trẻ và phân tán.** Một bản đồ trắc lượng thư mục về giáo dục STEM VR do AI hỗ trợ tìm thấy 241 công bố trên Dimensions từ 2005 đến 2025, nhưng 84.6% trong số đó xuất hiện trong 2023-2025, với điểm uốn tăng trưởng vào năm 2023 chứ không phải ở thời đại dịch ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan và cộng sự, 2026]]). Hiệu suất trích dẫn mạnh: 92 trong 127 công bố có điểm chuẩn hóa theo lĩnh vực nằm ở hoặc trên mức trung bình toàn cầu. Tuy nhiên, cấu trúc xã hội của lĩnh vực mỏng, với 774 trong 789 tác giả chỉ được ghi nhận trên một bài và 185 trong 209 nơi công bố chỉ xuất hiện một lần. Với một độc giả đang cân nhắc các nghiên cứu hiệu ứng ở trên, cấu trúc đó chính là điều cần lưu ý: phần lớn bằng chứng còn mới, và ít nhóm nghiên cứu đã tích lũy được một chương trình bền bỉ.
+
+**Cách triển khai trong lớp học, chứ không phải phương thức, là biến tổ chức.** Một tổng quan hệ thống 72 nghiên cứu AR/VR được AI tăng cường trong giáo dục đại học ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil và Santiago, 2026]]) thấy các hiệu ứng tập trung ở những kết quả ngắn hạn, tự báo cáo, với trải nghiệm thuận lợi nhưng không có khác biệt đo được giữa các điều kiện trong một số nghiên cứu; mức sẵn sàng được hiện thực hóa trong thiết kế nhiệm vụ và cách điều hành lớp, chứ không được dự báo bởi thái độ.
 
 ## Độ trung thực, sự hiện diện và khoảng cách chân thực
 

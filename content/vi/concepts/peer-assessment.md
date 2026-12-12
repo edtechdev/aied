@@ -1,7 +1,7 @@
 ---
 title: "Đánh giá đồng đẳng (Peer Assessment)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-11-30T10:10:11-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -12,7 +12,7 @@ audience: [learners, instructors]
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
 translation_of: "concepts/peer-assessment"
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -75,7 +75,7 @@ Việc tiếp nhận, chứ không phải chất lượng, mới là ràng buộ
 
 ## GenAI như một giàn giáo bên trong phản hồi đồng đẳng và đánh giá nhóm
 
-Phép thử khắt khe nhất về mức độ thiết kế quan trọng là một thực nghiệm ngẫu nhiên theo cụm đa địa điểm. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] phân ngẫu nhiên 48 lớp tại 4 trường đại học — 1,176 sinh viên năm nhất trong các ngành [[biology-education|sinh học]], [[chemistry-education|hóa học]] và [[physics-education|vật lý]] — vào bốn điều kiện cho lập luận khoa học: chỉ phản hồi đồng đẳng, phản hồi GenAI trực tiếp, phản hồi GenAI phản tư (tự đánh giá rồi AI phê phán), và một dạng kết hợp gồm tự đánh giá → phản hồi đồng đẳng → AI phê phán. GenAI trực tiếp vượt phản hồi đồng đẳng về chất lượng lập luận tức thời nhưng cho thấy [[transfer-of-learning|chuyển giao]] yếu hơn; các thiết kế phản tư và kết hợp tạo ra mức tiếp thu phản hồi và học tập tự điều chỉnh mạnh hơn; dạng kết hợp cho thấy lợi thế rõ ràng nhất về học tập khái niệm; cả hai đều vượt GenAI trực tiếp về chuyển giao trì hoãn không có AI. Các tác giả kết luận rằng giá trị của GenAI phụ thuộc ít vào việc tiếp cận hơn là vào việc môi trường có bảo tồn quyền chủ động và quyền tác giả của sinh viên trong quá trình sửa đổi hay không.
+Phép thử khắt khe nhất về mức độ thiết kế quan trọng là một thực nghiệm ngẫu nhiên theo cụm đa địa điểm. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] phân ngẫu nhiên 48 lớp tại 4 trường đại học — 1,176 [[undergraduate-education|sinh viên năm nhất]] trong các ngành [[biology-education|sinh học]], [[chemistry-education|hóa học]] và [[physics-education|vật lý]] — vào bốn điều kiện cho lập luận khoa học: chỉ phản hồi đồng đẳng, phản hồi GenAI trực tiếp, phản hồi GenAI phản tư (tự đánh giá rồi AI phê phán), và một dạng kết hợp gồm tự đánh giá → phản hồi đồng đẳng → AI phê phán. GenAI trực tiếp vượt phản hồi đồng đẳng về chất lượng lập luận tức thời nhưng cho thấy [[transfer-of-learning|chuyển giao]] yếu hơn; các thiết kế phản tư và kết hợp tạo ra mức tiếp thu phản hồi và học tập tự điều chỉnh mạnh hơn; dạng kết hợp cho thấy lợi thế rõ ràng nhất về học tập khái niệm; cả hai đều vượt GenAI trực tiếp về chuyển giao trì hoãn không có AI. Các tác giả kết luận rằng giá trị của GenAI phụ thuộc ít vào việc tiếp cận hơn là vào việc môi trường có bảo tồn quyền chủ động và quyền tác giả của sinh viên trong quá trình sửa đổi hay không.
 
 Việc sắp xếp phản hồi AI trước thảo luận đồng đẳng, thay vì sau, cũng nâng cao kết quả: so với chỉ phản hồi đồng đẳng, 122 sinh viên EFL Trung Quốc nhận phản hồi tích hợp AI cộng đồng đẳng báo cáo mức tham gia về cảm xúc, hành vi và nhận thức cao hơn (partial η² = 0.29, 0.28, 0.32) và vượt trội trên cả bốn chiều viết IELTS, mức chênh lớn nhất ở mức độ hoàn thành nhiệm vụ (d = 1.41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

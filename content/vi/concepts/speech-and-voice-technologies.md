@@ -1,7 +1,7 @@
 ---
 title: "Công nghệ tiếng nói và giọng nói (Speech and Voice Technologies)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-11-30T10:04:33-05:00"
+updated: "2026-12-12T17:54:36-05:00"
 type: concept
 technology: [generative-ai, multimodal]
 assessment: [assessment]
@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: "concepts/speech-and-voice-technologies"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## Những câu hỏi cần cân nhắc
 
-- Phản hồi từ ASR giúp người học khá hơn nhiều hơn người học yếu: trong một khảo sát 325 sinh viên đại học Trung Quốc, lợi ích của hành vi phản tư và động lực là yếu và không có ý nghĩa thống kê ở mức năng lực thấp, rồi mạnh lên rõ rệt ở mức trung bình và cao. Nếu một công cụ nâng điểm trung bình trong khi mở rộng khoảng cách, đó có phải là thành công?
+- Phản hồi từ ASR giúp người học khá hơn nhiều hơn người học yếu: trong một khảo sát 325 [[undergraduate-education|sinh viên đại học]] Trung Quốc, lợi ích của hành vi phản tư và động lực là yếu và không có ý nghĩa thống kê ở mức năng lực thấp, rồi mạnh lên rõ rệt ở mức trung bình và cao. Nếu một công cụ nâng điểm trung bình trong khi mở rộng khoảng cách, đó có phải là thành công?
 - Giọng tường thuật TTS ngang bằng giọng của chính giảng viên ở các mặt hiểu bài, tập trung và đánh giá tổng thể — nhưng TTS dạng hội thoại vượt TTS một người nói ở mặt hiểu bài và gắn kết nhận thức trong khi nghe *kém* tự nhiên hơn. Bạn sẽ chọn loại nào cho lần giới thiệu đầu tiên về một khái niệm, và loại nào cho một bài hướng dẫn quy trình dày đặc?
 - Hai phát hiện đi ngược trực giác: những sinh viên đọc đầu ra của AI nhiều nhất trong các nhiệm vụ phiên dịch lại có độ lưu loát khi trình bày yếu nhất, và một người học trả lời bằng hai từ được chấm đúng trong khi một câu trả lời nói đầy đủ hơn lại bị gắn cờ. Một giao diện nói đo độ lưu loát ngôn từ đến mức nào thay vì đo sự hiểu?
 - Một tác nhân giọng nói với giọng Anh được đối xử như một công cụ, trong khi các tác nhân với giọng Ấn Độ và giọng người Mỹ gốc Phi được nhân cách hóa và đối xử như đồng nghiệp trong [[k-12]] [[group-work|làm việc nhóm]]. Nếu giọng nói thay đổi cách người học quan hệ với một tác nhân, ai nên quyết định sản phẩm giáo dục sẽ dùng giọng nào?

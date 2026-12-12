@@ -1,7 +1,7 @@
 ---
 title: "Khoảng cách số (Digital Divide)"
 created: "2026-11-30T10:13:06-05:00"
-updated: "2026-11-30T10:13:06-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
 translation_of: "concepts/digital-divide"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -87,10 +87,9 @@ Giảng dạy AI có cấu trúc ở trường học là một chất xúc tác 
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] định khung lại cấp độ ba như một thuộc tính của cấu trúc kho tài nguyên: khoảng cách AI là cơ hội không đồng đều để xây dựng một kho tài nguyên truyền thông gắn với học tập, trong đó AI sinh tạo được kết hợp với sách giáo khoa, các nguồn chuyên môn và hỗ trợ xã hội cho việc kiểm chứng, chứ không chỉ là quyền tiếp cận hay năng lực đơn thuần.
 
-
 ## Liên hệ với các khái niệm liên quan
 
-Khoảng cách số là mối quan tâm cốt lõi của nghiên cứu về [[equity-in-ai-education|công bằng]], gắn chặt với [[ai-literacy|năng lực AI]] (được định vị như một cơ chế trung tâm để giải quyết các rào cản cấu trúc), và với [[ethics|đạo đức]] cùng [[bias-mitigation|giảm thiểu thiên kiến]] (bởi thiên kiến thuật toán tác động không tương xứng tới các nhóm bị gạt ra bên lề). Nó kết nối với [[ai-education|giáo dục AI]] và [[higher-ed|giáo dục đại học]] như những bối cảnh nơi các khoảng cách về tiếp cận và năng lực biểu hiện, và liên quan tới [[student-experience|trải nghiệm sinh viên]] ở chỗ nó định hình ai có thể tham gia một cách có ý nghĩa vào việc học mang hình dạng AI.
+Khoảng cách số là mối quan tâm cốt lõi của nghiên cứu về [[equity-in-ai-education|công bằng]], gắn chặt với [[ai-literacy|năng lực AI]] (được định vị như một cơ chế trung tâm để giải quyết các rào cản cấu trúc), và với [[ethics|đạo đức]] cùng [[bias-mitigation|giảm thiểu thiên kiến]] (bởi thiên kiến thuật toán tác động không tương xứng tới các nhóm bị gạt ra bên lề). Nó kết nối với [[ai-education|giáo dục AI]] và [[higher-ed|giáo dục đại học]] như những bối cảnh nơi các khoảng cách về tiếp cận và năng lực biểu hiện, và liên quan tới [[student-experience|trải nghiệm sinh viên]] ở chỗ nó định hình ai có thể tham gia một cách có ý nghĩa vào việc học mang hình dạng AI. Trường học ở nông thôn và vùng xa là một bối cảnh nơi những khoảng cách đó chồng lên nhau; xem [[rural-education|giáo dục nông thôn]].
 
 ## Hàm ý cho thực tiễn
 

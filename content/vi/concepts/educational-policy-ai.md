@@ -1,7 +1,7 @@
 ---
 title: "Chính sách AI trong giáo dục"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T23:47:23-05:00"
+updated: "2026-12-12T17:54:36-05:00"
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -14,7 +14,7 @@ confidence: high
 institutions: [governance, regulation]
 assessment: [academic-integrity]
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]

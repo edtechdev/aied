@@ -1,14 +1,14 @@
 ---
 title: "AI sinh tạo (Generative AI)"
 created: "2026-11-30T10:13:06-05:00"
-updated: "2026-11-30T10:13:06-05:00"
+updated: "2026-12-12T17:54:36-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
 ethics: [hallucination-risk]
 confidence: high
 translation_of: "concepts/generative-ai"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:43:28-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:

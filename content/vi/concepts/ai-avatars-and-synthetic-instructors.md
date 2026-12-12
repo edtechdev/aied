@@ -1,7 +1,7 @@
 ---
 title: "Nhân vật đại diện AI và giảng viên tổng hợp (AI Avatars and Synthetic Instructors)"
 created: "2026-11-30T10:18:40-05:00"
-updated: "2026-11-30T10:18:40-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -14,7 +14,7 @@ audience: [instructors, instructional designers]
 confidence: medium
 contributors: [editor]
 translation_of: "concepts/ai-avatars-and-synthetic-instructors"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -45,7 +45,7 @@ Tư liệu được tổ chức theo vai trò: con người tổng hợp chiếm
 
 ## Sáu vai trò mà một con người tổng hợp có thể đảm nhận
 
-**Giảng viên trên màn hình.** Một người trình bày được nhân bản giao bài giảng video đã ghi. Trong một khóa học đại học trực tuyến quy mô lớn, [[personalized-ai-generated-videos-preference-2026|Tomlinson và cộng sự (2026)]] đã kết xuất ba biến thể chuyên biệt theo lĩnh vực cho mỗi chủ đề bằng nhân vật HeyGen được nhân bản từ giảng viên, được duyệt trước khi công bố, và đẩy lên LMS.
+**Giảng viên trên màn hình.** Một người trình bày được nhân bản giao bài giảng video đã ghi. Trong một khóa học [[undergraduate-education|đại học]] trực tuyến quy mô lớn, [[personalized-ai-generated-videos-preference-2026|Tomlinson và cộng sự (2026)]] đã kết xuất ba biến thể chuyên biệt theo lĩnh vực cho mỗi chủ đề bằng nhân vật HeyGen được nhân bản từ giảng viên, được duyệt trước khi công bố, và đẩy lên LMS.
 
 **Gia sư hoặc tác tử sư phạm.** [[elevate-genai-virtual-tutors|ELEVATE]] xây dựng một gia sư nhân vật 3D chạy hoàn toàn trên phần cứng cục bộ, với một lớp dành cho giáo viên điều khiển nhân cách, giọng nói, lập trường và nhịp độ. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] mô tả cùng vai trò đó trong môi trường truyền thông đắm chìm: một tác tử dẫn dắt, đặt câu hỏi và giải thích.
 
@@ -99,9 +99,9 @@ Xuyên suốt các tường thuật này, việc công bố thông tin xuất hi
 
 Câu hỏi khó hơn là liệu việc mô phỏng một con người tự nó có phải là một sự lừa dối nhỏ. Một người học tin rằng một bệnh nhân đang vật lộn là thật có thể đầu tư sự quan tâm mà một mô phỏng được công bố sẽ không khơi gợi được, rồi cảm thấy bị đánh lừa khi được cho biết. Các đánh giá tính chân thực ở mức trung bình của Hauk cho thấy người tham gia không bị đánh lừa về bản chất của nhân vật đại diện; phát hiện 47% về sự đồng cảm của SOPHIE cho thấy một số người vẫn gắn kết dù biết rõ. Không nghiên cứu nào trong hai nghiên cứu này kiểm tra trực tiếp việc công bố thông tin.
 
-[[ai-use-disclosure|Việc công bố thông tin]] cũng có một phía sản xuất. Chuỗi quy trình của Tomlinson đã nhân bản hình ảnh và giọng nói của giảng viên. Một nhóm sinh viên nêu những phản đối có nguyên tắc với GenAI — chi phí môi trường, lao động, tự động hóa, liêm chính — mà việc kết xuất đẹp hơn sẽ không giải đáp được.([[personalized-ai-generated-videos-preference-2026|Tomlinson và cộng sự, 2026]]) Sự đồng thuận của một giảng viên về việc bị nhân bản là một câu hỏi khác với sự đồng thuận của một sinh viên về việc được dạy bởi bản sao đó, và không nghiên cứu nào ở đây đo lường cả hai.
+[[ai-use-disclosure|Việc công bố thông tin]] cũng có một phía sản xuất. Chuỗi quy trình của Tomlinson đã nhân bản hình ảnh và giọng nói của giảng viên. Một nhóm sinh viên nêu những phản đối có nguyên tắc với GenAI — chi phí môi trường, lao động, tự động hóa, liêm chính — mà việc kết xuất đẹp hơn sẽ không giải đáp được. ([[personalized-ai-generated-videos-preference-2026|Tomlinson và cộng sự, 2026]]) Sự đồng thuận của một giảng viên về việc bị nhân bản là một câu hỏi khác với sự đồng thuận của một sinh viên về việc được dạy bởi bản sao đó, và không nghiên cứu nào ở đây đo lường cả hai.
 
-Năng lực về deepfake là mặt trái của cùng một năng lực. Trong một mẫu trung học Australia gồm 199 học sinh, nam giới có xác suất tạo ra hoặc chia sẻ nội dung deepfake cao hơn đáng kể (23.2% so với 10.0%). Các tác giả lập luận cần có giáo dục an toàn nhắm trực tiếp vào nhóm này.([[gender-differences-ai-literacy-deepfake|Renzella và cộng sự, 2026]]) Một khi một cơ sở giáo dục có thể tạo ra một giảng viên thuyết phục, một bệnh nhân thuyết phục hay một học sinh thuyết phục, việc xác minh ai đang nói trở thành một vấn đề [[academic-integrity|liêm chính học thuật]] nhiều như một vấn đề năng lực. Các buổi bảo vệ trực tiếp và bằng chứng về quá trình, mà các tác giả của ELEVATE khuyến nghị khi dạy kèm theo yêu cầu đã sẵn có, giải quyết cùng một vấn đề nền tảng.([[elevate-genai-virtual-tutors|Stacchio và cộng sự, 2026]])
+Năng lực về deepfake là mặt trái của cùng một năng lực. Trong một mẫu trung học Australia gồm 199 học sinh, nam giới có xác suất tạo ra hoặc chia sẻ nội dung deepfake cao hơn đáng kể (23.2% so với 10.0%). Các tác giả lập luận cần có giáo dục an toàn nhắm trực tiếp vào nhóm này. ([[gender-differences-ai-literacy-deepfake|Renzella và cộng sự, 2026]]) Một khi một cơ sở giáo dục có thể tạo ra một giảng viên thuyết phục, một bệnh nhân thuyết phục hay một học sinh thuyết phục, việc xác minh ai đang nói trở thành một vấn đề [[academic-integrity|liêm chính học thuật]] nhiều như một vấn đề năng lực. Các buổi bảo vệ trực tiếp và bằng chứng về quá trình, mà các tác giả của ELEVATE khuyến nghị khi dạy kèm theo yêu cầu đã sẵn có, giải quyết cùng một vấn đề nền tảng. ([[elevate-genai-virtual-tutors|Stacchio và cộng sự, 2026]])
 
 ## Trạng thái trung thực của bằng chứng
 

@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Thuyết kiến tạo (Constructivism)"
 created: "2026-11-30T10:13:06-05:00"
-updated: "2026-11-30T10:13:06-05:00"
+updated: "2026-12-12T17:54:18-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [community-of-inquiry, cognitive-psychology, active-learning, learning-by-teaching, scaffolding, self-regulated-learning, collaborative-learning, experiential-learning, project-based-learning, embodied-learning, learning-design, generative-ai, intelligent-tutoring, cognitive-offloading, agency, critical-thinking, ai-literacy, misconceptions, learning-theories, behaviorism, chemistry-education, theory-development-aied, productive-failure]
 connected_articles: [lee-learner-question-types-ai-education-2026, mishra-control-vs-agency-history-2025, code-to-learn-genai-artifact-construction-2026, ai-writes-code-student-writes-model-2026, ai-vocational-education-training-review, generative-refusal-ai-tools-for-thought, genai-mindtool-generative-learning, ai-agents-constructive-conflict-design-education-2026, hingle-collaborative-ai-literacy-2025, ai-internal-feedback-evaluative-judgments, icap-cognitive-engagement-llm-agents, conversational-ai-tutors-framework, embodied-inquiry-ai-facilitator-physics-2026, beyond-detection-authentic-assessment-ai-2025, teacher-ai-teaming-five-levels, learning-with-machines-toward-a-theory-of-epistemic-co-agency, ojeda-ramirez-community-based-ai-learning, vargas-ai-catalyst-situated-learning-2026, niari-ai-pedagogical-mediator-collaborative-learning, educational-robotics-pathways-2026, cogevolution-student-cognitive-evolution-agent-2026, synthetic-position-self-authorship-2026, stromberg-generative-ai-learning-penalty-secondary-2026]
 translation_of: "concepts/constructivist"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -116,4 +116,4 @@ Thuyết kiến tạo cũng định hình cách bản thân năng lực AI đư�
 
 - **"Bạn có thể nhận ra việc dạy học kiến tạo qua những câu hỏi được đặt ra."** Một bộ phân loại DeBERTa **phân loại các câu hỏi tri thức thực tế thuộc vai trò người truyền đạt với độ chính xác 96.67% nhưng câu hỏi của người điều phối chỉ đạt 78.79%**, và **mọi mô hình đều nhầm lẫn hai vai trò bậc cao hơn**. Cấu trúc quan trọng nhất lại là cấu trúc mà việc phát hiện tự động xử lý tệ nhất.
 - **"Các đặc điểm bề mặt của một bài học cho thấy sư phạm của nó."** Thất bại của bộ phân loại không phải là một chi tiết triển khai. Các vai trò người điều phối và kiến tạo là những trường hợp khó chính xác bởi chúng được định nghĩa bởi điều giáo viên làm với tư duy của người học, và mối quan hệ đó không thể phục hồi chỉ từ văn bản câu hỏi.
-- **"Thuyết kiến tạo nghĩa là giáo viên không giải thích."** Lý thuyết định vị việc học trong sự kiến tạo của người học từ trải nghiệm, điều này tương thích với việc giảng dạy trực tiếp. Coi nó như một lệnh cấm việc nói ra thì đọc sai cả lý thuyết lẫn bằng chứng về các ví dụ đã giải.
+- **"Thuyết kiến tạo nghĩa là giáo viên không giải thích."** Lý thuyết định vị việc học trong sự kiến tạo của người học từ trải nghiệm, điều này tương thích với việc giảng dạy trực tiếp. Coi nó như một lệnh cấm việc nói ra thì đọc sai cả lý thuyết lẫn bằng chứng về các [[worked-examples|ví dụ đã giải]].

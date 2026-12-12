@@ -2,7 +2,7 @@
 connected_resources: [openmaic, primer]
 title: "Mô phỏng (Simulation)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-12-10T23:37:41-05:00"
+updated: "2026-12-12T17:58:09-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027]
 translation_of: "concepts/simulation"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ Phần lớn công trình về hội thoại mô phỏng hỏi một tác tử n
 Khuôn khổ này du hành như một phép kiểm chứ không phải một danh mục. Ba câu hỏi quyết định bất kỳ chức năng nào: điều gì sẽ chuyển sang tác tử, liệu giáo viên có thể sửa chữa một thất bại hay không, và ai có thể bị yêu cầu đứng ra chịu trách nhiệm cho lời nói của tác tử. Một chức năng không có câu trả lời cho câu thứ ba thì không phải là ứng viên. Áp dụng vào khâu chuẩn bị, phép kiểm này đưa ra sáu phán quyết — chẩn đoán và hậu cần có thể ủy thác, các mục tiêu được nêu rõ có thể ủy thác một phần, còn khế ước hư cấu, [[pedagogical-safety|an toàn tâm lý]] và các điều khoản đánh giá thì bị từ chối. Trong phần phản tư sau phiên, bài viết nêu ra ba lập trường mà một tác tử có thể giữ — chuyên gia, nhân vật, và Maieutic — và báo cáo kiểu thất bại của Maieutic: một tác tử được xây dựng để dạy bằng cách không bao giờ trả lời khiến sinh viên thất vọng. Đây là một khuôn khổ thiết kế, không phải một nghiên cứu kết cục. Các tác giả nêu rõ rằng không có dữ liệu nào được thu thập cho mục đích nghiên cứu, và việc triển khai được báo cáo là một thí điểm được đọc qua quan sát của chính giáo viên.
 
 Liệu bệnh nhân mô phỏng có đạt được những kết cục tình cảm mà chúng được xây dựng để hướng tới hay không là một câu hỏi riêng. [[ismail-affective-domain-ai-healthcare-review-2026|Một tổng quan về lĩnh vực tình cảm trong giáo dục y tế có AI hỗ trợ]] thấy tài liệu còn ít và các kết cục phần lớn là sự tự tin [[self-report-measures|tự báo cáo]], với ít nghiên cứu đo lường giao tiếp được quan sát.
+
+Một tổng quan tường thuật về giáo dục dược dựa trên mô phỏng định vị AI sinh tạo như một lớp khuếch đại phủ lên mô phỏng hiện có chứ không phải một phương thức mới ([[john-currie-pharmacy-simulation-ai-2027|John và Currie]]). Các công cụ dự đoán, sinh tạo và tác tử mang những rủi ro khác nhau bên trong lớp đó. Bằng chứng của tổng quan mỏng nhất ở đúng nơi kiến trúc của nó cầu kỳ nhất: việc chuyển giao từ mô phỏng sang thực hành tại nơi làm việc là tiền đề của thiết kế chứ không phải một kết cục đã được chứng minh.
 
 ## Những hiểu lầm phổ biến
 

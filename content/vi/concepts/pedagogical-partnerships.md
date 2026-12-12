@@ -1,9 +1,9 @@
 ---
 title: "Quan hệ đối tác sư phạm (Pedagogical Partnerships)"
 created: "2026-11-30T10:24:19-05:00"
-updated: "2026-11-30T10:24:19-05:00"
+updated: "2026-12-12T18:02:37-05:00"
 translation_of: "concepts/pedagogical-partnerships"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Quan hệ đối tác sư phạm có liên hệ nhưng khác biệt với một 
 
 ## Các chủ đề nghiên cứu chính
 
-- Liệu quan hệ đối tác có cải thiện [[learning-gains|kết quả học tập]], [[student-engagement|sự tham gia của sinh viên]], [[motivation|động lực]] và cảm giác thuộc về hay không, và cải thiện như thế nào.
+- Liệu quan hệ đối tác có cải thiện [[learning-gains|kết quả học tập]], [[student-engagement|sự tham gia của sinh viên]], [[motivation|động lực]] và [[belonging|cảm giác thuộc về]] hay không, và cải thiện như thế nào.
 - Những điều kiện quan hệ — sự tin cậy, an toàn tâm lý, đối thoại, trách nhiệm chia sẻ — cần thiết để tạo ra và duy trì quan hệ đối tác.
 - Cách AI vừa tạo điều kiện vừa làm phức tạp hóa quan hệ đối tác: khi sinh viên đồng thiết kế công cụ và chính sách AI, và khi những tự sự khiếm khuyết quanh AI đe dọa sự tin cậy mà quan hệ đối tác phụ thuộc vào.
 - Công bằng trong quan hệ đối tác: những sinh viên nào được tham gia, tiếng nói của ai được đặt vào trung tâm, và các hình thức toàn lớp so với chọn lọc phân phối lợi ích như thế nào.

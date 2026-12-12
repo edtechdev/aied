@@ -1,7 +1,7 @@
 ---
 title: "AI ngầm (Shadow AI)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-12T18:04:35-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: "concepts/shadow-ai"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Cái giá của sự ứng biến này rơi không đều. Những giáo viên c
 
 ## Hàm ý cho thực tiễn
 
-Các nhà phát triển đội ngũ giảng viên có thể công bố con đường được chấp thuận kèm các ví dụ đã làm, bằng ngôn ngữ của giảng dạy chứ không phải của mua sắm. Các giáo viên trong nghiên cứu ở học khu yêu cầu quy định, một danh sách đã thẩm định, ví dụ và thời gian; không yêu cầu nào trong số đó đòi hỏi một nền tảng mới. Một lộ trình phê duyệt mất một tuần là đủ dài để một mô hình mới được phát hành, nên mục tiêu hữu ích là vài ngày.
+Các nhà phát triển đội ngũ giảng viên có thể công bố con đường được chấp thuận kèm [[worked-examples|các ví dụ đã làm]], bằng ngôn ngữ của giảng dạy chứ không phải của mua sắm. Các giáo viên trong nghiên cứu ở học khu yêu cầu quy định, một danh sách đã thẩm định, ví dụ và thời gian; không yêu cầu nào trong số đó đòi hỏi một nền tảng mới. Một lộ trình phê duyệt mất một tuần là đủ dài để một mô hình mới được phát hành, nên mục tiêu hữu ích là vài ngày.
 
 Giảng viên có thể áp dụng những thói quen mà các người dùng cẩn thận trong nghiên cứu đó đã có. Che tên học sinh trước khi dán bất cứ thứ gì, dùng tài khoản của tổ chức để hồ sơ có thể được kiểm toán, và coi văn bản được tạo ra là một bản nháp cần kiểm tra chứ không phải một thẩm quyền để trích dẫn.
 
@@ -95,6 +95,14 @@ Quản trị viên có thể đo khoản chi chưa bao giờ đến được m�
 Nhân viên IT và chính sách có thể biến phê duyệt thành một quyết định định tuyến. Một cổng liệt kê các mô hình đã được phê duyệt cùng khu vực, chi phí và các lựa chọn thay thế cho phép giáo viên bắt đầu ngay trong ngày, đó là khác biệt giữa một nền quản trị định hình việc sử dụng và một nền quản trị chỉ ghi chép nó về sau.
 
 Trưởng bộ môn có thể xây dựng sự hỗ trợ đồng nghiệp đã giúp một số giáo viên phát triển được ranh giới và để những người khác không có. Khoảng cách khởi đầu như vấn đề nhân sự trở thành khác biệt về điều học sinh được yêu cầu làm.
+
+## Tài nguyên liên kết
+Ba nguồn bàn trực tiếp về AI ngầm và không thể được đưa vào đây: hai nghiên cứu truy cập đóng và một bài báo ngành. Chúng được liên kết thay vì được đưa vào, nên không có khẳng định nào ở đây dựa trên các phát hiện của chúng.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett và Yang, *Computers in Human Behavior*, bài 109243, tháng 11 năm 2026. Bằng chứng khảo sát từ những người dùng AI tại nơi làm việc gần đây, với thói quen mang trọng số tầm quan trọng tương đối lớn nhất và việc tự trả tiền cho công cụ gắn với mức AI ngầm cao hơn.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, tháng 2 năm 2026. Một lập luận từ thực tiễn rằng việc sử dụng không được phép báo cáo một nhu cầu chưa được đáp ứng: giảng viên soạn giáo án, nhà nghiên cứu dựng GPU đám mây bằng thẻ của khoa, và nhân viên dán dữ liệu nhạy cảm vào các công cụ tiêu dùng vì con đường được phê duyệt chậm hơn.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan và cộng sự, Springer, 2026. PLS-SEM trên 214 nhân viên khu vực công, coi AI ngầm là cơ chế liên kết các điều kiện quản trị với việc sử dụng có trách nhiệm.
 
 ## Những hiểu lầm phổ biến
 
@@ -108,10 +116,3 @@ Trưởng bộ môn có thể xây dựng sự hỗ trợ đồng nghiệp đã 
 
 **"Đào tạo nâng cao nhận thức sẽ giải quyết nó."** 94% đã dùng các công cụ và 54% biết chính sách, và khoảng cách 40 điểm đó không thu hẹp lại khi người ta được cho biết. Điều thu hẹp nó là một lựa chọn thay thế dùng được với lộ trình phê duyệt ngắn.
 
-## Tài nguyên liên kết
-Ba nguồn bàn trực tiếp về AI ngầm và không thể được đưa vào đây: hai nghiên cứu truy cập đóng và một bài báo ngành. Chúng được liên kết thay vì được đưa vào, nên không có khẳng định nào ở đây dựa trên các phát hiện của chúng.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett và Yang, *Computers in Human Behavior*, bài 109243, tháng 11 năm 2026. Bằng chứng khảo sát từ những người dùng AI tại nơi làm việc gần đây, với thói quen mang trọng số tầm quan trọng tương đối lớn nhất và việc tự trả tiền cho công cụ gắn với mức AI ngầm cao hơn.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, tháng 2 năm 2026. Một lập luận từ thực tiễn rằng việc sử dụng không được phép báo cáo một nhu cầu chưa được đáp ứng: giảng viên soạn giáo án, nhà nghiên cứu dựng GPU đám mây bằng thẻ của khoa, và nhân viên dán dữ liệu nhạy cảm vào các công cụ tiêu dùng vì con đường được phê duyệt chậm hơn.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan và cộng sự, Springer, 2026. PLS-SEM trên 214 nhân viên khu vực công, coi AI ngầm là cơ chế liên kết các điều kiện quản trị với việc sử dụng có trách nhiệm.
