@@ -4,6 +4,8 @@ translation_of: concepts/authentic-assessment
 source_updated: "2026-12-02T10:35:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 type: concept
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]

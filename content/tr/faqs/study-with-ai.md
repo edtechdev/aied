@@ -3,6 +3,8 @@ title: "YZ ile Etkili Bir Biçimde Nasıl Çalışır ve Öğrenirim?"
 created: "2026-10-14T21:30:00-04:00"
 updated: "2026-11-15T16:08:48-05:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]

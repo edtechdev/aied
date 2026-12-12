@@ -2,6 +2,8 @@
 title: Binadamu Katika Mzunguko
 created: "2026-10-13T06:20:00-04:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]

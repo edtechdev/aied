@@ -4,6 +4,8 @@ created: "2026-10-14T21:50:00-04:00"
 updated: "2026-12-10T23:09:02-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]

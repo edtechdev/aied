@@ -3,6 +3,8 @@ title: "মূল্যায়নের বৈধতা"
 created: "2026-08-09T10:44:35-04:00"
 updated: "2026-12-10T18:19:02-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
+connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept
 connected_resources: [vfwa]
 assessment: [authentic-assessment, automated-assessment, formative-assessment, academic-integrity]

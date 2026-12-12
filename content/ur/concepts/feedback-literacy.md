@@ -3,6 +3,8 @@ title: "فیڈبیک لیٹریسی"
 created: "2026-08-15T19:02:13-04:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 foundations: [ai-literacy]
 pedagogy: [self-regulated-learning]
 assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessment, peer-assessment]

@@ -17,6 +17,8 @@ audience: [learners]
 level: [higher ed, k 12]
 page_kind: [evaluation]
 connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 connected_concepts: [rct, meta-analysis-systematic-review, formative-assessment, summative-assessment, cognitive-offloading, math-education, human-in-the-loop-ai, affective-tutoring, theory-development-aied, self-report-measures, research-methods-aied, social-emotional-learning, student-support-and-success]

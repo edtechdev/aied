@@ -3,6 +3,8 @@ title: בינה מלאכותית עם אדם בלולאה
 created: "2026-10-12T20:25:00-04:00"
 updated: "2026-12-10T18:47:23-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]

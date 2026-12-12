@@ -3,6 +3,8 @@ title: Valutazione autentica
 created: "2026-10-14T21:55:00-04:00"
 updated: "2026-12-10T19:59:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 type: concept
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]

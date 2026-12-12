@@ -5,6 +5,8 @@ source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]

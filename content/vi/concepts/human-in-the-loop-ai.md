@@ -3,6 +3,8 @@ title: "Con người trong vòng lặp (Human-in-the-Loop)"
 created: "2026-11-30T10:04:33-05:00"
 updated: "2026-12-10T22:57:49-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]

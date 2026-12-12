@@ -10,6 +10,8 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 connected_faqs: [research-gaps-aied, designing-educational-ai-software, equity-ethics-pedagogical-safety-research, how-ai-impacts-students, ai-guidance-children-under-13, ai-disabled-neurodivergent-learners, ai-bias-fairness-education]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 updated: "2026-12-10T19:13:06-05:00"
 translation_of: "concepts/equity-in-ai-education"
 source_updated: "2026-12-08T05:40:00-05:00"

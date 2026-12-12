@@ -2,6 +2,8 @@
 title: "مطالعے اور مؤثر سیکھنے کے لیے مجھے AI کیسے استعمال کرنا چاہیے؟"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]

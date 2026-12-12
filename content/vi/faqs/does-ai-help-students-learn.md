@@ -2,6 +2,8 @@
 title: "Dùng AI có thực sự giúp sinh viên của tôi học tốt hơn không?"
 created: "2026-08-25T09:20:00-04:00"
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 90
 audience: [instructors]
 foundations: [ai-literacy, cognitive-offloading]

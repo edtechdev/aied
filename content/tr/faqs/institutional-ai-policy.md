@@ -3,6 +3,8 @@ title: "Kurumsal Bir YZ Politikasını Nasıl Yazıp Uygularız?"
 created: "2026-10-14T23:05:00-04:00"
 updated: "2026-11-29T11:49:42-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]

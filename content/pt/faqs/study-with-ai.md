@@ -3,6 +3,8 @@ title: "Como devo usar a IA para estudar e aprender de forma eficaz?"
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-11-15T15:37:46-05:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]

@@ -3,6 +3,8 @@ title: 評価の妥当性
 created: "2026-10-10T22:31:17-04:00"
 updated: "2026-12-12T14:24:09-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
+connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept
 assessment: [authentic-assessment, automated-assessment, formative-assessment, academic-integrity]
 ethics: [bias-mitigation, equity-in-ai-education]

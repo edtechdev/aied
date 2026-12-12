@@ -5,6 +5,8 @@ updated: "2026-12-10T19:20:23-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 confidence: high
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 translation_of: concepts/feedback

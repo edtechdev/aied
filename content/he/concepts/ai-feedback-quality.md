@@ -3,6 +3,8 @@ title: איכות המשוב של בינה מלאכותית
 created: "2026-10-12T21:29:00-04:00"
 updated: "2026-12-10T18:28:27-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]

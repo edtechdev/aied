@@ -2,6 +2,8 @@
 title: "L'uso dell'AI aiuta davvero i miei studenti a imparare?"
 created: "2026-10-14T21:55:00-04:00"
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 audience: [instructors]
 weight: 90
 foundations: [ai-literacy, cognitive-offloading]

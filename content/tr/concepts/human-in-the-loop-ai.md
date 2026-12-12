@@ -3,6 +3,8 @@ title: İnsan-Denetiminde Yapay Zeka
 created: "2026-10-14T21:40:00-04:00"
 updated: "2026-12-10T23:33:31-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]

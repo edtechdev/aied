@@ -2,6 +2,8 @@
 title: جودة تغذية الذكاء الاصطناعي الراجعة
 created: "2026-10-12T19:10:00-04:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai]

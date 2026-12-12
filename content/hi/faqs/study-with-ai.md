@@ -3,6 +3,8 @@ title: "मैं प्रभावी ढंग से पढ़ाई और 
 created: "2026-09-16T15:58:20-04:00"
 updated: "2026-11-15T16:06:22-05:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]

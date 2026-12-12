@@ -3,6 +3,8 @@ title: Tathmini Halisi
 created: "2026-10-13T06:20:00-04:00"
 updated: "2026-12-10T22:42:59-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 type: concept
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]

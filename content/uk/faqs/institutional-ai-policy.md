@@ -3,6 +3,8 @@ title: "Як писати та впроваджувати інституційн
 created: "2026-10-13T21:52:00-04:00"
 updated: "2026-11-29T11:40:29-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]

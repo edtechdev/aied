@@ -4,6 +4,8 @@ created: "2026-10-14T21:55:00-04:00"
 updated: "2026-12-10T20:39:56-05:00"
 type: concept
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 foundations: [teacher-role]
 technology: [llm]
 assessment: [assessment, assessment-validity, automated-assessment, automated-essay-scoring, formative-assessment]

@@ -7,6 +7,8 @@ audience: [learners]
 level: [higher ed, k 12]
 page_kind: [evaluation]
 connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 updated: "2026-11-24T20:00:00-05:00"

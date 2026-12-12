@@ -2,6 +2,8 @@
 title: "Nitumie AI Vipi Kusoma na Kujifunza kwa Ufanisi?"
 created: "2026-10-13T06:30:00-04:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]

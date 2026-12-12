@@ -4,6 +4,8 @@ created: "2026-10-12T18:28:00-04:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 audience: [instructors]
 weight: 90
 foundations: [ai-literacy, cognitive-offloading]

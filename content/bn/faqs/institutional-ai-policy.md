@@ -2,6 +2,8 @@
 title: "প্রাতিষ্ঠানিক এআই নীতি আমরা কীভাবে লিখব ও বাস্তবায়ন করব?"
 created: "2026-09-16T15:58:20-04:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]

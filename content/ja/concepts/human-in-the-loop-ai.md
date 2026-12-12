@@ -3,6 +3,8 @@ title: ヒューマン・イン・ザ・ループ
 created: "2026-10-10T22:38:05-04:00"
 updated: "2026-12-10T19:13:59-05:00"
 connected_faqs: [ai-agents-support-students-instructors, designing-educational-ai-software, ai-feedback-at-scale]
+connected_podcasts: [compressed-to-the-middle]
+connected_videos: [demystifying-ai-grading]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai, human-in-the-loop-ai, learning-analytics, llm]

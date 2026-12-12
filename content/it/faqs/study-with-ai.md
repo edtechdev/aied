@@ -2,6 +2,8 @@
 title: "Come dovrei usare l'IA per studiare e imparare in modo efficace?"
 created: "2026-10-14T23:05:00-04:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]

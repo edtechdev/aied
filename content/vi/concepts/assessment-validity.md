@@ -7,6 +7,8 @@ source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
+connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept
 connected_resources: [vfwa]
 assessment: [authentic-assessment, automated-assessment, formative-assessment, academic-integrity]

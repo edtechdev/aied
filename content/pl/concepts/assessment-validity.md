@@ -4,6 +4,8 @@ translation_of: concepts/assessment-validity
 source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
+connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
 type: concept
 connected_resources: [vfwa]
 assessment: [authentic-assessment, automated-assessment, formative-assessment, academic-integrity]

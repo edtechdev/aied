@@ -3,6 +3,8 @@ title: 真正な評価
 created: "2026-10-10T22:04:01-04:00"
 updated: "2026-12-10T20:28:30-05:00"
 connected_faqs: [redesign-assessment-ai-era, asynchronous-online-courses-ai]
+connected_podcasts: [photo-at-the-finish-line]
+connected_videos: [authentic-assessment-ai]
 type: concept
 pedagogy: [metacognition, self-regulated-learning]
 technology: [generative-ai]

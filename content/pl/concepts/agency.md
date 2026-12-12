@@ -6,6 +6,8 @@ foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
 ethics: [ethics]
 connected_faqs: [group-work-ai]
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 updated: "2026-12-10T21:12:23-05:00"

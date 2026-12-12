@@ -2,6 +2,8 @@
 title: "Je, Kutumia AI Kwa Kweli Husaidia Wanafunzi Wangu Kujifunza?"
 created: "2026-10-13T06:05:00-04:00"
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 90
 audience: [instructors]
 foundations: [ai-literacy, cognitive-offloading]

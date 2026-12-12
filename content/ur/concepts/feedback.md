@@ -5,6 +5,8 @@ created: "2026-08-15T19:02:13-04:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
+connected_podcasts: [correct-answer-trap]
+connected_videos: [ai-in-the-feedback-loop]
 confidence: high
 updated: "2026-12-11T00:09:00-05:00"
 translation_of: "concepts/feedback"
