@@ -11,10 +11,10 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-12T18:25:16-05:00"
 type: faq
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:

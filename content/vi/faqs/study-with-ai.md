@@ -13,9 +13,9 @@ research_method: [experiment, literature review, survey]
 audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
-updated: "2026-11-15T16:02:37-05:00"
+updated: "2026-12-12T18:25:16-05:00"
 translation_of: faqs/study-with-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
 
 Đã 11 giờ đêm, bài tập phải nộp lúc chín giờ sáng, và cửa sổ chat đã mở sẵn. Câu bốn đến một giờ trước là không còn hiểu nổi nữa. Công cụ sẽ trả lời trong mười giây bằng một thứ đọc lên như bài làm của một sinh viên đã hiểu bài, và bạn phải quyết định xem nên dán đề bài vào trước hay dán đống lộn xộn của chính mình vào trước.
 
-Câu đáng mang theo khỏi trang này: cùng một mô hình, mở ra ở một điểm khác trong quá trình học của bạn, làm những điều ngược nhau với việc học của bạn. Mở nó ra trước khi bạn đã thử, và nó kết thúc tư duy, để lại cho bạn một tệp gọn gàng và một trí nhớ mỏng hơn. Mở nó ra sau khi đã thử, để nó kiểm tra bạn, để giải thích chỗ bạn bỏ sót, để chỉ ra lý luận của bạn đứt ở đâu, và nó hoạt động như một gia sư. Điều thứ hai cần giữ: bài làm ra kết quả ổn không phải là bằng chứng rằng bạn đã học được gì. Một bài nộp bóng bẩy cho thấy bạn và mô hình làm được gì cùng nhau. Bài thi, bài xếp lớp, và môn học tiếp theo trong chuỗi kiểm tra bạn làm được gì một mình, và đó là thứ mà nghiên cứu gọi là [[learning-gains|kết quả học tập]].
+Câu đáng mang đi khỏi trang này: cùng một mô hình, mở ra ở một điểm khác trong quá trình học của bạn, làm những điều ngược nhau với việc học của bạn. Mở nó ra trước khi bạn đã thử, và nó kết thúc tư duy, để lại cho bạn một tệp gọn gàng và một trí nhớ mỏng hơn. Mở nó ra sau khi đã thử, để nó kiểm tra bạn, để giải thích chỗ bạn bỏ sót, để chỉ ra lý luận của bạn đứt ở đâu, và nó hoạt động như một gia sư. Điều thứ hai cần giữ: bài làm ra kết quả ổn không phải là bằng chứng rằng bạn đã học được gì. Một bài nộp bóng bẩy cho thấy bạn và mô hình làm được gì cùng nhau. Bài thi, bài xếp lớp, và môn học tiếp theo trong chuỗi kiểm tra bạn làm được gì một mình, và đó là thứ mà nghiên cứu gọi là [[learning-gains|kết quả học tập]].
 
 ## Tóm tắt
 
@@ -77,7 +77,7 @@ Những thói quen tách hai nhóm, viết thành chỉ dẫn cho chính bạn:
 
 Ba phát hiện làm vấn đề trở nên cụ thể. Dávila và cộng sự (2025) cho người học lời khuyên đúng khoảng một nửa số lần và phát hiện rằng mức độ họ dựa vào lời khuyên đó thay đổi theo [[prior-knowledge|kiến thức nền]] và giới tính của họ, nên sự tin cậy không bám theo độ chính xác. Zheng và cộng sự (2025) ghi nhận một mô thức “áp dụng thất bại”, trong đó một sinh viên làm theo hướng dẫn đúng một cách đúng đắn mà vẫn đi tới đáp án sai. [[self-efficacy|Sự tự tin]] cũng không phải là một người dẫn đường: Rheu và Cho (2025) phát hiện rằng hiểu cách các mô hình ngôn ngữ hoạt động có liên hệ với việc [[self-report-measures|tự báo cáo]] kiểm tra dữ kiện nhiều hơn, trong khi một số dạng tự tin và hiểu biết về tính năng lại có liên hệ với việc kiểm tra ít hơn.
 
-Vậy nên hãy xác minh bất cứ thứ gì được chấm điểm với một nguồn bạn gọi tên được. Những sinh viên trong nghiên cứu của Viberg kiểm tra đầu ra với bài học và với giảng viên của họ, một người giải thích “tôi chỉ tìm trợ giảng khi chúng tôi không thể biết liệu ChatGPT có đang bịa ra thứ gì không”. Khi bạn thật sự không thể biết, hãy đánh dấu điểm đó là chưa giải quyết và hỏi một người. Chấp nhận một khẳng định để cho xong trang là cách một chút không chắc chắn biến thành một đáp án sai mà bạn đã tập dượt.
+Vậy nên hãy xác minh bất cứ thứ gì được chấm điểm với một nguồn bạn gọi tên được. Những sinh viên trong nghiên cứu của Viberg kiểm tra đầu ra với bài học và với giảng viên của họ, một người giải thích “tôi chỉ tìm trợ giảng khi chúng tôi không thể biết liệu ChatGPT có đang bịa ra thứ gì không”. Khi bạn thật sự không thể biết, hãy đánh dấu điểm đó là chưa giải quyết và hỏi một người. Chấp nhận một khẳng định để cho xong bài tập là cách một chút không chắc chắn biến thành một đáp án sai mà bạn đã tập dượt.
 
 Hãy quyết định các nguyên tắc nền của bạn trước khi bạn cần tới chúng. [[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella và cộng sự (2026)]] khảo sát 151 sinh viên đại học và phát hiện rằng các phán đoán đạo đức là điều kiện cần để có ý định dùng một [[llm|mô hình ngôn ngữ lớn]] cho việc ôn thi, với lý luận hệ quả và lý luận nghĩa vụ dự đoán được ý định đó, và ý định dự đoán mạnh việc sử dụng thật. Điều bạn quyết định trước về những gì bạn sẽ và sẽ không làm là điều mà hành vi của bạn tuân theo lúc 11 giờ đêm.
 
@@ -119,7 +119,7 @@ Việc truy hồi cần một lịch. [[memdora-ai-spaced-repetition|Zhang (2026
 
 **“Tôi không biết đủ để thử trước.”** Bài thử là cách bạn tìm ra rìa của những gì bạn biết, và tiền kiểm tra có ích ngay cả khi những câu trả lời đầu tiên sai. Hãy viết ra điều bạn nghĩ câu hỏi đang hỏi và chỗ bạn bị tắc, rồi mở chat với thứ đó.
 
-**“Giảng viên của tôi cấm nó, nên ở đây chẳng có gì để học.”** 38 sinh viên trong nghiên cứu của Yan báo cáo rằng giảng viên của họ cấm sao chép và gần như không đưa hướng dẫn cụ thể nào, và khoảng trống đó đẩy cả những sinh viên có thiện chí về phía ủy thác. Một lệnh cấm không cho bạn gì để làm vào ngày công cụ được phép, và những thói quen trên trang này là thứ bạn mang vào những môn học đó.
+**“Giảng viên của tôi cấm nó, nên ở đây chẳng có gì để học.”** 38 sinh viên trong nghiên cứu của Yan báo cáo rằng giảng viên của họ cấm sao chép và gần như không đưa hướng dẫn cụ thể nào, và khoảng trống đó đẩy cả những sinh viên có thiện chí về phía ủy thác. Một lệnh cấm không cho bạn gì để làm vào ngày công cụ được phép, và những thói quen được xây dựng bây giờ là thứ bạn mang vào những môn học đó.
 
 ## Việc cần làm trong tuần này
 
