@@ -44,7 +44,7 @@ Tüm yığını bir API çağırmak yerine incelemek ve kendi barındırmak iste
 
 Kendi barındırma erişim modelidir: yazılım ücretsizdir, ama model çıkarımının bedelini OpenAI uyumlu bir sağlayıcı ya da yerel bir model üzerinden siz ödersiniz. OpenUI, kendi entegratörlerinin kırılmasını beklediği bir 0.2.x API'sindedir; SkillNet'in tam sürümleri sabitlemesi ve bir kayma testi tutması da bu yüzden. Tepkisel katmanın kapalı olması [[personalized-learning|kişiselleştirme]] üzerinde gerçek bir sınırdır: sistem bir öğrenenin hangi arayüzü gördüğünü değiştirebilir, ama onun arayüz üzerinden eyleyip bunu geri beslemesine izin vermez. Sitenin kendi çerçevesi, etkileşimli deneyimleri iyi üretmenin hâlâ pahalı ve yavaş olduğu ve en erken örneklerin genel bir yetenek değil gösterimler olduğu yönündedir.
 
-## Bağlantılı Kavramlar
+## Bağlı kavramlar
 
 - [[generative-ai|Üretici YZ]]
 - [[adaptive-learning|Uyarlanabilir Öğrenme]]

@@ -1,7 +1,7 @@
 ---
 title: "YZ ile Etkili Bir Biçimde Nasıl Çalışır ve Öğrenirim?"
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-12T17:41:55-05:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
@@ -15,7 +15,7 @@ audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
 translation_of: faqs/study-with-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -27,13 +27,17 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
 
 Saat gece 11, problem seti sabah dokuzda teslim edilecek ve sohbet penceresi çoktan açık. Dördüncü soru bir saat önce anlam ifade etmeyi bıraktı. Araç on saniye içinde, konuyu anlamış bir öğrencinin elinden çıkmış gibi okunan bir yanıt verecek ve siz ödevi mi yazacağınıza yoksa önce kendi dağınıklığınızı mı yazacağınıza karar vermek zorundasınız.
 
-Bu sayfadan götürmeye değer cümle şu: aynı model, çalışma sürecinizin farklı bir noktasında açıldığında öğrenmenize zıt şeyler yapar. Denemeden önce açın, düşünmeyi bitirir; size temiz bir dosya ve daha ince bir hafıza bırakır. Bir denemeden sonra, sizi sınamak, neyi kaçırdığınızı açıklamak, akıl yürütmenizin nerede kırıldığını göstermek için açın, bir öğretici gibi çalışır. Akılda tutulacak ikinci şey: iyi çıkmış bir iş, bir şey öğrendiğinizin kanıtı değildir. Cilalı bir teslim, sizin ve modelin birlikte neler yapabildiğini gösterir. Sınav, yerleştirme ve dizideki bir sonraki ders, tek başınıza neler yapabildiğinizi test eder; araştırmanın [[learning-gains|öğrenme]] dediği şey de budur.
+Götürmeye değer cümle şu: aynı model, çalışma sürecinizin farklı bir noktasında açıldığında öğrenmenize zıt şeyler yapar. Denemeden önce açın, düşünmeyi bitirir; size temiz bir dosya ve daha ince bir hafıza bırakır. Bir denemeden sonra, sizi sınamak, neyi kaçırdığınızı açıklamak, akıl yürütmenizin nerede kırıldığını göstermek için açın, bir öğretici gibi çalışır. Akılda tutulacak ikinci şey: iyi çıkmış bir iş, bir şey öğrendiğinizin kanıtı değildir. Cilalı bir teslim, sizin ve modelin birlikte neler yapabildiğini gösterir. Sınav, yerleştirme ve dizideki bir sonraki ders, tek başınıza neler yapabildiğinizi test eder; araştırmanın [[learning-gains|öğrenme]] dediği şey de budur.
 
 ## Kısa özet
 
@@ -81,7 +85,7 @@ Desen şudur: araç sizin anlayışınız üzerinde çalışır. Okuduğunuz bir
 
 Üç bulgu sorunu somutlaştırıyor. Dávila ve diğerleri (2025), öğrencilere yarı yarıya doğru olan tavsiyeler verdi ve ona ne kadar ağırlık verdiklerinin [[prior-knowledge|ön bilgilerine]] ve cinsiyetlerine göre değiştiğini buldu; yani güven doğruluğu takip etmiyordu. Zheng ve diğerleri (2025), bir öğrencinin doğru yönlendirmeyi doğru biçimde izleyip yine de yanlış bir yanıta ulaştığı bir "başarısız uygulama" deseni belgeledi. [[self-efficacy|Özgüven]] de bir kılavuz değildir: Rheu ve Cho (2025), dil modellerinin nasıl çalıştığını anlamanın daha fazla [[self-report-measures|öz bildirim]]li olgu kontrolüyle ilişkili olduğunu, bazı özgüven biçimlerinin ve özellik bilgisinin ise daha azıyla ilişkili olduğunu buldu.
 
-Dolayısıyla not alınacak her şeyi adını koyabildiğiniz bir kaynakla doğrulayın. Viberg çalışmasındaki öğrenciler çıktıları ders materyalleriyle ve eğitmenleriyle kontrol etti; biri şöyle açıkladı: "ChatGPT'nin bir şey uydurup uydurmadığını anlayamazsak ancak o zaman asistan hocaya giderim." Gerçekten anlayamadığınızda, noktayı çözülmemiş olarak işaretleyin ve bir insana sorun. Sayfayı bitirmek için bir iddiayı benimsemek, küçük bir belirsizliğin prova ettiğiniz yanlış bir yanıta dönüşme yoludur.
+Dolayısıyla not alınacak her şeyi adını koyabildiğiniz bir kaynakla doğrulayın. Viberg çalışmasındaki öğrenciler çıktıları ders materyalleriyle ve eğitmenleriyle kontrol etti; biri şöyle açıkladı: "ChatGPT'nin bir şey uydurup uydurmadığını anlayamazsak ancak o zaman asistan hocaya giderim." Gerçekten anlayamadığınızda, noktayı çözülmemiş olarak işaretleyin ve bir insana sorun. Ödevi bitirmek için bir iddiayı benimsemek, küçük bir belirsizliğin prova ettiğiniz yanlış bir yanıta dönüşme yoludur.
 
 Toprak kurallarınıza ihtiyaç duymadan önce karar verin. [[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella ve meslektaşları (2026)]], 151 lisans öğrencisiyle anket yaptı ve etik yargıların sınav hazırlığı için bir büyük [[llm|dil modeli]] kullanma niyetinin gerekli koşulları olduğunu buldu; sonuççu ve ödevci akıl yürütme bu niyeti, niyet ise fiili kullanımı güçlü biçimde öngördü. Neyi yapıp neyi yapmayacağınıza önceden karar vermek, gece 11'de davranışınızın izleyeceği şeydir.
 
@@ -123,7 +127,7 @@ Geri getirmenin bir programa ihtiyacı var. [[memdora-ai-spaced-repetition|Zhang
 
 **"İlk denemeyi yapacak kadar bilmiyorum."** Deneme, bildiğinizin sınırını bulma yolunuzdur ve ön test, ilk yanıtlar yanlış olsa bile yardımcı oldu. Sorunun ne sorduğunu düşündüğünüzü ve nerede tıkandığınızı yazın, sonra sohbeti onunla açın.
 
-**"Eğitmenim yasakladı, dolayısıyla burada öğrenilecek bir şey yok."** Yan çalışmasındaki 38 öğrenci, eğitmenlerinin kopyalamayı yasakladığını ve neredeyse hiç somut yönlendirme vermediğini bildirdi ve bu boşluk, iyi niyetli öğrencileri bile dışsallaştırmaya itti. Bir yasak, araca izin verildiği gün size yapacak bir şey bırakmaz; bu sayfadaki alışkanlıklar ise o derslere taşıyacağınız şeydir.
+**"Eğitmenim yasakladı, dolayısıyla burada öğrenilecek bir şey yok."** Yan çalışmasındaki 38 öğrenci, eğitmenlerinin kopyalamayı yasakladığını ve neredeyse hiç somut yönlendirme vermediğini bildirdi ve bu boşluk, iyi niyetli öğrencileri bile dışsallaştırmaya itti. Bir yasak, araca izin verildiği gün size yapacak bir şey bırakmaz; şimdi kurduğunuz alışkanlıklar ise o derslere taşıyacağınız şeydir.
 
 ## Bu hafta yapılacaklar
 

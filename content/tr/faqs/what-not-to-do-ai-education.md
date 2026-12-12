@@ -1,7 +1,7 @@
 ---
 title: "Eğitimciler YZ ile Neler Yapmaktan Kaçınmalı?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-12T17:41:55-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -12,13 +12,17 @@ assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 translation_of: faqs/what-not-to-do-ai-education
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -28,27 +32,27 @@ Eğitimde YZ üzerine rehberliğin çoğu neyin denenmesi gerektiğini anlatır.
 
 Her rolde üç başarısızlık yinelenir.
 
-1. **Yerine koyma.** Bir araç, öğrenenin yapması gereken düşünmeyi yapar ve çıktı, öğrenen yapmış gibi puanlanır. Teslim edilen makale, öğrencinin ne yapabildiğinin değil modelin ne yapabildiğinin kaydıdır.
-2. **Kazanılmamış kanıt.** Toplanması ucuz olan bir sinyal, örneğin güven, akıcılık, katılım ya da tamamlama oranı, gösteremeyeceği bir şeyin kanıtı sayılır. Bir pano, bir özel ders oturumunda kırk dakika geçirildiğini bildirebilir; kimsenin ikinci derece denklem formülünü öğrenip öğrenmediğini bildiremez.
-3. **Yapıyı telkine bırakma.** Bir uyarı, bir politika cümlesi ya da bir eğitim oturumundan, arayüz tasarımının, değerlendirme tasarımının ya da yönetişimin yapması gereken işi yapması istenir. İzlence YZ'yi sorumlu kullanmayı söyler ve öğretmen yine ilk istemde bitmiş yanıtı verir.
+1. **Düşünmeyi araç yapıyor.** Öğrenenin bir şeyi kendisinin çözmesi beklenir, ama o kısmı araç yapar ve sonuç yine öğrencinin kendi işi gibi notlandırılır. Teslim edilen makale, öğrencinin ne yapabildiğini değil modelin ne yapabildiğini gösterir.
+2. **Öğrenmeyi göstermeyen bir sayı.** Sayılması kolay bir şey, örneğin güven, akıcılık, katılım ya da tamamlama oranı, öğrenmenin gerçekleştiğinin kanıtı sayılır. Bir pano bir özel ders oturumunda kırk dakika gösterebilir. Kimsenin ikinci derece denklem formülünü öğrenip öğrenmediğini gösteremez.
+3. **İşi kurgu yerine kural yapıyor.** Bir uyarıdan, izlencedeki bir cümleden ya da bir eğitim oturumundan, yalnızca görevin, yazılımın ya da politikanın yapabileceği bir işi yapması istenir. İzlence YZ'yi sorumlu kullanmayı söyler, ödev yine bir sohbet robotuyla bir dakikada bitirilebilir ve öğretmen yine ilk istemde bitmiş yanıtı verir. İnsanlara farklı davranmalarını söylemek, görevin ya da aracın onlara izin verdiği şeyi değiştirmez.
 
 ## Kısa özet
 
-**1.** Bir çıktıyı, onu üreten yeteneğin kanıtı olarak asla notlandırmayın, alıntılamayın ya da onaylamayın.
+**1.** Bir aracın ürettiği şeyi öğrenci üretmiş gibi asla notlandırmayın, alıntılamayın ya da onaylamayın.
 
-**2.** Destekli ölçünün yanında desteksiz ölçüyü her seferinde toplayın.
+**2.** Öğrencilerin araçla neler yapabildiğinin yanında araçsız neler yapabildiğini ölçün.
 
 **3.** Akıcılığı, güveni ve katılımı öğrenme değil kullanım özellikleri olarak ele alın.
 
-**4.** Güvenceyi uyarıya değil iş akışına koyun.
+**4.** Güvenceyi uyarıya değil göreve ya da yazılıma koyun.
 
-**5.** Aracın görebildiği her verinin saklanacağını, birleştirileceğini ve ihlal edileceğini varsayın.
+**5.** Aracın görebildiği her şeyin saklanacağını, başka verilerle birleştirileceğini ve eninde sonunda sızacağını varsayın.
 
 **6.** İddia bir demoyla geliyor ama karşılaştırmayla gelmiyorsa, bu pazarlamadır.
 
 ## Eğitmenler için
 
-**Çıktıyı yetkinlik olarak belgelendirmeyin.** Cilalı bir teslim, cilalı bir teslimin kanıtıdır. Bir öğrenci, kaynaklarını dersin öğrettiği hiçbir şeyle karşılaştıramadığınız bir literatür taraması teslim ederse ve değerlendirme o öğrencinin desteksizken ne yapabildiğini ayırt edemezse, değerlendirme yeterliliğin iddia ettiği şeyi ölçmeyi bırakmıştır ([[assessment-validity|değerlendirme geçerliliği]], [[authentic-assessment|özgün değerlendirme]]). Çözüm görevin yeniden tasarlanmasıdır; daha sıkı bir onur sözleşmesi bunu yapmaz.
+**Cilalı bir teslimi öğrenme kanıtı saymayın.** Cilalı bir teslim, cilalı bir teslimin kanıtıdır. Bir öğrenci, kaynaklarını dersin öğrettiği hiçbir şeyle karşılaştıramadığınız bir literatür taraması teslim ederse ve değerlendirme o öğrencinin desteksizken ne yapabildiğini ayırt edemezse, değerlendirme yeterliliğin iddia ettiği şeyi ölçmeyi bırakmıştır ([[assessment-validity|değerlendirme geçerliliği]], [[authentic-assessment|özgün değerlendirme]]). Çözüm görevin yeniden tasarlanmasıdır; daha sıkı bir onur sözleşmesi bunu yapmaz.
 
 **Dedektör puanını suistimal kanıtı olarak kullanmayın.** 642 yayımlanmış özet üzerinde yapılan kontrollü bir çalışmada dedektörler, yönergeye uygun hafif YZ düzenlemesinin %38–80'ini ve değiştirilmemiş insan yazısının %9–15'ini işaretledi; insanlaştırma hizmetinden geçirilmiş yeniden yazımların ise %4'ünden azını yakaladı ([[karr-ai-detection-humanization-2026|Karr et al., 2026]]). Bağımsız bir kıyaslama, 14 ticari aracın hiçbirinin %80 doğruluğa ulaşmadığını ve basit bir yeniden ifadenin bunu bile yarıya indirdiğini buldu ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann et al., 2026]]). Gerçekçi temel oranlarda yanlış pozitifler doğru pozitiflerden fazladır ([[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]]). Bir dedektör bir konuşma başlatabilir; bitiremez.
 
@@ -56,7 +60,7 @@ Her rolde üç başarısızlık yinelenir.
 
 **Katılımı öğrenme olarak ele almayın.** Görev süresi, memnuniyet, yardım arama hacmi ve sohbet etkinliğinin hepsi kolayca ölçümlenir ve hepsi hiç öğrenme olmamasıyla uyumludur. YZ destekli bir platformda hukuk davalarına karar veren 186 katılımcıyla yapılan 3 × 2 deneyde, yanlış bir YZ konumuna geçişi %42–60,5'ten %5,7–8,2'ye indiren bir koruma önlemi, oturum içinde ölçülebilir hiçbir öğrenme etkisi üretmedi (β = 0,03, p = 0,18; [[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]). Davranış değişti; öğrenme ölçüsü değişmedi ([[student-engagement|öğrenci kavraması]]).
 
-**Arayüzün sınırlayabileceği yerde uyarıya güvenmeyin.** Bitmiş yanıtı üretebilen bir öğretmen, teslim baskısı altında onu üretir, izlence ne derse desin. İşe yarayan koruma önlemi etkileşimin içine yerleştirilmiştir ([[reducing-ai-misuse|YZ kötüye kullanımını azaltma]], [[pedagogical-safety|pedagojik]]). Nihai yanıtı ilk iki denemede vermemek bir tasarım kararıdır; öğrencilerden onu istememelerini rica etmek bir taleptir.
+**Yazılımın durdurabileceği yerde uyarıya güvenmeyin.** Bitmiş yanıtı üretebilen bir öğretmen, teslim baskısı altında onu üretir, izlence ne derse desin. İşe yarayan koruma önlemi etkileşimin içine yerleştirilmiştir ([[reducing-ai-misuse|YZ kötüye kullanımını azaltma]], [[pedagogical-safety|pedagojik güvenlik]]). Nihai yanıtı ilk iki denemede vermemek bir tasarım kararıdır; öğrencilerden onu istememelerini rica etmek bir taleptir.
 
 **Öğrenci çalışmasını, BEP'leri, disiplin kayıtlarını ya da kimliği belirleyen taslakları tüketici bir araca yapıştırmayın.** Veri minimizasyonu, düşünmüş olsanız da olmasanız da öğrenci adına verdiğiniz bir tasarım kararıdır ([[privacy|gizlilik]]). Bir öğrencinin davranış planını soran sohbet robotunun ücretsiz hesabı, aynı zamanda o planın başkasının sunucusundaki bir kopyasıdır.
 
@@ -86,7 +90,7 @@ Her rolde üç başarısızlık yinelenir.
 
 **Aracı yasaklamanın güvenli seçenek olduğu sonucuna varmayın.** Az güven, kendi maliyeti olan bir kalibrasyon hatasıdır ve bu maliyet vazgeçilen yetenektir; önemli olan beceri kaçınma değil kalibre edilmiş güvendir ([[trust-calibration|güven kalibrasyonu]]). Yararlı ebeveyn hamlesi, araştırmanın öğrenciler için desteklediği hamlenin aynısıdır: bir doğrulama adımı şart koşun ve bunu yorgun bir çocuğun gerçekten yapacak kadar ucuz kılın ([[verify-ai-output|öğrencilere YZ çıktısını nasıl doğrulamayı öğretebilirim?]]). Bir sohbet robotunun kullandığı kaynağı görmek bir dakika alır; sohbet robotunu yasaklamak alıştırmayı ortadan kaldırır.
 
-**İçerik filtresini güvenlikle karıştırmayın.** Filtreler bir sistemin ne söyleyeceğini ele alır. Bir etkileşimin öğrenene ne yaptığını ele almaz: aşınmış alıştırma, yaltaklanan anlaşma ya da dengesiz reddetmeler ([[pedagogical-safety|pedagojik]]).
+**İçerik filtresini güvenlikle karıştırmayın.** Filtreler bir sistemin ne söyleyeceğini ele alır. Bir etkileşimin öğrenene ne yaptığını ele almaz: aşınmış alıştırma, yaltaklanan anlaşma ya da dengesiz reddetmeler ([[pedagogical-safety|pedagojik güvenlik]]).
 
 ## Eğitim ve öğretim geliştiricileri için
 
@@ -104,9 +108,9 @@ Her rolde üç başarısızlık yinelenir.
 
 **Kaydetmesi kolay ölçütü en iyilemeyin.** Oturum süresi, ileti sayısı ve memnuniyet derecelendirmeleri neredeyse her değişiklik altında iyileşir; öğrenme çoğu zaman iyileşmez. Bir koruma önlemi çıkaran aynı ekip, etkileşim hacmini ödüllendiren bir pano da çıkarabilir ve ikisi zıt yönleri gösterir ([[learning-analytics|öğrenme analitiği]], [[student-engagement|öğrenci kavraması]]). Başarı ölçütünüz oturum başına ileti sayısıysa, öğrencileri sohbette kaldıkları için ödüllendiren bir ürün yapmışsınızdır.
 
-**Yapıya karşı doğrulama çalışması olmadan bir dedektör yayımlamayın.** On beş EEG modelinden oluşan bir kıyaslama, katmanlı çapraz doğrulamada 0,9853 F1 değerine ulaştı; deneme sınırlarına saygı gösteren denemeden bağımsız Grup K-Fold, zirveyi %25 şans düzeyine karşı 0,6038'e düşürdü ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). Bir gülümseme dedektörü, insan derecelendiricinin sahip olduğu bağlamdan yoksun olduğu için gözlemci derecelendirmeli empatiye karşı *negatif* çalışabilir ([[assessment-validity|değerlendirme geçerliliği]], [[sensor-and-gaze-analytics|sensör]]). Manşet sayının yanında doğrulama protokolünü de yayımlayın.
+**Yapıya karşı doğrulama çalışması olmadan bir dedektör yayımlamayın.** On beş EEG modelinden oluşan bir kıyaslama, katmanlı çapraz doğrulamada 0,9853 F1 değerine ulaştı; deneme sınırlarına saygı gösteren denemeden bağımsız Grup K-Fold, zirveyi %25 şans düzeyine karşı 0,6038'e düşürdü ([[eeg-familiarity-automated-assessment-2026|Nanayakkara and Halloluwa, 2026]]). Bir gülümseme dedektörü, insan derecelendiricinin sahip olduğu bağlamdan yoksun olduğu için gözlemci derecelendirmeli empatiye karşı *negatif* çalışabilir ([[assessment-validity|değerlendirme geçerliliği]], [[sensor-and-gaze-analytics|sensör ve bakış analitiği]]). Manşet sayının yanında doğrulama protokolünü de yayımlayın.
 
-**Rıza ve belirtilmiş bir amaç olmadan yüzlerden ve bedenlerden duygu, dikkat ya da "katılım" çıkarımı yapmayın.** Çok turlu risk tek turlu risk değildir: bir pedagojik güvenlik derlemesinde başarısızlıklar tek turlu değerlendirmelerde %17,7'den çok turlu olanlarda %77,8'e çıktı ([[hazra-safetutors-pedagogical-safety-2026|Hazra et al., 2026]]). İzole istemler üzerinde sertifikalanan bir sistem, öğrencilerin hiç yaşamadığı bir etkileşim üzerinde sertifikalanmıştır ([[pedagogical-safety|pedagojik]], [[privacy|gizlilik]]).
+**Rıza ve belirtilmiş bir amaç olmadan yüzlerden ve bedenlerden duygu, dikkat ya da "katılım" çıkarımı yapmayın.** Çok turlu risk tek turlu risk değildir: bir pedagojik güvenlik derlemesinde başarısızlıklar tek turlu değerlendirmelerde %17,7'den çok turlu olanlarda %77,8'e çıktı ([[hazra-safetutors-pedagogical-safety-2026|Hazra et al., 2026]]). İzole istemler üzerinde sertifikalanan bir sistem, öğrencilerin hiç yaşamadığı bir etkileşim üzerinde sertifikalanmıştır ([[pedagogical-safety|pedagojik güvenlik]], [[privacy|gizlilik]]).
 
 **Devri gizlemeyin.** Bir öğretmenin ne zaman üretim yaptığını ne zaman getirme yaptığını ya da ne zaman bir insanın döngüde olduğunu ayırt edemeyen öğrenci, ona güvenini kalibre edemez. [[automation-bias|Otomasyon yanlılığı]] en temiz biçimde sistem haklıyken ve insan kontrol etmeyi bıraktığında işler ([[trust-calibration|güven kalibrasyonu]]). Arayüzde bir insanın çalışmayı ne zaman okuyacağını söyleyin.
 
@@ -142,7 +146,7 @@ Her rolde üç başarısızlık yinelenir.
 
 ## Bunlar neden bir arada
 
-Yukarıdaki her madde bir vekili hükme yükseltir. Makale yazarın, puan suistimalin, gülümseme empatinin ve demo öğrenmenin yerine geçer. Düzeltme her seferinde aynıdır: yapıyı adlandırın, ters yönde çıkabilecek bir ölçü bulun ve onu elverişli olanın yanında toplayın.
+Yukarıdaki her madde, gerçek şeyin yerine bir vekil koyuyor. Makale yazarın, dedektör puanı suistimalin, gülümseme empatinin ve demo öğrenmenin yerine geçer. Düzeltme her seferinde aynıdır: gerçekte ne bilmek istediğinizi söyleyin, ters yönde çıkabilecek bir ölçü bulun ve onu kolay olanın yanında toplayın.
 
 Bu uyarıların hiçbiri aracın her zaman yanlış olduğu anlamına gelmez. Bir dedektör bir öğrenciyle konuşmak için bir neden olabilir. Bir sohbet robotu yararlı bir prova olabilir. Bir pano bir soru sormak için bir vesile olabilir. Zarar, yerine koymadadır.
 
@@ -158,7 +162,7 @@ Bu uyarıların hiçbiri aracın her zaman yanlış olduğu anlamına gelmez. Bi
 
 - [[addressing-common-misconceptions-ai-education|Eğitimde yapay zeka hakkındaki yaygın yanlış kanıları nasıl ele alabiliriz?]]: bu uygulamaların arkasındaki inançlar ve onları küçümsemeden nasıl düzelteceğiniz.
 - [[limitations-in-aied-research|AIEd araştırmalarındaki sınırlılıklar]]: kanıt temelinin henüz destekleyemediği şeyler.
-- [[reducing-ai-misuse|YZ kötüye kullanımını azaltma]]: suistimal için yapısal kaldıraçlar ve telkini neden yendikleri.
-- [[pedagogical-safety|Pedagojik]]: bir öğretmenin her içerik kontrolünden geçerken bir öğrenene ne yapabileceği.
+- [[reducing-ai-misuse|YZ kötüye kullanımını azaltma]]: kötüye kullanımı önleyen görev ve yazılım değişiklikleri ve bunların hatırlatmalardan neden daha iyi işlediği.
+- [[pedagogical-safety|Pedagojik güvenlik]]: bir öğretmenin her içerik kontrolünden geçerken bir öğrenene ne yapabileceği.
 - [[should-we-use-ai-detectors|YZ dedektörleri kullanmalı mıyız?]]: dedektör kanıtının tamamı.
 - [[checking-whether-educational-ai-works|Bir eğitim YZ'sinin doğru çalışıp çalışmadığını yalnızca i̇yi puan aldığını değil nasıl anlarız?]]: bir iddiayı benimsemeden önce nasıl değerlendireceğiniz.
