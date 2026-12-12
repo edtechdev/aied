@@ -1,7 +1,7 @@
 ---
 title: "Як я маю використовувати ШІ для ефективного навчання та засвоєння матеріалу?"
 created: "2026-10-13T21:45:00-04:00"
-updated: "2026-11-15T15:50:32-05:00"
+updated: "2026-12-12T17:54:29-05:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
@@ -15,7 +15,7 @@ audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
 translation_of: faqs/study-with-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:

@@ -1,7 +1,7 @@
 ---
 title: "Чи справді використання ШІ допомагає моїм студентам навчатися?"
 created: "2026-10-13T20:10:00-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-12T17:54:29-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 connected_podcasts: [the-performance-gap]
@@ -14,7 +14,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
