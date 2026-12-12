@@ -1,7 +1,7 @@
 ---
 title: "Formation aux professions médicales et de santé"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -30,6 +30,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026]
@@ -102,6 +106,8 @@ La formation aux professions de santé est un domaine à fort enjeu et fondé su
 
 Les données probantes d'Afrique subsaharienne rendent cet écart concret sous contrainte matérielle. En interrogeant 417 [[undergraduate-education|étudiants de premier cycle]] répartis sur six programmes de santé connexes d'une université publique ghanéenne, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] ont constaté que 76,3 % (n = 318) n'avaient reçu aucun enseignement préalable sur un usage responsable de l'IA, et que les étudiants nommaient les abonnements payants et la connectivité Internet parmi les contraintes pesant sur leur usage. Ce qu'ils demandaient, c'était un curriculum plutôt qu'une interdiction : la littératie en IA et le renforcement des capacités recueillaient 185 codes, plus des trois quarts des stratégies de soutien suggérées.
 
+Une enquête menée dans un seul établissement auprès de 475 étudiants en médecine koweïtiens a constaté un usage académique quasi universel de l'IA (418 étudiants, 88 %), concentré sur la préparation aux examens plutôt que sur le raisonnement clinique [[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]. La plupart des utilisateurs y recouraient chaque semaine ou chaque jour, et un tiers déclarait ne pas connaître les règles de son établissement. Le bénéfice autodéclaré dans un échantillon de convenance ne permet pas de distinguer une aide à l'étude d'un apprentissage.
+
 - **La préparation des infirmiers n'est pas un résultat en soins infirmiers.** Dans le thème de la créativité en formation de cette revue (**23** enregistrements), la distinction interne la plus nette sépare ce qu'un système d'IA peut produire de ce que les apprenants savent faire ensuite sans aide. Les entrées de [[nursing-education|formation en soins infirmiers]] que les auteurs isolent mesurent des associations entre construits — sentiment d'efficacité personnelle en compétence IA, attitudes, [[mindset|état d'esprit]] d'innovation — qui n'évaluent pas l'effet de l'usage d'un LLM ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Lu aux côtés de l'écart de données probantes propre à la discipline, le test pratique reste le même : une performance assistée doit survivre à une tâche non assistée avant de compter comme apprentissage.
 
 ## Implications pour les éducateurs des professions de santé
@@ -112,15 +118,15 @@ Les données probantes d'Afrique subsaharienne rendent cet écart concret sous c
 - **Adapter avec discernement l'IA ludifiée et interdisciplinaire.** [[medgame-llm-medical-education-gamification|L'apprentissage ludifié par LLM]] et [[alrazeeni-transforming-nursing-education-ai-2026|la transformation de la formation en soins infirmiers]] sont prometteurs mais nécessitent une évaluation des résultats en matière de sécurité et de compétences ; pour les soins infirmiers spécifiquement, ces données probantes de sécurité et de compétence — y compris l'essai contrôlé randomisé où la simulation assistée par l'IA a sous-performé face aux patients standardisés — sont rassemblées sur la page [[nursing-education|formation en soins infirmiers]].
 - **Ordonner le programme par les données probantes, non par les outils disponibles.** La même carte KAS montre où les données probantes sont épaisses ou minces : les connaissances éthiques (14 études), la responsabilité (14), les compétences d'application (16) et les compétences d'évaluation (18) portent un consensus, tandis que les connaissances techniques, les connaissances d'application et les compétences opérationnelles se situent à 9 chacune et la collaboration à 7. Là où l'infrastructure n'est pas fiable, atteignez la couche technique par des cas sur écran et la démonstration de modèles en accès ouvert plutôt que d'attendre une simulation à haute fidélité.
 
+## L'enseignement fondé sur les graphes dans les cours de laboratoire
+
+Une quasi-expérience de 2026 dans un cours chinois de virologie en [[virtual-labs|laboratoire]] a reconstruit le module autour d'un graphe de connaissances du cours, d'un assistant de récupération ancré dans le graphe, d'un routage adaptatif avec des seuils publiés et de la simulation virtuelle, puis a comparé 30 étudiants à 30 autres suivant le cours inchangé. La classe expérimentale a obtenu 11,4 points de plus à l'examen théorique final (d = 1,39) et 13,3 points de plus à la liste de contrôle des opérations de laboratoire (d = 1,61). ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
+
+Deux précautions accompagnent ces chiffres : l'affectation s'est faite par classes entières, de sorte que le regroupement n'est pas modélisé et que les intervalles sont probablement trop étroits, et les quatre composantes ont été introduites ensemble, de sorte que l'effet appartient au dispositif global plutôt qu'au graphe de connaissances ou à l'assistant.
+
 ## Idées fausses courantes
 
 - **« Les bénéfices de la simulation sont établis en formation médicale, donc ceux de la simulation par IA le seront aussi. »** Une revue systématique en méthodes mixtes de **19 études (N = 1,253)** constate que les simulations pilotées par l'IA produisent des effets dans cette littérature — une base modeste, et 1,253 participants répartis sur 19 études constituent un fondement étroit pour une technologie déployée à grande échelle.
 - **« La question est ce que les LLM peuvent faire en formation clinique. »** Une revue intégrative critique de **489 études dans 47 pays** déplace la question **de ce que les LLM peuvent faire vers** ce à quoi on devrait leur faire confiance. La question de capacité est largement tranchée ; celle de gouvernance ne l'est pas.
 - **« Les patients standardisés coûtent trop cher pour être mis à l'échelle. »** Un **essai contrôlé randomisé portant sur 95 étudiants en médecine analysés** a utilisé des **patients standardisés par IA multi-agents** dans la formation à l'entretien clinique. La contrainte traitée est la disponibilité d'acteurs humains formés, ce qui est un problème d'effectifs plutôt que de fidélité.
 - **« Adopter un cadre de compétences en IA publié règle la question du programme. »** [[xiang-ai-nursing-education-kas-framework-2026|Xiang et coll. (2026)]] ont filtré 1,750 notices jusqu'à 23 études — 15 revues, 4 [[qualitative-research|qualitatives]] et 4 [[quantitative-research|quantitatives]], dans 15 pays et de 2022 à 2026 — et les ont rattachées au modèle Connaissances, Attitude et Compétence. Les domaines d'application se concentraient en formation médicale (n = 11, 47.8%), en éducation générale (n = 9, 39.1%) et dans d'autres formations (n = 3, 13.0%), et les cadres infirmiers nommés qu'ils ont comparés — N.U.R.S.E.S., AI-ABCs et CARE — manquent soit de voies claires de mise en œuvre pédagogique, soit couvrent des compétences isolées sans méthodes d'évaluation. La carte à 12 sous-dimensions qu'ils construisent est une proposition en attente de validation, ce qui en fait un objet contre lequel enseigner plutôt qu'un programme établi.
-
-## L'enseignement fondé sur les graphes dans les cours de laboratoire
-
-Une quasi-expérience de 2026 dans un cours chinois de virologie en [[virtual-labs|laboratoire]] a reconstruit le module autour d'un graphe de connaissances du cours, d'un assistant de récupération ancré dans le graphe, d'un routage adaptatif avec des seuils publiés et de la simulation virtuelle, puis a comparé 30 étudiants à 30 autres suivant le cours inchangé. La classe expérimentale a obtenu 11,4 points de plus à l'examen théorique final (d = 1,39) et 13,3 points de plus à la liste de contrôle des opérations de laboratoire (d = 1,61). ([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
-
-Deux précautions accompagnent ces chiffres : l'affectation s'est faite par classes entières, de sorte que le regroupement n'est pas modélisé et que les intervalles sont probablement trop étroits, et les quatre composantes ont été introduites ensemble, de sorte que l'effet appartient au dispositif global plutôt qu'au graphe de connaissances ou à l'assistant.

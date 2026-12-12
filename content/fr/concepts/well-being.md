@@ -1,7 +1,7 @@
 ---
 title: "Le bien-être"
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -10,8 +10,10 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
 translation_of: concepts/well-being
-source_updated: "2026-12-05T09:55:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -35,8 +37,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -81,7 +85,7 @@ Un modèle d'équations structurelles portant sur 502 enseignants-chercheurs uni
 
 Une revue de portée de 28 études sur l'IA conversationnelle dans l'enseignement supérieur a constaté que le bien-être numérique était rarement considéré comme un objectif de conception explicite, la plupart des études évaluant plutôt la performance d'apprentissage, l'utilisabilité, la satisfaction ou l'acceptation de la technologie. C'est l'écart d'évaluation que les données probantes laissent ouvert, et le quatrième principe de la revue, l'usage responsable de l'IA et le bien-être numérique, n'existe que parce que les conceptions examinées ne le fournissaient pas ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
-- **La densification relationnelle comme critère d'évaluation du développement des enseignants soutenu par l'IA :** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] soutiennent que l'IA soutient le développement socioémotionnel des enseignants uniquement lorsqu'elle fonctionne comme une infrastructure relationnelle plutôt que comme un substitut symbolique de l'accompagnement humain. Ils proposent la **densification relationnelle** comme critère pour juger les initiatives de développement professionnel soutenues par l'IA — selon qu'elles renforcent la confiance, le mentorat, le soutien par les pairs, la collaboration, la [[pedagogical-safety|sécurité psychologique]] et la réduction de l'isolement — et notent que ces relations ont des effets en aval sur les étudiants, par le climat de la classe, la réactivité [[pedagogy|pédagogique]] et le soutien socioémotionnel. La synthèse avertit aussi que la [[governance|gouvernance]] des données affectives et l'économie politique de l'IA éducative comportent des risques éthiques distincts, cadrant la [[ai-literacy|littératie critique en IA]] comme une compétence socioémotionnelle.
+- **La densification relationnelle comme critère d'évaluation du développement des enseignants soutenu par l'IA :** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] soutiennent que l'IA soutient le développement socioémotionnel des enseignants uniquement lorsqu'elle fonctionne comme une infrastructure relationnelle plutôt que comme un substitut symbolique de l'accompagnement humain. Ils proposent la **densification relationnelle** comme critère pour juger les initiatives de développement professionnel soutenues par l'IA — selon qu'elles renforcent la confiance, le mentorat, le soutien par les pairs, la collaboration, la [[pedagogical-safety|sécurité psychologique]] et la réduction de l'isolement — et notent que ces relations ont des effets en aval sur les étudiants, par le climat de la classe, la réactivité [[pedagogy|pédagogique]] et le soutien socioémotionnel. La synthèse avertit aussi que la [[governance|gouvernance]] des données affectives et l'économie politique de l'IA éducative comportent des risques éthiques distincts, cadrant la [[critical-ai-literacy|littératie critique en IA]] comme une compétence socioémotionnelle.
 
 - **L'éthique et l'IA responsable :** le bien-être est une considération éthique centrale dans l'[[ai-education|IA en éducation]], en lien avec l'[[ethics|éthique]] et l'impératif de concevoir une IA qui soutienne plutôt qu'elle ne nuise à la santé mentale et à l'appartenance des apprenants.
 - **L'anxiété liée aux détecteurs comme risque pour le bien-être.** [[sovereign-hive-titl-further-education-2026|Herron (2026)]] nomme la « flagxiety » — l'anxiété induite par la crainte d'allégations non fiables de la part des [[ai-detection|détecteurs d'IA]] — et soutient que les apprenants marginalisés de l'enseignement supérieur court, dont l'unicité cognitive peut être lue comme une faute, ont besoin d'une régulation relationnelle plutôt que d'une interface non régulée susceptible de déclencher un arrêt cognitif.

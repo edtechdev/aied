@@ -1,15 +1,13 @@
 ---
 title: "L'IA conversationnelle"
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
-translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
+connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -31,8 +29,14 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
-connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+contributors: [editor]
+translation_of: concepts/conversational-ai
+source_updated: "2026-12-10T19:20:01-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -61,6 +65,8 @@ L'IA conversationnelle (IAC) est le terme parapluie désignant les agents pilot�
 À travers les études sur l'apprentissage par problèmes et par projets, les chatbots généralistes produisaient un effet groupé plus important que les systèmes personnalisés en plateformes de cours ou en patients virtuels (g = 0.970 contre 0.455), si bien que le mode de diffusion pourrait compter davantage que la conception sur mesure ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et coll. (2026)]]).
 
 L'ordre inverse apparaît lorsque le système sur mesure est adapté au [[curriculum-design|programme]] plutôt qu'hébergé sur une plateforme. Dans un [[rct|essai contrôlé randomisé]] préenregistré en Flandre auprès de 2 440 élèves du secondaire, un chatbot généraliste produisait des résultats d'apprentissage indiscernables de l'enseignement traditionnel (−0.004 ET). Un chatbot conçu pour le module spécifique de littératie financière les augmentait de 0.126 ET, et la différence passait par l'achèvement : l'outil sur mesure relevait l'achèvement du module de 13.2 points de pourcentage contre une base de 23.8%, et l'outil générique ne le faisait pas ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Seuls 25.3% de l'échantillon randomisé ont fourni des données post-test complètes, si bien que l'estimation dépend du traitement réservé à ces scores manquants. Les deux résultats sont compatibles : une [[meta-analysis-systematic-review|méta-analyse]] regroupée estime l'effet moyen du type d'outil, tandis que cet essai mesure le rendement d'une conception adossée à un programme précis — et seule l'offre sur mesure recrutait les étudiants qui se seraient autrement arrêtés.
+
+Une collection de sources locales peut changer ce que les étudiants jugent crédible. Dans [[yan-domain-grounded-heritage-chatbot-2026|l'étude de Yan]], 186 étudiants taïwanais du supérieur ont mieux noté un agent conversationnel construit autour d'un site patrimonial que ChatGPT pour l'ancrage culturel et l'apprentissage perçu. Les notes d'utilisabilité étaient semblables. Tous les étudiants ont essayé ChatGPT d'abord, les interfaces différaient et aucun test de connaissances n'a été administré. Un pilote de cours pourrait vérifier l'interprétation d'un nouvel exemple en parallèle des notes des étudiants.
 
 Les [[benchmark|repères de référence]] peuvent surestimer la mesure dans laquelle l'étayage est effectivement mobilisé : sur 9,490 conversations réparties dans neuf jeux de données, les étudiants, dans des déploiements réels, contournaient le cadrage pédagogique du chatbot à peu de coût relationnel pour orienter l'interaction vers leurs propres objectifs — un mouvement instrumental de [[help-seeking|recherche d'aide]] plutôt qu'un désengagement ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

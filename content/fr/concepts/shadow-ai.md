@@ -1,7 +1,7 @@
 ---
-title: IA fantôme
+title: "IA fantôme"
 created: "2026-11-12T14:45:00-05:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -11,16 +11,20 @@ discipline: [information technology]
 confidence: high
 contributors: [editor]
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: drafting
+    date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-11-12"
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
@@ -100,6 +104,14 @@ Les équipes informatiques et de politique peuvent transformer l'approbation en 
 
 Les chefs de département peuvent bâtir le soutien collégial qui a permis à certains enseignants de se doter de limites et en a laissé d'autres sans. Un écart qui commence comme une question d'effectifs devient une différence dans ce qu'on demande aux étudiants de faire.
 
+## Lectures complémentaires
+
+Trois sources traitent directement de l'IA fantôme et ne peuvent être intégrées ici : deux études en accès fermé et un article professionnel. Elles sont liées plutôt qu'intégrées, si bien qu'aucune affirmation ici ne repose sur leurs résultats.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett et Yang, *Computers in Human Behavior*, article 109243, novembre 2026. Des preuves par enquête auprès d'utilisateurs récents de l'IA au travail, où l'habitude porte le poids d'importance relative le plus élevé et où le paiement personnel des outils est associé à une IA fantôme accrue.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, février 2026. Un argument de praticien selon lequel l'usage non autorisé signale un besoin non satisfait : des enseignants rédigeant des plans de cours, des chercheurs montant des GPU cloud sur des cartes de département, et des personnels collant des données sensibles dans des outils grand public parce que la voie approuvée était plus lente.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan et coll., Springer, 2026. PLS-SEM sur 214 employés du secteur public, traitant l'IA fantôme comme le mécanisme qui relie les conditions de gouvernance à un usage responsable.
 ## Idées fausses courantes
 
 **« L'IA fantôme n'est que l'informatique fantôme sous un nouveau nom. »** L'étude allemande trace la distinction : les risques de l'informatique fantôme portent sur l'infrastructure, tandis que ceux de l'IA fantôme portent sur le contenu, le jugement et la trace de ce qui a été produit.
@@ -111,12 +123,3 @@ Les chefs de département peuvent bâtir le soutien collégial qui a permis à c
 **Les étudiants y arrivent autrement.** Grammarly a été nommé par les étudiants des entretiens de Liverpool comme un outil de grammaire et de polissage plutôt que comme un [[generative-ai|outil d'IA]], et le rapport note que beaucoup d'étudiants ignorent peut-être que ce type de logiciel intègre de l'IA : un usage qui déclenche une obligation d'[[ai-use-disclosure|divulgation]] peut donc se produire sans que personne ne le reconnaisse comme un usage de l'IA. Sept entretiens et 331 commentaires libres ne peuvent pas dimensionner le problème ; ils en situent le mécanisme, qui est un écart définitionnel plutôt qu'une dissimulation. L'outil n'a jamais été autorisé, et personne n'a décidé de le cacher ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et coll., 2026]]).
 
 **« Une formation de sensibilisation résout le problème. »** 94 % utilisaient les outils et 54 % connaissaient la politique, et l'écart de 40 points ne s'est pas refermé quand on l'a signalé aux gens. Ce qui le referme est une alternative utilisable avec un chemin court vers l'approbation.
-
-## Lectures complémentaires
-
-Trois sources traitent directement de l'IA fantôme et ne peuvent être intégrées ici : deux études en accès fermé et un article professionnel. Elles sont liées plutôt qu'intégrées, si bien qu'aucune affirmation ici ne repose sur leurs résultats.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett et Yang, *Computers in Human Behavior*, article 109243, novembre 2026. Des preuves par enquête auprès d'utilisateurs récents de l'IA au travail, où l'habitude porte le poids d'importance relative le plus élevé et où le paiement personnel des outils est associé à une IA fantôme accrue.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, février 2026. Un argument de praticien selon lequel l'usage non autorisé signale un besoin non satisfait : des enseignants rédigeant des plans de cours, des chercheurs montant des GPU cloud sur des cartes de département, et des personnels collant des données sensibles dans des outils grand public parce que la voie approuvée était plus lente.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan et coll., Springer, 2026. PLS-SEM sur 214 employés du secteur public, traitant l'IA fantôme comme le mécanisme qui relie les conditions de gouvernance à un usage responsable.

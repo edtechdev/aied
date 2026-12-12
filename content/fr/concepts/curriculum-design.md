@@ -1,7 +1,7 @@
 ---
 title: "La conception de programme d'études"
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -12,29 +12,29 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
-ai_assist:
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-29"
-    agent: hermes-agent
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-10"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-01"
-    agent: hermes-agent
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
-    agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
 connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025, dombrovskis-ed-ai-how-course-development-2026]
+contributors: [editor]
+translation_of: concepts/curriculum-design
+source_updated: "2026-12-11T16:40:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -53,6 +53,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Introduction
 
 La conception de programme traite du *quoi* de l'éducation au niveau du cursus, en complément de l'[[learning-design|conception pédagogique]] qui traite du *comment* au niveau du cours. La recherche explore comment l'IA remodèle les programmes dans toutes les disciplines — du génie logiciel à l'architecture en passant par l'éducation verte — et comment les éducateurs conçoivent des programmes qui intègrent la littératie en IA sans sacrifier les fondamentaux disciplinaires.
+
+Une architecture pour le développement de cours assisté par l'IA consigne quelles décisions venaient de l'enseignant, lesquelles du modèle, et sur quelles preuves chacune reposait ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Sa prémisse est que ce qui s'érode lorsqu'un modèle touche successivement aux objectifs, aux matériels et à l'évaluation est la provenance, non la qualité de la production. L'article rapporte la conception et ne teste explicitement pas si elle améliore un cours.
 
 ## Thèmes clés de la recherche
 

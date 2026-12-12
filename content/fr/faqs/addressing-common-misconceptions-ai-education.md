@@ -1,8 +1,11 @@
 ---
 title: "Comment aborder les idées fausses courantes sur l'IA en éducation ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: faq
+connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
+connected_podcasts: [confident-and-wrong-misconceptions]
+connected_videos: [ai-myths-in-education]
 foundations: [ai-literacy, cognitive-offloading, reducing-ai-misuse, teacher-role, teacher-ai-competency, misconceptions]
 pedagogy: [refutation-text]
 technology: [prompt-engineering]
@@ -11,33 +14,25 @@ ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
-connected_faqs: [top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
-connected_podcasts: [confident-and-wrong-misconceptions]
-connected_videos: [ai-myths-in-education]
-source_updated: "2026-11-18T16:55:00-05:00"
-translation_of: faqs/addressing-common-misconceptions-ai-education
-translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
+translation_of: faqs/addressing-common-misconceptions-ai-education
+source_updated: "2026-12-11T20:45:19-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-10-28"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: drafting
+    date: "2026-11-04"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-10-29"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash
-    role: translation
-    date: "2026-09-22"
-    agent: hermes-agent
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-09"
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
-*Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
+*Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 Votre vice-recteur veut une fiche d'une page sur les « mythes de l'IA » pour la réunion de faculté du printemps. Ou bien un membre du conseil d'administration a lu que les agents conversationnels détruisent l'esprit critique et veut une position pour vendredi. Ou bien c'est vous qui devez expliquer par écrit pourquoi le département ne se contentera pas d'interdire l'outil, et vous avez épuisé toutes les façons de dire qu'une interdiction n'est pas une pédagogie.
 

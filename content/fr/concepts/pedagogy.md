@@ -1,15 +1,17 @@
 ---
-title: Pédagogies et stratégies d'enseignement
+title: "Pédagogies et stratégies d'enseignement"
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
+connected_concepts: [pedagogical-partnerships, online-teaching-and-learning, learning-theories, learning-sciences, learning-gains, learning-design, metaphors-and-analogies, active-learning, collaborative-learning, project-based-learning, case-based-learning, experiential-learning, game-based-learning, socratic-method, scaffolding, learning-by-teaching, self-regulated-learning, culturally-relevant-pedagogy, universal-design-for-learning, critical-pedagogy, teacher-role, teacher-ai-competency, ai-literacy, curriculum-design, higher-ed, k-12, llm-training-and-fine-tuning]
+connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-technology-second-teacher-knowledge-2026, wang-zhang-pedagogical-partnerships-genai-2026, ai-communities-of-inquiry-2026, instructional-guidance-genai-learning, generative-ai-guardrails-harm-learning, agentic-ai-pedagogical-best-practice-2026, jeon-isd-agent-bench-2026, ai-learning-tools-engineering-education-needs, kibar-ilgaz-ai-instructional-design-review-2026, liu-ai-literacy-interventions-meta-analysis-2026, cognitive-distribution-student-genai-interaction-2026, fowlin-operationalizing-learning-principles-ai]
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -25,8 +27,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [pedagogical-partnerships, online-teaching-and-learning, learning-theories, learning-sciences, learning-gains, learning-design, metaphors-and-analogies, active-learning, collaborative-learning, project-based-learning, case-based-learning, experiential-learning, game-based-learning, socratic-method, scaffolding, learning-by-teaching, self-regulated-learning, culturally-relevant-pedagogy, universal-design-for-learning, critical-pedagogy, teacher-role, teacher-ai-competency, ai-literacy, curriculum-design, higher-ed, k-12, llm-training-and-fine-tuning]
-connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-technology-second-teacher-knowledge-2026, wang-zhang-pedagogical-partnerships-genai-2026, ai-communities-of-inquiry-2026, instructional-guidance-genai-learning, generative-ai-guardrails-harm-learning, agentic-ai-pedagogical-best-practice-2026, jeon-isd-agent-bench-2026, ai-learning-tools-engineering-education-needs, kibar-ilgaz-ai-instructional-design-review-2026, liu-ai-literacy-interventions-meta-analysis-2026, cognitive-distribution-student-genai-interaction-2026, fowlin-operationalizing-learning-principles-ai]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -60,6 +64,8 @@ Les stratégies d'enseignement et les pédagogies individuelles forment un ensem
 
 **Les approches ne sont pas des séquences, et cette différence décide des résultats.** Tout ce qui précède décrit le *type* d'enseignement en cours. Les [[pedagogical-patterns|patrons pédagogiques]] décrivent l'*ordre* des gestes à l'intérieur d'une leçon — ce que les étudiants font d'abord, où l'IA entre, et où le jugement humain se maintient — et ces séquences testées sont documentées séparément, car un même outil aide ou nuit selon sa position dans l'ordre. Tenter un problème avant que l'IA n'offre son aide, et recevoir des indices plutôt que des réponses, constitue l'agencement le plus constamment étayé dans le corpus de données probantes ; placer l'assistant en premier est l'une des manières les mieux documentées de déprimer la performance ultérieure sans assistance. Une pédagogie adoptée sans décider de cet ordre laisse la variable décisive non fixée.
 
+Dans la formation aux [[medical-education|professions de santé]], [[fowlin-operationalizing-learning-principles-ai|Fowlin et ses collègues (2025)]] proposent de construire une compétence de base de façon autonome avant d'introduire l'IA comme un partenaire dont les apprenants critiquent les suggestions. Pour une [[case-based-learning|discussion de cas]], les étudiants pourraient d'abord expliquer leur interprétation, puis la comparer à une alternative proposée par l'IA et défendre quels détails devraient modifier leur raisonnement. Les auteurs proposent un cadre de conception. Ils n'ont pas testé si cette séquence prévient l'[[deskilling|atrophie des compétences]].
+
 ## Comment la pédagogie apparaît dans l'IA en éducation
 
 La [[research-methods-aied|recherche]] examine la pédagogie à l'intersection de l'IA et de l'enseignement de plusieurs manières :
@@ -69,11 +75,10 @@ La [[research-methods-aied|recherche]] examine la pédagogie à l'intersection d
 - **La pédagogie détermine l'effet de l'IA.** Un résultat récurrent est que la *manière* dont l'IA est utilisée importe autant que le fait *qu*'elle soit utilisée. La [[instructional-guidance-genai-learning|recherche sur les guidages pédagogiques]] et les [[generative-ai-guardrails-harm-learning|essais randomisés sur les tuteurs encadrés]] montrent qu'une même IA peut nuire ou aider selon l'enveloppe pédagogique (indices contre réponses, usage structuré contre usage ouvert).
 - **Le savoir pédagogique l'emporte sur le savoir technique.** Sur 46 enseignants et 2 832 étudiants, le savoir pédagogique des enseignants sur l'IA prédisait les perceptions qu'avaient les étudiants de l'IA au service du bien commun et leur intention d'apprendre l'IA, tandis que le savoir technique seul était insuffisant — et aucun des deux ne prédisait les connaissances des étudiants sur l'IA ([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen et al. (2026)]]).
 - **La contribution la plus claire de l'IA est le délestage du travail administratif.** Une revue PRISMA de 28 études a constaté que l'IA améliorait le plus souvent la planification pédagogique et la [[assessment|conception de l'évaluation]], son bénéfice le plus rapporté étant l'automatisation de la notation, des retours et du suivi des progrès (18 études, 64,2 %) — tandis que l'alignement pédagogique constituait le défi le plus cité (14) ([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz (2026)]]).
-- Un ECR en grappes portant sur 108 écoles borne cette affirmation : Aila a réduit le temps de planification de 0,81 heure par semaine à 7 % de couverture des leçons, son usage déclinant sur dix semaines et aucun résultat d'élève n'ayant été mesuré ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
+- Un [[rct|ECR]] en grappes portant sur 108 écoles borne cette affirmation : Aila a réduit le temps de planification de 0,81 heure par semaine à 7 % de couverture des leçons, son usage déclinant sur dix semaines et aucun résultat d'élève n'ayant été mesuré ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
 **L'automatisation et l'apprentissage s'échangent directement.** [[agentic-ai-pedagogical-best-practice-2026|Woollaston et al. (2026)]] passent en revue six principes pédagogiques — [[prior-knowledge|activation des connaissances antérieures]], [[collaborative-learning|apprentissage collaboratif]], [[problem-based-learning|apprentissage par problème]], [[formative-assessment|l'évaluation formative]], [[scaffolding|l'étayage]], [[metacognition|la métacognition]] — pour examiner ce que l'initiative agentique proactive fait à chacun, soutenant que plus un agent automatise, moins l'apprenant accomplit de travail cognitif, à moins qu'une friction, un effacement dynamique et une [[human-in-the-loop-ai|supervision humaine]] ne soient conçus dès le départ.
 - **La réflexion est une pédagogie que l'IA à la fois favorise et menace.** Les invites structurées, les journaux et les commentaires de [[eportfolio|portfolio]] sont le mécanisme par lequel l'expérience devient apprentissage, et la page [[reflection|réflexion]] porte les données probantes. Une expérience préenregistrée a constaté que des invites qui doublaient le temps consacré à la rétroaction réduisaient le volume de pratique de 40 % sans accroître le gain par problème. Un audit codé d'un partenaire de réflexion par IA a constaté qu'il enfreignait chaque consigne comportementale sans laisser de trace visible. Concevez l'invite autour d'une tentative achevée, et exigez la trace plutôt que l'entrée soignée.
 - **Stratégies d'enseignement pour la littératie IA.** Enseigner aux étudiants *à bien utiliser l'IA* est lui-même une tâche pédagogique — la [[ai-literacy|littératie en IA]] et la [[reducing-ai-misuse|réduction des détournements de l'IA]] développent des stratégies (réfléchir d'abord/IA ensuite/réfléchir encore, déclaration d'usage de l'IA, entraînement à la calibration) qui relèvent de ce parapluie.
-
 - **La métaphore et l'analogie comme technique d'enseignement.** La page [[metaphors-and-analogies|métaphores et analogies]] rassemble les données probantes sur la manière dont les analogies expliquent l'IA, sur les points où elles échouent et sur la façon dont les étudiants peuvent les auditer comme une forme de [[critical-thinking|pensée critique]].
 
 - **L'enseignement de la littératie IA fait progresser les connaissances le plus vite.** Une [[meta-analysis-systematic-review|méta-analyse]] à trois niveaux portant sur 59 études (172 tailles d'effet) a constaté que les interventions centrées sur les connaissances (g ≈ .97) surpassaient clairement celles ciblant les compétences (≈ .67), les attitudes (≈ .68) ou l'[[ethics|éthique]] (≈ .64) ; il faut donc associer l'enseignement notionnel à une pratique soutenue pour viser les résultats qui résistent à l'enseignement ([[liu-ai-literacy-interventions-meta-analysis-2026|Liu et al. (2026)]]).

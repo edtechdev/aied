@@ -1,7 +1,7 @@
 ---
 title: "Recherche d'aide"
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -10,28 +10,23 @@ connected_faqs: [reducing-over-reliance, study-with-ai]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
-translation_of: concepts/help-seeking
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
+translation_of: concepts/help-seeking
+source_updated: "2026-12-11T18:44:48-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-29"
+    role: revision
+    date: "2026-12-02"
     agent: hermes-agent
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-10"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-14"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-11-01"
+    date: "2026-12-12"
     agent: hermes-agent
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
-    agent: hermes-agent
-
 connected_concepts: [learners, self-regulated-learning, metacognition, scaffolding, intelligent-tutoring, student-experience, cognitive-offloading, learning-analytics, k-12, higher-ed, socratic-method, pedagogical-agent, ai-literacy, trust-calibration, affective-tutoring, feedback, active-learning, agentic-ai, student-support-and-success]
 connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interaction-haidl-2026, abdelghani-student-llm-epistemic-proactivity-math-2026, mihaylova-llm-feedback-live-programming-course-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, penquiry-pen-based-llm-qa-2026, tutortrace-learner-behavioral-states-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, one-click-away-khanmigo-two-year-school-experiment-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, studychat-student-dialogues-chatgpt-ai-course-2026, lak2026-hint-button-unproductive-use, ai-fallibility-warning-help-seeking, regulating-ai-tutor-adolescent-srl, guided-llm-scaffolding-independent-learning, rethinking-scaffolding-llm-tutors, uneven-impact-generative-ai-student-learning-2026, reed-resource-literacy-genai-composition-2026, course-specific-rag-help-seeking-higher-ed-2026, adaptive-scaffolding-contingency-comet-tutor-2026, helpcoach-ai-help-seeking-scaffolding-2026, guided-ai-tutor-impasse-resolution-2026, student-query-demand-hybrid-ai-support-2026, wyszynski-genai-user-input-engineering-statics-2026, huang-multi-agent-self-regulated-learning-cs-2026, habit-over-intention-genai-help-seeking-engineering-2026, zhao-help-seeking-avoidance-gai-anonymity-2026]
 ---
@@ -126,7 +121,7 @@ Les journaux mettent la demande sur une horloge et sur l'item. Dans un cours de 
 
 [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg et coll. (2026)]] montrent que, dans l'étude quotidienne des STIM, la recherche d'aide par grands modèles de langue n'est pas un acte unique, mais un processus stratifié et dépendant du contexte en quatre étapes : (1) *décider si une aide est nécessaire* — les étudiants tentent d'abord les tâches de manière indépendante pour préserver la valeur d'apprentissage ; (2) *choisir à qui demander* — ChatGPT comme premier pas à faible barrière, puis les pairs pour la négociation conceptuelle, puis les enseignants pour les questions complexes ou à fort enjeu ; (3) *déterminer le type d'aide* — des indices et des explications à l'[[problem-solving|résolution de problèmes]] étayée, en passant par la rationalisation du travail routinier et l'extension de l'apprentissage ; et (4) *juger l'aide reçue* — exercer une confiance sélective et vérifier les productions de l'IA par rapport aux travaux de cours ou avec des humains. De manière cruciale, les étudiants ont privilégié la **recherche d'aide instrumentale** (améliorer la compréhension) à la **recherche d'aide exécutive** (obtenir des solutions), une distinction que les auteurs proposent d'adapter en de nouveaux items de mesure de l'autorégulation pour les grands modèles de langue.
 
-En [[english-education|rédaction]] entièrement en ligne, la disponibilité de l'outil n'est pas le goulot d'étranglement. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] a observé que les étudiants en difficulté n'étaient pas ceux qui manquaient de soutien, mais ceux qui ne reconnaissaient pas quand une aide était nécessaire, quelle ressource convenait à la tâche, ou comment juger la rétroaction une fois arrivée — et la production fluide de l'[[generative-ai|IA générative]] est facilement prise pour un soutien faisant autorité. Sa réponse a consisté à rendre la recherche d'aide *structurée* plutôt que simplement disponible : des points de contact obligatoires qui décodent les exigences de la tâche, cartographient les ressources avec justification, comparent les sources de rétroaction, et bouclent la boucle par une réflexion.
+En [[composition|rédaction]] entièrement en ligne, la disponibilité de l'outil n'est pas le goulot d'étranglement. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] a observé que les étudiants en difficulté n'étaient pas ceux qui manquaient de soutien, mais ceux qui ne reconnaissaient pas quand une aide était nécessaire, quelle ressource convenait à la tâche, ou comment juger la rétroaction une fois arrivée — et la production fluide de l'[[generative-ai|IA générative]] est facilement prise pour un soutien faisant autorité. Sa réponse a consisté à rendre la recherche d'aide *structurée* plutôt que simplement disponible : des points de contact obligatoires qui décodent les exigences de la tâche, cartographient les ressources avec justification, comparent les sources de rétroaction, et bouclent la boucle par une réflexion.
 
 ### Rendre visible le contexte comportemental : TutorTrace
 
@@ -147,12 +142,6 @@ En [[english-education|rédaction]] entièrement en ligne, la disponibilité de 
 5. **Soutenez le suivi et l'autonomie.** Les étayages de la recherche d'aide devraient renforcer la [[metacognition|métacognition]] et l'[[self-regulated-learning|apprentissage autorégulé]], en se gardant de la [[cognitive-offloading|dépendance excessive]].
 6. **Joindre les étudiants qui ne demandent pas.** Une sollicitation proactive peut accroître la recherche d'aide sans toucher aux matériels d'apprentissage : une expérience pré-enregistrée menée dans des cours de premier cycle à fort effectif a envoyé des messages aux étudiants par l'intermédiaire d'un agent conversationnel académique, ce qui a augmenté le recours au tutorat et à l'enseignement complémentaire, et l'analyse de médiation a attribué 17.8% de l'effet sur les notes à cette hausse de la recherche d'aide (p = 0.041) ([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 
-## Idées fausses courantes
-
-- **« Les étudiants qui ont besoin d'aide ne la demandent pas. »** Une **expérience préenregistrée** dans des cours de premier cycle à fort effectif a adressé des messages aux étudiants via un agent conversationnel académique et a constaté **un recours plus élevé au tutorat et aux dispositifs de soutien complémentaire**. L'incitation a déplacé le comportement, si bien que l'obstacle était la [[prompt-engineering|sollicitation]] plutôt que la volonté.
-- **« Les demandes d'aide portent sur l'apprentissage. »** **La demande de soutien opérationnel** complique cette hypothèse : sur **4 093 requêtes**, au moins **20,4 % portaient sur le statut d'une remise en attente plutôt que sur un savoir**. Un cinquième de la demande d'aide était administratif.
-- **« Utiliser un tuteur d'IA signifie surveiller son propre apprentissage. »** Dans une étude portant sur **98 élèves de 9e année** utilisant un tuteur GenAI, les interactions étaient **dominées par des demandes instrumentales avec presque aucune surveillance ni évaluation de leur propre apprentissage**. Demander des réponses n'est pas de la recherche d'aide au sens où ce construit l'entend.
-
 ## Quand l'habitude remplace la demande
 
 La recherche d'aide est généralement étudiée comme une décision — un jugement sur le point de savoir si demander vaut le coût. Une étude PLS-SEM de 2026 portant sur 392 étudiants et éducateurs en ingénierie aux Philippines suggère que, une fois l'[[generative-ai|IA générative]] intégrée, la décision est déjà largement prise : **l'habitude prédisait le déplacement de la recherche d'aide humaine à β = 0,711**, tandis que l'[[technology-acceptance-model|intention comportementale]] la prédisait à β = 0,039, une voie statistiquement indiscernable de zéro. La moitié des utilisateurs de GenAI de cet échantillon (49,6 %) ont déclaré demander moins souvent de l'aide à une personne, et seulement 15,8 % nommaient un humain comme première ressource lorsqu'ils étaient bloqués, contre 30,4 % qui nommaient un outil.
@@ -162,3 +151,9 @@ Deux implications en découlent pour la manière dont la recherche d'aide est é
 Cette enquête mesure l'habitude ; les entretiens peuvent dire comment elle se forme. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg et ses collègues (2026)]] décrivent une boucle chez 15 étudiants norvégiens : la friction académique rend l'outil attrayant, une assistance utile répétée abaisse la délibération avant l'usage suivant, et une pratique récurrente assistée par l'IA change ce que représente le travail solitaire. Leurs thèmes — tracer des limites et protéger le soi pensant — montrent des étudiants qui résistent eux-mêmes à la boucle, ce qui place le levier pratique du côté de la disponibilité pendant le travail difficile plutôt que de l'intention.
 
 L'anonymat décide si un agent conversationnel devient le substitut d'une personne. [[zhao-help-seeking-avoidance-gai-anonymity-2026|Zhao et ses collègues]] ont interrogé deux fois des étudiants universitaires chinois et ont constaté que l'évitement de la recherche d'aide interpersonnelle prédisait la tendance à porter les problèmes académiques devant l'IA générative, l'association n'étant forte que là où les étudiants croyaient que leur demande n'était pas identifiable : la pente simple allait de 0,779 à un écart-type au-dessus de la moyenne de l'anonymat perçu à 0,089 en dessous. L'anonymat seul n'était pas lié à cette tendance. La substitution est relationnelle plutôt que technique, parce que ce qui pousse un étudiant vers l'outil est le coût d'être vu en train d'avoir besoin d'aide, que la conception d'un cours peut abaisser et qu'un agent conversationnel ne peut pas abaisser.
+
+## Idées fausses courantes
+
+- **« Les étudiants qui ont besoin d'aide ne la demandent pas. »** Une **expérience préenregistrée** dans des cours de premier cycle à fort effectif a adressé des messages aux étudiants via un agent conversationnel académique et a constaté **un recours plus élevé au tutorat et aux dispositifs de soutien complémentaire**. L'incitation a déplacé le comportement, si bien que l'obstacle était la [[prompt-engineering|sollicitation]] plutôt que la volonté.
+- **« Les demandes d'aide portent sur l'apprentissage. »** **La demande de soutien opérationnel** complique cette hypothèse : sur **4 093 requêtes**, au moins **20,4 % portaient sur le statut d'une remise en attente plutôt que sur un savoir**. Un cinquième de la demande d'aide était administratif.
+- **« Utiliser un tuteur d'IA signifie surveiller son propre apprentissage. »** Dans une étude portant sur **98 élèves de 9e année** utilisant un tuteur GenAI, les interactions étaient **dominées par des demandes instrumentales avec presque aucune surveillance ni évaluation de leur propre apprentissage**. Demander des réponses n'est pas de la recherche d'aide au sens où ce construit l'entend.

@@ -1,7 +1,7 @@
 ---
 title: "Le développement théorique en IA éducative"
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -9,25 +9,17 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-translation_of: concepts/theory-development-aied
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
-ai_assist:
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-10"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-01"
-    agent: hermes-agent
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
-    agent: hermes-agent
 connected_concepts: [learning-theories, philosophy-of-ai-in-education, limitations-in-aied-research, research-methods-aied, generative-ai, constructivist, metacognition, cognitive-offloading, learning-gains, ai-education, ai-ed-evaluation, community-of-inquiry, cognitive-surrender, critiques-of-ai-in-education]
 connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, reclaiming-epistemic-agency-co-agency-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, du-yuan-epistemic-dependence-2026, absent-cognitive-baseline-2026, cognitive-commons-ai-expertise-regeneration, genai-performance-vs-learning, constructing-epistemic-ai-literacy-student-ai-co-programming, credential-cognitive-stewardship-ai-assessment, ai-cognitive-partner-co-regulation-learning, epistemic-proactivity-math, strydom-human-gai-paradigms-2026, critical-thinking-paradox-genai-learning-2026, dollinger-equitable-assessment-ai-2026, shaw-nave-cognitive-surrender-2026, reconceptualizing-community-inquiry-generative-ai, farazouli-navigating-uncertainty-teachers-genai-2026, rismanchian-ai-education-four-decades-aixed-2026, daoism-ai-education-philosophy-2026, edubehaviors-auditable-coding-educational-dialogues-2026, metacognitive-ownership-human-ai-regulation-2026, synthetic-position-self-authorship-2026, capability-decision-model-teacher-readiness-2026, ai-connectedness-adolescent-mental-health-2026, page-cognitive-partnership-cycle-human-ai-2026, friction-paradox-generative-ai-education-abroad-2026, webb-pck-genai-2026]
+contributors: [editor]
+translation_of: concepts/theory-development-aied
+source_updated: "2026-12-11T17:25:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -78,7 +70,7 @@ La production du modèle accède au statut de connaissance collective sans la ga
 
 ## Avancer la théorie établie
 
-D'autres travaux étendent la théorie existante au contexte de l'IA plutôt qu'ils ne fondent de nouveaux paradigmes : les travaux sur le [[critical-thinking-paradox-genai-learning-2026|paradoxe de la pensée critique]] intègrent la théorie de la [[cognitive-offloading|charge cognitive]] à l'enseignement de réduction de la charge dans un cadre à trois niveaux ; l'[[dollinger-equitable-assessment-ai-2026|évaluation équitable]] rethéorise l'[[assessment|évaluation]] sous la disruption de l'IA générative. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] reconceptualisent le cadre de la [[community-of-inquiry|communauté d'enquête]] lui-même : plutôt que de cadrer l'IA générative comme un outil, un partenaire dialogique ou une « quatrième présence » spéculative, ils la repositionnent comme une *condition épistémique* qui reconfigure la manière dont les présences cognitive, sociale et [[teacher-role|pédagogique]] sont mises en œuvre, attestées et gouvernées — recadrant les présences de la CdE comme des accomplissements sociotechniques d'assemblées humain–IA générative et proposant une heuristique fondée sur la configuration dans laquelle l'implication de l'IA générative et la qualité de l'enquête sont liées conditionnellement par la responsabilité humaine. Une grande partie de ce travail relève du cadre conceptuel (les [[drummond-genai-business-schools-framework-2026|cadres d'écoles de gestion]], la [[valid-student-simulation-llm-2026|simulation valide]]) qui opérationnalise la théorie pour la pratique.
+D'autres travaux étendent la théorie existante au contexte de l'IA plutôt qu'ils ne fondent de nouveaux paradigmes : les travaux sur le [[critical-thinking-paradox-genai-learning-2026|paradoxe de la pensée critique]] intègrent la théorie de la [[cognitive-load-theory|charge cognitive]] à l'enseignement de réduction de la charge dans un cadre à trois niveaux ; l'[[dollinger-equitable-assessment-ai-2026|évaluation équitable]] rethéorise l'[[assessment|évaluation]] sous la disruption de l'IA générative. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] reconceptualisent le cadre de la [[community-of-inquiry|communauté d'enquête]] lui-même : plutôt que de cadrer l'IA générative comme un outil, un partenaire dialogique ou une « quatrième présence » spéculative, ils la repositionnent comme une *condition épistémique* qui reconfigure la manière dont les présences cognitive, sociale et [[teacher-role|pédagogique]] sont mises en œuvre, attestées et gouvernées. Ils recadrent les présences de la CdE comme des accomplissements sociotechniques d'assemblées humain–IA générative et proposent une heuristique fondée sur la configuration dans laquelle l'implication de l'IA générative et la qualité de l'enquête sont liées conditionnellement par la responsabilité humaine. Une grande partie de ce travail relève du cadre conceptuel (les [[drummond-genai-business-schools-framework-2026|cadres d'écoles de gestion]], la [[valid-student-simulation-llm-2026|simulation valide]]) qui opérationnalise la théorie pour la pratique.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin et Chang (2026)]] étendent l'[[self-regulated-learning|apprentissage autorégulé]] et la régulation humain-IA en nommant ce que l'apprenant gouverne — les normes, les [[evaluative-judgment|jugements évaluatifs]] et l'autorisation du contrôle — plutôt que seulement ce que fait l'IA.
 

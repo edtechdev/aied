@@ -1,7 +1,7 @@
 ---
 title: "Capitulation cognitive"
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-10T17:53:22-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,12 +10,12 @@ ethics: [trust-calibration, ai-misuse-learning-harm]
 audience: [instructors, learners, researchers]
 level: [higher ed, adult learning]
 connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students-learn, how-ai-impacts-students]
+connected_podcasts: [cognitive-offloading-and-surrender]
+connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
-translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -25,10 +25,14 @@ ai_assist:
     role: translation
     date: "2026-11-01"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
-connected_videos: [cognitive-offloading-vs-surrender]
-connected_podcasts: [cognitive-offloading-and-surrender]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+contributors: [editor]
+translation_of: concepts/cognitive-surrender
+source_updated: "2026-12-11T14:10:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -57,10 +61,12 @@ Aucun des trois n'est la même défaillance que la [[deskilling|déqualification
 | Construit | Question centrale | Mécanisme de préjudice typique | Où il est mesuré |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|délestage cognitif]] | Combien de travail mental est délégué, et cette délégation est-elle calibrée ? | Pratique déplacée : l'apprenant saute la [[desirable-difficulties|friction bénéfique]] qui construit une compétence | Temps de réponse et exactitude en conditions avec outil contre sans outil ; panels de temps de réponse |
-| [[ai-misuse-learning-harm|Dépendance excessive]] | La délégation est-elle chronique et non calibrée plutôt que stratégique ? | Érosion des compétences, perte de motivation et de sentiment d'efficacité personnelle, dette de littératie | Échelles auto-déclarées, données de journal, performance aux tâches de transfert sans aide |
+| [[cognitive-offloading|dépendance excessive]] | La délégation est-elle chronique et non calibrée plutôt que stratégique ? | Érosion des compétences, perte de motivation et de sentiment d'efficacité personnelle, dette de littératie | Échelles auto-déclarées, données de journal, performance aux tâches de transfert sans aide |
 | Capitulation cognitive | Le [[evaluative-judgment|jugement évaluatif]] propre à l'apprenant est-il engagé avant que la réponse ne soit acceptée ? | Acceptation non vérifiée de productions fausses, confiance gonflée, perte de la qualité d'auteur | Essais où le conseil de l'IA est correct contre fautif ; comportement de correction et de vérification |
 
-Les trois se situent sur une seule échelle plutôt que de se remplacer. Le délestage est souvent productif ; il se transforme en dépendance excessive lorsqu'il cesse d'être stratégique ; la capitulation est la version où l'étape évaluative disparaît. Les distinctions sont tracées dans la pratique aussi bien qu'en théorie : la [[young-people-learning-generative-ai-rapid-review-2026|revue rapide de Sydney]] de 271 articles empiriques sur l'[[generative-ai|IA générative]] de la petite enfance au secondaire organise le comportement des étudiants en exactement ces trois catégories — capitulation, délestage et [[agency|autonomie]] — et les répartit selon les dimensions cognitive, [[metacognition|métacognitive]] et affective. [[du-yuan-epistemic-dependence-2026|Du et Yuan (2026)]] tracent la même frontière par l'autre côté : l'assistance instrumentale produit un résultat, l'assistance porteuse de jugement fournit *le critère par lequel le résultat est jugé*, et seule la seconde déplace de façon fiable le travail qui développe l'expertise. Leurs six critères — contestabilité, recouvrabilité, transfert, traçabilité, responsabilité distribuée et pluralité épistémique — constituent un diagnostic de la capitulation plutôt qu'une mesure de l'usage.
+L'échelle elle-même est définie sur le [[cognitive-offloading|délestage cognitif]] : le délestage est souvent productif, il devient une dépendance excessive lorsqu'il cesse d'être stratégique, et la capitulation est la version où l'étape évaluative disparaît. Les lignes ci-dessus consignent ce qui change à chaque étape.
+
+Les distinctions sont tracées dans la pratique aussi bien qu'en théorie : la [[young-people-learning-generative-ai-rapid-review-2026|revue rapide de Sydney]] de 271 articles empiriques sur l'[[generative-ai|IA générative]] de la petite enfance au secondaire organise le comportement des étudiants en exactement ces trois catégories — capitulation, délestage et [[agency|autonomie]] — et les répartit selon les dimensions cognitive, [[metacognition|métacognitive]] et affective. [[du-yuan-epistemic-dependence-2026|Du et Yuan (2026)]] tracent la même frontière par l'autre côté : l'assistance instrumentale produit un résultat, l'assistance porteuse de jugement fournit *le critère par lequel le résultat est jugé*, et seule la seconde déplace de façon fiable le travail qui développe l'expertise. Leurs six critères — contestabilité, recouvrabilité, transfert, traçabilité, responsabilité distribuée et pluralité épistémique — constituent un diagnostic de la capitulation plutôt qu'une mesure de l'usage.
 
 ## Le modèle des trois systèmes
 

@@ -1,7 +1,7 @@
 ---
 title: "Le calibrage de la confiance"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T17:49:19-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -9,26 +9,27 @@ ethics: [hallucination-risk, trust-calibration]
 audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
-translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
+translation_of: concepts/trust-calibration
+source_updated: "2026-12-11T13:25:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-10"
+  - model: deepseek/deepseek-v4.1-flash
+    role: revision
+    date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-11-01"
-    agent: hermes-agent
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
 connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, appropriate-reliance-ai-advice-2023, trust-reliance-overreliance-experiment-2024]
 ---
+
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 > **Le calibrage de la confiance (Trust calibration)** — la capacité métacognitive d'aligner sa confiance en un système d'IA sur sa fiabilité réelle dans un contexte donné, en sachant quand lui faire confiance et quand mettre en doute ses productions. Le calibrage de la confiance est l'antidote direct à la [[cognitive-offloading|délégation cognitive]] : c'est l'art d'accorder sa confiance aux preuves plutôt qu'à la fluidité assurée d'une IA.
@@ -124,6 +125,10 @@ Le calibrage de la confiance est central pour la [[ai-literacy|littératie en IA
 - **La dépendance est une décision tarifée, pas seulement une croyance.** Dans un banc d'essai de 324 scénarios, cinq modèles sur sept achetaient de la vérification à valeur informationnelle attendue nulle ou sur-achetaient des garde-fous, et fournir des probabilités a posteriori explicites corrigeait certaines erreurs tout en en créant d'autres ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
 
 La vérification est aussi le versant observable du calibrage, et elle est désormais mesurable comme disposition. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] rapportent que les adultes qui vérifient les affirmations de l'IA plus souvent et par plus de voies jugent aussi la véracité plus exactement dans une tâche de vérification des faits avec un chatbot, y compris quand l'outil ne fournit aucune source exploitable. Leur échelle sépare la tendance à vérifier de la motivation à comprendre et de la réflexion sur les conséquences de l'IA, ce qui permet à la recherche sur le calibrage de distinguer un utilisateur qui vérifie par routine d'un utilisateur qui ne vérifie que lorsque la tâche rend la vérification saillante.
+
+Le taux d'acceptation est un mauvais résumé d'une aide à la décision, parce qu'il ne distingue pas la dépendance appropriée de la crédulité. [[appropriate-reliance-ai-advice-2023|Schemmer et coll. (2023)]] définissent la dépendance appropriée comme la dépendance relative à l'IA multipliée par le point de savoir si la décision de s'y appuyer était correcte, puis montrent ce que font les deux dimensions sous l'effet de l'explication : la dépendance correcte est passée de 29,59 % à 38,87 % tandis que la dépendance relative à soi restait à 69,45 %, si bien que l'aide a amélioré la discrimination plutôt qu'elle n'a simplement accru la déférence. Une recherche sur le calibrage qui ne rapporte que la confiance manque la moitié du construit qui porte le coût d'une mauvaise décision.
+
+Ce qui déplace la dépendance peut être l'étiquette plutôt que le raisonnement. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner et Schreck (2024)]] ont donné un conseil identique sous une étiquette d'IA et sous une étiquette d'expert dans un jeu de confiance : seule l'attribution à l'IA déplaçait la coopération, les participants le suivaient contre leurs propres croyances déclarées sur le partenaire, et les conditions IA terminaient 22 % sous le témoin. Ce n'est pas la confiance déclarée qui a changé, mais le choix, ce qui explique pourquoi un questionnaire de confiance peut manquer le coût qu'une décision porte réellement.
 
 ## Implications pour la pratique
 

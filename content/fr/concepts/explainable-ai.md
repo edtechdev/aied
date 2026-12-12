@@ -1,7 +1,7 @@
 ---
 title: "IA explicable"
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -10,8 +10,10 @@ assessment: [automated-assessment]
 ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
+connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
+connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023]
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -31,8 +33,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
-connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -107,6 +111,8 @@ Kainth (2026) soutient que la possibilité de contester une décision est tranch
 Les métriques employées pour certifier la qualité d'une explication ne mesurent pas l'adéquation. Dans une étude préenregistrée portant sur 166 participants et comparant trois méthodes de saillance (LIME, Grad-CAM, Guided Backpropagation), les notes de satisfaction et de confiance étaient stables entre conditions, une mesure de tâche favorisait Grad-CAM et les métriques mathématiques de fidélité favorisaient Guided Backpropagation — trois familles de preuves pointant vers trois méthodes différentes ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Certaines relations entre métriques et performance allaient dans le sens opposé à celui que les métriques sont censées certifier. Un score de fidélité est une preuve sur le modèle, non sur la capacité d'un utilisateur à agir à partir de l'explication.
 
 Un système de recommandation peut porter des explications et échouer néanmoins à l'affirmation qu'elles étaient censées étayer : sur des journaux Moodle d'un seul cours, les explications fondées sur les parcours et les explications contrefactuelles ont maintenu une qualité de classement élevée tandis qu'un biais de popularité au niveau du catalogue persistait après un entraînement à l'équité et un reclassement par diversité, et la stabilité contrefactuelle ne se maintenait que modérément ([[fair-explainable-edu-recommendations|Evangelista et Bukhari (2026)]]). Nommer les variables derrière une recommandation ne dit rien de l'équité du vivier dans lequel elle a puisé.
+
+Le test n'est pas de savoir si une explication est crue, mais si elle permet une correction. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et coll. (2023)]] ont comparé une région mise en évidence à une justification écrite et ont constaté que la mise en évidence réduisait la dépendance excessive de 1,63 point sur une tâche moyenne et de 1,632 sur une tâche difficile, l'erreur saillante ramenant la dépendance excessive à une moyenne de 0 % dans la condition difficile ; l'explication écrite du chemin, que les participants préféraient, déplaçait moins. La qualité de l'explication est ici la vérifiabilité au regard du cas, non la fluidité de la justification.
 
 ## Enseigner l'explicabilité comme pratique de reddition de comptes
 

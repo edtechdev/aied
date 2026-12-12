@@ -1,7 +1,7 @@
 ---
 title: Systèmes de recommandation et parcours d'apprentissage
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -11,10 +11,8 @@ confidence: medium
 audience: [instructors, learners, researchers, instructional designers, software developers]
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
-translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
+connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -32,8 +30,14 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
-connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+contributors: [editor]
+translation_of: concepts/recommender-systems-and-learning-paths
+source_updated: "2026-12-11T09:20:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -76,6 +80,8 @@ Une fois les dépendances modélisées, un parcours devient un problème d'optim
 PersonaPath pousse plus loin la question du séquencement en contestant l'*unité* de la décision. [[personapath-personalized-learning-paths-2026|Liu et coll. (2026)]] opposent la recommandation centrée sur l'exercice — déduire l'item suivant des journaux d'interaction — à la planification centrée sur les connaissances, dans laquelle un planificateur lit un profil d'apprenant explicite, un état de maîtrise et une unité cible déclarée, puis sélectionne le manuel, l'unité et le concept suivants dans une hiérarchie de curriculum (347 manuels, 1 751 unités, 4 092 concepts répartis sur 77 matières, avec 411 arêtes de prérequis vérifiées à 99,5% de précision au κ de Cohen = 0,93). Le cas distinctif est celui que les journaux ne peuvent voir : deux apprenants aux relevés d'exactitude identiques mais aux cibles différentes ont besoin de routes différentes, et seul l'objectif rend cela visible. Leur évaluation en boucle fermée de dix LLM (1B–30B+) sépare les dimensions qu'une métrique agrégée confond — DeepSeek-V3.1 atteint 90,9% sur la validité des prérequis et de l'[[hallucination-risk|hallucination]] mais seulement 44,3% sur l'adaptativité, pour un taux de réussite final de 29,5% en Basic Education et de 14,6% dans l'[[higher-ed|Enseignement supérieur]] — et aucun modèle ne dépasse 44,7% d'adaptativité où que ce soit. Deux ablations affinent le diagnostic : retirer du profil le champ de maîtrise coûte jusqu'à 26,1 points d'adaptativité tout en bougeant à peine la validité, et la génération de parcours en une seule passe fait monter la validité jusqu'à 30,8 points tout en coupant l'adaptativité de 28,8 — le séquencement conforme au curriculum est une cible de loin plus facile que le séquencement conditionné à l'apprenant, ce qui met en garde contre le fait de rendre compte de la qualité d'un parcours sans contrainte d'alignement sur l'apprenant ([[personapath-personalized-learning-paths-2026|Liu et al. (2026)]]).
 
 La structure des prérequis sert aussi de lentille diagnostique sur le curriculum plutôt que sur l'apprenant. [[knowledge-gap-detection-ai-tas|Medhat et collègues (2026)]] classent les questions d'étudiants adressées à un assistant pédagogique IA contre un graphe de prérequis extrait par GPT-4, atteignant 80,0% de précision sur 43 étiquettes à partir de 1 340 événements de questions provenant de 164 étudiants diplômés, et ont constaté que le volume de questions au niveau d'un sujet était corrélé à la difficulté [[self-report-measures|auto-déclarée]] des étudiants (ρ de Spearman = 0,491, p = 0,008). Le journal d'interaction devient une carte des endroits où l'ordonnancement du curriculum fait défaut aux apprenants, sans surcoût d'évaluation.
+
+Le démarrage à froid est ce même graphe lu avant que la moindre interaction n'existe. Un diagnostic de positionnement pour un nouvel apprenant doit identifier la frontière des compétences dont les prérequis sont vérifiés, et Goh (2026) sélectionne chaque question selon son effet attendu sur cet ensemble entier plutôt que sur l'incertitude d'une seule compétence ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). Sur trois graphes de cours simulés de 25, 72 et 34 compétences, cette sélection a réduit le nombre moyen de questions de 24,1 % à 35,3 % par rapport à un questionnement indépendant compétence par compétence, la précision de libération et le rappel de frontière bougeant de moins de 0,1 point de pourcentage. Les apprenants étaient simulés, de sorte que l'économie est une estimation de point de fonctionnement plutôt qu'une charge mesurée.
 
 ## Expliquer et auditer les recommandations
 

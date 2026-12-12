@@ -10,15 +10,19 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -61,6 +65,8 @@ La seconde étude est plus vaste et plus diagnostique. Une expérience préenreg
 
 Cette paire constitue les preuves les plus solides disponibles, et il vaut la peine d'en énoncer les limites. Les deux sont à court terme et propres à une tâche, les deux portent sur la pratique plutôt que sur le travail professionnel, et aucune ne suit quelqu'un au-delà d'une séance de test.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali et coll. (2025)]] cartographient la perte sur le cadre de compétences propre à une profession. En passant en revue la littérature médicale au regard des compétences PACES des Royal Colleges, ils ont constaté que 12 des 17 préoccupations rapportées portaient sur des compétences cliniques nommées — examen physique, diagnostic différentiel, jugement clinique, communication — et que les autres tombaient hors de toute catégorie de compétences, dans le travail opérationnel et propre à l'IA. Leur mécanisme est une perte d'opportunité plutôt qu'une paresse : les stagiaires perdent la diversité des cas qui construisait la compétence, si bien que le déficit réside dans le système de formation, et non dans l'individu.
+
 ## L'échelle : quelles étapes une personne peut confier
 
 Les [[prior-knowledge|connaissances préalables]] décident si une tâche est d'ordre supérieur ou routinière pour la personne qui l'accomplit. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] construit l'*échelle du délestage* sur cette observation : à mesure que l'expérience s'accumule, davantage d'étapes deviennent routinières et peuvent être déléguées, libérant du temps pour le travail que l'éducation valorise. L'échelle s'arrête au noyau qu'une personne doit continuer d'exécuter pour parvenir au [[evaluative-judgment|jugement évaluatif]] sur la production de l'outil.
@@ -83,6 +89,8 @@ Leur quatrième étude complique la rassurance. Interrogés directement, les par
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et coll. (2026)]] renomment le problème en [[medical-education|études médicales]] comme une mauvaise classification plutôt qu'un mésusage, et scindent la défaillance en déqualification, en non-qualification et en qualification erronée. Leur cadre SCAN demande quel mode d'interaction une tâche donnée peut supporter, ce qui place la décision au niveau de la personne et de la tâche plutôt que de la cohorte.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila et coll. (2023)]] retracent la boucle au sein d'un cabinet comptable. Le logiciel traitait silencieusement les écarts d'amortissement, les comptables ont perdu la capacité de les calculer, et c'est la fiabilité plutôt que la défaillance qui a conduit à la perte : le système avait raison, donc personne ne vérifiait, et la vérification s'est atrophiée. Leur analyse des remèdes est celle qui compte pour la conception, car la conduction attentive paie après un délai tandis que la dépendance paie immédiatement ; partout où rien ne contrebalance, la boucle rapide l'emporte.
+
 ## La lacune de mesure
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomme ce que presque personne n'a mesuré : ce qui se passe après que l'assistant a été retiré pendant des jours ou des semaines. L'article propose une courbe de décroissance après retrait, aux paramètres estimables, quatre issues qualitatives (rebond élastique, plateau partiel, étayage latent, sur-récupération) et six prédictions falsifiables. Il ne rapporte aucune donnée propre. [[favero-critical-ai-tutors-empower-enslave-2025|L'article de position de Favero (2025)]] a fixé le vocabulaire que les études ultérieures testent, en avertissant d'une génération d'apprenants cognitivement atrophiés sans en offrir la preuve.
@@ -102,6 +110,8 @@ Une mise en garde a sa place ici. [[hahn-ai-worked-examples-physics-undergraduat
 Orchestrer un système humain–IA est une capacité à part entière, que le cadre des Communs cognitifs appelle la Maîtrise distribuée. Elle n'est pas gratuite, et elle n'est pas générale. La littératie de vérification prédisait l'autorégulation métacognitive dans cette même étude de 533 étudiants (0,167) mais pas directement la pensée critique ni la résolution de problèmes.
 
 La position honnête est que la [[ai-literacy|littératie en IA]] abaisse le risque sans l'éliminer. Les parties qui comptent sont étroites et enseignables : savoir quoi déléguer, comment vérifier le résultat, et quand cesser de demander. La [[trust-calibration|calibration de la confiance]] et le [[evaluative-judgment|jugement évaluatif]] nomment la même capacité depuis d'autres directions, et le résultat sur la rétroaction métacognitive montre qu'une courte invite au moment du choix peut la déplacer.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] rend la cible pédagogique explicite pour la chirurgie. La couche érosive est la supervision cognitive — remarquer qu'une surcouche, une invite ou une alerte est erronée — plutôt que le contrôle manuel, si bien que la reprise en main est formulée comme une compétence graduée avec des comportements observables, notée dans les deux sens : accepter un bon conseil et rejeter un mauvais. L'article est un point de vue sans stagiaires ni mesures de résultats, si bien que le curriculum est une proposition, non une intervention testée.
 
 ## Concevoir contre la déqualification
 

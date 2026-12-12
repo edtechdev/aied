@@ -1,7 +1,7 @@
 ---
 title: "Les méthodes de recherche en AIED"
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -9,26 +9,25 @@ research_method: [experiment]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: high
-connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
-methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
-translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
+translation_of: concepts/research-methods-aied
+source_updated: "2026-12-11T17:25:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-10"
+  - model: meituan/longcat-2.5:free
+    role: revision
+    date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-30"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-11-01"
+    date: "2026-12-12"
     agent: hermes-agent
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
-    agent: hermes-agent
-
+connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
+methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
 ---
@@ -145,7 +144,7 @@ Au-delà des grandes familles, les chercheurs emploient aussi des dispositifs **
 La méthode Delphi est une technique structurée pour établir un **consensus d'experts** sur une question dont la réponse n'est pas encore connue empiriquement — le plus souvent utilisée pour développer des cadres, des listes de compétences et des définitions sur lesquels praticiens et chercheurs peuvent s'accorder. Dans une étude Delphi, un panel d'experts répond à des vagues successives de questionnaires ; après chaque vague, un résumé anonymisé des réponses du groupe est renvoyé, et les experts révisent leurs réponses jusqu'à ce que le groupe converge vers un accord (typiquement défini par un seuil préétabli, par exemple 75%). C'est une manière de construire la validité de construit et le consensus professionnel par consultation itérative et anonymisée plutôt que par un sondage ou un vote unique.
 
 - **Forces :** produit un consensus issu d'un panel d'experts diversifié sans les pressions du groupe en personne (l'anonymat réduit les effets de dominance) ; bien adaptée à la définition de construits, de compétences et de cadres lorsqu'aucune mesure validée n'existe ; les vagues itératives permettent aux experts de raffiner et de converger ; faisable là où des expériences complètes ou de grands échantillons sont impraticables.
-- **Limites :** le consensus reflète le jugement d'experts, non les données probantes empiriques — il établit un accord, non un effet ; les résultats dépendent de la [[writing-education|composition]] du panel et du seuil de consensus (subjectif) ; le processus peut être lent sur plusieurs vagues ; le jugement d'un panel unique peut ne pas se généraliser.
+- **Limites :** le consensus reflète le jugement d'experts, non les données probantes empiriques — il établit un accord, non un effet ; les résultats dépendent de la composition du panel et du seuil de consensus (subjectif) ; le processus peut être lent sur plusieurs vagues ; le jugement d'un panel unique peut ne pas se généraliser.
 - **Exemples :** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|l'étude du cadre SAIL]] (trois vagues, 17 experts, affinant les niveaux de compétence en littératie en IA), [[hcap-human-centric-ai-pedagogy-framework-2026|l'étude du cadre HCAP]] (trois vagues, 30 enseignants, définissant 25 compétences d'enseignant en IA), [[ai-literacy-heptagon-2026|l'heptagone de la littératie en IA]] (qui a employé un apport/consensus d'experts aux côtés d'une revue guidée par PRISMA), et.
 
 La méthode Delphi est souvent combinée à d'autres méthodes — par exemple, le consensus d'experts peut servir à valider un cadre (comme dans SAIL et HCAP) qui est ensuite testé ou mis en œuvre par la recherche par la conception ou des études par sondage. Elle se situe aux côtés des approches qualitatives et de jugement d'experts et contribue à la [[educational-measurement|validité]] des instruments fondés sur des cadres.

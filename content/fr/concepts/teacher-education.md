@@ -1,7 +1,7 @@
 ---
 title: "Formation des enseignants"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -29,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
@@ -111,6 +115,8 @@ Un constat clé de la recherche sur la formation des enseignants est l'écart en
 Au-delà des contenus et des croyances, la préparation des enseignants recourt de plus en plus à des **classes simulées** pour une pratique concrète qui passe à l'échelle. [[educasim-cs1-instructional-practice|EducaSim]] utilise des agents-élèves génératifs (dotés de personas, de mémoires ancrées dans le cours, et d'un oracle de discours [[llm|LLM en position de juge]]) pour simuler une section en petits groupes destinée à des enseignants en formation dans un cours CS1 comptant environ 20 000 étudiants. Déployé comme outil de préparation facultatif sur 254 sessions (moyenne d'environ 16 min), il offre une pratique de jeu de rôle à faible coût (0,05–0,10 $ par session) avec une rétroaction structurée après la session (statistiques de temps de parole, comportements pédagogiques identifiés par le LLM) et des invitations à l'auto-réflexion. Cela complète le paradigme [[simulating-students|de la simulation d'élèves]] : les apprenants simulés ne servent pas seulement à l'évaluation, mais aussi à une préparation des enseignants expérientielle et à haute fréquence, en particulier pour les cours en ligne massifs où l'accompagnement en direct ne passe pas à l'échelle. Une instance propre à une discipline est **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), un agent conversationnel ChatGPT personnalisé qui joue le rôle d'un élève du collège porteur d'idées fausses courantes sur le raisonnement proportionnel ; des enseignants de mathématiques du secondaire en formation initiale se sont exercés à diagnostiquer et à remédier à ces idées fausses dans des interactions personnalisées et à faible risque, dans le cadre d'un cours de didactique, montrant comment un jeu de rôle léger fondé sur l'[[generative-ai|IA générative]] peut soutenir un enseignement fondé sur la pratique.
 
 37 enseignants en formation initiale de mathématiques et de sciences du secondaire se sont exercés avec des [[simulating-students|agents-élèves virtuels]] capables de passer du rôle d'élève à celui de co-analyste, au cours de deux sessions d'environ deux heures dans un monde multijoueur. À un test de connaissances et de compétences de 10 items fondé sur des scénarios, ils ont progressé modestement, t(35) = 2,40, d = 0,40 ; sur l'[[self-efficacy|auto-efficacité]] enseignante, ils ont progressé à d = 0,74. Il n'y avait pas de condition de comparaison. Le chiffre le plus élevé concerne la confiance, si bien qu'un programme qui le lirait comme une préparation compterait le résultat le plus facile ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+
+Une méthodologie Q menée avec 42 enseignants en exercice a produit trois points de vue sur qui devrait décider lorsque l'IA générative entre dans la conception pédagogique [[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]. Deux conservent l'autorité humaine tout en acceptant la délégation de tâches délimitées ; un traite l'IA comme l'initiateur de l'exécution sans céder la décision finale. Tous trois rejetaient l'idée que l'évaluation soit un travail à bas coût, ce que beaucoup de politiques d'évaluation présupposent implicitement.
 
 ## Implications pour les formateurs d'enseignants
 

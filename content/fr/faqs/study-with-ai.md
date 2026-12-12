@@ -1,7 +1,10 @@
 ---
 title: "Comment utiliser l'IA pour étudier et apprendre efficacement ?"
 created: "2026-09-22T19:10:56-04:00"
-updated: "2026-11-13T20:20:00-05:00"
+updated: "2026-12-12T09:30:00-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
+connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]
@@ -11,9 +14,9 @@ research_method: [experiment, literature review, survey]
 audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
-source_updated: "2026-11-13T00:25:09-05:00"
 translation_of: faqs/study-with-ai
-translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
+source_updated: "2026-12-11T18:35:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -28,10 +31,13 @@ ai_assist:
     role: translation
     date: "2026-10-09"
     agent: hermes-agent
-connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
-*Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
+*Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 Il est 23 h, la série d'exercices doit être rendue à neuf heures du matin, et la fenêtre de discussion est déjà ouverte. La question quatre a cessé d'avoir un sens il y a une heure. L'outil répondra en dix secondes par un texte qui se lit comme le travail d'un étudiant qui a compris, et vous devez décider si vous tapez l'énoncé ou si vous tapez d'abord votre propre brouillon.
 

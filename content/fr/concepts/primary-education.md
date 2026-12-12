@@ -1,28 +1,28 @@
 ---
 title: "Enseignement primaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
-translation_of: concepts/primary-education
-source_updated: "2026-12-04T12:19:03-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
+translation_of: concepts/primary-education
+source_updated: "2026-12-10T19:20:01-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
+  - model: openai/gpt-6
+    role: revision
+    date: "2026-12-10"
+    agent: codex
   - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-29"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
+    role: drafting
     date: "2026-11-15"
     agent: hermes-agent
-  - model: meituan/longcat-2.5:free
+  - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-11-23"
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
@@ -47,7 +47,7 @@ Les enfants ont des compétences limitées au clavier, une [[metacognition|la m�
 
 ## Ce que la base de données probantes peut soutenir
 
-- **La littérature est vaste mais peu profonde.** Une revue de 31 études sur l'IA en [[language-learning|apprentissage des langues]] à l'école élémentaire, de 2013 à 2025, a trouvé des travaux concentrés sur l'oral, la littératie et le vocabulaire, la grammaire, la compréhension orale et la langue des signes étant à peine étudiées. La plupart étaient [[qualitative-research|qualitatives]] ou [[mixed-methods-research|à méthodes mixtes]], avec des échantillons moyens et sans indication de niveau scolaire.
+- [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir et Tiernan]] ont passé en revue 31 études sur l'[[language-learning|apprentissage des langues]] à l'école élémentaire. L'oral, la littératie et le vocabulaire ont reçu le plus d'attention. Peu d'études portaient sur la grammaire, la compréhension orale ou la langue des signes, et la plupart utilisaient des méthodes [[qualitative-research|qualitatives]] ou [[mixed-methods-research|mixtes]] sans préciser le niveau scolaire. Une école qui choisit une activité d'écoute pour des élèves de première année devrait chercher des preuves portant sur cette compétence et ce groupe d'âge.
 
 - **L'essai le plus solide en langues au primaire reste modeste.** Une [[meta-analysis-systematic-review|revue de portée]] de 119 rapports sur les outils médiés par l'IA en anglais au primaire comprenait un [[rct|essai randomisé]] en grappes avec 217 apprenants d'anglais [[multilingual-learning|plurilingues]] de deuxième année. Elle a trouvé une taille d'effet de .38 sur les mots enseignés et des effets non significatifs sur le vocabulaire standardisé et la [[reading-education|compréhension en lecture]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li et Zhou, 2026]]).
 
@@ -106,6 +106,8 @@ Une conception qui atteint plusieurs fils à la fois est possible. Des enfants d
 L'enseignement suit une logique constructionniste, mais avec des agents plutôt qu'avec du papier. Les agents apparaissaient dans 15 des 25 études, les dispositifs centrés sur logiciel dans 8, et les activités débranchées dans 3 ; Teachable Machine, Jibo, Cozmo et Alexa permettaient aux enfants d'entraîner un modèle sans écrire de code. Sur les 16 études nommant un cadre, 8 utilisaient le constructionnisme ou le constructivisme et 6 le modèle ARCS. Les auteurs questionnent la séquence courante qui enseigne la programmation fondée sur des règles avant l'apprentissage fondé sur les données, puisque l'apprentissage automatique demande à l'enfant de sélectionner des exemples plutôt que d'écrire des règles.
 
 Ce qui compte comme preuve est plus mince que ce qui est enseigné. Les enquêtes apparaissaient dans 19 des 25 études, souvent sous forme d'items ponctuels sur la disposition ou l'intention, et seulement 15 des 25 rapportaient un résultat d'apprentissage. Les entretiens (11) et les [[rubrics|grilles d'évaluation]] de productions (8) étaient les lieux où la compréhension conceptuelle apparaissait. C'est la base sous l'échelle validée d'[[self-assessment|auto-évaluation]] citée plus haut : un instrument solide pour la compétence perçue, dans une littérature qui teste rarement la compétence démontrée.
+
+La réception et l'apprentissage appellent aussi des questions différentes. À Taïwan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang et Wu]] ont constaté que des élèves de 9 à 12 ans évaluaient plus favorablement un guide d'IA pour le primaire que des élèves plus âgés n'évaluaient une autre édition après environ 30 minutes d'usage. L'âge, l'édition et l'accompagnement de l'enseignant variaient ensemble. Une école peut utiliser ces évaluations pour choisir des activités à tester, puis vérifier ce que les enfants savent faire seuls.
 
 Une carte systématique de la recherche en sciences à l'élémentaire arrive au même problème depuis un autre corpus. Sur 103 publications indexées dans Scopus de 2023 au début de 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita et Putra (2026)]] ont trouvé des résultats qui s'élargissent vers le territoire affectif et régulateur tandis que les résultats épistémiques restent minces. Peu d'études demandaient si les enfants pouvaient séparer l'observation de l'inférence ou juger les limites d'une affirmation produite par l'IA. Leur avertissement sur l'évaluation est propre à ce cycle : les tâches de performance de la fin du primaire produisent des explications partielles, des dessins et des gestes, et un correcteur qui marque comme fausse une réponse développementalement productive supprime la valeur formative. Les contributeurs des deux littératures se concentrent en Chine, aux États-Unis et à Hong Kong, et la revue au primaire ajoute un écart de genre, les garçons déclarant plus de confiance et de préparation (Dai et al., 2020, cité dans Yim et Su).
 

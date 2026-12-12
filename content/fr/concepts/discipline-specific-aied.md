@@ -1,15 +1,10 @@
 ---
 title: "L'IA en éducation dans les disciplines"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-12-08T16:40:12-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
-confidence: high
-translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -23,25 +18,34 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+confidence: high
 connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
 connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
+contributors: [editor]
+translation_of: concepts/discipline-specific-aied
+source_updated: "2026-12-11T21:48:23-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **L'IA en éducation dans les disciplines** — l'application de l'intelligence artificielle à l'enseignement et à l'apprentissage au sein de matières académiques spécifiques, où les pédagogies, méthodes, théories et préoccupations propres à chaque discipline façonnent la manière dont l'IA est conçue, utilisée et évaluée. Plutôt que de traiter l'[[ai-education|IA en éducation]] comme un phénomène générique unique, cette vue d'ensemble organise la couverture propre aux disciplines et fait apparaître les thèmes transversaux qui parcourent la recherche sur l'IA en éducation par domaine disciplinaire.
+> **L'IA en éducation dans les disciplines** — l'application de l'[[ai-technologies|intelligence artificielle]] à l'enseignement et à l'apprentissage au sein de matières académiques spécifiques, où les pédagogies, méthodes, théories et préoccupations propres à chaque discipline façonnent la manière dont l'IA est conçue, utilisée et évaluée. Plutôt que de traiter l'[[ai-education|IA en éducation]] comme un phénomène générique unique, cette vue d'ensemble organise la couverture propre aux disciplines et fait apparaître les thèmes transversaux qui parcourent la recherche sur l'IA en éducation par domaine disciplinaire.
 
 ## Questions à examiner
 
 - Un tuteur de mathématiques qui excelle dans la rétroaction juste/faux peut échouer en sciences humaines, où l'interprétation et la paternité de l'œuvre importent plus que l'exactitude. Comment votre propre discipline définit-elle ce qui compte comme une « bonne rétroaction » ?
 - Une recherche menée auprès de 560 étudiants a montré que l'appartenance disciplinaire prédit la fréquence et l'ouverture avec lesquelles les étudiants utilisent l'[[generative-ai|IA générative]]. Pourquoi une discipline pourrait-elle agir comme un « système d'activité » entier façonnant l'usage de l'IA — plutôt que l'IA étant un outil neutre partout ?
-- L'« acte cognitif » délesté sur l'IA est propre à la discipline : le calcul en mathématiques, le code en informatique, la composition en écriture. Si la sur-dépendance prend une forme différente dans chaque champ, comment la détecteriez-vous dans le vôtre ?
+- L'« acte cognitif » délesté sur l'IA est propre à la discipline : le calcul en mathématiques, le code en informatique, la [[composition|composition]] en écriture. Si la sur-dépendance prend une forme différente dans chaque champ, comment la détecteriez-vous dans le vôtre ?
 - Que signifie l'IA pour une discipline dont la pédagogie caractéristique est le [[virtual-labs|travail de laboratoire]] pratique, ou la fabrication de sens interprétative, plutôt que la [[problem-solving|résolution de problèmes]] ? Y a-t-il une matière où l'IA devrait jouer un faible rôle ?
 - Plusieurs disciplines — le droit, l'histoire, les arts — restent peu couvertes dans la recherche sur l'IA en éducation. L'usage de l'IA dans quelle discipline mérite le plus d'attention, et que devrait honorer une bonne IA dans ce domaine que les outils génériques n'honorent pas ?
 
 ## Introduction
 
-L'IA en éducation se manifeste différemment selon les disciplines parce que chaque champ a sa pédagogie caractéristique — les façons distinctes dont le savoir est construit, pratiqué et enseigné. Des tuteurs d'IA qui brillent en [[math-education|mathématiques]] peuvent échouer en [[humanities-education|sciences humaines]], où l'interprétation et la paternité de l'œuvre importent plus que les bonnes réponses. Les pages de discipline sont regroupées en quatre ensembles : [[humanities-education|les sciences humaines et les arts]], [[social-sciences-education|les sciences sociales]], [[stem-education|les STIM]] et [[professions-education|les professions]] — ce dernier couvrant les programmes dont le cursus est ordonné par la délivrance de licences, l'accréditation et la pratique supervisée. Un membre du fil n'est pas une matière enseignée du tout : les [[learning-sciences|sciences de l'apprentissage]] constituent le champ de recherche autour de l'IA en éducation, fournissant les mécanismes que les systèmes d'IA opérationnalisent et les étalons par lesquels ils sont jugés — elles adoptent la vue transversale, contre la prémisse selon laquelle c'est la matière qui change ce que le soutien devrait faire.
+L'IA en éducation se manifeste différemment selon les disciplines parce que chaque champ a sa pédagogie caractéristique — les façons distinctes dont le savoir est construit, pratiqué et enseigné. Des tuteurs d'IA qui brillent en [[math-education|mathématiques]] peuvent échouer en [[humanities-education|sciences humaines]], où l'interprétation et la paternité de l'œuvre importent plus que les bonnes réponses. Les pages de discipline sont regroupées en quatre ensembles : [[humanities-education|les sciences humaines et les arts]], [[social-sciences-education|les sciences sociales]], [[stem-education|les STIM]] et [[professions-education|les professions]]. Un groupe [[writing-education|écriture et communication]] se tient à côté d'eux, parce que la composition, l'écriture créative, l'écriture technique et l'expression orale s'enseignent dans presque tous les programmes plutôt qu'à l'intérieur d'un seul ensemble — le dernier desquels couvre les programmes dont le cursus est ordonné par la délivrance de licences, l'accréditation et la pratique supervisée. Un membre du fil n'est pas une matière enseignée du tout : les [[learning-sciences|sciences de l'apprentissage]] constituent le champ de recherche autour de l'IA en éducation, fournissant les mécanismes que les systèmes d'IA opérationnalisent et les étalons par lesquels ils sont jugés — elles adoptent la vue transversale, contre la prémisse selon laquelle c'est la matière qui change ce que le soutien devrait faire.
 
 ## Concepts propres aux disciplines
 
@@ -53,7 +57,7 @@ Plusieurs domaines disposent de pages de concepts dédiées :
 - **[[biology-education|enseignement de la biologie]]** — l'IA dans l'enseignement en laboratoire, la littératie en IA intégrée aux programmes de biologie, la pensée critique à l'ère de l'IA, et des outils spécialisés (identification d'espèces, bio-imagerie, modélisation prédictive).
 - **[[cs-education|l'enseignement de l'informatique]]** — l'IA pour la génération de code, le débogage et le soutien aux programmeurs débutants.
 - **[[information-technology|technologies de l'information]]** — l'aile appliquée de l'informatique, préparant les praticiens à sélectionner, sécuriser, administrer et gouverner les systèmes déployés que font tourner les organisations : son unité d'analyse est le système déployé et le jugement du praticien à son égard, là où l'[[science-education|enseignement de l'informatique]] prend le programme et l'algorithme pour objets.
-- **[[writing-education|l'écriture]]** — la composition assistée par l'IA, la notation automatisée des essais et la rétroaction en écriture.
+- **[[writing-education|l'écriture]]** — la composition assistée par l'IA, la notation automatisée des essais et la rétroaction en écriture. Le groupe écriture et communication se tient à côté des quatre ensembles de matières, et ses pages répartissent le travail par genre : [[composition|la composition]] pour les cours d'écriture de première année et d'écriture générale, l'[[creative-writing|écriture créative]] pour l'atelier et le travail de craft, l'[[technical-and-professional-writing|écriture technique et professionnelle]] pour les rapports de laboratoire, la documentation et les genres du monde professionnel, et l'[[speaking-and-presentation|expression orale et la présentation]] pour le travail oral et multimodal.
 - **[[language-learning|apprentissage des langues]]** — interlocuteurs d'IA, [[speech-and-voice-technologies|rétroaction sur la prononciation]] et pratique conversationnelle en langues secondes ou étrangères.
 - **[[english-education|enseignement de l'anglais]]** — l'anglais à des fins académiques (EAP) et l'enseignement de l'anglais (EFL/ESL/L2) : le registre académique anglais, l'écriture fondée sur les genres, et la rétroaction et l'évaluation propres à l'anglais — distinct de l'apprentissage général des langues et de l'écriture générale.
 - **[[stem-education|l'enseignement des STIM]]** — le parapluie transdisciplinaire des sciences, de la technologie, de l'ingénierie et des mathématiques.
@@ -119,7 +123,7 @@ Plusieurs disciplines restent peu étudiées et sont de bons candidats pour des 
 - **Le droit et la [[legal-education|formation juridique]]** — couverture minimale : [[llm-turing-test-italian-legal-exams-2026|les LLM et les examens juridiques italiens]].
 - **La psychologie et le conseil** — peu d'articles sur l'IA en éducation : [[hawkins-feedback-literacy-ai-essay-writing|la littératie de la rétroaction par l'IA]], [[critical-genai-use-predictors|l'usage critique de l'IA générative]], [[adaptive-virtual-patient-psychotherapy-training|la formation à la psychothérapie avec patients virtuels]].
 - **L'histoire** — seulement des articles isolés : [[paternalistic-filter-llm-history-education|les LLM et le raisonnement historique]].
-- **L'éducation physique** — une seule étude qualitative à ce jour : 16 enseignants universitaires décrivent un *effet répulsif de la disciplinarité incarnée*, soutenant que l'IA ne peut fournir ni correction corporelle ni savoir tacite, et rapportent que l'équipement d'IA des départements va aux équipes d'élite plutôt qu'aux classes ordinaires ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen et Rao, 2026]]).
+- **L'éducation physique** — une seule étude [[qualitative-research|qualitative]] à ce jour : 16 enseignants universitaires décrivent un *effet répulsif de la disciplinarité incarnée*, soutenant que l'IA ne peut fournir ni correction corporelle ni savoir tacite, et rapportent que l'équipement d'IA des départements va aux équipes d'élite plutôt qu'aux classes ordinaires ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen et Rao, 2026]]).
 - **Les arts (arts visuels, design, musique, spectacle)** — couverture émergente, maintenant triée par domicile : l'[[design-education|enseignement du design]] rassemble les travaux d'atelier en architecture, en design d'intérieur et en texte-vers-image ; l'[[music-education|enseignement de la musique]] prend la performance, la compétence auditive et l'économie de la musique enregistrée ; l'[[arts-and-media-education|enseignement des arts et des médias]] conserve les arts visuels, les médias numériques et la technologie scénique, là où les preuves sont les plus minces.
 
 Chacune gagnerait à bénéficier d'une attention de recherche soutenue à mesure que le champ se développe.

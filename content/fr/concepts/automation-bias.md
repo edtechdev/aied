@@ -1,18 +1,20 @@
 ---
 title: "Biais d'automatisation"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
 ethics: [trust-calibration, automation-bias]
 audience: [instructors, learners, administrators, software developers]
 confidence: high
-translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
+connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
+connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
+translation_of: concepts/automation-bias
+source_updated: "2026-12-11T13:05:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -26,8 +28,10 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
-connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -109,6 +113,8 @@ Une part importante de la littérature inscrit le biais d'automatisation dans un
 Un autre biais siège dans la production plutôt que dans l'utilisateur. À Esmeraldas, en Équateur, 90 acteurs éducatifs et communautaires ont décrit des outils d'image modifiant le teint, la texture des cheveux et les traits du visage de participants afro-équatoriens, l'un d'eux évoquant « une forme de racisme, même s'il est numérique » — un préjudice représentationnel qu'aucune métrique d'exactitude n'enregistre ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Une expérience en enseignement dentaire n'a manipulé que l'étiquette de la source sur des recommandations identiques et a observé des taux de déférence et de correction proches sous attribution à l'IA et au corps enseignant, avec des estimations trop imprécises pour établir une équivalence [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et coll. (2026)]].
+
+[[automation-bias-human-ai-review-2025|Romeo et Conti (2025)]] soutiennent que le construit a été traité comme une seule erreur alors qu'il en compte deux. Les erreurs de commission acceptent un mauvais conseil ; les erreurs d'omission consistent à ne pas agir quand le système reste silencieux. Sur 35 études, l'expertise réduisait les erreurs de commission tout en laissant les erreurs d'omission inchangées — dans une étude portant sur 27 radiologues, l'acceptation des fausses alarmes est passée de 79,7 % à 19,8 % — et les utilisateurs repéraient moins facilement les manquements de l'IA que les fausses alarmes, ce qui explique qu'une explication puisse corriger les premières et ne puisse pas atteindre les secondes.
 
 ## Là où les preuves sont minces, mitigées ou inversées
 

@@ -1,8 +1,11 @@
 ---
 title: "Utiliser l'IA aide-t-il réellement mes étudiants à apprendre ?"
 created: "2026-09-22T19:14:45-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-12T09:30:00-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 type: faq
+connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
 audience: [instructors]
 foundations: [ai-literacy, cognitive-offloading]
@@ -10,36 +13,30 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-source_updated: "2026-12-01T04:44:19-05:00"
-translation_of: faqs/does-ai-help-students-learn
-translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
+translation_of: faqs/does-ai-help-students-learn
+source_updated: "2026-12-11T18:35:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-10-29"
+    role: revision
+    date: "2026-10-28"
     agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash
-    role: translation
-    date: "2026-09-22"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-11-06"
     agent: hermes-agent
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-09"
-    agent: hermes-agent
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-01"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-12-01"
+    date: "2026-12-12"
     agent: hermes-agent
-
-connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 ---
 
-*Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
+*Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 Un étudiant vous dit que le tuteur IA est la raison pour laquelle il a enfin compris la matière, et vous n'avez aucun moyen de vérifier cette affirmation. Ou un pilote atterrit sur votre bureau avec une enquête de satisfaction et une capture d'écran de notes qui montent, et quelqu'un veut une décision sur la licence avant la fin du mois. Ou vous êtes devant une classe en vous demandant si l'outil que vous venez de leur dire d'ouvrir les aide à s'entraîner ou les aide à éviter de s'entraîner.
 

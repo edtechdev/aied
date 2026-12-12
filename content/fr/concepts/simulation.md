@@ -2,34 +2,22 @@
 connected_resources: [openmaic, primer]
 title: "Simulation"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
-translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
+connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027]
 contributors: [editor]
+translation_of: concepts/simulation
+source_updated: "2026-12-11T16:40:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-11-29"
+    date: "2026-12-12"
     agent: hermes-agent
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-10"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-01"
-    agent: hermes-agent
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
-    agent: hermes-agent
-connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
-connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -103,6 +91,8 @@ La majeure partie des travaux sur la conversation simulée demande avec quelle f
 Le cadre fonctionne comme un test plutôt que comme un catalogue. Trois questions décident de chaque fonction : ce qui passerait à l'agent, si l'enseignant pourrait corriger un échec, et qui pourrait être appelé à répondre des paroles de l'agent. Une fonction sans réponse à la troisième question n'est pas candidate. Appliqué à la préparation, le test rend six verdicts — le diagnostic et la logistique sont délégables, les objectifs énoncés partiellement délégables, et le contrat de fiction, la [[pedagogical-safety|sécurité psychologique]] et les conditions de l'évaluation sont refusés. Dans le débriefing, l'article expose trois postures qu'un agent pourrait tenir — expert, personnage et maïeutique — et rapporte le mode d'échec maïeutique : un agent conçu pour enseigner en ne répondant jamais a laissé les étudiants frustrés. C'est un cadre de conception, non une étude de résultats. Les auteurs déclarent qu'aucune donnée n'a été collectée pour la recherche, et le déploiement rapporté est un pilote lu à travers les observations de l'enseignant lui-même.
 
 Que les patients simulés atteignent les résultats affectifs pour lesquels ils sont conçus est une question distincte. [[ismail-affective-domain-ai-healthcare-review-2026|Une revue du domaine affectif dans la formation aux métiers de la santé soutenue par l'IA]] constate une littérature restreinte et des résultats qui sont surtout une confiance [[self-report-measures|auto-déclarée]], peu d'études mesurant la communication observée.
+
+Une revue narrative de la formation pharmaceutique par simulation positionne l'IA générative comme une couche d'amplification au-dessus de la simulation existante plutôt que comme une nouvelle modalité ([[john-currie-pharmacy-simulation-ai-2027|John et Currie]]). Les outils prédictifs, génératifs et agentiques portent des risques différents à l'intérieur de cette couche. Les preuves de la revue sont les plus minces là où son architecture est la plus élaborée : le transfert de la performance simulée à la performance en milieu de travail est la prémisse de la conception plutôt qu'un résultat démontré.
 
 ## Idées fausses courantes
 

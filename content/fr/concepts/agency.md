@@ -1,18 +1,18 @@
 ---
 title: "L'agence de l'apprenant"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-10T17:46:25-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
 ethics: [ethics]
 connected_faqs: [group-work-ai]
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
-translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
+connected_concepts: [learners, pedagogical-partnerships, learner-identity, self-directed-learning, self-regulated-learning, motivation, self-efficacy, student-experience, metacognition, ethics, cognitive-offloading, educational-robotics, behaviorism, framing-ai-use-for-students, human-ai-collaboration, agentic-ai, chemistry-education, social-emotional-learning, cognitive-surrender]
+connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-agency-collaborative-learning-2026, yan-agentivism-learning-theory-ai-2026, dang-human-ai-collaboration-competency-2026, learner-agency-ai-simulation-2026, guarded-adoption-genai-higher-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-mediated-research-agency-formation-2026, layer-sensitive-cognitive-offloading-writing-2026, school-ai-education-readiness-gaps-agency-2026, reclaiming-epistemic-agency-co-agency-2026, du-yuan-epistemic-dependence-2026, ai-pedagogical-accompaniment-amico, t2i-competence-paradox-2026, jin-emergent-learner-agency-implicit-hai-2026, de-barba-srl-genai-2026, mishra-control-vs-agency-history-2025, daoism-ai-education-philosophy-2026, human-autonomy-agency-hri-review-2025, roboblockly-conversational-block-robotics-ct-2026, teachy-mini-generative-social-robot-higher-ed-2026, knowledge-based-design-generative-social-robots-2026, young-people-learning-generative-ai-rapid-review-2026, shaw-nave-cognitive-surrender-2026, preservice-teacher-agency-genai-design-learning-2026, emancipatory-ai-learner-flourishing-2026, chen-zou-genai-group-assessment-agency-2026, ai-integrated-teaching-identity-tensions, ai-refusal-higher-education-diagnostic-non-use-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, genai-higher-ed-agency-responsibility-discourse-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, fagerlund-competency-agency-purposes-ai-education-2026, canonigo-teacher-mediation-generative-ai-mathematics-2026, charles-teacher-readiness-by-design-ai-rich-2026, yang-balancing-teacher-student-agency-2026, porath-interpretive-authority-2026, gyekye-selves-apprenticeship-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, jelson-students-chatgpt-essay-writing-2026, shakiba-human-agency-depth-taxonomy-2026, wang-consequential-human-agency-higher-education-2026, dibane-human-centred-ai-pedagogy-primary-math-2026, zu-teacher-autonomy-human-ai-efl-2026, porat-learner-genai-partnership-2027]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -26,10 +26,14 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
-connected_concepts: [learners, pedagogical-partnerships, learner-identity, self-directed-learning, self-regulated-learning, motivation, self-efficacy, student-experience, metacognition, ethics, cognitive-offloading, educational-robotics, behaviorism, framing-ai-use-for-students, human-ai-collaboration, agentic-ai, chemistry-education, social-emotional-learning, cognitive-surrender]
-connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-agency-collaborative-learning-2026, yan-agentivism-learning-theory-ai-2026, dang-human-ai-collaboration-competency-2026, learner-agency-ai-simulation-2026, guarded-adoption-genai-higher-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-mediated-research-agency-formation-2026, layer-sensitive-cognitive-offloading-writing-2026, school-ai-education-readiness-gaps-agency-2026, reclaiming-epistemic-agency-co-agency-2026, du-yuan-epistemic-dependence-2026, ai-pedagogical-accompaniment-amico, t2i-competence-paradox-2026, jin-emergent-learner-agency-implicit-hai-2026, de-barba-srl-genai-2026, mishra-control-vs-agency-history-2025, daoism-ai-education-philosophy-2026, human-autonomy-agency-hri-review-2025, roboblockly-conversational-block-robotics-ct-2026, teachy-mini-generative-social-robot-higher-ed-2026, knowledge-based-design-generative-social-robots-2026, young-people-learning-generative-ai-rapid-review-2026, shaw-nave-cognitive-surrender-2026, preservice-teacher-agency-genai-design-learning-2026, emancipatory-ai-learner-flourishing-2026, chen-zou-genai-group-assessment-agency-2026, ai-integrated-teaching-identity-tensions, ai-refusal-higher-education-diagnostic-non-use-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, genai-higher-ed-agency-responsibility-discourse-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, fagerlund-competency-agency-purposes-ai-education-2026, canonigo-teacher-mediation-generative-ai-mathematics-2026, charles-teacher-readiness-by-design-ai-rich-2026, yang-balancing-teacher-student-agency-2026, porath-interpretive-authority-2026, gyekye-selves-apprenticeship-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, jelson-students-chatgpt-essay-writing-2026, shakiba-human-agency-depth-taxonomy-2026, wang-consequential-human-agency-higher-education-2026, dibane-human-centred-ai-pedagogy-primary-math-2026, zu-teacher-autonomy-human-ai-efl-2026, porat-learner-genai-partnership-2027]
-connected_podcasts: [learnification-trap]
-connected_videos: [critiques-of-ai-in-education]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+contributors: [editor]
+translation_of: concepts/agency
+source_updated: "2026-12-11T16:40:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -154,6 +158,8 @@ Un cadrage étroitement lié est celui de l'**agence épistémique relationnelle
 ## Preuves récentes
 
 Une étude qualitative de 2026 auprès de 30 enseignants chinois d'anglais langue étrangère ajoute un compte rendu au niveau de l'épisode : l'agence était conservée lorsque les enseignants gardaient l'autorité évaluative et décisionnelle tout en déléguant le travail génératif, et érodée lorsqu'ils acceptaient des productions dont ils ne pouvaient justifier la logique. La fréquence d'usage ne prédisait pas le schéma ; les utilisateurs quotidiens décrivaient les deux trajectoires. L'étude distingue les décisions assistées par l'IA (l'enseignant peut expliquer le choix) des décisions menées par l'IA (la justification suit la production du modèle), ce qui affine la conception de l'agence comme autorité plutôt que comme indépendance. Voir [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Un codage selon un modèle de partenariat des récits de 19 étudiants du supérieur sur leur travail avec l'IA générative a trouvé l'interaction menée par l'apprenant dominante : 397 des 602 énoncés décrivaient l'étudiant fixant la tâche et consultant le modèle, contre 148 où le modèle menait et 57 épisodes collaboratifs ([[porat-learner-genai-partnership-2027|Porat et coll.]]). Le schéma observé suivait davantage les exigences du devoir que l'étudiant, de sorte que la direction du travail se déplaçait avec la tâche plutôt qu'avec la personne.
 
 ## Idées fausses courantes
 

@@ -1,19 +1,21 @@
 ---
 title: "Comment rédiger et mettre en œuvre une politique institutionnelle sur l'IA ?"
 created: "2026-09-22T19:12:18-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-12T09:30:00-05:00"
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
+connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
-connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 ethics: [equity-in-ai-education, ethics, privacy]
 research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-source_updated: "2026-11-29T08:20:00-05:00"
-translation_of: faqs/institutional-ai-policy
-translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
+translation_of: faqs/institutional-ai-policy
+source_updated: "2026-12-11T18:35:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -35,9 +37,13 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
-*Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
+*Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 Le projet circule depuis le printemps, et chaque phrase opératoire dit « peut ». Ou bien un fournisseur veut faire signer une licence de site avant la fin du trimestre, et personne sur l'appel ne sait dire ce que l'établissement a accepté au sujet des données des étudiants. Ou bien un signalement de détecteur est devenu un recours, et la politique censée le régler ne dit rien, en fin de compte, sur les preuves sur lesquelles une accusation peut reposer.
 

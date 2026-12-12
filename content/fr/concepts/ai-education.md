@@ -1,7 +1,7 @@
 ---
 title: "L'IA en éducation"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,39 +13,26 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 
 confidence: high
 institutions: [educational-policy-ai]
-translation_of: concepts/ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
-contributors: [editor]
-ai_assist:
-  - model: meituan/longcat-2.5:free
-    role: translation
-    date: "2026-11-23"
-    agent: hermes-agent
-  - model: stepfun/step-5-preview:free
-    role: translation
-    date: "2026-10-10"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-10-27"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-01"
-    agent: hermes-agent
-  - model: deepseek/deepseek-v4.1-flash-1017
-    role: translation
-    date: "2026-11-17"
-    agent: hermes-agent
 connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, pedagogical-patterns, ai-literacy, automation-bias, human-ai-collaboration, pedagogy, case-based-learning, metaphors-and-analogies, learning-theories, ai-technologies, discipline-specific-aied, assessment, feedback, stakeholders, learners, ai-ed-evaluation, research-methods-aied, ai-assisted-educational-research, governance, educational-policy-ai, equity-in-ai-education, learning-sciences, ethics, misconceptions, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, history-of-aied, philosophy-of-ai-in-education, theories-and-frameworks, theory-development-aied, sensor-and-gaze-analytics, ai-avatars-and-synthetic-instructors, civic-and-political-education]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-control-vs-agency-history-2025, genai-higher-education-systematic-review-2026, stanford-evidence-base-ai-k12-2026, genai-educational-outcomes-meta-analysis, perez-montesdeoca-genai-secondary-systematic-review-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026]
 connected_notebooks:
+  - title: "AI in Education"
+    url: https://notebooklm.link.google/YWqTAVViBwzo
+
+contributors: [editor]
+translation_of: concepts/ai-education
+source_updated: "2026-12-11T21:48:23-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
-> **L'IA en éducation (AIED)** — le vaste champ interdisciplinaire qui applique l'intelligence artificielle à l'enseignement et à l'apprentissage, et qui étudie sa conception, ses usages, son évaluation et ses conséquences. En tant que concept parapluie du champ, l'IA en éducation englobe **l'IA pour l'éducation** (utiliser l'IA pour améliorer l'enseignement et l'évaluation) et **l'éducation à l'IA** (développer la littératie en IA et une compréhension critique). Elle se situe à l'intersection des technologies éducatives, des [[learning-sciences|sciences de l'apprentissage]] — le champ de recherche empirique qui demande si l'apprenant a changé plutôt que seulement si un outil a fonctionné — de l'informatique, de l'[[educational-policy-ai|politique éducative]], de l'[[ethics|éthique]] et de l'[[equity-in-ai-education|équité]]. C'est une introduction au domaine et une carte de tous les concepts qu'il recouvre.
+> **L'IA en éducation (AIED)** — le vaste champ interdisciplinaire qui applique l'intelligence artificielle à l'enseignement et à l'apprentissage, et qui étudie sa conception, ses usages, son évaluation et ses conséquences. En tant que concept parapluie du champ, l'IA en éducation englobe **l'IA pour l'éducation** (utiliser l'IA pour améliorer l'enseignement et l'évaluation) et **l'éducation à l'IA** ([[ai-literacy-development|développer la littératie en IA]] et une compréhension critique). Elle se situe à l'intersection des technologies éducatives, des [[learning-sciences|sciences de l'apprentissage]] — le champ de recherche empirique qui demande si l'apprenant a changé plutôt que seulement si un outil a fonctionné — de l'informatique, de l'[[educational-policy-ai|politique éducative]], de l'[[ethics|éthique]] et de l'[[equity-in-ai-education|équité]]. C'est une introduction au domaine et une carte de tous les concepts qu'il recouvre.
 
 ## Questions à examiner
 
@@ -71,7 +58,7 @@ La couverture conceptuelle du champ s'appuie sur plusieurs **pages parapluies** 
 - **[[pedagogy|Pédagogies et stratégies d'enseignement]]** — le parapluie de la manière dont l'enseignement se déroule, soit les méthodes et stratégies d'enseignement dans lesquelles l'IA opère ([[active-learning|actives]], [[collaborative-learning|collaboratives]], [[project-based-learning|par projets]], [[problem-based-learning|par problèmes]], [[experiential-learning|expérientielles]], [[game-based-learning|par le jeu]], [[worked-examples|exemples résolus]], [[socratic-method|socratique]], [[scaffolding|étayage]], et d'autres), y compris le contexte distinct de l'[[online-teaching-and-learning|enseignement et de l'apprentissage en ligne]].
 - **[[learning-theories|Théories de l'apprentissage]]** — le parapluie de la manière dont l'apprentissage se produit, soit les cadres théoriques ([[behaviorism|behaviorisme]], [[cognitive-psychology|cognitivisme]], [[constructivist|constructivisme]], [[sociocultural-learning|socioculturel]], cognitif, [[motivation|motivationnel]]) qui façonnent la conception et l'évaluation de l'IA.
 - **[[ai-technologies|Technologies de l'IA]]** — le parapluie de la couche technique, soit les systèmes d'IA ([[llm|grands modèles de langue]], [[generative-ai|IA générative]], [[multimodal|IA multimodale]], [[educational-robotics|robotique]]) et les techniques ([[rag|génération augmentée par la recherche documentaire]], [[prompt-engineering|ingénierie des invites]], [[reinforcement-learning|apprentissage par renforcement]], [[llm-training-and-fine-tuning|entraînement de modèles]], [[agentic-ai|orchestration agentique]]) qui font fonctionner l'AIED. La famille de la modélisation de l'apprenant — [[knowledge-tracing|traçage des connaissances]], [[cognitive-diagnosis|diagnostic cognitif]], [[simulating-students|simulation d'étudiants]], et les systèmes qui les exploitent ([[intelligent-tutoring|tutorat intelligent]], [[adaptive-learning|apprentissage adaptatif]], [[personalized-learning|apprentissage personnalisé]]) — est regroupée sous le parapluie [[student-modeling|Modélisation de l'apprenant et enseignement adaptatif]], au sein de ce fil technique.
-- **[[discipline-specific-aied|L'IA dans les disciplines]]** — le parapluie de la manière dont l'IA s'applique à travers les domaines, regroupés en quatre grappes. Les [[humanities-education|lettres et arts]] couvrent l'histoire, la philosophie, la littérature et les langues, avec les [[arts-and-media-education|arts et médias]] et la [[music-education|musique]] à leurs côtés. Les [[social-sciences-education|sciences sociales]] couvrent l'éducation civique, la gestion et l'économie, et les études environnementales. Les [[stem-education|STIM]] couvrent les mathématiques, la physique, la chimie, la biologie, l'informatique et l'ingénierie. Les [[professions-education|professions]] couvrent les programmes accrédités — [[medical-education|médecine et professions de santé]], [[nursing-education|soins infirmiers]], [[legal-education|enseignement du droit]], [[teacher-education|formation des enseignants]], [[design-education|enseignement du design]] et [[libraries|bibliothéconomie]] — où l'évaluation doit démontrer que le jugement certifié était celui du candidat. Ces grappes s'appliquent autant aux niveaux de scolarité qu'aux matières.
+- **[[discipline-specific-aied|L'IA dans les disciplines]]** — le parapluie de la manière dont l'IA s'applique à travers les domaines, regroupés en quatre grappes. Les [[humanities-education|lettres et arts]] couvrent l'histoire, la philosophie, la littérature et les langues, avec les [[arts-and-media-education|arts et médias]] et la [[music-education|musique]] à leurs côtés. Les [[social-sciences-education|sciences sociales]] couvrent l'éducation civique, la gestion et l'économie, et les études environnementales. Les [[stem-education|STIM]] couvrent les mathématiques, la physique, la chimie, la biologie, l'informatique et l'ingénierie. Les [[professions-education|professions]] couvrent les programmes accrédités — [[medical-education|médecine et professions de santé]], [[nursing-education|soins infirmiers]], [[legal-education|enseignement du droit]], [[teacher-education|formation des enseignants]], [[design-education|enseignement du design]] et [[libraries|bibliothéconomie]] — où l'évaluation doit démontrer que le jugement certifié était celui du candidat. Ces grappes s'appliquent autant aux niveaux de scolarité qu'aux matières. Un groupe [[writing-education|écriture et communication]] se situe à leurs côtés — [[composition|la composition]], l'[[creative-writing|écriture créative]], la [[technical-and-professional-writing|rédaction technique et professionnelle]] et l'[[speaking-and-presentation|prise de parole et présentation]] — parce que ces genres sont évalués dans chaque programme plutôt qu'à l'intérieur d'une seule grappe.
 - **[[assessment|Évaluation]]** (avec ses fils [[formative-assessment|formatif]], [[summative-assessment|sommative]], [[authentic-assessment|authentique]], [[oral-assessment|oral]] et [[automated-assessment|automatisé]]) — le parapluie de la manière dont l'IA évalue à la fois les apprenants et reconfigure la validité et l'intégrité de l'évaluation.
 - **[[feedback|Rétroaction]]** — le parapluie de la manière dont la rétroaction est produite, transmise et utilisée, soit la boucle de rétroaction, la [[ai-feedback-quality|qualité de la rétroaction]], la [[feedback-literacy|littératie de la rétroaction]] et ses contextes d'évaluation ([[formative-assessment|formatif]], [[peer-assessment|par les pairs]], [[automated-assessment|automatisé]]).
 - **[[stakeholders|Les acteurs de l'éducation à l'IA]]** — le parapluie de savoir qui sont les acteurs : les apprenants, les [[teacher-role|enseignants]], les [[learning-design|concepteurs pédagogiques]], les [[administrator|administrateurs]] et les [[educational-policy-ai|décideurs publics]].
@@ -122,7 +109,7 @@ La grappe dans laquelle une matière tombe décide aussi quelle page détient se
 
 ## Niveaux et contextes
 
-Le même outil d'IA rencontre des contextes très différents, et le niveau d'enseignement est tenu séparé de la pédagogie afin que les résultats ne se transfèrent pas silencieusement de l'un à l'autre : les écoles de l'[[k-12|enseignement primaire et secondaire]], qui se divisent désormais en [[early-childhood-elementary-ai-education|éducation de la petite enfance]], [[primary-education|enseignement primaire]] et [[secondary-education|enseignement secondaire]] ; l'[[higher-ed|enseignement supérieur]], qui se divise en [[undergraduate-education|premier cycle]] et [[graduate-education|troisième cycle]] ; et les contextes hors de ces filières, l'[[adult-learning|apprentissage des adultes]], l'[[vocational-education|enseignement et la formation professionnels]], l'[[special-education|éducation spécialisée]] et la [[teacher-education|formation des enseignants]]. [[education-levels|Les niveaux d'éducation]] les comparent.
+Le même outil d'IA rencontre des contextes très différents. Le niveau d'enseignement reste séparé de la pédagogie afin que les résultats ne se transfèrent pas silencieusement : les écoles de l'[[k-12|enseignement primaire et secondaire]], qui se divisent désormais en [[early-childhood-elementary-ai-education|éducation de la petite enfance]], [[primary-education|enseignement primaire]] et [[secondary-education|enseignement secondaire]] ; l'[[higher-ed|enseignement supérieur]], qui se divise en [[undergraduate-education|premier cycle]] et [[graduate-education|troisième cycle]] ; et les contextes hors de ces filières, l'[[adult-learning|apprentissage des adultes]], l'[[vocational-education|enseignement et la formation professionnels]], l'[[special-education|éducation spécialisée]] et la [[teacher-education|formation des enseignants]]. [[education-levels|Les niveaux d'éducation]] les comparent.
 
 L'[[rural-education|éducation rurale]] est un contexte qui traverse ces niveaux, avec ses propres contraintes d'accès, de personnel et de communauté. Les concepts limitrophes du domaine qui traversent les niveaux incluent la [[universal-design-for-learning|conception universelle de l'apprentissage]], la [[neurodiversity|neurodiversité]], l'[[multilingual-learning|apprentissage multilingue]] et l'[[social-emotional-learning|apprentissage socioémotionnel]].
 

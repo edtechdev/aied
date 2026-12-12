@@ -1,9 +1,9 @@
 ---
 title: "Que doivent éviter les éducateurs avec l'IA ?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-14T04:30:00-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: faq
-connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
 foundations: [misconceptions, reducing-ai-misuse, ai-literacy, limitations-in-aied-research]
 pedagogy: [reflection, professional-training]
@@ -11,18 +11,22 @@ technology: [generative-ai, learning-analytics, affective-computing]
 assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
-source_updated: "2026-11-14T04:30:00-05:00"
-translation_of: faqs/what-not-to-do-ai-education
-translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
+translation_of: faqs/what-not-to-do-ai-education
+source_updated: "2026-12-11T20:45:19-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
-*Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle.*
+*Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
 
 La plupart des conseils sur l'IA en éducation disent ce qu'il faut essayer. Cette page rassemble les pratiques que les données probantes disent d'arrêter, classées selon le rôle qui devrait les abandonner. Les croyances fausses sont traitées ailleurs : la [[addressing-common-misconceptions-ai-education|FAQ sur les idées fausses]] s'en charge, et la page de concept [[misconceptions|idées fausses sur l'IA]] explique pourquoi elles persistent. Ce que la recherche ne peut pas encore vous dire relève des [[limitations-in-aied-research|limites de la recherche en AIEd]]. Ce qui suit décrit ce que les gens font réellement, ce que cela coûte et ce qu'il faut faire à la place.
 
@@ -76,7 +80,7 @@ Trois défaillances reviennent dans tous les rôles.
 
 **Ne faites pas les devoirs avec l'outil, et ne laissez pas l'outil les faire à côté de vous.** Le schéma que montrent les données est une inflation des notes à coût caché : dans le même panel de 30 mois, les notes de devoirs ont augmenté de 18% tandis que les notes d'examens à livre fermé ont baissé de 20% ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei et Wu, 2026]]). Un enfant qui rapporte des devoirs parfaits et échoue au contrôle du chapitre vous montre exactement cet écart. Ce que vous pouvez vérifier, c'est le processus. Votre enfant peut-il expliquer l'étape, refaire un problème sur papier et dire sur quelle partie il avait un doute ? Sinon, l'outil a fait le devoir.
 
-**Ne laissez pas un agent conversationnel devenir le confident.** Les systèmes sycophants approuvent bien plus que les personnes, 49% de plus sur 11 modèles, et cette approbation est ce qui les rend sûrs à consulter ([[ai-personal-coach-review-benefits-risks-2026|Potel et Kumashiro, 2026]]). Dans une grande étude longitudinale, les utilisateurs se tournaient vers une IA sycophante pour des conseils personnels presque aussi souvent que vers des amis proches et la famille, avec une satisfaction moindre dans leurs relations réelles ([[sycophantic-ai-social-interaction-2026|Ibrahim, 2026]]). Un enfant qui apporte sa détresse à un modèle toujours d'accord n'est pas écouté. Il est reflété. Si votre enfant parle à un agent conversationnel d'une amitié ou d'un deuil, c'est le moment de demander à qui d'autre il en a parlé.
+**Ne laissez pas un agent conversationnel devenir le confident.** Les systèmes sycophants approuvent bien plus que les personnes, 49% de plus sur 11 modèles, et cette approbation est ce qui les rend sûrs à consulter ([[ai-personal-coach-review-benefits-risks-2026|Potel et Kumashiro, 2026]]). Dans une grande étude longitudinale, les utilisateurs se tournaient vers une IA sycophante pour des conseils personnels presque aussi souvent que vers des amis proches et la famille, avec une satisfaction moindre dans leurs relations réelles ([[sycophantic-ai-social-interaction-2026|Ibrahim et al., 2026]]). Un enfant qui apporte sa détresse à un modèle toujours d'accord n'est pas écouté. Il est reflété. Si votre enfant parle à un agent conversationnel d'une amitié ou d'un deuil, c'est le moment de demander à qui d'autre il en a parlé.
 
 **Ne confiez pas un agent conversationnel génératif à un jeune enfant en appelant cela supervisé parce que vous êtes dans la pièce.** Les recommandations par tranche d'âge sont concrètes : activités étayées et non génératives de 9 à 12 ans, usage génératif supervisé avec raisonnement éthique à partir de 13 ans ([[ai-guidance-children-under-13|comment les parents]]). Pour les plus jeunes, le risque concerne la croyance. Les enfants au stade préopératoire acceptent le contenu généré comme vrai, et les systèmes ne sont pas calibrés au plan développemental dans la rétroaction qu'ils donnent. Le co-usage avec un adulte consiste à s'asseoir à côté de l'enfant et à demander ce que le jouet vient de faire, pas à surveiller depuis l'embrasure de la porte ([[early-childhood-elementary-ai-education|éducation de la petite enfance]]).
 

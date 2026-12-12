@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: "IA agentique"
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
 connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
@@ -84,6 +88,8 @@ Là où la [[agentic-ai-education-scoping-review|revue de cadrage portant sur 47
 **Une échelle de responsabilité est plus utile qu'une liste de capacités.** Un article de science de la conception expose cinq niveaux d'agentivité de l'IA dans l'enseignement supérieur à distance, depuis un outil que l'étudiant consulte jusqu'à un système qui agit sur plusieurs étapes, et plafonne chacune de neuf tâches d'enseignement selon les enjeux, la vérifiabilité du travail et la possibilité d'annuler une erreur ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). La notation, la surveillance, l'admission et la progression restent humaines à tous les niveaux, la délégation est conditionnée à un point de contrôle sans assistance, et aucune tâche n'occupe le niveau le plus élevé. Le schéma répond à la question de savoir où un agent peut agir, et non ce qu'un agent peut faire.
 
 **Un même comportement agentique n'est pas perçu de la même manière selon le rôle ou la culture.** Un cadre conceptuel soutient que l'interactivité, l'autonomie bornée et l'adaptabilité sont lues différemment par les enseignants et les apprenants : les enseignants pèsent l'initiative à l'aune de l'autorité professionnelle et de la centralité relationnelle, tandis que les apprenants la pèsent à l'aune de l'autonomie et de la dépendance ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj et Gupta, 2026]]). Il avance que la distance au pouvoir et les normes d'autorité épistémique élargissent cet écart, et formule huit propositions sans les tester. Pour le déploiement, un comportement qui se lit comme un partenariat pour un apprenant peut se lire comme un remplacement pour un enseignant, et une validation politique ne tranche ni l'une ni l'autre perception.
+
+Une revue PRISMA de 22 études constate que les agents d'IA dans les environnements d'apprentissage immersifs occupent quatre rôles — étayage, orchestration, évaluation et compagnonnage — généralement plus d'un à la fois [[ding-song-ai-agents-immersive-learning-review-2026|Ding et Song]]. Les défis rapportés se concentrent sur l'alignement entre le rôle de l'agent et la tâche d'apprentissage, ainsi que sur la latence, la charge physique et l'intégration aux plateformes. La revue cartographie un espace de conception plutôt qu'elle n'estime des effets.
 
 ## Conception et évaluation des systèmes agentiques
 

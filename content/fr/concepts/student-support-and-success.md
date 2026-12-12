@@ -1,7 +1,7 @@
 ---
 title: "Soutien aux étudiants et réussite"
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-12-08T16:40:12-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,7 +15,7 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -34,6 +34,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
@@ -117,6 +121,12 @@ Le soutien aux étudiants se rattache à la [[student-experience|expérience ét
 
 Les [[learning-gains|gains d'apprentissage]] sont le nœud de mesure adjacent : ses résultats sont administratifs plutôt que pédagogiques, et les deux n'évoluent pas ensemble.
 
+## Chatbots et sites web pour l'information institutionnelle
+
+Les services aux étudiants traitent de plus en plus les questions par un assistant conversationnel, et une expérience randomisée de 2026 en a testé directement l'arbitrage : 299 adultes de 18 à 25 ans ont recherché cinq informations sur un programme via le site web de l'université ou via un assistant GPT-4o ancré dans les PDF des programmes. Le chatbot a été plus rapide (312 s contre 505 s) et plus exact (95,6 % contre 78,5 %, OR = 7,84), et a été jugé meilleur sur chaque mesure perceptuelle sauf l'intention comportementale, qui n'a pas différé ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
+
+L'exception est celle qui importe sur le plan opérationnel : sur la question demandant qui contacter au sujet d'une dérogation de cours, le site web l'a emporté, 96,5 % contre 85,2 %. L'information rattachée à une personne ou à un service nommés est le domaine où un site navigable bat encore une réponse générée ; l'assistant est donc mieux déployé comme une couche au-dessus du site que comme son remplacement.
+
 ## Idées fausses courantes
 
 **« Prédire quels étudiants auront des difficultés est l'intervention. »** La prédiction est l'intrant du soutien et n'est pas le soutien. Les données probantes les séparent délibérément. Un tableau de bord d'alerte précoce qui aboutit à un score a ajouté de la mesure sans ajouter de l'aide.
@@ -126,9 +136,3 @@ Les [[learning-gains|gains d'apprentissage]] sont le nœud de mesure adjacent : 
 **« L'échelle des résultats se confond : l'engagement, c'est la rétention. »** Chaque barreau mesure autre chose — s'inscrire, répondre, persister, terminer — et un programme peut faire bouger les barreaux inférieurs en laissant les supérieurs plats. Rapporter la part de répondants comme une réussite commet précisément cette substitution.
 
 **« Une préoccupation d'équité est une raison de cesser d'utiliser les données. »** C'est une raison d'agir prudemment sur les scores. Agir sur un prédicteur peut répartir du soutien et peut répartir de la suspicion, et le risque se concentre sur les étudiants que le modèle classe le moins favorablement — ce qui fait du remède une gouvernance de l'usage, non un abandon de la mesure.
-
-## Chatbots et sites web pour l'information institutionnelle
-
-Les services aux étudiants traitent de plus en plus les questions par un assistant conversationnel, et une expérience randomisée de 2026 en a testé directement l'arbitrage : 299 adultes de 18 à 25 ans ont recherché cinq informations sur un programme via le site web de l'université ou via un assistant GPT-4o ancré dans les PDF des programmes. Le chatbot a été plus rapide (312 s contre 505 s) et plus exact (95,6 % contre 78,5 %, OR = 7,84), et a été jugé meilleur sur chaque mesure perceptuelle sauf l'intention comportementale, qui n'a pas différé ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]]).
-
-L'exception est celle qui importe sur le plan opérationnel : sur la question demandant qui contacter au sujet d'une dérogation de cours, le site web l'a emporté, 96,5 % contre 85,2 %. L'information rattachée à une personne ou à un service nommés est le domaine où un site navigable bat encore une réponse générée ; l'assistant est donc mieux déployé comme une couche au-dessus du site que comme son remplacement.

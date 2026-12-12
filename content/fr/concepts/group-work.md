@@ -1,7 +1,7 @@
 ---
 title: "Travail en groupe"
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-12-08T16:40:12-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -31,6 +31,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
@@ -56,7 +60,7 @@ Le travail en groupe occupe une place distinctive dans l'[[higher-ed|enseignemen
 
 ## Pourquoi le travail en groupe est difficile par conception
 
-- **Le passager clandestin et la paresse sociale.** Certains membres réduisent leur contribution et la charge de travail est redistribuée vers les pairs les plus engagés. L'ampleur de la tâche, la taille du groupe et la [[writing-education|composition]] en accroissent la probabilité ; les mécanismes de responsabilité et l'efficacité collective la réduisent.
+- **Le passager clandestin et la paresse sociale.** Certains membres réduisent leur contribution et la charge de travail est redistribuée vers les pairs les plus engagés. L'ampleur de la tâche, la taille du groupe et la composition en accroissent la probabilité ; les mécanismes de responsabilité et l'efficacité collective la réduisent.
 - **La responsabilité est relationnelle autant que structurelle.** À Hong Kong, où l'une des études sur l'évaluation en groupe a été menée, des [[undergraduate-education|étudiants de premier cycle]] ont souvent choisi de *ne pas* signaler le passager clandestin afin de préserver les relations interpersonnelles, accomplissant eux-mêmes le travail au lieu d'affronter le problème. L'[[agency|autonomie]] des étudiants peut donc prendre la forme de la poursuite de la note tout en évitant le conflit.
 - **La collaboration doit être conçue, non présupposée.** Lorsqu'une tâche peut être partitionnée en sous-tâches indépendantes, les étudiants empruntent cette voie et le groupe devient un format de soumission plutôt qu'une entreprise intellectuelle conjointe. [[chen-zou-genai-group-assessment-agency-2026|Chen et Zou (2026)]] ont trouvé trois de leurs quinze groupes faisant exactement cela — divisant le travail, travaillant sur des « plateformes individuelles » et ne mutualisant jamais leurs capacités individuelles d'IA générative, même lorsque la cohérence était un critère d'évaluation explicite.
 - **Le processus plutôt que le produit.** Le travail en groupe est le plus solide lorsque le processus est évalué aux côtés de la production, ce qui requiert une [[peer-assessment|évaluation par les pairs]] ou d'autres étapes intermédiaires visibles, plutôt qu'un seul artefact final.

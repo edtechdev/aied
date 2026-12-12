@@ -2,6 +2,7 @@
 connected_resources: [vibes-diy, vibe-coding-center, agentic-builds, vibe-coded-classroom-examples]
 title: "Le vibe coding"
 created: "2026-09-08T01:30:00-04:00"
+updated: "2026-12-12T09:30:00-05:00"
 type: concept
 foundations: [agentic-ai, ai-literacy, computational-thinking, human-ai-collaboration, teacher-role]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,9 +12,8 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:06:16-05:00"
-translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+translation_of: concepts/vibe-coding
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ La promesse de développement par l'utilisateur final du vibe coding porte sur q
 ## Apprentissage, agentivité et risque de dépendance excessive
 
 Le vibe coding rouvre des questions centrales sur ce qui est appris lorsque l'IA automatise l'implémentation. Parce que l'utilisateur ne lit pas le code, il doit se fier au comportement du modèle — ce qui fait du vibe coding un cas à fort enjeu de la tension entre l'[[agency|agentivité]] et la [[cognitive-offloading|dépendance excessive]] qui traverse la programmation assistée par l'IA. Les programmes d'études réagissent en se déplaçant de l'enseignement de l'implémentation vers l'enseignement de la manière de diriger, vérifier et auditer les artefacts générés par l'IA (voir la [[reshaping-cs-education-genai|refonte de l'informatique de premier cycle]] et l'[[agentic-ai|ingénierie logicielle agentique]]). Le vibe coding change aussi la position épistémique de l'apprenant : le succès dépend moins de l'écriture du code que de l'expression précise de l'intention et de l'évaluation du comportement au regard des objectifs, des compétences plus proches de la [[computational-thinking|pensée computationnelle]] et de l'écriture structurée que de la maîtrise traditionnelle de la syntaxe.
+
+Qu'est-ce qui devrait compter comme travail d'étudiant lorsque l'objectif d'apprentissage est la [[physics-education|physique]] ? Dans une prépublication conceptuelle, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] propose que des élèves du secondaire supérieur spécifient les relations d'un modèle, délèguent la génération du code et testent le résultat au regard des connaissances du domaine. Un enseignant pourrait évaluer une prédiction, le test choisi par l'étudiant et son explication d'un écart. La question de savoir si cela développe une compréhension transférable reste non testée.
 
 Une seconde limite apparaît dans la construction elle-même : supprimer la barrière du codage peut laisser intact le fardeau du diagnostic. Deux études de cas en ingénierie ont vu un enseignant construire en quelques heures, par des invites en langage ordinaire à Gemini, des [[simulation|simulations]] web fonctionnelles d'un système de gestion thermique de batterie et de trois protocoles ARQ ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Une erreur de duplication de paquets a ensuite survécu à des invites répétées, dont l'une énonçait le comportement requis. Elle n'a été corrigée que lorsque l'enseignant a raisonné à partir du comportement du protocole jusqu'à un intervalle de temporisation insuffisant, un paramètre que l'interface n'exposait jamais. L'effet d'aucune des deux simulations sur l'apprentissage n'ayant été mesuré, ce récit établit la faisabilité plutôt que l'efficacité.
 

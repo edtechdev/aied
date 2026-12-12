@@ -1,7 +1,7 @@
 ---
 title: "Évaluation orale"
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T09:30:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -14,9 +14,6 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 contributors: [editor]
-translation_of: concepts/oral-assessment
-source_updated: "2026-11-30T08:26:04-05:00"
-translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -34,8 +31,15 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
+translation_of: concepts/oral-assessment
+source_updated: "2026-12-11T18:05:00-05:00"
+translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -54,6 +58,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 L'évaluation orale est l'un des plus anciens formats d'évaluation et, pendant l'essentiel du siècle dernier, l'un des moins à la mode : difficile à passer à l'échelle, difficile à standardiser, difficile à défendre dans une procédure d'appel. L'[[generative-ai|IA générative]] a renversé sa fortune. Lorsqu'une remise écrite peut être produite à la demande par un modèle, la valeur évaluative de l'artefact s'effondre, et l'attention se déplace vers l'évaluation de la personne. Un apprenant qui doit répondre à voix haute, en temps réel, à une question qui lui est inconnue est au moins manifestement présent et pensant.
 
 Ce renversement est désormais visible à travers la recherche, mais de manière inégale. Certains travaux traitent l'examen oral comme une réponse politique à l'[[academic-integrity|intégrité académique]], certains conçoivent un système automatisé pour délivrer ou noter la performance orale à grande échelle, et certains demandent ce que la parole elle-même peut et ne peut pas montrer de la compréhension. Les pages reliées ci-dessous ne s'accordent pas sur ce que les oraux prouvent réellement. Lues ensemble, elles étayent une affirmation plus étroite et plus défendable que celle qu'on avance habituellement pour eux.
+
+Le format d'évaluation est ici le sujet. Apprendre aux gens à bien parler — répétition, accompagnement, conception de présentations, débat — est une autre question, dotée de ses propres preuves, et elle se trouve du côté de l'[[speaking-and-presentation|expression orale et de la présentation]]. Là où les deux se rejoignent, c'est la soutenance : une évaluation orale est aussi une performance, et l'anxiété qu'un étudiant y apporte est la même que celle que mesurent les études sur la répétition.
 
 ## Ce qu'une performance en direct peut certifier
 
@@ -112,6 +118,18 @@ L'argument d'intégrité de l'oral est aussi limité dans le temps : [[corbin-ai
 - **Le plafond d'échelle est la contrainte de conception.** Dans un atelier réunissant 73 éducateurs en [[cs-education|informatique]], l'évaluation orale et interactive a été rapportée comme la meilleure preuve disponible de la compréhension individuelle et le remède le moins extensible. Les atténuations que les participants décrivaient étaient la distribution et l'échantillonnage : des viviers partagés d'assistants d'enseignement, une [[peer-assessment|évaluation par les pairs]] pondérée sous un [[summative-assessment|examen final]], et le fait d'interpeller un sous-ensemble tournant d'étudiants ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 - **La conversation notée par machine devient indulgente là où l'intervieweur étaye.** [[challen-conversational-assessment-chat-exams-2026|Challen et Zilles (2026)]] séparent un intervieweur aveugle à la [[rubrics|grille d'évaluation]] d'un évaluateur caché ; une renotation à l'aveugle de 40 tentatives concordait à 35 % et attribuait deux fois la note maximale là où l'évaluateur déployé la donnait 20 fois.
 - Le moment de l'évaluation relève de la conception, et pas seulement du format. Dans une étude de groupe unique sur quinze semaines en année préparatoire, 54 étudiants de niveau CECR A2 à B1 ont débattu chaque semaine et ont été notés sur une [[rubrics|grille d'évaluation]] argumentative orale en quatre points aux semaines 1 et 4 et à la fin. Deux évaluateurs à un kappa de Cohen de 0,82 ont noté quatre domaines séparément, 162 observations chacun, et les domaines ont divergé : la clarté de la thèse est passée de 2,10 à 2,78, l'usage des preuves n'a jamais quitté la bande de 2,14 à 2,20, et l'organisation logique a chuté de 2,32 à 2,05. Un oral donné une seule fois échantillonne les domaines qui se trouvent évoluer à ce moment du semestre ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+## Implications pour la pratique
+
+- **Enseignants.** Décidez ce que l'oral certifie avant de choisir un format. Une tâche qui demande aux étudiants de sélectionner une réponse mesure la reconnaissance, et non la parole réactive, et le format devrait découler du construit plutôt que l'inverse.
+- **Coordonnateurs de cours.** Chiffrez le personnel avant de promettre le format. Vingt-huit heures de contact par semestre pour quinze étudiants, c'est l'arithmétique qui maintient les soutenances rares, et les usages de l'IA qui aident sont ceux qui réduisent ce coût — générer des questions à partir de la remise propre à chaque étudiant pour qu'un enseignant les révise — et non ceux qui jugent.
+- **Examinateurs.** Suivez les quatre conditions de crédibilité lors de l'échantillonnage : plus d'un questionneur, des séances enregistrées et auditables, une voie de recours, et un certificateur qui n'a pas consulté. Échantillonner un tirage dans le travail de l'étudiant est défendable ; tout couvrir n'est pas abordable.
+- **Directeurs de programme.** Traitez les notes orales comme un problème de modération. Un accord enseignant-modèle de CCI 0,73 à mi-parcours et de 0,60 à la fin n'est pas une échelle que l'on peut comparer d'une section à l'autre sans contrôle.
+- **Formateurs d'enseignants.** Faites répéter le format plutôt que de rassurer à son sujet. L'anxiété que produit une soutenance est sociale et évaluative, de sorte que des conditions prévisibles et des tentatives répétées font plus qu'un rappel général sur le faible enjeu de l'examen.
+
+## Là où les preuves sont minces
+
+Presque chaque dispositif présenté ici est un pilote de cours unique avec un échantillon auto-sélectionné, et les formats diffèrent par les enjeux autant que par la technologie, ce qui confond le format avec ses conséquences. Aucune étude ne suit les étudiants au-delà du cours pour voir si l'oral a changé ce qu'ils pouvaient faire plus tard, et aucune ne compare deux formats sur le même construit avec la même cohorte. Le biais est catalogué plutôt que mesuré : les difficultés liées au genre, à l'origine ethnique, au parcours linguistique et au handicap sont nommées à partir de la pratique, et aucune étude de cet ensemble ne rapporte de taille d'effet pour l'une d'elles. Les chiffres de fiabilité qui existent proviennent d'un pilote asynchrone et d'un essai en formation professionnelle, et aucun ne rapporte d'étude de généralisabilité à travers les tâches, les évaluateurs et les occasions, ce qui est pourtant la conception dont aurait besoin une note utilisée pour certifier.
 
 ## Idées fausses courantes
 
