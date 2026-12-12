@@ -1,7 +1,7 @@
 ---
 title: "Освіта в галузі соціальних наук"
 created: "2026-11-28T11:00:00-05:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-12T17:34:45-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -14,7 +14,7 @@ contributors: [editor]
 connected_concepts: [discipline-specific-aied, humanities-education, stem-education, business-education, civic-and-political-education, environmental-education, assessment-validity, research-methods-aied]
 connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-civic-literacy-2026, csaszar-ai-management-education-2026, espino-ai-business-education-review-2026, drummond-genai-business-schools-framework-2026, mesny-innovative-assessment-grading-management-2026, automated-scoring-marketing-posts-agreement-2026, daniel-ai-sustainability-scoping-review-2026, aied-carbon-footprint-reporting, ai-assisted-inquiry-ssi-climate, hawkins-feedback-literacy-ai-essay-writing, critical-genai-use-predictors, student-genai-use-views-writing, wells-genai-research-assistant-sociology-2026, farazouli-navigating-uncertainty-teachers-genai-2026, richmond-nicholls-genai-psych-feedback-ai-literacies, ai-tutor-statistical-programming-adoption-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, adaptive-virtual-patient-psychotherapy-training, burke-ai-proliferation-college-students-replication-2026, baudin-ai-generated-mcq-psychology-exams-2025, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, dixon-buchmann-llm-reliability-sociology-quiz-2026, malik-chatgpt-cognitive-tool-sociology-writing-2025, garcia-alonso-chatgpt-acceptance-social-science-students-2024]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -59,7 +59,7 @@ ai_assist:
 
 ## Де кластер тонкий
 
-**Психологія: частіше вибірка, ніж дослідження.** Дисципліна тепер має власну сторінку, [[psychology-education|психологічна освіта]], бо несе більше доказів на рівні курсів, ніж решта кластеру разом узята. Далі — підсумок на рівні кластеру й причина, чому він існує. Більшість психологічних доказів походить із досліджень, які рекрутують студентів-психологів як зручних учасників, а не вивчають психологічну навчальну програму. Чотири винятки дивляться на сам курс. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond і Nicholls]] замінили взаємне оцінювання в курсі психології другого року «Медійне завдання» на ChatGPT, у завданні, яке перетворює опубліковану статтю на медійний реліз і відео. [[ai-tutor-statistical-programming-adoption-2026|Préau та колеги]] розгорнули «R-Tutor» упродовж семестрового курсу програмування мовою R для студентів-психологів бакалаврату в Тюбінгені, з попередньою реєстрацією та лонгітюдним дизайном.
+**Психологія: частіше вибірка, ніж дослідження.** Дисципліна тепер має власну сторінку, [[psychology-education|психологічна освіта]], бо несе більше доказів на рівні курсів, ніж решта кластеру разом узята. Далі — підсумок на рівні кластеру й причина, чому він існує. Більшість психологічних доказів походить із досліджень, які рекрутують студентів-психологів як зручних учасників, а не вивчають психологічну навчальну програму. Чотири винятки дивляться на сам курс. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond і Nicholls]] замінили взаємне оцінювання в курсі психології другого року «Медійне завдання» на ChatGPT, у завданні, яке перетворює опубліковану статтю на медійний реліз і відео. [[ai-tutor-statistical-programming-adoption-2026|Préau та колеги]] розгорнули «R-Tutor» упродовж семестрового курсу програмування мовою R для [[undergraduate-education|студентів-психологів бакалаврату]] в Тюбінгені, з попередньою реєстрацією та лонгітюдним дизайном.
 
 Ще два перевіряють, що студенти-психологи знають і як вони судять. [[mental-health-literacy-students-llms-2026|Richter та колеги]] подали 30 тверджень про психічне здоров’я 150 студентам-психологам і чотирьом LLM по 80 прогонів кожному. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed та колеги]] перевіряли, чи передбачає грамотність зі ШІ прикладне етичне судження в 531 студентів бакалаврату, використавши шість віньєток.
 

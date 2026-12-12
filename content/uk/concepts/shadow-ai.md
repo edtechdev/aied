@@ -1,7 +1,7 @@
 ---
 title: "Тіньовий ШІ"
 created: "2026-11-28T11:00:00-05:00"
-updated: "2026-12-11T00:05:43-05:00"
+updated: "2026-12-12T17:36:00-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -13,7 +13,7 @@ contributors: [editor]
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -96,6 +96,14 @@ ai_assist:
 
 Завідувачі кафедр можуть вибудувати ту підтримку колег, яка дала одним учителям змогу виробити межі й залишила інших без них. Прогалина, що починається як кадрова, стає відмінністю в тому, що просять робити студентів.
 
+## Пов’язані ресурси
+Три джерела прямо стосуються тіньового ШІ й не можуть бути завантажені тут: два дослідження із закритим доступом і одна галузева стаття. Вони пов’язані, а не завантажені, тож жодне твердження тут не спирається на їхні висновки.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Ловетт і Ян, *Computers in Human Behavior*, стаття 109243, листопад 2026. Дані опитування нещодавніх користувачів ШІ на робочому місці, де звичка несла найбільшу відносну вагу, а особиста оплата інструментів асоціювалася з підвищеним тіньовим ШІ.
+- [Shadow AI Isn’t a Threat: It’s a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Дем’єн Еверсманн, *Campus Technology*, лютий 2026. Практичний аргумент, що несанкціоноване використання повідомляє про незадоволену потребу: викладачі складають плани занять, дослідники запускають хмарні GPU на кафедральних картках, а працівники вставляють чутливі дані в споживчі інструменти, бо схвалений шлях був повільнішим.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Джонатан і співавтори, Springer, 2026. PLS-SEM на 214 працівниках публічного сектору, де тіньовий ШІ трактується як механізм, що пов’язує умови врядування з відповідальним використанням.
+
 ## Поширені хибні уявлення
 
 **«Тіньовий ШІ — це просто тіньовий ІТ під новою назвою».** Німецьке дослідження проводить розрізнення: ризики тіньового ІТ прив’язані до інфраструктури, тоді як ризики тіньового ШІ прив’язані до змісту, судження й запису про те, що було вироблено.
@@ -108,11 +116,3 @@ ai_assist:
 
 **«Тренінг з обізнаності це вирішує».** 94% користувалися інструментами, і 54% знали політику, і 40-пунктовий розрив не закрився, коли людям про це сказали. Його закриває придатна до використання альтернатива з коротким шляхом до схвалення.
 
-## Пов’язані ресурси
-
-Три джерела прямо стосуються тіньового ШІ й не можуть бути завантажені тут: два дослідження із закритим доступом і одна галузева стаття. Вони пов’язані, а не завантажені, тож жодне твердження тут не спирається на їхні висновки.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Ловетт і Ян, *Computers in Human Behavior*, стаття 109243, листопад 2026. Дані опитування нещодавніх користувачів ШІ на робочому місці, де звичка несла найбільшу відносну вагу, а особиста оплата інструментів асоціювалася з підвищеним тіньовим ШІ.
-- [Shadow AI Isn’t a Threat: It’s a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Дем’єн Еверсманн, *Campus Technology*, лютий 2026. Практичний аргумент, що несанкціоноване використання повідомляє про незадоволену потребу: викладачі складають плани занять, дослідники запускають хмарні GPU на кафедральних картках, а працівники вставляють чутливі дані в споживчі інструменти, бо схвалений шлях був повільнішим.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Джонатан і співавтори, Springer, 2026. PLS-SEM на 214 працівниках публічного сектору, де тіньовий ШІ трактується як механізм, що пов’язує умови врядування з відповідальним використанням.

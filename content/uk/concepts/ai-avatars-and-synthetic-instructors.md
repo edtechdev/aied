@@ -1,7 +1,7 @@
 ---
 title: ШІ-аватари та синтетичні інструктори
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-12T17:35:51-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -14,7 +14,7 @@ audience: [instructors, instructional designers]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -45,7 +45,7 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avata
 
 ## Шість ролей, які може займати синтетична людина
 
-**Інструктор на екрані.** Клонований ведучий подає записане відео. У великому онлайн-курсі для бакалаврів [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] відтворили три доменно адаптовані варіанти кожної теми аватаром HeyGen, клонованим із викладача, переглянули їх перед публікацією і завантажили в LMS.
+**Інструктор на екрані.** Клонований ведучий подає записане відео. У великому онлайн-курсі для [[undergraduate-education|бакалаврів]] [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] відтворили три доменно адаптовані варіанти кожної теми аватаром HeyGen, клонованим із викладача, переглянули їх перед публікацією і завантажили в LMS.
 
 **Тьютор або педагогічний агент.** [[elevate-genai-virtual-tutors|ELEVATE]] будує 3D-аватара-тьютора, що працює цілком на локальному обладнанні, з оберненим до викладача шаром, який керує персоною, голосом, позицією й темпом. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] описує ту саму роль у імерсійних медіа: агент, що скеровує, питає й пояснює.
 

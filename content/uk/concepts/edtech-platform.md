@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [personalized-learning, adaptive-learning, intelligent-tutoring, learning-analytics, student-modeling, knowledge-tracing, automated-assessment, formative-assessment, generative-ai, llm, open-source, ai-literacy, student-experience, teacher-role, k-12, higher-ed, equity-in-ai-education, privacy, governance, culturally-relevant-pedagogy, stem-education, educational-technology-developers]
 connected_articles: [typology-generative-ai-tools-education-2026, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, access-not-enough-ai-tutoring-2026, oatutor-open-source-adaptive-tutor-2023, mooc-to-maic, ai-lms-middle-school-longitudinal, moreno-guaicha-ai-lms-systematic-review-2026, taklif-ai-interest-based-personalized-assignments, edusim-llm-robotic-simulation-education-2026, teachy-mini-generative-social-robot-higher-ed-2026, hypergamification-game-engine-lms, edtech-design-time-generative-ui, lata-ferpa-compliant-local-llm-autograder, vismatic-secure-sandbox-cs-education, learnmate2-llm-adaptive-learning, privacy-aware-classroom-incident-recognition-2026, raza-farooq-aied-review-2020-2025, credentials-carry-evidence-ai-agents-2026, breideband-community-builder-cobi-2026, xai-teachers-trust-edtech-recommendations-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:36:00-05:00"
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -79,6 +79,8 @@ updated: "2026-11-29T14:05:13-05:00"
 - **Проприєтарні платформи** створюють бар’єри для досліджень: дослідники, які хочуть відтворити або розширити експерименти з [[adaptive-learning|адаптивне навчання]], часто обмежені невеликою кількістю закритих платформ.
 - **Відкриті платформи** знижують цей бар’єр. **OATutor** є першою відкритою системою адаптивного репетиторства, побудованою на принципах ITS, — кодовою базою під ліцензією MIT із бібліотекою змісту з алгебри під Creative Commons, оцінюванням mastered за [[knowledge-tracing|відстеження знань]] і вбудованим A/B-тестуванням — що дозволяє дослідникам робити форк, експериментувати та публікувати всю систему від початку до кінця.([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **Прозорість закладена на самому початку.** У тому самому аудиті 48 політик платформ збір даних і поширення третім сторонам розкривалися порівняно добре, тоді як специфічне для ШІ розкриття та підзвітність відставали, і 16 із 48 платформ (33%) не давали жодного змістовного розкриття щодо ШІ попри видимі функції ШІ ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
+
+- **Відкритість проявляється як упровадження, не лише як дослідницька зручність.** Серед 43 досліджень ШІ в системах управління навчанням Moodle розмістив 44,4% реалізацій, що автори пояснюють його REST API та підтримкою LTI; Canvas і Blackboard входили переважно через корпоративні аналітичні API ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha et al., 2026]]).
 
 - **API LMS обмежує те, що може оцінювати платформа з інтегрованою грою.** Пілот із гіпергаміфікації, який генерував придатний для гри світ із змісту Blackboard, не міг відтворити питання з вибором відповіді чи відкриті питання, оскільки токени, обмежені студентом, не повертали змісту питань, а endpoint для надсилання відповідей під час виконання не існував ([[hypergamification-game-engine-lms|Yusubov et al., 2026]]).
 - **Ізоляція та вартість — це змінні дизайну платформи.** VISMATIC поєднує rootless-контейнери — які, на відміну від JupyterHub, запобігають горизонтальному переміщенню та компрометації хоста — з телеметрією процесів на рівні API, запускаючи 19 студентів і 1 880 записаних подій на одному вузлі Raspberry Pi 5, розрахованому на 10–20 ([[vismatic-secure-sandbox-cs-education|Arroyo et al. (2026)]]).

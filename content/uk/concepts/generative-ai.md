@@ -1,14 +1,14 @@
 ---
 title: Генеративний ШІ
 created: "2026-10-13T21:55:00-04:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-12T17:33:36-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 technology: [intelligent-tutoring, llm, prompt-engineering, rag]
 ethics: [hallucination-risk]
 confidence: high
 translation_of: concepts/generative-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:43:28-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:

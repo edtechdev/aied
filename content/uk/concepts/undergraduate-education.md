@@ -1,7 +1,7 @@
 ---
 title: "Бакалаврська освіта"
 created: "2026-11-28T11:00:00-05:00"
-updated: "2026-11-28T11:00:00-05:00"
+updated: "2026-12-12T17:33:36-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -12,7 +12,7 @@ contributors: [editor]
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -111,7 +111,7 @@ ai_assist:
 
 ## Зв’язки
 
-Бакалаврат стоїть між двома смугами, досліджуваними різними методами. [[secondary-education|Середня освіта]] припускає обов’язкове відвідування, дорослого, який опосередковує інструмент, і клас як одиницю розгортання. Бакалаврське викладання припускає учнів, які самі встановлюють собі години, і трактує курс як одиницю. [[higher-ed|Вища освіта]] — це ширша рамка — [[governance|урядування ШІ]], [[educational-development|розвиток викладачів]], закупівлі та професійні програми — і більшість доказів щодо точності оцінювання та [[educational-policy-ai|інституційної політики]] сидить там. [[graduate-education|Магістерська]] зсуває одиницю роботи з курсової роботи до дослідження під наглядом, де питанням стає судження. [[education-levels|Рівні освіти]] викладає повний набір смуг.
+Бакалаврат стоїть між двома смугами, досліджуваними різними методами. [[secondary-education|Середня освіта]] припускає обов’язкове відвідування, дорослого, який опосередковує інструмент, і клас як одиницю розгортання. Бакалаврське викладання припускає учнів, які самі встановлюють собі години, і трактує курс як одиницю. [[higher-ed|Вища освіта]] — це ширша рамка — [[governance|урядування ШІ]], [[educational-development|розвиток викладачів]], закупівлі та [[professions-education|професійні програми]] — і більшість доказів щодо точності оцінювання та [[educational-policy-ai|інституційної політики]] сидить там. [[graduate-education|Магістерська]] зсуває одиницю роботи з курсової роботи до дослідження під наглядом, де питанням стає судження. [[education-levels|Рівні освіти]] викладає повний набір смуг.
 
 ## Наслідки для практики
 

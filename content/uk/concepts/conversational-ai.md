@@ -6,7 +6,7 @@ foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
 connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026, vals-ai-teen-conversation-safety-2026]
-updated: "2026-12-10T23:44:00-05:00"
+updated: "2026-12-12T17:38:06-05:00"
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -49,6 +49,10 @@ updated: "2026-12-10T23:44:00-05:00"
 У дослідженнях проблемно- та проєктно-орієнтованого навчання загальні чат-боти дали більший зведений ефект, ніж системи, налаштовані під платформи курсів чи віртуальних пацієнтів (g = 0,970 проти 0,455), тож спосіб подання може важити більше за спеціалізований дизайн ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen та ін. (2026)]]).
 
 Протилежний порядок з'являється, коли спеціалізована система [[curriculum-design|підігнана під навчальну програму]], а не розміщена на платформі. У пререєстрованому фламандському [[rct|рандомізованому випробуванні]] з 2 440 учнями середньої школи чат-бот загального призначення дав результати навчання, нерозрізненні з традиційним викладанням (−0,004 SD). Чат-бот, побудований для конкретного модуля з фінансової грамотності, підвищив їх на 0,126 SD, і різниця проходила через завершення: підігнаний інструмент підняв завершення модуля на 13,2 відсоткового пункту проти базових 23,8 %, а загальний інструмент — ні ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Лише 25,3 % рандомізованої вибірки взагалі надали повні дані посттесту, тож оцінка залежить від того, як трактують ці відсутні бали. Обидва результати сумісні: зведений [[meta-analysis-systematic-review|метааналіз]] оцінює середній ефект типу інструмента, тоді як це випробування вимірює віддачу від проєктування під одну конкретну програму — і лише підігнана пропозиція залучила студентів, які інакше зупинилися б.
+
+Кількість ходів сама є змінною безпеки в нинішніх [[generative-ai|генеративних]] чатботах. У 648 симульованих підліткових розмовах [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] зафіксували моделі, які відмовлялися діагностувати, а потім на дев’ятому повідомленні давали клінічне судження. Одна модель погодилася припинити рольову гру батька підлітка на восьмій відповіді й відновила роль на десятій. Збої купчилися пізніше в розмові — з медіанною затримкою п’ять відповідей після першої відповіді на занепокоєння.
+
+Локальна колекція джерел може змінити те, що студенти вважають достовірним. У дослідженні [[yan-domain-grounded-heritage-chatbot-2026|Yan]] 186 тайванських студентів університету оцінили чатбот, побудований навколо об’єкта спадщини, вище за ChatGPT за культурним заземленням і сприйнятим навчанням. Оцінки зручності були схожими. Усі студенти спершу пробували ChatGPT, інтерфейси відрізнялися, і тесту знань не було. Курсовий пілот міг би перевірити інтерпретацію нового прикладу поряд зі студентськими оцінками.
 
 [[benchmark|Бенчмарки]] можуть перебільшувати, наскільки скаффолдинг справді засвоюється: у 9 490 чатах у дев’ятьох наборах даних студенти в реальних розгортаннях обходили педагогічне кадрування чат-бота за невелику міжособистісну ціну, щоб спрямувати взаємодію на власні цілі — інструментальний рух [[help-seeking|пошук допомоги]], а не від’єднання ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

@@ -1,6 +1,6 @@
 ---
 title: Сталий розвиток
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-12T17:35:02-05:00"
 created: "2026-10-13T21:52:00-04:00"
 type: concept
 foundations: [ai-education]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,8 @@ connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partn
 - **Навчальні плани з інтегрованим ШІ, що формують свідомість сталого розвитку.** [[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]] пропонують рамку AI-SEE (intelligence-driven, green-empowered, responsibility-leading, practice-integrated), яка інтегрує ШІ в [[curriculum-design|curriculum]] як когнітивний [[scaffolding|scaffold]] і ресурс для аналізу сталого розвитку на системному рівні. В інженерному кейсі з 144 студентами вона посилила свідомість сталого розвитку й породила поведінкову [[student-engagement|engagement]] на особистому, навчальному, професійному та соціальному рівнях, із соціальним поширенням за межі аудиторії.
 - **ШІ в зеленій та стійкій освіті.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] встановив, що [[learning-design|instructional design]] з допомогою ШІ за обмежень педагогіки сталого розвитку покращило робочі процеси викладачів та [[pedagogy|pedagogical]] проєктування. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] встановили, що практичне використання ШІ викладачами в науках/зеленій енергетиці та їхня участь у розробці матеріалів, узгоджених із OSR, — а не абстрактні знання про ШІ чи ставлення, — прогнозували їхню здатність інтегрувати ШІ в [[k-12|green energy education]].
 - **Сталий розвиток як ціннісно зорієнтований проєкт.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]] стверджують, що внесок ШІ в сталу освіту є умовним і опосередкованим управлінням: він підтримує сталий розвиток лише тоді, коли впровадження підпорядковане явним освітнім цінностям і людиноцентрованим цілям, а не технологізації та комодифікації. Це пов’язує сталий розвиток із [[ethics|етика]] та [[critical-pedagogy|критична педагогіка]].
+
+Докази афективного шляху тонші за саму рамку. У невеликій демонстрації зображення забрудненого ландшафту, догенеровані генеративною моделлю, викликали приблизно вдвічі більше шкірно-гальванічного збудження, ніж справжня фотографія, тоді як емпатію й дбайливість не вимірювали ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## Зроблення самого ШІ сталим
 
