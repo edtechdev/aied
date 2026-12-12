@@ -1,7 +1,7 @@
 ---
 title: "Ni matokeo gani 10 muhimu zaidi ya utafiti wa AI katika elimu ambayo walimu wanapaswa kuyajua?"
 created: "2026-10-13T06:00:00-04:00"
-connected_faqs: [addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
 foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]
