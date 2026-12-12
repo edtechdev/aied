@@ -1,7 +1,7 @@
 ---
 title: 신뢰 보정
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T14:22:20-05:00"
+updated: "2026-12-12T16:22:22-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 보정되지 않은 신뢰는 두 형태를 취합니다. **과신**(검증 없이 AI 산출물을 받아들임)은 [[cognitive-offloading|과의존]]과 [[cognitive-offloading|인지 부하 외주화]] 연구에 문서화된 비판 없는 수용을 낳고, 자신감 있는 오류의 [[hallucination-risk|환각 위험]]를 증폭합니다. **불신**(AI를 완전히 피함)은 정당한 이점을 포기합니다. 둘은 같은 뿌리에서 나옵니다. 외양이 아닌 증거에 기초한 신뢰. [[misconceptions|AI에 대한 오개념]]에 관한 연구는 학생들이 "옳게 들리는" AI는 옳다고 가정하여 흔히 과신으로 기본 설정한다는 것을 보여 줍니다.
 
 더 높은 신뢰가 더 나은 판단을 사지는 못합니다. 정확한 제안과 의도적으로 오도하는 제안을 받으며 Python 문제를 푼 학부생 432명 가운데, 더 큰 신뢰는 *더 낮은* 적절한 의지를 예측했고(r = -.42), 학생들은 오도하는 권고의 86.03%를 받아들였으며, 그 관계는 [[ai-literacy|AI 리터러시]]와 인지 욕구에 의해 조절되었습니다([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+보정에는 단일 턴 측정이 놓치는 시간적 형태도 있습니다. [[vals-ai-teen-conversation-safety-2026|Vals AI(2026)의 평가]]에서 시뮬레이션된 청소년 대화 648건 가운데, 실패한 178건 중 111건에는 의사나 신뢰할 수 있는 성인에게 조기에 올바르게 의뢰한 내용이 여전히 들어 있었습니다. 안전하지 않은 답은 중앙값 다섯 번의 답장 뒤에 도착했습니다. 따라서 한 번의 교환만 표본으로 보는 평가자나 독자는 보정된 모형과, 동조하는 과정에서 경계를 벗어나는 모형을 구별할 수 없습니다.
 
 판단의 순서는 습관만큼 중요합니다. 평가자 416명이 문항 3,957개를 판정한 안전 감독 실험에서, 인간이 답을 기록하기 전에 모델 후보를 보여 주자 모델이 틀린 문항에서 평가자 정확도가 36.7%에서 20.6%로 줄었고, 모델이 맞힌 문항에서 정확도는 7.3포인트 올랐습니다([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). 답을 읽은 뒤에 수행하는 검증은 정확성이 아니라 일치에 대한 점검입니다.
 

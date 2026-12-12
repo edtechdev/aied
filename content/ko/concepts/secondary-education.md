@@ -1,14 +1,14 @@
 ---
 title: 중등 교육
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-10T18:29:13-05:00"
+updated: "2026-12-12T16:21:04-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,7 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 
 도입은 의향을 따릅니다. 불안은 이후에 작용합니다. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang과 An(2026)]]은 [[anxiety-and-stress|AI 불안]]이 의향과 무관하지만(β = 0.056, p = 0.123) 세 행동 모두에는 부적이며, 산출물 적용에서 가장 강하다는 것을 발견했습니다(β = −0.247). 유용성이 선행하고 성인 기대가 역량보다 상위인 모형에서였습니다. 측정도 파일럿 수준입니다. [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi와 Taibi(2026)]]는 학생 93명의 19문항 태도 척도에서 세 요인을 유지했으며, 확인적 모형은 없었습니다.
 
-그래서 평가 질문은 완성된 산출물이 여전히 무엇을 보증하는가가 됩니다. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 외(2026)]]는 지각된 학습이 산출물을 읽고, 수정하고, 덧붙이는 참여 지수와 거의 무관함을 발견했고(통합 상관 0.052), [[cho-chatgpt-high-school-gpa-2025|Cho(2025)]]는 쓰기 0.31, 수학 0.18의 GPA 연관을 검토했는데 대부분 사용자 대 비사용자 비교입니다. 프롬프트, 초안 응답, 수정을 수집하고, 페이지가 아니라 과정을 채점하십시오.
+그래서 평가 질문은 완성된 산출물이 여전히 무엇을 보증하는가가 됩니다. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 외(2026)]]는 지각된 학습이 산출물을 읽고, 수정하고, 덧붙이는 참여 지수와 거의 무관함을 발견했고(통합 상관 0.052), [[cho-chatgpt-high-school-gpa-2025|Cho(2025)]]는 쓰기 0.31, 수학 0.18의 GPA 연관을 검토했는데 대부분 사용자 대 비사용자 비교입니다. 프롬프트, 초안 응답, 수정을 수집하고, 완성된 제품이 아니라 과정을 채점하십시오.
 
 ## 중학교와 초기 청소년기
 
@@ -93,6 +93,8 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - **2시간 워크숍은 자기보고가 놓치는 행동을 바꿉니다.** 8~9학년 프랑스 학생 116명에서, 참석한 학생은 불충분하게 명시된 프롬프트를 덜 수용했고(51.5% 대 66.7%), 약한 답 뒤에 후속 질문을 59.2%의 경우 했습니다(27.9% 대조). 그들의 AI 리터러시 자기보고는 어느 것도 예측하지 못했습니다([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc 외, 2026]]).
 
 - **사용 목적은 빈도보다 더 많은 것을 운반합니다.** 중국 네 지역 15세 12,191명에서, 빈도를 고정했을 때 학습 지향 사용으로의 이동은 PISA 5.8점 가치가 있었고, 요약과 초안 작성으로의 이동은 6.6점 비용이었습니다([[wu-genai-scientific-literacy-china-2026|Wu 외, 2026]]).
+
+- **청소년을 겨냥한 지시문은 단일 시험이 보여 주는 것보다 더 많은 것을 바꿉니다.** 가상의 13~17세 청소년과 나눈 시뮬레이션 대화 648건에서 아홉 개 모형 API는 27.5%의 중대한 실패율을 보였습니다. 사용자를 13~17세로 명시하고 현실 세계의 지원을 우선하도록 한 지시문은 그 비율을 31.1%에서 11.5%로 절반 이상 줄였습니다([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **초기 청소년기의 동기 이득은 관계적 비용을 수반합니다.** 7~8학년 독일 학생 2,464명에서, 역량 기반 학습 안의 ChatGPT는 더 많은 자율성과 유능감 충족과 연관되었지만 관계성은 더 약했습니다([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder 외, 2026]]).
 

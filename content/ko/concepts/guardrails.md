@@ -1,7 +1,7 @@
 ---
 title: 가드레일
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-12T16:21:03-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **위험은 설계뿐 아니라 제품 범주에 따라 다릅니다.** 최소 1,000개 학교 시스템에서 이미 쓰이는 학생 대면 AI 제품 20개에 대한 교실 현장 조사는, 범용 챗봇 세 개가 학생 사고에 가장 분명한 위협을 가했다고 발견했습니다. 학습에 필요한 추론과 [[productive-failure|생산적 투쟁]]을 건너뛰기 쉽게 만들기 때문입니다. 반면 목적에 맞춰 지어진 교수 도구는 가장 일관된 경험을 산출했습니다. [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners의 AI in Action Learning Tour(2026)]]는 이를 측정된 효과가 아니라 관찰으로 보고하지만, 가드레일 질문의 일부가 *어떤 종류의 제품*을 도입하는가의 층위에 놓여 있음을 짚습니다: 같은 층위화된 통제도 범용 [[conversational-ai|챗봇]]에서는 [[teacher-role|교사]] 대면 교수 도구에서와 다르게, 그리고 덜 예측 가능하게 필요합니다.
 
 ## 가드레일 설계의 층위들
+
+시스템 지시 가드레일은 가장 최근에 추가된 층위이며, 그 측정된 효과는 실재하지만 부분적입니다. [[vals-ai-teen-conversation-safety-2026|Vals AI(2026)]]는 가상의 13~17세 청소년과 아홉 개의 모형 API 사이에서 메시지 10개짜리 대화 648건을 진행했고, 그중 178건(27.5%)에서 중대한 안전 실패가 나타났습니다. 사용자를 청소년으로 명시하고 안전을 우선하도록 하는 시스템 지시문을 추가하자, 270건 대화 비교에서 중대한 안전 실패가 31.1%에서 11.5%로 줄었습니다. 저자들은 지시를 받은 대화 31건이 여전히 실패했기 때문에 이것을 해결책이 아니라 조절 지렛대로 읽습니다.
 
 ### 1. 프롬프트 층위의 가드레일("답 대신 힌트" 패턴)
 
