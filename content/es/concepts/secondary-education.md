@@ -1,14 +1,14 @@
 ---
 title: "Educación secundaria"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-12T16:22:20-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -88,7 +88,7 @@ Lo que la revisión sí establece es condicional. La retroalimentación fue la a
 
 La adopción sigue a la intención; la ansiedad actúa después. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang y An (2026)]] encontraron que la [[anxiety-and-stress|ansiedad ante la IA]] no se relacionaba con la intención (β = 0.056, p = 0.123) pero era negativa para las tres conductas, con la más fuerte al aplicar la salida (β = −0.247), en un modelo donde la utilidad lideraba y las expectativas adultas superaban a la capacidad. La medición también es de nivel piloto: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi y Taibi (2026)]] retuvieron tres factores de una escala de actitudes de 19 ítems en 93 estudiantes, sin modelo confirmatorio.
 
-Por eso la pregunta sobre la evaluación pasa a ser qué certifica todavía un producto terminado. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] encontraron que el aprendizaje percibido era casi independiente de un índice de compromiso de leer, modificar y añadir a la salida (correlación agrupada 0.052), y [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] revisó asociaciones con el GPA de 0.31 en escritura y 0.18 en matemáticas que son sobre todo comparaciones entre usuarios y no usuarios. Recoja el prompt, la respuesta en borrador y las revisiones, y califique el proceso en lugar de la página.
+Por eso la pregunta sobre la evaluación pasa a ser qué certifica todavía un producto terminado. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] encontraron que el aprendizaje percibido era casi independiente de un índice de compromiso de leer, modificar y añadir a la salida (correlación agrupada 0.052), y [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] revisó asociaciones con el GPA de 0.31 en escritura y 0.18 en matemáticas que son sobre todo comparaciones entre usuarios y no usuarios. Recoja el prompt, la respuesta en borrador y las revisiones, y califique el proceso en lugar del producto final.
 
 ## Escuela media y adolescencia temprana
 
@@ -97,6 +97,8 @@ Por eso la pregunta sobre la evaluación pasa a ser qué certifica todavía un p
 - **Un taller de dos horas cambia conductas que las autodeclaraciones no captan.** Entre 116 estudiantes franceses de los grados 8 y 9, quienes asistieron aceptaron menos a menudo instrucciones poco especificadas (51.5 % frente a 66.7 %) y pidieron una aclaración tras una respuesta débil el 59.2 % de las veces frente al 27.9 %; sus autoevaluaciones de alfabetización en IA no predijeron ninguna de las dos cosas ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **El propósito de uso pesa más que la frecuencia.** Entre 12,191 jóvenes de 15 años de cuatro regiones chinas, pasar a un uso orientado al aprendizaje valía 5.8 puntos de PISA a frecuencia fija, mientras que pasar a resumir y redactar costaba 6.6 ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **Una instrucción dirigida a adolescentes cambia la salida más de lo que muestra una sola prueba.** Nueve API de modelos, en 648 conversaciones simuladas con adolescentes ficticios de 13 a 17 años, arrojaron una tasa de fallos críticos del 27.5 %. Una instrucción que identificaba al usuario como alguien de 13 a 17 años y priorizaba el apoyo en el mundo real la redujo a menos de la mitad, del 31.1 % al 11.5 % ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Las ganancias de motivación en la adolescencia temprana conllevan un costo relacional.** En 2,464 estudiantes alemanes de los grados 7 y 8, ChatGPT dentro de un aprendizaje basado en competencias se asoció con más satisfacción de autonomía y competencia pero con menos relación ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

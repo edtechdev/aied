@@ -1,7 +1,7 @@
 ---
 title: Pensamiento computacional
 created: "2026-09-28T19:11:16-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-12T16:22:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -81,6 +81,8 @@ Un objetivo central del PC en la era de la IA es llevar al estudiantado y al pro
 La nueva evidencia metaanalítica afina este panorama. [[astor-computational-thinking-meta-review-2026|Una metarrevisión de 128 revisiones sistemáticas sobre PC]] encuentra que el campo converge hacia una definición unificada del PC como el razonamiento con modelos abstractos que utilizan pasos computacionales y algoritmos para resolver problemas, precisamente el tipo de pensamiento de construcción de modelos (y no de consumo de respuestas) que exige el aprendizaje orientado a la producción. [[tsingidou-ct-robotics-kindergarten-2026|La investigación sobre PC y robótica en educación infantil]] muestra que incluso quienes aprenden en la primera infancia se convierten en productores mediante la construcción basada en el juego con robots, usando aprendizaje basado en problemas, [[storytelling-in-education|narración]] y andamiaje, un primer paso evolutivo hacia ver la tecnología como algo que se construye y no solo se maneja. Y [[solving-vs-evaluating-genai-solutions|la investigación sobre evaluación y crítica]] demuestra que el PC puede ejercitarse juzgando y depurando soluciones de IA defectuosas, una postura de productor ante la salida de la IA que resiste la trampa del consumo pasivo.
 
 La consecuencia práctica es que la enseñanza del PC debería diseñarse para que quienes aprenden *hagan cosas con IA* —crear modelos, construir agentes, construir artefactos y criticar la salida de la IA— en lugar de recibir soluciones acabadas. Esto profundiza a la vez el PC y construye una [[ai-literacy|alfabetización en IA]] participativa y creativa y no meramente conceptual. El profesorado, por su parte, necesita apoyo para pasar de usar herramientas de IA a diseñar actividades de aprendizaje enriquecidas con IA (véase [[teacher-role|el rol docente]] y [[professional-training|la formación profesional]]).
+
+La distinción entre PC 1.0 y PC 2.0 es una comprobación de diseño para esos cursos. El planteamiento de Tedre y colegas de 2021 conserva el núcleo basado en reglas —abstracción, descomposición, algoritmos— y añade prácticas basadas en datos: limpiar y etiquetar datos y luego entrenar un modelo con un propósito. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] construyeron un módulo de formación docente de cinco semanas que cubre ambas mitades a lo largo de diez actividades —Scratch y Zoombinis, un robot Finch, AI for Oceans de Code.org, Teachable Machine, debates sobre ética— y elevó marcadamente la confianza de 39 docentes de primaria en formación para enseñar IA, mientras dejaba sin cambios su creencia de que la enseñanza modifica los resultados del estudiantado. Producir un modelo y enseñar a otra persona a producirlo resultan ser competencias separadas, y un módulo puede aportar la primera sin tocar la segunda.
 
 Reutilizar modelos ajenos forma parte de la postura del productor: implementar un modelo de IA ya publicado —seleccionarlo, instalarlo, ejecutarlo y validarlo— puede enseñarse como una habilidad estructurada y aprendible, con una ruta alternativa para cada fallo previsto, y tres estudiantes de grado de [[chemistry-education|química]] sin formación en programación reprodujeron y ampliaron un modelo de predicción de interacciones enzima-sustrato en cuatro meses ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 
