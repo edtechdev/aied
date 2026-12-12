@@ -8,7 +8,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-12T16:41:57-05:00"
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026]
 ---
@@ -59,6 +59,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **يختلف الخطر بحسب فئة المنتج لا بحسب التصميم وحده.** فالعمل الميداني في الصفوف على 20 منتجًا من منتجات الذكاء الاصطناعي الموجهة للطلاب المستخدمة أصلًا في 1,000 نظام مدرسي على الأقل وجد أن الروبوتات الحوارية العامة الثلاثة قدّمت أشدّ تهديد لتفكير الطلاب، لأنها تُسهّل تجاوز الاستدلال و[[productive-failure|الكفاح المُنتج]] الذي يستلزمه التعلّم، في حين أنتجت أدوات التعليم المُصمَّمة للغرض أكثرَ التجارب اتساقًا. ويُبلِّغ [[instruction-partners-ai-in-action-learning-tour-2026|جولة Instruction Partners التعلّمية للذكاء الاصطناعي في الفعل (2026)]] عن ذلك بالملاحظة لا بالآثار المقيسة، لكنها تُحدِّد جزءًا من سؤال الضوابط على مستوى *أيّ نوع من المنتجات* يُتبنّى: فعناصر التحكّم المتراكبة نفسها تحتاج بطرائق مختلفة وأقلّ قابليةً للتنبؤ في [[conversational-ai|روبوت حواري]] عام عنها في أداة تعليم موجّهة [[teacher-role|للمعلّم]].
 
 ## طبقات تصميم الضوابط
+
+تعدّ ضوابط تعليمات النظام أحدث طبقة، وأثرها المقيس حقيقي لكنه جزئي. أجرت [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] 648 محادثة من عشر رسائل بين مراهقين متخيَّلين تتراوح أعمارهم بين 13 و17 سنة وتسع واجهات برمجية لنماذج، وانتهى 178 منها (27.5%) إلى إخفاق سلامة حرج. وأدّى إضافة تعليمة نظام تُسمّي المستخدم مراهقًا وتُقدّم السلامة على غيرها إلى خفض الإخفاقات الحرجة من 31.1% إلى 11.5% في مقارنة من 270 محادثة. ويقرأ المؤلفون ذلك بوصفه رافعة لا إصلاحًا، إذ ظلّت 31 محادثة موجَّهة مُخفقة.
 
 ### 1. الضوابط على مستوى المطالبات (نمط «تلزم التلميح لا الجواب»)
 

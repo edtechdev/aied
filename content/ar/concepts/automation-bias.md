@@ -1,7 +1,7 @@
 ---
 title: انحياز الأتمتة
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-12T16:42:30-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 انحياز مختلف يقع في المخرَج لا في المستخدم. ففي إسمرالداس بالإكوادور، وصف 90 فاعلًا تربويًا ومجتمعيًا أدوات الصور وهي تغيّر لون بشرة المشاركين الإكوادوريين الأفارقة وملمس شعرهم وملامح وجوههم، قال أحدهم إنها «شكل من أشكال العنصرية، ولو كان رقميًا» — ضرر تمثيلي لا تسجّله أي مقياس دقة ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 وتلاعبت تجربة في تعليم طب الأسنان بملصق المصدر وحده على توصيات متطابقة، فوجدت معدّلات انصياع وتصحيح متقاربة تحت الإسناد إلى الذكاء الاصطناعي والإسناد إلى أعضاء هيئة التدريس، مع تقديرات غير دقيقة إلى حدّ لا يسمح بإثبات التكافؤ ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
+
+يجادل [[automation-bias-human-ai-review-2025|Romeo وConti (2025)]] بأن البناء عُومل خطأً واحدًا وهو خطآن. فأخطاء الفعل تقبل المشورة الخاطئة؛ وأخطاء الامتناع تفشل في التصرف حين يبقى النظام صامتًا. وعلى امتداد 35 دراسة، خفّضت الخبرة أخطاء الفعل وأبقت أخطاء الامتناع على حالها — وفي دراسة واحدة على 27 طبيب أشعة هبط قبول الإنذار الكاذب من 79.7% إلى 19.8% — وكان المستخدمون يكتشفون إخفاقات الذكاء الاصطناعي أقل سهولة من الإنذارات الكاذبة، ولهذا يستطيع التفسير إصلاح الأول ولا ينال الثاني.
 
 ## حيث تكون الأدلة رقيقة أو مختلطة أو معكوسة
 

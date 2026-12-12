@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T12:46:38-05:00"
+updated: "2026-12-12T16:42:42-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ ai_assist:
 ## التعلّم والفاعلية وخطر الاعتماد المفرط
 
 يُعيد الترميز الحدسي فتح أسئلة جوهرية بشأن ما يُتعلَّم حين يُؤتمت الذكاء الاصطناعي التنفيذ. فلأن المستخدم لا يقرأ الشيفرة، يجب أن يثق بسلوك النموذج — وهو ما يجعل الترميز الحدسي حالةً مرتفعة الأثر من التوتّر بين [[agency|فاعلية المتعلّم]] و[[cognitive-offloading|الاعتماد المفرط]] الذي يمتدّ في البرمجة المساعدة بالذكاء الاصطناعي. وتستجيب المناهج بالتحوّل من تعليم التنفيذ إلى تعليم كيف تُوجّه القطع الفنية المولَّدة بالذكاء الاصطناعي وتتحقّق منها وتُدقّقها (انظر [[reshaping-cs-education-genai|إعادة تشكيل تعليم علوم الحاسوب الجامعي]] و[[agentic-ai|هندسة البرمجيات الوكيلية]]). ويغيّر الترميز الحدسي موضعَ المتعلّم المعرفي أيضًا: فالنجاح يعتمد على التعبير عن القصد بدقّة وتقويم السلوك مقابل الأهداف أقلّ مما يعتمد على كتابة الشيفرة، وهي كفاءات أقرب إلى [[computational-thinking|التفكير الحاسوبي]] والكتابة البنائية من إتقان الصياغة التقليدي.
+
+ما الذي ينبغي أن يُعدّ عمل الطالب حين يكون هدف التعلّم هو [[physics-education|الفيزياء]]؟ يقترح [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] في مسوّدة مفاهيمية أن يحدّد طلاب المرحلة الثانوية العليا العلاقات في نموذج، ويفوّضوا توليد الشيفرة، ويختبروا النتيجة مقابل معرفة المجال. ويمكن للمدرّس أن يقيّم تنبؤًا، والاختبار الذي اختاره الطالب، وتفسيره لتباينٍ ما. أما ما إذا كان ذلك ينمّي فهمًا قابلًا للنقل فما زال غير مختبَر.
 
 ويظهر حدّ ثانٍ في البناء نفسه: فقد يترك إزالة حاجز الترميز عبءَ التشخيص على حاله. ففي دراستَي حالة هندسيتين، بنى معلّم [[simulation|محاكاةَ ويبٍّ]] عاملةً لنظام إدارة حرارة البطارية ولثلاثة بروتوكولات ARQ بصياغة Gemini بلغة عادية في غضون ساعات ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). ثم نجا خطأُ حزمةٍ مكرّرة من مطالبات متكرّرة، بما فيها مطالبة نصّت السلوك المطلوب. ولم يُصلَح إلا عندما استدلّ المعلّم من سلوك البروتوكول إلى فترة سماح غير كافية، وهو معامل لم تعرضه الواجهة أبدًا. ولم يُقَس أثر أيٍّ من المحاكاتين على التعلّم، وبذلك يُثبت الحسابُ الجدوى لا الفعالية.
 

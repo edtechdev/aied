@@ -1,7 +1,7 @@
 ---
 title: الذكاء الاصطناعي في التعليم
 created: "2026-09-22T14:35:26-04:00"
-updated: "2026-12-10T21:55:00-05:00"
+updated: "2026-12-12T16:26:48-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ connected_notebooks:
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
 
-> **الذكاء الاصطناعي في التعليم (AIED)**: المجال الواسع المتعدد التخصصات الذي يطبّق الذكاء الاصطناعي على التدريس والتعلّم، ويدرس تصميمه واستخدامه وتقويمه وعواقبه. وبوصفه المفهوم الجامع في قاعدة المعارف هذه، يشمل الذكاء الاصطناعي في التعليم **الذكاء الاصطناعي لأجل التعليم** (استخدام الذكاء الاصطناعي لتحسين التدريس والتقييم) و**التعليم عن الذكاء الاصطناعي** (تنمية الثقافة بالذكاء الاصطناعي والفهم النقدي له). وهو يقع عند تقاطع تقنيات التدريس و[[learning-sciences|علوم التعلّم]]، أي مجال البحث التجريبي الذي يسأل هل تغيّر المتعلّم، لا هل أدّت الأداة أداءً حسنًا فحسب، وعلوم الحاسوب و[[educational-policy-ai|السياسة التعليمية]] و[[ethics|الأخلاقيات]] و[[equity-in-ai-education|الإنصاف]]. وهذه الصفحة مقدّمة للمجال وخريطة لكل مفهوم تغطيه قاعدة المعارف.
+> **الذكاء الاصطناعي في التعليم (AIED)**: المجال الواسع المتعدد التخصصات الذي يطبّق الذكاء الاصطناعي على التدريس والتعلّم، ويدرس تصميمه واستخدامه وتقويمه وعواقبه. وبوصفه المفهوم الجامع في قاعدة المعارف هذه، يشمل الذكاء الاصطناعي في التعليم **الذكاء الاصطناعي لأجل التعليم** (استخدام الذكاء الاصطناعي لتحسين التدريس والتقييم) و**التعليم عن الذكاء الاصطناعي** (تنمية [[ai-literacy-development|الثقافة بالذكاء الاصطناعي]] والفهم النقدي له). وهو يقع عند تقاطع تقنيات التدريس و[[learning-sciences|علوم التعلّم]]، أي مجال البحث التجريبي الذي يسأل هل تغيّر المتعلّم، لا هل أدّت الأداة أداءً حسنًا فحسب، وعلوم الحاسوب و[[educational-policy-ai|السياسة التعليمية]] و[[ethics|الأخلاقيات]] و[[equity-in-ai-education|الإنصاف]]. وهذه الصفحة مقدّمة للمجال وخريطة لكل مفهوم تغطيه قاعدة المعارف.
 
 ## أسئلة للتفكير
 
@@ -128,7 +128,7 @@ connected_notebooks:
 - **العلوم الإنسانية والفنون:** [[humanities-education|تعليم العلوم الإنسانية]]، و[[arts-and-media-education|تعليم الفنون والإعلام]]، و[[music-education|تعليم الموسيقى]]، و[[writing-education|تعليم الكتابة]]، و[[reading-education|تعليم القراءة]]، و[[language-learning|تعلّم اللغات]] و[[english-education|تعليم الإنجليزية (EAP/EFL/ESL)]].
 - **العلوم الاجتماعية:** [[social-sciences-education|تعليم العلوم الاجتماعية]]، و[[civic-and-political-education|التربية المدنية والسياسية]]، و[[business-education|الأعمال والاقتصاد والإدارة]] و[[environmental-education|التعليم البيئي]].
 - **العلوم والتقنية والهندسة والرياضيات:** [[stem-education|تعليم STEM]]، و[[science-education|تعليم العلوم]]، و[[math-education|الرياضيات]]، و[[statistics-and-data-science-education|الإحصاء وعلم البيانات]]، و[[physics-education|الفيزياء]]، و[[chemistry-education|الكيمياء]]، و[[biology-education|الأحياء]]، و[[cs-education|علوم الحاسوب]]، و[[engineering-education|الهندسة]] و[[information-technology|تقنية المعلومات]].
-- **المهن:** [[professions-education|تعليم المهن]]، و[[medical-education|الطب والمهن الصحية]]، و[[nursing-education|التمريض]]، و[[legal-education|التعليم القانوني]]، و[[teacher-education|إعداد المعلّمين]]، و[[design-education|تعليم التصميم]] و[[libraries|المكتبات وعلوم المعلومات]].
+- **المهن:** [[professions-education|تعليم المهن]]، و[[medical-education|الطب والمهن الصحية]]، و[[nursing-education|التمريض]]، و[[legal-education|التعليم القانوني]]، و[[teacher-education|إعداد المعلّمين]]، و[[design-education|تعليم التصميم]] و[[libraries|المكتبات وعلوم المعلومات]]. ويجلس إلى جانبها عنقود [[writing-education|الكتابة والتواصل]] — [[composition|التأليف]]، و[[creative-writing|الكتابة الإبداعية]]، و[[technical-and-professional-writing|الكتابة التقنية والمهنية]]، و[[speaking-and-presentation|التحدّث والعرض]] — لأن هذه الأنواع تُقيَّم في كل برنامج لا داخل عنقود واحد.
 
 والعنقود الذي تقع فيه المادة يحدّد أيضًا أي صفحة تملك أدلّتها. فـ[[vocational-education|التعليم والتدريب المهني]] مُدرَج تحت المستويات لا هنا، لأنه يسمّي مسار مؤهل أكثر مما يسمّي تخصصًا.
 

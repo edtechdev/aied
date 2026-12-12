@@ -8,7 +8,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-12-10T22:52:00-05:00"
+updated: "2026-12-12T16:41:42-05:00"
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026]
 ---
@@ -133,6 +133,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 الأطر ليست دليلًا. وهي مُستعارة في الأغلب من سياقات ما قبل النماذج اللغوية الكبيرة وموطَّنة من قِبل من يطبّقها، ويمكنها أن تعمل بوصفها علامة تجارية، وتدعو النماذج المرحلية إلى تبنيّ قائم على خانات اختيار يُبلّغ عن حركة عبر مستويات لا عن تعلّم. ويجب أن تُقرأ الدعاوى المستندة إلى إطار إلى جانب [[limitations-in-aied-research|القيود المستعرضة للمجال]]، و[[assessment-validity|صحة]] كل ما قاس النتيجة، والحدود المعروفة لـ [[self-report-measures|التقرير الذاتي]].
 
 ومع ذلك يمكن أن يكون التوافق بين الآلية والنظرية حاسمًا: إذ وجد توليف موضوعي لـ 55 دراسة في [[game-based-learning|التعلّم القائم على الألعاب]] المدعوم بالذكاء الاصطناعي أن الفعالية تحددت بما إذا كانت آلية الذكاء الاصطناعي تُنفّذ البيداغوجيا التي كان يُفترض أن تخدمها لا بتطور الخوارزمية ([[ai-game-based-learning-systematic-review-2026|كشارجي ويورت (2026)]]).
+
+تُصنّف مراجعة تكاملية نقدية كيف تستوعب الأطر التعليمية الذكاء الاصطناعي في خمسة أنماط: التطبيق، والتحديد السياقي، وتوسيع البناء، وإعادة التشكيل العلائقي، والتركيب الخاص بالذكاء الاصطناعي ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas وKotsis]]). ويترقّق الدعم كلما كبر الادّعاء. فالنمطان الأولان يستندان إلى عروض وإعادة تعريفات، والتوسيع إلى تطوير مقاييس وإجماع الخبراء، والأخيران إلى الحجة وحدها.
 
 ## المفاهيم الخاطئة الشائعة
 

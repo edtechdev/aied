@@ -6,7 +6,7 @@ foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-12T16:42:15-05:00"
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
 ---
@@ -51,9 +51,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **النماذج اللغوية الكبيرة (LLMs).** وهي العمود الفقري الحسابي لمعظم [[ai-education|أنظمة التعليم بالذكاء الاصطناعي]] الحديثة — تُنتج [[llm|النماذج اللغوية الكبيرة]] نصوصًا شبيهة بالبشر للتدريس والتقويم وتوليد المحتوى، وهي أكثر تقنية استُشير بها في قاعدة المعارف. ويُكيِّف [[llm-training-and-fine-tuning|التدريب والضبط الدقيق]] النماذج اللغوية الكبيرة العامة للاستخدام التعليمي.
 - **الذكاء الاصطناعي التوليدي.** وهو الفئة الأوسع من الأنظمة التي تُنتج نصوصًا وشيفرات وصورًا ومحتوى آخر — و[[generative-ai|الذكاء الاصطناعي التوليدي]] (المدفوع بالنماذج اللغوية الكبيرة في الأساس) هو التقنية التي تقف خلف موجة أبحاث [[ai-education|التعليم بالذكاء الاصطناعي]] الحالية. انظر أيضًا [[multimodal|النماذج متعدّدة الوسائط]] (نصّ وصورة وصوت) و[[simulation|المحاكاة]].
 - **الروبوتات والأنظمة [[embodied-learning|المُجسَّدة]].** تُضيف [[educational-robotics|الروبوتات في التعليم]] حضورًا مُجسَّمًا و[[community-of-inquiry|اجتماعيًا]] في الغالب — أطقمًا قابلة للبرمجة لـ[[computational-thinking|التفكير الحسابي]] وروبوتات إنسانية/اجتماعية للتدريس و[[storytelling-in-education|السرد]] ولعب الأدوار. والروبوتات خيط تقني متميّز يتقاطع مع [[agentic-ai|الذكاء الاصطناعي الوكيلي]] وتصميم [[human-in-the-loop-ai|بمشاركة الإنسان]].
+- **البيئات المحاكاة والمختبرات عن بُعد.** توفّر [[simulation|المحاكاة]] و[[virtual-and-augmented-reality|البيئات الغامرة]] تدريبًا يكون في غير ذلك مكلفًا أو غير آمن أو غير متاح؛ و[[virtual-labs|المختبرات الافتراضية وعن بُعد]] هي الحالة المختبرية، حيث يلزم للبرمجية أن تعيد إنتاج الجهاز والاستدلال الذي وُجد الجهاز ليعلّمه معًا.
 - **الأنظمة القائمة على المعرفة.** تمثّل [[knowledge-graph|الرسوم البيانية المعرفية]] و[[educational-nlp|معالجة اللغة الطبيعية التعليمية]] معرفة المجال وتعالجها، مقترنةً بالنماذج اللغوية الكبيرة على نحو متزايد للتدريس المُؤصَّل والقابل للتفسير.
 
-تصنيف قائم على الوظائف يسافر أبعد في تطوير المعلّمين المهني من قائمة معماريات النماذج. نظّم [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic وAnsaf وMassey (2025)]] حلقة عمل ليوم واحد لتسعة مدرّسين في المدارس الثانوية حول ست عائلات من تطبيقات الذكاء الاصطناعي — التصنيف، والتعرّف، والذاكرة، واتخاذ القرار، والتحسين، والتنبؤ — مقترنةً كلًّا منها بتطبيق يستخدمه المدرّسون فعلًا، من تصفية الرسائل المزعجة إلى التسجيل الائتماني. وصل المدرّسون متباينين عمّا إذا كان الذكاء الاصطناعي تهديدًا، إذ قال 40% بذلك وبقي 40% غير مترجّحين، وأبلغ كل مشارك أنه تعلّم شيئًا جديدًا. والوحدة المنظمة هي ما يفعله النظام، وهو ما يستطيع المدرّس التعرف إليه في أداة صفّية دون معرفة كيف دُرِّب.
+تصنيف قائم على الوظائف يسافر أبعد في [[educational-development|تطوير المعلّمين المهني]] من قائمة معماريات النماذج. نظّم [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic وAnsaf وMassey (2025)]] حلقة عمل ليوم واحد لتسعة مدرّسين في المدارس الثانوية حول ست عائلات من تطبيقات الذكاء الاصطناعي — التصنيف، والتعرّف، والذاكرة، واتخاذ القرار، والتحسين، والتنبؤ — مقترنةً كلًّا منها بتطبيق يستخدمه المدرّسون فعلًا، من تصفية الرسائل المزعجة إلى التسجيل الائتماني. وصل المدرّسون متباينين عمّا إذا كان الذكاء الاصطناعي تهديدًا، إذ قال 40% بذلك وبقي 40% غير مترجّحين، وأبلغ كل مشارك أنه تعلّم شيئًا جديدًا. والوحدة المنظمة هي ما يفعله النظام، وهو ما يستطيع المدرّس التعرف إليه في أداة صفّية دون معرفة كيف دُرِّب.
 
 ## التقنيات والطرائق
 

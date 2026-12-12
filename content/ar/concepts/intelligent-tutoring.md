@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -31,7 +31,7 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
-updated: "2026-12-10T21:08:48-05:00"
+updated: "2026-12-12T16:41:57-05:00"
 connected_concepts: [scaffolding, adaptive-learning, cognitive-diagnosis, llm, student-modeling, knowledge-tracing, feedback, ai-feedback-quality, socratic-method, personalized-learning, self-regulated-learning, generative-ai, ai-education, metacognition, pedagogical-safety, privacy, educational-policy-ai, guardrails, k-12, speech-and-voice-technologies]
 connected_articles: [tararina-its-educational-achievement-systematic-review-2026, rai-calibrating-tutor-initiation-2026, rotter-access-timing-scaffolding-2026, west-spark-support-clarity-asynchronous-2026, owston-ai-tutor-pro-pedagogy-privacy-trust-2026, leite-its-k12-meta-analysis-2025, learnlm-eedi-expanded-rct-2026, cen-sonkar-muse-llm-tutors-multi-solution-2026, ai-proof-learning-cognitive-offloading-2026, tutor-case-bench-challenging-behaviors-2026, visual-access-proactive-ai-tutoring-handwritten-math-2026, rho-disengaged-conversational-behaviors-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai-standardized-patient-scaffolding-medical-2026, ko-hughes-vsd-student-centered-its-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, deceptive-overgeneralization-adaptive-learning-2026, turano-ai-tutoring-not-a-monolith-2026, real-time-ai-feedback-technical-skills-2026, mishra-control-vs-agency-history-2025, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, yasir-llm-tutoring-agents-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, measuring-llm-tutors-teach-vs-solve, ai-tutoring-quality-k12-methodologies-2026, zhang-tutormoments-2026, graph-its-adaptive-algorithms-2026, adaptive-scaffolding-cognitive-engagement-its, stanford-evidence-base-ai-k12-2026, hazra-safetutors-pedagogical-safety-2026, kar-mathbuddy-affective-math-tutoring-2025, virtual-tutoring-computer-assisted-learning-takeup-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, pradeesh-outcome-knowledge-tracing-affinity-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, ai-tutoring-micro-rct-gcse-science-2026, misconception-acquisition-dynamics-llms-2026, studentbench-ai-human-tutoring-gre-2026, guardrails-ai-teaching-assistants-programming-2026, liu-course-integrated-ai-tutoring-rct-2026, guided-ai-tutor-impasse-resolution-2026, lyu-data-driven-redesign-tutoring-2026, regulatutor-long-term-personalized-tutoring-2026, alam-goblins-math-platform-2026, llm-tutors-process-synthesis-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, multi-sourced-ai-tutor-non-native-english-2026, wu-hybrid-human-ai-tutoring-architecture-2026, gnadlinger-educator-perspectives-its-design-2026, asher-llm-tutoring-scaffolded-error-correction-2026, muttineni-llm-tutor-cross-session-leakage-2026, li-ai-vs-human-tutor-mathematics-2026, robledo-ai-tutoring-foundational-literacy-2026, hooshyar-neuro-symbolic-ai-education-third-wave-2026, nguyen-deepe-f-vietnamese-agentic-llm-2026, watanabe-dialogue-format-learner-characteristics-2026]
 ---
@@ -202,6 +202,9 @@ connected_articles: [tararina-its-educational-achievement-systematic-review-2026
 يدرس بحثان جديدان مَن يتحكّم في توقيت المساعدة، ولا يجد أيٌّ منهما مكسبًا بسيطًا. في تجربة مضبوطة مع 90 طالبًا، لم يُنتج الشروع الاستباقي للمدرّس مكسبًا متوسطًا على الدعم التفاعلي (نمو الكفاءة CT في pseudocoding بـ.14 مقابل .13، p = .81) وتفاعل سلبًا مع الكفاءة الأولية (β = −0.48) ([[rai-calibrating-tutor-initiation-2026|Rai وآخرون، 2026]]). وسياسة تعلّم معزز قرّرت متى يستطيع الطلاب فتح نموذج لغة كبير سجّلت 5.11 في اختبار بعدي غير معانى مقابل 4.03 مع الوصول غير المقيد (t(71) = 2.51، p = .014، d = 0.59) ولم تختلف اختلافًا معتبرًا عن عدم الوصول كليًا ([[rotter-access-timing-scaffolding-2026|Rotter وآخرون، 2026]]).
 
 **ترث تقديرات الإتقان كل ما يتركه النموذج خارج حسابه.** تتبّع تتبّع المعرفة البيزي على سنتين من سجلات MATHia لـ8,549 طالبًا فجوة حقيقية في إتقان الإجابة الأولى بين القرّاء الناشئين وغير الناشئين، .687 مقابل .776، وتنبّأ بالفجوة نفسها تقريبًا ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al., 2026]]). وبدت مقاييس الإنصاف المجمّعة معتدلة، بالتكافؤ الإحصائي عند -0.077، لكن مهارات فردية كتطبيق الأسس أنتجت فجوات تنبّؤ 26%. فلم يصنع نموذج تتبّع المعرفة الحرمان، بل أعاد إنتاج صعوبة قراءة لم ينمذجها قط، وهذا يكفي لجعل تسلسل الممارسة خاطئًا لهؤلاء الطلاب.
+
+
+عُرضت دروس حوارية مولَّدة بنموذج لغوي كبير وصوت مُحوَّل من نصّ في ثلاثة تنسيقات — معلّم-طالب، وطالب-طالب، ومعلّم-معلّم — على 222 طالبًا في السنة الأولى من المرحلة الثانوية ([[watanabe-dialogue-format-learner-characteristics-2026|Watanabe وآخرون]]). ولم تظهر تفاعلات مع خصائص المتعلّمين إلا في الدافعية؛ ولم تختلف تقديرات الفهم بحسب التنسيق، ولم يُتخذ أي مقياس موضوعي أو مؤجَّل. فالتنسيق متغيّر تصميمي لا قاعدة مطابقة.
 
 ## المفاهيم الخاطئة الشائعة
 

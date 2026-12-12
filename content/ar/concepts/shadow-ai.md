@@ -1,7 +1,7 @@
 ---
 title: الذكاء الاصطناعي الظلي
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-12-10T23:05:00-05:00"
+updated: "2026-12-12T16:25:45-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,14 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 ويمكن لرؤساء الأقسام بناء دعم الزمالة الذي أتاح لبعض المعلمين تطوير حدود وترك آخرين بلا حدود. فالفجوة التي تبدأ توظيفًا تصير فرقًا في ما يُطلب من الطلاب فعله.
 
+## الموارد المرتبطة
+
+ثلاثة مصادر تعالج الذكاء الاصطناعي الظلي مباشرة ولا يمكن استيعابها هنا: دراستان مغلقتا الوصول ومقال تجاري واحد. وهي مربوطة لا مُستيعَبة، لذا لا يستند أي ادعاء هنا إلى نتائجها.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett وYang، *Computers in Human Behavior*، المقال 109243، نوفمبر 2026. أدلة مسح من مستخدمي الذكاء الاصطناعي في أماكن العمل حديثًا، مع كون العادة تحمل أكبر وزن أهمية نسبية وارتباط الدفع الشخصي للأدوات بارتفاع الذكاء الاصطناعي الظلي.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann، *Campus Technology*، فبراير 2026. حجّة ممارس بأن الاستخدام غير المرخَّص يُبلّغ عن حاجة غير مُلباة: أعضاء هيئة تدريس يصوغون خطط دروس، وباحثون يشغّلون وحدات معالجة رسومية سحابية على بطاقات الأقسام، وموظفون يلصقون بيانات حساسة في أدوات استهلاكية لأن المسار المعتمد كان أبطأ.
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan وزملاؤه، Springer، 2026. PLS-SEM على 214 موظفًا في القطاع العام، معاملةً الذكاء الاصطناعي الظلي كالآلية التي تربط شروط الحوكمة بالاستخدام المسؤول.
+
 ## المفاهيم الخاطئة الشائعة
 
 **«الذكاء الاصطناعي الظلي مجرد اسم جديد لتقنية المعلومات الظلية.»** ترسم الدراسة الألمانية التمييز: فمخاطر تقنية المعلومات الظلية تعلق بالبنية التحتية، بينما مخاطر الذكاء الاصطناعي الظلي تعلق بالمحتوى والحكم وسجل ما أُنتِج.
@@ -107,11 +115,3 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 **يصل الطلاب إليه من طريق مختلف.** ذُكر Grammarly في مقابلات ليفربول بوصفه أداة قواعد وصقل لا [[generative-ai|أداة ذكاء اصطناعي]]، ويلاحظ التقرير أن كثيرًا من الطلاب قد لا يعرفون أن مثل هذا البرنامج يتضمّن ذكاءً اصطناعيًا أصلًا، فاستخدام يوجب [[ai-use-disclosure|الإفصاح]] قد يقع دون أن يعرفه أحد استخدامًا للذكاء الاصطناعي. سبع مقابلات و331 تعليقًا نصيًا حرًّا لا تستطيع تقدير حجم المشكلة؛ بل تحدّد الآلية، وهي فجوة تعريفية لا إخفاء. فالأداة لم تُعتمد قط، ولم يقرّر أحد إخفاءها ([[hands-ai-or-nay-student-benefits-limitations-2026|هاندز وزملاؤه، 2026]]).
 
 **«التدريب على الوعي يحلها.»** استخدم 94% الأدوات وعرف 54% السياسة، ولم تُغلق فجوة الأربعين نقطة حين أُخبر الناس. وما يغلقها بديل قابل للاستخدام له مسار اعتماد قصير.
-
-## الموارد المرتبطة
-
-ثلاثة مصادر تعالج الذكاء الاصطناعي الظلي مباشرة ولا يمكن استيعابها هنا: دراستان مغلقتا الوصول ومقال تجاري واحد. وهي مربوطة لا مُستيعَبة، لذا لا يستند أي ادعاء هنا إلى نتائجها.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett وYang، *Computers in Human Behavior*، المقال 109243، نوفمبر 2026. أدلة مسح من مستخدمي الذكاء الاصطناعي في أماكن العمل حديثًا، مع كون العادة تحمل أكبر وزن أهمية نسبية وارتباط الدفع الشخصي للأدوات بارتفاع الذكاء الاصطناعي الظلي.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann، *Campus Technology*، فبراير 2026. حجّة ممارس بأن الاستخدام غير المرخَّص يُبلّغ عن حاجة غير مُلباة: أعضاء هيئة تدريس يصوغون خطط دروس، وباحثون يشغّلون وحدات معالجة رسومية سحابية على بطاقات الأقسام، وموظفون يلصقون بيانات حساسة في أدوات استهلاكية لأن المسار المعتمد كان أبطأ.
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan وزملاؤه، Springer، 2026. PLS-SEM على 214 موظفًا في القطاع العام، معاملةً الذكاء الاصطناعي الظلي كالآلية التي تربط شروط الحوكمة بالاستخدام المسؤول.

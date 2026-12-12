@@ -1,7 +1,7 @@
 ---
 title: دعم الطلاب ونجاحهم
 created: "2026-10-12T16:00:00-04:00"
-updated: "2026-12-10T22:51:00-05:00"
+updated: "2026-12-12T16:25:28-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -37,7 +37,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/student-support-and-success
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
 connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026, beyond-helpline-number-students-safer-gpai-2026, martinez-martinez-valuable-resources-feature-selection-2026]
@@ -84,7 +84,9 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 
 ## من التنبؤ إلى الدعم
 
-التنبؤ بالمخاطر — أنظمة الإنذار المبكر، ونماذج الانسحاب، ومصنّفات الخطر — هو أرض [[learning-analytics|تحليلات التعلّم]] في قاعدة المعارف هذه، وتُعالج *التحليلات التنبؤية* على أنها الشيء نفسه. وعمل النمذجة معتبر: فتُحدِّد المصنّفات المُشرَفة الطلاب قبل الانسحاب من سجلات الأداء الأكاديمي والخصائص الديموغرافية والتسجيل ([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]])؛ ويجمع إطار ذو طبقتين سجلات سلوك Codeforces (n = 1,816) ببيانات مسح نفسي اجتماعي من عشر جامعات للتنبؤ بالتسرّب في البرمجة التنافسية ([[predicting-attrition-competitive-programming|Alam et al., 2026]])؛ وتتنبّأ بنية اتحادية بالأداء والانسحاب بين المؤسسات دون مشاركة بيانات الطلاب الخام، ببلوغ AUC = 0.918 على OULAD مقابل 0.925 مركزية ([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). ويمدّت visions تعليم الدقة المنطقَ إلى التوائم الرقمية للطالب و«نجاح الطلاب الوقائي» ([[precision-education-student-digital-twins-2026|Han et al., 2026]]).
+التنبؤ بالمخاطر — أنظمة الإنذار المبكر، ونماذج الانسحاب، ومصنّفات الخطر — هو أرض [[learning-analytics|تحليلات التعلّم]] في قاعدة المعارف هذه، وتُعالج *التحليلات التنبؤية* على أنها الشيء نفسه. وعمل النمذجة معتبر: فتُحدِّد المصنّفات المُشرَفة الطلاب قبل الانسحاب من سجلات الأداء الأكاديمي والخصائص الديموغرافية والتسجيل ([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]])؛ ويجمع إطار ذو طبقتين سجلات سلوك Codeforces (n = 1,816) ببيانات مسح نفسي اجتماعي من عشر جامعات للتنبؤ بالتسرّب في البرمجة التنافسية ([[predicting-attrition-competitive-programming|Alam et al., 2026]])؛ وتتنبّأ بنية اتحادية بالأداء والانسحاب بين المؤسسات دون مشاركة بيانات الطلاب الخام، ببلوغ AUC = 0.918 على OULAD مقابل 0.925 مركزية ([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). ويمدّت visions تعليم الدقة المنطقَ إلى التوائم الرقمية للطالب و«نجاح الطلاب الوقائي» ([[precision-education-student-digital-twins-2026|Han et al., 2026]]). ويمكن أن يجري التنبؤ دون خصائص ديموغرافية على الإطلاق أيضًا: فعلى سجلات مقررات الجامعة المفتوحة (28,785 طالبًا، 22 مقررًا) بلغ غابة عشوائية مقيَّدة بعدد تفاعلات الموارد نحو 70% دقّة رباعية الاتجاهات بحلول المرحلة النهائية من المقرر، واستبعد المؤلفون جداول الخصائص الديموغرافية عن قصد لأسباب أخلاقية ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez وMontoliu وRemolar (2026)]]).
+
+والمقايضة صارخة — إذ ظلّت المراحل المبكّرة قرب 50% دقّة — فالنموذج الخالي من الخصائص الديموغرافية خيار أقلّ كلفة حَوكمةً، لا بديلًا مكافئًا.
 
 وما ينتمي *هنا* هو الخطوة التي تلي الدرجة: **تخصيص الدعم**. وتحدّد نتيجتان حدوده. أولًا: انقسام الترتيب مقابل المعايرة — فقد حافظت نماذج المخاطر الاتحادية على AUC الخاص بها تحت الانزياح التوزيعي بينما تحلّلت معايرتها تحلّلًا ملموسًا، وبذلك فإن نموذجًا ما زال يرتّب الطلاب ترتيبًا صحيحًا قد يكون مخطئًا بشأن مدى احتمال احتياج كل واحد منهم للمساعدة. ثانيًا: دراسة المُمكِّن: إذ حدّد تحليل دولفي وAHP/SNAP لسبيل التحليلات إلى التدخّل سبعة مُمكِّنات ورتّب **التوجّه الاستراتيجي المؤسسي** أعلاها (أولوية 0.2072) وأكثرها تأثيرًا في البقية (PageRank 0.2430)، مُحدِّدًا عنق الزجاجة في التخطيط المؤسسي لا في النماذج ([[learning-analytics-to-educational-interventions-2026|Svetec, Divjak & Kadoić, 2026]]). والتجمّع السلوكي لـ14,003 سجل طلابي في ستّ خصائص، مُقابَلًا بأشياء تعلّم موصى بها، هو طبقة التوصية التي يشير إليها هذا ([[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem et al., 2026]]).
 
@@ -120,6 +122,12 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 
 و[[learning-gains|مكاسب التعلّم]] هي عقدة القياس المجاورة: فمخرجاتها إدارية لا تعليمية، والاثنتان لا تتحرّكان معًا.
 
+## روبوتات المحادثة مقابل المواقع الإلكترونية للمعلومات المؤسسية
+
+تتولّى خدمات الطلاب على نحو متزايد الإجابة عن الأسئلة عبر مساعد حواري، واختبرت تجربة عشوائية في 2026 المفاضلة مباشرةً: بحث 299 بالغًا تتراوح أعمارهم بين 18 و25 عامًا عن خمس معلومات عن البرنامج إما عبر موقع الجامعة أو عبر مساعد GPT-4o مُستندًا إلى ملفات PDF للبرنامج. فكان الروبوت أسرع (312 ثانية مقابل 505 ثانية) وأدقّ (95.6% مقابل 78.5%، OR = 7.84)، وحصل على تقييم أفضل في كل مقياس إدراكي باستثناء النية السلوكية التي لم تختلف. ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
+
+والاستثناء هو الاستثناء المهم عمليًا: فعلى السؤال الذي يسأل عمّن يُتواصل معه بشأن تجاوز المقرر، فاز الموقع، 96.5% مقابل 85.2%. فالمعلومات المرتبطة بشخص أو مكتب مُسمًّى هي الموضع الذي لا يزال فيه الموقع القابل للتصفّح يتفوّق على الجواب المولَّد، لذا فالمساعد أنفع ما يُستخدم طبقةً فوق الموقع لا بديلًا عنه.
+
 ## المفاهيم الخاطئة الشائعة
 
 **«التنبؤ بالطلاب الذين سيتعثرون هو التدخّل.»** التنبؤ مُدخَل للدعم وليس دعمًا. ويَفصل النص بينهما عن قصد: فتذكير التسجيل وبرنامج الاستبقاء تدخّلان مختلفان بأدلة مختلفة، والبحث يشير إلى أن أحدهما لا يشتري الآخر. ولوحة إنذار مبكر تنتهي بدرجة أضافت قياسًا دون أن تضيف مساعدة.
@@ -129,9 +137,3 @@ connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-ena
 **«سلّم المخرجات ينهار: الانخراط هو الاستبقاء.»** كل درجة تقيس شيئًا مختلفًا — الاشتراك، والاستجابة، والمثابرة، والإتمام — وقد يحرّك برنامج الدرجات الدنيا ويترك العليا مسطّحة. والإبلاغ عن نسبة المستجيبين كنجاح يرتكب ذلك الاستبدال بالضبط.
 
 **«القلق على الإنصاف سبب للتوقف عن استخدام البيانات.»** بل هو سبب للتصرف على أساس الدرجات بعناية. فالتصرف على أساس متنبئ قد يوزّع الدعم وقد يوزّع الشك، والخطر يتركّز على الطلاب الذين يصنّفهم النموذج بأقل تفضيل — وهو ما يجعل العلاج حوكمةَ الاستخدام لا التخلي عن القياس.
-
-## روبوتات المحادثة مقابل المواقع الإلكترونية للمعلومات المؤسسية
-
-تتولّى خدمات الطلاب على نحو متزايد الإجابة عن الأسئلة عبر مساعد حواري، واختبرت تجربة عشوائية في 2026 المفاضلة مباشرةً: بحث 299 بالغًا تتراوح أعمارهم بين 18 و25 عامًا عن خمس معلومات عن البرنامج إما عبر موقع الجامعة أو عبر مساعد GPT-4o مُستندًا إلى ملفات PDF للبرنامج. فكان الروبوت أسرع (312 ثانية مقابل 505 ثانية) وأدقّ (95.6% مقابل 78.5%، OR = 7.84)، وحصل على تقييم أفضل في كل مقياس إدراكي باستثناء النية السلوكية التي لم تختلف. ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
-
-والاستثناء هو الاستثناء المهم عمليًا: فعلى السؤال الذي يسأل عمّن يُتواصل معه بشأن تجاوز المقرر، فاز الموقع، 96.5% مقابل 85.2%. فالمعلومات المرتبطة بشخص أو مكتب مُسمًّى هي الموضع الذي لا يزال فيه الموقع القابل للتصفّح يتفوّق على الجواب المولَّد، لذا فالمساعد أنفع ما يُستخدم طبقةً فوق الموقع لا بديلًا عنه.
