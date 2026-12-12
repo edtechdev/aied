@@ -1,7 +1,7 @@
 ---
 title: Secondary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-06T09:17:55-05:00"
+updated: "2026-12-12T15:30:00-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -18,9 +18,12 @@ ai_assist:
     role: revision
     date: "2026-12-06"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-12"
+    agent: hermes-agent
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
-connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027]
+connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
 ---
 
 > **Synthesis:** Secondary education is the band where [[generative-ai|generative AI]] use is ordinary and measured [[learning-gains|learning gains]] are smaller than the claims made for it. A two-year trial in ordinary middle schools produced about 0.06–0.08 SD a year, and the K-12 [[intelligent-tutoring|intelligent tutoring]] [[meta-analysis-systematic-review|meta-analysis]] about g = 0.27, because [[student-engagement|engagement]] and [[help-seeking|help-seeking]] bound the effect rather than model capability. Students prefer the tool that does more of the cognitive work, and [[ai-detection|detectors]] separate whole essays but not sentences. The evidence runs from exam revision through [[writing-education|writing]] and authorship to marking, detection, and the middle-school years where use outruns skepticism.
@@ -94,6 +97,8 @@ That is why the assessment question becomes what a completed product still certi
 - **A two-hour workshop changes behavior that self-reports miss.** Among 116 French students in grades 8–9, those who attended accepted underspecified prompts less often (51.5% vs. 66.7%) and asked a follow-up after a weak answer 59.2% of the time against 27.9%; their AI-literacy self-reports predicted neither ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **Purpose of use carries more than frequency.** Among 12,191 15-year-olds in four Chinese regions, shifting toward learning-oriented use was worth 5.8 PISA points at fixed frequency, while shifting toward summarizing and drafting cost 6.6 ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **A teen-directed instruction changes output more than a single test shows.** Nine model APIs in 648 simulated conversations with fictional 13-to-17-year-olds drew a 27.5% critical-failure rate. An instruction identifying the user as 13 to 17 and prioritizing real-world support more than halved it, from 31.1% to 11.5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Motivation gains in early adolescence carry a relational cost.** In 2,464 German students in grades 7–8, ChatGPT inside competency-based learning was associated with more autonomy and competence satisfaction but weaker relatedness ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

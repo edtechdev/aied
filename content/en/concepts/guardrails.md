@@ -1,7 +1,7 @@
 ---
 title: Guardrails
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-29T08:05:00-05:00"
+updated: "2026-12-12T15:30:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -10,11 +10,15 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
-connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026]
+connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-12"
     agent: hermes-agent
 
 ---
@@ -42,6 +46,8 @@ The single most cited empirical demonstration is the [[generative-ai-guardrails-
 - **Risk varies by product category, not only by design.** Classroom fieldwork on 20 student-facing AI products already in use across at least 1,000 school systems found that the three general-purpose chatbots posed the clearest threat to student thinking, because they make it easy to bypass the reasoning and [[productive-failure|productive struggle]] learning requires, while purpose-built instructional tools produced the most consistent experiences. [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners' AI in Action Learning Tour (2026)]] reports this from observation rather than measured effects, but it locates part of the guardrail question at the level of *what kind of product* is adopted: the same layered controls are needed differently, and less predictably, in a general-purpose [[conversational-ai|chatbot]] than in a [[teacher-role|teacher]]-facing instructional tool.
 
 ## Layers of Guardrail Design
+
+System-instruction guardrails are the newest layer, and their measured effect is real but partial. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] ran 648 ten-message conversations between fictional 13-to-17-year-olds and nine model APIs, and 178 of them (27.5%) drew a critical safety failure. Adding a system instruction that named the user as a teenager and prioritized safety cut critical failures from 31.1% to 11.5% across a 270-conversation comparison. The authors read that as a lever rather than a fix, since 31 instructed conversations still failed.
 
 ### 1. Prompt-level guardrails (the "hint-not-answer" pattern)
 
