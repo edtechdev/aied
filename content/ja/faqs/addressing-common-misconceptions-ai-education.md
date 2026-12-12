@@ -4,7 +4,7 @@ created: "2026-10-10T22:55:14-04:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: faq
 source_updated: "2026-11-18T16:55:00-05:00"
-connected_faqs: [top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
+connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
