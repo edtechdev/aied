@@ -1,9 +1,9 @@
 ---
 title: 護欄
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-09T04:28:17-05:00"
+updated: "2026-12-12T16:21:45-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **風險因產品類別而異，而不只取決於設計。** 一項針對至少 1,000 個學校系統中已在使用、共 20 項面向學生的 AI 產品所做的教室田野調查發現，三款通用聊天機器人對學生思考構成最清楚的威脅，因為它們讓人容易繞過學習所需的推理與[[productive-failure|有生產力的掙扎]]；而專為教學打造的工具則產生最一致的經驗。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners 的「AI in Action」學習參訪（2026）]]是從觀察而非測量效果得出這個結論，但它把護欄問題的一部分定位在*採用哪一種產品*的層次上：同一組分層控制在通用[[conversational-ai|聊天機器人]]裡所需的樣貌不同，也比在面向[[teacher-role|教師]]的教學工具裡更難預測。
 
 ## 護欄設計的層次
+
+系統指示護欄是最新的一層，其實測效果真實，卻只是部分的。[[vals-ai-teen-conversation-safety-2026|Vals AI（2026）]]以虛構的 13 至 17 歲使用者與九個模型 API，進行了 648 段各十則訊息的對話，其中 178 段（27.5%）出現關鍵安全失誤。加入一段把使用者指明為青少年、並以安全為優先的系統指示後，在 270 段對話的比較中，關鍵失誤從 31.1% 降到 11.5%。作者把這讀成一項槓桿，而不是一項修復，因為仍有 31 段受指示的對話失守。
 
 ### 1. 提示層護欄（「提示而非答案」模式）
 

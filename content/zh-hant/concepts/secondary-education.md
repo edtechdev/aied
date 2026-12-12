@@ -1,9 +1,9 @@
 ---
 title: 中等教育
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-12T16:21:45-05:00"
 translation_of: "concepts/secondary-education"
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -92,6 +92,8 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - **兩小時的工作坊改變了自陳報告看不到的行為。** 在 116 名 8–9 年級的法國學生中，參加者較少接受界定不清的提示（51.5% 對 66.7%），並在得到薄弱答案後有 59.2% 的情況會追問，對照組為 27.9%；而他們的 AI 素養自陳報告對這兩者都沒有預測力（[[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc 等人（2026）]]）。
 
 - **使用目的比使用頻率更有份量。** 在中國四個地區的 12,191 名 15 歲學生中，在頻率固定的情況下，轉向以學習為導向的使用價值 5.8 個 PISA 分數，轉向摘要與代筆則損失 6.6（[[wu-genai-scientific-literacy-china-2026|Wu 等人（2026）]]）。
+
+- **針對青少年設計的指示，改變輸出的幅度超過單一測驗所能顯示。** 九個模型 API 在 648 段與虛構 13 至 17 歲使用者的模擬對話中，出現 27.5% 的關鍵失誤率。一段把使用者標明為 13 至 17 歲、並以真實世界的支持為優先的指示，把它減少了一半以上，從 31.1% 降到 11.5%（[[vals-ai-teen-conversation-safety-2026|Vals AI（2026）]]）。
 
 - **青春期早期的動機成效帶有關係性的代價。** 在 2,464 名 7–8 年級的德國學生中，能力本位學習中的 ChatGPT 與更高的自主性及勝任感滿意度相關，但與較弱的關係感相關（[[student-motivation-need-satisfaction-genai-sdt-2026|Schweder 等人（2026）]]）。
 

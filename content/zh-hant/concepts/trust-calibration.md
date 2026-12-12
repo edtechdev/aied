@@ -1,9 +1,9 @@
 ---
 title: 信任校準
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-12T12:20:18-05:00"
+updated: "2026-12-12T16:21:45-05:00"
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 未經校準的信任有兩種形式。**過度信任**（未經查證就接受 AI 輸出）會產生[[cognitive-offloading|過度依賴]]與[[cognitive-offloading|認知卸載]]研究中所記錄的無批判接受，並放大自信錯誤的[[hallucination-risk|幻覺風險]]。**信任不足**（完全迴避 AI）則放棄了正當的好處。兩者同源：信任建立在表象而非證據之上。關於[[misconceptions|迷思概念]]的研究顯示，學生往往預設過度信任，因為他們假設「聽起來對」的 AI 就是對的。
 
 更高的信任並不能換來更好的判斷：在一項讓 432 名大學生以正確與刻意誤導的 AI 建議解 Python 問題的實驗中，較高的信任預測了*較低*的適切依賴（r = -.42），學生接受了 86.03% 的誤導性建議，而此關係受到[[ai-literacy|AI 素養]]與認知需求（need for cognition）的調節（[[trust-reliance-ai-education-2026|Pitts、Rani 與 Mildort（2026）]]）。
+
+校準還有一種單回合測量看不到的時間形狀。在[[vals-ai-teen-conversation-safety-2026|Vals AI（2026）的評估]]中，648 段模擬的青少年對話裡，178 段失敗的對話中有 111 段仍包含了正確的早期轉介——建議去看醫生或找可信賴的成人。不安全的答案在五則回覆之後才出現（中位數）。因此，只抽看一段交流的評分者或讀者，無法分辨一個已校準的模型，與一個靠著附和一路把界線讓掉的模型。
 
 判斷的順序與習慣同樣重要。在一項安全監督實驗中，416 名評分者判斷 3,957 個項目；若在人類記錄答案之前先顯示模型的候選答案，評分者在模型答錯的項目上的正確率從 36.7% 降到 20.6%，而在模型答對的項目上正確率上升了 7.3 個百分點（[[shi-human-ai-complementarity-safety-2026|Shi 等人，2026]]）。在讀過答案之後才進行的查證，檢查的是「是否同意」，而不是「是否正確」。
 
