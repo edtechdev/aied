@@ -1,22 +1,24 @@
 ---
-title: Mündliche Prüfung
+title: "Mündliche Prüfung"
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
+connected_resources: [code-viva]
 foundations: [critical-thinking]
 pedagogy: [scaffolding, metacognition]
 technology: [generative-ai, llm, speech-and-voice-technologies]
 assessment: [assessment, assessment-validity, authentic-assessment, automated-assessment, ai-detection, academic-integrity]
 ethics: [trust]
 audience: [instructors, administrators]
-connected_resources: [code-viva]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
+connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
+connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -30,8 +32,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
-connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -45,11 +49,13 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 - Reine-Sprache-Bewertung kann verbale Flüssigkeit mit konzeptuellem Verständnis verwechseln. Wenn eine lernende Person korrekt gestikuliert, aber das falsche Wort sagt, oder das richtige Wort sagt, ohne es zu verstehen, was genau misst Ihre Prüfung dann?
 - Jedes mündliche Design in diesem Korpus stößt an dieselbe Wand: Personal- und Raumzeit. Wenn die Restriktion achtundzwanzig Kontaktstunden pro Semester für fünfzehn Studierende ist, ist die ehrliche Antwort dann eine geringere Zahl verteidigter Aufgaben, ein größeres Lehrteam, oder ein anderes Format?
 
-## Einleitung
+## Einführung
 
 Mündliche Prüfung ist eines der ältesten Prüfungsformate und, für den größten Teil des letzten Jahrhunderts, eines der unmodischsten: schwer zu skalieren, schwer zu standardisieren, schwer in einem Einspruchsverfahren zu verteidigen. [[generative-ai|Generative KI]] hat ihr Geschick umgekehrt. Wenn eine schriftliche Einreichung auf Verlangen von einem Modell produziert werden kann, kollabiert der Prüfungswert des Artefakts, und die Aufmerksamkeit verschiebt sich zur Prüfung der Person. Eine lernende Person, die eine unbekannte Frage laut, in Echtzeit, beantworten muss, ist zumindest nachweislich anwesend und denkend.
 
 Diese Umkehrung ist jetzt über das Forschungskorpus sichtbar, aber ungleichmäßig. Einige Arbeiten behandeln die mündliche Prüfung als Politikantwort auf [[academic-integrity|akademische Integrität]], einige entwerfen ein automatisiertes System, um mündliche Leistung in großem Maßstab zu liefern oder zu bewerten, und einige fragen, was Rede selbst über Verständnis zeigen und nicht zeigen kann. Die unten verbundenen Seiten widersprechen sich darin, wie viel mündliche Prüfungen tatsächlich beweisen. Zusammen gelesen stützen sie eine engere und besser verteidigbare Behauptung als jene, die üblicherweise für sie erhoben wird.
+
+Das Prüfungsformat ist hier der Gegenstand. Menschen das gute Sprechen beizubringen — Probe, Coaching, Präsentationsgestaltung, Debatte — ist eine andere Frage mit eigener Evidenz, und sie liegt auf [[speaking-and-presentation|Sprechen und Präsentieren]]. Wo beide zusammentreffen, ist das Viva: Eine mündliche Prüfung ist auch eine Aufführung, und die Angst, die eine studierende Person mitbringt, ist dieselbe Angst, die Übungsstudien messen.
 
 ## Was eine Live-Leistung zertifizieren kann
 
@@ -107,8 +113,19 @@ Auch die Integritätsbegründung der Mündlichen ist zeitlich begrenzt: [[corbin
 
 - **Die Skalendecke ist die Gestaltungsrestriktion.** In einem Workshop mit 73 [[cs-education|Informatik]]-Lehrenden wurde mündliche und interaktive Prüfung als die stärkste verfügbare Evidenz individuellen Verständnisses und als die am wenigsten skalierbare Abhilfe berichtet. Die von Teilnehmenden beschriebenen Abmilderungen waren Verteilung und Stichprobenziehung: geteilte Tutoren-Pools, [[peer-assessment|Peer-Prüfung]] unterhalb einer [[summative-assessment|Abschlussprüfung]] gewichtet, und einen rotierenden Teil der Studierenden aufrufen ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 - **Maschinell bewertete Gespräche werden nachsichtig, wo der Interviewer Scaffolding leistet.** [[challen-conversational-assessment-chat-exams-2026|Challen und Zilles (2026)]] trennen einen für die [[rubrics|Bewertungsrubrik]] blinden Interviewer von einem verdeckten Bewerter; eine verblindete Neubewertung von 40 Versuchen stimmte zu 35% überein und vergab die Bestnote zweimal, wo der eingesetzte Bewerter sie 20-mal vergab.
-
 - Der Zeitpunkt gehört ins Design, nicht nur ins Format. In einer fünfzehnwöchigen Studie mit einer einzigen Gruppe im Foundation Year debattierten 54 Studierende auf CEFR A2 bis B1 wöchentlich und wurden in Woche 1, Woche 4 und am Ende anhand einer vierstufigen [[rubrics|Rubrik]] für gesprochene Argumentation bewertet. Zwei Bewertende mit Cohens Kappa 0,82 bewerteten vier Domänen getrennt, je 162 Beobachtungen, und die Domänen divergierten: Die Klarheit der Behauptung stieg von 2,10 auf 2,78, die Nutzung von Belegen verließ das Band von 2,14 bis 2,20 nie, und die logische Organisation fiel von 2,32 auf 2,05. Eine einmal gegebene mündliche Prüfung erfasst gerade die Domänen, die sich zu diesem Zeitpunkt im Semester zufällig bewegen ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+## Implikationen für die Praxis
+
+- **Lehrende.** Entscheiden Sie, was die mündliche Prüfung zertifiziert, bevor Sie ein Format wählen. Eine Aufgabe, in der Studierende eine Antwort auswählen, misst Wiedererkennen, nicht reaktives Sprechen, und das Format sollte aus dem Konstrukt folgen statt umgekehrt.
+- **Kurskoordination.** Kalkulieren Sie den Personalaufwand, bevor Sie das Format zusagen. Achtundzwanzig Kontaktstunden pro Semester für fünfzehn Studierende ist die Arithmetik, die Vivas selten hält, und hilfreich sind die KI-Nutzungen, die diese Kosten senken — Fragen aus der eigenen Abgabe jeder studierenden Person zu generieren, damit eine Lehrkraft sie prüft —, nicht die, die urteilen.
+- **Prüfende.** Folgen Sie den vier Glaubwürdigkeitsbedingungen bei der Stichprobenziehung: mehr als eine fragende Person, aufgezeichnete und überprüfbare Sitzungen, ein Einspruchsweg und eine zertifizierende Person, die nicht beraten hat. Eine Stichprobe aus der eigenen Arbeit der studierenden Person ist verteidigbar; alles abzudecken ist nicht bezahlbar.
+- **Programmleitung.** Behandeln Sie mündliche Werte als Moderationsproblem. Übereinstimmung zwischen Lehrenden und Modell von ICC 0.73 bei der Zwischenprüfung und 0.60 beim Abschluss ist keine Skala, die Sie ohne Prüfung über Kurse hinweg vergleichen können.
+- **Lehrkräfteentwicklung.** Üben Sie das Format, statt es zu beschwichtigen. Die Angst, die eine Verteidigung erzeugt, ist sozial und bewertend, daher leisten vorhersehbare Bedingungen und Übungsversuche mehr als ein allgemeiner Hinweis, die Prüfung sei nebensächlich.
+
+## Wo die Evidenz dünn ist
+
+Fast jedes Design hier ist ein Pilot in einem einzigen Kurs mit einer selbst ausgewählten Stichprobe, und die Formate unterscheiden sich in den Konsequenzen wie in der Technologie, was Format mit Konsequenz vermengt. Keine Studie begleitet Studierende über den Kurs hinaus, um zu sehen, ob die mündliche Prüfung verändert hat, was sie später können, und keine testet zwei Formate gegen dasselbe Konstrukt mit derselben Kohorte. Bias wird katalogisiert statt gemessen: Die Herausforderungen entlang Geschlecht, Ethnizität, Sprachhintergrund und Behinderung werden aus der Praxis benannt, und keine Studie in diesem Set berichtet eine Effektstärke für eine von ihnen. Die Reliabilitätswerte, die es gibt, stammen aus einem asynchronen Piloten und einem berufsbildenden Versuch, und keiner berichtet eine Generalisierbarkeitsstudie über Aufgaben, Bewertende und Anlässe hinweg, die das Design wäre, das ein für die Zertifizierung genutzter Wert bräuchte.
 
 ## Verbreitete Fehlvorstellungen
 

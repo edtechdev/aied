@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Multimodale KI
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
 connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
@@ -61,7 +65,7 @@ Multimodale KI ermöglicht Lernenden, Inhalte über Text, Bild, Audio und Video 
 - **Multimodales Assessment** verschiebt sich von Aufsätzen zu Artefakten, die Text, Bild, Audio und Video kombinieren, wobei Lehrende KI nutzen, um Erzeugung und Feedback zu [[scaffolding|gerüsten]] statt die eigene Produktion der lernenden Person zu ersetzen.([[multimodal-learning-genai|Varga-Atkins, 2026]])
 - **Modalitätswahl ist ein pädagogisches Urteil, kein Behälter.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]] argumentiert, dass die Wahl zwischen schriftlichen, mündlichen, digitalen und multimodalen Formaten entscheidet, was für Lernende möglich und für Bewertende sichtbar wird, und zählt kontrollierte Wahlmöglichkeit zwischen Modalitäten als generative Einschränkung statt als Verwaltungsdetail.
 - **Multimodales Komponieren der Lernenden als Gerüst für kritisches Denken trägt einen Trade-off.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]] zeigen, dass es, wenn Schülerinnen und Schüler der oberen Grundstufe schriftliche Erzählungen in KI-generierte Bilder und kurze Videos verwandeln, anhaltende Zuwächse in Interpretation, Analyse, Evaluation und Erklärung stützte —, aber nicht Inferenz. Weil die Visuals Geschichtsverstehen explizit machten, berichteten Studierende geringere Notwendigkeit, implizite Bedeutung aus Text allein zu inferieren; Peer-Kollaboration, nicht das multimodale Werkzeug, stellte Gelegenheiten für Inferenz wieder her. Der Wert multimodaler KI als Sinnstiftungspartner ist damit dimensionsspezifisch und hängt von [[learning-design|Instruktionsdesign]] ab, das die inferenzielle und [[self-regulated-learning|selbstregulatorische]] Arbeit bewusst wieder einführt, die die Externalisierung kurzschließen kann.
-- **Multimodale [[writing-education|Komposition]] der Lernenden als kritische KI-Kompetenz.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analysieren 90-Sekunden- bis 3-minütige Video-Public-Service-Ankündigungen von 22 Elftklässlerinnen und Elftklässlern zu selbstgewählten KI-[[ethics|Ethik]]themen — Überwachung durch schulregulierte Laptops und elektronische „Hall-Passes“, [[privacy|informierte Einwilligung]] und punitive algorithmische Anschuldigung —, als [[ai-literacy|kritische KI-Kompetenz]], vollzogen durch Komposition über bewegtes Bild, Ton, Text und die eigenen Körper der Studierenden. Über alle sieben Filme hinweg wurde Schaden als aus Mensch-Maschine-Verstrickung entstehend dargestellt statt aus dem Werkzeug allein (ein anthropomorphisierter „KI-Stalker“ wurde in drei von sieben von einem menschlichen Schauspieler gespielt), und 15 von 18 Einheitsende-Antworten sagten, Komposition habe ihr Verständnis von KI-Ethik verändert. Die Autoren argumentieren, multimodale Produkte *demonstrierten* und *kommunizierten* kritische Kompetenz sowohl —, produktive Artefakte, Reflexionen und bürgerschaftlicher Diskurs können als [[assessment|Assessment]]beleg dienen, den rein textliche Kompetenz strukturell übersieht.
+- **Multimodale [[composition|Komposition]] der Lernenden als kritische KI-Kompetenz.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analysieren 90-Sekunden- bis 3-minütige Video-Public-Service-Ankündigungen von 22 Elftklässlerinnen und Elftklässlern zu selbstgewählten KI-[[ethics|Ethik]]themen — Überwachung durch schulregulierte Laptops und elektronische „Hall-Passes“, [[privacy|informierte Einwilligung]] und punitive algorithmische Anschuldigung —, als [[critical-ai-literacy|kritische KI-Kompetenz]], vollzogen durch Komposition über bewegtes Bild, Ton, Text und die eigenen Körper der Studierenden. Über alle sieben Filme hinweg wurde Schaden als aus Mensch-Maschine-Verstrickung entstehend dargestellt statt aus dem Werkzeug allein (ein anthropomorphisierter „KI-Stalker“ wurde in drei von sieben von einem menschlichen Schauspieler gespielt), und 15 von 18 Einheitsende-Antworten sagten, Komposition habe ihr Verständnis von KI-Ethik verändert. Die Autoren argumentieren, multimodale Produkte *demonstrierten* und *kommunizierten* kritische Kompetenz sowohl —, produktive Artefakte, Reflexionen und bürgerschaftlicher Diskurs können als [[assessment|Assessment]]beleg dienen, den rein textliche Kompetenz strukturell übersieht.
 
 ### 2. Multimodales Tutoring und die Fähigkeitsgrenze
 

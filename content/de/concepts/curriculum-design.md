@@ -1,7 +1,7 @@
 ---
 title: Curriculum-Design
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -32,6 +32,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, business-education, learning-design, ai-literacy, scaffolding, educational-development, teacher-role, higher-ed, k-12, stem-education, cs-education, generative-ai, agentic-ai, metacognition, prompt-engineering, collaborative-learning, pedagogy, recommender-systems-and-learning-paths]
 connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeling-problem-generation-platform-2026, ai-particle-physics-education-redesign-2026, ai-video-dual-gatekeeping-2026, ase-26-agentic-software-engineering-curriculum, bursic-ai-residency-education-curriculum-2026, caruana-pre-university-ai-education-slr-2026, computing-assessment-genai-workshop-report-2026, critical-media-literacy-education-2026, curriculum-as-code-instructional-design-2026, finkelstein-principled-ai-education-2025, genai-curriculum-analytics-mapping-higher-ed-2026, hingle-collaborative-ai-literacy-2025, icet-ml-education-trust-2026, ithaka-sr-ai-skills-college-graduates-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, kharbach-k12-ai-literacy-frameworks-scoping-review-2026, learnai-just-in-time-ai-cocreation-university-2026, lee-ai-convergence-curriculum-korean-university-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, mcinnes-salvaging-constructive-alignment-genai-2026, mechanical-engineering-ai-curriculum-2026, niri-steam-ai-literacy-review-2026, refrain-amplify-genai-curriculum-2026, reshaping-cs-education-genai, rewriting-curriculum-genai-pedagogy-2026, rodafinos-llm-curriculum-audit-2026, rook-plumb-genai-curricula-student-insights-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, tracing-genai-literacy-interaction-patterns, workforce-readiness-smart-manufacturing-wrl-2026, ying-genai-journalism-assessment-2026, zhou-constructive-alignment-genai-business-2026, polanco-dewitte-curriculum-tailoring-premium-2025, dombrovskis-ed-ai-how-course-development-2026]
@@ -53,6 +57,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Einführung
 
 Curriculum-Design adressiert das *Was* von Bildung auf Programmebene und ergänzt [[learning-design|Lerndesign]], das das *Wie* auf Kursebene adressiert. Die Artikel in dieser Wissensbasis erkunden, wie KI Curricula über Fächer hinweg neu formt — von Softwaretechnik über Architektur bis zu grüner Bildung —, und wie Lehrende Curricula gestalten, die KI-Kompetenz einbetten, ohne die fachlichen Grundlagen zu opfern.
+
+Eine Architektur für KI-gestützte Kursentwicklung hält fest, welche Entscheidungen von der Lehrkraft stammten, welche vom Modell, und auf welcher Evidenz jede einzelne beruhte ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Ihre Prämisse ist, dass die Herkunft und nicht die Qualität der Ausgabe das ist, was erodiert, wenn ein Modell Lernziele, Materialien und Assessment nacheinander berührt. Der Beitrag stellt das Design vor und prüft ausdrücklich nicht, ob es einen Kurs verbessert.
 
 ## Zentrale Forschungsthemen
 

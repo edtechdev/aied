@@ -1,12 +1,12 @@
 ---
 title: Latent-Profile-Analyse
 created: "2026-09-20T12:39:59-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -17,6 +17,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [quantitative-research, mixed-methods-research, research-methods-aied, machine-learning, learning-analytics, student-modeling, educational-measurement, self-report-measures, differential-effects-across-learner-groups, technology-acceptance-model]
 connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psychological-adaptation-ai-japanese-learning-2026, liang-ai-learning-motivation-sdt-2026, trust-in-ai-psychological-profiles-ml-2026, teachers-ai-belief-profiles-talis-2024-2026]
@@ -66,11 +70,12 @@ Keine einzelne Statistik wählt die Lösung; der Korpus behandelt Retention als 
 - **Entropie.** Eine Zusammenfassung der Klassifikationssicherheit, näher an 1 bedeutet sauberere Zuordnung. Chen und Kolleginnen und Kollegen berichten 0,985 für vier Profile; Acquah und Kolleginnen und Kollegen berichten 0,816 für fünf Profile gegenüber 0,929 für vier, und schlagen selbst Konsolidierung für eine stabilere Gruppierung vor.
 - **[[explainable-ai|Interpretierbarkeit]] und Profilgröße.** Die Vertrauen-in-KI-Profilierungsstudie behielt drei Cluster, obwohl der Calinski–Harabasz-Index zwei bevorzugte, weil drei interpretierbar waren, und bemerkt, dass ein Silhouette-Koeffizient von 0,288 schwache oder grenzwertige Trennung signalisiert. Chen und Kolleginnen und Kollegen warnen, dass ihr kleinstes Profil (14,06 Prozent von 128 Fällen) instabil sein könnte, und das kleinste Profil der Ghana-Studie hält nur 23 Studierende, was die Autoren zum Mergen vorschlagen.
 - **Stabilität unter Resampling.** Bootstrap-Stabilität ist die ehrliche Prüfung, ob Profile in einer neuen Stichprobe wieder auftreten würden: der mittlere adjustierte Rand-Index war 0,385 für die ukrainische Sechs-Klassen-Lösung, aber 0,989 über 100 zufällige Initialisierungen in der Vertrauen-in-KI-Studie — dasselbe nominale Design, sehr verschiedenes Beweisgewicht.
-- **Bootstrap-Likelihood-Ratio-Tests (BLRT)** und der Lo–Mendell–Rubin-Test sind Standardbegleiter von BIC und Entropie in der weiteren Mischmodellliteratur, aber die Profilstudien in dieser Wissensbasis berichten sie nicht. Wo eine Seite nur BIC und Entropie berichtet, behandeln Sie die Klassenzahl als provisorisch.
+- **Bootstrap-Likelihood-Ratio-Tests (BLRT)** und der Lo–Mendell–Rubin-Test sind Standardbegleiter von BIC und Entropie in der weiteren Mischmodellliteratur, aber die Profilstudien in dieser Wissensbasis berichten sie selten. Wo eine Seite nur BIC und Entropie berichtet, behandeln Sie die Klassenzahl als provisorisch.
 - Entropie misst, wie sauber eine Lösung Fälle sortiert, nicht, wie viel sie erklärt. Eine Latent-Profile-Analyse des Engagements von 412 Studierenden mit [[generative-ai|generativer KI]] klassifizierte auf der Facettenebene sauberer als auf der Merkmalsebene — Entropie 0,983 gegenüber 0,891 — und ergab dieselben drei Profile mit anderen Anteilen, doch die Autoren berichten für kein Engagement-Outcome eine klare inkrementelle prädiktive Validität. Den Wert der feineren Lösung verorten sie in Profildifferenzierung und Beschreibung und nicht in Vorhersage. Die Zuordnung zu schärfen und die Vorhersage zu verbessern sind getrennte Leistungen, und nur die zweite rechtfertigt die Bevorzugung eines reicheren Modells, wenn das Ergebnis der Zweck der Analyse ist ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 
 - **Der Likelihood-Ratio-Check, den dieser Korpus sonst auslässt.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] behielten vier Profile (Entropie 0,824) aus 379 Betriebswirtschaftsstudierenden und berichteten die Lo–Mendell–Rubin-Entscheidung: signifikant bei vier (p = 0,035) und nicht signifikant bei fünf (p = 0,376).
 - **Retention verteidigt mit der Rivallösung und einem Likelihood-Ratio-Test.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] berichten, dass eine Vier-Profil-Lösung die 102 Studierenden etwas besser passte, aber nicht signifikant verbesserte und eine kleinste Klasse bei 12,7 Prozent beließ, sodass sie drei Profile (Entropie .89) behalten statt das numerisch besser passende Modell. Die verlierende Lösung und was sie disqualifizierte zu berichten ist das, was die behaltene Klassenzahl zu einem Urteil macht, das Lesende prüfen können, und das zweckgebaute 12-Item-KI-Nutzungsmaß der Studie — validiert an einer separaten Stichprobe von 85, die die Autoren als vorläufig bezeichnen — markiert die andere Grenze ihrer Evidenz.
+- **Ein restringiertes Modell kann verteidigt werden, indem man es freier refittet.** López-Costa und Kolleginnen und Kollegen berichteten BLRT-p-Werte, die bei benachbarten Lösungen an dieselbe Untergrenze gepinnt waren, sodass der Test fünf Profile nicht von sechs trennen konnte ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]]). Ihre Fünf-Profil-Lösung stammt aus dem Vergleich einer Nullkovarianz-Spezifikation (Entropie 0,914) mit einer freieren, die besser passte (BIC −1409,15 gegenüber −1305,93), aber acht Lehrkräfte in ihrer kleinsten Klasse beließ. Die modalen Zuordnungen stimmten zu 83,06% überein (adjustierter Rand-Index 0,554), weshalb zwei periphere Profile vorläufig blieben, statt sich als stabile Typen zu setzen.
 
 Berichten Sie die Vergleiche, nicht nur den Gewinner: eine Seite, die sagt „wir behielten fünf Profile“, ohne die Rivallösung, die Entropiewerte und die Größe des kleinsten Profils gibt Lesenden keine Möglichkeit, die Wahl zu beurteilen.
 

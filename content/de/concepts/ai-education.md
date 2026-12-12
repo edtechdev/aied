@@ -1,7 +1,7 @@
 ---
 title: KI in der Bildung
 created: "2026-09-22T14:35:11-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -45,14 +45,20 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 connected_concepts: [primary-education, secondary-education, undergraduate-education, graduate-education, pedagogical-patterns, ai-literacy, automation-bias, human-ai-collaboration, pedagogy, case-based-learning, metaphors-and-analogies, learning-theories, ai-technologies, discipline-specific-aied, assessment, feedback, stakeholders, learners, ai-ed-evaluation, research-methods-aied, ai-assisted-educational-research, governance, educational-policy-ai, equity-in-ai-education, learning-sciences, ethics, misconceptions, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, history-of-aied, philosophy-of-ai-in-education, theories-and-frameworks, theory-development-aied, sensor-and-gaze-analytics, ai-avatars-and-synthetic-instructors, civic-and-political-education]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-control-vs-agency-history-2025, genai-higher-education-systematic-review-2026, stanford-evidence-base-ai-k12-2026, genai-educational-outcomes-meta-analysis, perez-montesdeoca-genai-secondary-systematic-review-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026]
 connected_notebooks:
+  - title: "AI in Education"
+    url: https://notebooklm.link.google/YWqTAVViBwzo
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **KI in der Bildung (AIED)**: das breite, interdisziplinäre Feld, das künstliche Intelligenz auf Lehren und Lernen anwendet und ihr Design, ihren Einsatz, ihre Bewertung und ihre Folgen untersucht. Als Dachkonzept der Wissensbasis umfasst KI in der Bildung **KI für die Bildung** (KI nutzen, um Unterricht und Prüfen zu verbessern) und **Bildung über KI** (KI-Kompetenz und kritisches Verständnis aufbauen). Das Feld liegt an der Schnittstelle von Unterrichtstechnologie, [[learning-sciences|Lernwissenschaften]] – dem empirischen Forschungsfeld, das fragt, ob sich ein Lernender verändert hat, und nicht nur, ob ein Werkzeug funktioniert hat – Informatik, [[educational-policy-ai|Bildungspolitik]], [[ethics|Ethik]] und [[equity-in-ai-education|Gerechtigkeit]]. Diese Seite ist eine Einführung in das Feld und eine Karte zu jedem Konzept, das die Wissensbasis abdeckt.
+> **KI in der Bildung (AIED)**: das breite, interdisziplinäre Feld, das künstliche Intelligenz auf Lehren und Lernen anwendet und ihr Design, ihren Einsatz, ihre Bewertung und ihre Folgen untersucht. Als Dachkonzept der Wissensbasis umfasst KI in der Bildung **KI für die Bildung** (KI nutzen, um Unterricht und Prüfen zu verbessern) und **Bildung über KI** ([[ai-literacy-development|KI-Kompetenz]] und kritisches Verständnis aufbauen). Das Feld liegt an der Schnittstelle von Unterrichtstechnologie, [[learning-sciences|Lernwissenschaften]] – dem empirischen Forschungsfeld, das fragt, ob sich ein Lernender verändert hat, und nicht nur, ob ein Werkzeug funktioniert hat – Informatik, [[educational-policy-ai|Bildungspolitik]], [[ethics|Ethik]] und [[equity-in-ai-education|Gerechtigkeit]]. Diese Seite ist eine Einführung in das Feld und eine Karte zu jedem Konzept, das die Wissensbasis abdeckt.
 
 ## Fragen zum Nachdenken
 
@@ -78,7 +84,7 @@ Die Konzeptabdeckung der Wissensbasis wird von mehreren **Überblicksseiten** ge
 - **[[pedagogy|Pädagogik und Lehrstrategien]]**: die Überblicksseite dafür, wie Lehren geschieht: die Lehrmethoden und Strategien, in denen KI wirkt ([[active-learning|aktives Lernen]], [[collaborative-learning|kollaboratives Lernen]], [[project-based-learning|projektbasiertes Lernen]], [[problem-based-learning|problembasiertes Lernen]], [[experiential-learning|erfahrungsbasiertes Lernen]], [[game-based-learning|spielbasiertes Lernen]], [[worked-examples|bearbeitete Beispiele]], [[socratic-method|sokratische Methode]], [[scaffolding|Scaffolding]] und mehr), einschließlich des eigenen Kontexts [[online-teaching-and-learning|Online-Lehre und -Lernen]].
 - **[[learning-theories|Lerntheorien]]**: die Überblicksseite dafür, wie Lernen geschieht: die theoretischen Rahmenwerke ([[behaviorism|Behaviorismus]], [[cognitive-psychology|Kognitivismus]], [[constructivist|Konstruktivismus]], [[sociocultural-learning|soziokulturell]], kognitiv, [[motivation|motivational]]), die Design und Bewertung von KI prägen.
 - **[[ai-technologies|Technologien]]**: die Überblicksseite für die technische Ebene: die KI-Systeme ([[llm|LLMs]], [[generative-ai|generative KI]], [[multimodal|multimodale Modelle]], [[educational-robotics|Robotik]]) und Verfahren ([[rag|RAG]], [[prompt-engineering|Prompt-Engineering]], [[reinforcement-learning|bestärkendes Lernen]], [[llm-training-and-fine-tuning|Modelltraining]], [[agentic-ai|agentische Orchestrierung]]), die die AIED antreiben. Die Familie der Lernendenmodellierung, also [[knowledge-tracing|Knowledge Tracing]], [[cognitive-diagnosis|kognitive Diagnose]], [[simulating-students|Simulation von Lernenden]] und die Systeme, die sie nutzen ([[intelligent-tutoring|intelligentes Tutoring]], [[adaptive-learning|adaptives Lernen]], [[personalized-learning|personalisiertes Lernen]]), ist innerhalb dieses technischen Strangs unter der Überblicksseite [[student-modeling|Modellierung und adaptive Instruktion]] gebündelt.
-- **[[discipline-specific-aied|KI in den Fächern]]**: die Überblicksseite dafür, wie KI in den einzelnen Fächern eingesetzt wird (Mathematik, Physik, Sprachenlernen, Informatik, Schreiben, [[stem-education|STEM]], Ingenieurwesen, Wirtschaft, [[teacher-education|Lehrkräftebildung]], [[medical-education|Gesundheitsberufe]], [[humanities-education|Geisteswissenschaften und Künste]], [[arts-and-media-education|Kunst- und Medienbildung]], [[music-education|Musikbildung]], [[social-sciences-education|Sozialwissenschaften]], [[professions-education|berufsbezogene Bildung]], [[legal-education|Rechtswissenschaften]], [[libraries|Bibliotheks- und Informationswissenschaft]] und mehr), darüber hinaus der berufsbezogene und angewandte Strang, der gezeigte Praxis statt Korrektheit bewertet ([[nursing-education|Pflege]], Informationstechnik, berufliche Aus- und Weiterbildung, [[design-education|Designeducation]]) und die Bildungsstufen (K-12, Hochschulbildung, Erwachsenenbildung).
+- **[[discipline-specific-aied|KI in den Fächern]]**: die Überblicksseite dafür, wie KI in den einzelnen Fächern eingesetzt wird (Mathematik, Physik, Sprachenlernen, Informatik, Schreiben, [[stem-education|STEM]], Ingenieurwesen, Wirtschaft, [[teacher-education|Lehrkräftebildung]], [[medical-education|Gesundheitsberufe]], [[humanities-education|Geisteswissenschaften und Künste]], [[arts-and-media-education|Kunst- und Medienbildung]], [[music-education|Musikbildung]], [[social-sciences-education|Sozialwissenschaften]], [[professions-education|berufsbezogene Bildung]], [[legal-education|Rechtswissenschaften]], [[libraries|Bibliotheks- und Informationswissenschaft]] und mehr), darüber hinaus der berufsbezogene und angewandte Strang, der gezeigte Praxis statt Korrektheit bewertet ([[nursing-education|Pflege]], Informationstechnik, berufliche Aus- und Weiterbildung, [[design-education|Designeducation]]) und die Bildungsstufen (K-12, Hochschulbildung, Erwachsenenbildung). Daneben steht eine Gruppe zu [[writing-education|Schreiben und Kommunikation]] — [[composition|Composition]], [[creative-writing|kreatives Schreiben]], [[technical-and-professional-writing|technisches und professionelles Schreiben]] und [[speaking-and-presentation|Sprechen und Präsentation]] —, weil diese Genres in jedem Studiengang bewertet werden und nicht innerhalb eines einzelnen Fachs.
 - **[[assessment|Assessment]]** (mit den Strängen [[formative-assessment|formativ]], [[summative-assessment|summativ]], [[authentic-assessment|authentisch]], [[oral-assessment|mündlich]] und [[automated-assessment|automatisiert]]): die Überblicksseite dafür, wie KI Lernende bewertet und zugleich die Validität und Integrität des Prüfens verändert.
 - **[[feedback|Feedback]]**: die Überblicksseite dafür, wie Feedback erzeugt, vermittelt und genutzt wird: die Feedbackschleife, [[ai-feedback-quality|Feedback-Qualität]], [[feedback-literacy|Feedback-Kompetenz]] und seine Prüfkontexte ([[formative-assessment|formativ]], [[peer-assessment|Peer]], [[automated-assessment|automatisiert]]).
 - **[[stakeholders|Akteure in der KI-Bildung]]**: die Überblicksseite dazu, wer die Beteiligten sind: Lernende, [[teacher-role|Lehrende]], [[learning-design|Lerndesignerinnen und -designer]], [[administrator|Administration]] und [[educational-policy-ai|Politik]].

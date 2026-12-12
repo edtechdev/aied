@@ -1,7 +1,7 @@
 ---
 title: Pädagogiken und Lehrstrategien
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, online-teaching-and-learning, learning-theories, learning-sciences, learning-gains, learning-design, metaphors-and-analogies, active-learning, collaborative-learning, project-based-learning, case-based-learning, experiential-learning, game-based-learning, socratic-method, scaffolding, learning-by-teaching, self-regulated-learning, culturally-relevant-pedagogy, universal-design-for-learning, critical-pedagogy, teacher-role, teacher-ai-competency, ai-literacy, curriculum-design, higher-ed, k-12, llm-training-and-fine-tuning]
 connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-technology-second-teacher-knowledge-2026, wang-zhang-pedagogical-partnerships-genai-2026, ai-communities-of-inquiry-2026, instructional-guidance-genai-learning, generative-ai-guardrails-harm-learning, agentic-ai-pedagogical-best-practice-2026, jeon-isd-agent-bench-2026, ai-learning-tools-engineering-education-needs, kibar-ilgaz-ai-instructional-design-review-2026, liu-ai-literacy-interventions-meta-analysis-2026, cognitive-distribution-student-genai-interaction-2026, fowlin-operationalizing-learning-principles-ai]
@@ -60,6 +64,8 @@ Die Wissensbasis dokumentiert eine reiche Menge einzelner Lehrstrategien und Pä
 
 **Ansätze sind keine Sequenzen, und der Unterschied entscheidet über Ergebnisse.** Alles oben beschreibt, *welche Art* von Unterricht geschieht. [[pedagogical-patterns|Pädagogische Muster]] beschreiben die *Reihenfolge* der Schritte innerhalb einer Unterrichtsstunde — was Lernende zuerst tun, wo KI eintritt und wo menschliches Urteil bleibt —, und die Wissensbasis dokumentiert jene erprobten Sequenzen gesondert, weil dasselbe Werkzeug je nach seiner Position in der Reihenfolge hilft oder schadet. Ein Problem zu versuchen, bevor KI Hilfe anbietet, und Hinweise statt Antworten zu erhalten, ist die beständigste gestützte Anordnung in der Evidenzbasis; den Assistenten an die erste Stelle zu setzen, ist eine der bestdokumentierten Weisen, spätere ungestützte Leistung zu drücken. Eine Pädagogik, die ohne Entscheidung über diese Reihenfolge übernommen wird, lässt die entscheidende Variable ungesetzt.
 
+In der [[medical-education|Gesundheitsberufsbildung]] schlagen [[fowlin-operationalizing-learning-principles-ai|Fowlin und Kolleginnen und Kollegen (2025)]] vor, eine Kernfähigkeit zunächst eigenständig aufzubauen, bevor KI als Partnerin eingeführt wird, deren Vorschläge Lernende kritisch prüfen. Für eine [[case-based-learning|Fallbesprechung]] könnten Studierende zuerst ihre Interpretation darlegen, sie dann mit einer KI-Alternative vergleichen und begründen, welche Details ihr Urteil ändern sollten. Die Autoren bieten ein Designrahmenwerk. Ob diese Sequenz [[deskilling|Dequalifizierung]] verhindert, haben sie nicht getestet.
+
 ## Wie Pädagogik in der KI-Bildung auftritt
 
 Die [[research-methods-aied|Forschung]] untersucht Pädagogik an der Schnittstelle von KI und Lehren auf mehrere Weisen:
@@ -69,7 +75,7 @@ Die [[research-methods-aied|Forschung]] untersucht Pädagogik an der Schnittstel
 - **Pädagogik bestimmt die Wirkung von KI.** Ein wiederkehrender Befund ist, dass *wie* KI genutzt wird ebenso viel zählt wie *ob* sie genutzt wird. [[instructional-guidance-genai-learning|Forschung zu Instruktionsanleitung]] und [[generative-ai-guardrails-harm-learning|RCTs zu Tutoren mit Leitplanken]] zeigen, dass dieselbe KI je nach pädagogischer Hülle schaden oder helfen kann (Hinweise gegenüber Antworten, strukturierte gegenüber offener Nutzung).
 - **Pädagogisches Wissen überwiegt technisches Wissen.** Über 46 Lehrkräfte und 2,832 Lernende sagte pädagogisches KI-Wissen der Lehrkräfte die Wahrnehmungen der Lernenden von KI für das Gemeinwohl und ihre Absicht voraus, KI zu lernen, während technisches Wissen allein unzureichend war — und keines sagte das KI-Wissen der Lernenden voraus ([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen et al. (2026)]]).
 - **Das Auslagern administrativer Arbeit ist, wo KI am klarsten beiträgt.** Ein PRISMA-Review von 28 Studien fand, dass KI am häufigsten Unterrichtsplanung und [[assessment|Assessment-Design]] verbesserte, wobei ihr am meisten berichteter Nutzen die Automatisierung von Benotung, Feedback und Fortschrittsüberwachung war (18 Studien, 64.2%) —, während pädagogische Ausrichtung die am häufigsten genannte Herausforderung war (14) ([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz (2026)]]).
-- Ein Cluster-RCT mit 108 Schulen grenzt diesen Befund ein: Aila senkte die Planungszeit um 0,81 Stunden pro Woche bei 7 % Unterrichtsabdeckung, wobei die Nutzung über zehn Wochen hinweg zurückging und keine Lernergebnisse der Lernenden gemessen wurden ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
+- Ein Cluster-[[rct]] mit 108 Schulen grenzt diesen Befund ein: Aila senkte die Planungszeit um 0,81 Stunden pro Woche bei 7 % Unterrichtsabdeckung, wobei die Nutzung über zehn Wochen hinweg zurückging und keine Lernergebnisse der Lernenden gemessen wurden ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
 **Automation und Lernen stehen in direktem Kompromiss.** [[agentic-ai-pedagogical-best-practice-2026|Woollaston et al. (2026)]] führen sechs pädagogische Prinzipien — [[prior-knowledge|Aktivierung von Vorwissen]], [[collaborative-learning|kollaboratives Lernen]], [[problem-based-learning|problemlösendes Lernen]], [[formative-assessment|formatives Prüfen]], [[scaffolding|Scaffolding]], [[metacognition|Metakognition]] — durch, was proaktive agentische Initiative mit jedem einzelnen tut, und argumentieren, je mehr ein Agent automatisiere, desto weniger kognitive Arbeit leiste die lernende Person, sofern nicht Reibung, dynamisches Ausblenden und [[human-in-the-loop-ai|menschliche Aufsicht]] eingebaut würden.
 - **Reflexion ist eine Pädagogik, die KI sowohl ermöglicht als auch bedroht.** Strukturierte Prompts, Journale und [[eportfolio|Portfolio]]-Kommentare sind der Mechanismus, durch den Erfahrung zu Lernen wird, und die Seite zu [[reflection|Reflexion]] trägt die Evidenz. Ein vorregistriertes Experiment fand, dass Prompts die Zeit mit Feedback verdoppelten und das Übungsvolumen um 40 % senkten, ohne den Gewinn pro Aufgabe zu heben. Ein kodiertes Audit eines KI-Reflexionspartners fand, dass er jede Verhaltensanweisung brach, ohne eine sichtbare Spur zu hinterlassen. Gestalten Sie den Prompt um einen abgeschlossenen Versuch herum und verlangen Sie die Spur statt des polierten Eintrags.
 - **Lehrstrategien für KI-Kompetenz.** Lernenden beizubringen, *KI gut zu nutzen*, ist selbst eine pädagogische Aufgabe — Forschung zu [[ai-literacy|KI-Kompetenz]] und [[reducing-ai-misuse|Missbrauch reduzieren]] entwickelt Strategien (erst denken/KI danach/reflektieren, KI-Deklaration, Kalibrierungstraining), die zu diesem Schirm gehören.

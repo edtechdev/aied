@@ -1,8 +1,10 @@
 ---
 title: "Hilft KI-Nutzung meinen Studierenden tatsächlich beim Lernen?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: faq
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
 audience: [instructors]
@@ -12,7 +14,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,6 +29,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 

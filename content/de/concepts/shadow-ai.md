@@ -1,7 +1,7 @@
 ---
 title: "Shadow AI"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,13 +10,17 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
@@ -96,6 +100,14 @@ IT- und Richtlinienverantwortliche können Genehmigung in eine Routing-Entscheid
 
 Fachbereichsleitungen können die kollegiale Unterstützung aufbauen, die manche Lehrkräfte Grenzen entwickeln ließ und andere ohne sie zurückließ. Die Lücke, die als Personalausstattung beginnt, wird zu einem Unterschied in dem, was Lernenden abverlangt wird.
 
+## Verbundene Ressourcen
+Drei Quellen befassen sich direkt mit Shadow AI und können hier nicht aufgenommen werden: zwei Studien ohne offenen Zugang und ein Fachartikel. Sie sind verlinkt statt eingearbeitet, sodass keine Aussage hier auf ihren Befunden ruht.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett und Yang, *Computers in Human Behavior*, Artikel 109243, November 2026. Befragungsbefunde von Personen, die kürzlich KI am Arbeitsplatz genutzt haben, wobei Gewohnheit das größte Gewicht der relativen Bedeutung trägt und die private Bezahlung von Werkzeugen mit erhöhter Shadow AI einhergeht.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, Februar 2026. Ein Argument aus der Praxis, dass nicht autorisierte Nutzung einen ungedeckten Bedarf meldet: Lehrende, die Unterrichtspläne entwerfen, Forschende, die Cloud-GPUs über Departementskarten hochfahren, und Mitarbeitende, die sensible Daten in Consumer-Werkzeuge einfügen, weil der genehmigte Weg langsamer war.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan und Kollegen, Springer, 2026. PLS-SEM mit 214 Beschäftigten des öffentlichen Sektors, das Shadow AI als den Mechanismus behandelt, der Governance-Bedingungen mit verantwortungsvoller Nutzung verknüpft.
+
 ## Verbreitete Fehlvorstellungen
 
 **„Shadow AI ist nur Schatten-IT mit einem neuen Namen."** Die deutsche Studie zieht die Unterscheidung: Risiken der Schatten-IT hängen an der Infrastruktur, Risiken von Shadow AI hängen an Inhalten, Urteilen und dem Datensatz dessen, was erzeugt wurde.
@@ -107,11 +119,3 @@ Fachbereichsleitungen können die kollegiale Unterstützung aufbauen, die manche
 **Studierende kommen auf anderem Weg dorthin.** Grammarly wurde in den Liverpooler Interviews von Studierenden als Grammatik- und Glättungswerkzeug benannt, nicht als [[generative-ai|KI-Werkzeug]], und der Bericht merkt an, dass viele Studierende möglicherweise gar nicht wissen, dass solche Software KI enthält, sodass eine Nutzung, die eine [[ai-use-disclosure|Offenlegungs]]pflicht auslöst, geschehen kann, ohne dass sie jemand als KI-Nutzung erkennt. Sieben Interviews und 331 Freitextkommentare können das Problem nicht quantifizieren; sie verorten den Mechanismus, und der ist eine Definitionslücke statt Verbergen. Das Werkzeug war nie genehmigt, und niemand entschied sich, es zu verstecken ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **„Sensibilisierungsschulungen lösen es."** 94 % nutzten die Werkzeuge und 54 % kannten die Richtlinie, und die Lücke von 40 Punkten schloss sich nicht, als man es den Leuten sagte. Was sie schließt, ist eine brauchbare Alternative mit einem kurzen Weg zur Genehmigung.
-
-## Verbundene Ressourcen
-Drei Quellen befassen sich direkt mit Shadow AI und können hier nicht aufgenommen werden: zwei Studien ohne offenen Zugang und ein Fachartikel. Sie sind verlinkt statt eingearbeitet, sodass keine Aussage hier auf ihren Befunden ruht.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett und Yang, *Computers in Human Behavior*, Artikel 109243, November 2026. Befragungsbefunde von Personen, die kürzlich KI am Arbeitsplatz genutzt haben, wobei Gewohnheit das größte Gewicht der relativen Bedeutung trägt und die private Bezahlung von Werkzeugen mit erhöhter Shadow AI einhergeht.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026-02-04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, Februar 2026. Ein Argument aus der Praxis, dass nicht autorisierte Nutzung einen ungedeckten Bedarf meldet: Lehrende, die Unterrichtspläne entwerfen, Forschende, die Cloud-GPUs über Departementskarten hochfahren, und Mitarbeitende, die sensible Daten in Consumer-Werkzeuge einfügen, weil der genehmigte Weg langsamer war.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan und Kollegen, Springer, 2026. PLS-SEM mit 214 Beschäftigten des öffentlichen Sektors, das Shadow AI als den Mechanismus behandelt, der Governance-Bedingungen mit verantwortungsvoller Nutzung verknüpft.

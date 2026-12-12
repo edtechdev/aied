@@ -1,7 +1,7 @@
 ---
 title: Theorien und Rahmenwerke
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026]
@@ -129,6 +133,8 @@ Zwei benachbarte Seiten handeln absichtsvoll von etwas anderem. [[philosophy-of-
 Rahmenwerke sind keine Evidenz. Sie sind meist aus Vor-LLM-Kontexten geborgt und von demjenigen lokalisiert, der sie anwendet, sie können als Branding funktionieren, und Stadienmodelle laden zu Kontrollkästchen-Übernahme ein, die Bewegung durch Ebenen statt Lernen berichtet. Behauptungen, die auf einem Rahmenwerk ruhen, sollten neben [[limitations-in-aied-research|den übergreifenden Grenzen des Felds]], der [[assessment-validity|Validität]] dessen, was das Ergebnis maß, und den bekannten Grenzen von [[self-report-measures|Selbstauskunft]] gelesen werden.
 
 Mechanismus-zu-Theorie-Ausrichtung kann dennoch entscheidend sein: eine thematische Synthese von 55 KI-unterstützten Studien zu [[game-based-learning|Spielbasiertem Lernen]] fand, dass Wirksamkeit davon abhing, ob der KI-Mechanismus die Pädagogik umsetzte, der er dienen sollte, statt von algorithmischer Ausgefeiltheit ([[ai-game-based-learning-systematic-review-2026|Kaşarcı und Yurt (2026)]]).
+
+Ein kritisches integratives Review ordnet, wie Bildungsrahmenwerke KI in fünf Modi aufnehmen: Anwendung, kontextuelle Spezifizierung, Konstrukterweiterung, relationale Neukonfiguration und KI-spezifische Synthese [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas und Kotsis]]. Die Stützung wird dünner, je größer die Behauptung wird. Die ersten beiden ruhen auf Demonstrationen und Neudefinitionen, die Erweiterung auf Skalenentwicklung und Expertenkonsens, und die letzten beiden allein auf Argumenten.
 
 ## Verbreitete Fehlvorstellungen
 

@@ -1,7 +1,7 @@
 ---
 title: Automatisierungsbias
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
@@ -109,6 +113,8 @@ Ein großer Teil der Literatur führt Automation Bias in einem Bedrohungsmodell 
 Ein anderer Bias liegt in der Ausgabe statt beim Nutzer. In Esmeraldas, Ecuador, beschrieben 90 Bildungs- und Gemeinschaftsakteure, wie Bildwerkzeuge den Hautton, die Haarstruktur und die Gesichtszüge afro-ecuadorianischer Teilnehmender veränderten; eine Person nannte es „eine Form von Rassismus, auch wenn sie digital ist“ — repräsentationaler Schaden, den keine Genauigkeitsmetrik erfasst ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Ein Experiment in der Zahnmedizinausbildung variierte nur das Quellenetikett identischer Empfehlungen und fand ähnliche Deferenz- und Korrekturraten bei KI- und Lehrkraftzuschreibung, wobei die Schätzungen zu unpräzise waren, um Äquivalenz zu belegen ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo und Conti (2025)]] argumentieren, das Konstrukt sei als ein Fehler behandelt worden, obwohl es zwei sind. Begehungsfehler akzeptieren falschen Rat; Unterlassungsfehler versäumen zu handeln, wenn das System schweigt. Über 35 Studien hinweg senkte Expertise Begehungsfehler, ließ Unterlassungsfehler aber unverändert — in einer Studie mit 27 Radiologinnen und Radiologen fiel die Akzeptanz von Fehlalarmen von 79,7 % auf 19,8 % —, und Nutzende erkannten KI-Auslassungen weniger leicht als Fehlalarme, weshalb eine Erklärung den ersten reparieren kann und den zweiten nicht erreicht.
 
 ## Wo die Evidenz dünn, gemischt oder umgekehrt ist
 

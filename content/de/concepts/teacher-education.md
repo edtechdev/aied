@@ -1,7 +1,7 @@
 ---
 title: "Lehrkräftebildung"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -9,8 +9,11 @@ audience: [instructors]
 discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
+pedagogy: [tpack]
+connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
+connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026, ozmen-teacher-pedagogical-decisions-genai-2026]
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,10 +29,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-pedagogy: [tpack]
-connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
-connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026, ozmen-teacher-pedagogical-decisions-genai-2026]
-
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 
@@ -110,6 +113,8 @@ Ein zentraler Befund über die Lehrkräftebildungsforschung hinweg ist die Lück
 Über Inhalte und Überzeugungen hinaus nutzt Lehrkräftevorbereitung zunehmend **simulierte Klassenzimmer** für hands-on-Praxis, die skaliert. [[educasim-cs1-instructional-practice|EducaSim]] nutzt generative Studierendenagenten (mit Personas, kursgegründeten Gedächtnissen und einem [[llm|Große Sprachmodelle]]-als-Richter-Sprachorakel), um eine Kleingruppensektion für Lehrkräfte in Ausbildung in einem CS1-Kurs zu simulieren, der ~20.000 Studierende unterstützt. Als optionales Vorbereitungswerkzeug über 254 Sitzungen hinweg eingesetzt (Mittel ~16 min), bietet es kostengünstige (\$0.05–\$0.10/Sitzung) Rollenspielpraxis mit strukturiertem Post-Session-Feedback (Sprechzeitstatistiken, LLM-identifizierte Instruktionsverhaltensweisen) und Selbstreflexionsprompts. Das ergänzt das [[simulating-students|Simulation-von-Lernenden]]-Paradigma: simulierte Lernende dienen nicht nur Evaluation, sondern erfahrungsbasierter, hochfrequenter Lehrkräftevorbereitung, besonders für massive Onlinekurse, wo Live-Coaching nicht skalieren kann. Eine fachspezifische Instanz ist **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), ein benutzerdefinierter ChatGPT-Chatbot, der eine Mittelstufenschülerin oder einen Mittelstufenschüler spielt, die oder der verbreitete Missverständnisse im Verhältnisschlussfolgern hält; angehende Sekundarstufen-Mathematiklehrkräfte übten, diese Missverständnisse in risikoarmen, personalisierten Interaktionen innerhalb eines Methodenkurses zu diagnostizieren und zu beheben, was zeigt, wie leichtgewichtiges [[generative-ai|GenAI]]-Rollenspiel praxisbasiertes Lehren stützen kann.
 
 37 angehende Lehrkräfte für Mathematik und Naturwissenschaften der Sekundarstufe übten in zwei Sitzungen von etwa zwei Stunden in einer Mehrspielerwelt mit [[simulating-students|virtuellen Studierendenagenten]], die von der Rolle der Lernenden zu der einer Co-Analystin oder eines Co-Analysten wechseln konnten. In einem szenariobasierten Wissens- und Fertigkeitstest mit 10 Items erzielten sie bescheidene Zugewinne, t(35) = 2,40, d = 0,40; bei der Lehr-[[self-efficacy|Selbstwirksamkeit]] lagen die Zugewinne bei d = 0,74. Eine Vergleichsbedingung gab es nicht. Die größere Zahl gehört zum Selbstvertrauen, sodass ein Programm, das sie als Vorbereitung liest, das leichtere Ergebnis zählen würde ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+
+Eine Q-Methodologie-Studie mit 42 praktizierenden Lehrkräften ergab drei Sichtweisen darauf, wer entscheiden sollte, wann generative KI in die Unterrichtsplanung eintritt ([[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]). Zwei behalten die menschliche Autorität bei und akzeptieren die Delegation begrenzter Aufgaben; eine behandelt die KI als ausführende Instanz, die den ersten Schritt tut, ohne die letzte Entscheidung abzugeben. Alle drei wiesen die Vorstellung zurück, Bewertung sei billige Arbeit — was viele Assessment-Richtlinien implizit annehmen.
 
 ## Folgerungen für Bildungsfachleute
 

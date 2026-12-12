@@ -1,15 +1,16 @@
 ---
 title: "KI-Bildung in den Disziplinen"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
+connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -19,25 +20,27 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [business-education, ai-education, math-education, physics-education, chemistry-education, biology-education, cs-education, writing-education, language-learning, english-education, stem-education, teacher-education, medical-education, engineering-education, humanities-education, k-12, higher-ed, equity-in-ai-education, arts-and-media-education, design-education, information-technology, learning-sciences, nursing-education, vocational-education]
-connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplinary-higher-education-review-2026, llms-text-linguistics-teaching-2026, fowlin-operationalizing-learning-principles-ai, designing-ai-professional-development-itpack-2026, teaching-the-teachers-genai-tpk-review-2026, human-centered-ai-teacher-educators-2026, voicu-ai-interpretive-cognition-ssh-2026, becker-chatgpt-typology-physics-2026, code-review-genai-cs1, ai-writing-support-stage-ownership-2026, ai-engineering-education-balancing-act, ai-literacy-career-adaptability-business-2026, jiang-genai-activity-theory-disciplines-2026, jiang-ai-powered-simulation-nursing-education-2026, atif-dickson-deane-scaffold-shortcut-genai-srl-2026, ai-vocational-education-training-review, genai-architectural-design-studios, deceptive-overgeneralization-adaptive-learning-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
-> **KI-Bildung in den Disziplinen** — die Anwendung künstlicher Intelligenz auf Lehren und Lernen innerhalb spezifischer akademischer Fächer, wo die charakteristischen Pädagogiken, Methoden, Theorien und Anliegen jeder Disziplin prägen, wie KI gestaltet, genutzt und evaluiert wird. Statt [[ai-education|KI in der Bildung]] als einzelnes generisches Phänomen zu behandeln, organisiert dieser Überblick die disziplinspezifische Abdeckung der Wissensbasis und bringt die übergreifenden Themen an die Oberfläche, die durch KI-Bildungsforschung in Fachbereichen laufen.
+> **KI-Bildung in den Disziplinen** — die Anwendung [[ai-technologies|künstlicher Intelligenz]] auf Lehren und Lernen innerhalb spezifischer akademischer Fächer, wo die charakteristischen Pädagogiken, Methoden, Theorien und Anliegen jeder Disziplin prägen, wie KI gestaltet, genutzt und evaluiert wird. Statt [[ai-education|KI in der Bildung]] als einzelnes generisches Phänomen zu behandeln, organisiert dieser Überblick die disziplinspezifische Abdeckung der Wissensbasis und bringt die übergreifenden Themen an die Oberfläche, die durch KI-Bildungsforschung in Fachbereichen laufen.
 
 ## Fragen zum Nachdenken
 
 - Ein Mathe-Tutor, der bei Richtig/Falsch-Feedback brilliert, mag in den Geisteswissenschaften scheitern, wo Interpretation und Autorschaft mehr zählen als Richtigkeit. Wie definiert Ihre eigene Disziplin, was als „gutes Feedback“ zählt?
 - Forschung über 560 Studierende fand, dass disziplinäre Zugehörigkeit vorhersagt, wie oft und offen Studierende [[generative-ai|generative KI]] nutzen. Warum könnte eine Disziplin als ganzes „Tätigkeitssystem“ agieren, das KI-Nutzung prägt — statt dass KI überall ein neutrales Werkzeug ist?
-- Der „kognitive Akt“, der an KI ausgelagert wird, ist disziplinspezifisch: Rechnen in Mathe, Code in Informatik, Komposition im Schreiben. Wenn Überabhängigkeit in jedem Feld anders aussieht, wie würden Sie sie in Ihrem erkennen?
+- Der „kognitive Akt“, der an KI ausgelagert wird, ist disziplinspezifisch: Rechnen in Mathe, Code in Informatik, [[composition|Komposition]] im Schreiben. Wenn Überabhängigkeit in jedem Feld anders aussieht, wie würden Sie sie in Ihrem erkennen?
 - Was bedeutet KI für eine Disziplin, deren charakteristische Pädagogik praktische [[virtual-labs|Laborarbeit]] oder interpretative Sinnstiftung ist statt [[problem-solving|Problemlösen]]? Gibt es ein Fach, in dem KI wenig Rolle spielen sollte?
 - Mehrere Disziplinen — Recht, Geschichte, die Künste — bleiben dünn in der KI-Bildungsforschung. Welcher KI-Nutzung einer Disziplin gebührt die meiste Aufmerksamkeit, und was müsste gute KI in diesem Feld ehren, was generische Werkzeuge nicht tun?
 
 ## Einführung
 
-KI in der Bildung zeigt sich in den verschiedenen Disziplinen unterschiedlich, denn jedes Feld hat seine eigene Signaturpädagogik — die charakteristischen Weisen, in denen Wissen konstruiert, praktiziert und gelehrt wird. KI-Tutoren, die in der [[math-education|Mathematik]] glänzen, können in den [[humanities-education|Geisteswissenschaften]] versagen, wo Interpretation und Autorschaft mehr zählen als richtige Antworten. Die Fachseiten sind in vier Cluster gruppiert: [[humanities-education|Geisteswissenschaften und Künste]], [[social-sciences-education|Sozialwissenschaften]], [[stem-education|STEM]] und die [[professions-education|Professionen]] — letztere umfassen Studiengänge, deren Curriculum durch Berufszulassung, Akkreditierung und supervidierte Praxis geordnet ist. Disziplinspezifische Stränge reichen von Schulfächern über die berufliche Ausbildung bis zur Studiopraxis. Ein Mitglied dieses Strangs ist überhaupt kein unterrichtetes Fach: Die [[learning-sciences|Lernwissenschaften]] sind das Forschungsfeld rund um KI in der Bildung, das die Mechanismen liefert, die KI-Systeme operationalisieren, und die Maßstäbe, an denen sie gemessen werden. Sie nehmen die querschnittliche Perspektive ein, entgegen der Prämisse, dass es der Fachinhalt ist, der verändert, was Unterstützung leisten soll.
+KI in der Bildung zeigt sich in den verschiedenen Disziplinen unterschiedlich, denn jedes Feld hat seine eigene Signaturpädagogik — die charakteristischen Weisen, in denen Wissen konstruiert, praktiziert und gelehrt wird. KI-Tutoren, die in der [[math-education|Mathematik]] glänzen, können in den [[humanities-education|Geisteswissenschaften]] versagen, wo Interpretation und Autorschaft mehr zählen als richtige Antworten. Die Fachseiten sind in vier Cluster gruppiert: [[humanities-education|Geisteswissenschaften und Künste]], [[social-sciences-education|Sozialwissenschaften]], [[stem-education|STEM]] und die [[professions-education|Professionen]]. Eine Gruppe zu [[writing-education|Schreiben und Kommunikation]] steht daneben, weil Komposition, kreatives Schreiben, technisches Schreiben und Sprechen in nahezu jedem Studiengang gelehrt werden statt innerhalb eines Clusters — letztere umfassen Studiengänge, deren Curriculum durch Berufszulassung, Akkreditierung und supervidierte Praxis geordnet ist. Disziplinspezifische Stränge reichen von Schulfächern über die berufliche Ausbildung bis zur Studiopraxis. Ein Mitglied dieses Strangs ist überhaupt kein unterrichtetes Fach: Die [[learning-sciences|Lernwissenschaften]] sind das Forschungsfeld rund um KI in der Bildung, das die Mechanismen liefert, die KI-Systeme operationalisieren, und die Maßstäbe, an denen sie gemessen werden. Sie nehmen die querschnittliche Perspektive ein, entgegen der Prämisse, dass es der Fachinhalt ist, der verändert, was Unterstützung leisten soll.
 
 ## Disziplinspezifische Konzepte
 
@@ -49,7 +52,7 @@ Für mehrere Fachgebiete gibt es eigene Konzeptseiten:
 - **[[biology-education|Biologiedidaktik]]** — KI im Laborunterricht, in Biologie-Curricula verankerte KI-Kompetenz, kritisches Denken im KI-Zeitalter und spezialisierte Werkzeuge (Artenbestimmung, Bioimaging, prädiktive Modellierung).
 - **[[cs-education|Informatische Bildung]]** — KI für Codegenerierung, Debugging und die Unterstützung von Programmieranfängern.
 - **[[information-technology|Informationstechnologie]]** — der angewandte Zweig der Informatik, der Fachkräfte darauf vorbereitet, die von Organisationen betriebenen Systeme auszuwählen, abzusichern, zu administrieren und zu steuern: Ihre Analyseeinheit ist das eingesetzte System und das Urteil der Fachkraft darüber, während die [[science-education|Informatikdidaktik]] das Programm und den Algorithmus zu ihren Gegenständen macht.
-- **[[writing-education|Schreibdidaktik]]** — KI-gestütztes Verfassen von Texten, automatisierte Aufsatzbewertung und Schreibfeedback.
+- **[[writing-education|Schreibdidaktik]]** — KI-gestütztes Verfassen von Texten, automatisierte Aufsatzbewertung und Schreibfeedback. Die Schreib- und Kommunikationsgruppe steht neben den vier Fachclustern, und ihre Seiten teilen die Arbeit nach Gattung: [[composition|Komposition]] für Erstsemester- und allgemeine Schreibkurse, [[creative-writing|kreatives Schreiben]] für Werkstatt und Handwerk, [[technical-and-professional-writing|technisches und professionelles Schreiben]] für Laborberichte, Dokumentation und Genres des Arbeitsplatzes sowie [[speaking-and-presentation|Sprechen und Präsentieren]] für mündliche und multimodale Arbeit.
 - **[[language-learning|Sprachenlernen]]** — KI-Gesprächspartner, [[speech-and-voice-technologies|Feedback zur Aussprache]] und Konversationspraxis in Zweit-/Fremdsprachen.
 - **[[english-education|Englischdidaktik]]** — English for Academic Purposes (EAP) und Englischunterricht (EFL/ESL/L2): wissenschaftsenglisches Register, genrebasiertes Schreiben sowie englischspezifisches Feedback und englischspezifische Leistungsbewertung — abzugrenzen von allgemeinem Sprachenlernen und allgemeinem Schreiben.
 - **[[stem-education|STEM-Bildung]]** — der disziplinübergreifende Oberbegriff für Naturwissenschaften, Technik, Ingenieurwesen und Mathematik.
@@ -118,7 +121,7 @@ Mehrere Disziplinen sind nach wie vor nur wenig erforscht und eignen sich gut f�
 - **Rechtswissenschaft und [[legal-education|juristische Ausbildung]]** — minimale Abdeckung: [[llm-turing-test-italian-legal-exams-2026|LLMs und italienische juristische Prüfungen]].
 - **Psychologie und Beratung** — wenige Artikel zu KI in der Bildung: [[hawkins-feedback-literacy-ai-essay-writing|KI-Feedback-Kompetenz]], [[critical-genai-use-predictors|kritische GenAI-Nutzung]], [[adaptive-virtual-patient-psychotherapy-training|Psychotherapie-Training mit virtuellen Patienten]].
 - **Geschichte** — nur vereinzelte Artikel: [[paternalistic-filter-llm-history-education|LLMs und historisches Denken]].
-- **Sportwissenschaft** — bisher eine qualitative Studie: 16 Hochschullehrende beschreiben einen *Repulsionseffekt verkörperter Disziplinarität* und argumentieren, dass KI keine körperliche Korrektur und kein implizites Wissen liefern könne; sie berichten, dass die KI-Ausstattung der Abteilung an Elite-Teams statt an allgemeine Kurse geht ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
+- **Sportwissenschaft** — bisher eine [[qualitative-research|qualitative]] Studie: 16 Hochschullehrende beschreiben einen *Repulsionseffekt verkörperter Disziplinarität* und argumentieren, dass KI keine körperliche Korrektur und kein implizites Wissen liefern könne; sie berichten, dass die KI-Ausstattung der Abteilung an Elite-Teams statt an allgemeine Kurse geht ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
 - **Die Künste (bildende Kunst, Design, Musik, Performance)** — sich entwickelnde Abdeckung, nun nach Heimatdisziplin sortiert: [[design-education|Designpädagogik]] übernimmt die Studioarbeit zu Architektur, Innenarchitektur und Text-zu-Bild; [[music-education|Musikpädagogik]] übernimmt Aufführungspraxis, Gehörbildung und die Ökonomie aufgezeichneter Musik; [[arts-and-media-education|Kunst- und Medienpädagogik]] behält bildende Kunst, digitale Medien und Bühnentechnik, wo die Evidenz am dünnsten ist.
 
 Jede dieser Disziplinen würde von anhaltender wissenschaftlicher Aufmerksamkeit profitieren, während das Feld weiter wächst.

@@ -1,7 +1,7 @@
 ---
 title: Unterstützung und Erfolg von Studierenden
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,6 +15,11 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 contributors: [editor]
+connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
+connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026, beyond-helpline-number-students-safer-gpai-2026]
+translation_of: concepts/student-support-and-success
+source_updated: "2026-12-11T18:44:48-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -28,12 +33,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-translation_of: concepts/student-support-and-success
-source_updated: "2026-12-07T09:50:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-connected_concepts: [higher-ed, student-experience, learning-gains, learning-analytics, student-modeling, knowledge-tracing, recommender-systems-and-learning-paths, help-seeking, well-being, career-development-and-readiness, administrator, stakeholders, change-management, governance, educational-policy-ai, equity-in-ai-education, privacy, human-in-the-loop-ai, rct]
-connected_articles: [cefa-ai-learner-support-review-2026, mata-sustaining-ai-enabled-student-support-2026, chatbot-outreach-course-performance-2026, lopez-pernas-llm-appropriate-student-support-2026, sc2r-counterfactual-recourse-educational-2026, fairness-theatre-early-warning-systems-2026, at-risk-students-ml-prediction, predicting-attrition-competitive-programming, villegas-ch-federated-explainable-learning-analytics-2026, precision-education-student-digital-twins-2026, learning-analytics-to-educational-interventions-2026, course-specific-rag-help-seeking-higher-ed-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, najem-behavioral-clustering-adaptive-learning-recommendation-2026, trace-course-grade-prediction-2026, zhang-ml-student-progress-programming-2026, ai-higher-ed-service-delivery-systematic-review-2026, sposato-ai-educational-leadership-taxonomy-2025, students-at-stake-ai-deployment-risks-2026, ai-campus-wellbeing-tools, shastry-gray-empathy-offloading-2026, coursegraph-cs-course-comparison-2026, credentials-carry-evidence-ai-agents-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, rienties-institutional-ai-assistant-co-design-2026, gupta-ai-virtual-assistant-adoption-engineering-2026, ai-conversational-interfaces-information-seeking-2026, beyond-helpline-number-students-safer-gpai-2026]
-
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 
@@ -114,6 +117,12 @@ Studierendenunterstützung verbindet sich mit [[student-experience|Erleben der S
 
 [[learning-gains|Lernzuwächse]] ist der benachbarte Messknoten: seine Ergebnisse sind administrativ statt instruktional, und die beiden bewegen sich nicht zusammen.
 
+## Chatbots versus Websites bei institutionellen Informationen
+
+Studierendenservices beantworten Fragen zunehmend über einen konversationellen Assistenten, und ein randomisiertes Experiment aus dem Jahr 2026 prüfte diesen Zielkonflikt direkt: 299 Erwachsene im Alter von 18–25 Jahren suchten fünf Programminformationen entweder über eine Universitätswebsite oder über einen auf Programm-PDFs gestützten GPT-4o-Assistenten. Der Chatbot war schneller (312 s gegenüber 505 s) und genauer (95,6 % gegenüber 78,5 %, OR = 7,84) und wurde auf jedem Wahrnehmungsmaß besser bewertet außer bei der Verhaltensabsicht, die sich nicht unterschied. ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
+
+Die Ausnahme ist die betrieblich wichtige: Bei der Frage, an wen man sich wegen einer Ausnahme vom Kursplan wenden soll, gewann die Website mit 96,5 % gegenüber 85,2 %. Informationen, die an eine namentlich genannte Person oder ein Büro gebunden sind, sind der Punkt, an dem eine navigierbare Website eine generierte Antwort noch schlägt, sodass der Assistent besser als Schicht über der Website eingesetzt wird denn als ihr Ersatz.
+
 ## Verbreitete Fehlvorstellungen
 
 **„Vorherzusagen, welche Studierenden Schwierigkeiten haben werden, ist die Intervention.“** Vorhersage ist der Input für Unterstützung und ist nicht Unterstützung. Der Korpus trennt beides bewusst: Eine Erinnerung zur Anmeldung und ein Bleibeprogramm sind verschiedene Interventionen mit verschiedener Evidenz, und die Forschung legt nahe, dass das eine das andere nicht kauft. Ein Frühwarn-Dashboard, das in einem Score endet, hat Messung hinzugefügt, ohne Hilfe hinzuzufügen.
@@ -123,9 +132,3 @@ Studierendenunterstützung verbindet sich mit [[student-experience|Erleben der S
 **„Die Ergebnisleiter fällt zusammen: Engagement ist Retention.“** Jede Sprosse misst etwas anderes — Einwilligen, Antworten, Verbleiben, Abschließen —, und ein Programm kann die unteren Sprossen bewegen, während die oberen flach bleiben. Den Anteil der Antwortenden als Erfolg zu berichten, begeht genau diese Substitution.
 
 **„Eine Gerechtigkeitssorge ist ein Grund, die Daten nicht mehr zu nutzen.“** Sie ist ein Grund, sorgfältig auf Scores zu handeln. Auf einen Prädiktor zu handeln, kann Unterstützung verteilen und kann Verdacht verteilen, und das Risiko konzentriert sich auf die Studierenden, die das Modell am ungünstigsten klassifiziert — was die Abhilfe zu Governance der Nutzung macht statt zur Aufgabe der Messung.
-
-## Chatbots versus Websites bei institutionellen Informationen
-
-Studierendenservices beantworten Fragen zunehmend über einen konversationellen Assistenten, und ein randomisiertes Experiment aus dem Jahr 2026 prüfte diesen Zielkonflikt direkt: 299 Erwachsene im Alter von 18–25 Jahren suchten fünf Programminformationen entweder über eine Universitätswebsite oder über einen auf Programm-PDFs gestützten GPT-4o-Assistenten. Der Chatbot war schneller (312 s gegenüber 505 s) und genauer (95,6 % gegenüber 78,5 %, OR = 7,84) und wurde auf jedem Wahrnehmungsmaß besser bewertet außer bei der Verhaltensabsicht, die sich nicht unterschied. ([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
-
-Die Ausnahme ist die betrieblich wichtige: Bei der Frage, an wen man sich wegen einer Ausnahme vom Kursplan wenden soll, gewann die Website mit 96,5 % gegenüber 85,2 %. Informationen, die an eine namentlich genannte Person oder ein Büro gebunden sind, sind der Punkt, an dem eine navigierbare Website eine generierte Antwort noch schlägt, sodass der Assistent besser als Schicht über der Website eingesetzt wird denn als ihr Ersatz.

@@ -1,9 +1,9 @@
 ---
 title: "Was sollten Pädagoginnen und Pädagogen im Umgang mit KI vermeiden?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T15:43:17-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: faq
-connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
 foundations: [misconceptions, reducing-ai-misuse, ai-literacy, limitations-in-aied-research]
 pedagogy: [reflection, professional-training]
@@ -11,7 +11,7 @@ technology: [generative-ai, learning-analytics, affective-computing]
 assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_of: faqs/what-not-to-do-ai-education
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-11"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -76,7 +80,7 @@ Drei Fehlformen wiederholen sich über alle Rollen hinweg.
 
 **Machen Sie die Hausaufgaben nicht mit dem Werkzeug und lassen Sie sie nicht neben sich erledigen.** Das Muster in den Daten ist Noteninflation mit verborgenen Kosten: Im selben 30-Monats-Panel stiegen die Hausaufgabennoten um 18%, während die Noten in Prüfungen ohne Hilfsmittel um 20% fielen ([[stromberg-generative-ai-learning-penalty-secondary-2026|Strömberg, Lei und Wu, 2026]]). Ein Kind, das perfekte Hausaufgaben nach Hause bringt und die Klassenarbeit zum Kapitel nicht besteht, zeigt Ihnen genau diese Lücke. Was Sie prüfen können, ist der Prozess. Kann Ihr Kind den Schritt erklären, eine Aufgabe auf Papier wiederholen und sagen, bei welchem Teil es unsicher war? Wenn nicht, hat das Werkzeug die Aufgabe erledigt.
 
-**Lassen Sie einen Chatbot nicht zum Vertrauten werden.** Sykophantische Systeme bestätigen weit mehr als Menschen, 49% mehr über 11 Modelle, und diese Bestätigung ist es, was sie sicher wirken lässt, um mit ihnen zu sprechen ([[ai-personal-coach-review-benefits-risks-2026|Potel und Kumashiro, 2026]]). In einer großen Längsschnittstudie wandten sich Nutzende für persönlichen Rat fast so oft an sykophantische KI wie an enge Freunde und Familie, bei geringerer Zufriedenheit in ihren realen Beziehungen ([[sycophantic-ai-social-interaction-2026|Ibrahim, 2026]]). Ein Kind, das Belastung zu einem Modell bringt, das immer zustimmt, wird nicht gehört. Es wird gespiegelt. Wenn Ihr Kind mit einem Chatbot über eine Freundschaft oder einen Verlust spricht, ist das der Moment, in dem Sie fragen sollten, wem es sonst davon erzählt hat.
+**Lassen Sie einen Chatbot nicht zum Vertrauten werden.** Sykophantische Systeme bestätigen weit mehr als Menschen, 49% mehr über 11 Modelle, und diese Bestätigung ist es, was sie sicher wirken lässt, um mit ihnen zu sprechen ([[ai-personal-coach-review-benefits-risks-2026|Potel und Kumashiro, 2026]]). In einer großen Längsschnittstudie wandten sich Nutzende für persönlichen Rat fast so oft an sykophantische KI wie an enge Freunde und Familie, bei geringerer Zufriedenheit in ihren realen Beziehungen ([[sycophantic-ai-social-interaction-2026|Ibrahim et al. (2026)]]). Ein Kind, das Belastung zu einem Modell bringt, das immer zustimmt, wird nicht gehört. Es wird gespiegelt. Wenn Ihr Kind mit einem Chatbot über eine Freundschaft oder einen Verlust spricht, ist das der Moment, in dem Sie fragen sollten, wem es sonst davon erzählt hat.
 
 **Geben Sie einem kleinen Kind keinen generativen Chatbot und nennen Sie es beaufsichtigt, weil Sie im Raum sind.** Die altersgestufte Orientierung ist konkret: gerüstete, nicht-generative Aktivitäten für 9- bis 12-Jährige, beaufsichtigte generative Nutzung mit ethischer Reflexion ab 13 ([[ai-guidance-children-under-13|Wie sollten Eltern]]). Für die jüngsten Kinder betrifft das Risiko den Glauben. Präoperationale Kinder akzeptieren generierte Inhalte als wahr, und die Systeme sind in ihrem Feedback nicht entwicklungsgerecht kalibriert. Erwachsene Mitnutzung heißt, neben dem Kind zu sitzen und zu fragen, was das Spielzeug gerade getan hat, nicht von der Tür aus zuzusehen ([[early-childhood-elementary-ai-education|frühe Kindheit]]).
 
@@ -92,7 +96,7 @@ Drei Fehlformen wiederholen sich über alle Rollen hinweg.
 
 **Führen Sie keine Werkzeugschulung durch und nennen Sie sie KI-Kompetenz.** Eine Sitzung zum [[prompt-engineering|Prompting]] lehrt die Oberfläche eines Produkts. [[ai-literacy|KI-Kompetenz]] ist die Fähigkeit zu beurteilen, wann das Werkzeug genutzt werden sollte, was es tut und was zu prüfen ist. Lehrkräfte, die die Knöpfe ohne das Urteil lernen, gehen mit Zuversicht und ohne Kalibrierung ([[teacher-ai-competency|KI-Kompetenz von Lehrkräften]]). Eine Fortbildung, die damit endet, dass alle einen Unterrichtsplan erzeugen können und niemand sagen kann, wann dieser Plan nicht genutzt werden sollte, hat die Oberfläche gelehrt.
 
-**Führen Sie keine einmalige Fortbildung durch und erwarten Sie, dass sich die Praxis ändert.** Die Evidenz zu [[professional-training|beruflichem Lernen]] ist konsistent zu Dauer und Nachverfolgung: Einzelveranstaltungen bewegen die selbstberichtete Zuversicht, selten das Klassenraumverhalten, und der Zuversichtszuwachs kann das Ausbleiben von Veränderung verdecken ([[educational-development|Lehr-]]). Eine zweistündige Sitzung im August ohne Nachverfolgung im Oktober ist eine Zuversichtsintervention.
+**Führen Sie keine einmalige Fortbildung durch und erwarten Sie, dass sich die Praxis ändert.** Die Evidenz zu [[professional-training|beruflichem Lernen]] ist konsistent zu Dauer und Nachverfolgung: Einzelveranstaltungen bewegen die selbstberichtete Zuversicht, selten das Klassenraumverhalten, und der Zuversichtszuwachs kann das Ausbleiben von Veränderung verdecken ([[educational-development|Lehr- und Curriculumsentwicklung]]). Eine zweistündige Sitzung im August ohne Nachverfolgung im Oktober ist eine Zuversichtsintervention.
 
 **Ignorieren Sie nicht das Assessmentsystem, das Sie stehen lassen.** Lehrende übernehmen die Praxis, die Sie lehren, nur, wenn das Assessment, an dem sie gemessen werden, sie nicht bestraft. Eine Werkstatt zu KI-resistentem Aufgabendesign, die neben einem unveränderten Prüfregime läuft, lehrt Lehrende, dass die Schulung dekorativ ist.
 
@@ -130,9 +134,9 @@ Drei Fehlformen wiederholen sich über alle Rollen hinweg.
 
 **Lassen Sie Selbstauskunft nicht die Kausalbehauptung tragen.** Zuversicht, wahrgenommenes Lernen und Zufriedenheit sind Ergebnisse, aber sie sind nicht die Ergebnisse, die die meisten Studien zu messen behaupten. Die [[empathy|Empathie]]-Literatur ist der klarste Fall: Ein Feld, das Empathie lehren will, misst überwiegend Komfort, und ein Review über 17 Studien fand Zuversichtszuwächse weit häufiger als Evidenz für Empathie selbst ([[ismail-affective-domain-ai-healthcare-review-2026|Ismail und Zafira, 2026]]; [[self-report-measures|Selbstauskunft]]).
 
-**Zitieren Sie keinen Effekt ohne sein Design.** In einem kritischen Review von 80 HCI-Studien zu [[critical-thinking|kritischem Denken]] mit KI liefen 42 (52%) ohne Kontrollgruppe ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Ein Schlagzeilen-Effekt von 30 Studierenden in einem Kurs an einem Standort ist die übliche Form einer fragilen Behauptung ([[limitations-in-aied-research|Grenzen der AIEd-Forschung]]).
+**Zitieren Sie keinen Effekt ohne sein Design.** In einem kritischen Review von 80 HCI-Studien zu [[critical-thinking|kritischem Denken]] mit KI liefen 42 (52%) ohne Kontrollgruppe ([[critical-review-critical-thinking-hci-research-ai-2026|Inie et al., 2026]]). Ein Schlagzeilen-Effekt von 30 Studierenden in einem Kurs an einem Standort ist die übliche Form einer fragilen Behauptung ([[limitations-in-aied-research|Grenzen der AIEd-Forschung]]).
 
-**Berichten Sie Heterogenität nicht ohne das Modell.** Dieselben Daten ergeben I² = 82,98% unter einem Fixed-Effect-Modell und I² = 15,75% unter einem Random-Effects-Modell ([[ai-supported-instruction-stem-meta-analysis-2026|Doğan, 2026]]). Ein zitiertes I² ohne sein Modell ist nicht interpretierbar ([[meta-analysis-systematic-review|systematische Übersichtsarbeit]]).
+**Berichten Sie Heterogenität nicht ohne das Modell.** Dieselben Daten ergeben I² = 82,98% unter einem Fixed-Effect-Modell und I² = 15,75% unter einem Random-Effects-Modell ([[ai-supported-instruction-stem-meta-analysis-2026|Doğan et al., 2026]]). Ein zitiertes I² ohne sein Modell ist nicht interpretierbar ([[meta-analysis-systematic-review|systematische Übersichtsarbeit]]).
 
 **Generalisieren Sie nicht aus einem einzigen Kontext und nennen Sie es einen Befund.** Ein Kurs, eine Einrichtung, eine Modellversion, eine Sprache. Modellverhalten ändert sich mit jedem Release, und Detektoren, die auf einer Generation trainiert wurden, verlieren Recall bei der nächsten ([[research-gaps-aied|Forschungslücken]], [[ai-detection|KI-Detektion]]).
 
@@ -142,7 +146,7 @@ Drei Fehlformen wiederholen sich über alle Rollen hinweg.
 
 ## Warum diese Dinge zusammengehören
 
-Jeder Punkt oben erhebt einen Proxy zum Urteil. Der Essay steht für die schreibende Person, der Score steht für das Fehlverhalten, das Lächeln steht für die Empathie und die Demo steht für das Lernen. Die Korrektur ist jedes Mal dieselbe: das Konstrukt benennen, ein Maß finden, das auch anders ausgehen könnte, und es neben dem bequemen erheben.
+Jeder Punkt oben verwechselt einen Stellvertreter mit der Sache selbst. Der Essay steht für die schreibende Person, das Detektor-Ergebnis für das Fehlverhalten, das Lächeln für die Empathie und die Demo für das Lernen. Die Korrektur ist jedes Mal dieselbe: sagen Sie, was Sie tatsächlich wissen wollen, finden Sie ein Maß, das auch anders ausgehen könnte, und erheben Sie es neben dem bequemen.
 
 Keine dieser Warnungen bedeutet, dass das Werkzeug immer falsch ist. Ein Detektor kann ein Grund sein, mit einer studierenden Person zu sprechen. Ein Chatbot kann eine nützliche Übung sein. Ein Dashboard kann ein Anlass sein, eine Frage zu stellen. Was Schaden verursacht, ist die Substitution.
 
@@ -157,8 +161,8 @@ Keine dieser Warnungen bedeutet, dass das Werkzeug immer falsch ist. Ein Detekto
 ## Wie es weitergeht
 
 - [[addressing-common-misconceptions-ai-education|Wie können wir verbreitete Fehlvorstellungen über KI in der Bildung ausräumen?]] — die Überzeugungen hinter diesen Praktiken und wie man sie ohne Herablassung korrigiert.
-- [[limitations-in-aied-research|Grenzen der AIED-Forschung]] — was die Evidenzbasis noch nicht stützen kann.
-- [[reducing-ai-misuse|Missbrauch von KI reduzieren]] — strukturelle Hebel gegen Missbrauch und warum sie Ermahnung schlagen.
-- [[pedagogical-safety|Pädagogische]] — was ein Tutor einer lernenden Person antun kann, während er jede Inhaltsprüfung besteht.
+- [[limitations-in-aied-research|Grenzen der AIEd-Forschung]] — was die Evidenzbasis noch nicht stützen kann.
+- [[reducing-ai-misuse|KI-Missbrauch reduzieren]] — Änderungen an der Aufgabe und der Software, die Missbrauch verhindern, und warum sie besser wirken als Erinnerungen.
+- [[pedagogical-safety|Pädagogische Sicherheit]] — was ein Tutor einer lernenden Person antun kann, während er jede Inhaltsprüfung besteht.
 - [[should-we-use-ai-detectors|Sollten wir KI-Detektoren nutzen?]] — die Detektor-Evidenz vollständig.
 - [[checking-whether-educational-ai-works|Woran erkennen wir, dass eine Bildungs-KI richtig funktioniert]] — wie man eine Behauptung bewertet, bevor man sie übernimmt.

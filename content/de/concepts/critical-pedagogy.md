@@ -1,19 +1,20 @@
 ---
-title: Kritische Pädagogik
+title: "Kritische Pädagogik"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
+connected_podcasts: [learnification-trap]
+connected_videos: [critiques-of-ai-in-education]
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
 ethics: [equity-in-ai-education, ethics]
 confidence: high
-connected_resources: [pressing-prompts]
-connected_podcasts: [learnification-trap]
-connected_videos: [critiques-of-ai-in-education]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_resources: [pressing-prompts]
+connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
+connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -27,11 +28,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
-connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
-
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -58,7 +59,7 @@ Kritische Pädagogik unterscheidet sich von [[critical-thinking|Kritischem Denke
 - **Von Compliance zu menschlichem Gedeihen.** Ein sozialistisch-humanistischer Review rahmt KI-Kompetenz als Transformation statt als Compliance neu, benennt „AIgemony" – KI, die unternehmerische Machtasymmetrien verstärkt – und die „ghost work" unsichtbarer menschlicher Label-Arbeit, und drängt auf die „being"-Weise aktiven Engagements gegenüber der „having"-Weise des Besitzes ([[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose (2026)]]).
 - **Feministische und gerechtigkeitszentrierte KI.** Ein feministischer Ansatz zu KI priorisiert Gerechtigkeit gegenüber Profit, stellt kritische Fragen nach Natur und Eigentum von Wissen, [[differential-effects-across-learner-groups|wem KI nützt]] und wer rechenschaftspflichtig ist, wenn Systeme scheitern. Er fordert kritische KI-Kompetenz, gerahmt durch feministische [[pedagogy|Pädagogiken]].([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]])
 - **KI widerstehen als Praxis kritischer Kompetenz.** Critical AI Literacy (CAIL) kann „resisting AI" einschließen – eine Haltung, die die Unvermeidlichkeit und das Techno-Lösungsdenken des dominanten Diskurses verweigert und stattdessen kollektive [[agency|Handlungsfähigkeit]] durch dialogische, [[collaborative-learning|kollaborative]] Pädagogiken kultiviert, die alternative Zukünfte imaginieren.([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
-- **[[multimodal|Multimodale]] [[writing-education|Komposition]] als Pädagogik kritischer KI-Kompetenz.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] dokumentieren eine Unterrichtseinheit, in der 22 Schülerinnen und Schüler der elften Klasse Video-Public-Service-Announcements über KI-[[ethics|Ethik]]-Themen ihrer Wahl produzierten und Überwachung, [[privacy|Datenzustimmung]] und algorithmische Anklage in Filme von 90 Sekunden bis 3 Minuten übersetzten, gebaut aus Klang, Bild, Text und ihren eigenen Körpern. Gerahmt durch Critical Posthumanist Literacy zeigt die Arbeit die politische Haltung in der Praxis: über alle sieben Filme hinweg ging Schaden aus verworrener Mensch-Maschine-Verantwortung hervor statt aus einem bösartigen Werkzeug, und die Schülerinnen und Schüler schlossen dennoch auf [[agency|Handlungsfähigkeit]] – „die Lösung liegt in unserer Reichweite" –, selbst als ein Teilnehmer widersprach, dass Jugendliche „jegliche Art von Glaubwürdigkeit völlig vermissen lassen". Die Autorinnen und Autoren argumentieren, dass kreative, [[collaborative-learning|kollaborative]] Komposition selbst eine Form kritischer KI-Kompetenz ist, und dass bestehende Skalen und Kompetenzrahmen der KI-Kompetenz, die individuell messbare Leistung voraussetzen, sie systematisch ausschließen.
+- **[[multimodal|Multimodale]] [[composition|Komposition]] als Pädagogik kritischer KI-Kompetenz.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] dokumentieren eine Unterrichtseinheit, in der 22 Schülerinnen und Schüler der elften Klasse Video-Public-Service-Announcements über KI-[[ethics|Ethik]]-Themen ihrer Wahl produzierten und Überwachung, [[privacy|Datenzustimmung]] und algorithmische Anklage in Filme von 90 Sekunden bis 3 Minuten übersetzten, gebaut aus Klang, Bild, Text und ihren eigenen Körpern. Gerahmt durch Critical Posthumanist Literacy zeigt die Arbeit die politische Haltung in der Praxis: über alle sieben Filme hinweg ging Schaden aus verworrener Mensch-Maschine-Verantwortung hervor statt aus einem bösartigen Werkzeug, und die Schülerinnen und Schüler schlossen dennoch auf [[agency|Handlungsfähigkeit]] – „die Lösung liegt in unserer Reichweite" –, selbst als ein Teilnehmer widersprach, dass Jugendliche „jegliche Art von Glaubwürdigkeit völlig vermissen lassen". Die Autorinnen und Autoren argumentieren, dass kreative, [[collaborative-learning|kollaborative]] Komposition selbst eine Form kritischer KI-Kompetenz ist, und dass bestehende Skalen und Kompetenzrahmen der KI-Kompetenz, die individuell messbare Leistung voraussetzen, sie systematisch ausschließen.
 - **Neuverteilung epistemischer Autorität.** Gemeinschaftsbasiertes KI-Lernen verankert KI-[[student-engagement|Engagement]] in den gelebten und gemeinschaftlichen Epistemologien der Lernenden und stellt die Positionierung von KI-Systemen als autoritative Wissensquellen infrage.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) Dazu gehören epistemische [[llm-training-and-fine-tuning|Feinjustierung]], Neuverteilung von Autorität und [[situated-learning|situiertes]] Urteilsvermögen.
 
 - **Kritisches Engagement ist die Ausnahme, nicht die Norm.** Über 42 Klassenraumepisoden in einer rumänischen Studie der unteren Sekundarstufe waren 15 (35.71%) KI-abhängig und 16 (38.10%) KI-erweitert, sodass nur 11 (26.19%) KI-kritisch blieben – was [[voicu-ai-interpretive-cognition-ssh-2026|Voicus (2026)]] sechs-Kontrollpunkt-Entwicklungs-kritisches Modell für interpretative Autonomie motiviert.

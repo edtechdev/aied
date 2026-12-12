@@ -1,20 +1,21 @@
 ---
-title: Empfehlungssysteme und Lernpfade
+title: "Empfehlungssysteme und Lernpfade"
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
 ethics: [explainable-ai]
 pedagogy: [lifelong-learning]
 confidence: medium
+translation_of: concepts/recommender-systems-and-learning-paths
+source_updated: "2026-12-11T09:20:00-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 audience: [instructors, learners, researchers, instructional designers, software developers]
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
-translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
+connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -28,8 +29,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
-connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -72,6 +75,8 @@ Sobald Abhängigkeiten modelliert sind, wird ein Pfad ein Optimierungsproblem. [
 PersonaPath treibt die Sequenzierungsfrage weiter, indem es die *Einheit* der Entscheidung bestreitet. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] kontrastieren übungszentrierte Empfehlung — den nächsten Gegenstand aus Interaktionslogs erschließen — mit wissenszentrierter Planung, in der ein Planer eine explizite Lernenden-Persona, einen Mastery-Zustand und eine angegebene Zieleinheit liest und das nächste Lehrbuch, die nächste Einheit und das nächste Konzept aus einer Curriculums-Hierarchie auswählt (347 Lehrbücher, 1,751 Einheiten, 4,092 Konzepte über 77 Fächer hinweg, mit 411 Vorbedingungskanten, verifiziert auf 99.5% Präzision bei Cohens κ = 0.93). Der unterscheidende Fall ist jener, den Logs nicht sehen können: zwei Lernende mit identischen Korrektheitsaufzeichnungen aber verschiedenen Zielen brauchen verschiedene Routen, und nur das Ziel macht das sichtbar. Ihre geschlossene Evaluation von zehn LLMs (1B–30B+) trennt die Dimensionen, die eine aggregierte Metrik vermengt — DeepSeek-V3.1 erreicht 90.9% bei Vorbedingungs-/[[hallucination-risk|Halluzinations-]]Validität, aber nur 44.3% bei Adaptivität, für eine finale Erfolgsquote von 29.5% in der Basisschulbildung und 14.6% in der [[higher-ed|Hochschulbildung]], und kein Modell übertrifft irgendwo 44.7% bei Adaptivität. Zwei Ablationen schärfen die Diagnose: das Entfernen des Mastery-Felds aus der Persona kostet bis zu 26.1 Punkte Adaptivität, während es Validität kaum bewegt, und Ein-Schuss-Pfaderzeugung hebt Validität um bis zu 30.8 Punkte, während sie Adaptivität um 28.8 senkt — curriculumkonforme Sequenzierung ist ein weit leichteres Ziel als lernendenbedingte Sequenzierung, was eine Warnung davor ist, Pfadqualität ohne eine Lernendenausrichtungs-Randbedingung zu berichten ([[personapath-personalized-learning-paths-2026|Liu, 2026]]).
 
 Vorbedingungsstruktur funktioniert außerdem als diagnostische Linse auf das Curriculum statt auf die lernende Person. [[knowledge-gap-detection-ai-tas|Medhat und Kollegen (2026)]] klassifizieren Fragen von Lernenden an einen KI-Lehrassistenten gegen einen mit GPT-4 extrahierten Vorbedingungsgraphen, erreichen 80.0% Genauigkeit über 43 Labels bei 1,340 Frage-Ereignissen von 164 Graduierten, und finden, dass das Fragevolumen auf Themenebene mit der [[self-report-measures|selbst berichteten]] Schwierigkeit der Lernenden korrelierte (Spearmans ρ = 0.491, p = 0.008). Das Interaktionslog wird zu einer Karte dessen, wo die Ordnung des Curriculums Lernende scheitern lässt, ohne zusätzliche Assessment-Last.
+
+Kaltstart ist derselbe Graph, gelesen bevor irgendeine Interaktion existiert. Eine Einstufungsdiagnostik für eine neue lernende Person muss die Grenze der Fähigkeiten identifizieren, deren Vorbedingungen verifiziert sind, und Goh (2026) wählt jede Frage nach ihrem erwarteten Effekt auf diese gesamte Menge statt nach der Unsicherheit einer einzelnen Fähigkeit ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). Über drei simulierte Kursgraphen mit 25, 72 und 34 Fähigkeiten senkte diese Auswahl die durchschnittliche Fragenzahl um 24,1 % bis 35,3 % gegenüber unabhängigem Fragen Fähigkeit für Fähigkeit, während Freigabepräzision und Frontier-Recall sich um weniger als 0,1 Prozentpunkt bewegten. Die Lernenden waren simuliert, sodass die Einsparung eine Schätzung des Betriebspunkts ist statt eine gemessene Belastung.
 
 ## Empfehlungen erklären und prüfen
 

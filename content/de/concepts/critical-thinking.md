@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Kritisches Denken
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection, critical-ai-literacy]
 connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, ma-ai-literacy-critical-thinking-design-education-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, dillig-bohmer-isse-critical-thinking-genai-classroom-2026, li-academic-stress-ai-dependence-2026]
@@ -130,12 +134,6 @@ Kritisches Denken überschneidet sich mit [[scaffolding|Scaffolding]] (KI-Unters
 
 - **Die Struktur der Partnerschaft, nicht die Exposition, trägt den Zusammenhang.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun und Toker (2026)]] modellierten 891 US-amerikanische und türkische Studierende mit der Theorie transaktiver Gedächtnissysteme und fanden, dass weder die selbst eingeschätzte Denkfähigkeit noch das Vertrauen in die KI-Partnerschaft kritisches Denken direkt vorhersagten. Beide speisten die Vertrautheit mit GenAI, die wiederum nur zwei Verhaltensweisen vorhersagte: Spezialisierung und Koordination der Arbeit (b = 0.636) und reflexive Transformation der Ausgabe (b = 0.367). Diese Verhaltensweisen sagten kritisches Denken vorher (b = 0.230 und b = 0.175), ohne dass ein direkter Pfad übrig blieb (CFI = 0.974, RMSEA = 0.048). Dies ist die mechanismusbezogene Fassung der wiederkehrenden Nullbefunde des Feldes: Nutzungsstunden und selbst eingeschätzte Kompetenz sind keine Stellvertreter für kritisches Denken, und was eine Studie misst, wenn sie nach Exposition fragt, ist der Input der Kette und nicht ihr Ergebnis.
 
-## Verbreitete Fehlvorstellungen
-
-- **„Ein besserer Prompt erzeugt besseres kritisches Denken.“** **Strukturierte Dialogsteuerung, nicht ein besserer Prompt**, trennt einen Fehlschluss-Tutor von einem debattierenden Chatbot: Jeden Zug durch **Toulmin-basierte Absichtserkennung** zu leiten, leistete die Arbeit. Der Mechanismus ist die Interaktionsstruktur und nicht der Wortlaut.
-- **„GenAI-Nutzung steigert kritisches Denken direkt.“** Gegen einen Mediator geprüft, überstand die direkte Route nicht: Die Fähigkeit, die Studierende zur [[feedback-literacy|Feedback-Kompetenz]] mitbringen, ist der Pfad, und das Werkzeug liegt diesem vorgelagert.
-- **„Der meta-analytische Effekt ist uniform.“** Über **29 Experimente** hinweg steigerte GenAI höherstufiges Denken moderat (**g = 0.609**), wobei kritisches Denken bei **ES = 0.691** lag. Moderate gepoolte Effekte über heterogene Interventionen hinweg stützen die Kategorie und nicht ein bestimmtes Design.
-
 ## Zwei Pfade, ein Nettoeffekt
 
 Ob KI-Nutzung dem kritischen Denken hilft oder schadet, hängt davon ab, welcher Mechanismus gemessen wird. Ein meta-analytisches Strukturgleichungsmodell aus dem Jahr 2026, das 31 Studien und 16.357 Lernende poolt, fand **zwei indirekte Pfade von nahezu gleicher Größe, die in entgegengesetzte Richtungen laufen**: KI-Nutzung erhöhte die Abhängigkeit, was kritisches Denken senkte (β = −0,212), und erhöhte die [[motivation|Lernmotivation]], was es steigerte (β = +0,217). Die Pfade hoben sich fast exakt auf — totaler indirekter β = 0,004 —, sodass ein kleiner positiver direkter Effekt blieb (β = 0,149) und 40 % der Varianz erklärt waren.([[motivational-gain-trumping-cognitive-offloading-2026|Wang et al., 2026]])
@@ -145,3 +143,9 @@ Die Nullkorrelation in dieser Literatur ist nicht signifikant (r = 0,156, 95%-KI
 **Ein dritter Pfad verläuft über das Engagement, und nur für bestimmte Formen der Kompetenz.** Die Zwei-Pfade-Darstellung oben setzt voraus, dass KI-Nutzung über Abhängigkeit und Motivation auf kritisches Denken wirkt. Ma (2026) ergänzt einen Weg über das [[student-engagement|Engagement]] und zeigt, dass er selektiv ist. In einer Befragung von 72 Designstudierenden nach einem achtwöchigen Kurs erreichte der zusammengesetzte [[ai-literacy|KI-Kompetenz]]-Wert kritisches Denken teilweise über das Engagement, mit einem indirekten Pfad von 0,113 gegenüber einem direkten Pfad von 0,285. Auf der Ebene der Dimensionen lief nur das *Bewusstsein* vollständig über das Engagement; die *Bewertung* hielt einen direkten Pfad ohne signifikanten indirekten, und die *Nutzung* bewegte keines der beiden Ergebnisse. Die Daten sind selbstberichtet aus einem kleinen Kurs, was ausschließt, den Pfad als gesichert zu behandeln, doch das Muster zeigt, dass die Route davon abhängt, welche Form von Kompetenz ein Kurs lehrt ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 Kritisches Denken kann auch früher wirken, auf dem Weg in die Abhängigkeit statt auf deren Folgen. In einer Befragung von 1.178 chinesischen Universitätsstudierenden schwächte selbstberichtetes kritisches Denken im KI-Kontext den Zusammenhang zwischen akademischem Stress und der Motivation, kognitive Arbeit auszulagern ([[li-academic-stress-ai-dependence-2026|Li und Xu, 2026]]). Der bedingte indirekte Zusammenhang mit KI-Abhängigkeit fiel von 0,138 bei niedrigen Werten im kritischen Denken auf 0,046 bei hohen Werten. Das Maß erfasste berichtete Neigungen, KI-Informationen zu hinterfragen und über Schlussfolgerungen zu reflektieren, nicht beobachtete Verifikation, und das Querschnittsdesign lässt die Abfolge ungeprüft.
+
+## Verbreitete Fehlvorstellungen
+
+- **„Ein besserer Prompt erzeugt besseres kritisches Denken.“** **Strukturierte Dialogsteuerung, nicht ein besserer Prompt**, trennt einen Fehlschluss-Tutor von einem debattierenden Chatbot: Jeden Zug durch **Toulmin-basierte Absichtserkennung** zu leiten, leistete die Arbeit. Der Mechanismus ist die Interaktionsstruktur und nicht der Wortlaut.
+- **„GenAI-Nutzung steigert kritisches Denken direkt.“** Gegen einen Mediator geprüft, überstand die direkte Route nicht: Die Fähigkeit, die Studierende zur [[feedback-literacy|Feedback-Kompetenz]] mitbringen, ist der Pfad, und das Werkzeug liegt diesem vorgelagert.
+- **„Der meta-analytische Effekt ist uniform.“** Über **29 Experimente** hinweg steigerte GenAI höherstufiges Denken moderat (**g = 0.609**), wobei kritisches Denken bei **ES = 0.691** lag. Moderate gepoolte Effekte über heterogene Interventionen hinweg stützen die Kategorie und nicht ein bestimmtes Design.

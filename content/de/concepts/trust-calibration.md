@@ -1,7 +1,7 @@
 ---
 title: Vertrauenskalibrierung
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T17:44:35-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
 connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, appropriate-reliance-ai-advice-2023, trust-reliance-overreliance-experiment-2024]
@@ -135,6 +139,10 @@ Vertrauenskalibrierung ist zentral für [[ai-literacy|KI-Kompetenz]] und sitzt n
 - **Sich auf ein System zu verlassen ist eine bepreiste Entscheidung, nicht nur eine Überzeugung.** In einem Benchmark mit 324 Szenarien kauften fünf von sieben Modellen Verifikation bei einem erwarteten Informationswert von null oder erwarben übermäßig viele Schutzmaßnahmen, und die Bereitstellung expliziter Posterior-Verteilungen behob einige Fehler, erzeugte jedoch andere ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
 
 Verifikation ist auch die beobachtbare Seite der Kalibrierung, und sie ist inzwischen als Disposition messbar. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] berichten, dass Erwachsene, die KI-Behauptungen häufiger und über mehr Wege verifizieren, den Wahrheitsgehalt auch in einer Faktenprüfungsaufgabe mit einem Chatbot genauer beurteilen, einschließlich dann, wenn das Werkzeug keine brauchbare Quelle liefert. Ihre Skala trennt die Neigung zu prüfen von der Motivation zu verstehen und von der Reflexion über die Folgen von KI, was die Kalibrierungsforschung befähigt, eine Person, die routinemäßig prüft, von einer zu unterscheiden, die nur prüft, wenn die Aufgabe die Verifikation in den Vordergrund rückt.
+
+Die Akzeptanzrate ist die falsche Zusammenfassung eines Entscheidungsassistenten, weil sie angemessene Verlassenheit nicht von Leichtgläubigkeit unterscheiden kann. [[appropriate-reliance-ai-advice-2023|Schemmer et al. (2023)]] definieren angemessene Verlassenheit als relative KI-Verlassenheit multipliziert damit, ob die Entscheidung zum Verlassen korrekt war, und zeigen dann, was die beiden Dimensionen unter Erklärung tun: Die korrekte Verlassenheit stieg von 29,59 % auf 38,87 %, während die relative Selbstverlassenheit bei 69,45 % blieb, sodass der Assistent die Unterscheidungsfähigkeit verbesserte statt nur die Gefolgschaft zu erhöhen. Kalibrierungsforschung, die nur Vertrauen berichtet, verfehlt die Hälfte des Konstrukts, die die Kosten einer falschen Entscheidung trägt.
+
+Was die Verlassenheit bewegt, kann das Etikett statt des Schlussfolgerns sein. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner und Schreck (2024)]] gaben identischen Rat unter einem KI-Etikett und einem Expertenetikett in einem Vertrauensspiel: Nur die KI-Zuschreibung verschob die Kooperation, die Teilnehmenden folgten ihr gegen ihre eigenen geäußerten Überzeugungen über den Partner, und die KI-Bedingungen endeten 22 % unter der Kontrolle. Nicht das geäußerte Vertrauen veränderte sich, sondern die Wahl, weshalb ein Vertrauensfragebogen die Kosten verfehlen kann, die eine Entscheidung tatsächlich trägt.
 
 ## Implikationen für die Praxis
 

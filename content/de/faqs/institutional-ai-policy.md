@@ -1,7 +1,9 @@
 ---
 title: "Wie schreiben und implementieren wir eine institutionelle KI-Richtlinie?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-12T10:30:00-05:00"
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,7 +13,7 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +28,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 

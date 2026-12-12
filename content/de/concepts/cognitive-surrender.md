@@ -1,7 +1,7 @@
 ---
-title: Kognitive Kapitulation
+title: "Kognitive Kapitulation"
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,12 +10,15 @@ ethics: [trust-calibration, ai-misuse-learning-harm]
 audience: [instructors, learners, researchers]
 level: [higher ed, adult learning]
 connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students-learn, how-ai-impacts-students]
+connected_podcasts: [cognitive-offloading-and-surrender]
+connected_videos: [cognitive-offloading-vs-surrender]
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
-contributors: [editor]
+connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
+connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
@@ -25,13 +28,11 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
-connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
-connected_videos: [cognitive-offloading-vs-surrender]
-connected_podcasts: [cognitive-offloading-and-surrender]
-
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
-
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
 
@@ -59,10 +60,12 @@ Keine der drei ist dieselbe Versagensweise wie [[deskilling|Dequalifizierung]], 
 | Konstrukt | Kernfrage | Typischer Schadensmechanismus | Wo es gemessen wird |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|Kognitive Entlastung]] | Wie viel mentale Arbeit wird delegiert, und ist das kalibriert? | Verdrängte Übung: Die lernende Person überspringt die [[desirable-difficulties|wohltuende Reibung]], die eine Fähigkeit aufbaut | Reaktionszeiten und Genauigkeit unter Werkzeug-vorhanden- gegenüber Werkzeug-abwesend-Bedingungen; Reaktionszeit-Panel |
-| [[ai-misuse-learning-harm|Übermäßiges Vertrauen]] | Ist die Delegation chronisch und unkalibriert statt strategisch? | Fähigkeitsverfall, Verlust von Motivation und Selbstwirksamkeit, Kompetenzschuld | Selbstauskunftsskalen, Logdaten, Leistung bei ungestützten Transferaufgaben |
+| [[cognitive-offloading|übermäßiges Vertrauen]] | Ist die Delegation chronisch und unkalibriert statt strategisch? | Fähigkeitsverfall, Verlust von Motivation und Selbstwirksamkeit, Kompetenzschuld | Selbstauskunftsskalen, Logdaten, Leistung bei ungestützten Transferaufgaben |
 | Kognitive Kapitulation | Ist das eigene [[evaluative-judgment|evaluative Urteilsvermögen]] der lernenden Person engagiert, bevor die Antwort akzeptiert wird? | Ungeprüfte Akzeptanz falscher Ausgabe, aufgeblähte Zuversicht, Verlust der Autorschaft | Versuche, in denen KI-Ratschläge korrekt gegenüber fehlerhaft sind; Übersteuerungs- und Verifikationsverhalten |
 
-Die drei sitzen auf einer Leiter, statt einander zu ersetzen. Entlastung ist oft produktiv; sie wird zu übermäßigem Vertrauen, wenn sie aufhört, strategisch zu sein; Kapitulation ist die Version, in der der evaluative Schritt fehlt. Die Unterscheidungen werden in der Praxis ebenso gezogen wie in der Theorie: Der [[young-people-learning-generative-ai-rapid-review-2026|Sydney rapid review]] von 271 empirischen Papers zu PreK-12-[[generative-ai|generativer KI]] ordnet Studierendenverhalten in genau diese drei Kategorien ein — Kapitulation, Entlastung und [[agency|Handlungsfähigkeit]] — und verteilt sie über kognitive, [[metacognition|metakognitive]] und affektive Dimensionen. [[du-yuan-epistemic-dependence-2026|Du und Yuan (2026)]] ziehen dieselbe Grenze von der anderen Seite: Instrumentelle Hilfe erzeugt Ausgabe, urteilstragende Hilfe liefert den *Maßstab, an dem die Ausgabe gemessen wird*, und nur die zweite Art verdrängt verlässlich die Arbeit, die Expertise entwickelt. Ihre sechs Kriterien — Anfechtbarkeit, Wiederherstellbarkeit, Transfer, Nachvollziehbarkeit, verteilte Verantwortung und erkenntnistheoretische Pluralität — sind eine Kapitulationsdiagnose statt eines Nutzungsmaßes.
+Die Leiter selbst ist auf [[cognitive-offloading|kognitiver Entlastung]] definiert: Entlastung ist oft produktiv, sie wird zu übermäßigem Vertrauen, wenn sie aufhört, strategisch zu sein, und Kapitulation ist die Version, in der der evaluative Schritt fehlt. Die Zeilen oben halten fest, was sich bei jedem Schritt ändert.
+
+Die Unterscheidungen werden in der Praxis ebenso gezogen wie in der Theorie: Der [[young-people-learning-generative-ai-rapid-review-2026|Sydney rapid review]] von 271 empirischen Papers zu PreK-12-[[generative-ai|generativer KI]] ordnet Studierendenverhalten in genau diese drei Kategorien ein — Kapitulation, Entlastung und [[agency|Handlungsfähigkeit]] — und verteilt sie über kognitive, [[metacognition|metakognitive]] und affektive Dimensionen. [[du-yuan-epistemic-dependence-2026|Du und Yuan (2026)]] ziehen dieselbe Grenze von der anderen Seite: Instrumentelle Hilfe erzeugt Ausgabe, urteilstragende Hilfe liefert den *Maßstab, an dem die Ausgabe gemessen wird*, und nur die zweite Art verdrängt verlässlich die Arbeit, die Expertise entwickelt. Ihre sechs Kriterien — Anfechtbarkeit, Wiederherstellbarkeit, Transfer, Nachvollziehbarkeit, verteilte Verantwortung und erkenntnistheoretische Pluralität — sind eine Kapitulationsdiagnose statt eines Nutzungsmaßes.
 
 ## Das Drei-Systeme-Konto
 
@@ -113,7 +116,7 @@ Die Laborbefunde decken sich mit Feld- und Beobachtungsarbeiten, die unabhängig
 
 Gewöhnt sich Kapitulation an, oder zerfällt sie bei Nichtgebrauch? [[cognitive-washout-ai-skill-decay-2026|Auswaschforschung]] formalisiert die Frage nach dem Entzug, aber die Langzeitdaten existieren noch nicht. Kann Kapitulation in freier Wildbahn gemessen werden ohne invasives Logging — und sagen Selbstauskünfte über Prüfverhalten überhaupt etwas voraus? Hält die Zuversichtsaufblähung an, sobald eine lernende Person von einer selbstbewusst falschen Antwort verbrannt wurde, oder ist [[trust-calibration|Fehlkalibrierung]] klebrig? Und auf der Ebene eines Berufs statt einer Person: Erschöpft verbreitete Kapitulation den gemeinsamen Pool an Expertise, von dem die Aufsicht über KI-Systeme selbst abhängt, die Sorge, die [[cognitive-commons-ai-expertise-regeneration|das Rahmenwerk der kognitiven Allmende]] erhebt?
 
-## Grenzen
+## Wo die Evidenz dünn ist
 
 Die Evidenz für Kapitulation als benanntes Konstrukt stützt sich stark auf ein einziges Programm von Laborarbeit: drei vorregistrierte Experimente zu einem adaptierten Cognitive Reflection Test mit Gelegenheitsstichproben, was den Mechanismus und die dispositionalen Moderatoren etabliert, aber nicht auf hochriskante professionelle Urteile [[transfer-of-learning|überträgt]]. Das Design erfasst auch Einzelexpositionen, sodass nichts darin zeigt, ob sich Kapitulation angewöhnt oder kumuliert. Die Feldevidenz ist beobachtend: das ALEKS-Panel zeigt schnelleres Abschließen mit schlechterem beaufsichtigtem Behalten, aber eine kausale Zuschreibung zur Kapitulation statt zu einer Veränderung der Lernstrategie verlangt Annahmen, die das Design nicht prüfen kann. Die Definitionen sind in der Literatur noch instabil — Entlastung, übermäßiges Vertrauen, Abhängigkeit, Bindung und problematische Nutzung werden routinemäßig vermengt, und [[yan-conversational-ai-engagement-dependence-synthesis-2026|mindestens eine Synthese]] argumentiert, häufige Delegation solle nicht als Abhängigkeit bezeichnet werden ohne beeinträchtigte Kontrolle oder Schaden. Schließlich tragen [[self-report-measures|Selbstauskünfte]] zu Vertrauen, Bedürfnis nach Kognition und Prüfverhalten die üblichen Grenzen, und ein Großteil der Klassenraumevidenz betrifft [[higher-ed|Hochschulbildung]] und [[k-12|Sekundarstufe]] statt frühe Schulbildung.
 

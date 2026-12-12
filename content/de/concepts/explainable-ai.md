@@ -1,7 +1,7 @@
 ---
 title: Erklärbare KI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -30,6 +30,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [trust-calibration, trust, ai-literacy, learning-analytics, automated-assessment, student-modeling, intelligent-tutoring, knowledge-tracing, bias-mitigation, human-in-the-loop-ai, pedagogical-safety, metacognition, self-regulated-learning, cognitive-offloading, privacy, regulation, recommender-systems-and-learning-paths]
 connected_articles: [kares-xai-evaluation-alignment-2027, lund-socially-accountable-data-science-xai-2026, ko-hughes-vsd-student-centered-its-2026, xai-education-framework, xai-teachers-trust-edtech-recommendations-2026, student-perspectives-ai-writing-grading-2026, huang-interpretable-knowledge-tracing-2026, explainable-probabilistic-kt, neural-symbolic-knowledge-tracing, distilling-self-explaining-lm-learning-analytics-2026, villegas-ch-federated-explainable-learning-analytics-2026, sc2r-counterfactual-recourse-educational-2026, fair-explainable-edu-recommendations, multimodal-affective-its-presentation, li-explainable-trustworthy-llm-teacher-assessment-2025, humble-prompt-injection-ai-grading-red-team-2026, bloom-classifier-ai-assisted-questions-2026, decision-making-agent-student-decision-acceptance-2026, tuo-armada-multi-agent-debate-overreliance-2026, hooshyar-responsible-trustworthy-educational-data-mining-2026, liu-teachers-detect-ai-factual-errors-2026, explanations-reduce-overreliance-decision-2023]
@@ -107,6 +111,8 @@ Kainth (2026) argumentiert, dass sich, ob eine Entscheidung anfechtbar ist, ents
 Die Metriken, mit denen Erklärungsqualität bescheinigt wird, messen nicht die Passung. In einer präregistrierten Studie mit 166 Teilnehmenden, die drei Saliency-Methoden verglich (LIME, Grad-CAM, Guided Backpropagation), waren Zufriedenheits- und Vertrauensbewertungen über die Bedingungen hinweg gleich, ein Aufgabenmaß favorisierte Grad-CAM und mathematische Treue-Metriken favorisierten Guided Backpropagation — drei Evidenzfamilien, die auf drei verschiedene Methoden zeigen ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Einige Beziehungen zwischen Metrik und Leistung verliefen in die entgegengesetzte Richtung zu der, die die Metriken eigentlich bescheinigen sollen. Ein Treuewert ist Evidenz über das Modell, nicht darüber, ob eine Nutzerin auf Grundlage der Erklärung handeln kann.
 
 Ein Empfehlungssystem kann Erklärungen tragen und dennoch den Anspruch verfehlen, den sie stützen sollten: Auf den Moodle-Protokollen eines einzelnen Kurses hielten pfadbasierte und kontrafaktische Erklärungen die Ranking-Qualität hoch, während Popularitätsbias auf Katalogebene auch nach Fairness-Training und Diversitäts-Reranking fortbestand, und die kontrafaktische Stabilität hielt nur mäßig ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Die Merkmale hinter einer Empfehlung zu benennen sagt nichts darüber, ob der Pool, aus dem sie stammte, fair war.
+
+Der Test ist nicht, ob einer Erklärung vertraut wird, sondern ob sie eine Korrektur ermöglicht. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] verglichen eine hervorgehobene Region mit einer schriftlichen Begründung und fanden, dass die Hervorhebung Überabhängigkeit um 1,63 Punkte bei einer mittleren Aufgabe und um 1,632 bei einer schweren senkte, wobei der saliente Fehler die Überabhängigkeit in der schweren Bedingung auf einen Mittelwert von 0 % trieb; die schriftliche Pfaderklärung, die die Teilnehmenden bevorzugten, bewegte weniger. Erklärungsqualität heißt hier Überprüfbarkeit am Fall, nicht Flüssigkeit der Begründung.
 
 ## Erklärbarkeit als Praxis der Verantwortlichkeit lehren
 

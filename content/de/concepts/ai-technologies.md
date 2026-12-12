@@ -1,13 +1,15 @@
 ---
 title: Technologien
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
+connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
+connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -19,8 +21,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
-connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -47,9 +51,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Große Sprachmodelle (LLMs).** Das rechnerische Rückgrat der meisten modernen [[ai-education|AIED]]-Systeme — [[llm|LLMs]] erzeugen menschenähnlichen Text für Tutoring, Leistungsbeurteilung und Inhaltsgenerierung und sind die am häufigsten referenzierte Technologie des Feldes. [[llm-training-and-fine-tuning|Training und Fine-Tuning]] passt allgemeine LLMs für den Einsatz in der Bildung an.
 - **Generative KI.** Die umfassendere Kategorie von Systemen, die Text, Code, Bilder und andere Inhalte erzeugen — [[generative-ai|generative KI]] (vor allem angetrieben von LLMs) ist die Technologie hinter der aktuellen Welle der [[ai-education|AIED]]-Forschung. Siehe auch [[multimodal|multimodale Modelle]] (Text, Bild, Audio) und [[simulation|Simulation]].
 - **Roboter und [[embodied-learning|verkörperte]] Systeme.** [[educational-robotics|Roboter in der Bildung]] bringen eine verkörperte und häufig [[community-of-inquiry|soziale Präsenz]] ein — programmierbare Kits für [[computational-thinking|Computational Thinking]] sowie humanoide und soziale Roboter für Tutoring, [[storytelling-in-education|Storytelling]] und Rollenspiele. Robotik ist ein eigenständiger technischer Strang, der sich mit [[agentic-ai|agentischer KI]] und [[human-in-the-loop-ai|Human-in-the-Loop]]-Design überschneidet.
+- **Simulierte Umgebungen und Remote-Labore.** [[simulation|Simulationen]] und [[virtual-and-augmented-reality|immersive Umgebungen]] liefern Übung, die sonst teuer, unsicher oder nicht verfügbar wäre; [[virtual-labs|virtuelle und Remote-Labore]] sind der Laborfall, in dem die Software sowohl den Aufbau als auch das Schlussfolgern reproduzieren muss, das der Aufbau lehren soll.
 - **Wissensbasierte Systeme.** [[knowledge-graph|Wissensgraphen]] und [[educational-nlp|bildungsbezogenes NLP]] repräsentieren und verarbeiten Fachwissen, zunehmend in Kombination mit LLMs für fundiertes, erklärbares Tutoring.
 
-Eine funktionsbasierte Taxonomie trägt weiter in die Lehrkräftefortbildung als eine Liste von Modellarchitekturen. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf und Massey (2025)]] organisierten einen eintägigen Workshop für neun Lehrkräfte weiterführender Schulen entlang von sechs Familien der KI-Anwendung — Klassifikation, Erkennung, Speicher, Entscheidungsfindung, Optimierung und Vorhersage —, die jeweils mit einer Anwendung verknüpft wurden, die die Lehrkräfte bereits nutzten, von der Spam-Filterung bis zum Kredit-Scoring. Die Lehrkräfte kamen in der Frage gespalten, ob KI eine Bedrohung sei: 40% bejahten dies, 40% waren unentschieden, und jede teilnehmende Person berichtete, etwas Neues gelernt zu haben. Die ordnende Einheit ist das, was das System tut — etwas, das eine Lehrkraft in einem Unterrichtswerkzeug wiedererkennen kann, ohne zu wissen, wie es trainiert wurde.
+Eine funktionsbasierte Taxonomie trägt weiter in die [[educational-development|Lehrkräftefortbildung]] als eine Liste von Modellarchitekturen. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf und Massey (2025)]] organisierten einen eintägigen Workshop für neun Lehrkräfte weiterführender Schulen entlang von sechs Familien der KI-Anwendung — Klassifikation, Erkennung, Speicher, Entscheidungsfindung, Optimierung und Vorhersage —, die jeweils mit einer Anwendung verknüpft wurden, die die Lehrkräfte bereits nutzten, von der Spam-Filterung bis zum Kredit-Scoring. Die Lehrkräfte kamen in der Frage gespalten, ob KI eine Bedrohung sei: 40% bejahten dies, 40% waren unentschieden, und jede teilnehmende Person berichtete, etwas Neues gelernt zu haben. Die ordnende Einheit ist das, was das System tut — etwas, das eine Lehrkraft in einem Unterrichtswerkzeug wiedererkennen kann, ohne zu wissen, wie es trainiert wurde.
 
 ## Verfahren und Methoden
 

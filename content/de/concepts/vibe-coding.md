@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -79,6 +83,8 @@ Das End-User-Development-Versprechen von Vibe Coding betrifft, wer bauen kann, n
 
 Vibe Coding eröffnet Kernfragen darüber neu, was gelernt wird, wenn KI die Implementierung automatisiert. Weil die nutzende Person keinen Code liest, muss sie dem Verhalten des Modells vertrauen — was Vibe Coding zu einem folgenreichen Fall der Spannung zwischen [[agency|Handlungsfähigkeit]] und [[cognitive-offloading|Übervertrauen]] macht, die sich durch KI-gestütztes Programmieren zieht. Curricula reagieren darauf, indem sie sich vom Lehren der Implementierung zum Lehren verlagern, wie man KI-erzeugte Artefakte anleitet, verifiziert und prüft (siehe [[reshaping-cs-education-genai|die Neugestaltung des Informatik-Grundstudiums]] und [[agentic-ai|agentisches Software Engineering]]). Vibe Coding verändert auch die erkenntnistheoretische Position der lernenden Person: Erfolg hängt weniger davon ab, Code zu schreiben, als Absicht präzise auszudrücken und Verhalten an Zielen zu messen — Kompetenzen, die näher an [[computational-thinking|computational thinking]] und strukturiertem Schreiben liegen als an klassischer Syntaxbeherrschung.
 
+Was sollte als Arbeit von Studierenden gelten, wenn das Lernziel [[physics-education|Physik]] ist? In einem konzeptionellen Preprint schlägt [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] vor, dass Schülerinnen und Schüler der Oberstufe die Beziehungen in einem Modell spezifizieren, die Codeerzeugung delegieren und das Ergebnis an Domänenwissen prüfen. Eine Lehrkraft könnte eine Vorhersage bewerten, den Test, den die lernende Person gewählt hat, und ihre Erklärung einer Abweichung. Ob dies übertragbares Verständnis entwickelt, ist ungetestet.
+
 Eine zweite Grenze zeigt sich im Bauen selbst: Die Code-Hürde zu entfernen kann die Diagnoselast unberührt lassen. Zwei Ingenieur-Fallstudien ließen eine Lehrkraft per Prompting von Gemini in gewöhnlicher Sprache innerhalb weniger Stunden lauffähige [[simulation|Websimulationen]] eines Batterie-Thermomanagementsystems und dreier ARQ-Protokolle bauen ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Ein Duplicate-Packet-Fehler überlebte dann wiederholte Prompts, einschließlich eines, der das geforderte Verhalten benannte. Er wurde erst behoben, als die Lehrkraft aus dem Protokollverhalten auf ein unzureichendes Timeout-Intervall schloss, einen Parameter, den die Schnittstelle nie exponierte. Die Wirkung beider Simulationen auf das Lernen wurde nicht gemessen, sodass der Bericht Machbarkeit statt Wirksamkeit belegt.
 
 ## Verbindungen zu verwandten Konzepten
@@ -87,7 +93,7 @@ Vibe Coding verbindet sich natürlich mit [[prompt-engineering]] (Promptqualitä
 
 Eine Fallstudie auf Ebene der Fakultät in dieser Wissensbasis liefert die organisationelle Schicht. [[zimmer-ai-intrapreneurship-faculty-innovation-2026|Zimmer (2026)]] beschreibt *AI Intrapreneurship* — Lehrende bauen eigene Werkzeuge, statt auf institutionelle Beschaffung zu warten —, einschließlich einer Autorin, die nicht programmiert und Claude Code nutzte, um einen Prüfer für 321 Kurslinks zu bauen. Die entscheidenden Ermöglicher waren organisationeller statt technischer Art: Handlungsspielraum in der Arbeit, Belohnungen und verfügbare Zeit, wobei Letztere in akademischen Settings am offensichtlichsten im Defizit und durch Beförderung und Tenure untergraben ist. Das Bild zur Sicherheit blieb nüchtern, da Veracodes Analyse von 2025 nur 55% des KI-erzeugten Codes als sicher fand, sodass per Vibe Coding gebaute Unterrichtswerkzeuge weiterhin einen Prüfdurchgang brauchen, bevor sie mit Daten von Lernenden umgehen oder sich mit einem LMS verbinden.
 
-## Verbreitete Fehlvorstellungen
+## Implikationen für die Praxis
 
 **Für Lehrende und Lehrkräftebildner**
 
@@ -106,7 +112,7 @@ Eine Fallstudie auf Ebene der Fakultät in dieser Wissensbasis liefert die organ
 - Berichten Sie die Vibe-Coding-Bedingung (rein versus code-sichtbar) zusammen mit den Ergebnissen und verwenden Sie expertengeprüfte, GUI-orientierte Aufgaben statt [[self-report-measures|selbstberichtetem]] Erfolg, damit Resultate über Studien hinweg vergleichbar sind.
 - Messen Sie Artefaktvielfalt, nicht nur die Zahl der Artefakte oder der Erstellenden, wenn das Zugangsargument geprüft wird.
 
-## Vibe Coding in die Praxis umsetzen
+## Verbreitete Fehlvorstellungen
 
 **„Vibe Coding senkt die Kompetenzschwelle, also kommt es vor allem darauf an, gut zu schreiben."** Schriftliche Kommunikationskompetenz hilft, trägt das Ergebnis aber nicht allein. In einer präregistrierten Querschnittsstudie (N = 100 Studierende im Tertiärbereich) sagten sowohl [[writing-education|schriftliche Kommunikationskompetenz]] (r = 0,29) als auch Informatikleistung (r = 0,39) die Leistung bei expertengeprüften, GUI-orientierten Vibe-Coding-Aufgaben signifikant vorher, und in einem gemeinsamen Modell trug die Informatikleistung etwa **doppelt so viel eindeutige Varianz** bei wie die Schreibkompetenz, wobei beide ihren unabhängigen Vorhersagewert behielten. Die Schwelle hat sich verschoben, sie ist nicht verschwunden, und ein Teil von ihr bleibt technisch.
 

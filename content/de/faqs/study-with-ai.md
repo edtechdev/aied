@@ -1,8 +1,10 @@
 ---
 title: "Wie soll ich KI nutzen, um wirksam zu lernen?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-15T15:44:25-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 60
 type: faq
 foundations: [cognitive-offloading]
@@ -13,7 +15,7 @@ audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
 translation_of: faqs/study-with-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -24,6 +26,10 @@ ai_assist:
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -79,7 +85,7 @@ Die Gewohnheiten, die die beiden Gruppen trennen, als Anweisungen an sich selbst
 
 Drei Befunde machen das Problem konkret. Dávila et al. (2025) gaben Lernenden Ratschläge, die etwa zur Hälfte richtig waren, und fanden, dass das Gewicht, das sie ihnen gaben, mit ihrem [[prior-knowledge|Vorwissen]] und dem Geschlecht variierte, sodass das Vertrauen nicht die Genauigkeit abbildete. Zheng et al. (2025) dokumentierten ein Muster der „gescheiterten Anwendung", bei dem eine Studierende korrekte Anleitung korrekt befolgte und dennoch zu einer falschen Antwort gelangte. [[self-efficacy|Selbstwirksamkeit]] ist ebenfalls kein Leitfaden: Rheu und Cho (2025) fanden, dass das Verständnis dafür, wie Sprachmodelle funktionieren, mit mehr [[self-report-measures|selbstberichtetem]] Faktencheck zusammenhing, während einige Formen von Selbstvertrauen und Funktionswissen mit weniger zusammenhingen.
 
-Also verifizieren Sie alles, was bewertet wird, gegen eine Quelle, die Sie benennen können. Die Studierenden in der Viberg-Studie prüften Ausgaben gegen ihre Kursmaterialien und ihre Lehrkräfte; eine erklärte: „Ich gehe nur zur Tutorin, wenn wir nicht feststellen können, ob ChatGPT sich etwas ausdenkt." Wenn Sie es wirklich nicht feststellen können, markieren Sie den Punkt als ungeklärt und fragen Sie eine Person. Eine Behauptung zu übernehmen, um die Seite fertigzustellen, ist der Weg, auf dem aus einer kleinen Unsicherheit eine falsche Antwort wird, die Sie eingeübt haben.
+Also verifizieren Sie alles, was bewertet wird, gegen eine Quelle, die Sie benennen können. Die Studierenden in der Viberg-Studie prüften Ausgaben gegen ihre Kursmaterialien und ihre Lehrkräfte; eine erklärte: „Ich gehe nur zur Tutorin, wenn wir nicht feststellen können, ob ChatGPT sich etwas ausdenkt." Wenn Sie es wirklich nicht feststellen können, markieren Sie den Punkt als ungeklärt und fragen Sie eine Person. Eine Behauptung zu übernehmen, um die Aufgabe fertigzustellen, ist der Weg, auf dem aus einer kleinen Unsicherheit eine falsche Antwort wird, die Sie eingeübt haben.
 
 Legen Sie Ihre Grundregeln fest, bevor Sie sie brauchen. [[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella und Kollegen (2026)]] befragten 151 Studierende und fanden, dass ethische Urteile notwendige Bedingungen für die Absicht waren, ein großes [[llm|Sprachmodell]] zur Prüfungsvorbereitung zu nutzen, wobei konsequentialistisches und deontologisches Schlussfolgern diese Absicht vorhersagte und die Absicht die tatsächliche Nutzung stark vorhersagte. Was Sie im Voraus entscheiden – was Sie tun und was nicht –, ist das, dem Ihr Verhalten um 23 Uhr folgt.
 
@@ -121,7 +127,7 @@ Abruf braucht einen Zeitplan. [[memdora-ai-spaced-repetition|Zhang (2026)]] besc
 
 **„Ich weiß nicht genug, um es zuerst zu versuchen."** Der Versuch ist, wie Sie den Rand dessen finden, was Sie wissen, und Pretesting half auch dann, wenn die ersten Antworten falsch waren. Schreiben Sie auf, was Sie glauben, dass die Frage verlangt, und wo Sie stecken bleiben, und öffnen Sie dann den Chat damit.
 
-**„Meine Lehrkraft hat es verboten, hier gibt es also nichts zu lernen."** Die 38 Studierenden in der Yan-Studie berichteten, dass ihre Lehrkräfte das Kopieren verboten und fast keine konkrete Anleitung gaben, und dieses Vakuum drängte selbst wohlmeinende Studierende zum Auslagern. Ein Verbot gibt Ihnen nichts zu tun an dem Tag, an dem das Werkzeug erlaubt ist, und die Gewohnheiten auf dieser Seite sind das, was Sie in diese Kurse mitnehmen.
+**„Meine Lehrkraft hat es verboten, hier gibt es also nichts zu lernen."** Die 38 Studierenden in der Yan-Studie berichteten, dass ihre Lehrkräfte das Kopieren verboten und fast keine konkrete Anleitung gaben, und dieses Vakuum drängte selbst wohlmeinende Studierende zum Auslagern. Ein Verbot gibt Ihnen nichts zu tun an dem Tag, an dem das Werkzeug erlaubt ist, und die Gewohnheiten, die Sie jetzt aufbauen, sind das, was Sie in diese Kurse mitnehmen.
 
 ## Was Sie diese Woche tun können
 

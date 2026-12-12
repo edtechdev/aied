@@ -1,5 +1,7 @@
 ---
 title: "Dequalifizierung"
+created: "2026-11-28T18:40:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -9,18 +11,19 @@ level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
-created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-09T20:35:00-05:00"
-translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
+translation_of: concepts/deskilling
+source_updated: "2026-12-11T13:25:00-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-28"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 
@@ -63,6 +66,8 @@ Die zweite Studie ist größer und diagnostischer. Ein vorregistriertes Experime
 
 Dieses Paar ist der stärkste verfügbare Beleg, und es lohnt sich, seine Grenzen zu benennen. Beide sind kurzreichweitig und aufgabenspezifisch, beide betreffen Übung und nicht berufliche Arbeit, und keine begleitet jemanden über eine Testsitzung hinaus.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali et al. (2025)]] ordnen den Verlust einem Kompetenzrahmen des Berufs selbst zu. Sie prüften die medizinische Literatur gegen die PACES-Kompetenzen der Royal Colleges und fanden 12 von 17 berichteten Bedenken bei benannten klinischen Fertigkeiten — körperliche Untersuchung, Differenzialdiagnose, klinisches Urteil, Kommunikation — und die übrigen außerhalb jeder Kompetenzkategorie, in operativer und KI-spezifischer Arbeit. Ihr Mechanismus ist Chancenverlust statt Bequemlichkeit: Auszubildenden fehlt das Fallaufkommen, das die Fertigkeit früher aufbaute, sodass das Defizit im Ausbildungssystem liegt und nicht in der Person.
+
 ## Die Leiter: welche Schritte eine Person abgeben darf
 
 [[prior-knowledge|Vorwissen]] entscheidet, ob eine Aufgabe für die Person, die sie ausführt, höherstufig oder Routine ist. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] baut die *Auslagerungsleiter* auf dieser Beobachtung: Mit wachsender Erfahrung werden mehr Schritte zur Routine und können delegiert werden, was Zeit für die Arbeit freisetzt, die Bildung wertschätzt. Die Leiter endet an dem Kern, den eine Person weiterhin selbst tun muss, um [[evaluative-judgment|evaluatives Urteil]] über den Output des Werkzeugs zu erreichen.
@@ -85,6 +90,8 @@ Ihre vierte Studie kompliziert die Beruhigung. Direkt gefragt, gaben die Teilneh
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] benennen das Problem in der [[medical-education|medizinischen Ausbildung]] als Fehlklassifikation statt als Missbrauch und teilen das Versagen in De-skilling, Never-Skilling und Mis-Skilling. Ihr SCAN-Rahmenwerk fragt, welchen Interaktionsmodus eine gegebene Aufgabe tragen kann, was die Entscheidung auf die Ebene der Person und der Aufgabe verlagert statt auf die Kohorte.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] verfolgen die Schleife in einer Wirtschaftsprüfungsgesellschaft. Die Software behandelte Abschreibungsdifferenzen stillschweigend; die Buchhalterinnen und Buchhalter verloren die Fähigkeit, sie zu berechnen, und nicht das Versagen, sondern die Zuverlässigkeit trieb den Verlust: Das System lag richtig, also prüfte niemand nach, und das Nachprüfen verkümmerte. Ihre Darstellung der Gegenmittel ist die für das Design entscheidende, denn eine achtsame Begleitung zahlt sich erst mit Verzögerung aus, während das Vertrauen auf das System sofort zahlt — wo nichts gegensteuert, gewinnt die schnelle Schleife.
+
 ## Die Messlücke
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] benennt, was fast niemand gemessen hat: was geschieht, nachdem der Assistent für Tage oder Wochen entzogen wird. Die Arbeit schlägt eine Washout-Kurve mit schätzbaren Parametern vor, vier qualitative Ergebnisse (elastischer Rebound, partielles Plateau, latentes Scaffold, Übererholung) und sechs falsifizierbare Vorhersagen. Sie berichtet keine eigenen Daten. [[favero-critical-ai-tutors-empower-enslave-2025|Faveros (2025) Positionspapier]] setzte das Vokabular, das die späteren Studien prüfen, und warnte vor einer Generation kognitiv verkümmerter Lernender, ohne Belege für eine zu liefern.
@@ -104,6 +111,8 @@ Eine Warnung gehört hierher. [[hahn-ai-worked-examples-physics-undergraduate-20
 Ein Mensch-KI-System zu orchestrieren ist eine Fähigkeit eigener Art, die das Cognitive-Commons-Rahmenwerk Distributed Mastery nennt. Sie ist nicht kostenlos, und sie ist nicht allgemein. Verifikationskompetenz sagte metakognitive Selbstregulation in derselben Studie mit 533 Studierenden vorher (0,167), aber nicht direkt kritisches Denken oder Problemlösen.
 
 Die ehrliche Position ist, dass [[ai-literacy|KI-Kompetenz]] das Risiko senkt, ohne es zu beseitigen. Die Teile, die zählen, sind eng und lehrbar: wissen, was zu delegieren ist, wie das Ergebnis zu prüfen ist und wann aufzuhören ist zu fragen. [[trust-calibration|Vertrauenskalibrierung]] und [[evaluative-judgment|evaluatives Urteil]] benennen dieselbe Fähigkeit aus anderen Richtungen, und das Ergebnis zum metakognitiven Feedback zeigt, dass ein kurzer Hinweis im Moment der Entscheidung sie bewegen kann.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] macht das Lehrziel für die Chirurgie ausdrücklich. Die erodierbare Schicht ist die kognitive Aufsicht — zu bemerken, dass ein Overlay, ein Prompt oder eine Warnung falsch ist — und nicht die manuelle Kontrolle, sodass das Überstimmen als abgestufte Kompetenz mit beobachtbaren Verhaltensweisen geschrieben wird, in beide Richtungen bewertet: guten Rat annehmen und schlechten zurückweisen. Die Arbeit ist ein Positionspapier ohne Auszubildende und ohne Ergebnismaße, sodass das Curriculum ein Vorschlag ist und keine geprüfte Intervention.
 
 ## Gegen Dequalifizierung designen
 

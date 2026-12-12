@@ -1,14 +1,14 @@
 ---
 title: "Primarstufe"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -19,6 +19,10 @@ ai_assist:
   - model: qwen/qwen4-max:free
     role: translation
     date: "2026-11-18"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
@@ -43,7 +47,7 @@ Kinder haben begrenzte Tastaturfertigkeiten, eine sich entwickelnde [[metacognit
 
 ## Was die Evidenzbasis tragen kann
 
-- **Die Literatur ist breit, aber flach.** Ein Review von 31 Studien zu KI im [[language-learning|Sprachunterricht]] der Grundschule aus den Jahren 2013 bis 2025 ergab, dass sich die Arbeiten auf Sprechen, Literalität und Wortschatz konzentrierten, während Grammatik, Hörverstehen und Gebärdensprache kaum untersucht wurden. Die meisten waren [[qualitative-research|qualitativ]] oder [[mixed-methods-research|Mixed Methods]], mit mittleren Stichproben und ohne Angabe der Jahrgangsstufe.
+- **Die Literatur ist breit, aber flach.** [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir und Tiernan]] prüften 31 Studien zu KI im [[language-learning|Sprachunterricht]] der Grundschule. Sprechen, Literalität und Wortschatz erhielten die meiste Aufmerksamkeit. Wenige Studien befassten sich mit Grammatik, Hörverstehen oder Gebärdensprache, und die meisten nutzten [[qualitative-research|qualitative]] oder [[mixed-methods-research|Mixed-Methods]]-Designs, ohne eine Jahrgangsstufe anzugeben. Eine Schule, die eine Hörverstehensaktivität für Erstklässlerinnen und Erstklässler auswählt, sollte nach Evidenz zu genau dieser Fähigkeit und Altersgruppe suchen.
 
 - **Die stärkste Studie zum Sprachunterricht in der Primarstufe ist bescheiden.** Ein [[meta-analysis-systematic-review|Scoping Review]] von 119 Berichten zu KI-gestützten Werkzeugen im Englischunterricht der Grundschule enthielt eine [[rct|clusterrandomisierte Studie]] mit 217 [[multilingual-learning|Englischlernenden]] der zweiten Klasse. Sie fand eine Effektstärke von 0,38 bei den unterrichteten Wörtern und nicht signifikante Effekte auf standardisierten Wortschatz und [[reading-education|Leseverstehen]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li und Zhou, 2026]]).
 
@@ -102,6 +106,8 @@ Ein Design, das mehrere Stränge zugleich erreicht, ist möglich. Acht- bis Zwö
 Der Unterricht folgt konstruktionistischer Logik, aber mit Agenten statt mit Papier. Agenten kamen in 15 von 25 Studien vor, softwareorientierte Geräte in 8 und Unplugged-Aktivitäten in 3; Teachable Machine, Jibo, Cozmo und Alexa lassen Kinder ein Modell trainieren, ohne Code zu schreiben. Von den 16 Studien, die ein Rahmenwerk nennen, nutzten 8 Konstruktionismus oder Konstruktivismus und 6 das ARCS-Modell. Die Reviewerinnen und Reviewer stellen die verbreitete Reihenfolge infrage, die regelbasiertes Programmieren vor datengetriebenem Lernen lehrt, weil maschinelles Lernen von einem Kind verlangt, Beispiele zu kuratieren statt Regeln zu schreiben.
 
 Was als Evidenz gilt, ist dünner als das, was unterrichtet wird. Fragebögen kamen in 19 von 25 Studien vor, oft als einmalige Items zu Bereitschaft oder Absicht, und nur 15 von 25 berichteten überhaupt ein Lernergebnis. Interviews (11) und [[rubrics|Rubriken]] für Artefakte (8) waren die Stellen, an denen konzeptionelles Verständnis sichtbar wurde. Das ist die Basis unter der oben genannten validierten [[self-assessment|Selbstbewertung]]-Skala: ein solides Instrument für wahrgenommene Kompetenz in einer Literatur, die nachgewiesene Kompetenz selten prüft.
+
+Rezeption und Lernen verlangen ebenfalls nach unterschiedlichen Fragen. In Taiwan fanden [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang und Wu]], dass 9- bis 12-Jährige einen KI-Leitfaden für die Grundschule nach etwa 30 Minuten Nutzung günstiger bewerteten als ältere Schülerinnen und Schüler eine andere Ausgabe. Alter, Ausgabe und Anleitung durch die Lehrkraft variierten dabei gemeinsam. Eine Schule kann solche Bewertungen nutzen, um Aktivitäten für einen Pilotversuch auszuwählen, und dann prüfen, was Kinder selbstständig können.
 
 Eine systematische Kartierung der Forschung zum naturwissenschaftlichen Grundschulunterricht gelangt von einem anderen Korpus aus zum selben Problem. Über 103 Scopus-indexierte Publikationen von 2023 bis Anfang 2026 hinweg fanden [[barokah-ai-elementary-science-review-2026|Barokah, Hermita und Putra (2026)]], dass sich die erfassten Ergebnisse in affektive und regulatorische Bereiche erweiterten, während epistemische Ergebnisse dünn blieben. Nur wenige Studien fragten, ob Kinder Beobachtung von Schlussfolgerung trennen oder die Grenzen einer KI-generierten Aussage beurteilen können. Ihre Warnung zur Leistungsmessung ist spezifisch für diese Altersstufe: Leistungsaufgaben in der oberen Grundschule liefern unvollständige Erklärungen, Zeichnungen und Gesten, und ein Bewertungsschema, das eine entwicklungsförderliche Antwort als falsch markiert, nimmt den formativen Wert weg. Die Beitragenden beider Literaturen konzentrieren sich in China, den Vereinigten Staaten und Hongkong, und der Grundschul-Review ergänzt eine Geschlechterlücke: Jungen berichten mehr Zuversicht und Bereitschaft (Dai et al., 2020, wie bei Yim und Su berichtet).
 

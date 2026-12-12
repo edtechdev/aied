@@ -1,7 +1,7 @@
 ---
 title: Gruppenarbeit
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -11,8 +11,10 @@ connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
+connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
+connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 translation_of: concepts/group-work
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -28,8 +30,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
-connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -52,7 +56,7 @@ Gruppenarbeit nimmt einen unverwechselbaren Ort in der [[higher-ed|Hochschulbild
 
 ## Warum Gruppenarbeit per Design schwierig ist
 
-- **Trittbrettfahren und soziales Faulenzen.** Einige Mitglieder reduzieren ihren Beitrag und die Arbeitslast wird auf engagiertere Peers umverteilt. Aufgabenumfang, Gruppengröße und [[writing-education|Zusammensetzung]] erhöhen die Wahrscheinlichkeit; Rechenschaftsmechanismen und Gruppeneffizienz reduzieren sie.
+- **Trittbrettfahren und soziales Faulenzen.** Einige Mitglieder reduzieren ihren Beitrag und die Arbeitslast wird auf engagiertere Peers umverteilt. Aufgabenumfang, Gruppengröße und Zusammensetzung erhöhen die Wahrscheinlichkeit; Rechenschaftsmechanismen und Gruppeneffizienz reduzieren sie.
 - **Rechenschaft ist relational ebenso wie strukturell.** In Hongkong — wo eine der Gruppenassessmentstudien der Wissensbasis durchgeführt wurde — wählten [[undergraduate-education|Studierende]] oft, Trittbrettfahren *nicht zu melden*, um zwischenmenschliche Beziehungen zu schützen, und erledigten die Arbeit selbst, statt das Problem zu konfrontieren. Die [[agency|Handlungsfähigkeit]] der Studierenden kann daher die Form annehmen, die Note zu verfolgen, während sie den Konflikt vermeidet.
 - **Die Kollaboration muss gestaltet werden, nicht angenommen werden.** Wo eine Aufgabe in unabhängige Teilaufgaben partitioniert werden kann, nehmen Studierende diesen Weg und die Gruppe wird zu einem Einreichungsformat statt zu einem gemeinsamen intellektuellen Unterfangen. [[chen-zou-genai-group-assessment-agency-2026|Chen und Zou (2026)]] fanden drei ihrer fünfzehn Gruppen genau dabei — die Arbeit teilend, auf „individuellen Plattformen“ arbeitend und ihre individuellen GenAI-Fähigkeiten nie bündelnd, selbst wenn Kohärenz ein explizites Assessmentkriterium war.
 - **Prozess versus Produkt.** Gruppenarbeit ist am stärksten, wenn der Prozess neben dem Output bewertet wird, was [[peer-assessment|Peer-Bewertung]] oder andere sichtbare Zwischenergebnisse erfordert statt eines einzelnen finalen Artefakts.

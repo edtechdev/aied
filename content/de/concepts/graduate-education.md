@@ -1,16 +1,18 @@
 ---
 title: "Postgraduale Bildung"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
-translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
-translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
+connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
+connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
+translation_of: concepts/graduate-education
+source_updated: "2026-12-11T18:44:48-05:00"
+translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -20,8 +22,10 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
-connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
-connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -123,6 +127,12 @@ Die postgraduale Bildung erbt die sektorweiten Probleme der Integrität, der [[a
 - Klären Sie, was das persönliche Motivationsschreiben misst, bevor Sie entscheiden, was hinsichtlich KI zu tun ist; wenn Authentizität zählt, prüfen Sie Schreiben unter Bedingungen, die die Bewerbenden nicht delegieren können.
 - Ersetzen Sie Vereinbarungen zur [[ai-detection|Detektion]] durch Prozessevidenz: begleitete Gespräche, Reflexionen pro Person und Disputationen, in denen jede Kandidatin ihren Beitrag erklären muss.
 
+## GenAI in der Promotionsentwicklung
+
+Promotionsprogramme führen GenAI in zwei Richtungen zugleich ein — als Forschungsinstrument und als etwas, das Kandidatinnen und Kandidaten lernen müssen, um damit zu lehren —, und eine partizipative Aktionsforschungsstudie von 2026 in Kuba prüfte, ob eine einzige Abfolge beidem dienen kann. Vierunddreißig Doktorandinnen und Doktoranden, die zugleich lehren, arbeiteten ein einziges integriertes Modell durch (das Dr.-I.D.E.A.-Modell), in dem Forschungs-, KI-gestützte digitale und kreativ-pädagogische Kompetenzen an derselben authentischen Aufgabe geübt wurden. Alle 34 integrierten GenAI in einen Kurs, 26 hielten eine dokumentierte Neugestaltung mindestens drei Wochen lang durch, und 25 nutzten die KI-gestützte Praxis bei der Nachbefragung weiter.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez und Estrada Molina, 2026]])
+
+Die selbstberichteten Kompetenzzuwächse (d = 1,69 bis 2,10) sind als wahrgenommene Veränderung ohne Vergleichsgruppe zu lesen; der dauerhafte Beitrag ist die Betriebsebene — gemeinsam konstruierte Nutzungskategorien, individuelle KI-Nutzungsprotokolle und verpflichtende Verifikation in indexierten Datenbanken.
+
 ## Verbreitete Fehlvorstellungen
 
 - **„KI-Entscheidungsunterstützung lehrt klinische Urteilskraft.“** Die Pathologiestudie maß die Genauigkeit bei angezeigten Annotationen, in einer festen Reihenfolge erst ohne, dann mit Hilfe, und fand 3,9% der richtigen Diagnosen umgekehrt. Behalten wurde nicht geprüft.
@@ -132,9 +142,3 @@ Die postgraduale Bildung erbt die sektorweiten Probleme der Integrität, der [[a
 - **„KI kann die Lernbegleitung ohne Kosten ersetzen.“** Die Zuwächse bei Multiple-Choice-Tests waren im KI-geleiteten problembasierten Lernen gleichwertig, beim kritischen Denken und im Gruppenprozess nicht, und nur 15,8% der befragten Lehrenden hatten überhaupt eine Richtlinie zur KI-Nutzung verfasst.
 
 - **„Postgraduale [[ai-literacy|KI-Kompetenz]] bedeutet Werkzeugbeherrschung.“** Das postgraduale Rahmenwerk trennt kognitive Grundlage, operative Fähigkeiten, Denken höherer Ordnung, metakognitive Reflexion und ethische Verantwortung.
-
-## GenAI in der Promotionsentwicklung
-
-Promotionsprogramme führen GenAI in zwei Richtungen zugleich ein — als Forschungsinstrument und als etwas, das Kandidatinnen und Kandidaten lernen müssen, um damit zu lehren —, und eine partizipative Aktionsforschungsstudie von 2026 in Kuba prüfte, ob eine einzige Abfolge beidem dienen kann. Vierunddreißig Doktorandinnen und Doktoranden, die zugleich lehren, arbeiteten ein einziges integriertes Modell durch (das Dr.-I.D.E.A.-Modell), in dem Forschungs-, KI-gestützte digitale und kreativ-pädagogische Kompetenzen an derselben authentischen Aufgabe geübt wurden. Alle 34 integrierten GenAI in einen Kurs, 26 hielten eine dokumentierte Neugestaltung mindestens drei Wochen lang durch, und 25 nutzten die KI-gestützte Praxis bei der Nachbefragung weiter.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez und Estrada Molina, 2026]])
-
-Die selbstberichteten Kompetenzzuwächse (d = 1,69 bis 2,10) sind als wahrgenommene Veränderung ohne Vergleichsgruppe zu lesen; der dauerhafte Beitrag ist die Betriebsebene — gemeinsam konstruierte Nutzungskategorien, individuelle KI-Nutzungsprotokolle und verpflichtende Verifikation in indexierten Datenbanken.

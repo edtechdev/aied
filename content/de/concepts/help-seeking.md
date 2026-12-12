@@ -1,7 +1,7 @@
 ---
 title: Hilfesuche
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -26,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [learners, self-regulated-learning, metacognition, scaffolding, intelligent-tutoring, student-experience, cognitive-offloading, learning-analytics, k-12, higher-ed, socratic-method, pedagogical-agent, ai-literacy, trust-calibration, affective-tutoring, feedback, active-learning, agentic-ai, student-support-and-success]
 connected_articles: [leite-its-k12-meta-analysis-2025, taufer-human-ai-interaction-haidl-2026, abdelghani-student-llm-epistemic-proactivity-math-2026, mihaylova-llm-feedback-live-programming-course-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, penquiry-pen-based-llm-qa-2026, tutortrace-learner-behavioral-states-2026, viberg-efficiency-effectiveness-srl-llm-help-seeking-2026, one-click-away-khanmigo-two-year-school-experiment-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, studychat-student-dialogues-chatgpt-ai-course-2026, lak2026-hint-button-unproductive-use, ai-fallibility-warning-help-seeking, regulating-ai-tutor-adolescent-srl, guided-llm-scaffolding-independent-learning, rethinking-scaffolding-llm-tutors, uneven-impact-generative-ai-student-learning-2026, reed-resource-literacy-genai-composition-2026, course-specific-rag-help-seeking-higher-ed-2026, adaptive-scaffolding-contingency-comet-tutor-2026, helpcoach-ai-help-seeking-scaffolding-2026, guided-ai-tutor-impasse-resolution-2026, student-query-demand-hybrid-ai-support-2026, wyszynski-genai-user-input-engineering-statics-2026, huang-multi-agent-self-regulated-learning-cs-2026, habit-over-intention-genai-help-seeking-engineering-2026, zhao-help-seeking-avoidance-gai-anonymity-2026]
@@ -123,7 +127,7 @@ Logdaten verorten die Nachfrage nach Hilfe zeitlich und auf der Ebene einzelner 
 
 [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg et al. (2026)]] zeigen, dass Hilfesuche mit LLM im alltäglichen MINT-Studium kein einzelner Akt ist, sondern ein mehrschichtiger, kontextabhängiger Prozess mit vier Phasen: (1) *entscheiden, ob Hilfe benötigt wird* — Studierende versuchen Aufgaben zunächst selbstständig zu bearbeiten, um den Lernwert zu erhalten; (2) *wählen, wen man fragt* — ChatGPT als niedrigschwelliger erster Schritt, dann Mitstudierende zur begrifflichen Aushandlung, dann Lehrende bei komplexen oder besonders gewichtigen Anliegen; (3) *die Art der Hilfe bestimmen* — von Hinweisen und Erklärungen über Scaffolding beim [[problem-solving|Problemlösen]] und die Straffung von Routinearbeit bis hin zur Erweiterung des Lernens; und (4) *die erhaltene Hilfe beurteilen* — selektives Vertrauen ausüben und KI-Ausgaben anhand von Kursmaterialien oder gemeinsam mit Menschen überprüfen. Entscheidend ist, dass Studierende **instrumentelle Hilfesuche** (Vertiefung des Verständnisses) gegenüber **exekutiver Hilfesuche** (Erlangen von Lösungen) bevorzugten — eine Unterscheidung, die die Autoren zur Anpassung in neue SRL-für-LLM-Messitems vorschlagen.
 
-Im vollständig online stattfindenden [[english-education|Schreibunterricht]] ist die Verfügbarkeit des Tools nicht der Engpass. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] beobachtete, dass die Studierenden mit Schwierigkeiten nicht diejenigen ohne Unterstützung waren, sondern diejenigen, die nicht erkannten, wann Hilfe nötig war, welche Ressource zur Aufgabe passte oder wie sich Feedback beurteilen ließ, sobald es eintraf — und flüssig formulierte Ausgaben [[generative-ai|generativer KI]] werden leicht mit fundierter Unterstützung verwechselt. Ihre Antwort darauf war, Hilfesuchen *strukturiert* zu gestalten, statt es lediglich verfügbar zu machen: verpflichtende Kontaktpunkte, die Aufgabenanforderungen entschlüsseln, Ressourcen begründet zuordnen, Feedbackquellen vergleichen und den Kreis mit einer Reflexion schließen.
+Im vollständig online stattfindenden [[composition|Schreibunterricht]] ist die Verfügbarkeit des Tools nicht der Engpass. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] beobachtete, dass die Studierenden mit Schwierigkeiten nicht diejenigen ohne Unterstützung waren, sondern diejenigen, die nicht erkannten, wann Hilfe nötig war, welche Ressource zur Aufgabe passte oder wie sich Feedback beurteilen ließ, sobald es eintraf — und flüssig formulierte Ausgaben [[generative-ai|generativer KI]] werden leicht mit fundierter Unterstützung verwechselt. Ihre Antwort darauf war, Hilfesuchen *strukturiert* zu gestalten, statt es lediglich verfügbar zu machen: verpflichtende Kontaktpunkte, die Aufgabenanforderungen entschlüsseln, Ressourcen begründet zuordnen, Feedbackquellen vergleichen und den Kreis mit einer Reflexion schließen.
 
 ### Verhaltenskontext sichtbar machen: TutorTrace
 
@@ -144,12 +148,6 @@ Im vollständig online stattfindenden [[english-education|Schreibunterricht]] is
 5. **Monitoring und Handlungsfähigkeit unterstützen.** Scaffolds für die Hilfesuche sollten [[metacognition|Metakognition]] und [[self-regulated-learning|selbstreguliertes Lernen]] stärken und vor [[cognitive-offloading|übermäßiger Abhängigkeit]] schützen.
 6. **Die Studierenden erreichen, die nicht fragen.** Outreach kann die Hilfesuche steigern, ohne die Lernmaterialien zu berühren: In einem präregistrierten Experiment in grundständigen Lehrveranstaltungen mit sehr hohen Teilnehmerzahlen wurden Studierende über einen akademischen Chatbot angeschrieben, was die Inanspruchnahme von Tutoring und Supplemental Instruction erhöhte; eine Mediationsanalyse schrieb 17,8 % des Noteneffekts dem Anstieg der Hilfesuche zu (p = 0,041) ([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 
-## Verbreitete Fehlvorstellungen
-
-- **„Studierende, die Hilfe brauchen, fragen nicht danach.“** Ein **vorregistriertes Experiment** in großen Grundstudienkursen schrieb Studierende über einen akademischen Chatbot an und fand **größere Inanspruchnahme von Tutoring und ergänzender** Unterstützung. Nudging bewegte das Verhalten, also war die Hürde das [[prompt-engineering|Anstupsen]] und nicht die Bereitschaft.
-- **„Hilfesuche-Anfragen betreffen das Lernen.“** **Operativer Unterstützungsbedarf** stellt diese Annahme infrage: über **4.093 Anfragen** fragten mindestens **20,4% nach dem Status einer ausstehenden Abgabe statt nach Wissen**. Ein Fünftel der Nachfrage nach Hilfe war administrativ.
-- **„Einen KI-Tutor zu nutzen bedeutet, das eigene Lernen zu überwachen.“** In einer Studie mit **98 Neuntklässlerinnen und Neuntklässlern**, die einen GenAI-Tutor nutzten, waren die Interaktionen **von instrumentellen Anfragen dominiert, mit fast keiner Überwachung oder Bewertung des eigenen Lernens**. Nach Antworten zu fragen ist keine Hilfesuche in dem Sinn, den das Konstrukt meint.
-
 ## Wenn die Gewohnheit das Fragen ersetzt
 
 Hilfesuche wird üblicherweise als Entscheidung untersucht — als Urteil darüber, ob das Fragen seine Kosten wert ist. Eine PLS-SEM-Studie von 2026 mit 392 Ingenieurstudierenden und Lehrenden auf den Philippinen legt nahe, dass diese Entscheidung, sobald [[generative-ai|generative KI]] eingebettet ist, weitgehend schon gefallen ist: **Die Gewohnheit sagte die Verdrängung menschlicher Hilfesuche mit β = 0,711 voraus**, während die [[technology-acceptance-model|Verhaltensabsicht]] sie mit β = 0,039 vorhersagte — ein Pfad, der statistisch nicht von null zu unterscheiden ist. Die Hälfte der GenAI-Nutzenden in dieser Stichprobe (49,6 %) berichtete, seltener eine Person um Hilfe zu bitten, und nur 15,8 % nannten einen Menschen als erste Ressource, wenn sie nicht weiterkamen, gegenüber 30,4 %, die ein Werkzeug nannten.
@@ -159,3 +157,9 @@ Zwei Folgerungen ergeben sich daraus für die Gestaltung von Hilfesuche. Erstens
 Diese Befragung misst die Gewohnheit; Interviews können sagen, wie sie entsteht. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg und Kolleginnen und Kollegen (2026)]] beschreiben an 15 norwegischen Studierenden eine Schleife: Akademische Reibung macht das Werkzeug attraktiv, wiederholt nützliche Unterstützung senkt die Abwägung vor der nächsten Nutzung, und die wiederkehrende KI-gestützte Praxis verändert, wie sich das Arbeiten allein anfühlt. Ihre Themen des Grenzenziehens und des Schützens des denkenden Selbst zeigen Studierende, die sich der Schleife selbst widersetzen, was den praktischen Hebel bei der Verfügbarkeit während schwieriger Arbeit verortet statt bei der Absicht.
 
 Anonymität entscheidet, ob ein Chatbot zum Ersatz für einen Menschen wird. [[zhao-help-seeking-avoidance-gai-anonymity-2026|Zhao und Kolleginnen und Kollegen]] befragten chinesische Universitätsstudierende zweimal und fanden, dass die Vermeidung zwischenmenschlicher Hilfesuche die Neigung vorhersagte, akademische Probleme an generative KI zu tragen, wobei der Zusammenhang nur dort stark war, wo Studierende glaubten, ihr Fragen sei nicht identifizierbar: Die einfache Steigung reichte von 0,779 bei einer Standardabweichung über dem Mittelwert der wahrgenommenen Anonymität bis 0,089 darunter. Anonymität allein stand in keinem Zusammenhang mit der Neigung. Die Substitution ist relational und nicht technisch, weil eine studierende Person der Preis dafür zum Werkzeug treibt, als hilfebedürftig gesehen zu werden — etwas, das Kursdesign senken kann und ein Chatbot nicht.
+
+## Verbreitete Fehlvorstellungen
+
+- **„Studierende, die Hilfe brauchen, fragen nicht danach.“** Ein **vorregistriertes Experiment** in großen Grundstudienkursen schrieb Studierende über einen akademischen Chatbot an und fand **größere Inanspruchnahme von Tutoring und ergänzender** Unterstützung. Nudging bewegte das Verhalten, also war die Hürde das [[prompt-engineering|Anstupsen]] und nicht die Bereitschaft.
+- **„Hilfesuche-Anfragen betreffen das Lernen.“** **Operativer Unterstützungsbedarf** stellt diese Annahme infrage: über **4.093 Anfragen** fragten mindestens **20,4% nach dem Status einer ausstehenden Abgabe statt nach Wissen**. Ein Fünftel der Nachfrage nach Hilfe war administrativ.
+- **„Einen KI-Tutor zu nutzen bedeutet, das eigene Lernen zu überwachen.“** In einer Studie mit **98 Neuntklässlerinnen und Neuntklässlern**, die einen GenAI-Tutor nutzten, waren die Interaktionen **von instrumentellen Anfragen dominiert, mit fast keiner Überwachung oder Bewertung des eigenen Lernens**. Nach Antworten zu fragen ist keine Hilfesuche in dem Sinn, den das Konstrukt meint.

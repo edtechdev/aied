@@ -1,8 +1,10 @@
 ---
-connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Agentische KI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
+connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
+connected_podcasts: [pedagogical-agents-textbook-that-watches]
+connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -12,8 +14,10 @@ discipline: [stem education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: high
+connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -33,10 +37,10 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
-connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
-connected_podcasts: [pedagogical-agents-textbook-that-watches]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -89,6 +93,8 @@ Während [[agentic-ai-education-scoping-review|das Scoping-Review mit 474 Studie
 **Eine Verantwortungsleiter ist nützlicher als eine Fähigkeitsliste.** Ein Design-Science-Beitrag legt fünf Stufen von KI-Handlungsfähigkeit in der Fernlehre der Hochschulbildung dar, von einem Werkzeug, das eine studierende Person konsultiert, bis zu einem System, das über mehrere Schritte hinweg handelt, und begrenzt jede von neun Lehraufgaben nach den Einsätzen, der Überprüfbarkeit der Arbeit und danach, ob ein Fehler rückgängig gemacht werden kann ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Benotung, Beaufsichtigung, Zulassung und Progression bleiben auf jeder Stufe bei Menschen, Delegation ist an einen ungestützten Kontrollpunkt gebunden, und keine Aufgabe steht auf der obersten Stufe. Das Schema beantwortet, wo ein Agent handeln darf, nicht, was ein Agent kann.
 
 **Dasselbe agentische Verhalten wird je nach Rolle oder Kultur nicht gleich wahrgenommen.** Ein konzeptionelles Rahmenwerk argumentiert, dass Interaktivität, begrenzte Autonomie und Anpassungsfähigkeit von Lehrenden und Lernenden unterschiedlich gelesen werden: Lehrende wägen Initiative gegen professionelle Autorität und relationale Zentralität ab, Lernende wägen sie gegen Autonomie und Abhängigkeit ab ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj und Gupta, 2026]]). Es schlägt vor, dass Machtdistanz und Normen epistemischer Autorität diese Kluft vergrößern, und leitet acht Propositionen ab, ohne sie zu prüfen. Für den Einsatz gilt: Ein Verhalten, das für eine lernende Person wie Partnerschaft wirkt, kann für eine Lehrkraft wie Verdrängung wirken, und eine politische Befürwortung entscheidet keine der beiden Wahrnehmungen.
+
+Ein PRISMA-Review von 22 Studien findet KI-Agenten in immersiven Lernumgebungen in vier Rollen — Scaffolding, Orchestrierung, Bewertung und Begleitung —, meist in mehr als einer zugleich ([[ding-song-ai-agents-immersive-learning-review-2026|Ding und Song]]). Berichtete Herausforderungen clustern um die Abstimmung zwischen der Rolle des Agenten und der Lernaufgabe sowie um Latenz, physische Belastung und Plattformintegration. Der Review kartiert einen Designraum, statt Effekte zu schätzen.
 
 ## Design und Evaluation agentischer Systeme
 

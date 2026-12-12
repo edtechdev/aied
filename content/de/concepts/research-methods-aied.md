@@ -1,7 +1,7 @@
 ---
 title: Forschungsmethoden in der AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
@@ -145,7 +149,7 @@ Neben den großen Familien verwenden Forschende auch **[[longitudinal-research|l
 Die Delphi-Methode ist ein strukturiertes Verfahren zur Herstellung eines **Expertenkonsenses** zu einer Frage, deren Antwort empirisch noch nicht bekannt ist — sie wird am häufigsten eingesetzt, um Rahmenwerke, Kompetenzlisten und Definitionen zu entwickeln, auf die sich Praktiker und Forschende verständigen können. In einer Delphi-Studie beantwortet ein Expertengremium aufeinanderfolgende Fragebogenrunden; nach jeder Runde wird eine anonymisierte Zusammenfassung der Antworten der Gruppe zurückgemeldet, und die Experten überarbeiten ihre Antworten, bis die Gruppe zu einer Übereinstimmung konvergiert (typischerweise definiert durch einen vorab festgelegten Schwellenwert, z. B. 75%). Es ist ein Weg, Konstruktvalidität und professionellen Konsens durch iterative, anonymisierte Konsultation statt durch eine einmalige Befragung oder Abstimmung aufzubauen.
 
 - **Stärken:** erzeugt Konsens in einem heterogenen Expertengremium ohne den Gruppendruck persönlicher Anwesenheit (Anonymität verringert Dominanzeffekte); gut geeignet, um Konstrukte, Kompetenzen und Rahmenwerke zu definieren, wenn kein validiertes Messinstrument vorliegt; iterative Runden erlauben es den Fachleuten, ihre Einschätzungen zu präzisieren und einander anzunähern; durchführbar, wo vollständige Experimente oder große Stichproben nicht praktikabel sind.
-- **Einschränkungen:** Konsens spiegelt Expertenurteile wider, nicht empirische Evidenz — er stellt Übereinstimmung fest, nicht Wirkung; die Ergebnisse hängen von der [[writing-education|Zusammensetzung]] des Panels und der (subjektiven) Konsensschwelle ab; über mehrere Runden hinweg kann das Verfahren langsam sein; das Urteil eines einzelnen Panels lässt sich unter Umständen nicht verallgemeinern.
+- **Einschränkungen:** Konsens spiegelt Expertenurteile wider, nicht empirische Evidenz — er stellt Übereinstimmung fest, nicht Wirkung; die Ergebnisse hängen von der Zusammensetzung des Panels und der (subjektiven) Konsensschwelle ab; über mehrere Runden hinweg kann das Verfahren langsam sein; das Urteil eines einzelnen Panels lässt sich unter Umständen nicht verallgemeinern.
 - **Beispiele:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|die SAIL-Framework-Studie]] (drei Runden, 17 Fachleute, Verfeinerung der AI-Literacy-Kompetenzstufen), [[hcap-human-centric-ai-pedagogy-framework-2026|die HCAP-Framework-Studie]] (drei Runden, 30 Lehrkräfte, Definition von 25 AI-Lehrkräfte-Kompetenzen), [[ai-literacy-heptagon-2026|das AI Literacy Heptagon]] (das Experteninput/Konsens ergänzend zu einer PRISMA-geleiteten Übersichtsarbeit nutzte), und.
 
 Die Delphi-Methode wird häufig mit anderen Methoden kombiniert — beispielsweise kann ein Expertenkonsens genutzt werden, um ein Framework zu validieren (wie bei SAIL und HCAP), das anschließend mittels Design-Based Research oder Befragungsstudien getestet oder implementiert wird. Sie steht neben qualitativen Ansätzen und solchen auf Basis von Expertenurteilen und trägt zur [[educational-measurement|Validität]] frameworkbasierter Instrumente bei.

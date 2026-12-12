@@ -1,7 +1,7 @@
 ---
 title: Theorieentwicklung in der KI in der Bildung
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T10:30:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [learning-theories, philosophy-of-ai-in-education, limitations-in-aied-research, research-methods-aied, generative-ai, constructivist, metacognition, cognitive-offloading, learning-gains, ai-education, ai-ed-evaluation, community-of-inquiry, cognitive-surrender, critiques-of-ai-in-education]
 connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, reclaiming-epistemic-agency-co-agency-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, du-yuan-epistemic-dependence-2026, absent-cognitive-baseline-2026, cognitive-commons-ai-expertise-regeneration, genai-performance-vs-learning, constructing-epistemic-ai-literacy-student-ai-co-programming, credential-cognitive-stewardship-ai-assessment, ai-cognitive-partner-co-regulation-learning, epistemic-proactivity-math, strydom-human-gai-paradigms-2026, critical-thinking-paradox-genai-learning-2026, dollinger-equitable-assessment-ai-2026, shaw-nave-cognitive-surrender-2026, reconceptualizing-community-inquiry-generative-ai, farazouli-navigating-uncertainty-teachers-genai-2026, rismanchian-ai-education-four-decades-aixed-2026, daoism-ai-education-philosophy-2026, edubehaviors-auditable-coding-educational-dialogues-2026, metacognitive-ownership-human-ai-regulation-2026, synthetic-position-self-authorship-2026, capability-decision-model-teacher-readiness-2026, ai-connectedness-adolescent-mental-health-2026, page-cognitive-partnership-cycle-human-ai-2026, friction-paradox-generative-ai-education-abroad-2026, webb-pck-genai-2026]
@@ -80,7 +84,7 @@ Die Ausgabe des Modells steigt in den Status kollektiven Wissens auf, ohne die L
 
 ## Etablierte Theorie voranbringen
 
-Andere Arbeit erweitert bestehende Theorie in den KI-Kontext, statt neue Paradigmen zu gründen: [[critical-thinking-paradox-genai-learning-2026|Critical-thinking-Paradox]]-Arbeit integriert die [[cognitive-offloading|Theorie kognitiver Last]] mit Lastreduktionsinstruktion in ein dreistufiges Rahmenwerk; [[dollinger-equitable-assessment-ai-2026|gerechtes Assessment]] theorisiert [[assessment|Assessment]] unter GenAI-Disruption neu. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] rekonzeptualisieren das [[community-of-inquiry|Community-of-Inquiry]]-Rahmenwerk selbst: statt GenAI als Werkzeug, Dialogpartner oder eine spekulative „vierte Präsenz" zu rahmen, positionieren sie es als *epistemische Bedingung*, die neu konfiguriert, wie kognitive, soziale und [[teacher-role|lehrende]] Präsenz ausgeübt, belegt und governiert werden —, was CoI-Präsenzen als soziotechnische Leistungen menschlicher–GenAI-Assemblagen neu fasst und eine konfigurationsbasierte Heuristik vorschlägt, in der GenAI-Beteiligung und Forschungsqualität bedingt über menschliche Verantwortung verwandt sind. Vieles davon ist konzeptuelles-Rahmenwerk-Arbeit ([[drummond-genai-business-schools-framework-2026|Business-School-Rahmenwerke]], [[valid-student-simulation-llm-2026|gültige Simulation]]), die Theorie für die Praxis operationalisiert.
+Andere Arbeit erweitert bestehende Theorie in den KI-Kontext, statt neue Paradigmen zu gründen: [[critical-thinking-paradox-genai-learning-2026|Critical-thinking-Paradox]]-Arbeit integriert die [[cognitive-load-theory|Theorie kognitiver Last]] mit Lastreduktionsinstruktion in ein dreistufiges Rahmenwerk; [[dollinger-equitable-assessment-ai-2026|gerechtes Assessment]] theorisiert [[assessment|Assessment]] unter GenAI-Disruption neu. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] rekonzeptualisieren das [[community-of-inquiry|Community-of-Inquiry]]-Rahmenwerk selbst: statt GenAI als Werkzeug, Dialogpartner oder eine spekulative „vierte Präsenz" zu rahmen, positionieren sie es als *epistemische Bedingung*, die neu konfiguriert, wie kognitive, soziale und [[teacher-role|lehrende]] Präsenz ausgeübt, belegt und governiert werden. Sie fassen CoI-Präsenzen als soziotechnische Leistungen menschlicher–GenAI-Assemblagen neu und schlagen eine konfigurationsbasierte Heuristik vor, in der GenAI-Beteiligung und Forschungsqualität bedingt über menschliche Verantwortung verwandt sind. Vieles davon ist konzeptuelles-Rahmenwerk-Arbeit ([[drummond-genai-business-schools-framework-2026|Business-School-Rahmenwerke]], [[valid-student-simulation-llm-2026|gültige Simulation]]), die Theorie für die Praxis operationalisiert.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin und Chang (2026)]] erweitern [[self-regulated-learning|selbstreguliertes Lernen]] und mensch–KI-Regulation, indem sie benennen, was die lernende Person governiert — Standards, [[evaluative-judgment|evaluative Urteile]] und Kontrollautorisierung —, statt nur, was die KI tut.
 
