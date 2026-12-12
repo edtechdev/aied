@@ -20,15 +20,15 @@ ai_assist:
     agent: hermes-agent
 ---
 
-AI produces two results in the same course. In a randomized trial with roughly 1,000 high school students, a plain GPT-4 window raised math practice scores 48 percent and left exam scores 17 percent below students who never used AI, while a tutor on the same model with guardrails gained 127 percent on practice and broke even on the exam ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). A 45-day retention test found the same split ([[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui, 2025]]). Whether the tool helps depends on where the struggle, the feedback and the checking sit.
+Most AI use in education saves time by removing the part of the work that produces learning. Students finish sooner and understand less. Instructors grade faster and see less of what students can do. Administrators buy the savings and inherit the risk. Whether that happens in your classroom, your product or your school depends on choices made this term.
 
 ## If you are a student
 
-The students who lose the most from AI are the ones who use it without noticing that they have stopped. Fluent output feels like understanding, and that feeling is what makes the habit expensive. Your grade this term and what you can do in three years are different outcomes; AI can raise the first while lowering the second.
+You will be judged, in the exam and in the job, on what you can do without the tool. Your grade this term and what you can do in three years are different outcomes, and AI is good at raising the first while lowering the second.
 
-- **Stop believing that faster means better.** The plain-chat group in the Turkish trial finished ahead and tested behind ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). If you got the homework done in twenty minutes and cannot do a similar problem in a closed room, the twenty minutes bought output, not skill.
+- **Stop believing that faster means better.** The plain-chat group in the Turkish trial finished ahead and tested behind ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). A 45-day retention test found students who studied with unrestricted ChatGPT at 57.5 percent against 68.5 percent for students who studied without it ([[barcaui-chatgpt-cognitive-crutch-knowledge-retention-2025|Barcaui, 2025]]). If you got the homework done in twenty minutes and cannot do a similar problem in a closed room, the twenty minutes bought output, not skill.
 - **Stop reading fluency as understanding.** Your brain judges learning partly by how easy the material felt, and AI text always feels easy ([[metacognition|metacognition]]). The reliable test is "can I produce this without the tool, tomorrow, from scratch," not "did that make sense."
-- **Stop letting the model answer first.** When a model's answer arrives before yours, your accuracy falls on exactly the items it gets wrong. In one experiment with 416 raters and 3,957 items, accuracy dropped from 36.7 to 20.6 percent on the questions where the model was wrong ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Form your own answer first, then compare. That ordering change protects more learning than any prompt you can write.
+- **Stop letting the model answer first.** When a model's answer arrives before yours, your accuracy falls on exactly the items it gets wrong. In one experiment, accuracy on the items the model got wrong fell from 36.7 to 20.6 percent ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Form your own answer first, then compare. That ordering change protects more learning than any prompt you can write.
 - **Stop treating "I edited it" as "I learned it."** Editing a correct solution trains recognition. If a draft arrives complete, you have practiced judging prose, which is a real skill, but the exam asks for the one you skipped.
 - **Stop assuming everyone else is doing it, so it must be fine.** In a five-university survey, the share of students who called AI use cheating fell from 56 to 42 percent in two years, and 30.2 percent of those who still called it cheating used it anyway ([[burke-ai-proliferation-college-students-replication-2026|Burke et al., 2026]]). The norm moving does not change what a closed-book test or a viva will reveal.
 - **Start with an attempt, then ask for a hint.** Have the tool withhold the answer. Ask for a question that gets you unstuck, a worked example of a nearby problem, or a critique of your attempt, then close it and redo the step yourself. Hint buttons that supply answers on demand correlate with less learning ([[learning-gains|learning gains]]).
@@ -40,15 +40,15 @@ Treat AI as a rehearsal partner. Rehearse the step, then perform it without the 
 
 ## If you teach
 
-The question your course faces is what your assignments actually measure. Most of them measure the product, and AI has made the product cheap, so the assessment you wrote when it was expensive now tests something else.
+Your assignments currently reward a product that AI can produce in seconds. Until that changes, any AI policy you write is arguing with the wrong problem, because the assessment you wrote when the product was expensive now tests something else.
 
 The evidence is unusually clear that this is a design problem rather than a policing problem. Policing has failed on its own terms. Detectors do not work well enough to base a misconduct finding on, proctoring narrows what you can validly assess, and both push the work underground without restoring the learning.
 
 - **Stop treating "AI allowed" as a policy.** The same model produced a 17 percent exam loss in one interface and parity in another ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). A policy that does not name the interface, the task and the stage is a permission slip, not a decision.
-- **Stop using detectors as evidence.** In the most comprehensive benchmark, no tool reached 80 percent accuracy. On a corpus whose human passages provably predate ChatGPT, English-trained detectors flagged up to 81.4 percent of human text, and after recalibration to a 1 percent false-positive rate they caught at most 1.3 percent of machine text ([[kazakh-ai-text-detectors-2026|Ozaman, 2026]]; [[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). False positives fall hardest on non-native writers ([[ai-detection|AI detection]]). In 1,162 misconduct cases at one university carrying 1,855 evidence items, detector output was the evidence most reached for and least able to bear weight ([[munoz-misconduct-allegation-evidence-2026|Munoz et al., 2026]]).
+- **Stop using detectors as evidence.** In the most comprehensive benchmark, no tool reached 80 percent accuracy, and on a corpus whose human passages provably predate ChatGPT, English-trained detectors flagged up to 81.4 percent of human text ([[kazakh-ai-text-detectors-2026|Ozaman, 2026]]; [[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]). False positives fall hardest on non-native writers ([[ai-detection|AI detection]]). In 1,162 misconduct cases at one university carrying 1,855 evidence items, detector output was the evidence most reached for and least able to bear weight ([[munoz-misconduct-allegation-evidence-2026|Munoz et al., 2026]]).
 - **Stop assuming proctoring restores validity.** Moving everything to a locked browser changes what you can ask and adds anxiety and access problems, while the underlying question stays where it was: can this task tell understanding from production? Redesign the task instead ([[redesign-assessment-ai-era|redesigning assessment]], [[assessment-validity|assessment validity]]).
 - **Stop grading the artifact alone.** A polished response can no longer evidence the reasoning behind it, which is why process evidence has moved from nicety to necessity: drafts, annotations, oral defense, in-class writing, revision history ([[process-oriented-assessment|process-oriented assessment]], [[oral-assessment|oral assessment]], [[authentic-assessment|authentic assessment]]).
-- **Stop relaying AI feedback unread.** In one study 77 of 93 students found AI feedback easy to understand while 68 found it repetitive, 79 found it self-contradictory, and 81.7 percent preferred human marking on the paper that carried 40 percent of the grade ([[ai-feedback-quality|AI feedback quality]]). The model drafts your judgment; it does not supply it ([[chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026|Chen et al., 2026]]).
+- **Stop relaying AI feedback unread.** Students can tell. In one study, most found AI feedback repetitive or self-contradictory, and 81.7 percent preferred human marking on the paper worth 40 percent of the grade ([[ai-feedback-quality|AI feedback quality]]). The model drafts your judgment; it does not supply it ([[chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026|Chen et al., 2026]]).
 - **Stop expecting a rule to change behavior.** In a 215-student engineering course, students who completed an ethics module passed the knowledge check at 100 percent correctness and showed no significant difference in what they actually did ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski et al., 2026]]). Teach the practice inside the assignment, where it gets used under pressure.
 - **Start redesigning one assessment this term.** Pick the assignment whose product is most substitutable. Add a spoken component, a timed in-class step, or a defense of two decisions in the submitted work. Then check whether it still separates the students who understand from the ones who produced.
 - **Start making verification an assessed skill.** Require sources that resolve, numbers that trace, and a short note on what the student checked and how. Verification is now the visible difference between assisted work and assembled work, and it is teachable.
@@ -58,7 +58,7 @@ The role change is real. Less of your week goes to delivering content and markin
 
 ## If you run faculty development
 
-Most AI professional development is still a tour of tools. The evidence points at design judgment instead: which stage of a task should stay with the learner, which feedback to trust, what an assignment is measuring.
+You are being asked to make AI training change teaching, while most programs change familiarity with tools instead. Faculty need design judgment: which stage of a task should stay with the learner, which feedback to trust, what an assignment is measuring.
 
 - **Stop treating a workshop as an intervention.** A workshop is a delivery format. Attendance is not adoption, and a knowledge check is not a change in practice; the engineering course showed 100 percent on the check and no behavioral difference ([[wyszynski-genai-user-input-engineering-statics-2026|Wyszynski et al., 2026]]).
 - **Stop teaching prompting as the core skill.** Prompting goes stale with each model release. The guardrail finding, where the same model produced opposite outcomes, is a design lesson that survives model changes ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]).
@@ -72,7 +72,7 @@ A formal mandate does not substitute for this work. Japan's statutory faculty de
 
 ## If you build educational software
 
-You make pedagogical decisions whether or not you have a pedagogy. The interface decides whether the model becomes an answer machine or a tutor, and the difference shows up in exam scores rather than in engagement metrics.
+The model is not the product. The interface around it decides whether a student learns or merely finishes, and that decision is yours.
 
 - **Stop believing a better model produces better learning.** The Turkish trial held the model constant and changed only the guardrails, and the outcomes inverted ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). Model upgrades change what is possible, not what a learner does with it.
 - **Stop shipping answer-on-demand as the default.** Hint buttons that supply the answer correlate with less learning, while withholding the answer until the student attempts it produced gains ([[learning-gains|learning gains]]). That is a product decision and it is yours.
@@ -86,7 +86,7 @@ Gains from well-built tutors are real and modest. A two-year cluster randomized 
 
 ## If you administer a school, college or system
 
-Three decisions arrive at once: what to permit, what to buy, and what to change about teaching. The evidence bears differently on each, and the most expensive mistake is treating the first as a document that settles the other two.
+You will approve a policy, sign a contract and answer for both. Neither changes learning unless the teaching underneath changes, and that is the part no vendor sells you.
 
 - **Stop treating a policy document as governance.** A 160-document scoping review found 2.5 percent of instruments carried legal force while 57.5 percent were guidance or toolkits ([[generative-ai-governance-education-scoping-review-2026|Elmahjub et al., 2026]]). In one field, every accredited program had guidance, and binding, specific rules were the exception ([[institutional-ai-policy-health-informatics-2026|Eldredge et al., 2026]]).
 - **Stop buying detectors as a control.** They produce findings your own misconduct process cannot defend, they misclassify multilingual writers, and they consume staff time on cases a better assessment would never generate ([[ai-detection|AI detection]], [[academic-integrity|academic integrity]]).
@@ -101,7 +101,7 @@ A defensible institutional position is specific rather than permissive or restri
 
 ## If you do research on AI in education
 
-The field has plenty of studies. A large share of them cannot answer the question they get cited for, and that gap is where most public confusion comes from.
+Your next paper will be cited for a claim it cannot support unless the design answers a question a teacher, student or administrator recognizes.
 
 - **Stop treating course grades as learning.** Grades move with grading policy, assistance rules and instructor expectations. What matters is what students can do unassisted and later ([[learning-gains|learning gains]]).
 - **Stop reporting a model without its version and date.** A 2024 result describes a system that no longer exists, and the speed of change makes an undated finding close to unusable ([[limitations-in-aied-research|limitations in AIEd research]]).
@@ -115,7 +115,7 @@ The field has plenty of studies. A large share of them cannot answer the questio
 
 ## If you are a parent
 
-What matters is what the AI replaces, and whether the school can tell. Most of what worries parents is measurable, and most of what is sold as reassurance is not.
+Your child's grades can improve this term while their learning declines, and neither the report card nor the chatbot will tell you which happened.
 
 - **Know that grades can rise while learning falls.** In the Turkish trial, students with a plain chatbot scored higher in practice and 17 percent lower on the exam ([[generative-ai-guardrails-harm-learning|Bastani et al., 2025]]). If homework is polished and closed-book tests are sliding, that pattern explains it better than laziness does.
 - **Know that fluent help feels like understanding.** Ask your child to explain a finished answer without the tool, in their own words, a day later. A thin explanation means the work was done and the learning was not ([[metacognition|metacognition]]).
