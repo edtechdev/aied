@@ -1,7 +1,7 @@
 ---
 title: AIED 연구 방법
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-10T20:01:18-05:00"
+updated: "2026-12-12T14:26:38-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -140,7 +140,7 @@ DBR은 [[rct|실험]]의 인과적 통제를 생태학적 진정성과 반복적
 델파이 방법은 답이 아직 경험적으로 알려지지 않은 질문에 관해 **전문가 합의**를 세우는 구조화된 기법으로, 지식베이스에서는 가장 흔히 실무자와 연구자가 동의할 수 있는 틀, 역량 목록, 정의를 개발하는 데 쓰입니다. 델파이 연구에서 전문가 패널은 연속된 라운드의 질문지에 응답하며, 각 라운드 뒤에 집단 응답의 익명 요약이 환류되고, 전문가들은 집단이 합의에 이르기까지(보통 사전 설정된 문턱, 예컨대 75%로 정의됨) 답을 수정합니다. 이것은 단일 조사나 투표가 아니라 반복적이고 익명인 협의를 통해 구성 타당성과 전문가 합의를 쌓는 방법입니다.
 
 - **강점:** 대면 집단 압력 없이 다양한 전문가 패널의 합의를 만들어 냅니다(익명성이 지배 효과를 줄입니다). 검증된 측정이 없을 때 구성 개념, 역량, 틀을 정의하는 데 잘 맞습니다. 반복 라운드가 전문가들이 다듬고 수렴하게 합니다. 완전한 실험이나 큰 표본이 비현실적인 곳에서 실현 가능합니다.
-- **한계:** 합의는 전문가 판단을 반영하며 경험적 증거를 반영하지 않습니다. 즉 효과가 아니라 합의를 세웁니다. 결과는 패널 [[writing-education|구성]]과 (주관적인) 합의 문턱에 의존합니다. 여러 라운드에 걸쳐 느릴 수 있습니다. 단일 패널의 판단은 일반화되지 않을 수 있습니다.
+- **한계:** 합의는 전문가 판단을 반영하며 경험적 증거를 반영하지 않습니다. 즉 효과가 아니라 합의를 세웁니다. 결과는 패널 구성과 (주관적인) 합의 문턱에 의존합니다. 여러 라운드에 걸쳐 느릴 수 있습니다. 단일 패널의 판단은 일반화되지 않을 수 있습니다.
 - **사례:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL 틀 연구]](세 라운드, 전문가 17명, AI 리터러시 역량 수준을 개선), [[hcap-human-centric-ai-pedagogy-framework-2026|HCAP 틀 연구]](세 라운드, 교사 30명, 25가지 AI 교사 역량을 정의), [[ai-literacy-heptagon-2026|AI 리터러시 칠각형]](PRISMA 지침 고찰과 함께 전문가 의견/합의를 사용).
 
 델파이는 종종 다른 방법과 결합됩니다. 예컨대 전문가 합의가 틀을 검증하는 데 쓰이고(SAIL과 HCAP처럼), 그 틀이 다시 설계 기반 연구나 조사 연구로 검정되거나 실행될 수 있습니다. 이것은 질적 접근과 전문가 판단 접근과 나란히 놓이며, 틀 기반 기구의 [[educational-measurement|타당성]]에 기여합니다.

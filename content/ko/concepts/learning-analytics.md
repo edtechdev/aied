@@ -1,7 +1,7 @@
 ---
 title: 학습 분석
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T21:06:00-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **기관을 넘는 연합·설명 가능한 위험 모형화(2026).** [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]]는 연합 학습으로 여러 기관을 가상하여 다중 과제(성과 + 이탈) 모형을 훈련함으로써 위험 모형화를 단일 기관 예측 너머로 확장하여, 원시 학생 데이터가 각 기관을 떠나지 않게 합니다. 통제된 이질성(꼬리표 왜곡, 계급 불균형, 시간적 표류, 구조적 결측) 아래에서도 이 모형은 순위 정확도(OULAD AUC 0.918)와 구조적으로 안정한 특성 중요도 순위를 보존하지만, 확률적 보정은 표류합니다 — 순위 성과와 확률 신뢰도의 분리가 일어납니다. 조기 경보 시스템에게 이것은 임계값 기반 개입에 기관별 보정이 필요할 수 있다는 경고이자, 분석을 변별력, 보정, 강건성, 설명 가능성으로 동시에 평가해야 한다는 논증입니다.
 - **합성 데이터 검증은 프라이버시 보존 분석의 전제 조건이다.** 네 개의 연간 학습 습관 코호트(18주에 걸쳐 학습자 117–120명)의 합성 버전에 대한 구조적 점검은 네 코호트 중 두 곳에서 분할 기술자가 가깝게 일치했으나, 주 간 변동은 예외 없이 2.6~4.9배 낮았고(실제 코호트의 0.399–0.539 대비 변동 계수 0.086–0.152), 25건의 검증 요청 가운데 합성 파일럿 데이터에서 도달한 발견의 36%만이 실제 데이터에서 확인되었습니다([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
 - **완료율은 참여의 붕괴를 감출 수 있습니다.** 집단 무작위 배정된 [[higher-ed|대학]] 시험에서 강좌에 통합된 [[intelligent-tutoring|AI 튜터]]는 과제 제출을 그대로 두었지만 플랫폼 참여는 급격히 떨어졌습니다. 페이지 조회는 0.37 표준편차, 활동일은 0.51만큼 줄었습니다. 따라서 중요했던 분석 신호는 평평하게 유지된 완료 지표가 아니라 도구가 밀어낸 활동이었습니다([[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]).
+- **신호는 카탈로그의 작은 조각에 있고, 어떤 조각인지는 선택기가 정합니다.** 강좌의 마지막 단계에서 평균 286.91개 자료 가운데 20개를 유지하자 네 갈래 결과 정확도가 초반 약 50%에서 후반 약 70%로 올랐습니다. 다만 유전적 탐색이 그 자료들을 고른 경우에만 그랬습니다. 다섯 선택기의 투표 앙상블은 초반과 마지막 단계 모두에서 전체 자료 기준선보다 최소 2% 낮았습니다. 유전적 선택기는 그 기준선을 5%에서 10% 앞섰고, 투표 선택기보다는 최대 8% 앞섰습니다([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu, Remolar(2026)]]). 핵심 `oucontent` 자료는 두 선택 모두에서 우세했지만, 투표 선택기는 그중에서 약 절반을 뽑았고 20개 자료 유형 가운데 10개만 사용했습니다. 따라서 어떤 자료가 "중요한가"는 강좌의 속성이 아니라 선택 방법의 산출물입니다.
 - **참여 분석:** [[student-engagement|참여 측정]]과 [[engagement-intensity-learner-modeling|강도 모형화]]는 학생이 AI 시스템과 어떻게 상호작용하는지를 정량화합니다.
 - **피드백 분석:** [[teaching-feedback-classification-benchmark|피드백 분류]]와 [[ai-feedback-quality|품질 평가]]는 학생이 받는 피드백을 분석합니다.
 - **네트워크 분석:** [[misiejuk-cognitive-offloading-prompting-2026|동시출현 네트워크 분석]]과 [[epistemic-emotions-collaborative-problem-solving|인식론적 네트워크 분석]]은 상호작용 양상을 드러냅니다.

@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: 언어 학습
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T18:39:05-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,9 @@ connected_faqs: [ai-support-reading-comprehension]
 
 **GenAI 문법 교수는 논평이 아니라 수정을 통해 작동합니다.** 에티오피아 EFL 학생 88명을 대상으로 한 10주 준실험에서 초안–프롬프트–성찰–수정 주기가 문법(η² = 0.499)과 전반적 쓰기를 높였고, 프롬프트가 내용 되먹임을 금지했음에도 내용 점수가 올랐습니다([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
 
-같은 챗봇을 쓰는 학습자들도 문법 학습을 같은 방식으로 조절하지 않습니다. 중국 EFL 학부생 55명을 대상으로 한 10주 DeepSeek 모듈에서, 세 가지 인지–동기 프로파일이 서로 다른 전략 네트워크를 산출했습니다. 높은 관련성 집단은 명시적–모니터링–암묵적–피드백의 닫힌 순환을 돌렸고, 높은 부하 집단은 암묵적 연습과 교정적 피드백 사이를 순환했으며, 작은 저부하 집단은 계획 중심에 머물렀습니다([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). 저자들은 어떤 학습자에게 더 구조화된 프롬프트 루틴이 필요한지 판단하기 위해 지각된 난이도와 필요 충족에 관한 짧은 점검을 제안합니다.
+같은 챗봇을 사용하는 학습자도 문법 학습을 같은 방식으로 조절하지는 않습니다. 중국 EFL 학부생 55명을 대상으로 한 10주 DeepSeek 모듈에서, 세 가지 인지-동기 프로필은 서로 다른 전략 네트워크를 만들어 냈습니다. 유의미 부하가 높은 집단은 명시적–모니터링–암묵적–피드백의 닫힌 순환을 돌렸고, 인지 부하가 높은 집단은 암묵적 연습과 교정 피드백 사이를 오갔으며, 규모가 작은 저부하 집단은 계획 중심에 머물렀습니다([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). 저자들은 어느 학습자에게 더 구조화된 프롬프트 루틴이 필요한지 판단하기 위해 지각된 난이도와 욕구 충족에 관한 짧은 점검을 제안합니다.
+
+언어 학습을 위한 AI 에이전트에 관한 SSCI 색인 연구 263편의 범위 검토는 2023년 이후 산출물이 급증했고, 대화 시스템과 지능형 튜터에서 생성형·피드백 지향 에이전트로 중심이 옮겨 갔음을 발견합니다([[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra and Jaliliy]]). 설계·개발 연구가 실험 연구보다 많고(172편 대 99편), 연구된 언어는 영어가 219건으로 압도적입니다. 이 분야는 학습보다 도구를 더 철저히 기록합니다.
 
 ## 언어 교수자를 위한 함의
 

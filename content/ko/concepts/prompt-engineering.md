@@ -1,7 +1,7 @@
 ---
 title: 프롬프트 엔지니어링
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-10T20:40:36-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -92,6 +92,8 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - 검증된 예시 네 개는 생성된 Parsons 오답의 컴파일 가능성을 0.5787에서 0.6417로 끌어올려 상대적으로 10.91% 증가했습니다. 한편 논리 기반 오답에서는 괴리가 커졌지만(30.4%에서 34.2%) 방법 기반 오답에서는 그렇지 않았습니다(22.1%에서 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 디버깅 과제에서는 프롬프팅이 다르게 보입니다. ChatGPT로 프로그래밍 문제를 다루는 예비 컴퓨터 과학 교사들 사이에서, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov와 동료들]]은 오류 메시지를 붙여 넣는 것에서부터 실패 사례, 기대 동작, 이미 시도한 것을 명시하는 것에 이르는 프롬프트 실천을 발견했고, 디버깅 전략을 서술한 학생들은 더 강한 수행 패턴도 보고했습니다. 좋은 프롬프팅이 무엇인지에 대한 그들의 설명은 실천보다 더 발달해 있었으며, 이것이 방법론 강좌가 겨냥해야 할 격차입니다. 유용한 프롬프트는 정답 요청이 아니라 버그에 대한 가설입니다.
+
+바이브 코딩 — 소프트웨어를 자연어로 서술하고 생성된 코드를 제한적으로만 점검하며 받아들이는 일 — 은 개발자의 작업을 코드 작성에서 의도 진술과 산출물 판단으로 옮깁니다([[aribe-vibe-coding-computing-education-2026|Aribe]]). 이 실천에 관한 서사적 검토는 그것이 아껴 주는 기술이 바로 초보자에게 가장 부족한 기술임을 논합니다. 무엇을 명세해야 하고 그것을 어떻게 검증해야 하는지를 아는 능력입니다. 그 검토의 평가 제안은 논증에서 가장 근거가 얇은 부분입니다.
 
 ## 더 넓은 개념들과의 연결
 

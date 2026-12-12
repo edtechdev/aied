@@ -1,7 +1,7 @@
 ---
 title: "교육자들은 AI와 관련해 무엇을 피해야 하는가?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T15:43:03-05:00"
+updated: "2026-12-12T14:22:42-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -12,7 +12,7 @@ assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 translation_of: faqs/what-not-to-do-ai-education
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ ai_assist:
 
 ## 교수자를 위하여
 
-**산출물을 역량으로 인증하지 마십시오.** 잘 다듬어진 제출물은 잘 다듬어진 제출물이라는 증거일 뿐입니다. 학생이 문헌 검토를 제출했는데 그 출처를 수업에서 가르친 어떤 내용과도 대조할 수 없고, 그 평가가 학생이 도움 없이 무엇을 할 수 있는지 구별하지 못한다면, 그 평가는 자격이 보증한다고 주장하는 것을 측정하는 일을 그만둔 것입니다([[assessment-validity|평가 타당도]], [[authentic-assessment|실제적 평가]]). 해법은 과제 재설계입니다. 더 엄격한 명예 규정으로는 해결되지 않습니다.
+**잘 다듬어진 제출물을 학습의 증거로 다루지 마십시오.** 잘 다듬어진 제출물은 잘 다듬어진 제출물이라는 증거일 뿐입니다. 학생이 문헌 검토를 제출했는데 그 출처를 수업에서 가르친 어떤 내용과도 대조할 수 없고, 그 평가가 학생이 도움 없이 무엇을 할 수 있는지 구별하지 못한다면, 그 평가는 자격이 보증한다고 주장하는 것을 측정하는 일을 그만둔 것입니다([[assessment-validity|평가 타당도]], [[authentic-assessment|실제적 평가]]). 해법은 과제 재설계입니다. 더 엄격한 명예 규정으로는 해결되지 않습니다.
 
 **탐지기 점수를 위반의 증거로 쓰지 마십시오.** 공개된 초록 642편을 대상으로 한 통제 연구에서 탐지기는 지침을 준수한 가벼운 AI 편집의 38–80%와 수정되지 않은 인간 글의 9–15%를 표시했지만, 인간화 서비스를 거친 재작성은 4% 미만만 잡아냈습니다([[karr-ai-detection-humanization-2026|Karr 등, 2026]]). 독립 벤치마크에서는 상용 도구 14개 중 어느 것도 80% 정확도에 도달하지 못했고, 단순한 바꿔 쓰기만으로 그 수준도 절반으로 떨어집니다([[teichmann-detecting-undetectable-misconduct-2026|Teichmann 등, 2026]]). 현실적인 기저율에서는 거짓 양성이 참 양성보다 많습니다([[should-we-use-ai-detectors|AI 탐지기를 사용해야 할까요?]]). 탐지기는 대화를 시작할 수 있지만 끝낼 수는 없습니다.
 
@@ -56,7 +56,7 @@ ai_assist:
 
 **참여를 학습으로 다루지 마십시오.** 과제 시간, 만족도, 도움 요청 횟수, 채팅 활동은 모두 측정하기 쉽고, 모두 학습이 전혀 없어도 나타납니다. LLM 지원 플랫폼에서 민사 사건을 판단하는 3×2 실험(참가자 186명)에서, 잘못된 AI 입장으로의 전환을 42–60.5%에서 5.7–8.2%로 줄인 가드레일은 세션 안에서 측정 가능한 학습 효과를 낳지 못했습니다(β = 0.03, p = 0.18, [[tuo-armada-multi-agent-debate-overreliance-2026|Tuo 등, 2026]]). 행동은 바뀌었지만 학습 측정치는 움직이지 않았습니다([[student-engagement|학생 참여]]).
 
-**인터페이스가 제한할 수 있는 곳에서 경고에 의존하지 마십시오.** 완성된 답을 만들 수 있는 튜터는 마감 압박 아래에서 그것을 만들어 냅니다. 강의계획서에 무엇이라 적혀 있든 마찬가지입니다. 통하는 가드레일은 상호작용에 내장된 것입니다([[reducing-ai-misuse|AI 오용의 감소]], [[pedagogical-safety|교수법적 안전과 심리적 안전]]). 처음 두 번의 시도에서 최종 답을 보류하는 것은 설계 결정입니다. 학생들에게 답을 요구하지 말아 달라고 부탁하는 것은 부탁에 불과합니다.
+**소프트웨어가 막을 수 있는데도 경고에 의존하지 마십시오.** 완성된 답을 만들 수 있는 튜터는 마감 압박 아래에서 그것을 만들어 냅니다. 강의계획서에 무엇이라 적혀 있든 마찬가지입니다. 통하는 가드레일은 상호작용에 내장된 것입니다([[reducing-ai-misuse|AI 오용의 감소]], [[pedagogical-safety|교수법적 안전과 심리적 안전]]). 처음 두 번의 시도에서 최종 답을 보류하는 것은 설계 결정입니다. 학생들에게 답을 요구하지 말아 달라고 부탁하는 것은 부탁에 불과합니다.
 
 **학생 작업물, 개별화 교육 계획(IEP), 징계 기록, 식별 가능한 초안을 소비자용 도구에 붙여 넣지 마십시오.** 데이터 최소화는 당신이 생각했든 하지 않았든 학생을 대신해 내리는 설계 결정입니다([[privacy|프라이버시]]). 어떤 학생의 행동 지원 계획에 대해 답하는 무료 챗봇 계정은 그 계획을 다른 사람의 서버에도 복사해 둔 것입니다.
 
@@ -142,7 +142,7 @@ ai_assist:
 
 ## 이것들이 함께 속하는 이유
 
-위의 모든 항목은 대리 지표가 판정으로 승격된 사례입니다. 에세이가 필자를 대표하고, 점수가 위반을 대표하고, 미소가 공감을 대표하고, 시연이 학습을 대표합니다. 교정은 언제나 같습니다. 구성 개념을 명명하고, 반대 방향으로 나올 수 있는 측정치를 찾고, 그것을 편리한 측정치와 함께 수집하십시오.
+위의 모든 항목은 대역을 실물로 착각한 사례입니다. 에세이가 필자를 대신하고, 탐지기 점수가 위반을 대신하고, 미소가 공감을 대신하고, 시연이 학습을 대신합니다. 해법은 언제나 같습니다. 실제로 알고 싶은 것을 말하고, 반대 방향으로 나올 수 있는 측정치를 찾아, 그것을 쉬운 측정치 옆에서 함께 수집하십시오.
 
 이 주의 사항들은 도구가 항상 틀렸다는 목록이 아닙니다. 탐지기는 학생과 대화할 이유가 될 수 있습니다. 챗봇은 유용한 연습이 될 수 있습니다. 대시보드는 질문을 던질 계기가 될 수 있습니다. 해악은 대체에 있습니다.
 

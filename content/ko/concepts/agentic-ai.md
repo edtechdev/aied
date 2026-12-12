@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: 에이전틱 AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-10T18:28:43-05:00"
+updated: "2026-12-12T14:25:18-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,8 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 **능력 목록보다 유용한 것은 책임 사다리입니다.** 한 설계과학 논문은 원격 고등교육에서 AI 주체성의 다섯 수준을 제시합니다. 학생이 참고하는 도구에서 여러 단계에 걸쳐 행동하는 시스템에 이르기까지이며, 아홉 가지 교수 과제 각각의 상한을 이해관계의 크기, 작업의 검증 가능성, 실수를 되돌릴 수 있는지로 정합니다([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). 채점, 감독, 입학, 진급은 모든 수준에서 사람에게 남고, 위임은 무지원 점검 지점을 조건으로 하며, 어떤 과제도 최상위 수준에 놓이지 않습니다. 이 도식이 답하는 것은 에이전트가 어디에서 행동해도 되는가이지, 에이전트가 무엇을 할 수 있는가가 아닙니다.
 
 **같은 에이전틱 행동도 역할이나 문화에 따라 같게 지각되지 않습니다.** 한 개념적 프레임워크는 상호작용성, 제한된 자율성, 적응성이 교사와 학습자에게 다르게 읽힌다고 주장합니다. 교사는 주도성을 전문적 권위 및 관계적 중심성과 견주어 저울질하고, 학습자는 그것을 자율성 및 의존성과 견주어 저울질합니다([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj and Gupta, 2026]]). 이 프레임워크는 권력 거리와 인식론적 권위 규범이 그 격차를 넓힌다고 제안하고, 검증 없이 여덟 개의 명제를 생성합니다. 배치의 관점에서 학습자에게는 파트너십으로 읽히는 행동이 교사에게는 대체로 읽힐 수 있으며, 정책적 승인은 어느 지각도 해소하지 못합니다.
+
+22개 연구에 대한 PRISMA 검토는 몰입형 학습 환경에서 AI 에이전트가 스캐폴딩, 오케스트레이션, 평가, 동반이라는 네 가지 역할을 점하며 대개 한 번에 하나 이상을 맡는다는 것을 발견합니다([[ding-song-ai-agents-immersive-learning-review-2026|Ding and Song]]). 보고된 도전들은 에이전트의 역할과 학습 과제 사이의 정렬, 그리고 지연 시간, 물리적 부하, 플랫폼 통합을 중심으로 모입니다. 이 검토는 효과를 추정하기보다 설계 공간을 지도화합니다.
 
 ## 에이전틱 시스템의 설계와 평가
 

@@ -1,7 +1,7 @@
 ---
 title: 자동화 편향
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-12T14:25:53-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 또 다른 편향은 사용자가 아니라 산출물에 있습니다. 에콰도르 에스메랄다스에서 교육 및 지역사회 활동가 90명은 이미지 도구가 아프리카계 에콰도르인 참가자의 피부색, 머리카락 질감, 얼굴 특징을 바꾼다고 서술했으며, 한 사람은 그것을 “디지털일지라도 일종의 인종주의”라고 불렀습니다 — 어떤 정확도 지표도 포착하지 못하는 재현의 해악입니다([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 치의학 교육 실험은 동일한 권고에 붙은 출처 레이블만 조작했는데, AI 귀속과 교수진 귀속 조건에서 수용과 수정 비율이 비슷했으며, 추정치가 동등성을 확립하기에는 너무 정밀하지 못했습니다([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic 외(2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo와 Conti(2025)]]는 이 구성개념이 하나의 오류로 다루어져 왔으나 실제로는 두 가지라고 주장합니다. 작위 오류는 잘못된 조언을 받아들이는 것이고, 부작위 오류는 시스템이 침묵할 때 행동하지 않는 것입니다. 35개 연구에 걸쳐 전문성은 작위 오류를 줄였으나 부작위 오류는 그대로 두었고 — 방사선과 의사 27명을 대상으로 한 한 연구에서 거짓 경보 수용률은 79.7%에서 19.8%로 떨어졌습니다 — 사용자들은 AI의 누락을 거짓 경보보다 덜 쉽게 탐지했으며, 이것이 설명이 첫 번째는 고칠 수 있지만 두 번째에는 닿지 못하는 이유입니다.
 
 ## 증거가 얇거나, 혼재하거나, 뒤집히는 곳
 

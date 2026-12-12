@@ -1,7 +1,7 @@
 ---
 title: "교수자가 알아야 할 AI 교육 연구의 핵심 발견 10가지는 무엇인가요?"
 created: "2026-08-24T09:42:00-04:00"
-updated: "2026-11-14T18:10:00-05:00"
+updated: "2026-12-12T14:22:42-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -10,7 +10,7 @@ assessment: [assessment]
 research_method: [literature review]
 audience: [instructors, faculty developers, educational technology developers, administrators, researchers]
 translation_of: faqs/top-10-findings-ai-education-instructors
-source_updated: "2026-11-14T18:10:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:

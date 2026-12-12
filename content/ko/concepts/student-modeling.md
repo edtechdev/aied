@@ -1,13 +1,13 @@
 ---
 title: 학습자 모델링과 적응형 수업
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T18:49:05-05:00"
+updated: "2026-12-12T14:24:08-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries와 Koprinska(2025)]]의 연구는 충실한 표현이 가장 복잡한 모델 계열을 요구하지 않는다는 점을 보여 줍니다. 풍부한 원격 계측이 아닌 강의 내용 상호작용 특징에서 구축된 가볍고 본질적으로 해석 가능한 의사결정나무 학생 모델은 대규모 온라인 [[cs-education|프로그래밍]] 강의에서 모듈 수준 진도를 예측하며(85–91% 정확도), 위험에 처한 비참여 학생·비참여하지만 성공적인 학생·참여하는 고성과 학생이라는 [[student-engagement|참여]] 프로파일을 구분하여, [[learning-analytics|학습 분석]]의 대규모 조기 경보를 뒷받침합니다.
 
 학습자 모델은 강의 데이터가 아닌 수강 구조 위에 놓일 수도 있습니다. TRACE는 각 학기를 순서 없는 강의 묶음으로 부호화하여 강의 집합과 성적을 함께 예측하고, 성적 예측 오차를 0.1339 MAE로 낮춥니다 — 이는 성적만 쓰는 모델보다 46.4% 낮은 값입니다 — 5,326명의 학생과 10년에 걸쳐서입니다([[trace-course-grade-prediction-2026|Savala(2026)]]).
+
+자질 집합 자체가 전처리 단계가 아니라 모델링 결정입니다. 오픈 유니버시티의 강의 상호작용 로그(학생 28,785명, 강의 22개)에서, 한 강의의 자원을 평균 286.91개 가운데 마지막 단계에서 20개로 줄이는 것은 유전 탐색이 그것을 고를 때에만 도움이 되었습니다. 선택기 다섯 개의 투표 앙상블은 초기와 마지막 단계에서 전체 자원 기준선보다 최소 2% 낮았고, 유전 선택기는 그 기준선을 5%에서 10% 앞섰습니다. 유전 경로는 또한 강의 후반에 약 70%의 사지선다 정확도에 도달한 반면 초반에는 약 50%였습니다([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu and Remolar (2026)]]). 같은 로그에 적용된 두 가지 선택 방법은 어떤 자원 유형이 중요한지에 대해 서로 다른 견해를 낳았으므로, 학습자 모델의 자질은 강의 구조만큼이나 선택기의 가정을 담고 있습니다.
 
 학생 모델은 순수하게 행동 추적만으로도 구축되어 적응을 뒷받침할 수 있습니다. [[an-goel-self-directed-modeling-2026|An, Hammock와 Goel(2025)]]은 VERA에서 822개의 생태 모델을 만든 315명의 온라인 학습자의 클릭스트림에서, 인구통계나 맥락 데이터 없이, 관찰(Observation), 구성(Construction), 탐구(Exploration)라는 세 가지 참여 프로파일을 도출하고 이 프로파일들이 모델 품질을 예측함을 보였습니다(탐구는 가장 복잡하고 다양한 모델을 만들어 내는 반면, 관찰은 독창적이 아니라 복사된 모델이 지배합니다). 이러한 참여 수준의 특성화가 [[adaptive-learning|적응형 수업]] 계층이 되먹임을 표적으로 삼을 수 있는 조립립한 학생 모델입니다.
 

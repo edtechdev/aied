@@ -1,7 +1,7 @@
 ---
 title: 인지적 항복
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-10T20:53:43-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -53,10 +53,12 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 | 구성개념 | 핵심 질문 | 전형적인 피해 기제 | 측정되는 곳 |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|인지 부하 외주화]] | 얼마나 많은 정신적 작업이 위임되며, 그것이 조정되는가? | 대체된 연습: 학습자가 기술을 쌓는 [[desirable-difficulties|유익한 마찰]]을 건너뛴다 | 도구 있음 대 도구 없음 조건에서의 RT와 정확도; 반응시간 패널 |
-| [[ai-misuse-learning-harm|과의존]] | 위임이 전략적이지 않고 만성적이며 조정되지 않는가? | 기술 침식, 동기와 자기효능감 상실, 리터러시 부채 | 자기보고 척도, 로그 데이터, 보조 없는 전이 과제에서의 수행 |
+| [[cognitive-offloading|과의존]] | 위임이 전략적이지 않고 만성적이며 조정되지 않는가? | 기술 침식, 동기와 자기효능감 상실, 리터러시 부채 | 자기보고 척도, 로그 데이터, 보조 없는 전이 과제에서의 수행 |
 | 인지적 항복 | 답이 받아들여지기 전에 학습자 자신의 [[evaluative-judgment|평가적 판단]]이 관여하는가? | 틀린 산출물의 무점검 수용, 부풀려진 확신, 저자성 상실 | AI 조언이 옳은 경우 대 결함 있는 경우인 시행; 뒤집기와 검증 행동 |
 
-이 셋은 서로를 대체하지 않고 하나의 사다리 위에 놓여 있습니다. 과도 의존은 흔히 생산적입니다. 그것이 전략적이지 않게 되면 과의존으로 변합니다. 항복은 평가 단계가 빠져버리는 버전입니다. 이런 구별은 이론만 아니라 실천에서도 그어집니다. PreK-12 [[generative-ai|생성형 AI]]에 관한 271편의 실증 논문에 대한 [[young-people-learning-generative-ai-rapid-review-2026|Sydney 신속 검토]]는 학생 행동을 정확히 이 세 범주 — 항복, 과도 의존, [[agency|학습자 주체성]] — 로 조직하고, 이를 인지적, [[metacognition|초인지적]], 정의적 차원에 펼쳐 놓습니다. [[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]]은 반대편에서 같은 경계를 끊습니다. 도구적 지원은 산출물을 만들어내고, 판단을 담은 지원은 *산출물이 판단되는 기준*을 공급하며, 오직 후자만이 전문성을 발전시키는 작업을 믿을 만하게 대체합니다. 그들의 여섯 기준 — 논쟁 가능성, 회복 가능성, 전이, 추적 가능성, 분산된 책임, 인식론적 다원성 — 은 사용 측정이 아니라 항복 진단법입니다.
+사다리 자체는 [[cognitive-offloading|인지 부하 외주화]] 위에서 정의됩니다. 과도 의존은 흔히 생산적이고, 전략적이지 않게 되면 과의존으로 변하며, 항복은 평가 단계가 빠져버리는 버전입니다. 위의 행들은 각 단계에서 무엇이 달라지는지를 기록합니다.
+
+이런 구별은 이론만 아니라 실천에서도 그어집니다. PreK-12 [[generative-ai|생성형 AI]]에 관한 271편의 실증 논문에 대한 [[young-people-learning-generative-ai-rapid-review-2026|Sydney 신속 검토]]는 학생 행동을 정확히 이 세 범주 — 항복, 과도 의존, [[agency|학습자 주체성]] — 로 조직하고, 이를 인지적, [[metacognition|초인지적]], 정의적 차원에 펼쳐 놓습니다. [[du-yuan-epistemic-dependence-2026|Du and Yuan (2026)]]은 반대편에서 같은 경계를 끊습니다. 도구적 지원은 산출물을 만들어내고, 판단을 담은 지원은 *산출물이 판단되는 기준*을 공급하며, 오직 후자만이 전문성을 발전시키는 작업을 믿을 만하게 대체합니다. 그들의 여섯 기준 — 논쟁 가능성, 회복 가능성, 전이, 추적 가능성, 분산된 책임, 인식론적 다원성 — 은 사용 측정이 아니라 항복 진단법입니다.
 
 ## Tri-System 설명
 

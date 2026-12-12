@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 인공지능
 created: "2026-09-22T14:35:21-04:00"
-updated: "2026-12-10T20:16:30-05:00"
+updated: "2026-12-12T15:20:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -44,7 +44,7 @@ connected_notebooks:
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **교육에서의 인공지능(AIED)**: 인공지능을 교수와 학습에 적용하고 그 설계, 활용, 평가, 결과를 연구하는 광범위한 학제 간 분야입니다. 지식베이스의 상위 개념으로서 교육에서의 인공지능은 **교육을 위한 AI**(AI로 교수와 평가를 개선하는 것)와 **AI에 관한 교육**(AI 리터러시와 비판적 이해를 기르는 것)을 아우릅니다. 이 분야는 교수 공학, [[learning-sciences|학습과학]](학습자가 실제로 달라졌는지를 묻는 경험적 연구 분야로, 도구가 성과를 냈는지만 묻는 것과는 다릅니다), 컴퓨터 과학, [[educational-policy-ai|교육 정책]], [[ethics|윤리]], [[equity-in-ai-education|형평성]]이 교차하는 지점에 있습니다. 이 페이지는 이 분야에 대한 소개이자 지식베이스가 다루는 모든 개념으로 가는 지도입니다.
+> **교육에서의 인공지능(AIED)**: 인공지능을 교수와 학습에 적용하고 그 설계, 활용, 평가, 결과를 연구하는 광범위한 학제 간 분야입니다. 지식베이스의 상위 개념으로서 교육에서의 인공지능은 **교육을 위한 AI**(AI로 교수와 평가를 개선하는 것)와 **AI에 관한 교육**([[ai-literacy-development|AI 리터러시를 기르는 것]]과 비판적 이해를 기르는 것)을 아우릅니다. 이 분야는 교수 공학, [[learning-sciences|학습과학]](학습자가 실제로 달라졌는지를 묻는 경험적 연구 분야로, 도구가 성과를 냈는지만 묻는 것과는 다릅니다), 컴퓨터 과학, [[educational-policy-ai|교육 정책]], [[ethics|윤리]], [[equity-in-ai-education|형평성]]이 교차하는 지점에 있습니다. 이 페이지는 이 분야에 대한 소개이자 지식베이스가 다루는 모든 개념으로 가는 지도입니다.
 
 ## 생각해 볼 질문들
 
@@ -115,7 +115,7 @@ AI가 교수와 학습을 어떻게 지원하는가는 이 분야의 핵심입�
 - **인문학과 예술:** [[humanities-education|인문학 교육]], [[arts-and-media-education|예술 및 미디어 교육]], [[music-education|음악 교육]], [[writing-education|글쓰기 교육]], [[reading-education|읽기 교육]], [[language-learning|언어 학습]], [[english-education|영어 교육(EAP/EFL/ESL)]].
 - **사회과학:** [[social-sciences-education|사회과학 교육]], [[civic-and-political-education|시민 및 정치 교육]], [[business-education|경영, 경제, 관리]], [[environmental-education|환경 교육]].
 - **STEM:** [[stem-education|STEM 교육]], [[science-education|과학교육]], [[math-education|수학]], [[statistics-and-data-science-education|통계 및 데이터 과학]], [[physics-education|물리]], [[chemistry-education|화학]], [[biology-education|생물]], [[cs-education|컴퓨터 과학]], [[engineering-education|공학]], [[information-technology|정보 기술]].
-- **전문직:** [[professions-education|전문직 교육]], [[medical-education|의학 및 보건 전문직]], [[nursing-education|간호]], [[legal-education|법학 교육]], [[teacher-education|교사 교육]], [[design-education|디자인 교육]], [[libraries|도서관 및 정보 과학]].
+- **전문직:** [[professions-education|전문직 교육]], [[medical-education|의학 및 보건 전문직]], [[nursing-education|간호]], [[legal-education|법학 교육]], [[teacher-education|교사 교육]], [[design-education|디자인 교육]], [[libraries|도서관 및 정보 과학]]. 그 옆에는 [[writing-education|쓰기와 의사소통]] 묶음이 있습니다 — [[composition|작문]], [[creative-writing|창작 쓰기]], [[technical-and-professional-writing|기술·전문 쓰기]], [[speaking-and-presentation|말하기와 발표]] — 이 장르들은 하나의 군집 안이 아니라 모든 프로그램에서 평가되기 때문입니다.
 
 한 교과가 어느 군집에 속하는지는 어느 페이지가 그 증거를 소유하는지도 결정합니다. [[vocational-education|직업 교육과 훈련]]은 학문 분야보다 자격 경로를 지칭하므로 이곳이 아니라 교육 수준 아래에 분류됩니다.
 

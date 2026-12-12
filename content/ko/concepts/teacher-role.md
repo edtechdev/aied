@@ -1,7 +1,7 @@
 ---
 title: 교수(Teaching)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T19:15:26-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-08T02:36:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,10 @@ connected_podcasts: [teacher-role-curator-of-learning]
 - **공동 설계와 주체성:** [[teacher-authored-prompts-student-ai-dialogue|교사가 직접 작성한 프롬프트]]와 [[gaide-vibe-coding-k12-teachers|교사를 위한 바이브 코딩]]은 교육자를 AI의 수동적 소비자가 아니라 능동적 설계자로 보여줍니다 — 학생들을 위한 AI의 행동 방식을 만드는 프롬프트와 비계를 직접 쓰는 사람들 말입니다. 아동 STEAM 예술 수업 계획에서 [[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo and Tahir (2025)]]는 교사가 ChatGPT에 *어떻게* 위임하는지가 중요하다는 것을 실험으로 확인했습니다: 스스로 개요를 잡은 수업의 콘텐츠 빈틈을 메우는 방식(60%가 선호하고 추천한 방식)은 전문가 평가 기준 수업 계획 질을 높이면서(중앙값 20.5 대 17.6, p = .002, 효과 크기 큼) 교사의 설계 자율성을 보존하여, AI가 전체 계획을 생성하게 하거나 완성된 계획을 단순히 검토하게 하는 방식을 능력했습니다. AI는 주로 영감과 빈틈 발견의 협력자 역할을 했으며 완전히 새로운 혁신의 원천은 아니었습니다 — 이는 교사가 출력물의 설계자이자 심판자로 남으며, 도구가 놓친 아동 안전 및 문화 편향 문제까지 잡아낸다는 점을 강화합니다. [[wang-teacher-ai-co-design-review-2026|학습 과제의 교사–AI 공동 설계]]에 대한 [[meta-analysis-systematic-review|체계적 검토]](Wang, Liu & Islam 2026)는 이러한 공동 설계자 입장이 여전히 고르지 않다고 판단합니다 — 지배적 방식은 여전히 AI를 조력자/콘텐츠 생성기로 삼는 것입니다 — 그리고 [[talebzadeh-ai-group-activity-roles-2026|Talebzadeh (2026)]]는 AI가 설계한 집단 활동을 차별적이고 ZPD에 맞춘 교수로 바꾸는 것이 교사가 "[[multilingual-learning|이중언어]] 학습 설계자"로서 지닌 주체성임을 보여줍니다.
 - **봇을 만드는 것은 봇이 가르치는 것을 통제하는 것과 같지 않습니다.** 목적과 규칙이 부여된 챗봇 저작 도구를 구성했던 27명의 [[k-12|중학교]] 교사는 생성된 행동에서 부분적 충실도만을 보았습니다 — 정렬은 응답성 88.9%, 페르소나 81.5%에서 규칙 70.4%, 목적 59.3%로 떨어졌고, 규칙 준수는 선택한 모델에 따라 달랐습니다 — 이는 교사-설계자 역할을 의도의 리허설이지 보장은 아닌 것으로 만드는 실행/평가 격차입니다([[teachers-configure-educational-chatbots-2026|Riahi et al. (2026)]]).
 - **수업 중의 통제이며, 저작 시점만의 것이 아닙니다.** 75분짜리 프로그래밍 수업에서 교사는 [[pedagogical-agent|TA 에이전트]]의 지원 수준을 실시간으로 변경했습니다 — 침묵, 힌트 기반, 기술적, 자동 사이에서 — 학급 전체로 8회, 개별 학생 22명에 대해서도 변경했으며, 그동안 15건의 경보가 정답 찾기와 피상적 완료를 표시했습니다([[zhang-classaid-instructor-orchestration-2026|Zhang et al. (2026)]]). 교사의 권위는 에이전트가 제공할 수 있는 도움의 종류를 설정함으로써 행사되며, 개별 답변을 승인함으로써 행사되지 않습니다.
+
+- **경보를 해석하기.** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan]]은 교사 한 명과 고등학교 기하 학생 여덟 명을 관찰했습니다. 감정 경보가 몰려 나타나자 수업 전체에서 문제를 다시 틀 짓게 했습니다. 다른 경우에는 교사가 학생이 계속하도록 두었습니다. 강사의 경우 결정은 학생의 작업에 도움이 필요한 무언가가 있는지 여부입니다. 이 연구는 체계가 감정을 얼마나 정확하게 추론했는지는 확립하지 않았습니다.
+
+- **누가 표시를 해석할지 정하기.** [[breideband-community-builder-cobi-2026|Breideband 등(2026)의 CoBi 시범 운영]]에서 일부 교사는 학생들에게 체계가 모둠 대화를 어떻게 분류했는지 의문을 제기하도록 초대했습니다. 다른 교사들은 그 표시를 수행 모니터링에 사용했습니다. 교수 워크숍에서는 잘못 분류된 발언을 놓고 첫 번째 논의를 예행할 수 있습니다. 이 시범 운영은 교실 사용과 실현 가능성을 살폈고, 협력의 향상은 측정하지 않았습니다.
 - **저작은 ITS 문헌이 교사 역할에서 대체로 감춰둔 부분입니다.** 교실 연구 21편 가운데 교육자가 직접 콘텐츠를 저작해야 하는 영역 불문 시스템을 서술한 것은 2편뿐이었고, 교육자 관점 진술 160개 중 66개는 학습자 분석과 모니터링에 관한 것이었습니다([[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger와 Kriglstein, 2026]]). 자료와 평가가 미리 만들어진 채 도착하는 곳에서는 공동 설계자 입장이 이미 공급업체에 의해 결정된 것입니다.
 - **[[teacher-education|예비교사]] 준비:** [[ai-tpack-preservice-math-teachers|TPACK 기반 훈련]]과 [[educational-development|전문성 개발]] 프로그램은 미래 교사들이 현장에 들어가기 전에 AI가 결합된 교실을 준비하도록 합니다. [[zhuang-zhang-chatgpt-math-teacher-education-2026|시뮬레이션 학생 역할극]]은 이를 실천 연습으로 확장합니다: 수학적으로 [[misconceptions|오개념]]에 빠진 중학생 역할을 하는 커스텀 ChatGPT 봇(Student GPT)이 예비교사들이 위험이 낮은 환경에서 학생 추론을 진단하고 이끄는 연습을 하게 하여, 학생의 사고를 읽고 교정하는 중심 교수 과제를 준비시킵니다.
 - **설계의 단위는 코드 한 줄이 아니라 교수학적 매개변수입니다.** 예비 초등교사 4명이 8주 동안 Gemini 에이전트를 만들고 일부를 Raspberry Pi 5 로봇으로 옮기면서 코드가 아니라 매개변수를 조정합니다: 피드백은 다시 시도하라는 초대로 다시 쓰고, 힌트는 뒤집고, 질문은 하나로 줄이고, 응답은 짧게 하고, 발언 순서는 느리게 만듭니다. 이런 수정의 기준은 현직 교사의 프롬프트 예시에서 나오므로, [[agency|주체성]]은 한 명의 설계자 안이 아니라 멘토와 일련의 자료에 걸쳐 있습니다([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee and Kim, 2026]]).

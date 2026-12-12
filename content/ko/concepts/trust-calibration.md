@@ -1,7 +1,7 @@
 ---
 title: 신뢰 보정
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T20:52:13-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -122,6 +122,10 @@ AI 자체의 확률 출력도 그 기술을 가르칠 수 있습니다. 초보�
 - **의존은 신념만이 아니라 가격이 매겨진 결정입니다.** 324개 시나리오 벤치마크에서 일곱 모형 중 다섯이 정보의 기대가치가 0인 검증을 사거나 안전장치를 과하게 구매했고, 명시적 사후확률을 제공하자 일부 오류는 고쳐지고 다른 오류는 생겼습니다([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
 
 검증은 보정의 관찰 가능한 측면이기도 하며, 이제 성향으로 측정할 수 있습니다. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]]는 AI의 주장을 더 자주, 더 많은 경로로 검증하는 성인이 챗봇 팩트체크 과제에서도 진위를 더 정확하게 판단한다고 보고합니다. 도구가 쓸 만한 출처를 제공하지 않을 때도 마찬가지입니다. 그들의 척도는 확인하려는 경향을 이해하려는 동기, 그리고 AI의 결과에 대한 성찰과 분리하므로, 보정 연구는 일상적으로 확인하는 사용자와 과제가 검증을 두드러지게 만들 때에만 확인하는 사용자를 구별할 수 있습니다.
+
+수용률은 의사결정 보조 도구를 요약하는 잘못된 지표입니다. 적절한 의존과 맹신을 구별하지 못하기 때문입니다. [[appropriate-reliance-ai-advice-2023|Schemmer 등(2023)]]은 적절한 의존을 상대적 AI 의존도에 그 의존 결정이 옳았는지를 곱한 것으로 정의하고, 설명이 제공될 때 두 차원이 어떻게 달라지는지 보여 줍니다. 올바른 의존은 29.59%에서 38.87%로 올랐지만 상대적 자기 의존은 69.45%에 머물렀으므로, 보조 도구는 단지 복종을 늘린 것이 아니라 변별을 개선했습니다. 신뢰만 보고하는 보정 연구는 잘못된 결정의 비용을 지고 있는 구성개념의 절반을 놓칩니다.
+
+의존을 움직이는 것은 추론이 아니라 레이블일 수 있습니다. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner, Schreck(2024)]]은 신뢰 게임에서 동일한 조언을 AI 레이블과 전문가 레이블 아래 제시했습니다. 협력을 바꾼 것은 AI 귀속뿐이었고, 참가자들은 파트너에 대해 스스로 진술한 신념에 반하여 그것을 따랐으며, AI 조건은 통제 조건보다 22% 낮게 끝났습니다. 바뀐 것은 진술된 신뢰가 아니라 선택이었으며, 이것이 신뢰 설문이 결정이 실제로 지는 비용을 놓칠 수 있는 이유입니다.
 
 ## 실천을 위한 함의
 

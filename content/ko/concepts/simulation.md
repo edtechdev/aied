@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: 모의
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T19:47:52-05:00"
+updated: "2026-12-12T14:23:50-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 이 틀은 목록이 아니라 검사로 쓰입니다. 세 가지 질문이 어떤 기능이든 결정합니다. 에이전트에게 무엇이 넘어가는지, 교사가 실패를 교정할 수 있는지, 그리고 에이전트의 말 뒤에 설 것을 누구에게 요구할 수 있는지입니다. 세 번째에 답이 없는 기능은 후보가 아닙니다. 준비 단계에 적용하면 이 검사는 여섯 가지 판정을 냅니다. 진단과 물류는 위임 가능하고, 명시된 목표는 부분적으로 위임 가능하며, 픽션 계약, [[pedagogical-safety|교수법적 안전과 심리적 안전]], 평가 조건은 거부됩니다. 디브리핑에서 논문은 에이전트가 취할 수 있는 세 가지 입장, 즉 전문가, 등장인물, 마이유티크(Maieutic)를 제시하고, 마이유티크의 실패 양식을 보고합니다. 결코 답하지 않음으로써 가르치도록 만들어진 에이전트는 학생들을 좌절하게 남겼습니다. 이것은 설계 틀이지 결과 연구가 아닙니다. 저자들은 연구를 위해 수집된 데이터가 없으며, 보고된 배치는 교사 자신의 관찰을 통해 읽은 파일럿이라고 밝힙니다.
 
 모의 환자가 애초에 겨냥한 정의적 성과에 실제로 도달하는지는 별개의 질문입니다. [[ismail-affective-domain-ai-healthcare-review-2026|AI 지원 의료 교육에서 정의적 영역을 다룬 고찰]]은 문헌이 적고 성과가 대부분 [[self-report-measures|자기보고]]된 확신이며, 관찰된 의사소통을 측정한 연구는 드물다고 봅니다.
+
+모의 기반 약학교육에 관한 서사적 고찰은 생성형 AI를 새로운 양식이 아니라 기존 모의 위에 얹히는 증폭 계층으로 위치 짓습니다([[john-currie-pharmacy-simulation-ai-2027|John and Currie]]). 그 계층 안에서 예측형, 생성형, 에이전트형 도구는 서로 다른 위험을 지닙니다. 이 고찰의 증거는 그 구조가 가장 정교한 곳에서 가장 희박합니다. 모의에서 직무 수행으로의 전이는 설계의 전제일 뿐 입증된 성과가 아닙니다.
 
 ## 흔한 오해
 

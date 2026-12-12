@@ -1,7 +1,7 @@
 ---
 title: 교육의 수준
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-12-10T19:06:17-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,11 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 ## 발달적 연속체로서의 AI 리터러시
 
-초등 AI 리터러시의 네 가지 구성 요소는 이미 대학원 프레임워크가 고급으로 취급하는 것을 포함합니다. 25개 실증 연구 전반에서 [[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]]는 AI와 상호작용하기 위한 디지털 리터러시를 19편, 컴퓨팅 사고를 10편, AI 윤리를 10편, 비판적 데이터 리터러시를 5편에서 발견했습니다. 지능형 에이전트는 15개 연구에, 언플러그드 활동은 3개 연구에 나타났습니다. 따라서 가장 이른 구간은 AI를 사용하는 것이 아니라 모형을 만들고 점검함으로써 AI를 가르칩니다.
+초등 AI 리터러시의 네 가지 구성 요소는 이미 대학원 프레임워크가 고급으로 취급하는 것을 포함합니다. 25개 실증 연구 전반에서 [[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]]는 AI와 상호작용하기 위한 디지털 리터러시를 19편, [[computational-thinking|컴퓨팅 사고력]]을 10편, [[ethics|AI 윤리]]를 10편, 비판적 [[statistics-and-data-science-education|데이터 리터러시]]를 5편에서 발견했습니다. 지능형 에이전트는 15개 연구에, 언플러그드 활동은 3개 연구에 나타났습니다. 따라서 가장 이른 구간은 AI를 사용하는 것이 아니라 모형을 만들고 점검함으로써 AI를 가르칩니다.
 
-중등에서 이 구성 개념은 시간 압박 속의 판단으로 바뀝니다. 33개 연구 전반에서, 시험된 모든 도구는 고차 생물학 문항에서 20% 미만에 그친 반면 BingChat과 Bard는 기초 문항에서 92.11%에 도달했습니다([[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]]). 향상은 학생들이 산출물을 비교하고 거부한 곳에서 나타났고, 도구가 결과물을 만들어 낸 곳에서는 사라졌습니다. 학생들이 배웠다고 말하는 것은 산출물로 무엇을 하는지를 거의 따라가지 않습니다. 응답자 1477명 연구에서 지각된 학습과 참여 지수의 상관은 0.052였습니다([[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]]).
+중등에서 이 구성 개념은 시간 압박 속의 판단으로 바뀝니다. 33개 연구 전반에서, 시험된 모든 도구는 고차 [[biology-education|생물학]] 문항에서 20% 미만에 그친 반면 BingChat과 Bard는 기초 문항에서 92.11%에 도달했습니다([[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]]). 향상은 학생들이 산출물을 비교하고 거부한 곳에서 나타났고, 도구가 결과물을 만들어 낸 곳에서는 사라졌습니다. 학생들이 배웠다고 말하는 것은 산출물로 무엇을 하는지를 거의 따라가지 않습니다. 응답자 1477명 연구에서 지각된 학습과 참여 지수의 상관은 0.052였습니다([[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]]).
 
-학부 수준에서 관건은 윤리가 아니라 리터러시입니다. 학부생 및 대학원생 304명 사이에서 디지털 리터러시는 자기보고 과제 수행을 예측했지만(β = 0.393) 윤리 의식은 그렇지 않았습니다(β = −0.006)([[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]]). 대학원 단계에 이르면 격차는 판단의 격차입니다. 대학원생은 윤리와 학문적 자율성에서 학부생보다 d = 1.47만큼 높은 점수를 받았고, 윤리와 자기 조절이 모형에 들어간 뒤에는 사용 빈도가 역량을 β = 0.030으로 예측했습니다([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]). 대학원 프레임워크는 초등의 네 가지에 없는 차원인 메타인지적 성찰을 더합니다([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi et al. (2026)]]).
+학부 수준에서 관건은 윤리가 아니라 리터러시입니다. 학부생 및 대학원생 304명 사이에서 디지털 리터러시는 자기보고 과제 수행을 예측했지만(β = 0.393) 윤리 의식은 그렇지 않았습니다(β = −0.006)([[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]]). 대학원 단계에 이르면 격차는 판단의 격차입니다. 대학원생은 윤리와 학문적 자율성에서 학부생보다 d = 1.47만큼 높은 점수를 받았고, 윤리와 자기 조절이 모형에 들어간 뒤에는 사용 빈도가 역량을 β = 0.030으로 예측했습니다([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]). 대학원 프레임워크는 초등의 네 가지에 없는 차원인 [[metacognition|메타인지적]] 성찰을 더합니다([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi et al. (2026)]]).
 
 연속체로 읽으면, 이 연속체는 각 구간이 무엇을 가르쳐야 하는지가 아니라 무엇을 평가해야 하는지를 바꿉니다. 초등 과제는 아동이 설명할 수 있는 산출물을, 중등 과제는 학생이 변호할 수 있는 비교를, 대학원 과제는 어떤 주장이 지원자 본인의 것인지에 대한 해명을 요구합니다([[academic-integrity|학문적 정직성]]). 한쪽 끝에서 충분한 도구가 다른 쪽 끝에서는 증거가 되지 않습니다.
 
@@ -77,7 +77,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 **밀집.** 고등교육은 가장 많이 다루어진 구간입니다. 여기서 참고한 페이지에는 공학 학생 60명의 8주 플랫폼 시험([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]), 교육 관리자 395명의 설문조사([[ai-adoption-readiness-ukraine-education-managers-2026|Kremen, 2026]]), 아프리카 고등교육 연구 18편의 메타종합([[data-privacy-ai-african-higher-education-2026|Duncan, 2026]]), 그리고 박사 훈련의 420명 연구([[ai-mediated-research-agency-formation-2026|Han and Liu, 2026]])가 포함됩니다. 초등과 중등 또한 결과 증거를 지닙니다.
 
-**빈약하며 곳에 따라서는 부재.** 여기서 참고한 페이지들은 유아(preschool) 구간에서 아동 결과 연구를 전혀 보고하지 않으며, 가장 가까운 증거는 아동 대상 도구를 배제한 교사 의도에 대한 설문조사입니다([[preschool-teachers-ai-behavioral-intention-2026|Duan, 2026]]). 중학교(middle school)는 주로 *제안된* 설계와 종단 연구로, 보고된 결과가 아니라 제안으로 나타납니다([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]). 직업 교육 구간의 가장 강한 증거는 한 강의에서 나온 [[self-report-measures|자기보고]] 응답 63건이며, 저자들은 이를 복제가 필요하다고 말합니다([[ai-ive-pbl-vocational-design-creativity-2026|Jin, 2027]]). 대학원 증거는 횡단적이며, 역경로 모형이 발달 모형보다 약간 더 잘 맞아, 의존에서 자율성 감소로 가는 방향은 추론되었을 뿐 확인되지 않았습니다([[ai-mediated-research-agency-formation-2026|Han and Liu, 2026]]). 여기서 참고한 것 중 **adult learning**이나 **special education**을 구간으로 한 AI 결과 증거를 보고하는 것은 없습니다. 그것들은 [[adult-learning|성인 학습]]과 [[special-education|특수 교육]]에 자신들의 고유한 다룸이 있으며, 이 페이지는 공백을 메우기 위해 학령기 발견에서 일반화하지 않습니다.
+**빈약하며 곳에 따라서는 부재.** 여기서 참고한 페이지들은 유아(preschool) 구간에서 아동 결과 연구를 전혀 보고하지 않으며, 가장 가까운 증거는 아동 대상 도구를 배제한 교사 의도에 대한 설문조사입니다([[preschool-teachers-ai-behavioral-intention-2026|Duan, 2026]]). 중학교(middle school)는 주로 *제안된* 설계와 [[longitudinal-research|종단 연구]]로, 보고된 결과가 아니라 제안으로 나타납니다([[ai-lms-middle-school-longitudinal|Etchie and Olutosin, 2026]]). 직업 교육 구간의 가장 강한 증거는 한 강의에서 나온 [[self-report-measures|자기보고]] 응답 63건이며, 저자들은 이를 복제가 필요하다고 말합니다([[ai-ive-pbl-vocational-design-creativity-2026|Jin, 2027]]). 대학원 증거는 횡단적이며, 역경로 모형이 발달 모형보다 약간 더 잘 맞아, 의존에서 자율성 감소로 가는 방향은 추론되었을 뿐 확인되지 않았습니다([[ai-mediated-research-agency-formation-2026|Han and Liu, 2026]]). 여기서 참고한 것 중 **adult learning**이나 **special education**을 구간으로 한 AI 결과 증거를 보고하는 것은 없습니다. 그것들은 [[adult-learning|성인 학습]]과 [[special-education|특수 교육]]에 자신들의 고유한 다룸이 있으며, 이 페이지는 공백을 메우기 위해 학령기 발견에서 일반화하지 않습니다.
 
 중학교 결과 증거가 이제 존재합니다. 인도네시아 중학생 178명 사이에서, 문화적으로 내재된 진단 과제는 기호적 수행(β = 0.42)과 참여(β = 0.37)를 예측했고, AI 진단 프로파일은 전문가 판단과 일치했습니다(ICC = 0.81)([[culturally-embedded-ai-diagnostic-assessment-2026|Anggara et al. (2026)]]).
 

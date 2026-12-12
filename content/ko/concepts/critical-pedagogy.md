@@ -1,7 +1,7 @@
 ---
 title: 비판적 교수법
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-10T20:52:13-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 - **순응에서 인간의 번영으로.** 사회주의-인본주의적 검토는 AI 리터러시를 순응이 아니라 변혁으로 재틀지으며, "AIgemony" — AI가 기업 권력의 비대칭을 강화하는 것 — 과 보이지 않는 인간 라벨링 노동의 "고스트 워크"를 이름 짓고, 소유의 "가짐" 양식에 맞서는 능동적 참여의 "있음" 양식을 촉구합니다([[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose(2026)]]).
 - **여성주의적이며 정의 중심인 AI.** AI에 대한 여성주의적 접근은 이익보다 정의를 우선시하고, 지식의 본질과 소유, [[differential-effects-across-learner-groups|AI가 누구에게 이익이 되는지]], 체계가 실패할 때 누가 책임지는지에 관한 비판적 질문을 던집니다. 그것은 여성주의 [[pedagogy|교수법]]들 안에 틀지어진 비판적 AI 리터러시를 요구합니다.([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]])
 - **비판적 리터러시 실천으로서의 AI 저항.** 비판적 AI 리터러시(CAIL)는 "AI에 저항하기" — 지배적 담론의 필연성과 기술만능주의를 거부하고, 대안적 미래를 상상하는 대화적이며 [[collaborative-learning|협력적인]] 교수법들을 통해 집단적 [[agency|학습자 주체성]]을 기르는 입장 — 를 포괄할 수 있습니다.([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
-- **비판적 AI 리터러시 교수법으로서의 [[multimodal|멀티모달 AI]] [[writing-education|작문]].** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.(2026)]]은 학생들이 자신이 선택한 AI [[ethics|윤리]] 쟁점에 관해 영상 공익 광고를 제작한 교실 단위를 기록합니다. 22명의 11학년 학생들이 감시, [[privacy|데이터 동의]], 알고리즘적 고발을 소리와 이미지, 텍스트, 자신의 몸으로 만든 90초에서 3분짜리 영화로 옮긴 것입니다. 비판적 포스트휴머니스트 리터러시에 의해 틀지어진 이 작업은 그 정치적 입장을 실천 속에서 보여줍니다. 일곱 편의 영화 모두에서 해악은 흉악한 도구가 아니라 뒤얽힌 인간–기계 책임에서 떠올랐고, 학생들은 한 참여자가 청년들이 "어떤 종류의 신빙성도 전혀 지니지 못한다"고 이의를 제기한 가운데서도 [[agency|학습자 주체성]] — "해결책은 우리 손이 닿는 데에 있습니다" — 로 마무리했습니다. 저자들은 창조적이고 [[collaborative-learning|협력적인]] 작문이 그 자체로 비판적 AI 리터러시의 한 형태이며, 개별적으로 측정 가능한 수행을 가정하는 기존의 AI 리터러시 척도와 역량 틀들이 그것을 체계적으로 배제한다고 논합니다.
+- **비판적 AI 리터러시 교수법으로서의 [[multimodal|멀티모달 AI]] [[composition|작문]].** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.(2026)]]은 학생들이 자신이 선택한 AI [[ethics|윤리]] 쟁점에 관해 영상 공익 광고를 제작한 교실 단위를 기록합니다. 22명의 11학년 학생들이 감시, [[privacy|데이터 동의]], 알고리즘적 고발을 소리와 이미지, 텍스트, 자신의 몸으로 만든 90초에서 3분짜리 영화로 옮긴 것입니다. 비판적 포스트휴머니스트 리터러시에 의해 틀지어진 이 작업은 그 정치적 입장을 실천 속에서 보여줍니다. 일곱 편의 영화 모두에서 해악은 흉악한 도구가 아니라 뒤얽힌 인간–기계 책임에서 떠올랐고, 학생들은 한 참여자가 청년들이 "어떤 종류의 신빙성도 전혀 지니지 못한다"고 이의를 제기한 가운데서도 [[agency|학습자 주체성]] — "해결책은 우리 손이 닿는 데에 있습니다" — 로 마무리했습니다. 저자들은 창조적이고 [[collaborative-learning|협력적인]] 작문이 그 자체로 비판적 AI 리터러시의 한 형태이며, 개별적으로 측정 가능한 수행을 가정하는 기존의 AI 리터러시 척도와 역량 틀들이 그것을 체계적으로 배제한다고 논합니다.
 - **인식론적 권위의 재분배.** 공동체 기반 AI 학습은 AI [[student-engagement|활용]]을 학습자의 체험적·공동체적 인식론에 토대를 두게 하여, AI 체계를 권위 있는 지식 원천으로 자리매김하는 것에 도전합니다.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) 이것은 [[llm-training-and-fine-tuning|인식론적 미세 조정]], 권위의 재분배, [[situated-learning|상황적]] 분별을 포함합니다.
 - **비판적 참여는 예외이지 규범이 아닙니다.** 루마니아 하급 중등 연구의 42개 교실 에피소드 가운데 15개(35.71%)는 AI 의존적이고 16개(38.10%)는 AI 강화형이어서, AI 비판적인 것은 11개(26.19%)뿐이었습니다. 이것이 해석적 자율성을 위한 [[voicu-ai-interpretive-cognition-ssh-2026|Voicu(2026)]]의 여섯 검사 지점 발달-비판 모델의 동기가 됩니다.
 - **자원 제약 아래에서의 비판적 실천으로서의 디지털 매개.** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole(2026)]]은 남부(Global South)의 탈식민지 인식론과 함께 비판적 디지털 교수법을 남아프리카 역사적으로 불리한 기관들의 [[educational-development|학술 개발]]에 적용합니다. 개발자들이 "가난한 학교에서 온 우리 학생들에게" 그것이 무엇을 의미하는가라는 질문을 통해 기관의 AI 수사를 걸러내는 곳에서 말입니다. 그들의 매개는 촉진이 아니라 개입입니다. 도구를 채택하기보다 심문하고, 무엇을 얻으며 누구의 노동이 사라지는지를 묻고, 맥락을 설계 선호가 아니라 인식론 원칙으로 다룹니다. 저자의 분석적 공헌은 [[digital-divide|디지털 불평등]]을 **알고리즘적 식민성**과 분리하고, AI의 탈식민화를 위한 요구들이 은유적이 아니라 물질적으로 남아야 한다고 — Adams를 따라 — 주장하는 데 있습니다.

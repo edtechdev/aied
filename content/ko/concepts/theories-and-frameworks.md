@@ -1,7 +1,7 @@
 ---
 title: 이론과 틀
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-10T21:05:15-05:00"
+updated: "2026-12-12T14:24:40-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 틀은 증거가 아닙니다. 그것들은 대개 LLM 이전의 맥락에서 빌려 와서 적용하는 사람에 따라 현지화되고, 브랜딩으로 기능할 수 있으며, 단계 모형은 학습이 아니라 단계 사이의 이동을 보고하는 체크박스 채택을 부추깁니다. 틀에 기대는 주장은 [[limitations-in-aied-research|이 분야의 관통하는 한계]], 결과를 측정한 것의 [[assessment-validity|타당성]], 그리고 [[self-report-measures|자기보고]]의 알려진 한계와 나란히 읽혀야 합니다.
 
 메커니즘-이론 정렬은 그럼에도 결정적일 수 있습니다. 즉 AI 지원 [[game-based-learning|게임 기반 학습]] 연구 55편에 대한 주제적 종합은 효과가 알고리즘의 정교함이 아니라 AI 메커니즘이 그것이 섬기기로 된 교수법을 실행했는지에 달려 있음을 발견했습니다([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]]).
+
+한 비판적 통합 고찰은 교육적 틀이 AI를 흡수하는 방식을 적용, 맥락 명세화, 구성 개념 확장, 관계적 재구성, AI 특수적 종합이라는 다섯 양식으로 정리합니다([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas and Kotsis]]). 주장이 커질수록 뒷받침은 얇아집니다. 처음 두 가지는 시연과 재정의에, 확장은 척도 개발과 전문가 합의에, 마지막 두 가지는 논증에만 기댑니다.
 
 ## 흔한 오해
 

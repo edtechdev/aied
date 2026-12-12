@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-12T14:27:13-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ ai_assist:
 ## 학습, 주도성, 그리고 과잉 의존의 위험
 
 바이브 코딩은 AI가 구현을 자동화할 때 무엇이 학습되는지에 대한 핵심 질문을 다시 열습니다. 사용자가 코드를 읽지 않으므로 모델의 동작을 신뢰해야 하며, 이것은 바이브 코딩을 AI 보조 프로그래밍 전반을 관통하는 [[agency|학습자 주체성]]과 [[cognitive-offloading|과잉 의존]] 사이 긴장의 고위험 사례로 만듭니다. 교육과정은 구현을 가르치는 것에서 AI 생성 산출물을 지시하고, 검증하고, 감사하는 방법을 가르치는 것으로 전환하며 대응하고 있습니다([[reshaping-cs-education-genai|학부 CS 교육의 재편]]과 [[agentic-ai|에이전트 소프트웨어 공학]] 참조). 바이브 코딩은 학습자의 인식론적 위치도 바꿉니다: 성공은 코드를 쓰는 능력보다 의도를 정확히 표현하고 목표에 대해 동작을 평가하는 능력에 더 의존하며, 이는 전통적인 통제문법 습득보다 [[computational-thinking|계산적 사고]]와 구조화된 글쓰기에 가까운 역량입니다.
+
+학습 목표가 [[physics-education|물리]]일 때 무엇이 학생의 작업으로 인정되어야 할까요? 한 개념적 프리프린트에서 [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]]는 상급 중등 학생이 모형의 관계를 명세하고, 코드 생성을 위임하며, 그 결과를 영역 지식에 대조해 시험하게 하자고 제안합니다. 교수자는 예측, 학생이 고른 시험, 그리고 불일치에 대한 학생의 설명을 평가할 수 있습니다. 이것이 전이 가능한 이해를 기르는지는 아직 검정되지 않았습니다.
 
 두 번째 한계는 만들기 자체에서 드러납니다: 코딩 장벽을 제거해도 진단의 부담은 그대로 남을 수 있습니다. 두 건의 공학 사례 연구에서 한 교수가 몇 시간 안에 일반 언어로 Gemini에 프롬프트를 주어 배터리 열 관리 시스템과 세 개의 ARQ 프로토콜의 동작하는 웹 [[simulation|시뮬레이션]]을 만들었습니다([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). 그런 다음 중복 패킷(duplicate-packet) 오류가 필요한 동작을 명시한 프롬프트까지 포함한 반복적 프롬프트를 견뎌 살아남았습니다. 오류는 교사가 프로토콜 동작으로부터 타임아웃 간격이 불충분하다고 추론했을 때만 고쳐졌는데, 이는 인터페이스가 결코 노출하지 않았던 매개변수였습니다. 두 시뮬레이션의 학습 효과는 측정되지 않았으므로, 이 기술은 효과가 아닌 실현 가능성을 확립합니다.
 

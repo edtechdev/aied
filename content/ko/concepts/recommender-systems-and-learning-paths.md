@@ -1,7 +1,7 @@
 ---
 title: 추천 체계와 학습 경로
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-10T21:28:00-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-
 PersonaPath는 결정의 *단위*에 이의를 제기함으로써 연쇄화 질문을 더 밀어갑니다. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]]은 상호작용 로그로부터 다음 항목을 추론하는 연습 중심 추천을, 명시적인 학습자 페르소나, 숙달 상태, 진술된 목표 단원을 읽어 커리큘럼 위계에서 다음 교과서, 단원, 개념을 선택하는 지식 중심 계획과 대비합니다(77개 과목에 걸쳐 교과서 347권, 단원 1,751개, 개념 4,092개, 선수 관계 411개가 Cohen's κ = 0.93에서 99.5% 정밀도로 검증됨). 구별되는 경우는 로그가 볼 수 없는 경우입니다. 동일한 정답 기록을 가졌지만 다른 목표를 가진 두 학습자는 다른 경로가 필요하고, 오직 목표만이 그것을 보이게 합니다. 10개의 LLM(1B–30B+)에 대한 그들의 폐쇄 루프 평가는 총괄 측정치가 혼동하는 차원들을 분리합니다. DeepSeek-V3.1은 선수/[[hallucination-risk|환각]] 타당도에서 90.9%에 이르지만 적응성에서는 44.3%에 불과하여, 기초 교육에서 29.5%, [[higher-ed|고등교육]]에서 14.6%의 최종 통과율을 보이며, 어떤 모형도 어디에서도 적응성 44.7%를 넘지 못합니다. 두 가지 제거 실험이 진단을 날카롭게 합니다. 페르소나에서 숙달 필드를 제거하면 적응성이 최대 26.1포인트 손상되면서 타당도는 거의 움직이지 않고, 단일 샷 경로 생성은 타당도를 최대 30.8포인트 높이는 반면 적응성을 28.8 낮춥니다 — 커리큘럼 순응 연쇄화는 학습자 조건화 연쇄화보다 훨씬 쉬운 목표이며, 이것은 학습자 정렬 제약 없이 경로 품질을 보고하는 것에 대한 경계입니다([[personapath-personalized-learning-paths-2026|Liu, 2026]]).
 
 선수 구조는 또한 학습자가 아니라 커리큘럼에 대한 진단 렌즈로도 작동합니다. [[knowledge-gap-detection-ai-tas|Medhat and colleagues (2026)]]은 GPT-4 추출 선수 그래프에 대해 AI 조교에 대한 학생 질문을 분류하여, 164명의 대학원생으로부터의 1,340건의 질문 사건에 걸쳐 43개 레이블에서 80.0%의 정확도에 도달했고, 주제 수준 질문량이 학생들의 [[self-report-measures|자기보고]] 어려움과 상관된다는 것을 발견했습니다(Spearman's ρ = 0.491, p = 0.008). 상호작용 로그는 추가 평가 부담 없이 커리큘럼의 정렬이 학습자를 실망시키는 곳의 지도가 됩니다.
+
+콜드 스타트는 상호작용이 존재하기 전에 읽는 같은 그래프입니다. 새 학습자를 위한 배치 진단은 선수 조건이 검증된 기술들의 경계를 식별해야 하며, Goh(2026)는 한 기술의 불확실성이 아니라 그 전체 집합에 대한 기대 효과로 각 문항을 선택합니다([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). 기술이 25개, 72개, 34개인 세 개의 모의 강좌 그래프에서 이 선택은 기술별 독립 질문에 비해 평균 문항 수를 24.1%에서 35.3%까지 줄였고, 배치 정밀도와 경계 재현율은 0.1퍼센트 포인트 미만으로 움직였습니다. 학습자는 모의였으므로 이 절감은 측정된 부담이 아니라 운영점 추정치입니다.
 
 ## 추천의 설명과 감사
 

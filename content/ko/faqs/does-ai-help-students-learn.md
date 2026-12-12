@@ -1,8 +1,10 @@
 ---
 title: "AI를 사용하는 것이 실제로 제 학생들의 학습에 도움이 될까요?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-12T14:22:42-05:00"
 type: faq
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 audience: [instructors]
 weight: 90
@@ -12,7 +14,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:

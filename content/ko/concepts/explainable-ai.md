@@ -1,7 +1,7 @@
 ---
 title: 설명 가능한 AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-10T20:57:11-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -100,9 +100,11 @@ Kainth(2026)는 결정이 이의 제기 가능한지가 어떤 설명이 쓰이�
 
 설명 품질을 인증하는 데 쓰이는 지표는 적합성을 측정하지 않습니다. 166명의 참가자가 세 가지 현저성 방법(LIME, Grad-CAM, Guided Backpropagation)을 비교한 사전등록 연구에서, 만족도와 신뢰 평정은 조건에 걸쳐 평평했고, 과제 측정치는 Grad-CAM을 지지했으며, 수학적 충실성 지표는 Guided Backpropagation을 지지했습니다 — 세 가지 증거 계열이 서로 다른 세 방법을 가리킨 것입니다([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). 일부 지표–수행 관계는 그 지표가 인증하려는 방향과 반대 방향으로 달렸습니다. 충실성 점수는 모델에 관한 증거이지, 사용자가 그 설명에 따라 행동할 수 있는지에 관한 증거가 아닙니다.
 
-인용은 정확성의 증거가 아니라 신뢰성 단서로 작동합니다. 토론 인터페이스에 인용과 권위 신호를 붙이자 올바른 판단을 버리고 AI 입장을 채택하는 비율이 15.0%에서 31.8%로 올랐고, 인용된 사례는 때때로 잘못 귀인되거나 허구였습니다([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
+추천 시스템은 설명을 갖추고도 그 설명이 뒤받침하려던 주장에서 실패할 수 있습니다. 단일 강좌 Moodle 로그에서 경로 기반 설명과 반사실적 설명은 순위 품질을 높게 유지했지만, 공정성 훈련과 다양성 재순위화 이후에도 카탈로그 수준의 인기 편향이 남아 있었고, 반사실적 안정성은 중간 정도로만 유지되었습니다([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). 추천 뒤에 있는 특성을 지명하는 것은 그 추천이 끌어온 풀이 공정했는지에 관해서는 아무것도 말해 주지 않습니다.
 
-추천기는 설명을 갖추고도 그 설명이 뒷받침하려던 주장에서 실패할 수 있습니다. 단일 강좌의 Moodle 로그에서 경로 기반 및 반사실적 설명은 순위 품질을 높게 유지했지만, 카탈로그 수준의 인기 편향은 공정성 훈련과 다양성 재순위화 이후에도 남아 있었고, 반사실적 안정성은 중간 정도에 그쳤습니다([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). 추천 이면의 특징을 명명하는 것은 그 추천이 끌어온 풀이 공정했는지에 관해서는 아무것도 말해 주지 않습니다.
+시험대는 설명이 신뢰되는지가 아니라 그것이 교정을 가능하게 하는지입니다. [[explanations-reduce-overreliance-decision-2023|Vasconcelos 등(2023)]]은 강조 표시 영역과 서면 근거를 비교하여, 강조 표시가 중간 과제에서 과의존을 1.63점, 어려운 과제에서 1.632점 줄였고, 어려운 조건에서는 두드러진 오류가 과의존을 평균 0%로 끌어내렸으며, 참가자들이 더 선호한 서면 경로 설명은 덜 움직였습니다. 여기서 설명 품질은 근거의 유창성이 아니라 사례에 대한 점검 가능성입니다.
+
+인용은 정확성의 증거가 아니라 신뢰성 단서로 작동합니다. 토론 인터페이스에 인용과 권위 신호를 붙이자 올바른 판단을 버리고 AI 입장을 채택하는 비율이 15.0%에서 31.8%로 올랐고, 인용된 사례는 때때로 잘못 귀인되거나 허구였습니다([[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]).
 
 ## 설명 가능성을 책임의 실천으로 가르치기
 

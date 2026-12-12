@@ -1,13 +1,13 @@
 ---
 title: 대화형 AI
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-10T19:57:28-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 문제 기반 및 프로젝트 기반 학습 연구들에 걸쳐, 범용 챗봇은 강좌 플랫폼이나 가상 환자로 맞춤화된 시스템보다 더 큰 통합 효과를 산출했습니다(g = 0.970 대 0.455). 따라서 전달 방식이 맞춤 설계보다 더 중요할 수 있습니다([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
 
 맞춤형 시스템이 플랫폼에 호스팅되는 대신 [[curriculum-design|교육과정]]에 맞추어져 있을 때는 반대의 순서가 나타납니다. 중등학생 2,440명을 대상으로 한 플랑드르의 사전 등록 [[rct|무작위 대조 시험]]에서, 범용 챗봇은 전통적 수업과 구별할 수 없는 학습 결과를 낳았습니다(−0.004 SD). 특정 금융 리터러시 모듈을 위해 만들어진 챗봇은 그 결과를 0.126 SD 높였고, 그 차이는 완료를 통해 나타났습니다. 맞춤형 도구는 모듈 완료율을 23.8% 기준선에서 13.2퍼센트 포인트 끌어올렸으나, 범용 도구는 그렇지 못했습니다([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). 무작위 표본 가운데 완전한 사후 검사 데이터를 제공한 경우는 25.3%에 불과했으므로, 이 추정치는 결측 점수를 어떻게 다루는지에 달려 있습니다. 두 결과는 양립합니다. 통합 [[meta-analysis-systematic-review|메타분석]]은 도구 유형의 평균 효과를 추정하는 반면, 이 시험은 하나의 특정 교육과정에 맞추어 설계할 때의 수익을 측정합니다 — 그리고 그렇지 않았더라면 중도에 그쳤을 학생들을 끌어들인 것은 맞춤형 제공뿐이었습니다.
+
+지역 출처 수집은 학생들이 무엇을 신뢰할 만하다고 보는지를 바꿀 수 있습니다. [[yan-domain-grounded-heritage-chatbot-2026|Yan의 연구]]에서 대만 대학생 186명은 문화유산 유적을 중심으로 만든 챗봇을 문화적 근거 부여와 지각된 학습에서 ChatGPT보다 높게 평가했습니다. 사용성 평점은 비슷했습니다. 모든 학생이 ChatGPT를 먼저 시험했고, 인터페이스가 서로 달랐으며, 지식 검사는 실시되지 않았습니다. 강좌 시범 운영에서는 새 사례에 대한 해석을 학생 평점과 함께 점검할 수 있습니다.
 
 [[benchmark|벤치마크]]는 스캐폴딩이 얼마나 받아들여지는지를 과장할 수 있습니다. 9개 데이터셋의 대화 9,490건에서 실제 배포의 학생들은 챗봇의 교수법적 틀을 별다른 대인적 비용 없이 우회하여 상호작용을 자신의 목표로 이끌었습니다 — 이는 무관심이 아니라 도구적 [[help-seeking|도움 요청]] 움직임입니다([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

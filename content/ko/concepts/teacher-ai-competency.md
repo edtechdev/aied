@@ -1,7 +1,7 @@
 ---
 title: 교수자의 AI 역량
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-10T19:48:59-05:00"
+updated: "2026-12-12T14:56:00-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -104,11 +104,15 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 
 핵심적인 발견은 [[self-report-measures|자기보고된]] 역량과 수행 기반 역량 사이의 **격차**입니다. [[ai-literacy-assessment-misalignment|AI 리터러시 평가에 관한 연구]]는 교수자가 자신이 *할 수 있다고 믿는* 것과 실제로 *보여 줄 수 있는* 것 사이에 상당한 불일치(최대 약 40%)를 기록합니다. AI 기술에 자신감을 가진 교수자가 기초적인 프롬프트 설계와 평가 능력을 결여하는 경우가 흔합니다. 이는 자기보고에 의존하기보다 교수자 역량의 **[[assessment|수행 기반 평가]]**를 동기로 삼고, [[self-assessment|보정된 자기평가]]에 연결됩니다. 나이지리아 중등 교사 2,586명을 대상으로 한 전국 설문은 양변을 서로 다른 도구로 측정하여, 중간 정도의 AI 인식(M = 8점 만점에 3.13)에 비해 낮은 AI 교수법적 기술(M = 5점 만점에 2.47)을 보였으며, 초기와 중기 경력 교사가 경력이 많은 동료보다 더 높은 기술을 보고했습니다([[nigerian-teachers-ai-awareness-pedagogical-skills-2026|Olurinola 등, 2026)]]).
 
+자기보고로 역량을 측정할 때는 두 가지 구별이 더 중요합니다. 첫째는 자신감과 지각된 영향이 별개의 신념이라는 것입니다. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]]에서 5주 AI 모듈은 예비 초등 교사 39명의 개인적 AI 교수 효능감을 9문항 척도에서 22.08에서 31.56으로 끌어올렸지만, 두 결과 기대 하위 척도는 모두 1점 이내에 머물며 유의하지 않았습니다. 따라서 단일 "효능감" 점수는 이 분리를 가렸을 것입니다. 둘째는 어떤 신념이 애초에 움직일 수 있는지를 도구가 아니라 준비 프로파일이 정할 수 있다는 것입니다. 그들의 SQD2 매핑은 참가자가 아동에게 AI를 가르친 활동을 하나도 찾지 못했는데, 주기에서 빠진 바로 그 부분만이 자신의 교수가 학생 학습을 바꾼다는 신념에 대응합니다.
+
 **준비도는 수학 문헌에서 가장 많이 문서화된 장애물입니다.** 수학 교육 연구 54편에 대한 검토는 기술적-교수법적 통합과 교사 준비도를 가장 자주 보고된 도전으로(54편 중 38편) 찾았으며, 평가 타당성과 진실성(26편), 과잉 의존(24편)보다 앞섰습니다([[manto-ai-integration-mathematics-education-systematic-review-2026|Manto 등(2026)]]).
 
 격차는 지각된 기술과 실제 기술 사이에만 있는 것이 아니라 교수자가 아는 것의 *넓이*에도 있습니다. 우크라이나 중등 교육자 2,018명을 대상으로 한 전국 설문에서 84%가 전문적 실천에서 AI를 사용한다고 보고한 반면, ChatGPT를 넘어서는 전문 AI 서비스의 이름을 댈 수 있는 사람은 11%에 불과했습니다([[ukraine-ai-literacy-secondary-framework-2026|Marienko, Markova & Semerikov (2026)]]). 두 번째로 드러나는 좁음은 교수자가 이름 댈 수 있는 것이 아니라 자발하는 데 있습니다. 재직 교사 53명이 자신의 교실 사례를 OECD AI 리터러시 프레임워크에 맞추어 분류한 결과, AI에 능통한 실천 43건에 비해 실패는 10건에 불과했습니다([[ailithub-ai-literacy-case-infrastructure-2026|Wang 등(2026)]]). 그들의 역량 선택은 실천적 판단(AI 산출물 평가, N = 38)에 모였고, 사회적 편향(N = 5), 윤리적 정렬(N = 6), AI의 에너지 사용(N = 9)에는 거의 미치지 못했습니다.
 
 인도네시아의 교사 132명 설문은 거의 보편적인 수용과 함께 얇은 기제적 이해를 발견했습니다. 96.2%가 교사의 AI 사용을 지지했지만, 토큰화나 디코딩을 언급한 이는 4.6%뿐이었고 21.5%는 ChatGPT가 데이터베이스나 인터넷을 검색한다고 믿었습니다([[ai-misconceptions-indonesian-k12-teachers-2026|Aji 등(2026)]]). 호의적인 태도는 도구에 대한 작동 가능한 심적 모형의 증거가 아닙니다.
+
+격차는 또한 교수자가 어떤 역량들을 함께 지니는지의 차이입니다. 카탈루냐 중등 교사 372명에 대한 잠재 프로파일 분석은 다섯 가지 구성을 발견했으며, 가장 큰 구성이 표본의 69.1퍼센트를 낮은 AI 지식과 도입, 중간 정도의 데이터 사용으로 담고 있었고, AI에 대한 우려는 집단을 거의 구별하지 못했습니다(조건부 평균 0.517에서 0.600)([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]]). 강한 AI 지식과 도입이 중간 정도의 데이터 역량과 한 프로파일에서 공존했고 다른 프로파일에서는 그 반대였으므로, 분석 유창성도 AI 실험도 다른 영역으로 이어진다고 가정할 수 없습니다.
 
 - **사용과 GenAI 훈련은 태도를 정리하지만, 일반적 자신감은 그렇지 않습니다.** TALIS 2024에서 [[generative-ai|GenAI]]를 사용해 본 스칸디나비아 교사들은 혜택 동의에서 0.72 SD 높고 불확실성에서 0.26 SD 낮은 점수를 받았으며, GenAI 특화 전문적 개발은 0.20 SD를 더했고, 사용자들은 허위 표시 우려에도 더 자주 동의했습니다([[white-scandinavian-teachers-genai-attitudes-2026|White 등, 2026]]). K-12 전문가 425명 가운데 인식론적 경계 역량은 보정된 AI 준비도를 β = .675로 예측한 반면 자율적 동기는 그렇지 않았고(β = .076), 명확한 서면 AI 정책이 있다고 보고한 이는 143명뿐이었습니다([[song-calibrated-ai-readiness-k12-2026|Song, 2026]]).
 - **경험이 많은 채택자 사이에서도 사용이 검증을 앞지릅니다.** Doan, Tran, Vu(2026)는 베트남 12개 기관의 강사 385명을 설문하여 채택이 준비에 집중되어 있음을 발견했습니다. 예시 생성(M = 3.63), 내용 구성(3.55), 평가 과제 준비(3.53)입니다. 자료 차별화(2.98), AI 생성 내용 수정(3.40), 사용 전 AI 산출물 평가(3.36)는 모두 중립에 머물렀습니다. 67.8%가 수업에서 AI를 2년 넘게 사용한 표본이었습니다. 역량은 채택을 예측했고(a = .34), 채택은 자기 지각 교수 효과성을 예측했으며(b = .27), 간접 연관성은 .09(95% CI [.04, .16])로 직접 효과 .37 옆에 있었지만, 셋 모두 한 번의 설문에서 나왔습니다([[doan-lecturer-competence-ai-adoption-2026|Doan 외, 2026]]). 그것이 기록하는 격차는 접근이 아니라 품질 관리 단계입니다. 강사들은 이미 유능하다고 느끼는 곳에서 채택하고 평가 작업은 건드리지 않습니다.

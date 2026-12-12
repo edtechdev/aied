@@ -1,7 +1,7 @@
 ---
 title: 학습자 주체성
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-10T18:53:30-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -10,7 +10,7 @@ connected_faqs: [group-work-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -148,6 +148,8 @@ Bauschard는 주체성이 AI 시대에 잘못된 표적이라고 주장합니다
 ## 최근 증거
 
 2026년의 중국 EFL 교사 30명에 대한 질적 연구는 에피소드 수준의 설명을 더합니다. 교사들이 생성적 작업을 위임하면서도 평가적·결정적 권한을 쥐고 있을 때 주체성은 유지되었고, 근거를 정당화할 수 없는 산출물을 받아들일 때 침식되었습니다. 사용 빈도는 그 양상을 예측하지 못했고, 매일 쓰는 교사들도 두 경로를 모두 서술했습니다. 이 연구는 AI 지원 결정(교사가 그 선택을 설명할 수 있음)과 AI 주도 결정(근거가 모형의 산출을 따라감)을 구분하며, 주체성을 독립성이 아니라 권한으로 다루는 설명을 날카롭게 합니다. [[zu-teacher-autonomy-human-ai-efl-2026]]를 참조하십시오.
+
+고등교육 학생 19명이 생성형 AI와 함께한 작업을 서술한 자료를 파트너십 관점으로 코딩한 연구는 학습자 주도의 상호작용이 우세함을 발견했습니다. 602개 진술 가운데 397개가 학생이 과제를 정하고 모형에 조언을 구한 경우였고, 모형이 주도한 경우는 148개, 협력적 에피소드는 57개였습니다([[porat-learner-genai-partnership-2027|Porat 등]]). 어떤 양상이 나타나는지는 학생보다 과제의 요구 사항을 더 따랐으므로, 작업에 대한 주도권은 사람이 아니라 과제를 따라 움직였습니다.
 
 ## 흔한 오해
 

@@ -1,7 +1,7 @@
 ---
 title: 교수법과 교수 전략
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-29T13:50:01-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 
 **접근들은 순서가 아니며, 그 차이가 결과를 결정합니다.** 위의 모든 것은 *어떤 종류*의 교수가 일어나는지를 서술합니다. [[pedagogical-patterns|교육학적 패턴]]은 한 수업 안에서 벌어지는 동작의 *순서* — 학생이 무엇을 먼저 하는지, AI가 어디서 들어오는지, 인간의 판단이 어디서 남아 있는지 — 를 서술합니다. 지식베이스는 그 검증된 순서들을 별도로 문서화합니다. 같은 도구라도 그 순서 안의 위치에 따라 돕기도 하고 해가 되기도 하기 때문입니다. AI가 도움을 주기 *전에* 문제를 먼저 시도하고, 답이 아니라 힌트를 받는 구성이 증거 기반에서 가장 일관되게 지지되는 배치이며, 조력자를 가장 먼저 두는 것은 이후의 무조력 수행을 떨어뜨리는 가장 잘 문서화된 방법 중 하나입니다. 그 순서를 정하지 않고 교수법만 채택하면, 결과를 가르는 변수를 설정하지 않은 채 남겨 두는 셈입니다.
 
+[[medical-education|보건 전문직 교육]]에서 [[fowlin-operationalizing-learning-principles-ai|Fowlin 등(2025)]]은 AI를 학습자가 그 제안을 비판하는 파트너로 도입하기 전에 핵심 기술을 독립적으로 쌓을 것을 제안합니다. [[case-based-learning|사례 토론]]이라면 학생들은 먼저 자신의 해석을 설명하고, 그것을 AI의 대안과 비교한 뒤 어떤 세부 사항이 자신의 추론을 바꾸어야 하는지 변호할 수 있습니다. 저자들은 설계 프레임워크를 제시합니다. 그들은 이 순서가 [[deskilling|탈숙련]]을 막는지는 시험하지 않았습니다.
+
 ## 교육에서의 인공지능에 교수법이 드러나는 방식
 
 지식베이스의 [[research-methods-aied|연구]]는 AI와 교수가 만나는 지점에서 교수법을 여러 방식으로 살핍니다.
@@ -65,7 +67,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - **교수법이 AI의 효과를 결정한다.** 되풀이되는 발견은 AI를 *사용하는가*만큼 *어떻게* 사용하는가가 중요하다는 것입니다. [[instructional-guidance-genai-learning|교수적 안내 연구]]와 [[generative-ai-guardrails-harm-learning|가드레일을 둔 튜터 RCT]]는 같은 AI가 교수법적 포장(답 대신 힌트, 구조화된 사용 대신 개방된 사용)에 따라 해가 되기도 하고 도움이 되기도 한다는 것을 보여 줍니다.
 - **교수법적 지식이 기술적 지식을 앞선다.** 교사 46명과 학생 2,832명을 대상으로 한 연구에서, 교사의 교수법적 AI 지식이 학생들이 AI를 사회적 선에 관해 어떻게 인식하는지와 AI를 배우려는 의도를 예측한 반면, 기술적 지식만으로는 불충분했습니다. 그리고 어느 쪽도 학생의 AI 지식을 예측하지 못했습니다([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen 외(2026)]]).
 - **AI의 가장 분명한 기여는 행정 업무의 오프로딩이다.** 연구 28편에 대한 PRISMA 고찰은 AI가 가장 빈번히 수업 설계와 [[assessment|평가]] 설계를 향상시켰으며, 가장 많이 보고된 이점은 채점, 피드백, 진도 모니터링의 자동화(18편, 64.2%)였다고 밝혔습니다. 반면 교수법적 정합성이 가장 많이 지적된 난제였습니다(14편)([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz(2026)]]).
-- 108개 학교의 군집 무작위 대조 시험이 그 주장에 경계를 설정합니다. Aila는 수업 적용률 7%에서 주당 계획 시간을 0.81시간 줄였으며, 사용은 10주에 걸쳐 감소했고 학생 결과는 측정되지 않았습니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
+- 108개 학교의 군집 [[rct|무작위 대조 시험]]이 그 주장에 경계를 설정합니다. Aila는 수업 적용률 7%에서 주당 계획 시간을 0.81시간 줄였으며, 사용은 10주에 걸쳐 감소했고 학생 결과는 측정되지 않았습니다([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
 **자동화와 학습은 직접 상충합니다.** [[agentic-ai-pedagogical-best-practice-2026|Woollaston 외(2026)]]는 여섯 가지 교수법적 원칙 — [[prior-knowledge|선행 지식]] 활성화, [[collaborative-learning|협력 학습]], [[problem-based-learning|문제 기반 학습]], [[formative-assessment|형성평가]], [[scaffolding|스캐폴딩]], [[metacognition|메타인지]] — 을 따라가며, 능동적인 에이전트 주도성이 각 원칙에 무엇을 하는지 검토하고, 마찰과 동적 페이딩, [[human-in-the-loop-ai|인간 감독]]을 설계하지 않는 한 에이전트가 자동화하는 정도만큼 학습자가 하는 인지적 작업은 줄어든다고 주장합니다.
 
 - **성찰은 AI가 가능하게도 하고 위협하기도 하는 교수법입니다.** 구조화된 프롬프트, 저널, [[eportfolio|포트폴리오]] 논평은 경험이 학습이 되는 기제이며, [[reflection|성찰]] 페이지가 그 증거를 담고 있습니다. 한 사전등록 실험은 피드백에 쓰는 시간을 두 배로 늘리고 연습량을 40% 줄이면서도 문제당 향상을 끌어올리지 못한 프롬프트를 발견했습니다. AI 성찰 파트너에 대한 코딩 감사는 그것이 눈에 보이는 흔적을 남기지 않고 모든 행동 지시를 어겼음을 발견했습니다. 완료된 시도에 맞춰 프롬프트를 설계하고, 다듬어진 글보다 흔적을 요구하십시오.

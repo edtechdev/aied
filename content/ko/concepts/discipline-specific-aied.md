@@ -1,13 +1,13 @@
 ---
 title: "학문 분야별 AI 교육"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-12-10T20:57:11-05:00"
+updated: "2026-12-12T15:36:00-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -21,19 +21,19 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
 
-> **학문 분야별 AI 교육** — 특정 학문 과목 안에서 교수와 학습에 인공지능을 적용하는 것으로, 각 분야의 특징적인 교수법, 방법, 이론, 그리고 관심사가 AI가 어떻게 설계되고, 사용되고, 평가되는지를 형성합니다. [[ai-education|AI in education]]을 단일한 일반적 현상으로 취급하는 대신, 이 개요는 지식 베이스의 분야별 보도를 조직하고 학문 영역 AIEd 연구를 관통하는 횡단적 주제들을 드러냅니다.
+> **학문 분야별 AI 교육** — 특정 학문 과목 안에서 교수와 학습에 [[ai-technologies|인공지능]]을 적용하는 것으로, 각 분야의 특징적인 교수법, 방법, 이론, 그리고 관심사가 AI가 어떻게 설계되고, 사용되고, 평가되는지를 형성합니다. [[ai-education|AI in education]]을 단일한 일반적 현상으로 취급하는 대신, 이 개요는 지식 베이스의 분야별 보도를 조직하고 학문 영역 AIEd 연구를 관통하는 횡단적 주제들을 드러냅니다.
 
 ## 생각해 볼 질문들
 
 - 옳고 그름 피드백에 능한 수학 튜터는 해석과 저작이 정확성보다 더 중요한 인문학에서는 실패할 수 있습니다. 당신 자신의 학문 분야는 무엇이 '좋은 피드백'이 되는지를 어떻게 정의합니까?
 - 560명의 학생에 걸친 연구는 학문적 소속이 학생들이 [[generative-ai|생성형 AI]]를 얼마나 자주, 얼마나 공개적으로 사용하는지를 예측한다는 것을 발견했습니다. 왜 학문 분야가 전체로서 AI 사용을 형성하는 '활동 체계'로 작동할 수 있을까요 — AI가 어디서나 중립적 도구가 아니라?
-- AI에 오프로드되는 '인지 행위'는 분야별로 다릅니다: 수학에서는 계산, CS에서는 코드, 글쓰기에서는 작문. 만약 과잉 의존이 각 분야에서 다르게 보인다면, 당신의 분야에서 그것을 어떻게 탐지하겠습니까?
+- AI에 오프로드되는 '인지 행위'는 분야별로 다릅니다: 수학에서는 계산, CS에서는 코드, 글쓰기에서는 [[composition|작문]]. 만약 과잉 의존이 각 분야에서 다르게 보인다면, 당신의 분야에서 그것을 어떻게 탐지하겠습니까?
 - 손으로 하는 [[virtual-labs|실험실]] 작업이나 해석적 의미 구성, 즉 [[problem-solving|문제 해결]]이 아니라 그런 것이 특징 교수법인 분야에게 AI는 무엇을 의미합니까? AI가 거의 역할을 하지 않아야 하는 과목이 있습니까?
 - 여러 분야 — 법학, 역사학, 예술 — 은 AI 교육 연구에서 여전히 빈약합니다. 어떤 분야의 AI 사용이 가장 관심을 받을 자격이 있으며, 그 분야의 좋은 AI는 일반적 도구가 존중하지 않는 무엇을 존중해야 할까요?
 
 ## 들어가며
 
-AI in education은 분야마다 다르게 나타나는데, 이는 각 분야가 고유한 특징 교수법 — 지식이 구성되고, 연습되고, 가르쳐지는 독특한 방식 — 을 가지기 때문입니다. [[math-education|수학]]에서 빛나는 AI 튜터는 해석과 저작이 정답보다 더 중요한 [[humanities-education|인문학]]에서는 실패할 수 있습니다. 과목 페이지들은 네 클러스터로 그룹화됩니다: [[humanities-education|인문학과 예술]], [[social-sciences-education|사회 과학]], [[stem-education|STEM]], 그리고 [[professions-education|전문직]] — 마지막 것은 면허, 인가, 감독된 실천에 의해 교육과정이 정렬되는 프로그램들을 다룹니다. 분야별 줄기들은 학교 과목에서 전문 훈련, 스튜디오 실천까지 뻗어 있습니다. 이 줄기의 한 구성원은 전혀 가르치는 과목이 아닙니다: [[learning-sciences|학습 과학]]는 AI in education을 둘러싼 연구 분야로, AI 시스템이 구현하는 메커니즘과 그것들이 판단되는 기준을 제공합니다. 이것은 횡단적 관점을 취하며, 교과 내용이 어떤 지원이 해야 할 일을 바꾼다는 전제에 맞섭니다.
+AI in education은 분야마다 다르게 나타나는데, 이는 각 분야가 고유한 특징 교수법 — 지식이 구성되고, 연습되고, 가르쳐지는 독특한 방식 — 을 가지기 때문입니다. [[math-education|수학]]에서 빛나는 AI 튜터는 해석과 저작이 정답보다 더 중요한 [[humanities-education|인문학]]에서는 실패할 수 있습니다. 과목 페이지들은 네 클러스터로 그룹화됩니다: [[humanities-education|인문학과 예술]], [[social-sciences-education|사회 과학]], [[stem-education|STEM]], 그리고 [[professions-education|전문직]]. 그 옆에는 [[writing-education|쓰기와 의사소통]] 묶음이 있습니다. 작문, 창작 쓰기, 기술 쓰기, 말하기가 하나의 군집 안이 아니라 거의 모든 프로그램에서 가르쳐지기 때문입니다. 전문직은 면허, 인가, 감독된 실천에 의해 교육과정이 정렬되는 프로그램들을 다룹니다. 분야별 줄기들은 학교 과목에서 전문 훈련, 스튜디오 실천까지 뻗어 있습니다. 이 줄기의 한 구성원은 전혀 가르치는 과목이 아닙니다: [[learning-sciences|학습 과학]]는 AI in education을 둘러싼 연구 분야로, AI 시스템이 구현하는 메커니즘과 그것들이 판단되는 기준을 제공합니다. 이것은 횡단적 관점을 취하며, 교과 내용이 어떤 지원이 해야 할 일을 바꾼다는 전제에 맞섭니다.
 
 ## 분야별 개념들
 
@@ -45,7 +45,7 @@ AI in education은 분야마다 다르게 나타나는데, 이는 각 분야가 
 - **[[biology-education|생물 교육]]** — 실험실 지도의 AI, 생물학 커리큘럼에 내장된 AI 리터러시, AI 시대의 비판적 사고, 그리고 전문 도구들(종 식별, 생물 영상, 예측 모델링).
 - **[[cs-education|컴퓨터 과학 교육]]** — 코드 생성, 디버깅, 초보 프로그래밍 지원을 위한 AI.
 - **[[information-technology|정보 기술 교육]]** — 컴퓨팅의 응용 분야로, 실무자가 조직이 운영하는 배포된 시스템을 선택하고, 보안을 유지하고, 관리하고, 거버넌스할 수 있도록 준비시킵니다: 그것의 분석 단위는 배포된 시스템과 그것에 대한 실무자의 판단이며, 컴퓨터 [[science-education|과학 교육]]은 프로그램과 알고리즘을 대상으로 삼습니다.
-- **[[writing-education|쓰기]]** — AI 지원 작문, 자동 에세이 채점, 그리고 글쓰기 피드백.
+- **[[writing-education|쓰기]]** — AI 지원 작문, 자동 에세이 채점, 그리고 글쓰기 피드백. 쓰기와 의사소통 묶음은 네 교과 군집 옆에 있으며, 그 페이지들은 작업을 장르로 나눕니다. 1학년 및 일반 작문 강좌는 [[composition|작문]], 워크숍과 기예는 [[creative-writing|창작 쓰기]], 실험 보고서·문서·직장 장르는 [[technical-and-professional-writing|기술·전문 쓰기]], 구술 및 멀티모달 작업은 [[speaking-and-presentation|말하기와 발표]]입니다.
 - **[[language-learning|언어 학습]]** — 제2/외국어에서의 AI 대화 상대, [[speech-and-voice-technologies|발음 피드백]], 대화 연습.
 - **[[english-education|영어 교육]]** — 학술 목적 영어(EAP)와 영어 교육(EFL/ESL/L2): 학술 영어 레지스터, 장르 기반 글쓰기, 영어 특정 피드백과 평가 — 일반 언어 학습과 일반 글쓰기와 구별됩니다.
 - **[[stem-education|STEM 교육]]** — 과학, 기술, 공학, 수학의 학제 간 포괄 개념.
@@ -111,7 +111,7 @@ AI in education은 분야마다 다르게 나타나는데, 이는 각 분야가 
 - **법학과 [[legal-education|법률 교육]]** — 최소한의 보도: [[llm-turing-test-italian-legal-exams-2026|LLM과 이탈리아 법학 시험]].
 - **심리학과 상담** — 소수의 AI-in-education 문서: [[hawkins-feedback-literacy-ai-essay-writing|AI 피드백 리터러시]], [[critical-genai-use-predictors|비판적 GenAI 사용]], [[adaptive-virtual-patient-psychotherapy-training|가상 환자 심리치료 훈련]].
 - **역사** — 고립된 문서들만: [[paternalistic-filter-llm-history-education|LLM과 역사적 추론]].
-- **체육 교육** — 현재까지 질적 연구 하나: 대학 교사 16명이 *체현된 학문성의 반발 효과*를 서술하며, AI가 신체적 교정이나 암묵지를 제공할 수 없다고 주장하고, 학과의 AI 장비가 일반 수업이 아니라 엘리트 팀에 배정된다고 보고합니다([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
+- **체육 교육** — 현재까지 [[qualitative-research|질적]] 연구 하나: 대학 교사 16명이 *체현된 학문성의 반발 효과*를 서술하며, AI가 신체적 교정이나 암묵지를 제공할 수 없다고 주장하고, 학과의 AI 장비가 일반 수업이 아니라 엘리트 팀에 배정된다고 보고합니다([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
 - **예술 (시각 예술, 디자인, 음악, 공연)** — 떠오르는 보도로, 이제 소속에 따라 정리됩니다: [[design-education|디자인 교육]]은 건축, 실내 디자인, 텍스트-이미지 스튜디오 작업을 맡고, [[music-education|음악 교육]]은 연주, 청음 기술, 녹음 음악의 경제학을 맡으며, [[arts-and-media-education|예술 및 미디어 교육]]은 시각 예술, 디지털 미디어, 무대 기술을 맡습니다. 증거가 가장 빈약한 것은 이 마지막 영역입니다.
 
 이 분야들 각각은 연구 영역이 성장함에 따라 지속적인 연구 관심으로부터 이익을 얻을 것입니다.

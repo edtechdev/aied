@@ -1,7 +1,7 @@
 ---
 title: 웰빙
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-10T19:49:55-05:00"
+updated: "2026-12-12T14:24:59-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-12-05T09:55:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 502명 대학 교원에 대한 구조 방정식 모형은 AI 리터러시가 기술적 [[self-efficacy|자기효능감]](β = 0.082)보다 훨씬 강하게(β = 0.713) AI 웰빙을 예측하고, 사회적·조직적 지원은 웰빙에 간접적으로만 이르렀음을 발견했습니다 — 역량이, 격려가 아니라 효과를 나른 것입니다([[faculty-ai-well-being-social-supports-2026|Liu 등(2026)]]).
 
-- **AI 지원 교사 발달의 평가 기준으로서의 관계 밀집화:** [[ai-emotional-intelligence-teacher-development-2026|Aponte 등(2026)]]은 AI가 인간 동반의 상징적 대체물이 아니라 관계적 기반시설로 기능할 때에만 교사의 사회정서 발달을 뒷받침한다고 논합니다. 이들은 AI 지원 전문성 개발 이니셔티브를 판단하는 기준으로 **관계 밀집화**를 제안합니다 — 신뢰, 멘토링, 동료 지원, 협력, [[pedagogical-safety|심리적 안전]], 고립 감소를 강화하는지 여부 — 그리고 이 관계들이 교실 풍토, [[pedagogy|교수법적]] 반응성, 사회정서 지원을 통해 학생에게 하류 효과를 가짐을 지적합니다. 이 종합은 또한 정서적 데이터 [[governance|AI 거버넌스]]와 교육 AI의 정치경제가 뚜렷한 윤리적 위험을 지님을 경계하며, [[ai-literacy|비판적 AI 리터러시]]를 사회정서 역량으로 틉니다.
+- **AI 지원 교사 발달의 평가 기준으로서의 관계 밀집화:** [[ai-emotional-intelligence-teacher-development-2026|Aponte 등(2026)]]은 AI가 인간 동반의 상징적 대체물이 아니라 관계적 기반시설로 기능할 때에만 교사의 사회정서 발달을 뒷받침한다고 논합니다. 이들은 AI 지원 전문성 개발 이니셔티브를 판단하는 기준으로 **관계 밀집화**를 제안합니다 — 신뢰, 멘토링, 동료 지원, 협력, [[pedagogical-safety|심리적 안전]], 고립 감소를 강화하는지 여부 — 그리고 이 관계들이 교실 풍토, [[pedagogy|교수법적]] 반응성, 사회정서 지원을 통해 학생에게 하류 효과를 가짐을 지적합니다. 이 종합은 또한 정서적 데이터 [[governance|AI 거버넌스]]와 교육 AI의 정치경제가 뚜렷한 윤리적 위험을 지님을 경계하며, [[critical-ai-literacy|비판적 AI 리터러시]]를 사회정서 역량으로 규정합니다.
 
 - **윤리와 책임 있는 AI:** 웰빙은 [[ai-education|교육에서의 인공지능]]의 핵심 윤리적 고려사항이며, [[ethics|윤리]]와 학습자의 정신 건강과 소속을 해치기보다 지원하는 AI를 설계해야 할 당위에 연결됩니다.
 - **탐지기 불안으로서의 웰빙 위험.** [[sovereign-hive-titl-further-education-2026|Herron(2026)]]은 "flagxiety" — 신뢰할 수 없는 [[ai-detection|AI 탐지기]] 주장에 대한 두려움이 유발하는 불안 — 를 명명하고, 인지적 독특성이 불량 행위로 읽힐 수 있는 주변화된 평생교육 학습자가 인지적 셧다운을 유발할 수 있는 규제되지 않은 인터페이스가 아니라 관계적 규제를 필요로 한다고 논합니다.

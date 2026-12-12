@@ -1,7 +1,7 @@
 ---
 title: 교육에서의 인공지능의 이론 개발
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-12-10T20:57:30-05:00"
+updated: "2026-12-12T14:26:51-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -75,7 +75,7 @@ AIEd에서의 이론 개발은 이 분야가 의존하는 응용 [[learning-theo
 
 ## 확립된 이론의 발전
 
-다른 작업들은 새로운 패러다임을 세우기보다 기존 이론을 AI 맥락으로 확장합니다. [[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] 작업은 [[cognitive-offloading|인지 부하 이론]]과 부하 감소 교수를 세 수준 틀로 통합하며, [[dollinger-equitable-assessment-ai-2026|equitable assessment]]는 GenAI의 붕괴 아래에서 [[assessment|평가]]를 다시 이론화합니다. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]]는 [[community-of-inquiry|탐구 공동체]] 틀 자체를 재개념화합니다. 즉 GenAI를 도구, 대화적 동반자, 또는 추측적인 "네 번째 존재"로 틀짓기보다, 그것이 인지적·사회적·[[teacher-role|교수적]] 존재가 어떻게 실행되고, 증명되고, 다스려지는지를 재구성하는 *인식론적 조건*으로 재위치시켜, CoI 존재들을 인간–GenAI 집합체의 사회기술적 성취로 다시 만들어 내고, GenAI의 관여와 탐구의 질질이 인간 책무성을 통해 조건적으로 관련되는 구성 기반 휴리스틱을 제안합니다. 이것의 상당수는 실천을 위해 이론을 운용화하는 개념 틀 작업입니다([[drummond-genai-business-schools-framework-2026|비즈니스 스쿨 틀]], [[valid-student-simulation-llm-2026|valid simulation]]).
+다른 작업들은 새로운 패러다임을 세우기보다 기존 이론을 AI 맥락으로 확장합니다. [[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] 작업은 [[cognitive-load-theory|인지 부하 이론]]과 부하 감소 교수를 세 수준 틀로 통합하며, [[dollinger-equitable-assessment-ai-2026|equitable assessment]]는 GenAI의 붕괴 아래에서 [[assessment|평가]]를 다시 이론화합니다. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]]는 [[community-of-inquiry|탐구 공동체]] 틀 자체를 재개념화합니다. 즉 GenAI를 도구, 대화적 동반자, 또는 추측적인 "네 번째 존재"로 틀짓기보다, 그것이 인지적·사회적·[[teacher-role|교수적]] 존재가 어떻게 실행되고, 증명되고, 다스려지는지를 재구성하는 *인식론적 조건*으로 재위치시킵니다. 그들은 CoI 존재들을 인간–GenAI 집합체의 사회기술적 성취로 다시 만들어 내고, GenAI의 관여와 탐구의 질이 인간 책무성을 통해 조건적으로 관련되는 구성 기반 휴리스틱을 제안합니다. 이것의 상당수는 실천을 위해 이론을 운용화하는 개념 틀 작업입니다([[drummond-genai-business-schools-framework-2026|비즈니스 스쿨 틀]], [[valid-student-simulation-llm-2026|valid simulation]]).
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin and Chang (2026)]]는 [[self-regulated-learning|자기조절 학습]]과 인간–AI 조절을, 학습자가 지배하는 것이 무엇인지 — 기준, [[evaluative-judgment|평가적 판단]], 통제의 위임 — 를 AI가 하는 것이 무엇인지만이 아니라 이름 붙여 확장합니다.
 

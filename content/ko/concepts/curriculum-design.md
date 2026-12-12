@@ -1,7 +1,7 @@
 ---
 title: 교육과정 설계
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-10T19:58:05-05:00"
+updated: "2026-12-12T14:22:20-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## 들어가며
 
 교육과정 설계는 과정 수준에서 '어떻게'를 다루는 [[learning-design|학습 설계]]과 짝을 이루며, 프로그램 수준에서 교육의 *무엇*을 다룹니다. 이 지식베이스의 글들은 AI가 여러 학문(소프트웨어 공학부터 건축, 녹색 교육에 이르기까지)의 교육과정을 어떻게 재편하는지, 그리고 교육자들이 학문적 기초를 희생하지 않으면서 AI 리터러시를 내장한 교육과정을 어떻게 설계하는지를 탐구합니다.
+
+AI 지원 강좌 개발을 위한 하나의 아키텍처는 어떤 결정이 강사에게서 나왔고 어떤 결정이 모형에서 나왔으며 각각이 어떤 증거에 기반했는지를 기록합니다([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). 그 전제는 모형이 학습 성과, 자료, 평가를 차례로 건드릴 때 침식되는 것이 산출물의 품질이 아니라 출처라는 점입니다. 이 논문은 그 설계를 보고하며, 그것이 강좌를 개선하는지는 명시적으로 시험하지 않습니다.
 
 ## 주요 연구 주제
 

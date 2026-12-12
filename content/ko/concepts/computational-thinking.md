@@ -1,7 +1,7 @@
 ---
 title: 컴퓨팅 사고
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T14:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ AI 시대 CT의 중심 목표는 학생과 교수를 AI 산출물의 *수동적 
 새로운 메타 분석적 증거는 이 그림을 날카롭게 합니다. [[astor-computational-thinking-meta-review-2026|128개의 CT 체계적 검토에 대한 메타 검토]]는 계산적 단계와 알고리즘을 써서 문제를 푸는 추상 모형에 의한 추론이라는 CT의 통일된 정의로 분야가 수렴하고 있음을 발견합니다 — 생산 지향 학습이 요구하는 바로 그 종류의 모형 만들기(답 소비가 아니라) 사고입니다. [[tsingidou-ct-robotics-kindergarten-2026|CT-유치원 로보틱스 연구]]는 초기 아동기 학습자조차도 로봇과의 놀이 중심 구축을 통해 문제 기반 학습, [[storytelling-in-education|이야기 만들기]], 비계를 써서 생산자가 됨을 보여 줍니다 — 기술을 단지 조작하는 것이 아니라 자신이 구성하는 것으로 보게 되는 발달 단계의 첫걸음입니다. 그리고 [[solving-vs-evaluating-genai-solutions|평가와 비평 연구]]는 CT가 결함 있는 AI 해법을 판단하고 디버깅함으로써 행해질 수 있음을 입증합니다 — 수동적 소비의 덫에 저항하는 AI 산출물에 대한 생산자적 태도입니다.
 
 실천적 귀결은 CT 교수가 학습자가 AI로 *무언가를 만들도록* 설계되어야 한다는 것입니다 — 모형을 저작하고, 에이전트를 만들고, 산출물을 구성하고, AI 산출물을 비평하도록 — 완성된 해법을 받는 대신에. 이것은 CT를 깊게 하면서 [[ai-literacy|AI 리터러시]]를 단지 개념적인 것이 아니라 참여적이고 창조적인 것으로 쌓게 합니다. 교사는 그에 따라 AI 도구를 쓰는 데서 AI 강화 학습 활동을 설계하는 쪽으로 움직이는 지원이 필요합니다([[teacher-role|교수]]과 [[professional-training|직장 학습]] 참조).
+
+CT 1.0 / CT 2.0 구분은 그런 강좌를 위한 설계 점검입니다. Tedre와 동료들의 2021년 틀 짓기는 규칙 기반 핵심 — 추상화, 분해, 알고리즘 — 을 유지하면서 데이터 기반 실천을 더합니다. 데이터를 정제하고 표지한 뒤 목적에 맞게 모형을 훈련하는 것입니다. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]]는 열 가지 활동 — Scratch와 Zoombinis, Finch 로봇, Code.org의 AI for Oceans, Teachable Machine, 윤리 디브리핑 — 에 걸쳐 두 절반을 모두 다루는 5주 교사 교육 모듈을 만들었고, 그것은 예비 초등 교사 39명의 AI 교수 자신감을 크게 높였지만 교수가 학생 결과를 바꾼다는 신념은 평평한 채로 두었습니다. 모형을 생산하는 것과 다른 사람에게 모형 생산을 가르치는 것은 별개의 역량이며, 모듈은 두 번째를 건드리지 않고 첫 번째를 공급할 수 있습니다.
 
 타인의 모형을 재사용하는 것은 생산자 태도에 속합니다. 출판된 AI 모형을 구현하는 것 — 선택하고, 설치하고, 실행하고, 검증하는 것 — 은 예상되는 각 실패에 대한 대안 경로와 함께 배울 수 있는 구조화된 기술로 가르쳐질 수 있으며, 프로그래밍 배경이 없는 세 명의 [[chemistry-education|화학]] BSc 학생이 4개월 안에 효소-기질 예측 모형을 재현하고 확장했습니다([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

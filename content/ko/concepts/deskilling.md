@@ -10,9 +10,9 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-10T20:53:57-05:00"
+updated: "2026-12-12T15:28:00-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ ai_assist:
 
 이 두 연구가 이용 가능한 가장 강한 증거이며, 그 한계를 밝힐 가치가 있습니다. 둘 다 단기적이고 과제 특수적이며, 둘 다 전문적 업무가 아니라 연습에 관한 것이고, 어느 것도 시험 회기 이후로 누구를 추적하지 않습니다.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali 등(2025)]]은 그 상실을 직업 자체의 역량 프레임워크 위에 매핑합니다. 의학 문헌을 Royal Colleges의 PACES 역량에 비추어 검토한 결과, 보고된 우려 17건 가운데 12건이 이름 붙은 임상 기술 — 신체 검진, 감별 진단, 임상 판단, 의사소통 — 에 떨어졌고, 나머지는 어떤 역량 범주에도 들지 않는 운영적·AI 특수적 작업이었습니다. 그들의 메커니즘은 나태함이 아니라 기회의 상실입니다. 수련생이 그 기술을 쌓아 주던 사례 구성을 잃으므로, 결손은 개인이 아니라 훈련 시스템에 있습니다.
+
 ## 사다리: 사람이 어느 단계를 넘겨도 되는가
 
 [[prior-knowledge|사전 지식]]은 어떤 과제가 그것을 수행하는 사람에게 고차원인지 일상적인지를 결정합니다. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu(2026)]]는 그 관찰 위에 *외주화 사다리*를 세웁니다. 경험이 축적될수록 더 많은 단계가 일상적이 되어 위임될 수 있고, 교육이 가치 있게 여기는 작업을 위한 시간이 확보됩니다. 사다리는 사람이 도구의 산출물에 대해 [[evaluative-judgment|평가적 판단]]에 이르기 위해 계속 수행해야 하는 핵심에서 멈춥니다.
@@ -83,6 +85,8 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim 등(2026)]]은 [[medical-education|의학 교육]]에서 이 문제를 오용이 아니라 오분류로 다시 이름 붙이고, 실패를 de-skilling, never-skilling, mis-skilling으로 나눕니다. 그들의 SCAN 프레임워크는 주어진 과제가 어떤 상호작용 방식을 견딜 수 있는지 묻는데, 이는 결정을 집단이 아니라 사람과 과제의 수준에 둡니다.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila 등(2023)]]은 한 회계 법인 안에서 그 순환을 추적합니다. 소프트웨어가 감가상각 차액을 조용히 처리했고, 회계사들은 그것을 계산하는 능력을 잃었으며, 상실을 이끈 것은 실패가 아니라 신뢰성이었습니다. 시스템이 옳았으므로 아무도 확인하지 않았고, 확인하는 능력은 쇠퇴했습니다. 설계에 중요한 것은 그들이 서술한 해법입니다. 주의 깊은 수행은 지연 뒤에 보상하고 의존은 지금 보상하므로, 그것에 맞서는 무엇인가가 없으면 빠른 순환이 부담을 가져갑니다.
+
 ## 측정의 공백
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee(2026)]]는 거의 아무도 측정하지 않은 것을 지명합니다. 조력자가 며칠 또는 몇 주간 철수된 뒤에 무슨 일이 일어나는가입니다. 이 논문은 추정 가능한 모수를 지닌 소실 곡선, 네 가지 질적 결과(탄성 반등, 부분 정체, 잠재적 비계, 과잉 회복), 여섯 가지 반증 가능한 예측을 제안합니다. 자체 데이터는 보고하지 않습니다. [[favero-critical-ai-tutors-empower-enslave-2025|Favero(2025)의 입장 논문]]은 이후 연구들이 검증하는 어휘를 세웠으며, 인지적으로 쇠퇴한 학습자 세대를 경고하면서 그 증거는 제시하지 않았습니다.
@@ -102,6 +106,8 @@ ai_assist:
 인간–AI 시스템을 지휘하는 것은 그 자체로 하나의 역량이며, Cognitive Commons 프레임워크는 이를 Distributed Mastery라 부릅니다. 그것은 공짜가 아니고 일반적이지도 않습니다. 검증 리터러시는 같은 533명 연구에서 메타인지적 자기조절을 예측했지만(.167), 비판적 사고나 문제 해결을 직접 예측하지는 않았습니다.
 
 정직한 입장은 [[ai-literacy|AI 리터러시]]가 위험을 낮추지만 제거하지는 않는다는 것입니다. 중요한 부분들은 좁고 가르칠 수 있습니다. 무엇을 위임할지, 결과를 어떻게 점검할지, 언제 묻기를 멈출지를 아는 것입니다. [[trust-calibration|신뢰 보정]]과 [[evaluative-judgment|평가적 판단]]은 같은 역량을 다른 방향에서 부르는 이름이며, 메타인지 피드백 결과는 선택의 순간에 주는 짧은 프롬프트가 그것을 움직일 수 있음을 보여 줍니다.
+
+[[surgical-trainees-ai-override-2026|Ngwu(2026)]]는 그 교수 목표를 외과에서 명시적으로 만듭니다. 침식되는 층은 수동 조작이 아니라 인지적 감독 — 오버레이, 프롬프트, 경보가 틀렸음을 알아차리는 것 — 이므로, 오버라이드는 관찰 가능한 행동을 가진 등급화된 역량으로 쓰이고 양방향으로 채점됩니다. 좋은 조언을 수용하는 것과 나쁜 조언을 거부하는 것입니다. 이 논문은 수련생도 결과 측정도 없는 관점 논문이므로, 그 교육과정은 검증된 개입이 아니라 제안입니다.
 
 ## 탈숙련에 맞서는 설계
 

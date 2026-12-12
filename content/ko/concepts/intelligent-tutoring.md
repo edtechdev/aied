@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: 지능형 튜터링
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T19:06:17-05:00"
+updated: "2026-12-12T14:26:24-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -190,6 +190,8 @@ AI 튜터를 배치하는 강사와 그것을 만드는 개발자에게, 이 지
 두 개의 새로운 연구는 도움의 시점을 누가 통제하는지를 시험하며, 어느 쪽도 단순한 승리를 발견하지 못합니다. 학생 90명을 대상으로 한 통제 실험에서, 선제적 튜터 개시는 반응적 지원보다 평균 이득을 내지 못했고(의사코딩에서 CT 숙련도 성장 .14 대 .13, p = .81) 초기 숙련도와 부적 상호작용을 보였습니다(β = −0.48)([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). 학생이 언제 LLM을 열 수 있는지 결정한 강화학습 정책은 비보조 사후 검사에서 5.11점을 받아 무제한 접근의 4.03점을 앞섰으나(t(71) = 2.51, p = .014, d = 0.59), 접근을 전혀 허용하지 않은 조건과는 유의하게 다르지 않았습니다([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
 
 **숙달도 추정치는 모형이 빠뜨린 것을 그대로 물려받습니다.** 학생 8,549명의 2년치 MATHia 로그에 대한 베이지안 지식 추적은 부상 중인 독자와 그렇지 않은 독자 사이의 첫 응답 숙달도에 실제 격차(.687 대 .776)를 추적했고 거의 같은 격차를 예측했습니다([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al., 2026]]). 집계 공정성 지표는 통계적 동등성이 −0.077로 완만해 보였으나, 지수 적용 같은 개별 기술에서는 예측 격차가 26%에 달했습니다. 지식 추적 모형이 불리함을 만든 것은 아니지만, 결코 모형화하지 않은 읽기 어려움을 재생산했고, 그것만으로도 그 학생들에게 연습 순서가 틀리게 됩니다.
+
+LLM과 텍스트 음성 변환 음성으로 생성한 대화 기반 수업을 교사-학생, 학생-학생, 교사-교사라는 세 형식으로 고등학교 1학년 학생 222명에게 보여 주었습니다([[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al.]]). 학습자 특성과의 상호작용은 동기에서만 나타났고, 이해도 평정은 형식에 따라 다르지 않았으며, 객관적 측정이나 지연 측정은 이루어지지 않았습니다. 형식은 매칭 규칙이 아니라 설계 변수로 작동합니다.
 
 ## 흔한 오해
 
