@@ -1,0 +1,75 @@
+---
+// The one thing to read first, above the concept map. The count is computed from
+// the article collection at build time so it cannot drift from the statistics row.
+import { getCollection } from 'astro:content';
+
+import { localizeHref } from '../i18n/config';
+
+const { locale = 'en' } = Astro.props as { locale?: string };
+const articles = await getCollection('articles');
+
+let count: string;
+try {
+  count = new Intl.NumberFormat(locale).format(articles.length);
+} catch {
+  count = String(articles.length);
+}
+
+const faq = localizeHref('/aied/faqs/main-takeaways-ai-education/', locale as any);
+const student = `${faq}#if-you-are-a-student`;
+const instructor = `${faq}#if-you-are-an-instructor-or-teacher`;
+const roles = `${faq}#who-are-you`;
+const englishNote = locale === 'en' ? '' : ' (in English)';
+---
+
+<section class="start-here" aria-labelledby="start-here-heading">
+  <h2 id="start-here-heading">Start here</h2>
+  <p class="start-here-question">
+    <a href={faq}>What have we learned from {count} research articles on AI in education?</a>
+  </p>
+  <p>
+    Can AI help you get a better grade while making it harder to learn? See what happened in a math class, or
+    skip to the advice for your role.
+  </p>
+  <p class="start-here-links">
+    <a href={faq}>Read the main takeaways</a>
+    <span aria-hidden="true">·</span>
+    <a href={student}>Students</a>
+    <span aria-hidden="true">·</span>
+    <a href={instructor}>Instructors</a>
+    <span aria-hidden="true">·</span>
+    <a href={roles}>All eight audiences</a>{englishNote}
+  </p>
+</section>
+
+<style>
+  .start-here {
+    margin: 1.5rem 0 2rem;
+    padding: 1rem 1.25rem;
+    border-left: 4px solid var(--color-accent, #6b4fbb);
+    background: var(--color-surface, #f6f4fb);
+    border-radius: 6px;
+  }
+  .start-here h2 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    color: var(--color-muted, #555);
+  }
+  .start-here p {
+    margin: 0 0 0.5rem;
+  }
+  .start-here-question {
+    font-size: 1.15rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+  .start-here-links {
+    margin-bottom: 0 !important;
+  }
+  .start-here-links span {
+    margin: 0 0.4rem;
+    color: var(--color-muted, #777);
+  }
+</style>
