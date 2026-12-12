@@ -1,7 +1,7 @@
 ---
 title: سماجی علوم کی تعلیم
 created: "2026-11-16T22:30:00-05:00"
-updated: "2026-11-24T19:40:00-05:00"
+updated: "2026-12-12T16:58:09-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ connected_articles: [civic-education-ai-lesson-plans, nkalanga-digital-borders-c
 
 ## جہاں کلستر پتلا ہے
 
-**نفسیات: نمونہ لیا جاتا زیادہ، مطالعہ کیا جاتا کم۔** یہ میدان اب اپنا الگ صفحہ رکھتا ہے، [[psychology-education|نفسیات کی تعلیم]]، کیونکہ اس میں کلستر کے باقی حصے کے مجموعے سے زیادہ کورس سطح کا شواہد ہے۔ اس کے بعد کلستر سطحی خلاصہ ہے اور اس کی وجہ۔ نفسیات کا زیادہ تر شواہد ایسے مطالعات سے آتا ہے جو نفسیات کے طلبہ کو سہولت کے طور پر شریک کرواتے ہیں، نہ کہ نفسیات کے نصاب کا جائزہ لیتے ہیں۔ چار استثنا کورس کو خود دیکھتے ہیں۔ [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond اور Nicholls]] نے دوسری جماعت کے نفسیات کے "Media Assignment" میں ہم مرتبہ جانچ کو ChatGPT سے بدل دیا، ایک ایسا کام جس میں شائع شدہ مضمون کو میڈیا ریلیز اور ویڈیو میں بدلہ جاتا ہے۔ [[ai-tutor-statistical-programming-adoption-2026|Préau اور ساتھی]] نے ٹیوبنجن میں نفسیات کے انڈرگریجویٹ طلباء کے لیے سیمسٹر بھر کے R پروگرامنگ کورس میں "R-Tutor" تعینات کیا، پہلے سے درج شدہ اور طولی۔
+**نفسیات: نمونہ لیا جاتا زیادہ، مطالعہ کیا جاتا کم۔** یہ میدان اب اپنا الگ صفحہ رکھتا ہے، [[psychology-education|نفسیات کی تعلیم]]، کیونکہ اس میں کلستر کے باقی حصے کے مجموعے سے زیادہ کورس سطح کا شواہد ہے۔ اس کے بعد کلستر سطحی خلاصہ ہے اور اس کی وجہ۔ نفسیات کا زیادہ تر شواہد ایسے مطالعات سے آتا ہے جو نفسیات کے طلبہ کو سہولت کے طور پر شریک کرواتے ہیں، نہ کہ نفسیات کے نصاب کا جائزہ لیتے ہیں۔ چار استثنا کورس کو خود دیکھتے ہیں۔ [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond اور Nicholls]] نے دوسری جماعت کے نفسیات کے "Media Assignment" میں ہم مرتبہ جانچ کو ChatGPT سے بدل دیا، ایک ایسا کام جس میں شائع شدہ مضمون کو میڈیا ریلیز اور ویڈیو میں بدلہ جاتا ہے۔ [[ai-tutor-statistical-programming-adoption-2026|Préau اور ساتھی]] نے ٹیوبنجن میں نفسیات کے [[undergraduate-education|انڈرگریجویٹ]] طلباء کے لیے سیمسٹر بھر کے R پروگرامنگ کورس میں "R-Tutor" تعینات کیا، پہلے سے درج شدہ اور طولی۔
 
 دو اور یہ پرکھتے ہیں کہ نفسیات کے طلبہ کیا جانتے ہیں اور کیسے فیصلہ کرتے ہیں۔ [[mental-health-literacy-students-llms-2026|Richter اور ساتھی]] نے 30 ذہنی صحت کے بیانات 150 نفسیات کے طلبہ کے سامنے رکھے، اور چار LLM کے سامنے ہر ایک کے 80 چکروں میں۔ [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed اور ساتھی]] نے چھ منظر ناموں کے ذریعے 531 انڈرگریجویٹ طلبہ میں پرکھا کہ آیا AI لیٹریسی اطلاقی اخلاقی فیصلہ کی پیش گوئی کرتی ہے۔
 

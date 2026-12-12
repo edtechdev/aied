@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T16:58:09-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ ai_assist:
 ## سیکھنا، ایجنسی اور حد سے زیادہ انحصار کا خطرہ
 
 وائب کوڈنگ اُن بنیادی سوالات کو دوبارہ کھولتی ہے کہ جب AI نفاذ کو خودکار بناتا ہے تو کیا سیکھا جاتا ہے۔ چونکہ صارف کوڈ نہیں پڑھتا، اُسے ماڈل کے رویے پر بھروسہ کرنا پڑتا ہے — جو وائب کوڈنگ کو [[agency|ایجنسی]] اور [[cognitive-offloading|حد سے زیادہ انحصار]] کے درمیان اُس تناؤ کا ایک زیادہ داؤ والا معاملہ بنا دیتا ہے جو AI کی مدد سے پروگرامنگ میں ہر جگہ موجود ہے۔ نصاب اِس کا جواب یہ دے رہے ہیں کہ نفاذ سکھانے سے ہٹ کر یہ سکھایا جائے کہ AI سے پیدا شدہ مصنوعات کی رہنمائی، تصدیق اور جانچ کیسے کی جائے (دیکھیں [[reshaping-cs-education-genai|انڈر گریجویٹ CS کی تشکیلِ نو]] اور [[agentic-ai|ایجنٹک سافٹ ویئر انجینئرنگ]])۔ وائب کوڈنگ طالب علم کے علمی مقام کو بھی بدلتی ہے: کامیابی کوڈ لکھنے پر کم اور ارادے کو درستگی سے بیان کرنے اور رویے کو مقاصد کے سامنے جانچنے پر زیادہ منحصر ہوتی ہے، یعنی ایسی صلاحیتیں جو روایتی نحو پر عبور کے بجائے [[computational-thinking|کمپیوٹیشنل سوچ]] اور منظم تحریر کے زیادہ قریب ہیں۔
+
+جب سیکھنے کا ہدف [[physics-education|فزکس]] ہو تو طالب علم کے کام کے طور پر کیا شمار ہونا چاہیے؟ ایک تصوراتی پری پرنٹ میں، [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] تجویز کرتے ہیں کہ اعلیٰ ثانوی کے طلبہ ماڈل میں تعلقات کی تشریح کریں، کوڈ کی تخلیق تفویض کریں، اور نتیجے کو مضمراتی علم کے خلاف جانچیں۔ ایک مدرس کسی پیش گوئی، طالب علم کے چنے ہوئے امتحان، اور تضاد کی اُن کی وضاحت کا جائزہ لے سکتا ہے۔ یہ کہ آیا اِس سے منتقلی کے قابل فہم پیدا ہوتا ہے، ابھی غیر آزمودہ ہے۔
 
 دوسری حد خود تعمیر میں سامنے آتی ہے: کوڈنگ کی رکاوٹ ہٹانا تشخیص کے بوجھ کو اَن چھیڑا چھوڑ سکتا ہے۔ دو انجینئرنگ کیس اسٹڈیز میں ایک مدرس نے چند گھنٹوں میں سادہ زبان میں Gemini کو پرامپٹ کر کے بیٹری تھرمل مینجمنٹ نظام اور تین ARQ پروٹوکولز کی کام کرنے والی ویب [[simulation|سمولیشنز]] بنائیں ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]])۔ پھر ایک ڈپلیکیٹ-پیکٹ کی غلطی بار بار پرامپٹس کے باوجود برقرار رہی، بشمول اُس پرامپٹ کے جس میں مطلوبہ رویہ بیان کیا گیا تھا۔ اُس کی اصلاح صرف اُس وقت ہوئی جب مدرس نے پروٹوکول کے رویے سے استدلال کر کے ناکافی ٹائم آؤٹ وقفے تک پہنچے، یعنی ایسا پیرامیٹر جو انٹرفیس نے کبھی سامنے نہیں لایا تھا۔ کسی بھی سمولیشن کا سیکھنے پر اثر ناپا نہیں گیا، چنانچہ یہ روداد تاثیر کے بجائے عملی امکان ثابت کرتی ہے۔
 

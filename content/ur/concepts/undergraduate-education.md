@@ -1,7 +1,7 @@
 ---
 title: سند کی تعلیم
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-24T19:40:00-05:00"
+updated: "2026-12-12T16:55:00-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -9,7 +9,7 @@ technology: [generative-ai, conversational-ai, intelligent-tutoring, llm]
 level: [undergraduate, higher ed]
 confidence: medium
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -111,7 +111,7 @@ connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-u
 
 ## روابط
 
-سند دو بند کے درمیان بیٹھا ہے جنہیں مختلف طریقوں سے مطالعہ کیا جاتا ہے۔ [[secondary-education|ثانوی تعلیم]] لازمی حاضری، ایک ایسے بالغ کا جو ٹول کو وسطت کرتا ہے، اور کلاس روم کو تعیناتی کی اکائی سمجھتا ہے، فرض کرتی ہے۔ سند کی تدریس ایسے سیکھنے والوں کا فرض کرتی ہے جو اپنے اوقات خود طے کرتے ہیں اور کورس کو اکائی سمجھتے ہیں۔ [[higher-ed|اعلیٰ تعلیم]] وسیع تر framework ہے — [[governance|AI گورننس]]، [[educational-development|فیکلٹی تربیت]]، خریداری اور پیشہ ورانہ programs — اور grading accuracy اور [[educational-policy-ai|اداروی پالیسی]] پر زیادہ تر شواہد وہیں ہیں۔ [[graduate-education|گریجویٹ تعلیم]] کام کی اکائی کو کورس کام سے supervised research کی طرف بدلتی ہے، جہاں سوال فیصلہ بن جاتا ہے۔ [[education-levels|تعلیم کی سطحیں]] تمام بند کا مکمل سلسلہ پیش کرتی ہے۔
+سند دو بند کے درمیان بیٹھا ہے جنہیں مختلف طریقوں سے مطالعہ کیا جاتا ہے۔ [[secondary-education|ثانوی تعلیم]] لازمی حاضری، ایک ایسے بالغ کا جو ٹول کو وسطت کرتا ہے، اور کلاس روم کو تعیناتی کی اکائی سمجھتا ہے، فرض کرتی ہے۔ سند کی تدریس ایسے سیکھنے والوں کا فرض کرتی ہے جو اپنے اوقات خود طے کرتے ہیں اور کورس کو اکائی سمجھتے ہیں۔ [[higher-ed|اعلیٰ تعلیم]] وسیع تر framework ہے — [[governance|AI گورننس]]، [[educational-development|فیکلٹی تربیت]]، خریداری اور [[professions-education|پیشہ ورانہ پروگرام]] — اور grading accuracy اور [[educational-policy-ai|اداروی پالیسی]] پر زیادہ تر شواہد وہیں ہیں۔ [[graduate-education|گریجویٹ تعلیم]] کام کی اکائی کو کورس کام سے supervised research کی طرف بدلتی ہے، جہاں سوال فیصلہ بن جاتا ہے۔ [[education-levels|تعلیم کی سطحیں]] تمام بند کا مکمل سلسلہ پیش کرتی ہے۔
 
 ## عمل کے لیے مضمرات
 

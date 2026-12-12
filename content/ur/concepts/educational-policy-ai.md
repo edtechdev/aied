@@ -13,9 +13,9 @@ confidence: high
 institutions: [governance, regulation]
 assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
-updated: "2026-12-11T00:09:00-05:00"
+updated: "2026-12-12T16:57:00-05:00"
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

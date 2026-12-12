@@ -7,7 +7,7 @@ confidence: high
 methods: [research-methods-aied]
 updated: "2026-11-24T19:40:00-05:00"
 translation_of: "concepts/executive-function"
-source_updated: "2026-11-24T08:05:00-05:00"
+source_updated: "2026-12-04T18:30:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -77,11 +77,15 @@ Ayasrah اور ساتھیوں نے 18 ماہرین، اساتذہ اور طلب�
 
 یہ نتیجہ اس بات کی تنبیہ کرتا ہے کہ ایگزیکٹو فنکشن کو ایک ہی چیز نہ سمجھا جائے۔ Task-switching نے ایک دشوار سماجی صورت میں کارکردگی کی پیش گوئی کی۔ inhibition اور self-reported regulation نے نہیں۔ نمونہ چھوٹا تھا اور tier analysis نے تین سطحوں کو جمع کر دیا، اس لیے یہ ایک اشارہ ہے، مقرر شدہ اثر نہیں۔
 
+بچوں اور بالغوں کو ایک ہی ChatGPT task دیا گیا تو اُن کے control networks کے متحرک ہونے میں فرق رہا — frontoparietal–salience coupling بالغوں میں زیادہ مضبوط تھی اور صرف وہیں creativity کے ساتھ چلی، حالانکہ سکینر سے باہر ناپی گئی creativity دونوں گروہوں میں یکساں تھی ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus وغیرہ (2026)]])۔ ایک task score ہر عمر میں ایک ہی سطح پر بیٹھ سکتا ہے جبکہ اُس کے پیچھے کی executive machinery ابھی بن رہی ہو۔
+
 ## تعاون، accommodation اور اخلاقی فریم
 
 [[deep-adhd-ai-cognitive-emotional-ethical-2026|Deep، Ghosh اور Natoli]] کے 28 مطالعوں کا جائزہ ADHD والے کالج طلبہ کے لیے AI کو diagnostic کے بجائے support gap کے طور پر لیتا ہے۔ ٹول explainable classifiers سے لے کر adaptive planners اور conversational agents تک ہیں۔ جائزہ promise اور ایک حد رپورٹ کرتا ہے: ایک pupillometric model نے AUROC 0.856 حاصل کیا، جبکہ ایک SVM classifier نے 66.1 سے 68.8 فیصد accuracy، clinical use کی ضرورت سے کم۔
 
 ان کی اخلاقی بحث ADHD سے آگے جاتی ہے۔ Accommodation، privacy، consent اور over-reliance ایک ہی سوال سے ہیں۔ ایک ٹول جو اچھی compensation کرتا ہے وہ مشق کو ہٹا سکتا ہے جو صلاحیت بناتی، اور جو سیکھنے والا یہ سمجھنے سے سب سے کم قادر ہے وہ اکثر وہی ہے جسے compensation کی سب سے زیادہ ضرورت ہے۔ یہ سہارے کو periodic unaided work کے ساتھ جوڑنے کی دلیل ہے، سہارا روکنے کی نہیں۔
+
+accommodation کا فریم شاذ و نادر ہی interface تک پہنچتا ہے، حالانکہ demand interface ہی طے کرتا ہے۔ Copilot میں خلاصہ کرنے والے neurodivergent طلبہ نے طویل نشستوں کو ”a scrolling nightmare“ کہا اور یہ کھو دیا کہ ہر گفتگو کے دھاگے میں کیا تھا — ایسی friction جسے اُنہوں نے design کی ناکامی کہا جو اُنہیں سزا دیتی ہے، ذاتی کمی نہیں ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff، Dommett اور Compton (2027)]])۔ دھاگوں کے پار اپنی جگہ برقرار رکھنا working memory کا کام ہے، اور ایسا interface جو یہ سیکھنے والے پر چھوڑ دے، اُس سے پلیٹ فارم کے ڈھانچے کی قیمت وصول کرتا ہے۔
 
 ## مفروضہ کدھر جا رہا ہے
 

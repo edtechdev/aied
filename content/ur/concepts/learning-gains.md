@@ -11,9 +11,9 @@ connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-12T16:57:02-05:00"
 translation_of: "concepts/learning-gains"
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:

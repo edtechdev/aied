@@ -6,9 +6,9 @@ pedagogy: [professional-training, self-regulated-learning, scaffolding, metacogn
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
-updated: "2026-11-24T19:40:00-05:00"
+updated: "2026-12-12T16:55:00-05:00"
 translation_of: "concepts/graduate-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 ایک چمکیلی پیداوار پہلے اس بات کی معقول شہادت سمجھی جاتی تھی کہ اس کے مصنف کو کام کا علم ہے۔ [[generative-ai|GenAI]] اُس اندازے کو توڑتا ہے، اس لیے جواب یہ رہا ہے کہ پیداوار کی policing کے بجائے اُن ماحول کو دوبارہ ڈیزائن کیا جائے جہاں reasoning نظر آتا ہے۔
 
 - **ریسرچ اجلاس reasoning کو ظاہر کرنے کے لیے ڈیزائن کیا جا سکتا ہے۔** Prunuske اور Adams-Phillips laboratory meetings کے لیے تین windows تجویز کرتے ہیں: [[metacognition|میٹا کوگنیشنی]] calibration، conceptual explanation اور collaborative sensemaking، ہر ایک diagnostic questions کے ساتھ۔ ان کا illustrative case ایک AI summary ہے جس نے incubator logs کبھی نہیں دیکھے، اور ایک ٹیکنیشن جو خاموش رہا۔ یہ ایک perspective piece ہے جس میں کوئی ڈیٹا نہیں ([[prunuske-cognitive-windows-research-meetings-2026|Prunuske and Adams-Phillips, 2026]])۔
-- **disclosure records use کا نشان دیتے ہیں، warrant نہیں۔** Mirończuk routine delegation کو [[cognitive-offloading|علمی delegation]] سے الگ کرتا ہے، جہاں کوئی output اس بات کو شکل دیتا ہے کہ کون سے دعوے یا methods حساب میں لیے جاتے ہیں۔ Analyzed journals میں تقریباً 70% کے پاس [[educational-policy-ai|AI policies]] ہیں، پھر بھی 2023 کے بعد publications میں 约 0.1% میں explicit disclosure ([[authorial-warrant-ai-supported-scholarship-2026|Mirończuk, 2026]])۔
+- **disclosure records use کا نشان دیتے ہیں، warrant نہیں۔** Mirończuk routine delegation کو [[cognitive-offloading|علمی delegation]] سے الگ کرتا ہے، جہاں کوئی output اس بات کو شکل دیتا ہے کہ کون سے دعوے یا methods حساب میں لیے جاتے ہیں۔ Analyzed journals میں تقریباً 70% کے پاس [[educational-policy-ai|AI policies]] ہیں، پھر بھی 2023 کے بعد publications میں تقریباً 0.1% میں explicit disclosure ([[authorial-warrant-ai-supported-scholarship-2026|Mirończuk, 2026]])۔
 - **ملکیت پیداوار کی نوعیت سے الگ ناپی جا سکتی ہے۔** Rothwell product quality، provenance، demonstrated capability اور learning as change کو الگ کرتا ہے، پھر cognitive ownership کو آٹھ indicators پر تعریف کرتا ہے۔ اس کے mutual evaluation میں طلبہ پہلے evaluate کرتے ہیں، [[teacher-role|اساتذہ]] آزادانہ، اور اختلاف inquiry کا موضوع بنتا ہے ([[assessing-learning-when-ai-produces-product-2026|Rothwell, 2026]])۔
 - **process evidence collection میں وسعت دیتا ہے، interpretation میں نہیں۔** 13 ہفتے کے postgraduate [[engineering-education|انجینئرنگ]] یونٹ نے 87 طلبہ کی 17 teams میں چھ evidence channels چلائیں۔ Collection بیشتر خودکار تھی؛ channels کو جوڑنا ہاتھ سے رہا، اور آٹھ منٹ کے مظاہرے کے بعد دو منٹ کا سوال team-level تشریح پیدا کرتا تھا، individual نہیں ([[shakiba-ai-engineering-competence-assessment-2026|Shakiba, 2026]])۔
 - **traces متن کا کون لکھا اور کون داخل کیا اسے الگ کرتے ہیں۔** DraftTrace نے 81 گریجویٹ NLP طلبہ کا موازنہ 81 [[llm|بڑے لینگویج ماڈلز]]-generated اور 11 copy-typed sessions سے کیا۔ Classroom prose نے Flesch reading ease پر 52.8 اسکور کیا، 38.4 کے مقابلے میں، typed 27.5 الفاظ فی منٹ کے مقابلے میں 49، اور 100 حروف پر 12.5 revisions کے مقابلے میں 2.7۔ Copy-typing صرف تب ظاہر ہوئی جب دونوں views ایک ساتھ پڑھے گئے ([[drafttrace-ai-writing-analytics-2026|Chandarana, 2026]])۔
@@ -70,13 +70,13 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 
 یہی پتلائی متعلقہ میدانوں میں نظر آتی ہے: [[medical-education|طبی تعلیم]] 153 reports شامل کرتی ہے جن میں 13 follow-up signals ہیں، اور forensic science میں 21 studies ہیں، تین میں educational evidence اور کسی میں forensic students نہیں۔
 
-Business programs سب سے واضح trials فراہم کرتے ہیں۔ ایک online MBA module میں structured [[intelligent-tutoring|AI tutor]] نے holdout کے مقابلے میں 55 میں سے 6.63 points اضافے کیے، جبکہ voice اور text learning-equivalent تھے اور voice کی قیمت 2.8 گنا زیادہ تھی۔ ایک pre-class rehearsal partner نے 759 MBA طلبہ میں بعد کی participation 约 31% بڑھائی، مگر صرف دوسرے استعمال کے بعد۔
+Business programs سب سے واضح trials فراہم کرتے ہیں۔ ایک online MBA module میں structured [[intelligent-tutoring|AI tutor]] نے holdout کے مقابلے میں 55 میں سے 6.63 points اضافے کیے، جبکہ voice اور text learning-equivalent تھے اور voice کی قیمت 2.8 گنا زیادہ تھی۔ ایک pre-class rehearsal partner نے 759 MBA طلبہ میں بعد کی participation تقریباً 31% بڑھائی، مگر صرف دوسرے استعمال کے بعد۔
 
-## داخلہ اور assessment integrity
+## داخلہ اور جانچ کی دیانت
 
 داخلہ کا مضمون وہ جگہ ہے جہاں AI [[writing-education|لکھنا]] ایک فیصلے سے ملتا ہے جس کے ساتھ ایک عدد جڑا ہے۔ چھ cycles میں ایک US public policy ماسٹرز پروگرام کے 7,462 applications میں ان applicants کا حصہ جن میں سے کم از کم ایک مضمون primarily AI-written قرار دیا گیا 2023 میں 21.8% سے 2024 میں 45.1% اور 2025 میں 56.1% تک بڑھا، بین الاقوامی applicants میں 69.3% بمقابلہ مقامی 38.6%۔ ہر flagged essay admission probability میں 1.5 percentage point کم تھا، اور essay quality کو برقرار رکھنے پر 2.6 points۔ پروگرام نے چھانا نہیں؛ پانچ admissions officers نے AUC 0.70 پر AI لکھنا شناخت اور وہ جو انہوں نے AI-generated سمجھا اسے کم ریٹ کیا، اس لیے penalty judgment کے ذریعے چلی، enforcement کے نہیں ([[ai-written-admissions-essays-penalized-2026|Isley, 2026]])۔
 
-پروگراموں کے اندر زیادہ پیداواری جوابات process کو observable بناتے ہیں۔ ایک postgraduate business unit میں پانچ semesters کا teamwork framework ہر team کے ساتھ 30 منٹ کا اجلاس، فی شخص reflective form، اور نویں ہفتے کی conversation استعمال کرتا تھا جس میں ہر طالب علم نے اپنے حصے کی وضاحت کی۔ اس کا mark gain ناپا گیا ہے؛ misconduct کم ہوئی کا دعوی تعداد کے بغیر asserted ہے۔ ایک graduate research-methods course نے working teachers کے لیے prohibition کی جگہ documented [[socratic-method|سوکریٹک مکالمہ]] رکھا اور چھ semesters میں 约 440 طلبہ پر 96% checkpoint completion حاصل کی۔
+پروگراموں کے اندر زیادہ پیداواری جوابات process کو observable بناتے ہیں۔ ایک postgraduate business unit میں پانچ semesters کا teamwork framework ہر team کے ساتھ 30 منٹ کا اجلاس، فی شخص reflective form، اور نویں ہفتے کی conversation استعمال کرتا تھا جس میں ہر طالب علم نے اپنے حصے کی وضاحت کی۔ اس کا mark gain ناپا گیا ہے؛ misconduct کم ہوئی کا دعوی تعداد کے بغیر asserted ہے۔ ایک graduate research-methods course نے working teachers کے لیے prohibition کی جگہ documented [[socratic-method|سوکریٹک مکالمہ]] رکھا اور چھ semesters میں تقریباً 440 طلبہ پر 96% checkpoint completion حاصل کی۔
 
 [[automated-assessment|خودکار grading]] احتیاط سے داخل ہو رہی ہے۔ چار LLMs نے دو انسانی examiners کے مقابلے میں 32 anonymized ماسٹرز public health essay exams grade کیے۔ بہترین نے thinking mode میں weighted kappa 0.718 حاصل کیا، مگر پانچ دنوں میں اہی papers دوبارہ grade کرنے پر Krippendorff alpha 0.625، اور کوئی ماڈل scale کے extremes پر قابلِ اعتماد نہیں رہا۔
 
@@ -86,7 +86,7 @@ employability ادب زیادہ تر وعدہ ہے۔ 46 publications کے synthe
 
 literacy construct پیمائش سے زیادہ specified ہے۔ Zhi، Yang اور Huang نے 14 professors کے انٹرویو لیے جو ماسٹرز اور ڈاکٹریٹ طلبہ کی نگرانی کرتے ہیں، اور پانچ dimensions نکالے، cognitive foundation اور operational skills سے لے کر [[critical-thinking|بلند تفکر]]، metacognitive reflection اور ethical responsibility تک۔ ان کا 15-item scale 308 گریجویٹ طلبہ پر fit ہوا، مگر ہر indicator ایک self-report item ہے ([[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi, 2026]])۔
 
-نگرانوں کے لیے دو [[curriculum-design|نصاب]] findings اہم ہیں۔ 36 US health AI programs میں 80.6% نے [[ethics|اخلاقیات]] پڑھایا اور 22.2% نے data provenance اس سطح پر پڑھایا جو مصنفین نے طے کی، اور 76.1% نامزد instructors computational disciplines سے تھے بمقابلہ social sciences یا [[humanities-education|انسانیات]] سے 3.3%۔ چین کے 1,157 گریجویٹ طلبہ میں functional GenAI dependence زیادہ [[self-report-measures|self-reported]] تحقیقی [[creativity|تخلیقیت]] (β = 0.457) کے ساتھ existential dependence (β = 0.147) سے کہیں زیادہ مضبوطی سے تھا، اور critical thinking نے functional pathway کا 约 85% رکھا۔
+نگرانوں کے لیے دو [[curriculum-design|نصاب]] findings اہم ہیں۔ 36 US health AI programs میں 80.6% نے [[ethics|اخلاقیات]] پڑھایا اور 22.2% نے data provenance اس سطح پر پڑھایا جو مصنفین نے طے کی، اور 76.1% نامزد instructors computational disciplines سے تھے بمقابلہ social sciences یا [[humanities-education|انسانیات]] سے 3.3%۔ چین کے 1,157 گریجویٹ طلبہ میں functional GenAI dependence زیادہ [[self-report-measures|self-reported]] تحقیقی [[creativity|تخلیقیت]] (β = 0.457) کے ساتھ existential dependence (β = 0.147) سے کہیں زیادہ مضبوطی سے تھا، اور critical thinking نے functional pathway کا تقریباً 85% رکھا۔
 
 ## رابطے
 
@@ -111,6 +111,12 @@ literacy construct پیمائش سے زیادہ specified ہے۔ Zhi، Yang او
 - AI کے بارے میں فیصلہ کرنے سے پہلے طے کریں کہ personal essay کیا ناپتا ہے؛ اگر authenticity اہم ہے تو writing ایسی conditions میں assess کریں جنہیں applicant delegate نہیں کر سکتا۔
 - [[ai-detection|شناخت]] کے contracts کی جگہ process evidence رکھیں: supervised conversations، per-person reflections، اور ایسے defenses جو ہر امیدوار سے اپنے حصے کی وضاحت مانگیں۔
 
+## GenAI ڈاکٹریٹ کی نشوونما میں
+
+ڈاکٹریٹ پروگرام GenAI کو بیک وقت دو سمتوں میں اپناتے ہیں — ایک تحقیقی آلے کے طور پر، اور ایک ایسی چیز کے طور پر جسے امیدواروں کو سکھانا بھی ہوتا ہے — اور کیوبا میں 2026 کے ایک شراکتی عملی تحقیقی مطالعے نے جانچا کہ کیا ایک ہی ترتیب دونوں کام کر سکتی ہے۔ چونتیس ڈاکٹریٹ امیدوار، جو خود بھی پڑھاتے تھے، ایک ہی مربوط ماڈل (Dr. I.D.E.A. ماڈل) پر کام کر گزرے جس میں تحقیقی، AI کی معاونت والی ڈیجیٹل اور تخلیقی-تدریسی قابلیتیں ایک ہی مستند کام پر برتی گئیں۔ سب 34 نے GenAI کو کسی کورس میں شامل کیا، 26 نے کم از کم تین ہفتوں تک دستاویزی نئی تشکیل جاری رکھی، اور 25 فالو اپ کے وقت بھی AI کی معاونت والی مشق استعمال کر رہے تھے ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez اور Estrada Molina، 2026]])۔
+
+خود اعلان کردہ قابلیت کے اضافے (d = 1.69 سے 2.10) کو موازنہ گروہ کے بغیر محسوس تبدیلی سمجھنا چاہیے؛ پائیدار شراکت اُس عملی پرت میں ہے — مل کر بنائی گئی استعمال کی اقسام، ہر فرد کا AI-استعمال کا رجسٹر، اور اشاریہ شدہ ڈیٹا بیسوں میں لازمی تصدیق۔
+
 ## عام غلط فہمیاں
 
 - **"AI decision support کلینکل judgment سکھاتا ہے۔"** Pathology مطالعے نے accuracy annotations ظاہر ہوئے ہوئے ناپی، fixed unaided-then-assisted order میں، اور 3.9% درست diagnoses الٹنے پر پایا۔ Retention کی جانچ نہیں ہوئی۔
@@ -120,9 +126,3 @@ literacy construct پیمائش سے زیادہ specified ہے۔ Zhi، Yang او
 - **"AI facilitator کو بلا cost کے جگہ لے سکتا ہے۔"** AI-led problem-based learning میں multiple-choice gains برابر تھے، مگر critical thinking اور group process برابر نہیں رہے، اور surveyed faculty میں صرف 15.8% نے کوئی AI-use policy لکھی۔
 
 - **"گریجویٹ [[ai-literacy|AI خواندگی]] کا مطلب ٹول proficiency ہے۔"** گریجویٹ framework cognitive foundation، operational skills، higher-order thinking، metacognitive reflection اور ethical responsibility کو الگ کرتا ہے۔
-
-## GenAI ڈاکٹریٹی نشوونما میں
-
-ڈاکٹریٹ پروگرام GenAI کو دو سمتوں میں ایک ساتھ adopt کرتے ہیں — research instrument کے طور پر اور ایک شے کے طور پر جسے candidates کو سکھانا ہے teach with — اور Cuba میں 2026 کے ایک participatory action research مطالعے نے جانچا کہ ایک sequence دونوں کام کر سکتی ہے۔ 34 doctoral candidates جو خود پڑھاتے بھی تھے نے ایک integrated model (Dr. I.D.E.A. model) میں کام کیا جس میں research، AI-supported digital اور creative-pedagogical competencies ایک ہی authentic task پر مشق ہوئیں۔ سب 34 نے GenAI کو ایک کورس میں شامل کیا، 26 نے کم از کم تین ہفتوں تک documented redesign جاری رکھی، اور 25 follow-up پر بھی AI-supported practice استعمال کر رہے تھے ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez اور Estrada Molina، 2026]])۔
-
-self-reported competence gains (d = 1.69 سے 2.10) کو comparison group کے بغیر perceived change کے طور پر پڑھا جائے؛ durable contribution operating layer ہے — co-constructed use categories، individual AI-use logbooks، اور indexed databases میں mandatory verification۔

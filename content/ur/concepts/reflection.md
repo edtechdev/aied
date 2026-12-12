@@ -1,7 +1,7 @@
 ---
 title: "عکاسی"
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-12T16:57:45-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: "concepts/reflection"
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ connected_articles: [structured-reflection-ai-explanatory-feedback-2026, 5p-refl
 دیگر عکاسی کو جانچ کے نظام کے اندر رکھتے ہیں۔ [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha and Hidayat (2026)]] منظم عکاسی کو بعد میں شامل کیے جانے والے اضافے کے بجائے ایسی زندہ خوراک بناتے ہیں جو اگلے فیڈبیک چکر کو از سرِ نو کیلیبریٹ کرتی ہے۔ [[pedlow-genai-selfassessment-2026|Pedlow and Maldon (2026)]] رہنمائی والی عکاسی کو سمسٹر سے پہلے اور بعد کے [[self-assessment|خود جانچ]] کے اندر رکھتے ہیں، بطور [[academic-integrity|دیانت]] اور GenAI کے ساتھ اخلاقی اعتماد کے راستے۔
 
 سب سے کارآمد انتباہ [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard and Prilop (2026)]] کی طرف سے آتا ہے، جن کے ڈنمارک کے آٹھ اعلیٰ ثانوی اسکولوں (59 اساتذہ، 48 طلبہ) میں سال بھر کے مطالعے نے چار GenAI طرزِ عمل — وضاحت، تخلیق، تحریک، بہتری — کو گیارہ عملوں میں پھیلتے پایا، جن میں سے ہر ایک عکاسی والی سوچ کو سہارا بھی دے سکتا ہے اور اُس کی جگہ بھی لے سکتا ہے۔
+
+ایک پیدا کردہ تصویر خلا کو بھرنے کے بجائے نظر آنے والا بنا سکتی ہے۔ [[al-muhtadi-ai-reflective-visuals-assessments-2026|دس پہلے سال کے طلبہ کے ایک تلاشی مطالعے]] میں، جنھوں نے AI سے پیدا کردہ بصری مواد کے ساتھ عکاسی والے اسائنمنٹس کی مثال دی، طلبہ نے بتایا کہ قدر پرامپٹ دینے، کسی ناقص یا غلط تصویر کو پرکھنے، اور نظرثانی کے چکر میں تھی، خود تصویر میں نہیں، اور اکثر ناکام کوشش ہی وہ چیز تھی جس نے کوئی غلط فہمی سامنے لائی۔ یہ مطالعہ چھوٹا ہے، ایک ہی کورس کا ہے اور طلبہ کے بیانات پر مبنی ہے، اس لیے یہ سیکھنے کے بارے میں دعوے کے بجائے ڈیزائن کے مفروضے کی حمایت کرتا ہے: مصنوع اُس وقت کارآمد ہوتا ہے جب تصحیح ہی اسائنمنٹ ہو۔
 
 ## AI عکاسی کا ساتھی نادیدہ طور پر ناکام ہو سکتا ہے
 

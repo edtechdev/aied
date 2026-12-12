@@ -5,9 +5,9 @@ type: concept
 research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-12T16:56:05-05:00"
 translation_of: "concepts/design-based-research"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ DBR کوئی واحد ڈیزائن نہیں بلکہ ایک تکراری حلق�
 4. **بہتری** — ڈیٹا کا تجزیہ، ڈیزائن کی نظرثانی اور تکرار (اکثر کئی چکروں میں)۔
 5. **نظریے اور شے کی پیداوار** — بیک وقت ایک قابلِ استعمال مداخلت اور عام کرنے کے قابل ڈیزائن اصول یا تصدیق شدہ ماڈل پیدا کرنا۔
 
-AIEd کی معیاری مثال [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) ماڈل کا مطالعہ]] ہے، جس نے چار مرحلوں والا DBR چکر چلایا — ضرورت کا تجزیہ، ماڈل کا ڈیزائن، انڈونیشیائی انڈر گریجویٹ طلبہ کے ساتھ آٹھ ہفتوں کا کلاس روم عمل درآمد، اور ماڈل کی بہتری — اور چار مرحلوں والے سیکھنے کے چکر پر تکرار کی (مسئلے کی نشان دہی → AI کی معاونت والی [[collaborative-learning|باہمی]] کھوج → باہمی [[problem-solving|مسئلہ حل کرنا]] → غور و فکر اور پیشکش)۔
+AIEd کی معیاری مثال [[ai-assisted-collaborative-learning-model-dbr|AI-Assisted Collaborative Learning (AACL) ماڈل کا مطالعہ]] ہے، جس نے چار مرحلوں والا DBR چکر چلایا — ضرورت کا تجزیہ، ماڈل کا ڈیزائن، انڈونیشیائی [[undergraduate-education|انڈر گریجویٹ]] طلبہ کے ساتھ آٹھ ہفتوں کا کلاس روم عمل درآمد، اور ماڈل کی بہتری — اور چار مرحلوں والے سیکھنے کے چکر پر تکرار کی (مسئلے کی نشان دہی → AI کی معاونت والی [[collaborative-learning|باہمی]] کھوج → باہمی [[problem-solving|مسئلہ حل کرنا]] → غور و فکر اور پیشکش)۔
 
 ## DBR علمی ذخیرے میں کیسے نظر آتی ہے
 
