@@ -1,13 +1,13 @@
 ---
 title: "Modellierung der Lernenden und adaptive Instruktion"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T16:23:25-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ Diese Konzepte beantworten „was weiß, fühlt und braucht diese lernende Perso
 Die Studie von [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] illustriert, dass treue Repräsentation nicht die komplexeste Modellfamilie verlangt: ein leichtes, intrinsisch interpretierbares Entscheidungsbaum-Modell der Studierenden — gebaut aus Merkmalen der Interaktion mit Kursinhalten statt aus reicher Telemetrie — sagt modulweisen Fortschritt in groß angelegten Online-[[cs-education|Programmier]]kursen voraus (85–91% Genauigkeit) und trennt desengagiert-gefährdete, desengagiert-aber-erfolgreiche und engagierte Hochleister-[[student-engagement|Engagement]]profile, was [[learning-analytics|Learning-Analytics]]-Frühwarnung im großen Maßstab stützt.
 
 Ein prädiktives Lernendenmodell kann auf der Struktur der Einschreibung ruhen statt auf Spurdaten: TRACE kodiert jedes Semester als ungeordneten Korb von Kursen und sagt Kursmenge und Noten gemeinsam voraus, was den Notenvorhersagefehler auf 0.1339 MAE senkt — 46.4% unter einem Nur-Noten-Modell —, über 5,326 Studierende und zehn Jahre ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+Das Merkmalsset ist selbst eine Modellierungsentscheidung, kein Vorverarbeitungsschritt. Auf den Kursinteraktionslogs der Open University (28.785 Studierende, 22 Kurse) half es nur, wenn eine genetische Suche sie auswählte, die Ressourcen eines Kurses in der letzten Phase auf 20 von durchschnittlich 286.91 zu reduzieren. Ein abstimmendes Ensemble aus fünf Selektoren fiel in der frühen und der letzten Phase mindestens 2% unter die Basislinie mit allen Ressourcen, während der genetische Selektor diese Basislinie um 5% bis 10% schlug. Der genetische Weg erreichte zudem spät im Kurs etwa 70% Genauigkeit über vier Kategorien gegenüber etwa 50% früh ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu und Remolar (2026)]]). Zwei Auswahlmethoden auf denselben Logs erzeugten unterschiedliche Sichten darauf, welche Ressourcentypen zählen, sodass die Merkmale eines Lernendenmodells die Annahmen des Selektors ebenso tragen wie die Struktur des Kurses.
 
 Modelle der Studierenden können auch rein aus Verhaltensspuren gebaut werden und dennoch Anpassung stützen. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] leiteten drei Engagementprofile — Beobachtung, Konstruktion und Exploration — aus den Clickstreams von 315 Online-Lernenden ab, die 822 ökologische Modelle in VERA bauten, ohne jede demografische oder kontextuelle Daten, und zeigten, dass diese Profile die Modellqualität vorhersagen (Exploration erzeugt die komplexesten und vielfältigsten Modelle, während Beobachtung von kopierten statt originalen Modellen dominiert wird). Solche Charakterisierungen auf Engagementebene sind die grobkörnigen Studierendenmodelle, die die [[adaptive-learning|Adaptive-Instruktion]]-Schicht konsumieren kann, um Feedback zu zielen.
 

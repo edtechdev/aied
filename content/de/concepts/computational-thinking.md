@@ -1,7 +1,7 @@
 ---
 title: Informatisches Denken
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T16:20:31-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ Ein zentrales Ziel für CT in der KI-Ära ist, Studierende und Lehrende über *p
 Die neue meta-analytische Evidenz schärft dieses Bild. [[astor-computational-thinking-meta-review-2026|Ein Meta-Review von 128 CT-Systematischen Reviews]] findet, dass das Feld auf einer einheitlichen Definition von CT als Schlussfolgern mit abstrakten Modellen konvergiert, die rechnerische Schritte und Algorithmen nutzen, um Probleme zu lösen – genau die Art von Modellbau- (statt Antwortenkonsum-)Denken, die produktionsorientiertes Lernen verlangt. [[tsingidou-ct-robotics-kindergarten-2026|Forschung zu CT und Robotik im Kindergarten]] zeigt, dass selbst Lernende in der frühen Kindheit durch spielbasiertes Bauen mit Robotern Produzierende werden, mit problembasiertem Lernen, [[storytelling-in-education|Storytelling]] und Scaffolding – ein entwicklungsbezogener erster Schritt hin dazu, Technologie als etwas zu sehen, das man konstruiert, nicht nur bedient. Und [[solving-vs-evaluating-genai-solutions|Forschung zu Bewertung und Kritik]] zeigt, dass CT durch das Beurteilen und Debuggen fehlerhafter KI-Lösungen geübt werden kann – eine produzierende Haltung gegenüber KI-Ausgabe, die der Falle des passiven Konsums widersteht.
 
 Die praktische Konsequenz ist, dass CT-Unterricht so gestaltet werden sollte, dass Lernende *Dinge mit KI machen* – Modelle verfassen, Agenten bauen, Artefakte konstruieren und KI-Ausgabe kritisieren –, statt fertige Lösungen zu erhalten. Das vertieft sowohl CT als auch baut [[ai-literacy|KI-Kompetenz]] als partizipatorische und kreative statt bloß konzeptuelle auf. Lehrkräfte brauchen wiederum Unterstützung, um von der Nutzung von KI-Werkzeugen zum Gestalten KI-erweiterter Lernaktivitäten überzugehen (siehe [[teacher-role|Lehre]] und [[professional-training|berufliche Weiterbildung]]).
+
+Die Unterscheidung CT 1.0 / CT 2.0 ist eine Designprüfung für solche Kurse. Die Rahmung von Tedre und Kolleginnen und Kollegen aus dem Jahr 2021 behält den regelbasierten Kern — Abstraktion, Dekomposition, Algorithmen — und ergänzt datengetriebene Praktiken: Daten bereinigen und kennzeichnen und dann ein Modell für einen Zweck trainieren. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] bauten ein fünfwöchiges Modul der Lehrkräftebildung, das beide Hälften über zehn Aktivitäten abdeckte — Scratch und Zoombinis, einen Finch-Roboter, Code.orgs AI for Oceans, Teachable Machine, Ethik-Debriefings —, und es hob das Selbstvertrauen von 39 angehenden Grundschullehrkräften im Unterrichten von KI deutlich, während ihr Glaube, dass Unterricht die Ergebnisse von Schülerinnen und Schülern verändert, unverändert blieb. Ein Modell zu produzieren und jemand anderen zu lehren, eines zu produzieren, erweisen sich als getrennte Kompetenzen, und ein Modul kann die erste vermitteln, ohne die zweite zu berühren.
 
 Die Wiederverwendung der Modelle anderer gehört zur produzierenden Haltung: die Implementierung eines veröffentlichten KI-Modells – Auswahl, Installation, Ausführung und Validierung – kann als erlernbare, strukturierte Fähigkeit gelehrt werden, mit einem Ausweichweg für jeden antizipierten Fehler; und drei BSc-[[chemistry-education|Chemiestudierende]] ohne Programmierhintergrund reproduzierten und erweiterten innerhalb von vier Monaten ein Vorhersagemodell für Enzym-Substrat-Wechselwirkungen ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Vertrauenskalibrierung
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-12T16:24:05-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ Die Instrumentenentwicklung beginnt, diese Messlücke direkt anzugehen: [[nazare
 Unkalibriertes Vertrauen nimmt zwei Formen an. **Übervertrauen** (KI-Ausgabe ohne Verifikation akzeptieren) erzeugt die unkritische Akzeptanz, die in der Forschung zu [[cognitive-offloading|übermäßiger Abhängigkeit]] und [[cognitive-offloading|kognitiver Entlastung]] dokumentiert ist, und verstärkt das [[hallucination-risk|Halluzinationsrisiko]] selbstbewusster Fehler. **Untervertrauen** (KI gänzlich meiden) verzichtet auf legitime Vorteile. Beides stammt aus derselben Wurzel: auf Anschein statt auf Evidenz beruhendes Vertrauen. Forschung zu [[misconceptions|Fehlvorstellungen]] zeigt, dass Studierende oft zu Übervertrauen tendieren, weil sie annehmen, eine KI, die „richtig klingt“, sei richtig.
 
 Höheres Vertrauen kauft kein besseres Urteil: unter 432 Studierenden im Grundstudium, die Python-Probleme mit genauen und absichtlich irreführenden KI-Vorschlägen lösten, sagte größeres Vertrauen *geringere* angemessene Verlassenheit voraus (r = -.42), Studierende akzeptierten 86.03% der irreführenden Empfehlungen, und die Beziehung wurde durch [[ai-literacy|KI-Kompetenz]] und Bedürfnis nach Kognition moderiert ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+Kalibrierung hat auch eine zeitliche Gestalt, die Einzelrunden-Maße verfehlen. In [[vals-ai-teen-conversation-safety-2026|Vals AIs Evaluation (2026)]] von 648 simulierten Teenager-Gesprächen enthielten 111 der 178 scheiternden Gespräche noch immer eine korrekte frühe Überweisung an eine Ärztin oder einen Arzt oder eine vertrauenswürdige erwachsene Person. Die unsichere Antwort kam im Median fünf Antworten später. Eine bewertende Person oder eine Leserin, die einen einzelnen Austausch herausgreift, kann daher ein kalibriertes Modell nicht von einem unterscheiden, das sich aus einer Grenze herausredet.
 
 Die Reihenfolge der Urteilsbildung ist ebenso wichtig wie die Gewohnheit. In einem Experiment zur Sicherheitsaufsicht mit 416 Bewertenden, die 3.957 Items beurteilten, sank die Genauigkeit der Bewertenden bei den Items, die das Modell falsch beantwortete, von 36,7 % auf 20,6 %, wenn Modellkandidaten angezeigt wurden, bevor die Person eine Antwort erfasste, während die Genauigkeit bei den Items, die das Modell richtig beantwortete, um 7,3 Punkte stieg ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Eine Verifikation, die erst nach dem Lesen der Antwort erfolgt, ist eine Prüfung der Übereinstimmung, nicht der Richtigkeit.
 

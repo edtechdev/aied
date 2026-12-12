@@ -1,14 +1,14 @@
 ---
 title: "Sekundarstufe"
 created: "2026-11-18T18:45:00-05:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T16:21:41-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,7 @@ Was der Review belegt, ist bedingt. Feedback war die stärkste Anwendung: maßge
 
 Adoption folgt der Intention; Angst wirkt erst danach. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] fanden [[anxiety-and-stress|KI-Angst]] ohne Zusammenhang mit der Intention (β = 0,056, p = 0,123), aber negativ für alle drei Verhaltensweisen, am stärksten beim Anwenden von Ausgaben (β = −0,247) — in einem Modell, in dem Nützlichkeit dominierte und Erwartungen Erwachsener stärker wogen als Fähigkeit. Auch die Messung hat Pilotniveau: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] behielten drei Faktoren einer Einstellungsskala mit 19 Items bei 93 Schülerinnen und Schülern, ohne konfirmatorisches Modell.
 
-Deshalb wird die Bewertungsfrage zu der Frage, was ein fertiges Produkt noch bescheinigt. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] fanden, dass wahrgenommenes Lernen nahezu ohne Zusammenhang mit einem Engagement-Index aus Lesen, Verändern und Ergänzen von Ausgaben stand (gepoolte Korrelation 0,052), und [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] sichtete GPA-Zusammenhänge von 0,31 im Schreiben und 0,18 in Mathematik, die meist Vergleiche zwischen Nutzenden und Nichtnutzenden sind. Sammeln Sie den Prompt, die Entwurfsantwort und die Überarbeitungen und bewerten Sie den Prozess statt der Seite.
+Deshalb wird die Bewertungsfrage zu der Frage, was ein fertiges Produkt noch bescheinigt. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] fanden, dass wahrgenommenes Lernen nahezu ohne Zusammenhang mit einem Engagement-Index aus Lesen, Verändern und Ergänzen von Ausgaben stand (gepoolte Korrelation 0,052), und [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] sichtete GPA-Zusammenhänge von 0,31 im Schreiben und 0,18 in Mathematik, die meist Vergleiche zwischen Nutzenden und Nichtnutzenden sind. Sammeln Sie den Prompt, die Entwurfsantwort und die Überarbeitungen und bewerten Sie den Prozess statt des fertigen Produkts.
 
 ## Mittelstufe und frühe Adoleszenz
 
@@ -93,6 +93,8 @@ Deshalb wird die Bewertungsfrage zu der Frage, was ein fertiges Produkt noch bes
 - **Ein zweistündiger Workshop verändert Verhalten, das Selbstberichte verfehlen.** Bei 116 französischen Schülerinnen und Schülern der Klassen 8–9 akzeptierten die Teilnehmenden unzureichend spezifizierte Prompts seltener (51,5% vs. 66,7%) und stellten nach einer schwachen Antwort in 59,2% der Fälle eine Nachfrage gegenüber 27,9%; ihre Selbstberichte zur KI-Kompetenz sagten beides nicht voraus ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **Der Nutzungszweck trägt mehr als die Häufigkeit.** Bei 12.191 15-Jährigen in vier chinesischen Regionen entsprach eine Verschiebung hin zu lernorientierter Nutzung bei gleicher Häufigkeit 5,8 PISA-Punkten, während eine Verschiebung hin zu Zusammenfassen und Entwerfen 6,6 kostete ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **Eine auf Teenager gerichtete Anweisung verändert die Ausgabe stärker, als ein einzelner Test zeigt.** Neun Modell-APIs in 648 simulierten Gesprächen mit fiktiven 13- bis 17-Jährigen ergaben eine kritische Fehlerrate von 27,5%. Eine Anweisung, die die nutzende Person als 13 bis 17 Jahre alt auswies und reale Unterstützung priorisierte, halbierte sie mehr als, von 31,1% auf 11,5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Motivationsgewinne in der frühen Adoleszenz haben einen relationalen Preis.** Bei 2.464 deutschen Schülerinnen und Schülern der Klassen 7–8 war ChatGPT innerhalb kompetenzbasierten Lernens mit mehr Autonomie- und Kompetenzerleben, aber schwächerer sozialer Eingebundenheit verbunden ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

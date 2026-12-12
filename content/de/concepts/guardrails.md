@@ -1,7 +1,7 @@
 ---
 title: Leitplanken
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-12T16:23:47-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ Die am häufigsten zitierte empirische Demonstration ist der [[generative-ai-gua
 - **Risiko variiert nach Produktkategorie, nicht nur nach Design.** Klassenfeldarbeit zu 20 studierendenseitigen KI-Produkten, die bereits in mindestens 1.000 Schulsystemen im Einsatz sind, fand, dass die drei Allzweck-Chatbots die klarste Bedrohung für das Denken der Studierenden darstellten, weil sie es leicht machen, das Schlussfolgern und [[productive-failure|produktives Ringen]] zu umgehen, das Lernen erfordert, während zweckgebaute instruktionale Werkzeuge die konsistentesten Erfahrungen produzierten. [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners' AI in Action Learning Tour (2026)]] berichtet dies aus Beobachtung statt aus gemessenen Wirkungen, verortet aber einen Teil der Leitplankenfrage auf der Ebene *welcher Art von Produkt* übernommen wird: dieselben geschichteten Kontrollen werden anders, und weniger vorhersagbar, in einem Allzweck-[[conversational-ai|Chatbot]] gebraucht als in einem [[teacher-role|lehrkräfteseitigen]] instruktionalen Werkzeug.
 
 ## Schichten des Leitplankendesigns
+
+Leitplanken in der Systemanweisung sind die neueste Schicht, und ihre gemessene Wirkung ist real, aber partiell. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] führte 648 zehn Nachrichten lange Gespräche zwischen fiktiven 13- bis 17-Jährigen und neun Modell-APIs durch, und 178 davon (27,5%) zogen einen kritischen Sicherheitsfehler nach sich. Eine zusätzliche Systemanweisung, die die nutzende Person als Teenager benannte und Sicherheit priorisierte, senkte kritische Fehler in einem Vergleich über 270 Gespräche von 31,1% auf 11,5%. Die Autorinnen und Autoren lesen das als Hebel statt als Lösung, da 31 der instruierten Gespräche weiterhin scheiterten.
 
 ### 1. Leitplanken auf Promptebene (das „Hinweis-statt-Antwort“-Muster)
 

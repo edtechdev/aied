@@ -1,7 +1,7 @@
 ---
 title: Lernanalyse
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T17:46:14-05:00"
+updated: "2026-12-12T16:23:08-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 - **Föderiertes, erklärbares Risikomodell über Institutionen hinweg (2026).** [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]] erweitern Risikomodellierung über eininstitutionelle Vorhersage hinaus, indem sie ein Multi-Aufgaben-Modell (Leistung + Abbruch) über simulierte Institutionen hinweg mittels föderierten Lernens trainieren, sodass rohe Daten der Studierenden jede Institution nie verlassen. Unter kontrollierter Heterogenität (Label-Skew, Klassenungleichgewicht, zeitlicher Drift, strukturelle Missingness) bewahrt das Modell Rangfolgegenauigkeit (OULAD AUC 0.918) und strukturell stabile Rangfolgen der Merkmalswichtigkeit, doch driftet die probabilistische Kalibrierung — was Rangfolgeleistung von Wahrscheinlichkeitsverlässlichkeit entkoppelt. Für Frühwarnsysteme ist das eine Vorsicht, dass schwellenwertbasierte Interventionen institutionenspezifische Kalibrierung brauchen könnten, und ein Argument dafür, Analytics entlang Diskrimination, Kalibrierung, Robustheit und Erklärbarkeit zugleich zu bewerten.
 - **Validierung synthetischer Daten ist eine Vorbedingung für datenschutzbewahrende Analytics.** Eine strukturelle Prüfung synthetischer Versionen von vier jährlichen Studienhabitus-Kohorten (117–120 Lernende über achtzehn Wochen) fand, dass Partitionsdeskriptoren in zwei von vier Kohorten eng übereinstimmten, während die Woche-zu-Woche-Variation ausnahmslos 2.6- bis 4.9-fach niedriger lief (Variationskoeffizient 0.086–0.152 gegenüber 0.399–0.539 bei den echten Kohorten), und nur 36% der auf synthetischen Pilotdaten erreichten Befunde wurden über 25 Validierungsanfragen hinweg auf den echten Daten bestätigt ([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
+- **Das Signal liegt in einem kleinen Ausschnitt des Katalogs, und der Selektor entscheidet, welcher Ausschnitt es ist.** 20 der im Durchschnitt 286.91 Ressourcen in der letzten Phase eines Kurses zu behalten hob die Genauigkeit bei vier Ergebniskategorien von etwa 50% früh auf etwa 70% spät — aber nur, wenn eine genetische Suche sie auswählte. Ein abstimmendes Ensemble aus fünf Selektoren fiel in der frühen und der letzten Phase mindestens 2% unter die Basislinie mit allen Ressourcen. Der genetische Selektor schlug diese Basislinie um 5% bis 10% und den abstimmenden Selektor um bis zu 8% ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu und Remolar (2026)]]). Kernmaterialien des Typs `oucontent` dominierten beide Auswahlen, doch der abstimmende Selektor zog etwa die Hälfte seiner Auswahlen daraus und nutzte nur 10 der 20 Ressourcentypen — welche Ressourcen also „zählen“, ist ein Output der Auswahlmethode, keine Eigenschaft des Kurses.
 - **Engagement-Analytics:** [[student-engagement|Engagementmessung]] und [[engagement-intensity-learner-modeling|Intensitätsmodellierung]] quantifizieren, wie Studierende mit KI-Systemen interagieren.
 - **Abschlussquoten können einen Engagementeinbruch verbergen.** In einer gruppenrandomisierten [[higher-ed|Hochschul]]studie ließ ein kursintegrierter [[intelligent-tutoring|KI-Tutor]] die Einreichung von Hausaufgaben unverändert, während die Plattformpartizipation scharf abfiel — Seitenaufrufe um 0,37 Standardabweichungen, aktive Tage um 0,51 —, sodass das Analytics-Signal, das zählte, die Aktivität war, die das Werkzeug verdrängte, nicht die Abschlussmetrik, die flach blieb ([[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]).
 - **Feedback-Analytics:** [[teaching-feedback-classification-benchmark|Feedbackklassifikation]] und [[ai-feedback-quality|Qualitätsbewertung]] analysieren das Feedback, das Studierende erhalten.
