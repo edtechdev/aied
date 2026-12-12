@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-11-28T18:50:00-05:00"
+updated: "2026-12-12T17:19:42-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-11-28T16:29:16-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -47,6 +47,8 @@ Bu çalışmalarda üç ayrı kayıp düzeyi yinelenir ve bunlar sıklıkla birb
 
 **Rol.** Bir iş yeniden sınıflandırılır; muhakeme gerektiren parçalar makineye geçer ve kişide artık kalan kalır. [[professional-training|Uzmanlık eğitiminde]] ve [[vocational-education|mesleki eğitimde]] kayıp unutma değil, rolün günlük olarak neyi alıştırdığının değişmesidir.
 
+Rol düzeyini akademisyenler içeriden betimler. Bir Birleşik Krallık işletme okulundaki 205 personelin tamamına açık uçlu sorular soran bir ankette, 43 yanıtlayıcı kendi vakalarının yorumunu, bağlama oturtulmasını ve nihai yazarlığını elinde tutarken taslak çıkarmayı, özetlemeyi ve soru yazmayı devretti. Kaybı editoryal değil bilişsel olarak adlandırdılar: özetlemek, disipliner yargının sürdürüldüğü okumayı ortadan kaldırır ve alışkanlık hâline gelen kullanım, işin bağlı olduğu yansıtmayı caydırırdı ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang ve Christopoulou, 2026]]). Bu, gözlenen değil korkulan kaybın öz bildirimidir; dolayısıyla yanıtlayıcıların pratiği bırakmayı bekledikleri yeri gösterir. Rol düzeyinde kayıp bir düzleşme olarak da görünebilir: 904 Çinli üniversite öğretmeniyle yapılan bir ankette, yüksek sıklıklı üretken YZ kullanımı, pedagojik yeniliği öngören bilişsel işleme ile teknoloji öz yeterliliği arasındaki bağı zayıflattı ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie ve Zhao, 2026]]).
+
 **Meslek.** Genç üyeler, eskiden kıdemli uzmanlığı üreten mücadeleyi atlar; böylece alanın makineyi denetleyebilecek insan stoğu incelir. Bu kişisel bir kusur değil, kolektif eylem sorunudur.
 
 Düzeyler etkileşir. Uzman üretmeyi bırakan bir meslek, bireysel beceri körelmesini fark edecek denetçileri de yitirir. Bu yüzden [[lifelong-learning|yaşam boyu öğrenme]] meselesi müfredat değil yönetişim sorusu olarak sonlanır.
@@ -58,6 +60,8 @@ Düzeyler etkileşir. Uzman üretmeyi bırakan bir meslek, bireysel beceri köre
 İkinci çalışma daha büyük ve daha tanısaldır. Kesir aritmetiği alıştırması yapan 704 katılımcıyla ön kayıtlı bir deney, dışa devredilen öğrenme maddelerindeki on puanlık bir artışın, bir test maddesinin sonradan doğru yanıtlanma olasılığında %32 daha düşük olasılıkla ilişkili olduğunu buldu. Dışa devretme aynı zamanda yapışkandı: bir maddeyi dışa devrettikten sonra katılımcılar vakaların %69,7'sinde bir sonrakini de devretti. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et al. (2026)]], her seçimden önce sonucu [[metacognition|üst bilişsel]] geri bildirim olarak görünür kılarak dışa devretme olasılığını 0,47'ye düşürdü ve sonraki yardımsız başarı olasılığını 1,51'e yükseltti. Çabaya dayalı bir ödül ikisini de değiştirmedi.
 
 Bu ikili mevcut en güçlü kanıttır ve sınırlarını söylemek gerekir. İkisi de kısa ufukludur ve göreve özgüdür, ikisi de profesyonel işten çok alıştırmayla ilgilidir ve hiçbiri kimseyi bir test oturumunun ötesinde izlemez.
+
+[[ai-induced-deskilling-medicine-review-2025|Natali ve ark. (2025)]], kaybı bir mesleğin kendi yetkinlik çerçevesine yerleştirir. Tıp literatürünü Royal Colleges'ın PACES yetkinliklerine karşı gözden geçirerek bildirilen 17 kaygının 12'sinin adlandırılmış klinik becerilere — fiziksel muayene, ayırıcı tanı, klinik yargı, iletişim — düştüğünü, geri kalanının ise herhangi bir yetkinlik kategorisinin dışında, işletmesel ve YZ'ye özgü işte kaldığını buldular. Mekanizmaları tembellik değil fırsat kaybıdır: kursiyerler eskiden beceriyi inşa eden vaka karışımını yitirir, dolayısıyla açık bireyde değil eğitim sistemindedir.
 
 ## Merdiven: bir kişi hangi adımları devredebilir
 
@@ -81,6 +85,8 @@ Dördüncü çalışmaları bu güvenceyi karmaşıklaştırır. Doğrudan sorul
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]], sorunu [[medical-education|tıp eğitiminde]] yanlış kullanım değil yanlış sınıflandırma olarak yeniden adlandırır ve başarısızlığı beceri körelmesi, hiç beceri edinmeme ve yanlış beceri edinme olarak ayırır. SCAN çerçeveleri, belirli bir görevin hangi etkileşim kipini taşıyabileceğini sorar; bu da kararı kohort yerine kişi ve görev düzeyine koyar.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila ve ark. (2023)]], döngüyü tek bir muhasebe firmasının içinde izler. Yazılım amortisman farklarını sessizce işledi, muhasebeciler bunları hesaplama yetisini yitirdi ve kaybı başarısızlık değil güvenilirlik sürdü: sistem doğruydu, kimse denetlemedi ve denetleme köreldi. Düzeltme anlatıları tasarım açısından önemli olanıdır, çünkü bilinçli yürütme gecikmeyle öderken bel bağlama hemen öder; dolayısıyla karşı ağırlık yoksa hızlı döngü yükü alır.
+
 ## Ölçüm boşluğu
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]], neredeyse kimsenin ölçmediği şeyi adlandırır: asistanın günler veya haftalar boyunca çekilmesinden sonra ne olduğu. Makale, tahmin edilebilir parametreleri olan bir arınma eğrisi, dört nitel sonuç (esnek geri sıçrama, kısmi plato, gizil iskele, aşırı toparlanma) ve altı yanlışlanabilir öngörü önerir. Kendi verisini raporlamaz. [[favero-critical-ai-tutors-empower-enslave-2025|Favero'nun (2025) görüş yazısı]], sonraki çalışmaların sınadığı sözlüğü belirledi ve bilişsel olarak körelmiş bir nesil konusunda uyardı; ama onun kanıtını sunmadı.
@@ -93,13 +99,17 @@ Yönü araç değil etkileşim kipi belirler. 533 üniversite öğrencisiyle yap
 
 İki mekanizma arzu değil sınanabilir şeylerdir. Sonucu her seçimden önce görünür kılmak dışa devretmeyi kesti ve sonraki yardımsız başarıyı yükseltti; bu da kararın kendisini derse dönüştürür. Belirli bir istemde bulunmayı zorunlu kılmak diğeridir: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] yalnızca soru fazla belirsiz olduğunda müdahale eder ve hedefli [[help-seeking|yardım istemeyi]] öğrencinin ihtiyaç duyduğu bilgi bileşeni ve istediği iskele türüyle tanımlar.
 
-Buraya bir uyarı düşüyor. Lisans elektrodinamik dersinde [[hahn-ai-worked-examples-physics-undergraduate-2026|bir sohbet robotuyla sunulan akıllı çözümlü örnek]], statik bir örneğe göre hiçbir öğrenme avantajı üretmedi; yalnızca kullanılabilirlik arttı. “YZ destekli” tek başına etkin bileşen değildir.
+Ulusal bir derleme aynı sonuca diğer yönden varır. YZ'nin insanlar üzerindeki etkisine dair sekiz soru boyunca Birleşik Krallık YZ Güvenlik Enstitüsü, net öğrenme etkisinin aracın nasıl kullanıldığına bağlı olduğunu bulur ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield ve ark., 2026]]). İki sonuç bekler: aracı hızlandırmaya çeviren öğrencilerle ona teslim olanlar arasında genişleyen eşitsizlik ve bir yeterliliğin neyi gösterdiğinin değişmesi. Geri çekilme etkisini yerleşik, kalıcı beceri kaybını ise kanıtlanmamış sayar.
+
+Buraya bir uyarı düşüyor. [[undergraduate-education|Lisans]] elektrodinamik dersinde [[hahn-ai-worked-examples-physics-undergraduate-2026|bir sohbet robotuyla sunulan akıllı çözümlü örnek]], statik bir örneğe göre hiçbir öğrenme avantajı üretmedi; yalnızca kullanılabilirlik arttı. “YZ destekli” tek başına etkin bileşen değildir.
 
 ## YZ'yi iyi kullanmak öğretilmesi gereken bir beceridir
 
 Bir insan–YZ sistemini yönetmek kendi başına bir yetenektir; Bilişsel Müşterekler çerçevesi buna Dağıtılmış Ustalık der. Bedelsiz değildir ve genel değildir. Doğrulama okuryazarlığı, aynı 533 öğrencilik çalışmada üst bilişsel öz düzenlemeyi (0,167) öngördü; ama eleştirel düşünmeyi ya da problem çözmeyi doğrudan öngörmedi.
 
 Dürüst konum, [[ai-literacy|YZ okuryazarlığının]] riski azalttığı ama ortadan kaldırmadığıdır. Önemli parçalar dar ve öğretilebilirdir: neyi devredeceğini, sonucu nasıl denetleyeceğini ve sormayı ne zaman bırakacağını bilmek. [[trust-calibration|Güven kalibrasyonu]] ve [[evaluative-judgment|değerlendirici yargı]] aynı yeteneği başka yönlerden adlandırır ve üst bilişsel geri bildirim sonucu, seçim anında kısa bir istemin onu hareket ettirebildiğini gösterir.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]], cerrahi için öğretim hedefini açık kılar. Aşınabilir katman, el denetimi değil bilişsel gözetimdir — bir kaplamanın, bir istemin ya da bir uyarının yanlış olduğunu fark etmek — bu yüzden geçersiz kılma, gözlemlenebilir davranışlarla derecelendirilmiş bir yetkinlik olarak iki yönde puanlanır: iyi öneriyi kabul etmek ve kötü öneriyi reddetmek. Makale, kursiyeri ve sonuç ölçüsü olmayan bir görüş yazısıdır; dolayısıyla müfredat sınanmış bir müdahale değil bir öneridir.
 
 ## Beceri körelmesine karşı tasarlamak
 

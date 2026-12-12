@@ -8,7 +8,7 @@ technology: [generative-ai]
 discipline: [stem education]
 confidence: high
 translation_of: concepts/inquiry-based-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [problem-based-learning, project-based-learning, active-learning, critical-thinking, metacognition, self-regulated-learning, scaffolding, cognitive-offloading, generative-ai, llm, stem-education, collaborative-learning, higher-ed, k-12, productive-failure]
 connected_articles: [jiang-chatgpt-inquiry-steam-review-2026, dai-chatbots-problem-posing-primary-2026, luo-ibl-patterns-llm-bloom-2026, mujib-ai-ibl-creative-math-2026, zhao-genai-higher-order-thinking-meta-2026, niri-steam-ai-literacy-review-2026, kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, lukesova-clue-before-correction-2026, ai-supported-inquiry-photosynthesis-respiration-2026, ai-information-extraction-undergraduate-thesis-2026, ai-assisted-inquiry-ssi-climate, geoscience-field-learning-genai-2026, facilitator-vs-ai-mediated-pbl-pharmacology-2026, yahya-generative-ai-inquiry-based-learning-review-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:36:00-05:00"
 
 ---
 
@@ -61,7 +61,7 @@ Sorgu temelli öğrenme, öğrenci güdümlü sorular ve sorgulama sürecinin ke
 
 **[[equity-in-ai-education|Eşitlik]] ve bağlam.** Kavramsal bir çerçeve, üretici YZ ortak tasarımını [[open-education|açık eğitim uygulamalarıyla]] birleştirerek, düşük kaynaklı bağlamlarda sorgu odaklı STEM öğretimini destekler; YZ tarafından üretilen, [[multilingual-learning|çok dilli]], bağlamsal olarak ilgili [[simulation|simülasyonlar]] kullanır.
 
-**YZ ile iskelelenmiş kanıt karşılaştırması.** [[ai-information-extraction-undergraduate-thesis-2026|An ve meslektaşları (2026)]], YZ destekli bir bilgi çıkarım sisteminin lisans literatür taramasını özetlemeden **kanıt organizasyonu ve karşılaştırmasına** doğru nasıl kaydırdığını göstermektedir — öğrenciler yalıtılmış okumadan çalışmalar arası karşılaştırmaya ve araştırma temelli öğrenmeyi ve tez tamamlamayı destekleyen kanıta dayalı gerekçelendirmeye geçmektedir. Bu, [[generative-ai|YZ]]’nin [[stem-education|STEM]] lisans araştırmalarında sorgulama süreçlerini nasıl iskeleyeleyebileceğini somutlaştırır.
+**YZ ile iskelelenmiş kanıt karşılaştırması.** [[ai-information-extraction-undergraduate-thesis-2026|An ve meslektaşları (2026)]], YZ destekli bir bilgi çıkarım sisteminin [[undergraduate-education|lisans]] literatür taramasını özetlemeden **kanıt organizasyonu ve karşılaştırmasına** doğru nasıl kaydırdığını göstermektedir — öğrenciler yalıtılmış okumadan çalışmalar arası karşılaştırmaya ve araştırma temelli öğrenmeyi ve tez tamamlamayı destekleyen kanıta dayalı gerekçelendirmeye geçmektedir. Bu, [[generative-ai|YZ]]’nin [[stem-education|STEM]] lisans araştırmalarında sorgulama süreçlerini nasıl iskeleyeleyebileceğini somutlaştırır.
 
 ## YZ bütünleştirmesi için sorgu temelli öğrenmenin önemi
 
@@ -72,6 +72,8 @@ Bir çalışma, kolaylaştırıcının yanına bir araç eklemek yerine kolayla�
 ### Verimli başarısızlık ve sorgulama
 
 [[productive-failure|Verimli başarısızlık (VB)]] sorgu temelli öğrenmenin en yapılandırılmış kuzenidir: öğrenciler doğrudan öğretimden *önce* problemleri araştırır ve çözümler üretir, sonra pekiştirir. Her ikisi de öğrenci tarafından üretilen denemelerin (başarısız olanlar dahil) [[prior-knowledge|ön bilgiyi etkinleştirdiği]] ve öğrenenleri öğretimden öğrenmeye hazırladığı öncülünü paylaşır. YZ çağının VB [[research-methods-aied|araştırması]], YZ’nin sorgulamayı kısa devre yapmadan nasıl iskeleyeleyeceğini keskinleştirir: [[kim-ai-productive-failure-adult-2026|Kim ve ark. (2026)]], mücadeleyi problem araştırması ve çözüm üretimi yoluyla korumaya dair YZ tasarım ilkeleri türetir; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech ve ark. (2025)]], LLM özel öğretmenlerinin yanıtları saklayacak ve birden çok deneme gerektirecek biçimde yönlendirilebileceğini gösterir; [[lukesova-clue-before-correction-2026|clue-before-correction]] görevleri, öğrenenlerin muhakemeyi kendilerinin yapmasını sürdüren ipucu tabanlı (doğrudanın aksine) iskelelemeyi örneklendirir. Bunlar, sorgulamayı ve VB’yi, YZ’nin kalıcı öğrenmenin oluştuğu [[desirable-difficulties|verimli mücadeleyi]] ortadan kaldırmaması gerektiğine dair daha geniş zorunluluğa bağlar.
+
+Makale, [[productive-failure|verimli başarısızlık]] dizisinin açık bıraktığı bir ayrımı çizer: haritayı saklamak ile öğretimi saklamak arasındaki ayrım. Bauschard, acemi öğrenenler konusunda Kirschner, Sweller ve Clark’a hak verir — bir makinenin kimya yanıtını yargılayacak öğrenciye önce kimyanın öğretilmesi gerekir — dolayısıyla sorgulamanın ertelediği şey yerleşik bilgi değildir. Yetişkinin sakladığı şey, devralınmış varsayımların çerçevesidir; işin neye değeceğine dair herhangi bir öngörü de buna dahildir; soruyu denemek için gereken bilgi ise açıkça öğretilir. Böylece haritayı saklamak, daha az öğretmeye karar vermek değil, hangi çerçevenin kaldırılacağına karar vermek hâline gelir ([[bauschard-education-agi-world-pedagogy-standing-2026|Bauschard, 2026]]).
 
 Açık alan ortamlarında aynı zorunluluk uzamsallaşır: GenAI, öğrenciler kanıtla karşılaşmadan önce ne fark edeceklerini önceden yapılandırabilir; bu nedenle gözlemler ve ilk yorumlar kaydedilene kadar üretilen açıklamayı saklayan alan-öncelikli bir dizi sorgulamayı korur ([[geoscience-field-learning-genai-2026|Choi, 2026]]).
 

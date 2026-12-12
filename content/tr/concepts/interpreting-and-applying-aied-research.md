@@ -1,7 +1,7 @@
 ---
 title: AIEd Araştırmasını Yorumlamak ve Uygulamak
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:20:30-05:00"
 type: concept
 foundations: [limitations-in-aied-research]
 research_method: [literature review]
@@ -13,7 +13,7 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 translation_of: concepts/interpreting-and-applying-aied-research
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ Sade çeviriler, böylece bir çalışmayı veya satıcı sayfasını yöntem ge
 - **Otomatik puanlama çözülmüş gibi ele alınıyor.** İnsan değerlendiricilerle yüksek anlaşma güvenilirliktir, kalite değil. Bir puanlama çalışmasında, insan değerlendiriciler çok değerlendiricili mutabakatla yaklaşık r = 0,88 anlaşma içindeydi; böylece r = 0,85 civarındaki otomatik puanlar zaten görevin kendi ölçüm tavanındaydı ([[know-when-to-trust-ai-scoring-reliability-2026|YZ Puanlamaya Ne Zaman Güvenilmeli]]).
 - **Kaynakça listesi ağır iş çıkarıyor.** 14 [[cs-education|bilişim-eğitimi]] makalesinde doğrulanabilir biçimde uydurma kaynakça bilgisi içeren otuz kaynak girişi doğrulandı, hepsi 2025 ve 2026’dan ([[citation-errors-hallucinations-computing-education-2026|Denny ve ark., 2026]]). Bir iddia bir atfa dayanıyorsa, atfı kontrol edin.
 - **Politikanızın dayandığı davranışı hiç kimse ölçmedi.** 493 tekilleştirilmiş kayıt ve 14 öncelikli çalışma boyunca, hiçbir çalışma doğrulamanın *başarılı olup olmadığını* ve öğrenenin bununla sonra ne yaptığını, çıktı kalitesinin bağımsız bir standardına karşı ölçmedi ([[verification-quality-reliance-calibration-genai-2026|doğrulama ve güvenme kalibrasyonu]]). Kurs politikaları tam olarak o davranışa bağlıdır.
+- **İddia neyin işe yaradığıyla değil, dikkatin nerede durduğuyla ilgilidir.** [[language-learning|Dil öğrenmenin]] eğitimde YZ'nin en hızlı büyüyen alanı olduğu bulgusu, tek bir dizinde, yalnızca İngilizce, 2016–2025 arasındaki 5.821 özetin on temaya ayrıldığı bir konu modelinden gelir. Bunların her birini ve etiketlerin nasıl atandığını sorun; çünkü bir temanın büyüklüğü, sözcük dağarcığını kullanan özetleri sayar. Her özetin en yüksek olasılıklı konusuna atandığı yerde düşen bir pay, daha az işten çok yeniden sınıflandırma anlamına gelebilir; bu yüzden eğilim çizgisi öğrenmeyi değil yazmayı betimler ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Bir araç inşa ediyorsanız veya satın alıyorsanız
 

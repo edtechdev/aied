@@ -1,7 +1,7 @@
 ---
 title: "Sürdürülebilirlik"
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-12T17:15:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 institutions: [educational-policy-ai, governance]
 translation_of: concepts/sustainability
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-04T12:16:56-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ Büyüyen bir çalışma kümesi, YZ'yı [[environmental-education|sürdürüleb
 - **Sürdürülebilirlik bilinci inşa eden YZ bütünleşmeli müfredatlar.** [[liu-ai-sustainable-engineering-education-2026|Liu ve ark. (2026)]], AI-SEE çerçevesini (istihbarat güdümlü, yeşille güçlendirilmiş, sorumluluk öncülüğünde, uygulamaya bütünleşik) önerir; bu çerçeve, YZ'yı sistem düzeyinde sürdürülebilirlik analizi için bilişsel bir [[scaffolding|iskele]] ve kaynak olarak [[curriculum-design|müfredat]] boyunca bütünleştirir. 144 öğrencilik bir mühendislik örneğinde, sürdürülebilirlik bilincini güçlendirdi ve sınıfın ötesine uzanan sosyal yayılımla birlikte kişisel, akademik, mesleki ve sosyal düzeylerde davranışsal [[student-engagement|katılım]] üretti.
 - **Yeşil ve sürdürülebilir eğitimde YZ.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]], Sürdürülebilir Kalkınma Pedagojisi kısıtları altında YZ destekli [[learning-design|öğretim tasarımı]]nın öğretmen iş akışlarını ve [[pedagogy|pedagojik]] tasarımı iyileştirdiğini buldu. [[riandi-teacher-ai-green-energy-education-2026|Riandi ve ark. (2026)]], öğretmenlerin fen/yeşil enerji alanında YZ'nin pratik kullanımının ve SKE ile uyumlu materyaller geliştirmeye katılımının — soyut YZ bilgisi veya tutumlarından daha fazla — YZ'yi [[k-12|yeşil enerji eğitimine]] bütünleştirme kapasitelerini öngördüğünü buldu.
 - **Değer temelli bir proje olarak sürdürülebilirlik.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]], YZ'nin sürdürülebilir eğitime katkısının koşullu ve yönetişim aracılı olduğunu savunur: yalnızca benimseme, teknolojileşme ve metalaşmadan ziyade açık eğitimsel değerlere ve insan merkezli amaçlara bağlandığında sürdürülebilirliği destekler. Bu, sürdürülebilirliği [[ethics|etik]] ve [[critical-pedagogy|eleştirel pedagoji]] ile bağlar.
+
+Duygusal yolun kanıtı, çerçevelemenin ima ettiğinden daha incedir. Küçük bir gösterimde, üretken dolguyla oluşturulmuş kirlenmiş manzara görüntüleri gerçek bir fotoğrafın yaklaşık iki katı elektrodermal uyarılma üretti; empati ve doğa koruma yönelimi ise ölçülmedi ([[lim-ai-wearables-environmental-empathy-2024|Lim ve ark., 2024]]).
 
 ## YZ'nin kendisini sürdürülebilir kılmak
 

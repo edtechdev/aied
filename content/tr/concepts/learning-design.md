@@ -1,5 +1,5 @@
 ---
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:18:00-05:00"
 title: Öğrenme Tasarımı
 created: "2026-10-14T21:52:00-04:00"
 type: concept
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-03T06:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Ortak tasarım, tasarım pratiğinin ilişkisel işinin en az ikame edilebilir o
 
 Üç kursluk bir MOOC dizisi, tasarımcının kendi iş akışını öğretimin nesnesi haline getirir; araçlara özgü gösterimleri, model sürümlerinden sonra da geçerliliğini koruyan tasarım ilkelerinden ayırır ([[quintana-generative-ai-learning-design-partner-2025|Quintana ve ark. (2025)]]).
 
+**Özen ve adalet, kapanış modülü değil tasarım zamanı taahhütleridir.** Mısır ve Güney Afrika'da çalışan üç eğitim geliştiricisi, katılım, adalet, özen ve pratik üzerine kurulu şefkatli bir öğrenme tasarımı modeli betimler ve bunu, YZ okuryazarlığı kurslarının araçları tanıtmadan önce eleştirel bilinci kurması gerektiğini savunmak için kullanır ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali, Pallitt ve Gachago, 2026]]). Onların anlatımında kursun sonundaki bir etik haftası, öğrenciler araçlarla alışkanlıklarını çoktan oluşturduktan sonra gelir. Tasarımın sonucu şudur: kimin konuştuğu, kimin bilgisinin temsil edildiği ve maliyeti kimin taşıdığı, izlence denetlenirken değil etkinlikler seçilirken karara bağlanmalıdır.
+
 ## Öğrenme tasarımı öğrenme kazanımlarını nasıl belirler
 
 Öğrenme tasarımı, YZ’nin [[learning-gains|öğrenme kazanımları]] mı yoksa yalnızca YZ ile şişirilmiş bir performans mı ürettiğine karar veren kaldıraçtır. Bilgi tabanının kanıtı bu konuda tutarlıdır: **aynı YZ aracı, öğrenme deneyiminin çevresinde nasıl tasarlandığına bağlı olarak büyük kazanımlar ya da net zarar verir.** [[instructional-guidance-genai-learning|Hou ve ark.]], öğrenme kuramına dayalı beş adımlı bir istek metni çerçevesinin üst düzey bilişsel sonuçları belirgin biçimde iyileştirdiğini, yalnızca YZ erişiminin ise iyileştirmediğini gösterdi; [[genai-mindtool-generative-learning|zihin aracı]] ve [[airis-cognitively-activated-ai-physics-2026|AIRIS]] çerçeveleri, öğrencinin bilişsel çabasını (görev verimliliği yerine) kalıcı kazanımlar sağlayacak biçimde korur. [[learning-gains|Öğrenme kazanımları]]’i koruyan tasarım seçimleri — öğrenci denemesi gerektiren iskeleleme, yardımsız sonuç ölçüleriyle [[formative-assessment|biçimlendirici değerlendirme]] ve öğrenenin etken olarak kalmasını sağlayan pedagojik yapı — alanın (bkz. [[learning-gains|Öğrenme kazanımları]]) YZ’nin koçluk ettiğinde güçlü bir kazanım, yanıt verdiğinde bir zarar olduğu bulgusunu yansıtır. Tersine, kötü tasarlanmış YZ bütünleşmeli dersler, görünürdeki başarının hiçbir öğrenmeyi maskelemediği [[cognitive-offloading|performans-öğrenme boşluğuna]] düşer.
@@ -114,6 +116,8 @@ Model aynı zamanda dışarıda bıraktıklarının bir listesidir. Beş ADDIE e
 
 **İlke düzeyinde bir çerçeveyi de benimseyin, yalnızca bir öğretim modeli değil.** Kurs düzeyinde bir model tek bir tasarımı yapılandırır; yayımlanmış bir çerçeve, birçok tasarımın tatmin etmesi gereken ölçütleri belirler. Tümüyle okumaya değer bir örnek, Digital Promise’un *Powerful Learning with Emerging Technology* adlı yayınıdır; bu çalışma yönlendirmesini üç ilke altında düzenler — Kanıta Dayalı, Öğrenen Merkezli, Beceri Geliştirme — her biri uygulamalara ve stratejilere genişletilir ve [[privacy|gizlilik]], [[explainable-ai|açıklanabilirlik]] ile adaleti isteğe bağlı eklerden çok belirli uygulamalara güvenlik yükümlülüğü olarak bağlar.([[powerful-learning-with-emerging-technology-2025|Mills, 2025]])
 **YZ yapılandırmasını gelişkinliğe değil, göreve eşleyin.** [[pchl-he-framework-genai-content-creation-2026|Nalyvaiko (2026)]], dört katman ayırır — istek metni, bağlam, koşum ve doğrulanmış döngü — ve asgari yeterli katman ilkesini uygular: eklenecek orkestrasyon koordinasyon, doğrulama, gizlilik ve kavrayış maliyetleri getirdiğinden, doğrulanabilir bir sonuç için yeterli en az karmaşık yapılandırmayı kullanın.
+
+**Yerleştirme ikinci bir karardır: modelin hangi ortamın içinde durduğu.** Üçüncü sınıf bir hesaplamalı sanat modülü, önceden kurulmuş bir [[generative-ai|Stable Diffusion]] bileşenini, öğrencilerin zaten içinde ürettiği düğüm tabanlı görsel programlama ortamı olan TouchDesigner içinde çalıştırmıştır; böylece yerel gömme ile metinsel ve görsel verinin karıştırılması, öğrenciler modele dokunmadan önce halledilmiştir. Öğrencilerin emeği, bir çıkarım yığını kurmaya değil, modelin kendi materyallerine ne yaptığına gitmiştir; %13'ü gömülü sürümün bildikleri üretken sistemlerden daha sezgisel olduğuna kesinlikle katılmış, %45'i katılmış, %38'i ise kararsız kalmıştır ([[leng-digital-art-education-computational-art-module-2026|Leng, 2026]]).
 
 **İçerik üretimi için rol temelli çok aracılı iş akışları kullanın.** Tek bir jenerik istek metni yerine, tanımlanmış bir hat boyunca işbirliği yapan farklı aracıları/rolleri (öğretim kadrosu, öğretim tasarımcısı, kurs koordinatörü) orkestre edin — bu, gerçek kurs ekiplerinin nasıl çalıştığını yansıtır ve tek bir istek metninden daha eksiksiz materyaller verir.([[instructional-agents-multi-agent-course-gen|Yao, 2026]])([[wang-multi-agent-systems-learning-designers-2025|Wang, 2025]])
 

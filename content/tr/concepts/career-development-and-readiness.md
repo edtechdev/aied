@@ -1,14 +1,14 @@
 ---
 title: Kariyer Gelişimi ve Hazırbulunuşluk
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:19:54-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, professional-training]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/career-development-and-readiness
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -65,7 +65,7 @@ YZ meslekleri dönüştürdükçe, eğitimin kariyer gelişimindeki rolü belge 
 - **İşverenler yalnızca beceri listesine değil, sinyale de tepki verir.** [[boyd-swan-employer-responses-genai-2026|Boyd-Swan ve Reynolds (2026)]], yaklaşık 1.750 ABD’li işe alım profesyonelini [[student-ai-interaction|öğrenci YZ kullanımının]] iki çerçevelemesi arasında rastgele dağıttı ve sonra başka yönlerden benzer özgeçmişleri puanlattı. YZ’yi yardımcı bir araç olarak çerçevelemek kaygıyı yalnızca ölçülü biçimde artırdı ve başvuranları cezalandırmadı; onu öğrenci emeğinin ve yeteneğinin yerine geçen bir şey olarak çerçevelemek ise mülakat olasılığını ve daha keskin biçimde maaş pazarlık etme isteğini düşürdü; daha büyük cezaları yüksek GPA’lı başvuranlar aldı. Her iki işlem grubu da onları rahatlatan çözüm olarak yüz yüze testi adlandırdı; bu da hazırbulunuşluğu, bir yeterliliğin işverenlerin kabul edeceği kanıtı hâlâ taşıyıp taşımadığına bağlı kılar.
 
 - **Kurs politikası bir iş gücü yetkinliği kararı olarak.** [[mccorkle-aligned-genai-course-policy-2025|McCorkle’ın (2025)]] tasarım vakası, uzlaşmayı görev düzeyinde açık hale getirir: bir dönem projesinin her adımı için öğretmen, yükselen bir [[generative-ai|üretici YZ]] iş gücü yetkinliğini (amaçlar için istek metni yazma, görsel üretme, senaryo yazma, [[speech-and-voice-technologies|metinden konuşmaya]] anlatım) temel bir beceriyi değerlendirme gereksinimiyle eşleştirir ve YZ’ye yalnızca yetkinliğin kazandığı yerlerde izin verir. Bu, işverenlerin değer verdiği iş akışı becerilerini ([[prompt-engineering|i̇stek metni mühendisliği]], [[llm|LLM]] çıktısının değerlendirilmesi) ayrı bir YZ dersi eklemek yerine mevcut ödevlere gömmenin somut bir yoludur.
-- **YZ kariyer hazırlığını kendisi çoktan aracılık ediyor.** [[loidl-chatgpt-career-development-2026|Loidl, Cao ve Huang (2026)]], Orta Batılı bir R1 üniversitesindeki 102 lisans öğrencisini incelerek yaklaşık yüzde 81’inin son 12 ayda istihdam edilebilirlikle ilgili etkinlikler için ChatGPT kullandığını buldu; başında özgeçmiş (yüzde 52,94), iş yeri iletişimi (yüzde 38,24) ve niyet mektupları (yüzde 35,29) geldi; görüşmeler bunu dış kaynak kullanımından çok uyarlama ve prova çalışması olarak okudu. Kariyer hazırbulunuşluğu bu nedenle, yalnızca bu sayfanın başka yerlerde tanımladığı kapasiteler üzerine değil, aracın çoktan aracılık ettiği bir hazırlık üzerine kurulmalıdır.
+- **YZ kariyer hazırlığını kendisi çoktan aracılık ediyor.** [[loidl-chatgpt-career-development-2026|Loidl, Cao ve Huang (2026)]], Orta Batılı bir R1 üniversitesindeki 102 [[undergraduate-education|lisans]] öğrencisini incelerek yaklaşık yüzde 81’inin son 12 ayda istihdam edilebilirlikle ilgili etkinlikler için ChatGPT kullandığını buldu; başında özgeçmiş (yüzde 52,94), iş yeri iletişimi (yüzde 38,24) ve niyet mektupları (yüzde 35,29) geldi; görüşmeler bunu dış kaynak kullanımından çok uyarlama ve prova çalışması olarak okudu. Kariyer hazırbulunuşluğu bu nedenle, yalnızca bu sayfanın başka yerlerde tanımladığı kapasiteler üzerine değil, aracın çoktan aracılık ettiği bir hazırlık üzerine kurulmalıdır.
 
 - **Kullanım kipi, öğrencilerin istihdam edilebilirlikten ne anladığını yeniden düzenler.** Bir Madrid üniversitesinde sekiz odak grubunda (30 öğrenci), ChatGPT kullanıcıları verimliliği, YZ önerilerini eleyip çıktıyı inceltmeyi öne çıkarırken kullanmayanlar düşünmeyi, özgünlüğü ve ekip çalışmasını öne çıkardı — dokuz ekip çalışması anmasının 8’i kullanmayanlardan geldi ([[calle-martinez-chatgpt-employability-soft-skills-2026|Calle-Martinez vd. 2026]]). Yazarlar iki yolu destekli özerklik ve yavaş yaratıcılık olarak adlandırır ve ikisinin de ölçülmediği uyarısında bulunur.
 
@@ -73,6 +73,8 @@ YZ meslekleri dönüştürdükçe, eğitimin kariyer gelişimindeki rolü belge 
 - **İş gücü geçişleri.** [[post-covid-ict-career-aspirations|ICT kariyer hedefleri]] çalışması, öğrencilerin kariyer niyetlerinin teknolojik değişime karşı nasıl değiştiğini inceler.
 - **Kuramsal temel.** [[kim-ai-anxiety-comprehensive-analysis|YZ Kaygısı kapsamlı analizi]], YZ kaygısının birincil itici gücü olarak **YZ tarafından yerinin alınması korkusu**nu belirler — bu kavramın doğrudan ele aldığı kariyer boyutu.
 - **LLM kariyer tavsiyesi Batı varsayımı taşır.** Altı modelden, on Afrika ülkesinde giriş düzeyi bilgisayar işlerinin ne gerektirdiği sorulduğunda, yerel ekosistemleri, dil ihtiyaçlarını ve ulusal politikayı yalnızca %35,4 oranında tanımıştır; dolayısıyla teknik tavsiye aktarılır ama bağlam aktarılmaz ([[eze-llm-career-guidance-african-computing-2026|Eze, Lunn ve Berhane, 2026]]).
+
+- **Bir YZ mülakat ajanıyla prova, yerini almak değil hazırlık olarak değer görmüştür.** Vietnam ve Türkiye’de 136 işletme öğrencisinin 952 yansıtıcı günlüğü üzerinde [[meletiadou-ai-interview-agents-employability-2026|Meletiadou (2026)]], tekrarlı pratiğin ve geri bildirimin öne çıktığını, günlüklerin %72,1’inin ise simülasyonun sınırlarını ve insan mülakatının süregelen değerini adlandırdığını bulmuştur.
 
 ## Kariyer hazırbulunuşluğu koruyucu ve gelişimsel bir hedef olarak
 

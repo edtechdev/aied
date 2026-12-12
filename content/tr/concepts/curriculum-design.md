@@ -1,7 +1,7 @@
 ---
 title: Müfredat Tasarımı
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-12-10T23:56:11-05:00"
+updated: "2026-12-12T17:20:10-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Giriş
 
 Müfredat tasarımı, eğitimin *neyini* meselesini program düzeyinde ele alır; ders düzeyinde *nasıl* meselesini ele alan [[learning-design|öğrenme tasarımı]]’yi tamamlar. Bilgi tabanındaki makaleler, YZ’nin müfredatları disiplinler boyunca — yazılım mühendisliğinden mimariye ve yeşil eğitime — nasıl yeniden şekillendirdiğini ve eğitimcilerin disiplin temellerinden ödün vermeden YZ okuryazarlığını gömdüğü müfredatları nasıl tasarladığını inceler.
+
+YZ destekli kurs geliştirme için bir mimari, hangi kararların öğretim elemanından, hangilerinin modelden geldiğini ve her birinin hangi kanıta dayandığını kaydeder ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Öncülü, bir model sonuçlara, materyallere ve değerlendirmeye sırayla dokunduğunda aşınan şeyin çıktı kalitesi değil köken olmasıdır. Makale tasarımı bildirir ve bir kursu iyileştirip iyileştirmediğini açıkça sınamaz.
 
 ## Temel araştırma temaları
 

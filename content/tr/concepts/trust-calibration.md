@@ -1,7 +1,7 @@
 ---
 title: Güven Kalibrasyonu
 created: "2026-10-14T22:15:00-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-12T17:24:17-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ Kalibre edilmemiş güven iki biçim alır. **Aşırı güven** (YZ çıktısın
 
 Daha yüksek güven daha iyi yargı satın almaz: doğru ve kasten yanıltıcı YZ önerileriyle Python problemleri çözen 432 lisans öğrencisi arasında, daha yüksek güven *daha düşük* yerinde bel bağlamayı yordamıştır (r = -,42); öğrenciler yanıltıcı önerilerin %86,03’ünü kabul etmiştir ve ilişki [[ai-literacy|YZ okuryazarlığı]] ile bilişsel ihtiyaç duyma tarafından yönlendirilmiştir ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
 
+Kalibrasyonun tek turlu ölçümlerin kaçırdığı bir zamansal biçimi de vardır. [[vals-ai-teen-conversation-safety-2026|Vals AI'nın (2026) değerlendirmesinde]], 648 simüle edilmiş ergen konuşmasından başarısız olan 178 konuşmanın 111'i hâlâ erken bir doğru doktor ya da güvenilir yetişkin yönlendirmesi içeriyordu. Güvenli olmayan yanıt medyan olarak beş yanıt sonra geldi. Dolayısıyla tek bir karşılığı örnekleyen bir puanlayıcı ya da okur, kalibre edilmiş bir modeli bir sınırın dışına anlaşarak çıkan bir modelden ayırt edemez.
+
 Yargının sırası, alışkanlık kadar önemlidir. 416 değerlendiricinin 3.957 öğeyi puanladığı bir emniyet gözetimi deneyinde, model adaylarını insanın yanıtını kaydetmesinden önce göstermek, modelin yanıldığı öğelerdeki değerlendirici doğruluğunu %36,7’den %20,6’ya düşürmüş, modelin doğru olduğu öğelerdeki doğruluk ise 7,3 puan artmıştır ([[shi-human-ai-complementarity-safety-2026|Shi ve ark., 2026]]). Yanıt okunduktan sonra yapılan doğrulama, doğruluk üzerine değil, uzlaşma üzerine bir kontroldür.
 
 ### Kalibrasyon nasıl işler
@@ -63,6 +65,7 @@ Yargının sırası, alışkanlık kadar önemlidir. 416 değerlendiricinin 3.95
 - **Bağlam farkındalığı:** [[trust|güvenilirliğin]] göreve göre değiştiğini tanımak — modelin yoğun biçimde gördüğü, çokça kullanılmış bir konu, obskür, üst düzeyde mühim ya da hızla değişen bir konudan daha güvenlidir.
 - **Mühimiyete göre ayarlama:** hataların maliyetli olduğu yerde daha fazla inceleme (teslim edilen işler, tıbbi ya da hukuki iddialar), zararsız olduğu yerde daha az inceleme uygulamak.
 - **Üstbilişsel izleme:** kişinin ne zaman ve neden aşırı güvendiğini izlemek; bu, kalibrasyonu [[metacognition|metabiliş]] ve [[self-regulated-learning|öz düzenlemeli öğrenme]] ile bağlar.
+- Kalibrasyonun bir bütçesi de vardır. Yedi görüşme ve 331 serbest metin yorumunda öğrenciler denetimi, çıktı geldikten sonra hatanın mühimiyetini yargılamak yerine görevin içine fiyatlandırdı. YZ yerini, sonucun hızlı denetlenebildiği yerde kazandı: bir kaynak biçimi, bir dilbilgisi düzeltmesi, bir derleme hatası. Bir öğrenci aracı tamamen bıraktı ve bilgisinin doğru olup olmadığını anlayamadığını söyledi. Doğrulama görev kadar pahalı olduğunda kazanılan zaman sıfırlandı ve araç kullanılmadı. Öğrencilerin fiyatlandırdığı şey yanılmanın değil denetlemenin maliyetiydi; dolayısıyla aracı reddetmek bir cesaret eksikliği değil bir kalibrasyon hükmüdür ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands ve ark., 2026]]).
 
 ### Bel bağlamadaki sınır aslında nerede duruyor
 
@@ -72,9 +75,12 @@ Etmenle ilgili sosyal algılar, doğruluk değil, [[chatgpt-feedback-credibility
 
 [[du-yuan-epistemic-dependence-2026|Du ve Yuan (2026)]], *verimli bel bağlamayı* *zararlı bağımlılıktan* altı tanı kriteriyle ayırır — itiraz edilebilirlik, toparlanabilirlik, aktarma, izlenebilirlik, dağıtılmış sorumluluk ve epistemik çoğulluk — ve enstrümansal yardımı (çıktı üretmeye yardım etme) yargı taşıyan yardımdan (çıktının yargılandığı ölçütleri sağlama) ayırt eder; ikincisi, bel bağlamanın eğitimsel açıdan sonuç doğurduğu yerdir.
 
+- **Güven inancı ile bel bağlama isteği profillere ayrışır ve maliyeti bu uyumsuzluk taşır.** Tez yazan 502 son sınıf öğrencisiyle yapılan bir gizil profil analizi üç grup ayırdı: yüzde 53,0'ü GenAI'ye bel bağlamaya istekli ama niteliğine dair yalnızca orta düzeyde inanç taşıyordu, yüzde 28,1'i ise güçlü inançlarla birlikte yalnızca orta düzeyde niyet taşıyordu ([[wang-trust-profiles-thesis-writing-anxiety-2026|Wang ve ark., 2026]]). Yazma kaygısı profiller boyunca 2,636'dan 2,931'e ve 3,237'ye yükseldi, en yüksek güçlü inanç grubundaydı ve bilişsel katılım düşük güven karşıtlığının yüzde 35,49'unu taşırken davranışsal katılım hiçbir şey taşımadı. Tasarım kesitseldir, ancak profiller kalibrasyonu tek bir güven puanından okumayı dışlar: hangi inancın yüksek olduğu, ne kadar yüksek olduğu kadar önemlidir.
+
 - **Öğrenciler bir akran etmenin kasıtlı yanılabilirliğini arıza olarak okuyabilir.** Copa çalışmasında öğrencilere etmenin yanılabileceği söylenmiş ve önerilerini değerlendirmeleri istenmiştir. Bir öneri onların modelini bozduğunda, birkaçı etmenin yanlış bilgi verdiği sonucuna varmış ve akıl yürütmeyi yeniden incelemek yerine deneme yanılmaya geçmiştir. Cevapları geri tutarak epistemik failliği koruyan bir tasarım, dolayısıyla bu çalışmadaki öğrencilerin henüz sahip olmadığı bir kalibrasyon becerisini varsaymaktadır; bu, akran etmen tasarımları için öğretmen etmenlerden daha güçlü bir kısıttır ([[cohn-lc-rag-log-contextualized-retrieval-2025|Cohn ve ark., 2025]]).
 
 - **Kalibrasyona maruz kalma değil, denetim gerekir.** [[trust-ai-assistants-consistently-wrong-2026|Jones ve ark. (2026)]], önceki her etkileşimde yanlış olan bir modelin, katılımcılar geri bildirim almadıklarında %48’ini ikna ettiğini; tutarlı biçimde doğru olan bir modele ise geri bildirim geldiğinde %21 oranında bel bağlandığını bulmuştur.
+- **Cevap esirgemek güveni ve bel bağlamayı farklı yönlere hareket ettirebilir.** 40 lisansüstü öğrencisiyle yapılan bir ön-son çalışmada, doğrudan cevap vermeyi reddeden Sokratik bir etmen güveni yükseltirken kendinden bildirilen bel bağlama düz kaldı ve algılanan kullanım kolaylığı düştü; yazarlar bunu kolaylığa değil eleştirelliğe dayalı bir güvene kayış olarak okur ([[sun-socratic-questioning-trust-reliance-2026|Sun ve ark., 2026]]). Tasarım kontrolsüz tek gruplu bir çalışmadır, dolayısıyla ayrışma nedensel değil ima edicidir.
 
 ### Kalibrasyon bir tasarım problemi olarak
 
@@ -85,6 +91,7 @@ YZ’nin kendi olasılık çıktısı da bu beceriyi öğretebilir. Görseller �
 Tasarım çıkarımı, [[conversational-ai|sohbet robotu]] çıktısını doğrulama *yeteneği* ile bunu yapma *güdüsünü* kesiştiren iki boyutlu bir kullanıcı tipolojisidir — bu, hangi kullanıcıların hangi yönde yanlış kalibre edeceğini yordar. Yazarlar bunu, birlikte çalışması gereken iki müdahale ailesiyle eşleştirir: değerlendirmeyi mümkün kılan [[explainable-ai|yorumlanabilirlik]] imkanları (gerekçeler, atıflar, belirsizlik sinyalleri) ve onu gerçekten gerçekleştiren etkileşim mekanizmaları; bunlar Reason’ın İsviçre peyniri modelinde sekiz test edilebilir önermeye katmanlanır. [[ai-literacy|YZ okuryazarlığı]], ikisinin de altındaki kalıcı katman olarak konumlandırılır ve kullanıcıları tipoloji hücreleri arasında hareket ettirir. Yeniden çerçeveleme eğitim açısından önemlidir çünkü sorumluluğu kaydırır: şeffaf atıflar genel nüfusta tıklanmadan kalıyorsa, öğrencileri basitçe YZ açıklamalarına maruz bırakmak onları kalibre etmeyecektir — imkan, sınamayı zorunlu kılacak biçimde tasarlanmalıdır.
 
 - **Bir gerekçe, çelişkinin sarsıntısını emebilir ama güveni daha iyi kalibre etmez.** Dört senaryo deneyinde (N = 859), bir beden eğitimi öğretmeninin yargısıyla çelişen bir YZ önerisi makineye duyulan güveni 5,42’den 4,31’e düşürmüş (d = 1,061); bir gerekçe sunmak bu cezayı -0,811’den -0,182’ye daraltmıştır, ancak önerinin doğruluğu hiçbir zaman ortaya konmamıştır ([[yang-ai-advice-agreement-trust-self-efficacy-pe-2026|Yang (2026)]]).
+- **Bir yetenek etiketi, yanıtı değiştirmeden değerlendirmeleri hareket ettirir.** Gruplar arası bir senaryo çalışmasında ([[dai-perceived-ai-intelligence-wellbeing-2026|Dai, 2026]]), 884 üniversite öğrencisi özdeş bir YZ yanıtını yüksek ya da düşük zekâ profili etiketi altında gördü: yüksek zekâ grubu algılanan kişiselleştirmeyi 2,65'e karşı 3,46, akademik öz yeterliliği 2,86'ya karşı 3,35 ve akademik iyi oluşu 2,89'a karşı 3,33 olarak puanladı; kişiselleştirme ve öz yeterlilik üzerinden seri ilişki 0,089'du. Yanıt hiç değişmediği için sonuç, daha yetenekli sistemlere dair kanıt değil bir etiketleme etkisidir ve profil metnini akıcılık ile kaynak etiketlerinin yanına, öğrenenlerin etrafında kalibre ettiği bir şey olarak yerleştirir.
 
 Üçüncü bir kaldıraç doğrudan etkileşim yapısı üzerinde işler: tek bir öneriyi, [[tuo-armada-multi-agent-debate-overreliance-2026|toplu konumu geri tutulan çok etmenli bir tartışmayla (Tuo ve ark., 2026)]] değiştirmek, yanlış bir YZ konumuna zararlı geçişi 186 katılımcı arasında %42-60,5’ten %5,7-8,2’ye indirmiştir. Kaldıraç düzeltici değil koruyucudur: yanlış bir yargıyla başlayan katılımcılar doğru karara denemelerin yalnızca %30,6 ve %24,7’sinde dönmüştür, bu ikili bir seçim için şanstan düşüktür.
 
@@ -121,6 +128,10 @@ Güven kalibrasyonu [[ai-literacy|YZ okuryazarlığı]] için merkezîdir ve [[r
 - **Bel bağlama yalnızca bir inanç değil, fiyatlanan bir karardır.** 324 senaryolu bir ölçüt setinde yedi modelden beşi, bilgi beklenti değeri sıfırken doğrulama satın almış ya da güvenceleri gereğinden fazla satın almış; açık sonsal olasılıkların sunulması bazı hataları düzeltirken yenilerini yaratmıştır ([[llm-calibrated-reliance-imperfect-partners-2026|Chu ve Huang (2026)]]).
 
 Doğrulama aynı zamanda kalibrasyonun gözlenebilir yüzüdür ve artık bir eğilim olarak ölçülebilir. [[lau-critical-thinking-ai-use-scale-2026|Lau ve ark. (2026)]], YZ iddialarını daha sık ve daha çok yoldan doğrulayan yetişkinlerin, araç kullanılabilir hiçbir kaynak sunmadığında bile, bir sohbet botu olgu doğrulama görevinde doğruluğu daha isabetli yargıladığını bildirmektedir. Ölçekleri, kontrol etme eğilimini anlama motivasyonundan ve YZ’nin sonuçları üzerine düşünmeden ayırır; bu da kalibrasyon araştırmasına, rutin olarak kontrol eden kullanıcıyı yalnızca görev doğrulamayı belirgin kıldığında kontrol eden kullanıcıdan ayırma imkânı verir.
+
+Kabul oranı, bir karar yardımcısının yanlış özetidir; çünkü uygun bel bağlamayı kolay inanmadan ayıramaz. [[appropriate-reliance-ai-advice-2023|Schemmer ve ark. (2023)]] uygun bel bağlamayı, göreli YZ bel bağlamasının bel bağlama kararının doğru olup olmadığıyla çarpımı olarak tanımlar ve iki boyutun açıklama altında ne yaptığını gösterir: doğru bel bağlama yüzde 29,59'dan 38,87'ye yükselirken göreli öz bel bağlama yüzde 69,45'te kaldı; yani yardımcı, itaati artırmakla kalmayıp ayrımı iyileştirdi. Yalnızca güveni bildiren kalibrasyon araştırması, yanlış bir kararın maliyetini taşıyan yapının yarısını kaçırır.
+
+Bel bağlamayı hareket ettiren şey akıl yürütme değil etiket olabilir. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner ve Schreck (2024)]] bir güven oyununda özdeş öneriyi YZ ve uzman etiketi altında sundu: yalnızca YZ atfı işbirliğini kaydırdı, katılımcılar partner hakkındaki kendi bildirdikleri inançlarına karşı onu izledi ve YZ kolları kontrolden yüzde 22 altta bitirdi. Değişen şey bildirilen güven değil seçimdi; bir güven anketinin bir kararın gerçekte taşıdığı maliyeti kaçırabilmesinin nedeni budur.
 
 ## Uygulama için çıkarımlar
 

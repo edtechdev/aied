@@ -1,7 +1,7 @@
 ---
 title: Beşeri Bilimler Eğitimi
 created: "2026-10-14T21:10:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:20:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 technology: [generative-ai]
@@ -9,7 +9,7 @@ level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Beşeri bilimler değerlendirmesinin maruziyeti varsayılmaktan çok ölçülmü
 
 [[corbin-essay-time-genai-2026|Corbin ve ark. (2026)]] iddiayı daraltır: değerlendirilen deneme zaten tez-kanıt raporuna daralmıştı, dolayısıyla GenAI’nin taklit ettiği şey denemeci düşünme değil rapor türüdür. İki çalışma birlikte okunduğunda, savunmasız yapıt zihniyeti zaten formüle dönüşmüş olandır.
 
-Kurumsal strateji de belgelenmiştir. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]], Lingnan Üniversitesi’nin kendisini dijital çağda araştırma yoğun bir liberal sanatlar kurumu olarak yeniden konumlandırmasını anlatır; buna lisans öğrencileri için zorunlu GenAI okuryazarlığı ve latent uzayları, difüzyon modellerini, istek metni yazımını, ince ayarı, önyargıyı ve yanlış bilgiyi kapsayan zorunlu birinci sınıf ders dahildir. Argüman, kaymanın teknomerkezci olduğundan çok entelektüel olduğudur.
+Kurumsal strateji de belgelenmiştir. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]], Lingnan Üniversitesi’nin kendisini dijital çağda araştırma yoğun bir liberal sanatlar kurumu olarak yeniden konumlandırmasını anlatır; buna [[undergraduate-education|lisans öğrencileri]] için zorunlu GenAI okuryazarlığı ve latent uzayları, difüzyon modellerini, istek metni yazımını, ince ayarı, önyargıyı ve yanlış bilgiyi kapsayan zorunlu birinci sınıf ders dahildir. Argüman, kaymanın teknomerkezci olduğundan çok entelektüel olduğudur.
 
 ## Beşeri bilimler eğitmenleri için çıkarımlar
 

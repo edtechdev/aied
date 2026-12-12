@@ -11,7 +11,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
 connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
-updated: "2026-12-10T23:59:56-05:00"
+updated: "2026-12-12T17:15:41-05:00"
 
 ---
 
@@ -73,6 +73,8 @@ Bağımlılıklar modellendiğinde bir yol optimizasyon problemine dönüşür. 
 PersonaPath sıralama sorusunu, kararın *birimi*ni tartışarak ileriye taşır. [[personapath-personalized-learning-paths-2026|Liu ve ark. (2026)]], sıradaki maddeyi etkileşim kayıtlarından çıkaran Alıştırma-Merkezli (Exercise-Centric) önermeyi, bir planlayıcının açık bir öğrenen kimliği (persona), bir yeterlilik durumu ve belirtilen bir hedef birim okuyup bir müfredat hiyerarşisinden sıradaki ders kitabını, birimi ve kavramı seçtiği Bilgi-Merkezli planlama (Knowledge-Centric planning) ile karşılaştırır (77 konu boyunca 347 ders kitabı, 1.751 birim, 4.092 kavram; 411 önkoşul kenarı Cohen’ın κ = 0,93 değerinde %99,5 duyarlılığa kadar doğrulanmıştır). Ayırt edici durum, kayıtların göremediğidir: özdeş doğruluk kayıtlarına sahip ama farklı hedefleri olan iki öğrenen farklı güzergâhlara ihtiyaç duyar ve bunu yalnızca hedef görünür kılar. On YZ’nin (1B–30B+) kapalı döngü değerlendirmesi, toplu bir metriğin karıştırdığı boyutları ayırır — DeepSeek-V3.1, önkoşul/[[hallucination-risk|sanrı]] geçerliliğinde %90,9'a ulaşır ama uyarlanabilirlikte yalnızca %44,3'e, Temel Eğitimde %29,5 ve [[higher-ed|Higher Education]] alanında %14,6 nihai geçme oranı ile; hiçbir model uyarlanabilirlikte hiçbir yerde %44,7'yi geçemez. İki iptal analizi teşhisi keskinleştirir: kimlikten (persona) yeterlilik alanını çıkarmak, geçerliliği neredeyse hareket ettirmeden uyarlanabilirlikten 26,1 puana kadar kayba yol açar ve tek atışlı yol üretimi, uyarlanabilirliği 28,8 düşürürken geçerliliği 30,8 puana kadar yükseltir — müfredata uygun sıralama, öğrenene koşullu sıralamadan çok daha kolay bir hedeftir; bu, yol kalitesini öğrenen uyumu kısıtı olmadan bildirmeye karşı bir uyarıdır ([[personapath-personalized-learning-paths-2026|Liu, 2026]]).
 
 Önkoşul yapısı ayrıca öğrenen yerine müfredat üzerinde bir teşhis mercebi olarak da çalışır. [[knowledge-gap-detection-ai-tas|Medhat ve meslektaşları (2026)]], bir YZ öğretim asistanına yöneltilen öğrenci sorularını GPT-4 ile çıkarılmış bir önkoşul grafiğine karşı sınıflandırır; 164 lisansüstü öğrenciden 1.340 soru olayı üzerinde 43 etiket boyunca %80,0 doğruluğa ulaşır ve konu düzeyindeki soru hacminin öğrencilerin [[self-report-measures|kendi bildirdiği]] güçlükle ilişkili olduğunu bulur (Spearman’ın ρ = 0,491, p = 0,008). Etkileşim kaydı, ek değerlendirme yükü olmadan müfredatın sıralamasının öğrenenleri nerede yüzüstü bıraktığının bir haritası haline gelir.
+
+Soğuk başlangıç, aynı grafiğin herhangi bir etkileşim var olmadan önce okunmasıdır. Yeni bir öğrenen için yerleştirme tanılaması, önkoşulları doğrulanmış becerilerin sınırını belirlemek zorundadır ve Goh (2026) her soruyu tek bir becerinin belirsizliği üzerinden değil, bu kümenin tamamı üzerindeki beklenen etkisi üzerinden seçer ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). 25, 72 ve 34 beceriden oluşan üç benzetimli kurs grafiğinde bu seçim, bağımsız beceri-beceri sorgulamaya kıyasla ortalama soru sayısını %24,1 ile %35,3 arasında azaltmış; serbest bırakma kesinliği ve sınır geri çağırması 0,1 yüzde puanından daha az değişmiştir. Öğrenenler benzetimle oluşturulduğu için tasarruf, ölçülmüş bir yük değil bir çalışma noktası tahminidir.
 
 ## Önerilerin Açıklanması ve Denetlenmesi
 

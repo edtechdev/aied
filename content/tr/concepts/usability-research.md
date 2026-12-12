@@ -8,7 +8,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [usability-research]
 translation_of: concepts/usability-research
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-05T05:43:16-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [research-methods-aied, qualitative-research, human-ai-collaboration, student-experience, ai-ed-evaluation, learning-design, design-thinking, intelligent-tutoring]
 connected_articles: [icub-humanoid-storytelling-llm-hri-2025, rhaimi-productivemath-2025, supplynet-visual-exploratory-learning, anvil-ai-educational-animations, code-anchor-multi-view-visualization, learn-framework-responsible-genai-pbl-2026, feedback-futures-genai, llm-chatbots-cs-multiple-choice, conversational-ai-agents-umbrella-review-2026, aref-designed-to-fail-agent-usability-typology-2026]
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-12T17:13:42-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -58,6 +58,7 @@ Kullanılabilirlik ve UX araştırması şu gibi sorulara yanıt verir: Öğrenc
 - **YZ öğrenme aracı değerlendirmesi.** [[rhaimi-productivemath-2025|ProductiveMath]], [[supplynet-visual-exploratory-learning|SupplyNet]] ve [[anvil-ai-educational-animations|eğitim animasyonları]], kullanılabilirlik ve UX açısından değerlendirilir.
 - **İnsan-robot ve [[conversational-ai|konuşma tabanlı YZ]] etkileşimi.** [[icub-humanoid-storytelling-llm-hri-2025|İnsansı hikâye anlatma çalışması]], [[llm|büyük dil modelleri]] destekli etkileşimin açık bir kullanılabilirlik çalışmasıdır; [[conversational-ai-agents-umbrella-review-2026|konuşma tabanlı YZ etmenleri üzerine bir şemsiye derleme]], kullanılabilirlik ve etkileşim kalitesini yinelenen bir tema olarak belirler.
 - **Tasarım ve iyileştirme.** Kullanılabilirlik bulguları yinelemeli tasarımı besler (bkz. [[design-thinking|Tasarım odaklı düşünme]] ve [[learning-design|öğrenme tasarımı]]); araçları etkililik testinden önce ya da onunla birlikte iyileştirir.
+- **Tasarım hatasının tanısı olarak kullanılabilirlik nitelikleri.** [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]], Nielsen’in beş niteliğini — öğrenilebilirlik, verimlilik, hatırlanabilirlik, hata ve tatmin — eğitim amaçlı YZ etmenlerine yöneltir. Savı şudur: bu niteliklerden herhangi birindeki açık, öğrencinin aracı yanlış kullanması değil, yapıta içkin bir öğrenme başarısızlığıdır. Tipoloji kavramsaldır ve herhangi bir ölçüm sunmaz.
 - **Bağlamlar arası tek bir ölçüt ve onu sınırlayan tavan.** [[mendonca-llm-feedback-perceived-usefulness-programming-2026|Mendonça ve ark. (2026)]], alan, görev ve ölçüt sabit tutulurken eğitim düzeyi değiştiğinden, 144 öğrencinin 893 geri bildirim cevabı ve 237 rapor üzerine verdiği puanlar disiplinlerden çok bağlamları karşılaştırır — ve yalnızca algılanan doğruluk düzeyler arasında farklılaşmıştır. Çalışma ayrıca bu tür kullanıcı değerlendirmesinin sınırını da adlandırır: öğrencilerin %72,2 ile %86,4’ü ortalama olarak 5 üzerinden en az 4 puan vermiştir ve yazarlar, önceden bir marj belirlenmediğinden anlamlı olmayan farklılıkların denkliği kurmadığını belirtir.
 - **Bulgunun bir parçası olarak bildirilen değerlendirici tasarımı.** [[bespoke-industry-personalized-lecture-videos-2026|Puech ve ark. (2026)]], 25 alan uzmanından 92 yeniden üretilmiş dersi, “standart bir [[online-teaching-and-learning|MOOC]] dersinin kalitesinde” çıpalı bir [[rubrics|dereceli puanlama anahtarına]] göre değerlendirmelerini istemiş; her videoyu tek bir değerlendiriciye atamıştır (k = 1), böylece paneli yinelenen puanlar toplamak yerine derlemin daha geniş bir kısmına yaymıştır. Ödünleşim gizlenmek yerine modellenir: rastgele kesişimli bir model, artık varyansın yaklaşık %35’ini değerlendiriciye atfeder (ICC = 0,35) ve aralıklar değerlendirici kümelerine göre kümelenir; uzman panelinin “çıtanın üstünde ya da eşitte %87” bulgusunu dürüst bir aralıkla bildirebilmesinin yolu budur.
 

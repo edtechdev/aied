@@ -1,7 +1,7 @@
 ---
 title: Sokratik Yöntem
 created: "2026-10-14T23:00:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:17:25-05:00"
 connected_resources: [matt-pocock-skills, context-aideatext]
 type: concept
 foundations: [ai-education, critical-thinking]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/socratic-method
-source_updated: "2026-11-26T13:42:00-05:00"
+source_updated: "2026-12-04T12:19:03-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,8 @@ Sokratik yaklaşım, [[llm-training-and-fine-tuning|EduQwen]] ilkesini doğrudan
 
 İpucu tasarımının belgelenmiş bir biçimi farklı bir alanda vardır. CEFR A1–B1 düzeyinde 58 üniversite öğrencisiyle yürütülen ikinci dil revizyon görevinde tasarım, yönlendirilmiş ipuçları vermiş ve öğrenenlerden düzeltmeyi almak yerine çıkarsamalarını istemiştir ([[lukesova-clue-before-correction-2026|Lukešová & Jennings, 2026]]). Azalmış bilişsel yük ve kişiselleştirilmiş revizyon yolları, ağırlıklı olarak bir ipucuna göre hareket edecek kadar ön bilgiye zaten sahip öğrenenler için bildirilmiş ve geri bildirim derinliği öğrencinin ne kadar iyi istek metni yazdığına göre değişmiştir. Dolayısıyla düzeltmeyi saklamanın bir yeterlik tabanı vardır; bu, kalibrasyon sorununun bir çalışmanın ölçebileceği biçimidir.
 
+Dialogik katman, iddia etmek yerine kanıt göstermekle sınırlanabilir: ETQ-AI öğretmenleri bir yanlış kanı maddesiyle tartışmaya davet ettiğinde, anlaşmazlık beklenen yanıttır ve tartışmayı sürdürmek asıl sayılan şeydir ([[etq-ai-conversational-teacher-training-2026|Miranda ve Calvani, 2026]]).
+
 ## Etkililiğe dair kanıtlar
 
 Geniş kayıtlı bir giriş mekaniği dersinde kullanılan özel bir Sokratik YZ sohbet robotu (150 birinci sınıf [[stem-education|STEM]] öğrencisi) ölçülebilir akıl yürütme kazanımları üretti:
@@ -100,7 +102,7 @@ Kısıtlamaya ilişkin en güçlü nedensel destek tersi yönde işaret eder: bi
 
 Sadakat yapılandırmayla garanti edilmez: amaç için yapılandırılmış bir ISLE kolaylaştırıcısı, öğrencilerin tersine çevirdiği tahmin öncesi test sırasını geri getirmiş; ancak “hangisinin daha ağır olduğunu sadece bize söyleyin” diye zorlandığında hiç kimsenin ölçmediği kütle değerleri üretmiş ve sorgulamadan veri uydurmaya geçmiştir ([[embodied-inquiry-ai-facilitator-physics-2026|Tufino & Damiani (2026)]]).
 
-[[mikaelyan-socratic-challenger-2026|Mikaelyan ve ark. (2026)]], tek bir lisans dersinde sekiz adımlı bir üretken YZ Sokratik iş akışını haritalandırmış ve 45 yansıtmanın 22’sinde açık üstbilişsel dil bulmuştur; adım derecelendirmeleri yüksekti, ancak hiçbir öğrenme sonucu ölçülmemiştir.
+[[mikaelyan-socratic-challenger-2026|Mikaelyan ve ark. (2026)]], tek bir [[undergraduate-education|lisans]] dersinde sekiz adımlı bir üretken YZ Sokratik iş akışını haritalandırmış ve 45 yansıtmanın 22’sinde açık üstbilişsel dil bulmuştur; adım derecelendirmeleri yüksekti, ancak hiçbir öğrenme sonucu ölçülmemiştir.
 
 ## Araştırma kanıtları
 

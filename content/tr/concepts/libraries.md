@@ -1,7 +1,7 @@
 ---
 title: Kütüphaneler
 created: "2026-11-08T12:44:33-05:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:48:00-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -15,7 +15,7 @@ confidence: medium
 connected_resources: [public-ai-libraries]
 contributors: [editor]
 translation_of: concepts/libraries
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -70,6 +70,8 @@ Kütüphaneler YZ öğretimini, bunun için bir [[curriculum-design|müfredatı]
 Personel kapasitesi anket çalışmalarında yinelenen kısıttır: 38 Nijerya kurumundaki 412 akademik kütüphaneci, bilgi okuryazarlığı ve YZ öğretiminde [[student-engagement|öğrenci katılımı]] stratejileri açısından incelendi ve personel gelişimi, derlemeler boyunca kütüphanelerin talep ettiği müdahale olarak yinelenir ([[dada-librarians-information-literacy-ai-nigeria-2026|Dada, 2026]]). İşlevsel soru, personelin eğitilip eğitilmeyeceği değil, eğitimin kütüphanenin yürütmeye karar verdiği bir hizmete bağlı olup olmadığıdır.
 
 Kadro, derlemelerin yerinden etme anlatısıyla ayrıştığı yerdir. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole ve Osuagwu (2026)]] 1.684 kaydı 42 çalışmaya daraltan bir PRISMA araması yürüttü ve yer değiştirme değil rol dönüşümü buldu: YZ kütüphanecisi kadroları, danışma, öğretim, üstveri ve yönetim işlerine emilen YZ görevleri ve başında YZ ile [[statistics-and-data-science-education|veri okuryazarlığı]] ve makine çıktısının [[critical-thinking|eleştirel değerlendirmesi]] bulunan beş yinelenen yeterlilik kümesi. Eğitim bulguları pratik olanıdır — literatür [[professional-training|yeniden beceri kazandırma]] beklerken bunun için çok az yapılandırılmış destek bildirir.
+
+O literatür, yeniden beceri kazandırmayı var ya da yok olarak sayar; tek kurumlu bir yorum ise bunun içinde kimin olduğunu sorar. Murph, kütüphane personeline yönelik programların yöneticileri ve [[librarians|kütüphanecileri]] kastettiğini, araçların artık ulaştığı işin çoğunu yürüten destek personeli ile çalışarak okuyan öğrenci çalışanların ise dışarıda bırakıldığını savunur — 1938 tarihli Adil Çalışma Standartları Yasası’nın değiştirilmiş hâli uyarınca çalışan sayılan ve kütüphanenin düşük ücretli saatlerine bağımlı olduğu öğrenciler. En az reddedebilecek olanlardan bir YZ aracını denemelerini isteyen yöneticiler, benimsemeyi en az dayanağı olan kişiler üzerinde bir deneme sürüşüne dönüştürür; bu da eğitim açığını saatlerden önce kimin personel sayıldığı sorusuna bağlar ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Bir YZ sorunu olarak kamusal erişim
 

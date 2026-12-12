@@ -1,7 +1,7 @@
 ---
 title: "Hesaplamalı Düşünme"
 created: "2026-10-14T21:35:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T17:20:59-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -81,6 +81,9 @@ Yapay zeka çağında CT için merkezi bir hedef, öğrencileri ve öğretmenler
 Yeni meta-analitik kanıtlar bu tabloyu keskinleştirir. [[astor-computational-thinking-meta-review-2026|128 CT sistematik derlemesini kapsayan bir meta-derleme]], alanın CT’yi problemleri çözmek için hesaplama adımları ve algoritmalar kullanan soyut modellerle akıl yürütme biçimi olarak tanımlayan birleşik bir tanım üzerinde yakınlaştığını bulmaktadır — bu, üretim odaklı öğrenmenin talep ettiği, yanıt tüketmekten çok model kurma türünden düşüncenin tam olarak kendisidir. [[tsingidou-ct-robotics-kindergarten-2026|Çocukluk dönemi robotikte CT araştırması]], erken çocukluktaki öğrenenlerin bile robotlarla oyuna dayalı inşa yoluyla üretici hâle geldiğini; problem tabanlı öğrenmeyi, [[storytelling-in-education|hikâye anlatıcılığını]] ve iskelelemeyi kullanarak teknolojiyi yalnızca işletilen değil, inşa edilen bir şey olarak görmeye giden gelişimsel ilk adımı attığını göstermektedir. Ve [[solving-vs-evaluating-genai-solutions|değerlendirme ve eleştiri araştırması]], CT’nin kusurlu YZ çözümlerini yargılayarak ve hata ayıklayarak çalıştırılabileceğini göstermektedir — bu, pasif tüketim tuzağına direnen, YZ çıktısına karşı üretici bir duruştur.
 
 Pratik sonuç, CT öğretiminin öğrenenlerin *YZ ile şeyler yapmasını* sağlayacak biçimde tasarlanması gerektiğidir — modelleri yazmak, ajanlar inşa etmek, yapıtlar oluşturmak ve YZ çıktısını eleştirmek — bitmiş çözümleri teslim almak yerine. Bu hem CT’yi derinleştirir hem de [[ai-literacy|YZ okuryazarlığı]] salt kavramsal değil, katılımcı ve yaratıcı olarak inşa edilmesini sağlar. Öğretmenlerin ise YZ araçlarını kullanmaktan YZ destekli öğrenme etkinlikleri tasarlamaya geçmek için desteğe ihtiyacı vardır (bkz. [[teacher-role|Öğretmenlik]] ve [[professional-training|i̇ş yeri öğrenmesi]]).
+
+BT 1.0 / BT 2.0 ayrımı bu tür dersler için bir tasarım denetimidir. Tedre ve meslektaşlarının 2021 çerçevelemesi kural tabanlı çekirdeği — soyutlama, ayrıştırma, algoritmalar — korur ve veri odaklı uygulamaları ekler: veriyi temizleyip etiketlemek, ardından bir amaç için model eğitmek. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya ve ark. (2026)]], on etkinlik boyunca her iki yarıyı kapsayan beş haftalık bir öğretmen eğitimi modülü kurdu — Scratch ve Zoombinis, bir Finch robotu, Code.org'un AI for Oceans'ı, Teachable Machine, etik değerlendirmeler — ve bu modül 39 öğretmen adayının YZ öğretme konusundaki güvenini keskin biçimde yükseltirken, öğretmenin öğrenci çıktılarını değiştirdiği inancını düz bıraktı. Bir model üretmek ile bir başkasına onu üretmeyi öğretmek ayrı yetkinlikler olarak çıkıyor ve bir modül ikincisine dokunmadan birincisini sağlayabiliyor.
+
 
 Başkalarının modellerini yeniden kullanmak üretici duruşuna aittir: yayımlanmış bir YZ modelini uygulamak — seçmek, kurmak, çalıştırmak ve doğrulamak — öngörülen her arıza için bir geri dönüş rotasıyla öğrenilebilir, yapılandırılmış bir beceri olarak öğretilebilir; ve programlama geçmişi olmayan üç [[chemistry-education|kimya]] lisans öğrencisi dört ay içinde bir enzim–substrat tahmin modelinin çoğaltmasını yapıp modeli genişletmiştir ([[praise-non-programmer-ai-model-implementation-2026|Achterweust ve ark. (2026)]]).
 

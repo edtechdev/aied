@@ -1,14 +1,14 @@
 ---
 title: Ortaöğretim
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T17:17:28-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,8 @@ Bu yüzden değerlendirme sorusu, tamamlanmış bir ürünün hâlâ neyi sertif
 - **İki saatlik bir atölye, öz bildirimin kaçırdığı davranışları değiştirir.** 8–9. sınıflardaki 116 Fransız öğrenci arasında, katılanlar belirsiz uyarıları daha az kabul etmiş (%51,5'e karşı %66,7) ve zayıf bir cevaptan sonra %59,2'si bir yanıt sormuştur, bu oran karşılaştırmada %27,9'dur; YZ okuryazarlığı öz bildirimleri hiçbirini yordamamıştır ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc vd., 2026]]).
 
 - **Kullanım amacı sıklıktan daha fazlasını taşır.** Dört Çin bölgesinde 12.191 on beş yaşındaki öğrenci arasında, öğrenme odaklı kullanıma kaymak sabit sıklıkta 5,8 PISA puanına değer olurken, özetleme ve taslağa kaymak 6,6 puan maliyetine mal olmuştur ([[wu-genai-scientific-literacy-china-2026|Wu vd., 2026]]).
+
+- **Gençlere yönelik bir talimat, tek bir testin gösterdiğinden fazlasını değiştirir.** Kurgusal 13–17 yaşındakilerle 648 simüle edilmiş sohbette dokuz model API'si %27,5'lik bir kritik başarısızlık oranı üretti. Kullanıcıyı 13–17 yaşında olarak tanımlayan ve gerçek dünya desteğine öncelik veren bir talimat bu oranı yarıdan fazla düşürdü: %31,1'den %11,5'e ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Erken ergenlikteki motivasyon kazanımları ilişkisel bir bedel taşır.** 7–8. sınıflardaki 2.464 Alman öğrencisi arasında, yetkinlik odaklı öğrenmenin içindeki ChatGPT, daha fazla özerklik ve yetkinlik doyumu ile ilişkiliyken daha zayıf aidiyet sağlamıştır ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder vd., 2026]]).
 

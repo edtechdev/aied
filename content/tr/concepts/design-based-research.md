@@ -6,7 +6,7 @@ research_method: [literature review]
 confidence: high
 methods: [design-based-research, research-methods-aied]
 translation_of: concepts/design-based-research
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [research-methods-aied, rct, quantitative-research, qualitative-research, mixed-methods-research, usability-research, learning-design, educational-measurement, learning-gains, limitations-in-aied-research, theory-development-aied, learning-sciences]
 connected_articles: [ai-assisted-collaborative-learning-model-dbr, genai-literacy-training-teacher-education-dbr-2026, crompton-faculty-technology-integration-standards-2026, human-centered-ai-teacher-educators-2026, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, critical-thinking-genai-scaffolding, science-integrated-ai-literacy-curriculum-dbr-2026, play-ai-pre-k-kindergarten-ai-literacy-2026, yasar-llms-iterative-pedagogical-design-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:13:55-05:00"
 
 ---
 
@@ -54,7 +54,7 @@ TTA tek bir tasarım değil, tipik olarak şunları kapsayan yinelemeli bir dön
 4. **Geliştirme** — verileri analiz etmek, tasarımı gözden geçirmek ve yinelemek (genellikle çok sayıda döngüde).
 5. **Teori ve yapıt çıktısı** — kullanılabilir bir müdahale ile genelleştirilebilir tasarım ilkelerinin ya da doğrulanmış bir modelin her ikisini de üretmek.
 
-AIEd’deki örnekleyici örnek, dört aşamalı bir TTA döngüsü — ihtiyaç analizi, model tasarımı, Endonezyalı lisans öğrencileriyle sekiz haftalık bir sınıf uygulaması ve model geliştirme — yürüten; dört aşamalı bir öğrenme döngüsü (sorun belirleme → YZ destekli [[collaborative-learning|işbirlikçi]] sorgulama → işbirlikçi [[problem-solving|problem çözme]] → yansıtma ve sunum) üzerinde yineleme yapan [[ai-assisted-collaborative-learning-model-dbr|YZ Destekli İşbirlikçi Öğrenme (AACL) Modeli çalışmasıdır]].
+AIEd’deki örnekleyici örnek, dört aşamalı bir TTA döngüsü — ihtiyaç analizi, model tasarımı, Endonezyalı [[undergraduate-education|lisans öğrencileriyle]] sekiz haftalık bir sınıf uygulaması ve model geliştirme — yürüten; dört aşamalı bir öğrenme döngüsü (sorun belirleme → YZ destekli [[collaborative-learning|işbirlikçi]] sorgulama → işbirlikçi [[problem-solving|problem çözme]] → yansıtma ve sunum) üzerinde yineleme yapan [[ai-assisted-collaborative-learning-model-dbr|YZ Destekli İşbirlikçi Öğrenme (AACL) Modeli çalışmasıdır]].
 
 ## TTA araştırmada nasıl görünür
 

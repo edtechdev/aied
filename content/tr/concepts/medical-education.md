@@ -1,7 +1,7 @@
 ---
 title: Tıp ve Sağlık Meslekleri Eğitimi
 created: "2026-10-14T22:45:00-04:00"
-updated: "2026-12-10T23:35:01-05:00"
+updated: "2026-12-12T17:21:38-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ Tıp ve sağlık meslekleri eğitiminde YZ, eğitimde-YZ araştırmasının büy
 
 Sahra-altı Afrika kanıtı, bu boşluğu maddi kısıt altında somutlaştırır. Gana’daki bir kamu üniversitesinde altı yardımcı sağlık programında 417 [[undergraduate-education|lisans öğrencisini]] tarayan [[ago-prompt-literacy-allied-health-2026|Ago ve ark. (2026)]], yüzde 76,3’ünün (n = 318) sorumlu YZ kullanımına ilişkin daha önce hiçbir öğretim almadığını buldu ve öğrenciler kullanımlarındaki kısıtlardan ücretli abonelikleri ve internet bağlantısını saydı. İstedikleri yasaktan çok müfredattı: YZ okuryazarlığı ve kapasite geliştirme, önerilen destek stratejilerinin dörtte üçünden fazlasına tekabül eden 185 kod çekti.
 
+475 Kuveytli tıp öğrencisiyle tek kurumda yapılan bir anket, YZ'nin neredeyse evrensel akademik kullanımını buldu (418 öğrenci, %88) ve bu kullanım klinik akıl yürütmeden çok sınav hazırlığında yoğunlaşıyordu ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Kullanıcıların çoğu haftada ya da günde bir kez ona bel bağlıyordu ve üçte biri kurumun kurallarını bilmediğini bildirdi. Kolayda örneklemdeki öz bildirimli yarar, çalışma yardımını öğrenmeden ayıramaz.
+
 ### Neden önemli
 
 - **Benimseme, araç bulunabilirliğinden çok gelir düzeyini izler.** [[ma-ai-medical-education-lmic-2026|Ma ve ark. (2026)]], Mart 2015 ile Mart 2025 arasında düşük ve orta gelirli ülkelerde tıp eğitiminde YZ üzerine 8.136 kaydı tarayarak 33 çalışmaya indirdi. Dâhil edilen çalışmaların yalnızca dördü düşük gelirli ülkelerden gelirken on beşi alt-orta ve on dördü üst-orta gelirli ülkelerdendi; Çin ve Hindistan baskındı. Uygulamalar kaynakları izledi: düşük gelirli ortamlarda ödevler ve sınav hazırlığı için Snapchat AI gibi erişilebilir konuşma araçları, orta gelirli ortamlarda vaka senaryosu analizi ve madde üretimi için genel amaçlı [[generative-ai|üretken YZ]], daha yüksek kaynaklı ortamlarda ise özel sistemler.
@@ -108,15 +110,15 @@ HPE, YZ’nin yararlarının (ölçeklenebilir pratik, uyarlamalı geri bildirim
 - **Oyunlaştırılmış ve disiplinler arası YZ’yi düşünceli biçimde uyarlayın.** [[medgame-llm-medical-education-gamification|Oyunlaştırılmış LLM öğrenmesi]] ve [[alrazeeni-transforming-nursing-education-ai-2026|hemşirelik eğitimi dönüşümü]] vaat sunar ancak güvenlik ve beceri sonuçları açısından değerlendirmeye ihtiyaç duyar; hemşirelik için özellikle, güvenlik-ve-beceri kanıtı — YZ destekli simülasyonun standartlaştırılmış hastaların gerisinde kaldığı RCT dâhil — [[nursing-education|hemşirelik eğitimi]] üzerinde toplanmıştır.
 - **Müfredatı eldeki araçlara göre değil kanıta göre sıralayın.** Aynı KAS haritası, kanıtın nerede kalın ve nerede ince olduğunu gösterir: etik bilgisi (14 çalışma), sorumluluk (14), uygulama becerileri (16) ve değerlendirme becerileri (18) uzlaşı taşır; teknik bilgi, uygulama bilgisi ve operasyonel beceriler ise her biri 9’da ve işbirliği 7’de durur. Altyapının güvenilmez olduğu yerlerde, yüksek sadakatli simülasyonu beklemek yerine ekran tabanlı vakalar ve açık erişimli model gösterimiyle teknik katmana ulaşın.
 
+## Laboratuvar derslerinde grafik temelli öğretim
+
+2026’da Çin’de bir viroloji [[virtual-labs|laboratuvar]] dersinde yürütülen yarı-deneysel bir çalışma, modülü bir ders bilgi grafiği, grafik temelli bir erişim asistanı, yayımlanmış eşiklerle uyarlamalı yönlendirme ve sanal simülasyon etrafında yeniden inşa etti ve ardından 30 öğrenciyi değiştirilmemiş kurstaki 30 öğrenciyle karşılaştırdı. Deney sınıfı nihai teori sınavında 11,4 puan (d = 1,39) ve laboratuvar işlem kontrol listesinde 13,3 puan (d = 1,61) daha yüksek aldı.([[ai-multifactorial-virology-lab-teaching-2026|Liu ve ark., 2026]])
+
+Sayılara eşlik eden iki uyarı vardır: atama tam sınıfla yapıldığından kümelenme modellenmemiştir ve aralıklar muhtemelen çok dardır; dört bileşen birlikte sunulduğundan etki, bilgi grafiğine ya da asistana değil pakete aittir.
+
 ## Yaygın yanlış anlamalar
 
 - **"Simülasyon yararları tıp eğitiminde kanıtlanmıştır, dolayısıyla YZ simülasyonu için de kanıtlanmıştır."** **19 çalışma (N = 1.253)** üzerine karma yöntemli bir sistematik derleme, YZ güdümlü simülasyonların bu literatürde etki ürettiğini bulur; bu mütevazı bir temeldir ve 19 çalışma boyunca 1.253 katılımcı, ölçekte konuşlandırılan bir teknoloji için dar bir dayanaktır.
 - **"Soru, LLM'lerin klinik eğitimde neler yapabileceğidir."** **47 ülkede 489 çalışma** üzerine eleştirel bütünleştirici bir derleme, soruyu **LLM'lerin neler yapabileceğinden** neye güvenilmesi gerektiğine kaydırır. Yetenek sorusu büyük ölçüde yanıtlanmıştır; yönetişim sorusu değil.
 - **"Standartlaştırılmış hastalar ölçeklenemeyecek kadar maliyetlidir."** **95 analiz edilmiş tıp öğrencisiyle randomize kontrollü bir çalışma**, klinik görüşme eğitiminde **çok etmenli YZ standartlaştırılmış hastaları** kullandı. Ele alınan kısıt, eğitilmiş insan aktörlerin bulunabilirliğidir; bu bir kadro sorunudur, sadakat sorunu değil.
 - **"Yayımlanmış bir YZ yetkinlik çerçevesini benimsemek müfredat sorusunu çözer."** [[xiang-ai-nursing-education-kas-framework-2026|Xiang ve ark. (2026)]], 1.750 kaydı 23 çalışmaya süzerek — 15 derleme, 4 [[qualitative-research|nitel]] ve 4 [[quantitative-research|nicel]], 15 ülke ve 2022-2026 arası — bunları Bilgi, Tutum ve Beceri modeline eşledi. Uygulama alanları tıp eğitiminde (n = 11, yüzde 47,8), genel eğitimde (n = 9, yüzde 39,1) ve diğer eğitimde (n = 3, yüzde 13,0) yoğunlaştı ve karşılaştırdıkları adlandırılmış hemşirelik çerçeveleri — N.U.R.S.E.S., AI-ABCs ve CARE — ya pedagojik uygulama için açık yollar sunmuyor ya da değerlendirme yöntemleri olmadan izole becerileri kapsıyor. Kurdukları 12 alt boyutlu harita doğrulanmayı bekleyen bir öneridir; bu da onu yerleşik bir müfredat değil, karşısında öğretilecek bir şey yapar.
-
-## Laboratuvar derslerinde grafik temelli öğretim
-
-2026’da Çin’de bir viroloji [[virtual-labs|laboratuvar]] dersinde yürütülen yarı-deneysel bir çalışma, modülü bir ders bilgi grafiği, grafik temelli bir erişim asistanı, yayımlanmış eşiklerle uyarlamalı yönlendirme ve sanal simülasyon etrafında yeniden inşa etti ve ardından 30 öğrenciyi değiştirilmemiş kurstaki 30 öğrenciyle karşılaştırdı. Deney sınıfı nihai teori sınavında 11,4 puan (d = 1,39) ve laboratuvar işlem kontrol listesinde 13,3 puan (d = 1,61) daha yüksek aldı.([[ai-multifactorial-virology-lab-teaching-2026|Liu ve ark., 2026]])
-
-Sayılara eşlik eden iki uyarı vardır: atama tam sınıfla yapıldığından kümelenme modellenmemiştir ve aralıklar muhtemelen çok dardır; dört bileşen birlikte sunulduğundan etki, bilgi grafiğine ya da asistana değil pakete aittir.

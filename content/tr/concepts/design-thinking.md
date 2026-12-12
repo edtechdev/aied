@@ -9,7 +9,7 @@ audience: [learners]
 level: [higher ed]
 confidence: low
 translation_of: concepts/design-thinking
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
 connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:20:24-05:00"
 
 ---
 
@@ -54,7 +54,7 @@ Tasarım odaklı düşünme yaratıcılık, zanaat ve eleştiri kesişiminde yer
 
 - **Tasarım pedagojisinde ve eğitimci çerçevelerinde YZ.** Tasarım odaklı düşünme eğitimcilerin YZ destekli öğrenmeyi nasıl inşa ettiğini de yapılandırır. [[gaide-vibe-coding-k12-teachers|GAIDE]], [[vibe-coding|vibe coding]] ile YZ destekli araçlar oluşturan K-12 öğretmenlerine tasarım odaklı düşünmeye dayalı bir çerçeve sunar; öğretmenlerin YZ okuryazarlığını yükseltir ve yaratmaya dayalı öğrenmeyi [[educational-development|eğitsel gelişim]] ve [[professional-training|i̇ş yeri öğrenmesi]] olarak destekler. [[dot-framework-survey-2026|DOT Çerçeve anketi]] (n=72), tasarım odaklı düşünmeyi açık sistem kuramına oturtmuş ve uygulayıcıların yinelemeli istek metni yazma ile içerik üretimi sıklıkla kullanırken ihtiyaç değerlendirmesini ve geri bildirim döngülerini yeterince kullanmadığını bulmuştur — bu uygulama–kuram boşluğu, YZ’yi [[human-in-the-loop-ai|i̇nsan-Denetiminde yapay zeka]] denetimi altında yanılabilir, ortak zekâya sahip bir işbirlikçi olarak işlevsel kılar. Öğrencilerle [[social-robot-study-companions|açık sosyal robotların birlikte tasarlanması]] dahi Double Diamond’u (tasarım odaklı düşünmenin bir varyantı) uygulamış, yapıyı erişilebilirlik çevresinde yeniden tasarlamıştır; böylece onarılabilirlik ve [[open-source|açık kaynak]] ilkeleri süregelen öğrenme alanları haline gelmiştir.
 
-**Zihniyetin kendisi ölçülebilir ve bir program boyunca hareket eder.** [[design-thinking-aigc-fashion-film-2026|Liu ve ark. (2026)]], AIGC kullanan 409 moda filmi öğrencisinde beş tasarım odaklı düşünme zihniyeti boyutunu doğrulamış ve üçüncü sınıf öğrencilerini beşinin tamamında daha yüksek bulmuştur; en büyük standartlaştırılmış farklar abduktif akıl yürütme (0,865) ve yaratıcı özgüvendedir (0,760) — bu, tek başına üretilen alternatiflerin kanıtlamadığı bir [[design-education|tasarım eğitimi]] çıktısıdır.
+**[[mindset|Zihniyet]]in kendisi ölçülebilir ve bir program boyunca hareket eder.** [[design-thinking-aigc-fashion-film-2026|Liu ve ark. (2026)]], AIGC kullanan 409 moda filmi öğrencisinde beş tasarım odaklı düşünme zihniyeti boyutunu doğrulamış ve üçüncü sınıf öğrencilerini beşinin tamamında daha yüksek bulmuştur; en büyük standartlaştırılmış farklar abduktif akıl yürütme (0,865) ve yaratıcı özgüvendedir (0,760) — bu, tek başına üretilen alternatiflerin kanıtlamadığı bir [[design-education|tasarım eğitimi]] çıktısıdır.
 
 ## Pratik rehberlik
 

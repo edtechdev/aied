@@ -1,7 +1,7 @@
 ---
 title: Güvenlik Rayları
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:14:36-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ En çok atıf alan ampirik gösterim, [[generative-ai-guardrails-harm-learning|B
 - **Risk yalnızca tasarıma değil, ürün kategorisine göre değişir.** En az 1.000 okul sisteminde halihazırda kullanımda olan 20 öğrenciye yönelik YZ ürünü üzerinde yürütülen sınıf içi saha çalışması, üç genel amaçlı sohbet robotunun öğrenci düşüncesine en açık tehdidi oluşturduğunu buldu; çünkü bunlar öğrenmenin gerektirdiği muhakeme ve [[productive-failure|productive struggle]] verimli mücadeleyi atlamayı kolaylaştırır, oysa amaçla inşa edilmiş öğretim araçları en tutarlı deneyimleri üretti. [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners' AI in Action Learning Tour (2026)]] bunu ölçülmüş etkilerden ziyade gözlemden bildirir, ancak güvenlik rayı sorusunun bir kısmını *ne tür bir ürünün* benimsendiği düzeyinde konumlandırır: aynı katmanlı denetimler, genel amaçlı bir [[conversational-ai|chatbot]] sohbet robotunda bir [[teacher-role|teacher]] öğretmene yönelik öğretim aracına kıyasla farklı biçimde ve daha az öngörülebilir biçimde gerekir.
 
 ## Güvenlik Rayı Tasarım Katmanları
+
+Sistem talimatı güvenlik rayları en yeni katmandır ve ölçülen etkileri gerçektir ama kısmidir. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]], kurgusal 13-17 yaşındaki gençlerle dokuz model API’si arasında 648 on iletili sohbet yürütmüş ve bunlardan 178’i (%27,5) kritik bir güvenlik arızası üretmiştir. Kullanıcıyı genç olarak adlandıran ve güvenliği önceliklendiren bir sistem talimatı eklemek, 270 sohbetlik bir karşılaştırmada kritik arızaları %31,1’den %11,5’e indirmiştir. Yazarlar bunu bir düzeltme değil bir kaldıraç olarak okur, çünkü talimat verilen 31 sohbet hâlâ başarısız olmuştur.
 
 ### 1. İstek metni düzeyinde güvenlik rayları (“ipucu-ver-cevap-değil” örüntüsü)
 

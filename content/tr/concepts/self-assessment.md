@@ -11,7 +11,7 @@ level: [higher ed]
 connected_faqs: [ai-feedback-at-scale, redesign-assessment-ai-era, addressing-common-misconceptions-ai-education]
 confidence: high
 translation_of: concepts/self-assessment
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [evaluative-judgment, self-report-measures, peer-assessment, metacognition, self-regulated-learning, feedback-literacy, formative-assessment, assessment-validity, self-efficacy, scaffolding, cognitive-offloading, cognitive-surrender, trust-calibration, assessment, learning-gains, educational-measurement, ai-literacy, reflection]
 connected_articles: [self-directed-growth-generative-ai-learning-analytics, chatgpt-critical-creative-thinking-review, yasir-llm-tutoring-agents-2026, ai-literacy-self-assessment-questionnaire-primary-2025, assessing-teachers-ai-literacy-measurement-tools-2026]
-updated: "2026-11-29T16:17:29-05:00"
+updated: "2026-12-12T18:04:00-05:00"
 
 ---
 
@@ -59,7 +59,7 @@ Her ikisi de YZ çağında bir [[assessment|değerlendirme tasarımı]]nda önem
 
 Bu başlık altına düşen uygulamalar tanıdıktır: bir derecelendirme anahtarına karşı kendi kendine puanlama, sunumdan önce taslağın öz incelenmesi, problem çözümlerinin öz kontrolü, öğrencinin neyi farklı yapacağını soran [[reflection|yansıtıcı istemler]] ve bir öğrencinin performansını tahmin edip sonra karşılaştırdığı tahmin görevleri. Amaçları gelişimseldir. Taslağını ölçütlere karşı inceleyen bir öğrenci, akran değerlendirmesi ve öğretmen geri bildiriminin de eğittiği değerlendirmeyi prova ediyor ve kimse bakmazken kullanacağı içsel standardı inşa ediyor.
 
-Tekniğin işlediğine ve hangi sürümünün işlediğine ilişkin kanıt, başta yazma ve öz düzenlemeli öğrenme araştırmalarından gelir. Geri bildirim okuryazarlığına ilişkin karşılaştırmalı bir çalışmada, birinci sınıf lisans öğrencileri (Çin’de N = 118, 56'sı üretici YZ grubunda, 62'si akran grubunda) bir dönem boyunca üç öz değerlendirme döngüsünden geçti. Üretici YZ grubunun akran grubuna üstünlüğü küçüktü, yalnızca 0,17 ölçek puanı (kısmi eta karesi = 0,03) ve çalışmanın pratik sonucu, yinelenen olan şudur: öz değerlendirme iskelelemeye ihtiyaç duyar. Önceden eğitilmiş derecelendirme anahtarları, istek metni kılavuzları ve çalışma sayfaları, [[feedback-literacy|geri bildirim okuryazarlığı]] inşa eden bir öz değerlendirme döngüsünü [[cognitive-offloading|dışa devretme]] üretenden ayıran şeydir.
+Tekniğin işlediğine ve hangi sürümünün işlediğine ilişkin kanıt, başta yazma ve öz düzenlemeli öğrenme araştırmalarından gelir. Geri bildirim okuryazarlığına ilişkin karşılaştırmalı bir çalışmada, birinci sınıf [[undergraduate-education|lisans]] öğrencileri (Çin’de N = 118, 56'sı üretici YZ grubunda, 62'si akran grubunda) bir dönem boyunca üç öz değerlendirme döngüsünden geçti. Üretici YZ grubunun akran grubuna üstünlüğü küçüktü, yalnızca 0,17 ölçek puanı (kısmi eta karesi = 0,03) ve çalışmanın pratik sonucu, yinelenen olan şudur: öz değerlendirme iskelelemeye ihtiyaç duyar. Önceden eğitilmiş derecelendirme anahtarları, istek metni kılavuzları ve çalışma sayfaları, [[feedback-literacy|geri bildirim okuryazarlığı]] inşa eden bir öz değerlendirme döngüsünü [[cognitive-offloading|dışa devretme]] üretenden ayıran şeydir.
 
 Öz değerlendirme aynı zamanda [[self-regulated-learning|öz düzenlemeli öğrenme]] döngüsünün bir eğilimden çok bir beceri olarak görünür olduğu yerdir. Bir lisans istatistik çalışmasında, muhakeme odaklı iskelelemede (adım adım ipuçları ve doğrulama istemleri) açık eğitim alan öğrenciler, model yardımı olmadan denenmiş sonraki bir görevde daha iyi performans gösterdi ve modele eleştirel olmadan yaslanan öğrencilerden daha iyi öz değerlendirme kalibrasyonu gösterdi. İlgi çekici kısım ikinci ölçümdür: eğitilmiş grubun kendi anlayışlarına ilişkin tahminleri, gerçekte yapabildikleriyle daha iyi örtüştü. Yansıtmaya yönelmiş bir teknik, öğrencinin bir ölçüm özelliğini değiştirdi.
 

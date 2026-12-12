@@ -1,7 +1,7 @@
 ---
 title: Eğitimde Yapay Zekada Teori Geliştirme
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:18:47-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -58,7 +58,7 @@ Mevcut çerçeveleri uygulamak yerine YZ çağı için açıkça yeni teori yaza
 Sentetik pozisyon, önerme ortaya koyan rakip bir girişim ekler: *sentetik terfi* ve *yetkisizlik* — yoğun biçimde seslendirilmiş ama sahipsiz bir benlik — adlarını verir ve bir yaşam kararı anlatısının okur tarafından atfedilen yazarlığı ile tutarlılığının ters yönlerde hareket ettiği bir çapraz etkileşim öngörür ([[synthetic-position-self-authorship-2026|Du ve ark. (2026)]]).
 - **Etkilcilik.** [[yan-agentivism-learning-theory-ai-2026|Yan ve Gašević (2026)]], Etkilcilik’i [[human-ai-collaboration|insan-YZ etkileşimi]] için orta-ölçekli bir öğrenme kuramı olarak önerir; öğrenmeyi YZ ile görevin başarıyla tamamlanmasından çok insan kapasitesindeki kalıcı büyüme olarak tanımlar ve dört mekanizma belirtir: devredilmiş etkenlik, epistemik izleme ve doğrulama, yeniden yapılandırıcı içselleştirme ve azaltılmış destek altında aktarım. Onu diğer güncel girişimlerden ayıran şey yanlışlanabilirliktir: altı önerme ortaya koyar; bunlar arasında YZ’nin öğrenenin sorun çerçeveleme, ölçüt belirleme ve gerekçelendirme sorumluluğunu koruduğu durumlarda öğrenmenin, cevapları kendisinin sağladığı durumlara kıyasla daha güçlü olduğu; doğrulama zorunluluğunun gecikmiş performansı iyileştirmesi gerekirken, yeniden yapılandırma olmadan tekrarlanan düşük sürtünmeli devretmenin öğrenenlerin kendi yetkinliklerine ilişkin kalibrasyonunu zayıflatması gerekir.
 
-Öğretmen tarafı kuramsallaştırma da aynı sınanabilirlik bağlılığını yapar: Yetenek–Karar Modeli, [[tpack|YZ-TPACK]] yeteneğini tutum ve algılanan davranışsal denetimin yukarı akışına yerleştirir ve dört çürütme koşulu adlandırır — aracılık başarısızlığı, ayırt edici çöküş, yöneten sıfırlığı ve bağlam yedekliliği — ancak model sınanmamış durumdadır ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
+Öğretmen tarafı kuramsallaştırma da aynı sınanabilirlik bağlılığını yapar: Yetenek–Karar Modeli, [[tpack|YZ-TPACK]] yeteneğini tutum ve [[theory-of-planned-behavior|algılanan davranışsal denetimin]] yukarı akışına yerleştirir ve dört çürütme koşulu adlandırır — aracılık başarısızlığı, ayırt edici çöküş, yöneten sıfırlığı ve bağlam yedekliliği — ancak model sınanmamış durumdadır ([[capability-decision-model-teacher-readiness-2026|Mnguni (2026)]]).
 
 - **Epistemik ortak-etkenlik.** [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|Makinelerle Öğrenme]], öğrenenlerin ve üretken YZ sistemlerinin bilgiyi ve anlayışı birlikte nasıl ürettiğine dair kuramla beslenen bir model olan “epistemik ortak-etkenlik teorisine doğru” kurar.
 - **Eksik bilişsel taban (ACB).** [[absent-cognitive-baseline-2026|Eksik Bilişsel Taban]], YZ’ye doğal öğrencilerin akademik [[self-assessment|öz-değerlendirmesindeki]] yapısal boşluğu kuramsallaştırır — YZ performansı şişirdiğinde öğrencilerin öğrenmelerini neden fazla tahmin ettiğini açıklayan üç boyutlu bir çerçeve.
@@ -76,7 +76,7 @@ Modelin çıktısı, o statünün gerektirdiği topluluk güvencesi olmadan kole
 
 ## Yerleşik teoriyi geliştirmek
 
-Diğer çalışmalar, yeni paradigmalar kurmak yerine mevcut teoriyi YZ bağlamına taşır: [[critical-thinking-paradox-genai-learning-2026|eleştirel düşünme paradoksu]] çalışması, [[cognitive-offloading|bilişsel yük kuramını]] yük azaltma öğretimiyle bütünleştirerek üç düzeyli bir çerçeve kurar; [[dollinger-equitable-assessment-ai-2026|eşitlikçi değerlendirme]], üretken YZ rahatsızlığı altında [[assessment|değerlendirme]]’ı yeniden kuramsallaştırır. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim ve Anderson (2026)]], [[community-of-inquiry|Soruşma Topluluğu]] çerçevesinin kendisini yeniden kavramsallaştırır: üretken YZ’yi bir araç, diyalogsal ortak ya da spekülatif bir “dördüncü varlık” olarak çerçevelemek yerine onu, bilişsel, sosyal ve [[teacher-role|öğretim]] varlığının nasıl hayata geçirildiğini, kanıtlandığını ve yönetildiğini yeniden yapılandıran bir *epistemik koşul* olarak yeniden konumlandırır — Soruşma Topluluğu varlıklarını insan–üretken YZ topluluklarının sosyoteknik kazanımları olarak yeniden biçimlendirir ve üretken YZ katılımı ile sorgulama niteliğinin insan sorumluluğu üzerinden koşullu biçimde ilişkili olduğu bir yapılandırma temelli sezgisel kural önerir. Bunun çoğu, teoriyi uygulama için uygulanabilir kılan kavramsal çerçeve çalışmasıdır ([[drummond-genai-business-schools-framework-2026|işletme okulu çerçeveleri]], [[valid-student-simulation-llm-2026|geçerli simülasyon]]).
+Diğer çalışmalar, yeni paradigmalar kurmak yerine mevcut teoriyi YZ bağlamına taşır: [[critical-thinking-paradox-genai-learning-2026|eleştirel düşünme paradoksu]] çalışması, [[cognitive-load-theory|bilişsel yük kuramını]] yük azaltma öğretimiyle bütünleştirerek üç düzeyli bir çerçeve kurar; [[dollinger-equitable-assessment-ai-2026|eşitlikçi değerlendirme]], üretken YZ rahatsızlığı altında [[assessment|değerlendirme]]’ı yeniden kuramsallaştırır. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim ve Anderson (2026)]], [[community-of-inquiry|Soruşma Topluluğu]] çerçevesinin kendisini yeniden kavramsallaştırır: üretken YZ’yi bir araç, diyalogsal ortak ya da spekülatif bir “dördüncü varlık” olarak çerçevelemek yerine onu, bilişsel, sosyal ve [[teacher-role|öğretim]] varlığının nasıl hayata geçirildiğini, kanıtlandığını ve yönetildiğini yeniden yapılandıran bir *epistemik koşul* olarak yeniden konumlandırır — Soruşma Topluluğu varlıklarını insan–üretken YZ topluluklarının sosyoteknik kazanımları olarak yeniden biçimlendirir ve üretken YZ katılımı ile sorgulama niteliğinin insan sorumluluğu üzerinden koşullu biçimde ilişkili olduğu bir yapılandırma temelli sezgisel kural önerir. Bunun çoğu, teoriyi uygulama için uygulanabilir kılan kavramsal çerçeve çalışmasıdır ([[drummond-genai-business-schools-framework-2026|işletme okulu çerçeveleri]], [[valid-student-simulation-llm-2026|geçerli simülasyon]]).
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin ve Chang (2026)]], [[self-regulated-learning|öz düzenlemeli öğrenme]] ile insan–YZ düzenlemesini, öğrenenin yalnızca YZ’nin ne yaptığını değil, neyi yönettiğini — ölçütleri, [[evaluative-judgment|değerlendirici yargıları]] ve denetim yetkilendirmesini — adlandırarak genişletir.
 
@@ -97,6 +97,8 @@ Sürtünme paradoksu, yerleşik teorinin bir başka uzantısını sunar: [[frict
 ## AIEd’de teori kullanımı sorunu
 
 Alanın kuramsallaştırması eşit dağılmamıştır. [[limitations-in-aied-research|AIEd araştırmalarındaki sınırlılıklar]], AIEd çalışmalarının teoriyi sıkça zayıf ya da eleştirel olmadan kullandığını belgeler — tekrarlanabilirlik ve ölçüm açıklarıyla birlikte yinelenen bir yöntemsel zayıflık. İncelemeler, birçok AIEd yazısının teoriyi yüzeysel ya da hiç uygulamadığını bulur (örneğin müdahaleleri az sayıda çalışmanın öğrenme kuramına dayandırdığını not eden [[llm-critical-thinking-teamwork-review|literatür incelemeleri]]). Bu, teori *geliştirmeyi* — ve teori *kullanımını* — bilimsel bir üründen çok bir nitelik kaygısı yapar ve [[research-methods-aied|araştırma yöntemleri]] ile [[ai-ed-evaluation|aIEd değerlendirmesi]] ile bağlantılıdır.
+
+Çerçeve geliştirmenin yanlışlamadan önce bir aşaması vardır: bir taksonomiyi uygulayacak kişilerin kategorilerini aynı biçimde okuyup okumadığı. Bir Yeni Zelanda meslek ve yükseköğretim kurumundaki üç akademik personel, YZ–Öğretmen Öğretim Görevleri Spektrumu’nun sekiz sınıflandırmasını derecelendirmiş ve 0,73’lük bir Fleiss kappa değeri üretmiştir; bu, önemli düzeyde olarak okunmuş ve yinelemeli bir [[ai-ed-evaluation|çerçeve değerlendirme]] gündeminde ilk adım olarak sunulmuştur. Denetimin bir tavanı vardır — panel prosedürel basamakları onaylamış, paylaşılan uygulama ve değerlendirici basamakları yargılamayı reddetmiş ve yaratıcı ile ilham verici işlerde bölünmüştür — dolayısıyla üç okuyucu için okunabilirlik kurulmuş, çerçevenin merkezi paylaşımı ise sınanmamış kalmıştır ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh ve ark., 2025]]).
 
 ## Eğitimde yapay zeka felsefesiyle ilişkisi
 

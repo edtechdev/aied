@@ -1,6 +1,6 @@
 ---
 title: YZ Kötüye Kullanımını Azaltma
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:23:30-05:00"
 created: "2026-10-14T21:05:00-04:00"
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 type: concept
@@ -10,7 +10,7 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Kavram, YZ kötüye kullanımının kalıcı öğrenmeyi fiilen zarara uğrattığına dair kanıt üzerine kuruludur — [[ai-misuse-learning-harm|YZ yanlış kullanımı]] içinde belgelenmiş performans–öğrenme açığı — ve bunu yaparken anlık performansı şişirir. Müdahaleler bu zararın mekanizmalarını hedef alır: cevap kopyalama, [[cognitive-offloading|bilişsel yükü dışarı aktarma]], motivasyon erozyonu ve öğrenmenin yer değiştirmesi. Bunlar birbirini dışlamaz; sağlam bir yaklaşım yapısal bir tabanı eğitici kapasite inşasıyla birleştirir.
 
-Kötüye kullanımın oluştuğu mekanizmanın artık ölçülmüş bir zinciri var. [[guo-overreliance-genai-feedback-2026|Guo ve Dong (2026)]], 600 lisans öğrencisiyle anket yapmış ve algılanan bilişsel yükün bilişsel yük dışarı aktarmayı düşük izleme grubunda β = 0,844, yüksek izleme grubunda ise β = 0,840 düzeyinde öngördüğünü bulmuştur. Yük dışarı aktarma ardından YZ geri bildirimine aşırı güveni sırasıyla β = 0,396 ve β = 0,506 ile öngörmüş, dolaylı etkiler 0,335 [0,069, 0,611] ve 0,426 [0,149, 0,648] olmuştur. Yük aynı zamanda aşırı güveni doğrudan da öngörmüştür (β = 0,560 ve 0,419); yani yük dışarı aktarma kısmi bir aracıdır ve yapısal bir kolun saldırabileceği öncül, yükün kendisidir.
+Kötüye kullanımın oluştuğu mekanizmanın artık ölçülmüş bir zinciri var. [[guo-overreliance-genai-feedback-2026|Guo ve Dong (2026)]], 600 [[undergraduate-education|lisans öğrencisiyle]] anket yapmış ve algılanan bilişsel yükün bilişsel yük dışarı aktarmayı düşük izleme grubunda β = 0,844, yüksek izleme grubunda ise β = 0,840 düzeyinde öngördüğünü bulmuştur. Yük dışarı aktarma ardından YZ geri bildirimine aşırı güveni sırasıyla β = 0,396 ve β = 0,506 ile öngörmüş, dolaylı etkiler 0,335 [0,069, 0,611] ve 0,426 [0,149, 0,648] olmuştur. Yük aynı zamanda aşırı güveni doğrudan da öngörmüştür (β = 0,560 ve 0,419); yani yük dışarı aktarma kısmi bir aracıdır ve yapısal bir kolun saldırabileceği öncül, yükün kendisidir.
 
 ## Yapısal kolların neden en çok önem taşıdığı
 

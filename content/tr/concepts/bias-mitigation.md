@@ -2,7 +2,7 @@
 connected_resources: [writing-rhetoric-studies-in-the-loop]
 title: Önyargı Azaltma
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:19:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai, llm]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/bias-mitigation
-source_updated: "2026-11-27T01:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,7 @@ Araştırma birkaç birbirini tamamlayan stratejiyi gözler:
 - **Hattı boyunca denetim:** [[antiskillbench-persona-skills-privacy-2026|persona-becerileri denetimi]] ve ataerkil süzgeç çalışmasına benzer sistematik denetimler, modellerin konuşlandırmadan önce kimlik koşulları boyunca denetlenmesinin değerini gösterir.
 - **Adillik ölçümü, analizin ölçeklendiği yerlerde büyük ölçüde yoktur.** Öğretimin öğrenci değerlendirmesinde NLP uygulayan 421 çalışmanın PRISMA-ScR kapsam derlemesi, yalnızca 8 çalışmada (yüzde 1,9) biçimsel bir adillik ölçütü, 18 çalışmada kurumsal kullanım riski bulurken; çalışma sınırlamaları yüzde 70,5’te ve gizlilik korumaları yüzde 42,3’te görüldü; yazarlar bu eş zamanlı varlığı, [[llm|LLM]] benimsemesinin doğrulama veya sorumlu kullanım bildiriminde orantılı kazanımlar sağlamadan teknik repertuarı genişlettiği biçiminde okurlar ([[nlp-student-evaluation-teaching-scoping-review-2026|Eicher & da Silva (2026)]]).
 - **Grup büyüklüğü dezavantajın vekili değildir:** altı sonradan uygulanan adillik yönteminden ikisi, dezavantajı tanımlarken grup büyüklüğünü kullandıkları için düzelticileri hâlihazırda avantajlı gruplara yönlendirdi; dezavantajın gözlenen eşitsizliğe göre yeniden atanması yöntemlerden birini başka yöne çevirdi, diğeri ise hiçbir tahmini çevirmeden bıraktı — bu, sonradan uygulanan azaltmanın iddia edebileceği konuda bir sınırlılıktır ([[fairness-theatre-early-warning-systems-2026|McConvey vd. (2026)]]).
+- **İstem nötrlüğü görüntü üretimindeki kalıp yargıyı ortadan kaldırmaz; yerini değiştirir.** Öğrencilerin cinsiyet içermeyen istemler yazdığı bir lisansüstü medya seminerinde, ders anlatan bir profesör için yazılan genel bir istek üç koşuda takım elbiseli beyaz erkek profesörler döndürdü ve kadınlar ancak dördüncü ve beşinci koşuda göründü. Boş kategori, ifadeden değil eğitim dağılımından dolduruldu. Konuyu adlandırmak ise tabloyu değiştirdi: "feminizm üzerine" ifadesinin eklenmesi akademisyeni sloganlardan oluşan bir afişle değiştirdi. Nötr istem, bir [[generative-ai|modelin önselliğinin]] teşhisi olarak işe yarar, düzeltmesi olarak değil ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 [[villegas-ch-algorithmic-bias-reweighting-2026|Villegas-Ch ve ark. (2026)]], iki tahmin veri kümesinde yeniden ağırlıklandırmayı çekişmeli önyargı giderme ile karşılaştırdı ve hiçbirinin baskın olmadığını buldu: çekişmeli eğitim ASSISTments’te doğruluğu yükseltirken iki eşitsizlik ölçüsünü genişletti, örüntü ise OULAD’da tersine döndü.
 

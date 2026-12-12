@@ -8,7 +8,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-12T17:19:08-05:00"
 
 ---
 
@@ -109,6 +109,10 @@ Bu, pedagojik koruyucu raylara sahip öğreticiliğe özgü araçların genel am
 4. **Beceri düzeltme:** Açık "YZ-kapalı" pratik seansları araç bağımlılığını tersine çevirebilir mi?
 
 Zaman ölçeği sorusunun artık bir biçimselleştirmesi var. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]], yardım çekildikten sonraki aralığı bilişsel yıkanma olarak adlandırır ve ona dört aday sonuç verir: esnek geri sıçrama, kısmi plato, gizil iskele ve aşırı toparlanma. Makale, ciddiyeti belirleyen şeyin geri döndürülebilirlik olduğunu savunur ve bunu ölçmek için ön kayda açık üç kollu, yirmi iki haftalık bir protokol önerir. Yukarıdaki çalışmalar aktarımı yardım sona erdikten saatler sonra sınamıştı; dolayısıyla sonraki haftalar, ilk açık sorunun gerçekten ölçülmemiş kısmıdır.
+
+Boşluk yalnızca yukarıdaki çalışmalarla sınırlı değildir. GenAI destekli akademik yazma üzerine 41 ESL/EFL çalışmasının bir derlemesi, yansıtıcı kazanımların kalıcı olup olmadığını denetlemek için gecikmeli son test kullanan yalnızca bir çalışma (Tekir) bulmuş, aracın çekilmesinden sonra kazanımların sürdüğünü gösteren hiçbir çalışma bulmamıştır. Dahil edilen başka hiçbir çalışma, model ortadan kalktıktan sonra aynı yazarlara geri dönmez; dolayısıyla bu alanda çekilme sonrası aralık seyrek ölçülmüş değil, ölçülmemiştir ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo ve Ithindi, 2026]]).
+
+Diller arası aktarım, kayıttaki en ince biçimdir. Suudi Arabistan’da on beş haftalık bir [[english-education|EAP]] çalışmasında, tartışma stratejilerinin Arapçaya taşındığı iddiası kodlanmış 330 yansıtmanın 18 öz bildirimli bölümüne dayanmış ve bunu denetlemek için birinci dilde hiçbir tartışma görevi yürütülmemiştir; kanıtı sağlayan aynı günlükler yansıtma yönergesini de sağlamıştır. Öz bildirimli aktarım, öğrenenlerin ne yaptıklarına inandıklarına dair bir ifadedir ve genellemeyi, bir öğrencinin yansıtmanın ne içermesi gerektiğini öğrenmesinden ayıramaz ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed ve ark., 2026]]).
 
 ### İlgili kavramlarla bağlantılar
 

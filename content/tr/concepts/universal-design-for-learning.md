@@ -1,7 +1,7 @@
 ---
 title: Evrensel Tasarımla Öğrenme
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-11-24T02:05:00-05:00"
+updated: "2026-12-12T17:19:35-05:00"
 type: concept
 foundations: [learning-design]
 ethics: [equity-in-ai-education, inclusive-learning]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [special education]
 confidence: high
 translation_of: concepts/universal-design-for-learning
-source_updated: "2026-11-20T09:20:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -48,10 +48,13 @@ UDL, öğrenen çeşitliliğinin istisna değil kural olduğu içgörüsüne day
 - **Çoklu bağlılık yolları** — öğrenmenin “neden”i: ilgiyi canlandırmak ve sürdürmenin, alaka düzeyine bağlanmanın ve [[self-regulated-learning|öz düzenlemeyi]] desteklemenin çeşitli yolları.
 - **Çoklu temsil yolları** — öğrenmenin “ne”si: bilgiyi çeşitli biçimlerde sunmak (metin, ses, görsel, etkileşimli); böylece bütün öğrenenler onu algılayabilir ve kavrayabilir.
 - **Çoklu eylem ve ifade yolları** — öğrenmenin “nasıl”ı: öğrenenlere bildiklerini göstermenin çeşitli yollarını sunmak (yazma, konuşma, inşa etme, icra etme).
+- **Üç yol aynı hızda gerçekleşmez ve en az gerçekleşeni yargılaması en zor olandır.** Altı değerlendirici, zihinsel engeli olan öğrencilere hizmet eden iki yıllık bir yükseköğretim programını UDL Yönergeleri’nden uyarlanmış 26 göstergeye göre puanlamıştır. Temsil, 5 göstergenin ortalama 4,50’sinde tam karşılanmış (%90,0) iken eylem ve ifadede 11 göstergenin 6,50’si (%59,1) karşılanmış; burada derecelendirmelerin %19,7’si işaretlenmiş ve şans düzeltmeli uyum 0,78’den 0,38’e düşmüştür ([[marino-udl-alignment-intellectual-disability-2026|Marino ve ark., 2026]]). En düşük puanlanan göstergeler öğrenci yönlendirmeli hedef belirleme, ilerlemenin öz izlenmesi ve desteğin sönmesi olmuştur. Bu derecelendirmeler etkiyi değil hizalamayı ölçer ve altı değerlendiricinin tamamı programın içindendi; üçü ortak yazardı.
 
 ### YZ çağında UDL
 
 [[generative-ai|Üreten YZ]], UDL için yeni fırsatlar ve yeni riskler yaratır. YZ, temsili kişiselleştirebilir ve alternatif yollar sağlayabilir; [[personalized-learning|Kişiselleştirilmiş öğrenme]] ve erişilebilirliği destekleyebilir. Ama önyargı kodlayabilir, baskın iletişim tarzlarını varsayabilir ve — öğrenen etkinliğini azaltırsa — bağlılık ilkesini baltalayabilir. [[ai-misuse-learning-harm|YZ yanlış kullanımı]] ve eşitlik üzerine [[research-methods-aied|araştırma]], YZ araçlarının kapsayıcı ilkelerle tasarlanmazsa [[equity-in-ai-education|eşitlik]] uçurumlarını yeniden ürettiğini göstermektedir. UDL bu nedenle hem YZ’nin nasıl konuşlandırıldığını hem de YZ okuryazarlığı ile değerlendirmenin öğrenen çeşitliliği boyunca adil olacak biçimde nasıl tasarlandığını bilgilendirir.
+
+**Zamanlama bir erişilebilirlik özelliğidir, bir teslimat ayrıntısı değil.** Dört hizmet öncesi öğretmen, yavaş öğrenenlerle İngilizce pratiği için Gemini ajanlarını bir [[educational-robotics|Raspberry Pi 5 robotuna]] yerleştirmiş ve katılımı içerikten önce temponun belirlediğini bulmuştur: çok hızlı bir yanıt ya da hemen tetiklenen bir takip sorusu alışverişi sona erdirir. Ayrıca UDL’yi kendileri icat etmek yerine verili bir çerçeve içinde uygulamışlardır; basit sözcük dağarcığı, kısa yanıtlar, tekrar, cesaretlendirici geri bildirim ve ses seçeneklerini kapsayan UDL odaklı bir sistem istemi referansından çalışmışlardır; bu da bağımsız tasarım değil bağlamsal uyarlama iddiasını destekler ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee ve Kim, 2026]]).
 
 Tasarımla eşitlik, bu duruşu uygulamaya koymanın somut yollarından biridir. Wenzel, Geiger ve Liening (2026), işletme [[simulation|simülasyon]] oyunlarındaki YZ [[conversational-ai|konuşma etmenleri]] için CAIS-GBL çerçevelerini, evrensel tasarımla öğrenmeyle uyumlu açık bir **tasarımla eşitlik** yaklaşımında temeller; bilişsel, [[motivation|motivasyonel]], [[affective-computing|duygusal]] ve [[sociocultural-learning|sosyo-kültürel]] bağlılığı kapsayan üst gereksinimleri türetir. Tasarım ilkeleri ve özellikleri, güçlü yönlerde, zorluklarda ve ilgi alanlarında bireysel öğrenen farklılıklarını ele almayı amaçlar — UDL ilkelerinin uyarlanabilir, YZ destekli [[game-based-learning|oyun temelli öğrenme]] tasarımına somut bir uygulaması.
 
@@ -69,7 +72,7 @@ UDL, “öğreneni düzeltmeyi” “tasarımı düzeltmeye” dönüştürür. 
 **Bağlılık — motivasyonu canlandırmak ve sürdürmenin çoklu yollarını sunun.**
 - Öğrenenlerin nasıl bağlanacaklarını seçmelerine izin verin: problem temelli, oyun temelli, tartışma ya da kendi hızında ilerleme seçenekleri.
 - Alaka düzeyini ortaya çıkarmak için YZ kullanın — kişiye özgü örnekler, gerçek dünya bağlantıları ya da konu seçimi — tek biçimli bir görev yerine.
-- *Örnek:* Bir kurs, farklı öğrenen ilgi alanlarına (işletme, sağlık, sanat) bağlı çeşitli işlenmiş örnekler üretmek için YZ kullanır; öğrencilerin kendilerini motive eden bağlamı seçmelerine olanak tanır.
+- *Örnek:* Bir kurs, farklı öğrenen ilgi alanlarına (işletme, sağlık, sanat) bağlı çeşitli [[worked-examples|işlenmiş örnekler]] üretmek için YZ kullanır; öğrencilerin kendilerini motive eden bağlamı seçmelerine olanak tanır.
 
 **Temsil — bilgiyi çoklu biçimlerde sunun.**
 - Aynı içeriği metin, ses, video ve etkileşimli olarak sunun — YZ, altyazıları, transkriptleri, özetleri ve farklı okuma düzeylerinde alternatif açıklamaları otomatik üretebilir.

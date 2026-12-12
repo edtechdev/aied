@@ -1,7 +1,7 @@
 ---
 title: Yansıtma
 created: "2026-11-08T12:00:00-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:16:07-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -14,7 +14,7 @@ page_kind: [synthesis]
 connected_faqs: [does-ai-help-students-learn, designing-ai-into-learning, reducing-over-reliance]
 confidence: high
 translation_of: concepts/reflection
-source_updated: "2026-11-23T12:00:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,8 @@ Tasarım dersi yansıtmanın yararsız olduğu değildir. Ders şudur: bir yans�
 Başkaları yansıtmayı değerlendirme makinesinin içine yerleştirir. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha ve Hidayat (2026)]], yapılandırılmış yansıtmayı sonradan eklenen bir parça değil, bir sonraki geri bildirim döngüsünü yeniden kalibre eden canlı bir girdi yapar. [[pedlow-genai-selfassessment-2026|Pedlow ve Maldon (2026)]], rehberli yansıtmayı dönem öncesi ve sonrası [[self-assessment|öz değerlendirmenin]] içine, GenAI ile [[academic-integrity|dürüstlüğe]] ve etik güvene giden bir yol olarak yerleştirir.
 
 En yararlı uyarı, sekiz Danimarka üst ortaöğretim okulunda (59 öğretmen, 48 öğrenci) bir yıl süren çalışması dört GenAI pratiğinin — açıklama, yaratma, esin, iyileştirme — on bir sürece genişlediğini ve her birinin yansıtıcı düşünmeyi ya destekleyebildiğini ya da onun yerini alabildiğini bulan [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard ve Prilop (2026)]]'dan gelir.
+
+Üretilen bir görsel, bir boşluğu doldurmak yerine görünür kılabilir. [[al-muhtadi-ai-reflective-visuals-assessments-2026|birinci sınıftan on öğrenciyle yapılan keşifsel bir çalışmada]], öğrenciler yansıtıcı ödevlerini YZ üretimli görsellerle örneklendirmiş ve değerin resmin kendisinde değil, istem yazma, kötü ya da yanlış bir görseli yargılama ve revize etme döngüsünde olduğunu bildirmiştir; başarısız deneme çoğu zaman bir yanlış anlamayı ortaya çıkaran şey olmuştur. Çalışma küçük, tek ders kapsamlı ve öğrencilerin söylediklerine dayanır; dolayısıyla öğrenmeye dair bir iddia değil bir tasarım hipotezini destekler: yapıt, düzeltmenin kendisi ödev olduğunda işe yarar.
 
 ## Bir YZ yansıtma ortağı görünmez biçimde başarısız olabilir
 

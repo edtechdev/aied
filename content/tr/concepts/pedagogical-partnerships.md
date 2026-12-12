@@ -1,7 +1,7 @@
 ---
 title: "Pedagojik İşbirliği"
 created: "2026-10-14T08:06:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:15:44-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -10,7 +10,7 @@ audience: [instructors, learners, instructional designers, administrators]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogical-partnerships
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,7 @@ Pedagojik işbirliği ile yapay zekanın kesişimi, alandaki en hızlı büyüye
 - **Pedagojik güveni korumaya yönelik işbirliği.** YZ kaynaklı belirsizlik ve "YZ utancı" karşısında, belirsizliğe açık ve diyalog yoluyla birlikte gezilen güvenli, karşılıklı bir öğrenme ilişkisi olan *pedagojik güveni* besileyen işbirliği uygulamaları, eğitimin ilişkisel çekirdeğini sürdürmenin bir yolunu sunar ([[matthews-five-guiding-principles-ai-sap-trust-2025|Matthews, 2025]]).
 - **YZ sistemlerinin eş tasarımcıları olarak gençlik.** Katılımcı tasarım yaklaşımları, tarihsel olarak azınlıkta kalmış öğrencileri sınıflarına etki edecek YZ sistemlerinin tasarımında ortaklar olarak sürece çeker ve öğrencilerin değerlerini ve [[ethics|ethical]] bağlılıklarını ortaya çıkarır ([[chang-co-designing-ai-youth-relational-privacy-2025|Chang, 2025]]).
 - **Öğrencilerin yaşanılan gerçeklikleri tasarım girdisi olarak.** Dolaşmış pedagoji (entangled pedagogy) gibi çerçeveler, öğrencilerin YZ ile içinde dolaştığı karmaşık, "dağınık" gerçeklikleri aydınlatır ve politika ile rehberliğin, öğrencilerin yaşanılan deneyimleri ışığında onlarla birlikte eş tasarlanması gerektiğini, yukarıdan dayatılmaması gerektiğini savunur ([[fawns-entangled-pedagogy-genai-students-2026|Fawns, 2026]]).
+- Bir işbirliğinin sınırı, ne kadar sese yer verdiğinde değil, yorumlama otoritesinin nerede durduğundadır. Birleşik Krallık’taki bir üniversitenin üretken YZ çalışmasında, eğitilmiş iki Öğrenci Elçisi amaçların belirlenmesine yardımcı olmuş ve ilk açık kodları üretmiştir; değerlendirme sınırının öğrencilerin kendi ifadeleriyle ortaya çıkması bu yüzdendir; ardından kıdemli akademik personel, bu kodları [[self-determination-theory|öz-belirleme kuramına]] eşleyen tümdengelim geçişini yürütmüş ve ana bulguyu bu geçiş belirlemiştir. Rapor hiçbir kodlayıcılar arası anlaşma değeri ve hiçbir olumsuz vaka sunmaz. İşbirliği temellendirilmiş kategoriler kazandırmış, çerçeveyi ise personelde bırakmıştır; bu, bir ses boşluğunu kapatmaktan daha dar bir iddiadır ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde ve ark., 2026]]).
 
 Bu alanlar çekirdek bir iddiayı paylaşır: [[ai-education|AI in education]] ile birlikte yaşayacak olan kişiler — öğrenciler — onu şekillendirmeye anlamlı biçimde katılmazsa, ortaya çıkan araçların, politikaların ve uygulamaların güvenilmez, eşitsiz ya da etkisiz olma riski vardır.
 
@@ -93,7 +94,7 @@ Pedagojik işbirliği, birkaç komşu kavramla ilişkilidir ama onlardan ayrıd�
 
 ## Başlıca araştırma temaları
 
-- İşbirliğinin [[learning-gains|learning outcomes]], [[student-engagement|öğrenci kavraması]], [[motivation|motivasyon]] ve aidiyet duygusunu iyileştirip iyileştirmediği ve nasıl iyileştirdiği.
+- İşbirliğinin [[learning-gains|learning outcomes]], [[student-engagement|öğrenci kavraması]], [[motivation|motivasyon]] ve [[belonging|aidiyet duygusunu]] iyileştirip iyileştirmediği ve nasıl iyileştirdiği.
 - İşbirliğini ortaya çıkarmak ve sürdürmek için gerekli ilişkisel koşullar — güven, psikolojik güvenlik, diyalog, paylaşılan sorumluluk.
 - YZ’nin işbirliğini nasıl hem olanaklı hem karmaşık kıldığı: öğrenciler YZ araçlarını ve politikalarını eş tasarladıkça ve YZ çevresindeki eksiklik anlatıları işbirliğinin bağlı olduğu güveni tehdit ettikçe.
 - İşbirliğinde eşitlik: hangi öğrencilerin katılabildiği, kimin seslerinin merkezde olduğu ve bütün sınıf ile seçici biçimlerin faydayı nasıl dağıttığı.

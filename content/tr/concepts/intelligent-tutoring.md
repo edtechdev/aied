@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Akıllı Özel Öğretim
 created: "2026-10-14T21:36:00-04:00"
-updated: "2026-12-10T23:09:02-05:00"
+updated: "2026-12-12T17:14:43-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -208,6 +208,8 @@ Etkili özel öğretim sürekli uyarlama gerektirir: [[zhang-tutormoments-2026|Z
 Yardımın zamanlamasını kimin kontrol ettiğini sınayan iki yeni çalışma var ve hiçbiri basit bir kazanım bulmuyor. 90 öğrenciyle yapılan kontrollü bir deneyde, proaktif özel öğretmen başlatması reaktif desteğe göre ortalama bir kazanım üretmedi (sahte kodlamada CT yeterlilik büyümesinde ,14’e karşılık ,13, p = .81) ve başlangıç yeterliliğiyle olumsuz etkileşime girdi (β = −0,48) ([[rai-calibrating-tutor-initiation-2026|Rai ve ark., 2026]]). Öğrencilerin bir LLM’i ne zaman açabileceğine karar veren bir pekiştirmeli öğrenme politikası, yardımsız bir son-testte sınırsız erişimde 4,03’e karşılık 5,11 aldı (t(71) = 2,51, p = .014, d = 0,59) ve hiç erişim olmazdan anlamlı biçimde farklı değildi ([[rotter-access-timing-scaffolding-2026|Rotter ve ark., 2026]]).
 
 **Ustalık kestirimleri modelin dışarda bıraktığı her şeyi devralır.** 8.549 öğrencinin iki yıllık MATHia günlükleri üzerinde Bayesçi bilgi izleme, gelişmekte olan ve olmayan okuyucular arasında ilk yanıt ustalığında gerçek bir fark izlemiştir: 0,687’ye karşı 0,776; ve kabaca aynı farkı öngörmüştür ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar ve ark., 2026]]). Toplu adillik ölçütleri ılımlı görünmüştür; istatistiksel eşitlik −0,077 iken üs alma gibi tek tek beceriler %26’lık öngörü farkları üretmiştir. Bilgi izleme modeli dezavantajı yaratmamıştır; hiç modellemediği bir okuma güçlüğünü yeniden üretmiştir, bu da pratik dizisini o öğrenciler için yanlış kılmaya yeter.
+
+Bir LLM ve metin-konuşma sesiyle üretilen diyalog temelli dersler üç biçimde — öğretmen–öğrenci, öğrenci–öğrenci ve öğretmen–öğretmen — 222 lise birinci sınıf öğrencisine gösterilmiştir ([[watanabe-dialogue-format-learner-characteristics-2026|Watanabe ve ark.]]). Öğrenen özellikleriyle etkileşimler yalnızca motivasyon için ortaya çıkmıştır; anlama derecelendirmeleri biçime göre farklılaşmamış ve hiçbir nesnel ya da gecikmeli ölçüm alınmamıştır. Biçim, bir eşleştirme kuralı olmaktan çok bir tasarım değişkeni gibi davranır.
 
 ## Yaygın yanlış anlamalar
 

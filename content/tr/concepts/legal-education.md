@@ -14,7 +14,7 @@ audience: [instructors, curriculum designers, administrators, researchers]
 page_kind: [synthesis]
 confidence: medium
 translation_of: concepts/legal-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-06T08:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, authentic-assessment, ai-use-disclosure, governance, educational-policy-ai, critical-thinking, case-based-learning, socratic-method, experiential-learning, professional-training, career-development-and-readiness, ai-literacy, hallucination-risk, legal-issues-and-risks]
 connected_articles: [lorteau-sarro-ai-legal-education-2025, gutowski-hurley-genai-policy-legal-education-2025, llm-turing-test-italian-legal-exams-2026, tuo-armada-multi-agent-debate-overreliance-2026, xie-genai-mystery-game-legal-education-2026, hargreaves-vibe-coding-simulated-legal-client-2026]
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:15:15-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -51,7 +51,7 @@ Hukuk eğitimi, kendi davranış kurallarına, kendi akreditasyon kurumuna ve ke
 
 Kanıt tabanı şu anda ince ve politika ağırlıklıdır. Sayfayı belirleyen önemli bir makale vardır: [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski ve Hurley (2025)]], ABA onaylı ABD hukuk fakültelerindeki kurumsal üreten YZ politikalarını incelemiş, karşılaştırmış ve bir yönetişim çerçevesi önermiştir. Bu dengesizliğin kendisi bir bulgudur ve sayfa bunu görmezden gelmek yerine açıkça belirtir.
 
-Deneysel kanıt akmaya başlıyor: [[xie-genai-mystery-game-legal-education-2026|Xie ve ark. (2026)]], 84 hukuk lisans öğrencisini üreten YZ tarafından yazılmış bir gizem rol yapma oyununa ya da aynı eğitmenin dersine rastgele atadı ve oyun grubu bilgi ve muhakeme son testinde çok daha yüksek puan aldı (kısmi *η*² = 0,566).
+Deneysel kanıt akmaya başlıyor: [[xie-genai-mystery-game-legal-education-2026|Xie ve ark. (2026)]], 84 hukuk [[undergraduate-education|lisans öğrencisini]] üreten YZ tarafından yazılmış bir gizem rol yapma oyununa ya da aynı eğitmenin dersine rastgele atadı ve oyun grubu bilgi ve muhakeme son testinde çok daha yüksek puan aldı (kısmi *η*² = 0,566).
 
 ## YZ’nin hukuk eğitiminde ortaya çıkış biçimi
 
@@ -62,6 +62,7 @@ Deneysel kanıt akmaya başlıyor: [[xie-genai-mystery-game-legal-education-2026
 - **Dergiler, mock court ve danışmanlık.** Başvuruları taramak, savunma hazırlamak ve geçmiş sınavlar, model cevaplar ve ders materyalleri üzerine eğitilmiş özel modelleri kullanan [[student-support-and-success|akademik destek]] programları.
 - **82 eserlik bir kapsam derlemesi, çoğunlukla ampirik olmayan.** [[lorteau-sarro-ai-legal-education-2025|Lorteau ve Sarro (2025)]], 26 ülkeden 82 eseri haritalar; %74’ü 2023’ten sonra çıkmış ve yalnızca 22’si ampiriktir. Desteksiz modeller hukuk fakültesi değerlendirmelerini geçer ama öğrencilerin altında sıralanır ve performans ayrıntılı yönergeler ile sağlanan otoriteyle iyileşse de güvenilir hâle gelmez. Derlemenin pratik kullanımları üretilmiş materyaller, benzetimler, yazma koçluğu ve YZ becerileri öğretimidir; temel riski, [[assessment-validity|değerlendirmenin]] baskı noktası olduğu pasif bağımlılıktır.
 - **Değerlendirme ve dürüstlük.** Tekrarlayan problem vakaları: açıklanmayan taslak hazırlama, var olmayan bir yetki alanına atıf yapma ve artık yardımsız analizi ölçmeyen sınavlar.
+- **Tek bir akademisyenin kurabileceği simüle müvekkiller.** Birinci sınıf anayasa hukuku uygulama dersinde, aktör temelli müvekkil görüşmelerinin yerine, programlama deneyimi olmayan bir hukuk akademisyeninin YZ kodlama araçlarıyla yaklaşık 500 dolara inşa ettiği bir sesli ajan kullanıldı; 23 yanıtlayıcıdan 18’i orantılılık testini uygulamalarına yardımcı olduğunu söyledi ve transkriptler olgusal–hukukî ayrımın dengesiz biçimde korunduğunu gösterdi ([[hargreaves-vibe-coding-simulated-legal-client-2026|Hargreaves (2026)]]).
 
 ## Politika kanıtının gösterdiği
 

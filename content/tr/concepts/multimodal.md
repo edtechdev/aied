@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Çok Kipli YZ
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:52:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ YZ’de çok kiplilik, yalnızca metin yerine farklı temsil biçimleri üzerind
 - **Çok kipli değerlendirme**, metin, görüntü, ses ve videoyu birleştiren eserden kompozisyonlara kayar; eğitimciler YZ’yi öğrenenin kendi üretiminin yerini almak yerine üretimi ve geri bildirimi [[scaffolding|iskelemek]] için kullanır.([[multimodal-learning-genai|Varga-Atkins, 2026]])
 - **Kip seçimi bir eğitim yargısıdır, bir kap değil.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]], yazılı, sözlü, dijital ve çok kipli biçimler arasında seçim yapmanın öğrenenler için neyin mümkün olacağını ve değerlendiriciler için neyin görünür olacağını belirlediğini savunmakta ve kipler arasında denetimli seçimi idari bir ayrıntı değil, üretici bir kısıt olarak saymaktadır.
 - **Eleştirel düşünme iskelesi olarak öğrenen çok kipli besteleme bir ödünleşim taşır.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu ve ark. (2027)]], üst ilkokul öğrencilerinin yazılı anlatıları YZ üretimi görüntülere ve kısa videolara dönüştürmesinin yorumlama, analiz, değerlendirme ve açıklamada sürdürülebilir kazanımları desteklediğini ama çıkarımı desteklemediğini gösterir — görseller öykü anlamını açık hale getirdiğinden, öğrencilerin yalnızca metinden örtük anlam çıkarma ihtiyacının azaldığını bildirdi; akran iş birliği, çok kipli araç değil, çıkarım fırsatlarını geri getirdi. Çok kipli YZ’nin anlam yapımı ortağı olarak değeri böylece boyuta özgüdür ve dışsallaştırmanın kısa devre yaptığı çıkarımsal ve [[self-regulated-learning|öz-düzenleyici]] işi kasten yeniden tanıtan [[learning-design|öğretim tasarımına]] bağlıdır.
-- **Eleştirel YZ okuryazarlığı olarak öğrenen çok kipli [[writing-education|bestesi]].** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss ve ark. (2026)]], 22 on birinci sınıf öğrencisinin kendi seçtikleri YZ [[ethics|etik]] konuları üzerine 90 saniyeden 3 dakikaya kadar video kamu hizmet duyurularını — okul düzenlemeli dizüstü bilgisayarlar ve elektronik "geçiş belgeleri" üzerinden gözetim, [[privacy|bilgilendirilmiş onay]] ve cezalandırıcı algoritmik suçlama — hareketli görüntü, ses, metin ve öğrencilerin kendi bedenleri arasında besteleyerek gerçekleştirilen [[ai-literacy|eleştirel YZ okuryazarlığı]] olarak analiz eder. Yedi filmin tamamında zarar, araçtan tek başına değil insan–makine dolaşımından doğar biçiminde betimlendi (insanlaştırılmış bir "YZ takipçisi", yedide üçünde bir insan aktör tarafından canlandırıldı) ve birim sonu yanıtlarının 18’inden 15’i, bestelemenin YZ etiği anlayışlarını değiştirdiğini söyledi. Yazarlar, çok kipli ürünlerin eleştirel yetkinliği hem *gösterdiğini* hem *ilettiğini* savunur — üretken eserler, yansımalar ve yurttaş söylemi, yalnızca metin okuryazarlığının yapısal olarak kaçırdığı [[assessment|değerlendirme]] kanıtı olarak hizmet edebilir.
+- **Eleştirel YZ okuryazarlığı olarak öğrenen çok kipli [[composition|bestesi]].** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss ve ark. (2026)]], 22 on birinci sınıf öğrencisinin kendi seçtikleri YZ [[ethics|etik]] konuları üzerine 90 saniyeden 3 dakikaya kadar video kamu hizmet duyurularını — okul düzenlemeli dizüstü bilgisayarlar ve elektronik "geçiş belgeleri" üzerinden gözetim, [[privacy|bilgilendirilmiş onay]] ve cezalandırıcı algoritmik suçlama — hareketli görüntü, ses, metin ve öğrencilerin kendi bedenleri arasında besteleyerek gerçekleştirilen [[critical-ai-literacy|eleştirel YZ okuryazarlığı]] olarak analiz eder. Yedi filmin tamamında zarar, araçtan tek başına değil insan–makine dolaşımından doğar biçiminde betimlendi (insanlaştırılmış bir "YZ takipçisi", yedide üçünde bir insan aktör tarafından canlandırıldı) ve birim sonu yanıtlarının 18’inden 15’i, bestelemenin YZ etiği anlayışlarını değiştirdiğini söyledi. Yazarlar, çok kipli ürünlerin eleştirel yetkinliği hem *gösterdiğini* hem *ilettiğini* savunur — üretken eserler, yansımalar ve yurttaş söylemi, yalnızca metin okuryazarlığının yapısal olarak kaçırdığı [[assessment|değerlendirme]] kanıtı olarak hizmet edebilir.
 
 ### 2. Çok kipli öğretim ve yetkinlik sınırı
 
@@ -74,6 +74,8 @@ YZ tabanlı eğitmenlerin anlamı grafiklere, kuvvet diyagramlarına, şemalara 
 - **Müfredata özgü, şekle bağlı matematikte tavan düşüktür — ve reddetme, kalibre edilmiş geri çekilmedir.** [[croteau-mllm-visual-math-reasoning-refusal-2025|Croteau ve Heffernan (2025)]], şekilleri görev açısından kritik kısıtlar taşıyan 376 görüntü gerektiren [[math-education|ortaokul]] maddesinde altı çok kipli modeli değerlendirdi. Görüntülerle, akıl yürütme modelleri o4-mini maddelerin yüzde 57,7’sini ve o3 yüzde 52,4’ünü çözerken akıl yürütmeyen aile yüzde 34,0-42,6’da kaldı; şekil saklandığında modeller koşuların yüzde 95,4-98,9’unda tahmin etmek yerine reddetti — bir öğretmenin öğrenen hatası değil eksik bağlam sinyali olarak ele alabileceği bir çekimserlik örüntüsü.
 
 Pratik tasarım çıkarımı, çok kipli öğretimde bir **görsel temellendirme denetim noktasıdır**: çözüm denemeden önce sistemin gördüğünü tanımladığı, öğrenciye ya da bir insan gözetmenine algısal hataları düzeltme şansı veren bilinçli bir adım.([[syal-multimodal-dialogue-stem-2026|Syal, 2026]])
+
+- **Fotoğraflar, işlenmiş şekillerden daha sert bir sınavdır.** Öğrencilerin fotoğraflayıp temiz dijital kopyalarla eşleştirdiği 100 ödev probleminde 15 sınır modeli doğrulukta 21,0 ila 60,0 puan kaybetmiş (ortalama 33,9) ve denetlenen eşleştirilmiş başarısızlıkların %87,8’i algısal çıkmıştır — yanlış okunan glifler, ters çevrilmiş uzamsal ilişkiler ya da baskı sanılan kurşun kalem izleri ([[gao-homework-in-the-wild-mllm-perception-2026|Gao ve ark. (2026)]]).
 
 [[ai-assisted-physics-lab-report-assessment-2026|Abreu ve ark. (2026)]] önsel bir kısıt ekler: bir denklem, grafik ya da birim bir raporda görünebilir ama işlenen belgeden asla geri getirilmeyebilir, öyleyse öğretmenle bir anlaşmazlık, akıl yürütme değil çıkarma başarısızlığı olabilir — bu da teslim biçimini değerlendirme tasarımının bir parçası kılar.
 

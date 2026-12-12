@@ -1,7 +1,7 @@
 ---
 title: Otomasyon Önyargısı
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:13:40-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ Literatürün büyük bir bölümü otomasyon önyargısını test etmeden bir t
 Farklı bir önyargı kullanıcıda değil, çıktıdadır. Ekvador’un Esmeraldas bölgesinde 90 eğitimci ve topluluk aktörü, görüntü araçlarının Afro-Ekvadorlu katılımcıların ten rengini, saç dokusunu ve yüz özelliklerini değiştirdiğini anlattı; biri bunu “dijital olsa bile bir ırkçılık biçimi” olarak nitelendirdi — hiçbir doğruluk ölçütünün kayda geçirmediği temsil zararı ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales ve García Iturralde, 2026]]).
 
 Bir diş hekimliği eğitimi deneyi, aynı önerilerde yalnızca kaynak etiketini değiştirdi ve YZ ile öğretim üyesi atıfları altında yakın boyun eğme ve düzeltme oranları buldu; tahminler eşdeğerliği göstermek için fazla belirsizdi ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic vd. (2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo ve Conti (2025)]], bu yapının iki ayrı hata olmasına karşın tek bir hata olarak ele alındığını savunur. Edim hataları yanlış tavsiyeyi kabul eder; ihmal hataları ise sistem sessiz kaldığında harekete geçmez. 35 çalışma boyunca uzmanlık, edim hatalarını azaltırken ihmal hatalarını değiştirmeden bırakmıştır — 27 radyologla yapılan bir çalışmada yanlış alarmı kabul etme oranı %79,7'den %19,8'e düşmüştür — ve kullanıcılar YZ'nin kaçırdıklarını yanlış alarmlardan daha zor fark etmiştir; bu yüzden bir açıklama ilkini onarabilir, ikincisine ise ulaşamaz.
 
 ## Kanıtın zayıf, karışık ya da tersine döndüğü yerler
 

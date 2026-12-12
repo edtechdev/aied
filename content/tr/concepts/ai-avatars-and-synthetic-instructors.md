@@ -1,7 +1,7 @@
 ---
 title: YZ Avatarları ve Sentetik Eğitmenler
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:18:30-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -13,7 +13,7 @@ level: [higher ed]
 audience: [instructors, instructional designers]
 confidence: medium
 translation_of: concepts/ai-avatars-and-synthetic-instructors
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Bu sayfa role göre düzenlenmiştir: sentetik insan hangi rolü üstleniyor, bu
 
 ## Sentetik bir insanın üstlenebileceği altı rol
 
-**Ekrandaki eğitmen.** Klonlanmış bir sunucu kaydedilmiş video sunar. Büyük bir çevrimiçi lisans dersinde [[personalized-ai-generated-videos-preference-2026|Tomlinson vd. (2026)]], her konunun alana uyarlanmış üç varyantını eğitmenden klonlanmış bir HeyGen avatarıyla işledi, yayından önce gözden geçirdi ve öğrenme yönetim sistemine aktardı.
+**Ekrandaki eğitmen.** Klonlanmış bir sunucu kaydedilmiş video sunar. Büyük bir çevrimiçi [[undergraduate-education|lisans]] dersinde [[personalized-ai-generated-videos-preference-2026|Tomlinson vd. (2026)]], her konunun alana uyarlanmış üç varyantını eğitmenden klonlanmış bir HeyGen avatarıyla işledi, yayından önce gözden geçirdi ve öğrenme yönetim sistemine aktardı.
 
 **Özel ders veren ya da pedagojik ajan.** [[elevate-genai-virtual-tutors|ELEVATE]], tamamen yerel donanımda çalışan ve kişilik, ses, tutum ile tempoyu denetleyen öğretmene dönük bir katmanı olan 3B avatar öğretim aracı kurar. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] aynı rolü sürükleyici ortamlarda betimler: yönlendiren, soru soran ve açıklayan bir ajan.
 

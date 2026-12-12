@@ -1,7 +1,7 @@
 ---
 title: Sosyal Bilimler Eğitimi
 created: "2026-11-16T22:30:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:14:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ confidence: medium
 audience: [instructors, curriculum designers, faculty developers]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/social-sciences-education
-source_updated: "2026-11-24T18:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -64,7 +64,7 @@ Dürüst okuma şudur: bu küme, sınıflarında YZ'nin nasıl kullanıldığın
 
 ## Kümenin ince olduğu yerler
 
-**Psikoloji: çalışılmaktan çok örneklenmiştir.** Disiplin artık kendi sayfasına sahiptir, [[psychology-education|psikoloji eğitimi]], çünkü kümenin geri kalanının toplamından daha fazla ders düzeyinde kanıt taşımaktadır. Aşağıdakiler küme düzeyindeki özet ve bunun varolma nedenidir. Psikoloji kanıtının çoğu, psikoloji öğrencilerini elverişli katılımcılar olarak çeken çalışmalardan gelir, psikoloji müfredatını incelemekten ziyade. Dört istisna dersin kendisine bakar. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond ve Nicholls]], ikinci sınıf bir psikoloji "Medya Ödevi"nde akran değerlendirmesini ChatGPT ile değiştirmiştir; bu görev, yayınlanmış bir makaleyi bir medya bültenine ve videoya dönüştürür. [[ai-tutor-statistical-programming-adoption-2026|Préau ve arkadaşları]], Tübingen'deki psikoloji lisans öğrencileri için bir dönem boyunca süren bir R programlama dersinde "R-Tutor"u konuşlandırmıştır; önceden kaydedilmiş ve boylamsaldır.
+**Psikoloji: çalışılmaktan çok örneklenmiştir.** Disiplin artık kendi sayfasına sahiptir, [[psychology-education|psikoloji eğitimi]], çünkü kümenin geri kalanının toplamından daha fazla ders düzeyinde kanıt taşımaktadır. Aşağıdakiler küme düzeyindeki özet ve bunun varolma nedenidir. Psikoloji kanıtının çoğu, psikoloji öğrencilerini elverişli katılımcılar olarak çeken çalışmalardan gelir, psikoloji müfredatını incelemekten ziyade. Dört istisna dersin kendisine bakar. [[richmond-nicholls-genai-psych-feedback-ai-literacies|Richmond ve Nicholls]], ikinci sınıf bir psikoloji "Medya Ödevi"nde akran değerlendirmesini ChatGPT ile değiştirmiştir; bu görev, yayınlanmış bir makaleyi bir medya bültenine ve videoya dönüştürür. [[ai-tutor-statistical-programming-adoption-2026|Préau ve arkadaşları]], Tübingen'deki psikoloji [[undergraduate-education|lisans öğrencileri]] için bir dönem boyunca süren bir R programlama dersinde "R-Tutor"u konuşlandırmıştır; önceden kaydedilmiş ve boylamsaldır.
 
 İki tane daha, psikoloji öğrencilerinin ne bildiğini ve nasıl yargıladığını sınar. [[mental-health-literacy-students-llms-2026|Richter ve arkadaşları]], 30 ruh sağlığı beyanını 150 psikoloji öğrencisine ve her biri 80 koşu üzerinden dört LLM'ye sunmuştur. [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed ve arkadaşları]], 531 lisans öğrencisi arasında YZ okuryazarlığının uygulanan etik yargıyı yordayıp yordamadığını altı vaka oluğuyla sınamıştır.
 

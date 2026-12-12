@@ -1,7 +1,7 @@
 ---
 title: AIEd Değerlendirmesi
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:16:42-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [benchmark]
 translation_of: concepts/ai-ed-evaluation
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ Bağlam koşullu kıyaslamalar gereklidir: [[zhang-tutormoments-2026|Zhang et al
 - **Değerlendirme paketlerini ölçülmüş öğrenmeye çapalayın, vekillere değil.** Öğretme yeteneği kıyaslamaları, konuşmaysal pedagoji rubrikleri ve öğretmen gecikmesi, onların yerine geçen vekiller olarak değil, gerçek öğrenme kazanımlarına karşı doğrulanmalıdır; gecikme ayrıca bir değerlendirme eksenidir, çünkü öğrencilerin hiç etkileşime girip girmeyeceğini şekillendirir ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al., 2026]]).
 - **Bir bibliyometrik harita, bir değerlendirme kültürünün neyi ödüllendirdiğini açığa çıkarabilir.** 1.403 tıp eğitimi yayını boyunca en çok atıf alan çalışmalar model yeteneğini ölçmüştür; her şeyden önce ChatGPT'nin lisans sınavlarındaki performansını; buna karşılık [[governance|YZ yönetişimi]] araştırması geride kalmıştır, bu yüzden yazarlar daha fazla yetenek testi yerine yönetişim çerçevelerinin ampirik değerlendirmesini talep etmektedir ([[sriram-ethical-ai-medical-education-bibliometric-2026|Sriram ve ark. (2026)]]).
 - **Uzman yargısı değerlendirmelerinin kendi güvenilirlik hesaplamasına ihtiyacı vardır.** [[bespoke-industry-personalized-lecture-videos-2026|Puech et al. (2026)]], 25 alan eşleşmiş uzmanın 92 üretilmiş [[video-education|lecture videos]] “standart bir [[online-teaching-and-learning|MOOC]] dersinin kalitesine” çapalanmış bir rubriğe karşı değerlendirmesini sağlamış; %87’sini çıta düzeyinde veya üzerinde bulmuştur (5 üzerinden ortalama 3,42). Her video yalnızca bir değerlendirici tarafından bir kez derecelendirilmiştir (k = 1); dolayısıyla tasarım, paneli değerlendiriciler arası anlaşma istatistiği pahasına video kümesi üzerine yayar. Rastgele kesişimli bir model, artık varyansın yaklaşık %35’ini değerlendiriciye atfetmiştir (ICC = 0,35) ve makale, tek bir kesinlik değeri yerine değerlendirici kümelenmeli aralıkları bildirir. Uzman yargısına dayalı bir değerlendirme, yayınladığı güvenilirlik analizi kadar güçlüdür.
+- **Bir panel, yargıda bulunmayı reddederek de anlaşabilir.** Yeni Zelanda’daki tek bir yükseköğretim kurumunda üç akademik personel, bir çerçeve için sekiz öğretim görevi sınıflandırmasını derecelendirmiş ve genel olarak %83,33 anlaşma ile 0,73’lük bir Fleiss kappa değeri üretmiştir. Sabit marjinal hesaplama, çerçevenin ortak basamakları üzerindeki ortak “ne katılıyorum ne katılmıyorum” yanıtlarını uzlaşı saymıştır; böylece çözülmemiş mafsal istatistiği düşürmek yerine yükseltmiştir. Üç değerlendiriciyle %95 aralık 0,41’den 1,00’e uzanır ve orta ile neredeyse tam anlaşma arasında yer alır; dolayısıyla bu değer kategorilerin okunabilir olduğunu gösterir, sınıflandırmanın doğru olduğunu değil ([[koh-ai-teacher-teaching-tasks-spectrum-practitioner-review-2025|Koh ve ark., 2025]]).
 
 ## Yaygın yanlış anlamalar
 

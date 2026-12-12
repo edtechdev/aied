@@ -1,14 +1,14 @@
 ---
 title: İlkokul Eğitimi
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-10T23:36:30-05:00"
+updated: "2026-12-12T17:23:30-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-educati
 
 ## Kanıt tabanının destekleyebilecekleri
 
-- **Literatür geniştir ama yüzeyseldir.** 2013'ten 2025'e kadar ilkokul [[language-learning|dil eğitiminde]] YZ üzerine yapılmış 31 çalışmanın bir derlemesi, çalışmaların konuşma, okuryazarlık ve sözlüğe yoğunlaştığını; dil bilgisinin, dinleme anlamanın ve işaret dilinin ise neredeyse hiç çalışılmadığını bulmuştur. Çoğu [[qualitative-research|nitel]] veya [[mixed-methods-research|karma yöntemli]]ydi; örneklemeler orta büyüklükteydi ve sınıf bandı bildirilmemişti.
+- [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir ve Tiernan]] 31 ilkokul [[language-learning|dil eğitimi]] çalışmasını inceledi. En çok dikkat konuşma, okuryazarlık ve sözlüğe verilmişti. Az sayıda çalışma dil bilgisini, dinleme anlamayı ya da işaret dilini ele alıyordu ve çoğu sınıf belirtmeden [[qualitative-research|nitel]] ya da [[mixed-methods-research|karma yöntem]] kullanıyordu. Birinci sınıflar için bir dinleme etkinliği seçen bir okul, o beceri ve yaş grubu hakkında kanıt aramalıdır.
 
 - **En güçlü ilkokul dil denemesi mütevazıdır.** İlkokul İngilizcesinde YZ aracılı araçlar üzerine 119 raporun [[meta-analysis-systematic-review|kapsam derlemesi]], 217 ikinci sınıf [[multilingual-learning|İngilizce öğrenenine]] sahip bir küme [[rct|rastgele deneme]] içermektedir. Öğretilen kelimeler üzerinde .38'lik bir etki büyüklüğü bulmuş; standart sözlük ve [[reading-education|okuma anlaması]] üzerindeki etkiler ise anlamsızdır ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li ve Zhou, 2026]]).
 
@@ -102,6 +102,8 @@ Birden fazla şeride aynı anda ulaşan bir tasarım mümkündür. Sekiz ile on 
 Öğretim yapılandırmacı mantığı izler, ancak kâğıt yerine ajanlarla. 25 çalışmanın 15'inde ajanlar, 8'inde yazılıma odaklı cihazlar, 3'ünde unplugged etkinlikler görünmüştür; Teachable Machine, Jibo, Cozmo ve Alexa, çocukların kod yazmadan bir model eğitmesini sağlar. Çerçeve adını andıran 16 çalışmadan 8'i yapılandırmacılığı veya yapıcılığı, 6'sı ARCS modelini kullanmıştır. Hakemler, kural tabanlı kodlamayı veri odaklı öğrenmeden önce öğreten yaygın sıralamayı sorgular; çünkü makine öğrenmesi bir çocuktan kural yazmak değil, örnekleri seçkinleştirmesini ister.
 
 Kanıt olarak sayılan şey, öğretilen şeyden daha incedir. 25 çalışmanın 19'unda anketler görünmüştür, çoğu hazır bulunuşluk veya niyet üzerine tek seferlik maddeler biçiminde; 25'in yalnızca 15'i herhangi bir öğrenme sonucu bildirmiştir. Görüşmeler (11) ve yapıt [[rubrics|rubrikleri]] (8) kavramsal anlayışın göründüğü yerlerdi. Bu, yukarıdaki doğrulanmış [[self-assessment|öz değerlendirme]] ölçeğinin altındaki tabandır: algılanan yetkinlik için sağlam bir araç, nadiren gösterilmiş yetkinliği sınan bir literatürde.
+
+Algı ile öğrenme de farklı sorular gerektirir. Tayvan'da [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang ve Wu]], 9–12 yaşındaki öğrencilerin ilkokul düzeyindeki bir YZ kılavuzunu, daha büyük öğrencilerin farklı bir baskıyı değerlendirmesinden yaklaşık 30 dakikalık kullanımdan sonra daha olumlu puanladığını buldu. Yaş, baskı ve öğretmen yönlendirmesi birlikte değişti. Bir okul bu puanlamaları denenecek etkinlikleri seçmek için kullanabilir, ardından çocukların bağımsız olarak neler yapabildiğini denetleyebilir.
 
 İlkokul fen araştırmasının sistematik bir haritası, farklı bir korpusdan aynı sorula ulaşır. 2023'ten 2026'nın başına kadar Scopus dizinli 103 yayında [[barokah-ai-elementary-science-review-2026|Barokah, Hermita ve Putra (2026)]], duygusal ve düzenleyici alana doğru genişleyen sonuçlar bulurken epistemik sonuçların ince kaldığını bulmuştur. Çalışmaların çoğu çocukların gözlemi akıl yürütmeden ayırt edip edemediğini veya YZ tarafından üretilmiş bir iddianın sınırlarını yargılayıp yargılayamayacağını sormamıştır. Onların değerlendirme uyarısı bu band için özgüdür: üst ilkokul performans görevleri kısmi açıklamalar, çizimlar ve jestler üretir; gelişimsel olarak üretken bir yanıtı yanlış işaretleyen bir puanlayıcı, biçimlendirici değeri ortadan kaldırır. Her iki literatürdeki katkıda bulunanlar Çin, Birleşik Devletler ve Hong Kong'da yoğunlaşır; ilkokul derlemesi bir cinsiyet farkı ekler, erkekler daha fazla güven ve hazır bulunuş bildirmektedir (Dai ve ark., 2020, Yim ve Su'da aktarıldığı biçimiyle).
 

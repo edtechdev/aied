@@ -10,7 +10,7 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [language-learning, conversational-ai, accessibility, assistive-technology, assessment, authentic-assessment, human-in-the-loop-ai, multimodal, inclusive-learning, equity-in-ai-education]
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-based-ai-feedback-interviews-higher-ed-2026, asr-english-speaking-feedback-metacognition-2026, genai-pronunciation-feedback-wtc-2026, llm-tts-dialogue-lesson-generation, tts-dialogue-lessons-learner-characteristics-2026, ai-interlocutor-l2-spoken-dialogue, kutti-ai-voice-first-learning-companion, agent-voice-accents-k12-group-learning, asynchronous-oral-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, ai-supported-oral-assessment-tvet-2026, student-ai-interaction-consecutive-interpreting-2026, gpt-item-generation-l2-listening-2026, multimodal-embodied-cognition-oral-explanations-2026, ai-guided-learning-audiovideo-2026, llm-question-generation-deaf-hard-of-hearing-2026, ai-tutor-modality-randomized-field-experiment-2026, ai-mediated-input-medical-english-asr-2026]
-updated: "2026-11-29T14:00:44-05:00"
+updated: "2026-12-12T17:24:00-05:00"
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -37,7 +37,7 @@ updated: "2026-11-29T14:00:44-05:00"
 
 ## Dikkate Alınması Gereken Sorular
 
-- ASR geri bildirimi, güçlü öğrenenlere zayıf olanlardan daha fazla yarar sağlar: 325 Çinli lisans öğrencisi üzerine yapılan bir ankette, yansıtıcı davranış ve motivasyonun getirisi düşük yeterlikte zayıf ve anlamlı değildi; ortalama ve yüksek düzeyde belirgin biçimde güçlenir. Bir araç ortalamayı yükseltirken boşluğu genişletiyorsa, bu bir başarı mıdır?
+- ASR geri bildirimi, güçlü öğrenenlere zayıf olanlardan daha fazla yarar sağlar: 325 Çinli [[undergraduate-education|lisans öğrencisi]] üzerine yapılan bir ankette, yansıtıcı davranış ve motivasyonun getirisi düşük yeterlikte zayıf ve anlamlı değildi; ortalama ve yüksek düzeyde belirgin biçimde güçlenir. Bir araç ortalamayı yükseltirken boşluğu genişletiyorsa, bu bir başarı mıdır?
 - TTS anlatımı, anlama, konsantrasyon ve genel değerlendirmede öğretim elemanının kendi sesiyle eşleşti — ama diyalog biçimli TTS, tek konuşmacılı TTS’yi anlama ve bilişsel katılımda geride bırakırken *daha az doğal* duyuldu. Bir kavrama ilk giriş için hangisini, yoğun bir usul anlatımı için hangisini seçerdiniz?
 - İki bulgu sezgiye aykırıdır: çevirmenlik görevlerinde sırasında YZ’nin çıktısını en ağır biçimde okuyan öğrencilerin aktarım akıcılığı en zayıftı; iki kelimeyle yanıt veren bir öğrenci doğru işaretlenirken daha dolu bir sözlü yanıt işaretlendi. Bir ses arayüzü, anlamadan çok sözlü akıcılığı ne ölçüde ölçer?
 - İngiliz aksanlı bir ses ajanı bir araç olarak ele alınırken, Hint ve Afrika-Amerikan aksanlı ajanlar insan benzetimiyle karşılanıp [[k-12]] [[group-work|grup çalışmasında]] akran gibi muamele gördü. Aksan bir öğrenenin bir ajanla ilişkisini değiştiriyorsa, bir eğitim ürününün hangi sesle piyasaya sürüleceğine kim karar vermelidir?

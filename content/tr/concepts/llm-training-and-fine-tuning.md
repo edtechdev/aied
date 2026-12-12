@@ -1,7 +1,7 @@
 ---
 title: LLM Eğitimi ve İnce Ayar
 created: "2026-10-14T23:00:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:21:30-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works]
 connected_resources: [omniedu]
@@ -14,7 +14,7 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,7 @@ Genel bir model, ihtiyacınız olan bir özelliği tutacak biçimde yapılamadı
 - **Değerlendirme güvenilirliği, ucuz.** Yaklaşık **3.900** havuzlanmış puanlı örnek üzerinde eğitilmiş tek bir LoRA bağdaştırıcısı, beş küçük açık modeli (4B–30B) iki bilgisayar bilimi sınavında insan puanlayıcıyla eşitliğe veya üstüne taşıdı ve persona duyarlılığını neredeyse sildi (sürüklenme ≤ 0,32 MAE) ([[llm-graders-computer-science-exams-2026|Habibullah, 2026]]). Tek bağdaştırıcı, tek veri kümesi, birkaç temel model — bu, pratik bir konuşlandırmanın biçimidir.
 - **Seçici otomasyon.** Güven, puanlama hatasının güvenilir bir yordayıcısıydı (β = −0,602, p < ,001). Yanıtların en az güvenilen **yüzde 20**’sini insan incelemesine yönlendirmek, ince ayarlı bir GPT-3.5 modelini r = 0,781’den **r = 0,822**’ye taşıdı (RMSE 0,5990 → 0,5544) ve elle puanlama işini yaklaşık **yüzde 80** kesti ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]). Burada ince ayar insanın yerini almaz; insanın dikkatini karşılanabilir kılar.
 - **Aksi halde elle puanlayacağınız yapıtları ölçmek.** İnce ayarlı Macar transformer’ları (hubert-base-cc, PULI-BERT-Large), [[teacher-education|öğretmen eğitiminde]] [[reflection|yansıtıcı yazmayı]] puanlamak için TF-IDF öznitelikleri ve Qwen3 gömmelerine karşı kıyaslandı ([[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]), ve ince ayarlı bir [[multimodal|çok kipli]] model (Qwen3.5 tabanlı), çoktan seçmeli maddeler için madde karakteristik eğrilerini yeniden inşa ettiğini gösterildi — 3PL ve MCM eğrilerinde kodlanan yanıt örüntülerini söylenmek yerine öğrenerek ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]).
+- **Dayanıklılık eğitimi, konuşlandırma boşluğunun bir kısmını geri kazanır, tamamını değil.** Bir modelin kendi doğrulanmış yanıtları ve sentetik olarak bozulmuş görünümler üzerinde öz-hizalama eğitimi, temiz ve fotoğraflanmış ödev görüntüleri arasındaki ortalama 33,9 puanlık boşluğun 7,0 ila 9,0 puanını geri kazandı; bunun bedeli temiz görüntü doğruluğundan 2 ila 3 puandı ([[gao-homework-in-the-wild-mllm-perception-2026|Gao ve ark., 2026]]). Modelin gerçekte karşılaşacağı dağılıma yönelik eğitim yapmaya değer, ancak takas açıktır, bedelsiz değil.
 
 ## Pratikte parametre-verimli uyarlama
 

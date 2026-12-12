@@ -1,7 +1,7 @@
 ---
 title: Öz Yönlendirilmiş Öğrenme
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:16:33-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [matt-pocock-skills]
 translation_of: concepts/self-directed-learning
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -55,7 +55,8 @@ Araştırma kayıtları, üretken YZ–SDL ilişkisinin her iki yönünü de bel
 - **Öğrenenler bir kahin değil, düşünen bir eş istiyor.** Görüşme yapılan yetişkin öğrenenler, YZ’nin yanıt vermek yerine yansıtmayı ve doğrulamayı teşvik etmesini, [[recommender-systems-and-learning-paths|öğrenme yolunu]] kendi ellerinde tutmalarını sağlamasını ve onu dikte etmemesini istiyordu ([[kim-ai-andragogy-2026|Kim et al. (2026)]]).
 
 - **Hedef seçimini devretmek, onu desteklemekle aynı şey değildir.** Hedef belirlemek öğrenenin çekirdek eylemidir ve kıyaslama kanıtı modellerin bunu farklı yaptığını söyler. 175 insana karşı GPT-5, Claude Sonnet 4.5 ve Qwen3 32B, önceki hedefi denemelerin 0,93, 0,93 ve 0,94’ünde yeniden seçti; insanlarda bu oran 0,54 ± 0,18 idi. Hedef entropisi 0,12 ile 0,20 arasındaydı, insanlarda 1,67 ± 0,14; düşünce zinciri ve persona istemleri bu açığı kapatmadı. Sırada ne öğrenileceğini öneren bir sistem, temsil ettiği öğrenenden daha dar bir arama üretir ([[llm-goal-selection-self-directed-learning-2026|Molinaro ve ark., 2026]]).
-- **Düşünmeden kullanım SDL’yi zayıflatır.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]], üretken YZ’nin **düşünmeden kullanımının** — YZ çıktılarını eleştirel değerlendirmeden benimsemenin — lisans öğrencilerinin SDL’sine hem doğrudan hem de [[self-efficacy|öz yeterlilik]] özyeterlilik ve [[motivation|motivasyon]] motivasyonunun aşınması yoluyla anlamlı biçimde zarar verdiğini göstermektedir (model SDL varyansının %75,3’ünü açıklıyordu; TUGA β = −0,42). Motivasyon üzerindeki olumsuz etki erkek öğrencilerde, özyeterlilik üzerindeki olumsuz etki kadın öğrencilerde daha güçlüydü. Bu durum, bilgi tabanında belgelenen daha geniş [[cognitive-offloading|over-reliance]] riskine bağlanmaktadır.
+- **Düşünmeden kullanım SDL’yi zayıflatır.** [[genai-thoughtless-use-self-directed-learning-2026|Zhao & Gu (2026)]], üretken YZ’nin **düşünmeden kullanımının** — YZ çıktılarını eleştirel değerlendirmeden benimsemenin — [[undergraduate-education|lisans]] öğrencilerinin SDL’sine hem doğrudan hem de [[self-efficacy|öz yeterlilik]] ve [[motivation|motivasyon]]unun aşınması yoluyla anlamlı biçimde zarar verdiğini göstermektedir (model SDL varyansının %75,3’ünü açıklıyordu; TUGA β = −0,42). Motivasyon üzerindeki olumsuz etki erkek öğrencilerde, özyeterlilik üzerindeki olumsuz etki kadın öğrencilerde daha güçlüydü. Bu durum, bilgi tabanında belgelenen daha geniş [[cognitive-offloading|aşırı bağımlılık]] riskine bağlanmaktadır.
+- **Yanıtlamak ile doğrulamak arasındaki maliyet farkı, bu kaymanın mekanizması olarak önerilmektedir.** Wang (2026), bir arayüzün yanıt edinmeyi neredeyse bedelsiz kılarken doğrulamayı pahalı tuttuğunu savunur ve bu farkı *etkileşim maliyeti asimetrisi* olarak adlandırır — aynı görev içinde karşılaştırılan zaman, işlem ve öznel çaba ([[wang-genai-self-directed-learning-hci-2026|Wang, 2026]]). Makale, kendi verisi olmayan 31 kaynağa dayanan anlatısal bir derlemedir ve yanlışlanabilir üç önerme önerir: doğrulamanın beklenen maliyeti yükseldikçe doğrulanmamış benimseme artar, arayüze yerleştirilmiş kaynak bulma sonraki YZ’siz performansı iyileştirir ve değerlendirme kuralları seçimi biçimlendirir. Bunun sonucu, aşınmanın yalnızca öğrenenin doğrulama isteğinde değil, arayüzde ve notlandırma kurallarında da yer aldığıdır.
 
 - **Nüfus ölçeğinde yönlendirilmemiş kullanım.** 136 Alman ortaokulunda 4.062 öğrenci arasında, görev tamamlama ve öğrenme odaklı üretken YZ kullanımı bir okul yılı boyunca arttı (d = 0,35 ve 0,33); öğrencilerin yalnızca %5’i araçları hiç kullanmadı; daha düşük önceki başarı altı dersin tamamında daha fazla sonraki kullanımı yordadı, ancak kullanımın hiçbir biçimi sonraki başarıyı yordamadı ([[scherer-self-directed-genai-use-secondary-2026|Scherer ve ark. (2026)]]).
 - **Bilişsel yük devri ve yetki devri.** [[andragogy-cognitive-delegation-genai-2026|Andragogy and cognitive delegation]] ile [[learning-by-chatting-genai-impact|learning by chatting with GenAI]], öğrenenlerin bilişsel işi YZ’ye, SDL’nin gerektirdiği çaba gerektiren işlemeyi atlayarak devredebileceğini incelemektedir — aksi halde özerkliği destekleyen araçlarda bir başarısızlık biçimidir. [[critical-thinking-genai-scaffolding|Scaffolding critical thinking with GenAI]] ve [[test-driven-ai-assisted-learning|test-driven AI-assisted learning]] daha verimli tasarımları modellemektedir.

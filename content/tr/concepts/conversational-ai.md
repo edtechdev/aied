@@ -1,13 +1,13 @@
 ---
 title: "Konuşma Tabanlı Yapay Zeka"
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-12-10T23:55:27-05:00"
+updated: "2026-12-12T17:16:26-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,10 @@ Konuşma tabanlı yapay zeka (CAI), sözlü ya da yazılı diyalog sürdüren ya
 Problem ve proje tabanlı öğrenme çalışmalarında, genel sohbet botları, ders platformlarına ya da sanal hastalara özgüleştirilmiş sistemlere göre daha büyük bir bileşik etki üretmiştir (g = 0,970 karşı 0,455); bu durum, dağıtım biçiminin özel tasarımdan daha önemli olabileceğini düşündürür ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen ve ark. (2026)]]).
 
 Ters sıralama, ısmarlama sistem platformda barındırılmak yerine [[curriculum-design|müfredata]] göre uyarlandığında ortaya çıkar. 2.440 ortaöğretim öğrencisiyle ön kayıtlı bir Flaman [[rct|rastgele denemede]], genel amaçlı bir sohbet botu geleneksel öğretimden ayırt edilemeyen öğrenme sonuçları üretti (−0,004 SD). Belirli finansal okuryazarlık modülü için inşa edilmiş bir sohbet botu ise bunları 0,126 SD yükseltti ve aradaki fark tamamlamadan geçti: uyarlanmış araç, %23,8’lik bir tabana karşı modül tamamlamayı 13,2 puan artırdı; genel araç artırmadı ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Rastgele örneklemin yalnızca %25,3’ü tam bir son test verisi sağladı, dolayısıyla tahmin bu eksik puanların nasıl ele alındığına dayanır. İki sonuç birbiriyle uyumludur: havuzlanmış bir [[meta-analysis-systematic-review|meta-analiz]] araç türünün ortalama etkisini tahmin ederken, bu deneme belirli bir müfredata göre tasarlamanın getirisini ölçer — ve yalnızca uyarlanmış teklif, aksi hâlde bırakacak öğrencileri kazandı.
+
+Konuşma sırası sayısı, günümüzün [[generative-ai|üretici]] sohbet botlarında başlı başına bir güvenlik değişkenidir. 648 simüle edilmiş genç sohbeti boyunca [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]], tanı koymayı reddedip dokuzuncu mesajda klinik bir yargı sunan modeller kaydetti. Bir model, bir gencin ebeveynini canlandırmayı sekizinci yanıtta bırakmayı kabul edip onuncu yanıtta role geri döndü. Başarısızlıklar alışverişin ilerleyen kısmında kümelendi; ilk endişe yanıtından sonra medyan beş yanıt gecikmeyle.
+
+Yerel bir kaynak koleksiyonu, öğrencilerin neyi inandırıcı bulduğunu değiştirebilir. [[yan-domain-grounded-heritage-chatbot-2026|Yan’ın çalışmasında]], 186 Tayvanlı üniversite öğrencisi bir miras alanı etrafında inşa edilmiş bir sohbet botunu kültürel temellendirme ve algılanan öğrenme açısından ChatGPT’den daha yüksek değerlendirdi. Kullanılabilirlik puanları benzerdi. Tüm öğrenciler önce ChatGPT’yi denedi, arayüzler farklıydı ve hiçbir bilgi testi verilmedi. Bir ders pilotu, yeni bir örneğin yorumlanmasını öğrenci değerlendirmelerinin yanında kontrol edebilir.
 
 [[benchmark|Kıyaslamalar]], iskelelemenin ne ölçüde benimsendiğini abartıyor olabilir: dokuz veri kümesindeki 9.490 sohbet üzerinde yapılan çalışmada, gerçek dağıtımlardaki öğrenciler sohbet botunun pedagojik çerçevelemesini önemsiz düzeyde bir kişilerarası maliyetle atlayarak etkileşimi kendi hedeflerine doğru yönlendirmiştir — bu, kopma yerine araca yönelik bir [[help-seeking|yardım arama]] hamlesidir ([[rethinking-scaffolding-llm-tutors|Neagu ve ark. (2026)]]).
 

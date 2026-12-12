@@ -1,7 +1,7 @@
 ---
 title: Mühendislik Eğitimi
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:19:29-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 assessment: [assessment]
@@ -12,7 +12,7 @@ audience: [learners, instructors, faculty developers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/engineering-education
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, mechanical-engin
 
 - Mühendislik, mezunlarının kararlarının kamu güvenliğini ve altyapıyı etkilediği bir meslektir. Öğrenciler tasarım ve [[problem-solving|problem çözme]] işlerinde YZ'ye bel bağlıyorsa, salt akademik bir derste önem taşımayacak şey ne olarak tehlikeye girer?
 - Aynı bölümdeki mühendislik öğretim görevlileri, YZ'ye ilişkin temelde farklı zihinsel modeller benimser — bazıları ona sosyal bir “ajan” gibi bakar, bazıları teknik bir “araç” olarak görür. Bu ayrışan çerçevelemeler, öğrencinin hangi öğretim görevlisinden ders aldığına bağlı olarak YZ ile ne yapmayı öğrendiğini nasıl değiştirebilir?
-- Uygulamalı laboratuvar ve [[embodied-learning|embodied learning]], uzun süredir mühendislik eğitimini tanımlamıştır. YZ tasarım görevlerini benzetebiliyor hatta otomatikleştirebiliyorsa, uygulamalı deneyim hâlâ önemli mi — yoksa pratik benzetime dönüştüğünde gerçekten bir şey mi kaybediliyor?
+- Uygulamalı [[virtual-labs|laboratuvar]] ve [[embodied-learning|embodied learning]], uzun süredir mühendislik eğitimini tanımlamıştır. YZ tasarım görevlerini benzetebiliyor hatta otomatikleştirebiliyorsa, uygulamalı deneyim hâlâ önemli mi — yoksa pratik benzetime dönüştüğünde gerçekten bir şey mi kaybediliyor?
 - Bir araştırma hattı, mühendislik anlayışını öğrencilerin konuşmalarına paralel olarak jestlerini izleyerek değerlendirmekte ve sıkı jest–konuşma eşleşmesinin tutarlı kavramsal anlamayı işaret ettiğini bulmaktadır. Bir öğrencinin elleri, yalnızca sözcüklerinin gizleyebileceği anlamanın ne olduğunu ortaya koyabilir?
 - Araştırmalar, mühendislikte YZ'ye ilişkin etik yönergelerin çoğunlukla öğrencilere yönelik ve uyum odaklı olduğunu, akademik personel ve kurumlar için karşılıklı hesap verebilirliğin zayıf olduğunu bulmaktadır. Mühendislikte YZ'nin güvenli kullanımı gerçekten kimin sorumluluğunda olmalıdır?
 
@@ -55,8 +55,9 @@ Mühendislik eğitimi araştırması, mesleki oluşum ile titiz STEM içeriğini
 - **[[prompt-engineering|İstek metni stratejisi]], kullanım hacmi değil performansı yordar:** 128 dördüncü sınıf mühendislik öğrencisi arasında, YZ Sorgu Verimliliği ve YZ Kaynaklı Problem Çözme, akademik başarının en güçlü yordayıcıları olmuş ve kümülatif not ortalaması denetlendiğinde anlamlılığını korumuştur ([[isaza-chatgpt-engineering-prompting-2026|Isaza Dominguez et al. (2026)]]).
 
 - **Öğrencilerin kendi mecazları, araçların sunduğunun ötesindedir:** [[ai-engineering-education-balancing-act|Kudina (2026)]], 100 mühendislik öğrencisinin BBÜ'leri en çok yazma desteği, kavramsal açıklık ve kodlama için değerli bulduğunu, ancak onlara “kâhin” ve “özel ders öğretmeni” çerçevesi uyguladığını bulmuştur — olasılıksal bir metin üretecinin sağlayamayacağı bir otorite ve [[personalized-learning|kişiselleştirme]]; doğrulama becerilerini hâlâ geliştiren öğrencilere bağlı bir “acımasız iyimserlik”.
-- **YZ'yi disiplinin içine gömmek, yanına değil:** proje temelli bir termal mühendislik [[curriculum-design|müfredatı]], bilgisayar bilimi dersleri eklemek yerine makine öğrenimini giriş, uygulama ve ileri düzey kapsamında mevcut termal konulara katmış; yalnızca asgari giriş koşullarını karşılayan lisans öğrencileri, lisansüstü akranlarından daha zayıf projeler üretmiştir ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]).
+- **YZ'yi disiplinin içine gömmek, yanına değil:** proje temelli bir termal mühendislik [[curriculum-design|müfredatı]], bilgisayar bilimi dersleri eklemek yerine makine öğrenimini giriş, uygulama ve ileri düzey kapsamında mevcut termal konulara katmış; yalnızca asgari giriş koşullarını karşılayan [[undergraduate-education|lisans]] öğrencileri, lisansüstü akranlarından daha zayıf projeler üretmiştir ([[mechanical-engineering-ai-curriculum-2026|Li et al. (2026)]]).
 - **[[intelligent-tutoring|AI tutoring]] ve [[quantitative-research|quantitative]] mühendislik dersleri için geri bildirim:** [[yin-arthur-ai-teaching-assistant-engineering-econ-2026|Yin et al. (2026)]], lisans düzeyi bir Mühendislik Ekonomisi dersinde Hesaplanmış Formül Sorularına gerçek zamanlı, kişiselleştirilmiş geri bildirim sağlayan Arthur adlı bir YZ öğretim asistanı sunmaktadır — kâğıt-kalemle ve yapılandırılmamış çözümlerin önceki YZ desteğini engellediği bir alan. Tam yaşam döngüsü hattı (daha önce puanlanmış el yazısı gönderilerin seçilmesi, rastgele maskeleme ile [[machine-learning|data augmentation]], soru başına XGBoost tanı omurgaları ve diyalog temelli bir soru bankası web arayüzü), yapılandırılmış dijital veriden yoksun mühendislik derslerinde [[ai-feedback-quality|AI feedback]] için ölçeklenebilir bir yol sunmakta olup çerçeve, diğer mühendislik disiplinlerindeki CFQ'lara genelleştirilmek üzere tasarlanmıştır.
+- **İstemle kısıtlanmış özel ders, öğrencileri düzeltmelerden mekanizmalara taşıyabilir.** Tek kollu bir tasarım temelli çalışmada, Sokratik istemle yönlendirilen bir asistanla çalışan 18 son sınıf mühendislik öğrencisi yenilenebilir enerji senaryolarında kök neden açıklamalarına kaymıştır; karşılaştırma koşulu ya da kalıcılık testi yoktur ([[chiguer-re-tutor-engineering-diagnostic-reasoning-2026|Chiguer ve ark., 2026]]).
 - **Sürdürülebilirlik için YZ, modüler değil bütünleşik.** Dört sütunlu AI-SEE çerçevesi (zekâ kaynaklı, yeşil güçlendirmeli, sorumluluk öncülüğünde, uygulamaya bütünleşik), YZ'yi mühendislik ders yükü boyunca dağıtmaktadır; 144 öğrencili bir ulaştırma mühendisliği örneğinde, öğrenciler kişisel, akademik, mesleki ve sosyal düzeylerde katılım bildirmiş ve sürdürülebilirlik akıl yürütmesi ailelere ve akran ağlarına taşınmıştır ([[liu-ai-sustainable-engineering-education-2026|Liu et al. (2026)]]).
 
 - **Geri bildirim güvenilirliğini itiraza karşı belirleyen şey istek metni değil model seçimidir.** [[apostolakis-trusstutor-bench-statics-2026|Apostolakis ve ark. (2026)]], doğrulanmış 200 iki boyutlu kafes problemi kurmuş ve on üç modeli üç duruşta sınamıştır: çözme, öğrencinin yanlış olduğunu ısrarla savunduğu doğru bir çözümü onaylama ve yerleştirilmiş bir hatayı bulma. Çözme doğruluğu %64,5 ile %97,0 arasında değişmiş ve her model yerleştirilmiş hataların en az %90,4’ünü yakalamıştır; dolayısıyla hiçbiri alanı ayırmamıştır. Alanı itiraza direnç ayırmıştır: %46,5 ile %98,5 arasında. Bir statik dersi için öğretmenlik riski yanlış bir nihai yanıt değil, öğrenci doğru işten haksız yere kuşku duyduğunda aynı fikirde olan bir modeldir; yazarlar güvenilirliğin ücretli katmanları izlemesi durumunda öğrencilerin aldığı geri bildirimin kurumlarının lisanslayabildiğine göre değişeceğini not eder.

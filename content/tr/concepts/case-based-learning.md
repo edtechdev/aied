@@ -1,7 +1,7 @@
 ---
 title: Vaka Temelli Öğrenme
 created: "2026-11-08T12:44:33-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:13:49-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 contributors: [editor]
 translation_of: concepts/case-based-learning
-source_updated: "2026-11-19T13:45:26-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -57,7 +57,7 @@ Bu teknikler [[problem-based-learning|problem temelli öğrenme]], [[inquiry-bas
 
 ## Vakalar neden işe yarar
 
-Vakalar soyut bilgiden durumsal yargıya bir köprüdür. Öğrenenlere kavramların sonuçları olduğu bir bağlam verir ve [[prior-knowledge|önceki bilgiyi]] görünür kılar: öğrenciler vakanın neye imkân tanıdığını, neyi belirsiz bıraktığını ve hangi ilkelerin geçerli olduğunu fark etmek zorundadır. Mesleki eğitimde mesele tam budur. [[legal-education|Hukuk eğitimi]], öğrencilere otoriteyi okumayı, kararların özünü ayırt etmeyi ve içtihattan akıl yürütmeyi öğretmek için vakaları ve Sokratik diyaloğu kullanır. İşletme eğitimi, çoğunlukla tek doğru yanıtı olmayan bir kararla, belirsizlik altında analiz pratiği yapmak için vakaları kullanır. Sağlık meslekleri eğitimi, gerçek hastalar risk altına girmeden önce tanı, yönetim ve iletişimi prova etmek için klinik vakaları kullanır.
+Vakalar soyut bilgiden durumsal yargıya bir köprüdür. Öğrenenlere kavramların sonuçları olduğu bir bağlam verir ve [[prior-knowledge|önceki bilgiyi]] görünür kılar: öğrenciler vakanın neye imkân tanıdığını, neyi belirsiz bıraktığını ve hangi ilkelerin geçerli olduğunu fark etmek zorundadır. Mesleki eğitimde mesele tam budur. [[legal-education|Hukuk eğitimi]], öğrencilere otoriteyi okumayı, kararların özünü ayırt etmeyi ve içtihattan akıl yürütmeyi öğretmek için vakaları ve Sokratik diyaloğu kullanır. İşletme eğitimi, çoğunlukla tek doğru yanıtı olmayan bir kararla, belirsizlik altında analiz pratiği yapmak için vakaları kullanır. [[professions-education|Sağlık meslekleri eğitimi]], gerçek hastalar risk altına girmeden önce tanı, yönetim ve iletişimi prova etmek için klinik vakaları kullanır.
 
 Mekanizma yalnızca “gerçek dünya örnekleri” değildir. Bir vaka gerçekçi olup yine de çok az şey öğretebilir; eğer tartışma öğrencilerden hiçbir zaman ayırt etmelerini, gerekçelendirmelerini veya karşılaştırma yapmalarını istemiyorsa. Daha güçlü tasarımlar vakaları açıklamadan önce bir problem alanı yaratmak için kullanır; bu da [[productive-failure|verimli başarısızlık]] ile bağlantıdır: öğrenciler bir vakayı dener, mevcut modellerinin sınırlarıyla karşılaşır ve sonra bu boşluğu ele alan öğretim alır. Karşıt vakalar bunu daha da keskinleştirir. İki vaka önemli bir özellikte farklılaştığında öğrenenler yüzeydeki hikâyeyi değil özelliği görebilir. 78 etnik azınlık hazırlık öğrencisi için üç haftalık bir üretici YZ dersi üzerine mevcut çalışma, öğrencileri verimli kopyalamadan eleştirel ortak yaratıma taşımak için karşıt vakalarla [[teacher-role|öğretmen]] modellemesini kullandı ([[scaffolding-critical-engagement-genai-minority-students|Wang and Bian, 2026]]). Bu bir vaka karşılaştırma tasarımıdır, hukuk veya işletmede vaka temelli öğrenmenin testi değildir, ama mekanizmayı gerçek bir sınıfta gösterir.
 

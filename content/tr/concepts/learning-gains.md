@@ -1,6 +1,6 @@
 ---
 title: Öğrenme Kazanımları
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:14:59-05:00"
 created: "2026-10-14T22:03:00-04:00"
 type: concept
 assessment: [assessment]
@@ -13,7 +13,7 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-11-24T09:30:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

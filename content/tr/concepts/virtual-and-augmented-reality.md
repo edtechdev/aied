@@ -1,7 +1,7 @@
 ---
 title: Sanal ve Artırılmış Gerçeklik
 created: "2026-10-14T21:32:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-12T17:17:00-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -9,7 +9,7 @@ ethics: [accessibility]
 confidence: high
 discipline: [medical education, stem education]
 translation_of: concepts/virtual-and-augmented-reality
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Karşıt kanıt da aynı ölçüde bilgilendiricidir. [[inclusive-learning|engel
 Bilgi tabanındaki en net olumsuz sonuç bir stüdyo uygulamasından gelir, modalitelerin karşılaştırılmasından değil: 27 öğrencili bir mimarlık tasarım stüdyosunda, üretici YZ artı çok kullanıcılı XR hattı kullanan ekipler, normal kurs işleyişiyle çalışan ekiplere göre tasarım [[self-efficacy|öz yeterlilik]] öz yeterlilik güveninde (β = −1,675) ve sonuç beklentisinde (β = −2,088) daha fazla düşüş yaşadı; sunumlarının uzman panel değerlendirmelerinde anlamlı bir fark yoktu ([[genai-xr-architectural-design-education-2026|Xiao ve ark., 2026]]). Yazarlar bunu, gerçek sürtünmeyle birlikte aşamaya bağlı birbirini tamamlama olarak açıklıyor — belirsiz fikirleri dışa vurmak için üretici YZ, uzamsal ve ölçek değerlendirmesi için XR — buna ek olarak kontrol, boyutsal gerçekçilik, paylaşılan dikkat ve hareket konforu sorunlarının yanı sıra; bu da sürükleyici araçların yetenek kadar etkileşim maliyeti de eklediğinin bir hatırlatıcısıdır.
 
 **Literatür genç ve dağıktır.** YZ destekli VR STEM eğitiminin bibliyometrik bir haritalaması, 2005 ile 2025 arasında Dimensions’ta 241 yayına ulaştı; ancak bunların %84,6’sı 2023-2025 arasında çıktı ve büyüme kırılımı pandemide değil 2023’te yaşandı ([[ajimotokan-ai-vr-stem-bibliometric-2026|Ajimotokan vd., 2026]]). Atıf performansı güçlüydü: alana göre normalize edilmiş puanları olan 127 yayının 92’si küresel ortalamanın seviyesinde ya da üzerindeydi. Ancak alanın sosyal yapısı inceydi: 789 yazarın 774’ü tek bir makalede yer almıştır ve 209 mecrandan 185’i yalnızca bir kez görünür. Yukarıdaki etki çalışmalarını tartan bir okuyucu için bu yapı uyarı niteliğindedir: kanıtların çoğu yenidir ve az sayıda araştırma grubu sürekli bir program oluşturabilmiştir.
+
+**Düzenleyici değişken modalite değil, sınıf içi uygulamadır.** Yükseköğretimdeki 72 YZ destekli AR/VR çalışmasının sistematik bir incelemesi ([[ai-enhanced-ar-vr-learning-higher-ed-review-2026|Gil ve Santiago, 2026]]), etkilerin kısa vadeli ve öz bildirimli sonuçlarda yoğunlaştığını, deneyimlerin olumlu olduğunu ancak birkaç çalışmada koşullar arasında ölçülebilir bir fark bulunmadığını ortaya koydu; hazırbulunuşluk tutumlarla öngörülmek yerine görev tasarımında ve kolaylaştırmada hayata geçirilmişti.
 
 ## Gerçekçilik, Varlık ve Özgünlük Boşluğu
 

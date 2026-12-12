@@ -1,7 +1,7 @@
 ---
 title: İstek Metni Mühendisliği
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:15:10-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -57,7 +57,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 
 - **Derinlik ürünü iyileştirir, kalıcılığı değil.** 22 lisansüstü öğrencide, açıklama arayan ("neden/nasıl/açıkla") istek metinlerinin payı, temel bilgi ve istek metni hacminin ötesinde bağımsız puanlanmış görev kalitesini öngördü (β = 6,27), ancak anlık hatırlamayla sıfır ilişki gösterdi ([[llm-interaction-depth-task-quality-recall-2026|Tsiligkiris (2026)]]).
 
-- **Yetkinlik, tabakalaşmayı belirleyen değişkendir ve öğretilebilir.** 380 Çinli lisans öğrencisiyle yapılan bir ankette, istek metni mühendisliği yetkinliği algılanan akademik kazanımlarla güçlü (r = ,793), algılanan eğitim eşitsizliğiyle ise yalnızca zayıf ilişkiliydi (r = −,131) ve aileden gelen dijital sermaye yetkinlik yanında değil büyük ölçüde yetkinlik üzerinden işledi. Ardından denek-içi bir deney, Rol–Hedef–Girdi–Süreç–Çıktı oluşan beş bileşenli bir iskelemenin dört model ailesinde puanlanan çıktı kalitesini 3,318'den 4,603'e yükselttiğini gösterdi. Eşitlik okuması etki büyüklüğünden daha önemlidir: fayda bir beceri üzerinden işliyorsa, istek metni öğretimine kimin erişeceği bir dağıtım kararıdır ([[li-who-benefits-llms-prompt-engineering-equity-2026|Li ve ark., 2026]]).
+- **Yetkinlik, tabakalaşmayı belirleyen değişkendir ve öğretilebilir.** 380 Çinli [[undergraduate-education|lisans]] öğrencisiyle yapılan bir ankette, istek metni mühendisliği yetkinliği algılanan akademik kazanımlarla güçlü (r = ,793), algılanan eğitim eşitsizliğiyle ise yalnızca zayıf ilişkiliydi (r = −,131) ve aileden gelen dijital sermaye yetkinlik yanında değil büyük ölçüde yetkinlik üzerinden işledi. Ardından denek-içi bir deney, Rol–Hedef–Girdi–Süreç–Çıktı oluşan beş bileşenli bir iskelemenin dört model ailesinde puanlanan çıktı kalitesini 3,318'den 4,603'e yükselttiğini gösterdi. Eşitlik okuması etki büyüklüğünden daha önemlidir: fayda bir beceri üzerinden işliyorsa, istek metni öğretimine kimin erişeceği bir dağıtım kararıdır ([[li-who-benefits-llms-prompt-engineering-equity-2026|Li ve ark., 2026]]).
 
 - **İstek metni bilişi disiplini izler, öğrenciyi değil.** [[student-ai-conversations-cognitive-engagement-2026|Chang ve Li (2026)]], 116 kurstan gelen 60.087 istek metnini sınıflandırdı ve Bloom düzeyi profillerinin disipline göre farklılaştığını buldu — STEM’de Uygula ağırlıklı (%20,8), sosyal bilimlerde Yaratma ağırlıklı (%33,8) — kurs düzeyi varyansın öğrenci düzeyi varyansı aştığı bir dağılımla.
 - **Okuryazarlık olarak istek metni yazma:** [[tracing-genai-literacy-interaction-patterns|Tracing GenAI literacy]] ve [[aaai2026-prompting-literacy-k12|K-12 istek metni okuryazarlığı]] araştırmaları, istek metni yazmayı temel bir [[ai-literacy|YZ okuryazarlığı]] bileşeni olarak çerçeveler
@@ -74,6 +74,7 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **İstek metni yazmak giriş becerisidir, disiplin değil.** Gorsky (2026), yazılım profesyonelleri için [[ai-literacy|YZ okuryazarlığı]] onlara istek metni yazmak yerine [[agentic-ai|ajanları]] yönetme yeteneği olarak çerçeveler; çerçeveleme, belirtme, bağlam mühendisliği, doğrulama, çok ajanlı orkestrasyon ve denetlenebilirliği bir müfredatın değerlendirmesi gereken beceriler olarak adlandırır ([[ase-26-agentic-software-engineering-curriculum|Gorsky (2026)]]).
 - **Uyarlanabilir istek metni yönlendirme:** [[learning-to-prompt-adaptive-tutoring|Learning to Prompt]], istek metni seçimini öğretim sisteminin kendisinin bir parçası olarak ele alır — 14 pedagojik özellik üzerinde alan duyarlu istek metni yönlendirmesi; stokastik bir yönlendirici her konuşma için en iyi istek metnini seçer. Bu, istek metni yazmayı bir öğrenen becerisinden uyarlanabilir bir sistem tasarım kaldıracına kaydırır ve [[student-engagement|bağlılık]] ile verimliliği artırır (gerçek dünya A/B testinde %28,1’e karşı %19,6 alıştırma dönüşümü).
 - **İstek metni biçimleri:** [[voice-text-prompt-problems-computing-education|Ses ve metin girdisi araştırması]], istek metni biçiminin [[learning-gains|öğrenme sonuçlarını]] etkileyip etkilemediğini inceler
+- Görsel üretimde cümle, girdinin yalnızca yarısıdır. Bir temel görsel ve onun çıktıyı ne kadar güçlü kısıtladığını belirleyen bir ayar, bir istek metninin taşıyamadığı niyeti taşır: 20 öğrenci için düzenlenen üç günlük bir [[design-education|mimarlık yarışmasında]] Midjourney parametreleri ve temel görseller ikinci gün öğretildi ve öğrenciler ardından kendi eskizlerini tohum olarak verdiler. Yalnızca sözcükler uzamsal ve programatik ilişkileri isteğe bağlı bırakır; çizim onları bir zorunluluk hâline getirir. Bu nedenle bir metinden görsele modeline istek metni yazmak iki kanallı bir belirtimdir — niyet için sözcükler, kısıt için bir referans görsel — dolayısıyla referansın etkisi üzerindeki denetim, kendi hâline bırakılacak bir varsayılan değil öğretilecek bir beceridir ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera ve Britton, 2026]]).
 
 - **Metnin ötesinde istek metni — bilimsel görselleştirme.** İstek metni yazmak moleküler ve fiziko-[[chemistry-education|kimya]] figürlerini hızla üretebilir, ancak yerel olarak ikna edici bir görselleştirme yine de hatalı olabilir veya gösterim önyargısı taşıyabilir; dolayısıyla öğrenciler YZ üretimi [[visualization|görselleştirmeleri]] onlara güvenmek yerine kimyasal ilkeler karşısında sorgulamalıdır ([[unesco-ai-guidelines-chemical-education-2026|Li ve ark. (2026)]]).
 - **İskeleli istek metni yazma:** [[guided-llm-scaffolding-independent-learning|Guided LLM scaffolding]] ve [[scaffolding-critical-engagement-genai-minority-students|critical engagement scaffolding]], yapılandırılmış istek metni yazmayı bir öğrenme müdahalesi olarak öğretir
@@ -101,6 +102,10 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - **LLM–insan kodlama uzlaşısını istek metni ifadesi değil model kimliği yönetir.** [[keith-llm-prompting-human-coding-theory-concepts-essays-2026|Keith ve ark. (2026)]] kontrollü ayrıştırmasında istek metni türü anlamsızdı (F = 1,77, p = 0,136, kısmi η² = ,03) oysa model faktörü kısmi η² = ,19 taşıyordu. Tanım veya ayrıntılı talimat eklemek, doğru tanım yargılarındaki hataları düşürse de listeleme tespitini bozdu ve fiyat kaliteyi izlemedi: Gemini 2.5 Pro \$178,13 maliyetle GPT-4.1 Full’un \$56,77’lik performansının altında kaldı.
 
 - **Kuramın tam metnini değil adını enjekte edin.** [[zambrano-llm-human-ai-codebook-development-2026|Zambrano ve ark. (2026)]], adlandırılmış kuram isteminin sağlanan makaleleri yararlılık (4,40’a karşı 3,20) ve somutluk (3,80’a karşı 2,40) açısından geçtiğini, tam metinlerin yalnızca kuramsal hizalamada kazandığını (4,60’a karşı 3,60) gösterir.
+
+İstek metni yazma, görev hata ayıklama olduğunda farklı görünür. ChatGPT ile programlama problemleri üzerinde çalışan geleceğin bilgisayar bilimi öğretmenleri arasında [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov ve arkadaşları]], hata iletisini yapıştırmaktan başarısız durumu, beklenen davranışı ve o ana dek nelerin denendiğini belirtmeye uzanan istek metni pratikleri buldu ve bir hata ayıklama stratejisi tanımlayan öğrenciler aynı zamanda daha güçlü performans örüntüleri bildirdi. İyi istek metni yazmanın ne anlama geldiğine dair anlatıları pratiklerinden daha gelişmişti; bir yöntem dersinin hedeflemesi gereken boşluk budur: yararlı istek metni, hataya dair bir hipotezdir, yanıt talebi değil.
+
+Vibe coding — yazılımı doğal dille tarif etmek ve üretilen kodu sınırlı incelemeyle kabul etmek — geliştiricinin işini kod yazmaktan niyeti belirtmeye ve çıktıyı yargılamaya taşır ([[aribe-vibe-coding-computing-education-2026|Aribe]]). Uygulamaya dair bir anlatı derlemesi, bu pratiğin tasarruf ettiği becerinin acemilerin en çok yoksun olduğu beceri olduğunu savunur: neyin belirtileceğini ve nasıl doğrulanacağını bilmek. Değerlendirme önerileri, argümanın kanıt açısından en zayıf kısmıdır.
 
 ## Daha geniş kavramlarla bağlantılar
 

@@ -1,7 +1,7 @@
 ---
 title: AIED’de Araştırma Yöntemleri
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-10T23:55:09-05:00"
+updated: "2026-12-12T17:16:30-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -145,7 +145,7 @@ Başlıca ailelerin ötesinde, bilgi tabanı öğrenenleri zaman içinde izleyen
 Delphi yöntemi, yanıtın henüz ampirik olarak bilinmediği bir soruda **uzman uzlaşısı** oluşturmak için yapılandırılmış bir tekniktir — bilgi tabanında en sık, uygulayıcıların ve araştırmacıların üzerinde anlaşabileceği çerçeveler, yetkinlik listeleri ve tanımlar geliştirmek için kullanılır. Bir Delphi çalışmasında, bir uzman paneli ardışık anket turlarına yanıt verir; her turdan sonra grubun yanıtlarının anonim bir özeti geri bildirim olarak sunulur ve uzmanlar, grup uzlaşma sağlayana kadar yanıtlarını revize eder (tipik olarak önceden belirlenmiş bir eşikle tanımlanır, örneğin %75). Tek bir anket veya oy yerine, yinelemeli ve anonim danışma yoluyla kavram geçerliliği ve mesleki uzlaşı inşa etmenin bir yoludur.
 
 - **Güçlü yanları:** farklı bir uzman panelinden, yüzyüze grup baskıları olmadan uzlaşı üretir (anonimlik baskınlık etkilerini azaltır); doğrulanmış bir ölçüm bulunmadığında kavramları, yetkinlikleri ve çerçeveleri tanımlamaya uygundur; yinelemeli turlar uzmanların inceltmesine ve yakınsamasına olanak tanır; tam deneylerin veya büyük örneklemlerin pratik olmadığı yerlerde uygulanabilir.
-- **Sınırlılıkları:** uzlaşı ampirik kanıt değil, uzman yargısını yansıtır — etki değil, uzlaşı ortaya koyar; sonuçlar panelin [[writing-education|kompozisyonuna]] ve (öznel) uzlaşı eşiğine bağlıdır; birden fazla tur boyunca yavaş olabilir; tek bir panelin yargısı genellemeyebilir.
+- **Sınırlılıkları:** uzlaşı ampirik kanıt değil, uzman yargısını yansıtır — etki değil, uzlaşı ortaya koyar; sonuçlar panelin kompozisyonuna ve (öznel) uzlaşı eşiğine bağlıdır; birden fazla tur boyunca yavaş olabilir; tek bir panelin yargısı genellemeyebilir.
 - **Örnekler:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL çerçeve çalışması]] (üç tur, 17 uzman, YZ okuryazarlığı yetkinlik düzeylerinin incelenmesi), [[hcap-human-centric-ai-pedagogy-framework-2026|HCAP çerçeve çalışması]] (üç tur, 30 öğretmen, 25 YZ-öğretmen yetkinliğinin tanımlanması), [[ai-literacy-heptagon-2026|YZ Okuryazarlığı Yedigeni]] (uzman girdisi/uzlaşısını bir PRISMA kılavuzlu inceleme ile birlikte kullandı) ve.
 
 Delphi çoğu zaman diğer yöntemlerle birleştirilir — örneğin, uzman uzlaşısı, bir çerçeveyi doğrulamak için kullanılabilir (SAIL ve HCAP’ta olduğu gibi) ve bu çerçeve daha sonra tasarıma dayalı araştırma veya anket çalışmaları yoluyla test edilir veya uygulanır. Nitel ve uzman yargısı yaklaşımlarının yanında yer alır ve çerçeve temelli enstrümanların [[educational-measurement|geçerliliğine]] katkıda bulunur.

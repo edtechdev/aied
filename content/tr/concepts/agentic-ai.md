@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T18:20:00-05:00"
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Etkenik YZ
 created: "2026-10-14T21:45:00-04:00"
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,8 @@ Bu literatürdeki özerklik iddiaları hem kuramını hem kanıtını aşar. 170
 **Bir sorumluluk merdiveni, bir yetenek listesinden daha yararlıdır.** Bir tasarım bilimi makalesi, uzaktan yükseköğretimde beş düzey YZ etkenliği ortaya koyar — öğrencinin danıştığı bir araçtan birkaç adım boyunca hareket eden bir sisteme — ve dokuz öğretim görevinin her birini risk düzeyi, işin doğrulanabilirliği ve bir hatanın geri alınıp alınamayacağıyla sınırlar ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Notlandırma, gözetim, kabul ve ilerleme her düzeyde insanlarda kalır, devretme yardımsız bir kontrol noktasına koşulludur ve hiçbir görev en üst düzeyde yer almaz. Şema bir aracının nerede hareket edebileceğini yanıtlar, bir aracının ne yapabileceğini değil.
 
 **Aynı etkenik davranış, rollere ve kültürlere göre aynı biçimde algılanmaz.** Kavramsal bir çerçeve, etkileşimselliğin, sınırlı özerkliğin ve uyarlanabilirliğin öğretmenler ve öğrenenler tarafından farklı okunduğunu savunur: öğretmenler inisiyatifi mesleki otorite ve ilişkisel merkezilikle tartarken öğrenenler özerklik ve bağımlılıkla tartar ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj ve Gupta, 2026]]). Güç mesafesi ve epistemik otorite normlarının bu açığı genişlettiğini öne sürer ve sınamadan sekiz önerme üretir. Konuşlandırma açısından, bir öğrenene ortaklık gibi görünen bir davranış bir öğretmene yerinden edilme gibi görünebilir ve bir politika onayı iki algıdan hiçbirini çözmez.
+
+22 çalışmayı kapsayan bir PRISMA derlemesi, sürükleyici öğrenme ortamlarındaki YZ aracılarının dört rol üstlendiğini bulur — iskeleleme, orkestrasyon, değerlendirme ve yoldaşlık — ve bunu genellikle aynı anda birden fazla rolde yapar [[ding-song-ai-agents-immersive-learning-review-2026|Ding ve Song]]. Bildirilen zorluklar, aracının rolü ile öğrenme görevi arasındaki uyum ile gecikme, fiziksel yük ve platform bütünleşmesi etrafında kümeleşir. Derleme, etkileri tahmin etmekten çok bir tasarım alanını haritalar.
 
 ## Etkenik sistemlerin tasarımı ve değerlendirmesi
 

@@ -1,7 +1,7 @@
 ---
 title: Eğitimde YZ Politikası
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-10T23:47:01-05:00"
+updated: "2026-12-12T17:13:42-05:00"
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -15,7 +15,7 @@ institutions: [governance, regulation]
 assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:

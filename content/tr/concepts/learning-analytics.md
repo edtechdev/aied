@@ -1,7 +1,7 @@
 ---
 title: Öğrenme Analitiği
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-12-10T23:59:56-05:00"
+updated: "2026-12-12T17:44:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **Kurumlar arasında birleşik, açıklanabilir risk modellemesi (2026).** [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch ve ark. (2026)]], risk modellemesini tek kurum tahmininin ötesine taşıyarak birleşik öğrenme yoluyla simüle edilmiş kurumlar arasında çok görevli (performans + terk etme) bir model eğitir; böylece ham öğrenci verileri hiçbir zaman kurumundan çıkmaz. Kontrollü heterojenlik altında (etiket çarpıklığı, sınıf dengesizliği, zamansal kayma, yapısal eksiklik) model sıralama doğruluğunu (OULAD AUC 0,918) ve yapısal olarak kararlı öznitelik önem sıralamalarını korur, ancak olasılıksal kalibrasyon kayar — sıralama performansını olasılık güvenilirliğinden ayırır. Erken uyarı sistemleri için bu durum, eşik temelli müdahalelerin kuruma özgü kalibrasyon gerektirebileceğine dair bir uyarıdır ve analitiği ayrım, kalibrasyon, dayanıklılık ve açıklanabilirlik boyutlarının tümünde birlikte değerlendirmesinin savunusudur.
 - **Gizliliği koruyan analitik için ön koşul: sentetik veri doğrulaması.** Dört yıllık çalışma alışkanlığı kohortunun (on sekiz haftada 117-120 öğrenen) sentetik sürümleri üzerinde yapılan yapısal bir denetim, bölümleme tanımlayıcılarının dört kohortun ikisinde yakından örtüştüğünü, haftadan haftaya değişkenliğin ise istisnasız olarak 2,6 ile 4,9 kat daha düşük seyrettiğini buldu (değişim katsayısı gerçek kohortların 0,399-0,539’una karşılık 0,086-0,152) ve sentetik ön verilerde elde edilen bulguların yalnızca %36’sı yirmi beş doğrulama talebi üzerinden gerçek verilerde teyit edilebildi ([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
 - **Angajman analitiği:** [[student-engagement|Angajman ölçümü]] ve [[engagement-intensity-learner-modeling|yoğunluk modellemesi]], öğrencilerin YZ sistemleriyle nasıl etkileşime girdiğini nicelleştirir.
+- **Sinyal, kataloğun küçük bir diliminde oturur; hangi dilim olduğuna seçici karar verir.** Bir dersin son aşamasındaki ortalama 286,91 kaynağın 20’sini tutmak, dört sınıflı sonuç doğruluğunu başlangıçta yaklaşık %50’den sona doğru yaklaşık %70’e çıkarmıştır — ancak yalnızca bunları genetik bir arama seçtiğinde. Beş seçicili bir oylama topluluğu, erken ve son aşamalarda tüm kaynakları kullanan temel çizginin en az %2 altında kalmıştır. Genetik seçici bu temel çizgiyi %5 ile %10 arasında geçmiş ve oylama seçicisini %8’e kadar yenmiştir ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu ve Remolar (2026)]]). Temel `oucontent` materyalleri her iki seçimde de baskın çıkmış, ancak oylama seçicisi seçimlerinin yaklaşık yarısını bunlardan almış ve 20 kaynak türünün yalnızca 10’unu kullanmıştır — yani hangi kaynakların “önemli” olduğu, dersin bir özelliği değil seçim yönteminin bir çıktısıdır.
 
 - **Tamamlama oranları bir angajman çöküşünü gizleyebilir.** Grup düzeyinde rastgele atamalı bir [[higher-ed|üniversite]] denemesinde kursa entegre bir [[intelligent-tutoring|YZ öğretmeni]], ödev gönderimini değiştirmeden bırakırken platform katılımı keskin biçimde düştü: sayfa görüntülemeleri 0,37 standart sapma, etkin günler 0,51 standart sapma. Bu nedenle önem taşıyan analitik sinyali, aracın yerinden ettiği etkinlikti, düz kalan tamamlama ölçütü değil ([[liu-course-integrated-ai-tutoring-rct-2026|Liu ve ark. (2026)]]).
 - **Geri bildirim analitiği:** [[teaching-feedback-classification-benchmark|Geri bildirim sınıflandırması]] ve [[ai-feedback-quality|kalite değerlendirmesi]], öğrencilerin aldığı geri bildirimi çözümler.

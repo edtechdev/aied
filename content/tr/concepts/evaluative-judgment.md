@@ -1,7 +1,7 @@
 ---
 title: Değerlendirici Yargı
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:24:00-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ audience: [instructors, learners, assessment designers]
 level: [higher ed]
 confidence: high
 translation_of: concepts/evaluative-judgment
-source_updated: "2026-11-22T11:45:00-05:00"
+source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -83,7 +83,7 @@ Bir yargının *kaynağı* ile ilgili ek bir katman, yalnızca onun içeriğiyle
 [[collaborative-learning|collaborative]] ve değerlendirme literatürü, değerlendirici yargının *öğrenilebilir*, *yerini bırakılabilir* ve *tasarlanabilir* olduğunu — ve YZ’nin her iki yönde de etkili olduğunu — gösteren yakınsak kanıt sunmaktadır.
 
 - **Karşılaştırma temelli eğitim, onu ölçülebilir biçimde inşa eder.** 28 hizmet öncesi [[teacher-role|teachers]] yürütülen 14 haftalık bir çalışmada, [[ai-internal-feedback-evaluative-judgments|AI-generated strong, average, and weak exemplars]], öğrencilerin taslaklarının referans noktalara karşı yinelemeli karşılaştırmasını çapalamıştır; değerlendirme odağı, yüzeysel dil özelliklerinden içerik, düzenleme ve tutarlılığa genişlemiştir — ancak akıl yürütme zayıf kalmış; örneğe dayalı gerekçelendirme ikiye katlanırken en gelişmiş karşılaştırmalı akıl yürütme nadir kalmıştır. Yargı, var olacak biçimde iskelelenebilir; talep üzerine ortaya çıkmaz ve referans noktaların niteliği önemlidir.
-- **Geri bildirim tasarımı, etkinliğin ayakta kalıp kalmayacağına karar verir.** 48 bölümdeki 1.176 birinci sınıf üniversite öğrencisiyle yürütülen çok merkezli, küme rastgele atanmış bir alan deneyinde [[genai-feedback-design-multisite-experiment|compared four feedback conditions]]: yalnızca akran, doğrudan GenAI, yansıtıcı GenAI (önce öz-değerlendirme, sonra eleştiri) ve hibrit (öz-değerlendirme + akran + GenAI). **Hibrit koşul en büyük argüman niteliği kazanımını üretmiştir**; doğrudan GenAI geri bildirimi pasif benimseme riski taşımış — öğrencilerin değerlendirici yargıyı sisteme devretmesi — yansıtıcı ve hibrit tasarımlar ise öğrenciyi önce kendi çalışmasını değerlendirmeye zorlayarak [[agency|epistemic agency]] korumuştur. Yazarların temel bulgusu şudur: GenAI’in eğitimsel değeri, YZ erişiminden çok geri bildirim ortamının revizyon sırasında etkinliği, yargıyı ve sahipliği koruyup korumamasına bağlıdır.
+- **Geri bildirim tasarımı, etkinliğin ayakta kalıp kalmayacağına karar verir.** 48 bölümdeki 1.176 birinci sınıf [[undergraduate-education|lisans]] öğrencisiyle yürütülen çok merkezli, küme rastgele atanmış bir alan deneyinde [[genai-feedback-design-multisite-experiment|dört geri bildirim koşulu karşılaştırıldı]]: yalnızca akran, doğrudan GenAI, yansıtıcı GenAI (önce öz-değerlendirme, sonra eleştiri) ve hibrit (öz-değerlendirme + akran + GenAI). **Hibrit koşul en büyük argüman niteliği kazanımını üretmiştir**; doğrudan GenAI geri bildirimi pasif benimseme riski taşımış — öğrencilerin değerlendirici yargıyı sisteme devretmesi — yansıtıcı ve hibrit tasarımlar ise öğrenciyi önce kendi çalışmasını değerlendirmeye zorlayarak [[agency|epistemik etkenliği]] korumuştur. Yazarların temel bulgusu şudur: GenAI’in eğitimsel değeri, YZ erişiminden çok geri bildirim ortamının revizyon sırasında etkinliği, yargıyı ve sahipliği koruyup korumamasına bağlıdır.
 
 - **Bir geri bildirim aracı, yargıyı iskelelerken ilişkisel kısmı öğretmenlere bırakabilir.** PolyFeed’i kullanan 21 yükseköğretim öğretmeniyle model, atlanan bileşenleri yüzeye çıkarmış (21’in 20’si “Öğrenme Hedefini Karşılama”yı atlamış) ve 12’si ChatGPT metnini yeniden yazmış; bu yeniden yazmalar öğrenci–öğretmen ilişkisi boyutunda kümelenmiştir ([[learner-centered-feedback-ai|Aldino ve ark. (2026)]]).
 
@@ -103,6 +103,8 @@ Bir yargının *kaynağı* ile ilgili ek bir katman, yalnızca onun içeriğiyle
 - **Yargı, yalnızca var olduğunda değil, revizyona bağlandığında iz bırakır.** Üretken YZ ile ders planı tasarlayan 67 hizmet öncesi öğretmende, açık değerlendirme düşük nitelikli grupta neredeyse yoktu (0,67'ye karşı 0,00); niteliği ayıran şey iki yönlü bir değerlendirme-revizyon döngüsü (CE→RE Z = 2.80, RE→CE Z = 2.50) ve bir revizyon öz-döngüsüydü (RE→RE Z = 4.24) ([[fang-human-ai-collaboration-patterns-instructional-design-2026|Fang ve ark. (2026)]]).
 - **Eğitmenlerin ölçütleri, YZ çıktısı revize edilerek dışsallaştırılabilir.** [[valiassist-programming-feedback-validation-by-demonstration-2026|Tang ve ark. (2026)]], 16 eğitmenin LLM tarafından üretilen programlama geri bildirimini düzenlemelerinden yeniden kullanılabilir doğrulama kuralları çıkardı ve pedagojik niyetleriyle uyumu %57'den %91'e yükseltti; bu, örtük ölçütleri belirtilmemiş bırakmak yerine incelenebilir kılar.
 - **Döngü, kontrol listesi değil.** YZ değerlendirici yargısı özyinelemeli işler: mesleki ölçütlere karşı değerlendir, kabul et ya da revize et ve reddet ve yeniden istek oluştur, ardından doğrula ve gerekçelendir; eser uygun olmadıkça değerlendirmeye dön ([[zheng-ai-evaluative-judgement-vocational-2026|Zheng ve Tang (2026)]]).
+
+- **Belgelenmiş eşgüdüm, yargının kanıtı değildir.** Wood (2026), eğitim alanında yüksek lisans yapan 15 öğrenciye insan ve YZ desteğiyle aşamalı bir portfolyo tamamlatmış, ardından 15 nihai kapak sayfasını beş uyarılmış hatırlama görüşmesi ve yakından incelenen iki karşıt portfolyoyla birlikte analiz etmiştir ([[wood-learning-orchestration-genai-2026|Wood, 2026]]). On beş kapak sayfasının on dördü kabul, uyarlama ya da reddetme kararlarını bildirmiş, on ikisi YZ’ye koşullu güvenden söz etmiştir; ancak iki karşıt portfolyo, bir öneriyi düşünüp geçen öğrenciyle onu yapıştıran öğrencinin benzer anlatılar yazabildiğini göstermiştir. Analizin ürettiği yapı — Öğrenme Orkestrasyonu — öğrenenlerin hangi zihinsel işi kimden ve hangi gerekçeyle sipariş edeceğini amaçlı biçimde eşgüdümlemesidir; bilişsel-üstbilişsel, epistemik ve etik yargıyı kapsar.
 
 ## Kötüye kullanım yargıyı nasıl yerinden eder
 

@@ -5,7 +5,7 @@ technology: [ai-technologies, generative-ai, learning-analytics, machine-learnin
 confidence: medium
 created: "2026-10-14T22:15:00-04:00"
 translation_of: concepts/machine-learning
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
 connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:15:23-05:00"
 
 ---
 
@@ -65,6 +65,8 @@ Ayrı bir uygulama alanı otomatik sınav gözetimidir. Göz hareketlerini, baş
 ## Sınırlar ve etik kaygılar
 
 Sentezlenen literatür, makine öğrenmesinin sınırları konusunda açık yüreklidir. Kazanımlar genellikle [[benchmark|karşılaştırma testi]] veya tek kurum verisinden gelir ve yeniden eğitim olmaksızın genellemeyebilir; [[sc2r-counterfactual-recourse-educational-2026|SC2R]] ve [[trace-course-grade-prediction-2026|TRACE]] bunu kabul eder. Geçmiş notlamada eğitilmiş tahmine dayalı modeller sistemsel yanlılığı kodlayabilir; hassas öğrenci verisine uygulanan risk puanları [[governance|YZ yönetişimi]] ve [[human-in-the-loop-ai|insan gözetimi]] gerektiren [[privacy|gizlilik]] ve [[equity-in-ai-education|eşitlik]] kaygıları doğurur. Yorumlanabilirlik yinelenen bir gerginliktir — [[reinforcement-learning|PÖ]] politikaları, opak kalmaya devam ederken yorumlanabilir sezgisel yöntemleri geride bırakabilir. [[pedagogical-safety-rl|Ödül korsanlığı]] ise bir MK sisteminin ölçülebilir biçimde başarılı olurken pedagojik açıdan zararlı olabileceğini gösterir; bu yüzden mimari güvenlik kısıtlamaları ve denetim altyapısı önemlidir.
+
+- **Seçimde etiket, tarihsel kararın kendisidir.** Geçmiş kabul sonuçları üzerinde eğitilen bir model liyakati değil, komitenin tercihlerini öğrenir: Li ve arkadaşlarının lisansüstü kabul modelinde en etkili yordayıcı birikimli GPA iken araştırma deneyimi ve TOEFL puanları görece az katkı sağlamıştır; böylece algoritma kurumsal bir ağırlıklandırmayı yeniden üretmiş ve onu tarafsız bir puan olarak döndürmüştür. Dolayısıyla bu etikete karşı doğruluk, bir yanlılık sorusundan önce bir [[assessment-validity|geçerlilik]] sorusudur: zamanın yüzde 87–89’unda doğru olan bir sınıflandırıcı, hatalarını eşitsiz dağıtarak ve yine de kendisine verilen tek hedefe göre doğru kalabilir ([[civan-ai-higher-education-admissions-review-2026|Civan, 2026]]).
 
 Doğrulama uygulaması aşırı güvenin bir başka kaynağıdır. [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan ve Carvalho (2025)]], bilgi izleme modellerinin (BKT, Unutmalı BKT, AFM) tüm kullanılabilir oturumlara geriye dönük uydurulduğunda öğrenme eğilimlerini yakalıyor gibi göründüğünü; ancak **zamana dayalı (ileriye yürüyen) çapraz doğrulamada** — gerçek dağıtımı yansıtarak önceki oturumlarda eğitip sonrakileri tahmin ederken — gelecek performansını abarttığını, [[retrieval-spacing-interleaving|aralık etkisini]] kaçırdığını ve alıştırma koşullarını yanlış sıraladığını gösterir; unutmasız modellerin unutma-artırılmış modellerle eşit performans göstermesi bile, unutmanın öğrenilmediğini, diğer parametrelere yutulduğunu gösterir. Eğitim ve dağıtım dağılımları zamansal olarak ayrıştığında — boylamsal öğrenci verisi için norm olan durum — örneklem içi veya geriye dönük güçlü bir uyum, tahmine dayalı geçerliliğin garantisi değildir.
 

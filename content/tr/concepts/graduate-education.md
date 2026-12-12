@@ -1,14 +1,14 @@
 ---
 title: Lisansüstü Eğitim
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:15:48-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -123,6 +123,12 @@ Lisansüstü eğitim, [[higher-ed|yükseköğretim]] altında belgelenen bütün
 - YZ'ye ne yapacağına karar vermeden önce kişisel yazının ne ölçtüğüne karar verin; özgünlük önemsizse, başvuranın devredemediği koşullarda yazmayı değerlendirin.
 - [[ai-detection|Algılama]] sözleşmeleri yerine süreç kanıtını koyun: gözetimli görüşmeler, kişi başına yansıtmalar ve her adayın katkısını açıklamasını isteyen savunmalar.
 
+## Doktora gelişiminde GenAI
+
+Doktora programları GenAI'yi aynı anda iki yöne benimser — bir araştırma aracı olarak ve adayların öğretmeyi öğrenmeleri gereken bir şey olarak — ve 2026'da Küba'da yapılan bir katılımcı eylem araştırması çalışması, tek bir dizinin her ikisine de hizmet edip etmediğini sınadı. Öğretim yapan otuz dört doktora adayı, araştırma ile YZ destekli dijital ve yaratıcı pedagojik yetkinliklerin aynı otantik görevde uygulandığı tek bir bütünleşik modelde (Dr. I.D.E.A. modeli) çalıştı. Otuz dördü GenAI'yi bir derse entegre etti, 26'sı belgelenmiş bir yeniden tasarımı en az üç hafta sürdürdü ve 25'i izlemede hâlâ YZ destekli uygulamayı kullanıyordu.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez ve Estrada Molina, 2026]])
+
+Öz bildirilmiş yetkinlik kazanımları (d = 1,69 ila 2,10), karşılaştırma grubu olmadan algılanan değişim olarak okunmalıdır; kalıcı katkı ise işletim katmanıdır — birlikte kurulan kullanım kategorileri, bireysel YZ kullanım günlükleri ve endeksli veri tabanlarında zorunlu doğrulama.
+
 ## Yaygın yanlış anlamalar
 
 - **"YZ karar desteği klinik yargıyı öğretir."** Patoloji çalışması, doğruluğu açıklamalar gösterildiğinde, sabit bir yardımsız-ardından-destekli sırayla ölçtü ve doğru tanıların %3,9'unun tersine döndüğünü buldu. Kalıcılık sınanmadı.
@@ -132,9 +138,3 @@ Lisansüstü eğitim, [[higher-ed|yükseköğretim]] altında belgelenen bütün
 - **"YZ, kolaylaştırıcının yerini bedelsiz alabilir."** YZ liderli problem temelli öğrenmede çoktan seçmeli kazanımlar eşdeğerdi, ancak eleştirel düşünme ve süreç eşdeğer değildi; ankete katılan öğretim üyelerinin yalnızca %15,8'i herhangi bir YZ kullanım politikası yazmıştı.
 
 - **"Lisansüstü [[ai-literacy|YZ okuryazarlığı]] araç yeterliliği demektir."** Lisansüstü çerçeve, bilişsel temeli, işlevsel becerileri, üst düzey düşünmeyi, üstbilişsel yansımayı ve etik sorumluluğu ayırır.
-
-## Doktora gelişiminde GenAI
-
-Doktora programları GenAI'yi aynı anda iki yöne benimser — bir araştırma aracı olarak ve adayların öğretmeyi öğrenmeleri gereken bir şey olarak — ve 2026'da Küba'da yapılan bir katılımcı eylem araştırması çalışması, tek bir dizinin her ikisine de hizmet edip etmediğini sınadı. Öğretim yapan otuz dört doktora adayı, araştırma ile YZ destekli dijital ve yaratıcı pedagojik yetkinliklerin aynı otantik görevde uygulandığı tek bir bütünleşik modelde (Dr. I.D.E.A. modeli) çalıştı. Otuz dördü GenAI'yi bir derse entegre etti, 26'sı belgelenmiş bir yeniden tasarımı en az üç hafta sürdürdü ve 25'i izlemede hâlâ YZ destekli uygulamayı kullanıyordu.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez ve Estrada Molina, 2026]])
-
-Öz bildirilmiş yetkinlik kazanımları (d = 1,69 ila 2,10), karşılaştırma grubu olmadan algılanan değişim olarak okunmalıdır; kalıcı katkı ise işletim katmanıdır — birlikte kurulan kullanım kategorileri, bireysel YZ kullanım günlükleri ve endeksli veri tabanlarında zorunlu doğrulama.

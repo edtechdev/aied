@@ -1,7 +1,7 @@
 ---
 title: Öğrenen Kimliği
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-12T17:40:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 level: [adult learning]
 translation_of: concepts/learner-identity
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-g
 
 Notlar bir ilişkidir ve aynı zamanda bir semboldür: öğrenciler kendilerini onlar aracılığıyla görmeyi öğrenir, bu nedenle transkripti sağlam bırakan bir reform o ilişkiyi de sağlam bırakır ([[nieminen-grading-assessment-reform-2026|Nieminen vd. (2026)]]).
 
+Kimlik, işi kimin yazdığına dair hiçbir soru olmadan da kurum tarafından tehdit edilebilir. Birleşik Krallık’taki bir üniversitede on beş görüşmeyle yürütülen bir çalışmada katılımcılar [[educational-policy-ai|belirsiz YZ kurallarını]] diplomayı doğrudan değersizleştiren bir şey olarak tanımlamıştır: yüksek bir notu belgeleyen bir kâğıt, sahibinin işi yapıp yapmadığına dair hiçbir şey söylemez. Yazarlar bu kaybı, usule ilişkin bir şikâyet değil, belgenin vermek üzere tasarlandığı kimliğin kaybı olarak okumaktadır. Diplomanın değersizleştirilmesi 7 kez kodlanmıştır. Bu tehdit yazarlık yerine tanınma üzerinden işler: öğrenenin emeği yerindedir, ancak onu sahiplenmesinin kurumsal güvencesi incelir; bu da yukarıdaki yetkinlik paradoksundan farklı bir başarısızlıktır ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde ve ark., 2026]]).
+
 ## Kimliğin eğitimde yapay zeka için neden önemli olduğu
 
 Kimlik, ilgili yeteneklerden ve inançlardan farklı (ama onlara bağlı) bir motivasyonel ve gelişimsel yapıdır. [[self-efficacy|Öz yeterlilik]] *bunu yapabilir miyim?* sorusunu ele alırken kimlik *ben kimim — ve kim olmak üzereyim?* sorusunu ele alır. Katılım, tanınma ve yazarlık yoluyla inşa edilir — bir alanda kendini yansıtılmış görmek ve bu benlik görüntüsünün doğrulanması yoluyla. YZ, kimliğin oluştuğu koşulları yeniden şekillendirir; çünkü *işi kim yapar*, *kişinin kendi katkısı olarak ne sayılır* ve *bir öğrenenin öğrenmesinin yazarı olarak hissedip hissetmediği* değişir. Bu durum kimliği çevresel bir “yumuşak” etmenden çok birinci dereceden bir tasarım kaygısı haline getirir.
@@ -57,6 +59,7 @@ Kolaylık anlamına gelen ayrı bir yazarlık koşulu, yalnızca yazarlığa bir
 ## Bilgi tabanının araştırmasında kimlik
 
 - **Yaratıcı kimlik:** **[[t2i-competence-paradox-2026|T2I yetkinlik paradoksu]]**, kullanım kolaylığının sanat ve tasarım öğrencilerinin üretime dayalı kimliğini nasıl aşındırabileceğini yakalar.
+- **Fen kimliği alana özgüdür — ve aracın kendisi bir tanıyıcı olabilir.** [[science-education|Fen eğitiminde]] YZ sohbet robotları üzerine 19 ampirik çalışmanın sistematik derlemesi, tasarımların çoğunun öğrencilerin fen ilgisine yöneldiğini, alanın geliştirilmiş fen kimliği modelinin ise disipliner epistemik duygu, bilimsel pratiklerde yetkinlik ve akranlar ile sohbet robotları tarafından bir “fen insanı” olarak tanınmayı eklediğini bulmuştur. İncelenen hiçbir çalışma bir sohbet robotunu öğrencileri bu biçimde tanıyacak şekilde eğitmemiştir; oysa tanınma, aracı yalnızca bir içerik kaynağı değil kimlik oluşumunun bir katılımcısı yapan bileşendir ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Hissedilen yazarlık gerçek özgünlükten ayrışabilir.** YZ ile web siteleri oluşturan tasarım öğrencileri yazarlıklarını yüksek derecelendirdi (67/100, memnuniyet 6,4/7, algılanan nitelik 6,1/7), oysa bu derecelendirmeler ölçülebilir hiçbir şeyi izlemedi: tasarımları YZ’siz duruma göre daha homojendi ve hissedilen yazarlık ölçülen özgünlükle r ≤ +0,13 düzeyinde korele oldu ([[vibe-coding-design-diversity-2026|Boussioux ve ark., 2026]]).
 - **Mesleki kimlik:** birden çok çalışma YZ’nin **mesleki kimlik** üzerindeki etkisini ele alır — örneğin **[[lodge-adaptive-capabilities-genai-future-2026|Lodge ve ark. (2026)]]**, mezunların YZ ile bütünleşik bir gelecekte yaşanabilir bir mesleki kimliği sürdürebilmeleri için tam olarak *uyarlanabilir yeteneklere* ([[ai-literacy|YZ okuryazarlığı]], [[distributed-cognition|dağıtık biliş]], [[metacognition|metabiliş]]) gereksinim duyduğunu savunur; araçlarıyla tanımlanmak ya da onlar tarafından dışlanmak yerine. GenAI yargıları yazarlığın yanı sıra zamansal bağlama göre de bölünebilir: görüşülen kişiler YZ kullanımını öğrenme için uygunsuz, gelecekteki mesleki iş için ise meşru ya da beklenen bulmuştur: "Öğrenci olarak öğrenmek zorundayım, profesyonel olarak üretmek zorundayım" ([[sun-governing-genai-policy-cross-national-2026|Sun ve ark. (2026)]]).
 - **İnsan sonrası ve hibrit kimlik:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]**, bilişi gerçekten hibrit ve [[biology-education|biyolojik]] ile yapay sistemler arasında dağılmış olan **insan sonrası öğrenen**i kuramsallaştırır — bilişsel YZ çağında kimlik oluşumunun kendisinin yeniden çerçevelenmesi.

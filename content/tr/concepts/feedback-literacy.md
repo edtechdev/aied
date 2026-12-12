@@ -1,7 +1,7 @@
 ---
 title: Geri Bildirim Okuryazarlığı
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-12T17:20:17-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-08T23:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -64,7 +64,7 @@ Geri bildirim okuryazarlığı yaygın biçimde birbiriyle ilişkili yetenekler 
 
 - **YZ geri bildiriminin değerini dengeleyici biçimde etkileyen geri bildirim okuryazarlığı:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], geri bildirim okuryazarlığının ChatGPT kabulü ile [[self-regulated-learning|öz düzenlemeli öğrenme]] arasındaki bağlantıyı dengeleyici biçimde etkilediğini gösterir: okuryazarlığı daha güçlü olan öğrenciler YZ geri bildiriminden daha büyük öz-düzenlemeli öğrenme yararı algılar, okuryazarlığı daha zayıf olanlar ise asgari hatta olumsuz ([[cognitive-offloading|Over-Reliance]]) etkiler gösterir. Geri bildirim okuryazarlığı, öğrencilerin YZ geri bildirimini “anlamlandırıp anlamlandıramayacağı”na ilişkin bir sınır koşuludur.
 
-- **GenAI kullanımından kritik düşünmeye giden yol olarak geri bildirim okuryazarlığı:** 421 Çinli lisans öğrencisinde, GenAI kullanımının [[self-report-measures|öz bildirimli]] kritik düşünmeyle ilişkisi neredeyse tamamen GenAI geri bildirim okuryazarlığı üzerinden yürüdü (β = 0.185, toplam etkinin %71,98’i) ve bu yol, yansımalı düşünme arttıkça güçlendi (dengelemeli aracılık indeksi = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
+- **GenAI kullanımından kritik düşünmeye giden yol olarak geri bildirim okuryazarlığı:** 421 Çinli [[undergraduate-education|lisans öğrencisinde]], GenAI kullanımının [[self-report-measures|öz bildirimli]] kritik düşünmeyle ilişkisi neredeyse tamamen GenAI geri bildirim okuryazarlığı üzerinden yürüdü (β = 0.185, toplam etkinin %71,98’i) ve bu yol, yansımalı düşünme arttıkça güçlendi (dengelemeli aracılık indeksi = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
 - **Okuryazarlık ile etken katılım arasındaki döngü iki yönde de işler.** 399 Çinli lisans öğrencisiyle yürütülen üç dalgalı rastgele kesişimli panel, YZ geri bildirim okuryazarlığının sonraki etken katılımı öngördüğünü (β = 0.222) ve ters yolun da en az onun kadar güçlü olduğunu (β = 0.263) bulmuştur; Wald testi iki katsayının büyüklüğünü birbirinden ayıramamıştır ([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]).
 
@@ -93,6 +93,8 @@ Geri bildirim okuryazarlığı yaygın biçimde birbiriyle ilişkili yetenekler 
 - **Geri bildirim okuryazarlığı öğretilebilir ve YZ alıştırma malzemesini sağlayabilir.** Kavramsal bir kılavuz, eğitmenlerin tüm ölçütleri karşılayan, bir kısmını karşılayan ve hiçbirini karşılamayan derecelendirilmiş bir YZ çalışma örneği yelpazesi üretmesini, ardından öğrencileri örneklenmiş eleştiri, yönlendirilmiş sınıf analizi ve bağımsız değerlendirme yoluyla yönlendirmesini önerir ([[ai-feedback-literacy-assessment-as-learning-2026|Pennington ve Hock (2026)]]).
 - **YZ geri bildirimiden öz-düzenlemeye giden yol geri bildirim okuryazarlığıdır.** 520 Çinli lisans öğrencisiyle yapılan iki dalgalı bir çalışmada [[yuan-genai-feedback-writing-self-regulation-2026|Yuan (2026)]], üretken YZ geri bildirimi kullanımı ile sonraki yazma öz-düzenlemesi arasındaki ilişkinin %32,4’ünün geri bildirim okuryazarlığı tarafından taşındığını, buna karşılık düşük yazma kaygısı yoluyla yalnızca %9,1’inin taşındığını bulmuştur.
 
+- **Sorgulama, yalnızca daha fazla aramak değil, kendi başına bir yetenektir.** 489 Çinli lisans öğrencisiyle doğrulanan 26 maddelik bir YZ geri bildirim okuryazarlığı davranış ölçeği, bilgi aramayı *sorgulama ve etkileşimden* ayırır: gerekçe sormak, bir öneriye itiraz etmek ve ona karşı kanıt sunmak ([[hwang-ai-feedback-literacy-behavior-scale-2026|Hwang, Ma ve Tu (2026)]]). Madde ağı, güvenilirlik yargısını ve eleştirel etkileşimi tek bir yoğun kümede toplamış; önerinin kişinin ihtiyacına uyup uymadığını yargılamak ve onu mevcut göreve uygulamak ise diğer boyutlara en güçlü köprüler olmuştur.
+
 ## Geri bildirim okuryazarlığı neden Eğitimde YZ açısından önemli
 
 YZ, geri bildirimi hem değerlendirim okuryazarlığının oyununu yükselten iki yönde değiştirir. Birincisi, YZ geri bildirimin *hacmini ve anlıklığını* belirgin biçimde artırır ([[ai-feedback-quality|YZ geri bildirim kalitesi]], [[feedback|Feedback Loop]]), dolayısıyla öğrenciler sınıflandırıp değerlendirmek zorunda oldukları çok daha fazla geri bildirimle karşılaşır. İkincisi, YZ tarafından üretilen geri bildirim ayırt edilebilir riskler taşır — hatalılık, [[hallucination-risk|hallucination]] ve “ustalık yanılsaması” — bu da [[critical-thinking|critical evaluation]] becerileriyle Aşırı Bağımlılık ve [[llm-fallacy-misattribution|misattribution]] konusundandaki tetikte olmayı gerekli kılar. Geri bildirim okuryazarlığı bu nedenle [[ai-literacy|YZ okuryazarlığı]] çekirdek bir bileşeni haline gelir: yalnızca bir YZ’den geri bildirim için nasıl istek metni yazılacağını değil, geri bildirimin üzerine hareket etmeye değip değmeyeceğini ve onu görev tamamlamadan çok gerçek öğrenmeye nasıl dönüştüreceğini bilmeyi kapsar.
@@ -111,7 +113,7 @@ Geri bildirim üzerine hareket etmek, ürünü iyileştirmekle aynı şey değil
 
 ## Yaygın yanlış anlamalar
 
-- **“YZ geri bildirimi kritik düşünmeyi doğrudan iyileştirir.”** **421 Çinli lisans öğrencisinde** GenAI kullanımının [[self-report-measures|öz bildirimli]] kritik düşünmeyle ilişkisi **geri bildirim okuryazarlığı üzerinden** yürüdü. Aracı değişken okuryazarlığın kendisidir, dolayısıyla YZ geri bildirimi ekleyen ama onu okuma kapasitesini kurmayan bir müdahale yanlış terime yönelir.
+- **“YZ geri bildirimi kritik düşünmeyi doğrudan iyileştirir.”** Hacim mekanizma değildir: YZ geri bildirimi ekleyen ama onu okuma kapasitesini kurmayan bir müdahale yanlış terime yönelir ve [[self-report-measures|öz bildirimli]] kazanımlar gösterilmiş kazanımlar değildir.
 
 - **“Okuryazarlık bir ön koşuldur, bir çıktı değil.”** **399 Çinli lisans öğrencisiyle yürütülen üç dalgalı rastgele kesişimli panel**, YZ geri bildirim okuryazarlığının **sonraki** etken katılımı öngördüğünü bulmuştur (**β = 0.222**), yani döngü iki yönde de işler. Okuryazarlık bir kez geçilecek bir eşik değil, dinamik bir süreçtir.
 

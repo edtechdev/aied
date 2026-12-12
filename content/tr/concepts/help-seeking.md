@@ -1,7 +1,7 @@
 ---
 title: Yardım Arama
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T23:32:46-05:00"
+updated: "2026-12-12T17:24:29-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -121,7 +121,7 @@ Kayıtlar talebi hem saat hem madde üzerine oturtur. 215 öğrencilik bir Stati
 
 [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg ve ark. (2026)]], günlük STEM çalışmasında LLM yardım aramasının tek bir eylem değil, dört aşamalı katmanlı ve bağlama bağlı bir süreç olduğunu gösterir: (1) *yardımın gerekli olup olmadığına karar verme* — öğrenciler öğrenme değerini korumak için görevleri önce bağımsız dener; (2) *kime sorulacağını seçme* — düşük bariyerli ilk adım olarak ChatGPT, sonra kavramsal müzakere için akranlar, sonra karmaşık veya yüksek riskli konular için öğretim elemanları; (3) *yardım türünü belirleme* — ipuçları ve açıklamalardan [[problem-solving|problem çözmeyi]] iskelemeye, rutin işi kolaylaştırmaya ve öğrenmeyi genişletmeye; (4) *alınan yardımı değerlendirme* — seçici güven kullanmak ve YZ çıktılarını kurs çalışmalarına veya insanlara karşı doğrulamak. Kritik olarak, öğrenciler **icra yardım aramasına** (çözüm elde etme) kıyasla **aletsel yardım aramasını** (anlayışı geliştirme) tercih ettiler; yazarların yeni SRL-for-LLM ölçüm maddelerine uyarlamayı önerdiği bir ayrım.
 
-Tamamen çevrimiçi [[english-education|composition]] yazım dersinde, aracın erişilebilirliği darboğaz değildir. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]], güçlük çeken öğrencilerin desteğinden yoksun olanlar değil, yardımın ne zaman gerekli olduğunu, hangi kaynağın göreve uyduğunu veya geri bildirim geldiğinde onu nasıl değerlendireceklerini tanımayanlar olduğunu gözlemledi — ve akıcı [[generative-ai|üretici YZ]] çıktısının otoriter destekle kolayca karıştığını. Yanıtı, yardım aramayı yalnızca erişilebilir değil *yapılandırılmış* hale getirmekti: görev taleplerini çözen, gerekçeyle kaynakları eşleyen, geri bildirim kaynaklarını karşılaştıran ve döngüyü yansımayla kapatan zorunlu temas noktaları.
+Tamamen çevrimiçi [[composition|kompozisyon]] yazım dersinde, aracın erişilebilirliği darboğaz değildir. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]], güçlük çeken öğrencilerin desteğinden yoksun olanlar değil, yardımın ne zaman gerekli olduğunu, hangi kaynağın göreve uyduğunu veya geri bildirim geldiğinde onu nasıl değerlendireceklerini tanımayanlar olduğunu gözlemledi — ve akıcı [[generative-ai|üretici YZ]] çıktısının otoriter destekle kolayca karıştığını. Yanıtı, yardım aramayı yalnızca erişilebilir değil *yapılandırılmış* hale getirmekti: görev taleplerini çözen, gerekçeyle kaynakları eşleyen, geri bildirim kaynaklarını karşılaştıran ve döngüyü yansımayla kapatan zorunlu temas noktaları.
 
 ### Davranış bağlamını görünür kılmak: TutorTrace
 
@@ -142,12 +142,6 @@ Tamamen çevrimiçi [[english-education|composition]] yazım dersinde, aracın e
 5. **İzlemeyi ve özerkliği destekleyin.** Yardım arama iskeleleri [[metacognition|üstbilişi]] ve [[self-regulated-learning|öz-düzenlemeli öğrenmeyi]] güçlendirmeli, [[cognitive-offloading|aşırı güvene]] karşı korumalıdır.
 6. **Sormayan öğrencilere ulaşın.** Proaktif erişim, öğrenme materyallerine dokunmadan yardım aramayı artırabilir: büyük kayıtlı lisans derslerinde yürütülen önceden kaydedilmiş bir deney, öğrencilere akademik bir sohbet robotu yoluyla mesaj göndermiş ve özel ders ile destekleyici öğretimin benimsemesini artırmıştır; aracılık analizi, not etkisinin %17,8’ini artan yardım aramaya atfetmiştir (p = ,041) ([[chatbot-outreach-course-performance-2026|Meyer ve ark., 2026]]).
 
-## Yaygın yanlış anlamalar
-
-- **“Yardıma ihtiyacı olan öğrenciler bunu istemez.”** Büyük kayıtlı lisans derslerinde yürütülen **önceden kayıtlı bir deney**, öğrencilere bir akademik sohbet robotu üzerinden mesaj göndermiş ve **özel ders ile destekleyici desteğe katılımın arttığını** bulmuştur. Dürtme davranışı hareket ettirmiştir; dolayısıyla engel isteklilik değil, [[prompt-engineering|istemle yönlendirme]]ydi.
-- **“Yardım arama talepleri öğrenmeyle ilgilidir.”** **İşletimsel destek talebi** bu varsayımı karmaşıklaştırır: **4.093 sorgu** genelinde en az **%20,4’ü bilgi değil, bekleyen bir teslimin durumunu sormuştur**. Yardım talebinin beşte biri idariydi.
-- **“Bir YZ öğretmeni kullanmak, kendi öğrenmesini izlemek anlamına gelir.”** Bir GenAI öğretmeni kullanan **98 dokuzuncu sınıf öğrencisi** üzerine yapılan bir çalışmada etkileşimler, **kendi öğrenmelerini izleme veya değerlendirme neredeyse hiç olmadan araçsal taleplerce yönetilmiştir**. Yanıt istemek, yapının kastettiği anlamda yardım arama değildir.
-
 ## Alışkanlık Sormayı İkame Ettiğinde
 
 Yardım arama genellikle bir karar olarak incelenir — sormanın maliyetine değip değmeyeceğine ilişkin bir yargı. Filipinler’deki 392 mühendislik öğrencisi ve eğitimci üzerine yapılan 2026 PLS-SEM çalışması, [[generative-ai|üretici YZ]] yerleştikten sonra kararın büyük ölçüde çoktan verildiğini düşündürmektedir: **alışkanlık, insan yardım aramasının ikamesini β = 0,711 ile öngörmüştür**, oysa [[technology-acceptance-model|davranışsal niyet]] bunu β = 0,039 ile öngörmüştür; sıfırdan istatistiki olarak ayırt edilemeyen bir yol. Örneklemdeki GenAI kullanıcılarının yarısı (%49,6) bir insandan daha az yardım istediğini bildirmiş ve takıldıklarında ilk kaynak olarak yalnızca %15,8’i insanı, %30,4’ü ise bir aracı göstermiştir.
@@ -157,3 +151,9 @@ Yardım aramasının nasıl iskelelenmesi gerektiği konusunda iki çıkarım or
 Bu anket alışkanlığı ölçer; görüşmeler bunun nasıl oluştuğunu söyleyebilir. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg ve ark. (2026)]], 15 Norveçli öğrenci boyunca bir döngü tanımlar: akademik sürtünme aracı çekici kılar, yinelenen yararlı yardım bir sonraki kullanımdan önceki muhakemeyi azaltır ve YZ destekli yinelenen pratik, tek başına çalışmanın nasıl hissettirdiğini değiştirir. Sınır çizme ve düşünen benliği koruma temaları, öğrencilerin döngüye kendilerinin direndiğini gösterir; bu da pratik kaldıracı niyete değil, zor iş sırasındaki erişilebilirliğe yerleştirir.
 
 Anonimlik, bir sohbet robotunun kişinin yerini alıp almayacağına karar verir. [[zhao-help-seeking-avoidance-gai-anonymity-2026|Zhao ve ark.]], Çinli üniversite öğrencileriyle iki kez anket yaptı ve kişilerarası yardım aramaktan kaçınmanın, akademik sorunları üretken YZ’ye taşıma eğilimini öngördüğünü buldu; bu ilişki yalnızca öğrenciler sorularının tanımlanabilir olmadığına inandığında güçlüydü: basit eğim, algılanan anonimliğin ortalamanın bir standart sapma üstünde 0,779’dan altında 0,089’a iniyordu. Anonimliğin kendisi eğilimle ilişkisizdi. İkame teknik değil ilişkiseldir, çünkü bir öğrenciyi araca iten şey yardıma ihtiyaç duyduğunun görülmesinin maliyetidir; bunu ders tasarımı düşürebilir, bir sohbet robotu düşüremez.
+
+## Yaygın yanlış anlamalar
+
+- **“Yardıma ihtiyacı olan öğrenciler bunu istemez.”** Büyük kayıtlı lisans derslerinde yürütülen **önceden kayıtlı bir deney**, öğrencilere bir akademik sohbet robotu üzerinden mesaj göndermiş ve **özel ders ile destekleyici desteğe katılımın arttığını** bulmuştur. Dürtme davranışı hareket ettirmiştir; dolayısıyla engel isteklilik değil, [[prompt-engineering|istemle yönlendirme]]ydi.
+- **“Yardım arama talepleri öğrenmeyle ilgilidir.”** **İşletimsel destek talebi** bu varsayımı karmaşıklaştırır: **4.093 sorgu** genelinde en az **%20,4’ü bilgi değil, bekleyen bir teslimin durumunu sormuştur**. Yardım talebinin beşte biri idariydi.
+- **“Bir YZ öğretmeni kullanmak, kendi öğrenmesini izlemek anlamına gelir.”** Bir GenAI öğretmeni kullanan **98 dokuzuncu sınıf öğrencisi** üzerine yapılan bir çalışmada etkileşimler, **kendi öğrenmelerini izleme veya değerlendirme neredeyse hiç olmadan araçsal taleplerce yönetilmiştir**. Yanıt istemek, yapının kastettiği anlamda yardım arama değildir.

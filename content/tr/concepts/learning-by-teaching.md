@@ -1,7 +1,7 @@
 ---
 title: Öğreterek Öğrenme
 created: "2026-10-14T21:41:00-04:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:14:58-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -9,7 +9,7 @@ assessment: [feedback]
 discipline: [cs education]
 confidence: high
 translation_of: concepts/learning-by-teaching
-source_updated: "2026-11-14T21:52:00-05:00"
+source_updated: "2026-12-08T14:58:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -81,6 +81,8 @@ Kanıtta yinelenen iki olanak daha vardır:
 ## YZ Eğitiminde Neden Önemli
 
 Öğreterek öğrenme, baskın LLM-mentor örüntüsüne karşı yapıcı, [[active-learning|etkin öğrenme]] karşı noktasıdır. Bir mentorun cevapları verdiği (ve [[cognitive-offloading|aşırı güven]] riski taşıdığı) yerde, bir LbT düzeni öğrenciyi öğretmen yapar ve açıklamayı, boşluk tespitini ve bilgi inşasını zorunlu kılar. Bu durum LbT’yi, [[generative-ai|üretken YZ]]’yi bir desteğe dayalı çıraktan derin öğrenmenin aracına dönüştürmenin temel bir stratejisi olarak konumlandırır ve [[desirable-difficulties|i̇stenen zorluklar]], [[active-learning|etkin öğrenme]] ile [[constructivist|yapılandırmacılık]] [[pedagogy|pedagojiler]]’e bağlanır.
+
+**Öğretilen taraf ekranda olmak zorunda değildir.** Küçük bir kullanıcı çalışması, zihinsel ve gelişimsel engelli (IDD) nörofarklı genç yetişkinlerin LLM destekli bir robot köpeğe yeteneklerini test ederek, komutları adımlara bölerek ve çevresel ipuçlarını işaret ederek öğrettiğini bulmuştur; nörotipik katılımcılar ise çoğunlukla hedef komutlar vermiştir ([[jin-neurodivergent-teachers-llm-robot-2026|Jin ve ark., 2026]]). Ortam bir sınıf değil kurgusal bir evdi; dolayısıyla sonuç, gömülü öğretilebilir ajanlar için bir tasarım hipotezidir, öğrenme kazanımı kanıtı değil.
 
 ## Öğreterek Öğrenmeyi Uygulamaya Geçirmek
 

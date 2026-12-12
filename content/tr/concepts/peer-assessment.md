@@ -1,7 +1,7 @@
 ---
 title: Akran Değerlendirmesi
 created: "2026-10-14T08:02:11-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:22:30-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, group-work-ai]
 pedagogy: [collaborative-learning, metacognition, self-regulated-learning]
@@ -10,7 +10,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -82,7 +82,7 @@ Bağlayıcı kısıt kalite değil, benimsemeydi. Öğrenci katkısına dayalı 
 
 ## Akran geri bildirimi ve grup değerlendirmesinde iskeleleme olarak GenAI
 
-Tasarımın ne kadar önemli olduğunun en titiz testi, çok merkezli bir küme-randomize deneydir. [[genai-feedback-design-multisite-experiment|Ateş (2026)]], 4 üniversitede 48 bölümü — [[biology-education|biyoloji]], [[chemistry-education|kimya]] ve [[physics-education|fizik]] alanlarındaki 1,176 birinci sınıf lisans öğrencisini — bilimsel argümantasyon için dört koşula randomize etti: yalnızca akran geri bildirimi, doğrudan GenAI geri bildirimi, yansıtıcı GenAI geri bildirimi (önce öz-değerlendirme, sonra YZ eleştirisi) ve öz-değerlendirme → akran geri bildirimi → GenAI eleştirisi melezi. Doğrudan GenAI, anlık argüman kalitesinde akran geri bildirimini geçti ancak daha zayıf [[transfer-of-learning|transfer]] gösterdi; yansıtıcı ve melez tasarımlar daha güçlü geri bildirim benimsemesi ve öz-düzenlemeli öğrenme üretti; melez, kavramsal öğrenmede en net avantajı gösterdi; her ikisi de gecikmiş, YZ'siz transferde doğrudan GenAI'dan daha iyi performans gösterdi. GenAI'ın değeri, yazarların sonucuna göre, erişimden çok, ortamın revizyon sırasında öğrenci etkinliğini ve mülkiyetini koruyup korumamasına bağlıdır.
+Tasarımın ne kadar önemli olduğunun en titiz testi, çok merkezli bir küme-randomize deneydir. [[genai-feedback-design-multisite-experiment|Ateş (2026)]], 4 üniversitede 48 bölümü — [[biology-education|biyoloji]], [[chemistry-education|kimya]] ve [[physics-education|fizik]] alanlarındaki 1,176 birinci sınıf [[undergraduate-education|lisans öğrencisini]] — bilimsel argümantasyon için dört koşula randomize etti: yalnızca akran geri bildirimi, doğrudan GenAI geri bildirimi, yansıtıcı GenAI geri bildirimi (önce öz-değerlendirme, sonra YZ eleştirisi) ve öz-değerlendirme → akran geri bildirimi → GenAI eleştirisi melezi. Doğrudan GenAI, anlık argüman kalitesinde akran geri bildirimini geçti ancak daha zayıf [[transfer-of-learning|transfer]] gösterdi; yansıtıcı ve melez tasarımlar daha güçlü geri bildirim benimsemesi ve öz-düzenlemeli öğrenme üretti; melez, kavramsal öğrenmede en net avantajı gösterdi; her ikisi de gecikmiş, YZ'siz transferde doğrudan GenAI'dan daha iyi performans gösterdi. GenAI'ın değeri, yazarların sonucuna göre, erişimden çok, ortamın revizyon sırasında öğrenci etkinliğini ve mülkiyetini koruyup korumamasına bağlıdır.
 
 YZ geri bildirimini akran tartışmasından sonra değil, önce sıralamak da sonuçları yükseltti: yalnızca akran geri bildirimine karşı, YZ artı akran bütünleşik geri bildirimi verilen 122 Çinli EFL öğrencisi, daha yüksek duygusal, davranışsal ve bilişsel katılım bildirdi (partial η² = 0.29, 0.28, 0.32) ve IELTS yazma boyutlarının dördünün hepsinde daha iyi performans gösterdi; en büyük fark görev başarısı boyutundaydı (d = 1.41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

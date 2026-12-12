@@ -1,7 +1,7 @@
 ---
 title: Halüsinasyon Riski
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-28T22:40:00-05:00"
+updated: "2026-12-12T17:20:36-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -11,7 +11,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/hallucination-risk
-source_updated: "2026-11-28T22:25:00-05:00"
+source_updated: "2026-12-02T15:00:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -44,6 +44,8 @@ connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-criti
 Eğitim YZ’sinde halüsinasyon, bu bilgi tabanının makalelerinde belgelenen çeşitli biçimler alır: [[assessment|student assessment]] öğrenci değerlendirmesinde uydurma kanıt, öğrenen bilgisinin aşırı güvenli yanlış teşhisi ve öğrencilerin gerçek olarak kabul ettiği makul görünen ama yanlış açıklamalar. Risk eğitimde büyütülür, çünkü YZ ile öğrenen arasındaki bilgi asimetrisi öğrenenin YZ çıktılarını doğrulamak için zayıf konumlandığı anlamına gelir. Ek bir ortam, bir ders kitabının yerine geçen YZ tarafından üretilen kurs okumalarıdır: ticari metnini bu şekilde değiştiren bir yüksek lisans kursunda, kayda geçen 4.487 sayfadan yalnızca yaklaşık %0,80’i APA tarzı metin içi atıf taşıyordu ve DOI dizeleri neredeyse hiç yoktu, bu yüzden iddiaların çoğu yapıtın içinden denetlenemiyordu ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]). Bu izlenebilirlik boşluğu yanlış bir cevaptan farklıdır, çünkü metin otoriter okunurken onaylamanın sınırlı içsel yollarını sunar.
 
 125 çalışmalık bir inceleme, yaygınlık ve tespit boşluğuna bir aralık koyar: %10–40 halüsinasyon oranları, tıp öğrencilerinin YZ hatalarını yalnızca zamanın %44–55’inde tespit etmesiyle ([[genai-higher-education-systematic-review-2026|Rathnayake (2026)]]).
+
+**Bazı uydurmalar yüksek sesle başarısız olur ve bu ayrım önemlidir.** Çıktı çalıştırılabilir olduğunda, bir hata sınıfı okuyucu tarafından değil araç zinciri tarafından yakalanır: 96 saatlik bir yazılım geliştirme kursunda asistanlar sözdizimsel olarak doğru kodda eksik kütüphanelere, uydurulmuş metotlara ve kullanımdan kaldırılmış uç noktalara atıfta bulunmuş ve hatalar derleme ya da çalıştırma zamanında ortaya çıkmıştır. Ekipler bunları sürekli entegrasyon, resmî belgelere karşı denetimler ve önerilen her uç noktanın bağımsız testiyle sınırladı. Bu denetimlerden kaçan şey daha inceydi — ikna edici görünen çıktının içindeki mantık hataları ve yanlış ele alınan uç durumlar — ki bu, [[human-in-the-loop-ai|insan incelemesinin]] hâlâ yakalamak zorunda olduğu başarısızlık kipidir ([[fontela-schenone-ai-tools-software-development-management-2026|Fontela ve Schenone, 2026]]).
 
 Risk ayrıca dile bağlıdır: [[genai-l2-written-feedback-scoping-review-2026|Crosthwaite ve Sun (2026)]], hata tespitinin İngilizce için güçlü ancak Yunanca ve Çince için daha zayıf olduğunu, L2 yazma geri bildiriminde halüsinasyonlar ve yazar niyetinin yanlış okunmalarının görüldüğünü bulmuştur.
 
@@ -81,3 +83,5 @@ Tespit etmek bir şeydir; bakma eğilimi başka bir şeydir. [[lau-critical-thin
 - **“Hatalar ortaya çıktığında apaçıktır.”** El yazısı matematik teşhis eden bir YZ, **kendinden eminlik iddia ederken orada olmayan kanıt alıntıları uydurabilmiştir**. Başarısızlık makul ama yanlış bir cevap değil, kesinlikle sunulmuş uydurma bir dayanaktı; yakalanması en zor tür budur, çünkü tam olarak dikkatli bir okuyucunun isteyeceği kanıt gibi okunur.
 - **“Atıfsız çıktı bir biçimlendirme problemidir.”** Ticari ders kitabını YZ tarafından üretilmiş okumalarla değiştiren bir lisansüstü derste, **kaydedilen 4.487 sayfanın yalnızca yaklaşık %0,80’i APA tarzı metin içi atıf taşıyordu**. Bu, ara sıra bir atlama değil, külliyat düzeyinde bir köken yokluğudur ve doğrulamanın hiçbir başlangıç noktası olmadığı anlamına gelir.
 - **“Halüsinasyon, yeni modellerin çözdüğü bir model üretim problemidir.”** Oran aralığı 125 çalışma boyunca %10-40’ı kapsar; bu, model kadar görevin ve konuşlandırmanın da bir özelliğidir. Oran düşüşü gerçek bir ilerlemedir ve bir okuyucunun denetleyebilmesi gerektiği gerçeğini değiştirmez.
+
+Hata oranları tek bir sayı değildir. [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva ve arkadaşlarının]] yükseköğretimde üretken YZ üzerine 53 ampirik çalışmayı kapsayan sistematik derlemesi, alana özgü uydurma oranlarını yüzde 12 ile 28 arasında, üretilen ders içeriğinin yalnızca yüzde 16’sının derlemenin kalite ölçütlerini karşıladığını ve kapalı kümeli görevlerdeki neredeyse kusursuz doğruluğun maddeler eğitim dağılımının dışına çıktığında çöktüğünü bildirir. Örüntü, bir doğrulama kuralı koyan herkes için önemlidir: daha önce sorduğunuz sorularda güvenilir olan bir model, bu nedenle henüz sormadıklarınızda güvenilir değildir.

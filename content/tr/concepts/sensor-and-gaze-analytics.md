@@ -1,7 +1,7 @@
 ---
 title: Sensör ve Bakış Analitiği
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:13:08-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [student-engagement, self-regulated-learning, embodied-learning]
@@ -12,7 +12,7 @@ ethics: [privacy, bias-mitigation, neurodiversity, equity-in-ai-education]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/sensor-and-gaze-analytics
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T11:30:18-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ Yukarıdaki her kullanım bir zincire dayanır: fizyolojik ya da davranışsal b
 Etiket çoğu zaman en zayıf halkadır. E3Sense öğrenenlerin kendi bölüm değerlendirmelerini öngördü ve bu değerlendirmelerin %63’ü iki katılımlı düzeyde toplandı. Bir model, durumu değil dağılımı öğrenerek iyi puan alabilir. Araştırmacılar öğrenenlerin kendi katılım tanımlarını eklediğinde doğruluk %64,6’dan %71,5’e çıktı; bu da etiketlerin ve sinyallerin kısmen farklı şeyleri ölçtüğünü düşündürür ([[e3sense-multimodal-learner-engagement-sensing-2026|Anupkrishnan vd., 2026]]).
 
 [[assessment-validity|Doğrulama]] modeli şişirebilir. EEG tabanlı aşinalık tahmini için on beş modelin kıyaslaması, katmanlı çapraz doğrulama altında 0,9853 F1’e ulaştı. Zamansal yapıya saygı duyan denemeden bağımsız Group K-Fold, zirveyi %25 şans düzeyine karşı 0,6038 F1’e düşürdü ([[eeg-familiarity-automated-assessment-2026|Nanayakkara ve Halloluwa, 2026]]). İlk sayı sızıntıyı betimler; ikincisi öğrenmeyi.
+
+**Şişme sistematiktir, tek bir laboratuvarın hatası değildir.** 14 veri kümesinin tek bir kişiden bağımsız protokol altında yeniden çalıştırılması, alanın bildirdiği doğruluğu şans düzeyine doğru kesti. Çin EEG veri kümesinde, özgün kullanıcıya bağımlı değerlendirmedeki %87,6 AUC, test öğrenenleri görülmemiş olduğunda %59,1’e düştü ve hiçbir sinyal türü — EEG, yüz videosu, göz izleme ya da fizyolojik sinyaller — şansı fazla aşmadı ([[bodonhelyi-automatic-mind-wandering-detection-benchmark-2027|Bodonhelyi ve ark., 2027]]). Daha basit sınıflandırıcılar derin ve federe modellerle eşleşti ya da onları geçti; zayıf bir sinyal böyle görünür. Zihnin gezinmesi test vakasıdır, argüman ise protokoldür; çünkü bir sensörün zihinsel bir durumu okuduğuna dair her iddia, modelin hiç görmediği bir öğrenene genellemeye dair bir iddiadır.
 
 Sinirsel bir bağıntı bir puan değildir. EEG’den yeniden oluşturulan görüntüler, 55 katılımcı-video gözleminde test performansıyla R² = 0,79 düzeyinde ilişkiliydi. Doğru yanıtlanan maddeler yanlış olanlara göre daha yüksek anlamsal benzerlik de gösterdi. Ancak bir katılımcı yüksek kaliteli yeniden oluşturmalar üretti ve yanlış yanıtladı; dolayısıyla yeniden oluşturma kalitesi doğruluk olarak okunamaz ([[seeing-cognitive-representations-eeg-reconstruction|Su vd., 2026]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Psikoloji Eğitimi
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T18:00:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -14,7 +14,7 @@ connected_concepts: [social-sciences-education, humanities-education, ai-literac
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 connected_resources: [integrating-generative-ai-in-psychology-courses]
 translation_of: concepts/psychology-education
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ Psikoloji bu literatürde alışılmadık bir konumdadır. Disiplinin yöntemler
 
 ## Psikolojinin literatüre hakim olmasının nedeni
 
-Hacmi üç koşul açıklar. Psikoloji bölümleri katılımcı havuzları işletir, bu yüzden bir anketi dolduracak birkaç yüz lisans öğrencisini davet etmek neredeyse hiç maliyeti yoktur. Öğretim ve öğrenme bilimi disiplinde köklüdür, bu da öğretim üyelerine tıp ve hukukun ağırlıklı olarak akreditasyona yönelttiği ders düzeyindeki çalışmaları yayımlamaları için bir yol verir. Ve alanın incelediği kurgular — motivasyon, öz-yeterlik, geri bildirim, [[critical-thinking|eleştirel düşünme]] — YZ literatürünün ölçmek istediği kurgularla aynıdır, bu da psikolojiyi araçları geliştirmek ve doğrulamak için doğal bir yer yapar.
+Hacmi üç koşul açıklar. Psikoloji bölümleri katılımcı havuzları işletir, bu yüzden bir anketi dolduracak birkaç yüz [[undergraduate-education|lisans]] öğrencisini davet etmek neredeyse hiç maliyeti yoktur. Öğretim ve öğrenme bilimi disiplinde köklüdür, bu da öğretim üyelerine tıp ve hukukun ağırlıklı olarak akreditasyona yönelttiği ders düzeyindeki çalışmaları yayımlamaları için bir yol verir. Ve alanın incelediği kurgular — motivasyon, öz-yeterlik, geri bildirim, [[critical-thinking|eleştirel düşünme]] — YZ literatürünün ölçmek istediği kurgularla aynıdır, bu da psikolojiyi araçları geliştirmek ve doğrulamak için doğal bir yer yapar.
 
 Sonuç, disiplinin konu değil ortam olduğu bir literatürdür. Beş üniversiteden 991 lisans öğrencisinin, 300'ü psikoloji ana alanı olan, anketi size genel olarak öğrencilerin YZ'ı nasıl kullandığını söyler; psikoloji derecesinin aracın yasak olduğu bir istatistik dersini zorunlu kılıp kılmayacağını söylemez. Her iki soru da sorulmaya değerdir ve ikinci soru bu ayrımın var olduğu şeydir.
 
@@ -69,6 +69,8 @@ Klinik psikoloji, YZ'ın bir çalışma yardımcısı değil de profesyonel bir 
 [[akkurt-counselor-trainees-chatgpt-simulated-client-2025|Akkurt, Maurya ve Brown]], danışmanlık adayları için simüle bir müşteri olarak GPT-4o kullanmıştır. Dokuz transkript ve dört kişilik bir odak grubu ince bir kanıttır, ancak örüntü özeldir: [[simulation|simülatör]] performans kaygısını düşürmüş ve güven inşa etmiş, buna karşılık müşteri çok kolayca onaylamış, duygusal incelik taşımamış ve kültürel açıdan nötr kalmıştır — danışmanlık eğitiminin çalışma egzersisi yapmak için var olduğu direnci ve kimlik dinamiklerini tam olarak ortadan kaldırarak.
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]], 286 psikoloji öğrencisini ve psikoterapi adayını altı alanda modellemiş ve her birinde üç ila dört gizli sınıf bulmuştur. Ortalama bir aday yoktur: şüphecilik, öğrenme kaygısı, iş kaygısı ve risk endişesi ayrı profiller oluşturur ve profiller, aracın bir geri bildirim yardımcısı mı yoksa bir tedavi önericisi mi olduğuna göre farklılaşır.
+
+İkinci bir simüle edilmiş danışan çalışması kaygıdan değerlendirmeye geçer. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez ve González-Martín (2026)]], 21 son sınıf öğrencisine bir LLM hastasıyla görüşme yaptırıp Columbia tarama ölçeğini puanlatmıştır: güven yükselmiş, ancak %38,1 hastayı yüksek risk kategorisinin altına yerleştirmiş ve görüşme dökümü kodlaması hataları hiç sorulmayan sorular ile sonradan geri çekilen açıklamalar arasında bölmüştür.
 
 ## Psikoloji öğrencilerinin bildikleri, inandıkları ve yaptıkları
 

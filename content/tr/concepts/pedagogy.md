@@ -8,8 +8,8 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
-updated: "2026-11-29T14:02:24-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
+updated: "2026-12-12T17:27:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Tekil öğretim stratejileri ve pedagojiler, ailelere gruplandırılmış zengin
 
 **Yaklaşımlar dizi değildir ve fark sonuçları belirler.** Yukarıdakilerin hepsi hangi *türden* öğretimin gerçekleştiğini tanımlar. [[pedagogical-patterns|Pedagojik kalıplar]], bir dersin içindeki hamlelerin *sırasını* tanımlar — öğrencilerin önce ne yaptığını, YZ’nin nereden girdiğini ve insan yargısının nerede kaldığını — ve bilgi tabanı bu sınanmış dizileri ayrıca belgeler, çünkü aynı araç sıradaki konumuna bağlı olarak yardım eder ya da zarar verir. Yapay zeka yardım sunmadan önce bir problemi denemeye çalışmak ve yanıtlardan çok ipuçları almak, kanıt tabanındaki en tutarlı biçimde desteklenen düzenlemedir; asistanı öne koymak, sonraki desteksiz performansı düşürmenin en iyi belgelenmiş yollarından biridir. O sırayı belirlemeden benimsenen bir pedagoji, belirleyici değişkeni belirsiz bırakır.
 
+[[medical-education|Sağlık meslekleri eğitiminde]], [[fowlin-operationalizing-learning-principles-ai|Fowlin ve ark. (2025)]] YZ’yi, öğrenenlerin önerilerini eleştirdiği bir ortak olarak devreye sokmadan önce temel bir becerinin bağımsız olarak inşa edilmesini önerir. Bir [[case-based-learning|vaka tartışması]]nda öğrenciler önce kendi yorumlarını açıklayabilir, ardından bunu bir YZ alternatifiyle karşılaştırıp hangi ayrıntıların akıl yürütmelerini değiştirmesi gerektiğini savunabilir. Yazarlar bir tasarım çerçevesi sunar. Bu dizinin [[deskilling|beceri kaybını]] önleyip önlemediğini test etmemişlerdir.
+
 ## Eğitimde yapay zekada pedagoji nasıl görünür
 
 [[research-methods-aied|Araştırma]], pedagojiyi yapay zeka ve öğretimin kesişiminde birkaç biçimde inceler:
@@ -70,7 +72,7 @@ Tekil öğretim stratejileri ve pedagojiler, ailelere gruplandırılmış zengin
 - **Pedagojik bilgi teknik bilginin önündedir.** 46 öğretmen ve 2.832 öğrenci üzerinden, öğretmenin pedagojik YZ bilgisi, öğrencilerin YZ’yi sosyal iyilik için algılamalarını ve YZ öğrenme niyetlerini öngörürken, teknik bilgi tek başına yetersizdi — ve ikisi de öğrencilerin YZ bilgisini öngörmedi ([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen ve ark. (2026)]]).
 - **İdari işi boşaltmak, YZ’nin en net katkıda bulunduğu yerdir.** 28 çalışmanın bir PRISMA derlemesi, YZ’nin en sık öğretim planlamasını ve [[assessment|değerlendirme tasarımını]] güçlendirdiğini, en sık bildirilen faydasının notlandırma, geri bildirim ve ilerleme izlemenin otomasyonu olduğunu bulmuştur (18 çalışma, \%64,2) — oysa pedagojik hizalama en çok anılan zorluktur (14) ([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar ve Ilgaz (2026)]]).
 **Otomasyon ve öğrenme doğrudan ödünleşir.** [[agentic-ai-pedagogical-best-practice-2026|Woollaston ve ark. (2026)]], altı pedagojik ilkeyi — [[prior-knowledge|ön bilgiyi etkinleştirme]], [[collaborative-learning|i̇şbirlikçi öğrenme]], [[problem-based-learning|problem temelli öğrenme]], [[formative-assessment|biçimlendirici değerlendirme]], [[scaffolding|i̇skeleleme]], [[metacognition|metabiliş]] — proaktif ajani girişimin her birine ne yaptığı üzerinden yürütür ve bir ajan ne kadar çok otomasyon yaparsa, sürtünme, dinamik azalma ve [[human-in-the-loop-ai|insan denetimi]] tasarlanmadıkça öğrenenin bilişsel işinin o kadar azaldığını savunur.
-- 108 okulluk bir küme RKT bu iddiayı sınırlar: Aila, ders kapsamının %7'sinde haftada 0,81 saat planlama süresini azaltmış, kullanım on hafta boyunca düşmüş ve hiçbir öğrenci sonucu ölçülmemiştir ([[roy-aila-lesson-planning-teacher-choices-2026|Roy ve ark. (2026)]]).
+- 108 okulluk bir küme [[rct|RKT]] bu iddiayı sınırlar: Aila, ders kapsamının %7'sinde haftada 0,81 saat planlama süresini azaltmış, kullanım on hafta boyunca düşmüş ve hiçbir öğrenci sonucu ölçülmemiştir ([[roy-aila-lesson-planning-teacher-choices-2026|Roy ve ark. (2026)]]).
 - **Yansıtma, YZ’nin hem mümkün kıldığı hem tehdit ettiği bir pedagojidir.** Yapılandırılmış istek metinleri, günlükler ve [[eportfolio|portföy]] yorumları, deneyimin öğrenmeye dönüşmesinin mekanizmasıdır ve kanıtı [[reflection|yansıtma]] sayfası taşır. Önceden kaydedilmiş bir deneyde istek metinleri geri bildirime ayrılan süreyi ikiye katlamış ve alıştırma hacmini \%40 kısaltmış, ancak problem başına kazanımı artırmamıştır. Bir YZ yansıtma ortağının kodlanmış denetimi, ortağın her davranışsal yönergeyi görünür bir iz bırakmadan çiğnediğini bulmuştur. İstek metnini tamamlanmış bir deneme çevresinde tasarlayın ve cilalı giriş yerine izi talep edin.
 - **YZ okuryazarlığına yönelik öğretim stratejileri.** Öğrencilere *YZ’yi iyi kullanmayı* öğretmek kendisi bir pedagojik görevdir — [[ai-literacy|YZ okuryazarlığı]] ve [[reducing-ai-misuse|YZ kötüye kullanımını azaltma]] araştırması, bu çatıya ait olan stratejiler geliştirir (önce düşün/YZ sonra/yansıt, YZ beyanı, kalibrasyon eğitimi).
 - **Bir öğretim tekniği olarak metafor ve benzetme.** [[metaphors-and-analogies|metaforlar]], benzetmelerin YZ’yi nasıl açıkladığı, nerede kırıldığı ve öğrencilerin bunları [[critical-thinking|eleştirel düşünme]]nin bir biçimi olarak nasıl denetleyebileceği üzerine kanıtı toplar.

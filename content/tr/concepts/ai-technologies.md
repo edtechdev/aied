@@ -1,13 +1,13 @@
 ---
 title: "Teknolojiler"
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-12T17:13:29-05:00"
 created: "2026-10-14T06:55:12-04:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -47,9 +47,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Büyük dil modelleri (LLM’ler).** Çoğu modern [[ai-education|AIED]] uygulamasının hesaplama omurgası — [[llm|LLM’ler]], özel ders, değerlendirme ve içerik üretimi için insana benzer metin üretir ve bilgi tabanında en çok atıf yapılan teknolojidir. [[llm-training-and-fine-tuning|Eğitim ve ince ayar]], genel LLM’leri eğitim kullanımı için uyarlar.
 - **Üretken YZ.** Metin, kod, görüntü ve diğer içerikleri üreten sistemlerin daha geniş kategorisi — [[generative-ai|üretken YZ]] (başlıca LLM’ler tarafından yönlendirilen), günümüz [[ai-education|AIED]] araştırma dalgasının arkasındaki teknolojidir. Ayrıca bkz. [[multimodal|çok kipli modeller]] (metin, görüntü, ses) ve [[simulation|simülasyon]].
 - **Robotlar ve [[embodied-learning|gömülü]] sistemler.** [[educational-robotics|Eğitimde robotlar]], gömülü ve genellikle [[community-of-inquiry|sosyal bir varlık]] ekler — [[computational-thinking|hesaplamalı düşünme]] için programlanabilir kitler ve özel ders, [[storytelling-in-education|hikâye anlatımı]] ve rol yapma için insansı/sosyal robotlar. Robotik, [[agentic-ai|ajan YZ]] ve [[human-in-the-loop-ai|insan-razı-döngüde]] tasarımla kesişen ayrı bir teknik çizgidir.
+- **Simüle edilmiş ortamlar ve uzaktan laboratuvarlar.** [[simulation|Simülasyonlar]] ve [[virtual-and-augmented-reality|sürükleyici ortamlar]], aksi halde pahalı, güvensiz ya da erişilemez olan alıştırma olanağı sağlar; [[virtual-labs|sanal ve uzaktan laboratuvarlar]] bunun laboratuvar durumudur ve yazılımın hem aygıtı hem de aygıtın öğretmesi gereken akıl yürütmeyi yeniden üretmesi gerekir.
 - **Bilgi temelli sistemler.** [[knowledge-graph|Bilgi grafikleri]] ve [[educational-nlp|eğitsel NLP]], alan bilgisini temsil eder ve işler; giderek daha fazla temellendirilmiş, açıklanabilir özel ders için LLM’lerle birleştirilmektedir.
 
-İşleve dayalı bir taksonomi, model mimarilerinin bir listesine kıyasla öğretmen mesleki gelişimine daha uzağa gider. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf ve Massey (2025)]], dokuz lise öğretmeni için YZ uygulamasının altı ailesi etrafında bir günlük atölye düzenlemiştir — sınıflandırma, tanıma, bellek, karar verme, optimizasyon ve tahmin — her biri, öğretmenlerin zaten kullandığı, istenmeyen posta filtrelemesinden kredi puanlamaya kadar bir uygulamayla eşleştirilmiştir. Öğretmenler YZ'nin bir tehdit olup olmadığı konusunda bölünmüş gelmiş; %40'ı öyle demiş, %40'ı kararsız kalmış ve her katılımcı yeni bir şey öğrendiğini bildirmiştir. Düzenleyici birim, sistemin ne yaptığıdır; bu, bir öğretmenin aracın nasıl eğitildiğini bilmeden bile sınıf aracında tanıyabileceği bir birimdir.
+İşleve dayalı bir taksonomi, model mimarilerinin bir listesine kıyasla öğretmen [[educational-development|mesleki gelişimine]] daha uzağa gider. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf ve Massey (2025)]], dokuz lise öğretmeni için YZ uygulamasının altı ailesi etrafında bir günlük atölye düzenlemiştir — sınıflandırma, tanıma, bellek, karar verme, optimizasyon ve tahmin — her biri, öğretmenlerin zaten kullandığı, istenmeyen posta filtrelemesinden kredi puanlamaya kadar bir uygulamayla eşleştirilmiştir. Öğretmenler YZ'nin bir tehdit olup olmadığı konusunda bölünmüş gelmiş; %40'ı öyle demiş, %40'ı kararsız kalmış ve her katılımcı yeni bir şey öğrendiğini bildirmiştir. Düzenleyici birim, sistemin ne yaptığıdır; bu, bir öğretmenin aracın nasıl eğitildiğini bilmeden bile sınıf aracında tanıyabileceği bir birimdir.
 
 ## Teknikler ve yöntemler
 

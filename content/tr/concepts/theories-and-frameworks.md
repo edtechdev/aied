@@ -8,8 +8,8 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-28T16:25:00-05:00"
-updated: "2026-11-29T02:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
+updated: "2026-12-12T18:16:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Bunlar mekanizmaları açıklar: işi yapan parçaları adlandırır ve bu parç
 - **[[tpack|TPACK]]** — teknolojiyi, pedagojiyi ve içeriği harmanlayan öğretmen bilgisi; öğretmen yönelimli YZ çalışmaları için varsayılan çerçeve.
 - **[[technology-acceptance-model|Benimseme modelleri]]** — niyetin algılanan fayda ve kullanım kolaylığının bir işlevi olarak ele alınması. Alanın davranış yerine niyete dayanmasının kalıcı bir eleştiri olduğu kadar yaygın biçimde kullanılır. [[theory-of-planned-behavior|Planlanmış davranış teorisi]] o ailenin diğer yarısıdır: benimseme modellerinin bıraktığı toplumsal beklentiyi korur ve yalnızca algılanan faydanın açıklayamadığı niyet–davranış boşluklarını açıklar.
 - **[[bloom-taxonomy|Bloom Taksonomisi]]** — görevlerin bilişsel talebi için ortak sözlük; hem maddeleri kodlamak hem de dizmek için kullanılır ve eğitimde YZ'de bir tasarım meselesinden çok bir ölçüm meselesi haline gelmiştir.
-- **Beklenti doğrulama modeli (BDM)** — tatminin, önceki beklentilerin doğrulanması olarak ele alınması; sonuç ilk benimsemeden çok sürekliliktir. 24 lisans öğrencisiyle yapılan bir dönemlik sosyoloji yöntemleri pilotunda %87'si Copilot'u iyi ya da mükemmel olarak derecelendirdi ve %91'i onu önerirdi, ancak yalnızca %57'si kullanmaya devam etmeyi düşünüyordu ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Fark, modelin kendi noktasıdır: memnun bir kullanıcı yine de geri dönmeyi reddedebilir; dolayısıyla tatmin ile süreklilik ayrı ayrı ölçülmelidir.
+- **Beklenti doğrulama modeli (BDM)** — tatminin, önceki beklentilerin doğrulanması olarak ele alınması; sonuç ilk benimsemeden çok sürekliliktir. 24 [[undergraduate-education|lisans]] öğrencisiyle yapılan bir dönemlik sosyoloji yöntemleri pilotunda %87'si Copilot'u iyi ya da mükemmel olarak derecelendirdi ve %91'i onu önerirdi, ancak yalnızca %57'si kullanmaya devam etmeyi düşünüyordu ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Fark, modelin kendi noktasıdır: memnun bir kullanıcı yine de geri dönmeyi reddedebilir; dolayısıyla tatmin ile süreklilik ayrı ayrı ölçülmelidir.
 - **[[icap-framework|ICAP]]** — katılımı pasif, etkin, yapıcı, etkileşimli olarak sıralar; bir [[student-ai-interaction|YZ etkileşiminin]] gerçekten ne tür bir kip sağladığını sormak için yararlıdır.
 - **[[samr-model|SAMR]]** — ikameden yeniden tanımlamaya. Olgunluk öyküsü olarak popüler, ölçüm aracı olarak zayıf.
 - **[[universal-design-for-learning|Evrensel öğrenme tasarımı]]**, **[[inclusive-learning|kapsayıcı öğrenme]]** ve **[[accessibility|erişilebilirlik]]** — kimin hizmet aldığını belirleyen tasarım çerçeveleri; engellilik ve [[equity-in-ai-education|eşitlik]] çalışmalarında en sık başvurulanlar.
@@ -125,6 +125,8 @@ Kelimeler literatürde gevşek kullanılır ve aradaki fark bir sayfa değil, bi
 Çerçeveler kanıt değildir. Genellikle büyük dil modeli öncesi bağlamlardan ödünç alınır ve uygulayan tarafından yerelleştirilir, markalaşma işlevi görebilirler ve aşama modelleri, öğrenmeden ziyade seviyeler arasındaki hareketi bildiren onay kutusu benimsemesini davet eder. Bir çerçeveye dayanan iddialar, [[limitations-in-aied-research|alanın çapraz kesen sınırlılıkları]], sonucu ölçen her neyse onun [[assessment-validity|geçerliliği]] ve [[self-report-measures|öz-bildirimin]] bilinen sınırlarıyla birlikte okunmalıdır.
 
 Mekanizma-kuram uyumu yine de belirleyici olabilir: 55 YZ destekli [[game-based-learning|oyun tabanlı öğrenme]] çalışmasının tematik sentezinde etkililiğin, algoritmik sofistikelikten ziyade YZ mekanizmasının hizmet etmesi beklenen pedagojiyi hayata geçirip geçirmediğine bağlı olduğu görülmüştür ([[ai-game-based-learning-systematic-review-2026|Kaşarcı ve Yurt (2026)]]).
+
+Eleştirel bir bütünleştirici derleme, eğitim çerçevelerinin YZ’yi nasıl içine aldığını beş kipe ayırır: uygulama, bağlamsal belirtim, yapı genişletme, ilişkisel yeniden yapılandırma ve YZ’ye özgü sentez [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas ve Kotsis]]. İddia büyüdükçe destek incelir. İlk ikisi gösterimlere ve yeniden tanımlamalara, genişletme ölçek geliştirmeye ve uzman görüş birliğine, son ikisi ise yalnızca argümana dayanır.
 
 ## Yaygın yanlış anlamalar
 

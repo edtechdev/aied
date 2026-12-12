@@ -1,13 +1,13 @@
 ---
 title: Bağlamsal Öğrenme
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:16:56-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [constructivist, experiential-learning, learning-theories, situated-learning, sociocultural-learning]
 confidence: high
 translation_of: concepts/situated-learning
-source_updated: "2026-11-28T03:30:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -53,10 +53,11 @@ Araştırma, bağlamsal öğrenmeyi yalnızca soyut bir kuram olarak değil, eğ
 
 - **Fırsatlar ve engeller.** Üç on yıla yayılan 60 makaleden oluşan bir PRISMA [[meta-analysis-systematic-review|sistematik derlemesi]], YZ’nin bağlamsal öğrenmeyi güçlendirebileceğini buluyor — öğrencilerin değişen ihtiyaçlarına göre uyarlanmış sistemler, özgün senaryolara yerleştirilmiş YZ mentorluğu, idari görevlerin otomasyonu ve veri kaynaklı öğretmen desteği yoluyla — oysa başlıca engeller geleneksel okulun tek yönlü pasif öğrenmesi, önceden tanımlanmış sonuçlara aşırı vurgu ve öğretmenlerin sınırlı bağlamsal bilgisidir. İnsan rehberliği etik temellendirme için gerekli olmaya devam eder. ([[vargas-situated-learning-ai-review-2024|Vargas, 2024]])
 - **YZ, eğitimi gerçekliğe bağlayan bir katalizör olarak.** YZ, eğitimi gerçeklikle ve özgün bağlamlarla bağlayarak, gerçek dünya senaryolarına temellendirilmiş öğrenmeyi mümkün kılarak bağlamsal öğrenme için bir *katalizör* görevi görebilir. ([[vargas-ai-catalyst-situated-learning-2026|Vargas and Chiappe, 2026]])
-- **Özgün araştırmada aracı yapıtlar.** [[science-education|Fen öğrenimi]]’nde YZ araçları (sanal laboratuvarlar, benzetimler, YZ mentorluğu), okul, gerçek dünya ve disiplinler arası bağlamlar arasında dijital uygulama topluluklarını ve sınır geçişini mümkün kılarak bağlamsal öğrenmeyi genişleten “aracı yapıtlar” işlevi görür — öğrencileri “bilgi öğrenenlerinden” “bilim uygulayıcılarına” dönüştürür. ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
+- **Özgün araştırmada aracı yapıtlar.** [[science-education|Fen öğrenimi]]’nde YZ araçları ([[virtual-labs|sanal laboratuvarlar]], benzetimler, YZ mentorluğu), okul, gerçek dünya ve disiplinler arası bağlamlar arasında dijital uygulama topluluklarını ve sınır geçişini mümkün kılarak bağlamsal öğrenmeyi genişleten “aracı yapıtlar” işlevi görür — öğrencileri “bilgi öğrenenlerinden” “bilim uygulayıcılarına” dönüştürür. ([[li-ai-science-situated-learning-teachers-2025|Li, 2025]])
 - **Bağlamsal [[curriculum-design|öğretim programı]] araçları.** [[ai-literacy|YZ okuryazarlığı]], *Episodes of Situated Learning* (Bağlamsal Öğrenme Bölümleri) aracılığıyla geliştirilebilir — soyut öğretim yerine gerçek dünya [[problem-solving|problem çözme]] üzerinden YZ yetkinlikleri kuran etkin [[teacher-role|öğretim]] araçları (önceden kestirme, üretme, yansıtma). ([[panciroli-ai-literacy-episodes-situated-learning|Panciroli, 2023]])
 - **[[design-based-research|Tasarım temelli]] öğrenmede bağlamsal değerlendirme.** [[yasar-llms-iterative-pedagogical-design-2026|Yaşar ve ark. (2026)]], çalışmalarını bağlamsal öğrenme kuramına ve yinelemeli tasarım [[pedagogy|pedagojiler]]’sine dayandırdı ve öğretmen, akran değerlendiricisi ve hibe değerlendiricisi rolleri üzerinden 80 öğrenci tasarım afişini değerlendirdi. Role duyarlı [[prompt-engineering|istek metniyle yönlendirme]], nitelikçe farklı değerlendirici geri bildirimler üretti — öğretmenler cesaretlendirici ve sürece yönelik, akranlar destekleyici ve konuşma dilinde, hibe değerlendiricileri resmî ve sonuç odaklı — bu farklılıklar yalnızca biçemsel değil epistemikti ve tasarım uygulamasının farklı yönlerini öne çıkardı. Bu durum, bağlamsal ve role özgü değerlendirmenin, anlamsal olarak kesin bir [[rubrics|rubrikle]] iskelelenmiş olduğunda bir [[llm|LLM]] tarafından nasıl taklit edilebileceğini ve tasarım temelli öğrenmede değerlendirmenin, özgün görevten ve onun rollerinden onlardan ayrılmadan nasıl doğduğunu göstermektedir.
 - **Bağlamsal YZ etiği.** YZ hakkında etik muhakemenin kendisi de, soyut ilkelerden çok kültürel-tarihsel ve ekolojik bağlama temellendirilmiş olarak *bağlamsal* biçimde ele alınması en iyisidir. ([[raffaghelli-situated-ai-ethics-2026|Raffaghelli, 2026]])
+- **Mesleki yargı, istikrarlı bir özellik değil bağlamsal bir edim olarak davranır.** Sun (2026), 487 K-12 öğretmenine dört GenAI öğretim vinyetini önce mesleki uygunluk, ardından eyleme geçme niyeti açısından yargılatmış ve 1.948 eşleştirilmiş gözlem üretmiştir. Bu örneklemde 453 öğretmen (%93,0) yargısını en az bir kez değiştirmiş; varyans öğretmenler arasında 0,693, öğretmenlerin içinde 0,628 olmuştur ([[sun-responsibility-orientations-professional-judgment-2026|Sun, 2026]]). Genel bir hesap verebilirlik yönelimi vaka düzeyindeki yargıyı yordamazken (b = −0,033), mesleki dürüstlük yordamıştır (b = 0,289); bu da öğretmenlik yargısının eğilimler yerine vakalar üzerinden öğretilmesini destekler.
 
 Bağlamsal öğrenme, [[embodied-learning|vüut bulmuş öğrenme]] (ikisi de bilişin bağlam ve eyleme temellendirilmesini vurgular), [[distributed-cognition|dağıtık biliş]] (insanlar, araçlar ve bağlamlar arasında dağıtılmış öğrenme), [[experiential-learning|deneyimsel öğrenme]] ve [[constructivist|yapılandırmacılık]] kuramıyla yakından bağlantılıdır. Eğitimde YZ’de bağlamdan soyutlanmış, bedenden uzaklaştırılmış öğrenme eleştirisini topraklar: öğrencileri özgün uygulamada tutan YZ tasarımı, kalıcı öğrenmenin gerektirdiği bağlamsallığı korur.
 

@@ -1,7 +1,7 @@
 ---
 title: Gölge YZ
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:22:01-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -86,7 +86,7 @@ Dördüncüsü, [[ai-literacy|YZ okuryazarlığını]] bir [[curriculum-design|�
 
 ## Uygulama için çıkarımlar
 
-Öğretim geliştiricileri, onaylanmış yolu, satın alma dilinden ziyade öğretme dilinde, işlenmiş örneklerle yayınlayabilir. İlçe çalışmasındaki öğretmenler kural, denetlenmiş bir liste, örnek ve zaman istedi; bunların hiçbiri yeni bir platform gerektirmez. Bir hafta süren bir onay yolu, yeni bir modelin piyasaya sürülmesine kadar uzun olduğu için kullanılabilir hedef gün bazındadır.
+Öğretim geliştiricileri, onaylanmış yolu, satın alma dilinden ziyade öğretme dilinde, [[worked-examples|işlenmiş örneklerle]] yayınlayabilir. İlçe çalışmasındaki öğretmenler kural, denetlenmiş bir liste, örnek ve zaman istedi; bunların hiçbiri yeni bir platform gerektirmez. Bir hafta süren bir onay yolu, yeni bir modelin piyasaya sürülmesine kadar uzun olduğu için kullanılabilir hedef gün bazındadır.
 
 Öğretim üyeleri, o çalışmadaki dikkatli kullanıcıların zaten sahip olduğu alışkanlıkları benimseyebilir. Herhangi bir şeyi yapıştırmadan önce öğrenci adlarını sansürleyin, kaydın denetlenebilmesi için kurumsal bir hesap kullanın ve üretilen metni alıntılanacak bir otoriteye değil, kontrol edilecek bir taslağa göre ele alın.
 
@@ -95,16 +95,6 @@ Yöneticiler, hiçbir satın alma emirine ulaşmayan harcamayı ölçebilir ve o
 BT ve politika personeli, onayı bir yönlendirme kararına dönüştürebilir. Onaylanmış modelleri bölge, maliyet ve alternatiflerle listeleyen bir ağ geçidi, bir öğretmenin aynı gün başlamasını sağlar; bu, kullanımı şekillendiren yönetişimle, ondan sonra belgeleyen yönetişim arasındaki farktır.
 
 Bölüm başkanları, bazı öğretmenlerin sınır geliştirmesini sağlayan ve diğerlerini bu destekten mahrum bırakan meslektaş desteğini inşa edebilir. Personel olarak başlayan boşluk, öğrencilerden yapmaları istenen şeydeki bir farklılığa dönüşür.
-
-## Yaygın yanlış anlamalar
-
-**"Gölge YZ, yeni bir adla anılan gölge BT'dir."** Alman çalışması bu ayrımı çizer: gölge BT riskleri altyapıya, gölge YZ riskleri ise içeriğe, yargıya ve üretilen şeyin kaydına bağlıdır.
-
-**"Bir yasak bunu bitirir."** ASU anketinde K-12 eğitimcilerinin %30,3'ü bir politikadan haberdardı ve 22'si bir tanesini çiğnediğini itiraf etti. Onaylanmış bir alternatif olmadan yasak, kullanımın nerede gerçekleştiğini değiştirir; gerçekleşip gerçekleşmediğini değil.
-
-**"Bu bir öğrenci sorunudur."** Buradaki her çalışma eğitimcilerle ilgilidir: hazırlık, puanlama, iletişim, çeviri. Öğrenci hikâyesi gerçektir ancak yönetsel kimlik bilgileri eklenmiş olan hikâye odur.
-
-**"Farkındalık eğitimi bunu çözer."** %94 araçları kullandı ve %54 politikayı biliyordu; bu 40 puanlık boşluk, insanlara söylendiğinde kapanmadı. Onu kapatan şey, onay yolunun kısa olduğu kullanılabilir bir alternatiftir.
 
 ## Bağlantılı Kaynaklar
 
@@ -115,3 +105,15 @@ Bölüm başkanları, bazı öğretmenlerin sınır geliştirmesini sağlayan ve
 - [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, Şubat 2026. Yetkisiz kullanımün karşılanmamış bir ihtiyacı bildirdiğini savunan uygulayıcı argümanı: ders planları hazırlayan öğretim üyeleri, bölüm kartlarıyla bulut GPU'larını çalıştıran araştırmacılar ve onaylanmış yol daha yavaş olduğu için hassas verileri tüketici araçlarına yapıştıran personel.
 
 - [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan ve arkadaşları, Springer, 2026. 214 kamu sektörü çalışanı üzerinde PLS-SEM; gölge YZ'yi, yönetişim koşullarını sorumlu kullanıma bağlayan mekanizma olarak ele alır.
+
+## Yaygın yanlış anlamalar
+
+**"Gölge YZ, yeni bir adla anılan gölge BT'dir."** Alman çalışması bu ayrımı çizer: gölge BT riskleri altyapıya, gölge YZ riskleri ise içeriğe, yargıya ve üretilen şeyin kaydına bağlıdır.
+
+**"Bir yasak bunu bitirir."** ASU anketinde K-12 eğitimcilerinin %30,3'ü bir politikadan haberdardı ve 22'si bir tanesini çiğnediğini itiraf etti. Onaylanmış bir alternatif olmadan yasak, kullanımın nerede gerçekleştiğini değiştirir; gerçekleşip gerçekleşmediğini değil.
+
+**"Bu bir öğrenci sorunudur."** Buradaki her çalışma eğitimcilerle ilgilidir: hazırlık, puanlama, iletişim, çeviri. Öğrenci hikâyesi gerçektir ancak yönetsel kimlik bilgileri eklenmiş olan hikâye odur.
+
+**Öğrenciler ona farklı biçimde ulaşır.** Liverpool görüşmelerinde öğrenciler Grammarly'yi bir [[generative-ai|YZ aracı]] değil, dilbilgisi ve cila aracı olarak adlandırdı ve rapor, birçok öğrencinin böyle bir yazılımın YZ içerdiğini hiç bilmeyebileceğini not eder; dolayısıyla bir [[ai-use-disclosure|açıklama]] yükümlülüğünü tetikleyen kullanım, kimse onu YZ kullanımı olarak tanımadan gerçekleşebilir. Yedi görüşme ve 331 serbest metin yorumu sorunun boyutunu ölçemez; mekanizmayı yerleştirirler, ki bu gizleme değil tanım boşluğudur. Araç hiçbir zaman onaylanmamıştı ve kimse onu saklamaya karar vermedi ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands ve ark., 2026]]).
+
+**"Farkındalık eğitimi bunu çözer."** %94 araçları kullandı ve %54 politikayı biliyordu; bu 40 puanlık boşluk, insanlara söylendiğinde kapanmadı. Onu kapatan şey, onay yolunun kısa olduğu kullanılabilir bir alternatiftir.

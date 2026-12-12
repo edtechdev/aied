@@ -1,7 +1,7 @@
 ---
 title: Kurumsal YZ Altyapısı
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-12T17:20:57-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/institutional-ai-infrastructure
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-09T18:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 Kurumlar [[generative-ai|üretken yapay zekanın]] ilk yıllarını erişim satın alarak geçirdi: burada bir [[conversational-ai|sohbet robotu]] lisansı, orada bir yazma asistanı; her biri kendi koşullarına ve kendi veri yoluna sahip. Sonuç, tek cümleyle tarif edilemeyen bir portföy ve tek bir ofisin yanıtlayamayacağı bir dizi sorudur (o istem nereye gitti, bu modeli kim onayladı, ne harcadık). Bu katmanın yalnızca araç sunmakla kalmayıp anlamı aracılık ettiği yönündeki sav, [[critiques-of-ai-in-education|Eğitimde YZ Eleştirileri]] başlığı altında geliştirilmiştir.
 
 YZ'yi altyapı olarak ele almak buna verilen yanıttır. Bu, paylaşılan bir sunum katmanı, kurumun kurallarını her isteğe uygulayan bir ağ geçidi ve maliyeti, yükü ve arızayı görmeyi mümkün kılan yeterli telemetri demektir. Literatürdeki iddia bunun daha ucuz olduğu değildir. İddia, bunun kurumu kararı veren taraf haline getirmesidir; bu farklı bir türde bir iddia ve test edilmesi daha zor bir iddiadır.
+
+Öğretim tarafında kurumsal katman başlıca bir engel olarak kaydedilir. Üniversite İngilizce öğretmenleriyle yapılan 31 çalışma boyunca kurumsal eksiklikler, öğrenciler için 51’e karşı 68 kodlanmış yetkinlik hayal kırıklığı göndermesi üretmiştir. Kurumsal destek 23 yetkinlik doyumu göndermesine ve aidiyet için 5 göndermeye karşılık gelir; açık olmayan ya da eksik olan [[educational-policy-ai|politika]], derlemenin adlandırdığı dört kısıttan biridir ve yanında araç işlevlerinde duran eğitim ile zayıf akran desteği yer alır. Karar vermemiş bir kurum, geri tutulan bir izin olarak değil yetkinliğe yönelik bir tehdit olarak deneyimlenir; bu da altyapının kurumu kararı veren taraf haline getirdiği iddiasının maliyet tarafıdır. Sayımlar öğretmenleri değil, literatürdeki dikkati ağırlıklandırır ([[lin-contextual-factors-language-teachers-genai-2026|Lin ve ark., 2026]]).
 
 Burada toplanan makaleler altyapı olarak sayılan şeyin kapsamını da genişletir. İki tanesi sohbet ve öğretim için çıkarıma, biri sicil müdürlüğüne, biri de değerlendirme kayıtlarına ilişkindir. Ders denkliği, iş yükü [[learning-analytics|analitiği]] ve kanıt birikimi gömülü vektörlerle ve model çağrılarına bağımlı hale geldiğinde, arka ofis GPU rafları kadar yığının bir parçasıdır. Sav, altyapının kurumun bir kararı sessizce bir modele devrettiği her yer olduğudur.
 

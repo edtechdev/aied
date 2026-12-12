@@ -1,7 +1,7 @@
 ---
 title: "Çevre Eğitimi"
 created: "2026-10-14T07:18:39-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:20:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance]
 discipline: [environmental education]
 confidence: medium
 translation_of: concepts/environmental-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -61,11 +61,13 @@ En güçlü kanıt, iklim değişikliğini sosyo-bilimsel bir konu olarak kullan
 
 Tasarım tarafını iki daha küçük çalışma kapsıyor. Sürdürülebilir Kalkınma Pedagojisi kısıtları altında YZ destekli [[learning-design|öğretim tasarımı]], öğretmen adaylarının ders planlarını inandırıcı olmayacak kadar büyük bir etkiyle iyileştirdi (d = 2.80, 28 ekip, kontrol grubu yok). Ayrı olarak, 122 hizmet içi öğretmenle yapılan bir yapı eşitliği çalışması, bilim ve yeşil enerji görevlerinde *pratik* YZ kullanımının ve ESD ile uyumlu materyaller geliştirmeye katılımın YZ entegrasyon yetkinliğini öngördüğünü, soyut YZ bilgisinin ve tutumların ise öngörmediğini buldu — ancak ikili kategorili bir [[self-report-measures|anket]] ve zayıf bir bilgi yapısı, sonucun ne kadar genellenebileceğini sınırlıyor.([[talebzadeh-ai-green-education-2026|Talebzadeh, 2026]])([[riandi-teacher-ai-green-energy-education-2026|Riandi, 2026]])
 
+Açık hava ve saha temelli ortamlar kendi başına bir damar oluşturur ve en ince olanıdır. Bir ön derleme 60 kayıt belirlemiş, 24 tam metni değerlendirmiş ve açık hava eğitiminde YZ üzerine 12 çalışmayı kapsama almıştır; uygulamalar destekli sınıflandırma, veri kalitesi, dokümantasyon ve hipotez üretiminde yoğunlaşmış, neredeyse tamamı ortaöğretim ya da araştırma ortamlarında gerçekleşmiştir ve yazarlar öğrenme çıktılarında iyileşmeye dair sağlam bir kanıt bulamamıştır. Altı aşamalı döngüleri [[inquiry-based-learning|sorgulamayı]] ilk sıraya koyar: YZ yalnızca dördüncü aşamada, öğrenciler hipotezlerini onsuz ortaya koyduktan sonra devreye girer ve her çıktı gözlem, saha kılavuzları ve eğitimciye karşı denetlenir ([[peluso-cassese-outdoor-education-ai-framework-2026|Peluso Cassese ve ark., 2026]]).
+
 ## Eğitimde YZ’nin çevresel ayak izi
 
 Kanıtın en ince olduğu yer bu yarısıdır. AIED 2025 bildiri metinlerinin tümünü — 396 makaleyi — inceleyen bir çalışma “açıklama olmadan LLM benimseme”yi buldu: projelerin çoğu [[llm|LLM]] kullanıyor, 85 makale herhangi bir hesaplama maliyeti bildirmiş ve yalnızca 57’si çevresel etkiden söz etmiş — birbiriyle uyumsuz ölçütler kullanıldığı için alan kendi kanıtını bir araya getiremiyor. Yazarlar, çevresel maliyeti bildirmemekle baş başa bir [[ethics|etik]] kaygı olduğunu savunuyor ve özel mülk modeller için iki parametreli bir FLOPs tahminine ek olarak CodeCarbon’u içeren bir [[open-source|açık kaynak]] yöntem öneriyor.([[aied-carbon-footprint-reporting|Eimler, 2026]])
 
-Öğrenen tarafında, canlı LLM kullanımı sırasında gecikme–karbon ödünleşimini gösteren bir eko-geri bildirim arayüzü, bir bilgisayar etiği dersindeki 89 bilgisayar bilimi lisans öğrencisiyle çalışıldı: öğrenciler düşük gecikmeli etkileşimlerin yaklaşık %45’inde daha düşük karbonlu modu seçti, ancak yüksek gecikmede %5’in altında kaldı; sürdürülebilirlik bilinci bu seçimi belirgin biçimde artırdı. Örneklem küçük ve olağandışı teknik bilgilendirmeye sahip, fakat ayak izi bilgisinin öğrenenleri hareket ettirdiğine dair tek doğrudan kanıt — ve bağlayıcı kısıtlamanın değerler değil sabır olduğunu düşündürüyor.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
+Öğrenen tarafında, canlı LLM kullanımı sırasında gecikme–karbon ödünleşimini gösteren bir eko-geri bildirim arayüzü, bir bilgisayar etiği dersindeki 89 bilgisayar bilimi [[undergraduate-education|lisans]] öğrencisiyle çalışıldı: öğrenciler düşük gecikmeli etkileşimlerin yaklaşık %45’inde daha düşük karbonlu modu seçti, ancak yüksek gecikmede %5’in altında kaldı; sürdürülebilirlik bilinci bu seçimi belirgin biçimde artırdı. Örneklem küçük ve olağandışı teknik bilgilendirmeye sahip, fakat ayak izi bilgisinin öğrenenleri hareket ettirdiğine dair tek doğrudan kanıt — ve bağlayıcı kısıtlamanın değerler değil sabır olduğunu düşündürüyor.([[llm-environmental-impact-student-usage-2026|Kim et al., 2026]])
 
 Azaltım kanıtı, açık lisanslı içerikle çalışan, tek bir tüketici sınıfı GPU (12 GB VRAM) üzerinde çalışan yerinde bir [[cs-education|CS]] bilgi tabanı asistanından geliyor: sorgu başına en iyi durumda 1.8 mWh — her biri on sorgu gönderen 30 öğrencilik bir sınıf için yaklaşık 0.54 Wh — niceleme farkında [[llm-training-and-fine-tuning|ince ayar]], hem doğruluk kaybını hem de yalnızca sıkıştırmanın neden olduğu [[hallucination-risk|halüsinasyon]] artışını sınırlandırıyor. Bu bir mühendislik kıyaslaması, öğrenme çalışması değil, ancak ayak izi sorusunun yalnızca kullanım disiplini kolları değil, tasarım kolları (temellendirme, niceleme, dağıtım yeri) olduğunu gösteriyor.([[shen-sustainable-ai-knowledge-base-cs-education-2026|Shen, 2026]])
 

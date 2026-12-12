@@ -11,8 +11,8 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-11-22T12:10:00-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+source_updated: "2026-12-08T03:20:00-05:00"
+updated: "2026-12-12T17:22:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -65,6 +65,8 @@ Bunu bir tasarım sorusundan acil bir soruya taşıyan gelişme, üretici YZ’n
 - **Uzaktan eğitim.** Uzaktan çalışan öğrenenler için tasarlanmış, sıklıkla ölçekli ve bölgeler arası programlar (örn. Açık Üniversite’nin 200 binden fazla öğrencisi). Uzaktan öğrenme, 7/24 yerleşik YZ desteği ile yerinde gözetimin imkânsızlığının en görünür olduğu yerdir. Güney Afrika öğretmen hazırlama programından gelen karşılaştırmalı kanıt, ortamın kendisinin hazır bulunuşlukla ilişkili olduğunu gösterir: [[ai-training-science-teacher-tpack-distance-2026|Mnguni ve diğerleri (2026)]], YZ ile bütünleşik [[science-education|fen öğretimine]] ilişkin [[self-report-measures|öz bildirime dayalı]] TPACK’ın yerleşke temelli bir üniversitedeki son yıl öğretmen adayları arasında (yüzde 64,0) uzaktan eğitim üniversitesindekilere (yüzde 47,4) kıyasla daha yüksek olduğunu bulmuştur; her iki ortamda da en zayıf bildirilen alan Pedagojik Bilgidir. Örüntü, uzaktan programların aynı YZ eğitiminin aynı hazır bulunuşluğu ürettiğini varsayamayacağını ve farklı olan şeyin eğitimin varlığı değil tasarımı olduğunu konusunda uyarır.
 
 İki kampüs tek bir eşzamansız kursa birlikte kaydoldu ve en az 19 öğrenciden biri için kampüsler arası hiçbir etkileşim üretmedi; yani birlikte kayıt, çevrim içi bir kursun varsaydığı akran bağlamını yaratan bir tasarım değil, bir programlama olgusudur ([[aggarwal-genai-cybersecurity-2026|Aggarwal, 2026]]).
+
+**Havuzlanmış etki küçük ve heterojendir.** Çevrim içi öğrenmede 17 çalışmanın (22 etki büyüklüğü) meta-analizi, I² = %74,945 ile havuzlanmış Hedges' g = 0,357 (%95 GA [0,148, 0,566], p = 0,006) bulmuştur. Alt grup tahminleri betimsel olarak harmanlanmış biçimlerde (g = 0,480) tamamen çevrim içi kurslardan (g = 0,242) ve 4–8 hafta süren müdahalelerde (g = 0,548) daha yüksek çıkmıştır; ancak yazarlar bazı alt grupların az sayıda çalışmaya dayanması nedeniyle bu örüntüleri keşifsel olarak adlandırmaktadır ([[riyana-generative-ai-online-learning-meta-analysis-2026|Riyana, Rullyana ve Susilana, 2026]]). Tahmin, tek tip değil ölçülü bir ortalama yararı destekler; yüz yüze bileşeni olmayan kurslara uygulanan tahmin, tamamen çevrim içi olan tahmindir.
 
 ## Çevrim içi öğretim ve öğrenme için YZ’nin olanakları ve faydaları
 
@@ -120,6 +122,7 @@ Bir öğretmen hangi bileşimi seçerse seçsin, onu şekillendirmesi gereken bi
 
 - **Etkin ve etkileşimli öğrenme.** Öğrencileri pasif biçimde almak yerine yapmaya ve düşünmeye devam ettiren stratejileri yeğleyin — [[active-learning|etkin öğrenme]], etkileşimli alıştırmalar ve [[socratic-method|Sokratik]] diyalog. Akıl yürütmeyi harekete geçiren (cevaplar sunmak yerine) YZ, kalıcı öğrenmeyi oluşturan verimli mücadeleyi ve [[desirable-difficulties|i̇stenen zorluklar]]’ı korur.
 - **İskelelenmiş, yönlendirilmiş destek.** Öğrenenler ilerledikçe azalan [[scaffolding|i̇skeleleme]] kullanın ve öğrenenlerin araca bağımlı olmak yerine kendi öğrenmelerini yönlendirmesi için [[self-regulated-learning|öz düzenlemeli öğrenme]] destekleri tasarlayın.
+- **Kesinti için tasarlayın, yalnızca katılım için değil.** Bir iş telefonundan sonra geri dönen öğrenen, devam edebilmeden önce nerede kaldığını yeniden kurmak zorundadır. Kavramsal bir çerçeve bunu ve diğer dört öğrenen ihtiyacını YZ destekli tasarıma eşler ve kısa bir devam notu, çözülmemiş soru ve yönetilebilir tek bir sonraki adım önerir ([[shen-psychological-barriers-ai-online-learning-2026|Shen ve ark., 2026]]). Aynı çerçeve, sık istemlerin ve opak önerilerin yeni bir yük haline gelebileceği konusunda uyarır; bu nedenle devam desteği isteğe bağlı ve süregelen çalışma sırasında sessiz olmalıdır.
 - **İşbirlikçi ve tartışma temelli öğrenme.** Çevrim içi tartışmaları ve [[group-work|grup çalışmasını]] bilerek yapılandırın; [[collaborative-learning|İşbirlikçi öğrenme]] etkinlikleri ve YZ katıldığında onun kolaylaştırmasını ile akran olarak rolünü kalibre edin.
 
 - **Müdahale araç değil, rol tasarımıdır.** Çevrim içi bir lisansüstü derste, [[learners|öğrenenlere]] dönüşümlü moderatör, analist ve tartışmacı rolleri verilmesi ile üretken bir YZ ortağının eklenmesi, grup zihin haritası içerik puanlarını 1-5 SOLO ölçeğinde M = 3,65’ten M = 4,59’a yükseltmiş (z = 3,771, p < 0,001), düğüm ve dal sayıları ise istatistiksel olarak sabit kalmıştır ([[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng ve ark. (2026)]]).

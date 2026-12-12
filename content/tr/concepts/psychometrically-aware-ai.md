@@ -6,7 +6,7 @@ technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [educational-measurement, assessment-validity, item-response-theory, automated-assessment, ai-ed-evaluation, llm, limitations-in-aied-research, ai-education]
 connected_articles: [genai-reliance-scale-problem-solving-2026, human-in-the-loop-ai-scoring-national-assessment-2026, assessment-latent-structure-human-llm-2026, llm-psychometric-calibration-cdp, llm-item-difficulty-prediction, cong-confidence-asag-2026, multimodal-item-parameter-estimation-2026, competency-based-education-genai-production-2026, ai-grading-handwritten-physics-2026, razavi-powers-item-difficulty-llm-2026, ai-literacy-measurement-conceptual-landscape-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, learning-style-inference-bias-student-ai-dialogues-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:23:00-05:00"
 
 ---
 
@@ -58,7 +58,7 @@ YZ sistemleri giderek daha fazla yanıt puanladıkça, güçlüğü tahmin ettik
 - **Gizli yetenek hatları ve standart belirleme:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi ve ark. (2026)]], ulusal bir sınavda psikometrik bilinçli puanlamanın somut bir şablonunu sunar: [[rubrics|rubrik]] madde puanları asla doğrudan toplanmaz, bunun yerine gizli yetenek tahminleri Bookmark standart belirleme yöntemiyle Proficient / Close to Proficiency / Insufficient kademelerine bölünen bir [[item-response-theory|IRT]] modeline beslenir; geçmek için en az iki Proficient bölüm ve kalan bölümün en az Close to Proficiency olması gerekir. Yazarlar bu hattı otomatik biçimde yeniden ürettiler (alt kesim için en az 7 rubrik maddesini, üst kesim için en az 10'unu doğru yanıtlama olasılığı olarak %67), böylece YZ ile insan madde puanlarının ham uyuşmaya göre değil, özdeş karar kriterlerine karşı karşılaştırılmasına izin verdi.
 
 - **Sonuca bağlanmayı reddeden bir bel bağlama ölçeği.** Dört faktör (yansıtıcı, ihtiyatlı, düşüncesiz ve işbirlikçi kullanım) 800 yanıttan ortaya çıkmış ve farklı biçimde kurgulanmış bir görevde de ayakta kalmıştır (CFI = ,91); ölçek davranışı iyi ya da kötü diye etiketlemek yerine görev anı başına ölçer ([[genai-reliance-scale-problem-solving-2026|Hou ve ark. (2025)]]).
-- **Bir model, çoğunlukla tek bir etiketi yordarken kalibre görünebilir.** GPT-4o ve Gemini 2.0 Flash’tan 153 lisans öğrencisinin diyaloglarından öğrenme stili boyutlarını çıkarmalarını istemek orta düzeyde doğruluk üretmiş, ancak sınıf başına geri çağırma bunun baskın-etiket yordaması olduğunu göstermiştir: Sezgisel ve Küresel öğrenenler yetersiz tanımlanmış ve az-örnekli [[prompt-engineering|istek metni]] bazen yanlılığı ortadan kaldırmak yerine güçlendirmiştir ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi ve Robb (2026)]]).
+- **Bir model, çoğunlukla tek bir etiketi yordarken kalibre görünebilir.** GPT-4o ve Gemini 2.0 Flash’tan 153 [[undergraduate-education|lisans öğrencisinin]] diyaloglarından öğrenme stili boyutlarını çıkarmalarını istemek orta düzeyde doğruluk üretmiş, ancak sınıf başına geri çağırma bunun baskın-etiket yordaması olduğunu göstermiştir: Sezgisel ve Küresel öğrenenler yetersiz tanımlanmış ve az-örnekli [[prompt-engineering|istek metni]] bazen yanlılığı ortadan kaldırmak yerine güçlendirmiştir ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi ve Robb (2026)]]).
 
 ## Bağlantılar
 

@@ -1,7 +1,7 @@
 ---
 title: Öğrenen Etkenliği
 created: "2026-10-14T21:38:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T17:17:02-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -150,6 +150,8 @@ Yakından ilişkili bir çerçeveleme, **ilişkisel epistemik etkenliktir** ([[d
 ## Son kanıtlar
 
 2026 tarihli 30 Çinli EFL öğretmeniyle yapılan nitel bir çalışma, olay düzeyinde bir anlatı ekler: öğretmenler değerlendirici ve karar verici yetkiyi ellerinde tutarken üretken işi devrettiklerinde etkenlik korunmuş, gerekçesini haklı çıkaramadıkları çıktıyı kabul ettiklerinde ise aşınmıştır. Kullanım sıklığı örüntüyü öngörmemiştir; günlük kullanıcılar iki yolu da anlatmıştır. Çalışma, YZ destekli kararları (öğretmenin seçimi açıklayabildiği) YZ yönlendirmeli kararlardan (gerekçenin modelin çıktısını izlediği) ayırarak etkenliğin bağımsızlık değil yetki olarak anlatımını keskinleştirir. Bkz. [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Yükseköğretimdeki 19 öğrencinin üretici YZ ile çalışma anlatılarının ortaklık açısından kodlanması, öğrenen yönlendirmeli etkileşimin baskın olduğunu bulmuştur: 602 ifadenin 397’si öğrencinin görevi kurduğu ve modele danıştığı durumları, 148’i modelin yönlendirdiği durumları ve 57’si işbirlikçi bölümleri tanımlamıştır ([[porat-learner-genai-partnership-2027|Porat ve ark.]]). Hangi örüntünün ortaya çıktığı öğrenciden çok ödevin gerekliliklerini izlemiştir; böylece iş üzerindeki liderlik kişiyle değil görevle birlikte hareket etmiştir.
 
 ## Yaygın yanlış anlamalar
 

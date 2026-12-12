@@ -1,7 +1,7 @@
 ---
 title: İstatistik ve Veri Bilimi Eğitimi
 created: "2026-10-27T03:55:12-04:00"
-updated: "2026-11-29T14:00:44-05:00"
+updated: "2026-12-12T17:17:51-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,7 +10,7 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -67,11 +67,13 @@ Zou, Oliveira ve Chee bir etiket değil otomatik bir filtre ekler: 315 veri bili
 
 ## Disiplinin araçlarını iskeleleme
 
-En açık olumlu sonuçlar belirli bir ders ve belirli bir dil için inşa edilmiş araçlarla ilgilidir. Barındırılan bir API çevresine sarılmış, yanıt vermek yerine yönlendirmek üzere sistem istemiyle ayarlanmış amaca özel bir [[intelligent-tutoring|YZ eğitmeni]], psikoloji lisans öğrencileri için dönem boyu süren bir R programlama dersinde kullanılmıştır ([[ai-tutor-statistical-programming-adoption-2026|Préau ve ark., 2026]]): öğrencilerin %76’sı ile %84’ü onu sınav açısından önemli haftalarda kullanmış, [[self-report-measures|kendi bildirdiklerine göre]] çalışma aracı sürelerinin %53’ünü onunla, %8’ini denetlenmemiş [[generative-ai|üretken YZ]] araçlarıyla geçirmiş, haftalık içerik sınav için sayılmamaya başlayınca kullanım %50 ile %58’e düşmüş ve [[oral-assessment|sözlü sınavdan]] önceki hafta %64’e yeniden yükselmiştir. Benimsemenin değerlendirme takvimini bu kadar yakından izlemesi, araç kullanımının yalnızca bir kalite göstergesi değil bir çalışma davranışı olgusu olduğunu hatırlatır.
+En açık olumlu sonuçlar belirli bir ders ve belirli bir dil için inşa edilmiş araçlarla ilgilidir. Barındırılan bir API çevresine sarılmış, yanıt vermek yerine yönlendirmek üzere sistem istemiyle ayarlanmış amaca özel bir [[intelligent-tutoring|YZ eğitmeni]], psikoloji [[undergraduate-education|lisans]] öğrencileri için dönem boyu süren bir R programlama dersinde kullanılmıştır ([[ai-tutor-statistical-programming-adoption-2026|Préau ve ark., 2026]]): öğrencilerin %76’sı ile %84’ü onu sınav açısından önemli haftalarda kullanmış, [[self-report-measures|kendi bildirdiklerine göre]] çalışma aracı sürelerinin %53’ünü onunla, %8’ini denetlenmemiş [[generative-ai|üretken YZ]] araçlarıyla geçirmiş, haftalık içerik sınav için sayılmamaya başlayınca kullanım %50 ile %58’e düşmüş ve [[oral-assessment|sözlü sınavdan]] önceki hafta %64’e yeniden yükselmiştir. Benimsemenin değerlendirme takvimini bu kadar yakından izlemesi, araç kullanımının yalnızca bir kalite göstergesi değil bir çalışma davranışı olgusu olduğunu hatırlatır.
 
 İskele kalitesi erişimden bağımsız olarak önemlidir. Yönlendirilmiş [[llm|büyük dil modelleri]] erişimi ile kısıtsız erişimin deneysel karşılaştırması, akıl yürütme odaklı iskeleleme konusunda açık eğitimin — adım adım ipuçları, doğrulama — eleştirel olmayan bağımlılıktan daha iyi bağımsız performans ve daha iyi [[self-assessment|öz değerlendirme]] kalibrasyonu ürettiğini bulmuştur; bu da eğitsel işi modelde değil yapılandırılmış etkileşimde konumlandırır. Erişilebilirlik kolu yapıt için benzer bir hamle yapar: yaklaşık 1.500 satırlık bir JavaScript işlem hattı, dokunsal tasarım parametrelerini plaka boyutlarından türetir, beş modüler grafik oluşturucu sunar ve tek geçişte [[assistive-technology|Braille]] ve İngilizce etiketlemeyle 250 milisaniyenin altında baskıya hazır STL üretir; isteğe bağlı olarak, yazdırmadan önce zorunlu [[teacher-role|öğretmen]] incelemesiyle, yüklenen bir görüntüden grafik özelliklerini çıkarmak için [[multimodal|çok kipli]] bir model kullanır. Her iki tasarımda da üretim bir insan denetimiyle eşleştirilir.
 
 - **Dört aşamalı YZ geri bildirimi kritik düşünmeyi hareket ettirdi.** Bir lisans analitiği dersinde, çıkarma, sorgulama, yeniden çerçeveleme ve pekiştirmeye dayalan yapılandırılmış bir döngü, öğretim elemanı yorumlarına kıyasla 5,64 puanlık uyarlanmış bir üstünlük üretti; biçimsel çıkarımda ise değişim olmadı ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin ve ark. (2026)]]).
+
+**Sözlü sınav, bir sohbet robotunun sizin yerinize oturamayacağı biçimdir.** Kurs PDF’lerine temellendirilmiş iki modelli konuşmaya dayalı bir sınavcı bir lisans istatistik dersinde çalıştırılmış ve on dokuz öğrenciden on biri onu sınavdan önceki hafta biçimlendirici pratik için kullanmıştır ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji ve ark. (2026)]]). Ayrıca risksiz bir özetleyici oturuma dönen altı öğrenci, ders sınavında 46 üzerinden ortalama 42,57 alırken dönmeyen on üç öğrenci 39,2 almıştır; oysa botun verdiği özetleyici notlar sınav notlarını neredeyse hiç izlememiştir. İki kol zıt yönleri gösterir: pratik olarak diyalog planlamaya değer, not olarak ise henüz bir ölçüm değildir. Bu ayrım, disiplinin sözlü sınavı yapının sorgulama altında akıl yürütme olduğu yerde tutma yönündeki kendi savunmasıdır.
 
 ## Kanıtın henüz ortaya koymadığı şeyler
 
@@ -80,6 +82,7 @@ En açık olumlu sonuçlar belirli bir ders ve belirli bir dil için inşa edilm
 - **Benimseme öğrenme değildir.** R eğitmeni kanıtı, tek bir üniversitede tek bir dersten 49 ön test ve 34 son test yanıtlayıcısına dayanan kullanım, öz bildirim ve tahmindir.
 - **İskelerin çoğu tek alanlı ve yinelenmemiştir**; sorumlu veri bilimi müfredat çerçevesi ise yazarlarınca kavramsal ve sınanmamış olarak tanımlanmaktadır.
 - **Hiçbir çalışma gerçek veri pratiğine aktarımı sınamıyor**; oysa disiplinin gerçekte önemsediği sonuç budur: üretilmiş materyalle öğrenen bir öğrencinin gerçek veriyi araştırıp araştıramayacağı.
+- **Okul düzeyinde rol dağılımı tersine döner.** 490 kayıttan taranan on iki çalışmada sekizi YZ’yi öğrencilerin anlaması gereken konu olarak, üçü araç olarak ve biri olasılık için bağlam olarak kodlamış; hiçbiri YZ’li ve YZ’siz öğrenmeyi karşılaştırmamıştır. Öğretilen döngü de erken durmuştur: veri analizi, öğrenme etkinliklerini betimleyen 11 çalışmanın tamamında ve sonuçları yorumlama onunda görünürken, veri toplama veya dikkate alma sekizinde ve araştırma soruları formüle etme yalnızca ikisinde görünmüştür. Tek etki büyüklüğü, 94 eşleştirilmiş öğrenci arasında d = 0,21 olup veri yorumlamasını kapsamayan [[machine-learning|makine öğrenmesi kavramları]] değerlendirmesinden gelmiştir ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Eğitimde YZ için çıkarımlar
 

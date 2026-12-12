@@ -1,7 +1,7 @@
 ---
 title: Değerlendirme Geçerliliği
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T17:22:51-05:00"
 type: concept
 connected_resources: [vfwa]
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
@@ -12,7 +12,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -163,7 +163,7 @@ Ancak koşudan koşuya istikrar garanti değildir: özdeş gönderimler üzerind
 
 - **Model boyutu, değerlendirme geçerliliğinin bir vekili değildir.** 114 notlanmış kompozisyon üzerinde dört ailenin sekiz yapılandırmasında, kesin bant uyumu %18,4 ile %54,4 arasında değişti ve parametre sayısından ziyade aileyi izledi — en büyük model GPT-OSS 120B, 1,316 bant düşük notladı ve sıcaklık çözüm olmadı ([[llm-grade-bands-calibration-bias-2026|Kerwat vd. (2026)]]).
 
-- **Uyum ve kıyaslama hatası, öğrenme gibi görünür.** İki 2026 çalışması, bir puanın geçerli görünürken başka bir şey tesis edebildiği farklı yolları gösterir. Açık uçlu bir pazarlama yazısı çalışması, yalnızca ICC(2,1) 0,435 LLM–insan mutlak uyumu ve yalnızca LLM’den anlamlı biçimde daha kötü bir melez buldu; çapa [[writing-education|kompozisyon]] uyumu 0,338’den 0,902’ye taşıdı ([[automated-scoring-marketing-posts-agreement-2026|Li, 2026]]). Altı fizik kıyaslamasının uzman denetimi, denetlenen retlerin %95,20’sini model hatasından ziyade kusurlu maddelere veya değerlendiricilere atfetti; CritPt ortalama@5’i %32,29’dan %87,50’ye taşıdı ([[frontier-models-physics-benchmark-audit-2026|Ansari, 2026]]). Her iki durumda da tehdit, puanlanan modelin dışındaki yapıyla ilgisiz varyanstır.
+- **Uyum ve kıyaslama hatası, öğrenme gibi görünür.** İki 2026 çalışması, bir puanın geçerli görünürken başka bir şey tesis edebildiği farklı yolları gösterir. Açık uçlu bir pazarlama yazısı çalışması, yalnızca ICC(2,1) 0,435 LLM–insan mutlak uyumu ve yalnızca LLM’den anlamlı biçimde daha kötü bir melez buldu; çapa kompozisyon uyumu 0,338’den 0,902’ye taşıdı ([[automated-scoring-marketing-posts-agreement-2026|Li, 2026]]). Altı fizik kıyaslamasının uzman denetimi, denetlenen retlerin %95,20’sini model hatasından ziyade kusurlu maddelere veya değerlendiricilere atfetti; CritPt ortalama@5’i %32,29’dan %87,50’ye taşıdı ([[frontier-models-physics-benchmark-audit-2026|Ansari, 2026]]). Her iki durumda da tehdit, puanlanan modelin dışındaki yapıyla ilgisiz varyanstır.
 - **LLM kodlayıcıları arasındaki uyum tutarlılıktır, geçerlilik değil.** Uzman tarafından etiketlenmiş bir eğitim diyalogu korpusunda, çapraz model uyum süzgeci, korpustan türeyen 74 davranışsal iddiadan yalnızca 33’ünü ve yapıdan türeyen 48 iddiadan 11’ini tuttu; paylaşılan model hataları süzgeçten sağ çıktı, böylece modeller arası uyum yapı geçerliliğinin yerini tutamaz ([[edubehaviors-auditable-coding-educational-dialogues-2026|Bernado vd., 2026]]).
 
 - **Otomatik duygu etiketleri bir betimleme değil, bir ölçüm iddiasıdır.** 1.220 açık uçlu öğrenci anket yanıtında, hazır en iyi duygu aracı (BERT-nlptown) insan kodlamasıyla yalnızca orta düzeyde uyum sağladı (κ = ,42) ve sözlük tabanlı araçlar, sözcük dağarcığı kapsamı yetersizliği nedeniyle yanıtların yaklaşık %20'sini yanlış sınıflandırdı ([[aalhe-ai-sentiment-analysis-student-voice-2026|You ve Horissian, 2026]]). Duygu etiketi bir ölçüm sonucudur, bu nedenle sınıflandırma hatası bir ayar sorunu değil geçerlilik tehdididir.
@@ -210,14 +210,6 @@ Geçerlilik dersi şudur: bir konuşma–eser eşleşmesi yardımlı performansa
 
 **Bir dil bilgisi düzenlemesi argümanı değiştirebilir.** Eğitimle ilgili olmayan randomize bir çalışmada 100 ABD'li yetişkin, paranın mutluluğa yol açıp açmadığı üzerine bir makale yazmıştır; ağır LLM kullanıcıları daha çok nötr bitirmiş (%39,5'e karşı %66,7) ve eşit memnuniyete rağmen daha az ses ve yaratıcılık bildirmiştir. LLM öncesi 86 makalenin karşı olgusal analizi, yalnızca dil bilgisi istemlerinin bile sonuçları hareket ettirdiğini ve metinleri ortak bir anlamsal yöne kaydırdığını bulmuştur ([[how-llms-distort-written-language-2026|Abdulhai ve ark., 2026]]). Geçerlilik açısından, gönderilen eser artık yazarın argümanı yaptığı iddiasını desteklemeyebilir; bu eğitimsel çıkarım bize aittir, çalışmaya değil.
 
-## Yaygın yanlış anlamalar
-
-- **"LLM puanlama yanlılığı, ondan vazgeçmek için bir nedendir."** **Büyük ölçekli bir ulusal yazma değerlendirmesinde**, bir LLM puanlayıcı **sistematik bir tutucu (eksik puanlama) yanlılığı** gösterdi; nihai not olarak sorunlu, **tarama sinyali olarak ise potansiyel olarak yararlı**. Yönü bilinen bir yanlılık, öngörülemez olandan farklı bir araçtır.
-- **"YZ'den sonra not enflasyonu bir spekülasyondur."** **319 kursta 500.000'den fazla not üzerinde 2018-2025 yıllarını kapsayan bir fark-içinde-farklar çalışmasında**, YZ'ye daha çok maruz kalan görevleri (yazma, kodlama) olan kurslarda **A notlarının payı yükseldi**. Etki, görevlerin maruz kaldığı yerlerde yoğunlaştı.
-- **"Öğretim üyeleri YZ'yi geniş ölçüde benimsedi."** **%62,4'ü (53)** üretici YZ'yi hiç kullanmamayı seçti ve benimseyenlerin kullanımı **büyük ölçüde düzeltme okuması (%43,8) ve açıklık denetimleriyle (%34,4) sınırlıydı**. Benimseme örüntüsü temkinli ve dardır; bu, bir geçerlilik argümanının neleri kapsaması gerektiğini değiştirir.
-
-**1,0'a yakın bir etki büyüklüğü, öğretim bulgusundan önce bir ölçüm bulgusudur.** 60 10. sınıf STEM öğrencisiyle on iki haftalık bir yarı deney, bilişsel testi için 0,998 ve gözlem rubriği için 0,988 eta-kare bildirmiştir; bu değerler grup değişkeninin son test varyansının esasen tamamını açıkladığı anlamına gelir ([[abouelenein-3d4e-generative-ai-visual-thinking-stem-2026|Abouelenein ve ark., 2026]]). Bildirilen t istatistikleri üzerinde aritmetik bu rakamları tam olarak t²/(t²+29) biçiminde yeniden üretir, bu da onları tedavinin ne kadar önemli olduğuna dair bağımsız bir kestirim değil t testinin yeniden ifadesi yapar. Amaca özel bir test ile körlenmemiş öğretmen derecelendirmeli bir rubrik bu örüntüyü ürettiğinde, bilgilendirici soru kazanımın ne kadar büyük olduğu değil, aracın neyi ölçtüğüdür.
-
 ## Yetkinlik olmadan performans
 
 2026’daki kavramsal bir çerçeve, [[generative-ai|üretken YZ]]’nin geçerlilik üzerinde tek biçimli bir etkisi olmadığını savunur; çünkü aynı araç, değerlendirmenin nasıl yapılandırıldığına bağlı olarak ya bir katılım yükselticisi ya da bilişsel bir ikame haline gelir. İki boyutu kesiştirir: öğrencinin ne kadar **bilişsel sorumluluğu** üstlendiğini ve değerlendiricinin ne kadar **süreci** görebildiğini. Bu kesişimden dört koşul ortaya çıkar ve bunlardan ikisi tuzaktır: *bilişsel ikame* (düşük sorumluluk, düşük görünürlük) yetkinlik olmadan performans üretir; *sınırlandırılmış katılım* (düşük sorumluluk, yüksek görünürlük), model çıktısının eleştirel olmayan kabulünü belgeleyen görünür bir muhakeme izinin yine de ikamenin kanıtı olduğunu gösterir. Kanıtsal yakalama olmadan sorumluluk, aynadaki hatadır: eğitsel olarak sağlam, kanıtsal olarak işe yaramaz.([[performance-without-capability-genai-assessment-validity-2026|Kearney, 2026]])
@@ -229,3 +221,11 @@ Pratik iddia dar ve sınanabilirdir: geçerlilik, YZ’ye başvurulup başvurulm
 Bu boşluk, YZ aracılı değerlendirme üzerine 2026 tarihli kavramsal bir makalenin tüm argümanıdır. [[le-cognitive-offloading-competence-assessment-2026|Le]], ürünün kabulünü, öğrenme fırsatını ve yetkinliğin tanınmasını birbirinden ayırır; güvenilir bir denetleyicinin bir sonucu kabul etmeyi gerekçelendirebildiği hâlde anlayışa ilişkin hiçbir çıkarımı desteklemeyebileceğini ve iyi kurulmuş bir hata analizi görevinin, öğrenmenin gerçekleştiğine dair kanıt olmadan gerçek bir öğrenme fırsatı yaratabileceğini gösterir. Makale hiçbir veri sunmaz; değeri, gönderilen bir üründen sıklıkla aynı anda taşıması istenen üç çıkarımı adlandırmasıdır.
 
 Aynı iddianın yanıt düzeyindeki sürümü, Bastani ve ark. (2025) arkasındaki matematik deneyinin yeniden analizinden gelir. [[liang-correct-answer-unaided-performance-2026|Liang (2026)]] 11.596 uygulama–test çiftini ilişkilendirmiş ve genel amaçlı YZ altında doğru uygulamanın, eşleştirilmiş yardımsız problemde tam puanla yalnızca %16,2 oranında izlendiğini, ders kitabı ve notlarla bu oranın %36,8 olduğunu bulmuştur.
+
+## Yaygın yanlış anlamalar
+
+- **"LLM puanlama yanlılığı, ondan vazgeçmek için bir nedendir."** **Büyük ölçekli bir ulusal yazma değerlendirmesinde**, bir LLM puanlayıcı **sistematik bir tutucu (eksik puanlama) yanlılığı** gösterdi; nihai not olarak sorunlu, **tarama sinyali olarak ise potansiyel olarak yararlı**. Yönü bilinen bir yanlılık, öngörülemez olandan farklı bir araçtır.
+- **"YZ'den sonra not enflasyonu bir spekülasyondur."** **319 kursta 500.000'den fazla not üzerinde 2018-2025 yıllarını kapsayan bir fark-içinde-farklar çalışmasında**, YZ'ye daha çok maruz kalan görevleri (yazma, kodlama) olan kurslarda **A notlarının payı yükseldi**. Etki, görevlerin maruz kaldığı yerlerde yoğunlaştı.
+- **"Öğretim üyeleri YZ'yi geniş ölçüde benimsedi."** **%62,4'ü (53)** üretici YZ'yi hiç kullanmamayı seçti ve benimseyenlerin kullanımı **büyük ölçüde düzeltme okuması (%43,8) ve açıklık denetimleriyle (%34,4) sınırlıydı**. Benimseme örüntüsü temkinli ve dardır; bu, bir geçerlilik argümanının neleri kapsaması gerektiğini değiştirir.
+
+**1,0'a yakın bir etki büyüklüğü, öğretim bulgusundan önce bir ölçüm bulgusudur.** 60 10. sınıf STEM öğrencisiyle on iki haftalık bir yarı deney, bilişsel testi için 0,998 ve gözlem rubriği için 0,988 eta-kare bildirmiştir; bu değerler grup değişkeninin son test varyansının esasen tamamını açıkladığı anlamına gelir ([[abouelenein-3d4e-generative-ai-visual-thinking-stem-2026|Abouelenein ve ark., 2026]]). Bildirilen t istatistikleri üzerinde aritmetik bu rakamları tam olarak t²/(t²+29) biçiminde yeniden üretir, bu da onları tedavinin ne kadar önemli olduğuna dair bağımsız bir kestirim değil t testinin yeniden ifadesi yapar. Amaca özel bir test ile körlenmemiş öğretmen derecelendirmeli bir rubrik bu örüntüyü ürettiğinde, bilgilendirici soru kazanımın ne kadar büyük olduğu değil, aracın neyi ölçtüğüdür.

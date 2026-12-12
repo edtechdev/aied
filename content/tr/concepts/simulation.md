@@ -1,14 +1,14 @@
 ---
 title: Simülasyon
 created: "2026-10-14T23:00:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T18:08:00-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 connected_resources: [openmaic, primer]
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -100,6 +100,8 @@ Simüle konuşma üzerine çalışmaların çoğu, bir ajanın rolünü ne kadar
 Çerçeve bir katalog değil bir sınav olarak dolaşır. Herhangi bir işlevi üç soru belirler: ajana ne geçecek, öğretmen bir başarısızlığı düzeltebilir mi ve ajanın sözlerinin arkasında kimin durabileceği sorulabilir mi. Üçüncüsüne yanıtı olmayan bir işlev aday değildir. Hazırlığa uygulandığında sınav altı hüküm verir — tanılama ve lojistik devredilebilir, belirtilen hedefler kısmen devredilebilir; kurgu sözleşmesi, [[pedagogical-safety|psikolojik güvenlik]] ve değerlendirme koşulları reddedilir. Çözümlemede makale bir ajanın tutabileceği üç duruş ortaya koyar — uzman, karakter ve Maieutik — ve Maieutik başarısızlık kipini bildirir: hiç yanıt vermeden öğretmek üzere kurulmuş bir ajan öğrencileri hüsrana uğratmıştır. Bu bir tasarım çerçevesidir, sonuç çalışması değil. Yazarlar araştırma için hiç veri toplanmadığını ve bildirilen konuşlandırmanın öğretmenin kendi gözlemleriyle okunan bir pilot olduğunu belirtir.
 
 Simüle hastaların, kendileri için tasarlandıkları duyuşsal çıktılara ulaşıp ulaşmadığı ayrı bir sorudur. [[ismail-affective-domain-ai-healthcare-review-2026|YZ destekli sağlık eğitiminde duyuşsal alan üzerine bir derleme]], literatürün küçük olduğunu ve sonuçların çoğunlukla [[self-report-measures|öz bildirime dayalı]] güven olduğunu, gözlemlenen iletişimi ölçen çalışmaların ise az olduğunu bulmaktadır.
+
+Simülasyon temelli eczacılık eğitimi üzerine anlatısal bir derleme, üretken YZ’yi yeni bir kip olarak değil mevcut simülasyonun üzerinde bir güçlendirici katman olarak konumlandırır [[john-currie-pharmacy-simulation-ai-2027|John ve Currie]]. Kestirimci, üretken ve ajan araçlar bu katman içinde farklı riskler taşır. Derlemenin kanıtı, mimarisinin en ayrıntılı olduğu yerde en incedir: simüle edilmiş performanstan işyeri performansına aktarım, gösterilmiş bir sonuç değil tasarımın öncülüdür.
 
 ## Yaygın yanlış anlamalar
 

@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Dil Öğrenimi
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T17:15:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-support-reading-comprehension]
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ Tasarım niteliği, kullanım sıklığı değil, öğretmen tarafından oluştu
 **GenAI dil bilgisi öğretimi, yorum yoluyla değil revizyon yoluyla işler.** 88 Etiyopyalı EFL öğrencisiyle yürütülen on haftalık bir yarı deneyde, taslak–istek–yansıt–revize döngüleri dil bilgisini (η² = 0,499) ve genel yazmayı yükseltmiş, istek metni içerik geri bildirimini yasaklamasına rağmen içerik puanları da artmıştır ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa ve Abo, 2026]]).
 
 Aynı sohbet robotunu kullanan öğrenenler dil bilgisi öğrenimini aynı biçimde düzenlemez. 55 Çinli EFL [[undergraduate-education|lisans]] öğrencisiyle on haftalık bir DeepSeek modülünde, üç bilişsel-motivasyonel profil farklı strateji ağları üretmiştir: yüksek faydalı-yük grubu kapalı bir açık–izleme–örtük–geri bildirim döngüsü işletmiş, yüksek yük grubu örtük pratik ile düzeltici geri bildirim arasında döngü kurmuş ve küçük bir düşük yük grubu planlama merkezli kalmıştır ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang ve Hao, 2026]]). Yazarlar, hangi öğrenenlerin daha yapılandırılmış bir istem rutinine ihtiyaç duyduğuna karar vermek için algılanan zorluk ve ihtiyaç doyumu üzerine kısa yoklamalar önermektedir.
+
+Dil öğrenimi için YZ ajanları üzerine SSCI dizinli 263 çalışmanın kapsam belirleme derlemesi, 2023'ten sonra yayınların keskin biçimde arttığını ve diyalog sistemleri ile akıllı özel ders asistanlarından üretken, geri bildirim odaklı ajanlara kaydığını bulur ([[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra ve Jaliliy]]). Tasarım ve geliştirme çalışmaları deneysel olanlardan 172'ye 99 ile daha fazladır ve incelenen dillerde 219 kayıtla İngilizce baskındır. Alan, araçlarını öğrenmesinden daha ayrıntılı belgelemektedir.
 
 ## Dil öğretmenleri için sonuçlar
 

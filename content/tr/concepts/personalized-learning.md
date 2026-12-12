@@ -1,7 +1,7 @@
 ---
 title: Kişiselleştirilmiş Öğrenme
 created: "2026-10-14T21:30:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:56:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/personalized-learning
-source_updated: "2026-11-23T09:46:14-05:00"
+source_updated: "2026-11-30T08:26:04-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -114,6 +114,8 @@ Dördüncü eksen, bireysel öğrenen yerine *hedef kitle*dir: [[bespoke-industr
 Kişiselleştirme, bir insan sunucunun önüne geçebilir: geniş çapta bir çevrimiçi kursa katılan öğrenciler (493 katılımcı) YZ tarafından üretilmiş kişiselleştirilmiş videoları, kişiselleştirilmemiş insan kayıtlı videoların üzerinde sıraladı (ortalama sıra 2,26’ya karşı 2,69) ve %88,4’ü bir kişiselleştirilmiş videoyu birinci sıraya yerleştirdi; insan kayıtlı videolar için bu oran %73,8 idi ([[personalized-ai-generated-videos-preference-2026|Tomlinson ve ark. (2026)]]).
 
 Kişiselleştirme ayrıca üç öğrenen değişkenini gerçek bir ikinci dil platformunda tek bir hatta birleştirebilir: [[gharahighehi-personalized-second-language-learner-preferences-2026|Gharahighehi ve ark. (2026)]], 7.346 öğrenenin NedBox günlükleri üzerinde tercih, yeterlik ve etkileşim modellerini birleştirir. Materyalleri hafif EASE önericiyle sıralar (AUROC 0,955), ilk 10’u DeepIRT yeterlik tahminleriyle yeniden sıralar (en iyi MCC 0,34) ve bir sağkalım ormanının yüksek bırakma riski işaretlediği öğeleri filtreler (C-index 0,662). Her öğrenenin giriş zorluğu, doğru yanıtın tahmini olasılığının 0,75’e en yakın olduğu düzeye ayarlanır.
+
+Kişiselleştirme sisteminin okuduğu tercih, kendi ürettiği bir tercih olabilir. 61 mühendislik öğrencisiyle yapılan iki laboratuvar deneyinde, benzer önerilere duyulan tercih katılımcılara sunulmuş olanı izlemiştir: doğruluk odaklı olmayan kohortta medyan 4,5, doğru sıralanmış iki kohortta ise 6,0. Tercih sorusunu görevden sonra değil önce sormak da sonucu değiştirmiştir: 15 ve 16 kişilik kohortlarda 6,0’a karşı 3,0. Belirtilen tercihe uyarlanan bir [[recommender-systems-and-learning-paths|öneri sistemi]], kısmen yarattığı maruziyete uyum sağlamaktadır ([[songer-choice-diversity-educational-recommender-systems-2024|Songer ve Yamamoto, 2024]]).
 
 **Üretici YZ, öğrenme stilleri sorusunu yeniden açıyor ama onu çözmüyor.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela ve Kodagoda (2026)]], Üretici YZ'yi VARK, Kolb, Felder-Silverman ve Honey & Mumford modelleriyle eşleştiren 41 çalışmayı gözden geçirdi ve değerin, sabit bir stil tercihini eşleştirmekte değil, çok kipli esneklikte — aynı içeriğin birden çok biçimde aynı anda sunulmasında — olduğunu buldu. Derleme ayrıca öğrenme stili kuramlarının sağlam ampirik kanıttan yoksun olduğuna dair uzun süredir dile getirilen eleştiriyi de kaydeder.
 

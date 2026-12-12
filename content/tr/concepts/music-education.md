@@ -1,7 +1,7 @@
 ---
 title: Müzik Eğitimi
 created: "2026-11-16T20:55:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:13:42-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, faculty developers]
 level: [k 12, higher ed]
 confidence: medium
 translation_of: concepts/music-education
-source_updated: "2026-11-16T20:55:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -35,11 +35,11 @@ connected_articles: [musical-education-ai-digital-transformation-2026, ai-feedba
 
 ## Giriş
 
-Müzik, genellikle ayrı anlatılan iki YZ hikâyesinin kesişiminde oturur. Biri ekonomiktir: kayıtlı müzik, büyük dil modelleri gelmeden çok önce maddesellikten çıkarılmış ve değersizleştirilmişti ve üretken ses, yeni bir model üretmek yerine bozuk bir değer modelini uzatır. Diğeri pedagojiktir: perde, ritim ve analiz ölçülebilirdir, bu da müziği otomatik geri bildire olağandışı derecede açık, ölçülebilenin neyin öğretildiği olduğu varsayımına ise olağandışı derecede savunaz kılar. Aşağıdaki çalışmalar küçüktür ve çoğunlukla tek kurstan oluşur; bu yüzden onları disiplin çapında etki büyüklüklerinden çok mekanizmalarla ilgili vaka kanıtı olarak ele alın.
+Müzik, genellikle ayrı anlatılan iki YZ hikâyesinin kesişiminde oturur. Biri ekonomiktir: kayıtlı müzik, büyük dil modelleri gelmeden çok önce maddesellikten çıkarılmış ve değersizleştirilmişti ve üretken ses, yeni bir model üretmek yerine bozuk bir değer modelini uzatır. Diğeri pedagojiktir: perde, ritim ve analiz ölçülebilirdir, bu da müziği otomatik geri bildire olağandışı derecede açık, ölçülebilenin neyin öğretildiği olduğu varsayımına ise olağandışı derecede savunmasız kılar. Aşağıdaki çalışmalar küçüktür ve çoğunlukla tek kurstan oluşur; bu yüzden onları disiplin çapında etki büyüklüklerinden çok mekanizmalarla ilgili vaka kanıtı olarak ele alın.
 
 ## Üretken modellerin müzik çalışmasını değiştirdikleri
 
-[[musical-education-ai-digital-transformation-2026|Briot (2026)]] önce ekonomiyi haritalar: kayıtlı müziğin birim başına değeri, üretken modeller ticarileşmeden çok önce yaklaşık iki mertebe düşmüştür ve akış başına ödemeler hâlâ \$0,003–\$0,005 civarındadır. Bu hesaba göre üretken YZ, çoktan bozuk olan bir değer modelini uzatır. Öğretim için önemli ayrımı o, özerk üreteçleri etkileşimli yardımcılar ayırır. Suno ve Udio gibi üreteçler, metinsel bir istekten yapısı opak ve kontrol edilemez, tarzca tutarlı tam parçalar üretir; müzisyenin kısıt dayattığı, niyetliliği elinde tuttuğu ve Continuator'ın bir çalanın tarzını gerçek zamanlı bir doğaçlama ortağı olarak öğrendiği FlowComposer ve Continuator gibi yardımcılar ise başkadır. Onun argümanına göre eğitim açısından verimli olan yalnızca ikinci tür; çünkü birincisi öğrencileri makine çıktısının tüketicileri konumuna yerleştirir. Önerdiği müfredat, üretimi ve dijital ses istasyonu yeterliliğini temel yetkinlikler yapar ve birlikte icrayı, ikameye en dirençli bedensel ve toplumsal boyut olarak savunur.
+[[musical-education-ai-digital-transformation-2026|Briot (2026)]] önce ekonomiyi haritalar: kayıtlı müziğin birim başına değeri, üretken modeller ticarileşmeden çok önce yaklaşık iki mertebe düşmüştür ve akış başına ödemeler hâlâ \$0,003–\$0,005 civarındadır. Bu hesaba göre üretken YZ, çoktan bozuk olan bir değer modelini uzatır. Öğretim açısından önemli olan ayrımı, özerk üreteçleri etkileşimli yardımcılardan ayırmasıdır. Suno ve Udio gibi üreteçler, metinsel bir istekten yapısı opak ve kontrol edilemez, tarzca tutarlı tam parçalar üretir; müzisyenin kısıt dayattığı, niyetliliği elinde tuttuğu ve Continuator'ın bir çalanın tarzını gerçek zamanlı bir doğaçlama ortağı olarak öğrendiği FlowComposer ve Continuator gibi yardımcılar ise başkadır. Onun argümanına göre eğitim açısından verimli olan yalnızca ikinci tür; çünkü birincisi öğrencileri makine çıktısının tüketicileri konumuna yerleştirir. Önerdiği müfredat, üretimi ve dijital ses istasyonu yeterliliğini temel yetkinlikler yapar ve birlikte icrayı, ikameye en dirençli bedensel ve toplumsal boyut olarak savunur.
 
 ## Geri bildirim, bedensellik ve kulak
 
@@ -59,7 +59,9 @@ Uyarlanabilir sistemler, bireysel pratiğin sağlayamadığı döngüyü vaat ed
 
 ## Angajman, motivasyon ve sınıf
 
-Sınıf çalışmaları, başarıdan çok motivasyon etrafında kümelenir. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang ve Tang (2026)]], dört Çin üniversitesinde 850 lisans müzik öğrencisine bir dönem boyunca beş kez anket uygulamış ve sınıf içi angajmanı, akışı ve öz algılanan müzikal duygusal zekâyı paralel büyüme süreçleri olarak modellemiştir; bu, kümedeki en güçlü tasarımdır ve yine öz bildirime dayanır. [[chatgpt-music-education-junior-high-2026|Weng ve Chiang (2026)]], 508 Tayvan ortaokulu öğrencisinden şarkı sözü öğrenimine yönelik ChatGPT tutumlarını şekillendirenleri sormuştur; bunu deneyimsel pazarlamanın Sense, Feel, Think, Act ve Relate boyutlarını [[technology-acceptance-model|teknoloji kabul modeli]]yle birleştirir. [[middle-school-genai-steam-interactions-2026|Zhao ve Li (2026)]], bir matematik-mühendislik ve bir matematik-müzik modülü olmak üzere iki STEAM modülü boyunca altı işbirlikçi grup içindeki on iki sekizinci sınıf öğrencisini gözlemlemiştir; en küçük örneklem ve kullanımın tek doğrudan gözlemidir.
+Sınıf çalışmaları, başarıdan çok motivasyon etrafında kümelenir. [[zhang-tang-ai-music-classroom-engagement-longitudinal-2026|Zhang ve Tang (2026)]], dört Çin üniversitesinde 850 [[undergraduate-education|lisans]] müzik öğrencisine bir dönem boyunca beş kez anket uygulamış ve sınıf içi angajmanı, akışı ve öz algılanan müzikal duygusal zekâyı paralel büyüme süreçleri olarak modellemiştir; bu, kümedeki en güçlü tasarımdır ve yine öz bildirime dayanır. [[chatgpt-music-education-junior-high-2026|Weng ve Chiang (2026)]], 508 Tayvan ortaokulu öğrencisinden şarkı sözü öğrenimine yönelik ChatGPT tutumlarını şekillendirenleri sormuştur; bunu deneyimsel pazarlamanın Sense, Feel, Think, Act ve Relate boyutlarını [[technology-acceptance-model|teknoloji kabul modeli]]yle birleştirir. [[middle-school-genai-steam-interactions-2026|Zhao ve Li (2026)]], bir matematik-mühendislik ve bir matematik-müzik modülü olmak üzere iki STEAM modülü boyunca altı işbirlikçi grup içindeki on iki sekizinci sınıf öğrencisini gözlemlemiştir; en küçük örneklem ve kullanımın tek doğrudan gözlemidir.
+
+**Kanıt tabanı, iddiaların hacminin ima ettiğinden daha küçük ve dardır.** Alandaki bir sistematik derleme, 2020 ile 2025 arasında yayımlanmış on ampirik çalışmayı kapsadı; bunların dokuzu MMAT'ta yüksek değerlendirildi, Çin üniversitelerinde yoğunlaştı ve nadiren birlikte sorulan iki soru arasında bölündü: YZ öğrenmeyi değiştiriyor mu ve öğrenciler onu kabul ediyor mu ([[you-ai-higher-music-education-systematic-review-2027|Zhang, 2027]]). Neredeyse her sonuç öz bildirime dayanır ve derlemenin vardığı sonuç koşulludur: kazanımlar, aracın ona ihtiyaç duyan bir göreve eşleştirildiği yerlerde ortaya çıkar. Kabul ise ölçülmüş faydadan çok öz yeterlik ve hazırbulunuşluğa bağlıydı.
 
 ## Müzik eğitmenleri için çıkarımlar
 

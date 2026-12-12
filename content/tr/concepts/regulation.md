@@ -1,7 +1,7 @@
 ---
 title: Eğitimde YZ Regülasyonu
 created: "2026-10-14T21:18:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:16:23-05:00"
 type: concept
 ethics: [equity-in-ai-education, ethics, privacy, pedagogical-safety]
 connected_faqs: [ai-guidance-children-under-13, institutional-ai-policy]
@@ -10,7 +10,7 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/regulation
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Regülasyon olgunluğu, YZ yayılımının tempoyu tutamamıştır. [[institutio
 **Açık, zamanlamanın yanı sıra bir kanıt açığıdır.** [[gutowski-hurley-genai-policy-legal-education-2025|Gutowski ve Hurley (2025)]] bir meslek sektörünü, yapabileceği bir kanıt tabanı olmadan zaman baskısı altında politika yapmak olarak nitelendirir: ABA onaylı ABD’li [[legal-education|hukuk fakültelerinin]] çoğu genel olarak yasaklayıcı tutum alırken takdir yetkisini bireysel öğretim elemanlarına bıraktı ve yazarlar, açıklama veya atıf uygulamasına ilişkin bir uzlaşı olmadığını ve ABA’nın 2024 politika anketine yalnızca ~%15’lik bir yanıt oranı bildirir. Onların normatif yanıtı — tutum ne olursa olsun net kılavuzlar, hüküm metninin hazırlanmasında [[stakeholders|ilgili tarafların]] katılımı ve esnek ve dönemsel olarak gözden geçirilecek biçimde tasarlanan yönetişim — [[crompton-governing-genai-higher-ed-delphi-2026|küresel Delphi uzlaşısıyla]] eşleşir; o da politika sürdürümünü bir kerelik bir görev değil, yinelenen bir kurumsal mekanizma olarak ele alır. [[coates-governing-academic-integrity-indicators-2025|Coates, Croucher ve Calderon (2025)]] ters bağımlılığı ekler: yönetişim reform programı, kurumsal gelişimin regülasyondan, kıyaslamadan ve kurumlar arası rekabetten gelen dış imkân olmadan büyük olasılıkla verim getirmeyeceği sonucuna varır; bu da kalite ve regülasyon kurumlarını — ve kurumlar arasında zorunlu kıldıkları karşılaştırmayı — iç yönetişim reformunun tuttuğu koşul haline getirir.
 
 [[edtech-platform|EdTech platformu]] gizlilik politikalarının bir denetimi, bu bağımlılığa somut bir örnek verir. 48 platform boyunca veri toplama nispeten iyi açıklandı (ortalama 2 üzerinden 1,81), buna karşılık YZ açıklaması (0,90) ve hesap verebilirlik (1,07) geride kaldı ve %33’ü görünür YZ özelliklerine rağmen anlamlı bir YZ açıklaması yapmadı; ABD [[k-12]] platformları genel olarak en yüksek puanı aldı (ABD [[higher-ed|yükseköğretiminin]] 5,50’sine karşılık M = 7,47) ancak YZ açıklaması veya hesap verebilirlikte hiçbir kazanım elde etmedi — yazarların sonucuna göre regülasyon yalnızca adlandırdığı şeyi yükseltir; bu nedenle uygulanabilir kurallar ve sağlama standartları, gönüllü taahhütler yerine [[privacy|gizlilik]]’yi yayılımın bir koşulu haline getirmek zorundadır ([[edtech-privacy-deferral-2026|Nair ve Greenstadt, 2026]]).
+
+Hangi ilkelerin bir mekanizma kazandığı, dış hukukun nerede belirli bir yükümlülük yarattığını izler. Almanya, Avusturya ve İsviçre’deki üniversitelerin 73 kurum çapında YZ politikası boyunca beş sorumlu YZ boyutu işlevselleştirme açısından keskin biçimde ayrışmıştır: şeffaflık %74,3, insan gözetimi %57,1, hesap verebilirlik %37,1 ve [[equity-in-ai-education|adalet]] %32,9. Egloffstein ve Heil bu eğimi hukukî bağlanmayla açıklar — bir bildirim yükümlülüğü şeffaflığı işlevselleştirmeyi ucuz kılar, GDPR Madde 22 ile AB YZ Yasası’nın otomatik değerlendirmeye ilişkin kuralları gözetime atıf yapılabilecek belirli bir yükümlülük verir; hesap verebilirlik ve adalet ise rol tanımlarına, itiraz prosedürlerine ve lisanslı araçlara ihtiyaç duyar. Bu, tasarımın sınayamadığı, gösterilmek yerine öne sürülen bir açıklamadır ([[egloffstein-assessment-ai-policies-2026|Egloffstein ve Heil, 2026]]).
 
 ## Bağlantılar
 

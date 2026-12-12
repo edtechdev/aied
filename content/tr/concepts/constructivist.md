@@ -2,14 +2,14 @@
 connected_resources: [vibes-diy]
 title: "Yapılandırmacılık"
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:19:30-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [active-learning, collaborative-learning, experiential-learning, learning-theories, scaffolding, self-regulated-learning]
 technology: [generative-ai]
 confidence: high
 translation_of: concepts/constructivist
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -125,4 +125,4 @@ Yapılandırmacılık, YZ okuryazarlığının kendisinin nasıl öğretildiğin
 
 - **“Yapılandırmacı öğretimi sorulan sorulardan tespit edebilirsiniz.”** Bir DeBERTa sınıflandırıcısı **olgusal bilgi aktarıcı sorularını %96,67 kesinlikle, kolaylaştırıcı soruları ise yalnızca %78,79 kesinlikle** sınıflandırdı ve **her model iki üst düzey rolü karıştırdı**. En çok önem taşıyan yapı, otomatik tespitin en kötü ele aldığı yapıdır.
 - **“Bir dersin yüzey özellikleri pedagojisini açığa çıkarır.”** Sınıflandırıcının başarısızlığı bir uygulama ayrıntısı değildir. Kolaylaştırıcı ve yapılandırmacı roller tam olarak zor vakalardır, çünkü öğretmenin öğrenenin düşüncesiyle ne yaptığıyla tanımlanırlar ve bu ilişki yalnızca soru metninden geri kazanılamaz.
-- **“Yapılandırmacılık, öğretmenin açıklamaması demektir.”** Kuram, öğrenmeyi öğrenenin deneyimden inşasında konumlandırır; bu doğrudan öğretimle uyumludur. Onu anlatmanın yasaklanması olarak ele almak, hem kuramı hem de çözümlü örnekler üzerine kanıtı yanlış okur.
+- **“Yapılandırmacılık, öğretmenin açıklamaması demektir.”** Kuram, öğrenmeyi öğrenenin deneyimden inşasında konumlandırır; bu doğrudan öğretimle uyumludur. Onu anlatmanın yasaklanması olarak ele almak, hem kuramı hem de [[worked-examples|çözümlü örnekler]] üzerine kanıtı yanlış okur.

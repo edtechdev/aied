@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-12T17:16:00-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Vibe coding’in son kullanıcı yazılım geliştirme vaadi, kimin geliştirebi
 ## Öğrenme, etkinlik ve aşırı bel bağlama riski
 
 Vibe coding, YZ uygulamayı otomatikleştirdiğinde neyin öğrenildiğine dair çekirdek soruları yeniden açar. Kullanıcı kodu okumadığından modelin davranışına güvenmek zorundadır — bu da vibe coding’i, YZ destekli programlamanın tamamına yayılan [[agency|öğrenen etkenliği]] ile [[cognitive-offloading|aşırı bel bağlama]] arasındaki gerilimin üst düzeyde mühim bir örneği yapar. Müfredatlar, uygulamayı öğretmekten YZ tarafından üretilen yapıtları yönlendirmeyi, doğrulamayı ve denetlemeyi öğretmeye doğru kaymaktadır (bkz. [[reshaping-cs-education-genai|lisans BT eğitimini yeniden şekillendirmek]] ve [[agentic-ai|etmen (ajant) yazılım mühendisliği]]). Vibe coding ayrıca öğrenenin epistemik konumunu değiştirir: başarı, kod yazmaktan çok niyeti kesin biçimde ifade etmeye ve davranışı hedeflere karşı değerlendirmeye bağlıdır; bu yetkinlikler geleneksel sözdizim ustalığından çok [[computational-thinking|hesapsal düşünme]] ve yapılandırılmış yazmaya yakındır.
+
+Öğrenme hedefi [[physics-education|fizik]] olduğunda öğrenci çalışması olarak ne sayılmalıdır? Kavramsal bir ön baskıda [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]], lise öğrencilerinin bir modeldeki ilişkileri belirlemesini, kod üretimini devretmesini ve sonucu alan bilgisine karşı sınamasını önerir. Bir öğretim elemanı bir öngörüyü, öğrencinin seçtiği testi ve bir tutarsızlığa ilişkin açıklamasını değerlendirebilir. Bunun aktarılabilir bir anlayış geliştirip geliştirmediği ise sınanmamıştır.
 
 İkinci bir sınır, inşanın kendisinde ortaya çıkar: kodlama engelini kaldırmak tanı yükünü olduğu gibi bırakabilir. İki mühendislik durum çalışmasında, bir öğretmen sade bir dille Gemini’yi isteyerek bir pil ısıl yönetim sisteminin ve üç ARQ protokolünün çalışan web [[simulation|simülasyonlarını]] birkaç saat içinde inşa etmiştir ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak ve ark. (2026)]]). Bir çoğaltılmış paket hatası, gerekli davranışı açıkça belirten bir istek dâhil, yinelenen isteklerden sağ çıkmıştır. Hata, öğretmen protokol davranışından yetersiz bir zaman aşımı aralığına vardığında düzeltilmiştir — arayüzün hiç açığa çıkarmadığı bir parametre. Hiçbir simülasyonun öğrenme üzerindeki etkisi ölçülmediğinden, bu anlatı etkililikten çok olanaklılığı göstermektedir.
 

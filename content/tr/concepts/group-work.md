@@ -1,7 +1,7 @@
 ---
 title: Grup Çalışması
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-11-29T16:21:37-05:00"
+updated: "2026-12-12T17:14:21-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -52,8 +52,8 @@ Grup çalışması, [[higher-ed|higher education]] yükseköğretim ve [[profess
 
 ## Grup çalışması neden tasarım gereği zordur
 
-- **Bedava çıkma ve sosyal tembellik.** Bazı üyeler katkılarını azaltır ve iş yükü daha angaje akranlara yeniden dağıtılır. Görev kapsamı, grup büyüklüğü ve [[writing-education|composition]] olasılığı artırır; hesap verebilirlik mekanizmaları ve grup öz-yeterliliği azaltır.
-- **Hesap verebilirlik yapısal olduğu kadar ilişkiseldir.** Grup değerlendirme çalışmalarından birinin yürütüldüğü Hong Kong’da, lisans öğrencileri sıklıkla kişilerarası ilişkileri korumak için bedava çıkışı bildirmemeyi seçmiş, sorunla yüzleşmek yerine işi kendileri tamamlarlardı. Öğrencilerin [[agency|öğrenen etkenliği]] bu nedenle notu peşinde koşarken çatışmadan kaçınma biçimini alabilir.
+- **Bedava çıkma ve sosyal tembellik.** Bazı üyeler katkılarını azaltır ve iş yükü daha angaje akranlara yeniden dağıtılır. Görev kapsamı, grup büyüklüğü ve kompozisyon olasılığı artırır; hesap verebilirlik mekanizmaları ve grup öz-yeterliliği azaltır.
+- **Hesap verebilirlik yapısal olduğu kadar ilişkiseldir.** Grup değerlendirme çalışmalarından birinin yürütüldüğü Hong Kong’da, [[undergraduate-education|lisans öğrencileri]] sıklıkla kişilerarası ilişkileri korumak için bedava çıkışı bildirmemeyi seçmiş, sorunla yüzleşmek yerine işi kendileri tamamlarlardı. Öğrencilerin [[agency|öğrenen etkenliği]] bu nedenle notu peşinde koşarken çatışmadan kaçınma biçimini alabilir.
 - **İşbirliği tasarlanmalıdır, varsayılmamalıdır.** Bir görev bağımsız alt görevlere bölünebildiği yerde öğrenciler bu yolu seçer ve grup, ortak bir entelektüel çabadan ziyade bir teslim biçimine dönüşür. [[chen-zou-genai-group-assessment-agency-2026|Chen ve Zou (2026)]], on beş grubun üçünün tam olarak bunu yaptığını buldu — işi bölerek, “bireysel platformlar” üzerinde çalışarak ve tutarlılık açık bir değerlendirme ölçütü olduğunda bile bireysel GenAI yeteneklerini asla bir araya getirmeyerek.
 - **Süreç karşı ürün.** Grup çalışması, süreç çıktıyla birlikte değerlendirildiğinde en güçlüdür; bu, tek bir final eseri yerine [[peer-assessment|akran değerlendirmesi]] veya diğer görünür ara adımlar gerektirir.
 - **[[equity-in-ai-education|Equity]] ve [[inclusive-learning|inclusion]].** Katkı normları, dil ve özgüven gruplar içinde eşitsiz dağılır. [[neurodivergent-computing-students|Nörofarklı öğrencilerin]] yapılandırılmış ödevler, küçük tutarlı ekipler ve açıkça tanımlanmış roller talep ettiğini bildirirler — “ortalama” öğrenen için sıklıkla inşa edilen YZ işbirliği araçlarının düzenli olarak karşılayamadığı gereksinimler.

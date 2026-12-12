@@ -1,7 +1,7 @@
 ---
 title: "Mesleki ve Teknik Eğitim"
 created: "2026-10-14T21:36:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:18:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/vocational-education
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-11T23:00:37-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,8 @@ Aracın artık yapabildiği her şeye göre biçimlenen bir müfredat, modernize
 - **Simülasyon, kıt rol oynayanı yutar.** [[astra-atco-training-simulator|Chew et al. (2026)]], hava trafik kontrolörü eğitimindeki bir kapasite kısıtını hedefler: simüle edilmiş bir hava sahasında hem pilot hem de kontrolör rolünü üstlenen uzmanlaşmış insan eğitmenler olan *simpilotlar*. ASTRA, senaryo karmaşıklığını korurken otonom [[llm|LLM]] tabanlı sim-pilotları yerine koyarak personel darlığını ortadan kaldırır ve ölçekte [[adaptive-learning|uyarlanabilir]] uygulamayı olanaklı kılar. Bu bir etki deneyi değil sistem betimlemesidir; ancak MTY'de YZ boyunca yinelenen bir mekanizmayı adlandırır: kıt girdi, karşı tarafı oynayan becerili bir insan olduğunda, bir aracı rolü üstlenebilir ve uygulamanın genişlemesine izin verebilir.
 
 - **Sürükleyici, aracı destekli proje işi tasarım yeteneğini yükseltebilir — seçici biçimde.** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al. (2027)]], dört boyutlu, beş aşamalı (keşif, öngörü, modelleme, iletişim, iyileştirme) bir model olarak AI-IVE-PBL'yi tanımlar; bu model Çin'deki bir meslek yüksekokulunun birinci sınıf iç mimarlık dersinde, LLM destekli dijital insan yardımcıyla VR'de yürütülür. 12 haftalık iki gruplu bir yarı deneysel tasarımda (63 geçerli yanıt; 31'e 32), ANCOVA altında sürükleyici-aracı koşulu tasarım yeteneğinde (η²p = .138) ve yaratıcılık yeteneğinde (η²p = .111) daha yüksek puan aldı; bilişsel katılım d = 0,90, [[student-engagement|davranışsal katılım]] d = 0,75, motivasyon d = 0,74, memnuniyet d = 0,69 ve bilişsel yük daha düşük (d = −0,52). Yenilikçi düşünme ve duygusal katılım anlamlılığa ulaşmadı; yazarlar bunu kökleşmiş bilişsel örüntülerde kısa vadeli tavanlara bağlıyor. Her sonuç [[self-report-measures|öz bildirime]] dayalı; ne tasarım eserleri ne de uzman değerlendirmeleri var. [[generative-ai|Üretici YZ]] artı XR hattının düşen tasarım [[self-efficacy|öz yeterliliği]] ve kör panelde avantaj üretmediği [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]] karşısında okunduğunda, fark donanımdan çok aşama yapısını ve [[rubrics|rubriği]] kimin elinde tuttuğuna bağlı görünüyor.
+
+- **Aşamalı bir protokol ilk denemeyi desteksiz tutar.** Tukeyev, Rysbek ve Mansurova (2026), tek bir meslek yüksekokulunda 22 eşleştirilmiş öğrenciyle Kazakça bir programlama dizisi üzerine pilot uygulama yaptı; sıralama desteksiz bir deneme, bir LLM'nin kodunun eleştirel doğrulanması ve yeni bir göreve bağımsız aktarımdan oluşuyordu ([[kazakh-programming-education-genai-2026|Tukeyev, Rysbek ve Mansurova, 2026]]). Resmî olarak kaydedilen puanlar 2,50 puan yükseldi, ancak dönemler farklı modülleri kapsıyordu ve eşzamanlı bir kontrol yoktu; bu nedenle yazarlar sonucu bir etki değil olanaklılık kanıtı olarak sunar.
 
 - **Değerlendirme, özgünlük sorununun en keskin olduğu yerdir.** [[ai-supported-oral-assessment-tvet-2026|Adams (2026)]], dört Seviye 3 Otomotiv ve bir Seviye 3 Mühendislik sınıfında denenmiş olan AkoVoice'u belgeler; sistem, YZ'nin rubrik kanıtı ortaya çıkarırken insan değerlendiricinin yargılaması üzerine tasarlanmıştır. Ankete katılan 33 öğrenenin 21'i (%64), ses görevinin gerçekçi olduğunu kabul etti ve aynı oran, görevin bildiklerini iletmenin açık bir yolunu sunduğunu söyledi; hiçbiri, gerçek zamanlı konuşmanın bu [[authentic-assessment|özgün değerlendirme]] için yazılı bir portfolyodan daha uygun olduğunu kabul etmedi. Özdeş sorular için sözcük sayıları öğrenenler arasında beş ila sekiz kat değişirken olgu temelli sorularda doğruluğu artırmadı ve 2 ila 13 sözcükle yanıt veren dokuz öğrenenin tamamı doğru işaretlendi; en kısa olan iki sözcüklü "3500 kgs" değer üzerinden eşleştirildi. Yakalama, depolama, YZ yargı taslağı ve öğretmen raporlamasından oluşan tam bir döngü, 8 GB ekran belleğine sahip tek bir Windows dizüstü bilgisayarında çevrim dışı olarak çalıştı (Mistral 7B via Ollama, faster-whisper, Chatterbox) ve wifi'nin çekilmediği çelik iskeletli bir atölyede aynı anda 12 öğreneye kadar değerlendirme yaptı; kayıtlar şifrelendi ve 90 gün sonra silindi. Makale, AB YZ Yasası'nın mesleki eğitimde öğrenme çıktılarını değerlendiren YZ'yi yüksek riskli saydığını, Yeni Zelanda'da ise sektöre özgü bir TVET çerçevesi olmadığını not eder.
 

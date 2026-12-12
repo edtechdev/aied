@@ -1,7 +1,7 @@
 ---
 title: Sözlü Değerlendirme
 created: "2026-10-14T22:05:00-04:00"
-updated: "2026-12-10T23:42:11-05:00"
+updated: "2026-12-12T17:20:35-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -54,6 +54,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 Sözlü değerlendirme en eski değerlendirme biçimlerinden biridir ve geçen yüzyılın çoğunda en az moda olanlardandır: ölçeklendirmesi zor, standartlaştırması zor, bir itiraz sürecinde savunması zor. [[generative-ai|Üretici YZ]] onun kaderini tersine çevirmiştir. Yazılı bir teslim bir model tarafından talep üzerine üretilebildiğinde, nesnenin değerlendirme değeri çöker ve dikkat kişinin değerlendirmesine kayar. Yabancı bir soruyu yüksek sesle, gerçek zamanlı yanıtlamak zorunda olan bir öğrenen, en azından gösterilebilir biçimde hazırdır ve düşünmektedir.
 
 Bu tersine dönüş artık araştırmada görünürdür, ancak eşit olmayan biçimde. Bazı çalışmalar sözlü sınavı [[academic-integrity|akademik dürüstlüğe]] bir politika yanıtı olarak ele alır, bazıları sözlü performansı ölçekte sunmak ya da notlamak için otomatik bir sistem tasarlar ve bazıları konuşmanın kendisinin anlayış hakkında ne gösterebileceğini ve gösteremeyeceğini sorar. Aşağıda bağlantılı sayfalar, sözlü değerlendirmelerin aslında ne kadar şey kanıtladığı konusunda anlaşmazlık halindedir. Birlikte okunduğunda, onlar için genellikle yapılandan daha dar ve daha savunulabilir bir iddiayı desteklerler.
+
+Buradaki konu değerlendirme biçimidir. İnsanlara iyi konuşmayı öğretmek — prova, koçluk, sunum tasarımı, tartışma — kendi kanıtı olan ayrı bir sorudur ve [[speaking-and-presentation|konuşma ve sunum]] sayfasında durur. İkisinin buluştuğu yer vivadır: sözlü değerlendirme aynı zamanda bir performanstır ve öğrencinin ona getirdiği kaygı, prova çalışmalarının ölçtüğü kaygının aynısıdır.
 
 ## Canlı bir performansın neyi belgeleyebileceği
 
@@ -112,6 +114,18 @@ Sözlünün bütünlük gerekçesi de zamanla sınırlıdır: [[corbin-ai-glasse
 - **Ölçek tavanı tasarım kısıtıdır.** 73 [[cs-education|bilgisayar bilimi]] eğitimcisiyle yapılan bir atölyede, sözlü ve etkileşimli değerlendirme bireysel anlayışın en güçlü mevcut kanıtı ve en ölçeklenemez çaresi olarak bildirilmiştir; katılımcıların tanımladığı hafifletmeler dağıtım ve örneklemedir: paylaşılan öğretim asistanı havuzları, bir [[summative-assessment|final sınavının]] altında ağırlıklandırılan [[peer-assessment|akran değerlendirmesi]] ve dönen bir öğrenci alt kümesini çağırma ([[computing-assessment-genai-workshop-report-2026|Akbar ve diğerleri, 2026]]).
 - **Görüşmeci iskele sağladığında makine notlamalı konuşma hoşgörülüdür.** [[challen-conversational-assessment-chat-exams-2026|Challen ve Zilles (2026)]], [[rubrics|rubrikten]] habersiz bir görüşmeciyi gizli bir değerlendiriciden ayırır; 40 girişimin habersiz yeniden notlanması yüzde 35 oranında hemfikir olmuş ve üst notu, dağıtımdaki değerlendiricinin yirmi kez verdiği yerde iki kez vermiştir.
 - Zamanlama yalnızca biçime değil tasarıma aittir. Tek gruplu, on beş haftalık bir Hazırlık Yılı çalışmasında CEFR A2–B1 düzeyindeki 54 öğrenci haftalık tartıştı ve 1., 4. ve son haftalarda dört puanlık sözlü argüman [[rubrics|rubriği]] ile notlandı. Cohen kappa 0,82 düzeyindeki iki puanlayıcı dört alanı ayrı ayrı puanladı, her biri 162 gözlem yaptı ve alanlar ayrıştı: iddia açıklığı 2,10’dan 2,78’e yükseldi, kanıt kullanımı 2,14–2,20 bandından hiç çıkmadı ve mantıksal örgütlenme 2,32’den 2,05’e düştü. Bir kez verilen sözlü sınav, dönemin o noktasında hangi alanlar hareket ediyorsa onu örnekler ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed ve ark., 2026]]).
+
+## Uygulama için çıkarımlar
+
+- **Eğitmenler.** Biçimi seçmeden önce sözlünün neyi belgelendirdiğine karar verin. Öğrencilerden bir yanıt seçmelerini isteyen bir görev tanımayı ölçer, tepkisel konuşmayı değil; biçim yapıdan çıkmalı, tersi değil.
+- **Ders koordinatörleri.** Biçimi vaat etmeden önce personel maliyetini fiyatlandırın. On beş öğrenci için dönem başına yirmi sekiz temas saati, vivaları nadir tutan aritmetiktir ve bu maliyeti düşüren YZ kullanımları, yargılayanlar değil, her öğrencinin kendi tesliminden öğretim elemanının gözden geçirmesi için soru üretenlerdir.
+- **Sınav yapanlar.** Örneklerken dört güvenilirlik koşulunu izleyin: birden fazla sorgulayıcı, kayda geçmiş ve denetlenebilir oturumlar, bir itiraz yolu ve danışmayan bir sertifikalandırıcı. Öğrencinin kendi işinden çekilen bir örneği incelemek savunulabilir; her şeyi kapsamak karşılanabilir değildir.
+- **Program yöneticileri.** Sözlü puanları bir moderasyon sorunu olarak ele alın. Ara sınavda ICC 0,73 ve finalde 0,60 olan eğitmen–model uyumu, kontrol edilmeden şubeler arasında karşılaştırabileceğiniz bir ölçek değildir.
+- **Akademik geliştiriciler.** Biçimi prova edin, onun hakkında güvence vermeyin. Bir savunmanın ürettiği kaygı toplumsal ve değerlendiricidir; bu yüzden öngörülebilir koşullar ve deneme oturumları, sınavın düşük riskli olduğuna dair genel bir hatırlatmadan daha fazlasını yapar.
+
+## Kanıtların ince olduğu yerler
+
+Buradaki neredeyse her tasarım, kendi seçilmiş örneklemiyle tek derslik bir pilottur ve biçimler teknolojide olduğu kadar risk düzeyinde de farklılaşır; bu da biçimi sonuçla karıştırır. Hiçbir çalışma öğrencileri dersin ötesinde izleyip sözlünün sonradan neler yapabildiklerini değiştirip değiştirmediğini görmez ve hiçbiri aynı kohortla aynı yapıya karşı iki biçimi sınamaz. Yanlılık ölçülmek yerine kataloglanır: cinsiyet, etnik köken, dil geçmişi ve engellilik boyunca zorluklar pratikten adlandırılır ve bu kümedeki hiçbir çalışma bunlardan herhangi biri için etki büyüklüğü bildirmez. Var olan güvenilirlik rakamları bir eşzamansız pilot ve bir mesleki denemeden gelir ve hiçbiri görevler, puanlayıcılar ve oturumlar arasında bir genellenebilirlik çalışması bildirmez; sertifikasyon için kullanılan bir puanın ihtiyaç duyacağı tasarım budur.
 
 ## Yaygın yanlış anlamalar
 

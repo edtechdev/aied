@@ -1,7 +1,7 @@
 ---
 title: "Öğretmen eğitimi"
 created: "2026-10-14T22:30:00-04:00"
-updated: "2026-12-10T23:59:56-05:00"
+updated: "2026-12-12T17:16:10-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -112,7 +112,11 @@ Matematik için çerçeve güdümlü üretici YZ mesleki gelişiminin en net ör
 
 İçerik ve inançların ötesinde, öğretmen hazırlığı ölçeklenen uygulamalı pratik için giderek artan biçimde **simüle edilmiş sınıflar** kullanır. [[educasim-cs1-instructional-practice|EducaSim]], ~20.000 öğrenciyi destekleyen bir CS1 kursunda eğitim gören öğretmenler için küçük grup bir bölümü simüle etmek üzere üretici öğrenci ajanları (personalar, kurs temelli hafızalar ve [[llm|büyük dil modelleri]]-hakim bir konuşma kahini) kullanır. 254 oturum boyunca isteğe bağlı bir hazırlık aracı olarak dağıtıldığında (ortalama ~16 dk), yapılandırılmış oturum sonrası geri bildirim (konuşma süresi istatistikleri, LLM tanımlı öğretim davranışları) ve öz yansıtma istemleriyle düşük maliyetli (\$0,05–\$0,10/oturum) rol yapma pratiği sağlar. Bu, [[simulating-students|öğrenci simülasyonu]] paradigmasını tamamlar: simüle edilmiş öğrenenler yalnızca değerlendirme değil, deneyimsel ve yüksek sıklıklı öğretmen hazırlığına hizmet eder; özellikle canlı koçluğun ölçeklenemediği devasa çevrimiçi kurslarda. Alana özgü bir örnek **Student GPT**'dir ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), yaygın oran-akıl yürütme yanlış kanılarına sahip bir ortaokul öğrencisini canlandıran özel bir ChatGPT sohbet robotu; öğretmen adayı ortaöğretim matematik öğretmenleri, bir yöntem dersinde bu yanlış kanıları düşük riskli, kişiselleştirilmiş etkileşimlerde teşhis etme ve telafi etme pratiği yaptı; bu, hafif [[generative-ai|üretici YZ]] rol yapmanın uygulamaya dayalı öğretimi nasıl destekleyebileceğini gösterir.
 
-37 öğretmen adayı ortaöğretim matematik ve fen öğretmeni, çok oyunculu bir dünyada yaklaşık iki saatlik iki oturum boyunca, öğrenci rolünden ortak analist rolüne geçebilen [[simulating-students|sanal öğrenci ajanlarıyla]] prova yaptı. 10 maddelik senaryo temelli bir bilgi ve beceri testinde ölçülü bir kazanım elde ettiler, t(35) = 2,40, d = 0,40; öğretme [[self-efficacy|öz yeterliliğinde]] ise d = 0,74 düzeyinde kazanım sağladılar. Karşılaştırma koşulu yoktu. Büyük sayı güvene ait, dolayısıyla bunu hazırlık olarak okuyan bir program daha kolay olan sonucu saymış olur ([[ke-role-fluid-ai-partnership-skills-2026|Ke ve ark. (2026)]]).
+Rol akıcı ortaklıklar üzerine bir çalışmada, 37 ortaöğretim matematik ve fen öğretmeni adayı, çok oyunculu bir dünyada yaklaşık iki saatlik iki oturum boyunca, öğrenci rolünden ortak analist rolüne geçebilen [[simulating-students|sanal öğrenci ajanlarıyla]] prova yaptı. 10 maddelik senaryo temelli bir bilgi ve beceri testinde ölçülü bir kazanım elde ettiler, t(35) = 2,40, d = 0,40; öğretme [[self-efficacy|öz yeterliliğinde]] ise d = 0,74 düzeyinde kazanım sağladılar. Karşılaştırma koşulu yoktu. Büyük sayı güvene ait, dolayısıyla bunu hazırlık olarak okuyan bir program daha kolay olan sonucu saymış olur ([[ke-role-fluid-ai-partnership-skills-2026|Ke ve ark. (2026)]]).
+
+İkinci bir çalışma nedeni ölçümde değil hazırlık tasarımında bulur. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya ve ark. (2026)]], YZ etkinlikleriyle beş haftalık bir hesaplamalı düşünme modülünü SQD2'ye göre haritaladı: 39 ilköğretim öğretmen adayı YZ araçlarını tekrar tekrar keşfetme, yansıtıcı tartışma ve işbirlikli tasarım deneyimi edindi, ancak çocuklara YZ öğrettikleri ya da öğrenen tepkilerini gördükleri hiçbir etkinlik yoktu. Kişisel YZ öğretme öz yeterliliği dokuz maddelik bir ölçekte 22,08'den 31,56'ya yükselirken, her iki sonuç beklentisi alt ölçeği de bir puandan az hareket etti ve hiçbiri anlamlı değildi. Yazarların yorumu, güvenin modülün deneyim sağladığı her yerde arttığı, sonuç beklentisinin — öğretmenin öğrencilerin ne öğrendiğini değiştirdiği inancının — ise modülün dışarıda bıraktığı döngü parçasını gerektirdiği yönündedir.
+
+42 çalışan öğretmenle Q metodolojisi, üretken YZ öğretim tasarımına girdiğinde kimin karar vermesi gerektiğine dair üç bakış açısı üretti ([[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]). İkisi, sınırlı görevlerin devredilmesini kabul ederken insan otoritesini korur; biri, nihai karardan vazgeçmeden YZ'yi yürütmede ilk hareket eden olarak ele alır. Üçü de değerlendirmenin ucuz bir iş olduğu fikrini reddetti; oysa birçok değerlendirme politikası örtük olarak bunu varsayar.
 
 ## Öğretim eğitimcileri için çıkarımlar
 

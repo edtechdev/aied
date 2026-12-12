@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: Eleştirel Düşünme
 created: "2026-10-14T22:20:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T17:26:09-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -11,7 +11,7 @@ connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/critical-thinking
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -115,12 +115,6 @@ Eleştirel düşünme; bilişsel talebi ayakta tutan YZ desteği tasarlamakla [[
 
 **Bilgi tabanındaki en büyük uzman derecelendirmeli kırılganlık eleştirel düşünmedir.** 30 uzman tarafından derecelendirilen 65 öğrenme süreci boyunca Eleştirel Düşünme ve Eleştirel-Analitik Düşünme, raporun en yüksek bozulma derecesini aldı (5 üzerinden ortalama 4,00; derecelendirenlerin %96’sı 3 veya üzerinde) ve iyileştirme eşiğin altında kaldı (2,40, %43) ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon ve ark., 2026]]). On sekiz üst düzey süreçten onu yalnızca kırılganlıkta fikir birliğine vardı; bunu rapor, bir ödünleşmeden ziyade tek taraflı risk olarak okumaktadır.
 
-## Yaygın yanlış anlamalar
-
-- **“Daha iyi bir istek metni daha iyi eleştirel düşünme üretir.”** **Yapısal diyalog denetimi, daha iyi bir istek metni değil**, bir safsata öğretmenini bir tartışma sohbet robotundan ayırır: işi, her turu **Toulmin tabanlı niyet algılamadan** geçirmek yapmıştır. Mekanizma, ifade biçimi değil etkileşim yapısıdır.
-- **“GenAI kullanımı eleştirel düşünmeyi doğrudan yükseltir.”** GenAI kullanımının **öz bildirimli** eleştirel düşünmeyle bağlantısı **neredeyse tamamen GenAI [[feedback-literacy|geri bildirim okuryazarlığı]] üzerinden** geçmiştir: **421 Çinli lisans öğrencisinde** geri bildirim okuryazarlığı ilişkinin **%71’ine** aracılık etmiştir. Yol, okuryazarlıktan geçmektedir.
-- **“Meta-analitik etki tek biçimlidir.”** **29 deney** boyunca GenAI üst düzey düşünmeyi orta düzeyde (**g = 0,609**), eleştirel düşünmeyi ise **ES = 0,691** ile yükseltmiştir. Heterojen müdahaleler üzerinden orta düzeyde birleşik etkiler belirli bir tasarımı değil, kategoriyi destekler.
-
 ## İki yol, tek net etki
 
 YZ kullanımının eleştirel düşünmeye yardımcı mı yoksa zarar mı verdiği, hangi mekanizmanın ölçüldüğüne bağlıdır. 31 çalışmayı ve 16.357 öğreneni birleştiren 2026 meta-analitik yapısal denklem modeli, **büyüklükleri neredeyse eşit olan iki dolaylı yolun zıt yönlerde koştuğunu** buldu: YZ kullanımı bağımlılığı artırdı ve bu eleştirel düşünmeyi düşürdü (β = −0,212); [[motivation|öğrenme motivasyonunu]] artırdı ve bu da onu yükseltti (β = +0,217). Yollar neredeyse tamamen birbirini götürdü — toplam dolaylı β = 0,004 — küçük bir pozitif doğrudan etki (β = 0,149) ve açıklanan varyansın %40’ını bıraktı.([[motivational-gain-trumping-cognitive-offloading-2026|Wang ve ark., 2026]])
@@ -130,3 +124,9 @@ O literatürdeki sıfır dereceli korelasyon anlamlı değildir (r = 0,156, %95 
 **Üçüncü bir yol katılımdan geçer ve yalnızca bazı okuryazarlık biçimleri için işler.** Yukarıdaki iki yol anlatısı, YZ kullanımının eleştirel düşünmeye bağımlılık ve motivasyon üzerinden etki ettiğini varsayar. Ma (2026) [[student-engagement|katılım]] üzerinden bir güzergâh ekler ve bunun seçici olduğunu gösterir. Sekiz haftalık bir dersten sonra 72 tasarım öğrencisiyle yapılan bir ankette, bileşik [[ai-literacy|YZ okuryazarlığı]] puanı eleştirel düşünmeye kısmen katılım yoluyla ulaşmış, dolaylı yol 0,113 iken doğrudan yol 0,285 olmuştur. Boyut düzeyinde yalnızca *farkındalık* tümüyle katılım üzerinden işlemiş; *değerlendirme* anlamlı bir dolaylı yolu olmayan doğrudan bir yol tutmuş, *kullanım* ise iki sonucu da hareket ettirmemiştir. Veriler tek ve küçük bir dersten kendinden bildirimlidir; bu da güzergâhın yerleşmiş sayılmasını engeller, ancak örüntü yolun bir dersin hangi okuryazarlık biçimini öğrettiğine bağlı olduğunu gösterir ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 Eleştirel düşünme ayrıca daha erken, bağımlılığın sonuçlarına değil bağımlılığa giden güzergâhta da işleyebilir. 1.178 Çinli üniversite öğrencisiyle yapılan bir ankette, kendinden bildirilen YZ bağlamı eleştirel düşüncesi, akademik stres ile bilişsel işi devretme motivasyonu arasındaki ilişkiyi zayıflatmıştır ([[li-academic-stress-ai-dependence-2026|Li ve Xu, 2026]]). YZ bağımlılığıyla koşullu dolaylı ilişki, düşük eleştirel düşünme puanlarında 0,138 iken yüksek puanlarda 0,046’ya düşmüştür. Ölçüm, YZ bilgisini sorgulama ve akıl yürütme üzerine düşünmeye ilişkin bildirilen eğilimleri yakalamış, gözlemlenen doğrulamayı değil; enine kesit tasarımı da sırayı sınanmamış bırakır.
+
+## Yaygın yanlış anlamalar
+
+- **“Daha iyi bir istek metni daha iyi eleştirel düşünme üretir.”** **Yapısal diyalog denetimi, daha iyi bir istek metni değil**, bir safsata öğretmenini bir tartışma sohbet robotundan ayırır: işi, her turu **Toulmin tabanlı niyet algılamadan** geçirmek yapmıştır. Mekanizma, ifade biçimi değil etkileşim yapısıdır.
+- **“GenAI kullanımı eleştirel düşünmeyi doğrudan yükseltir.”** GenAI kullanımının **öz bildirimli** eleştirel düşünmeyle bağlantısı **neredeyse tamamen GenAI [[feedback-literacy|geri bildirim okuryazarlığı]] üzerinden** geçmiştir: **421 Çinli lisans öğrencisinde** geri bildirim okuryazarlığı ilişkinin **%71’ine** aracılık etmiştir. Yol, okuryazarlıktan geçmektedir.
+- **“Meta-analitik etki tek biçimlidir.”** **29 deney** boyunca GenAI üst düzey düşünmeyi orta düzeyde (**g = 0,609**), eleştirel düşünmeyi ise **ES = 0,691** ile yükseltmiştir. Heterojen müdahaleler üzerinden orta düzeyde birleşik etkiler belirli bir tasarımı değil, kategoriyi destekler.

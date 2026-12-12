@@ -1,7 +1,7 @@
 ---
 title: Meslekler Eğitimi
 created: "2026-11-16T22:40:00-05:00"
-updated: "2026-11-21T17:00:00-05:00"
+updated: "2026-12-12T17:13:42-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -12,7 +12,7 @@ audience: [instructors, administrators, curriculum designers]
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Bu yapı, üretken yapay zekânın nasıl ortaya çıkacağını belirler. Makal
 Buradaki her meslek devredilemeyen bir yargıyı sertifikalandırır ve her biri artık o yargının icra edildiğini kanıtlamak zorundadır. Üç yanıt yinelenir. Birincisi kanıtı uygulamaya yaklaştırmaktır: OSCE istasyonları, klinik onay, stüdyo incelemesi, öğretim devriyesi. İkincisi üründen ziyade adayı izlemektir ki uzaktan gözetim ve sınav gözetimi buradan gelir ve hemşirelik literatürü bunun bedelini gözetim ve eşitlikte öder. Üçüncüsü kapının sorduğu şeyi değiştirmektir; [[assessment-validity|geçerlilik]] argümanına göre yanlış yapının sınavı, doğru yapının zor sınavından daha kötüdür.
 
 Mesleklerin disiplinlerin sahip olmadığı bir avantajı vardır: kapıyı yeniden tanımlamaya çağırabilecekleri dış bir organ. Karşılık gelen risk de vardır: kapı, araçtan daha yavaş hareket eder. İtalyan hukuk sınavı çalışması, bir mesleğin kendi kapısını tartışmak yerine bir modele karşı ölçtüğü en net örnektir.
+
+**Bazı mesleklerde raporun kendisi kanıttır.** Adli bilimler eğitimi, çoğu disiplinde bulunmayan bir kanıt kısıtı taşır: bir yeniden yapılandırmanın yazılı anlatımı başlı başına iş ürünüdür, bu yüzden akıcı bir belge bir taslak değil, kanıt hakkında bir iddiadır ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall ve Preece, 2026]]). Yazarlar, bunun adli programlarda üretken YZ'nin zayıflıklarını genel yükseköğretime kıyasla daha keskin, kullanımlarını ise daha dar kıldığını ve kabul edilebilir düzyazı üretebilen bir sisteme karşı ayakta kalan becerilerin yöntem gerekçelendirmesi ile kusur tespiti olduğunu savunur. Makale bir deneme değil, bir derlemedir.
 
 ## Profesyonel Programlar İçin Çıkarımlar
 

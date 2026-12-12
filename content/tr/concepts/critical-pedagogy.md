@@ -1,7 +1,7 @@
 ---
 title: "Eleştirel Pedagoji"
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T17:18:40-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ Eleştirel pedagoji, [[critical-thinking|eleştirel düşünme]] ten farklıdır
 - **Uyumdan insanın gelişmesine.** Sosyalist–hümanist bir derleme, YZ okuryazarlığını uyumdan dönüşüme taşıyarak “AIgemony” — YZ’nin kurumsal güç asimetrilerini pekiştirmesi — ile görünmez insan etiketleme emeğinin “hayalet işini” adlandırır ve sahiplenme kiplerinin (“having”) yerine etkin katılımın “var olma” kipini (“being”) teşvik eder ([[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose (2026)]]).
 - **Feminist ve adalet merkezli YZ.** YZ’ye feminist bir yaklaşım adaleti kârın önüne koyar, bilginin niteliği ve mülkiyeti, [[differential-effects-across-learner-groups|YZ’den kimin yararlandığı]] ve sistemler başarısız olduğunda kimin sorumlu olduğuna dair eleştirel sorular sorar. Feminist [[pedagogy|pedagojiler]] çerçevesinde çerçevelenen eleştirel YZ okuryazarlığı çağrısında bulunur.([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]])
 - **Eleştirel bir okuryazarlık pratiği olarak YZ’ye direnmek.** Eleştirel YZ Okuryazarlığı (CAIL), “YZ’ye direnmeyi” kapsayabilir — baskın söylemin öne sürdüğü kaçınılmazlığı ve teknoloji çözümcülüğünü reddeden, bunun yerine alternatif gelecekleri düşleyen diyalojik, [[collaborative-learning|işbirlikçi]] pedagojiler aracılığıyla ortak [[agency|öğrenen etkenliği]] etkenliği besleyen bir duruş.([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
-- **Eleştirel YZ okuryazarlığı pedagojisi olarak [[multimodal|çok kipli YZ]] [[writing-education|kompozisyon]].** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss ve ark. (2026)]], 22 on birinci sınıf öğrencisinin seçtikleri YZ [[ethics|etik]] konuları üzerine video hizmet duyuruları bestelediği bir sınıf ünitesini belgeler; gözetim, [[privacy|veri izni]] ve algoritmik suçlamayı ses, görüntü, metin ve kendi bedenlerinden inşa edilmiş 90 saniye ile 3 dakika arası filmlere çevirirler. Eleştirel Posthümanist Okuryazarlık çerçevesinden bakıldığında, çalışma siyasi duruşu uygulamada gösterir: yedi filmin tümünde zarar, kötücül bir araçtan değil, düğümlenmiş insan–makine sorumluluğundan doğmuştur ve öğrenciler bir katılımcının gençliğin “her türden güvenilirliğinden bütünüyle yoksun” olduğu biçimdeki itirazına rağmen yine de [[agency|öğrenen etkenliği]] üzerinden kapanmıştır — “çözüm elimizin altında.” Yazarlar, yaratıcı ve [[collaborative-learning|işbirlikçi]] kompozisyonun kendisinin bir eleştirel YZ okuryazarlığı biçimi olduğunu ve bireysel olarak ölçülebilir performansı öngören mevcut YZ okuryazarlığı ölçekleri ile yetkinlik çerçevelerinin bunu sistematik biçimde dışladığını savunur.
+- **Eleştirel YZ okuryazarlığı pedagojisi olarak [[multimodal|çok kipli YZ]] [[composition|kompozisyon]].** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss ve ark. (2026)]], 22 on birinci sınıf öğrencisinin seçtikleri YZ [[ethics|etik]] konuları üzerine video hizmet duyuruları bestelediği bir sınıf ünitesini belgeler; gözetim, [[privacy|veri izni]] ve algoritmik suçlamayı ses, görüntü, metin ve kendi bedenlerinden inşa edilmiş 90 saniye ile 3 dakika arası filmlere çevirirler. Eleştirel Posthümanist Okuryazarlık çerçevesinden bakıldığında, çalışma siyasi duruşu uygulamada gösterir: yedi filmin tümünde zarar, kötücül bir araçtan değil, düğümlenmiş insan–makine sorumluluğundan doğmuştur. Öğrenciler yine de [[agency|öğrenen etkenliği]] üzerinden kapanmıştır; biri çözümün ellerinin altında olduğunu söylemiştir. Bir katılımcı, gençliğin “her türden güvenilirliğinden bütünüyle yoksun” olduğunu savunarak buna itiraz etmiştir. Yazarlar, yaratıcı ve [[collaborative-learning|işbirlikçi]] kompozisyonun kendisinin bir eleştirel YZ okuryazarlığı biçimi olduğunu ve bireysel olarak ölçülebilir performansı öngören mevcut YZ okuryazarlığı ölçekleri ile yetkinlik çerçevelerinin bunu sistematik biçimde dışladığını savunur.
 - **Epistemik yetkiyi yeniden dağıtmak.** Topluluk temelli YZ öğrenmesi, YZ [[student-engagement|etkileşimini]] öğrenenlerin yaşanmış ve topluluk epistemolojilerine dayandırarak YZ sistemlerinin yetkili bilgi kaynağı olarak konumlandırılmasına meydan okur.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) Bu, epistemik [[llm-training-and-fine-tuning|ince ayarı]], yetkinin yeniden dağıtımını ve [[situated-learning|durumsal]] ayırt etmeyi kapsar.
 - **Eleştirel etkileşim kural değil, istisnadır.** Romanya’da bir ortaöğretim alt düzey çalışmasında 42 sınıf bölümünden 15’i (%35,71) YZ bağımlı, 16’sı (%38,10) YZ geliştirilmiş olup yalnızca 11’i (%26,19) YZ eleştirel çıkmıştır — bu durum [[voicu-ai-interpretive-cognition-ssh-2026|Voicu’nun (2026)]] yorumsal özerklik için altı kontrol noktalı gelişimsel-eleştirel modelini gerekçelendirmektedir.
 - **Kaynak sınırı altında eleştirel pratik olarak dijital aracılık.** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole (2026)]], Eleştirel Dijital Pedagojiyi Güney’in dekolonyal epistemolojileriyle birlikte Güney Afrika’daki Tarihsel Olarak Dezavantajlı Kurumlarda [[educational-development|akademik gelişime]] uygular; burada geliştiriciler kurumsal YZ söylemini “kötü okullardan gelen bizim öğrencilerimiz için” ne anlama geldiği sorusundan süzgeçten geçirir. Onların aracılığıı kolaylaştırma değil müdahaledir — araçları benimsemek değil sorgulamak, neyin kazanıldığını ve kimin emeğinin yok olduğunu sormak ve bağlamı bir tasarım tercihi değil, epistemik bir ilke olarak ele almaktır. Yazarın analitik katkısı, [[digital-divide|dijital eşitsizliği]] **algoritmik kolonyallikten** ayırması ve Adams’ı izleyerek YZ’yi dekolonileştirme çağrılarının mecaz değil maddi kalması gerektiğini savunmasıdır.
@@ -94,6 +94,8 @@ Eleştirel pedagoji altında eğitimciler, YZ becerilerinin tarafsız aktarıcı
 **Araştırmacılar için**
 
 - Sınıflardaki etkileşim kiplerinin dağılımını bildirin, yalnızca ortalama kullanımı değil; çünkü ortalama, herhangi bir eleştirel pratiğin var olup olmadığını gizler.
+
+Eleştirel YZ okuryazarlığı bu pedagojik duruşu özellikle YZ sistemlerine uygular; sınıf pratikleri ve kanıtlar için [[critical-ai-literacy|eleştirel YZ okuryazarlığı]] sayfasına bakın.
 
 ## Yaygın yanlış anlamalar
 

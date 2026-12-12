@@ -1,7 +1,7 @@
 ---
 title: Edtech Platformu
 created: "2026-10-14T07:28:00-04:00"
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:14:06-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [online-teaching-and-learning]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [designing-educational-ai-software]
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 translation_of: concepts/edtech-platform
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-04T14:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Dokuz ülkeden 211 eğitimciyle kurulmuş 2026 tarihli bir tipolojiden gelen nad
 - **Özel mülk platformlar** araştırma için engeller yaratır: [[adaptive-learning|Uyarlanabilir öğrenme]] deneylerini çoğaltmak veya genişletmek isteyen araştırmacılar genellikle küçük sayıda kapalı platformla sınırlıdır.
 - **Açık platformlar** bu engeli düşürür. **OATutor**, ITS ilkeleri üzerine kurulu ilk açık kaynaklı uyarlanabilir özel ders sistemidir — Creative Commons cebir içerik kütüphanesi, [[knowledge-tracing|bilgi i̇zleme]] ustalık tahmini ve yerleşik A/B testi içeren, MIT lisanslı bir kod tabanı — araştırmacıların çatallamasına, denemeler yapmasına ve uçtan uca sistemin tamamını yayımlamasına olanak tanır. ([[oatutor-open-source-adaptive-tutor-2023|Pardos, 2023]])
 - **Şeffaflık ön yüklüdür.** 48 platform politikasının aynı denetiminde veri toplama ve üçüncü taraflarla paylaşım nispeten iyi açıklanırken YZ’ye özgü açıklama ve hesap verebilirlik geride kalmış; 48 platformun 16’sı (%33), görünür YZ özelliklerine rağmen anlamlı bir YZ açıklaması yapmamıştır ([[edtech-privacy-deferral-2026|Nair ve Greenstadt, 2026]]).
+
+- **Açıklık yalnızca araştırma kolaylığı olarak değil, benimseme olarak da görünür.** Öğrenme yönetim sistemleri içindeki YZ üzerine 43 çalışma boyunca uygulamaların %44,4’üne Moodle ev sahipliği yapmıştır; yazarlar bunu Moodle’ın REST API’lerine ve LTI desteğine bağlar; Canvas ve Blackboard ise çoğunlukla kurumsal analitik API’leri üzerinden girmiştir ([[moreno-guaicha-ai-lms-systematic-review-2026|Moreno-Guaicha ve ark., 2026]]).
 
 - **LMS API’si, oyunla bütünleşen bir platformun neyi değerlendirebileceğini sınırlar.** Blackboard içeriğinden oynanabilir bir dünya üreten bir hiper oyunlaştırma piloti, çoktan seçmeli veya açık uçlu soruları görüntüleyememiştir; çünkü öğrenci kapsamlı belirteçler hiçbir soru içeriği döndürmemiş ve çalışma zamanı yanıtlarını göndermek üzere hiçbir uç nokta bulunmamıştır ([[hypergamification-game-engine-lms|Yusubov ve ark., 2026]]).
 

@@ -1,13 +1,13 @@
 ---
 title: "Öğrenen Modellemesi ve Uyarlanabilir Öğretim"
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-12T18:12:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ Bu kavramlar, "bu öğrenen ne biliyor, ne hissediyor ve neye ihtiyaç duyuyor?"
 [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] çalışması, inançlı temsilin en karmaşık model ailesini gerektirmediğini gösterir: zengin telemetri yerine kurs içeriği–etkileşim özelliklerinden oluşturulan hafif, doğal olarak yorumlanabilir bir karar ağacı öğrenci modeli — büyük ölçekli çevrimiçi [[cs-education|programming]] kurslarında modül düzeyinde ilerlemeyi öngörür (%85–91 doğruluk) ve ilgisiz riskli, ilgisiz-ama-başarılı ile ilgili yüksek performanslı [[student-engagement|engagement]] profillerini ayırır; bu da ölçekte [[learning-analytics|öğrenme analitiği]] erken uyarısını destekler.
 
 Öngörücü bir öğrenen modeli, iz verisi yerine kayıt yapısına dayanabilir: TRACE her dönemi derslerin sırasız bir sepeti olarak kodlar ve ders kümesi ile notları birlikte öngörerek not tahmin hatasını 0,1339 MAE'ye — yalnızca nota dayalı bir modelin %46,4 altına — düşürür; 5.326 öğrenci ve on yıl üzerinden ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+Öznitelik kümesi bir ön işleme adımı değil, kendi başına bir modelleme kararıdır. Open University’nin ders etkileşim günlüklerinde (28.785 öğrenci, 22 ders), bir dersin kaynaklarını son aşamada ortalama 286,91 kaynağın 20’sine indirmek yalnızca bunları genetik bir arama seçtiğinde işe yaramıştır. Beş seçicili bir oylama topluluğu erken ve son aşamalarda tüm kaynakları kullanan temel çizginin en az %2 altında kalırken, genetik seçici bu temel çizgiyi %5 ile %10 arasında geçmiştir. Genetik yol aynı zamanda bir dersin sonunda yaklaşık %70 dört sınıflı doğruluğa ulaşmış, başlangıçta bu oran kabaca %50 olmuştur ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu ve Remolar (2026)]]). Aynı günlükler üzerinde çalıştırılan iki seçim yöntemi hangi kaynak türlerinin önemli olduğuna dair farklı görüşler üretmiştir; dolayısıyla bir öğrenen modelinin öznitelikleri dersin yapısı kadar seçicinin varsayımlarını da taşır.
 
 Öğrenci modelleri ayrıca tamamen davranışsal izlerden oluşturulabilir ve yine de uyarlamayı destekleyebilir. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]], 315 çevrimiçi öğrenenin VERA'da 822 ekolojik model kurarken ürettiği tıklama akışlarından — herhangi bir demografik veya bağlamsal veri olmadan — Gözlem, İnşa ve Keşif olmak üzere üç katılım profili türetti ve bu profillerin model kalitesini öngördüğünü gösterdi (Keşif en karmaşık ve çeşitli modelleri üretirken, Gözlem kopyalanmış özgün olmayan modellerle yoğunlaşır). Bu tür katılım düzeyinde karakterizasyonlar, [[adaptive-learning|adaptive-instruction]] katmanının geri bildirimi hedeflemek için tüketebileceği kaba taneli öğrenci modelleridir.
 

@@ -10,8 +10,8 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-11-29T08:55:00-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
+updated: "2026-12-12T17:19:43-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,10 @@ Kainth (2026), bir kararın itiraz edilebilir olup olmadığının herhangi bir 
 **Bir modelin neyi kullandığını söylemesi, veri kadar model ailesine de bağlıdır.** Tek bir kohort üzerinde yedi model boyunca [[hooshyar-responsible-trustworthy-educational-data-mining-2026|Hooshyar ve ark. (2026)]], sembolik yaklaşımların bilişsel ve [[motivation|motivasyonel]] etkenlere, alt-sembolik modellerin bilişsel yönlere, öğrenilmiş bilgiye ve cinsiyete yaslandığını, her ikisinin de üstbilişsel etkenleri büyük ölçüde gözden kaçırdığını, sinir-sembolik modelin ise daha bütünleşik bir küme kullandığını bulmuştur. Aynı öğrenciler ve aynı göstergeler, neyin önemli olduğuna dair farklı anlatılar üretmiştir; böylece [[learning-theories|öğrenme kuramıyla]] uyum, doğrulukla değil atıflarla ilgili bir iddiaya dönüşmektedir.
 
 Açıklamanın niteliğini sertifikalayan kullanılan ölçütler, uyumu ölçmez. 166 katılımcıyla yapılan önceden kaydedilmiş bir çalışmada üç dikkat dağıtma yöntemi (LIME, Grad-CAM, Guided Backpropagation) karşılaştırılmış; tatmin ve güven derecelendirmeleri koşullar arasında değişmezken, görev ölçüsü Grad-CAM’ı desteklemiş ve matematiksel sadakat ölçütleri Guided Backpropagation’ı desteklemiştir — üç kanıt ailesi üç farklı yöntemi göstermektedir ([[kares-xai-evaluation-alignment-2027|Kares ve ark., 2027]]). Bazı ölçüt–performans ilişkileri, ölçütün sertifikalandırmak için kullanıldığı yönün tersine işlemiştir. Bir sadakat puanı, modele ilişkin kanıttır; bir kullanıcının açıklamaya dayanarak hareket edip edemeyeceğine ilişkin kanıt değildir.
+
+Bir önerici açıklamalar taşıyıp yine de açıklamaların desteklemesi amaçlanan iddiada başarısız olabilir: tek dersli Moodle günlüklerinde yol temelli ve karşıolgusal açıklamalar sıralama kalitesini yüksek tutarken katalog düzeyindeki popülerlik yanlılığı adillik eğitimi ve çeşitlilik yeniden sıralamasından sonra da sürmüş ve karşıolgusal kararlılık yalnızca orta düzeyde kalmıştır ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Bir önerinin arkasındaki öznitelikleri adlandırmak, önerinin çekildiği havuzun adil olup olmadığı hakkında hiçbir şey söylemez.
+
+Test, bir açıklamaya güvenilip güvenilmediği değil, bir düzeltmeyi olanaklı kılıp kılmadığıdır. [[explanations-reduce-overreliance-decision-2023|Vasconcelos ve ark. (2023)]], vurgulanmış bir bölgeyi yazılı bir gerekçeyle karşılaştırmış ve vurgulamanın aşırı güveni orta düzey bir görevde 1,63 puan, zor bir görevde 1,632 puan azalttığını, belirgin hatanın zor koşulda aşırı güveni %0 ortalamaya çektiğini bulmuştur; katılımcıların tercih ettiği yazılı yol açıklaması ise daha az hareket etmiştir. Burada açıklama niteliği, gerekçenin akıcılığı değil, duruma karşı denetlenebilirliktir.
 
 ## Açıklanabilirliği hesap verebilirlik uygulaması olarak öğretmek
 

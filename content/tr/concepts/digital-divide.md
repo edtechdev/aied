@@ -1,6 +1,6 @@
 ---
 title: Dijital Uçurum
-updated: "2026-11-29T14:02:24-05:00"
+updated: "2026-12-12T17:16:00-05:00"
 created: "2026-10-14T22:40:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
@@ -9,7 +9,7 @@ ethics: [accessibility, equity-in-ai-education]
 confidence: high
 connected_resources: [public-ai-libraries]
 translation_of: concepts/digital-divide
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -91,12 +91,13 @@ Okulda yapılandırılmış YZ eğitimi psikolojik bir katalizördür ama biliş
 
 - **Bu uçurum internetinki kadar derin olmayabilir.** Her ülkenin 2025 üretken YZ kullanımını benzer toplam kullanıma sahip internet yılıyla eşleştiren çalışmada, eğitim uçurumu eşleştirilebilen 16 ülkenin 13’ünde daha küçük çıkmıştır ([[watanabe-genai-education-gap-europe-2026|Watanabe (2026)]]).
 - **Erişimin içinde bir yetenek katmanı yatar.** Kendi cebinden aylık 20 \$ abonelik ödeyen öğretim görevlileri, kurumlara ait ödemeli hesaplarda olan meslektaşlarına kıyasla daha fazla hata ve kısıtlı işlevsellik bildirmiştir; bu, aracın erişilebilir olup olmadığından çok ne yapabileceğiyle ilgili bir uçurumdur ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
+- Ücretli katman daha iyi bir yanıt satın alır, farklı bir hüküm değil; bir ders sohbet sunucusu ise aradaki farkı paylaşabilir. Bir felsefe dersinin çoktan seçmeli problem setlerinde, baştan sona ücretsiz kalan ChatGPT-3.5 C- ile C+ aralığında puan alırken ChatGPT-4 üç dönem boyunca A- ile A aralığında puan almıştır; en dar dönemde 16,25 puanlık bir fark. Yayımlanan bir yanıt tek bir abonelikten kayıtlı herkese hizmet ettiği için ücretli erişim uçurumu, bir kohortun teslim edebileceğini değil, bir öğrencinin tek başına üretebileceğini sınırlar ([[summative-assessment|özet değerlendirme]]) ([[wood-genai-online-summative-assessment-discord-2025|Wood, 2025]]).
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]], üçüncü düzeyi bir repertuvar yapısı özelliği olarak yeniden çerçeveler: YZ uçurumu, üretici YZ’nin ders kitapları, uzman kaynaklar ve doğrulama için toplumsal destekle birleştirildiği öğrenmeyle ilgili bir medya repertuvarı kurma fırsatındaki eşitsizliktir — yalnızca erişim ya da yetkinlik değil.
 
 ## İlgili kavramlarla bağlantılar
 
-Dijital uçurum, [[equity-in-ai-education|eşitlik]] araştırmalarının temel bir kaygısıdır; yapısal engelleri ele almada merkezi bir mekanizma olarak konumlandırılan [[ai-literacy|YZ okuryazarlığı]] ile ve algoritmik önyargının marjinalleştirilmiş grupları orantısız biçimde etkilemesi nedeniyle [[ethics|etik]] ile [[bias-mitigation|önyargı azaltma]] ile yakından bağlantılıdır. Erişim ve yetkinlik boşluklarının görünür olduğu ortamlar olarak [[ai-education|eğitimde yapay zeka]] ve [[higher-ed|yükseköğretim]] ile bağlantı kurar ve YZ ile şekillenen öğrenmeye kimin anlamlı biçimde katılabileceğini belirlediği ölçüde [[student-experience|öğrenci deneyimi]] ile ilişkilidir.
+Dijital uçurum, [[equity-in-ai-education|eşitlik]] araştırmalarının temel bir kaygısıdır; yapısal engelleri ele almada merkezi bir mekanizma olarak konumlandırılan [[ai-literacy|YZ okuryazarlığı]] ile ve algoritmik önyargının marjinalleştirilmiş grupları orantısız biçimde etkilemesi nedeniyle [[ethics|etik]] ile [[bias-mitigation|önyargı azaltma]] ile yakından bağlantılıdır. Erişim ve yetkinlik boşluklarının görünür olduğu ortamlar olarak [[ai-education|eğitimde yapay zeka]] ve [[higher-ed|yükseköğretim]] ile bağlantı kurar ve YZ ile şekillenen öğrenmeye kimin anlamlı biçimde katılabileceğini belirlediği ölçüde [[student-experience|öğrenci deneyimi]] ile ilişkilidir. Kırsal ve uzak okul eğitimi, bu boşlukların biriktiği ortamlardan biridir; bkz. [[rural-education|kırsal eğitim]].
 
 ## Uygulama için çıkarımlar
 
