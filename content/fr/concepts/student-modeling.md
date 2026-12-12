@@ -1,13 +1,13 @@
 ---
 title: "La modélisation de l'apprenant et l'enseignement adaptatif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-12T16:23:01-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ Ces concepts répondent à la question « que sait, que ressent et de quoi a bes
 L'étude de [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] montre qu'une représentation fidèle n'exige pas la famille de modèles la plus complexe : un modèle d'étudiant fondé sur un arbre de décision léger et intrinsèquement interprétable — construit à partir des caractéristiques d'interaction avec les contenus de cours plutôt qu'à partir d'une riche télémétrie — prédit la progression au niveau du module dans les grands cours en ligne de [[cs-education|programmation]] (85–91% d'exactitude) et distingue les profils d'[[student-engagement|engagement]] à risque et désengagé, désengagé mais performant, et engagé et performant, soutenant l'alerte précoce des [[learning-analytics|analytiques de l'apprentissage]] à grande échelle.
 
 Un modèle prédictif de l'apprenant peut reposer sur la structure de l'inscription plutôt que sur les données de traçage : TRACE encode chaque semestre comme un panier non ordonné de cours et prédit conjointement l'ensemble des cours et les notes, réduisant l'erreur de prédiction des notes à 0.1339 de MAE — 46.4% sous un modèle fondé uniquement sur les notes — sur 5,326 étudiants et dix ans ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+L'ensemble de variables est lui-même une décision de modélisation, et non une étape de prétraitement. Sur les journaux d'interaction de cours de la Open University (28,785 étudiants, 22 cours), réduire les ressources d'un cours à 20 sur une moyenne de 286.91 au stade final n'aidait que lorsqu'une recherche génétique les choisissait. Un ensemble de vote à cinq sélecteurs tombait d'au moins 2% sous la référence fondée sur toutes les ressources aux stades précoce et final, tandis que le sélecteur génétique dépassait cette référence de 5% à 10%. La voie génétique atteignait aussi environ 70% d'exactitude à quatre classes en fin de cours, contre environ 50% au début ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu et Remolar (2026)]]). Deux méthodes de sélection appliquées aux mêmes journaux produisaient des vues différentes de ce qui compte parmi les types de ressources, si bien que les variables d'un modèle d'apprenant portent les présupposés du sélecteur autant que la structure du cours.
 
 Les modèles d'étudiant peuvent aussi être construits à partir des seules traces comportementales et soutenir néanmoins l'adaptation. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] ont dérivé trois profils d'engagement — Observation, Construction et Exploration — des parcours de clics de 315 apprenants en ligne construisant 822 modèles écologiques dans VERA, sans aucune donnée démographique ou contextuelle, et ont montré que ces profils prédisent la qualité des modèles (l'Exploration produit les modèles les plus complexes et les plus diversifiés, tandis que l'Observation est dominée par des modèles copiés plutôt qu'originaux). De telles caractérisations au niveau de l'engagement sont les modèles d'étudiant grossiers que la couche d'[[adaptive-learning|enseignement adaptatif]] peut consommer pour cibler la rétroaction.
 

@@ -1,7 +1,7 @@
 ---
 title: "Soutien aux étudiants et réussite"
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-12T16:21:31-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,7 +15,7 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -85,7 +85,9 @@ Ce qu'un canal de soutien par l'IA déplace mérite le même compte. Sur quatre 
 
 ## De la prédiction au soutien
 
-La prédiction du risque — systèmes d'alerte précoce, modèles d'abandon, classificateurs de risque — relève de l'[[learning-analytics|analytique de l'apprentissage]], et l'*analytique prédictive* est traitée comme la même chose. Les travaux de modélisation sont substantiels : des classificateurs supervisés identifient les étudiants avant leur retrait à partir des performances académiques, de données démographiques et de registres d'inscription ([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]]) ; un cadre à double couche combine les journaux comportementaux de Codeforces (n = 1 816) avec des données d'enquête psychographique issues de dix universités pour prédire l'attrition en programmation compétitive ([[predicting-attrition-competitive-programming|Alam et al., 2026]]) ; et une architecture fédérée prédit la performance et l'abandon à travers les institutions sans partager les données brutes des étudiants, atteignant une AUC de 0,918 sur OULAD contre 0,925 en centralisé ([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). Une vision d'« éducation de précision » étend cette logique aux jumeaux numériques des étudiants et à une « réussite étudiante préventive » ([[precision-education-student-digital-twins-2026|Han et al., 2026]]).
+La prédiction du risque — systèmes d'alerte précoce, modèles d'abandon, classificateurs de risque — relève de l'[[learning-analytics|analytique de l'apprentissage]], et l'*analytique prédictive* est traitée comme la même chose. Les travaux de modélisation sont substantiels : des classificateurs supervisés identifient les étudiants avant leur retrait à partir des performances académiques, de données démographiques et de registres d'inscription ([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]]) ; un cadre à double couche combine les journaux comportementaux de Codeforces (n = 1 816) avec des données d'enquête psychographique issues de dix universités pour prédire l'attrition en programmation compétitive ([[predicting-attrition-competitive-programming|Alam et al., 2026]]) ; et une architecture fédérée prédit la performance et l'abandon à travers les institutions sans partager les données brutes des étudiants, atteignant une AUC de 0,918 sur OULAD contre 0,925 en centralisé ([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). Une vision d'« éducation de précision » étend cette logique aux jumeaux numériques des étudiants et à une « réussite étudiante préventive » ([[precision-education-student-digital-twins-2026|Han et al., 2026]]). La prédiction peut aussi se passer entièrement de variables démographiques : sur les journaux de cours de la Open University (28 785 étudiants, 22 cours), une forêt aléatoire restreinte aux décomptes d'interactions avec les ressources atteignait environ 70 % d'exactitude sur quatre classes au stade final d'un cours, et les auteurs ont délibérément écarté les tables démographiques pour des raisons éthiques ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu et Remolar (2026)]]).
+
+L'arbitrage est net — les stades précoces se situaient près de 50 % d'exactitude —, si bien qu'un modèle sans variables démographiques est une option à moindre coût de gouvernance, et non un substitut équivalent.
 
 Ce qui relève *d'ici* est l'étape qui suit le score : l'**allocation du soutien**. Deux constats en fixent les limites. D'abord, la séparation entre classement et calibration — les modèles fédérés de risque ont conservé leur AUC sous décalage distributionnel tandis que leur calibration se dégradait fortement, si bien qu'un modèle qui classe encore correctement les étudiants peut se tromper sur la probabilité que chacun a besoin d'aide. Ensuite, l'étude sur les facteurs favorisants : une analyse Delphi internationale et une analyse AHP/SNAP sur le passage de l'analytique de l'apprentissage à l'intervention ont identifié sept facteurs favorisants et classé l'**orientation stratégique institutionnelle** au premier rang (priorité 0,2072) et comme le plus influent sur les autres (PageRank 0,2430), situant le goulot d'étranglement dans la planification institutionnelle plutôt que dans les modèles ([[learning-analytics-to-educational-interventions-2026|Svetec, Divjak & Kadoić, 2026]]). Le regroupement comportemental de 14 003 dossiers d'étudiants en six profils, rattachés à des objets d'apprentissage recommandés, est la couche de recommandation vers laquelle cela pointe ([[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem et al., 2026]]).
 

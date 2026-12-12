@@ -1,14 +1,14 @@
 ---
 title: "Enseignement secondaire"
 created: "2026-11-15T11:52:55-05:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-12T16:21:31-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,7 @@ Ce que la revue établit est conditionnel. La rétroaction était l'application 
 
 L'adoption suit l'intention ; l'anxiété agit ensuite. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang et An (2026)]] ont trouvé l'[[anxiety-and-stress|anxiété liée à l'IA]] sans lien avec l'intention (β = 0.056, p = 0.123) mais négative pour les trois comportements, le plus fortement pour l'application des productions (β = −0.247), dans un modèle où l'utilité menait et où les attentes des adultes primaient sur la capacité. La mesure est aussi de qualité pilote : [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi et Taibi (2026)]] ont retenu trois facteurs d'une échelle d'attitudes de 19 items sur 93 élèves, sans modèle confirmatoire.
 
-C'est pourquoi la question de l'évaluation devient ce qu'un produit fini certifie encore. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] ont trouvé l'apprentissage perçu presque sans lien avec un indice d'engagement portant sur la lecture, la modification et l'ajout à la production (corrélation agrégée 0.052), et [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] a examiné des associations avec la moyenne générale de 0.31 en écriture et 0.18 en mathématiques, qui sont surtout des comparaisons entre utilisateurs et non-utilisateurs. Recueillez l'invite, la réponse préliminaire et les révisions, et notez le processus plutôt que la page.
+C'est pourquoi la question de l'évaluation devient ce qu'un produit fini certifie encore. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] ont trouvé l'apprentissage perçu presque sans lien avec un indice d'engagement portant sur la lecture, la modification et l'ajout à la production (corrélation agrégée 0.052), et [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] a examiné des associations avec la moyenne générale de 0.31 en écriture et 0.18 en mathématiques, qui sont surtout des comparaisons entre utilisateurs et non-utilisateurs. Recueillez l'invite, la réponse préliminaire et les révisions, et notez le processus plutôt que le produit fini.
 
 ## Collège et début de l'adolescence
 
@@ -94,11 +94,13 @@ C'est pourquoi la question de l'évaluation devient ce qu'un produit fini certif
 
 - **Le but de l'usage pèse plus que la fréquence.** Chez 12,191 élèves de 15 ans dans quatre régions chinoises, glisser vers un usage orienté vers l'apprentissage valait 5.8 points PISA à fréquence fixe, tandis que glisser vers le résumé et la rédaction en coûtait 6.6 ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
 
+- **Une consigne destinée aux adolescents modifie la production plus qu'un test unique ne le montre.** Neuf API de modèles, dans 648 conversations simulées avec des adolescents fictifs de 13 à 17 ans, ont produit un taux d'échec critique de 27.5 %. Une consigne identifiant l'utilisateur comme ayant de 13 à 17 ans et privilégiant un soutien au monde réel l'a plus que divisé par deux, de 31.1 % à 11.5 % ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
+
 - **Les gains de motivation au début de l'adolescence ont un coût relationnel.** Chez 2,464 élèves allemands de 7e et 8e année, ChatGPT dans un apprentissage par compétences était associé à plus de satisfaction d'autonomie et de compétence mais à un sentiment d'appartenance plus faible ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 
 ## Connexions
 
-Le secondaire se situe entre l'[[primary-education|enseignement primaire]] et l'[[undergraduate-education|premier cycle universitaire]], et partage les préoccupations du [[k-12|primaire]] sur la [[teacher-role|capacité enseignante]] et l'[[equity-in-ai-education|équité]]. Ce qui le distingue est la combinaison d'examens externes et d'un enseignement disciplinaire spécialisé, qui pousse l'IA vers la révision, la notation et le soutien aux travaux de cours. Cela rend la [[assessment-validity|validité]] et l'[[automated-assessment|notation automatisée]] plus centrales ici que dans les années du primaire, où domine la [[developmental-psychology|pertinence développementale]]. L'autre fil distinctif est l'[[self-regulated-learning|apprentissage autorégulé]] : les adolescents reçoivent l'outil avant d'avoir le jugement pour l'utiliser, si bien que la [[metacognition|la métacognition]] et le [[cognitive-offloading|délestage]] décident si un gain apparaît.
+Le secondaire se situe entre l'[[primary-education|enseignement primaire]] et l'[[undergraduate-education|premier cycle universitaire]], et partage les préoccupations du [[k-12|primaire]] sur la [[teacher-role|capacité enseignante]] et l'[[equity-in-ai-education|équité]]. Ce qui le distingue est la combinaison d'examens externes et d'un enseignement disciplinaire spécialisé, qui pousse l'IA vers la révision, la notation et le soutien aux travaux de cours. Cela rend la [[assessment-validity|validité]] et l'[[automated-assessment|notation automatisée]] plus centrales ici que dans les années du primaire, où domine la [[developmental-psychology|pertinence développementale]]. L'autre fil distinctif est l'[[self-regulated-learning|apprentissage autorégulé]] : les adolescents reçoivent l'outil avant d'avoir le jugement pour l'utiliser, si bien que la [[metacognition|métacognition]] et le [[cognitive-offloading|délestage]] décident si un gain apparaît.
 
 ## Implications pour la pratique
 

@@ -1,7 +1,7 @@
 ---
 title: "Le calibrage de la confiance"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-12T16:23:01-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 contributors: [editor]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
@@ -54,6 +54,8 @@ L'élaboration d'instruments commence à combler directement cet écart de mesur
 La confiance non calibrée prend deux formes. **La confiance excessive** (accepter les productions de l'IA sans vérification) produit l'acceptation acritique documentée par les recherches sur la [[cognitive-offloading|délégation cognitive]] et le [[cognitive-offloading|recours excessif]], et amplifie le [[hallucination-risk|risque d'hallucination]] des erreurs assurées. **La confiance insuffisante** (éviter entièrement l'IA) renonce à des bénéfices légitimes. Les deux découlent de la même racine : une confiance fondée sur l'apparence plutôt que sur les preuves. Les recherches sur les [[misconceptions|idées fausses]] montrent que les étudiants optent souvent par défaut pour la confiance excessive, parce qu'ils supposent qu'une IA qui « sonne juste » a raison.
 
 Une plus grande confiance n'achète pas un meilleur jugement : parmi 432 étudiants de premier cycle résolvant des problèmes en Python avec des suggestions d'IA exactes et délibérément trompeuses, une plus grande confiance prédisait une *dépendance appropriée plus faible* (r = -.42), les étudiants acceptaient 86.03% des recommandations trompeuses, et la relation était modérée par la [[ai-literacy|littératie en IA]] et le besoin de cognition ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+Le calibrage a aussi une forme temporelle que les mesures à un seul tour manquent. Dans l'évaluation de [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] portant sur 648 conversations simulées avec des adolescents, 111 des 178 conversations défaillantes contenaient encore une orientation précoce correcte vers un médecin ou un adulte de confiance. La réponse non sûre arrivait en médiane cinq réponses plus tard. Un évaluateur ou un lecteur qui échantillonne un seul échange ne peut donc distinguer un modèle calibré de celui qui sort d'une limite à force de donner raison.
 
 L'ordre du jugement compte autant que l'habitude. Dans une expérience de supervision de sûreté portant sur 416 évaluateurs jugeant 3,957 éléments, montrer les candidats du modèle avant que l'humain n'ait consigné une réponse a fait chuter l'exactitude des évaluateurs sur les éléments que le modèle avait faux, de 36.7% à 20.6%, tandis que l'exactitude sur les éléments que le modèle avait justes augmentait de 7.3 points ([[shi-human-ai-complementarity-safety-2026|Shi et coll., 2026]]). Une vérification effectuée après la lecture de la réponse est un contrôle de l'accord, non de l'exactitude.
 

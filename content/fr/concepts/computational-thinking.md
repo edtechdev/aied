@@ -1,7 +1,7 @@
 ---
 title: "Pensée informatique"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-12T16:21:31-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,8 @@ Un objectif central pour la pensée informatique à l'ère de l'IA est de faire 
 Les nouvelles données probantes méta-analytiques affinent ce tableau. [[astor-computational-thinking-meta-review-2026|Une méta-revue de 128 revues systématiques sur la pensée informatique]] constate que le domaine converge vers une définition unifiée de la pensée informatique comme le raisonnement avec des modèles abstraits qui utilisent des étapes et des algorithmes computationnels pour résoudre des problèmes — précisément le type de pensée de construction de modèles (plutôt que de consommation de réponses) qu'exige l'apprentissage orienté vers la production. La [[tsingidou-ct-robotics-kindergarten-2026|recherche sur la robotique et la pensée informatique à la maternelle]] montre que même les jeunes enfants deviennent des producteurs par la construction ludique avec des robots, en utilisant l'apprentissage par problèmes, l'[[storytelling-in-education|narration]] et l'étayage — une première étape développementale vers le fait de voir la technologie comme quelque chose qu'on construit, et pas seulement qu'on fait fonctionner. Et la [[solving-vs-evaluating-genai-solutions|recherche sur l'évaluation et la critique]] démontre que la pensée informatique peut être exercée en jugeant et en déboguant des solutions d'IA défectueuses — une posture de producteur face aux productions de l'IA qui résiste au piège de la consommation passive.
 
 L'aboutissement pratique est que l'enseignement de la pensée informatique devrait être conçu pour que les apprenants *fabriquent des choses avec l'IA* — concevoir des modèles, construire des agents, élaborer des artefacts et critiquer les productions de l'IA — plutôt que de recevoir des solutions toutes faites. Cela approfondit à la fois la pensée informatique et l'[[ai-literacy|IA literacy]] en la rendant participative et créative plutôt que purement conceptuelle. Les enseignants ont à leur tour besoin d'un soutien pour passer de l'usage d'outils d'IA à la conception d'activités d'apprentissage enrichies par l'IA (voir [[teacher-role|rôle de l'enseignant]] et [[professional-training|formation professionnelle]]).
+
+La distinction CT 1.0 / CT 2.0 est une vérification de conception pour de tels cours. Le cadre proposé par Tedre et ses collègues en 2021 conserve le noyau fondé sur des règles — abstraction, décomposition, algorithmes — et y ajoute des pratiques guidées par les données : nettoyer et étiqueter des données, puis entraîner un modèle dans un but précis. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] ont construit un module de formation des enseignants de cinq semaines couvrant les deux moitiés à travers dix activités — Scratch et Zoombinis, un robot Finch, AI for Oceans de Code.org, Teachable Machine, des débriefings éthiques — et il a fortement accru la confiance de 39 futurs enseignants du primaire à enseigner l'IA tout en laissant inchangée leur conviction que l'enseignement change les résultats des élèves. Produire un modèle et apprendre à quelqu'un d'autre à en produire un se révèlent des compétences distinctes, et un module peut fournir la première sans toucher à la seconde.
 
 Réutiliser les modèles d'autrui relève de la même posture de producteur : mettre en œuvre un modèle d'IA publié — le sélectionner, l'installer, l'exécuter et le valider — peut s'enseigner comme une compétence structurée et apprenable, assortie d'une voie de repli pour chaque défaillance anticipée ; trois étudiants en licence de [[chemistry-education|chimie]] sans aucune formation en programmation ont ainsi reproduit et étendu un modèle de prédiction enzyme-substrat en quatre mois ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 
