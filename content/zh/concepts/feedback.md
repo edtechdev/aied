@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: 反馈
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:22-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -10,7 +10,7 @@ connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
 confidence: high
 translation_of: concepts/feedback
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,8 @@ AI 在三个有影响的方向上改变反馈，每一个都提高了其他侧�
 [[metacognitive-training-optimal-cognitive-offloading-2026|Ngai & Gilbert（2026）]]就反馈设计给出了一个与 AIED 直接相关的干净实验结果：**真实的、即时的、逐试次的、与学习者自己先前预测挂钩的反馈才是改变行为的东西——仅有预测或信念是不够的**。在他们的四组设计中，反馈加上先前的表现预测改善了校准与行为，而只有预测则毫无作用，再加一个明确的过度/不足自信标签也没有更多作用。LLM 还可以在此过程中充当校准伙伴：[[yasar-llms-iterative-pedagogical-design-2026|Yaşar 等人（2026）]]发现，在评分量规细化之后，LLM 在应用表现阈值时比一些人类评分者更一致——这对标准化会议与[[formative-assessment|形成性同伴反馈]]环境有用，模型在此帮助校准[[evaluative-judgment|评估性判断]]而非取代它。这与知识库的反馈系统观一致：反馈的力量在于对照学习者*自己*的估计弥合差距（提供—接收配对），有效的反馈应当是即时的、准确的、明确连接到学习者所预测的东西——这是 AI 反馈系统与[[feedback-literacy|反馈素养]]训练共同的设计原则。
 
 然而，努力并不自动地就是缺失的成分。在一项有 302 名美国成年人学习 Python 入门的预注册组间实验中，[[structured-reflection-ai-explanatory-feedback-2026|Asher、Gold 与 Carvalho（2025）]]把个性化的[[llm|Claude Sonnet 3.5]]解释性反馈与一个三步自我解释提示配对——对每一处错误代码段，正确代码做什么、学习者自己的尝试为何失败——而增加的反思没有带来任何收获。[[reflection|反思实践]]组花 4.1 分钟审阅反馈，而普通练习组为 2.1 分钟（t(267) = 11.30, p < .001），这使得只能做 2.0 道练习而非 3.4 道（t(267) = 8.20, p < .001）；每道题的价值两种情况下相同（反思 × 题号 OR = 1.03, z = 0.23, p = .486），因此普通练习以更高的掌握度收尾，79% 对 65%（d = .41），且在近[[transfer-of-learning|迁移]]、远迁移或代码评估题目上从未落后。反思也未兑现它瞄准的元认知收益：学习判断在各组间没有差异，练习条件的校准更好（不足自信 11 个点，对视频观看者过度自信 20 个点，d = −.93），报告的[[cognitive-offloading|分心]]也更少（d = −.80）——而反思者的反思平均只有 35 个词。作者的解读是，AI 反馈已经提供了自我解释通常所补充的[[scaffolding|支架]]——一条指出错误、解释正确方法并描述底层概念的信息，留给反思提示可做的事已经不多——而仍在学习陌生语法时写反思，与建立可迁移技能所需的多样化重复直接竞争。这在加工深度轴上为[[desirable-difficulties|可取的困难]]与[[productive-failure|生产性失败]]定位了一个边界条件：当努力驱动额外的提取、应用或比较时它才有回报，而当学习者已收到针对其具体错误的个性化解释时它就是冗余的。它还牵涉[[ai-feedback-quality|反馈质量]]如何与[[self-regulated-learning|接收]]互动：反馈越是详尽且有针对性，附加层能增值的空间就越窄，这使设计注意力从深化单个片段转向把稀缺的练习分钟花在题量、题目多样性与反思时机（如检测到平台期之时）上——该研究只检验了一种未经审核的增强，作者也指出这些变体仍待开放。
+
+一个要求更深反思的提示，能帮助学生调节自己的工作吗？[[mejeh-fromm-srl-adaptive-learning-feedback-2026|Mejeh 与 Fromm]]在一门概率与统计课程中跟踪了 194 名学生八周。适应性反馈的类型很少改变[[self-regulated-learning|自我调节学习]]各阶段之间的关系。学生自己选择打开哪些资源，而日志只记录每周对各类资源的接触，不计重复使用。在试用一个要求更深[[reflection|反思]]的提示时，要检查谁会打开它，以及他们在下一道题上做了什么。
 
 - **专注与[[adaptive-learning|适应性]]是反馈的两个可分维度。**对三门大学写作课中教师与 LLM 评语、按七种反馈专注类型的标注显示，多数模型几乎覆盖每种类型，但没有一个匹配教师在这些类型上的分布，也没有一个像专家教师那样跨草稿阶段改变其专注点（[[llm-feedback-focus-adaptivity-student-writing-2026|Almousa 等人，2026]]）。
 - **聚合收益可能掩盖相互抵消的变动。**三个月的 WISE Agent 反馈、260 名中国六年级学生，总批判性思维倾向分数没有变化（t=-0.854, p=0.394），但求真性（Truth-seeking）上升（p<0.001）而认知成熟度（Cognitive Maturity）下降（p=0.019）——作者把这一下滑解读为学生正在重新校准被高估的理解。（[[ai-feedback-critical-thinking-writing-2026|Zhu 等人（2026）]]）

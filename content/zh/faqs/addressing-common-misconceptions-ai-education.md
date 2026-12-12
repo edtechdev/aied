@@ -1,7 +1,7 @@
 ---
 title: "我们应当如何纠正人们对教育中人工智能的常见误解？"
 created: "2026-09-22T19:51:00-04:00"
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-12-12T12:20:57-05:00"
 type: faq
 foundations: [ai-literacy, cognitive-offloading, reducing-ai-misuse, teacher-role, teacher-ai-competency, misconceptions]
 pedagogy: [refutation-text]
@@ -11,10 +11,10 @@ ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
-connected_faqs: [top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
+connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]
 connected_podcasts: [confident-and-wrong-misconceptions]
 connected_videos: [ai-myths-in-education]
-source_updated: "2026-11-18T16:55:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_of: faqs/addressing-common-misconceptions-ai-education
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]

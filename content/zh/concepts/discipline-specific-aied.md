@@ -1,13 +1,13 @@
 ---
 title: "学科中的 AIED"
 created: "2026-08-16T09:41:18-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:24:08-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -25,19 +25,19 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **学科中的 AIED（AIEd in the Disciplines）** —— 把人工智能应用于特定学科内的教与学，其中每个学科独有的教学法、方法、理论与关切塑造了 AI 如何被设计、使用与评估。本概览不把 [[ai-education|教育中的 AI]] 当作单一 generic 现象，而是组织本知识库的学科专用覆盖，并浮现贯穿学科领域 AIEd 研究的横贯性主题。
+> **学科中的 AIED（AIEd in the Disciplines）** —— 把[[ai-technologies|人工智能]]应用于特定学科内的教与学，其中每个学科独有的教学法、方法、理论与关切塑造了 AI 如何被设计、使用与评估。本概览不把 [[ai-education|教育中的 AI]] 当作单一 generic 现象，而是组织本知识库的学科专用覆盖，并浮现贯穿学科领域 AIEd 研究的横贯性主题。
 
 ## 值得思考的问题
 
 - 一个擅长对/错反馈的数学导师可能在人文领域失败，那里解释与署名比正确性更重要。你自己的学科如何定义什么算“好反馈”？
 - 一项对 560 名学生的研究发现，学科归属预测学生使用 [[generative-ai|生成式 AI]] 的频率与开放程度。为何一个学科会作为一个整体“活动系统”塑造 AI 使用 —— 而非 AI 是一把到处中立 的工具？
-- 被卸载给 AI 的“认知行为”是学科专用的：数学中是计算，计算机科学中是代码，写作中是作文。如果过度依赖在每个领域看起来都不同，你会在你的领域如何察觉它？
+- 被卸载给 AI 的“认知行为”是学科专用的：数学中是计算，计算机科学中是代码，写作中是[[composition|作文]]。如果过度依赖在每个领域看起来都不同，你会在你的领域如何察觉它？
 - 对一个签名教学法是动手[[virtual-labs|实验室]]工作、或解释性意义建构（而非 [[problem-solving|问题解决]]）的学科，AI 意味着什么？有没有哪个学科 AI 应扮演很小角色？
 - 若干学科 —— 法律、历史、艺术 —— 在 AI 教育研究中仍然稀薄。哪个学科的 AI 使用最值得关注，而该领域的好 AI 必须尊重什么通用工具所不尊重的东西？
 
 ## 引言
 
-教育中的 AI 在各学科间表现不同，因为每个领域有自己的签名教学法 —— 知识被建构、实践与教授的独特方式。在 [[math-education|数学]] 中出彩的 AI 导师可能在 [[humanities-education|人文]] 中失败，那里解释与署名比对错答案更重要。各学科页面被归入四个集群：[[humanities-education|人文与艺术]]、[[social-sciences-education|社会科学]]、[[stem-education|STEM]]，以及[[professions-education|专业领域]] —— 后者涵盖课程由执照、认证与受督导实践来安排的项目。学科专用 strand 从学校科目经专业培训延伸到工作室实践。该 strand 中有一个成员根本不是被教的学科：[[learning-sciences|学习科学]] 是环绕教育 AI 的研究领域，提供 AI 系统所操作化的机制以及评判它们的标准 —— 它取横贯视角，与本页的前提（学科内容是改变支持应为何事之物）相对。
+教育中的 AI 在各学科间表现不同，因为每个领域有自己的签名教学法 —— 知识被建构、实践与教授的独特方式。在 [[math-education|数学]] 中出彩的 AI 导师可能在 [[humanities-education|人文]] 中失败，那里解释与署名比对错答案更重要。各学科页面被归入四个集群：[[humanities-education|人文与艺术]]、[[social-sciences-education|社会科学]]、[[stem-education|STEM]]，以及[[professions-education|专业领域]]。另有一个[[writing-education|写作与传播]]组与它们并列，因为作文、创意写作、技术写作与口语表达几乎在每个项目中都被教授，而不在单一集群之内 —— 后者涵盖课程由执照、认证与受督导实践来安排的项目。学科专用 strand 从学校科目经专业培训延伸到工作室实践。该 strand 中有一个成员根本不是被教的学科：[[learning-sciences|学习科学]] 是环绕教育 AI 的研究领域，提供 AI 系统所操作化的机制以及评判它们的标准 —— 它取横贯视角，与本页的前提（学科内容是改变支持应为何事之物）相对。
 
 ## 学科专用概念
 
@@ -49,7 +49,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - **[[biology-education|生物教育]]** —— 实验室教学中的 AI、嵌入生物课程的 AI 素养、AI 时代的批判性思维，以及专门工具（物种识别、生物成像、预测建模）。
 - **[[cs-education|计算机科学教育]]** —— 用于代码生成、调试与新手编程支持的 AI。
 - **[[information-technology|信息技术]]** —— 计算的应用分支，让从业者准备好挑选、加固、管理与治理组织所运行的已部署系统：其分析单位是已部署的系统与从业者对它的判断，而计算机[[science-education|科学教育]]以程序与算法为对象。
-- **[[writing-education|写作教育]]** —— AI 辅助作文、自动作文评分与写作反馈。
+- **[[writing-education|写作教育]]** —— AI 辅助作文、自动作文评分与写作反馈。写作与传播这一组与四个学科集群并列，其页面按体裁分工：[[composition|写作]]面向一年级与通用写作课程，[[creative-writing|创意写作]]面向工作坊与技艺，[[technical-and-professional-writing|技术与专业写作]]面向实验报告、文档与职场体裁，[[speaking-and-presentation|口语表达与演示]]面向口头与多模态工作。
 - **[[language-learning|语言学习]]** —— 第二/外语中的 AI 对话者、[[speech-and-voice-technologies|发音反馈]]与会话练习。
 - **[[english-education|英语教育]]** —— 学术英语（EAP）与英语教学（EFL/ESL/L2）：学术英语语域、基于体裁的写作，以及英语专用的反馈与评估 —— 区别于一般语言学习与一般写作。
 - **[[stem-education|STEM 教育]]** —— 科学、技术、工程与数学的跨学科总括。
@@ -116,7 +116,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - **法律与[[legal-education|法律教育]]** —— 覆盖极少：[[llm-turing-test-italian-legal-exams-2026|大语言模型与意大利法律考试]]。
 - **心理学与咨询** —— 少有几篇 AI 教育文章：[[hawkins-feedback-literacy-ai-essay-writing|AI 反馈素养]]、[[critical-genai-use-predictors|批判性生成式 AI 使用]]、[[adaptive-virtual-patient-psychotherapy-training|虚拟病人心理治疗培训]]。
 - **历史** —— 只有零星文章：[[paternalistic-filter-llm-history-education|大语言模型与历史推理]]。
-- **体育教育** —— 迄今一项质性研究：16 名大学教师描述了一种*具身学科性的排斥效应*，主张 AI 无法提供身体纠正或默会知识，并报告院系的 AI 设备流向精英队伍而非普通班级（[[yang-pe-teachers-ai-perceptions-2026|Yang、Chen 与 Rao，2026]]）。
+- **体育教育** —— 迄今一项[[qualitative-research|质性]]研究：16 名大学教师描述了一种*具身学科性的排斥效应*，主张 AI 无法提供身体纠正或默会知识，并报告院系的 AI 设备流向精英队伍而非普通班级（[[yang-pe-teachers-ai-perceptions-2026|Yang、Chen 与 Rao，2026]]）。
 - **艺术（视觉艺术、设计、音乐、表演）** —— 新兴覆盖，如今按归属分拣：[[design-education|设计教育]]接手建筑、室内设计与文生图的工作室研究；[[music-education|音乐教育]]接手表演、听觉技能与录制音乐的经济学；[[arts-and-media-education|艺术与媒介教育]]保留视觉艺术、数字媒介与舞台技术，那里的证据最稀薄。
 
 这些代表性不足的学科将受益于专门的概念页与随知识库增长而追加的文章纳入。

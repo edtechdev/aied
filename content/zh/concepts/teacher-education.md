@@ -1,7 +1,7 @@
 ---
 title: 教师教育
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T14:35:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 pedagogy: [tpack]
 connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
-connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026, ozmen-teacher-pedagogical-decisions-genai-2026]
+connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026, ozmen-teacher-pedagogical-decisions-genai-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -126,6 +126,10 @@ connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-g
 除内容与信念之外，教师培养日益使用**模拟课堂**来提供可规模化的动手实践。[[educasim-cs1-instructional-practice|EducaSim]]使用生成式学生智能体（带有人设、以课程为依据的记忆，以及一个[[llm|大语言模型]]作评判的言语 oracle）为一门支持约 20,000 名学生的 CS1 课程中受训教师模拟一个小班。作为一个可选的准备工具，在 254 个会话中部署（平均约 16 分钟），它提供低成本（\$0.05–\$0.10/会话）的角色扮演练习，附带结构化的会后反馈（发言时长统计、LLM 识别的教学行为）与自我反思提示。它补充了[[simulating-students|模拟学生]]范式：模拟学习者不只服务于评价，也服务于体验式的、高频的教师准备，尤其在直播教练无法规模化的超大规模在线课程中。一个学科特定实例是**Student GPT**（[[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang 与 Zhang，2025]]），一个扮演持有常见比例推理迷思的初中生的定制 ChatGPT 聊天机器人；职前中学数学教师在方法课程内、在低风险且个性化的交互中练习诊断与补救这些迷思，展示了轻量级的[[generative-ai|GenAI]]角色扮演如何支持实践取向的教学。
 
 37 名职前中学数学与科学教师在多人虚拟世界中、分两次约两小时的会话，与[[simulating-students|模拟学生智能体]]进行了演练，这些智能体可以从学生角色切换到共同分析者角色。在一项 10 题的情境化知识与技能测验上，他们取得了小幅增益，t(35) = 2.40，d = 0.40；在教学[[self-efficacy|自我效能]]上，增益为 d = 0.74。该研究没有对照条件。更大的那个数值属于信心，因此一个把它读作培养成效的项目，计入的是更容易的那个结果（[[ke-role-fluid-ai-partnership-skills-2026|Ke 等（2026）]]）。
+
+另一项研究把原因定位在培养设计上，而不是测量工具上。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya 等（2026）]]用 SQD2 对照分析了一个为期五周、融入人工智能教育的计算思维模块：39 名职前小学教师在模块中反复探索人工智能工具、进行反思性讨论和协作设计，但没有任何活动让他们向儿童教授人工智能，也没有让他们看到学习者的反应。他们的人工智能教学效能感从 22.08 上升到 31.56（九题量表），而两个结果期望分量表的变动都不到 1 分，且均不显著。作者的理解是：模块在提供经验的地方，信心就增长；而结果期望——相信教学会改变学生的学习——需要模块所缺失的那部分循环。
+
+一项以 42 名在职教师为对象的 Q 方法研究，就生成式 AI 进入教学设计时应由谁来做决定，得出了三种观点（[[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]）。其中两种保留人的权威，同时接受把范围有限的任务委派出去；另一种则把 AI 视为执行环节的先行者，但不让渡最终决定权。三者都拒绝“评估是廉价工作”这一想法——而这恰恰是许多评估政策隐含的假设。
 
 ## 对教师教育者的意涵
 

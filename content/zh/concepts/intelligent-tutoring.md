@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: 智能辅导
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:21:44-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -201,6 +201,8 @@ ITS 领域已产出一批里程碑式系统（Cognitive Tutors、Andes、AutoTut
 两项新研究检验了由谁掌控帮助的时机，而两者都没有发现简单的胜负。在一项有 90 名学生的控制实验中，主动发起辅导相较被动支持没有带来平均增益（伪代码的 CT 熟练度增长 .14 对 .13，p = .81），并且与初始熟练度呈负向交互（β = −0.48）（[[rai-calibrating-tutor-initiation-2026|Rai et al.，2026]]）。一个决定学生何时可以打开 LLM 的强化学习策略，在无辅助后测中得 5.11 分，而无限制访问为 4.03 分（t(71) = 2.51，p = .014，d = 0.59），并且与完全无法访问没有显著差异（[[rotter-access-timing-scaffolding-2026|Rotter et al.，2026]]）。
 
 **掌握估计会继承模型所遗漏的一切。** 对 8,549 名学生两年的 MATHia 日志做贝叶斯知识追踪，追踪到初学阅读者与非初学阅读者在首次作答掌握度上的真实差距——.687 对 .776——并预测出大致相同的差距（[[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar 等人（2026）]]）。总体公平性指标看起来温和，统计均等为 -0.077，但诸如应用指数这样的单项技能产生了 26% 的预测差距。知识追踪模型并未制造这种劣势；它再现了一种它从未建模的阅读困难，而这已经足以让练习序列对那些学生而言是错误的。
+
+用 LLM 与文本转语音声音生成的对话式课程，以三种形式——师生、生生与师师——呈现给 222 名高中一年级学生（[[watanabe-dialogue-format-learner-characteristics-2026|Watanabe 等]]）。与学习者特征的交互只出现在动机上；理解评分并未随形式而异，且没有采用任何客观或延迟的测量。形式是一种设计变量，而非一条匹配规则。
 
 ## 常见误解
 

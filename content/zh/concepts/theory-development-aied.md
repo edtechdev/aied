@@ -1,7 +1,7 @@
 ---
 title: 教育人工智能中的理论发展
 created: "2026-08-22T07:08:19-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:22:22-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -90,7 +90,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 ## 推进既有理论
 
-另一些工作把现有理论延伸进 AI 情境，而非开创新的范式：[[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] 工作把 [[cognitive-offloading|cognitive-load theory]] 与减负教学整合为一个三层框架；[[dollinger-equitable-assessment-ai-2026|equitable assessment]] 在 GenAI 冲击下重新理论化 [[assessment|评估]]。[[reconceptualizing-community-inquiry-generative-ai|Ba、Gašević、Lim 与 Anderson（2026）]] 重新概念化 [[community-of-inquiry|Community of Inquiry]] 框架本身：他们不再把 GenAI 框定为工具、对话伙伴或一个推测性的"第四存在"，而是把它重新定位为一种*认识论条件*，重新配置认知存在、社会存在与 [[teacher-role|teaching]] 存在如何被实施、被见证与被治理——把 CoI 诸存在重构为人—GenAI 装配体的社会技术成就，并提出一个基于配置的启发式方法，其中 GenAI 的参与与探究质量通过人的责任而条件性地关联。其中许多属于概念框架工作（[[drummond-genai-business-schools-framework-2026|business-school frameworks]]、[[valid-student-simulation-llm-2026|valid simulation]]），把理论操作化以服务于实践。
+另一些工作把现有理论延伸进 AI 情境，而非开创新的范式：[[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] 工作把 [[cognitive-load-theory|认知负荷理论]] 与减负教学整合为一个三层框架；[[dollinger-equitable-assessment-ai-2026|equitable assessment]] 在 GenAI 冲击下重新理论化 [[assessment|评估]]。[[reconceptualizing-community-inquiry-generative-ai|Ba、Gašević、Lim 与 Anderson（2026）]] 重新概念化 [[community-of-inquiry|Community of Inquiry]] 框架本身：他们不再把 GenAI 框定为工具、对话伙伴或一个推测性的"第四存在"，而是把它重新定位为一种*认识论条件*，重新配置认知存在、社会存在与 [[teacher-role|teaching]] 存在如何被实施、被见证与被治理。他们把 CoI 诸存在重构为人—GenAI 装配体的社会技术成就，并提出一个基于配置的启发式方法，其中 GenAI 的参与与探究质量通过人的责任而条件性地关联。其中许多属于概念框架工作（[[drummond-genai-business-schools-framework-2026|business-school frameworks]]、[[valid-student-simulation-llm-2026|valid simulation]]），把理论操作化以服务于实践。
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin 与 Chang（2026）]] 扩展 [[self-regulated-learning|自我调节学习]] 与人机调节，命名学习者所治理的对象——标准、[[evaluative-judgment|评价性判断]]与控制授权——而不只是 AI 所做的。
 

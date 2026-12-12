@@ -1,7 +1,7 @@
 ---
 title: "教育层级"
 created: "2026-09-20T13:08:39-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:06-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -67,11 +67,11 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 ## AI 素养作为一个发展序列
 
-小学 AI 素养的四个组成部分，已经包含了研究生框架视为进阶的那些东西。在 25 项实证研究中，[[yim-ai-literacy-primary-schools-review-2025|Yim 与 Su（2025）]]发现与 AI 互动的数字素养出现在 19 项、计算思维出现在 10 项、AI 伦理出现在 10 项、批判性数据素养出现在 5 项。智能体出现在 15 项研究中，不插电活动出现在 3 项，因此最早的学段是通过制作并检视一个模型来教 AI，而不是通过使用它。
+小学 AI 素养的四个组成部分，已经包含了研究生框架视为进阶的那些东西。在 25 项实证研究中，[[yim-ai-literacy-primary-schools-review-2025|Yim 与 Su（2025）]]发现与 AI 互动的数字素养出现在 19 项、[[computational-thinking|计算思维]]出现在 10 项、[[ethics|AI 伦理]]出现在 10 项、批判性[[statistics-and-data-science-education|数据素养]]出现在 5 项。智能体出现在 15 项研究中，不插电活动出现在 3 项，因此最早的学段是通过制作并检视一个模型来教 AI，而不是通过使用它。
 
-到中学，这一构念变成时间压力下的判断。在 33 项研究中，每一个被测试的工具在生物学高阶题上都低于 20%，而 BingChat 与 Bard 在基础题上达到 92.11%（[[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca 等（2026）]]）。收益出现在学生比较并拒斥输出的地方，在学生把工作交给工具的地方则消退。学生自称学到了什么，几乎不反映他们拿输出做了什么：在一项有 1477 名受访者的研究中，感知学习与投入指数的相关系数为 0.052（[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 等（2026）]]）。
+到中学，这一构念变成时间压力下的判断。在 33 项研究中，每一个被测试的工具在[[biology-education|生物学]]高阶题上都低于 20%，而 BingChat 与 Bard 在基础题上达到 92.11%（[[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca 等（2026）]]）。收益出现在学生比较并拒斥输出的地方，在学生把工作交给工具的地方则消退。学生自称学到了什么，几乎不反映他们拿输出做了什么：在一项有 1477 名受访者的研究中，感知学习与投入指数的相关系数为 0.052（[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta 等（2026）]]）。
 
-在本科层级，关键的是素养而非伦理。在 304 名本科与研究生中，数字素养预测了自报的作业表现（β = 0.393），而伦理意识没有（β = −0.006）（[[kumar-chatgpt-academic-assignments-2025|Kumar 等（2025）]]）。到研究生学习，差距在于判断：研究生在伦理与学术自主上以 d = 1.47 领先本科生，而一旦伦理与自我调节进入模型，使用频率对能力的预测为 β = 0.030（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等（2026）]]）。研究生框架增加了元认知反思，这正是小学四维所缺的那一维（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi 等（2026）]]）。
+在本科层级，关键的是素养而非伦理。在 304 名本科与研究生中，数字素养预测了自报的作业表现（β = 0.393），而伦理意识没有（β = −0.006）（[[kumar-chatgpt-academic-assignments-2025|Kumar 等（2025）]]）。到研究生学习，差距在于判断：研究生在伦理与学术自主上以 d = 1.47 领先本科生，而一旦伦理与自我调节进入模型，使用频率对能力的预测为 β = 0.030（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova 等（2026）]]）。研究生框架增加了[[metacognition|元认知]]反思，这正是小学四维所缺的那一维（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi 等（2026）]]）。
 
 作为一个序列来读，这一连续体改变的是每个学段应当评估什么，而不是它应当教什么。小学的工作要求一件儿童能够解释的制品，中学的工作要求一个学生能够辩护的比较，研究生的工作要求一份说明哪些主张属于本人的陈述（[[academic-integrity|学术诚信]]）。在一端够用的工具，在另一端并不构成证据。
 
@@ -81,7 +81,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 **密集。** 高等教育是覆盖最广的学段：本页查阅的页面包括一项有 60 名工程学生的八周平台试验（[[ai-assisted-seminar-learning-information-literacy-2026|Huang (2026)]]）、一项针对 395 名教育管理者的调查（[[ai-adoption-readiness-ukraine-education-managers-2026|Kremen (2026)]]）、一项对 18 项非洲高等教育研究的元综合（[[data-privacy-ai-african-higher-education-2026|Duncan (2026)]]）和一项针对 420 名研究人员的博士生训练研究（[[ai-mediated-research-agency-formation-2026|Han and Liu (2026)]]）。小学和中学也带有结果证据。
 
-**稀薄，某些地方甚至缺失。** 本页查阅的页面完全没有报告学前学段任何关于儿童结果的研究；最近的证据是一项排除了面向儿童工具的教师意向调查（[[preschool-teachers-ai-behavioral-intention-2026|Duan (2026)]]）。初中主要以*拟议中的*设计和纵向研究的形式出现，而非报告的结果（[[ai-lms-middle-school-longitudinal|Etchie and Olutosin (2026)]]）。职业学段最强的证据是来自一门课程的 63 份 [[self-report-measures|自陈]]回应，其作者称需要重复验证（[[ai-ive-pbl-vocational-design-creativity-2026|Jin (2027)]]）。研究生证据是横断面的，反向路径模型比发展性模型拟合略好，因此从依赖到自主性降低的方向是被推断而非被确认的（[[ai-mediated-research-agency-formation-2026|Han and Liu (2026)]]）。本页查阅的内容没有报告 **adult learning（成人学习）**或 **special education（特殊教育）**作为学段的 AI 结果证据；它们在 [[adult-learning|成人学习者]] 和 [[special-education|特殊教育]] 上有各自的覆盖，本页不从学龄期发现中做推广来填补这一空白。
+**稀薄，某些地方甚至缺失。** 本页查阅的页面完全没有报告学前学段任何关于儿童结果的研究；最近的证据是一项排除了面向儿童工具的教师意向调查（[[preschool-teachers-ai-behavioral-intention-2026|Duan (2026)]]）。初中主要以*拟议中的*设计和[[longitudinal-research|纵向研究]]的形式出现，而非报告的结果（[[ai-lms-middle-school-longitudinal|Etchie and Olutosin (2026)]]）。职业学段最强的证据是来自一门课程的 63 份 [[self-report-measures|自陈]]回应，其作者称需要重复验证（[[ai-ive-pbl-vocational-design-creativity-2026|Jin (2027)]]）。研究生证据是横断面的，反向路径模型比发展性模型拟合略好，因此从依赖到自主性降低的方向是被推断而非被确认的（[[ai-mediated-research-agency-formation-2026|Han and Liu (2026)]]）。本页查阅的内容没有报告 **adult learning（成人学习）**或 **special education（特殊教育）**作为学段的 AI 结果证据；它们在 [[adult-learning|成人学习者]] 和 [[special-education|特殊教育]] 上有各自的覆盖，本页不从学龄期发现中做推广来填补这一空白。
 
 初中的结果现在有了：在 178 名印尼初中生中，文化嵌入的诊断任务预测了符号表现（β = 0.42）与投入（β = 0.37），且 AI 诊断画像与专家判断相符（ICC = 0.81）（[[culturally-embedded-ai-diagnostic-assessment-2026|Anggara 等（2026）]]）。
 

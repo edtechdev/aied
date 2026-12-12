@@ -1,7 +1,9 @@
 ---
 title: "使用人工智能真的能帮助我的学生学习吗？"
 created: "2026-09-22T19:41:09-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-12T12:20:57-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 type: faq
 weight: 90
 audience: [instructors]
@@ -11,7 +13,7 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_of: faqs/does-ai-help-students-learn
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]

@@ -1,7 +1,7 @@
 ---
 title: 课程设计
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:02-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## 引言
 
 课程设计处理的是项目层面教育的*内容*，与处理课程层面*方式*的 [[learning-design|学习设计]] 互为补充。本知识库中的文章探讨了 AI 如何重塑各学科的课程——从软件工程到建筑再到绿色教育——以及教育者如何设计既内嵌 AI 素养、又不牺牲学科根基的课程。
+
+一套用于 AI 辅助课程开发的架构，会记录哪些决定来自教师、哪些来自模型，以及每一项决定各自依据了什么证据（[[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]）。它的前提是：当一个模型依次触及学习目标、材料与评估时，会被侵蚀的是来源，而不是输出质量。该论文报告的是这套设计，并明确没有检验它是否能改进一门课程。
 
 ## 关键研究主题
 

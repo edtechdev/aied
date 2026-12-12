@@ -1,7 +1,7 @@
 ---
 title: 学习者自主性
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-10T17:43:16-05:00"
+updated: "2026-12-12T12:22:17-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -155,6 +155,8 @@ Bauschard 论证，在 AI 时代，自主性是错误的目标，因为这一构
 ## 近期证据
 
 一项 2026 年针对 30 名中国英语外语（EFL）教师的质性研究补充了一种事件层面的叙述：当教师在委派生成性工作的同时保留评价与决定的权威时，自主性得以保全；而当他们接受了自己无法论证其理由的输出时，自主性便被侵蚀。使用频率并不能预测这一模式；每日使用者描述了两条路径。该研究区分了 AI 辅助的决定（教师能够解释这一选择）与 AI 主导的决定（理由追随模型的输出），这使"自主性作为权威而非独立"的叙述更为锋利。参见 [[zu-teacher-autonomy-human-ai-efl-2026]]。
+
+一项对 19 名高等教育学生关于与生成式 AI 合作之叙述的伙伴关系编码发现，学习者主导的互动占据主导地位：602 条陈述中有 397 条描述学生设定任务并咨询模型，148 条描述模型主导，另有 57 个协作片段（[[porat-learner-genai-partnership-2027|Porat 等]]）。出现哪种模式，更多取决于作业的要求，而不是学生本人，因此对工作的主导权随任务而移动，而不是随人移动。
 
 ## 常见误解
 

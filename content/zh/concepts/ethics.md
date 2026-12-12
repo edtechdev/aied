@@ -1,7 +1,7 @@
 ---
 title: 伦理
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:21:01-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -10,7 +10,7 @@ confidence: high
 institutions: [governance, regulation]
 assessment: [academic-integrity]
 translation_of: concepts/ethics
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ connected_notebooks:
 - **规范框架不可互换。** 在 151 名西班牙[[undergraduate-education|本科生]]中，道德公平是打算在备考中使用大语言模型的必要条件（d = 0.338）却不是充分预测因子，而后果主义（β = 0.350）与义务论（β = 0.329）判断则是 — 学生应用若干规范框架（[[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella 等人（2026）]]）。
 - **一个共享的多维结构。** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 与 Sever]]的六个主题 — 横跨数据伦理、算法伦理与教学伦理 — 形成一个从基本原则（透明、问责、公平、自主）到行为结果的互联因果链，强调负责任的人工智能使用既取决于清晰的机构路线图，也取决于个人觉察。
 
-- **伦理显著性随教育层级上升。** [[licardo-students-ethical-challenges-genai-2026|Licardo 与 Šindić（2026）]]调查了 1,299 名横跨小学、中学与高等教育的斯洛文尼亚学生，发现对 GenAI 伦理挑战的感知重要性随层级单调上升。自评的 AI 知识与熟悉度没有增加任何可检测之物，因此组织伦理关切的是层级轴，而不是既有知识。
+- **伦理显著性随教育层级上升。** [[licardo-students-ethical-challenges-genai-2026|Licardo 与 Šindić（2026）]]调查了 1,299 名横跨小学、中学与高等教育的斯洛文尼亚学生，发现对 GenAI 伦理挑战的感知重要性随层级单调上升。自评的 AI 知识与熟悉度没有增加任何可检测之物，因此组织伦理关切的是层级轴，而不是[[prior-knowledge|既有知识]]。
 - 伦理问题随信任的增长而增多，而不是阻碍信任：对已经依赖该模型的职前教师而言，作者身份与问责变得更加紧迫。该研究把这种不适读作伦理判断的发展，因此关于"谁设计了什么"的不确定性上升，标志着伙伴关系中的一个阶段，而不是对采用的抗拒（[[chimwayange-teacher-genai-partnership-design-technology-2026|Chimwayange，2026]]）。
 
 ## 从原则到机构治理
@@ -90,7 +90,7 @@ connected_notebooks:
 - **伦理与数据治理作为使能者。** [[learning-analytics-to-educational-interventions-2026|Svetec、Divjak 与 Kadoić（2026）]]把伦理与数据治理确定为可信的、基于[[learning-analytics|学习分析]]的干预的七个使能者之一 — 把[[trust|可信性]]（伦理合规、数据安全、透明算法、教学效度）定位为其前提，没有它，数据驱动的教育变革就没有意义。
 - **一项对[[engineering-education|工程教育]]的[[meta-analysis-systematic-review|系统综述]]**发现，合乎伦理的人工智能指导主要面向学生并以合规为中心（围绕[[academic-integrity|学术诚信]]与披露），而对教师人工智能使用与机构责任的对等问责仍未发展 — 这一模式因工程在公共安全与[[well-being|幸福感（Well-Being）]]上的专业利害而加剧。（[[ethical-use-ai-engineering-education-review-2026|Osunbunmi (2026)]]）
 
-- **教师作为人工智能使用者提出自身的伦理。** 八个伦理考量领域 — 专业性、问责、透明、有效性、包容性、安全、情境契合，以及政策与资源 — 构成了教师使用人工智能进行反馈的框架，而 50 所排名最前的大学中只有 14 所有专门指导（[[luo-eaton-ai-student-feedback-ethics-2026|Luo 与 Eaton（2026）]]）。
+- **[[teacher-role|教师]]作为人工智能使用者提出自身的伦理。** 八个伦理考量领域 — 专业性、问责、透明、有效性、包容性、安全、情境契合，以及政策与资源 — 构成了教师使用人工智能进行反馈的框架，而 50 所排名最前的大学中只有 14 所有专门指导（[[luo-eaton-ai-student-feedback-ethics-2026|Luo 与 Eaton（2026）]]）。
 - **一个人工智能教育伦理的整合价值框架。** [[agarwal-ethical-values-norms-aied-2026|Agarwal 等人（2026）]] — 一项对 25 篇文章的[[meta-analysis-systematic-review|系统综述]] — 把碎片化的伦理文献整合为[[ai-education|人工智能教育]]的六大伦理价值 — 不歧视、数据管理、[[human-in-the-loop-ai|人类监督]]、善意、可说明性与教育适切性 — 并把从文献中抽取的伦理规范映射到一个“利益相关者 × 价值”矩阵（开发者、教育机构、最终用户、监管者）上。该综述发现规范分布不均：开发者得到的最多，而最终用户得到的最少且最不可行动，且没有任何关于不歧视、数据管理或教育适切性的规范直接针对最终用户 — 学生的声音实质上缺席，“最终用户”规范大多是其他利益相关者为使教师能够行动所采取的行动。作者论证最终用户应有主体性与主动角色，而非被当作被动受益者，并指出这些价值紧密耦合且可能冲突（例如可说明性对准确性/[[privacy|隐私]]、不歧视对数据管理），在利益相关者集合之间产生伦理困境与权力不对称。
 - **没有关系而被命名的责任。** 对 366 篇 GenAI 高等教育摘要的语料分析显示，该领域的责任词汇主要是形容词性的：“负责任的人工智能/GenAI”在 59 篇文档中出现 83 次，“负责任的使用”在 44 篇中出现 66 次，而“人工智能责任”与“学生责任”从未作为确切短语出现，语法上的去责任化是例行公事 — 800 个被动结构，其中 780 个不带任何施事指称，此外还有 1,152 个与责任相关的名词化。[[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal（2026）]]找不到任何把后果附加到系统上的子句，因此责任被承认为一个词，却缺少能把它化为行动的关系性主体性。
 
@@ -110,7 +110,7 @@ connected_notebooks:
 
 伦理文献从[[theories-and-frameworks|理论框架]]（[[ethical-ai-higher-ed-game-theory|博弈论方法]]）到实践指南（[[cost-of-ethics-crisis-cs-ethics-education|计算机科学伦理教育]]），从[[ai-ethics-education-public-discourse|公共话语分析]]到[[adarkwah-genai-unesco-policy-2026|联合国教科文组织政策框架]]。在这一范围上，一个一致的实践信息浮现：伦理必须从监管误用转向建设[[ai-literacy|AI 素养]]与合乎伦理的使用能力，并以机构指引、教师专业发展，以及保全而非取代学习者判断的设计为支撑。
 
-这一实践论证被关于伦理如何在人工智能素养内部运作的经验工作所强化：Zhu 与 Kong（2026）表明，人工智能伦理觉察 — 连同在人工智能[[problem-solving|问题解决]]中的赋权 — 中介了感知到的[[project-based-learning|基于项目的学习]]与对人工智能素养课程的满意度之间的关系。他们验证过的人工智能 PBLS 量表与结构方程模型结果（1,027 名学生）表明，基于项目的学习创造了学生为关于人工智能的伦理推理建立个人框架的条件，强化了“伦理不是附加物，而是有意义的人工智能素养发展的核心机制”这一论点。
+这一实践论证被关于伦理如何在人工智能素养内部运作的经验工作所强化：Zhu 与 Kong（2026）表明，人工智能伦理觉察 — 连同在人工智能[[problem-solving|问题解决]]中的赋权 — 中介了感知到的[[project-based-learning|基于项目的学习]]与对人工智能素养课程的满意度之间的关系。他们验证过的人工智能 PBLS 量表与结构方程模型结果（1,027 名学生）表明，基于项目的学习创造了学生为关于人工智能的伦理推理建立个人框架的条件，强化了“伦理不是附加物，而是有意义的人工智能[[ai-literacy-development|素养发展]]的核心机制”这一论点。
 **被教授之后，它改变的是[[evaluative-judgment|判断]]，而不只是觉察。** 在一项包含十六个完整班级（n = 240）的整群[[rct|随机试验]]中，一个为期四周的信息伦理模块把评分伦理判断提高了 0.35 个量表点（d = 0.75），且该增益的 59.9% 在四周后仍然保留，在 GenAI 使用最重的学生中最大（[[qi-information-ethics-ai-judgment-2026|Qi，2026]]）。
 
 **该机制的符号取决于跟随它的是什么。** 在 584 名其人工智能能力来自自学的本科生中，能力提高了人工智能伦理觉察（β = 0.644，p < .001）。伦理觉察随后提高了[[anxiety-and-stress|人工智能焦虑]]（β = 0.439，p < .001）而非降低它 — 纯间接中介，作者解读为觉察被唤醒却没有应对框架（[[mu-ai-competence-ethical-awareness-anxiety-2026|Mu 等人（2026）]]）。他们对伦理教学的结论是，它不能停在认知层面。一项透明度或隐私关切必须与回应它的治理路径一同到来，这就是他们提出的模块被置于[[legal-education|法律教育]]之内的原因。
@@ -123,14 +123,14 @@ connected_notebooks:
 
 伦理连接到[[equity-in-ai-education|公平性]]、[[privacy|隐私]]、[[bias-mitigation|偏见缓解]]、[[regulation|教育中的人工智能监管]]、[[pedagogical-safety|教学安全性与心理安全感]]、[[academic-integrity|学术诚信]]与[[governance|AI 治理]]。它是所有其他人工智能教育概念的规范性基础 — 公平、透明、自主与安全的问题在其中被提出并解决的框架。
 
-## 常见误解
-
-- **"作弊框架足以思考 GenAI 伦理。"** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette 等，2026]]主张机构应通过**伙伴伦理而非作弊框架**来决定生成式 AI 问题。框架决定提出哪些问题，而不当行为框架无法追问教育目的。
-- **"教师与学生对何为合乎伦理看法一致。"** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 与 Sever（2026）]]的一项对 **971 名学生与 135 名教师**的[[mixed-methods-research|混合方法]]研究发现，两组之间的伦理维度存在分歧。只从一方视角写出的政策会误述另一方。
-- **"伦理共识先于使用。"** **采纳快于伦理共识**：在一个美国师范教育项目的四个学期中，学生的 GenAI 使用**从 57% 升至 83%（备考）**。规范正由实践塑造，而非相反。
-
 ## 伦理教学究竟是否有效
 
 人工智能伦理教学常常建立在一个无人检验的假设之上：即[[ethics|伦理教育]]会改变什么。一项 2024 年对 66 项研究、9,978 名学生所作的系统综述与元分析，是教育领域对该假设现有最好的检验。伦理干预把伦理与道德结果相对对照条件提高了 g = 0.55，且 73% 的真实效应超过预注册的“有帮助”阈值 —— 但**起调节作用的是交付形式**：以讨论为主的形式与讨论加讲授的形式有效（g = 0.56 与 g = 0.68），而纯讲授式教学与零无异（g = 0.10）。在线交付与线下交付无法区分。（[[ethics-education-meta-analysis-moral-outcomes-2026|Basarkod 等，2024]]）
 
 向人工智能伦理的迁移是该研究的一项推断而非发现，但它是一项强推断：按此证据，一个以偏见与诚信为主题、以讲授课形式交付的人工智能伦理模块，是现有最弱的形式。
+
+## 常见误解
+
+- **"作弊框架足以思考 GenAI 伦理。"** [[gillette-partnership-ethics-genai-higher-education-2026|Gillette 等，2026]]主张机构应通过**伙伴伦理而非作弊框架**来决定生成式 AI 问题。框架决定提出哪些问题，而不当行为框架无法追问教育目的。
+- **"教师与学生对何为合乎伦理看法一致。"** [[bilgic-sever-ethical-dimensions-ai-higher-ed-2026|Bilgiç 与 Sever（2026）]]的一项对 **971 名学生与 135 名教师**的[[mixed-methods-research|混合方法]]研究发现，两组之间的伦理维度存在分歧。只从一方视角写出的政策会误述另一方。
+- **"伦理共识先于使用。"** **采纳快于伦理共识**：在一个美国师范教育项目的四个学期中，学生的 GenAI 使用**从 57% 升至 83%（备考）**。规范正由实践塑造，而非相反。

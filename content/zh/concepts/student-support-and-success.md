@@ -1,7 +1,7 @@
 ---
 title: 学生支持与成功
 created: "2026-10-01T20:31:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:21:57-05:00"
 type: concept
 foundations: [ai-education, human-ai-collaboration]
 pedagogy: [help-seeking, student-experience, student-engagement]
@@ -15,7 +15,7 @@ level: [higher ed, undergraduate]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, institutional-ai-policy]
 translation_of: concepts/student-support-and-success
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -76,7 +76,9 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 
 ## 从预测到支持
 
-风险预测——早期预警系统、流失模型、高风险分类器——在本知识库中属于 **[[learning-analytics|学习分析]]** 范畴，本页把 *predictive analytics*（预测性分析）视作同一件事。建模工作相当可观：有监督分类器从学业表现、人口统计与注册记录中识别出在退学之前的学生（[[at-risk-students-ml-prediction|Gheisari 与 Salarian（2026）]]）；一个双层框架把 Codeforces 行为日志（n = 1,816）与来自十所大学的心理画像问卷数据结合，预测竞赛编程中的流失（[[predicting-attrition-competitive-programming|Alam 等（2026）]]）；一个联邦架构在不共享原始学生数据的前提下跨机构预测表现与流失，在 OULAD 上达到 AUC = 0.918，而集中式为 0.925（[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等（2026）]]）。一个精准教育愿景把这一逻辑延伸到学生数字孪生与"预防性学生成功"（[[precision-education-student-digital-twins-2026|Han 等（2026）]]）。
+风险预测——早期预警系统、流失模型、高风险分类器——在本知识库中属于 **[[learning-analytics|学习分析]]** 范畴，本页把 *predictive analytics*（预测性分析）视作同一件事。建模工作相当可观：有监督分类器从学业表现、人口统计与注册记录中识别出在退学之前的学生（[[at-risk-students-ml-prediction|Gheisari 与 Salarian（2026）]]）；一个双层框架把 Codeforces 行为日志（n = 1,816）与来自十所大学的心理画像问卷数据结合，预测竞赛编程中的流失（[[predicting-attrition-competitive-programming|Alam 等（2026）]]）；一个联邦架构在不共享原始学生数据的前提下跨机构预测表现与流失，在 OULAD 上达到 AUC = 0.918，而集中式为 0.925（[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等（2026）]]）。一个精准教育愿景把这一逻辑延伸到学生数字孪生与"预防性学生成功"（[[precision-education-student-digital-twins-2026|Han 等（2026）]]）。预测也可以完全不用人口统计特征：在 Open University 的课程日志（28,785 名学生、22 门课程）上，一个仅使用资源交互计数的随机森林在课程最后阶段达到约 70% 的四分类准确率，而作者出于伦理理由刻意排除了人口统计表（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu 与 Remolar（2026）]]）。
+
+取舍很鲜明——早期阶段的准确率接近 50%——因此一个不含人口统计特征的模型是一种治理成本更低的选项，而不是同等的替代品。
 
 属于*此处*的是评分之后的那一步：**支持分配**。两项发现为它划定了边界。第一，排序与校准的分裂——联邦风险模型在分布偏移下保持了 AUC，校准却显著退化，因此一个仍能正确排序学生的模型，可能对每个学生需要帮助的可能性判断错误。第二，使能因素研究：一项针对学习分析到干预环节的国际德尔菲法与 AHP/SNAP 分析识别出七个使能因素，并将**机构战略取向**排为最高（优先级 0.2072），且对其他因素影响最大（PageRank 0.2430），把瓶颈定位在机构规划而非模型上（[[learning-analytics-to-educational-interventions-2026|Svetec、Divjak 与 Kadoić（2026）]]）。把 14,003 条学生记录行为聚类为六种画像并映射到推荐学习对象，正是这一发现所指向的推荐层（[[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem 等（2026）]]）。
 
@@ -112,6 +114,12 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 
 [[learning-gains|学习收益]] 是相邻的度量节点：它的结果是行政性的而非教学性的，二者并不同步移动。
 
+## 聊天机器人与网站：机构信息的两种渠道
+
+学生服务越来越多地通过对话式助手回应问题，而一项 2026 年的随机实验直接检验了这一权衡：299 名 18–25 岁的成年人通过大学网站或一个以项目 PDF 为依据的 GPT-4o 助手，查找五项项目信息。聊天机器人更快（312 秒对 505 秒）、更准确（95.6% 对 78.5%，OR = 7.84），并且在除行为意图之外的每一项感知测量上都评分更高，而行为意图没有差异。（[[ai-conversational-interfaces-information-seeking-2026|Goebert 等，2026]]）
+
+例外恰恰在操作上最重要：在"关于课程免修该联系谁"这个问题上，网站胜出，96.5% 对 85.2%。与具名的人或办公室绑定的信息，仍然是有导航的网站胜过生成式回答的地方，因此助手更适合作为网站之上的一层来部署，而不是它的替代品。
+
 ## 常见误解
 
 **"预测哪些学生会挣扎就是干预。"** 预测是支持的输入，而不是支持。语料刻意把二者分开：一条注册提醒与一个留存项目是两种不同的干预，有不同的证据，而研究表明一个买不来另一个。一个止于分数的早期预警仪表盘，增加的是测量而不是帮助。
@@ -121,9 +129,3 @@ AI 支持渠道所取代的东西，值得同样的核算。在四项研究中�
 **"结果阶梯会坍缩：参与就是留存。"** 每一级测量的是不同的东西：选择加入、回应、坚持、完成，而一个项目可以推动较低层级而让较高层级保持不变。把回应比例当作成功来报告，恰恰犯了这个替换错误。
 
 **"公平性关切是停止使用数据的理由。"** 它是谨慎依据分数行动的理由。依据一个预测因子行动可以分配支持，也可以分配怀疑，而风险集中于被模型判得最不利的学生，这使补救成为对使用的治理，而不是放弃测量。
-
-## 聊天机器人与网站：机构信息的两种渠道
-
-学生服务越来越多地通过对话式助手回应问题，而一项 2026 年的随机实验直接检验了这一权衡：299 名 18–25 岁的成年人通过大学网站或一个以项目 PDF 为依据的 GPT-4o 助手，查找五项项目信息。聊天机器人更快（312 秒对 505 秒）、更准确（95.6% 对 78.5%，OR = 7.84），并且在除行为意图之外的每一项感知测量上都评分更高，而行为意图没有差异。（[[ai-conversational-interfaces-information-seeking-2026|Goebert 等，2026]]）
-
-例外恰恰在操作上最重要：在"关于课程免修该联系谁"这个问题上，网站胜出，96.5% 对 85.2%。与具名的人或办公室绑定的信息，仍然是有导航的网站胜过生成式回答的地方，因此助手更适合作为网站之上的一层来部署，而不是它的替代品。

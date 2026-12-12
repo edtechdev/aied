@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T14:11:12-05:00"
+updated: "2026-12-12T12:22:46-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ ai_assist:
 ## 学习、能动性与过度依赖的风险
 
 氛围编程重新打开了关于当 AI 自动化了实现时学到什么的核心问题。由于用户不读代码，他们必须信任模型的行为——这使得氛围编程成为[[agency|学习者自主性]]与[[cognitive-offloading|过度依赖]]之间张力的一个高风险案例，这种张力贯穿于 AI 辅助编程之中。课程正在回应，从教实现转向教如何指挥、验证和审计 AI 生成的产物（见[[reshaping-cs-education-genai|重塑本科 CS 教育]]与[[agentic-ai|智能体软件工程]]）。氛围编程也改变了学习者的认识论位置：成功更少依赖于写代码，而更多依赖于精确地表达意图并对照目标评估行为，这些能力更接近[[computational-thinking|计算思维]]与结构化写作，而不是传统的语法掌握。
+
+当学习目标是[[physics-education|物理]]时，什么才算学生的作业？在一篇概念性预印本中，[[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] 提出，高中阶段的学生应指定一个模型中的各项关系，把代码生成委派出去，并对照领域知识检验结果。教师可以评定一个预测、学生所选的检验，以及他们对一处不一致的解释。这是否发展出可迁移的理解，仍未经过检验。
 
 第二个限制出现在构建过程本身：移除编码门槛可能让诊断负担原封不动。两项工程案例研究中，一位教师在几小时内用自然语言提示 Gemini，构建了电池热管理系统和三个 ARQ 协议的可工作网页[[simulation|模拟]]（[[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak 等人（2026）]]）。随后一个重复分组错误在反复提示下仍然存活，其中包括一条陈述了所需行为的提示。只有当教师从协议行为推理到超时间隔不足时才被修好，而该参数从未在界面中暴露。两项模拟对学习的影响都没有被测量，因此该叙述确立的是可行性，而非有效性。
 

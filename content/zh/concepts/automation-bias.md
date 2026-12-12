@@ -1,7 +1,7 @@
 ---
 title: 自动化偏见
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-12T12:21:24-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
@@ -109,6 +109,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 另一种偏见落在输出里，而不是落在用户身上。在厄瓜多尔的埃斯梅拉达斯，90 名教育与社群行动者描述了图像工具改变非裔厄瓜多尔参与者的肤色、发质与面部特征，其中一人称之为“一种种族主义，即便是数字形式的”——这是一种没有任何准确率指标会记录的表征性伤害（[[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales 与 García Iturralde，2026]]）。
 
 一项牙科教育实验只操纵了同一批推荐上的来源标签，发现在 AI 与教师两种归因下的遵从率与纠正率彼此接近，而估计值过于不精确，无法确立等价（[[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic 等人（2026）]]）。
+
+[[automation-bias-human-ai-review-2025|Romeo 与 Conti（2025）]]主张，这一构念一直被当作一种错误来处理，而它其实是两种。**执行错误**接受错误的建议；**遗漏**则在系统保持沉默时不采取行动。在 35 项研究中，专业度降低了执行错误，却未改变遗漏——在一项涉及 27 名放射科医生的研究中，假警报的接受率从 79.7% 降至 19.8%——而且使用者察觉 AI 漏检比察觉假警报更难，这就是为什么一段解释能修复前者，却触及不到后者。
 
 ## 证据薄弱、混杂或反向之处
 

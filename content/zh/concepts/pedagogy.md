@@ -1,7 +1,7 @@
 ---
 title: 教学法与教学策略
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-29T14:06:35-05:00"
+updated: "2026-12-12T12:21:12-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 
 **取向不是序列，而这个差别决定结果。** 以上所述全是关于*哪一种*教学正在发生。[[pedagogical-patterns|教学法模式]]描述的是课堂内部动作的*顺序*——学生先做什么、AI 在哪里进入、人的判断留在哪里——本知识库单独记录那些经过检验的序列，因为同一个工具会因其在顺序中的位置而有益或有害。在 AI 提供帮助之前先尝试问题，以及收到提示而非答案，是证据基础中最一致地得到支持的安排；而把助手放在最前面，是压低其后无辅助表现的最佳记录方式之一。一种没有决定这一顺序就采纳的教学法，把决定性的变量留在了未设的状态。
 
+在[[medical-education|医学教育]]中，[[fowlin-operationalizing-learning-principles-ai|Fowlin 及其同事（2025）]]提议先独立建立一项核心技能，再把 AI 作为伙伴引入，让学习者批判它的建议。在一次[[case-based-learning|案例式学习]]的讨论中，学生可以先说明自己的解读，再与 AI 给出的另一种解读作比较，并论证哪些细节应当改变自己的推理。作者提供的是一套设计框架。他们没有检验这一顺序是否能够防止[[deskilling|去技能化]]。
+
 ## 教学法在教育中的人工智能中如何呈现
 
 本知识库的[[research-methods-aied|研究]]从若干途径考察 AI 与教学交汇处的教学法：
@@ -69,7 +71,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - **教学法决定 AI 的效应。** 一个反复出现的发现是，AI *如何*被使用，与它 *是否*被使用同样重要。[[instructional-guidance-genai-learning|教学引导研究]]与[[generative-ai-guardrails-harm-learning|带护栏导学系统的随机对照试验]]表明，同一个 AI 会因教学法外壳（提示 vs. 答案、结构化 vs. 开放使用）而有害或有益。
 - **教学知识重于技术知识。** 在 46 名教师与 2,832 名学生中，教师的教学性 AI 知识预测了学生对"AI 向善"的认知与学习 AI 的意愿，而单纯的技术知识并不充分——两者都未能预测学生的 AI 知识（[[pedagogy-first-technology-second-teacher-knowledge-2026|Shen 等（2026）]]）。
 - **AI 最明确的贡献是卸载行政工作。** 一项对 28 项研究的 PRISMA 综述发现，AI 最常增强的是教学规划与[[assessment|评估设计]]，其被报告得最多的收益是评分、反馈与进度监控的自动化（18 项研究，64.2%）——而教学法对齐是被引用最多的挑战（14 项）（[[kibar-ilgaz-ai-instructional-design-review-2026|Kibar 与 Ilgaz（2026）]]）。
-- 一项覆盖 108 所学校的整群随机对照试验为这一主张划定了界限：Aila 把每周备课时间削减了 0.81 小时，课时覆盖率仅 7%，使用量在十周内持续下降，且未测量任何学生结果（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等（2026）]]）。
+- 一项覆盖 108 所学校的整群[[rct]]为这一主张划定了界限：Aila 把每周备课时间削减了 0.81 小时，课时覆盖率仅 7%，使用量在十周内持续下降，且未测量任何学生结果（[[roy-aila-lesson-planning-teacher-choices-2026|Roy 等（2026）]]）。
 **自动化与学习直接互相消长。** [[agentic-ai-pedagogical-best-practice-2026|Woollaston 等（2026）]]把六项教学法原则——[[prior-knowledge|先备知识]]激活、[[collaborative-learning|协作学习]]、[[problem-based-learning|问题导向学习]]、[[formative-assessment|形式性评估]]、[[scaffolding|脚手架]]、[[metacognition|元认知]]——逐一走过，考察主动的智能体式能动性对每一项做了什么，论证智能体自动化得越多，学习者做的认知工作就越少，除非把摩擦、动态渐退与[[human-in-the-loop-ai|人的监督]]设计进去。
 
 - **反思是一种 AI 既促成又威胁的教学法。** 结构化提示、日志与[[eportfolio|作品集]]评注是经验转化为学习的机制，[[reflection|反思]] 页面承载着相关证据。一项预注册实验发现，把反馈时间加倍的提示把练习量削减了 40%，却没有提升每题增益。对一位 AI 反思伙伴的编码审计发现，它违反了每一条行为指令，却没有留下可见痕迹。把提示设计在已完成的一次尝试之上，并要求留下轨迹，而不是一份打磨过的条目。

@@ -1,7 +1,7 @@
 ---
 title: 理论与框架
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:20:27-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -129,6 +129,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 框架不是证据。它们通常从 LLM 之前的语境中借来，由应用者本地化，可以充当品牌，而阶段模型会招致打勾式的采纳——报告的是沿级别的移动而非学习。凡依托框架的论断，都应结合[[limitations-in-aied-research|该领域贯穿性的局限]]、测量了结果的那个工具的[[assessment-validity|效度]]，以及[[self-report-measures|自陈]]的已知限度来读。
 
 机制—理论的一致性仍可能是决定性的：一项对 55 项 AI 支持的[[game-based-learning|游戏化学习]]研究的主题综述发现，有效性取决于 AI 机制是否落实了它本应服务的教学法，而非算法复杂度（[[ai-game-based-learning-systematic-review-2026|Kaşarcı 与 Yurt（2026）]]）。
+
+一项批判性整合综述把教育框架吸纳 AI 的方式归为五种模式：应用、情境化具体化、构念扩展、关系重构与 AI 特定的综合（[[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas 与 Kotsis]]）。主张越激进，支撑越单薄。前两种依赖示范与重新定义，扩展依赖量表开发与专家共识，而后两种仅依赖论证。
 
 ## 常见误解
 

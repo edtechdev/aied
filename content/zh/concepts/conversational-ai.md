@@ -1,13 +1,13 @@
 ---
 title: 对话式人工智能
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:22:32-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaini
 在问题式与项目式学习的研究中，通用聊天机器人产生的合并效应大于被定制进课程平台或虚拟病人的系统（g = 0.970 对 0.455），因此交付方式可能比专门设计更要紧（[[chen-pbl-pjbl-genai-meta-analysis-2026|Chen 等（2026）]]）。
 
 当定制系统是按[[curriculum-design|课程]]定制、而非托管在平台上时，会出现相反的排序。在一项有 2,440 名中学生参与的佛兰德斯预注册[[rct|随机试验]]中，一个通用聊天机器人产生的学习结果与传统教学无法区分（−0.004 SD）。一个专为金融素养模块打造的聊天机器人把结果提高了 0.126 SD，而差异经由完成率传导：这款定制工具把模块完成率提高了 13.2 个百分点（基线为 23.8%），通用工具则没有（[[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez 与 De Witte，2025]]）。随机样本中只有 25.3% 提供了完整的后测数据，因此这一估计取决于这些缺失分数如何处理。两项结果并不矛盾：一项合并的[[meta-analysis-systematic-review|元分析]]估计的是工具类型的平均效应，而这项试验测量的是针对某一具体课程进行设计所带来的回报——并且只有定制方案招回了那些本来会中途停下的学生。
+
+本地来源的集合可以改变学生认为什么可信。在[[yan-domain-grounded-heritage-chatbot-2026|Yan 的研究]]中，186 名台湾大学生对一款围绕一处文化遗产地构建的聊天机器人，在文化根基与感知学习上给出了高于 ChatGPT 的评分。可用性评分相近。所有学生都先试用了 ChatGPT，两个界面不同，且没有给出任何知识测验。一项课程试点可以在收集学生评分的同时，检视他们对一个新例子的解读。
 
 [[benchmark|基准测试]]可能高估脚手架被采纳的程度：在九个数据集的 9,490 次聊天中，真实部署里的学生绕过聊天机器人的教学法框定，几乎不付人际代价地把交互推向自己的目标——这是一种工具性的[[help-seeking|求助行为（Help-Seeking）]]动作，而非脱离（[[rethinking-scaffolding-llm-tutors|Neagu 等（2026）]]）。
 

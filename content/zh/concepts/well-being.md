@@ -1,7 +1,7 @@
 ---
 title: 幸福感（Well-Being）
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:54-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-12-05T09:55:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -68,17 +68,17 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 一项对 502 名大学教师的结构方程模型发现，AI 素养对 AI 幸福感的预测远强于技术[[self-efficacy|自我效能]]（β = 0.713 对 β = 0.082），而社会与组织支持只间接到达幸福感——是胜任力而非鼓励承载了效应（[[faculty-ai-well-being-social-supports-2026|Liu 等（2026）]]）。
 
-- **关系致密化作为 AI 支持的教师发展的评价标准：** [[ai-emotional-intelligence-teacher-development-2026|Aponte 等（2026）]]认为，只有当 AI 作为关系性基础设施、而非人类陪伴的象征性替代时，它才支持教师的社会情感发展。他们提出**关系致密化**作为评判 AI 支持的专业发展举措的标准——它们是否强化了信任、指导、同伴支持、协作、[[pedagogical-safety|心理安全]]和减少孤立——并指出这些关系通过课堂氛围、[[pedagogy|教学法]]响应和社会情感支持对学生产生下游影响。该综述还告诫，情感数据[[governance|AI 治理]]和教育 AI 的政治经济各有独特的伦理风险，把[[ai-literacy|批判性 AI 素养]]框定为一种社会情感胜任力。
+- **关系致密化作为 AI 支持的教师发展的评价标准：** [[ai-emotional-intelligence-teacher-development-2026|Aponte 等（2026）]]认为，只有当 AI 作为关系性基础设施、而非人类陪伴的象征性替代时，它才支持教师的社会情感发展。他们提出**关系致密化**作为评判 AI 支持的专业发展举措的标准——它们是否强化了信任、指导、同伴支持、协作、[[pedagogical-safety|心理安全]]和减少孤立——并指出这些关系通过课堂氛围、[[pedagogy|教学法]]响应和社会情感支持对学生产生下游影响。该综述还告诫，情感数据[[governance|AI 治理]]和教育 AI 的政治经济各有独特的伦理风险，把[[critical-ai-literacy|批判性 AI 素养]]框定为一种社会情感胜任力。
 - **伦理与负责任的 AI：** 幸福感是[[ai-education|AI 教育]]中的核心伦理考量，连接到[[ethics|伦理]]以及"设计支持而非损害学习者心理健康和归属感的 AI"这一要求。
 - **检测器焦虑作为幸福感风险。** [[sovereign-hive-titl-further-education-2026|Herron（2026）]]提出"flagxiety"——因害怕不可靠的[[ai-detection|AI 检测器]]指控而引发的焦虑——并主张边缘化的继续教育学习者（其认知独特性可能被读作不当行为）需要关系性监管，而非一个能触发认知关闭的、不受监管的界面。
 
 **对教师而言，胜任力只有经由工作满意度才能到达幸福感。** [[kayali-ai-literacy-tpack-wellbeing-2026|Kayalı 等（2026）]]对 350 名在职教师建模，发现[[ai-literacy|AI 素养]]对每一个 AI-[[tpack|TPACK]] 组件都有强预测（β = 0.65 到 0.73），但这些组件在满意度上分化：AI 技术内容知识提高了它（β = 0.41），而单是技术知识降低了它（β = −0.30）。随后满意度把效应传递到情感、心理与社会幸福感（β = 0.42、0.68 与 0.57），没有直接路径留存下来 —— 尽管该模型只解释了满意度的 11%。
 
-一项对高等教育中对话式 AI 的 28 项研究的范围综述发现，数字幸福感很少被视为明确的设计目标，多数研究转而评估学习表现、可用性、满意度或技术接受度。这正是证据留下的评估缺口，而该综述的第四项原则——负责任的 AI 使用与数字幸福感——之所以存在，只是因为所综述的设计没有提供它（[[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar，2026]]）。
-
 单一机构中最清晰的比例数字来自英国一所大型大学的调查：在 2,020 名受访者中，有四分之一报告在过去六个月内使用生成式 AI 寻求心理健康支持。[[lambert-genai-mental-health-support-students-2026|Lambert 及其同事（2026）]]发现，这种使用集中在经过验证的积极幸福感量表上得分较低的学生、已申报残障的学生、26 至 29 岁的学生以及认同为亚裔的学生之中——2.7% 的人表示曾在出现自伤念头时求助于这一工具。这是一条在咨询服务之外运行的支持途径，这也是作者主张大学应预判它、而不是把它当作新奇事物的原因。局限相当严峻：单一机构、9.1% 的回应率，以及自报的使用。
 
 一项青少年心理健康综述为这幅图景补上了设计的一侧。一项 PRISMA 综述梳理了马来西亚面向青少年与青年、由 AI 驱动的数字心理健康干预的 57 项研究，报告称，在一项研究中接受度在使用后从 8.3% 升至 36.8%，在另一项研究中则从 53.19 降至 44.62。它把这一分歧解读为：决定接受度的是交互设计，而非接触本身；其余部分则围绕参与、治疗联盟、有效性与伦理加以组织（Mohd Shah 与 Mohd Zaharim，2026，[*AI-enabled digital mental health interventions for youth: A systematic review of AI readiness, user engagement, and wellbeing*](https://doi.org/10.1016/j.chbah.2026.100403)）。在用它来论证一项校园服务之前，有两点告诫。该综述没有考察任何教育情境，也没有考察任何学习结果，因此它谈的是学生主动寻求的支持，而非教学；其六条目评价工具把全部 57 项纳入研究都评为 100%，因此它无法区分更强的证据与更弱的证据。
+
+一项对高等教育中对话式 AI 的 28 项研究的范围综述发现，数字幸福感很少被视为明确的设计目标，多数研究转而评估学习表现、可用性、满意度或技术接受度。这正是证据留下的评估缺口，而该综述的第四项原则——负责任的 AI 使用与数字幸福感——之所以存在，只是因为所综述的设计没有提供它（[[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar，2026]]）。
 
 **行政人员的职业幸福感。** [[zeng-ai-adoption-wellbeing-higher-ed-management-2026|Zeng 与 Kasim（2026）]]调查了 320 名广州高校管理人员，并借助工作要求—资源框架对 AI 采用建模：采用与职业幸福感没有直接的关联，但提高了技术压力，而技术压力降低了幸福感；感知到的组织支持则缓冲了这条压力路径。采用强度不能代表更好的职业结果，因此大学在部署的同时应追踪技术压力与支持。
 

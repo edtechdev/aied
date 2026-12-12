@@ -1,7 +1,7 @@
 ---
 title: 学习分析
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T17:44:29-05:00"
+updated: "2026-12-12T12:24:16-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **跨机构的联邦式、可解释风险建模（2026）。**[[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch 等人（2026）]]通过联邦学习跨模拟机构训练一个多任务（表现 + 退课）模型，把风险建模扩展到单一机构预测之外，使原始学生数据从不离开各机构。在受控异质性（标签偏斜、类别不平衡、时间漂移、结构性缺失）下，模型保持排序准确度（OULAD AUC 0.918）与结构性稳定的特征重要性排序，然而概率校准漂移——把排序表现与概率可靠性解耦。对早期预警系统而言，这是一个告诫：基于阈值的干预可能需要逐机构校准，也是一个支持同时沿区分度、校准、鲁棒性与可解释性评估分析的论证。
 - **合成数据验证是隐私保护分析的前提。**对四个年度学习习惯队列（十八周内 117–120 名学习者）的合成版本的结构检查发现，分区描述子在四个队列中的两个上高度一致，而逐周变化无一例外地低 2.6 到 4.9 倍（变异系数 0.086-0.152，对真实队列的 0.399-0.539），且在 25 项验证请求中，合成试点数据上得出的发现只有 36% 在真实数据上得到确认（[[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake（2026）]]）。
 - **投入度分析：**[[student-engagement|投入度测量]]与[[engagement-intensity-learner-modeling|强度建模]]量化学生如何与 AI 系统交互。
+- **信号集中在课程目录的一小片里，而由选择器决定是哪一片。**在课程的最终阶段，只保留平均 286.91 项资源中的 20 项，把四分类结果的准确率从早期的约 50% 提升到晚期的约 70%——但前提是这 20 项由遗传搜索挑选出来。一个五选择器投票集成在早期与最终阶段都比全资源基线低至少 2%；遗传选择器则比该基线高 5% 到 10%，并在最多 8% 的幅度上胜过投票选择器（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu 与 Remolar（2026）]]）。核心 `oucontent` 材料在两种选择中都占主导，然而投票选择器只从其中取走了约一半的选项，并且只用了 20 种资源类型中的 10 种——因此哪些资源"重要"是选择方法的输出，而不是课程本身的属性。
 - **完成率可能掩盖一次投入度崩塌。**在一项组随机化的[[higher-ed|大学]]试验中，一门课程整合的[[intelligent-tutoring|AI 辅导者]]让作业提交保持不变，而平台参与急剧下降：页面浏览下降 0.37 个标准差、活跃天数下降 0.51，因此重要的分析信号是被工具取代的活动，而不是保持不变的完成率指标（[[liu-course-integrated-ai-tutoring-rct-2026|Liu 等人（2026）]]）。
 - **反馈分析：**[[teaching-feedback-classification-benchmark|反馈分类]]与[[ai-feedback-quality|质量评估]]分析学生收到的反馈。
 - **反馈作为关于教学的证据。**一条检索增强管线把来自四个队列的 6,072 条评分反馈转化为与课程对齐的错误模式，在 89.1% 的记录上与人工审阅者一致，而专家设计的分类法为 74.7%，教学团队随即用这些模式提出了课程修订建议（[[hua-curriculum-aligned-feedback-rag-2026|Hua 等人（2026）]]）。

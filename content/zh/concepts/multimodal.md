@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 多模态人工智能
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T17:45:49-05:00"
+updated: "2026-12-12T12:24:26-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 
 - **模态选择是一种教育判断，而不是一个容器。** [[elkington-human-centred-assessment-value-2026|Elkington（2026）]]论证，在书面、口头、数字与多模态格式之间选择，决定了对学习者而言什么成为可能、对评估者而言什么变得可见，并把受控的模态选择算作一种生成性约束，而非行政细节。
 - **学习者多模态创作作为批判性思维支架带有一种权衡。** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu 等人（2027）]]表明，让小学生把书面叙事转为人工智能生成的图像与短视频，支持了解释、分析、评价与解释方面的持续增益 — 却没有支持推断。因为视觉使故事意义显性化，学生报告对仅从文本推断隐含意义的需求降低；是同侪协作而非多模态工具恢复了推断的场合。多模态人工智能作为意义建构伙伴的价值因维度而异，并取决于刻意重新引入那种外部化可能短路掉的推断性与[[self-regulated-learning|自我调节]]工作的[[learning-design|教学设计]]。
-- **学习者多模态[[writing-education|创作]]作为批判性人工智能素养。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]]分析了 22 名十一年级学生就自选的人工智能[[ethics|伦理]]议题 — 经由学校监管的笔记本电脑与电子“通行证”的监控、[[privacy|知情同意]]、惩罚性的算法指控 — 制作的 90 秒到 3 分钟视频公益广告，把它们当作经由活动图像、声音、文本与学生自己的身体创作而施行的[[ai-literacy|批判性人工智能素养]]。在全部七部影片中，伤害被描绘为从人—机器纠缠中涌现而非仅从工具涌现（一部被拟人化的“人工智能跟踪者”在七部中的三部由真人演员扮演），而 18 份单元结束回应中有 15 份说创作改变了他们对人工智能伦理的理解。作者论证，多模态制品既*展示*又*传达*批判性能力 — 生产性制品、反思与公民话语可以充当[[assessment|评估]]证据，这是纯文本素养在结构上会漏掉的东西。
+- **学习者多模态[[composition|创作]]作为批判性人工智能素养。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等人（2026）]]分析了 22 名十一年级学生就自选的人工智能[[ethics|伦理]]议题 — 经由学校监管的笔记本电脑与电子“通行证”的监控、[[privacy|知情同意]]、惩罚性的算法指控 — 制作的 90 秒到 3 分钟视频公益广告，把它们当作经由活动图像、声音、文本与学生自己的身体创作而施行的[[critical-ai-literacy|批判性人工智能素养]]。在全部七部影片中，伤害被描绘为从人—机器纠缠中涌现而非仅从工具涌现（一部被拟人化的“人工智能跟踪者”在七部中的三部由真人演员扮演），而 18 份单元结束回应中有 15 份说创作改变了他们对人工智能伦理的理解。作者论证，多模态制品既*展示*又*传达*批判性能力 — 生产性制品、反思与公民话语可以充当[[assessment|评估]]证据，这是纯文本素养在结构上会漏掉的东西。
 
 ### 2. 多模态辅导与能力边界
 

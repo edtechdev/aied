@@ -1,7 +1,7 @@
 ---
 title: "研究生教育"
 created: "2026-11-18T03:23:01-05:00"
-updated: "2026-11-29T16:15:39-05:00"
+updated: "2026-12-12T12:20:19-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
@@ -123,6 +123,12 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 - 先决定个人陈述测量的是什么，再决定对 AI 做什么；如果真实性重要，就在申请者无法委托的条件下评估写作。
 - 用过程证据取代[[ai-detection|检测]]合同：受监督的对话、每人一份的反思，以及要求每位候选人解释自己贡献的答辩。
 
+## 生成式 AI 在博士培养中的运用
+
+博士项目同时朝两个方向采纳 GenAI——既作为研究工具，也作为候选人必须学会用来教学的东西——而古巴一项 2026 年的参与式行动研究检验了同一套序列能否同时服务两者。34 名同时任教的博士候选人完成了一个整合模型（Dr. I.D.E.A. 模型），其中研究能力与 AI 支持的数字能力、创造性教学能力都在同一项真实任务上得到演练。全部 34 人都把 GenAI 整合进了一门课程，26 人把有记录的重设计维持了至少三周，25 人在随访时仍在使用 AI 支持的做法。（[[idea-model-doctoral-education-genai-2026|Padrón Alvarez 与 Estrada Molina，2026]]）
+
+自报的能力增益（d = 1.69 至 2.10）应被读作没有对照组的感知变化；持久的贡献在于操作层——共同建构的使用类别、个人 AI 使用日志，以及在索引数据库中的强制核验。
+
 ## 常见误解
 
 - **“AI 决策支持教会临床判断。”** 该病理学研究测量的是显示标注时的准确性，采用固定的先无辅助后辅助顺序，并发现 3.9% 的正确诊断被颠覆。保持性未被检验。
@@ -132,9 +138,3 @@ connected_articles: [genai-medical-education-transformation-review-2026, packard
 - **“AI 可以无代价地取代引导者。”** 在 AI 主导的问题导向学习中多项选择题增益相当，但批判性思维与小组过程并非如此，且受调查教师中只有 15.8% 写过任何 AI 使用政策。
 
 - **“研究生层次的 [[ai-literacy|AI 素养]] 就是工具熟练度。”** 该研究生框架把认知基础、操作技能、高阶思维、元认知反思与伦理责任区分开来。
-
-## 生成式 AI 在博士培养中的运用
-
-博士项目同时朝两个方向采纳 GenAI——既作为研究工具，也作为候选人必须学会用来教学的东西——而古巴一项 2026 年的参与式行动研究检验了同一套序列能否同时服务两者。34 名同时任教的博士候选人完成了一个整合模型（Dr. I.D.E.A. 模型），其中研究能力与 AI 支持的数字能力、创造性教学能力都在同一项真实任务上得到演练。全部 34 人都把 GenAI 整合进了一门课程，26 人把有记录的重设计维持了至少三周，25 人在随访时仍在使用 AI 支持的做法。（[[idea-model-doctoral-education-genai-2026|Padrón Alvarez 与 Estrada Molina，2026]]）
-
-自报的能力增益（d = 1.69 至 2.10）应被读作没有对照组的感知变化；持久的贡献在于操作层——共同建构的使用类别、个人 AI 使用日志，以及在索引数据库中的强制核验。

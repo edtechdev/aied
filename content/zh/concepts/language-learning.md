@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: 语言学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T17:43:46-05:00"
+updated: "2026-12-12T12:20:45-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-support-reading-comprehension]
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai
 **GenAI 语法教学经由修改而非评语起作用。** 在一项为期十周、88 名埃塞俄比亚 EFL 学生的准实验中，草稿—提示—反思—修改的循环提升了语法（η² = 0.499）与整体写作，内容分数也上升，尽管提示禁止了内容反馈（[[wordofa-genai-grammar-instruction-efl-2026|Wordofa 与 Abo，2026]]）。
 
 使用同一个聊天机器人的学习者并不会以同样的方式调节语法学习。在一个为期 10 周、55 名中国 EFL 本科生的 DeepSeek 模块中，三种认知—动机画像产生了不同的策略网络：高相关组运行一个封闭的"显性知识—监控—隐性练习—反馈"循环，高负荷组在隐性练习与纠正性反馈之间往返，而一个规模很小的低负荷组始终以计划为中心（[[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang 与 Hao，2026]]）。作者提议对感知难度与需求满足做简短的定期询问，以判断哪些学习者需要更有结构的提示例行流程。
+
+一项对 263 项 SSCI 收录的、关于语言学习 AI 智能体的研究的范围综述发现，相关产出在 2023 年之后急剧上升，并从对话系统与智能导师转向生成式、面向反馈的智能体（[[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra 与 Jaliliy]]）。设计与开发类研究在数量上超过实验类研究，为 172 对 99，而英语在所研究的语言中以 219 条记录占据主导。这个领域对自身工具的记录，比对自身学习的记录更为彻底。
 
 ## 对语言教师的启示
 

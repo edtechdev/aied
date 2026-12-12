@@ -1,7 +1,7 @@
 ---
 title: "小学教育"
 created: "2026-11-18T03:22:52-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:25:08-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/primary-education
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
@@ -43,7 +43,7 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-educati
 
 ## 证据基础能支撑什么
 
-- **文献面广而根基浅。** 一项综述梳理了 2013 年至 2025 年间小学 [[language-learning|语言教育]] 中 AI 研究的 31 项研究，发现工作集中于口语、识字与词汇，语法、听力理解与手语几乎未被研究。多数为 [[qualitative-research|质性研究]] 或 [[mixed-methods-research|混合方法研究]]，样本量中等，且未标明年级段。
+- **文献面广而根基浅。** [[ai-elementary-language-education-review-2026|Hamasha、Boulhrir 与 Tiernan]]综述了 31 项小学[[language-learning|语言教育]]研究。口语、识字与词汇受到最多关注。很少有研究涉及语法、听力理解或手语，多数使用[[qualitative-research|质性]]或[[mixed-methods-research|混合方法]]而未标明年级。一所为一年级学生挑选听力活动的学校，应当寻找关于该项技能与那一年龄段的证据。
 
 - **最强的小学语言教学试验其实很温和。** 一项 [[meta-analysis-systematic-review|范围综述]] 覆盖 119 份关于小学英语中 AI 中介工具的报告，其中只有一项集群 [[rct|随机试验]]，涉及 217 名二年级 [[multilingual-learning|英语学习者]]。该试验在所教单词上得到 .38 的效应量，而在标准化词汇与 [[reading-education|阅读理解]] 上的效应不显著（[[li-zhou-ai-tools-primary-english-scoping-review-2026|Li 与 Zhou，2026]]）。
 
@@ -102,6 +102,8 @@ connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-educati
 教学遵循建构主义逻辑，但对象是智能体而非纸张。智能体出现在 25 项研究中的 15 项，以软件为核心的设备 8 项，非插电活动 3 项；Teachable Machine、Jibo、Cozmo 与 Alexa 让儿童无需写代码就能训练模型。在 16 项指明框架的研究中，8 项使用建构主义或建构论，6 项使用 ARCS 模型。综述者质疑那种先教基于规则的编程、再教数据驱动学习的常见顺序，因为机器学习要求儿童筛选示例，而不是编写规则。
 
 什么算证据，比教了什么更薄弱。问卷出现在 25 项研究中的 19 项，常常只是关于准备度或意愿的一次性题项，而 25 项中只有 15 项报告了任何学习结果。访谈（11 项）与作品[[rubrics|量规]]（8 项）才是概念理解显现的地方。这正是上文那份经验证的 [[self-assessment|自评]] 量表所立足的基础：一件测量感知能力的可靠工具，置身于一个很少检验表现能力的文献之中。
+
+接受度与学习也需要不同的问题。在台湾，[[age-tiered-ai-literacy-guidebooks-2026|Wang、Chuang 与 Wu]]发现，9 至 12 岁的学生在使用约 30 分钟后，对一份小学 AI 指南的评价高于年龄更大的学生对另一个版本的评价。年龄、版本与教师引导是共同变化的。学校可以用这些评分来挑选要试行的活动，再检验儿童能否独立完成。
 
 一项关于小学科学研究的系统图谱从另一个语料库抵达了同一问题。在 2023 年至 2026 年初 103 篇 Scopus 收录文献中，[[barokah-ai-elementary-science-review-2026|Barokah、Hermita 与 Putra（2026）]]发现结果指标正向情感与调控领域扩展，而认识论结果依旧单薄。很少有研究追问儿童能否把观察与推断分开，或判断 AI 生成主张的限度。他们的评估警告针对这一学段：小学高年级的表现性任务产出的是不完整的解释、图画与手势，而把发展上合理的答案判为错误的评分者，会抹掉形成性价值。两个文献的作者都集中于中国、美国与香港，小学综述还补充指出性别差距，男生报告的自信与准备度更高（Dai 等，2020，转引自 Yim 与 Su）。
 

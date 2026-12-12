@@ -10,9 +10,9 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:23:51-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ ai_assist:
 
 这一对研究是现有最强的证据，值得说明它的局限。两者都是短周期的、任务特定的，两者关涉的都是练习而非专业工作，也都没有对任何人追踪到测试环节之后。
 
+[[ai-induced-deskilling-medicine-review-2025|Natali 等（2025）]]把这种损失映射到一个专业自身的能力框架上。他们对照皇家内科医师学会的 PACES 胜任力来审视医学文献，发现 17 项被报告的关切中有 12 项落在具名的临床技能上——体格检查、鉴别诊断、临床判断、沟通——其余则落在任何胜任力类别之外，属于操作性与 AI 特有的工作。他们的机制是机会损失而非懒惰：受训者失去了过去用来建构这项技能的病例组合，因此缺陷位于培训系统之中，而不在个体身上。
+
 ## 阶梯：一个人可以让渡哪些步骤
 
 [[prior-knowledge|先备知识]]决定一项任务对执行者而言是更高阶的还是常规的。[[akcaoglu-offloading-ladder-experience-2026|Akcaoglu（2026）]]在这一观察上构建了*外包阶梯*：随着经验积累，更多步骤变得常规、可以委托，从而为教育所看重的工作腾出时间。阶梯止步于一个人为了对工具的输出形成[[evaluative-judgment|评价性判断力]]而必须继续亲自去做的核心部分。
@@ -83,6 +85,8 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim 等（2026）]]在[[medical-education|医学与卫生专业教育]]中把这个问题的名称改为误分类而非误用，并把失败拆分为去技能化（de-skilling）、从未技能化（never-skilling）与错技能化（mis-skilling）。他们的 SCAN 框架追问一项给定任务能承受哪种互动模式，从而把决定放在人与任务的层面，而不是群体层面。
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila 等（2023）]]追踪了一家公司内部的那个循环。软件悄然处理折旧差额，会计师因此失去了计算它们的能力，而驱动这一损失的是可靠性而非失败：系统是对的，所以没有人去核对，核对的能力随之萎缩。他们对补救办法的论述对设计最为要紧，因为用心引导在延迟之后才见效，而依赖当下就见效，所以只要没有任何力量与之抗衡，快循环就会承担负担。
+
 ## 测量的空白
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]指出了几乎无人测量过的问题：在助手被撤走数日或数周之后会发生什么。该文提出一条带有可估计参数的洗脱曲线、四种定性结局（弹性回弹、部分平台期、潜在脚手架、过度恢复）与六项可证伪的预测。它本身没有报告任何数据。[[favero-critical-ai-tutors-empower-enslave-2025|Favero（2025）的立场论文]]设定了后来研究去检验的那套词汇，警告会出现一代认知上萎缩的学习者，却没有提供任何一个的证据。
@@ -102,6 +106,8 @@ ai_assist:
 调度一个人—AI 系统本身就是一种能力，认知公地框架称之为分布式精通。它不是免费的，也不是通用的。在同一项 533 名学生的研究中，验证素养预测了元认知自我调节（.167），但并不直接预测批判性思维或问题解决。
 
 诚实的立场是：[[ai-literacy|AI 素养]]降低风险而不消除风险。要紧的部分是狭窄且可教的：知道委托什么、如何核查结果、何时停止提问。[[trust-calibration|信任校准]]与[[evaluative-judgment|评价性判断力]]从其他方向命名同一种能力，而元认知反馈的结果表明，在选择时刻给出一个简短提示就能推动它。
+
+[[surgical-trainees-ai-override-2026|Ngwu（2026）]]为外科明确了教学对象。可侵蚀的层面是认知监督——察觉某个叠加层、提示或警报是错的——而非手工控制，因此「推翻」被写为一项分级胜任力，带有可观察的行为，并从两个方向评分：接受良好的建议与拒绝糟糕的建议。该文是一篇观点文章，既无受训者也无结果测量，因此这里的课程是一份提议，而非经过检验的干预。
 
 ## 针对去技能化的设计
 

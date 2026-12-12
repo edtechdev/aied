@@ -1,7 +1,7 @@
 ---
 title: 职业教育与培训
 created: "2026-09-17T14:04:23-04:00"
-updated: "2026-11-29T14:11:12-05:00"
+updated: "2026-12-12T12:23:03-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/vocational-education
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-11T23:00:37-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,7 @@ connected_resources: [unesco-2026-integrating-ai-in-tvet-guide]
 - **一份年轻的、碎片化的、地理上集中的证据基础。** 对 VET 中 AI 的首个[[meta-analysis-systematic-review|系统综述]]（[[ai-vocational-education-training-review|Deutscher (2026)]]）依 PRISMA 指南通过 ERIC、Web of Science 和 Elicit 识别出 2015–2026 年发表的 26 项实证研究：九项技术领域、九项领域通用、五项工商管理、三项健康。场景为六个教室、八个在线、四个混合、八个基于模拟 —— 而没有一个在工作场所，尽管 VET 具有工作本位的特性。26 项中有 17 项源自亚洲；只有九项研究共享至少一条参考文献，且没有一项互相引用。五项是随机实验，21 项使用前实验或准实验设计，多数在干预后立即测量结果，而只有三项在学习者对 AI 赋能设计中给予主动角色。作者警告一种教育性的"图灵陷阱" —— 用 AI 复制人类教学，而非增强[[human-in-the-loop-ai|人类判断]] —— 并呼吁以失败案例和边界条件取代主导的成功叙事。
 - **模拟吸收了稀缺的角色扮演者。** [[astra-atco-training-simulator|Chew et al. (2026)]]针对空中交通管制培训中的一个能力约束：*simpilots*，即在模拟空域中同时扮演飞行员和管制员的专门人类培训师。ASTRA 以自主的、[[llm|大语言模型（LLM）]] 驱动的模拟飞行员取而代之，在移除人员瓶颈的同时保持场景复杂度，并使[[adaptive-learning|自适应]]练习能够规模化。它是一个系统描述而非效力试验，但它命名了一种在 AI-in-VET 中反复出现的机制：在稀缺投入是一个扮演对手方的熟练人类之处，一个智能体可以担住角色，让练习得以扩展。
 - **沉浸式、智能体支持的项目工作可以有选择地提升设计能力。** [[ai-ive-pbl-vocational-design-creativity-2026|Jin (2027)]]规定了 AI-IVE-PBL，一个四维五阶段模型（发现、设想、建模、沟通、精炼），在一所中国职业院校的一年级室内设计课程中运行于 VR，配一个 LLM 支撑的数字人助手。在一项 12 周两组准实验（63 份有效回答；31 对 32）中，沉浸-智能体条件在设计能力上得分更高（η²p = .138），在创造能力上更高（η²p = .111）（ANCOVA），认知参与 d = 0.90，[[student-engagement|行为参与]] d = 0.75，动机 d = 0.74，满意度 d = 0.69，认知负荷更低（d = −0.52）。创新思维和情感参与未达显著，作者将其归因于对根深蒂固的认知模式的短期上限。每个结果都是[[self-report-measures|自陈]]，没有设计产物或专家评分。对照[[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]] —— 那里一条[[generative-ai|生成式 AI]]加 XR 的流水线产生了下降的设计[[self-efficacy|自我效能]]且无盲审小组优势 —— 这种差别看起来不像硬件，而更像谁掌握着阶段结构和[[rubrics|评分量规]]。
+- **分阶段的流程让第一次尝试不带辅助。** Tukeyev, Rysbek & Mansurova (2026)在一所职业院校以 22 名配对的学生试点了一套哈萨克语编程序列，依次安排不带辅助的尝试、对一个 LLM 代码的批判性核查，以及向新任务的独立迁移（[[kazakh-programming-education-genai-2026|Tukeyev, Rysbek & Mansurova, 2026]]）。官方记录的分数上升了 2.50 分，但这两个时段覆盖的是不同模块，且不存在同期对照，因此作者把结果呈现为可行性证据，而非效应。
 - **评估是真实性问题最尖锐之处。** [[ai-supported-oral-assessment-tvet-2026|Adams (2026)]]记录了 AkoVoice，在两个 3 级汽车班和一个 3 级工程班中试用，设计使 AI 呈现量规证据而由人类评估员评判。在 33 名受访学习者中，21 人（64%）认为语音任务真实，同样比例的人说它给出了一种清晰的传达所知内容的方式；没有人不同意实时口语比书面作品集更适合这种[[authentic-assessment|真实评估]]。同一问题不同学习者的词数相差五到八倍，却未提高基于事实问题上的准确率，而以 2 到 13 个词作答的九名学习者全部判对，最短的是两个词"3500 kgs"，按数值匹配。一个完整的采集、存储、AI 判断起草和教师报告周期离线运行于一台带 8 GB 显存的 Windows 笔记本（Mistral 7B 经 Ollama，faster-whisper，Chatterbox），在钢结构框架击败 wifi 的车间中一次评估多达 12 名学习者，录音加密并在 90 天后删除。论文指出，欧盟 AI 法案把 AI 评估职业培训中的学习结果视为高风险，而新西兰没有针对 TVET 的部门特定框架。
 - **有边界的陪伴而非替代。** [[ai-pedagogical-accompaniment-amico|Benedetti (2026)]]主张，AI 在技术和职业情境中的价值取决于可问责的[[pedagogy|教学]]中介，而非像人。它的 Amico 原型把 AmicoMio（面向技术清晰度和逐步任务指导）与 AmicoTuo（面向反思对话和产婆式提问）配对。设计原则是一条*关系桥*：互动刻意是临时的、朝人际接触有方向的，并以保障措施为边界，成年人保留人在指挥的责任。探索性试点（N = 30，意大利和中国，20 次有边界的会话）发现参与者把系统当作有边界的支持工具，没有报告出对替代或依赖的期望。
 - **当 AI 替代努力时，辅助学习带有心理代价。** [[ai-autonomous-learning-accomplishment-2026|Wang and Zhang (2026)]]用结构方程模型调查了中国 1,264 名职业院校学生，发现 AI 辅助的自主学习与坚毅性（承诺、控制、挑战）负相关，与学业成就感下降（负面[[self-assessment|自我评价]]这一倦怠维度）正相关。坚毅性部分中介了该关系。该设计是横断面的、自陈的、单一机构的，所以因果未获确立，但这一框定对 VET 要紧：在信心经由反复练习建立之处，作为替代的 AI 可能同时削弱坚持的倾向和精通的感受体验。

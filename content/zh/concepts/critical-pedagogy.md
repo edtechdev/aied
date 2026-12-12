@@ -1,7 +1,7 @@
 ---
 title: 批判教育学
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:22:48-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -11,7 +11,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 - **把抵抗 AI 作为批判性素养实践。** 批判性 AI 素养（CAIL）可以包含"抵抗 AI"——一种拒绝主导话语之必然性与技术解决主义（techsolutionism）的立场，并通过对话式的、[[collaborative-learning|collaborative]] 的教学法培养集体的 [[agency|学习者自主性]]，以想象替代性的未来。([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
 
-- **作为批判性 AI 素养教学法的 [[multimodal|多模态人工智能]] [[writing-education|composition]]。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等（2026）]] 记录了一个课堂单元，其中 22 名十一年级学生就自己选定的 AI [[ethics|伦理]] 议题制作视频公益广告，把监控、[[privacy|data consent]] 与算法指控转译为 90 秒到 3 分钟的影片，材料取自声音、图像、文字与他们自己的身体。在批判后人本主义素养的框定下，这项工作展示了政治立场的实践形态：在全部七部影片中，伤害都源于纠缠的人—机器责任，而非某个反派式的工具；而学生最终仍落在 [[agency|学习者自主性]] 上——"解决方案在我们力所能及之处"——即便有一位参与者反对说，年轻人"完全缺乏任何可信度"。作者论证，创造性的、[[collaborative-learning|collaborative]] 的写作本身就是一种批判性 AI 素养，而既有的 AI 素养量表与能力框架假设了可个体化测量的表现，因而系统性地把这种素养排除在外。
+- **作为批判性 AI 素养教学法的 [[multimodal|多模态人工智能]] [[composition|写作]]。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss 等（2026）]] 记录了一个课堂单元，其中 22 名十一年级学生就自己选定的 AI [[ethics|伦理]] 议题制作视频公益广告，把监控、[[privacy|data consent]] 与算法指控转译为 90 秒到 3 分钟的影片，材料取自声音、图像、文字与他们自己的身体。在批判后人本主义素养的框定下，这项工作展示了政治立场的实践形态：在全部七部影片中，伤害都源于纠缠的人—机器责任，而非某个反派式的工具。学生最终仍落在 [[agency|学习者自主性]] 上，其中一位说解决方案就在他们力所能及之处。有一位参与者持不同意见，认为年轻人"完全缺乏任何可信度"。作者论证，创造性的、[[collaborative-learning|collaborative]] 的写作本身就是一种批判性 AI 素养，而既有的 AI 素养量表与能力框架假设了可个体化测量的表现，因而系统性地把这种素养排除在外。
 
 - **重新分配认识论权威。** 基于社群的 AI 学习把 AI [[student-engagement|engagement]] 扎根于学习者活生生的与社群的认识论，挑战把 AI 系统置于权威知识来源的定位。([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) 这涉及认知性[[llm-training-and-fine-tuning|微调]]、权威的重新分配与 [[situated-learning|situated]] 的辨识。
 

@@ -1,7 +1,7 @@
 ---
 title: 认知投降
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-12T12:20:25-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -57,10 +57,12 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 | 构念 | 核心问题 | 典型伤害机制 | 在哪里被测量 |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|认知外包]] | 委派了多少心智工作，这经过校准吗？ | 被挤走的练习：学习者跳过了[[desirable-difficulties|有益的摩擦]]，而那原本构建技能 | 工具有/无条件下的 RT 与准确率；反应时间面板 |
-| [[ai-misuse-learning-harm|过度依赖]] | 委派是慢性的、未经校准的，而非策略性的吗？ | 技能侵蚀、动机与自我效能感丧失、素养债务 | 自评量表、日志数据、无辅助迁移任务上的表现 |
+| [[cognitive-offloading|过度依赖]] | 委派是慢性的、未经校准的，而非策略性的吗？ | 技能侵蚀、动机与自我效能感丧失、素养债务 | 自评量表、日志数据、无辅助迁移任务上的表现 |
 | 认知投降 | 在答案被接受之前，学习者自身的[[evaluative-judgment|评估性判断]]是否参与？ | 未核验地接受错误输出、信心膨胀、失去作者身份 | AI 建议正确与错误的试验；推翻与核验行为 |
 
-这三者位于同一个阶梯上，而非彼此取代。卸载常常是生产性的；当它不再是策略性的时候，它变成过度依赖；投降是评估步骤缺失的那一版。这些区分既见于理论也见于实践：[[young-people-learning-generative-ai-rapid-review-2026|悉尼快速综述]]对 271 篇 PreK-12[[generative-ai|生成式 AI]]实证论文的梳理，把学生行为恰当地组织为这三类 —— 投降、卸载和[[agency|学习者自主性]]—— 并铺展在认知、[[metacognition|元认知]]和情感三个维度上。[[du-yuan-epistemic-dependence-2026|Du 与 Yuan（2026）]]从另一侧切开了同一条边界：工具性帮助产出输出，带判断的帮助提供*用以评判输出的标准*，而只有第二种可靠地挤走了那种发展专长的活动。他们的六条标准 —— 可争议性、可恢复性、可迁移性、可追溯性、责任分散与认识多元 —— 构成一份投降诊断，而不是一份使用度量。
+这条阶梯本身是在[[cognitive-offloading|认知外包]]上定义的：卸载常常是生产性的，当它不再是策略性的时候它变成过度依赖，而投降是评估步骤缺失的那一版。上表的各行记录的是每一步改变了什么。
+
+这些区分既见于理论也见于实践：[[young-people-learning-generative-ai-rapid-review-2026|悉尼快速综述]]对 271 篇 PreK-12[[generative-ai|生成式 AI]]实证论文的梳理，把学生行为恰当地组织为这三类 —— 投降、卸载和[[agency|学习者自主性]]—— 并铺展在认知、[[metacognition|元认知]]和情感三个维度上。[[du-yuan-epistemic-dependence-2026|Du 与 Yuan（2026）]]从另一侧切开了同一条边界：工具性帮助产出输出，带判断的帮助提供*用以评判输出的标准*，而只有第二种可靠地挤走了那种发展专长的活动。他们的六条标准 —— 可争议性、可恢复性、可迁移性、可追溯性、责任分散与认识多元 —— 构成一份投降诊断，而不是一份使用度量。
 
 ## 三系统解释
 

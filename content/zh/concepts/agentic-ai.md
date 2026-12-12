@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: 智能体式 AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-09T03:41:37-05:00"
+updated: "2026-12-12T12:20:59-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ Muhammad 与 Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 **责任阶梯比能力清单更有用。** 一篇设计科学论文提出了远程高等教育中 AI 能动性的五个层级，从学生查阅的工具到跨若干步骤行动的系统，并以利害大小、工作的可验证性以及错误能否被撤销，为九个教学任务分别设定上限（[[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev，2026]]）。评分、监考、招生与升学在每一层级都留在人手中，委托以一次无辅助的检查点为条件，而没有一项任务位于最高层级。该方案回答的是智能体可以在哪里行动，而不是智能体能做什么。
 
 **同一种智能体行为，在不同角色或文化中并不会被同样地感知。** 一个概念框架论证，交互性、有界自主性与适应性会被教师与学习者读出不同的含义：教师用主动性对照专业权威与关系性中心来权衡，而学习者用主动性对照自主性与依赖性来权衡（[[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta、Raj 与 Gupta，2026]]）。该框架提出，权力距离与认识论权威规范会扩大这一差距，并生成八个命题而未加检验。就部署而言，一种被学习者读作伙伴关系的行为，可能被教师读作取代，而一项政策背书并不能平息任何一方的感知。
+
+一项对 22 项研究的 PRISMA 综述发现，沉浸式学习环境中的 AI 智能体承担四种角色——脚手架、编排、评估与陪伴——而且通常同时承担不止一种（[[ding-song-ai-agents-immersive-learning-review-2026|Ding 与 Song]]）。所报告挑战集中在智能体角色与学习任务之间的对齐，以及延迟、身体负荷与平台集成上。该综述勾勒的是一个设计空间，而非估计效应。
 
 ## 智能体系统的设计与评价
 

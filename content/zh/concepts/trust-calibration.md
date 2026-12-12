@@ -1,7 +1,7 @@
 ---
 title: 信任校准
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T17:46:52-05:00"
+updated: "2026-12-12T12:20:04-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -127,6 +127,10 @@ AI 自身的概率输出也能教会这项技能。在 300 名新手判断图像
 - **依赖是一项有代价的决策，而不只是一种信念。** 在一个 324 个情境的基准中，七个模型里有五个在信息期望值为零时仍购买验证，或过度购买防护措施，而提供明确的先验概率修正了一些错误，又制造了另一些（[[llm-calibrated-reliance-imperfect-partners-2026|Chu 与 Huang（2026）]]）。
 
 验证也是校准可观察的那一面，而它如今可以作为倾向来测量。[[lau-critical-thinking-ai-use-scale-2026|Lau et al.（2026）]]报告，更频繁、以更多途径验证 AI 主张的成人，在聊天机器人事实核查任务中对真实性的判断也更准确，包括工具不提供任何可用来源时。他们的量表把验证的倾向与理解 AI 的动机、与对 AI 后果的反思区分开来，这使校准研究能够区分把验证当常规的用户与只在任务让验证变得显眼时才验证的用户。
+
+接受率是对一项决策辅助的错误概括，因为它区分不了恰当依赖与轻信。[[appropriate-reliance-ai-advice-2023|Schemmer 等（2023）]]把恰当依赖定义为相对 AI 依赖乘以该依赖决策是否正确，随后展示了这两个维度在解释介入下的变化：正确依赖从 29.59% 升至 38.87%，而相对自我依赖保持在 69.45%，因此该辅助改善的是辨别力，而不只是增加了顺从。只报告信任的校准研究会漏掉这个构念中承担错误决策代价的那一半。
+
+推动依赖的可能是标签，而非推理。[[trust-reliance-overreliance-experiment-2024|Klingbeil、Grützner 与 Schreck（2024）]]在一项信任博弈中，把同样的建议分别置于 AI 标签与专家标签之下：只有 AI 归因改变了合作行为，参与者违背自己对伙伴的既有判断去跟随它，AI 各组的合作水平最终比对照组低 22%。改变的并不是自报的信任，而是选择本身——这正是信任问卷可能漏掉决策实际承载的代价的原因。
 
 ## 实践启示
 

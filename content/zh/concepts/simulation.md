@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: 模拟
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:25:14-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -119,6 +119,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 该框架作为一套检验而非一份目录来传播。三个问题决定任何功能：什么会转移给智能体、教师能否纠正一次失败，以及可以要求谁为智能体的话站台。第三个问题没有答案的功能就不是候选。应用于准备环节，这套检验给出六项裁决——诊断与后勤可委派，明示的目标部分可委派，而虚构契约、[[pedagogical-safety|心理安全]]与评估条款被拒绝。在复盘中，该文列出智能体可能持有的三种立场——专家、角色与助产式（Maieutic）——并报告了助产式的失效模式：一个被造来以永不回答的方式教学的智能体，让学生感到挫败。这是一个设计框架，而不是一项结果研究。作者声明没有为研究收集任何数据，所报告的部署是一项经由教师自身观察解读的试点。
 
 模拟病人是否达到它们被造来促成的那些情感结果，是一个单独的问题。[[ismail-affective-domain-ai-healthcare-review-2026|一项关于 AI 支持的医疗教育中情感领域的综述]]发现，相关文献规模很小，结果大多是[[self-report-measures|自报]]的信心，很少有研究测量可观察的沟通。
+
+一篇关于模拟式药学教育的叙述性综述，把生成式 AI 定位为叠加在既有模拟之上的放大层，而非一种新的模态（[[john-currie-pharmacy-simulation-ai-2027|John 与 Currie]]）。预测式、生成式与智能体式工具在这一层中携带不同的风险。这篇综述的证据恰恰在它的架构最精细之处最为单薄：从模拟表现到工作场所表现的迁移，是该设计的前提，而不是一项已被证实的结果。
 
 ## 常见误解
 

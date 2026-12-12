@@ -1,7 +1,7 @@
 ---
 title: 模拟学生
 created: "2026-08-12T22:10:30-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:24:53-05:00"
 type: concept
 connected_faqs: [checking-whether-educational-ai-works, making-simulated-students-behave-like-learners, how-can-ai-assist-with-educational-research]
 foundations: [agentic-ai, teacher-role]
@@ -9,7 +9,7 @@ technology: [cognitive-diagnosis, generative-ai, intelligent-tutoring, knowledge
 audience: [instructors]
 confidence: high
 translation_of: concepts/simulating-students
-source_updated: "2026-12-04T12:16:56-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -123,7 +123,7 @@ CogEvolution 建模认知动态而非静态人格——一个[[icap-framework|IC
 
 两条 2026 年的线索强化了模拟的实践价值。其一，**真实数据学生模型**——[[teachlm-post-training-llms-education|TeachLM]] 在 100,000 小时真实的一对一辅导师生互动（经严格匿名化）上训练学生模型，产出可对辅导行为进行快速、可扩展、可复现的多轮评估的合成学习者；这解决了纯提示工程的学生模拟器的真实性与多样性不足问题。其二，**互动式教学拟像（instructional simulacra）**——[[educasim-cs1-instructional-practice|EducaSim]] 使用生成式智能体（带人格、课程锚定的记忆，以及一个 LLM-as-judge 的言语神谕）为受训教师模拟一个小班，加入可运行代码与语音互动，外加结构化的课后反馈与[[reflection|自我反思]]，并以大规模 [[online-teaching-and-learning|在线课程]] 的规模展示了低成本、积极采纳的体验式 [[pedagogy|教学实践]]。两者都指向模拟不仅服务评估，也服务动手的教师培养。
 
-第三条 2026 年的线索关乎模拟器*如何*被构建而非它被用来做什么，它收敛于一个结论：提示设定了上限，训练则移除上限。[[swim-student-writing-simulation-2026|SWIM（Do, Kontak 与 Sachan，2026）]] 把学生写作模拟重新表述为能力条件化的作文生成，并比较了以[[rubrics|评分标准]]为基础的提示、在真实分数-作文对上的监督微调，以及带一个源自 [[automated-essay-scoring|自动作文评分]] 的 Proficiency Alignment Reward 的 GRPO，用 Quadratic Weighted Kappa 将每篇生成作文对照其目标特质画像打分。即使对强大的专有模型，提示也只给出有限的控制力（Claude Sonnet 的平均特质 QWK 最佳为 0.577，GPT-5.4 为 0.422，对开源 7B 模型做提示则接近零），它把内容导向的特质对齐得远好于形式（0.695 对 0.458），并产出了一个理想化的高能力学生群体，其归一化 Overall 得分均值为 0.74，而真实学生为 0.58，长度中位数为 304 词而真实学生为 167。监督微调把一个 7B 模型推到 0.474 ± 0.023，GRPO 推到 0.618 ± 0.005，这些增益在两个策略从未训练过的独立评分器上依然成立，且受训模型在没有任何长度监督的情况下恢复了人类分数与长度分布；真实的低能力形式仍是最难的，因为受训模型恢复了句法但写出的拼写与语法错误太少，而提示主要通过表面的破坏来模拟弱点。同样的教训从相反方向出现在 [[misconception-acquisition-dynamics-llms-2026|Liu 等人（2026）]] 中，他们对三个小模型做指令微调使其持有代数错误概念：数据的 *[[writing-education|构成]]* 决定了结果，因为单个错误概念会过度泛化并破坏正确求解，直到混入正确样例，多个错误概念可以无代价地联合训练，且仅看最终答案的监督无法习得任何错误概念。
+第三条 2026 年的线索关乎模拟器*如何*被构建而非它被用来做什么，它收敛于一个结论：提示设定了上限，训练则移除上限。[[swim-student-writing-simulation-2026|SWIM（Do, Kontak 与 Sachan，2026）]] 把学生写作模拟重新表述为能力条件化的作文生成，并比较了以[[rubrics|评分标准]]为基础的提示、在真实分数-作文对上的监督微调，以及带一个源自 [[automated-essay-scoring|自动作文评分]] 的 Proficiency Alignment Reward 的 GRPO，用 Quadratic Weighted Kappa 将每篇生成作文对照其目标特质画像打分。即使对强大的专有模型，提示也只给出有限的控制力（Claude Sonnet 的平均特质 QWK 最佳为 0.577，GPT-5.4 为 0.422，对开源 7B 模型做提示则接近零），它把内容导向的特质对齐得远好于形式（0.695 对 0.458），并产出了一个理想化的高能力学生群体，其归一化 Overall 得分均值为 0.74，而真实学生为 0.58，长度中位数为 304 词而真实学生为 167。监督微调把一个 7B 模型推到 0.474 ± 0.023，GRPO 推到 0.618 ± 0.005，这些增益在两个策略从未训练过的独立评分器上依然成立，且受训模型在没有任何长度监督的情况下恢复了人类分数与长度分布；真实的低能力形式仍是最难的，因为受训模型恢复了句法但写出的拼写与语法错误太少，而提示主要通过表面的破坏来模拟弱点。同样的教训从相反方向出现在 [[misconception-acquisition-dynamics-llms-2026|Liu 等人（2026）]] 中，他们对三个小模型做指令微调使其持有代数错误概念：数据的 *构成* 决定了结果，因为单个错误概念会过度泛化并破坏正确求解，直到混入正确样例，多个错误概念可以无代价地联合训练，且仅看最终答案的监督无法习得任何错误概念。
 
 在 382 段留出的数学对话上，用七个基于参照的指标对九种模拟方法做基准测试，提示在对话行为（0.4998 对 0.6840）、ROUGE-L（0.1648 对 0.3212）与余弦相似度（0.5460 对 0.7390）上都落后于微调（[[simulated-students-tutoring-dialogues-2026|Scarlatos 等人，2026]]）。然而所测最佳方法——在 8B 模型上做偏好优化——只以微弱优势击败监督微调，且在错误上更差，而一项由三名辅导教师参与的人工评估复现了这一排序。
 

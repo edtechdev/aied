@@ -1,7 +1,7 @@
 ---
 title: 教育人工智能的研究方法
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:22:01-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -148,7 +148,7 @@ DBR 用[[rct|实验]]的因果控制换取生态真实性与迭代精炼：它�
 德尔菲方法是一种就某个尚无经验答案的问题确立**专家共识**的结构化技术——在本知识库中最常用于开发框架、能力清单和定义，使实践者与研究者能达成一致。在德尔菲研究中，一组专家回答连续几轮的问卷；每轮之后，把群体回答的匿名汇总反馈回去，专家修改答案直到群体收敛于一致（通常由一个预设的阈值定义，如 75%）。这是一种通过迭代的、匿名的协商，而非单次调查或投票，来建立构念效度与专业共识的方式。
 
 - **长处：**在多元专家小组中产出共识，而无面对面群体压力（匿名性减少支配效应）；在没有经过验证的测量时，很适合定义构念、能力与框架；迭代轮次让专家精炼并收敛；在完整实验或大样本不可行处可行。
-- **局限：**共识反映专家判断，而非经验证据——它确立的是一致，而非效应；结果取决于小组[[writing-education|构成]]与（主观的）共识阈值；多轮之下可能缓慢；单一小组的判断可能不具推广性。
+- **局限：**共识反映专家判断，而非经验证据——它确立的是一致，而非效应；结果取决于小组构成与（主观的）共识阈值；多轮之下可能缓慢；单一小组的判断可能不具推广性。
 - **范例：**[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL 框架研究]]（三轮、17 位专家，精炼人工智能素养能力层级）、[[hcap-human-centric-ai-pedagogy-framework-2026|HCAP 框架研究]]（三轮、30 位教师，定义 25 项人工智能教师能力）、[[ai-literacy-heptagon-2026|AI Literacy Heptagon]]（把专家意见／共识与一份遵循 PRISMA 的综述并用），以及。
 
 德尔菲常与其他方法结合——例如，用专家共识验证一个框架（如 SAIL 与 HCAP），再通过基于设计的研究或调查研究加以检验或实施。它与质性及专家判断方法并列，并为基于框架的工具贡献[[educational-measurement|效度]]。

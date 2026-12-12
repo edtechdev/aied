@@ -1,7 +1,7 @@
 ---
 title: 提示工程
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:21:27-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,9 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - 四项经过验证的示例把生成的 Parsons 干扰项的可编译率从 0.5787 提升到 0.6417，相对增益 10.91%，同时基于逻辑的干扰项的分歧度上升（30.4% 到 34.2%），而基于方法的干扰项没有（22.1% 到 21.3%）（[[zou-semantic-distractors-parsons-problems-2026|Zou（2026）]]）。
 
 当任务是调试时，提示看起来是另一回事。在与 ChatGPT 一起解决编程问题的未来计算机科学教师中，[[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov 及其同事]]发现的提示实践，从仅仅粘贴错误信息，到说明失败的情形、预期的行为以及已经尝试过什么；而那些能说出一种调试策略的学生，也报告了更强的表现模式。他们对"好的提示意味着什么"的叙述比他们的实际做法更成熟，而这正是方法课应当瞄准的落差：有用的提示是关于这个缺陷的一个假设，而不是索要答案。
+
+Vibe coding——用自然语言描述软件，并在有限检视下接受生成的代码——把开发者的工作从编写代码转向陈述意图和判断输出（[[aribe-vibe-coding-computing-education-2026|Aribe]]）。一篇关于这种实践的叙述性综述论证说，它节省下来的那项技能，恰恰是新手最欠缺的那项：知道该指定什么，以及如何验证它。它的评估提议是整篇论证中证据最薄弱的部分。
+
 ## 与更宽概念的关联
 
 提示工程与[[scaffolding|脚手架]]相连——设计良好的提示可以为学生的思考搭支架，而非绕过它。它与[[metacognition|元认知]]和[[ai-literacy|AI 素养]]相交，因为有效的提示要求同时理解人工智能的能力与自己的学习目标。[[cognitive-offloading|认知外包]]研究直接把提示质量与"人工智能使用是在支持还是在破坏学习"联系起来。

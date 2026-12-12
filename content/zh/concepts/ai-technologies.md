@@ -1,13 +1,13 @@
 ---
 title: 技术
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-12T12:21:12-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -47,9 +47,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **大语言模型（LLM）。** 多数现代 [[ai-education|AIED]] 的计算骨干——[[llm|LLM]] 生成类人文本，用于辅导、考核与内容生成，是知识库中被引用最多的技术。[[llm-training-and-fine-tuning|训练与微调]]把通用 LLM 适配为教育用途。
 - **生成式 AI。** 更广的一类系统，产出文本、代码、图像与其他内容——[[generative-ai|生成式 AI]]（主要由 LLM 驱动）是当前这波 [[ai-education|AIED]] 研究背后的技术。另见 [[multimodal|多模态模型]]（文本、图像、音频）与 [[simulation|模拟]]。
 - **机器人与[[embodied-learning|具身]]系统。** [[educational-robotics|教育中的机器人]]增添了具身的、常是[[community-of-inquiry|社会性]]的在场——用于[[computational-thinking|计算思维]]的可编程套件，以及用于辅导、[[storytelling-in-education|讲故事]]与角色扮演的人形/社交机器人。机器人是一条独特的技术脉络，与 [[agentic-ai|智能体式 AI]] 和 [[human-in-the-loop-ai|人在环]]设计交叠。
+- **模拟环境与远程实验室。** [[simulation|模拟]]与[[virtual-and-augmented-reality|沉浸式环境]]提供那些否则昂贵、危险或不可得的练习；[[virtual-labs|虚拟与远程实验室]]是实验室的情形，在这里软件必须复现器材，以及器材本应教会的那套推理。
 - **基于知识的系统。** [[knowledge-graph|知识图谱]]与 [[educational-nlp|教育 NLP]]表征并处理领域知识，日益与 LLM 结合，用于有锚定、可解释的辅导。
 
-一种以功能为单位的分类法，比一列模型架构更能走进教师专业发展。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 与 Massey（2025）]]为九名高中教师组织了一场为期一天的工作坊，围绕六类 AI 应用——分类、识别、记忆、决策、优化与预测——每一类都配上教师已经在用的一个应用，从垃圾邮件过滤到信用评分。教师入场时对 AI 是否是威胁意见分裂，40% 认为是，40% 尚未决定，而每一位参与者都报告学到了新东西。组织单位是系统做什么，这是教师在课堂工具中能认出来的，而不必知道它是如何被训练的。
+一种以功能为单位的分类法，比一列模型架构更能走进教师[[educational-development|专业发展]]。[[jaksic-engaging-high-school-teachers-ai-2025|Jaksic、Ansaf 与 Massey（2025）]]为九名高中教师组织了一场为期一天的工作坊，围绕六类 AI 应用——分类、识别、记忆、决策、优化与预测——每一类都配上教师已经在用的一个应用，从垃圾邮件过滤到信用评分。教师入场时对 AI 是否是威胁意见分裂，40% 认为是，40% 尚未决定，而每一位参与者都报告学到了新东西。组织单位是系统做什么，这是教师在课堂工具中能认出来的，而不必知道它是如何被训练的。
 
 ## 技术与方法
 

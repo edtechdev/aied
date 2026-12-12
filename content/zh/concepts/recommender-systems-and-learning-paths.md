@@ -1,7 +1,7 @@
 ---
 title: 推荐系统与学习路径
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:21:48-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-
 PersonaPath 通过质疑决策的*单位*，把排序问题推得更远。[[personapath-personalized-learning-paths-2026|Liu 等（2026）]]对比了以练习为中心的推荐——从交互日志推断下一个项目——与以知识为中心的规划：规划器读取一份显式的学习者画像、一个掌握状态与一个陈述的目标单元，从课程层级（77 个学科共 347 本教材、1,751 个单元、4,092 个概念，411 条先修边经验证达 99.5% 精度，Cohen's κ = 0.93）中选择下一本教材、单元与概念。最有区分度的情形是日志看不到的那种：两个正确记录相同但目标不同的学习者需要不同路线，只有目标才能使之可见。他们对十个 LLM（1B–30B+）的闭环评测分离了聚合指标所混淆的维度——DeepSeek-V3.1 在先修/[[hallucination-risk|幻觉]]有效性上达 90.9%，但在适应性上只有 44.3%，基础教育最终通过率 29.5%，[[higher-ed|高等教育]]为 14.6%，且没有任何模型在任何场景的适应性上超过 44.7%。两项消融使诊断更清晰：从画像中移除掌握字段会让适应性损失多达 26.1 分，而对有效性几乎无影响；一次性路径生成可让有效性提升多达 30.8 分，同时让适应性下降 28.8——遵循课程结构的排序是远比学习者条件化排序容易的目标，这是对不带学习者对齐约束就报告路径质量的警示（[[personapath-personalized-learning-paths-2026|Liu (2026)]]）。
 
 先修结构还可作为诊断课程而非学习者的透镜。[[knowledge-gap-detection-ai-tas|Medhat 及其同事（2026）]]把学生对 AI 教学助手的提问，对照一张由 GPT-4 抽取的先修图谱分类，在 164 名研究生的 1,340 次提问事件、43 个标签上达到 80.0% 准确率，并发现主题级提问量与学生[[self-report-measures|自评]]的难度相关（Spearman's ρ = 0.491，p = 0.008）。交互日志就这样变成一幅课程排序在何处让学习者受挫的地图，且不增加任何测评负担。
+
+冷启动就是同一张图谱在任何交互发生之前的读法。面向新学习者的安置诊断，必须找出那些先修已被验证的技能所构成的前沿，而 Goh（2026）依据每个问题对这整个集合的预期效应来选择它，而不是依据单个技能的不确定性（[[goh-mastery-frontier-prerequisite-placement-2026|Goh，2026]]）。在 25、72 与 34 个技能的三张模拟课程图谱上，与逐技能独立提问相比，这种选择把平均提问量削减了 24.1% 到 35.3%，而释放精度与前沿召回的变化不到 0.1 个百分点。学习者是模拟出来的，因此这项节省是一个运行点的估计，而不是实测到的负担。
 
 ## 解释与审查推荐
 

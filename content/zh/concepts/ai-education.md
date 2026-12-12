@@ -1,7 +1,7 @@
 ---
 title: AI 教育
 created: "2026-09-22T14:35:06-04:00"
-updated: "2026-12-09T03:41:37-05:00"
+updated: "2026-12-12T12:24:41-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ connected_notebooks:
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-> **教育中的人工智能（AI in Education，AIED）**：一个广阔而跨学科的研究领域，它把人工智能应用于教与学，并研究其设计、使用、评价与后果。作为本知识库的总括概念，教育中的人工智能既包含**面向教育的人工智能**（用人工智能改进教学与评估），也包含**关于人工智能的教育**（培养人工智能素养与批判性理解）。它位于教学技术、[[learning-sciences|学习科学]]（即探究学习者是否发生变化、而不只是工具是否发挥作用的实证研究领域）、计算机科学、[[educational-policy-ai|教育政策]]、[[ethics|伦理]]与[[equity-in-ai-education|公平]]的交汇处。本页既是这一领域的导论，也是通往本知识库所涵盖的每一个概念的地图。
+> **教育中的人工智能（AI in Education，AIED）**：一个广阔而跨学科的研究领域，它把人工智能应用于教与学，并研究其设计、使用、评价与后果。作为本知识库的总括概念，教育中的人工智能既包含**面向教育的人工智能**（用人工智能改进教学与评估），也包含**关于人工智能的教育**（[[ai-literacy-development|培养人工智能素养]]与批判性理解）。它位于教学技术、[[learning-sciences|学习科学]]（即探究学习者是否发生变化、而不只是工具是否发挥作用的实证研究领域）、计算机科学、[[educational-policy-ai|教育政策]]、[[ethics|伦理]]与[[equity-in-ai-education|公平]]的交汇处。本页既是这一领域的导论，也是通往本知识库所涵盖的每一个概念的地图。
 
 ## 值得思考的问题
 
@@ -74,7 +74,7 @@ connected_notebooks:
 - **[[pedagogy|教学法与教学策略]]** —— 教学如何发生的总括页面：AI 所运行于其中的教学方法与策略（[[active-learning|主动]]、[[collaborative-learning|协作]]、[[project-based-learning|项目式]]、[[problem-based-learning|问题式]]、[[experiential-learning|体验式]]、[[game-based-learning|游戏式]]、[[socratic-method|苏格拉底式]]、[[scaffolding|支架]] 等等），并包括 [[online-teaching-and-learning|在线教与学]] 这一独立情境。
 - **[[learning-theories|学习理论]]** —— 学习如何发生的总括页面：塑造 AI 设计与评价的理论框架（[[behaviorism|行为主义]]、[[cognitive-psychology|认知主义]]、[[constructivist|建构主义]]、[[sociocultural-learning|社会文化]]、认知的、[[motivation|动机的]]）。
 - **[[ai-technologies|技术]]** —— 技术层的总括页面：驱动 AIED 的 AI 系统（[[llm|大语言模型]]、[[generative-ai|生成式 AI]]、[[multimodal|多模态]]、[[educational-robotics|机器人]]）与方法（[[rag|RAG]]、[[prompt-engineering|提示工程]]、[[reinforcement-learning|强化学习]]、[[llm-training-and-fine-tuning|模型训练]]、[[agentic-ai|智能体式编排]]）。学习者建模这一族 —— [[knowledge-tracing|知识追踪]]、[[cognitive-diagnosis|认知诊断]]、[[simulating-students|模拟学生]]，以及消费它们的系统（[[intelligent-tutoring|智能导学]]、[[adaptive-learning|自适应学习]]、[[personalized-learning|个性化学习]]）—— 在这一技术脉络内归入 [[student-modeling|学习者建模与自适应教学]] 总括页面。
-- **[[discipline-specific-aied|各学科的 AI]]** —— 关于 AI 如何应用于各学科领域的总括页面，分为四个簇。[[humanities-education|人文与艺术]] 涵盖历史、哲学、文学与语言，[[arts-and-media-education|艺术与媒介]] 与 [[music-education|音乐]] 并列其侧。[[social-sciences-education|社会科学]] 涵盖公民、商业与经济、环境研究。[[stem-education|STEM]] 涵盖数学、物理、化学、生物、计算与工程。[[professions-education|专业领域]] 涵盖那些经认证的项目 —— [[medical-education|医学与健康专业]]、[[nursing-education|护理]]、[[legal-education|法律教育]]、[[teacher-education|教师教育]]、[[design-education|设计教育]] 与 [[libraries|图书馆学]] —— 在这些项目中，考核必须表明被认证的判断出自候选人本人。这些簇同样适用于各个学校教育阶段，而不只是学科。
+- **[[discipline-specific-aied|各学科的 AI]]** —— 关于 AI 如何应用于各学科领域的总括页面，分为四个簇。[[humanities-education|人文与艺术]] 涵盖历史、哲学、文学与语言，[[arts-and-media-education|艺术与媒介]] 与 [[music-education|音乐]] 并列其侧。[[social-sciences-education|社会科学]] 涵盖公民、商业与经济、环境研究。[[stem-education|STEM]] 涵盖数学、物理、化学、生物、计算与工程。[[professions-education|专业领域]] 涵盖那些经认证的项目 —— [[medical-education|医学与健康专业]]、[[nursing-education|护理]]、[[legal-education|法律教育]]、[[teacher-education|教师教育]]、[[design-education|设计教育]] 与 [[libraries|图书馆学]] —— 在这些项目中，考核必须表明被认证的判断出自候选人本人。这些簇同样适用于各个学校教育阶段，而不只是学科。一个[[writing-education|写作与传播]]组与它们并列 —— [[composition|作文]]、[[creative-writing|创意写作]]、[[technical-and-professional-writing|技术与专业写作]]与[[speaking-and-presentation|口语表达与演示]] —— 因为这些体裁在每个项目中都要被评估，而不在单一簇之内。
 - **[[assessment|评估]]**（含 [[formative-assessment|形成性]]、[[summative-assessment|终结性]]、[[authentic-assessment|真实性]]、[[oral-assessment|口头]] 与 [[automated-assessment|自动化]] 诸脉络）—— 关于 AI 如何既评价学习者、又重塑评估效度与诚信的总括页面。
 - **[[feedback|反馈]]** —— 反馈如何产生、递送与使用的总括页面：反馈回路、[[ai-feedback-quality|反馈质量]]、[[feedback-literacy|反馈素养]]，及其评估情境（[[formative-assessment|形成性]]、[[peer-assessment|同伴]]、[[automated-assessment|自动化]]）。
 - **[[stakeholders|AI 教育中的利益相关者]]** —— 行动者是谁的总括页面：学习者、[[teacher-role|教师]]、[[learning-design|学习设计者]]、[[administrator|管理者]] 与 [[educational-policy-ai|政策制定者]]。

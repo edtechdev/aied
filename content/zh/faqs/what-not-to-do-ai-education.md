@@ -1,9 +1,9 @@
 ---
 title: "教育者使用人工智能时应当避免什么？"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T15:44:17-05:00"
+updated: "2026-12-12T12:20:57-05:00"
 type: faq
-connected_faqs: [addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
 foundations: [misconceptions, reducing-ai-misuse, ai-literacy, limitations-in-aied-research]
 pedagogy: [reflection, professional-training]
@@ -12,7 +12,7 @@ assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 translation_of: faqs/what-not-to-do-ai-education
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -24,31 +24,31 @@ ai_assist:
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
 
-关于教育中人工智能的大多数指导，说的都是可以尝试什么。证据表明应当停止的做法，按必须停止它的角色来编排。错误的信念另有页面处理：[[addressing-common-misconceptions-ai-education|误解常见问题]]负责这一块，[[misconceptions|关于 AI 的误解]]概念页解释它们为什么顽固存在。研究暂时还回答不了的问题，属于[[limitations-in-aied-research|AIEd 研究的局限]]。这里要讲的是信念之后的那一步：人们实际做了什么，代价落在哪里，以及应当改做什么。
+关于教育中人工智能的大多数指导，说的都是可以尝试什么。证据表明应当停止的做法，按必须停止它的角色来编排。错误的信念另有页面处理：[[addressing-common-misconceptions-ai-education|误解常见问题]]负责这一块，[[misconceptions|关于 AI 的误解]]概念页解释它们为什么顽固存在。研究暂时还回答不了的问题，属于[[limitations-in-aied-research|AIEd 研究的局限]]。下面讲的是人们实际做了什么，代价落在哪里，以及应当改做什么。
 
 三种失误在每个角色身上反复出现。
 
-1. **替代。** 工具替学习者完成了本该由学习者做的思考，产出却被当作学习者自己做的来评分。交上来的那篇文章，记录的是模型能做什么，而不是学生能做什么。
-2. **不劳而获的证据。** 一个容易收集的信号，比如信心、流畅、参与度或完成率，被当成它根本证明不了之事的证据。仪表盘可以报告某人在辅导系统里待了四十分钟；它报告不了有没有人学会二次公式。
-3. **把结构交给说教。** 一句警告、一条政策条文或一次培训，被要求承担界面设计、评估设计或治理必须承担的工作。教学大纲写着要负责任地使用人工智能，而辅导工具在第一次提示时照样把成品答案递了过去。
+1. **工具替学习者思考。** 学习者本该自己弄明白一件事，工具却替学习者把那一部分做了，结果还被当作学习者自己的来评分。交上来的那篇文章，展示的是模型能做什么，而不是学生能做什么。
+2. **一个并不显示学习的数字。** 某个容易统计的东西，比如信心、流畅、参与度或完成率，被当成学习已经发生的证据。仪表盘可以显示某人在辅导系统里待了四十分钟。它显示不了有没有人学会二次公式。
+3. **用一条规则替代本该由设置完成的工作。** 一句警告、一条教学大纲里的条文或一次培训，被要求承担只有任务、软件或政策才能做的工作。教学大纲写着要负责任地使用人工智能，作业却仍能被聊天机器人在一分钟内做完，而辅导工具在第一次提示时照样把成品答案递了过去。告诉人们换一种行为方式，并不会改变任务或工具允许他们做什么。
 
 ## 简版
 
-**1.** 绝不要把一份产出评分、引用或宣传为产生它的那种能力的证据。
+**1.** 绝不要把工具产出的东西评分、引用或宣传得像是学生自己产出的一样。
 
-**2.** 每一次都把无辅助的测量与有辅助的测量并排收集。
+**2.** 把学生在没有工具时能做什么，放在他们借助工具能做什么旁边一起测量。
 
 **3.** 把流畅、信心和参与度当作使用的特征，而不是学习。
 
-**4.** 把保障措施放进工作流程，不要放进一句警告。
+**4.** 把保障措施放进任务或软件，不要放进一句警告。
 
-**5.** 假定工具能看到的任何数据都会被保留、被合并、被泄露。
+**5.** 假定工具能看到的任何东西都会被存储、与其他数据合并，并最终泄露。
 
 **6.** 如果一项主张带着演示却没有比较，那就是营销。
 
 ## 面向教师
 
-**不要把产出认证为能力。** 一份打磨过的提交物，只能证明这是一份打磨过的提交物。如果学生交来一篇文献综述，其中的来源你无法与课程教过的任何内容对照，而这项评估又区分不出这个学生无辅助时能做什么，那么这项评估已经不再测量文凭所宣称的那件事（[[assessment-validity|评估效度]]，[[authentic-assessment|真实性评估]]）。解决办法是重新设计任务；更严格的荣誉准则做不到这一点。
+**不要把一份打磨过的提交当作学习的证据。** 一份打磨过的提交物，只能证明这是一份打磨过的提交物。如果学生交来一篇文献综述，其中的来源你无法与课程教过的任何内容对照，而这项评估又区分不出这个学生无辅助时能做什么，那么这项评估已经不再测量文凭所宣称的那件事（[[assessment-validity|评估效度]]，[[authentic-assessment|真实性评估]]）。解决办法是重新设计任务；更严格的荣誉准则做不到这一点。
 
 **不要把检测器分数当作不当行为的证据。** 在一项针对 642 篇已发表摘要的对照研究中，检测器把 38–80% 符合指南的轻度人工智能编辑标了出来，也把 9–15% 未经修改的人类写作标了出来，而经过人性化服务处理的改写，抓到的不足 4%（[[karr-ai-detection-humanization-2026|Karr 等，2026]]）。一项独立基准测试发现，14 个商业工具没有一个达到 80% 的准确率，而简单的同义改写就能把这个数字再砍掉一半（[[teichmann-detecting-undetectable-misconduct-2026|Teichmann 等，2026]]）。在现实的基准率下，误报多于真报（[[should-we-use-ai-detectors|我们应当使用人工智能检测工具吗？]]）。检测器可以开启一次谈话；它结束不了一次谈话。
 
@@ -56,7 +56,7 @@ ai_assist:
 
 **不要把参与度当作学习。** 任务时间、满意度、求助次数和聊天活跃度都容易测量，也都完全可以与毫无学习并存。在一项 3 × 2 实验中，186 名参与者在一个人工智能支持的平台上判断民事案件；一道护栏把转向错误人工智能立场的比例从 42–60.5% 降到 5.7–8.2%，却没有在本次会话内产生可测量的学习效应（β = 0.03，p = 0.18；[[tuo-armada-multi-agent-debate-overreliance-2026|Tuo 等，2026]]）。行为变了；学习测量没有动（[[student-engagement|学生参与]]）。
 
-**不要在界面本可以约束的地方依赖警告。** 一个能产出成品答案的辅导工具，在截止日期的压力下就会产出它，无论教学大纲怎么写。真正起作用的护栏，是内建在互动里的那一个（[[reducing-ai-misuse|减少 AI 滥用]]，[[pedagogical-safety|教学安全性与心理安全感]]）。前两次尝试中扣住最终答案，是一个设计决定；要求学生不要开口要答案，只是一个请求。
+**不要在本可以阻止它的软件面前依赖一句警告。** 一个能产出成品答案的辅导工具，在截止日期的压力下就会产出它，无论教学大纲怎么写。真正起作用的护栏，是内建在互动里的那一个（[[reducing-ai-misuse|减少 AI 滥用]]，[[pedagogical-safety|教学安全性与心理安全感]]）。前两次尝试中扣住最终答案，是一个设计决定；要求学生不要开口要答案，只是一个请求。
 
 **不要把学生作业、个别化教育计划、纪律记录或可识别的草稿粘贴进消费级工具。** 数据最小化是你代表学生做出的设计决定，不管你有没有想过这件事（[[privacy|隐私]]）。那个免费聊天机器人账号在回答关于某个学生行为计划的问题时，也把这份计划复制到了别人的服务器上。
 
@@ -142,7 +142,7 @@ ai_assist:
 
 ## 为什么这些要放在一起
 
-上面每一条，都是把一个代理指标提升为裁决。文章代表作者，分数代表不当行为，微笑代表共情，演示代表学习。每一次的纠正都一样：点名构念，找到一个可能得出相反结果的测量，并把它与方便的那个一并收集。
+上面每一条，都是把替身当成了真东西。文章代替了作者，检测器分数代替了不当行为，微笑代替了共情，演示代替了学习。每一次的修正都一样：说出你真正想知道的东西，找到一个可能得出相反结果的测量，并把它与那个容易得到的测量并排收集。
 
 这些告诫没有一条是说工具永远是错的。检测器可以成为与学生谈话的理由。聊天机器人可以是有用的排练。仪表盘可以成为提出问题的提示。造成伤害的是替代。
 
@@ -158,7 +158,7 @@ ai_assist:
 
 - [[addressing-common-misconceptions-ai-education|我们应当如何纠正人们对教育中人工智能的常见误解？]]：这些做法背后的信念，以及如何在不居高临下的前提下纠正它们。
 - [[limitations-in-aied-research|AIEd 研究的局限]]：证据基础尚不能支持什么。
-- [[reducing-ai-misuse|减少 AI 滥用]]：针对误用的结构性杠杆，以及它们为何胜过说教。
+- [[reducing-ai-misuse|减少 AI 滥用]]：防止滥用的任务与软件改动，以及它们为何比提醒更有效。
 - [[pedagogical-safety|教学安全性与心理安全感]]：一个辅导工具在通过所有内容检查的同时，能对学习者做什么。
 - [[should-we-use-ai-detectors|我们应当使用人工智能检测工具吗？]]：检测器证据的完整版本。
 - [[checking-whether-educational-ai-works|如何判断一个教育 AI 是否真的有效，而不只是分数好看？]]：在采用一项主张之前如何评估它。

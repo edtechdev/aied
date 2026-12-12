@@ -1,13 +1,13 @@
 ---
 title: 学习者建模与自适应教学
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:19:58-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 关于 [[zhang-ml-student-progress-programming-2026|Zhang、Jeffries 与 Koprinska（2025）]] 的研究表明，忠实的表征并不需要最复杂的模型家族：一个轻量、内在地可解释的决策树学生模型——由课程内容交互特征（而非丰富的遥测数据）构建——能在大规模在线 [[cs-education|编程]]课程中预测模块级的进度（准确率 85–91%），并区分出疏离的高风险者、疏离却成功者，以及投入的高表现者这些 [[student-engagement|投入度]]画像，支持大规模 [[learning-analytics|学习分析]] 的早期预警。
 
 一个预测性学习者模型也可以建立在注册的结构之上，而非轨迹数据：TRACE 把每个学期编码为一组无序的课程集合，并联合预测课程集合与成绩，在 5,326 名学生、十年的数据上把成绩预测误差降到 0.1339 MAE——比只预测成绩的模型低 46.4%（[[trace-course-grade-prediction-2026|Savala（2026）]]）。
+
+特征集本身就是一项建模决策，而非一个预处理步骤。在开放大学的课程交互日志（28,785 名学生、22 门课程）上，在末期阶段把一门课程的资源从平均 286.91 个削减到 20 个，只有当由一个遗传搜索来挑选这些资源时才有帮助。一个五选择器投票集成在早期与末期阶段至少比全资源基线低 2%，而遗传选择器则比该基线高出 5% 到 10%。遗传路线在课程后期还达到约 70% 的四分类准确率，而早期约为 50%（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu 与 Remolar（2026）]]）。在同一批日志上运行的两种选择方法，对哪些资源类型重要给出了不同的看法，因此一个学习者模型的特征既承载了选择器的假设，也承载了课程的结构。
 
 学生模型也可以纯粹由行为轨迹构建，并仍能支持适应。[[an-goel-self-directed-modeling-2026|An、Hammock 与 Goel（2025）]] 从 315 名在 VERA 中构建 822 个生态模型的在线学习者的点击流中，推导出三种投入度画像——观察、构建与探索——完全没有使用任何人口统计或情境数据，并表明这些画像能预测模型质量（探索产出最复杂、最多样的模型，而观察则以复制的模型为主）。这类投入度层面的刻画，正是 [[adaptive-learning|自适应教学]]层可以消费以定向反馈的粗粒度学生模型。
 

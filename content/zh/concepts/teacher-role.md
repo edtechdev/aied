@@ -1,7 +1,7 @@
 ---
 title: 教师角色
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T12:22:04-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-08T02:36:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -63,6 +63,10 @@ connected_podcasts: [teacher-role-curator-of-learning]
 
 - **制作一个机器人不等于控制它教什么。**27 名[[k-12|中学]]教师配置了一款"按目的与规则"的聊天机器人创作工具，生成的对话行为只有部分保真：响应性对齐率从 88.9%、人物设定 81.5%，下降到规则遵循 70.4%、目的 59.3%，且规则遵循依所选模型而异——这种"执行/评价缺口"使"教师作为设计者"这一角色成为对意图的排练而非其保证（[[teachers-configure-educational-chatbots-2026|Riahi 等（2026）]]）。
 - **课堂进行中的控制，而不只是编写阶段的控制。** 在一堂 75 分钟的编程课上，教师实时调整了[[pedagogical-agent|TA 代理]]的支持级别——在沉默、基于提示、技术性和自动之间——整班调整了 8 次，并针对 22 名个别学生分别调整，同时有 15 条警报标记出索取答案和浅层完成（[[zhang-classaid-instructor-orchestration-2026|Zhang 等（2026）]]）。教师的权威体现在设定代理可以提供何种帮助，而不是逐一批准每个答案。
+
+- **解读一条警报。** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan]]观察了一位教师和八名高中几何学生。一组情绪警报促使教师在全班范围内重新表述了这个问题。另一次，教师让学生继续下去。对教师而言，要做的判断是学生的工作中是否有任何东西需要帮助。该研究并未确立系统推断情绪的准确程度。
+
+- **决定由谁来解读一块显示界面。** 在[[breideband-community-builder-cobi-2026|Breideband 及其同事的 CoBi 试点]]中，一些教师邀请学生质疑系统对小组谈话的分类方式。另一些教师则用这块界面来监控表现。一次教师工作坊可以用一条被误分类的评论来演练前一种讨论。这些试点考察的是课堂使用与可行性，并未测量协作是否有所改善。
 - **编写内容，是教育者角色中 ITS 文献大多略去的那一部分。** 在 21 项课堂研究中，只有 2 项描述了要求教育者自行编写内容的领域无关系统，而 160 条教育者视角陈述中有 66 条涉及学习者分析与监控（[[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger 与 Kriglstein，2026]]）。当材料与评估以预制形式到来时，共同设计者的姿态已经由供应商替教育者决定了。
 - **[[teacher-education|职前]]培养：**[[ai-tpack-preservice-math-teachers|基于 TPACK 的培训]]和[[educational-development|教育发展]]项目让未来教师在进入课堂之前为人工智能增强的课堂做好准备。[[zhuang-zhang-chatgpt-math-teacher-education-2026|模拟学生角色扮演]]把它延伸为动手实践：一个扮演充满数学[[misconceptions|迷思概念]]的中学生的定制 ChatGPT 机器人（Student GPT），让职前教师在低风险环境中演练诊断与引导学生推理，为一项核心教学任务——读懂并补救学生的思维——做好准备。
 - **设计单位是教学参数，而不是一行代码。**四名职前小学教师用八周时间搭建 Gemini 智能体，并把其中一些迁移到 Raspberry Pi 5 机器人上，他们调节的是参数而非代码：把反馈改写为邀请再试一次，把提示反向，把问题削减为一个，把回答缩短，把轮流发言放慢。这些修改的标准来自一位在职教师的提示示例，因此[[agency|能动性]]分布在一位导师和一套材料之间，而不是集中在某一位设计者身上（[[lee-kim-vibe-coding-agents-educational-robot-2026|Lee 与 Kim（2026）]]）。
