@@ -1,7 +1,7 @@
 ---
 title: "What Are the Main Lessons from AI in Education Research?"
 created: "2026-12-11T19:21:49-05:00"
-updated: "2026-12-11T21:22:00-05:00"
+updated: "2026-12-11T19:49:51-05:00"
 type: faq
 weight: 105
 foundations: [ai-education, ai-literacy, cognitive-offloading]

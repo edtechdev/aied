@@ -34,7 +34,7 @@ export const faqIndex: FaqSection[] = [
   {
     heading: 'Start here',
     blurb: 'Four broad questions worth reading before the specific ones, whichever role you are in.',
-    items: ['main-lessons-by-audience', 'top-10-findings-ai-education-instructors', 'addressing-common-misconceptions-ai-education', 'what-not-to-do-ai-education'],
+    items: ['lessons', 'top-10-findings-ai-education-instructors', 'addressing-common-misconceptions-ai-education', 'what-not-to-do-ai-education'],
   },
   {
     heading: 'Course and institutional policy',

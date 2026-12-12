@@ -1,9 +1,9 @@
 ---
 title: "What Are the Top 10 Findings from AI in Education Research That Educators Should Know About?"
 created: "2026-08-24T09:42:00-04:00"
-updated: "2026-12-11T19:15:13-05:00"
+updated: "2026-12-11T19:49:51-05:00"
 type: faq
-connected_faqs: [main-lessons-by-audience, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
+connected_faqs: [lessons, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
 foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]
