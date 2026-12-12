@@ -2,7 +2,7 @@
 connected_resources: [pressing-prompts, student-guide-to-ai]
 title: "تفکر انتقادی (Critical Thinking)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-10T18:02:05-05:00"
+updated: "2026-12-12T16:49:40-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding, socratic-method]
@@ -13,7 +13,7 @@ confidence: medium
 connected_concepts: [metacognition, cognitive-offloading, ai-literacy, generative-ai, higher-ed, problem-based-learning, intelligent-tutoring, educational-development, teacher-role, student-experience, chemistry-education, biology-education, cognitive-surrender, reflection, critical-ai-literacy]
 connected_articles: [abao-genai-critical-thinking-stem-review-2026, ai-overreliance-complex-adaptive-system-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, avraamidou-ai-colonization-science-education, ayres-critical-ai-literacies-media-literacy-2026, caeai-ai-companions-learning-over-performance-2026, cetin-ai-comparative-reflection-modelling-2026, chen-chatgpt-assisted-teacher-feedback-critical-thinking-2026, cognitive-commons-ai-expertise-regeneration, critical-thinking-paradox-genai-learning-2026, daoism-ai-education-philosophy-2026, davor-ai-supported-learning-higher-order-outcomes-2026, genai-dependence-research-creativity-2026, genai-support-threaten-learning-k20-expert-consensus-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, illmann-gen-cor-log-data-indicators-2026, joung-math-error-genai-literacy-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, lara-nieto-critical-thinking-ai-scale-2026, lau-critical-thinking-ai-use-scale-2026, layer-sensitive-cognitive-offloading-writing-2026, lftutor-logical-fallacy-education-2026, li-mroziak-reorienting-critical-ai-literacy, lu-ai-multimodal-writing-critical-thinking-2026, luo-ibl-patterns-llm-bloom-2026, ma-ai-literacy-critical-thinking-design-education-2026, melanou-genai-learning-dynamics-longitudinal-2026, motivational-gain-trumping-cognitive-offloading-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, pearls-epistemic-verification-2026, pedagogy-ai-mistakes, probing-ai-generated-physics-solutions-2026, ren-metacognitive-awareness-genai-reliance-2026, shaw-nave-cognitive-surrender-2026, shojaei-genai-dependence-critical-thinking-employability-2026, student-reception-genai-analogies-computing-2026, vega-baudrit-genai-university-chemistry-education-review-2026, zapata-hernandez-genai-cognitive-infrastructure-review-2026, zhao-genai-higher-order-thinking-meta-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, dillig-bohmer-isse-critical-thinking-genai-classroom-2026, li-academic-stress-ai-dependence-2026]
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -122,12 +122,6 @@ ai_assist:
 
 - **ساختار شراکت، نه مواجهه، رابطه را حمل می‌کند.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun و Toker (2026)]] 891 دانشجوی آمریکایی و ترکی را با نظریهٔ سامانه‌های حافظهٔ تبادلی مدل‌سازی کردند و یافتند نه توان اندیشیدن خودارزیابی‌شده و نه اطمینان به شراکت با AI تفکر انتقادی را به‌طور مستقیم پیش‌بینی کرد. هر دو به آشنایی با GenAI انجامید، که به‌نوبهٔ خود تنها دو رفتار را پیش‌بینی کرد: تخصص‌یابی و هماهنگی کار (b = 0.636) و تبدیل بازاندیشانهٔ خروجی (b = 0.367). آن رفتارها تفکر انتقادی را پیش‌بینی کردند (b = 0.230 و b = 0.175) بی‌آنکه مسیر مستقیمی باقی بماند (CFI = 0.974، RMSEA = 0.048). این نسخهٔ سازوکاری همان نتیجهٔ صفر تکرارشوندهٔ این حوزه است: ساعت‌های استفاده و شایستگی خودارزیابی‌شده جانشین تفکر انتقادی نیستند، و آنچه یک مطالعه می‌سنجد وقتی از مواجهه می‌پرسد ورودی زنجیره است نه برآیند آن.
 
-## تصورات نادرست رایج
-
-- **«prompt بهتر تفکر انتقادی بهتری تولید می‌کند.»** **کنترل ساختارمند گفت‌وگو، نه prompt بهتر**، مربی مغالطه را از چت‌بات مناظره‌گر جدا می‌کند: گذر هر نوبت از **تشخیص قصد مبتنی بر Toulmin** کار را انجام داد. سازوکار، ساختار تعامل است نه جمله‌بندی.
-- **«استفاده از GenAI تفکر انتقادی را مستقیماً بالا می‌برد.»** وقتی در برابر یک میانجی آزموده شد، مسیر مستقیم دوام نیاورد: ظرفیتی که دانشجویان به [[feedback-literacy|سواد بازخورد]] می‌آورند همان مسیر است و ابزار بالادست آن می‌نشیند.
-- **«اثر فراتحلیلی یکدست است.»** در **29 آزمایش**، GenAI تفکر مرتبهٔ بالاتر را به‌طور متوسط بالا برد (**g = 0.609**) با تفکر انتقادی در **ES = 0.691**. اثرهای تجمیعی متوسط بر مداخلات ناهمگون از مقوله پشتیبانی می‌کنند نه از یک طراحی مشخص.
-
 ## دو مسیر، یک اثر خالص
 
 اینکه استفاده از AI به تفکر انتقادی کمک می‌کند یا آسیب می‌زند بستگی دارد به اینکه کدام سازوکار سنجیده شود. یک مدل معادلات ساختاری فراتحلیلی در 2026 که 31 مطالعه و 16,357 یادگیرنده را تجمیع کرد **دو مسیر غیرمستقیم با اندازهٔ تقریباً برابر در جهت‌های مخالف** یافت: استفاده از AI وابستگی را بالا برد، که تفکر انتقادی را پایین آورد (β = −0.212)، و [[motivation|انگیزش یادگیری]] را بالا برد، که آن را بالا برد (β = +0.217). این مسیرها تقریباً دقیقاً یکدیگر را خنثی کردند — β غیرمستقیم کل = 0.004 — و یک اثر مستقیم مثبت کوچک (β = 0.149) و 40% از واریانس تبیین‌شده باقی گذاشتند.([[motivational-gain-trumping-cognitive-offloading-2026|Wang et al., 2026]])
@@ -137,3 +131,9 @@ ai_assist:
 **مسیر سومی از درگیری می‌گذرد، و تنها برای برخی از گونه‌های سواد.** حساب دو-مسیری بالا فرض می‌گیرد که استفاده از AI از راه وابستگی و انگیزه بر تفکر انتقادی اثر می‌گذارد. Ma (2026) مسیری از راه [[student-engagement|درگیری]] می‌افزاید و نشان می‌دهد که گزینشی است. در پیمایشی بر 72 دانشجوی طراحی پس از یک دورهٔ هشت‌هفته‌ای، نمرهٔ ترکیبی [[ai-literacy|سواد AI]] تنها تا حدی و از راه درگیری به تفکر انتقادی رسید، با مسیر غیرمستقیم 0.113 در برابر مسیر مستقیم 0.285. در سطح ابعاد تنها *آگاهی* تماماً از راه درگیری می‌رفت؛ *ارزیابی* مسیری مستقیم داشت بی‌آنکه مسیر غیرمستقیم معناداری داشته باشد، و *کاربرد* هیچ‌یک از دو پیامد را جابه‌جا نکرد. داده‌ها خودگزارشی از یک دورهٔ کوچک‌اند، که اساس گرفتن این مسیر را رد می‌کند، اما الگو نشان می‌دهد که مسیر بستگی دارد به اینکه یک دوره کدام گونهٔ سواد را می‌آموزد ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma، 2026]]).
 
 تفکر انتقادی می‌تواند زودتر هم عمل کند، بر مسیر ورود به وابستگی نه بر پیامدهای آن. در پیمایشی از 1,178 دانشجوی دانشگاهی چینی، تفکر انتقادی خودگزارش‌شده در بافت AI پیوند میان فشار تحصیلی و انگیزش واگذاری کار شناختی را تضعیف کرد ([[li-academic-stress-ai-dependence-2026|Li و Xu، 2026]]). پیوند غیرمستقیم شرطی با وابستگی به AI از 0.138 در نمره‌های پایین تفکر انتقادی به 0.046 در نمره‌های بالا افتاد. سنجه گرایش‌های گزارش‌شده به پرسش‌گری دربارهٔ اطلاعات AI و تأمل بر استدلال را ثبت کرد، نه راستی‌آزمایی مشاهده‌شده، و طرح مقطعی توالی را نیازموده می‌گذارد.
+
+## تصورات نادرست رایج
+
+- **«prompt بهتر تفکر انتقادی بهتری تولید می‌کند.»** **کنترل ساختارمند گفت‌وگو، نه prompt بهتر**، مربی مغالطه را از چت‌بات مناظره‌گر جدا می‌کند: گذر هر نوبت از **تشخیص قصد مبتنی بر Toulmin** کار را انجام داد. سازوکار، ساختار تعامل است نه جمله‌بندی.
+- **«استفاده از GenAI تفکر انتقادی را مستقیماً بالا می‌برد.»** وقتی در برابر یک میانجی آزموده شد، مسیر مستقیم دوام نیاورد: ظرفیتی که دانشجویان به [[feedback-literacy|سواد بازخورد]] می‌آورند همان مسیر است و ابزار بالادست آن می‌نشیند.
+- **«اثر فراتحلیلی یکدست است.»** در **29 آزمایش**، GenAI تفکر مرتبهٔ بالاتر را به‌طور متوسط بالا برد (**g = 0.609**) با تفکر انتقادی در **ES = 0.691**. اثرهای تجمیعی متوسط بر مداخلات ناهمگون از مقوله پشتیبانی می‌کنند نه از یک طراحی مشخص.

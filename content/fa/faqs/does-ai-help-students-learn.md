@@ -1,7 +1,7 @@
 ---
 title: "آیا استفاده از هوش مصنوعی واقعاً به یادگیری دانشجویان من کمک می‌کند؟"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-01T05:20:00-05:00"
+updated: "2026-12-12T16:42:29-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 connected_podcasts: [the-performance-gap]
@@ -14,7 +14,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: "faqs/does-ai-help-students-learn"
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:

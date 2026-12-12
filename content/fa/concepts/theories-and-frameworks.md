@@ -1,7 +1,7 @@
 ---
 title: "نظریه‌ها و چارچوب‌ها (Theories and Frameworks)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-10T18:12:00-05:00"
+updated: "2026-12-12T16:35:47-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026]
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -122,6 +122,8 @@ ai_assist:
 چارچوب‌ها شواهد نیستند. معمولاً از بافت‌های پیش از LLM وام گرفته و به‌دست هر که به کارشان می‌برد بومی‌سازی می‌شوند، می‌توانند کارکرد برندسازی داشته باشند، و مدل‌های مرحله‌ای پذیرش تیک‌زدنی را تشویق می‌کنند که حرکت در سطوح را گزارش می‌کند نه یادگیری را. ادعاهای متکی بر یک چارچوب را باید در کنار [[limitations-in-aied-research|محدودیت‌های میان‌برشی این حوزه]]، [[assessment-validity|روایی]] هر چیزی که پیامد را سنجیده، و محدودیت‌های شناخته‌شدهٔ [[self-report-measures|خودگزارشی]] خواند.
 
 هم‌راستایی سازوکار با نظریه با این حال می‌تواند تعیین‌کننده باشد: یک ترکیب مضمونی از 55 پژوهش [[game-based-learning|یادگیری بازی‌بنیان]] با پشتیبانی AI نشان داد اثربخشی به این بسته بود که سازوکار AI همان پداگوژی‌ای را محقق کند که قرار بود خدمتش کند، نه به پیچیدگی الگوریتمی ([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]]).
+
+یک مرور یکپارچهٔ انتقادی سازمان می‌دهد که چگونه چارچوب‌های آموزشی AI را در پنج حالت جذب می‌کنند: کاربرد، مشخص‌سازی بافتی، بسط سازه، بازآرایی رابطه‌ای و سنتز ویژهٔ AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas و Kotsis]]). پشتوانه هرچه ادعا بزرگ‌تر می‌شود نازک‌تر می‌شود. دو حالت نخست بر نمایش‌ها و بازتعریف‌ها تکیه دارند، بسط بر توسعهٔ مقیاس و اجماع متخصص، و دو حالت آخر تنها بر استدلال.
 
 ## تصورات نادرست رایج
 

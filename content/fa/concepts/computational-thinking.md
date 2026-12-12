@@ -1,7 +1,7 @@
 ---
 title: "تفکر محاسباتی (Computational Thinking)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-12T16:43:20-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [cs-education, stem-education, ai-literacy, k-12, prompt-engineering, adaptive-learning, llm, generative-ai, higher-ed, educational-robotics, game-based-learning, project-based-learning, physics-education, scaffolding, critical-thinking, teacher-education, simulation, socratic-method, misconceptions, agentic-ai]
 connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-ai-agent-creation, reshaping-cs-education-genai, prompt-problems-nl-programming-mistakes, llm-computational-thinking-physics-2026, hashmi-socratic-physics-chatbot-2025, visual-query-tracer-declarative-logic-learning, llm-intervention-design-cs-review, academic-league-of-ai-2026, ai-play-framework-early-childhood-2026, edusim-llm-robotic-simulation-education-2026, computational-thinking-educational-robotics-secondary-2026, microbit-robotics-machine-learning-teacher-training-2026, chat-debugging-human-ai-collaboration-circuits, student-misconceptions-conditionals-loops-taxonomy, genai-oop-programming-assessments-2026, game-based-gamified-robotics-education-review-2026, solving-vs-evaluating-genai-solutions, zhang-ct-ai-training-test-2026, computational-thinking-aica-2026, ai-writes-code-student-writes-model-2026, code-to-learn-genai-artifact-construction-2026, astor-computational-thinking-meta-review-2026, tsingidou-ct-robotics-kindergarten-2026, praise-non-programmer-ai-model-implementation-2026, koraneekij-codecraft-computational-thinking-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, huang-ai-literacy-vocational-problem-solving-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026]
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ ai_assist:
 شواهد فراتحلیلی تازه این تصویر را تیزتر می‌کند. [[astor-computational-thinking-meta-review-2026|یک فرامرور بر 128 مرور نظام‌مند تفکر محاسباتی]] نشان می‌دهد این حوزه بر تعریفی یکپارچه از تفکر محاسباتی هم‌گرا می‌شود: استدلال با مدل‌های انتزاعی که برای حل مسئله از گام‌ها و الگوریتم‌های محاسباتی بهره می‌گیرند — دقیقاً همان نوع اندیشیدنِ مدل‌ساز (نه پاسخ‌مصرف) که یادگیری تولیدمحور می‌طلبد. [[tsingidou-ct-robotics-kindergarten-2026|پژوهش رباتیک و تفکر محاسباتی در مهدکودک]] نشان می‌دهد حتی یادگیرندگان دوران اولیهٔ کودکی از راه ساختن بازی‌بنیان با ربات‌ها تولیدکننده می‌شوند، با یادگیری مسئله‌محور، [[storytelling-in-education|قصه‌گویی]] و داربست‌بندی — نخستین گام تحولی به سوی دیدن فناوری به‌عنوان چیزی که آدمی می‌سازد، نه فقط به کار می‌برد. و [[solving-vs-evaluating-genai-solutions|پژوهش ارزیابی و نقد]] نشان می‌دهد تفکر محاسباتی را می‌توان از راه داوری و اشکال‌زدایی راه‌حل‌های ناقص هوش مصنوعی تمرین کرد — موضعی تولیدکننده در برابر خروجی هوش مصنوعی که در برابر دام مصرف منفعلانه مقاومت می‌کند.
 
 نتیجهٔ عملی این است که آموزش تفکر محاسباتی باید چنان طراحی شود که یادگیرندگان *با هوش مصنوعی چیز بسازند* — نوشتن مدل، ساختن عامل، آفریدن فرآورده و نقد خروجی هوش مصنوعی — نه دریافت راه‌حل‌های آماده. این هم تفکر محاسباتی را عمیق‌تر می‌کند و هم [[ai-literacy|سواد هوش مصنوعی]] را مشارکتی و خلاق می‌سازد نه صرفاً مفهومی. معلمان نیز به پشتیبانی نیاز دارند تا از به‌کارگیری ابزارهای هوش مصنوعی به طراحی فعالیت‌های یادگیری تقویت‌شده با هوش مصنوعی برسند (بنگرید به [[teacher-role|نقش مدرس]] و [[professional-training|آموزش حرفه‌ای]]).
+
+تمایز CT 1.0 / CT 2.0 یک بررسی طراحی برای چنین دوره‌هایی است. چارچوب‌بندی Tedre و همکاران در 2021 هستهٔ قاعده‌محور — تجرید، تجزیه، الگوریتم‌ها — را نگه می‌دارد و کردارهای داده‌محور را می‌افزاید: پاک‌سازی و برچسب‌گذاری داده، سپس آموزش یک مدل برای یک مقصود. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya و همکاران (2026)]] یک ماژول پنج‌هفته‌ای تربیت معلم ساختند که هر دو نیمه را در ده فعالیت پوشش می‌داد — Scratch و Zoombinis، یک ربات Finch، AI for Oceans از Code.org، Teachable Machine، و بحث‌های پایانی اخلاقی — و اطمینان ۳۹ معلم پیش‌ازخدمت دورهٔ ابتدایی را در آموزش AI به‌شدت بالا برد در حالی که باورشان به اینکه آموزش نتایج دانش‌آموز را تغییر می‌دهد تکان نخورد. تولید یک مدل و آموختن تولید آن به دیگری دو شایستگی جدا از هم‌اند، و یک ماژول می‌تواند اولی را فراهم کند بی‌آنکه دومی را لمس کند.
 
 بازاستفاده از مدل‌های دیگران به موضع تولیدکننده تعلق دارد: پیاده‌سازی یک مدل هوش مصنوعی منتشرشده — انتخاب، نصب، اجرا و اعتبارسنجی آن — را می‌توان به‌عنوان مهارتی ساختارمند و آموختنی با مسیر جایگزین برای هر شکست پیش‌بینی‌شده آموزش داد، و سه دانشجوی کارشناسی [[chemistry-education|شیمی]] بدون پیشینهٔ برنامه‌نویسی در چهار ماه یک مدل پیش‌بینی آنزیم-سوبسترا را بازتولید و گسترش دادند ([[praise-non-programmer-ai-model-implementation-2026|Achterweust و همکاران (2026)]]).
 

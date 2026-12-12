@@ -1,7 +1,7 @@
 ---
 title: "توسعهٔ نظریه در AI در آموزش (Theory Development in AI in Education)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-10T18:12:54-05:00"
+updated: "2026-12-12T16:38:43-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ methods: [research-methods-aied]
 connected_concepts: [learning-theories, philosophy-of-ai-in-education, limitations-in-aied-research, research-methods-aied, generative-ai, constructivist, metacognition, cognitive-offloading, learning-gains, ai-education, ai-ed-evaluation, community-of-inquiry, cognitive-surrender, critiques-of-ai-in-education]
 connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, reclaiming-epistemic-agency-co-agency-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, du-yuan-epistemic-dependence-2026, absent-cognitive-baseline-2026, cognitive-commons-ai-expertise-regeneration, genai-performance-vs-learning, constructing-epistemic-ai-literacy-student-ai-co-programming, credential-cognitive-stewardship-ai-assessment, ai-cognitive-partner-co-regulation-learning, epistemic-proactivity-math, strydom-human-gai-paradigms-2026, critical-thinking-paradox-genai-learning-2026, dollinger-equitable-assessment-ai-2026, shaw-nave-cognitive-surrender-2026, reconceptualizing-community-inquiry-generative-ai, farazouli-navigating-uncertainty-teachers-genai-2026, rismanchian-ai-education-four-decades-aixed-2026, daoism-ai-education-philosophy-2026, edubehaviors-auditable-coding-educational-dialogues-2026, metacognitive-ownership-human-ai-regulation-2026, synthetic-position-self-authorship-2026, capability-decision-model-teacher-readiness-2026, ai-connectedness-adolescent-mental-health-2026, page-cognitive-partnership-cycle-human-ai-2026, friction-paradox-generative-ai-education-abroad-2026, webb-pck-genai-2026]
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ ai_assist:
 
 ## پیشبرد نظریهٔ تثبیت‌شده
 
-کارهای دیگر نظریهٔ موجود را به بافت AI گسترش می‌دهند نه آنکه پارادایم‌های تازه بنیان گذارند: کار [[critical-thinking-paradox-genai-learning-2026|پارادوکس تفکر انتقادی]] [[cognitive-offloading|نظریهٔ بار شناختی]] را با آموزش کاهش بار در چارچوبی سه‌سطحی ادغام می‌کند؛ [[dollinger-equitable-assessment-ai-2026|ارزیابی منصفانه]] [[assessment|ارزیابی]] را زیر اختلال GenAI بازنظریه‌پردازی می‌کند. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] خودِ چارچوب [[community-of-inquiry|جامعهٔ کاوش]] را بازمفهوم‌سازی می‌کنند: به‌جای چارچوب‌بندی GenAI به‌عنوان ابزار، شریک گفت‌وگویی یا «حضور چهارم» حدسی، آن را به‌عنوان *شرطی معرفتی* بازموضع‌سازی می‌کنند که نحوهٔ برساخته شدن، شواهدمند شدن و حکمرانی حضور شناختی، اجتماعی و [[teacher-role|تدریسی]] را بازآرایی می‌کند — و حضورهای CoI را به‌عنوان دستاوردهای اجتماعی‌فنی هم‌نشینی‌های انسان–GenAI بازچینی می‌کنند و اکتشافی‌ای مبتنی بر پیکربندی پیشنهاد می‌کنند که در آن درگیری GenAI و کیفیت کاوش از راه پاسخ‌گویی انسانی به‌طور شرطی مرتبط‌اند. بخش عمدهٔ این کار، کار چارچوب مفهومی است ([[drummond-genai-business-schools-framework-2026|چارچوب‌های دانشکدهٔ کسب‌وکار]]، [[valid-student-simulation-llm-2026|شبیه‌سازی معتبر]]) که نظریه را برای عمل عملیاتی می‌کند.
+کارهای دیگر نظریهٔ موجود را به بافت AI گسترش می‌دهند نه آنکه پارادایم‌های تازه بنیان گذارند: کار [[critical-thinking-paradox-genai-learning-2026|پارادوکس تفکر انتقادی]] [[cognitive-load-theory|نظریهٔ بار شناختی]] را با آموزش کاهش بار در چارچوبی سه‌سطحی ادغام می‌کند؛ [[dollinger-equitable-assessment-ai-2026|ارزیابی منصفانه]] [[assessment|ارزیابی]] را زیر اختلال GenAI بازنظریه‌پردازی می‌کند. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] خودِ چارچوب [[community-of-inquiry|جامعهٔ کاوش]] را بازمفهوم‌سازی می‌کنند: به‌جای چارچوب‌بندی GenAI به‌عنوان ابزار، شریک گفت‌وگویی یا «حضور چهارم» حدسی، آن را به‌عنوان *شرطی معرفتی* بازموضع‌سازی می‌کنند که نحوهٔ برساخته شدن، شواهدمند شدن و حکمرانی حضور شناختی، اجتماعی و [[teacher-role|تدریسی]] را بازآرایی می‌کند — و حضورهای CoI را به‌عنوان دستاوردهای اجتماعی‌فنی هم‌نشینی‌های انسان–GenAI بازچینی می‌کنند و اکتشافی‌ای مبتنی بر پیکربندی پیشنهاد می‌کنند که در آن درگیری GenAI و کیفیت کاوش از راه پاسخ‌گویی انسانی به‌طور شرطی مرتبط‌اند. بخش عمدهٔ این کار، کار چارچوب مفهومی است ([[drummond-genai-business-schools-framework-2026|چارچوب‌های دانشکدهٔ کسب‌وکار]]، [[valid-student-simulation-llm-2026|شبیه‌سازی معتبر]]) که نظریه را برای عمل عملیاتی می‌کند.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin and Chang (2026)]] [[self-regulated-learning|یادگیری خودتنظیم]] و تنظیم انسان–AI را با نام‌بردن آنچه یادگیرنده بر آن حکمرانی می‌کند گسترش می‌دهند — معیارها، [[evaluative-judgment|داوری‌های ارزشیابی]] و مجوز کنترل — نه فقط آنچه AI می‌کند.
 

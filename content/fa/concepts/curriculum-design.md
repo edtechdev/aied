@@ -1,7 +1,7 @@
 ---
 title: "طراحی برنامهٔ درسی (Curriculum Design)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-10T18:07:31-05:00"
+updated: "2026-12-12T16:40:54-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -42,6 +42,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## مقدمه
 
 طراحی برنامهٔ درسی به *چه چیزی* آموزش در سطح برنامه می‌پردازد و مکمل [[learning-design|طراحی یادگیری]] است که به *چگونه* در سطح درس می‌پردازد. این پژوهش می‌کاود که AI چگونه برنامه‌های درسی را در رشته‌ها از نو شکل می‌دهد — از مهندسی نرم‌افزار تا معماری تا آموزش سبز — و آموزشگران چگونه برنامه‌های درسی‌ای طراحی می‌کنند که سواد هوش مصنوعی را بدون قربانی کردن مبانی رشته‌ای در خود می‌گنجانند.
+
+یک معماری برای توسعهٔ درسِ یاری‌شده با AI ثبت می‌کند که کدام تصمیم‌ها از مدرس آمده، کدام از مدل، و هر یک بر چه شاهدی استوار بوده است ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). فرض بنیادین آن این است که چیزی که وقتی مدل پیاپی بر پیامدها، مواد و ارزیابی دست می‌گذارد فرسوده می‌شود منشأ تصمیم است، نه کیفیت برونداد. این مقاله طراحی را گزارش می‌کند و صریحاً نمی‌آزماید که آیا درسی را بهبود می‌بخشد.
 
 ## مضامین کلیدی پژوهش
 

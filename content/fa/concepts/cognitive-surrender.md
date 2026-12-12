@@ -1,7 +1,7 @@
 ---
 title: "تسلیم شناختی (Cognitive Surrender)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-10T18:04:16-05:00"
+updated: "2026-12-12T16:40:54-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -17,7 +17,7 @@ confidence: high
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
 translation_of: "concepts/cognitive-surrender"
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -53,10 +53,12 @@ ai_assist:
 | سازه | پرسش محوری | سازوکار زیان معمول | محل سنجش |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|تخلیهٔ شناختی]] | چه مقدار کار ذهنی واگذار می‌شود، و آیا کالیبره است؟ | تمرین جابه‌جاشده: یادگیرنده از [[desirable-difficulties|اصطکاک سودمند]] که مهارت می‌سازد می‌گذرد | زمان پاسخ و دقت در شرایط حضور و نبود ابزار؛ پانل‌های زمان پاسخ |
-| [[ai-misuse-learning-harm|اتکای بیش‌ازحد]] | آیا واگذاری مزمن و بی‌کالیبراسیون است نه راهبردی؟ | فرسایش مهارت، از دست رفتن انگیزه و خودکارآمدی، بدهی سواد | مقیاس‌های خودگزارشی، داده‌های ثبت وقایع، عملکرد در تکالیف انتقال بی‌یاری |
+| [[cognitive-offloading|اتکای بیش‌ازحد]] | آیا واگذاری مزمن و بی‌کالیبراسیون است نه راهبردی؟ | فرسایش مهارت، از دست رفتن انگیزه و خودکارآمدی، بدهی سواد | مقیاس‌های خودگزارشی، داده‌های ثبت وقایع، عملکرد در تکالیف انتقال بی‌یاری |
 | تسلیم شناختی | آیا [[evaluative-judgment|داوری ارزشیاب]] خود یادگیرنده پیش از پذیرش پاسخ درگیر می‌شود؟ | پذیرش بررسی‌نشدهٔ خروجی نادرست، اعتماد متورم، از دست رفتن نویسندگی | کوشش‌هایی که توصیهٔ هوش مصنوعی در آن‌ها درست یا نادرست است؛ رفتار رد کردن و راستی‌آزمایی |
 
-این سه روی یک نردبان می‌نشینند نه اینکه جای یکدیگر را بگیرند. تخلیه اغلب مولد است؛ وقتی راهبردی بودن را رها کند به اتکای بیش‌ازحد تبدیل می‌شود؛ تسلیم نسخه‌ای است که در آن گام ارزشیاب گم می‌شود. این تمایزها هم در عمل کشیده می‌شوند و هم در نظریه: [[young-people-learning-generative-ai-rapid-review-2026|مرور سریع سیدنی]] بر 271 مقالهٔ تجربی دربارهٔ [[generative-ai|هوش مصنوعی مولد]] از پیش‌دبستانی تا پایهٔ 12، رفتار دانشجویان را دقیقاً در همین سه مقوله سازمان می‌دهد — تسلیم، تخلیه و [[agency|عاملیت]] — و آن‌ها را در بُعدهای شناختی، [[metacognition|فراشناختی]] و عاطفی می‌گستراند. [[du-yuan-epistemic-dependence-2026|Du و Yuan (2026)]] همین مرز را از سوی دیگر می‌کشند: کمک ابزاری خروجی تولید می‌کند، کمک داوری‌محور *معیاری* را فراهم می‌کند که خروجی با آن داوری می‌شود، و تنها نوع دوم است که به‌طور قابل‌اعتماد کاری را جابه‌جا می‌کند که تخصص می‌سازد. شش معیار آنان — قابلیت مناقشه، قابلیت بازیابی، انتقال، قابلیت ردیابی، مسئولیت توزیع‌شده و تکثر معرفتی — تشخیصی برای تسلیم است نه سنجه‌ای برای میزان استفاده.
+نردبان خود بر [[cognitive-offloading|تخلیهٔ شناختی]] تعریف می‌شود: تخلیه اغلب مولد است، وقتی راهبردی بودن را رها کند به اتکای بیش‌ازحد تبدیل می‌شود، و تسلیم نسخه‌ای است که در آن گام ارزشیاب گم می‌شود. سطرهای بالا ثبت می‌کنند که در هر گام چه چیزی تغییر می‌کند.
+
+این تمایزها هم در عمل کشیده می‌شوند و هم در نظریه: [[young-people-learning-generative-ai-rapid-review-2026|مرور سریع سیدنی]] بر 271 مقالهٔ تجربی دربارهٔ [[generative-ai|هوش مصنوعی مولد]] از پیش‌دبستانی تا پایهٔ 12، رفتار دانشجویان را دقیقاً در همین سه مقوله سازمان می‌دهد — تسلیم، تخلیه و [[agency|عاملیت]] — و آن‌ها را در بُعدهای شناختی، [[metacognition|فراشناختی]] و عاطفی می‌گستراند. [[du-yuan-epistemic-dependence-2026|Du و Yuan (2026)]] همین مرز را از سوی دیگر می‌کشند: کمک ابزاری خروجی تولید می‌کند، کمک داوری‌محور *معیاری* را فراهم می‌کند که خروجی با آن داوری می‌شود، و تنها نوع دوم است که به‌طور قابل‌اعتماد کاری را جابه‌جا می‌کند که تخصص می‌سازد. شش معیار آنان — قابلیت مناقشه، قابلیت بازیابی، انتقال، قابلیت ردیابی، مسئولیت توزیع‌شده و تکثر معرفتی — تشخیصی برای تسلیم است نه سنجه‌ای برای میزان استفاده.
 
 ## روایت سه‌سامانه‌ای
 

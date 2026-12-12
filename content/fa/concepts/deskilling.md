@@ -1,9 +1,9 @@
 ---
 title: "تحلیل‌رفتگی مهارت (Deskilling)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T16:50:30-05:00"
 translation_of: "concepts/deskilling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 type: concept
 foundations: [cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -61,6 +61,8 @@ ai_assist:
 
 این جفت قوی‌ترین شواهد موجود است و ارزش دارد محدودیت‌هایش گفته شود. هر دو کوتاه‌مدت و تکلیف‌ویژه‌اند، هر دو به تمرین مربوط‌اند نه کار حرفه‌ای، و هیچ‌یک کسی را فراتر از یک جلسهٔ آزمون دنبال نمی‌کند.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali و همکاران (2025)]] این فقدان را بر چارچوب شایستگی خودِ یک حرفه می‌نگارند. آنان ادبیات پزشکی را در برابر شایستگی‌های PACES کالج‌های سلطنتی مرور کردند و یافتند ۱۲ مورد از ۱۷ نگرانی گزارش‌شده بر مهارت‌های بالینی نام‌دار می‌نشیند — معاینهٔ فیزیکی، تشخیص افتراقی، داوری بالینی، ارتباط — و بقیه بیرون از هر مقولهٔ شایستگی، در کار عملیاتی و ویژهٔ AI. سازوکار آن‌ها از دست رفتن فرصت است نه تنبلی: کارورزان ترکیب مواردی را از دست می‌دهند که پیش‌تر مهارت را می‌ساخت، پس کسری در کارورز می‌نشیند نه در ابزار.
+
 ## نردبان: کدام گام‌ها را شخص می‌تواند بسپارد
 
 [[prior-knowledge|دانش پیشین]] تعیین می‌کند آیا یک تکلیف برای شخصی که آن را انجام می‌دهد مرتبه‌بالاست یا روتین. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] *نردبان تخلیه* را بر همین مشاهده بنا می‌کند: با انباشته‌شدن تجربه، گام‌های بیشتری روتین می‌شوند و می‌توانند واگذار شوند و زمان را برای کاری آزاد کنند که آموزش به آن ارزش می‌دهد. نردبان در هسته‌ای می‌ایستد که شخص باید برای رسیدن به [[evaluative-judgment|داوری ارزشیابانه]] دربارهٔ خروجی ابزار، به انجام‌دادنش ادامه دهد.
@@ -83,6 +85,8 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim و همکاران (2026)]] این مسئله را در [[medical-education|آموزش پزشکی]] به‌جای سوءاستفاده، طبقه‌بندی نادرست می‌نامند و شکست را به تحلیل‌رفتگی، هرگز-مهارت‌نیابی و بد-مهارت‌یابی تقسیم می‌کنند. چارچوب SCAN آن‌ها می‌پرسد یک تکلیف معین کدام حالت تعامل را می‌تواند تحمل کند، که تصمیم را در سطح شخص و تکلیف قرار می‌دهد نه در سطح کوهورت.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila و همکاران (2023)]] این حلقه را درون یک شرکت حسابداری دنبال می‌کنند. نرم‌افزار تفاوت‌های استهلاک را بی‌صدا انجام می‌داد، حسابداران توان محاسبهٔ آن را از دست دادند، و پایایی و نه شکست محرک این فقدان بود: سامانه درست بود، پس هیچ‌کس بررسی نمی‌کرد، و بررسی تحلیل رفت. روایت آن‌ها از چاره‌ها همانی است که برای طراحی اهمیت دارد، زیرا هدایت آگاهانه پس از تأخیر سود می‌دهد در حالی که اتکا اکنون سود می‌دهد، پس هر جا چیزی در برابر آن نایستد، حلقهٔ سریع بار را برمی‌دارد.
+
 ## شکاف اندازه‌گیری
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] چیزی را نام می‌برد که تقریباً هیچ‌کس نسنجیده است: پس از آنکه دستیار برای روزها یا هفته‌ها کنار گذاشته شود چه رخ می‌دهد. این مقاله منحنی شست‌وشو با پارامترهای قابل‌برآورد، چهار پیامد کیفی (بازگشت کشسان، فلات جزئی، داربست نهفته، بازیابی بیش‌ازحد) و شش پیش‌بینی ابطال‌پذیر پیشنهاد می‌کند. هیچ دادهٔ خودش را گزارش نمی‌کند. [[favero-critical-ai-tutors-empower-enslave-2025|مقالهٔ موضعی Favero (2025)]] واژگانی را ساخت که مطالعات بعدی می‌آزمایند، و از نسلی از یادگیرندگان با تحلیل‌رفتگی شناختی هشدار داد بی‌آنکه شاهدی بر وجود آن ارائه کند.
@@ -97,11 +101,15 @@ ai_assist:
 
 یک هشدار اینجا جای دارد. [[hahn-ai-worked-examples-physics-undergraduate-2026|یک مثال کارشدهٔ هوشمندِ تحویل‌شده با چت‌بات]] در یک درس الکترودینامیک [[undergraduate-education|کارشناسی]] هیچ برتری یادگیری بر نمونهٔ ایستا نداشت؛ تنها کاربردپذیری بالا رفت. «با پشتیبانی AI» به‌خودی‌خود مادهٔ مؤثر نیست.
 
+مروری ملی از سوی دیگر به همین نتیجه می‌رسد. مؤسسهٔ امنیت AI بریتانیا در هشت پرسش دربارهٔ اثر AI بر مردم می‌یابد که اثر خالص یادگیری به چگونگی استفاده از ابزار بستگی دارد ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield و همکاران، 2026]]). دو پیامد را انتظار دارد: پهن‌تر شدن نابرابری میان دانشجویانی که ابزار را به شتاب بدل می‌کنند و آنان که به آن تسلیم می‌شوند، و جابه‌جایی در اینکه یک گواهی‌نامه کدام شایستگی‌ها را نشان می‌دهد. اثر برداشت را تثبیت‌شده می‌داند و فقدان دائمی مهارت را اثبات‌نشده.
+
 ## خوب استفاده‌کردن از AI مهارتی است که باید آموزش داده شود
 
 هماهنگ‌سازی یک سامانهٔ انسان–AI توانشی به‌حق است که چارچوب مشاعات شناختی آن را چیره‌دستی توزیع‌شده می‌نامد. این توانش رایگان نیست و عمومی هم نیست. سواد راستی‌آزمایی در همان مطالعهٔ 533 دانشجو خودتنظیمی فراشناختی را پیش‌بینی کرد (.167) اما نه تفکر انتقادی یا حل مسئله را مستقیماً.
 
 موضع صادقانه این است که [[ai-literacy|سواد هوش مصنوعی]] خطر را کم می‌کند بی‌آنکه بردارد. بخش‌هایی که اهمیت دارند تنگ و آموزش‌پذیرند: دانستن اینکه چه چیزی را واگذار کنیم، چگونه نتیجه را وارسی کنیم، و کِی از پرسیدن دست برداریم. [[trust-calibration|کالیبراسیون اعتماد]] و [[evaluative-judgment|داوری ارزشیابانه]] همین توانش را از جهت‌های دیگر نام می‌برند، و نتیجهٔ بازخورد فراشناختی نشان می‌دهد یک prompt کوتاه در لحظهٔ انتخاب می‌تواند آن را جابه‌جا کند.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] هدف آموزشی را برای جراحی صریح می‌کند. لایهٔ فرسایش‌پذیر، نظارت شناختی است — تشخیص اینکه یک پوشش، prompt یا هشدار نادرست است — نه کنترل دستی، پس رد کردن توصیه به‌صورت شایستگی درجه‌بندی‌شده با رفتارهای مشاهده‌پذیر نوشته می‌شود و در هر دو جهت نمره می‌گیرد: پذیرش توصیهٔ خوب و رد توصیهٔ بد. مقاله یک دیدگاه است بی‌کارورز و بی‌سنجهٔ پیامد، پس برنامهٔ درسی پیشنهادی است نه مداخله‌ای آزموده.
 
 ## طراحی در برابر تحلیل‌رفتگی
 

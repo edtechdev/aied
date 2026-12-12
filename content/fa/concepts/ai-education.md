@@ -1,7 +1,7 @@
 ---
 title: "هوش مصنوعی در آموزش (AI in Education)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-10T17:59:05-05:00"
+updated: "2026-12-12T16:49:09-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -20,7 +20,7 @@ connected_notebooks:
     url: https://notebooklm.link.google/YWqTAVViBwzo
 
 translation_of: "concepts/ai-education"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
 
-> **هوش مصنوعی در آموزش (AIED)** — حوزهٔ گسترده و میان‌رشته‌ای که هوش مصنوعی را برای تدریس و یادگیری به کار می‌گیرد و طراحی، استفاده، ارزشیابی و پیامدهای آن را مطالعه می‌کند. این مفهوم چتر حوزه، **AI برای آموزش** (به‌کارگیری AI برای بهبود تدریس و ارزیابی) و **آموزش دربارهٔ AI** (پرورش سواد هوش مصنوعی و درک انتقادی) را در بر می‌گیرد. این حوزه در تلاقی فناوری آموزشی، [[learning-sciences|علوم یادگیری]] — حوزهٔ پژوهشی تجربی که می‌پرسد آیا یادگیرنده تغییر کرده است، نه فقط اینکه ابزاری عملکرد خوبی داشته یا نه — علوم رایانه، [[educational-policy-ai|سیاست آموزشی]]، [[ethics|اخلاق]] و [[equity-in-ai-education|برابری]] قرار دارد. این صفحه درآمدی بر این حوزه و نقشه‌ای برای همهٔ مفاهیم درون آن است.
+> **هوش مصنوعی در آموزش (AIED)** — حوزهٔ گسترده و میان‌رشته‌ای که هوش مصنوعی را برای تدریس و یادگیری به کار می‌گیرد و طراحی، استفاده، ارزشیابی و پیامدهای آن را مطالعه می‌کند. این مفهوم چتر حوزه، **AI برای آموزش** (به‌کارگیری AI برای بهبود تدریس و ارزیابی) و **آموزش دربارهٔ AI** (پرورش [[ai-literacy-development|سواد هوش مصنوعی]] و درک انتقادی) را در بر می‌گیرد. این حوزه در تلاقی فناوری آموزشی، [[learning-sciences|علوم یادگیری]] — حوزهٔ پژوهشی تجربی که می‌پرسد آیا یادگیرنده تغییر کرده است، نه فقط اینکه ابزاری عملکرد خوبی داشته یا نه — علوم رایانه، [[educational-policy-ai|سیاست آموزشی]]، [[ethics|اخلاق]] و [[equity-in-ai-education|برابری]] قرار دارد. این صفحه درآمدی بر این حوزه و نقشه‌ای برای همهٔ مفاهیم درون آن است.
 
 ## پرسش‌هایی برای اندیشیدن
 
@@ -58,7 +58,7 @@ ai_assist:
 - **[[pedagogy|پداگوژی‌ها و راهبردهای تدریس]]** — چتر چگونگی تدریس: روش‌ها و راهبردهای تدریسی که AI درون آن‌ها عمل می‌کند ([[active-learning|فعال]]، [[collaborative-learning|مشارکتی]]، [[project-based-learning|پروژه‌محور]]، [[problem-based-learning|مسئله‌محور]]، [[experiential-learning|تجربی]]، [[game-based-learning|بازی‌محور]]، [[socratic-method|سقراطی]]، [[scaffolding|داربست‌بندی]] و بیشتر)، از جمله بافت متمایز [[online-teaching-and-learning|تدریس و یادگیری آنلاین]].
 - **[[learning-theories|نظریه‌های یادگیری]]** — چتر چگونگی یادگیری: چارچوب‌های نظری ([[behaviorism|رفتارگرایی]]، [[cognitive-psychology|شناخت‌گرایی]]، [[constructivist|سازه‌گرایی]]، [[sociocultural-learning|اجتماعی‌فرهنگی]]، شناختی، [[motivation|انگیزشی]]) که طراحی و ارزشیابی AI را شکل می‌دهند.
 - **[[ai-technologies|فناوری‌ها]]** — چتر لایهٔ فنی: سامانه‌های AI ([[llm|LLMها]]، [[generative-ai|AI مولد]]، [[multimodal|چندوجهی]]، [[educational-robotics|رباتیک]]) و روش‌هایی ([[rag|RAG]]، [[prompt-engineering|مهندسی prompt]]، [[reinforcement-learning|یادگیری تقویتی]]، [[llm-training-and-fine-tuning|آموزش مدل]]، [[agentic-ai|هماهنگ‌سازی عاملیتی]]) که AIED را توان می‌دهند. خانوادهٔ مدل‌سازی یادگیرنده — [[knowledge-tracing|ردگیری دانش]]، [[cognitive-diagnosis|تشخیص شناختی]]، [[simulating-students|شبیه‌سازی دانشجویان]] و سامانه‌هایی که آن‌ها را مصرف می‌کنند ([[intelligent-tutoring|آموزش هوشمند]]، [[adaptive-learning|یادگیری انطباقی]]، [[personalized-learning|یادگیری شخصی‌سازی‌شده]]) — زیر چتر [[student-modeling|مدل‌سازی یادگیرنده و آموزش انطباقی]] درون همین رشتهٔ فنی گروه‌بندی می‌شود.
-- **[[discipline-specific-aied|AI در رشته‌ها]]** — چتر نحوهٔ به‌کارگیری AI در حوزه‌های موضوعی، گروه‌بندی‌شده در چهار خوشه. [[humanities-education|علوم انسانی و هنر]] تاریخ، فلسفه، ادبیات و زبان‌ها را پوشش می‌دهد، با [[arts-and-media-education|هنر و رسانه]] و [[music-education|موسیقی]] در کنارشان. [[social-sciences-education|علوم اجتماعی]] مدنی، کسب‌وکار و اقتصاد، و مطالعات محیطی را در بر می‌گیرد. [[stem-education|STEM]] ریاضی، فیزیک، شیمی، زیست‌شناسی، رایانش و مهندسی را پوشش می‌دهد. [[professions-education|حرفه‌ها]] برنامه‌های اعتباربخشی‌شده را در بر می‌گیرد — [[medical-education|حرفه‌های پزشکی و سلامت]]، [[nursing-education|پرستاری]]، [[legal-education|آموزش حقوق]]، [[teacher-education|تربیت معلم]]، [[design-education|آموزش طراحی]] و [[libraries|کتابداری]] — جایی که ارزیابی باید نشان دهد داوری گواهی‌شده از خودِ داوطلب بوده است. این خوشه‌ها علاوه بر رشته‌ها، در سطوح تحصیلی نیز جاری‌اند.
+- **[[discipline-specific-aied|AI در رشته‌ها]]** — چتر نحوهٔ به‌کارگیری AI در حوزه‌های موضوعی، گروه‌بندی‌شده در چهار خوشه. [[humanities-education|علوم انسانی و هنر]] تاریخ، فلسفه، ادبیات و زبان‌ها را پوشش می‌دهد، با [[arts-and-media-education|هنر و رسانه]] و [[music-education|موسیقی]] در کنارشان. [[social-sciences-education|علوم اجتماعی]] مدنی، کسب‌وکار و اقتصاد، و مطالعات محیطی را در بر می‌گیرد. [[stem-education|STEM]] ریاضی، فیزیک، شیمی، زیست‌شناسی، رایانش و مهندسی را پوشش می‌دهد. [[professions-education|حرفه‌ها]] برنامه‌های اعتباربخشی‌شده را در بر می‌گیرد — [[medical-education|حرفه‌های پزشکی و سلامت]]، [[nursing-education|پرستاری]]، [[legal-education|آموزش حقوق]]، [[teacher-education|تربیت معلم]]، [[design-education|آموزش طراحی]] و [[libraries|کتابداری]] — جایی که ارزیابی باید نشان دهد داوری گواهی‌شده از خودِ داوطلب بوده است. این خوشه‌ها علاوه بر رشته‌ها، در سطوح تحصیلی نیز جاری‌اند. یک گروه [[writing-education|نگارش و ارتباطات]] در کنار آن‌ها می‌نشیند — [[composition|ترکیب‌بندی]]، [[creative-writing|نگارش خلاق]]، [[technical-and-professional-writing|نگارش فنی و حرفه‌ای]] و [[speaking-and-presentation|سخنرانی و ارائه]] — زیرا این ژانرها در هر برنامه‌ای ارزیابی می‌شوند نه درون یک خوشه.
 - **[[assessment|ارزیابی]]** (با رشته‌های [[formative-assessment|تکوینی]]، [[summative-assessment|تراکمی]]، [[authentic-assessment|اصیل]]، [[oral-assessment|شفاهی]] و [[automated-assessment|خودکار]]) — چتر این‌که AI هم یادگیرندگان را ارزیابی می‌کند و هم روایی و یکپارچگی ارزیابی را از نو شکل می‌دهد.
 - **[[feedback|بازخورد]]** — چتر چگونگی تولید، ارائه و استفاده از بازخورد: حلقهٔ بازخورد، [[ai-feedback-quality|کیفیت بازخورد]]، [[feedback-literacy|سواد بازخورد]] و بافت‌های ارزیابی آن ([[formative-assessment|تکوینی]]، [[peer-assessment|همتا]]، [[automated-assessment|خودکار]]).
 - **[[stakeholders|ذی‌نفعان در آموزش AI]]** — چتر این‌که کنشگران چه کسانی‌اند: یادگیرندگان، [[teacher-role|معلمان]]، [[learning-design|طراحان یادگیری]]، [[administrator|مدیران]] و [[educational-policy-ai|سیاست‌گذاران]].
