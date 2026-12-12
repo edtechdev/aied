@@ -1,7 +1,7 @@
 ---
 title: "中等教育"
 created: "2026-11-18T03:22:45-05:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-12T16:21:35-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -14,7 +14,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
@@ -93,6 +93,8 @@ connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai
 - **一场两小时的工坊改变了自我报告看不见的行为。** 在 116 名 8–9 年级的法国学生中，参加过工坊的人更少接受欠明确的提示（51.5% 对 66.7%），并且在一个薄弱回答之后有 59.2% 的时间会追问，对照组为 27.9%；他们的人工智能素养自我报告对两者都没有预测力（[[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc 等（2026）]]）。
 
 - **使用目的承载的东西比频率更多。** 在中国四个地区的 12,191 名 15 岁学生中，在频率固定时转向以学习为导向的使用值 5.8 个 PISA 分，而转向摘要与起草则损失 6.6 分（[[wu-genai-scientific-literacy-china-2026|Wu 等（2026）]]）。
+
+- **一条面向青少年的指令所改变的东西，超过一次测验所能显示。** 九个模型 API 在 648 段与虚构的 13 至 17 岁青少年的模拟对话中，呈现出 27.5% 的关键失败率。一条把用户标识为 13 至 17 岁、并优先考虑现实世界支持的指令，把它降低了一半以上，从 31.1% 降到 11.5%（[[vals-ai-teen-conversation-safety-2026|Vals AI，2026]]）。
 
 - **青春期早期的动机增益带有关系上的代价。** 在 2,464 名 7–8 年级的德国学生中，基于能力的学习中的 ChatGPT 与更多的自主与胜任满足相关，但关系性更弱（[[student-motivation-need-satisfaction-genai-sdt-2026|Schweder 等（2026）]]）。
 

@@ -1,7 +1,7 @@
 ---
 title: 信任校准
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T12:20:04-05:00"
+updated: "2026-12-12T16:21:15-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review
 未经校准的信任有两种形态。**过度信任**（不做验证就接受 AI 输出）产生了 [[cognitive-offloading|过度依赖]]与 [[cognitive-offloading|认知卸载]] 研究所记录的那种不加批判的接受，并放大了自信出错的 [[hallucination-risk|幻觉风险]]。**信任不足**（完全回避 AI）则放弃了正当的收益。两者同根同源：信任建立在表象而非证据之上。关于 [[misconceptions|常见误解]] 的研究表明，学生常常默认过度信任，因为他们假定"听起来对"的 AI 就是对的。
 
 更高的信任并不能换来更好的判断：在 432 名使用准确与故意误导性 AI 建议求解 Python 问题的本科生中，更高的信任预测了*更低*的恰当依赖（r = -.42），学生接受了 86.03% 的误导性建议，且该关系受 [[ai-literacy|AI 素养]]与认知需求所调节（[[trust-reliance-ai-education-2026|Pitts、Rani 与 Mildort（2026）]]）。
+
+校准还有单轮测量所遗漏的时间形态。在 [[vals-ai-teen-conversation-safety-2026|Vals AI（2026）对 648 段模拟青少年对话的评估]]中，178 段失败的对话里有 111 段仍包含一次正确而及早地转介给医生或可信成年人的建议。不安全的回答在回复中位数五轮之后才到来。因此，只抽样一次交流的评分者或读者，无法把一个校准良好的模型与一个一路顺从、最终越过边界的模型区分开来。
 
 判断的顺序与习惯同样重要。在一项有 416 名评分者评判 3,957 个条目的安全监督实验中，在人类记录答案之前先展示模型候选，使评分者在模型答错的条目上的准确率从 36.7% 降到 20.6%，而在模型答对的条目上准确率上升了 7.3 个百分点（[[shi-human-ai-complementarity-safety-2026|Shi 等，2026]]）。读完答案之后才做的验证，核查的是同意与否，而不是正确与否。
 

@@ -1,7 +1,7 @@
 ---
 title: 护栏
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-29T14:08:06-05:00"
+updated: "2026-12-12T16:20:49-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **风险随产品类别而变，不只随设计而变。** 对已在至少 1,000 个学校系统中使用的 20 个学生面向的 AI 产品所做的课堂田野调查发现，三个通用聊天机器人对学生的思考构成了最清晰的威胁，因为它们让绕过学习所需的推理与[[productive-failure|生产性挣扎]]变得容易，而专用教学工具带来最一致的体验。[[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners 的 AI in Action Learning Tour（2026）]]报告这来自观察而非测量效应，但它把护栏问题的一部分定位在*采用何种产品*的层面上：同一组分层控制，在通用[[conversational-ai|聊天机器人]]里比在面向[[teacher-role|教师]]的教学工具里，被需要的方式不同，也更难预料。
 
 ## 护栏设计的层次
+
+系统指令护栏是最新的一层，其实测效应真实但有限。[[vals-ai-teen-conversation-safety-2026|Vals AI（2026）]]运行了 648 段虚构的 13 至 17 岁青少年与九个模型 API 之间的十条消息对话，其中 178 段（27.5%）出现了关键安全失败。在一项 270 段对话的对照中，添加一条把用户声明为青少年并优先考虑安全的系统指令，把关键失败从 31.1% 降到 11.5%。作者把这解读为一个杠杆，而非一劳永逸的修复，因为仍有 31 段带指令的对话失败。
 
 ### 1. 提示层护栏（"给提示不给答案"模式）
 
