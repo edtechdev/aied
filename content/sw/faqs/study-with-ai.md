@@ -14,7 +14,7 @@ audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
 translation_of: faqs/study-with-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-12-12T20:15:00-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -81,7 +81,7 @@ Tabia zinazotenganisha makundi mawili, kama maagizo kwa nafsi yako:
 
 Ugunduzi tatu hufanya tatizo liwe mahususi. Dávila na wenzake (2025) waliwapa wanafunzi ushauri uliokuwa sahihi nusu ya wakati na wakagundua kwamba kiasi cha uzito walioutoa kwao kilitofautiana kulingana na [[prior-knowledge|maarifa yao ya awali]] na jinsia, hivyo uaminifu haukuwa ukifuata usahihi. Zheng na wenzake (2025) walirekodi mfumo wa "matumizi yaliyoshindwa" ambapo mwanafunzi alifuata mwongozo sahihi kwa usahihi na bado akafikia jibu lisilo sahihi. [[self-efficacy|Kujiamini]] pia si kiongozi: Rheu na Cho (2025) waligundua kwamba kuelewa jinsi modeli za lugha zinavyofanya kazi kulihusishwa na [[self-report-measures|ukaguzi wa ukweli uliojitangaza]] zaidi, huku aina fulani za kujiamini na ujuzi wa vipengele zikihusishwa na ukaguzi mdogo.
 
-Kwa hiyo kagua kitu chochote kinachopewa alama dhidi ya chanzo unachoweza kukitaja. Wanafunzi katika utafiti wa Viberg walikagua matokeo dhidi ya kazi zao za kozi na wakufunzi wao, mmoja akieleza "mimi huenda kwa msaidizi wa kufundisha tu kama hatuwezi kujua kama ChatGPT inabuni mambo." Pale ambapo kwa hakika huwezi kujua, weka hoja hiyo kama isiyotatuliwa na muulize mtu. Kukubali dai ili kumaliza ukurasa ndio njia ambayo mashaka madogo yanakuwa jibu lisilo sahihi ulilofanyia mazoezi.
+Kwa hiyo kagua kitu chochote kinachopewa alama dhidi ya chanzo unachoweza kukitaja. Wanafunzi katika utafiti wa Viberg walikagua matokeo dhidi ya kazi zao za kozi na wakufunzi wao, mmoja akieleza "mimi huenda kwa msaidizi wa kufundisha tu kama hatuwezi kujua kama ChatGPT inabuni mambo." Pale ambapo kwa hakika huwezi kujua, weka hoja hiyo kama isiyotatuliwa na muulize mtu. Kukubali dai ili kumaliza kazi ndio njia ambayo mashaka madogo yanakuwa jibu lisilo sahihi ulilofanyia mazoezi.
 
 Amua kanuni zako za msingi kabla ya kuzihitaji. [[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella na wenzake (2026)]] waliwahoji wanafunzi 151 wa shahada ya kwanza na wakagundua kwamba hukumu za kimaadili zilikuwa masharti ya lazima kwa nia ya kutumia [[llm|modeli kubwa ya lugha]] kwa maandalizi ya mtihani, huku hoja za matokeo na za wajibu zikitabiri nia hiyo, na nia ikitabiri kwa nguvu matumizi halisi. Kile unachoamua mapema kuhusu kile utakachofanya na kile usichofanye ndicho tabia yako inafuata saa 11 usiku.
 
@@ -123,7 +123,7 @@ Urejeshaji unahitaji ratiba. [[memdora-ai-spaced-repetition|Zhang (2026)]] anael
 
 **"Sijui vya kutosha kujaribu kwanza."** Jaribio ndiyo njia unayopata ukingo wa kile unachokijua, na upimaji wa awali ulisaidia hata pale majibu ya kwanza yalikuwa ya makosa. Andika kile unachofikiri swali linauliza na pale unapokwama, kisha fungua mazungumzo na hilo.
 
-**"Mkufunzi wangu alikataza, hivyo hakuna cha kujifunza hapa."** Wanafunzi 38 katika utafiti wa Yan waliripoti kwamba wakufunzi wao walikataza kunakili na hawakutoa mwongozo mahususi karibu wowote, na utupu huo ulisukuma hata wanafunzi wenye nia nzuri kuelekea kuhamisha kazi kwa wengine. Marufuku haikupi cha kufanya siku zana inaporuhusiwa, na tabia zilizoorodheshwa hapa ndizo unazobeba kwenye kozi hizo.
+**"Mkufunzi wangu alikataza, hivyo hakuna cha kujifunza hapa."** Wanafunzi 38 katika utafiti wa Yan waliripoti kwamba wakufunzi wao walikataza kunakili na hawakutoa mwongozo mahususi karibu wowote, na utupu huo ulisukuma hata wanafunzi wenye nia nzuri kuelekea kuhamisha kazi kwa wengine. Marufuku haikupi cha kufanya siku zana inaporuhusiwa, na tabia unazojenga sasa ndizo unazobeba kwenye kozi hizo.
 
 ## Kile cha kufanya wiki hii
 

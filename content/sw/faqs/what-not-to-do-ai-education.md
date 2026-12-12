@@ -1,7 +1,7 @@
 ---
 title: "Ni Mambo Gani Waelimishaji Wanapaswa Kuepuka Kufanya na AI?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-12-12T20:15:00-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -12,7 +12,7 @@ assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 translation_of: faqs/what-not-to-do-ai-education
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -24,31 +24,31 @@ ai_assist:
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
 
-Miongozo mingi kuhusu AI katika elimu hueleza mambo ya kujaribu. Ukurasa huu ni orodha ya kinyume: mazoea ambayo ushahidi unasema yasiendelezwe, yamepangwa kwa jukumu ambalo litalazimika kuyaacha. Haya si orodha ya imani potofu kwa makusudi: [[addressing-common-misconceptions-ai-education|FAQ ya dhana potofu]] inashughulikia hizo, na ukurasa wa dhana wa [[misconceptions|dhana potofu kuhusu AI]] unaeleza kwa nini zinaendelea. Mambo ambayo utafiti hauwezi bado kukuambia yako katika [[limitations-in-aied-research|mapungufu katika utafiti wa AIEd]]. Kinachoshughulikiwa hapa ni hatua inayofuata baada ya imani: kile watu wanachofanya kweli, gharama yake, na kile cha kufanya badala yake.
+Miongozo mingi kuhusu AI katika elimu hueleza mambo ya kujaribu. Ukurasa huu ni orodha ya kinyume: mazoea ambayo ushahidi unasema yasiendelezwe, yamepangwa kwa jukumu ambalo litalazimika kuyaacha. Haya si orodha ya imani potofu kwa makusudi: [[addressing-common-misconceptions-ai-education|FAQ ya dhana potofu]] inashughulikia hizo, na ukurasa wa dhana wa [[misconceptions|dhana potofu kuhusu AI]] unaeleza kwa nini zinaendelea. Mambo ambayo utafiti hauwezi bado kukuambia yako katika [[limitations-in-aied-research|mapungufu katika utafiti wa AIEd]]. Kinachofuata ni kile ambacho watu wanafanya kwa kweli, gharama yake, na nini cha kufanya badala yake.
 
 Makosa matatu yanajirudia katika kila jukumu.
 
-1. **Uingizwaji.** Zana hufanya fikra ambazo mwanafunzi alipaswa kuzifanya, na matokeo hupewa alama kana kwamba mwanafunzi ndiye aliyeyafanya. Insha inayowasilishwa ni rekodi ya kile mfano unaweza kufanya, si ya kile mwanafunzi anaweza kufanya.
-2. **Ushahidi usiostahili.** Ishara ambayo ni rahisi kukusanya, kama kujiamini, ufasaha, ushiriki au kiwango cha ukamilishaji, huchukuliwa kama uthibitisho wa kitu ambacho haiwezi kuonyesha. Dashibodi inaweza kuripoti dakika arobaini katika kikao cha ufundishaji; haiwezi kuripoti kama mtu yeyote alijifunza fomula ya mlinganyo wa daraja la pili.
-3. **Muundo ulioachwa kwa mawaidha.** Onyo, sentensi moja ya sera au kikao cha mafunzo hutakiwa kufanya kazi ambayo ubuni wa kiolesura, ubuni wa tathmini au utawala unapaswa kuifanya. Mtaala unasema kutumia AI kwa uwajibikaji, na mkufunzi bado anatoa jibu lililokamilika kwenye ilani ya kwanza.
+1. **Zana hufanya kufikiri.** Mwanafunzi anapaswa kufikiria jambo, na chombo hufanya sehemu hiyo badala yake, lakini matokeo hupewa alama kama ya mwanafunzi mwenyewe. Insha inayowasilishwa inaonyesha kile modeli inaweza kufanya, si kile mwanafunzi anaweza kufanya.
+2. **Namba isiyoonyesha ujifunzaji.** Kitu rahisi kuhesabu, kama kujiamini, ufasaha, ushiriki au kiwango cha ukamilishaji, huchukuliwa kama uthibitisho kwamba ujifunzaji ulifanyika. Dashibodi inaweza kuonyesha dakika arobaini katika kikao cha ufundishaji. Haiwezi kuonyesha kama mtu yeyote alijifunza fomula ya mlinganyo wa daraja la pili.
+3. **Sheria mahali ambapo mpangilio unapaswa kufanya kazi.** Onyo, sentensi katika mtaala au kikao cha mafunzo hutakiwa kufanya kazi ambayo kazi, programu au sera pekee inaweza kuifanya. Mtaala unasema kutumia AI kwa uwajibikaji, kazi bado inaweza kukamilishwa na chatbot kwa dakika moja, na mkufunzi bado anatoa jibu lililokamilika kwenye ombi la kwanza. Kuwaambia watu wawe na tabia tofauti hakubadilishi kile kazi au chombo kinachowaruhusu kufanya.
 
 ## Toleo fupi
 
-**1.** Kamwe usipe alama, usitaje au usitangaze matokeo kama ushahidi wa uwezo ulioyazalisha.
+**1.** Kamwe usipe alama, usinukuu au kuitangaza kitu kilichozalishwa na chombo kana kwamba mwanafunzi ndiye alikizalisha.
 
-**2.** Kusanya kipimo bila msaada pamoja na kile kilichosaidiwa, kila wakati.
+**2.** Pima kile wanafunzi wanaweza kufanya bila chombo, kando ya kile wanaweza kufanya nacho.
 
 **3.** Chukulia ufasaha, kujiamini na ushiriki kama vipengele vya matumizi, si kama kujifunza.
 
-**4.** Weka kinga katika mtiririko wa kazi, si katika onyo.
+**4.** Weka kinga katika kazi au programu, si katika onyo.
 
-**5.** Dhani kwamba data yoyote ambayo zana inaweza kuona itahifadhiwa, kuunganishwa na kuvujwa.
+**5.** Dhani kwamba kitu chochote ambacho chombo kinaweza kuona kitahifadhiwa, kuunganishwa na data nyingine na hatimaye kuvujwa.
 
 **6.** Ikiwa dai linakuja na onyesho lakini si ulinganisho, ni masoko.
 
 ## Kwa walimu
 
-**Usithibitishe matokeo kama uwezo.** Wasilisho lililosafishwa ni ushahidi wa wasilisho lililosafishwa. Ikiwa mwanafunzi anawasilisha mapitio ya fasihi ambayo vyanzo vyake huwezi kuvilinganisha na chochote kozi ilichofundisha, na tathmini haiwezi kutofautisha kile mwanafunzi huyo anaweza kufanya bila msaada, basi tathmini imeacha kupima kitu ambacho cheti kinadai ([[assessment-validity|uhalali wa tathmini]], [[authentic-assessment|tathmini halisi]]). Suluhisho ni ubuni upya wa kazi; kanuni kali zaidi ya uadilifu wa kitaaluma haitafanya hivyo.
+**Usichukulie wasilisho lililosafishwa kama uthibitisho wa ujifunzaji.** Wasilisho lililosafishwa ni ushahidi wa wasilisho lililosafishwa. Ikiwa mwanafunzi anawasilisha mapitio ya fasihi ambayo vyanzo vyake huwezi kuvilinganisha na chochote kozi ilichofundisha, na tathmini haiwezi kutofautisha kile mwanafunzi huyo anaweza kufanya bila msaada, basi tathmini imeacha kupima kitu ambacho cheti kinadai ([[assessment-validity|uhalali wa tathmini]], [[authentic-assessment|tathmini halisi]]). Suluhisho ni ubuni upya wa kazi; kanuni kali zaidi ya uadilifu wa kitaaluma haitafanya hivyo.
 
 **Usitumie alama ya kigunduzi kama uthibitisho wa utovu wa nidhamu.** Katika utafiti uliodhibitiwa wa muhtasari 642 yaliyochapishwa, vigunduzi viliweka alama 38–80% ya uhariri mwepesi wa AI unaotii mwongozo na 9–15% ya maandishi ya binadamu yasiyobadilishwa, huku vikipata chini ya 4% ya maandishi yaliyopitishwa kwenye huduma ya kufanya ya kibinadamu ([[karr-ai-detection-humanization-2026|Karr et al., 2026]]). Kipimo huru kiligundua kwamba hakuna hata moja kati ya zana 14 za kibiashara iliyofikia usahihi wa 80%, na ufafanuzi rahisi hupunguza hata hiyo kwa nusu ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann et al., 2026]]). Kwa viwango vya msingi vya uhalisia, matokeo chanya ya uongo huzidi yale ya kweli ([[should-we-use-ai-detectors|je, tunapaswa kutumia vifaa vya kugundua AI?]]). Kigunduzi kinaweza kuanzisha mazungumzo; hakiwezi kuyaisha.
 
@@ -56,7 +56,7 @@ Makosa matatu yanajirudia katika kila jukumu.
 
 **Usichukulie ushiriki kama kujifunza.** Muda wa kazi, kuridhika, kiasi cha kutafuta msaada na shughuli za mazungumzo yote ni rahisi kupimwa na yote yanaendana na kutokuwepo kwa kujifunza kabisa. Katika jaribio la 3 × 2 lenye washiriki 186 waliokuwa wakiamua kesi za madai kwenye jukwaa linalosaidiwa na LLM, kinga iliyopunguza kubadilika kwenda kwenye msimamo usio sahihi wa AI kutoka 42–60.5% hadi 5.7–8.2% haikuzalisha athari yoyote ya kujifunza inayopimika ndani ya kikao (β = 0.03, p = 0.18; [[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]). Tabia ilibadilika; kipimo cha kujifunza hakikusogea ([[student-engagement|mahusiano ya mwanafunzi]]).
 
-**Usitegemee onyo pale kiolesura kingeweza kuzuia.** Mkufunzi anayeweza kuzalisha jibu lililokamilika atalizalisha chini ya shinikizo la muda wa mwisho, mtaala useme nini. Kinga inayofanya kazi imejengwa ndani ya mwingiliano ([[reducing-ai-misuse|kupunguza matumizi mabaya ya AI]], [[pedagogical-safety|usalama wa kipatolojia]]). Kuzuia jibu la mwisho hadi majaribio mawili ya kwanza ni uamuzi wa ubuni; kuwaomba wanafunzi wasiliombe ni ombi.
+**Usitegemee onyo pale programu inaweza kuzuia.** Mkufunzi anayeweza kuzalisha jibu lililokamilika atalizalisha chini ya shinikizo la muda wa mwisho, mtaala useme nini. Kinga inayofanya kazi imejengwa ndani ya mwingiliano ([[reducing-ai-misuse|kupunguza matumizi mabaya ya AI]], [[pedagogical-safety|usalama wa kipatolojia]]). Kuzuia jibu la mwisho hadi majaribio mawili ya kwanza ni uamuzi wa ubuni; kuwaomba wanafunzi wasiliombe ni ombi.
 
 **Usibandike kazi za wanafunzi, IEP, rekodi za nidhamu au rasimu zinazoweza kutambulika kwenye zana ya watumiaji.** Kupunguza data ni uamuzi wa ubuni unaouchukua kwa niaba ya mwanafunzi bila kujali kama umefikiria kuhusu hilo ([[privacy|faragha]]). Akaunti ya bure ya chatbot inayojibu swali kuhusu mpango wa tabia wa mwanafunzi pia ni nakala ya mpango huo kwenye seva ya mtu mwingine.
 
@@ -142,7 +142,7 @@ Makosa matatu yanajirudia katika kila jukumu.
 
 ## Kwa nini hivi vinaenda pamoja
 
-Kila kipengele hapo juu kinapandisha kipimo mbadala hadi hukumu. Insha inawakilisha mwandishi, alama inawakilisha utovu wa nidhamu, tabasamu linawakilisha huruma, na onyesho linawakilisha kujifunza. Marekebisho ni yale yale kila wakati: taja dhana, tafuta kipimo ambacho kingeweza kuja kinyume, na kikusanye pamoja na kile rahisi.
+Kila kipengele hapo juu kinachukulia kitu kinachosimama badala ya kitu halisi kuwa kitu chenyewe. Insha inasimama badala ya mwandishi, alama ya kigunduzi badala ya utovu wa nidhamu, tabasamu badala ya huruma, na onyesho badala ya kujifunza. Marekebisho ni yale yale kila wakati: sema kile unachotaka kujua kwa kweli, tafuta kipimo ambacho kingeweza kuja kinyume, na kikusanye kando ya kile rahisi.
 
 Hakuna tahadhari hizi inayomaanisha zana ni mbaya kila wakati. Kigunduzi kinaweza kuwa sababu ya kuzungumza na mwanafunzi. Chatbot inaweza kuwa mazoezi ya manufaa. Dashibodi inaweza kuwa kichocheo cha kuuliza swali. Madhara yako katika uingizwaji.
 
@@ -158,7 +158,7 @@ Hakuna tahadhari hizi inayomaanisha zana ni mbaya kila wakati. Kigunduzi kinawez
 
 - [[addressing-common-misconceptions-ai-education|Tunawezaje kukabiliana]]: imani zilizo nyuma ya mazoea haya, na jinsi ya kuzirekebisha bila kudharau.
 - [[limitations-in-aied-research|Mapungufu katika utafiti wa AIEd]]: kile msingi wa ushahidi hauwezi bado kuunga mkono.
-- [[reducing-ai-misuse|Kupunguza matumizi mabaya ya AI]]: vianzio vya kimuundo vya matumizi mabaya, na kwa nini vinashinda mawaidha.
+- [[reducing-ai-misuse|Kupunguza matumizi mabaya ya AI]]: mabadiliko ya kazi na ya programu yanayozuia matumizi mabaya, na kwa nini yanafanya kazi bora kuliko makumbusho.
 - [[pedagogical-safety|Usalama wa kiufundishaji]]: kile mkufunzi anaweza kufanya kwa mwanafunzi huku akipita kila ukaguzi wa maudhui.
 - [[should-we-use-ai-detectors|Je, tunapaswa kutumia vifaa vya kugundua AI?]]: ushahidi wa vigunduzi kwa ukamilifu.
 - [[checking-whether-educational-ai-works|Tunajuaje kuwa AI ya kielimu inafanya kazi kwa usahihi, si kupata alama nzuri tu?]]: jinsi ya kutathmini dai kabla ya kulichukua.
