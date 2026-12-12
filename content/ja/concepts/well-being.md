@@ -9,8 +9,8 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
-updated: "2026-12-10T20:21:05-05:00"
-source_updated: "2026-12-05T09:55:00-05:00"
+updated: "2026-12-12T14:23:52-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_of: concepts/well-being
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
@@ -76,7 +76,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 - **倫理と責任あるAI：** ウェルビーイングは[[ai-education|AI教育]]における中核的な倫理的考慮事項であり、[[ethics|倫理]]と、学習者の精神的健康と所属感を損なうのではなく支えるAIを設計する要請に接続します。
 
-- **AI支援の教師開発を評価する基準としての関係の稠密化：** [[ai-emotional-intelligence-teacher-development-2026|Aponteら（2026）]]は、AIが人間の伴走の象徴的な代替ではなく関係的な基盤として機能するときにのみ、教師の社会情緒的な発達を支えると論じます。彼らはAI支援の専門職開発の取り組みを判断する基準として**関係の稠密化**——それが信頼、指導、仲間支援、協働、[[pedagogical-safety|心理的安全性]]、孤立の軽減を強めるかどうか——を提唱し、これらの関係が教室の風土、[[pedagogy|教育学的]]な応答性、社会情緒的な支援を通じて学生に下流の効果を持つことを指摘します。この総合はまた、感情的なデータの[[governance|ガバナンス]]と教育AIの政治経済が独自の倫理的リスクを帯びていると戒め、[[ai-literacy|批判的なAIリテラシー]]を社会情緒的な力量として枠づけます。
+- **AI支援の教師開発を評価する基準としての関係の稠密化：** [[ai-emotional-intelligence-teacher-development-2026|Aponteら（2026）]]は、AIが人間の伴走の象徴的な代替ではなく関係的な基盤として機能するときにのみ、教師の社会情緒的な発達を支えると論じます。彼らはAI支援の専門職開発の取り組みを判断する基準として**関係の稠密化**——それが信頼、指導、仲間支援、協働、[[pedagogical-safety|心理的安全性]]、孤立の軽減を強めるかどうか——を提唱し、これらの関係が教室の風土、[[pedagogy|教育学的]]な応答性、社会情緒的な支援を通じて学生に下流の効果を持つことを指摘します。この総合はまた、感情的なデータの[[governance|ガバナンス]]と教育AIの政治経済が独自の倫理的リスクを帯びていると戒め、[[critical-ai-literacy|批判的なAIリテラシー]]を社会情緒的な力量として枠づけます。
 
 - **ウェルビーイングのリスクとしての検出器不安。** [[sovereign-hive-titl-further-education-2026|Herron（2026）]]は「flagxiety」——信頼できない[[ai-detection|AI検出器]]の告発への恐怖によって引き起こされる不安——を名指し、認知的な独自性が不正行為として読みうる周縁化された継続教育の学習者は、認知的シャットダウンを引き起こしうる規制されていないインターフェースではなく関係的な規制を必要だと論じます。
 

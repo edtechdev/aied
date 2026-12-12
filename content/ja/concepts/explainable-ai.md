@@ -1,7 +1,7 @@
 ---
 title: 説明可能AI
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-10T21:00:55-05:00"
+updated: "2026-12-12T14:24:22-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Kainth（2026）は、ある決定に異議を唱えうるかどうかは、説�
 説明の質を認証するために用いられる指標は、適合を測っていません。166人の参加者を対象に三つの顕著性手法（LIME、Grad-CAM、Guided Backpropagation）を比較した事前登録研究では、満足度と信頼の評価は条件間で横ばいであり、課題の指標はGrad-CAMを支持し、数学的な誠実性の指標はGuided Backpropagationを支持しました — 三つの証拠の系列が三つの異なる手法を指し示したのです（[[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]）。指標と性能の関係の一部は、その指標が認証するはずの方向とは逆向きに走っていました。誠実性のスコアはモデルについての証拠であり、利用者が説明に基づいて行動できるかどうかについての証拠ではありません。
 
 推薦は説明を備えていても、その説明が支えるはずだった主張に失敗しうる。単一コースの Moodle ログにおいて、経路ベースの説明と反実仮想の説明はランキングの質を高いまま保った一方、カタログ水準の人気度バイアスは公平性の訓練と多様性の再ランキングの後も残り、反実仮想の安定性も中程度にとどまった（[[fair-explainable-edu-recommendations|Evangelista & Bukhari（2026）]]）。推薦の背後にある特徴量を名指すことは、その推薦が引いてきた母集団が公平であったかどうかについては何も語らない。
+
+試されるのは、説明が信頼されるかどうかではなく、説明が修正を可能にするかどうかです。[[explanations-reduce-overreliance-decision-2023|Vasconcelos 他（2023）]]は、強調表示された領域と書き言葉の根拠づけを比較し、強調表示は中程度の課題で過度の依存を1.63ポイント、難しい課題で1.632ポイント減らし、難しい条件では顕著な誤りが過度の依存の平均を0%にまで押し下げたことを見いだしました。参加者が好んだ書き言葉の経路の説明は、それほど動きませんでした。ここでの説明の質とは、根拠の流暢さではなく、その事例に対して検証可能であることです。
 
 ## 説明責任の実践として説明可能性を教える
 

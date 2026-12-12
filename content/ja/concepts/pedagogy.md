@@ -1,7 +1,7 @@
 ---
 title: 教授法と教授戦略
 created: "2026-10-10T22:46:00-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-12T14:24:51-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 
 **アプローチは配列ではなく、その違いが成果を決める。** 以上のことすべては、*どのような種類の*教授が起こっているかを記述します。[[pedagogical-patterns|教授法的パターン]]は、授業の中の動きの*順序*——学生が最初に何をするか、どこで AI が入り、どこに人間の判断が残るか——を記述し、ナレッジベースはそれらの検証された配列を別に記録します。なぜなら、同じツールが、その順序の中の位置によって助けにも害にもなるからです。AI が助けを差し出す前に問題に取り組み、答えではなくヒントを受け取ることは、証拠基盤の中で最も一貫して支持されている配置です。アシスタントを先に置くことは、その後の支援なしの成績を低下させる、最もよく記録された方法の一つです。その順序を決めずに採用された教授法は、決定的な変数を未設定のままにします。
 
+[[medical-education|医療専門職教育]]では、[[fowlin-operationalizing-learning-principles-ai|Fowlin ら（2025）]]が、AI を、学習者がその提案を批判するパートナーとして導入する前に、中核的な技能を独立して築くことを提案しています。[[case-based-learning|事例基盤型学習]]の議論では、学生はまず自分の解釈を説明し、次にそれを AI の代替案と比較して、どの詳細が自分の推論を変えるべきかを擁護するかもしれません。著者らは設計の枠組みを提示しています。この順序が[[deskilling|脱技能化]]を防ぐかどうかは検証していません。
+
 ## 教授法が教育における AI にどう現れるか
 
 [[research-methods-aied|研究]]は、AIと教育が交わる領域における教授法を、いくつかの方法で検討する:
@@ -65,7 +67,7 @@ connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-te
 - **教授法がAIの効果を左右する。** 繰り返し得られる知見は、AIを*どう*使うかが、*使うかどうか*と同じくらい重要だということである。[[instructional-guidance-genai-learning|教授ガイダンス研究]]と[[generative-ai-guardrails-harm-learning|ガードレール付きチューターのRCT]]は、同じAIでも教授法的な包み方（ヒントか答えか、構造化された利用か自由な利用か）によって害にも助けにもなることを示している。
 - **教授法的知識は技術的知識を上回る。** 教師46名と学習者2,832名を対象とした研究では、教師の教授法的AI知識が、社会的善のためのAIに対する学習者の認識とAIを学ぼうとする意欲を予測したが、技術的知識だけでは不十分であり、いずれも学習者のAI知識は予測しなかった（[[pedagogy-first-technology-second-teacher-knowledge-2026|Shen et al. (2026)]]）。
 - **管理業務の肩代わりこそ、AIが最も明確に貢献する領域である。** 28件の研究を対象としたPRISMAレビューでは、AIが最も頻繁に高めたのは授業計画と[[assessment|評価設計]]であり、最も多く報告された便益は採点・フィードバック・進捗モニタリングの自動化だった（18件、64.2%）。一方、最も多く挙げられた課題は教授法との整合性だった（14件）（[[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz (2026)]]）。
-- 108校のクラスターRCTは、その主張に限界を設ける。Ailaは授業カバー率7%の条件下で週あたり0.81時間の計画時間を削減したが、利用は10週間にわたって減少し、児童の成果は測定されなかった（[[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]）。
+- 108校のクラスター[[rct|RCT]]は、その主張に限界を設ける。Ailaは授業カバー率7%の条件下で週あたり0.81時間の計画時間を削減したが、利用は10週間にわたって減少し、児童の成果は測定されなかった（[[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]）。
 **自動化と学習は直接トレードオフになる。** [[agentic-ai-pedagogical-best-practice-2026|Woollaston et al. (2026)]]は、[[prior-knowledge|事前知識]]の活性化、[[collaborative-learning|協働学習]]、[[problem-based-learning|問題ベース学習]]、[[formative-assessment|形成的評価]]、[[scaffolding|足場かけ]]、[[metacognition|メタ認知]]という6つの教授原理を、先回りのエージェントの主導性がそれぞれに何をもたらすかという観点から検討し、摩擦、動的なフェーディング、[[human-in-the-loop-ai|人間による監督]]を設計に組み込まない限り、エージェントが自動化を進めるほど学習者の認知的作業は減ると論じている。
 - **内省は、AIが可能にも脅かしてもする教授法である。** 構造化されたプロンプト、ジャーナル、[[eportfolio|ポートフォリオ]]の解説は、経験が学習へと変わる仕組みであり、[[reflection|内省]]のページにその証拠がまとまっている。ある事前登録実験では、プロンプトによってフィードバックに費やす時間が2倍になり、練習量が40%減少したが、1問あたりの伸びは向上しなかった。AI内省パートナーを対象としたコーディングによる監査では、可視の痕跡を一切残さずに、あらゆる行動指示が破られていたことが判明した。プロンプトは完了した試行を中心に設計し、磨き上げられた記述ではなく痕跡を求めよ。
 - **AIリテラシーのための教授方略。** 学習者に*AIを上手に使わせる*こと自体が教授法的な課題であり、[[ai-literacy|AIリテラシー]]と[[reducing-ai-misuse|AIの誤用の削減]]の研究は、この傘の下に属する方略（まず考える／次にAI／最後に内省、AI利用宣言、キャリブレーション訓練）を発展させている。

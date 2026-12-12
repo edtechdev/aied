@@ -1,7 +1,7 @@
 ---
 title: 教授と教師の役割
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-12-10T19:13:59-05:00"
+updated: "2026-12-12T14:25:37-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 
 confidence: high
-source_updated: "2026-12-08T02:36:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_of: concepts/teacher-role
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -66,6 +66,10 @@ connected_podcasts: [teacher-role-curator-of-learning]
 
 - **ボットを*作成*することと、それが教える内容を*支配*することは同じではない。** 目的と規則のチャットボットの著作ツールを設定した27人の[[k-12|中学校]]の教師は、生成された振る舞いに忠実さが部分的にしか現れないのを見ました——整合は応答性 88.9%、人格 81.5% から規則 70.4%、目的 59.3% へと下がり、規則の遵守は選ばれたモデルによって異なりました——これは、教師を設計者とする役割を、意図の保証ではなく意図のリハーサルにする、実行/評価の乖離です([[teachers-configure-educational-chatbots-2026|Riahi 他 (2026)]])。
 - **授業中の制御であり、作成時だけのものではない。** 75分間のプログラミングの授業で、教師は[[pedagogical-agent|TA エージェント]]の支援レベルをリアルタイムに変更しました——無言、ヒントベース、技術的、自動の間で——クラス全体で8回、個別の学生22人に対しても行い、その間に15件のアラートが答え探しと表面的な完了を記録しました（[[zhang-classaid-instructor-orchestration-2026|Zhang 他 (2026)]]）。教師の権限は、エージェントが与えてよい支援の種類を設定することによって行使され、個々の答えを承認することによるのではありません。
+
+- **アラートを解釈すること。** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan]] は、一人の教師と8人の高校の幾何の学生を観察しました。感情アラートの一群が、問題をクラス全体で枠づけ直すきっかけになりました。別の場面では、教師は学生に続けさせました。教師にとっての決定は、学生の作業の中に助けを要する何かがあるかどうかです。この研究は、システムが感情をどれほど正確に推論したかを確立していません。
+
+- **誰が表示を解釈するかを決めること。** [[breideband-community-builder-cobi-2026|Breideband らの CoBi の試行]]では、一部の教師が、システムがグループの会話をどう分類したかを学生に問わせました。他の教師は、表示をパフォーマンスの監視に使いました。教員ワークショップは、誤分類されたコメントを用いて最初の議論をリハーサルできます。試行は教室での利用と実現可能性を検討したもので、協働の改善は測定していません。
 - **作成は、ITS の文献がほとんど差し出さない教育者の役割の一部です。** 21の教室研究を通じて、教育者自身が内容を作成することを求めた領域非依存のシステムはわずか2つで、教育者の視点からの160の記述のうち66が学習者の分析と監視に関わるものでした([[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger and Kriglstein, 2026]])。教材と評価があらかじめ作られて届くところでは、共設計者という立場はすでにベンダーによって決められています。
 - **[[teacher-education|養成前段階]]の準備:** [[ai-tpack-preservice-math-teachers|TPACK に基づく訓練]]と[[educational-development|教育開発]]のプログラムは、これからの教師を教室に入る前に AI で拡張された教室へ備えさせます。[[zhuang-zhang-chatgpt-math-teacher-education-2026|模擬的な学生のロールプレイ]]はこれを実践的な訓練に拡張します。数学的に[[misconceptions|誤概念]]を抱いた中学生を演じるカスタムの ChatGPT ボット(Student GPT)は、養成前段階の教師が、リスクの低い環境で学生の推論を診断し導くリハーサルを積むことを可能にします。中心的な教育の作業——学生の思考を読み、矯正すること——への備えを整えます。
 - **設計の単位はコードの一行ではなく、教授学的なパラメータである。** 初等教育の養成前段階の教師4人が8週間で Gemini のエージェントを構築し、その一部を Raspberry Pi 5 のロボットへ移します。調整するのはコードではなくパラメータです。フィードバックは再試行への誘いとして書き換え、ヒントは逆転させ、問いは一つに絞り、応答は短くし、ターンの交代は遅くするのです。そうした編集の基準は現役の教師のプロンプトの実例から来ており、したがって[[agency|行為主体性]]は一人の設計者の中ではなく、メンターと一連の素材にまたがって位置します（[[lee-kim-vibe-coding-agents-educational-robot-2026|Lee and Kim, 2026]]）。

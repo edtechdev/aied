@@ -1,7 +1,7 @@
 ---
 title: 教育分野におけるAIの理論発展
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-12-10T20:54:58-05:00"
+updated: "2026-12-12T14:26:02-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_of: concepts/theory-development-aied
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -74,7 +74,7 @@ AI時代のために既存の枠組みを応用するのではなく、明示的
 
 ## 確立された理論の発展
 
-他の仕事は、新しいパラダイムを創始するのではなく、既存の理論をAIの文脈に拡張します。[[critical-thinking-paradox-genai-learning-2026|批判的思考のパラドックス]]の仕事は[[cognitive-offloading|認知負荷理論]]を負荷削減教授と統合して3水準の枠組みを作り、[[dollinger-equitable-assessment-ai-2026|公正な評価]]は生成AIの攪乱の下で[[assessment|評価]]を再理論化します。[[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson（2026）]]は[[community-of-inquiry|探究共同体]]の枠組み自体を再概念化します。生成AIを道具、対話の相手、あるいは投機的な「第四のプレゼンス」として枠づけるのではなく、それを認知的・社会的・[[teacher-role|教授的]]プレゼンスがどう実践され、示証され、統治されるかを再構成する*認識的條件*として再配置し、CoIのプレゼンスを人間と生成AIのアサンブラージュの社会技術的な達成として作り直し、生成AIの関与と探究の質が人間の説明責任を通じて条件的に関連づけられる、構成に基づく発見的手法を提案します。この多くは概念枠組みの仕事であり（[[drummond-genai-business-schools-framework-2026|ビジネススクールの枠組み]]、[[valid-student-simulation-llm-2026|妥当なシミュレーション]]）、理論を実践のために操作化するものです。
+他の仕事は、新しいパラダイムを創始するのではなく、既存の理論をAIの文脈に拡張します。[[critical-thinking-paradox-genai-learning-2026|批判的思考のパラドックス]]の仕事は[[cognitive-load-theory|認知負荷理論]]を負荷削減教授と統合して3水準の枠組みを作り、[[dollinger-equitable-assessment-ai-2026|公正な評価]]は生成AIの攪乱の下で[[assessment|評価]]を再理論化します。[[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson（2026）]]は[[community-of-inquiry|探究共同体]]の枠組み自体を再概念化します。生成AIを道具、対話の相手、あるいは投機的な「第四のプレゼンス」として枠づけるのではなく、それを認知的・社会的・[[teacher-role|教授的]]プレゼンスがどう実践され、示証され、統治されるかを再構成する*認識的條件*として再配置し、CoIのプレゼンスを人間と生成AIのアサンブラージュの社会技術的な達成として作り直し、生成AIの関与と探究の質が人間の説明責任を通じて条件的に関連づけられる、構成に基づく発見的手法を提案します。この多くは概念枠組みの仕事であり（[[drummond-genai-business-schools-framework-2026|ビジネススクールの枠組み]]、[[valid-student-simulation-llm-2026|妥当なシミュレーション]]）、理論を実践のために操作化するものです。
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin and Chang（2026）]]は[[self-regulated-learning|自己調整学習]]と人間とAIの規制を、学習者が支配するもの——基準、[[evaluative-judgment|評価的判断]]、統制の認可——を、AIがすることだけではなく名指すことで拡張しています。
 

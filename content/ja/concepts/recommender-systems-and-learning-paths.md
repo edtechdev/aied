@@ -1,7 +1,7 @@
 ---
 title: 推薦システムと学習経路
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-12-10T20:24:03-05:00"
+updated: "2026-12-12T14:25:18-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-
 PersonaPath は、決定の*単位*そのものを争うことで順序づけの問題をさらに押し進めます。[[personapath-personalized-learning-paths-2026|Liu ら（2026）]]は、相互作用ログから次のアイテムを推論する Exercise-Centric な推薦と、プランナーが明示的な学習者ペルソナ、習熟状態、述べられた目標単元を読み、カリキュラム階層から次の教科書、単元、概念を選択する Knowledge-Centric な計画とを対比します（77 科目にわたる 347 の教科書、1,751 の単元、4,092 の概念、411 の前提辺が 99.5% の精度、Cohen の κ = 0.93 で検証済み）。区別的な事例は、ログが見ることのできないものです。同一の正誤記録を持つが異なる目標を持つ二人の学習者は異なる経路を必要とし、目標だけがそれを可視にします。十の LLM（1B～30B+）に関する彼らの閉ループ評価は、総合指標が混同してしまう次元を切り分けます——DeepSeek-V3.1 は前提/[[hallucination-risk|幻覚]]の妥当性では 90.9% に達する一方、適応性では 44.3% にとどまり、基礎教育では 29.5%、[[higher-ed|高等教育]]では 14.6% の最終合格率となり、どのモデルもどこにおいても適応性で 44.7% を超えません。二つのアブレーションが診断を鋭くしています。ペルソナから習熟フィールドを取り除くと適応性が最大 26.1 ポイントを失う一方、妥当性はほとんど動かず、一度きりの経路生成は妥当性を最大 30.8 ポイント上げる一方、適応性を 28.8 切り下げます——カリキュラムに沿った順序づけは、学習者条件づけられた順序づけよりもはるかに容易な目標であり、これは、学習者整合性の制約なしに経路の質を報告することへの警鐘です（[[personapath-personalized-learning-paths-2026|Liu (2026)]]）。
 
 前提構造はまた、学習者ではなくカリキュラムへの診断のレンズとしても機能します。[[knowledge-gap-detection-ai-tas|Medhat ら（2026）]]は、AI 教育アシスタントに対する学生の質問を、GPT-4 によって抽出された前提グラフに対して分類し、164 人の大学院生からの 1,340 件の質問事象にわたる 43 のラベルで 80.0% の精度を達成し、トピックレベルの質問量が学生の[[self-report-measures|自己報告]]による難しさと相関することを見出しました（Spearman の ρ = 0.491、p = 0.008）。相互作用ログは、カリキュラムの順序がどこで学習者を落としているかの地図となり、評価の負担は増えません。
+
+コールドスタートは、相互作用が存在する前に読まれる同じグラフです。新しい学習者のための配置診断は、前提が検証済みの技能のフロンティアを同定しなければならず、Goh（2026）は、各問題を一つの技能の不確実性ではなく、その集合全体への期待効果によって選択します（[[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]）。25、72、34 の技能からなる三つの模擬的なコースグラフにわたって、その選択は、技能ごとに独立して問う場合に対して平均の質問数を 24.1% から 35.3% 削減し、解放の精度とフロンティアの再現率の変化は 0.1 パーセントポイント未満でした。学習者は模擬的であったため、この節約は運用点の推定であり、測定された負担ではありません。
 
 ## 推薦の説明と監査
 

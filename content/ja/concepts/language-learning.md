@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: 言語学習
 created: "2026-10-10T22:38:04-04:00"
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-12T14:24:35-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ connected_faqs: [ai-support-reading-comprehension]
 **生成 AI の文法指導は、解説ではなく推敲を通じて働く。** 88 人のエチオピアの EFL 学生を対象とした 10 週間の準実験で、下書き—プロンプト—内省—推敲のサイクルが文法（η² = 0.499）と作文全体を高め、プロンプトが内容についてのフィードバックを禁じていたにもかかわらず内容の得点も上がりました（[[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo（2026）]]）。
 
 同じチャットボットを使う学習者が、文法の学習を同じように自己調整するわけではありません。中国の EFL の学部生 55 人による 10 週間の DeepSeek のモジュールでは、三つの認知・動機づけのプロファイルが異なる方略のネットワークを生み出しました。負荷が適度で関連性の高い群は、明示的な説明—モニタリング—潜在的な練習—フィードバックという閉じたサイクルを回し、負荷の高い群は潜在的な練習と矯正フィードバックの間を往復し、少人数の低負荷群は計画中心にとどまりました（[[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]）。著者らは、知覚された難しさと必要性の満足について短い確認を行い、どの学習者により構造化されたプロンプトの手順が必要かを決めることを提案しています。
+
+言語学習のための AI エージェントに関する 263 件の SSCI 索引誌の研究を対象としたスコーピングレビューは、2023 年以降に出力が急増し、対話システムやインテリジェント・チューターから、生成的でフィードバック志向のエージェントへと移行したことを見いだしています（[[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra & Jaliliy]]）。設計・開発の研究は実験研究を 172 対 99 で上回り、研究対象の言語では英語が 219 件で支配的です。この分野は、学習よりも自らのツールをより徹底して記録しています。
 
 ## 言語の教員にとっての含意
 

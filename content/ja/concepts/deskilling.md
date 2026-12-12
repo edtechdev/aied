@@ -10,9 +10,9 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-10T20:51:44-05:00"
+updated: "2026-12-12T14:31:33-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ ai_assist:
 
 この二つが利用可能な最強のエビデンスであり、その限界を述べる価値がある。どちらも短期で課題特定的であり、どちらも専門職の仕事ではなく練習に関わり、どちらもテストセッションを超えて誰かを追跡していない。
 
+[[ai-induced-deskilling-medicine-review-2025|Natali ら（2025）]]は、損失を専門職自身のコンピテンシー枠組みに写像する。医学文献を王立医科大学のPACESコンピテンシーに照らして検討したところ、報告された17の懸念のうち12は、身体診察、鑑別診断、臨床的判断、コミュニケーションといった名指しされた臨床技能に落ち、残りはどのコンピテンシー範疇にも属さず、運用上およびAI固有の仕事に落ちた。彼らの機序は怠惰ではなく機会損失である。研修医はかつてその技能を築いた症例の混合を失うため、欠損は個人ではなく訓練システムの側にある。
+
 ## はしご：人がどのステップを渡してよいか
 
 [[prior-knowledge|事前知識]]が、その課題が行う人にとって高次か定型的かを決める。[[akcaoglu-offloading-ladder-experience-2026|Akcaoglu（2026）]]はその観察の上に*オフローディングのはしご*を築く。経験が蓄積するにつれ、より多くのステップが定型化し委任できるようになり、教育が価値を置く仕事のための時間が空く。はしごは、人がツールの出力について[[evaluative-judgment|評価的判断]]に達するために行い続けなければならない核心で止まる。
@@ -83,6 +85,8 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsimら（2026）]]はこの問題を[[medical-education|医学教育]]において、誤用ではなく誤分類と改名し、失敗を de-skilling、never-skilling、mis-skilling に分ける。彼らの SCAN 枠組みは、ある課題がどの相互作用モードに耐えうるかを問い、決定をコホートではなく人と課題のレベルに置く。
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila ら（2023）]]は、ある会計事務所の内部でそのループを追跡する。ソフトウェアが減価償却の差額を黙って処理し、会計士はそれを計算する能力を失った。そして損失を駆動したのは失敗ではなく信頼性である。システムが正しかったので誰も確認せず、確認する力が萎縮した。彼らの対処法についての説明は設計にとって重要である。意図的な検証（mindful conduction）は遅れて報いるが、依存は今報いる。だから何かが釣り合わないところでは、速いループが負担を引き受ける。
+
 ## 測定の空白
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee（2026）]]は、ほとんど誰も測っていないことを名指しする。アシスタントが数日あるいは数週間にわたって取り除かれた後に何が起きるかである。論文は推定可能なパラメータを持つウォッシュアウト曲線、四つの質的な結果（弾性的反跳、部分的プラトー、潜在的足場、過剰回復）、六つの反証可能な予測を提案する。自前のデータは報告していない。[[favero-critical-ai-tutors-empower-enslave-2025|Favero（2025）のポジションペーパー]]は後の研究が検証する語彙を設定し、認知的に萎縮した学習者の世代を警告したが、その証拠は提示しなかった。
@@ -102,6 +106,8 @@ ai_assist:
 人間とAIのシステムをオーケストレーションすることは、それ自体が能力であり、認知コモンズの枠組みはそれを Distributed Mastery と呼ぶ。それは無償ではなく、一般的でもない。検証リテラシーは同じ533人の研究でメタ認知的自己調整を予測した（.167）が、批判的思考や問題解決を直接予測はしなかった。
 
 正直な立場は、[[ai-literacy|AIリテラシー]]がリスクを下げるが取り除きはしないということである。重要な部分は狭く教えうる。何を委任するか、結果をどう検査するか、そしていつ尋ねるのをやめるかを知ることである。[[trust-calibration|信頼の較正]]と[[evaluative-judgment|評価的判断]]は同じ能力を別の方向から名指し、メタ認知フィードバックの結果は、選択の瞬間の短いプロンプトがそれを動かしうることを示す。
+
+[[surgical-trainees-ai-override-2026|Ngwu（2026）]]は、外科学について教えるべき標的を明示する。侵食されうる層は、手技の操作ではなく認知的監督、すなわちオーバーレイ、プロンプト、警告が誤っていることに気づくことである。だからオーバーライドは、観察可能な行動を伴う段階づけられたコンピテンシーとして書かれ、両方向に採点される。良い助言を受け入れ、悪い助言を退けることである。この論文は見解論文であり、研修医も成果指標もないため、このカリキュラムは提案であって検証された介入ではない。
 
 ## 技能喪失に抗して設計する
 

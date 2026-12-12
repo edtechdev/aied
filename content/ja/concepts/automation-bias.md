@@ -1,7 +1,7 @@
 ---
 title: 自動化バイアス
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:30:34-05:00"
+updated: "2026-12-12T14:25:05-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 別のバイアスは、利用者ではなく出力の側にあります。エクアドルのエスメラルダスでは、90名の教育関係者と地域の関係者が、画像ツールがアフロ・エクアドル系の参加者の肌の色、髪の質感、顔の特徴を変えると述べ、ある人はそれを「たとえデジタルであっても、これは人種差別の一形態だ」と呼びました——どの正確さの指標にも記録されない表象上の害です（[[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde（2026）]]）。
 
 歯学教育の実験では、同一の推薦に対して出所のラベルだけを操作し、AI 帰属と教員帰属の間で、服従率と訂正率が近接していることを見出しました。ただし推定値の精度が低く、等価性を確立するには至っていません（[[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic 他（2026）]]）。
+
+[[automation-bias-human-ai-review-2025|Romeo and Conti (2025)]]は、この構成概念が一つの誤りとして扱われてきたが、実際には二つであると論じています。追認の誤りは誤った助言を受け入れることであり、見落としの誤りはシステムが沈黙しているときに行為しないことです。35 件の研究を通じて、専門性は追認の誤りを減らした一方で見落としの誤りは横ばいのままで——27 人の放射線科医を対象としたある研究では、誤警報の受容が 79.7% から 19.8% に下がりました——そして利用者は AI の見落としを誤警報よりも見つけにくく、説明が前者を修復できても後者には届かないのはそのためです。
 
 ## エビデンスが薄い、混在している、逆転しているところ
 

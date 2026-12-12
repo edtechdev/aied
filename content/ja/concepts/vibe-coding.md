@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-12T14:26:26-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Vibe codingのエンドユーザー開発の約束は、誰が作れるかにつ
 ## 学習、主体性、そして過度な依存のリスク
 
 Vibe codingは、AIが実装を自動化するとき何が学ばれるかという中核的な問いを再び開きます。ユーザーはコードを読まないため、モデルの振る舞いを信頼しなければなりません——これはVibe codingを、AI支援プログラミング全体を貫く[[agency|主体性]]と[[cognitive-offloading|過度な依存]]の緊張の高リスクな事例にします。カリキュラムは、実装の教授から、AI生成の成果物をどう指示し、検証し、監査するかの教授へと移行することで応答しています（[[reshaping-cs-education-genai|学部の計算機科学教育の再形成]]と[[agentic-ai|エージェント的ソフトウェア工学]]参照）。Vibe codingはまた学習者の認識論的な立場も変えます。成功はコードを書くことよりも、意図を正確に表現し振る舞いを目標に対して評価することに依存し、伝統的な構文の習得よりも[[computational-thinking|計算的思考]]と構造化された執筆に近い力量に依存します。
+
+学習の目標が[[physics-education|物理学]]であるとき、何を学生の成果とみなすべきでしょうか。概念的なプレプリントで、[[code-to-learn-genai-artifact-construction-2026|Gousopoulos]]は、後期中等教育の学生がモデルの中の関係を指定し、コードの生成を委譲し、その結果を領域知識に対して検証することを提案しています。教員は、予測、学生が選んだ検証、そして不一致についての説明を評価できます。これが転移可能な理解を育むかどうかは、まだ検証されていません。
 
 第二の限界は構築そのものに現れます。コーディングの障壁を取り除いても、診断の負担はそのまま残りうるのです。2つの工学の事例研究では、ある教員が平易な言葉でGeminiに指示することで、電池熱管理システムと3つのARQプロトコルの動作するWeb[[simulation|シミュレーション]]を数時間で構築しました（[[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasakら（2026）]]）。その後、必要な振る舞いを明記した指示を含む反復的なプロンプトを経ても、重複パケットのエラーは残りました。教員がプロトコルの振る舞いからタイムアウト間隔が不十分であると推論したときに初めて修正され、その間隔はインターフェースが決して露出しなかったパラメータでした。どちらのシミュレーションも学習への影響は測定されていないため、この記録は有効性ではなく実現可能性を立証するものです。
 

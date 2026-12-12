@@ -1,7 +1,7 @@
 ---
 title: 教師の AI リテラシー
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-12-10T20:17:25-05:00"
+updated: "2026-12-12T14:26:31-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -12,7 +12,7 @@ audience: [faculty developers, learners, instructors]
 level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_of: concepts/teacher-ai-competency
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -106,6 +106,10 @@ connected_articles: [yip-preservice-lesson-planning-genai-judgement-2026, feng-a
 **準備の程度は、数学の文献で最も多く記録された障害である。** 数学教育の54研究のレビューは、技術的・教授学的な統合と教師の準備の程度を、最も頻繁に報告された課題(54件中38件)とし、評価の妥当性とインテグリティ(26件)、過度の依存(24件)を上回りました([[manto-ai-integration-mathematics-education-systematic-review-2026|Manto et al. (2026)]])。
 
 インドネシアの132名の教師の調査は、ほぼ普遍的な受容と、薄い機械論的な理解を並べて見出しました。96.2%が教師によるAI利用を支持した一方、トークン化やデコードを挙げたのはわずか4.6%で、21.5%がChatGPTはデータベースやインターネットを検索していると信じていました([[ai-misconceptions-indonesian-k12-teachers-2026|Aji et al. (2026)]])。好意的な態度は、その道具についての使える心象モデルの証拠ではありません。
+
+自己申告でリテラシーを測る場合、さらに二つの区別が重要になります。第一は、自信と知覚された効果が別々の信念だということです。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya 他（2026）]]では、5週間のAIモジュールが、39人の初等教員養成課程の学生の個人的なAI教授効力感を、9項目の尺度で22.08から31.56へ動かした一方、結果期待の二つの下位尺度はいずれも1ポイント以内にとどまり、有意ではありませんでした。したがって、単一の「効力感」スコアではこの解離が隠れてしまっていたでしょう。第二は、どの信念が動きうるのかを決めるのが測定器具ではなく養成のプロファイルかもしれないということです。彼らのSQD2の対応づけでは、参加者が子どもにAIを教える活動は一つも見つかりませんでした。そして、その欠けている部分だけが、自分の教授が学習者の学習を変えるという信念に対応づくのです。
+
+乖離はまた、教師がどの能力を同時に持っているかの違いでもあります。カタルーニャの中等教育教師372人を対象とした潜在プロファイル分析は五つの構成を見出し、最大の構成はサンプルの69.1%を占め、AIの知識と採用が低くデータ利用が中程度でした。AIへの懸念は集団をほとんど分けませんでした(条件付き平均0.517から0.600)([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]])。強いAI知識と採用は、あるプロファイルでは中程度のデータ能力と共存し、別のプロファイルではその逆でした。したがって、分析の流暢さもAIの試行も、もう一方の領域に持ち越されるとは仮定できません。
 
 乖離は認識されるスキルと実際のスキルの間だけでなく、教師が知っていることの*幅*にもあります。2,018人のウクライナの中等教育者を対象とした全国調査では、84% が専門的な実践で AI を使っていると報告した一方、ChatGPT 以外の専門的な AI サービスを名前を挙げられたのは 11% にとどまりました([[ukraine-ai-literacy-secondary-framework-2026|Marienko, Markova & Semerikov (2026)]])。2つ目の狭さは、教師が名前を挙げられることではなく自発的に挙げるものに見られます。53人の現職教師が自分の教室での事例を OECD AI Literacy Framework に対してタグ付けしたところ、AI リテラシーに満ちた実践43件に対し失敗はわずか10件と記述されました([[ailithub-ai-literacy-case-infrastructure-2026|Wang 他 (2026)]])。彼らのリテラシーの選択は実践的な判断(AI 出力の評価、N = 38)に集中し、社会におけるバイアス(N = 5)、倫理的な整合(N = 6)、AI のエネルギー利用(N = 9)にまで及ぶことはまれでした。
 

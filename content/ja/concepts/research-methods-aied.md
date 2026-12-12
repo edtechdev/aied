@@ -1,7 +1,7 @@
 ---
 title: AIED における研究方法
 created: "2026-10-10T23:03:00-04:00"
-updated: "2026-12-10T19:59:48-05:00"
+updated: "2026-12-12T14:25:51-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -141,7 +141,7 @@ DBR は、[[rct|実験]]の因果的な統制と、生態学的真正性と反�
 デルファイ法は、答えがまだ経験的に知られていない問いについて**専門家の合意**を確立するための構造化された技法です。このナレッジベースでは最もよく、実践者と研究者が合意できる枠組み、能力の一覧、定義を開発するために用いられています。デルファイ研究では、専門家のパネルが連続するラウンドの質問票に回答します。各ラウンドの後、グループの回答の匿名化された要約がフィードバックされ、専門家たちはグループが合意に収束するまで（典型的には事前に定められた閾値、例：75% で定義される）回答を改訂します。それは、単一の調査や投票ではなく、反復的で匿名化された協議を通じて、構成要素の妥当性と専門的な合意を構築する方法です。
 
 - **強み:** 対面の集団圧力なしに（匿名性が支配効果を減らす）多様な専門家パネルから合意を生み出す。検証済みの測定が存在しないとき、構成要素、能力、枠組みを定義するのによく適合する。反復的なラウンドが専門家たちに精緻化と収束を可能にする。完全な実験や大きなサンプルが非現実的な場合に実行可能。
-- **限界:** 合意は専門家の判断を反映するものであって、経験的エビデンスではない——効果ではなく一致を確立する。結果はパネルの[[writing-education|構成]]と（主観的な）合意の閾値に依存する。複数のラウンドを経て遅くなりうる。単一のパネルの判断は一般化しないことがある。
+- **限界:** 合意は専門家の判断を反映するものであって、経験的エビデンスではない——効果ではなく一致を確立する。結果はパネルの構成と（主観的な）合意の閾値に依存する。複数のラウンドを経て遅くなりうる。単一のパネルの判断は一般化しないことがある。
 - **範例:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL 枠組み研究]]（3 ラウンド、17 人の専門家、AI リテラシーの能力水準の精緻化）、[[hcap-human-centric-ai-pedagogy-framework-2026|HCAP 枠組み研究]]（3 ラウンド、30 人の教員、25 の AI 教師能力の定義）、[[ai-literacy-heptagon-2026|AI リテラシーのヘプタゴン]]（専門家の意見/合意を PRISMA に導かれたレビューと併用したもの）、および。
 
 デルファイ法はしばしば他の方法と組み合わせられます——例えば、専門家の合意は、（SAIL や HCAP のように）デザインベース研究や調査研究を通じてその後テストまたは実施される枠組みを検証するために用いられえます。それは、質的および専門家判断のアプローチと並び、枠組みに基づく道具の[[educational-measurement|妥当性]]に貢献します。

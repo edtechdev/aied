@@ -1,7 +1,7 @@
 ---
 title: プロンプトエンジニアリング
 created: "2026-10-10T22:45:39-04:00"
-updated: "2026-12-10T20:38:33-05:00"
+updated: "2026-12-12T14:25:05-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,9 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - 検証済みの例示4件を加えると、生成されたParsons課題のディストラクタのコンパイル可能性が0.5787から0.6417へ上昇し、相対的に10.91%改善した。一方、論理に基づくディストラクタではばらつきが増加した（30.4%から34.2%）が、手法に基づくものでは増加しなかった（22.1%から21.3%）（[[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]）。
 
 課題がデバッグであるとき、プロンプティングの姿は異なる。ChatGPTでプログラミングの問題に取り組む将来の計算機科学の教師たちの間で、[[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetovら]]は、エラーメッセージを貼り付けるだけのものから、失敗しているケース、期待される動作、すでに試したことを特定するものまで、さまざまなプロンプト実践を見出した。そしてデバッグの戦略を語った学生は、より強いパフォーマンスのパターンも報告した。彼らが良いプロンプティングとは何かについて語る説明は、その実践よりも発達していた——これが方法論のコースが狙うべきギャップである。役に立つプロンプトは、答えを求める依頼ではなく、バグについての仮説である。
+
+バイブコーディング——ソフトウェアを自然言語で記述し、生成されたコードを限られた検査で受け入れること——は、開発者の仕事をコードを書くことから、意図を述べ出力を判断することへと移します（[[aribe-vibe-coding-computing-education-2026|Aribe]]）。この実践に関するナラティブレビューは、それが節約する技能こそ、初心者が最も欠いているものだと論じています。何を指定すべきか、そしてそれをどう検証するかを知ることです。その評価の提案は、議論の中で最も証拠の薄い部分です。
+
 ## より広い概念とのつながり
 
 プロンプトエンジニアリングは[[scaffolding|足場かけ]]につながります。よく設計されたプロンプトは、生徒の思考を迂回するのではなく足場かけできるのです。それは[[metacognition|メタ認知]]と[[ai-literacy|AIリテラシー]]と交差します。効果的なプロンプトには、AIの能力と自分の学習目標の両方の理解が必要だからです。[[cognitive-offloading|認知的オフローディング]]の研究は、プロンプトの質を、AIの利用が学習を支えるか損なうかに直接結びつけています。

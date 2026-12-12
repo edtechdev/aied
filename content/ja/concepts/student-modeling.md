@@ -1,13 +1,13 @@
 ---
 title: 学習者モデル化と適応的教授
 created: "2026-10-10T22:54:27-04:00"
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-12T14:21:48-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -48,6 +48,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]]の研究は、忠実な表現が最も複雑なモデルのファミリーを必要としないことを示しています——豊富なテレメトリーではなくコースの内容との相互作用の特性から構築された、軽量で本質的に解釈可能な決定木の学生モデルは、大規模なオンラインの[[cs-education|プログラミング]]コースにおけるモジュールレベルの進捗を予測し（85〜91% の正確さ）、関与を断たれた危険な、関与を断たれたが成功した、そして関与する高成績者という[[student-engagement|関与]]のプロファイルを区別し、規模における[[learning-analytics|ラーニングアナリティクス]]の早期警告を支えます。
 
 予測的な学習者のモデルは、追跡データではなく履修登録の構造に基づくこともできます——TRACE は各学期をコースの順序なしの「かご」として符号化し、コースの集合と成績をともに予測し、成績予測の誤差を 0.1339 MAE にまで下げます——成績のみのモデルより 46.4% 低い——5,326 人の学生と十年にわたって（[[trace-course-grade-prediction-2026|Savala (2026)]]）。
+
+特徴量の集合はそれ自体がモデル化の決定であり、前処理の段階ではありません。オープン・ユニバーシティのコースとの相互作用のログ（28,785 人の学生、22 コース）では、最終段階でコースのリソースを平均 286.91 のうち 20 に削減することが役立ったのは、遺伝的探索がそれらを選んだときだけでした。5 つの選抜器による投票アンサンブルは、初期と最終の段階で全リソースのベースラインを少なくとも 2% 下回った一方、遺伝的選抜器はそのベースラインを 5% から 10% 上回りました。遺伝的な経路はまた、コースの後半では四者択一の正確さで約 70% に達し、初期にはおよそ 50% でした（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu and Remolar (2026)]]）。同じログに対して実行された二つの選抜手法は、どのリソースの種類が重要かについて異なる見方を生み出したため、学習者モデルの特徴量はコースの構造だけでなく、選抜器の前提も運びます。
 
 学生のモデルは、純粋に行動的な痕跡から構築され、それでも適応を支えられます。[[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]]は、VERA で 822 個の生態系のモデルを構築する 315 人のオンライン学習者のクリックストリームから、人口統計学的や文脈的なデータを一切用いずに、三つの関与のプロファイル——観察、構築、探求——を導き出し、これらのプロファイルがモデルの質を予測することを示しました（探求は最も複雑で多様なモデルを生み出す一方で、観察は独創的ではなく模倣されたモデルに支配されます）。そうした関与レベルの特徴づけは、[[adaptive-learning|適応的教授]]の層がフィードバックを的を絞るために消費できる粗い粒度の学生モデルです。
 

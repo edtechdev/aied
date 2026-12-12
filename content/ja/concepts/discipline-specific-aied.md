@@ -1,13 +1,13 @@
 ---
 title: 各学問分野における AIEd
 created: "2026-10-10T22:31:18-04:00"
-updated: "2026-12-10T21:00:55-05:00"
+updated: "2026-12-12T14:29:31-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: concepts/discipline-specific-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -21,19 +21,19 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **各学問分野における AIEd**——特定の学問科目の中で教授と学習に人工知能を応用することであり、各分野の特徴的な教授法、方法、理論、関心が、AI がどう設計・使用・評価されるかを形づくります。[[ai-education|教育における AI]]を単一の汎用的な現象として扱うのではなく、この概観はナレッジベースの分野特有の記述を組織化し、科目領域の AIEd 研究に通底する横断的なテーマを表面化させます。
+> **各学問分野における AIEd**——特定の学問科目の中で教授と学習に[[ai-technologies|人工知能]]を応用することであり、各分野の特徴的な教授法、方法、理論、関心が、AI がどう設計・使用・評価されるかを形づくります。[[ai-education|教育における AI]]を単一の汎用的な現象として扱うのではなく、この概観はナレッジベースの分野特有の記述を組織化し、科目領域の AIEd 研究に通底する横断的なテーマを表面化させます。
 
 ## 検討すべき問い
 
 - 正誤のフィードバックに長けた数学の家庭教師は、解釈や著作が正しさよりも重要になる人文学では失敗するかもしれません。あなた自身の分野は、何が「良いフィードバック」と見なされるかをどう定義しているでしょうか。
 - 560 名の学生を対象とした研究では、所属する分野が学生が[[generative-ai|生成的 AI]]をどれほどの頻度で、どれほど公然と使うかを予測することがわかりました。なぜ分野は、AI がどこでも中立的な道具であるのではなく、AI 利用を形づくる一つの「活動システム」全体として働くことがありうるでしょうか。
-- AI にオフロードされる「認知的行為」は分野特異的です。数学では計算、CS ではコード、執筆では作文。過剰依存が各分野で異なって見えるのであれば、あなたの分野ではそれをどう検出するでしょうか。
+- AI にオフロードされる「認知的行為」は分野特異的です。数学では計算、CS ではコード、執筆では[[composition|作文]]。過剰依存が各分野で異なって見えるのであれば、あなたの分野ではそれをどう検出するでしょうか。
 - 手わざの[[virtual-labs|実験室]]作業や、[[problem-solving|問題解決]]ではなく解釈的な意味形成が特徴的な教授法である分野にとって、AI は何を意味するでしょうか。AI がほとんど役割を果たすべきでない科目はあるでしょうか。
 - いくつかの分野——法学、歴史学、芸術——は AI 教育研究において薄いままです。どの分野の AI 利用が最も注目に値し、そしてその分野での良い AI は、汎用的なツールが尊重しない何を尊重しなければならないでしょうか。
 
 ## はじめに
 
-教育における AI は分野ごとに異なって現れます。なぜなら各分野には独自の特徴的な教授法——知識が構築・実践・教授される独特の仕方——があるからです。[[math-education|数学]]で輝く AI 家庭教師は、[[humanities-education|人文学]]では失敗するかもしれません。解釈や著作が正解よりも重要になるからです。科目ページは 4 つのクラスターにまとめられています。[[humanities-education|人文学と芸術]]、[[social-sciences-education|社会科学]]、[[stem-education|STEM]]、そして[[professions-education|専門職]]です。最後のクラスターは、免許、認証、監督下での実践によってカリキュラムが編成されるプログラムを扱います。分野特有の流れは、学校の科目から専門的・応用的な訓練、スタジオ実践まで走っています。その流れの一員は教えられる科目ではありません。[[learning-sciences|学習科学]]は教育における AI をめぐる研究分野であり、AI システムが具体化する機構と、それらが判断される基準を供給します。それはこのページの前提、すなわち科目こそが支援の在り方を変えるもの、に反して横断的な見方を取ります。
+教育における AI は分野ごとに異なって現れます。なぜなら各分野には独自の特徴的な教授法——知識が構築・実践・教授される独特の仕方——があるからです。[[math-education|数学]]で輝く AI 家庭教師は、[[humanities-education|人文学]]では失敗するかもしれません。解釈や著作が正解よりも重要になるからです。科目ページは 4 つのクラスターにまとめられています。[[humanities-education|人文学と芸術]]、[[social-sciences-education|社会科学]]、[[stem-education|STEM]]、そして[[professions-education|専門職]]です。その傍らには[[writing-education|作文とコミュニケーション]]のまとまりが並びます。作文、創作、テクニカル・ライティング、スピーキングは、一つのクラスターの内側ではなく、ほぼすべてのプログラムで教えられるからです。最後のクラスターは、免許、認証、監督下での実践によってカリキュラムが編成されるプログラムを扱います。分野特有の流れは、学校の科目から専門的・応用的な訓練、スタジオ実践まで走っています。その流れの一員は教えられる科目ではありません。[[learning-sciences|学習科学]]は教育における AI をめぐる研究分野であり、AI システムが具体化する機構と、それらが判断される基準を供給します。それはこのページの前提、すなわち科目こそが支援の在り方を変えるもの、に反して横断的な見方を取ります。
 
 ## 分野特有の概念
 
@@ -45,7 +45,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - **[[biology-education|生物学教育]]** — 実験室の指導における AI、生物学のカリキュラムに埋め込まれた AI リテラシー、AI 時代の批判的思考、そして専門化されたツール（種の同定、バイオイメージング、予測的モデリング）。
 - **[[cs-education|CS 教育]]** — コードの生成、デバッグ、初心者のプログラミング支援のための AI。
 - **[[information-technology|情報技術]]** — 計算機科学の応用部門であり、組織が運用する展開済みのシステムを選択・保護・管理・統治する実務家の準備をします。その分析の単位は展開済みのシステムと、それについての実務家の判断であり、計算機[[science-education|科学教育]]がプログラムとアルゴリズムをその対象とするのに対応します。
-- **[[writing-education|執筆教育]]** — AI 支援の作文、自動エッセイ採点、執筆のフィードバック。
+- **[[writing-education|執筆教育]]** — AI 支援の作文、自動エッセイ採点、執筆のフィードバック。作文とコミュニケーションのまとまりは四つの科目クラスターの傍らにあり、そのページは仕事をジャンルで分けます。初年次および一般の作文コースには[[composition|作文]]、ワークショップと技芸には[[creative-writing|創作]]、実験レポート・文書・職場のジャンルには[[technical-and-professional-writing|テクニカル・プロフェッショナル・ライティング]]、口頭およびマルチモーダルの仕事には[[speaking-and-presentation|スピーキングとプレゼンテーション]]です。
 - **[[language-learning|言語学習]]** — 第二言語・外国語における AI の対話相手、[[speech-and-voice-technologies|発音のフィードバック]]、会話の練習。
 - **[[english-education|英語教育]]** — 学術目的の英語（EAP）と英語教育（EFL/ESL/L2）。学術英語のレジスター、ジャンル基盤型の執筆、英語特有のフィードバックと評価——一般的な言語学習と一般的な執筆とは区別されます。
 - **[[stem-education|STEM 教育]]** — 科学、技術、工学、数学の横断的な傘。
@@ -114,7 +114,7 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 - **法学と[[legal-education|法教育]]** — 最小限の記述：[[llm-turing-test-italian-legal-exams-2026|LLM とイタリアの司法試験]]。
 - **心理学とカウンセリング** — AI 教育論文は少数：[[hawkins-feedback-literacy-ai-essay-writing|AI フィードバックリテラシー]]、[[critical-genai-use-predictors|批判的な GenAI 利用]]、[[adaptive-virtual-patient-psychotherapy-training|仮想患者の心理療法訓練]]。
 - **歴史学** — 孤立した論文のみ：[[paternalistic-filter-llm-history-education|LLM と歴史的推論]]。
-- **体育** — これまでのところ質的研究が 1 件：16 人の大学教員が*身体化された学問分野性の反発効果*を記述し、AI は身体動作の矯正や暗黙知を提供できないと論じるとともに、学科の AI 設備が一般の授業ではなくエリートチームに回されていると報告しています（[[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]）。
+- **体育** — これまでのところ[[qualitative-research|質的研究]]が 1 件：16 人の大学教員が*身体化された学問分野性の反発効果*を記述し、AI は身体動作の矯正や暗黙知を提供できないと論じるとともに、学科の AI 設備が一般の授業ではなくエリートチームに回されていると報告しています（[[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]）。
 - **芸術（視覚芸術、デザイン、音楽、パフォーマンス）** — 生じつつある記述で、現在は所属ページごとに整理されています：[[design-education|デザイン教育]]が建築、インテリアデザイン、テキストから画像へのスタジオの仕事を引き受け、[[music-education|音楽教育]]が演奏、聴音技能、録音音楽の経済性を引き受け、[[arts-and-media-education|芸術・メディア教育]]が視覚芸術、デジタルメディア、舞台技術を保ちます。証拠が最も薄いのはこの領域です。
 
 いずれの分野も、この領域が成長するにつれて、継続的な研究の関心から便益を得るでしょう。

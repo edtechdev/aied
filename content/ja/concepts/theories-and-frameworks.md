@@ -1,14 +1,14 @@
 ---
 title: 理論と枠組み
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-12-10T21:10:51-05:00"
+updated: "2026-12-12T14:23:34-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_of: concepts/theories-and-frameworks
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -125,6 +125,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 枠組みは証拠ではありません。それらは通常、LLM以前の文脈から借りられ、応用する人によってローカライズされ、ブランディングとして機能することがあり、段階モデルは学習の報告ではなく水準を通じた動きの報告につながるチェックボックス式の受容を招きます。枠組みに依拠する主張は、[[limitations-in-aied-research|この分野の横断的な限界]]、成果を測定したものの[[assessment-validity|妥当性]]、[[self-report-measures|自己報告]]の既知の限界と並べて読まれるべきです。
 
 それでもメカニズムと理論の整合は決定的になりえます。55のAI支援[[game-based-learning|ゲーム型学習]]研究の主題的総合では、効果がアルゴリズムの洗練さではなく、AIメカニズムが奉仕すべき教授法を実現したかどうかによって決まっていたことがわかりました（[[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt（2026）]]）。
+
+批判的な統合的レビューは、教育の枠組みが AI をどう吸収するかを五つの様式に分類しています——適用、文脈的特定、構成概念の拡張、関係的な再構成、そして AI に固有の統合です（[[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas and Kotsis]]）。主張が大きくなるにつれて、裏づけは薄くなります。最初の二つは実演と再定義に、拡張は尺度の開発と専門家の合意に、そして最後の二つは論証だけに依拠しています。
 
 ## よくある誤解
 

@@ -1,7 +1,7 @@
 ---
 title: "機関の AI 方針をどう書き、どう実施するか？"
 created: "2026-10-10T23:04:27-04:00"
-updated: "2026-11-29T11:25:55-05:00"
+updated: "2026-12-12T14:23:45-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -11,7 +11,7 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

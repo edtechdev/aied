@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: エージェンティックAI
 created: "2026-10-10T21:52:44-04:00"
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-12T14:24:23-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,8 @@ Muhammad と Maliki（[[muhammad-maliki-agentic-learning-human-ai-collaboration-
 **能力の一覧よりも、責任のはしごのほうが有用です。**ある設計科学の論文は、遠隔高等教育における AI の主体性を、学生が参照するツールから数ステップにわたって行為するシステムまで五つの水準に分け、九つの教育課題それぞれに、利害の大きさ、仕事の検証可能性、誤りを取り消せるかどうかによって上限を設けます（[[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]）。採点、監督、入学、進級はどの水準でも人間の側に残り、委譲は無支援のチェックポイントを条件とし、最上位の水準に置かれる課題はありません。この枠組みが答えるのは、エージェントがどこで行為してよいかであり、エージェントが何をできるかではありません。
 
 **同じエージェンティックな振る舞いも、役割や文化によって同じようには受け取られません。**ある概念的枠組みは、相互作用性、限定された自律性、適応性が、教師と学習者で異なって読まれると論じます。教師は主導性を専門的権威や関係上の中心性と引き比べ、学習者はそれを自律性や依存と引き比べるのです（[[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj and Gupta, 2026]]）。権力距離と認識的権威の規範がこの差を広げると提案し、検証することなく八つの命題を導いています。導入の観点では、学習者にとって協働と映る振る舞いが教師には置き換えと映ることがあり、政策による承認もどちらの知覚も決着させません。
+
+22 件の研究の PRISMA レビューは、没入型の学習環境における AI エージェントが四つの役割——足場かけ、オーケストレーション、評価、伴走——を担い、たいていは同時に複数を担うことを見出しています（[[ding-song-ai-agents-immersive-learning-review-2026|Ding and Song]]）。報告されている課題は、エージェントの役割と学習課題との整合、そして遅延、身体的負荷、プラットフォームの統合に集まります。このレビューは効果を推定するのではなく、設計空間を描き出しています。
 
 ## エージェンティックなシステムの設計と評価
 

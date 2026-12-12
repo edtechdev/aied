@@ -1,7 +1,7 @@
 ---
 title: 知的個別指導
 created: "2026-10-10T21:52:56-04:00"
-updated: "2026-12-10T19:07:59-05:00"
+updated: "2026-12-12T14:25:37-05:00"
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -196,6 +196,8 @@ AI個別指導を展開する教員と、それを構築する開発者のため
 支援のタイミングを誰が制御するかを検証した二つの新しい研究は、どちらも単純な勝利を見いだしていません。90人の学生を対象とした統制実験では、先行的なチューターの開始は、反応的な支援に対して平均の利得を生まず（擬似コード作成のCT熟達度の伸びで.14 対 .13、p = .81）、初期の熟達度と負に交互作用しました（β = −0.48）（[[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]）。学生がLLMを開けるタイミングを決める強化学習の方策は、支援なしの事後テストで5.11を記録し、制限なしのアクセスでは4.03でした（t(71) = 2.51、p = .014、d = 0.59）。そして、まったくアクセスなしの場合とは有意に変わりませんでした（[[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]）。
 
 **習熟の推定は、モデルが残したものをそのまま受け継ぐ。** 8,549 名の学生による 2 年分の MATHia のログに対するベイズ的知識追跡は、初回解答の習熟度において、伸びつつある読者とそうでない読者の間に実際の差（.687 対 .776）を追跡し、およそ同じ差を予測した（[[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar ら（2026）]]）。集約された公平性の指標は穏やかに見え、統計的パリティは −0.077 だったが、指数の適用のような個々のスキルでは予測の差が 26% に達した。知識追跡のモデルはこの不利益を作り出したのではなく、一度もモデル化しなかった読解の困難を再生産したのであり、それだけでそれらの学生にとって練習の順序が誤ったものになる。
+
+LLM とテキスト読み上げの音声で生成した対話ベースの授業を、教員—学生、学生—学生、教員—教員という三つの形式で、高校 1 年生 222 名に見せました（[[watanabe-dialogue-format-learner-characteristics-2026|Watanabe ら]]）。学習者の特性との交互作用が現れたのは動機づけについてのみで、理解度の評定は形式によって異ならず、客観的な測定も遅延測定も行われていません。形式は、学習者に合わせる規則ではなく、設計の変数として振る舞います。
 
 ## よくある誤解
 

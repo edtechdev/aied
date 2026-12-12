@@ -1,7 +1,7 @@
 ---
 title: 計算論的思考
 created: "2026-10-10T22:25:49-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T14:25:48-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ AI時代のCTの中心的な目標は、学生と教員をAIの出力の*受動�
 新しいメタ分析的な証拠はこの像を鋭くします。[[astor-computational-thinking-meta-review-2026|128件のCTシステマティックレビューのメタレビュー]]は、この分野がCTを、問題を解くために計算的なステップとアルゴリズムを使う抽象モデルによる推論としての統一的定義に収斂しつつあることを見出しています。これはまさに、生産志向の学習が要求する種類の、答えを消費するのではなくモデルを構築する思考です。[[tsingidou-ct-robotics-kindergarten-2026|幼稚園のCTロボティクス研究]]は、幼児期の学習者でさえ、問題ベース学習、[[storytelling-in-education|物語]]、足場かけを用いたロボットを使った遊び中心の構築を通じて生産者になることを示しています。これは技術を操作するだけでなく構築するものとして見るための発達的な第一歩です。そして[[solving-vs-evaluating-genai-solutions|評価と批評の研究]]は、欠陥のあるAIの解を判定しデバッグすることでCTを鍛えられることを実証しています。これは受動的消費の罠に抗する、AIの出力に対する生産者の態度です。
 
 実践的な帰結は、CTの教授は、学習者ができあがった解を受け取るのではなく、*AIで何かを作る* — モデルを書き、エージェントを構築し、生成物を作り、AIの出力を批評する — ように設計されるべきだということです。これはCTを深化させると同時に、[[ai-literacy|AIリテラシー]]を単に概念的であるだけでなく、参加型で創造的なものとして築きます。教員は、AIツールを使うことからAIで強化された学習活動を設計することへと移行するための支援を必要とします([[teacher-role|教員の役割]]と[[professional-training|専門的研修]]を参照)。
+
+CT 1.0／CT 2.0 の区別は、そうしたコースのための設計上の点検項目です。Tedre らによる2021年の枠組みは、規則に基づく中核——抽象化、分解、アルゴリズム——を保ったまま、データ駆動型の実践を加えます。すなわち、データを整えてラベルづけし、目的に合わせてモデルを訓練することです。[[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya ら（2026年）]]は、その両半分を10の活動にわたって扱う5週間の教員養成モジュールを組みました。Scratch と Zoombinis、Finch ロボット、Code.org の AI for Oceans、Teachable Machine、そして倫理についての振り返りです。このモジュールは、39人の初等教員養成課程の学生について、AIを教えることへの自信を大きく高めた一方、教えることが学習者の成果を変えるという信念は横ばいのままとどめました。モデルを作ることと、他の誰かにモデルの作り方を教えることは別のコンピテンシーであり、モジュールは前者を供給できても後者には届かなかったのです。
 
 他者のモデルを再利用することも、生産者の態度に属します。公開されたAIモデルの実装 — 選択、インストール、実行、検証 — は、想定される各失敗に対する代替経路を備えた、習得可能な構造化された技能として教えることができ、プログラミングの背景を持たない[[chemistry-education|化学]]の学士課程(BSc)学生3名が、4か月以内に酵素-基質予測モデルを再現し、拡張しました([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]])。
 

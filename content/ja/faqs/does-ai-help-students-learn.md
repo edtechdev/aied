@@ -1,7 +1,7 @@
 ---
 title: "AI を使うことは実際に学生の学習を助けるのか？"
 created: "2026-10-10T22:54:48-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-12T14:23:45-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 audience: [instructors]
@@ -12,7 +12,7 @@ assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
 translation_of: faqs/does-ai-help-students-learn
-source_updated: "2026-12-01T04:44:19-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:

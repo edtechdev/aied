@@ -1,7 +1,7 @@
 ---
 title: 学習者の主体性
 created: "2026-10-10T22:14:00-04:00"
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-12T14:25:49-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -10,7 +10,7 @@ connected_faqs: [group-work-ai]
 audience: [learners]
 confidence: high
 translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -147,6 +147,8 @@ Bauschard は、AI 時代において主体性は誤った標的だと論じま�
 ## 最近のエビデンス
 
 2026 年の中国の EFL 教員 30 人を対象とした質的研究は、エピソード水準の説明を加えます。教員が評価と決定の権限を保ちながら生成的な仕事を委ねたときに主体性は保たれ、その根拠を正当化できない出力を受け入れたときに侵食されました。利用の頻度はこのパターンを予測せず、毎日使う教員が両方の経路を語りました。この研究は、AI に支援された決定（教員がその選択を説明できる）と AI が主導した決定（根拠がモデルの出力を追跡する）を区別し、主体性を独立性ではなく権限として捉える説明を鋭くします。[[zu-teacher-autonomy-human-ai-efl-2026]] を参照してください。
+
+高等教育の学生19人が生成的AIとの作業について語った記述をパートナーシップの観点から符号化したところ、学習者が主導する相互作用が支配的でした。602の記述のうち397が、学生が課題を設定してモデルに相談したものとして語られ、モデルが主導したものは148、協働的なエピソードは57でした（[[porat-learner-genai-partnership-2027|Porat 他]]）。どのパターンが現れるかは、学生よりも課題の要件に従っていたため、作業の主導権は人ではなく課題とともに移りました。
 
 ## よくある誤解
 

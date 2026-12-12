@@ -1,7 +1,7 @@
 ---
 title: "シャドーAI"
 created: "2026-11-19T04:10:00-05:00"
-updated: "2026-12-10T20:39:44-05:00"
+updated: "2026-12-12T14:23:19-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,14 @@ ITと方針担当の職員は、承認をルーティングの判断に変えら
 
 学科長は、一部の教師が境界線を築くことを可能にし、他の教師をそれなしで放置した同僚間の支えを築くことができる。人員配置として始まったギャップは、生徒に求められることの差になる。
 
+## 関連リソース
+シャドーAIを直接扱う資料が3件あるが、ここでは取り込めない。クローズドアクセスの研究2件と業界誌の記事1件である。これらは取り込むのではなくリンクしているだけなので、ここの記述でそれらの知見に依拠しているものはない。
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang、*Computers in Human Behavior*、論文番号109243、2026年11月。最近職場でAIを使った人々を対象とした調査の証拠で、習慣が相対的重要度の重みで最大となり、ツールへの個人での支払いがシャドーAIの高まりと関連していた。
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026-02-04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann、*Campus Technology*、2026年2月。未承認の利用は満たされていないニーズを報告しているという実務家の議論。教員が授業案を起草し、研究者が学科のカードでクラウドGPUを立ち上げ、職員が機微なデータを消費者向けツールに貼り付けるのは、承認された道が遅かったからである。
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathanら、Springer、2026年。公共部門の職員214人を対象としたPLS-SEMで、シャドーAIをガバナンス条件と責任ある利用を結ぶメカニズムとして扱う。
+
 ## よくある誤解
 
 **「シャドーAIはシャドーITの名前を変えただけだ。」** ドイツの研究はこの区別を示している。シャドーITのリスクはインフラに付随するのに対し、シャドーAIのリスクはコンテンツ、判断、そして何が作られたかの記録に付随する。
@@ -108,10 +116,3 @@ ITと方針担当の職員は、承認をルーティングの判断に変えら
 
 **「周知の研修で解決する。」** 94%がツールを使い、54%が方針を知っていた。この40ポイントの差は、知らせたからといって埋まらなかった。埋めるのは、承認までの道が短い、使える代替手段である。
 
-## 関連リソース
-シャドーAIを直接扱う資料が3件あるが、ここでは取り込めない。クローズドアクセスの研究2件と業界誌の記事1件である。これらは取り込むのではなくリンクしているだけなので、ここの記述でそれらの知見に依拠しているものはない。
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang、*Computers in Human Behavior*、論文番号109243、2026年11月。最近職場でAIを使った人々を対象とした調査の証拠で、習慣が相対的重要度の重みで最大となり、ツールへの個人での支払いがシャドーAIの高まりと関連していた。
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026-02-04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann、*Campus Technology*、2026年2月。未承認の利用は満たされていないニーズを報告しているという実務家の議論。教員が授業案を起草し、研究者が学科のカードでクラウドGPUを立ち上げ、職員が機微なデータを消費者向けツールに貼り付けるのは、承認された道が遅かったからである。
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathanら、Springer、2026年。公共部門の職員214人を対象としたPLS-SEMで、シャドーAIをガバナンス条件と責任ある利用を結ぶメカニズムとして扱う。

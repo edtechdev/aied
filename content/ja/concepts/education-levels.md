@@ -1,7 +1,7 @@
 ---
 title: 教育の水準
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-12-10T19:07:59-05:00"
+updated: "2026-12-12T14:23:52-05:00"
 type: concept
 foundations: [ai-education, learner-identity]
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
@@ -15,7 +15,7 @@ discipline: [teacher education]
 level: [preschool, primary education, middle school, secondary, k 12, higher ed, undergraduate, graduate, adult learning, special education]
 confidence: medium
 translation_of: concepts/education-levels
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,11 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 ## 発達的系列としてのAIリテラシー
 
-初等教育段階のAIリテラシーを構成する4つの要素には、大学院向けフレームワークが高度なものと位置づける内容がすでに含まれている。25件の実証研究を横断的に検討した[[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]]は、AIとやり取りするためのデジタルリテラシーを19件、計算論的思考を10件、AI倫理を10件、批判的データリテラシーを5件で確認した。インテリジェントエージェントは15件、アンプラグド活動は3件に現れており、最も早い段階では、モデルを利用するのではなく、モデルを作成して中身を確かめることによってAIを教えている。
+初等教育段階のAIリテラシーを構成する4つの要素には、大学院向けフレームワークが高度なものと位置づける内容がすでに含まれている。25件の実証研究を横断的に検討した[[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]]は、AIとやり取りするためのデジタルリテラシーを19件、[[computational-thinking|計算論的思考]]を10件、[[ethics|AI倫理]]を10件、批判的[[statistics-and-data-science-education|データリテラシー]]を5件で確認した。インテリジェントエージェントは15件、アンプラグド活動は3件に現れており、最も早い段階では、モデルを利用するのではなく、モデルを作成して中身を確かめることによってAIを教えている。
 
-中等教育段階では、この構成概念は時間的プレッシャーの下での判断へと姿を変える。33件の研究を通じて、検証されたすべてのツールは生物学の高次項目で20%を下回る一方、BingChatとBardは基礎項目で92.11%に達した（[[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]]）。学習の伸びは、生徒が出力を比較し、退けた場合に現れ、ツールが作業そのものを生成した場合には薄れた。生徒が学んだと語る内容と、出力に対して実際に行うことはほとんど対応しない。1477名の回答者を対象とした研究では、知覚された学習とエンゲージメント指標の相関は0.052であった（[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]]）。
+中等教育段階では、この構成概念は時間的プレッシャーの下での判断へと姿を変える。33件の研究を通じて、検証されたすべてのツールは[[biology-education|生物学]]の高次項目で20%を下回る一方、BingChatとBardは基礎項目で92.11%に達した（[[perez-montesdeoca-genai-secondary-systematic-review-2026|Pérez-Montesdeoca et al. (2026)]]）。学習の伸びは、生徒が出力を比較し、退けた場合に現れ、ツールが作業そのものを生成した場合には薄れた。生徒が学んだと語る内容と、出力に対して実際に行うことはほとんど対応しない。1477名の回答者を対象とした研究では、知覚された学習とエンゲージメント指標の相関は0.052であった（[[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]]）。
 
-学部段階では、要となるのは倫理ではなくリテラシーである。学部生・大学院生304名を対象とした研究では、デジタルリテラシーは自己申告の課題遂行度を予測したが（β = 0.393）、倫理的意識は予測しなかった（β = −0.006）（[[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]]）。大学院段階になると、差は判断力の差となる。大学院生は倫理と学術的自律性において学部生をd = 1.47だけ上回り、倫理と自己調整をモデルに投入すると、利用頻度がコンピテンシーを予測した（β = 0.030）（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]）。大学院向けフレームワークは、初等教育の4要素に欠けている次元であるメタ認知的省察を追加している（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi et al. (2026)]]）。
+学部段階では、要となるのは倫理ではなくリテラシーである。学部生・大学院生304名を対象とした研究では、デジタルリテラシーは自己申告の課題遂行度を予測したが（β = 0.393）、倫理的意識は予測しなかった（β = −0.006）（[[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]]）。大学院段階になると、差は判断力の差となる。大学院生は倫理と学術的自律性において学部生をd = 1.47だけ上回り、倫理と自己調整をモデルに投入すると、利用頻度がコンピテンシーを予測した（β = 0.030）（[[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]）。大学院向けフレームワークは、初等教育の4要素に欠けている次元である[[metacognition|メタ認知的]]省察を追加している（[[zhi-modeling-measuring-graduate-genai-literacy-2026|Zhi et al. (2026)]]）。
 
 一つの系列として読むならば、この連続体が変えるのは、各段階で何を教えるべきかではなく、何を評価すべきかである。初等教育の課題は子どもが説明できる成果物を求め、中等教育の課題は生徒が根拠を示して擁護できる比較を求め、大学院の課題はどの主張が本人のものなのかを明示することを求める（[[academic-integrity|学術的誠実性]]）。一方の端で十分であるツールは、もう一方の端では証拠にならない。
 
@@ -77,7 +77,7 @@ connected_articles: [adaptive-intelligent-tutoring-primary-mathematics-2026, dai
 
 **密である。** 高等教育は最も多くカバーされている段階であり、ここで参照したページには、工学系学生60名を対象とした8週間のプラットフォーム試行([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]])、教育管理者395名を対象とした調査([[ai-adoption-readiness-ukraine-education-managers-2026|Kremen et al., 2026]])、アフリカの高等教育研究18件のメタ統合([[data-privacy-ai-african-higher-education-2026|Duncan, 2026]])、博士課程の訓練に関する研究者420名の研究([[ai-mediated-research-agency-formation-2026|Han et al., 2026]])が含まれる。初等教育および中等教育にも成果のエビデンスがある。
 
-**薄く、一部では欠落している。** ここで参照したページには、就学前教育段階における子どもの成果の研究はまったく報告されていない。最も近いエビデンスは、子ども向けツールを除外した教員の意図に関する調査である([[preschool-teachers-ai-behavioral-intention-2026|Duan et al., 2026]])。中学校は、報告された成果というよりも、主として*提案された*設計と縦断研究として現れる([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]])。職業教育段階の最も強いエビデンスは、1つのコースから得られた63件の[[self-report-measures|自己報告]]回答であり、その著者らは再現が必要であると述べている([[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2027]])。大学院段階のエビデンスは横断的であり、逆向きのパスモデルが発達的モデルよりもわずかに良く適合するため、依存から自律性の低下へという方向性は確認されたものではなく推論にとどまる([[ai-mediated-research-agency-formation-2026|Han et al., 2026]])。ここで参照したもののいずれも、**成人学習**や**特別支援教育**を段階として扱ったAIの成果エビデンスを報告していない。これらは[[adult-learning|成人学習]]と[[special-education|特別支援教育]]でそれぞれ別に扱われており、学齢期の知見を一般化してその空白を埋めることはしない。
+**薄く、一部では欠落している。** ここで参照したページには、就学前教育段階における子どもの成果の研究はまったく報告されていない。最も近いエビデンスは、子ども向けツールを除外した教員の意図に関する調査である([[preschool-teachers-ai-behavioral-intention-2026|Duan et al., 2026]])。中学校は、報告された成果というよりも、主として*提案された*設計と[[longitudinal-research|縦断研究]]として現れる([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]])。職業教育段階の最も強いエビデンスは、1つのコースから得られた63件の[[self-report-measures|自己報告]]回答であり、その著者らは再現が必要であると述べている([[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2027]])。大学院段階のエビデンスは横断的であり、逆向きのパスモデルが発達的モデルよりもわずかに良く適合するため、依存から自律性の低下へという方向性は確認されたものではなく推論にとどまる([[ai-mediated-research-agency-formation-2026|Han et al., 2026]])。ここで参照したもののいずれも、**成人学習**や**特別支援教育**を段階として扱ったAIの成果エビデンスを報告していない。これらは[[adult-learning|成人学習]]と[[special-education|特別支援教育]]でそれぞれ別に扱われており、学齢期の知見を一般化してその空白を埋めることはしない。
 
 中学校段階の成果は現在存在する。インドネシアの中学生178名において、文化に埋め込まれた診断課題は記号的な遂行(β = 0.42)とエンゲージメント(β = 0.37)を予測し、AIの診断プロファイルは専門家の判断と一致した(ICC = 0.81)([[culturally-embedded-ai-diagnostic-assessment-2026|Anggara et al. (2026)]])。
 

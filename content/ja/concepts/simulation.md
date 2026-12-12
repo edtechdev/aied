@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: シミュレーション
 created: "2026-10-10T22:53:47-04:00"
-updated: "2026-12-10T20:13:40-05:00"
+updated: "2026-12-12T14:23:20-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 この枠組みは、カタログではなくテストとして伝わります。3 つの問いが任意の機能を決めます。何がエージェントに渡るのか、教師が失敗を訂正できるのか、そして誰がエージェントの言葉を背負うよう求められうるのか。3 番目に答えのない機能は候補ではありません。準備に適用すると、このテストは 6 つの判定を生みます——診断とロジスティクスは委譲可能、明示された目標は部分的に委譲可能、そしてフィクションの契約、[[pedagogical-safety|心理的安全性]]、評価の条件は拒否されます。デブリーフィングでは、論文はエージェントが取りうる 3 つの立場——専門家、登場人物、産婆術的——を提示し、産婆術的立場の失敗モードを報告します。決して答えないことで教えるよう構築されたエージェントは、学生を苛立たせたままにしました。これは設計の枠組みであり、成果研究ではありません。著者らは研究のためにデータを収集しなかったと述べ、報告された展開は教師自身の観察を通して読まれたパイロットです。
 
 シミュレートされた患者が、そのために作られた情意的な成果に到達しているかどうかは、別の問いです。[[ismail-affective-domain-ai-healthcare-review-2026|AI が支援する医療教育における情意的領域のレビュー]]は、文献が少なく、成果が主に[[self-report-measures|自己報告]]された自信であり、観察されたコミュニケーションを測定した研究はほとんどないことを見出しています。
+
+シミュレーションベースの薬学教育に関するナラティブレビューは、生成AIを新しい様態としてではなく、既存のシミュレーションの上に重なる増幅の層として位置づけています（[[john-currie-pharmacy-simulation-ai-2027|John and Currie]]）。その層の内部では、予測的な、生成的な、そしてエージェント的なツールがそれぞれ異なるリスクを運びます。このレビューの証拠が最も薄いのは、そのアーキテクチャが最も精巧なところです。シミュレーションから職場での遂行への転移は、実証された成果ではなく、設計の前提なのです。
 
 ## よくある誤解
 

@@ -1,7 +1,7 @@
 ---
 title: 認知的降伏
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-12-10T20:51:44-05:00"
+updated: "2026-12-12T14:23:45-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -53,10 +53,12 @@ connected_podcasts: [cognitive-offloading-and-surrender]
 | 構成概念 | 中心的な問い | 典型的な害のメカニズム | 測られる場所 |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|認知的オフローディング]] | どれほどの心的作業が委任され、それは較正されているか？ | 置き換えられた練習：学習者が技能を築く[[desirable-difficulties|有益な摩擦]]を飛ばす | 道具あり条件と道具なし条件の下での反応時間と正確さ、反応時間のパネル |
-| [[ai-misuse-learning-harm|過度の依存]] | 委任は戦略的というより慢性的で較正されていないか？ | 技能の侵食、動機づけと自己効力感の喪失、リテラシーの負債 | 自己申告尺度、ログデータ、補助なしの転移課題での成績 |
+| [[cognitive-offloading|過度の依存]] | 委任は戦略的というより慢性的で較正されていないか？ | 技能の侵食、動機づけと自己効力感の喪失、リテラシーの負債 | 自己申告尺度、ログデータ、補助なしの転移課題での成績 |
 | 認知的降伏 | 答えが受け入れられる前に、学習者自身の[[evaluative-judgment|評価的判断]]が働いているか？ | 誤った出力の点検されない受容、膨らんだ確信、作者性の喪失 | AIの助言が正しい場合と誤った場合の試行、覆しと検証の行動 |
 
-三つは互いを置き換えるのではなく、一つの梯子の上に並んでいます。オフローディングはしばしば生産的です。戦略的でなくなったとき、過度の依存に変わります。降伏は、評価的な段階が欠けてしまう形です。区別は理論と同じく実践においても引かれています。PreK-12における[[generative-ai|生成的AI]]に関する271報の実証的な論文の[[young-people-learning-generative-ai-rapid-review-2026|シドニー迅速レビュー]]は、生徒の行動をまさにこの三つの範疇 — 降伏、オフローディング、そして[[agency|エージェンシー]] — に整理し、認知的、[[metacognition|メタ認知的]]、感情的な次元にわたって配置しています。[[du-yuan-epistemic-dependence-2026|DuとYuan（2026年）]]は反対側から同じ境界を引いています。手段的な支援は出力を生み出し、判断を伴う支援は*出力が判断される基準*を供給し、後者の種類だけが専門性を発達させる仕事を確実に置き換えるのです。彼らの六つの基準 — 論争可能性、回復可能性、転移、追跡可能性、分散した責任、認識論的な多元性 — は、利用の測度ではなく降伏の診断法です。
+梯子自体は[[cognitive-offloading|認知的オフローディング]]の上で定義されています。オフローディングはしばしば生産的であり、戦略的でなくなったときに過度の依存となり、降伏は評価的な段階が欠けてしまう形です。上の行は、各段階で何が変わるかを記録しています。
+
+区別は理論と同じく実践においても引かれています。PreK-12における[[generative-ai|生成的AI]]に関する271報の実証的な論文の[[young-people-learning-generative-ai-rapid-review-2026|シドニー迅速レビュー]]は、生徒の行動をまさにこの三つの範疇 — 降伏、オフローディング、そして[[agency|エージェンシー]] — に整理し、認知的、[[metacognition|メタ認知的]]、感情的な次元にわたって配置しています。[[du-yuan-epistemic-dependence-2026|DuとYuan（2026年）]]は反対側から同じ境界を引いています。手段的な支援は出力を生み出し、判断を伴う支援は*出力が判断される基準*を供給し、後者の種類だけが専門性を発達させる仕事を確実に置き換えるのです。彼らの六つの基準 — 論争可能性、回復可能性、転移、追跡可能性、分散した責任、認識論的な多元性 — は、利用の測度ではなく降伏の診断法です。
 
 ## 三システムの説明
 

@@ -1,7 +1,7 @@
 ---
 title: 教育におけるAI
 created: "2026-09-22T14:35:13-04:00"
-updated: "2026-12-10T20:17:32-05:00"
+updated: "2026-12-12T14:28:58-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ connected_notebooks:
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
 
-> **教育におけるAI(AIED)**とは、人工知能を教育と学習に応用し、その設計・利用・評価・帰結を研究する、広範で学際的な分野です。ナレッジベースの最上位概念として、教育におけるAIは、**教育のためのAI**(AIを使って指導と評価を改善すること)と**AIについての教育**(AIリテラシーと批判的理解を育むこと)の両方を包含します。この分野は、教育技術、[[learning-sciences|学習科学]](学習者が変化したかどうかを、ツールが機能したかどうかだけでなく問う実証研究分野)、コンピュータサイエンス、[[educational-policy-ai|教育政策]]、[[ethics|倫理]]、[[equity-in-ai-education|公平性]]の交差点に位置します。このページはこの分野への導入であり、ナレッジベースが扱うすべての概念への地図です。
+> **教育におけるAI(AIED)**とは、人工知能を教育と学習に応用し、その設計・利用・評価・帰結を研究する、広範で学際的な分野です。ナレッジベースの最上位概念として、教育におけるAIは、**教育のためのAI**(AIを使って指導と評価を改善すること)と**AIについての教育**([[ai-literacy-development|AIリテラシーを育むこと]]と批判的理解)の両方を包含します。この分野は、教育技術、[[learning-sciences|学習科学]](学習者が変化したかどうかを、ツールが機能したかどうかだけでなく問う実証研究分野)、コンピュータサイエンス、[[educational-policy-ai|教育政策]]、[[ethics|倫理]]、[[equity-in-ai-education|公平性]]の交差点に位置します。このページはこの分野への導入であり、ナレッジベースが扱うすべての概念への地図です。
 
 ## 考えるための問い
 
@@ -74,7 +74,7 @@ connected_notebooks:
 - **[[pedagogy|教授法と教育戦略]]** — 教えることがどのように行われるかの最上位概念です。AIがその中で働く教育方法と戦略([[active-learning|アクティブラーニング]]、[[collaborative-learning|協調学習]]、[[project-based-learning|プロジェクトベース学習]]、[[problem-based-learning|問題基盤型学習]]、[[experiential-learning|経験学習]]、[[game-based-learning|ゲームベース学習]]、[[socratic-method|ソクラテス式問答法]]、[[scaffolding|足場かけ]]など)を扱い、[[online-teaching-and-learning|オンライン教育と学習]]という独特な文脈も含みます。
 - **[[learning-theories|学習理論]]** — 学習がどのように起こるかの最上位概念です。AIの設計と評価を形づくる理論的枠組み([[behaviorism|行動主義]]、[[cognitive-psychology|認知主義]]、[[constructivist|構成主義]]、[[sociocultural-learning|社会文化的学習]]、認知的、[[motivation|動機づけ]])を扱います。
 - **[[ai-technologies|技術]]** — 技術的な層の最上位概念です。AIEDを支えるAIシステム([[llm|LLM]]、[[generative-ai|生成AI]]、[[multimodal|マルチモーダル]]、[[educational-robotics|ロボティクス]])と手法([[rag|RAG]]、[[prompt-engineering|プロンプトエンジニアリング]]、[[reinforcement-learning|強化学習]]、[[llm-training-and-fine-tuning|モデル訓練]]、[[agentic-ai|エージェント型オーケストレーション]])を扱います。学習者モデリングの系列、すなわち[[knowledge-tracing|知識トレーシング]]、[[cognitive-diagnosis|認知診断]]、[[simulating-students|学生のシミュレーション]]と、これらを利用するシステム([[intelligent-tutoring|知的個別指導]]、[[adaptive-learning|適応学習]]、[[personalized-learning|個別最適化学習]])は、この技術系統の中で[[student-modeling|学習者モデリングと適応的な指導]]という最上位概念のもとにまとめられています。
-- **[[discipline-specific-aied|専門分野におけるAI]]** — AIが教科領域をまたいでどのように応用されるかについての最上位概念で、4つのクラスターに分かれます。[[humanities-education|人文・芸術]]は歴史、哲学、文学、言語を扱い、その傍らに[[arts-and-media-education|芸術・メディア]]と[[music-education|音楽]]があります。[[social-sciences-education|社会科学]]は市民性、経営・経済、環境研究を扱います。[[stem-education|STEM]]は数学、物理、化学、生物、情報科学、工学を扱います。[[professions-education|専門職]]は認定されたプログラム——[[medical-education|医療・保健専門職]]、[[nursing-education|看護]]、[[legal-education|法学教育]]、[[teacher-education|教員養成]]、[[design-education|デザイン教育]]、[[libraries|図書館学]]——を扱い、そこでは評価が、認定された判断が受験者自身のものであったことを示さなければなりません。クラスターは教科だけでなく学校教育の段階にも及びます。
+- **[[discipline-specific-aied|専門分野におけるAI]]** — AIが教科領域をまたいでどのように応用されるかについての最上位概念で、4つのクラスターに分かれます。[[humanities-education|人文・芸術]]は歴史、哲学、文学、言語を扱い、その傍らに[[arts-and-media-education|芸術・メディア]]と[[music-education|音楽]]があります。[[social-sciences-education|社会科学]]は市民性、経営・経済、環境研究を扱います。[[stem-education|STEM]]は数学、物理、化学、生物、情報科学、工学を扱います。[[professions-education|専門職]]は認定されたプログラム——[[medical-education|医療・保健専門職]]、[[nursing-education|看護]]、[[legal-education|法学教育]]、[[teacher-education|教員養成]]、[[design-education|デザイン教育]]、[[libraries|図書館学]]——を扱い、そこでは評価が、認定された判断が受験者自身のものであったことを示さなければなりません。クラスターは教科だけでなく学校教育の段階にも及びます。その傍らには[[writing-education|作文とコミュニケーション]]のまとまりがあります——[[composition|作文]]、[[creative-writing|創作]]、[[technical-and-professional-writing|テクニカル・プロフェッショナル・ライティング]]、[[speaking-and-presentation|スピーキングとプレゼンテーション]]です——なぜなら、それらのジャンルは一つのクラスターの内側ではなく、あらゆるプログラムで評価されるからです。
 - **[[assessment|評価]]**([[formative-assessment|形成的]]、[[summative-assessment|総括的]]、[[authentic-assessment|真正の]]、[[oral-assessment|口頭]]、[[automated-assessment|自動]]の各系統を含む) — AIが学習者を評価すると同時に、評価の妥当性と誠実性を作り変える様子を扱う最上位概念です。
 - **[[feedback|フィードバック]]** — フィードバックがどのように生成され、届けられ、使われるかの最上位概念です。フィードバックループ、[[ai-feedback-quality|フィードバックの品質]]、[[feedback-literacy|フィードバックリテラシー]]、そしてその評価の文脈([[formative-assessment|形成的]]、[[peer-assessment|相互]]、[[automated-assessment|自動]])を扱います。
 - **[[stakeholders|AI教育のステークホルダー]]** — 行為者が誰であるかの最上位概念です。学習者、[[teacher-role|教員]]、[[learning-design|学習デザイナー]]、[[administrator|管理者]]、[[educational-policy-ai|政策立案者]]です。

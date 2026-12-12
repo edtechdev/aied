@@ -1,7 +1,7 @@
 ---
 title: ラーニングアナリティクス
 created: "2026-10-10T22:38:09-04:00"
-updated: "2026-12-10T20:21:23-05:00"
+updated: "2026-12-12T14:27:24-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 - **機関を横断する連合的で解釈可能なリスクモデリング（2026）。** [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]]は、連合学習を通じて複数の（シミュレートされた）機関にわたりマルチタスク（成績＋ドロップアウト）モデルを訓練することで、リスクモデリングを単一機関の予測を超えて拡張します。これにより生の学生データは各機関から出ることはありません。統制された異質性（ラベルの偏り、クラスの不均衡、時間的ドリフト、構造的な欠測）のもとで、モデルは順位付けの精度（OULAD AUC 0.918）と構造的に安定した特徴量重要度の順位を保ちますが、確率的な較正はドリフトします——順位付けのパフォーマンスと確率の信頼性が乖離します。早期警戒システムにとってこれは、敷居に基づく介入には機関ごとの較正が必要かもしれないという注意であり、アナリティクスを識別力、較正、頑健性、解釈可能性を同時に評価せよという論拠です。
 - **合成データの検証は、プライバシーを保つアナリティクスの前提です。** 4 つの年次学習習慣コホート（18 週間にわたり 117〜120 人の学習者）の合成版に対する構造的確認は、4 コホートのうち 2 つで分割記述子が密接に一致した一方、週ごとの変動は例外なく 2.6 倍から 4.9 倍低く（実コホートの 0.399〜0.539 に対し変動係数 0.086〜0.152）、25 件の検証依頼にわたり合成の予備データで得られた発見のうち実データで確認されたのは 36% のみでした（[[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]）。
+- **信号はカタログの小さな一片にあり、どの一片かを選ぶのは選択器である。** コースの最終段階で 286.91 の平均リソースのうち 20 を保持すると、四方向の成果の正確さが初期の約 50% から後期の約 70% へ上がりました——ただし遺伝的探索がそれを選んだ場合に限ります。5 つの選択器による投票のアンサンブルは、初期と最終段階で全リソースのベースラインを少なくとも 2% 下回りました。遺伝的選択器はそのベースラインを 5% から 10% 上回り、投票の選択器を最大 8% 上回りました（[[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez、Montoliu、Remolar（2026）]]）。中核の `oucontent` 教材がどちらの選択でも支配的でしたが、投票の選択器はその約半分をそこから引き、20 種類のリソースのうち 10 種類しか使っていません——したがって、どのリソースが「重要」かは選択手法の出力であり、コースの性質ではありません。
 - **関与のアナリティクス:** [[student-engagement|関与の測定]]と[[engagement-intensity-learner-modeling|強度のモデル化]]が、学生が AI システムとどう相互作用するかを定量化します。
 - **完了率は関与の崩壊を隠しうる。** グループ単位で無作為化された[[higher-ed|大学]]の試験では、コース統合型の[[intelligent-tutoring|AI 家庭教師]]が宿題の提出を変えなかった一方で、プラットフォームへの参加は急落しました。ページ閲覧は 0.37 標準偏差、活動日は 0.51 の低下です。したがって重要だったアナリティクスのシグナルは、平坦なままの完了率ではなく、ツールが置き換えた活動でした（[[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]）。
 - **フィードバックのアナリティクス:** [[teaching-feedback-classification-benchmark|フィードバックの分類]]と[[ai-feedback-quality|質の評価]]が、学生が受け取るフィードバックを分析します。

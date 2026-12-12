@@ -1,7 +1,7 @@
 ---
 title: 批判的教育学
 created: "2026-10-10T22:31:16-04:00"
-updated: "2026-12-10T20:51:44-05:00"
+updated: "2026-12-12T14:26:17-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -54,7 +54,7 @@ connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multim
 
 - **批判的なリテラシーの実践としてのAIへの抵抗。** 批判的AIリテラシー（CAIL）は「AIに抵抗すること」を含みうます。支配的な言説の不可避性と技術解決主義を拒み、代替的な未来を想像する対話的で[[collaborative-learning|協働的]]な教授学を通じて集合的な[[agency|エージェンシー]]を涵養する立場です。（[[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak (2026)]]）
 
-- **批判的なAIリテラシー教授学としての[[multimodal|マルチモーダル]]な[[writing-education|作文]]。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.（2026年）]]は、22名の11年生が自ら選んだAIの[[ethics|倫理]]の問題についてビデオの公共サービス告知を作成した教室の単元を記録しています。監視、[[privacy|データの同意]]、そしてアルゴリズムによる告発を、音、映像、テキスト、そして自分たち自身の身体から作られた90秒から3分の映像に翻訳したのです。批判的ポストヒューマニズム・リテラシーによって枠づけられたこの仕事は、実践における政治的な立場を示しています。七つの映像すべてにおいて、害は悪漢的な道具ではなくもつれた人間–機械の責任から生じ、生徒はそれでも[[agency|エージェンシー]]で締めくくりました — 「解決策は私たちの手の届くところにある」 — 一人の参加者が若者は「あらゆる種類の信用を完全に欠いている」と異を唱えたとしても。著者らは、創造的で[[collaborative-learning|協働的]]な作文はそれ自体が批判的なAIリテラシーの一形態であり、個別に測定可能な成績を想定する既存のAIリテラシー尺度と能力枠組みは、それを組織的に排除していると論じています。
+- **批判的なAIリテラシー教授学としての[[multimodal|マルチモーダル]]な[[composition|作文]]。** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al.（2026年）]]は、22名の11年生が自ら選んだAIの[[ethics|倫理]]の問題についてビデオの公共サービス告知を作成した教室の単元を記録しています。監視、[[privacy|データの同意]]、そしてアルゴリズムによる告発を、音、映像、テキスト、そして自分たち自身の身体から作られた90秒から3分の映像に翻訳したのです。批判的ポストヒューマニズム・リテラシーによって枠づけられたこの仕事は、実践における政治的な立場を示しています。七つの映像すべてにおいて、害は悪漢的な道具ではなくもつれた人間–機械の責任から生じました。生徒はそれでも[[agency|エージェンシー]]で締めくくり、一人は解決策は手の届くところにあると述べました。一人の参加者は、若者は「あらゆる種類の信用を完全に欠いている」と論じて異を唱えました。著者らは、創造的で[[collaborative-learning|協働的]]な作文はそれ自体が批判的なAIリテラシーの一形態であり、個別に測定可能な成績を想定する既存のAIリテラシー尺度と能力枠組みは、それを組織的に排除していると論じています。
 
 - **認識論的な権威の再分配。** 共同体に基づくAI学習は、AIの[[student-engagement|関与]]を学習者の生きられた共同体の認識論に根ざづけ、AIシステムを権威ある知識源として位置づけることに挑戦します。（[[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez (2026)]]）これには、認識論的な[[llm-training-and-fine-tuning|微調整]]、権威の再分配、そして[[situated-learning|状況づけられた]]見極めが含まれます。
 

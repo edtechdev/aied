@@ -1,7 +1,7 @@
 ---
 title: カリキュラムデザイン
 created: "2026-10-10T22:12:24-04:00"
-updated: "2026-12-10T20:37:35-05:00"
+updated: "2026-12-12T14:26:29-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## 導入
 
 カリキュラムデザインは、プログラム水準における教育の*何*に対応し、コース水準における*どう*に対応する[[learning-design|学習デザイン]]を補完します。このナレッジベースの記事は、AIがソフトウェア工学から建築、グリーン教育まで各分野のカリキュラムをどう変えているか、そして教育者たちが学問の基礎を犠牲にせずAIリテラシーを埋め込むカリキュラムをどう設計しているかを探求します。
+
+AI が支援するコース開発のためのアーキテクチャは、どの決定が教官から来て、どれがモデルから来て、それぞれがどの証拠に基づいていたかを記録します（[[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]）。その前提は、モデルが成果、教材、評価に順に触れるとき侵食されるのは出力の質ではなく来歴だ、というものです。論文は設計を報告しており、それがコースを改善するかどうかは明示的に検証していません。
 
 ## 主要な研究テーマ
 
