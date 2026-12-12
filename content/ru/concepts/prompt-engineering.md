@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding, ai-literacy, agentic-ai, metacognition, curriculum-design, cognitive-offloading, writing-education, k-12, generative-ai, learning-design, cs-education, higher-ed, ai-technologies]
 connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026, aribe-vibe-coding-computing-education-2026]
-updated: "2026-12-10T22:17:53-05:00"
+updated: "2026-12-12T18:33:43-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -92,6 +92,8 @@ updated: "2026-12-10T22:17:53-05:00"
 - Четыре валидированных образца подняли компилируемость сгенерированных дистракторов для задач Parsons с 0,5787 до 0,6417 — относительный прирост 10,91%, — тогда как расхождение выросло для дистракторов на основе логики (с 30,4% до 34,2%), но не для дистракторов на основе методов (с 22,1% до 21,3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 Промптинг выглядит иначе, когда задача — отладка. Среди будущих преподавателей информатики, работавших над задачами по программированию с ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov и коллеги]] обнаружили практики промптинга от вставки текста ошибки до указания сбойного случая, ожидаемого поведения и того, что уже было испробовано, причём студенты, описывавшие стратегию отладки, также сообщали о более сильных паттернах результата. Их представления о том, что значит хороший промпт, были развитее их практики, — это тот разрыв, на который должен нацеливаться методический курс: полезный промпт — это гипотеза об ошибке, а не просьба дать ответ.
+
+Вайб-кодинг — описание программного обеспечения на естественном языке с принятием сгенерированного кода при ограниченной проверке — переносит работу разработчика с написания кода на формулирование замысла и оценку результата ([[aribe-vibe-coding-computing-education-2026|Aribe]]). Нарративный обзор этой практики утверждает, что навык, на котором она экономит, — тот, которого новичкам больше всего не хватает: знание, что именно специфицировать и как это проверить. Его предложения по оцениванию — наименее подкреплённая доказательствами часть аргумента.
 
 ## Связи с более широкими концепциями
 

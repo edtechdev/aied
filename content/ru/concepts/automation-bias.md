@@ -1,7 +1,7 @@
 ---
 title: Перекос автоматизации
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-12T18:36:50-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
@@ -109,6 +109,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 Другой перекос сидит в результате, а не в пользователе. В Эсмеральдасе, Эквадор, 90 образовательных и общественных деятелей описали, как инструменты обработки изображений изменяют тон кожи, текстуру волос и черты лица афроэквадорских участников, причём один из них назвал это «формой расизма, пусть даже цифровой» — репрезентационный вред, который не регистрирует ни одна метрика точности ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Эксперимент в стоматологическом образовании манипулировал только меткой источника при идентичных рекомендациях и обнаружил близкие показатели уступчивости и исправления при атрибуции ИИ и преподавателю, причём оценки слишком неточны, чтобы установить эквивалентность ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo и Conti (2025)]] утверждают, что конструкт трактовали как одну ошибку, тогда как их две. Ошибки комиссии принимают неверный совет; ошибки упущения не действуют, когда система молчит. По 35 исследованиям экспертиза сокращала ошибки комиссии, оставляя ошибки упущения на прежнем уровне, — в одном исследовании с 27 рентгенологами принятие ложных тревог упало с 79,7% до 19,8%, — а пропуски ИИ пользователи обнаруживали хуже, чем ложные тревоги, поэтому объяснение может исправить первое и не дотягивается до второго.
 
 ## Где доказательства тонки, смешаны или обращены
 

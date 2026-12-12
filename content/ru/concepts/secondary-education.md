@@ -8,9 +8,9 @@ confidence: medium
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-12-10T21:16:03-05:00"
+updated: "2026-12-12T18:33:43-05:00"
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,7 @@ ai_assist:
 
 Внедрение следует за намерением; тревога действует после. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] обнаружили, что [[anxiety-and-stress|тревога об ИИ]] не связана с намерением (β = 0,056, p = 0,123), но негативна для всех трёх поведений, сильнее всего для применения результата (β = −0,247), в модели, где полезность вела, а ожидания взрослых превосходили способность. Измерение тоже пилотного уровня: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] сохранили три фактора из шкалы установок на 19 пунктов на 93 учащихся, без конфирматорной модели.
 
-Поэтому вопрос оценивания становится вопросом о том, что завершённый продукт всё ещё удостоверяет. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] обнаружили, что воспринимаемое обучение почти не связано с индексом вовлечённости — чтением, изменением и добавлением к результату (совокупная корреляция 0,052), а [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] рассмотрел связи с GPA 0,31 по письму и 0,18 по математике, которые в основном представляют сравнения пользователей с непользователями. Собирайте промпт, черновик ответа и правки — и оценивайте процесс, а не страницу.
+Поэтому вопрос оценивания становится вопросом о том, что завершённый продукт всё ещё удостоверяет. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] обнаружили, что воспринимаемое обучение почти не связано с индексом вовлечённости — чтением, изменением и добавлением к результату (совокупная корреляция 0,052), а [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] рассмотрел связи с GPA 0,31 по письму и 0,18 по математике, которые в основном представляют сравнения пользователей с непользователями. Собирайте промпт, черновик ответа и правки — и оценивайте процесс, а не готовый продукт.
 
 ## Средняя школа и ранний подростковый возраст
 
@@ -93,6 +93,8 @@ ai_assist:
 - **Двухчасовой семинар меняет поведение, которое упускают самоотчёты.** Среди 116 французских учащихся 8–9 классов те, кто прошёл семинар, реже принимали недоспецифицированные промпты (51,5% против 66,7%) и задавали уточняющий вопрос после слабого ответа в 59,2% случаев против 27,9%; их самоотчёты об ИИ-грамотности не предсказывали ни того, ни другого ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **Цель использования значит больше частоты.** Среди 12 191 15-летнего в четырёх регионах Китая сдвиг к учебно-ориентированному использованию давал 5,8 балла PISA при фиксированной частоте, тогда как сдвиг к суммированию и составлению черновиков стоил 6,6 балла ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **Инструкция, адресованная подростку, меняет результат сильнее, чем показывает один тест.** Девять API моделей в 648 симулированных разговорах с вымышленными подростками 13–17 лет дали 27,5% критических отказов. Инструкция, определяющая пользователя как 13–17-летнего и ставящая реальную поддержку выше прочего, сократила их более чем вдвое — с 31,1% до 11,5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Приросты мотивации в раннем подростковом возрасте несут реляционную цену.** У 2 464 немецких учащихся 7–8 классов ChatGPT в обучении на основе компетенций был связан с большей удовлетворённостью автономией и компетентностью, но более слабой связанностью ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-12T18:38:08-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ ai_assist:
 ## Обучение, агентность и риск избыточной опоры
 
 Вайб-кодинг заново ставит основные вопросы о том, чему учится человек, когда ИИ автоматизирует реализацию. Поскольку пользователь не читает код, он вынужден доверять поведению модели, — что делает вайб-кодинг высокоставным случаем напряжения между [[agency|агентностью]] и [[cognitive-offloading|избыточной опорой]], проходящего через всё программирование с помощью ИИ. Учебные программы отвечают смещением от обучения реализации к обучению тому, как направлять, проверять и аудировать создаваемые ИИ артефакты (см. [[reshaping-cs-education-genai|переосмысление бакалаврского образования в CS]] и [[agentic-ai|агентную инженерию программного обеспечения]]). Вайб-кодинг также меняет эпистемическую позицию учащегося: успех зависит не столько от написания кода, сколько от точного выражения намерения и оценки поведения на соответствие целям — компетенций, более близких к [[computational-thinking|вычислительному мышлению]] и структурированному письму, чем к традиционному владению синтаксисом.
+
+Что следует считать работой студента, когда цель обучения — [[physics-education|физика]]? В концептуальном препринте [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] предлагает, чтобы учащиеся старшей школы задавали отношения в модели, делегировали генерацию кода и проверяли результат против предметного знания. Преподаватель мог бы оценивать предсказание, выбранный студентом тест и его объяснение расхождения. Развивает ли это переносимое понимание, остаётся непроверенным.
 
 Второй предел проявляется в самом процессе создания: устранение барьера кодирования может оставить нетронутым бремя диагностики. В двух инженерных кейсах преподаватель создал работающие веб-[[simulation|симуляции]] системы теплового менеджмента батареи и трёх протоколов ARQ, промптя Gemini на обыденном языке в течение нескольких часов ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Ошибка дублирования пакетов сохранялась после повторных промптов, включая тот, в котором было указано требуемое поведение. Она была устранена только тогда, когда преподаватель, рассуждая от поведения протокола, пришёл к недостаточному интервалу тайм-аута — параметру, который интерфейс никогда не выставлял. Эффект ни одной из симуляций на обучение не измерялся, поэтому описание устанавливает осуществимость, а не эффективность.
 

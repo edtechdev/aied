@@ -9,9 +9,9 @@ confidence: high
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
 created: "2026-11-28T19:35:00-05:00"
-updated: "2026-12-10T22:17:53-05:00"
+updated: "2026-12-12T18:43:54-05:00"
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,15 @@ discipline: [information technology]
 
 Заведующие кафедрами могут выстроить ту поддержку коллег, которая позволила одним учителям выработать границы и оставила без них других. Разрыв, начинающийся как штатный, становится различием в том, что ученикам предлагают делать.
 
+## Связанные ресурсы
+
+Три источника напрямую рассматривают теневой ИИ и не могут быть включены здесь: два исследования с закрытым доступом и одна отраслевая статья. Они связаны, а не включены, поэтому ни одно утверждение здесь не опирается на их выводы.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, статья 109243, ноябрь 2026. Данные опроса недавних пользователей ИИ на рабочих местах: привычка несёт наибольший вес относительной важности, а личная оплата инструментов связана с повышенным теневым ИИ.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, февраль 2026. Практический аргумент о том, что неодобренное использование сообщает о неудовлетворённой потребности: преподаватели составляют планы уроков, исследователи запускают облачные GPU на кафедральных картах, а сотрудники вставляют чувствительные данные в потребительские инструменты, потому что одобренный путь был медленнее.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM на 214 сотрудниках государственного сектора, где теневой ИИ рассматривается как механизм, связывающий условия управления с ответственным использованием.
+
 ## Распространённые заблуждения
 
 **«Теневой ИИ — это просто теневой ИТ под новым названием».** Немецкое исследование проводит различие: риски теневого ИТ связаны с инфраструктурой, а риски теневого ИИ — с контентом, суждением и записью о том, что было произведено.
@@ -107,12 +116,3 @@ discipline: [information technology]
 **Студенты приходят к этому иначе.** В ливерпульских интервью студенты называли Grammarly инструментом грамматики и шлифовки, а не [[generative-ai|ИИ-инструментом]], и отчёт отмечает, что многие студенты могут вообще не знать, что такое программное обеспечение включает ИИ, поэтому использование, запускающее [[ai-use-disclosure|обязательство раскрытия]], может происходить без того, чтобы кто-либо распознал его как использование ИИ. Семь интервью и 331 свободный комментарий не могут оценить масштаб проблемы; они локализуют механизм, который представляет собой понятийный пробел, а не сокрытие. Инструмент никогда не был санкционирован, и никто не решал его скрывать ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **«Обучение осведомлённости решает проблему».** 94% пользовались инструментами и 54% знали политику, и разрыв в 40 пунктов не закрылся, когда людям сказали. Закрывает его работающая альтернатива с коротким путём к одобрению.
-
-## Связанные ресурсы
-
-Три источника напрямую рассматривают теневой ИИ и не могут быть включены здесь: два исследования с закрытым доступом и одна отраслевая статья. Они связаны, а не включены, поэтому ни одно утверждение здесь не опирается на их выводы.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, статья 109243, ноябрь 2026. Данные опроса недавних пользователей ИИ на рабочих местах: привычка несёт наибольший вес относительной важности, а личная оплата инструментов связана с повышенным теневым ИИ.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, февраль 2026. Практический аргумент о том, что неодобренное использование сообщает о неудовлетворённой потребности: преподаватели составляют планы уроков, исследователи запускают облачные GPU на кафедральных картах, а сотрудники вставляют чувствительные данные в потребительские инструменты, потому что одобренный путь был медленнее.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM на 214 сотрудниках государственного сектора, где теневой ИИ рассматривается как механизм, связывающий условия управления с ответственным использованием.

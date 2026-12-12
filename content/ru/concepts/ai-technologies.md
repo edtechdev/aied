@@ -6,7 +6,7 @@ foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-12T18:36:33-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -51,9 +51,10 @@ updated: "2026-11-29T13:58:54-05:00"
 - **Большие языковые модели (LLM).** Вычислительный хребет большинства современных [[ai-education|ИИвО]] — [[llm|LLM]] генерируют человекоподобный текст для тьюторства, оценивания и генерации контента и являются самой упоминаемой технологией в этой области. [[llm-training-and-fine-tuning|Обучение и дообучение]] адаптирует общие LLM для образовательного использования.
 - **Генеративный ИИ.** Более широкая категория систем, которые производят текст, код, изображения и другой контент, — [[generative-ai|генеративный ИИ]] (движимый главным образом LLM) является технологией, стоящей за текущей волной исследований [[ai-education|ИИвО]]. См. также [[multimodal|мультимодальные модели]] (текст, изображение, аудио) и [[simulation|моделирование]].
 - **Роботы и [[embodied-learning|воплощённые]] системы.** [[educational-robotics|Роботы в образовании]] добавляют воплощённое и часто [[community-of-inquiry|социальное присутствие]] — программируемые наборы для [[computational-thinking|вычислительного мышления]] и гуманоидные/социальные роботы для тьюторства, [[storytelling-in-education|сторителлинга]] и ролевой игры. Робототехника — это отдельное техническое направление, которое перекрывает [[agentic-ai|агентный ИИ]] и [[human-in-the-loop-ai|человека в цикле]] дизайн.
+- **Моделируемые среды и удалённые лаборатории.** [[simulation|Моделирования]] и [[virtual-and-augmented-reality|иммерсивные среды]] дают практику, которая иначе была бы дорогой, небезопасной или недоступной; [[virtual-labs|виртуальные и удалённые лаборатории]] — это лабораторный случай, где программное обеспечение должно воспроизводить и сам аппарат, и рассуждение, которому этот аппарат должен учить.
 - **Основанные на знании системы.** [[knowledge-graph|Графы знаний]] и [[educational-nlp|образовательный NLP]] представляют и обрабатывают предметное знание, всё чаще объединяясь с LLM для обоснованного, объяснимого тьюторства.
 
-Таксономия по функциям доходит до повышения квалификации преподавателей дальше, чем перечень архитектур моделей. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf и Massey (2025)]] построили однодневный семинар для девяти школьных учителей вокруг шести семейств применений ИИ — классификация, распознавание, память, принятие решений, оптимизация и прогнозирование, — каждое из которых было связано с приложением, уже знакомым учителям, от фильтрации спама до кредитного скоринга. Учителя пришли с расколом в оценке: 40% считали ИИ угрозой, 40% не определились, и каждый участник сообщил, что узнал что-то новое. Единицей организации здесь выступает то, что система делает, и это учитель может распознать в классном инструменте, не зная, как модель обучали.
+Таксономия по функциям доходит до [[educational-development|повышения квалификации преподавателей]] дальше, чем перечень архитектур моделей. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf и Massey (2025)]] построили однодневный семинар для девяти школьных учителей вокруг шести семейств применений ИИ — классификация, распознавание, память, принятие решений, оптимизация и прогнозирование, — каждое из которых было связано с приложением, уже знакомым учителям, от фильтрации спама до кредитного скоринга. Учителя пришли с расколом в оценке: 40% считали ИИ угрозой, 40% не определились, и каждый участник сообщил, что узнал что-то новое. Единицей организации здесь выступает то, что система делает, и это учитель может распознать в классном инструменте, не зная, как модель обучали.
 
 ## Техники и методы
 
