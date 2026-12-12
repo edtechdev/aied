@@ -13,6 +13,7 @@ import { renderMarkdown, smartTitle } from '../../lib/markdown';
 import { FAQ_SEARCH_ALIASES } from '../../data/searchAliases';
 import ConnectedPodcasts from '../../components/ConnectedPodcasts.astro';
 import ConnectedNotebooks from '../../components/ConnectedNotebooks.astro';
+import TakeawayTools from '../../components/TakeawayTools.astro';
 
 export async function getStaticPaths() {
   const faqs = await getCollection('faqs');
@@ -127,7 +128,9 @@ const allTitles: Record<string, string> = {};
 [...allConcepts, ...allArticles, ...faqs].forEach(c => { allTitles[c.id.replace('.md', '')] = c.data.title; });
 
 const rendered = renderMarkdown(body, { pageTitle: title, articleSlugs, conceptSlugs, faqSlugs, resourceSlugs, titles: allTitles });
-const toc = rendered.headings.filter(h => h.depth <= 3);
+// The takeaways FAQ has eight long audience sections; its sidebar lists only the
+// top-level headings so the role chooser stays scannable. H3 ids remain in the body.
+const toc = rendered.headings.filter(h => h.depth <= (slug === 'takeaways' ? 2 : 3));
 if (connectedConcepts.length > 0) {
   toc.push({ text: 'Connected Concepts', slug: 'connected-concepts', depth: 2 });
 }
@@ -175,6 +178,7 @@ if (connectedNotebooks.length > 0) {
 
     <div style="line-height:1.8" data-pagefind-body data-pagefind-weight="2">
       <Fragment set:html={rendered.html} />
+      {slug === 'takeaways' && <TakeawayTools />}
     </div>
 
     <ConnectedList

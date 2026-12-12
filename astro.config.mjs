@@ -56,6 +56,8 @@ export default defineConfig({
   output: 'static',
   trailingSlash: 'ignore',
   redirects: {
+    // The takeaways FAQ was renamed to a shorter stub; keep the first URL resolving.
+    '/faqs/main-takeaways-ai-education': '/aied/faqs/takeaways',
     '/use-with-ai': '/aied/ai',
     // EduGems was renamed EduPrompts (new domain); keep the old resource URL resolving.
     '/resources/edugems': '/aied/resources/eduprompts',

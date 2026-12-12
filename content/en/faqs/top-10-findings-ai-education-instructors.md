@@ -3,7 +3,7 @@ title: "What Are the Top 10 Findings from AI in Education Research That Educator
 created: "2026-08-24T09:42:00-04:00"
 updated: "2026-12-11T20:45:19-05:00"
 type: faq
-connected_faqs: [main-takeaways-ai-education, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
 foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]
@@ -40,7 +40,7 @@ See related: [[training-ai-tutors-to-guide-rather-than-answer|Training a tutor t
 
 **2. A tutor built on the course's own pedagogy beat the active-learning class, in less time ([[kestin-ai-tutoring-outperforms-active-learning-rct-2025|Kestin et al., 2025]]).**
 
-Physical Sciences 2 is Harvard's introductory physics course for life-science majors. During fall 2023, 194 students in a crossover trial met two main-takeaways-ai-education twice, once in the course's [[active-learning|active learning]] class and once through a tutor built for the course, with pre- and post-tests around each version.
+Physical Sciences 2 is Harvard's introductory physics course for life-science majors. During fall 2023, 194 students in a crossover trial met two lessons twice, once in the course's [[active-learning|active learning]] class and once through a tutor built for the course, with pre- and post-tests around each version.
 
 Students learned more with the tutor. Median post-test was 4.5 against 3.5, median [[learning-gains|learning gains]] were more than double the class's, and quantile estimates of the effect ran from 0.73 to 1.3 standard deviations. They spent a median of 49 minutes with the tutor against roughly 60 minutes in class, and 83% rated its explanations as good as or better than their instructors'. Engagement and motivation ratings rose. Enjoyment and growth mindset did not differ.
 

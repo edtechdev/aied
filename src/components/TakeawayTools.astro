@@ -1,0 +1,123 @@
+---
+// Loads the takeaways enhancements on this page only. The script below is bundled
+// once by Astro and shipped on no other FAQ; the styles are scoped by class.
+---
+
+<script>
+  import '../lib/takeawayTools';
+</script>
+
+<style is:global>
+  .takeaway-section > h2,
+  .takeaway-section h3 {
+    scroll-margin-top: 6rem;
+  }
+  .takeaway-tools {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.75rem;
+    align-items: center;
+    margin: 0.5rem 0 1.1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 1px solid var(--muted-border-color, rgba(127, 127, 127, 0.4));
+  }
+  .takeaway-action {
+    font: inherit;
+    font-size: 0.82rem;
+    line-height: 1.2;
+    width: auto;
+    display: inline-block;
+    margin: 0;
+    padding: 0.32rem 0.6rem;
+    border: 1px solid var(--muted-border-color, rgba(127, 127, 127, 0.4));
+    border-radius: 4px;
+    background: var(--card-background-color, rgba(127, 127, 127, 0.1));
+    color: var(--color);
+    cursor: pointer;
+    text-decoration: none;
+  }
+  .takeaway-action:hover,
+  .takeaway-action:focus-visible {
+    border-color: var(--primary, #6b4fbb);
+    color: var(--primary);
+    text-decoration: none;
+  }
+  .takeaway-action:disabled {
+    opacity: 0.5;
+    cursor: default;
+  }
+  .prediction {
+    margin: 1rem 0 1.4rem;
+    padding: 0.9rem 1rem;
+    border: 1px solid var(--muted-border-color, rgba(127, 127, 127, 0.4));
+    border-radius: 6px;
+    background: var(--card-background-color, rgba(127, 127, 127, 0.06));
+  }
+  .prediction fieldset {
+    border: 0;
+    padding: 0;
+    margin: 0;
+  }
+  .prediction-option {
+    display: flex;
+    gap: 0.55rem;
+    align-items: flex-start;
+    padding: 0.35rem 0;
+    cursor: pointer;
+  }
+  .prediction-option input {
+    margin-top: 0.3rem;
+  }
+  .prediction-actions {
+    display: flex;
+    gap: 0.6rem;
+    margin-top: 0.7rem;
+  }
+  .prediction-feedback {
+    margin: 0.8rem 0 0;
+    font-weight: 500;
+  }
+  .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .takeaway-print-head {
+    display: none;
+  }
+
+  @media print {
+    html.printing-takeaway body * {
+      visibility: hidden !important;
+    }
+    html.printing-takeaway .takeaway-section.print-target,
+    html.printing-takeaway .takeaway-section.print-target * {
+      visibility: visible !important;
+    }
+    html.printing-takeaway .takeaway-section.print-target {
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 100%;
+      padding: 0;
+    }
+    html.printing-takeaway .takeaway-tools,
+    html.printing-takeaway .prediction {
+      display: none !important;
+    }
+    .takeaway-print-head {
+      display: block;
+      margin-bottom: 0.9rem;
+      font-size: 0.8rem;
+    }
+    .takeaway-print-head p {
+      margin: 0 0 0.15rem;
+    }
+  }
+</style>

@@ -34,7 +34,7 @@ export const faqIndex: FaqSection[] = [
   {
     heading: 'Start here',
     blurb: 'Start with the main takeaways for your role, then explore individual findings, misconceptions and practices to reconsider.',
-    items: ['main-takeaways-ai-education', 'top-10-findings-ai-education-instructors', 'addressing-common-misconceptions-ai-education', 'what-not-to-do-ai-education'],
+    items: ['takeaways', 'top-10-findings-ai-education-instructors', 'addressing-common-misconceptions-ai-education', 'what-not-to-do-ai-education'],
   },
   {
     heading: 'Course and institutional policy',

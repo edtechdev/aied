@@ -15,7 +15,7 @@ try {
   count = String(articles.length);
 }
 
-const faq = localizeHref('/aied/faqs/main-takeaways-ai-education/', locale as any);
+const faq = localizeHref('/aied/faqs/takeaways/', locale as any);
 const student = `${faq}#if-you-are-a-student`;
 const instructor = `${faq}#if-you-are-an-instructor-or-teacher`;
 const roles = `${faq}#who-are-you`;
@@ -46,8 +46,8 @@ const englishNote = locale === 'en' ? '' : ' (in English)';
   .start-here {
     margin: 1.5rem 0 2rem;
     padding: 1rem 1.25rem;
-    border-left: 4px solid var(--color-accent, #6b4fbb);
-    background: var(--color-surface, #f6f4fb);
+    border-left: 4px solid var(--primary, #6b4fbb);
+    background: var(--card-background-color, rgba(127, 127, 127, 0.08));
     border-radius: 6px;
   }
   .start-here h2 {
@@ -55,7 +55,7 @@ const englishNote = locale === 'en' ? '' : ' (in English)';
     font-size: 1rem;
     letter-spacing: 0.02em;
     text-transform: uppercase;
-    color: var(--color-muted, #555);
+    color: var(--muted-color, #555);
   }
   .start-here p {
     margin: 0 0 0.5rem;
@@ -70,6 +70,6 @@ const englishNote = locale === 'en' ? '' : ' (in English)';
   }
   .start-here-links span {
     margin: 0 0.4rem;
-    color: var(--color-muted, #777);
+    color: var(--muted-color, #777);
   }
 </style>
