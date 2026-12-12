@@ -1,6 +1,6 @@
 ---
 title: AI Inayoelezekana
-updated: "2026-12-11T00:01:34-05:00"
+updated: "2026-12-12T18:22:56-05:00"
 created: "2026-10-13T12:09:00-04:00"
 type: concept
 foundations: [ai-literacy]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -104,6 +104,9 @@ Kainth (2026) anadai kwamba iwapo uamuzi unaweza kupingwa huamuliwa kabla ya mae
 Vipimo vinavyotumika kuthibitisha ubora wa maelezo havipimi ufaafu. Katika utafiti uliosajiliwa awali wa washiriki 166 unaolinganisha mbinu tatu za umuhimu (LIME, Grad-CAM, Guided Backpropagation), kuridhika na alama za uaminifu zilikuwa sawa katika hali zote, kipimo cha kazi kilipendelea Grad-CAM, na vipimo vya kihesabu vya uaminifu vilipendelea Guided Backpropagation — familia tatu za ushahidi zikielekea mbinu tatu tofauti ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Baadhi ya uhusiano wa vigezo-utendaji ulikwenda kinyume na ile ambayo vigezo hivyo vimekusudiwa kuthibitisha. Alama ya uaminifu ni ushahidi kuhusu mfano, si kuhusu iwapo mtumiaji anaweza kutenda kwa kuzingatia maelezo.
 
 Kipendekezo kinaweza kuwa na maelezo na bado kishindwe dai ambalo maelezo hayo yalikusudiwa kuunga mkono: kwenye kumbukumbu za Moodle za kozi moja, maelezo yanayotegemea njia na yale ya counterfactual yalibakisha ubora wa upangaji juu wakati upendeleo wa umaarufu wa kiwango cha katalogi uliendelea baada ya mafunzo ya haki na upangaji upya wa utofauti, na uthabiti wa counterfactual ulishikilia kwa kiasi tu ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Kutaja vipengele vilivyo nyuma ya pendekezo hakuambii chochote kuhusu iwapo bwawa lililotoa pendekezo lilikuwa la haki.
+
+Kipimo si iwapo maelezo yanaaminika bali iwapo yanawezesha marekebisho. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] walilinganisha eneo lililoangaziwa dhidi ya mantiki iliyoandikwa na wakagundua kuwa uangaziaji ulipunguza kutegemea kupita kiasi kwa pointi 1.63 kwenye kazi ya wastani na 1.632 kwenye kazi ngumu, huku kosa lililo dhahiri likisukuma kutegemea kupita kiasi hadi wastani wa 0% katika hali ngumu; maelezo ya njia yaliyoandikwa, ambayo washiriki walipendelea, yalisogea kidogo. Ubora wa maelezo hapa ni uwezo wa kuukagua dhidi ya kesi, si ufasaha wa mantiki.
+
 ## Kufundisha kuelezekana kama mazoezi ya uwajibikisho
 
 Kama ubora wa maelezo unaamua kama XAI ni yenye ufanisi, basi kuzalisha maelezo inapaswa kufundishwa kama tabia ya kitaalamu badala ya kuonyeshwa kama uwezo. [[lund-socially-accountable-data-science-xai-2026|Lund na wenzake (2026)]] wanapendekeza kufanya hivi katika nguzo nne — **uwezekano wa kujibu** (wajibu wa kutoa sababu kwa walioathirika), **uwajibikisho** (madhara yanayotarajiwa katika mzunguko wote wa maisha, si kutetea baada ya tukio), **utekelezaji** (matokeo ndani ya kozi) na **kujifikiria** (uchunguzi uliorekodiwa wa dhana za mtu mwenyewe) — kila moja na kazi zake na gharama yake ya darasa.

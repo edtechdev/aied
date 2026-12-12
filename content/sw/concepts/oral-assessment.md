@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -35,7 +35,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
 connected_resources: [code-viva]
-updated: "2026-12-10T22:30:00-05:00"
+updated: "2026-12-12T18:30:07-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -54,6 +54,8 @@ updated: "2026-12-10T22:30:00-05:00"
 Tathmini ya mdomo ni moja ya umbile za zamani zaidi za tathmini na, kwa karibu karne yote iliyopita, moja ambayo hazikuwa na umaarufu: ngumu kupanda, ngumu kusanifisha, ngumu kutetea katika mchakato wa rufaa. [[generative-ai|AI ya kizalishaji]] imegeuza bahati zake. Wakati uwasilishaji wa maandishi unaweza kuzalishwa kwa ombi na mfano, thamani ya tathmini ya bidhaa inaanguka, na umakini husogeza kuelekea tathmini ya mtu. Mwanafunzi anayepaswa kujibu swali asilolijua kwa sauti, kwa wakati halisi, angalau yupo na anafikiri kwa njia inayoonekana.
 
 Mabadiliko hayo sasa yanaonekana katika mkusanyiko wa utafiti, lakini si kwa usawa. Kazi zingine huchukua mtihani wa mdomo kama jibu la sera ya [[academic-integrity|uadilifu wa kitaaluma]], zingine hubuni mfumo wa otomatiki wa kutoa au kupanga utendaji wa mdomo kwa wingi, na zingine huuliza hotuba yenyewe inaweza na haiwezi kuonyesha nini kuhusu ufahamu. Kurasa zilizounganishwa hapo chini hazikubaliani juu ya kiasi orals zinathibitisha. Zikisomwa pamoja, zinasaidia dai nyembamba na inayoweza kutetea zaidi kuliko ile inayofanywa kwa kawaida kwa ajili yao.
+
+Umbo la tathmini ndilo somo hapa. Kufundisha watu kuzungumza vizuri — mazoezi, ukufunzi, ubuni wa uwasilishaji, mjadala — ni swali tofauti lenye ushahidi wake, na liko kwenye [[speaking-and-presentation|kuzungumza na kuwasilisha]]. Pale mawili yanapokutana ni viva: tathmini ya mdomo pia ni utendaji, na wasiwasi ambao mwanafunzi anakuja nao ni wasiwasi ule ule ambao tafiti za mazoezi hupima.
 
 ## Kile utendaji wa moja kwa moja unaweza kuthibitisha
 
@@ -113,6 +115,18 @@ Sababu ya uadilifu ya mdomo pia ina kikomo cha muda: [[corbin-ai-glasses-wearabl
 
 - **Mazungumzo yanayopangwa na mashine huwa laini pale mhoji anapotoa ngazi za msaada.** [[challen-conversational-assessment-chat-exams-2026|Challen na Zilles (2026)]] walitenganisha mhoji asiyeona [[rubrics|rubriki]] na mthamini aliyefichwa; upangaji upya wa kipofu wa majaribio 40 ulikubaliana kwa asilimia 35 na ukatoa alama ya juu mara mbili pale mthamini aliyetumika alipoitoa mara 20.
 - Muda ni sehemu ya ubuni, si umbile pekee. Katika somo la kikundi kimoja cha wiki kumi na tano la Mwaka wa Msingi, wanafunzi 54 wa CEFR A2 hadi B1 walijadili kila wiki na wakapimwa kwa [[rubrics|rubriki]] ya hoja ya kusema ya pointi nne katika wiki 1, wiki 4 na mwisho. Wapimaji wawili kwa kappa ya Cohen 0.82 walipima nyanja nne kando, uchunguzi 162 kila mmoja, na nyanja zilitofautiana: uwazi wa dai ulipanda kutoka 2.10 hadi 2.78, matumizi ya ushahidi hayakutoka katika bendi ya 2.14 hadi 2.20, na mpangilio wa kimantiki ulishuka kutoka 2.32 hadi 2.05. Mdomo unaotolewa mara moja huchukua sampuli ya nyanja zipi zinazotembea wakati huo wa muhula ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+## Athari kwa Mazoezi
+
+- **Wakufunzi.** Amua tathmini ya mdomo inathibitisha nini kabla ya kuchagua umbo. Kazi inayowauliza wanafunzi kuchagua jibu hupima utambuzi, si mazungumzo tendaji, na umbo linapaswa kufuata dhana badala ya kinyume chake.
+- **Waratibu wa kozi.** Pima gharama ya wafanyakazi kabla ya kuahidi umbo. Saa 28 za mawasiliano kwa muhula kwa wanafunzi kumi na watano ni hesabu inayofanya viva kuwa nadra, na matumizi ya AI yanayosaidia ni yale yanayopunguza gharama hiyo — kuzalisha maswali kutoka kwa kazi ya kila mwanafunzi kwa mhadhiri kukagua — si yale yanayohukumu.
+- **Watahini.** Fuata masharti manne ya uaminifu wakati wa kuchunguza: mhoji zaidi ya mmoja, vipindi vilivyorekodiwa na vinavyoweza kukaguliwa, njia ya kukata rufaa, na mthibitishaji ambaye hakushauriana. Kuchunguza sampuli ya bahati nasibu kutoka kwa kazi ya mwanafunzi mwenyewe kunakubalika; kufunika kila kitu hakuwezi kumudu.
+- **Wakurugenzi wa programu.** Chukulia alama za mdomo kama tatizo la usawazishaji. Makubaliano ya mwalimu dhidi ya mfano ya ICC 0.73 katikati ya muhula na 0.60 mwishoni si kipimo unachoweza kulinganisha kati ya sehemu bila ukaguzi.
+- **Waendelezaji wa kitivo.** Fanyia mazoezi umbo badala ya kutoa uhakikisho kuhusu hilo. Wasiwasi ambao utetezi huzalisha ni wa kijamii na wa tathmini, hivyo hali zinazotabirika na majaribio ya mazoezi hufanya zaidi ya ukumbusho wa jumla kuwa mtihani hauna hatari kubwa.
+
+## Mahali ushahidi ni mwembamba
+
+Karibu kila ubuni hapa ni jaribio la kozi moja lenye sampuli iliyojichagua yenyewe, na umbo hutofautiana katika hatari pamoja na teknolojia, jambo linalochanganya umbo na matokeo. Hakuna somo linalofuatilia wanafunzi baada ya kozi kuona kama mdomo ulibadilisha kile wangeweza kufanya baadaye, na hakuna linalojaribu umbo mbili dhidi ya dhana moja kwa kundi moja. Upendeleo umeorodheshwa badala ya kupimwa: changamoto za jinsia, kabila, asili ya lugha na ulemavu zimetajwa kutokana na mazoezi, na hakuna somo katika mkusanyiko huu linaloripoti ukubwa wa athari kwa yoyote yao. Takwimu za uaminifu zilizopo zinatoka kwa jaribio moja lisilo la wakati mmoja na jaribio moja la ufundi, na hakuna linaloripoti somo la jumla katika kazi, wakadiriaji na matukio, ambayo ni ubuni ambao alama inayotumika kwa uthibitisho ingehitaji.
 
 ## Dhana Potofu za Kawaida
 

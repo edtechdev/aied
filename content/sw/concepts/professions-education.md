@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya Taaluma za Kitaalamu"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-12T18:21:24-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, simulation]
@@ -12,7 +12,7 @@ audience: [instructors, administrators, curriculum designers]
 connected_concepts: [discipline-specific-aied, medical-education, nursing-education, legal-education, teacher-education, design-education, libraries, stem-education, social-sciences-education, assessment-validity, authentic-assessment, professional-training]
 connected_articles: [llm-turing-test-italian-legal-exams-2026, gutowski-hurley-genai-policy-legal-education-2025, hardie-genai-nursing-scoping-review-2026, sun-llm-nursing-education-professional-identity-2026, dabkowski-nursing-academics-genai-2026, harerimana-remote-proctoring-nursing-scoping-2026, genai-medical-education-transformation-review-2026, virtual-standardized-patients-osce-evaluation-2026, giancotti-data-provenance-health-ai-curricula-2026, zou-is-this-a-trap-student-teachers-genai-2026, shukla-ai-teacher-education-frameworks-review-2026, critsly-design-education-ai-critique-2026, ayinde-ai-academic-libraries-systematic-review-2026]
 translation_of: concepts/professions-education
-source_updated: "2026-11-16T22:40:00-05:00"
+source_updated: "2026-12-03T06:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Muundo huo huamua jinsi AI ya kizalishaji inavyofika. Katika taaluma inayotathmi
 Kila taaluma hapa inathibitisha hukumu ambayo haiwezi kuhamishwa nje, na kila moja sasa inapaswa kuthibitisha kwamba hukumu ilitumika. Majibu matatu yanajirudia. La kwanza ni kuhamisha ushahidi karibu na mazoezi: vituo vya OSCE, uthibitisho wa kliniki, mapitio ya studio, duru za ufundishaji. La pili ni kumtazama mgombea badala ya kazi, ndipo usimamizi wa mbali na uangalizi vinapoingia, na ambapo fasihi ya uuguzi inaweka bei kwa ufuatiliaji na usawa. La tatu ni kubadilisha kile lango linalouliza, kwa kufuata hoja ya [[assessment-validity|uhalali]] kwamba jaribio la dhana isiyo sahihi ni mbaya zaidi kuliko jaribio gumu la ile sahihi.
 
 Taaluma zina faida ambayo nyanja hazina: chombo cha nje kinachoweza kuulizwa kufafanua upya lango. Pia zina hatari inayolingana, ambayo ni kwamba lango linasonga polepole kuliko zana. Utafiti wa mitihani ya sheria ya Italia ni kesi iliyo wazi zaidi ya taaluma inayopima lango lake dhidi ya modeli badala ya kubishana kuhusu hilo.
+
+**Katika taaluma zingine ripoti yenyewe ni kielelezo.** Elimu ya sayansi ya uchunguzi hubeba kikwazo cha ushahidi ambacho nyanja nyingi hazina: maelezo ya maandishi ya ujenzi upya ni zao la kazi lenyewe, hivyo hati iliyo fasaha ni dai kuhusu ushahidi badala ya rasimu ([[kelsall-preece-generative-ai-forensic-science-education-2026|Kelsall na Preece, 2026]]). Waandishi wanadai kuwa hii inafanya udhaifu wa AI ya kizalishaji uwe mkali zaidi na matumizi yake nyembamba zaidi katika programu za sayansi ya uchunguzi kuliko katika elimu ya juu kwa jumla, na kuwa uhalali wa mbinu na kugundua kasoro ni ujuzi unaosalia katika mfumo unaoweza kuzalisha maandishi yanayokubalika. Karatasi ni mapitio, si jaribio.
 
 ## Maana kwa programu za kitaalamu
 

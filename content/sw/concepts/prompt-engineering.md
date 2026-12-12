@@ -11,9 +11,9 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-updated: "2026-12-10T23:50:25-05:00"
+updated: "2026-12-12T18:24:24-05:00"
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
@@ -97,6 +97,8 @@ Uhandisi wa ilani ni kiini cha matumizi yenye ufanisi ya [[generative-ai|akili b
 - Vielelezo vinne vilivyothibitishwa vilipandisha uwezekano wa kukusanywa (compilability) wa vizuizi vya kupotosha (distractors) vya Parsons vilivyozalishwa kutoka 0.5787 hadi 0.6417, ongezeko la jamaa la 10.91%, huku utofauti (divergence) ukiongezeka kwa vizuizi vya msingi wa mantiki (30.4% hadi 34.2%) lakini si kwa vya msingi wa mbinu (22.1% hadi 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 Ilani huonekana tofauti pale kazi inapokuwa utatuzi wa hitilafu. Miongoni mwa walimu wa baadaye wa sayansi ya kompyuta wanaoshughulikia matatizo ya programu na ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov na wenzake]] waligundua mazoea ya ilani kuanzia kubandika ujumbe wa kosa hadi kutaja kesi inayoshindwa, tabia inayotarajiwa na kile kilichojaribiwa tayari, na wanafunzi waliotoa maelezo ya mkakati wa utatuzi wa hitilafu pia waliripoti mifumo imara zaidi ya utendaji. Maelezo yao ya maana ya ilani nzuri yalikuwa yameendelea zaidi kuliko mazoezi yao, na hilo ndilo pengo ambalo kozi ya mbinu inapaswa kulenga: ilani yenye manufaa ni dhana kuhusu hitilafu, si ombi la jibu.
+
+Uandishi wa msimbo kwa hisia (*vibe coding*) — kueleza programu kwa lugha ya kawaida na kukubali msimbo uliozalishwa kwa ukaguzi mdogo — huhamisha kazi ya msanidi kutoka kuandika msimbo hadi kutamka nia na kuhukumu matokeo ([[aribe-vibe-coding-computing-education-2026|Aribe]]). Mapitio ya masimulizi ya mazoezi hayo yanadai kuwa ujuzi unaookolewa na mazoezi hayo ni ule ambao wapya wanaukosa zaidi: kujua nini cha kubainisha na jinsi ya kuuthibitisha. Mapendekezo yake ya tathmini ni sehemu yenye ushahidi mdogo zaidi katika hoja.
 
 ## Mahusiano na dhana pana zaidi
 

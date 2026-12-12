@@ -1,7 +1,7 @@
 ---
 title: Nadharia na Miundo
 created: "2026-10-13T06:12:00-04:00"
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-12T18:20:34-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -72,7 +72,7 @@ Hizi zinaeleza mifumo: zinataja sehemu zinazofanya kazi na kutabiri nini kinacho
 
 - **[[tpack|TPACK]]** — maarifa ya mwalimu yanayochanganya teknolojia, mbinu za kufundisha, na maudhui; mfumo chaguomsingi kwa masomo ya AI yanayowaelekea walimu.
 - **[[bloom-taxonomy|Taksonomia ya Bloom]]** — msamiati wa pamoja wa mahitaji ya kiakili ya kazi, unatumika kusimamisha vipengele na kuvipanga; katika AI katika elimu umegeuka kuwa tatizo la upimaji kama ilivyo la ubunifu.
-- **Mfano wa kuthibitisha matarajio (ECM)** — kuridhika kama uthibitisho wa matarajio ya awali, kwa kuendelea badala ya uandikishi wa mwanzo kama matokeo. Katika jaribio moja la muhula mmoja la mbinu za sosiolojia na wanafunzi 24 wa shahada ya kwanza, 87% waliipima Copilot kuwa nzuri au bora sana na 91% wangelipendekeza, lakini ni 57% pekee walio nia kuendelea kulitumia ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Pensi hilo ndilo jambo la mfano: mtumiaji anayeridhika anaweza bado kukataa kurudi, kwa hiyo kuridhika na kuendelea vinahitaji vipimo tofauti.
+- **Mfano wa kuthibitisha matarajio (ECM)** — kuridhika kama uthibitisho wa matarajio ya awali, kwa kuendelea badala ya uandikishi wa mwanzo kama matokeo. Katika jaribio moja la muhula mmoja la mbinu za sosiolojia na wanafunzi 24 wa [[undergraduate-education|shahada ya kwanza]], 87% waliipima Copilot kuwa nzuri au bora sana na 91% wangelipendekeza, lakini ni 57% pekee walio nia kuendelea kulitumia ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Pensi hilo ndilo jambo la mfano: mtumiaji anayeridhika anaweza bado kukataa kurudi, kwa hiyo kuridhika na kuendelea vinahitaji vipimo tofauti.
 - **[[technology-acceptance-model|Miundo ya upokeaji]]** — nia kama kazi ya manufaa inayohisiwa na urahisi wa matumizi. Inatumika kwa upana kiasi kwamba utegemezi wa uwanja kwa nia badala ya tabia ni ukosoaji unaodumu. [[theory-of-planned-behavior|Nadharia ya tabia iliyopangwa]] ni nusu nyingine ya familia hiyo: inahifadhi matarajio ya kijamii ambayo miundo ya upokeaji huiacha, na inaeleza mapengo kati ya nia na tabia ambayo manufaa yanayohisiwa peke yake hayawezi kueleza.
 - **[[icap-framework|ICAP]]** — inapanga ushiriki kama wa kupitisha, hai, wa kujenga, na wa mwingiliano; yenye manufaa kwa kuuliza hali gani ambayo [[student-ai-interaction|mwingiliano wa AI]] huwapa kweli.
 - **[[samr-model|SAMR]]** — uingizwaji hadi ufafanuzi upya. Inajulikana kama hadithi ya ukomavu, dhaifu kama kifaa cha kupima.
@@ -125,6 +125,8 @@ Kurasa mbili za jirani zimebuniwa kwa makusudi kuhusu kitu kingine. [[philosophy
 Miundo si ushahidi. Kwa kawaida yanakopwa kutoka miktadha ya kabla ya LLM na kuelezewa kwa eneo na yeyote anayeyatumia, yanaweza kufanya kazi kama chapa, na mifano ya hatua yanahimiza upokeaji wa vitufe vinavyoripoti harakati kupitia viwango badala ya kujifunza. Madai yanayotegemea mfumo yanapaswa kusomwa pamoja na [[limitations-in-aied-research|mapungufu ya msamba ya uwanja]], [[assessment-validity|uhalali]] wa chochote kilichopima matokeo, na mapungufu yanayojulikana ya [[self-report-measures|kujitangaza]].
 
 Ulinganifu wa mbinu-hadi-nadharia unaweza kuwa wa kuamua hata hivyo: muunganisho wa mada wa masudio 55 ya [[game-based-learning|kujifunza kwa michezo]] unaosaidiwa na AI ulipata kuwa ufanisi ulitegemea kama mbinu ya AI ilitekeleza mbinu za kielimu ambayo ilikusudiwa kuhudumia badala ya ustadi wa algoriti ([[ai-game-based-learning-systematic-review-2026|Kaşarcı na Yurt (2026)]]).
+
+Mapitio jumuishi muhimu hupanga jinsi mifumo ya kielimu inavyoshiriki AI katika mbinu tano: matumizi, ubainishaji wa muktadha, upanuzi wa dhana, upangaji upya wa mahusiano na muunganisho mahususi wa AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas na Kotsis]]). Msaada hupungua kadri dai linavyokua. Mbinu mbili za kwanza hutegemea maonyesho na ufafanuzi upya, upanuzi hutegemea uundaji wa vipimo na makubaliano ya wataalam, na mbili za mwisho hutegemea hoja peke yake.
 
 ## Dhana Potofu za Kawaida
 

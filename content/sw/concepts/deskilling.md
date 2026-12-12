@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-11T00:00:55-05:00"
+updated: "2026-12-12T18:30:07-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ Utafiti wa pili ni mkubwa zaidi na wenye uwezo mkubwa wa kuchunguza. Jaribio lil
 
 Jozi hiyo ni ushahidi imara zaidi uliopo, na inafaa kutaja mipaka yake. Zote mbili ni za muda mfupi na mahususi kwa kazi, zote zinahusu mazoezi badala ya kazi ya kitaaluma, na hakuna inayomfuata mtu yeyote zaidi ya kipindi cha mtihani.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali na wenzake (2025)]] huweka hasara kwenye mfumo wa uwezo wa taaluma yenyewe. Wakipitia fasihi ya matibabu dhidi ya uwezo wa PACES wa Royal Colleges, waligundua wasiwasi 12 kati ya 17 ulioripotiwa unaangukia ujuzi wa kliniki uliotajwa kwa jina — uchunguzi wa kimwili, utambuzi tofauti, hukumu ya kliniki, mawasiliano — na mengine yanaangukia nje ya kategoria yoyote ya uwezo, katika kazi za uendeshaji na maalum za AI. Utaratibu wao ni hasara ya fursa badala ya uvivu: wanafunzi hupoteza mchanganyiko wa kesi uliokuwa ukijenga ujuzi, hivyo upungufu upo katika mfumo wa mafunzo, si kwa mtu binafsi.
+
 ## Ngazi: ni hatua zipi mtu anaweza kukabidhi
 
 [[prior-knowledge|Maarifa ya awali]] huamua iwapo kazi ni ya ngazi ya juu au ya kawaida kwa mtu anayeifanya. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] hujenga *offloading ladder* juu ya uchunguzi huo: kadri uzoefu unavyoongezeka, hatua zaidi huwa za kawaida na zinaweza kukabidhiwa, hivyo kuachilia muda kwa kazi ambazo elimu inazithamini. Ngazi hiyo huishia katika kiini ambacho mtu lazima aendelee kufanya ili kufikia [[evaluative-judgment|hukumu ya kutathmini]] juu ya pato la zana.
@@ -83,6 +85,8 @@ Utafiti wao wa nne unachanganya uhakikisho huo. Walipoulizwa moja kwa moja, wash
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim na wenzake (2026)]] wanabadilisha jina la tatizo katika [[medical-education|elimu ya matibabu]] kuwa uainishaji mbaya badala ya matumizi mabaya, na wanagawanya kushindwa katika de-skilling, never-skilling na mis-skilling. Mfumo wao wa SCAN huuliza ni hali ipi ya mwingiliano ambayo kazi fulani inaweza kuvumilia, jambo linaloweka uamuzi katika kiwango cha mtu na kazi badala ya kundi.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila na wenzake (2023)]] wanafuatilia mzunguko ndani ya kampuni moja ya uhasibu. Programu ilishughulikia tofauti za kushuka kwa thamani bila sauti, wahasibu walipoteza uwezo wa kuzihesabu, na uaminifu badala ya kushindwa ulisukuma hasara: mfumo ulikuwa sahihi, hivyo hakuna aliyekagua, na ukaguzi ukadhoofika. Maelezo yao ya tiba ndiyo yenye maana kwa ubuni, kwa sababu uendeshaji wenye umakini hulipa baada ya kuchelewa wakati uegemeaji hulipa sasa, hivyo pale hakuna kinachozuia, mzunguko wa haraka huchukua mzigo.
+
 ## Pengo la upimaji
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] anataja kile ambacho karibu hakuna aliyekipima: kinachotokea baada ya msaidizi kuondolewa kwa siku au wiki. Karatasi hiyo inapendekeza mkunjo wa washout wenye vigezo vinavyoweza kukadiriwa, matokeo manne ya kiubora (elastic rebound, partial plateau, latent scaffold, over-recovery) na utabiri sita unaoweza kukanushwa. Hairipoti data yake yenyewe. [[favero-critical-ai-tutors-empower-enslave-2025|Karatasi ya msimamo ya Favero (2025)]] iliweka msamiati ambao tafiti za baadaye hujaribu, ikionya kuhusu kizazi cha wanafunzi waliodhoofika kiakili bila kutoa ushahidi wa kizazi kama hicho.
@@ -95,6 +99,8 @@ Zana haiweki mwelekeo; hali ya mwingiliano ndio inayoamua. Katika utafiti wa wan
 
 Mbinu mbili zinaweza kujaribiwa badala ya kuwa matumaini. Kufanya tokeo lionekane kabla ya kila chaguo kulipunguza kupakua na kuinua mafanikio ya baadaye bila msaada, jambo ambalo hugeuza uamuzi wenyewe kuwa somo. Kutaka ombi mahususi ni mbinu nyingine: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] huingilia tu pale swali linapokuwa lisilo wazi vya kutosha, na hufafanua [[help-seeking|kutafuta msaada]] kulikolengwa kwa kipengele cha maarifa ambacho mwanafunzi anahitaji na aina ya ngazi za msaada anazotaka.
 
+Nani anafaidika ni swali tofauti na kiasi gani. Katika maswali manane kuhusu athari za AI kwa watu, Taasisi ya Usalama wa AI ya Uingereza inatarajia matokeo mawili ya mgawanyo kutokana na mifumo ya matumizi ya sasa: kuongezeka kwa ukosefu wa usawa kati ya wanafunzi wanaobadilisha zana kuwa kasi na wale wanaojisalimisha kwake, na mabadiliko katika ujuzi gani ambao cheti huashiria ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield na wenzake, 2026]]). Inachukulia athari ya kuondolewa kuwa imethibitishwa na upotevu wa kudumu wa ujuzi kuwa haujathibitishwa. Hakuna matokeo yoyote kati ya hayo mawili yaliyopimwa katika kiwango cha kundi.
+
 Tahadhari moja inafaa hapa. [[hahn-ai-worked-examples-physics-undergraduate-2026|Mfano uliofanyiwa kazi wa kiakili uliotolewa kwa chatbot]] katika kozi ya [[undergraduate-education|shahada ya kwanza]] ya elektrodinamiki haukuzalisha faida ya kujifunza juu ya ule tuli; urahisi wa matumizi pekee ulipanda. "Inayosaidiwa na AI" si kiungo tendaji chenyewe.
 
 ## Kutumia AI vizuri ni ujuzi unaopaswa kufundishwa
@@ -102,6 +108,8 @@ Tahadhari moja inafaa hapa. [[hahn-ai-worked-examples-physics-undergraduate-2026
 Kupanga mfumo wa binadamu–AI ni uwezo unaojitegemea, ambao mfumo wa Cognitive Commons unauita Distributed Mastery. Hauji bure, na si wa jumla. Ujuzi wa uthibitishaji ulitabiri kujidhibiti kwa metaji katika utafiti huo huo wa wanafunzi 533 (.167) lakini si ufikiri mahususi au utatuzi wa matatizo moja kwa moja.
 
 Msimamo wa uaminifu ni kwamba [[ai-literacy|ujuzi wa AI]] hupunguza hatari bila kuiondoa. Sehemu zinazojalisha ni nyembamba na zinaweza kufundishwa: kujua nini cha kukabidhi, jinsi ya kukagua tokeo, na lini kuacha kuuliza. [[trust-calibration|Urekebishaji wa uaminifu]] na [[evaluative-judgment|hukumu ya kutathmini]] hutaja uwezo huo huo kutoka mielekeo mingine, na tokeo la maoni ya metaji linaonyesha kwamba kidokezo kifupi wakati wa chaguo kinaweza kuusogeza.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] hufanya lengo la kufundisha liwe wazi kwa upasuaji. Tabaka linaloweza kudhoofika ni usimamizi wa kiakili — kutambua kwamba kifuniko, ilani au tahadhari si sahihi — badala ya udhibiti wa mikono, hivyo kupindua kumeandikwa kama uwezo wenye viwango vyenye tabia zinazoonekana, ukipimwa pande zote mbili: kukubali ushauri mzuri na kukataa mbaya. Karatasi ni maoni bila wanafunzi au vipimo vya matokeo, hivyo mtaala ni pendekezo, si uingiliaji uliojaribiwa.
 
 ## Kubuni dhidi ya kupoteza ujuzi
 

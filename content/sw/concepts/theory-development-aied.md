@@ -1,7 +1,7 @@
 ---
 title: Uundaji wa Nadharia katika AI katika Elimu
 created: "2026-10-13T06:00:00-04:00"
-updated: "2026-12-11T00:00:55-05:00"
+updated: "2026-12-12T18:22:42-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -77,7 +77,7 @@ Matokeo ya mfano huo yanapanda hadi hadhi ya maarifa ya pamoja bila uthibitisho 
 
 ## Kusukuma nadharia zilizokwishakithiri
 
-Kazi nyingine zinapanua nadharia zilizopo katika muktadha wa AI badala ya kuanzisha paradigma mpya: kazi ya [[critical-thinking-paradox-genai-learning-2026|paradoksi-ya-ufikiri-mahususi]] inaunganisha [[cognitive-offloading|nadharia-ya-mzigo-wa-kiakili]] na maelekezo ya kupunguza mzigo katika mfumo wa viwango vitatu; [[dollinger-equitable-assessment-ai-2026|tathmini ya usawa]] inatunga upya nadharia ya [[assessment|tathmini]] chini ya msishtuko wa GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] wanatafsiri upya [[community-of-inquiry|Jumuiya ya Uchunguzi]] yenyewe: badala ya kuweka GenAI kama zana, mwenyehi wa mazungumzo, au "uwepo wa nne" wa uvumi, wanaiweka kama *hali ya kiakili* inayobadilisha jinsi uwepo wa kiakili, kijamii, na [[teacher-role|kufundisha]] unavyotekelezwa, kuthibitishwa, na kusimamiwa — ikirekebisha uwepo wa CoI kama mafanikio ya kiteknolojia-jamii ya mkusanyiko wa binadamu–GenAI na ikipendekeza heuristi inayoelekezwa na usanidi ambapo ushirikiano wa GenAI na ubora wa uchunguzi vinahusiana kwa masharti kupitia uwajibikisho wa binadamu. Mengi ya hii ni kazi ya mfumo wa dhana ([[drummond-genai-business-schools-framework-2026|mirifumo ya shule-za-biashara]], [[valid-student-simulation-llm-2026|ufuasi halali]]) inayoweka nadharia katika uendeshaji kwa mazoezi.
+Kazi nyingine zinapanua nadharia zilizopo katika muktadha wa AI badala ya kuanzisha paradigma mpya: kazi ya [[critical-thinking-paradox-genai-learning-2026|paradoksi-ya-ufikiri-mahususi]] inaunganisha [[cognitive-load-theory|nadharia ya mzigo wa kiakili]] na maelekezo ya kupunguza mzigo katika mfumo wa viwango vitatu; [[dollinger-equitable-assessment-ai-2026|tathmini ya usawa]] inatunga upya nadharia ya [[assessment|tathmini]] chini ya msishtuko wa GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] wanatafsiri upya [[community-of-inquiry|Jumuiya ya Uchunguzi]] yenyewe: badala ya kuweka GenAI kama zana, mwenyehi wa mazungumzo, au "uwepo wa nne" wa uvumi, wanaiweka kama *hali ya kiakili* inayobadilisha jinsi uwepo wa kiakili, kijamii, na [[teacher-role|kufundisha]] unavyotekelezwa, kuthibitishwa, na kusimamiwa — ikirekebisha uwepo wa CoI kama mafanikio ya kiteknolojia-jamii ya mkusanyiko wa binadamu–GenAI na ikipendekeza heuristi inayoelekezwa na usanidi ambapo ushirikiano wa GenAI na ubora wa uchunguzi vinahusiana kwa masharti kupitia uwajibikisho wa binadamu. Mengi ya hii ni kazi ya mfumo wa dhana ([[drummond-genai-business-schools-framework-2026|mirifumo ya shule-za-biashara]], [[valid-student-simulation-llm-2026|ufuasi halali]]) inayoweka nadharia katika uendeshaji kwa mazoezi.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin and Chang (2026)]] wanapanua [[self-regulated-learning|kujifunza kwa kujidhibiti]] na udhibiti wa binadamu–AI kwa kutaja kile mwanafunzi anachosimamia — viwango, [[evaluative-judgment|maamuzi ya kutathmini]], na idhini ya kudhibiti — badala ya kile AI inachofanya tu.
 

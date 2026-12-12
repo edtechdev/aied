@@ -10,7 +10,8 @@ audience: [instructors, learners, researchers, instructional designers]
 level: [k 12, higher ed, adult learning]
 discipline: [language learning]
 translation_of: concepts/speech-and-voice-technologies
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T18:21:24-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -32,7 +33,7 @@ connected_articles: [chatbots-oral-proficiency-efl-systematic-review, voice-base
 
 ## Maswali ya Kutafakari
 
-- Maoni ya ASR yanawasaidia wanafunzi wenye nguvu zaidi kuliko wanyonge: katika utafiti mmoja wa wanafunzi 325 wa Kichina wa chuo kikuu, faida ya tabia ya kutafakari na motisha ilikuwa dhaifu na isiyo na umuhimu katika ustadi wa chini na ilikua kwa nguvu zaidi kwa kiasi kikubwa katika viwango vya wastani na vya juu. Ikiwa zana inainua wastani huku ikipanua pengo, je, ni mafanikio?
+- Maoni ya ASR yanawasaidia wanafunzi wenye nguvu zaidi kuliko wanyonge: katika utafiti mmoja wa wanafunzi 325 wa Kichina wa [[undergraduate-education|shahada ya kwanza]], faida ya tabia ya kutafakari na motisha ilikuwa dhaifu na isiyo na umuhimu katika ustadi wa chini na ilikua kwa nguvu zaidi kwa kiasi kikubwa katika viwango vya wastani na vya juu. Ikiwa zana inainua wastani huku ikipanua pengo, je, ni mafanikio?
 - Usimulizi wa TTS ulilingana na sauti ya mwalimu mwenyewe katika ufahamu, umakini, na tathmini ya jumla — lakini TTS ya muundo wa mazungumzo ilishinda TTS ya msemaji mmoja katika ufahamu na mwingiliko wa kiakili huku ikionekana *isio ya asili* kidogo. Ungechagua upi kwa utangulizi wa kwanza wa dhana, na upi kwa mwendelezo mzito wa hatua za kiutendaji?
 - Matokeo mawili yanapingana na hisia: wanafunzi wanaosoma matokeo ya AI kwa uzito mkubwa zaidi wakati wa kazi za kutafsiri walikuwa na ufasaha dhaifu zaidi wa utoaji, na mwanafunzi aliyejibu kwa maneno mawili alipatia alama ya sahihi wakati jibu kamili la kusema liliripotiwa. Je, kiolesura cha sauti kinapima kiasi gani ufasaha wa mdomo badala ya ufahamu?
 - Mwakala wa sauti mwenye lafudhi ya Uingereza alitendewa kama zana, wakati mawakala wenye lafudhi ya Kihindi na ya Kiafrika-Marekani walipewa sifa za kibinadamu na kutendewa kama marika katika [[k-12]] [[group-work|kazi za vikundi]]. Ikiwa lafudhi inabadilisha jinsi mwanafunzi anavyohusiana na wakala, ni nani anapaswa kuamua ni sauti ipi bidhaa ya kielimu inapaswa kutumia?

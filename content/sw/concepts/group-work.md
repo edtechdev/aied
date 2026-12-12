@@ -1,7 +1,7 @@
 ---
 title: Kazi za Kikundi
 created: "2026-10-13T04:41:00-04:00"
-updated: "2026-11-29T16:21:37-05:00"
+updated: "2026-12-12T18:21:40-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/group-work
-source_updated: "2026-11-29T15:45:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ Kazi za kikundi zina nafasi ya kipekee katika [[higher-ed|elimu ya juu]] na [[pr
 
 ## Kwa nini kazi za kikundi ni ngumu kwa muundo
 
-- **Kuepukana na jukumu na upungufu wa mchango kutokana na kikundi kikubwa.** Baadhi ya wanachama hupunguza mchango wao na mzigo wa kazi unawanyanyukia wanachama wenye mchango mkubwa. Wigo wa kazi, ukubwa wa kikundi, na [[writing-education|muundo wa maandishi]] huongeza uwezekano wa hilo; mifumo ya uwajibikisho na uwezo wa kikundi hupunguza.
+- **Kuepukana na jukumu na upungufu wa mchango kutokana na kikundi kikubwa.** Baadhi ya wanachama hupunguza mchango wao na mzigo wa kazi unawanyanyukia wanachama wenye mchango mkubwa. Wigo wa kazi, ukubwa wa kikundi, na muundo wa kikundi huongeza uwezekano wa hilo; mifumo ya uwajibikisho na uwezo wa kikundi hupunguza.
 - **Uwajibikisho ni wa kihusiano pia kama ni wa kimuundo.** Katika Hong Kong — ambapo moja ya tafiti za tathmini ya kikundi ilifanyika — [[undergraduate-education|wanafunzi wa shahada ya kwanza]] mara nyingi walichagua *kutotoa* ripoti ya wanaojitoa nje ili kulinda mahusiano ya kibinafsi, wakimaliza kazi wenyewe badala ya kukabiliana na tatizo. [[agency|Wakala]] wa wanafunzi kwa hivyo unaweza kuchukua sura ya kutafuta alama huku wakiepuka mgogoro.
 - **Ushirikiano lazima ubuniwe, si kudhaniwa.** Pale kazi inaweza kugawanyika katika kazi ndogo za kujitegemea, wanafunzi huchukua njia hiyo na kikundi kinakuwa muundo wa kuwasilisha badala ya juhudi ya pamoja ya kiakili. [[chen-zou-genai-group-assessment-agency-2026|Chen na Zou (2026)]] waligundua vikundi vitatu kati ya kumi na tano vyao vikifanya hasa hivyo — kugawanya kazi, kufanya kazi kwenye "mifumo ya kibinafsi," na bila kuwapa pamoja uwezo wao binafsi wa GenAI hata wakati mshikamano ulikuwa kigezo cha wazi cha tathmini.
 - **Mchakato dhidi ya bidhaa.** Kazi za kikundi ni zenye nguvu zaidi mchakato unapotathminiwa pamoja na matokeo, ambayo inahitaji [[peer-assessment|tathmini ya marika]] au vitu vingine vya kati vinavyoonekana badala ya kitu kimoja cha mwisho.

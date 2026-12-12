@@ -9,7 +9,7 @@ confidence: high
 discipline: [writing education]
 audience: [learners, instructors]
 translation_of: concepts/peer-assessment
-source_updated: "2026-11-29T13:40:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, writing-education, formative-assessment, self-assessment, ai-feedback-quality, ai-literacy, self-regulated-learning, metacognition, student-experience, collaborative-learning, academic-integrity, feedback-literacy, feedback, group-work, assessment, scaffolding]
 connected_articles: [ai-peer-feedback-l2-writing-engagement-2026, usher-faraon-who-grades-best-2026, pairr-ai-peer-review-2025, becerra-aicofe-feedback-2026, ai-internal-feedback-evaluative-judgments, learner-centered-feedback-ai, genai-linguistic-diversity-academic-writing, gift-ai-pairr-business-writing-2025, scaffolding-srl-feedback-genai-human-peers, irwin-muller-efl-peer-feedback-literacy, genai-feedback-design-multisite-experiment, chang-genai-peer-feedback-collaborative-argumentation-2026, chen-zou-genai-group-assessment-agency-2026, code-review-genai-cs1, multimodal-affective-its-presentation, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, qu-wang-disclose-or-not-genai-2026, llm-critical-thinking-teamwork-review, ai-agents-peer-learning-discourse, oneill-presumed-effective-meta-analysis-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, issa-teamwork-framework-academic-integrity-2024, stillman-dear-gemini-pairr-critical-ai-literacies-2026]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T18:21:24-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -82,7 +82,7 @@ Upokeaji, si ubora, ndio uliokuwa kikwazo kikuu. Msaidizi aliyepachikwa ndani ya
 
 ## GenAI kama ngazi za msaada ndani ya maoni ya marika na tathmini ya kikundi
 
-Jaribio madhubuti zaidi la jinsi muundo una maana gani ni jaribio la nasibu la vikundi katika maeneo mengi. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] aligawa nasibu sehemu 48 katika vyuo 4 — wanafunzi 1,176 wa mwaka wa kwanza wa [[biology-education|biolojia]], [[chemistry-education|kemia]], na [[physics-education|fizikia]] — katika hali nne kwa hoja za kisayansi: maoni ya marika peke yake, maoni ya moja kwa moja ya GenAI, maoni ya GenAI ya kutafakari (tathmini binafsi kisha ukosoaji wa AI), na mchanganyiko wa tathmini binafsi → maoni ya marika → ukosoaji wa GenAI. GenAI ya moja kwa moja ilishinda maoni ya marika kwa ubora wa haraka wa hoja lakini ilionyesha [[transfer-of-learning|uhamishaji]] dhaifu zaidi; miundo ya kutafakari na ya mchanganyiko ilizalisha kupokea maoni na kujifunza kujidhibiti zenye nguvu zaidi; mchanganyiko ulionyesha faida wazi zaidi kwa ujifunza wa dhana; vyote viwili vilishinda GenAI ya moja kwa moja katika uhamishaji wa baadaye bila AI. Thamani ya GenAI, waandishi wanahitimisha, inategemea kidogo upatikanaji na zaidi iwapo mazingira yanahifadhi wakala wa mwanafunzi na umilikaji wakati wa marekebisho.
+Jaribio madhubuti zaidi la jinsi muundo una maana gani ni jaribio la nasibu la vikundi katika maeneo mengi. [[genai-feedback-design-multisite-experiment|Ateş (2026)]] aligawa nasibu sehemu 48 katika vyuo 4 — wanafunzi 1,176 wa [[undergraduate-education|shahada ya kwanza]] wa mwaka wa kwanza katika [[biology-education|biolojia]], [[chemistry-education|kemia]], na [[physics-education|fizikia]] — katika hali nne kwa hoja za kisayansi: maoni ya marika peke yake, maoni ya moja kwa moja ya GenAI, maoni ya GenAI ya kutafakari (tathmini binafsi kisha ukosoaji wa AI), na mchanganyiko wa tathmini binafsi → maoni ya marika → ukosoaji wa GenAI. GenAI ya moja kwa moja ilishinda maoni ya marika kwa ubora wa haraka wa hoja lakini ilionyesha [[transfer-of-learning|uhamishaji]] dhaifu zaidi; miundo ya kutafakari na ya mchanganyiko ilizalisha kupokea maoni na kujifunza kujidhibiti zenye nguvu zaidi; mchanganyiko ulionyesha faida wazi zaidi kwa ujifunza wa dhana; vyote viwili vilishinda GenAI ya moja kwa moja katika uhamishaji wa baadaye bila AI. Thamani ya GenAI, waandishi wanahitimisha, inategemea kidogo upatikanaji na zaidi iwapo mazingira yanahifadhi wakala wa mwanafunzi na umilikaji wakati wa marekebisho.
 
 Kupanga maoni ya AI kabla ya majadiliano ya marika, badala ya baada yake, pia kulipandisha matokeo: ikilinganishwa na maoni ya marika peke yake, wanafunzi 122 wa Kichina wa EFL waliopewa maoni ya pamoja ya AI-na-marika waliripoti ushirikiano wa juu wa kihisia, wa tabia na wa kiakili (η²p = 0.29, 0.28, 0.32) na walipata utendaji bora katika vipimo vyote vinne vya uandishi wa IELTS, vikubwa zaidi kwa ufanifu wa kazi (d = 1.41) ([[ai-peer-feedback-l2-writing-engagement-2026|Liu (2026)]]).
 

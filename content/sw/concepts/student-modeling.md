@@ -1,13 +1,13 @@
 ---
 title: "Uundaji wa Mifano ya Wanafunzi na Mafunzo Yanayobadilika"
 created: "2026-10-13T08:05:00-04:00"
-updated: "2026-12-10T21:57:20-05:00"
+updated: "2026-12-12T18:20:13-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ Dhana hizi zinajibu swali "mwanafunzi huyu anajua nini, anahisi nini, na anahita
 Utafiti wa [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] unaonyesha kuwa uwakilishi wenye uaminifu hauhitaji familia ya mifano yenye ugumu zaidi: mfano mdogo wa mwanafunzi, wa ndani wenye ufafanuzi wa mti wa uamuzi — uliojengwa kutoka vipengele vya mwingiliano wa maudhui ya kozi badala ya telemetri tajiri — unatabiri maendeleo ya kiwango cha moduli katika kozi kubwa za [[cs-education|uandishi wa programu]] mtandaoni (usahihi wa 85–91%) na unatenganisha wasifu wa [[student-engagement|ushiriki]] wa wanaokaa nyuma bila kujihusisha, wa waliofanikiwa bila kujihusisha, na wa wanaofanya vizuri wenye kujihusisha, ukisaidia [[learning-analytics|takwimu za kujifunza]] onyo la mapema kwa kiwango kikubwa.
 
 Mfano wa utabiri wa mwanafunzi unaweza kutegemea muundo wa usajili badala ya data ya kufuatilia: TRACE inaweka kila semester kama kikapu kisicho na mpangilio wa kozi na inatabiri seti ya kozi na alama pamoja, ikipunguza hitilafu ya utabiri wa alama hadi 0.1339 MAE — 46.4% chini ya mfano wa alama pekee — kati ya wanafunzi 5,326 na miaka kumi ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+Seti ya vipengele yenyewe ni uamuzi wa uundaji wa mfano, si hatua ya usindikaji wa awali. Kwenye kumbukumbu za mwingiliano wa kozi za Chuo Kikuu Huria (wanafunzi 28,785, kozi 22), kupunguza rasilimali za kozi hadi 20 kati ya wastani wa 286.91 katika hatua ya mwisho kulisaidia tu pale utafutaji wa kijeni ulipozichagua. Mkusanyiko wa wachaguzi watano wanaopiga kura ulishuka angalau 2% chini ya msingi wa rasilimali zote katika hatua za mwanzo na za mwisho, wakati kichaguzi cha kijeni kilizidi msingi huo kwa 5% hadi 10%. Njia ya kijeni pia ilifikia usahihi wa matokeo ya njia nne wa karibu 70% mwishoni mwa kozi dhidi ya karibu 50% mwanzoni ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu na Remolar (2026)]]). Mbinu mbili za uteuzi zilizoendeshwa kwenye kumbukumbu zile zile zilitoa mitazamo tofauti kuhusu aina zipi za rasilimali zina maana, hivyo vipengele vya mfano wa mwanafunzi hubeba mawazo ya kichaguzi pamoja na muundo wa kozi.
 
 Mifano ya wanafunzi inaweza pia kujengwa kutoka nyenzo za tabia pekee na bado ikasaidia mabadiliko. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] walitoa wasifu watatu wa ushiriki — Uchunguzi, Ujenzi, na Utafutaji — kutoka kwa mtiririko wa kubofya wa wanafunzi 315 mtandaoni wanaojenga mifano 822 ya kiikolojia katika VERA, bila data yoyote ya demografia au ya muktadha, na wakaonyesha kuwa wasifu huu unatabiri ubora wa mfano (Utafutaji huzalisha mifano yenye ugumu na utofauti zaidi, wakati Uchunguzi unatawaliwa na mifano yaliyonakiliwa badala ya ya asili). Uainishaji kama huu wa kiwango cha ushiriki ni mifano ya wanafunzi ya undani kwa wingi ambayo tabaka la [[adaptive-learning|mafunzo yanayobadilika]] linaweza kutumia kulenga maoni.
 

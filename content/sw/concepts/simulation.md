@@ -1,13 +1,13 @@
 ---
 title: Uigaji
 created: "2026-10-13T06:25:00-04:00"
-updated: "2026-12-10T22:40:29-05:00"
+updated: "2026-12-12T18:19:41-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -97,6 +97,8 @@ Kazi nyingi kuhusu mazungumzo yaliyoigwa huuliza jinsi wakala anavyocheza sehemu
 Mfumo huu husafiri kama jaribio badala ya katalogi. Maswali matatu huamua kazi yoyote: ni nini kitakachopita kwa wakala, iwapo mwalimu angeweza kurekebisha kosa, na nani angeweza kuulizwa kusimama nyuma ya maneno ya wakala. Kazi isiyo na jibu la tatu si mtahiniwa. Ikitumika kwa maandalizi, jaribio hutoa maamuzi sita — utambuzi na vifaa vinakabidhiwa, malengo yaliyotajwa yanakabidhiwa kwa sehemu, na mkataba wa kubuni, [[pedagogical-safety|usalama wa kisaikolojia]], na masharti ya tathmini yanakataliwa. Katika uchambuzi, karatasi inaweka misimamo mitatu ambayo wakala anaweza kuwa nayo — mtaalam, mhusika, na Maieutic — na kuripoti hali ya kushindwa ya Maieutic: wakala aliyejengwa kufundisha kwa kutojibu kamwe aliwaacha wanafunzi wakiwa wamevunjika moyo. Ni mfumo wa kubuni, si utafiti wa matokeo. Waandishi wanasema kuwa hakuna data zilizokusanywa kwa ajili ya utafiti, na usambazaji ulioripotiwa ni wa majaribio uliosomwa kupitia uchunguzi wa mwalimu mwenyewe.
 
 Je, wagonjwa walioigwa wanafikia matokeo ya kihisia ambayo wamejengwa kwayo ni swali tofauti. [[ismail-affective-domain-ai-healthcare-review-2026|Mapitio ya kikoa cha kihisia katika elimu ya afya inayosaidiwa na AI]] yanagundua fasihi ni ndogo na matokeo mengi ni kujiamini [[self-report-measures|kunakoripotiwa na mhusika mwenyewe]], huku masudio machache yakipima mawasiliano yaliyoonekana.
+
+Mapitio ya simulizi ya elimu ya famasia inayotegemea uigaji yanaweka AI ya kizalishaji kama tabaka la kukuza juu ya uigaji uliopo badala ya kama modaliti mpya ([[john-currie-pharmacy-simulation-ai-2027|John na Currie]]). Zana za kutabiri, za kuzalisha na za mawakala hubeba hatari tofauti ndani ya tabaka hilo. Ushahidi wa mapitio ni mwembamba zaidi pale usanifu wake ulivyo mgumu zaidi: uhamisho kutoka utendaji wa uigaji hadi ule wa mahali pa kazi ni dhana ya msingi ya ubuni badala ya tokeo lililoonyeshwa.
 
 ## Dhana Potofu za Kawaida
 

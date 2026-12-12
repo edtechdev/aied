@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya walimu"
 created: "2026-10-13T07:35:15-04:00"
-updated: "2026-12-10T23:10:21-05:00"
+updated: "2026-12-12T18:20:02-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -107,7 +107,11 @@ Ushauri muhimu katika utafiti wa elimu ya walimu ni pengo kati ya kile walimu *w
 
 Zaidi ya maudhui na imani, maandalizi ya walimu yanatumia zaidi **madarasa yaliyosimuliwa** kwa mazoezi ya vitendo yanayopata kipimo. [[educasim-cs1-instructional-practice|EducaSim]] inatumia mawakala wa wanafunzi wa kizalishaji (wenye persona, kumbukumbu zinazoelekezwa na kozi, na oracle ya hotuba ya [[llm|mifano mikubwa ya lugha]]-kama-hakimu) ili kusimulia kipindi cha kikundi kidogo kwa walimu-wanafunzi katika kozi ya CS1 inayosaidia wanafunzi ~20,000. Imetumika kama zana ya hiari ya maandalizi katika vipindi 254 (wastani ~16 dakika), inatoa mazoezi ya gharama ndogo (\$0.05–\$0.10/kila kipindi) yenye maoni ya kimuundo ya baada ya kipindi (takwimu za muda wa kuongea, tabia za mafunzo zilizotambuliwa na LLM) na maswali ya kutafakuri binafsi. Hii inakamilisha mfano wa [[simulating-students|kutengeneza wanafunzi bandia]]: wanafunzi waliyosimuliwa wanatumika si tu kwa tathmini bali kwa maandalizi ya uzoefu, ya mara kwa mara kwa walimu, hasa kwa kozi kubwa za mtandaoni ambapo mafunzo ya moja kwa moja hayawezi kupata kipimo. Mfano mahususi wa somo ni **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), chatbot maalum ya ChatGPT inayoigiza mwanafunzi wa shule ya kati mwenye dhana potofu za kawaida za ufikiri wa uwiano; walimu wa hisabati wa sekondari wa awali walizoea kugundua na kurekebisha dhana potofu hizo katika mwingiliano wa hatari ndogo, wa kibinafsi ndani ya kozi ya mbinu, na kuonyesha jinsi mazoezi mahuru ya [[generative-ai|GenAI]] yanaweza kusaidia kufundisha kulingana na mazoezi.
 
-Walimu 37 wa awali wa hisabati na sayansi ya sekondari walifanya mazoezi na [[simulating-students|mawakala wa wanafunzi wa mtandaoni]] walioweza kubadilika kutoka jukumu la mwanafunzi hadi la mchanganuzi mwenza, katika vikao viwili vya takriban saa mbili katika ulimwengu wa wachezaji wengi. Kwenye jaribio la maarifa na ujuzi la hali 10 walipata faida ndogo, t(35) = 2.40, d = 0.40; kwenye [[self-efficacy|uwezo binafsi]] wa kufundisha walipata faida ya d = 0.74. Hakuna hali ya kulinganisha. Namba kubwa ni ya ujasiri, hivyo programu inayoisoma kama maandalizi ingekuwa ikihesabu tokeo rahisi zaidi ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+Katika utafiti wa ushirikiano wa majukumu yanayobadilika, walimu 37 wa awali wa hisabati na sayansi ya sekondari walifanya mazoezi na [[simulating-students|mawakala wa wanafunzi wa mtandaoni]] walioweza kubadilika kutoka jukumu la mwanafunzi hadi la mchanganuzi mwenza, katika vikao viwili vya takriban saa mbili katika ulimwengu wa wachezaji wengi. Kwenye jaribio la maarifa na ujuzi la hali 10 walipata faida ndogo, t(35) = 2.40, d = 0.40; kwenye [[self-efficacy|uwezo binafsi]] wa kufundisha walipata faida ya d = 0.74. Hakuna hali ya kulinganisha. Namba kubwa ni ya ujasiri, hivyo programu inayoisoma kama maandalizi ingekuwa ikihesabu tokeo rahisi zaidi ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+
+Utafiti wa pili unaweka sababu katika ubuni wa maandalizi badala ya katika kipimo. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] walilinganisha moduli ya wiki tano ya ufikiri wa kikokotozi yenye shughuli za AI dhidi ya SQD2: walimu 39 wa awali wa shule ya msingi walipata uchunguzi wa mara kwa mara wa zana za AI, majadiliano ya kutafakari na ubuni wa pamoja, lakini hakuna shughuli ambayo walifundisha AI kwa watoto au wakaona majibu ya wanafunzi. Uwezo binafsi wa kufundisha AI ulipanda kutoka 22.08 hadi 31.56 kwenye kipimo cha vitu tisa, wakati vijipimo vyote viwili vya matarajio ya matokeo vilisogea chini ya pointi moja na hakuna kilichokuwa na umuhimu wa kitakwimu. Walisoma hili kama ujasiri unaokua pale ambapo moduli ilitoa uzoefu, na matarajio ya matokeo — imani kwamba kufundisha hubadilisha kile wanafunzi wanachojifunza — yanahitaji sehemu ya mzunguko ambayo moduli iliiacha.
+
+Mbinu ya Q yenye walimu 42 wanaofanya kazi ikazalisha mitazamo mitatu kuhusu nani anapaswa kuamua ni lini AI ya kizalishaji inaingia katika ubuni wa kielimu ([[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]). Miwili inahifadhi mamlaka ya binadamu huku ikikubali kukabidhi kazi zilizowekewa mipaka; mmoja unachukulia AI kama mwanzilishi wa utekelezaji bila kuachia uamuzi wa mwisho. Mitazamo yote mitatu ilikataa wazo kwamba tathmini ni kazi ya bei ndogo, ambalo ni kile sera nyingi za tathmini zinachukulia kwa utulivu.
 
 ## Maelekezo kwa Waelimu wa Walimu
 

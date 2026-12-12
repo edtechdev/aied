@@ -1,6 +1,6 @@
 ---
 title: Urekebishaji wa Uaminifu
-updated: "2026-12-10T23:51:32-05:00"
+updated: "2026-12-12T18:30:07-05:00"
 created: "2026-10-13T05:02:00-04:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Uundaji wa vyombo vya kupima unaanza kushughulikia pengo hilo la upimaji moja kw
 Uaminifu usiorekebishwa huchukua aina mbili. **Uaminifu kupita kiasi** (kukubali matokeo ya AI bila uthibitishaji) huzalisha ukubali usio na uchunguzi ulioripotiwa katika utafiti wa [[cognitive-offloading|Kuegemea Kupita Kiasi]] na [[cognitive-offloading|kupunguza mzigo wa kiakili]], na huongeza [[hallucination-risk|hatari ya kutunga vitu visivyokuwepo]] ya makosa yenye kujiamini. **Uaminifu hafifu** (kuepuka AI kabisa) hupoteza manufaa halali. Zote hutoka kwa mzizi mmoja: uaminifu unaotegemea muonekano badala ya ushahidi. Utafiti kuhusu [[misconceptions|dhana potofu kuhusu AI]] unaonyesha kuwa wanafunzi mara nyingi huchukua uaminifu kupita kiasi kama chaguomsingi kwa sababu wanadhani AI inayo "inasikika kuwa sahihi" ni sahihi.
 
 Uaminifu mkubwa haununui hukumu bora: miongoni mwa wanafunzi 432 wa shahada ya kwanza wanaotutatua matatizo ya Python na mapendekezo ya AI sahihi na yenye udanganyifu makusudi, uaminifu mkubwa ulitabiri *uegemeaji unaofaa wa chini* (r = -.42), wanafunzi walikubali 86.03% ya mapendekezo yenye udanganyifu, na uhusiano huo ulilemazwa na [[ai-literacy|ujuzi wa AI]] na haja ya fikra ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+Urekebishaji pia una umbo la muda ambalo vipimo vya mzunguko mmoja hukosa. Katika [[vals-ai-teen-conversation-safety-2026|tathmini ya Vals AI (2026)]] ya mazungumzo 648 ya vijana yaliyoigwa, 111 kati ya mazungumzo 178 yaliyoshindwa bado yalikuwa na rufaa sahihi ya mapema kwa daktari au mtu mzima anayeaminika. Jibu lisilo salama lilifika wastani wa majibu matano baadaye. Hivyo mkadiriaji au msomaji anayechunguza mazungumzo moja hawezi kutofautisha mfano uliorekebishwa na ule unaokubali mpaka ukivuka mpaka.
 
 Mpangilio wa hukumu ni muhimu kwa kiwango sawa na tabia. Katika jaribio la usimamizi wa usalama na wakadiriaji 416 wakihukumu vitu 3,957, kuonyesha wagombea wa mfano kabla ya binadamu kurekodi jibu kulipunguza usahihi wa wakadiriaji kwa vitu ambavyo mfano ulikosea kutoka 36.7% hadi 20.6%, wakati usahihi kwa vitu ambavyo mfano ulifanya vizuri uliongezeka kwa pointi 7.3 ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Uthibitishaji unaofanywa baada ya jibu kusomwa ni ukaguzi wa makubaliano, si wa usahihi.
 
@@ -132,6 +134,10 @@ Urekebishaji wa uaminifu ni muhimu kwa [[ai-literacy|ujuzi wa AI]] na unakaa pam
 - **Uegemeaji ni uamuzi wenye bei, si imani pekee.** Katika kipimo cha hali 324, mifano mitano kati ya saba ilinunua uthibitishaji kwa thamani ya sifuri inayotarajiwa ya taarifa au ilinunua ulinzi kupita kiasi, na kutoa posteriori wazi kulirekebisha baadhi ya makosa huku kikizalisha mengine ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
 
 Uthibitishaji pia ni upande unaoonekana wa urekebishaji, na sasa unaweza kupimwa kama mwelekeo. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] wanaripoti kwamba watu wazima wanaothibitisha madai ya AI mara nyingi zaidi na kwa njia nyingi zaidi pia huhukumu ukweli kwa usahihi zaidi katika kazi ya kuhakiki ukweli na chatbot, ikiwa ni pamoja na wakati chombo hakitatoi chanzo chochote kinachoweza kutumika. Kipimo chao kinatenganisha tabia ya kukagua na motisha ya kuelewa na tafakari juu ya matokeo ya AI, jambo linalowezesha utafiti wa urekebishaji kutofautisha mtumiaji anayekagua kama kawaida na yule anayekagua tu pale kazi inapofanya uthibitishaji uonekane muhimu.
+
+Kiwango cha ukubaliko ni muhtasari usiofaa wa chombo cha uamuzi, kwa sababu hakiwezi kutofautisha uegemeaji unaofaa na uaminifu wa kupindukia. [[appropriate-reliance-ai-advice-2023|Schemmer na wenzake (2023)]] wanafafanua uegemeaji unaofaa kama uegemeaji wa AI wa jamaa ukizidishwa na kama uamuzi wa uegemeaji ulikuwa sahihi, kisha wanaonyesha kile vipimo viwili hufanya chini ya maelezo: uegemeaji sahihi ulipanda kutoka 29.59% hadi 38.87% wakati kujitegemea kwa jamaa kulibaki 69.45%, hivyo chombo kiliboresha utofautishaji badala ya kuongeza heshima tu. Utafiti wa urekebishaji unaoripoti uaminifu pekee hukosa nusu ya dhana inayobeba gharama ya uamuzi usiofaa.
+
+Kinachosogeza uegemeaji kinaweza kuwa lebo badala ya hoja. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner na Schreck (2024)]] walitoa ushauri sawa chini ya lebo ya AI na lebo ya mtaalam katika mchezo wa uaminifu: ni utoaji wa AI pekee uliosogeza ushirikiano, washiriki waliufuata kinyume na imani zao zilizotajwa kuhusu mwenza, na mikono ya AI iliishia 22% chini ya udhibiti. Imani iliyotajwa haikuwa ndiyo iliyobadilika; chaguo ndilo lililobadilika, ndiyo sababu dodoso la uaminifu linaweza kukosa gharama ambayo uamuzi hubeba.
 
 ## Athari kwa mazoezi
 

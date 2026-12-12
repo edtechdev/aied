@@ -1,7 +1,7 @@
 ---
 title: Kujisalimisha kwa Kiakili
 created: "2026-10-13T09:52:00-04:00"
-updated: "2026-12-11T00:00:55-05:00"
+updated: "2026-12-12T18:20:46-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -57,10 +57,12 @@ Hakuna kati ya haya matatu ni kushindwa kama [[deskilling|kupoteza ujuzi]], amba
 | Construct | Swali la msingi | Mbinu ya kawaida ya madhara | Mahali unapopimwa |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|kupunguza mzigo wa kiakili]] | Ni kiasi gani cha kazi ya akili kimewekwa, na kimepimwa? | Mazoezi yaliyohamishwa: mwanafunzi anakwepa [[desirable-difficulties|msuguano wenye manufaa]] unaojenga ujuzi | RT na usahihi katika hali za kuwepo kwa zana dhidi ya kutokuwepo; paneli za muda wa majibu |
-| [[ai-misuse-learning-harm|Kutegemea kupita kiasi]] | Je, uwekaji ni sugu na haujapimwa badala ya kimkakati? | Upungufu wa ujuzi, kupotea kwa motisha na uwezo binafsi, deni la ujuzi | Vipimo vya kujitangaza, data ya kumbukumbu, utendaji kwenye kazi za uhamisho bila msaada |
+| [[cognitive-offloading|kutegemea kupita kiasi]] | Je, uwekaji ni sugu na haujapimwa badala ya kimkakati? | Upungufu wa ujuzi, kupotea kwa motisha na uwezo binafsi, deni la ujuzi | Vipimo vya kujitangaza, data ya kumbukumbu, utendaji kwenye kazi za uhamisho bila msaada |
 | Kujisalimisha kwa kiakili | Je, [[evaluative-judgment|hukumu ya kutathmini]] ya mwanafunzi mwenyewe inashirikiwa kabla jibu kukubaliwa? | Kukubali bila ukaguzi matokeo yasiyosahihi, uaminifu uliopanda, kupotea kwa uandishi | Majaribio ambapo ushauri wa AI ni sahihi dhidi ya wenye makosa; tabia ya kupuuza na uhakiki |
 
-Hivi vitatu vinakaa kwenye ngazi moja badala ya kubadilishana. Kupunguza mzigo mara nyingi huzaa matokeo; inageuka kuwa kutegemea kupita kiasi inapoacha kuwa kimkakati; kujisalimisha ni toleo ambalo hatua ya kutathmini inakosekana. Tofauti hizi zinatekelezwa kwa vitendo na nadharia pia: [[young-people-learning-generative-ai-rapid-review-2026|mapitio ya haraka ya Sydney]] ya makala 271 ya kimaanishi juu ya [[generative-ai|AI ya kizalishaji]] ya PreK-12 inaandaa tabia ya mwanafunzi katika makundi haya haya matatu — kujisalimisha, kupunguza mzigo, na [[agency|wakala]] — na inayasambaza katika vipimo vya kiakili, [[metacognition|metaji]] na kihisia. [[du-yuan-epistemic-dependence-2026|Du na Yuan (2026)]] wanakata mpaka ule ule kutoka upande mwingine: msaada wa zana unazalisha matokeo, msaada unaobeba hukumu unatoa *kigezo ambacho matokeo yanahukumiwa nacho*, na aina ya pili tu inaaminika kuhamisha kazi inayoendeleza utaalam. Vigezo vyao sita — kushindana, kurejeshwa, uhamisho, ufuatiliaji, uwajibikisho uliotawanywa, na wingi wa epistemolojia — ni uchanganuzi wa kujisalimisha badala ya kipimo cha matumizi.
+Ngazi yenyewe inafafanuliwa kwa [[cognitive-offloading|kupunguza mzigo wa kiakili]]: kupunguza mzigo mara nyingi huzaa matokeo, inakuwa kutegemea kupita kiasi inapoacha kuwa kimkakati, na kujisalimisha ni toleo ambalo hatua ya kutathmini inakosekana. Safu zilizo juu zinarekodi kinachobadilika katika kila hatua.
+
+Tofauti hizi zinatekelezwa kwa vitendo na nadharia pia: [[young-people-learning-generative-ai-rapid-review-2026|mapitio ya haraka ya Sydney]] ya makala 271 ya kimaanishi juu ya [[generative-ai|AI ya kizalishaji]] ya PreK-12 inaandaa tabia ya mwanafunzi katika makundi haya haya matatu — kujisalimisha, kupunguza mzigo, na [[agency|wakala]] — na inayasambaza katika vipimo vya kiakili, [[metacognition|metaji]] na kihisia. [[du-yuan-epistemic-dependence-2026|Du na Yuan (2026)]] wanakata mpaka ule ule kutoka upande mwingine: msaada wa zana unazalisha matokeo, msaada unaobeba hukumu unatoa *kigezo ambacho matokeo yanahukumiwa nacho*, na aina ya pili tu inaaminika kuhamisha kazi inayoendeleza utaalam. Vigezo vyao sita — kushindana, kurejeshwa, uhamisho, ufuatiliaji, uwajibikisho uliotawanywa, na wingi wa epistemolojia — ni uchanganuzi wa kujisalimisha badala ya kipimo cha matumizi.
 
 ## Maelezo ya Mifumo-Mitatu
 

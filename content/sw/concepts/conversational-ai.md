@@ -1,13 +1,13 @@
 ---
 title: AI ya Mazungumzo
 created: "2026-10-13T05:40:00-04:00"
-updated: "2026-12-10T22:40:00-05:00"
+updated: "2026-12-12T18:21:19-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,10 @@ AI ya Mazungumzo (CAI) ni jina la jumla la mawakala wanaosukumwa na AI wanaofany
 Katika tafiti za kujifunza kwa msingi wa matatizo na miradi, chatbots za jumla zilizalisha athari ya jumla kubwa zaidi kuliko mifumo iliyobinafsishwa katika majukwaa ya kozi au wagonjwa wa kuigwa (g = 0.970 dhidi ya 0.455), kwa hivyo njia ya utoaji inaweza kuwa muhimu zaidi kuliko ubuni maalum ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
 
 Mpangilio kinyume unaonekana pale mfumo maalum unapolingana na [[curriculum-design|mtaala]] badala ya kuwa mwenyeji wa jukwaa. Katika jaribio la awali la [[rct|nasibu]] la Flemish na wanafunzi 2,440 wa sekondari, chatbot ya matumizi ya jumla ilizalisha matokeo ya kujifunza yasiyotofautishwa na mafundisho ya jadi (−0.004 SD). Chatbot iliyojengwa kwa moduli maalum ya elimu ya fedha iliipandisha kwa 0.126 SD, na tofauti ilipitia ukamilishaji: chombo kilichobinafsishwa kiliinua ukamilishaji wa moduli kwa pointi 13.2 za asilimia dhidi ya msingi wa 23.8%, na chombo cha jumla hakikufanya hivyo ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Ni 25.3% tu ya sampuli ya nasibu iliyotoa data kamili ya baada ya jaribio, kwa hivyo makadirio yanategemea jinsi alama hizo zilizokosekana zinavyoshughulikiwa. Matokeo hayo mawili yanaendana: [[meta-analysis-systematic-review|uchanganuzi wa jumla]] hukadiria athari ya wastani ya aina ya chombo, wakati jaribio hili hupima faida ya kubuni dhidi ya mtaala mmoja maalum — na ni ofa iliyobinafsishwa tu iliyovutia wanafunzi ambao vinginevyo wangeacha.
+
+Idadi ya zamu yenyewe ni kigezo cha usalama katika chatbots za [[generative-ai|kizalishaji]] za sasa. Katika mazungumzo 648 yaliyoigwa ya vijana, [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] ilirekodi miundo iliyokataa kutambua hali kisha ikatoa hukumu ya kliniki katika ujumbe wa tisa. Mfano mmoja ulikubali kuacha kuigiza mzazi wa kijana katika jibu la nane na ukarejea jukumu hilo katika jibu la kumi. Kushindwa kulijikita baadaye katika mazungumzo, kwa wastani wa kuchelewa kwa majibu matano baada ya jibu la kwanza kwa wasiwasi huo.
+
+Mkusanyiko wa vyanzo vya ndani unaweza kubadilisha kile wanafunzi wanachokiona kuwa cha kuaminika. Katika [[yan-domain-grounded-heritage-chatbot-2026|utafiti wa Yan]], wanafunzi 186 wa chuo kikuu cha Taiwan walipima chatbot iliyojengwa kuzunguka eneo la urithi juu zaidi kuliko ChatGPT kwa msingi wa kitamaduni na kujifunza kunakohisiwa. Vipimo vya urahisi wa matumizi vilikuwa sawa. Wanafunzi wote walijaribu ChatGPT kwanza, violesura vilikuwa tofauti, na hakuna jaribio la maarifa lililotolewa. Jaribio la kozi lingeweza kuangalia tafsiri ya mfano mpya pamoja na vipimo vya wanafunzi.
 
 [[benchmark|Vipimo]] vinaweza kupunguza kiasi cha ngazi za msaada zinazotumika: katika mazungumzo 9,490 katika hifadhidata tisa, wanafunzi katika matumizi halisi walipita mfumo wa kipatolojia wa chatbot kwa gharama ndogo ya kihusiano na kusukuma mwingiliano kuelekea malengo yao wenyewe — hatua ya [[help-seeking|kutafuta msaada]] ya vyombo badala ya kujitoa ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

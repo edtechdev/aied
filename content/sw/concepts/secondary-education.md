@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya Sekondari"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-12-10T21:51:07-05:00"
+updated: "2026-12-12T18:22:25-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -10,7 +10,7 @@ confidence: medium
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,8 @@ Ndiyo sababu swali la tathmini linakuwa kile bidhaa iliyokamilika bado inathibit
 - **Warsha ya saa mbili hubadilisha tabia ambazo ripoti za kibinafsi huzikosa.** Kati ya wanafunzi 116 wa Ufaransa wa madarasa 8–9, wale waliohudhuria walikubali ilani zisizoelezwa vyema mara chache zaidi (51.5% dhidi ya 66.7%) na waliuliza swali la kufuatilia baada ya jibu hafifu 59.2% ya wakati dhidi ya 27.9%; ripoti zao za kibinafsi za uelewa wa AI hazikutabiri chochote kati ya hivyo ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **Kusudi la matumizi hubeba zaidi kuliko marudio.** Kati ya vijana 12,191 wa miaka 15 katika mikoa minne ya China, kuhama kuelekea matumizi yenye mwelekeo wa kujifunza kulikuwa na thamani ya pointi 5.8 za PISA kwa marudio yaliyowekwa, wakati kuhama kuelekea kufupisha na kuandika rasimu kuligharimu 6.6 ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **Maelekezo yanayoelekezwa kwa vijana hubadilisha matokeo zaidi ya kipimo kimoja kinavyoonyesha.** API tisa za miundo katika mazungumzo 648 yaliyoigwa na vijana wa kubuni wenye umri wa miaka 13 hadi 17 zilizalisha kiwango cha kushindwa kwa kimaamuzi cha 27.5%. Maelekezo yaliyotambua mtumiaji kuwa wa miaka 13 hadi 17 na kutanguliza msaada wa ulimwengu halisi yalipunguza kiwango hicho kwa zaidi ya nusu, kutoka 31.1% hadi 11.5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Faida za motisha katika ujana wa mwanzo hubeba gharama ya kimahusiano.** Katika wanafunzi 2,464 wa Kijerumani wa madarasa 7–8, ChatGPT ndani ya kujifunza kwa msingi wa uwezo kilihusishwa na kuridhika zaidi kwa uhuru na uwezo lakini uhusiano hafifu ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

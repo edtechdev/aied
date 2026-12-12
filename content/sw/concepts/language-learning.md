@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Kujifunza Lugha
 created: "2026-10-13T14:22:00-04:00"
-updated: "2026-12-10T21:56:11-05:00"
+updated: "2026-12-12T18:23:18-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Ubora wa ubunifu, si marudio ya matumizi, ulibeba athari ya motisha katika mwali
 **Mafundisho ya sarufi ya GenAI hufanya kazi kupitia marekebisho, si maoni.** Katika jaribio la nusu la wiki kumi na wanafunzi 88 wa EFL wa Ethiopia, mizunguko ya rasimu–ilani–tafakari–rekebisha ilipandisha sarufi (η² = 0.499) na uandishi kwa ujumla, na alama za maudhui zilipanda ingawa ilani ilizuia maoni ya maudhui ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa na Abo, 2026]]).
 
 Wanafunzi wanaotumia chatbot ile ile hawadhibiti kujifunza sarufi kwa njia ile ile. Katika moduli ya wiki 10 ya DeepSeek na wanafunzi 55 wa shahada ya kwanza wa EFL wa Kichina, wasifu tatu wa kiakili-motisha ulizalisha mitandao tofauti ya mikakati: kundi lenye mzigo mkubwa wa maana liliendesha mzunguko funge wa wazi–ufuatiliaji–ficho–maoni, kundi lenye mzigo mkubwa lilijirudia kati ya mazoezi ya ficho na maoni ya marekebisho, na kundi dogo lenye mzigo mdogo lilibaki katikati ya upangaji ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). Waandishi wanapendekeza ukaguzi mfupi wa ugumu unaohisiwa na kuridhika kwa hitaji ili kuamua ni wanafunzi gani wanahitaji utaratibu wa ilani wenye muundo zaidi.
+
+Mapitio ya upeo ya masudio 263 yaliyoorodheshwa katika SSCI kuhusu mawakala wa AI kwa kujifunza lugha yanaona matokeo yakiongezeka kwa kasi baada ya 2023 na kuhama kutoka mifumo ya mazungumzo na wakufunzi wenye akili kuelekea mawakala wa kizalishaji wanaoelekezwa kwenye maoni ([[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra na Jaliliy]]). Masudio ya ubuni na maendeleo yanazidi yale ya majaribio 172 dhidi ya 99, na Kiingereza kinatawala lugha zilizosomwa kwa rekodi 219. Uwanja unaandika zana zake kwa ukamilifu zaidi kuliko kujifunza kwake.
 
 ## Mabadiliko kwa walimu wa lugha
 

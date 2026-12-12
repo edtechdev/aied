@@ -1,7 +1,7 @@
 ---
 title: Kubuni Mtaala
 created: "2026-10-13T05:36:00-04:00"
-updated: "2026-12-10T22:38:56-05:00"
+updated: "2026-12-12T18:26:30-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Utangulizi
 
 Kubuni mtaala hushughulikia *nini* cha elimu katika ngazi ya programu, kikikamilisha [[learning-design|muundo wa kujifunza]] ambayo hushughulikia *jinsi* katika ngazi ya kozi. Makala katika hifadhi hii ya maarifa yanachunguza jinsi AI inavyobadilisha mitaala katika taaluma mbalimbali — kutoka uhandisi wa programu hadi usanifu hadi elimu ya kijani — na jinsi waelimishaji wanavyobuni mitaala yanayoingiza ujuzi wa AI bila kutoa misingi ya taaluma.
+
+Usanifu wa maendeleo ya kozi unaosaidiwa na AI hurekodi maamuzi yapi yalitoka kwa mwalimu, yapi kwa mfano, na ushahidi upi kila moja lilitegemea ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Nguzo yake ni kwamba asili ya maamuzi, si ubora wa matokeo, ndiyo hupungua pale mfano unapogusa matokeo, nyenzo na tathmini kwa mfuatano. Makala inaripoti ubuni huo na haijaribu kwa uwazi iwapo unaboresha kozi.
 
 ## Mada kuu za utafiti
 

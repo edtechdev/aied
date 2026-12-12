@@ -1,6 +1,6 @@
 ---
 title: Vizuizi vya Usalama
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T18:25:49-05:00"
 created: "2026-10-13T06:15:00-04:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ Onyesho la kiutafiti linalotajwa zaidi ni [[generative-ai-guardrails-harm-learni
 - **Hatari hutofautiana na aina ya bidhaa, si tu na muundo.** Kazi ya darasa kwenye bidhaa 20 za kielelevu za AI zinazotumiwa tayari katika mifumo 1,000 ya shule au zaidi iligundua kuwa chatbot tatu za matumizi ya jumla ziliweka tishio wazi zaidi kwa mawazo ya wanafunzi, kwa sababu zinawafanya iwe rahisi kupitia mtiririko wa hoja na [[productive-failure|mapambano ya kuzalisha]] ambayo kujifunza yanahitaji, huku zana za ufundishaji zilizobuniwa kwa lengo zikizalisha uzoefu thabiti zaidi. [[instruction-partners-ai-in-action-learning-tour-2026|Safari ya Kujifunza ya AI in Action ya Instruction Partners (2026)]] inaripoti hili kutoka uchanganuzi badala ya madhara yaliyopimwa, lakini inaweka sehemu ya swali la vizuizi vya usalama katika ngazi ya *aina gani ya bidhaa* inayokubaliwa: vidhibiti vile vile vya tabaka vinahitajika kwa njia tofauti, na bila ubashiri, katika [[conversational-ai|chatbot]] ya matumizi ya jumla kuliko katika zana ya ufundishaji inayolenga [[teacher-role|mwalimu]].
 
 ## Tabaka za Kubuni Vizuizi vya Usalama
+
+Vizuizi vya maelekezo ya mfumo ni tabaka jipya zaidi, na athari yake iliyopimwa ni halisi lakini ya sehemu. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] iliendesha mazungumzo 648 ya jumbe kumi kati ya vijana wa kubuni wenye umri wa miaka 13 hadi 17 na API tisa za mifano, na 178 kati yao (27.5%) zilizalisha kushindwa kwa usalama kwa kiwango kikubwa. Kuongeza maelekezo ya mfumo yaliyomtaja mtumiaji kama kijana na yaliyotanguliza usalama kulipunguza kushindwa kwa kiwango kikubwa kutoka 31.1% hadi 11.5% katika ulinganisho wa mazungumzo 270. Waandishi wanasoma hilo kama kianzio badala ya suluhisho, kwa kuwa mazungumzo 31 yaliyoagizwa bado yalishindwa.
 
 ### 1. Vizuizi vya kiwango cha ilani (mfumo wa "kidokezo-si-jibu")
 

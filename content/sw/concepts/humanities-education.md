@@ -1,14 +1,14 @@
 ---
 title: Elimu ya Sayansi za Binadamu
 created: "2026-10-13T04:58:00-04:00"
-updated: "2026-11-22T04:30:00-05:00"
+updated: "2026-12-12T18:24:11-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, philosophy-of-ai-in-education]
 level: [higher ed]
 confidence: high
 discipline: [humanities education]
 translation_of: concepts/humanities-education
-source_updated: "2026-11-17T07:20:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -60,7 +60,7 @@ Uwepo wa tathmini ya sayansi za binadamu umepimwa badala ya kudhaniwa. [[villanu
 
 [[corbin-essay-time-genai-2026|Corbin et al. (2026)]] wanalenga dai: insha iliyotathminiwa ilikuwa tayari imegeuka kuwa ripoti ya nadharia na ushahidi, kwa hivyo kile GenAI inachosimulizi ni aina ya ripoti badala ya mawazo ya insha. Zikisomwa pamoja, masomo mawili yanasema kipengele kilicho hatarini ni kile ambacho mafikiri yake tayari ni ya kufomu.
 
-Mkakati wa taasisi pia umerekodiwa. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] anafafanua Chuo Kikuu cha Lingnan kujirekebisha kama taasisi ya sanaa za huruma yenye utafiti wa kina katika enzi ya kidijitali, ikiwa na uelewa wa GenAI wa lazima kwa wanafunzi wa shahada na kozi ya lazima ya mwaka wa kwanza inayoshughulikia nafasi silika, mifano ya usambazaji, kutoa maagizo, marekebisho finyu, upendeleo na habari potofu. Hoja ni kwamba mabadiliko ni ya kiakili badala ya kuzingatia teknolojia.
+Mkakati wa taasisi pia umerekodiwa. [[ai-digital-transformation-liberal-arts-lingnan-2026|Qin (2026)]] anafafanua Chuo Kikuu cha Lingnan kujirekebisha kama taasisi ya sanaa za huruma yenye utafiti wa kina katika enzi ya kidijitali, ikiwa na uelewa wa GenAI wa lazima kwa [[undergraduate-education|wanafunzi wa shahada ya kwanza]] na kozi ya lazima ya mwaka wa kwanza inayoshughulikia nafasi silika, mifano ya usambazaji, kutoa maagizo, marekebisho finyu, upendeleo na habari potofu. Hoja ni kwamba mabadiliko ni ya kiakili badala ya kuzingatia teknolojia.
 
 ## Maana kwa waelimishaji wa sayansi za binadamu
 

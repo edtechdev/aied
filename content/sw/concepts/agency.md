@@ -1,7 +1,7 @@
 ---
 title: Wakala wa Mwanafunzi
 created: "2026-10-13T06:15:00-04:00"
-updated: "2026-12-10T21:56:45-05:00"
+updated: "2026-12-12T18:17:50-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -149,6 +149,8 @@ Mfumo unaohusiana kwa karibu ni **wakala pamoja wa maarifa** ([[du-yuan-epistemi
 ## Ushahidi wa hivi karibuni
 
 Utafiti wa kina wa 2026 wa walimu 30 wa EFL wa Kichina unaongeza maelezo ya kiwango cha kipindi: wakala ulihifadhiwa pale walimu walipobakiza mamlaka ya tathmini na ya maamuzi huku wakikabidhi kazi ya kizalishaji, na ulidhoofika pale walipokubali pato ambalo mantiki yake hawakuweza kuihalalisha. Marudio ya matumizi hayakutabiri mtindo huo; watumiaji wa kila siku walieleza njia zote mbili. Utafiti unatofautisha maamuzi yanayosaidiwa na AI (mwalimu anaweza kueleza chaguo) na maamuzi yanayoongozwa na AI (mantiki inafuata pato la mfano), jambo linaloimarisha akaunti ya wakala kama mamlaka badala ya uhuru. Ona [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Uwekaji kodi wa ushirikiano wa masimulizi ya wanafunzi 19 wa elimu ya juu kuhusu kazi na AI ya kizalishaji uligundua mwingiliano unaoongozwa na mwanafunzi ukiwa mkuu: kauli 397 kati ya 602 zilieleza mwanafunzi akibuni kazi na kushauriana na mfano, dhidi ya 148 ambapo mfano uliongoza na vipindi 57 vya ushirikiano ([[porat-learner-genai-partnership-2027|Porat et al.]]). Mtindo upi uliojitokeza ulifuata mahitaji ya kazi zaidi kuliko mwanafunzi, hivyo uongozi wa kazi ulihama pamoja na kazi badala ya mtu.
 
 ## Dhana Potofu za Kawaida
 

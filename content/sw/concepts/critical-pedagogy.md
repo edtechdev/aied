@@ -1,7 +1,7 @@
 ---
 title: Mbinu za Kufundisha za Ujuzi Mahususi
 created: "2026-10-13T06:20:00-04:00"
-updated: "2026-12-11T00:00:55-05:00"
+updated: "2026-12-12T18:25:56-05:00"
 type: concept
 foundations: [agency, ai-literacy, critical-thinking, reducing-ai-misuse]
 pedagogy: [critical-pedagogy]
@@ -9,7 +9,7 @@ ethics: [equity-in-ai-education, ethics]
 confidence: high
 connected_resources: [pressing-prompts]
 translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ Mbinu za kufundisha za ujuzi mahusisi ni tofauti na [[critical-thinking|ufikiri 
 
 - **Kumpinga AI kama mazoezi ya ujuzi mahusisi.** Ujuzi Mahususi wa AI (CAIL) unaweza kujumuisha "kumpinga AI" — msimamo unaokataa kuepukika na teknosolojia ya mazungumzo yanayotawala, na badala yake hulima [[agency|wakala wa mwanafunzi]] ya pamoja kupitia mbinu za kufundisha za mazungumzo na za ushirikiano ([[collaborative-learning|za ushirikiano]]) zinazobuni mustakabali mbadala.([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
 
-- **Uandishi wa [[multimodal|AI ya modaliti nyingi]] [[writing-education|uchanganyiko]] kama mbinu ya kufundisha ya ujuzi mahusisi wa AI.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] wanarekodi kipimo cha darasa ambapo wanafunzi 22 wa darasa la kumi na moja walitengeneza matangazo ya huduma ya umma ya video kuhusu maswali ya [[ethics|maadili]] ya AI ya chaguo lao, wakitafsiri ufuatiliaji, ridhaa ya data ([[privacy|ridhaa ya data]]) na shutuma ya algoriti katika filamu za sekunde 90 hadi dakika 3 zilizojengwa kutoka sauti, picha, maandishi na miili yao wenyewe. Ikionekezwa na Ujuzi wa Binadamu-Mashine Mahususi Baada ya Mwanadamu, kazi inaonyesha msimamo wa kisiasa katika mazoezi: katika filamu zote saba madhara yalitokana na uwajibikisho wa binadamu-mashine ulioungwa pamoja badala ya zana mbaya, na wanafunzi walifunga kwa [[agency|wakala wa mwanafunzi]] — "suluhisho liko mikononi mwetu" — hata mmoja alipopinga kuwa vijana "hawana aina yoyote ya uaminifu." Waandishi wanadai kuwa uandishi wa kibunifu na wa ushirikiano ([[collaborative-learning|wa ushirikiano]]) yenyewe ni aina ya ujuzi mahusisi wa AI, na kuwa dodoso za ujuzi wa AI zilizopo na mifumo ya uwezo, ambayo inadhani utendaji unaoweza kupimwa binafsi, inatenga hiyo kwa mpangilio.
+- **Uandishi wa [[multimodal|AI ya modaliti nyingi]] [[composition|uchanganyiko]] kama mbinu ya kufundisha ya ujuzi mahusisi wa AI.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] wanarekodi kipimo cha darasa ambapo wanafunzi 22 wa darasa la kumi na moja walitengeneza matangazo ya huduma ya umma ya video kuhusu maswali ya [[ethics|maadili]] ya AI ya chaguo lao, wakitafsiri ufuatiliaji, ridhaa ya data ([[privacy|ridhaa ya data]]) na shutuma ya algoriti katika filamu za sekunde 90 hadi dakika 3 zilizojengwa kutoka sauti, picha, maandishi na miili yao wenyewe. Ikionekezwa na Ujuzi wa Binadamu-Mashine Mahususi Baada ya Mwanadamu, kazi inaonyesha msimamo wa kisiasa katika mazoezi: katika filamu zote saba madhara yalitokana na uwajibikisho wa binadamu-mashine ulioungwa pamoja badala ya zana mbaya. Wanafunzi bado walifunga kwa [[agency|wakala wa mwanafunzi]], mmoja akisema suluhisho liko mikononi mwetu. Mshiriki mmoja alipinga, akidai kuwa vijana "hawana aina yoyote ya uaminifu." Waandishi wanadai kuwa uandishi wa kibunifu na wa ushirikiano ([[collaborative-learning|wa ushirikiano]]) yenyewe ni aina ya ujuzi mahusisi wa AI, na kuwa dodoso za ujuzi wa AI zilizopo na mifumo ya uwezo, ambayo inadhani utendaji unaoweza kupimwa binafsi, inatenga hiyo kwa mpangilio.
 
 - **Kugawa upya mamlaka ya ujuzi.** Kujifunza AI kwa msingi wa jamii kunaweka mahusiano ya mwanafunzi na AI ([[student-engagement|mahusiano ya mwanafunzi na AI]]) katika njia za kujua za mwanafunzi zinazotokana na maisha na jamii, kukipiga kakitu kuwekwa kwa mifumo ya AI kama vyanzo vya maarifa vya kuaminika.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) Hii inajumuisha [[llm-training-and-fine-tuning|urekebishaji mahususi]] wa ujuzi, ugawanyaji wa mamlaka, na ubinifu wa hali ([[situated-learning|ulinzi wa hali]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Mbinu za Utafiti katika AIED
 created: "2026-10-13T06:00:00-04:00"
-updated: "2026-12-10T23:01:35-05:00"
+updated: "2026-12-12T18:22:28-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -139,7 +139,7 @@ Zaidi ya familia kuu, hifadhi ya maarifa hutumia miundo ya **[[longitudinal-rese
 Mbinu ya Delphi ni mbinu iliyopangwa ya kuweka **mkataba wa wataalam** kwenye swali ambapo jibu bado halijulikani kwa njia ya kiutafiti — mara nyingi ikitumiwa katika hifadhi ya maarifa kuendeleza mifumo, orodha za uwezo, na ufafanuzi ambao wataalam na watafiti wanaweza kukubaliana. Katika utafiti wa Delphi, jopo la wataalam linajibu mizunguko ya mfululizo ya dodoso; baada ya kila mzunguko, muhtasari bila majina ya majibu ya kikundi hurejeshwa, na wataalam wanarekebisha majibu yao hadi kikundi kinakubaliana (kwa kawaida kufafanuliwa na kizingiti kilichowekwa mapema, mfano, 75%). Ni njia ya kujenga uhalali wa dhana na mkataba wa kitaalamu kupitia mashauriano ya kurudia, bila majina, badala ya dodoso moja au kura.
 
 - **Nguvu:** huzalisha mkataba kutoka kwa jopo la wataalam wenye utofauti bila shinikizo la vikundi la ana kwa ana (kutokujulikana kunapunguza athari za utawala); inafaa kwa kufafanua dhana, uwezo, na mifumo wakati hakuna kipimo kilichothibitishwa; mizunguko ya kurudia inaruhusu wataalam kuboresha na kukubaliana; inatimiza pale majaribio kamili au sampuli kubwa hazipatikani.
-- **Mapungufu:** mkataba unaakisi hukumu ya wataalam, si ushahidi wa kiutafiti — unaweka makubaliano, si athari; matokeo hutegemea [[writing-education|muundo]] wa jopo na kizingiti cha mkataba (cha kibinafsi); inaweza kuwa polepole kati ya mizunguko mingi; hukumu ya jopo moja inaweza kushindwa kuwa ya kijumla.
+- **Mapungufu:** mkataba unaakisi hukumu ya wataalam, si ushahidi wa kiutafiti — unaweka makubaliano, si athari; matokeo hutegemea muundo wa jopo na kizingiti cha mkataba (cha kibinafsi); inaweza kuwa polepole kati ya mizunguko mingi; hukumu ya jopo moja inaweza kushindwa kuwa ya kijumla.
 - **Mifano:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|utafiti wa mfumo wa SAIL]] (mizunguko mitatu, wataalam 17, kuboresha viwango vya uwezo wa ujuzi wa AI), [[hcap-human-centric-ai-pedagogy-framework-2026|utafiti wa mfumo wa HCAP]] (mizunguko mitatu, walimu 30, kufafanua uwezo 25 wa mwalimu wa AI), [[ai-literacy-heptagon-2026|Heptagon ya Ujuzi wa AI]] (iliyotumia mchango/mkataba wa wataalam kandanda ya mapitio ya PRISMA), na.
 
 Delphi mara nyingi huunganishwa na mbinu zingine — mfano, mkataba wa wataalam unaweza kutumika kuthibitisha mfumo (kama katika SAIL na HCAP) ambao kisha hupimwa au hutekelezwa kupitia utafiti unaotegemea ubini au masudio ya dodoso. Inakaa kandanda ya mbinu za ubora na za hukumu ya wataalam na inachangia [[educational-measurement|uhalali]] wa vyombo vilivyo na msingi wa mfumo.

@@ -1,7 +1,7 @@
 ---
 title: Fikra za Kihesabu
 created: "2026-10-13T05:06:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T18:30:07-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -67,16 +67,18 @@ Ni pia kikoa ambapo tathmini huvunjika kwanza. [[llm-computational-thinking-phys
 Matokeo ya vitendo ni tatizo la ubuni wa rubric, si tatizo la mfano. Pendekezo lao ni kuandika upya rubric ili kutambua vipengele vya mfumo viwe na alama tofauti na kuelezea jinsi vipengele hivyo vinavyoingiliana, na kusoma makubaliano ya chini ya kiotomatiki kwenye dhana iliyounganishwa kama ishara ya kurekebisha chombo badala ya kuachia ubainishaji. Hilo ndilo hatua ile ile utafiti wa [[rubrics|rubric]] unafikia kutoka upande wa upimi: chombo, si mfano, ndicho kinachosawazisha.
 
 Dhana hii inasafiri zaidi ya fizikia. [[muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026|Muñiz na Castro Samayoa (2026)]] wanaita fikra za mifumo moja ya uwezo ambao Aoun anauita *robot-proof* — fikra za uchunguzi, fikra za mifumo, na uvumi wa kitamaduni — zile mazoezi yanayojenga na ukabidhi haujengi. [[huang-ai-literacy-vocational-problem-solving-2026|Huang na wenzake (2026)]] wanalenga dhana yao wenyewe ya "kufikiri kwa mifumo" dhidi yake, wakichukulia yao kama kipimo chembamba cha pande nne (kuunda, kufikiri, kutoa kipaumbele, kuunganisha) na wakikataa kwa wazi kuiita fikra za mifumo kwa maana pana. Na [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez, Govea na Valencia-Silva (2026)]] wanaonya kuwa ushiriki si fikra za mifumo — tofauti ambayo ina maana wakati rubric inatumika kuthibitisha umahiri ambacho haujaandikwa kupima.
-
 ## CT na mabadiliko kutoka watumiaji wa AI hadi wazalishaji, waumbaji, na wabunifu
 
 Lengo kuu la CT katika zama ya AI ni kusogeza wanafunzi na wakufunzi zaidi ya *matumizi yasiyo na bidii* ya matokeo ya AI kuelekea *kuunda, kujenga, na kubuni* na na kwa AI — mpango unaoambatana CT na mafunzo ya ujenzi (kujifunza kwa kutengeneza). Makala zilizounganishwa za hifadhi ya maarifa zinazidi kufanya mabadiliko huu ya mzalishaji/mwumbaji/mbunifu kuwa wazi. [[ai-writes-code-student-writes-model-2026|Utafiti wa uandishi wa mfano]] unafafanua upya kujifunza kwa ujenzi na GenAI kama mchakato unaopimika wa "uandishi wa mfano" — wanafunzi wanaandika, wanarekebisha hitilafu, na wanazidi kwenye mifano ya AI badala ya kutumia tu kanzi au majibu yanayotengenezwa na AI. [[code-to-learn-genai-artifact-construction-2026|Mfumo wa CtL-GenAI]] unafanya hivi kama [[constructivist|ujenzi]] kwa zama ya GenAI, ukitendea vitu wanavyovijenga wanafunzi na AI kama injini ya maendeleo ya CT. [[computational-thinking-ai-agent-creation|CT kupitia uundaji wa mawakala wa AI]] unaonyesha kuwa kubuni, si kutumia tu, mawakala wa AI huzoeza kugawa, kuchukua, na fikra za algorithmi moja kwa moja.
 
 Ushahidi mpya wa meta unakoleza picha hii. [[astor-computational-thinking-meta-review-2026|Mapitio ya meta ya mapitio 128 ya kimfumo ya CT]] yanapata uwanja unakusanyika kwenye ufafanuzi mmoja wa CT kama fikra na miundo ya kuchukua inayotumia hatua za kihesabu na algorithmi kutatua matatizo — hasa aina ya ujenzi wa mfano (badala ya matumizi ya majibu) ambayo mafunzo yanayoelekea uzalishaji yanadai. [[tsingidou-ct-robotics-kindergarten-2026|Utafiti wa roboti wa CT chekechea]] unaonyesha kuwa hata wanafunzi wa utotoni wanakuwa wazalishaji kupitia ujenzi unaotegemea mchezo na roboti, ukitumia mafunzo yanayotegemea matatizo, [[storytelling-in-education|hadithi]], na ngazi za msaada — hatua ya kwanza ya maendeleo kuelekea kuona teknolojia kama kitu kinachojengwa, si kinachotendewa tu. Na [[solving-vs-evaluating-genai-solutions|utafiti wa tathmini na uchunguzi]] unaonyesha kuwa CT inaweza kuzoezwa kupitia kuhukumu na kurekebisha hitilafu za suluhisho za AI zenye kasoro — msimamo wa mzalishaji kuelekea matokeo ya AI unaopinga mtego wa matumizi yasiyo na bidii.
 
-Kutumia tena mifano ya wengine ni sehemu ya msimamo wa mzalishaji: kutekeleza mfano wa AI uliochapishwa — kuchagua, kusakinisha, kuendesha, na kuthibitisha — kinaweza kufundishwa kama ujuzi unaojifunza na wenye muundo, wenye njia mbadala kwa kila kushindwa kunakotarajiwa, na wanafunzi watatu wa [[chemistry-education|kemia]] ya BSc bila uzoefu wa programu walirudia na kupanua mfano wa utabiri wa enzymu-substrate ndani ya miezi minne ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
-
 Matokeo ya vitendo ni kuwa mafunzo ya CT yanapaswa kubuniwa ili wanafunzi *watengeneze vitu na AI* — kuandika mifano, kujenga mawakala, kujenga vitu, na kuchunguza matokeo ya AI — badala ya kupokea suluhisho zilizokamilika. Hii inatiwa moyo zaidi CT na inajenga [[ai-literacy|ujuzi wa AI]] kama ya kushiriki na ya ubunifu badala ya ya dhana tu. Walimu, kwa upande wao, wanahitaji msaada wa kusogeza kutoka kutumia zana za AI hadi kubuni shughuli za mafunzo zinazoimarishwa na AI (angalia [[teacher-role|kufundisha]] na [[professional-training|kujifunza kazini]]).
+
+
+Tofauti ya CT 1.0 / CT 2.0 ni ukaguzi wa ubuni kwa kozi kama hizo. Muundo wa Tedre na wenzake wa 2021 unabakiza msingi wa kanuni — uchukuaji, ugawaji, algorithmi — na kuongeza mazoezi yanayoendeshwa na data: kusafisha na kuweka lebo data, kisha kufunza mfano kwa kusudi fulani. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya na wenzake (2026)]] walijenga moduli ya mafunzo ya walimu ya wiki tano inayoshughulikia nusu zote mbili katika shughuli kumi — Scratch na Zoombinis, roboti ya Finch, AI for Oceans ya Code.org, Teachable Machine, mijadala ya maadili — na ilipandisha kwa kiasi kikubwa imani ya walimu 39 wa awali wa shule za msingi katika kufundisha AI huku ikiacha tambarare imani yao kuwa kufundisha hubadilisha matokeo ya wanafunzi. Kuzalisha mfano na kumfundisha mtu mwingine kuzalisha mmoja ni uwezo tofauti, na moduli inaweza kutoa wa kwanza bila kugusa wa pili.
+
+Kutumia tena mifano ya wengine ni sehemu ya msimamo wa mzalishaji: kutekeleza mfano wa AI uliochapishwa — kuchagua, kusakinisha, kuendesha, na kuthibitisha — kinaweza kufundishwa kama ujuzi unaojifunza na wenye muundo, wenye njia mbadala kwa kila kushindwa kunakotarajiwa, na wanafunzi watatu wa [[chemistry-education|kemia]] ya BSc bila uzoefu wa programu walirudia na kupanua mfano wa utabiri wa enzymu-substrate ndani ya miezi minne ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 
 ## Mwongozo wa vitendo
 

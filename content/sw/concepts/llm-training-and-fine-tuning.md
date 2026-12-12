@@ -13,7 +13,8 @@ confidence: high
 methods: [benchmark]
 ethics: [pedagogical-safety]
 translation_of: concepts/llm-training-and-fine-tuning
-source_updated: "2026-11-29T02:35:00-05:00"
+source_updated: "2026-12-09T10:20:00-05:00"
+updated: "2026-12-12T18:21:24-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -80,6 +81,7 @@ Mtindo huo unajirudia kwenye kazi tofauti sana:
 - **Uotomatiki wa kuchagua.** Ujasiri ulikuwa kiashiria cha kuaminika cha kosa la kupima alama (β = −0.602, p < .001). Kuelekeza majibu yasiyo na ujasiri wa **20%** kwa uhakiki wa binadamu kulisogeza mfano wa GPT-3.5 uliorekebishwa kutoka r = 0.781 hadi **r = 0.822** (RMSE 0.5990 → 0.5544) huku ikipunguza kazi ya kupima kwa mkono kwa takriban **80%** ([[know-when-to-trust-ai-scoring-reliability-2026|Organisciak and Acar, 2026]]). Urekebishaji mahususi hapa hauchukui nafasi ya binadamu; inafanya uangalifu wa binadamu kuwa na gharama nafuu.
 - **Kupima dhana ambazo vingine ungepima kwa mkono.** Transfoma za Kihungari zilizorekebishwa (hubert-base-cc, PULI-BERT-Large) zililinganishwa na vipimo vya TF-IDF na embeddings za Qwen3 kwa kupima alama [[reflection|uandishi wa tafakari]] katika [[teacher-education|mafunzo ya walimu]] ([[reflection-level-classification-hungarian-essays-2026|Csibi et al., 2026]]), na mfano wa mtandaoni [[multimodal|wenye njia nyingi]] uliorekebishwa (uliotokana na Qwen3.5) ulionyesha kuwa unaweza kujenga upya mikondo ya sifa za kitu kwa maswali ya chaguo nyingi, ukijifunza mitindo ya majibu yaliyoandikwa katika mikondo ya 3PL na MCM badala ya kuambiwa ([[multimodal-item-parameter-estimation-2026|Ormerod and Kim, 2026]]).
 - **Data iliyopangwa kwa [[curriculum-design|mtaala]] ni nafuu kwa sampuli.** Chini ya bajeti iliyolinganishwa ya takriban sampuli 2,300, urekebishaji mahususi kwa jozi za swali na jibu zilizotokana na [[knowledge-graph|grafu ya maarifa]] ya K-12 ya vitabu vya People's Education Press ulishinda vipande vya ukubwa sawa vya korpora nane kuu za maelekezo, na faida zilihamishwa zaidi ya masomo yaliyofunzwa, ushahidi kwamba muundo wa mtaala ndio unaotofautisha data ya mafunzo ya kielimu ([[liang-k12-kgraph-curriculum-knowledge-graph-2026|Liang et al. (2026)]]).
+- **Mafunzo ya ustahimilivu hurudisha sehemu ya pengo la matumizi, si yote.** Mafunzo ya kujipanga juu ya majibu ya mfano yenyewe yaliyothibitishwa pamoja na nakala zilizoharibiwa kwa njia ya sanisi yalirejesha pointi 7.0 hadi 9.0 kati ya pengo la wastani la pointi 33.9 kati ya picha safi na picha zilizopigwa za kazi za nyumbani, kwa gharama ya pointi 2 hadi 3 za usahihi wa picha safi ([[gao-homework-in-the-wild-mllm-perception-2026|Gao et al., 2026]]). Kufunza kuelekea usambazaji ambao mfano utakutana nao kwa kweli kunafaa kufanywa, lakini biashara hiyo ni wazi badala ya bure.
 
 ## Marekebisho yanayoboresha ufanisi wa vigezo kwa vitendo
 

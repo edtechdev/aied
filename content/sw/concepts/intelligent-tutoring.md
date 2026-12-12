@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Ufafanuzi wa Akili Bandia
 created: "2026-10-13T06:30:00-04:00"
-updated: "2026-12-10T22:25:00-05:00"
+updated: "2026-12-12T18:25:49-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -194,6 +194,8 @@ Ufafanuzi wenye ufanisi unahitaji kubadilika kwa kuendelea: [[zhang-tutormoments
 **Ujuzi wa msingi wa kusoma na kuandika unaongeza kiwango cha ubora mahususi kwa lugha.** Mwongozo wa 2026 wa Fab AI kwa wafafanuzi wa kusoma wa AI unabainisha nguzo mbili — maudhui na hazina ya maarifa, na mfululizo wa kufundisha — katika nyanja nane, kutoka usahihi wa sauti–ishara hadi kurekebisha msaada, huku ukibainisha kuwa ushahidi mwingi unatoka kwa ufafanuzi wa binadamu ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo na Davidson, 2026]]).
 
 **Makadirio ya umahiri hurithi kile mfano unachoacha nje.** Ufuatiliaji wa maarifa wa Bayesian kwenye kumbukumbu za miaka miwili za MATHia kutoka kwa wanafunzi 8,549 ulifuatilia pengo halisi la umahiri wa jibu la kwanza kati ya wasomaji wanaoanza na wasio wanaoanza, .687 dhidi ya .776, na ulitabiri takribani pengo lile lile ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar na wenzake, 2026]]). Vipimo vya jumla vya haki vilionekana vyepesi, na usawa wa kitakwimu ukiwa -0.077, lakini ujuzi mmoja mmoja kama kutumia vielelezo ulizalisha mapengo ya utabiri ya 26%. Mfano wa ufuatiliaji wa maarifa haukuunda udhaifu; uliiga ugumu wa kusoma ambao haukuwa umewekwa ndani yake, jambo linalotosha kufanya mfululizo wa mazoezi kuwa mbaya kwa wanafunzi hao.
+
+Masomo ya mazungumzo yaliyozalishwa kwa LLM na sauti ya kubadilisha maandishi kuwa usemi yalionyeshwa katika miundo mitatu — mwalimu–mwanafunzi, mwanafunzi–mwanafunzi na mwalimu–mwalimu — kwa wanafunzi 222 wa mwaka wa kwanza wa shule ya sekondari ([[watanabe-dialogue-format-learner-characteristics-2026|Watanabe na wenzake]]). Mwingiliano na sifa za mwanafunzi ulionekana kwa motisha pekee; makadirio ya ufahamu hayakutofautiana kwa muundo, na hakuna kipimo cha lengo au cha kuchelewa kilichochukuliwa. Muundo hufanya kazi kama kigezo cha ubuni badala ya kanuni ya kuoanisha.
 
 Tafiti mbili mpya zinajaribu nani anadhibiti wakati wa msaada, na hakuna inayopata ushindi rahisi. Katika jaribio lililodhibitiwa na wanafunzi 90, uanzishaji wa mfafanuzi kwa kupanga hakutoa faida ya wastani juu ya msaada wa kuitikia (.14 dhidi ya .13 ukuaji wa ustadi wa CT kwenye upangaji wa msimbo bandia, p = .81) na uliingiliana vibaya na ustadi wa awali (β = −0.48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). Sera ya kujifunza kwa nguvu iliyoamua lini wanafunzi wanaweza kufungua LLM ilipata 5.11 kwenye mtihani wa baada bila msaada dhidi ya 4.03 kwa upatikanaji usio na kikomo (t(71) = 2.51, p = .014, d = 0.59) na haikutofautiana kwa kiasi kikubwa na kutokuwa na upatikanaji kabisa ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
 

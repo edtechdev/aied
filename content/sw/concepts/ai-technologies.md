@@ -6,7 +6,7 @@ foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
-updated: "2026-11-28T21:15:00-05:00"
+updated: "2026-12-12T18:21:12-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -43,9 +43,10 @@ updated: "2026-11-28T21:15:00-05:00"
 - **Mifano mikubwa ya lugha (LLM).** Mgongo wa kikokotoo wa [[ai-education|AIED]] ya kisasa zaidi — [[llm|LLM]] huzalisha maandishi yanayofanana na ya binadamu kwa mafunzo, tathmini, na uzalishaji wa maudhui, na ni teknolojia inayorejelewa zaidi katika hifadhi ya maarifa. [[llm-training-and-fine-tuning|Mafunzo na marekebisho ya upole]] hubadilisha LLM za jumla kwa matumizi ya elimu.
 - **AI ya kizalishaji.** Kategoria pana zaidi ya mifumo inayozalisha maandishi, kodi, picha, na maudhui mengine — [[generative-ai|AI ya kizalishaji]] (inayoendeshwa hasa na LLM) ni teknolojia nyuma ya wimbi la sasa la utafiti wa [[ai-education|AIED]]. Ona pia [[multimodal|mifano ya modaliti nyingi]] (maandishi, picha, sauti) na [[simulation|uigaji]].
 - **Roboti na mifumo [[embodied-learning|iliyojumuishwa]].** [[educational-robotics|Roboti katika elimu]] huongeza uwepo uliojumuishwa na mara nyingi [[community-of-inquiry|uwepo wa kijamii]] — vifaa vinavyoweza kupangwa kwa [[computational-thinking|ufikiri wa kikokotozi]] na roboti za kibinadamu/kijamii kwa mafunzo, [[storytelling-in-education|hadithi]], na kuigiza. Robotik ni safu mahususi ya kiufundi inayopitana na [[agentic-ai|AI ya wakala]] na ubini wa [[human-in-the-loop-ai|binadamu-ndani-ya-mzunguko]].
+- **Mazingira ya uigaji na maabara za mbali.** [[simulation|Uigaji]] na [[virtual-and-augmented-reality|mazingira ya kuzamisha]] hutoa mazoezi ambayo kwa njia nyingine ni ya bei ghali, si salama au hayapatikani; [[virtual-labs|maabara pepe na za mbali]] ndilo kisa cha maabara, ambapo programu inapaswa kuiga vyote kifaa na ufikiri ambao kifaa hicho kinakusudiwa kufundisha.
 - **Mifumo ya msingi wa maarifa.** [[knowledge-graph|Grafiki za maarifa]] na [[educational-nlp|NLP ya elimu]] huwakilisha na kuchakata maarifa ya taaluma, zikichanganywa kwa kiwango kinachoongezeka na LLM kwa mafunzo yaliyozuiwa na yanayoweza kueleweka.
 
-Uainishaji wa kazi unaenda mbali zaidi katika maendeleo ya kitaaluma ya walimu kuliko orodha ya miundo ya modeli. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf na Massey (2025)]] waliandaa warsha ya siku moja kwa walimu tisa wa shule za sekondari kuzunguka familia sita za matumizi ya AI — uainishaji, utambuzi, kumbukumbu, kufanya maamuzi, uboreshaji na utabiri — kila moja ikiambatana na matumizi ambayo walimu tayari waliyatumia, kuanzia kuchuja barua taka hadi ukadiriaji wa mikopo. Walimu walifika wakiwa wamegawanyika kuhusu kama AI ni tishio: asilimia 40 walisema ndiyo na asilimia 40 hawakuwa wameamua, na kila mshiriki aliripoti kujifunza jambo jipya. Kitengo cha mpangilio ni kile ambacho mfumo hufanya, ambacho mwalimu anaweza kukitambua katika zana ya darasani bila kujua jinsi ilivyofunzwa.
+Uainishaji wa kazi unaenda mbali zaidi katika [[educational-development|maendeleo ya kitaaluma]] ya walimu kuliko orodha ya miundo ya modeli. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf na Massey (2025)]] waliandaa warsha ya siku moja kwa walimu tisa wa shule za sekondari kuzunguka familia sita za matumizi ya AI — uainishaji, utambuzi, kumbukumbu, kufanya maamuzi, uboreshaji na utabiri — kila moja ikiambatana na matumizi ambayo walimu tayari waliyatumia, kuanzia kuchuja barua taka hadi ukadiriaji wa mikopo. Walimu walifika wakiwa wamegawanyika kuhusu kama AI ni tishio: asilimia 40 walisema ndiyo na asilimia 40 hawakuwa wameamua, na kila mshiriki aliripoti kujifunza jambo jipya. Kitengo cha mpangilio ni kile ambacho mfumo hufanya, ambacho mwalimu anaweza kukitambua katika zana ya darasani bila kujua jinsi ilivyofunzwa.
 
 ## Mbinu na mifumo
 

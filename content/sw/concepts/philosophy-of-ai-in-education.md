@@ -1,14 +1,14 @@
 ---
 title: Falsafa ya AI katika Elimu
 created: "2026-10-13T12:14:00-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T18:21:24-05:00"
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
 translation_of: concepts/philosophy-of-ai-in-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -41,7 +41,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 
 ## Utangulizi
 
-Huu ni ukurasa wa dhana kwa msingi wa kifalsafa na wa kinadharia wa [[ai-education|AI katika elimu]]. Wakati [[learning-theories|nadharia za kujifunza]] zinarekodi nadharia zinazoelekea kwa kiushahidi na kwa ubini ([[behaviorism]], [[constructivist|uundaji]], [[cognitive-offloading|mzigo wa kiakili]], [[self-regulated-learning|kujifunza kwa kujidhibiti]], n.k.), mwelekeo wa falsafa unashiriki maswali ya kimwili, ya kielimuma, na ya maadili ambazo nadharia hizo zinadhaniwa. Zinapatana kwa karibu: nafasi za falsafa zinaunda ni nadharia zipi za kujifunza zinazoonekana za kuaminika na ni malengo gani ya kielimu yanayofaa kufuatwa.
+Huu ni ukurasa wa dhana kwa msingi wa kifalsafa na wa kinadharia wa [[ai-education|AI katika elimu]]. Wakati [[learning-theories|nadharia za kujifunza]] zinarekodi nadharia zinazoelekea kwa kiushahidi na kwa ubini ([[behaviorism]], [[constructivist|uundaji]], [[cognitive-offloading|mzigo wa kiakili]], [[self-regulated-learning|kujifunza kwa kujidhibiti]], n.k.), mwelekeo wa falsafa unashiriki maswali ya kimwili, ya kielimuma, na ya maadili ambazo nadharia hizo zinadhaniwa. Zinapatana kwa karibu: nafasi za falsafa zinaunda ni nadharia zipi za kujifunza zinazoonekana za kuaminika na ni malengo gani ya kielimu yanayofaa kufuatwa. Mtiririko wa kanuni wa kazi hiyo, hoja kuhusu elimu inageuzwa kuwa nini na AI, umekusanywa chini ya [[critiques-of-ai-in-education|Ukosoaji wa AI katika Elimu]].
 
 ## Maswali muhimu ya falsafa
 
@@ -70,7 +70,7 @@ Falsafa ya AI katika elimu na [[learning-theories|nadharia za kujifunza]] ni len
 
 ## Mahusiano na ukuzaji wa nadharia
 
-Falsafa ya AI katika elimu na [[theory-development-aied|ukuzaji wa nadharia katika AIEd]] ni zinazojazana lakini ni tofauti. Falsafa inauliza maswali ya kimwili na ya kielimuma — ni nini akili, maarifa, na mwanafunzi ni kimsingi katika hali zinazosababishwa na AI — huku ukuzaji wa nadharia ukizalisha na kupima kwa kiushahidi *michakato* ambayo inayafanya majibu ya maswali hayo kuwa ya kufanya kazi (generativism, wakala wa pamoja wa maarifa, msingi wa kiakili uliopungua). Zinajulisha kwa pande zote: falsafa inafafanua dhana ambazo nadharia zinabeba (mfano, [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|wakala wa pamoja wa maarifa]] unadhani mfano wa kiakili uliosambazwa na usio wa kibinafsi), huku ukuzaji wa nadharia ukitoa nafasi za falsafa muundo unaoweza kupimwa na kupingwa. Makala ya msingi zaidi ya uwanja hufanya zote mbili kwa wakati mmoja, ikiwa kwenye mpaka kati ya dhana mbili. Kile wasomaji wa uwanja wanachokisema kuhusu mwelekeo ambazo nadharia hizo hufungua au kufunga ni swali lingine, lililokusanywa chini ya [[critiques-of-ai-in-education|Ukosoaji wa AI katika Elimu]].
+Falsafa ya AI katika elimu na [[theory-development-aied|ukuzaji wa nadharia katika AIEd]] ni zinazojazana lakini ni tofauti. Falsafa inauliza maswali ya kimwili na ya kielimuma — ni nini akili, maarifa, na mwanafunzi ni kimsingi katika hali zinazosababishwa na AI — huku ukuzaji wa nadharia ukizalisha na kupima kwa kiushahidi *michakato* ambayo inayafanya majibu ya maswali hayo kuwa ya kufanya kazi (generativism, wakala wa pamoja wa maarifa, msingi wa kiakili uliopungua). Zinajulisha kwa pande zote: falsafa inafafanua dhana ambazo nadharia zinabeba (mfano, [[learning-with-machines-toward-a-theory-of-epistemic-co-agency|wakala wa pamoja wa maarifa]] unadhani mfano wa kiakili uliosambazwa na usio wa kibinafsi), huku ukuzaji wa nadharia ukitoa nafasi za falsafa muundo unaoweza kupimwa na kupingwa. Makala ya msingi zaidi ya uwanja hufanya zote mbili kwa wakati mmoja, ikiwa kwenye mpaka kati ya dhana mbili.
 
 ## Athari kwa Mazoezi
 

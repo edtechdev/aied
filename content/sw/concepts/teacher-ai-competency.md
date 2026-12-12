@@ -1,7 +1,7 @@
 ---
 title: Uwezo wa Mwalimu katika AI
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-12-10T22:48:44-05:00"
+updated: "2026-12-12T18:30:07-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -105,11 +105,15 @@ Miundo hubainisha kile mwalimu anapaswa kujua na hunyamaza kuhusu masharti ambay
 
 Matokeo muhimu ni **pengo kati ya uwezo unaojitangaza ([[self-report-measures|unaojitangaza]]) na ule unaotegemea utendaji**. [[ai-literacy-assessment-misalignment|Utafiti juu ya tathmini ya ujuzi wa AI]] unarekodi tofauti kubwa (hadi ~40%) kati ya kile waelimishaji wanaamini wanaweza kufanya na kile wanaweza *kuonyesha* — waelimishaji wenye ujasiri katika ujuzi wa AI mara nyingi wanakosa uwezo wa msingi wa kutoa ilani na kutathmini. Hii inahamasisha tathmini inayotegemea utendaji ya uwezo wa mwalimu ([[assessment|tathmini inayotegemea utendaji]]) badala ya kutegemea ripoti binafsi, na inaungana na tathmini binafsi iliyosawazishwa ([[self-assessment|tathmini binafsi iliyosawazishwa]]). Utafiti wa kitaifa wa walimu 2,586 wa sekondari nchini Nigeria ulipima pande mbili kwa vyombo tofauti — ufahamu wa wastani wa AI (M = 3.13 ya 8) dhidi ya ujuzi wa chini zaidi wa kufundisha wa AI (M = 2.47 ya 5) — huku walimu wa mapema na wa kati wakiripoti ujuzi mkubwa kuliko wenzao wenye uzoefu ([[nigerian-teachers-ai-awareness-pedagogical-skills-2026|Olurinola et al., 2026]]).
 
+Tofauti mbili zaidi ni muhimu pale uwezo unapopimwa kwa kujiripoti. Ya kwanza ni kwamba ujasiri na athari inayohisiwa ni imani tofauti: katika [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya na wenzake (2026)]], moduli ya AI ya wiki tano ilisogeza ufanisi binafsi wa kufundisha AI wa walimu 39 wa awali wa shule za msingi kutoka 22.08 hadi 31.56 kwenye kipimo cha vitu tisa, wakati vipimo vidogo viwili vya matarajio ya matokeo vilikaa ndani ya pointi moja na visivyo na maana, hivyo alama moja ya "ufanisi" ingeficha tofauti hiyo. Ya pili ni kwamba wasifu wa maandalizi, si kipimo, unaweza kuamua ni imani gani inaweza kusogea kabisa: ramani yao ya SQD2 haikupata shughuli ambayo washiriki walifundisha AI kwa watoto, na ni sehemu hiyo iliyokosekana ya mzunguko pekee inayohusiana na kuamini kuwa kufundisha kwa mtu hubadilisha kujifunza kwa wanafunzi.
+
 **Utayari ni kizuizi kinachoorodheshwa zaidi katika fasihi ya hisabati.** Mapitio ya masudio 54 ya elimu ya hisabati yaligundua ujumuishaji wa kiteknolojia na kielimu pamoja na utayari wa mwalimu kuwa changamoto inayoripotiwa mara nyingi zaidi (38 kati ya 54), mbele ya uhalali na uadilifu wa tathmini (26) na kutegemea kupita kiasi (24) ([[manto-ai-integration-mathematics-education-systematic-review-2026|Manto et al. (2026)]]).
 
 Pengo si tu kati ya ujuzi unaohisika na halisi bali katika *upana* wa kile waelimishaji wanajua: utafiti wa kitaifa wa waelimishaji 2,018 wa sekondari nchini Ukraine uligundua 84% waliripoti kutumia AI katika mazoezi ya kitaaluma wakati 11% tu wangeweza kutaja huduma maalum zaidi ya ChatGPT ([[ukraine-ai-literacy-secondary-framework-2026|Marienko, Markova & Semerikov (2026)]]). Upana mdogo wa pili unaonekana katika kile waelimishaji wanajitolea badala ya kile wanaweza kutaja: walimu 53 wenye kazi walitia lebo kesi zao za darasa dhidi ya Mfumo wa Ujuzi wa AI wa OECD wakielezea mazoezi 43 yenye ujuzi wa AI dhidi ya kushindwa 10 tu ([[ailithub-ai-literacy-case-infrastructure-2026|Wang et al., 2026]]). Uteuzi wao wa uwezo ulikusanyika kwenye hukumu ya vitendo (kutathmini matokeo ya AI, N = 38) na mara chache ulifika upendeleo wa kijamii (N = 5), ulinganifu wa maadili (N = 6) au matumizi ya nishati ya AI (N = 9).
 
 Utafiti wa walimu 132 nchini Indonesia uligundua kukubalika kwa karibu wote pamoja na ufahamu mdogo wa kiufundi: 96.2% walikubali matumizi ya AI na walimu, lakini 4.6% tu walitaja tokenization au decoding na 21.5% waliamini ChatGPT ilitafuta hifadhidata au mtandao ([[ai-misconceptions-indonesian-k12-teachers-2026|Aji et al. (2026)]]). Mtazamo mzuri si ushahidi wa mfano wa kiakili unaofanya kazi kwa zana.
+
+Pengo pia ni tofauti katika uwezo gani walimu wanaushikilia pamoja. Uchanganuzi wa wasifu wa siri wa walimu 372 wa sekondari wa Kikatalani uligundua miundo mitano, kubwa zaidi ikiwa na asilimia 69.1 ya sampuli katika maarifa na uasiliaji mdogo wa AI pamoja na matumizi ya data ya wastani, na wasiwasi kuhusu AI ukigawanya makundi kwa kiasi kidogo tu (wastani wa masharti 0.517 hadi 0.600) ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]]). Maarifa na uasiliaji wenye nguvu wa AI yalikuwepo pamoja na uwezo wa data wa wastani katika wasifu mmoja na kinyume chake katika mwingine, hivyo hakuna ufasaha wa uchanganuzi au majaribio ya AI unaoweza kudhaniwa kuhamia nyanja nyingine.
 
 - **Matumizi na mafunzo ya GenAI huamua mitazamo; kujiamini kwa jumla hakufanyi hivyo.** Katika TALIS 2024, walimu wa Skandinavia waliotumia [[generative-ai|GenAI]] walipata alama juu kwa 0.72 SD katika kukubaliana na faida na chini kwa 0.26 SD katika kutokuwa na uhakika juu yake, mafunzo maalum ya GenAI yaliongeza 0.20 SD, na watumiaji pia walikubaliana mara zaidi na wasiwasi wa uwakilishi potofu ([[white-scandinavian-teachers-genai-attitudes-2026|White et al., 2026]]). Miongoni mwa wataalamu 425 wa K-12, uwezo wa umakini wa kielimu ulitabiri utayari wa AI uliosawazishwa kwa β = .675 huku motisha huru isifanye hivyo (β = .076), na ni 143 tu walioripoti sera ya AI iliyoandikwa wazi ([[song-calibrated-ai-readiness-k12-2026|Song, 2026]]).
 

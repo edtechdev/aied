@@ -1,7 +1,7 @@
 ---
 title: "Elimu ya Shahada ya Kwanza"
 created: "2026-11-29T03:20:00-05:00"
-updated: "2026-11-29T03:20:00-05:00"
+updated: "2026-12-12T18:21:24-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -11,7 +11,7 @@ confidence: medium
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
 translation_of: concepts/undergraduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -111,7 +111,7 @@ Wanafunzi wa mwaka wa kwanza hufika wakiwa na tabia zilizoundwa shuleni na nafas
 
 ## Mahusiano
 
-Shahada ya kwanza iko kati ya ngazi mbili zinazosomwa kwa mbinu tofauti. [[secondary-education|Elimu ya sekondari]] inadhani mahudhurio ya lazima, mtu mzima anayepatanisha zana, na darasa kama kitengo cha matumizi. Ufundishaji wa shahada ya kwanza unadhani wanafunzi wanaojiwekea saa zao na huchukulia kozi kama kitengo. [[higher-ed|Elimu ya juu]] ni mfumo mpana — [[governance|utawala]], [[educational-development|maendeleo ya kitivo]], ununuzi na programu za kitaaluma — na ushahidi mwingi kuhusu usahihi wa uwekaji alama na [[educational-policy-ai|sera ya taasisi]] unakaa hapo. [[graduate-education|Elimu ya uzamili]] huhamisha kitengo cha kazi kutoka kazi za kozi hadi utafiti unaosimamiwa, ambapo swali linakuwa hukumu. [[education-levels|Ngazi za elimu]] zinaweka seti kamili ya ngazi.
+Shahada ya kwanza iko kati ya ngazi mbili zinazosomwa kwa mbinu tofauti. [[secondary-education|Elimu ya sekondari]] inadhani mahudhurio ya lazima, mtu mzima anayepatanisha zana, na darasa kama kitengo cha matumizi. Ufundishaji wa shahada ya kwanza unadhani wanafunzi wanaojiwekea saa zao na huchukulia kozi kama kitengo. [[higher-ed|Elimu ya juu]] ni mfumo mpana — [[governance|utawala]], [[educational-development|maendeleo ya kitivo]], ununuzi na [[professions-education|programu za kitaalamu]] — na ushahidi mwingi kuhusu usahihi wa uwekaji alama na [[educational-policy-ai|sera ya taasisi]] unakaa hapo. [[graduate-education|Elimu ya uzamili]] huhamisha kitengo cha kazi kutoka kazi za kozi hadi utafiti unaosimamiwa, ambapo swali linakuwa hukumu. [[education-levels|Ngazi za elimu]] zinaweka seti kamili ya ngazi.
 
 ## Athari kwa Mazoezi
 

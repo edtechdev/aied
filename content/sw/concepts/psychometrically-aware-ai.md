@@ -6,7 +6,8 @@ technology: [llm]
 assessment: [assessment-validity, automated-assessment, educational-measurement, item-response-theory]
 confidence: medium
 translation_of: concepts/psychometrically-aware-ai
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T18:21:24-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -51,7 +52,7 @@ Kadiri mifumo ya AI inavyopanga majibu, kutabiri ugumo, na kutoa [[feedback|maon
 - **Lebo inaweza kupima zaidi, au chini, ya jina lake.** Kuweka kwa embedding miundo 55 na vipengele 272 vya vyombo 12 vya [[ai-literacy|ujuzi wa AI]] kulifichua jozi za jangle (lebo sawa, upimaji tofauti) na jozi za jingle (lebo tofauti, maneno yanayofanana karibu), kukurudisha uaminifu kwa r = 0.49, ukaguzi wa kabla ya mkusanyaji kwamba tofauti za muundo zinazalisha katika maneno ya kipengele ([[ai-literacy-measurement-conceptual-landscape-llm-2026|He et al. (2026)]]).
 - **Kipimo cha utegemezi kinachokataa kuegemea matokeo.** Mambo manne, matumizi ya kutafakari, ya tahadhari, ya kutokufikiri na ya ushirikiano, yalitokea kutoka majibu 800 na yalidumu kwenye kazi yenye umbo tofauti (CFI = .91), yakipima tabia kwa kila wakati wa kazi badala ya kuipa lebo nzuri au mbaya ([[genai-reliance-scale-problem-solving-2026|Hou et al. (2025)]]).
 - **Mifumo ya uwezo ficho na uwekaji wa kiwango:** [[human-in-the-loop-ai-scoring-national-assessment-2026|Curi et al. (2026)]] wanatoa kigezo halisi kwa upangaji wa alama wa kisaikometriki katika mtihani wa kitaifa: alama za vipengele za [[rubrics|rubriki]] hazijumuishwi moja kwa moja bali zinalishwa kwenye mfano wa [[item-response-theory|IRT]] ambayo makadirio ya uwezo ficho yanakatwa na mbinu ya uwekaji wa kiwango cha Bookmark katika Stahili / Karibu na Ustadi / Haifai, na kupitisha kunahitaji angalau sehemu mbili za Stahili na iliyobaki angalau Karibu na Ustadi. Waandishi walirudisha mfumo huo katika muundo wa kiotomatiki (uwezekano wa asilimia 67 wa kujibu kwa usahihi angalau vipengele 7 vya rubriki kwa kiwango cha chini na angalau 10 kwa kile cha juu), ikiruhusu alama za kipengele za AI na za binadamu kulinganishwa dhidi ya vigezo vya uamuzi zinazofanana badala ya kwenye makubaliano ghawi peke yake.
-- **Mfano unaweza kuonekana umekalibrishwa huku ukibashiri lebo moja zaidi.** Kuwaomba GPT-4o na Gemini 2.0 Flash kubaini vipimo vya mtindo wa kujifunza kutoka mazungumzo ya wanafunzi 153 wa shahada ya kwanza kulizalisha usahihi wa wastani ambao ukumbusho wa kila darasa ulionyesha kuwa ni utabiri wa darasa linalotawala, huku wanaojifunza wa Intuitive na Global wakibainishwa kwa uchache na ilani za [[prompt-engineering|mifano michache]] wakati mwingine zikiongeza upendeleo badala ya kuuondoa ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi na Robb (2026)]]).
+- **Mfano unaweza kuonekana umekalibrishwa huku ukibashiri lebo moja zaidi.** Kuwaomba GPT-4o na Gemini 2.0 Flash kubaini vipimo vya mtindo wa kujifunza kutoka mazungumzo ya wanafunzi 153 wa [[undergraduate-education|shahada ya kwanza]] kulizalisha usahihi wa wastani ambao ukumbusho wa kila darasa ulionyesha kuwa ni utabiri wa darasa linalotawala, huku wanaojifunza wa Intuitive na Global wakibainishwa kwa uchache na ilani za [[prompt-engineering|mifano michache]] wakati mwingine zikiongeza upendeleo badala ya kuuondoa ([[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi na Robb (2026)]]).
 
 ## Mahusiano
 

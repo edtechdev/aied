@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Akili Bandia Inayojitegemea
 created: "2026-10-13T05:34:00-04:00"
-updated: "2026-12-10T22:00:42-05:00"
+updated: "2026-12-12T18:21:12-05:00"
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding]
@@ -13,7 +13,7 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,8 @@ Ambapo [[agentic-ai-education-scoping-review|mapitio ya wigo ya masudio 474]] na
 **Ngazi ya uwajibikaji ni muhimu zaidi kuliko orodha ya uwezo.** Karatasi ya sayansi ya ubuni inaweka viwango vitano vya wakala wa AI katika elimu ya juu ya mbali, kutoka zana ambayo mwanafunzi anashauriana nayo hadi mfumo unaotenda kwa hatua kadhaa, na inaweka kikomo kwa kila moja ya kazi tisa za kufundisha kwa uzito wa dhamira, uwezekano wa kuthibitisha kazi, na kama kosa linaweza kutenduliwa ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Uwekaji alama, usimamizi wa mitihani, uandikishaji na maendeleo hubaki kwa watu katika kila kiwango, ukabidhishaji unategemea kituo cha ukaguzi kisichosaidiwa, na hakuna kazi inayokaa katika kiwango cha juu. Mpango unajibu wapi wakala anaweza kutenda, si kile wakala anaweza kufanya.
 
 **Tabia ile ile ya wakala haionekani kwa njia ile ile kwa majukumu au tamaduni tofauti.** Mfumo wa dhana unadai kuwa mwingiliano, uhuru uliowekwa kikomo, na uwezo wa kubadilika husomwa tofauti na walimu na wanafunzi: walimu hupima hatua ya kwanza dhidi ya mamlaka ya kitaalamu na umuhimu wa mahusiano, wakati wanafunzi hupima dhidi ya uhuru na utegemezi ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj na Gupta, 2026]]). Unapendekeza kuwa kanuni za umbali wa mamlaka na mamlaka ya maarifa hupanua pengo hilo, na unazalisha mapendekezo manane bila kuyajaribu. Kwa utekelezaji, tabia inayosomeka kama ushirikiano kwa mwanafunzi inaweza kusomeka kama kuchukua nafasi kwa mwalimu, na uidhinishaji wa sera hauamui mtazamo wowote.
+
+Mapitio ya PRISMA ya masudio 22 yanagundua mawakala wa AI katika mazingira ya kujifunza ya kuzamisha wakichukua majukumu manne — uwekaji wa ngazi za msaada, upangaji wa mchakato, tathmini na uandamani — mara nyingi zaidi ya moja kwa wakati mmoja ([[ding-song-ai-agents-immersive-learning-review-2026|Ding na Song]]). Changamoto zilizoripotiwa hujikita katika upatanisho kati ya jukumu la wakala na kazi ya kujifunza, na katika ucheleweshaji, mzigo wa kimwili na ujumuishaji wa jukwaa. Mapitio yanachora nafasi ya ubuni badala ya kukadiria athari.
 
 ## Kubuni na tathmini ya mifumo inayojitegemea
 

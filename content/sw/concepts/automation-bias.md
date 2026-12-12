@@ -1,7 +1,7 @@
 ---
 title: Upendeleo wa Kiotomatiki
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-12T18:21:40-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ Sehemu kubwa ya hifadhi ya maarifa inaorodhesha upendeleo wa kiotomatiki katika 
 Upendeleo tofauti umo katika matokeo badala ya mtumiaji. Katika Esmeraldas, Ecuador, washiriki 90 wa elimu na wa jamii walieleza zana za picha zilizobadilisha rangi ya ngozi, muundo wa nywele na sura za uso za washiriki wa Kiafrika-Ecuador, mmoja akiiita "aina ya ubaguzi, hata kama ni ya kidijitali" — madhara ya kuwakilisha ambacho hakuna kipimo cha usahihi kinachochukulia ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Jaribio la elimu ya meno lilibadilisha tu lebo ya chanzo kwenye mapendekezo yanayofanana na likapata viwango vya karibu vya kufuata na vya kusahihisha chini ya sifa za AI na za kitivo, huku makadirio yakiwa hayana usahihi wa kutosha kuthibitisha usawa ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo na Conti (2025)]] wanadai kuwa dhana hii imechukuliwa kama kosa moja wakati ni mawili. Makosa ya kuchukua hatua hukubali ushauri usio sahihi; makosa ya kuacha kutenda hushindwa kutenda pale mfumo unapokaa kimya. Katika masudio 35, utaalamu ulipunguza makosa ya kuchukua hatua huku ukiacha makosa ya kuacha kutenda bila mabadiliko — katika utafiti mmoja wa wataalam 27 wa radiolojia, ukubalifu wa tahadhari za uongo ulishuka kutoka 79.7% hadi 19.8% — na watumiaji waligundua upungufu wa AI kwa urahisi mdogo kuliko tahadhari za uongo, ndiyo sababu maelezo yanaweza kurekebisha ya kwanza na hayawezi kufikia ya pili.
 
 ## Pale ushahidi ni mwembamba, mchanganyiko, au kinyume
 

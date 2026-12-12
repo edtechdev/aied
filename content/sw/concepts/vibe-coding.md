@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-12T18:23:05-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Ahadi ya maendeleo ya mtumiaji wa mwisho ya vibe coding ni kuhusu nani anaweza k
 ## Kujifunza, uwakala, na hatari ya kutegemea kupita kiasi
 
 Vibe coding inafungua upya maswali ya msingi kuhusu nini kinachojifunzwa wakati AI inaendesha utekelezaji. Kwa sababu mtumiaji hasomi msimbo, lazima aamini tabia ya mfano — jambo ambalo linafanya vibe coding kuwa kesi yenye hatari kubwa ya mvutano kati ya [[agency|uwakala]] na [[cognitive-offloading|kutegemea kupita kiasi]] ambao unapitia upangaji programu unaosaidiwa na AI. Mitaala inajibu kwa kubadilisha kutoka kufundisha utekelezaji hadi kufundisha jinsi ya kuongoza, kuhakiki, na kukagua vitu vilivyozalishwa na AI (angalia [[reshaping-cs-education-genai|kuunda upya CS ya chuo kikuu]] na [[agentic-ai|uhandisi wa programu wa wakala]]). Vibe coding pia hubadilisha nafasi ya kielimu ya mwanafunzi: mafanikio yanategemea kidogo kuandika msimbo kuliko kueleza nia kwa usahihi na kutathmini tabia dhidi ya malengo, uwezo unaokaribia [[computational-thinking|ufikiri wa kikokotozi]] na uandishi wenye muundo kuliko kuwa na ujuzi wa sintaksi ya jadi.
+
+Nini kinapaswa kuhesabiwa kama kazi ya mwanafunzi pale lengo la kujifunza ni [[physics-education|fizikia]]? Katika karatasi ya awali ya dhana, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] anapendekeza kwamba wanafunzi wa sekondari ya juu wabainishe mahusiano katika modeli, wakabidhi uzalishaji wa msimbo, na wajaribu matokeo dhidi ya maarifa ya taaluma. Mwalimu anaweza kutathmini utabiri, jaribio ambalo mwanafunzi alichagua, na maelezo yao ya tofauti. Iwapo hii inakuza ufahamu unaohamishika bado haijajaribiwa.
 
 Kikomo cha pili kinaonekana katika ujenzi wenyewe: kuondoa kizuizi cha kuandika msimbo kunaweza kuacha mzigo wa utambuzi bila kuguswa. Masomo mawili ya kesi ya uhandisi yalikuwa na mkufunzi akijenga [[simulation|uigaji]] za wavuti zinazofanya kazi za mfumo wa usimamizi wa joto la betri na itifaki tatu za ARQ kwa kutoa ilani kwa Gemini kwa lugha ya kawaida ndani ya masaa machache ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Hitilafu ya pakiti-nakala kisha ilidumu kupitia ilani zinazojirudia, ikijumuisha moja iliyobainisha tabia inayohitajika. Ilirekebishwa tu wakati mkufunzi alihitimisha kutoka tabia ya itifaki hadi kipindi cha muda kisichotosha, kigezo ambacho kiolesura hakikuweka wazi. Athari ya uigaji wowote juu ya kujifunza haikupimwa, kwa hivyo maelezo haya yanathibitisha uwezekano badala ya ufanisi.
 
