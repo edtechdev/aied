@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Tutoría inteligente
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-12-08T03:20:00-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -56,10 +56,14 @@ ai_assist:
     role: revision
     date: "2026-12-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 connected_concepts: [scaffolding, adaptive-learning, cognitive-diagnosis, llm, student-modeling, knowledge-tracing, feedback, ai-feedback-quality, socratic-method, personalized-learning, self-regulated-learning, generative-ai, ai-education, metacognition, pedagogical-safety, privacy, educational-policy-ai, guardrails, k-12, speech-and-voice-technologies]
 connected_articles: [tararina-its-educational-achievement-systematic-review-2026, rai-calibrating-tutor-initiation-2026, rotter-access-timing-scaffolding-2026, west-spark-support-clarity-asynchronous-2026, owston-ai-tutor-pro-pedagogy-privacy-trust-2026, leite-its-k12-meta-analysis-2025, learnlm-eedi-expanded-rct-2026, cen-sonkar-muse-llm-tutors-multi-solution-2026, ai-proof-learning-cognitive-offloading-2026, tutor-case-bench-challenging-behaviors-2026, visual-access-proactive-ai-tutoring-handwritten-math-2026, rho-disengaged-conversational-behaviors-2026, kestin-ai-tutoring-outperforms-active-learning-rct-2025, ai-standardized-patient-scaffolding-medical-2026, ko-hughes-vsd-student-centered-its-2026, prompt-engineering-personalization-ai-teaching-assistant-2026, deceptive-overgeneralization-adaptive-learning-2026, turano-ai-tutoring-not-a-monolith-2026, real-time-ai-feedback-technical-skills-2026, mishra-control-vs-agency-history-2025, making-ai-tutoring-productive-mastery-math-2026, one-click-away-khanmigo-two-year-school-experiment-2026, yasir-llm-tutoring-agents-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, measuring-llm-tutors-teach-vs-solve, ai-tutoring-quality-k12-methodologies-2026, zhang-tutormoments-2026, graph-its-adaptive-algorithms-2026, adaptive-scaffolding-cognitive-engagement-its, stanford-evidence-base-ai-k12-2026, hazra-safetutors-pedagogical-safety-2026, kar-mathbuddy-affective-math-tutoring-2025, virtual-tutoring-computer-assisted-learning-takeup-2026, learnlm-improving-gemini-learning, teachlm-post-training-llms-education, pradeesh-outcome-knowledge-tracing-affinity-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, ai-tutoring-micro-rct-gcse-science-2026, misconception-acquisition-dynamics-llms-2026, studentbench-ai-human-tutoring-gre-2026, guardrails-ai-teaching-assistants-programming-2026, liu-course-integrated-ai-tutoring-rct-2026, guided-ai-tutor-impasse-resolution-2026, lyu-data-driven-redesign-tutoring-2026, regulatutor-long-term-personalized-tutoring-2026, alam-goblins-math-platform-2026, llm-tutors-process-synthesis-2026, worden-foundationalassist-knowledge-tracing-dataset-2026, multi-sourced-ai-tutor-non-native-english-2026, wu-hybrid-human-ai-tutoring-architecture-2026, gnadlinger-educator-perspectives-its-design-2026, asher-llm-tutoring-scaffolded-error-correction-2026, muttineni-llm-tutor-cross-session-leakage-2026, li-ai-vs-human-tutor-mathematics-2026, robledo-ai-tutoring-foundational-literacy-2026, hooshyar-neuro-symbolic-ai-education-third-wave-2026, nguyen-deepe-f-vietnamese-agentic-llm-2026, watanabe-dialogue-format-learner-characteristics-2026]
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -235,6 +239,8 @@ La tutoría eficaz exige adaptación continua: [[zhang-tutormoments-2026|Zhang e
 Dos estudios nuevos examinan quién controla el momento de la ayuda, y ninguno encuentra una victoria simple. En un experimento controlado con 90 estudiantes, la iniciación proactiva del tutor no produjo ninguna ganancia media frente al apoyo reactivo (crecimiento de la competencia en pseudocódigo de 0,14 frente a 0,13, p = 0,81) e interactuó negativamente con la competencia inicial (β = −0,48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). Una política de aprendizaje por refuerzo que decidía cuándo podían abrir un LLM los estudiantes obtuvo 5,11 en un postest sin ayuda frente a 4,03 con acceso sin restricciones (t(71) = 2,51, p = 0,014, d = 0,59) y no difirió significativamente de no tener acceso alguno ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
 
 **Las estimaciones de dominio heredan todo lo que el modelo deja fuera.** El trazado de conocimiento bayesiano sobre dos años de registros de MATHia de 8.549 estudiantes detectó una brecha real en el dominio de la primera respuesta entre lectores emergentes y no emergentes, 0,687 frente a 0,776, y predijo aproximadamente la misma brecha ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al., 2026]]). Las métricas agregadas de equidad parecían leves, con una paridad estadística de −0,077, pero habilidades individuales como aplicar exponentes produjeron brechas de predicción del 26%. El modelo de trazado de conocimiento no creó la desventaja; reprodujo una dificultad lectora que nunca modeló, lo que basta para que la secuencia de práctica sea equivocada para esos estudiantes.
+
+Unas lecciones dialogadas generadas con un LLM y una voz de texto a voz se presentaron en tres formatos —docente–estudiante, estudiante–estudiante y docente–docente— a 222 estudiantes de primer año de secundaria ([[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al.]]). Las interacciones con las características de quien aprende aparecieron solo en la motivación; las valoraciones de comprensión no difirieron por formato, y no se tomó ninguna medida objetiva ni diferida. El formato se comporta como una variable de diseño y no como una regla de emparejamiento.
 
 ## Concepciones erróneas comunes
 

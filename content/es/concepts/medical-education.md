@@ -1,7 +1,7 @@
 ---
 title: Educación médica y en profesiones de la salud
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -27,10 +27,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026]
 translation_of: concepts/medical-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -106,6 +110,8 @@ La HPE es un ámbito de alto riesgo y basado en competencias donde los beneficio
 
 Los datos del África subsahariana hacen concreto ese vacío bajo restricciones materiales. Al encuestar a 417 [[undergraduate-education|estudiantes de grado]] de seis programas de profesiones afines a la salud en una universidad pública de Ghana, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] encontraron que el 76,3% (n = 318) no había recibido antes enseñanza sobre uso responsable de la IA, y el estudiantado señaló las suscripciones de pago y la conectividad a internet entre las restricciones a su uso. Lo que pedían era currículo y no prohibición: la alfabetización en IA y el desarrollo de capacidades reunieron 185 códigos, más de tres cuartas partes de las estrategias de apoyo sugeridas.
 
+Una encuesta de una sola institución a 475 estudiantes de medicina kuwaitíes encontró un uso académico de la IA casi universal (418 estudiantes, 88%), concentrado en la preparación de exámenes y no en el razonamiento clínico ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). La mayoría de quienes la usaban recurrían a ella semanalmente o a diario, y un tercio declaró no conocer las normas de la institución. El beneficio autoinformado en una muestra de conveniencia no permite separar la ayuda de estudio del aprendizaje.
+
 ## Implicaciones para el profesorado de profesiones de la salud
 
 - **Use la IA para operacionalizar principios de aprendizaje, no para sustituir al educador.** [[fowlin-operationalizing-learning-principles-ai|Fowlin et al.]] sostienen que la IA debería operacionalizar el aprendizaje experiencial, situado y de cognición distribuida mientras el profesorado sigue siendo central para la implicación y los resultados.
@@ -114,15 +120,15 @@ Los datos del África subsahariana hacen concreto ese vacío bajo restricciones 
 - **Adapte con criterio la IA gamificada e interdisciplinar.** El [[medgame-llm-medical-education-gamification|aprendizaje gamificado con LLM]] y la [[alrazeeni-transforming-nursing-education-ai-2026|transformación de la educación en enfermería]] son prometedores, pero necesitan evaluación de seguridad y de resultados de habilidades; en el caso concreto de la enfermería, esa evidencia de seguridad y habilidades —incluido el ensayo controlado aleatorizado en el que la simulación asistida por IA rindió peor que los pacientes estandarizados— se recoge en [[nursing-education|educación en enfermería]].
 - **Ordene el plan de estudios por la evidencia y no por las herramientas disponibles.** El mismo mapa KAS muestra dónde la evidencia es densa y dónde escasa: el conocimiento ético (14 estudios), la responsabilidad (14), las habilidades de aplicación (16) y las habilidades de evaluación (18) cuentan con consenso, mientras que el conocimiento técnico, el conocimiento de aplicación y las habilidades operativas se sitúan en 9 cada uno y la colaboración en 7. Donde la infraestructura no es fiable, llegue a la capa técnica mediante casos en pantalla y demostraciones de modelos de acceso abierto en lugar de esperar a la simulación de alta fidelidad.
 
+## La enseñanza anclada en grafos en cursos de laboratorio
+
+Un cuasiexperimento de 2026 en un curso chino de [[virtual-labs|laboratorio]] de virología reconstruyó el módulo en torno a un grafo de conocimientos del curso, un asistente de recuperación anclado en el grafo, enrutamiento adaptativo con umbrales publicados y simulación virtual, y luego comparó a 30 estudiantes con otros 30 del curso sin cambios. La clase experimental obtuvo 11,4 puntos más en el examen final de teoría (d = 1,39) y 13,3 puntos más en la lista de control de operación de laboratorio (d = 1,61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
+
+Dos advertencias acompañan a las cifras: la asignación fue por clases intactas, así que la agrupación no está modelada y los intervalos probablemente son demasiado estrechos, y los cuatro componentes se introdujeron juntos, de modo que el efecto pertenece al paquete y no al grafo de conocimientos ni al asistente.
+
 ## Concepciones erróneas comunes
 
 - **«Los beneficios de la simulación están establecidos en la educación médica, así que la simulación con IA también lo estará.»** Una revisión sistemática de métodos mixtos de **19 estudios (N = 1.253)** encuentra que las simulaciones impulsadas por IA producen efectos en esa literatura: una base modesta, y 1.253 participantes en 19 estudios es un fundamento estrecho para una tecnología que se despliega a gran escala.
 - **«La pregunta es qué pueden hacer los LLM en la formación clínica.»** Una revisión integradora crítica de **489 estudios en 47 países** desplaza la pregunta **de lo que los LLM pueden hacer a** aquello en lo que se debería confiar en ellos. La pregunta de capacidad está en gran medida respondida; la de gobernanza no.
 - **«Los pacientes estandarizados son demasiado costosos para escalarlos.»** Un **ensayo controlado aleatorizado con 95 estudiantes de medicina analizados** usó **pacientes estandarizados de IA multiagente** en la formación de entrevista clínica. La restricción que se aborda es la disponibilidad de actores humanos formados, que es un problema de dotación de personal y no de fidelidad.
 - **«Adoptar un marco publicado de competencias en IA resuelve la cuestión del plan de estudios.»** [[xiang-ai-nursing-education-kas-framework-2026|Xiang et al. (2026)]] cribaron 1.750 registros hasta 23 estudios —15 revisiones, 4 [[qualitative-research|cualitativos]] y 4 [[quantitative-research|cuantitativos]], de 15 países y de 2022 a 2026— y los mapearon sobre el modelo de Conocimiento, Actitud y Habilidad. Los dominios de aplicación se concentraron en la educación médica (n = 11, 47,8%), la educación general (n = 9, 39,1%) y otras educaciones (n = 3, 13,0%), y los marcos de enfermería nombrados que compararon —N.U.R.S.E.S., AI-ABCs y CARE— o carecen de vías claras para la implementación pedagógica o cubren habilidades aisladas sin métodos de evaluación. El mapa de 12 subdimensiones que construyen es una propuesta pendiente de validación, lo que lo convierte en algo contra lo que enseñar y no en un plan de estudios asentado.
-
-## La enseñanza anclada en grafos en cursos de laboratorio
-
-Un cuasiexperimento de 2026 en un curso chino de [[virtual-labs|laboratorio]] de virología reconstruyó el módulo en torno a un grafo de conocimientos del curso, un asistente de recuperación anclado en el grafo, enrutamiento adaptativo con umbrales publicados y simulación virtual, y luego comparó a 30 estudiantes con otros 30 del curso sin cambios. La clase experimental obtuvo 11,4 puntos más en el examen final de teoría (d = 1,39) y 13,3 puntos más en la lista de control de operación de laboratorio (d = 1,61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
-
-Dos advertencias acompañan a las cifras: la asignación fue por clases intactas, así que la agrupación no está modelada y los intervalos probablemente son demasiado estrechos, y los cuatro componentes se introdujeron juntos, de modo que el efecto pertenece al paquete y no al grafo de conocimientos ni al asistente.

@@ -1,7 +1,9 @@
 ---
 title: "¿Cómo redactamos e implantamos una política institucional sobre la IA?"
 created: "2026-09-22T18:53:09-04:00"
-updated: "2026-11-29T11:25:59-05:00"
+updated: "2026-12-12T07:00:00-05:00"
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 weight: 65
 type: faq
@@ -10,7 +12,7 @@ research_method: [policy analysis, literature review, delphi]
 audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_of: faqs/institutional-ai-policy
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -30,6 +32,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 

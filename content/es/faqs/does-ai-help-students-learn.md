@@ -1,7 +1,7 @@
 ---
 title: "¿Usar IA ayuda de verdad a que mi estudiantado aprenda?"
-created: "2026-09-22T18:32:58-04:00"
-updated: "2026-12-01T05:20:00-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 weight: 90
@@ -11,10 +11,8 @@ pedagogy: [active-learning]
 assessment: [assessment, self-report-measures]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation]
-source_updated: "2026-12-01T04:44:19-05:00"
-translation_of: faqs/does-ai-help-students-learn
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+created: "2026-09-22T18:32:58-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -36,6 +34,14 @@ ai_assist:
     role: translation
     date: "2026-12-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+translation_of: faqs/does-ai-help-students-learn
+source_updated: "2026-12-11T18:35:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*

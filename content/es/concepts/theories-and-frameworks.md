@@ -1,7 +1,7 @@
 ---
-title: Teorías y marcos
+title: "Teorías y marcos"
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026]
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -125,6 +129,8 @@ Dos páginas vecinas tratan deliberadamente de otra cosa. La [[philosophy-of-ai-
 Los marcos no son evidencia. Suelen tomarse prestados de contextos anteriores a los LLM y los localiza quien los aplica, pueden funcionar como marca, y los modelos por etapas invitan a una adopción mecánica que informa de un avance por niveles en lugar de aprendizaje. Las afirmaciones que se apoyan en un marco deben leerse junto a [[limitations-in-aied-research|las limitaciones transversales del campo]], la [[assessment-validity|validez]] de lo que haya medido el resultado y los límites conocidos del [[self-report-measures|autoinforme]].
 
 La alineación entre mecanismo y teoría puede ser, aun así, decisiva: una síntesis temática de 55 estudios sobre [[game-based-learning|aprendizaje basado en juegos]] apoyado por IA encontró que la eficacia dependía de si el mecanismo de IA ponía en acto la pedagogía a la que debía servir, y no de la sofisticación algorítmica ([[ai-game-based-learning-systematic-review-2026|Kaşarcı y Yurt (2026)]]).
+
+Una revisión integradora crítica clasifica en cinco modos cómo absorben la IA los marcos educativos: aplicación, especificación contextual, extensión de constructos, reconfiguración relacional y síntesis específica de IA [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas y Kotsis]]. El respaldo se adelgaza a medida que crece la afirmación. Los dos primeros se apoyan en demostraciones y redefiniciones, la extensión en el desarrollo de escalas y el consenso de expertos, y los dos últimos solo en el argumento.
 
 ## Concepciones erróneas
 

@@ -1,7 +1,9 @@
 ---
 title: "¿Cómo debería usar la IA para estudiar y aprender de forma eficaz?"
 created: "2026-09-22T18:29:05-04:00"
-updated: "2026-11-05T16:18:45-05:00"
+updated: "2026-12-12T07:00:00-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 weight: 60
 type: faq
@@ -12,7 +14,7 @@ research_method: [experiment, literature review, survey]
 audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_of: faqs/study-with-ai
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -24,6 +26,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-22"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 

@@ -1,7 +1,9 @@
 ---
 title: Política educativa sobre IA
 created: "2026-09-28T18:22:10-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -43,8 +45,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---

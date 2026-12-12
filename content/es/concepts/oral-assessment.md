@@ -1,7 +1,5 @@
 ---
 title: Evaluación oral
-created: "2026-09-28T21:03:34-04:00"
-updated: "2026-11-30T08:26:04-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -13,7 +11,10 @@ ethics: [trust]
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-contributors: [editor]
+connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
+connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
+created: "2026-09-28T21:03:34-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -35,11 +36,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
-connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -58,6 +62,8 @@ translation_note: "Esta es una traducción automática de la página en inglés 
 La evaluación oral es uno de los formatos de evaluación más antiguos y, durante buena parte del siglo pasado, uno de los menos de moda: difícil de escalar, difícil de estandarizar y difícil de defender en un proceso de apelación. La [[generative-ai|IA generativa]] ha invertido su suerte. Cuando un modelo puede producir a demanda una entrega escrita, el valor evaluativo del artefacto se derrumba y la atención se desplaza a la evaluación de la persona. Quien aprende y debe responder en voz alta a una pregunta desconocida, en tiempo real, al menos demuestra estar presente y pensando.
 
 Ese giro es ahora visible en toda la investigación, pero de forma desigual. Parte del trabajo trata el examen oral como una respuesta de política a la [[academic-integrity|integridad académica]], parte diseña un sistema automatizado para impartir o puntuar el desempeño oral a escala, y parte se pregunta qué puede y qué no puede mostrar el propio habla sobre la comprensión. Las páginas conectadas más abajo discrepan sobre cuánto demuestran en realidad los exámenes orales. Leídas en conjunto, respaldan una afirmación más estrecha y más defendible que la que suele hacerse sobre ellos.
+
+El formato de evaluación es el tema que ocupa esta página. Enseñar a hablar bien —ensayar, recibir acompañamiento, diseñar presentaciones, debatir— es una cuestión distinta, con su propia evidencia, y corresponde a [[speaking-and-presentation|hablar en público y las presentaciones]]. Donde ambas se encuentran es en la viva: una evaluación oral es también una actuación, y la ansiedad que un estudiante lleva a ella es la misma que miden los estudios sobre ensayo.
 
 ## Qué puede certificar un desempeño en directo
 
@@ -117,6 +123,18 @@ La justificación de integridad del oral también tiene fecha de caducidad: [[co
 
 - **La conversación puntuada por máquina se vuelve indulgente cuando quien entrevista andamia.** [[challen-conversational-assessment-chat-exams-2026|Challen y Zilles (2026)]] separaron a un entrevistador ciego a la [[rubrics|rúbrica]] de un evaluador oculto; una recalificación ciega de 40 intentos coincidió en el 35% y otorgó la nota máxima dos veces donde el evaluador desplegado la dio 20 veces.
 - El momento forma parte del diseño, no solo del formato. En un estudio de un solo grupo y quince semanas en un curso preparatorio, 54 estudiantes de nivel A2 a B1 del MCER debatieron semanalmente y fueron calificados con una [[rubrics|rúbrica]] de argumentación oral de cuatro puntos en la semana 1, la semana 4 y el final. Dos evaluadores con un kappa de Cohen de 0,82 puntuaron cuatro dominios por separado, 162 observaciones cada uno, y los dominios divergieron: la claridad de la tesis subió de 2,10 a 2,78, el uso de evidencia nunca salió de la banda de 2,14 a 2,20, y la organización lógica cayó de 2,32 a 2,05. Un oral aplicado una sola vez toma una muestra de los dominios que estén en movimiento en ese punto del trimestre ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+## Implicaciones para la práctica
+
+- **Docentes.** Decidan qué certifica el oral antes de elegir un formato. Una tarea que pide al estudiantado seleccionar una respuesta mide reconocimiento y no conversación reactiva, y el formato debería derivarse del constructo y no al revés.
+- **Coordinación de curso.** Calculen el coste de personal antes de prometer el formato. Veintiocho horas de contacto por semestre para quince estudiantes es la aritmética que mantiene escasas las vivas, y los usos de la IA que ayudan son los que recortan ese coste —generar preguntas a partir de la propia entrega de cada estudiante para que el docente las revise—, no los que juzgan.
+- **Examinadores.** Sigan las cuatro condiciones de credibilidad al muestrear: más de un examinador, sesiones grabadas y auditables, una vía de apelación y un certificador que no haya actuado como consultor. Muestrear una selección del propio trabajo del estudiantado es defendible; cubrirlo todo no es asequible.
+- **Dirección de programas.** Traten las puntuaciones orales como un problema de moderación. Una concordancia entre docente y modelo de ICC 0,73 en el parcial y 0,60 en el final no es una escala que pueda compararse entre secciones sin una comprobación.
+- **Desarrollo del profesorado.** Ensayen el formato en lugar de tranquilizar sobre él. La ansiedad que produce una defensa es social y evaluativa, así que las condiciones predecibles y los intentos de práctica hacen más que un recordatorio general de que el examen tiene poco peso.
+
+## Dónde la evidencia es escasa
+
+Casi todos los diseños que aparecen aquí son pilotos de un solo curso con una muestra autoseleccionada, y los formatos difieren tanto en las consecuencias como en la tecnología, lo que confunde el formato con la consecuencia. Ningún estudio sigue al estudiantado más allá del curso para ver si el oral cambió lo que podía hacer después, y ninguno compara dos formatos contra el mismo constructo con la misma cohorte. El sesgo se cataloga en lugar de medirse: los retos por género, origen étnico, lengua materna y discapacidad se nombran desde la práctica, y ningún estudio de este conjunto informa de un tamaño del efecto para ninguno de ellos. Las cifras de fiabilidad que existen provienen de un piloto asíncrono y de un ensayo de formación profesional, y ninguno informa de un estudio de generalizabilidad entre tareas, evaluadores y ocasiones, que es el diseño que necesitaría una puntuación destinada a certificar.
 
 ## Concepciones erróneas
 

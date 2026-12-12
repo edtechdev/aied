@@ -1,7 +1,5 @@
 ---
 title: Alfabetización crítica en IA
-created: "2026-12-08T05:33:11-05:00"
-updated: "2026-12-10T17:58:21-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -9,22 +7,28 @@ ethics: [equity-in-ai-education]
 level: [higher ed, k 12]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
-translation_of: concepts/critical-ai-literacy
-source_updated: "2026-12-08T18:32:58-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
+connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026]
+created: "2026-12-08T05:33:11-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-08"
     agent: hermes-agent
-connected_concepts: [ai-literacy, critical-thinking, critical-pedagogy, information-and-media-literacy, equity-in-ai-education, agency, ethics, assessment-validity, academic-integrity, teacher-ai-competency]
-connected_articles: [ayres-critical-ai-literacies-media-literacy-2026, boison-freirean-critical-ai-literacy-framework-2026, li-mroziak-reorienting-critical-ai-literacy, roe-perkins-furze-metaphors-critical-ai-literacy-2025, burriss-multimodal-composition-critical-ai-literacy-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, hosseini-critical-ai-engagement-framework-2026, navarro-rubio-national-ai-strategies-critical-literacy-2026, chaaban-critical-genai-literacy-survey-2026, zou-efl-critical-ai-literacy-essay-revision-2026, minnillo-pairr-adult-esl-self-regulation-2026, favero-critical-ai-tutors-empower-enslave-2025, joung-math-error-genai-literacy-2026, human-centered-ai-teacher-educators-2026, bali-compassionate-learning-design-critical-ai-literacies-2026, stornaiuolo-humanities-genai-integrity-framework-2026, bozkurt-3wai-literacy-scale-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+translation_of: concepts/critical-ai-literacy
+source_updated: "2026-12-12T04:07:28-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
-> **Síntesis:** La alfabetización crítica en IA trata la IA como un arreglo de poder diseñado e históricamente situado, y no solo como una herramienta que se opera. Sus preguntas centrales son quién construyó un sistema, qué conocimiento porta, a quién se vigila, quién se beneficia y qué puede rechazar quien aprende. Esta vertiente lleva la [[ai-literacy|alfabetización en IA]] más allá de la habilidad de prompting y de la comprobación de resultados, hacia el [[critical-thinking|pensamiento crítico]] sobre las condiciones que hacen que la IA parezca inevitable. Se enseña mediante la crítica estructurada, la metáfora, el análisis de errores, la composición y el uso supervisado, y no mediante definiciones. La evidencia es en gran medida conceptual y cualitativa, con algunos estudios de aula pequeños y un instrumento de autoinforme validado.
+> **Síntesis:** La alfabetización crítica en IA trata la IA como un arreglo de poder diseñado e históricamente situado, y no solo como una herramienta que se opera. Sus preguntas centrales son quién construyó un sistema, qué conocimiento porta, a quién se vigila, quién se beneficia y qué puede rechazar quien aprende. Esta vertiente lleva la [[ai-literacy|alfabetización en IA]] más allá de la habilidad de prompting y de la comprobación de resultados, hacia el [[critical-thinking|pensamiento crítico]] sobre las condiciones que hacen que la IA parezca inevitable. Se enseña mediante la crítica estructurada, la metáfora, el análisis de errores, la composición y el uso supervisado, y no mediante definiciones. La evidencia es en gran medida conceptual y cualitativa, con algunos estudios de aula pequeños y estudios de instrumentos de autoinforme.
 
 ## Preguntas para reflexionar
 
@@ -48,9 +52,9 @@ Esto no es [[critical-thinking|pensamiento crítico]] genérico aplicado a un ob
 
 **La resistencia es una postura legítima.** Li y Mroziak sostienen que la alfabetización crítica en IA debería incluir resistir a la IA cuando el discurso dominante trata la adopción como inevitable. Su planteamiento centra el solucionismo tecnológico, el trabajo extractivo y la pedagogía dialógica arraigada en la comunidad. El objetivo es la [[agency|agencia]] colectiva: comunidades que imaginan y construyen futuros tecnológicos alternativos en lugar de adaptarse a un orden dado ([[li-mroziak-reorienting-critical-ai-literacy|Li y Mroziak, 2026]]).
 
-**La rendición de cuentas no se delega con la tarea.** El Marco de Compromiso Crítico con la IA de Hosseini separa la descarga cognitiva de la descarga epistémica. La primera delega esfuerzo; la segunda delega trabajo que forma, interpreta o justifica una afirmación de conocimiento. Un sistema de IA puede imitar el diálogo y el acompañamiento, pero no tiene ninguna posición académica en juego, así que la responsabilidad sigue siendo de quien investiga o de quien estudia. Las dimensiones del marco son postura epistémica, conciencia estructural y acompañamiento epistémico ([[hosseini-critical-ai-engagement-framework-2026|Hosseini et al., 2026]]).
+**La rendición de cuentas no se delega con la tarea.** El Marco de Compromiso Crítico con la IA de Hosseini separa la [[cognitive-offloading|descarga cognitiva]] de la descarga epistémica. La primera delega esfuerzo; la segunda delega trabajo que forma, interpreta o justifica una afirmación de conocimiento. Un sistema de IA puede imitar el diálogo y el acompañamiento, pero no tiene ninguna posición académica en juego, así que la responsabilidad sigue siendo de quien investiga o de quien estudia. Las dimensiones del marco son postura epistémica, conciencia estructural y acompañamiento epistémico ([[hosseini-critical-ai-engagement-framework-2026|Hosseini et al., 2026]]).
 
-**Integridad y alfabetización son el mismo problema.** Stornaiuolo y Elkins sostienen que la prohibición con detección y la adopción acrítica son dos fracasos gemelos. Su marco para humanidades une la [[academic-integrity|integridad académica]] y la alfabetización digital crítica en torno al juicio evaluativo: la capacidad de quien estudia para juzgar la calidad en una disciplina cuyos géneros la IA ahora produce con fluidez ([[stornaiuolo-humanities-genai-integrity-framework-2026|Stornaiuolo y Elkins, 2026]]).
+**Integridad y alfabetización son el mismo problema.** Stornaiuolo y Elkins sostienen que la prohibición con [[ai-detection|detección]] y la adopción acrítica son dos fracasos gemelos. Su marco para humanidades une la [[academic-integrity|integridad académica]] y la alfabetización digital crítica en torno al [[evaluative-judgment|juicio evaluativo]]: la capacidad de quien estudia para juzgar la calidad en una disciplina cuyos géneros la IA ahora produce con fluidez ([[stornaiuolo-humanities-genai-integrity-framework-2026|Stornaiuolo y Elkins, 2026]]).
 
 ## Prácticas que hacen enseñable la criticidad
 
@@ -62,7 +66,7 @@ Esto no es [[critical-thinking|pensamiento crítico]] genérico aplicado a un ob
 
 **Uso supervisado que mantiene a quien aprende como autor.** Stillman y colegas implementaron PAIRR en 13 secciones con alta carga de escritura y 654 estudiantes: leer cómo funcionan los modelos de lenguaje, dar y recibir retroalimentación entre pares, pedir retroalimentación a un chatbot con la instrucción de no reescribir, y luego escribir un plan de revisión y una reflexión. Solo el 51,7 por ciento del estudiantado adoptó los roles antropomórficos que ofrecía la consigna de reflexión. La metáfora de una estudiante, «una máquina expendedora de retroalimentación», se convirtió en la alternativa del artículo a una narrativa comercial de ausencia de esfuerzo ([[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al., 2026]]).
 
-**Taxonomías de tareas disciplinares.** Dierickx y colegas mapean las tareas asistidas por LLM a lo largo de las etapas del periodismo: recogida de noticias, construcción de sentido, edición y publicación. Cada tarea lleva un prompt de referencia y una estrategia de riesgo y mitigación. El diseño trata el prompting como juicio profesional situado y no como una habilidad técnica neutra, lo que convierte el sesgo, la alucinación, la dependencia excesiva y la supervisión editorial en parte de la tarea misma ([[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx et al., 2026]]).
+**Taxonomías de tareas disciplinares.** Dierickx y colegas mapean las tareas asistidas por LLM a lo largo de las etapas del periodismo: recogida de noticias, construcción de sentido, edición y publicación. Cada tarea lleva un prompt de referencia y una estrategia de riesgo y mitigación. El diseño trata el prompting como juicio profesional situado y no como una habilidad técnica neutra, lo que convierte el sesgo, la [[hallucination-risk|alucinación]], la dependencia excesiva y la supervisión editorial en parte de la tarea misma ([[dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026|Dierickx et al., 2026]]).
 
 **Rutinas de retroalimentación para personas adultas.** Minnillo probó PAIRR en seis clases de ESL para personas adultas en un community college de California: 116 estudiantes en la intervención y 191 en secciones de comparación. La valoración de la retroalimentación de la IA subió respecto del grupo de comparación, y la codificación cualitativa encontró estudiantes que juzgaban los comentarios de la IA y actuaban sobre ellos. El análisis cuantitativo no encontró cambios significativos en el conocimiento sobre IA autodeclarado, y la gestión del afecto apenas apareció, así que la alfabetización crítica en IA en el sentido más pleno no se desarrolló de forma visible ([[minnillo-pairr-adult-esl-self-regulation-2026|Minnillo, 2026]]).
 
@@ -72,19 +76,21 @@ Esto no es [[critical-thinking|pensamiento crítico]] genérico aplicado a un ob
 
 **Las estrategias nacionales especifican poco el cultivo.** Navarro-Rubio y Rumayor codificaron 43 estrategias nacionales de IA con un marco de once indicadores. La reflexividad alcanzó el 25,2 por ciento de su máximo posible y el cultivo el 9,6 por ciento; la creatividad promedió 0,32 sobre 3, con 29 estrategias en cero. El indicador más cercano a la alfabetización crítica, si quien aprende puede cuestionar la IA y anularla, quedó por detrás de la transparencia y la conciencia. El hallazgo es un problema de vocabulario en la [[educational-policy-ai|política educativa de IA]], no una tabla de clasificación ([[navarro-rubio-national-ai-strategies-critical-literacy-2026|Navarro-Rubio y Rumayor, 2026]]).
 
-**La medición es preliminar.** Chaaban, Naccache y Qadhi desarrollaron una encuesta de 23 ítems sobre alfabetización crítica en IA generativa para la escritura académica. Cuatro dimensiones sobrevivieron a la validación: alfabetización funcional, agencia y autonomía, uso ético y responsable, y uso reflexivo. La fiabilidad fue fuerte, pero el ajuste absoluto resultó más débil que los referentes convencionales, y el instrumento mide una perspectiva autodeclarada y no la competencia de escritura ([[chaaban-critical-genai-literacy-survey-2026|Chaaban et al., 2026]]).
+**La medición es preliminar.** Chaaban, Naccache y Qadhi desarrollaron una encuesta de 23 ítems sobre alfabetización crítica en IA generativa para la escritura académica. Cuatro dimensiones sobrevivieron a la validación: alfabetización funcional, agencia y autonomía, uso ético y responsable, y uso reflexivo. La fiabilidad fue fuerte, pero el ajuste absoluto resultó más débil que los [[benchmark|referentes]] convencionales, y el instrumento mide una perspectiva autodeclarada y no la competencia de escritura ([[chaaban-critical-genai-literacy-survey-2026|Chaaban et al., 2026]]).
 
-**La formación docente necesita tiempo de diseño, no un módulo.** Baran y colegas ejecutaron tres ciclos de investigación basada en diseño con siete formadores de docentes y produjeron un currículo de cinco módulos con siete actividades de IA centrada en lo humano. Los módulos cubren conocimiento fundacional, ética y sesgo, integración pedagógica, implementación y política, e IA centrada en lo humano en educación. El estudio reenmarca la alfabetización crítica como práctica de diseño y sitúa a quienes forman docentes como custodios éticos y no como receptores de un paquete de capacitación ([[human-centered-ai-teacher-educators-2026|Baran et al., 2026]]).
+[[bozkurt-3wai-literacy-scale-2026|Bozkurt, Ertan y Cömert]] encontraron que las personas adultas distinguían lo que sabían sobre la IA, cómo la usaban y cómo entendían sus implicaciones éticas en un [[self-report-measures|cuestionario]] de 17 ítems. Los autores no observaron a las personas participantes tomar una decisión ética. Para examinar esa parte de la alfabetización crítica, un [[teacher-role|docente]] podría preguntar quién puede impugnar un uso propuesto de la IA y qué justificaría rechazarlo.
+
+**La formación docente necesita tiempo de diseño, no un módulo.** Baran y colegas ejecutaron tres ciclos de [[design-based-research|investigación basada en diseño]] con siete formadores de docentes y produjeron un [[curriculum-design|currículo]] de cinco módulos con siete actividades de IA centrada en lo humano. Los módulos cubren conocimiento fundacional, ética y sesgo, integración pedagógica, implementación y política, e IA centrada en lo humano en educación. El estudio reenmarca la alfabetización crítica como práctica de diseño y sitúa a quienes forman docentes como custodios éticos y no como receptores de un paquete de capacitación ([[human-centered-ai-teacher-educators-2026|Baran et al., 2026]]).
 
 **El cuidado y la justicia pertenecen al diseño desde el principio.** Bali y colegas describen un modelo de Diseño Compasivo del Aprendizaje con cuatro dimensiones: participación, justicia, cuidado y praxis. Su relato de praxis abarca un proyecto de juegos narrativos digitales en El Cairo, un curso en línea de seis semanas en Ciudad del Cabo y un proceso de directrices universitarias en Rhodes. El argumento es que el cuidado y la justicia no pueden añadirse como una semana de ética al final; tienen que dar forma al diseño del propio trabajo de alfabetización ([[bali-compassionate-learning-design-critical-ai-literacies-2026|Bali et al., 2026]]).
 
-**Los tutores pueden empoderar o descualificar.** El documento de posición de Favero y colegas advierte que los tutores de IA sin salvaguardas intencionadas arriesgan atrofia cognitiva, pérdida de agencia y daño ético. El documento pide una tutoría transparente y críticamente informada, y perspectivas del estudiantado en el diseño y el despliegue de sistemas de [[intelligent-tutoring|tutoría inteligente]]. No presenta ninguna prueba empírica ([[favero-critical-ai-tutors-empower-enslave-2025|Favero et al., 2025]]).
+**Los tutores pueden empoderar o descualificar.** El documento de posición de Favero y colegas advierte que los tutores de IA sin [[guardrails|salvaguardas]] intencionadas arriesgan atrofia cognitiva, pérdida de agencia y daño ético. El documento pide una tutoría transparente y críticamente informada, y perspectivas del estudiantado en el diseño y el despliegue de sistemas de [[intelligent-tutoring|tutoría inteligente]]. No presenta ninguna prueba empírica ([[favero-critical-ai-tutors-empower-enslave-2025|Favero et al., 2025]]).
 
 ## Límites
 
 - Gran parte de la vertiente es conceptual. Boison, Hosseini, Li y Mroziak, y Favero ofrecen marcos o argumentos de posición, y no intervenciones probadas.
 - Los estudios empíricos son pequeños y a menudo de un solo sitio: tres estudiantes en Zou, 22 estudiantes de undécimo grado en Burriss, siete formadores de docentes en Baran, un solo community college en Minnillo.
-- La medición es escasa. El instrumento de Chaaban es de autoinforme y con un ajuste absoluto más débil, y ningún estudio de esta página demuestra que una intervención de alfabetización crítica mejore la transferencia posterior.
+- La medición es escasa. Los instrumentos de Chaaban y de Bozkurt aportan evidencia sobre cómo las personas describen su juicio. Si la enseñanza cambia cómo ejercen ese juicio en un entorno nuevo sigue siendo una pregunta abierta.
 - El análisis de política codifica documentos de estrategia y no práctica de aula, y sus puntuaciones absolutas dependen de si se codifican perfiles o documentos completos.
 - La literatura crítica corre el riesgo de tratar la resistencia como un resultado sin especificar qué debería poder hacer de otro modo quien aprende. Es una pregunta de diseño que el campo no ha resuelto.
 

@@ -1,7 +1,7 @@
 ---
 title: "Formación docente"
 created: "2026-09-28T19:17:40-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -13,7 +13,7 @@ pedagogy: [tpack]
 connected_concepts: [teacher-role, tpack, teacher-ai-competency, ai-literacy, educational-development, k-12, ethics, ai-education, learning-sciences, chemistry-education]
 connected_articles: [shukla-ai-teacher-education-frameworks-review-2026, bicer-genai-pd-math-creativity-2026, nash-preservice-teachers-classroom-ai-policies-2026, zou-is-this-a-trap-student-teachers-genai-2026, pishtari-teacher-ai-training-learning-design-2026, pedagogy-first-technology-second-teacher-knowledge-2026, preservice-teachers-responsible-genai-2026, harnessing-ai-preservice-teachers-scoping-2026, designing-ai-professional-development-itpack-2026, human-centered-ai-teacher-educators-2026, teaching-the-teachers-genai-tpk-review-2026, teachers-ai-knowledge-genai-lesson-planning-2026, choi-teacher-ai-interaction-lesson-design-2026, conceptualizing-preservice-teachers-ai-readiness-2026, ai-tpack-mathematics-teacher-education-2026, intelligent-tpack-ethics-teachers-trust-distrust-2026, microbit-robotics-machine-learning-teacher-training-2026, aaiwa-ai-authentic-assessment-metacognition-2026, science-educators-ai-literacy-postqualification-2026, context-based-ai-secondary-chemistry-2026, educasim-cs1-instructional-practice, chen-preservice-teachers-chatgpt-lpa-2026, motivation-shape-future-education-ai-switzerland-china, ai-supported-inquiry-photosynthesis-respiration-2026, reflective-triangle-model-teacher-ai-2026, sahab-model-genai-constructivist-id-2026, riandi-teacher-ai-green-energy-education-2026, longitudinal-ai-usage-ethics-policy-teacher-education-2026, instructional-design-proficiency-masters-math-2026, li-language-educators-genai-review-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, karaismailoglu-ai-lesson-plans-science-experts-2026, teachers-collaborative-evaluation-ai-content-2026, ai-training-science-teacher-tpack-distance-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, unscaffolded-genai-preservice-teachers-quasi-experiment-2026, capability-decision-model-teacher-readiness-2026, heutagogical-teaching-ai-enhanced-education-2026, packard-thinking-partner-framework-adult-learners-2026, wang-genai-metacognitive-prompting-preconceptions-2026, webb-pck-genai-2026, idea-model-doctoral-education-genai-2026, al-harthi-institutional-ai-support-teacher-education-2026, tran-preservice-genai-lesson-planning-mindset-2026, pinto-llorente-responsible-genai-preservice-teachers-2026, elizalde-pedagogical-supervision-genai-review-2026, ozmen-teacher-pedagogical-decisions-genai-2026]
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -40,6 +40,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -120,6 +124,8 @@ Un hallazgo clave en la investigación sobre formación docente es la brecha ent
 ### Práctica instruccional simulada
 
 Más allá del contenido y las creencias, la formación docente recurre cada vez más a las **aulas simuladas** para una práctica activa que pueda escalar. [[educasim-cs1-instructional-practice|EducaSim]] usa agentes estudiantiles generativos (con personalidades, memorias ancladas en el curso y un oráculo de habla con el [[llm|LLM]] como juez) para simular una sección de grupo pequeño destinada a docentes en formación de un curso CS1 que atiende a unos 20.000 estudiantes. Desplegado como herramienta de preparación opcional en 254 sesiones (media de unos 16 min), ofrece práctica de juego de roles de bajo costo (0,05-0,10 dólares por sesión) con retroalimentación estructurada posterior a la sesión (estadísticas de tiempo de habla, conductas instruccionales identificadas por el LLM) y consignas de autorreflexión. Esto complementa el paradigma de [[simulating-students|simulación de estudiantes]]: los aprendices simulados sirven no solo para evaluar, sino para una preparación docente experiencial y de alta frecuencia, sobre todo en cursos en línea masivos donde el acompañamiento en vivo no puede escalar. Un caso específico de una asignatura es **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang y Zhang 2025]]), un chatbot de ChatGPT personalizado que interpreta a un estudiante de secundaria con ideas erróneas comunes sobre el razonamiento proporcional; los futuros docentes de matemáticas de secundaria practicaron el diagnóstico y la corrección de esas ideas en interacciones personalizadas y de bajo riesgo dentro de un curso de didáctica, lo que muestra cómo un juego de roles ligero con [[generative-ai|IA generativa]] puede apoyar una enseñanza basada en la práctica.
+
+Una metodología Q con 42 docentes en ejercicio produjo tres puntos de vista sobre quién debe decidir cuándo entra la IA generativa en el diseño instruccional ([[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]). Dos conservan la autoridad humana a la vez que aceptan delegar tareas acotadas; uno trata la IA como el primer motor de la ejecución sin ceder la decisión final. Los tres rechazaron la idea de que la evaluación sea trabajo barato, que es lo que supone implícitamente buena parte de la política de evaluación.
 
 ## Implicaciones para los formadores de docentes
 

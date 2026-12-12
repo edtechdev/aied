@@ -1,9 +1,9 @@
 ---
-title: "¿Cuáles son los 10 hallazgos principales de la investigación sobre IA en educación que el profesorado debería conocer?"
+title: "¿Cuáles son los 10 hallazgos principales de la investigación sobre IA en educación que los educadores deberían conocer?"
 created: "2026-09-22T18:29:07-04:00"
-updated: "2026-11-14T18:10:00-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: faq
-connected_faqs: [addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
 foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]
@@ -11,7 +11,7 @@ research_method: [literature review]
 audience: [instructors, faculty developers, educational technology developers, administrators, researchers]
 contributors: [editor]
 translation_of: faqs/top-10-findings-ai-education-instructors
-source_updated: "2026-11-14T18:10:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 

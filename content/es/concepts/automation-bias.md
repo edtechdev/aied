@@ -1,7 +1,7 @@
 ---
-title: Sesgo de automatización
+title: "Sesgo de automatización"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -25,6 +25,10 @@ ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
@@ -109,6 +113,8 @@ Una parte importante de la literatura incluye el sesgo de automatización en un 
 Un sesgo distinto se asienta en la salida y no en la persona usuaria. En Esmeraldas (Ecuador), 90 actores educativos y comunitarios describieron que las herramientas de imagen alteraban el tono de piel, la textura del cabello y los rasgos faciales de participantes afroecuatorianos; uno lo calificó de «una forma de racismo, aunque sea digital»: un daño representacional que ninguna métrica de exactitud registra ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales y García Iturralde, 2026]]).
 
 Un experimento de educación odontológica manipuló solo la etiqueta de la fuente en recomendaciones idénticas y encontró tasas de deferencia y de corrección muy cercanas bajo atribuciones a la IA y al profesorado, con estimaciones demasiado imprecisas para establecer equivalencia [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]].
+
+[[automation-bias-human-ai-review-2025|Romeo y Conti (2025)]] sostienen que el constructo se ha tratado como un solo error cuando en realidad son dos. Los errores de comisión aceptan un consejo erróneo; los de omisión no actúan cuando el sistema calla. En 35 estudios, la pericia redujo los errores de comisión y dejó planos los de omisión —en un estudio con 27 radiólogos, la aceptación de falsas alarmas cayó del 79,7% al 19,8%—, y las personas usuarias detectaron los fallos de la IA menos fácilmente que las falsas alarmas, por lo que una explicación puede reparar los primeros y no alcanza los segundos.
 
 ## Dónde la evidencia es escasa, mixta o inversa
 

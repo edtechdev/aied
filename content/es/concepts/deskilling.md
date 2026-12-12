@@ -1,7 +1,7 @@
 ---
 title: "Pérdida de habilidades"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -21,8 +21,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -65,6 +69,8 @@ El segundo estudio es más amplio y más diagnóstico. Un experimento preregistr
 
 Ese par constituye la evidencia más sólida disponible, y conviene enunciar sus límites. Ambos son de horizonte corto y específicos de una tarea, ambos se refieren a la práctica y no al trabajo profesional, y ninguno sigue a nadie más allá de una sesión de prueba.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali et al. (2025)]] sitúan la pérdida en el marco de competencias de una profesión. Al revisar la literatura médica frente a las competencias PACES de los Royal Colleges, encontraron que 12 de las 17 preocupaciones notificadas recaían en habilidades clínicas nombradas —exploración física, diagnóstico diferencial, juicio clínico, comunicación— y que el resto quedaba fuera de cualquier categoría de competencia, en trabajo operativo y específico de la IA. Su mecanismo es la pérdida de oportunidades y no la pereza: quienes se forman pierden la mezcla de casos que antes construía la habilidad, de modo que el déficit reside en el sistema de formación y no en la persona.
+
 ## La escalera: qué pasos puede entregar una persona
 
 El [[prior-knowledge|conocimiento previo]] decide si una tarea es de orden superior o rutinaria para quien la realiza. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] construye la *escalera de la descarga* sobre esa observación: a medida que se acumula experiencia, más pasos se vuelven rutinarios y pueden delegarse, liberando tiempo para el trabajo que la educación valora. La escalera se detiene en el núcleo que una persona debe seguir haciendo para alcanzar un [[evaluative-judgment|juicio evaluativo]] sobre el resultado de la herramienta.
@@ -87,6 +93,8 @@ Su cuarto estudio complica la tranquilidad. Cuando se les preguntó directamente
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] rebautizan el problema en la [[medical-education|educación médica]] como clasificación errónea y no como uso indebido, y dividen el fallo en pérdida de habilidades, no adquisición de habilidades y adquisición errónea de habilidades. Su marco SCAN pregunta qué modo de interacción puede soportar una tarea dada, lo que sitúa la decisión en el nivel de la persona y la tarea y no en el de la cohorte.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] trazan el bucle dentro de una única firma de contabilidad. El software gestionaba en silencio los diferenciales de depreciación, las personas contables perdieron la capacidad de calcularlos, y fue la fiabilidad y no el fallo lo que impulsó la pérdida: el sistema acertaba, así que nadie comprobaba, y la comprobación se atrofió. Su explicación de los remedios es la que importa para el diseño, porque la conducción consciente rinde después de un retraso mientras que la confianza rinde ahora, de modo que donde nada lo contrarreste el bucle rápido se lleva la carga.
+
 ## La laguna en la medición
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nombra lo que casi nadie ha medido: qué ocurre después de retirar el asistente durante días o semanas. El artículo propone una curva de lavado con parámetros estimables, cuatro resultados cualitativos (rebote elástico, meseta parcial, andamiaje latente y sobrerrecuperación) y seis predicciones falsables. No informa de datos propios. [[favero-critical-ai-tutors-empower-enslave-2025|El artículo de posición de Favero (2025)]] fijó el vocabulario que los estudios posteriores ponen a prueba, al advertir de una generación de estudiantes cognitivamente atrofiados sin ofrecer evidencia de ninguna.
@@ -106,6 +114,8 @@ Aquí corresponde una advertencia. [[hahn-ai-worked-examples-physics-undergradua
 Orquestar un sistema humano–IA es una capacidad por derecho propio, que el marco de los bienes comunes cognitivos llama Dominio Distribuido. No es gratuita y no es general. La alfabetización en verificación predijo la autorregulación metacognitiva en ese mismo estudio de 533 estudiantes (0,167), pero no el pensamiento crítico ni la resolución de problemas de forma directa.
 
 La posición honesta es que la [[ai-literacy|alfabetización en IA]] reduce el riesgo sin eliminarlo. Las partes que importan son estrechas y enseñables: saber qué delegar, cómo comprobar el resultado y cuándo dejar de preguntar. La [[trust-calibration|calibración de la confianza]] y el [[evaluative-judgment|juicio evaluativo]] nombran la misma capacidad desde otras direcciones, y el resultado sobre la retroalimentación metacognitiva muestra que una indicación breve en el momento de la elección puede moverla.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] hace explícito el objetivo docente para la cirugía. La capa erosionable es la supervisión cognitiva —advertir que una superposición, un aviso o una alerta es errónea— y no el control manual, así que la invalidación se formula como una competencia graduada con conductas observables, puntuada en ambas direcciones: aceptar el buen consejo y rechazar el malo. El artículo es una opinión y no incluye aprendices ni medidas de resultado, así que el plan de estudios es una propuesta y no una intervención probada.
 
 ## Diseñar contra la pérdida de habilidades
 

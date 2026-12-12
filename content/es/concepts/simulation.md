@@ -1,18 +1,14 @@
 ---
-connected_resources: [openmaic, primer]
 title: Simulación
-created: "2026-09-28T18:23:55-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+connected_resources: [openmaic, primer]
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027]
-translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+created: "2026-09-28T18:23:55-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -34,6 +30,14 @@ ai_assist:
     role: translation
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+translation_of: concepts/simulation
+source_updated: "2026-12-11T16:40:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -111,6 +115,8 @@ La mayor parte del trabajo sobre conversación simulada pregunta con qué fideli
 El marco funciona como una prueba y no como un catálogo. Tres preguntas deciden cualquier función: qué pasaría al agente, si el docente podría corregir un fallo y a quién se podría pedir que respondiera por las palabras del agente. Una función sin respuesta a la tercera no es candidata. Aplicada a la preparación, la prueba arroja seis veredictos: el diagnóstico y la logística son delegables, los objetivos declarados lo son en parte, y el contrato de ficción, la [[pedagogical-safety|seguridad psicológica]] y las condiciones de evaluación se rechazan. En el debriefing, el artículo plantea tres posturas que un agente podría adoptar —experto, personaje y mayéutica— y describe el modo de fallo de la mayéutica: un agente construido para enseñar no respondiendo nunca dejó frustrados a los estudiantes. Es un marco de diseño, no un estudio de resultados. Los autores declaran que no se recogieron datos para la investigación y que el despliegue descrito es un piloto leído a través de las observaciones del propio docente.
 
 Si los pacientes simulados alcanzan los resultados afectivos para los que fueron construidos es una pregunta distinta. [[ismail-affective-domain-ai-healthcare-review-2026|Una revisión del dominio afectivo en la educación sanitaria apoyada por IA]] encuentra que la literatura es escasa y que los resultados son sobre todo [[self-report-measures|autoinforme]] de confianza, con pocos estudios que midan la comunicación observada.
+
+Una revisión narrativa de la formación farmacéutica basada en simulación sitúa la IA generativa como una capa amplificadora sobre la simulación existente y no como una modalidad nueva [[john-currie-pharmacy-simulation-ai-2027|John y Currie]]. Las herramientas predictivas, generativas y agénticas conllevan riesgos distintos dentro de esa capa. La evidencia de la revisión es más escasa justo donde su arquitectura es más elaborada: la transferencia del desempeño simulado al desempeño en el lugar de trabajo es la premisa del diseño y no un resultado demostrado.
 
 ## Concepciones erróneas comunes
 

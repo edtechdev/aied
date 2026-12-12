@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: IA multimodal
 created: "2026-09-28T21:03:34-04:00"
-updated: "2026-12-10T17:53:10-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -30,6 +30,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [generative-ai, llm, knowledge-graph, intelligent-tutoring, ai-literacy, prompt-engineering, feedback, assessment, educational-measurement, item-response-theory, student-modeling, socratic-method, scaffolding, ai-ed-evaluation, benchmark, higher-ed, equity-in-ai-education, privacy, stem-education, inclusive-learning, ai-technologies, virtual-and-augmented-reality, speech-and-voice-technologies, arts-and-media-education, sensor-and-gaze-analytics]
 connected_articles: [elkington-human-centred-assessment-value-2026, burriss-multimodal-composition-critical-ai-literacy-2026, student-attention-estimation-fairness-2026, omniphys-multimodal-physics-benchmark-2026, drawedumath-vlm-struggling-students-2026, multimodal-learning-genai, syal-multimodal-dialogue-stem-2026, multimodal-ai-feedback-learning, multimodal-prompting-ai-literacy, multimodal-item-parameter-estimation-2026, ai-guided-learning-audiovideo-2026, multimodal-knowledge-graph-educational-reasoning, mllm-scientific-visualization-literacy, multimodal-affective-its-presentation, kar-mathbuddy-affective-math-tutoring-2025, llm-cognitive-diagnosis-handwritten-math, nuclear-diffusion-text-to-image-learning-2026, privacy-aware-classroom-incident-recognition-2026, genai-cybersecurity-ocr-multimodal-instruction-2025, cfes-p24-multimodal-slide-auditing-2026, ai-grading-handwritten-physics-2026, lu-ai-multimodal-writing-critical-thinking-2026, cvengros-grading-handwritten-chemistry-ai-2026, geovad-bench-visual-chain-of-thought-geometry-2026, muse-vlm-artistic-image-benchmark-2026, ai-assisted-physics-lab-report-assessment-2026, kim-ai-embodied-learning-review-2026, gao-homework-in-the-wild-mllm-perception-2026]
@@ -63,7 +67,7 @@ La IA multimodal permite a los estudiantes producir contenido y trabajar con él
 - **La evaluación multimodal** pasa de los ensayos a artefactos que combinan texto, imagen, audio y vídeo, con docentes que usan la IA para dar [[scaffolding|andamiaje]] a la creación y la retroalimentación en lugar de sustituir la producción del propio estudiante.([[multimodal-learning-genai|Varga-Atkins et al., 2026]])
 - **La elección de modalidad es un juicio educativo, no un envase.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]] sostiene que elegir entre formatos escritos, orales, digitales y multimodales decide qué se vuelve posible para los estudiantes y visible para los evaluadores, y cuenta la elección controlada entre modalidades como una restricción generativa y no como un detalle administrativo.
 - **La composición multimodal del estudiante como andamiaje del pensamiento crítico conlleva un intercambio.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]] muestran que hacer que estudiantes de primaria superior conviertan narraciones escritas en imágenes generadas por IA y vídeos cortos sostuvo ganancias sostenidas en interpretación, análisis, evaluación y explicación, pero no en inferencia. Como los elementos visuales hacían explícito el significado del relato, los estudiantes informaron de que necesitaban inferir menos el significado implícito a partir del texto solo; fue la colaboración entre pares, y no la herramienta multimodal, la que restauró las ocasiones de inferir. El valor de la IA multimodal como socio en la construcción de significado es, por tanto, específico de cada dimensión y depende de un [[learning-design|diseño instruccional]] que reintroduzca deliberadamente el trabajo inferencial y de [[self-regulated-learning|autorregulación]] que la externalización en el artefacto puede cortocircuitar.
-- **La [[writing-education|composición]] multimodal del estudiante como alfabetización crítica en IA.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analizan los anuncios de servicio público en vídeo, de entre 90 segundos y 3 minutos, de 22 estudiantes de undécimo grado sobre cuestiones de [[ethics|ética]] de la IA elegidas por ellos mismos (vigilancia mediante portátiles regulados por la escuela y "pases" electrónicos, [[privacy|consentimiento informado]] y acusación algorítmica punitiva) como [[ai-literacy|alfabetización crítica en IA]] puesta en práctica al componer con imagen en movimiento, sonido, texto y los propios cuerpos de los estudiantes. En las siete películas el daño aparecía como surgido del entrelazamiento entre humanos y máquinas y no de la herramienta sola (un "acosador de IA" antropomorfizado fue interpretado por un actor humano en tres de las siete), y 15 de las 18 respuestas de final de unidad decían que componer había cambiado su comprensión de la ética de la IA. Los autores sostienen que los productos multimodales tanto *demuestran* como *comunican* la competencia crítica: artefactos productivos, reflexiones y discurso cívico pueden servir como evidencia de [[assessment|evaluación]] que las escalas de alfabetización solo de texto estructuralmente no captan.
+- **La [[composition|composición]] multimodal del estudiante como alfabetización crítica en IA.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analizan los anuncios de servicio público en vídeo, de entre 90 segundos y 3 minutos, de 22 estudiantes de undécimo grado sobre cuestiones de [[ethics|ética]] de la IA elegidas por ellos mismos (vigilancia mediante portátiles regulados por la escuela y "pases" electrónicos, [[privacy|consentimiento informado]] y acusación algorítmica punitiva) como [[critical-ai-literacy|alfabetización crítica en IA]] puesta en práctica al componer con imagen en movimiento, sonido, texto y los propios cuerpos de los estudiantes. En las siete películas el daño aparecía como surgido del entrelazamiento entre humanos y máquinas y no de la herramienta sola (un "acosador de IA" antropomorfizado fue interpretado por un actor humano en tres de las siete), y 15 de las 18 respuestas de final de unidad decían que componer había cambiado su comprensión de la ética de la IA. Los autores sostienen que los productos multimodales tanto *demuestran* como *comunican* la competencia crítica: artefactos productivos, reflexiones y discurso cívico pueden servir como evidencia de [[assessment|evaluación]] que las escalas de alfabetización solo de texto estructuralmente no captan.
 
 ### 2. Tutoría multimodal y la frontera de capacidad
 

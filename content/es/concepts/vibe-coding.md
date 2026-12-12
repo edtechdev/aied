@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 ---
 
@@ -78,6 +82,8 @@ La promesa de desarrollo de usuarios finales del vibe coding tiene que ver con q
 ## Aprendizaje, agencia y el riesgo de dependencia excesiva
 
 El vibe coding reabre preguntas centrales sobre qué se aprende cuando la IA automatiza la implementación. Como la persona usuaria no lee el código, debe confiar en el comportamiento del modelo, lo que convierte el vibe coding en un caso de alto riesgo de la tensión entre la [[agency|agencia]] y la [[cognitive-offloading|dependencia excesiva]] que recorre la programación asistida por IA. Los currículos están respondiendo al pasar de enseñar a implementar a enseñar a dirigir, verificar y auditar artefactos generados por IA (véanse [[reshaping-cs-education-genai|la reconfiguración de la informática de grado]] y la [[agentic-ai|ingeniería de software agéntica]]). El vibe coding también cambia la posición epistémica de quien aprende: el éxito depende menos de escribir código que de expresar la intención con precisión y evaluar el comportamiento frente a los objetivos, competencias más cercanas al [[computational-thinking|pensamiento computacional]] y a la escritura estructurada que al dominio tradicional de la sintaxis.
+
+¿Qué debería contar como trabajo del estudiantado cuando el objetivo de aprendizaje es la [[physics-education|física]]? En una prepublicación conceptual, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] propone que el estudiantado de secundaria superior especifique las relaciones de un modelo, delegue la generación del código y compruebe el resultado contra el conocimiento del dominio. El profesorado podría evaluar una predicción, la prueba que eligió el estudiante y su explicación de una discrepancia. Si esto desarrolla una comprensión transferible sigue sin comprobarse.
 
 Un segundo límite aparece en la propia construcción: eliminar la barrera de la programación puede dejar intacta la carga de diagnóstico. Dos estudios de caso de ingeniería hicieron que un docente construyera [[simulation|simulaciones]] web funcionales de un sistema de gestión térmica de baterías y de tres protocolos ARQ pidiendo a Gemini en lenguaje llano en unas pocas horas ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Un error de paquete duplicado sobrevivió entonces a prompts repetidos, incluido uno que enunciaba el comportamiento requerido. Solo se corrigió cuando el docente razonó desde el comportamiento del protocolo hasta un intervalo de tiempo de espera insuficiente, un parámetro que la interfaz nunca exponía. No se midió el efecto de ninguna de las dos simulaciones sobre el aprendizaje, así que el relato establece viabilidad y no eficacia.
 

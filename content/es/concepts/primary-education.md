@@ -1,13 +1,14 @@
 ---
 title: "Educación primaria"
-created: "2026-11-15T10:10:19-05:00"
-updated: "2026-12-04T12:19:03-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
-contributors: [editor]
+connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
+connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
+created: "2026-11-15T10:10:19-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -25,11 +26,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
-connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/primary-education
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -51,7 +55,7 @@ Los niños tienen habilidades limitadas con el teclado, una [[metacognition|meta
 
 ## Qué puede sostener la base de evidencia
 
-- **La literatura es amplia pero superficial.** Una revisión de 31 estudios sobre IA en la [[language-learning|enseñanza de lenguas]] en primaria entre 2013 y 2025 encontró que el trabajo se concentraba en la expresión oral, la alfabetización y el vocabulario, mientras que la gramática, la comprensión auditiva y la lengua de signos apenas se estudiaban. La mayoría eran [[qualitative-research|cualitativos]] o de [[mixed-methods-research|métodos mixtos]], con muestras medianas y sin franja de grado.
+- **La literatura es amplia pero superficial.** [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir y Tiernan]] revisaron 31 estudios sobre [[language-learning|enseñanza de lenguas]] en primaria. La expresión oral, la alfabetización y el vocabulario recibieron la mayor atención. Pocos estudios abordaron la gramática, la comprensión auditiva o la lengua de signos, y la mayoría usó [[qualitative-research|métodos cualitativos]] o [[mixed-methods-research|métodos mixtos]] sin especificar el grado. Un centro que elige una actividad de comprensión auditiva para primer grado debería buscar evidencia sobre esa habilidad y ese grupo de edad.
 
 - **El ensayo de lengua primaria más sólido es modesto.** Una [[meta-analysis-systematic-review|revisión de alcance]] de 119 informes sobre herramientas mediadas por IA en inglés de primaria incluyó un [[rct|ensayo aleatorizado]] por conglomerados con 217 estudiantes de segundo grado [[multilingual-learning|aprendices de inglés]]. Encontró un tamaño del efecto de .38 en las palabras enseñadas y efectos no significativos en el vocabulario estandarizado y la [[reading-education|comprensión lectora]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li y Zhou, 2026]]).
 
@@ -110,6 +114,8 @@ Un diseño que alcanza varios hilos a la vez es posible. Niños de ocho a doce a
 La enseñanza sigue la lógica construccionista, pero con agentes en lugar de papel. Los agentes aparecieron en 15 de 25 estudios, los dispositivos centrados en software en 8 y las actividades sin conexión en 3; Teachable Machine, Jibo, Cozmo y Alexa permitieron a los niños entrenar un modelo sin escribir código. De los 16 estudios que nombran un marco, 8 usaron el construccionismo o el constructivismo y 6 el modelo ARCS. Los revisores cuestionan la secuencia habitual que enseña programación basada en reglas antes del aprendizaje basado en datos, ya que el aprendizaje automático pide al niño curar ejemplos en lugar de escribir reglas.
 
 Lo que cuenta como evidencia es más delgado que lo que se enseña. Las encuestas aparecieron en 19 de 25 estudios, a menudo como ítems únicos sobre disposición o intención, y solo 15 de 25 informaron algún resultado de aprendizaje. Las entrevistas (11) y las [[rubrics|rúbricas]] de artefactos (8) fueron donde apareció la comprensión conceptual. Esta es la base bajo la escala de [[self-assessment|autoevaluación]] validada más arriba: un instrumento sólido para la competencia percibida, en una literatura que rara vez pone a prueba la competencia demostrada.
+
+La recepción y el aprendizaje también piden preguntas distintas. En Taiwán, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang y Wu]] encontraron que el estudiantado de 9 a 12 años valoró una guía elemental de IA más favorablemente que el estudiantado mayor valoró otra edición tras unos 30 minutos de uso. La edad, la edición y la orientación docente variaban juntas. Un centro puede usar esas valoraciones para elegir actividades que pilotar y después comprobar qué puede hacer el alumnado por su cuenta.
 
 Un mapa sistemático de la investigación en ciencias de primaria llega al mismo problema desde otro corpus. En 103 publicaciones indexadas en Scopus de 2023 a principios de 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita y Putra (2026)]] encontraron que los resultados se ampliaban hacia territorio afectivo y regulatorio mientras los resultados epistémicos seguían siendo escasos. Pocos estudios preguntaron si los niños podían separar la observación de la inferencia o juzgar los límites de una afirmación generada por IA. Su advertencia sobre la evaluación es específica de esta franja: las tareas de desempeño de la primaria superior producen explicaciones parciales, dibujos y gestos, y un evaluador que marca como incorrecta una respuesta productiva para el desarrollo elimina el valor formativo. Los autores de ambas literaturas se concentran en China, Estados Unidos y Hong Kong, y la revisión de primaria añade una brecha de género, con los niños informando más confianza y disposición (Dai et al., 2020, según se informa en Yim y Su).
 

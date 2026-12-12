@@ -1,8 +1,6 @@
 ---
-connected_resources: [mglearn]
 title: Aprendizaje de lenguas
-created: "2026-09-28T20:12:29-04:00"
-updated: "2026-12-10T17:52:35-05:00"
+connected_resources: [mglearn]
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -10,6 +8,11 @@ ethics: [equity-in-ai-education]
 discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
+connected_faqs: [ai-support-reading-comprehension]
+connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies]
+connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026, ai-chatbots-efl-conversational-skills-saudi-2026, saputra-jaliliy-ai-agents-language-learning-review-2026]
+created: "2026-09-28T20:12:29-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -35,11 +38,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_faqs: [ai-support-reading-comprehension]
-connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies]
-connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026, ai-chatbots-efl-conversational-skills-saudi-2026, saputra-jaliliy-ai-agents-language-learning-review-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -94,6 +98,8 @@ La calidad del diseño, y no la frecuencia de uso, fue lo que sostuvo el efecto 
 **La instrucción gramatical con IA generativa funciona mediante la revisión, no mediante el comentario.** En un cuasiexperimento de diez semanas con 88 estudiantes etíopes de inglés como lengua extranjera, los ciclos de borrador, prompt, reflexión y revisión elevaron la gramática (η² = 0,499) y la escritura global, y las puntuaciones de contenido subieron aunque el prompt prohibía la retroalimentación sobre el contenido ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa y Abo, 2026]]).
 
 Quienes aprenden con el mismo chatbot no regulan el aprendizaje de la gramática de la misma manera. En un módulo de diez semanas con DeepSeek y 55 estudiantes chinos de inglés como lengua extranjera, tres perfiles cognitivo-motivacionales produjeron redes de estrategias distintas: el grupo de alta pertinencia ejecutó un ciclo cerrado de explicitud, monitoreo, práctica implícita y retroalimentación; el grupo de alta carga osciló entre la práctica implícita y la retroalimentación correctiva, y un pequeño grupo de baja carga se mantuvo centrado en la planificación ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang y Hao, 2026]]). Los autores proponen breves comprobaciones de la dificultad percibida y la satisfacción de necesidades para decidir qué estudiantes necesitan una rutina de prompts más estructurada.
+
+Una revisión de alcance de 263 estudios indexados en SSCI sobre agentes de IA para el aprendizaje de lenguas encuentra que la producción crece con fuerza después de 2023 y se desplaza de los sistemas de diálogo y los tutores inteligentes hacia agentes generativos orientados a la retroalimentación [[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra y Jaliliy]]. Los estudios de diseño y desarrollo superan a los experimentales en 172 frente a 99, y el inglés domina las lenguas estudiadas con 219 registros. El campo documenta sus herramientas con más detalle que su aprendizaje.
 
 ## Implicaciones para el profesorado de lenguas
 

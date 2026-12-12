@@ -1,7 +1,7 @@
 ---
-title: Pedagogías y estrategias de enseñanza
+title: "Pedagogías y estrategias de enseñanza"
 created: "2026-09-25T03:54:11-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,6 +28,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 connected_concepts: [pedagogical-partnerships, online-teaching-and-learning, learning-theories, learning-sciences, learning-gains, learning-design, metaphors-and-analogies, active-learning, collaborative-learning, project-based-learning, case-based-learning, experiential-learning, game-based-learning, socratic-method, scaffolding, learning-by-teaching, self-regulated-learning, culturally-relevant-pedagogy, universal-design-for-learning, critical-pedagogy, teacher-role, teacher-ai-competency, ai-literacy, curriculum-design, higher-ed, k-12, llm-training-and-fine-tuning]
 connected_articles: [genai-didactic-pedagogical-mediator-2026, pedagogy-first-technology-second-teacher-knowledge-2026, wang-zhang-pedagogical-partnerships-genai-2026, ai-communities-of-inquiry-2026, instructional-guidance-genai-learning, generative-ai-guardrails-harm-learning, agentic-ai-pedagogical-best-practice-2026, jeon-isd-agent-bench-2026, ai-learning-tools-engineering-education-needs, kibar-ilgaz-ai-instructional-design-review-2026, liu-ai-literacy-interventions-meta-analysis-2026, cognitive-distribution-student-genai-interaction-2026, fowlin-operationalizing-learning-principles-ai]
@@ -64,6 +68,8 @@ Las estrategias de enseñanza y las pedagogías individuales forman un conjunto 
 
 **Los enfoques no son secuencias, y la diferencia decide los resultados.** Todo lo anterior describe *qué tipo* de enseñanza está ocurriendo. Los [[pedagogical-patterns|patrones pedagógicos]] describen el *orden* de las acciones dentro de una lección —qué hace primero el estudiantado, dónde entra la IA y dónde permanece el juicio humano—, y esas secuencias probadas se documentan por separado, porque una misma herramienta ayuda o perjudica según su posición en el orden. Intentar un problema antes de que la IA ofrezca ayuda, y recibir pistas en lugar de respuestas, es la disposición con el respaldo más consistente en la base de evidencia; poner al asistente primero es una de las formas mejor documentadas de deprimir el rendimiento posterior sin ayuda. Una pedagogía adoptada sin decidir ese orden deja sin fijar la variable decisiva.
 
+En la [[medical-education|educación de las profesiones de la salud]], [[fowlin-operationalizing-learning-principles-ai|Fowlin y colaboradores (2025)]] proponen construir una habilidad central de forma independiente antes de introducir la IA como un socio cuyas sugerencias el estudiantado critique. En una [[case-based-learning|discusión de casos]], el estudiantado podría primero explicar su interpretación, después compararla con una alternativa de la IA y defender qué detalles deberían cambiar su razonamiento. Los autores ofrecen un marco de diseño. No comprobaron si esta secuencia previene la [[deskilling|pérdida de habilidades]].
+
 ## Cómo aparece la pedagogía en la IA en la educación
 
 La [[research-methods-aied|investigación]] examina la pedagogía en la intersección de la IA y la enseñanza de varias maneras:
@@ -73,7 +79,7 @@ La [[research-methods-aied|investigación]] examina la pedagogía en la intersec
 - **La pedagogía determina el efecto de la IA.** Un hallazgo recurrente es que *cómo* se usa la IA importa tanto como *si* se usa. La [[instructional-guidance-genai-learning|investigación sobre la orientación instruccional]] y los [[generative-ai-guardrails-harm-learning|ensayos controlados aleatorizados con tutores con barreras]] muestran que la misma IA puede perjudicar o ayudar según el envoltorio pedagógico (pistas frente a respuestas, uso estructurado frente a uso abierto).
 - **El conocimiento pedagógico pesa más que el técnico.** En 46 docentes y 2.832 estudiantes, el conocimiento pedagógico de la IA del profesorado predijo las percepciones del estudiantado sobre la IA para el bien social y su intención de aprender IA, mientras que el conocimiento técnico por sí solo resultó insuficiente, y ninguno de los dos predijo el conocimiento de IA del estudiantado ([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen et al. (2026)]]).
 - **Descargar trabajo administrativo es donde más claramente contribuye la IA.** Una revisión PRISMA de 28 estudios encontró que la IA mejoraba con mayor frecuencia la planificación didáctica y el diseño de la [[assessment|evaluación]], y que su beneficio más reportado era la automatización de la calificación, la retroalimentación y el seguimiento del progreso (18 estudios, 64,2%), mientras que la alineación pedagógica era el desafío más citado (14) ([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar e Ilgaz (2026)]]).
-- Un ECA por conglomerados en 108 escuelas acota esa afirmación: Aila redujo el tiempo de planificación en 0,81 horas semanales con una cobertura del 7% de las lecciones, con un uso que decayó a lo largo de diez semanas y sin medir ningún resultado del alumnado ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
+- Un [[rct|ECA]] por conglomerados en 108 escuelas acota esa afirmación: Aila redujo el tiempo de planificación en 0,81 horas semanales con una cobertura del 7% de las lecciones, con un uso que decayó a lo largo de diez semanas y sin medir ningún resultado del alumnado ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
 **La automatización y el aprendizaje se compensan directamente.** [[agentic-ai-pedagogical-best-practice-2026|Woollaston et al. (2026)]] recorren seis principios pedagógicos —activación del [[prior-knowledge|conocimiento previo]], [[collaborative-learning|aprendizaje colaborativo]], [[problem-based-learning|aprendizaje basado en problemas]], [[formative-assessment|evaluación formativa]], [[scaffolding|andamiaje]], [[metacognition|metacognición]]— por lo que la iniciativa agéntica proactiva hace a cada uno, y sostienen que cuanto más automatiza un agente, menos trabajo cognitivo hace quien aprende, a menos que se diseñen fricción, desvanecimiento dinámico y [[human-in-the-loop-ai|supervisión humana]].
 
 - **La reflexión es una pedagogía que la IA a la vez habilita y amenaza.** Los prompts estructurados, los diarios y los comentarios de [[eportfolio|portafolio]] son el mecanismo por el que la experiencia se convierte en aprendizaje, y la página de [[reflection|reflexión]] recoge la evidencia. Un experimento preinscrito encontró que los prompts duplicaban el tiempo dedicado a la retroalimentación y recortaban el volumen de práctica un 40% sin elevar la ganancia por problema. Una auditoría codificada de un socio de reflexión con IA encontró que incumplía todas las instrucciones conductuales sin dejar rastro visible. Diseñe el prompt en torno a un intento ya completado y exija el rastro en lugar de la entrada pulida.

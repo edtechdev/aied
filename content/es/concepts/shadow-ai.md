@@ -1,7 +1,5 @@
 ---
 title: IA en la sombra
-created: "2026-11-12T22:30:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -9,7 +7,10 @@ audience: [administrators, instructors, faculty developers, educational technolo
 level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
-contributors: [editor]
+connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
+connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
+created: "2026-11-12T22:30:00-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -23,11 +24,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
-connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -104,6 +108,14 @@ El personal de TI y de políticas puede convertir la aprobación en una decisió
 
 Quienes dirigen los departamentos pueden construir el apoyo colegiado que permitió a algunos docentes desarrollar límites y dejó a otros sin ellos. La brecha que empieza siendo de plantilla se convierte en una diferencia en lo que se pide al estudiantado.
 
+## Recursos conectados
+Tres fuentes abordan directamente la IA en la sombra y no pueden ingerirse aquí: dos estudios de acceso cerrado y un artículo profesional. Se enlazan en lugar de ingerirse, así que ninguna afirmación aquí descansa en sus hallazgos.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett y Yang, *Computers in Human Behavior*, artículo 109243, noviembre de 2026. Evidencia de encuesta con usuarios recientes de IA en el trabajo, con el hábito como el mayor peso de importancia relativa y el pago personal de las herramientas asociado a una mayor IA en la sombra.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, febrero de 2026. Un argumento de profesional que sostiene que el uso no autorizado informa de una necesidad no satisfecha: profesorado redactando planes de clase, investigadores poniendo en marcha GPU en la nube con tarjetas del departamento y personal pegando datos sensibles en herramientas de consumo porque la vía aprobada era más lenta.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan y colaboradores, Springer, 2026. PLS-SEM con 214 empleados del sector público, que trata la IA en la sombra como el mecanismo que vincula las condiciones de gobernanza con el uso responsable.
+
 ## Concepciones erróneas
 
 **«La IA en la sombra es solo la TI en la sombra con otro nombre.»** El estudio alemán traza la distinción: los riesgos de la TI en la sombra se adhieren a la infraestructura, mientras que los de la IA en la sombra se adhieren al contenido, al juicio y al registro de lo producido.
@@ -115,11 +127,3 @@ Quienes dirigen los departamentos pueden construir el apoyo colegiado que permit
 **El estudiantado llega de otra manera.** El estudiantado de las entrevistas de Liverpool nombró Grammarly como una herramienta de gramática y pulido y no como una [[generative-ai|herramienta de IA]], y el informe señala que muchas personas estudiantes pueden no saber siquiera que ese software incorpora IA, de modo que un uso que activa una obligación de [[ai-use-disclosure|declaración]] puede ocurrir sin que nadie lo reconozca como uso de IA. Siete entrevistas y 331 comentarios de texto libre no pueden dimensionar el problema; localizan el mecanismo, que es una brecha de definición y no un ocultamiento. La herramienta nunca fue autorizada, y nadie decidió esconderla ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **«La formación en concienciación lo resuelve.»** El 94% usaba las herramientas y el 54% conocía la política, y la brecha de 40 puntos no se cerró cuando se informó a la gente. Lo que la cierra es una alternativa utilizable con una vía corta hacia la aprobación.
-
-## Recursos conectados
-Tres fuentes abordan directamente la IA en la sombra y no pueden ingerirse aquí: dos estudios de acceso cerrado y un artículo profesional. Se enlazan en lugar de ingerirse, así que ninguna afirmación aquí descansa en sus hallazgos.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett y Yang, *Computers in Human Behavior*, artículo 109243, noviembre de 2026. Evidencia de encuesta con usuarios recientes de IA en el trabajo, con el hábito como el mayor peso de importancia relativa y el pago personal de las herramientas asociado a una mayor IA en la sombra.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, febrero de 2026. Un argumento de profesional que sostiene que el uso no autorizado informa de una necesidad no satisfecha: profesorado redactando planes de clase, investigadores poniendo en marcha GPU en la nube con tarjetas del departamento y personal pegando datos sensibles en herramientas de consumo porque la vía aprobada era más lenta.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan y colaboradores, Springer, 2026. PLS-SEM con 214 empleados del sector público, que trata la IA en la sombra como el mecanismo que vincula las condiciones de gobernanza con el uso responsable.

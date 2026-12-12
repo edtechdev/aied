@@ -1,7 +1,5 @@
 ---
 title: Rendición cognitiva
-created: "2026-09-28T21:09:18-04:00"
-updated: "2026-12-10T17:51:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -16,10 +14,8 @@ connected_resources: [pause-ai-use-self-examination]
 confidence: high
 connected_concepts: [cognitive-offloading, ai-misuse-learning-harm, critical-thinking, agency, metacognition, self-regulated-learning, ai-literacy, trust-calibration, human-in-the-loop-ai, ai-sycophancy, reducing-ai-misuse, theory-development-aied, generative-ai]
 connected_articles: [shaw-nave-cognitive-surrender-2026, generative-ai-reduced-study-time-math, young-people-learning-generative-ai-rapid-review-2026, du-yuan-epistemic-dependence-2026, ai-advice-suppresses-ikt-suspension-2026, your-brain-on-chatgpt-cognitive-debt-essay-writing, genai-thoughtless-use-self-directed-learning-2026, stamatoulis-genai-use-patterns-2026, cognitive-washout-ai-skill-decay-2026, ai-overreliance-complex-adaptive-system-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, family-school-autonomy-support-genai-2026, braun-cognitive-dormancy-ai-affordances-2026, jelson-students-chatgpt-essay-writing-2026, cao-epistemic-delegation-boundary-genai-2026]
-translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+created: "2026-09-28T21:09:18-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -29,6 +25,14 @@ ai_assist:
     role: translation
     date: "2026-09-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+translation_of: concepts/cognitive-surrender
+source_updated: "2026-12-11T14:10:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -57,10 +61,12 @@ Ninguno de los tres es el mismo fallo que la [[deskilling|pérdida de habilidade
 | Constructo | Pregunta central | Mecanismo típico del daño | Dónde se mide |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|Descarga cognitiva]] | ¿Cuánto trabajo mental se delega y está eso calibrado? | Práctica desplazada: quien aprende se salta la [[desirable-difficulties|fricción beneficiosa]] que construye una habilidad | Tiempo de reacción y precisión con la herramienta presente frente a ausente; paneles de tiempos de respuesta |
-| [[ai-misuse-learning-harm|Dependencia excesiva]] | ¿La delegación es crónica y descalibrada en lugar de estratégica? | Erosión de habilidades, pérdida de motivación y de autoeficacia, deuda de alfabetización | Escalas de autoinforme, datos de registro, rendimiento en tareas de transferencia sin ayuda |
+| [[cognitive-offloading|Dependencia excesiva]] | ¿La delegación es crónica y descalibrada en lugar de estratégica? | Erosión de habilidades, pérdida de motivación y de autoeficacia, deuda de alfabetización | Escalas de autoinforme, datos de registro, rendimiento en tareas de transferencia sin ayuda |
 | Rendición cognitiva | ¿Se activa el [[evaluative-judgment|juicio evaluativo]] propio antes de aceptar la respuesta? | Aceptación no comprobada de una salida errónea, confianza inflada, pérdida de autoría | Ensayos en los que el consejo de la IA es correcto frente a defectuoso; conducta de anulación y de verificación |
 
-Los tres se sitúan en una misma escala en lugar de sustituirse entre sí. La descarga es a menudo productiva; se convierte en dependencia excesiva cuando deja de ser estratégica; la rendición es la versión en la que falta el paso evaluativo. Las distinciones se trazan tanto en la práctica como en la teoría: la [[young-people-learning-generative-ai-rapid-review-2026|revisión rápida de Sídney]], sobre 271 artículos empíricos de [[generative-ai|IA generativa]] en PreK-12, organiza la conducta del estudiantado en exactamente estas tres categorías —rendición, descarga y [[agency|agencia]]— y las distribuye por dimensiones cognitivas, [[metacognition|metacognitivas]] y afectivas. [[du-yuan-epistemic-dependence-2026|Du y Yuan (2026)]] trazan la misma frontera desde el otro lado: la asistencia instrumental produce salida, la asistencia que conlleva juicio aporta *el criterio con el que se juzga la salida*, y solo el segundo tipo desplaza de forma fiable el trabajo que desarrolla la pericia. Sus seis criterios —contestabilidad, recuperabilidad, transferencia, trazabilidad, responsabilidad distribuida y pluralidad epistémica— son un diagnóstico de la rendición y no una medida de uso.
+La propia escala se define sobre la [[cognitive-offloading|descarga cognitiva]]: la descarga es a menudo productiva, se convierte en dependencia excesiva cuando deja de ser estratégica, y la rendición es la versión en la que falta el paso evaluativo. Las filas anteriores registran qué cambia en cada paso.
+
+Las distinciones se trazan tanto en la práctica como en la teoría: la [[young-people-learning-generative-ai-rapid-review-2026|revisión rápida de Sídney]], sobre 271 artículos empíricos de [[generative-ai|IA generativa]] en PreK-12, organiza la conducta del estudiantado en exactamente estas tres categorías —rendición, descarga y [[agency|agencia]]— y las distribuye por dimensiones cognitivas, [[metacognition|metacognitivas]] y afectivas. [[du-yuan-epistemic-dependence-2026|Du y Yuan (2026)]] trazan la misma frontera desde el otro lado: la asistencia instrumental produce salida, la asistencia que conlleva juicio aporta *el criterio con el que se juzga la salida*, y solo el segundo tipo desplaza de forma fiable el trabajo que desarrolla la pericia. Sus seis criterios —contestabilidad, recuperabilidad, transferencia, trazabilidad, responsabilidad distribuida y pluralidad epistémica— son un diagnóstico de la rendición y no una medida de uso.
 
 ## La explicación tri-sistema
 
@@ -99,7 +105,7 @@ Los hallazgos de laboratorio coinciden con el trabajo de campo y observacional q
 ## Diseñar y enseñar contra la rendición
 
 - **Haga de la verificación la tarea, no el consejo.** Exija una primera respuesta declarada antes de consultar a la IA y exija al estudiantado que nombre los puntos en los que la anuló. Esto convierte un paso de juicio invisible en un artefacto calificable.
-- **El modelo de Cao sitúa la frontera donde la regla de parada cambia de manos.** El modelo de la Frontera de Delegación Epistémica ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) propone que quien aprende sostiene umbrales separados para el encuadre de la pregunta, la selección de evidencia, la evaluación del fundamento y el cierre, y localiza el cruce decisivo en la transferencia conjunta de los dos últimos: si uno de ellos se retiene, queda una comprobación interna antes de que la respuesta se convierta en la razón para detenerse. El trabajo expone nueve proposiciones y un programa de cuatro estudios sin datos detrás, así que la frontera es una especificación por poner a prueba y no una línea observada. Eso da a la asignación de verificación su objetivo: lo que debe quedar con el estudiante no es la respuesta, sino el criterio que autoriza a cerrar la pregunta.
+- **El modelo de Cao sitúa la frontera donde la regla de parada cambia de manos.** El modelo de la Frontera de Delegación Epistémica ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) propone que quien aprende sostiene umbrales separados para el encuadre de la pregunta, la selección de evidencia, la evaluación del fundamento y el cierre, y localiza el cruce decisivo en la transferencia conjunta de los dos últimos: si uno de ellos se retiene, queda una comprobación interna antes de que la respuesta se convierta en la razón para detenerse. El trabajo expone nueve proposiciones y un programa de cuatro estudios sin datos detrás, así que la frontera es una especificación por poner a prueba y no una línea observada. Eso da a la asignación de verificación su objetivo: lo que debe quedar con quien aprende no es la respuesta, sino el criterio que autoriza a cerrar la pregunta.
 - **Premie las anulaciones, no el uso.** En los experimentos, los incentivos ligados a la precisión elevaron la descarga hacia el 37% sin eliminar la rendición; los incentivos funcionan cuando hacen que comprobar tenga consecuencias, que es también el hallazgo que está detrás de la regla de colocación de [[brcic-effortless-trap-productive-struggle-2026|la Trampa Sin Esfuerzo]]: un ayudante sin salvaguardas dejó al estudiantado un 17% peor en un examen sin ayuda, y un modelo reconstruido que retenía las respuestas eliminó el daño.
 - **Enseñe a discriminar, no solo a desconfiar.** Como la necesidad de cognición y la inteligencia fluida predecían resistencia, mientras que la confianza autoinformada predecía vulnerabilidad, el objetivo entrenable es la capacidad de distinguir la buena salida de la mala en una tarea concreta. [[metacognitive-training-optimal-cognitive-offloading-2026|El entrenamiento en calibración]] con ensayos de predicción más retroalimentación es el prototipo ya desarrollado: una intervención breve redujo el sesgo de recuerdo en un análogo de laboratorio de la dependencia excesiva.
 - **Saque a la superficie el desacuerdo en lugar de la confianza.** Como el acceso inflaba la confianza incluso con respuestas erróneas, la jugada de diseño útil es una fricción que presente evidencia contradictoria, incertidumbres o contraargumentos, de modo que quien aprende tenga algo que evaluar en lugar de algo que aceptar. Los diseños con [[human-in-the-loop-ai|intervención humana en el circuito]], con peticiones de verificación y [[ai-use-disclosure|requisitos de declaración]], son la contraparte institucional.

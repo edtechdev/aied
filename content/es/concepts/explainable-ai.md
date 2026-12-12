@@ -1,7 +1,7 @@
 ---
-title: IA explicable
+title: "IA explicable"
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-12-04T12:18:03-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -33,8 +33,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -112,6 +116,8 @@ Kainth (2026) sostiene que la posibilidad de impugnar una decisión se decide an
 Las métricas que se usan para certificar la calidad de una explicación no miden el ajuste. En un estudio preregistrado con 166 participantes que comparó tres métodos de saliencia (LIME, Grad-CAM y retropropagación guiada), las valoraciones de satisfacción y confianza fueron planas entre condiciones, una medida de tarea favoreció a Grad-CAM y las métricas matemáticas de fidelidad favorecieron a la retropropagación guiada: tres familias de evidencia que apuntan a tres métodos distintos ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Algunas relaciones entre métrica y rendimiento iban en la dirección opuesta a la que las métricas deben certificar. Una puntuación de fidelidad es evidencia sobre el modelo, no sobre si una persona puede actuar a partir de la explicación.
 
 Un sistema de recomendación puede llevar explicaciones y aun así fallar la afirmación que debían sostener: sobre registros de Moodle de un solo curso, las explicaciones basadas en rutas y contrafactuales mantuvieron alta la calidad del ranking mientras el sesgo de popularidad a nivel de catálogo persistía tras el entrenamiento en equidad y la reordenación por diversidad, y la estabilidad contrafactual se sostuvo solo de forma moderada ([[fair-explainable-edu-recommendations|Evangelista y Bukhari (2026)]]). Nombrar las características que hay detrás de una recomendación no dice nada sobre si el conjunto del que se extrajo era justo.
+
+La prueba no es si se confía en una explicación, sino si permite una corrección. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] compararon una región resaltada con una justificación escrita y encontraron que el resaltado redujo la dependencia excesiva en 1,63 puntos en una tarea de dificultad media y en 1,632 en una difícil, con el error saliente llevando la dependencia excesiva a una media del 0% en la condición difícil; la explicación escrita de la ruta, que los participantes preferían, movió menos. Aquí la calidad de la explicación es la comprobabilidad contra el caso, y no la fluidez de la justificación.
 
 ## Enseñar la explicabilidad como práctica de rendición de cuentas
 

@@ -1,7 +1,5 @@
 ---
 title: Calibración de la confianza
-created: "2026-09-28T19:11:03-04:00"
-updated: "2026-12-10T17:54:18-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -9,6 +7,10 @@ ethics: [hallucination-risk, trust-calibration]
 audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
+connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
+connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, appropriate-reliance-ai-advice-2023, trust-reliance-overreliance-experiment-2024]
+created: "2026-09-28T19:11:03-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -26,12 +28,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-offloading, hallucination-risk, metacognition, self-regulated-learning, human-ai-collaboration, misconceptions, reducing-ai-misuse, pedagogical-safety, self-report-measures, ai-misuse-learning-harm, cognitive-surrender]
-connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, appropriate-reliance-ai-advice-2023, trust-reliance-overreliance-experiment-2024]
-contributors: [editor]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T13:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
@@ -139,6 +143,10 @@ La calibración de la confianza es central para la [[ai-literacy|alfabetización
 - **La dependencia es una decisión con precio, no solo una creencia.** En un benchmark de 324 escenarios, cinco de siete modelos compraron verificación con valor esperado de la información cero o sobrecompraron salvaguardas, y suministrar posteriores explícitos corrigió algunos errores mientras creaba otros ([[llm-calibrated-reliance-imperfect-partners-2026|Chu y Huang (2026)]]).
 
 La verificación es también el lado observable de la calibración, y ahora es medible como disposición. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] informan de que los adultos que verifican las afirmaciones de la IA con más frecuencia y por más vías también juzgan la veracidad con mayor exactitud en una tarea de comprobación de datos con un chatbot, incluso cuando la herramienta no proporciona ninguna fuente utilizable. Su escala separa la tendencia a comprobar de la motivación para comprender y de la reflexión sobre las consecuencias de la IA, lo que permite a la investigación sobre calibración distinguir a un usuario que comprueba por rutina de uno que comprueba solo cuando la tarea pone la verificación en primer plano.
+
+La tasa de aceptación es un mal resumen de un apoyo a la decisión, porque no distingue la dependencia apropiada de la credulidad. [[appropriate-reliance-ai-advice-2023|Schemmer et al. (2023)]] definen la dependencia apropiada como la dependencia relativa de la IA multiplicada por si la decisión de depender fue correcta, y después muestran qué hacen las dos dimensiones bajo explicación: la dependencia correcta subió del 29,59% al 38,87% mientras la autosuficiencia relativa se mantuvo en el 69,45%, de modo que el apoyo mejoró la discriminación en lugar de limitarse a aumentar la deferencia. La investigación sobre calibración que solo informa de la confianza se pierde la mitad del constructo que carga con el coste de una decisión equivocada.
+
+Lo que mueve la dependencia puede ser la etiqueta y no el razonamiento. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner y Schreck (2024)]] dieron consejos idénticos bajo una etiqueta de IA y una etiqueta de experto en un juego de confianza: solo la atribución a la IA desplazó la cooperación, y las personas participantes la siguieron contra sus propias creencias declaradas sobre la pareja, de modo que los brazos de IA terminaron un 22% por debajo del control. Lo que cambió no fue la confianza declarada sino la elección, y por eso un cuestionario de confianza puede pasar por alto el coste que una decisión realmente conlleva.
 
 ## Implicaciones para la práctica
 

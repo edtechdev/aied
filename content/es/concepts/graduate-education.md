@@ -1,14 +1,14 @@
 ---
 title: "Educación de posgrado"
 created: "2026-11-15T10:10:19-05:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ai_assist:
   - model: meituan/longcat-2.5:free
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
     agent: hermes-agent
 contributors: [editor]
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
@@ -123,6 +127,12 @@ La educación de posgrado hereda los problemas sectoriales de integridad, [[asse
 - Decida qué mide el ensayo personal antes de decidir qué hacer con la IA; si la autenticidad importa, evalúe la escritura en condiciones que el solicitante no pueda delegar.
 - Sustituya los contratos de [[ai-detection|detección]] por evidencia de proceso: conversaciones supervisadas, reflexiones por persona y defensas que pidan a cada candidato explicar su contribución.
 
+## La IA generativa en el desarrollo doctoral
+
+Los programas de doctorado adoptan la IAG en dos direcciones a la vez —como instrumento de investigación y como algo que los candidatos deben aprender a enseñar—, y un estudio de investigación-acción participativa de 2026 en Cuba comprobó si una sola secuencia podía servir a ambas. Treinta y cuatro candidatos doctorales que además enseñan trabajaron con un único modelo integrado (el modelo Dr. I.D.E.A.) en el que la investigación y las competencias digitales y pedagógico-creativas apoyadas por IA se ejercitaban sobre la misma tarea auténtica. Los 34 integraron la IAG en un curso, 26 sostuvieron un rediseño documentado durante al menos tres semanas y 25 seguían usando prácticas apoyadas por IA en el seguimiento.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez y Estrada Molina, 2026]])
+
+Las ganancias de competencia autoinformadas (d = 1,69 a 2,10) deben leerse como cambio percibido sin grupo de comparación; la contribución duradera es la capa de operación: categorías de uso co-construidas, bitácoras individuales de uso de IA y verificación obligatoria en bases de datos indexadas.
+
 ## Concepciones erróneas
 
 - **«El apoyo a la decisión con IA enseña juicio clínico».** El estudio de patología midió la precisión con las anotaciones a la vista, en un orden fijo de primero sin ayuda y luego con asistencia, y encontró un 3.9 % de diagnósticos correctos invertidos. No se probó la retención.
@@ -132,9 +142,3 @@ La educación de posgrado hereda los problemas sectoriales de integridad, [[asse
 - **«La IA puede sustituir al facilitador sin costo».** Las ganancias en opción múltiple fueron equivalentes en el aprendizaje basado en problemas dirigido por IA, pero el pensamiento crítico y el proceso grupal no, y solo el 15.8 % del profesorado encuestado había escrito alguna política de uso de IA.
 
 - **«La [[ai-literacy|alfabetización en IA]] de posgrado significa dominio de la herramienta».** El marco de posgrado separa la base cognitiva, las habilidades operativas, el pensamiento de orden superior, la reflexión metacognitiva y la responsabilidad ética.
-
-## La IA generativa en el desarrollo doctoral
-
-Los programas de doctorado adoptan la IAG en dos direcciones a la vez —como instrumento de investigación y como algo que los candidatos deben aprender a enseñar—, y un estudio de investigación-acción participativa de 2026 en Cuba comprobó si una sola secuencia podía servir a ambas. Treinta y cuatro candidatos doctorales que además enseñan trabajaron con un único modelo integrado (el modelo Dr. I.D.E.A.) en el que la investigación y las competencias digitales y pedagógico-creativas apoyadas por IA se ejercitaban sobre la misma tarea auténtica. Los 34 integraron la IAG en un curso, 26 sostuvieron un rediseño documentado durante al menos tres semanas y 25 seguían usando prácticas apoyadas por IA en el seguimiento.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez y Estrada Molina, 2026]])
-
-Las ganancias de competencia autoinformadas (d = 1,69 a 2,10) deben leerse como cambio percibido sin grupo de comparación; la contribución duradera es la capa de operación: categorías de uso co-construidas, bitácoras individuales de uso de IA y verificación obligatoria en bases de datos indexadas.

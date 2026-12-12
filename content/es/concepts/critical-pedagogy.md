@@ -1,7 +1,5 @@
 ---
 title: Pedagogía crítica
-created: "2026-09-28T20:10:38-04:00"
-updated: "2026-12-08T05:40:00-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -12,10 +10,8 @@ confidence: high
 connected_resources: [pressing-prompts]
 connected_concepts: [critical-thinking, ai-literacy, equity-in-ai-education, culturally-relevant-pedagogy, reducing-ai-misuse, agency, ethics, teacher-role, social-emotional-learning, ai-education, pedagogy, critiques-of-ai-in-education, critical-ai-literacy]
 connected_articles: [kasa-malksoo-ai-human-rights-education-2026, burriss-multimodal-composition-critical-ai-literacy-2026, mcinnes-salvaging-constructive-alignment-genai-2026, benali-genai-academic-writing-2026, avraamidou-ai-colonization-science-education, li-mroziak-reorienting-critical-ai-literacy, ojeda-ramirez-community-based-ai-learning, raffaghelli-situated-ai-ethics-2026, voicu-ai-interpretive-cognition-ssh-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, emancipatory-ai-learner-flourishing-2026, miles-prompt-literacy-human-centered-genai-framework-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, ayres-critical-ai-literacies-media-literacy-2026]
-translation_of: concepts/critical-pedagogy
-source_updated: "2026-12-08T05:40:00-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+created: "2026-09-28T20:10:38-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -33,6 +29,14 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+translation_of: concepts/critical-pedagogy
+source_updated: "2026-12-11T17:25:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -60,7 +64,7 @@ La pedagogía crítica es distinta del [[critical-thinking|pensamiento crítico]
 - **Del cumplimiento al florecimiento humano.** Una revisión socialista-humanista reencuadra la alfabetización en IA como transformación y no como cumplimiento, y nombra la «AIgemony» —la IA que refuerza las asimetrías de poder corporativas— y el «trabajo fantasma» de la mano de obra humana invisible de etiquetado, y aboga por el modo «ser» de implicación activa frente al modo «tener» de posesión ([[mechanical-compliance-human-flourishing-ai-literacy-2026|Rose (2026)]]).
 - **IA feminista y centrada en la justicia.** Un enfoque feminista de la IA prioriza la justicia sobre el beneficio y plantea preguntas críticas sobre la naturaleza y la propiedad del conocimiento, [[differential-effects-across-learner-groups|quién se beneficia de la IA]] y quién responde cuando los sistemas fallan. Aboga por una alfabetización crítica en IA enmarcada dentro de [[pedagogy|pedagogías]] feministas.([[avraamidou-ai-colonization-science-education|Avraamidou, 2024]])
 - **Resistir a la IA como práctica de alfabetización crítica.** La alfabetización crítica en IA (CAIL) puede abarcar «resistir a la IA», una postura que rechaza la inevitabilidad y el tecnosolucionismo del discurso dominante y cultiva en su lugar una [[agency|agencia]] colectiva mediante pedagogías dialógicas y [[collaborative-learning|colaborativas]] que imaginan futuros alternativos.([[li-mroziak-reorienting-critical-ai-literacy|Li and Mroziak, 2026]])
-- **La [[multimodal|composición]] [[writing-education|escrita]] como pedagogía de alfabetización crítica en IA.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] documentan una unidad de aula en la que 22 estudiantes de undécimo grado compusieron anuncios de servicio público en vídeo sobre cuestiones de [[ethics|ética]] de la IA elegidas por ellos, traduciendo la vigilancia, el [[privacy|consentimiento de datos]] y la acusación algorítmica en películas de 90 segundos a 3 minutos construidas con sonido, imagen, texto y sus propios cuerpos. Enmarcado en la alfabetización posthumanista crítica, el trabajo muestra la postura política en la práctica: en las siete películas el daño surgía de una responsabilidad humano-máquina enmarañada y no de una herramienta villana, y el estudiantado aun así cerraba con [[agency|agencia]] —«la solución está a nuestro alcance»— aunque una participante disentía diciendo que la juventud «carece por completo de cualquier tipo de credibilidad». Los autores sostienen que la composición creativa y [[collaborative-learning|colaborativa]] es en sí misma una forma de alfabetización crítica en IA, y que las escalas y los marcos de competencia en IA existentes, que dan por supuesto un rendimiento medible individualmente, la excluyen sistemáticamente.
+- **La [[composition|composición]] [[multimodal|multimodal]] como pedagogía de alfabetización crítica en IA.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] documentan una unidad de aula en la que 22 estudiantes de undécimo grado compusieron anuncios de servicio público en vídeo sobre cuestiones de [[ethics|ética]] de la IA elegidas por ellos, traduciendo la vigilancia, el [[privacy|consentimiento de datos]] y la acusación algorítmica en películas de 90 segundos a 3 minutos construidas con sonido, imagen, texto y sus propios cuerpos. Enmarcado en la alfabetización posthumanista crítica, el trabajo muestra la postura política en la práctica: en las siete películas el daño surgía de una responsabilidad humano-máquina enmarañada y no de una herramienta villana. El estudiantado aun así cerraba con [[agency|agencia]], y una persona dijo que la solución estaba a nuestro alcance. Una participante disintió, argumentando que la juventud «carece por completo de cualquier tipo de credibilidad». Los autores sostienen que la composición creativa y [[collaborative-learning|colaborativa]] es en sí misma una forma de alfabetización crítica en IA, y que las escalas y los marcos de competencia en IA existentes, que dan por supuesto un rendimiento medible individualmente, la excluyen sistemáticamente.
 - **Redistribuir la autoridad epistémica.** El aprendizaje de IA basado en la comunidad ancla la [[student-engagement|implicación]] con la IA en las epistemologías vividas y comunitarias de quienes aprenden, y cuestiona el posicionamiento de los sistemas de IA como fuentes de conocimiento autorizadas.([[ojeda-ramirez-community-based-ai-learning|Ojeda-Ramirez, 2026]]) Esto implica un [[llm-training-and-fine-tuning|ajuste epistémico fino]], una redistribución de la autoridad y un discernimiento [[situated-learning|situado]].
 - **La implicación crítica es la excepción, no la norma.** En 42 episodios de aula de un estudio rumano de secundaria inferior, 15 (35,71%) eran dependientes de la IA y 16 (38,10%) mejorados con IA, de modo que solo 11 (26,19%) eran críticos con la IA, lo que motiva el modelo desarrollista-crítico de seis puntos de control de [[voicu-ai-interpretive-cognition-ssh-2026|Voicu (2026)]] para la autonomía interpretativa.
 - **La mediación digital como práctica crítica bajo restricciones de recursos.** [[beyond-the-algorithm-academic-developers-digital-mediators-2026|Sithole (2026)]] aplica la pedagogía digital crítica con epistemologías decoloniales del Sur al [[educational-development|desarrollo académico]] en instituciones sudafricanas históricamente desfavorecidas, donde quienes desarrollan filtran la retórica institucional sobre IA con la pregunta de qué significa «para nuestro estudiantado de escuelas pobres». Su mediación es intervención y no facilitación: interrogar en lugar de adoptar herramientas, preguntar qué se gana y qué trabajo desaparece, y tratar el contexto como un principio epistémico y no como una preferencia de diseño. La aportación analítica de la autora es separar la [[digital-divide|desigualdad digital]] de la **colonialidad algorítmica** e insistir, siguiendo a Adams, en que los llamados a descolonizar la IA se mantengan materiales y no metafóricos.

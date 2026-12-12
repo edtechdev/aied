@@ -1,7 +1,7 @@
 ---
 title: Trabajo en grupo
 created: "2026-09-28T21:09:40-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -28,10 +28,14 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 translation_of: concepts/group-work
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -56,7 +60,7 @@ El trabajo en grupo ocupa un lugar distintivo en la [[higher-ed|educación super
 
 ## Por qué el trabajo en grupo es difícil por diseño
 
-- **Aprovecharse del trabajo ajeno y holgazanería social.** Algunos integrantes reducen su contribución y la carga de trabajo se redistribuye hacia compañeros más implicados. El alcance de la tarea, el tamaño del grupo y su [[writing-education|composición]] aumentan la probabilidad; los mecanismos de rendición de cuentas y la eficacia del grupo la reducen.
+- **Aprovecharse del trabajo ajeno y holgazanería social.** Algunos integrantes reducen su contribución y la carga de trabajo se redistribuye hacia compañeros más implicados. El alcance de la tarea, el tamaño del grupo y su composición aumentan la probabilidad; los mecanismos de rendición de cuentas y la eficacia del grupo la reducen.
 - **La rendición de cuentas es relacional además de estructural.** En Hong Kong, donde se realizó uno de los estudios de evaluación en grupo, el [[undergraduate-education|estudiantado de grado]] a menudo elegía *no* denunciar el aprovechamiento del trabajo ajeno para proteger las relaciones interpersonales, y hacía el trabajo por su cuenta en lugar de afrontar el problema. La [[agency|agencia]] del estudiantado puede adoptar por tanto la forma de perseguir la nota evitando el conflicto.
 - **La colaboración hay que diseñarla, no darla por supuesta.** Cuando una tarea puede dividirse en subtareas independientes, el estudiantado toma ese camino y el grupo se convierte en un formato de entrega y no en un empeño intelectual conjunto. [[chen-zou-genai-group-assessment-agency-2026|Chen y Zou (2026)]] encontraron tres de sus quince grupos haciendo exactamente eso: dividir el trabajo, trabajar en «plataformas individuales» y no reunir nunca sus capacidades individuales con IA generativa, incluso cuando la coherencia era un criterio de evaluación explícito.
 - **Proceso frente a producto.** El trabajo en grupo es más sólido cuando el proceso se evalúa junto con el producto, lo que exige [[peer-assessment|evaluación entre pares]] u otros productos intermedios visibles y no un único artefacto final.

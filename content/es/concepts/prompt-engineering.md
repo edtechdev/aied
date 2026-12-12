@@ -1,7 +1,7 @@
 ---
 title: Ingeniería de prompts
 created: "2026-09-25T03:54:13-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-12T07:00:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -38,13 +38,17 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
-translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
+source_updated: "2026-12-11T16:40:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
 
-*Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa.*
+*Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
 
 > **La ingeniería de prompts** — la práctica de diseñar y refinar entradas a grandes modelos de lenguaje para lograr los resultados deseados. En educación, la ingeniería de prompts cumple un papel doble: como habilidad de quien aprende (el estudiantado debe aprender a formular prompts eficaces) y como palanca de diseño del sistema (quienes desarrollan crean prompts que dan forma al comportamiento de la [[intelligent-tutoring|tutoría con IA]]).
 
@@ -102,6 +106,8 @@ La ingeniería de prompts es central para el uso eficaz de la [[generative-ai|IA
 - Cuatro ejemplares validados elevaron la proporción de distractores de problemas de Parsons que compilaban de 0,5787 a 0,6417, una ganancia relativa del 10,91%, mientras que la divergencia aumentó en los distractores de base lógica (del 30,4% al 34,2%) pero no en los de base metodológica (del 22,1% al 21,3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 El prompting se ve distinto cuando la tarea es depurar. Entre futuros docentes de informática que trabajaban problemas de programación con ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov y colegas]] encontraron prácticas de prompting que iban desde pegar el mensaje de error hasta especificar el caso que falla, el comportamiento esperado y lo que ya se había probado, y el estudiantado que describía una estrategia de depuración también informaba de patrones de desempeño más sólidos. Sus relatos sobre qué significa formular buenos prompts estaban más desarrollados que su práctica, que es la brecha que un curso de métodos debería atacar: el prompt útil es una hipótesis sobre el error y no una petición de la respuesta.
+
+El vibe coding —describir software en lenguaje natural y aceptar el código generado con una inspección limitada— desplaza el trabajo de quien desarrolla de escribir código a declarar la intención y juzgar el resultado ([[aribe-vibe-coding-computing-education-2026|Aribe]]). Una revisión narrativa de la práctica sostiene que la habilidad en la que economiza es justamente la que más falta a los novatos: saber qué especificar y cómo verificarlo. Sus propuestas de evaluación son la parte del argumento con menos evidencia.
 
 ## Conexiones con conceptos más amplios
 

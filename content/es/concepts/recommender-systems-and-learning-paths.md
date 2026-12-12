@@ -1,7 +1,5 @@
 ---
 title: Sistemas de recomendación y rutas de aprendizaje
-created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-30T08:26:04-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -13,10 +11,8 @@ level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
 connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
-translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
-translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
-contributors: [editor]
+created: "2026-09-28T19:10:33-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -30,6 +26,14 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
+translation_of: concepts/recommender-systems-and-learning-paths
+source_updated: "2026-12-11T09:20:00-05:00"
+translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
+contributors: [editor]
 ---
 
 *Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa.*
@@ -72,6 +76,8 @@ Una vez modeladas las dependencias, una ruta se convierte en un problema de opti
 PersonaPath lleva más lejos la cuestión de la secuenciación al disputar la *unidad* de la decisión. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] contraponen la recomendación centrada en el ejercicio —inferir el siguiente ítem a partir de los registros de interacción— con la planificación centrada en el conocimiento, en la que un planificador lee una persona de quien aprende explícita, un estado de dominio y una unidad objetivo declarada, y selecciona el siguiente libro de texto, unidad y concepto de una jerarquía curricular (347 libros de texto, 1.751 unidades, 4.092 conceptos en 77 materias, con 411 aristas de prerrequisito verificadas con una precisión del 99,5% con κ de Cohen = 0,93). El caso distintivo es el que los registros no pueden ver: dos estudiantes con registros de corrección idénticos pero objetivos distintos necesitan rutas distintas, y solo la meta hace eso visible. Su evaluación en bucle cerrado de diez LLM (1B–30B+) separa las dimensiones que una métrica agregada confunde: DeepSeek-V3.1 alcanza el 90,9% en validez de prerrequisitos y [[hallucination-risk|alucinaciones]] pero solo el 44,3% en adaptabilidad, para una tasa final de aprobado del 29,5% en Educación Básica y del 14,6% en [[higher-ed|Educación Superior]], y ningún modelo supera el 44,7% de adaptabilidad en ningún caso. Dos ablaciones afinan el diagnóstico: eliminar el campo de dominio de la persona cuesta hasta 26,1 puntos de adaptabilidad mientras apenas mueve la validez, y la generación de rutas de un solo paso eleva la validez hasta 30,8 puntos mientras recorta la adaptabilidad en 28,8: la secuenciación conforme al currículo es un objetivo mucho más fácil que la secuenciación condicionada por quien aprende, lo que es una advertencia contra informar de la calidad de una ruta sin una restricción de alineación con quien aprende ([[personapath-personalized-learning-paths-2026|Liu et al., 2026]]).
 
 La estructura de prerrequisitos también funciona como lente diagnóstica sobre el currículo y no sobre quien aprende. [[knowledge-gap-detection-ai-tas|Medhat y sus colegas (2026)]] clasifican las preguntas del estudiantado a un asistente docente de IA contra un grafo de prerrequisitos extraído con GPT-4, alcanzando un 80,0% de exactitud en 43 etiquetas sobre 1.340 eventos de pregunta de 164 estudiantes de posgrado, y encontraron que el volumen de preguntas por tema correlacionaba con la dificultad [[self-report-measures|autoinformada]] del estudiantado (ρ de Spearman = 0,491, p = 0,008). El registro de interacción se convierte en un mapa de dónde está fallando el ordenamiento del currículo a quienes aprenden, sin ninguna carga de evaluación añadida.
+
+El arranque en frío es ese mismo grafo leído antes de que exista interacción alguna. Un diagnóstico de ubicación para quien aprende por primera vez tiene que identificar la frontera de habilidades cuyos prerrequisitos están verificados, y Goh (2026) selecciona cada pregunta por su efecto esperado sobre todo ese conjunto y no sobre la incertidumbre de una sola habilidad ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). En tres grafos de curso simulados de 25, 72 y 34 habilidades, esa selección redujo las preguntas medias entre un 24,1% y un 35,3% frente al interrogatorio independiente habilidad por habilidad, mientras que la precisión de liberación y la recuperación de la frontera se movieron menos de 0,1 puntos porcentuales. El estudiantado era simulado, así que el ahorro es una estimación de punto de operación y no una carga medida.
 
 ## Explicar y auditar las recomendaciones
 

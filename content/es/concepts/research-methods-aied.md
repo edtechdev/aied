@@ -1,7 +1,5 @@
 ---
 title: Métodos de investigación en AIED
-created: "2026-09-25T03:54:15-04:00"
-updated: "2026-11-30T13:51:58-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -9,6 +7,12 @@ research_method: [experiment]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: high
+connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
+methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
+connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
+connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
+created: "2026-09-25T03:54:15-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
@@ -26,12 +30,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
-connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
-methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
-connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
-connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -151,7 +155,7 @@ Más allá de las grandes familias, la investigación también usa diseños **[[
 El método Delphi es una técnica estructurada para establecer un **consenso de expertos** sobre una cuestión cuya respuesta todavía no se conoce empíricamente; se usa sobre todo para desarrollar marcos, listas de competencias y definiciones con los que puedan estar de acuerdo quienes ejercen la práctica y quienes investigan. En un estudio Delphi, un panel de expertos responde a rondas sucesivas de cuestionarios; tras cada ronda se devuelve un resumen anonimizado de las respuestas del grupo, y los expertos revisan sus respuestas hasta que el grupo converge en un acuerdo (definido normalmente por un umbral preestablecido, por ejemplo el 75%). Es una forma de construir validez de constructo y consenso profesional mediante una consulta iterativa y anonimizada, y no mediante una única encuesta o votación.
 
 - **Fortalezas:** produce consenso a partir de un panel diverso de expertos sin las presiones de un grupo presencial (el anonimato reduce los efectos de dominancia); muy adecuados para definir constructos, competencias y marcos cuando no existe una medida validada; las rondas iterativas permiten a los expertos refinar y converger; viables cuando los experimentos completos o las muestras grandes no son prácticos.
-- **Limitaciones:** el consenso refleja el juicio de los expertos y no evidencia empírica: establece acuerdo, no efecto; los resultados dependen de la [[writing-education|composición]] del panel y del umbral de consenso (subjetivo); pueden ser lentos a lo largo de varias rondas; el juicio de un solo panel puede no generalizarse.
+- **Limitaciones:** el consenso refleja el juicio de los expertos y no evidencia empírica: establece acuerdo, no efecto; los resultados dependen de la composición del panel y del umbral de consenso (subjetivo); pueden ser lentos a lo largo de varias rondas; el juicio de un solo panel puede no generalizarse.
 - **Ejemplos:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|el estudio del marco SAIL]] (tres rondas, 17 expertos, refinando niveles de competencia en alfabetización en IA), [[hcap-human-centric-ai-pedagogy-framework-2026|el estudio del marco HCAP]] (tres rondas, 30 docentes, definiendo 25 competencias docentes en IA), [[ai-literacy-heptagon-2026|el heptágono de la alfabetización en IA]] (que usó aportaciones y consenso de expertos junto a una revisión guiada por PRISMA), y.
 
 El Delphi se combina a menudo con otros métodos: por ejemplo, el consenso de expertos puede usarse para validar un marco (como en SAIL y HCAP) que después se pone a prueba o se implementa mediante investigación basada en el diseño o estudios de encuesta. Convive con los enfoques cualitativos y de juicio experto y contribuye a la [[educational-measurement|validez]] de los instrumentos basados en marcos.

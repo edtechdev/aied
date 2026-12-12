@@ -1,7 +1,5 @@
 ---
 title: Agencia de quien aprende
-created: "2026-09-25T03:54:08-04:00"
-updated: "2026-12-10T17:51:42-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -13,6 +11,8 @@ audience: [learners]
 confidence: high
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, self-directed-learning, self-regulated-learning, motivation, self-efficacy, student-experience, metacognition, ethics, cognitive-offloading, educational-robotics, behaviorism, framing-ai-use-for-students, human-ai-collaboration, agentic-ai, chemistry-education, social-emotional-learning, cognitive-surrender]
 connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-agency-collaborative-learning-2026, yan-agentivism-learning-theory-ai-2026, dang-human-ai-collaboration-competency-2026, learner-agency-ai-simulation-2026, guarded-adoption-genai-higher-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-mediated-research-agency-formation-2026, layer-sensitive-cognitive-offloading-writing-2026, school-ai-education-readiness-gaps-agency-2026, reclaiming-epistemic-agency-co-agency-2026, du-yuan-epistemic-dependence-2026, ai-pedagogical-accompaniment-amico, t2i-competence-paradox-2026, jin-emergent-learner-agency-implicit-hai-2026, de-barba-srl-genai-2026, mishra-control-vs-agency-history-2025, daoism-ai-education-philosophy-2026, human-autonomy-agency-hri-review-2025, roboblockly-conversational-block-robotics-ct-2026, teachy-mini-generative-social-robot-higher-ed-2026, knowledge-based-design-generative-social-robots-2026, young-people-learning-generative-ai-rapid-review-2026, shaw-nave-cognitive-surrender-2026, preservice-teacher-agency-genai-design-learning-2026, emancipatory-ai-learner-flourishing-2026, chen-zou-genai-group-assessment-agency-2026, ai-integrated-teaching-identity-tensions, ai-refusal-higher-education-diagnostic-non-use-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, genai-higher-ed-agency-responsibility-discourse-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, fagerlund-competency-agency-purposes-ai-education-2026, canonigo-teacher-mediation-generative-ai-mathematics-2026, charles-teacher-readiness-by-design-ai-rich-2026, yang-balancing-teacher-student-agency-2026, porath-interpretive-authority-2026, gyekye-selves-apprenticeship-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, jelson-students-chatgpt-essay-writing-2026, shakiba-human-agency-depth-taxonomy-2026, wang-consequential-human-agency-higher-education-2026, dibane-human-centred-ai-pedagogy-primary-math-2026, zu-teacher-autonomy-human-ai-efl-2026, porat-learner-genai-partnership-2027]
+created: "2026-09-25T03:54:08-04:00"
+updated: "2026-12-12T07:00:00-05:00"
 ai_assist:
   - model: meituan/longcat-2.5:free
     role: translation
@@ -42,8 +42,12 @@ ai_assist:
     role: revision
     date: "2026-12-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-12"
+    agent: hermes-agent
 translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -174,6 +178,8 @@ Un encuadre estrechamente relacionado es el de la **agencia epistémica relacion
 ## Evidencia reciente
 
 Un estudio cualitativo de 2026 con 30 docentes chinos de inglés como lengua extranjera añade un relato a nivel de episodio: la agencia se conservaba cuando el profesorado mantenía la autoridad evaluativa y decisoria mientras delegaba el trabajo generativo, y se erosionaba cuando aceptaba salidas cuya justificación no podía explicar. La frecuencia de uso no predecía el patrón; quienes la usaban a diario describieron ambas trayectorias. El estudio distingue las decisiones asistidas por IA (el docente puede explicar la elección) de las decisiones dirigidas por la IA (la justificación sigue la salida del modelo), lo que afina la concepción de la agencia como autoridad y no como independencia. Véase [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Una codificación de asociación de los relatos de 19 estudiantes de educación superior sobre su trabajo con IA generativa encontró dominante la interacción dirigida por quien aprende: 397 de 602 enunciados describían al estudiantado fijando la tarea y consultando el modelo, frente a 148 en los que el modelo dirigía y 57 episodios colaborativos [[porat-learner-genai-partnership-2027|Porat et al.]]. El patrón que aparecía seguía más los requisitos de la tarea que a la persona, de modo que el liderazgo sobre el trabajo se desplazaba con la tarea y no con la persona.
 
 ## Concepciones erróneas
 
