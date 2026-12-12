@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-11T13:25:00-05:00"
+updated: "2026-12-12T17:12:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,13 +10,18 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-12"
+    agent: hermes-agent
+
 ---
 
 > **Deskilling** — the loss of a capability that a person, a role, or a profession already had, because [[generative-ai|generative AI]] now performs the work that used to sustain it. It differs from [[cognitive-offloading|offloading]], which describes what happens during a task, and from [[cognitive-surrender|cognitive surrender]], which describes accepting output without evaluating it. Deskilling is the stock effect: what remains of the skill afterwards, and who carries the cost of rebuilding it.
@@ -93,6 +98,8 @@ Treat claims about permanent loss as predictions until that work exists. "Assist
 The tool does not set the direction; the interaction mode does. In a survey of 533 university students, [[davor-ai-supported-learning-higher-order-outcomes-2026|AI task scaffolding]] was positively associated with critical thinking (.185) and technical problem solving (.170). Cognitive offloading in the same model ran the other way, at −.240 and −.312. The design is cross-sectional and self-reported, so this is a correlation. It is still the clearest statement in these studies that the sign depends on what the student does with the tool.
 
 Two mechanisms are testable rather than aspirational. Making the consequence visible before each choice cut offloading and raised later unaided success, which turns the decision itself into the lesson. Requiring a specific ask is the other: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] intervenes only when a question is too vague, and defines targeted [[help-seeking|help-seeking]] by the knowledge component a student needs and the scaffold type they want.
+
+A national review reaches the same conclusion from the other direction. Across eight questions about AI's impact on people, the UK AI Security Institute finds the net learning effect depends on how the tool is used ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). It expects two consequences: widening inequality between students who convert the tool into acceleration and those who surrender to it, and a shift in which competences a credential signals. It treats the withdrawal effect as established and permanent skill loss as unproven.
 
 One caution belongs here. [[hahn-ai-worked-examples-physics-undergraduate-2026|A chatbot-delivered intelligent worked example]] in an [[undergraduate-education|undergraduate]] electrodynamics course produced no learning advantage over a static one; only usability rose. "AI-supported" is not by itself the active ingredient.
 
