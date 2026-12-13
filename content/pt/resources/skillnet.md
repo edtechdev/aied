@@ -44,7 +44,7 @@ Equipes de [[adaptive-learning|aprendizagem adaptativa]] que querem inspecionar 
 
 A auto-hospedagem é o modelo de acesso: o software é gratuito, mas a inferência do modelo é por sua conta, por meio de um provedor compatível com OpenAI ou de um modelo local. O OpenUI está numa API 0.2.x que os próprios integradores esperam que quebre, e é por isso que o SkillNet fixa versões exatas e mantém um teste de deriva. A camada reativa desligada é um limite real para [[personalized-learning|personalização]]: o sistema pode mudar qual interface um estudante vê, não permitir que ele aja por meio dela e devolva isso. O enquadramento do próprio site é que gerar boas experiências interativas ainda é caro e lento, e que os primeiros exemplos são demonstrações e não uma capacidade geral.
 
-## Conexões com conceitos relacionados
+## Conceitos conectados
 
 - [[generative-ai|IA generativa]]
 - [[adaptive-learning|Aprendizagem adaptativa]]

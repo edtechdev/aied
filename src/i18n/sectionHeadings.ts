@@ -50,7 +50,7 @@ export const CONNECTED_HEADINGS: Record<string, ConnectedHeadings> = {
   'zh-hant': { connectedConcepts: '相關概念', connectedArticles: '相關文章' },
   ms: { connectedConcepts: 'Konsep berkaitan', connectedArticles: 'Artikel berkaitan' },
   sv: { connectedConcepts: 'Anslutna begrepp', connectedArticles: 'Anslutna artiklar' },
-  da: { connectedConcepts: 'Relaterede begreper', connectedArticles: 'Relaterede artikler' },
+  da: { connectedConcepts: 'Relaterede begreber', connectedArticles: 'Relaterede artikler' },
   fi: { connectedConcepts: 'Liittyvät käsitteet', connectedArticles: 'Liittyvät artikkelit' },
   no: { connectedConcepts: 'Tilknyttede begreper', connectedArticles: 'Tilknyttede artikler' },
   ro: { connectedConcepts: 'Concepte conexe', connectedArticles: 'Articole conexe' },

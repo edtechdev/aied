@@ -44,6 +44,6 @@ Undervisere, der vil se den forudsætningsstruktur, der ligger bag et kursus, [[
 
 Repositoriet har MIT-licens og er gratis at klone, men det er ikke et selvstændigt værktøj: det kræver Claude Code CLI og Python 3.9 eller nyere, og brugen af færdighederne forbruger modelkapacitet hos Anthropic, så softwaren er gratis, mens inferensen ikke er. Claude fungerer som domæneekspert, når den foreslår forudsætninger, og valideringsfærdigheden kontrollerer interne matematiske og pædagogiske egenskaber, ikke om relationerne er korrekte for et bestemt pensum; en underviser skal stadig gennemgå grafen. Projektet er ungt — tre commits, ingen udgivelser og 35 stjerner og 5 forks ved kontrol den 27. november 2026 — og dets egne bidragsnoter opregner empirisk validering mod reelle studerendedata og LMS-integration som arbejde, der stadig mangler.
 
-## Relaterede begreper
+## Relaterede begreber
 
 [[adaptive-learning]], [[knowledge-graph]], [[assessment]], [[personalized-learning]], [[learning-analytics]], [[curriculum-design|læseplansdesign]], [[intelligent-tutoring]]
