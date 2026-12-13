@@ -86,16 +86,14 @@ Open-access candidates screened in scope and ranked worth ingesting, held back b
 
 ## Backlog cleared — 2026-12-13
 
-Screened from the weekly OpenAlex sweep (541 candidates returned, 76 already rejected) and the journal
-feeds. Twelve were in scope. The maintainer supplied eight of them as PDFs: seven were ingested
-(cognitive-load RCT, customized chatbots for audience writing, ChatGPT writing feedback for English
-majors, error-based instruction for challenging AI, constructivist beliefs to AI-integrated competence,
-the course-specific sport-science chatbot, and offline math tutors), and the eighth, the GRIP prompting
-review, was already in the corpus at full text as `ali-grip-goal-responsive-prompting-2026`. The other
-four were withdrawn without a PDF and are recorded as rejected in `rejected-sources.yaml`, so future
-sweeps skip them: the AI-FLBS scale (already ingested as
-`hwang-ai-feedback-literacy-behavior-scale-2026`), the OSF GenAI-dependence meta-analysis, and the two
-BJET items on multimodal participation and DHH students.
+Screened from the weekly OpenAlex sweep (541 candidates, 76 already recorded in the local source
+ledger) and the journal feeds. Twelve were in scope. The maintainer supplied eight as PDFs, and all
+eight were handled: seven became new pages (cognitive-load RCT, customized chatbots for audience
+writing, ChatGPT writing feedback for English majors, error-based instruction for challenging AI,
+constructivist beliefs to AI-integrated competence, the course-specific sport-science chatbot, and
+offline math tutors), and the eighth, the GRIP prompting review, was already in the corpus at full
+text as `ali-grip-goal-responsive-prompting-2026`. The remaining four were not supplied and are not
+part of this ingest; the local source ledger notes them so a later sweep can take them up if wanted.
 
 ## Ingested pages whose source text is truncated (PDF needed)
 
