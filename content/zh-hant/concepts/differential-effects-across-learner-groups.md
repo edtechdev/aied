@@ -1,9 +1,9 @@
 ---
 title: 跨學習者群體的差異效果
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-09T04:44:03-05:00"
+updated: "2026-12-12T21:58:47-05:00"
 translation_of: "concepts/differential-effects-across-learner-groups"
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -120,6 +120,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 - **工具可以讓一個學科投入，讓另一個學科退場。** 在一項為期兩週、130 名[[undergraduate-education|大學生]]組成混合學科團隊的準實驗中，[[generative-ai|ChatGPT]] 提升了 STEM 學生的身體[[student-engagement|投入]]、降低了非 STEM 學生的投入（Q = 9.87，p < .05），而未使用 ChatGPT 時所寫的筆記，在學科概念的多元性與整合上得分更高（[[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu 等人（2026）]]）。
 
 - **是學術分流，不是能力。** 在 1,025 名[[secondary-education|中等教育]]學生的三類組樣本中，從 AI 態度到感知能力的路徑在社會科學組最強（β = 0.611，95% CI 0.518 至 0.697，R² = 0.374），在技術組最弱（β = 0.463，95% CI 0.358 至 0.644，R² = 0.214）。自然科學組居於其間（β = 0.488，95% CI 0.410 至 0.564，R² = 0.238）。只有社會科學與自然科學之間的差距顯著（0.123，p = 0.041）；作者把這個排序讀成課程曝露，而非能力（[[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana 等人（2027）]]）。
+
+- **學科改變的是哪一條理由能預測採用。** 一項以越南六所大學 605 位學生與教職員為對象的調查，把他們分為傳播、工程與經濟學三組：在使用生成式 AI 設計學習教材的意圖上，顯著的預測前因因學科而異——傳播中是社會影響，經濟學中是知覺有用性，工程中是知覺風險。知覺有用性在各學科間從 −0.012 到 0.344，在樣本合併時不顯著；知覺風險從 −0.037 到 0.214，並在三個學科中都與意圖正相關。作者把學科間差異報告為探索性的，因為經 Holm 校正後沒有一項仍然存活（[[lu-genai-acceptance-disciplinary-contexts-2026|Lu 等人（2026）]]）。
 
 ## 證據缺席之處
 

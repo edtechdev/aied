@@ -1,7 +1,7 @@
 ---
 title: Unterschiedliche Effekte zwischen Gruppen von Lernenden
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-12T21:58:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ ai_assist:
     date: "2026-11-24"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -133,6 +133,8 @@ Der fachliche Hintergrund ist eine Differenzachse, die die gruppenweise Karte di
 - **Ein Werkzeug kann ein Fach engagieren und ein anderes desengagieren.** In einem zweiwöchigen Quasi-Experiment mit 130 [[undergraduate-education|Studierenden im Grundstudium]] in gemischtfachlichen Teams erhöhte [[generative-ai|ChatGPT]] das physische [[student-engagement|Engagement]] für MINT-Studierende und senkte es für Nicht-MINT-Studierende (Q = 9,87, p < .05), und Notizen, die ohne ChatGPT geschrieben wurden, erzielten höhere Werte bei Vielfalt und Integration disziplinärer Ideen ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
 
 - **Akademischer Track, nicht Fähigkeit.** In einer Stichprobe von 1.025 [[secondary-education|Sekundarschul]]-Studierenden über drei Tracks war der Pfad von KI-Einstellungen zu wahrgenommener Kompetenz in den Sozialwissenschaften am stärksten (β = 0,611, 95% CI 0,518 bis 0,697, R² = 0,374) und in der Technik am schwächsten (β = 0,463, 95% CI 0,358 bis 0,644, R² = 0,214). Die allgemeinen Naturwissenschaften lagen dazwischen (β = 0,488, 95% CI 0,410 bis 0,564, R² = 0,238). Nur die Lücke zwischen Sozial- und allgemeinen Naturwissenschaften war signifikant (0,123, p = 0,041); die Autoren lesen die Reihenfolge als curriculare Exposition statt als Fähigkeit ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
+
+- **Das Fach entscheidet mit, welcher Grund die Adoption vorhersagt.** In einer Befragung von 605 Studierenden und Beschäftigten sechs vietnamesischer Universitäten, gruppiert nach Kommunikation, Ingenieurwesen und Wirtschaftswissenschaften, unterschied sich der signifikante Prädiktor der Absicht, generative KI für die Gestaltung von Lernmaterialien zu nutzen, nach Fach: sozialer Einfluss in der Kommunikation, wahrgenommene Nützlichkeit in den Wirtschaftswissenschaften und Risikowahrnehmung im Ingenieurwesen. Die wahrgenommene Nützlichkeit reichte über die Fächer von −0,012 bis 0,344 und war null, wenn die Stichprobe gepoolt wurde; die Risikowahrnehmung reichte von −0,037 bis 0,214 und korrelierte in allen drei Fächern positiv mit der Absicht. Die Autoren berichten die Unterschiede zwischen den Fächern als explorativ, da keiner eine Holm-Korrektur überstand ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]).
 
 ## Wo die Belege fehlen
 

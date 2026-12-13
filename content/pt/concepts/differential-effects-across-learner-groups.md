@@ -1,7 +1,7 @@
 ---
 title: "Efeitos diferenciais entre grupos de estudantes"
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-10T20:03:05-05:00"
+updated: "2026-12-12T21:57:18-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
@@ -133,6 +133,8 @@ A formação disciplinar é um eixo diferencial que o mapa grupo a grupo desta p
 - **Uma ferramenta pode engajar uma disciplina e desengajar outra.** Em um quase-experimento de duas semanas com 130 [[undergraduate-education|graduandos]] em equipes de disciplinas mistas, o [[generative-ai|ChatGPT]] elevou o [[student-engagement|engajamento]] dos estudantes de STEM e o reduziu para os estudantes de outras áreas (Q = 9,87, p < .05), e as anotações escritas sem ChatGPT pontuaram mais alto em diversidade e integração de ideias disciplinares ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
 
 - **Percurso acadêmico, e não habilidade.** Em uma amostra de três percursos com 1.025 estudantes do [[secondary-education|ensino médio]], o caminho das atitudes em relação à IA para a competência percebida foi mais forte em Ciências Sociais (β = 0,611; IC 95% 0,518 a 0,697; R² = 0,374) e mais fraco em Tecnologia (β = 0,463; IC 95% 0,358 a 0,644; R² = 0,214). Ciências Gerais ficou entre eles (β = 0,488; IC 95% 0,410 a 0,564; R² = 0,238). Apenas a lacuna entre Ciências Sociais e Ciências Gerais foi significativa (0,123; p = 0,041); os autores leem a ordenação como exposição curricular, e não como habilidade ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
+
+- **O campo de estudo muda qual razão prediz a adoção.** Em um levantamento com 605 estudantes e servidores de seis universidades vietnamitas reunidos em comunicação, engenharia e economia, o antecedente significativo da intenção de usar IA generativa para desenhar materiais de aprendizagem diferiu por campo: influência social em comunicação, utilidade percebida em economia e risco percebido em engenharia. A utilidade percebida variou de -0,012 a 0,344 entre os campos e foi nula quando a amostra foi agrupada; o risco percebido variou de -0,037 a 0,214 e se correlacionou positivamente com a intenção nos três campos. Os autores relatam as diferenças entre campos como exploratórias, pois nenhuma sobreviveu a uma correção de Holm ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]).
 
 ## Onde falta evidência
 
