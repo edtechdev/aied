@@ -7,7 +7,7 @@ pedagogy: [scaffolding]
 technology: [adaptive-learning, generative-ai, human-in-the-loop-ai, learning-analytics, llm, personalized-learning]
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, formative-assessment]
 connected_faqs: [ai-feedback-at-scale]
-connected_resources: [snorkl, ai-infused-assignment-playbook]
+connected_resources: [snorkl, ai-infused-assignment-playbook, embed-my-lesson]
 confidence: high
 translation_of: concepts/formative-assessment
 source_updated: "2026-12-04T12:18:03-05:00"
