@@ -1,7 +1,7 @@
 ---
 title: "Как написать и внедрить институциональную политику в области ИИ?"
 created: "2026-10-13T20:15:00-04:00"
-updated: "2026-11-29T11:41:17-05:00"
+updated: "2026-12-12T18:58:00-05:00"
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
@@ -13,7 +13,7 @@ audience: [administrators, policymakers, institutions]
 level: [higher ed]
 institutions: [change-management, educational-policy-ai, governance]
 translation_of: faqs/institutional-ai-policy
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:

@@ -1,7 +1,7 @@
 ---
 title: "Какие 10 главных выводов из исследований ИИ в образовании должны знать преподаватели?"
 created: "2026-10-13T20:45:00-04:00"
-updated: "2026-11-14T18:10:00-05:00"
+updated: "2026-12-12T18:58:00-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -10,7 +10,7 @@ assessment: [assessment]
 research_method: [literature review]
 audience: [instructors, faculty developers, educational technology developers, administrators, researchers]
 translation_of: faqs/top-10-findings-ai-education-instructors
-source_updated: "2026-11-14T18:10:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
