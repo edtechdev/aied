@@ -55,6 +55,9 @@ REQUIRED = ('title', 'translation_of', 'source_updated', 'translation_note', 'ai
 BIDI = ('\u200e', '\u200f', '\u202a', '\u202b', '\u202c', '\u202d', '\u202e', '\u2066',
         '\u2067', '\u2068', '\u2069')
 CJK = {'zh', 'zh-hant', 'ja', 'ko'}
+# Scripts written without spaces between words inside a clause: a whitespace word count
+# understates them by 2-3x, so the length check compares characters instead.
+NO_SPACE_WORD_COUNT = {'th'}
 
 
 def read(path):
@@ -356,10 +359,17 @@ def check_pair(en_path, loc, collection, slug, body_changed=True):
 
     en_words, got_words = len(en_body.split()), len(body.split())
     if en_words and loc not in CJK:
-        ratio = got_words / en_words
-        if not 0.55 <= ratio <= 1.60:
-            warnings.append(f'{label}: {got_words} words against English {en_words} '
-                            f'(ratio {ratio:.2f})')
+        if loc in NO_SPACE_WORD_COUNT:
+            en_chars, got_chars = len(en_body.strip()), len(body.strip())
+            ratio = got_chars / en_chars
+            if not 0.55 <= ratio <= 1.60:
+                warnings.append(f'{label}: {got_chars} characters against English {en_chars} '
+                                f'(ratio {ratio:.2f})')
+        else:
+            ratio = got_words / en_words
+            if not 0.55 <= ratio <= 1.60:
+                warnings.append(f'{label}: {got_words} words against English {en_words} '
+                                f'(ratio {ratio:.2f})')
     return errors, warnings
 
 
