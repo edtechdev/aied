@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T15:45:00-05:00"
+updated: "2026-12-12T20:55:03-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ ai_assist:
 ## শিখন, এজেন্সি এবং অতিরিক্ত নির্ভরতার ঝুঁকি
 
 এআই বাস্তবায়ন স্বয়ংক্রিয় করলে কী শেখা হয় তা নিয়ে ভাইব কোডিং মূল প্রশ্নগুলো আবার খুলে দেয়। ব্যবহারকারী কোড পড়েন না বলে মডেলের আচরণে তাকে আস্থা রাখতে হয় — যা ভাইব কোডিংকে এআই-সহায়ক প্রোগ্রামিং জুড়ে চলা [[agency|এজেন্সি]] ও [[cognitive-offloading|অতিরিক্ত নির্ভরতার]] টানাপোড়েনের একটি উচ্চ-ঝুঁকির দৃষ্টান্ত বানায়। পাঠ্যক্রম বাস্তবায়ন শেখানো থেকে এআই-উৎপন্ন আর্টিফ্যাক্ট পরিচালনা, যাচাই ও নিরীক্ষা শেখানোর দিকে সরে প্রতিক্রিয়া দিচ্ছে (দেখুন [[reshaping-cs-education-genai|স্নাতক কম্পিউটার-বিজ্ঞান পুনর্গঠন]] এবং [[agentic-ai|এজেন্টিক সফটওয়্যার প্রকৌশল]])। ভাইব কোডিং শিক্ষার্থীর জ্ঞানতাত্ত্বিক অবস্থানও বদলায়: সাফল্য কোড লেখার উপর কম, উদ্দেশ্য নিখুঁতভাবে প্রকাশ করা এবং লক্ষ্যের বিপরীতে আচরণ মূল্যায়নের উপর বেশি নির্ভর করে, যা প্রচলিত সিনট্যাক্স-দক্ষতার চেয়ে [[computational-thinking|কম্পিউটেশনাল থিংকিং]] ও কাঠামোবদ্ধ লেখার কাছাকাছি।
+
+শিখন-লক্ষ্য যখন [[physics-education|পদার্থবিজ্ঞান]], তখন শিক্ষার্থীর কাজ বলতে কী গণ্য হবে? একটি ধারণাগত প্রিপ্রিন্টে [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] প্রস্তাব করেন যে উচ্চ-মাধ্যমিক শিক্ষার্থীরা একটি মডেলের সম্পর্কগুলো নির্দিষ্ট করবে, কোড-উৎপাদন অর্পণ করবে, এবং ফলাফলটি ডোমেইন-জ্ঞানের বিপরীতে পরীক্ষা করবে। একজন প্রশিক্ষক একটি পূর্বাভাস, শিক্ষার্থী যে পরীক্ষা বেছে নিয়েছে, এবং একটি অসঙ্গতি সম্পর্কে তাদের ব্যাখ্যা — এই তিনটি মূল্যায়ন করতে পারেন। এটি স্থানান্তরযোগ্য বোঝাপড়া গড়ে তোলে কি না তা এখনো অপরীক্ষিত।
 
 নির্মাণের ভেতরেই দ্বিতীয় একটি সীমা দেখা যায়: কোডিং-বাধা সরানো ডায়াগনোসিসের বোঝা অক্ষত রাখতে পারে। দুটি প্রকৌশল কেস-গবেষণায় একজন প্রশিক্ষক কয়েক ঘণ্টার মধ্যে সাধারণ ভাষায় Gemini-কে প্রম্পট দিয়ে একটি ব্যাটারি তাপ-ব্যবস্থাপনা পদ্ধতি এবং তিনটি ARQ প্রোটোকলের কার্যকর ওয়েব-[[simulation|সিমুলেশন]] তৈরি করেছেন ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]])। এরপর একটি নকল-প্যাকেট ত্রুটি বারবার প্রম্পট দেওয়ার পরও টিকে গেছে, যার একটিতে প্রয়োজনীয় আচরণ স্পষ্টভাবে বলা ছিল। এটি ঠিক হয়েছিল কেবল তখন, যখন প্রশিক্ষক প্রোটোকল-আচরণ থেকে যুক্তি দিয়ে দেখেন টাইমআউট ব্যবধানটি অপর্যাপ্ত — এমন একটি প্যারামিটার যা ইন্টারফেস কখনও প্রকাশ করেনি। কোনও সিমুলেশনের শিখনে প্রভাব মাপা হয়নি, তাই এই বিবরণ প্রভাব নয়, সম্ভাব্যতা প্রতিষ্ঠা করে।
 

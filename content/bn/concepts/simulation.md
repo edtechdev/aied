@@ -2,7 +2,7 @@
 connected_resources: [openmaic, primer]
 title: "সিমুলেশন"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T19:36:30-05:00"
+updated: "2026-12-12T20:50:57-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027]
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -98,6 +98,8 @@ ai_assist:
 কাঠামোটি একটি তালিকা নয়, বরং একটি পরীক্ষা হিসেবে ভ্রমণ করে। তিনটি প্রশ্ন যেকোনো কার্য নির্ধারণ করে: এজেন্টের কাছে কী যাবে, শিক্ষক একটি ব্যর্থতা সংশোধন করতে পারবেন কি না, এবং এজেন্টের কথার পিছনে কাকে দাঁড়াতে বলা যাবে। যে কার্যে তৃতীয়টির কোনো উত্তর নেই তা প্রার্থী নয়। প্রস্তুতিতে প্রয়োগ করলে পরীক্ষাটি ছয়টি রায় দেয় — রোগনির্ণয় ও লজিস্টিকস অর্পণযোগ্য, বিবৃত উদ্দেশ্য আংশিকভাবে অর্পণযোগ্য, এবং কল্পকাহিনি চুক্তি, [[pedagogical-safety|মনস্তাত্ত্বিক নিরাপত্তা]] ও মূল্যায়নের শর্তাবলি প্রত্যাখ্যাত। ডিব্রিফে নিবন্ধটি একটি এজেন্ট যে তিনটি অবস্থান নিতে পারে তা তুলে ধরে — বিশেষজ্ঞ, চরিত্র এবং মাইয়েটিক — এবং মাইয়েটিক ব্যর্থতার ধরন রিপোর্ট করে: কখনো উত্তর না দিয়ে শেখানোর জন্য নির্মিত একটি এজেন্ট শিক্ষার্থীদের হতাশ করে রেখেছিল। এটি একটি ডিজাইন কাঠামো, ফলাফল-গবেষণা নয়। লেখকরা জানান যে গবেষণার জন্য কোনো ডেটা সংগ্রহ করা হয়নি, এবং রিপোর্টকৃত স্থাপনাটি শিক্ষকের নিজের পর্যবেক্ষণের মধ্য দিয়ে পড়া একটি পাইলট।
 
 সিমুলেটেড রোগীরা যে আবেগীয় ফলাফলের জন্য নির্মিত তা তারা সত্যিই অর্জন করে কি না তা আলাদা প্রশ্ন। [[ismail-affective-domain-ai-healthcare-review-2026|এআই-সমর্থিত স্বাস্থ্যসেবা শিক্ষায় আবেগীয় ক্ষেত্রের একটি পর্যালোচনা]] সাহিত্যটিকে ছোট এবং ফলাফলগুলোকে মূলত [[self-report-measures|স্ব-প্রতিবেদিত]] আত্মবিশ্বাস হিসেবে পায়, আর খুব কম গবেষণা পর্যবেক্ষিত যোগাযোগ পরিমাপ করেছে।
+
+সিমুলেশন-ভিত্তিক ফার্মেসি শিক্ষার একটি আখ্যানমূলক পর্যালোচনা জেনারেটিভ এআই-কে নতুন কোনো মোডালিটি হিসেবে নয়, বরং বিদ্যমান সিমুলেশনের উপরে একটি পরিবর্ধক স্তর হিসেবে স্থাপন করে ([[john-currie-pharmacy-simulation-ai-2027|John & Currie]])। সেই স্তরের ভেতরে পূর্বাভাসমূলক, জেনারেটিভ ও এজেন্টিক সরঞ্জাম আলাদা আলাদা ঝুঁকি বহন করে। পর্যালোচনার প্রমাণ সবচেয়ে পাতলা ঠিক সেখানে, যেখানে তার স্থাপত্য সবচেয়ে বিস্তৃত: সিমুলেশন থেকে কর্মক্ষেত্রের কর্মদক্ষতায় স্থানান্তর নকশার প্রাঙ্গণ, প্রদর্শিত ফলাফল নয়।
 
 ## সাধারণ ভুল ধারণা
 

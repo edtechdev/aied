@@ -1,7 +1,7 @@
 ---
 title: "মাধ্যমিক শিক্ষায় এআই"
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-10T18:19:02-05:00"
+updated: "2026-12-12T20:57:00-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -11,7 +11,7 @@ contributors: [editor]
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -81,9 +81,9 @@ ai_assist:
 
 **ব্যবহার গঠিত হয় অফলোডিং দ্বারা, গ্রহণের অভিপ্রায় দ্বারা নয়।** 3,415 মাধ্যমিক শিক্ষার্থীর এক জরিপে, জ্ঞানীয় অফলোডিংয়ের সবচেয়ে শক্তিশালী সংযোগ ছিল বিষয়বস্তু সৃষ্টি ও সমস্যা সমাধানের সঙ্গে (β = 0.615), সৃজনশীল উৎপাদনের সঙ্গে (β = 0.412) এবং প্রম্পটিংয়ের সঙ্গে (β = 0.407), অথচ কার্যকরী জেনএআই জ্ঞান সবচেয়ে শক্তিশালীভাবে যুক্ত ছিল সমালোচনামূলক মূল্যায়নের সঙ্গে (β = 0.340)। মডেলটি বিষয়বস্তু সৃষ্টিতে ভ্যারিয়েন্সের 37.9% এবং সমালোচনামূলক মূল্যায়নে 17.9% ব্যাখ্যা করেছে, এবং লেখকরা পথগুলোকে কারণিক প্রভাব নয়, দিকনির্দেশক স্পেসিফিকেশন হিসেবে বিবেচনা করেন ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]])।
 
-গ্রহণ ইচ্ছা অনুসরণ করে; উদ্বেগ পরে কাজ করে। [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] দেখেছেন যে [[anxiety-and-stress|এআই উদ্বেগ]] ইচ্ছার সাথে সম্পর্কহীন (β = 0.056, p = 0.123), কিন্তু তিনটি আচরণের ক্ষেত্রেই নেতিবাচক, সবচেয়ে বেশি আউটপুট প্রয়োগে (β = −0.247), এমন একটি মডেলে যেখানে উপযোগিতা এগিয়ে ছিল এবং প্রাপ্তবয়স্কদের প্রত্যাশা সামর্থ্যকে ছাড়িয়ে গেছে। পরিমাপও pilot-মানের: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] 93 শিক্ষার্থীর ওপর 19-আইটেমের মনোভাব স্কেল থেকে তিনটি ফ্যাক্টর ধরে রেখেছেন, কোনো confirmatory মডেল ছাড়াই।
+গ্রহণ ইচ্ছা অনুসরণ করে; উদ্বেগ পরে কাজ করে। [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] দেখেছেন যে [[anxiety-and-stress|এআই উদ্বেগ]] ইচ্ছার সাথে সম্পর্কহীন (β = 0.056, p = 0.123), কিন্তু তিনটি আচরণের ক্ষেত্রেই নেতিবাচক, সবচেয়ে বেশি আউটপুট প্রয়োগে (β = −0.247), এমন একটি মডেলে যেখানে উপযোগিতা এগিয়ে ছিল এবং প্রাপ্তবয়স্কদের প্রত্যাশা সামর্থ্যকে ছাড়িয়ে গেছে। পরিমাপও পাইলট-মানের: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] 93 শিক্ষার্থীর ওপর 19-আইটেমের মনোভাব স্কেল থেকে তিনটি ফ্যাক্টর ধরে রেখেছেন, কোনো নিশ্চিতকরণ মডেল ছাড়াই।
 
-এই কারণেই মূল্যায়নের প্রশ্ন হয়ে দাঁড়ায় একটি সমাপ্ত পণ্য এখনও কী সার্টিফিকেট দেয়। [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] দেখেছেন যে অনুভূত শিখন আউটপুট পড়া, পরিবর্তন ও সংযোজনের নিয়োজন সূচকের সাথে প্রায় সম্পর্কহীন (সংযুক্ত পারস্পরিক সম্পর্ক 0.052), এবং [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] GPA-র সাথে 0.31 লেখায় ও 0.18 গণিতে সম্পর্ক পর্যালোচনা করেছেন, যা মূলত ব্যবহারকারী ও অ-ব্যবহারকারীর তুলনা। প্রম্পট, প্রাথমিক উত্তর এবং সংশোধনী সংগ্রহ করুন, এবং পাতার পরিবর্তে প্রক্রিয়ার নম্বর দিন।
+এই কারণেই মূল্যায়নের প্রশ্ন হয়ে দাঁড়ায় একটি সমাপ্ত পণ্য এখনও কী সার্টিফিকেট দেয়। [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] দেখেছেন যে অনুভূত শিখন আউটপুট পড়া, পরিবর্তন ও সংযোজনের নিয়োজন সূচকের সাথে প্রায় সম্পর্কহীন (সংযুক্ত পারস্পরিক সম্পর্ক 0.052), এবং [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] GPA-র সাথে 0.31 লেখায় ও 0.18 গণিতে সম্পর্ক পর্যালোচনা করেছেন, যা মূলত ব্যবহারকারী ও অ-ব্যবহারকারীর তুলনা। প্রম্পট, প্রাথমিক উত্তর এবং সংশোধনী সংগ্রহ করুন, এবং সমাপ্ত পণ্যের পরিবর্তে প্রক্রিয়ার নম্বর দিন।
 
 ## মাধ্যমিক বিদ্যালয় ও প্রারম্ভিক কিশোর বয়স
 
@@ -92,6 +92,8 @@ ai_assist:
 - **দুই ঘণ্টার কর্মশালা এমন আচরণ বদলে যা স্ব-প্রতিবেদন ধরতে পারে না।** 8–9 শ্রেণির 116 জন ফরাসি শিক্ষার্থীর মধ্যে যারা কর্মশালায় অংশ নিয়েছেন তারা অস্পষ্ট প্রম্পট কম গ্রহণ করেছেন (51.5% বনাম 66.7%) এবং দুর্বল উত্তরের পর 59.2% ক্ষেত্রে অনুসরণ প্রশ্ন করেছেন, যেখানে অন্যরা 27.9% করেছে; তাদের এআই-সাক্ষরতার স্ব-প্রতিবেদন কোনোটিরই ভবিষ্যদ্বাণী করেনি ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]])।
 
 - **ব্যবহারের উদ্দেশ্য ফ্রিকোয়েন্সির চেয়ে বেশি বহন করে।** চারটি চীনা অঞ্চলের 12,191 জন 15-বছর বয়সী শিক্ষার্থীর মধ্যে শিখন-কেন্দ্রিক ব্যবহারের দিকে সরে যাওয়া স্থির ফ্রিকোয়েন্সিতে 5.8 PISA পয়েন্টের মূল্য বহন করেছে, অথচ সারাংশ ও খসড়া তৈরির দিকে সরে যাওয়া 6.6 পয়েন্ট খরচ করেছে ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]])।
+
+- **কিশোরদের প্রতি নির্দেশনা একটি একক পরীক্ষায় যা দেখা যায় তার চেয়ে বেশি আউটপুট বদলায়।** কাল্পনিক 13 থেকে 17 বছরের কিশোরদের সঙ্গে 648টি অনুকরণকৃত কথোপকথনে নয়টি মডেল API 27.5% গুরুতর-ব্যর্থতার হার তৈরি করেছে। ব্যবহারকারীকে 13 থেকে 17 বছর বলে চিহ্নিত করে এবং বাস্তব-জগতের সহায়তাকে অগ্রাধিকার দেওয়া একটি নির্দেশনা তা অর্ধেকেরও বেশি কমিয়েছে, 31.1% থেকে 11.5%-এ ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]])।
 
 - **প্রারম্ভিক কিশোর বয়সে প্রেরণা লাভের একটি সম্পর্কগত মূল্য রয়েছে।** 7–8 শ্রেণির 2,464 জন জার্মান শিক্ষার্থীর মধ্যে সক্ষমতা-ভিত্তিক শিখনে ChatGPT আরও স্বায়ত্তশাসন ও সক্ষমতা তৃপ্তির সাথে যুক্ত ছিল, কিন্তু দুর্বল সম্পর্কগত তৃপ্তির সাথেও ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]])।
 

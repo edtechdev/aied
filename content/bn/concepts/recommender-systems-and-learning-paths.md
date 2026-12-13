@@ -1,7 +1,7 @@
 ---
 title: "সুপারিশ ব্যবস্থা ও শিখন-পথ"
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-10T20:30:51-05:00"
+updated: "2026-12-12T21:02:00-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -14,7 +14,7 @@ discipline: [cs education, learning sciences]
 connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learning-design, learning-analytics, cognitive-diagnosis, knowledge-tracing, student-modeling, personalized-learning, adaptive-learning, intelligent-tutoring, bias-mitigation, equity-in-ai-education, human-in-the-loop-ai, self-directed-learning, lifelong-learning, trust-calibration, student-support-and-success]
 connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -67,6 +67,8 @@ ai_assist:
 PersonaPath সিদ্ধান্তের *একক* নিয়ে বিতর্ক করে ক্রম-প্রশ্নটিকে আরও এগিয়ে নেয়। [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] Exercise-Centric সুপারিশ — ইন্টারঅ্যাকশন লগ থেকে পরবর্তী আইটেম অনুমান করা — এবং Knowledge-Centric পরিকল্পনার তুলনা করেছেন, যেখানে একটি planner স্পষ্ট শিক্ষার্থী persona, দক্ষতা অবস্থা ও ঘোষিত লক্ষ্য-একক পড়ে পাঠ্যক্রম কাঠামো থেকে পরবর্তী পাঠ্যপুস্তক, একক ও ধারণা নির্বাচন করে (347 textbooks, 1,751 units, 4,092 concepts জুড়ে 77 subjects, যার 411 prerequisite edges 99.5% precision এবং Cohen's κ = 0.93-এ যাচাই করা হয়েছে)। নির্ণায়ক কেসটি হলো যা লগ দেখতে পায় না: একই সঠিকতা-রেকর্ড কিন্তু ভিন্ন লক্ষ্যের দুই শিক্ষার্থীর ভিন্ন পথ প্রয়োজন, এবং শুধু লক্ষ্যই তা দৃশ্যমান করে। দশটি LLM-এর (1B–30B+) তাদের closed-loop মূল্যায়ন এমন মাত্রাগুলো আলাদা করে যা একটি সমষ্টিগত মেট্রিক মিশ্রিত করে — DeepSeek-V3.1 prerequisite/[[hallucination-risk|hallucination]] বৈধতায় 90.9% পেলেও অভিযোজনযোগ্যতায় মাত্র 44.3%, ফলে Basic Education-এ চূড়ান্ত pass rate 29.5% এবং [[higher-ed|উচ্চশিক্ষা]]-এ 14.6%, এবং কোনো মডেলই কোথাও 44.7%-এর বেশি অভিযোজনযোগ্যতা অর্জন করেনি। দুটি ablation রোগনির্ণয়কে তীক্ষ্ণ করে: persona থেকে mastery ক্ষেত্র বাদ দিলে অভিযোজনযোগ্যতা সর্বোচ্চ 26.1 পয়েন্ট কমে যায় কিন্তু বৈধতা প্রায় অপরিবর্তিত থাকে, এবং one-shot পথ-উৎপাদন বৈধতা সর্বোচ্চ 30.8 পয়েন্ট বাড়ায় কিন্তু অভিযোজনযোগ্যতা 28.8 কমিয়ে দেয় — পাঠ্যক্রম-অনুগত ক্রমবদ্ধ করা শিক্ষার্থী-শর্তিত ক্রমবদ্ধ করার চেয়ে অনেক সহজ লক্ষ্য, যা শিক্ষার্থী-সামঞ্জস্য সীমাবদ্ধতা ছাড়া পথ-গুণমান প্রতিবেদন করার বিরুদ্ধে সতর্কতা ([[personapath-personalized-learning-paths-2026|Liu et al., 2026]])।
 
 পূর্বশর্ত কাঠামো শিক্ষার্থীর বদলে পাঠ্যক্রমের ওপরও একটি রোগনির্ণয়-লেন্স হিসেবে কাজ করে। [[knowledge-gap-detection-ai-tas|Medhat and colleagues (2026)]] একটি এআই শিক্ষণ-সহায়কের কাছে আসা শিক্ষার্থী প্রশ্নগুলোকে GPT-4-বের করা পূর্বশর্ত গ্রাফের সঙ্গে শ্রেণিবদ্ধ করেছেন, 164 জন স্নাতকোত্তর শিক্ষার্থীর 1,340টি প্রশ্ন-ঘটনায় 43টি লেবেল জুড়ে 80.0% নির্ভুলতা অর্জন করেছেন, এবং বিষয়-স্তরের প্রশ্ন-পরিমাণ শিক্ষার্থীদের [[self-report-measures|স্ব-প্রতিবেদিত]] অসুবিধার সঙ্গে সম্পর্কিত পেয়েছেন (Spearman's ρ = 0.491, p = 0.008)। ইন্টারঅ্যাকশন লগ পাঠ্যক্রমের ক্রম যেখানে শিক্ষার্থীদের ব্যর্থ করে দেয় তার একটি মানচিত্র হয়ে যায়, কোনো অতিরিক্ত মূল্যায়ন-বোঝা ছাড়াই।
+
+কোল্ড স্টার্ট হলো কোনো মিথস্ক্রিয়া গড়ে ওঠার আগেই একই গ্রাফ পড়া। নতুন শিক্ষার্থীর জন্য একটি নিয়োজন-নির্ণয়কে সেই দক্ষতাগুলোর সীমান্ত চিহ্নিত করতে হয় যাদের পূর্বশর্ত যাচাইকৃত, আর Goh (2026) প্রতিটি প্রশ্ন বেছে নেন একক দক্ষতার অনিশ্চয়তার বদলে সেই সম্পূর্ণ সেটের ওপর তার প্রত্যাশিত প্রভাব দিয়ে ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]])। 25, 72 ও 34টি দক্ষতার তিনটি অনুকরণকৃত কোর্স-গ্রাফে এই নির্বাচন স্বাধীন দক্ষতা-প্রতি-দক্ষতা জিজ্ঞাসার তুলনায় গড়ে 24.1% থেকে 35.3% প্রশ্ন কমিয়েছে, যেখানে মুক্তি-নির্ভুলতা ও সীমান্ত-স্মরণ 0.1 শতাংশ-পয়েন্টেরও কম সরেছে। শিক্ষার্থীরা অনুকরণকৃত ছিলেন, তাই সাশ্রয়টি একটি কার্যপ্রণালী-বিন্দুর অনুমান, মাপা বোঝা নয়।
 
 ## সুপারিশ ব্যাখ্যা ও নিরীক্ষা
 

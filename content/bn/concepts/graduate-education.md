@@ -1,7 +1,7 @@
 ---
 title: "স্নাতকোত্তর শিক্ষায় এআই"
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-25T06:21:55-05:00"
+updated: "2026-12-12T20:52:00-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -11,7 +11,7 @@ contributors: [editor]
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
 translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -118,6 +118,12 @@ ai_assist:
 - এআই সম্পর্কে কী করা যায় তা ঠিক করার আগে ব্যক্তিগত প্রবন্ধটি কী পরিমাপ করে তা স্থির করুন; যদি প্রামাণিকতা গুরুত্বপূর্ণ হয়, তবে এমন পরিস্থিতিতে লেখা মূল্যায়ন করুন যেখানে আবেদনকারী অর্পণ করতে পারবেন না।
 - [[ai-detection|শনাক্তকরণ]]-ভিত্তিক চুক্তির বদলে প্রক্রিয়ার প্রমাণ রাখুন: তত্ত্বাবধানে কথোপকথন, ব্যক্তিগত প্রতিফলন, এবং এমন রক্ষা যেখানে প্রতিটি প্রার্থী নিজের অবদান ব্যাখ্যা করেন।
 
+## ডক্টরেট বিকাশে GenAI
+
+ডক্টরেট কর্মসূচিগুলো একই সঙ্গে দুই দিকে GenAI গ্রহণ করে — গবেষণার হাতিয়ার হিসেবে এবং প্রার্থীদের যা দিয়ে শেখাতে হবে তা হিসেবে — এবং 2026 সালের কিউবায় একটি অংশগ্রহণমূলক কর্ম-গবেষণা পরীক্ষা করেছে যে একটি মাত্র ধারা কি দুই কাজেই কাজ দিতে পারে। যে 34 জন ডক্টরেট প্রার্থী একই সঙ্গে শেখান তাঁরা একটি একক সমন্বিত মডেল (Dr. I.D.E.A. model) অনুসরণ করেছেন, যেখানে গবেষণা, এআই-সহায়িত ডিজিটাল ও সৃজনশীল-শিক্ষাগত দক্ষতা একই প্রামাণিক কাজের ওপর অনুশীলন করা হয়েছে। সব 34 জন একটি কোর্সে GenAI সংযোজন করেছেন, 26 জন কমপক্ষে তিন সপ্তাহ ধরে নথিভুক্ত পুনরায় নকশা বজায় রেখেছেন, এবং 25 জন অনুসরণে এআই-সহায়িত অনুশীলন অব্যাহত রেখেছিলেন।([[idea-model-doctoral-education-genai-2026|Padrón Alvarez and Estrada Molina, 2026]])
+
+স্ব-রিপোর্টকৃত দক্ষতা বৃদ্ধি (d = 1.69 থেকে 2.10) তুলনামূলক দল ছাড়াই অনুভূত পরিবর্তন হিসেবে পড়া উচিত; স্থায়ী অবদান হলো কার্যকর স্তর — সহ-নির্মিত ব্যবহারের শ্রেণী, ব্যক্তিগত এআই-ব্যবহার লগবই, এবং সূচীভুক্ত ডাটাবেজে বাধ্যতামূলক যাচাই।
+
 ## সাধারণ ভুল ধারণা
 
 - **"এআই সিদ্ধান্ত সহায়তা ক্লিনিকাল বিচার শেখায়।"** প্যাথলজি গবেষণায় টীকা প্রদর্শিত অবস্থায় নির্ভুলতা পরিমাপ করা হয়েছে, স্থির সহায়তা-পূর্ব-পরে ক্রমে, এবং 3.9% সঠিক রোগনির্ণয় উল্টে যাওয়া দেখা গেছে। ধরে রাখা পরীক্ষা করা হয়নি।
@@ -127,9 +133,3 @@ ai_assist:
 - **"এআই কোনো খরচ ছাড়াই সুবিধাকারীকে প্রতিস্থাপন করতে পারে।"** এআই-নেতৃত্বাধীন সমস্যাভিত্তিক শিক্ষায় বহু-বিকল্প স্কোর সমান ছিল, কিন্তু সমালোচনামূলক চিন্তা ও দলীয় প্রক্রিয়া সমান ছিল না, এবং জরিপকৃত শিক্ষকদের মাত্র 15.8% কোনো এআই-ব্যবহার নীতিমালা লিখেছেন।
 
 - **"স্নাতকোত্তর [[ai-literacy|এআই সাক্ষরতা]] মানে হাতিয়ারে দক্ষতা।"** স্নাতকোত্তর কাঠামো জ্ঞানীয় ভিত্তি, কার্যকরী দক্ষতা, উচ্চতর চিন্তা, অধিজ্ঞানমূলক প্রতিফলন এবং নৈতিক দায়িত্বকে আলাদা করে।
-
-## ডক্টরেট বিকাশে GenAI
-
-ডক্টরেট কর্মসূচিগুলো একই সঙ্গে দুই দিকে GenAI গ্রহণ করে—গবেষণার হাতিয়ার হিসেবে এবং প্রার্থীদের যা দিয়ে শেখাতে হবে তা হিসেবে—এবং 2026 সালের কিউবায় একটি অংশগ্রহণমূলক কর্ম-গবেষণা পরীক্ষা করেছে যে একটি মাত্র ধারা কি দুই কাজেই কাজ দিতে পারে। যে 34 জন ডক্টরেট প্রার্থী একই সঙ্গে শেখান তাঁরা একটি একক সমন্বিত মডেল (Dr. I.D.E.A. model) অনুসরণ করেছেন, যেখানে গবেষণা, এআই-সহায়িত ডিজিটাল ও সৃজনশীল-শিক্ষাগত দক্ষতা একই প্রামাণিক কাজের ওপর অনুশীলন করা হয়েছে।সব 34 জন একটি কোর্সে GenAI সংযোজন করেছেন, 26 জন কমপক্ষে তিন সপ্তাহ ধরে নথিভুক্ত পুনরায় নকশা বজায় রেখেছেন, এবং 25 জন অনুসরণে এআই-সহায়িত অনুশীলন অব্যাহত রেখেছিলেন।([[idea-model-doctoral-education-genai-2026|Padrón Alvarez and Estrada Molina, 2026]])
-
-স্ব-রিপোর্টকৃত দক্ষতা বৃদ্ধি (d = 1.69 থেকে 2.10) তুলনামূলক দল ছাড়াই অনুভূত পরিবর্তন হিসেবে পড়া উচিত; স্থায়ী অবদান হলো কার্যকর স্তর—সহ-নির্মিত ব্যবহারের শ্রেণী, ব্যক্তিগত এআই-ব্যবহার লগবই, এবং সূচীভুক্ত ডাটাবেজে বাধ্যতামূলক যাচাই।

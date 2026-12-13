@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই: দলগত কাজ"
 created: "2026-09-10T05:34:38-04:00"
-updated: "2026-12-10T21:13:34-05:00"
+updated: "2026-12-12T20:53:29-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [collaborative-learning]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, ai-education, collaborative-learning, assessment, peer-assessment, academic-integrity, agency, authentic-assessment, ai-use-disclosure, higher-ed, teacher-education, formative-assessment, student-engagement, learning-design, problem-based-learning, sociocultural-learning]
 connected_articles: [nixon-social-cost-ai-teammate-2026, chen-zou-genai-group-assessment-agency-2026, jin-emergent-learner-agency-implicit-hai-2026, genai-counter-learner-groupthink-2025, xu-genai-collaborative-space-2026, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, oppenheimer-llms-collaborative-learning-partners-2026, polished-artifacts-fragile-engagement-2026, breideband-community-builder-cobi-2026, niari-ai-pedagogical-mediator-collaborative-learning, neurodivergent-computing-students, academic-league-of-ai-2026, teacher-student-agency-orchestration, dollinger-equitable-assessment-ai-2026, ethics-training-agents-group-ethics-discussion-2026, rothwell-ai-interpersonal-skills-undergraduate-teams-2026]
 translation_of: concepts/group-work
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -47,7 +47,7 @@ ai_assist:
 
 ## কেন দলগত কাজ স্বভাবতই কঠিন
 
-- **বিনা পরিশ্রমে অংশগ্রহণ ও সামাজিক শিথিলতা।** কিছু সদস্য নিজেদের অবদান কমিয়ে দেন এবং কাজের চাপ আরও সংযুক্ত সহপাঠীদের উপর পড়ে। কাজের পরিধি, দলের আকার এবং [[writing-education|রচনা]] সম্ভাবনা বাড়ায়; দায়বদ্ধতার ব্যবস্থা ও দলীয় কার্যকারিতা তা কমায়।
+- **বিনা পরিশ্রমে অংশগ্রহণ ও সামাজিক শিথিলতা।** কিছু সদস্য নিজেদের অবদান কমিয়ে দেন এবং কাজের চাপ আরও সংযুক্ত সহপাঠীদের উপর পড়ে। কাজের পরিধি, দলের আকার এবং রচনা সম্ভাবনা বাড়ায়; দায়বদ্ধতার ব্যবস্থা ও দলীয় কার্যকারিতা তা কমায়।
 - **দায়বদ্ধতা কাঠামোগতও বটে, সম্পর্কমূলকও।** হংকং-এ, যেখানে দলগত মূল্যায়নের একটি গবেষণা পরিচালিত হয়েছিল, [[undergraduate-education|স্নাতক শিক্ষার্থীরা]] প্রায়ই সম্পর্ক রক্ষার্থে বিনা পরিশ্রমে অংশগ্রহণের কথা *না* জানানোর সিদ্ধান্ত নেন, সমস্যার মোকাবেলা না করে নিজেরাই কাজটি শেষ করেন। তাই শিক্ষার্থীদের [[agency|সংস্থা]] গ্রেড অর্জনের দিকে এগিয়ে যাওয়ার রূপ নিতে পারে, আবার সংঘর্ষ এড়িয়েও চলা।
 - **সহযোগিতা ডিজাইন করতে হয়, ধরে নেওয়া যায় না।** যখন একটি কাজ স্বাধীন উপ-কাজে ভাগ করা যায়, শিক্ষার্থীরা সেই পথই বেছে নেন এবং দলটি যৌথ বুদ্ধিবৃত্তিক প্রচেষ্টার পরিবর্তে জমা দেওয়ার একটি বিন্যাসে পরিণত হয়। [[chen-zou-genai-group-assessment-agency-2026|Chen and Zou (2026)]] তাদের পনেরোটি দলের মধ্যে তিনটিকে ঠিক এমনটি করতে দেখেছেন — কাজ ভাগ করে দেওয়া, "ব্যক্তিগত প্ল্যাটফর্ম"-এ কাজ করা, এবং সামঞ্জস্য স্পষ্ট মূল্যায়ন মানদণ্ড হলেও নিজেদের GenAI ক্ষমতা কখনো একত্র না করা।
 - **প্রক্রিয়া বনাম ফলাফল।** দলগত কাজ সবচেয়ে শক্তিশালী হয় যখন প্রক্রিয়া ফলাফলের পাশাপাশি মূল্যায়ন করা হয়, যার জন্য [[peer-assessment|সহপাঠী মূল্যায়ন]] বা অন্য কোনো দৃশ্যমান মধ্যবর্তী পণ্য প্রয়োজন, কেবল একটি চূড়ান্ত নমুনা নয়।

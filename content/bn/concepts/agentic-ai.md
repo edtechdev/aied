@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: "শিক্ষায় এজেন্টিক এআই"
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-10T18:19:02-05:00"
+updated: "2026-12-12T20:52:45-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -17,7 +17,7 @@ confidence: high
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
 connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -74,6 +74,8 @@ Muhammad ও Maliki ([[muhammad-maliki-agentic-learning-human-ai-collaboration-2
 **দক্ষতা-তালিকার চেয়ে দায়িত্ব-মই বেশি উপযোগী।** একটি নকশা-বিজ্ঞান গবেষণাপত্র দূরশিক্ষায় এআই এজেন্সির পাঁচটি স্তর নির্ধারণ করে — শিক্ষার্থী যে সরঞ্জামের সঙ্গে পরামর্শ করে তা থেকে কয়েক ধাপ জুড়ে কাজ করা ব্যবস্থা পর্যন্ত — এবং নয়টি শিক্ষাদান-কাজের প্রত্যেকটিকে ঝুঁকি, কাজের যাচাইযোগ্যতা এবং ভুল ফেরানো যায় কি না দিয়ে সীমাবদ্ধ করে ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]])। গ্রেডিং, প্রোক্টরিং, ভর্তি ও অগ্রগতি প্রতিটি স্তরে মানুষের কাছেই থাকে, প্রতিনিধিত্ব শর্তসাপেক্ষ সহায়তা-বিহীন একটি চেকপয়েন্টের ওপর, এবং কোনো কাজ শীর্ষ স্তরে বসে না। স্কিমটি উত্তর দেয় এজেন্ট কোথায় কাজ করতে পারে, এজেন্ট কী করতে পারে তা নয়।
 
 **একই এজেন্টিক আচরণ ভূমিকা বা সংস্কৃতিভেদে সমভাবে উপলব্ধি হয় না।** একটি ধারণাগত কাঠামো যুক্তি দেয় ইন্টারঅ্যাকটিভিটি, সীমিত স্বায়ত্তশাসন ও অভিযোজনশীলতা শিক্ষক ও শিক্ষার্থীরা ভিন্নভাবে পড়েন: শিক্ষকেরা উদ্যোগকে পেশাগত কর্তৃত্ব ও সম্পর্কগত কেন্দ্রীয়তার বিপরীতে মাপেন, আর শিক্ষার্থীরা তা স্বায়ত্তশাসন ও নির্ভরতার বিপরীতে। এটি প্রস্তাব করে ক্ষমতা-দূরত্ব ও জ্ঞানতাত্ত্বিক কর্তৃত্বের নিয়ম সেই ব্যবধান বাড়ায়, এবং পরীক্ষা না করেই আটটি প্রস্তাব তৈরি করে ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj ও Gupta, 2026]])। মোতায়েনের জন্য, যে আচরণ শিক্ষার্থীর কাছে অংশীদারিত্ব হিসেবে পড়ে তা শিক্ষকের কাছে স্থানচ্যুতি হিসেবে পড়তে পারে, এবং একটি নীতি-সমর্থন কোনোটিকেই নিষ্পত্তি করে না।
+
+22টি গবেষণার একটি PRISMA পর্যালোচনা নিমজ্জনমূলক শিখন পরিবেশে এআই এজেন্টদের চারটি ভূমিকায় দেখে — স্ক্যাফোল্ডিং, সূচনা-পরিচালনা, মূল্যায়ন ও সঙ্গদান — সাধারণত একসঙ্গে একাধিক ভূমিকায় ([[ding-song-ai-agents-immersive-learning-review-2026|Ding & Song]])। রিপোর্টকৃত চ্যালেঞ্জগুলো কেন্দ্রীভূত এজেন্টের ভূমিকা ও শিখন কার্যের মধ্যে সামঞ্জস্য, এবং লেটেন্সি, দৈহিক ভার ও প্ল্যাটফর্ম সংহতির চারপাশে। পর্যালোচনাটি প্রভাব অনুমান না করে একটি নকশা-ক্ষেত্র মাপে।
 
 ## এজেন্টিক সিস্টেমের নকশা ও মূল্যায়ন
 

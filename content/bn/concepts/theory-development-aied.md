@@ -8,9 +8,9 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-updated: "2026-12-10T20:58:35-05:00"
+updated: "2026-12-12T20:54:44-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 contributors: [editor]
 ai_assist:
@@ -79,7 +79,7 @@ AIEd-এ তত্ত্ব-উন্নয়ন ক্ষেত্রটি �
 
 ## প্রতিষ্ঠিত তত্ত্বকে অগ্রসর করা
 
-অন্য কাজগুলো নতুন দৃষ্টান্ত প্রতিষ্ঠা না করে বিদ্যমান তত্ত্বকে এআই-প্রসঙ্গে বাড়ায়: [[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] কাজ [[cognitive-offloading|cognitive-load theory]]-কে ভার-হ্রাস শিক্ষার সঙ্গে একটি তিন-স্তরের কাঠামোয় সংহত করে; [[dollinger-equitable-assessment-ai-2026|equitable assessment]] GenAI-ব্যাঘাতের অধীনে [[assessment|মূল্যায়ন]] পুনরায় তত্ত্বায়িত করে। [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim ও Anderson (2026)]] [[community-of-inquiry|Community of Inquiry]] কাঠামোটিকেই পুনর্ব্যাখ্যা করেন: GenAI-কে সরঞ্জাম, সংলাপ-সঙ্গী বা অনুমানমূলক "চতুর্থ উপস্থিতি" হিসেবে ফ্রেম না করে তাঁরা এটিকে একটি *জ্ঞানতাত্ত্বিক শর্ত* হিসেবে পুনঃস্থাপন করেন যা জ্ঞানীয়, সামাজিক ও [[teacher-role|শিক্ষাদান]] উপস্থিতি কীভাবে কার্যকর, প্রমাণিত ও শাসিত হয় তা পুনর্বিন্যাস করে — CoI উপস্থিতিগুলোকে মানব–GenAI সমাহারের সামাজিক-প্রযুক্তিগত অর্জন হিসেবে পুনর্গঠন করে এবং একটি কনফিগারেশন-ভিত্তিক হিউরিস্টিক প্রস্তাব করে যেখানে GenAI-সম্পৃক্ততা ও অনুসন্ধান-গুণমান মানব জবাবদিহির মাধ্যমে শর্তসাপেক্ষে সম্পর্কিত। এর অনেকটাই ধারণাগত-কাঠামোর কাজ ([[drummond-genai-business-schools-framework-2026|ব্যবসায়-বিদ্যালয় কাঠামো]], [[valid-student-simulation-llm-2026|বৈধ সিমুলেশন]]) যা অনুশীলনের জন্য তত্ত্বকে পরিচালনাযোগ্য করে।
+অন্য কাজগুলো নতুন দৃষ্টান্ত প্রতিষ্ঠা না করে বিদ্যমান তত্ত্বকে এআই-প্রসঙ্গে বাড়ায়: [[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] কাজ [[cognitive-load-theory|cognitive-load theory]]-কে ভার-হ্রাস শিক্ষার সঙ্গে একটি তিন-স্তরের কাঠামোয় সংহত করে; [[dollinger-equitable-assessment-ai-2026|equitable assessment]] GenAI-ব্যাঘাতের অধীনে [[assessment|মূল্যায়ন]] পুনরায় তত্ত্বায়িত করে। [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim ও Anderson (2026)]] [[community-of-inquiry|Community of Inquiry]] কাঠামোটিকেই পুনর্ব্যাখ্যা করেন: GenAI-কে সরঞ্জাম, সংলাপ-সঙ্গী বা অনুমানমূলক "চতুর্থ উপস্থিতি" হিসেবে ফ্রেম না করে তাঁরা এটিকে একটি *জ্ঞানতাত্ত্বিক শর্ত* হিসেবে পুনঃস্থাপন করেন যা জ্ঞানীয়, সামাজিক ও [[teacher-role|শিক্ষাদান]] উপস্থিতি কীভাবে কার্যকর, প্রমাণিত ও শাসিত হয় তা পুনর্বিন্যাস করে। তাঁরা CoI উপস্থিতিগুলোকে মানব–GenAI সমাহারের সামাজিক-প্রযুক্তিগত অর্জন হিসেবে পুনর্গঠন করেন এবং একটি কনফিগারেশন-ভিত্তিক হিউরিস্টিক প্রস্তাব করেন যেখানে GenAI-সম্পৃক্ততা ও অনুসন্ধান-গুণমান মানব জবাবদিহির মাধ্যমে শর্তসাপেক্ষে সম্পর্কিত। এর অনেকটাই ধারণাগত-কাঠামোর কাজ ([[drummond-genai-business-schools-framework-2026|ব্যবসায়-বিদ্যালয় কাঠামো]], [[valid-student-simulation-llm-2026|বৈধ সিমুলেশন]]) যা অনুশীলনের জন্য তত্ত্বকে পরিচালনাযোগ্য করে।
 
 [[corbin-recognition-feedback-2026|Corbin, Tai ও Flenady (2026)]] Honneth ও Brandom-এর স্বীকৃতি-ধারণাকে ফিডব্যাক-তত্ত্বে আমদানি করেন, যুক্তি দিয়ে যে পারস্পরিক মর্যাদা-আরোপ, তথ্যের গুণমান নয়, তাই একটি মন্তব্যকে কাজ করার কারণে পরিণত করে।
 

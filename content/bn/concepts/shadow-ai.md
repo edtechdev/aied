@@ -1,7 +1,7 @@
 ---
 title: "ছায়া এআই"
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-12-10T20:44:08-05:00"
+updated: "2026-12-12T20:55:52-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -13,7 +13,7 @@ contributors: [editor]
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -95,6 +95,14 @@ ASU জরিপ ক্ষতির দিকে নির্দিষ্ট স
 
 বিভাগীয় সভাপতিরা সেই সহকর্মী সমর্থন গড়ে তুলতে পারেন, যা কিছু শিক্ষককে সীমানা তৈরি করতে সাহায্য করেছে এবং অন্যদের তা থেকে বঞ্চিত করেছে। যে ফাঁকা জায়গা কর্মী সংকট হিসেবে শুরু হয়, তা শিক্ষার্থীদের কাছ থেকে কী কাজ চাওয়া হয় তার পার্থক্যে পরিণত হয়।
 
+## সংযুক্ত সম্পদ
+তিনটি উৎস সরাসরি ছায়া এআইকে সম্বোধন করে এবং এখানে অন্তর্ভুক্ত করা যাবে না: দুটি বন্ধ-প্রবেশাধিকার গবেষণা এবং একটি বাণিজ্যিক নিবন্ধ। সেগুলো অন্তর্ভুক্তির বদলে সংযুক্ত করা হয়েছে, তাই এখানে কোনো দাবি তাদের সিদ্ধান্তের উপর নির্ভর করে না।
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett ও Yang, *Computers in Human Behavior*, নিবন্ধ 109243, নভেম্বর 2026। সাম্প্রতিক কর্মক্ষেত্রের এআই ব্যবহারকারীদের জরিপভিত্তিক প্রমাণ, যেখানে অভ্যাস আপেক্ষিক গুরুত্বের সবচেয়ে বড় ওজন বহন করেছে এবং সরঞ্জামের জন্য ব্যক্তিগত অর্থ প্রদান উচ্চতর ছায়া এআইয়ের সাথে যুক্ত।
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, ফেব্রুয়ারি 2026। একজন অনুশীলনকারীর যুক্তি যে অননুমোদিত ব্যবহার এক অপূরণীয় চাহিদার খবর দেয়: শিক্ষকেরা পাঠ পরিকল্পনা খসড়া করছেন, গবেষকেরা বিভাগীয় কার্ডে ক্লাউড GPU চালু করছেন, এবং কর্মীরা সংবেদনশীল তথ্য ভোক্তা সরঞ্জামে পেস্ট করছেন, কারণ অনুমোদিত পথটি ছিল ধীর।
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan ও সহকর্মীরা, Springer, 2026। 214 জন পাবলিক সেক্টর কর্মচারীর উপর PLS-SEM, যেখানে ছায়া এআইকে শাসন পরিস্থিতি ও দায়িত্বশীল ব্যবহারের মধ্যকার সংযোগকারী প্রক্রিয়া হিসেবে দেখা হয়েছে।
+
 ## সাধারণ ভুল ধারণা
 
 **"ছায়া এআই কেবল নতুন নামে ছায়া আইটি।"** জার্মান গবেষণা পার্থক্য দেখায়: ছায়া আইটির ঝুঁকি অবকাঠামোর সাথে যুক্ত, অথচ ছায়া এআইয়ের ঝুঁকি বিষয়বস্তু, বিচার এবং যা উৎপন্ন হয়েছে তার রেকর্ডের সাথে যুক্ত।
@@ -106,11 +114,3 @@ ASU জরিপ ক্ষতির দিকে নির্দিষ্ট স
 **শিক্ষার্থীরা এতে ভিন্নভাবে পৌঁছায়।** Liverpool সাক্ষাৎকারে শিক্ষার্থীরা Grammarly-কে [[generative-ai|এআই টুল]] হিসেবে নয়, বরং ব্যাকরণ ও ভাষা-পরিমার্জনের টুল হিসেবে উল্লেখ করেছে, এবং প্রতিবেদনে বলা হয়েছে অনেক শিক্ষার্থী হয়তো জানেই না যে এমন সফটওয়্যার এআই অন্তর্ভুক্ত করে, তাই যে ব্যবহার একটি [[ai-use-disclosure|প্রকাশের]] বাধ্যবাধকতা তৈরি করে তা কেউ এআই-ব্যবহার হিসেবে চিনতে না পেরেই ঘটতে পারে। সাতটি সাক্ষাৎকার ও 331টি মুক্ত-পাঠ্য মন্তব্য সমস্যাটিকে মাপতে পারে না; তারা প্রক্রিয়াটি চিহ্নিত করে, যা গোপনীয়তা নয় বরং একটি সংজ্ঞাগত ফাঁক। টুলটি কখনো অনুমোদিত হয়নি, আর কেউ এটি লুকানোর সিদ্ধান্ত নেয়নি ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]])।
 
 **"সচেতনতা প্রশিক্ষণ এটি সমাধান করে।"** 94% সরঞ্জাম ব্যবহার করেছেন এবং 54% নীতি জানতেন, এবং লোকেদের বলা হলেও সেই 40-পয়েন্টের ব্যবধান বন্ধ হয়নি। যা ব্যবধান বন্ধ করে তা হলো একটি ব্যবহারযোগ্য বিকল্প ও অনুমোদনের সংক্ষিপ্ত পথ।
-
-## সংযুক্ত সম্পদ
-তিনটি উৎস সরাসরি ছায়া এআইকে সম্বোধন করে এবং এখানে অন্তর্ভুক্ত করা যাবে না: দুটি বন্ধ-প্রবেশাধিকার গবেষণা এবং একটি বাণিজ্যিক নিবন্ধ। সেগুলো অন্তর্ভুক্তির বদলে সংযুক্ত করা হয়েছে, তাই এখানে কোনো দাবি তাদের সিদ্ধান্তের উপর নির্ভর করে না।
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett ও Yang, *Computers in Human Behavior*, নিবন্ধ 109243, নভেম্বর 2026। সাম্প্রতিক কর্মক্ষেত্রের এআই ব্যবহারকারীদের জরিপভিত্তিক প্রমাণ, যেখানে অভ্যাস আপেক্ষিক গুরুত্বের সবচেয়ে বড় ওজন বহন করেছে এবং সরঞ্জামের জন্য ব্যক্তিগত অর্থ প্রদান উচ্চতর ছায়া এআইয়ের সাথে যুক্ত।
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, ফেব্রুয়ারি 2026। একজন অনুশীলনকারীর যুক্তি যে অননুমোদিত ব্যবহার এক অপূরণীয় চাহিদার খবর দেয়: শিক্ষকেরা পাঠ পরিকল্পনা খসড়া করছেন, গবেষকেরা বিভাগীয় কার্ডে ক্লাউড GPU চালু করছেন, এবং কর্মীরা সংবেদনশীল তথ্য ভোক্তা সরঞ্জামে পেস্ট করছেন, কারণ অনুমোদিত পথটি ছিল ধীর।
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan ও সহকর্মীরা, Springer, 2026। 214 জন পাবলিক সেক্টর কর্মচারীর উপর PLS-SEM, যেখানে ছায়া এআইকে শাসন পরিস্থিতি ও দায়িত্বশীল ব্যবহারের মধ্যকার সংযোগকারী প্রক্রিয়া হিসেবে দেখা হয়েছে।

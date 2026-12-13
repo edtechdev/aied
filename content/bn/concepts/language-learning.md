@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: "ভাষা শিক্ষণ"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T18:19:02-05:00"
+updated: "2026-12-12T20:59:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -14,7 +14,7 @@ connected_faqs: [ai-support-reading-comprehension]
 connected_concepts: [eportfolio, writing-education, reading-education, ai-literacy, equity-in-ai-education, assessment-validity, bias-mitigation, inclusive-learning, special-education, intelligent-tutoring, generative-ai, student-experience, higher-ed, k-12, discipline-specific-aied, english-education, speech-and-voice-technologies]
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026, ai-chatbots-efl-conversational-skills-saudi-2026, saputra-jaliliy-ai-agents-language-learning-review-2026]
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -77,6 +77,8 @@ ai_assist:
 **প্রাথমিক স্তরে জেনারেটিভ এআই-সহায়িত লেখন।** [[genai-writing-program-primary-l2-motivation-engagement|Lu et al. (2026)]] পূর্ব চীনে 5 ও 6 শ্রেণির 301জন শিক্ষার্থীর সাথে নয় সপ্তাহের মতামত-লেখন কর্মসূচি পরিচালনা করেছেন, যার আটটি অক্ষত শ্রেণি কর্মসূচি বা প্রচলিত শিক্ষাদানে এলোমেলোভাবে বণ্টন করা হয়েছে। কর্মসূচি শিক্ষার্থীদের আদর্শ L2 লেখক-স্ব (সমন্বিত গড় পার্থক্য 0.20) ও শিক্ষাগত স্থিতিস্থাপকতা (0.17) বৃদ্ধি করেছে এবং আচরণগত ও আবেগগত সম্পৃক্ততা বাড়িয়েছে, কিন্তু বৃদ্ধি-মানসিকতা, জ্ঞানগত বা অধিজ্ঞানগত সম্পৃক্ততা, অথবা [[rubrics|রুব্রিক]]-স্কোরকৃত সংগঠন পরিবর্তন করেনি — লেখনের মাত্রাগুলোর মধ্যে শুধু ভাষা ব্যবহার উন্নত হয়েছে। দুটি নকশা বৈশিষ্ট্য ভাষা শিক্ষকদের জন্য গুরুত্বপূর্ণ: প্রম্পটিং নির্দিষ্ট লেখন লক্ষ্যের সাথে যুক্ত একটি শ্রেণীবদ্ধ প্রম্পট ভাণ্ডারের মাধ্যমে স্পষ্টভাবে শেখানো হয়েছে, এবং জেনারেটিভ এআই প্রতিক্রিয়া শিক্ষকের প্রতিক্রিয়ার সাথে তুলনা ও পুনরাবৃত্ত সংশোধনের পাশাপাশি ব্যবহার করা হয়েছে। শিক্ষার্থীরা যে লেখকত্বের লাভের কথা বলেছেন তা টুলের উপর নির্ভর না করে ওই শিক্ষামূলক কাঠামোর ওপর নির্ভর করেছে, এবং লেখকরা স্থায়ী ঝুঁকি হিসেবে [[metacognition|স্ব-পর্যবেক্ষণ]] হ্রাস ও শর্টকাট-মুখী কৌশলের কথা উল্লেখ করেছেন।
 
 **জেনারেটিভ এআই ব্যাকরণ শিক্ষাদান সংশোধনের মাধ্যমে কাজ করে, মন্তব্যের মাধ্যমে নয়।** 88জন ইথিওপিয়ান EFL শিক্ষার্থীর সাথে দশ সপ্তাহের একটি আধা-পরীক্ষায় খসড়া–প্রম্পট–প্রতিফলন–সংশোধন চক্র ব্যাকরণ (η² = 0.499) ও সামগ্রিক লেখন উন্নত করেছে, এবং প্রম্পটে বিষয়বস্তু প্রতিক্রিয়া নিষিদ্ধ থাকা সত্ত্বেও বিষয়বস্তু স্কোর বেড়েছে ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]])।
+
+ভাষা শিখনের জন্য এআই এজেন্ট নিয়ে SSCI-সূচিকৃত 263টি গবেষণার একটি স্কোপিং পর্যালোচনা দেখে 2023-এর পরে আউটপুট তীব্রভাবে বেড়েছে এবং সংলাপ-ব্যবস্থা ও বুদ্ধিমান টিউটর থেকে জেনারেটিভ, প্রতিক্রিয়া-মুখী এজেন্টের দিকে সরে গেছে [[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra ও Jaliliy]]। নকশা ও উন্নয়ন গবেষণা পরীক্ষামূলক গবেষণার চেয়ে সংখ্যায় বেশি, 172 বনাম 99, আর অধ্যয়িত ভাষাগুলোর মধ্যে ইংরেজি 219 রেকর্ড নিয়ে প্রাধান্য পেয়েছে। ক্ষেত্রটি তার শিখনের চেয়ে তার সরঞ্জামগুলো বেশি নথিভুক্ত করে।
 
 ## ভাষা-প্রশিক্ষকদের জন্য তাৎপর্য
 

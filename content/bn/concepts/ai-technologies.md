@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষায় এআই-এর কারিগরি ভিত্তি"
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-12T20:53:01-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -41,9 +41,10 @@ ai_assist:
 - **বড় ভাষা মডেল (LLM)।** অধিকাংশ আধুনিক [[ai-education|এআইএডি]]-এর গাণিতিক মেরুদণ্ড — [[llm|LLM]]-গুলি শিক্ষক সহায়তা, মূল্যায়ন ও বিষয়বস্তু উৎপাদনের জন্য মানুষের মতো পাঠ্য তৈরি করে, এবং এই ক্ষেত্রে সবচেয়ে বেশি উল্লিখিত প্রযুক্তি। [[llm-training-and-fine-tuning|প্রশিক্ষণ ও ফাইন-টিউনিং]] সাধারণ LLM-গুলিকে শিক্ষামূলক ব্যবহারের জন্য খাপ খাইয়ে নেয়।
 - **উৎপাদক এআই।** পাঠ্য, কোড, ছবি ও অন্যান্য বিষয়বস্তু উৎপাদনকারী ব্যবস্থার বিস্তৃত বিভাগ — [[generative-ai|উৎপাদক এআই]] (প্রধানত LLM দ্বারা চালিত) বর্তমান [[ai-education|এআইএডি]] গবেষণার ঢেউয়ের পেছনের প্রযুক্তি। আরও দেখুন [[multimodal|বহুমোডাল মডেল]] (পাঠ্য, ছবি, শব্দ) এবং [[simulation|সিমুলেশন]]।
 - **রোবট ও [[embodied-learning|দেহী]] ব্যবস্থা।** [[educational-robotics|শিক্ষায় রোবট]] দেহী উপস্থিতি এবং প্রায়শই [[community-of-inquiry|সামাজিক উপস্থিতি]] যোগ করে — [[computational-thinking|কম্পিউটেশনাল চিন্তাভাবনা]]-র জন্য প্রোগ্রামেবল কিট এবং শিক্ষক সহায়তা, [[storytelling-in-education|গল্পকথন]] ও ভূমিকা-অভিনয়ের জন্য মানবাকৃতি/সামাজিক রোবট। রোবোটিক্স একটি পৃথক কারিগরি ধারা যা [[agentic-ai|এজেন্টিক এআই]] ও [[human-in-the-loop-ai|মানব-ইন-দ্য-লুপ]] নকশার সঙ্গে ওভারল্যাপ করে।
+- **সিমুলেটেড পরিবেশ ও দূরবর্তী ল্যাব।** [[simulation|সিমুলেশন]] ও [[virtual-and-augmented-reality|নিমজ্জনমূলক পরিবেশ]] এমন অনুশীলন দেয় যা অন্যথায় ব্যয়বহুল, অনিরাপদ বা অনুপলব্ধ; [[virtual-labs|ভার্চুয়াল ও দূরবর্তী ল্যাব]] হলো ল্যাবরেটরি-ক্ষেত্র, যেখানে সফটওয়্যারকে যন্ত্রপাতি এবং যন্ত্রপাতি যে যুক্তি শেখানোর কথা তা — দুটোই পুনরুৎপাদন করতে হয়।
 - **জ্ঞান-ভিত্তিক ব্যবস্থা।** [[knowledge-graph|জ্ঞান গ্রাফ]] ও [[educational-nlp|শিক্ষামূলক এনএলপি]] ডোমেইন জ্ঞানকে উপস্থাপন ও প্রক্রিয়া করে, এবং ভিত্তিপ্রাপ্ত, ব্যাখ্যাযোগ্য শিক্ষক সহায়তার জন্য ক্রমবর্ধমানভাবে LLM-এর সঙ্গে মিলিত হয়।
 
-একটি কার্ম-ভিত্তিক শ্রেণীবিন্যাস শিক্ষক পেশাগত উন্নতির ক্ষেত্রে মডেল আর্কিটেকচারের তালিকার চেয়ে আরও এগিয়ে যায়। [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf and Massey (2025)]] নয়জন উচ্চবিদ্যালয় শিক্ষকের জন্য এআই প্রয়োগের ছয়টি পরিবার — শ্রেণীবিভাগ, স্বীকৃতি, স্মৃতি, সিদ্ধান্ত-গ্রহণ, অনুকূলকরণ ও ভবিষ্যদ্বাণী — কেন্দ্র করে একদিনের কর্মশালা আয়োজন করেছিলেন, যার প্রতিটি শিক্ষকদের ইতিমধ্যে ব্যবহৃত কোনো প্রয়োগের সঙ্গে যুক্ত ছিল, স্প্যাম ফিল্টারিং থেকে ক্রেডিট স্কোরিং পর্যন্ত। শিক্ষকরা এআই হুমকি কি না তা নিয়ে বিভক্ত হয়ে এসেছিলেন, 40% তা বলেছিলেন এবং 40% অনিশ্চিত ছিলেন, এবং প্রত্যেক অংশগ্রহণকারী নতুন কিছু শিখেছেন বলে জানিয়েছেন। সংগঠক একক হলো ব্যবস্থা কী করে — যা শিক্ষক কোনো শ্রেণিকক্ষের টুলে চিনতে পারেন, সেটি কীভাবে প্রশিক্ষিত হয়েছে তা না জেনেও।
+একটি কার্ম-ভিত্তিক শ্রেণীবিন্যাস শিক্ষক [[educational-development|পেশাগত উন্নয়ন]]-এর ক্ষেত্রে মডেল আর্কিটেকচারের তালিকার চেয়ে আরও এগিয়ে যায়। [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf and Massey (2025)]] নয়জন উচ্চবিদ্যালয় শিক্ষকের জন্য এআই প্রয়োগের ছয়টি পরিবার — শ্রেণীবিভাগ, স্বীকৃতি, স্মৃতি, সিদ্ধান্ত-গ্রহণ, অনুকূলকরণ ও ভবিষ্যদ্বাণী — কেন্দ্র করে একদিনের কর্মশালা আয়োজন করেছিলেন, যার প্রতিটি শিক্ষকদের ইতিমধ্যে ব্যবহৃত কোনো প্রয়োগের সঙ্গে যুক্ত ছিল, স্প্যাম ফিল্টারিং থেকে ক্রেডিট স্কোরিং পর্যন্ত। শিক্ষকরা এআই হুমকি কি না তা নিয়ে বিভক্ত হয়ে এসেছিলেন, 40% তা বলেছিলেন এবং 40% অনিশ্চিত ছিলেন, এবং প্রত্যেক অংশগ্রহণকারী নতুন কিছু শিখেছেন বলে জানিয়েছেন। সংগঠক একক হলো ব্যবস্থা কী করে — যা শিক্ষক কোনো শ্রেণিকক্ষের টুলে চিনতে পারেন, সেটি কীভাবে প্রশিক্ষিত হয়েছে তা না জেনেও।
 
 ## কৌশল ও পদ্ধতি
 

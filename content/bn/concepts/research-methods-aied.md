@@ -1,7 +1,7 @@
 ---
 title: "এআইইডি-তে গবেষণা-পদ্ধতি"
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-10T19:57:08-05:00"
+updated: "2026-12-12T20:54:25-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -14,7 +14,7 @@ methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 connected_concepts: [longitudinal-research, interpreting-and-applying-aied-research, ai-ed-evaluation, rct, benchmark, meta-analysis-systematic-review, ai-assisted-educational-research, educational-measurement, assessment-validity, simulation, ai-education, higher-ed, limitations-in-aied-research, learning-gains, theory-development-aied, qualitative-research, quantitative-research, mixed-methods-research, design-based-research, usability-research, self-report-measures, learning-sciences]
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -135,7 +135,7 @@ DBR [[rct|পরীক্ষা]]-র কারণগত নিয়ন্ত�
 ডেলফি পদ্ধতি হলো এমন একটি প্রশ্নে **বিশেষজ্ঞ ঐকমত্য** প্রতিষ্ঠার একটি কাঠামোগত কৌশল যার উত্তর এখনো অভিজ্ঞতামূলকভাবে জানা যায়নি — সবচেয়ে বেশি ব্যবহৃত হয় এমন কাঠামো, দক্ষতা-তালিকা ও সংজ্ঞা তৈরিতে যার উপর অনুশীলনকারী ও গবেষকরা একমত হতে পারেন। একটি ডেলফি গবেষণায় বিশেষজ্ঞদের একটি প্যানেল পরপর প্রশ্নাবলীর রাউন্ডে সাড়া দেয়; প্রতিটি রাউন্ডের পর গোষ্ঠীর সাড়ার একটি বেনামী সারাংশ ফিডব্যাক দেওয়া হয়, এবং বিশেষজ্ঞরা তাদের উত্তর সংশোধন করেন যতক্ষণ না গোষ্ঠী ঐকমত্যে পৌঁছায় (সাধারণত একটি পূর্ব-নির্ধারিত থ্রেশহোল্ড দ্বারা সংজ্ঞায়িত, যেমন, 75%)। এটি একক জরিপ বা ভোটের পরিবর্তে পুনরাবৃত্তিমূলক, বেনামী পরামর্শের মাধ্যমে ধারণাগত বৈধতা ও পেশাদার ঐকমত্য গড়ে তোলার একটি উপায়।
 
 - **শক্তি:** বৈচিত্র্যময় বিশেষজ্ঞ-প্যানেল থেকে ঐকমত্য তৈরি করে সামনা-সামনি গোষ্ঠী-চাপ ছাড়াই (বেনামিতা আধিপত্য-প্রভাব কমায়); যেখানে কোনো বৈধ পরিমাপ নেই সেখানে ধারণা, দক্ষতা ও কাঠামো সংজ্ঞায়নে উপযোগী; পুনরাবৃত্তিমূলক রাউন্ড বিশেষজ্ঞদের পরিমার্জন ও একত্রিত হতে দেয়; যেখানে পূর্ণ পরীক্ষা বা বড় নমুনা অব্যবহারিক সেখানে সম্ভাব্য।
-- **সীমাবদ্ধতা:** ঐকমত্য বিশেষজ্ঞ-বিচার প্রতিফলিত করে, অভিজ্ঞতামূলক প্রমাণ নয় — এটি ঐকমত্য প্রতিষ্ঠা করে, প্রভাব নয়; ফলাফল প্যানেলের [[writing-education|গঠন]] ও (বিষয়ভিত্তিক) ঐকমত্য-থ্রেশহোল্ডের উপর নির্ভর করে; একাধিক রাউন্ডে ধীর হতে পারে; একক প্যানেলের বিচার সাধারণীকরণযোগ্য নাও হতে পারে।
+- **সীমাবদ্ধতা:** ঐকমত্য বিশেষজ্ঞ-বিচার প্রতিফলিত করে, অভিজ্ঞতামূলক প্রমাণ নয় — এটি ঐকমত্য প্রতিষ্ঠা করে, প্রভাব নয়; ফলাফল প্যানেলের গঠন ও (বিষয়ভিত্তিক) ঐকমত্য-থ্রেশহোল্ডের উপর নির্ভর করে; একাধিক রাউন্ডে ধীর হতে পারে; একক প্যানেলের বিচার সাধারণীকরণযোগ্য নাও হতে পারে।
 - **আদর্শ উদাহরণ:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL কাঠামো গবেষণা]] (তিন রাউন্ড, 17 জন বিশেষজ্ঞ, এআই-সাক্ষরতা দক্ষতা-স্তর পরিমার্জন), [[hcap-human-centric-ai-pedagogy-framework-2026|HCAP কাঠামো গবেষণা]] (তিন রাউন্ড, 30 জন শিক্ষক, 25টি এআই-শিক্ষক দক্ষতা সংজ্ঞায়ন), [[ai-literacy-heptagon-2026|এআই সাক্ষরতা হেপ্টাগন]] (যা বিশেষজ্ঞ-মতামত/ঐকমত্যের পাশাপাশি PRISMA-নির্দেশিত পর্যালোচনা ব্যবহার করেছে), এবং।
 
 ডেলফি প্রায়শই অন্যান্য পদ্ধতির সাথে মিলিত হয় — উদাহরণস্বরূপ, বিশেষজ্ঞ ঐকমত্য ব্যবহার করে একটি কাঠামো বৈধ করা যায় (SAIL ও HCAP-এর মতো), যা পরে নকশা-ভিত্তিক গবেষণা বা জরিপ-গবেষণার মাধ্যমে পরীক্ষা বা বাস্তবায়ন করা হয়। এটি গুণগত ও বিশেষজ্ঞ-বিচার-ভিত্তিক পদ্ধতির পাশে অবস্থান করে এবং কাঠামো-ভিত্তিক যন্ত্রের [[educational-measurement|বৈধতা]]তে অবদান রাখে।
