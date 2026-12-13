@@ -1,7 +1,7 @@
 ---
 title: Productive Failure
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-11-30T08:26:04-05:00"
+updated: "2026-12-13T08:06:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -10,7 +10,12 @@ assessment: [feedback, learning-gains]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-13"
+    agent: hermes-agent
 ---
 
 > **Productive Failure (PF)** — an instructional approach, grounded in [[constructivist|constructivist theory]] and developed by Manu Kapur, that engages learners with problems targeting concepts they have **not yet learned**, having them struggle to generate solutions *before* receiving direct instruction (Kapur, 2008; Kapur & Bielaczyc, 2012). Rather than treating failure as something to avoid, PF treats initial struggle and error as a powerful catalyst: learners activate and differentiate [[prior-knowledge|prior knowledge]], surface [[misconceptions|misconceptions]], and prepare to learn better from subsequent instruction — leading to deeper understanding, better retention, and enhanced [[transfer-of-learning|knowledge transfer]].
@@ -52,6 +57,8 @@ A useful distinction: **mistakes** are typically slips or lapses (often from car
 
 ### The role of corrective feedback
 Learning from errors depends on feedback that helps learners see what was wrong and why. Clue-based and elaborative feedback (guiding learners to the correction) is more effective than simply supplying the right answer — an insight that links [[feedback|feedback]] theory directly to productive-failure design, and to how [[intelligent-tutoring|AI tutors]] should respond to student mistakes.
+
+**The clue-first advantage has a boundary where the hints replace elaboration.** In a randomized comparison of 302 US college students learning the Multimedia Principle, a hint-first design withheld the answer until a later failed attempt. It lost to feedback that gave the answer, an explanation and self-regulation suggestions at the first attempt, by .85 points on a 20-point test (SE = .35, p = .044), while both AI arms matched educator-authored fixed feedback ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). The losing arm withheld the explanation the learner needed, whereas the clue-before-correction studies compare hints with a bare answer. The gain belongs to elaboration rather than to withholding.
 
 ## Productive failure and AI in education
 
