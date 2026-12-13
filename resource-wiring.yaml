@@ -441,3 +441,27 @@
   hosts:
   - generative-ai
   reason: The generative-UI thread on that page cites the research; this is the working implementation of model-generated learning interfaces.
+
+- resource: experience-ai
+  reviewed: '2026-12-13'
+  hosts:
+  - ai-literacy
+  reason: 'The ai-literacy page sets out what the construct covers and how it is taught; Experience AI is the largest openly reachable school curriculum built to that end, so a reader of that page should meet it. Not listed on k-12, curriculum-design or cs-education: those pages would gain a product mention, not a changed claim about a level, a design process or a discipline.'
+
+- resource: embed-my-lesson
+  reviewed: '2026-12-13'
+  hosts:
+  - formative-assessment
+  reason: 'The formative-assessment page argues that a check is worth running when it produces evidence a teacher or learner can act on; EmbedMy Lesson is a way to produce such checks (quizzes, interactive video with questions placed in the clip, branching scenarios) without an H5P server, so a reader of that page has a concrete route from the argument to an artifact. Not listed on learning-design: that page would gain one more authoring tool among a dozen, and the claim it would illustrate — packaging an activity for an LMS — is already made by lesson-md and idstack.'
+
+- resource: learncard
+  reviewed: '2026-12-13'
+  hosts:
+  - learner-identity
+  reason: 'The learner-identity page argues that a learner should control the record of what they know, and that institutional systems usually hold it instead; LearnCard is a working implementation of the opposite arrangement — a DID-held wallet, issuer-signed credentials and consent-based sharing — so the page has an instance rather than an aspiration. Not listed on open-source or edtech-platform: those two pages would gain one more repository and one more platform, and neither makes a claim this resource changes.'
+
+- resource: meet2learn
+  reviewed: '2026-12-13'
+  hosts:
+  - interpreting-and-applying-aied-research
+  reason: 'That page is about judging a claim before acting on it, and its closing section already points readers at places to check evidence; Meet2Learn is a large summary corpus whose gaps (no clickable source, abstract-only papers, older studies) make it a useful exercise in exactly that check, and the page is where a reader learns to ask for the DOI. Not listed on ai-literacy or critical-ai-literacy: those pages are about what a learner should know, and this is a resource for reading research rather than a claim about the construct.'
