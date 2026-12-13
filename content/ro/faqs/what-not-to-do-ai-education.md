@@ -1,7 +1,7 @@
 ---
 title: "Ce ar trebui să evite educatorii în folosirea IA?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-12-12T19:14:16-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -11,7 +11,7 @@ technology: [generative-ai, learning-analytics, affective-computing]
 assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_of: faqs/what-not-to-do-ai-education
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
@@ -24,31 +24,31 @@ ai_assist:
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-Cea mai mare parte a îndrumărilor despre IA în educație spune ce să încerci. Această pagină adună practicile despre care dovezile spun că trebuie oprite, ordonate după rolul care ar trebui să le oprească. Convingerile false sunt tratate în altă parte: [[addressing-common-misconceptions-ai-education|FAQ-ul despre concepții greșite]] se ocupă de ele, iar pagina-concept [[misconceptions|concepții greșite despre IA]] explică de ce persistă. Ce nu poate spune încă cercetarea aparține temei [[limitations-in-aied-research|limitele cercetării în AIEd]]. Urmează aici pasul de după convingere, adică ce fac oamenii, cât îi costă și ce să facă în schimb.
+Cea mai mare parte a îndrumărilor despre IA în educație spune ce să încerci. Această pagină adună practicile despre care dovezile spun că trebuie oprite, ordonate după rolul care ar trebui să le oprească. Convingerile false sunt tratate în altă parte: [[addressing-common-misconceptions-ai-education|FAQ-ul despre concepții greșite]] se ocupă de ele, iar pagina-concept [[misconceptions|concepții greșite despre IA]] explică de ce persistă. Ce nu poate spune încă cercetarea aparține temei [[limitations-in-aied-research|limitele cercetării în AIEd]]. Urmează ce fac oamenii de fapt, cât îi costă și ce să facă în schimb.
 
 Trei eșecuri se repetă în toate rolurile.
 
-1. **Substituirea.** Un instrument face gândirea pe care ar fi trebuit să o facă învățăcelul, iar rezultatul este notat ca și cum învățăcelul l-ar fi făcut. Eseul care se predă este o urmă a ce poate modelul, nu a ce poate studentul.
-2. **Dovada nemeritată.** Un semnal ieftin de colectat, cum ar fi încrederea, fluența, implicarea sau o rată de finalizare, este tratat ca dovadă a ceva ce nu poate arăta. Un tablou de bord poate raporta patruzeci de minute într-o sesiune de tutorat; nu poate raporta dacă cineva a învățat formula ecuației de gradul doi.
-3. **Structura lăsată pe seama îndemnului.** Unui avertisment, unei fraze de politică sau unei sesiuni de formare i se cere să facă treaba pe care trebuie să o facă designul interfeței, designul evaluării sau guvernanța. Programa spune să folosești IA responsabil, iar tutorul tot predă răspunsul gata făcut la primul prompt.
+1. **Instrumentul face gândirea.** Un învățăcel ar trebui să rezolve ceva, iar instrumentul face acea parte în locul lui, dar rezultatul este notat ca al învățăcelului. Eseul care se predă arată ce poate modelul, nu ce poate studentul.
+2. **Un număr care nu arată învățare.** Ceva ușor de numărat, cum ar fi încrederea, fluența, implicarea sau o rată de finalizare, este tratat ca dovadă că s-a produs învățare. Un tablou de bord poate arăta patruzeci de minute într-o sesiune de tutorat. Nu poate arăta dacă cineva a învățat formula ecuației de gradul doi.
+3. **O regulă acolo unde aranjamentul ar trebui să facă treaba.** Unui avertisment, unei fraze din programă sau unei sesiuni de formare i se cere o treabă pe care doar sarcina, software-ul sau politica o pot face. Programa spune să folosești IA responsabil, tema poate fi totuși terminată de un chatbot într-un minut, iar tutorul tot predă răspunsul gata făcut la primul prompt. A le spune oamenilor să se comporte altfel nu schimbă ce le permit sarcina sau instrumentul.
 
 ## Pe scurt
 
-**1.** Nu acorda niciodată notă, nu cita și nu promova un rezultat ca dovadă a capacității care l-a produs.
+**1.** Nu acorda niciodată notă, nu cita și nu promova ceva produs de instrument ca și cum studentul l-ar fi produs.
 
-**2.** Colectează măsura neasistată alături de cea asistată, de fiecare dată.
+**2.** Măsoară ce pot face studenții fără instrument, alături de ce pot face cu el.
 
 **3.** Tratează fluența, încrederea și implicarea ca trăsături ale folosirii, nu ca învățare.
 
-**4.** Pune protecția în fluxul de lucru, nu într-un avertisment.
+**4.** Pune protecția în sarcină sau în software, nu într-un avertisment.
 
-**5.** Presupune că orice dată pe care instrumentul o poate vedea va fi păstrată, combinată și compromisă.
+**5.** Presupune că orice vede instrumentul va fi stocat, combinat cu alte date și, în cele din urmă, scurs.
 
 **6.** Dacă afirmația vine cu o demonstrație, dar fără o comparație, este marketing.
 
 ## Pentru instructori
 
-**Nu certifica rezultatul ca capacitate.** O lucrare lustruită este dovada unei lucrări lustruite. Dacă un student predă o recenzie de literatură ale cărei surse nu le poți verifica față de nimic din ce a predat cursul, iar evaluarea nu poate distinge ce poate acel student neasistat, evaluarea a încetat să mai măsoare lucrul pe care îl afirmă credențialul ([[assessment-validity]], [[authentic-assessment]]). Remediul este reproiectarea sarcinii; un cod de onoare mai strict nu o va face.
+**Nu trata o lucrare lustruită drept dovadă de învățare.** O lucrare lustruită este dovada unei lucrări lustruite. Dacă un student predă o recenzie de literatură ale cărei surse nu le poți verifica față de nimic din ce a predat cursul, iar evaluarea nu poate distinge ce poate acel student neasistat, evaluarea a încetat să mai măsoare lucrul pe care îl afirmă credențialul ([[assessment-validity|validitatea evaluării]], [[authentic-assessment|evaluare autentică]]). Remediul este reproiectarea sarcinii; un cod de onoare mai strict nu o va face.
 
 **Nu folosi scorul unui detector ca dovadă a unei abateri.** Într-un studiu controlat pe 642 de rezumate publicate, detectoarele au semnalat 38–80% din editarea ușoară cu IA conformă cu ghidurile și 9–15% din scrierea umană nemodificată, în timp ce au prins mai puțin de 4% din rescrierile trecute printr-un serviciu de humanizare ([[karr-ai-detection-humanization-2026|Karr et al., 2026]]). Un benchmark independent a constatat că niciunul dintre cele 14 instrumente comerciale nu a atins 80% acuratețe, iar parafrazarea simplă înjumătățește și acest rezultat ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann et al., 2026]]). La rate de bază realiste, fals pozitivele le depășesc pe cele adevărate pozitive ([[should-we-use-ai-detectors|ar trebui să folosim detectoare de IA?]]). Un detector poate începe o conversație; nu o poate încheia.
 
@@ -56,7 +56,7 @@ Trei eșecuri se repetă în toate rolurile.
 
 **Nu trata implicarea ca învățare.** Timpul pe sarcină, satisfacția, volumul căutărilor de ajutor și activitatea în chat sunt toate ușor de instrumentat și toate compatibile cu zero învățare. Într-un experiment 3 × 2 cu 186 de participanți care judecau cazuri civile pe o platformă sprijinită de un model lingvistic mare, o barieră de protecție a redus trecerea la o poziție IA incorectă de la 42–60.5% la 5.7–8.2%, dar nu a produs niciun efect de învățare măsurabil în cadrul sesiunii (β = 0.03, p = 0.18; [[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]). Comportamentul s-a schimbat; măsura învățării nu ([[student-engagement]]).
 
-**Nu te baza pe un avertisment acolo unde interfața ar putea constrânge.** Un tutor care poate produce răspunsul gata făcut îl va produce sub presiunea termenului, orice ar spune programa. Bariera care funcționează este construită în interacțiune ([[reducing-ai-misuse|reducerea utilizării greșite a IA]], [[pedagogical-safety]]). Reținerea răspunsului final pentru primele două încercări este o decizie de design; rugămintea ca studenții să nu îl ceară este o cerere.
+**Nu te baza pe un avertisment când software-ul ar putea să îl oprească.** Un tutor care poate produce răspunsul gata făcut îl va produce sub presiunea termenului, orice ar spune programa. Bariera care funcționează este construită în interacțiune ([[reducing-ai-misuse|reducerea utilizării greșite a IA]], [[pedagogical-safety|siguranță pedagogică]]). Reținerea răspunsului final pentru primele două încercări este o decizie de design; rugămintea ca studenții să nu îl ceară este o cerere.
 
 **Nu lipi munca studenților, IEP-uri, dosare disciplinare sau ciorne identificabile într-un instrument de consum.** Minimizarea datelor este o decizie de design pe care o iei în numele studentului, indiferent dacă te-ai gândit la ea ([[privacy]]). Contul gratuit de chatbot care răspunde la o întrebare despre planul de comportament al unui elev este și o copie a acelui plan pe serverul altcuiva.
 
@@ -110,7 +110,7 @@ Trei eșecuri se repetă în toate rolurile.
 
 **Nu ascunde transferul de control.** Un student care nu poate spune când un tutor generează și când regăsește, sau când un om este în buclă, nu poate să își calibreze încrederea în el. [[automation-bias|Părtinirea automatizării]] operează cel mai curat când sistemul are dreptate și omul a încetat să mai verifice ([[trust-calibration]]). Spune în interfață când o persoană va citi lucrarea.
 
-**Nu proiecta pentru benchmark și apoi pretinde că vorbești despre sala de clasă.** Performanța pe benchmark este o proprietate a benchmarkului. Raportează condițiile de folosire pe care le-ai testat, populația și sarcinile; altfel numărul va fi citit ca o promisiune despre un alt cadru ([[limitations-in-aied-research|limitările cercetării aIEd]]).
+**Nu proiecta pentru benchmark și apoi pretinde că vorbești despre sala de clasă.** Performanța pe benchmark este o proprietate a benchmarkului. Raportează condițiile de folosire pe care le-ai testat, populația și sarcinile; altfel numărul va fi citit ca o promisiune despre un alt cadru ([[limitations-in-aied-research|limitările cercetării în AIEd]]).
 
 **Nu face din instrument singura cale spre ajutor.** Dacă accesul unui student la [[feedback|feedback]] depinde de disponibilitatea, cota sau licența unui model, întrebarea despre echitate a fost deja decisă de achiziție ([[equity-in-ai-education]]).
 
@@ -130,7 +130,7 @@ Trei eșecuri se repetă în toate rolurile.
 
 **Nu lăsa autodeclararea să susțină afirmația causală.** Încrederea, învățarea percepută și satisfacția sunt rezultate, dar nu sunt rezultatele pe care majoritatea studiilor spun că le măsoară. Literatura despre [[empathy|empatie]] este cazul cel mai clar: un domeniu care intenționează să predea empatia măsoară în principal confort, iar o recenzie a 17 studii a găsit câștiguri de încredere mult mai frecvente decât dovezi despre empatia însăși ([[ismail-affective-domain-ai-healthcare-review-2026|Ismail and Zafira, 2026]]; [[self-report-measures]]).
 
-**Nu cita un efect fără designul lui.** Într-o recenzie critică a 80 de studii HCI despre [[critical-thinking|gândirea critică]] cu IA, 42 (52%) nu au avut grup de control ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Un efect de titlu de la 30 de studenți dintr-un curs, într-un singur loc, este forma comună a unei afirmații fragile ([[limitations-in-aied-research|limitările cercetării aIEd]]).
+**Nu cita un efect fără designul lui.** Într-o recenzie critică a 80 de studii HCI despre [[critical-thinking|gândirea critică]] cu IA, 42 (52%) nu au avut grup de control ([[critical-review-critical-thinking-hci-research-ai-2026|Inie, 2026]]). Un efect de titlu de la 30 de studenți dintr-un curs, într-un singur loc, este forma comună a unei afirmații fragile ([[limitations-in-aied-research|limitările cercetării în AIEd]]).
 
 **Nu raporta heterogenitatea fără model.** Aceleași date dau I² = 82.98% sub un model cu efecte fixe și I² = 15.75% sub un model cu efecte aleatoare ([[ai-supported-instruction-stem-meta-analysis-2026|Doğan, 2026]]). Un I² citat fără modelul lui este neinterpretabil ([[meta-analysis-systematic-review]]).
 
@@ -142,7 +142,7 @@ Trei eșecuri se repetă în toate rolurile.
 
 ## De ce se țin acestea împreună
 
-Fiecare punct de mai sus ridică un proxy la rang de verdict. Eseul reprezintă scriitorul, scorul reprezintă abaterea, zâmbetul reprezintă empatia, iar demonstrația reprezintă învățarea. Corecția este mereu aceeași: numește constructul, găsește o măsură care ar putea ieși invers și colecteaz-o alături de cea convenabilă.
+Fiecare punct de mai sus confundă un substitut cu lucrul real. Eseul ține locul scriitorului, scorul detectorului locul abaterii, zâmbetul locul empatiei, iar demonstrația locul învățării. Corecția este aceeași de fiecare dată: spune ce vrei să afli de fapt, găsește o măsură care ar putea ieși invers și colecteaz-o alături de cea ușoară.
 
 Niciuna dintre aceste precauții nu înseamnă că instrumentul este mereu greșit. Un detector poate fi un motiv să vorbești cu un student. Un chatbot poate fi o repetiție utilă. Un tablou de bord poate fi un imbold să pui o întrebare. Răul este în substituire.
 
@@ -157,8 +157,8 @@ Niciuna dintre aceste precauții nu înseamnă că instrumentul este mereu greș
 ## Încotro mai departe
 
 - [[addressing-common-misconceptions-ai-education|Cum putem aborda concepțiile greșite frecvente despre IA în educație?]]: convingerile din spatele acestor practici și cum să le corectezi fără condescendență.
-- [[limitations-in-aied-research|Limitările cercetării aIEd]]: ce nu poate încă susține baza de dovezi.
-- [[reducing-ai-misuse|Reducerea utilizării greșite a IA]]: pârghiile structurale împotriva utilizării greșite și de ce bat îndemnul.
-- [[pedagogical-safety]]: ce poate face un tutor unui învățăcel trecând toate verificările de conținut.
+- [[limitations-in-aied-research|Limitările cercetării în AIEd]]: ce nu poate încă susține baza de dovezi.
+- [[reducing-ai-misuse|Reducerea utilizării greșite a IA]]: schimbările aduse sarcinii și software-ului care previn utilizarea greșită și de ce funcționează mai bine decât memento-urile.
+- [[pedagogical-safety|Siguranță pedagogică]]: ce poate face un tutor unui învățăcel trecând toate verificările de conținut.
 - [[should-we-use-ai-detectors|Ar trebui să folosim detectoare de IA?]]: dovezile despre detectoare, în întregime.
 - [[checking-whether-educational-ai-works|Cum știm că o IA educațională funcționează corect, nu doar că obține scoruri bune?]]: cum să evaluezi o afirmație înainte de a o adopta.
