@@ -259,6 +259,14 @@ python3 tooling/scripts/generate-llms-files.py
 # in-process. /usr/bin/python3 has both. See AGENTS.md.
 PATH="$HOME/.local/bin:/usr/bin:$PATH" /usr/bin/python3 tooling/build-epub.py
 
+# Check a built edition's links. Two defects only show up in the book, because
+# the site resolves them: a site link whose target is a chapter here (the reader
+# is sent to the website for a nearby page), and a relative or fragment link that
+# resolves to nothing (a root-relative /aied/resources/x has no epub target; a
+# site-slugger fragment like #für-studierende does not match pandoc's id).
+python3 tooling/scripts/check-edition-links.py .artifacts/offline/en/aied.epub
+python3 tooling/scripts/check-edition-links.py --pdf .artifacts/offline/en/aied.pdf
+
 # Deploy (GitHub Actions deploys dist/ on push). Push only with explicit approval; CI
 # rebuilds the whole site on every push.
 git push
