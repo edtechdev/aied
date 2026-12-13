@@ -9,7 +9,6 @@ foundations: [learning-design]
 audience: [instructors, curriculum designers]
 level: [k 12, higher ed]
 confidence: medium
-connected_resources: [edrys-lite, liascript]
 translation_of: concepts/virtual-labs
 source_updated: "2026-12-08T18:32:58-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"

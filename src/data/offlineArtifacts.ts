@@ -8,471 +8,471 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
   "en": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.epub",
-      "bytes": 3605329
+      "bytes": 3610358
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pdf",
-      "bytes": 9633667
+      "bytes": 9649112
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.txt",
-      "bytes": 1901208
+      "bytes": 1972974
     },
     "llmsConcepts1": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts-1.txt",
-      "bytes": 1752508
+      "bytes": 1810260
     },
     "llmsConcepts2": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts-2.txt",
-      "bytes": 1754358
+      "bytes": 1812469
     },
     "llmsConcepts3": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts-3.txt",
-      "bytes": 1763022
+      "bytes": 1802809
     },
     "llmsFaqs": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-faqs.txt",
-      "bytes": 843363
+      "bytes": 902552
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-concepts.txt",
-      "bytes": 5269413
+      "bytes": 5425071
     },
     "llmsFull": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms-full.txt",
-      "bytes": 30797048
+      "bytes": 32046541
     }
   },
   "es": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.es.epub",
-      "bytes": 3999565
+      "bytes": 4006283
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.es.pdf",
-      "bytes": 10441480
+      "bytes": 10455406
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.es.txt",
-      "bytes": 69473
+      "bytes": 71656
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.es-concepts.txt",
-      "bytes": 6285007
+      "bytes": 6465233
     }
   },
   "fr": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fr.epub",
-      "bytes": 4137395
+      "bytes": 4144866
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fr.pdf",
-      "bytes": 10742403
+      "bytes": 10756015
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.fr.txt",
-      "bytes": 62655
+      "bytes": 64113
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.fr-concepts.txt",
-      "bytes": 6620475
+      "bytes": 6786490
     }
   },
   "zh": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh.epub",
-      "bytes": 3989732
+      "bytes": 3993505
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh.pdf",
-      "bytes": 10091910
+      "bytes": 10101197
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh.txt",
-      "bytes": 178520
+      "bytes": 183898
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh-concepts.txt",
-      "bytes": 5132250
+      "bytes": 5301175
     }
   },
   "zh-hant": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh-hant.epub",
-      "bytes": 3987908
+      "bytes": 3991723
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.zh-hant.pdf",
-      "bytes": 10204661
+      "bytes": 10212569
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh-hant.txt",
-      "bytes": 176438
+      "bytes": 179749
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.zh-hant-concepts.txt",
-      "bytes": 5176189
+      "bytes": 5305006
     }
   },
   "de": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.de.epub",
-      "bytes": 4160789
+      "bytes": 4167547
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.de.pdf",
-      "bytes": 10812779
+      "bytes": 10829663
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.de.txt",
-      "bytes": 70883
+      "bytes": 72570
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.de-concepts.txt",
-      "bytes": 6214919
+      "bytes": 6341880
     }
   },
   "ja": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ja.epub",
-      "bytes": 4374642
+      "bytes": 4378953
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ja.pdf",
-      "bytes": 11669469
+      "bytes": 11677641
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ja.txt",
-      "bytes": 63718
+      "bytes": 65895
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ja-concepts.txt",
-      "bytes": 6857103
+      "bytes": 7358396
     }
   },
   "ko": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ko.epub",
-      "bytes": 4122754
+      "bytes": 4126781
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ko.pdf",
-      "bytes": 10952214
+      "bytes": 10961544
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ko.txt",
-      "bytes": 59431
+      "bytes": 61394
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ko-concepts.txt",
-      "bytes": 5829394
+      "bytes": 6285306
     }
   },
   "pt": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pt.epub",
-      "bytes": 3705863
+      "bytes": 3955423
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pt.pdf",
-      "bytes": 9605678
+      "bytes": 10294495
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.pt.txt",
-      "bytes": 65919
+      "bytes": 68098
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.pt-concepts.txt",
-      "bytes": 5767028
+      "bytes": 6214750
     }
   },
   "ar": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ar.epub",
-      "bytes": 4017119
+      "bytes": 4283921
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ar.pdf",
-      "bytes": 11474094
+      "bytes": 12266572
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ar.txt",
-      "bytes": 68809
+      "bytes": 71086
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ar-concepts.txt",
-      "bytes": 8052002
+      "bytes": 8617237
     }
   },
   "he": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.he.epub",
-      "bytes": 3729941
+      "bytes": 3978371
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.he.pdf",
-      "bytes": 9020698
+      "bytes": 9615803
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.he.txt",
-      "bytes": 68329
+      "bytes": 70533
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.he-concepts.txt",
-      "bytes": 6769154
+      "bytes": 7284019
     }
   },
   "hi": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.hi.epub",
-      "bytes": 4176117
+      "bytes": 4462148
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.hi.pdf",
-      "bytes": 10370396
+      "bytes": 11090293
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.hi.txt",
-      "bytes": 114870
+      "bytes": 118638
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.hi-concepts.txt",
-      "bytes": 11721864
+      "bytes": 12641392
     }
   },
   "ru": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ru.epub",
-      "bytes": 4500161
+      "bytes": 4800517
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ru.pdf",
-      "bytes": 10805359
+      "bytes": 11545894
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ru.txt",
-      "bytes": 86486
+      "bytes": 89337
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ru-concepts.txt",
-      "bytes": 9490510
+      "bytes": 10211695
     }
   },
   "uk": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.uk.epub",
-      "bytes": 4388878
+      "bytes": 4681472
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.uk.pdf",
-      "bytes": 10443124
+      "bytes": 11164455
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.uk.txt",
-      "bytes": 81745
+      "bytes": 84411
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.uk-concepts.txt",
-      "bytes": 8972408
+      "bytes": 9654882
     }
   },
   "it": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.it.epub",
-      "bytes": 3728400
+      "bytes": 3979064
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.it.pdf",
-      "bytes": 9686141
+      "bytes": 10377245
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.it.txt",
-      "bytes": 61161
+      "bytes": 63178
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.it-concepts.txt",
-      "bytes": 5870167
+      "bytes": 6325586
     }
   },
   "bn": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.bn.epub",
-      "bytes": 4378091
+      "bytes": 4677363
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.bn.pdf",
-      "bytes": 11025734
+      "bytes": 11755392
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.bn.txt",
-      "bytes": 218348
+      "bytes": 228650
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.bn-concepts.txt",
-      "bytes": 11850467
+      "bytes": 12759168
     }
   },
   "ur": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ur.epub",
-      "bytes": 4053383
+      "bytes": 4325846
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ur.pdf",
-      "bytes": 10816027
+      "bytes": 11571882
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ur.txt",
-      "bytes": 82548
+      "bytes": 85258
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ur-concepts.txt",
-      "bytes": 8509504
+      "bytes": 9132470
     }
   },
   "id": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.id.epub",
-      "bytes": 3521950
+      "bytes": 3756606
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.id.pdf",
-      "bytes": 9314177
+      "bytes": 9981745
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.id.txt",
-      "bytes": 59929
+      "bytes": 61906
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.id-concepts.txt",
-      "bytes": 5515387
+      "bytes": 5946252
     }
   },
   "vi": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.vi.epub",
-      "bytes": 3948499
+      "bytes": 4147589
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.vi.pdf",
-      "bytes": 9871540
+      "bytes": 10414692
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.vi.txt",
-      "bytes": 70986
+      "bytes": 73343
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.vi-concepts.txt",
-      "bytes": 7153196
+      "bytes": 7515532
     }
   },
   "ro": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ro.epub",
-      "bytes": 3896336
+      "bytes": 4042184
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ro.pdf",
-      "bytes": 10000134
+      "bytes": 10355324
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ro.txt",
-      "bytes": 62396
+      "bytes": 64247
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ro-concepts.txt",
-      "bytes": 6149943
+      "bytes": 6353059
     }
   },
   "pl": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pl.epub",
-      "bytes": 3976497
+      "bytes": 4179585
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.pl.pdf",
-      "bytes": 10174252
+      "bytes": 10676151
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.pl.txt",
-      "bytes": 71680
+      "bytes": 73875
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.pl-concepts.txt",
-      "bytes": 5868542
+      "bytes": 6158173
     }
   },
   "sw": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.sw.epub",
-      "bytes": 3520027
+      "bytes": 3754069
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.sw.pdf",
-      "bytes": 9215831
+      "bytes": 9867844
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.sw.txt",
-      "bytes": 60287
+      "bytes": 62242
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.sw-concepts.txt",
-      "bytes": 5472122
+      "bytes": 5889920
     }
   },
   "tr": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tr.epub",
-      "bytes": 3765044
+      "bytes": 4013105
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tr.pdf",
-      "bytes": 9544081
+      "bytes": 10218778
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.tr.txt",
-      "bytes": 63495
+      "bytes": 65553
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.tr-concepts.txt",
-      "bytes": 5837042
+      "bytes": 6278059
     }
   },
   "th": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.th.epub",
-      "bytes": 4574030
+      "bytes": 4796575
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.th.pdf",
-      "bytes": 12980105
+      "bytes": 13601659
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.th.txt",
-      "bytes": 136793
+      "bytes": 140795
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.th-concepts.txt",
-      "bytes": 13282358
+      "bytes": 13923184
     }
   },
   "fa": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fa.epub",
-      "bytes": 4139257
+      "bytes": 4257318
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.fa.pdf",
-      "bytes": 11108356
+      "bytes": 11466625
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.fa.txt",
-      "bytes": 93597
+      "bytes": 96364
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.fa-concepts.txt",
-      "bytes": 8749657
+      "bytes": 9033953
     }
   }
 };
