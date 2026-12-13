@@ -1,7 +1,7 @@
 ---
 title: "TeacherServer"
 created: "2026-09-20T13:49:11-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-13T14:30:00-05:00"
 type: resource
 summary: "Eine große kostenlose Bibliothek zweckgebundener Lehrgeneratoren – Unterrichtspläne, Arbeitsblätter, IEP-Ziele, Rubriken, Fallstudien, Mathematikaufgaben – für K–12-Lehrkräfte und Fakultätsmitglieder."
 url: https://teacherserver.com/
@@ -19,7 +19,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## Was man damit tun kann
 
-Für K–12: Generatoren für Unterrichtsplan, Arbeitsblatt, [[special-education|IEP-Ziel]], Mathematik-Textaufgabe, Leseaktivität, Wissenschafts-Unterrichtsplan und Wissenschafts-Experiment, ein Lese- und Phonics-Coach, ein Lexile-Score-Anpasser, ein [[automated-question-generation|Quiz-Macher für Curricula]], ein Generator historischer Perspektiven und Szenarien zur Technikethik. Für Fakultätsmitglieder: ein Textkorrektor, Paraphrasierer, Fallstudien-Generator, Forschungsideen-Generator, [[feedback|Aufgaben-Feedback]], Diskussionsaufforderungen und ein [[rubrics|Rubrik]]en-Generator. Die Website veröffentlicht außerdem Zusammenfassungen aktueller Forschung zu KI in der Bildung.
+Für K–12: Generatoren für Unterrichtsplan, Arbeitsblatt, [[special-education|IEP-Ziel]], Mathematik-Textaufgabe, Leseaktivität, Wissenschafts-Unterrichtsplan und Wissenschafts-Experiment, ein Lese- und Phonics-Coach, ein Lexile-Score-Anpasser, ein [[automated-question-generation|Quiz-Macher für Curricula]], ein Generator historischer Perspektiven und Szenarien zur Technikethik. Für Fakultätsmitglieder: ein Textkorrektor, Paraphrasierer, Fallstudien-Generator, Forschungsideen-Generator, [[feedback|Aufgaben-Feedback]], Diskussionsaufforderungen und ein [[rubrics|Rubrik]]en-Generator. Die Website veröffentlicht außerdem Zusammenfassungen aktueller Forschung zu KI in der Bildung, gesammelt bei [[meet2learn|Meet2Learn]].
 
 ## Anmerkungen
 

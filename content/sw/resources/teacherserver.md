@@ -18,7 +18,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## Unachoweza kufanya nayo
 
-Kwa K-12: vizalishaji vya mpango wa somo, karatasi ya kazi, lengo la [[special-education|IEP]], swali la hesabu la maneno, shughuli ya kusoma, mpango wa somo la sayansi na majaribio ya sayansi, kocha wa foniki na kusoma, kirekebishaji cha alama ya Lexile, kizalishaji cha [[automated-question-generation|jaribio la mitaala]], kizalishaji cha mtazamo wa kihistoria na matukio ya maadili ya teknolojia. Kwa wataalam wa chuo kikuu: mkaguzi wa maandishi, kirekebishaji cha maneno mengine, kizalishaji cha masomo ya kesi, kizalishaji cha mawazo ya utafiti, [[feedback|maoni ya kazi]], ilani za majadiliano na kizalishaji cha [[rubrics|rubriki]]. Tovuti pia huchapisha upya muhtasari wa utafiti wa hivi karibuni juu ya AI katika elimu.
+Kwa K-12: vizalishaji vya mpango wa somo, karatasi ya kazi, lengo la [[special-education|IEP]], swali la hesabu la maneno, shughuli ya kusoma, mpango wa somo la sayansi na majaribio ya sayansi, kocha wa foniki na kusoma, kirekebishaji cha alama ya Lexile, kizalishaji cha [[automated-question-generation|jaribio la mitaala]], kizalishaji cha mtazamo wa kihistoria na matukio ya maadili ya teknolojia. Kwa wataalam wa chuo kikuu: mkaguzi wa maandishi, kirekebishaji cha maneno mengine, kizalishaji cha masomo ya kesi, kizalishaji cha mawazo ya utafiti, [[feedback|maoni ya kazi]], ilani za majadiliano na kizalishaji cha [[rubrics|rubriki]]. Tovuti pia huchapisha upya muhtasari wa utafiti wa hivi karibuni juu ya AI katika elimu, zilizokusanywa katika [[meet2learn|Meet2Learn]].
 
 ## Vidokezo
 

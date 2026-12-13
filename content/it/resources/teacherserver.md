@@ -18,7 +18,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 **TeacherServer** è una raccolta gratuita di generatori di IA rivolta agli educatori, organizzata in due insiemi: i quindici strumenti più usati dagli insegnanti della K-12 e i quindici per il corpo docente universitario, per un totale di 1.194 strumenti. Ogni strumento è un modulo: descrivi ciò che ti serve, perfezioni la risposta in una conversazione, quindi salvi o condividi il risultato.
 
 ## Cosa puoi farci
-Per la K-12: generatori di piano di lezione, di scheda di lavoro, di [[special-education|obiettivo IEP]], di problema matematico a parole, di attività di lettura, di piano di lezione scientifica e di esperimento scientifico, un coach di fonetica e lettura, uno strumento di regolazione del punteggio Lexile, un [[automated-question-generation|creatore di quiz curricolari]], un generatore di prospettive storiche e scenari di etica tecnologica. Per il corpo docente universitario: un correttore di testi, un parafrasatore, un generatore di studi di caso, un generatore di idee di ricerca, [[feedback|feedback sui compiti]], domande per la discussione e un generatore di [[rubrics|rubric]]he. Il sito ripubblica anche sintesi di ricerche recenti sull'IA nell'educazione.
+Per la K-12: generatori di piano di lezione, di scheda di lavoro, di [[special-education|obiettivo IEP]], di problema matematico a parole, di attività di lettura, di piano di lezione scientifica e di esperimento scientifico, un coach di fonetica e lettura, uno strumento di regolazione del punteggio Lexile, un [[automated-question-generation|creatore di quiz curricolari]], un generatore di prospettive storiche e scenari di etica tecnologica. Per il corpo docente universitario: un correttore di testi, un parafrasatore, un generatore di studi di caso, un generatore di idee di ricerca, [[feedback|feedback sui compiti]], domande per la discussione e un generatore di [[rubrics|rubric]]he. Il sito ripubblica anche sintesi di ricerche recenti sull'IA nell'educazione, raccolte su [[meet2learn|Meet2Learn]].
 
 ## Note
 Il progetto dichiara di disporre di un server di IA installato localmente per la velocità, che i dati sono elaborati localmente e non vengono mai memorizzati, oltre alla conformità alle linee guida del Dipartimento dell'Istruzione; la [pagina del team](https://teacherserver.com/index-team.php) indica Zafer Unal, professore alla University of South Florida, come fondatore e sviluppatore, insieme a un comitato consultivo di quattro membri del corpo docente di altre università. Queste affermazioni meritano comunque di essere verificate prima dell'uso con i lavori degli studenti. L'accesso richiede la registrazione, ed esiste una piattaforma complementare, a pagamento in un secondo momento, per costruire i propri strumenti.

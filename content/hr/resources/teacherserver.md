@@ -18,7 +18,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 **TeacherServer** besplatna je zbirka AI generatora namijenjenih nastavnicima, ustrojena u dva skupa: petnaest najkorištenijih alata za nastavnike K-12 i petnaest za sveučilišne nastavnike, unutar ukupno 1.194 alata. Svaki je alat obrazac: opišete što vam treba, dotjerate odgovor u razgovoru, a zatim spremite ili podijelite rezultat.
 
 ## Što možete raditi s tim
-Za vrtić do srednju školu: generatori planova lekcija, radnih listova, [[special-education|ciljeva iz IEP-a]], matematičkih tekstualnih zadataka, aktivnosti čitanja, planova nastave prirode i pokusa, trener fonike i čitanja, prilagodba Lexile razine, [[automated-question-generation|izrađivač kvizova iz kurikula]], generator povijesne perspektive i scenariji o tehnološkoj etici. Za sveučilišne nastavnike: lektor, parafrazator, generator studija slučaja, generator istraživačkih ideja, [[feedback|povratna informacija o zadatku]], poticaji za raspravu i generator [[rubrics|rubrika]]. Mjesto ponovno objavljuje i sažetke novijih istraživanja o umjetnoj inteligenciji u obrazovanju.
+Za vrtić do srednju školu: generatori planova lekcija, radnih listova, [[special-education|ciljeva iz IEP-a]], matematičkih tekstualnih zadataka, aktivnosti čitanja, planova nastave prirode i pokusa, trener fonike i čitanja, prilagodba Lexile razine, [[automated-question-generation|izrađivač kvizova iz kurikula]], generator povijesne perspektive i scenariji o tehnološkoj etici. Za sveučilišne nastavnike: lektor, parafrazator, generator studija slučaja, generator istraživačkih ideja, [[feedback|povratna informacija o zadatku]], poticaji za raspravu i generator [[rubrics|rubrika]]. Mjesto ponovno objavljuje i sažetke novijih istraživanja o umjetnoj inteligenciji u obrazovanju, prikupljene na stranici [[meet2learn|Meet2Learn]].
 
 ## Napomene
 Projekt tvrdi da ima lokalno instaliran AI poslužitelj radi brzine, da se podaci obrađuju lokalno i nikada ne pohranjuju te da je usklađen sa smjernicama Ministarstva obrazovanja; [stranica o timu](https://teacherserver.com/index-team.php) navodi Zafera Unala, profesora na Sveučilištu Južne Floride, kao osnivača i razvijatelja, uz savjetodavni odbor od četiri nastavnika s drugih sveučilišta. Te tvrdnje vrijedi provjeriti prije upotrebe sa studentskim radovima. Pristup zahtijeva registraciju, a postoji i popratna platforma koja se kasnije plaća za izradu vlastitih alata.

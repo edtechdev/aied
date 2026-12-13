@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T09:50:00-05:00"
-updated: "2026-12-13T13:14:00-05:00"
+updated: "2026-12-13T14:05:00-05:00"
 type: resource
 summary: "A free plain-language digest of AI-in-education research — 2,618 summaries across 11 topics — with a source block on every page and a concept-level synthesis view, including older and paywalled studies this knowledge base does not carry."
 url: https://meet2learn.com/
@@ -35,9 +35,9 @@ connected_concepts: [interpreting-and-applying-aied-research, ai-literacy, criti
 
 ## How it compares with a full-text library
 
-Meet2Learn and the AI Ed pages at edtechdev.github.io/aied are similar in scale and audience — about 2,600 summaries against 3,058 article pages, both plain-language and both written for practitioners. Four differences matter when deciding where to check a claim.
+Meet2Learn and the AI Ed pages at edtechdev.github.io/aied are similar in scale and audience — about 2,600 summaries against 3,100 article pages, both plain-language and both written for practitioners. Four differences matter when deciding where to check a claim.
 
-- **Access.** The AI Ed pages carry only sources whose full text they have archived and re-check numbers against, 3,169 papers. Meet2Learn includes abstract-only and subscription work: it offers an "abstract-only" filter, and sampled summaries covered ReCALL, TechTrends and the International Journal of AI in Education. For a paywalled paper, its summary may be the only description a reader without a subscription can reach.
+- **Access.** The AI Ed pages carry only sources whose full text they have archived and re-check numbers against, about 3,200 papers. Meet2Learn includes abstract-only and subscription work: it offers an "abstract-only" filter, and sampled summaries covered ReCALL, TechTrends and the International Journal of AI in Education. For a paywalled paper, its summary may be the only description a reader without a subscription can reach.
 - **Dates.** Twelve randomly sampled summaries spanned 2015 to 2026. The AI Ed ingest queue follows the current feed, so older literature is where Meet2Learn is deeper.
 - **Linking.** Meet2Learn prints "Article URL: https://doi.org/..." as plain text; none of the twelve sampled pages had a clickable source link, though the homepage promises "a link to every original paper". On the AI Ed pages the DOI is a live link and the Citation block is gate-checked.
 - **Structure.** Summaries in topic buckets there; on the paired site, 264 [[interpreting-and-applying-aied-research|concept pages]] weave findings across papers, and every article carries practice and limitation sections.

@@ -18,7 +18,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -42,7 +42,8 @@ matematika, aktivitas membaca, rencana pelajaran sains dan eksperimen sains, pel
 penyesuai skor Lexile, [[automated-question-generation|pembuat kuis kurikulum]], generator perspektif
 historis dan skenario etika teknologi. Untuk dosen: pemeriksa teks, parafrase, generator studi kasus,
 generator ide riset, [[feedback|umpan balik tugas]], prompt diskusi dan [[rubrics|pembuat rubrik]]. Situsnya juga
-menerbitkan ulang ringkasan penelitian terbaru tentang AI dalam pendidikan.
+menerbitkan ulang ringkasan penelitian terbaru tentang AI dalam pendidikan, yang dikumpulkan di
+[[meet2learn|Meet2Learn]].
 
 ## Catatan
 Proyek ini mengklaim server AI yang dipasang lokal untuk kecepatan dan bahwa data diproses secara lokal

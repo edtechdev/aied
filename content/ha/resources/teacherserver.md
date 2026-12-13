@@ -1,9 +1,9 @@
 ---
 title: "TeacherServer"
 created: "2026-12-04T16:30:00-05:00"
-updated: "2026-12-04T16:30:00-05:00"
+updated: "2026-12-13T14:40:00-05:00"
 translation_of: "resources/teacherserver"
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: resource
 summary: "Babban ɗakin karatu na kyauta na naʼurorin ƙirƙirar koyarwa na manufa ɗaya ga malaman K-12 da malaman kwaleji: tsare-tsaren darasi, takardun aiki, manufofin IEP, maʼaunin kimantawa, nazarin shariʼoʼi, da matsalolin lissafi."
@@ -36,7 +36,7 @@ ai_assist:
 
 ## Abin da za ka iya yi da shi
 
-Ga K-12: tsarin darasi, takardar aiki, [[special-education|manufar IEP]], matsalar lissafin kalmomi, aikin karatu, tsarin darasin kimiyya da naʼurorin gwajin kimiyya, mai horar da furucin kalmomi da karatu, mai daidaita makin Lexile, [[automated-question-generation|mai ƙirƙirar tambayoyin manhaja]], mai ƙirƙirar hangen tarihi da yanayin ɗabiʼar fasaha. Ga malaman kwaleji: mai gyaran rubutu, mai sake fasalin magana, mai ƙirƙirar nazarin shariʼa, mai ƙirƙirar raʼayin bincike, [[feedback|amsa kan aikin]], tambayoyin tattaunawa da [[rubrics|mai ƙirƙirar maʼaunin kimantawa]]. Shafin kuma yana sake buga taƙaitaccen bincike na kwanan nan kan AI a ilimi.
+Ga K-12: tsarin darasi, takardar aiki, [[special-education|manufar IEP]], matsalar lissafin kalmomi, aikin karatu, tsarin darasin kimiyya da naʼurorin gwajin kimiyya, mai horar da furucin kalmomi da karatu, mai daidaita makin Lexile, [[automated-question-generation|mai ƙirƙirar tambayoyin manhaja]], mai ƙirƙirar hangen tarihi da yanayin ɗabiʼar fasaha. Ga malaman kwaleji: mai gyaran rubutu, mai sake fasalin magana, mai ƙirƙirar nazarin shariʼa, mai ƙirƙirar raʼayin bincike, [[feedback|amsa kan aikin]], tambayoyin tattaunawa da [[rubrics|mai ƙirƙirar maʼaunin kimantawa]]. Shafin kuma yana sake buga taƙaitaccen bincike na kwanan nan kan AI a ilimi, wanda aka tattara a [[meet2learn|Meet2Learn]].
 
 ## Bayanai
 
