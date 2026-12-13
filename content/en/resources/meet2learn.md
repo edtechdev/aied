@@ -1,7 +1,7 @@
 ---
 title: "Meet2Learn"
 created: "2026-12-13T09:50:00-05:00"
-updated: "2026-12-13T13:08:00-05:00"
+updated: "2026-12-13T13:14:00-05:00"
 type: resource
 summary: "A free plain-language digest of AI-in-education research — 2,618 summaries across 11 topics — with a source block on every page and a concept-level synthesis view, including older and paywalled studies this knowledge base does not carry."
 url: https://meet2learn.com/
@@ -23,7 +23,7 @@ ai_assist:
 connected_concepts: [interpreting-and-applying-aied-research, ai-literacy, critical-ai-literacy]
 ---
 
-**Meet2Learn**, published as the AI in Education Newsletter, is the same developer's counterpart to TeacherServer: instead of generators, a digest. Zafer Unal's site publishes short plain-language summaries of AI-in-education studies — 2,618 of them at the time of writing, filed under eleven topics from AI literacy and curriculum to ethics, policy and early childhood — each opening with a key takeaway and closing with an "About the article" block giving the paper's title, authors, journal, date and DOI.
+**Meet2Learn**, published as the AI in Education Newsletter, is the same developer's counterpart to [[teacherserver|TeacherServer]]: instead of generators, a digest. Zafer Unal's site publishes short plain-language summaries of AI-in-education studies — 2,618 of them at the time of writing, filed under eleven topics from AI literacy and curriculum to ethics, policy and early childhood — each opening with a key takeaway and closing with an "About the article" block giving the paper's title, authors, journal, date and DOI.
 
 ## What you can do with it
 
